@@ -76,12 +76,12 @@ language_status: "official"
 Abgeordnete derselben wahlwerbenden Partei haben das Recht, sich in einem Klub zusammenzuschließen. Für die Anerkennung eines solchen Zusammenschlusses ist die Zahl von mindestens fünf Mitgliedern erforderlich. Abgeordnete, die nicht derselben wahlwerbenden Partei angehören, können sich in einem Klub nur mit Zustimmung des Nationalrates zusammenschließen. Die Ergebnisse der Konstituierung eines Klubs sind dem Präsidenten schriftlich mitzuteilen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40264945","since":"1975-10-01"} -->
+<!-- {"label":"§ 8","id":"NOR12011638","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 8**
+§ 8
 (1) Die Präsidenten und die Obmänner der Klubs bilden die Präsidialkonferenz. Die Obmänner der Klubs können sich vertreten lassen.
 (2) Die Präsidialkonferenz ist ein beratendes Organ. Sie erstattet insbesondere Vorschläge zur Erstellung und Durchführung der Arbeitspläne, zur Festlegung der Tagesordnungen und der Sitzungszeiten des Nationalrates, zur Zuweisung von Vorlagen an die Ausschüsse sowie zur Koordinierung der Sitzungszeiten der Ausschüsse.
-(3) Die Erlassung der Hausordnung (§ 14 Abs. 1) sowie die Verfügungen des Präsidenten hinsichtlich der Liste der Abgeordneten (§ 14 Abs. 6) oder des Entfalls der Fragestunde (§ 94 Abs. 5) bedürfen jedenfalls der vorherigen Beratung in der Präsidialkonferenz.
+(3) Die Erlassung der Hausordnung (§ 14 Abs. 1) sowie die Verfügungen des Präsidenten hinsichtlich der Liste der Abgeordneten (§ 14 Abs. 7) oder des Entfalls der Fragestunde (§ 94 Abs. 5) bedürfen jedenfalls der vorherigen Beratung in der Präsidialkonferenz.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12008314","since":"1975-10-01"} -->
@@ -159,9 +159,9 @@ Die Schriftführer haben den Präsidenten bei der Erfüllung seiner Obliegenheit
 Die Ordner unterstützen den Präsidenten bei der Leitung der Verhandlungen und bei der Aufrechterhaltung der Ruhe und Ordnung im Sitzungssaal.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40264948","since":"1975-10-01"} -->
+<!-- {"label":"§ 18","id":"NOR12011639","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**IV. Allgemeine Rechte und Pflichten der Mitglieder der Bundesregierung sowie des Präsidenten und des Vizepräsidenten des Rechnungshofes**
+**IV. Allgemeine Rechte und Pflichten der Mitglieder der Bundesregierung, des Präsidenten und des Vizepräsidenten des Rechnungshofes sowie der Mitglieder der Volksanwaltschaft**
 **§ 18**
 (1) Die Mitglieder der Bundesregierung sowie die Staatssekretäre sind berechtigt, an allen Verhandlungen des Nationalrates, seiner Ausschüsse und deren Unterausschüsse — ausgenommen jene des Ständigen Unterausschusses des Hauptausschusses und der Untersuchungsausschüsse — teilzunehmen.
 (2) Die im Abs. 1 genannten Personen sind berechtigt, zu allen Sitzungen des Nationalrates, seiner Ausschüsse und deren Unterausschüsse — ausgenommen jene des Ständigen Unterausschusses des Hauptausschusses und der Untersuchungsausschüsse — Bedienstete der Ressorts beizuziehen, sofern nicht für einzelne Sitzungen oder Abschnitte einer Sitzung das Gegenteil beschlossen wird.
@@ -175,16 +175,17 @@ Die Ordner unterstützen den Präsidenten bei der Leitung der Verhandlungen und 
 (2) Die Mitglieder der Bundesregierung sind berechtigt, in den Sitzungen des Nationalrates auch zu Gegenständen, die nicht in Verhandlung stehen, mündliche Erklärungen abzugeben. In einem solchen Falle hat das Mitglied der Bundesregierung seine diesbezügliche Absicht dem Präsidenten nach Möglichkeit vor Beginn der Sitzung bekanntzugeben. Der Präsident macht hievon dem Nationalrat Mitteilung und bestimmt, in welchem Zeitpunkt während der Sitzung die Erklärung abgegeben wird. Werden gegen diese Entscheidung des Präsidenten Einwendungen erhoben, so entscheidet der Nationalrat über den Zeitpunkt ohne Debatte.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40264959","since":"1975-10-01"} -->
+<!-- {"label":"§ 20","id":"NOR12011640","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 20**
-(1) Der Präsident und der Vizepräsident des Rechnungshofes sind berechtigt, an den Verhandlungen des Nationalrates sowie seiner Ausschüsse und deren Unterausschüsse über die Berichte des Rechnungshofes, die Bundesrechnungsabschlüsse und die den Rechnungshof betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes teilzunehmen.
+§ 20
+(1) Der Präsident und der Vizepräsident des Rechnungshofes sind berechtigt, an den Verhandlungen des Nationalrates sowie seiner Ausschüsse und deren Unterausschüsse über die Berichte des Rechnungshofes, die Bundesrechnungsabschlüsse, Anträge gemäß § 99 Abs. 1 betreffend die Durchführung besonderer Akte der Gebarungsüberprüfung und die den Rechnungshof betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes teilzunehmen.
 (2) Der Präsident und der Vizepräsident des Rechnungshofes sind ferner berechtigt, zu jenen Sitzungen des Nationalrates sowie seiner Ausschüsse und deren Unterausschüsse, an denen sie teilnehmen, Bedienstete des Rechnungshofes beizuziehen, sofern nicht für einzelne Sitzungen oder Abschnitte einer Sitzung das Gegenteil beschlossen wird.
 (3) Der Präsident des Rechnungshofes — im Falle seiner Verhinderung der Vizepräsident — kann in den Debatten des Nationalrates sowie seiner Ausschüsse und deren Unterausschüsse zu einem der im Abs. 1 angeführten Gegenstände auch wiederholte Male, jedoch ohne Unterbrechung eines Redners, das Wort nehmen.
 (4) Der Nationalrat sowie dessen Ausschüsse und deren Unterausschüsse können die Anwesenheit des Präsidenten und des Vizepräsidenten des Rechnungshofes verlangen.
+(5) Für die Mitglieder der Volksanwaltschaft gelten Abs. 4 sowie bei den Verhandlungen über die Berichte der Volksanwaltschaft und die die Volksanwaltschaft betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes Abs. 1 bis 3 sinngemäß.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40264961","since":"1979-10-01","amended_by":"BGBl. Nr. 302/1979"} -->
+<!-- {"label":"§ 21","id":"NOR12011641","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
 **V. Gegenstände der Verhandlung**
 **§ 21**
@@ -194,10 +195,11 @@ Vorlagen der Bundesregierung;
 Gesetzesanträge des Bundesrates;
 Volksbegehren;
 Einsprüche des Bundesrates;
-Berichte der vom Nationalrat oder von Nationalrat und Bundesrat in internationale parlamentarische Organisationen entsendeten Delegationen;
+Gemeinsame Berichte der vom Nationalrat oder von Nationalrat und Bundesrat in internationale parlamentarische Organisationen entsendeten Delegierten sowie der an Veranstaltungen der Interparlamentarischen Union teilnehmenden Mitglieder des Nationalrates und des Bundesrates;
 Berichte der Bundesregierung und ihrer Mitglieder;
 Berichte des Rechnungshofes und Bundesrechnungsabschlüsse;
-Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und Abs. 3 erster Satz, Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des § 10 Abs. 3 und Mitteilungen von Behörden gemäß § 10 Abs. 5;
+Berichte der Volksanwaltschaft;
+Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und 3, Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des § 10 Abs. 3 und Mitteilungen von Behörden gemäß § 10 Abs. 5;
 Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG;
 Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates;
 Petitionen.
@@ -207,7 +209,7 @@ Berichte von Untersuchungsausschüssen;
 Berichte des Hauptausschusses gemäß den besonderen gesetzlichen Bestimmungen.
 (3) Ferner sind Gegenstände der Verhandlung des Nationalrates:
 Anfragen und Anfragebeantwortungen;
-Erklärungen von Mitgliedern der Bundesregierung gemäß § 19 Abs. 2;
+Erklärungen von Mitgliedern der Bundesregierung;
 Mitteilungen über die Ernennung von Mitgliedern der Bundesregierung (Art. 70 B-VG) und von Staatssekretären (Art. 78 Abs. 2 B-VG);
 Wahlen.
 
@@ -218,10 +220,10 @@ Wahlen.
 Die im § 21 angeführten Gegenstände der Verhandlung mit Ausnahme der Petitionen gelten als Bestandteile der Verhandlungen in den öffentlichen Sitzungen des Nationalrates (Art. 33 B-VG). Dasselbe gilt für die Berichte der Ausschüsse beziehungsweise Minderheitsberichte.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40264963","since":"1979-10-01","amended_by":"BGBl. Nr. 302/1979"} -->
+<!-- {"label":"§ 23","id":"NOR12011642","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 23**
-(1) Nach Einlangen von Vorlagen der Bundesregierung, Gesetzesanträgen des Bundesrates, Volksbegehren, Einsprüchen des Bundesrates, Berichten parlamentarischer Delegationen, Berichten der Bundesregierung und ihrer Mitglieder, Berichten des Rechnungshofes beziehungsweise Bundesrechnungsabschlüssen sowie schriftlichen Anfragen und schriftlichen Anfragebeantwortungen verfügt der Präsident deren Vervielfältigung sowie Verteilung an die Abgeordneten.
+§ 23
+(1) Nach Einlangen von Vorlagen der Bundesregierung, Gesetzesanträgen des Bundesrates, Volksbegehren, Einsprüchen des Bundesrates, Berichten der Bundesregierung und ihrer Mitglieder, Berichten des Rechnungshofes beziehungsweise Bundesrechnungsabschlüssen, Berichten der Volksanwaltschaft sowie schriftlichen Anfragen und schriftlichen Anfragebeantwortungen verfügt der Präsident deren Vervielfältigung sowie Verteilung an die Abgeordneten. Die Vervielfältigung und Verteilung von Berichten der vom Nationalrat oder von Nationalrat und Bundesrat in internationale parlamentarische Organisationen entsendeten Delegierten sowie der an Veranstaltungen der Interparlamentarischen Union teilnehmenden Mitglieder des Nationalrates und des Bundesrates verfügt der Präsident nach Rücksprache mit den Mitgliedern der Präsidialkonferenz zu einem geeignet erscheinenden Zeitpunkt.
 (2) Der Präsident kann von der Vervielfältigung von Verhandlungsgegenständen beziehungsweise von Teilen von Verhandlungsgegenständen nach Rücksprache mit den Mitgliedern der Präsidialkonferenz ausnahmsweise absehen, wenn dies die gebotene Rücksicht auf eine sparsame und zweckmäßige Verwaltung notwendig erscheinen läßt. Er hat jedoch in jedem dieser Fälle zu verfügen, daß die gesamte Vorlage in der Parlamentsdirektion zur Einsichtnahme aufliegt.
 (3) Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und Abs. 3 erster Satz, Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des § 10 Abs. 3 und Mitteilungen von Behörden gemäß § 10 Abs. 5, Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG, Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates, Zuschriften über die Ernennung von Mitgliedern der Bundesregierung und von Staatssekretären sowie Petitionen werden nicht vervielfältigt und verteilt.
 (4) Die schriftlich eingelangten Verhandlungsgegenstände — mit Ausnahme der Selbständigen Anträge von Ausschüssen sowie der Berichte von Untersuchungsausschüssen und des Hauptausschusses — sind in den Sitzungen des Nationalrates bekanntzugeben. Diese Mitteilungen (§ 49 Abs. 1 oder 2) haben bei den gemäß Abs. 1 beziehungsweise § 26 Abs. 6 zu vervielfältigenden und zu verteilenden Verhandlungsgegenständen in der auf die Verteilung nächstfolgenden Sitzung, bei den im Abs. 3 aufgezählten Verhandlungsgegenständen in der auf das Einlangen folgenden Sitzung zu erfolgen.
@@ -234,10 +236,10 @@ Die im § 21 angeführten Gegenstände der Verhandlung mit Ausnahme der Petition
 (2) Die Vorberatung eines Volksbegehrens hat innerhalb eines Monates nach Zuweisung an den Ausschuß zu beginnen; nach weiteren sechs Monaten ist dem Nationalrat jedenfalls ein Bericht zu erstatten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40264967","since":"1975-10-01"} -->
+<!-- {"label":"§ 25","id":"NOR12011643","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 25**
-Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschuß ändern oder zurückziehen. Nach Einlangen der diesbezüglichen Note verfügt der Präsident deren Vervielfältigung sowie Verteilung an die Abgeordneten. Überdies ist jede solche Änderung beziehungsweise Zurückziehung einer Regierungsvorlage in der nächstfolgenden Sitzung des Nationalrates mitzuteilen (§ 49 Abs. 1 oder 2).
+§ 25
+Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschuß ändern oder zurückziehen. Das gleiche gilt für Berichte der Bundesregierung bzw. ihrer Mitglieder. Nach Einlangen der diesbezüglichen Note verfügt der Präsident deren Vervielfältigung sowie Verteilung an die Abgeordneten. Überdies ist jede solche Änderung beziehungsweise Zurückziehung in der nächstfolgenden Sitzung des Nationalrates mitzuteilen (§ 49 Abs. 1 oder 2).
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12008324","since":"1975-10-01"} -->
@@ -253,12 +255,12 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (8) Der Selbständige Antrag von Abgeordneten kann vom Antragsteller beziehungsweise von den Antragstellern bis zum Beginn der Abstimmung im Ausschuß zurückgezogen werden. Der Präsident verfügt die Vervielfältigung des diesbezüglichen Schreibens sowie dessen Verteilung an die Abgeordneten. Überdies ist jede solche Zurückziehung eines Antrages in der nächstfolgenden Sitzung des Nationalrates mitzuteilen (§ 49 Abs. 1 oder 2).
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40264968","since":"1975-10-01"} -->
+<!-- {"label":"§ 27","id":"NOR12011644","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 27**
+§ 27
 (1) Jeder Ausschuß hat das Recht, Selbständige Anträge auf Erlassung von Gesetzen zu stellen, die mit dem im Ausschuß behandelten Gegenstand in inhaltlichem Zusammenhang stehen, und hierüber gemäß § 42 einen Bericht zu erstatten.
 (2) Bei Vorberatung eines Entwurfes des Bundesfinanzgesetzes sowie eines Einspruches des Bundesrates ist die Stellung eines Selbständigen Antrages im Sinne des Abs. 1 jedoch nicht zulässig.
-(3) Ferner hat der Ausschuß das Recht, Selbständige Anträge auf Fassung von Beschlüssen zu stellen, die nicht die Erlassung von Gesetzen gemäß Abs. 1 betreffen, aber mit dem im Ausschuß behandelten Gegenstand in inhaltlichem Zusammenhang stehen. Handelt es sich hiebei um Entschließungsanträge, so werden diese dem Ausschußbericht über den Gegenstand unmittelbar angeschlossen.
+(3) Ferner hat der Ausschuß das Recht, Selbständige Anträge auf Fassung von Beschlüssen zu stellen, die nicht die Erlassung von Gesetzen gemäß Abs. 1 betreffen, aber mit dem im Ausschuß behandelten Gegenstand in inhaltlichem Zusammenhang stehen. Handelt es sich hiebei um Entschließungsanträge oder um Anträge auf Durchführung einer Volksabstimmung gemäß Art. 43 B-VG, so werden diese dem Ausschußbericht über den Gegenstand unmittelbar angeschlossen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12008325","since":"1975-10-01"} -->
@@ -268,12 +270,12 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (2) Der Ausschuß, dem ein solcher Antrag zur Vorberatung zugewiesen worden ist, hat zu prüfen, ob der Bedeckungsvorschlag ausreichend ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40264969","since":"1975-10-01"} -->
+<!-- {"label":"§ 29","id":"NOR12011645","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
 **VI. Bildung der Ausschüsse und Geschäftsbehandlung in deren Sitzungen**
 **§ 29**
 (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der Verhältniswahl den Hauptausschuß.
-(2) Der Hauptausschuß hat insbesondere an der Bestellung des Präsidenten und des Vizepräsidenten des Rechnungshofes (Art. 122 B-VG), ferner nach Maßgabe des § 23 des Übergangsgesetzes 1920, BGBl. Nr. 368/1925, an der Festsetzung von Eisenbahntarifen, Post- und Fernmeldegebühren und Preisen der Monopolgegenstände sowie von Bezügen der in Betrieben des Bundes ständig beschäftigten Personen (Art. 54 B-VG) mitzuwirken. Auch bedürfen, soweit dies durch Bundesgesetz festgesetzt ist, bestimmte Verordnungen der Bundesregierung oder eines Bundesministers des Einvernehmens mit dem Hauptausschuß (Art. 55 Abs. 1 B-VG). Hiebei sind die Bestimmungen des § 3 des Gesetzes vom 13. April 1920, StGBl. Nr. 180, sinngemäß anzuwenden. Verhandlungsgegenstände des Hauptausschusses sind ferner die auf Grund gesetzlicher Bestimmungen erstatteten Berichte.
+(2) Der Hauptausschuß hat insbesondere an der Bestellung des Präsidenten und des Vizepräsidenten des Rechnungshofes (Art. 122 B-VG), der Mitglieder der Volksanwaltschaft (Art. 148g B-VG) sowie der Vorsitzenden der Beschwerdekommission (§ 6 Wehrgesetz 1978), ferner nach Maßgabe des § 23 des Übergangsgesetzes 1920, BGBl. Nr. 368/1925, an der Festsetzung von Eisenbahntarifen, Post- und Fernmeldegebühren und Preisen der Monopolgegenstände sowie von Bezügen der in Betrieben des Bundes ständig beschäftigten Personen (Art. 54 B-VG) mitzuwirken. Auch bedürfen, soweit dies durch Bundesgesetz festgesetzt ist, bestimmte Verordnungen der Bundesregierung oder eines Bundesministers des Einvernehmens mit dem Hauptausschuß (Art. 55 Abs. 1 B-VG). Hiebei sind die Bestimmungen des § 3 des Gesetzes vom 13. April 1920, StGBl. Nr. 180, sinngemäß anzuwenden. Verhandlungsgegenstände des Hauptausschusses sind ferner die auf Grund gesetzlicher Bestimmungen erstatteten Berichte.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12008326","since":"1975-10-01"} -->
@@ -286,10 +288,10 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (5) Im Falle der Verhinderung eines Ausschußmitgliedes tritt als Ersatzmann derjenige ein, welchen die Abgeordneten, die die Liste eingereicht haben, dem Präsidenten schriftlich bezeichnen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40264970","since":"1975-10-01"} -->
+<!-- {"label":"§ 31","id":"NOR12011646","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 31**
-(1) Der Hauptausschuß wählt aus seiner Mitte den Ständigen Unterausschuß, dem die im Bundes-Verfassungsgesetz in der Fassung von 1929 vorgesehenen Befugnisse obliegen. Die Wahl erfolgt nach den im § 30 festgelegten Grundsätzen; dem Unterausschuß muß jedoch mindestens ein Mitglied jeder im Hauptausschuß vertretenen Partei angehören.
+§ 31
+(1) Der Hauptausschuß wählt den Ständigen Unterausschuß, dem die im Bundes-Verfassungsgesetz in der Fassung von 1929 vorgesehenen Befugnisse obliegen. Die Wahl erfolgt nach den im § 30 festgelegten Grundsätzen; dem Unterausschuß muß jedoch mindestens ein Mitglied jeder im Hauptausschuß vertretenen Partei angehören.
 (2) Für jedes Mitglied des Ständigen Unterausschusses ist ein Ersatzmitglied zu wählen. Die Mitglieder und Ersatzmitglieder des Ständigen Unterausschusses behalten ihre Mandate so lange, bis der Hauptausschuß des Nationalrates andere Mitglieder und Ersatzmitglieder in den Ständigen Unterausschuß gewählt hat.
 
 ## § 32
@@ -319,14 +321,15 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (4) Der Obmann beruft den Ausschuß zu seinen Sitzungen ein; er eröffnet und schließt die Sitzungen, handhabt die Geschäftsordnung und achtet auf deren Beobachtung; er sorgt für die Aufrechterhaltung der Ruhe und Ordnung während der Sitzung und ist auch berechtigt, die Sitzung zu unterbrechen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40264971","since":"1975-10-01"} -->
+<!-- {"label":"§ 35","id":"NOR12011647","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 35**
+§ 35
 (1) Ein Ausschuß kann zur Vorbehandlung eines ihm zugewiesenen Gegenstandes und zur Berichterstattung hierüber an ihn einen Unterausschuß einsetzen. Dem Unterausschuß kommt beratender Charakter zu; Mehrheitsbeschlüsse sind lediglich über Anträge zur Geschäftsbehandlung zulässig.
 (2) Untersuchungsausschüsse können Unterausschüsse lediglich zur Abfassung des Berichtsentwurfes einsetzen.
 (3) Zur Konstituierung wird der Unterausschuß vom Obmann des Ausschusses einberufen. Jeder Unterausschuß wählt einen Obmann und einen Schriftführer. Wenn er es für notwendig erachtet, kann er überdies Stellvertreter sowohl für den Obmann als auch für den Schriftführer wählen. Der Obmann beruft den Unterausschuß zu seinen Sitzungen ein und leitet die Verhandlungen. Hiebei sind die Bestimmungen des § 41 über die Verhandlungen der Ausschüsse sinngemäß anzuwenden.
-(4) Der Unterausschuß hat dem Ausschuß über das Ergebnis seiner Verhandlungen entweder durch seinen Obmann oder durch einen gewählten Berichterstatter mündlich oder schriftlich zu berichten. Abänderungsanträge zur Vorlage, über die im Unterausschuß Einvernehmen erzielt wurde, sind dem Ausschuß schriftlich vorzulegen. Dem Unterausschuß kann vom Ausschuß jederzeit, auch während der Verhandlung über den Gegenstand im Unterausschuß, eine Frist zur Berichterstattung gesetzt werden.
-(5) Die Verhandlungen der Unterausschüsse sind, soweit sie nicht anderes beschließen, vertraulich.
+(4) Hinsichtlich der Vertretung von Mitgliedern der Unterausschüsse ist § 32 Abs. 3 sinngemäß anzuwenden.
+(5) Der Unterausschuß hat dem Ausschuß über das Ergebnis seiner Verhandlungen entweder durch seinen Obmann oder durch einen gewählten Berichterstatter mündlich oder schriftlich zu berichten. Ein schriftlicher Unterausschußbericht kann dem Ausschuß auch vorgelegt werden, wenn nicht über die Formulierung aller Teile des Gesetzesvorschlages, aber darüber Einvernehmen erzielt wurde, daß über die offen gebliebenen Teile im Ausschuß weiterverhandelt werden soll. Dem Unterausschuß kann vom Ausschuß jederzeit, auch während der Verhandlung über den Gegenstand im Unterausschuß, eine Frist zur Berichterstattung gesetzt werden.
+(6) Die Verhandlungen der Unterausschüsse sind, soweit sie nicht anderes beschließen, vertraulich.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12008330","since":"1975-10-01"} -->
@@ -337,25 +340,25 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (3) Das Erlöschen des Ausschuß(Unterausschuß)mandates wird außer im Falle des § 32 Abs. 1 mit dem Einlangen der diesbezüglichen Mitteilung beim Präsidenten des Nationalrates wirksam. Dieser hat hievon dem Obmann des Ausschusses Mitteilung zu machen und erforderlichenfalls die Nominierung eines neuen Mitgliedes zu veranlassen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40264972","since":"1975-10-01"} -->
+<!-- {"label":"§ 37","id":"NOR12011648","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 37**
+§ 37
 (1) Der Präsident des Nationalrates ist berechtigt, den Verhandlungen auch jener Ausschüsse, denen er nicht als Mitglied angehört, mit beratender Stimme beizuwohnen. Andere Abgeordnete dürfen als Zuhörer anwesend sein.
 (2) Es steht den Ausschüssen frei, auch andere Abgeordnete zur Teilnahme an Sitzungen mit beratender Stimme beizuziehen.
 (3) Personen, die weder Abgeordnete noch nach §§ 18 Abs. 1 beziehungsweise 20 Abs. 1 zur Teilnahme an einer Sitzung des Ausschusses berechtigt sind, dürfen nur auf Grund einer Genehmigung (Weisung) des Präsidenten des Nationalrates beziehungsweise des weisungsberechtigten Mitgliedes der Bundesregierung oder Präsidenten des Rechnungshofes anwesend sein.
 (4) Jeder Ausschuß kann Sitzungen oder Abschnitte einer Sitzung mit Ausschluß aller Personen abhalten, die weder dem Nationalrat angehören noch gemäß §§ 18 Abs. 1 beziehungsweise 20 Abs. 1 zur Teilnahme an den Verhandlungen berechtigt sind.
 (5) Die Ausschüsse können beschließen, daß und inwieweit ihre Verhandlungen sowie die von ihnen gefaßten Beschlüsse vertraulich sind. Von vertraulich geführten Verhandlungen kann der Ausschuß weiters auch die Abgeordneten, die in der betreffenden Sitzung nicht stimmberechtigt sind, ausschließen; zu einem solchen Beschluß ist eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich.
 (6) Die Präsidenten des Nationalrates können niemals von der Sitzung eines Ausschusses ausgeschlossen werden.
-(7) Auf Sitzungen der Unterausschüsse finden die Bestimmungen der Abs. 3 und 4 sinngemäß Anwendung.
+(7) Auf Sitzungen der Unterausschüsse finden die Bestimmungen des Abs. 1 sowie der Abs. 3 und 4 sinngemäß Anwendung.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40264973","since":"1975-10-01"} -->
+<!-- {"label":"§ 38","id":"NOR12011649","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 38**
+§ 38
 (1) Über jede Sitzung eines Ausschusses oder Unterausschusses ist ein Amtliches Protokoll zu führen, das, vom Obmann und einem Schriftführer unterfertigt, in der Parlamentsdirektion zu hinterlegen ist. Die Protokollführung wird durch Bedienstete der Parlamentsdirektion besorgt; die Ausschüsse (Unterausschüsse) können beschließen, einen Schriftführer mit der Führung des Protokolls zu betrauen.
 (2) Das Protokoll hat zu verzeichnen: die in Verhandlung genommenen Gegenstände, alle im Verlaufe der Sitzung gestellten Anträge, die Art ihrer Erledigung, das Ergebnis der Abstimmungen und die gefaßten Beschlüsse.
 (3) Dem Protokoll sind die Anwesenheitsliste sowie allfällige schriftliche Meldungen über die Vertretung eines verhinderten Ausschußmitgliedes durch einen anderen Abgeordneten als ein Ersatzmitglied anzuschließen. Ferner sind Schriftstücke, die der Obmann in der Sitzung des Ausschusses (Unterausschusses) den Mitgliedern zur Kenntnis gebracht hat, entweder im Original oder in Abschrift dem Protokoll beizulegen.
-(4) Ein Protokoll gilt als genehmigt, wenn gegen seine Fassung bis zur nächsten Sitzung des Ausschusses (Unterausschusses) keine Einwendungen erhoben wurden. Über allfällige Einwendungen entscheidet der Obmann.
+(4) Ein Protokoll gilt als genehmigt, wenn gegen seine Fassung an dem der Ausschuß(Unterausschuß)sitzung folgenden Arbeitstag keine Einwendungen erhoben wurden. Über allfällige Einwendungen entscheidet der Obmann.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12008331","since":"1975-10-01"} -->
@@ -375,16 +378,16 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (4) Im Zusammenhang mit der Vorberatung eines Verhandlungsgegenstandes kann der Ausschußobmann mit Zustimmung des Präsidenten die Mitglieder des Ausschusses zu Besichtigungen an Ort und Stelle innerhalb des Bundesgebietes einladen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40264975","since":"1975-10-01"} -->
+<!-- {"label":"§ 41","id":"NOR12011650","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 41**
+§ 41
 (1) Jeder Ausschuß ist beschlußfähig, wenn mehr als die Hälfte der Mitglieder anwesend ist. Die Anwesenheit der zur Beschlußfähigkeit erforderlichen Anzahl der Mitglieder ist nur bei Abstimmungen und Wahlen notwendig. Kann eine Abstimmung oder eine Wahl wegen Beschlußunfähigkeit nicht vorgenommen werden, so unterbricht der Obmann die Sitzung auf bestimmte oder unbestimmte Zeit.
 (2) Am Beginn der Sitzung kann der Obmann eine Umstellung der Gegenstände der Tagesordnung vornehmen und die Verhandlung über mehrere Gegenstände zusammenfassen. Werden Einwendungen erhoben, so entscheidet der Ausschuß ohne Debatte. Auf Vorschlag des Obmannes oder auf Antrag eines Abgeordneten kann der Ausschuß ferner mit Zweidrittelmehrheit der anwesenden Mitglieder am Beginn der Sitzung beschließen, daß ein Verhandlungsgegenstand von der Tagesordnung abgesetzt oder daß ein nicht auf der Tagesordnung stehender Gegenstand in Verhandlung genommen werde.
 (3) Der Ausschuß wählt am Beginn jeder Verhandlung über eine Vorlage einen Berichterstatter für den Ausschuß, auf dessen Vorschlag die Vorlage unter einem oder Teile der Vorlage für sich beraten oder eine getrennte General- und Spezialdebatte abgeführt werden können. Werden Einwendungen erhoben, entscheidet der Ausschuß ohne Debatte.
-(4) Liegen mehrere Gesamtanträge vor, beschließt der Ausschuß, welcher derselben der Debatte und Abstimmung zugrunde zu legen ist.
+(4) Liegen mehrere Gesamtanträge vor, beschließt der Ausschuß, welcher derselben der Debatte und Abstimmung zugrunde zu legen ist. Hat der Ausschuß zur Vorbehandlung eines Verhandlungsgegenstandes einen Unterausschuß eingesetzt, so stellt dessen gemäß § 35 Abs. 5 erster oder zweiter Satz erstatteter schriftlicher Bericht jedenfalls die weitere Verhandlungsgrundlage dar.
 (5) Der Obmann des Ausschusses erteilt den zum Wort gemeldeten Sitzungsteilnehmern in der Reihenfolge ihrer Anmeldung das Wort.
 (6) Auf Vorschlag des Obmannes kann ein Ausschuß für einzelne seiner Verhandlungen mit Zweidrittelmehrheit der anwesenden Mitglieder beschließen, daß die Redezeit eines jeden zum Wort gemeldeten Abgeordneten ein bestimmtes Ausmaß nicht überschreiten darf. In keinem Falle darf jedoch die Redezeit auf weniger als eine Viertelstunde herabgesetzt werden.
-(7) Der Antrag auf Schluß der Debatte kann, nachdem wenigstens drei zum Wort gemeldete Abgeordnete gesprochen haben, jederzeit, jedoch ohne Unterbrechung eines Redners, gestellt werden und ist vom Obmann ohne Debatte sofort zur Abstimmung zu bringen. Nach Annahme eines solchen Antrages kommen jedoch die eingeschriebenen Redner noch zum Wort. Sind zu diesem Zeitpunkt keine Redner beim Obmann angemeldet, so kann jeder im Ausschuß vertretene Klub (§ 32) noch einen Redner aus seiner Mitte bestimmen. Nimmt nach Schluß der Debatte oder nach Annahme eines Antrages auf Schluß der Debatte ein Mitglied der Bundesregierung oder ein von ihm entsendeter Staatssekretär oder der Präsident beziehungsweise der Vizepräsident des Rechnungshofes das Wort, so gilt die Debatte aufs neue für eröffnet.
+(7) Der Antrag auf Schluß der Debatte kann, nachdem wenigstens drei zum Wort gemeldete Abgeordnete gesprochen haben, jederzeit, jedoch ohne Unterbrechung eines Redners, gestellt werden und ist vom Obmann ohne Debatte sofort zur Abstimmung zu bringen. Nach Annahme eines solchen Antrages kommen jedoch die eingeschriebenen Redner noch zum Wort. Sind zu diesem Zeitpunkt keine Redner beim Obmann angemeldet, so kann jeder im Ausschuß vertretene Klub (§ 32) noch einen Redner aus seiner Mitte bestimmen. Nimmt nach Schluß der Debatte oder nach Annahme eines Antrages auf Schluß der Debatte ein Mitglied der Bundesregierung oder ein von ihm entsendeter Staatssekretär, der Präsident beziehungsweise der Vizepräsident des Rechnungshofes oder ein Mitglied der Volksanwaltschaft das Wort, so gilt die Debatte aufs neue für eröffnet.
 (8) Abänderungs- und Zusatzanträge können von jedem in der Sitzung stimmberechtigten Abgeordneten gestellt werden; sie sind dem Obmann schriftlich zu übergeben. Den Anträgen kann eine Begründung beigefügt werden. Abgeordnete, die einen Abänderungs- oder Zusatzantrag stellen wollen, können, falls Schluß der Debatte beschlossen wurde, ihren Antrag sogleich nach ausgesprochenem Schlusse dem Obmann übergeben, der ihn dem Ausschuß mitteilt.
 (9) Jeder Beschluß des Ausschusses wird — soweit nicht ausdrücklich anderes bestimmt ist — mit Stimmenmehrheit der anwesenden Ausschußmitglieder gefaßt. Der Obmann übt sein Stimmrecht gleich den anderen Mitgliedern aus. Auf die Ausübung des Stimmrechtes findet § 64 sinngemäß Anwendung. Bei Stimmengleichheit gilt der Antrag als abgelehnt.
 (10) Auf die in den Ausschüssen vorzunehmenden Wahlen sind die Bestimmungen des Abs. 9 sinngemäß anzuwenden. Bei Stimmengleichheit ist zunächst eine zweite Wahl vorzunehmen. Ergibt sich auch nach einem zweiten Wahlgang keine Mehrheit, so entscheidet das Los.
@@ -481,15 +484,14 @@ Kann ein Untersuchungsausschuß innerhalb einer ihm gemäß § 43 gesetzten Fris
 (5) Das Protokoll wird vom Präsidenten und einem Schriftführer unterfertigt. Eine Vervielfältigung findet nicht statt, doch hat der Präsident in der auf die Genehmigung des Protokolls folgenden Sitzung darüber Mitteilung zu machen, ob gegen das Protokoll Einwendungen erhoben wurden beziehungsweise wie er über diese entschieden hat.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40264977","since":"1979-10-01","amended_by":"BGBl. Nr. 302/1979"} -->
+<!-- {"label":"§ 52","id":"NOR12011651","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 52**
+§ 52
 (1) Über die öffentlichen Sitzungen des Nationalrates werden Stenographische Protokolle verfaßt und gedruckt herausgegeben; diese haben die Verhandlungen vollständig wiederzugeben.
 (2) Jeder Redner erhält vor der Drucklegung seiner Ausführungen für einen Zeitraum von längstens 24 Stunden eine Niederschrift der stenographischen Aufzeichnungen zwecks Vornahme stilistischer Korrekturen. Im Zweifelsfall entscheidet der Präsident über deren Zulässigkeit. Werden keine Einwendungen erhoben oder erfolgt keine Rückgabe innerhalb der erwähnten Korrekturfrist, wird die Niederschrift in Druck gelegt.
 (3) Jedes Stenographische Protokoll hat die in der Sitzung beziehungsweise seit der letzten Sitzung eingelangten Verhandlungsgegenstände zu verzeichnen.
 (4) Die im § 21 Abs. 1 und 2 angeführten Verhandlungsgegenstände mit Ausnahme der Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und Abs. 3 erster Satz, der Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des § 10 Abs. 3 und der Mitteilungen von Behörden gemäß § 10 Abs. 5, der Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG, der Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates und der Petitionen werden als Beilagen zu den Stenographischen Protokollen herausgegeben. Dasselbe gilt für die schriftlichen Anfragen und Anfragebeantwortungen sowie die Berichte der Ausschüsse beziehungsweise Minderheitsberichte.
-(5) Die Regierungsvorlagen betreffend das Bundesfinanzgesetz, die Bundesrechnungsabschlüsse und die Berichte des Rechnungshofes dürfen vor Beginn der Beratung im Nationalrat nicht veröffentlicht werden. Als Beginn der Beratung gilt die nach Verteilung dieser Vorlagen erfolgte Mitteilung ihres Einlangens gemäß § 49 Abs. 1 oder 2.
-(6) Wurde von der Vervielfältigung und Verteilung von Verhandlungsgegenständen oder Teilen von solchen Abstand genommen (§ 23 Abs. 2), so ist auch von deren Herausgabe als Beilagen zu den Stenographischen Protokollen abzusehen.
+(5) Wurde von der Vervielfältigung und Verteilung von Verhandlungsgegenständen oder Teilen von solchen Abstand genommen (§ 23 Abs. 2), so ist auch von deren Herausgabe als Beilagen zu den Stenographischen Protokollen abzusehen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12008343","since":"1975-10-01"} -->
@@ -521,13 +523,13 @@ Wird eine Rückverweisung an den Ausschuß beschlossen, so kann der Nationalrat 
 (5) Wird bei der zweiten Lesung eines Gesetzesvorschlages die Spezialdebatte in Teilen abgeführt, so kann die Abstimmung über Entschließungsanträge bereits nach Abstimmung über den jeweils in Verhandlung stehenden Teil der Vorlage erfolgen. Werden Einwendungen erhoben, so entscheidet der Nationalrat ohne Debatte.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40264978","since":"1975-10-01"} -->
+<!-- {"label":"§ 56","id":"NOR12011652","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 56**
+§ 56
 (1) Der Antrag auf Schluß der Debatte kann, nachdem wenigstens zwei zum Wort gemeldete Abgeordnete gesprochen haben, jederzeit, jedoch ohne Unterbrechung eines Redners, gestellt werden und ist vom Präsidenten ohne Debatte sofort zur Abstimmung zu bringen.
 (2) Wird der Antrag auf Schluß der Debatte angenommen, so kommen die eingeschriebenen Redner nicht mehr zum Wort, jedoch kann jeder Klub noch einen Redner melden.
 (3) Abgeordnete, die einen Abänderungs- oder Zusatzantrag stellen wollen, können, falls Schluß der Debatte beschlossen wurde, ihren Antrag sogleich dem Präsidenten übergeben, der ihn mitteilt und in diesem Fall, wenn der Antrag nicht von acht Abgeordneten unterfertigt ist, die Unterstützungsfrage stellt.
-(4) Nach Annahme des Antrages auf Schluß der Debatte dürfen außer den von den Klubs gemäß Abs. 2 gemeldeten Rednern nur der Berichterstatter und bei einem Selbständigen Antrag von Abgeordneten der Antragsteller beziehungsweise einer der Antragsteller das Wort nehmen.
+(4) Nach Annahme des Antrages auf Schluß der Debatte dürfen außer den von den Klubs gemäß Abs. 2 gemeldeten Rednern nur der Berichterstatter (§ 63 Abs. 3) und bei einem Selbständigen Antrag von Abgeordneten der Antragsteller beziehungsweise einer der Antragsteller das Wort nehmen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12008346","since":"1975-10-01"} -->
@@ -553,16 +555,16 @@ Der Nationalrat kann bei einzelnen Verhandlungen für die Debatte und — wenn d
 (3) Auf Vorschlag des Präsidenten oder auf Antrag eines Abgeordneten kann der Nationalrat beschließen, daß eine Debatte stattfindet. In einer solchen Debatte kann der Präsident die Redezeit der Abgeordneten bis auf fünf Minuten beschränken.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40264979","since":"1975-10-01"} -->
+<!-- {"label":"§ 60","id":"NOR12011653","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 60**
+§ 60
 (1) Jene Abgeordneten, die zu einem in der Sitzung zur Verhandlung kommenden Gegenstand zu sprechen wünschen, haben sich bei einem vom Präsidenten zu diesem Zweck bestimmten Bediensteten der Parlamentsdirektion mit der Angabe, ob sie „für“ oder „gegen“ sprechen werden, zu melden. Diese Meldung kann auch durch einen vom Klub hiezu bestimmten Abgeordneten erfolgen. Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 (2) Die gemeldeten Abgeordneten gelangen in der Reihenfolge der Anmeldung zum Worte, wobei der erste „Gegen“-Redner beginnt und sodann zwischen „Für“- und „Gegen“-Rednern abgewechselt wird.
 (3) Bei gleichzeitiger Anmeldung zweier oder mehrerer „Für“-Redner oder zweier oder mehrerer „Gegen“-Redner bestimmt der Präsident die Reihenfolge, in der sie zum Worte kommen, in der Weise, daß die verschiedenen Standpunkte zu einem Verhandlungsgegenstande gebührend zur Geltung kommen sowie auf Klubstärke und Abwechslung zwischen den Rednern verschiedener Klubs Bedacht genommen wird.
 (4) In der ersten Lesung eines Gesetzesvorschlages sowie in der Debatte über den Gegenstand einer dringlichen Anfrage wird, abweichend von den Bestimmungen der Abs. 1 bis 3, zwischen „Für“- und „Gegen“-Rednern nicht unterschieden.
 (5) Jedem Redner steht es frei, seine Wortmeldung zurückzuziehen oder diese an einen anderen Abgeordneten abzutreten; doch darf das Wort einem Redner, welcher über den Gegenstand schon zweimal gesprochen hat, nicht abgetreten werden.
 (6) Wer, zur Rede aufgefordert, nicht anwesend ist, verliert das Wort.
-(7) Wer vom Ausschuß als Berichterstatter für den Nationalrat über einen Verhandlungsgegenstand gewählt wurde (§ 42 Abs. 1) oder einen mündlichen Bericht gemäß § 44 Abs. 4 beziehungsweise § 45 zu erstatten hat, kann in der Debatte über diesen Gegenstand nicht als „Für“- oder „Gegen“-Redner das Wort nehmen.
+(7) Der vom Ausschuß für den Nationalrat gewählte Berichterstatter (§ 42 Abs. 1) kann zu diesem Gegenstand nicht als „Für“- oder „Gegen“-Redner das Wort nehmen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12008349","since":"1975-10-01"} -->
@@ -571,26 +573,26 @@ Der Nationalrat kann bei einzelnen Verhandlungen für die Debatte und — wenn d
 Läßt sich einer der Präsidenten in die Rednerliste eintragen, so übernimmt er in der Regel erst nach Erledigung des Gegenstandes wieder den Vorsitz.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40264980","since":"1975-10-01"} -->
+<!-- {"label":"§ 62","id":"NOR12011654","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 62**
+§ 62
 (1) Die Berichterstatter, Schriftführer und zum Wort gemeldeten Abgeordneten sprechen von den für sie bestimmten Rednerpulten aus. Nur in Angelegenheiten der Geschäftsbehandlung sowie in besonderen Fällen, in denen der Präsident die Erlaubnis hiezu erteilt, sprechen die Abgeordneten von ihren Plätzen aus.
-(2) Die Mitglieder der Bundesregierung sowie der Präsident beziehungsweise der Vizepräsident des Rechnungshofes sprechen, wenn sie sich gemäß § 19 beziehungsweise § 20 zum Wort melden, von der Regierungsbank aus.
+(2) Die Mitglieder der Bundesregierung beziehungsweise der Präsident oder der Vizepräsident des Rechnungshofes sowie die Mitglieder der Volksanwaltschaft sprechen, wenn sie sich gemäß § 19 beziehungsweise § 20 zum Wort melden, von der Regierungsbank aus.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40264981","since":"1975-10-01"} -->
+<!-- {"label":"§ 63","id":"NOR12011655","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 63**
+§ 63
 (1) Kein Abgeordneter darf innerhalb einer Debatte öfter als zweimal sprechen.
-(2) Auf Wortmeldungen von Mitgliedern der Bundesregierung und der von ihnen entsendeten Staatssekretäre sowie des Präsidenten beziehungsweise des Vizepräsidenten des Rechnungshofes finden die Bestimmungen der §§ 19 und 20 Anwendung.
-(3) Liegen keine Wortmeldungen mehr vor, schließt der Präsident die Debatte und erteilt dem Berichterstatter auf dessen Verlangen das Schlußwort. Nimmt nach Schluß der Debatte oder nach Annahme eines Antrages auf Schluß der Debatte (§ 56) ein Mitglied der Bundesregierung oder ein von ihm entsendeter Staatssekretär oder der Präsident beziehungsweise der Vizepräsident des Rechnungshofes das Wort, so gilt die Debatte aufs neue für eröffnet.
+(2) Auf Wortmeldungen von Mitgliedern der Bundesregierung und der von ihnen entsendeten Staatssekretäre beziehungsweise des Präsidenten oder des Vizepräsidenten des Rechnungshofes sowie von Mitgliedern der Volksanwaltschaft finden die Bestimmungen des § 19 beziehungsweise § 20 Anwendung.
+(3) Liegen keine Wortmeldungen mehr vor, schließt der Präsident die Debatte und erteilt dem Berichterstatter auf dessen Verlangen das Schlußwort. Ein Schlußwort steht dem Berichterstatter gemäß § 44 Abs. 4 beziehungsweise § 45 nur zur Richtigstellung von Schreib-, Sprach- und Druckfehlern zu. Nimmt nach Schluß der Debatte oder nach Annahme eines Antrages auf Schluß der Debatte (§ 56) ein Mitglied der Bundesregierung oder ein von ihm entsendeter Staatssekretär, der Präsident beziehungsweise der Vizepräsident des Rechnungshofes oder ein Mitglied der Volksanwaltschaft das Wort, so gilt die Debatte aufs neue für eröffnet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40264982","since":"1975-10-01"} -->
+<!-- {"label":"§ 64","id":"NOR12011656","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
 **§ 64**
 (1) Alle Abgeordneten haben ihr Stimmrecht persönlich auszuüben.
-(2) Die Abgabe der Stimme darf nur durch Bejahung oder Verneinung der Frage ohne Begründung erfolgen.
+(2) Die Abgabe der Stimme hat durch Bejahung oder Verneinung der Frage ohne Begründung zu erfolgen.
 (3) Bei Stimmengleichheit wird die Frage als verneint angesehen.
 
 ## § 65
@@ -606,14 +608,14 @@ Läßt sich einer der Präsidenten in die Rednerliste eintragen, so übernimmt e
 (7) Es steht dem Präsidenten auch frei, sofern er es zur Vereinfachung oder Klarstellung der Abstimmung oder zur Beseitigung unnötiger Abstimmungen für zweckmäßig erachtet, vorerst eine grundsätzliche Frage zur Beschlußfassung zu bringen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40264983","since":"1975-10-01"} -->
+<!-- {"label":"§ 66","id":"NOR12011657","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 66**
+§ 66
 (1) Die Abstimmung findet in der Regel durch Aufstehen und Sitzenbleiben statt.
-(2) Jedem Abgeordneten steht es frei, vor jeder Abstimmung zu verlangen, daß der Präsident die Zahl der „für“ oder „gegen“ die Frage Stimmenden bekanntgibt. Der Präsident kann jedoch nach eigenem Ermessen von vornherein oder wenn ihm das Ergebnis der Abstimmung zweifelhaft erscheint, eine namentliche Abstimmung anordnen.
-(3) Wenn wenigstens 25 Abgeordnete vor Eingang in das Abstimmungsverfahren schriftlich, die Durchführung einer namentlichen Abstimmung verlangen, ist diesem Verlangen ohne weiteres stattzugeben.
-(4) Die namentliche Abstimmung findet durch Abgabe von Stimmzetteln statt, die den Namen des Abgeordneten und die Bezeichnung „Ja“ oder „Nein“ tragen. Diese Stimmzettel sind in zwei verschiedenen Farben hergestellt, je nachdem sie auf „Ja“ oder „Nein“ lauten. Die Abgeordneten werden namentlich aufgerufen, und jeder legt seinen Stimmzettel in eine gemeinsame Urne. Hiebei werden die Stimmenden gezählt. Der Präsident erklärt die Abstimmung für beendet, worauf die damit beauftragten Bediensteten der Parlamentsdirektion unter Aufsicht der Schriftführer die Stimmenzählung vorzunehmen und dem Präsidenten das zahlenmäßige Ergebnis mitzuteilen haben. Stimmt die Zahl der Stimmzettel mit jener der tatsächlich Stimmenden nicht überein, so ist die Abstimmung zu wiederholen. Der Präsident verkündet das Ergebnis der Abstimmung. Die Namen der Abgeordneten sind, je nachdem sie mit „Ja“ oder „Nein“ gestimmt haben, in das Stenographische Protokoll der Sitzung aufzunehmen.
-(5) Sofern nicht eine namentliche Abstimmung verlangt ist, kann auf Vorschlag des Präsidenten oder auf Antrag von 25 Abgeordneten der Nationalrat eine geheime Abstimmung beschließen. Diese findet durch Abgabe von Stimmzetteln statt, die mit „Ja“ oder „Nein“ vorgedruckt sind. Die Abgeordneten werden namentlich aufgerufen. Die Stimmenden werden gezählt, und jeder legt seinen Stimmzettel in eine gemeinsame Urne. Der Präsident erklärt die Abstimmung für beendet, worauf die damit beauftragten Bediensteten der Parlamentsdirektion unter Aufsicht der Schriftführer die Stimmenzählung vorzunehmen und dem Präsidenten das zahlenmäßige Ergebnis mitzuteilen haben. Stimmt die Zahl der Stimmzettel mit jener der tatsächlich Stimmenden nicht überein, so ist die Abstimmung zu wiederholen. Der Präsident verkündet das Ergebnis der Abstimmung.
+(2) Jedem Abgeordneten steht es frei, vor jeder Abstimmung zu verlangen, daß der Präsident die Zahl der „für“ und „gegen“ die Frage Stimmenden bekanntgibt. Der Präsident kann jedoch nach eigenem Ermessen von vornherein oder wenn ihm das Ergebnis der Abstimmung zweifelhaft erscheint, eine namentliche Abstimmung anordnen.
+(3) Wenn wenigstens 25 Abgeordnete vor Eingang in das Abstimmungsverfahren schriftlich die Durchführung einer namentlichen Abstimmung verlangen, ist diesem Verlangen ohne weiteres stattzugeben.
+(4) Bei der namentlichen Abstimmung erfolgt die Stimmenabgabe ausschließlich durch amtliche Stimmzettel, die den Namen des Abgeordneten und die Bezeichnung „Ja“ oder „Nein“ tragen. Diese Stimmzettel sind in zwei verschiedenen Farben hergestellt, je nachdem sie auf „Ja“ oder „Nein“ lauten. Die Abgeordneten werden namentlich aufgerufen, und jeder legt seinen Stimmzettel in eine gemeinsame Urne. Hiebei werden die Stimmenden gezählt. Der Präsident erklärt die Abstimmung für beendet, worauf die damit beauftragten Bediensteten der Parlamentsdirektion unter Aufsicht der Schriftführer die Stimmenzählung vorzunehmen und dem Präsidenten das zahlenmäßige Ergebnis mitzuteilen haben. Stimmt die Zahl der Stimmzettel mit jener der tatsächlich Stimmenden nicht überein, so ist die Abstimmung zu wiederholen, sofern diese Differenz auf die Mehrheitsbildung von Einfluß sein könnte. Der Präsident verkündet das Ergebnis der Abstimmung. Die Namen der Abgeordneten sind — unter Angabe ihres Abstimmungsverhaltens — in das Stenographische Protokoll der Sitzung aufzunehmen.
+(5) Sofern nicht eine namentliche Abstimmung verlangt ist, kann auf Vorschlag des Präsidenten oder auf Antrag von 25 Abgeordneten der Nationalrat eine geheime Abstimmung beschließen. Die Stimmenabgabe erfolgt ausschließlich durch amtliche Stimmzettel, die auf „Ja“ oder „Nein“ lauten. Die Abgeordneten werden namentlich aufgerufen. Die Stimmenden werden gezählt, und jeder legt seinen Stimmzettel in eine gemeinsame Urne. Der Präsident erklärt die Abstimmung für beendet, worauf die damit beauftragten Bediensteten der Parlamentsdirektion unter Aufsicht der Schriftführer die Stimmenzählung vorzunehmen und dem Präsidenten das zahlenmäßige Ergebnis mitzuteilen haben. Stimmt die Zahl der Stimmzettel mit jener der tatsächlich Stimmenden nicht überein, so ist die Abstimmung zu wiederholen, sofern diese Differenz auf die Mehrheitsbildung von Einfluß sein könnte. Der Präsident verkündet das Ergebnis der Abstimmung.
 (6) Wer bei einer Abstimmung nicht anwesend ist, darf nachträglich seine Stimme nicht abgeben.
 
 ## § 67
@@ -632,12 +634,12 @@ Läßt sich einer der Präsidenten in die Rednerliste eintragen, so übernimmt e
 (2) Unbeschadet der Bestimmungen des Abs. 1 ist es keinem in der Sitzung anwesenden Abgeordneten gestattet, sich der Stimme zu enthalten. Dies gilt auch für Abgeordnete, die Mitglieder der Bundesregierung oder Staatssekretäre sind.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40264984","since":"1975-10-01"} -->
+<!-- {"label":"§ 69","id":"NOR12011658","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
 **X. Besondere Bestimmungen über die Behandlung von Gesetzesvorschlägen**
 **§ 69**
 (1) Gesetzesvorschläge gelangen an den Nationalrat entweder als Anträge von Abgeordneten oder als Vorlagen der Bundesregierung. Der Bundesrat kann durch Vermittlung der Bundesregierung Gesetzesanträge im Nationalrat stellen.
-(2) Jeder von 200.000 Stimmberechtigten oder von je der Hälfte der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Bundesregierung dem Nationalrat zur geschäftsordnungsmäßigen Behandlung vorzulegen. Das Volksbegehren muß in Form eines Gesetzentwurfes gestellt werden.
+(2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Hauptwahlbehörde dem Nationalrat zur Behandlung vorzulegen. Das Volksbegehren muß in Form eines Gesetzentwurfes gestellt werden.
 (3) Gesetzesvorschläge gemäß Abs. 1 und 2 mit Ausnahme der Anträge von Abgeordneten werden nur auf Beschluß des Nationalrates in erste Lesung genommen. Ein darauf abzielender Antrag kann entweder vor Eingang in die Tagesordnung der auf die Verteilung der Vorlage folgenden Sitzung oder nach Beendigung der Verhandlungen dieser Sitzung gestellt werden.
 (4) Gesetzesvorschläge von Abgeordneten (Initiativanträge) sind, wenn der Antrag ein diesbezügliches Verlangen enthält, in erste Lesung zu nehmen. Bei der ersten Lesung eines solchen Antrages erhält zunächst der Antragsteller, bei mehreren Antragstellern nur der von ihnen Bezeichnete, das Wort.
 (5) Die erste Lesung hat sich auf die Besprechung der allgemeinen Grundsätze der Vorlage zu beschränken.
@@ -705,17 +707,17 @@ Läßt sich einer der Präsidenten in die Rednerliste eintragen, so übernimmt e
 (3) Anläßlich der Genehmigung des Abschlusses eines Staatsvertrages kann der Nationalrat beschließen, daß dieser Staatsvertrag durch Erlassung von Gesetzen zu erfüllen ist (Art. 50 Abs. 2 B-VG). Weiters kann der Nationalrat beschließen, daß der Staatsvertrag oder einzelne genau bezeichnete Teile desselben nicht im Bundesgesetzblatt, sondern in anderer zweckentsprechender Weise kundzumachen sind (Art. 49 Abs. 2 B-VG).
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40264987","since":"1975-10-01"} -->
+<!-- {"label":"§ 77","id":"NOR12011659","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
 **§ 77**
-(1) Einsprüche des Bundesrates gegen Gesetzesbeschlüsse des Nationalrates werden dem Nationalrat durch Vermittlung des Bundeskanzlers schriftlich mitgeteilt (Art. 42 Abs. 3 B-VG) und vom Präsidenten in der auf die Verteilung nächstfolgenden Sitzung einem Ausschuß zugewiesen. Der Ausschußantrag hat entweder die Wiederholung des ursprünglichen Gesetzesbeschlusses oder einen neuen Gesetzesvorschlag zum Gegenstand.
+(1) Einsprüche des Bundesrates gegen Gesetzesbeschlüsse des Nationalrates werden dem Nationalrat durch den Vorsitzenden des Bundesrates schriftlich mitgeteilt (Art. 42 Abs. 3 B-VG) und vom Präsidenten in der auf die Verteilung nächstfolgenden Sitzung einem Ausschuß zugewiesen. Der Ausschußantrag hat entweder die Wiederholung des ursprünglichen Gesetzesbeschlusses oder einen neuen Gesetzesvorschlag zum Gegenstand.
 (2) Der Vorberatung durch den Ausschuß folgen die Debatte und Abstimmung im Nationalrat. Schlägt der Ausschuß die Wiederholung des ursprünglichen Gesetzesbeschlusses durch den Nationalrat vor, so finden die Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates Anwendung. Richtet sich der Antrag des Ausschusses jedoch auf die Beschlußfassung eines neuen Gesetzes, so tritt der Nationalrat in die zweite Lesung gemäß den Besonderen Bestimmungen über die Behandlung von Gesetzesvorschlägen ein.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40264988","since":"1975-10-01"} -->
+<!-- {"label":"§ 78","id":"NOR12011660","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 78**
-(1) Berichte der Bundesregierung und ihrer Mitglieder sowie Berichte parlamentarischer Delegationen werden vom Präsidenten in der auf die Verteilung nächstfolgenden Sitzung einem Ausschuß zur Vorberatung zugewiesen.
+§ 78
+(1) Berichte der Bundesregierung und ihrer Mitglieder, Berichte der vom Nationalrat oder von Nationalrat und Bundesrat in internationale parlamentarische Organisationen entsendeten Delegierten sowie der an Veranstaltungen der Interparlamentarischen Union teilnehmenden Mitglieder des Nationalrates und des Bundesrates sowie Berichte der Volksanwaltschaft werden vom Präsidenten in der auf die Verteilung nächstfolgenden Sitzung einem Ausschuß zur Vorberatung zugewiesen.
 (2) Der Vorberatung durch den Ausschuß folgen die Debatte und Abstimmung gemäß den Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates.
 
 ## § 79
@@ -737,13 +739,13 @@ Läßt sich einer der Präsidenten in die Rednerliste eintragen, so übernimmt e
 (4) Für den Fall, daß der Ausschuß nicht rechtzeitig Bericht erstattet, hat der Präsident das Auslieferungsbegehren spätestens am vorletzten Tag der achtwöchigen Frist zur Abstimmung zu stellen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40264990","since":"1975-10-01"} -->
+<!-- {"label":"§ 81","id":"NOR12011661","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 81**
-Über Erklärungen von Mitgliedern der Bundesregierung gemäß § 19 Abs. 2 sowie Mitteilungen über die Ernennung von Mitgliedern der Bundesregierung und Staatssekretären (§ 21 Abs. 3) findet sogleich eine Debatte statt, wenn dies von mindestens fünf Abgeordneten schriftlich verlangt wird. Werden Einwendungen gegen den Zeitpunkt erhoben, so entscheidet der Nationalrat. Eine solche Debatte darf jedoch nicht länger als bis an das Ende der nächsten Sitzung aufgeschoben werden.
+§ 81
+Über Erklärungen von Mitgliedern der Bundesregierung sowie Mitteilungen über die Ernennung von Mitgliedern der Bundesregierung und Staatssekretären (§ 21 Abs. 3) findet sogleich eine Debatte statt, wenn dies von mindestens fünf Abgeordneten schriftlich verlangt wird. Werden Einwendungen gegen den Zeitpunkt erhoben, so entscheidet der Nationalrat. Eine solche Debatte darf jedoch nicht länger als bis an das Ende der nächsten Sitzung aufgeschoben werden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40264991","since":"1975-10-01"} -->
+<!-- {"label":"§ 82","id":"NOR12011662","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
 **XII. Beschlüsse und Wahlen**
 **§ 82**
@@ -758,7 +760,7 @@ Läßt sich einer der Präsidenten in die Rednerliste eintragen, so übernimmt e
 - 7. Zu einem Gesetzesbeschluß des Nationalrates betreffend eine der im Art. 14 Abs. 10 und im Art. 14a Abs. 8 B-VG aufgezählten Angelegenheiten ist die Anwesenheit von mindestens der Hälfte der Abgeordneten und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen notwendig. Das gleiche gilt für die Genehmigung des Abschlusses der die im Art. 14 Abs. 10 B-VG aufgezählten Angelegenheiten betreffenden Staatsverträge.
 - 8. Ferner bedarf es einer Mehrheit von zwei Dritteln der anwesenden Abgeordneten in den Fällen des § 44 Abs. 2 und des § 49 Abs. 5 dieses Bundesgesetzes.
 (3) Bei Wahlen sind die Bestimmungen des Abs. 1 sowie des § 87 anzuwenden.
-(4) Verfassungsgesetze oder in einfachen Gesetzen enthaltene Verfassungsbestimmungen sind ausdrücklich als solche zu bezeichnen.
+(4) Verfassungsgesetze und in einfachen Gesetzen enthaltene Verfassungsbestimmungen sowie Grundsatzgesetze und Grundsatzbestimmungen in Bundesgesetzen sind ausdrücklich als solche zu bezeichnen.
 (5) Ebenso sind Staatsverträge oder in Staatsverträgen enthaltene Bestimmungen, durch die Verfassungsrecht geändert oder ergänzt wird, bei der Genehmigung des Abschlusses ausdrücklich als „verfassungsändernd“ zu bezeichnen.
 
 ## § 83
@@ -768,11 +770,11 @@ Läßt sich einer der Präsidenten in die Rednerliste eintragen, so übernimmt e
 Der Präsident des Nationalrates verfügt auf Grund der genehmigten Amtlichen Protokolle (§ 51) die Ausfertigung und Zustellung der vom Nationalrat ausgehenden Beschlüsse.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40264992","since":"1975-10-01"} -->
+<!-- {"label":"§ 84","id":"NOR12011663","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
 **§ 84**
 (1) Jeder Gesetzesbeschluß des Nationalrates ist nach Beendigung des Verfahrens gemäß Art. 42 B-VG, jedoch vor seiner Beurkundung durch den Bundespräsidenten, einer Volksabstimmung zu unterziehen, wenn der Nationalrat es beschließt oder die Mehrheit der Abgeordneten es verlangt.
-(2) Ein Antrag auf Fassung eines diesbezüglichen Beschlusses des Nationalrates ist dem Präsidenten schriftlich zu überreichen und ist, wenn er von mindestens acht Abgeordneten einschließlich des Antragstellers unterstützt ist, unmittelbar in Verhandlung zu ziehen. Die Unterstützung erfolgt, wenn der Antrag nicht von acht Abgeordneten unterfertigt ist, auf die Unterstützungsfrage des Präsidenten durch Erheben von den Sitzen. Ein solcher Antrag kann bereits in der zweiten Lesung gestellt werden und gelangt nach der dritten Lesung zur Abstimmung.
+(2) Ein Antrag auf Fassung eines diesbezüglichen Beschlusses des Nationalrates kann als Antrag eines Ausschusses gemäß § 27 Abs. 3 oder in Form eines Zusatzantrages in der zweiten Lesung des Gesetzesvorschlages gestellt werden. Der Antrag gelangt nach der dritten Lesung zur Abstimmung.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12008362","since":"1975-10-01"} -->
@@ -788,13 +790,13 @@ Eine Teiländerung der Bundesverfassung ist nach Beendigung des Verfahrens gemä
 (2) Die Abgeordneten, die ein Begehren im Sinne des Abs. 1 gestellt haben, haben außerdem einen oder mehrere Bevollmächtigte für ihre Vertretung im Verfahren vor dem Verfassungsgerichtshof zu bezeichnen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40264993","since":"1975-10-01"} -->
+<!-- {"label":"§ 87","id":"NOR12011664","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
-**§ 87**
+§ 87
 (1) Wahlen im Nationalrat bilden einen eigenen Gegenstand der Tagesordnung (§ 50 Abs. 2). Abweichend hievon kann die Wahl eines besonderen Ausschusses zur Vorberatung einer Vorlage vor deren Zuweisung durch den Präsidenten oder in der ersten Lesung eines Gesetzesvorschlages beantragt werden.
 (2) Wahlen werden in der Regel mittels Stimmzettel durchgeführt und durch unbedingte Mehrheit der gültigen Stimmen entschieden. Für die Wahl der Ausschüsse gelten die Bestimmungen der §§ 30, 32 und 33.
 (3) Wahlvorschläge, die dem Präsidenten vor Beginn des Wahlvorganges schriftlich überreicht wurden, sind von diesem dem Nationalrat zur Kenntnis zu bringen, doch sind auch Stimmzettel gültig, die auf einen anderen wählbaren Kandidaten lauten.
-(4) Der Präsident und der Vizepräsident des Rechnungshofes werden auf Vorschlag des Hauptausschusses gewählt.
+(4) Der Präsident und der Vizepräsident des Rechnungshofes, die Mitglieder der Volksanwaltschaft sowie die Vorsitzenden der Beschwerdekommission gemäß § 6 Wehrgesetz werden auf Vorschlag des Hauptausschusses gewählt.
 (5) Wird bei der ersten Wahl keine unbedingte Mehrheit der gültigen Stimmen erzielt, so wird eine zweite Wahl vorgenommen. Ergibt sich auch bei dieser keine unbedingte Stimmenmehrheit, so findet die engere Wahl statt. In diese kommen diejenigen, welche bei der zweiten Wahl die meisten Stimmen erhielten, in der doppelten Anzahl der zu Wählenden. Haben bei der zweiten Wahl mehrere gleich viele Stimmen, so entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so entscheidet ebenfalls das Los.
 (6) Erzielt keiner der eingebrachten Wahlvorschläge bei der ersten oder zweiten Wahl die erforderliche Mehrheit, so können diese zugunsten eines einzigen Wahlvorschlages zurückgezogen werden.
 (7) Liegt nur ein Wahlvorschlag vor, so kann auf Vorschlag des Präsidenten über diesen durch Aufstehen und Sitzenbleiben abgestimmt werden. Erhebt sich jedoch eine Einwendung, so hat es bei der Wahl mittels Stimmzettel zu bleiben. Die Wahl des Präsidenten, des Zweiten und des Dritten Präsidenten ist stets mittels Stimmzettel durchzuführen.
@@ -891,11 +893,11 @@ Der Nationalrat ist befugt, die Geschäftsführung der Bundesregierung zu überp
 (3) Der Präsident gibt das Einlangen der schriftlichen Beantwortung in der nächstfolgenden Sitzung dem Nationalrat bekannt. Er verfügt deren Vervielfältigung und Verteilung an die Abgeordneten unter Bedachtnahme darauf, daß ihnen auch der Text der betreffenden mündlichen Anfrage zur Kenntnis gebracht wird.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40264994","since":"1975-10-01"} -->
+<!-- {"label":"§ 98","id":"NOR12011665","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
 
 **XIV. Enqueten**
 **§ 98**
-(1) Der Hauptausschuß des Nationalrates kann auf Antrag eines seiner Mitglieder die Abhaltung einer parlamentarischen Enquete (Einholung schriftlicher Äußerungen sowie Anhörung von Sachverständigen und anderen Auskunftspersonen) über Angelegenheiten, in denen die Gesetzgebung Bundessache ist, beschließen. Die parlamentarische Enquete dient zur Information der Abgeordneten; es werden keine Beschlüsse gefaßt.
+(1) Der Hauptausschuß des Nationalrates kann auf Antrag eines seiner Mitglieder die Abhaltung einer parlamentarischen Enquete (Einholung schriftlicher Äußerungen sowie Anhörung von Sachverständigen und anderen Auskunftspersonen) über Angelegenheiten, in denen die Gesetzgebung Bundessache ist, beschließen. Bei der Verhandlung über einen solchen Antrag können Abänderungs- und Zusatzanträge von jedem in der Sitzung stimmberechtigten Abgeordneten gestellt werden. Der Hauptausschuß kann einen Beschluß auf Abhaltung einer Enquete jederzeit — unter Einhaltung der im § 42 Abs. 2 genannten Beschlußerfordernisse — abändern. Die parlamentarische Enquete dient zur Information der Abgeordneten; es werden dabei keine Beschlüsse gefaßt.
 (2) Der Antrag auf Abhaltung einer Enquete gemäß Abs. 1 ist dem Präsidenten schriftlich zu überreichen und hat jedenfalls Gegenstand, Teilnehmerkreis und Tag der parlamentarischen Enquete zu enthalten. Als Verhandlungstermine können, wenn es der Umfang des Gegenstandes erfordert, auch mehrere Tage vorgeschlagen werden.
 (3) Verlangt mindestens ein Drittel der Mitglieder des Hauptausschusses in einer Sitzung, daß ein solcher Antrag auf Abhaltung einer Enquete in Verhandlung genommen wird, so hat der Präsident den Antrag auf die Tagesordnung der nächstfolgenden Sitzung des Hauptausschusses zu stellen.
 (4) Die Enquete steht, wenn der Hauptausschuß nicht auf Vorschlag des Präsidenten anderes beschließt, unter dessen Vorsitz. Alle Personen, die berechtigt sind, den Sitzungen der Ausschüsse des Nationalrates beizuwohnen, dürfen als Zuhörer anwesend sein.
