@@ -391,6 +391,32 @@ Abschnitt X
 
 § 30. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
 
+## § 90
+<!-- {"label":"§ 90","id":"NOR12105112","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
+
+**Inkrafttreten**
+§ 90. (1) (Verfassungsbestimmung) § 7 Abs. 6, § 18 Abs. 3 und § 34 Abs. 1 treten mit 1. September 1991 in Kraft.
+(2) Ferner treten in Kraft:
+- 1. die §§ 1 und 2 und § 3 Z 1 bis 11 und 12 lit. a und b mit 1. Jänner 1990,
+- 2. § 3 Z 12 lit. c mit 1. September 1991,
+- 3. § 3 Z 12 lit. d bis i, Z 13 und Z 14, die §§ 4 bis 6, § 7 Abs. 1 bis 5 und die §§ 8 bis 10 mit 1. Jänner 1990,
+- 4. § 11 mit 1. September 1991,
+- 5. die §§ 12 bis 17 und § 18 Abs. 1 und 2 mit 1. Jänner 1990,
+- 6. § 18 Abs. 4 mit 1. September 1991,
+- 7. § 19 mit 1. Jänner 1990,
+- 8. die §§ 20 bis 33, § 34 Abs. 2 bis 5 und die §§ 35 bis 89 mit 1. September 1991.
+(3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem Tag seiner Kundmachung erlassen werden. Sie dürfen jedoch frühestens mit dem 1. Jänner 1990 in Kraft gesetzt werden.
+(4) Abweichend vom Abs. 2
+- 1. sind Aufnahmen als Ersatzkräfte gemäß § 24 Z 1 in der ab 1. September 1991 geltenden Fassung bereits ab 1. Juli 1991 zulässig,
+- 2. ist die Verpflichtung zur Ausschreibung in der Wiener Zeitung, die im § 21 Abs. 1 in der bis zum Ablauf des 31. August 1991 geltenden Fassung enthalten ist, bereits im Juli 1991 nicht mehr anzuwenden.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
+
+**Vollziehung**
+§ 91. (1) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
+(2) Abweichend vom Abs. 1 ist mit der Vollziehung des § 39 Abs. 3 der zuständige Bundesminister im Einvernehmen mit dem Bundesminister betraut, dem die Durchführung der Eignungsprüfung übertragen wird.“
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161504","since":"1990-01-01"} -->
 
