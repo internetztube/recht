@@ -37,7 +37,7 @@ Besoldungsrechtliche Einteilung der Beamten
   - b) Wachebeamte,
   - 7. a) Militärischer Dienst,
   - b) Berufsoffiziere,
-- 8. Beamte der Post- und Telegraphenverwaltung,
+- 8. Beamte des Post- und Fernmeldewesens,
 - 9. Beamte des Krankenpflegedienstes.
 
 ## § 3
@@ -3074,7 +3074,7 @@ und dem für die vertretungsweise ausgeübte Funktion vorgesehenen, insgesamt h�
 <!-- {"label":"§ 106","id":"NOR12111220","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Verwendungszulage, Verwendungsabgeltung und Ergänzungszulage
-§ 106. (1) Dem Beamten der Post- und Telegraphenverwaltung gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd auf einem Arbeitsplatz einer höherwertigen Verwendungsgruppe verwendet wird, ohne in diese ernannt zu sein. Diese Verwendungszulage beträgt - außer im Falle des Abs. 2 - 50 vH des Betrages, um den das Gehalt des Beamten vom Gehalt derselben Gehaltsstufe der höherwertigen Verwendungsgruppe überschritten wird.
+§ 106. (1) Dem Beamten des Post- und Fernmeldewesens gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd auf einem Arbeitsplatz einer höherwertigen Verwendungsgruppe verwendet wird, ohne in diese ernannt zu sein. Diese Verwendungszulage beträgt - außer im Falle des Abs. 2 - 50 vH des Betrages, um den das Gehalt des Beamten vom Gehalt derselben Gehaltsstufe der höherwertigen Verwendungsgruppe überschritten wird.
 (2) Ist für die dauernde Verwendung in der Verwendungsgruppe PT 2 eine niedrigere Dienstzulage als jene, die dem Beamten in der niedrigeren Verwendungsgruppe gebührt, vorgesehen, so beträgt die ruhegenußfähige Verwendungszulage 50 vH des Betrages, der sich aus dem Unterschiedsbetrag zwischen den Gehältern nach Abs. 1 nach Abzug des Unterschiedsbetrages zwischen den Dienstzulagenansprüchen der niedrigeren und der höheren Verwendungsgruppe ergibt.
 (3) Abs. 1 ist auf Beamte, die solche Tätigkeiten oder eine im § 103 Abs. 5 angeführte Tätigkeit mindestens durch 29 aufeinanderfolgende Kalendertage ausüben, ohne in die betreffende Dienstzulagengruppe ernannt zu sein, mit der Maßgabe anzuwenden, daß hiefür anstelle der Verwendungszulage eine nicht ruhegenußfähige Verwendungsabgeltung in derselben Höhe gebührt. Eine in der niedrigeren Verwendungsgruppe gebührende Dienstzulage ist vor Ermittlung des Differenzbetrages dem Gehalt der niedrigeren Verwendungsgruppe zuzuzählen.
 (3a) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 3 zu laufen.
@@ -3313,7 +3313,7 @@ Gehaltsstufe S 2 S 1
 Schilling
 ---------------------------------------------------------------------
 11 54 350 66 737
-6. Beamte der Post- und Telegraphenverwaltung
+6. Beamte des Post- und Fernmeldewesens
 ---------------------------------------------------------------------
 in der Verwendungsgruppe
 in der -------------------------------------------------------------
@@ -3353,9 +3353,9 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12111228","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
-UNTERABSCHNITT C
-Beamte der Post- und Telegraphenverwaltung
-§ 117. Wird ein Beamter gemäß § 249 BDG 1979 in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der Anwendung des § 107 ergibt. § 12b Abs. 3 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 105 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
+**UNTERABSCHNITT C**
+**Beamte des Post- und Fernmeldewesens**
+§ 117. Wird ein Beamter gemäß § 249 BDG 1979 in die Besoldungsgruppe der Beamten des Post- und Fernmeldewesens übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der Anwendung des § 107 ergibt. § 12b Abs. 3 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 105 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12110206","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -4803,14 +4803,12 @@ anzurechnen.
 <!-- {"label":"Art. 15","id":"NOR12161602","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 **Artikel XV**
-**(Verfassungsbestimmung)**
-**Erhöhung von Ruhe- und Versorgungsbezügen und die Bemessung von Versorgungsbezügen**
-**(Anm.: aus BGBl. Nr. 334/1993, zu den §§ 22 und 90 (ab 20. 7. 1994: § 161), BGBl. Nr. 54/1956)**
-- 1. Im Dienstrecht sind die Erhöhungen der Ruhebezüge und der Versorgungsbezüge so zu regeln, daß sie der Aufwertung und der Anpassung der Pensionen in der gesetzlichen Sozialversicherung gleichwertig sind. Zur Herstellung dieser Gleichwertigkeit sind Pensionssicherungsbeiträge festzusetzen.
-- 2. Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist, sofern es sich nicht um eine Erhöhung gemäß Z 1 handelt, dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
-- 3. Es treten in Kraft
-  - a) Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
-  - b) Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
+**(Anm.: aus BGBl. Nr. 656/1983, zu den §§ 82a bis 82e, BGBl. Nr. 54/1956)**
+(1) Durch den Monatsbezug, der für die Besoldungsgruppe der Beamten des Post- und Fernmeldewesens vorgesehen ist, gelten alle Leistungen und Erschwernisse als abgegolten, für die die Beamten der Allgemeinen Verwaltung und in handwerklicher Verwendung, soweit sie der Post und Telekom Austria Aktiengesellschaft (PTA) oder einem Unternehmen, an dem die PTA zumindest mehrheitlich beteiligt ist, zur Dienstleistung zugewiesen sind oder sich im Personalstand der Fernmeldehoheitsverwaltung befinden, Anspruch auf eine oder mehrere der folgenden Nebengebühren haben:
+- 1. Überstundenvergütung, soweit sie allgemein für Amtsvorstände des ausübenden Post- und Fernmeldedienstes vorgesehen ist (Amtsvorstandspauschale),
+- 2. Erschwerniszulage für Omnibuslenker.
+(Anm.: Abs. 2 zu § 12 PG 1965, BGBl. Nr. 340/1965)
+(3) Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 tritt mit 1. Mai 1996 in Kraft.
 
 ## Art. 21
 <!-- {"label":"Art. 21","id":"NOR12161594","since":"1995-01-01"} -->
