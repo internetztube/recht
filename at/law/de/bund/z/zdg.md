@@ -87,15 +87,15 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (4) Weist eine Zivildiensterklärung Mängel auf, ist mit Bescheid festzustellen (§ 5 Abs. 4), daß die Zivildienstpflicht nicht eingetreten ist. Für unvollständige Zivildiensterklärungen (Abs. 3 Z 2) gilt dies nur, wenn der Wehrpflichtige sie nicht innerhalb einer von der Behörde bestimmten Frist vervollständigt hat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12065685","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 6","id":"NOR12067040","since":"1998-01-10","amended_by":"BGBl. I Nr. 29/1998"} -->
 
 § 6. (1) Der Zivildienstpflichtige kann die Zivildiensterklärung widerrufen. Hiezu muß er erklären, daß er die Erfüllung der Wehrpflicht nicht mehr aus den in § 2 Abs. 1 genannten Gründen verweigere. Die Widerrufserklärung ist schriftlich oder mündlich beim Bundesminister für Inneres oder beim Militärkommando einzubringen. Das Recht, die Widerrufserklärung abzugeben, ist zwei Wochen nach Zustellung eines Zuweisungsbescheides sowie nach vollständiger Ableistung des ordentlichen Zivildienstes ausgeschlossen.
 (2) Mit Einbringung einer Widerrufserklärung gemäß Abs. 1 erlischt die Zivildienstpflicht. Der Bundesminister für Inneres hat mit Bescheid festzustellen, ob die Zivildienstpflicht erloschen ist.
 (3) Der Zivildienstrat hat die Zivildienstpflicht aufzuheben, wenn ein Zivildienstpflichtiger
 - 1. wegen einer in § 5a Abs. 1 Z 1 genannten strafbaren Handlung rechtskräftig zu einer Freiheitsstrafe von mehr als sechs Monaten verurteilt worden ist, oder
 - 2. einem Wachkörper des Bundes oder einer Gemeinde angehört, oder
-- 3. dem Verbot, Faustfeuerwaffen zu erwerben oder zu besitzen oder Schußwaffen zu führen, zuwidergehandelt hat.
-Gemäß Z 3 ist die Zivildienstpflicht nicht aufzuheben, wenn der Erwerb oder Besitz einer Faustfeuerwaffe den §§ 25 und 26 des Waffengesetzes 1986 entsprochen hat.
+- 3. dem Verbot, genehmigungspflichtige Waffen zu erwerben oder zu besitzen oder Schußwaffen zu führen, zuwidergehandelt hat.
+Gemäß Z 3 ist die Zivildienstpflicht nicht aufzuheben, wenn der Erwerb oder Besitz einer genehmigungspflichtige Waffe (Anm.: richtig: genehmigungspflichtigen Waffe) den §§ 25 und 26 des Waffengesetzes 1986 entsprochen hat.
 (4) Mit Einbringung einer Widerrufserklärung (Abs. 2) und mit Aufhebung der Zivildienstpflicht (Abs. 3) unterliegt der Betreffende der Wehrpflicht im Sinne des Wehrgesetzes. Der Bundesminister für Inneres hat das Militärkommando davon unverzüglich in Kenntnis zu setzen und ihm gleichzeitig die in § 5 Abs. 3 angeführten Unterlagen zurückzusenden.
 (5) Zeiten des geleisteten ordentlichen Zivildienstes sind in den ordentlichen Präsenzdienst einzurechnen. Vom Wehrpflichtigen gemäß Abs. 4 ist jedoch mindestens ein ordentlicher Präsenzdienst in der Dauer von vier Monaten zu leisten.
 (6) (Verfassungsbestimmung) Das Recht, eine Zivildiensterklärung abzugeben, ruht für die Dauer eines Jahres nach Einbringung einer Widerrufserklärung (Abs. 2) oder nach Aufhebung der Zivildienstpflicht (Abs. 3).
@@ -925,7 +925,7 @@ Nichtbefolgen einer Weisung
 (4) Die mit Rechtsträgern von Einrichtungen abgeschlossenen Verträge verlieren mit Ablauf des 31. Dezember 1998 insoweit ihre Gültigkeit, als sie den Erfordernissen des § 41 Abs. 1 und 3 nicht entsprechen. Neu abzuschließende Verträge haben diesen Erfordernissen bereits ab 1. Jänner 1998 zu entsprechen.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR12065710","since":"1996-12-31","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 76c","id":"NOR12067045","since":"1998-01-10","amended_by":"BGBl. I Nr. 29/1998"} -->
 
 § 76c. (1) (Verfassungsbestimmung) § 1, § 2, § 5 Abs. 5, § 12b Abs. 1 und § 75b in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -937,6 +937,9 @@ Nichtbefolgen einer Weisung
 (8) § 34 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 506/1995 tritt mit 1. Juli 1995 in Kraft.
 (9) (Verfassungsbestimmung) Die §§ 1, 2, 6 Abs. 6, 76a Abs. 1 und 76b Abs. 2 in der Fassung des Bundesgesetzes, BGBl. Nr. 788/1996, treten mit 1. Jänner 1997 in Kraft.
 (10) Die §§ 3 Abs. 2, 4 Abs. 5a, 5 Abs. 1 bis 3, 5a Abs. 1, 3 und 4, 6 Abs. 1, 7 Abs. 2, 8 Abs. 2, 10, 12b Abs. 5, 13 Abs. 4 und 5, 14, 19 Abs. 2, 19a, 23a, 23b, 23c, 25 Abs. 2, 28 Abs. 3, 30, 31 Abs. 1 Z 6a, 33, 39 Abs. 4, 47 Abs. 3 Z 4, 65, 66, 76, 76a Abs. 2, 76b Abs. 1, 76d und 77 Abs. 1 Z 1, 2 und 5a in der Fassung des Bundesgesetzes BGBl. Nr. 788/1996 treten mit 1. Jänner 1997 in Kraft.
+(11) (Verfassungsbestimmung) Die §§ 5 Abs. 5 und 12b Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/1998 treten mit 1. Jänner 1998 in Kraft.
+(12) Die §§ 12b Abs. 2 und 4 bis 8, 41 Abs. 3 sowie 76b Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/1998 treten mit 1. Jänner 1998 in Kraft.
+(13) § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/1998 tritt mit 1. Jänner 1999 in Kraft.
 
 ## § 76d
 <!-- {"label":"§ 76d","id":"NOR12065711","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
@@ -944,20 +947,20 @@ Nichtbefolgen einer Weisung
 § 76d. Durchführungsverordnungen zu Bestimmungen dieses Bundesgesetzes können bereits vor deren Inkrafttreten erlassen werden, treten jedoch frühestens mit diesem Bundesgesetz in Kraft.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12065712","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 77","id":"NOR12067046","since":"1998-01-10","amended_by":"BGBl. I Nr. 29/1998"} -->
 
-§ 77. (1) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
-- 1. des § 10 Abs. 3, § 37a Abs. 3, § 44, § 45, § 47, § 52 Abs. 2 sowie § 54 Abs. 1 die Bundesregierung;
-- 2. des § 5 Abs. 1 bis 3, 4 letzter Halbsatz, § 6 Abs. 5 sowie § 76a Abs. 2 der Bundesminister für Landesverteidigung.
-- 3. des § 5a Abs. 3 Z 1 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Inneres,
-- 4. des § 38 Abs. 4 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Arbeit und Soziales,
-- 5. des § 12a Abs. 1 der Bundesminister für Inneres im Einvernehmen mit dem Bundeskanzler,
-- 5a. des § 12b Abs. 3 und 5 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten.
-- 6. der §§ 5a Abs. 2, 24, 42, 58 bis 60 und 71 der Bundesminister für Justiz.
-- 7. der §§ 33 und 35 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Inneres,
-- 8. des § 55 Abs. 2 der Bundesminister für Arbeit und Soziales oder für öffentliche Wirtschaft und Verkehr, je nach Art der Einrichtung,
-- 9. der §§ 51 Abs. 1 letzter Satz und Abs. 2 zweiter Satz und 57 Abs. 1 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen,
-- 10. des § 72 entweder die Bundesregierung oder der Bundesminister für Finanzen oder der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, je nachdem, auf welche Gebühr oder Abgabe sich diese Bestimmung bezieht, und
+§77. (1) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
+- 1. des §10 Abs.3, §37a Abs.3, §44, §45, §47, §52 Abs.2 sowie §54 Abs.1 die Bundesregierung;
+- 2. des §5 Abs.1 bis 3, 4 letzter Halbsatz, §6 Abs.5 sowie §76a Abs.2 der Bundesminister für Landesverteidigung.
+- 3. des §5a Abs.3 Z1 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Inneres,
+- 4. des §38 Abs.4 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Arbeit und Soziales,
+- 5. des §12a Abs.1 der Bundesminister für Inneres im Einvernehmen mit dem Bundeskanzler,
+- 5a. des §12b Abs.5 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten.
+- 6. der §§5a Abs.2, 24, 42, 58 bis 60 und 71 der Bundesminister für Justiz.
+- 7. der §§33 und 35 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Inneres,
+- 8. des §55 Abs.2 der Bundesminister für Arbeit und Soziales oder für öffentliche Wirtschaft und Verkehr, je nach Art der Einrichtung,
+- 9. der §§51 Abs.1 letzter Satz und Abs.2 zweiter Satz und 57 Abs.1 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen,
+- 10. des §72 entweder die Bundesregierung oder der Bundesminister für Finanzen oder der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, je nachdem, auf welche Gebühr oder Abgabe sich diese Bestimmung bezieht, und
 - 11. der übrigen Bestimmungen der Bundesminister für Inneres
 betraut.
 (2) Mit der Wahrnehmung der dem Bund nach diesem Bundesgesetz als Träger von Privatrechten obliegenden Aufgaben ist der Bundesminister für Inneres betraut.
