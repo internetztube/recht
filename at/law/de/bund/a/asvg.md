@@ -910,6 +910,14 @@ language_status: "official"
 (3) Der Inhalt des Gesamtvertrages ist auch Inhalt des zwischen dem Träger der Krankenversicherung und dem Arzt abzuschließenden Einzelvertrages. Vereinbarungen zwischen dem Träger der Krankenversicherung und dem Arzt im Einzelvertrag sind rechtsunwirksam, insoweit sie gegen den Inhalt eines für den Niederlassungsort des Arztes geltenden Gesamtvertrages verstoßen.
 (4) Für Verträge zwischen den Trägern der Unfall- und Pensionsversicherung und den freiberuflich tätigen Ärzten zum Zwecke der Leistungserbringung (§ 338 Abs. 2 erster Satz) gelten unbeschadet der Bestimmungen des § 343b die Abs. 1 und 3 entsprechend.
 
+## § 343a
+<!-- {"label":"§ 343a","id":"NOR12093882","since":"1984-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+
+**Gesamtvertrag für die Durchführung der Untersuchungen nach den §§ 132a und 132b sowie der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit nach § 132c Abs. 1 Z 1**
+§ 343a. (1) Zwischen dem Hauptverband und der Österreichischen Ärztekammer ist ein für die Vertragsparteien verbindlicher Gesamtvertrag abzuschließen, der die Durchführung der Untersuchungen nach den §§ 132a und 132b sowie der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit nach § 132c Abs. 1 Z 1 regelt und der die Vergütung der ärztlichen Leistungen vorsieht; dieser Gesamtvertrag bedarf der Zustimmung der beteiligten Träger der Krankenversicherung und der beteiligten Ärztekammern.
+(2) Jeder freiberuflich tätige Arzt hat Anspruch auf Abschluß eines Einzelvertrages im Sinne des Gesamtvertrages nach Abs. 1. Der Krankenversicherungsträger kann nach Maßgabe des § 343 Abs. 1 den Abschluß dieses Einzelvertrages davon abhängig machen, daß der Arzt auch einen Vertrag im Sinne des § 343 abschließt. Lehnt der Arzt einen solchen Vertragsabschluß ab, so erlischt sein Anspruch. Der Anspruch erlischt ferner, wenn der Einzelvertrag oder ein nach § 343 abgeschlossener Einzelvertrag wirksam gekündigt wurde, gemäß § 343 Abs. 2 ohne Kündigung erloschen oder gemäß § 343 Abs. 3 aufgelöst worden ist.
+(3) Im übrigen gelten die Bestimmungen der §§ 338 bis 351 sinngemäß, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist.
+
 ## § 348
 <!-- {"label":"§ 348","id":"NOR12093889","since":"1956-01-01"} -->
 
@@ -1906,7 +1914,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (6) Anträge auf Gewährung von Zweckzuschüssen für die Errichtung und Erweiterung von im § 447c Abs. 1 lit. d des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 56 lit. c genannten Einrichtungen, für welche der Hauptverband der österreichischen Sozialversicherungsträger in den Jahren 1973 und 1974 die Zustimmung gemäß § 31 Abs. 6 des Allgemeinen Sozialversicherungsgesetzes erteilt hat, können bis zum 30. Juni 1975 gestellt werden.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161045","since":"1974-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161078","since":"1984-01-01"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
@@ -1920,7 +1928,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 „(3) Die Bestimmungen des Art. I Z. 32 treten mit einem durch Verordnung des Bundesministers für soziale Verwaltung zu bestimmenden Zeitpunkt in Kraft. Dieser Zeitpunkt ist mit dem Beginn des Beitragsjahres als gegeben anzusehen, in dem nach der vom Bundesministerium für soziale Verwaltung dem Beirat für die Renten- und Pensionsanpassung gemäß § 108e Abs. 12 des Allgemeinen Sozialversicherungsgesetzes vorzulegenden Berechnung über die voraussichtliche Gebarung der Träger der Pensionsversicherung der Aufwand der Pensionsversicherungsanstalt der Angestellten – ausgenommen die Aufwendungen für die Ausgleichszulagen und die Wohnungsbeihilfen – die Einnahmen – ausgenommen den Bundesbeitrag, die Ersätze für Ausgleichszulagen und Wohnungsbeihilfen – übersteigen wird.“
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161022","since":"1968-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161079","since":"1984-01-01"} -->
 
 **Artikel IV**
 **Schlußbestimmungen**
@@ -1933,7 +1941,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (6) Die Bestimmungen des Abs. 5 sind auf Antrag auch anzuwenden, wenn der Stichtag vor dem 1. Jänner 1968 liegt. In diesen Fällen gebührt der Zuschlag ab 1. Jänner 1968, wenn der Antrag bis 31. Dezember 1968 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161023","since":"1968-01-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12161080","since":"1984-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
 
 **Artikel V**
 **Wirksamkeitsbeginn**
@@ -1949,7 +1957,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (6) Die Bestimmungen des § 447b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 70 dieses Bundesgesetzes treten am 1. Jänner 1968 mit der Maßgabe in Kraft, daß im Geschäftsjahr 1968 Anspruch auf Zuschüsse besteht, wenn die Voraussetzungen hiefür im Geschäftsjahr 1967 erfüllt waren; sie treten mit 31. Dezember 1970 außer Kraft.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161076","since":"1983-01-01","amended_by":"BGBl. Nr. 384/1983"} -->
+<!-- {"label":"Art. 6","id":"NOR12161081","since":"1984-01-01"} -->
 
 **Artikel VI**
 **Übergangsbestimmungen**
@@ -1974,7 +1982,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 - „b) durch einen Beitrag aus Mitteln des Ausgleichsfonds für Familienbeihilfen zum Karenzurlaubsgeld in der Höhe von 50 vH des Gesamtaufwandes (Barleistung einschließlich der hierauf entfallenden Krankenversicherungsbeiträge) für Karenzurlaubsgeld,“.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12161066","since":"1980-01-01"} -->
+<!-- {"label":"Art. 8","id":"NOR12161074","since":"1984-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
 
 **Artikel VIII**
 **Inkrafttreten**
