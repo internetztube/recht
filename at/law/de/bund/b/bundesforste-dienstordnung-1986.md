@@ -1120,12 +1120,9 @@ keinen Anspruch auf Bezüge hat, ist kein Beitrag zu entrichten.
 (2) Ein Verzicht auf Ansprüche nach diesem Abschnitt nach Anfall von Leistungen bewirkt nicht die Wiedererlangung des Anspruches auf eine Abfertigung nach § 67.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR12107221","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
+<!-- {"label":"§ 82a","id":"NOR12112015","since":"1996-06-01"} -->
 
-Pensionssicherungsbeitrag
-§ 82a. Die Bestimmungen über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages gemäß den §§ 13a bis 13d des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind auf die nach § 74 gebührenden Zuschüsse mit folgenden Maßgaben anzuwenden:
-- 1. An die Stelle des Ausdrucks ,der monatlich wiederkehrenden Geldleistungen' tritt der Ausdruck ,der Zuschüsse'.
-- 2. An die Stelle des Ausdrucks ,Höhe des Pensionsbeitrages gemäß § 22 des Gehaltsgesetzes 1956,' tritt der Ausdruck ,Höhe des monatlichen Beitrages gemäß § 81 Abs. 3, der für Teile der Beitragsgrundlage zu entrichten ist, die die jeweilige Höchstbeitragsgrundlage in der gesetzlichen Pensionsversicherung überschreiten'.
+§ 82a. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965 sind auf die nach § 74 gebührenden Zuschüsse mit der Maßgabe anzuwenden, daß an die Stelle des Ausdrucks „monatlich wiederkehrende Leistungen“ der Ausdruck „Zuschüsse“ tritt.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12102153","since":"1986-06-12"} -->
@@ -1454,17 +1451,13 @@ wieder in Kraft.
 (4) (Anm.: Vollziehungsklausel)
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12161564","since":"1993-05-27"} -->
+<!-- {"label":"Art. 15","id":"NOR12161603","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Artikel XV**
 **(Verfassungsbestimmung)**
-**Erhöhung von Ruhe- und Versorgungsbezügen und die Bemessung von Versorgungsbezügen**
+**Bemessung von Versorgungsbezügen**
 **(Anm.: aus BGBl. Nr. 334/1993, zu den §§ 77, 81, 82a, und 95d, BGBl. Nr. 298/1986)**
-- 1. Im Dienstrecht sind die Erhöhungen der Ruhebezüge und der Versorgungsbezüge so zu regeln, daß sie der Aufwertung und der Anpassung der Pensionen in der gesetzlichen Sozialversicherung gleichwertig sind. Zur Herstellung dieser Gleichwertigkeit sind Pensionssicherungsbeiträge festzusetzen.
-- 2. Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist, sofern es sich nicht um eine Erhöhung gemäß Z 1 handelt, dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
-- 3. Es treten in Kraft
-  - a) Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
-  - b) Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
+Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161532","since":"1990-07-01"} -->
