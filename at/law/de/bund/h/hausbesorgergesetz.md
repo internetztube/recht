@@ -265,3 +265,16 @@ Dienstverhinderung
 § 30. (1) Dieses Bundesgesetz ist, mit Ausnahme der Bestimmung über die Mindestzahl der Räume (§ 13 Abs. 1), aus denen die Dienstwohnung des Hausbesorgers zu bestehen hat, auch auf Dienstverträge anzuwenden, die am Tage seines Inkrafttretens schon bestehen.
 (2) Die Bestimmung über die Mindestgröße und Mindestausstattung der Dienstwohnung (§ 13 Abs. 1) findet Anwendung auf Gebäude, für die die Baubewilligung nach Inkrafttreten dieses Bundesgesetzes erteilt wird.
 (3) Dienstwohnungen in Gebäuden, für die die Baubewilligung nach dem Inkrafttreten des Bundesgesetzes vom 23. Jänner 1957, BGBl. Nr. 27, das ist der 1. April 1957, erteilt wurden, oder Dienstwohnungen in Gebäuden, in denen nach diesem Zeitpunkt ein Hausbesorgerposten neu geschaffen wurde, haben aus mindestens einem Wohn- und einem Kochraum zu bestehen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12096169","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->
+
+Schlußbestimmungen
+§ 31. (1) Dieses Bundesgesetz tritt am 1. Juli 1970 in Kraft.
+(1a) Die §§ 14b Abs. 1 und 17 Abs. 3, in der Fassung des BGBl. Nr. 833/1992, treten mit 1. Jänner 1993 in Kraft.
+(2) Verordnungen zu diesem Bundesgesetz können vor dem im Abs. 1 bezeichneten Zeitpunkt erlassen werden; sie treten frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
+(3) Mit Inkrafttreten dieses Bundesgesetzes verlieren insbesondere ihre Wirksamkeit:
+- a) die Hausbesorgerordnung 1957, BGBl. Nr. 154,
+- b) das Bundesgesetz vom 16. Dezember 1964, BGBl. Nr. 308, mit dem die Hausbesorgerordnung 1957 neuerlich abgeändert wird, und
+- c) die auf Grund des § 7 Abs. 2 bis 5 und des § 24 Abs. 2 der Hausbesorgerordnung 1957 erlassenen Verordnungen der Landeshauptleute.
+(4) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 22 und 23 mit Ausnahme des Abs. 5 erster Satz und § 24 Abs. 4 der Bundesminister für Justiz, im übrigen der Bundesminister für soziale Verwaltung betraut.
