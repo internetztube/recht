@@ -308,8 +308,8 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 
 **Beitragssatz**
 § 14f. (1) Für die Dauer der Versicherung in der Krankenversicherung haben die Versicherten
-- 1. gemäß den §§ 14a Abs. 1 Z 1 sowie 14b Abs. 1 und Abs. 3 als Beitrag 8,6%,
-- 2. gemäß den §§ 14a Abs. 1 Z 2 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 8,6%, in allen übrigen Fällen 6,3% und
+- 1. gemäß den §§ 14a Abs. 1 Z 1 sowie 14b Abs. 1 und Abs. 3 als Beitrag 8,4%,
+- 2. gemäß den §§ 14a Abs. 1 Z 2 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 8,4%, in allen übrigen Fällen 6,3% und
 - 3. gemäß § 14a Abs 2 als Beitrag 6,3%
 der Beitragsgrundlage zu leisten.
 (2) In den Fällen des Abs. 1 ist § 27a anzuwenden.
@@ -567,7 +567,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 
 **Beitrag des Bundes ab 1. Jänner 1998**
 § 34. (1) In der Pensionsversicherung nach diesem Bundesgesetz hat der Bund dem Versicherungsträger aus dem Steueraufkommen der gemäß § 2 Abs. 1 Z 1 bis 3 Pflichtversicherten für jedes Geschäftsjahr einen Betrag in der Höhe der für dieses Jahr fällig gewordenen Beiträge zur Pensionsversicherung gemäß § 27 Abs. 1 Z 2 zu überweisen.
-(2) Über den Betrag gemäß Abs. 1 hinaus leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag gemäß Abs. 2 und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
+(2) Über den Betrag gemäß Abs. 1 hinaus leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen, der Wertausgleich und die Leistungen für Kriegsgefangene nach dem Kriegsgefangenenentschädigungsgesetz, BGBl. I Nr. 142/2000, und bei den Erträgen der Bundesbeitrag sowie die Ersätze für Ausgleichszulagen, für den Wertausgleich und für die Leistungen für Kriegsgefangene nach dem Kriegsgefangenenentschädigungsgesetz außer Betracht zu lassen.
 (3) Der dem Versicherungsträger als Träger der Pensionsversicherung gemäß Abs. 1 und 2 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
 ## § 34a
