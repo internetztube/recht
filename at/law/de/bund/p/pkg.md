@@ -385,7 +385,7 @@ so hat er diese Tatsachen mit den erforderlichen Erläuterungen dem Bundesminist
 (4) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12090198","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 23","id":"NOR40020989","since":"2001-09-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Bewertungsregeln**
 § 23. (1) Die den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
@@ -395,7 +395,7 @@ so hat er diese Tatsachen mit den erforderlichen Erläuterungen dem Bundesminist
 - 4. Anteilsscheine von Kapitalanlagefonds sind mit dem Rückgabepreis im Sinne des § 10 Abs. 2 InvFG 1993 oder vergleichbarer Regelungen in den OECD-Mitgliedstaaten anzusetzen;
 - 5. andere Sachwerte, insbesondere Liegenschaften, sind mit dem Verkehrswert anzusetzen; die Feststellung der Verkehrswerte ist mindestens alle drei Jahre durch geeignete Prüfer vorzunehmen;
 insbesondere Auf- und Abwertungen sind zu begründen;
-- 6. commercial papers sind mit dem Marktwert zu bewerten; existiert für einen Vertrag kein liquider Markt, so kann als Marktwert jener rechnerische Wert herangezogen werden, der sich aus der Zugrundelegung von Marktbedingungen ergibt.
+- 6. commercial papers und in den Z 1 bis 5 nicht angeführte Vermögenswerte sind mit dem Marktwert zu bewerten; existiert für einen Vermögenswert kein liquider Markt, so kann als Marktwert jener rechnerische Wert herangezogen werden, der sich aus der Zugrundelegung von Marktbedingungen ergibt.
 (2) Bei Ermittlung des Gesamtwertes der den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte zum Abschlußstichtag sind erkennbare Risiken und drohende Verluste, die in dem Geschäftsjahr oder in einem früheren Geschäftsjahr entstanden sind, zu berücksichtigen, selbst wenn diese Umstände erst zwischen dem Abschlußstichtag und dem Tag der Aufstellung des Jahresabschlusses bekanntgeworden sind. Notwendige Wertberichtigungen sind bei der Bewertung der einzelnen Vermögensgegenstände selbst zu berücksichtigen.
 
 ## § 24
@@ -440,7 +440,7 @@ eine zusätzliche Zuweisung zur Schwankungsrückstellung zu beschließen.
 Abweichend von Z 1 kann bei unbeschränkter Nachschusspflicht des Arbeitgebers und globaler Führung der Schwankungsrückstellung für alle Anwartschafts- und Leistungsberechtigten dieses Arbeitgebers auch für Anwartschaftsberechtigte Z 2 angewendet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40010120","since":"2000-09-01","amended_by":"BGBl. I Nr. 73/2000"} -->
+<!-- {"label":"§ 25","id":"NOR40020991","since":"2001-09-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens darf nur in folgenden Vermögensgegenständen erfolgen:
@@ -482,7 +482,10 @@ erfolgen;
   - b) auf inländische Währung lauten,
   - c) eine Laufzeit von maximal einem Jahr haben und
   - d) ihr Handel im Interbankenmarkt vorgesehen ist;
-- 12. abweichend von Z 1 dürfen Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 1 oder 2, die von Unternehmen mit Sitz im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD begeben werden, bis höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens erworben werden, wenn deren Wert jederzeit oder zumindest in den in § 7 Abs. 3 InvFG 1993 vorgesehenen Zeitabständen genau bestimmt werden kann;
+- 12. abweichend von Z 1 dürfen von Unternehmen mit Sitz im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD begebene Veranlagungen
+  - a) in Vermögenswerten, die in Abs. 1 Z 1 oder 2 nicht angeführt sind, bis höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens erworben werden,
+  - b) in Vermögenswerten gemäß Abs. 1 Z 1 oder 2 zusammen mit Veranlagungen gemäß lit. a bis höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens erworben werden,
+wenn deren Wert jederzeit oder zumindest in den in § 7 Abs. 3 InvFG 1993 vorgesehenen Zeitabständen genau bestimmt werden kann; auf Euro lautende Veranlagungen gemäß lit. a sind der Grenze des Abs. 2 Z 3 und auf ausländische Währung lautende Veranlagungen gemäß lit. a sind der Grenze des Abs. 2 Z 5 lit. a zuzurechnen;
 - 13. Veranlagungen in Indexzertifikate dürfen nur erfolgen, wenn sie von einem Kreditinstitut, Finanzinstitut oder einer Wertpapierfirma mit Sitz oder Hauptverwaltung in einem Zone-A-Staat (§ 2 Abs. 18 BWG) ausgestellt werden.
 (3) Veranlagungen in Anteilscheinen von Kapitalanlagefonds sind insoweit zulässig, als
 - 1. das der Veranlagungs- und Risikogemeinschaft zugeordnete Vermögen insgesamt bei Hinzurechnung der im Kapitalanlagefonds enthaltenen, durchgerechneten anteiligen Vermögenswerte den Bestimmungen der Abs. 1 und 2 entspricht,
