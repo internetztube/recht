@@ -346,8 +346,8 @@ Beurkundung, Gegenzeichnung
 
 **Artikel 35**
 **Kundmachung und Inkrafttreten**
-(1) Gesetzesbeschlüsse, Staatsverträge und Vereinbarungen gemäß Artikel 82 sowie Verordnungen der Landesregierung und des Landeshauptmannes sind im “Landesgesetzblatt für das Burgenland” zu verlautbaren. Bei Anlagen zu Verordnungen kann, wenn auf Grund ihres Umfanges oder ihrer technischen Gestaltung ein nicht vertretbarer Aufwand entstünde, gesetzlich eine andere Art der Verlautbarung bestimmt werden.
-(2) Die verbindliche Kraft von Landesgesetzen, Staatsverträgen und Vereinbarungen gemäß Artikel 82 sowie Verordnungen der Landesregierung und des Landeshauptmannes beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Landesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt wird, auf das gesamte Landesgebiet. Im Fall außerordentlicher Verhältnisse, in denen eine Verlautbarung von Verordnungen der Landesregierung oder des Landeshauptmannes im Landesgesetzblatt nicht rasch genug möglich ist, kann gesetzlich neben der Verlautbarung im Landesgesetzblatt auch eine andere Art der Verlautbarung bestimmt werden, wobei deren verbindliche Kraft mit dieser Verlautbarung beginnt.
+(1) Gesetzesbeschlüsse, Staatsverträge und Vereinbarungen gemäß Artikel 80 sowie Verordnungen der Landesregierung und des Landeshauptmannes sind im “Landesgesetzblatt für das Burgenland” zu verlautbaren. Bei Anlagen zu Verordnungen kann, wenn auf Grund ihres Umfanges oder ihrer technischen Gestaltung ein nicht vertretbarer Aufwand entstünde, gesetzlich eine andere Art der Verlautbarung bestimmt werden.
+(2) Die verbindliche Kraft von Landesgesetzen, Staatsverträgen und Vereinbarungen gemäß Artikel 80 sowie Verordnungen der Landesregierung und des Landeshauptmannes beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Landesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt wird, auf das gesamte Landesgebiet. Im Fall außerordentlicher Verhältnisse, in denen eine Verlautbarung von Verordnungen der Landesregierung oder des Landeshauptmannes im Landesgesetzblatt nicht rasch genug möglich ist, kann gesetzlich neben der Verlautbarung im Landesgesetzblatt auch eine andere Art der Verlautbarung bestimmt werden, wobei deren verbindliche Kraft mit dieser Verlautbarung beginnt.
 (3) Die Landesregierung wird ermächtigt, Rechtsvorschriften, die als Landesverfassungsgesetze oder Landesgesetze in Geltung stehen, in ihrer durch spätere Vorschriften ergänzten oder abgeänderten Fassung durch Kundmachung im Landesgesetzblatt mit rechtsverbindlicher Wirkung neu zu verlautbaren.
 (4) Die Berichtigung von Druckfehlern in den Verlautbarungen des Landesgesetzblattes obliegt dem Landeshauptmann.
 (5) Die näheren Bestimmungen über Verlautbarungen sind durch Landesgesetz zu treffen.
@@ -433,7 +433,7 @@ Landesausschüsse
 
 Artikel 42b
 Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit
-(1) Dem Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit obliegt insbesondere die Besorgung von Aufgaben, die der Landtag gemäß Artikel 84a in Angelegenheiten der europäischen Integration wahrzunehmen hat.
+(1) Dem Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit obliegt insbesondere die Besorgung von Aufgaben, die der Landtag gemäß Artikel 83 in Angelegenheiten der europäischen Integration wahrzunehmen hat.
 (2) Der Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit besteht aus dem Obmann, dem Obmann-Stellvertreter und der vom Landtag zu bestimmenden Zahl von weiteren Mitgliedern. Alle Mitglieder des Ausschusses werden vom Landtag aus seiner Mitte nach dem Grundsatz der Verhältniswahl gewählt, wobei jedoch unter Bedachtnahme auf diesen Grundsatz dem Ausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß. Sollte eine Partei einen ihr zustehenden Wahlvorschlag nicht erstatten, hindert dies nicht die Aufnahme der Tätigkeit des Ausschusses, sofern mindestens zwei Drittel der Ausschußmitglieder gewählt worden sind.
 (3) Für den Obmann, den Obmann-Stellvertreter sowie jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Ausschuß wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
 (4) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
@@ -474,10 +474,10 @@ Jedes Mitglied des Landtages hat das Recht, an die Mitglieder der Landesregierun
 ## Art. 46
 <!-- {"label":"Art. 46","id":"LBG40002481","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
-Artikel 46
-Entschließungen und Einsetzung von Untersuchungsausschüssen
+**Artikel 46**
+**Entschließungen und Einsetzung von Untersuchungsausschüssen**
 (1) Der Landtag ist befugt, seinen Wünschen über die Ausübung der Vollziehung in Entschließungen Ausdruck zu geben und Untersuchungsausschüsse einzusetzen.
-(2) Alle öffentlichen Ämter sowie Unternehmungen, Anstalten, Stiftungen und Fonds, die der Kontrolle des Kontrollausschusses (Artikel 74 Absatz 1) unterliegen, sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen in angemessener Frist Folge zu leisten und auf Verlangen ihre Akten vorzulegen.
+(2) Alle Rechtsträger, die der Kontrolle des Landes-Rechnungshofs unterliegen, sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen in angemessener Frist Folge zu leisten und auf Verlangen ihre Akten vorzulegen.
 (3) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 47
@@ -690,7 +690,7 @@ Der Landeshauptmann wird durch den Landeshauptmann-Stellvertreter vertreten.
 **Bürgerinitiative und Bürgerbegutachtung**
 (1) Jeder Landesbürger hat das Recht, in allen Angelegenheiten, die von Organen des Landes wahrzunehmen sind, die Vornahme einer bestimmten, den Aufgabenbereich einer Gemeinde übersteigenden Maßnahme durch die Landesregierung zu beantragen.
 (2) Eine Initiative muß von der Landesregierung einer Beratung und Beschlußfassung unterzogen werden, wenn sie von mindestens 25 von Hundert zum Landtag wahlberechtigten Bürgern, die in einer Gemeinde, für die die Initiative von unmittelbarer Bedeutung ist, ihren Wohnsitz haben, unterstützt wird. Der Beschluß der Landesregierung ist kundzumachen.
-(3) In dem die Organisation der Gemeindeverwaltung regelnden Gesetz (Artikel 88) ist vorzusehen, daß das Recht der Bürgerinitiative auch insofern gewährleistet ist, als es Maßnahmen betrifft, die den Aufgabenbereich einer Gemeinde berühren.
+(3) In dem die Organisation der Gemeindeverwaltung regelnden Gesetz (Artikel 87) ist vorzusehen, daß das Recht der Bürgerinitiative auch insofern gewährleistet ist, als es Maßnahmen betrifft, die den Aufgabenbereich einer Gemeinde berühren.
 (4) Gesetzesvorschläge der Landesregierung von grundsätzlicher Bedeutung sollen der Öffentlichkeit in geeigneter Weise bekanntgegeben werden. Jeder Landesbürger hat das Recht, innerhalb von sechs Wochen nach Bekanntgabe eine Stellungnahme zu dem Gesetzesvorschlag abzugeben.
 (5) Verwaltungsrechtliche Vorschriften werden nicht berührt.
 (6) Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
@@ -741,9 +741,25 @@ Die Zuständigkeit der bundesgesetzlich eingerichteten Volksanwaltschaft erstrec
 
 **E. GEBARUNGSKONTROLLE**
 **Artikel 74**
-**Gegenstand der Kontrolle**
-(1) Die gesamte Gebarungskontrolle des Landes sowie der der Landesregierung unterstellten öffentlichen Ämter, Anstalten, Stiftungen und Fonds besorgt laufend, jedoch ohne Einflußnahme auf die Verwaltungstätigkeit der Landesregierung, ein Kontrollausschuß. Unternehmungen, die das Land allein betreibt oder an denen ihm die finanziellen Anteile zu mehr als 50 von Hundert zustehen, unterliegen der Überprüfung wie die übrige Gebarung des Landes. Das gilt auch für Unternehmungen, an denen, außer dem Land, Gemeinden oder Gemeindeverbände zu insgesamt mehr als 50 von Hundert finanziell beteiligt sind. Der Kontrolle unterliegt auch die Gebarung jener Unternehmungen, an denen das Land bis zu 50 von Hundert finanziell beteiligt ist oder für die es eine Ausfallshaftung trägt, für den Bereich der Beteiligung oder der Haftung, sofern sich die Unternehmungen der Kontrolle unterworfen haben.
-(2) Die Finanzkontrolle hat sich nicht nur auf den Rechnungsabschluß und dessen ziffernmäßige Richtigkeit und darauf zu beschränken, ob die Gebarung und die Rechnungsergebnisse in Übereinstimmung mit den bestehenden Vorschriften stehen, sondern hat auch die Zweckmäßigkeit, Sparsamkeit und Wirtschaftlichkeit der gesamten Gebarung zu überprüfen.
+**Aufgaben des Landes-Rechnungshofs**
+(1) Der Burgenländische Landes-Rechnungshof ist zur Unterstützung des Landtages bei der dem Landtag obliegenden Gebarungskontrolle des Landes berufen. Der Landes-Rechnungshof ist (unbeschadet des Absatz 3) ein Organ des Landtages und als solches bei Erfüllung der ihm zukommenden Aufgaben an keine Weisungen von Organen der staatlichen Verwaltung gebunden und nur dem Landtag verantwortlich.
+(2) Der Landes-Rechnungshof hat folgende Aufgaben:
+- 1. die Prüfung der Gebarung des Landes;
+- 2. die Prüfung der Gebarung
+  - a) der der Landesregierung unterstellten öffentlichen Ämter sowie
+  - b) der Anstalten, Stiftungen und Fonds, die von Organen des Landes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Landes bestellt sind;
+- 3. die Prüfung der Gebarung von Unternehmungen, die das Land allein betreibt oder an denen ihm die finanziellen Anteile zu mehr als 25 % zustehen. Einer solchen finanziellen Beteiligung ist die Beherrschung von Unternehmungen durch andere finanzielle oder sonstige Maßnahmen gleichzuhalten. Die Zuständigkeit des Landes-Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die vorangeführten Voraussetzungen zutreffen, wobei dieses Beteiligungsverhältnis jeweils von einer Stufe zur nächsten zu prüfen ist;
+- 4. die Prüfung der Gebarung von nicht unter Z 3 fallenden Unternehmungen, an denen eine zusammengerechnete Beteiligung des Landes einerseits und burgenländischer Gemeinden und/oder burgenländischer Gemeindeverbände andererseits zu mehr als 25 % vorliegt. Einer solchen finanziellen Beteiligung ist die Beherrschung von Unternehmungen durch andere finanzielle oder sonstige Maßnahmen gleichzuhalten. Die Zuständigkeit des Landes-Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die vorangeführten
+Voraussetzungen zutreffen, wobei dieses Beteiligungsverhältnis jeweils von einer Stufe zur nächsten zu prüfen ist;
+- 5. die Prüfung der widmungsgemäßen Verwendung und der Wirksamkeit der vom Land gewährten finanziellen
+Förderungen, einschließlich der vom Land übernommenen Haftungen für den Bereich der Haftung;
+- 6. die Erstellung von - für die Aufsichtsbehörde nicht verbindlichen - Gutachten über die Gebarung der Gemeinden und Gemeindeverbände über Auftrag der Landesregierung nach Maßgabe des Absatz 3;
+- 7. die Mitwirkung an der Beurteilung der finanziellen Auswirkungen von Gesetzesvorhaben des Landes auf Ersuchen des Landtages oder eines seiner Ausschüsse;
+- 8. die Mitwirkung an der gemeinschaftsrechtlichen Finanzkontrolle.
+(3) Bei der Erfüllung von Aufträgen gemäß Absatz 2 Z 6 gilt der Landes-Rechnungshof als eine dem Amt der Landesregierung einbezogene Einrichtung zur Erstellung von Gutachten über die Gebarung der genannten Rechtsträger für die Ausübung der Aufsicht nach den gemeinderechtlichen Vorschriften und ist nicht Organ des Landtages gemäß Absatz 1. Die Landesregierung hat den Präsidenten des Landtages von solchen Prüfungsaufträgen in Kenntnis zu setzen. Der Landes-Rechnungshof ist bei Erstellung von Gutachten gemäß Absatz 2 Z 6 unabhängig und an keine Weisungen gebunden.
+(4) Weitere Aufgaben können dem Landes-Rechnungshof nur mit Landesgesetz übertragen werden.
+(5) Der Landes-Rechnungshof hat - unbeschadet einer allfälligen Einschränkung des Umfangs der Prüfung aufgrund eines Verlangens gemäß Artikel 74a Absatz 1 Z 1 bis 7 - die ihm obliegenden Prüfungs- und Begutachtungsaufgaben dahingehend auszuüben, ob und allenfalls inwieweit die betreffende Gebarung ziffernmäßig richtig ist, mit den bestehenden Rechtsvorschriften übereinstimmt sowie den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit entspricht.
+(6) Entstehen zwischen dem Landes-Rechnungshof und einem seiner Prüfungsbefugnis unterliegenden Rechtsträger Meinungsverschiedenheiten über die Auslegung der Bestimmungen, die die Zuständigkeit des Landes-Rechnungshofes regeln, so entscheidet darüber auf Antrag der Landesregierung oder des Landes-Rechnungshofes der Verfassungsgerichtshof.
 
 ## Art. 74a
 <!-- {"label":"Art. 74a","id":"LBG40002485","since":"2002-02-07"} -->
@@ -782,6 +798,13 @@ Organisation des Landes-Rechnungshofes
 - 3. ein auf Verlust des Amts lautendes Erkenntnis des Verfassungsgerichtshofes gemäß Artikel 142 B-VG oder
 - 4. die Abberufung durch Beschluss des Landtages, für den die gleichen Anwesenheits- und Zustimmungserfordernisse wie bei der Bestellung (Absatz 2) gelten.
 
+## Art. 74c
+<!-- {"label":"Art. 74c","id":"LBG40002487","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
+
+**Artikel 74c**
+**Ausführungsregelungen**
+Die näheren Bestimmungen über die Aufgaben, das Verfahren und die Organisation des Landes-Rechnungshofes sind mit Landesgesetz zu treffen.
+
 ## Art. 75
 <!-- {"label":"Art. 75","id":"LBG12005915","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
@@ -800,77 +823,81 @@ Landeskontrollausschuß
 <!-- {"label":"Art. 76","id":"LBG40002488","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 76
-Landeskontrollamt
-(1) Zur Ausübung seiner Kontolltätigkeit bedient sich der Kontrollausschuß des Kontrollamtes unter der Leitung eines rechtskundigen Verwaltungsbeamten (Kontrollamtsdirektor), der vom Kontrollausschuß mit einer Mehrheit von mindestens zwei Dritteln bestellt und abberufen wird. In gleicher Weise ist ein rechtskundiger Verwaltungsbeamter als Stellvertreter zu bestellen. Der Kontrollamtsdirektor und der Kontrollamtsdirektor-Stellvertreter sind nur dem Kontrollausschuß verantwortlich. Das erforderliche Personal für das Kontrollamt hat die Landesregierung über gemeinsamen Vorschlag des Obmannes und des Obmann-Stellvertreters des Kontrollausschusses beizustellen. Die Dienstaufsicht und das Weisungsrecht gegenüber den beim Kontrollamt verwendeten Bediensteten übt der Obmann des Kontrollausschusses aus.
-(2) Das Kontrollamt hat Überprüfungen im Sinne des Artikels 74 durchzuführen, wenn dies der Landtag oder der Kontrollausschuß beschließt oder drei seiner Mitglieder verlangen. Die Prüfungsaufträge sind vom Obmann des Kontrollausschusses längstens innerhalb von vier Wochen dem Kontrollamt zu übermittlen. Sie sind entsprechend ihrem Einlangen, längstens jedoch innerhalb von drei Monaten in Behandlung zu nehmen.
-(3) Das Kontrollamt hat auf begründetes Ersuchen der Landesregierung in deren Wirkunsbereich fallende besondere akte der Gebarungsüberprüfung durchzuführen und das Ergebnis der Landesregierung und dem Kontrollausschuß mitzuteilen.
-(4) die der Überprüfung des Kontrollausschusses unterliegenden Einrichtungen (Artikel 74 Absatz 1) haben dem Kontrollamt alle verlangten Auskünfte zu erteilen und jedem Verlangen zu entsprechen, das das Kontrollamt zum Zwecke der Durchführung der Überprüfung im einzelnen Fall stehllt. Insbesondere sind über Verlangen die einschlägigen Bücher, Akten und Belege zur Einsichtnahme vorzulegen.
-(5) Das Kontrollamt hat dem Kontrollausschuß regelmäßig über seine Tätigkeit zu berichten. Über besondere Wahrnehmungen hat das Kontrollamt dem Kontrollausschuß unverzüglich Bericht zu erstatten. Die Geschäftsordnung des Kontrollamtes wird vom Kontrollausschuß mit einer Mehrheit von mindestens zwei Dritteln beschlossen.
+Einberufung und Beschlußfähigkeit
+(1) Der Kontrollausschuß ist nach Bedarf, mindestens aber einmal vierteljährlich, vom Obmann einzuberufen. Er ist verpflichtet, den Ausschuß zu einer Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Kontrollausschusses verlangt oder vom Direktor des Landes-Rechnungshofes beantragt wird.
+(2) Der Kontrollausschuß beschließt mit einfacher Stimmenmehrheit. Er ist beschlußfähig, wenn mindestens drei Mitglieder (Ersatzmitglieder) anwesend sind. Den Vorsitz führt der Obmann; im Fall seiner Verhinderung wird er vom Obmann-Stellvertreter vertreten.
+(3) Die Tagesordnung wird vom Obmann festgelegt.
 
 ## Art. 77
 <!-- {"label":"Art. 77","id":"LBG40002489","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 77
-Berichtspflichten
-(1) Über die bei Ausübung seines Kontrollrechtes gemachten Wahrnehmungen hat der Kontrollausschuß dem Landtag jeweils, mindestens aber halbjährlich, Bericht zu erstatten und die ihm nötig erscheinenden Anträge zu stellen.
-(2) Wird ein Beschluß über einen derartigen Bericht an den Landtag im Kontrollausschuß stimmenmehrheitlich gefaßt, haben mindestens zwei Mitglieder das Recht, einen Minderheitsbericht dem Landtag zur weiteren Behandlung vorzulegen. Dieser Minderheitsbericht ist spätestens eine Stunde vor Beginn der Sitzung des Landtages, in der der Ausschußbericht behandelt werden soll, der Landtagsdirektion zuzustellen.
+Auskunfts- und Befragungsrechte
+Die Mitglieder der Landesregierung und die Präsidenten des Landtages sind verpflichtet, über Einladung des Obmannes (Obmann-Stellvertreters) des Kontrollausschusses an den Sitzungen des Kontrollausschusses zur Erteilung von Auskünften und Aufklärungen teilzunehmen. Der Direktor des Landes-Rechnungshofes hat an den Beratungen des Kontrollausschusses über die dem Landtag übermittelten Berichte des Landes-Rechnungshofes teilzunehmen; er hat das Recht, in den Beratungen des Ausschusses bei Behandlung dieser Berichte gehört zu werden und deren Inhalt kurz darzustellen. Der Kontrollausschuß hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen den Sitzungen des Kontrollausschusses beizuziehen.
 
 ## Art. 78
 <!-- {"label":"Art. 78","id":"LBG40002490","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 78
-Einberufung und Beschlußfähigkeit
-(1) Der Kontrollausschuß ist nach Bedarf, mindestens aber einmal vierteljährlich, vom Obmann einzuberufen. Er ist verpflichtet, den Ausschuß zu einer Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Kontrollausschusses verlangt oder vom Kontrollamtsdirektor des Kontrollamtes beantragt wird.
-(2) Der Kontrollausschuß beschließt mit einfacher Stimmenmehrheit. Er ist beschlußfähig, wenn mindestens drei Mitglieder (Ersatzmitglieder) anwesend sind. Den Vorsitz führt der Obmann; im Fall seiner Verhinderung wird er vom Obmann-Stellvertreter vertreten.
-(3) Die Tagesordnung wird vom Obmann festgelegt.
+Geschäftsordnung
+Für die Geschäftsordnung des Kontrollausschusses sind die Bestimmungen der Geschäftsordnung des Landtages sinngemäß anzuwenden. Der Kontrollausschuß kann mit einer Mehrheit von mindestens zwei Dritteln eine Geschäftsordnung selbst beschließen.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"LBG40002491","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
-Artikel 79
-Auskunfts- und Befragungsrechte
-Die Mitglieder der Landesregierung und die Präsidenten des Landtages sind verpflichtet, über Einladung des Obmannes (Obmann-Stellvertreters) des Kontrollausschusses an den Sitzungen des Kontrollausschusses zur Erteilung von Auskünften und Aufklärungen teilzunehmen. Der Kontrollausschuß hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen den Sitzungen des Kontrollausschusses beizuziehen.
+**Artikel 79**
+**Prüfungsaufträge an den Rechnungshof**
+Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel seiner Mitglieder den Rechnungshof mit der Durchführung besonderer Akte der Gebarungsüberprüfung des Landes zu beauftragen.
 
 ## Art. 80
 <!-- {"label":"Art. 80","id":"LBG40002492","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
-Artikel 80
-Geschäftsordnung
-Für die Geschäftsordnung des Kontrollausschusses sind die Bestimmungen der Geschäftsordnung des Landtages sinngemäß anzuwenden. Der Kontrollausschuß kann mit einer Mehrheit von mindestens zwei Dritteln eine Geschäftsordnung selbst beschließen.
+**IV. STAATSVERTRÄGE UND VEREINBARUNGEN**
+**Artikel 80**
+**Gegenstand der Staatsverträge und Vereinbarungen**
+(1) Das Land Burgenland kann in Angelegenheiten seines selbständigen Wirkungsbereiches Staatsverträge mit an Österreich angrenzenden Staaten oder deren Teilstaaten abschließen. Der Landeshauptmann hat dabei vor Aufnahme von Verhandlungen die Bundesregierung zu unterrichten und vor Abschluß des Staatsvertrages die Zustimmung der Bundesregierung einzuholen.
+(2) Das Land Burgenland und der Bund können untereinander Vereinbarungen über Angelegenheiten ihres jeweiligen Wirkungsbereiches schließen.
+(3) Das Land Burgenland kann in Angelegenheiten seines selbständigen Wirkungsbereiches mit den anderen Bundesländern Vereinbarungen schließen; sie sind der Bundesregierung unverzüglich zur Kenntnis zu bringen.
 
 ## Art. 81
 <!-- {"label":"Art. 81","id":"LBG40002493","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 **Artikel 81**
-**Prüfungsaufträge an den Rechnungshof**
-Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel seiner Mitglieder den Rechnungshof mit der Durchführung besonderer Akte der Gebarungsüberprüfung des Landes zu beauftragen.
+**Genehmigungserfordernisse**
+(1) Gesetzesergänzende oder gesetzesändernde Staatsverträge des Landes mit an Österreich angrenzenden Staaten oder deren Teilstaaten sowie Staatsverträge, deren Inhalt die Erlassung oder Änderung eines Landesgesetzes erfordert, bedürfen der Zustimmung des Landtages.
+(2) Gesetzesergänzende oder gesetzesändernde Vereinbarungen des Landes mit anderen Bundesländern oder dem Bund sowie Vereinbarungen, deren Inhalt die Erlassung oder Änderung eines Landesgesetzes erfordert, bedürfen der Zustimmung des Landtages.
+(3) Staatsverträge des Landes, die nicht unter die Bestimmung des Absatzes 1 fallen und Vereinbarungen des Landes, die nicht unter die Bestimmung des Absatzes 2 fallen, sind dem Landtag zur Kenntnis zu bringen.
+(4) Für Staatsverträge und Vereinbarungen im Sinne der Absätze 1 bis 3 gelten die Bestimmungen der Artikel 31 und 34 sinngemäß.
 
 ## Art. 82
 <!-- {"label":"Art. 82","id":"LBG40002494","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
-IV. STAATSVERTRÄGE UND VEREINBARUNGEN
-Artikel 82
-Gegenstand der Staatsverträge und Vereinbarungen
-(1) Das Land Burgenland kann in Angelegenheiten seines selbständigen Wirkungsbereiches Staatsverträge mit an Österreich angrenzenden Staaten oder deren Teilstaaten abschließen. Der Landeshauptmann hat dabei vor Aufnahme von Verhandlungen die Bundesregierung zu unterrichten und vor Abschluß des Staatsvertrages die Zustimmung der Bundesregierung einzuholen.
-(2) Das Land Burgenland und der Bund können untereinander Vereinbarungen über Angelegenheiten ihres jeweiligen Wirkungsbereiches schließen.
-(3) Das Land Burgenland kann in Angelegenheiten seines selbständigen Wirkungsbereiches mit den anderen Bundesländern Vereinbarungen schließen; sie sind der Bundesregierung unverzüglich zur Kenntnis zu bringen.
+**Artikel 82**
+**Anwendung völkerrechtlichen Vertragsrechtes**
+Auf Vereinbarungen im Sinne des Artikel 80 Absatz 2 sind die Grundsätze des völkerrechtlichen Vertragsrechtes anzuwenden; dies gilt auch für Vereinbarungen im Sinne des Artikels 80 Absatz 3, soweit nicht durch übereinstimmende Verfassungsgesetze der beteiligten Länder anderes bestimmt wird.
 
 ## Art. 83
 <!-- {"label":"Art. 83","id":"LBG40002503","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 **Artikel 83**
-**Genehmigungserfordernisse**
-(1) Gesetzesergänzende oder gesetzesändernde Staatsverträge des Landes mit an Österreich angrenzenden Staaten oder deren Teilstaaten sowie Staatsverträge, deren Inhalt die Erlassung oder Änderung eines Landesgesetzes erfordert, bedürfen der Zustimmung des Landtages.
-(2) Gesetzesergänzende oder gesetzesändernde Vereinbarungen des Landes mit anderen Bundesländern oder dem Bund sowie Vereinbarungen, deren Inhalt die Erlassung oder Änderung von Landesgesetzen erfordert, bedürfen der Zustimmung des Landtages.
-(3) Staatsverträge des Landes, die nicht unter die Bestimmung des Absatzes 1 fallen und Vereinbarungen des Landes, die nicht unter die Bestimmung des Absatzes 2 fallen, sind dem Landtag zur Kenntnis zu bringen.
-(4) Für Staatsverträge und Vereinbarungen im Sinne der Absätze 1 bis 3 gelten die Bestimmungen der Artikel 31 und 34 sinngemäß.
+**Mitwirkung des Landtages in Angelegenheiten der europäischen Integration**
+(1) Die Landesregierung hat dem Landtag alle Vorhaben im Rahmen der europäischen Integration, die
+- 1. der Bund dem Land mitgeteilt hat und die Gesetzgebung des Landes betreffen oder
+- 2. sonst von wesentlichem Interesse für das Land sind,
+umgehend zur Kenntnis zu bringen. Die Landesregierung hat dem Landtag dabei die Frist, die der Bund dem Land für die Abgabe einer Stellungnahme eingeräumt hat, mitzuteilen.
+(2) Der Landtag kann seinen Standpunkt zu einem Vorhaben im Rahmen der europäischen Integration, das ihm nach Absatz 1 zur Kenntnis gebracht wurde, in einer Entschließung (Artikel 46 Absatz 1) äußern.
+(3) Die Landesregierung ist an den Inhalt von gemäß Absatz 2 vom Landtag fristgerecht mitgeteilten Entschließungen gebunden, wenn und soweit es sich um eine Angelegenheit handelt, die ganz oder in einzelnen Bestimmungen in die Gesetzgebungskompetenz des Landes fällt. Die Landesregierung darf davon nur aus zwingenden landes- oder integrationspolitischen Gründen abweichen. Diese Gründe sind dem Landtag unverzüglich mitzuteilen.
+(4) Der Landtag kann sich bei der Erfüllung der ihm nach diesem Artikel zukommenden Aufgaben des Ausschusses für europäische Integration und grenzüberschreitende Zusammenarbeit (Artikel 42b) bedienen.
 
 ## Art. 84
 <!-- {"label":"Art. 84","id":"LBG40002495","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
-Artikel 84
-Anwendung völkerrechtlichen Vertragsrechtes
-Auf Vereinbarungen im Sinne des Artikel 82 Absatz 2 sind die Grundsätze des völkerrechtlichen Vertragsrechtes anzuwenden; dies gilt auch für Vereinbarungen im Sinne des Artikels 82 Absatz 3, soweit nicht durch übereinstimmende Verfassungsgesetze der beteiligten Länder anderes bestimmt wird.
+**V. GEMEINDEN**
+**Artikel 84**
+**Begriff und rechtliche Stellung**
+(1) Das Land gliedert sich in Gemeinden.
+(2) Die Gemeinde ist Gebietskörperschaft mit dem Recht auf Selbstverwaltung und zugleich Verwaltungssprengel.
+(3) Die Gemeinde ist selbständiger Wirtschaftskörper. Sie hat das Recht, innerhalb der Schranken der allgemeinen Bundes- und Landesgesetze Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, wirtschaftliche Unternehmungen zu betreiben, sowie im Rahmen der Finanzverfassung ihren Haushalt selbständig zu führen und Abgaben auszuschreiben.
 
 ## Art. 84a
 <!-- {"label":"Art. 84a","id":"LBG40002505","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
@@ -888,52 +915,50 @@ umgehend zur Kenntnis zu bringen. Die Landesregierung hat dem Landtag dabei die 
 ## Art. 85
 <!-- {"label":"Art. 85","id":"LBG40002496","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
-V. GEMEINDEN
-Artikel 85
-Begriff und rechtliche Stellung
-(1) Das Land gliedert sich in Gemeinden.
-(2) Die Gemeinde ist Gebietskörperschaft mit dem Recht auf Selbstverwaltung und zugleich Verwaltungssprengel.
-(3) Die Gemeinde ist selbständiger Wirtschaftskörper. Sie hat das Recht, innerhalb der Schranken der allgemeinen Bundes- und Landesgesetze Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, wirtschaftliche Unternehmungen zu betreiben, sowie im Rahmen der Finanzverfassung ihren Haushalt selbständig zu führen und Abgaben auszuschreiben.
+**Artikel 85**
+**Wirkungsbereich**
+(1) Der Wirkungsbereich der Gemeinde ist in den Angelegenheiten der Landesvollziehung ein eigener und ein vom Land übertragener.
+(2) Die in den Gesetzen geregelten Angelegenheiten, einschließlich jener des Artikels 84 Absatz 3, sind solche des eigenen Wirkungsbereiches der Gemeinde, soweit sie ausdrücklich als solche bezeichnet sind. Alle anderen Angelegenheiten der Gemeinde sind solche des übertragenen Wirkungsbereiches.
+(3) Die Angelegenheiten des eigenen Wirkungsbereiches hat die Gemeinde im Rahmen der Gesetze und Verordnungen in eigener Verantwortung frei von Weisungen und - vorbehaltlich der Überprüfung der Rechtmäßigkeit von Bescheiden durch die Aufsichtsbehörde auf Grund einer Vorstellung - unter Ausschluß eines Rechtsmittels an Verwaltungsorgane außerhalb der Gemeinde zu besorgen. Dem Land kommt gegenüber der Gemeinde bei Besorgung ihres eigenen Wirkungsbereiches ein Aufsichtsrecht zu.
+(4) Die Angelegenheiten des übertragenen Wirkungsbereichs hat die Gemeinde nach Maßgabe der Gesetze im Auftrag und nach den Weisungen des Landes zu besorgen.
 
 ## Art. 86
 <!-- {"label":"Art. 86","id":"LBG40002498","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
-Artikel 86
-Wirkungsbereich
-(1) Der Wirkungsbereich der Gemeinde ist in den Angelegenheiten der Landesvollziehung ein eigener und ein vom Land übertragener.
-(2) Die in den Gesetzen geregelten Angelegenheiten, einschließlich jener des Artikels 85 Absatz 3, sind solche des eigenen Wirkungsbereiches der Gemeinde, soweit sie ausdrücklich als solche bezeichnet sind. Alle anderen Angelegenheiten der Gemeinde sind solche des übertragenen Wirkungsbereiches.
-(3) Die Angelegenheiten des eigenen Wirkungsbereiches hat die Gemeinde im Rahmen der Gesetze und Verordnungen in eigener Verantwortung frei von Weisungen und - vorbehaltlich der Überprüfung der Rechtmäßigkeit von Bescheiden durch die Aufsichtsbehörde auf Grund einer Vorstellung - unter Ausschluß eines Rechtsmittels an Verwaltungsorgane außerhalb der Gemeinde zu besorgen. Dem Land kommt gegenüber der Gemeinde bei Besorgung ihres eigenen Wirkungsbereiches ein Aufsichtsrecht zu.
-(4) Die Angelegenheiten des übertragenen Wirkungsbereichs hat die Gemeinde nach Maßgabe der Gesetze im Auftrag und nach den Weisungen des Landes zu besorgen.
+**Artikel 86**
+**Unvereinbarkeiten**
+(1) Ein Mitglied eines Gemeindevorstandes (Stadtsenates) darf nicht gleichzeitig Mitglied der Landesregierung sein.
+(2) Für die Bürgermeister, ihre Stellvertreter und die Mitglieder des Stadtsenates in den Städten mit eigenem Statut gelten weiters die in bundesgesetzlichen Vorschriften geregelten Unvereinbarkeiten.
 
 ## Art. 87
 <!-- {"label":"Art. 87","id":"LBG40002499","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
-Artikel 87
-Unvereinbarkeiten
-(1) Ein Mitglied eines Gemeindevorstandes (Stadtsenates) darf nicht gleichzeitig Mitglied der Landesregierung sein.
-(2) Für die Bürgermeister, ihre Stellvertreter und die Mitglieder des Stadtsenates in den Städten mit eigenem Statut gelten weiters die in bundesgesetzlichen Vorschriften geregelten Unvereinbarkeiten.
+**Artikel 87**
+**Organisation**
+Die Organisation der Gemeindeverwaltung wird durch Landesverfassungsgesetz geregelt.
 
 ## Art. 88
 <!-- {"label":"Art. 88","id":"LBG40002500","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
+**VI. ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
 **Artikel 88**
-**Organisation**
-Die Organisation der Gemeindeverwaltung wird durch Landesverfassungsgesetz geregelt.
+**Übergangsbestimmung**
+Akte der Vollziehung und sonstige Rechtsakte auf Grund des Landes-Verfassungsgesetzes vom 15. Jänner 1926 über die Verfassung des Burgenlandes, LGBl. Nr. 3, zuletzt geändert durch die Landes-Verfassungsgesetznovelle 1979, LGBl. Nr. 32, werden durch dieses Landes-Verfassungsgesetz nicht berührt; dies gilt auch für Wahlen und Bestellungen von Organen des Landes.
 
 ## Art. 89
 <!-- {"label":"Art. 89","id":"LBG40002502","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
-VI. ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Artikel 89
-Übergangsbestimmung
-Akte der Vollziehung und sonstige Rechtsakte auf Grund des Landes-Verfassungsgesetzes vom 15. Jänner 1926 über die Verfassung des Burgenlandes, LGBl. Nr. 3, zuletzt geändert durch die Landes-Verfassungsgesetznovelle 1979, LGBl. Nr. 32, werden durch dieses Landes-Verfassungsgesetz nicht berührt; dies gilt auch für Wahlen und Bestellungen von Organen des Landes.
+**Artikel 89**
+**Abgabenfreiheit**
+Die zur Durchführung eines Volksbegehrens, einer Volksabstimmung, einer Volksbefragung oder Bürgerinitiative und Bürgerbegutachtung erforderlichen Eingaben, Bestätigungen und sonstigen Schriften sind von Landes- und Gemeindeverwaltungsabgaben befreit.
 
 ## Art. 90
 <!-- {"label":"Art. 90","id":"LBG40002506","since":"2002-02-07","amended_by":"LGBl. Nr. 22/2002"} -->
 
 Artikel 90
-Abgabenfreiheit
-Die zur Durchführung eines Volksbegehrens, einer Volksabstimmung, einer Volksbefragung oder Bürgerinitiative erforderlichen Eingaben, Bestätigungen und sonstigen Schriften sind von Landes- und Gemeindeverwaltungsabgaben befreit.
+Inkrafttreten
+(1) Dieses Landes-Verfassungsgesetz tritt am 4. Oktober 1982 in Kraft. Gleichzeitig tritt das Landes-Verfassungsgesetz vom 15. Jänner 1926 über die Verfassung des Burgenlandes, LGBl. Nr. 3, zuletzt geändert durch die Landes-Verfassungsgesetznovelle 1979, LGBl. Nr. 32, außer Kraft.
+(2) Die Bestimmungen über die Zusammensetzung der Landesregierung (Artikel 51 Absatz 1) und die Wahl ihrer Mitglieder (Artikel 53 Absätze 2 und 7) sowie über die Gebarungskontrolle (Artikel 74 bis 80) treten mit Beginn der nach dem 30. September 1982 neu anlaufenden Gesetzgebungsperiode des Landtages in Kraft.
 
 ## Art. 91
 <!-- {"label":"Art. 91","id":"LBG12002422","since":"1982-10-04","amended_by":"LGBl. Nr. 22/2002"} -->
