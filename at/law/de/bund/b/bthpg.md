@@ -22,12 +22,13 @@ language_status: "official"
 - a) das Schauspielergesetz, BGBl. Nr. 441/1922, oder
 - b) den Kollektivvertrag für das technische Personal der Bundestheater
 – im folgenden Bundestheaterbedienstete genannt – geregelt ist, sowie ihrer Hinterbliebenen und Angehörigen.
+(1a) Ferner sind dem Anwendungsbereich dieses Bundesgesetzes Bedienstete unterstellt, die die österreichische Staatsbürgerschaft nicht besitzen, aber die sonstigen Voraussetzungen des Abs. 1 erfüllen, sofern sie Staatsangehörige eines Landes sind, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern.
 (2) Als vollbeschäftigt in ständiger Verwendung stehend gelten auch Bundestheaterbedienstete, deren Dienstverhältnis durch das Schauspielergesetz geregelt ist (künstlerisches Personal), wenn sie
 - a) ausschließlich gegen Auftrittshonorar verpflichtet sind, ihre Verträge auf eine Vertragsdauer von mindestens zehn Monaten eines Spieljahres abgeschlossen sind und eine Mindestzahl von 42 Auftritten, unabhängig von der Dauer der einzelnen Tätigkeitsabschnitte, garantiert ist;
 - b) gegen Monatsbezug verpflichtet sind, ihre Verträge auf eine Vertragsdauer von mindestens zehn Monaten eines Spieljahres abgeschlossen sind und sie den Bundestheatern durch mindestens sechs Monate eines Spieljahres vertragsmäßig zur Verfügung stehen;
 - c) bereits in einem Dienstverhältnis an den Bundestheatern tätig waren, auf das die Bestimmungen dieses Bundesgesetzes oder der Bundestheaterpensionsverordnung, BGBl. Nr. 440/1922, in der jeweils geltenden Fassung Anwendung gefunden haben, sofern dieses Dienstverhältnis, wenn auch unter geänderten Bedingungen, aufrecht geblieben ist, für die Zeit ihrer tatsächlichen Wiederbeschäftigung an den Bundestheatern;
 - d) bereits in zehn aufeinanderfolgenden Jahren als Externisten im Sinne des Abs. 3 lit. c mit einer Vertragsdauer von mindestens zehn Monaten und in mehr als vier Rollen je Spieljahr an den Bundestheatern vertraglich verpflichtet waren, es sei denn, der Vertrag wurde für das elfte Spieljahr wegen Weigerung des Dienstnehmers, diesen überhaupt oder zu den bisherigen materiellen Bedingungen abzuschließen, nicht verlängert.
-(3) Unbeschadet der Bestimmungen der Abs. 1 und 2 findet dieses Bundesgesetz keine Anwendung auf
+(3) Unbeschadet der Bestimmungen der Abs. 1, 1a und 2 findet dieses Bundesgesetz keine Anwendung auf
 - a) Arbeiter, die im provisorischen oder dauernd provisorischen Dienstverhältnis stehen;
 - b) Bundestheaterbedienstete mit Gastspielverträgen, das sind im Sinne dieses Bundesgesetzes Mitglieder, bei denen die Voraussetzungen nach Abs. 2 lit. a oder lit. b nicht gegeben sind;
 - c) Externisten, das sind im Sinne dieses Bundesgesetzes nichtständige Mitglieder (Darsteller), die für nicht aus dem Kreise der ständigen Mitglieder (Darsteller) zu besetzende Fächer (Rollen) höchstens mit Einjahresvertrag für ein bis sechs Bühnenwerke innerhalb eines Spieljahres verpflichtet werden;
@@ -48,7 +49,7 @@ language_status: "official"
   - dd) Angehöriger des technischen Personals das 38. Lebensjahr vollendet oder überschritten haben;
 - o) Bedienstete, die zur Vertretung von Bundestheaterbediensteten aufgenommen wurden, wenn diese wegen Karenzurlaubes, Krankheit, Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder auf Grund des Wehrgesetzes 1990, BGBl. Nr. 305, oder des Zivildienstgesetzes 1986, BGBl. Nr. 679, an der Diensterfüllung verhindert sind.
 (4) Wenn es im Interesse der Bundestheater gelegen ist, können auf Antrag der Bundestheater und mit Zustimmung des Bundesministers für Finanzen auch Bundestheaterbedienstete dem Anwendungsbereich dieses Bundesgesetzes unterstellt werden, die
-- 1. die österreichische Staatsbürgerschaft nicht besitzen oder
+- 1. die österreichische Staatsbürgerschaft nicht besitzen und nicht nach Abs. 1a dem Anwendungsbereich dieses Bundesgesetzes unterstellt sind oder
 - 2. im Abs. 3 lit. n angeführt sind.
 
 ## § 2
@@ -95,9 +96,7 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 <!-- {"label":"§ 3","id":"NOR12108717","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
 
 **Ruhegenuß.**
-§ 3. (1) Den im § 1 Abs. 1 und 2 genannten Bundestheaterbediensteten gebührt, wenn sie in den Ruhestand treten oder in den Ruhestand versetzt werden, solange sie österreichische Staatsbürger sind, ein monatlicher Ruhegenuß unter der Voraussetzung, daß sie im Zeitpunkt der Versetzung in den Ruhestand
-- a) die österreichische Staatsbürgerschaft besessen und
-- b) anrechenbare Dienstzeiten von insgesamt mindestens zehn Jahren aufgewiesen haben.
+§ 3. (1) Den im § 1 Abs. 1 und 2 genannten Bundestheaterbediensteten gebührt, wenn sie in den Ruhestand treten oder in den Ruhestand versetzt werden, ein monatlicher Ruhegenuß unter der Voraussetzung, daß sie im Zeitpunkt der Versetzung in den Ruhestand anrechenbare Dienstzeiten von insgesamt mindestens zehn Jahren aufgewiesen haben. Der Anspruch auf Ruhegenuß erlischt durch Verlust der österreichischen Staatsbürgerschaft oder der Staatsangehörigkeit im Sinne des § 20 Abs. 1 Z 5 BDG 1979, BGBl. Nr. 333.
 (2) Unter anrechenbaren Dienstzeiten im Sinne dieses Bundesgesetzes sind die der Ruhegenußbemessung zugrunde zu legenden Dienstzeiten (§ 7) zu verstehen.
 (3) Im Falle der Auflösung des Dienstverhältnisses wegen groben Verschuldens des Bundestheaterbediensteten gebührt kein Ruhegenuß.
 
