@@ -538,6 +538,21 @@ Teilnahme an ausländischen Glücksspielen
 §58. (1). Die bisher von der Buchhaltung der Österreichischen Glücksspielmonopolverwaltung wahrgenommenen Agenden sind mit Wirksamkeit vom 1.April 1991 von der Buchhaltung des Bundesministeriums für Finanzen zu übernehmen.
 (2) Die bisher von der Österreichischen Glücksspielmonopolverwaltung wahrgenommenen sonstigen administrativen Agenden sind mit Wirksamkeit vom 1.April 1991 vom Bundesministerium für Finanzen zu übernehmen.
 
+## § 59
+<!-- {"label":"§ 59","id":"NOR12051273","since":"1991-06-29","amended_by":"BGBl. Nr. 344/1991"} -->
+
+§ 59. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
+(2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
+(3) § 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 tritt mit 1. Jänner 1992 in Kraft, jedoch sind auf solche Sachverhalte die §§ 40 Abs. 2 bis 4, 46 bis 49 ab dem 1. April 1991 nicht mehr anzuwenden.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12051274","since":"1991-06-29","amended_by":"BGBl. Nr. 344/1991"} -->
+
+§60. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. der Bundesminister für Arbeit und Soziales hinsichtlich des §27 Abs.4,
+- 2. der Bundesminister für Inneres hinsichtlich des §49,
+- 3. der Bundesminister für Finanzen hinsichtlich aller übrigen Bestimmungen.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12050521","since":"1990-01-01"} -->
 
@@ -558,12 +573,3 @@ Teilnahme an ausländischen Glücksspielen
 **Artikel II**
 **(Anm.: aus BGBl. Nr. 620/1989, zu BGBl. Nr. 620/1989)**
 Der Bundesminister für Finanzen ist ermächtigt, Forderungen der Österreichischen Glücksspielmonopolverwaltung aus der Durchführung von Ausspielungen an den Konzessionär mit einem Abschlag entsprechend der Einbringungswahrscheinlichkeit zu verkaufen.
-
-## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12050524","since":"1990-01-01"} -->
-
-**Artikel III**
-Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. der Bundesminister für Arbeit und Soziales hinsichtlich des Abschnittes I § 27 Abs. 4,
-- 2. der Bundesminister für Inneres hinsichtlich des Abschnittes I § 49,
-- 3. der Bundesminister für Finanzen hinsichtlich aller übrigen Bestimmungen.
