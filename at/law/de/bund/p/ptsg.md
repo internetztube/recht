@@ -78,10 +78,30 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (6) Die Post und Telekom Austria Aktiengesellschaft tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung des Bundes (Post- und Telegraphenverwaltung) ein.
 (7) Eigentumsübertragungen und sonstige Änderungen, die auf Grund des vorliegenden Bundesgesetzes erfolgen, lösen die Rechtsfolgen des § 12a Abs. 3 MRG keinesfalls aus.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12157290","since":"1996-05-01","amended_by":"BGBl. Nr. 797/1996"} -->
+
+**Post und Telekombeteiligungsverwaltungsgesellschaft**
+§ 11. (1) Mit Inkrafttreten dieses Bundesgesetzes wird die „Post und Telekombeteiligungsverwaltungsgesellschaft“ als Gesellschaft mit beschränkter Haftung errichtet. Die Anteilsrechte der Post und Telekombeteiligungsverwaltungsgesellschaft werden vom Bundesminister für Finanzen verwaltet. Die Gesellschaft führt die Firma „Post und Telekombeteiligungsverwaltungsgesellschaft“. Die Bezeichnung kann als „PTBG“ abgekürzt werden.
+(2) Im Eigentum der Post und Telekombeteiligungsverwaltungsgesellschaft stehen alle Aktien an der Post und Telekom Austria Aktiengesellschaft. Die Übertragung und Verpfändung dieser Aktien bedarf der Zustimmung des Aufsichtsrates und der Generalversammlung der Post und Telekombeteiligungsverwaltungsgesellschaft. Die Gesellschaft übernimmt jene Schulden, die nicht in die Eröffnungsbilanz der Post und Telekom Austria Aktiengesellschaft eingestellt werden. Sie haftet für diese Schulden sowie für die Zinsen und sonstige Kosten unter Ausschluß der Haftung der Post und Telekom Austria Aktiengesellschaft. Für diese Verbindlichkeiten haftet der Bund als Bürge (§§ 1346, 1355 Allgemeines Bürgerliches Gesetzbuch) bis zu einem Höchstausmaß von 50 Milliarden Schilling.
+(3) Unternehmensgegenstand der Post und Telekombeteiligungsverwaltungsgesellschaft ist das Ausüben der Aktionärsrechte bei der Post und Telekom Austria Aktiengesellschaft und die Verwaltung der Schulden, die auf sie übergehen. Unternehmensgegenstand ist ferner der Erwerb und die Veräußerung der Anteilsrechte des Bundes an der Bank Austria Aktiengesellschaft im Sinne des Bundesgesetzes, BGBl. Nr. 163/1991, nach Maßgabe des von der Generalversammlung beschlossenen Privatisierungskonzeptes. Die Post und Telekombeteiligungsverwaltungsgesellschaft kann alle Maßnahmen setzen, die im Hinblick auf den ihr übertragenen Unternehmensgegenstand notwendig oder zweckmäßig sind.
+(4) Die Organe der Post und Telekombeteiligungsverwaltungsgesellschaft sind der Vorstand, der Aufsichtsrat und die Generalversammlung.
+(5) Der Vorstand der Gesellschaft besteht aus zwei Mitgliedern, die vom Bundesminister für Finanzen auf höchstens sechs Jahre bestellt werden. Ihre Funktionen sind öffentlich auszuschreiben; hierbei finden die Bestimmungen des Bundesgesetzes vom 8. Oktober 1982 über die öffentliche Ausschreibung von Funktionen in Kapitalgesellschaften, an denen Bund, Länder oder Gemeinden beteiligt sind, BGBl. Nr. 521, Anwendung.
+(6) Der Aufsichtsrat besteht aus sechs Mitgliedern, sofern die Gesellschaft neben dem Vorstand auch andere Arbeitnehmer beschäftigt, sonst aus vier Mitgliedern. Der Bundesminister für Finanzen bestellt vier Mitglieder. Sofern die Gesellschaft neben dem Vorstand auch andere Arbeitnehmer beschäftigt, entsendet zwei Mitglieder die betriebliche Arbeitnehmervertretung aus ihrem Kreis. Die Bestellung der Aufsichtsratsmitglieder erfolgt auf sechs Jahre.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12156873","since":"1996-05-01"} -->
 
 § 13. Der Jahresabschluß der Post und Telekombeteiligungsverwaltungsgesellschaft ist im Rahmen jener Fristen aufzustellen, die für die Post und Telekom Austria Aktiengesellschaft gelten. Zwischen der Post und Telekombeteiligungsverwaltungsgesellschaft und der Post und Telekom Austria Aktiengesellschaft besteht weder ein Konzernverhältnis im Sinne des § 15 des Aktiengesetzes, noch ist die Post und Telekom Austria Aktiengesellschaft ein abhängiges Unternehmen der Post und Telekombeteiligungsverwaltungsgesellschaft.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12157292","since":"1996-05-01","amended_by":"BGBl. Nr. 797/1996"} -->
+
+§ 14. (1) Für die in den §§ 11, 12 und 13 vorgesehenen Vorgänge sind keine bundesgesetzlich geregelten Abgaben zu entrichten; soweit es nach den §§ 11 und 13 zu Vermögensübertragungen kommt, gelten diese nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994.
+(2) Schuldübernahmen nach § 11 Abs. 2 sind von den Gebühren gemäß § 33 des Gebührengesetzes 1957, BGBl. Nr. 267, befreit.
+(3) Schriften und Abhandlungen, die mit Vorgängen nach den §§ 11 bis 13 im Zusammenhang stehen, sind von Rechtsgeschäftsgebühren gemäß Gebührengesetz 1957, BGBl. Nr. 267, und den Gebühren des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984, befreit.
+(4) Die Bestimmungen der Abs. 1 bis 3 gelten auch, wenn die Post und Telekom Austria Aktiengesellschaft Betriebe oder Teilbetriebe an Kapitalgesellschaften überträgt, bei denen alle Anteilsrechte in ihrem Eigentum stehen. Die Übertragung von Betrieben oder Teilbetrieben im Wege einer Sacheinlage ist auch durch Gesamtrechtsnachfolge möglich. Im Bereich der Umsatzsteuer treten solcherart geschaffene Kapitalgesellschaften in die Rechtsstellung der Post und Telekom Austria Aktiengesellschaft ein.
+(5) Die auf Grund des § 11 Abs. 3 durchzuführenden Maßnahmen und Rechtsgeschäfte betreffend den Erwerb und die Veräußerung der Anteilsrechte des Bundes an der Bank Austria Aktiengesellschaft sind von allen bundesgesetzlich geregelten Steuern, Gebühren und sonstigen Abgaben befreit.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12156875","since":"1996-05-01"} -->
