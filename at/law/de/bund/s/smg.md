@@ -427,7 +427,7 @@ und die Vollziehung der Freiheitsstrafe geboten erscheint, um den Verurteilten v
 (5) Wenn sich im Rahmen der Verpflichtungen der Zollorgane, an der Vollziehung von Verboten und Beschränkungen des Besitzes, der Verbringung oder der Verwendung von Waren im Verkehr über die Grenzen des Anwendungsgebietes (§ 3 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) mitzuwirken, der Verdacht einer strafbaren Handlung nach diesem Bundesgesetz ergibt, sind diese Organe ermächtigt, für Sicherheitsbehörden Personen festzunehmen (§§ 175 bis 177 StPO) und eine körperliche Untersuchung mit bildgebenden Verfahren zu veranlassen (Abs. 2 und 3) sowie Suchtmittel vorläufig sicherzustellen, sofern diese Maßnahmen keinen Aufschub dulden. Die Zollorgane haben dabei die Befugnisse und Verpflichtungen von Organen des öffentlichen Sicherheitsdienstes. Sie haben die zuständige Sicherheitsbehörde unverzüglich von den getroffenen Maßnahmen in Kenntnis zu setzen; festgenommene Personen sowie sichergestellte Sachen sind ohne Verzug der Sicherheitsbehörde oder dem Gericht zu übergeben.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12141053","since":"1998-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40021269","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **6. Abschnitt**
 **Verwaltungsstrafbestimmungen**
@@ -443,7 +443,7 @@ oder
 - 9. einen Vorläuferstoff der Kategorie 1 des Anhangs der Verordnung (EWG) Nr. 3677/90 ohne die dafür erforderliche Genehmigung zu besitzen, erzeugt, verarbeitet, umwandelt, erwirbt, besitzt oder in einem Mitgliedstaat der Europäischen Gemeinschaft in Verkehr setzt oder
 - 10. einen Vorläuferstoff der Kategorie 1 des Anhangs der Verordnung (EWG) Nr. 3677/90 an eine zum Besitz des Vorläuferstoffes nicht befugte Person abgibt, oder
 - 11. sonst einer nach der gemäß § 22 Abs. 1 erlassenen Verordnung bestehenden Aufzeichnungs-, Berichts-, Dokumentations-, Kennzeichnungs- oder Meldepflicht oder einer hinsichtlich Dokumentationsmaterial bestehenden Aufbewahrungspflicht nicht oder nicht ordnungsgemäß nachkommt,
-begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 500 000 S, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Im Straferkenntnis gemäß Z 1 kann auf den Verfall der den Gegenstand der strafbaren Handlung bildenden Sachen erkannt werden. In berücksichtigungswürdigen Fällen ist der Erlös der für verfallen erklärten Sachen dem Eigentümer auszufolgen.
+begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 36 300 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Im Straferkenntnis gemäß Z 1 kann auf den Verfall der den Gegenstand der strafbaren Handlung bildenden Sachen erkannt werden. In berücksichtigungswürdigen Fällen ist der Erlös der für verfallen erklärten Sachen dem Eigentümer auszufolgen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12141054","since":"1998-01-01"} -->
