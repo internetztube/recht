@@ -1047,26 +1047,12 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161006","since":"1965-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161010","since":"1965-05-01"} -->
 
-**ARTIKEL II.**
-**Neubemessung der Renten aus der Unfallversicherung.**
-**(Anm.: aus BGBl. Nr. 301/1964, zu BGBl. Nr. 189/1955)**
-(1) Ab 1. Jänner 1965 sind die Renten aus der Unfallversicherung, soweit sie nicht nach festen Beträgen bemessen sind und der Versicherungsfall vor dem 1. Jänner 1965 eingetreten ist, unter Anwendung des Vervielfältigungsfaktors nach Abs. 2 entsprechend dem Jahr, in dem der Versicherungsfall eingetreten ist, neu zu bemessen. Dies gilt entsprechend auch für andere Geldleistungen aus der Unfallversicherung, deren Höhe sich nach der Bemessungsgrundlage (nach dem Jahresarbeitsverdienst) bemißt, sowie bei der Feststellung (Neufeststellung) von Leistungen nach dem 31. Dezember 1964. In den Fällen des § 180 des Allgemeinen Sozialversicherungsgesetzes ist bei der Neubemessung an Stelle des Eintrittes des Versicherungsfalles von dem Zeitpunkt auszugehen, zu dem die Rente neu festgestellt wurde. In den Fällen des § 215 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes ist bei der Neubemessung an Stelle des Eintrittes des Versicherungsfalles von dem Todestag des Versicherten auszugehen.
-(2) Der Vervielfältigungsfaktor beträgt, wenn der Versicherungsfall eingetreten ist:
-| im Jahr | Faktor |
-| 1959 und früher | 1,2717 |
-| 1960 | 1,2679 |
-| 1961 | 1,2512 |
-| 1962 | 1,2050 |
-| 1963 | 1,1400 |
-| 1964 | 1,0833. |
-(3) Ab 1. Jänner 1965 sind die von der Allgemeinen Unfallversicherungsanstalt ausgezahlten Renten aus der Unfallversicherung, soweit sie nach festen Beträgen bemessen sind und der Versicherungsfall vor dem 1. Jänner 1965 eingetreten ist, unter Anwendung des Vervielfältigungsfaktors 1,2717 neu zu bemessen. Dies gilt entsprechend auch für die nach festen Bemessungsgrundlagen bemessenen anderen Geldleistungen sowie bei der Feststellung (Neufeststellung) von nach festen Beträgen bemessenen Leistungen nach dem 31. Dezember 1964.
-(4) Für die Neubemessung nach Abs. 1 und 3 kommt die Rente in Betracht, auf die nach den am 31. Dezember 1964 in Geltung gestandenen Vorschriften Anspruch besteht, und zwar mit Ausnahme des Kinderzuschusses und des Hilflosenzuschusses und vor Anwendung von Ruhensbestimmungen.
-(5) Auf die nach Abs. 1 und 3 neu bemessenen Renten ist § 182a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 17 dieses Bundesgesetzes anzuwenden.
-(6) Zu den neu bemessenen Renten treten ab 1. Jänner 1965 in vollem Ausmaß allfällige Kinderzuschüsse nach den hiefür geltenden Vorschriften hinzu.
-(7) Die Höhe des Hilflosenzuschusses bestimmt sich nach dem gemäß Abs. 8 jeweils gebührenden Rentenbetrag.
-(8) Der sich aus der Neubemessung der Renten ergebende Mehrbetrag gebührt ab 1. Jänner 1965 zur Hälfte und ab 1. Juli 1965 in voller Höhe.
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 81/1965, zu BGBl. Nr. 189/1955)**
+(1) Die Bestimmung des Art. IV Abs. 3 der 14. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 301/1964, ist auf die gemäß Art. I ab 1. Mai 1965 wirksam werdende Änderung des Richtsatzes nicht anzuwenden.
+(2) Die auf Grund der Bestimmungen des Art. I gebührende Ausgleichszulage ist von Amts wegen festzustellen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161007","since":"1965-01-01"} -->
@@ -1093,7 +1079,7 @@ Für die Neubemessung von Hinterbliebenenpensionen nach Pensionsempfängern ist 
 (9) Der sich aus der Anwendung der Abs. 1, 4, 6 und 8 ergebende Mehrbetrag gebührt ab 1. Jänner 1965 zur Hälfte und ab 1. Juli 1965 in voller Höhe.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161008","since":"1965-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161011","since":"1965-05-01"} -->
 
 **ARTIKEL IV.**
 **Übergangs- und Schlußbestimmungen.**
@@ -1124,7 +1110,7 @@ Für die Neubemessung von Hinterbliebenenpensionen nach Pensionsempfängern ist 
 (5) Die Bestimmungen des Art. I Z. 33, 34, 41, 42 und 44 gelten nur für Leistungen, wenn der Stichtag (§ 223 Abs. 2 Allgemeines Sozialversicherungsgesetz) nach dem 31. Dezember 1960 liegt.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12160994","since":"1962-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
+<!-- {"label":"Art. 6","id":"NOR12161013","since":"1965-05-01"} -->
 
 **Artikel VI.**
 **Übergangsbestimmungen.**
