@@ -51,7 +51,7 @@ language_status: "official"
 (2) Die besondere Zweckbestimmung jedes einzelnen Bundesmuseums (§ 2) ist in der Museumsordnung (§ 6) zu regeln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40027203","since":"2002-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40059357","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 5. (1) Der Bundesminister für Finanzen ist ermächtigt, im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur und dem Bundesminister für Wirtschaft und Arbeit die in der Anlage A verzeichneten Immobilien (bzw. Teile von Immobilien) samt Zubehör den Bundesmuseen zum entgeltlichen Gebrauch zu überlassen, wobei sich das Entgelt am Kategoriemietzins D orientiert. Die Überlassung erfolgt auf Grund eines Überlassungsvertrages, der gleichzeitig mit der Erlassung der Museumsordnung des jeweiligen Bundesmuseums abzuschließen ist. Im Überlassungsvertrag ist festzulegen, dass die Erhaltung der Immobilie im Äußeren und in den konstruktiven Teilen vom für den staatlichen Hochbau zuständigen Bundesminister (derzeit Bundesminister für Wirtschaft und Arbeit) wahrgenommen wird; weiters, welche Teile der Liegenschaftsverwaltung vom jeweiligen Museum zu übernehmen sind; weiters Bestimmungen über die Verpflichtungen des jeweiligen Museums zur Erhaltung des betriebsbereiten Zustandes für dessen Zwecke, über das Zustimmungsverfahren des Bundes bei baubewilligungspflichtigen Maßnahmen des Museums und über die Inanspruchnahme technischer Dienstleistungen der Burghauptmannschaft Österreich; weiters unter welchen Bedingungen der Vertrag aufzulösen ist. Weiters ist der Bundesminister für Finanzen ermächtigt, gleichzeitig mit Erlassung der Museumsordnung und im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur
 - 1. das bereits vorhandene sowie das vom Bund gemäß § 31a FOG und das gemäß § 4 Abs. 1 erworbene Sammlungsgut dem jeweiligen Bundesmuseum als Leihgabe zu überlassen;
@@ -60,7 +60,7 @@ language_status: "official"
 (3) Die Wertansätze für das übergegangene Vermögen und die eingeräumten Rechte sind anlässlich der Eröffnungsbilanzen festzulegen, die binnen sechs Monaten ab dem Vermögensübergang gemäß Abs. 1 zu erstellen sind. Für die Bestimmung der Wertansätze in den Eröffnungsbilanzen besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeiten unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Die Eröffnungsbilanzen haben jeweils als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven des Bundesmuseums zu enthalten, die nachvollziehbar und betriebsnotwendig dem jeweiligen Bereich auf Grund der Aufgabenverteilung gemäß § 4 zuzuordnen sind und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlagen haben darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte und Haftungen zu enthalten, die zu dem jeweiligen Bundesmuseum gehören. Die Wertansätze der Eröffnungsbilanzen sind durch einen gerichtlich bestellten Prüfer zu prüfen und zu bestätigen. Die Eröffnungsbilanzen sind zum Firmenbuch einzureichen.
 § 10 Abs. 1 HGB ist anzuwenden.
 (4) Der Bund leistet den Bundesmuseen gemäß § 2 in Verbindung mit
-§ 6 für die Aufwendungen, die ihnen in Erfüllung ihres kulturpolitischen Auftrags entstehen, ab dem 1. Jänner 2001 eine jährliche Basisabgeltung in Höhe von 68 748 502 €. Bis zum Eintritt der Rechtspersönlichkeit sämtlicher Anstalten gemäß § 2 in Verbindung mit § 6 verringert sich diese Basisabgeltung im jeweiligen Finanzjahr um den Saldo aus Einnahmen und Ausgaben, die im jeweiligen Bundesfinanzgesetz für die noch nicht als Bundesmuseen mit Rechtspersönlichkeit eingerichteten Einrichtungen gemäß § 1 Z 1 bis 7 veranschlagt sind. Ergibt sich aus dem Gebarungsvollzug ein vom veranschlagten Saldo abweichender Betrag, so ist dieser bei der Basisabgeltung des jeweils folgenden Finanzjahres gegenzuverrechnen. Die Aufteilung dieser Mittel auf die einzelnen Bundesmuseen obliegt dem Bundesminister für Bildung, Wissenschaft und Kultur. Er hat hiebei die besondere Zweckbestimmung der einzelnen Bundesmuseen zu berücksichtigen. Dazu gehören insbesondere der Personalbedarf, der Sachbedarf der wissenschaftlichen Aktivitäten und der Ausstellungen, die Neuerwerbungen sowie die Instandhaltungserfordernisse.
+§ 6 für die Aufwendungen, die ihnen in Erfüllung ihres kulturpolitischen Auftrags entstehen, ab dem 1. Jänner 2005 eine jährliche Basisabgeltung in Höhe von 69 732 502 €. Bis zum Eintritt der Rechtspersönlichkeit sämtlicher Anstalten gemäß § 2 in Verbindung mit § 6 verringert sich diese Basisabgeltung im jeweiligen Finanzjahr um den Saldo aus Einnahmen und Ausgaben, die im jeweiligen Bundesfinanzgesetz für die noch nicht als Bundesmuseen mit Rechtspersönlichkeit eingerichteten Einrichtungen gemäß § 1 Z 1 bis 7 veranschlagt sind. Ergibt sich aus dem Gebarungsvollzug ein vom veranschlagten Saldo abweichender Betrag, so ist dieser bei der Basisabgeltung des jeweils folgenden Finanzjahres gegenzuverrechnen. Die Aufteilung dieser Mittel auf die einzelnen Bundesmuseen obliegt dem Bundesminister für Bildung, Wissenschaft und Kultur. Er hat hiebei die besondere Zweckbestimmung der einzelnen Bundesmuseen zu berücksichtigen. Dazu gehören insbesondere der Personalbedarf, der Sachbedarf der wissenschaftlichen Aktivitäten und der Ausstellungen, die Neuerwerbungen sowie die Instandhaltungserfordernisse.
 (5) Die zum 2. Mai 1998 in Durchführung begriffenen baulichen Investitionsvorhaben sind vom bisherigen Auftraggeber auf seine Kosten fertig zu stellen.
 (6) Der Bund kann von ihm überlassenes Sammlungsgut bzw. Teile davon einem Bundesmuseum zur Abwendung materieller Schäden oder aus zwingenden staatspolitischen Interessen nach vorheriger Rücksprache entziehen. Für durch die Entziehung entstandene Schäden kann der Bund nicht haftbar gemacht werden.
 
@@ -164,9 +164,9 @@ language_status: "official"
 (2) Soweit im Folgenden nicht anderes bestimmt wird, sind die übrigen Bestimmungen des Abschnittes 2, ausgenommen § 11, auf die Österreichische Nationalbibliothek anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40027213","since":"2002-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40059358","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 15. (1) Der Bund leistet der Österreichischen Nationalbibliothek für die Aufwendungen, die ihr in Erfüllung ihres kulturpolitischen Auftrages entstehen, ab dem 1. Jänner 2002 eine jährliche Basisabgeltung in Höhe von 20 602 000 €.
+§ 15. (1) Der Bund leistet der Österreichischen Nationalbibliothek für die Aufwendungen, die ihr in Erfüllung ihres kulturpolitischen Auftrages entstehen, ab dem 1. Jänner 2005 eine jährliche Basisabgeltung in Höhe von 20 778 000 €.
 (2) Zusätzlich zu der Abgeltung gemäß Abs. 1 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel erhöhte Aufwendungen unter der Voraussetzung vergüten, dass dies trotz zweckmäßiger, wirtschaftlicher und sparsamer Gebarung der Anstalt und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
 (3) Die Abgeltungen gemäß Abs. 1 und Abs. 2 hat der Bund der Österreichischen Nationalbibliothek nach Bedarf monatlich im Voraus zu überweisen.
 (4) Die zum 31. Dezember 2001 in Durchführung begriffenen baulichen Investitionsvorhaben sind vom bisherigen Auftraggeber auf seine Kosten fertig zu stellen.
@@ -238,47 +238,36 @@ language_status: "official"
 (2) Die §§ 5 Abs. 4 und 15 Abs. 1 sowie die Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40027221","since":"2002-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40059360","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Anlage A**
-Vom jeweiligen Überlassungsvertrag können folgende Liegenschaften bzw. Liegenschaftsteile im derzeit genutzten Ausmaß erfasst sein. Im Überlassungsvertrag sind die Flächen planlich darzustellen:
-____________________________________________________________________
-Museum KG Nr. Katastralgemeinde EZ Anmerkung
-____________________________________________________________________
-Albertina 01004 Innere Stadt 14 Teile
-01004 Innere Stadt 1747 Teile
-____________________________________________________________________
-Kunsthistorisches
-Museum mit Museum 01004 Innere Stadt 10 Zur Gänze
-für Völkerkunde 01004 Innere Stadt 1 Teile
-und 01004 Innere Stadt 5 Teile
-Österreichischem 01004 Innere Stadt 1839 Teile
-Theatermuseum 81102 Ambras 105 Teile
-____________________________________________________________________
-Museum moderner
-Kunst Stiftung 01006 Landstraße 4158 Zur Gänze
-Ludwig Wien 01006 Landstraße 4159 Zur Gänze
-____________________________________________________________________
-Naturhistorisches
-Museum 01004 Innere Stadt 9 Zur Gänze
-____________________________________________________________________
-Österreichische 01006 Landstraße 1302 Teile
-Galerie Belvedere 01657 Leopoldstadt 5805 Zur Gänze
-____________________________________________________________________
-MAK - 01004 Innere Stadt 1268 Zur Gänze
-Österreichisches 01006 Landstraße 932 Teile
-Museum für Flakturm Arenberg 3404 Super-
-angewandte Kunst ädifikat
-01510 Pötzleinsdorf 151 Zur Gänze
-01510 Pötzleinsdorf 327 Zur Gänze
-____________________________________________________________________
-Technisches
-Museum Wien mit
-Österreichischer 01210 Penzing 1846 Zur Gänze
-Mediathek 01009 Mariahilf 1190 Teile
-____________________________________________________________________
-Österreichische 01004 Innere Stadt 1 Teile
-National- 01004 Innere Stadt 14 Teile
-bibliothek 01004 Innere Stadt 7448 Zur Gänze
-____________________________________________________________________
-Das Palais Mollard, 1010 Wien, Herrengasse 9, (KG Nr. 01004, Innere Stadt, EZ 7448) wird der Österreichischen Nationalbibliothek erst nach Teilneubau und Generalsanierung zur Verfügung stehen. Die von der Österreichischen Nationalbibliothek zu tragenden Kosten sind daher in der Basisabgeltung gemäß § 15 Abs. 1 nicht enthalten.
+| Vom jeweiligen Überlassungsvertrag können folgende Liegenschaften bzw. Liegenschaftsteile im derzeit genutzten Ausmaß erfasst sein. Im Überlassungsvertrag sind die Flächen planlich darzustellen: |
+| Museum | KG Nr. | Katastralgemeinde | EZ | Anmerkung |
+| Albertina | 01004 | Innere Stadt | 13 | Teile |
+| 01004 | Innere Stadt | 14 | Teile |
+| 01004 | Innere Stadt | 15 | Teile |
+| 01004 | Innere Stadt | 16 | Teile |
+| 01004 | Innere Stadt | 1747 | Teile |
+| Kunsthistorisches | 01004 | Innere Stadt | 10 | Zur Gänze |
+| Museum mit Museum | 01004 | Innere Stadt | 1 | Teile |
+| für Völkerkunde und | 01004 | Innere Stadt | 5 | Teile |
+| Österreichischem | 01004 | Innere Stadt | 1839 | Teile |
+| Theatermuseum | 81102 | Ambras | 105 | Teile |
+| Naturhistorisches |
+| Museum | 01004 | Innere Stadt | 9 | Zur Gänze |
+| Österreichische | 01006 | Landstraße | 1302 | Teile |
+| Galerie Belvedere | 01006 | Landstraße | 4158 | Zur Gänze |
+| 01006 | Landstraße | 4159 | Zur Gänze |
+| 01657 | Leopoldstadt | 5805 | Zur Gänze |
+| MAK - Österreichisches | 01004 | Innere Stadt | 1268 | Zur Gänze |
+| Museum für angewandte | Flakturm Arenberg | 3404 | Superädifikat |
+| Kunst | 01510 | Pötzleinsdorf | 151 | Zur Gänze |
+| 01510 | Pötzleinsdorf | 327 | Zur Gänze |
+| Technisches Museum |
+| Wien mit Österrei- | 01210 | Penzing | 1846 | Zur Gänze |
+| chischer Mediathek | 01009 | Mariahilf | 1190 | Teile |
+| Österreichische | 01004 | Innere Stadt | 1 | Teile |
+| Nationalbibliothek | 01004 | Innere Stadt | 7 | Zur Gänze |
+| 01004 | Innere Stadt | 14 | Teile |
+| 01004 | Innere Stadt | 448 | Zur Gänze |
+| 01004 | Innere Stadt | 1747 | Teile |
