@@ -146,6 +146,12 @@ language_status: "official"
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
 § 108b. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 108a bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 115
+<!-- {"label":"§ 115","id":"NOR40006154","since":"1985-01-01"} -->
+
+**Bemessungsgrundlage für die erhöhte Alterspension**
+§ 115. Hat der Versicherte einen Anspruch auf die erhöhte Alterspension gemäß § 134 erworben, so gebühren, wenn es für ihn günstiger ist, die auf die Zeit bis zum Beginn des Pensionsaufschubes entfallenden Steigerungsbeträge von der Bemessungsgrundlage, die sich bei Beginn des Pensionsaufschubes nach den am Stichtag der erhöhten Alterspension in Geltung gestandenen Rechtsvorschriften ergeben hätte.
+
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40006174","since":"1981-06-01","amended_by":"BGBl. Nr. 284/1981"} -->
 
@@ -171,6 +177,15 @@ language_status: "official"
 § 146. (1) Der Pensionsberechtigte, der eine Ausgleichszulage bezieht, ist verpflichtet, jede Änderung des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Versicherungsträger gemäß § 18 anzuzeigen.
 (2) Der Versicherungsträger hat jeden Pensionsberechtigten, der eine Ausgleichszulage bezieht, innerhalb von jeweils drei Jahren mindestens einmal zu einer Meldung seines Nettoeinkommens und seiner Unterhaltsansprüche sowie aller Umstände, die für die Höhe des Richtsatzes maßgebend sind, zu verhalten. Kommt der Pensionsberechtigte der Aufforderung des Versicherungsträgers innerhalb von zwei Monaten nach ihrer Zustellung nicht nach, so hat der Versicherungsträger die Ausgleichszulage mit dem dem Ablauf von weiteren zwei Monaten folgenden Monatsersten zurückzuhalten. Die Ausgleichszulage ist, sofern sie nicht wegzufallen hat, unter Bedachtnahme auf die Bestimmungen des § 144 nachzuzahlen, wenn der Pensionsberechtigte seine Meldepflicht erfüllt oder der Versicherungsträger auf andere Weise von der maßgebenden Sachlage Kenntnis erhalten hat.
 (3) Die Träger der Sozialhilfe haben bezüglich aller Bezieher einer Ausgleichszulage, die sich gewöhnlich in ihrem Zuständigkeitsbereich aufhalten, ihnen bekanntgewordene Änderungen des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Versicherungsträger mitzuteilen.
+
+## § 147
+<!-- {"label":"§ 147","id":"NOR40006198","since":"1985-01-01","amended_by":"BGBl. Nr. 486/1984"} -->
+
+**Tragung des Aufwandes für die Ausgleichszulage**
+§ 147. (1) Die Ausgleichszulage ist unbeschadet der Bestimmungen des Abs. 2 von dem Land zu ersetzen, in dem der Sitz des Trägers der Sozialhilfe liegt, der für den Empfänger der Ausgleichszulage zuständig ist oder wäre. Der Ersatz für Ausgleichszulagen ist dem Versicherungsträger monatlich mit einem Betrag in der Höhe des voraussichtlichen Aufwandes der im folgenden Monat zur Auszahlung gelangenden Ausgleichszulagen zu bevorschussen.
+(2) Eine Beteiligung des Bundes am Aufwand der ausgezahlten Ausgleichszulagen richtet sich nach dem jeweiligen Finanzausgleichsgesetz.
+(3) Das Land hat die von ihm ersetzten Beträge an Ausgleichszulagen auf die Träger der Sozialhilfe des Landes in dem Verhältnis aufzuteilen, das sich aus den Betragssummen an Ausgleichszulage ergibt, die im jeweiligen Jahr an jene Empfänger der Ausgleichszulage überwiesen wurden, die in den verbandsangehörigen Gemeinden ihren ständigen Wohnsitz hatten.
+(4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 169d
 <!-- {"label":"§ 169d","id":"NOR40006270","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
@@ -425,23 +440,23 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 „Soweit der Pensionsberechtigte nach dem 31. Dezember 1982 noch Eigentümer land(forst)wirtschaftlicher Flächen ist, ist in jenen Fällen, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt wird, vor dem 1. Jänner 1983 gelegen ist, § 140 Abs. 7 und 8 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1982 in Geltung gestandenen Fassung mit der Maßgabe anzuwenden, daß der Ermittlung des Einkommens gemäß § 140 Abs. 7 des Bauern-Sozialversicherungsgesetzes 21,6 vH des zuletzt festgestellten Einheitswertes zugrunde zu legen sind.“
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40006421","since":"1984-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR40006407","since":"1985-01-01","amended_by":"BGBl. Nr. 486/1984"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 592/1983, zu BGBl. Nr. 559/1978)**
-(1) Die Bestimmungen der §§ 51 Abs. 2, 121 Abs. 1, 122 Abs. 1, 130 Abs. 1 und 136 Abs. 1 lit. c des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 4, 11, 12, 13 lit. a und 15 lit. a sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1983 liegt. Die Bestimmung des § 136 Abs. 1 lit. c des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1983 in Geltung gestandenen Fassung ist auch auf Hinterbliebenenpensionen anzuwenden, für die der Stichtag nach dem 31. Dezember 1983 liegt, wenn diese von einer Alterspension bemessen werden, deren Stichtag vor dem 1. Jänner 1984 liegt.
-(2) Die Bestimmungen der §§ 56 Abs. 5 und 122 Abs. 3 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1983 in Geltung gestandenen Fassung sind für vor dem 1. Jänner 1984 gelegene Zeiten des Zusammentreffens eines Pensionsanspruches aus der Pensionsversicherung mit Erwerbseinkommen mit der Maßgabe weiterhin entsprechend anzuwenden, daß die Durchführung eines Jahresausgleiches von Amts wegen bis 31. Dezember 1985 möglich ist.
-(3) Die Bestimmungen der §§ 60 Abs. 1 und 144 Abs. 2 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 7 und 19 sind nur anzuwenden, wenn die Antragstellung nach dem 31. Dezember 1983 erfolgt ist.
-(4) Ist durch die rückwirkende Zuerkennung oder Erhöhung einer Leistung aus einer Pensionsversicherung ein Überbezug an Zuschlägen gemäß § 130 Abs. 5 und § 136 Abs. 4 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1983 in Geltung gestandenen Fassung entstanden, so ist dieser Überbezug gegen die Pensionsnachzahlung aufzurechnen. Dies gilt auch dann, wenn Anspruchsberechtigter auf die Pensionsnachzahlung der (die) im gemeinsamen Haushalt lebende Ehegatte (Ehegattin) ist.
-(5) Für Beitragsmonate der Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz,
-- a) die während des Bestandes eines Anspruches auf Alterspension nach § 121 Abs. 1 des Bauern-Sozialversicherungsgesetzes und
-- b) die bis zum 31. Dezember 1983 erworben worden sind,
-ist die Bestimmung des § 131 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1983 in Geltung gestandenen Fassung entsprechend anzuwenden. Ein durch das Außerkrafttreten dieser Zuschlagsregelung entstehender Rest von weniger als 12 Beitragsmonaten ist hiebei anteilsmäßig zu berücksichtigen.
-(6) Die Bestimmungen des § 140 Abs. 12 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 18 lit. c sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt werden soll, nach dem 31. Dezember 1983 liegt. Sie gelten nicht für Hinterbliebenenpensionen, deren Stichtag zwar nach dem 31. Dezember 1983 liegt, die aber nach einer Pension anfallen, deren Stichtag vor dem 1. Jänner 1984 gelegen ist.
-(7) Soweit nach Abs. 6 die Bestimmungen des § 140 Abs. 12 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 18 lit. c nicht anzuwenden sind, ist eine Vervielfachung der Einkommensbeträge unter Bedachtnahme auf § 47 des Bauern-Sozialversicherungsgesetzes für das Kalenderjahr 1984 nur mit dem um 0,5 erhöhten halben für dieses Kalenderjahr festgesetzten Anpassungsfaktor vorzunehmen.
-(8) Soweit es sich um Anspruchsberechtigungen und Leistungsverpflichtungen handelt, die nach dem 31. Dezember 1983 für Zeiträume festgestellt werden, die vor dem 1. Jänner 1984 liegen, sind für diese Zeiträume die im Art. I Z 2, 3, 8, 9, 13 lit. b, 15 lit. b und lit. c, 16, 17, 18 lit. a und lit. b und 22 genannten Bestimmungen der §§ 26 Abs. 1 und 2, 46 Abs. 2 und 3, 62 Abs. 3, 67 Abs. 4, 130 Abs. 5, 136 Abs. 1 zweiter Satz und Abs. 4, 138, 139, 140 Abs. 4 lit. a und lit. m und 173 Abs. 3 des Bauern-Sozialversicherungsgesetzes in der vor dem 1. Jänner 1984 in Geltung gestandenen Fassung anzuwenden.
-(9) Der Aufnahme einer selbständigen oder unselbständigen Erwerbstätigkeit im Sinne des § 122 Abs. 2 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 12 lit. d ist ab 1. Jänner 1984 eine vor diesem Zeitpunkt aufgenommene Erwerbstätigkeit, sofern sie über den 31. Dezember 1983 andauert, gleichzusetzen.
+**(Anm.: aus BGBl. Nr. 284/1981, zu BGBl. Nr. 559/1978)**
+(1) Personen, die gemäß § 2a letzter Satz des Bauern-Sozialversicherungsgesetzes in der am 31. Mai 1981 in Geltung gestandenen Fassung in der Pensionsversicherung pflichtversichert waren, bleiben pflichtversichert, solange die für den Bestand der Pflichtversicherung nach den bisherigen Vorschriften maßgeblichen Voraussetzungen weiterhin zutreffen.
+(2) Personen, die gemäß § 5 Abs. 1 Z 3 des Bauern-Sozialversicherungsgesetzes in der am 31. Mai 1981 in Geltung gestandenen Fassung von der Pflichtversicherung in der Kranken- und Pensionsversicherung ausgenommen waren, nach den Bestimmungen des § 5 Abs. 1 Z 3 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 3 aber nicht mehr ausgenommen wären, bleiben ausgenommen, solange die für die Ausnahme von der Pflichtversicherung in der Kranken- und Pensionsversicherung nach den bisherigen Vorschriften maßgeblichen Voraussetzungen weiterhin zutreffen.
+(3) Personen, die am 31. Mai 1981 nach den in diesem Zeitpunkt in Geltung gestandenen Vorschriften in der Kranken- und Pensionsversicherung pflichtversichert waren, nach § 5 Abs. 1 Z 3 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 3 lit. a von dieser Pflichtversicherung aber ausgenommen wären, bleiben pflichtversichert, solange die für den Bestand der Pflichtversicherung maßgeblichen Voraussetzungen weiterhin zutreffen.
+(4) Die im § 4 Z 1 des Bauern-Sozialversicherungsgesetzes genannten Personen, die nach den Bestimmungen des § 5 Abs. 2 Z 4 des Bauern-Sozialversicherungsgesetzes in der am 31. Mai 1981 in Geltung gestandenen Fassung von der Pflichtversicherung in der Krankenversicherung ausgenommen waren, nach den Bestimmungen des § 5 Abs. 2 Z 4 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 3 lit. c aber nicht mehr ausgenommen wären, bleiben ausgenommen, solange die für die Ausnahme von der Pflichtversicherung in der Krankenversicherung nach den bisherigen Vorschriften maßgeblichen Voraussetzungen weiterhin zutreffen. Bei diesen Personen ist für die Feststellung der Leistungsansprüche als Angehörige aus der Krankenversicherung ihres Ehegatten der Bezug der Pension (Übergangspension) einschließlich Ausgleichszulage dem Erwerbseinkommen aus einem land(forst)wirtschaftlichen Betrieb gleichzuhalten.
+(5) Personen, die am 31. Mai 1981 nach den in diesem Zeitpunkt in Geltung gestandenen Vorschriften in der Krankenversicherung pflichtversichert waren, nach § 5 Abs. 2 Z 4 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 3 lit. c von dieser Pflichtversicherung ausgenommen wären, bleiben pflichtversichert, solange die für den Bestand der Pflichtversicherung maßgeblichen Voraussetzungen weiterhin zutreffen.
+(6) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. Mai 1981 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für den am 31. Mai 1981 bestandenen Leistungsanspruch gegeben sind.
+(7) Die Bestimmungen des § 78 Abs. 2 Z 1 und Abs. 6 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 gelten ab 1. Juni 1981 auch für Versicherungsfälle, die vor dem 1. Juni 1981 eingetreten sind.
+(8) Die Bestimmungen der §§ 126, 127, 136 und 139 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 8, 9, 12 und 14 sind hinsichtlich des Anspruches auf Witwerpension nur anzuwenden, wenn der Versicherungsfall nach dem 31. Mai 1981 eingetreten ist.
+(9) Der unter Anwendung der im Abs. 8 bezeichneten Bestimmungen zu bemessende Betrag einer Witwerpension gemäß § 127 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 9 gebührt unter Bedachtnahme auf § 46 des Bauern-Sozialversicherungsgesetzes ab 1. Juni 1981 zu einem Drittel, ab 1. Jänner 1989 zu zwei Drittel und ab 1. Jänner 1995 in voller Höhe. Die Teilung erstreckt sich verhältnismäßig auf den als Grundbetrag und den als Steigerungsbetrag geltenden Betrag.
+(10) Abs. 7 gilt nicht für Witwerpensionen, die auch bei Weitergeltung der am 31. Mai 1981 in Geltung gestandenen Fassung des § 128 des Bauern-Sozialversicherungsgesetzes gebührt hätten.
+(11) Die Bestimmung des § 130 Abs. 4 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 11 ist nur in den Fällen anzuwenden, in denen der Stichtag nach dem 31. Mai 1981 liegt.
+(12) Die Bestimmung des § 137 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 13 ist nur in den Fällen anzuwenden, in denen die Wiederverehelichung nach dem 31. Mai 1981 erfolgt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40006422","since":"1984-01-01"} -->
@@ -451,6 +466,19 @@ ist die Bestimmung des § 131 des Bauern-Sozialversicherungsgesetzes in der am 3
 **(Anm.: aus BGBl. Nr. 592/1983, zu BGBl. Nr. 559/1978)**
 (1) Die am 1. Jänner 1984 in Geltung stehenden Richtsätze nach § 141 Abs. 1 lit. a und b des Bauern-Sozialversicherungsgesetzes sind um 30 S zu erhöhen. Die sich daraus ergebende Erhöhung der Ausgleichszulage ist von Amts wegen festzustellen. Eine Neufeststellung der Ausgleichszulage wird hiedurch nicht bewirkt.
 (2) Die am 31. Dezember 1983 in Geltung gestandenen Beträge des § 56 Abs. 1 und 3 des Bauern-Sozialversicherungsgesetzes sind mit der für das Kalenderjahr 1984 kundgemachten Richtzahl nicht zu vervielfachen.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40006427","since":"1985-01-01"} -->
+
+**Artikel IV**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 486/1984, zu BGBl. Nr. 559/1978)**
+(1) Im Art. II Abs. 9 der 4. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 284/1981, hat der erste Satz zu lauten:
+„Der unter Anwendung der im Abs. 8 bezeichneten Bestimmungen zu bemessende Betrag einer Witwerpension gemäß § 127 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 9 gebührt unter Bedachtnahme auf § 46 des Bauern-Sozialversicherungsgesetzes ab 1. Juni 1981 zu einem Drittel, ab 1. Jänner 1989 zu zwei Drittel und ab 1. Jänner 1995 in voller Höhe.“
+(2) Abweichend von den Bestimmungen des § 26 Abs. 1 des Bauern-Sozialversicherungsgesetzes beträgt das Ausmaß des aus Mitteln der Pensionsversicherung zur Krankenversicherung der Pensionisten zu leistenden Beitrages
+| für das Jahr 1985 | 10,0 vH, |
+| für das Jahr 1986 | 10,3 vH. |
+(3) Art. IV Abs. 3 der 7. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 592/1983, wird aufgehoben.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR40006390","since":"1979-01-01"} -->
