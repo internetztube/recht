@@ -18,11 +18,6 @@ language_status: "official"
 § 3. Der Sprengel des Bezirksgerichts Bleiburg umfaßt folgende Gemeinden:
 | Bleiburg, Globasnitz, Neuhaus. |
 
-## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR12007439","since":"1977-07-01"} -->
-
-§ 4. (Anm.: Aufgehoben durch Art. I Z 1 lit. a der V, BGBl. Nr. 37/1977)
-
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR12007441","since":"1973-01-01"} -->
 
@@ -52,21 +47,6 @@ language_status: "official"
 
 § 13. Der Sprengel des Bezirksgerichts Klagenfurt umfaßt die Stadt mit eigenem Statut Klagenfurt und folgende Gemeinden:
 | Ebental, Grafenstein, Keutschach, Köttmannsdorf, Krumpendorf, Ludmannsdorf, Magdalensberg, Maria Rain, Maria Saal, Maria Wörth, Moosburg, Pörtschach am Wörther See, Poggersdorf, Schiefling am See, Techelsberg am Wörther See. |
-
-## Art. 1 § 14
-<!-- {"label":"Art. 1 § 14","id":"NOR12007449","since":"1977-07-01"} -->
-
-§ 14. (Anm.: Aufgehoben durch Art. II Z 1 lit. a der V, BGBl. Nr. 37/1977)
-
-## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12007452","since":"1977-07-01"} -->
-
-§ 17. (Anm.: Aufgehoben durch Art. II Z 1 lit. a der V, BGBl. Nr. 37/1977)
-
-## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR12007454","since":"1977-07-01"} -->
-
-§ 19. (Anm.: Aufgehoben durch Art. II Z 1 lit. a der V, BGBl. Nr. 37/1977)
 
 ## Art. 1 § 23
 <!-- {"label":"Art. 1 § 23","id":"NOR12007458","since":"1977-07-01","amended_by":"BGBl. Nr. 37/1977"} -->
