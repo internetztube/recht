@@ -669,7 +669,7 @@ zu enthalten.
 
 Kreditaufnahmen
 § 48. (1) Das Arbeitsmarktservice darf über Beschluß des Verwaltungsrates mit Zustimmung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen Kredite aufnehmen, wenn
-- 1. in einem Kalenderjahr voraussichtlich ein Beitrag an die Gebarung Arbeitsmarktpolitik gemäß § 1 Abs. 1 Z 4 in Verbindung mit § 6 Abs. 3 des Arbeitsmarktpolitikfinanzierungsgesetzes fällig wird, der durch verfügbare Mittel der Arbeitsmarktrücklage (§ 50) nicht gedeckt ist, oder
+- 1. in einem Kalenderjahr voraussichtlich ein Beitrag an die Gebarung Arbeitsmarktpolitik gemäß § 1 Abs. 1 Z 9 in Verbindung mit § 6 Abs. 4 des Arbeitsmarktpolitikfinanzierungsgesetzes fällig wird, der durch verfügbare Mittel der Arbeitsmarktrücklage (§ 50) nicht gedeckt ist, oder
 - 2. die Sicherung der Aufwendungen gemäß § 41 Abs. 1 kurzfristig und vorübergehend die Zuführung zusätzlicher Mittel erfordert.
 (2) Der Gesamtrahmen jeweils aushaftender Kredite gemäß Abs. 1 Z 1 darf 20 vH der voraussichtlichen Einnahmen des Bundes aus Arbeitslosenversicherungsbeiträgen (§ 1 Abs. 1 Z 1 des Arbeitsmarktpolitikfinanzierungsgesetzes) des jeweiligen Budgetjahres nicht übersteigen.
 (3) Kredite gemäß Abs. 1 Z 2 sind jährlich spätestens anläßlich der vorläufigen Abrechnung gemäß § 7 Abs. 3 des Arbeitsmarktpolitikfinanzierungsgesetzes zu tilgen.
@@ -688,17 +688,14 @@ Sonderbewertungsrechte
 <!-- {"label":"§ 50","id":"NOR40013476","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Arbeitsmarktrücklage
-§ 50. (1) Das durch Überweisungen des Bundes gemäß § 1 Abs. 2 Z 9 in Verbindung mit § 6 Abs. 4 des Arbeitsmarktpolitikfinanzierungsgesetzes entstehende Vermögen ist durch Bildung einer besonderen Rücklage (Arbeitsmarktrücklage) zu binden.
-(2) Innerhalb der Arbeitsmarktrücklage ist eine zweckgebundene Rücklage für Haftungsübernahmen gemäß §§ 27a Abs. 8 und 35a des Arbeitsmarktförderungsgesetzes (Haftungsrücklage) zu bilden. Die Haftungsrücklage bleibt bei der Beurteilung der Vermögenslage des Arbeitsmarktservice im Sinne des § 6 Abs. 3 des Arbeitsmarktpolitikfinanzierungsgesetzes außer Betracht.
-(3) Die Haftungsrücklage gemäß Abs. 2 beträgt 0,5 vH der durchschnittlichen jährlichen Ausgaben des Bundes im Rahmen der gebundenen Gebarung Arbeitsmarktpolitik (§ 1 Abs. 2 des Arbeitsmarktpolitikfinanzierungsgesetzes) in den letzten fünf Jahren (Berechnungsgrundlage). Diese Haftungsrücklage darf jedoch die jederzeit verfügbaren Mittel der Arbeitsmarktrücklage nicht übersteigen. Sie ist jährlich auf Grund des Bundesrechnungsabschlusses der zweckgebundenen Gebarung Arbeitsmarktpolitik des Vorjahres festzulegen. Vermindert sich auf Grund dieser Berechnung die Haftungsrücklage gegenüber der des Vorjahres, so ist die Zweckbindung nur insoweit aufzuheben, als sie nicht bereits durch Haftungsübernahmen in den Vorjahren in Anspruch genommen ist.
-(4) Die Rücklage ist gewinnbringend so anzulegen, daß die Zwecke gemäß § 1 Abs. 1 Z 4 in Verbindung mit § 6 Abs. 4 des Arbeitsmarktpolitikfinanzierungsgesetzes sowie die Zwecke gemäß Abs. 2 und 3 und § 51 erfüllt werden können. Die Einnahmen aus Provisionen für Haftungen sind der Haftungsrücklage zuzuführen.
+§ 50. (1) Das durch Überweisungen des Bundes gemäß § 1 Abs. 2 Z 13 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994, entstehende Vermögen ist durch Bildung einer besonderen Rücklage (Arbeitsmarktrücklage) zu binden.
+(2) Die Arbeitsmarktrücklage ist gewinnbringend so anzulegen, dass sie umgehend für Zwecke des § 51 herangezogen werden kann.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40013477","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-Auflösung der Rücklage
-§ 51. (1) Das Arbeitsmarktservice darf die Arbeitsmarktrücklage jährlich im Höchstausmaß von 1,5 vH der im Bundesfinanzgesetz für das jeweilige Jahr veranschlagten Einnahmen aus Arbeitslosenversicherungsbeiträgen (§ 1 Abs. 1 Z 1 des Arbeitsmarktpolitikfinanzierungsgesetzes) auflösen und die dadurch freiwerdenden Mittel für Baumaßnahmen und die Ausstattung von Geschäftsstellen des Arbeitsmarktservice heranziehen, wenn es für die Durchführung des Kundendienstes des Arbeitsmarktservice erforderlich ist.
-(2) Das Arbeitsmarktservice darf die Arbeitsmarktrücklage in einem Ausmaß von 10 vH des im geltenden bundesfinanzgesetzlichen Ansatzes für Leistungen im Sinne des 2. Teiles, 3. Hauptstück ausgewiesenen Betrages auflösen und die dadurch freiwerdenden Mittel zur Finanzierung solcher Leistungen verwenden, wenn es dies für die Behebung außergewöhnlicher lokaler oder regionaler Schwierigkeiten auf dem Arbeitsmarkt für erforderlich hält.
+**Auflösung der Rücklage**
+§ 51. Das Arbeitsmarktservice hat die Arbeitsmarktrücklage im Auftrag des Bundesministers für Wirtschaft und Arbeit ganz oder teilweise aufzulösen und die dadurch freiwerdenden Mittel zur Finanzierung von Leistungen zur Erfüllung der Aufgaben gemäß § 29 zu verwenden.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12108651","since":"1994-07-01"} -->
