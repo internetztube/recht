@@ -1,0 +1,19 @@
+---
+title: "Bundesstraßen-Planungs- und Errichtungsgesellschaft für Wien"
+short: "Bundesstraßen-Planungs- und Errichtungsgesellschaft für Wien"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 372/1985"
+source_id: "10011605"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundesstraßen-Planungs- und Errichtungsgesellschaft für Wien
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40255301","since":"1985-08-11"} -->
+
+§ 8. (1) Für die Bereitstellung des Grundkapitals der Gesellschaft gemäß § 3 ist im Bundesfinanzgesetz 1985 der finanzgesetzliche Ansatz 1/64292 „Straßengesellschaften; Anlagen (gesetzliche Verpflichtungen)“ zu eröffnen. Die Bereitstellung der Mittel für die Kosten gemäß § 6 hat im Bundesfinanzgesetz 1985 beim finanzgesetzlichen Ansatz 1/64298 „Straßengesellschaften Aufwendungen“ zu erfolgen.
+(2) Der Bundesminister für Finanzen wird ermächtigt, im Jahre 1985 den beim Ansatz 1/64298 anfallenden Mehrausgaben von höchstens 3 Millionen Schilling zuzustimmen und sie durch Ausgabenersparungen bei zweckgebundenen Ausgabenansätzen des Titels 1/642 „Bundesstraßenverwaltung“ zu bedecken.
