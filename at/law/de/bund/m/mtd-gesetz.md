@@ -639,7 +639,7 @@ Strafbestimmungen
 § 35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz, hinsichtlich der §§ 6, 25 und 29 im Einvernehmen mit dem Bundesminister für Unterricht und Kunst, betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40029508","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 36","id":"NOR40037548","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 Inkrafttreten
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -648,3 +648,4 @@ Inkrafttreten
 (4) Die Inhaltsübersicht, § 3 Abs. 1 samt Überschrift, § 3 Abs. 2, § 3 Abs. 3 Z 1 und 2, § 5, § 6 samt Überschrift, § 6a samt Überschrift, § 7 samt Überschrift, § 7a Abs. 1, 2, 4 und 5 samt Überschrift, § 7b samt Überschrift, § 8 samt Überschrift, § 10 Abs. 3 und 4, § 11 samt Überschrift, § 11a samt Überschrift, § 11b samt Überschrift, § 11c samt Überschrift, § 12 samt Überschrift, § 17 Abs. 1 Z 2, § 17 Abs. 3, § 17a samt Überschrift, § 17b samt Überschrift, die Überschrift zu § 25, § 26 samt Überschrift, § 29, § 32 Abs. 5, § 33 Z 3, die Überschrift zu § 36 sowie § 36 Abs. 3 bis 5 treten mit 1. Juli 1996 in Kraft.
 (5) § 17 Abs. 4 tritt mit 1. Juli 1996 außer Kraft.
 (6) § 7a Abs. 2, 3 und 5, § 8 Abs. 3 und § 12 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft.
+(7) § 7a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2002 tritt mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung des Bundesgesetzes BGBl. I Nr. 169/2002 folgenden Monatsersten, in Kraft.
