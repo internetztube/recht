@@ -1799,6 +1799,11 @@ Die Anwartschaft (Pension) darf das im § 197 Abs. 5 und den darauf beruhenden R
 - 1. auf alle Versicherungsfälle des Todes, in denen der Stichtag nach dem 31. Dezember 1994 liegt. In den Fällen des § 145 Abs. 1 Z 4 und 5 ist, sofern der Stichtag der Pension des (der) Verstorbenen vor dem 1. Juli 1993 liegt, § 145 Abs. 1 in der am 30. Juni 1993 geltenden Fassung mit der Maßgabe anzuwenden, daß der Hundertsatz von 60 durch den im § 145 Abs. 1 erster Satz in der ab 1. Jänner 1995 geltenden Fassung genannten Hundertsatz ersetzt wird;
 - 2. auf die gemäß § 136 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 der 4. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 283/1981, gebührenden Witwerpensionen, in denen der Versicherungsfall nach dem 31. Mai 1981 eingetreten ist, mit Ausnahme der im Art. II Abs. 5 der 4. Novelle zum Gewerblichen Sozialversicherungsgesetz bezeichneten Pensionen.
 
+## § 264
+<!-- {"label":"§ 264","id":"NOR12098776","since":"1995-12-22","amended_by":"BGBl. Nr. 832/1995"} -->
+
+§ 264. § 263 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 832/1995 tritt am 1. Jänner 1996 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
