@@ -380,7 +380,7 @@ sofern es sich hiebei um leichte und vereinzelte Arbeiten handelt und die unter 
 §33. (entfällt samt Überschrift, Art.IV Z2 der Kundmachung)
 
 ## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR12107141","since":"1993-04-21","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"Art. 2 § 34","id":"NOR12112096","since":"1996-08-21","amended_by":"BGBl. Nr. 410/1996"} -->
 
 **Vollziehung**
 §34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -391,3 +391,4 @@ sofern es sich hiebei um leichte und vereinzelte Arbeiten handelt und die unter 
 - 5. hinsichtlich aller anderen Bestimmungen der Bundesminister für Arbeit und Soziales.
 (2) Die §§18 Abs.3a, 19 Abs.2 und 3 sowie §27a, in der Fassung des Bundesgesetzes BGBl. Nr.175/1992, treten mit 1.Mai 1992 in Kraft.
 (3) §6 Abs.8 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 tritt mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren ist er jedoch noch nicht anzuwenden.
+(4) §1 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.410/1996 tritt mit 1.Juli 1996 in Kraft. Mit diesem Zeitpunkt tritt §17 Abs.5 außer Kraft.
