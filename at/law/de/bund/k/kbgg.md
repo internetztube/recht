@@ -159,6 +159,28 @@ außer Ansatz. Wird nachgewiesen, in welchem Ausmaß Einkünfte vor Beginn oder 
 **Datenübermittlung**
 § 17. Die Krankenversicherungsträger haben den Abgabenbehörden die Daten, die für die Finanzämter zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen. Dies sind insbesondere Name, Sozialversicherungsnummer, Geschlecht und Adresse der bezugsberechtigten Person, Name und Sozialversicherungsnummer des Kindes, für welches Kinderbetreuungsgeld bezogen wird, Anspruchsvoraussetzung gemäß § 9, die Höhe des Auszahlungsbetrages, die Länge des Bezugszeitraumes dieser Leistung sowie Name, Geschlecht und Sozialversicherungsnummer des zweiten Elternteils bei Abgabepflicht gemäß § 18 Abs. 1 Z 1 und 2.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR40104819","since":"2002-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
+
+Höhe der Abgabe
+§ 19. (1) Die Abgabe beträgt jährlich
+1. in den Fällen des § 18 Abs. 1 Z 1 und 3 bei einem jährlichen
+Einkommen von
+mehr als 14 000 € ...................................... 3%
+mehr als 18 000 € ...................................... 5%
+mehr als 22 000 € ...................................... 7%
+mehr als 27 000 € ...................................... 9%
+des Einkommens,
+2. in den Fällen des § 18 Abs. 1 Z 2 bei einem Gesamteinkommen
+der beiden Elternteile von
+mehr als 35 000 € ...................................... 5%
+mehr als 40 000 € ...................................... 7%
+mehr als 45 000 € ...................................... 9%
+des Einkommens.
+(2) Als Einkommen für Zwecke der Rückzahlung ausbezahlter Zuschüsse zum Kinderbetreuungsgeld gilt das Einkommen gemäß § 2 Abs. 2 EStG 1988 zuzüglich steuerfreier Einkünfte im Sinne des § 3 Abs. 1 Z 5 lit. a bis d EStG 1988 und Beträge nach den §§ 10 und 12 EStG 1988, soweit sie bei der Ermittlung des Einkommens abgezogen wurden. Werden Gewinne nicht nach Führung ordnungsgemäßer Bücher und Aufzeichnungen, sondern nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt, sind diese Einkünfte zu erhöhen. Die Erhöhung beträgt
+- 1. bei Einkünften aus Land- und Forstwirtschaft 40 vH des Einheitswertes des land- und forstwirtschaftlichen Vermögens,
+- 2. bei Einkünften aus Gewerbebetrieben 10 vH dieser Einkünfte.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40021722","since":"2002-01-01"} -->
 
