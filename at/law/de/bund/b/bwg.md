@@ -2841,7 +2841,7 @@ Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Unternehmen, d
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12057727","since":"1999-04-28","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 107","id":"NOR12057974","since":"1999-07-23","amended_by":"BGBl. I Nr. 123/1999"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -2864,6 +2864,7 @@ Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Unternehmen, d
 (13) § 1 Abs. 1 Z 18 lit. c, § 1 Abs. 2 Z 2, § 2 Z 10, § 2 Z 23 lit. a, § 3 Abs. 1 Z 8, § 3 Abs. 4, § 4 Abs. 4 Z 3, § 5 Abs. 1 Z 5, § 9 Abs. 3 Z 2, § 9 Abs. 7 und Abs. 8, § 15 Abs. 1, § 22 Abs. 3 Z 3 lit. c, § 22d Abs. 3, § 23 Abs. 1 Z 9, § 23 Abs. 3 Z 2, § 23 Abs. 11, § 24 Abs. 3 Z 2 bis 4, § 25 Abs. 4, § 25 Abs. 5, § 25 Abs. 6 Z 4a bis 6, § 25 Abs. 7 Z 2, § 25 Abs. 8, § 25 Abs. 9, § 25 Abs. 10, § 25 Abs. 11 Z 3 und 4, § 25 Abs. 12, § 25 Abs. 13, § 26 Abs. 1, § 26 Abs. 2, § 26 Abs. 3, § 26 Abs. 5, § 27 Abs. 3, § 27 Abs. 4a, § 43 Abs. 3, der Entfall von § 44 Abs. 4 Z 3, § 44 Abs. 4 Z 4, § 51 Abs. 10, § 59 Abs. 5, § 62 Z 3, § 63 Abs. 6 Z 2, § 63 Abs. 6a, § 63 Abs. 7, § 70 Abs. 1 Z 4, § 70 Abs. 4 Z 2, § 70a Abs. 1, § 71 Abs. 3 Z 4, § 73 Abs. 1 Z 13, § 75 Abs. 1 Z 3, § 77 Abs. 4 Z 19, § 77 Abs. 5, § 77 Abs. 6 und Abs. 7, § 77a Abs. 2, § 79 Abs. 4, § 93 Abs. 3, § 93 Abs. 5 Z 11, § 99 Z 6a, § 102 Abs. 1 Z 1 und Abs. 6, § 103 Z 10 lit. a bis c und lit. f, § 103 Z 18, § 103 Z 25a und 25b und die Anlage 2 zu § 43, Teil 2, Position 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/1998 treten mit 1. Jänner 1999 in Kraft.
 (14) Das Inhaltsverzeichnis hinsichtlich § 103a und § 103a in der Fassung des Bundesgesetzes BGBl. I Nr. 63/1999 treten mit 1. Jänner 1999 in Kraft.
 (15) Das Inhaltsverzeichnis hinsichtlich des XIX. Abschnitts, § 4 Abs. 6, § 10 Abs. 4 Z 2, § 25 Abs. 6 Z 7, § 35 Abs. 1 Z 3, § 38 Abs. 4, § 61 Abs. 1, § 62 Z 1, Z 14 und 15, § 64 Abs. 6, § 73 Abs. 1 Z 10, § 75 Abs. 3 Z 6, § 77 Abs. 4 Z 17, § 92 Abs. 7, Abschnitt XIX samt Überschrift, § 98 Abs. 2 Z 10 und § 99 Z 13 und 14, § 103 Z 28b, Z 30b bis 30d und Z 32a sowie Anlage 2 zu § 43, Teil 1, Passiva, Z 4 und 5 der Posten unter der Bilanz, in der Fassung des Bundesgesetzes BGBl. I Nr. 63/1999 treten mit 1. Mai 1999 in Kraft.
+(16) Das Inhaltsverzeichnis hinsichtlich des XXIII. Abschnitts, § 3 Abs. 3 Z 6, § 23 Abs. 4 Z 2, § 30 Abs. 7, § 82 Abs. 1 und 6 und § 102a in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1999 treten am 1. Juli 1999 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
