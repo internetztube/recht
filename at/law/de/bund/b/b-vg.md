@@ -307,12 +307,12 @@ Artikel 25. (1) Der Sitz des Nationalrates ist die Bundeshauptstadt Wien.
 ## Art. 26
 <!-- {"label":"Art. 26","id":"NOR12014040","since":"1993-05-01","amended_by":"BGBl. Nr. 470/1992"} -->
 
-Artikel 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechtes der Männer und Frauen, die am Stichtag der Wahl das 19. Lebensjahr vollendet haben, nach den Grundsätzen der Verhältniswahl gewählt. Für die Wahl besteht Wahlpflicht in den Bundesländern, in denen dies durch Landesgesetz angeordnet wird. Durch Bundesgesetz werden die näheren Bestimmungen über das Wahlverfahren und über die allfällige Wahlpflicht getroffen. In diesem Bundesgesetz sind insbesondere auch die Gründe festzusetzen, aus denen eine Nichtteilnahme an der Wahl trotz Wahlpflicht als entschuldigt gilt.
-(2) Das Bundesgebiet wird in räumlich geschlossene Wahlkreise geteilt, deren Grenzen die Landesgrenzen nicht schneiden dürfen. Die Zahl der Abgeordneten ist auf die Wahlberechtigten eines Wahlkreises (Wahlkörper) im Verhältnis der Bürgerzahl der Wahlkreise, das ist der Zahl der Bundesbürger zu verteilen, die nach dem Ergebnis der letzten Volkszählung in den Wahlkreisen ihren ordentlichen Wohnsitz hatten. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
-(3) Der Wahltag muß ein Sonntag oder ein anderer öffentlicher Ruhetag sein.
-(4) Wählbar ist jeder Wahlberechtigte, der am Stichtag der Wahl das 21. Lebensjahr vollendet hat.
-(5) Die Ausschließung vom Wahlrecht und von der Wählbarkeit kann nur die Folge einer gerichtlichen Verurteilung oder Verfügung sein.
-(6) Zur Durchführung und Leitung der Wahlen zum Nationalrat, der Wahl des Bundespräsidenten und von Volksabstimmungen nach Artikel 46 sowie zur Mitwirkung bei der Überprüfung von Volksbegehren sind Wahlbehörden zu bestellen, denen als stimmberechtigte Beisitzer Vertreter der wahlwerbenden Parteien anzugehören haben, bei der Hauptwahlbehörde überdies Beisitzer, die dem richterlichen Stand angehören oder angehört haben. Die in der Wahlordnung festzusetzende Anzahl dieser Beisitzer ist - abgesehen von den dem richterlichen Berufsstande entstammenden Beisitzern - auf die wahlwerbenden Parteien nach ihrer bei der letzten Wahl zum Nationalrat festgestellten Stärke aufzuteilen.
+Art. 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechtes der Männer und Frauen, die vor dem 1. Jänner des Jahres der Wahl das 18. Lebensjahr vollendet haben, nach den Grundsätzen der Verhältniswahl gewählt. Durch Bundesgesetz werden die näheren Bestimmungen über das Wahlverfahren getroffen.
+(2) Das Bundesgebiet wird in räumlich geschlossene Wahlkreise geteilt, deren Grenzen die Landesgrenzen nicht schneiden dürfen; diese Wahlkreise sind in räumlich geschlossene Regionalwahlkreise zu untergliedern. Die Zahl der Abgeordneten wird auf die Wahlberechtigten der Wahlkreise (Wahlkörper) im Verhältnis der Zahl der Staatsbürger, die nach dem Ergebnis der letzten Volkszählung im jeweiligen Wahlkreis ihren ordentlichen Wohnsitz hatten, vermehrt um die Zahl der Staatsbürger, die am Zähltag im Bundesgebiet zwar keinen ordentlichen Wohnsitz hatten, aber in einer Gemeinde des jeweiligen Wahlkreises in der Wählerevidenz eingetragen waren, verteilt; in gleicher Weise wird die Zahl der einem Wahlkreis zugeordneten Abgeordneten auf die Regionalwahlkreise verteilt. Die Wahlordnung zum Nationalrat hat ein abschließendes Ermittlungsverfahren im gesamten Bundesgebiet vorzusehen, durch das sowohl ein Ausgleich der den wahlwerbenden Parteien in den Wahlkreisen zugeteilten als auch eine Aufteilung der noch nicht zugeteilten Mandate nach den Grundsätzen der Verhältniswahl erfolgt. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
+(3) Der Wahltag muß ein Sonntag oder ein anderer öffentlicher Ruhetag sein. Treten Umstände ein, die den Anfang, die Fortsetzung oder die Beendigung der Wahlhandlung verhindern, so kann die Wahlbehörde die Wahlhandlung auf den nächsten Tag verlängern oder verschieben.
+(4) Wählbar sind alle Männer und Frauen, die am Stichtag die österreichische Staatsbürgerschaft besitzen und vor dem 1. Jänner des Jahres der Wahl das 19. Lebensjahr vollendet haben.
+(5) Die Ausschließung vom Wahlrecht und von der Wählbarkeit kann nur die Folge einer gerichtlichen Verurteilung sein.
+(6) Zur Durchführung und Leitung der Wahlen zum Nationalrat, der Wahl des Bundespräsidenten und von Volksabstimmungen sowie zur Mitwirkung bei der Überprüfung von Volksbegehren und Volksbefragungen sind Wahlbehörden zu bestellen, denen als stimmberechtigte Beisitzer Vertreter der wahlwerbenden Parteien anzugehören haben, bei der Bundeswahlbehörde überdies Beisitzer, die dem richterlichen Stand angehören oder angehört haben. Die in der Wahlordnung festzusetzende Anzahl dieser Beisitzer ist - abgesehen von den dem richterlichen Berufsstande entstammenden Beisitzern - auf die wahlwerbenden Parteien nach ihrer bei der letzten Wahl zum Nationalrat festgestellten Stärke aufzuteilen. Die Stimmabgabe im Ausland bei Wahlen zum Nationalrat, der Wahl des Bundespräsidenten sowie bei Volksabstimmungen muß nicht vor einer Wahlbehörde erfolgen. Die näheren Bestimmungen über die Stimmabgabe im Ausland können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 (7) Die Wählerverzeichnisse werden von den Gemeinden im übertragenen Wirkungsbereich angelegt.
 
 ## Art. 27
@@ -419,7 +419,7 @@ Artikel 40. (1) Die Beschlüsse der Bundesversammlung werden von ihrem Vorsitzen
 
 D. Der Weg der Bundesgesetzgebung.
 Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat als Anträge seiner Mitglieder, des Bundesrates oder eines Drittels der Mitglieder des Bundesrates sowie als Vorlagen der Bundesregierung.
-(2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Hauptwahlbehörde dem Nationalrat zur Behandlung vorzulegen. Das Volksbegehren muß eine durch Bundesgesetz zu regelnde Angelegenheit betreffen und kann in Form eines Gesetzesantrages gestellt werden.
+(2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Bundeswahlbehörde dem Nationalrat zur Behandlung vorzulegen. Das Volksbegehren muß eine durch Bundesgesetz zu regelnde Angelegenheit betreffen und kann in Form eines Gesetzesantrages gestellt werden.
 
 ## Art. 42
 <!-- {"label":"Art. 42","id":"NOR12011519","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
@@ -492,7 +492,7 @@ Art. 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesministe
 
 Artikel49b. (1) Eine Volksbefragung über eine Angelegenheit von grundsätzlicher und gesamtösterreichischer Bedeutung, zu deren Regelung der Bundesgesetzgeber zuständig ist, hat stattzufinden, sofern der Nationalrat dies auf Grund eines Antrages seiner Mitglieder oder der Bundesregierung nach Vorberatung im Hauptausschuß beschließt. Wahlen sowie Angelegenheiten, über die ein Gericht oder eine Verwaltungsbehörde zu entscheiden hat, können nicht Gegenstand einer Volksbefragung sein.
 (2) Ein Antrag gemäß Abs.1 hat einen Vorschlag für die der Volksbefragung zugrunde zu legende Fragestellung zu enthalten. Diese hat entweder aus einer mit „ja“ oder „nein“ zu beantwortenden Frage oder aus zwei alternativen Lösungsvorschlägen zu bestehen.
-(3) Volksbefragungen sind unter sinngemäßer Anwendung von Art.45 und 46 durchzuführen. Die Hauptwahlbehörde hat das Ergebnis einer Volksbefragung dem Nationalrat sowie der Bundesregierung vorzulegen.
+(3) Volksbefragungen sind unter sinngemäßer Anwendung von Art.45 und 46 durchzuführen. Die Bundeswahlbehörde hat das Ergebnis einer Volksbefragung dem Nationalrat sowie der Bundesregierung vorzulegen.
 
 ## Art. 50
 <!-- {"label":"Art. 50","id":"NOR12012627","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
@@ -586,8 +586,12 @@ Artikel 55. (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der V
 ## Art. 56
 <!-- {"label":"Art. 56","id":"NOR12014043","since":"1993-05-01","amended_by":"BGBl. Nr. 470/1992"} -->
 
-**F. Stellung der Mitglieder des Nationalrates und des Bundesrates.**
-Artikel 56. Die Mitglieder des Nationalrates und die Mitglieder des Bundesrates sind bei der Ausübung dieses Berufes an keinen Auftrag gebunden.
+F. Stellung der Mitglieder des Nationalrates
+und des Bundesrates.
+Artikel 56. (1) Die Mitglieder des Nationalrates und die Mitglieder des Bundesrates sind bei der Ausübung dieses Berufes an keinen Auftrag gebunden.
+(2) Hat ein Mitglied des Nationalrates aus Anlaß seiner Ernennung zum Mitglied der Bundesregierung oder zum Staatssekretär auf sein Mandat verzichtet, so ist ihm nach dem Ausscheiden aus diesem Amt, in den Fällen des Art. 71 nach der Enthebung von der Betrauung mit der Fortführung der Verwaltung, von der zuständigen Wahlbehörde das Mandat erneut zuzuweisen, wenn es nicht gegenüber der Wahlbehörde binnen acht Tagen auf die Wiederausübung des Mandates verzichtet hat.
+(3) Durch diese erneute Zuweisung endet das Mandat jenes Mitgliedes des Nationalrates, welches das Mandat des vorübergehend ausgeschiedenen Mitgliedes innegehabt hat, sofern nicht ein anderes Mitglied des Nationalrates, das später in den Nationalrat eingetreten ist, bei seiner Berufung auf sein Mandat desselben Wahlkreises gegenüber der Wahlbehörde die Erklärung abgegeben hat, das Mandat vertretungsweise für das vorübergehend ausgeschiedene Mitglied des Nationalrates ausüben zu wollen.
+(4) Abs. 2 und 3 gelten auch, wenn ein Bewerber die auf ihn gefallene Wahl zum Mitglied des Nationalrates aus Anlaß seiner Ernennung zum Mitglied der Bundesregierung oder zum Staatssekretär nicht angenommen hat.
 
 ## Art. 57
 <!-- {"label":"Art. 57","id":"NOR12009291","since":"1979-10-01","amended_by":"BGBl. Nr. 134/1979"} -->
@@ -929,9 +933,9 @@ Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
 Viertes Hauptstück.
 Gesetzgebung und Vollziehung der Länder.
 A. Allgemeine Bestimmungen.
-Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. Deren Mitglieder werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller nach den Landtagswahlordnungen wahlberechtigten männlichen und weiblichen Landesbürger gewählt. Durch Landesgesetz werden die näheren Bestimmungen über das Wahlverfahren und über die allfällige Wahlpflicht getroffen. In diesem Landesgesetz sind insbesondere auch die Gründe festzusetzen, aus denen eine Nichtteilnahme an der Wahl trotz Wahlpflicht als entschuldigt gilt; sie dürfen nicht weiter gezogen sein als in der Wahlordnung zum Nationalrat.
-(2) Die Landtagswahlordnungen dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger ziehen als die Wahlordnung zum Nationalrat.
-(3) Die Wähler üben ihr Wahlrecht in Wahlkreisen aus, von denen jeder ein geschlossenes Gebiet umfassen muß. Die Zahl der Abgeordneten ist auf die Wahlkreise im Verhältnis der Bürgerzahl zu verteilen. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
+Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. Deren Mitglieder werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller nach den Landtagswahlordnungen wahlberechtigten männlichen und weiblichen Landesbürger gewählt. Durch Landesgesetz werden die näheren Bestimmungen über das Wahlverfahren und über die allfällige Wahlpflicht getroffen. In diesem Landesgesetz sind insbesondere auch die Gründe festzusetzen, aus denen eine Nichtteilnahme an der Wahl trotz Wahlpflicht als entschuldigt gilt.
+(2) Die Landtagswahlordnungen dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger ziehen als die Bundesverfassung für Wahlen zum Nationalrat.
+(3) Die Wähler üben ihr Wahlrecht in Wahlkreisen aus, von denen jeder ein geschlossenes Gebiet umfassen muß. Die Zahl der Abgeordneten ist auf die Wahlkreise im Verhältnis der Bürgerzahl zu verteilen. Die Landtagswahlordnung kann ein abschließendes Ermittlungsverfahren im gesamten Landesgebiet vorsehen, durch das sowohl ein Ausgleich der den wahlwerbenden Parteien in den Wahlkreisen zugeteilten als auch eine Aufteilung der noch nicht zugeteilten Mandate nach den Grundsätzen der Verhältniswahl erfolgt. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
 (4) Öffentlichen Bediensteten, die sich um ein Mandat im Landtag bewerben oder die zu Abgeordneten eines Landtages gewählt werden, ist die für die Bewerbung um das Mandat oder für die Ausübung des Mandates erforderliche freie Zeit zu gewähren. Durch Landesverfassungsgesetz kann für solche öffentlichen Bedienstete auch im übrigen eine dem Art. 59a entsprechende Regelung getroffen werden.
 
 ## Art. 96
@@ -939,6 +943,7 @@ Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. D
 
 Artikel 96. (1) Die Mitglieder des Landtages genießen die gleiche Immunität wie die Mitglieder des Nationalrates; die Bestimmungen des Artikels 57 sind sinngemäß anzuwenden.
 (2) Die Bestimmungen der Artikel 32 und 33 gelten auch für die Sitzungen der Landtage und ihrer Ausschüsse.
+(3) Durch Landesgesetz kann für Mitglieder des Landtages, die aus Anlaß ihrer Wahl in den Bundesrat oder in die Landesregierung auf ihr Mandat verzichten, eine dem Art. 56 Abs. 2 bis 4 entsprechende Regelung getroffen werden.
 
 ## Art. 97
 <!-- {"label":"Art. 97","id":"NOR12010781","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
