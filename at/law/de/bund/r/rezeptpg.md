@@ -50,20 +50,19 @@ language_status: "official"
 (5) Der Apotheker ist berechtigt, in besonderen Notfällen Arzneimittel auch ohne Vorliegen eines Rezeptes abzugeben; jedoch nur in der kleinsten im Handel erhältlichen Packung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12131600","since":"1972-11-24"} -->
+<!-- {"label":"§ 5","id":"NOR12141885","since":"1998-06-19","amended_by":"BGBl. I Nr. 78/1998"} -->
 
 § 5. (1) Beim Bundesministerium für Gesundheit und Umweltschutz ist als beratendes Organ in Fragen der Abgabebeschränkung von Arzneimitteln eine Kommission (Rezeptpflichtkommission) einzurichten.
 (2) Der Rezeptpflichtkommission haben als Mitglieder anzugehören:
-- a) Der Vorstand eines österreichischen Universitätsinstitutes für Pharmakologie;
-- b) ein Vertreter der Österreichischen Apothekerkammer;
-- c) ein Vertreter der Österreichischen Ärztekammer;
-- d) ein Vertreter der Bundeskammer der Tierärzte Österreichs;
-- e) ein Vertreter des Hauptverbandes der Österreichischen Sozialversicherungsträger;
-- f) der Leiter der Bundesanstalt für chemische und pharmazeutische Untersuchungen;
-- g) der Leiter der Bundesstaatlichen Anstalt für experimentell-pharmakologische und balneologische Untersuchungen;
-- h) ein Experte der Hersteller pharmazeutischer Produkte.
+- 1. der Vorstand eines österreichischen Universitätsinstitutes für Pharmakologie;
+- 2. ein Vertreter der Österreichischen Apothekerkammer;
+- 3. ein Vertreter der Österreichischen Ärztekammer;
+- 4. ein Vertreter der Bundeskammer der Tierärzte Österreichs;
+- 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger;
+- 6. ein Vertreter des Bundesinstitutes für Arzneimittel;
+- 7. ein Experte der Hersteller pharmazeutischer Produkte.
 (3) Für jedes Mitglied ist ein Stellvertreter zu bestellen.
-(4) Die Mitglieder der Rezeptpflichtkommission und deren Stellvertreter sind, soweit es sich um Mitglieder des Lehrkörpers einer österreichischen Universität handelt, im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung, die in Abs. 2 lit. b bis e und h genannten Mitglieder und deren Stellvertreter nach Anhören der beteiligten Interessenvertretungen vom Bundesminister für Gesundheit und Umweltschutz für die Dauer von fünf Jahren zu bestellen. Die Tätigkeit in der Rezeptpflichtkommission ist ehrenamtlich auszuüben. Allfällige Reisekosten sind den Mitgliedern der Rezeptpflichtkommission nach den Bestimmungen der für Bundesbedienstete jeweils geltenden Reisegebührenvorschrift zu ersetzen.
+(4) Die Mitglieder der Rezeptpflichtkommission und deren Stellvertreter sind, soweit es sich um Mitglieder des Lehrkörpers einer österreichischen Universität handelt, im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung, die in Abs. 2 Z 2 bis 5 und 7 genannten Mitglieder und deren Stellvertreter nach Anhören der beteiligten Interessenvertretungen vom Bundesminister für Gesundheit und Umweltschutz für die Dauer von fünf Jahren zu bestellen. Die Tätigkeit in der Rezeptpflichtkommission ist ehrenamtlich auszuüben. Allfällige Reisekosten sind den Mitgliedern der Rezeptpflichtkommission nach den Bestimmungen der für Bundesbedienstete jeweils geltenden Reisegebührenvorschrift zu ersetzen.
 (5) Der Bundesminister für Gesundheit und Umweltschutz hat einen Beamten seines Ministeriums mit dem Vorsitz in der Rezeptpflichtkommission zu betrauen.
 
 ## § 6
@@ -102,3 +101,11 @@ mitzuwirken.
 <!-- {"label":"§ 9","id":"NOR12131605","since":"1972-11-24"} -->
 
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit und Umweltschutz, hinsichtlich des § 5 Abs. 4, soweit es sich um Mitglieder des Lehrkörpers einer österreichischen Universität handelt, im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung, betraut.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12161721","since":"1998-06-19"} -->
+
+**Artikel 6**
+**Schlußbestimmung**
+**(Anm.: aus BGBl. I Nr. 78/1998, zu § 5, BGBl. Nr. 413/1972)**
+Eine allfällige Änderung der Rechtsform des Bundesinstitutes für Arzneimittel bleibt einem eigenen Bundesgesetz vorbehalten.
