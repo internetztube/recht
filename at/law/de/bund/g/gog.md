@@ -190,19 +190,24 @@ Anzeige von Ausschließungs- und Befangenheitsgründen
 (3) Der Präsident des Gerichtshofes erster Instanz kann aus dienstlichen Interessen vom Abs. 2 abweichende Vertretungsregelungen treffen. Erforderlichenfalls kann er auch Richter anderer Gerichte desselben Gerichtshofsprengels mit der Vertretung in Justizverwaltungsangelegenheiten betrauen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12016422","since":"1998-02-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 26","id":"NOR12017346","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 § 26. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Bezirksgericht zufallenden gerichtlichen Geschäfte sind jeweils im vorhinein für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung der Leiter der einzelnen Gerichtsabteilungen erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind.
-(2) Für die systemisierten Richterplanstellen - abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung - sind Gerichtsabteilungen zu eröffnen. Weder für die Sprengelrichter (§ 65 Abs. 2 letzter Satz RDG) noch für die Vertretungsrichter (§ 77 Abs. 3 bis 6 RDG) dürfen eigene Gerichtsabteilungen eröffnet werden.
+(2) Für die systemisierten Richterplanstellen - abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung - sind Gerichtsabteilungen zu eröffnen. Weder für die Sprengelrichter (§ 65a RDG) noch für die Vertretungsrichter (§ 77 Abs. 3 bis 6 und 8 RDG) dürfen eigene Gerichtsabteilungen eröffnet werden.
 (3) Die Rechtssachen nach § 49 Abs. 2 Z 1 bis 2c und Abs. 3 JN sowie die Außerstreitangelegenheiten nach §§ 109 bis 114a JN sind derselben Gerichtsabteilung zuzuweisen. Wenn diese Rechtssachen wegen des Geschäftsumfanges mehreren Gerichtsabteilungen zuzuweisen sind, sind sie so zu verteilen, daß alle dieselbe Personengruppe (Eltern und Kinder, Ehegatten und geschiedene Ehegatten) betreffenden familienrechtlichen Angelegenheiten zu derselben Gerichtsabteilung gehören.
 (3a) Der Gerichtsabteilung nach Abs. 3 sind auch die Angelegenheiten zum Schutz vor Gewalt in der Familie nach § 382b EO zuzuweisen.
 (4) Die Geschäftsverteilung hat auch Regelungen für die Vertretung der einzelnen Gerichtsabteilungen zu enthalten, wobei für jeden Leiter einer Gerichtsabteilung eine ausreichende Zahl von Vertretern und die Reihenfolge, in der die Vertreter einzutreten haben, zu bestimmen sind. Sind bei einem Bezirksgericht nicht so viele Richter ernannt, als Vertreter erforderlich sind, sind - vorbehaltlich des § 77 Abs. 2 des Richterdienstgesetzes - aus dem Kreise der nach § 77 Abs. 3 des Richterdienstgesetzes heranzuziehenden Richter Vertreter zu bestimmen.
 (5) Bei Bezirksgerichten, bei denen nur eine Richterplanstelle systemisiert ist, sind für kürzere Vertretungen - abweichend vom Abs. 4 - Richter benachbarter Bezirksgerichte gemäß § 77 Abs. 2 des Richterdienstgesetzes als Vertreter zu bestimmen. Für Bezirksgerichte, bei denen nicht mehr als zwei volle Richterplanstellen systemisiert sind, gilt dies mit der Maßgabe, daß in der Reihenfolge der Vertretung zunächst die Richter desselben Bezirksgerichtes zu bestimmen sind.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR12014774","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 26a","id":"NOR12017347","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-§ 26a. Bei der Verteilung der Geschäfte sind gesetzlich vorgesehene Einschränkungen der Auslastung, wie insbesondere nach § 23 Abs. 5a in Verbindung mit § 15c des Mutterschutzgesetzes 1979, BGBl. Nr. 221, nach §§ 76a und 76b des Richterdienstgesetzes, nach § 79 des Richterdienstgesetzes in Verbindung mit § 17 Abs. 1 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr 333, und nach § 37 Abs. 3 des Bundes-Gleichbehandlungsgesetzes, BGBl. Nr. 100/1993, sowie Dienstzuteilungen nach § 78 des Richterdienstgesetzes entsprechend zugrunde zu legen.
+§ 26a. (1) Bei der Verteilung der Geschäfte sind gesetzlich vorgesehene Einschränkungen der Auslastung, wie insbesondere nach § 23 Abs. 5a in Verbindung mit § 15c des Mutterschutzgesetzes 1979, BGBl. Nr. 221, nach §§ 76a und 76b des Richterdienstgesetzes, nach § 79 des Richterdienstgesetzes in Verbindung mit § 17 Abs. 1 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr 333, und nach § 37 Abs. 3 des Bundes-Gleichbehandlungsgesetzes, BGBl. Nr. 100/1993, sowie Dienstzuteilungen nach § 78 des Richterdienstgesetzes entsprechend zugrunde zu legen.
+(2) Bis zu einer gesetzlichen Regelung der Vertretung der Richter sind für folgende Funktionen Einschränkungen der Auslastung im nachgenannten Ausmaß zugrunde zu legen:
+- 1. Präsident der Vereinigung der österreichischen Richter und Vorsitzender der Bundessektion Richter und Staatsanwälte in der Gewerkschaft Öffentlicher Dienst im Ausmaß von je 50 vH,
+- 2. drei Vizepräsidenten der Vereinigung der österreichischen Richter und ein Stellvertreter des Vorsitzenden der Bundessektion Richter und Staatsanwälte in der Gewerkschaft Öffentlicher Dienst im Ausmaß von je 25 vH.
+(3) Die Namen der im Abs. 2 genannten Funktionsträger sind jeweils von den angeführten Organisationen dem Bundesministerium für Justiz bekanntzugeben, das seinerseits die zuständigen Gerichtshofpräsidenten zu verständigen hat.
+(4) Die Ausübung anderer Funktionen in den im Abs. 2 genannten Organisationen kann bei der Verteilung der Geschäfte berücksichtigt werden, wenn eine Einschränkung der Auslastung im Hinblick auf die besondere Bedeutung und den erheblichen Umfang der mit der Funktion verbundenen Aufgaben gerechtfertigt ist.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12014775","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -243,12 +248,12 @@ Anzeige von Ausschließungs- und Befangenheitsgründen
 (4) Die Einteilung der Richter zu den Gerichtstagen hat der Personalsenat im Rahmen der Geschäftsverteilung nach § 26 Abs. 1 vorzunehmen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12014780","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 30","id":"NOR12017348","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
-Gerichtshöfe erster Instanz
+**Gerichtshöfe erster Instanz**
 § 30. (1) Gerichtshöfe erster Instanz sind die Landesgerichte sowie das Handelsgericht Wien, der Jugendgerichtshof Wien und das Arbeits- und Sozialgericht Wien.
 (2) Bei jedem Gerichtshof erster Instanz sind ein Präsident, zumindest ein Vizepräsident und die erforderlichen Richter zu ernennen. Außerdem sind nach Bedarf Rechtspfleger zu bestellen.
-(3) Inwieweit die Gerichtsbarkeit bei den Gerichtshöfen erster Instanz auch durch Sprengelrichter ausgeübt werden kann, bestimmt sich nach § 65 Abs. 2 des Richterdienstgesetzes.
+(3) Inwieweit die Gerichtsbarkeit bei den Gerichtshöfen erster Instanz auch durch Sprengelrichter ausgeübt werden kann, bestimmt sich nach § 65a des Richterdienstgesetzes.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12014781","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -258,10 +263,10 @@ Gerichtshöfe erster Instanz
 (3) Falls der Präsident verhindert ist, seinen Aufgaben nach Abs. 1 nachzukommen, oder falls die Planstelle des Präsidenten nicht besetzt ist, obliegen die Aufgaben nach Abs. 1 dem Vizepräsidenten (bei mehreren Vizepräsidenten bestimmt sich die Reihenfolge nach § 36 Abs. 3 des Richterdienstgesetzes), in Ermangelung eines Vizepräsidenten dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richter, sofern nicht der Präsident des Oberlandesgerichtes aus dienstlichen Interessen eine andere Anordnung trifft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12016423","since":"1998-02-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 32","id":"NOR12017349","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 § 32. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Gerichtshof zufallenden gerichtlichen Geschäfte sind jeweils für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung aller Richter des Gerichtshofes erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend (§ 31 Abs. 2) zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind. Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
-(2) Gerichtsabteilungen dürfen nur nach Maßgabe der systemisierten Richterplanstellen abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung eröffnet werden. Weder für die Sprengelrichter (§ 65 Abs. 2 letzter Satz des Richterdienstgesetzes) noch für die auf Ersatzplanstellen nach dem Allgemeinen Teil des jährlichen Stellenplans ernannten Richter dürfen eigene Gerichtsabteilungen eröffnet werden. Die Leitung einer Gerichtsabteilung schließt nicht aus, daß der Richter in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
+(2) Gerichtsabteilungen dürfen nur nach Maßgabe der systemisierten Richterplanstellen abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung eröffnet werden. Weder für die Sprengelrichter noch für die auf Ersatzplanstellen nach dem Allgemeinen Teil des jährlichen Stellenplans ernannten Richter dürfen eigene Gerichtsabteilungen eröffnet werden. Die Leitung einer Gerichtsabteilung schließt nicht aus, daß der Richter in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
 (3) Innerhalb jedes Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat - unter Bedachtnahme auf seine Aufgaben als Vorsitzender - zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen.
 (4) Bei den Landesgerichten sind die im § 26 Abs. 3 und 3a genannten familienrechtlichen Angelegenheiten demselben Rechtsmittelsenat zuzuweisen; § 26 Abs. 3 (Anm. 1) zweiter Satz ist sinngemäß anzuwenden.
 _____________________________
