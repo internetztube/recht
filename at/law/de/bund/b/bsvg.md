@@ -608,6 +608,14 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 45 S)
 § 92. (1) Der Erkrankte kann auch in eine eigene Krankenanstalt des Versicherungsträgers oder in eine andere als in § 91 genannte Krankenanstalt eingewiesen werden, mit der der Versicherungsträger in einem Vertragsverhältnis steht, wenn im Sprengel der für den Erkrankten zuständigen Landesstelle keine Krankenanstalt im Sinne des § 91 besteht oder der Erkrankte zustimmt. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 91 bei der Anwendung der Bestimmungen des § 90 Abs. 2 gleichzuhalten. § 89 Abs. 3 bis 5 dieses Bundesgesetzes sowie § 149 Abs. 3 bis 5 des Allgemeinen Sozialversicherungsgesetzes sind anzuwenden.
 (2) (Grundsatzbestimmung) Die Verträge mit den in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen vom Versicherungsträger beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten.
 
+## § 93
+<!-- {"label":"§ 93","id":"NOR40006119","since":"1997-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Pflegekostenzuschuß des Versicherungsträgers bei Anstaltspflege**
+§ 93. (1) War die Anstaltspflege notwendig und unaufschiebbar, so hat der Versicherungsträger dem Versicherten einen Pflegekostenzuschuß zu leisten, wenn der Erkrankte in einer Krankenanstalt, mit der keine vertragliche Regelung gemäß § 92 besteht, ohne Einweisung durch den Versicherungsträger untergebracht wurde.
+(2) Der Pflegekostenzuschuß ist in der Satzung des Versicherungsträgers in einem Ausmaß festzusetzen, das der Regelung in den Verträgen gemäß § 149 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes entspricht. Kommen keine Verträge zustande, so ist das Ausmaß des Pflegekostenzuschusses unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers als Krankenversicherungsträger sowie das wirtschaftliche Bedürfnis der Versicherten festzusetzen.
+(3) § 447f Abs. 6 ASVG ist mit der Maßgabe anzuwenden, daß der 10%ige Kostenbeitrag vom Pflegekostenzuschuß zu berechnen und vom Träger der Sozialversicherung einzubehalten ist.
+
 ## § 93a
 <!-- {"label":"§ 93a","id":"NOR40006120","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
 
