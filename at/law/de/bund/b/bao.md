@@ -114,14 +114,6 @@ angegebene Zeitpunkt.
 
 § 13. Juristische Personen, die dem Willen eines anderen Unternehmens (Unternehmers) derart untergeordnet sind, daß sie keinen eigenen Willen haben (Organgesellschaft), haften für diejenigen Abgaben des beherrschenden Unternehmens (Unternehmers), bei denen die Abgabepflicht sich auf den Betrieb des beherrschten Unternehmens gründet.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR12043785","since":"1962-01-01"} -->
-
-§14. (1) Wird ein Unternehmen oder ein im Rahmen eines Unternehmens gesondert geführter Betrieb im ganzen übereignet, so haftet der Erwerber
-- a) für Abgaben, bei denen die Abgabepflicht sich auf den Betrieb des Unternehmens gründet, soweit die Abgaben auf die Zeit seit dem Beginn des letzten, vor der Übereignung liegenden Kalenderjahres entfallen;
-- b) für Steuerabzugsbeträge, die seit dem Beginn des letzten, vor der Übereignung liegenden Kalenderjahres abzuführen waren.
-(2) Die Bestimmungen des Abs.1 gelten nicht bei einem Erwerb aus einer Konkursmasse oder im Zug eines Vollstreckungsverfahrens.
-
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12043786","since":"1962-01-01"} -->
 
