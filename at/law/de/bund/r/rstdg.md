@@ -98,27 +98,27 @@ Dauer und Ablauf des Ausbildungsdienstes
 (5) Der Präsident des Oberlandesgerichtes hat im Einvernehmen mit den in Betracht kommenden Verwaltungsstellen dem Richteramtsanwärter Gelegenheit zu geben, die Einrichtungen und die Arbeitsweisen der Dienststellen des Bundes kennenzulernen, die für die Tätigkeit des Richters oder des Staatsanwaltes von Bedeutung sind. Zu diesem Zweck sind Exkursionen zu den betreffenden Dienststellen, verbunden mit Vorträgen durch Vertreter dieser Dienststellen, zu veranstalten.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR12105332","since":"1988-05-01","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 9a","id":"NOR12106081","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
 
-Ausbildung beim Rechtsanwalt.
+Ausbildung beim Rechtsanwalt
 § 9a. (1) Der Ausschuß der Rechtsanwaltskammer hat eine Liste der Rechtsanwälte zu führen, die bereit sind, einen Richteramtsanwärter in ihre Kanzlei aufzunehmen, und Gewähr für eine ordnungsgemäße Ausbildung des Richteramtsanwärters bieten. Der Ausschuß der Rechtsanwaltskammer hat dem örtlich zuständigen Präsidenten des Oberlandesgerichtes im Jänner jedes Jahres eine Ausfertigung dieser Liste zu übermitteln. Änderungen in dieser Liste sind vom Ausschuß der Rechtsanwaltskammer unverzüglich dem Präsidenten des Oberlandesgerichtes mitzuteilen.
 (2) Die Zuteilung zum Rechtsanwalt obliegt dem Präsidenten des Oberlandesgerichtes; sie ist nur innerhalb des Oberlandesgerichtssprengels zulässig, für den der Richteramtsanwärter ernannt ist. Zwischen Rechtsanwalt und Richteramtsanwärter darf kein Angehörigkeitsverhältnis im Sinne des § 34 bestehen.
 (3) Die Ausbildung beim Rechtsanwalt darf frühestens nach dem zweiten Jahr des Ausbildungsdienstes beginnen. Die Zuteilung ist so vorzunehmen, daß in diesen Ausbildungsabschnitt nicht die Zeit des Prüfungsurlaubes und der Ablegung der Richteramtsprüfung fällt.
 (4) Der Präsident des Oberlandesgerichtes hat dem Rechtsanwalt und dem Ausschuß der Rechtsanwaltskammer den vorgesehenen Zeitraum der Zuteilung mindestens zwei Monate vor Beginn der Zuteilung bekanntzugeben. Termine von Kursen, Übungen, Seminaren, Exkursionen und anderen derartigen Veranstaltungen, an denen der Richteramtsanwärter teilnehmen soll, sowie festgelegte Urlaube sind dem Rechtsanwalt spätestens zwei Wochen vorher mitzuteilen. Die Pflicht zur Anzeige einer Dienstverhinderung im Sinne des § 62 Abs. 1 besteht auch gegenüber dem Rechtsanwalt.
 (5) Während der Zuteilung bleibt das öffentlich-rechtliche Dienstverhältnis des Richteramtsanwärters zum Bund aufrecht; zwischen Richteramtsanwärter und Rechtsanwalt wird kein Dienstverhältnis begründet. Der Rechtsanwalt haftet für den Richteramtsanwärter als seinen Erfüllungsgehilfen nach den Bestimmungen des bürgerlichen Rechts. Das Dienstnehmerhaftpflichtgesetz, BGBl. Nr. 80/1965, findet sinngemäß Anwendung. Das Amtshaftungsgesetz, BGBl. Nr. 20/1949, und das Organhaftpflichtgesetz, BGBl. Nr. 181/1967, sind nicht anzuwenden.
-(6) Der Rechtsanwalt kann sich gemäß § 15 der Rechtsanwaltsordnung, RGBl. Nr. 96/1868, durch den Richteramtsanwärter vertreten lassen. Der Ausschuß der Rechtsanwaltskammer hat dem Richteramtsanwärter eine Urkunde auszustellen, wonach dieser auf die Dauer der Zuteilung gemäß § 15 der Rechtsanwaltsordnung vertretungsbefugt ist. Die Nachsicht vom Erfordernis der Rechtsanwaltsprüfung im Sinn des § 31 Abs. 3 der Zivilprozeßordnung und des § 45a Abs. 1 der Strafprozeßordnung 1975 gilt als erteilt, der Nachweis der in den angeführten Bestimmungen geforderten Praxiszeiten als erbracht.
-(7) Der Richteramtsanwärter ist verpflichtet, vor Beginn seiner Zuteilung dem Präsidenten des Oberlandesgerichtes nachzuweisen, daß für ihn zur Deckung von allfälligen Schadenersatzansprüchen eine Haftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich zugelassenen Versicherer besteht. Die Mindestversicherungssumme ist mit 500 000 S zu vereinbaren. Die Kosten der Mindestversicherung hat der Bund zu tragen. Der Richteramtsanwärter hat die Versicherung während der Dauer seiner Ausbildung beim Rechtsanwalt aufrechtzuerhalten und dies dem Präsidenten des Oberlandesgerichtes auf Verlangen nachzuweisen.
-(8) Der Rechtsanwalt hat für jeden in seiner Kanzlei oder in seinem Auftrag verbrachten Arbeitstag des Richteramtsanwärters 75 vH eines Zweiundzwanzigstels des Gehaltes (§ 65a) und der Dienstzulage (§ 68a Abs. 1 Z 1) eines Richteramtsanwärters an den Präsidenten des Oberlandesgerichtes zu überweisen. Die Überweisung hat jeweils bis längstens 20. des nächsten Kalendermonates zu erfolgen. Dem Rechtsanwalt ist es untersagt, dem Richteramtsanwärter für dessen Tätigkeit ein Entgelt zu geben; ebenso ist es dem Richteramtsanwärter untersagt, für seine Tätigkeit beim Rechtsanwalt von diesem oder von anderen Personen ein Entgelt anzunehmen.
+(6) Während der Zuteilung hat der Richteramtsanwärter die Vertretungsbefugnis eines substitutionsberechtigten Rechtsanwaltsanwärters (§ 15 Abs. 2 der Rechtsanwaltsordnung, RGBl. Nr. 96/1868). Der Ausschuß der Rechtsanwaltskammer hat dem Richteramtsanwärter eine Urkunde auszustellen, wonach dieser für die Dauer der Zuteilung gemäß § 15 Abs. 2 der Rechtsanwaltsordnung vertretungsbefugt ist (große Legitimationsurkunde).
+(7) Der Rechtsanwalt ist verpflichtet, den Richteramtsanwärter im Rahmen seiner Haftpflichtversicherung (§ 21a der Rechtsanwaltsordnung) mitzuversichern.
+(8) Der Rechtsanwalt hat für jeden in seiner Kanzlei oder in seinem Auftrag verbrachten Arbeitstag des Richteramtsanwärters 75 vH eines Zweiundzwanzigstels des Gehaltes (§ 65a) und der Dienstzulage (§ 68a Abs. 1 Z 1) eines Richteramtsanwärters an den Präsidenten des Oberlandesgerichtes zu überweisen. Bei Richteramtsanwärtern mit Herabsetzung der Auslastung nach § 76a oder mit Teilauslastung nach § 15c des Mutterschutzgesetzes 1979 - MSchG, BGBl. Nr. 221/1979, oder § 8 des Eltern-Karenzurlaubsgesetzes - EKUG, BGBl. Nr. 651/1989, beide in der jeweils geltenden Fassung, ist von den gemäß § 76d Abs. 1 halbierten Ansätzen auszugehen. Die Überweisung hat jeweils bis längstens 20. des nächsten Kalendermonates zu erfolgen. Dem Rechtsanwalt ist es untersagt, dem Richteramtsanwärter für dessen Tätigkeit ein Entgelt zu geben; ebenso ist es dem Richteramtsanwärter untersagt, für seine Tätigkeit beim Rechtsanwalt von diesem oder von anderen Personen ein Entgelt anzunehmen.
 (9) Der Richteramtsanwärter hat die Anordnungen des Rechtsanwaltes, die ihm im Rahmen der Ausbildung erteilt werden, zu befolgen, es sei denn, die Befolgung würde gegen ein gesetzliches Verbot oder gegen die guten Sitten verstoßen. Ein pflichtwidriges Verhalten des Richteramtsanwärters ist vom Rechtsanwalt dem Präsidenten des Oberlandesgerichtes anzuzeigen. Der 2. Teil dieses Bundesgesetzes ist auf den Richteramtsanwärter auch für die Zeit seiner Ausbildung beim Rechtsanwalt anzuwenden.
 (10) Für die Zuteilung zum Rechtsanwalt sind die Bestimmungen der Reisegebührenvorschrift 1955, BGBl. Nr. 133, über die Dienstzuteilung anzuwenden, wobei die Kanzlei des Rechtsanwaltes als Dienststelle des Bundes gilt. Reisen, die der Richteramtsanwärter während der Zuteilung zum Rechtsanwalt zum Zweck der Teilnahme an Kursen, Übungen, Seminaren, Exkursionen und anderen derartigen im Rahmen des Ausbildungsdienstes festgesetzten Veranstaltungen unternimmt, gelten nach Maßgabe der Reisegebührenvorschrift 1955 als Dienstreisen. Für Reisen, die der Richteramtsanwärter im Rahmen seiner Verwendung beim Rechtsanwalt unternimmt, hat er ausschließlich gegenüber dem Rechtsanwalt einen zivilrechtlichen Anspruch auf Ersatz des Mehraufwandes, wobei sich Umfang und Höhe dieses Anspruches nach der Reisegebührenvorschrift 1955 richten. Soweit Fahrausweise vom Rechtsanwalt zur Verfügung gestellt werden, entfällt der Anspruch auf Reisekostenvergütung. Der Richteramtsanwärter hat Fahrpreisermäßigungen für öffentliche Verkehrsmittel in Anspruch zu nehmen, sofern für allfällige Kosten von Berechtigungsausweisen oder für allfällige, von der einzelnen Reise unabhängige Vorauszahlungen der Rechtsanwalt aufkommt.
 (11) Auf Ersuchen des Rechtsanwaltes oder des Richteramtsanwärters ist die Ausbildung des Richteramtsanwärters beim Rechtsanwalt vorzeitig zu beenden. Der Präsident des Oberlandesgerichtes hat in diesem Fall die Zuteilung unverzüglich aufzuheben und hievon den Ausschuß der Rechtsanwaltskammer zu verständigen.
 
 ## § 9b
-<!-- {"label":"§ 9b","id":"NOR12103638","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 9b","id":"NOR12106082","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
 
-Ausbildung beim Notar.
-§ 9b. (1) Auf die Ausbildung des Richteramtsanwärters beim Notar ist § 9a mit Ausnahme des Abs. 6 mit der Maßgabe anzuwenden, daß an die Stelle des Ausschusses der Rechtsanwaltskammer die Notariatskammer tritt.
-(2) § 118 Abs. 1 der Notariatsordnung, RGBl. Nr. 75/1871, ist sinngemäß anzuwenden. Geschäfte, der im § 118 Abs. 2 der Notariatsordnung aufgezählten Art können dem Richteramtsanwärter nicht aufgetragen werden.
+Ausbildung beim Notar
+§ 9b. (1) Auf die Ausbildung des Richteramtsanwärters beim Notar ist § 9a mit Ausnahme des Abs. 6 mit der Maßgabe anzuwenden, daß an die Stelle des Ausschusses der Rechtsanwaltskammer die Notariatskammer und an die Stelle der Verweisung auf § 21a der Rechtsanwaltsordnung die Verweisung auf § 22 der Notariatsordnung, RGBl. Nr. 75/1871, treten.
+(2) § 118 Abs. 1 der Notariatsordnung ist sinngemäß anzuwenden. Geschäfte der im § 118 Abs. 2 der Notariatsordnung aufgezählten Art können dem Richteramtsanwärter nicht aufgetragen werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12103639","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
@@ -143,19 +143,21 @@ Leitung des Ausbildungsdienstes.
 (3) Abs. 1 ist von der Finanzprokuratur, vom Rechtsanwalt und vom Notar mit der Maßgabe anzuwenden, daß die Gebiete, auf denen der Richteramtsanwärter verwendet wurde, in einer Verwendungsbestätigung kurz anzuführen sind und eine Beurteilung der Eignung für den Richterberuf zu unterbleiben hat. Die Vorlage der Verwendungsbestätigung hat unmittelbar an den Präsidenten des Oberlandesgerichtes zu erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12103641","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 13","id":"NOR12106083","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
 
-Dienstabwesenheit.
-§ 13. Die Zeit, während der der Richteramtsanwärter aus anderen Gründen als wegen Erholungs- und Prüfungsurlaubes vom Dienst abwesend ist, ist bei der Berechnung der Dauer des Ausbildungsdienstes nicht zu berücksichtigen, soweit sie während eines Ausbildungsjahres insgesamt 30 Arbeitstage überschreitet.
+Dienstabwesenheit
+§ 13. (1) Die Zeit, während der der Richteramtsanwärter aus anderen Gründen als wegen Erholungs- und Prüfungsurlaubes vom Dienst abwesend ist, ist bei der Berechnung der Dauer des Ausbildungsdienstes nicht zu berücksichtigen, soweit sie während eines Ausbildungsjahres insgesamt 30 Arbeitstage überschreitet.
+(2) Die Zeit einer Herabsetzung der Auslastung nach § 76a oder einer Teilauslastung nach dem MSchG oder nach dem EKUG zählt bei der Berechnung der Dauer des Ausbildungsdienstes und der im § 9 Abs. 4 festgelegten Mindest- und Höchstdauer von Ausbildungsstationen nur zur Hälfte.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12103642","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 14","id":"NOR12106084","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
 
 Übungskurse zur Ausbildung.
 § 14. (1) Beim Oberlandesgericht, erforderlichenfalls auch beim Gerichtshof erster Instanz sind Übungskurse zur Ausbildung der Richteramtsanwärter einzurichten.
 (2) Die Übungskurse sollen den Richteramtsanwärter in Stand setzen, seine Rechtskenntnisse praktisch zu verwerten, seine Fähigkeit, Rechtsfälle mündlich und schriftlich darzustellen und zu entscheiden, fördern und sein Verständnis für die gesellschaftlichen und wirtschaftlichen Zusammenhänge und ihre Bedeutung für die Rechtsanwendung wecken.
 (3) Dem Richteramtsanwärter ist im Rahmen von Kursen, Seminaren, Exkursionen und Übungen Gelegenheit zu geben, auch die für den Richter unerläßlichen Kenntnisse auf den Gebieten der Kriminologie, der Rede-, Gesprächs- und Verhandlungstechnik, der Vernehmungstaktik, der Soziologie, der forensischen Medizin, der Psychologie, der Psychiatrie und der automationsunterstützten Datenverarbeitung sowie auf kulturellem, technischem, volkswirtschaftlichem und betriebswirtschaftlichem Gebiet zu erwerben.
 (4) Soweit es mit dem Ausbildungszweck und den dienstlichen Interessen vereinbar ist, ist dem Richteramtsanwärter auch Gelegenheit zu geben, an Aus- und Fortbildungsveranstaltungen anderer Behörden, Anstalten und Organisationen teilzunehmen.
+(5) An den in Abs. 1 bis 3 aufgezählten Veranstaltungen haben auch Richteramtsanwärter mit Herabsetzung der Auslastung oder mit Teilauslastung teilzunehmen. Soweit die Teilnahme an diesen Veranstaltungen die auf Grund der Herabsetzung der Auslastung oder der Teilauslastung vorgesehene dienstliche Anwesenheit des Richteramtsanwärters übersteigt, hat innerhalb der nächsten zehn Wochen ein Ausgleich zu erfolgen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12103643","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
@@ -211,12 +213,13 @@ Ort und Zeit der Richteramtsprüfung.
 (2) Die Richteramtsprüfung soll innerhalb der letzten vier Monate des Ausbildungsdienstes abgelegt werden; eine frühere Ablegung ist nicht zulässig. Die Prüfungstermine sind vom Präsidenten des Oberlandesgerichtes nach Bedarf zu bestimmen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12103649","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 21","id":"NOR12106085","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
 
 Zulassung zur Richteramtsprüfung.
 Prüfungsurlaub.
 § 21. (1) Der Richteramtsanwärter kann frühestens sechs Monate vor Ablauf des vierjährigen Ausbildungsdienstes um die Zulassung zur Richteramtsprüfung ansuchen. Über die Zulassung entscheidet der Präsident des Oberlandesgerichtes.
-(2) Der zur Richteramtsprüfung zugelassene Richteramtsanwärter hat Anspruch auf einen sechswöchigen Prüfungsurlaub. Der Präsident des Oberlandesgerichtes hat den Prüfungsurlaub so festzusetzen, daß er nach Wahl des Richteramtsanwärters entweder der schriftlichen oder der mündlichen Prüfung unmittelbar vorangeht.
+(2) Der zur Richteramtsprüfung zugelassene Richteramtsanwärter hat Anspruch auf einen Prüfungsurlaub zum Selbststudium im Ausmaß von 30 Arbeitstagen. Der Präsident des Oberlandesgerichtes hat den Prüfungsurlaub so festzusetzen, daß er nach Wahl des Richteramtsanwärters entweder der schriftlichen oder der mündlichen Prüfung unmittelbar vorangeht.
+(3) Soweit das Selbststudium in die Zeit einer Herabsetzung der Auslastung oder einer Teilauslastung fällt, erhöht sich der Anspruch auf die für das Selbststudium vorgesehene Zeit auf die doppelte Anzahl von Arbeitstagen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12094574","since":"1962-05-01"} -->
@@ -604,22 +607,22 @@ einem Genesungsheim
 (4) Eine Dienstbefreiung nach Abs. 1 und 3 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12104881","since":"1990-06-01","amended_by":"BGBl. Nr. 259/1990"} -->
+<!-- {"label":"§ 63","id":"NOR12106086","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
 
 Nebenbeschäftigung
 § 63. (1) Nebenbeschäftigung ist jede Beschäftigung, die der Richter außerhalb seines Dienstverhältnisses und einer allfälligen Nebentätigkeit ausübt.
 (2) Der Richter darf keine Nebenbeschäftigung ausüben, die der Würde seines Amtes widerstreiten oder die ihn bei Erfüllung seiner Dienstpflichten behindern oder die Vermutung der Befangenheit in Ausübung des Dienstes hervorrufen oder sonstige wesentliche dienstliche Interessen gefährden könnte. Im Zusammenhang mit der Ausübung von Nebenbeschäftigungen - ausgenommen wissenschaftliche Nebenbeschäftigungen - hat der Richter jeden Hinweis auf sein Richteramt zu unterlassen und dafür zu sorgen, daß ein solcher Hinweis von anderer Seite unterbleibt.
-(3) Dem Richter ist die Ausübung von Nebenbeschäftigungen untersagt, soweit das zeitliche Ausmaß oder die Zeit der Ausübung eine Behinderung bei der Erfüllung der Dienstpflichten mit sich bringen könnte.
+(3) Dem Richter ist die Ausübung von Nebenbeschäftigungen untersagt, soweit das zeitliche Ausmaß oder die Zeit der Ausübung entweder eine Behinderung bei der Erfüllung der Dienstpflichten mit sich bringen könnte oder im Falle einer Herabsetzung der Auslastung, der Teilauslastung oder der Karenzierung zur Pflege eines behinderten Kindes dem Grunde für die Herabsetzung, Teilauslastung oder Karenzierung widerstreitet.
 (4) Dem Richter ist es untersagt, dem Vorstand, dem Aufsichtsrat, dem Verwaltungsrat oder einem sonstigen Organ einer auf Gewinn gerichteten juristischen Person anzugehören. Im Falle der Zugehörigkeit des Richters zu einem Organ einer anderen juristischen Person darf für diese Beschäftigung weder dem Richter selbst noch einer anderen Person ein Entgelt zufließen.
 (5) Die Eintragung von Richtern des Dienststandes in die von den Präsidenten der Gerichtshöfe I. Instanz zu führenden Sachverständigenliste ist unzulässig.
 (6) Die Aufnahme, die Art und das Ausmaß einer erwerbsmäßigen Nebenbeschäftigung sowie deren Beendigung sind unverzüglich der Dienstbehörde zu melden. Wesentliche Änderungen sind gleichfalls unverzüglich bekanntzugeben.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR12104882","since":"1990-06-01","amended_by":"BGBl. Nr. 259/1990"} -->
+<!-- {"label":"§ 63a","id":"NOR12106087","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
 
-Nebentätigkeit
+**Nebentätigkeit**
 § 63a. (1) Nebentätigkeit ist jede dem Richter ohne unmittelbaren Zusammenhang mit seinen dienstlichen Aufgaben in der Rechtsprechung und der Justizverwaltung übertragene weitere Tätigkeit, für die das Richteramt gesetzliche Voraussetzung ist.
-(2) Soweit eine Nebentätigkeit nicht durch die Dienstbehörde des Richters übertragen wird, ist vor Übertragung die Zustimmung der Dienstbehörde einzuholen. Ohne diese Zustimmung ist die Ausübung einer solchen Nebentätigkeit unzulässig.
+(2) Soweit eine Nebentätigkeit nicht durch die Dienstbehörde des Richters übertragen wird, ist vor Übertragung die Zustimmung der Dienstbehörde einzuholen. Ohne diese Zustimmung ist die Ausübung einer solchen Nebentätigkeit unzulässig. Ebenso ist die Zustimmung der Dienstbehörde erforderlich, wenn die Nebentätigkeit während der Zeit einer Herabsetzung der Auslastung oder einer Teilauslastung ausgeübt werden soll.
 (3) Die Zustimmung ist zu versagen, wenn von der Dienstbehörde wahrzunehmende Interessen beeinträchtigt werden.
 (4) Eine Vergütung nach § 25 Abs. 1 des Gehaltsgesetzes 1956 gebührt dem Richter nur insoweit, als die Nebentätigkeit für den Bund ausgeübt wird.
 
@@ -628,6 +631,13 @@ Nebentätigkeit
 
 Anzeige der Verehelichung.
 § 64. Verehelicht sich der Richter, so hat er dies binnen zwei Wochen seiner Dienststelle anzuzeigen.
+
+## § 64a
+<!-- {"label":"§ 64a","id":"NOR12106088","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+
+Bekanntgabe des Besitzes eines Bescheides nach
+dem Behinderteneinstellungsgesetz
+§ 64a. Besitzt der Richter einen Bescheid nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, so hat er dies seiner Dienstbehörde bekanntzugeben.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12103658","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
@@ -908,19 +918,34 @@ Sonderurlaub
 (4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12094635","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
+<!-- {"label":"§ 75","id":"NOR12106089","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
 
 Karenzurlaub
 § 75. (1) Dem Richter kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen, soweit in den Besoldungsvorschriften nicht anderes bestimmt ist.
 (3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann der Bundesminister für Justiz verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
-(4) Für die Gewährung eines Karenzurlaubes, der ununterbrochen mehr als drei Monate dauern soll, ausgenommen er soll im Anschluß an einen Karenzurlaub gemäß § 15 Abs. 1 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, gewährt werden, sowie für eine Verfügung gemäß Abs. 3 ist die Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen erforderlich.
+(4) Für die Gewährung eines Karenzurlaubes, auf den kein Rechtsanspruch besteht und der mehr als fünf Jahre dauern soll, sowie für eine Verfügung gemäß Abs. 3 ist die Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen erforderlich. Bei der Berechnung der fünfjährigen Dauer eines Karenzurlaubes sind in einem öffentlichrechtlichen Dienstverhältnis bereits verbrauchte Karenzurlaube, auf die kein gesetzlicher Rechtsanspruch bestanden hat, einzurechnen.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR12094636","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
+<!-- {"label":"§ 75a","id":"NOR12106090","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
 
-Pflegeurlaub
-§ 75a. (1) Der Richter, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat, unbeschadet der Bestimmung des § 74, Anspruch auf Pflegeurlaub. Dieser Pflegeurlaub darf im Kalenderjahr sechs Werktage nicht übersteigen.
+§ 75a. (1) Dem Richter ist auf sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn er sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), längstens jedoch bis zur Vollendung des 30. Lebensjahres des Kindes. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
+(2) Eine gänzliche Beanspruchung der Arbeitskraft im Sinne des Abs. 1 liegt vor, solange das behinderte Kind
+- 1. das Alter für den Beginn der allgemeinen Schulpflicht (§ 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76) noch nicht erreicht hat und ständiger persönlicher Hilfe und Pflege bedarf,
+- 2. während der Dauer der allgemeinen Schulpflicht wegen Schulunfähigkeit (§ 15 des Schulpflichtgesetzes 1985) entweder von der allgemeinen Schulpflicht befreit ist oder ständiger persönlicher Hilfe und Pflege bedarf,
+- 3. nach Vollendung der allgemeinen Schulpflicht und vor Vollendung des 30. Lebensjahres dauernd bettlägerig ist oder ständiger persönlicher Hilfe und Pflege bedarf.
+(3) Der Richter hat den Antrag auf Gewährung des Karenzurlaubes spätestens drei Monate vor dem angestrebten Wirksamkeitsbeginn einzubringen.
+(4) Der Richter hat den Wegfall einer der Voraussetzungen für die Karenzierung (Abs. 1 und 2) innerhalb von zwei Wochen zu melden.
+(5) Die Zeit des Karenzurlaubes zur Pflege eines behinderten Kindes gilt als ruhegenußfähige Bundesdienstzeit, ist aber für sonstige Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen, soweit in den Besoldungsvorschriften nicht anderes bestimmt ist.
+(6) Die Berücksichtigung als ruhegenußfähige Bundesdienstzeit endet mit dem Ende des Kalendermonates, in dem eine der Voraussetzungen gemäß Abs. 1 und 2 weggefallen ist.
+(7) Ist der Dienstbehörde der Wegfall einer der für die Karenzierung maßgebenden Voraussetzungen (Abs. 1 und 2) zur Kenntnis gelangt, hat sie die Beendigung des Karenzurlaubes mit Ablauf des nächstfolgenden Kalendermonates zu verfügen.
+(8) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung des Karenzurlaubes verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
+
+## § 75b
+<!-- {"label":"§ 75b","id":"NOR12106091","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+
+Pflegefreistellung
+§ 75b. (1) Der Richter, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat - unbeschadet der Bestimmung des § 74 - Anspruch auf Pflegefreistellung. Diese Pflegefreistellung darf im Kalenderjahr sechs Werktage nicht übersteigen.
 (2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Richter in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Richter in Lebensgemeinschaft lebt.
 
 ## § 76
@@ -930,6 +955,60 @@ Unterbrechung des Erholungsurlaubes und Verhinderung des
 Urlaubsantrittes
 § 76. (1) Die kalendermäßige Festlegung des Erholungsurlaubes schließt eine aus besonderen dienstlichen Rücksichten gebotene abändernde Verfügung nicht aus. Der Antritt oder die Fortsetzung des Erholungsurlaubes ist zu ermöglichen, sobald es der Dienst zuläßt.
 (2) Durch eine unvorhergesehene Rückberufung vom Erholungsurlaub verursachte Reisen gelten als Dienstreisen.
+
+## § 76a
+<!-- {"label":"§ 76a","id":"NOR12106092","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+
+Herabsetzung der Auslastung
+§ 76a. (1) Der regelmäßige Dienst des Richters ist auf seinen Antrag zur Pflege
+- 1. eines eigenen Kindes,
+- 2. eines Wahl- oder Pflegekindes oder
+- 3. eines sonstigen Kindes, das dem Haushalt des Richters angehört und für dessen Unterhalt überwiegend er und (oder) sein Ehegatte aufkommt,
+auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
+(2) Die Herabsetzung der Auslastung nach Abs. 1 darf nur - ausgenommen im Falle des § 76c Abs. 5 - für mindestens ein Jahr und längstens bis zum Schuleintritt des Kindes bewilligt werden.
+(3) Diese Herabsetzung der Auslastung ist nur zulässig, wenn
+- 1. das Kind noch nicht schulpflichtig ist,
+- 2. das Kind dem Haushalt des Richters angehört und
+- 3. der Richter das Kind überwiegend selbst betreuen will.
+(4) Der Richter hat den Antrag auf Herabsetzung der Auslastung spätestens drei Monate vor dem angestrebten Wirksamkeitsbeginn einzubringen.
+(5) Die Zeiträume der Herabsetzung der Auslastung gemäß Abs. 1 zur Pflege von Kindern, die das dritte Lebensjahr vollendet haben, dürfen für einen Richter insgesamt vier Jahre nicht übersteigen. Bereits vor der Ernennung zum Richter in einem öffentlich-rechtlichen Dienstverhältnis in Anspruch genommene Begünstigungen gleicher oder ähnlicher Art sind bei der Berechnung der vierjährigen Dauer zu berücksichtigen.
+
+## § 76b
+<!-- {"label":"§ 76b","id":"NOR12106093","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+
+§ 76b. (1) Der regelmäßige Dienst des Richters kann auf seinen Antrag auf die Hälfte ermäßigt werden (Herabsetzung der Auslastung), wenn
+- 1. dies zur Pflege oder Betreuung naher Angehöriger notwendig ist,
+- 2. seit seiner erstmaligen Ernennung zum Richter zumindest zwei Jahre vergangen sind,
+- 3. der Zeitraum der Herabsetzung der Auslastung nicht nach dem 55. Lebensjahr des Richters endet und
+- 4. wichtige dienstliche Interessen nicht entgegenstehen.
+(2) Nahe Angehörige im Sinne des Abs. 1 sind die im § 75b Abs. 2 genannten Personen und die Schwiegereltern.
+(3) Die Auslastung darf nach Abs. 1 nur - ausgenommen im Falle des § 76c Abs. 5 - für mindestens ein Jahr herabgesetzt werden. Für einen Richter dürfen die Zeiträume dieser Herabsetzung insgesamt vier Jahre nicht überschreiten.
+(4) § 76a Abs. 4 und 5 letzter Satz ist anzuwenden.
+
+## § 76c
+<!-- {"label":"§ 76c","id":"NOR12106094","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+
+§ 76c. (1) Der Richter hat den Wegfall einer der Voraussetzungen für die Herabsetzung der Auslastung nach den §§ 76a oder 76b innerhalb von zwei Wochen zu melden.
+(2) Ist der Dienstbehörde der Wegfall einer der für die Herabsetzung der Auslastung maßgebenden Voraussetzungen zur Kenntnis gelangt, hat sie die Beendigung der Herabsetzung der Auslastung mit Ablauf des nächstfolgenden Kalendermonates zu verfügen.
+(3) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung der Herabsetzung der Auslastung verfügen, wenn
+- 1. das Ausschöpfen der ursprünglich verfügten Dauer der Herabsetzung für den Richter eine Härte bedeuten würde und
+- 2. keine wichtigen dienstlichen Interessen entgegenstehen.
+(4) Zeiten, um die sich dadurch die ursprünglich vorgesehene Dauer der Herabsetzung der Auslastung verkürzt, bleiben für eine neuerliche Herabsetzung der Auslastung gewahrt.
+(5) Soweit für eine neuerliche Herabsetzung der Auslastung auf Grund des § 76a Abs. 5 oder des § 76b Abs. 3 und 4 nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 oder vom § 76b Abs. 3 erster Satz die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
+
+## § 76d
+<!-- {"label":"§ 76d","id":"NOR12106095","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+
+§ 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach § 68e gebühren im halben Ausmaß, wenn
+- 1. seine Auslastung nach den §§ 76a oder 76b auf die Hälfte herabgesetzt worden ist oder
+- 2. er eine Teilauslastung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
+Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Zeitraum wirksam, für den die Maßnahme nach der Z 1 oder 2 gilt.
+(2) Für den Zeitraum der Herabsetzung der Auslastung oder der Teilauslastung umfaßt die Bemessungsgrundlage des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 die nach Abs. 1 halbierten Bezüge.
+(3) § 15a des Gehaltsgesetzes 1956 und § 2 Abs. 1a des Nebengebührenzulagengesetzes. BGBl. Nr. 485/1971, sind mit der Maßgabe anzuwenden, daß
+- 1. an die Stelle des Begriffes der Herabsetzung der Wochendienstzeit auf die Hälfte der Begriff der Herabsetzung der Auslastung und
+- 2. an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung treten.
+(4) Ein Zuschlag gemäß § 16 Gehaltsgesetz 1956 für zusätzliche Dienstleistungen (zB auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft) gebührt nur dann, wenn damit das Ausmaß des regelmäßigen Dienstes bei voller Auslastung überschritten wird.
+(5) § 11c des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, ist mit der Maßgabe anzuwenden, daß bei einem Richter an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung und an die Stelle des Begriffes der wöchentlichen Normalarbeitszeit der Begriff des regelmäßigen Dienstes treten.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12103669","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
@@ -1614,13 +1693,11 @@ Fristen.
 (2) Die Fristen beginnen mit dem der Zustellung folgenden Tag. Der Beginn oder Lauf einer Frist wird durch Sonntage und Feiertage nicht gehemmt. Fällt das Ende einer Frist auf einen Samstag, einen Sonntag, einen Feiertag oder den Karfreitag, so endet die Frist mit dem nächsten Werktag. Die Tage des Postenlaufes werden in die Frist nicht eingerechnet.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR12094727","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+<!-- {"label":"§ 166","id":"NOR12106096","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
 
 3. TEIL.
 Übergangs- und Schlußvorschriften.
-§ 166. (1) Die bisher für den Sprengel des Oberlandesgerichtes ernannten Richter (§ 3 Abs. 2 Gerichtsverfassungsnovelle, BGBl. Nr. 422/1921) sind mit Inkrafttreten dieses Bundesgesetzes Richter beim Oberlandesgericht für den Sprengel des Oberlandesgerichtes in der 1. Standesgruppe.
-(2) Die beim Gerichtshof erster Instanz ernannten Richter der
-1. Standesgruppe sind mit Inkrafttreten dieses Bundesgesetzes bis zu ihrer Ernennung auf eine Planstelle anderer Art Richter dieses Gerichtshofes in der 1. Standesgruppe.
+§ 166. Einen Antrag nach § 76a Abs. 1 kann der Richter hinsichtlich eines Kindes, das vor dem 1. Juli 1992 geboren ist, bis zum 1. September 1992 auch ohne Einhaltung der im § 76a Abs. 4 festgelegten Frist stellen.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12094728","since":"1962-05-01"} -->
@@ -1697,12 +1774,12 @@ Dieses Bundesgesetz ist auf die Richter und die Richteramtsanwärter anzuwenden.
 (3) Übt der Richter im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Nebentätigkeit aus, so hat er um die Zustimmung der Dienstbehörde binnen drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes anzusuchen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12105228","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"Art. 3","id":"NOR12106080","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
 
 ARTIKEL III.
 Richteramtsanwärter.
 (1) Richteramtsanwärter sind die Bundesbeamten im richterlichen Vorbereitungsdienst.
-(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften auf die Richteramtsanwärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29, 31 Abs. 2 und 3, 32, 33, 36 bis 49, 60, 70, 77, 82 bis 99.
+(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften auf die Richteramtsanwärter anzuwenden; ausgenommen von einer sinngemäßen Anwendung sind jedoch insbesondere die §§ 25 Abs. 3 und 4, 29, 31 Abs. 2 und 3, 32, 33, 36 bis 49, 60, 70, 76b, 77 und 82 bis 99.
 (3) Ein Richteramtsanwärter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat gegen Entfall der Bezüge beurlaubt (Karenzurlaub). Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## Art. 4
