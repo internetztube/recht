@@ -104,6 +104,12 @@ Die zur Einführung der Vollstreckungsbeamten, zur Regelung ihrer Bezüge und zu
 **Artikel XIII.**
 Die ordentlichen Gerichte haben den Gewerbe- und den Schiedsgerichten, sowie den zur Entscheidung eines einzelnen Rechtsstreites bestellten Schiedsrichtern auf Ersuchen Rechtshilfe zu leisten, insofern das Ersuchen im Gesetze begründet, die vorzunehmende Amtshandlung gesetzlich zulässig und das ersuchte Gericht zu derselben zuständig ist (§. 37, Absatz 2 und 3 der Jurisdictionsnorm). Auf solche Ersuchen um Rechtshilfe haben überdies die Bestimmungen des §. 40 der Jurisdictionsnorm sinngemäß Anwendung zu finden.
 
+## Art. 14
+<!-- {"label":"Art. 14","id":"NOR12020765","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Artikel XIV.**
+Die bezirksgerichtlichen Rechtssachen, die zufolge §. 79 der Jurisdictionsnorm bei einem Gerichtshofe erster Instanz angebracht werden müssen oder gemäß § 94, Absatz 2, der Jurisdiktionsnorm angebracht werden können sind nach den für das Verfahren vor den Gerichtshöfen erster Instanz geltenden Bestimmungen zu erledigen. Es bleiben jedoch für die Verhandlung und Entscheidung die §§ 448 bis 459 ZPO maßgebend; die Verhandlung und Entscheidung ist vom Personalsenat einem Mitglied des Gerichtshofs als Einzelrichter zu übertragen; die Parteien sind nicht verpflichtet, sich bei dieser Verhandlung durch Rechtsanwälte vertreten zu lassen.
+
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR12020766","since":"1898-01-01"} -->
 
