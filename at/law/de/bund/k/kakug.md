@@ -914,23 +914,6 @@ zum Zwecke der Transplantation
 
 § 62c. Wer dem § 62 a zuwiderhandelt, begeht, sofern nicht eine gerichtlich strafbare Tat vorliegt, eine Verwaltungsübertretung und ist mit Geldstrafe bis 30 000 S zu bestrafen.
 
-## § 62d
-<!-- {"label":"§ 62d","id":"NOR12130427","since":"1997-01-01"} -->
-
-Hauptstück G
-Diagnosen- und Leistungserfassung
-§ 62d. (Anm.: aufgehoben durch BGBl. Nr. 751/1996)
-
-## § 62e
-<!-- {"label":"§ 62e","id":"NOR12130428","since":"1997-01-01"} -->
-
-§ 62e. (Anm.: aufgehoben durch BGBl. Nr. 751/1996)
-
-## § 62f
-<!-- {"label":"§ 62f","id":"NOR12130429","since":"1997-01-01"} -->
-
-§62f. (Anm.: aufgehoben durch BGBl. Nr.751/1996)
-
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12130430","since":"1957-01-08"} -->
 
