@@ -753,11 +753,6 @@ Subsidiaritätsklausel
 
 § 75. (Entfällt; Art. IV Z 2 der Kundmachung)
 
-## § 76
-<!-- {"label":"§ 76","id":"NOR12061700","since":"1986-12-24"} -->
-
-§ 76. (Entfällt; BGBl. Nr. 496/1980, Art. II Z 64)
-
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12061701","since":"1986-12-24"} -->
 
