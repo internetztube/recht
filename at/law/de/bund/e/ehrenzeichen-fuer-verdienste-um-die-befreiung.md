@@ -27,3 +27,12 @@ language_status: "official"
 <!-- {"label":"§ 3","id":"NOR12060073","since":"1976-05-15"} -->
 
 § 3. Die Österreichische Präsidentschaftskanzlei hat ein Verzeichnis über die verliehenen Auszeichnungen zu führen und das Verleihungsdekret mit dem Hochdrucksiegel zu versehen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12060074","since":"1976-09-22","amended_by":"BGBl. Nr. 503/1976"} -->
+
+**Anlage**
+**Beschreibung des Ehrenzeichens für Verdienste um die Befreiung Österreichs**
+- a) Ehrenzeichen: kreisrund, versilbert, mit Öse, Durchmesser 42 mm. Die Verbindung zum Band wird durch zwei silberfarbene gekreuzte Lorbeerzweige hergestellt. Das Ehrenzeichen zeigt auf der Vorderseite die Beschriftung “Für Österreichs Befreiung”. Die Rückseite des Ehrenzeichens zeigt das Österreichische Staatswappen.
+- b) Band: 27 mm breit, dreigeteilt in den Farben rot-weiß-rot.
+- c) Rosette: Farben des Bandes mit aufgelegten zwei silberfarbenen gekreuzten Lorbeerzweigen, Durchmesser 10 mm. Frauen können statt der Rosette eine maschenartig genähte Leiste tragen, der ebenfalls zwei silberfarbene, gekreuzte Lorbeerzweige aufgelegt sind.
