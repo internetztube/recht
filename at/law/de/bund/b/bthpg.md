@@ -381,7 +381,7 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 ## § 18i
 <!-- {"label":"§ 18i","id":"NOR40031421","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-§ 18i. (1) (Anm.: tritt mit 1. 1. 2001 in Kraft)
+§ 18i. (1) Für zum Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand nicht verbrauchten Urlaub gebührt Bundestheaterbediensteten oder ihren Hinterbliebenen, die Anspruch auf Pensionsversorgung nach diesem Bundesgesetz haben, keine Ersatzleistung nach § 10 des Urlaubsgesetzes, BGBl. Nr. 390/1976.
 (2) § 5 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 ist
 - 1. von Amts wegen auf Ruhegenüsse anzuwenden, die erstmals ab 1. Jänner 2002 gebühren, und
 - 2. auf Antrag auf Ruhegenüsse anzuwenden, die erstmals im Zeitraum zwischen 1. Oktober 2000 bis einschließlich 1. Dezember 2001 gebührten.
