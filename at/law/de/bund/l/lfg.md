@@ -805,6 +805,17 @@ der Beförderungsbewilligung.
 (1) Vor Erteilung der Bewilligung ist den in ihrem sachlichen Wirkungsbereich berührten Bundesministerien, dem Land und der Gemeinde der Betriebsstätte sowie der Bundeskammer der gewerblichen Wirtschaft und dem Österreichischen Arbeiterkammertag Gelegenheit zu geben, zu dem Vorhaben Stellung zu nehmen.
 (2) Wenn der Luftbeförderungsunternehmer Fluglinienverkehr betreiben will, ist außerdem jedem Luftbeförderungsunternehmen mit dem Sitz im Inland, das Fluglinienverkehr betreibt, Gelegenheit zur Stellungnahme zu geben.
 
+## § 106
+<!-- {"label":"§ 106","id":"NOR12145754","since":"1992-10-11","amended_by":"BGBl. Nr. 691/1992"} -->
+
+§ 106. Voraussetzungen der Beförderungsbewilligung.
+(1) Die Beförderungsbewilligung ist zu erteilen, wenn
+- a) der Antragsteller die Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum besitzt, in Österreich wohnhaft ist, verläßlich und fachlich geeignet ist,
+- b) die Sicherheit des Betriebes gewährleistet ist und die finanzielle Leistungsfähigkeit des Unternehmens glaubhaft gemacht wurde und
+- c) ein Bedarf vorhanden ist und der geplante Betrieb eine zweckmäßige und wirtschaftliche Befriedigung des Bedarfes gewährleistet.
+(2) Ist der Unternehmer keine physische Person, so muß das Unternehmen seinen Sitz im Inland haben und die Anteilsrechte müssen überwiegend im Eigentum von Staatsangehörigen einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum stehen.
+(3) Voraussetzung für die Bewilligung des Betriebes eines Fluglinienunternehmens ist außerdem, daß die Gründung des Unternehmens im öffentlichen Interesse gelegen ist. Dies ist insbesondere dann nicht der Fall, wenn das Unternehmen geeignet wäre, die Verkehrsaufgaben eines anderen bereits bestehenden österreichischen Fluglinienunternehmens zu gefährden.
+
 ## § 107
 <!-- {"label":"§ 107","id":"NOR12145755","since":"1958-01-01"} -->
 
