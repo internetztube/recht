@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitskräfteüberlassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12108739","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 1","id":"NOR12117643","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
 **Abschnitt I**
 **Allgemeine Bestimmungen**
@@ -30,11 +30,11 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
   - a) zur Erfüllung gemeinsam übernommener Aufträge oder
   - b) zum Zwecke des Erfahrungsaustausches, der Forschung und Entwicklung, der Ausbildung, der Betriebsberatung oder der Überwachung oder
   - c) in Form einer Kanzlei- oder Praxisgemeinschaft;
-- 5. die Überlassung von Arbeitskräften zwischen Konzernunternehmen innerhalb eines Konzerns im Sinne des § 15 des Aktiengesetzes 1965, BGBl. Nr. 98, und des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, sofern die Überlassung nicht zum Betriebszweck des überlassenden Unternehmens gehört;
+- 5. die Überlassung von Arbeitskräften zwischen Konzernunternehmen innerhalb eines Konzerns im Sinne des § 15 des Aktiengesetzes 1965, BGBl. Nr. 98, und des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, sofern der Sitz und der Betriebsstandort beider Konzernunternehmen innerhalb des EWR liegt und die Überlassung nicht zum Betriebszweck des überlassenden Unternehmens gehört;
 - 6. die Überlassung von Arbeitskräften im Rahmen sozialer Dienste öffentlicher oder öffentlich geförderter Einrichtungen;
 - 7. die Überlassung von Arbeitskräften bei der Entwicklungshilfe nach dem Entwicklungshilfegesetz, BGBl. Nr. 474/1974.
 (3) Der Abschnitt III (§§ 10 bis 14) dieses Bundesgesetzes ist nur auf die bewilligungspflichtige Überlassung von Arbeitskräften anzuwenden.
-(4) § 10 Abs. 1, 3 und 4 ist jedoch bei Überlassung von Arbeitskräften zwischen Konzernunternehmungen (Abs. 1 Z 5) anzuwenden, sofern die Überlassung nicht nur vorübergehend erfolgt.
+(4) § 10 Abs. 1, 3 und 4 sowie § 10a sind jedoch bei Überlassung von Arbeitskräften zwischen Konzernunternehmen (Abs. 1 Z 5) anzuwenden, sofern die Überlassung nicht nur vorübergehend erfolgt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12103807","since":"1988-07-01"} -->
@@ -118,6 +118,12 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 (4) Die Vergleichbarkeit ist nach der Art der Tätigkeit und der Dauer der Beschäftigung im Betrieb des Beschäftigers sowie der Qualifikation der Arbeitskraft für diese Tätigkeit zu beurteilen.
 (5) Bei Kündigung des Vertrages zwischen Arbeitskraft und Überlasser ist eine Kündigungsfrist von 14 Tagen einzuhalten, sofern nicht durch Gesetz, Normen der kollektiven Rechtsgestaltung oder Arbeitsvertrag eine längere Frist festgesetzt ist.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12117644","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
+
+**Urlaubsanspruch bei grenzüberschreitender Überlassung**
+§ 10a. Eine Arbeitskraft, die aus dem Ausland nach Österreich überlassen wird, hat unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts für die Dauer der Überlassung zwingend Anspruch auf bezahlten Urlaub nach § 2 des Urlaubsgesetzes (UrlG), BGBl. Nr. 390/1976, sofern das Urlaubsausmaß nach den Rechtsvorschriften des Heimatstaates geringer ist. Nach Beendigung der Überlassung behält diese Arbeitskraft den der Dauer der Überlassung entsprechenden aliquoten Teil der Differenz zwischen dem nach österreichischem Recht höheren Urlaubsanspruch und dem Urlaubsanspruch, der ihr nach den Rechtsvorschriften des Heimatstaates zusteht. Ausgenommen von dieser Urlaubsregelung sind Arbeitnehmer, für die die Urlaubsregelung des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 412/1972, gilt.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12103816","since":"1988-07-01"} -->
 
@@ -145,8 +151,14 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 § 12. (1) Der Überlasser ist verpflichtet, der Arbeitskraft vor jeder Beschäftigung in einem anderen Betrieb die für die Überlassung wesentlichen Umstände, insbesondere den Beschäftiger, die voraussichtliche Arbeitszeit der überlassenen Arbeitskraft im Betrieb des Beschäftigers und das Entgelt, das für die Dauer der Überlassung gebührt, mitzuteilen und ehestmöglich schriftlich zu bestätigen.
 (2) Bei Endigung der Gewerbeberechtigung hat der Überlasser unverzüglich jede überlassene Arbeitskraft und jeden Beschäftiger nachweislich schriftlich zu informieren.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR12117645","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
+
+**Informationspflichten des Beschäftigers**
+§ 12a. Der Beschäftiger von grenzüberschreitend überlassenen Arbeitskräften ist verpflichtet, in Wahrnehmung der ihm obliegenden Fürsorgepflichten die überlassenen Arbeitskräfte jeweils über die maßgeblichen Umstände der Beschäftigung zu informieren.
+
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12108740","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 13","id":"NOR12117646","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
 **Aufzeichnungen**
 § 13. (1) Der Überlasser hat ab Aufnahme der Überlassungtätigkeit (Anm.: richtig: Überlassungstätigkeit) laufend Aufzeichnungen über die Überlassung von Arbeitskräften zu führen.
@@ -160,6 +172,7 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 - 2. Anzahl der Beschäftiger,
 - 3. Anzahl der laufenden Überlassungen, gegliedert nach ihrer bisherigen Dauer in solche bis einen Monat, bis drei Monate, bis sechs Monate, bis ein Jahr und über ein Jahr.
 (5) Die Bundesämter für Soziales und Behindertenwesen haben die Daten gemäß Abs. 4 dem Arbeitsmarktservice zur Verfügung zu stellen.
+(6) Der Beschäftiger von aus dem Europäischen Wirtschaftsraum überlassenen Arbeitskräften hat Aufzeichnungen gemäß Abs. 2 Z 1 und 3 zu führen, diese Aufzeichnungen sowie Ausfertigungen der schriftlichen Bestätigungen gemäß § 12 Abs. 1 bis zum Ablauf von drei Jahren nach der letzten Eintragung aufzubewahren und die Verpflichtungen gemäß Abs. 4 Z 1 und 3, geordnet nach Staaten, zu erfüllen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12103819","since":"1988-07-01"} -->
@@ -205,11 +218,25 @@ des Betriebes zulässig ist;
 (6) Die Bewilligung nach Abs. 4 ist jeweils nur für eine bestimmte Anzahl von Arbeitskräften und nur für einen bestimmten Zeitraum zu erteilen.
 (7) Die Bewilligung nach Abs. 4 ist zu widerrufen, wenn die für die Erteilung wesentlichen Voraussetzungen nicht mehr vorliegen.
 
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR12117647","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
+
+**Grenzüberschreitende Überlassung im Europäischen Wirtschaftsraum**
+§ 16a. Auf Überlassungen innerhalb des Europäischen Wirtschaftsraumes (EWR) ist § 16 nicht anzuwenden.
+
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12108742","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 17","id":"NOR12117648","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
 **Anzeigepflicht**
-§ 17. Der Überlasser, der gemäß § 257 Abs. 2 Z 1 der Gewerbeordnung 1994, BGBl. Nr. 194, nicht der Bewilligungspflicht unterliegt, hat die Überlassung von Arbeitskräften spätestens bis zum Ablauf des auf die erstmalige Überlassung folgenden Monates dem zuständigen Bundesamt für Soziales und Behindertenwesen anzuzeigen.
+§ 17. (1) Der Überlasser, der gemäß § 257 Abs. 2 Z 1 der Gewerbeordnung 1994, BGBl. Nr. 194, nicht der Bewilligungspflicht unterliegt, hat die Überlassung von Arbeitskräften spätestens bis zum Ablauf des auf die erstmalige Überlassung folgenden Monates dem zuständigen Bundesamt für Soziales und Behindertenwesen anzuzeigen.
+(2) Der Überlasser hat bei bewilligungsfreier Überlassung von Arbeitskräften vom Ausland nach Österreich die grenzüberschreitende Überlassung dem nach dem Sitz des Betriebes des Beschäftigers zuständigen Bundesamt für Soziales und Behindertenwesen vor der Arbeitsaufnahme in Österreich anzuzeigen.
+(3) Die Anzeige gemäß Abs. 2 hat folgende Angaben zu enthalten:
+- 1. Name und Anschrift des Beschäftigers,
+- 2. Namen, Geburtsdaten und Sozialversicherungsnummern der überlassenen Arbeitskräfte,
+- 3. Beginn und voraussichtliche Dauer der Beschäftigung beim Beschäftiger,
+- 4. Höhe des den einzelnen Arbeitskräften gebührenden Entgelts,
+- 5. Orte der Beschäftigung und
+- 6. Art der Tätigkeit und Verwendung der einzelnen Arbeitskräfte.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12108748","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
