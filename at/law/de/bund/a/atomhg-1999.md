@@ -76,9 +76,9 @@ language_status: "official"
 (4) § 6 Abs. 3 über den Entfall der Sicherstellungspflicht des Betriebsunternehmers ist auch auf die Sicherstellungspflicht des Beförderers von Kernmaterial anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12040232","since":"1999-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40041917","since":"2003-06-12","amended_by":"BGBl. I Nr. 33/2003"} -->
 
-§ 8. (1) Eine als Sicherstellung dienende Haftpflichtversicherung nach den §§ 6 und 7 muß bei einem zum Betrieb dieses Versicherungszweigs in Österreich berechtigten Versicherer abgeschlossen werden. Darauf muß österreichisches Recht anzuwenden sein. Der Versicherer hat die Versicherungsbedingungen vor ihrer Verwendung dem Bundesminister für Finanzen mitzuteilen.
+§ 8. (1) Eine als Sicherstellung dienende Haftpflichtversicherung nach den §§ 6 und 7 muß bei einem zum Betrieb dieses Versicherungszweigs in Österreich berechtigten Versicherer abgeschlossen werden. Darauf muß österreichisches Recht anzuwenden sein. Der Versicherer hat die Versicherungsbedingungen vor ihrer Verwendung der Finanzmarktaufsichtsbehörde mitzuteilen.
 (2) Zuständige Stelle für die in § 158c Abs. 2 Versicherungsvertragsgesetz 1958 vorgesehene Anzeige ist für die Bewilligung des Betriebs einer Kernanlage oder für die Bewilligung der Beförderung von Kernmaterial zuständige Behörde.
 
 ## § 9
@@ -91,11 +91,11 @@ language_status: "official"
 (2) Der Halter haftet nicht, wenn er beweist, daß er und seine Leute jede nach den Umständen des Einzelfalls gebotene Sorgfalt zur Verhinderung des Schadens aufgewendet haben. Bei der Verwendung von Radionukliden zur ärztlichen Heilbehandlung genügt dem geschädigten Patienten gegenüber der Beweis, daß die verwendeten Stoffe und Einrichtungen dem jeweiligen Stand der Wissenschaft und Technik entsprochen haben und der eingetretene Schaden nicht auf einem Versagen der Verrichtungen beruht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40021348","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40041918","since":"2003-06-12","amended_by":"BGBl. I Nr. 33/2003"} -->
 
 **Deckungsvorsorge**
 § 10. (1) Der Halter eines Radionuklides hat in einer Art und in einem Ausmaß, wie sie im redlichen Geschäftsverkehr üblich sind, durch Eingehen einer Versicherung oder in anderer geeigneter Weise dafür Vorsorge zu treffen, daß Schadenersatzpflichten nach diesem Bundesgesetz erfüllt werden können.
-(2) Für Radionuklide mit einer Aktivität von mehr als 370 Gigabecquerel muß diese Vorsorge jedenfalls in einer Haftpflichtversicherung mit einer Versicherungssumme von mindestens 4 060 000 Euro je Versicherungsfall bestehen. Die Haftpflichtversicherung muß bei einem zum Betrieb dieses Versicherungszweigs in Österreich berechtigten Versicherer abgeschlossen sein. Darauf muß österreichisches Recht anzuwenden sein. Der Versicherer hat die Versicherungsbedingungen vor ihrer Verwendung dem Bundesminister für Finanzen mitzuteilen.
+(2) Für Radionuklide mit einer Aktivität von mehr als 370 Gigabecquerel muß diese Vorsorge jedenfalls in einer Haftpflichtversicherung mit einer Versicherungssumme von mindestens 4 060 000 Euro je Versicherungsfall bestehen. Die Haftpflichtversicherung muß bei einem zum Betrieb dieses Versicherungszweigs in Österreich berechtigten Versicherer abgeschlossen sein. Darauf muß österreichisches Recht anzuwenden sein. Der Versicherer hat die Versicherungsbedingungen vor ihrer Verwendung der Finanzmarktaufsichtsbehörde mitzuteilen.
 (3) Zuständige Stelle für die in § 158c Abs. 2 Versicherungsvertragsgesetz 1958 vorgesehene Anzeige ist die für die Bewilligung nach strahlenschutzrechtlichen Vorschriften zuständige Behörde.
 (4) Eine Verpflichtung zur Deckungsvorsorge besteht nicht, wenn der Bund, ein Land, ein Gemeindeverband oder eine Ortsgemeinde mit mehr als 50 000 Einwohnern Halter des Radionuklides ist.
 
