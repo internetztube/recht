@@ -65,19 +65,15 @@ Beginn.
 (3) Die im Tarif „für jede Seite“ festgesetzte Gebühr ist im vollen Betrag zu bezahlen, auch wenn die Seite nur teilweise beschrieben ist. Unbeschriebene Seiten sind bei der Berechnung der Gebühr nicht zu berücksichtigen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR12041041","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40007695","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 II. Art der Gebührenentrichtung
 § 4. (1) Wird der Anspruch des Bundes auf die Gebühren mit der Überreichung der Eingabe (§ 2 Z 1 lit. a, d, e, h, Z 2 und 7) begründet, so können die Gebühren durch Verwendung von Gerichtskostenmarken, durch Freistempelabdrucke, durch Einzahlung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, oder durch Bareinzahlung beim Rechnungsführer (bei der Kasse) dieses Gerichtes entrichtet werden. Wird zur Abfrage aus einer Datenbank eine Übermittlungsstelle in Anspruch genommen, so hat die Verordnung, die die Gebühren bestimmt, auch Art und Zeitpunkt der Entrichtung zu bestimmen; in diesem Fall sind die Gebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
-(2) Personen, die zur berufsmäßigen Parteienvertretung vor Gericht befugt sind und einer disziplinären Verantwortung unterliegen, sowie öffentlich-rechtliche Körperschaften können Gebühren auch
-- 1. durch Überweisung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, entrichten, wenn die Gebühren im Einzelfall 1 000 S übersteigen; in diesem Fall ist die Entrichtung der Gebühren durch Befestigung eines Beleges (Abs. 3) auf dem Schriftsatz nachzuweisen; auf dem Beleg sind der Vermerk Gerichtsgebühren anzubringen und die am Verfahren beteiligten Parteien genau zu bezeichnen; für jede Sache ist die Vorlage eines gesonderten Beleges erforderlich;
-- 2. durch Abbuchung und Einziehung entrichten, wenn
-  - a) die kontoführende Stelle (Kreditinstitut, Postsparkasse) zur Abbuchung der Gebühren auf das dafür bestimmte Justizkonto ermächtigt ist und
-  - b) die Eingabe einen Hinweis auf die erteilte Abbuchungsermächtigung, die Angabe des Kontos, von dem die Gebühren einzuziehen sind und allenfalls den höchstens abzubuchenden Betrag enthält.
+(2) Personen, die zur berufsmäßigen Parteienvertretung vor Gericht befugt sind und einer disziplinären Verantwortung unterliegen, sowie öffentlich-rechtliche Körperschaften können Gebühren auch durch Überweisung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, entrichten, wenn die Gebühren im Einzelfall 1 000 S übersteigen. In diesem Fall ist die Entrichtung der Gebühren durch Befestigung eines Beleges (Abs. 3) auf dem Schriftsatz nachzuweisen; auf dem Beleg ist der Vermerk "Gerichtsgebühren" anzubringen und sind die am Verfahren beteiligten Parteien genau zu bezeichnen; für jede Sache ist die Vorlage eines gesonderten Beleges erforderlich.
 (3) Als Beleg dient
 - a) der von einem Postamt oder einem Kreditinstitut bestätigte Zahlungsbeleg in Urschrift oder Ablichtung oder
 - b) eine Gleichschrift des spätestens zugleich mit dem Schriftsatz abzusendenden Überweisungsauftrages, wenn darauf der Parteienvertreter oder die öffentlich-rechtliche Körperschaft mit Datum und Unterschrift bestätigt, daß der Überweisungsauftrag unter einem unwiderruflich erteilt wird.
-(4) Wird eine Eingabe im Weg des elektronischen Rechtsverkehrs (§§ 89a bis 89d GOG) eingebracht, so sind die Gebühren durch Abbuchung und Einziehung (Abs. 2 Z 2) zu entrichten; in diesem Fall darf ein höchstens abzubuchender Betrag nicht angegeben werden. Das gilt auch für Körperschaften des öffentlichen Rechts und Rechtsträger, welche einer behördlichen Wirtschaftsaufsicht unterliegen.
+(4) Gebühren können auch durch Abbuchung und Einziehung entrichtet werden, wenn die kontoführende Stelle (Kreditinstitut, Postsparkasse) zur Abbuchung der Gebühren auf das dafür bestimmte Justizkonto ermächtigt ist und die Eingabe einen Hinweis auf die erteilte Abbuchungsermächtigung, die Angabe des Kontos, von dem die Gebühren einzuziehen sind, und allenfalls den höchstens abzubuchenden Betrag enthält. Wird eine Eingabe im Weg des elektronischen Rechtsverkehrs (§§ 89a bis 89d GOG) eingebracht, so sind die Gebühren durch Abbuchung und Einziehung zu entrichten; in diesem Fall darf ein höchstens abzubuchender Betrag nicht angegeben werden.
 (5) Der Bundesminister für Justiz hat nach den Grundsätzen einer einfachen und sparsamen Verwaltung durch Verordnung die näheren Umstände des Abbuchungs- und Einziehungsverfahrens zu regeln, hiefür ein Justizkonto zu bestimmen und nach Maßgabe der technischen Möglichkeiten den Zeitpunkt festzulegen, ab dem Gebühren durch Abbuchung und Einziehung entrichtet werden können.
 (5a) In den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987, § 23a Erbschafts- und Schenkungssteuergesetz 1955) ist die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt zu entrichten; wurde aber die Eintragungsgebühr nicht oder in zu geringer Höhe entrichtet, so ist der Fehlbetrag und der im § 31 Abs. 5 angeführte Mehrbetrag abweichend von dieser Regelung nach den Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962 einzubringen.
 (6) Die festen Gebühren, die in den Tarifposten 9 lit. c (Grundbuchsauszüge), lit. d (Abschriftgebühr), 10 III (Firmenbuch- und Schiffsregisterauszüge), 11 (Beglaubigungen und Beurkundungen), 14 Z 3 (Justizverwaltungsgebühren) und 15 (Abschriften und Amtsbestätigungen) angeführt sind, sind durch Verwendung von Gerichtskostenmarken zu entrichten.
@@ -101,12 +97,6 @@ Bemessungsgrundlage
 § 6. (1) Der der Gebührenermittlung zugrunde zu legende Betrag (Bemessungsgrundlage) ergibt sich aus den besonderen Bestimmungen (Abschnitte B und C).
 (2) Eine nicht durch 10 S teilbare Bemessungsgrundlage ist auf die nächsthöheren 10 S aufzurunden. Die Hundertsatz- und Tausendsatzgebühren sind auf volle Schilling aufzurunden.
 (3) Wenn ein Betrag in ausländischer Währung die Grundlage für die Gebührenermittlung bildet, so ist der entsprechende Schillingbetrag nach den für den Bereich der Verkehrsteuern vom Bundesminister für Finanzen verlautbarten Umrechnungswerten zu ermitteln.
-
-## Art. 1 § 6a
-<!-- {"label":"Art. 1 § 6a","id":"NOR12035848","since":"1992-01-01"} -->
-
-Elektronischer Rechtsverkehr
-§ 6a. Wird der das Verfahren einleitende Schriftsatz im Weg des elektronischen Rechtsverkehrs eingebracht (§§ 89a bis 89e GOG), so verringern sich die Gerichtsgebühren, die hiefür zu entrichten sind, um 50 S.
 
 ## Art. 1 § 6b
 <!-- {"label":"Art. 1 § 6b","id":"NOR12041042","since":"2000-01-01"} -->
@@ -376,17 +366,17 @@ VIII. Abschriftgebühr im Strafverfahren
 (4) Der Anspruch auf Rückzahlung erlischt fünf Jahre nach Ablauf des Kalenderjahrs, in dem die Gebühr entrichtet wurde.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR12041048","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR40007697","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 E. FEHLBETRÄGE UND HAFTUNG
-§ 31. (1) Wird der Anspruch des Bundes auf eine Gebühr mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis c, e, h, Z 2 und 7) begründet und ist die Gebühr nicht oder nicht vollständig beigebracht worden oder die Einziehung erfolglos geblieben, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 3 000 S nicht übersteigen.
+§ 31. (1) Wird der Anspruch des Bundes auf eine Gebühr mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis c, e, h, Z 2 und 7) begründet und ist die Gebühr nicht oder nicht vollständig beigebracht worden oder die Einziehung erfolglos geblieben, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 4 000 S nicht übersteigen.
 (2) Für den Mehrbetrag nach Abs. 1 haften als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen die Bevollmächtigten und die gesetzlichen Vertreter, die den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Gebühr begründet wird, verfaßt oder überreicht haben.
 (3) Eine Verpflichtung zur Entrichtung des im Abs. 1 angeführten Mehrbetrages entsteht aber nicht, wenn
 - a) die Gerichtsgebühren spätestens am Tag der Überreichung der Eingabe auf das Postscheck(Sonder)konto des Gerichtes eingezahlt werden oder
 - b) im Fall der Überweisung der Gerichtsgebühren der Überweisungsauftrag spätestens am Tag der Überreichung der Eingabe von dem Kreditinstitut (§ 1 Abs. 1 KWG) entgegengenommen und der Betrag innerhalb von 10 Tagen nach dem jeweiligen im § 2 angeführten Zeitpunkt dem Postscheck(Sonder)konto des Gerichtes gutgeschrieben wird;
 - c) die Eingabe von einem nach § 64 Abs. 1 Z 3 ZPO beigegebenen Rechtsanwalt verfaßt oder überreicht wird.
 (4) Der Kostenbeamte kann von der Vorschreibung des Mehrbetrages nach Abs. 1 absehen, wenn dem Zahlungspflichtigen nicht zugemutet werden konnte, mit der Überreichung des Schriftsatzes bis zur Entscheidung über seinen in der Folge abgewiesenen Antrag auf Bewilligung der Verfahrenshilfe (§ 64 Abs. 1 Z 1 lit. a ZPO) zuzuwarten, und dieser Antrag bei Würdigung der Umstände des Einzelfalles - insbesondere im Hinblick auf den Inhalt des vorgelegten Vermögensbekenntnisses (§ 66 Abs. 1 ZPO) - nicht von vornherein als unberechtigt anzusehen war.
-(5) Wurde in den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987, § 23a Erbschafts- und Schenkungssteuergesetz 1955) die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt nicht oder in zu geringer Höhe entrichtet, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 3 000 S nicht übersteigen. Für den Fehlbetrag sowie den Mehrbetrag haftet als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen der im § 11 Abs. 1 des Grunderwerbsteuergesetzes 1987 bzw. § 23a Abs. 1 des Erbschafts- und Schenkungssteuergesetzes 1955 angeführte Parteienvertreter, der den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Eintragungsgebühr begründet wurde, verfaßt oder überreicht hat.
+(5) Wurde in den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987, § 23a Erbschafts- und Schenkungssteuergesetz 1955) die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt nicht oder in zu geringer Höhe entrichtet, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 4 000 S nicht übersteigen. Für den Fehlbetrag sowie den Mehrbetrag haftet als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen der im § 11 Abs. 1 des Grunderwerbsteuergesetzes 1987 bzw. § 23a Abs. 1 des Erbschafts- und Schenkungssteuergesetzes 1955 angeführte Parteienvertreter, der den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Eintragungsgebühr begründet wurde, verfaßt oder überreicht hat.
 
 ## Art. 1 § 31a
 <!-- {"label":"Art. 1 § 31a","id":"NOR12038183","since":"1995-10-01","amended_by":"BGBl. Nr. 521/1995"} -->
@@ -396,7 +386,7 @@ Neufestsetzung von Gebühren und Bemessungsgrundlagen
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 5 Millionen Schilling sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12041050","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40007699","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -435,7 +425,7 @@ Anmerkungen
 - 6. Die Pauschalgebühr nach Tarifpost 1 ist nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung erster Instanz das Verfahren fortgesetzt wird.
 - 7. In einem Verfahren über eine Nichtigkeits- oder Wiederaufnahmsklage ist die Pauschalgebühr nach Tarifpost 1 nur einmal zu entrichten; für das infolge der Nichtigerklärung oder der Bewilligung der Wiederaufnahme durchgeführte weitere Verfahren ist keine zusätzliche Gebühr zu entrichten.
 - 8. Gebührenfrei sind arbeitsrechtliche Streitigkeiten (einschließlich Mahnklagen und gerichtliche Aufkündigungen) bei einem Wert des Streitgegenstandes bis 20 000 S.
-- 9. Für Verfahren erster Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 2 000 S. Die Anmerkungen 1 bis 7 gelten auch für diese Verfahren.
+- 9. Für Verfahren erster Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 2 400 S. Die Anmerkungen 1 bis 7 gelten auch für diese Verfahren.
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
 post I I
@@ -467,7 +457,7 @@ Anmerkungen
 - 3. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 2 wird dadurch nicht berührt, daß eine im Verfahren zweiter Instanz ergangene Entscheidung aufgehoben oder abgeändert wird. Die Gebührenpflicht erlischt auch dann nicht, wenn über das Rechtsmittel nicht entschieden wird.
 - 4. Die Pauschalgebühr nach Tarifpost 2 ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn infolge Aufhebung der Entscheidung zweiter Instanz das Verfahren fortgesetzt oder die zweite Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
 - 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren zweiter Instanz bei einem Berufungsinteresse bis 20 000 S.
-- 6. Für Verfahren zweiter Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 2 640 S. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
+- 6. Für Verfahren zweiter Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 3 170 S. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
 post I I
@@ -497,7 +487,7 @@ ZPO.
 - 3. Neben den Pauschalgebühren nach Tarifpost 3 sind in Verfahren dritter Instanz keine weiteren Gerichtsgebühren zu entrichten.
 - 4. Die Pauschalgebühr nach Tarifpost 3 ist von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann, wenn die dritte Instanz im Zuge des Rechtsstreites mehrmals angerufen wird.
 - 5. Gebührenfrei sind arbeitsrechtliche Rechtsmittelverfahren dritter Instanz bei einem Revisionsinteresse bis 20 000 S.
-- 6. Für Verfahren dritter Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 3 960 S. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
+- 6. Für Verfahren dritter Instanz, die sich auf die im § 49 Abs. 2 Z 2a bis 2c JN angeführten Streitigkeiten beziehen, betragen die Pauschalgebühren 4 750 S. Die Anmerkungen 1 bis 4 gelten auch für diese Verfahren.
 II. Exekutionsverfahren
 ---------------------------------------------------------------------
 Tarif- I Gegenstand I Höhe der Gebühren
@@ -562,30 +552,30 @@ I a) für das Konkursverfahren I
 I 1. im Falle der Beendigung des I
 I Konkurses durch Verteilung I
 I (§ 139 KO) oder durch Zwangs- I
-I ausgleich (§ 157 KO), I 10 vH der Belohnung
+I ausgleich (§ 157 KO), I 15 vH der Belohnung
 I I des Masseverwalters,
 I I mindestens jedoch
-I I 3 310 S
+I I 4 140 S
 I 2. im Falle der Beendigung des I
 I Konkurses mit Einverständnis I
 I der Gläubiger (§ 167 KO); I
-I I 10 vH der Belohnung
+I I 15 vH der Belohnung
 I I des Masseverwalters,
 I I mindestens jedoch
-I I 3 310 S
+I I 4 140 S
 I b) für das Ausgleichsverfahren im I
 I Falle der gerichtlichen Bestäti- I
-I gung des Ausgleiches (§ 49 AO) I 10 vH der Belohnung
+I gung des Ausgleiches (§ 49 AO) I 15 vH der Belohnung
 I I des
 I I Ausgleichsverwalters,
 I I mindestens jedoch
-I I 3 310 S
+I I 4 140 S
 I I
-I c) für ein Reorganisationsverfahren I 5 vH der Entlohnung
+I c) für ein Reorganisationsverfahren I 7,5 vH der Entlohnung
 I im Falle seiner Aufhebung I des
 I oder Einstellung (§§ 12 und 13 I Reorganisations-
 I URG); I prüfers, mindestens
-I I jedoch 3 310 S
+I I jedoch 4 140 S
 Anmerkungen
 - 1. Die Aufhebung des Konkurses ist davon abhängig, daß die Pauschalgebühr bezahlt wird.
 - 2. Die Pauschalgebühr für das Konkursverfahren ist wie eine Masseforderung (§ 46 KO) zu behandeln. Die Pauschalgebühr für das Ausgleichsverfahren gehört zu den bevorrechteten Forderungen (§ 23 AO).
@@ -935,7 +925,7 @@ I außerstreitigen Verfahrens I I
 I I I
 I Pauschalgebühren für folgende I I
 I Verfahren: I I
-I a) 1. Verfahren über die I I 2 000 S
+I a) 1. Verfahren über die I I 2 400 S
 I Aufteilung ehelichen I I
 I Gebrauchsvermögens und I I
 I ehelicher Ersparnisse I I
@@ -943,7 +933,7 @@ I (§§ 81 bis 96 Ehegesetz), I I
 I 2. Verfahren über die I I 2 000 S
 I Scheidung einer Ehe nach I I
 I § 55a Ehegesetz; I I
-I b) 1. Feststellung von I I 550 S
+I b) 1. Feststellung von I I 2 000 S
 I Ansprüchen auf Heiratsgut I I
 I oder Ausstattung, I I
 I 2. Verfahren zur Feststellung I I 550 S
@@ -951,16 +941,16 @@ I der Rechtsunwirksamkeit I I
 I eines Anerkenntnisses der I I
 I Vaterschaft nach § 164 I I
 I ABGB, I I
-I 3. Verfahren zur Erneuerung I I 550 S
+I 3. Verfahren zur Erneuerung I I 2 000 S
 I oder Berichtigung der I I
 I Grenzen (§§ 850 ff. ABGB), I I
 I 4. Verfahren nach dem I I 550 S
 I Landpachtgesetz, I I
-I 5. Regelung der Rechte der I I 550 S
+I 5. Regelung der Rechte der I I 2 000 S
 I Teilhaber einer gemein- I I
 I schaftlichen Sache nach I I
 I §§ 835, 836 ABGB, I I
-I 6. Verfahren über die I I 550 S
+I 6. Verfahren über die I I 2 000 S
 I Abgeltung der Mitwirkung I I
 I eines Ehegatten im Erwerb I I
 I des anderen (§ 98 ABGB), I I
@@ -977,19 +967,19 @@ I Ehemündigkeit (§ 1 Abs. 2 I I
 I Ehegesetz), I I
 I 3. (Anm.: aufgehoben durch I I
 I BGBl. Nr. 25/1995) I I
-I 4. Todeserklärung und I I 330 S
+I 4. Todeserklärung und I I 550 S
 I Beweisführung des Todes, I I
-I 5. Kraftloserklärung von I I 330 S
+I 5. Kraftloserklärung von I I 550 S
 I Urkunden, I I
-I 6. Verfahren vor dem I I 330 S
+I 6. Verfahren vor dem I I 550 S
 I Bezirksgericht nach dem I I
 I Mietrechtsgesetz, I I
-I 7. Einspruch des Gläubigers I I 330 S
+I 7. Einspruch des Gläubigers I I 550 S
 I gegen die Vornahme eines I I
 I Tausches von Grundstücken I I
 I (§ 11 LiegTeilG), I I
-I 8. Einräumung eines Notweges, I I 330 S
-I 9. Gesuche zwecks Erlages bei I I 330 S
+I 8. Einräumung eines Notweges, I I 550 S
+I 9. Gesuche zwecks Erlages bei I I 550 S
 I der Verwahrungsabteilung; I I
 I d) 1. Freiwillige gerichtliche I vom ermittelten I 1,5 vH
 I Schätzungen (§§ 267 ff. I Schätzwert I
@@ -1006,12 +996,13 @@ I Handelsgericht Wien gemäß I des Wertpapiers I
 I § 20 des Wertpapier- I I
 I bereinigungsgesetzes; I I
 I e) Verfahren nach dem I I
-I Privatstiftungsgesetz I I 2 760 S
+I Privatstiftungsgesetz I I 3 310 S
 I I I
 Anmerkungen
   - 1. Die Pauschalgebühren nach Tarifpost 12 sind ohne Rücksicht
 darauf zu entrichten, ob der Antrag bewilligt, abgewiesen oder zurückgezogen wird.
-  - 2. Wird eine der in lit. d angeführten Amtshandlungen nicht bis zum Ende durchgeführt, so ist eine Gebühr von 330 S zu entrichten.
+  - 2. Wird eine der in lit. d angeführten Amtshandlungen nicht bis
+zum Ende durchgeführt, so ist in den Fällen der lit. d Z 1 und 2 eine Gebühr von 330 S und in den Fällen der lit. d Z 3 und 4 eine Gebühr von 550 S zu entrichten.
   - 3. In den Fällen einer Vereinbarung nach § 55a Abs. 2 EheG ist
 hiefür neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 2 000 S zu entrichten. Ansonsten fallen in allen in der Tarifpost 12 angeführten außerstreitigen Verfahren keine weiteren Gebühren an; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
   - 4. Mit der Pauschalgebühr nach TP 12 lit. e sind
@@ -1022,14 +1013,14 @@ Tarif-I Gegenstand I Höhe der
 post I I Gebühren
 ------I----------------------------------------------------I---------
 13 I Eingabengebühren: I
-I a) Anträge des Privatanklägers auf Einleitung des I 790 S
+I a) Anträge des Privatanklägers auf Einleitung des I 1 030 S
 I Strafverfahrens; I
-I b) 1. Berufungen gegen Urteile der Gerichtshöfe, I 920 S
+I b) 1. Berufungen gegen Urteile der Gerichtshöfe, I 1 200 S
 I soweit sie nicht mit einer I
 I Nichtigkeitsbeschwerde verbunden sind, und I
 I Berufungen gegen Urteile der I
 I Bezirksgerichte I
-I 2. Nichtigkeitsbeschwerden. I 1 060 S
+I 2. Nichtigkeitsbeschwerden. I 1 380 S
 I I
 Anmerkungen
   - 1. Neben den Eingabengebühren nach Tarifpost 13 sind in Strafverfahren auf Grund von Privatanklagen keine weiteren Gerichtsgebühren zu entrichten. In den Fällen, in denen eine Partei mehr als zwei Protokollabschriften begehrt, sind für die weiteren Protokollabschriften Gerichtsgebühren nach Tarifpost 15 zu entrichten.
@@ -1055,19 +1046,19 @@ I 2. für das Zeugnis über das in Österreich I 550 S
 I geltende Recht (§ 282 AußStrG), I
 I 3. für Zwischenbeglaubigungen von Urkunden für den I 130 S
 I Auslandsverkehr, I
-I 4. für Anträge um Eintragung in die I 330 S
+I 4. für Anträge um Eintragung in die I 550 S
 I Sachverständigen- oder Dolmetscherliste, I
 I einschließlich der Ausstellung des Ausweises I
 I (§§ 8, 14 SDG), I
-I 5. für Anträge um Eintragung in die Liste der I 530 S
+I 5. für Anträge um Eintragung in die Liste der I 880 S
 I Verteidiger in Strafsachen(§ 39 Abs. 3 StPO I
 I 1975). I
 I 6. für Anträge um Eintragung in die Liste der I
 I zugelassenen Revisoren (§ 13 Abs. 2 I
-I GenRevG 1997), I 530 S
+I GenRevG 1997), I 880 S
 I 7. für die Entscheidung über den Antrag auf I
 I Anerkennung als Revisionsverband (§ 19 Abs. 1 I
-I GenRevG 1997). 10 000 S.
+I GenRevG 1997). 12 000 S.
 I I
 Anmerkungen
   - 1. Die in der Tarifpost 14 Z 3 angeführte Amtshandlung wird erst
