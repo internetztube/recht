@@ -885,7 +885,7 @@ Einreihung in Entlohnungsschemas
 (2) Vertragslehrer, die nur zur Vertretung oder sonst für eine vorübergehende Verwendung aufgenommen werden (§ 38 Abs. 3), sind in das Entlohnungsschema II L einzureihen. Ebenso sind Vertragslehrer an Volks-, Haupt- und Sonderschulen, an Polytechnischen Lehrgängen, an Berufsschulen und an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12103198","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 40","id":"NOR12106632","since":"1993-02-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas I L
 § 40. (1) Das Entlohnungsschema I L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
@@ -896,8 +896,21 @@ der Verwendungsgruppe L 2a 2 die Entlohnungsgruppe l 2a 2,
 der Verwendungsgruppe L 2a 1 die Entlohnungsgruppe l 2a 1,
 der Verwendungsgruppe L 2b 1 die Entlohnungsgruppe l 2b 1 und
 der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
-(3) Neben den durch Abs. 2 festgelegten Voraussetzungen für die Einreihung in die Entlohnungsgruppen I L gelten weiters die in der Anlage zu diesem Absatz angeführten Voraussetzungen.
-(4) § 4 Abs. 4 und 5 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
+(3) Wenn es für sie günstiger ist, sind Vertragslehrer des Entlohnungsschemas I L abweichend vom Abs. 2 in die Entlohnungsgruppe l 2b 1 einzureihen:
+- 1. bei Verwendung als Lehrer an Berufsschulen, für den Fachunterricht an gewerblichen, technischen und kunstgewerblichen Fachschulen, an höheren technischen und gewerblichen Lehranstalten sowie für merken und den praktischen Unterricht an Werkschulheimen: Personen, die die betreffende Lehramtsprüfung noch nicht abgelegt haben, jedoch
+  - a) die Aufnahmeerfordernisse gemäß § 113 Abs. 1 und 3 des Schulorganisationsgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 323/l975 und
+  - b) die für diese Fälle in der Verordnung BGBl. Nr. 541/1976 vorgeschriebene Mindestdauer der Berufspraxis nachweisen,
+- 2. bei Verwendung als
+  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Kindergartenpädagogik und an Bildungsanstalten für Erzieher oder
+  - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder
+  - c) Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten:
+Personen, die die Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder die Reife- und Befähigungsprüfung für Kindergärten (und Horte) aufweisen.
+(4) Wenn es für sie günstiger ist, sind Vertragslehrer des Entlohnungsschemas I L abweichend vom Abs. 2 in die Entlohnungsgruppe l 2a 1 einzureihen, wenn sie
+- 1. als Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten verwendet werden und
+  - 2. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reifeprüfung an einer höheren Schule oder eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) und
+  - b) eine Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung
+aufweisen.
+(5) Die Bestimmungen des § 4 Abs. 4 und 5 des BDG 1979 über die Nachsicht von Trennungserfordernissen sind auf Vertragslehrer des Entlohnungsschemas I L anzuwenden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12106634","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
@@ -1015,11 +1028,13 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 § 42a. § 64a des Gehaltsgesetzes ist auf Lehrer an Volksschulen und Religionslehrer an Volksschulen des Entlohnungsschemas I L der Entlohnungsgruppe l 2a 2 mit der Maßgabe anzuwenden, daß an die Stelle der angeführten Verwendungsgruppen die gemäß § 40 Abs. 2 entsprechenden Entlohnungsgruppen treten.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12099610","since":"1981-07-01","amended_by":"BGBl. Nr. 307/1981"} -->
+<!-- {"label":"§ 43","id":"NOR12106635","since":"1993-02-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas II L
 § 43. (1) Das Entlohnungsschema II L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
-(2) Für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L sind die Bestimmungen des § 40 Abs. 2 bis 4 anzuwenden.
+(2) Es sind anzuwenden:
+- 1. § 40 Abs. 2 bis 4 auf die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L und
+- 2. § 4 Abs. 4 und 5 BDG 1979 auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas II L.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12106636","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
@@ -1191,14 +1206,17 @@ Abfertigung der Vertragslehrer
 (3) Bei Vertragslehrern sind der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Haushaltszulage das Monatsentgelt und die Haushaltszulage zu Grunde zu legen, die sich - bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze - aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergeben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12104076","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
+<!-- {"label":"§ 50","id":"NOR12106643","since":"1993-02-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Abschnitt III
 Sonderbestimmungen für Vertragslehrer und Vertragsassistenten an
 Universitäten (Hochschulen)
 Vertragslehrer
 § 50. (1) Die §§ 155 bis 160, der Unterabschnitt E des 6. Abschnittes des Besonderen Teiles sowie die Anlage 1 Z 21a des BDG 1979 sind auf Vertragslehrer, die ausschließlich an Universitäten (Hochschulen) verwendet werden, sinngemäß mit der Maßgabe anzuwenden, daß der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1 des Entlohnungsschemas I L entspricht.
-(2) Auf die im Abs. 1 angeführten Vertragslehrer sind, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I - ausgenommen § 1 Abs. 3 lit. c und § 30 Abs. 5 und 6 - und die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 40 Abs. 4, 41, 45 und 49 anzuwenden.
+(2) Auf die im Abs. 1 angeführten Vertragslehrer sind, soweit in diesem Abschnitt nicht anderes bestimmt ist, folgende Bestimmungen anzuwenden:
+- 1. Abschnitt I - ausgenommen § 1 Abs. 3 lit. c und § 30 Abs. 5 und 6 -,
+- 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 41, 45 und 49,
+- 3. § 4 Abs. 4 und 5 BDG 1979.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12104077","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
@@ -1480,10 +1498,11 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12105582","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 71","id":"NOR12106648","since":"1993-02-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
+Verweisungen auf andere Bundesgesetze
 § 71. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-(2) Abs. 1 gilt nicht für die im § 1 Abs. 1 lit. e, im § 27b Abs. 1 Z 4 und im Abschnitt VII (ausgenommen § 68) enthaltenen Zitierungen.
+(2) Abs. 1 gilt nicht für Zitierungen, die in den folgenden Bestimmungen enthalten sind: § 1 Abs. 1 lit. e, § 27b Abs. 1 Z 4, § 40 Abs. 3 Z 1 lit. a, § 67 und § 72a.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12105583","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
@@ -1741,11 +1760,3 @@ Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nac
 - c) fünfeinhalb Jahre für die Studienrichtungen Physik, Architektur, Maschinenbau, Technische Physik, Wirtschaftsingenieurwesen, Kulturtechnik, Bergwesen, Hüttenwesen, Erdölwesen und Markscheidewesen;
 - d) fünf Jahre für die Studienrichtungen Theologie, Psychologie, Tierheilkunde, Feuerungs- und Gastechnik, Papier- und Zellstofftechnik, Vermessungswesen und Forstwirtschaft;
 - e) viereinhalb Jahre für alle übrigen Studienrichtungen.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12098123","since":"1978-01-01"} -->
-
-Anlage
-zu § 40 Abs. 3 des Vertragsbedienstetengesetzes 1948
-In Ergänzung zu den durch § 40 Abs. 3 festgelegten Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas I L sind Vertragslehrer wie folgt in die Entlohnungsgruppe l 2b 1 einzureihen, sofern eine Einreihung nach der angeführten Bestimmung nicht günstiger ist: Vertragslehrer an Berufsschulen und für den Fachunterricht an gewerblichen, technischen und kunstgewerblichen Fachschulen und höheren technischen und gewerblichen Lehranstalten sowie für Werken und den praktischen Unterricht an Werkschulheimen.
-Personen, welche die betreffende Lehramtsprüfung noch nicht abgelegt haben, jedoch die Aufnahmeerfordernisse gemäß § 113 Abs. 1 und 3 des Schulorganisationsgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 323/1975 sowie die für diese Fälle in der Verordnung BGBl. Nr. 541/1976 in der geltenden Fassung vorgeschriebene Mindestdauer der Berufspraxis nachweisen.
