@@ -1,0 +1,302 @@
+---
+title: "Burgenländisches Gemeindebezügegesetz"
+short: "Bgld. GBG"
+type: "landesrecht"
+first_published: "LGBl. Nr. 14/1998"
+source_id: "10000510"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Burgenländisches Gemeindebezügegesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG12006978","since":"1998-07-01"} -->
+
+**1. Abschnitt**
+**Anwendungsbereich**
+**§ 1**
+(1) Den Bürgermeistern, den Vizebürgermeistern, den Mitgliedern des Gemeindevorstandes (Stadtrates, Stadtsenates), den mit besonderen Aufgaben betrauten Mitgliedern des Gemeinderates (z. B. Klubobmann, Ausschußobmann, Kassenführer), den sonstigen Mitgliedern des Gemeinderates sowie den Ortsvorstehern (Stadtbezirksvorstehern) der Gemeinden und Städte mit eigenem Statut des Burgenlandes gebühren Bezüge nach diesem Gesetz.
+(2) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als “Organe der Gemeinden” bezeichnet.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG12006979","since":"1998-07-01"} -->
+
+2. Abschnitt
+Bezüge und Sonderzahlungen
+§ 2. (1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt S 100.000,-.
+(2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG12006980","since":"1998-07-01"} -->
+
+**§ 3**
+**Anfall und Einstellung der Bezüge**
+(1) Der Anspruch auf Bezüge beginnt mit dem Tag der Angelobung - soferne eine solche nicht vorgesehen ist mit dem Tag der Bestellung - und endet mit dem Tag des Ausscheidens aus der Funktion.
+(2) Wird außer im Fall des Abs. 3 die Funktion nicht während des ganzen Monats ausgeübt, gebührt in diesem Monat nur für jeden Tag der Funktionsausübung ein Dreißigstel des Bezuges.
+(3) Scheidet ein Organ der Gemeinde durch Tod aus seiner Funktion aus, gebührt der Bezug bis zum Ende des betreffenden Monats.
+(4) Hätte ein Organ der Gemeinde gleichzeitig Anspruch auf mehrere Bezüge nach diesem Gesetz, gebührt ihm nur der jeweils höchste Bezug.
+
+## § 4
+<!-- {"label":"§ 4","id":"LBG12006981","since":"1998-07-01"} -->
+
+**§ 4**
+**Sonderzahlung**
+Außer den Bezügen gebührt dem Organ der Gemeinde für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von einem Sechstel der Summe der Bezüge, die ihm nach diesem Gesetz für das betreffende Kalendervierteljahr tatsächlich zustehen (13. und 14. Monatsbezug).
+
+## § 5
+<!-- {"label":"§ 5","id":"LBG12006982","since":"1998-07-01"} -->
+
+**§ 5**
+**Auszahlung der Bezüge und der Sonderzahlung**
+(1) Die Bezüge sind im voraus am Anfang eines jeden Monats auszuzahlen. Ist der Auszahlungstag kein Arbeitstag, sind die Bezüge und die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen.
+(2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 1. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 1. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 1. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 1. Dezember auszuzahlen.
+(3) Das Organ der Gemeinde hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Ist der auszuzahlende Nettobetrag nicht durch 10 g teilbar, sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
+
+## § 6
+<!-- {"label":"§ 6","id":"LBG12006983","since":"1998-07-01"} -->
+
+3. Abschnitt
+Höhe der Bezüge der Organe, die nach der
+Burgenländischen Gemeindeordnung,
+LGBl. Nr. 37/1965, vorgesehen sind
+Bezug des Bürgermeisters
+§ 6. Dem Bürgermeister gebührt ein Bezug in der Höhe des nachstehenden Prozentsatzes des Ausgangsbetrages gemäß § 2:
+in Gemeinden bis 500 Einwohner 10%
+in Gemeinden von 501 bis 750 Einwohner 13%
+in Gemeinden von 75 bis 1000 Einwohner 16%
+in Gemeinden von 1001 bis 1500 Einwohner 18%
+in Gemeinden von 1501 bis 2000 Einwohner 20%
+in Gemeinden von 2001 bis 2500 Einwohner 23%
+in Gemeinden von 2501 bis 3000 Einwohner 27%
+in Gemeinden von 3001 bis 4000 Einwohner 32%
+in Gemeinden von 4001 bis 5000 Einwohner 36%
+in Gemeinden von 5001 bis 7000 Einwohner 41%
+in Gemeinden über 7000 Einwohner 46%
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG12006984","since":"1998-07-01"} -->
+
+**§ 7**
+**Bezug der Vizebürgermeister**
+Dem ersten Vizebürgermeister gebührt ein Bezug in der Höhe von 40 % des Bezuges des Bürgermeisters, dem zweiten Vizebürgermeister ein Bezug in der Höhe von 20% des Bezuges des Bürgermeisters.
+
+## § 8
+<!-- {"label":"§ 8","id":"LBG12006985","since":"1998-07-01"} -->
+
+**§ 8**
+**Bezug der übrigen Mitglieder des Gemeindevorstandes (Stadtrates) und des Kassenführers**
+Den übrigen Mitgliedern des Gemeindevorstandes und dem Kassenführer, der Mitglied des Gemeinderates ist, gebührt ein Bezug in der Höhe von 15% des Bezuges des Bürgermeisters.
+
+## § 9
+<!-- {"label":"§ 9","id":"LBG12006986","since":"1998-07-01"} -->
+
+**§ 9**
+**Bezug der mit anderen besonderen Aufgaben betrauten Mitglieder des Gemeinderates**
+Der Gemeinderat kann den mit anderen besonderen Aufgaben betrauten Mitgliedern des Gemeinderates einen Bezug bis jeweils zur Höhe von 10% des Bezuges des Bürgermeisters zuerkennen. Hierbei sind die für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang zu berücksichtigen.
+
+## § 10
+<!-- {"label":"§ 10","id":"LBG12006987","since":"1998-07-01"} -->
+
+**§ 10**
+**Bezug des Ortsvorstehers**
+Dem Ortsvorsteher gebührt ein Bezug in der Höhe des nachstehenden Prozentsatzes des Ausgangsbetrages gemäß § 2:
+in Ortsverwaltungsteilen
+bis 350 Einwohner 3 %
+in Ortsverwaltungsteilen
+von 351 bis 700 Einwohner 4 %
+in Ortsverwaltungsteilen
+von 701 bis 1000 Einwohner 5,5 %
+in Ortsverwaltungsteilen
+über 1000 Einwohner 7 %
+
+## § 11
+<!-- {"label":"§ 11","id":"LBG12006988","since":"1998-07-01"} -->
+
+**4. Abschnitt**
+**Höhe der Bezüge der Organe, die nach dem Eisenstädter Stadtrecht, LGBl. Nr. 38/1965, vorgesehen sind**
+**Bezug des Bürgermeisters**
+§ 11. Dem Bürgermeister gebührt ein Bezug in der Höhe von 78% des Ausgangsbetrages gemäß § 2.
+
+## § 12
+<!-- {"label":"§ 12","id":"LBG12006989","since":"1998-07-01"} -->
+
+**§ 12**
+**Bezug der Vizebürgermeister**
+Den Vizebürgermeistern gebührt ein Bezug in der Höhe von 35% des Bezuges des Bürgermeisters.
+
+## § 13
+<!-- {"label":"§ 13","id":"LBG12006990","since":"1998-07-01"} -->
+
+**§ 13**
+**Bezug der übrigen Mitglieder des Stadtsenates**
+Den übrigen Mitgliedern des Stadtsenates gebührt ein Bezug in der Höhe von 20% des Bezuges des Bürgermeisters.
+
+## § 14
+<!-- {"label":"§ 14","id":"LBG12006991","since":"1998-07-01"} -->
+
+**§ 14**
+**Bezug der mit anderen besonderen Aufgaben betrauten Mitglieder des Gemeinderates**
+Der Gemeinderat kann den mit anderen besonderen Aufgaben betrauten Mitgliedern des Gemeinderates einen Bezug bis jeweils zur Höhe von 17% des Bezuges des Bürgermeisters zuerkennen. Hierbei sind die für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang pauschal zu berücksichtigen.
+
+## § 15
+<!-- {"label":"§ 15","id":"LBG12006992","since":"1998-07-01"} -->
+
+**§ 15**
+**Bezug der sonstigen Mitglieder des Gemeinderates**
+Der Gemeinderat kann den sonstigen Mitgliedern des Gemeinderates einen einheitlichen Bezug bis jeweils zur Höhe von 4% des Bezuges des Bürgermeisters zuerkennen. Hierbei sind die für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang pauschal zu berücksichtigen.
+
+## § 16
+<!-- {"label":"§ 16","id":"LBG12006993","since":"1998-07-01"} -->
+
+**§ 16**
+**Bezug des Stadtbezirksvorstehers**
+Der Gemeinderat kann dem Stadtbezirksvorsteher einen Bezug bis zur Höhe von 20 % des Bezuges eines Bürgermeisters zuerkennen. Hierbei sind die Einwohnerzahl der Stadtbezirke, sonstige für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang pauschal zu berücksichtigen.
+
+## § 17
+<!-- {"label":"§ 17","id":"LBG12006994","since":"1998-07-01"} -->
+
+**5. Abschnitt**
+**Höhe der Bezüge der Organe, die nach dem Ruster Stadtrecht, LGBl. Nr. 39/1965, vorgesehen sind**
+**Bezug des Bürgermeisters**
+§ 17. Dem Bürgermeister gebührt ein Bezug in der Höhe von 31 % des Ausgangsbetrages gemäß § 2.
+
+## § 18
+<!-- {"label":"§ 18","id":"LBG12006995","since":"1998-07-01"} -->
+
+**§ 18**
+**Bezug der Vizebürgermeister**
+Den Vizebürgermeistern gebührt ein Bezug in der Höhe von 35 % des Bezuges des Bürgermeisters.
+
+## § 19
+<!-- {"label":"§ 19","id":"LBG12006996","since":"1998-07-01"} -->
+
+**§ 19**
+**Bezug der übrigen Mitglieder des Stadtsenates**
+Den übrigen Mitgliedern des Stadtsenates gebührt ein Bezug in der Höhe von 20 % des Bürgermeisters.
+
+## § 20
+<!-- {"label":"§ 20","id":"LBG12006997","since":"1998-07-01"} -->
+
+**§ 20**
+**Bezug der mit anderen besonderen Aufgaben betrauten Mitglieder des Gemeinderates**
+Der Gemeinderat kann den mit anderen besonderen Aufgaben betrauten Mitgliedern des Gemeinderates einen Bezug bis jeweils zur Höhe von 13 % des Bezuges des Bürgermeisters zuerkennen. Hierbei sind die für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang pauschal zu berücksichtigen.
+
+## § 21
+<!-- {"label":"§ 21","id":"LBG12006998","since":"1998-07-01"} -->
+
+**§ 21**
+**Bezug der sonstigen Mitglieder des Gemeinderates**
+Der Gemeinderat kann den sonstigen Mitgliedern des Gemeinderates einen einheitlichen Bezug bis jeweils zur Höhe von 2 % des Bezuges des Bürgermeisters zuerkennen. Hierbei sind die für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang pauschal zu berücksichtigen.
+
+## § 22
+<!-- {"label":"§ 22","id":"LBG12006999","since":"1998-07-01"} -->
+
+6. Abschnitt
+Gemeinsame Bestimmungen für die Organe
+der Gemeinden
+Sitzungsgeld
+§ 22. Den Mitgliedern des Gemeinderates und der Gemeinderatsausschüsse gebührt - sofern sie nicht einen Bezug nach den §§ 6 bis 21 erhalten - für die Teilnahme an einer Sitzung ein Sitzungsgeld in der Höhe von 400 S.
+
+## § 23
+<!-- {"label":"§ 23","id":"LBG12007000","since":"1998-07-01"} -->
+
+**§ 23**
+**Vergütung für Dienstreisen**
+(1) Bei auswärtigen Dienstreisen gebühren den Mitgliedern der Organe der Gemeinden außer dem Ersatz der Barauslagen für die Fahrt mit dem billigsten Massenbeförderungsmittel (Bahn, Autobus) die nach der jeweils in Geltung stehenden Reisegebührenvorschrift einem Gemeindebeamten der Dienstklasse VI, Gehaltsstufe 1, zustehenden Tages- und Nächtigungsgebühren.
+(2) Für die Benützung eines eigenen Kraftfahrzeuges zur Durchführung von Dienstreisen erhalten die Mitglieder der Organe der Gemeinden anstelle der Barauslagen für ein Massenbeförderungsmittel eine besondere Entschädigung (Kilometergeld). Die Höhe der besonderen Entschädigung bestimmt sich nach der jeweils in Geltung stehenden Reisegebührenvorschrift für Gemeindebeamte.
+(3) Die Reisekosten gemäß Abs. 1 und 2 können auf Beschluß des Gemeinderates auch in Form eines Pauschales gewährt werden.
+
+## § 24
+<!-- {"label":"§ 24","id":"LBG12007001","since":"1998-07-01"} -->
+
+**§ 24**
+**Verhinderung der Organe**
+Nach mehr als zweimonatiger Verhinderung der Organe ruhen für die Dauer der weiteren Verhinderung die Bezüge und allfällige Reisepauschalien. In diesem Fall gebühren für die Dauer der Vertretung dem Stellvertreter des Bürgermeisters anstelle seiner Bezüge und Reisepauschalien jene des Bürgermeisters.
+
+## § 25
+<!-- {"label":"§ 25","id":"LBG12007002","since":"1998-07-01"} -->
+
+Ermittlung der Einwohnerzahlen
+§ 25. Als Einwohnerzahl gilt die Zahl der nach dem endgültigen Ergebnis der jeweils letzten Volkszählung vom Österreichischen Statistischen Zentralamt veröffentlichten Wohnbevölkerung.
+
+## § 26
+<!-- {"label":"§ 26","id":"LBG12007003","since":"1998-07-01"} -->
+
+7. Abschnitt
+Pensionsversicherungsbeitrag der Bürgermeister
+Pensionsversicherungsbeitrag
+§ 26. (1) Der Bürgermeister hat für jeden Kalendermonat seiner Funktion im voraus einen monatlichen Pensionsversicherungsbeitrag in der Höhe von 11,75% des Bezuges (einschließlich der Sonderzahlung) an die Gemeinde zu leisten. Auf die Beitragsgrundlage sind die §§ 45 und 54 des Allgemeinen Sozialversicherungsgesetzes (ASVG) anzuwenden.
+(2) Abs. 1 und die §§ 27 und 28 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
+
+## § 27
+<!-- {"label":"§ 27","id":"LBG12007004","since":"1998-07-01"} -->
+
+Anrechnungsbetrag
+§ 27. (1) Endet der Anspruch auf Bezüge nach diesem Gesetz, so hat die Gemeinde an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten.
+(2) War das Organ bis zu dem im Abs. 1 angeführten Zeitpunkt nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt der Angestellten zu leisten.
+(3) Der Anrechnungsbetrag beträgt 22,8% der Beitragsgrundlage gemäß § 26 für jeden Monat des Anspruches auf Bezug. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen.
+(4) Der Anrechnungsbetrag ist binnen sechs Monaten nach dem im Abs. 1 angeführten Zeitpunkt zu leisten.
+
+## § 28
+<!-- {"label":"§ 28","id":"LBG12007005","since":"1998-07-01"} -->
+
+**§ 28**
+**Anrechnung**
+Die gemäß § 27 Abs. 3 berücksichtigten vollen Monate gelten als Beitragsmonate der Pflichtversicherung im Sinne der vom jeweiligen Pensionsversicherungsträger anzuwendenden sozialversicherungsrechtlichen Vorschriften.
+
+## § 29
+<!-- {"label":"§ 29","id":"LBG12007006","since":"1998-07-01"} -->
+
+**8. Abschnitt**
+**Freiwillige Pensionsvorsorge der Bürgermeister**
+**§ 29**
+Der Bürgermeister kann sich durch Erklärung zur Leistung eines Beitrages in eine von ihm ausgewählte Pensionskasse verpflichten. Bei Abgabe einer solchen Erklärung
+- 1. verringern sich die ihm nach den §§ 3 und 6, 11 oder 17 gebührenden Bezüge auf zehn Elftel und
+- 2. ist von der jeweiligen Gemeinde für den Bürgermeister ein Beitrag von 10% der gemäß Z 1 verringerten Bezüge und Sonderzahlungen an die Pensionskasse zu leisten.
+
+## § 30
+<!-- {"label":"§ 30","id":"LBG12007007","since":"1998-07-01"} -->
+
+**9. Abschnitt**
+**Schlußbestimmungen**
+**§ 30**
+**Verfahren**
+Über strittige Bezüge, Sitzungsgelder und Reisekosten hat der Gemeinderat mit Bescheid zu entscheiden.
+
+## § 31
+<!-- {"label":"§ 31","id":"LBG12007008","since":"1998-07-01"} -->
+
+**§ 31**
+**Verweisungen auf andere Gesetze**
+(1) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
+- 1. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997,
+- 2. Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 64/1997,
+- 3. Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der für die Landesbeamten jeweils geltenden Fassung.
+(2) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 32
+<!-- {"label":"§ 32","id":"LBG12007011","since":"1998-07-01"} -->
+
+**§ 32**
+**Eigener Wirkungsbereich**
+Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
+
+## § 33
+<!-- {"label":"§ 33","id":"LBG12007009","since":"1998-07-01"} -->
+
+Inkrafttreten
+§ 33. Dieses Gesetz tritt mit 1. Juli 1998 in Kraft.
+
+## § 34
+<!-- {"label":"§ 34","id":"LBG12007010","since":"1998-07-01"} -->
+
+**§ 34**
+**(Verfassungsbestimmung)**
+**Aufhebung von Rechtsvorschriften**
+Mit dem Inkrafttreten dieses Gesetzes treten folgende Rechtsvorschriften außer Kraft:
+- 1. § 20 der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965, zuletzt geändert durch das Landesverfassungsgesetz LGBl. Nr. 25/1997;
+- 2. § 12 des Eisenstädter Stadtrechts, LGBl. Nr. 38/1965, zuletzt geändert durch das Landesverfassungsgesetz LGBl. Nr. 7/1996;
+- 3. § 12 des Ruster Stadtrechts, LGBl. Nr. 39/1965, zuletzt geändert durch das Landesverfassungsgesetz LGBl. Nr. 8/1996.
