@@ -115,11 +115,6 @@ Zu Gunsten einer anderen als der im Executionstitel als berechtigt bezeichneten 
 **§. 10.**
 Wenn die in § 7 Abs. 1 und 2, § 8 Abs. 2 und § 9 geforderten urkundlichen Beweise nicht erbracht werden können, muss der Bewilligung der Execution oder ihrer Fortführung die Erwirkung eines gerichtlichen Urtheiles vorausgehen.
 
-## § 10a
-<!-- {"label":"§ 10a","id":"NOR12020932","since":"1992-03-01"} -->
-
-§ 10a. (Anm: Aufgehoben durch Art I Z 3 BGBl. Nr. 628/1991.)
-
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12020934","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
