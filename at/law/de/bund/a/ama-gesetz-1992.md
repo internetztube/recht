@@ -13,7 +13,7 @@ language_status: "official"
 # AMA-Gesetz 1992
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12083532","since":"1994-08-24","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 1","id":"NOR12086586","since":"1995-01-01","amended_by":"BGBl. Nr. 298/1995"} -->
 
 § 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie im vorliegenden Bundesgesetz enthalten sind, sowie deren Vollziehung sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes vorsieht. Soweit durch Bundesgesetz oder durch Verordnungen, die auf Grund von Bundesgesetzen erlassen werden, Aufgaben an die Agrarmarkt Austria (AMA) übertragen werden, können diese Angelegenheiten von der AMA unmittelbar als Bundesbehörde versehen werden.
 
@@ -250,7 +250,7 @@ Beitragszweck
 - 5. zur Förderung sonstiger Marketingmaßnahmen (insbesondere damit zusammenhängen der Serviceleistungen und Personalkosten).
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR12083539","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 21b","id":"NOR12086594","since":"1995-01-01","amended_by":"BGBl. Nr. 298/1995"} -->
 
 Begriffsbestimmungen
 § 21b. Im Sinne dieses Abschnitts sind:
@@ -267,7 +267,8 @@ Begriffsbestimmungen
 - 11. Großhandel: Weiterverkauf einer Ware ohne eigene Bearbeitung oder Verarbeitung an andere als an Letztverbraucher;
 - 12. Übernahme: Erwerb der Verfügungsmacht über eine Ware;
 - 13. Erzeugerzusammenschluß: Vereinigung mehrerer Erzeuger in welcher Rechtsform auch immer zum Zweck der gemeinsamen Vermarktung von Obst, Gemüse und Kartoffeln;
-- 14. Weingartenflächen: im Rebflächenverzeichnis eingetragene und bepflanzte Flächen.
+- 14. Weingartenflächen: im Rebflächenverzeichnis eingetragene und bepflanzte Flächen;
+- 15. Wein: Wein im Sinne des § 1 Abs. 1 Weingesetz 1985, BGBl. Nr. 444 in der jeweils geltenden Fassung.
 
 ## § 21c
 <!-- {"label":"§ 21c","id":"NOR12083540","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
@@ -325,25 +326,32 @@ Weingartenfläche sowie
 0,15 S je Liter Wein
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR12083542","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 21e","id":"NOR12086595","since":"1995-01-01","amended_by":"BGBl. Nr. 298/1995"} -->
 
 **Beitragsschuldner**
-§ 21e. Beitragsschuldner ist:
+§ 21e. (1) Beitragsschuldner ist:
 - 1. für Milch der Versender oder der Inhaber des Bearbeitungs- und Verarbeitungsbetriebs, soweit nicht bereits ein Versender oder Inhaber eines anderen Bearbeitungs- und Verarbeitungsbetriebs beitragspflichtig ist;
 - 2. für Getreide der Inhaber der Mühle;
-- 3. für Rinder, Kälber, Schweine, Lämmer und Schafe, die zum Schlachten bestimmt sind, der Inhaber des Betriebs, in dem die der Untersuchungspflicht nach dem Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982, unterliegenden Tiere geschlachtet werden und die monatliche Schlachtkapazität mehr als fünf Stück beträgt;
-- 4. für Schlachtgeflügel der Inhaber der Geflügelschlächterei, deren jährliche Schlachtkapazität mindestens 5 000 Tiere beträgt;
+- 3. für Rinder, Kälber, Schweine, Lämmer und Schafe, die zum Schlachten bestimmt sind, der Inhaber des Betriebs, in dem die der Untersuchungspflicht nach dem Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982, unterliegenden Tiere geschlachtet werden und monatlich jeweils mehr als fünf Tiere geschlachtet werden;
+- 4. für Schlachtgeflügel der Inhaber der Geflügelschlächterei, sofern jährlich mindestens 5 000 Tiere geschlachtet werden;
 - 5. für Legehennen der Inhaber des Betriebs, der mehr als 1 000 Legehennen hält;
-- 6. für Gemüse und Obst der Erzeugerzusammenschluß oder der Inhaber des Betriebs, der mit diesen Waren Großhandel treibt, oder soweit nicht ein anderer Betriebsinhaber bereits beitragspflichtig ist – der Inhaber des Betriebs, der diese Waren industriell bearbeitet oder zu Erzeugnissen verarbeitet, deren Charakter überwiegend von diesen Waren bestimmt wird;
-- 7. für Kartoffeln der Erzeugerzusammenschluß oder der Inhaber des Betriebs, der mit Kartoffeln Großhandel treibt, oder – soweit nicht ein anderer Betriebsinhaber bereits beitragspflichtig ist – der Inhaber des Betriebs, der Kartoffeln industriell bearbeitet oder zu Erzeugnissen verarbeitet, deren Charakter überwiegend von Kartoffeln bestimmt wird;
+- 6. für Gemüse und Obst
+  - a) der Erzeugerzusammenschluß oder
+  - b) der Inhaber des Betriebs, der mit diesen Waren Großhandel treibt, oder,
+  - c) soweit nicht ein anderer Betriebsinhaber bereits beitragspflichtig ist, der Inhaber des Betriebs, der diese Waren als Händler verkauft, bearbeitet oder zu Erzeugnissen verarbeitet, deren Charakter überwiegend von diesen Waren bestimmt wird und der Umsatz (§ 1 Abs. 1 Z 1 und 2 sowie Art. 3 und 7 UStG 1994) bei Gemüse und Obst mehr als 1 Million Schilling pro Jahr beträgt;
+- 7. für Kartoffeln
+  - a) der Erzeugerzusammenschluß oder
+  - b) der Inhaber des Betriebs, der mit Kartoffeln Großhandel treibt, oder,
+  - c) soweit nicht ein anderer Betriebsinhaber bereits beitragspflichtig ist, – der Inhaber des Betriebs, der Kartoffeln als Händler verkauft, bearbeitet oder zu Erzeugnissen verarbeitet, deren Charakter überwiegend von Kartoffeln bestimmt wird und der Umsatz (§ 1 Abs. 1 Z 1 und 2 und Art. 3 und 7 UStG 1994) bei Kartoffeln mehr als 1 Million Schilling pro Jahr beträgt;
 - 8. für Gartenbauerzeugnisse der Inhaber des Betriebs, der Schnittblumen, Zierpflanzen, Zier- und Nutzgehölze oder deren Pflanzgut (ausgenommen Forstpflanzgut) auf einer Mindestgrundfläche von 200 Flächeneinheiten erzeugt oder kultiviert. Als Flächeneinheiten gelten folgende Anbauflächen:
   - a) bei Schnittblumen, Zierpflanzen oder deren Pflanzgut: 10,0 m2 Freiland, 1,0 m2 Gewächshaus oder beheizbares Folienhaus;
   - b) bei Zier- und Nutzgehölzen oder deren Pflanzgut: 20,0 m2 Freiland.
 Werden die unter den lit. a und b genannten Pflanzen miteinander im zeitlichen Wechsel oder gemischt angebaut, gelten als Flächeneinheit die Quadratmetersätze derjenigen Pflanzen, deren Anbau überwiegt;
-- 9. für Wein hinsichtlich des Flächenbeitrags der Bewirtschafter der Weingartenflächen sowie hinsichtlich des Beitrags auf die abgefüllte Menge die Winzergenossenschaft oder der Inhaber des Handelsbetriebs, die (der) Wein, der in Behältnissen mit einem Inhalt bis zu 50 Litern abgefüllt ist, erstmals in Verkehr bringt.
+- 9. für Wein hinsichtlich des Flächenbeitrags der Bewirtschafter der Weingartenflächen, die je Bewirtschafter ein Gesamtausmaß von 0,3 ha übersteigen, sowie hinsichtlich des Beitrags auf die abgefüllte Menge die Winzergenossenschaft oder der Inhaber des Handelsbetriebs, die (der) Wein, der in Behältnissen mit einem Inhalt bis zu 50 l abgefüllt ist, erstmals in Verkehr bringt.
+(2) Der Verwaltungsrat kann festlegen, in welchem Ausmaß in den Fällen des Abs. 1 Z 1, 2, 3, 4, 6 und 7 der zu entrichtende Beitrag auf den jeweiligen Erzeuger überwälzt werden kann.
 
 ## § 21f
-<!-- {"label":"§ 21f","id":"NOR12083543","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 21f","id":"NOR12086596","since":"1995-01-01","amended_by":"BGBl. Nr. 298/1995"} -->
 
 Entstehung der Beitragsschuld
 § 21f. (1) Die Beitragsschuld entsteht
@@ -351,10 +359,13 @@ Entstehung der Beitragsschuld
 - 2. in den Fällen des § 21c Abs. 1 Z 2 im Zeitpunkt der Vermahlung des Getreides,
 - 3. in den Fällen des § 21c Abs. 1 Z 3 im Zeitpunkt der Schlachtung,
 - 4. in den Fällen des § 21c Abs. 1 Z 4 jeweils am 1. Jänner, 1. April, 1. Juli, 1. Oktober für die in den vorangegangenen drei Monaten jeweils am Quartalsende gehaltenen Legehennen,
-- 5. in den Fällen des § 21c Abs. 1 Z 7 und 8 jeweils am 1. Jänner für die im vorangegangenen Kalenderjahr mit Gartenbauerzeugnissen bebauten Flächeneinheiten bzw. bewirtschafteten Weingartenflächen,
+- 5. in den Fällen des § 21c Abs. 1 Z 8 und 9 jeweils am 1. Jänner für die im vorangegangenen Kalenderjahr mit Gartenbauerzeugnissen bebauten Flächeneinheiten bzw. bewirtschafteten Weingartenflächen,
 - 6. in den Fällen des § 21c Abs. 1 Z 9 jeweils am 1. Jänner, 1. April, 1. Juli, 1. Oktober, erstmals aber am 1. April 1995, für die in den vorangegangenen drei Monaten erstmals in Verkehr gebrachten Mengen an Wein in Behältnissen mit einem 50 Litern.
 (2) Der Beitrag ist spätestens am letzten Tag des der Entstehung folgenden Kalendermonats an die AMA zu entrichten.
-(3) Wenn der Beitragsschuldner der AMA glaubhaft macht, daß in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 zu entrichtende Beitrag geringer als 5 000 S ist, kann die AMA eine Entrichtung für jeweils drei Kalendermonate genehmigen. Die Genehmigung ist zu widerrufen, wenn die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 5 000 S beträgt oder die Einbringlichkeit gefährdet erscheint.
+(3) Wenn der Beitragsschuldner der AMA glaubhaft macht, daß
+- 1. in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 zu entrichtende Beitrag geringer als 5 000 S ist oder
+- 2. in den Fällen des Abs. 1 Z 1 hinsichtlich der Übernahme von Gemüse, Obst sowie Kartoffeln beim Verkauf als Händler der jährlich zu erwartende Umsatz unter 1 Million Schilling liegt,
+kann die AMA im Falle der Z 1 eine Entrichtung für jeweils drei Kalendermonate oder im Falle der Z 2 eine andere abweichende Form der Entrichtung genehmigen oder verfügen. Die abweichende Entrichtungsform ist zu widerrufen, wenn im Fall der Z 1 die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 5 000 S beträgt oder wenn die Einbringlichkeit gefährdet erscheint.
 
 ## § 21g
 <!-- {"label":"§ 21g","id":"NOR12083544","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
