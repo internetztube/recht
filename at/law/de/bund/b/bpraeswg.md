@@ -225,6 +225,11 @@ abgegebenen gültigen auf "nein" lautenden Stimmen übersteigt.
 
 § 27. Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5 und 10 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung und hinsichtlich des § 24 bezüglich der Wahlkosten im Einvernehmen mit dem Bundesminister für Finanzen betraut. Die Vollziehung des § 24 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12017077","since":"1998-10-21","amended_by":"BGBl. I Nr. 159/1998"} -->
+
+§ 28. Die §§ 3 Abs. 1 und 3, 5 Abs. 2, 5a, 7, 8 Abs. 3 bis 5, 9 Abs. 1 (Anm.: fehlt Abs. 3), 10, 10a, 11 Abs. 1 (Anm.: richtig Abs. 2) und 3 bis 8, 12 Abs. 3 bis 5, 13 Abs. 1 und 3, 14, 15, 16 Abs. 1, 5 und 6, 17 bis 19, 24 Abs. 1 und 27 sowie die Anlagen 1, 4, 5 und 6 (Anm.: fehlt Anlage 7) in der Fassung des Bundesgesetzes BGBl. I Nr. 159/1998 treten am 1. Jänner 1999 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12014544","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
 
@@ -249,3 +254,10 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 <!-- {"label":"Anl. 3","id":"NOR12007428","since":"1982-10-01","amended_by":"BGBl. Nr. 355/1982"} -->
 
 /Dokumente/Bundesnormen/NOR12007428/hauptdokument.img1is.png
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR12017082","since":"1998-10-21","amended_by":"BGBl. I Nr. 159/1998"} -->
+
+Anlage 7
+(Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
+gedruckte Form des BGBl. verwiesen.)
