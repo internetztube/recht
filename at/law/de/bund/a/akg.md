@@ -744,13 +744,13 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (4) Die Abschlußprüfer sind zur gewissenhaften und unparteiischen Prüfung verpflichtet. Sie sind weiters verpflichtet, über die ihnen aus der Prüfungstätigkeit bekanntgewordenen Tatsachen Verschwiegenheit zu bewahren, sofern dieses Gesetz nicht anderes bestimmt.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12105843","since":"1992-01-01"} -->
+<!-- {"label":"§ 71","id":"NOR40009318","since":"2000-07-01","amended_by":"BGBl. I Nr. 41/2000"} -->
 
 **Abschnitt 8**
 **Rechte und Pflichten der Kammerräte und Funktionäre der Arbeiterkammer**
 § 71. (1) Die Kammerräte sind bei der Ausübung ihres Mandates an keinen Auftrag gebunden. Sie üben diese Tätigkeit ehrenamtlich aus, sofern in diesem Gesetz nicht anderes bestimmt ist. Die Kammerräte sind zur Teilnahme an den Tagungen der Vollversammlung verpflichtet und haben die ihnen auf Grund dieses Gesetzes übertragenen Aufgaben und Funktionen nach bestem Wissen und Gewissen zu erfüllen. Eine Funktion als Präsident, Vizepräsident, Mitglied des Vorstandes oder des Kontrollausschusses ist mit der gleichzeitigen Beschäftigung in der Arbeiterkammer als Arbeitnehmer unvereinbar.
 (2) Die Kammerräte haben das Recht auf Information in den Angelegenheiten der Geschäftsführung der Arbeiterkammer, insbesondere hinsichtlich der Finanzgebarung und der Durchführung von Beschlüssen der Vollversammlung.
-(3) Die Kammerräte haben Anspruch auf Ersatz des ihnen in Ausübung ihrer Tätigkeit erwachsenden Aufwandes. Der Vorstand hat die Höhe des zu ersetzenden Aufwandes festzustellen und kann hiefür Richtlinien für regelmäßig auftretende Aufwände erlassen. Durch Richtlinie der Bundesarbeitskammer können bestimmte Aufgaben im Sinne dieses Bundesgesetzes bezeichnet werden, bei deren Erfüllung Kammerräten ein pauschalierter Aufwandersatz nach den Erfahrungswerten des tatsächlichen durchschnittlichen Aufwands zuerkannt werden kann. Auch in diesen Fällen legt der Vorstand im Einzelfall fest, ob und in welcher Höhe eine Pauschale gebührt.
+(3) Die Kammerräte haben Anspruch auf Ersatz des ihnen in Ausübung ihrer Tätigkeit erwachsenden Aufwandes. Der Vorstand hat die Höhe des zu ersetzenden Aufwandes festzustellen und kann hiefür Richtlinien für regelmäßig auftretende Aufwände erlassen.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12115790","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
@@ -759,31 +759,35 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 § 72. Werden auf einem Wahlvorschlag einer wahlwerbenden Gruppe mindestens zwei, in Vollversammlungen ab 110 Kammerräten mindestens drei Kammerräte in die Vollversammlung gewählt, so bilden sie für die Dauer der Funktionsperiode der Vollversammlung eine Fraktion. Die Bezeichnung der wahlwerbenden Gruppe (§ 37 Abs. 1) bildet für die Dauer der Funktionsperiode die Bezeichnung der Fraktion. Während der Funktionsperiode ist eine Änderung oder Neugründung einer Fraktion nicht möglich. Nach außen wird die Fraktion von einem Vorsitzenden vertreten, den sie aus der Mitte ihrer Angehörigen namhaft zu machen und der Vollversammlung bekanntzugeben hat.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12113095","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 73","id":"NOR40009319","since":"2000-07-01","amended_by":"BGBl. I Nr. 41/2000"} -->
 
 **Funktionsgebühren**
-§ 73. (1) Funktionsgebühren können vom Vorstand der Arbeiterkammer dem Präsidenten, den Vizepräsidenten, den weiteren Vorstandsmitgliedern sowie dem Vorsitzenden des Kontrollausschusses zuerkannt werden. Bei der Festlegung der Funktionsgebühren ist auf das Ausmaß der zeitlichen Inanspruchnahme, die Zahl der Kammerzugehörigen sowie die wirtschaftliche Leistungsfähigkeit der Arbeiterkammer Bedacht zu nehmen. Der Vorstandsbeschluß ist der Vollversammlung und der Aufsichtsbehörde zur Kenntnis zu bringen.
-(2) Der Vorstand ist bezüglich des Ausmaßes der Funktionsgebühr an Höchstgrenzen gebunden, die in einer von der Aufsichtsbehörde zu genehmigenden Richtlinie der Bundesarbeitskammer festzulegen sind. Die Richtlinie der Bundesarbeitskammer ist von der Hauptversammlung zu beschließen. Soweit die in dieser Richtlinie festgelegten Funktionsgebühren für bestimmte Funktionen gesetzlich angeordnete Höchstgrenzen überschreiten, sind die gesetzlich angeordneten Höchstgrenzen maßgeblich.
-(3) Die Funktionsgebühren der übrigen in Abs. 1 genannten Funktionäre sind in der Richtlinie der Bundesarbeitskammer abgestuft unter der Funktionsgebühr des Präsidenten angemessen zu begrenzen.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 64/1997)
-(5) Die Arbeiterkammer hat mit dem Präsidenten auf Grundlage des gültigen Beschlusses des Vorstands einen freien Dienstvertrag abzuschließen, in dem die gegenseitigen Rechte und Pflichten einschließlich einer allfälligen Pensionsregelung (§ 74) vertraglich festgelegt werden. Bei diesem Vertragsabschluß wird die Arbeiterkammer durch einen im Vorstand dazu mit Mehrheit bestimmten Vizepräsidenten vertreten, der den Beschluß des Vorstands zu vollziehen hat.
-(6) Die Aufsichtsbehörde hat die Richtlinie der Hauptversammlung der Bundesarbeitskammer zu genehmigen, wenn sie den gesetzlichen Höchstgrenzen nach Abs. 2 und 3 entspricht. Ein Vorstandsbeschluß betreffend Funktionsgebühren ist von der Aufsichtsbehörde aufzuheben, wenn er Funktionsgebühren vorsieht, die höher sind als die in der Richtlinie enthaltenen und genehmigten Höchstgrenzen.
-(7) Für Funktionäre der Bundesarbeitskammer gelten die voranstehenden Vorschriften mit der Maßgabe, daß die Festlegung von Funktionsgebühren durch den Vorstand der Bundesarbeitskammer nur zugunsten des Präsidenten, der Vizepräsidenten und der übrigen Vorstandsmitglieder der Bundesarbeitskammer zulässig ist und daß die zuerkannte Funktionsgebühr einer Richtlinie der Hauptversammlung entsprechen muß, in der Höchstgrenzen der jeweiligen Funktionsgebühren festzulegen sind. Die Höchstgrenzen der übrigen Funktionsgebühren sind in der Richtlinie angemessen abgestuft festzusetzen. Hinsichtlich der Zuständigkeiten der Aufsichtsbehörde gilt Abs. 6.
+§ 73. (1) Funktionsgebühren sind von der Vollversammlung für die Funktionen des Präsidenten, der Vizepräsidenten, der weiteren Vorstandsmitglieder, des Vorsitzenden des Kontrollausschusses, der Ausschussvorsitzenden und deren Stellvertreter, der Fraktionsvorsitzenden und der Mitglieder des Kontrollausschusses in einer Funktionsgebührenordnung zu erlassen.
+(2) Die Vollversammlung ist bei der Festlegung der Funktionsgebühren an die Höchstgrenzen des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre (Art. 1 des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997) in der jeweils geltenden Fassung gebunden und hat dabei auf den Verantwortungs- und Aufgabenbereich und die Unterschiede der jeweiligen Funktion sowie die flächenmäßige Größe und Einwohnerzahl des jeweiligen Bundeslandes Bedacht zu nehmen.
+(3) Die Funktionsgebühren der übrigen in Abs. 1 genannten Funktionäre sind in der Funktionsgebührenordnung abgestuft unter der Funktionsgebühr des Präsidenten angemessen nach den Kriterien des Abs. 2 zu begrenzen.
+(4) Die Funktionsgebührenordnung bedarf der Genehmigung der Aufsichtsbehörde. Die Genehmigung ist zu erteilen, wenn die Funktionsgebührenordnung den gesetzlichen Höchstgrenzen und den in Abs. 2 und 3 normierten Kriterien entspricht.
+(5) Die für die Arbeiterkammern getroffenen Bestimmungen über Funktionsgebühren, Funktionsgebührenordnungen sowie das Verbot von Abfertigungen und pauschalierten Aufwandsentschädigungen für gewählte Funktionäre gelten sinngemäß für die Bundesarbeitskammer mit der Maßgabe, dass die in den Arbeiterkammern der Vollversammlung zukommenden Aufgaben der Hauptversammlung zukommen.
+(6) Der Präsident der Arbeiterkammer (Bundesarbeitskammer) ist sozialversicherungsrechtlich Dienstnehmern im Sinne des § 4 Abs. 1 Z 1 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung gleichgestellt. Die Funktionsgebühr des Präsidenten gilt als Arbeitsverdienst (§ 44 Abs. 1 ASVG), sofern seine zeitliche Inanspruchnahme mindestens die Hälfte der gesetzlichen wöchentlichen Normalarbeitszeit erreicht.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12113096","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 74","id":"NOR40009320","since":"2000-07-01","amended_by":"BGBl. I Nr. 41/2000"} -->
 
 **Pensionsregelung**
-§ 74. (1) Direkte Leistungszusagen auf eine Pension für die Ausübung der Funktion als Präsident einer Arbeiterkammer sind nur gültig, wenn sie vor dem 1. August 1997 unter Anwendung der im Zeitpunkt der Vereinbarung geltenden Vorschriften zustande gekommen sind.
-(2) Gesetzliche Kürzungs- oder Anrechnungsbestimmungen bei Zusammentreffen mehrerer Ruhebezüge (Bezüge) sind auf Pensionsansprüche nach Abs. 1 mit der Maßgabe anzuwenden, daß insgesamt die jeweils gesetzlich festgelegte Höchstgrenze nicht überschritten werden darf.
-(3) Die Bundesarbeitskammer kann in einer Richtlinie eine Pensionsregelung für den Präsidenten einer Arbeiterkammer vorsehen, der neben dieser Funktion keine weiteren Berufe oder Funktionen, für die ein Anspruch auf Abgeltung besteht, ausübt und der keine direkte Leistungszusage nach Abs. 1 hat. Für diese Pensionsregelung gelten die entsprechenden bezügerechtlichen Regelungen des Bundes sinngemäß. Die Beschlußfassung erfolgt im Einzelfall durch den Vorstand der Arbeiterkammer.
+§ 74. (1) Pensionsregelungen für die Ausübung gewählter Funktionen in der Arbeiterkammer und der Bundesarbeitskammer sind nicht vorzusehen. Direkte Leistungszusagen auf eine Pension für die Ausübung der Funktion als Präsident einer Arbeiterkammer bleiben nur gültig, wenn sie vor dem 1. August 1997 unter Anwendung der im Zeitpunkt der Vereinbarung geltenden Vorschriften zustande gekommen sind.
+(2) Der Präsident der Arbeiterkammer (Bundesarbeitskammer) kann sich durch Erklärung zur Leistung eines Beitrages in eine von ihm ausgewählte Pensionskasse verpflichten. Bei Abgabe einer solchen Erklärung
+- 1. verringert sich die ihm gemäß § 73 zuerkannte Funktionsgebühr auf zehn Elftel und
+- 2. ist für den Präsidenten von der Arbeiterkammer ein Beitrag von 10% der gemäß Z 1 verringerten Funktionsgebühr in die Pensionskasse zu leisten.
+(3) Die Arbeiterkammer ist verpflichtet, mit der vom Präsidenten ausgewählten Pensionskasse eine Pensionskassenvereinbarung zu schließen. Auf die Pensionskassenvereinbarung ist das Pensionskassenvorsorgegesetz (Art. 3 des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997), in der jeweils geltenden Fassung, sinngemäß anzuwenden.
+(4) Gesetzliche Kürzungs- oder Anrechnungsbestimmungen bei Zusammentreffen mehrerer Ruhebezüge (Bezüge) sind auf Pensionsansprüche nach Abs. 1 mit der Maßgabe anzuwenden, dass insgesamt die jeweils gesetzlich festgelegte Höchstgrenze nicht überschritten werden darf.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12105847","since":"1992-01-01"} -->
+<!-- {"label":"§ 75","id":"NOR40009321","since":"2000-07-01","amended_by":"BGBl. I Nr. 41/2000"} -->
 
-**Sonstige vertragliche Regelungen**
+**Sonstige Regelungen**
 § 75. (1) Abfertigungen für die Ausübung gewählter Funktionen in der Arbeiterkammer sind nicht vorzusehen.
-(2) Verträge zwischen der Arbeiterkammer und ihren Funktionären – ausgenommen Verträge gemäß § 73 Abs. 5, die der genehmigten Richtlinie zu entsprechen haben – bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch die Aufsichtsbehörde. Ist der Präsident Vertragspartner, gilt § 73 Abs. 5 letzter Satz. Die Genehmigung ist zu erteilen, wenn der Vertrag ordnungsgemäß zustande gekommen ist und der Arbeiterkammer im Vergleich zu Rechtsgeschäften mit anderen Vertragspartnern als Funktionären nicht nachteilig ist.
+(2) Für die Ausübung gewählter Funktionen darf kein pauschalierter Aufwandersatz gewährt werden.
+(3) Für die Ausübung gewählter Funktionen gebühren Reisekosten unter den gleichen Voraussetzungen und in dem gleichen Ausmaß, wie dies für die Arbeitnehmer der Arbeiterkammer in den dienstrechtlichen Vorschriften vorgesehen ist.
+(4) Verträge zwischen der Arbeiterkammer und ihren Funktionären bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch die Aufsichtsbehörde. Die Genehmigung ist zu erteilen, wenn der Vertrag ordnungsgemäß zustande gekommen ist und der Arbeiterkammer im Vergleich zu Rechtsgeschäften mit anderen Vertragspartnern als Funktionären nicht nachteilig ist. Die Verträge sind darüber hinaus dem Rechnungshof zu übermitteln.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12105848","since":"1992-01-01"} -->
@@ -864,7 +868,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (6) Über die Tagungen ist ein Protokoll anzufertigen, das vom Präsidenten der Bundesarbeitskammer und vom Direktor der Arbeiterkammer für Wien zu unterzeichnen ist. Das Protokoll ist nach den Bestimmungen der Geschäftsordnungen in den Arbeiterkammern zur Einsicht für die kammerzugehörigen Arbeitnehmer aufzulegen. Den Mitgliedern der Hauptversammlung ist ein Auszug aus dem Protokoll, der alle Beschlüsse zu enthalten hat, auszufolgen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12105855","since":"1992-01-01"} -->
+<!-- {"label":"§ 83","id":"NOR40009322","since":"2000-07-01","amended_by":"BGBl. I Nr. 41/2000"} -->
 
 **Aufgaben der Hauptversammlung**
 § 83. Der Hauptversammlung obliegt:
@@ -874,7 +878,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 - 4. die Erlassung der Rahmen-Haushaltsordnung und die Genehmigung der Haushaltsordnungen der Arbeiterkammern (§ 63);
 - 5. die Erlassung der Rahmengeschäftsordnung für die Arbeiterkammern sowie die Genehmigung der Geschäftsordnungen der Arbeiterkammern (§ 60);
 - 6. die Erlassung des Rahmen-Rechtsschutzregulativs und die Genehmigung der Rechtsschutzregulative der Arbeiterkammern (§ 7);
-- 7. die Erlassung von Richtlinien zur Regelung der Funktionsgebühren und Pensionen (§§ 73 und 74) sowie zur Regelung des Arbeitsverhältnisses des Direktors und dessen Stellvertreter (§ 77);
+- 7. die Erlassung von Richtlinien zur Regelung des Arbeitsverhältnisses des Direktors und dessen Stellvertreters (§ 77) sowie der Funktionsgebührenordnung gemäß § 73 Abs. 1 in Verbindung mit § 73 Abs. 5;
 - 8. die Erlassung von Richtlinien über die Gewährung von Aufwandsentschädigungen für die Mitglieder der Wahlbehörden und über die Gewährung pauschalierter Aufwandsentschädigungen gemäß § 71 Abs. 3;
 - 9. die Regelung der Geschäftsordnung der Bundesarbeitskammer, wobei § 60 sinngemäß anzuwenden ist;
 - 10. die Beschlußfassung über Kollektivverträge beziehungsweise Richtlinien zur Regelung der Arbeitsverhältnisse der Arbeitnehmer der Arbeiterkammern (§ 78);
@@ -890,14 +894,14 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (3) Mitglieder der Hauptversammlung, die auf Grund von Vorschlägen der gleichen wahlwerbenden Gruppen von den Vorständen der Arbeiterkammern bestellt worden sind, bilden für die Dauer der Funktionsperiode der Hauptversammlung eine Fraktion. Nach außen wird die Fraktion von einem Vorsitzenden vertreten, den sie aus der Mitte ihrer Angehörigen namhaft zu machen und der Hauptversammlung bekanntzugeben hat.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12105857","since":"1992-01-01"} -->
+<!-- {"label":"§ 85","id":"NOR40009323","since":"2000-07-01","amended_by":"BGBl. I Nr. 41/2000"} -->
 
 **Aufgaben des Vorstandes**
 § 85. (1) Dem Vorstand obliegt:
 - 1. die Vorbereitung der Beratungen der Hauptversammlung,
 - 2. die Berichterstattung gegenüber der Hauptversammlung,
 - 3. die Überwachung der Geschäftsführung der Bundesarbeitskammer und die Vollziehung der Beschlüsse der Hauptversammlung,
-- 4. die Genehmigung von Verträgen, die auf Grund der Richtlinien der Hauptversammlung gemäß §§ 73 und 74 bzw. § 77 Abs. 6 geschlossen worden sind,
+- 4. die Genehmigung von Verträgen, die auf Grund der Richtlinien der Hauptversammlung gemäß § 77 Abs. 6 geschlossen worden sind, und die Beschlussfassung über Verträge gemäß § 75 Abs. 4 in Verbindung mit § 73 Abs. 5;
 - 5. die Genehmigung der Bestellung des Direktors der Arbeiterkammer für Wien,
 - 6. die Verhandlung über Kollektivverträge gemäß § 78 und die Vorlage der Vertragsentwürfe an die Hauptversammlung,
 - 7. die Beschlußfassung über Stellungnahmen und Gutachten zu Gesetzes- und Verordnungsentwürfen, wenn dies von mindestens drei Arbeiterkammern verlangt wird,
@@ -949,7 +953,7 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (3) Der Arbeiterkammer für Wien ist von den anderen Arbeiterkammern ein Kostenbeitrag in der Höhe von 3% der jährlichen Einnahmen aus Kammerumlagen spätestens zwei Wochen nach Genehmigung ihres Rechnungsabschlusses zu leisten. Bei Nichtgenehmigung des Rechnungsabschlusses hat die betreffende Arbeiterkammer einen vorläufigen Kostenbeitrag auf Grundlage des letzten genehmigten Rechnungsabschlusses zu leisten. Nach Genehmigung des Rechnungsabschlusses ist eine allfällige Differenz nachzuzahlen oder rückzuerstatten.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12105863","since":"1992-01-01"} -->
+<!-- {"label":"§ 91","id":"NOR40009324","since":"2000-07-01","amended_by":"BGBl. I Nr. 41/2000"} -->
 
 **Abschnitt 11**
 **Aufsicht**
@@ -958,8 +962,8 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 - 1. die Vollversammlung einer Arbeiterkammer aufzulösen (§ 53 Abs. 2);
 - 2. Beschlüsse von Organen der Arbeiterkammern und der Bundesarbeitskammer, die gegen Gesetze oder nach diesem Gesetz ergangene Vorschriften verstoßen, aufzuheben;
 - 3. die Jahresvoranschläge und Rechnungsabschlüsse der Arbeiterkammern zu genehmigen;
-- 4. die von der Hauptversammlung erlassenen Vorschriften (Rahmengeschäftsordnung, Rahmen-Haushaltsordnung, Rahmen-Rechtsschutzregulativ, Richtlinien gemäß §§ 71, 73, 74, 77 Abs. 6 und 78 Abs. 2) zu genehmigen;
-- 5. Verträge auf Grund der Richtlinien gemäß §§ 73 und 74 sowie sonstige Verträge gemäß § 75 Abs. 2 zu genehmigen.
+- 4. die von der Hauptversammlung bzw. Vollversammlung erlassenen Vorschriften (Rahmengeschäftsordnung, Rahmen-Haushaltsordnung, Rahmen-Rechtsschutzregulativ, Richtlinien gemäß §§ 77 Abs. 6 und 78 Abs. 2, Funktionsgebührenordnung gemäß § 73 Abs. 1) zu genehmigen;
+- 5. sonstige Verträge gemäß § 75 Abs. 4 zu genehmigen.
 (3) Der Bundesminister für Arbeit und Soziales oder ein von ihm damit betrauter Vertreter kann an den Tagungen der Vollversammlungen und der Hauptversammlung teilnehmen.
 (4) Die Arbeiterkammern und die Bundesarbeitskammer sind verpflichtet, auf Verlangen alle für die Wahrnehmung der Aufsicht erforderlichen Auskünfte zu geben und die erforderlichen Unterlagen zur Verfügung zu stellen.
 (5) Die Arbeiterkammern und die Bundesarbeitskammer haben in den sie betreffenden Aufsichtsverfahren Parteistellung, unbeschadet einer allfälligen Parteistellung weiterer betroffener Personen.
