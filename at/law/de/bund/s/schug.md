@@ -1201,7 +1201,7 @@ Schulverzeichnisse, Protokolle, Formblätter
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12124434","since":"1993-07-31","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 82","id":"NOR12125566","since":"1994-08-20","amended_by":"BGBl. Nr. 643/1994"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1212,6 +1212,7 @@ Schulverzeichnisse, Protokolle, Formblätter
 (3) § 63a Abs. 2, 12, 14 und 17 sowie § 64 Abs. 2, 11, 13 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 324/1993 treten mit 1. September 1993 in Kraft.
 (4) § 3 Abs. 7a, § 9 Abs. 1 und 1a, § 17 Abs. 4, § 18 Abs. 12 und 13, § 19 Abs. 2, § 22 Abs. 2, § 25 Abs. 5a, § 36 Abs. 2, § 42 Abs. 8, § 49 Abs. 1 und 9, § 55 Abs. 2, § 57 Abs. 3, § 62 Abs. 1 und § 70 Abs. 1 lit. d dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 514/1993 treten mit 1. September 1993 in Kraft.
 (5) Die Überschrift des § 9, § 9 Abs. 5, § 12a, § 17 Abs. 1, § 33 Abs. 7a, § 43 Abs. 1, § 45 Abs. 7, § 47 Abs. 1, § 51 Abs. 3, § 55a, § 56 Abs. 8, § 57 Abs. 7, § 62 Abs. 3, § 70 Abs. 1 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 514/1993 treten mit 1. September 1994 in Kraft.
+(5a) § 64 Abs. 2 Z 1 lit. j und k in der Fassung des Bundesgesetzes BGBl. Nr. 643/1994 tritt mit 1. September 1995 in Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 83
