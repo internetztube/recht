@@ -164,6 +164,32 @@ Ein sechstes Mitglied ist vom Bundesminister für Wissenschaft und Forschung aus
 (4) Zur Beratung einzelner Angelegenheiten können weitere Experten beigezogen werden. Soweit vom Beirat Angelegenheiten einer Sammlung und sonstigen Einrichtungen der Österreichischen Nationalbibliothek behandelt werden, ist der Leiter derselben der Beratung als Auskunftsperson beizuziehen.
 (5) Die Geschäftsordnung für den Wissenschaftlichen Beirat der Österreichischen Nationalbibliothek ist vom Bundesminister für Wissenschaft und Forschung zu erlassen.
 
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR12120730","since":"1989-07-01","amended_by":"BGBl. Nr. 246/1989"} -->
+
+§ 30a. (1) Die Bundesanstalten für audiovisuelle Medien (audiovisuelle Datenträger) sind Einrichtungen des Bundes zur Sammlung, Bewahrung und Erschließung von Ton- und Bildträgern. Sie unterstehen dem Bundesminister für Wissenschaft und Forschung.
+§ 28 bis 30 und § 31a gelten sinngemäß.
+(2) Es bestehen folgende Bundesanstalten für audiovisuelle Medien:
+- a) das Österreichische Bundesinstitut für den wissenschaftlichen Film, ÖWF,
+- b) die Österreichische Phonothek.
+(3) Die von den einzelnen Bundesanstalten für AV-Medien zu besorgenden Aufgaben sind durch Verordnung festzulegen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12120731","since":"1989-07-01","amended_by":"BGBl. Nr. 246/1989"} -->
+
+**Bundesmuseen**
+§ 31. (1) Die Bundesmuseen sind Einrichtungen des Bundes. Sie unterstehen dem zuständigen Bundesminister.
+(2) Ihre Aufgaben umfassen insbesondere:
+- 1. Sammeln: Planmäßiger Aufbau der bereits bestehenden Sammlungen durch jedes Bundesmuseum auf seinem Fachgebiet, im Bedarfsfall Anlage neuer Sammlungen.
+- 2. Bewahren: Prüfung der Sammlungen nach dem jeweiligen Stand der Wissenschaft auf ihren Erhaltungszustand und Setzung geeigneter Maßnahmen zur Restaurierung und Sicherung.
+- 3. Erschließen:
+  - a) Darbietung ausgewählter Objekte der Sammlungen für die Öffentlichkeit durch ständige Schausammlungen sowie fallweise zusätzliche Ausstellungen,
+  - b) Bestimmung, Inventarisierung und Katalogisierung der Bestände des jeweiligen Museums, Herausgabe wissenschaftlicher Publikationen sowie die wissenschaftliche Begutachtung auch nicht musealer Bestände unter Ausschluß finanzieller Schätzungsgutachten,
+  - c) Forschung im Fachgebiet des betreffenden Museums,
+  - d) die Bundesmuseen haben auf Ersuchen museale Einrichtungen anderer Rechtsträger in ihrem Fachgebiet zu beraten.
+(3) Die Einnahmen aus Entgelten für Leistungen der Bundesmuseen sind, soweit sie nicht im Zusammenhang mit der Aufgabenstellung gemäß Abs. 2 Z 3 lit. a stehen oder nicht unter § 31a fallen, im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes als zweckgebundene Einnahmen zur Abdeckung der dadurch entstehenden Mehrausgaben sowie unter Bedachtnahme auf die Aufgaben des jeweiligen Bundesmuseums für Personalausgaben, für Aufwendungen für Geräte und Einrichtung sowie Betriebsmittel und für sonstige Aufwendungen zu verwenden.
+(4) Die Bundesmuseen können die von ihnen genutzten Räumlichkeiten und Liegenschaften nach Maßgabe der einschlägigen haushaltsrechtlichen Bestimmungen des Bundes auch natürlichen und juristischen Personen außerhalb des Bundes zur Verfügung stellen, soweit sie hiedurch bei der Erfüllung ihrer Aufgaben nicht beeinträchtigt werden. Diesbezügliche Vereinbarungen bedürfen der Genehmigung durch den zuständigen Bundesminister. Dieser kann jedoch im Rahmen der haushaltsrechtlichen Bestimmungen dem Direktor (Erstem Direktor) eines Bundesmuseums das Recht zur Entscheidung ohne Genehmigungsvorbehalt übertragen. Im übrigen ist Abs. 3 anzuwenden.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12120733","since":"1981-07-25"} -->
 
