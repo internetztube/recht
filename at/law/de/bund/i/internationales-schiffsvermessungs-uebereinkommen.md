@@ -82,10 +82,10 @@ Ausstellung von Meßbriefen
 (3) Gegen Bescheide des Amtes für Schiffahrt ist die Berufung an den Bundesminister für Verkehr zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12149189","since":"1982-07-18"} -->
+<!-- {"label":"§ 11","id":"NOR40026724","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Strafbestimmungen**
-§ 11. (1) Einer Verwaltungsübertretung, auch wenn die Tat im Ausland begangen wurde, macht sich schuldig und ist mit einer Geldstrafe bis zu 30 000 S zu bestrafen, wer
+§ 11. (1) Einer Verwaltungsübertretung, auch wenn die Tat im Ausland begangen wurde, macht sich schuldig und ist mit einer Geldstrafe bis zu 2 180 Euro zu bestrafen, wer
 - 1. als Eigentümer ein österreichisches Seeschiff ohne gültigen Meßbrief einsetzt (§ 5 Abs. 2);
 - 2. als Eigentümer eines österreichischen Seeschiffes einen ungültig erklärten Meßbrief nicht binnen sechs Wochen dem Bundesministerium für Verkehr zurückstellt (§ 6 Abs. 2);
 - 3. als Kapitän ein österreichisches Seeschiff ohne gültigen Meßbrief einsetzt (§ 5 Abs. 2).

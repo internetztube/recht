@@ -33,18 +33,18 @@ language_status: "official"
   - c) gemäß § 6 eingeschränkt zugelassen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12157013","since":"1996-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40026672","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-Zulassungsverfahren
+**Zulassungsverfahren**
 § 3. (1) Über Anträge auf Zulassung, die in Österreich gestellt werden, entscheidet der Bundesminister für Wissenschaft, Verkehr und Kunst.
 (2) Der Container oder das Baumuster muß gemäß den Bestimmungen der Anlage II des CSC geprüft werden und diesen entsprechen. Hierüber hat der Antragsteller von einer gemäß dem Akkreditierungsgesetz, BGBl. Nr. 468/1992, für dieses Fachgebiet akkreditierten Prüf- und Überwachungsstelle oder einer gemäß Art. IV Abs. 2 CSC den Vertragsparteien mitgeteilten, mit der Prüfung, Besichtigung und Zulassung von Containern beauftragten Organisation einen Bericht anfertigen zu lassen, der dem Antrag beizugeben ist. Der Antrag hat ferner die Identifizierungsnummer des Containers seitens des Herstellers zu enthalten oder, bei Baumusterzulassung, jene Identitätskennzeichen, die der Hersteller dem Containertyp zuteilt, auf den sich der Zulassungsantrag bezieht.
-(3) Sind die Voraussetzungen dieses Bundesgesetzes erfüllt, so ist der Container oder das Baumuster zuzulassen und eine Zulassungsbezeichnung zuzuweisen, der als Bezeichnung des Zulassungslandes der Buchstabe „A'' mit Bindestrich voranzustellen ist, und die folgende, jeweils durch Bindestriche abgeteilte Elemente enthält:
+(3) Sind die Voraussetzungen dieses Bundesgesetzes erfüllt, so ist der Container oder das Baumuster zuzulassen und eine Zulassungsbezeichnung zuzuweisen, der als Bezeichnung des Zulassungslandes der Buchstabe „A“ mit Bindestrich voranzustellen ist, und die folgende, jeweils durch Bindestriche abgeteilte Elemente enthält:
 - 1. die Kurzbezeichnung (Abs. 5) der Stelle oder Organisation, deren Bericht der Zulassung zugrunde liegt,
 - 2. die Zulassungsnummer,
 - 3. das Datum der Zulassung in der Form Tag/Monat/Jahr (jeweils zweistellig).
 (4) Ist eine Identifizierungsnummer seitens des Herstellers nicht bekannt, so hat der Bundesminister für Wissenschaft, Verkehr und Kunst bei der Zulassung eine solche zuzuweisen.
 (5) Der Bundesminister für Wissenschaft, Verkehr und Kunst hat eine Kurzbezeichnung in Form von zwei Großbuchstaben einer in Abs. 2 genannten Stelle oder Organisation dann zuzuweisen, wenn auf der Grundlage ihres Berichtes erstmals eine Zulassung erteilt wird.
-(6) Für die Zulassung ist eine Verwaltungsabgabe zu entrichten. Diese beträgt bei einzelnen Containern 1 500 S, bei Baumustern 2 000 S.
+(6) Für die Zulassung ist eine Verwaltungsabgabe zu entrichten. Diese beträgt bei einzelnen Containern 109 Euro, bei Baumustern 145 Euro.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12157014","since":"1996-08-01"} -->
@@ -101,14 +101,14 @@ Zeile 8: „SIDE WALL STRENGTH ..... P“ oder „RESISTANCE DE LA PAROI LATERAL
 § 7. Der Eigentümer hat erneut die Zulassung zu beantragen, wenn an einem zugelassenen Container Änderungen vorgenommen worden sind, durch welche sich Änderungen der Bautechnik ergeben. Der Bundesminister für Wissenschaft, Verkehr und Kunst kann von einer neuerlichen Prüfung gemäß Anlage II des CSC oder einem Bericht gemäß § 6 Abs. 2 absehen, wenn eine in § 3 Abs. 2 genannte Stelle oder Organisation bestätigt, daß die ursprünglichen Sicherheitskennwerte nicht unterschritten werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12157018","since":"1996-08-01"} -->
+<!-- {"label":"§ 8","id":"NOR40026673","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-Instandhaltung und Überprüfung
+**Instandhaltung und Überprüfung**
 § 8. (1) Der Eigentümer ist verpflichtet, seine Container in sicherem Zustand zu erhalten. Zugelassene Container sind einer regelmäßigen Überprüfung zu unterziehen. Dabei ist der Container zumindest durch eingehende Außen- und Innensichtkontrollen auf Mängel zu untersuchen, die eine Gefahr für Personen, Sachen oder die Umwelt darstellen können.
 (2) Die erste Überprüfung eines Containers muß spätestens fünf Jahre nach der Herstellung, jede weitere jeweils innerhalb von 30 Monaten ab der vorangegangenen erfolgen.
 (3) Das Datum, bis zu dem der Container zum ersten Mal überprüft sein muß, ist in der Form Monat/Jahr (jeweils zweistellig) an der nach Regel 1 Abs. 2 lit. b und dem Anhang der Anlage I des CSC vorgesehenen Stelle auf dem Sicherheitszulassungsschild anzugeben. Dasselbe gilt für das Datum, bis zu dem eine weitere Überprüfung durchgeführt sein muß. Dieses kann aber auch mit mindestens 10 mm großen Ziffern deutlich und dauerhaft in nächstmöglicher Nähe zum Sicherheitszulassungsschild angegeben werden.
-(4) Der Bundesminister für Wissenschaft, Verkehr und Kunst hat dem Eigentümer auf dessen Antrag die Genehmigung zu erteilen, ein von Abs. 2 und 3 abweichendes Programm der laufenden Überprüfung durchzuführen, wenn nachgewiesen wird, daß ein zumindest gleich hoher Sicherheitsstandard gewährleistet ist. Der Bundesminister für Wissenschaft, Verkehr und Kunst kann vom Antragsteller verlangen, daß er hierüber einen Bericht einer in § 3 Abs. 2 genannten Stelle oder Organisation beibringt. Für diese Genehmigung ist eine Verwaltungsabgabe in Höhe von 1 500 S zu entrichten.
-(5) Mit der Genehmigung ist eine fortlaufende Nummer zuzuweisen, die zusammen mit der vorangestellten Kennzeichnung „ACEP-A'' anstelle der in Abs. 3 genannten Daten in gleicher Weise auf dem Sicherheitszulassungsschild oder in dessen nächstmöglicher Nähe anzubringen ist.
+(4) Der Bundesminister für Wissenschaft, Verkehr und Kunst hat dem Eigentümer auf dessen Antrag die Genehmigung zu erteilen, ein von Abs. 2 und 3 abweichendes Programm der laufenden Überprüfung durchzuführen, wenn nachgewiesen wird, daß ein zumindest gleich hoher Sicherheitsstandard gewährleistet ist. Der Bundesminister für Wissenschaft, Verkehr und Kunst kann vom Antragsteller verlangen, daß er hierüber einen Bericht einer in § 3 Abs. 2 genannten Stelle oder Organisation beibringt. Für diese Genehmigung ist eine Verwaltungsabgabe in Höhe von 109 Euro zu entrichten.
+(5) Mit der Genehmigung ist eine fortlaufende Nummer zuzuweisen, die zusammen mit der vorangestellten Kennzeichnung „ACEP-A“ anstelle der in Abs. 3 genannten Daten in gleicher Weise auf dem Sicherheitszulassungsschild oder in dessen nächstmöglicher Nähe anzubringen ist.
 (6) Die Überprüfungen gemäß Abs. 4 sind im Zusammenhang mit einer größeren Reparatur, Wiederaufarbeitung und zu Beginn oder bei Beendigung des Mietverhältnisses durchzuführen. Sie müssen in jedem Fall mindestens alle 30 Monate stattfinden.
 (7) Der Eigentümer eines zugelassenen Containers hat Aufzeichnungen über durchgeführte Instandhaltungsüberprüfungen und Reparaturen zu führen, in die der Behörde und den Kontrollorganen (§ 10) auf Verlangen Einsicht zu gewähren ist. Bei Eigentümerwechsel sind die Aufzeichnungen dem neuen Eigentümer zu übergeben und von diesem fortzusetzen.
 (8) Hat der Eigentümer seinen Wohnsitz oder Hauptsitz in einem Land, das noch keine Vorschriften hinsichtlich der Überprüfung von Containern erlassen hat, so kann er sich den Bestimmungen dieses Paragraphen unterwerfen und ist insoweit einem Eigentümer mit Wohnsitz oder Hauptsitz im Inland gleichzuhalten. Hat der Eigentümer seinen Wohnsitz oder Hauptsitz im Inland und überprüft er seine Container nach den Vorschriften einer anderen Vertragspartei des CSC, so muß er innerhalb eines Jahres ab Inkrafttreten dieses Gesetzes die Bestimmungen dieses Paragraphen anwenden und gegebenenfalls einen Antrag gemäß Abs. 4 stellen.
@@ -154,16 +154,16 @@ die Einhaltung der Bestimmungen des § 9 zu überwachen und Verstöße der Behö
 (2) Die in § 10 Abs. 1 genannten Organe haben an der Vollziehung dieses Bundesgesetzes in dem in diesem vorgesehenen Ausmaß mitzuwirken. Sie unterstehen dabei in fachlicher Hinsicht der gemäß Abs. 1 zuständigen Behörde.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12157023","since":"1996-08-01"} -->
+<!-- {"label":"§ 13","id":"NOR40026674","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-Strafbestimmungen
+**Strafbestimmungen**
 § 13. (1) Wer
 - 1. ein Sicherheitszulassungsschild oder die gemäß § 6 Abs. 3 und 4 erforderlichen Angaben an einem Container anbringt, ohne hiezu berechtigt zu sein,
 - 2. entgegen den Regeln 1 und 2 der Anlage I des CSC ein Sicherheitszulassungsschild oder entgegen § 6 die Angaben gemäß § 6 Abs. 3 oder 4 nicht ordnungsgemäß anbringt oder nicht ordnungsgemäß entfernt,
 - 3. als Eigentümer (Art. II Abs. 10 CSC) einen Container entgegen § 8 nicht instandhält oder nicht regelmäßig überprüft oder den Bestimmungen über die Aufzeichnungen gemäß § 8 Abs. 7 zuwiderhandelt,
 - 4. entgegen den Bestimmungen des § 9 einen Container befördert,
 - 5. einer gemäß § 10 getroffenen Anordnung der Kontrollorgane oder der Behörde zuwiderhandelt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis zu 50 000 S zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis zu 3 633 Euro zu bestrafen.
 (2) Container, die den Gegenstand einer Verwaltungsübertretung nach Abs. 1 bilden, können nach Maßgabe des § 17 Verwaltungsstrafgesetz 1991, BGBl. Nr. 52, für verfallen erklärt werden, es sei denn, der Verfall stünde außer Verhältnis zur Bedeutung der Tat.
 (3) Geldstrafen sowie der Erlös verfallener Sachen fließen zur Deckung des Aufwandes jeweils zur Hälfte jener Gebietskörperschaft zu, die
 - 1. den Aufwand der Behörde zu tragen hat, die die Geldstrafe verhängte;

@@ -97,7 +97,7 @@ Andernfalls hat die Auswahl der Dienstleister durch die Genehmigungsbehörde nac
 (6) Das Ergebnis des Auswahlverfahrens ist dem Nutzerausschuß mitzuteilen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12158609","since":"1998-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40026654","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 Zulassungsverfahren
 § 7. (1) Die Erbringung von Bodenabfertigungsdiensten bedarf der Bewilligung durch die Genehmigungsbehörde.
@@ -105,7 +105,7 @@ Zulassungsverfahren
 - 1. die für die Ausübung der angestrebten Tätigkeit entsprechenden Kenntnisse nachweist und das entsprechend qualifizierte Personal beschäftigt,
 - 2. sich hinsichtlich der Beschäftigung von Arbeitnehmern zur Einhaltung der in Österreich geltenden arbeits- und sozialrechtlichen Vorschriften verpflichtet hat,
 - 3. über die notwendige Betriebsorganisation verfügt und
-- 4. eine Versicherungsdeckung durch eine Haftpflichtversicherung bis zu einem Höchstbetrag von 600 Millionen Schilling nach Maßgabe der geplanten Tätigkeiten nachweist sowie
+- 4. eine Versicherungsdeckung durch eine Haftpflichtversicherung bis zu einem Höchstbetrag von 43 603 700 Euro nach Maßgabe der geplanten Tätigkeiten nachweist sowie
 - 5. die finanzielle Leistungsfähigkeit seines Unternehmens glaubhaft macht.
 (3) Dienstleister unterliegen der Betriebspflicht während der Betriebszeit des Flughafens.
 (4) Die Bewilligung darf nur für die Dauer von höchstens sieben Jahren erteilt werden.
