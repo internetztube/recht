@@ -890,7 +890,7 @@ Artikel 86. (1) Die Richter werden, sofern nicht in diesem Gesetz anderes bestim
 
 Artikel 87. (1) Die Richter sind in Ausübung ihres richterlichen Amtes unabhängig.
 (2) In Ausübung seines richterlichen Amtes befindet sich ein Richter bei Besorgung aller ihm nach dem Gesetz und der Geschäftsverteilung zustehenden gerichtlichen Geschäfte, mit Ausschluß der Justizverwaltungssachen, die nicht nach Vorschrift des Gesetzes durch Senate oder Kommissionen zu erledigen sind.
-(3) Die Geschäfte sind unter die Richter eines Gerichtes für die in der Gerichtsverfassung bestimmte Zeit im voraus zu verteilen. Eine nach dieser Einteilung einem Richter zufallende Sache darf ihm durch Verfügung der Justizverwaltung nur im Fall seiner Behinderung abgenommen werden.
+(3) Die Geschäfte sind unter die Richter eines Gerichtes für die in der Gerichtsverfassung bestimmte Zeit im voraus zu verteilen. Eine nach dieser Geschäftsverteilung einem Richter zufallende Sache darf ihm nur durch Verfügung des durch die Gerichtsverfassung hiezu berufenen Senates und nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn er wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
 
 ## Art. 87a
 <!-- {"label":"Art. 87a","id":"NOR12006153","since":"1962-07-04","amended_by":"BGBl. Nr. 162/1962"} -->
@@ -906,6 +906,12 @@ Artikel 20 Absatz 1 dritter Satz ist anzuwenden.
 Artikel 88. (1) In der Gerichtsverfassung wird eine Altersgrenze bestimmt, nach deren Erreichung die Richter in den dauernden Ruhestand zu versetzen sind.
 (2) Im übrigen dürfen Richter nur in den vom Gesetz vorgeschriebenen Fällen und Formen und auf Grund eines förmlichen richterlichen Erkenntnisses ihres Amtes entsetzt oder wider ihren Willen an eine andere Stelle oder in den Ruhestand versetzt werden. Diese Bestimmungen finden jedoch auf Übersetzungen und Versetzungen in den Ruhestand keine Anwendung, die durch Veränderungen in der Verfassung der Gerichte nötig werden. In einem solchen Fall wird durch das Gesetz festgestellt, innerhalb welchen Zeitraumes Richter ohne die sonst vorgeschriebenen Förmlichkeiten übersetzt und in den Ruhestand versetzt werden können.
 (3) Die zeitweise Enthebung der Richter vom Amt darf nur durch Verfügung des Gerichtsvorstandes oder der höheren Gerichtsbehörde bei gleichzeitiger Verweisung der Sache an das zuständige Gericht stattfinden.
+
+## Art. 88a
+<!-- {"label":"Art. 88a","id":"NOR12014767","since":"1994-07-01","amended_by":"BGBl. Nr. 506/1994"} -->
+
+Artikel 88a
+Die Gerichtsverfassung kann bestimmen, daß bei einem übergeordneten Gericht Stellen für Sprengelrichter vorgesehen werden können. Die Zahl der Sprengelrichterstellen darf 2 vH der bei den nachgeordneten Gerichten bestehenden Richterstellen nicht übersteigen. Die Verwendung der Sprengelrichter bei den nachgeordneten Gerichten wird von dem durch die Gerichtsverfassung hiezu berufenen Senat des übergeordneten Gerichtes bestimmt. Sprengelrichter dürfen nur mit der Vertretung von Richtern nachgeordneten Gerichte und nur im Falle der Verhinderung dieser Richter oder dann betraut werden, wenn diese Richter wegen des Umfangs ihrer Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert sind.
 
 ## Art. 89
 <!-- {"label":"Art. 89","id":"NOR12008104","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
