@@ -224,13 +224,15 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
 sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchführung einer Dienstreise verbundenen Aufwendungen hinaus entstehen, wie etwa Kosten für Ferngespräche oder für Telegramme oder für die Anfertigung von Kopien.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12093275","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 5","id":"NOR12114733","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 **UNTERABSCHNITT A**
 **Reisekostenvergütung**
 §5. (1) Als Ausgangspunkt und Endpunkt der Reisebewegung ist die Dienststelle anzusehen, der der Beamte zur Dienstleistung zugewiesen ist.
 (2) Bei Verkehrsstörungen hat der Beamte von sonst gegebenen Möglichkeiten einer Fortsetzung der Reisebewegung Gebrauch zu machen, wenn die Fortsetzung eine Verkürzung der Gesamtreisedauer voraussehen läßt und ein damit verbundener Mehraufwand die Kosten der durch die Verkehrsstörung entstandenen Verzögerung nicht oder nicht wesentlich übersteigt.
-(3) Für den Weg zum und vom Bahnhof gebührt der Ersatz der Kosten für die Benützung eines Massenbeförderungsmittels; steht ein solches nicht zur Verfügung und beträgt die Wegstrecke von der Dienststelle zum Bahnhof mehr als zwei Kilometer, so gebührt das Kilometergeld.
+(3) Für den Weg zum und vom Bahnhof gebührt der Ersatz der Kosten für die Benützung eines Massenbeförderungsmittels. Steht ein solches nicht zur Verfügung und beträgt die Wegstrecke von der Dienststelle zum Bahnhof
+- 1. mehr als zwei Kilometer, so gebührt das Kilometergeld,
+- 2. mehr als fünf Kilometer, so gebührt gegen Nachweis der Ersatz der Kosten für die Benützung eines Taxis.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12103937","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
@@ -477,11 +479,12 @@ anzuwenden.
 (2) Der Ersatz der im Abs.1 aufgezählten Nebenkosten gebührt dem Beamten auch für die Familienmitglieder, für die er nach §29 Abs.1 Z2, §35b, §35c oder §35i Anspruch auf Reisekostenersatz hat.
 
 ## § 25b
-<!-- {"label":"§ 25b","id":"NOR12103441","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 25b","id":"NOR12114735","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 §25b. (1) Wenn die Besonderheit des Dienstauftrages oder die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, es erfordern, hat der zuständige Bundesminister Beamten, deren Reisekostenvergütung nach der zweiten Klasse der Eisenbahn oder der niedrigeren Schiffsklasse zu erfolgen hat, den Ersatz des Fahrpreises der ersten Klasse der Eisenbahn oder der höheren Schiffsklasse zuzuerkennen. Die Benützung der höheren Wagen- oder Schiffsklasse hat der Beamte nachzuweisen.
 (2) Bei Auslandsreisen nach §25 Abs.1 lit.a und b gebührt dem Beamten an Stelle der in §5 Abs.3 und in §12 Abs.4 vorgesehenen Vergütungen ungeachtet der Dauer der Dienstreise für den Weg vom und zum Bahnhof im Ausland sowie für die Beförderung des Reisegepäcks auf dieser Wegstrecke ein Bauschbetrag von je 75S und für den Weg vom und zum Flugplatz im Ausland sowie für die Beförderung des Reisegepäcks auf dieser Wegstrecke ein Bauschbetrag von je 150S.
-(3) Muß der Ehegatte eines Beamten aus dienstlichen Gründen an einer Dienstreise nach §25 Abs.1 lit.a oder b teilnehmen, so gebührt dem Beamten die Reisekostenvergütung auch für den mitreisenden Ehegatten.
+(3) Sind die Kosten der Benützung eines Massenbeförderungsmittels für die in Abs.2 genannten Wegstrecken höher als der Bauschbetrag, so sind die darüber hinausgehenden Kosten gegen Nachweis zu ersetzen. Wenn die Benützung eines Taxis zwingend erforderlich ist oder die Ankunfts- oder Abreisezeiten der Bahn oder des Flugzeuges zwischen 22 Uhr und 6 Uhr liegen, sind anstelle des Bauschbetrages die Kosten der Benützung des Taxis gegen Nachweis zu ersetzen.
+(4) Muß der Ehegatte eines Beamten aus dienstlichen Gründen an einer Dienstreise nach §25 Abs.1 lit.a oder b teilnehmen, so gebührt dem Beamten die Reisekostenvergütung auch für den mitreisenden Ehegatten.
 
 ## § 25c
 <!-- {"label":"§ 25c","id":"NOR12114041","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
