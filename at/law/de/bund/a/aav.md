@@ -864,13 +864,6 @@ Brandschutzgruppe
 (2) Mitglieder und Ersatzmitglieder der Brandschutzgruppe müssen besonders ausgebildet sein; sie müssen insbesondere mit den örtlichen und betrieblichen Verhältnissen auf Grund eines Brandschutzplanes vertraut gemacht sowie im erforderlichen Umfang in der zweckmäßigen Anwendung der Feuerlöschgeräte, der Löschverfahren und der sonstigen für den Einsatz erforderlichen Geräte und Schutzausrüstungen unterwiesen sein.
 (3) Die Brandschutzgruppe muß mindestens einmal vierteljährlich eine Einsatzübung durchführen. Für solche Übungen ist § 78 sinngemäß anzuwenden. Einsätze dieser Gruppe gelten als Einsatzübung.
 
-## § 80
-<!-- {"label":"§ 80","id":"NOR12108101","since":"1995-01-01"} -->
-
-Blitzschutzanlagen
-§ 80. (1) Betriebsgebäude und Betriebseinrichtungen, für die infolge ihrer Höhe, Flächenausdehnung, Höhenlage oder Bauweise Blitzschlaggefahr besteht, müssen mit Blitzschutzanlagen versehen sein. Das gleiche gilt für Betriebsanlagen und Betriebsgebäude, die wegen ihres Verwendungszweckes oder ihres Inhaltes eines Blitzschutzes bedürfen; dies gilt vor allem, wenn explosionsgefährliche oder größere Mengen leicht entzündlicher Arbeitsstoffe gewonnen, erzeugt, verwendet oder, auch nur vorübergehend, gelagert werden.
-(2) Blitzschutzanlagen für Gebäude und Einrichtungen, in denen explosionsgefährliche oder größere Mengen leicht entzündlicher Arbeitsstoffe gewonnen, erzeugt, verwendet oder, auch nur vorübergehend, gelagert werden, sind mindestens einmal jährlich, Blitzschutzanlagen für andere Gebäude und Einrichtungen nach Abs. 1 mindestens alle drei Jahre von geeigneten, fachkundigen und hiezu berechtigten Personen auf ihren ordnungsgemäßen Zustand zu prüfen. Über die Prüfungen sind Vormerke zu führen.
-
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12108102","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
@@ -962,9 +955,9 @@ Wohnräume, Unterkünfte
 (7) In Wohnräumen und Unterkünften ist durch geeignete technische oder organisatorische Maßnahmen dafür Sorge zu tragen, daß Nichtraucher vor der Einwirkung von Tabakrauch geschützt sind. Solche Maßnahmen sind insbesondere eine verstärkte Be- und Entlüftung der Wohnräume und Unterkünfte oder eine getrennte Unterbringung von Rauchern und Nichtrauchern.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12108890","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 90","id":"NOR12110848","since":"1995-10-26"} -->
 
-Prüfung
+**Prüfung**
 § 90. (1) (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
 (2) Betriebsgebäude, Betriebsräumlichkeiten, Verkehrswege im Betriebsgelände und sonstige, für betriebliche Zwecke benützte Teile desselben, Betriebseinrichtungen, sonstige mechanische Einrichtungen und Betriebsmittel, Wohnräume und Unterkünfte sowie die Schutzausrüstung und sonstige Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer sind, soweit nicht besondere Prüfungen in bestimmten Zeitabständen festgelegt sind, in regelmäßigen Zeitabständen, nach Möglichkeit mindestens jedoch einmal jährlich, ihrer Eigenart entsprechend durch geeignete, fachkundige Personen im Sinne des § 5 Abs. 4 des Arbeitnehmerschutzgesetzes auf ihren ordnungsgemäßen Zustand zu prüfen; dies gilt sinngemäß auch für sonstige Schutzmaßnahmen und Schutzvorkehrungen, die der Gestaltung der Arbeitsvorgänge und Arbeitsbedingungen dienen, wie Prüfung von Ausschaltvorrichtungen, Warn- und Signaleinrichtungen oder Verriegelungen, auf ihre ordnungsgemäße Funktion. Solche Prüfungen sowie besondere Prüfungen sind zusätzlich dann vorzunehmen, wenn begründete Zweifel darüber bestehen, ob sich die Objekte, Teile des Betriebsgeländes, Einrichtungen, Mittel oder Gegenstände in ordnungsgemäßem Zustand befinden sowie nach größeren Instandhaltungsarbeiten oder nach längerem Betriebsstillstand.
 (3) Soweit auf Grund dieser Verordnung über die Prüfung der im Abs. 2 angeführten Objekte, Teile des Betriebsgeländes, Einrichtungen, Mittel oder Gegenstände Vormerke oder Aufzeichnungen zu führen sind, müssen diese im Betrieb oder, soweit Einrichtungen, Mittel oder Ausrüstungen außerhalb der festen Betriebsstätte verwendet werden, an der Arbeitsstelle aufbewahrt sein.
