@@ -6103,6 +6103,14 @@ Absonderung des Vermögens in dem Falle:
 **6. Durch ein Bauwerk**
 § 1319. Wird durch Einsturz oder Ablösung von Teilen eines Gebäudes oder eines anderen auf einem Grundstück aufgeführten Werkes jemand verletzt oder sonst ein Schaden verursacht, so ist der Besitzer des Gebäudes oder Werkes zum Ersatze verpflichtet, wenn die Ereignung die Folge der mangelhaften Beschaffenheit des Werkes ist und er nicht beweist, daß er alle zur Abwendung der Gefahr erforderliche Sorgfalt angewendet habe.
 
+## § 1319a
+<!-- {"label":"§ 1319a","id":"NOR12019063","since":"1976-01-01","amended_by":"BGBl. Nr. 416/1975"} -->
+
+**6a. durch einen Weg;**
+§ 1319a. (1) Wird durch den mangelhaften Zustand eines Weges ein Mensch getötet, an seinem Körper oder an seiner Gesundheit verletzt oder eine Sache beschädigt, so haftet derjenige für den Ersatz des Schadens, der für den ordnungsgemäßen Zustand des Weges als Halter verantwortlich ist, sofern er oder einer seiner Leute den Mangel vorsätzlich oder grobfahrlässig verschuldet hat. Ist der Schaden bei einer unerlaubten, besonders auch widmungswidrigen, Benützung des Weges entstanden und ist die Unerlaubtheit dem Benützer entweder nach der Art des Weges oder durch entsprechende Verbotszeichen, eine Abschrankung oder eine sonstige Absperrung des Weges erkennbar gewesen, so kann sich der Geschädigte auf den mangelhaften Zustand des Weges nicht berufen.
+(2) Ein Weg im Sinn des Abs. 1 ist eine Landfläche, die von jedermann unter den gleichen Bedingungen für den Verkehr jeder Art oder für bestimmte Arten des Verkehres benützt werden darf, auch wenn sie nur für einen eingeschränkten Benützerkreis bestimmt ist; zu einem Weg gehören auch die in seinem Zug befindlichen und dem Verkehr dienenden Anlagen, wie besonders Brücken, Stützmauern, Futtermauern, Durchlässe, Gräben und Pflanzungen. Ob der Zustand eines Weges mangelhaft ist, richtet sich danach, was nach der Art des Weges, besonders nach seiner Widmung, für seine Anlage und Betreuung angemessen und zumutbar ist.
+(3) Ist der mangelhafte Zustand durch Leute des Haftpflichtigen verschuldet worden, so haften auch sie nur bei Vorsatz oder grober Fahrlässigkeit.
+
 ## § 1320
 <!-- {"label":"§ 1320","id":"NOR12019064","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
 
