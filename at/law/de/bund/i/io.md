@@ -646,6 +646,17 @@ Bekanntmachung der Eröffnung des Konkurses.
 **und des Landesarbeitsamts**
 §76. Die gesetzlichen Interessenvertretungen (§75 Abs.4) und das Landesarbeitsamt (§75 Abs.3 Z6) können sich innerhalb dreier Wochen über die im §81 Abs.1 bezeichneten Umstände äußern. Die Äußerungen sind dem Masseverwalter und dem Gläubigerausschuß zur Kenntnis zu bringen. Wenn die hiefür notwendigen Abschriften beigebracht werden, sind die Äußerungen auf Verlangen der Äußerungsberechtigten auch den Gläubigern zuzustellen.
 
+## § 78
+<!-- {"label":"§ 78","id":"NOR12023320","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
+
+**Sicherungsmaßnahmen und Benachrichtigungen**
+**von der Konkurseröffnung**
+§78. (1) Zugleich mit der Konkurseröffnung hat das Konkursgericht alle Maßnahmen zu treffen, die zur Sicherung der Masse und zur Fortführung eines Unternehmens dienlich sind. Vor dessen Schließung hat es den Masseverwalter und den Gläubigerausschuß sowie, wenn es rechtzeitig möglich ist, den Gemeinschuldner und sonstige Auskunftspersonen (§173 Abs.5) zu vernehmen.
+(2) Das Gericht hat zugleich mit der Konkurseröffnung die Post- und Telegraphendienststellen, die Flugplätze, Bahnhöfe und Schiffsstationen, die nach Lage der Wohnung und der Betriebsstätte in Betracht kommen, von der Konkurseröffnung zu benachrichtigen. Solange es keinen gegenteiligen Beschluß faßt, haben diese Stellen dem Masseverwalter alle Sendungen auszuhändigen, die sonst dem Gemeinschuldner auszufolgen wären. Das gilt nicht für die mit der Post beförderten gerichtlichen oder sonstigen amtlichen Briefsendungen, sofern sie mit einem auf die Zulässigkeit der Zustellung trotz der Postsperre hinweisenden amtlichen Vermerk versehen sind.
+(3) Der Masseverwalter darf die ihm ausgehändigten Sendungen öffnen. Er hat gerichtliche und sonstige amtliche Schriftstücke, die die Masse nicht berühren, mit einem auf die Anhängigkeit des Konkursverfahrens hinweisenden Vermerk zurückzusenden. Ansonsten hat der Masseverwalter dem Gemeinschuldner Einsicht in die an diesen gerichteten Mitteilungen zu gewähren und ihm die Sendungen, die die Masse nicht berühren, unverzüglich auszufolgen.
+(4) Banken und Verwahrungsanstalten, bei denen der Gemeinschuldner allein oder gemeinsam mit anderen ein Depot, ein Guthaben, ein Konto oder ein Schrankfach hat, sind von der Konkurseröffnung mit dem Auftrag zu benachrichtigen, Verfügungen hierüber nur mit Zustimmung des Gerichtes zu vollziehen.
+(5) Steht der Gemeinschuldner im öffentlichen Dienst, so ist dessen vorgesetzte Dienstbehörde von der Konkurseröffnung zu benachrichtigen.
+
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12023321","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
 
