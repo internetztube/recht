@@ -194,10 +194,10 @@ des sich nach § 5 Abs. 6 und 7 ergebenden Betrages für je 5,7 Tage der gemäß
 (5) Pensionsbeiträge, die gemäß § 7 Abs. 3 auf Zeiträume entfallen, in denen der Bundestheaterbedienstete den Bundestheatern zur Dienstleistung nicht zur Verfügung stand, sind spätestens bis zum Ende des folgenden Spieljahres zu entrichten. Wenn die Pensionsbeiträge nicht bis zu diesem Zeitpunkt entrichtet werden, so unterbleibt die Anwendung der Bestimmung des § 7 Abs. 3.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12094445","since":"1958-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR12104423","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
 
-**Änderung der Ruhe(Versorgungs)genüsse.**
-§ 11. Die Ruhe(Versorgungs)genüsse sind nach den jeweiligen Bezugsansätzen zu bemessen, welche für Bundestheaterbedienstete des Dienststandes der gleichen Verwendungsgruppe gelten.
+**Änderung der Ruhe(Versorgungs)genüsse**
+§ 11. Werden die Gehälter der Beamten der Allgemeinen Verwaltung im Rahmen einer allgemeinen Bezugserhöhung angehoben, so ändert sich die Ruhegenußermittlungsgrundlage in dem Ausmaß, in dem sie sich als Gehaltsansatz eines Beamten der Allgemeinen Verwaltung ändern würde. Die Bestimmung des § 5 Abs. 2 über das Höchstausmaß der Ruhegenußermittlungsgrundlage bleibt unberührt.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12094447","since":"1958-09-01"} -->
@@ -250,6 +250,14 @@ des sich nach § 5 Abs. 6 und 7 ergebenden Betrages für je 5,7 Tage der gemäß
 **Pensionsbeitrag in Sonderfällen.**
 § 21. (1) Für die Anwendung der Bestimmung des § 7 Abs. 3 auf Dienstzeiten, die vor dem Beginn der Spielzeit, in welcher dieses Bundesgesetz in Kraft getreten ist, zurückgelegt wurden, bildet die Entrichtung des Pensionsbeitrages für volle zwölf Monate keine Voraussetzung.
 (2) Bundestheaterbedienstete, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes gemäß § 44 Abs. 2 der Bundestheaterpensionsverordnung Pensionsbeiträge nicht mehr zu entrichten hatten, bleiben auch weiterhin von der Entrichtung der Pensionsbeiträge befreit.
+
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR12104424","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
+
+**Pensionsbemessung in Sonderfällen**
+§ 21a. (1) Auf Ballett- und Chormitglieder, die nach dem Inkrafttreten des jeweiligen Kollektivvertrages der Österreichischen Bundestheater, aber vor dem 1. Jänner 1993 mit Anspruch auf eine Pension nach diesem Bundesgesetz für sich oder für einen Hinterbliebenen aus dem Dienststand ausscheiden, ist bis zum 31. Jänner 1993 § 11 in der bis zum 31. August 1990 geltenden Fassung weiterhin anzuwenden.
+(2) Für die Zeit nach dem 31. Jänner 1993 ist § 11 in der geltenden Fassung anzuwenden, wobei dann von jener Ermittlungsgrundlage auszugehen ist, die sich auf Grund des Abs. 1 am 1. Jänner 1993 ergeben hat.
+(3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12094456","since":"1958-09-01"} -->
