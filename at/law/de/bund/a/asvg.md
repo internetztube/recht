@@ -4362,7 +4362,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 - 6. Zeiten des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes oder einer Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice,
 - 7. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 6 lit. b, wenn der (die) Versicherte innerhalb der letzten 300 Kalendermonate vor dem Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung erworben hat.
 (2a) Fallen in den Zeitraum der letzten 15 Monate vor dem Stichtag gemäß Abs. 1 Z 3 Monate des Bezuges einer Knappschaftsgleitpension, so verlängert sich der Zeitraum um diese Bezugsmonate.
-(3) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 276b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
+(3) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 276b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. § 276b Abs. 3 ist anzuwenden.
 (4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 284 ermittelte Pension zu diesem Zeitpunkt gemäß § 284b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1.
 (5) Ein Antrag auf vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht. Dies gilt nicht für einen Anspruch auf Knappschaftsgleitpension gemäß § 276c Abs. 1 Z 1 lit. b.
 
@@ -5771,6 +5771,12 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 (2) Zur Wahrnehmung der Nichtigkeit der Bescheide der Versicherungsträger ist die unmittelbare Aufsichtsbehörde berufen.
 (3) Die zur Wahrnehmung der Nichtigkeit berufene Behörde kann im Falle der Nichtigkeit in der Sache selbst entscheiden.
 (4) Im Falle der Nichtigerklärung findet keine Nachzahlung und kein Rückersatz von Versicherungsbeiträgen oder Versicherungsleistungen statt. Zeiten, für die bis zur Zustellung des Bescheides über die Nichtigerklärung Beiträge zur Pensionsversicherung geleistet worden sind, gelten als Beitragszeiten dieser Versicherung.
+
+## § 417a
+<!-- {"label":"§ 417a","id":"NOR12115939","since":"1998-08-01"} -->
+
+**Zurückverweisung durch den Landeshauptmann und das Bundesministerium für Arbeit, Gesundheit und Soziales**
+§ 417a. Ist der dem Landeshauptmann bzw. dem Bundesministerium für Arbeit, Gesundheit und Soziales vorliegende entscheidungsrelevante Sachverhalt mangelhaft erhoben und sind aus diesem Grund umfangreiche Ermittlungen notwendig oder ist die Begründung des angefochtenen Bescheides in wesentlichen Punkten unvollständig, so kann der Landeshauptmann bzw. das Bundesministerium für Arbeit, Gesundheit und Soziales den angefochtenen Bescheid beheben und die Angelegenheit zur Ergänzung der Ermittlungen oder der Begründung und zur Erlassung eines neuen Bescheides an den Versicherungsträger oder den Landeshauptmann zurückverweisen.
 
 ## § 418
 <!-- {"label":"§ 418","id":"NOR12093968","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
