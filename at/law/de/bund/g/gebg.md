@@ -113,7 +113,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12051720","since":"1992-09-01","amended_by":"BGBl. Nr. 469/1992"} -->
+<!-- {"label":"§ 14","id":"NOR12052256","since":"1993-03-01","amended_by":"BGBl. Nr. 109/1993"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -247,7 +247,8 @@ gesetzlichen Voraussetzung zur Ausübung einer Erwerbstätigkeit;
 - 4. Ansuchen um Bewilligung, ausländische Orden
 anzunehmen und zu tragen, um Verleihung von Titeln und Auszeichnungen einschließlich jener für gewerbliche Unternehmungen;
 - 5. Patentanmeldungen;
-- 6. Ansuchen um Erlaß (wie Nachsicht, Entlassung aus der Gesamtschuld) von Geldleistungen, die auf einem öffentlich-rechtlichen Verpflichtungsgrund beruhen, wenn die Höhe des begehrten Erlasses insgesamt 20 000 S übersteigt.
+- 6. Ansuchen um Erlaß (wie Nachsicht, Entlassung aus der Gesamtschuld) von Geldleistungen, die auf einem öffentlich-rechtlichen Verpflichtungsgrund beruhen, wenn die Höhe des begehrten Erlasses insgesamt 20 000 S übersteigt;
+- 7. Anmeldungen einer Sorte nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, in der jeweils geltenden Fassung.
 (3) Der erhöhten Eingabengebühr von 240 S
 unterliegen Anträge an die Grundverkehrskommission (Grundverkehrsbehörde, Grundverkehrs-Ortskommission, Grundverkehrs-Landeskommission) die Übertragung des Eigentums oder die Einräumung des Fruchtgenußrechtes zuzulassen.
 (4) Werden Eingaben in mehrfacher Ausfertigung
