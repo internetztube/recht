@@ -39,6 +39,14 @@ language_status: "official"
 Ich gelobe bei meinem Gewissen und bei meiner staatsbürgerlichen Ehre, der (Anm.: jetzt Republik Österreich) Republik treu zu sein, die Grundgesetze sowie alle anderen Gesetze und gültigen Vorschriften unverbrüchlich zu beobachten und meine Pflichten als Rechtsanwalt gewissenhaft zu erfüllen.
 (2) Das Gelöbnis ist in die Hände des Präsidenten der Rechtsanwaltskammer oder seines Stellvertreters abzulegen. Es ist in Fällen der Übersiedlung an einen andern Ort zur Ausübung der Rechtsanwaltschaft nicht zu erneuern.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR40012439","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+
+§ 9. (1) Der Rechtsanwalt ist verpflichtet, die übernommenen Vertretungen dem Gesetz gemäß zu führen und die Rechte seiner Partei gegen jedermann mit Eifer, Treue und Gewissenhaftigkeit zu vertreten. Er ist befugt, alles, was er nach dem Gesetz zur Vertretung seiner Partei für dienlich erachtet, unumwunden vorzubringen, ihre Angriffs- und Verteidigungsmittel in jeder Weise zu gebrauchen, welche seinem Auftrag, seinem Gewissen und den Gesetzen nicht widerstreiten.
+(1a) Der Rechtsanwalt ist entsprechend den technischen und organisatorischen Möglichkeiten und den Erfordernissen einer geordneten Rechtspflege nach Maßgabe von Richtlinien gemäß § 37 Z 6 verpflichtet, für die zur Wahrung, Verfolgung und Durchsetzung der ihm anvertrauten Interessen notwendigen Einrichtungen, insbesondere um sich im Verkehr mit Gerichten des elektronischen Rechtsverkehrs (§ 89a GOG) zu bedienen, Sorge zu tragen.
+(2) Der Rechtsanwalt ist zur Verschwiegenheit über die ihm anvertrauten Angelegenheiten und die ihm sonst in seiner beruflichen Eigenschaft bekanntgewordenen Tatsachen, deren Geheimhaltung im Interesse seiner Partei gelegen ist, verpflichtet. Er hat in gerichtlichen und sonstigen behördlichen Verfahren nach Maßgabe der verfahrensrechtlichen Vorschriften das Recht auf diese Verschwiegenheit.
+(3) Das Recht des Rechtsanwaltes auf Verschwiegenheit nach Abs. 2 zweiter Satz darf durch gerichtliche oder sonstige behördliche Maßnahmen, insbesondere durch Vernehmung von Hilfskräften des Rechtsanwaltes oder dadurch, daß die Herausgabe von Schriftstücken, Bild-, Ton- oder Datenträgern aufgetragen wird oder diese beschlagnahmt werden, nicht umgangen werden; besondere Regelungen zur Abgrenzung dieses Verbotes bleiben unberührt.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40012440","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
 
