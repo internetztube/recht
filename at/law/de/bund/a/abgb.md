@@ -2838,6 +2838,12 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 
 § 539. In wie fern geistliche Gemeinden, oder deren Glieder erbfähig sind, bestimmen die politischen Vorschriften.
 
+## § 540
+<!-- {"label":"§ 540","id":"NOR12018267","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+
+**Ursachen der Unfähigkeit.**
+§ 540. Wer gegen den Erblasser eine gerichtlich strafbare Handlung, die nur vorsätzlich begangen werden kann und mit mehr als einjähriger Freiheitsstrafe bedroht ist, begangen oder seine aus dem Rechtsverhältnis zwischen Eltern und Kindern sich ergebenden Pflichten dem Erblasser gegenüber gröblich vernachlässigt hat, ist so lange des Erbrechts unwürdig, als sich nicht aus den Umständen entnehmen läßt, daß ihm der Erblasser vergeben habe.
+
 ## § 541
 <!-- {"label":"§ 541","id":"NOR12018268","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
 
@@ -3731,6 +3737,28 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 **Vorschrift für den Fall des verkürzten Pflichttheiles.**
 § 729. Ist eine Person, welcher der Erblasser kraft der Gesetze einen Erbtheil zu hinterlassen schuldig war, durch eine letzte Willenserklärung verkürzt worden; so kann sie sich auf die Vorschrift des Gesetzes berufen, und den nach Maßgabe des folgenden Hauptstückes ihr gebührenden Erbtheil gerichtlich fordern.
 
+## § 730
+<!-- {"label":"§ 730","id":"NOR12018455","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+
+Gesetzliche Erben
+§ 730. (1) Gesetzliche Erben sind der Ehegatte und diejenigen Personen, die mit dem Erblasser in nächster Linie verwandt sind.
+(2) Die Abstammung muß zu Lebzeiten des Erblassers und der die Verwandtschaft vermittelnden Personen feststehen oder zumindest gerichtlich geltend gemacht worden sein. Bei Ungeborenen genügt es, daß die Abstammung binnen Jahresfrist nach ihrer Geburt feststeht oder gerichtlich geltend gemacht wird.
+
+## § 731
+<!-- {"label":"§ 731","id":"NOR12018456","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+
+**I. Gesetzliches Erbrecht der Verwandten**
+§ 731. (1) Zur ersten Linie gehören diejenigen, welche sich unter dem Erblasser, als ihrem Stamme, vereinigen, nämlich: seine Kinder und ihre Nachkömmlinge.
+(2) Zur zweiten Linie gehören des Erblassers Vater und Mutter samt denjenigen, die sich mit ihm unter Vater und Mutter vereinigen, nämlich: seine Geschwister und ihre Nachkömmlinge.
+(3) Zur dritten Linie gehören die Großeltern samt den Geschwistern der Eltern und ihren Nachkömmlingen.
+(4) Von der vierten Linie sind nur des Erblassers erste Urgroßeltern zur Erbfolge berufen.
+
+## § 732
+<!-- {"label":"§ 732","id":"NOR12018457","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+
+**1. Linie: Die Kinder.**
+§ 732. Wenn der Erblasser Kinder des ersten Grades hat, so fällt ihnen die ganze Erbschaft zu; sie mögen männlichen oder weiblichen Geschlechtes; sie mögen bey Lebzeiten des Erblassers oder nach seinem Tode geboren seyn. Mehrere Kinder theilen die Erbschaft nach ihrer Zahl in gleiche Theile. Enkel von noch lebenden Kindern, und Urenkel von noch lebenden Enkeln haben kein Recht zur Erbfolge.
+
 ## § 733
 <!-- {"label":"§ 733","id":"NOR12018458","since":"1812-01-01"} -->
 
@@ -3785,6 +3813,58 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 
 § 750. Wenn jemand mit dem Erblasser von mehr als einer Seite verwandt ist; so genießt er von jeder Seite dasjenige Erbrecht, welches ihm, als einem Verwandten von dieser Seite ins besondere betrachtet, gebührt (§. 736).
 
+## § 751
+<!-- {"label":"§ 751","id":"NOR12018476","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+
+**Ausschließung der entferntern Verwandten.**
+§ 751. Auf diese vier Linien der Verwandtschaft wird das Recht der Erbfolge in Ansehung eines frei vererblichen Vermögens eingeschränkt.
+
+## § 752
+<!-- {"label":"§ 752","id":"NOR12018477","since":"1991-01-01"} -->
+
+II. Gesetzliches Erbrecht legitimierter Kinder
+§ 752. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 656/1989)
+
+## § 753
+<!-- {"label":"§ 753","id":"NOR12018478","since":"1991-01-01"} -->
+
+§ 753. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 656/1989)
+
+## § 754
+<!-- {"label":"§ 754","id":"NOR12018479","since":"1991-01-01"} -->
+
+III. Der unehelichen Kinder.
+§ 754. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 656/1989)
+
+## § 755
+<!-- {"label":"§ 755","id":"NOR12018480","since":"1991-01-01"} -->
+
+IV. Gesetzliches Erbrecht zum Nachlaß legitimierter Kinder.
+§ 755. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 656/1989)
+
+## § 755a
+<!-- {"label":"§ 755a","id":"NOR12018481","since":"1991-01-01"} -->
+
+§ 755a. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 656/1989)
+
+## § 756
+<!-- {"label":"§ 756","id":"NOR12019261","since":"1991-01-01"} -->
+
+V. Gesetzliches Erbrecht zum Nachlaß unehelicher Kinder.
+§ 756. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 656/1989)
+
+## § 757
+<!-- {"label":"§ 757","id":"NOR12018483","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+
+II. Gesetzliches Erbrecht des Ehegatten
+§ 757. (1) Der Ehegatte des Erblassers ist neben Kindern des Erblassers und deren Nachkommen zu einem Drittel des Nachlasses, neben Eltern des Erblassers und deren Nachkommen oder neben Großeltern zu zwei Dritteln des Nachlasses gesetzlicher Erbe. Sind neben Großeltern Nachkommen verstorbener Großeltern vorhanden, so erhält überdies der Ehegatte von dem restlichen Drittel des Nachlasses den Teil, der nach den §§ 739 und 740 den Nachkommen der verstorbenen Großeltern zufallen würde. Sind weder gesetzliche Erben der ersten oder der zweiten Linie noch Großeltern vorhanden, so erhält der Ehegatte den ganzen Nachlaß.
+(2) In den Erbteil des Ehegatten ist alles einzurechnen, was dieser durch Ehepakt oder Erbvertrag aus dem Vermögen des Erblassers erhält.
+
+## § 758
+<!-- {"label":"§ 758","id":"NOR12018484","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+
+§ 758. Sofern der Ehegatte nicht rechtmäßig enterbt worden ist, gebühren ihm als gesetzliches Vorausvermächtnis das Recht, in der Ehewohnung weiter zu wohnen, und die zum ehelichen Haushalt gehörenden beweglichen Sachen, soweit sie zu dessen Fortführung entsprechend den bisherigen Lebensverhältnissen erforderlich sind.
+
 ## § 759
 <!-- {"label":"§ 759","id":"NOR12018485","since":"1938-08-01","amended_by":"dRGBl. I S 923/1938"} -->
 
@@ -3832,6 +3912,13 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 
 § 766. In der aufsteigenden Linie gebührt jedem Notherben als Pflichttheil ein Drittheil dessen, was er nach der gesetzlichen Erbfolge erhalten haben würde.
 
+## § 767
+<!-- {"label":"§ 767","id":"NOR12018492","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+
+**und unter was für Beschränkung.**
+§ 767. (1) Wer auf das Erbrecht Verzicht geleistet hat; wer nach den in dem achten Hauptstücke enthaltenen Vorschriften von dem Erbrechte ausgeschlossen wird; oder von dem Erblasser rechtmäßig enterbet worden ist; hat auf einen Pflichttheil keinen Anspruch, und wird bey der Ausmessung desselben so betrachtet, als wenn er gar nicht vorhanden wäre.
+(2) Eine Pflichtteilsminderung nach § 773a erhöht den Pflichtteil der übrigen Noterben nicht.
+
 ## § 768
 <!-- {"label":"§ 768","id":"NOR12018493","since":"1975-01-01","amended_by":"BGBl. Nr. 496/1974"} -->
 
@@ -3841,6 +3928,11 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 2) wenn es den Erblasser im Nothstande hülflos gelassen hat;
 3) wenn es wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer lebenslangen oder zwanzigjährigen Freiheitsstrafe verurteilt worden ist;
 4) wenn es eine gegen die öffentliche Sittlichkeit anstößige Lebensart beharrlich führet.
+
+## § 769
+<!-- {"label":"§ 769","id":"NOR12018494","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+
+§ 769. Aus den gleichen Gründen können auch der Ehegatte und die Eltern enterbt werden; der Ehegatte außerdem dann, wenn er seine Beistandspflicht gröblich vernachlässigt hat.
 
 ## § 770
 <!-- {"label":"§ 770","id":"NOR12018495","since":"1812-01-01"} -->
@@ -3861,6 +3953,13 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 <!-- {"label":"§ 773","id":"NOR12018498","since":"1812-01-01"} -->
 
 § 773. Wenn bey einem sehr verschuldeten oder verschwenderischen Notherben das wahrscheinliche Besorgniß obwaltet, daß der ihm gebührende Pflichttheil ganz, oder größten Theils seinen Kindern entgehen würde:; so kann ihm der Pflichttheil von dem Erblasser, jedoch nur dergestalt entzogen werden, daß solcher den Kindern des Notherben zugewendet werde.
+
+## § 773a
+<!-- {"label":"§ 773a","id":"NOR12019279","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+
+Pflichtteilsminderung
+§ 773a. (1) Standen ein Elternteil und sein Kind zu keiner Zeit in einem Naheverhältnis, wie es in der Familie zwischen Eltern und Kindern gewöhnlich besteht, so mindert sich der Pflichtteil dieses Elternteils oder seiner Vorfahren dem Kind und seinen Nachkommen gegenüber und der des Kindes und seiner Nachkommen dem Elternteil und seinen Vorfahren gegenüber, wenn es der Erblasser anordnet, auf die Hälfte.
+(2) Die §§ 771 und 772 gelten sinngemäß für die Pflichtteilsminderung.
 
 ## § 774
 <!-- {"label":"§ 774","id":"NOR12018499","since":"1812-01-01"} -->
@@ -3891,6 +3990,12 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 
 § 778. Hat der Erblasser einen einzigen Notherben, und er übergeht ihn aus oben gedachtem Irrthume mit Stillschweigen; oder erhält ein kinderloser Erblasser erst nach Erklärung seines letzten Willens einen Notherben, für den keine Vorsehung getroffen ist; so werden nur die zu öffentlichen Anstalten, zur Belohnung geleisteter Dienste, oder zu frommen Absichten bestimmten Vermächtnisse in einem, den vierten Theil der reinen Verlassenschaft nicht übersteigenden, Betrage verhältnißmäßig entrichtet, alle übrigen Anordnungen des letzten Willens aber gänzlich entkräftet. Sie erlangen jedoch, wenn der Notherbe vor dem Erblasser verstorben ist, wieder ihre Kraft.
 
+## § 779
+<!-- {"label":"§ 779","id":"NOR12018504","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+
+§ 779. (1) Wenn ein Kind vor dem Erblasser stirbt und Abstämmlinge hinterläßt; so treten diese mit Stillschweigen übergangenen Abstämmlinge in Ansehung des Erbrechtes an die Stelle des Kindes.
+(2) Die Nachkommen eines vorverstorbenen Noterben, dessen Pflichtteil gemindert worden ist, können nur den geminderten Pflichtteil fordern.
+
 ## § 780
 <!-- {"label":"§ 780","id":"NOR12018505","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
 
@@ -3905,6 +4010,12 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 <!-- {"label":"§ 782","id":"NOR12018507","since":"1812-01-01"} -->
 
 § 782. Wenn der Erbe beweisen kann, daß ein mit Stillschweigen übergangener Notherbe sich einer der in den §§ 768. – 770 angeführten Enterbungsursachen schuldig gemacht hat; so wird die Uebergehung als eine stillschweigende rechtliche Enterbung angesehen.
+
+## § 783
+<!-- {"label":"§ 783","id":"NOR12018508","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+
+**Wer zur Entrichtung des Erb- oder Pflichttheils beizutragen habe.**
+§ 783. In allen Fällen, wo einem Noterben der gebührende Erb- oder Pflichtteil gar nicht oder nicht vollständig ausgemessen worden ist, müssen sowohl die eingesetzten Erben als auch die Legatare, nicht jedoch der Ehegatte mit dem gesetzlichen Vorausvermächtnis, verhältnismäßig zur vollständigen Entrichtung beitragen.
 
 ## § 784
 <!-- {"label":"§ 784","id":"NOR12018509","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -8013,6 +8124,16 @@ Insonderheit durch Verzögerung der Zahlung.
 
 **Entsagung oder Verlängerung der Verjährung.**
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160115","since":"1991-01-01"} -->
+
+**Artikel III**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 656/1989, zum ABGB, JGS Nr. 946/1811)**
+- 1. Dieses Bundesgesetz tritt mit dem 1. Jänner 1991 in Kraft. Es ist anzuwenden, wenn der Erblasser nach dem Inkrafttreten dieses Bundesgesetzes gestorben ist.
+- 2. § 45 des Generalsanitätsnormativums vom 2. Jänner 1770, Slg. 1152 Bd. 6, 87, und § 71 des Hofdekrets vom 30. Juni 1837, PGS 65 (Pestpolizeiordnung), werden aufgehoben.
+- 3. Mit der Vollziehung des Art. I ist der Bundesminister für Justiz, mit der Vollziehung des Art. II der Bundesminister für Finanzen betraut.
 
 ## Art. 6 § 3
 <!-- {"label":"Art. 6 § 3","id":"NOR12160108","since":"1989-07-01"} -->
