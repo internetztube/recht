@@ -237,6 +237,12 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 (2) Als Todestag ist der Tag anzunehmen, den der Verschollene nach den Umständen wahrscheinlich nicht überlebt hat, spätestens der erste Tag nach Ablauf des Jahres, während dessen keine Nachrichten im Sinne des Abs. 1 mehr eingelangt sind.
 (3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der gemäß Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
 
+## § 62
+<!-- {"label":"§ 62","id":"NOR40006083","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Pfändung von Leistungsansprüchen**
+§ 62. Die Exekutionsordnung regelt, inwieweit Leistungsansprüche nach diesem Bundesgesetz pfändbar sind.
+
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40006086","since":"1979-01-01"} -->
 
@@ -910,6 +916,20 @@ Die Bestimmungen des § 119 des Bauern-Sozialversicherungsgesetzes in der Fassun
 - a) an die Stelle der im Abs. 1 lit. c vorgesehenen Beitragsmonate der Pflichtversicherung in der Pensionsversicherung Beitragsmonate der freiwilligen Weiterversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz treten, sofern während dieser Zeit eine Erwerbstätigkeit ausgeübt wurde, die an sich die Pflichtversicherung nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz bzw. nach dem Bauern-Pensionsversicherungsgesetz begründen würde und daß
 - b) neben der Voraussetzung des Abs. 1 lit. d die weitere Voraussetzung des § 72 Abs. 2 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes bzw. des § 68 Abs. 2 des Bauern-Pensionsversicherungsgesetzes erfüllt sein muß.
 (Anm.: Abs. 17 bis 20 betreffen andere Rechtsvorschriften)
+
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR40006475","since":"1992-03-01"} -->
+
+**Artikel XXXIV**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 628/1991, zu BSVG, BGBl. Nr. 559/1978)**
+(1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
+(2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
+(3) Abs. 2 ist auch bei jeder Änderung durch Verordnung nach § 292g EO anzuwenden.
+(Anm.: Abs. 4 bis 12 betreffen andere Rechtsvorschriften)
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(Anm.: Abs. 15 und 16 betreffen andere Rechtsvorschriften)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40006389","since":"1979-01-01"} -->
