@@ -13,7 +13,7 @@ language_status: "official"
 # Studienstandortverordnung Universität Salzburg
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40035728","since":"2002-09-21","amended_by":"BGBl. II Nr. 345/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40040071","since":"2003-04-01","amended_by":"BGBl. II Nr. 187/2003"} -->
 
 §1. An der Universität Salzburg werden eingerichtet:
 (1) An der Geisteswissenschaftlichen Fakultät:
@@ -175,6 +175,22 @@ und Regionalmanagement 4 “Magister der
 Naturwissenschaften”,
 abgekürzt jeweils
 “Mag. rer. nat.”
+____________________________________________________________________
+Erdwissenschaften Bakkalaureats- 6 “Bakkalaurea der
+studium Naturwissenschaften”
+Erdwissenschaften bzw. “Bakkalaureus
+der Naturwissen-
+schaften”, abgekürzt
+jeweils “Bakk. rer.
+nat.”
+__________________________________________________
+Magisterstudium 4 “Magistra der
+Erdwissenschaften Naturwissenschaften”
+bzw. “Magister der
+Naturwissen-
+schaften”, abgekürzt
+jeweils “Mag. rer.
+nat.”
 ____________________________________________________________________
 
 ## § 2
