@@ -508,12 +508,13 @@ Sonderbestimmungen für Bundeslehrer
 (2) § 9 Abs. 1 lit. h findet auf Lehrer keine Anwendung, wenn es sich um Mehrdienstleistungen handelt, zu deren Übernahme sie auf Grund dienstrechtlicher Vorschriften verpflichtet sind.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR12099017","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+<!-- {"label":"§ 36a","id":"NOR12113301","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
 ABSCHNITT IIa
 Sonderbestimmungen für Universitäten und
 Hochschulen künstlerischer Richtung
-§ 36a. An Universitäten, Kunsthochschulen und der Akademie der bildenden Künste in Wien sind Anträge bzw. Maßnahmen des zuständigen Kollegialorganes (der zuständigen akademischen Behörde) den Anträgen bzw. Maßnahmen des Dienststellenleiters gleichzuhalten.
+§ 36a. (1) An Universitäten gemäß dem Bundesgesetz über die Organisation der Universitäten, BGBl. Nr. 805/1993, sind Anträge bzw. Maßnahmen eines Dekans oder Studiendekans sowie Stellungnahmen des Fakultäts(Universitäts)kollegiums gemäß den §§ 176 und 178 BDG 1979 den Anträgen bzw. Maßnahmen des Dienststellenleiters gleichzuhalten.
+(2) An Universitäten gemäß dem Bundesgesetz über die Organisation der Universitäten, BGBl. Nr. 258/1975, an Kunsthochschulen und an der Akademie der bildenden Künste in Wien sind Anträge bzw. Maßnahmen des zuständigen Kollegialorganes (der zuständigen akademischen Behörde) den Anträgen bzw. Maßnahmen des Dienststellenleiters gleichzuhalten.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12108836","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
