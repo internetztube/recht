@@ -51,13 +51,14 @@ language_status: "official"
 (2) Die Stempelmarken sind von der Behörde als Nachweis der Entrichtung der Verwaltungsabgabe auf den bei der Behörde verbleibenden Geschäftsstücken (amtlichen Aufzeichnungen) über die Verleihung der Berechtigung oder über die sonstige Amtshandlung, die den Anlaß zur Entrichtung der Verwaltungsabgaben gegeben hat, oder falls ein solches Schriftstück nicht in Betracht kommt, in dem über die betreffende Amtshandlung geführten Vormerk aufzukleben und sodann durch amtliche Überstempelung mit dem Amtssiegel oder einer Stampiglie so zu entwerten, daß der Aufdruck zum Teil auf dem farbigen Feld der Stempelmarke und zum Teil auf dem die Marke tragenden Papier ersichtlich wird; die Entrichtung in bar, durch Erlagschein, mittels Eurochequekarte mit Bankomatfunktion oder Kreditkarte ist in sonstiger geeigneter Weise zu vermerken.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12067183","since":"1999-07-07","amended_by":"BGBl. II Nr. 226/1999"} -->
+<!-- {"label":"§ 7","id":"NOR40007802","since":"2000-05-26","amended_by":"BGBl. II Nr. 146/2000"} -->
 
 **IV. Schlußbestimmungen**
 § 7. (1) Diese Verordnung tritt mit 1. März 1983 in Kraft.
 (2) Die Bundes-Verwaltungsabgabenverordnung 1968, BGBl. Nr. 53, in der Fassung der Verordnungen BGBl. Nr. 3/1972, 200/1973, 575/1975 und 80/1979 tritt außer Kraft.
 (3) Die Tarifposten 324 und 380a bis 380g in der Fassung der Verordnung BGBl. II Nr. 319/1997 treten mit 1. November 1997 in Kraft. Zugleich treten die Tarifposten 320 bis 323 außer Kraft; sie sind jedoch weiter anzuwenden, soweit die entsprechenden Bestimmungen des Kraftfahrgesetzes 1967 noch anzuwenden sind.
 (4) § 6 Abs. 1 und Abs. 2 letzter Teilsatz in der Fassung der Verordnung BGBl. II Nr. 226/1999 treten mit 1. Juli 1999 in Kraft.
+(5) Die festen Abgabenansätze des Tarifes der Bundesverwaltungsabgabenverordnung 1983 in der Fassung der Verordnung BGBl. II Nr. 146/2000 treten mit 1. Juni 2000 in Kraft. Abschnitt XIXa. tritt mit 1. Juli 2000 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12060869","since":"1983-03-01"} -->
