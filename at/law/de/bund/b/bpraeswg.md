@@ -249,11 +249,19 @@ fest. Diese Feststellung ist zugleich mit der Kundmachung gemäß § 21 zu verla
 - 5. ein Wähler durch Verkehrsstörungen oder sonstige zwingende Umstände an der Erfüllung seiner Wahlpflicht verhindert ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12017075","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
+<!-- {"label":"§ 24","id":"NOR40042613","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
 
-§ 24. (1) Die Bestimmungen der §§ 122 bis 126 NRWO sind auf die Wahl des Bundespräsidenten anzuwenden.
+§ 24. (1) Die Bestimmungen der §§ 122, 123, 125 und 126 NRWO sind auf die Wahl des Bundespräsidenten anzuwenden.
 (2) Soweit Termine, die in der NRWO festgesetzt sind, auch im Verfahren für die Wahl des Bundespräsidenten zur Anwendung gelangen, gelten für diese Termine die Bestimmungen des § 12 Abs. 6 NRWO.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40042614","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
+
+§ 25. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Wahl verbundenen Kosten von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür eine Pauschalentschädigung in der Höhe von 0,50 Euro pro Wahlberechtigtem, bei Wahlen, bei denen ein zweiter Wahlgang erforderlich war, in der Höhe von 0,75 Euro zu leisten.
+(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2004, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2003 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2002 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er im Bundesgesetzblatt kundzumachen.
+(3) Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem Wahltag an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten.
+(4) Die Pauschalentschädigung für die Stadt Wien ist innerhalb der in Abs. 3 bezeichneten Frist vom Bundesminister für Inneres anzuweisen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12007277","since":"1971-02-25"} -->
@@ -261,9 +269,9 @@ fest. Diese Feststellung ist zugleich mit der Kundmachung gemäß § 21 zu verla
 § 26. Mit der Wahl des Bundespräsidenten darf eine andere Wahl oder eine Volksabstimmung nicht verbunden werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12017076","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
+<!-- {"label":"§ 27","id":"NOR40042615","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
 
-§ 27. Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5a, 7 Abs. 6 und 10 Abs. 3 bis 9 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung und hinsichtlich des § 24 bezüglich der Wahlkosten im Einvernehmen mit dem Bundesminister für Finanzen betraut. Die Vollziehung des § 24 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
+§ 27. Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht Anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5a, 7 Abs. 6 und 10 Abs. 3 bis 9 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung betraut. Die Vollziehung des § 24 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40021127","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->

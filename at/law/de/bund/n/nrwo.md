@@ -1184,14 +1184,13 @@ Stimmenabgabe durch Wahlkartenwähler
 (2) Die Tage des Postenlaufes werden in die Frist eingerechnet.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR12014021","since":"1993-05-01"} -->
+<!-- {"label":"§ 124","id":"NOR40042611","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
 
 Wahlkosten
-§ 124. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Wahl verbundenen Kosten von den Gemeinden zu tragen; der Bund hat jedoch den Gemeinden die bei der Durchführung der Wahl entstehenden Kosten für Papier einschließlich jener der Drucksorten zur Gänze, die übrigen Kosten zu einem Drittel, in beiden Fällen nur nach ordnungsgemäßer Nachweisung und insoweit zu ersetzen, als sie nicht bereits gemäß § 12 des Wählerevidenzgesetzes 1973 abgegolten sind.
-(2) Ersatzfähig nach Abs. 1 sind Kosten, die für die Durchführung der Wahl unbedingt erforderlich waren. Nicht ersatzfähig sind Kosten, die den Gemeinden auch dann erwachsen wären, wenn keine Wahl stattgefunden hätte. Der Kostenersatz wird durch eine allenfalls gleichzeitig stattfindende Landtags- oder Gemeindevertretungswahl nicht berührt.
-(3) Die Gemeinden, mit Ausnahme der Stadt Wien, haben den Anspruch auf Ersatz der Kosten binnen 60 Tagen nach dem Wahltag beim Landeshauptmann geltend zu machen, der hierüber im Einvernehmen mit der zuständigen Finanzlandesbehörde entscheidet.
-(4) Gegen die Entscheidung ist eine Berufung nicht zulässig.
-(5) Ansprüche der Stadt Wien auf Ersatz der Kosten sind binnen der im Abs. 3 bezeichneten Frist unmittelbar beim Bundesminister für Inneres einzubringen, der im Einvernehmen mit dem Bundesminister für Finanzen entscheidet.
+§ 124. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Wahl verbundenen Kosten von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür eine Pauschalentschädigung in der Höhe von 0,60 Euro pro Wahlberechtigten zu leisten.
+(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2004, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2003 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2002 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er im Bundesgesetzblatt kundzumachen.
+(3) Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem Wahltag an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten.
+(4) Die Pauschalentschädigung für die Stadt Wien ist innerhalb der in Abs. 3 bezeichneten Frist vom Bundesminister für Inneres anzuweisen.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR12014022","since":"1993-05-01"} -->
@@ -1217,12 +1216,12 @@ Gebührenfreiheit
 § 128. Der Bundesminister für Inneres hat unmittelbar nach dem Inkrafttreten dieses Bundesgesetzes auf Grund des endgültigen Ergebnisses der jeweils letzten Ordentlichen oder Außerordentlichen Volkszählung die Zahl der auf jeden Wahlkreis gemäß § 4 entfallenden Mandate zu ermitteln und im Bundesgesetzblatt kundzumachen. § 5 Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40021156","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 129","id":"NOR40042612","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
 
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
 (1a) § 24 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 (1b) Die §§ 28 Abs. 4, 43 Abs. 4, 58 Abs. 3, 62 Abs. 3, 64 Abs. 2, 66 Abs. 4 und 77 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des § 60 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung und hinsichtlich des § 124 im Einvernehmen mit dem Bundesminister für Finanzen, betraut. Die Vollziehung des § 125 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des § 60 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung betraut. Die Vollziehung des § 125 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12014027","since":"1993-05-01"} -->
