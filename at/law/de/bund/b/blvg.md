@@ -60,7 +60,7 @@ wobei je Lehrbesuch, Lehrübung oder Lehrbesprechung die Einrechnung nur einem L
 (11) Die Bildung der Supplierreserve an Übungsschulen hat in der Weise zu erfolgen, daß jeweils ein Prozentsatz der Lehrverpflichtung eines Lehrers oder mehrerer Lehrer der Supplierreserve zugewiesen wird. Werteinheiten gemäß Abs. 10 Z 1 sind, sofern nicht § 3 Abs. 7 zweiter Satz anzuwenden ist, vorrangig für Supplierungen an der Übungsschule zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12107437","since":"1993-09-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 3","id":"NOR12108336","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 3. (1) Das Ausmaß der Lehrverpflichtung der Leiter der unter § 1 Abs. 1 fallenden Schulen und der Leiter der Bundeskonvikte vermindert sich je nach der Zuweisung dieser Schulen und Bundeskonvikte zu den Dienstzulagengruppen im Sinne des § 57 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Das Ausmaß der Verminderung der Lehrverpflichtung des Leiters beträgt bei Zuweisung der Schule zur
 - a) Dienstzulagengruppe V 8 Wochenstunden,
@@ -111,7 +111,7 @@ Gruppen ! Wochenstunden
 bis 3 ! 8 ! 7 ! 6
 -------------!-----------------!--------------------!---------------
 4 und mehr ! 7 ! 6 ! 5
-(13) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände an den Bildungsanstalten für Erzieher beträgt elf, an Instituten für Heimerziehung zehn Wochenstunden der Lehrverpflichtungsgruppe III.
+(13) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände an den Bildungsanstalten für Sozialpädagogik beträgt elf, an Instituten für Sozialpädagogik zehn Wochenstunden der Lehrverpflichtungsgruppe III.
 (14) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände an Schulen zur Ausbildung von Leibeserziehern und Sportlehrern vermindert sich um
 - 1. 8 Wochenstunden der Lehrverpflichtungsgruppe III, wenn der Abteilungsvorstand Kurse in der Dauer von nicht mehr als 150 Kurstagen zu betreuen hat,
 - 2. 9 Wochenstunden der Lehrverpflichtungsgruppe III, wenn der Abteilungsvorstand Kurse in der Dauer von nicht mehr als 200 Kurstagen zu betreuen hat,
@@ -142,13 +142,16 @@ Bei ganzjährigen Unterrichtsveranstaltungen, die nach dem in der Verordnung BGB
 vorgesehen ist, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12107149","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 7","id":"NOR12108338","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 7. (1) Der zuständige Bundesminister hat im Einvernehmen mit dem Bundeskanzler für Unterrichtsgegenstände, die
 - 1. vom § 2 nicht erfaßt sind oder
 - 2. neu eingeführt werden,
 das Ausmaß der Lehrverpflichtung durch Verordnung festzusetzen. Maßgebend hiefür ist die Belastung des Lehrers im Vergleich zur Belastung mit den im § 2 Abs. 1 genannten Unterrichtsgegenständen.
-(2) Bei Verordnungen gemäß Abs. 1 kann von einer Kundmachung im Bundesgesetzblatt abgesehen werden, wenn Unterrichtsgegenstände im Rahmen von Schulversuchen oder Organisationsstatuten (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962) nur an einzelenen Schulen geführt werden oder von Landesschulräten im Rahmen zusätzlicher Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) vorgesehen werden. In diesem Fall sind solche Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Eine Abschrift einer solchen Verordnung ist, sofern die Schule einem Landesschulrat untersteht, überdies im betreffenden Landesschulrat zur Einsicht aufzulegen.
+(2) Bei Verordnungen gemäß Abs. 1 kann von einer Kundmachung im Bundesgesetzblatt abgesehen werden, wenn Unterrichtsgegenstände
+- 1. im Rahmen schulautonomer Lehrplanbestimmungen oder zusätzlicher Lehrplanbestimmungen der Landesschulräte (§ 6 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) vorgesehen oder
+- 2. im Rahmen von Schulversuchen oder Organisationsstatuten (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962) nur an einzelnen Schulen geführt
+werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreffenden Schulen kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Eine Abschrift einer solchen Verordnung ist, sofern die Schule einem Landesschulrat untersteht, überdies im betreffenden Landesschulrat zur Einsicht aufzulegen.
 (3) Die Einreihung des Unterrichtsgegenstandes "Aktuelle Fachgebiete" an berufsbildenden Lehranstalten sowie die Einreihung der Freigegenstände (Vorlesungen und Seminare) und unverbindlichen Übungen an Pädagogischen Akademien in eine der Lehrverpflichtungsgruppen I bis VI hat im Einzelfall durch das zuständige Bundesministerium nach Maßgabe der Belastung des Lehrers im Vergleich zu den im § 2 Abs. 1 geregelten Unterrichtsgegenständen zu erfolgen.
 
 ## § 8
@@ -170,9 +173,9 @@ das Ausmaß der Lehrverpflichtung durch Verordnung festzusetzen. Maßgebend hief
 - 2. einen Zuschlag im Ausmaß von 50% der dem Ausmaß der Lehrpflichtermäßigung entsprechenden Bezüge, von denen der Lehrer einen Pensionsbeitrag gemäß § 22 des Gehaltsgesetzes 1956 oder gemäß § 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, zu leisten hat.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12107150","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 9","id":"NOR12108339","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
-Einrechnung von Nebenleistungen
+**Einrechnung von Nebenleistungen**
 § 9. (1) Die mit der Führung der Klassenvorstandsgeschäfte (Ordinariat) verbundene zusätzliche Belastung des Lehrers wird in die Lehrverpflichtung als eine Wochenstunde der Lehrverpflichtungsgruppe II eingerechnet.
 (2) Die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlung (Kustodiat) sowie folgende von einem Lehrer auftragsgemäß erbrachte Nebenleistungen werden im nachstehenden Ausmaß in die Lehrverpflichtung eingerechnet:
 - a) als eine Wochenstunde der Lehrverpflichtungsgruppe II die in der Anlage 7 angeführten Nebenleistungen;
@@ -181,14 +184,14 @@ Einrechnung von Nebenleistungen
 - d) als eine halbe Wochenstunde der Lehrverpflichtungsgruppe III je Klasse der Schule die Tätigkeit des Lehrers, der mit der verwaltungsmäßigen Unterstützung des Direktors betraut ist;
 - e) als eine Wochenstunde der Lehrverpflichtungsgruppe V die Tätigkeit als Sicherheitstechniker an technischen und gewerblichen mitleren und höheren Schulen;
 - f) für Lehrer an allgemeinbildenden Übungsschulen abweichend von lit. a und b als eine Wochenstunde der Lehrverpflichtungsgruppe VI die in der Anlage 9 angeführten Nebenleistungen.
-(2a) Die Betreuung einer nach dem Modell „Schulbibliothek an höheren Schulen unter Mitarbeit von Schülern'' eingerichteten Schulbibliothek an allgemeinbildenden höheren Schulen oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen eine allgemeinbildende höhere Schule angehört, wird in nachstehendem
+(2a) Die Betreuung einer nach dem Modell „Schulbibliothek an höheren Schulen unter Mitarbeit von Schülern“ eingerichteten Schulbibliothek an allgemeinbildenden höheren Schulen oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen eine allgemeinbildende höhere Schule angehört, wird in nachstehendem
 Ausmaß in die Lehrverpflichtung eingerechnet:
 - 1. als sechs Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse I (bis 600
 Schüler, rund 5000 Bände, wöchentliche Öffnungszeit: neun Stunden),
 - 2. als siebeneinhalb Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse II (über 600 Schüler, rund 7500 Bände, wöchentliche Öffnungszeit: elf Stunden),
 - 3. als neun Wochenstunden der Lehrverpflichtungsgruppe II die Betreuung einer Schulbibliothek der Größenklasse III (über 1000 Schüler, rund 10000 Bände, wöchentliche Öffnungszeit: 13,5 Stunden).
 An Schulen, an denen einem Lehrer eine Einrechnung nach diesem Absatz gebührt, ist eine Einrechnung gemäß Abs. 2 lit. a in Verbindung mit Anlage 7 Abschnitt A Z 1,2 oder 3 unzulässig.
-(2b) Eine Bestellung zur Unterstützung des Schulleiters (Abs. 2 lit. d) ist nur an höheren oder selbständig geführten mittleren Schulen zulässig, die mindestens acht Klassen aufweisen und an denen weder Direktor-Stellvertreter noch Abteilungsvorstande vorgesehen sind. Eine solche Bestellung ist weiters zulässig an Bildungsanstalten für Kindergartenpädagogik und für Erzieher, wenn diese Anstalten mindestens acht Klassen aufweisen. Die Bestellung mehrerer Lehrer an einer Schule ist unzulässig.
+(2b) Eine Bestellung zur Unterstützung des Schulleiters (Abs. 2 lit. d) ist nur an höheren oder selbständig geführten mittleren Schulen zulässig, die mindestens acht Klassen aufweisen und an denen weder Direktor-Stellvertreter noch Abteilungsvorstande vorgesehen sind. Eine solche Bestellung ist weiters zulässig an Bildungsanstalten für Kindergartenpädagogik und für Sozialpädagogik, wenn diese Anstalten mindestens acht Klassen aufweisen. Die Bestellung mehrerer Lehrer an einer Schule ist unzulässig. Gruppen im Rahmen des Betreuungsteiles ganztägiger Schulformen und vergleichbarer Betreuungsteile sind bei der Ermittlung der Zahl der Klassen gemäß Satz 1 und Abs. 2 lit. d nicht zu berücksichtigen.
 (3) Inwieweit Nebenleistungen, die
 - 1. vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden und
 - 2. durch die Abs. 1 und 2 nicht erfaßt sind,
@@ -241,36 +244,28 @@ Mitverwendung an einer Schule im Ausland
 - 2. der Zustimmung des ausländischen Schulerhalters und des Lehrers.
 (6) Erhält der Lehrer für oder im Zusammenhang mit seiner Verwendung nach Abs. 1 Zuwendungen von dritter Seite, hat er diese dem Bund abzuführen.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR12106574","since":"1993-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
+## § 13
+<!-- {"label":"§ 13","id":"NOR12108341","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 Übergangs- und Schlußbestimmungen
-§ 12. (1) (Anm.: Gegenstandslos.)
+§ 13. (1) (Anm.: Gegenstandslos.)
 (2) (Anm.: Gegenstandslos)
 (3) Lehrpflichtermäßigungen im öffentlichen Interesse, die nach § 8 in der bis 31. August 1993 geltenden Fassung gewährt wurden, sind auf das Gesamtausmaß von zehn Jahren gemäß § 8 Abs. 5 in der ab 1. September 1993 geltenden Fassung, höchstens jedoch mit fünf Jahren anzurechnen.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR12105355","since":"1991-02-01","amended_by":"BGBl. Nr. 362/1991"} -->
-
-§ 13. Soweit durch die Bestimmungen dieses Bundesgesetzes für Lehrer, die sich am 31. August 1964 im Dienststande befanden, eine Erhöhung des Ausmaßes der Lehrverpflichtung in einzelnen Unterrichtsgegenständen eintritt, gilt für sie das am 31. August 1964 geltende Ausmaß der Lehrverpflichtung für diese Unterrichtsgegenstände weiter.
-
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12107438","since":"1993-07-31","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 14","id":"NOR12108342","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
-§ 14. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
-(2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die im § 12 Abs. 1 enthaltene Zitierung.
-(3) Mit dem Inkrafttreten dieses Bundesgesetzes treten die bisher geltenden Bestimmungen über die Lehrverpflichtung der unter dieses Bundesgesetz fallenden Lehrer außer Kraft.
-(4) Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können mit Wirksamkeit vom Tage des Inkrafttretens dieses Bundesgesetzes erlassen werden.
-(5) Es treten in Kraft:
-- 1. § 9 Abs. 2b in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Februar 1993,
-- 2. § 8 und § 12 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1993.
-(6) § 6, § 7 Abs. 1, § 9 Abs. 3 und § 10 Abs. 10 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
-(7) § 3 Abs. 15 in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 tritt mit 1. September 1993 in Kraft.
+§ 14. Soweit durch die Bestimmungen dieses Bundesgesetzes für Lehrer, die sich am 31. August 1964 im Dienststande befanden, eine Erhöhung des Ausmaßes der Lehrverpflichtung in einzelnen Unterrichtsgegenständen eintritt, gilt für sie das am 31. August 1964 geltende Ausmaß der Lehrverpflichtung für diese Unterrichtsgegenstände weiter.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12105357","since":"1991-02-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nichts anderes bestimmt ist, jedes Bundesministerium, und zwar insoweit betraut, als es oberste Dienstbehörde ist.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+
+§ 16. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nichts anderes bestimmt ist, jedes Bundesministerium, und zwar insoweit betraut, als es oberste Dienstbehörde ist.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161160","since":"1982-02-01"} -->
