@@ -689,12 +689,12 @@ nicht übersteigen.
 (4) Das Disziplinarverfahren gegen Bedienstete des Versicherungsträgers ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12098522","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
+<!-- {"label":"§ 47","id":"NOR40011992","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Abschnitt VII**
 **Pensionsanpassung**
-**Aufwertungszahl, Aufwertungsfaktoren, Beitragsbelastungsfaktor, Anpassungsrichtwert, Anpassungsfaktor**
-§ 47. Die nach den Vorschriften des Abschnittes VIa des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes ermittelte und kundgemachte Aufwertungszahl, die Aufwertungsfaktoren, der Beitragsbelastungsfaktor und der Anpassungsrichtwert gelten auch für die Pensionsversicherung nach diesem Bundesgesetz; der Bundesminister für Arbeit und Soziales hat den für den Bereich des Allgemeinen Sozialversicherungsgesetzes durch Verordnung festgesetzten Anpassungsfaktor auch für den Bereich dieses Bundesgesetzes für verbindlich zu erklären.
+**Aufwertungszahl, Aufwertungsfaktoren, Beitragsbelastungsfaktor, Anpassungsrichtwert, Anpassungsfaktor und Wertausgleich**
+§ 47. Die nach den Vorschriften des Abschnittes VIa des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes ermittelte und kundgemachte Aufwertungszahl, die Aufwertungsfaktoren, der Beitragsbelastungsfaktor und der Anpassungsrichtwert gelten auch für die Pensionsversicherung nach diesem Bundesgesetz; Der durch Verordnung des Bundesministers für soziale Sicherheit und Generationen für den Bereich des Allgemeinen Sozialversicherungsgesetzes jeweils festgesetzte Anpassungsfaktor und Wertausgleich (§ 108 Abs. 5 ASVG) gilt auch für den Bereich dieses Bundesgesetzes.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12098523","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
@@ -756,10 +756,10 @@ mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 § 52. Die Anpassung der Leistungen gemäß § 50 ist von Amts wegen vorzunehmen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12098528","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
+<!-- {"label":"§ 53","id":"NOR40198872","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Vorausberechnung der Gebarung der Pensionsversicherung**
-§ 53. Der Bundesminister für Arbeit und Soziales hat alljährlich mit der Berechnung gemäß § 108e Abs. 11 des Allgemeinen Sozialversicherungsgesetzes dem Beirat für die Renten- und Pensionsanpassung (§ 108e des Allgemeinen Sozialversicherungsgesetzes) auch eine Berechnung der voraussichtlichen Gebarung des Versicherungsträgers in der Pensionsversicherung für die folgenden fünf Jahre vorzulegen.
+(Anm.: § 53 aufgehoben durch BGBl. I Nr. 101/2000)
 
 ## § 53a
 <!-- {"label":"§ 53a","id":"NOR12098529","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
@@ -834,24 +834,24 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 § 59. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12113559","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 60","id":"NOR40011993","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 § 60. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
 - 1. unselbständigen Erwerbstätigkeit das aus dieser Tätigkeit gebührende Entgelt;
 - 2. selbständigen Erwerbstätigkeit der auf den Kalendermonat entfallende Teil der nachgewiesenen Einkünfte aus dieser Tätigkeit. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 149 Abs. 5 und 6 entsprechend anzuwenden.
 Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten Bezüge sind dem Erwerbseinkommen aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gleichzuhalten.
-(2) Bei der Anwendung der §§ 130 Abs. 2 und 131b Abs. 2 und 3 ist ein im Anschluß an einen Entgeltbezug bestehender Anspruch auf Krankengeld dem Erwerbseinkommen im Ausmaß des vorher bezogenen Entgeltes gleichgestellt; weiters zählen bei der Anwendung dieser Bestimmungen Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), nicht zum Erwerbseinkommen.
+(2) Bei der Anwendung des § 131b Abs. 2 und 3 ist ein im Anschluss an einen Entgeltbezug bestehender Anspruch auf Krankengeld dem Erwerbseinkommen im Ausmaß des vorher bezogenen Entgeltes gleichgestellt; weiters zählen bei der Anwendung dieser Bestimmungen Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), nicht zum Erwerbseinkommen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12113561","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 61","id":"NOR40011995","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Jahresausgleich bei Anspruch auf Teilpension**
-§ 61. (1) Besteht in einem Kalenderjahr Anspruch auf Teilpension, ausgenommen eine Teilpension gemäß § 130 Abs. 2, so ist deren Höhe unter Berücksichtigung des während des gesamten Kalenderjahres erzielten Erwerbseinkommens – nach den in Betracht kommenden Bestimmungen über die Teilpension – von Amts wegen neu zu ermitteln, wenn der (die) Pensionsberechtigte in Kalendermonaten, in denen Anspruch auf Teilpension bestand, ein unterschiedlich hohes Erwerbseinkommen erzielte. Als monatlich erzieltes Erwerbseinkommen gilt dabei das durchschnittliche Erwerbseinkommen aus jenen Kalendermonaten, in denen Teilpensionsanspruch bestand.
+§ 61. (1) Besteht in einem Kalenderjahr Anspruch auf Teilpension, so ist deren Höhe unter Berücksichtigung des während des gesamten Kalenderjahres erzielten Erwerbseinkommens – nach den in Betracht kommenden Bestimmungen über die Teilpension – von Amts wegen neu zu ermitteln, wenn der (die) Pensionsberechtigte in Kalendermonaten, in denen Anspruch auf Teilpension bestand, ein unterschiedlich hohes Erwerbseinkommen erzielte. Als monatlich erzieltes Erwerbseinkommen gilt dabei das durchschnittliche Erwerbseinkommen aus jenen Kalendermonaten, in denen Teilpensionsanspruch bestand.
 (2) Ist die gemäß Abs. 1 ermittelte Teilpension höher als die bereits ausgezahlte, so ist der Unterschiedsbetrag dem (der) Pensionsberechtigten zu erstatten; ist die gemäß Abs. 1 ermittelte Teilpension niedriger als die bereits ausgezahlte, so ist der Unterschiedsbetrag aufzurechnen (§ 71 Abs. 1 Z 5).
 
 ## § 61a
-<!-- {"label":"§ 61a","id":"NOR12113562","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 61a","id":"NOR40022467","since":"2000-10-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld aus der Allgemeinen Sozialversicherung**
 § 61a. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Teilpension, mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) oder Versagung (§ 142 des Allgemeinen Sozialversicherungsgesetzes) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
@@ -1198,7 +1198,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (3) Bei Inanspruchnahme ärztlicher Hilfe als Sachleistung hat der Erkrankte die Anspruchsberechtigung nachzuweisen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12098570","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 92","id":"NOR40011999","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Heilmittel**
 § 92. (1) Heilmittel werden gegen ärztliche Verordnung ohne zeitliche Begrenzung als Pflichtleistung unbeschadet der Bestimmungen des Abs. 3 gewährt.
@@ -1206,11 +1206,9 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - a) die notwendigen Arzneien und
 - b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen,
 soweit sie von Ärzten verschrieben und in Apotheken bzw. von Hausapotheken führenden Ärzten bezogen werden.
-(3) Für den Bezug eines jeden Heilmittels auf Rechnung des Versicherungsträgers ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 42 S (Anm. 1) zu zahlen. Werden mehrere Heilmittel auf einem Rezept verordnet, so sind so oft 42 S zu zahlen, als Heilmittel bezogen werden. An die Stelle des Betrages von 42 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1998, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
+(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 55 S zu zahlen. An die Stelle des Betrages von 55 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Hauptverband der österreichischen Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr abzusehen.
-(_____________
-Anm. 1: gemäß BGBl. Nr. 764/1996 für 1997: 42 S)
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12098571","since":"1993-07-01","amended_by":"BGBl. Nr. 412/1996"} -->
@@ -1374,7 +1372,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 203 S)
 (5) Betriebshilfe bzw. Wochengeld (§ 102a) und Teilzeitbeihilfe (§ 102b) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
 
 ## § 102a
-<!-- {"label":"§ 102a","id":"NOR12113571","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 102a","id":"NOR40012003","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Betriebshilfe (Wochengeld)**
 § 102a. (1) Den Anspruchsberechtigten nach § 102 Abs. 5 gebührt für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung eine Betriebshilfe nach Maßgabe der Abs. 2 und 3; Müttern nach Frühgeburten, Mehrlingsgeburten und Kaiserschnittentbindungen gebührt diese Leistung nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Fall bis zu dem Zeitpunkt, in dem unter der Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde. Über die Frist von acht Wochen vor der Entbindung hinaus gebührt die Leistung der Betriebshilfe, wenn bei Fortdauer der Tätigkeit Leben oder Gesundheit von Mutter oder Kind gefährdet wäre und dies durch ein amtsärztliches Zeugnis nachgewiesen wird.
@@ -1388,11 +1386,11 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 - 2. wegen der Art der der Wöchnerin zustehenden Berechtigung zur Ausübung der die Pflichtversicherung begründenden selbständigen Erwerbstätigkeit der Einsatz einer Hilfe zur Entlastung der Wöchnerin nicht zulässig ist.
 (5) Das tägliche Wochengeld nach Abs. 3 beträgt 300 S (Anm. 1) und ist in den Fällen des Abs. 4 in einem Betrag im nachhinein, in allen übrigen Fällen jeweils nach Vorlage des Nachweises über den ständigen Einsatz der Hilfe im Sinne des Abs. 3 auszuzahlen. Dieser Betrag wird jährlich mit dem Anpassungsfaktor gemäß § 108f ASVG erhöht, erstmals zum 1. Jänner 1999.
 (6) Der Eintritt der Schwangerschaft ist dem Versicherungsträger spätestens am Beginn des dritten Monates vor der voraussichtlichen Entbindung unter Anschluß eines ärztlichen Zeugnisses über den Zeitpunkt der voraussichtlichen Entbindung zu melden. Der Versicherungsträger hat aufgrund dieser Meldung – abgesehen von den Fällen des Abs. 4 – Vorkehrungen für die Beistellung einer Hilfe im Sinne des Abs. 3 zu treffen, sofern dies nach den besonderen Umständen des Falles geboten erscheint.
-(7) Auf die Leistungen nach Abs. 5 ist ein nach § 79 des Beamten-Kranken- und Unfallversicherungsgesetzes gebührendes Wochengeld anzurechnen.
+(Anm.: Abs. 7 aufgehoben durch Art. 2 Z 9, BGBl. I Nr. 101/2000)
 (8) Stirbt eine Wöchnerin bei der Entbindung oder während des Bestehens eines Anspruches auf Betriebshilfe oder Wochengeld, so ist die Leistung bis zum Ablauf der Leistungsdauer nach Abs. 1 an denjenigen weiterzugewähren, der für den Unterhalt des Kindes sorgt.
-(___________
-Anm. 1: gemäß BGBl. II Nr. 455/1998 für 1999: 305 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 307 S)
+(__________
+Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 307 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 309 S)
 
 ## § 102b
 <!-- {"label":"§ 102b","id":"NOR12113572","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -1820,7 +1818,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR12116052","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 129","id":"NOR40012009","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Leistungszugehörigkeit des Versicherten und Berücksichtigung von Zeiten und Beiträgen bei Erwerb von Versicherungsmonaten auch in anderen Pensionsversicherungen (Wanderversicherung, Mehrfachversicherung)**
 § 129. (1) Hat ein Versicherter Versicherungsmonate sowohl in der Gewerblichen Selbständigen-Pensionsversicherung als auch in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) in der Bauern-Pensionsversicherung erworben, so kommen für ihn die Leistungen aus der Pensionsversicherung in Betracht, der er zugehörig ist. Die Zugehörigkeit des Versicherten richtet sich für Leistungen aus den Versicherungsfällen des Alters, der Erwerbsunfähigkeit und des Todes sowie für Maßnahmen der Rehabilitation in Fällen des § 361 Abs. 1 letzter Satz des Allgemeinen Sozialversicherungsgesetzes nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
@@ -1847,20 +1845,20 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (7) Ist ein Versicherter gemäß den Abs. 2 bis 5 der Pensionsversicherung nach diesem Bundesgesetz zugehörig, so hat der Versicherungsträger die Bestimmungen dieses Bundesgesetzes mit folgender Maßgabe anzuwenden:
 - 1. Beitragsmonate nach dem Allgemeinen Sozialversicherungsgesetz und nach dem Bauern-Sozialversicherungsgesetz gelten als Beitragsmonate nach diesem Bundesgesetz. Ersatzmonate nach dem Allgemeinen Sozialversicherungsgesetz und nach dem Bauern-Sozialversicherungsgesetz gelten als Ersatzmonate nach diesem Bundesgesetz. Neutrale Zeiten nach dem Allgemeinen Sozialversicherungsgesetz und nach dem Bauern-Sozialversicherungsgesetz gelten als neutrale Zeiten nach diesem Bundesgesetz.
 - 2. Beiträge zur Höherversicherung gemäß § 248 ASVG und gemäß § 132 BSVG gelten als Beiträge zur Höherversicherung im Sinne des § 141 Abs. 1.
-- 3. Bei Anwendung der Bestimmungen des § 143 sind die Alterspensionen gemäß § 253 Abs. 2 ASVG bzw. § 121 Abs. 2 BSVG der Alterspension gemäß § 130 Abs. 2 gleichzuhalten.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 101/2000)
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40011960","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
+<!-- {"label":"§ 130","id":"NOR40012010","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **2. Unterabschnitt:**
 **Besondere Bestimmungen**
 **Alterspension**
 § 130. (1) Anspruch auf Alterspension hat der Versicherte nach Vollendung des 65. Lebensjahres (Regelpensionsalter), die Versicherte nach Vollendung des 60. Lebensjahres (Regelpensionsalter), wenn die Wartezeit (§ 120) erfüllt ist.
-(2) Ab dem Tag, ab dem der (die) Versicherte eine die Versicherungspflicht nach diesem Bundesgesetz oder dem Allgemeinen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz begründende Erwerbstätigkeit ausübt, gebührt die Alterspension als Teilpension im Ausmaß von 85 vH der nach § 139 ermittelten Pension, sofern am Stichtag nicht mehr als 360 Beitragsmonate vorliegen. Der Hundertsatz von 85 erhöht sich ab dem 361. Beitragsmonat für jeden Beitragsmonat um 0,25 bis zum Höchstausmaß von 100; erreicht eine Teilpension das Ausmaß von 100 vH, gilt sie weiter als Teilpension, solange eine die Versicherungspflicht begründende Erwerbstätigkeit ausgeübt wird. Eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das den nach § 150 Abs. 1 lit. a bb jeweils in Betracht kommenden Richtsatz nicht übersteigt, bleibt hiebei unberücksichtigt. Endet die Erwerbstätigkeit, gebührt die Alterspension ab dem dem Ende der Erwerbstätigkeit folgenden Monatsersten in der sich nach § 143 ergebenden Höhe.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 101/2000)
 (3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 131a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 131) oder eine Gleitpension (§ 131b) besteht.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40012011","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 131","id":"NOR40012012","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Vorzeitige Alterspension bei langer Versicherungsdauer**
 § 131. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -1878,7 +1876,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 131a
-<!-- {"label":"§ 131a","id":"NOR40012014","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 131a","id":"NOR40012015","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Vorzeitige Alterspension bei Arbeitslosigkeit**
 § 131a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -1900,7 +1898,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht. Dies gilt nicht für einen Anspruch auf Gleitpension gemäß § 131b Abs. 1 Z 1 lit. b.
 
 ## § 131b
-<!-- {"label":"§ 131b","id":"NOR40012017","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 131b","id":"NOR40012018","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Gleitpension**
 § 131b. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -2034,14 +2032,14 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 138. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 128 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenpension nur auf besonderen Antrag gewährt.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR12113587","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 139","id":"NOR40012019","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Alters(Erwerbsunfähigkeits)pension, Ausmaß**
 § 139. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Erwerbsunfähigkeitspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 141 Abs. 1. Der Steigerungsbetrag ist ein Prozentsatz der Gesamtbemessungsgrundlage (§ 125).
 (2) Die Höhe des Prozentsatzes gemäß Abs. 1 ist die Summe der erworbenen Steigerungspunkte. Für je zwölf Versicherungsmonate gebühren zwei Steigerungspunkte. Bleibt ein Rest von weniger als zwölf Versicherungsmonaten, so gebührt für jeden Restmonat ein Zwölftel von zwei Steigerungspunkten. Die Summe der Steigerungspunkte ist auf drei Dezimalstellen zu runden.
 (3) Bei Inanspruchnahme der Erwerbsunfähigkeitspension ist jeder Monat ab dem Stichtag bis zum Monatsersten nach Vollendung des 56. Lebensjahres bei der Berechnung der Steigerungspunkte gemäß Abs. 2 einem Versicherungsmonat gleichzuhalten. Fällt der Zeitpunkt der Vollendung des 56. Lebensjahres selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
-(4) Bei Inanspruchnahme einer Leistung vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§ 130 Abs. 1) ist die gemäß Abs. 2 ermittelte Summe der Steigerungspunkte zu vermindern. Das Ausmaß der Verminderung beträgt für je zwölf Monate der früheren Inanspruchnahme zwei Steigerungspunkte. Abs. 2 dritter und vierter Satz sind anzuwenden. Das Höchstausmaß der Verminderung beträgt 15% der gemäß Abs. 2 ermittelten Summe der Steigerungspunkte, höchstens jedoch zehn Steigerungspunkte. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
-(5) Die Erwerbsunfähigkeitspension gebührt mindestens im Ausmaß von 1,8% der Gesamtbemessungsgrundlage für je zwölf Versicherungsmonate begrenzt mit 60% der Gesamtbemessungsgrundlage. Abs. 2 dritter und vierter Satz sind anzuwenden. Kommt Abs. 3 zur Anwendung, so darf der Steigerungsbetrag 60% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen, es sei denn, daß der Steigerungsbetrag ohne Berücksichtigung der Monate gemäß Abs. 3 höher ist. In diesem Fall gebührt der Steigerungsbetrag ohne Berücksichtigung der Monate gemäß Abs. 3.
+(4) Bei Inanspruchnahme einer Leistung vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§ 130 Abs. 1) ist die nach Abs. 2 ermittelte Summe der Steigerungspunkte zu vermindern. Das Ausmaß der Verminderung beträgt für je zwölf Monate der früheren Inanspruchnahme drei Steigerungspunkte. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Verminderung für jeden Restmonat ein Zwölftel von drei Steigerungspunkten. Abs. 2 letzter Satz ist anzuwenden. Das Höchstausmaß der Verminderung beträgt 15% der nach Abs. 2 ermittelten Summe der Steigerungspunkte, höchstens jedoch 10,5 Steigerungspunkte. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(5) Kommt Abs. 3 zur Anwendung, so darf der Steigerungsbetrag 60% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen, es sei denn, daß der Steigerungsbetrag ohne Berücksichtigung der Monate gemäß Abs. 3 höher ist. In diesem Fall gebührt der Steigerungsbetrag ohne Berücksichtigung der Monate gemäß Abs. 3.
 (6) Der Steigerungsbetrag darf 80% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen.
 (7) Bei Anwendung des Abs. 4 ist, wenn zum Zeitpunkt der Inanspruchnahme der Leistung bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat, der Stichtag dieser Pension heranzuziehen.
 
@@ -2063,10 +2061,10 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 142. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 116a oder § 116b handelt.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40011963","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
+<!-- {"label":"§ 143","id":"NOR40012021","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
-§ 143. (1) Wird in den Fällen des § 130 Abs. 2, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist. Das gleiche gilt in den Fällen des § 131b Abs. 9.
+§ 143. (1) Wird in den Fällen des § 131b Abs. 9, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist.
 (2) In den Fällen der §§ 131 und 131a, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 130 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
 (3) Der Prozentsatz des Steigerungsbetrages der Pension, von der die Teilpension berechnet wurde, ist
 - 1. für je zwölf Kalendermonate des Bezuges der Teilpension
@@ -2079,14 +2077,10 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 (6) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 5 der zum auf die Vollendung des 65. Lebensjahres bei männlichen Versicherten, auf die Vollendung des 60. Lebensjahres bei weiblichen Versicherten folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen.
 
 ## § 143a
-<!-- {"label":"§ 143a","id":"NOR12098639","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
+<!-- {"label":"§ 143a","id":"NOR40012022","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
-§ 143a. (1) Anspruch auf die erhöhte Alterspenion hat der (die) Versicherte, der (die) die Alterspension gemäß § 130 Abs. 1 erst nach Erreichung des Anfallsalters in Anspruch nimmt, wenn er (sie) die Wartezeit (§ 120) nach den am Stichtag der erhöhten Alterspension in Geltung gestandenen Rechtsvorschriften erfüllt hat und vor diesem Zeitpunkt nicht bereits ein bescheidmäßig zuerkannter Anspruch auf Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen des Versicherungsfalles des Todes besteht bzw. bestanden hat. Die Erhöhung beträgt für je weitere zwölf Versicherungsmonate des Pensionsaufschubes
-vom 61. bis zum 65. Lebensjahr 2 v. H.,
-vom 66. bis zum 70. Lebensjahr 3 v. H.,
-vom 71. Lebensjahr an 5 v. H.
-der Alterspension gemäß § 130 Abs. 1, die nach den am Stichtag der erhöhten Alterspension in Geltung gestandenen Rechtsvorschriften mit Beginn des Pensionsaufschubes gebührt hätte.
+§ 143a. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 130 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 120) zum Steigerungsbetrag nach § 139 eine Erhöhung um 4% der Gesamtbemessungsgrundlage (§ 125). Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 4%. Der Prozentsatz ist auf drei Dezimalstellen zu runden. § 139 Abs. 6 ist so anzuwenden, dass sich der Prozentsatz von 80 für je sechs volle Monate der späteren Inanspruchnahme der Alterspension um 1 bis zum Höchstausmaß von 90 erhöht.
 (2) Für die Berechnung der Alterspension gemäß § 139 sind auch die nach der Erreichung des Anfallsalters erworbenen Versicherungszeiten heranzuziehen.
 
 ## § 144
@@ -2097,7 +2091,7 @@ der Alterspension gemäß § 130 Abs. 1, die nach den am Stichtag der erhöhten 
 (2) Der Kinderzuschuß beträgt 300 S monatlich.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40012027","since":"2000-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 145","id":"NOR40012028","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 145. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -2248,24 +2242,32 @@ Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 2 959 S
 Anm. 2: für 2000: 2 007 S)
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40003614","since":"2000-01-01","amended_by":"BGBl. I Nr. 1/2000"} -->
+<!-- {"label":"§ 150","id":"NOR40012032","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 11 859 S,
-  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 8 312 S,
-- b) für Pensionsberechtigte auf Witwen(Witwer)pension 8 312 S,
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 11 859 S (Anm. 1),
+  - bb) wenn die Voraussetzungen nach
+  - aa) nicht zutreffen 8 312 S (Anm. 2),
+- b) für Pensionsberechtigte auf Witwen(Witwer)pension 8 312 S (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
-  - aa) bis zur Vollendung des 24. Lebensjahres 3 104 S,
-falls beide Elternteile verstorben sind 4 661 S,
-  - bb) nach Vollendung des 24. Lebensjahres 5 516 S,
-falls beide Elternteile verstorben sind 8 312 S.
-Der Richtsatz nach lit. a erhöht sich um 885 S für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
-(2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge.
+  - aa) bis zur Vollendung des 24. Lebensjahres 3 104 S (Anm. 3),
+falls beide Elternteile verstorben sind 4 661 S (Anm. 4),
+  - bb) nach Vollendung des 24. Lebensjahres 5 516 S (Anm. 5),
+falls beide Elternteile verstorben sind 8 312 S (Anm. 2).
+Der Richtsatz nach lit. a erhöht sich um 885 S (Anm. 6) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+(2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge. Ist die Erhöhung auf Grund der Anpassung mit dem Anpassungsfaktor niedriger als die Erhöhung der Verbraucherpreise nach § 156a Abs. 2, so ist die Erhöhung der Richtsätze auf Grund der Erhöhung der Verbraucherpreise nach § 156a Abs. 2 vorzunehmen.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch Z 68 BGBl. Nr. 412/1996)
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 12 037 S
+Anm. 2: für 2001: 8 437 S
+Anm. 3: für 2001: 3 151 S
+Anm. 4: für 2001: 4 731 S
+Anm. 5: für 2001: 5 599 S
+Anm. 6: für 2001: 898 S)
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR12098648","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
@@ -2325,6 +2327,13 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Eine Beteiligung des Bundes am Aufwand der ausgezahlten Ausgleichszulagen richtet sich nach dem jeweiligen Finanzausgleichsgesetz.
 (3) Das Land hat die von ihm ersetzten Beträge an Ausgleichszulagen auf die Träger der Sozialhilfe des Landes in dem Verhältnis aufzuteilen, das sich aus den Betragssummen an Ausgleichszulage ergibt, die im jeweiligen Jahr an jene Empfänger der Ausgleichszulage überwiesen wurden, die in den verbandsangehörigen Gemeinden ihren ständigen Wohnsitz hatten.
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
+
+## § 156a
+<!-- {"label":"§ 156a","id":"NOR40012033","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+
+**Wertausgleich**
+§ 156a. (1) Zur Wertsicherung der Pensionen kann PensionsbezieherInnen ohne Anspruch auf Ausgleichszulage, die ihren gewöhnlichen Aufenthalt im Inland haben, ein Wertausgleich gewährt werden, wenn die Erhöhung der Pensionen auf Grund der Anpassung mit dem Anpassungsfaktor die Erhöhung der Verbraucherpreise nach § 299a Abs. 2 ASVG nicht erreicht. Der Wertausgleich ist eine Einmalzahlung zur Pension aus der Pensionsversicherung.
+(2) Der Aufwand für den Wertausgleich ist vom Bund zu tragen.
 
 ## § 157
 <!-- {"label":"§ 157","id":"NOR12098654","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -3677,7 +3686,7 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 - 2. rückwirkend mit 1. September 1996 § 266 Abs. 21 in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996.
 
 ## § 269
-<!-- {"label":"§ 269","id":"NOR12116089","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 269","id":"NOR40015885","since":"2000-10-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Schlußbestimmungen zu Art. II des 2. Sozialrechts-Änderungsgesetzes 1996, BGBl. Nr. 764**
 § 269. (1) Es treten in Kraft:
