@@ -266,9 +266,9 @@ angegebene Zeitpunkt.
 (2) Eine Förderung der Allgemeinheit liegt nur vor, wenn die Tätigkeit dem Gemeinwohl auf geistigem, kulturellem, sittlichem oder materiellem Gebiet nützt. Dies gilt insbesondere für die Förderung der Kunst und Wissenschaft, der Gesundheitspflege, der Kinder-, Jugend- und Familienfürsorge, der Fürsorge für alte, kranke oder mit körperlichen Gebrechen behaftete Personen, des Körpersports, des Volkswohnungswesens, der Schulbildung, der Erziehung, der Volksbildung, der Berufsausbildung, der Denkmalpflege, des Natur-, Tier- und Höhlenschutzes, der Heimatkunde, der Heimatpflege und der Bekämpfung von Elementarschäden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12043807","since":"1962-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR12050420","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
-§36. (1) Ein Personenkreis ist nicht als Allgemeinheit aufzufassen, wenn er durch ein engeres Band, wie Zugehörigkeit zu einer Familie, zu einem Familienverband oder zu einem Verein mit geschlossener Mitgliederzahl, durch Anstellung an einer bestimmten Anstalt und dergleichen fest abgeschlossen ist oder wenn infolge seiner Abgrenzung nach örtlichen, beruflichen oder sonstigen Merkmalen die Zahl der in Betracht kommenden Personen dauernd nur klein sein kann. Die Vorschriften über die Abgabenbegünstigung gemeinnütziger Bauvereinigungen bleiben unberührt.
+§ 36. (1) Ein Personenkreis ist nicht als Allgemeinheit aufzufassen, wenn er durch ein engeres Band, wie Zugehörigkeit zu einer Familie, zu einem Familienverband oder zu einem Verein mit geschlossener Mitgliederzahl, durch Anstellung an einer bestimmten Anstalt und dergleichen fest abgeschlossen ist oder wenn infolge seiner Abgrenzung nach örtlichen, beruflichen oder sonstigen Merkmalen die Zahl der in Betracht kommenden Personen dauernd nur klein sein kann.
 (2) Der Umstand, daß die Erträge eines Unternehmens einer Gebietskörperschaft zufließen, bedeutet für sich allein noch keine unmittelbare Förderung der Allgemeinheit.
 
 ## § 37
@@ -402,14 +402,14 @@ A. Abgabenbehörden.
 §52. Unbeschadet anderer gesetzlicher Anordnungen sind für die sachliche Zuständigkeit und für den Amtsbereich der Abgabenbehörden des Bundes die Vorschriften des Abgabenverwaltungsorganisationsgesetzes, BGBl. Nr.18/1975, maßgeblich.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12043699","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 53","id":"NOR12050421","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
 - 3. Örtliche Zuständigkeit.
   - a) Behörden erster Instanz.
 §53. (1) Für die Feststellung der Einheitswerte (§186) ist örtlich zuständig:
 - a) bei zum land- und forstwirtschaftlichen Vermögen gehörenden Betrieben, bei Grundstücken und Betriebsgrundstücken sowie bei Gewerbeberechtigungen, die nicht zu einem gewerblichen Betrieb gehören, das Finanzamt, in dessen Bereich die wirtschaftliche Einheit (Untereinheit) gelegen ist (Lagefinanzamt). Erstreckt sich diese auf den Amtsbereich mehrerer Finanzämter, so ist das Finanzamt zuständig, in dessen Bereich der wertvollste Teil der wirtschaftlichen Einheit (Untereinheit) gelegen ist;
 - b) bei gewerblichen Betrieben und bei Gewerbeberechtigungen, die zu einem gewerblichen Betrieb gehören, das Finanzamt, in dessen Bereich sich die Geschäftsleitung des Betriebes befindet (Betriebsfinanzamt). Ist diese im Ausland, so gilt als Betriebsfinanzamt jenes Finanzamt, in dessen Bereich sich die wirtschaftlich bedeutendste inländische Betriebsstätte des ausländischen Betriebes befindet;
-- c) bei freien Berufen das Finanzamt, in dessen Bereich die Berufstätigkeit vorwiegend ausgeübt wird.
+- c) bei freien Berufen das Finanzamt, von dessen Bereich aus die Berufstätigkeit vorwiegend ausgeübt wird.
 (2) Für die im §189 vorgesehene Feststellung des gemeinen Wertes ist das für die Erhebung der Körperschaftsteuer der betreffenden juristischen Person berufene Finanzamt (§58) örtlich zuständig.
 
 ## § 54
@@ -422,13 +422,12 @@ A. Abgabenbehörden.
 (2) Für die einheitlichen und gesonderten Feststellungen der Einkünfte aus Vermietung und Verpachtung unbeweglichen Vermögens (§188 Abs.1 lit.d) ist das Lagefinanzamt (§53 Abs.1 lit.a) örtlich zuständig.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12043724","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
+<!-- {"label":"§ 55","id":"NOR12050422","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
 §55. (1) Für die Erhebung der Abgaben vom Einkommen und Vermögen natürlicher Personen, die im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben (unbeschränkt Steuerpflichtige), ist unbeschadet der Bestimmungen der §§57 und 59 das Wohnsitzfinanzamt (Abs.2) örtlich zuständig, soweit nicht nach Abs.3, 4, 5 oder 6 ein anderes Finanzamt zuständig ist.
 (2) Wohnsitzfinanzamt ist jenes Finanzamt, in dessen Bereich der Abgabepflichtige einen Wohnsitz oder in Ermangelung eines Wohnsitzes seinen gewöhnlichen Aufenthalt (§26) hat. Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter gilt als Wohnsitzfinanzamt jenes, in dessen Bereich sich der Abgabepflichtige vorwiegend aufhält.
-(3) Unterhält eine natürliche Person in einer Gemeinde, die sich über die Amtsbereiche mehrerer Finanzämter, darunter auch den des Wohnsitzfinanzamtes der natürlichen Person, erstreckt, außerhalb des Bereiches des Wohnsitzfinanzamtes als Einzelunternehmer nur einen Betrieb (Land- und Forstwirtschaft oder Gewerbebetrieb oder selbständige Arbeit), so ist, falls ansonsten eine gesonderte Feststellung gemäß §187 vorzunehmen wäre, für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person jenes Finanzamt örtlich zuständig, das nach §54 Abs.1 eine solche gesonderte Feststellung vorzunehmen hätte.
-Dies gilt auch dann, wenn der Abgabepflichtige zugleich als Mitunternehmer an einer oder mehreren Personenvereinigungen ohne eigene Rechtspersönlichkeit beteiligt ist.
-(4) Ist eine natürliche Person als Mitunternehmer nur an einer Personenvereinigung ohne eigene Rechtspersönlichkeit beteiligt und hat diese ihre Geschäftsleitung in einer Gemeinde, die sich über die Amtsbereiche mehrerer Finanzämter, darunter auch den des Wohnsitzfinanzamtes der natürlichen Person, erstreckt, so ist das für die Feststellung der gemeinschaftlichen Einkünfte der Personenvereinigung zuständige Finanzamt (§54 Abs.1) auch für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person zuständig.
+(3) Unterhält eine natürliche Person in einer Gemeinde, die sich über die Amtsbereiche mehrerer Finanzämter, darunter auch den des Wohnsitzfinanzamtes der natürlichen Person, erstreckt, als Einzelunternehmer nur einen Betrieb (Land- und Forstwirtschaft, Gewerbebetrieb oder selbständige Arbeit), so ist, falls ansonsten eine gesonderte Feststellung gemäß §187 vorzunehmen wäre, für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person jenes Finanzamt örtlich zuständig, das nach §54 Abs.1 eine solche gesonderte Feststellung vorzunehmen hätte.
+(4) Ist eine natürliche Person als Mitunternehmer nur an einer Personenvereinigung ohne eigene Rechtspersönlichkeit beteiligt und hat diese ihre Geschäftsleitung in einer Gemeinde, die sich über die Amtsbereiche mehrerer Finanzämter, darunter auch den des Wohnsitzfinanzamtes der natürlichen Person, erstreckt, so ist das für die Feststellung der gemeinschaftlichen Einkünfte der Personenvereinigung zuständige Finanzamt (§54 Abs.1) auch für die Erhebung der Abgaben vom Einkommen und Vermögen der natürlichen Person zuständig. Dies gilt nicht, wenn die natürliche Person in dieser Gemeinde als Einzelunternehmer zumindest einen Betrieb (Land- und Forstwirtschaft, Gewerbebetrieb oder selbständige Arbeit) unterhält, für den bei Vorliegen aller Voraussetzungen eine gesonderte Feststellung gemäß §187 in Betracht käme.
 (5) Die Zuständigkeitsbestimmungen der Abs.3 und 4 gelten für die Erhebung der Vermögensteuer von zusammen zu veranlagenden Personen auch dann, wenn nur eine dieser Personen einen Betrieb unterhält oder wenn nur eine der zusammen zu veranlagenden Personen als Mitunternehmer an einer Personenvereinigung ohne eigene Rechtspersönlichkeit beteiligt ist, ohne daß eine andere der zusammen zu veranlagenden Personen einen Betrieb unterhält.
 (6) Wäre auf Grund der vorstehenden Bestimmungen für die Erhebung der Vermögensteuer von zusammen zu veranlagenden Personen nicht bloß ein Finanzamt örtlich zuständig, so ist von diesen mehreren Finanzämtern jenes zuständig, das erstmals vom Vorhandensein steuerpflichtigen Vermögens Kenntnis erlangt hat.
 
@@ -533,9 +532,9 @@ Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sin
 §72. Die Geltendmachung abgabenrechtlicher Haftungen obliegt den Abgabenbehörden, die für die Einhebung der den Gegenstand der Haftung bildenden Abgabe örtlich zuständig sind.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12043846","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 73","id":"NOR12050423","since":"1989-12-30"} -->
 
-§73. Die Zuständigkeit eines Finanzamtes für die Erhebung der Abgaben vom Einkommen, Vermögen und Umsatz und der Gewerbesteuer endet mit dem Zeitpunkt, in dem ein anderes Finanzamt von den seine Zuständigkeit begründenden Voraussetzungen Kenntnis erlangt. Vom Übergang der Zuständigkeit ist der Abgabepflichtige in Kenntnis zu setzen; eine solche Verständigung ist in Lohnsteuerangelegenheiten gegenüber dem Arbeitnehmer nur erforderlich, wenn ein über sein Anbringen durchzuführendes oder gegen ihn gerichtetes Lohnsteuerverfahren beim Übergang der Zuständigkeit noch nicht rechtskräftig abgeschlossen ist. Solange eine vorgesehene Verständigung nicht ergangen ist, können Anbringen auch noch bei der bisher zuständig gewesenen Abgabenbehörde eingebracht werden.
+§73. Die Zuständigkeit eines Finanzamtes für die Erhebung von Abgaben endet, abgesehen von den Fällen des §71, mit dem Zeitpunkt, in dem ein anderes Finanzamt von den seine Zuständigkeit begründenden Voraussetzungen Kenntnis erlangt. Vom Übergang der Zuständigkeit ist der Abgabepflichtige in Kenntnis zu setzen; eine solche Verständigung ist in Lohnsteuerangelegenheiten gegenüber dem Arbeitnehmer nur erforderlich, wenn ein über sein Anbringen durchzuführendes oder gegen ihn gerichtetes Lohnsteuerverfahren beim Übergang der Zuständigkeit noch nicht rechtskräftig abgeschlossen ist. Solange eine vorgesehene Verständigung nicht ergangen ist, können Anbringen auch noch bei der bisher zuständig gewesenen Abgabenbehörde eingebracht werden.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12043847","since":"1962-01-01"} -->
@@ -646,7 +645,7 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 § 86. Anbringen, die nicht unter § 85 Abs. 1 fallen, können mündlich vorgebracht werden, soweit nicht die Wichtigkeit oder der Umfang des Anbringens Schriftlichkeit erfordert, in welchem Fall § 85 Abs. 3 mit Ausnahme von lit. a und b sinngemäß anzuwenden ist.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12043860","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 87","id":"NOR12050426","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
 **B. Niederschriften.**
 §87. (1) In den Fällen der unmittelbaren oder sinngemäßen Anwendung des §85 Abs.3 ist das Anbringen, soweit nicht in Abgabenvorschriften anderes bestimmt ist, seinem wesentlichen Inhalt nach in einer Niederschrift festzuhalten.
@@ -657,7 +656,7 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 - c) die eigenhändige Unterschrift des die Amtshandlung leitenden Organs.
 (4) Jede Niederschrift ist den vernommenen oder sonst beigezogenen Personen vorzulegen und von ihnen durch Beisetzung ihrer eigenhändigen Unterschrift zu bestätigen. Kann eine Person nicht oder nur mittels Handzeichen unterfertigen, hat sie die Unterfertigung verweigert oder sich vor Abschluß der Niederschrift oder des ihre Aussage enthaltenden Teiles der Niederschrift entfernt, so ist unter Angabe des Grundes, aus dem die Unterfertigung nicht erfolgte, die Richtigkeit der schriftlichen Wiedergabe von dem die Amtshandlung leitenden Organ ausdrücklich zu bestätigen.
 (5) In der Niederschrift darf nichts Erhebliches ausgelöscht, hinzugefügt oder verändert werden. Durchstrichene Stellen sollen noch lesbar bleiben. Erhebliche Zusätze oder Einwendungen des Vernommenen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Niederschrift sind in einen Nachtrag aufzunehmen und abgesondert zu bestätigen.
-(6) Die Niederschrift kann, wenn kein Einwand erhoben wird, auch in Kurzschrift abgefaßt werden; sie ist nachträglich in Vollschrift zu übertragen.
+(6) Die Behörde kann sich für die Abfassung der Niederschrift eines Schallträgers bedienen oder die Niederschrift in Kurzschrift abfassen, wenn weder von der vernommenen noch von einer sonst beigezogenen Person dagegen Einwand erhoben wird. Die Schallträgeraufnahme und die in Kurzschrift abgefaßte Niederschrift sind nachträglich in Vollschrift zu übertragen. Die vernommene oder sonst beigezogene Person kann spätestens bei Beendigung der betreffenden Amtshandlung die Zustellung einer Abschrift der Niederschrift, zu deren Abfassung sich die Behörde eines Schallträgers bedient hat, beantragen und innerhalb von zwei Wochen ab Zustellung Einwendungen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Übertragung der Schallträgeraufnahme erheben. Wird eine solche Zustellung beantragt, so darf die Schallträgeraufnahme frühestens einen Monat nach Ablauf der Frist zur Erhebung von Einwendungen gelöscht werden; ansonsten darf sie frühestens einen Monat nach erfolgter Übertragung gelöscht werden.
 (7) Von der gemäß Abs.1 aufgenommenen Niederschrift ist der Partei, von der gemäß Abs.2 aufgenommenen Niederschrift der vernommenen Person über Verlangen eine Abschrift auszufolgen.
 
 ## § 88
@@ -909,9 +908,11 @@ gehabt haben, verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen u
 (7) Werden eine oder mehrere Grenzen des Abs. 1 erstmalig, und zwar um nicht mehr als 15 v. H., überschritten, so wird die Verpflichtung nach Abs. 1 nur dann wirksam, wenn im nächstfolgenden Feststellungs- oder Abgabenbescheid die betreffende Grenze abermals überschritten wird; in diesem Fall sind die Bestimmungen des Abs. 6, soweit sie sich auf eine Verpflichtung zur Buchführung nach Abs. 1 beziehen, sinngemäß anzuwenden.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12043899","since":"1962-01-01"} -->
+<!-- {"label":"§ 126","id":"NOR12050427","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
-§126. Die Abgabepflichtigen und die zur Einbehaltung und Abfuhr von Abgaben verpflichteten Personen haben jene Aufzeichnungen zu führen, die nach Maßgabe der einzelnen Abgabenvorschriften zur Erfassung der abgabepflichtigen Tatbestände dienen.
+§ 126. (1) Die Abgabepflichtigen und die zur Einbehaltung und Abfuhr von Abgaben verpflichteten Personen haben jene Aufzeichnungen zu führen, die nach Maßgabe der einzelnen Abgabenvorschriften zur Erfassung der abgabepflichtigen Tatbestände dienen.
+(2) Insbesondere haben Abgabepflichtige, soweit sie weder nach §§ 124 oder 125 zur Führung von Büchern verpflichtet sind, noch ohne gesetzliche Verpflichtung Bücher führen und soweit Abgabenvorschriften nicht anderes bestimmen, für Zwecke der Erhebung der Abgaben vom Einkommen und Ertrag ihre Betriebseinnahmen und Betriebsausgaben aufzuzeichnen und zum Ende eines jeden Jahres zusammenzurechnen.
+(3) Abs. 2 gilt sinngemäß für die Ermittlung der Einkünfte aus Vermietung und Verpachtung und der sonstigen Einkünfte.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12043900","since":"1962-01-01"} -->
@@ -936,34 +937,17 @@ gehabt haben, verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen u
 (3) Die Eintragungen sind in richtiger zeitlicher Reihenfolge vorzunehmen; die Beträge sind monatlich und jährlich zusammenzurechnen. Die Eintragungen sind innerhalb einer Woche, gerechnet von dem Tag an, an dem die Ware erworben wurde, vorzunehmen. Eintragungspflichtige Angaben, die zu diesem Zeitpunkt noch nicht bekannt sind, sind am Tag des Bekanntwerdens nachträglich einzutragen. Gleichzeitig mit der Eintragung ist auf dem Beleg, wenn ein solcher erteilt worden ist, die fortlaufende Nummer unter der die Ware im Wareneingangsbuch eingetragen ist, zu vermerken.
 (4) Das Finanzamt kann unter Abweichung von den Bestimmungen des §127 und der Abs.1 bis 3 für einzelne Fälle Erleichterungen bewilligen, wenn die übrigen Bücher und Aufzeichnungen des gewerblichen Unternehmens die Gewähr für eine leichte Überprüfbarkeit des Wareneinganges bieten.
 
-## § 129
-<!-- {"label":"§ 129","id":"NOR12043902","since":"1981-12-31"} -->
-
-§129. (1) Gewerbliche Unternehmer, die an andere gewerbliche Unternehmer Waren zur gewerblichen Weiterveräußerung liefern (Großhändler), sind verpflichtet, für steuerliche Zwecke spätestens bei Lieferung der Ware, wenn eine Sammelrechnung ausgestellt wird, spätestens bei deren Ausstellung den Warenausgang aufzuzeichnen (Abs.2 und 3) und über jeden aufzuzeichnenden Warenposten einen Beleg (Abs.4) zu erteilen.
-(2) Waren, die ein Großhändler an einen anderen gewerblichen Unternehmer zur gewerblichen Weiterveräußerung liefert, müssen - gleichgiltig, (Anm.: richtig: gleichgültig,) ob die Waren beim Erwerber unverändert bleiben, bearbeitet oder verarbeitet werden, ob der Erwerber Eigentümer wird oder nicht, oder ob er die Waren auf eigene oder auf fremde Rechnung erwirbt - dann als Warenausgänge verbucht werden wenn die Lieferung erfolgt:
-- a) auf Ziel, Kredit, Abrechnung oder Gegenrechnung, durch Tausch oder unentgeltlich oder
-- b) gegen Barzahlung, wenn der Großhändler
-  - 1. dem Erwerber einen Preisnachlaß gewährt oder einen Preis festsetzt, der niedriger ist als der Preis für Letztverbraucher, oder
-  - 2. die Ware dem Erwerber in dessen Betrieb überbringt oder übersendet. Der Überbringung oder Übersendung in den Betrieb des Erwerbers ist gleichzuhalten, wenn der Großhändler die Ware aus seinem Betrieb hinausbringt oder hinaussendet und der Erwerber die Ware außerhalb seiner Betriebsstätte vom Großhändler erwirbt.
-(3) Bei der Verbuchung des Warenausganges sind für jeden Posten der im Abs.2 bezeichneten Waren die folgenden Angaben zu machen:
-- a) Tag, an dem der Großhändler den Warenposten an den Erwerber liefert;
-- b) Name (Firma) und Anschrift des Erwerbers;
-- c) handelsübliche Bezeichnung des Warenpostens;
-- d) Preis des Warenpostens.
-(4) Der Großhändler hat über jeden Warenposten, der als Warenausgang zu verbuchen ist, dem Erwerber einen Beleg zu erteilen. Der Beleg muß die im Abs.3 bezeichneten Angaben, den Namen (die Firma) und die Anschrift des Großhändlers enthalten.
-(5) Das Finanzamt kann unter Abweichung von den Abs.1 bis 4 für einzelne Fälle insoweit Erleichterungen bewilligen, als dadurch die leichte Überprüfung des Warenausganges nicht ausgeschlossen wird.
-
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12043903","since":"1962-01-01"} -->
 
 § 130. Sonstige Buchführungs- und Aufzeichnungspflichten werden durch die Bestimmungen der §§ 127 bis 129 nicht berührt.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12043904","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 131","id":"NOR12050429","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
 §131. (1) Unbeschadet anderer gesetzlicher Anordnungen sind Bücher, die gemäß den §§124 oder 125 zu führen sind oder ohne gesetzliche Verpflichtung geführt werden, und Aufzeichnungen der in den §§126 bis 130 bezeichneten Art im Inland zu führen. Eine danach gegebene Verpflichtung zur Führung von Büchern oder Aufzeichnungen im Inland entfällt hinsichtlich jener Vorgänge, die einem im Ausland gelegenen Betrieb oder einer im Ausland gelegenen Betriebsstätte zuzuordnen sind, wenn hierüber im Ausland entsprechende Bücher oder Aufzeichnungen geführt werden und durch allenfalls notwendige Anpassungsmaßnahmen die Einhaltung der für die Erhebung von Abgaben bedeutsamen Vorschriften gewährleistet ist; soweit eine Verpflichtung zur Einsichtgewährung besteht, sind derartige Bücher oder Aufzeichnungen über Verlangen der Abgabenbehörde innerhalb angemessen festzusetzender Frist in das Inland zu bringen. Falls dies nach dem Recht des Staates, in dem diese Bücher oder Aufzeichnungen geführt werden, nicht zulässig ist, genügt die Beibringung urschriftgetreuer Wiedergaben. Bücher oder Aufzeichnungen brauchen ferner insoweit nicht im Inland geführt zu werden, als das für die Erhebung der Umsatzsteuer zuständige Finanzamt für den Einzelfall über Antrag die Führung im Ausland bewilligt hat. Die Bewilligung darf sich nur auf solche Bücher oder Aufzeichnungen erstrecken, die im Anschluß an im Inland geführte Grundaufzeichnungen geführt werden. Dabei muß gewährleistet sein, daß die Erforschung der für die Erhebung der Abgaben wesentlichen tatsächlichen und rechtlichen Verhältnisse ohne Erschwernisse möglich ist. Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnungen sowie für die ohne gesetzliche Verpflichtung geführten Bücher gelten insbesondere die folgenden Vorschriften:
 - 1. Sie sollen in einer lebenden Sprache und mit den Schriftzeichen einer solchen geführt werden. Soweit Bücher und Aufzeichnungen nicht in einer für den Abgabepflichtigen im Abgabenverfahren zugelassenen Amtssprache geführt werden, hat der Abgabepflichtige auf Verlangen der Abgabenbehörde eine beglaubigte Übersetzung der vorgelegten Kontoauszüge, Bilanzabschriften oder Belege beizubringen. Soweit es für die Durchführung einer abgabenbehördlichen Prüfung (§§147 bis 153) erforderlich ist, hat der Abgabepflichtige auf seine Kosten für die Übersetzung der eingesehenen Bücher und Aufzeichnungen in eine für ihn zugelassene Amtssprache Sorge zu tragen; hiebei genügt die Beistellung eines geeigneten Dolmetschers.
-- 2. Die Eintragungen sollen der Zeitfolge nach geordnet, vollständig, richtig und zeitgerecht vorgenommen werden. Kasseneinnahmen und -ausgaben sollen mindestens täglich aufgezeichnet werden.
+- 2. Die Eintragungen sollen der Zeitfolge nach geordnet, vollständig, richtig und zeitgerecht vorgenommen werden. Die Vornahme von Eintragungen für einen Kalendermonat in die für Zwecke der Erhebung der Abgaben vom Umsatz, Einkommen und Ertrag, ausgenommen Abzugssteuern, zu führenden Bücher und Aufzeichnungen ist zeitgerecht, wenn sie spätestens einen Monat und zehn Tage nach Ablauf des Kalendermonats erfolgt. An die Stelle des Kalendermonats tritt das Kalendervierteljahr, wenn dieses auf Grund umsatzsteuerrechtlicher Vorschriften für den Abgabenpflichtigen Voranmeldungszeitraum ist. Soweit nach §§124 oder 125 eine Verpflichtung zur Führung von Büchern besteht oder soweit ohne gesetzliche Verpflichtung Bücher geführt werden, sollen Bareingänge und Barausgänge, in allen übrigen Fällen die Bareinnahmen und Barausgaben täglich in geeigneter Weise festgehalten werden.
 - 3. Die Bezeichnung der Konten und Bücher soll erkennen lassen, welche Geschäftsvorgänge auf diesen Konten (in diesen Büchern) verzeichnet werden. Konten, die den Verkehr mit Geschäftsfreunden verzeichnen, sollen die Namen und Anschriften der Geschäftsfreunde ausweisen.
 - 4. Soweit Bücher oder Aufzeichnungen gebunden geführt werden, sollen sie nach Maßgabe der Eintragungen Blatt für Blatt oder Seite für Seite mit fortlaufenden Zahlen versehen sein. Werden Bücher oder Aufzeichnungen auf losen Blättern geführt, so sollen diese in einem laufend geführten Verzeichnis (Kontenregister) festgehalten werden.
 - 5. Die zu Büchern oder Aufzeichnungen gehörigen Belege sollen derart geordnet aufbewahrt werden, daß die Überprüfung der Eintragungen jederzeit möglich ist.
@@ -977,45 +961,6 @@ gehabt haben, verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen u
 §132. (1) Bücher und Aufzeichnungen sowie die zu den Büchern und Aufzeichnungen gehörigen Belege und, soweit sie für die Abgabenerhebung von Bedeutung sind, auch die Geschäftspapiere und die sonstigen Unterlagen sollen durch sieben Jahre aufbewahrt werden. Die Frist läuft vom Schluß des Kalenderjahres, für das die letzte Eintragung in die Bücher (Aufzeichnungen) vorgenommen worden ist.
 (2) Hinsichtlich der in Abs.1 genannten Belege, Geschäftspapiere und sonstigen Unterlagen kann die Aufbewahrung auf Datenträgern geschehen, wenn die vollständige, geordnete, inhaltsgleiche und urschriftgetreue Wiedergabe bis zum Ablauf der gesetzlichen Aufbewahrungsfrist jederzeit gewährleistet ist. Soweit solche Unterlagen nur auf Datenträgern vorliegen, entfällt das Erfordernis der urschriftgetreuen Wiedergabe.
 (3) Wer Aufbewahrungen in Form des Abs.2 vorgenommen hat, muß, soweit er zur Einsichtgewährung verpflichtet ist, auf seine Kosten innerhalb angemessener Frist diejenigen Hilfsmittel zur Verfügung stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare, dauerhafte Wiedergaben beibringen.
-
-## § 132a
-<!-- {"label":"§ 132a","id":"NOR12043906","since":"1987-01-01"} -->
-
-§ 132a. (1) Unternehmer (§ 2 Abs. 1 des Umsatzsteuergesetzes 1972, BGBl. Nr. 223) haben unbeschadet anderer gesetzlicher Vorschriften einen Beleg zu erteilen über
-- 1. ihre Lieferungen und sonstigen Leistungen im Sinne des § 1 Abs. 1 Z 1 des Umsatzsteuergesetzes 1972 dem Leistungsempfänger oder einem an dessen Stelle die Gegenleistung ganz oder teilweise erbringenden Dritten,
-- 2. empfangene Bargeldzahlungen für Lieferungen und sonstige Leistungen im Sinne des § 1 Abs. 1 Z 1 des Umsatzsteuergesetzes 1972 dem die Bargeldzahlung Leistenden; als Bargeldzahlung gilt auch die Hingabe von Barschecks sowie vom Unternehmer ausgegebener und von ihm an Geldes Statt angenommener Gutscheine, Bons, Geschenkmünzen und dergleichen.
-Diese Verpflichtung kann im Falle einer Organschaft (§ 2 Abs. 2 Z 2 des Umsatzsteuergesetzes 1972) auch von der Organgesellschaft, im Falle einer Unternehmereinheit im Sinne des Umsatzsteuerrechtes auch von einer der in der Unternehmereinheit zusammengeschlossenen Personengesellschaften (Personengemeinschaften) erfüllt werden.
-Wurden für eine Lieferung oder sonstige Leistung vor Ablauf der Frist des Abs. 9 über die gesamte Gegenleistung bereits Belege nach Z 1 oder Z 2 erteilt, so kann die Erteilung eines weiteren Beleges entfallen.
-(2) Die Verpflichtung nach Abs. 1 Z 1 entfällt, wenn
-- 1. der zivilrechtliche Preis des Gegenstandes der Lieferung oder sonstigen Leistung,
-- 2. beim Tausch, tauschähnlichen Umsatz oder bei Hingabe an Zahlungs Statt der gemeine Wert (§ 10 des Bewertungsgesetzes 1955, BGBl. Nr. 148) der Gegenleistung,
-- 3. bei Dauerschuldverhältnissen der zivilrechtliche Preis für die im vereinbarten Entgeltsentrichtungszeitraum zu erbringenden Lieferungen oder sonstigen Leistungen
-den Betrag von 500 S nicht übersteigt. Diese Betragsgrenze darf nicht dadurch umgangen werden, daß eine einheitliche Leistung geteilt oder eine Leistung auf Grund eines Dauerschuldverhältnisses in kürzeren als den für die Entgeltsentrichtung vereinbarten Zeiträumen abgerechnet wird. Zu den einheitlichen Leistungen zählen insbesondere die Lieferung einer Gesamtsache, einer Sacheinheit oder einer zusammengesetzten Sache; eine Lieferung gleichartiger Sachen, die nach Zahl, Maß oder Gewicht bezeichnet werden, gilt nicht als einheitliche Leistung im Sinne dieser Bestimmung.
-Die Verpflichtung nach Abs. 1 Z 2 entfällt, wenn die Bargeldzahlung den Betrag von 500 S nicht übersteigt. Diese Betragsgrenze darf nicht dadurch umgangen werden, daß die Entgegennahme eines Betrages wie die Entgegennahme von Teilbeträgen behandelt wird.
-Beträge in fremder Währung sind unter sinngemäßer Anwendung des § 4 Abs. 8 des Umsatzsteuergesetzes 1972, im Falle des Abs. 5 zweiter Satz jedoch bezogen auf den Tag der Anboterstellung, umzurechnen.
-(3) Die Verpflichtung nach Abs. 1 entfällt ferner
-- 1. wenn dem die Lieferung oder sonstige Leistung erbringenden Unternehmer eine Gutschrift (Abs. 5 und 6) vom Leistungsempfänger erteilt wird;
-- 2. für Umsätze, die von Haus zu Haus oder auf öffentlichen Wegen, Straßen, Plätzen oder anderen öffentlichen Orten, jedoch nicht in oder nicht in Verbindung mit fest umschlossenen Räumlichkeiten ausgeführt werden;
-- 3. für Umsätze von inländischen amtlichen Wertzeichen, Umsätze und die Vermittlung der Umsätze von gesetzlichen Zahlungsmitteln, Umsätze im Einlagengeschäft, Umsätze im Zahlungs- und Überweisungsverkehr und sonstige Leistungen im Emissionsgeschäft;
-- 4. für Banken, Bausparkassen und Versicherungsunternehmen hinsichtlich ihrer Umsätze im Sinne des § 6 Z 8 lit. a und f des Umsatzsteuergesetzes 1972 sowie ihrer Umsätze von Geldforderungen, im Kontokorrentverkehr, im Zusammenhang mit dem Inkasso von Handelspapieren, im Depotgeschäft, von Wertpapieren und im Zusammenhang mit Optionsgeschäften mit Wertpapieren einschließlich der Vermittlung der beiden letztgenannten Umsätze.
-(4) Wird für eine Lieferung oder sonstige Leistung die Gegenleistung im Hinblick auf ein Versicherungsverhältnis zum Teil von Trägern der gesetzlichen Sozialversicherung oder von Versicherungsunternehmen erbracht, so kann die Verpflichtung gemäß Abs. 1 Z 1 auch in der Weise erfüllt werden, daß mehrere Belege nach Maßgabe der Anteile an der Gegenleistung erteilt werden.
-(5) Belege im Sinne dieser Vorschrift sind Urkunden, mit denen über Lieferungen oder sonstige Leistungen abgerechnet wird (wie insbesondere Rechnungen, Frachtbriefe, Versicherungsscheine, Berechtigungsausweise) oder mit denen erfolgte Bargeldzahlungen bestätigt werden (wie insbesondere Quittungen). Ein Anbot zu einer Lieferung oder sonstigen Leistung wird mit der Annahme durch den Leistungsempfänger zum Beleg.
-Gutschriften im Sinne dieser Vorschrift sind Urkunden, mit denen Leistungsempfänger über an sie ausgeführte Lieferungen oder sonstige Leistungen abrechnen.
-(6) Belege und Gutschriften haben mindestens die folgenden Angaben zu enthalten:
-- 1. eine eindeutige Bezeichnung des Unternehmers oder desjenigen, der gemäß Abs. 1 zweiter Satz an Stelle des Unternehmers einen Beleg erteilen kann;
-- 2. den Ausstellungstag, im Falle des Abs. 5 zweiter Satz den Tag der Anboterstellung. Statt des Ausstellungstages kann bei Erfüllung der Verpflichtung gemäß Abs. 1 Z 1 auch der Tag der Lieferung oder sonstigen Leistung angegeben werden. Eine Datumsangabe kann bei fortlaufend numerierten Berechtigungsausweisen (wie insbesondere Eintrittskarten, Fahrausweisen) entfallen, wenn die vollständige Erfassung der aufgelegten Berechtigungsausweise gewährleistet ist;
-- 3. bei Erfüllung der Verpflichtung gemäß Abs. 1 Z 1 eine Bezeichnung des Gegenstandes der Lieferung oder der Art und des Umfanges der sonstigen Leistung;
-- 4. bei Erfüllung der Verpflichtung gemäß Abs. 1 Z 1 den zivilrechtlichen Preis des Gegenstandes der Lieferung oder sonstigen Leistung bezogen auf den Zeitpunkt der Ausstellung, wobei es genügt, daß dieser Preis auf Grund der Angaben rechnerisch ermittelbar ist; beim Tausch, tauschähnlichen Umsatz und bei Hingabe an Zahlungs Statt genügt die Anführung der Gegenleistung. Bei Erfüllung der Verpflichtung gemäß Abs. 1 Z 2 ist der Betrag der Bargeldzahlung anzuführen.
-(7) Die im Abs. 6 Z 1 und 3 geforderten Angaben können auch durch Symbole oder Schlüsselzahlen ausgedrückt sein, wenn ihre eindeutige Bestimmung aus dem Beleg (der Gutschrift) oder anderen bei dem die Lieferung oder die sonstige Leistung erbringenden Unternehmer vorhandenen Unterlagen gewährleistet ist. Die im Abs. 6 Z 3 und 4 geforderten Angaben können auch in anderen beim Unternehmer oder Leistungsempfänger, soweit dieser ebenfalls Unternehmer ist, vorhandenen Unterlagen enthalten sein, wenn auf diese Unterlagen in dem Beleg (der Gutschrift) hingewiesen ist.
-(8) Belege (Gutschriften) sind in einer lebenden Sprache und mit den Schriftzeichen einer solchen abzufassen. Soweit diese nicht in einer für den Unternehmer im Abgabenverfahren zugelassenen Amtssprache abgefaßt sind, hat der Unternehmer auf Verlangen der Abgabenbehörde eine beglaubigte Übersetzung der Belegdurchschrift (Belegzweitschrift) oder der Gutschrift beizubringen.
-(9) Der Beleg ist zu erteilen
-- 1. in den Fällen des Abs. 1 Z 1 spätestens sechs Monate nach Ablauf des Kalendermonats, in dem die Lieferung oder sonstige Leistung ausgeführt wurde; bei Leistungen auf Grund von Dauerschuldverhältnissen mindestens einmal im Kalenderjahr über an den letzten Abrechnungszeitraum anschließende und noch nicht abgerechnete Lieferungen oder sonstige Leistungen,
-- 2. in den Fällen des Abs. 1 Z 2 Zug um Zug mit der Bargeldzahlung.
-Bis zum Ablauf der nach Z 1 jeweils in Betracht kommenden Frist ist, falls der zivilrechtliche Preis bis dahin noch nicht feststeht, ein vorläufiger Beleg zu erteilen, in dem der voraussichtliche zivilrechtliche Preis auszuweisen ist; die endgültige Belegerteilung hat mit der abschließenden Abrechnung zu erfolgen.
-(10) Vom Beleg ist eine Durchschrift oder im selben Arbeitsgang mit der Belegerstellung eine Zweitschrift anzufertigen und durch sieben Jahre aufzubewahren. Als Zweitschrift im Sinne dieser Bestimmung gilt auch die Speicherung auf Datenträgern, wenn die Geschäftsfälle spätestens gleichzeitig mit der Belegerstellung erfaßt werden. Journalstreifen (Kontrollstreifen) einer Registrierkasse gelten auch dann als Zweitschriften im Sinne dieser Bestimmung, wenn sie die gemäß Abs. 6 Z 1 geforderte Angabe nicht enthalten und der Tag der Belegausstellung zwar nicht bei jedem registrierten Geschäftsfall festgehalten, jedoch aus dem Journalstreifen (Kontrollstreifen) eindeutig erkennbar ist. An die Stelle der Durchschrift (Zweitschrift) tritt im Falle des Abs. 3 Z 1 die dem Unternehmer zugeleitete Gutschrift. Die Aufbewahrungspflicht gilt auch für die im Abs. 7 genannten Unterlagen. Die Aufbewahrungsfrist läuft vom Schluß des sich aus der Datumsangabe (Abs. 6 Z 2) ergebenden Kalenderjahres, im Falle des Abs. 5 zweiter Satz jedoch vom Schluß des Kalenderjahres, in dem das Anbot angenommen wurde.
-Die Durchschrift (Zweitschrift) und die an deren Stelle tretende Gutschrift zählen zu den zu den Büchern oder Aufzeichnungen gehörigen Belegen.
-Die Anfertigung und Aufbewahrung einer Durchschrift (Zweitschrift) kann bei fortlaufend numerierten Berechtigungsausweisen unterbleiben, wenn die vollständige Erfassung der aufgelegten Berechtigungsausweise gewährleistet ist.
-(11) Wird den vorstehenden Verpflichtungen nicht oder nicht vollständig entsprochen, so ist ein begründeter Anlaß gegeben, die sachliche Richtigkeit jener Bücher und Aufzeichnungen des zur Belegerteilung Verpflichteten in Zweifel zu ziehen, in denen die betreffenden Geschäftsfälle festzuhalten sind.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR12043907","since":"1962-01-01"} -->
@@ -1031,10 +976,9 @@ Die Anfertigung und Aufbewahrung einer Durchschrift (Zweitschrift) kann bei fort
 (2) Die Abgabenbehörde kann im Einzelfall auf begründeten Antrag die in Abgabenvorschriften bestimmte Frist zur Einreichung einer Abgabenerklärung verlängern. Wird einem Antrag auf Verlängerung der Frist zur Einreichung der Abgabenerklärung nicht stattgegeben, so ist für die Einreichung der Abgabenerklärung eine Nachfrist von mindestens einer Woche zu setzen.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR12043909","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 135","id":"NOR12050430","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
-§135. (1) Abgabepflichtigen, die die Frist zur Einreichung einer Abgabenerklärung nicht wahren, kann die Abgabenbehörde einen Zuschlag bis zu 10 Prozent der festgesetzten Abgabe (Verspätungszuschlag) auferlegen, wenn die Verspätung nicht entschuldbar ist; solange die Voraussetzungen für die Selbstberechnung einer Abgabe durch den Abgabepflichtigen ohne abgabenbehördliche Festsetzung gegeben sind, tritt an die Stelle des festgesetzten Betrages der selbst berechnete Betrag. Dies gilt sinngemäß, wenn nach den Abgabenvorschriften die Selbstberechnung einer Abgabe einem abgabenrechtlich Haftungspflichtigen obliegt.
-(2) Die Anforderung eines Säumniszuschlages (§§217 ff.) schließt die Festsetzung eines Verspätungszuschlages nicht aus.
+§135. Abgabepflichtigen, die die Frist zur Einreichung einer Abgabenerklärung nicht wahren, kann die Abgabenbehörde einen Zuschlag bis zu 10 Prozent der festgesetzten Abgabe (Verspätungszuschlag) auferlegen, wenn die Verspätung nicht entschuldbar ist; solange die Voraussetzungen für die Selbstberechnung einer Abgabe durch den Abgabepflichtigen ohne abgabenbehördliche Festsetzung gegeben sind, tritt an die Stelle des festgesetzten Betrages der selbst berechnete Betrag. Dies gilt sinngemäß, wenn nach den Abgabenvorschriften die Selbstberechnung einer Abgabe einem abgabenrechtlich Haftungspflichtigen obliegt.
 
 ## § 136
 <!-- {"label":"§ 136","id":"NOR12043910","since":"1962-01-01"} -->
@@ -1508,12 +1452,12 @@ C. Steuermeßbeträge.
 (3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§202), gilt Abs.1 sinngemäß für die Endsumme des abzuführenden Betrages.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR12043727","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
+<!-- {"label":"§ 206","id":"NOR12050431","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
 §206. Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Festsetzung bestimmter Abgaben ganz oder teilweise Abstand zu nehmen,
 - a) soweit Abgabepflichtige von den Folgen eines durch höhere Gewalt ausgelösten Notstandes betroffen wurden;
 - b) wenn im Einzelfall auf Grund der der Abgabenbehörde zur Verfügung stehenden Unterlagen und der durchgeführten Erhebungen mit Bestimmtheit anzunehmen ist, daß der Abgabenanspruch nicht durchsetzbar sein wird;
-- c) wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe der festzusetzenden Abgabe steht und die Abgabe im Einzelfall den Betrag von 100S nicht übersteigt.
+- c) wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe der festzusetzenden Abgabe steht.
 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR12043981","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
@@ -1667,12 +1611,12 @@ Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im 
 (6) In den im § 228 angeführten Fällen des Wiederauflebens einer Abgabenschuldigkeit tritt die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf der Nachfrist gemäß § 210 Abs. 5 oder 6 ein.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR12043730","since":"1989-01-01","amended_by":"BGBl. Nr. 412/1988"} -->
+<!-- {"label":"§ 218","id":"NOR12050432","since":"1989-12-30"} -->
 
 §218. (1) Wird ein Ansuchen um Zahlungserleichterungen (§212 Abs.1) vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des §212 Abs.2 zweiter Satz eingebracht und wird diesem Ansuchen stattgegeben, so tritt vor Ablauf des Zeitraumes, für den Zahlungserleichterungen bewilligt wurden, die Verpflichtung zur Entrichtung des Säumniszuschlages erst dann ein, wenn infolge eines Terminverlustes (§230 Abs.5) ein Rückstandsausweis (§229) ausgestellt wird. Ein Rückstandsausweis darf frühestens zwei Wochen nach Verständigung des Abgabepflichtigen vom Eintritt des Terminverlustes ausgestellt werden, wenn dieser auf andere Gründe als die Nichteinhaltung eines in der Bewilligung von Zahlungserleichterungen vorgesehenen Zahlungstermines zurückzuführen ist. Der Säumniszuschlag ist von der im Zeitpunkt der Ausstellung des Rückstandsausweises bestehenden, vom Terminverlust (§230 Abs.5) betroffenen Abgabenschuld zu entrichten. In den Rückstandsausweis ist neben der vom Terminverlust betroffenen Abgabenschuld auch der Säumniszuschlag aufzunehmen. Die Bestimmungen dieses Absatzes sind nicht anzuwenden, wenn es sich bei der Zahlungsfrist um eine Nachfrist gemäß Abs.2 oder §212 Abs.3 handelt.
 (2) Wird einem gemäß Abs.1 zeitgerecht eingebrachten Ansuchen um Zahlungserleichterungen nicht stattgegeben, so ist für die Zahlung der Abgabe eine Nachfrist von zwei Wochen zu setzen, mit deren ungenütztem Ablauf die Verpflichtung zur Entrichtung des Säumniszuschlages eintritt.
 (3) Wird eine Zahlungserleichterung, die auf Grund eines zeitgerecht eingebrachten Ansuchens bewilligt worden ist, nachträglich widerrufen (§294), so tritt die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf der im §212 Abs.3 vorgesehenen Nachfrist ein.
-(4) Wird auf Grund eines vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist eingebrachten Antrages die Aussetzung der Einhebung einer Abgabe (§212 a Abs.1) bewilligt, so tritt die Verpflichtung zur Entrichtung eines Säumniszuschlages für den von der Bewilligung betroffenen Teil der Abgabe erst mit ungenütztem Ablauf der Frist des §212 a Abs.7 ein.
+(4) Wird auf Grund eines vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des §212 Abs.2 zweiter Satz eingebrachten Antrages die Aussetzung der Einhebung einer Abgabe (§212a Abs.1) bewilligt, so tritt die Verpflichtung zur Entrichtung eines Säumniszuschlages für den von der Bewilligung betroffenen Teil der Abgabe erst mit ungenütztem Ablauf der Frist des §212a Abs.7 ein.
 (5) Insoweit einem gemäß Abs.4 zeitgerecht eingebrachten Antrag auf Aussetzung der Einhebung nicht stattgegeben wird, tritt die Verpflichtung zur Entrichtung eines Säumniszuschlages erst ein, wenn die Abgabe nicht spätestens einen Monat nach Bekanntgabe des den Antrag erledigenden Bescheides entrichtet wird.
 (6) Wird vor dem Ende einer für die Entrichtung einer Abgabe zustehenden Frist ein Vollstreckungsbescheid (§230 Abs.7) erlassen, so tritt die Verpflichtung zur Entrichtung des Säumniszuschlages erst mit dem ungenützten Ablauf dieser Frist, spätestens jedoch zwei Wochen nach Erlassung des Vollstreckungsbescheides ein.
 
@@ -1688,9 +1632,9 @@ Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im 
 (2) Eine für eine Abgabe zustehende gesetzliche Zahlungsfrist gilt auch für den diese Abgabe betreffenden Säumniszuschlag.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR12043996","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 221","id":"NOR12050433","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
-§221. (1) Die Verpflichtung zur Entrichtung eines Säumniszuschlages entsteht nicht, soweit die Säumnis nicht mehr als fünf Tage beträgt und der Abgabepflichtige innerhalb der letzten sechs Monate vor dem Eintritt der Säumnis alle Abgabenschuldigkeiten, hinsichtlich derer die Gebarung gemäß §213 mit jener der nicht zeitgerecht entrichteten Abgabenschuldigkeit zusammengefaßt verbucht wird, zeitgerecht entrichtet hat. Die Frist von fünf Tagen beginnt in den Fällen des §211 Abs.2 und 3 erst mit Ablauf der dort genannten Frist.
+§221. (1) Die Verpflichtung zur Entrichtung eines Säumniszuschlages entsteht nicht, soweit die Säumnis nicht mehr als fünf Tage beträgt und der Abgabepflichtige innerhalb der letzten sechs Monate vor dem Eintritt der Säumnis alle Abgabenschuldigkeiten, hinsichtlich derer die Gebarung gemäß §213 mit jener der nicht zeitgerecht entrichteten Abgabenschuldigkeit zusammengefaßt verbucht wird, zeitgerecht entrichtet hat. In den Lauf der fünftägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24.Dezember nicht einzurechnen; sie beginnt in den Fällen des §211 Abs.2 und 3 erst mit Ablauf der dort genannten Frist.
 (2) Von der Festsetzung eines Säumniszuschlages ist abzusehen, wenn die hiefür maßgebliche Bemessungsgrundlage im Einzelfall 4000S nicht erreicht.
 
 ## § 221a
@@ -1869,10 +1813,10 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 (3) Anträge nach Abs. 1 und 2 können bis zum Ablauf des dritten Kalenderjahres gestellt werden, das auf das Jahr folgt, in dem der Betrag zu Unrecht entrichtet wurde.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR12043733","since":"1988-07-30","amended_by":"BGBl. Nr. 412/1988"} -->
+<!-- {"label":"§ 242","id":"NOR12050434","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
 **H. Behandlung von Kleinbeträgen.**
-§242. Abgabenbeträge unter 100S sind nicht zu vollstrecken; Guthaben (§215) unter 100S sind nicht zurückzuzahlen. Dies gilt nicht für Abgaben, die in Wertzeichen (Stempelmarken) zu entrichten sind, und für die zu diesen zu erhebenden Nebenansprüche.
+§242. Abgabenbeträge unter 100S sind nicht zu vollstrecken. Dies gilt nicht für Abgaben, die in Wertzeichen (Stempelmarken) zu entrichten sind, und für die zu diesen zu erhebenden Nebenansprüche.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR12044019","since":"1962-01-01"} -->
@@ -1930,11 +1874,11 @@ A. Ordentliche Rechtsmittel.
 § 251. Bescheide, die an die Stelle eines früheren Bescheides treten, sind in vollem Umfang anfechtbar. Das gleiche gilt für endgültige Bescheide, die an die Stelle eines vorläufigen Bescheides (§ 200) treten und für Bescheide, die einen vorläufigen zum endgültigen Bescheid erklären.
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR12044027","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 252","id":"NOR12050435","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
 §252. (1) Liegen einem Bescheid Entscheidungen zugrunde, die in einem Feststellungsbescheid getroffen worden sind, so kann der Bescheid nicht mit der Begründung angefochten werden, daß die im Feststellungsbescheid getroffenen Entscheidungen unzutreffend sind.
 (2) Liegen einem Bescheid Entscheidungen zugrunde, die in einem Abgaben-, Meß-, Zerlegungs- oder Zuteilungsbescheid getroffen worden sind, so gilt Abs.1 sinngemäß.
-(3) Ist ein Abgaben-, Feststellungs-, Meß-, Zerlegungs- oder Zuteilungsbescheid gemäß §295 Abs.3 abgeändert oder aufgehoben worden, so kann der abändernde oder aufhebende Bescheid nicht mit der Begründung angefochten werden, daß die in dem zur Abänderung oder Aufhebung Anlaß gebenden Bescheid getroffenen Entscheidungen unzutreffend sind.
+(3) Ist ein Bescheid gemäß §295 Abs.3 geändert oder aufgehoben worden, so kann der ändernde oder aufhebende Bescheid nicht mit der Begründung angefochten werden, daß die in dem zur Änderung oder Aufhebung Anlaß gebenden Bescheid getroffenen Entscheidungen unzutreffend sind.
 (4) Die Abs.1 bis 3 sind insoweit nicht anzuwenden, als der dem angefochtenen Abgabenbescheid unmittelbar oder mittelbar zugrunde liegende Abgaben-, Feststellungs-, Meß-, Zerlegungs- oder Zuteilungsbescheid oder der zur Abänderung oder Aufhebung Anlaß gebende Bescheid dem berufenden Haftungspflichtigen (§248) gegenüber nicht wirkt und der Abgabepflichtige zur Erhebung einer Berufung gegen den zugrunde liegenden oder zur Abänderung oder Aufhebung Anlaß gebenden Bescheid der Abgabenbehörde erster Instanz befugt war.
 
 ## § 254
@@ -1965,11 +1909,11 @@ A. Ordentliche Rechtsmittel.
 (2) Wer einer Berufung beigetreten ist, kann die gleichen Rechte geltend machen, die dem Berufungswerber zustehen.
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR12044033","since":"1962-01-01"} -->
+<!-- {"label":"§ 258","id":"NOR12050436","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
-§258. (1) Der Beitritt ist bei der Abgabenbehörde, die den angefochtenen Bescheid erlassen hat, schriftlich zu erklären. Die Abgabenbehörde hat die Beitrittserklärung der Vorlage der Berufung (§276 Abs.2) anzuschließen oder, falls diese schon vorgelegt ist, nachträglich vorzulegen.
+§258. (1) Der Beitritt ist bei der Abgabenbehörde, die den angefochtenen Bescheid erlassen hat, schriftlich zu erklären. Die Abgabenbehörde hat die Beitrittserklärung der Vorlage der Berufung (§276) anzuschließen oder, falls diese schon vorgelegt ist, nachträglich vorzulegen.
 (2) Die im Abs.1 bezeichnete Abgabenbehörde hat eine Beitrittserklärung durch Bescheid zurückzuweisen,
-- a) wenn im Zeitpunkt des Einlangens der Beitrittserklärung über die Berufung durch eine wie eine Berufungsentscheidung wirkende Berufungsvorentscheidung (§276 Abs.1) oder durch Berufungsentscheidung (§288) bereits rechtskräftig entschieden war;
+- a) wenn im Zeitpunkt des Einlangens der Beitrittserklärung über die Berufung durch eine wie eine Berufungsentscheidung wirkende Berufungsvorentscheidung (§276) oder durch Berufungsentscheidung (§288) bereits rechtskräftig entschieden war;
 - b) wenn sie von jemandem abgegeben wurde, der zum Beitritt nicht befugt ist. In diesem Fall darf die Berufungsentscheidung erst nach Rechtskraft des Zurückweisungsbescheides ergehen.
 
 ## § 259
@@ -2093,10 +2037,11 @@ a) Allgemeine Bestimmungen.
 §275. Wenn eine Berufung nicht den im §250 Abs.1 oder Abs.2 erster Satz umschriebenen Erfordernissen entspricht, so hat die Abgabenbehörde erster Instanz dem Berufungswerber die Behebung dieser inhaltlichen Mängel mit dem Hinweis aufzutragen, daß die Berufung nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR12044051","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 276","id":"NOR12050437","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
 §276. (1) Liegt ein Anlaß zur Zurückweisung (§273) nicht vor und sind etwaige Formgebrechen und inhaltliche Mängel behoben (§§85 Abs.2 und 275), so kann die Abgabenbehörde erster Instanz die Berufung nach Durchführung der etwa noch erforderlichen Ermittlungen durch Berufungsvorentscheidung erledigen und hiebei den angefochtenen Bescheid nach jeder Richtung abändern oder aufheben oder die Berufung als unbegründet abweisen. Gegen einen solchen Bescheid, der wie eine Entscheidung über die Berufung wirkt, kann innerhalb eines Monats der Antrag auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz gestellt werden. Zur Einbringung eines solchen Antrages ist der Berufungswerber und ferner jeder befugt, dem gegenüber die Berufungsvorentscheidung wirkt. Wird der Antrag auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz durch einen anderen hiezu Befugten als den Berufungswerber gestellt, so ist der Berufungswerber hievon unverzüglich in Kenntnis zu setzen. Wird ein Antrag auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz rechtzeitig eingebracht, so gilt ungeachtet des Umstandes, daß die Wirksamkeit der Berufungsvorentscheidung dadurch nicht berührt wird, die Berufung von der Einbringung des Antrages an wiederum als unerledigt. Bei wirksamer Zurücknahme des Antrages gilt die Berufung wieder als durch die Berufungsvorentscheidung erledigt; dies gilt, wenn solche Anträge von mehreren hiezu Befugten gestellt wurden, nur für den Fall der wirksamen Zurücknahme aller dieser Anträge. Auf das Recht zur Stellung des Antrages auf Entscheidung über die Berufung durch die Abgabenbehörde zweiter Instanz ist in der Berufungsvorentscheidung aufmerksam zu machen. §93 Abs.4 bis 6, §245 Abs.3 und 4 sowie die §§249 Abs.1 und 256 sind sinngemäß anzuwenden. Ein verspätet eingebrachter Antrag ist von der Abgabenbehörde erster Instanz durch Bescheid zurückzuweisen.
-(2) Die Abgabenbehörde erster Instanz hat die Berufung, über die eine Berufungsvorentscheidung nicht erlassen wurde oder über die infolge eines zeitgerechten Antrages (Abs.1) von der Abgabenbehörde zweiter Instanz zu entscheiden ist, nach Durchführung der etwa noch erforderlichen Ermittlungen ungesäumt der Abgabenbehörde zweiter Instanz vorzulegen.
+(2) Eine zweite Berufungsvorentscheidung darf nur erlassen werden, wenn alle Parteien, die einen Antrag (Abs.1) gestellt haben, zustimmen und die Antragsfrist für alle Antragsberechtigten abgelaufen ist, weitere Berufungsvorentscheidungen dürfen nicht ergehen. Die Zustimmung ist schriftlich oder zur Niederschrift (§87) zu erklären.
+(3) Die Abgabenbehörde erster Instanz hat die Berufung, über die eine Berufungsvorentscheidung nicht erlassen wurde oder über die infolge eines zeitgerechten Antrages (Abs.1) von der Abgabenbehörde zweiter Instanz zu entscheiden ist, nach Durchführung der etwa noch erforderlichen Ermittlungen ohne unnötigen Aufschub der Abgabenbehörde zweiter Instanz vorzulegen.
 
 ## § 277
 <!-- {"label":"§ 277","id":"NOR12044052","since":"1962-01-01"} -->
@@ -2179,9 +2124,9 @@ den Berufungssenaten.
 (2) Eine von einem Berufungssenat (§260 Abs.2) gefällte Berufungsentscheidung hat auch die Namen der Senatsmitglieder und des etwa beigezogenen Schriftführers zu enthalten. Sie ist vom Vorsitzenden des Senates zu unterfertigen.
 
 ## § 289
-<!-- {"label":"§ 289","id":"NOR12044064","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 289","id":"NOR12050438","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
-§289. (1) Die Abgabenbehörde zweiter Instanz hat, sofern die Berufung nicht gemäß §278 zurückzuweisen ist, immer in der Sache selbst zu entscheiden. Sie kann aber auch die Abgabenbehörde erster Instanz zur Erlassung einer Berufungsvorentscheidung anweisen, sofern in dem anhängigen Verfahren eine solche noch nicht ergangen ist.
+§289. (1) Die Abgabenbehörde zweiter Instanz hat, sofern die Berufung nicht gemäß §278 zurückzuweisen ist, immer in der Sache selbst zu entscheiden. Sie kann aber auch die Abgabenbehörde erster Instanz zur Erlassung einer Berufungsvorentscheidung anweisen, sofern §276 Abs.2 nicht entgegensteht.
 (2) Die Abgabenbehörde zweiter Instanz ist berechtigt, sowohl im Spruch als auch hinsichtlich der Begründung ihre Anschauung an die Stelle jener der Abgabenbehörde erster Instanz zu setzen und demgemäß den angefochtenen Bescheid nach jeder Richtung abzuändern, aufzuheben oder die Berufung als unbegründet abzuweisen.
 
 ## § 290
@@ -2213,6 +2158,11 @@ B. Sonstige Maßnahmen.
 
 §293a. Die Abgabenbehörde kann ihre unmittelbar auf einer unrichtigen oder nachträglich unrichtig gewordenen Verbuchung der Gebarung beruhenden Nebengebührenbescheide aufheben oder ändern.
 
+## § 293b
+<!-- {"label":"§ 293b","id":"NOR12050439","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+
+§293b. Die Abgabenbehörde kann auf Antrag einer Partei oder von Amts wegen einen Bescheid insoweit berichtigen, als seine Rechtswidrigkeit auf der Übernahme offensichtlicher Unrichtigkeiten aus Abgabenerklärungen beruht.
+
 ## § 294
 <!-- {"label":"§ 294","id":"NOR12044069","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
@@ -2223,11 +2173,11 @@ B. Sonstige Maßnahmen.
 (3) Die Bestimmungen der Abgabenvorschriften über die Änderung und den Widerruf von Bescheiden der im Abs.1 bezeichneten Art bleiben unberührt.
 
 ## § 295
-<!-- {"label":"§ 295","id":"NOR12044070","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 295","id":"NOR12050440","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
-§295. (1) Ist ein Bescheid von einem Feststellungsbescheid abzuleiten, so ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Fall der nachträglichen Abänderung, Aufhebung oder Erlassung des Feststellungsbescheides von Amts wegen durch einen neuen Bescheid zu ersetzen oder, wenn die Voraussetzungen für die Erlassung des abgeleiteten Bescheides nicht mehr vorliegen, aufzuheben. Mit der Änderung oder Aufhebung des abgeleiteten Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des Feststellungsbescheides oder der nachträglich erlassene Feststellungsbescheid rechtskräftig geworden ist.
-(2) Ist ein Bescheid von einem Abgaben-, Meß-, Zerlegungs- oder Zuteilungsbescheid abzuleiten, so gilt Abs.1 sinngemäß.
-(3) Abgaben-, Feststellungs-, Meß-, Zerlegungs- oder Zuteilungsbescheide sind ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, auch ansonsten zu ändern oder aufzuheben, wenn der Spruch dieser Bescheide anders hätte lauten müssen oder diese Bescheide nicht hätten ergehen dürfen, wäre bei Erlassung eines der vorgenannten Bescheide ein anderer Bescheid bereits abgeändert, aufgehoben oder erlassen gewesen. Mit der Änderung oder Aufhebung des Abgaben-, Feststellungs-, Meß-, Zerlegungs- oder Zuteilungsbescheides kann gewartet werden, bis die Abänderung oder Aufhebung des anderen Bescheides oder der nachträglich erlassene Bescheid rechtskräftig geworden ist.
+§ 295. (1) Ist ein Bescheid von einem Feststellungsbescheid abzuleiten, so ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Fall der nachträglichen Abänderung, Aufhebung oder Erlassung des Feststellungsbescheides von Amts wegen durch einen neuen Bescheid zu ersetzen oder, wenn die Voraussetzungen für die Erlassung des abgeleiteten Bescheides nicht mehr vorliegen, aufzuheben. Mit der Änderung oder Aufhebung des abgeleiteten Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des Feststellungsbescheides oder der nachträglich erlassene Feststellungsbescheid rechtskräftig geworden ist.
+(2) Ist ein Bescheid von einem Abgaben-, Meß-, Zerlegungs- oder Zuteilungsbescheid abzuleiten, so gilt Abs. 1 sinngemäß.
+(3) Ein Bescheid ist ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, auch ansonsten zu ändern oder aufzuheben, wenn der Spruch dieses Bescheides anders hätte lauten müssen oder dieser Bescheid nicht hätte ergehen dürfen, wäre bei seiner Erlassung ein anderer Bescheid bereits abgeändert, aufgehoben oder erlassen gewesen. Mit der Änderung oder Aufhebung des Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des anderen Bescheides oder der nachträglich erlassene andere Bescheid rechtskräftig geworden ist.
 
 ## § 296
 <!-- {"label":"§ 296","id":"NOR12044071","since":"1980-04-19"} -->
@@ -2268,9 +2218,9 @@ B. Sonstige Maßnahmen.
 §301. Auf die Ausübung der gemäß den §§299 und 300 der Behörde zustehenden Rechte steht niemandem ein Anspruch zu.
 
 ## § 302
-<!-- {"label":"§ 302","id":"NOR12043717","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 302","id":"NOR12050441","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
-§302. (1) Abgesehen von den Fällen des §209a Abs.2 sind Maßnahmen gemäß den §§293, 293a, 294, 295, 298 und 299 Abs.4 nur bis zum Ablauf der Verjährungsfrist und Maßnahmen gemäß §299 Abs.1 und 2 nur bis zum Ablauf eines Jahres nach Eintritt der Rechtskraft des Bescheides zulässig. Davon abweichend sind Maßnahmen gemäß §293 ungeachtet des Eintritts der Verjährung jedenfalls noch innerhalb eines Jahres nach Eintritt der Rechtskraft des zu berichtigenden Bescheides zulässig.
+§302. (1) Abgesehen von den Fällen des §209a Abs.2 sind Maßnahmen gemäß den §§293, 293a, 293b, 294, 295, 298 und 299 Abs.4 nur bis zum Ablauf der Verjährungsfrist und Maßnahmen gemäß §299 Abs.1 und 2 nur bis zum Ablauf eines Jahres nach Eintritt der Rechtskraft des Bescheides zulässig. Davon abweichend sind Maßnahmen gemäß §293 ungeachtet des Eintritts der Verjährung jedenfalls noch innerhalb eines Jahres nach Eintritt der Rechtskraft des zu berichtigenden Bescheides zulässig.
 (2) Eine Klaglosstellung (§33 Verwaltungsgerichtshofgesetz1985, BGBl. Nr.10; §86 Verfassungsgerichtshofgesetz1953, BGBl. Nr.85) durch Aufhebung des beim Verwaltungsgerichtshof oder beim Verfassungsgerichtshof mit Beschwerde angefochtenen Bescheides gemäß den §§299 oder 300 darf in jedem Abgabenverfahren nur einmal erfolgen.
 
 ## § 303
@@ -2305,12 +2255,11 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 § 306. Zwecks Beurteilung der Frage, ob das Verfahren wiederaufzunehmen ist, sind frühere Ermittlungen und Beweisaufnahmen, die durch die Wiederaufnahmsgründe nicht betroffen werden, keinesfalls zu wiederholen.
 
 ## § 307
-<!-- {"label":"§ 307","id":"NOR12044082","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 307","id":"NOR12050442","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
 §307. (1) Mit dem die Wiederaufnahme des Verfahrens bewilligenden oder verfügenden Bescheid ist unter gleichzeitiger Aufhebung des früheren Bescheides die das wiederaufgenommene Verfahren abschließende Sachentscheidung zu verbinden.
 (2) In der Sachentscheidung darf eine seit Erlassung des früheren Bescheides eingetretene Änderung der Rechtsauslegung, die sich auf ein Erkenntnis des Verfassungsgerichtshofes oder des Verwaltungsgerichtshofes oder auf eine allgemeine Weisung des Bundesministeriums für Finanzen stützt, nicht zum Nachteil der Partei berücksichtigt werden.
 (3) Durch die Aufhebung des die Wiederaufnahme des Verfahrens bewilligenden oder verfügenden Bescheides tritt das Verfahren in die Lage zurück, in der es sich vor seiner Wiederaufnahme befunden hat.
-(4) Gegen die Ablehnung eines Antrages auf Wiederaufnahme durch die Abgabenbehörde erster Instanz steht dem Antragsteller das Recht der Berufung zu.
 
 ## § 308
 <!-- {"label":"§ 308","id":"NOR12043718","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
@@ -2328,12 +2277,11 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 §309. Nach Ablauf eines Jahres, vom Ende der versäumten Frist an gerechnet, ist ein Antrag auf Wiedereinsetzung in den vorigen Stand nicht mehr zulässig.
 
 ## § 310
-<!-- {"label":"§ 310","id":"NOR12044085","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 310","id":"NOR12050443","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
 §310. (1) Zur Entscheidung über den Antrag auf Wiedereinsetzung in den vorigen Stand ist die Abgabenbehörde, bei der die versäumte Handlung vorzunehmen war, bei Versäumung einer Berufungsfrist die Abgabenbehörde erster Instanz berufen.
 (2) Wenn die örtliche Zuständigkeit zur Abgabenerhebung auf eine andere Abgabenbehörde übergegangen ist, steht die Entscheidung über den Antrag auf Wiedereinsetzung der zuletzt örtlich zuständig gewordenen Abgabenbehörde zu.
 (3) Durch die Bewilligung der Wiedereinsetzung tritt das Verfahren in die Lage zurück, in der es sich vor dem Eintritt der Versäumung befunden hat. Soweit die versäumte Handlung erst die Einleitung eines Verfahrens zur Folge gehabt hätte, ist durch die Bewilligung der Wiedereinsetzung die ursprünglich versäumte Handlung als rechtzeitig vorgenommen anzusehen.
-(4) Gegen die Ablehnung eines Antrages auf Wiedereinsetzung durch die Abgabenbehörde erster Instanz steht dem Antragsteller das Recht der Berufung zu.
 
 ## § 311
 <!-- {"label":"§ 311","id":"NOR12043720","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
@@ -2449,15 +2397,13 @@ S. 489;
 (2) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und zwar hinsichtlich der §§117 und 118 im Einvernehmen mit dem Bundesministerium für Inneres und hinsichtlich der §§82, 158 Abs.3, 160, 229, 233 und 234 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160474","since":"1988-07-30"} -->
+<!-- {"label":"Art. 2","id":"NOR12160607","since":"1989-12-30"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 412/1988, zu den §§ 26, 55, 57, 187, 206, 212, 214, 218, 230, 240 und 242, BGBl. Nr. 194/1961)**
-- 1. Art. I Z 1 ist auf Fälle anzuwenden, in denen der Abgabenanspruch nach dem 31. Dezember 1988 entsteht.
-- 2. Art. I Z 8 ist auf Zahlungserleichterungen gemäß § 212 Abs. 1 BAO insoweit anzuwenden, als der Zahlungsaufschub Zeiträume nach Ablauf des 31. Dezember 1988 betrifft.
-- 3. Art. I Z 9, 10, 11 und 12 tritt mit 1. Jänner 1989 in Kraft.
-- 4. § 240 Abs. 6 BAO in der Fassung des Art. I Z 13 ist erstmals auf das Jahr 1989 betreffende Anträge anzuwenden.
-- 5. Werden Anträge auf Rückzahlungen von Guthaben (§ 239 Abs. 1 BAO) noch vor dem Inkrafttreten des Art. I Z 14 gestellt, so ist bei Erledigung dieser Anträge § 242 BAO in der Fassung vor diesem Bundesgesetz weiterhin anzuwenden.
+**(Anm.: aus BGBl. Nr. 660/1989, zu §§ 128, 129, 131, BGBl. Nr. 194/1961)**
+- 1. Art. I Z 6, 7, 10, 11 und 12 treten mit 1. Jänner 1990 in Kraft.
+- 2. Art. I Z 13 und 14 sind erstmals ab 1. Jänner 1990 anzuwenden, in Fällen eines vom Kalenderjahr abweichenden Wirtschaftsjahres jedoch erstmals für das im Kalenderjahr 1990 endende Wirtschaftsjahr.
+- 3. Ist in einem auf § 128 Abs. 4 BAO beruhenden Bescheid eine kürzere als die sich aus dem zweiten Satz des § 128 Abs. 3 BAO in der Fassung des Art. I Z 12 ergebende Frist angeführt, so gilt die gesetzliche Frist.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160477","since":"1976-12-17"} -->
