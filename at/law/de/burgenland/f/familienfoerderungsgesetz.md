@@ -71,18 +71,19 @@ Förderungen nach diesem Gesetz können gewährt werden:
 sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, zuletzt geändert durch das Gesetz, BGBl. Nr. 367/1991, haben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40012063","since":"1992-01-01"} -->
+<!-- {"label":"§ 7","id":"LBG12004563","since":"1994-01-01","amended_by":"LGBl. Nr. 16/1993"} -->
 
 **2. Abschnitt**
 **Besondere Bestimmungen über die Förderung**
 **§ 7**
 **Förderungsvoraussetzungen**
-Ein Familienzuschuß darf nur gewährt werden, wenn
+(1) Ein Familienzuschuß darf nur gewährt werden, wenn
 - 1. das im gemeinsamen Haushalt lebende Kind die österreichische Staatsbürgerschaft besitzt und das dritte Lebensjahr noch nicht vollendet hat;
 - 2. die Förderungswerber und das im gemeinsamen Haushalt lebende Kind ihren ordentlichen Wohnsitz im Burgenland haben;
 - 3. die Förderungswerber den Zuschuß mit dem amtlichen Formblatt beantragen und die erforderlichen Unterlagen anschließen;
 - 4. das gewichtete Pro-Kopf-Einkommen die Einkommensgrenzen der Anlage nicht übersteigt;
 - 5. sich die Förderungswerber verpflichten den Familienzuschuß rückzuerstatten, wenn die Förderung durch unrichtige oder unvollständige Angaben oder Nachweise erwirkt worden ist.
+(2) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern gleichgestellt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40012081","since":"1993-07-01","amended_by":"LGBl. Nr. 74/1993"} -->
