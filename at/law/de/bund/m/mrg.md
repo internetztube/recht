@@ -648,21 +648,21 @@ Stellungnahme der Gemeinde als Baubehörde
 - 3. Vornahme von Verbesserungen oder Änderungen am Mietgegenstand der für die Baulichkeit als Baubehörde zuständigen Gemeinde die Gelegenheit zu geben, binnen angemessener Frist zu den beantragten Arbeiten und den damit in Zusammenhang stehenden Fragen, wie im besonderen deren Notwendigkeit, Zweckmäßigkeit, Preisangemessenheit, Beeinträchtigung der äußeren Erscheinung des Hauses oder des Ausmaßes der Beeinträchtigung eines Mietgegenstandes, Stellung zu nehmen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12032529","since":"1982-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR12040789","since":"1999-01-01","amended_by":"BGBl. I Nr. 19/1999"} -->
 
 **Entscheidung der Gemeinde**
 § 39. (1) Verfügt eine Gemeinde über einen in Mietangelegenheiten fachlich geschulten Beamten oder Angestellten und rechtfertigt die Anzahl der dort nach § 37 Abs. 1 anfallenden Verfahren die Betrauung der Gemeinde zum Zwecke der Entlastung des Gerichtes, so kann ein Verfahren nach § 37 Abs. 1 bei Gericht hinsichtlich der in der Gemeinde gelegenen Mietgegenstände nur eingeleitet werden, wenn die Sache vorher bei der Gemeinde anhängig gemacht worden ist.
 (2) Auf welche Gemeinden die im Abs. 1 genannten Voraussetzungen zutreffen, stellt der Bundesminister für Justiz gemeinsam mit dem Bundesminister für Inneres durch Kundmachung fest.
-(3) Die Gemeinde hat nach Vornahme der erforderlichen Ermittlungen eine gütliche Beilegung des Streites zu versuchen und, wenn der Versuch ohne Erfolg bleibt, auf Antrag eine Entscheidung zu fällen. Das Verfahren richtet sich nach den Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes – AVG 1950. Das Verfahren ist möglichst zu beschleunigen und soll längstens binnen drei Monaten beendet sein. § 37 Abs. 2, Abs. 3 Z 1 bis 14 und 19 sowie Abs. 4 sind sinngemäß anzuwenden.
-(4) Die Entscheidung der Gemeinde kann durch kein Rechtsmittel angefochten werden. Sie bildet nach Maßgabe des § 37 Abs. 3 Z 21 und Abs. 4 einen Exekutionstitel im Sinne des § 1 der Exekutionsordnung.
+(3) Die Gemeinde hat nach Vornahme der erforderlichen Ermittlungen, wenn der Versuch einer gütlichen Beilegung des Streites erfolglos geblieben ist, über den Antrag nach § 37 Abs. 1 zu entscheiden. Auf das Verfahren sind § 37 Abs. 2, Abs. 2a, Abs. 3 Z 1 bis 14, 19 und 20a sowie Abs. 4 sinngemäß anzuwenden, im übrigen auch die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991.
+(4) Die Entscheidung der Gemeinde kann durch kein Rechtsmittel angefochten werden. Sie bildet, wenn die Frist zur Anrufung des Gerichtes nach § 40 Abs. 1 abgelaufen ist, einen Exekutionstitel im Sinn des § 1 der Exekutionsordnung.
 (5) Die im Verfahren vor der Gemeinde erforderlichen Schriften und die vor ihr abgeschlossenen Vergleiche sind von Stempel- und Rechtsgebühren befreit.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12032530","since":"1982-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR12040790","since":"1999-01-01","amended_by":"BGBl. I Nr. 19/1999"} -->
 
-Anrufung des Gerichtes
-§ 40. (1) Die Partei, die sich mit der Entscheidung der Gemeinde nicht zufrieden gibt, kann die Sache bei Gericht anhängig machen. Durch die Anrufung des Gerichtes tritt die Entscheidung der Gemeinde außer Kraft. Sie tritt jedoch wieder in Kraft, wenn der Antrag auf Entscheidung des Gerichtes zurückgezogen wird. Das Gericht kann jedoch nicht mehr angerufen werden, wenn seit dem Tage, an dem die Gemeinde entschieden hat, mehr als vierzehn Tage verstrichen sind; hat die Gemeinde in Abwesenheit einer Partei entschieden, so läuft für diese Partei die vierzehntägige Frist von dem Tage, an dem die Gemeinde sie von ihrer Entscheidung in Kenntnis gesetzt hat.
-(2) Das Gericht kann ferner von jeder Partei angerufen werden, wenn das Verfahren vor der Gemeinde nicht binnen drei Monaten zum Abschlusse gelangt ist. In diesem Falle hat die Gemeinde, sobald das Begehren bei Gericht eingebracht wurde, das Verfahren einzustellen.
+**Anrufung des Gerichtes**
+§ 40. (1) Die Partei, die sich mit der Entscheidung der Gemeinde über den Antrag nach § 37 Abs. 1 nicht zufriedengibt, kann die Sache innerhalb von vier Wochen ab Zustellung der Entscheidung bei Gericht anhängig machen. Durch die Anrufung des Gerichtes tritt die Entscheidung der Gemeinde außer Kraft. Sie tritt jedoch wieder in Kraft, wenn der Antrag auf Entscheidung des Gerichtes zurückgezogen wird. Die Entscheidung über einen Antrag auf Bewilligung der Wiedereinsetzung gegen den Ablauf der Anrufungsfrist obliegt dem Gericht; der Wiedereinsetzungsantrag ist unmittelbar bei Gericht einzubringen.
+(2) Das Gericht kann ferner von jeder Partei angerufen werden, wenn das Verfahren vor der Gemeinde nicht binnen drei Monaten zum Abschluß gelangt ist. Sobald ein solches Begehren bei Gericht eingebracht wurde, hat die Gemeinde das Verfahren einzustellen.
 (3) Über den Tag, an dem das Verfahren bei der Gemeinde anhängig gemacht wurde, über den Inhalt der Entscheidung der Gemeinde oder, wenn es zu einer solchen nicht kommt, darüber, daß der Vergleichsversuch erfolglos geblieben ist, hat die Gemeinde der Partei auf Verlangen eine Bestätigung auszustellen. Begehrt die Partei die Entscheidung des Gerichtes, so hat sie diesem die Bestätigung vorzulegen. Die Gemeinde hat dem Gerichte auf Ersuchen die Akten zu übermitteln.
 
 ## § 41
@@ -886,21 +886,13 @@ Vorzugspfandrecht für Erhaltungsarbeiten
 - 5. der Bundesminister für Justiz für alle übrigen Bestimmungen.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160290","since":"1994-03-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160375","since":"1999-01-01"} -->
 
-**II. Abschnitt**
-**Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 800/1993, zu den §§ 1, 2, 4, 5, 8, 10, 12, 12a, 15, 15a, 16, 16a, 18, 18c, 20, 22, 26, 27, 29, 29a, 37, 42a, 44, 45, 46, 46a, 46b, 46c, 49a, 52a und 59, BGBl. Nr. 520/1981)**
-- 1. Insoweit im folgenden nichts anderes bestimmt ist, gilt der I. Abschnitt auch für Miet- und Nutzungsverträge, die vor seinem Inkrafttreten geschlossen worden sind.
-- 2. Bei bestehenden Hauptmietverträgen mit Wohnungseigentümern oder Wohnungseigentumsbewerbern über eine Wohnung der Ausstattungskategorie D (§ 15a Abs. 1 Z 4) und bei Mietverträgen, die mit dem Mieter oder Pächter eines ganzen Hauses abgeschlossen wurden, richtet sich die Auflösung des Mietvertrages nach den bisher in Geltung gestandenen Regelungen der §§ 29 bis 36. Gleiches gilt für die Regeln über die Verwendung und Verrechnung des Hauptmietzinses (§ 18 und § 20).
-- 3. Ermäßigungen des Hauptmietzinses nach den bisher in Geltung gestandenen Regelungen des § 44 Abs. 2 und 3 MRG bleiben aufrecht.
-- 4. Vor dem Inkrafttreten des I. Abschnittes entrichtete und noch nicht bestimmungsgemäß verbrauchte Erhaltungs- und Verbesserungsbeiträge sind bis zum 31. Mai 1994 jedenfalls nicht zurückzuerstatten. Sie sind auch nach diesem Zeitpunkt nicht zurückzuerstatten, wenn sich der Vermieter gegenüber den rückforderungsberechtigten Mietern bis spätestens 31. Mai 1994 durch Anschlag im Haus dazu verpflichtet, sämtliche noch nicht verbrauchte Erhaltungs- und Verbesserungsbeiträge einschließlich jener, die nach den Regelungen des § 45 MRG in der bis zum Inkrafttreten des I. Abschnittes in Geltung gestandenen Fassung am 1. März 1994 noch nicht zur Rückzahlung fällig waren, bis spätestens 31. Dezember 1996 vollständig zur Finanzierung von Erhaltungs- und Verbesserungsarbeiten zu verwenden. Kommt der Vermieter dieser Verwendungspflicht nach, so darf er die zwischen 1. März 1994 und 31. Dezember 1996 verbrauchten Erhaltungs- und Verbesserungsbeiträge auch für die Finanzierung solcher Erhaltungs- und Verbesserungsarbeiten verrechnen, deren Kosten bereits durch die anrechenbare Mietzinsreserve gedeckt wären. Kommt er hingegen dieser Verwendungspflicht nicht bis spätestens 31. Dezember 1996 nach, so hat er sämtliche vor dem Inkrafttreten des I. Abschnittes entrichteten und noch nicht bestimmungsgemäß verbrauchten Erhaltungs- und Verbesserungsbeiträge – ungeachtet der bisher in Geltung gestandenen Bestimmungen über deren Rückzahlung – bis spätestens 31. Jänner 1997 zurückzuerstatten. Wenn der Vermieter bis spätestens 31. Mai 1994 keine Verpflichtungserklärung im Sinn des zweiten Satzes abgibt, gelten für die Verwendung, Verrechnung und Rückerstattung der Erhaltungs- und Verbesserungsbeiträge die Regelungen des § 45 MRG in der bis zum Inkrafttreten des I. Abschnittes in Geltung gestandenen Fassung weiter. In allen Fällen einer Rückerstattung von Erhaltungs- und Verbesserungsbeiträgen ist rückforderungsberechtigt derjenige, der die jeweiligen Erhaltungs- und Verbesserungsbeiträge als Hauptmieter entrichtet hat, und rückzahlungspflichtig derjenige, der zum Zeitpunkt der Fälligkeit der Rückzahlung Vermieter ist.
-- 5. Eine vor dem Inkrafttreten des I. Abschnittes geschlossene und nach den damaligen Bestimmungen rechtswirksame Vereinbarung über die Höhe des Mietzinses oder ein Begehren nach § 46 Abs. 2 in der bisherigen Fassung und deren (dessen) Wertsicherung behält ihre (seine) Rechtswirksamkeit. Eine nach den damaligen Bestimmungen rechtsunwirksame Vereinbarung über die Höhe des Mietzinses bleibt rechtsunwirksam.
-- 6. § 18 Abs. 5 MRG gilt nicht für solche Mietverträge, die vor dem 1. März 1994 geschlossen wurden.
-- 7. § 20 Abs. 1 Z 1 lit. b bis d MRG in der Fassung des I. Abschnittes ist nur auf solche Abrechnungszeiträume anzuwenden, die nach dem Inkrafttreten des I. Abschnitts gelegen sind. Für Zeiträume davor ist § 20 Abs. 1 Z 1 lit. b und c MRG in der bisherigen Fassung anzuwenden.
-- 8. § 20 Abs. 1 Z 1 lit. g und § 27 Abs. 3 und 4 MRG in der Fassung des I. Abschnitts sind auf Leistungen, die vor dem 1. März 1994 erbracht wurden, nicht anzuwenden. Auf Leistungen, die vor dem 1. März 1994 erbracht wurden, ist § 27 Abs. 3 und 4 MRG in der bis zum Zeitpunkt des Inkrafttretens des I. Abschnitts in Geltung gestandenen Fassung anzuwenden.
-- 9. § 20 Abs. 1 Z 2 lit. e MRG in der Fassung des I. Abschnitts ist nur auf solche Abrechnungszeiträume anzuwenden, die nach dem Inkrafttreten des I. Abschnitts gelegen sind. Für Zeiträume davor ist § 20 Abs. 1 Z 2 lit. e MRG in der bisherigen Fassung anzuwenden.
-- 10. Die im Zeitpunkt des Inkrafttretens des I. Abschnittes bei Gericht (der Gemeinde, § 39) anhängigen Verfahren – ausgenommen Verfahren nach Maßgabe der Z 4 – sind nach den bisher in Geltung gestandenen Bestimmungen durchzuführen. Die Regelung der Z 4 ist auch auf die im Zeitpunkt des Inkrafttretens des I. Abschnittes noch nicht rechtskräftig abgeschlossenen Verfahren anzuwenden, sofern das Verfahren nach dem 30. Juni 1993 anhängig gemacht wurde.
+**Artikel II**
+**Inkrafttreten; Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 19/1999, zu § 40, BGBl. Nr. 520/1981)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+- 2. § 40 Abs. 1 MRG ist in der Fassung dieses Bundesgesetzes anzuwenden, wenn die Frist zur Anrufung des Gerichtes zum Zeitpunkt des Inkraftretens dieses Bundesgesetzes noch nicht zu laufen begonnen hat.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160246","since":"1986-01-01"} -->
