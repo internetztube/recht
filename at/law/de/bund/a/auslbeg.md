@@ -99,7 +99,7 @@ beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Verrichten Aus
 (10) Die Anzeigebestätigung gemäß Abs. 5 ist zu widerrufen, wenn der Antragsteller anläßlich der Anzeige des Volontariates oder des Ferial- oder Berufspraktikums über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat oder wenn der Ausländer Tätigkeiten verrichtet, die nicht einem Volontariat gemäß Abs. 5 oder Abs. 9 oder dem von der Bildungseinrichtung vorgeschriebenen Ferial- oder Berufspraktikum entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40048086","since":"2004-01-01","amended_by":"BGBl. I Nr. 133/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40051202","since":"2004-05-01","amended_by":"BGBl. I Nr. 28/2004"} -->
 
 Abschnitt II
 Beschäftigungsbewilligung
@@ -113,7 +113,7 @@ Voraussetzungen
 - 4. die Gewähr gegeben erscheint, daß der Arbeitgeber die Lohn- und Arbeitsbedingungen einschließlich der sozialversicherungsrechtlichen Vorschriften einhält;
 - 5. (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
 - 6. die Erklärung über die Verständigung des Betriebsrates oder der Personalvertretung von der beabsichtigten Einstellung des Ausländers vorliegt;
-- 7. der Ausländer gemäß dem Fremdengesetz 1997 ein Aufenthaltsrecht, das den Zweck der Ausübung einer Beschäftigung nach diesem Bundesgesetz miteinschließt, oder eine Niederlassungsbewilligung besitzt, deren Zweck gemäß den §§ 13 Abs. 3 oder 113 Abs. 5 des Fremdengesetzes 1997 nach Erteilung einer Beschäftigungsbewilligung auf jeglichen Aufenthaltszweck erstreckt werden kann, ausgenommen im Falle des Antrages auf Verlängerung einer Beschäftigungsbewilligung oder im Fall des § 27 des Fremdengesetzes 1997;
+- 7. der Ausländer über eine Niederlassungsbewilligung (ausgenommen nach § 19 Abs. 5 FrG), über eine Aufenthaltserlaubnis, die die Aufnahme einer unselbständigen Erwerbstätigkeit gestattet (§ 10 Abs. 4 und § 12 Abs. 2 und 2a FrG), oder über eine befristete Aufenthaltsberechtigung gemäß § 15 AsylG verfügt oder einen Asylantrag eingebracht hat, über den seit drei Monaten nicht rechtskräftig abgesprochen wurde, und das Verfahren nicht eingestellt wurde (§ 30 AsylG) oder auf Grund einer Verordnung gemäß § 29 FrG zum Aufenthalt im Bundesgebiet berechtigt ist oder Sichtvermerks- und Niederlassungsfreiheit genießt, ausgenommen im Falle eines Antrages auf Verlängerung der Beschäftigungsbewilligung oder im Falle des § 27 FrG;
 - 8. bei grenzüberschreitend überlassenen Arbeitskräften die Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes vorliegt;
 - 9. die Vereinbarung über die beabsichtigte Beschäftigung (§ 2 Abs. 2) nicht auf Grund einer gemäß dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, unerlaubten Arbeitsvermittlung zustande gekommen ist und der Arbeitgeber dies wußte oder hätte wissen müssen;
 - 10. keine wichtigen Gründe in der Person des Ausländers vorliegen, wie wiederholte Verstöße infolge Ausübung einer Beschäftigung ohne Beschäftigungsbewilligung während der letzten zwölf Monate;
@@ -151,10 +151,10 @@ es sei denn, der Arbeitgeber macht glaubhaft, daß die Kündigung oder die Ableh
 (3) Die Voraussetzung der künstlerischen Tätigkeit des Ausländers im Sinne des Abs. 1 ist bei begründeten Zweifeln glaubhaft zu machen.
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR40033754","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
+<!-- {"label":"§ 4b","id":"NOR40051203","since":"2004-05-01","amended_by":"BGBl. I Nr. 28/2004"} -->
 
-Prüfung der Arbeitsmarktlage
-§ 4b. (1) Die Lage und Entwicklung des Arbeitsmarktes (§ 4 Abs. 1) lässt die Erteilung einer Beschäftigungsbewilligung zu, wenn für die vom beantragten Ausländer zu besetzende offene Stelle weder ein Inländer noch ein am Arbeitsmarkt verfügbarer Ausländer zur Verfügung steht, der bereit und fähig ist, die beantragte Beschäftigung zu den gesetzlich zulässigen Bedingungen auszuüben. Unter den verfügbaren Ausländern sind jene mit Anspruch auf Leistungen aus der Arbeitslosenversicherung, Inhaber einer Arbeitserlaubnis, eines Befreiungsscheines oder eines Niederlassungsnachweises sowie türkische Assoziationsarbeitnehmer zu bevorzugen. Der Prüfung ist das im Antrag auf Beschäftigungsbewilligung angegebene Anforderungsprofil, das in den betrieblichen Notwendigkeiten eine Deckung finden muss, zu Grunde zu legen. Den Nachweis über die zur Ausübung der Beschäftigung erforderliche Ausbildung oder sonstige besondere Qualifikationen hat der Arbeitgeber zu erbringen.
+**Prüfung der Arbeitsmarktlage**
+§ 4b. (1) Die Lage und Entwicklung des Arbeitsmarktes (§ 4 Abs. 1) lässt die Erteilung einer Beschäftigungsbewilligung zu, wenn für die vom beantragten Ausländer zu besetzende offene Stelle weder ein Inländer noch ein am Arbeitsmarkt verfügbarer Ausländer zur Verfügung steht, der bereit und fähig ist, die beantragte Beschäftigung zu den gesetzlich zulässigen Bedingungen auszuüben. Unter den verfügbaren Ausländern sind jene mit Anspruch auf Leistungen aus der Arbeitslosenversicherung, Inhaber einer Arbeitserlaubnis, eines Befreiungsscheines oder eines Niederlassungsnachweises sowie EWR-Bürger (§ 2 Abs. 6) und türkische Assoziationsarbeitnehmer zu bevorzugen. Der Prüfung ist das im Antrag auf Beschäftigungsbewilligung angegebene Anforderungsprofil, das in den betrieblichen Notwendigkeiten eine Deckung finden muss, zu Grunde zu legen. Den Nachweis über die zur Ausübung der Beschäftigung erforderliche Ausbildung oder sonstige besondere Qualifikationen hat der Arbeitgeber zu erbringen.
 (2) Die Prüfung gemäß Abs. 1 entfällt, wenn dem Arbeitgeber eine Sicherungsbescheinigung für den beantragten Ausländer ausgestellt wurde.
 
 ## § 4c
@@ -166,7 +166,7 @@ Prüfung der Arbeitsmarktlage
 (3) Die Rechte türkischer Staatsangehöriger auf Grund der sonstigen Bestimmungen dieses Bundesgesetzes bleiben unberührt. Für die Verfahrenszuständigkeit und die Durchführung der Verfahren gemäß Abs. 1 und 2 gelten, soweit dem nicht Bestimmungen des ARB Nr. 1/1980 entgegenstehen, die Bestimmungen dieses Bundesgesetzes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40033755","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40051204","since":"2004-05-01","amended_by":"BGBl. I Nr. 28/2004"} -->
 
 Kontingente für die befristete Zulassung von Ausländern
 § 5. (1) Im Falle eines vorübergehenden zusätzlichen Arbeitskräftebedarfs, der aus dem im Inland verfügbaren Arbeitskräftepotenzial nicht abgedeckt werden kann, ist der Bundesminister für Wirtschaft und Arbeit ermächtigt, innerhalb des hiefür nach der Niederlassungsverordnung (§ 18 FrG) vorgegebenen Rahmens jeweils mit Verordnung zahlenmäßige Kontingente
@@ -178,7 +178,7 @@ festzulegen.
 (3) Im Rahmen der gemäß Abs. 1 festgelegten Kontingente dürfen Beschäftigungsbewilligungen
 - 1. für befristet beschäftigte Ausländer mit einer Geltungsdauer von höchstens sechs Monaten und
 - 2. für Erntehelfer mit einer Geltungsdauer von höchstens sechs Wochen
-erteilt werden. Ausländer, die bereits über einen Aufenthaltstitel verfügen, sind dabei zu bevorzugen. Der Bundesminister für Wirtschaft und Arbeit kann festlegen, dass Beschäftigungsbewilligungen für Ausländer gemäß Z 1 um höchstens sechs Monate verlängert werden dürfen, sofern der Arbeitskräftebedarf des Arbeitgebers weiter besteht und nicht anderweitig abgedeckt werden kann. Im Falle einer durchgehenden Beschäftigung bis zu einem Jahr darf eine neue Beschäftigungsbewilligung für denselben Ausländer jedoch frühestens zwei Monate nach Beendigung der letzten bewilligten Beschäftigung erteilt werden.
+erteilt werden. Ausländer, die bereits über einen Aufenthaltstitel verfügen oder Niederlassungsfreiheit genießen, sind dabei zu bevorzugen. Der Bundesminister für Wirtschaft und Arbeit kann festlegen, dass Beschäftigungsbewilligungen für Ausländer gemäß Z 1 um höchstens sechs Monate verlängert werden dürfen, sofern der Arbeitskräftebedarf des Arbeitgebers weiter besteht und nicht anderweitig abgedeckt werden kann. Im Falle einer durchgehenden Beschäftigung bis zu einem Jahr darf eine neue Beschäftigungsbewilligung für denselben Ausländer jedoch frühestens zwei Monate nach Beendigung der letzten bewilligten Beschäftigung erteilt werden.
 (4) Im Falle einer nicht durchgehenden Beschäftigung dürfen für einen Ausländer Beschäftigungsbewilligungen im Rahmen von Kontingenten gemäß Abs. 1 und 2 nur für eine Gesamtdauer von zwölf Monaten innerhalb von 14 Monaten erteilt werden.
 (5) Für Ausländer, die über einen Aufenthaltstitel zum Zweck des Studiums oder einer Schulausbildung verfügen, dürfen Beschäftigungsbewilligungen im Rahmen von Kontingenten gemäß Abs. 1 und 2 nur für eine Gesamtdauer von höchstens drei Monaten pro Kalenderjahr erteilt werden.
 (6) Beschäftigungsbewilligungen mit einer Geltungsdauer von höchstens sechs Wochen, die für einen an sich zur sichtvermerksfreien Einreise berechtigten Ausländer erteilt werden, sind in dessen Reisedokument ersichtlich zu machen.
@@ -398,7 +398,7 @@ Aufenthaltsverfestigte Ausländer
 § 17. Ausländer, die über einen Niederlassungsnachweis (§ 24 FrG) verfügen, sind zur Ausübung einer Beschäftigung im gesamten Bundesgebiet berechtigt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40033779","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
+<!-- {"label":"§ 18","id":"NOR40051205","since":"2004-05-01","amended_by":"BGBl. I Nr. 28/2004"} -->
 
 Abschnitt IV
 Betriebsentsandte Ausländer
@@ -414,7 +414,7 @@ Voraussetzungen für die Beschäftigung; Entsendebewilligung
 (9) Die Dauer der Arbeitsleistungen bzw. der Beschäftigung ist unabhängig von der Dauer des Einsatzes des einzelnen Ausländers bei diesen Arbeitsleistungen bzw. Beschäftigungen festzustellen.
 (10) Die Lohn- und Arbeitsbedingungen bezüglich § 4 Abs. 3 Z 4 und § 8 Abs. 1 sind als erfüllt anzusehen, wenn die Beschäftigung keine Gefährdung der Lohn- und Arbeitsbedingungen der inländischen Arbeitnehmer mit sich bringt.
 (11) Für Arbeiten, die im Bundesgebiet üblicherweise von Betrieben der Wirtschaftsklassen Hoch- und Tiefbau, Bauinstallation, sonstiges Baugewerbe und Vermietung von Baumaschinen und Baugeräten mit Bedienungspersonal gemäß der Systematik der ÖNACE erbracht werden, kann eine Entsendebewilligung nicht erteilt werden.
-(12) Die Beschäftigung von Ausländern, die nicht von § 1 Abs. 2 lit. m erfaßt sind und die von einem ausländischen Arbeitgeber mit Betriebssitz im Staatsgebiet eines Mitgliedstaates der Europäischen Union zur Erbringung einer vorübergehenden Dienstleistung in das Bundesgebiet entsandt werden, ist der regionalen Geschäftsstelle des Arbeitsmarktservice vor der Arbeitsaufnahme anzuzeigen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice hat binnen sechs Wochen eine Anzeigebestätigung (EU-Entsendebestätigung) auszustellen. Für die Ausstellung der EU-Entsendebestätigung gelten, sofern in den folgenden Absätzen nicht anderes bestimmt ist, die Bestimmungen über die Entsendebewilligung. Sind die Voraussetzungen für die Ausstellung der EU-Entsendebestätigung nicht gegeben, gelten die übrigen Bestimmungen dieses Bundesgesetzes.
+(12) Die Beschäftigung von Ausländern, die nicht von § 1 Abs. 2 lit. l erfaßt sind und die von einem ausländischen Arbeitgeber mit Betriebssitz im Staatsgebiet eines Mitgliedstaates der Europäischen Union zur Erbringung einer vorübergehenden Dienstleistung in das Bundesgebiet entsandt werden, ist der regionalen Geschäftsstelle des Arbeitsmarktservice vor der Arbeitsaufnahme anzuzeigen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice hat binnen sechs Wochen eine Anzeigebestätigung (EU-Entsendebestätigung) auszustellen. Für die Ausstellung der EU-Entsendebestätigung gelten, sofern in den folgenden Absätzen nicht anderes bestimmt ist, die Bestimmungen über die Entsendebewilligung. Sind die Voraussetzungen für die Ausstellung der EU-Entsendebestätigung nicht gegeben, gelten die übrigen Bestimmungen dieses Bundesgesetzes.
 (13) Die EU-Entsendebestätigung ist auszustellen, wenn
 - 1. der Ausländer im Staat des Betriebssitzes ordnungsgemäß und dauerhaft seit mindestens einem Jahr in einem direkten Arbeitsverhältnis zum entsendenden Arbeitgeber steht oder mit diesem einen unbefristeten Arbeitsvertrag abgeschlossen hat und über die entsprechenden Bewilligungen des Entsendestaates für die Beschäftigung von Drittstaatsangehörigen verfügt und
 - 2. die österreichischen Lohn- und Arbeitsbedingungen, insbesondere gemäß § 7b Abs. 1 und 2 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, sowie die sozialversicherungsrechtlichen Bestimmungen eingehalten werden.
@@ -535,7 +535,7 @@ Datenübermittlung
 - 2. das Ausstellungsdatum des Niederlassungsnachweises.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40037108","since":"2003-01-01","amended_by":"BGBl. I Nr. 160/2002"} -->
+<!-- {"label":"§ 28","id":"NOR40051206","since":"2004-05-01","amended_by":"BGBl. I Nr. 28/2004"} -->
 
 **Strafbestimmungen**
 § 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
@@ -561,7 +561,8 @@ mit Geldstrafe bis zu 1 000 Euro;
 - 5. wer
   - a) entgegen § 18 Abs. 12 bis 16 als Arbeitgeber mit Betriebssitz in einem Mitgliedstaat der Europäischen Union einen Ausländer ohne Staatsangehörigkeit eines Mitgliedstaates des EWR ohne EU-Entsendebestätigung im Inland beschäftigt, oder
   - b) entgegen § 18 Abs. 12 bis 16 Arbeitsleistungen eines Ausländers ohne Staatsangehörigkeit eines Mitgliedstaates des EWR in Anspruch nimmt, der von seinem Arbeitgeber mit Betriebssitz in einem Mitgliedstaat der Europäischen Union zur Arbeitsleistung nach Österreich entsandt wird, ohne dass für diesen eine EU-Entsendebestätigung ausgestellt wurde,
-mit Geldstrafe bis zu 1 200 Euro.
+mit Geldstrafe bis zu 1 200 Euro;
+- 6. wer entgegen dem § 32a Abs. 4 einen EU-Bürger, dessen Ehegatten oder Kind ohne Bestätigung gemäß § 32a Abs. 2 oder 3 beschäftigt, mit Geldstrafe bis zu 500 Euro.
 (2) Die Verjährungsfrist (§ 31 Abs. 2 des Verwaltungsstrafgesetzes - VStG 1950, BGBl. Nr. 172) für Verwaltungsübertretungen gemäß Abs. 1 beträgt ein Jahr.
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 (4) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), zu erstatten, in allen anderen Fällen aber an die Aufsichtsbehörde.
@@ -635,6 +636,23 @@ Abschnitt VIII
 (6) Befreiungsscheine, die vor dem 1. Jänner 2003 nach diesem Bundesgesetz ausgestellt wurden, bleiben bis zum Ablauf ihrer jeweiligen Geltungsdauer gültig.
 (7) Verordnungen, die vor dem 1. Jänner 2003 auf Grund des § 9 FrG erlassen wurden, gelten als Verordnungen gemäß § 5 weiter.
 (8) Beschäftigungsbewilligungen, die vor dem 1. Jänner 2003 gemäß § 9 FrG erteilt wurden, sind Beschäftigungsbewilligungen gemäß § 5 gleichzuhalten.
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40051208","since":"2004-05-01","amended_by":"BGBl. I Nr. 28/2004"} -->
+
+Übergangsbestimmungen zur EU-Erweiterung
+§ 32a. (1) § 1 Abs. 2 lit. l gilt – mit Ausnahme der Staatsangehörigen der Republik Malta und der Republik Zypern – nicht für Staatsangehörige jener Mitgliedstaaten der Europäischen Union, die am 1. Mai 2004 auf Grund des Vertrages über den Beitritt der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik zur Europäischen Union (Beitrittsvertrag), Amtsblatt der Europäischen Union Nr. L 236 vom 23. September 2003, Seite 17 und Nr. C 227 E vom 23. September 2003, der Europäischen Union beitreten, es sei denn, sie sind Ehegatten oder Kinder eines österreichischen Staatsbürgers oder eines Staatsangehörigen eines anderen Mitgliedstaates des Europäischen Wirtschaftsraumes (EWR), der bereits vor In-Kraft-Treten des Beitrittsvertrages dem EWR angehörte.
+(2) Den EU-Bürgern gemäß Abs. 1 ist vom Arbeitsmarktservice das Recht auf Zugang zum Arbeitsmarkt schriftlich zu bestätigen, wenn sie
+- 1. am Tag des Beitritts oder nach dem Beitritt rechtmäßig im Bundesgebiet beschäftigt sind und ununterbrochen mindestens zwölf Monate zum Arbeitsmarkt zugelassen waren oder
+- 2. die Voraussetzungen für einen Befreiungsschein (§ 15) erfüllen oder
+- 3. seit fünf Jahren im Bundesgebiet dauernd niedergelassen sind und über ein regelmäßiges Einkommen aus erlaubter Erwerbstätigkeit verfügen.
+(3) Ehegatten und Kindern (§ 1 Abs. 2 lit. l) von EU-Bürgern gemäß Abs. 2 ist vom Arbeitsmarktservice das Recht auf Zugang zum Arbeitsmarkt schriftlich zu bestätigen, wenn sie mit diesem am Tag des Beitritts oder, sofern sie erst später nachziehen, mindestens 18 Monate einen gemeinsamen rechtmäßigen Wohnsitz im Bundesgebiet haben. Ab dem 1. Mai 2006 ist diesen Ehegatten und Kindern die Bestätigung unabhängig von der Dauer des Aufenthaltes im Bundesgebiet auszustellen.
+(4) Bestätigungen gemäß Abs. 2 und 3 sind vor Beginn der Beschäftigung einzuholen. Der Arbeitgeber hat eine Ausfertigung der Bestätigung im Betrieb zur Einsichtnahme bereitzuhalten. Die Bestätigungen erlöschen bei Ausreise aus dem Bundesgebiet aus einem nicht nur vorübergehenden Grunde.
+(5) Alle auf Grund einer Beschäftigungsbewilligung, einer Arbeitserlaubnis, eines Befreiungsscheines, eines Niederlassungsnachweises oder einer Bestätigung gemäß Abs. 2 oder 3 beschäftigten und alle arbeitslos vorgemerkten EU-Bürger gemäß Abs. 1 sind auf die Bundeshöchstzahl (§ 12a) und auf die Landeshöchstzahlen (§ 13) anzurechnen. Gleiches gilt für deren Ehegatten und Kinder.
+(6) Für die Beschäftigung von EU-Bürgern gemäß Abs. 1 oder von Drittstaatsangehörigen, die von einem Arbeitgeber mit Betriebssitz in der Tschechischen Republik, in der Republik Estland, in der Republik Lettland, in der Republik Litauen, in der Republik Ungarn, in der Republik Polen, in der Republik Slowenien oder in der Slowakischen Republik zur vorübergehenden Erbringung von Dienstleistungen in einem Dienstleistungssektor, für den nach Nr. 13 des Übergangsarrangements zum Kapitel Freizügigkeit im Beitrittsvertrag (Liste nach Art. 24 der Beitrittsakte in den Anhängen V und VI, VIII bis X sowie XII bis XIV) Einschränkungen der Dienstleistungsfreiheit gemäß Art. 49 EGV zulässig sind, in das Bundesgebiet entsandt werden, ist § 18 Abs. 1 bis 11 anzuwenden. In einem Dienstleistungssektor, in dem Einschränkungen nicht zulässig sind, ist § 18 Abs. 12 bis 16 anzuwenden.
+(7) Für die Beschäftigung von EU-Bürgern gemäß Abs. 1, die von einem Arbeitgeber mit Betriebssitz in einem nicht in Abs. 6 genannten EWR-Mitgliedstaat zur vorübergehenden Erbringung von Dienstleistungen in das Bundesgebiet entsandt werden, ist § 18 Abs. 12 bis 16 anzuwenden.
+(8) Arbeitgebern, die EU-Bürger gemäß Abs. 1 als Schlüsselkräfte beschäftigen wollen, ist auf Antrag eine Beschäftigungsbewilligung zu erteilen, wenn die Voraussetzungen der §§ 2 Abs. 5, 4 Abs. 1 und 3 (mit Ausnahme der Z 7) und 4b vorliegen.
+(9) EU-Bürgern gemäß Abs. 1 sowie deren Ehegatten und Kindern erteilte Berechtigungen zur Arbeitsaufnahme bleiben – unbeschadet der Abs. 2 bis 4 – bis zum Ablauf ihrer jeweiligen Geltungsdauer gültig.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12097780","since":"1976-01-01"} -->
