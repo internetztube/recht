@@ -2569,6 +2569,11 @@ Witwenprovisionen sind, wenn ihnen weniger als 25 Versicherungsjahre zugrunde li
 
 § 549. § 5 Abs. 2 zweiter Satz dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
 
+## § 550
+<!-- {"label":"§ 550","id":"NOR12094168","since":"1993-01-13","amended_by":"BGBl. Nr. 17/1993"} -->
+
+§ 550. Die Abs. 1 und 2 des § 293 in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
