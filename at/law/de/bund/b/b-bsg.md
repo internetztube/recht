@@ -539,7 +539,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (6) Der Dienstgeber muß in regelmäßigen Zeitabständen ermitteln, ob explosionsgefährliche oder brandgefährliche Arbeitsstoffe in einer für die Sicherheit der Bediensteten gefährlichen Konzentration vorliegen, wobei gegebenenfalls die Gesamtwirkung von mehreren gefährlichen Arbeitsstoffen sowie sonstige risikoerhöhende Bedingungen am Arbeitsplatz zu berücksichtigen sind. Diese Ermittlung ist zusätzlich auch bei Änderung der Bedingungen vorzunehmen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40002530","since":"1999-06-01"} -->
+<!-- {"label":"§ 42","id":"NOR12117076","since":"2000-01-01"} -->
 
 **Ersatz und Verbot von gefährlichen Arbeitsstoffen**
 § 42. (1) Krebserzeugende, erbgutverändernde, fortpflanzungsgefährdende und biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 dürfen nicht verwendet werden, wenn ein gleichwertiges Arbeitsergebnis erreicht werden kann
@@ -549,7 +549,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (3) Die Abs. 1 und 2 gelten auch für die in den Abs. 1 und 2 nicht genannten gefährlichen Arbeitsstoffe, sofern der damit verbundene Aufwand vertretbar ist.
 (4) Im Zweifelsfall entscheidet der Leiter der Zentralstelle auf Antrag des Arbeitsinspektorates oder des Dienststellenleiters, ob die Verwendung eines bestimmten Arbeitsstoffes oder die Anwendung eines bestimmten Arbeitsverfahrens nach den Abs. 1 oder 2 zulässig ist, wobei der jeweilige Stand der Technik und die jeweils aktuellen wissenschaftlichen Erkenntnisse zu berücksichtigen sind.
 (5) Die beabsichtigte Verwendung von krebserzeugenden, erbgutverändernden oder fortpflanzungsgefährdenden Arbeitsstoffen ist dem Arbeitsinspektorat schriftlich zu melden.
-(6) (Tritt erst mit Inkrafttreten einer Verordnung nach diesem BG, die die Meldung von biologischen Arbeitsstoffen regelt, in Kraft (vgl. § 99 Abs. 1).
+(6) Die erstmalige Verwendung biologischer Arbeitsstoffe der Gruppe 2, 3 oder 4 ist dem Arbeitsinspektorat mindestens 30 Tage vor dem Beginn der Arbeiten schriftlich zu melden. Nach Ablauf dieser Frist kann der Dienstgeber davon ausgehen, daß die Verwendung zulässig ist, solange er über keine anderen Erkenntnisse verfügt. Wenn an den Arbeitsprozessen oder Arbeitsverfahren wesentliche Änderungen vorgenommen werden, die für die Sicherheit oder Gesundheit am Arbeitsplatz von Bedeutung sind und auf Grund deren die Meldung überholt ist, hat eine neue Meldung zu erfolgen.
 (7) Auf Verlangen des Arbeitsinspektorates hat der Dienstgeber schriftlich darzulegen, aus welchen Gründen ein in Abs. 1 angeführter Arbeitsstoff verwendet wird und unter Vorlage von Unterlagen über die Ergebnisse seiner Untersuchungen zu begründen, warum ein Ersatz im Sinne der Abs. 1 oder 2 nicht möglich ist.
 
 ## § 43
