@@ -139,6 +139,17 @@ language_status: "official"
 
 § 23. In zweifelhaftem Falle, ob ein Kind lebendig oder todt geboren worden sey, wird das Erstere vermuthet. Wer das Gegentheil behauptet, muß es beweisen.
 
+## § 24
+<!-- {"label":"§ 24","id":"NOR12017714","since":"1939-07-15"} -->
+
+III. Aus dem Verhältnisse der Abwesenheit.
+§ 24. (Anm.: Aufgehoben durch § 55 Z 2 lit. a, dRGBl. I S 1186/1939.)
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12017715","since":"1939-07-15"} -->
+
+§ 25. (Anm.: Aufgehoben durch § 55 Z 2 lit. a, dRGBl. I S 1186/1939.)
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12017716","since":"1812-01-01"} -->
 
@@ -214,6 +225,22 @@ language_status: "official"
 
 **Rechtliche Wirkung des Rücktrittes vom Eheverlöbnisse.**
 § 46. Nur bleibt dem Theile, von dessen Seite keine gegründete Ursache zu dem Rücktritte entstanden ist, der Anspruch auf den Ersatz des wirklichen Schadens vorbehalten, welchen er aus diesem Rücktritte zu leiden beweisen kann.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR12017801","since":"1939-07-15"} -->
+
+und die Todeserklärung;
+§ 112. (Anm.: Aufgehoben durch § 55 Abs. 2 lit. a, dRGBl. I S 1186/1939.)
+
+## § 113
+<!-- {"label":"§ 113","id":"NOR12017802","since":"1939-07-15"} -->
+
+§ 113. (Anm.: Aufgehoben durch § 55 Abs. 2 lit. a, dRGBl. I S 1186/1939.)
+
+## § 114
+<!-- {"label":"§ 114","id":"NOR12017803","since":"1939-07-15"} -->
+
+§ 114. (Anm.: Aufgehoben durch § 55 Abs. 2 lit. a, dRGBl. I S 1186/1939.)
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12017860","since":"1812-01-01"} -->
@@ -411,6 +438,16 @@ d) für Ungeborne;
 f) für Abwesende und für unbekannte Theilnehmer
 an einem Geschäfte;
 § 276. Die Bestellung eines Curators für Abwesende, oder für die dem Gerichte zur Zeit noch unbekannten Theilnehmer an einem Geschäfte findet dann Statt, wenn sie keinen ordentlichen Sachwalter zurückgelassen haben, ohne solchen aber ihre Rechte durch Verzug gefährdet, oder die Rechte eines Andern in ihrem Gange gehemmet würden. Ist der Aufenthaltsort eines Abwesenden bekannt, so muß ihn sein Curator von der Lage seiner Angelegenheiten unterrichten, und diese Angelegenheiten, wenn keine andere Verfügung getroffen wird, wie jene eines Minderjährigen besorgen.
+
+## § 277
+<!-- {"label":"§ 277","id":"NOR12018003","since":"1939-07-15"} -->
+
+§ 277. (Anm.: Aufgehoben durch § 55 Abs. 2 lit. a, dRGBl. I S 1186/1939.)
+
+## § 278
+<!-- {"label":"§ 278","id":"NOR12018004","since":"1939-07-15","amended_by":"dRGBl. I S 1186/1939"} -->
+
+§ 278. Der Tag, an welchem eine Todeserklärung ihre Rechtskraft erlangt hat, wird für den rechtlichen Sterbetag eines Abwesenden gehalten, doch schließt eine Todeserklärung den Beweis nicht aus, daß der Abwesende früher oder später gestorben; oder, daß er noch am Leben sey. Kommt ein solcher Beweis zu Stande, so ist derjenige, welcher auf den Grund der gerichtlichen Todeserklärung ein Vermögen in Besitz genommen hat, wie ein anderer redlicher Besitzer zu behandeln.
 
 ## § 285
 <!-- {"label":"§ 285","id":"NOR12018010","since":"1812-01-01"} -->
