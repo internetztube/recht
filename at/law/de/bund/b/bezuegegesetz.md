@@ -74,6 +74,14 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 § 9. (1) Den obersten Organen im Sinne des § 1 Abs. 1 gebührt neben ihren Bezügen ein monatlicher Auslagenersatz, bei dessen Ermittlung von dem Bezug auszugehen ist, der sich nach den Vorschriften dieses Bundesgesetzes unter Zugrundelegung des Gehaltes eines Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen sowie einer allfälligen Amtszulage ergeben würde.
 (2) Der Auslagenersatz des Bundespräsidenten und des Bundeskanzlers beträgt 30 vH, der Auslagenersatz der übrigen Mitglieder der Bundesregierung, der Landeshauptmänner, des Präsidenten des Rechnungshofes, der Staatssekretäre, der Mitglieder der Volksanwaltschaft, der Präsidenten des Nationalrates, des Vorsitzenden des Bundesrates und seiner Stellvertreter und des Vizepräsidenten des Rechnungshofes beträgt 40 vH, der Auslagenersatz der übrigen Mitglieder des Nationalrates und des Bundesrates beträgt 25 vH des nach Abs. 1 zu ermittelnden Bezuges.
 
+## Art. 2 § 10
+<!-- {"label":"Art. 2 § 10","id":"NOR12007557","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+
+§ 10. (1) Der Bundespräsident, Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder der Volksanwaltschaft, Landeshauptmänner und der Präsident sowie der Vizepräsident des Rechnungshofes erleiden, wenn sie Bedienstete einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds sind, deren Dienstrecht hinsichtlich Gesetzgebung in die Kompetenz des Bundes fällt, als solche in ihrer dienst- und besoldungsrechtlichen Stellung keine Einbuße. Ihr Diensteinkommen, ihre Ruhe- oder Versorgungsgenüsse werden jedoch, solange sie einen im § 5 oder § 6 bezeichneten Bezug erhalten, so weit stillgelegt, als sie nicht einen Bezug auf Grund dieses Gesetzes übersteigen. Die Zeit der Stillegung ist für die Bemessung des Ruhe- oder Versorgungsgenusses ohne Leistung eines Pensionsbeitrages anrechenbar. Eine bestehende Sozialversicherung wird durch die Stillegung nicht berührt.
+(2) Beim Bundespräsidenten, bei Mitgliedern der Bundesregierung, bei Staatssekretären, bei Mitgliedern der Volksanwaltschaft, bei Landeshauptmännern und beim Präsidenten sowie beim Vizepräsidenten des Rechnungshofes, die Bedienstete (Empfänger eines Ruhe- oder Versorgungsgenusses) einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds sind, deren Dienstrecht hinsichtlich Gesetzgebung nicht in die Kompetenz des Bundes fällt, verringert sich der im § 5 oder § 6 genannte Bezug um ihr Nettodiensteinkommen (um ihren Nettoruhe- oder Nettoversorgungsgenuß), soweit nicht in den für sie geltenden Dienstrechtsvorschriften die Stillegung des Diensteinkommens (Ruhe- bzw. Versorgungsgenusses) für den Fall vorgesehen ist, daß sie einen im § 5 oder § 6 genannten Bezug erhalten. Unter dem Nettodiensteinkommen (Nettoruhe-, Nettoversorgungsgenuß) sind die steuerpflichtigen Einkünfte aus Dienstverhältnissen im Sinne des ersten Satzes (der steuerpflichtige Ruhe-, Versorgungsgenuß), vermindert um die darauf entfallende Lohnsteuer, zu verstehen.
+(3) Solange der Bundespräsident, Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder der Volksanwaltschaft, Landeshauptmänner der Präsident oder Vizepräsident des Rechnungshofes einen Bezug nach § 5 oder § 6 erhalten, werden Ruhebezüge als ehemaliges Mitglied des Nationalrates oder des Bundesrates stillgelegt. Beziehen solche Organe einen Ruhebezug als ehemaliges Mitglied eines Landtages oder einer Landesregierung, so verringert sich der nach § 5 oder § 6 gebührende Bezug um diese Nettoruhebezüge.
+(4) Die Bestimmungen der Abs. 1 bis 3 sowie der §§ 6 und 7 gelten sinngemäß auch für die im Art. 71 des Bundes-Verfassungsgesetzes genannten Personen.
+
 ## Art. 2 § 11
 <!-- {"label":"Art. 2 § 11","id":"NOR12007558","since":"1972-07-01"} -->
 
@@ -97,11 +105,26 @@ der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung 
 
 § 13. Der Beitrag, den der Bund nach den bestehenden Bestimmungen den einzelnen Ländern als Entschädigung für die Stellvertreter des Landeshauptmannes zu leisten hat, beträgt 80 v. H. des einem Landeshauptmann nach § 6 zukommenden Anfangsbezuges.
 
+## Art. 2 § 14
+<!-- {"label":"Art. 2 § 14","id":"NOR12007561","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+
+§ 14. (1) Die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Volksanwaltschaft, die Landeshauptmänner und der Präsident sowie der Vizepräsident des Rechnungshofes erhalten, wenn sie ununterbrochen mindestens sechs Monate im Amt waren, für die Dauer von drei Monaten, wenn sie ununterbrochen mindestens ein Jahr im Amt waren, für die Dauer von sechs Monaten, wenn sie aber ununterbrochen mindestens drei Jahre im Amt waren, für die Dauer eines Jahres nach Beendigung ihrer Amtstätigkeit den ihnen im Monat des Ausscheidens gebührenden Bezug unter anteilsmäßiger Berücksichtigung von Sonderzahlungen. Sie erhalten diesen Bezug unter anteilsmäßiger Berücksichtigung von Sonderzahlungen für die Dauer von sechs statt drei Monaten beziehungsweise von einem Jahr statt sechs Monaten, wenn nicht mindestens ein Jahr nach Beendigung ihrer Amtstätigkeit ein Ruhebezug anfällt (§ 39 Abs. 1). Der Anspruch auf Fortzahlung besteht nur solange, als nicht auf Grund eines Antrages ein Anspruch auf Ruhebezug bestehen würde (§ 35 Abs. 1 und § 39). Ein Ausscheiden aus dem Amt unter Betrauung mit der Fortführung der Verwaltung (Art. 71 B-VG) gilt nicht als Unterbrechung der Amtstätigkeit. § 10 Abs. 1 bis 3 und § 16 Abs. 1 sind sinngemäß anzuwenden.
+(2) Die Mitglieder des Nationalrates erhalten, wenn sie diese Funktion ununterbrochen mindestens drei Jahre ausgeübt haben, nach Beendigung dieser Funktionsausübung eine einmalige Entschädigung. Diese Entschädigung beträgt das Dreifache und erhöht sich nach 15 Jahren auf das Zwölffache des ihnen im Monat des Ausscheidens gebührenden Bezuges unter anteilsmäßiger Berücksichtigung von Sonderzahlungen. Für Zeiträume zwischen drei und 15 Jahren gebührt die dem Zeitausmaß entsprechende Entschädigung; hiebei sind Zeiträume von mindestens einem halben Jahr als ganzes Jahr zu zählen. Die nach diesen Bestimmungen zustehende Entschädigung verdoppelt sich, höchstens jedoch auf das Zwölffache, wenn das Mitglied ausscheidet, ohne daß innerhalb eines Jahres nach dem Ausscheiden ein Ruhebezug anfällt (§ 27 Abs. 1). Die Entschädigung gebührt nicht, wenn ein Mitglied des Nationalrates deshalb von dieser Funktion ausscheidet, weil es zum Bundespräsidenten gewählt, zum Mitglied der Bundesregierung, zum Staatssekretär ernannt oder zum Mitglied der Volksanwaltschaft, zum Landeshauptmann, zum Mitglied einer Landesregierung, zum Präsidenten oder Vizepräsidenten des Rechnungshofes gewählt wird. Der Anspruch auf Entschädigung lebt wieder auf, wenn die Amtstätigkeit in den genannten Funktionen beendet wird, ohne daß ein Anspruch nach Abs. 1 entstanden ist. Bei Mitgliedern einer Landesregierung treten an die Stelle des Anspruches nach Abs. 1 gleichartige Ansprüche nach den jeweiligen Landesgesetzen.
+(3) Unter den Voraussetzungen des Abs. 2 erhalten die Mitglieder des Bundesrates nach Beendigung der Funktionsausübung den ihnen im Monat des Ausscheidens gebührenden Bezug unter anteilsmäßiger Berücksichtigung von Sonderzahlungen. Wird ein Mitglied des Bundesrates in den Nationalrat gewählt oder berufen, so gebührt ihm anläßlich der Beendigung der Funktionsausübung als Mitglied des Bundesrates keine Entschädigung im Sinne des ersten Satzes; dies gilt auch, wenn zwischen der Funktionsbeendigung im Bundesrat und der Berufung in den Nationalrat ein Zeitraum von nicht mehr als drei Monaten liegt.
+(4) Scheidet ein Mitglied des Nationalrates oder ein Mitglied des Bundesrates durch Tod aus seiner Funktion aus, so sind die nach den Abs. 2 und 3 zustehenden Bezüge unter anteilsmäßiger Berücksichtigung von Sonderzahlungen im Ausmaß von 50 v. H. an die Verlassenschaft anzuweisen. In diesem Fall ist eine Mindestfunktionsdauer im Sinne des Abs. 2 erster Satz nicht erforderlich.
+(5) Endet die Funktion eines Mitgliedes des Nationalrates oder des Bundesrates, so werden ihm für die Berechnung der Ansprüche nach den Abs. 2 und 3 die Zeiträume, während der er der anderen gesetzgebenden Körperschaft des Bundes angehört hat, zugezählt, wenn eine einmalige Entschädigung nach dem Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, oder eine einmalige Entschädigung nach diesem Bundesgesetz für diese frühere Mitgliedschaft nicht geleistet worden ist.
+
 ## Art. 3 § 15
 <!-- {"label":"Art. 3 § 15","id":"NOR12007562","since":"1972-07-01"} -->
 
 Artikel III
 § 15. Für die in diesem Bundesgesetz geregelten Bezüge gilt - unbeschadet der Bestimmung des § 2 Abs. 1 und 2 - auch der Monat als ganzer, in den der Beginn oder das Ende der Amtswirksamkeit fällt.
+
+## Art. 3 § 16
+<!-- {"label":"Art. 3 § 16","id":"NOR12007563","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+
+§ 16. (1) Gebühren nach diesem Bundesgesetz für denselben kalendermäßigen Zeitraum mehrere Bezüge, so wird nur einer, und zwar der jeweils höhere Bezug, ausgezahlt.
+(2) Entstehen innerhalb eines Jahres Ansprüche auf Fortzahlung des Bezuges nach § 14 Abs. 1 und auf eine einmalige Entschädigung nach § 14 Abs. 2 oder Abs. 3, so gebührt lediglich der sich aus dem höheren Anspruch ergebende Betrag. Bereits ausbezahlte Beträge sind aufzurechnen.
 
 ## Art. 3 § 17
 <!-- {"label":"Art. 3 § 17","id":"NOR12007564","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
@@ -201,6 +224,11 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 
 § 30. Hat ein Mitglied des Nationalrates oder des Bundesrates, das im Jahre 1934 einer dieser Körperschaften angehört hat, infolge politischer oder rassischer Verfolgung (§ 1 des Opferfürsorgegesetzes) den Tod gefunden, so gebühren seinen Hinterbliebenen Versorgungsbezüge unter voller Anrechnung der Zeit vom Ausscheiden aus der Körperschaft im Jahre 1934 bis zum 26. April 1945.
 
+## Art. 4 § 30a
+<!-- {"label":"Art. 4 § 30a","id":"NOR12007578","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+
+§ 30a. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
+
 ## Art. 4 § 31
 <!-- {"label":"Art. 4 § 31","id":"NOR12007579","since":"1977-03-12","amended_by":"BGBl. Nr. 122/1977"} -->
 
@@ -216,6 +244,16 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 
 § 33. (1) Wird ein ehemaliges Mitglied des Nationalrates oder des Bundesrates, das keinen Anspruch auf einen Ruhebezug erlangt hat, in einen Landtag gewählt, so hat der Bund auf Antrag des Mitgliedes die nach § 12 geleisteten Beiträge dem Land zu überweisen. Diese Überweisung hat jedoch nur dann zu erfolgen, wenn auf Grund der in Betracht kommenden landesgesetzlichen Bestimmungen Mitglieder des Landtages von ihren Entschädigungen Beiträge mindestens in der im § 12 Abs. 3 vorgesehenen Höhe zu leisten haben. Erreichen diese Beiträge nicht diese Höhe, so ist nur der entsprechende Teil der Überweisung zu leisten.
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
+
+## Art. 5 § 34
+<!-- {"label":"Art. 5 § 34","id":"NOR12007582","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+
+Artikel V
+§ 34. (1) Dem Bundespräsidenten gebührt nach Beendigung seiner Amtstätigkeit, solange er weder eine öffentliche Amtstätigkeit ausübt noch einer Erwerbstätigkeit nachgeht, ein Ruhebezug im Ausmaß von 80 v. H. seines Bezuges.
+(2) Die Hinterbliebenen des Bundespräsidenten haben nach Maßgabe der Bestimmungen des § 28 Abs. 2 Anspruch auf Versorgungsbezüge.
+(3) Der Witwenversorgungsbezug beträgt 60 v. H., der Waisenversorgungsbezug für eine Halbwaise 12 v. H. und der Waisenversorgungsbezug für eine Vollwaise 30 v. H. des Ruhebezuges.
+(4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
+(5) Auf die nach Abs. 1 bis 4 zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß anzuwenden.
 
 ## Art. 6 § 35
 <!-- {"label":"Art. 6 § 35","id":"NOR12007583","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
@@ -239,6 +277,28 @@ Artikel VI
 <!-- {"label":"Art. 6 § 37","id":"NOR12007585","since":"1972-07-01"} -->
 
 § 37. Der Ruhebezug beträgt nach Vollendung des vierten Jahres der Funktionsdauer 50 v. H. des Bezuges nach § 35 Abs. 2 und erhöht sich für jedes weitere Jahr der Funktionsdauer um 6 v. H. dieses Bezuges. Der Ruhebezug darf 80 v. H. des Bezuges nach § 35 Abs. 2 nicht übersteigen.
+
+## Art. 6 § 38
+<!-- {"label":"Art. 6 § 38","id":"NOR12007586","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+
+§ 38. Besteht neben dem Anspruch auf Ruhebezug nach § 35 ein Anspruch auf
+- a) einen Bezug nach den §§ 3 und 4 in Verbindung mit den §§ 7 und 8 Abs. 1,
+- b) einen Ruhebezug nach § 24,
+- c) einen Bezug nach § 5 oder einen Ruhebezug nach § 34,
+- d) eine Entschädigung oder ein Ruhebezug nach dem Verfassungsgerichtshofgesetz 1953, BGBl. Nr. 85,
+- e) Zuwendungen, die für die Tätigkeit als Mitglied eines Landtages, als Mitglied einer Landesregierung, als Bürgermeister oder als Mitglied eines Gemeinderates oder eines Gemeindevorstandes gewährt werden,
+- f) ein Diensteinkommen oder einen Ruhe-(Versorgungs-)bezug (ausgenommen eine Hilflosenzulage) aus einem Dienstverhältnis zu einer Gebietskörperschaft, zu einem Fonds, zu einer Stiftung oder zu einer Anstalt, die von Organen einer Gebietskörperschaft oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaft bestellt sind,
+- g) ein Einkommen oder einen Ruhegenuß aus der Tätigkeit als Mitglied des Vorstandes oder als Geschäftsführer von Unternehmungen, die Gesellschaften, Unternehmungen oder Betriebe zum Gegenstand haben, die vom Verstaatlichungsgesetz, BGBl. Nr. 168/1946, oder vom zweiten Verstaatlichungsgesetz, BGBl. Nr. 81/1947, erfaßt sind, oder von sonstigen Unternehmungen, bei denen oberste Organe der Vollziehung der Bundes einschließlich der Bundesregierung hinsichtlich von Gesellschaftsorganen ein Bestellungs- oder Bestätigungsrecht ausüben oder an denen der Bund mit wenigstens 50 v. H. beteiligt ist, sowie aus der Tätigkeit als Mitglied des Generalrates der Oesterreichischen Nationalbank,
+- h) Vergütungen aus der Tätigkeit als Mitglied des Aufsichtsrates von Unternehmungen der in lit. g genannten Art, wobei jedoch die Mitgliedschaft zu zwei Aufsichtsräten außer Betracht bleibt,
+- i) wiederkehrende Geldleistungen aus der gesetzlichen Pensions- und Unfallversicherung (ausgenommen ein Hilflosenzuschuß und Pensionsleistungen auf Grund einer freiwilligen Weiter- oder Höherversicherung),
+- j) einen außerordentlichen Versorgungsgenuß, der im Hinblick auf die Ausübung einer der im § 35 Abs. 1, 3 und 4 genannten Funktionen gewährt wurde,
+so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis j genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
+
+## Art. 6 § 39
+<!-- {"label":"Art. 6 § 39","id":"NOR12007587","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+
+§ 39. (1) Der Ruhebezug gebührt dem obersten Organ im Sinne des § 35 Abs. 1 von dem dem Ausscheiden aus der Funktion, frühestens jedoch vor dem der Vollendung des 55. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
+(2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 
 ## Art. 6 § 40
 <!-- {"label":"Art. 6 § 40","id":"NOR12007588","since":"1972-07-01"} -->
