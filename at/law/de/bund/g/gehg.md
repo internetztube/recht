@@ -615,13 +615,18 @@ keinen Anspruch auf Bezüge hat, ist kein Pensionsbeitrag zu leisten.
 (13) Die Zeit der Außerdienststellung gemäß Art. 147 Abs. 2 vierter Satz B-VG ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nur dann zu berücksichtigen, wenn der Beamte dies innerhalb des ersten Jahres der Außerdienststellung beantragt. In diesem Fall hat er Pensionsbeiträge von den durch die Außerdienststellung entfallenden Monatsbezügen und Sonderzahlungen zu entrichten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40010679","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 23","id":"NOR40031121","since":"2002-05-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vorschuß und Geldaushilfe
 § 23. (1) Ist der Beamte unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auf Antrag ein Vorschuß bis zur Höhe des dreifachen Monatsbezuges gewährt werden. Ist das Dienstverhältnis noch provisorisch, so ist die Höhe des Vorschusses mit dem Betrag begrenzt, der dem Beamten im Falle des Ausscheidens aus dem Dienstverhältnis als Abfertigung gebühren würde (§ 27 Abs. 1). Die Gewährung des Vorschusses kann von Sicherstellungen abhängig gemacht werden.
 (2) Der Vorschuß ist durch Abzug von den gebührenden Bezügen längstens binnen vier Jahren hereinzubringen; bei der Festsetzung der Abzugsraten ist auf die wirtschaftlichen Verhältnisse des Beamten billige Rücksicht zu nehmen. Der Beamte kann den Vorschuß auch vorzeitig zurückzahlen. Scheidet der Beamte aus dem Dienststand aus, so können zur Deckung eines noch nicht zur Gänze zurückgezahlten Vorschusses die dem ausscheidenden Beamten zustehenden Geldleistungen herangezogen werden.
 (3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des dreifachen Monatsbezuges übersteigt oder der binnen einem Zeitraum von mehr als vier Jahren zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für öffentliche Leistung und Sport erforderlich.
 (4) Ist der Beamte unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
+(5) Dem Beamten, gegen den Anzeige wegen des Verdachtes einer in Ausübung des Dienstes begangenen gerichtlich strafbaren Handlung erstattet worden ist, ist für die ihm nachweislich zu seiner zweckentsprechenden Rechtsverteidigung entstandenen notwendigen Kosten auf seinen Antrag eine Geldaushilfe bis zur Höhe des dreifachen Gehalts (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung zu gewähren, wenn
+- 1. nach Mitteilung des Staatsanwaltes die Anzeige zurückgelegt oder
+- 2. das Strafverfahren eingestellt oder
+- 3. der Beamte freigesprochen
+worden ist.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40010681","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -2703,6 +2708,18 @@ A 2000 2001 2002 2003 2004
 0,21875 0,1458 0,1604 0,175 0,1896 0,2042
 0,0047 0,0031 0,0034 0,0038 0,0041 0,0044
 0,125 0,0833 0,0916 0,1 0,1083 0,1167
+
+## § 83b
+<!-- {"label":"§ 83b","id":"NOR40031174","since":"2002-05-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+Rechtsschutzversicherung
+§ 83b. Der Bundesminister für öffentliche Leistung und Sport hat für Beamte des Exekutivdienstes eine Gruppenrechtsschutzversicherung abzuschließen. Gegenstand dieser Versicherung sind die Kosten einer zweckentsprechenden Rechtsverteidigung, die einem Beamten, gegen den wegen des Verdachtes einer in Ausübung des Dienstes begangenen gerichtlich strafbaren Handlung Anzeige erstattet wurde, daraus erwachsen. Abweichend von § 1 ist diese Versicherung auch für im Exekutivdienst verwendete Vertragsbedienstete abzuschließen.
+
+## § 83c
+<!-- {"label":"§ 83c","id":"NOR40031175","since":"2002-05-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+Ausgleichsmaßnahme für entgangenes Schmerzensgeld
+§ 83c. Dem Beamten des Exekutivdienstes, der die Voraussetzungen des § 4 des Wachebediensteten-Hilfeleistungsgesetzes, BGBl. Nr. 177/1992, erfüllt, kann, wenn eine gerichtliche Entscheidung über den geltend gemachten Schmerzensgeldbetrag nicht zulässig ist oder nicht erfolgen kann, eine einmalige Geldaushilfe bis zur Höhe des dreifachen Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung gewährt werden. Abweichend von § 1 gilt dies auch für im Exekutivdienst verwendete Vertragsbedienstete.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12109250","since":"1995-01-01"} -->
