@@ -201,7 +201,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 (3) In Zeiten empfindlicher Arbeitslosigkeit kann durch Verordnung des Bundesministers für soziale Verwaltung für einzelne Berufsgruppen, in denen die Beschäftigungslage besonders ungünstig ist, bestimmt werden, daß die Anwartschaft auch dann erfüllt ist, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches auf Arbeitslosengeld im Inland insgesamt 26 Wochen arbeitslosenversicherungspflichtig beschäftigt war.
 (4) Auf die Anwartschaft sind folgende im Inland zurückgelegte oder auf Grund inländischer Rechtsvorschriften erworbene Zeiten anzurechnen:
 - a) Zeiten, die der Arbeitslosenversicherungspflicht unterlagen, sowie Zeiten der Selbstversicherung in der Arbeitslosenversicherung;
-- b) die Zeit des Präsenz(Zivil)dienstes, wenn innerhalb der Rahmenfrist mindestens 13 Wochen sonstige Anwartschaftszeiten liegen;
+- b) die Zeit des Präsenz- oder Ausbildungs- oder Zivildienstes, wenn innerhalb der Rahmenfrist mindestens 13 Wochen sonstige Anwartschaftszeiten liegen;
 - c) Zeiten des Bezuges von Wochengeld oder Krankengeld aus einer Krankenversicherung auf Grund eines arbeitslosenversicherungspflichtigen Beschäftigungsverhältnisses;
 - d) bei Dienstverhältnissen von Arbeitern, die mindestens eine volle Woche gedauert haben und an einem Freitag oder Samstag enden, der darauffolgende Samstag und Sonntag oder darauffolgende Sonntag;
 - e) Zeiten einer krankenversicherungspflichtigen Beschäftigung als Lehrling.
@@ -213,7 +213,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 (7) Zeiten, die für die Beurteilung der Anwartschaft auf Karenzgeld herangezogen wurden, sind bei der Beurteilung der Anwartschaft auf Arbeitslosengeld nicht mehr zu berücksichtigen, es sei denn,
 - 1. das Kind, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, ist während des Bezuges des Karenzgeldes gestorben oder
 - 2. es wird Arbeitslosengeld für die Dauer einer Ausbildung gemäß § 18 Abs. 8 in Anspruch genommen.
-(8) Wird nach einem Bezug von Karenzgeld Arbeitslosengeld in Anspruch genommen, so gilt dies als weitere Inanspruchnahme im Sinne des Abs. 2.
+(8) Wird nach einem Bezug von Karenzgeld oder Weiterbildungsgeld Arbeitslosengeld in Anspruch genommen, so gilt dies als weitere Inanspruchnahme im Sinne des Abs. 2.
 (9) Hat ein Elternteil aus Anlaß der Geburt eines Kindes Karenzgeld auf Grund einer Anwartschaft im Ausmaß von weniger als 308 Tagen bezogen, dann vermindert sich für ihn die neuerlich erforderliche Anwartschaft auf Arbeitslosengeld für jeden von ihm weniger bezogenen Tag um einen halben Tag. Das Ergebnis ist auf volle Tage aufzurunden.
 
 ## Art. 2 § 15
@@ -225,8 +225,8 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
   - b) arbeitsuchend bei der regionalen Geschäftsstelle gemeldet gewesen ist oder Sondernotstandshilfe (§ 39) bezogen hat;
   - c) eine Abfertigung aus einem Dienstverhältnis bezogen hat;
   - d) sich einer Ausbildung oder beruflichen Maßnahme der Rehabilitation unterzogen hat, durch die er überwiegend in Anspruch genommen wurde;
-  - e) Präsenz- oder Zivildienst geleistet hat;
-  - f) einen Karenzurlaub im Sinne der gesetzlichen Vorschriften zurückgelegt oder Karenzgeld bezogen hat;
+  - e) Präsenz- oder Ausbildungs- oder Zivildienst geleistet hat;
+  - f) einen Karenzurlaub im Sinne der gesetzlichen Vorschriften zurückgelegt oder Karenzgeld oder Weiterbildungsgeld bezogen hat;
   - g) ein außerordentliches Entgelt im Sinne des § 17 des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, bezogen hat;
   - h) eine Sonderunterstützung nach den Bestimmungen des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, bezogen hat;
   - i) nach Erschöpfung des Anspruches auf Krankengeld aus der gesetzlichen Krankenversicherung nachweislich arbeitsunfähig gewesen ist;
@@ -238,7 +238,8 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 (2) Die Rahmenfristen nach § 14 Abs. 1 bis 3 verlängern sich weiters
 - 1. um Zeiträume, in denen der Arbeitslose im Inland
   - a) Krankengeld bzw. Wochengeld bezogen hat oder in einer Heil- oder Pflegeanstalt untergebracht gewesen ist;
-  - b) wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit, die nach ihrem Ausmaß der Arbeitsunfähigkeit gemäß § 8 dieses Bundesgesetzes gleichkommt, eine Pension aus der gesetzlichen Pensionsversicherung bezogen hat, und
+  - b) wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit, die nach ihrem Ausmaß der Arbeitsunfähigkeit gemäß § 8 dieses Bundesgesetzes gleichkommt, eine Pension aus der gesetzlichen Pensionsversicherung bezogen hat;
+  - c) einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 5, 6 oder 7 gemäß § 5 des Bundespflegegeldgesetzes (BPGG), BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze in häuslicher Umgebung gepflegt hat und gemäß § 77 Abs. 6 ASVG oder § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG in der Pensionsversicherung weiterversichert war und
 - 2. um Zeiträume, in denen der Arbeitslose im Ausland eine der in Z 1 angeführten vergleichbaren Leistungen wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit oder Krankheit bezogen hat, soweit mit dem betreffenden Staat zwischenstaatliche Regelungen über Arbeitslosenversicherung getroffen wurden oder dies in internationalen Verträgen festgelegt ist.
 (3) Der Bundesminister für soziale Verwaltung kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
 (4) Zeiten, die gemäß § 14 anwartschaftsbegründend sind, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
@@ -251,17 +252,17 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 - a) des Bezuges von Kranken- oder Wochengeld sowie bei Nichtgewährung von Krankengeld gemäß § 142 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes,
 - b) des Bezuges von Sonderunterstützung nach den Bestimmungen des Mutterschutzgesetzes,
 - c) der Unterbringung des Arbeitslosen in einer Heil- oder Pflegeanstalt,
-- d) des Bezuges einer Pension aus dem Versicherungsfall der Invalidität, der Berufsunfähigkeit oder der dauernden Erwerbsunfähigkeit, ausgenommen diese Pension wird im Anschluß an eine Maßnahme der beruflichen Rehabilitation, deren Ziel erreicht wurde (§ 300 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes), gewährt und der Anspruch auf Arbeitslosengeld wurde nach dieser Maßnahme erworben,
-- e) der Verbüßung einer Freiheitsstrafe sowie während einer anderweitigen auf behördlicher Anordnung beruhenden Anhaltung,
+- d) des Zeitraumes, für den Schadenersatz nach § 25 Abs. 2 der Konkursordnung (KO), RGBl. Nr. 337/1914, gebührt,
+- e) des Zeitraumes, für den Schadenersatz nach § 20d der Ausgleichsordnung (AO), BGBl. II Nr. 221/1934, gebührt,
 - f) des Bezuges von Entgelt gemäß § 5 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974,
 - g) des Aufenthaltes im Ausland, soweit nicht Abs. 3 oder Regelungen auf Grund internationaler Verträge anzuwenden sind,
-- h) des Präsenz(Zivil)dienstes,
+- h) des Präsenz- oder Ausbildungs- oder Zivildienstes,
 - i) des Bezuges von Karenzgeld,
 - j) des Bezuges von Übergangsgeld aus der gesetzlichen Pensions- und Unfallversicherung,
 - k) des Zeitraumes, für den Kündigungsentschädigung gebührt,
 - l) des Zeitraumes, für den Urlaubsentschädigung oder Urlaubsabfindung im Zeitpunkt der Auflösung des Beschäftigungsverhältnisses oder nach den Bestimmungen des Bauarbeiter-Urlaubsgesetzes 1972 zu einem späteren Zeitpunkt gebührt bzw. gewährt wird, nach Maßgabe des Abs. 4,
 - m) des Bezuges von Leistungen nach dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174/1963 in der jeweils geltenden Fassung.
-(2) Ist der Anspruch auf Kündigungsentschädigung strittig, oder wird Kündigungsentschädigung aus sonstigen Gründen nicht bezahlt, wird das Arbeitslosengeld (die Notstandshilfe) für diesen Zeitraum als Vorschuß auf die Kündigungsentschädigung gewährt. Wird der Arbeitgeber von der Gewährung des Vorschusses verständigt, so geht der Anspruch des Arbeitslosen auf die fällige Kündigungsentschädigung für denselben Zeitraum auf den Bund zugunsten der Arbeitslosenversicherung in der Höhe des als Arbeitslosengeld (Notstandshilfe) gewährten Vorschusses über und ist vom Arbeitgeber unbeschadet von Übertragungen, Verpfändungen oder Pfändungen der Kündigungsentschädigung vorrangig zu befriedigen. Das Recht auf gerichtliche Durchsetzung dieses Anspruches verbleibt jedoch beim Arbeitnehmer. Wird Insolvenz-Ausfallgeld nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977, für die Kündigungsentschädigung beantragt, so gilt das Gleiche hinsichtlich dieses Anspruches auf Insolvenz-Ausfallgeld und der Insolvenz-Ausfallgeld-Fonds tritt an die Stelle des Arbeitgebers. Findet der Übergang statt, so ist der Anspruch auf Arbeitslosengeld unter Bedachtnahme auf Abs. 1 lit. k neu zu bemessen.
+(2) Ist der Anspruch auf Kündigungsentschädigung strittig, oder wird Kündigungsentschädigung aus sonstigen Gründen nicht bezahlt, wird das Arbeitslosengeld (die Notstandshilfe) für diesen Zeitraum als Vorschuß auf die Kündigungsentschädigung gewährt. Wird der Arbeitgeber von der Gewährung des Vorschusses verständigt, so geht der Anspruch des Arbeitslosen auf die fällige Kündigungsentschädigung für denselben Zeitraum auf den Bund zugunsten der Arbeitslosenversicherung in der Höhe des als Arbeitslosengeld (Notstandshilfe) gewährten Vorschusses über und ist vom Arbeitgeber unbeschadet von Übertragungen, Verpfändungen oder Pfändungen der Kündigungsentschädigung vorrangig zu befriedigen. Das Recht auf gerichtliche Durchsetzung dieses Anspruches verbleibt jedoch beim Arbeitnehmer. Wird Insolvenz-Ausfallgeld nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977, für die Kündigungsentschädigung beantragt, so gilt das Gleiche hinsichtlich dieses Anspruches auf Insolvenz-Ausfallgeld und der Insolvenz-Ausfallgeld-Fonds tritt an die Stelle des Arbeitgebers. Findet der Übergang statt, so ist der Anspruch auf Arbeitslosengeld unter Bedachtnahme auf Abs. 1 lit. k neu zu bemessen. Dem Anspruch auf Kündigungsentschädigung steht der Anspruch auf Schadenersatz nach § 25 Abs. 2 KO bzw. nach § 20d AO gleich, wobei der Anspruch auf Arbeitslosengeld unter Bedachtnahme auf Abs. 1 lit. d bzw. Abs. 1 lit. e neu zu bemessen ist.
 (3) Auf Antrag des Arbeitslosen ist das Ruhen des Arbeitslosengeldes gemäß Abs. 1 lit. g bei Vorliegen berücksichtigungswürdiger Umstände nach Anhörung des Regionalbeirates bis zu drei Monate während eines Leistungsanspruches (§ 18) nachzusehen. Berücksichtigungswürdige Umstände sind Umstände, die im Interesse der Beendigung der Arbeitslosigkeit gelegen sind, insbesondere wenn sich der Arbeitslose ins Ausland begibt, um nachweislich einen Arbeitsplatz zu suchen oder um sich nachweislich beim Arbeitgeber vorzustellen oder um sich einer Ausbildung zu unterziehen, oder Umstände, die auf zwingenden familiären Gründen beruhen.
 (4) Gebührt Urlaubsentschädigung oder Urlaubsabfindung im Zeitpunkt der Auflösung des Beschäftigungsverhältnisses, beginnt der Ruhenszeitraum mit dem Ende des anspruchsbegründenden Beschäftigungsverhältnisses, besteht jedoch auch Anspruch auf Kündigungsentschädigung mit dem Ende des Zeitraumes, für den Kündigungsentschädigung gebührt. Ist der Anspruch auf Urlaubsentschädigung oder Urlaubsabfindung strittig oder wird Urlaubsentschädigung oder Urlaubsabfindung aus sonstigen Gründen (zB Konkurs des Arbeitgebers) nicht bezahlt, so ist Abs. 2 sinngemäß anzuwenden. Wird hingegen Urlaubsabfindung nach dem Bauarbeiter-Urlaubsgesetz 1972 gewährt, beginnt der Ruhenszeitraum mit dem 8. Tag, der auf die Zahlbarstellung durch die Urlaubskasse der Arbeiter in der Bauwirtschaft folgt. Ansprüche auf Tagesteile bleiben immer außer Betracht.
 
