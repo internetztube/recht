@@ -1737,6 +1737,21 @@ Dem Staatsanwalt ist Anzeige zu erstatten, wenn der Gemeinschuldner die Vorlage 
 - 2. Stellt der Gemeinschuldner ab 1. Jänner 1995 den Antrag auf Abschließung eines Zwangsausgleichs, so sind §§ 141, 154 und 156 KO in der Fassung des Art. I anzuwenden.
 (4) Ein Konkursantrag einer natürlichen Person ist nicht deshalb unzulässig, weil vor dem Inkrafttreten dieses Bundesgesetzes ein Konkurs aufgehoben oder ein Konkursantrag mangels eines zur Deckung der Kosten des Konkursverfahrens hinreichenden Vermögens abgewiesen wurde. § 142 Z 1 KO ist nicht anzuwenden.
 
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12160295","since":"1994-03-05"} -->
+
+**Artikel VIII**
+**Inkrafttreten**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 153/1994, zu den §§ 25, 46, 141, 147, 150 und 154, RGBl. Nr. 337/1914)**
+(1) Art. I Z 1, 2, 3 lit. a, Z 4 und 5, Art. II sowie Art. IV bis VII dieses Bundesgesetzes treten mit 1. März 1994 in Kraft.
+(2) Art. I Z 3 lit. b und Z 6 dieses Bundesgesetzes treten mit 1. Jänner 1995 in Kraft.
+(3) Art. I Z 1, 2, 3 lit. a, Z 4 und 5 und Art. II sind auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
+(4) Stellt der Gemeinschuldner in einem am 1. März 1994 anhängigen Konkursverfahren den Antrag auf Abschluß eines Zwangsausgleichs, so ist § 147 KO in der Fassung des Art. I Z 4 anzuwenden.
+(5) § 277 HGB in der Fassung des Art. IV Z 2 dieses Bundesgesetzes, §§ 104, 125, 126, 127, 188, 195, 211 und 258 AktG in der Fassung des Art. V dieses Bundesgesetzes sowie die §§ 22 und 35 GmbHG in der Fassung des Art. VI Z 3 und 4 dieses Bundesgesetzes sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1993 beginnen.
+(6) § 31a GGG (einschließlich der in dieser Gesetzesstelle genannten Ausgangsgrundlage für die Neufestsetzung fester Gebühren) ist auch für die in Art. VII zahlenmäßig angeführten Beträge anzuwenden.
+(7) Art. VII ist auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden.
+
 ## Art. 11 § 8
 <!-- {"label":"Art. 11 § 8","id":"NOR12160180","since":"1983-01-01"} -->
 
