@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12112112","since":"1996-07-01","amended_by":"BGBl. Nr. 417/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12113806","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 Gebarung Arbeitsmarktpolitik
 § 1. (1) Durch die Einnahmen aus
@@ -21,7 +21,7 @@ Gebarung Arbeitsmarktpolitik
 - 2. einem Beitrag des Bundes zur Arbeitsmarktpolitik gemäß § 6 Abs. 1,
 - 3. einem Beitrag aus Mitteln des Ausgleichsfonds für Familienbeihilfen gemäß § 6 Abs. 2,
 - 4. einem Beitrag des Arbeitsmarktservice an den Bund gemäß § 6 Abs. 3,
-- 5. einem Beitrag aus Rückflüssen nach dem Karenzurlaubszuschußgesetz, BGBl. Nr. 297/1995, gemäß § 6 Abs. 5,
+- 5. einem Beitrag aus Rückflüssen nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, gemäß § 6 Abs. 5,
 - 6. einem Beitrag der Gemeinden zur Sondernotstandshilfe (§ 39 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609) gemäß § 6 Abs. 6,
 - 7. vom Bundesminister für Arbeit und Soziales bereitgestellten Mitteln des Europäischen Sozialfonds für Maßnahmen gemäß der Verordnung (EWG) Nr. 4255/88 des Rates,
 - 8. den Beiträgen der Dienstgeber gemäß den §§ 5b und 5c und
@@ -37,7 +37,7 @@ sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 - 7. für Leistungen gemäß Art. XXI des Karenzurlaubserweiterungsgesetzes BGBl. Nr. 408/1990,
 - 8. für Ersatzleistungen an das Arbeitsmarktservice gemäß § 48 Abs. 6 des Arbeitsmarktservicegesetzes,
 - 9. für Überweisungen des Bundes an das Arbeitsmarktservice gemäß § 6 Abs. 4,
-- 10. für Leistungen nach dem Karenzurlaubszuschußgesetz, BGBl. Nr. 297/1995,
+- 10. für Leistungen nach dem Karenzgeldgesetz.
 - 11. für Aufwendungen des Bundesministers für Arbeit und Soziales gemäß § 59 des Arbeitsmarktservicegesetzes bis zum Höchstausmaß von 0,25 vH der Einnahmen gemäß Abs. 1 Z 1,
 - 12. für einen Beitrag zu den Aufwendungen nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz, BGBl. Nr. 129/1957, und
 - 13. für Überweisungen an den Ausgleichsfonds der Träger der Pensionsversicherung gemäß § 6 Abs. 8.
@@ -110,7 +110,7 @@ Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
 (2) Die Beiträge gemäß § 5b sind vom Dienstgeber binnen vier Wochen nach Beendigung des Dienstverhältnisses zu entrichten. Im Falle der Einbringung einer Klage über die Berechtigung der Beendigung des Dienstverhältnisses ist die Verjährung der Beiträge ab der Klagseinbringung bis zur Zustellung der Ausfertigung der Entscheidung des Gerichtes an den zuständigen Krankenversicherungsträger gemäß § 68 ASVG gehemmt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12112700","since":"1997-01-01","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"§ 6","id":"NOR12112701","since":"1997-07-01","amended_by":"BGBl. I Nr. 107/1997"} -->
 
 Sonstige Beiträge und Überweisungen
 § 6. (1) Der Beitrag gemäß § 1 Abs. 1 Z 2 ist jährlich in Höhe von 2 500 Millionen Schilling zu leisten. Dieser Betrag ist jährlich, beginnend mit dem Beitrag für 1998, entsprechend dem vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index zu erhöhen. Basis für die Anpassung ist der Gesamtindex für 1993. Die Erhöhung des genannten Betrages erfolgt jeweils in dem Verhältnis, in dem der Gesamtindex des vorangegangenen Jahres den Gesamtindex des Jahres 1993 übersteigt.
