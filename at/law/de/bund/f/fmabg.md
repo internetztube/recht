@@ -319,7 +319,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40033130","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 28","id":"NOR40043503","since":"2003-08-27","amended_by":"BGBl. I Nr. 80/2003"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -327,6 +327,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (3) Der Entfall von § 3, § 5 Abs. 3 und § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 treten mit 1. April 2002 in Kraft.
 (4) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 tritt mit 2. April 2002 in Kraft.
 (5) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
+(6) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 tritt mit 1. September 2003 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
