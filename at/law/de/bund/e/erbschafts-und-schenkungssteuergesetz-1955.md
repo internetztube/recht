@@ -212,7 +212,7 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 100 000 S steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12057823","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 15","id":"NOR40009326","since":"2000-07-08","amended_by":"BGBl. I Nr. 42/2000"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
@@ -242,7 +242,8 @@ Die Befreiung gilt nicht für Gegenstände, die zum land- und forstwirtschaftlic
 - 15. Zuwendungen öffentlich-rechtlicher Körperschaften;
 - 16. Ruhegehälter und ähnliche Zuwendungen, die Ehegatten oder Kinder auf Grund eines vom Erblasser mit seinem Dienstgeber geschlossenen Pensionsvertrages oder auf Grund eines für die Pensionsansprüche geltenden Kollektivvertrages oder auf Grund einer Pensionszusage des Dienstgebers oder von einer Pensionskasse des Betriebes des Dienstgebers beziehen, weiters Pensionen, die Ehegatten und Kinder auf Grund einer vom Erblasser abgeschlossenen Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988) beziehen;
 - 17. Erwerbe von Todes wegen von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 Abs. 1 erster Satz sowie § 97 Abs. 2 erster bis dritter Satz des Einkommensteuergesetzes 1988, in der Fassung des Bundesgesetzes, BGBl. Nr. 12/1993 unterliegen; dies gilt für Forderungswertpapiere nur dann, wenn sie bei ihrer Begebung sowohl in rechtlicher als auch in tatsächlicher Hinsicht einem unbestimmten Personenkreis angeboten werden; weiters Erwerbe von Todes wegen von Anteilscheinen an Pensionsinvestmentfonds im Sinne des Abschnittes I.a. des Investmentfondsgesetzes 1993 durch Personen der Steuerklasse I.
-- 18. was bei Herausgabe von Vermögen einer Privatstiftung oder deren Aufhebung erworben wird.
+- 18. was bei Herausgabe von Vermögen einer Privatstiftung oder deren Aufhebung erworben wird;
+- 19. Schenkungen unter Lebenden und Zweckzuwendungen (§ 4 Z 2) von Geldeinlagen bei inländischen Kreditinstituten und sonstigen Forderungen gegenüber inländischen Kreditinstituten (§ 1 des Bankwesengesetzes), denen ein Bankgeschäft zu Grunde liegt, ausgenommen Schenkungen unter Lebenden und Zweckzuwendungen von derartigen Geldeinlagen und sonstigen Forderungen an Privatstiftungen. Die Befreiung ist auf Rechtsvorgänge anzuwenden, für die die Steuerschuld vor dem 1. Juli 2002 entsteht und gilt auch für Vorgänge, für die die Steuerschuld vor dem Inkrafttreten dieser Bestimmung entstanden ist, es sei denn, der Steuerpflichtige hat bei Inkrafttreten dieser Bestimmung davon Kenntnis, dass der Vorgang Gegenstand abgabenrechtlicher oder finanzstrafrechtlicher Ermittlungen ist oder der Abgabenbehörde bekannt war. Die Befreiung ist auch im Falle der Zusammenrechnung nach § 11 mit Zuwendungen, die nach dem 30. Juni 2002 erfolgen, zu berücksichtigen.
 (2) Angemessen im Sinne des Abs. 1 Z. 9 ist eine den Vermögensverhältnissen und der Lebensstellung des Bedachten entsprechende Zuwendung. Eine dieses Maß übersteigende Zuwendung ist in vollem Umfang steuerpflichtig.
 (3) Jede Befreiungsbestimmung ist für sich anzuwenden.
 
@@ -355,10 +356,9 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 § 24. Die Gerichte haben, sofern eine Abhandlung stattfindet, dem Finanzamt die Todesfälle, die eröffneten letztwilligen Anordnungen und die Vornahme von Erbteilungen bekanntzugeben; die Notare haben dem Finanzamt beglaubigte Abschriften der Niederschriften über die von ihnen beurkundeten Schenkungen und Zweckzuwendungen zu übersenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12042611","since":"1955-07-15"} -->
+<!-- {"label":"§ 25","id":"NOR40009327","since":"2000-07-08","amended_by":"BGBl. I Nr. 42/2000"} -->
 
-§ 25. (1) Wer sich geschäftsmäßig mit der Verwahrung oder Verwaltung fremden Vermögens befaßt, ist verpflichtet, Vermögen des Erblassers, das sich in seinem Gewahrsam befindet, und Vermögen, das bei ihm zur Verfügung des Erblassers hinterlegt ist, binnen einem Monat, nachdem er von dem Eintritt des Erbfalles Kenntnis erlangt hat, dem Finanzamt nach näherer Bestimmung des Bundesministeriums für Finanzen anzumelden. Soweit nach der mit einem ausländischen Staate getroffenen Vereinbarung die zum Nachlaß eines Angehörigen dieses Staates gehörenden Vermögensgegenstände einem konsularischen Vertreter auszuhändigen sind, hat die Anmeldung spätestens gleichzeitig mit der Aushändigung zu erfolgen.
-(2) Dem Finanzamt ist ferner seitens derjenigen, die auf den Namen lautende Aktien oder Schuldverschreibungen ausgegeben haben, bevor sie die auf den Namen des Erblassers lautenden Wertpapiere nach Eintritt des ihnen bekanntgewordenen Erbfalles in ihren Büchern auf den Namen einer anderen Person umschreiben, von der beantragten Umschreibung schriftlich oder zu Protokoll Mitteilung zu machen.
+§ 25. Dem Finanzamt ist seitens derjenigen, die auf den Namen lautende Aktien oder Schuldverschreibungen ausgegeben haben, bevor sie die auf den Namen des Erblassers lautenden Wertpapiere nach Eintritt des ihnen bekannt gewordenen Erbfalles in ihren Büchern auf den Namen einer anderen Person umschreiben, von der beantragten Umschreibung schriftlich oder zu Protokoll Mitteilung zu machen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12042612","since":"1955-07-15"} -->
