@@ -48,6 +48,39 @@ Der Erwerb und die Pfandnahme eigener Geschäftsanteile durch die Gesellschaft i
 § 96.
 Die Liquidation unterbleibt, wenn das Vermögen einer Gesellschaft mit beschränkter Haftung als Ganzes einschließlich der Schulden an eine Aktiengesellschaft gegen Gewährung von Aktien der letzteren oder an eine andere Gesellschaft mit beschränkter Haftung gegen Gewährung von Geschäftsanteilen dieser übertragen wird (Fusion) und beide Teile auf die Durchführung der Liquidation verzichten. Ein solcher Beschluß bedarf der Einstimmigkeit, wenn im Gesellschaftsvertrage nichts anderes bestimmt ist. Im übrigen haben die Vorschriften des Artikels 247 des Handelsgesetzbuches sinngemäß Anwendung zu finden.
 
+## § 97
+<!-- {"label":"§ 97","id":"NOR12023095","since":"1939-01-01"} -->
+
+IV. Hauptstück.
+Umwandlung anderer Gesellschaften in Gesellschaften mit
+beschränkter Haftung.
+§ 97.
+(Anm.: Aufgehoben durch § 21 Abs. 1 Z 6, dRGBl. I S 988/1938.)
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12023096","since":"1939-01-01"} -->
+
+§ 98.
+(Anm.: Aufgehoben durch § 21 Abs. 1 Z 6, dRGBl. I S 988/1938.)
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12023097","since":"1939-01-01"} -->
+
+§ 99.
+(Anm.: Aufgehoben durch § 21 Abs. 1 Z 6, dRGBl. I S 988/1938.)
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12023098","since":"1939-01-01"} -->
+
+§ 100.
+(Anm.: Aufgehoben durch § 21 Abs. 1 Z 6, dRGBl. I S 988/1938.)
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12023099","since":"1939-01-01"} -->
+
+§ 101.
+(Anm.: Aufgehoben durch § 21 Abs. 1 Z 6, dRGBl. I S 988/1938.)
+
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12023125","since":"1906-06-15"} -->
 
