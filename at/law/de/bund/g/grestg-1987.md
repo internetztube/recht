@@ -136,21 +136,72 @@ der Erwerber,
 die am Erwerbsvorgang beteiligten Personen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12049306","since":"1987-07-17"} -->
+<!-- {"label":"§ 10","id":"NOR12054035","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
 
 Abgabenerklärung
-§ 10. (1) Über Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, ist innerhalb eines Monats nach Verwirklichung des Erwerbsvorganges dem Finanzamt unter Verwendung des amtlichen Vordruckes eine Abgabenerklärung in vierfacher Ausfertigung vorzulegen, und zwar auch dann, wenn ein Erwerbsvorgang vom Eintritt einer Bedingung oder von einer Genehmigung abhängig oder von der Besteuerung ausgenommen ist. Ist über den Erwerbsvorgang eine Schrift (Urkunde, Beschluß usw.) ausgefertigt worden, so ist sie der Abgabenerklärung in Abschrift anzuschließen.
+§ 10. (1) Über Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, ist bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden ist, zweitfolgenden Monats beim Finanzamt eine Abgabenerklärung unter Verwendung eines amtlichen Vordrucks in dreifacher Ausfertigung vorzulegen. Sind Erwerbsvorgänge von der Besteuerung ausgenommen, so ist die Abgabenerklärung bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden wäre, zweitfolgenden Monats vorzulegen. Ist über den Erwerbsvorgang eine Schrift (Urkunde, Beschluß, usw.) ausgefertigt worden, so ist sie der Abgabenerklärung in Abschrift anzuschließen. Diese Verpflichtungen entfallen insgesamt bei Erwerbsvorgängen, für die gemäß § 11 eine Selbstberechnung der Steuer erfolgt.
 (2) Zur Vorlage der Abgabenerklärung sind die im § 9 genannten Personen sowie die Notare, Rechtsanwälte und sonstigen Bevollmächtigten, die beim Erwerb eines Grundstückes oder bei Errichtung der Vertragsurkunde über den Erwerb mitgewirkt haben, zur ungeteilten Hand verpflichtet.
-(3) Die Abgabenerklärung nach Abs. 1 ist innerhalb eines Monats auch dann vorzulegen, wenn
+(3) Eine Abgabenerklärung (Abs. 1) ist bis zum 15. Tag des auf den Kalendermonat, in dem die Leistung gewährt wird, zweitfolgenden Monats jedenfalls dann vorzulegen, wenn
 - 1. die Gegenleistung des Erwerbers durch Gewährung von zusätzlichen Leistungen neben der beim Erwerbsvorgang vereinbarten Gegenleistung erhöht wird,
 - 2. der Erwerber des Grundstückes anderen Personen als dem Veräußerer nachträglich eine Leistung als Gegenleistung dafür gewährt, daß sie auf den Erwerb des Grundstückes verzichten,
 - 3. ein anderer als der Erwerber des Grundstückes dem Veräußerer nachträglich eine Leistung als Gegenleistung dafür gewährt, daß der Veräußerer dem Erwerber das Grundstück überläßt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12049307","since":"1987-07-17"} -->
+<!-- {"label":"§ 11","id":"NOR12054038","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+
+Befugnis zur Selbstberechnung
+§ 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12 bis 14 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, mit Ausnahme von gemäß § 3 Abs. 1 Z 2 und 3 steuerbefreiten Erwerbsvorgängen sowie von zusätzlichen oder nachträglichen Leistungen im Sinne des § 10 Abs. 3, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen. Sie sind weiters befugt, für solche Erwerbsvorgänge eine Erklärung gemäß § 12 beim Grundbuchsgericht vorzulegen. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen.
+(2) Das für die Erhebung der Steuer sachlich zuständige Finanzamt, von dessen Bereich aus der Parteienvertreter seine Berufstätigkeit vorwiegend ausübt, kann die Befugnisse gemäß Abs. 1 mit Bescheid aberkennen, wenn der Parteienvertreter
+- 1. vorsätzlich oder grob fahrlässig abgabenrechtliche Pflichten verletzt oder
+- 2. die Bestimmungen der §§ 13 bis 15 verletzt.
+Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Sie ist hinsichtlich des Amtsbereiches aller sachlich zuständigen Finanzämter wirksam. Von der Aberkennung sowie von deren Aufhebung (Abs. 3) sind die vier Präsidenten der Oberlandesgerichte zu verständigen.
+(3) Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12054039","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+
+Selbstberechnungserklärung
+§ 12. Der Parteienvertreter ist befugt, unter Verwendung des amtlichen Vordrucks gegenüber dem Grundbuchsgericht je Erwerbsvorgang zu erklären, daß eine Selbstberechnung gemäß § 11 vorgenommen worden ist und die Grunderwerbsteuer sowie die Eintragungsgebühr nach dem Gerichtsgebührengesetz gemäß § 13 abgeführt werden. Auf der Selbstberechnungserklärung sind überdies anzugeben
+- 1. der Wert, der der Selbstberechnung der Eintragungsgebühr nach dem Gerichtsgebührengesetz zugrunde gelegt worden ist (Bemessungsgrundlage),
+- 2. der Betrag der selbst berechneten Eintragungsgebühr,
+- 3. die Erklärung, daß die Eintragungsgebühr nicht zurückgezahlt und kein Antrag auf Zurückzahlung der Eintragungsgebühr gestellt worden ist.
+Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn keine Grunderwerbsteuer bzw. Eintragungsgebühr anfällt.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12054040","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+
+Erhebung der Steuer bei Selbstberechnung
+§ 13. (1) Parteienvertreter haben für Erwerbsvorgänge eines Kalendermonats, für die sie eine Selbstberechnung vornehmen, spätestens am fünfzehnten Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Steuerschuld entstanden ist oder im Falle steuerbefreiter Erwerbsvorgänge entstanden wäre, zweitfolgenden Monats eine Anmeldung beim Finanzamt vorzulegen. Aus der Anmeldung muß sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer und die Eintragungsgebühren nach dem Gerichtsgebührengesetz selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung. Der Anmeldung sind alle bezughabenden Angaben des Erfassungsbuches (§ 14) je Erwerbsvorgang im Sinn des § 10 Abs. 1 beizufügen. Die Anmeldung samt beigefügten Angaben des Erfassungsbuches hat im Wege der automationsunterstützten Datenübermittlung zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, das Verfahren der automationsunterstützten Datenübermittlung und den Inhalt der Anmeldung durch Verordnung festzulegen, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren beziehen, im Einvernehmen mit dem Bundesminister für Justiz. In der Verordnung kann vorgesehen werden, daß sich die Abgabenbehörde einer bestimmten geeigneten öffentlichrechtlichen oder privatrechtlichen Übermittlungsstelle bedienen kann.
+(2) Ist über den Erwerbsvorgang eine Schrift errichtet worden, so ist darauf ein Vermerk über den Umstand der Selbstberechnung unter Hinweis auf die Eintragung im Erfassungsbuch anzubringen.
+(3) Ein gemäß § 201 BAO festgesetzter Steuerbetrag hat den im Abs. 1 genannten Fälligkeitstag. Die selbstzuberechnende Steuer ist spätestens am Fälligkeitstag zu entrichten.
+(4) Die Parteienvertreter haften für die Entrichtung der selbstberechneten Steuer.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12054041","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+
+Erfassungsbuch
+§ 14. (1) Parteienvertreter haben unter Bedachtnahme auf die Lage des Grundstückes getrennt nach Bundesländern Erfassungsbücher zu führen.
+(2) Das Erfassungsbuch hat die für die Überwachung der vollständigen Erfassung der Erwerbsvorgänge und der Berechnung der Steuer sowie der Eintragungsgebühren maßgebenden Angaben zu enthalten. Insbesondere sind Angaben zur Beschreibung des Grundstücks, zum Erwerber, zum Veräußerer und zum Erwerbsvorgang aufzunehmen. Der Bundesminister für Finanzen wird ermächtigt, die Form und den Inhalt des Erfassungsbuches mit Verordnung festzulegen, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren beziehen, im Einvernehmen mit dem Bundesminister für Justiz.
+(3) Die Eintragungen in das Erfassungsbuch sind nach dem Datum der Vertragserrichtung geordnet vorzunehmen. Hat der Parteienvertreter bei der Errichtung der Vertragsurkunde über den Erwerbsvorgang nicht mitgewirkt oder wurde keine Vertragsurkunde errichtet, so ist statt des Datums der Vertragserrichtung der Tag des Auftrages zur Selbstberechnung maßgebend.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12054042","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+
+Aufbewahrung, Überprüfung
+§ 15. (1) Der Parteienvertreter hat das Erfassungsbuch, die Abschriften (Durchschriften) der Erklärungen (§ 12) und der Anmeldungen, die Zweitschriften der vom Parteienvertreter vorgelegten Abgabenerklärungen (§ 10) sowie die Abschriften (Durchschriften, Gleichschriften) der über den Erwerbsvorgang ausgefertigten Schriften sieben Jahre aufzubewahren. Im übrigen ist § 132 BAO anzuwenden.
+(2) Die Abgabenbehörden sind befugt, Prüfungen hinsichtlich sämtlicher im Erfassungsbuch aufzunehmenden Angaben (§ 14) durchzuführen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12054043","since":"1994-08-27"} -->
+
+**Mitteilungspflicht**
+§ 16. Stellt sich die Unrichtigkeit der Bemessungsgrundlage für die Selbstberechnung bei der Grunderwerbsteuer oder eine unrichtige Entrichtung der selbstberechneten Eintragungsgebühr nach dem Gerichtsgebührengesetz (Fehlbetrag nach § 4 Abs. 5a des Gerichtsgebührengesetzes) heraus, so hat das Finanzamt ohne unnötigen Aufschub dem Grundbuchsgericht die richtige Bemessungsgrundlage oder den zu entrichtenden Betrag an selbstberechneter Eintragungsgebühr mitzuteilen. Dies gilt sinngemäß, wenn eine Selbstberechnungserklärung ausgestellt worden ist, aber eine Selbstberechnung der Eintragungsgebühr unterblieben ist.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12054036","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
 
 Nichtfestsetzung oder Abänderung der Steuer
-§ 11. (1) Die Steuer wird auf Antrag nicht festgesetzt,
+§ 17. (1) Die Steuer wird auf Antrag nicht festgesetzt,
 - 1. wenn der Erwerbsvorgang innerhalb von drei Jahren seit der Entstehung der Steuerschuld durch Vereinbarung, durch Ausübung eines vorbehaltenen Rücktrittsrechtes oder eines Wiederkaufsrechtes rückgängig gemacht wird,
 - 2. wenn der Erwerbsvorgang auf Grund eines Rechtsanspruches rückgängig gemacht wird, weil die Vertragsbestimmungen nicht erfüllt werden,
 - 3. wenn das Rechtsgeschäft, das den Anspruch auf Übereignung begründen sollte, ungültig ist und das wirtschaftliche Ergebnis des ungültigen Rechtsgeschäftes beseitigt wird.
@@ -158,15 +209,25 @@ Nichtfestsetzung oder Abänderung der Steuer
 (3) Wird die Gegenleistung für das Grundstück herabgesetzt, so wird die Steuer auf Antrag der Herabsetzung entsprechend festgesetzt,
 - 1. wenn die Herabsetzung innerhalb von drei Jahren seit der Entstehung der Steuerschuld stattfindet,
 - 2. wenn die Herabsetzung (Minderung) auf Grund der §§ 932 und 933 des Allgemeinen Bürgerlichen Gesetzbuches vollzogen wird.
-(4) Ist in den Fällen der Abs. 1 bis 3 die Steuer bereits festgesetzt, so ist auf Antrag die Festsetzung entsprechend abzuändern.
-(5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist.
+(4) Ist in den Fällen der Abs. 1 bis 3 die Steuer bereits festgesetzt, so ist auf Antrag die Festsetzung entsprechend abzuändern. Bei Selbstberechnung ist in den Fällen der Abs. 1 bis 3 die Steuer entsprechend festzusetzen oder ein Bescheid zu erlassen, wonach die Steuer nicht festgesetzt wird.
+(5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR12049308","since":"1987-07-17"} -->
+## § 18
+<!-- {"label":"§ 18","id":"NOR12054037","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
 
 Übergangsbestimmungen und Aufhebung
 bisheriger Rechtsvorschriften
-§ 12. (1) Die Bestimmungen dieses Bundesgesetzes sind auf alle Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1987 verwirklicht werden. Andere Rechtsvorschriften, die eine Grunderwerbsteuerbefreiung vorsehen, sind für Erwerbsvorgänge, die nach dem 30. Juni 1987 verwirklicht werden, nicht mehr anzuwenden. Die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten grunderwerbsteuerlichen Begünstigungen bleiben unberührt. Die in den §§ 2 und 10 des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der jeweils geltenden Fassung, enthaltenen Grunderwerbsteuerbefreiungen finden auf Erwerbsvorgänge Anwendung, bei welchen die der Verschmelzung oder Einbringung zugrunde zu legende Bilanz der übertragenden Gesellschaft oder des Einbringenden auf einen Zeitpunkt aufgestellt ist, der vor dem 1. Juli 1987 liegt.
+§ 18. (1) Die Bestimmungen dieses Bundesgesetzes sind auf alle Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1987 verwirklicht werden. Andere Rechtsvorschriften, die eine Grunderwerbsteuerbefreiung vorsehen, sind für Erwerbsvorgänge, die nach dem 30. Juni 1987 verwirklicht werden, nicht mehr anzuwenden. Die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten grunderwerbsteuerlichen Begünstigungen bleiben unberührt. Die in den §§ 2 und 10 des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der jeweils geltenden Fassung, enthaltenen Grunderwerbsteuerbefreiungen finden auf Erwerbsvorgänge Anwendung, bei welchen die der Verschmelzung oder Einbringung zugrunde zu legende Bilanz der übertragenden Gesellschaft oder des Einbringenden auf einen Zeitpunkt aufgestellt ist, der vor dem 1. Juli 1987 liegt.
 (2) Auf vor dem 1. Juli 1987 verwirklichte Erwerbsvorgänge sind die bis zum Inkrafttreten dieses Gesetzes in Geltung stehenden gesetzlichen Vorschriften anzuwenden. Dies gilt insbesondere, wenn für einen vor dem 1. Juli 1987 verwirklichten, steuerbefreiten Erwerbsvorgang die Steuerschuld oder ein Erhebungsgrund für die Steuer nach dem 30. Juni 1987 entsteht oder wenn der Erwerb von Ersatzgrundstücken für vor dem 1. Juli 1987 bewirkte Enteignungen oder eingetretene Schadensfälle im Sinne des § 3 Z 6 und Z 7 Grunderwerbsteuergesetz 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, nach dem 30. Juni 1987 erfolgt.
 (3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12160709","since":"1994-08-27"} -->
+
+**Artikel I**
+**Grunderwerbsteuergesetz 1987**
+**(Anm.: aus BGBl. Nr. 682/1994, zu den §§ 10, 11, 12, 13, 14, 15 und 16, BGBl. Nr. 309/1987)**
+Das Grunderwerbsteuergesetz 1987, BGBl. Nr. 309/1987, wird wie folgt geändert:
+(Anm.: Z 1 bis 5 betreffen die Änderungen des Grunderwerbsteuergesetzes 1987)
+- 6. Art I Z 1, 2, 4 und 5 ist auf Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1995 verwirklicht worden sind. Art I Z 3 ist anzuwenden, wenn das Ereignis, das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründet, nach dem 31. Dezember 1993 eingetreten ist.
