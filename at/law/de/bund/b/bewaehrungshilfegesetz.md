@@ -337,13 +337,21 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 (4) Für die Tätigkeit des Vermittlers gilt § 29a Abs. 4 und 5 sinngemäß.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12028159","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 30","id":"NOR40059110","since":"2004-12-31","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 **SIEBENTER ABSCHNITT**
 **Schlußbestimmungen**
-**Inkrafttreten**
+**In-Kraft-Treten und Übergangsbestimmungen**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Juli 1969 in Kraft.
 (2) Soweit das Bundesministerium für Justiz bereits vor dem Inkrafttreten dieses Bundesgesetzes entsprechende Maßnahmen zur Vollziehung des IV. Hauptstückes des Jugendgerichtsgesetzes 1961, BGBl. Nr. 278, getroffen hat, gelten diese als Maßnahmen im Sinne der §§ 24 Abs. 1, 25 und 26.
+(3) § 26e tritt mit Ablauf des 31. Dezember 2004 außer Kraft. Die §§ 26 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft. Abweichend von § 23 Abs. 2 lit. a PVG hat der bei In-Kraft-Treten bereits gewählte Dienststellenausschuss für die im § 26 genannten Beamten seine Aufgaben gemäß § 26a Abs. 3 ab dem 1. Jänner 2005 gegenüber dem Präsidenten des Oberlandesgerichtes Wien wahrzunehmen.
+
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40059111","since":"2004-12-31","amended_by":"BGBl. I Nr. 164/2004"} -->
+
+**Verweisungen**
+§ 30a. (1) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
+(2) Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12028160","since":"1969-07-01"} -->
