@@ -372,7 +372,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 § 31. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40049143","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 32","id":"NOR40061728","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **Inkrafttreten**
 § 32. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 12 Abs. 4 mit 1. April 1999 in Kraft.
@@ -387,6 +387,7 @@ und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2001 treten mit 1. Ap
 - 2. die §§ 15a und 25 bis 26, 27 Abs. 1 bis 3 und 5, 28 bis 30 samt Überschriften, die Überschrift des 4. Teiles und die Paragraphenbezeichnung “31” bis “35” mit 1. Dezember 2003,
 - 3. die §§ 1 Abs. 1 Z 3, 1 Abs. 6 Z 2 mit 1. Jänner 2004,
 - 4. die §§ 12 Abs. 4, 13, 27 Abs. 4 und 28 Abs. 3 mit 1. Jänner 2005.
+(8) § 16 Abs. 3 und § 27 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten mit 1. Jänner 2005 in Kraft.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40049144","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
