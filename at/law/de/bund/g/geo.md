@@ -241,6 +241,18 @@ Amtszeit, Amtsstunden, Gerichtsferien und Urlaube.
 **§ 26. Nachtzeit.**
 Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12003872","since":"1959-06-05","amended_by":"BGBl. Nr. 165/1965"} -->
+
+§ 28. Ausmaß der Urlaube.
+(1) (Anm.: Gegenstandslos.)
+A. 1. - 7. (Anm.: Gegenstandslos.)
+B. 1. - 5. (Anm.: Aufgehoben durch Art. II § 2, BGBl. Nr. 165/1965)
+(2) (Anm.: Aufgehoben durch Art. II § 2, BGBl. Nr. 165/1965)
+(3) (Anm.: Aufgehoben durch Art. II § 2, BGBl. Nr. 165/1965)
+(4) (Anm.: Aufgehoben durch Art. II § 2, BGBl. Nr. 165/1965)
+(5) (Anm.: Aufgehoben durch Art. II § 2, BGBl. Nr. 165/1965)
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12003875","since":"1953-01-01"} -->
 
