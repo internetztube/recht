@@ -44,7 +44,7 @@ language_status: "official"
 - 15. Pensionsversicherung für das Notariat.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12113161","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 3","id":"NOR12113162","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Beschäftigung im Inland.**
 § 3. (1) Als im Inland beschäftigt gelten unselbständig Erwerbstätige, deren Beschäftigungsort (§ 30 Abs. 2) im Inland gelegen ist, selbständig Erwerbstätige, wenn der Sitz ihres Betriebes im Inland gelegen ist.
@@ -64,7 +64,7 @@ language_status: "official"
 § 3a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12116134","since":"1999-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 4","id":"NOR12115827","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **ABSCHNITT II.**
 **Umfang der Versicherung.**
@@ -109,7 +109,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12116949","since":"1999-08-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 5","id":"NOR12116950","since":"2000-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -181,7 +181,7 @@ Anm. 2: für 1999: 3 899 S)
   - c) die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12117671","since":"1999-08-01","amended_by":"BGBl. I Nr. 173/1999"} -->
+<!-- {"label":"§ 8","id":"NOR12117672","since":"2000-01-01","amended_by":"BGBl. I Nr. 173/1999"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -237,7 +237,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 § 9. Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden Interessenvertretungen und des Hauptverbandes (§ 31) Gruppen von Personen, die keinem Erwerbe nachgehen oder als Grenzgänger in einem benachbarten Staat unselbständig erwerbstätig sind und einer gesetzlichen Pflichtversicherung für den Fall der Krankheit nicht unterliegen, aber eines Versicherungsschutzes bedürfen, durch Verordnung in die Krankenversicherung nach diesem Bundesgesetz einbeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12115834","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 10","id":"NOR12115835","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Beginn der Pflichtversicherung.**
 § 10. (1) Die Pflichtversicherung der Dienstnehmer, ferner der gemäß § 4 Abs. 1 Z 9, 10, 11 und 13 Pflichtversicherten, der gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen, der in einem Lehr- oder Ausbildungsverhältnis stehenden Personen, der Personen, denen eine Leistung der beruflichen Ausbildung gewährt wird, sowie der Heimarbeiter und der diesen gleichgestellten Personen beginnt unabhängig von der Erstattung einer Anmeldung mit dem Tag des Beginnes der Beschäftigung bzw. des Lehr- oder Ausbildungsverhältnisses. Für das Ausscheiden aus einem öffentlich-rechtlichen Dienstverhältnis, ohne daß dem Ausgeschiedenen ein Ruhegenuß und seinen Hinterbliebenen ein Versorgungsgenuß aus dem Dienstverhältnis zusteht, gilt hinsichtlich des Beginnes der Pflichtversicherung nach diesem Bundesgesetz die Bestimmung des § 11 Abs. 5 entsprechend.
@@ -289,7 +289,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12116955","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 14","id":"NOR12116956","since":"2000-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **b) Pensionsversicherung der Angestellten.**
 § 14. (1) Zur Pensionsversicherung der Angestellten gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur knappschaftlichen Pensionsversicherung nach § 15 begründen,
@@ -351,7 +351,7 @@ jedoch frühestens 60 Kalendermonate nach dem Ausscheiden.
 In den Fällen der Z. 1 und 2 endet die Selbstversicherung frühestens mit dem Ablauf von sechs aufeinanderfolgenden Kalendermonaten nach dem Beginn der Selbstversicherung, wobei ein neuerlicher Antrag auf Selbstversicherung erst nach Ablauf von weiteren sechs Monaten gestellt werden kann. Dies gilt nicht in den Fällen der Z. 1, wenn der Austritt aus dem Grund des Beginnes der Angehörigeneigenschaft im Sinne des § 123, des § 56 des Beamten-Kranken- und Unfallversicherungsgesetzes, des § 78 des Bauern-Sozialversicherungsgesetzes oder des § 83 des Gewerblichen Sozialversicherungsgesetzes oder aus dem Grund des Beginnes einer Krankenfürsorge seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers erklärt wurde.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR12113439","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 16a","id":"NOR12117674","since":"2000-01-01","amended_by":"BGBl. I Nr. 173/1999"} -->
 
 **Selbstversicherung in der Pensionsversicherung**
 § 16a. (1) Personen, die das 15. Lebensjahr vollendet haben und nicht in einer gesetzlichen Pensionsversicherung pflicht- oder weiterversichert oder die nicht im § 2 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, angeführt sind, können sich, solange ihr Wohnsitz im Inland gelegen ist, in der Pensionsversicherung selbstversichern.
@@ -572,14 +572,14 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 2. die Umschulungs-, Nachschulungs- und sonstigen beruflichen Ausbildungslehrgänge der Sozialversicherungsträger sowie der Standes- und Interessenvertretungen, alle diese, soweit sie für die Dienstnehmer und Dienstgeber in der Land- und Forstwirtschaft in Betracht kommen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12093468","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 28","id":"NOR12113441","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Sachliche Zuständigkeit der Träger der Unfallversicherung.**
 § 28. Zur Durchführung der Unfallversicherung sind sachlich zuständig:
 - 1. die Allgemeine Unfallversicherungsanstalt, soweit nicht einer der unter Z. 2 und 3 genannten Versicherungsträger zuständig ist;
 - 2. die Sozialversicherungsanstalt der Bauern (§ 13 des Bauern-Sozialversicherungsgesetzes) für
   - a) die gemäß § 3 des Bauern-Sozialversicherungsgesetzes in der Unfallversicherung pflichtversicherten selbständig Erwerbstätigen und ihre teilversicherten Familienangehörigen, soweit es sich nicht um eine Teilversicherung nach § 8 Abs. 1 Z. 3 lit. h und i handelt, sowie die gemäß § 8 Abs. 1 Z. 3 lit. d teilversicherten Angehörigen von Orden, Kongregationen und Anstalten,
-  - b) die selbständigen Pecher und die selbständigen Winzer (§ 4 Abs. 3 Z. 4 und 9),
+(Anm.: lit. b aufgehoben durch Art. 7 Z 33, BGBl. I Nr. 139/1997)
   - c) die öffentlichen Verwalter eines land(forst)wirtschaftlichen Betriebes (§ 7 Z. 3 lit. c),
   - d) die Versicherungsvertreter in den Verwaltungskörpern der Sozialversicherungsanstalt der Bauern und die Mitglieder der Beiräte gemäß den §§ 201 ff. des Bauern-Sozialversicherungsgesetzes,
   - e) die in lit. a bis c genannten Personen, die eine der im § 176 Abs. 1 Z. 3 genannten Tätigkeiten ausüben,
@@ -608,7 +608,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Zur Durchführung der Pensionsversicherung der Arbeiter und der Pensionsversicherung der Angestellten ist, unbeschadet des § 17 Abs. 3 über die Weiterversicherung und des § 245 über die Leistungszugehörigkeit, hinsichtlich der Bezieher einer Sonderunterstützung gemäß § 1 Abs. 1 oder Art. V Abs. 7 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, die Versicherungsanstalt des österreichischen Bergbaues sachlich zuständig.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12115389","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 30","id":"NOR12115390","since":"2000-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 **Örtliche Zuständigkeit der Gebietskrankenkassen**
 § 30. (1) Die örtliche Zuständigkeit der Gebietskrankenkassen richtet sich, soweit in den Abs. 3 bis 5, im § 11 Abs. 2 und im § 16 Abs. 5 nichts anderes bestimmt wird, nach dem Beschäftigungsort des Versicherten, bei selbständig Erwerbstätigen nach dem Standort des Betriebes bzw. in Ermangelung eines solchen nach dem Wohnsitz.
@@ -618,7 +618,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12113526","since":"1998-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 31","id":"NOR40011867","since":"2000-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -791,21 +791,21 @@ eine Beteiligung nach Z 2 oder nach Z 3 ist nur dann zulässig, wenn sie an oder
 - b) wenn der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12093478","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 36","id":"NOR12113445","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Sonstige meldepflichtige Personen (Stellen).**
 § 36. (1) Die in den §§ 33 und 34 bezeichneten Pflichten obliegen:
 - 1. für die in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z. 4 und 5) dem Träger der Einrichtung, in der die Ausbildung erfolgt;
-- 2. für die pflichtversicherten Markthelfer (§ 4 Abs. 3 Z. 5) dem geschäftsführenden Partieführer;
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 139/1997)
 - 3. für die pflichtversicherten Gepäckträger, die einer Gepäckträgergemeinschaft der Österreichischen Bundesbahnen angehören, dem geschäftsführenden Obmann dieser Gemeinschaft;
 - 4. für die gemäß § 9 durch Verordnung in die Krankenversicherung einbezogenen Personen dem in der Verordnung bestimmten Meldepflichtigen;
-- 5. für die pflichtversicherten Zivildienstleistenden (§ 8 Abs. 1 Z. 4 lit. d) dem Bundesministerium für Inneres;
+- 5. für die pflichtversicherten Zivildienstleistenden (§ 8 Abs. 1 Z. 4) dem Bundesministerium für Inneres;
 - 6. für die pflichtversicherten Zeitsoldaten (§ 8 Abs. 1 Z 1 lit. e und Z 5) dem Bundesminister für Landesverteidigung;
 - 7. für die gemäß § 4 Abs. 1 Z 10 pflichtversicherten Personen dem Bund;
 - 8. für die gemäß § 4 Abs. 1 Z 12 pflichtversicherten ehemaligen Militärpersonen auf Zeit dem Bundesministerium für Landesverteidigung;
-- 9. für die pflichtversicherten Auslandsdienstleistenden (§ 8 Abs. 1 Z 4 lit. d) dem jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes.
+- 9. für die pflichtversicherten Auslandsdienstleistenden (§ 8 Abs. 1 Z 4) dem jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes.
 (2) § 35 Abs. 3 gilt entsprechend.
-(3) Die den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen (§ 4 Abs. 1 Z. 7), ferner die nach § 4 Abs. 3 den Dienstnehmern gleichgestellten vollversicherten selbständig Erwerbstätigen, mit Ausnahme der Markthelfer und der im Abs. 1 Z. 3 bezeichneten Gepäckträger, haben die in den §§ 33 und 34 vorgeschriebenen Meldungen selbst zu erstatten. Das Gleiche gilt für die nach § 8 Abs. 1 Z. 4 lit. a bis c in der Kranken- und Unfallversicherung teilversicherten Personen. Die Bestimmungen der §§ 33 Abs. 1 und 34 Abs. 1 sind hiebei entsprechend anzuwenden.
+(3) Die den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen (§ 4 Abs. 1 Z. 7) haben die in den §§ 33 und 34 vorgeschriebenen Meldungen selbst zu erstatten. Die Bestimmungen der §§ 33 Abs. 1 und 34 Abs. 1 sind hiebei entsprechend anzuwenden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12093479","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -908,7 +908,7 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 (2) Die gemäß § 4 Abs. 4 versicherten Personen sind verpflichtet, dem Dienstgeber im Sinne des § 4 Abs. 4 Z 1 und 2 Auskunft über das Bestehen einer die Pflichtversicherung gemäß § 4 Abs. 4 ausschließenden anderen Pflichtversicherung auf Grund ein und derselben Tätigkeit zu erteilen. Die §§ 111 bis 113 sind anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12115847","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 44","id":"NOR40003911","since":"2000-01-01","amended_by":"BGBl. I Nr. 2/2000"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -1027,7 +1027,7 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 § 50. Für die Bewertung der Sachbezüge gilt die Bewertung für Zwecke der Lohnsteuer.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12113452","since":"1997-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 51","id":"NOR12115850","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Allgemeine Beiträge für Vollversicherte.**
 § 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
@@ -1085,11 +1085,11 @@ der allgemeinen Beitragsgrundlage.
 § 51c. Für Personen gemäß § 51 Abs. 1 Z 1 lit. a ist ein Ergänzungsbeitrag im Ausmaß von 0,1 vH der allgemeinen Beitragsgrundlage zur Finanzierung der Krankenversicherung der Lehrlinge zu leisten. Dieser Beitrag entfällt zur Gänze auf den Dienstgeber.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12093502","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 52","id":"NOR12113454","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Allgemeine Beiträge für Teilversicherte.**
-§ 52. (1) Für Teilversicherte nach § 7 ist in den Versicherungen, in die sie einbezogen sind, unbeschadet der Sondervorschriften des § 71, als allgemeiner Beitrag der nach § 51 Abs. 1 in Betracht kommende Hundertsatz von deren allgemeiner Beitragsgrundlage zu entrichten. In der Unfallversicherung der öffentlichen Verwalter (§ 7 Z. 3 lit. c) ist der Beitrag zur Gänze vom Versicherten zu tragen. In der Kranken- und Unfallversicherung der im § 8 Abs. 1 Z. 4 lit. a bis c genannten Personen sind die Beiträge mit dem im § 51 Abs. 1 Z. 1 lit. a für die Krankenversicherung und im § 51 Abs. 1 Z. 2 für die Unfallversicherung genannten Hundertsatz der für sie in Betracht kommenden Beitragsgrundlage zu bemessen; diese Beiträge sind zur Gänze vom Versicherten zu tragen. Im übrigen gilt für die Aufteilung der Beiträge zwischen Versicherten und Dienstgebern § 51 Abs. 3 unbeschadet der Sondervorschriften des § 53.
-(2) Für Teilversicherte nach § 8 Abs. 1 Z. 4 lit. d sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 6 lit. a) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. e bzw. Z. 2 festgesetzt ist; diese Beiträge sind zur Gänze vom Bund bzw. vom jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes zu tragen.
+§ 52. (1) Für Teilversicherte nach § 7 ist in den Versicherungen, in die sie einbezogen sind, unbeschadet der Sondervorschriften des § 71, als allgemeiner Beitrag der nach § 51 Abs. 1 in Betracht kommende Hundertsatz von deren allgemeiner Beitragsgrundlage zu entrichten. In der Unfallversicherung der öffentlichen Verwalter (§ 7 Z. 3 lit. c) ist der Beitrag zur Gänze vom Versicherten zu tragen. Im übrigen gilt für die Aufteilung der Beiträge zwischen Versicherten und Dienstgebern § 51 Abs. 3 unbeschadet der Sondervorschriften des § 53.
+(2) Für Teilversicherte nach § 8 Abs. 1 Z. 4 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 6 lit. a) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. e bzw. Z. 2 festgesetzt ist; diese Beiträge sind zur Gänze vom Bund bzw. vom jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes zu tragen.
 (3) Für Teilversicherte nach § 8 Abs. 1 Z 1 lit. e und Z 5 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 7) zu bemessen, wie er in § 51 Abs. 1 Z 1 lit. a bzw. Z 3 lit. a festgesetzt ist; diese Beiträge sind zur Gänze vom Bund zu tragen.
 
 ## § 53
@@ -1150,7 +1150,7 @@ und als Zusatzbeitrag 0,25%,
 (4) Die Verlängerung der Beitragspflicht bewirkt keine Formalversicherung (§ 21).
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR12115392","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 56a","id":"NOR12115853","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Beiträge während der Leistung des Präsenz- oder Ausbildungsdienstes**
 § 56a. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht die Beitragspflicht des Versicherten und seines Dienstgebers in der Krankenversicherung.
@@ -1329,7 +1329,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (6) Die Rückforderung ungebührlich entrichteter Beiträge steht dem Versicherten zu, soweit er die Beiträge selbst getragen hat, im übrigen dem Dienstgeber.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12115858","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 70","id":"NOR12115859","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Anrechnung für die Höherversicherung bzw. Erstattung von Beiträgen in der Pensionsversicherung**
 § 70. (1) Überschreitet in einem Beitragsjahr (§ 242 Abs. 6) bei einer versicherungspflichtigen Beschäftigung oder bei gleichzeitig ausgeübten versicherungspflichtigen Beschäftigungen oder bei versicherungspflichtigen Beschäftigungen und selbständigen Erwerbstätigkeiten in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen die Summe der Beträge des 35fachen der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung, wobei sich deckende Beitragsmonate nur einmal zu zählen sind, so gilt der Beitrag zur Pensionsversicherung, der auf den Überschreitungsbetrag entfällt, wenn nicht nach Abs. 2 Beiträge erstattet wurden, im Rahmen der Bestimmungen des § 77 Abs. 2 als Beitrag zur Höherversicherung; hiebei ist als Beitragssatz jeweils der aus der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 3 lit. a und § 51a sich ergebende Beitragssatz zur Zeit der Entrichtung heranzuziehen. Beitragsteile, die im Rahmen der Bestimmungen des § 77 Abs. 2 nicht als Beitrag zur Höherversicherung gelten, sind bei Anfall einer Leistung aus den Versicherungsfällen des Alters oder der geminderten Arbeitsfähigkeit aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 108 Abs. 4) in halber Höhe zu erstatten.
@@ -1339,7 +1339,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (5) Versicherte, die im Rahmen eines pensionsversicherungsfreien Dienstverhältnisses gegen Entfall der Bezüge beurlaubt sind (Karenzurlaub) und während des Karenzurlaubes eine die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründende Erwerbstätigkeit ausüben, können beantragen, daß ihnen die auf Grund dieser Erwerbstätigkeit für nach dem 31. Dezember 1994 liegende Zeiten des Karenzurlaubes, soweit diese für die ruhegenußfähige Gesamtdienstzeit angerechnet werden, entrichteten Beiträge erstattet werden; hiebei ist als Beitragssatz jeweils die Hälfte der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 3 lit. a und § 51a zur Zeit der Entrichtung heranzuziehen. Der Antrag auf Erstattung ist beim zuständigen Pensionsversicherungsträger zu stellen und bedarf zu seiner Wirksamkeit einer Bestätigung über die Anrechenbarkeit des Karenzurlaubes für die ruhegenußfähige Gesamtdienstzeit. Die Beiträge sind aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 108 Abs. 4) zu erstatten. Mit der Erstattung der Beiträge erlöschen alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erhoben werden können, für die die Beiträge erstattet wurden.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR12115860","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 70a","id":"NOR12115861","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
 § 70a. (1) Überschreitet bei einer oder mehreren Pflichtversicherungen nach diesem Bundesgesetz in der Krankenversicherung auf Grund einer Erwerbstätigkeit in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen die Summe der Beträge des 35fachen der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten mit dem halben Beitragssatz zu erstatten; hiebei ist als Beitragssatz jeweils der aus der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 1 lit. d und § 51b sich ergebende Beitragssatz zur Zeit der Entrichtung heranzuziehen.
@@ -1376,32 +1376,27 @@ der auszuzahlenden Leistung. Zu den Pensionen sowie zu den Pensionssonderzahlung
 Der Hauptverband hat die vorschußweise einlangenden Beiträge nach dem 20. eines jeden Kalendermonates vorläufig nach einem Schlüssel aufzuteilen und an die zuständigen Träger der Krankenversicherung zu überweisen, der jährlich bis zum 30. November für das Folgejahr nach den gleichen Grundsätzen wie der endgültige Schlüssel nach den jeweils aktuellsten Daten festzusetzen ist. Der Ausgleich ist innerhalb von zwei Monaten nach dem Inkrafttreten der jeweiligen Verordnung vorzunehmen. Hinsichtlich der Bevorschussung der Beiträge gemäß Abs. 2 zweiter und dritter Satz und des Ausgleiches für ein Kalenderjahr ist entsprechend vorzugehen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12093529","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 74","id":"NOR12113461","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Beiträge für Teilversicherte in der Unfallversicherung.**
 § 74. (1) Der Beitrag der gemäß § 8 Abs. 1 Z 3 lit. a und b in der Unfallversicherung teilversicherten selbständig Erwerbstätigen wird für das Kalenderjahr mit 595 S (Anm. 1) festgesetzt. An die Stelle des Betrages von 595 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der Beitrag für die Teilversicherten in der Unfallversicherung nach § 8 Abs. 1 Z 3 lit. e, g und j wird mit 151 S (Anm. 2) für das Kalenderjahr festgesetzt. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
-(2) Die Beiträge der Teilversicherten in der Unfallversicherung nach § 8 Abs. 1 Z. 3 lit. c und f sind von einer kalendertäglichen Beitragsgrundlage zu bemessen, deren Höhe durch die Satzung des Trägers der Unfallversicherung einheitlich für alle in Betracht kommenden Versicherten mit einem festen Betrag, mindestens mit 30 S, höchstens mit dem Betrag der Höchstbeitragsgrundlage in der Unfallversicherung (§ 45 Abs. 1) festzusetzen ist. Der Beitragssatz wird gleichfalls durch die Satzung des Trägers der Unfallversicherung im Rahmen des Erforderlichen einheitlich festgesetzt.
+(2) Die Beiträge der Teilversicherten in der Unfallversicherung nach § 8 Abs. 1 Z. 3 lit. c sind von einer kalendertäglichen Beitragsgrundlage zu bemessen, deren Höhe durch die Satzung des Trägers der Unfallversicherung einheitlich für alle in Betracht kommenden Versicherten mit einem festen Betrag, mindestens mit 30 S, höchstens mit dem Betrag der Höchstbeitragsgrundlage in der Unfallversicherung (§ 45 Abs. 1) festzusetzen ist. Der Beitragssatz wird gleichfalls durch die Satzung des Trägers der Unfallversicherung im Rahmen des Erforderlichen einheitlich festgesetzt.
 (3) Die Beiträge sind zur Gänze zu tragen:
-- 1. für die nach § 8 Abs. 1 Z 3 lit. a, b und f in der Unfallversicherung teilversicherten selbständig Erwerbstätigen vom Versicherten;
+- 1. für die nach § 8 Abs. 1 Z 3 lit. a und b in der Unfallversicherung teilversicherten selbständig Erwerbstätigen vom Versicherten;
 - 2. für die nach § 8 Abs. 1 Z. 3 lit. c teilversicherten Teilnehmer an Umschulungs-, Nachschulungs- und sonstigen beruflichen Ausbildungslehrgängen sowie für Lehrende bei solchen Lehrgängen von der den Lehrgang veranstaltenden Körperschaft, für die nach § 8 Abs. 1 Z. 3 lit. c teilversicherten Volontäre vom Inhaber des Betriebes, in dem die Tätigkeit ausgeübt wird, für die nach § 8 Abs. 1 Z. 3 lit. c teilversicherten Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient, vom Träger der Einrichtung, in der die Unterbringung erfolgt;
 - 3. für die nach § 8 Abs. 1 Z. 3 lit. e teilversicherten Versicherungsvertreter und Beiratsmitglieder von dem in Betracht kommenden Versicherungsträger bzw. vom Hauptverband;
 - 4. für die nach § 8 Abs. 1 Z. 3 lit. g teilversicherten Mitglieder der Organe der gesetzlichen beruflichen Vertretungen (kollektivvertragsfähigen Berufsvereinigungen) von der in Betracht kommenden gesetzlichen beruflichen Vertretung (kollektivvertragsfähigen Berufsvereinigung);
 - 5. für die nach § 8 Abs. 1 Z 3 lit. j teilversicherten Personen vom Bund.
 (4) Auf die Beiträge nach Abs. 1 und 2 sind die Bestimmungen des § 55 über die Dauer der Beitragspflicht, des § 59 über die Verzugszinsen, des § 62 über die Mitteilung von Beitragsrückständen und Beitragsabrechnung, der §§ 64 bis 67 über die Eintreibung und Sicherung der Beiträge sowie die sonstigen Bestimmungen über Beiträge der §§ 68 und 69 entsprechend anzuwenden.
 (5) Als Beitrag für die gemäß § 8 Abs. 1 Z 3 lit. h und i teilversicherten Personen hat die Allgemeine Unfallversicherungsanstalt zuzüglich zu dem aus Mitteln des Familienlastenausgleichsfonds zu leistenden Beitrag jährlich den Betrag bereitzustellen, der zur Deckung des Aufwandes der Unfallversicherung für diese Personen notwendig ist.
-(6) Als Beitrag für die gemäß § 8 Abs. 1 Z 3 lit. k teilversicherten Personen hat der Bund jährlich einen Pauschbetrag in der Höhe von 200 000 S (Anm. 3) zu entrichten. Der Pauschbetrag ist jährlich im vorhinein an die Allgemeine Unfallversicherungsanstalt zu überweisen. An die Stelle des Betrages von 200 000 S (Anm. 3) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(6) Als Beitrag für die gemäß § 8 Abs. 1 Z 3 lit. k teilversicherten Personen hat der Bund jährlich einen Pauschbetrag in der Höhe von 200 000 S (Anm. 3) zu entrichten. Der Pauschbetrag ist jährlich im vorhinein an die Allgemeine Unfallversicherungsanstalt zu überweisen. An die Stelle des Betrages von 200 000 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (___________________
-Anm. 1: gemäß BGBl. Nr. 808/1995 für 1996: 946 S
-gemäß BGBl. Nr. 732/1996 für 1997: 983 S
-gemäß BGBl. II Nr. 431/1997 für 1998: 1 007 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 1 025 S
-Anm. 2: für 1996: 239 S
-für 1997: 248 S
-für 1998: 254 S
-für 1999: 259 S
-Anm. 3: für 1997: 207 800 S
-für 1998: 212 787 S
-für 1999: 216 617 S)
+Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 1 046 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 1 072 S
+Anm. 2: für 2000: 264 S
+für 2001: 271 S
+Anm. 3: für 2000: 220 949 S
+für 2001: 226 473 S)
 
 ## § 74a
 <!-- {"label":"§ 74a","id":"NOR12115863","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
@@ -1442,7 +1437,7 @@ in einer niedrigeren als der nach Abs. 1 Z. 1 in Betracht kommenden Lohnstufe zu
 (6) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR12093533","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 76a","id":"NOR12115864","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Beitragsgrundlage für Weiterversicherte in der Pensionsversicherung**
 § 76a. (1) Beitragsgrundlage für den Kalendertag ist für in der Pensionsversicherung Weiterversicherte die um ein Sechstel ihres Betrages erhöhte Tagesbeitragsgrundlage der Pflichtversicherung (§ 242 Abs. 1 Z 1) des dem Ausscheiden aus der Pflichtversicherung vorangegangenen letzten Beitragsjahres (§ 242 Abs. 6); in den Fällen des § 17 Abs. 3 letzter Satz ist die Beitragsgrundlage für den Kalendertag ein Dreißigstel der sich gemäß § 244a ergebenden Gesamtbeitragsgrundlage des dem Ausscheiden aus der Pflichtversicherung vorangegangenen letzten Kalenderjahres. Hat der Versicherte Beitragszeiten der Pflichtversicherung nur im Beitragsjahr des Ausscheidens aus der Pflichtversicherung erworben, so ist dieses Beitragsjahr heranzuziehen. Die demnach in Betracht kommende Beitragsgrundlage ist mit dem sich gemäß Abs. 2 ergebenden Faktor zu vervielfachen. Hat der (die) Versicherte vor der Weiterversicherung Beitragszeiten einer Selbstversicherung gemäß § 16a erworben, gilt als Beitragsgrundlage für die Weiterversicherung die Beitragsgrundlage gemäß § 76b Abs. 5; hat der (die) Versicherte vor der Weiterversicherung Beitragszeiten einer Selbstversicherung gemäß § 18a erworben, gilt als Beitragsgrundlage für die Weiterversicherung die Beitragsgrundlage gemäß § 76b Abs. 4.
@@ -1477,7 +1472,7 @@ gemäß BGBl. II Nr. 455/1998 für 1999: 162 S
 gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12115866","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 77","id":"NOR40066283","since":"2000-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Ausmaß und Entrichtung.**
 § 77. (1) In der Krankenversicherung ist für Selbstversicherte, ausgenommen für Selbstversicherte nach § 19a, als Beitragssatz der gleiche Hundertsatz der Beitragsgrundlage wie im § 51 Abs. 1 Z 1 lit. a heranzuziehen. Zahlungen, die für Gruppen von Selbstversicherten von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem den Beitrag einziehenden Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen.
@@ -1700,10 +1695,10 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (2) Ist die gemäß Abs. 1 ermittelte Teilpension höher als die bereits ausgezahlte, so ist der Unterschiedsbetrag dem (der) Pensionsberechtigten zu erstatten; ist die gemäß Abs. 1 ermittelte Teilpension niedriger als die bereits ausgezahlte, so ist der Unterschiedsbetrag aufzurechnen (§ 103 Abs. 1 Z 4).
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12093558","since":"1996-09-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 95","id":"NOR12113470","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Gemeinsame Bestimmungen für das Ruhen von Renten- und Pensionsansprüchen**
-§ 95. (1) Bei der Anwendung der §§ 90 und 90a sind die Renten (Pensionen) mit dem Zurechnungszuschlag (§ 261a) und dem Leistungszuschlag (§ 284 Abs. 7), jedoch ohne die besonderen Steigerungsbeträge für Höherversicherung (§ 248) und die Kinderzuschüsse (§§ 207, 262) heranzuziehen.
+§ 95. (1) Bei der Anwendung der §§ 90 und 90a sind die Renten (Pensionen) mit dem Leistungszuschlag (§ 284 Abs. 7), jedoch ohne die besonderen Steigerungsbeträge für Höherversicherung (§ 248) und die Kinderzuschüsse (§§ 207, 262) heranzuziehen.
 (2) Liegen die Voraussetzungen für die Anwendung mehrerer Ruhensbestimmungen vor, so sind diese in der Reihenfolge § 90a und § 90 anzuwenden; bei der Anwendung des § 90 ist das Krankengeld nur mehr mit dem Betrag heranzuziehen, um den es den in der Unfallversicherung gemäß § 90a ruhenden Rentenanspruch übersteigt.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 31/1973)
 
@@ -2422,7 +2417,7 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 45 S)
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40262247","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 138","id":"NOR12113476","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **3. UNTERABSCHNITT.**
 **Krankengeld.**
@@ -2722,7 +2717,7 @@ für 2001: 203 S)
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR12115882","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 162","id":"NOR12115883","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem Arbeitslosenversicherungsgesetz 1977 oder nach dem Karenzgeldgesetz (KGG) sowie Versicherte gemäß § 43 Abs. 2 KGG auf Grund besonderer Vorschriften des Mutterschutzrechtes im Einzelfall auf Grund des Zeugnisses eines Arbeitsinspektionsarztes oder eines Amtsarztes nicht beschäftigt werden dürfen, weil Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre.
@@ -2886,7 +2881,7 @@ so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdien
 (2) Die Bestimmung des Abs. 1 ist entsprechend für Versicherte anzuwenden, die zur Zeit des Eintrittes des Versicherungsfalles noch nicht 30 Jahre alt waren, sofern die Errechnung der Bemessungsgrundlage auf diese Art für den Versicherten günstiger ist.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR12093668","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 181","id":"NOR12113478","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Bemessungsgrundlage nach festen Beträgen.**
 § 181. (1) Für die gemäß § 8 Abs. 1 Z 3 lit. a und b Teilversicherten, die selbständig erwerbstätig sind, gilt als Bemessungsgrundlage ein Betrag von 85 360 S (Anm. 1) im Kalenderjahr. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Hat ein gemäß § 8 Abs. 1 Z 3 lit. a und b Teilversicherter die Höherversicherung gemäß § 20 Abs. 1 in Anspruch genommen, so erhöht sich die Bemessungsgrundlage um die der Beitragszahlung gemäß § 77 Abs. 4 zugrunde gelegten Beträge.
@@ -2895,18 +2890,16 @@ so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdien
 - 2. in allen übrigen Fällen ein Betrag von 42 678 S (Anm. 2) im Kalenderjahr.
 An die Stelle der Beträge von 85 360 S (Anm. 1) und 42 678 S (Anm. 2) treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge.
 (3) Für die gemäß § 11 des Bauern-Sozialversicherungsgesetzes und die gemäß § 19 in der Unfallversicherung Selbstversicherten gilt als Bemessungsgrundlage das 360fache der Beitragsgrundlage gemäß § 76b Abs. 1.
-(4) Für die gemäß § 8 Abs. 1 Z 3 lit. c und f in der Unfallversicherung Teilversicherten gilt als Bemessungsgrundlage das 360fache der Beitragsgrundlage gemäß § 74 Abs. 2.
+(4) Für die gemäß § 8 Abs. 1 Z 3 lit. c in der Unfallversicherung Teilversicherten gilt als Bemessungsgrundlage das 360fache der Beitragsgrundlage gemäß § 74 Abs. 2.
 (5) Kommen für Versicherte mehrere der in Abs. 1 bis 4 genannten Bemessungsgrundlagen in Betracht, so sind sie unbeschadet der Bestimmungen des § 178 zusammenzurechnen.
 (6) Für die gemäß § 8 Abs. 1 Z 3 lit. k in der Unfallversicherung Teilversicherten, für die aus anderen Dienstverhältnissen, Erwerbstätigkeiten und sonstigen Tätigkeiten keine Bemessungsgrundlage ermittelt werden kann, gilt als Bemessungsgrundlage ein Betrag von 62 999 S (Anm. 3) im Kalenderjahr. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
 (________________
-Anm. 1: gemäß BGBl. Nr. 808/1995 für 1996: 126 008 S
-gemäß BGBl. Nr. 732/1996 für 1997: 126 008 S
-gemäß BGBl. II Nr. 431/1997 für 1998: 127 684 S
-Anm. 2: für 1996: 62 999 S
-für 1997: 62 999 S
-für 1998: 63 837 S
-Anm. 3: für 1997: 62 999 S
-für 1998: 63 837 S)
+Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 130 377 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 131 420 S
+Anm. 2: für 2000: 65 184 S
+für 2001: 65 705 S
+Anm. 3: für 2000: 65 184 S
+für 2001: 65 705 S)
 
 ## § 181a
 <!-- {"label":"§ 181a","id":"NOR12093669","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -3453,7 +3446,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 224. Unter Versicherungszeiten sind die in den §§ 225 und 226 angeführten Beitragszeiten und die in den §§ 227, 227a, 228, 228a und 229 angeführten Ersatzzeiten zu verstehen.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR12115891","since":"1997-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 225","id":"NOR12115892","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Beitragszeiten nach dem 31. Dezember 1955.**
 § 225. (1) Als Beitragszeiten aus der Zeit nach dem 31. Dezember 1955 sind anzusehen:
@@ -3494,7 +3487,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 4. der Invalidenversicherung nach der Reichsversicherungsordnung auf Grund einer Beschäftigung als Arbeiter, die in einem im Gebiet der Republik Österreich gelegenen Betrieb seit dem 1. Jänner 1939 bis zu der spätestens am 31. Dezember 1955 erfolgten Einbeziehung der Dienstnehmer dieses Betriebes in die knappschaftliche Rentenversicherung zurückgelegt worden sind, als Beitragszeiten der knappschaftlichen Pensionsversicherung.
 
 ## § 227
-<!-- {"label":"§ 227","id":"NOR40011892","since":"1999-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 227","id":"NOR40011893","since":"2000-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Ersatzzeiten nach dem 31. Dezember 1955.**
 § 227. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 gelten
@@ -3687,7 +3680,7 @@ Die Bestimmungen des § 244 Abs. 2 und des § 249 Abs. 1 bleiben hievon unberüh
 Haben die bei keinem der beteiligten Träger der Pensionsversicherung der Arbeiter oder der Angestellten erworbenen Versicherungszeiten das zeitliche Übergewicht, so ist der Monat in folgender Reihenfolge zuzuweisen: Pensionsversicherungsanstalt der Arbeiter bzw. der Angestellten, Versicherungsanstalt der österreichischen Eisenbahnen.
 
 ## § 233
-<!-- {"label":"§ 233","id":"NOR12093734","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 233","id":"NOR12115897","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Berücksichtigung von Versicherungsmonaten**
 § 233. (1) Für die Feststellung und Erfüllung der Wartezeit (§§ 235 und 236), die Feststellung der Leistungszugehörigkeit (§ 245), für die Erfüllung der Anspruchsvoraussetzung gemäß § 253b Abs. 1 Z 2 und für die Bemessung des Steigerungsbetrages (§ 261) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
@@ -3763,7 +3756,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - b) wenn er als Mitglied des Betriebsrates von diesen Arbeiten freigestellt worden ist.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR12113226","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"§ 238","id":"NOR12115900","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Bemessungsgrundlage**
 § 238. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der 180 höchsten monatlichen Gesamtbeitragsgrundlagen (§ 242 bzw. § 244a) aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß den §§ 261b oder 284b liegenden Kalenderjahres, geteilt durch 210. Liegen weniger als 180 Beitragsmonate vor, so ist die Bemessungsgrundlage die Summe der monatlichen Gesamtbeitragsgrundlagen aus den vorhandenen Beitragsmonaten, geteilt durch die um ein Sechstel erhöhte Zahl dieser Beitragsmonate. Die Bemessungsgrundlage ist auf volle Schilling aufzurunden.
@@ -3778,50 +3771,19 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 (3) Die Bemessungsgrundlage nach Abs. 1 ist für alle Versicherungsmonate anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt wird.
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR12093741","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 239","id":"NOR12113482","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Bemessungsgrundlage für Zeiten der Kindererziehung (§§ 227a, 228a)**
-§ 239. (1) Die Bemessungsgrundlage für Zeiten der Kindererziehung beträgt 6 500 S (Anm. 1). An die Stelle des Betrages von 6 500 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
+§ 239. (1) Bemessungsgrundlage für Zeiten der Kindererziehung ist der Richtsatz gemäß § 293 Abs. 1 lit. a bb.
 (2) Überschneiden sich Zeiten der Kindererziehung mit Monaten einer Selbstversicherung für die Zeit der Pflege eines behinderten Kindes bis zur Vollendung des 4. Lebensjahres dieses Kindes gemäß § 18a oder einer Ersatzzeit gemäß § 227 Abs. 1 Z 3 und § 228 Abs. 1 Z 5, ist für diese Versicherungsmonate nur die Bemessungsgrundlage gemäß den §§ 238 bzw. 241 anzuwenden. Überschneiden sich Zeiten der Kindererziehung mit Monaten einer leistungsunwirksamen Ersatzzeit, ist für diese Versicherungsmonate nur die Bemessungsgrundlage gemäß Abs. 1 anzuwenden.
 (3) Überschneiden sich Zeiten der Kindererziehung und andere Versicherungsmonate mit Ausnahme von Monaten einer Selbstversicherung für die Zeit der Pflege eines behinderten Kindes bis zur Vollendung des 4. Lebensjahres dieses Kindes gemäß § 18a, einer Ersatzzeit gemäß § 227 Abs. 1 Z 3 und § 228 Abs. 1 Z 5 und einer leistungsunwirksamen Ersatzzeit, wird für diese sich überschneidenden Zeiten die Bemessungsgrundlage gemäß den §§ 238 bzw. 241 und die Bemessungsgrundlage gemäß Abs. 1 zusammengezählt.
 (Anm.: Abs. 4 aufgehoben durch Art. 34 Z 82, BGBl. Nr. 201/1996)
-(__________________
-Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 6 500 S
-gemäß BGBl. II Nr. 431/1997 für 1998: 6 586 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 6 685 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 8 312 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 6 521 S
-gemäß BGBl. II Nr. 475/2001 für 2002: 479,11 €
-gemäß BGBl. II Nr. 479/2002 für 2003: 481,51 €
-gemäß BGBl. II Nr. 611/2003 für 2004: 486,33 €
-gemäß BGBl. II Nr. 531/2004 für 2005: 493,62 €
-gemäß BGBl. II Nr. 446/2005 für 2006: 505,96 €
-gemäß BGBl. II Nr. 532/2006 für 2007: 514,06 €
-gemäß BGBl. II Nr. 359/2007 für 2008: 522,80 €
-gemäß BGBl. II Nr. 7/2009 für 2009: 539,53 €
-gemäß BGBl. II Nr. 450/2009 für 2010: 547,62 €
-gemäß BGBl. II Nr. 403/2010 für 2011: 554,19 €
-gemäß BGBl. II Nr. 398/2011 für 2012: 569,15 €
-gemäß BGBl. II Nr. 441/2012 für 2013: 585,09 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 599,13 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 609,32 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 616,63 €
-gemäß BGBl. II Nr. 391/2016 für 2017: 621,56 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 631,50 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 644,13 €
-gemäß BGBl. II Nr. 348/2019 für 2020: 655,72 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 665,56 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 677,54 €
-gemäß BGBl. II Nr. 459/2022 für 2023: 716,84 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 786,37 €
-gemäß BGBl. II Nr. 417/2024 für 2025: 822,54 €
-gemäß BGBl. II Nr. 263/2025 für 2026: 844,75 €)
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR12093742","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 240","id":"NOR12113483","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages**
-§ 240. Für die Berechnung des Steigerungsbetrages gemäß den §§ 261 ff. und 284 ff. ist eine Gesamtbemessungsgrundlage zu bilden. Die Gesamtbemessungsgrundlage ist die Summe der Bemessungsgrundlagen (§§ 238 Abs. 1, 239, 241) aller für das Ausmaß der Pension nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen-Sozialversicherungsgesetz zu berücksichtigenden Versicherungsmonate geteilt durch die Summe der Versicherungsmonate. Die Gesamtbemessungsgrundlage ist auf volle Schilling aufzurunden.
+§ 240. Für die Berechnung des Steigerungsbetrages gemäß den §§ 261 ff. und 284 ff. ist eine Gesamtbemessungsgrundlage zu bilden. Die Gesamtbemessungsgrundlage ist die Summe der Bemessungsgrundlagen (§§ 238 Abs. 1, 239, 241) aller für das Ausmaß der Pension nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen-Sozialversicherungsgesetz zu berücksichtigenden Versicherungsmonate geteilt durch die Summe der Versicherungsmonate. Monate, die gemäß § 261 Abs. 3 Versicherungsmonaten gleichzuhalten sind, gelten auch bei Anwendung des ersten und zweiten Satzes als Versicherungsmonate. Die Gesamtbemessungsgrundlage ist auf volle Schilling aufzurunden.
 
 ## § 241
 <!-- {"label":"§ 241","id":"NOR12093743","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -3830,7 +3792,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 844,75 €)
 § 241. Läßt sich eine Bemessungsgrundlage nach § 238 Abs. 1 nicht ermitteln, so ist die Bemessungsgrundlage gleich einem Vierzehntel der Bemessungsgrundlage, die für die Leistungen der Unfallversicherung gilt bzw. die bei einem Arbeitsunfall zum Stichtag gegolten hätte; Erhöhungen dieser Bemessungsgrundlage nach § 180 sind hiebei zu berücksichtigen.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR12093745","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 242","id":"NOR12115902","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage**
 § 242. (1) Die für die Bildung der Bemessungsgrundlage gemäß § 238 heranzuziehenden monatlichen Gesamtbeitragsgrundlagen sind aus den nach den §§ 243, 244 und 251 Abs. 4 ermittelten Beitragsgrundlagen eines Beitragsjahres (Abs. 6) unter Bedachtnahme auf Abs. 2, 3 und 5 wie folgt zu bilden:
@@ -3867,7 +3829,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 844,75 €)
 (2) Für Beitragszeiten nach den §§ 225 Abs. 1 Z 5 zweiter Halbsatz und 226 Abs. 2 lit. c zweiter Halbsatz sowie für Beitragszeiten der freiwilligen Versicherung nach § 229b ist eine Beitragsgrundlage nicht festzustellen.
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR12093747","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 244","id":"NOR12115904","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Beitragsgrundlage in besonderen Fällen.**
 § 244. (1) Falls für eine vor dem 1. Jänner 1956 gelegene Versicherungszeit die Unterlagen für die Bemessung der Steigerungsbeträge nach bisherigem Recht nicht vorhanden sind, hat der Versicherungsträger die Beitragsgrundlagen für Zeiten der Pflichtversicherung nach § 243 Abs. 1 Z 2 lit. a unter Bedachtnahme auf die damals übliche Höhe der Arbeitsverdienste gleichartig Beschäftigter festzusetzen. Für Zeiten freiwilliger Versicherung gilt in solchen Fällen als Beitragsgrundlage für den Kalendertag 7 S.
@@ -3946,7 +3908,7 @@ Die Beträge der Anlagen 3 und 4 sind, soweit sie die Zeiten vor dem 1. Jänner 
 § 248b. Für Versicherte, die am Stichtag (§ 223 Abs. 2) wegen Einschränkung oder Stillegung eines knappschaftlichen Betriebes (Zeche, Grube, Revier) oder eines einem solchen gleichgestellten Betriebes (§ 15) nicht der knappschaftlichen Pensionsversicherung leistungszugehörig sind und die Beiträge auf Grund von wesentlich bergmännischen oder ihnen gleichgestellten Arbeiten (§ 236 Abs. 6) entrichtet haben, gelten diese Beiträge im Ausmaß von 5,5 vH der allgemeinen Beitragsgrundlage auf Antrag als zur Höherversicherung entrichtet.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR12093756","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 249","id":"NOR12115908","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Annahme der Höherversicherung bei Versicherungszeiten vor dem 1. Jänner 1956.**
 § 249. (1) Eine Höherversicherung ist anzunehmen, wenn Versicherungszeiten aus den Jahren 1939 bis 1946 oder aus der Zeit ab dem 1. Jänner 1951 bis zum 31. Dezember 1955 oder wenn Versicherungszeiten der Pensionsversicherung der Angestellten und der knappschaftlichen Pensionsversicherung aus der Zeit vom 1. Juli 1927 bis 31. Dezember 1938 sich zeitlich decken und die Tagesbeitragsgrundlage (§ 242 Abs. 1 Z 1) die jeweils geltende Höchstbeitragsgrundlage in der Pensionsversicherung übersteigt. Hiebei gilt für jeden Beitragstag folgender Hundertsatz des Überschreitungsbetrages als zur Höherversicherung geleisteter Beitrag:
@@ -3978,7 +3940,7 @@ Für die Aufwertung dieser Beiträge ist § 248 Abs. 2 vorletzter Satz entsprech
 (5) Die Vorschriften des Abs. 4 gelten auch, wenn der Versicherungsfall schon vor dem 1. Jänner 1956 eingetreten ist.
 
 ## § 251a
-<!-- {"label":"§ 251a","id":"NOR12093759","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 251a","id":"NOR12115909","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Wanderversicherung**
 § 251a. (1) Hat ein Versicherter Versicherungsmonate sowohl in der Pensionsversicherung nach diesem Bundesgesetz als auch in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz und (oder) in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz erworben, so kommen für ihn die Leistungen aus der Pensionsversicherung in Betracht, der er zugehörig ist. Die Zugehörigkeit des Versicherten richtet sich für Leistungen aus den Versicherungsfällen des Alters, der geminderten Arbeitsfähigkeit und des Todes sowie für Maßnahmen der Rehabilitation in Fällen des § 361 Abs. 1 letzter Satz nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
@@ -4074,7 +4036,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 253c
-<!-- {"label":"§ 253c","id":"NOR12115914","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 253c","id":"NOR12117684","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 **Gleitpension**
 § 253c. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -4209,35 +4171,19 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 260. Anspruch auf Waisenrente haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 252 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenrente nur auf besonderen Antrag gewährt.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR12093774","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 261","id":"NOR12113490","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Alters(Invaliditäts)pension, Ausmaß**
-§ 261. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Invaliditätspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 248 Abs. 1. Zur Invaliditätspension gebührt ein Zurechnungszuschlag nach Maßgabe des § 261a. Der Steigerungsbetrag ist ein Hundertsatz der Gesamtbemessungsgrundlage (§ 240).
-(2) Der Hundertsatz gemäß Abs. 1 beträgt
-- 1. für Versicherungsmonate mit Ausnahme von Versicherungsmonaten für Zeiten der Kindererziehung (§§ 227a, 228a) für je zwölf Versicherungsmonate
-bis zum 360. Monat 1,830,
-vom 361. Monat an 1,675;
-- 2. für Versicherungsmonate für Zeiten der Kindererziehung für je zwölf Versicherungsmonate 1,830.
-Ein Rest von weniger als zwölf Versicherungsmonaten wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel des nach der zeitlichen Lagerung in Betracht kommenden Hundertsatzes heranzuziehen ist; der sich ergebende Hundertsatz ist auf drei Dezimalstellen zu runden.
-(3) Bei Inanspruchnahme
-- 1. einer Leistung nach Vollendung des 61. Lebensjahres bei Männern bzw. nach Vollendung des 56. Lebensjahres bei Frauen ist der Steigerungsbetrag um einen Prozentsatz zu erhöhen;
-- 2. einer Leistung vor Vollendung des 61. Lebensjahres bei Männern bzw. vor Vollendung des 56. Lebensjahres bei Frauen ist der Steigerungsbetrag um einen Prozentsatz zu vermindern.
-Dies gilt nicht, wenn zu diesem Zeitpunkt bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat.
-(4) In den Fällen des Abs. 3 Z 1 beträgt der Prozentsatz der Erhöhung für jeden Monat der späteren Inanspruchnahme ab dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen 0,320000. Dieser Prozentsatz vermindert sich bei Vorliegen von mehr als 360 Versicherungsmonaten für jeden weiteren Versicherungsmonat um 0,000643. Dabei sind höchstens 48 Monate des späteren Pensionsantrittes zu berücksichtigen.
-(5) In den Fällen des Abs. 3 Z 2 beträgt der Prozentsatz der Verminderung für jeden Monat der früheren Inanspruchnahme vor dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen für jeden auf 480 Versicherungsmonate fehlenden Versicherungsmonat 0,007190. Dabei sind höchstens zwölf Monate des früheren Pensionsantrittes zu berücksichtigen. Der Steigerungsbetrag gebührt jedoch mindestens in der nach Abs. 1 und 2 ermittelten Höhe begrenzt mit 60 vH der Gesamtbemessungsgrundlage.
-(6) Der Steigerungsbetrag gemäß Abs. 1 darf 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
-
-## § 261a
-<!-- {"label":"§ 261a","id":"NOR12093775","since":"1996-09-01"} -->
-
-**Zurechnungszuschlag zur Invaliditätspension**
-§ 261a. (1) Zur Invaliditätspension gebührt zum Steigerungsbetrag gemäß § 261 Abs. 1 ein Zurechnungszuschlag, wenn der Stichtag (§ 223 Abs. 2) vor der Vollendung des 56. Lebensjahres liegt.
-(2) Der Zurechnungszuschlag gemäß Abs. 1 gebührt für je zwölf Kalendermonate ab dem Stichtag bis zum Monatsersten nach Vollendung des 56. Lebensjahres mit 1,83 vH der Bemessungsgrundlage (§§ 238 Abs. 1 oder 241) mit der Maßgabe, daß er zusammen mit dem Steigerungsbetrag gemäß § 261 Abs. 1 60 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen darf. § 261 Abs. 2 letzter Satz ist anzuwenden.
-(3) Der Zurechnungszuschlag gemäß Abs. 1 gebührt höchstens mit dem Betrag, um den die Summe aus einem Erwerbseinkommen und dem Steigerungsbetrag gemäß § 261 Abs. 1 die Bemessungsgrundlage (§§ 238 Abs. 1 oder 241) unterschreitet.
-(4) Die Höhe des Zurechnungszuschlags ist unter Berücksichtigung eines allfälligen Erwerbseinkommens am Stichtag festzustellen. Der Zurechnungszuschlag ist ab Beginn des Monates nach der Änderung des Erwerbseinkommens neu festzusetzen.
+§ 261. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Invaliditätspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 248 Abs. 1. Der Steigerungsbetrag ist ein Prozentsatz der Gesamtbemessungsgrundlage (§ 240).
+(2) Die Höhe des Prozentsatzes gemäß Abs. 1 ist die Summe der erworbenen Steigerungspunkte. Für je zwölf Versicherungsmonate gebühren zwei Steigerungspunkte. Bleibt ein Rest von weniger als zwölf Versicherungsmonaten, so gebührt für jeden Restmonat ein Zwölftel von zwei Steigerungspunkten. Die Summe der Steigerungspunkte ist auf drei Dezimalstellen zu runden.
+(3) Bei Inanspruchnahme der Invaliditätspension ist jeder Monat ab dem Stichtag bis zum Monatsersten nach Vollendung des 56. Lebensjahres bei der Berechnung der Steigerungspunkte gemäß Abs. 2 einem Versicherungsmonat gleichzuhalten. Fällt der Zeitpunkt der Vollendung des 56. Lebensjahres selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(4) Bei Inanspruchnahme einer Leistung vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§ 253 Abs. 1) ist die gemäß Abs. 2 ermittelte Summe der Steigerungspunkte zu vermindern. Das Ausmaß der Verminderung beträgt für je zwölf Monate der früheren Inanspruchnahme zwei Steigerungspunkte. Abs. 2 dritter und vierter Satz sind anzuwenden. Das Höchstausmaß der Verminderung beträgt 15% der gemäß Abs. 2 ermittelten Summe der Steigerungspunkte, höchstens jedoch zehn Steigerungspunkte. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(5) Die Invaliditätspension gebührt mindestens im Ausmaß von 1,8% der Gesamtbemessungsgrundlage für je zwölf Versicherungsmonate begrenzt mit 60% der Gesamtbemessungsgrundlage. Abs. 2 dritter und vierter Satz sind anzuwenden. Kommt Abs. 3 zur Anwendung, so darf der Steigerungsbetrag 60% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen, es sei denn, daß der Steigerungsbetrag ohne Berücksichtigung der Monate gemäß Abs. 3 höher ist. In diesem Fall gebührt der Steigerungsbetrag ohne Berücksichtigung der Monate gemäß Abs. 3.
+(6) Der Steigerungsbetrag darf 80% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
+(7) Bei Anwendung des Abs. 4 ist, wenn zum Zeitpunkt der Inanspruchnahme der Leistung bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat, der Stichtag dieser Pension heranzuziehen.
 
 ## § 261b
-<!-- {"label":"§ 261b","id":"NOR12115917","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 261b","id":"NOR12117685","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 **Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
 § 261b. (1) Wird in den Fällen des § 253 Abs. 2, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt oder vollendet der (die) Versicherte in den Fällen des § 253c das 65. Lebensjahr (das 60. Lebensjahr), so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der gemäß den Abs. 3 und 4 zu berechnen ist.
@@ -4271,7 +4217,7 @@ der Alterspension gemäß § 253, die nach den am Stichtag der erhöhten Altersp
 (2) Der Kinderzuschuß beträgt 300 S monatlich.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR12115919","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 264","id":"NOR12115920","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -4386,10 +4332,10 @@ gemäß BGBl. II Nr. 455/1998 für 1999: 16 835 S)
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 335/1993)
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR12093792","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 274","id":"NOR12113495","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Berufsunfähigkeitspension, Ausmaß**
-§ 274. Für die Bemessung der Berufsunfähigkeitspension und die Gewährung von Zuschüssen zu dieser gelten die §§ 261, 261a und 262 entsprechend.
+§ 274. Für die Bemessung der Berufsunfähigkeitspension und die Gewährung von Zuschüssen zu dieser gelten die §§ 261 und 262 entsprechend.
 
 ## § 275
 <!-- {"label":"§ 275","id":"NOR12093793","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
@@ -4447,7 +4393,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (5) Ein Antrag auf vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 276c
-<!-- {"label":"§ 276c","id":"NOR12115928","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 276c","id":"NOR12117686","since":"2000-01-01"} -->
 
 **Knappschaftsgleitpension**
 § 276c. (1) Anspruch auf Knappschaftsgleitpension hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -4587,36 +4533,20 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 1 096 S
 gemäß BGBl. II Nr. 421/2000 für 2001: 1 105 S)
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR12093806","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 284","id":"NOR12113503","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Knappschaftsalters(voll)pension, Ausmaß**
-§ 284. (1) Die Leistungen aus den Versicherungsfällen des Alters mit Ausnahme des Knappschaftssoldes und die Knappschaftsvollpension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 248 Abs. 1 und ferner bei Vorliegen wesentlich bergmännischer Tätigkeit aus dem Leistungszuschlag gemäß Abs. 7. Zur Knappschaftsvollpension gebührt ein Zurechnungszuschlag nach Maßgabe des § 284a. Der Steigerungsbetrag ist ein Hundertsatz der Gesamtbemessungsgrundlage (§ 240).
-(2) Der Hundertsatz gemäß Abs. 1 beträgt
-- 1. für Versicherungsmonate mit Ausnahme von Versicherungsmonaten für Zeiten der Kindererziehung (§§ 227a, 228a) für je zwölf Versicherungsmonate
-bis zum 360. Monat 2,0,
-vom 361. Monat an 1,8;
-- 2. für Versicherungsmonate für Zeiten der Kindererziehung für je zwölf Versicherungsmonate 2,0.
-Ein Rest von weniger als zwölf Versicherungsmonaten wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel des nach der zeitlichen Lagerung in Betracht kommenden Hundertsatzes heranzuziehen ist; der sich ergebende Hundertsatz ist auf drei Dezimalstellen zu runden.
-(3) Bei Inanspruchnahme
-- 1. einer Leistung nach Vollendung des 61. Lebensjahres bei Männern bzw. nach Vollendung des 56. Lebensjahres bei Frauen ist der Steigerungsbetrag um einen Prozentsatz zu erhöhen;
-- 2. einer Leistung vor Vollendung des 61. Lebensjahres bei Männern bzw. vor Vollendung des 56. Lebensjahres bei Frauen ist der Steigerungsbetrag um einen Prozentsatz zu vermindern.
-Dies gilt nicht, wenn zu diesem Zeitpunkt bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat.
-(4) In den Fällen des Abs. 3 Z 1 beträgt der Prozentsatz der Erhöhung für jeden Monat der späteren Inanspruchnahme ab dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen 0,320000. Dieser Prozentsatz vermindert sich bei Vorliegen von mehr als 360 Versicherungsmonaten für jeden weiteren Versicherungsmonat um 0,000643. Dabei sind höchstens 48 Monate des späteren Pensionsantrittes zu berücksichtigen.
-(5) In den Fällen des Abs. 3 Z 2 beträgt der Prozentsatz der Verminderung für jeden Monat der früheren Inanspruchnahme vor dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen für jeden auf 480 Versicherungsmonate fehlenden Versicherungsmonat 0,007190. Dabei sind höchstens zwölf Monate des früheren Pensionsantrittes zu berücksichtigen. Der Steigerungsbetrag gebührt jedoch mindestens in der nach Abs. 1 und 2 ermittelten Höhe begrenzt mit 66 vH der Gesamtbemessungsgrundlage.
-(6) Der Steigerungsbetrag gemäß Abs. 1 darf 87 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
-(7) Als monatlicher Leistungszuschlag gebühren für je zwölf Monate wesentlich bergmännischer Tätigkeit oder ihr gleichgestellter Tätigkeit (§ 236 Abs. 3) 3 vT der Bemessungsgrundlage. Volle Monate, während derer Anspruch auf Knappschaftspension, Knappschaftsvollpension oder eine Leistung aus einem Versicherungsfall des Alters mit Ausnahme des Knappschaftssoldes bestand, sind hiebei nicht zu zählen.
-
-## § 284a
-<!-- {"label":"§ 284a","id":"NOR12093807","since":"1996-09-01"} -->
-
-**Zurechnungszuschlag zur Knappschaftsvollpension**
-§ 284a. (1) Zur Knappschaftsvollpension gebührt zum Steigerungsbetrag gemäß § 284 Abs. 1 ein Zurechnungszuschlag, wenn der Stichtag (§ 223 Abs. 2) vor der Vollendung des 56. Lebensjahres liegt.
-(2) Der Zurechnungszuschlag gemäß Abs. 1 gebührt für je zwölf Kalendermonate ab dem Stichtag bis zum Monatsersten nach Vollendung des 56. Lebensjahres mit 2,0 vH der Bemessungsgrundlage (§§ 238 Abs. 1 oder 241) mit der Maßgabe, daß er zusammen mit dem Steigerungsbetrag gemäß § 284 Abs. 1 66 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen darf. § 284 Abs. 2 letzter Satz ist anzuwenden.
-(3) Der Zurechnungszuschlag gemäß Abs. 1 gebührt höchstens mit dem Betrag, um den die Summe aus einem Erwerbseinkommen und dem Steigerungsbetrag gemäß § 284 Abs. 1 die Bemessungsgrundlage (§§ 238 Abs. 1 oder 241) unterschreitet.
-(4) Die Höhe des Zurechnungszuschlags ist unter Berücksichtigung eines allfälligen Erwerbseinkommens am Stichtag festzustellen. Der Zurechnungszuschlag ist ab Beginn des Monates nach der Änderung des Erwerbseinkommens neu festzusetzen.
+§ 284. (1) Die Leistungen aus den Versicherungsfällen des Alters mit Ausnahme des Knappschaftssoldes und die Knappschaftsvollpension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 248 Abs. 1 und ferner bei Vorliegen wesentlich bergmännischer Tätigkeit aus dem Leistungszuschlag gemäß Abs. 7. Der Steigerungsbetrag ist ein Prozentsatz der Gesamtbemessungsgrundlage (§ 240).
+(2) Die Höhe des Prozentsatzes gemäß Abs. 1 ist die Summe der erworbenen Steigerungspunkte. Für je zwölf Versicherungsmonate gebühren 2,175 Steigerungspunkte. Bleibt ein Rest von weniger als zwölf Versicherungsmonaten, so gebührt für jeden Restmonat ein Zwölftel von 2,175 Steigerungspunkten. Die Summe der Steigerungspunkte ist auf drei Dezimalstellen zu runden.
+(3) Bei Inanspruchnahme der Knappschaftsvollpension ist jeder Monat ab dem Stichtag bis zum Monatsersten nach Vollendung des 56. Lebensjahres bei der Berechnung der Steigerungspunkte gemäß Abs. 2 einem Versicherungsmonat gleichzuhalten. Fällt der Zeitpunkt der Vollendung des 56. Lebensjahres selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(4) Bei Inanspruchnahme einer Leistung vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§ 276 Abs. 1) ist die gemäß Abs. 2 ermittelte Summe der Steigerungspunkte zu vermindern. Das Ausmaß der Verminderung beträgt für je zwölf Monate der früheren Inanspruchnahme 2,175 Steigerungspunkte. Abs. 2 dritter und vierter Satz sind anzuwenden. Das Höchstausmaß der Verminderung beträgt 15% der gemäß Abs. 2 ermittelten Summe der Steigerungspunkte, höchstens jedoch zehn Steigerungspunkte. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(5) Die Knappschaftsvollpension gebührt mindestens im Ausmaß von 1,98% der Gesamtbemessungsgrundlage für je zwölf Versicherungsmonate begrenzt mit 66% der Gesamtbemessungsgrundlage. Abs. 2 dritter und vierter Satz sind anzuwenden. Kommt Abs. 3 zur Anwendung, so darf der Steigerungsbetrag 66% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen, es sei denn, daß der Steigerungsbetrag ohne Berücksichtigung der Monate gemäß Abs. 3 höher ist. In diesem Fall gebührt der Steigerungsbetrag ohne Berücksichtigung der Monate gemäß Abs. 3.
+(6) Der Steigerungsbetrag darf 87% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
+(7) Als monatlicher Leistungszuschlag gebühren für je zwölf Monate wesentlich bergmännischer Tätigkeit oder ihr gleichgestellter Tätigkeit (§ 236 Abs. 6) 0,3% der Bemessungsgrundlage. Volle Monate, während derer Anspruch auf Knappschaftspension, Knappschaftsvollpension oder eine Leistung aus dem Versicherungsfall des Alters mit Ausnahme des Knappschaftssoldes bestand, sind hiebei nicht zu zählen.
+(8) Bei Anwendung des Abs. 4 ist, wenn zum Zeitpunkt der Inanspruchnahme der Leistung bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat, der Stichtag dieser Pension heranzuziehen.
 
 ## § 284b
-<!-- {"label":"§ 284b","id":"NOR12115930","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 284b","id":"NOR12117687","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 **Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
 § 284b. (1) Wird in den Fällen des § 276 Abs. 2, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt oder vollendet der (die) Versicherte in den Fällen des § 276c das 65. Lebensjahr (das 60. Lebensjahr), so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der gemäß den Abs. 3 und 4 zu berechnen ist.
@@ -4643,14 +4573,14 @@ der Knappschaftsalterspension gemäß § 276, die nach den am Stichtag der erhö
 (2) Für die Berechnung der Knappschaftsalterspension gemäß § 284 sind auch die nach der Erreichung des Anfallsalters erworbenen Versicherungszeiten heranzuziehen.
 
 ## § 285
-<!-- {"label":"§ 285","id":"NOR12093810","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 285","id":"NOR12113505","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Knappschaftspension, Ausmaß**
 § 285. (1) Die Knappschaftspension besteht aus den im § 284 Abs. 1 angeführten Bestandteilen.
-(2) Als Hundertsatz für den Steigerungsbetrag gebührt für jeden Versicherungsmonat 0,1.
-(3) Liegt der Stichtag (§ 223 Abs. 2) bei Eintritt des Versicherungsfalles der geminderten Arbeitsfähigkeit vor der Vollendung des 50. Lebensjahres, erhöht sich der sich nach Abs. 2 ergebende Hundertsatz für je zwölf Monate ab dem Stichtag bis zum Monatsersten nach Vollendung des 50. Lebensjahres um 1,2 mit der Maßgabe, daß der so ermittelte Hundertsatz für den Steigerungsbetrag 28 nicht übersteigt (Zurechnungszuschlag). § 284 Abs. 2 zweiter Satz gilt entsprechend.
+(2) Die Höhe des Prozentsatzes des Steigerungsbetrages ist die Summe der erworbenen Steigerungspunkte, wobei für jeden Versicherungsmonat ein Zehntel eines Steigerungspunktes gebührt.
+(3) Bei Inanspruchnahme der Knappschaftspension vor Vollendung des 50. Lebensjahres ist jeder Monat ab dem Stichtag (§ 223 Abs. 2) bis zum Monatsersten nach Vollendung des 50. Lebensjahres bei der Berechnung der Steigerungspunkte gemäß Abs. 2 einem Versicherungsmonat mit der Maßgabe gleichzuhalten, daß die Summe der Steigerungspunkte 28 nicht übersteigen darf. Fällt der Zeitpunkt der Vollendung des 50. Lebensjahres selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 (4) Bei der Bemessung des Steigerungsbetrages und des besonderen Steigerungsbetrages sind nur Versicherungsmonate der knappschaftlichen Pensionsversicherung und Beitragsmonate aus der Angestelltenversicherung gemäß § 235 Abs. 2 bis zum Höchstausmaß von 280 Versicherungsmonaten zu berücksichtigen.
-(5) Als monatlicher Leistungszuschlag gebühren für je zwölf Monate wesentlich bergmännischer Tätigkeit oder ihr gleichgestellter Tätigkeit (§ 236 Abs. 3) 1,5 vT der Bemessungsgrundlage. § 284 Abs. 7 zweiter Satz ist hiebei anzuwenden.
+(5) Als monatlicher Leistungszuschlag gebühren für je zwölf Monate wesentlich bergmännischer Tätigkeit oder ihr gleichgestellter Tätigkeit (§ 236 Abs. 6) 0,15% der Bemessungsgrundlage. § 284 Abs. 7 zweiter Satz ist hiebei anzuwenden.
 
 ## § 286
 <!-- {"label":"§ 286","id":"NOR12093811","since":"1961-01-01","amended_by":"BGBl. Nr. 294/1960"} -->
@@ -4739,7 +4669,7 @@ für 1999: 1 968 S
 für 2000: 2 007 S)
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR12093818","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 293","id":"NOR40003883","since":"2000-01-01","amended_by":"BGBl. I Nr. 1/2000"} -->
 
 **Richtsätze**
 § 293. (1) Der Richtsatz beträgt unbeschadet der Bestimmungen des Abs. 2
@@ -4901,7 +4831,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 § 305. Der Behinderte ist vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Behinderte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR12115932","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 306","id":"NOR12115933","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Übergangsgeld**
 § 306. (1) Der Pensionsversicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 198 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der 27. Woche nach dem letztmaligen Eintritt des Versicherungsfalles der Arbeitsunfähigkeit infolge Krankheit, der mit der Gewährung dieser Maßnahmen der Rehabilitation in Zusammenhang steht. Werden in den Fällen des § 361 Abs. 1 letzter Satz medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
@@ -6460,7 +6390,7 @@ Die Verbandskonferenz (§ 441 Abs. 1 Z 1) hat mit verbindlicher Wirkung im Sinne
 (10) Alle von den Krankenversicherungsträgern an den Ausgleichsfonds für die Krankenanstaltenfinanzierung zu überweisenden Beträge sind so zu überweisen, daß die betreffenden Beträge beim Hauptverband am jeweils letzten Bankarbeitstag vor dem Überweisungstermin gemäß Abs. 4 bereits eingetroffen sind.
 
 ## § 447g
-<!-- {"label":"§ 447g","id":"NOR12116137","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 447g","id":"NOR12117688","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 **Ausgleichsfonds der Pensionsversicherungsträger**
 § 447g. (1) Beim Hauptverband ist ein Ausgleichsfonds der Träger der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen Sozialversicherungsgesetz zu errichten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Geschäftsjahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für Arbeit und Soziales vorzulegen. Darüber hinaus ist bis zum 30. April des folgenden Jahres der Gesamtbetrag der Überweisungen nach Abs. 5 dem Bundesministerium für Arbeit und Soziales bekanntzugeben.
@@ -6742,7 +6672,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 469. Bei der Ermittlung der Bemessungsgrundlage nach der Beitragsgrundlage in der Unfallversicherung sind für pflichtversicherte unständig Beschäftigte die Beitragsgrundlagen gemäß § 466 zu berücksichtigen. Im übrigen sind die Bestimmungen der §§ 178 bis 180 und 182 entsprechend anzuwenden.
 
 ## § 470
-<!-- {"label":"§ 470","id":"NOR12094048","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 470","id":"NOR12115950","since":"2000-01-01"} -->
 
 **Leistungen aus der Pensionsversicherung.**
 § 470. (1) Jeder Kalendermonat, für den im Ausweis mindestens 15 Arbeitstage (§ 462 Abs. 3) eingetragen sind, zählt als Beitragsmonat der Pflichtversicherung. Sind in einem Kalendermonat weniger als 15 Arbeitstage im Ausweis eingetragen, so werden diese Arbeitstage den Arbeitstagen in einem nachfolgenden Kalendermonat desselben Kalenderjahres zugeschlagen, wenn in diesem Kalendermonat ebenfalls weniger als 15 Arbeitstage eingetragen sind. Dieser Kalendermonat zählt sodann als Beitragsmonat. Der letzte in diesem Kalenderjahr liegende Kalendermonat, in dem auch nach dem Zuzählen von Arbeitstagen aus vorangegangenen Kalendermonaten weniger als 15 Arbeitstage vorliegen, zählt jedenfalls als Beitragsmonat.
@@ -6998,7 +6928,7 @@ Für die Berechnung der Zusatzbeiträge in der Krankenversicherung gilt der in �
 (2) Renten und Pensionen, auf die der Anspruch nach Abs. 1 wieder auflebt, sind, soweit sie nicht nach den bezogenen Vorschriften Angehörigen des Berechtigten überwiesen worden sind, ab dem Zeitpunkt, in dem sie aberkannt oder zum Ruhen gebracht worden sind, frühestens jedoch ab dem 4. März 1933, nachzuzahlen. Zu den Rentennachzahlungen für die Zeit vor dem 10. April 1945 kann der Versicherungsträger, wenn der Rentenberechtigte bedürftig ist, aus den Mitteln des Unterstützungsfonds (§ 84) einen Zuschlag bis zu 500 v. H. der nachzuzahlenden Rente gewähren.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR12094100","since":"1993-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 502","id":"NOR40011932","since":"2000-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Begünstigte Erwerbung von Anwartschaften und Ansprüchen.**
 § 502. (1) Zeiten einer aus den Gründen des § 500 veranlaßten Untersuchungshaft, Verbüßung einer Freiheitsstrafe, Anhaltung oder Arbeitslosigkeit, ferner Zeiten der Ausbürgerung (§ 501 Abs. 1) gelten für Personen, die vorher in der Zeit seit dem 1. Juli 1927 Beitragszeiten gemäß § 226, Ersatzzeiten gemäß §§ 228 oder 229 oder Zeiten nach dem Auslandsrenten-Übernahmegesetz, BGBl. Nr. 290/1961, erworben haben, als Pflichtbeitragszeiten mit der höchstzulässigen Beitragsgrundlage, und zwar in der Pensions(renten)versicherung, in der der Versicherte vor der Haft, Strafe, Anhaltung, Arbeitslosigkeit oder Ausbürgerung zuletzt Beitrags- oder Ersatzzeiten nachweist; lassen sich auf Grund dieser Bestimmung die Pflichtbeitragszeiten keinem Zweig der Pensionsversicherung zuordnen, gelten sie als Beitragszeiten der Pensionsversicherung der Angestellten. Als Zeiten der Arbeitslosigkeit gelten auch Zeiten einer nachweisbaren Arbeitslosigkeit im Ausland bis zum ersten Antritt einer Beschäftigung im Ausland, soweit sie nicht das Ausmaß von zwei Jahren übersteigen. Solche als Pflichtbeitragszeiten geltende Zeiten sind beitragsfrei zu berücksichtigen. Amtlich bestätigte Zeiten des Militärdienstes in der bewaffneten Macht einer der alliierten Armeen in der Zeit vom 26. August 1939 bis 31. Dezember 1948 sind in sozialversicherungsrechtlicher Hinsicht geleistetem Wehrdienst gleichzustellen. § 228 Abs. 1 Z. 1 ist mit der Maßgabe anzuwenden, daß für begünstigte Personen (§ 500) das Erfordernis der österreichischen Staatsbürgerschaft entfällt. Zeiten der Auswanderung gemäß Abs. 4 bis 31. März 1959 gelten ab Vollendung des 15. Lebensjahres der in Betracht kommenden Person als Ersatzzeiten, wenn ihnen eine Beitrags- oder Ersatzzeit vorangeht oder nachfolgt, und zwar in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitrags- oder Ersatzzeit vorliegt, bzw. beim Fehlen einer solchen in dem Zweig der Pensionsversicherung, in dem die erste nachfolgende Beitrags- oder Ersatzzeit vorliegt.
@@ -7034,7 +6964,7 @@ gemäß BGBl. II Nr. 455/1998 für 1999: 313 S)
 (3) Wer Begünstigungen nach den §§ 501, 502 Abs. 1 bis 3 und 5 beantragt, hat glaubhaft darzutun, daß ihm aus einem der im § 500 bezeichneten Gründe in seinen sozialversicherungsrechtlichen Verhältnissen ein Nachteil im Sinne der §§ 501 bis 504 erwachsen ist. Zu diesem Zwecke hat er eine Bescheinigung der für seinen Wohnort zuständigen Bezirksverwaltungsbehörde darüber beizubringen, daß der Nachteil durch einen der im § 500 bezeichneten Gründe veranlaßt worden ist. Personen, die nach dem Opferfürsorgegesetz anspruchsberechtigt sind, erbringen den Nachweis durch Vorlage einer Amtsbescheinigung oder eines Opferausweises nach § 4 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, in der letztgeltenden Fassung. Die Bescheinigungen des Landeshauptmannes (Amtsbescheinigungen oder Opferausweise nach § 4 des Opferfürsorgegesetzes) sind für die Versicherungsträger bindend.
 
 ## § 506a
-<!-- {"label":"§ 506a","id":"NOR12094105","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 506a","id":"NOR12115961","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **ABSCHNITT V.**
 **Erwerbung von Versicherungszeiten**
