@@ -222,6 +222,28 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 (2) Der Bundesminister für soziale Verwaltung kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
 (3) Zeiten, die gemäß § 14 anwartschaftsbegründend sind, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 
+## Art. 2 § 16
+<!-- {"label":"Art. 2 § 16","id":"NOR12098178","since":"1993-01-01","amended_by":"BGBl. Nr. 461/1993"} -->
+
+**Ruhen des Arbeitslosengeldes**
+§ 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
+- a) des Bezuges von Kranken- oder Wochengeld,
+- b) des Bezuges von Sonderunterstützung nach den Bestimmungen des Mutterschutzgesetzes,
+- c) der Unterbringung des Arbeitslosen in einer Heil- oder Pflegeanstalt,
+- d) des Bezuges einer Pension aus dem Versicherungsfall der Invalidität, der Berufsunfähigkeit oder der dauernden Erwerbsunfähigkeit, ausgenommen diese Pension wird im Anschluß an eine Maßnahme der beruflichen Rehabilitation, deren Ziel erreicht wurde (§ 300 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes), gewährt und der Anspruch auf Arbeitslosengeld wurde nach dieser Maßnahme erworben,
+- e) der Verbüßung einer Freiheitsstrafe sowie während einer anderweitigen auf behördlicher Anordnung beruhenden Anhaltung,
+- f) des Bezuges von Entgelt gemäß § 5 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974,
+- g) des Aufenthaltes im Ausland, soweit nicht Abs. 3 oder Regelungen auf Grund internationaler Verträge anzuwenden sind,
+- h) des Präsenz(Zivil)dienstes,
+- i) des Bezuges von Karenzurlaubsgeld,
+- j) des Bezuges von Übergangsgeld aus der gesetzlichen Pensions- und Unfallversicherung,
+- k) des Zeitraumes, für den Kündigungsentschädigung gebührt,
+- l) des Zeitraumes, für den Urlaubsentschädigung oder Urlaubsabfindung im Zeitpunkt der Auflösung des Beschäftigungsverhältnisses oder nach den Bestimmungen des Bauarbeiter-Urlaubsgesetzes 1972 zu einem späteren Zeitpunkt gebührt bzw. gewährt wird, nach Maßgabe des Abs. 4,
+- m) des Bezuges von Leistungen nach dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174/1963 in der jeweils geltenden Fassung.
+(2) Ist der Anspruch auf Kündigungsentschädigung strittig, oder wird Kündigungsentschädigung aus sonstigen Gründen nicht bezahlt, wird das Arbeitslosengeld (die Notstandshilfe) für diesen Zeitraum als Vorschuß auf die Kündigungsentschädigung gewährt. Wird der Arbeitgeber von der Gewährung des Vorschusses verständigt, so geht der Anspruch des Arbeitslosen auf die fällige Kündigungsentschädigung für denselben Zeitraum auf den Bund zugunsten der Arbeitslosenversicherung in der Höhe des als Arbeitslosengeld (Notstandshilfe) gewährten Vorschusses über und ist vom Arbeitgeber unbeschadet von Übertragungen, Verpfändungen oder Pfändungen der Kündigungsentschädigung vorrangig zu befriedigen. Das Recht auf gerichtliche Durchsetzung dieses Anspruches verbleibt jedoch beim Arbeitnehmer. Wird Insolvenz-Ausfallgeld nach dem Insolvenz-Entgeltsicherungsgesetz, BGBl. Nr. 324/1977, für die Kündigungsentschädigung beantragt, so gilt das Gleiche hinsichtlich dieses Anspruches auf Insolvenz-Ausfallgeld und der Insolvenz-Ausfallgeld-Fonds tritt an die Stelle des Arbeitgebers. Findet der Übergang statt, so ist der Anspruch auf Arbeitslosengeld unter Bedachtnahme auf Abs. 1 lit. k neu zu bemessen.
+(3) Auf Antrag des Arbeitslosen ist das Ruhen des Arbeitslosengeldes gemäß Abs. 1 lit. g bei Vorliegen berücksichtigungswürdiger Umstände nach Anhörung des Vermittlungsausschusses des Arbeitsamtes bis zu acht Wochen während eines Leistungsanspruches (§ 18) nachzusehen. Berücksichtigungswürdige Umstände sind Umstände, die im Interesse der Beendigung der Arbeitslosigkeit gelegen sind, insbesondere wenn sich der Arbeitslose ins Ausland begibt, um nachweislich einen Arbeitsplatz zu suchen oder um sich nachweislich beim Arbeitgeber vorzustellen oder um sich einer Ausbildung zu unterziehen, oder Umstände, die auf zwingenden familiären Gründen beruhen. In besonders gelagerten Fällen kann aus zwingenden Gründen auch über die acht Wochen hinausgegangen werden.
+(4) Gebührt Urlaubsentschädigung oder Urlaubsabfindung im Zeitpunkt der Auflösung des Beschäftigungsverhältnisses, beginnt der Ruhenszeitraum mit dem Ende des anspruchsbegründenden Beschäftigungsverhältnisses, besteht jedoch auch Anspruch auf Kündigungsentschädigung mit dem Ende des Zeitraumes, für den Kündigungsentschädigung gebührt. Ist der Anspruch auf Urlaubsentschädigung oder Urlaubsabfindung strittig oder wird Urlaubsentschädigung oder Urlaubsabfindung aus sonstigen Gründen (zB Konkurs des Arbeitgebers) nicht bezahlt, so ist Abs. 2 sinngemäß anzuwenden. Wird hingegen Urlaubsabfindung nach dem Bauarbeiter-Urlaubsgesetz 1972 gewährt, beginnt der Ruhenszeitraum mit dem 8. Tag, der auf die Zahlbarstellung durch die Urlaubskasse der Arbeiter in der Bauwirtschaft folgt. Ansprüche auf Tagesteile bleiben immer außer Betracht.
+
 ## Art. 2 § 17
 <!-- {"label":"Art. 2 § 17","id":"NOR12098179","since":"1977-12-22"} -->
 
@@ -952,6 +974,29 @@ Die Entscheidung darüber trifft das zuständige Landesarbeitsamt. Antragsberech
 
 § 59. Auf das Verfahren in Angelegenheiten der Notstandshilfe und der Sondernotstandshilfe ist dieser Artikel sinngemäß anzuwenden.
 (BGBl. Nr. 289/1976, Art. I Z. 24 lit. c)
+
+## Art. 4 § 60
+<!-- {"label":"Art. 4 § 60","id":"NOR12098228","since":"1993-01-01","amended_by":"BGBl. Nr. 461/1993"} -->
+
+**ARTIKEL IV**
+**Finanzielle Bestimmungen**
+**Deckung des Aufwandes**
+§ 60. (1) Der Leistungs- und Verwaltungsaufwand nach den Bestimmungen
+- a) dieses Bundesgesetzes,
+- b) des Bundesgesetzes vom 30. November 1973, BGBl. Nr. 642, über die Gewährung einer Sonderunterstützung an Personen, die in bestimmten, von Betriebseinschränkung oder Betriebsstillegung betroffenen Betrieben beschäftigt waren, in der geltenden Fassung,
+- c) des Bundesgesetzes vom 12. Dezember 1968, BGBl. Nr. 31/1969, Arbeitsmarktförderungsgesetz in der geltenden Fassung
+- d) des § 12 Abs. 3 des Bauarbeiter-Schlechtwetterentschädigungsgesetzes 1957, BGBl. Nr. 129, in der geltenden Fassung,
+- e) des § 447g Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in der geltenden Fassung und
+- f) des Artikels XXI des Bundesgesetzes, BGBl. Nr. 408/1990 in der jeweils geltenden Fassung.
+wird vorschußweise vom Bund bestritten. Ausgenommen von dieser Regelung ist der Aufwand für Beihilfen gemäß § 51a des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, in der Fassung des Bundesgesetzes BGBl. Nr. 461/1993. Dieser ist endgültig vom Bund zu bestreiten.
+(2) Der Aufwand gemäß Abs. 1 wird durch nachstehende Einnahmen gedeckt:
+- a) durch Beiträge der Dienstgeber und der Versicherten (Arbeitslosenversicherungsbeitrag),
+- b) durch einen Beitrag aus Mitteln des Ausgleichsfonds für Familienbeihilfen zum Gesamtaufwand (Barleistungen einschließlich der hierauf entfallenden Krankenversicherungsbeiträge), und zwar in Höhe von 50 vH im Jahre 1993 und in Höhe von 100 vH für Teilzeitbeihilfen für unselbständig erwerbstätige Mütter und für Wiedereinstellungsbeihilfen nach Artikel XXI des Bundesgesetzes BGBl. Nr. 408/1990 in der jeweils geltenden Fassung,
+- c) durch einen Beitrag des Bundes zur Notstandshilfe einschließlich der hierauf entfallenden Krankenversicherungsbeiträge nach Maßgabe des Abs. 3,
+- d) durch einen Beitrag des Bundes zu den Kosten, die sich aus der Durchführung des Bundesgesetzes vom 30. November 1973, BGBl. Nr. 642, über die Gewährung einer Sonderunterstützung an Personen, die in bestimmten, von Betriebseinschränkung oder Betriebsstillegung betroffenen Betrieben beschäftigt waren, ergeben, nach Maßgabe des § 12 des Sonderunterstützungsgesetzes,
+- e) durch einen Beitrag des Bundes zum Verwaltungsaufwand der Landesarbeitsämter und Arbeitsämter gemäß § 51 Abs. 3 des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969,
+- f) durch andere als nach lit. a bis e für die Gebarung der Arbeitsmarktverwaltung zur Verfügung gestellte Mittel.
+(3) Der Beitrag des Bundes gemäß Abs. 2 lit. c ist in dem Ausmaß zu leisten, in dem in einem Kalenderjahr der Aufwand gemäß Abs. 1 lit. a, b und d die Einnahmen gemäß Abs. 2 lit. a, d und e übersteigt.
 
 ## Art. 4 § 61
 <!-- {"label":"Art. 4 § 61","id":"NOR12098229","since":"1989-07-28"} -->
