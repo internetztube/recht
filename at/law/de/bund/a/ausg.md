@@ -221,11 +221,13 @@ einzurichten.
 - 5. Bei Bedarf ist die Begutachtungskommission durch Neubestellung von Kommissionsmitgliedern (Ersatzmitgliedern) für den Rest der Funktionsdauer zu ergänzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12104168","since":"1990-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR12106606","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Abschnitt V
 Tätigkeit der Begutachtungskommission
-§ 9. (1) Die Begutachtungskommission hat die einlangenden Bewerbungsgesuche, insbesondere die im Sinne des § 6 Abs. 1 darin angeführten Gründe, zu prüfen und sich - soweit erforderlich, auch in einer persönlichen Aussprache mit den Bewerbern - einen Eindruck über die Gesamtpersönlichkeit, die Fähigkeiten, die Motivationen, die Kenntnisse, die Fertigkeiten, die Ausbildungen und die Erfahrungen der Bewerber zu verschaffen.
+§ 9. (1) Die Begutachtungskommission hat die einlangenden Bewerbungsgesuche, insbesondere die im Sinne des § 6 Abs. 1 darin angeführten Gründe, zu prüfen und sich - soweit erforderlich, auch in Form eines Bewerbungsgespräches - einen Eindruck über die Gesamtpersönlichkeit, die Fähigkeiten, die Motivationen, die Kenntnisse, die Fertigkeiten, die Ausbildung und die Erfahrungen der Bewerber zu verschaffen. Das Bewerbungsgespräch kann
+- 1. entweder mit jedem einzelnen Bewerber gesondert oder
+- 2. auf Beschluß der Begutachtungskommission in einer Form geführt werden, die einer anderen allgemein anerkannten Methode der Personalauswahl entspricht.
 (2) Steht ein Bewerber in einem Dienstverhältnis zum Bund, so hat die Begutachtungskommission das Recht, in alle Personalunterlagen über den Bewerber Einsicht zu nehmen.
 (3) Die Begutachtungskommission kann auch zur sachgerechten Begutachtung der Bewerber notwendige sachverständige Zeugen wie etwa Vorgesetzte und Mitarbeiter befragen.
 (4) Die Eignung ist insbesondere auf Grund der bisherigen Berufserfahrung und einschlägigen Verwendung der Bewerber, ihrer Fähigkeit zur Menschenführung, ihrer organisatorischen Fähigkeiten und - wenn der Bewerber bereits in einem öffentlichen Dienstverhältnis steht - auf Grund der bisher erbrachten Leistungen festzustellen.
@@ -336,24 +338,19 @@ Inhalt der Ausschreibung
 (5) Betrifft eine Planstelle einen Arbeitsplatz mit behindertengerechter Ausstattung oder kann für diesen Arbeitsplatz eine behindertengerechte Ausstattung vorgesehen werden, kann die Ausschreibung auf Bewerber und Bewerberinnen beschränkt werden, die entsprechende Behinderungen aufweisen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12105045","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 23","id":"NOR12106607","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Verlautbarung
 § 23. (1) Die Ausschreibung ist an der Amtstafel der das Aufnahmeverfahren durchführenden Dienststelle anzuschlagen.
 (2) Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
-(3) Jede Ausschreibung ist gleichzeitig dem zuständigen Landesarbeitsamt mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitssuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
+(3) Jede Ausschreibung ist gleichzeitig dem zuständigen Landesarbeitsamt und dem Bundeskanzleramt mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12105046","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 24","id":"NOR12106608","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Ausnahmen von der Ausschreibungspflicht
 § 24. Von einer Ausschreibung kann abgesehen werden:
-- 1. bei Ersatzkräften für Bedienstete,
-  - a) die ordentlichen Präsenzdienst nach § 27 Abs. 2 des Wehrgesetzes 1990, BGBl. Nr. 305, oder außerordentlichen Präsenzdienst nach § 27 Abs. 3 Z 1 bis 4 oder 6 des Wehrgesetzes 1990 leisten,
-  - b) die Zivildienst leisten,
-  - c) die sich in einem Karenzurlaub befinden,
-  - d) deren Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 auf die Hälfte herabgesetzt ist oder
-  - e) die eine Teilzeitbeschäftigung nach § 15c MSchG, BGBl. Nr. 221/1979, oder nach § 8 EKUG, BGBl. Nr. 651/1989, ausüben,
+- 1. bei Ersatzkräften für Bedienstete nach Punkt 4 des Allgemeinen Teiles des Stellenplanes, Anlage III des für das jeweilige Finanzjahr geltenden Bundesfinanzgesetzes,
 - 2. bei Saisonarbeitskräften,
 - 3. bei sonstigen Tätigkeiten, deren voraussichtliche Dauer sechs Monate nicht überschreitet,
 - 4. bei Teilbeschäftigungen im Ausmaß, von weniger als einem Drittel der für eine Vollbeschäftigung vorgeschriebenen Wochendienstleistung und
@@ -377,17 +374,14 @@ Fälle, in denen eine Ausschreibung nicht einzuleiten ist
   - b) die wegen der Betreuung eines Kindes aus dem Bundesdienst ausgeschieden ist und spätestens mit Beginn der Schulpflicht dieses Kindes oder eines weiteren von ihr zu betreuenden Kindes wieder in den Bundesdienst aufgenommen werden will.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12105048","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 26","id":"NOR12106609","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Bestimmungen für die Fälle der §§ 24 und 25
 § 26. (1) Die Bestimmungen dieses Abschnittes über die Aufnahmeverfahren sind nicht anzuwenden:
 - 1. in den Fällen des § 24, wenn von einer Ausschreibung abgesehen wurde, und
 - 2. in den Fällen des § 25.
 (2) Werden Ersatzkräfte nach § 24 Z 1 ohne Ausschreibung in den Bundesdienst aufgenommen, ist die Dauer ihres Dienstverhältnisses mit höchstens acht Monaten zu begrenzen. Streben diese Bediensteten eine Verlängerung ihres Dienstverhältnisses an, ist ihr Verwendungserfolg nach § 75 zu überprüfen.
-(3) Werden die im § 24 Z 2 bis 5 angeführten Bediensteten ohne Ausschreibung in den Bundesdienst aufgenommen und streben sie eine Verwendung an, die nicht in den §§ 24 oder 25 angeführt ist, haben sie sich dem für diese Verwendung vorgesehenen
-- 1. Ausschreibungs- und Aufnahmeverfahren oder
-- 2. Überprüfungsverfahren
-zu unterziehen.
+(3) Werden die im § 24 Z 2 bis 5 angeführten Bediensteten ohne Ausschreibung in den Bundesdienst aufgenommen und streben sie eine Verwendung an, für die ein Ausschreibungs- und Aufnahmeverfahren vorgesehen ist und durchgeführt wird, haben sie sich diesem Ausschreibungs- und Aufnahmeverfahren zu unterziehen.
 (4) Streben die im § 25 Z 1 bis 3 angeführten Bediensteten eine Verwendung an, die nicht in den §§ 24 oder 25 angeführt ist, haben sie sich einem Überprüfungsverfahren nach § 79 zu unterziehen.
 
 ## § 27
@@ -531,10 +525,10 @@ Eignungsprüfung
 (3) Die Bewerber und Bewerberinnen haben für die Teilnahme an der Eignungsprüfung keinen Kostenersatz zu leisten.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12105063","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 41","id":"NOR12106610","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Erstellung der Tests
-§ 41. (1) Die Tests sind von der Verwaltungsakademie des Bundes auszuarbeiten. Die Verwaltungsakademie des Bundes hat die speziellen Anforderungen für einzelne Verwendungen im Einvernehmen mit den zuständigen Zentralstellen festzulegen.
+§ 41. (1) Die Tests sind vom Bundeskanzleramt auszuarbeiten. Das Bundeskanzleramt hat die speziellen Anforderungen für einzelne Verwendungen im Einvernehmen mit den zuständigen Zentralstellen festzulegen.
 (2) Die Anforderungen sind so zu gestalten, daß sie
 - 1. auf die Vorbildung Bedacht nehmen, die für die betreffende Besoldungs-, Verwendungs- oder Entlohnungsgruppe oder sonstige vergleichbare Einstufungskategorie erforderlich ist, und
 - 2. durch spezielle Fragenprogramme für einzelne Verwendungen ergänzt werden können.
@@ -542,12 +536,12 @@ Erstellung der Tests
 (4) Die für die Durchführung der Tests und für die wissenschaftliche Neu- und Weiterentwicklung von Testverfahren erforderlichen Daten dürfen automationsunterstützt verarbeitet werden. Diese Daten dürfen nur von den mit diesen Aufgaben betrauten Bediensteten und nur für die angeführten Zwecke verwendet werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12105064","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 42","id":"NOR12106611","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Auswertung der Tests
 § 42. (1) Soweit dies möglich ist, sind die Tests für die Auswertung zu anonymisieren.
-(2) Die Verwaltungsakademie hat für die Auswertung der Tests ein Punktesystem auszuarbeiten. Sie hat die Punktewerte nach den spezifischen Anforderungen der angestrebten Verwendung zu gewichten.
-(3) Die für die Durchführung und Auswertung der Tests erforderliche Schulung ist von der Verwaltungsakademie des Bundes anzubieten.
+(2) Das Bundeskanzleramt hat für die Auswertung der Tests ein Punktesystem auszuarbeiten und die Punktewerte nach den spezifischen Anforderungen der angestrebten Verwendung zu gewichten.
+(3) Die für die Durchführung und Auswertung der Tests erforderliche Schulung ist vom Bundeskanzleramt anzubieten.
 (4) Den zuständigen Organen der Personalvertretung ist Gelegenheit zu geben, eines ihrer Mitglieder zur Beobachtung der Auswertung jener Tests zu entsenden, die eine in ihren Vertretungsbereich fallende Verwendung betreffen.
 
 ## § 43
@@ -557,18 +551,20 @@ Auswertung der Tests
 § 43. Die näheren Bestimmungen über die Durchführung der Eignungsprüfung und die Erstellung und Auswertung der Tests sind durch Verordnung der Bundesregierung festzusetzen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12105066","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 44","id":"NOR12106612","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Ergebnis der Eignungsprüfung
-§ 44. (1) Vor dem Test ist von der Verwaltungsakademie eine Mindestpunktezahl festzusetzen. Bewerber und Bewerberinnen, die diese Mindestpunktezahl nicht erreichen, scheiden aus dem weiteren Aufnahmeverfahren aus.
+§ 44. (1) Vor dem Test ist vom Bundeskanzleramt eine Mindestpunktezahl festzusetzen. Bewerber und Bewerberinnen, die diese Mindestpunktezahl nicht erreichen, scheiden aus dem weiteren Aufnahmeverfahren aus.
 (2) Jedem Bewerber und jeder Bewerberin sind nach der Eignungsprüfung umgehend mitzuteilen:
 - 1. die von ihm oder ihr tatsächlich erreichte Punktezahl,
 - 2. die bei dieser Eignungsprüfung erreichbare Höchstpunktezahl und
 - 3. die nach Abs. 1 festgesetzte Mindestpunktezahl.
 (3) Die im Abs. 2 angeführten Angaben sind auch der Aufnahmekommission mitzuteilen.
 (4) Die auf Grund der Eignungsprüfung festgestellte Punktezahl gilt auch für spätere Ausschreibungsverfahren, wenn
-- 1. eine Planstelle desselben Ressorts besetzt werden soll,
-- 2. für die betreffende Verwendung dieselben Testbedingungen gelten und
+- 1. eine Planstelle
+  - a) desselben Ressorts besetzt werden soll oder
+  - b) eines anderen Ressorts besetzt werden soll und beide Eignungsprüfungen von derselben Dienststelle durchzuführen sind,
+- 2. für die betreffende Verwendung dieselben Testbedingungen und dieselbe Gewichtung der Punktewerte gelten und
 - 3. die Ausschreibung innerhalb eines Jahres ab dem Tag der Eignungsprüfung erfolgt.
 
 ## § 45
@@ -600,33 +596,35 @@ Informationsgespräch
 (2) Die das Aufnahmeverfahren durchführende Dienststelle hat der Aufnahmekommission alle für die Erstellung des Gutachtens nötigen Unterlagen zu übermitteln.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12105070","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 48","id":"NOR12106613","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
-Prüfung der Unterlagen
-§ 48. (1) Wird die Aufnahmekommission befaßt, hat der Vorsitzende oder die Vorsitzende unverzüglich zu prüfen und zu entscheiden,
+**Prüfung der Unterlagen**
+§ 48. (1) Wird die Aufnahmekommission befaßt, hat der Vorsitzende oder die Vorsitzende unverzüglich zu einer Sitzung einzuberufen. Diese Sitzung hat innerhalb einer Woche ab dem Tag der Befassung stattzufinden.
+(2) In der Sitzung ist zu entscheiden,
 - 1. ob es erforderlich ist, mit den Bewerbern und Bewerberinnen Aufnahmegespräche zu führen, oder
 - 2. ob die Aufnahmekommission ihr Gutachten voraussichtlich allein auf Grund der Aktenlage und allfälliger sonstiger Erhebungen erstellen kann.
-(2) Die Aufnahmekommission ist unverzüglich zu einer Sitzung einzuberufen. Diese Sitzung hat
-- 1. im Fall des Abs. 1 Z 1 innerhalb von zwei Wochen und
-- 2. im Fall des Abs. 1 Z 2 innerhalb einer Woche ab dem Tag der Befassung stattzufinden.
-(3) Die Aufnahmekommission hat in der gemäß Abs. 2 Z 2 einberufenen Sitzung zu entscheiden, welche der beiden im Abs. 1 angeführten Vorgangsweisen gewählt wird.
-(4) Beschließt die Aufnahmekommission, daß Aufnahmegespräche zu führen sind, ist unverzüglich eine weitere Sitzung einzuberufen, die spätestens innerhalb von zwei Wochen nach der ersten Sitzung stattfinden muß.
+(3) Beschließt die Aufnahmekommission, daß Aufnahmegespräche zu führen sind, ist unverzüglich eine weitere Sitzung einzuberufen, die spätestens innerhalb von zwei Wochen nach der ersten Sitzung stattfinden muß.
+(4) Der Vorsitzende oder die Vorsitzende kann von der Anberaumung einer Sitzung absehen, wenn
+- 1. nach Ansicht aller Kommissionsmitglieder das Gutachten allein auf Grund der Aktenlage erstellt werden kann und
+- 2. alle Kommissionsmitglieder dem vom Vorsitzenden oder von der Vorsitzenden vorgeschlagenen Entwurf des Gutachtens ihre schriftliche Zustimmung erteilen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12105071","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 49","id":"NOR12106614","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Aufnahmegespräch
-§ 49. (1) In den Fällen des § 48 Abs. 1 Z 1 und Abs. 4 sind
+§ 49. (1) Im Falle des § 48 Abs. 2 Z 1 sind
 - 1. die Bewerber und Bewerberinnen, deren Aufnahme beabsichtigt ist, und
 - 2. alle Bewerber und Bewerberinnen, die bei der Eignungsprüfung mindestens eine gleich hohe Punktezahl wie einer der in Z 1 angeführten Bewerber oder Bewerberinnen erreicht haben,
-zur Sitzung der Aufnahmekommission einzuladen.
-(2) Die Aufnahmekommission hat mit den Eingeladenen Aufnahmegespräche zu führen und erforderliche weitere Erhebungen zu pflegen.
+zu einer Sitzung der Aufnahmekommission einzuladen.
+(2) Die Aufnahmekommission hat mit den Eingeladenen Aufnahmegespräche zu führen und erforderliche weitere Erhebungen zu pflegen. Das Aufnahmegespräch kann
+- 1. entweder mit jedem einzelnen Bewerber oder jeder einzelnen Bewerberin gesondert oder
+- 2. auf Beschluß der Aufnahmekommission in einer Form geführt werden, die einer anderen allgemein anerkannten Methode der Personalauswahl entspricht.
 (3) Dem Aufnahmegespräch ist beizuziehen, wer
 - 1. nach erfolgter Aufnahme eines Bewerbers oder einer Bewerberin voraussichtlich unmittelbar mit der Dienstaufsicht betraut sein wird oder
 - 2. von der das Aufnahmeverfahren durchführenden Dienststelle statt dessen im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis dazu bestimmt wird.
 Diese Person ist von der Aufnahmekommission vor Ausarbeitung ihres Gutachtens anzuhören.
 (4) Der Inhalt und die Auswertung der Aufnahmegespräche sind vertraulich zu behandeln. Über sie ist gegen alle Personen Stillschweigen zu bewahren, denen gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht.
-(5) Die für die Führung von Aufnahmegesprächen erforderliche Schulung ist von der Verwaltungsakademie des Bundes anzubieten. Bei der Bestellung zum Mitglied einer Aufnahmekommission ist darauf zu achten, daß nach Möglichkeit nur Personen herangezogen werden, die für die Führung von Aufnahmegesprächen geschult sind.
+(5) Die für die Führung von Aufnahmegesprächen erforderliche Schulung ist vom Bundeskanzleramt anzubieten. Bei der Bestellung zum Mitglied einer Aufnahmekommission ist darauf zu achten, daß nach Möglichkeit nur Personen herangezogen werden, die für die Führung von Aufnahmegesprächen geschult sind.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12105072","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -645,13 +643,12 @@ Gutachten der Aufnahmekommission
 (3) Sind bei der Abstimmung Kommissionsmitglieder in der Minderheit geblieben, ist im Gutachten ausdrücklich darauf hinzuweisen. Jedes in der Minderheit gebliebene Kommissionsmitglied kann innerhalb offener Frist ein eigenes Gutachten abgeben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12105073","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 51","id":"NOR12106615","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
-Frist für das Gutachten
+**Frist für das Gutachten**
 § 51. (1) Die Aufnahmekommission hat ihr Gutachten der das Aufnahmeverfahren durchführenden Dienststelle so rasch wie möglich, spätestens aber innerhalb von
-- 1. zwei Wochen, wenn keine Aufnahmegespräche geführt worden sind,
-- 2. drei Wochen, wenn die Aufnahmegespräche auf Grund einer Entscheidung des oder der Vorsitzenden der Aufnahmekommission geführt worden sind, oder
-- 3. vier Wochen, wenn die Aufnahmegespräche auf Grund einer Entscheidung der Aufnahmekommission geführt worden sind,
+- 1. zwei Wochen, wenn keine Aufnahmegespräche geführt worden sind, oder
+- 2. drei Wochen, wenn Aufnahmegespräche geführt worden sind,
 ab dem Tag der Befassung zu übermitteln.
 (2) Übermittelt die Aufnahmekommission das Gutachten nicht innerhalb dieser Fristen, so kann der Leiter oder die Leiterin der für die Aufnahme zuständigen Dienststelle die Planstelle unter Bedachtnahme auf § 50 Abs. 2 ohne weiteres Zuwarten besetzen.
 
@@ -694,10 +691,10 @@ P 1 und P 2) oder
 (3) Die im Abs. 2 angeführten Personen haben der das Aufnahmeverfahren durchführenden Dienststelle einen Aufnahmevorschlag zu erstatten. In diesem sind die Bewerber und Bewerberinnen nach der Eignung für die vorgesehene Verwendung (die vorgesehenen Verwendungen) zu reihen. Die Reihung ist zu begründen. Kommt keine Einigung über den Aufnahmevorschlag zustande, hat jede der beiden Personen einen eigenen Aufnahmevorschlag zu erstatten.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12105078","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 56","id":"NOR12106616","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
-Befassung der Aufnahmekommission
-§ 56. (1) Die das Aufnahmeverfahren durchführende Dienststelle hat der Aufnahmekommission den Aufnahmevorschlag (die Aufnahmevorschläge) und alle sonstigen für die Erstellung des Gutachtens nötigen Unterlagen zu übermitteln. Die Aufnahmekommission hat über die Eignung und Reihung der Bewerber und Bewerberinnen ein Gutachten zu erstellen.
+**Befassung der Aufnahmekommission**
+§ 56. (1) Die das Aufnahmeverfahren durchführende Dienststelle hat der Aufnahmekommission den Aufnahmevorschlag (die Aufnahmevorschläge) und alle sonstigen für die Erstellung des Gutachtens nötigen Unterlagen zu übermitteln.
 (2) Der Vorsitzende oder die Vorsitzende hat die Aufnahmekommission unverzüglich zu einer Sitzung einzuberufen. Diese Sitzung hat innerhalb einer Woche ab dem Tag der Befassung stattzufinden.
 (3) In der Sitzung ist zu entscheiden,
 - 1. ob es erforderlich ist, mit
@@ -708,22 +705,25 @@ ergänzende Aufnahmegespräche zu führen, oder
 - 2. ob die Aufnahmekommission ihr Gutachten voraussichtlich allein auf Grund der Aktenlage und allfälliger sonstiger Erhebungen dieser Sitzung oder einer allfälligen weiteren Sitzung erstellen kann.
 (4) Aufnahmegespräche sind zu führen, wenn es wenigstens ein Kommissionsmitglied verlangt. In diesem Fall ist unverzüglich eine weitere Sitzung einzuberufen, die spätestens innerhalb von zwei Wochen nach der ersten Sitzung stattfinden muß. Die Bewerber und Bewerberinnen, mit denen noch Aufnahmegespräche geführt werden sollen, sind zu dieser Sitzung einzuladen.
 (5) Auf die Führung der Aufnahmegespräche ist § 49 Abs. 2 bis 5 anzuwenden.
+(6) Der Vorsitzende oder die Vorsitzende kann von der Anberaumung einer Sitzung absehen, wenn
+- 1. nach Ansicht aller Kommissionsmitglieder das Gutachten allein auf Grund der Aktenlage erstellt werden kann und
+- 2. alle Kommissionsmitglieder dem vom Vorsitzenden oder von der Vorsitzenden vorgeschlagenen Entwurf des Gutachtens ihre schriftliche Zustimmung erteilen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12105079","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 57","id":"NOR12106617","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
-Gutachten der Aufnahmekommission
+**Gutachten der Aufnahmekommission**
 § 57. (1) Die Aufnahmekommission hat der das Aufnahmeverfahren durchführenden Dienststelle ein begründetes Gutachten zu übermitteln. Das Gutachten hat zu enthalten, welcher der Bewerber und Bewerberinnen für die angestrebte Verwendung am besten geeignet ist.
 (2) Sind bei der Abstimmung Kommissionsmitglieder in der Minderheit geblieben, ist im Gutachten ausdrücklich darauf hinzuweisen. Jedes in der Minderheit gebliebene Kommissionsmitglied kann innerhalb offener Frist ein eigenes Gutachten abgeben.
 (3) Die Aufnahmekommission hat ihr Gutachten der das Aufnahmeverfahren durchführenden Dienststelle so rasch wie möglich, spätestens aber innerhalb von
-- 1. drei Wochen, wenn nicht ergänzend Aufnahmegespräche geführt worden sind,
-- 2. vier Wochen, wenn ergänzend Aufnahmegespräche geführt worden sind,
+- 1. zwei Wochen, wenn nicht ergänzend Aufnahmegespräche geführt worden sind, oder
+- 2. drei Wochen, wenn ergänzend Aufnahmegespräche geführt worden sind,
 ab dem Tag der Befassung zu übermitteln.
 (4) Übermittelt die Aufnahmekommission das Gutachten nicht innerhalb dieser Frist, so kann ihr die das Aufnahmeverfahren durchführende Dienststelle eine (weitere) Nachfrist setzen.
 (5) Ist nach fruchtlosem Ablauf der Frist oder einer Nachfrist ein weiteres Zuwarten wegen der Dringlichkeit der Besetzung der Planstelle nicht möglich, hat dies die das Aufnahmeverfahren durchführende Dienststelle der Aufnahmekommission mitzuteilen.
 (6) In diesem Fall hat die das Aufnahmeverfahren durchführende Dienststelle die Aufgaben der Aufnahmekommission selbst wahrzunehmen. Sie hat dabei
 - 1. die Aufzeichnungen der Aufnahmekommission über die bereits geführten Aufnahmegespräche zu berücksichtigen oder
-- 2. - soweit solche Aufnahmegespräche noch nicht geführt worden sind oder hierüber keine Unterlagen verfügbar sind - die Aufnahmegespräche selbst zu führen.
+- 2. soweit solche Aufnahmegespräche noch nicht geführt worden sind oder hierüber keine Unterlagen verfügbar sind die Aufnahmegespräche selbst zu führen.
 (7) Im Fall des Abs. 6 kann der Leiter oder die Leiterin der für die Aufnahme zuständigen Dienststelle die Planstelle unter Bedachtnahme auf das Ergebnis des Aufnahmeverfahrens ohne weiteres Zuwarten besetzen.
 
 ## § 58
@@ -771,7 +771,7 @@ Entscheidung über die Verlängerung des Dienstverhältnisses
 § 63. Widerspricht die nach § 62 Abs. 1 getroffene Entscheidung dem Gutachten der Aufnahmekommission, so sind der Aufnahmekommission die Gründe mitzuteilen, die für diese Entscheidung maßgebend waren.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12105086","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 64","id":"NOR12106618","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Unterabschnitt E
 Aufnahmeverfahren mit Überprüfung im Dienstverhältnis
@@ -780,7 +780,7 @@ Anwendungsbereich
 - 1. Hilfsdienst (Verwendungen der Verwendungsgruppen E, PT 9 oder diesen gleichwertige Verwendungen),
 - 2. Reinigungskräfte, ungelernte oder angelernte Arbeiter oder ungelernte oder angelernte Arbeiterinnen (Verwendungen der Verwendungsgruppen P 5 und P 4 oder diesen gleichwertige Verwendungen),
 - 3. Facharbeiter oder Facharbeiterinnen (Verwendungen der Verwendungsgruppe P 3 oder diesen gleichwertige Verwendungen),
-- 4. Zustelldienst der Post- und Telegraphenverwaltung,
+- 4. Zustelldienst und sonstige fachliche Hilfsdienste der Verwendungsgruppe PT 8 im Postbetriebsdienst der Post- und Telegraphenverwaltung,
 - 5. Bautrupparbeiter oder Bautrupparbeiterinnen der Post- und Telegraphenverwaltung und
 - 6. Lehrlinge.
 
@@ -861,10 +861,10 @@ Anwendungsbereich
 (2) Die §§ 20 bis 23, 27 und 28 sind nicht anzuwenden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12105095","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 73","id":"NOR12106619","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Aufnahmeverfahren
-§ 73. (1) Gelangt die für die Aufnahme zuständige Dienststelle zur Auffassung, daß eine im § 72 angeführte Person für die vorgesehene oder angestrebte Planstelle im Bundesdienst geeignet ist und mit ihr daher ein Dienstverhältnis begründet werden soll, hat sie dies spätestens vier Wochen vor dem vorgesehenen Beginn des Dienstverhältnisses der Aufnahmekommission mitzuteilen.
+§ 73. (1) Gelangt die für die Aufnahme zuständige Dienststelle zur Auffassung, daß eine im § 72 angeführte Person für die vorgesehene oder angestrebte Planstelle im Bundesdienst geeignet ist und mit ihr daher ein Dienstverhältnis begründet werden soll, hat sie dies spätestens einen Monat vor dem vorgesehenen Beginn des Dienstverhältnisses der Aufnahmekommission mitzuteilen.
 (2) Auf das weitere Verfahren sind § 48, § 49 Abs. 2 bis 5, § 50 Abs. 3 und die §§ 51 und 52 anzuwenden.
 (3) Zu einem allfälligen Aufnahmegespräch können eingeladen werden:
 - 1. der vorgeschlagene Bewerber oder die vorgeschlagene Bewerberin,
@@ -917,12 +917,12 @@ Entscheidung über die Verlängerung des Dienstverhältnisses
 - 2. kein anderes gültiges Aussschreibungs- und Aufnahmeverfahren absolviert haben.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12105101","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 79","id":"NOR12106622","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
-Überprüfungsverfahren
-§ 79. (1) Streben ein im § 78 angeführter Bediensteter oder eine im § 78 angeführte Bedienstete eine Verwendungsänderung nach § 78 Z 1 an, so haben sie dies der für die Aufnahme zuständigen Dienststelle mitzuteilen.
+**Überprüfungsverfahren**
+§79. (1) Streben ein im §78 angeführter Bediensteter oder eine im §78 angeführte Bedienstete eine Verwendungsänderung nach §78 Z1 an, so haben sie dies der für die Aufnahme zuständigen Dienststelle mitzuteilen.
 (2) Der oder die Fachvorgesetzte hat den Verwendungserfolg dieses oder dieser Bediensteter zu überprüfen und das Ergebnis in einem Bericht zusammenzufassen. Der Bericht ist spätestens zwei Wochen nach der Mitteilung des oder der betreffenden Bediensteten der für die Aufnahme zuständigen Dienststelle zu übermitteln.
-(3) Die für die Aufnahme zuständige Dienststelle hat diesen Bericht zu überprüfen und erforderlichenfalls zu ändern. Sie hat in diesem Bericht auch festzustellen, ob der Verwendungserfolg die beabsichtigte Verwendungsänderung rechtfertigt. Der Bericht ist spätestens vier Wochen nach der Mitteilung des oder der betreffenden Bediensteten der Aufnahmekommission zu übermitteln.
+(3) Die für die Aufnahme zuständige Dienststelle hat diesen Bericht zu überprüfen und erforderlichenfalls zu ändern. Sie hat in diesem Bericht auch festzustellen, ob der Verwendungserfolg die beabsichtigte Verwendungsänderung rechtfertigt. Der Bericht ist spätestens einen Monat nach der Mitteilung des oder der betreffenden Bediensteten der Aufnahmekommission zu übermitteln.
 (4) Die Aufnahmekommission hat zu prüfen, ob die Feststellung der für die Aufnahme zuständigen Dienststelle mit Rücksicht auf den Verwendungserfolg gerechtfertigt ist, und hierüber ein schriftliches Gutachten abzugeben. Sie kann hiefür geeignete Erhebungen pflegen und insbesondere auch den Fachvorgesetzten oder die Fachvorgesetzte des oder der betreffenden Bediensteten befragen.
 (5) Gibt die Aufnahmekommission innerhalb von zwei Wochen ab der Befassung durch die für die Aufnahme zuständige Dienststelle kein Gutachten ab, gilt dies als Zustimmung zu ihrer Feststellung.
 
@@ -999,12 +999,11 @@ wenn hiefür eine Person herangezogen wird, auf die die Voraussetzungen des Abs.
 § 85. Für Ausschreibungsverfahren nach Abschnitt VII in der ab 1. September 1991 geltenden Fassung sind nur Bewerbungen gültig, die gerechnet vom Tag der Ausschreibung nicht länger als ein Jahr zurückliegen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12105108","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 86","id":"NOR12106620","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
-Ersatzkräfte nach § 24 Z 1
-§ 86. (1) Auf Bedienstete, die sich am 1. September 1991 auf Grund des § 21 Abs. 2 Z 4 in der bis zum Ablauf des 31. August 1991 geltenden Fassung in einem befristeten Bundesdienstverhältnis als Ersatzkraft nach § 24 Z 1 befinden, sind die §§ 74 bis 77 anzuwenden.
-(2) Die Überprüfung nach § 75 ist auch dann zulässig, wenn das Dienstverhältnis vor dem 1. Dezember 1991 enden soll. Das Überprüfungsverfahren gemäß § 75 ist binnen zwei Monaten abzuschließen.
-(3) Würde das Dienstverhältnis vor Ablauf dieser Frist enden, kann es um den erforderlichen Zeitraum, höchstens jedoch um zwei Monate verlängert werden. Auf diese Verlängerung ist § 76 Abs. 2 anzuwenden.
+Planstellenwechsel im befristeten Dienstverhältnis im Wege eines
+Ausschreibungs- und Aufnahmeverfahrens
+§ 86. Wird eine in einem befristeten Bundesdienstverhältnis befindliche Person im Rahmen eines Ausschreibungs- und Aufnahmeverfahrens in eine andere Verwendung im Bundesdienst übernommen, für die ebenfalls eine befristete Besetzung der Planstelle vorgesehen ist, so gilt dies nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 oder gleichartiger Vorschriften. Für Ansprüche, die sich nach der Dauer des Dienstverhältnisses richten, ist auch der vor dieser neuerlich befristeten Dauer liegende Zeitraum zu berücksichtigen.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12105109","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
