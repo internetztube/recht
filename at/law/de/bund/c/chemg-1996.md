@@ -22,7 +22,7 @@ language_status: "official"
 (2) Zur Erreichung dieses Zieles haben Hersteller, Importeure, sonstige Anmeldepflichtige sowie Vertreiber von Stoffen, Zubereitungen oder Fertigwaren nach Maßgabe dieses Bundesgesetzes und seiner Verordnungen durch eine Selbstkontrolle zu prüfen oder prüfen zu lassen, ob die von ihnen hergestellten oder in Verkehr gesetzten Stoffe, Zubereitungen oder Fertigwaren zu schädlichen Einwirkungen im Sinne des Abs. 1 führen können, und durch welche Maßnahmen diesen Einwirkungen begegnet werden kann.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12141669","since":"1997-03-01"} -->
+<!-- {"label":"§ 2","id":"NOR40055255","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) „Stoffe“ sind chemische Elemente und ihre Verbindungen in natürlicher Form oder hergestellt durch ein Produktionsverfahren, einschließlich der zur Wahrung der Produktstabilität notwendigen Zusatzstoffe und der bei der Herstellung unvermeidbaren Verunreinigungen, mit Ausnahme von Lösungsmitteln, die von dem Stoff ohne Beeinträchtigung seiner Stabilität und ohne Änderung seiner Zusammensetzung abgetrennt werden können. Als Stoffe gelten auch Gemische von Stoffen, welche auf Grund von chemischen Reaktionen entstehen oder in der Natur auftreten. Soweit in diesem Bundesgesetz oder den dazu ergangenen Verwaltungsakten nicht anderes bestimmt ist, sind von Regelungen, die sich auf Stoffe beziehen, Stoffe als solche sowie als Bestandteile von Zubereitungen erfaßt.
@@ -38,96 +38,101 @@ language_status: "official"
 (8) „Importeur“ ist, wer einen Stoff, eine Zubereitung oder eine Fertigware in das Zollgebiet der Europäischen Union oder eines EWR-Vertragsstaates verbringt. Wird zur Einfuhr ein Transportunternehmer eingeschaltet, so gilt nicht dieser, sondern der Empfänger als Importeur.
 (9) „Vertreiber“ ist, wer einen Stoff, eine Zubereitung oder eine Fertigware in Verkehr setzt.
 (10) „Alleinvertreter“ ist, wer für die Anmeldung eines in den EWR-Vertragsstaaten in Verkehr zu setzenden Stoffes vom nicht in einem EWR-Vertragsstaat niedergelassenen Hersteller namhaft gemacht wird.
-(11) „Inverkehrsetzen“ ist jedes Bereitstellen für Dritte, insbesondere das Vorrätighalten, Anbieten, Feilhalten, Abgeben sowie das Ausführen. Die Einfuhr in das Zollgebiet der Europäischen Union oder eines EWR-Vertragsstaates - ausgenommen der bloße Transport - gilt ebenfalls als „Inverkehrsetzen“ im Sinne dieses Bundesgesetzes.
-(12) „Verwenden“ ist das Gebrauchen, Verbrauchen, innerbetriebliche Befördern, Lagern und Aufbewahren, Be- und Verarbeiten.
-(13) „EWR-Vertragsstaat“ ist ein Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen), BGBl. Nr. 909/1993. Sofern im folgenden nicht ausdrücklich anderes bestimmt wird, bezeichnen die Ausdrücke „Europäischer Wirtschaftsraum“ oder „die EWR-Vertragsstaaten“ die Gesamtheit dieser Staaten, einschließlich der Republik Österreich.
+(11) Im Sinne dieses Bundesgesetzes ist
+- 1. „In-Verkehr-Setzen“ das Bereitstellen für Dritte, insbesondere das Vorrätighalten, Anbieten, Feilhalten und Abgeben. Die Einfuhr gilt ebenfalls als In-Verkehr-Setzen im Sinne dieses Bundesgesetzes;
+- 2. „Ausfuhr“ die endgültige oder vorübergehende Ausfuhr von Stoffen, Zubereitungen oder Fertigwaren aus dem Zollgebiet der Gemeinschaft einschließlich der Wiederausfuhr von Chemikalien, für die ein anderes Zollverfahren als das Transitverfahren zur Anwendung gelangt;
+- 3. „Einfuhr“ das Verbringen von Stoffen, Zubereitungen oder Fertigwaren in das Zollgebiet der Gemeinschaft, für die ein anderes Zollverfahren als das Transitverfahren zur Anwendung gelangt.
+(12) „Verwenden“ ist das Gebrauchen, Verbrauchen, innerbetriebliche Befördern oder Lagern zu anderen Zwecken als zum In-Verkehr-Setzen, das Aufbewahren sowie Be- und Verarbeiten.
+(13) „Europäischer Wirtschaftsraum“ ist die Gesamtheit der Staaten, die der Europäischen Union angehören oder das Abkommen über den Europäischen Wirtschaftsraum unterzeichnet haben, einschließlich der Republik Österreich, sofern im Folgenden nicht ausdrücklich anderes bestimmt wird. „EWR-Vertragsstaat“ ist jeder Staat, der dem Europäischen Wirtschaftsraum angehört.
+(14) „Pestizide“ sind Pflanzenschutzmittel im Sinne des Pflanzenschutzmittelgesetzes 1997, BGBl. I Nr. 60, Biozid-Produkte im Sinne des Biozid-Produkte-Gesetzes - BiozidG, BGBl. I Nr. 105/2000, und Arzneimittel im Sinne des Arzneimittelgesetzes, BGBl. Nr. 185/1983, die zur Desinfektion oder zur Behandlung von Krankheiten, die durch Insekten oder Parasiten verursacht werden können, bestimmt sind.
+(15) „Stand der Technik“ im Sinne dieses Bundesgesetzes ist der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand hinsichtlich fortschrittlicher Verfahren, Einrichtungen oder Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist sowie hinsichtlich nachhaltig einsetzbarer Stoffe, Zubereitungen und Fertigwaren, deren Gebrauchstauglichkeit gewährleistet ist. Bei der Bestimmung des Standes der Technik sind insbesondere jene vergleichbaren Verfahren, Einrichtungen, Stoffe, Zubereitungen, Fertigwaren oder Betriebsweisen heranzuziehen, welche am wirksamsten für die Erreichung eines allgemein hohen Schutzniveaus für die Gesundheit des Menschen und für die Umwelt insgesamt sind. Bei der Bestimmung des Standes der Technik sind die Verhältnismäßigkeit zwischen dem Aufwand für die erforderlichen Maßnahmen und dem Nutzen für die zu schützenden Interessen sowie der Vorsorgegrundsatz im Allgemeinen wie auch im Einzelfall zu berücksichtigen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12141670","since":"1997-03-01"} -->
+<!-- {"label":"§ 3","id":"NOR40055257","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Gefährliche Eigenschaften**
-§ 3. (1) „Gefährlich“ im Sinne dieses Bundesgesetzes sind Stoffe und Zubereitungen, die eine oder mehrere der nachfolgend angeführten gefährlichen Eigenschaften aufweisen:
-- 1. „explosionsgefährlich“,
+§ 3. (1) “Gefährlich“ im Sinne dieses Bundesgesetzes sind Stoffe und Zubereitungen, die eine oder mehrere der nachfolgend angeführten gefährlichen Eigenschaften aufweisen:
+- 1. “explosionsgefährlich“,
 wenn sie, ohne gasförmig zu sein, auch ohne Beteiligung von Luftsauerstoff exotherm und unter schneller Entwicklung von Gasen reagieren können und wenn sie unter festgelegten Prüfbedingungen detonieren, schnell deflagrieren oder beim Erhitzen unter teilweisem Einschluß explodieren;
-- 2. „brandfördernd“,
+- 2. “brandfördernd“,
 wenn sie in Berührung mit anderen, insbesondere entzündlichen Stoffen stark exotherm reagieren können;
-- 3. „hochentzündlich“,
+- 3. “hochentzündlich“,
 wenn sie
   - a) als flüssige Stoffe oder Zubereitungen einen extrem niedrigen Flammpunkt und einen niedrigen Siedepunkt haben,
   - b) als Gase bei gewöhnlicher Temperatur und normalem Druck bei Luftkontakt einen Zündbereich (Explosionsbereich) haben;
-- 4. „leicht entzündlich“,
+- 4. “leicht entzündlich“,
 wenn sie
   - a) sich bei gewöhnlicher Temperatur an der Luft ohne Energiezufuhr erhitzen und schließlich entzünden können,
   - b) in festem Zustand durch kurzzeitige Einwirkung einer Zündquelle leicht entzündet werden können und nach deren Entfernung weiterbrennen oder weiterglimmen,
   - c) in flüssigem Zustand einen sehr niedrigen Flammpunkt haben oder
   - d) in Berührung mit Wasser oder mit feuchter Luft hochentzündliche Gase in gefährlicher Menge entwickeln;
-- 5. „entzündlich“,
+- 5. “entzündlich“,
 wenn sie in flüssigem Zustand einen niedrigen Flammpunkt haben;
-- 6. „sehr giftig“,
+- 6. “sehr giftig“,
 wenn sie in sehr geringer Menge durch Einatmen, Verschlucken oder Aufnahme über die Haut zum Tode führen oder akute oder chronische Gesundheitsschäden verursachen können;
-- 7. „giftig“,
+- 7. “giftig“,
 wenn sie in geringer Menge durch Einatmen, Verschlucken oder Aufnahme über die Haut zum Tode führen oder akute oder chronische Gesundheitsschäden verursachen können;
-- 8. „gesundheitsschädlich“ („mindergiftig“),
+- 8. “gesundheitsschädlich“ (“mindergiftig“),
 wenn sie durch Einatmen, Verschlucken oder Aufnahme über die Haut zum Tode führen oder akute oder chronische Gesundheitsschäden verursachen können;
-- 9. „ätzend“,
+- 9. “ätzend“,
 wenn sie durch Kontakt mit lebendem Gewebe dessen Zerstörung bewirken können;
-- 10. „reizend“,
+- 10. “reizend“,
 wenn sie - ohne ätzend zu sein - durch kurzfristigen, längeren oder wiederholten Kontakt mit der Haut oder den Schleimhäuten Entzündungen hervorrufen können;
-- 11. „sensibilisierend“,
+- 11. “sensibilisierend“,
 wenn sie durch Einatmen oder durch Hautkontakt Überempfindlichkeitsreaktionen hervorrufen können, so daß bei künftiger Exposition gegenüber dem Stoff oder der Zubereitung charakteristische Störungen auftreten;
-- 12. „krebserzeugend“,
+- 12. “krebserzeugend“,
 wenn sie durch Einatmen, Verschlucken oder Aufnahme über die Haut Krebs verursachen oder die Krebshäufigkeit erhöhen können;
-- 13. „fortpflanzungsgefährdend“ („reproduktionstoxisch“), wenn sie durch Einatmen, Verschlucken oder Aufnahme über die Haut nicht vererbbare Schäden der Leibesfrucht hervorrufen oder die Häufigkeit solcher Schäden erhöhen (fruchtschädigend), zu einer Beeinträchtigung der geistigen oder körperlichen Entwicklung der Nachkommenschaft nach der Geburt führen oder eine Beeinträchtigung der männlichen oder weiblichen Fortpflanzungsfunktionen oder -fähigkeit zur Folge haben können;
-- 14. „erbgutverändernd“,
+- 13. “fortpflanzungsgefährdend“ (“reproduktionstoxisch“), wenn sie durch Einatmen, Verschlucken oder Aufnahme über die Haut nicht vererbbare Schäden der Leibesfrucht hervorrufen oder die Häufigkeit solcher Schäden erhöhen (fruchtschädigend), zu einer Beeinträchtigung der geistigen oder körperlichen Entwicklung der Nachkommenschaft nach der Geburt führen oder eine Beeinträchtigung der männlichen oder weiblichen Fortpflanzungsfunktionen oder -fähigkeit zur Folge haben können;
+- 14. “erbgutverändernd“,
 wenn sie durch Einatmen, Verschlucken oder Aufnahme über die Haut eine Änderung des genetischen Materials bewirken können;
-- 15. „umweltgefährlich“,
+- 15. “umweltgefährlich“,
 wenn sie im Fall des Eintritts in die Umwelt eine sofortige oder spätere Gefahr für die Umwelt (Wasser, Boden, Luft), für Lebewesen (Menschen, Tiere, Pflanzen, Mikroorganismen) im einzelnen oder für deren Beziehungen untereinander zur Folge haben oder haben können.
-(2) Fertigwaren sind „gefährlich“ im Sinne dieses Bundesgesetzes, sofern sie einen gefährlichen Stoff oder eine gefährliche Zubereitung enthalten und deshalb bei ihrer bestimmungsgemäßen oder einer nach den Erfahrungen des täglichen Lebens vorhersehbaren Verwendung oder bei ihrer Behandlung als Abfall eine Gefahr für das Leben oder die Gesundheit von Menschen oder für die Umwelt herbeiführen können.
-(3) Als „gefährliche Fertigwaren“ gelten auch Verpackungen von gefährlichen Stoffen oder gefährlichen Zubereitungen, wenn sie nach Verwendung dieser Stoffe oder Zubereitungen noch Restmengen derselben beinhalten.
-(4) Der Bundesminister für Umwelt, Jugend und Familie hat durch Verordnung die in Abs. 1 bezeichneten Eigenschaften nach Maßgabe des Standes der wissenschaftlichen Erkenntnisse über diese Eigenschaften näher zu bestimmen, sofern dies im Hinblick auf die Schutzziele dieses Bundesgesetzes erforderlich ist. In dieser Verordnung kann weiters festgelegt werden, daß Stoffe und Zubereitungen auch dann als gefährlich gelten, wenn sie Bestandteile mit Eigenschaften im Sinne des Abs. 1 enthalten. Bei der Erlassung der Verordnung ist auf einschlägige Regelungen der Europäischen Union sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen Bedacht zu nehmen.
+(2) Fertigwaren sind “gefährlich“ im Sinne dieses Bundesgesetzes, sofern sie einen gefährlichen Stoff oder eine gefährliche Zubereitung enthalten und deshalb bei ihrer bestimmungsgemäßen oder einer nach den Erfahrungen des täglichen Lebens vorhersehbaren Verwendung oder bei ihrer Behandlung als Abfall eine Gefahr für das Leben oder die Gesundheit von Menschen oder für die Umwelt herbeiführen können.
+(3) Als “gefährliche Fertigwaren“ gelten auch Verpackungen von gefährlichen Stoffen oder gefährlichen Zubereitungen, wenn sie nach Verwendung dieser Stoffe oder Zubereitungen noch Restmengen derselben beinhalten.
+(4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die in Abs. 1 bezeichneten Eigenschaften nach Maßgabe des Standes der wissenschaftlichen Erkenntnisse über diese Eigenschaften näher zu bestimmen, sofern dies im Hinblick auf die Schutzziele dieses Bundesgesetzes erforderlich ist. In dieser Verordnung kann weiters festgelegt werden, daß Stoffe und Zubereitungen auch dann als gefährlich gelten, wenn sie Bestandteile mit Eigenschaften im Sinne des Abs. 1 enthalten. Bei der Erlassung der Verordnung ist auf einschlägige Regelungen der Europäischen Union sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen Bedacht zu nehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40011835","since":"2000-10-01","amended_by":"BGBl. I Nr. 105/2000"} -->
+<!-- {"label":"§ 4","id":"NOR40055260","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Geltungsbereich**
 § 4. (1) Soweit dieses Bundesgesetz brandverhütende Maßnahmen und Maßnahmen zum Schutz der Umwelt, die Prüfung der Brandgefährlichkeit oder Umweltgefährlichkeit oder die Bedachtnahme auf den Umweltschutz vorsieht, ist es nur auf Stoffe, Zubereitungen und Fertigwaren anzuwenden, die gewerblich hergestellt oder in Verkehr gesetzt werden.
 (2) Dieses Bundesgesetz gilt nicht für
 - 1. die Durchfuhr von Stoffen, Zubereitungen und Fertigwaren unter zollamtlicher Überwachung durch das Gebiet der Europäischen Union, soweit keine Be- oder Verarbeitung erfolgt;
 - 2. die Beförderung gefährlicher Güter im Eisenbahn-, Luft-, Schiffs- und Straßenverkehr, einschließlich der innerbetrieblichen Beförderung, soweit diese durch die für den jeweiligen Verkehrsträger spezifischen Vorschriften geregelt ist;
-- 3. das Aufsuchen und Gewinnen mineralischer Rohstoffe sowie das Aufbereiten mineralischer Rohstoffe ohne Anwendung chemischer Verfahren im Sinne des Berggesetzes 1975, BGBl. Nr. 259;
-- 4. Abfälle und Altöle im Sinne des Abfallwirtschaftsgesetzes, BGBl. Nr. 325/1990, unbeschadet der in § 47 Abs. 2 geregelten Rücknahmeverpflichtung;
-- 5. Arzneimittel gemäß § 1 Abs. 1 und § 1 Abs. 2 Z 1 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, unbeschadet der Regelung für Wirkstoffe in Abs. 3 Z 1;
-- 6. Lebensmittel, Verzehrprodukte und kosmetische Mittel im Sinne des Lebensmittelgesetzes 1975, BGBl. Nr. 86, jedoch unbeschadet der Geltung dieses Bundesgesetzes für Treibgase in Druckgaspackungen;
-- 7. Wein und Obstwein im Sinne des Weingesetzes 1985, BGBl. Nr. 444;
+- 3. das Aufsuchen und Gewinnen mineralischer Rohstoffe sowie das Aufbereiten mineralischer Rohstoffe ohne Anwendung chemischer Verfahren im Sinne des Mineralrohstoffgesetzes, BGBl. I Nr. 38/1999;
+- 4. Abfälle im Sinne des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102, unbeschadet der in § 47 Abs. 2 geregelten Rücknahmeverpflichtung;
+- 5. Arzneimittel gemäß § 1 Abs. 1 und § 1 Abs. 2 Z 1 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, unbeschadet der Regelung für Wirkstoffe in Abs. 3 Z 1 und der Pestizide betreffenden Regelungen des § 20 und der Verordnung (EG) Nr. 304/2003 über die Aus- und Einfuhr gefährlicher Chemikalien, ABl. Nr. L 63 vom 6.3.2003 S. 1;
+- 6. Lebensmittel, Nahrungsergänzungsmittel und kosmetische Mittel im Sinne des Lebensmittelgesetzes 1975, BGBl. Nr. 86, jedoch unbeschadet der Geltung dieses Bundesgesetzes für Treibgase in Druckgaspackungen;
+- 7. Wein und Obstwein im Sinne des Weingesetzes 1999, BGBl. I Nr. 141;
 - 8. Tabakerzeugnisse;
-- 9. Suchtgifte im Sinne des § 1 des Suchtgiftgesetzes 1951, BGBl. Nr. 234;
-- 10. Futtermittel gemäß § 1 Abs. 1 des Futtermittelgesetzes 1993, BGBl. Nr. 905.
+- 9. Suchtgifte im Sinne des § 2 des Suchtmittelgesetzes, BGBl. I Nr. 112/1997;
+- 10. Futtermittel im Sinne des Futtermittelgesetzes 1999, BGBl. I Nr. 139;
+- 11. Medizinprodukte im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996, sofern sie zur Anwendung im oder am menschlichen Körper bestimmt sind.
 (3) Die §§ 5 bis 16 finden keine Anwendung auf
 - 1. Wirkstoffe, die ausschließlich für Arzneimittel gemäß § 1 Abs. 1 des Arzneimittelgesetzes verwendet werden;
 - 2. Stoffe, die ausschließlich als Zusatzstoffe gemäß § 4 des Lebensmittelgesetzes 1975 verwendet werden;
-- 3. Stoffe, die ausschließlich als Weinbehandlungsmittel gemäß § 6 Abs. 1 des Weingesetzes 1985 verwendet werden;
-- 4. Stoffe, die ausschließlich in Futtermitteln gemäß § 1 Abs. 1 des Futtermittelgesetzes 1993 verwendet werden;
-- 5. Stoffe, die ausschließlich als Bestandteile in Pflanzenschutzmitteln verwendet werden, welche nach dem Pflanzenschutzmittelgesetz - PMG, BGBl. Nr. 476/1990, zugelassen oder zulassungspflichtig sind;
-- 6. Wirkstoffe, die ausschließlich für Biozid-Produkte gemäß § 2 Abs. 1 Z 2 und 3 des Biozid-Produkte-Gesetzes - BPG, BGBl. I Nr. 105/2000, oder ausschließlich für Grundstoffe gemäß § 2 Abs. 1 Z 5 des Biozid-Produkte-Gesetzes verwendet werden.
+- 3. Stoffe, die ausschließlich in Futtermitteln im Sinne des Futtermittelgesetzes 1999 verwendet werden;
+- 4. Stoffe, die ausschließlich als Bestandteile in Pflanzenschutzmitteln verwendet werden, die nach dem Pflanzenschutzmittelgesetz 1997 zugelassen oder zulassungspflichtig sind;
+- 5. Wirkstoffe, die ausschließlich für Biozid-Produkte gemäß § 2 Abs. 1 Z 2 und 3 des Biozid-Produkte-Gesetzes - BPG, BGBl. I Nr. 105/2000, oder ausschließlich für Grundstoffe gemäß § 2 Abs. 1 Z 5 des Biozid-Produkte-Gesetzes verwendet werden.
 (4) Die §§ 21 bis 25 finden keine Anwendung auf Schieß- und Sprengmittel im Sinne des Schieß- und Sprengmittelgesetzes, BGBl. Nr. 196/1935, in der Fassung des Bundesgesetzes BGBl. Nr. 92/1975 und auf pyrotechnische Gegenstände im Sinne des Pyrotechnikgesetzes, BGBl. Nr. 282/1974, in der Fassung des Bundesgesetzes BGBl. Nr. 109/1994. Ebenso sind die §§ 21 bis 25 auf Schieß- und Sprengmittel sowie pyrotechnische Gegenstände des Bundesheeres nicht anwendbar.
 (5) Der III. Abschnitt dieses Bundesgesetzes findet keine Anwendung auf Heizöle. Kraftstoffe für Verbrennungsmotoren sind von der Anwendung des III. Abschnittes dieses Bundesgesetzes dann ausgenommen, wenn sie nicht zum Betrieb von Modellen (Modellflugzeuge, Modellautos usw.) bestimmt sind. Zum Betrieb von Modellen bestimmte giftige (§ 3 Abs. 1 Z 7) Kraftstoffe sind von der Anwendung der §§ 41 bis 44 ausgenommen, wobei volljährige eigenberechtigte Personen als zum Bezug Berechtigte gemäß § 41 gelten, minderjährige Personen jedoch nur dann, wenn eine schriftliche Bestätigung des Erziehungsberechtigten vorliegt, daß er dem Bezug dieser Gifte zustimmt.
-(6) Die §§ 5 bis 28 dieses Bundesgesetzes finden keine Anwendung auf Zubereitungen, die als Pflanzenschutzmittel nach dem PMG zugelassen oder zulassungspflichtig sind, sofern die pflanzenschutzrechtlichen Vorschriften über Einstufung, Kennzeichnung und Verpackung im Hinblick auf die Schutzziele dieses Bundesgesetzes gleichwertig sind. Angaben, Unterlagen und Prüfnachweise über Pflanzenschutzmittel und die darin enthaltenen Stoffe, die dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Gesundheit und Konsumentenschutz auf Grund des PMG vorgelegt werden, gelten auch als gemäß §§ 5 bis 16 und 40 Abs. 2 dieses Bundesgesetzes vorgelegt.
-(7) Die §§ 5 bis 28 sowie der III. Abschnitt dieses Bundesgesetzes finden keine Anwendung auf Saatgut im Sinne des Saatgutgesetzes 1937, BGBl. Nr. 236, und des Forstgesetzes 1975, BGBl. Nr. 440, das mit nach dem PMG zugelassenen Pflanzenschutzmitteln oder mit Stoffen (Zubereitungen) behandelt wurde, die in ihrer Zusammensetzung und Aufwandmenge einem für diese Behandlung genehmigten Pflanzenschutzmittel entsprechen.
-(8) Die §§ 5 bis 28 dieses Bundesgesetzes finden keine Anwendung auf Stoffe und Zubereitungen, die als Biozid-Produkte oder als Grundstoffe gemäß § 4 des Biozid-Produkte-Gesetzes in Verkehr gebracht werden dürfen und gemäß § 24 des Biozid-Produkte-Gesetzes eingestuft, gekennzeichnet und verpackt sind und hinsichtlich des Sicherheitsdatenblattes dem § 25 des Biozid-Produkte-Gesetzes entsprechen. § 37 Abs. 2 dieses Bundesgesetzes ist auf Biozid-Produkte, für die dem Bundesminister für Umwelt, Jugend und Familie eine Meldung gemäß § 27 Abs. 3 und 4 übermittelt worden ist, und auf Biozid-Produkte, die gemäß dem Biozid-Produkte-Gesetz zugelassen oder registriert sind, nicht anzuwenden.
+(6) Die §§ 5 bis 19 und 21 bis 28 dieses Bundesgesetzes finden keine Anwendung auf Zubereitungen, die als Pflanzenschutzmittel nach dem Pflanzenschutzmittelgesetz 1997 zugelassen oder zulassungspflichtig sind, sofern die pflanzenschutzrechtlichen Vorschriften über Einstufung, Kennzeichnung und Verpackung im Hinblick auf die Schutzziele dieses Bundesgesetzes gleichwertig sind. Angaben, Unterlagen und Prüfnachweise über Pflanzenschutzmittel und die darin enthaltenen Stoffe, die dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf Grund des Pflanzenschutzmittelgesetz 1997 vorgelegt werden, gelten auch als gemäß §§ 5 bis 16 und 40 Abs. 2 dieses Bundesgesetzes vorgelegt.
+(7) Die §§ 5 bis 19 und 21 bis 28 sowie der III. Abschnitt dieses Bundesgesetzes finden keine Anwendung auf Saatgut im Sinne des Saatgutgesetzes 1997, BGBl. I Nr. 72, und des Forstgesetzes 1975, BGBl. Nr. 440, das mit nach dem Pflanzenschutzmittelgesetz 1997 zugelassenen Pflanzenschutzmitteln oder mit solchen Stoffen oder Zubereitungen behandelt worden ist, die in ihrer Zusammensetzung und Aufwandmenge einem für diese Behandlung zugelassenen Pflanzenschutzmittel entsprechen.
+(8) Die §§ 5 bis 19 und 21 bis 28 dieses Bundesgesetzes finden keine Anwendung auf Stoffe und Zubereitungen, die als Biozid-Produkte oder als Grundstoffe gemäß § 4 des Biozid-Produkte-Gesetzes in Verkehr gebracht werden dürfen und gemäß § 24 des Biozid-Produkte-Gesetzes eingestuft, gekennzeichnet und verpackt sind und hinsichtlich des Sicherheitsdatenblattes dem § 25 des Biozid-Produkte-Gesetzes entsprechen. § 37 Abs. 2 dieses Bundesgesetzes ist auf Biozid-Produkte, für die dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eine Meldung gemäß § 27 Abs. 3 und 4 übermittelt worden ist, und auf Biozid-Produkte, die gemäß dem Biozid-Produkte-Gesetz zugelassen oder registriert sind, nicht anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12141672","since":"1997-03-01"} -->
+<!-- {"label":"§ 5","id":"NOR40055333","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Anmeldepflicht für neue Stoffe**
-§ 5. (1) Ein neuer Stoff darf nur in Verkehr gesetzt werden, wenn er beim Bundesminister für Umwelt, Jugend und Familie (Anmeldebehörde) entsprechend den folgenden Bestimmungen oder bei der zuständigen Behörde eines anderen EWR-Vertragsstaates in einem gleichwertigen Verfahren rechtzeitig angemeldet worden ist und keine Verbote oder Beschränkungen auf Grund dieses Bundesgesetzes entgegenstehen.
+§ 5. (1) Ein neuer Stoff darf nur in Verkehr gesetzt werden, wenn er beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (Anmeldebehörde) entsprechend den folgenden Bestimmungen oder bei der zuständigen Behörde eines anderen EWR-Vertragsstaates in einem gleichwertigen Verfahren rechtzeitig angemeldet worden ist und keine Verbote oder Beschränkungen auf Grund dieses Bundesgesetzes entgegenstehen.
 (2) Die Anmeldung obliegt den in den Z 1 bis 3 jeweils bezeichneten Personen oder Personengesellschaften. Diese sind zur Anmeldung verpflichtet, sofern sie ihre Niederlassung im Inland haben, und haben sämtlichen sich aus der Anmeldung ergebenden Pflichten nachzukommen (Anmeldepflichtige):
 - 1. der Hersteller, wenn der Stoff im Europäischen Wirtschaftsraum hergestellt wird;
 - 2. der Importeur, wenn der Stoff in den Europäischen Wirtschaftsraum eingeführt werden soll und der Hersteller keine dort niedergelassene Person oder Personengesellschaft als Alleinvertreter (Z 3) namhaft gemacht hat;
 - 3. der Alleinvertreter, den der außerhalb des Europäischen Wirtschaftsraums niedergelassene Hersteller für die Anmeldung des Stoffes namhaft gemacht hat.
-(3) Zur Anmeldung berechtigt ist außerdem jede Person oder Personengesellschaft, die den Stoff in den Geltungsbereich dieses Bundesgesetzes verbringen will und eine Niederlassung im Inland hat, sofern sie den Stoff nur deshalb nicht in Verkehr setzen darf, weil eine Anmeldung durch denjenigen, dem sie gemäß Abs. 2 obliegt, unterblieben ist. Diese Person oder Personengesellschaft gilt als Anmeldepflichtiger, sobald ihr die ordnungsgemäße Anmeldung des Stoffes von der Anmeldebehörde bestätigt worden ist; anderenfalls kann sie über das Vorliegen der Voraussetzungen einen Feststellungsbescheid des Bundesministers für Umwelt, Jugend und Familie beantragen.
+(3) Zur Anmeldung berechtigt ist außerdem jede Person oder Personengesellschaft, die den Stoff in den Geltungsbereich dieses Bundesgesetzes verbringen will und eine Niederlassung im Inland hat, sofern sie den Stoff nur deshalb nicht in Verkehr setzen darf, weil eine Anmeldung durch denjenigen, dem sie gemäß Abs. 2 obliegt, unterblieben ist. Diese Person oder Personengesellschaft gilt als Anmeldepflichtiger, sobald ihr die ordnungsgemäße Anmeldung des Stoffes von der Anmeldebehörde bestätigt worden ist; anderenfalls kann sie über das Vorliegen der Voraussetzungen einen Feststellungsbescheid des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beantragen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12141673","since":"1997-03-01"} -->
+<!-- {"label":"§ 6","id":"NOR40055334","since":"2004-08-03"} -->
 
 **Anmeldungsunterlagen**
 § 6. (1) Der Anmeldepflichtige hat der Anmeldebehörde schriftlich
@@ -147,7 +152,7 @@ anzugeben und die Ergebnisse der Grundprüfung (Befund und Gutachten) gemäß §
 (5) Der Bundesminister für Umwelt, Jugend und Familie kann unter Bedachtnahme auf die Grundsätze der Zweckmäßigkeit, Raschheit und Einfachheit des Anmeldeverfahrens durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form der Anmeldungsunterlagen erlassen. Darüber hinaus können in dieser Verordnung auch Grundsätze für die Durchführung einer Risikobewertung festgelegt werden. Bei der Erlassung dieser Verordnung ist auf die in den einschlägigen Rechtsvorschriften der Europäischen Union enthaltenen Anforderungen Bedacht zu nehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12141674","since":"1997-03-01"} -->
+<!-- {"label":"§ 7","id":"NOR40055335","since":"2004-08-03"} -->
 
 **Grundprüfung**
 § 7. (1) Die mit der Anmeldung vorzulegenden Ergebnisse der Grundprüfung müssen Aufschluß darüber geben, ob der angemeldete Stoff schädliche Wirkungen, insbesondere im Sinne des § 3 Abs. 1, auf den Menschen oder die Umwelt ausüben und infolge der Exposition ein Risiko für den Menschen oder die Umwelt darstellen kann. Zu diesem Zweck hat die Grundprüfung insbesondere folgende Prüfungen zu umfassen:
@@ -164,7 +169,7 @@ anzugeben und die Ergebnisse der Grundprüfung (Befund und Gutachten) gemäß §
 (5) Der Bundesminister für Umwelt, Jugend und Familie hat durch Verordnung unter Bedachtnahme auf den Schutz des Lebens und der Gesundheit von Menschen und der Umwelt sowie nach dem jeweiligen Stand von Wissenschaft und Technik Art und Umfang der Grundprüfung näher zu bestimmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12141675","since":"1997-03-01"} -->
+<!-- {"label":"§ 8","id":"NOR40055336","since":"2004-08-03"} -->
 
 **Erleichterungen der Anmeldung**
 § 8. (1) Der Bundesminister für Umwelt, Jugend und Familie hat unter Bedachtnahme auf einschlägige Regelungen der Europäischen Union mit Verordnung zu bestimmen, daß in folgenden Fällen einzelne der nach den §§ 6 und 7 vorgeschriebenen Angaben und Unterlagen (Prüfnachweise) entfallen können; Art und Umfang dieser Erleichterungen können in der Verordnung nach Mengenschwellen weiter abgestuft werden:
@@ -176,7 +181,7 @@ anzugeben und die Ergebnisse der Grundprüfung (Befund und Gutachten) gemäß §
 (4) Angaben, Unterlagen und Prüfnachweise, die bereits mehr als zehn Jahre zuvor erstmals bei einer Anmeldung nach diesem Bundesgesetz oder nach einem gleichwertigen Verfahren in einem anderen EWR-Vertragsstaat vorgelegt worden sind, können bei einer neuerlichen Anmeldung entfallen. Davon ausgenommen sind die in § 6 Abs. 1 Z 1 bis 8 genannten Angaben und Unterlagen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12141676","since":"1997-03-01"} -->
+<!-- {"label":"§ 9","id":"NOR40055337","since":"2004-08-03"} -->
 
 **Ausnahmen von der Anmeldepflicht**
 § 9. (1) Von der Anmeldepflicht gemäß § 5 sind folgende Stoffe ausgenommen:
@@ -205,7 +210,7 @@ anzugeben und die Ergebnisse der Grundprüfung (Befund und Gutachten) gemäß §
 (4) Die Bewilligung kann um höchstens ein weiteres Jahr verlängert werden, wenn der Hersteller oder Importeur nachweist, daß dies wegen der besonderen Zielsetzung bei der Weiterentwicklung oder wegen der besonderen Eigenart der erprobten Anwendungsgebiete erforderlich ist, um verwertbare Erkenntnisse über den Stoff zu erlangen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12141678","since":"1997-03-01"} -->
+<!-- {"label":"§ 11","id":"NOR40055338","since":"2004-08-03"} -->
 
 **Fristen und Verfahren nach Eingang der Anmeldung**
 § 11. (1) Die Anmeldebehörde hat dem Anmeldepflichtigen den Eingang der Anmeldung unverzüglich zu bestätigen.
@@ -245,7 +250,7 @@ unverzüglich schriftlich mitzuteilen.
 (5) Jeder Importeur, für den ein Alleinvertreter die Anmeldung vorgenommen hat, hat diesem laufend aktualisierte Angaben über die Einfuhrmengen des angemeldeten Stoffes in den Europäischen Wirtschaftsraum zur Verfügung zu stellen. Die Information muß so erfolgen, daß der Alleinvertreter allen Mitteilungspflichten über die in Verkehr gesetzten Mengen des Stoffes oder die Erreichung von Mengenschwellen rechtzeitig nachkommen kann.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12141681","since":"1997-03-01"} -->
+<!-- {"label":"§ 14","id":"NOR40055339","since":"2004-08-03"} -->
 
 **Zusätzliche Prüfnachweise**
 § 14. (1) Der Anmeldepflichtige hat auf Verlangen der Anmeldebehörde binnen einer von dieser zu bestimmenden Frist zusätzliche Prüfnachweise über den Stoff vorzulegen, wenn die von einem Hersteller stammende, im Europäischen Wirtschaftsraum in Verkehr gesetzte Menge des Stoffes eine der in Abs. 2 bis 4 genannten Mengenschwellen erreicht. Mehrere Anmeldepflichtige können die Prüfnachweise gemeinsam vorlegen.
@@ -282,7 +287,7 @@ so ist er nach den Bestimmungen der §§ 5 bis 14 anzumelden.
 (2) Im Falle des Abs. 1 Z 2 gilt die Anmeldung als rechtzeitig, wenn sie trotz allenfalls fehlender Unterlagen und Prüfnachweise unverzüglich vorgenommen und innerhalb einer von der Anmeldebehörde festzulegenden Frist, die neun Monate nicht übersteigen darf, vervollständigt wird.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12141683","since":"1997-03-01"} -->
+<!-- {"label":"§ 16","id":"NOR40055340","since":"2004-08-03"} -->
 
 **Umweltrisken chemischer Altstoffe im Sinne der Verordnung (EWG) Nr. 793/93**
 § 16. (1) Hersteller und Importeure von Altstoffen, die ihren Sitz in Österreich haben, sind verpflichtet, sämtliche Informationen, die gemäß den Artikeln 3 und 4 der Verordnung (EWG) Nr. 793/93 des Rates vom 23. März 1993 zur Bewertung und Kontrolle der Umweltrisken chemischer Altstoffe, ABl. EG Nr. L 84/1 vom 5. April 1993, der Europäischen Kommission zu übermitteln sind, gleichzeitig dem Bundesminister für Umwelt, Jugend und Familie in derselben Form zu übermitteln. Die Informationen sind dem Bundesminister für Umwelt, Jugend und Familie binnen drei Monaten nach Inkrafttreten dieses Bundesgesetzes zu übermitteln, wenn sie der Europäischen Kommission bereits vor diesem Zeitpunkt übermittelt worden sind.
@@ -293,62 +298,58 @@ so ist er nach den Bestimmungen der §§ 5 bis 14 anzumelden.
 (6) Wird einem Bescheid gemäß Abs. 5 binnen der von der Behörde festgesetzten Frist nicht entsprochen, so hat der Bundesminister für Umwelt, Jugend und Familie, soweit dies mit den Schutzzielen dieses Bundesgesetzes in Einklang steht und soweit die Einbringlichkeit der Kosten gewährleistet ist, die im Bescheid vorgeschriebenen Daten und Informationen auf Kosten des mit Bescheid gemäß Abs. 5 verpflichteten Herstellers oder Importeurs zu erheben oder erheben zu lassen. Andernfalls hat er das Inverkehrsetzen des Stoffes mit Bescheid zu untersagen oder in mengenmäßiger und zeitlicher Hinsicht oder in sonst geeigneter Weise zu beschränken.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12141684","since":"1997-03-01"} -->
+<!-- {"label":"§ 17","id":"NOR40055341","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-**Generelle Verbote und Beschränkungen *)**
-§ 17. (1) Soweit es zur Vermeidung von Gefahren für das Leben oder die Gesundheit von Menschen oder für die Umwelt erforderlich ist, hat der Bundesminister für Umwelt, Jugend und Familie durch Verordnung festzulegen, daß
+**Generelle Verbote und Beschränkungen**
+§ 17. (1) Soweit es zur Vermeidung von Gefahren für das Leben oder die Gesundheit von Menschen oder für die Umwelt erforderlich ist, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung festzulegen, daß
 - 1. bestimmte Stoffe, Zubereitungen oder Fertigwaren, die gefährliche Eigenschaften im Sinne des § 3 Abs. 1 aufweisen, oder deren bestimmungsgemäße oder vorhersehbare Verwendung oder Behandlung als Abfall mit Risken verbunden ist, nicht, nur in bestimmter Beschaffenheit, Menge, Aufmachung, Verpackung oder Kennzeichnung, nur für bestimmte Zwecke oder nur mit Beschränkungen hergestellt, in Verkehr gesetzt oder verwendet werden dürfen;
 - 2. Herstellungs- oder Verwendungsverfahren, bei denen bestimmte gefährliche Stoffe oder gefährliche Zubereitungen anfallen, verboten werden;
 - 3. für bestimmte Stoffe oder Zubereitungen, die gefährlich im Sinne des § 3 Abs. 1 Z 9 bis 15 sind, auch Bestimmungen des III. Abschnittes anzuwenden sind.
-(2) Für bestimmte Stoffe, Zubereitungen oder Fertigwaren, die gefährliche Eigenschaften im Sinne des § 3 Abs. 1 aufweisen oder deren bestimmungsgemäße oder vorhersehbare Verwendung oder Behandlung als Abfall mit Risken verbunden ist, kann der Bundesminister für Umwelt, Jugend und Familie durch Verordnung Beschränkungen der Herstellung, des Inverkehrsetzens oder der Verwendung erlassen, soweit andere Stoffe, Zubereitungen oder Fertigwaren verfügbar sind, deren Herstellung, Verwendung oder Behandlung als Abfall das Leben oder die Gesundheit von Menschen oder die Umwelt nicht oder nur in geringerem Maße gefährdet.
+(2) Für bestimmte Stoffe, Zubereitungen oder Fertigwaren, die gefährliche Eigenschaften im Sinne des § 3 Abs. 1 aufweisen oder deren bestimmungsgemäße oder vorhersehbare Verwendung oder Behandlung als Abfall mit Risken verbunden ist, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung Beschränkungen der Herstellung, des Inverkehrsetzens oder der Verwendung erlassen, soweit andere Stoffe, Zubereitungen oder Fertigwaren verfügbar sind, deren Herstellung, Verwendung oder Behandlung als Abfall das Leben oder die Gesundheit von Menschen oder die Umwelt nicht oder nur in geringerem Maße gefährdet.
 (3) Anstelle der in Abs. 1 und 2 angeführten Verordnungsbestimmungen können auch einschlägige technische Normen durch Verordnung für verbindlich erklärt werden.
 (4) Soweit es mit den Schutzzielen dieses Bundesgesetzes in Einklang steht, kann in Verordnungen nach den Abs. 1 bis 3 der Landeshauptmann ermächtigt werden, in Einzelfällen mit Bescheid befristete Ausnahmen vom Verbot der Herstellung, des Inverkehrsetzens oder der Verwendung bestimmter gefährlicher Stoffe, Zubereitungen oder Fertigwaren zuzulassen. In der Verordnung ist dann jedenfalls festzulegen, für welche Verwendungszwecke Ausnahmebewilligungen erteilt werden dürfen, wer zur Antragstellung berechtigt ist, welche Bewilligungsvoraussetzungen vorliegen müssen und für welchen Zeitraum eine Ausnahmebewilligung maximal in Anspruch genommen werden kann.
-(5) Über die Berufung gegen einen Bescheid gemäß Abs. 4 entscheidet der Bundesminister für Umwelt, Jugend und Familie.
-(6) Der Landeshauptmann hat einen Bescheid, mit dem gemäß Abs. 4 eine Ausnahme vom Verbot der Herstellung, des Inverkehrsetzens oder der Verwendung bestimmter gefährlicher Stoffe, Zubereitungen oder Fertigwaren bewilligt worden ist, binnen zwei Wochen nach Rechtskraft unter Anschluß der Entscheidungsunterlagen dem Bundesminister für Umwelt, Jugend und Familie vorzulegen. Dieser kann gegen den Bescheid Beschwerde an den Verwaltungsgerichtshof erheben.
-(7) Soweit von einer Verordnung gemäß Abs. 1 bis 3 Betriebe betroffen sind, die der bergbehördlichen Aufsicht unterstehen, ist im Rahmen und unter den Voraussetzungen des Abs. 4 nicht der Landeshauptmann, sondern der Bundesminister für wirtschaftliche Angelegenheiten zur Zulassung von Ausnahmen zu ermächtigen.
-_______________________
-*) Im EU-Beitrittsvertrag, BGBl. Nr. 45/1995, wurde die Beibehaltung höherer Standards zu dieser Bestimmung vereinbart (betr. Verordnungen gemäß § 14 ChemG, BGBl. Nr. 326/1987).
+(5) Über die Berufung gegen einen Bescheid gemäß Abs. 4 entscheidet der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
+(6) Der Landeshauptmann hat Feststellungsbescheide über Ausnahmen von generellen Verboten oder Beschränkungen und Bescheide, mit denen gemäß Abs. 4 über Ausnahmen vom Verbot des In-Verkehr-Setzens oder der Verwendung bestimmter gefährlicher Stoffe, Zubereitungen oder Fertigwaren entschieden worden ist, unverzüglich unter Anschluss der Entscheidungsunterlagen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vorzulegen.”
+(7) Wird mit einem Bescheid gemäß Abs. 6 auf Grund unrichtiger Sachverhaltsfeststellung oder auf Grund unrichtiger rechtlicher Beurteilung eine Ausnahme gewährt oder festgestellt, so ist der Bescheid von der sachlich in Betracht kommenden Oberbehörde innerhalb von 6 Wochen ab erfolgter Vorlage, spätestens jedoch 3 Monate nach Erlassung des Bescheides, als nichtig zu erklären. Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
+(8) Soweit von einer Verordnung gemäß Abs. 1 bis 3 Betriebe betroffen sind, die der behördlichen Aufsicht nach dem Mineralrohstoffgesetz unterstehen, ist im Rahmen und unter den Voraussetzungen des Abs. 4 nicht der Landeshauptmann, sondern der Bundesminister für Wirtschaft und Arbeit zur Zulassung von Ausnahmen zu ermächtigen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12141685","since":"1997-03-01"} -->
+<!-- {"label":"§ 18","id":"NOR40055342","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Sicherheitsmaßnahmen**
-§ 18. (1) Gelangt der Bundesminister für Umwelt, Jugend und Familie auf Grund neuer Informationen zu der begründeten Annahme, daß ein Stoff oder eine Zubereitung wegen nicht mehr angemessener Einstufung, Kennzeichnung oder Verpackung eine Gefahr für Mensch oder Umwelt darstellt, obwohl der betreffende Stoff oder die betreffende Zubereitung den Vorschriften dieses Bundesgesetzes und der darauf basierenden Verwaltungsakte entspricht, so hat er - soweit es im Hinblick auf die Schutzziele dieses Bundesgesetzes erforderlich ist - für den betreffenden Stoff oder die betreffende Zubereitung mit Bescheid eine andere als die auf Grund des § 21 getroffene Einstufung vorzuschreiben oder das Inverkehrsetzen mit Bescheid zu verbieten oder an Bedingungen oder Auflagen zu knüpfen. Soweit es sich um eine Einstufung nach einer gefährlichen Eigenschaft gemäß § 3 Abs. 1 Z 6 bis 8 handelt, ist der Bescheid vom Bundesminister für Gesundheit und Konsumentenschutz zu erlassen.
-(2) Maßnahmen, die auf der Grundlage des Abs. 1 getroffen worden sind, sind vom Bundesministerium für Umwelt, Jugend und Familie unverzüglich der Kommission und den anderen EWR-Vertragsstaaten mitzuteilen. Sie sind ohne unnötigen Aufschub außer Kraft zu setzen bzw. aufzuheben, sobald die Kommission eine rechtsverbindliche Entscheidung darüber getroffen hat, wie der betreffende Stoff oder die betreffende Zubereitung nach den einschlägigen Richtlinien der EU einzustufen, zu kennzeichnen und zu verpacken ist.
+§ 18. (1) Gelangt der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf Grund neuer Informationen zu der begründeten Annahme, daß ein Stoff oder eine Zubereitung wegen nicht mehr angemessener Einstufung, Kennzeichnung oder Verpackung eine Gefahr für Mensch oder Umwelt darstellt, obwohl der betreffende Stoff oder die betreffende Zubereitung den Vorschriften dieses Bundesgesetzes und der darauf basierenden Verwaltungsakte entspricht, so hat er - soweit es im Hinblick auf die Schutzziele dieses Bundesgesetzes erforderlich ist - für den betreffenden Stoff oder die betreffende Zubereitung mit Bescheid eine andere als die auf Grund des § 21 getroffene Einstufung vorzuschreiben oder das Inverkehrsetzen mit Bescheid zu verbieten oder an Bedingungen oder Auflagen zu knüpfen.
+(2) Maßnahmen, die auf der Grundlage des Abs. 1 getroffen worden sind, sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unverzüglich der Kommission und den anderen EWR-Vertragsstaaten mitzuteilen. Sie sind ohne unnötigen Aufschub außer Kraft zu setzen bzw. aufzuheben, sobald die Kommission eine rechtsverbindliche Entscheidung darüber getroffen hat, wie der betreffende Stoff oder die betreffende Zubereitung nach den einschlägigen Richtlinien der EU einzustufen, zu kennzeichnen und zu verpacken ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12141686","since":"1997-03-01"} -->
+<!-- {"label":"§ 19","id":"NOR40055343","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Allgemeine Sorgfalts-, Informations- und Mitteilungspflichten**
 § 19. (1) Wer gefährliche Stoffe, gefährliche Zubereitungen oder gefährliche Fertigwaren herstellt, in Verkehr setzt, verwendet oder als Abfall behandelt, ist verpflichtet, alle zum Schutz des Lebens und der Gesundheit des Menschen und der Umwelt notwendigen Vorkehrungen und Maßnahmen zu treffen. Wer gefährliche Stoffe, gefährliche Zubereitungen oder gefährliche Fertigwaren verwendet oder als Abfall behandelt, hat insbesondere die auf Verpackungen oder in Beipacktexten auf Grund dieses Bundesgesetzes angegebenen Hinweise zu befolgen.
 (2) Wer Stoffe, Zubereitungen oder Fertigwaren in Verkehr setzt, ist nach Maßgabe des § 27 verpflichtet, sich auch nach deren Inverkehrsetzen über alle Tatsachen und Umstände zu informieren, die auf eine schädliche Wirkung hinweisen, die derartige Stoffe, Zubereitungen oder Fertigwaren auf den Menschen oder die Umwelt ausüben können.
 (3) Wer neue Stoffe als solche oder als Bestandteil einer Zubereitung zum Zweck der Ausfuhr lagert, aufbewahrt oder vorrätig hält, hat diese mit einem Hinweis zu versehen, daß sie nicht zur Abgabe im Inland bestimmt sind, sofern ihre Bezeichnung, Aufmachung oder Kennzeichnung dies nicht eindeutig erkennen läßt.
-(4) Wer gefährliche Zubereitungen in Verkehr setzt, ist nach Maßgabe seiner Verantwortlichkeit gemäß § 27 verpflichtet, dem Bundesminister für Umwelt, Jugend und Familie auf Verlangen die diesbezüglichen, in § 22 genannten Daten und Nachforschungsergebnisse bekanntzugeben.
+(4) Wer gefährliche Zubereitungen in Verkehr setzt, ist nach Maßgabe seiner Verantwortlichkeit gemäß § 27 verpflichtet, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf Verlangen die diesbezüglichen, in § 22 genannten Daten und Nachforschungsergebnisse bekanntzugeben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12141687","since":"1997-03-01"} -->
+<!-- {"label":"§ 20","id":"NOR40055344","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-**Ausfuhr von Stoffen, Zubereitungen und Fertigwaren, die Verboten oder strengen Beschränkungen unterliegen**
-§ 20. (1) Auf die Ausfuhr von Stoffen und Zubereitungen, die in Anhang I der Verordnung (EWG) Nr. 2455/92 des Rates vom 23. Juli 1992 betreffend die Ausfuhr und Einfuhr bestimmter gefährlicher Chemikalien, ABl. EG Nr. L 251/13 vom 29. August 1992, aufgelistet sind, sind die Vorschriften dieser Verordnung anzuwenden. Bezeichnete Behörde im Sinne des Art. 3 dieser Verordnung ist für die Republik Österreich der Bundesminister für Umwelt, Jugend und Familie.
-(2) Die erstmalige Ausfuhr von Stoffen, Zubereitungen und Fertigwaren, die nicht unter Abs. 1 fallen, deren Inverkehrsetzen oder deren Verwendung aber nach einer Verordnung gemäß § 17 Verboten oder strengen Beschränkungen unterworfen ist, in einen anderen als einen EWR-Vertragsstaat ist dem Bundesminister für Umwelt, Jugend und Familie spätestens 30 Tage vor dem Zeitpunkt, zu dem die Ausfuhr erfolgen soll, mitzuteilen.
-(3) Die Mitteilung gemäß Abs. 2 hat sich auf sämtliche Angaben zu erstrecken, die nach Anhang III der Verordnung (EWG) Nr. 2455/92 des Rates vom 23. Juli 1992 betreffend die Ausfuhr und Einfuhr bestimmter gefährlicher Chemikalien, ABl. EG Nr. L 251/13, anläßlich der Ausfuhr von Stoffen und Zubereitungen gemäß Abs. 1 bekanntzugeben sind.
-(4) Abs. 2 findet auf Stoffe, Zubereitungen und Fertigwaren keine Anwendung, die in Mengen von weniger als einem Kilogramm ausschließlich zu Forschungs- und Analysezwecken ausgeführt werden.
-(5) Der Bundesminister für Umwelt, Jugend und Familie hat nach Erhalt einer Mitteilung gemäß Abs. 2 die bevorstehende Ausfuhr einschließlich der Unterlagen gemäß Abs. 3 im Rahmen des vom UNEP und der FAO administrierten Prior Informed Consent-Verfahrens der „Bezeichneten Behörde“ des Einfuhrstaates mitzuteilen. Weist die „Bezeichnete Behörde“ des Einfuhrstaates im Rahmen des Prior Informed Consent-Verfahrens generell oder im Einzelfall die Einfuhr des betreffenden Stoffes oder der betreffenden Zubereitung oder Fertigware zurück, so hat der Bundesminister für Umwelt, Jugend und Familie die Ausfuhr oder die weitere Ausfuhr mit Bescheid zu untersagen. Liegt innerhalb der in Abs. 2 genannten Frist keine verbindliche Auskunft der „Bezeichneten Behörde“ vor, so hat der Bundesminister für Umwelt, Jugend und Familie unter sinngemäßer Anwendung der in Abs. 1 genannten Verordnung des Rates, insbesondere deren Art. 5 Abs. 5, über eine Untersagung zu entscheiden; dieser Bescheid ist bei nachträglichem Einlangen einer Auskunft der „Bezeichneten Behörde“ gegebenenfalls abzuändern.
-(6) Der Bundesminister für Umwelt, Jugend und Familie kann durch Verordnung Art, Umfang, Inhalt und Form der Mitteilungen nach Abs. 2 näher bestimmen, die Anwendung der Abs. 2 bis 5 auf weitere, in der Verordnung aufzulistende Stoffe und Zubereitungen anordnen, welche nach dem vom IRPTC (International Register of Potentially Toxic Chemicals) und der FAO errichteten Verzeichnis dem PIC-Verfahren (Prior Informed Consent-Verfahren) unterliegen, und Ausnahmen von den Mitteilungspflichten des Abs. 1 vorsehen. Dabei ist auf die Schutzziele dieses Bundesgesetzes und die in Abs. 1 genannte Verordnung des Rates Bedacht zu nehmen.
+**Aus- und Einfuhr gefährlicher Chemikalien und persistente organische Schadstoffe**
+§ 20. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist als „Bezeichnete nationale Behörde“ für die Republik Österreich im Sinne des Art. 4 der Verordnung (EG) Nr. 304/2003 über die Aus- und Einfuhr gefährlicher Chemikalien für die Vollziehung dieser Verordnung (EG) zuständig und benannte „zuständige Behörde“ im Sinne des Art. 15 der Verordnung (EG) Nr. 850/2004 über persistente organische Schadstoffe, ABl. Nr. L 158 vom 30.4.2004 S. 7, sowie für die Vollziehung dieser Verordnung (EG) zuständig, soweit im Folgenden nicht anderes bestimmt ist.
+(2) Die Maßnahmen gemäß der Verordnung (EG) Nr. 850/2004, die zur Erstellung von Verzeichnissen für die Freisetzung in Luft, Gewässer oder Böden oder für Aktionspläne oder für den nationalen Durchführungsplan zu setzen sind, sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft festzulegen. Soweit diese Maßnahmen Betriebsanlagen im Sinne des § 74 der Gewerbeordnung 1994, BGBl. Nr. 194, oder Anlagen, die der behördlichen Aufsicht nach dem Mineralrohstoffgesetz unterstehen, betreffen, hat er dazu das Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit herzustellen.
+(3) Mit der Vollziehung dieses Bundesgesetzes hinsichtlich der Erfassung von Emissionen gemäß Art. 6 der Verordnung (EG) Nr. 850/2004 aus Betriebsanlagen im Sinne des § 74 der Gewerbeordnung 1994, BGBl. Nr. 194, oder aus Anlagen, die der behördlichen Aufsicht nach dem Mineralrohstoffgesetz unterstehen, und mit der Vollziehung der diese Anlagen betreffenden Maßnahmen gemäß Art. 6 Abs. 3 der Verordnung (EG) Nr. 850/2004 ist der Bundesminister für Wirtschaft und Arbeit betraut. Der Bundesminister für Wirtschaft und Arbeit hat im Rahmen dieser Aufgaben erhobene Daten dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln, soweit dies zur Vollziehung der Verordnung (EG) Nr. 850/2004 durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft notwendig ist.
+(4) Bei der Ausfuhr von Stoffen, Zubereitungen und Fertigwaren sowie Pestiziden, die Verboten oder strengen Beschränkungen unterliegen, in Drittstaaten, sind von Exporteuren im Sinne der Verordnung (EG) Nr. 304/2003 alle mit der Ausfuhrnotifikation in Verbindung stehenden Verpflichtungen zu erfüllen. Stoffe, Zubereitungen und Fertigwaren sowie Pestizide dürfen, soweit sie einem Ausfuhrverbot nach Anhang V der genannten Verordnung der Europäischen Union unterliegen, nicht ausgeführt werden. Soweit das In-Verkehr-Setzen von Stoffen, Zubereitungen und Fertigwaren sowie Pestiziden gemäß diesem Bundesgesetz, einer darauf beruhenden Verordnung oder gemäß einer anderen Regelung des Bundes beschränkt oder verboten ist, ist auch die Ausfuhr unzulässig, sofern in den angeführten Regelungen nicht anderes bestimmt ist.
+(5) Der Exporteur hat dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vor jeder beabsichtigten Ausfuhr in Drittstaaten insbesondere die in Anhang III der Verordnung (EG) Nr. 304/2003 angeführten Informationen vorzulegen sowie betreffend Chemikalien und Pestizide der Teile 2 und 3 des Anhangs I dieser Verordnung (EG) die Zustimmung des Importlandes zur Einfuhr glaubhaft zu machen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung nähere Bestimmungen zu den Einzelheiten eines Formblattes für Ausfuhrnotifikationen gemäß Artikel 7 der Verordnung (EG) Nr. 304/2003 und für Ausfuhrnotifikationen für jene Stoffe, Zubereitungen und Fertigwaren, die bundesrechtlichen Verboten oder strengen Beschränkungen unterworfen sind, festlegen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12141688","since":"1997-03-01"} -->
+<!-- {"label":"§ 21","id":"NOR40055345","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-**Nachforschungs- und Einstufungspflicht *)**
+**Nachforschungs- und Einstufungspflicht**
 § 21. (1) Wer Stoffe oder Zubereitungen in Verkehr setzt, hat nach Maßgabe seiner Verantwortlichkeit gemäß § 27 Nachforschungen anzustellen, ob sie gefährliche Eigenschaften gemäß § 3 Abs. 1 aufweisen. Bei Vorliegen einer oder mehrerer dieser gefährlichen Eigenschaften hat er die betreffenden Stoffe und Zubereitungen entsprechend einzustufen.
 (2) Ist die Einstufung eines Stoffes oder einer Zubereitung nicht bereits mit Verordnung gemäß Abs. 7 (Stoffliste), gemäß § 36 (Giftliste) oder mit Bescheid gemäß § 18 vorgeschrieben, so sind für die Einstufung die auf Grund dieses Bundesgesetzes und seiner Verordnungen vorgesehenen Prüfungen und Berechnungsverfahren, wissenschaftliche Erkenntnisse, praktische Erfahrungen sowie alle sonstigen Tatsachen und Umstände, die auf eine schädliche Wirkung hinweisen (§ 19 Abs. 2), sowie insbesondere eine in den einschlägigen Rechtsvorschriften der Europäischen Union bereits erfolgte Einstufung (Anhang I der Richtlinie 67/548/EWG) heranzuziehen.
 (3) Bei der Einstufung von Stoffen und Zubereitungen ist das Vorsorgeprinzip zu beachten. Besteht unter Heranziehung der Einstufungsgrundlagen des Abs. 2 ein begründeter Verdacht betreffend das Vorliegen einer gefährlichen Eigenschaft im Sinne des § 3 Abs. 1, so ist der Stoff oder die Zubereitung vorsorglich entsprechend dieser gefährlichen Eigenschaft einzustufen.
-(4) Ergibt sich aus Tatsachen oder Umständen im Sinne des § 19 Abs. 2, daß ein Stoff oder eine Zubereitung eine dem für die Einstufung Verantwortlichen (§ 27) bisher unbekannte oder schwerwiegendere als bisher bekannte gefährliche Eigenschaft (§ 3 Abs. 1) besitzt, so hat der für die Einstufung Verantwortliche (§ 27) den Stoff oder die Zubereitung entsprechend diesen Erkenntnissen einzustufen und darüber unter Angabe der die Einstufung auslösenden Tatsachen und Umstände dem Bundesminister für Umwelt, Jugend und Familie unverzüglich eine schriftliche Mitteilung zu erstatten.
-(5) Ist die Einstufung des betreffenden Stoffes oder der betreffenden Zubereitung bereits durch Verordnung gemäß Abs. 7 (Stoffliste) oder gemäß § 36 (Giftliste) vorgegeben, so kann bei Vorliegen der in Abs. 4 erster Satz genannten Voraussetzungen eine von der Stoffliste abweichende Einstufung auf freiwilliger Basis vorgenommen werden. Auf Grund eines Bescheides gemäß § 18 ist selbst eine von der Stoffliste abweichende Einstufung verbindlich vorzunehmen. Die Verpflichtung zur Bekanntgabe der Tatsachen und Umstände, die auf eine bisher unbekannte oder auf eine schwerwiegendere als die bisher angenommene Gefährlichkeit hinweisen, an den Bundesminister für Umwelt, Jugend und Familie besteht in jedem Fall.
-(6) Der Bundesminister für Umwelt, Jugend und Familie hat durch Verordnung nähere Vorschriften über die Einstufung nach den Absätzen 1 bis 3, insbesondere hinsichtlich der zur Einstufung heranzuziehenden Prüfungen, zu erlassen. In dieser Verordnung ist zum Zweck der Einstufung von Zubereitungen ein Berechnungsverfahren zu verankern, das eine Einstufung auf der Grundlage der Eigenschaften der in der Zubereitung enthaltenen Stoffe zuläßt. Bei der Erlassung dieser Verordnung hat der Bundesminister für Umwelt, Jugend und Familie auf den Stand der Wissenschaften, auf den Stand der Technik (§ 71a GewO 1994), auf einschlägige Regelungen der EU, auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen sowie auf die weitestmögliche Hintanhaltung von Tierversuchen Bedacht zu nehmen.
-(7) Sofern Stoffe im In- oder Ausland gemäß den Vorschriften dieses Bundesgesetzes oder gemäß den einschlägigen Regelungen der EU bereits eingestuft worden sind, ist die Einstufung dieser Stoffe vom Bundesminister für Umwelt, Jugend und Familie in Form einer Stoffliste mit Verordnung kundzumachen. Für diese Stoffe kann auch festgelegt werden, ab welcher Konzentrationsgrenze sie als Bestandteil einer Zubereitung eine bestimmte Einstufung dieser Zubereitung auslösen. Soweit es sich um die Einstufung nach gefährlichen Eigenschaften gemäß § 3 Abs. 1 Z 6 bis 8 handelt, ist für die Erlassung dieser Verordnung der Bundesminister für Gesundheit und Konsumentenschutz zuständig.
-________________________
-*) Im EU-Beitrittsvertrag, BGBl. Nr. 45/1995, wurde die Beibehaltung höherer Standards zu dieser Bestimmung vereinbart (betr. Abs. 7, Legaleinstufung von 50 angegebenen Stoffen).
+(4) Ergibt sich aus Tatsachen oder Umständen im Sinne des § 19 Abs. 2, daß ein Stoff oder eine Zubereitung eine dem für die Einstufung Verantwortlichen (§ 27) bisher unbekannte oder schwerwiegendere als bisher bekannte gefährliche Eigenschaft (§ 3 Abs. 1) besitzt, so hat der für die Einstufung Verantwortliche (§ 27) den Stoff oder die Zubereitung entsprechend diesen Erkenntnissen einzustufen und darüber unter Angabe der die Einstufung auslösenden Tatsachen und Umstände dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unverzüglich eine schriftliche Mitteilung zu erstatten.
+(5) Ist die Einstufung des betreffenden Stoffes oder der betreffenden Zubereitung bereits durch Verordnung gemäß Abs. 7 (Stoffliste) oder gemäß § 36 (Giftliste) vorgegeben, so kann bei Vorliegen der in Abs. 4 erster Satz genannten Voraussetzungen eine von der Stoffliste abweichende Einstufung auf freiwilliger Basis vorgenommen werden. Auf Grund eines Bescheides gemäß § 18 ist selbst eine von der Stoffliste abweichende Einstufung verbindlich vorzunehmen. Die Verpflichtung zur Bekanntgabe der Tatsachen und Umstände, die auf eine bisher unbekannte oder auf eine schwerwiegendere als die bisher angenommene Gefährlichkeit hinweisen, an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft besteht in jedem Fall.
+(6) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nähere Vorschriften über die Einstufung nach den Absätzen 1 bis 3, insbesondere hinsichtlich der zur Einstufung heranzuziehenden Prüfungen, zu erlassen. In dieser Verordnung ist zum Zweck der Einstufung von Zubereitungen ein Berechnungsverfahren zu verankern, das eine Einstufung auf der Grundlage der Eigenschaften der in der Zubereitung enthaltenen Stoffe zuläßt. Bei der Erlassung dieser Verordnung hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf den Stand der Wissenschaften, auf den Stand der Technik (§ 2 Abs. 15), auf einschlägige Regelungen der EU, auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen sowie auf die weitestmögliche Hintanhaltung von Tierversuchen Bedacht zu nehmen.
+(7) Sofern Stoffe im In- oder Ausland gemäß den Vorschriften dieses Bundesgesetzes oder gemäß den einschlägigen Regelungen der EU bereits eingestuft worden sind, ist die Einstufung dieser Stoffe vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in Form einer Stoffliste mit Verordnung kundzumachen. Für diese Stoffe kann auch festgelegt werden, ab welcher Konzentrationsgrenze sie als Bestandteil einer Zubereitung eine bestimmte Einstufung dieser Zubereitung auslösen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12141689","since":"1997-03-01"} -->
@@ -362,7 +363,7 @@ ________________________
 (3) Der für die Einstufung Verantwortliche kann seiner Pflicht nach Abs. 1 auch nachkommen, indem er dafür Sorge trägt, daß die vom Überwachungsorgan verlangten Daten der Überwachungsbehörde binnen 14 Tagen von einem Dritten bekanntgegeben werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12141690","since":"1997-03-01"} -->
+<!-- {"label":"§ 23","id":"NOR40055346","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Verpackungspflicht**
 § 23. (1) Gefährliche Stoffe und gefährliche Zubereitungen dürfen nur in Verkehr gesetzt werden, wenn ihre Verpackung derart beschaffen ist, daß sie bei ihrer bestimmungsgemäßen oder bei einer vorhersehbaren Verwendung keine Gefahr für das Leben oder die Gesundheit von Menschen oder für die Umwelt herbeiführen können. Verpackungen müssen insbesondere folgenden Anforderungen entsprechen:
@@ -373,51 +374,47 @@ ________________________
 - 5. Behälter, die im Einzelhandel für jedermann erhältlich sind, dürfen weder eine Form oder graphische Dekoration aufweisen, die die aktive Neugier von Kindern wecken oder fördern oder beim Verbraucher zu Verwechslungen führen können, noch dürfen sie Aufmachungen oder Bezeichnungen aufweisen, die für Lebensmittel, Futtermittel oder Arzneimittel verwendet werden;
 - 6. Behälter, die im Einzelhandel für jedermann erhältlich sind und „sehr giftige“, „giftige“, „ätzende“ oder sonstige, in einer Verordnung gemäß Abs. 2 bezeichnete Stoffe oder Zubereitungen enthalten, müssen mit kindersicheren Verschlüssen versehen sein;
 - 7. Behälter, die im Einzelhandel für jedermann erhältlich sind und „sehr giftige“, „giftige“, „ätzende“, „mindergiftige“, „hochentzündliche“, „leichtentzündliche“ oder in einer Verordnung gemäß Abs. 2 bezeichnete Stoffe oder Zubereitungen enthalten, müssen mit tastbaren Gefahrenhinweisen versehen sein.
-(2) Der Bundesminister für Umwelt, Jugend und Familie hat durch Verordnung nähere Vorschriften über die Verpackung im Sinne des Abs. 1 zu erlassen. In dieser Verordnung können auch Ausnahmen oder Abweichungen von den Verpackungspflichten vorgesehen werden, soweit dadurch, insbesondere im Hinblick auf die geringe Menge der in Verkehr gesetzten Stoffe und Zubereitungen, eine Gefährdung des Lebens oder der Gesundheit von Menschen oder der Umwelt nicht zu erwarten ist. Bei der Erlassung dieser Verordnung hat der Bundesminister für Umwelt, Jugend und Familie auf einschlägige Regelungen der EU sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen Bedacht zu nehmen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nähere Vorschriften über die Verpackung im Sinne des Abs. 1 zu erlassen. In dieser Verordnung können auch Ausnahmen oder Abweichungen von den Verpackungspflichten vorgesehen werden, soweit dadurch, insbesondere im Hinblick auf die geringe Menge der in Verkehr gesetzten Stoffe und Zubereitungen, eine Gefährdung des Lebens oder der Gesundheit von Menschen oder der Umwelt nicht zu erwarten ist. Bei der Erlassung dieser Verordnung hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf einschlägige Regelungen der EU sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen Bedacht zu nehmen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12141691","since":"1997-03-01"} -->
+<!-- {"label":"§ 24","id":"NOR40055347","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-**Kennzeichnungspflicht *)**
-§ 24. (1) Gefährliche Stoffe und gefährliche Zubereitungen dürfen nur in Verkehr gesetzt werden, wenn sie entsprechend ihren Eigenschaften gemäß § 3 Abs. 1 gekennzeichnet sind. Die Kennzeichnung ist deutlich sicht- und lesbar und dauerhaft auf jeder Verpackung anzubringen. Sie muß in deutscher Sprache abgefaßt, allgemein verständlich sein und zumindest folgende Angaben enthalten:
+**Kennzeichnungspflicht**
+§ 24. (1) Gefährliche Stoffe und gefährliche Zubereitungen dürfen nur in Verkehr gesetzt werden, wenn sie entsprechend ihren Eigenschaften gemäß § 3 Abs. 1 gekennzeichnet sind. Die Kennzeichnung ist deutlich sicht- und lesbar und dauerhaft auf jeder Verpackung anzubringen. Sie muß unbeschadet der Verordnung (EG) Nr. 304/2003 in deutscher Sprache abgefaßt, allgemein verständlich sein und zumindest folgende Angaben enthalten:
 - 1. Name eines gefährlichen Stoffes oder, nach Maßgabe einer Verordnung gemäß Abs. 6, der in einer Zubereitung enthaltenen gefährlichen Stoffe; für Zubereitungen überdies den Handelsnamen oder die sonstige Bezeichnung der Zubereitung;
 - 2. Name (Firma), Anschrift und Telefonnummer eines in einem EWR-Vertragsstaat niedergelassenen Verantwortlichen, der den Stoff oder die Zubereitung erstmalig oder erneut in Verkehr setzt;
 - 3. Gefahrensymbole und die Bezeichnung der beim Umgang mit dem Stoff oder der Zubereitung auftretenden Gefahren;
 - 4. Standardaufschriften, die auf die besonderen Gefahren hinweisen, die sich aus diesen gefährlichen Eigenschaften herleiten;
 - 5. Standardaufschriften, die auf die Sicherheitsratschläge in bezug auf die Verwendung des Stoffes oder der Zubereitung hinweisen;
-- 6. Hinweise auf Gegenmaßnahmen im Unglücksfall;
-- 7. Hinweise zur schadlosen Beseitigung;
-- 8. für Stoffe die ihnen gegebenenfalls zugeordnete EG-Nummer, die sich aus dem ELINCS oder EINECS (Artikel 21 Abs. 1 und 2 der Richtlinie 67/548/EWG in der Fassung der Richtlinie 92/32/EWG, ABl. Nr. L 154/1 vom 5. Juni 1992) ergibt;
-- 9. für Stoffe, die in Anhang I der Richtlinie 67/548/EWG, ABl. Nr. 196, angeführt sind, nach Maßgabe einer Verordnung gemäß Abs. 6 den Vermerk „EG-Kennzeichnung“;
-- 10. für Zubereitungen, die für jedermann im Einzelhandel erhältlich sind, die Nennmenge (Nennmasse oder Nennvolumen).
-(2) Die Angaben gemäß Abs. 1 Z 5 bis 10 sind der Verpackung in Form eines Beipacktextes beizufügen, wenn ihre Anbringung auf der Verpackung nicht möglich ist. In diesen Fällen ist auf der Verpackung ein deutlicher Hinweis auf den Beipacktext anzubringen.
-(3) Sofern der Hersteller oder Vertreiber die gefährlichen Eigenschaften eines Stoffes, der auf Grund des § 8, des § 9 Abs. 1 Z 2, Abs. 2 und 3 oder des § 10 keiner oder keiner vollständigen Anmeldung bedarf, nicht hinreichend im Sinne des § 19 Abs. 2 kennt, ist dieser Stoff mit dem Hinweis „Achtung - nicht vollständig geprüfter Stoff“ zu kennzeichnen. Zubereitungen, die mehr als 1% eines solchen Stoffes enthalten, sind mit dem Hinweis „Achtung - Zubereitung enthält einen nicht vollständig geprüften Stoff“ zu kennzeichnen.
+- 6. für Stoffe die ihnen gegebenenfalls zugeordnete EG-Nummer, die sich aus dem ELINCS oder EINECS (Artikel 21 Abs. 1 und 2 der Richtlinie 67/548/EWG in der Fassung der Richtlinie 92/32/EWG, ABl. Nr. L 154/1 vom 5. Juni 1992) ergibt;
+- 7. für Stoffe, die in Anhang I der Richtlinie 67/548/EWG, ABl. Nr. 196, angeführt sind, nach Maßgabe einer Verordnung gemäß Abs. 6 den Vermerk „EG-Kennzeichnung“;
+- 8. für Zubereitungen, die für jedermann im Einzelhandel erhältlich sind, die Nennmenge (Nennmasse oder Nennvolumen).
+(2) Die Angaben gemäß Abs. 1 Z 5 bis 8 sind der Verpackung in Form eines Beipacktextes beizufügen, wenn ihre Anbringung auf der Verpackung nicht möglich ist. In diesen Fällen ist auf der Verpackung ein deutlicher Hinweis auf den Beipacktext anzubringen.
+(3) Sofern der Hersteller oder Vertreiber die gefährlichen Eigenschaften eines Stoffes, der auf Grund des § 8, des § 9 Abs. 1 Z 2, Abs. 2 und 3 oder des § 10 keiner oder keiner vollständigen Anmeldung bedarf, nicht hinreichend im Sinne des § 19 Abs. 2 kennt, ist dieser Stoff mit dem Hinweis „Achtung - nicht vollständig geprüfter Stoff“ zu kennzeichnen. Zubereitungen, die 1% oder mehr eines solchen Stoffes enthalten, sind mit dem Hinweis „Achtung - Zubereitung enthält einen nicht vollständig geprüften Stoff“ zu kennzeichnen.
 (4) Die Verpackung, der Beipacktext und die Kennzeichnung von gefährlichen Stoffen oder gefährlichen Zubereitungen dürfen keine Angaben oder Aufmachungen aufweisen, die den Eindruck der Ungefährlichkeit dieser Stoffe oder Zubereitungen erwecken; insbesondere dürfen sie keine Angaben wie „nicht giftig“ oder „nicht gesundheitsschädlich“ aufweisen.
-(5) Von der Kennzeichnungspflicht ausgenommen sind jene Mengen gefährlicher Stoffe und gefährlicher Zubereitungen, die zur Ausfuhr bestimmt sind und nach den Vorschriften des Importlandes gekennzeichnet sind, wenn diese Vorschriften zumindest die Anbringung einer Kennzeichnung vorsehen, die den in Abs. 1 Z 1 bis 4 angeführten Kennzeichnungselementen gleichwertig ist. Gelten im Importland keine derartigen Kennzeichnungsvorschriften, so sind die zur Ausfuhr bestimmten Mengen gefährlicher Stoffe und gefährlicher Zubereitungen auf der Außenverpackung mit den obgenannten Kennzeichnungselementen, im übrigen zumindest mit Gefahrensymbol und Gefahrenbezeichnung sowie dem Namen oder Handelsnamen des Stoffes oder der Zubereitung - in der jeweiligen Landessprache oder in englischer Sprache - zu kennzeichnen. Die Gefahrensymbole und Gefahrenbezeichnungen dürfen auch durch eine entsprechende Kennzeichnung gemäß den verkehrsrechtlichen Vorschriften über die Beförderung gefährlicher Güter ersetzt werden.
-(6) Der Bundesminister für Umwelt, Jugend und Familie hat, soweit dies zum Schutz des Lebens und der Gesundheit von Menschen und der Umwelt erforderlich ist, unter Bedachtnahme auf einschlägige Regelungen der EU sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen durch Verordnung nähere Vorschriften im Sinne der Abs. 1 bis 5 zu erlassen. In dieser Verordnung können insbesondere im Hinblick auf geringe in Verkehr gesetzte Mengen Ausnahmen von der Pflicht zur Kennzeichnung vorgesehen werden, soweit dadurch eine Gefährdung des Lebens oder der Gesundheit von Menschen oder der Umwelt nicht zu erwarten ist.
-(7) Der Bundesminister für Umwelt, Jugend und Familie hat in einer Verordnung gemäß Abs. 6 sowie unter den dort genannten Voraussetzungen und Bedachtnahmen ferner anzuordnen, daß bestimmte Stoffe oder Zubereitungen nur mit einer gesondert festzulegenden Kennzeichnung in Verkehr gesetzt werden dürfen, wenn
+(5) Zur Verbringung in andere Mitgliedstaaten bestimmte gefährliche Stoffe und Zubereitungen dürfen gemäß den Kennzeichnungsvorschriften des Staates, für den sie bestimmt sind, gekennzeichnet werden. Diese Stoffe und Zubereitungen sind bei der Lagerung, Aufbewahrung oder beim Vorrätighalten mit einem deutlich sichtbaren und zuordenbaren Hinweis zu versehen, dass sie nicht zur Abgabe im Inland bestimmt sind.
+(6) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat, soweit dies zum Schutz des Lebens und der Gesundheit von Menschen und der Umwelt erforderlich ist, unter Bedachtnahme auf einschlägige Regelungen der EU sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen durch Verordnung nähere Vorschriften im Sinne der Abs. 1 bis 5 zu erlassen. In dieser Verordnung können insbesondere im Hinblick auf geringe in Verkehr gesetzte Mengen Ausnahmen von der Pflicht zur Kennzeichnung vorgesehen werden, soweit dadurch eine Gefährdung des Lebens oder der Gesundheit von Menschen oder der Umwelt nicht zu erwarten ist.
+(7) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat in einer Verordnung gemäß Abs. 6 sowie unter den dort genannten Voraussetzungen und Bedachtnahmen ferner anzuordnen, daß bestimmte Stoffe oder Zubereitungen nur mit einer gesondert festzulegenden Kennzeichnung in Verkehr gesetzt werden dürfen, wenn
 - 1. die Zubereitungen wegen der in ihnen enthaltenen, wenn auch nicht zu einer Einstufung führenden gefährlichen Stoffe oder
 - 2. die Stoffe oder Zubereitungen wegen einer nicht in § 3 Abs. 1 genannten Eigenschaft beim Inverkehrsetzen oder bei einer vorhersehbaren Verwendung oder Behandlung als Abfall
 eine Gefahr für das Leben oder die Gesundheit von Menschen oder die Umwelt herbeiführen können.
-________________________
-*) Im EU-Beitrittsvertrag, BGBl. Nr. 45/1995, wurde die Beibehaltung höherer Standards zu dieser Bestimmung vereinbart (Abs. 1 Z 1, Angabe von Inhaltsstoffen, sowie die Z 6 und 7).
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12141692","since":"1997-03-01"} -->
+<!-- {"label":"§ 25","id":"NOR40055348","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Sicherheitsdatenblatt**
 § 25. (1) Jeder Hersteller, Importeur und Vertreiber, der einen gefährlichen Stoff oder eine gefährliche Zubereitung an eine natürliche oder juristische Person oder an eine Personengemeinschaft (Empfänger) übergibt, hat spätestens gleichzeitig mit der erstmaligen Lieferung an den Empfänger diesem ein Sicherheitsdatenblatt kostenlos zu übermitteln. Es kann als Schreiben oder elektronisch übermittelt werden. Führen neue Informationen im Zusammenhang mit der Sicherheit, dem Gesundheitsschutz oder dem Umweltschutz zu einer Überarbeitung des Sicherheitsdatenblattes, so ist es mit der Angabe „Überarbeitet am ... (Datum)“ zu versehen und allen Empfängern, die den Stoff oder die Zubereitung in den letzten zwölf Monaten erhalten haben, ohne unnötigen Aufschub erneut auszufolgen.
 (2) Handelt es sich um gefährliche Stoffe und gefährliche Zubereitungen, die im Einzelhandel für jedermann erhältlich und mit ausreichenden Informationen versehen sind, sodaß die Empfänger die erforderlichen Sicherheitsmaßnahmen zum Schutz der Gesundheit und der Umwelt auch ohne Sicherheitsdatenblatt ergreifen können, so besteht die Verpflichtung zur Übermittlung eines Sicherheitsdatenblattes gemäß Abs. 1 nur dann, wenn der Empfänger
 - 1. den betreffenden Stoff oder die betreffende Zubereitung berufsmäßig in Verkehr setzt oder verwendet (dies ist über den gewerblichen Bereich hinaus insbesondere auch im Bereich von Universitäten, Schulen, Krankenanstalten oder im Bereich der militärischen Landesverteidigung der Fall) und
 - 2. die Übermittlung eines Sicherheitsdatenblattes ausdrücklich verlangt.
-(3) Auf Verlangen ist das Sicherheitsdatenblatt ferner den mit der Überwachung dieses Bundesgesetzes betrauten Organen und Behörden, ferner dem Bundesminister für Arbeit und Soziales sowie dem Bundesminister für Wissenschaft, Verkehr und Kunst kostenlos zu übermitteln.
+(3) Auf Verlangen ist das Sicherheitsdatenblatt ferner den mit der Überwachung dieses Bundesgesetzes betrauten Organen und Behörden, ferner dem Bundesminister für Wirtschaft und Arbeit sowie dem Bundesminister für Verkehr, Innovation und Technologie kostenlos zu übermitteln.
 (4) Das Sicherheitsdatenblatt muß in deutscher Sprache abgefaßt sein. Es muß dem berufsmäßigen Verwender und Vertreiber ermöglichen, die notwendigen Maßnahmen für den Gesundheitsschutz, die Sicherheit am Arbeitsplatz und den Umweltschutz zu ergreifen. Das Sicherheitsdatenblatt muß das Datum seiner Erstellung sowie die Bezeichnung des für das Inverkehrsetzen Verantwortlichen aufweisen und hat alle Angaben über den Stoff oder die Zubereitung zu enthalten, die zur Beurteilung sowie zur Abwehr der bei der Herstellung, dem Inverkehrsetzen, dem Transport, der Verwendung und der Abfallbehandlung möglicherweise auftretenden Gefahren erforderlich sind; im Sicherheitsdatenblatt muß weiters auf die in Österreich geltenden Rechtsvorschriften hingewiesen werden, die dem Schutz der Gesundheit, der Umwelt oder dem Schutz der Arbeitnehmer vor gefährlichen Stoffen und Zubereitungen dienen.
-(5) Der Bundesminister für Umwelt, Jugend und Familie hat, soweit dies zur Einheitlichkeit der vorgeschriebenen Sicherheitsdatenblätter oder zur Sicherheit im Umgang mit Chemikalien erforderlich ist, unter Bedachtnahme auf einschlägige Regelungen der EU durch Verordnung nähere Vorschriften über Form und Inhalt des Sicherheitsdatenblattes zu erlassen. In dieser Verordnung können unter den in § 24 Abs. 6 und 7 angeführten Determinanten und Voraussetzungen auch Ausnahmen oder eine erweiterte Pflicht zur Ausfolgung eines Sicherheitsdatenblattes oder vergleichbarer Informationen vorgesehen werden.
+(5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat, soweit dies zur Einheitlichkeit der vorgeschriebenen Sicherheitsdatenblätter oder zur Sicherheit im Umgang mit Chemikalien erforderlich ist, unter Bedachtnahme auf einschlägige Regelungen der EU durch Verordnung nähere Vorschriften über Form und Inhalt des Sicherheitsdatenblattes zu erlassen. In dieser Verordnung können unter den in § 24 Abs. 6 und 7 angeführten Determinanten und Voraussetzungen auch Ausnahmen oder eine erweiterte Pflicht zur Ausfolgung eines Sicherheitsdatenblattes oder vergleichbarer Informationen vorgesehen werden.
 (6) Geschäfts- oder Betriebsinhaber sowie ihre Stellvertreter und Beauftragten haben Sicherheitsdatenblätter, zu deren Ausfolgung sie verpflichtet oder die ihnen ausgefolgt worden sind, so aufzubewahren, daß die gemäß §§ 58 oder 60 zur Überwachung befugten Organe und die Arbeitnehmer, bei denen eine Exposition gegenüber den betreffenden Stoffen und Zubereitungen oder ihren Bestandteilen oder Reaktionsprodukten eintreten kann, jederzeit Einsicht nehmen können.
 (7) Soweit nicht das ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994, anzuwenden ist, haben Verwender und Vertreiber von gefährlichen Stoffen und Zubereitungen, sofern sie Arbeitnehmer beschäftigen, zumindest die notwendigen Maßnahmen hinsichtlich des Gesundheits- und Umweltschutzes am Arbeitsplatz zu ergreifen, die sich aus den Sicherheitsdatenblättern entnehmen lassen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12141693","since":"1997-03-01"} -->
+<!-- {"label":"§ 26","id":"NOR40055349","since":"2004-08-03"} -->
 
 **Verpackung und Kennzeichnung für Fertigwaren**
 § 26. Der Bundesminister für Umwelt, Jugend und Familie hat durch Verordnung Vorschriften im Sinne der §§ 23 und 24 über die Verpackung und Kennzeichnung für gefährliche Fertigwaren zu erlassen, soweit dies zur Vermeidung von Gefahren, die durch die Verwendung oder die Abfallbehandlung gefährlicher Fertigwaren für das Leben oder die Gesundheit von Menschen oder die Umwelt entstehen können, erforderlich ist und soweit diesen Erfordernissen nicht durch entsprechende Kennzeichnungsvorschriften auf Grund des § 32 des Bundesgesetzes gegen den unlauteren Wettbewerb 1984, BGBl. Nr. 448, entsprochen ist.
@@ -522,7 +519,7 @@ ________________________
 - 2. gesundheitsschädlich (mindergiftig) sind.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12141703","since":"1997-03-01"} -->
+<!-- {"label":"§ 36","id":"NOR40055392","since":"2004-08-03"} -->
 
 **Giftliste**
 § 36. (1) Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung sehr giftige und giftige Stoffe in einer Giftliste zu bezeichnen. Gesundheitsschädliche (mindergiftige) Stoffe können in einem Anhang zur Giftliste gesondert kundgemacht werden.
@@ -530,30 +527,28 @@ ________________________
 (3) Der Bundesminister für Gesundheit und Konsumentenschutz hat die erforderlichen Ergänzungen und Änderungen der Giftliste einmal jährlich durch Verordnung vorzunehmen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12141704","since":"1997-03-01"} -->
+<!-- {"label":"§ 37","id":"NOR40055393","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-**Meldepflichten für Gifte und für bestimmte gefährliche Zubereitungen *)**
-§ 37. (1) Wer einen sehr giftigen oder giftigen Stoff, der im Europäischen Altstoffverzeichnis (EINECS), ABl. EG Nr. C 146 vom 15. Juni 1990, aber nicht in der Giftliste (§ 36) enthalten ist, herstellt oder erstmalig im Bundesgebiet in Verkehr setzt, hat diesen Stoff vor seinem beabsichtigten Inverkehrsetzen dem Bundesminister für Gesundheit und Konsumentenschutz schriftlich zu melden. Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über Inhalt und Umfang der Meldungen zu erlassen.
-(2) Wer Zubereitungen, die gefährlich im Sinne des § 3 Abs. 1 Z 6, 7 oder 9, im Einzelhandel erhältlich und nicht registrierungspflichtig nach § 30 sind, herstellt oder erstmalig im Bundesgebiet in Verkehr setzt, hat diese Zubereitungen dem Bundesminister für Gesundheit und Konsumentenschutz oder einer gemäß § 39 Abs. 1 herangezogenen Einrichtung oder fachkundigen Person schriftlich zu melden. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes im Einzelhandel erhältliche ätzende Zubereitungen (§ 3 Abs. 1 Z 9) sind bis spätestens neun Monate nach Inkrafttreten dieses Bundesgesetzes dem Bundesminister für Gesundheit und Konsumentenschutz oder einer gemäß § 39 Abs. 1 herangezogenen Einrichtung oder fachkundigen Person schriftlich zu melden, soweit sie nicht schon gemäß § 30 Abs. 4 gemeldet wurden. Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über Art, Inhalt, Umfang und Form der Meldungen zu erlassen, soweit dies zum Zwecke der Ermittlung und Hintanhaltung von Gefahren für das Leben und die Gesundheit von Menschen erforderlich ist. Die Meldepflicht gilt nicht für Pflanzenschutzmittel, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz, BGBl. Nr. 476/1990, zulässig ist.
-______________________
-*) Im EU-Beitrittsvertrag, BGBl. Nr. 45/1995, wurde die Beibehaltung höherer Standards zu dieser Bestimmung vereinbart (betr. Abs. 1: besonderes Registrierungsverfahren für Gifte).
+**Meldepflichten für Gifte und für bestimmte gefährliche Zubereitungen**
+§ 37. (1) Wer einen sehr giftigen oder giftigen Stoff, der im Europäischen Altstoffverzeichnis (EINECS), ABl. Nr. C 146 vom 15.6.1990, aber nicht in der Giftliste (§ 36) enthalten ist, herstellt oder erstmalig im Bundesgebiet in Verkehr setzt, hat diesen Stoff dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bis längstens zwei Wochen nach dem erstmaligen In-Verkehr-Setzen schriftlich zu melden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nähere Bestimmungen über Inhalt und Umfang der Meldung zu erlassen.”
+(2) Wer Zubereitungen, die gefährlich im Sinne des § 3 Abs. 1 Z 6, 7 oder 9 und im Einzelhandel erhältlich sind, herstellt oder erstmalig im Bundesgebiet in Verkehr setzt, hat diese Zubereitungen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder einer gemäß § 39 Abs. 1 herangezogenen Einrichtung oder fachkundigen Person schriftlich zu melden. Zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes im Einzelhandel erhältliche ätzende Zubereitungen (§ 3 Abs. 1 Z 9) sind bis spätestens neun Monate nach In-Kraft-Treten dieses Bundesgesetzes dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder einer gemäß § 39 Abs. 1 herangezogenen Einrichtung oder fachkundigen Person schriftlich zu melden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nähere Bestimmungen über Art, Inhalt, Umfang und Form der Meldungen zu erlassen, soweit dies zum Zwecke der Ermittlung und Hintanhaltung von Gefahren für das Leben und die Gesundheit von Menschen erforderlich ist. Die Meldepflicht gilt nicht für Pflanzenschutzmittel, deren In-Verkehr-Bringen nach dem Pflanzenschutzmittelgesetz 1997 zulässig ist.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12141705","since":"1997-03-01"} -->
+<!-- {"label":"§ 38","id":"NOR40055394","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Mitteilungspflicht für Krankheitsfälle**
-§ 38. Der Bundesminister für Gesundheit und Konsumentenschutz kann durch Verordnung Ärzte, die zur Behandlung oder zur Beurteilung der Folgen einer Erkrankung hinzugezogen werden, bei der zumindest der begründete Verdacht besteht, daß sie durch Stoffe oder Zubereitungen verursacht worden ist, verpflichten, diese Krankheitsfälle schriftlich mitzuteilen. In der Verordnung sind Art, Inhalt, Umfang und Form der Mitteilungen näher zu bestimmen.
+§ 38. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung Ärzte, die zur Behandlung oder zur Beurteilung der Folgen einer Erkrankung hinzugezogen werden, bei der zumindest der begründete Verdacht besteht, daß sie durch Stoffe oder Zubereitungen verursacht worden ist, verpflichten, diese Krankheitsfälle schriftlich mitzuteilen. In der Verordnung sind Art, Inhalt, Umfang und Form der Mitteilungen näher zu bestimmen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12141706","since":"1997-03-01"} -->
+<!-- {"label":"§ 39","id":"NOR40055395","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Datenverwertung**
-§ 39. (1) Der Bundesminister für Gesundheit und Konsumentenschutz hat die von Meldepflichtigen gemäß § 37 Abs. 2 und die auf Grund einer Verordnung gemäß § 38 von Ärzten übermittelten Daten automationsunterstützt zu erfassen und zu bewerten. Er kann hiefür auch geeignete Einrichtungen oder fachkundige Personen, insbesondere die Vergiftungszentrale, als Sachverständige heranziehen.
-(2) Soweit dies zur toxikologischen Bewertung der auf Grund einer Verordnung gemäß § 38 von Ärzten als Ursache von Krankheitsfällen angegebenen Stoffe und Zubereitungen erforderlich ist, haben die für das Inverkehrsetzen Verantwortlichen dem Bundesminister für Gesundheit und Konsumentenschutz auf Verlangen die hiefür maßgeblichen Daten, insbesondere über die Identität, Zusammensetzung und Kennzeichnung bekanntzugeben. Dies gilt nicht für Stoffe oder Zubereitungen, die bereits gemäß § 37 Abs. 1 oder 2 gemeldet worden sind und für Pflanzenschutzmittel, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz, BGBl. Nr. 476/1990, zulässig ist.
-(3) Beim Bundesminister für Gesundheit und Konsumentenschutz oder bei einer gemäß Abs. 1 herangezogenen Einrichtung oder fachkundigen Person ist auf der Grundlage der Meldungen gemäß § 37 Abs. 2 sowie der gemäß einer Verordnung nach § 38 von Ärzten übermittelten Meldungen und Mitteilungen eine Datenbank für in- und ausländische Giftinformationszentren einzurichten.
+§ 39. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die von Meldepflichtigen gemäß § 37 Abs. 2 und die auf Grund einer Verordnung gemäß § 38 von Ärzten übermittelten Daten automationsunterstützt zu erfassen und zu bewerten. Er kann hiefür auch geeignete Einrichtungen oder fachkundige Personen, insbesondere die Vergiftungszentrale, als Sachverständige heranziehen.
+(2) Soweit dies zur toxikologischen Bewertung der auf Grund einer Verordnung gemäß § 38 von Ärzten als Ursache von Krankheitsfällen angegebenen Stoffe und Zubereitungen erforderlich ist, haben die für das Inverkehrsetzen Verantwortlichen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf Verlangen die hiefür maßgeblichen Daten, insbesondere über die Identität, Zusammensetzung und Kennzeichnung bekanntzugeben. Dies gilt nicht für Stoffe oder Zubereitungen, die bereits gemäß § 37 Abs. 1 oder 2 gemeldet worden sind und für Pflanzenschutzmittel, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz 1997, zulässig ist.
+(3) Beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder bei einer gemäß Abs. 1 herangezogenen Einrichtung oder fachkundigen Person ist auf der Grundlage der Meldungen gemäß § 37 Abs. 2 sowie der gemäß einer Verordnung nach § 38 von Ärzten übermittelten Meldungen und Mitteilungen eine Datenbank für in- und ausländische Giftinformationszentren einzurichten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12141707","since":"1997-03-01"} -->
+<!-- {"label":"§ 40","id":"NOR40055397","since":"2004-08-03"} -->
 
 **Inverkehrsetzen von Giften *)**
 § 40. (1) Sehr giftige und giftige Stoffe dürfen unbeschadet des Abs. 4 und 5 im Bundesgebiet nur in Verkehr gesetzt werden, wenn sie in der Giftliste bezeichnet sind und andere Vorschriften dieses Bundesgesetzes oder darauf beruhende Verwaltungsakte dem Inverkehrsetzen nicht entgegenstehen.
@@ -565,28 +560,28 @@ ______________________
 *) Im EU-Beitrittsvertrag, BGBl. Nr. 45/1995, wurde die Beibehaltung höherer Standards zu dieser Bestimmung vereinbart (besonderes Registrierungsverfahren für Gifte)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12141708","since":"1997-03-01"} -->
+<!-- {"label":"§ 41","id":"NOR40055398","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Abgabe und Erwerb von Giften**
 § 41. (1) Wer Gifte gemäß § 35 Z 1 abgibt oder erwirbt, muß hiezu berechtigt sein.
 (2) Zum Erwerb und zur Abgabe von Giften im Sinne des Abs. 1 sind berechtigt:
-- 1. zur Ausübung von bewilligungspflichtigen gebundenen Gewerben gemäß den §§ 213, 215 oder 216 der Gewerbeordnung 1994, BGBl. Nr. 194, oder zur Ausübung von Konzessionen gemäß §§ 220 bis 223 der Gewerbeordnung 1973 berechtigte Gewerbetreibende im Umfang ihrer jeweiligen Bewilligung oder Konzession,
+- 1. zur Ausübung von reglementierten Gewerben gemäß § 104 oder § 116 der Gewerbeordnung 1994, BGBl. Nr. 194, berechtigte Gewerbetreibende im Umfang ihrer jeweiligen Berechtigung und
 - 2. Apotheken.
 (3) Zum Erwerb sind weiters berechtigt:
 - 1. Inhaber einer Giftbezugsbewilligung gemäß § 42,
 - 2. gegen Vorlage einer Bestätigung, daß sie die Gifte zur Erfüllung der ihnen übertragenen Aufgaben benötigen,
-  - a) Universitäten und Universitätsinstitute,
+  - a) Universitäten,
   - b) wissenschaftlich tätige Anstalten und Laboratorien der Gebietskörperschaften,
   - c) gesetzlich autorisierte wissenschaftliche Einrichtungen, die der Aufsicht einer Gebietskörperschaft unterliegen,
   - d) Anstalten der Gebietskörperschaften, die der Gewässerreinhaltung und Abwasserbeseitigung dienen, sowie von Gebietskörperschaften hiezu errichtete Zweckverbände und
   - e) öffentliche Schulen und Privatschulen mit Öffentlichkeitsrecht,
 - 3. Ärzte, Tierärzte oder Dentisten, soweit sie diese Gifte in Erfüllung ihrer Aufgaben benötigen,
-- 4. Bewilligungspflichtige chemische Laboratorien gemäß § 212 der Gewerbeordnung 1994, sofern sie diese Gifte in Erfüllung ihrer Aufgaben benötigen,
-- 5. zur Ausübung des Handwerks der Schädlingsbekämpfer (§ 94 Z 73 der Gewerbeordnung 1994, BGBl. Nr. 194) befugte Gewerbetreibende, soweit sie diese Gifte zur Erfüllung ihrer Aufgaben benötigen.
+- 4. Chemische Laboratorien gemäß § 103 der Gewerbeordnung 1994, sofern sie diese Gifte in Erfüllung ihrer Aufgaben benötigen,
+- 5. zur Ausübung des Handwerks der Schädlingsbekämpfer (§ 128 der Gewerbeordnung 1994) befugte Gewerbetreibende, soweit sie diese Gifte zur Erfüllung ihrer Aufgaben benötigen.
 (4) Bestätigungen gemäß Abs. 3 Z 2 lit. a sind vom Rektor oder einer von diesem ermächtigten Person, Bestätigungen gemäß Abs. 3 Z 2 lit. b bis e von der zuständigen Aufsichtsbehörde auszustellen. Eine Abschrift der Bestätigung ist der Bezirksverwaltungsbehörde zu übermitteln.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12141709","since":"1997-03-01"} -->
+<!-- {"label":"§ 42","id":"NOR40055399","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Giftbezugsbewilligung**
 § 42. (1) Die Giftbezugsbewilligung ist
@@ -608,20 +603,20 @@ ______________________
 (5) Der Antragsteller ist als sachkundig anzusehen, wenn er nachweislich
 - 1. über die im Hinblick auf den sachgerechten und sicheren Umgang mit Giften erforderlichen Kenntnisse und
 - 2. über die notwendigen Kenntnisse von Maßnahmen der Ersten Hilfe verfügt.
-Für die Verwendung von Giften in der Landwirtschaft gilt der in einem Ausführungsgesetz zu § 49 geregelte Sachkundenachweis auch als Nachweis der gemäß Z 1 erforderlichen Kenntnisse.
-(6) Der Antragsteller ist als verläßlich anzusehen, wenn Tatsachen die Annahme rechtfertigen, daß er die Gifte nicht mißbräuchlich oder fahrlässig verwenden und mit ihnen sorgfältig umgehen wird. Nicht als verläßlich gilt jedenfalls eine Person, die wegen einer strafbaren Handlung oder Unterlassung gemäß den §§ 180 bis 183 des Strafgesetzbuches, BGBl. Nr. 60/1974, oder nach dem Suchtgiftgesetz 1951, BGBl. Nr. 243, rechtskräftig verurteilt worden ist.
+Für die Verwendung von Giften in der Landwirtschaft, einschließlich der Weinbehandlung, gilt der in einem Ausführungsgesetz zu § 49 geregelte Sachkundenachweis auch als Nachweis der gemäß Z 1 erforderlichen Kenntnisse.
+(6) Der Antragsteller ist als verläßlich anzusehen, wenn Tatsachen die Annahme rechtfertigen, daß er die Gifte nicht mißbräuchlich oder fahrlässig verwenden und mit ihnen sorgfältig umgehen wird. Nicht als verläßlich gilt jedenfalls eine Person, die wegen einer strafbaren Handlung oder Unterlassung gemäß den §§ 180 bis 183 des Strafgesetzbuches, BGBl. Nr. 60/1974, oder nach dem Suchtmittelgesetz rechtskräftig verurteilt worden ist.
 (7) Die Giftbezugsbewilligung kann mit Bedingungen und Auflagen hinsichtlich der Verwendung und Behandlung des Giftes als Abfall nach den abfallrechtlichen Vorschriften erteilt werden. Sofern dies im Hinblick auf die Art des Giftes oder seine beabsichtigte Verwendung erforderlich ist, kann bei der Erteilung einer Giftbezugslizenz auch eine bestimmte Höchstmenge des Bezuges festgelegt werden.
 (8) Die Gültigkeit eines Giftbezugsscheines erlischt nach Ablauf von drei Monaten, die Gültigkeit einer Giftbezugslizenz nach Ablauf von fünf Jahren nach dem Ausstellungstag. In begründeten Fällen kann für die Gültigkeit einer Giftbezugslizenz ein kürzerer Zeitraum festgelegt werden.
 (9) Die Bezirksverwaltungsbehörde kann von Amts wegen die Giftbezugslizenz abändern oder entziehen, wenn die Voraussetzungen für ihre Erteilung nicht mehr vorliegen oder vorgeschriebene Auflagen nicht erfüllt werden.
 (10) Die Bezirksverwaltungsbehörde hat ein Register über alle ausgestellten Giftbezugsbewilligungen und die Bestätigungen gemäß § 41 Abs. 3 Z 2 sowie ein Verzeichnis über alle im § 41 Abs. 2 Z 1 und Abs. 3 Z 4 genannten Bewilligungen, aus dem der genaue Wortlaut der Bewilligungen ersichtlich ist, zu führen.
-(11) Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über Form und Inhalt der Giftbezugsbewilligungen, der hiefür erforderlichen Anträge, der Bestätigungen gemäß § 41 Abs. 3 Z 2 und der gemäß Abs. 10 zu führenden Register zu erlassen.
+(11) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nähere Bestimmungen über Form und Inhalt der Giftbezugsbewilligungen, der hiefür erforderlichen Anträge, der Bestätigungen gemäß § 41 Abs. 3 Z 2 und der gemäß Abs. 10 zu führenden Register zu erlassen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12141710","since":"1997-03-01"} -->
+<!-- {"label":"§ 43","id":"NOR40055401","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Aufzeichnungspflicht**
-§ 43. (1) Wer Gifte gemäß § 35 Z 1 herstellt, in das Bundesgebiet verbringt oder erwirbt, hat für jedes Kalenderjahr genaue und fortlaufende Aufzeichnungen über Art, Menge, Herkunft und Verbleib der von ihm hergestellten, eingeführten, erworbenen oder abgegebenen Gifte zu führen. Die Aufzeichnungen sind sieben Jahre, gerechnet vom Tag der letzten Eintragung, aufzubewahren. Von der Aufzeichnungspflicht über den Verbleib von Giften sind Land- und Forstwirte ausgenommen, wenn es sich bei den Giften um Pflanzenschutzmittel handelt, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz, BGBl. Nr. 476/1990, zulässig ist, und diese Gifte ausschließlich im eigenen Betrieb verwendet werden. Aufzeichnungspflichten auf Grund von Landesgesetzen gemäß § 49 bleiben davon unberührt.
-(2) Der Bundesminister für Gesundheit und Konsumentenschutz kann durch Verordnung nähere Bestimmungen über Form, Inhalt und Umfang dieser Aufzeichnungen sowie über die Empfangsbestätigungen gemäß § 46 Abs. 1 erlassen.
+§ 43. (1) Wer Gifte gemäß § 35 Z 1 herstellt, in das Bundesgebiet verbringt oder erwirbt, hat für jedes Kalenderjahr genaue und fortlaufende Aufzeichnungen über Art, Menge, Herkunft und Verbleib der von ihm hergestellten, eingeführten, erworbenen oder abgegebenen Gifte zu führen. Die Aufzeichnungen sind sieben Jahre, gerechnet vom Tag der letzten Eintragung, aufzubewahren. Von der Aufzeichnungspflicht über den Verbleib von Giften sind Land- und Forstwirte ausgenommen, wenn es sich bei den Giften um Pflanzenschutzmittel handelt, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz 1997, zulässig ist, und diese Gifte ausschließlich im eigenen Betrieb verwendet werden. Aufzeichnungspflichten auf Grund von Landesgesetzen gemäß § 49 bleiben davon unberührt.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung nähere Bestimmungen über Form, Inhalt und Umfang dieser Aufzeichnungen sowie über die Empfangsbestätigungen gemäß § 46 Abs. 1 erlassen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12141711","since":"1997-03-01"} -->
@@ -633,21 +628,21 @@ Für die Verwendung von Giften in der Landwirtschaft gilt der in einem Ausführu
 (4) Die Abs. 1 und 2 gelten nicht für Apotheken.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12141712","since":"1997-03-01"} -->
+<!-- {"label":"§ 45","id":"NOR40055402","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Abgabe an Letztverbraucher**
 § 45. (1) Gifte gemäß § 35 Z 1 dürfen nur an gemäß § 41 Berechtigte und an von diesen ermächtigte Personen abgegeben werden. Gifte gemäß § 35 Z 2 dürfen auch an andere Personen abgegeben werden, es sei denn, daß der Empfänger die zum Schutz vor Mißbrauch oder fahrlässiger Verwendung erforderliche Urteilsfähigkeit offenkundig nicht besitzt.
 (2) Bei der Abgabe eines Giftes gemäß § 35 Z 2 im Einzelhandel an Letztverbraucher ist der Empfänger ausdrücklich auf die gefährlichen Eigenschaften des betreffenden Giftes und die entsprechenden Vorsichtsmaßnahmen hinzuweisen. Diese Hinweise müssen in ihrem Umfang zumindest den in der Kennzeichnung gemäß § 24 Abs. 1 Z 3 bis 5 enthaltenen Angaben entsprechen.
 (3) Die Abgabe von Giften außerhalb von Betriebsstätten, insbesondere im Versandhandel oder durch sonstige Direktvertriebsmethoden, durch Automaten sowie im Wege der Selbstbedienung ist verboten.
-(4) Der Bundesminister für Gesundheit und Konsumentenschutz kann durch Verordnung die Abgabe von Giften gemäß § 35 Z 2 im Wege der Selbstbedienung zulassen, wenn dadurch eine Gefährdung des Lebens oder der Gesundheit von Menschen nicht zu erwarten ist. In dieser Verordnung können erforderlichenfalls auch besondere Sicherheitsvorkehrungen für die Abgabe im Wege der Selbstbedienung, insbesondere die Einrichtung und Kennzeichnung gesonderter Verkaufsflächen oder Verkaufsbereiche, festgelegt werden.
+(4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung die Abgabe von Giften gemäß § 35 Z 2 im Wege der Selbstbedienung zulassen, wenn dadurch eine Gefährdung des Lebens oder der Gesundheit von Menschen nicht zu erwarten ist. In dieser Verordnung können erforderlichenfalls auch besondere Sicherheitsvorkehrungen für die Abgabe im Wege der Selbstbedienung, insbesondere die Einrichtung und Kennzeichnung gesonderter Verkaufsflächen oder Verkaufsbereiche, festgelegt werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12141713","since":"1997-03-01"} -->
+<!-- {"label":"§ 46","id":"NOR40055403","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-**Besondere Schutzmaßnahmen beim Verkehr und dem Umgang mit Giften *)**
+**Besondere Schutzmaßnahmen beim Verkehr und dem Umgang mit Giften**
 § 46. (1) Der Erwerber von Giften gemäß § 35 Z 1 darf zur Empfangnahme nur solche Personen ermächtigen, bei denen weder Mißbrauch noch fahrlässiger Umgang zu befürchten ist. Der Empfänger dieser Gifte hat dem Abgeber seine Identität nachzuweisen, die erforderliche Berechtigung im Sinne des § 41 Abs. 3 vorzulegen und den Empfang schriftlich zu bestätigen.
-(2) Gifte dürfen im Bundesgebiet nur in Behältnissen und Verpackungen in Verkehr gesetzt oder verwendet werden, die in Ansehung ihrer Form, Aufmachung und Bezeichnung keinen Anlaß zu Verwechslungen der in ihnen enthaltenen Gifte mit Arzneimitteln, Lebensmitteln, Verzehrprodukten, Futtermitteln sowie Spielwaren und sonstigen Waren des täglichen Gebrauchs geben kann. Sofern es dem Verwendungszweck nicht entgegensteht, sind Gifte, die wegen ihrer Farbe, ihres Geschmacks oder Geruchs zu Verwechslungen führen können, vor ihrer Abgabe durch geeignete Maßnahmen, wie Vergällung oder die Beigabe von Warnstoffen, so zu behandeln, daß eine Verwechslung ausgeschlossen ist.
-(3) Sofern dies zum Schutz des Lebens oder der Gesundheit von Menschen vor den besonderen Gefahren beim Verkehr und Umgang mit Giften erforderlich ist, hat der Bundesminister für Gesundheit und Konsumentenschutz mit Verordnung nähere Bestimmungen zu erlassen über
+(2) Gifte dürfen im Bundesgebiet nur in Behältnissen und Verpackungen in Verkehr gesetzt oder verwendet werden, die in Ansehung ihrer Form, Aufmachung und Bezeichnung keinen Anlaß zu Verwechslungen der in ihnen enthaltenen Gifte mit Arzneimitteln, Lebensmitteln, Nahrungsergänzungsmittel, Futtermitteln sowie Spielwaren und sonstigen Waren des täglichen Gebrauchs geben kann. Sofern es dem Verwendungszweck nicht entgegensteht, sind Gifte, die wegen ihrer Farbe, ihres Geschmacks oder Geruchs zu Verwechslungen führen können, vor ihrer Abgabe durch geeignete Maßnahmen, wie Vergällung oder die Beigabe von Warnstoffen, so zu behandeln, daß eine Verwechslung ausgeschlossen ist.
+(3) Sofern dies zum Schutz des Lebens oder der Gesundheit von Menschen vor den besonderen Gefahren beim Verkehr und Umgang mit Giften erforderlich ist, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung nähere Bestimmungen zu erlassen über
 - 1. die Kennzeichnung von Giften, erforderlichenfalls auch durch Giftbänder und eine Gebrauchsanweisung,
 - 2. den Schutz vor Verwechslungen,
 - 3. besondere Vorsichtsmaßnahmen beim Erwerb, bei der Abgabe und bei der Verwendung von Giften,
@@ -655,14 +650,12 @@ Für die Verwendung von Giften in der Landwirtschaft gilt der in einem Ausführu
 - 5. die erforderliche Sachkunde gemäß § 42 Abs. 5 und
 - 6. Maßnahmen der Ersten Hilfe oder sonstige beim Umgang mit Giften erforderliche Maßnahmen.
 In dieser Verordnung können Ausnahmen von bestimmten Schutzmaßnahmen und Erleichterungen für den Verkehr und den Umgang mit Giften gemäß § 35 Z 2 im Hinblick auf bestimmte Verwenderkreise, insbesondere in der Land- und Forstwirtschaft, festgelegt werden, sofern dadurch eine Gefährdung des Lebens oder der Gesundheit von Menschen nicht zu erwarten ist.
-____________________
-*) Im EU-Beitrittsvertrag, BGBl. Nr. 45/1995, wurde die Beibehaltung höherer Standards zu dieser Bestimmung vereinbart (betr. Abs. 3: zusätzliche Kennzeichnung für Gifte).
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12141714","since":"1997-03-01"} -->
+<!-- {"label":"§ 47","id":"NOR40055404","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Behandlung von Giften als Abfall**
-§ 47. (1) Besitzer von Giften, die diese nicht mehr verwenden wollen oder nicht mehr vorschriftsmäßig verwenden können, haben die Gifte im Sinne der für gefährliche Abfälle geltenden Bestimmungen der §§ 17 bis 20 und 28 bis 30 des Abfallwirtschaftsgesetzes, BGBl. Nr. 325/1990, schadlos zu behandeln oder behandeln zu lassen.
+§ 47. (1) Besitzer von Giften, die diese nicht mehr verwenden wollen oder nicht mehr vorschriftsmäßig verwenden können, haben die Gifte im Sinne der für gefährliche Abfälle geltenden Bestimmungen der §§ 15 ff des Abfallwirtschaftsgesetzes 2002 schadlos zu behandeln oder behandeln zu lassen.
 (2) Letztverbraucher, die Gifte von zur Abgabe Berechtigten im Einzelhandel bezogen haben, sind berechtigt, die zu beseitigenden Gifte ohne Anspruch auf Entgelt dem Abgeber zurückzugeben. Der Abgeber ist zur kostenlosen Rücknahme der Gifte einschließlich ihrer Verpackungen verpflichtet, sofern die Rückgabe der Gifte in deren Originalverpackungen ohne weitere Beigabe anderer Stoffe, Zubereitungen oder Fertigwaren erfolgt und der Letztverbraucher dem Abgeber über dessen Verlangen seine Identität nachgewiesen hat.
 
 ## § 48
@@ -682,7 +675,7 @@ ____________________
 - 4. Informationspflichten gegenüber dem Erwerber von Pflanzen oder Pflanzenerzeugnissen, die mit Giften behandelt worden sind und deshalb nicht zum Verzehr durch Menschen oder Nutztiere bestimmt sind.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12141717","since":"1997-03-01"} -->
+<!-- {"label":"§ 50","id":"NOR40055406","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **IV. Abschnitt**
 **Prüfstellen, ausländische Prüfnachweise, Datenverkehr**
@@ -690,28 +683,28 @@ ____________________
 § 50. Prüfungen im Sinne der §§ 7 und 14 müssen von Prüfstellen durchgeführt werden, die - unbeschadet der sonst für diese geltenden Rechtsvorschriften - über eine dem jeweiligen Stand der Wissenschaft und Technik entsprechenden Laborpraxis verfügen sowie den Anforderungen gemäß Z 1 bis 5 und einer Verordnung gemäß § 51 entsprechen:
 - 1. die Prüfstelle muß von einer Person geleitet werden, die die hiefür erforderliche wissenschaftliche Berufsvorbildung erlangt und eine entsprechende praktische Ausbildung absolviert hat (Prüfstellenleiter); der Prüfstellenleiter muß jedenfalls ein Universitätsstudium aus den Studienrichtungen Biologie, Chemie, Lebensmittel- und Biotechnologie, Medizin, Pharmazie, Technische Chemie oder Veterinärmedizin oder eine besondere universitäre Ausbildung auf dem Gebiet der Toxikologie erfolgreich abgeschlossen haben und eine mindestens dreijährige Tätigkeit auf den von der Prüfstelle auf den Gebieten Analytik, physikalisch-chemische Daten, Toxikologie und Ökotoxikologie zu besorgenden Prüfungen nachweisen;
 - 2. weist der Prüfstellenleiter die nach Z 1 erforderlichen Qualifikationen nicht auf, so hat die Prüfstelle eine Person zu beschäftigen, die die erforderlichen Qualifikationen aufweist;
-- 3. die Prüfstelle hat die Aufnahme ihrer Tätigkeit unter Angabe der Art der Prüfungen und Gutachten sowie der Person des Prüfstellenleiters dem Bundesminister für Umwelt, Jugend und Familie unverzüglich schriftlich zu melden;
+- 3. die Prüfstelle hat die Aufnahme ihrer Tätigkeit unter Angabe der Art der Prüfungen und Gutachten sowie der Person des Prüfstellenleiters dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unverzüglich schriftlich zu melden;
 - 4. jeder Wechsel in der Person des Prüfstellenleiters ist unverzüglich schriftlich zu melden;
-- 5. die Prüfstelle hat sich Kontrollen im Sinne des § 52 zu unterwerfen; Inhaber von Prüfstellen sowie ihre Stellvertreter und Beauftragten und die Prüfstellenleiter haben die für die Kontrolle der Einhaltung der Z 1 bis 4 und einer Verordnung gemäß § 51 erforderliche Unterstützung zu leisten und Auskünfte zu erteilen; sie sind insbesondere auch verpflichtet, über Verlangen des Bundesministers für Umwelt, Jugend und Familie Zahl, Art und Umfang der von ihnen nach diesem Bundesgesetz durchgeführten Prüfungen schriftlich bekanntzugeben.
+- 5. die Prüfstelle hat sich Kontrollen im Sinne des § 52 zu unterwerfen; Inhaber von Prüfstellen sowie ihre Stellvertreter und Beauftragten und die Prüfstellenleiter haben die für die Kontrolle der Einhaltung der Z 1 bis 4 und einer Verordnung gemäß § 51 erforderliche Unterstützung zu leisten und Auskünfte zu erteilen; sie sind insbesondere auch verpflichtet, über Verlangen des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Zahl, Art und Umfang der von ihnen nach diesem Bundesgesetz durchgeführten Prüfungen schriftlich bekanntzugeben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12141718","since":"1997-03-01"} -->
+<!-- {"label":"§ 51","id":"NOR40055407","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-§ 51. Der Bundesminister für Umwelt, Jugend und Familie kann unter Bedachtnahme auf den Stand der Wissenschaften und der Technik und auf einschlägige Regelungen der Europäischen Union sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen durch Verordnung solche Anforderungen an die Organisation der Prüfstellen, die Qualifikation des Personals, die Beschaffenheit der Prüfeinrichtungen und die Prüfmethoden festlegen, die die Ermittlung aussagekräftiger und vergleichbarer Daten über die Eigenschaften der zu prüfenden Stoffe, insbesondere im Hinblick auf deren Unbedenklichkeit für die menschliche Gesundheit und die Umwelt, sichern.
+§ 51. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann unter Bedachtnahme auf den Stand der Wissenschaften und der Technik und auf einschlägige Regelungen der Europäischen Union sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen durch Verordnung solche Anforderungen an die Organisation der Prüfstellen, die Qualifikation des Personals, die Beschaffenheit der Prüfeinrichtungen und die Prüfmethoden festlegen, die die Ermittlung aussagekräftiger und vergleichbarer Daten über die Eigenschaften der zu prüfenden Stoffe, insbesondere im Hinblick auf deren Unbedenklichkeit für die menschliche Gesundheit und die Umwelt, sichern.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12141719","since":"1997-03-01"} -->
+<!-- {"label":"§ 52","id":"NOR40055408","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Kontrolle von Prüfstellen**
-§ 52. (1) Der Bundesminister für Umwelt, Jugend und Familie hat die Prüfstellen im Hinblick darauf zu überprüfen, ob sie den Anforderungen des § 50 und einer gemäß § 51 erlassenen Verordnung entsprechen, ob sie die Prüfungen im Sinne der §§ 7 und 14 sachgerecht durchführen und ob die von ihnen stammenden Prüfnachweise geeignet sind, Aufschluß über die zu prüfenden Gefährlichkeitsmerkmale zu geben.
-(2) Die Kontrolle ist durch Organe des Bundesministers für Umwelt, Jugend und Familie und die von diesem herangezogenen Sachverständigen durchzuführen. Sie kann insbesondere erfolgen durch
+§ 52. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die Prüfstellen im Hinblick darauf zu überprüfen, ob sie den Anforderungen des § 50 und einer gemäß § 51 erlassenen Verordnung entsprechen, ob sie die Prüfungen im Sinne der §§ 7 und 14 sachgerecht durchführen und ob die von ihnen stammenden Prüfnachweise geeignet sind, Aufschluß über die zu prüfenden Gefährlichkeitsmerkmale zu geben.
+(2) Die Kontrolle ist durch Organe des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und die von diesem herangezogenen Sachverständigen durchzuführen. Sie kann insbesondere erfolgen durch
 - 1. Besichtigung der Prüfstelle und ihrer Einrichtungen;
 - 2. Einsichtnahme in nach einer Verordnung gemäß § 51 zu führende Aufzeichnungen;
 - 3. Entnahme von Materialien, Stoffen oder Zubereitungen.
 Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwenden.
-(3) Hat die Kontrolle ergeben, daß die Prüfstelle den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung entspricht, so hat dies der Bundesminister für Umwelt, Jugend und Familie der Prüfstelle über deren Antrag zu bescheinigen.
-(4) Hat eine spätere Kontrolle ergeben, daß die Prüfstelle den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung nicht mehr entspricht, so ist eine nach Abs. 3 ausgestellte Bescheinigung mit Bescheid des Bundesministers für Umwelt, Jugend und Familie zu entziehen.
-(5) Sofern dies im Hinblick auf die wechselseitige Anerkennung von Prüfungen und auf einschlägige Regelungen der EU sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen erforderlich ist, hat der Bundesminister für Umwelt, Jugend und Familie mit Verordnung nähere Vorschriften über die Qualifikation der Kontrollorgane, die Kontrollprogramme sowie Art und Umfang der Kontrollen zu erlassen.
+(3) Hat die Kontrolle ergeben, daß die Prüfstelle den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung entspricht, so hat dies der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der Prüfstelle über deren Antrag zu bescheinigen.
+(4) Hat eine spätere Kontrolle ergeben, daß die Prüfstelle den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung nicht mehr entspricht, so ist eine nach Abs. 3 ausgestellte Bescheinigung mit Bescheid des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu entziehen.
+(5) Sofern dies im Hinblick auf die wechselseitige Anerkennung von Prüfungen und auf einschlägige Regelungen der EU sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen erforderlich ist, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung nähere Vorschriften über die Qualifikation der Kontrollorgane, die Kontrollprogramme sowie Art und Umfang der Kontrollen zu erlassen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12141720","since":"1997-03-01"} -->
@@ -721,15 +714,15 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 (2) Mit den zuständigen obersten Behörden jener Staaten, in die diesem Bundesgesetz unterliegende Stoffe, Zubereitungen oder Fertigwaren ausgeführt oder aus denen solche eingeführt werden sollen, können Übereinkommen über die Kontrolle von Prüfstellen, in denen Prüfungen nach diesem Bundesgesetz durchgeführt werden, die gegenseitige Anerkennung dieser Kontrollen sowie über den Austausch von Informationen betreffend die Prüfstellen geschlossen werden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12141721","since":"1997-03-01"} -->
+<!-- {"label":"§ 54","id":"NOR40055409","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Zentrale Register- und Informationsstelle**
-§ 54. (1) Der Bundesminister für Umwelt, Jugend und Familie hat ein zentrales Register der von diesem Bundesgesetz erfaßten Stoffe, Zubereitungen und Fertigwaren zu führen. Das Register ist auf der Grundlage bestehender, tatsächlich und rechtlich zugänglicher österreichischer, ausländischer oder von internationalen Organisationen geführter Chemikalienregister und Produktregister sowie der von Herstellern, Alleinvertretern, Importeuren und Vertreibern gemäß diesem Bundesgesetz und seinen Verordnungen übermittelten Anmeldungsunterlagen, Meldungen und Mitteilungen unter Bedachtnahme auf wissenschaftliche Erfahrungen und Erkenntnisse über Stoffe, Zubereitungen und Fertigwaren zu erstellen. In diesem Register sind unter der Bezeichnung „Österreichischer Altstoffkataster“ jene Altstoffe gesondert anzuführen, über die noch zuwenig wissenschaftliche Erkenntnisse vorliegen, um ihre Gefährlichkeit ausreichend beurteilen zu können.
-(2) Der Bundesminister für Umwelt, Jugend und Familie kann sich zur Führung des Registers auch des Umweltbundesamtes bedienen.
-(3) Der Bundesminister für Umwelt, Jugend und Familie hat durch Verordnung nähere Bestimmungen über Art und Umfang der Nutzung des Registers und der Informationsstelle zu erlassen.
+§ 54. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat ein zentrales Register der von diesem Bundesgesetz erfaßten Stoffe, Zubereitungen und Fertigwaren zu führen. Das Register ist auf der Grundlage bestehender, tatsächlich und rechtlich zugänglicher österreichischer, ausländischer oder von internationalen Organisationen geführter Chemikalienregister und Produktregister sowie der von Herstellern, Alleinvertretern, Importeuren und Vertreibern gemäß diesem Bundesgesetz und seinen Verordnungen übermittelten Anmeldungsunterlagen, Meldungen und Mitteilungen unter Bedachtnahme auf wissenschaftliche Erfahrungen und Erkenntnisse über Stoffe, Zubereitungen und Fertigwaren zu erstellen. In diesem Register sind unter der Bezeichnung „Österreichischer Altstoffkataster“ jene Altstoffe gesondert anzuführen, über die noch zuwenig wissenschaftliche Erkenntnisse vorliegen, um ihre Gefährlichkeit ausreichend beurteilen zu können.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann sich zur Führung des Registers auch des Umweltbundesamtes bedienen.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung nähere Bestimmungen über Art und Umfang der Nutzung des Registers und der Informationsstelle zu erlassen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12141722","since":"1997-03-01"} -->
+<!-- {"label":"§ 55","id":"NOR40055410","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Vertraulichkeit von Informationen - Datenverkehr**
 § 55. (1) Derjenige, den Informationspflichten nach diesem Bundesgesetz treffen, ist berechtigt, bestimmte Informationen zu bezeichnen, die seines Erachtens als Geschäfts- oder Betriebsgeheimnis gelten. Er hat dies gegenüber der Behörde mit geeigneten Nachweisen zu begründen. Gelangt die Behörde zur Auffassung, daß es sich bei den vom Informationspflichtigen bezeichneten Informationen tatsächlich um Geschäfts- oder Betriebsgeheimnisse handelt, so hat sie - sofern die Bestimmungen des Umweltinformationsgesetzes, BGBl. Nr. 495/1993, nicht anderes vorsehen und sofern nicht andere überwiegende Interessen (Art. 8 Abs. 2 der Europäischen Konvention zum Schutz der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958) entgegenstehen - für eine vertrauliche Behandlung dieser Informationen Sorge zu tragen.
@@ -743,8 +736,8 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 - 7. Sicherheitsvorkehrungen, die bei der Herstellung, Lagerung, beim Transport oder der Verwendung des Stoffes zu beachten sind, sowie Sicherheits- und Gegenmaßnahmen bei Unfällen,
 - 8. die im Sicherheitsdatenblatt bekanntzugebenden Informationen,
 - 9. bei Stoffen, die in der Stoffliste (§ 21 Abs. 7) angeführt sind: Analysemethoden zur Feststellung eines gefährlichen Stoffes bei seiner Freisetzung in die Umwelt sowie zur Bestimmung der unmittelbaren Exposition von Menschen.
-(3) Veröffentlicht der Informationspflichtige später selbst Angaben, die zuvor als „vertraulich“ behandelt werden mußten, so hat er den Bundesminister für Umwelt, Jugend und Familie davon zu unterrichten. Die betreffenden Angaben sind unmittelbar nach ihrer Veröffentlichung nicht mehr als Geschäfts- oder Betriebsgeheimnis zu behandeln.
-(4) Die nach diesem Bundesgesetz oder nach einschlägigen Rechtsvorschriften der Europäischen Union gemeldeten Daten dürfen vom Bundesminister für Umwelt, Jugend und Familie und vom Bundesminister für Gesundheit und Konsumentenschutz ermittelt und automationsunterstützt verarbeitet werden. Personenbezogene Daten, an denen ein schutzwürdiges Interesse besteht, dürfen nur übermittelt werden an:
+(3) Veröffentlicht der Informationspflichtige später selbst Angaben, die zuvor als „vertraulich“ behandelt werden mußten, so hat er den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft davon zu unterrichten. Die betreffenden Angaben sind unmittelbar nach ihrer Veröffentlichung nicht mehr als Geschäfts- oder Betriebsgeheimnis zu behandeln.
+(4) Die nach diesem Bundesgesetz oder nach einschlägigen Rechtsvorschriften der Europäischen Union gemeldeten Daten dürfen vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermittelt und automationsunterstützt verarbeitet werden. Personenbezogene Daten, an denen ein schutzwürdiges Interesse besteht, dürfen nur übermittelt werden an:
 - 1. die Dienststellen des Bundes und der Länder, soweit die Daten für den Empfänger zur Vollziehung dieses Bundesgesetzes, anderer bundes- oder landesgesetzlicher Vorschriften oder zur Wahrnehmung sonstiger gesetzlich übertragener Aufgaben eine wesentliche Voraussetzung bilden,
 - 2. die Prüfstellen und an Sachverständige, soweit sie die Daten in Vollziehung dieses Bundesgesetzes benötigen,
 - 3. Ärzte und Tierärzte, soweit sie die Daten in Ausübung der Heilkunde benötigen,
@@ -759,22 +752,22 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 § 56. Personen, denen Geschäfts- oder Betriebsgeheimnisse im Sinne des § 55 Abs. 1 ausschließlich aus ihrer beruflichen Tätigkeit bekannt geworden sind, sind zur Wahrung der Vertraulichkeit dieser Daten verpflichtet.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12141724","since":"1997-03-01"} -->
+<!-- {"label":"§ 57","id":"NOR40055411","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **V. Abschnitt**
 **Überwachung, besondere Verfahrensvorschriften**
 **Überwachung**
 § 57. (1) Soweit dieses Bundesgesetz nicht anderes bestimmt, ist der Landeshauptmann zur behördlichen Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes und der darauf beruhenden Verwaltungsakte sowie der einschlägigen Rechtsvorschriften der Europäischen Union zuständig.
-(2) Der Landeshauptmann hat sich bei der Überwachung fachlich befähigter Personen als Organe zu bedienen. Der Bundesminister für Umwelt, Jugend und Familie kann durch Verordnung nähere Vorschriften über die fachliche Befähigung dieser Organe erlassen.
-(3) Der Bundesminister für Umwelt, Jugend und Familie hat den Bundesminister für Arbeit und Soziales von allen Anmeldungen gemäß § 5, Informationen und Mitteilungen gemäß § 13 und von Mitteilungen gemäß § 21 Abs. 4 unverzüglich in Kenntnis zu setzen, soweit dies zur Wahrnehmung des Arbeitnehmerschutzes durch die Arbeitsinspektion erforderlich ist. Soweit es zur Wahrnehmung des Arbeitnehmerschutzes durch die Verkehrs-Arbeitsinspektion erforderlich ist, ist auch der Bundesminister für Wissenschaft, Verkehr und Kunst hievon in Kenntnis zu setzen.
-(4) Sämtliche nach diesem Bundesgesetz zu erstattenden Informationen und Mitteilungen, die gefährliche Eigenschaften gemäß § 3 Abs. 1 Z 6 bis 8 betreffen können, sind vom Bundesminister für Umwelt, Jugend und Familie unverzüglich dem Bundesminister für Gesundheit und Konsumentenschutz zu übermitteln.
+(2) Der Landeshauptmann hat sich bei der Überwachung fachlich befähigter Personen als Organe zu bedienen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung nähere Vorschriften über die fachliche Befähigung dieser Organe erlassen.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat den Bundesminister für Wirtschaft und Arbeit von allen Anmeldungen gemäß § 5, Informationen und Mitteilungen gemäß § 13 und von Mitteilungen gemäß § 21 Abs. 4 unverzüglich in Kenntnis zu setzen, soweit dies zur Wahrnehmung des Arbeitnehmerschutzes durch die Arbeitsinspektion erforderlich ist. Soweit es zur Wahrnehmung des Arbeitnehmerschutzes durch die Verkehrs-Arbeitsinspektion erforderlich ist, ist auch der Bundesminister für Verkehr, Innovation und Technologie hievon in Kenntnis zu setzen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2004)
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40011836","since":"2000-10-01","amended_by":"BGBl. I Nr. 105/2000"} -->
+<!-- {"label":"§ 58","id":"NOR40055413","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-§ 58. (1) Die Organe des Landeshauptmanns und des Bundesministers für Umwelt, Jugend und Familie und - soweit dies zur Überwachung des Giftverkehrs notwendig ist - des Bundesministers für Gesundheit und Konsumentenschutz sowie die von diesen herangezogenen Sachverständigen sind befugt, überall, wo durch dieses Bundesgesetz erfaßte Stoffe, Zubereitungen oder Fertigwaren hergestellt, in Verkehr gesetzt oder verwendet werden, Nachschau zu halten.
+§ 58. (1) Die Organe des Landeshauptmanns und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie die von diesen herangezogenen Sachverständigen sind befugt, überall, wo durch dieses Bundesgesetz erfaßte Stoffe, Zubereitungen oder Fertigwaren hergestellt, in Verkehr gesetzt oder verwendet werden, Nachschau zu halten.
 (2) Die Nachschau ist, außer bei Gefahr im Verzug, während der üblichen Geschäfts- oder Betriebsstunden und unter Beiziehung eines informierten Betriebsangehörigen vorzunehmen.
-(3) Betrifft die Nachschau Stoffe, Zubereitungen oder Fertigwaren, die nach den zollgesetzlichen Vorschriften zollhängig sind, so darf die Nachschau nur bei einem Zollamt oder anläßlich einer den Stoff, die Zubereitung oder die Fertigware betreffenden Zollamtshandlung vorgenommen werden; in Zollagern oder einer Zollfreizone ist, während sie für Zollamtshandlungen geöffnet sind, die Nachschau jederzeit statthaft.
+(3) Betrifft die Nachschau Stoffe, Zubereitungen oder Fertigwaren, die unter zollamtlicher Überwachung stehen, so darf die Nachschau nur bei einem Zollamt oder anlässlich einer den Stoff, die Zubereitung oder die Fertigware betreffenden Zollamtshandlung vorgenommen werden; in Zolllagern, Freizonen oder Freilagern ist, während sie für Zollamtshandlungen geöffnet sind, die Nachschau jederzeit statthaft.
 (4) Bei der Nachschau ist darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 105/2000)
 
@@ -784,25 +777,25 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 § 59. Die Organe des Landeshauptmannes haben die Ergebnisse der Überwachung des III. Abschnitts dieses Bundesgesetzes und der darauf beruhenden Verwaltungsakte der zuständigen Bezirksverwaltungsbehörde zur Kenntnis zu bringen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12141727","since":"1997-03-01"} -->
+<!-- {"label":"§ 60","id":"NOR40055415","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-§ 60. (1) Wenn dies im Interesse der Einfachheit, Raschheit oder Zweckmäßigkeit der Vollziehung gelegen ist, kann der Bundesminister für Umwelt, Jugend und Familie durch Verordnung bestimmen, daß für bestimmte Bereiche der Überwachung einzelnen, besonders geschulten Organen der Zollbehörden in ihrem Wirkungsbereich die Befugnisse zukommen, die den gemäß § 58 zur Überwachung befugten Organen durch dieses Bundesgesetz eingeräumt sind.
-(2) Soweit Überwachungsaufgaben betreffend den III. Abschnitt dieses Bundesgesetzes Organen der Zollbehörden übertragen werden sollen, ist eine Verordnung nach Abs. 1 vom Bundesminister für Gesundheit und Konsumentenschutz zu erlassen.
+§ 60. (1) Wenn dies im Interesse der Einfachheit, Raschheit oder Zweckmäßigkeit der Vollziehung gelegen ist, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung bestimmen, daß für bestimmte Bereiche der Überwachung einzelnen, besonders geschulten Organen der Zollbehörden in ihrem Wirkungsbereich die Befugnisse zukommen, die den gemäß § 58 zur Überwachung befugten Organen durch dieses Bundesgesetz eingeräumt sind.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, mit Verordnung neben den in § 57 Abs. 2 genannten Organen auch die Zollorgane für die Kontrolle der Ein- und Ausfuhr der in Anhang I der Verordnung (EG) Nr. 304/2003 aufgeführten Chemikalien heranzuziehen, wenn dies im Interesse der Einfachheit, Raschheit oder Zweckmäßigkeit der Vollziehung gelegen ist. In dieser Verordnung können auch nähere Bestimmungen über die Kontrolle erlassen und es kann vorgesehen werden, dass die Zollorgane bei ihren Maßnahmen für fachliche Angelegenheiten die Organe gemäß § 57 Abs. 2 beiziehen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12141728","since":"1997-03-01"} -->
+<!-- {"label":"§ 61","id":"NOR40055417","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 § 61. (1) Die gemäß §§ 58 oder 60 zur Überwachung befugten Organe und Sachverständigen dürfen Herstellungsverfahren und Arbeitseinrichtungen überprüfen sowie Proben von Stoffen, Zubereitungen oder Fertigwaren, die durch dieses Bundesgesetz erfaßt sind, im erforderlichen Ausmaß entnehmen.
 (2) Die entnommene Probe ist, soweit dies ihrer Natur nach möglich ist und hiedurch nicht ihre einwandfreie Beurteilung vereitelt wird, in zwei gleiche Teile zu teilen, die amtlich zu verschließen sind. Der eine Teil ist der Untersuchung zuzuführen, der andere der Partei zu Beweiszwecken zurückzulassen.
 (3) Ist eine Teilung der entnommenen Probe ihrer Natur nach nicht möglich, so ist die Probe ohne vorherige Teilung der Untersuchung zuzuführen. Sind noch augenscheinlich gleiche Einheiten des Stoffes, der Zubereitung oder der Fertigware vorhanden, so ist eine Einheit zu entnehmen und der Partei zurückzulassen.
 (4) Die entnommene Probe ist darauf zu untersuchen, ob die Vorschriften dieses Bundesgesetzes und der auf seiner Grundlage erlassenen Verwaltungsakte in bezug auf diesen Stoff, die Zubereitung oder die Fertigware eingehalten wurden. Soweit dies zur Durchführung eines ordnungsgemäßen Ermittlungsverfahrens erforderlich ist, sind für die Untersuchung der Probe sachkundige Personen oder geeignete Einrichtungen als Sachverständige heranzuziehen.
 (5) Auf Antrag des Geschäfts- oder Betriebsinhabers hat der Bund für die entnommene Probe eine Entschädigung in der Höhe des Einstandspreises zu leisten. Die Entschädigung entfällt, wenn auf Grund dieser Probe eine bestimmte Person bestraft oder auf den Verfall der betreffenden Ware erkannt worden ist. Für Proben oder Einheiten, die der Partei zu Beweiszwecken zurückgelassen worden sind, ist keine Entschädigung zu leisten. Der Antrag auf Entschädigungsleistung kann frühestens nach einer Mitteilung der Behörde, daß kein Grund für eine Beanstandung vorliegt, nach rechtskräftiger Einstellung eines Verwaltungsstrafverfahrens oder nach dem Eintritt der Verfolgungsverjährung (§ 74) beim Landeshauptmann jenes Bundeslandes eingebracht werden, in dem die Probe entnommen worden ist. Dieser entscheidet darüber, ob und gegebenenfalls in welcher Höhe eine Entschädigung zu leisten ist. Über eine dagegen erhobene Berufung entscheidet der Unabhängige Verwaltungssenat.
-(6) Die Landeshauptmänner haben unter dem Gesichtspunkt einer zweckmäßigen und wirksamen Kontrolle jeweils für das folgende Kalenderjahr Richtlinien für die Überwachung der Einhaltung der nach den Bestimmungen dieses Bundesgesetzes und seiner Verordnungen verhängten Beschränkungen und Verbote für bestimmte Stoffe, Zubereitungen und Fertigwaren zu erlassen (Revisions- und Probenplan) und dem Bundesminister für Umwelt, Jugend und Familie sowie dem Bundesminister für Gesundheit und Konsumentenschutz mitzuteilen.
+(6) Die Landeshauptmänner haben unter dem Gesichtspunkt einer zweckmäßigen und wirksamen Kontrolle jeweils für das folgende Kalenderjahr Richtlinien für die Überwachung der Einhaltung der nach den Bestimmungen dieses Bundesgesetzes und seiner Verordnungen verhängten Beschränkungen und Verbote für bestimmte Stoffe, Zubereitungen und Fertigwaren zu erlassen (Revisions- und Probenplan) und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mitzuteilen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12141729","since":"1997-03-01"} -->
+<!-- {"label":"§ 62","id":"NOR40055418","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-§ 62. (1) Die Geschäfts- oder Betriebsinhaber sowie ihre hiezu Bevollmächtigten sind verpflichtet, den gemäß §§ 58 und 60 zur Überwachung befugten Organen und Sachverständigen Einsicht in die nach diesem Bundesgesetz und seinen Verordnungen zu führenden Aufzeichnungen zu gewähren. Sie haben die Überwachungsmaßnahmen gemäß §§ 58 bis 61 zu dulden, die erforderliche Unterstützung zu leisten und alle zur Überwachung erforderlichen Auskünfte zu erteilen.
+§ 62. (1) Die Geschäfts- oder Betriebsinhaber sowie ihre hiezu Bevollmächtigten sind verpflichtet, den gemäß §§ 58 und 60 zur Überwachung befugten Organen und Sachverständigen auf schriftliche oder mündliche Anfrage Auskünfte zu erteilen und Einsicht in alle Aufzeichnungen und Unterlagen zu gewähren, aus denen sich Anhaltspunkte für die Einhaltung oder Nichteinhaltung der Vorschriften dieses Bundesgesetzes, der darauf beruhenden Verordnungen sowie der Verordnungen der Europäischen Union, die in § 71 angeführt sind, ergeben können. Sie haben die Überwachungsmaßnahmen gemäß §§ 58 bis 61 zu dulden, die erforderliche Unterstützung zu leisten und alle zur Überwachung erforderlichen Auskünfte zu erteilen.
 (2) Weigert sich der Geschäfts- oder Betriebsinhaber oder sein Bevollmächtigter, die nach diesem Bundesgesetz vorgesehenen Überwachungsmaßnahmen zu dulden, so können diese erzwungen werden. Dabei haben die Bundesgendarmerie und die Bundespolizeibehörden den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Kontrollbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 63
@@ -811,34 +804,34 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 § 63. Die Kosten der Überwachungsmaßnahmen sind dem gemäß § 62 Verpflichteten vom Landeshauptmann mit Bescheid aufzuerlegen, wenn in einem Strafverfahren rechtskräftig festgestellt worden ist, daß er Vorschriften dieses Bundesgesetzes oder darauf beruhender Verwaltungsakte nicht eingehalten hat. Der laufende Personalaufwand ist in die Kosten von Überwachungsmaßnahmen nicht einzurechnen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12141731","since":"1997-03-01"} -->
+<!-- {"label":"§ 64","id":"NOR40055428","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
-§ 64. (1) Ergibt sich bei den Überwachungsmaßnahmen der begründete Verdacht, daß Vorschriften dieses Bundesgesetzes oder darauf beruhender Verwaltungsakte nicht eingehalten wurden und weitere Maßnahmen des Bundesministers für Umwelt, Jugend und Familie oder des Bundesministers für Gesundheit und Konsumentenschutz erforderlich sind, so ist diesen unverzüglich schriftlich Mitteilung darüber zu machen.
-(2) Der Landeshauptmann hat dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Gesundheit und Konsumentenschutz über die durchgeführten Überwachungsmaßnahmen jährlich schriftlich zu berichten.
+§ 64. (1) Ergibt sich bei den Überwachungsmaßnahmen der begründete Verdacht, daß Vorschriften dieses Bundesgesetzes oder darauf beruhender Verwaltungsakte nicht eingehalten wurden und weitere Maßnahmen des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder des Bundesministers für Gesundheit und Konsumentenschutz erforderlich sind, so ist diesen unverzüglich schriftlich Mitteilung darüber zu machen.
+(2) Der Landeshauptmann und die Zollbehörden haben im Umfang ihrer Befugnis gemäß § 60 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die durchgeführten Überwachungsmaßnahmen jährlich schriftlich zu berichten.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12141732","since":"1997-03-01"} -->
+<!-- {"label":"§ 65","id":"NOR40055440","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Verfahrensdelegation**
-§ 65. Der Bundesminister für Umwelt, Jugend und Familie, der Bundesminister für Gesundheit und Konsumentenschutz oder der Landeshauptmann können, sofern sie zur Überwachung von Vorschriften dieses Bundesgesetzes und der darauf basierenden Verwaltungsakte oder zur Durchführung von Maßnahmen, die auf Grund dieses Bundesgesetzes oder darauf basierender Verordnungen vorzunehmen sind, in erster Instanz zuständig sind, im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit des Verfahrens generell oder im Einzelfall mit bestimmten Überwachungsaufgaben oder mit der Durchführung bestimmter Maßnahmen nachgeordnete Behörden ganz oder teilweise betrauen.
+§ 65. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft oder der Landeshauptmann können, sofern sie zur Überwachung von Vorschriften dieses Bundesgesetzes und der darauf basierenden Verwaltungsakte oder zur Durchführung von Maßnahmen, die auf Grund dieses Bundesgesetzes oder darauf basierender Verordnungen vorzunehmen sind, in erster Instanz zuständig sind, im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit des Verfahrens generell oder im Einzelfall mit bestimmten Überwachungsaufgaben oder mit der Durchführung bestimmter Maßnahmen nachgeordnete Behörden ganz oder teilweise betrauen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12141733","since":"1997-03-01"} -->
+<!-- {"label":"§ 66","id":"NOR40055441","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Gebührentarif**
 § 66. (1) Vom Anmeldepflichtigen sind für die nach diesem Bundesgesetz vorzunehmenden Anmeldungen, für Bewilligungen gemäß § 10 sowie für die Begutachtung von Prüfnachweisen gemäß § 14 Gebühren zu entrichten. Gebühren sind ferner vom Rechtsträger einer Prüfstelle für die Ausstellung der Bescheinigung zu entrichten, daß die Prüfstelle den Anforderungen gemäß § 50 und einer gemäß § 51 erlassenen Verordnung entspricht.
-(2) Der Bundesminister für Umwelt, Jugend und Familie hat die Höhe der Gebühren entsprechend den erfahrungsgemäß im Durchschnitt erwachsenden Kosten der Begutachtung der Anmeldungsunterlagen und Prüfnachweise oder der Kontrolle einer Prüfstelle mit Verordnung in einem Tarif festzusetzen. Bei der Festsetzung des Tarifes ist im Falle der Anmeldung auch auf den Umfang und die Qualität der Unterlagen, insbesondere im Hinblick auf den aus der Vorlage von Unterlagen zur Risikobewertung resultierenden verminderten Aufwand für die Behörde Bedacht zu nehmen.
-(3) Die Gebühren sind vom Bundesminister für Umwelt, Jugend und Familie mit Bescheid vorzuschreiben.
-(4) Die Gebühren für gutachtliche Stellungnahmen des Bundesministeriums für Gesundheit und Konsumentenschutz (§ 11 Abs. 5 und § 16 Abs. 4) sind zugunsten dieses Bundesministeriums zu vereinnahmen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die Höhe der Gebühren entsprechend den erfahrungsgemäß im Durchschnitt erwachsenden Kosten der Begutachtung der Anmeldungsunterlagen und Prüfnachweise oder der Kontrolle einer Prüfstelle mit Verordnung in einem Tarif festzusetzen. Bei der Festsetzung des Tarifes ist im Falle der Anmeldung auch auf den Umfang und die Qualität der Unterlagen, insbesondere im Hinblick auf den aus der Vorlage von Unterlagen zur Risikobewertung resultierenden verminderten Aufwand für die Behörde Bedacht zu nehmen.
+(3) Die Gebühren sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Bescheid vorzuschreiben.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2004)
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40022825","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 67","id":"NOR40055442","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Beschlagnahme**
 § 67. (1) Die Überwachungsorgane können unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes Stoffe, Zubereitungen und Fertigwaren, die diesem Bundesgesetz unterliegen, einschließlich ihrer Verpackung (im folgenden „Gegenstände“ genannt) vorläufig beschlagnahmen, wenn der begründete Verdacht besteht, daß sie
 - 1. entgegen einer gemäß § 17 erlassenen Verordnung oder einem gemäß § 18 erlassenen Bescheid hergestellt, in Verkehr gesetzt oder verwendet werden,
 - 2. entgegen der Verordnung (EG) Nr. 2037/2000 vom 29. Juni 2000 über Stoffe, die zum Abbau der Ozonschicht führen, ABl. EG Nr. L 244 vom 29. 9. 2000, hergestellt, in Verkehr gesetzt oder verwendet werden,
-- 3. entgegen der Verordnung (EWG) Nr. 2455/92 des Rates vom 23. Juli 1992 betreffend die Ausfuhr und Einfuhr bestimmter gefährlicher Chemikalien, ABl. Nr. L 251/13 vom 29. August 1992, ein- oder ausgeführt werden,
+- 3. entgegen der Verordnung (EG) Nr. 304/2003 ein- oder ausgeführt werden oder entgegen der Verordnung (EG) Nr. 850/2004 hergestellt, in Verkehr gebracht, verwendet oder behandelt werden,
 - 4. ohne die erforderliche Anmeldung (§ 5) in Verkehr gesetzt werden,
 - 5. als Wasch- oder Reinigungsmittel entgegen einer Verordnung gemäß § 32 oder § 33 in Verkehr gesetzt werden,
 - 6. als Gifte ohne die erforderliche Berechtigung (§ 41) abgegeben oder erworben werden oder
@@ -859,12 +852,12 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 (2) Die Überwachungsorgane haben die vorläufige Beschlagnahme gemäß Abs. 1 zweiter Satz dem Landeshauptmann jenes Bundeslandes, in dem die vorläufige Beschlagnahme erfolgt ist, unverzüglich anzuzeigen. Die vorläufige Beschlagnahme tritt außer Kraft, wenn der Landeshauptmann nicht binnen zwei Wochen nach Einlangen der Anzeige die Beschlagnahme mit Bescheid gemäß § 69 anordnet. § 67 Abs. 2 bis 8 ist anzuwenden.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40011838","since":"2000-10-01","amended_by":"BGBl. I Nr. 105/2000"} -->
+<!-- {"label":"§ 69","id":"NOR40055444","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 § 69. (1) Der Landeshauptmann hat unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes für Stoffe, Zubereitungen und Fertigwaren, die diesem Bundesgesetz unterliegen, einschließlich ihrer Verpackung (im folgenden „Gegenstände“ genannt) mit Bescheid die Beschlagnahme zu verfügen:
 - 1. bei Vorliegen der Voraussetzungen gemäß § 22 Abs. 1;
 - 2. bei Vorliegen der Voraussetzungen gemäß § 67 Abs. 1 binnen zwei Wochen nach Einlangen der Anzeige einer vorläufigen Beschlagnahme gemäß § 67 durch die Überwachungsorgane dieses Bundesgesetzes;
-- 3. bei Vorliegen der Voraussetzungen gemäß § 67 Abs. 1 binnen zwei Wochen nach Einlangen der Anzeige einer Beschlagnahme gemäß § 29 Abs. 3 Zollrechtsdurchführungsgesetz, BGBl. Nr. 659/1994, durch die Zollorgane;
+- 3. bei Vorliegen der Voraussetzungen gemäß § 67 Abs. 1 binnen zwei Wochen nach Einlangen der Anzeige einer Beschlagnahme gemäß § 29 Abs. 3 Zollrechts-Durchführungsgesetz, BGBl. Nr. 659/1994, durch die Zollorgane;
 - 4. bei Vorliegen der Voraussetzungen gemäß § 68 Abs. 1 zweiter Satz binnen zwei Wochen ab Einlangen der Anzeige einer vorläufigen Beschlagnahme gemäß § 68.
 (2) Die Beschlagnahme ist vom Landeshauptmann unverzüglich aufzuheben, sobald die Voraussetzungen gemäß Abs. 1 nicht mehr vorliegen.
 (3) Das Verfügungsrecht über die gemäß Abs. 1 beschlagnahmten Gegenstände steht dem Landeshauptmann zu. § 67 Abs. 4 bis 7 ist sinngemäß anzuwenden.
@@ -879,7 +872,7 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 (4) Wenn die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 nicht mehr vorliegen und zu erwarten ist, daß der vom Bescheid Betroffene in Hinkunft die Vorschriften dieses Bundesgesetzes und darauf beruhender Verwaltungsakte einhalten wird, hat die Behörde auf dessen Antrag die mit Bescheid getroffene Maßnahme zu widerrufen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40022826","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 71","id":"NOR40055445","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **VI. Abschnitt**
 **Strafbestimmungen**
@@ -890,14 +883,14 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 - 4. Verboten oder Beschränkungen einer gemäß § 17 erlassenen Verordnung zuwiderhandelt,
 - 5. der Verordnung (EG) Nr. 2037/2000 vom 29. Juni 2000 über Stoffe, die zum Abbau der Ozonschicht führen, ABl. EG Nr. L 244 vom 29. 9. 2000, zuwiderhandelt,
 - 6. einem Bescheid gemäß § 18 zuwiderhandelt,
-- 7. der Verordnung (EWG) Nr. 2455/92 des Rates vom 23. Juli 1992 betreffend die Ausfuhr und Einfuhr bestimmter gefährlicher Chemikalien, ABl. EG Nr. L 251/13 vom 29. August 1992, zuwiderhandelt,
+- 7. der Verordnung (EG) Nr. 304/2003 über die Aus- und Einfuhr gefährlicher Chemikalien, ABl. Nr. L 63 vom 6.3.2003 S. 1, oder der Verordnung (EG) Nr. 850/2004 über persistente organische Schadstoffe, ABl. Nr. L 158 vom 30.4.2004 S. 7, zuwiderhandelt,
 - 8. als Verantwortlicher im Sinne des § 27 die Nachforschungs- und Einstufungspflichten (§ 21) verletzt oder den Vorschriften über die Verpackung oder Kennzeichnung von Stoffen, Zubereitungen und Fertigwaren (§§ 23, 24 und 26) zuwiderhandelt, die nach diesem Bundesgesetz und den dazu ergangenen Verwaltungsakten bestehen,
 - 9. den Vorschriften betreffend das Sicherheitsdatenblatt (§ 25) zuwiderhandelt,
 - 10. bei der Werbung oder Verpackung den §§ 28 oder 34 Abs. 4 zuwiderhandelt,
 - 11. Wasch- oder Reinigungsmittel in Verkehr setzt, die den Anforderungen einer Verordnung gemäß § 32 oder § 33 nicht entsprechen,
 - 12. Gifte entgegen dem § 40 Abs. 1 in Verkehr setzt,
 - 13. Gifte abgibt oder erwirbt, ohne hiezu gemäß den §§ 41 oder 42 berechtigt zu sein,
-- 14. als Inhaber eines Betriebes, der Gifte herstellt, verwendet oder in Verkehr setzt, entgegen § 44 keinen Beauftragten für den Giftverkehr bestellt,
+- 14. als Inhaber eines Betriebes, der Gifte herstellt oder in Verkehr setzt, entgegen § 44 keinen Beauftragten für den Giftverkehr bestellt,
 - 15. als Beauftragter für den Giftverkehr seinen Pflichten gemäß § 44 Abs. 1 nicht nachkommt,
 - 16. Gifte entgegen § 45 oder einer durch Verordnung gemäß § 45 Abs. 4 vorgeschriebenen besonderen Sicherheitsvorkehrung an Letztverbraucher abgibt,
 - 17. Gifte entgegen § 46 Abs. 2 oder einer gemäß § 46 Abs. 3 erlassenen Verordnung in Verkehr setzt oder verwendet,
@@ -917,12 +910,13 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (2) Wird ein verantwortlicher Beauftragter im Sinne des § 9 Abs. 2 VStG bestellt, so ist dessen Bestellung dem Landeshauptmann des Landes, in dem die beauftragende Person oder Personengemeinschaft ihren Sitz hat, schriftlich bekanntzugeben. Die Bestellung wird erst mit Eingang beim Landeshauptmann wirksam. Ihr Eingang ist vom Landeshauptmann auf Verlangen schriftlich zu bestätigen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12141740","since":"1997-03-01"} -->
+<!-- {"label":"§ 73","id":"NOR40055447","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Verfall**
 § 73. (1) Der Landeshauptmann hat die von ihm gemäß § 69 beschlagnahmten Gegenstände einschließlich ihrer Verpackungen und Beipacktexte als Sicherungsmaßnahme für verfallen zu erklären, wenn der Betroffene nicht durch nachweisliche Maßnahmen gewährleistet, daß nach Freigabe der Gegenstände den Vorschriften dieses Bundesgesetzes Rechnung getragen wird.
 (2) Der Verfall darf nicht ausgesprochen werden, wenn der Wert der Gegenstände außer Verhältnis zur Bedeutung der Tat oder zu dem den Täter treffenden Vorwurf steht und mit der Freigabe der Gegenstände keine Gefahr für die Gesundheit von Menschen oder für die Umwelt verbunden ist.
-(3) Die verfallenen Gegenstände sind bestmöglich zu verwerten oder, sofern dies nicht möglich ist, vom früheren Eigentümer schadlos zu beseitigen. Ein sich aus der Verwertung ergebender Erlös ist nach Abzug der Transport-, Lager- und Verwertungskosten dem früheren Eigentümer der Gegenstände auszufolgen.
+(3) Solange die verfallenen Gegenstände noch keinen Maßnahmen gemäß Abs. 4 zugeführt worden sind, kann der Verfall vom Landeshauptmann widerrufen werden, wenn der frühere Eigentümer nachträglich nachweisen kann, zwischenzeitlich alle notwendigen Vorkehrungen getroffen zu haben, um nach einer Freigabe der Gegenstände den Vorschriften dieses Bundesgesetzes, der darauf beruhenden Verordnungen und der Verordnungen der Europäischen Union, die in § 71 angeführt sind, Rechnung zu tragen.
+(4) Die verfallenen Gegenstände sind bestmöglich zu verwerten oder, sofern dies nicht möglich ist, auf Kosten des früheren Eigentümers schadlos als Abfall zu behandeln. Ein sich aus der Verwertung ergebender Erlös ist nach Abzug der Transport-, Lager- und Verwertungskosten dem früheren Eigentümer der Gegenstände auszufolgen.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12141741","since":"1997-03-01"} -->
@@ -932,10 +926,11 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (2) Die Frist nach Abs. 1 ist von dem Zeitpunkt zu berechnen, an dem die strafbare Tätigkeit abgeschlossen worden ist oder das strafbare Verhalten aufgehört hat.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12141742","since":"1997-03-01"} -->
+<!-- {"label":"§ 75","id":"NOR40055448","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Amtsbeschwerde**
-§ 75. Gegen Bescheide der Unabhängigen Verwaltungssenate, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Bundesminister für Umwelt, Jugend und Familie das Recht zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
+§ 75. (1) Gegen Bescheide der Unabhängigen Verwaltungssenate, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft das Recht zu, Beschwerde beim Verwaltungsgerichtshof zu erheben.
+(2) Die Verwaltungsstrafbehörden erster Instanz haben Entscheidungen der Unabhängigen Verwaltungssenate, mit denen in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erstinstanzliche Bescheide abgeändert oder aufgehoben worden sind, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vorzulegen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12141743","since":"1997-03-01"} -->
@@ -948,7 +943,7 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (4) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweis auf die jeweils geltende Fassung, sofern in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40022827","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 77","id":"NOR40055449","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Inkrafttreten**
 § 77. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft. Gleichzeitig treten das Chemikaliengesetz, BGBl. Nr. 326/1987, und das Waschmittelgesetz, BGBl. Nr. 300/1984, außer Kraft. Stoffe und Zubereitungen, die hinsichtlich ihrer Einstufung, Verpackung und Kennzeichnung den Vorschriften des Chemikaliengesetzes, BGBl. Nr. 326/1987, und den dazu ergangenen Verordnungen entsprechen, dürfen noch bis zu einem Jahr nach Inkrafttreten dieses Bundesgesetzes in unveränderter Aufmachung in Verkehr gesetzt werden. Dies gilt auch für die in den Geltungsbereich dieses Bundesgesetzes fallenden Stoffe und Zubereitungen, auf die die chemikalienrechtlichen Vorschriften bisher nicht anzuwenden waren.
@@ -965,54 +960,25 @@ S 360/1936, in der Fassung der Verordnung dRGBl. 633/1936, zuletzt geändert dur
 S 72/1941, zuletzt geändert durch die Bundesgesetze BGBl. Nr. 234/1972 und BGBl. Nr. 450/1994;
 - 5. die Verordnung vom 28. August 1941 über die Abgabe von thalliumhaltigen Ungeziefermitteln (Schädlingsbekämpfungsmitteln) in den Reichsgauen der Ostmark, dRGBl. I S 551/1941.
 (3) §§ 4, 58, 68 und 69 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2000 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Monatsersten in Kraft.
-(3) § 67 Abs. 1 Z 2 in der Fassung BGBl. I Nr. 108/2001 und § 71 Abs. 1 Z 5 in der Fassung BGBl. I Nr. 108/2001 treten an dem auf die Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft. § 71 Abs. 1 erster Satz, vorletzter und letzter Halbsatz, und Abs. 2 erster Satz, vorletzter und letzter Halbsatz, in der Fassung BGBl. I Nr. 108/2001 treten mit 1. Jänner 2002 in Kraft.
+(4) § 67 Abs. 1 Z 2 in der Fassung BGBl. I Nr. 108/2001 und § 71 Abs. 1 Z 5 in der Fassung BGBl. I Nr. 108/2001 treten an dem auf die Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft. § 71 Abs. 1 erster Satz, vorletzter und letzter Halbsatz, und Abs. 2 erster Satz, vorletzter und letzter Halbsatz, in der Fassung BGBl. I Nr. 108/2001 treten mit 1. Jänner 2002 in Kraft.
+(5) §§ 2 Abs. 16, 29 bis 34, 67 Abs. 1 Z 5 und 71 Abs. 1 Z 11 in der Fassung der Chemikaliengesetz-Novelle 2004, BGBl. I Nr. 98/2004, treten mit 8. Oktober 2005 in Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12141745","since":"1997-03-01"} -->
+<!-- {"label":"§ 78","id":"NOR40055450","since":"2004-08-03","amended_by":"BGBl. I Nr. 98/2004"} -->
 
 **Vollziehungsklausel**
-§ 78. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern die Absätze 7 bis 9 nicht anderes bestimmen, der Bundesminister für Umwelt, Jugend und Familie betraut.
-(2) Der Bundesminister für Umwelt, Jugend und Familie hat bei der Erlassung von Verordnungen
-- 1. gemäß § 3 Abs. 4 hinsichtlich der in § 3 Abs. 1 Z 6 bis 14 angeführten Eigenschaften,
-- 2. gemäß § 6 Abs. 5,
-- 3. gemäß § 7 Abs. 5,
-- 4. gemäß § 8 Abs. 1,
-- 5. gemäß § 9 Abs. 2 hinsichtlich der in § 3 Abs. 1 Z 6 bis 14 angeführten Eigenschaften,
-- 6. gemäß § 14 Abs. 10,
-- 7. gemäß § 17 Abs. 1 bis 3 hinsichtlich der Stoffe, Zubereitungen und Fertigwaren, die im Sinn des § 3 Abs. 1 Z 6 bis 14 gefährlich sind, sowie hinsichtlich sonstiger für die Gesundheit und das Leben gefährlicher Stoffe, Zubereitungen und Fertigwaren,
-- 8. gemäß § 21 Abs. 6 hinsichtlich der Einstufung nach Eigenschaften im Sinne des § 3 Abs. 1 Z 6 bis 14,
-- 9. gemäß § 23 Abs. 2,
-- 10. gemäß § 24 Abs. 6 und 7 hinsichtlich der Kennzeichnung betreffend die Eigenschaften im Sinne des § 3 Abs. 1 Z 6 bis 14,
-- 11. gemäß § 25 Abs. 5,
-- 12. gemäß § 26,
-- 13. gemäß § 34 Abs. 2,
-- 14. gemäß § 51,
-- 15. gemäß § 52 Abs. 5,
-- 16. gemäß § 57 Abs. 2,
-- 17. gemäß § 66 Abs. 2
-das Einvernehmen mit dem Bundesminister für Gesundheit und Konsumentenschutz herzustellen.
-(3) Der Bundesminister für Umwelt, Jugend und Familie hat bei der Erlassung von Verordnungen
+§ 78. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit Abs. 4 und 5 nicht anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat bei der Erlassung von Verordnungen
 - 1. gemäß § 17 Abs. 1 bis 3,
-- 2. gemäß § 23 Abs. 2,
-- 3. gemäß § 24 Abs. 6 und 7,
-- 4. gemäß § 26,
-- 5. gemäß § 30 Abs. 2,
-- 6. gemäß § 32,
-- 7. gemäß § 33,
-- 8. gemäß § 34 Abs. 2,
-das Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten herzustellen.
-(4) Der Bundesminister für Umwelt, Jugend und Familie hat bei der Erlassung von Verordnungen gemäß § 17 Abs. 1 bis 3 das Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft herzustellen, soweit sich die Vorschriften auf Pflanzenschutzmittel, Düngemittel oder Saatgut beziehen.
-(5) Der Bundesminister für Umwelt, Jugend und Familie hat bei der Erlassung von Verordnungen gemäß
-- 1. § 23 Abs. 2,
-- 2. § 24 Abs. 6 und 7,
-- 3. § 25 Abs. 5,
-- 4. § 26
-das Einvernehmen mit dem Bundesminister für Arbeit und Soziales herzustellen.
-(6) Der Bundesminister für Umwelt, Jugend und Familie hat bei der Erlassung von Verordnungen gemäß § 60 Abs. 1 und § 66 Abs. 2 das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
-(7) Mit der Vollziehung des III. Abschnittes und - soweit diese Bestimmungen die Überwachung des Giftverkehrs betreffen - der §§ 58, 59, 60 Abs. 2 und 61 ist der Bundesminister für Gesundheit und Konsumentenschutz betraut. Bei der Erlassung von Verordnungen ist
-- 1. gemäß § 45 Abs. 4 das Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für wirtschaftliche Angelegenheiten,
-- 2. gemäß § 46 Abs. 3 das Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und - soweit sich die Vorschriften auf Pflanzenschutzmittel beziehen - dem Bundesminister für Land- und Forstwirtschaft,
-- 3. gemäß § 60 Abs. 2 das Einvernehmen mit dem Bundesminister für Finanzen
-herzustellen.
-(8) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich der in § 49 enthaltenen Angelegenheiten ist der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Gesundheit und Konsumentenschutz und dem Bundesminister für Umwelt, Jugend und Familie betraut.
-(9) Mit der Vollziehung des § 62 Abs. 2 und des § 67 Abs. 8 ist, soweit es die Mitwirkung von Organen des öffentlichen Sicherheitsdienstes betrifft, der Bundesminister für Inneres betraut.
+- 2. gemäß § 20 Abs. 2, soweit die dort genannten Anlagen betroffen sind,
+- 3. gemäß § 23 Abs. 2,
+- 4. gemäß § 24 Abs. 6 und 7,
+- 5. gemäß § 25 Abs. 5,
+- 6. gemäß § 26,
+- 7. gemäß § 30 Abs. 3,
+- 8. gemäß § 32 Abs. 1,
+- 9. gemäß § 45 Abs. 4
+das Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit herzustellen.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat bei der Erlassung von Verordnungen gemäß § 60 Abs. 1 und 2 und § 66 Abs. 2 das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
+(4) Mit der Vollziehung des § 20 Abs. 3 ist der Bundesminister für Wirtschaft und Arbeit betraut.
+(5) Mit der Vollziehung des § 62 Abs. 2 und des § 67 Abs. 8 ist, soweit es die Mitwirkung von Organen des öffentlichen Sicherheitsdienstes betrifft, der Bundesminister für Inneres betraut.
