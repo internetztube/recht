@@ -137,7 +137,7 @@ Verhandlungsschrift.
 (Übergangsgesetz vom 1. Oktober 1920 in der Fassung BGBl. Nr. 368/1925, § 8 Abs. 5 Eingang und lit. a.)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12064439","since":"1994-01-01","amended_by":"BGBl. Nr. 901/1993"} -->
+<!-- {"label":"§ 15","id":"NOR40007761","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Befreiung von Abgaben.**
 § 15. (1) Die zur Durchführung eines Verfahrens vor der Agrarbehörde
@@ -148,7 +148,7 @@ Verhandlungsschrift.
 - 5. in Angelegenheiten des landwirtschaftlichen Siedlungswesens
 erforderlichen Schriften und die zu diesen Zwecken vor der Agrarbehörde abgeschlossenen Rechtsgeschäfte sind von den Stempel- und Rechtsgebühren befreit.
 (2) Rechtsgeschäfte, die nicht im Rahmen von Verfahren vor der Agrarbehörde abgeschlossen werden, sind von den Stempel- und Rechtsgebühren dann befreit, wenn die mit einem Hinweis auf die Gebührenbefreiung nach dieser Bestimmung versehenen Urkunden beim Finanzamt angezeigt werden und von der Agrarbehörde deren Übereinstimmung mit den Zielen des Gesetzes (Abs. 1 Z 1 bis 5) bescheidmäßig festgestellt wurde.
-(3) Die zur Durchführung der in Abs. 1 genannten Verfahren verwirklichten Rechtsvorgänge oder der in diesen Verfahren vorgelegten Verträge, deren Übereinstimmung mit den Zielen des Gesetzes von der Agrarbehörde festgestellt wurde, erforderlichen bücherlichen Eintragungen sind von den Gerichtsgebühren befreit.
+(3) Grundbuchseintragungen, die zur Durchführung der in Abs. 1 Z 1 und 2 genannten Verfahren verwirklichten Rechtsvorgänge erforderlich sind, sind – ausgenommen die Fälle des § 50 Abs. 2 des Flurverfassungs-Grundsatzgesetzes – von den Gerichtsgebühren befreit.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12058524","since":"1950-09-01"} -->
