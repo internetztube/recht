@@ -20,6 +20,26 @@ language_status: "official"
 **Geltungsbereich**
 § 1. Dieses Bundesgesetz gilt, soweit darin nichts anderes bestimmt wird, nur für Soldaten. Die allgemeinen Strafgesetze finden auf Soldaten insoweit Anwendung, als dieses Bundesgesetz keine besonderen Bestimmungen enthält.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12059516","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+Begriffsbestimmungen
+§ 2. Im Sinne dieses Bundesgesetzes ist
+- 1. Soldat: jeder Angehörige des Präsenzstandes des Bundesheeres (§ 1 des Wehrgesetzes 1990 - WG, BGBl. Nr. 305);
+- 2. Einsatz: das Einschreiten des Bundesheeres oder eines Teiles des Bundesheeres zu einem der im § 2 Abs. 1 WG genannten Zwecke, einschließlich der Bereitstellung und des Anmarsches zu diesem Einschreiten;
+- 3. Wache: ein Soldat, der als Posten, Streife, Bedeckung oder
+Wachbereitschaft im Dienst steht;
+- 4. erheblicher Nachteil: eine Minderung der Einsatzbereitschaft
+des Bundesheeres, ein den Zweck eines Einsatzes gefährdender Mangel an Menschen oder Material oder ein 500 000 S übersteigender Vermögensschaden;
+- 5. Befehl: eine von einem militärischen Vorgesetzten an
+Untergebene gerichtete, für einen Einzelfall geltende Anordnung zu einem bestimmten Verhalten;
+- 6. militärisches Geheimnis: alles, was an militärisch bedeutsamen
+Tatsachen, Gegenständen, Erkenntnissen, Nachrichten und Vorhaben dem Soldaten ausdrücklich als geheim bezeichnet worden ist oder seiner Art nach offenbar nicht ohne Gefahr für die Erfüllung einer Aufgabe des Bundesheeres preisgegeben werden kann;
+- 7. wichtige Meldung: eine dienstliche Mitteilung eines Soldaten,
+die militärisch bedeutsame Tatsachen, Nachrichten und Vorhaben betrifft und ihrer Art nach offenbar nicht ohne Gefahr für die Erfüllung einer Aufgabe des Bundesheeres unterbleiben oder falsch oder verspätet erstattet werden kann;
+- 8. wichtiger Befehl: ein Befehl, der militärisch bedeutsame
+Tatsachen, Nachrichten und Vorhaben betrifft und dessen rechtzeitige und richtige Befolgung der Art des Befehles nach offenbar nicht ohne Gefahr für die Erfüllung einer Aufgabe des Bundesheeres unterbleiben kann.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12059517","since":"1975-01-01","amended_by":"BGBl. Nr. 511/1974"} -->
 
@@ -33,11 +53,76 @@ Befolgung strafgesetzwidriger Befehle
 **Furcht vor persönlicher Gefahr**
 § 4. Furcht vor persönlicher Gefahr entschuldigt eine Tat nicht, wenn es die soldatische Pflicht verlangt, die Gefahr zu bestehen.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12059519","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+Weisungen und Erziehungsmaßnahmen
+§ 5. Während des Präsenz- oder Ausbildungsdienstes sind Weisungen (§ 51 StGB, § 19 JGG 1988) und familien- und jugendwohlfahrtsrechtliche Verfügungen (§ 2 JGG 1988), soweit ihre Durchführung oder Einhaltung mit dem Dienst unvereinbar ist, ohne Rücksicht darauf, ob sie vor oder während des Präsenz- oder Ausbildungsdienstes ausgesprochen worden sind, außer Wirksamkeit gesetzt.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12059520","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+Gesetzliche Wirkungen von Verurteilungen
+§ 6. (1) Mit jeder Verurteilung wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe sind außer den sonst eintretenden nachteiligen Folgen noch folgende Wirkungen kraft Gesetzes verbunden:
+- 1. bei Soldaten, die in einem Dienstverhältnis zum Bund stehen, die Entlassung aus dem Dienstverhältnis,
+- 2. bei allen Offizieren, Unteroffizieren und Chargen die Zurücksetzung zum „Rekrut'' (Degradierung),
+- 3. die Unfähigkeit zur Beförderung im Bundesheer.
+(2) Die Unfähigkeit zur Beförderung im Bundesheer tritt auch dann ein, wenn der Verurteilte weder Soldat ist noch dem Ruhe- oder Reservestand des Bundesheeres angehört.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12059521","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+II. HAUPTSTÜCK
+Besonderer Teil
+I. Straftaten gegen die Wehrpflicht
+Nichtbefolgung des Einberufungsbefehles
+§ 7. (1) Wer der Einberufung
+- 1. zum Grundwehrdienst oder
+- 2. zu einer Truppenübung oder
+- 3. zu einer Kaderübung oder
+- 4. zu einem Einsatzpräsenzdienst oder
+- 5. zu einer außerordentlichen Übung oder
+- 6. zu einem Aufschubpräsenzdienst
+nicht Folge leistet, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
+(2) Wer der Einberufung
+- 1. zum Grundwehrdienst oder
+- 2. zu einer Truppenübung
+länger als 30 Tage nicht Folge leistet, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(3) Wer der Einberufung
+- 1. zu einer Kaderübung oder
+- 2. zu einem Einsatzpräsenzdienst oder
+- 3. zu einer außerordentlichen Übung oder
+- 4. zu einem Aufschubpräsenzdienst
+länger als acht Tage nicht Folge leistet, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12059522","since":"1975-01-01","amended_by":"BGBl. Nr. 511/1974"} -->
 
 **Unerlaubte Abwesenheit**
 § 8. Wer seine Truppe, militärische Dienststelle oder den ihm sonst zugewiesenen Aufenthaltsort verläßt oder ihnen fernbleibt und sich dadurch, wenn auch nur fahrlässig, dem Dienst für länger als vierundzwanzig Stunden entzieht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen, entzieht er sich aber dem Dienst für länger als acht Tage, mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12059523","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**Desertion**
+§ 9. (1) Wer sich auf die im § 8 angeführte Weise dem Dienst im Bundesheer für immer oder dem Dienst im Einsatz nach § 2 Abs. 1 lit. a oder b WG zu entziehen sucht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Wer jedoch ohne Beziehung auf einen Einsatz nach § 2 Abs. 1 lit. a WG das erste Mal desertiert ist, sich binnen sechs Wochen aus freien Stücken stellt und bereit ist, seine Dienstpflicht zu erfüllen, ist nicht wegen Desertion, sondern wegen unerlaubter Abwesenheit nach § 8 zu bestrafen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12059524","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**Herbeiführung der Dienstuntauglichkeit**
+§ 10. (1) Wer in der Absicht, sich seinem Dienst zu entziehen, seine gänzliche oder teilweise Dienstuntauglichkeit herbeiführt, ist, wenn er sich dadurch, wenn auch nur fahrlässig, seinem Dienst für länger als vierundzwanzig Stunden entzieht, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen, entzieht er sich aber seinem Dienst für länger als acht Tage, mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(2) Wer sich aber durch Herbeiführung seiner gänzlichen oder teilweisen Dienstuntauglichkeit dem Dienst im Bundesheer für immer oder dem Dienst im Einsatz nach § 2 Abs. 1 lit. a oder b WG zu entziehen sucht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(3) Wer, bevor er Soldat geworden ist, eine der im Abs. 1 bezeichneten Taten begeht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen und wer, bevor er Soldat geworden ist, die im Abs. 2 bezeichnete Tat begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12059525","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**Dienstentziehung durch Täuschung**
+§ 11. (1) Wer sich durch grobe Täuschung über Tatsachen, insbesondere durch Vortäuschung gänzlicher oder teilweiser Dienstuntauglichkeit, wenn auch nur fahrlässig, seinem Dienst für länger als acht Tage entzieht, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(2) Wer sich aber auf die im Abs. 1 bezeichnete Weise dem Dienst im Bundesheer für immer oder dem Dienst im Einsatz nach § 2 Abs. 1 lit. a oder b WG zu entziehen sucht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(3) Wer, bevor er Soldat geworden ist, die im Abs. 1 bezeichnete Tat begeht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen und wer, bevor er Soldat geworden ist, die im Abs. 2 bezeichnete Tat begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12059526","since":"1975-01-01","amended_by":"BGBl. Nr. 511/1974"} -->
@@ -240,6 +325,22 @@ ist, wenn die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht 
 **Unterdrückung von Eingaben**
 § 37. (1) Wer einen Untergebenen oder Rangniedereren durch Befehle, Zuwendung oder Versprechen von Geschenken oder anderen Vorteilen oder durch Drohungen zu bewegen sucht, eine Anzeige, Meldung, Beschwerde oder andere Eingabe zu unterlassen oder zurückzuziehen, ist, wenn die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer eine solche Eingabe eines Untergebenen oder Rangniedereren, die er weiterzuleiten oder selbst zu erledigen hätte, unterdrückt.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12059552","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+**VI. Straftaten gegen die Pflichten im Einsatz**
+**Besondere Dienstpflichtverletzung im Einsatz**
+§ 38. (1) Wer im Einsatz nach § 2 Abs. 1 lit. a WG eine der in den §§ 9 Abs. 1, 10 Abs. 2 und Abs. 3 zweiter Fall, 11 Abs. 2 und Abs. 3 zweiter Fall, 14, 16, 19, 21, 24 Abs. 2 zweiter Fall, 29 zweiter Fall und 31 dieses Bundesgesetzes mit Strafe bedrohten Handlungen begeht und dadurch, wenn auch nur fahrlässig,
+- 1. eine Gefahr für das Leben, die Gesundheit oder die körperliche Sicherheit von Menschen oder die Gefahr eines erheblichen Nachteils (§ 2 Z 4) herbeiführt oder
+- 2. in seiner Truppe die Ordnung oder persönliche Einsatzbereitschaft erheblich beeinträchtigt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2) Wer aus einem verwerflichen Beweggrund
+- 1. im Einsatz nach § 2 Abs. 1 lit. a WG eine der im Abs. 1 angeführten nach diesem Bundesgesetz strafbaren Handlungen begeht oder
+- 2. im Einsatz seine Dienstpflicht verletzt und dadurch, wenn auch nur fahrlässig, eine der im Abs. 1 unter Z 1 und 2 bezeichneten Folgen herbeiführt, ist mit Freiheitsstrafe von einem bis zu fünf Jahren zu bestrafen.
+(3) Wer im Einsatz nach § 2 Abs. 1 lit. a WG eine der in den §§ 7 Abs. 2 und 3, 8 zweiter Fall, 10 Abs. 1 zweiter Fall, 11 Abs. 1, 12, 13, 22, 24 Abs. 1 und Abs. 2 erster Fall, 25, 26 Abs. 1, 27 zweiter Fall, 29 erster Fall, 30, 32 bis 36 dieses Bundesgesetzes mit Strafe bedrohten Handlungen aus einem verwerflichen Beweggrund begeht oder durch eine solche strafbare Handlung, wenn auch nur fahrlässig, eine der im Abs. 1 unter Z 1 oder 2 bezeichneten Folgen herbeiführt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(4) Wer im Einsatz nach § 2 Abs. 1 lit. a WG eine der in den §§ 7 Abs. 1, 8 erster Fall, 10 Abs. 1 erster Fall und Abs. 3 erster Fall, 11 Abs. 3 erster Fall, 23, 27 erster Fall und 37 dieses Bundesgesetzes mit Strafe bedrohten Handlungen aus einem verwerflichen Beweggrund begeht oder durch eine solche strafbare Handlung, wenn auch nur fahrlässig, eine der im Abs. 1 Z 1 oder 2 bezeichneten Folgen herbeiführt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(5) Die vorstehenden Absätze sind nicht anzuwenden, wenn die Tat nach anderen Bestimmungen mit strengerer Strafe bedroht ist; sind die vorstehenden Bestimmungen anzuwenden, so ist die gleichzeitige Anwendung einer anderen Strafbestimmung dieses Bundesgesetzes ausgeschlossen.
+(6) Einem verwerflichen Beweggrund steht es gleich, wenn der Täter aus Furcht vor persönlicher Gefahr handelt, obwohl er nach seinen soldatischen Pflichten dazu verhalten ist, sich der Gefahr auszusetzen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12059553","since":"1971-01-01"} -->
