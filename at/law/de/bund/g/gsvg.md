@@ -440,12 +440,12 @@ Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 
   - a) für die gemäß § 2 Abs. 1 Z 1 bis 3 Pflichtversicherten die monatliche Beitragsgrundlage gemäß § 25 Abs. 4 Z 1; § 25 Abs. 4 Z 1 letzter Satz ist anzuwenden;
   - b) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die im § 25 Abs. 4 Z 2 genannten Beträge;
 bestehen in einem Kalendermonat Pflichtversicherungen gemäß § 2 Abs. 1 Z 1 bis 3 und § 2 Abs. 1 Z 4, so ist die Beitragsgrundlage gemäß lit. a anzuwenden;
-- 2. in allen anderen Fällen die Summe der gemäß § 25 Abs. 2 für das drittvorangegangene Kalenderjahr festgestellten Beitragsgrundlagen, geteilt durch die Zahl der Beitragsmonate der Pflichtversicherung in diesem Kalenderjahr, vervielfacht mit dem Produkt aus der Aufwertungszahl (§ 47) des Kalenderjahres, in das der Beitragsmonat (§ 25 Abs. 10) fällt, und aus den Aufwertungszahlen der beiden vorangegangenen Kalenderjahre. Dieser Betrag ist auf volle Schilling zu runden. Konnte die Beitragsgrundlage gemäß § 25 für das drittvorangegangene Kalenderjahr noch nicht festgestellt werden, weil der für die Beitragsbemessung maßgebende Einkommensteuerbescheid oder Einkommensnachweis noch nicht vorliegt, sind die Beitragsgrundlagen des Kalenderjahres heranzuziehen, in dem die Beitragsbemessung gemäß § 25 Abs. 6 erfolgt ist. Bei der Vervielfachung ist das Produkt der Aufwertungszahlen entsprechend zu ergänzen.
+- 2. in allen anderen Fällen die Summe der gemäß § 25 Abs. 2 für das drittvorangegangene Kalenderjahr festgestellten Beitragsgrundlagen, geteilt durch die Zahl der Beitragsmonate der Pflichtversicherung in diesem Kalenderjahr, vervielfacht mit dem Produkt aus der Aufwertungszahl (§ 47) des Kalenderjahres, in das der Beitragsmonat (§ 25 Abs. 10) fällt, und aus den Aufwertungszahlen der beiden vorangegangenen Kalenderjahre. Dieser Betrag ist auf Cent zu runden. Konnte die Beitragsgrundlage gemäß § 25 für das drittvorangegangene Kalenderjahr noch nicht festgestellt werden, weil der für die Beitragsbemessung maßgebende Einkommensteuerbescheid oder Einkommensnachweis noch nicht vorliegt, sind die Beitragsgrundlagen des Kalenderjahres heranzuziehen, in dem die Beitragsbemessung gemäß § 25 Abs. 6 erfolgt ist. Bei der Vervielfachung ist das Produkt der Aufwertungszahlen entsprechend zu ergänzen.
 Die vorläufige Beitragsgrundlage darf die in § 25 Abs. 4 und 5 genannten Beträge nicht unter- oder überschreiten.
-(2) Der gemäß Abs. 1 ermittelte Betrag ist zum Zweck der Feststellung der Beiträge um 9,3% zu erhöhen und auf volle Schilling zu runden. Dies gilt insoweit nicht, als dadurch die vorläufige Beitragsgrundlage den in § 25 Abs. 5 genannten Betrag überschreiten würde.
+(2) Der gemäß Abs. 1 ermittelte Betrag ist zum Zweck der Feststellung der Beiträge um 9,3% zu erhöhen und auf Cent zu runden. Dies gilt insoweit nicht, als dadurch die vorläufige Beitragsgrundlage den in § 25 Abs. 5 genannten Betrag überschreiten würde.
 (3) Die vorläufige Beitragsgrundlage ist, sofern nichts anderes bestimmt ist, in Anwendung der Bestimmungen dieses Bundesgesetzes der Beitragsgrundlage gemäß § 25 gleichzuhalten.
-(4) Versicherte, die auf Grund gesamtvertraglicher und satzungsmäßiger Regelungen Anspruch auf Sachleistungen gemäß § 85 Abs. 3 erster Satz haben, sind berechtigt, über Antrag gegen Entrichtung eines erhöhten Beitrages Geldleistungen gemäß § 85 Abs. 2 lit. c und § 96 Abs. 2 in Anspruch zu nehmen. Für Beginn und Ende dieser Berechtigung gilt § 9 Abs. 2 und 3 mit der Maßgabe, daß eine Erklärung im Sinne des § 9 Abs. 3 Z 1 vom Versicherten frühestens zum Ende des auf den Beginn der Berechtigung folgenden Kalenderjahres und im übrigen jeweils zum Ende des Kalenderjahres wirksam abgegeben werden kann. Die Beitragserhöhung beträgt S 919 monatlich. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag.
-(5) Die Bestimmungen des Abs. 3 gelten für pflichtversicherte Pensionisten (§ 3 Abs. 1 Z 1) mit der Maßgabe, daß von jener Beitragsgrundlage auszugehen ist, die sich unter Berücksichtigung der Pension ergäbe.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 2/2002)
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 141/2002)
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12117779","since":"2000-01-01","amended_by":"BGBl. I Nr. 175/1999"} -->
@@ -1137,6 +1137,20 @@ Die Höhe der baren Leistungen darf 80 vH der dem Versicherten tatsächlich erwa
 - 2. die auf Grund der Bestimmung des § 27 Abs. 4 erster Satz monatlich einen von der Höchstbeitragsgrundlage (§ 25 Abs. 5) bemessenen Beitrag zu leisten haben;
 - 3. deren Beitragsschuld gemäß § 35 Abs. 7 gestundet ist.
 
+## § 85a
+<!-- {"label":"§ 85a","id":"NOR40034692","since":"2002-01-01","amended_by":"BGBl. I Nr. 141/2002"} -->
+
+**Optionsmöglichkeit für Sach- bzw. Geldleistungsberechtigte**
+§ 85a. (1) Versicherte, die auf Grund gesamtvertraglicher und satzungsmäßiger Regelungen Anspruch auf Sachleistungen nach § 85 Abs. 3 erster Satz haben, sind, soweit die Satzung dies vorsieht, berechtigt, über Antrag gegen Entrichtung eines Zusatzbeitrages
+- 1. Geldleistungen nach § 96 Abs. 2 oder
+- 2. Geldleistungen nach § 85 Abs. 2 lit. c und § 96 Abs. 2
+in Anspruch zu nehmen. Die Höhe des jeweiligen Zusatzbeitrages ist unter Bedachtnahme auf das Leistungsaufkommen und die finanzielle Leistungsfähigkeit des Versicherungsträgers durch die Satzung festzusetzen. Versicherte, die nicht ausschließlich nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind, haben abweichend von § 274 Abs. 4 die vollen Beiträge zu entrichten. Für Beginn und Ende dieser Berechtigung gilt § 9 Abs. 2 und 3 mit der Maßgabe, dass eine Erklärung im Sinne des § 9 Abs. 3 Z 1 vom Versicherten frühestens zum Ende des auf den Beginn der Berechtigung folgenden Kalenderjahres und im Übrigen jeweils zum Ende des Kalenderjahres wirksam abgegeben werden kann.
+(2) Versicherte, für die auf Grund gesamtvertraglicher und satzungsmäßiger Regelungen anstelle der Sachleistungen bare Leistungen nach § 85 Abs. 3 zweiter Satz gewährt werden, sind, soweit die Satzung dies vorsieht, berechtigt, über Antrag gegen Entrichtung eines Zusatzbeitrages
+- 1. Sachleistungen nach § 85 Abs. 3 erster Satz oder
+- 2. Sachleistungen nach § 85 Abs. 3 erster Satz unter Beibehaltung der Geldleistungen nach § 96 Abs. 2
+in Anspruch zu nehmen. Für die Höhe des jeweiligen Zusatzbeitrages gilt Abs. 1 zweiter Satz entsprechend. Für Beginn und Ende dieser Berechtigung gilt Abs. 1 dritter Satz entsprechend.
+(3) Der Versicherungsträger hat jährlich bis zum 31. März des Folgejahres, erstmals für das Kalenderjahr 2002 bis zum 31. März 2003, dem Bundesminister für soziale Sicherheit und Generationen einen Bericht darüber vorzulegen, ob und wie die Einnahmen- und Risikostruktur des Versicherungsträgers durch die Optionsmöglichkeit nach Abs. 1 und 2 beeinflusst werden.
+
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40027115","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
 
@@ -1282,7 +1296,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 
 **Kostentragung und Kostenersatz an Versicherte bei Anstaltspflege**
 § 96. (1) Anstaltspflege ist in der allgemeinen Gebührenklasse einer Krankenanstalt zu gewähren.
-(2) Für Versicherte, die ärztliche Hilfe nur in Form von Geldleistungen gemäß § 85 Abs. 2 lit. c erhalten, kann die Satzung bestimmen, daß im Falle der Wahl einer Krankenanstalt ohne allgemeine Gebührenklasse oder der Wahl einer höheren Gebührenklasse (Sonderklasse) Kostenersätze für Sondergebühren und Operationen nach einem Vergütungstarif, der einen Bestandteil der Satzung darstellt, gewährt werden. Im Vergütungstarif können auch Pauschalsätze festgelegt werden. Diese Leistungen dürfen 80 v. H. der in Rechnung gestellten Beträge nicht überschreiten. Bei Vorliegen einer Berechtigung im Sinne des § 25a Abs. 4 und 5 entsteht die Anspruchsberechtigung auf diese Leistungen nach Ablauf von sechs Monaten ab Beginn der Berechtigung; § 105 Abs. 2 erster und dritter Satz gilt entsprechend; die Frist von sechs Monaten verkürzt sich um die Dauer eines unmittelbar vor dem Beginn dieser Berechtigung bestandenen Anspruches auf Geldleistungen gemäß § 85 Abs. 2 lit. c.
+(2) Für Versicherte, die ärztliche Hilfe nur in Form von Geldleistungen gemäß § 85 Abs. 2 lit. c erhalten, kann die Satzung bestimmen, daß im Falle der Wahl einer Krankenanstalt ohne allgemeine Gebührenklasse oder der Wahl einer höheren Gebührenklasse (Sonderklasse) Kostenersätze für Sondergebühren und Operationen nach einem Vergütungstarif, der einen Bestandteil der Satzung darstellt, gewährt werden. Im Vergütungstarif können auch Pauschalsätze festgelegt werden. Diese Leistungen dürfen 80 v. H. der in Rechnung gestellten Beträge nicht überschreiten. Bei Vorliegen einer Berechtigung im Sinne des § 85a Abs. 1 Z 1 oder 2 entsteht die Anspruchsberechtigung auf diese Leistungen nach Ablauf von sechs Monaten ab Beginn der Berechtigung; § 105 Abs. 2 erster und dritter Satz gilt entsprechend; die Frist von sechs Monaten verkürzt sich um die Dauer eines unmittelbar vor dem Beginn dieser Berechtigung bestandenen Anspruches auf Geldleistungen gemäß § 85 Abs. 2 lit. c.
 
 ## § 96a
 <!-- {"label":"§ 96a","id":"NOR12098575","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
@@ -3941,7 +3955,7 @@ gebührt zu der für Jänner 1999 auszuzahlenden Pension eine zusätzliche Ausgl
 § 281. (1) Es treten in Kraft:
 - 1. mit 1. Juli 1999 der 5. Unterabschnitt des Abschnittes II des Ersten Teiles und § 229e in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999;
 - 2. mit 1. Jänner 2000 die §§ 26 Überschrift, Abs. 3 und 5, 85 Abs. 3 sowie 86 Abs. 5 lit. d und e in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999;
-- 3. mit 1. Jänner 2003 § 87 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999.
+- 3. mit 1. Jänner 2005 § 87 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1999.
 (2) Für den Fall, daß
 - 1. die Mitglieder einer der im § 3 Abs. 3 Z 1 und Z 3 genannten Berufsgruppen,
 - 2. die Mitglieder einer der im § 2 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, genannten Berufsgruppen und
@@ -3950,7 +3964,7 @@ ab dem 1. Jänner 2000 in der Kranken- und Pensionsversicherung nach diesem Bund
 (3) Für Pensionen, deren Stichtag nach dem 31. Dezember 1999 liegt und deren Bezieher während ihrer freiberuflichen Erwerbstätigkeit ab dem 1. Jänner 2000 nach § 2 Abs. 1 Z 4 in der Krankenversicherung pflichtversichert waren, sind die Voraussetzungen des § 4 Abs. 2 Z 6 lit. a erst ab dem 1. Jänner 2000 zu prüfen.
 (4) Personen, die am 31. Dezember 1999 von der Pflichtversicherung in der Krankenversicherung ausgenommen waren, sind Personen gleichzuhalten, die gemäß § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen sind.
 (4a) Die im § 3 Abs. 3 Z 4 in der am 31. Dezember 1999 geltenden Fassung genannten freiberuflich tätigen bildenden Künstler sind bis zum Ablauf des 31. Dezember 2000, unter Anwendung des § 194 Abs. 2 in der am 31. Dezember 1999 geltenden Fassung, nach den für sie jeweils geltenden Bestimmungen dieses Bundesgesetzes pflichtversichert.
-(4b) Personen, die im Jahr 1999 durch mindestens sechs Monate gemäß § 85 Abs. 2 lit. c in Verbindung mit Abs. 3 anstelle von Sachleistungen Anspruch auf die Gewährung von baren Leistungen haben und für die in der Zeit vom 1. Jänner 2000 bis längstens 31. Dezember 2001 auch nach anderen bundesgesetzlichen Vorschriften eine Pflichtversicherung in der Krankenversicherung begründet wird, haben weiterhin Anspruch auf die Gewährung von baren Leistungen, solange keine Änderung des maßgeblichen Sachverhaltes eintritt und unbeschadet der Bestimmungen des § 274 Abs. 4 die vollen Beiträge entrichtet werden. Voraussetzung für einen solchen Anspruch ist die Entrichtung eines Beitrages gemäß § 25a Abs. 4.
+(Anm.: Abs. 4b aufgehoben durch BGBl. I Nr. 141/2002)
 (5) § 259 Abs. 9 ist ab 1. Jänner 2000 mit folgenden Maßgaben anzuwenden:
 - 1. § 130 Abs. 3 in der am 30. Juni 1993 geltenden Fassung ist weiterhin maßgebend, sofern nach dem Stichtag der weggefallenen Leistung kein weiterer Beitragsmonat der Pflichtversicherung erworben worden ist.
 - 2. Abweichend von § 139 in der am 30. Juni 1993 geltenden Fassung ist der Steigerungsbetrag nach den Z 3 bis 5 zu ermitteln, sofern mindestens ein Beitragsmonat der Pflichtversicherung nach dem Stichtag der weggefallenen Leistung erworben worden ist (§ 130 Abs. 3).
@@ -4149,6 +4163,13 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 **Schlussbestimmungen zu Art. 8 des Bundesgesetzes BGBl. I Nr. 131/2001**
 § 293. (1) Die §§ 46 Abs. 1, 254 lit. e und 280 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft.
 (2) § 46 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 31. Dezember 2001 begründet wird.
+
+## § 296
+<!-- {"label":"§ 296","id":"NOR40035502","since":"2002-01-01","amended_by":"BGBl. I Nr. 141/2002"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 141/2002 (27. Novelle)**
+§ 296. (Anm.: Abs. 1 bis 4 treten mit 21.8.2002 in Kraft)
+(5) § 102c in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2001 ist für Geburten ab dem 1. Juli 2000 bis einschließlich 31. Dezember 2001, mit der Maßgabe anzuwenden, dass der Bezug von Kinderbetreuungsgeld eines Elternteils nach dem KBGG, BGBl. I Nr. 103/2001, ab dem 1. Jänner 2002 das Ruhen der Teilzeitbeihilfe dieses Elternteils zur Folge hat.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
