@@ -541,7 +541,8 @@ Gegenstand der Arbeitsrechtssachen
 - 4. zwischen juristischen Personen, die zur Gewährung von Ruhegenüssen, Versorgungsgenüssen oder ähnlichen einem früheren Arbeitsverhältnis entspringenden Leistungen errichtet und keine Sozialversicherungsträger sind, und Personen, die solche Leistungen beanspruchen;
 - 5. über Ansprüche nach dem Bauarbeiter-Urlaubsgesetz 1972, BGBl. Nr. 414, zwischen der Urlaubskasse und Arbeitgebern oder Arbeitnehmern mit Ausnahme des im § 25 des Bauarbeiter-Urlaubsgesetzes 1972 geregelten Verfahrens;
 - 5a. Über Ansprüche nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz, BGBl. Nr. 129/1957, in der jeweils geltenden Fassung, zwischen der Urlaubs- und Abfertigungskasse und Arbeitgebern;
-- 6. über Ansprüche gegen die Gehaltskasse auf Zahlung der nach dem Gehaltskassengesetz 1959, BGBl. Nr. 254, gebührenden Bezüge.
+- 6. über Ansprüche gegen die Gehaltskasse auf Zahlung der nach dem Gehaltskassengesetz 1959, BGBl. Nr. 254, gebührenden Bezüge;
+- 7. zwischen Arbeitnehmern und der Mitarbeitervorsorgekasse (MV-Kasse) oder gleichartigen Leistungsträgern im Zusammenhang mit gesetzlichen Abfertigungsansprüchen.
 (2) Ferner sind Arbeitsrechtssachen Streitigkeiten über Rechte oder Rechtsverhältnisse, die sich aus dem II. oder V. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974 (betriebsverfassungsrechtliche Streitigkeiten), oder aus gleichartigen bundesrechtlichen Bestimmungen ergeben.
 
 ## § 51
