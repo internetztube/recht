@@ -318,6 +318,22 @@ Abweichungen
 - 2. im Arbeitszeitplan in den Fällen des Art. 14 Abs. 1 der Verordnung (EWG) Nr. 3820/85,
 - 3. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
 
+## § 22d
+<!-- {"label":"§ 22d","id":"NOR12113613","since":"1997-01-11","amended_by":"BGBl. I Nr. 5/1997"} -->
+
+Abschnitt 5b
+Sonderbestimmungen für Arbeitnehmer in Verkaufsstellen
+§ 22d. (1) Arbeitnehmer in Verkaufsstellen gemäß § 1 Abs. 1 bis 3 des Öffnungszeitengesetzes 1991, BGBl. Nr. 50/1992, dürfen an Samstagen nach 13 Uhr beschäftigt werden, soweit die jeweils geltenden Öffnungszeitenvorschriften das Offenhalten dieser Verkaufsstellen zulassen.
+(2) Wird ein Arbeitnehmer gemäß Abs. 1 an einem Samstag nach 13 Uhr beschäftigt, hat der folgende Samstag zur Gänze arbeitsfrei zu bleiben, soweit die Abs. 3 bis 5 nicht anderes bestimmen.
+(3) Ein Arbeitnehmer darf am folgenden Samstag beschäftigt werden, wenn er nach 13 Uhr beschäftigt wurde mit
+- 1. Verkaufstätigkeiten, die nach den §§ 17 und 18 oder einer Verordnung gemäß § 12 zulässig sind,
+- 2. Verkaufstätigkeiten an den letzten vier Samstagen vor dem 24. Dezember,
+- 3. der Kundenbedienung nach § 8 des Öffnungszeitengesetzes 1991,
+- 4. Abschlußarbeiten gemäß § 3 Abs. 2.
+(4) Die Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, die schriftliche Einzelvereinbarung kann zulassen, daß innerhalb eines Zeitraumes von vier Wochen die Beschäftigung an zwei Samstagen zulässig ist. In diesem Fall haben die übrigen Samstage dieses Zeitraumes arbeitsfrei zu bleiben.
+(5) Der Kollektivvertrag kann weitere Abweichungen zulassen.
+(6) Abs. 1 bis 5 gelten auch für Tätigkeiten gemäß § 7 des Öffnungszeitengesetzes 1991.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12100011","since":"1984-07-01"} -->
 
@@ -349,10 +365,10 @@ Aushang der Ruhezeitenregelung
 (4) Anzeigen gemäß § 10 Abs. 2, § 11 Abs. 2 und 4 und § 12 Abs. 3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12108827","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 27","id":"NOR12113614","since":"1997-01-11","amended_by":"BGBl. I Nr. 5/1997"} -->
 
 Strafbestimmungen
-§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 7, 8 und 9 Abs. 1 bis 3 und 5 und den §§ 10 bis 18, 22b, 22c Satz 2 und 23 bis 25 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 500 S bis 30 000 S zu bestrafen.
+§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 7, 8 und 9 Abs. 1 bis 3 und 5 und den §§ 10 bis 18, 22b, 22c Satz 2, 22d und 23 bis 25 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 500 S bis 30 000 S zu bestrafen.
 (1a) Ebenso sind Arbeitgeber und deren Bevollmächtigte zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 6 Abs. 1 Unterabsatz 2 bis 4, Art. 8 Abs. 3 bis 6 oder Art. 12 Satz 2 der Verordnung (EWG) Nr. 3820/85 nicht gewähren.
 (2) Besteht bei einer Bezirksverwaltungsbehörde (Berghauptmannschaft) der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 (3) Kommt im internationalen Straßenverkehr als verletzte Verwaltungsvorschrift je nach der Fahrtstrecke entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
@@ -382,7 +398,7 @@ Strafbestimmungen
 (2) Die Bestimmungen dieses Bundesgesetzes sind auch auf strafbare Handlungen oder Unterlassungen anzuwenden, die vor seinem Inkrafttreten begangen worden sind, sofern diese dadurch nicht einer strengeren Strafe unterliegen als nach den bisher geltenden Vorschriften.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12100019","since":"1984-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR12113615","since":"1997-01-11","amended_by":"BGBl. I Nr. 5/1997"} -->
 
 **Aufhebung von Rechtsvorschriften**
 § 31. (1) Mit Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
@@ -407,6 +423,7 @@ Strafbestimmungen
 - 1. das Feiertagsruhegesetz 1957, BGBl. Nr. 153, in der Fassung des Bundesgesetzes BGBl. Nr. 264/1967;
 - 2. die Verordnung des Staatsamtes für soziale Verwaltung vom 29. Oktober 1945, StGBl. Nr. 212, über die Lohnzahlung an Feiertagen, in der Fassung des Bundesgesetzes BGBl. Nr. 105/1961;
 - 3. § 12 Abs. 3 und 4 des Arbeitszeitgesetzes, BGBl. Nr. 461/1969, in der Fassung der Bundesgesetze BGBl. Nr. 238/1971, 2/1975 und 354/1981.
+(3) Mit Inkrafttreten der Änderungen durch das Bundesgesetz BGBl. I Nr. 5/1997 tritt Abschnitt XVII Z 1 der Arbeitsruhegesetz-Verordnung, BGBl. Nr. 149/1984, außer Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12100020","since":"1984-07-01"} -->
