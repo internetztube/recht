@@ -1387,7 +1387,7 @@ Verwendungsdauer
 - 1. Zeiten, in denen der Vertragsassistent nach Art. VI des Bundesgesetzes BGBl. Nr. 612/1983 oder nach § 29f in der bis zum 30. Juni 1997 geltenden Fassung oder gemäß § 29h freizustellen war oder Anspruch auf Gewährung der erforderlichen freien Zeit hatte,
 - 2. Zeiten von Karenzurlauben gemäß § 29b Abs. 8.
 (6) Das Dienstverhältnis eines Vertragsassistenten, der sich am 30. September 1996 seit mehr als zwei Jahren in dieser Verwendung befindet und der bis zum spätest möglichen Zeitpunkt der Antragstellung auf Verlängerung seines Dienstverhältnisses gemäß § 52a Abs. 1 zwar die Voraussetzungen des § 52a Abs. 2 Z 4, noch nicht aber die des § 52a Abs. 2 Z 2 erfüllt, ist abweichend von Abs. 2 bis 5 auf Antrag um zwei Jahre zu verlängern. Wird innerhalb dieses Zeitraumes das fehlende Erfordernis erbracht, so gilt das Dienstverhältnis mit dem auf die Erfüllung des Erfordernisses folgenden Monatsersten als gemäß § 52a Abs. 1 verlängert.
-(7) Die Weiterbestellung eines gemäß § 51 Abs. 5 aufgenommenen Vertragsassistenten bedarf der Zustimmung des Bundesministers für Wissenschaft, Verkehr und Kunst.
+(7) Die Weiterbestellung eines gemäß § 51 Abs. 5 aufgenommenen Vertragsassistenten bedarf der Zustimmung des Bundesministers für Wissenschaft und Verkehr.
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"NOR12113061","since":"1996-10-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -1412,7 +1412,7 @@ Dienstverhältnis auf unbestimmte Zeit
 § 52b. (1) Auf Antrag des Vertragsassistenten ist eine Verlängerung seines Dienstverhältnisses auf unbestimmte Zeit zulässig.
 Voraussetzungen dafür sind:
 - 1. die Erfüllung der Bedingungen des § 52a Abs. 2;
-- 2. die Feststellung des Bundesministers für Wissenschaft, Verkehr und Kunst, daß der Antragsteller die für eine unbefristete Verwendung in der betreffenden Universitäts(Hochschul)einrichtung erforderlichen Leistungsnachweise in
+- 2. die Feststellung des Bundesministers für Wissenschaft und Verkehr, daß der Antragsteller die für eine unbefristete Verwendung in der betreffenden Universitäts(Hochschul)einrichtung erforderlichen Leistungsnachweise in
   - a) der wissenschaftlichen, künstlerischen oder künstlerisch-wissenschaftlichen Tätigkeit (Forschung bzw. Erschließung der Künste),
   - b) im Lehrbetrieb unter Bedachtnahme auf die pädagogische und didaktische Befähigung sowie
   - c) bei der mit der Erfüllung der wissenschaftlichen, künstlerischen oder künstlerisch-wissenschaftlichen Aufgaben der betreffenden Universität (Hochschule) verbundenen Verwaltungstätigkeit
@@ -1674,7 +1674,8 @@ in einer Verwendung des Krankenpflegedienstes
 - 1. nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen wird und
 - 2. außerdem die Erfordernisse des § 59 Abs. 1 Z 1 und 2 erfüllt,
 gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzungszulage nach den Abs. 4 und 5 und eine Vergütung nach den Abs. 6 und 7.
-(2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des § 59 Abs. 1 Z 1 auch dann als erfüllt, wenn der Vertragsbedienstete eine Sanitätsausbildung aufweist, die vom Bundesminister für Gesundheit, Sport und Konsumentenschutz als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen: Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und Geschlechtskrankheiten, Hals-, Nasen- und Ohrenkrankheiten, Augenkrankheiten, Rehabilitation und Psychosomatik.
+(2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des § 59 Abs. 1 Z 1 auch dann als erfüllt, wenn der Vertragsbedienstete eine Sanitätsausbildung aufweist, die vom Bundesminister für Arbeit, Gesundheit und Soziales als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen:
+Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und Geschlechtskrankheiten, Hals-, Nasen- und Ohrenkrankheiten, Augenkrankheiten, Rehabilitation und Psychosomatik.
 (3) Anspruchsbegründende Tätigkeiten im Sinne des Abs. 1 sind:
 - 1. Tätigkeiten des gehobenen medizinisch-technischen Dienstes und des medizinisch-technischen Fachdienstes,
 - 2. Tätigkeiten im Heeresspital, in einem Militärspital, in einer Sanitätsanstalt, in einer Feldambulanz und bei einer Stellungskommission
