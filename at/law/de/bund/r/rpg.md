@@ -57,12 +57,12 @@ Ablauf der Ausbildung
 (4) Wünschen des Rechtspraktikanten zu der vom Präsidenten des Oberlandesgerichtes und vom Vorsteher des Gerichtes zu treffenden Auswahl soll nach Maßgabe der Erfordernisse der Ausbildung und der dienstlichen Interessen tunlichst entsprochen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12034231","since":"1988-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40034562","since":"2002-09-01","amended_by":"BGBl. I Nr. 136/2002"} -->
 
 Gestaltung der Ausbildung
 § 6. (1) Die Ausbildung ist so zu gestalten, daß der Rechtspraktikant durch Mithilfe an der Bearbeitung der bei Gericht vorkommenden Angelegenheiten der Rechtspflege einen möglichst umfassenden Einblick in die richterliche Tätigkeit sowie in die Aufgaben der Geschäftsstelle erhält und die sonstigen gerichtlichen Einrichtungen kennenlernt. Er ist soviel wie möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit heranzuziehen. Er ist - soweit dies mit dem Zweck der Ausbildung vereinbar ist - auch als Schriftführer einzusetzen. Die Verwendung als Schriftführer hat grundsätzlich nicht im bloßen Schreiben nach Ansage zu bestehen.
 (2) Bei fortgeschrittener Ausbildung ist der Rechtspraktikant unter Anleitung des Richters auch zur Entgegennahme mündlichen Anbringens und zu Vernehmungen außerhalb von Streit- und Hauptverhandlungen heranzuziehen.
-(3) Rechtspraktikanten, die im zweiten Ausbildungsjahr stehen, können unter sinngemäßer Anwendung dieses Bundesgesetzes auch bei der Staatsanwaltschaft ausgebildet werden.
+(3) Rechtspraktikanten können nach einer neunmonatigen Ausbildung bei Gericht unter sinngemäßer Anwendung dieses Bundesgesetzes auch bei einer Staatsanwaltschaft oder einer Justizanstalt ausgebildet werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12034232","since":"1988-01-01"} -->
@@ -218,6 +218,12 @@ Kinderzulage und Fahrtkostenzuschuß
 
 **Amtsbestätigung**
 § 26. Der Rechtspraktikant hat Anspruch auf eine Amtsbestätigung über die in der Gerichtspraxis zurückgelegten Zeiten. Diese Amtsbestätigung ist nur auf Antrag auszustellen.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40034564","since":"2002-09-01"} -->
+
+**Automationsunterstützte Datenverarbeitung**
+§ 26a. Der Bundesminister für Justiz ist ermächtigt, die ausbildungsbezogenen und sonstigen mit dem Ausbildungsverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten der Rechtspraktikanten automationsunterstützt zu verarbeiten. Soweit eine derartige Verarbeitung nicht als Standardanwendung im Sinne des § 17 Abs. 2 Z 6 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu melden ist, darf sie erst nach ihrer Registrierung im Datenverarbeitungsregister aufgenommen werden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40012274","since":"2000-08-01","amended_by":"BGBl. I Nr. 109/2000"} -->
