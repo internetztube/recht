@@ -58,3 +58,11 @@ language_status: "official"
 
 §7. (1) Mit der Wahrnehmung der dem Bund gemäß Art.14 Abs.8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist das Bundesministerium für Unterricht betraut.
 (2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesministerium für Unterricht im Einvernehmen mit dem Bundeskanzleramt, soweit ihre Bestimmungen finanzielle Auswirkungen für den Bund nach sich ziehen, außerdem im Einvernehmen mit dem Bundesministerium für Finanzen zu erlassen. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß §2 auf Landesvertragslehrer anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12161346","since":"1983-09-01"} -->
+
+**ArtikelVIII**
+(1) (Zum Landeslehrer-Dienstgesetz, BGBl. Nr.245/1962, und zum Land- und forstwirtschaftlichen Landeslehrer-Dienstgesetz, BGBl. Nr.176/1966)
+(2) (Zum Landesvertragslehrergesetz1966, BGBl. Nr.172)
+Die Art.II, VI und VII sind auf Landesvertragslehrer (§1 des Landesvertragslehrergesetzes1966, BGBl. Nr.172) ... sinngemäß anzuwenden.
