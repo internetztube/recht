@@ -12,6 +12,15 @@ language_status: "official"
 
 # Lehrplan der Volksschule
 
+## Art. 1 § 2
+<!-- {"label":"Art. 1 § 2","id":"NOR40226163","since":"1985-09-01"} -->
+
+§ 2. Für die einzelnen Formen der Hauptschule werden folgende Lehrpläne (mit Ausnahme der darin im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht) erlassen:
+- 1. für die Hauptschule der in Anlage B enthaltene Lehrplan,
+- 2. für die Hauptschule unter besonderer Berücksichtigung der musischen Ausbildung (Musikhauptschule) der in Anlage B/m enthaltene Lehrplan,
+- 3. für die Hauptschule unter besonderer Berücksichtigung der sportlichen Ausbildung (Sporthauptschule) der in Anlage B/sp enthaltene Lehrplan,
+- 4. für die Hauptschule unter besonderer Berücksichtigung der skisportlichen Ausbildung (Skihauptschule) der in Anlage B/ski enthaltene Lehrplan.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40226167","since":"1963-06-29"} -->
 
