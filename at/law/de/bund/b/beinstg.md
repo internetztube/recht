@@ -26,6 +26,14 @@ language_status: "official"
 **Überwachung der Beschäftigung**
 § 17. Das Landesinvalidenamt hat die Einhaltung der Beschäftigungspflicht nach § 1 Abs. 1 zu überwachen. Soweit sich die Überwachung auf die Wahrung der Rücksicht auf Leben und Gesundheit (§ 6) der im Sinne dieses Bundesgesetzes beschäftigten Personen erstreckt, hat das Landesinvalidenamt das Arbeitsinspektorat oder die nach Art des Betriebes sonst zuständige Aufsichtsbehörde heranzuziehen.
 
+## Art. 2 § 19
+<!-- {"label":"Art. 2 § 19","id":"NOR12096118","since":"1974-01-01","amended_by":"BGBl. Nr. 329/1973"} -->
+
+**Verfahren**
+§ 19. (1) Auf das Verfahren finden, soweit dieses Bundesgesetz nicht anderes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1950 und hinsichtlich des § 21 die Vorschriften des Verwaltungsstrafgesetzes 1950 Anwendung.
+(2) Bescheidausfertigungen, die unter Verwendung elektronischer Datenverarbeitungsanlagen hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
+(3) Unrichtigkeiten in Bescheiden, welche ihre Ursache in der fehlerhaften Anwendung elektronischer Datenverarbeitungsanlagen haben, gelten als Schreib- oder Rechenfehler im Sinne des § 62 Abs. 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1950.
+
 ## Art. 2 § 20
 <!-- {"label":"Art. 2 § 20","id":"NOR12096120","since":"1970-01-21"} -->
 
