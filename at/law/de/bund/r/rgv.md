@@ -792,6 +792,11 @@ der Bundespolizeibehörden anzuwenden.
 **Hochschullehrer**
 §48a. Hochschullehrern kann im Zusammenhang mit einer Freistellung nach §160 BDG1979 ein Reisekostenzuschuß höchstens bis zum Ausmaß der Ansprüche, die bei Anwendung des I. Hauptstückes entstanden wären, gewährt werden. Bei der Bemessung der Höhe des Reisekostenzuschusses ist auf den Anlaß der Freistellung sowie auf die mit dem Anlaß und der Zeit der Freistellung verbundene Einkünfte und Aufwendungen Bedacht zu nehmen.
 
+## § 48c
+<!-- {"label":"§ 48c","id":"NOR12113278","since":"1997-07-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+
+§48c. Auf Hochschullehrer, die im Rahmen des Lehrbetriebs der betreffenden Universitätseinrichtung Exkursionen ins Gelände durchzuführen haben, ist §64 anzuwenden.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12093302","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
