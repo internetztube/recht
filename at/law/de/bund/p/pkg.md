@@ -122,7 +122,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (3) Der Geschäftsbetrieb darf erst nach Bewilligung des Geschäftsplanes (§ 20 Abs. 4) aufgenommen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12088333","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 9","id":"NOR12090197","since":"1998-08-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 § 9. Die Konzession ist zu erteilen, wenn
 - 1. weder die Satzung noch der Geschäftsplan Bestimmungen enthalten, welche die Erfüllung der Verpflichtungen der Pensionskasse oder die ordnungsgemäße Verwaltung der Pensionskasse nicht gewährleisten;
@@ -132,7 +132,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 5. das Eigenkapital gemäß § 7 dem Vorstand uneingeschränkt und ohne Belastung im Inland zur freien Verfügung steht;
 - 6. der Sitz der Pensionskasse und ihre Hauptverwaltung im Inland liegen;
 - 7. die Pensionskasse in der Rechtsform einer Aktiengesellschaft betrieben wird;
-- 8. bei betrieblichen Pensionskassen die Betriebsvereinbarung betreffend die Gründung einer betrieblichen Pensionskasse und allfällige Vereinbarungen gemäß Vertragsmuster den Vorschriften des Betriebspensionsgesetzes (BPG) entsprechen;
+- 8. (Anm.: aufgehoben durch BGBl. I Nr. 126/1998)
 - 9. bei keinem Mitglied des Vorstandes ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 6 GewO 1994 vorliegt;
 - 10. gegen kein Mitglied des Vorstandes eine gerichtliche Voruntersuchung wegen einer vorsätzlichen, mit mehr als einjähriger Feiheitsstrafe (Anm.: richtig: Freiheitsstrafe) bedrohten Handlung eingeleitet worden ist, bis zur Rechtskraft der Entscheidung, die das Strafverfahren beendet;
 - 11. die Mitglieder des Vorstandes auf Grund ihrer Vorbildung fachlich geeignet sind und die für den Betrieb der Pensionskasse erforderlichen Eigenschaften und Erfahrungen haben; die fachliche Eignung eines Mitgliedes des Vorstandes setzt voraus, daß dieser in ausreichendem Maße theoretische und praktische Kenntnisse in den beantragten Geschäften gemäß § 1 Abs. 2 sowie Leitungserfahrung hat; die fachliche Eignung für die Leitung einer
@@ -413,7 +413,7 @@ eine zusätzliche Zuweisung zur Schwankungsrückstellung zu beschließen.
 Abweichend von Z 1 kann in einer Veranlagungs- und Risikogemeinschaft gemäß § 24 Abs. 2 Z 1 lit. d auch für Anwartschaftsberechtigte Z 2 angewendet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12089067","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 25","id":"NOR12090199","since":"1998-08-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens darf nur in folgenden Vermögensgegenständen erfolgen:
@@ -429,9 +429,9 @@ Abweichend von Z 1 kann in einer Veranlagungs- und Risikogemeinschaft gemäß §
 - 2. Aktien, Wertpapiere über Partizipationskapital im Sinne des § 23 Abs. 4 BWG oder § 73c Abs. 1 VAG und Ergänzungskapital im Sinne des § 23 Abs. 7 BWG oder § 73c Abs. 2 VAG, Genußscheine gemäß § 6 Beteiligungsfondsgesetz, Wertpapiere über sonstige Genußrechte, Wertpapiere über Optionsrechte und
 - 3. in einem OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude.
 (2) Die Veranlagungen des Abs. 1 dürfen nur unter den folgenden Voraussetzungen und Beschränkungen erfolgen:
-- 1. Wertpapiere gemäß Abs. 1 Z 1 und 2, ausgenommen Kassenobligationen, commercial papers und Wertpapiere des Bundes und der Länder,
-  - a) müssen an einem anerkannten Wertpapiermarkt zum Handel zugelassen sein oder gehandelt werden; ein anerkannter Wertpapiermarkt ist eine Wertpapierbörse oder ein Wertpapiermarkt in einem OECD-Mitgliedstaat einschließlich ein von einer Vereinigung von Wertpapierhändlern organisierter Handel im Freiverkehr (over the counter), der in dem Land, in dem er organisiert ist, amtlich anerkannt ist, an dem die Öffentlichkeit kaufen und verkaufen kann und an dem der Handel nach festgelegten Regeln stattfindet und
-  - b) dürfen im ersten Jahr seit Beginn ihrer Ausgabe erworben werden, wenn ihre Zulassung oder ihr Handel an einem anerkannten Wertpapiermarkt in ihren Ausgabebedingungen vorgesehen ist;
+- 1. Wertpapiere gemäß Abs. 1 Z 1 und 2, ausgenommen Kassenobligationen, commercial papers und Wertpapiere des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder eines Gliedstaates eines anderen EWR-Mitgliedstaates,
+  - a) müssen an einer Wertpapierbörse im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD amtlich notiert oder an einem anderen anerkannten, geregelten, für das Publikum offenen und ordnungsgemäß funktionierenden Wertpapiermarkt in einem dieser Staaten gehandelt werden und
+  - b) dürfen im ersten Jahr seit Beginn ihrer Ausgabe erworben werden, wenn die Ausgabebedingungen die Verpflichtung enthalten, daß die Zulassung zur amtlichen Notierung oder zum Handel an einem der unter lit. a angeführten Märkte beantragt wird;
 - 2. Veranlagungen in auf Schilling lautenden Vermögenswerten gemäß Abs. 1 Z 1 müssen mindestens 40 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens betragen;
 - 3. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 2 sind mit höchstens 40 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
 - 4. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 3 sind mit höchstens 20 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
@@ -452,20 +452,26 @@ erfolgen;
   - a) von erstklassigen Schuldnern ausgestellt wurden,
   - b) auf inländische Währung lauten,
   - c) eine Laufzeit von maximal einem Jahr haben und
-  - d) ihr Handel im Interbankenmarkt vorgesehen ist.
+  - d) ihr Handel im Interbankenmarkt vorgesehen ist;
+- 12. abweichend von Z 1 dürfen Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 1 oder 2, die von Unternehmen mit Sitz im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD begeben werden, bis höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens erworben werden, wenn deren Wert jederzeit oder zumindest in den in § 7 Abs. 3 InvFG 1993 vorgesehenen Zeitabständen genau bestimmt werden kann.
 (3) Veranlagungen in Anteilscheinen von Kapitalanlagefonds sind insoweit zulässig, als
 - 1. das der Veranlagungs- und Risikogemeinschaft zugeordnete Vermögen insgesamt bei Hinzurechnung der im Kapitalanlagefonds enthaltenen, durchgerechneten anteiligen Vermögenswerte den Bestimmungen der Abs. 1 und 2 entspricht,
 - 2. die Anteilscheine von einer Kapitalanlagegesellschaft begeben werden, die ihren Sitz in einem OECD-Mitgliedstaat hat und
 - 3. für die Anwartschafts- und Leistungsberechtigten keine Kostennachteile gegenüber entsprechender Direktveranlagung entstehen.
-(4) Abweichend von Abs. 3 Z 1 gelten folgende Vereinfachungen:
-- 1. Veranlagungen in Anteilscheinen von Kapitalanlagefonds gelten grundsätzlich als Veranlagungen gemäß Abs. 1 Z 2; sind jedoch nach den Fondsbestimmungen mindestens zur Hälfte Veranlagungen gemäß Abs. 1 Z 1 erforderlich, so gelten sie als Veranlagungen gemäß Abs. 1 Z 1;
-- 2. Veranlagungen in Anteilscheinen von Kapitalanlagefonds gelten grundsätzlich als auf ausländische Währung lautende Veranlagungen; sind jedoch nach den Fondsbestimmungen mindestens zur Hälfte auf Schilling lautende Veranlagungen erforderlich, so gelten sie als auf Schilling lautende Veranlagungen;
-- 3. sofern der Kapitalanlagefonds der Richtlinie 85/611/EWG unterliegt, ist keine Durchrechnung in bezug auf Abs. 2 Z 6 bis 10 erforderlich.
+(4) Abweichend von Abs. 3 Z 1 können folgende Vereinfachungen angewendet werden:
+- 1. Veranlagt ein Kapitalanlagefonds mindestens zur Hälfte in Vermögensgegenständen gemäß Abs. 1 Z 1 und ist dies in den Fondsbestimmungen verpflichtend vorgeschrieben, so gelten Veranlagungen in Anteilscheinen dieses Kapitalanlagefonds als Veranlagungen gemäß Abs. 1 Z 1;
+- 2. veranlagt ein Kapitalanlagefonds mindestens zur Hälfte in auf Euro lautenden Vermögensgegenständen gemäß Abs. 1 Z 1 und/oder Z 2 und ist dies in den Fondsbestimmungen verpflichtend vorgeschrieben, so gelten Veranlagungen in Anteilscheinen dieses Kapitalanlagefonds als auf Euro lautende Veranlagungen;
+- 3. für Kapitalanlagefonds, die der Richtlinie 85/611/EWG unterliegen und Spezialfonds gemäß § 1 Abs. 2 InvFG 1993 ist eine Durchrechnung in bezug auf Abs. 2 Z 6 bis 10 nicht erforderlich.
 (5) Kapitalanlagefonds dürfen abweichend von
 - 1. Abs. 3 Z 1
   - a) derivative Produkte gemäß § 21 InvFG 1993, die nicht zur Absicherung von Kursrisiken erworben wurden, und
   - b) Anteile an anderen Kapitalanlagefonds oder Investmentgesellschaften des offenen Typs entsprechend den Bestimmungen des § 20 Abs. 3 Z 9 InvFG 1993 bis zu jeweils 5 vH des Fondsvermögens enthalten;
-- 2. Abs. 2 Z 1 lit. a Wertpapiere, die an einem anerkannten Wertpapiermarkt oder Wertpapierbörse außerhalb der OECD-Mitgliedstaaten zum Handel zugelassen sind oder gehandelt werden, enthalten; der Gesamtwert solcher Wertpapiere darf durchgerechnet jedoch nur bis zu 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens betragen.
+- 2. Abs. 2 Z 1 lit. a Wertpapiere, die an einem in Abs. 2 Z 1 lit. a angeführten Markt außerhalb der OECD-Mitgliedstaaten zum Handel zugelassen sind oder gehandelt werden, enthalten;
+der Gesamtwert solcher Wertpapiere darf durchgerechnet jedoch nur bis zu 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens betragen und zusammen mit Veranlagungen gemäß Abs. 2 Z 12 die dort genannte Grenze nicht übersteigen.
+(5a) Veranlagungen in Anteilscheinen von Dachfonds im Sinne des § 20a InvFG 1993 sind abweichend von Abs. 3 Z 1 und Abs. 5 Z 1 lit. b insoweit zulässig, als
+- 1. deren Subfonds der Richtlinie 85/611/EWG unterliegen oder
+- 2. andere Subfonds insgesamt bis höchstens 20 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens erworben werden.
+Für Subfonds, die der Richtlinie 85/611/EWG unterliegen, können die Vereinfachungen des Abs. 4 angewendet werden.
 (6) Veranlagungen in Aktien oder Geschäftsanteilen (§§ 75 ff. des Gesetzes über Gesellschaften mit beschränkter Haftung) von Kapitalgesellschaften, die in einem OECD-Mitgliedstaat ihren Sitz haben und deren ausschließlicher Unternehmenszweck in dem Erwerb und der Verwaltung von ertragbringenden Grundstücken und Gebäuden liegt, gelten als Veranlagungen nach Abs. 1 Z 3.
 (7) Wird bei Veranlagungen gemäß Abs. 1 Z 1 und 2, die auf ausländische Währung lauten, durch Kurssicherungsgeschäfte das Währungsrisiko beseitigt, so können diese Veranlagungen den auf Schilling lautenden Veranlagungen zugeordnet werden.
 
@@ -774,13 +780,15 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 (8) Die Übertragung der Ansprüche aus einer Lebens- oder Gruppenrentenversicherung ist nach Abs. 1 zulässig, wobei zum Zeitpunkt der Übertragung die Überweisung zur Gänze zu erfolgen hat.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12088363","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 49","id":"NOR12090201","since":"1998-08-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Übergangsbestimmungen**
 § 49. Nach Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
 - 1. (Zu § 20) Enthält der bewilligte Geschäftsplan Bestimmungen, die diesem Bundesgesetz nicht entsprechen, so sind ab dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes die Bestimmungen dieses Bundesgesetzes anzuwenden und verlieren entgegenstehende Bestimmungen des Geschäftsplans ihre Geltung. Mit der nächsten Änderung des Geschäftsplans ist dieser an die geänderten Bestimmungen anzupassen.
 - 2. (Zu § 24a) Wird in der Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft einer Pensionskasse (Formblatt A) zum 31. Dezember 1996 ein Fehlbetrag gemäß § 24 Abs. 5 PKG (Formblatt A, Aktiva, Pos. XV.) ausgewiesen, so ist dieser binnen längstens drei Jahren aufzulösen.
 - 3. (Zu § 25) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Veranlagungen, die die Grenzen des § 25 überschreiten, dürfen nicht mehr erhöht werden; sie sind bis innerhalb eines Jahres nach Inkrafttreten dieses Bundesgesetzes an die Grenzen des § 25 anzupassen.
+- 4. (zu § 25 Abs. 4 Z 2)
+In § 25 Abs. 4 Z 2 ist das Wort „Euro“ bis 1. Jänner 1999 durch das Wort „Schilling“ zu ersetzen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12088364","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
