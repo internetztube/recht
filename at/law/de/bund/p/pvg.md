@@ -276,7 +276,12 @@ Berufung der Mitglieder der Dienststellenausschüsse
 (2) Wahlberechtigt sind, sofern nicht ein Ausschließungsgrund nach Abs. 3 vorliegt, die Bediensteten, die am Tage der Wahlausschreibung mindestens einen Monat Bundesbedienstete des Dienststandes sind.
 (3) Vom Wahlrecht sind Bedienstete ausgeschlossen, die vom Wahlrecht in den Nationalrat ausgeschlossen sind, wobei der Nichtbesitz der österreichischen Staatsbürgerschaft unerheblich ist.
 (4) Zur Wahl des Dienststellenausschusses sind jene Bediensteten berechtigt, die am Tage der Wahlausschreibung der Dienststelle angehören, deren Dienststellenausschuß gewählt wird, sowie am Tage der Ausübung des Wahlrechtes in einem aktiven Bundesdienstverhältnis stehen und einer Dienststelle angehören, die in den Anwendungsbereich dieses Bundesgesetzes fällt. Besitzt ein Bediensteter das Wahlrecht mehrfach, so darf er dieses für dasselbe Personalvertretungsorgan nur einmal ausüben; für den Fach- bzw. Zentralausschuß ist das Wahlrecht bei der Dienststelle, bei der das größte Beschäftigungsausmaß gegeben ist (bei Lehrern an der Stammschule), auszuüben. Bundesbedienstete, die nicht an einer Dienststelle des Bundes verwendet werden, sind nur für die Wahl des nach ihrem Dienstort zuständigen Fachausschusses - soweit ein solcher für die Dienststellen, deren Personalstand diese Bundesbediensteten angehören, besteht - und des Zentralausschusses wahlberechtigt.
-(5) Wählbar sind alle wahlberechtigten Bediensteten, die am Tage der Ausschreibung der Wahl das 19. Lebensjahr vollendet haben, am Tage der Wahlausschreibung die österreichische Staatsbürgerschaft besitzen und sich an diesem Tage mindestens sechs Monate im Bundesdienst befinden.
+(5) Wählbar sind alle wahlberechtigten Bediensteten, die am Tage der Ausschreibung der Wahl
+- 1. das 19. Lebensjahr vollendet haben,
+- 2. sich mindestens sechs Monate im Bundesdienst befinden und
+  - 3. a) die österreichische Staatsbürgerschaft oder
+  - b) die Staatsangehörigkeit eines Landes besitzen, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern (Inländern).
+(5a) Im Fall des Abs. 5 Z 3 lit. b besteht die Wählbarkeit nicht für Organe, deren Wirkungsbereich zumindest einen Bediensteten in gemäß § 42a BDG 1979, BGBl. Nr. 333, oder § 6b des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, Inländern vorbehaltener Verwendung umfaßt.
 (6) Vom passiven Wahlrecht sind ausgeschlossen:
 - a) die Mitglieder der Bundesregierung, die Staatssekretäre, der Präsident und der Vizepräsident des Rechnungshofes sowie die Mitglieder einer Landesregierung (des Wiener Stadtsenates),
 - b) anläßlich der Wahl der Dienststellenausschüsse die Leiter jener Dienststellen, bei denen der Dienststellenausschuß errichtet ist, anläßlich der Wahl der Fachausschüsse die Leiter jener Dienststellen, bei denen die Fachausschüsse errichtet sind, und anläßlich der Wahl der Zentralausschüsse die Leiter jener Dienststellen, bei denen die Zentralausschüsse errichtet sind, sowie die ständigen Vertreter dieser Dienststellenleiter, weiters Bedienstete, die als Repräsentanten der Dienstbehörde (des Dienstgebers) gegenüber den Dienststellenangehörigen fungieren (Personalreferenten), alle diese, soweit sie maßgebenden Einfluß auf Personalangelegenheiten haben.
@@ -514,11 +519,10 @@ Hochschulen künstlerischer Richtung
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12108836","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
 
-ABSCHNITT III
-Sonderbestimmungen für im Ausland verwendete
-Bedienstete
-§ 37. (1) Auf Bedienstete nichtösterreichischer Staatsbürgerschaft bei österreichischen Dienststellen im Ausland sind die Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
-(2) Bedienstete mit österreichischer Staatsbürgerschaft, die bei österreichischen Dienststellen im Ausland verwendet werden, dürfen ihre Stimme entweder auf dem Weg durch die Post (§ 20 Abs. 7) oder unter Benützung der Dienst- oder Kurierpost abgeben.
+**ABSCHNITT III**
+**Sonderbestimmungen für im Ausland verwendete Bedienstete**
+§ 37. (1) Dieses Bundesgesetz ist auf Bedienstete bei österreichischen Dienststellen im Ausland nicht anzuwenden, wenn diese Bediensteten weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines Landes besitzen, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern.
+(2) Wahlberechtigte Bedienstete bei österreichischen Dienststellen im Ausland dürfen ihre Stimme entweder auf dem Weg durch die Post nach § 20 Abs. 7 oder unter Benützung der Dienst- oder Kurierpost abgeben.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR12105645","since":"1991-07-01","amended_by":"BGBl. Nr. 362/1991"} -->
