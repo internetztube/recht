@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12115810","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"§ 1","id":"NOR12116501","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 Gebarung Arbeitsmarktpolitik
 § 1. (1) Durch die Einnahmen aus
@@ -43,6 +43,7 @@ sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 - 11. für Aufwendungen des Bundesministers für Arbeit und Soziales gemäß § 59 des Arbeitsmarktservicegesetzes bis zum Höchstausmaß von 0,25 vH der Einnahmen gemäß Abs. 1 Z 1,
 - 12. für einen Beitrag zu den Aufwendungen nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz, BGBl. Nr. 129/1957, und
 - 13. für Überweisungen an den Ausgleichsfonds der Träger der Pensionsversicherung gemäß § 6 Abs. 8.
+(3) Beihilfen nach dem Arbeitsmarktförderungsgesetz, ausgenommen gemäß § 51a, und Beihilfen nach dem Arbeitsmarktservicegesetz können aus dem für Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 vorgesehenen Aufwand bedeckt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12115438","since":"1998-01-10","amended_by":"BGBl. I Nr. 16/1998"} -->
@@ -95,7 +96,7 @@ Arbeitslosenversicherungsbeitrag bei Einstellung Älterer
 - 3. das Dienstverhältnis nicht für die Dauer von mindestens einem Monat vereinbart wird oder der Dienstnehmer nicht mindestens einen Monat lang durchlaufend arbeitslosenversicherungspflichtig beschäftigt war.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR12115811","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"§ 5b","id":"NOR12116502","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
 § 5b. (1) Dienstgeber, die das Dienstverhältnis eines Dienstnehmers, der zum Beendigungszeitpunkt das 50. Lebensjahr vollendet oder überschritten hat, auflösen, haben einen Beitrag zu entrichten.
@@ -103,7 +104,7 @@ Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
 - 1. Beitragsgrundlage ist die gemäß § 2 Abs. 1 und 2 letzte volle Beitragsgrundlage inklusive anteilsmäßiger Sonderzahlungen des gelösten Dienstverhältnisses.
 - 2. Ab Vollendung des 50. Lebensjahres beträgt der Grundbetrag 0,1 vH der Beitragsgrundlage. Dieser Grundbetrag erhöht sich für je drei weitere vollendete Lebensmonate über dem 50. Lebensjahr des ehemaligen Dienstnehmers um 0,1 vH maximal bis zur Höhe des jeweils geltenden Arbeitgeberbeitrages zur Arbeitslosenversicherung.
 - 3. Der Grundbetrag ist mit der Anzahl der vollen Monate, die vom Zeitpunkt der Beendigung des Dienstverhältnisses bis zum Erreichen der gesetzlichen Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer liegen, zu vervielfachen.
-(3) Die Beitragspflicht besteht in jedem Auflösungsfall, außer der Dienstnehmer hat gekündigt, er ist ohne wichtigen Grund vorzeitig ausgetreten, oder es hat ihn ein Verschulden an der Entlassung getroffen. Weiters ist Voraussetzung, daß der Dienstnehmer mindestens zehn Jahre im Unternehmen beschäftigt war, wobei Unterbrechungen der Beschäftigung bis zu einem Jahr eingerechnet werden. Die Beitragspflicht entfällt bei Betriebsstillegung bzw. Teilstillegung. Sie entfällt weiters dann, wenn der Arbeitnehmer im Zeitpunkt der Auflösung des Dienstverhältnisses die gesetzliche Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer erreicht hat oder der Dienstnehmer in diesem Zeitpunkt bereits einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension hat. Ferner entfällt sie, wenn der Arbeitnehmer aus gesundheitlichen Gründen vorzeitig ausgetreten ist. Sie entfällt auch, wenn im Zusammenhang mit der Auflösung ein Wiedereinstellungsvertrag oder eine Wiedereinstellungszusage (§ 9 Abs. 7 AlVG) vorliegt. Die Beitragspflicht entfällt weiters, wenn innerhalb eines Konzernes (§ 15 des Aktiengesetzes 1965, § 115 des GmbH-Gesetzes) das Dienstverhältnis eines Dienstnehmers beendet wird und im unmittelbaren Anschluß ein neues Dienstverhältnis innerhalb des Konzernes begründet wird. Löst jedoch der neue Dienstgeber dieses Dienstverhältnis auf, so ist die Zeit der Beschäftigung beim anderen Konzernunternehmen in die Mindestbeschäftigungszeit von zehn Jahren (zweiter Satz) einzurechnen.
+(3) Die Beitragspflicht besteht in jedem Auflösungsfall, außer der Dienstnehmer hat gekündigt, er ist ohne wichtigen Grund vorzeitig ausgetreten, oder es hat ihn ein Verschulden an der Entlassung getroffen. Weiters ist Voraussetzung, daß der Dienstnehmer mindestens zehn Jahre im Unternehmen beschäftigt war, wobei Unterbrechungen der Beschäftigung bis zu einem Jahr eingerechnet werden. Die Beitragspflicht entfällt bei Betriebsstillegung bzw. Teilstillegung. Sie entfällt weiters dann, wenn der Arbeitnehmer im Zeitpunkt der Auflösung des Dienstverhältnisses die gesetzliche Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer erreicht hat oder der Dienstnehmer in diesem Zeitpunkt bereits einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension oder auf eine vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit hat. Ferner entfällt sie, wenn der Arbeitnehmer aus gesundheitlichen Gründen vorzeitig ausgetreten ist. Sie entfällt auch, wenn im Zusammenhang mit der Auflösung ein Wiedereinstellungsvertrag oder eine Wiedereinstellungszusage (§ 9 Abs. 7 AlVG) vorliegt. Die Beitragspflicht entfällt weiters, wenn innerhalb eines Konzernes (§ 15 des Aktiengesetzes 1965, § 115 des GmbH-Gesetzes) das Dienstverhältnis eines Dienstnehmers beendet wird und im unmittelbaren Anschluß ein neues Dienstverhältnis innerhalb des Konzernes begründet wird. Löst jedoch der neue Dienstgeber dieses Dienstverhältnis auf, so ist die Zeit der Beschäftigung beim anderen Konzernunternehmen in die Mindestbeschäftigungszeit von zehn Jahren (zweiter Satz) einzurechnen.
 (4) Die Beitragspflicht entfällt überdies für Zeiträume, für die der Dienstnehmer im Zeitpunkt der Auflösung des Dienstverhältnisses, allenfalls mit Ausnahme des Antrittsalters, die Voraussetzungen für die Inanspruchnahme eines Sonderruhegeldes nach Art. X des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, erfüllt.
 
 ## § 5c
