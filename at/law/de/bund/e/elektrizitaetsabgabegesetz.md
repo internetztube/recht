@@ -23,19 +23,21 @@ language_status: "official"
 (3) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12054991","since":"1996-06-01"} -->
+<!-- {"label":"§ 2","id":"NOR12057920","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
+**Steuerbefreiungen**
 § 2. Von der Abgabe sind befreit:
-- 1. Elektrizitätserzeuger, die die elektrische Energie ausschließlich für den Eigenbedarf erzeugen, wenn die Erzeugung und der Verbrauch pro Jahr nicht größer als 5 000 kWh ist,
-- 2. die für die Erzeugung und Fortleitung der elektrischen Energie verwendete elektrische Energie.
+- 1. Elektrizitätserzeuger, die die elektrische Energie für den Eigenbedarf erzeugen, wenn die Erzeugung pro Jahr nicht größer als 5 000 kWh ist,
+- 2. elektrische Energie, soweit sie für die Erzeugung und Fortleitung von elektrischer Energie, von Erdgas oder von Mineralöl verwendet wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12055719","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 3","id":"NOR12057921","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Abgabenschuldner**
-§ 3. Abgabenschuldner ist
+§ 3. (1) Abgabenschuldner ist
 - 1. im Falle des § 1 Abs. 1 Z 1 der Lieferer der elektrischen Energie,
 - 2. im Falle des § 1 Abs. 1 Z 2 derjenige, der die elektrische Energie verbraucht.
+(2) Wird bei der Lieferung von elektrischer Energie im Steuergebiet (§ 1 Abs. 1 Z 1) oder der Verbringung der elektrischen Energie in das Steuergebiet (§ 1 Abs. 1 Z 2) das Leitungsnetz eines oder mehrerer Netzbetreiber im Sinne des § 7 Z 16 des Elektrizitätswirtschafts- und -organisationsgesetzes (ElWOG) gegen Entgelt verwendet, so hat jener Netzbetreiber, aus dessen Leitungsnetz die elektrische Energie vom Empfänger der Lieferung oder vom Verbraucher entnommen wird, die auf diese Lieferung bzw. den Verbrauch entfallende Elektrizitätsabgabe als Haftender für Rechnung des Abgabenschuldners zu entrichten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12054993","since":"1996-06-01"} -->
@@ -47,31 +49,31 @@ Bemessungsgrundlage und Höhe der Abgabe
 (2) Die Abgabe beträgt 10 Groschen je kWh.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12056892","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 5","id":"NOR12057922","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Erhebung der Abgabe**
-§ 5. (1) Jeder, der abgabepflichtige Vorgänge im Sinne des § 1 tätigt, hat bis zum 15. des auf den Kalendermonat zweitfolgenden Monat (Fälligkeitstag) die Abgabe für die im Kalendermonat gelieferte oder verbrauchte Menge elektrischer Energie selbst zu berechnen und zu entrichten.
-Soweit die tatsächlich gelieferte oder verbrauchte Menge elektrischer Energie nicht bis zum Fälligkeitstag festgestellt wird, ist der Abgabenschuldner verpflichtet, die Abgabe für ein Zwölftel der voraussichtlich in diesem Jahr gelieferten oder verbrauchten Menge elektrischer Energie bis zum Fälligkeitstag selbst zu berechnen und zu entrichten.
-(2) Zum letzten Fälligkeitstag für jedes Kalenderjahr sind Abweichungen von der tatsächlichen Jahresabgabenschuld auszugleichen. Der Abgabenschuldner, der den Gewinn gemäß § 2 Abs. 5 EStG 1988 oder gemäß § 7 Abs. 4 KStG 1988 nach einem vom Kalenderjahr abweichenden Wirtschaftsjahr ermittelt, kann den Ausgleich am ersten auf den Bilanzstichtag folgenden Fälligkeitstag vornehmen.
+§ 5. (1) Der Abgabenschuldner gemäß § 3 Abs. 1 sowie der Netzbetreiber gemäß § 3 Abs. 2 hat bis zum 15. des auf den Kalendermonat zweitfolgenden Monates (Fälligkeitstag) die Abgabe für die im Kalendermonat gelieferte oder verbrauchte bzw. weitergeleitete Menge elektrischer Energie selbst zu berechnen und zu entrichten. Soweit die tatsächlich gelieferte oder verbrauchte bzw. weitergeleitete Menge elektrischer Energie nicht bis zum Fälligkeitstag festgestellt wird, ist der Abgabenschuldner bzw. der Netzbetreiber (§ 3 Abs. 2) verpflichtet, die Abgabe für ein Zwölftel der voraussichtlich in diesem Jahr gelieferten oder verbrauchten bzw. weitergeleiteten Menge elektrischer Energie bis zum Fälligkeitstag selbst zu berechnen und zu entrichten.
+(2) Zum letzten Fälligkeitstag für jedes Kalenderjahr sind Abweichungen von der tatsächlichen Jahresabgabenschuld auszugleichen. Abgabenschuldner sowie Netzbetreiber, die den Gewinn gemäß § 2 Abs. 5 des Einkommensteuergesetzes 1988 oder gemäß § 7 Abs. 5 des Körperschaftsteuergesetzes 1988 nach einem vom Kalenderjahr abweichenden Wirtschaftsjahr ermitteln, können den Ausgleich am ersten auf den Bilanzstichtag folgenden Fälligkeitstag vornehmen. Der Netzbetreiber kann jene Elektrizitätsabgabe, die er als Haftender abgeführt hat und die ihm trotz Geltendmachung der ihm zumutbaren Schritte nicht ersetzt wurde, bei Ermittlung der Jahresabgabenschuld abziehen.
 (3) Wird die Abgabe nicht oder in offensichtlich unrichtiger Höhe entrichtet, dann hat das Finanzamt die Abgabe festzusetzen. Die festgesetzte Abgabe hat die im Abs. 1 genannte Fälligkeit.
-(4) Der Abgabenschuldner wird nach Ablauf des Kalenderjahres (Wirtschaftsjahr) zur Abgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge und die Quartalsmengen der im vergangenen Jahr gelieferten bzw. verbrauchten elektrischen Energie aufzunehmen.
-(5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständigen Finanzamt.
+(4) Der Abgabenschuldner sowie der Netzbetreiber werden nach Ablauf des Kalenderjahres (Wirtschaftsjahres) zur Abgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner bzw. der Netzbetreiber dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge der im vergangenen Jahr gelieferten oder verbrauchten bzw. weitergeleiteten Menge elektrischer Energie aufzunehmen.
+(5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer des Abgabenschuldners sowie des Netzbetreibers zuständigen Finanzamt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12055721","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 6","id":"NOR12057923","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Aufzeichnungspflichten und Rechnungslegungspflichten**
-§ 6. (1) Der Abgabenschuldner ist verpflichtet, Aufzeichnungen zu führen, aus denen sich die gelieferte bzw. verbrauchte Menge elektrischer Energie ergibt.
-(2) Der Abgabenschuldner ist verpflichtet, im Falle der Lieferung von elektrischer Energie dem Empfänger spätestens in der Jahresabrechnung die Elektrizitätsabgabe offen auszuweisen.
-(3) Der Empfänger der Lieferung der elektrischen Energie hat dem Abgabenschuldner die weiterverrechnete Elektrizitätsabgabe zu ersetzen.
+§ 6. (1) Der Abgabenschuldner gemäß § 3 Abs. 1 sowie der Netzbetreiber gemäß § 3 Abs. 2 sind verpflichtet, Aufzeichnungen zu führen, aus denen sich die gelieferte oder verbrauchte bzw. weitergeleitete Menge elektrischer Energie ergibt.
+(2) Der Abgabenschuldner sowie der Netzbetreiber sind verpflichtet, im Falle der Lieferung bzw. Weiterleitung elektrischer Energie dem Empfänger spätestens in der Jahresabrechung die Elektrizitätsabgabe offen auszuweisen.
+(3) Der Empfänger der Lieferung der elektrischen Energie hat dem Abgabenschuldner sowie dem Netzbetreiber die weiterverrechnete Elektrizitätsabgabe zu ersetzen. Zahlt der Empfänger der elektrischen Energie an den Netzbetreiber das Netznutzungsentgelt und die Elektrizitätsabgabe, so gelten die Zahlungen als im entsprechenden Verhältnis geleistet. Für nicht vollständig gezahlte Elektrizitätsabgabe besteht keine Haftung des Netzbetreibers, wenn dieser die ihm zumutbaren Schritte zur Geltendmachung seines Anspruches unternommen hat.
 (4) Völkerrechtlich privilegierte Personen und Einrichtungen sind von der Elektrizitätsabgabe befreit.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12055722","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 7","id":"NOR12057924","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Inkrafttreten**
 § 7. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
 (2) § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist auf Fälligkeiten nach dem 31. Dezember 1996 anzuwenden.
+(3) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 ist erstmalig bei der Veranlagung für das Kalenderjahr 1999 anzuwenden; § 3, § 5 und § 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999, sind auf Vorgänge nach dem 31. Juli 1999 anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12054997","since":"1996-06-01"} -->
