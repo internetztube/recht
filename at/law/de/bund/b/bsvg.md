@@ -33,3 +33,15 @@ language_status: "official"
 **(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 559/1978)**
 (1) § 17 Abs. 4 zweiter Satz des Bauern-Krankenversicherungsgesetzes, BGBl. Nr. 219/1965, hat zu entfallen.
 (2) Bei der Bestellung der Versicherungsvertreter für die am 1. Jänner 1979 beginnende Amtsdauer der Verwaltungskörper ist § 151 Abs. 2 des Bauern-Krankenversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Berechnung der auf die einzelnen Stellen entfallenden Zahl von Versicherungsvertretern nach dem System d’Hondt zu erfolgen hat und die Wahlzahl in Dezimalzahlen zu errechnen ist. Haben nach dieser Berechnung mehrere Stellen den gleichen Anspruch auf einen Versicherungsvertreter, so entscheidet das Los.
+
+## Art. 21
+<!-- {"label":"Art. 21","id":"NOR40006393","since":"1978-12-01"} -->
+
+**Artikel XXI**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 559/1978)**
+(Anm.: Abs. 1 bis 15 betreffen andere Rechtsvorschriften)
+(16) Bei den gemäß § 189 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes sowie den gemäß Art. II Abs. 14 lit. b der 25. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 619/1977, und bei den gemäß § 141 des Bauern-Pensionsversicherungsgesetzes von der Pflichtversicherung in der jeweiligen Pensionsversicherung befreiten Personen gelten die §§ 253b bzw. 276b des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+- a) an die Stelle der im Abs. 1 lit. c vorgesehenen Beitragsmonate der Pflichtversicherung in der Pensionsversicherung Beitragsmonate der freiwilligen Weiterversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz treten, sofern während dieser Zeit eine Erwerbstätigkeit ausgeübt wurde, die an sich die Pflichtversicherung nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz bzw. nach dem Bauern-Pensionsversicherungsgesetz begründen würde und daß
+- b) neben der Voraussetzung des Abs. 1 lit. d die weitere Voraussetzung des § 72 Abs. 2 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes bzw. des § 68 Abs. 2 des Bauern-Pensionsversicherungsgesetzes erfüllt sein muß.
+(Anm.: Abs. 17 bis 20 betreffen andere Rechtsvorschriften)
