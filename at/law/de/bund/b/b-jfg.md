@@ -167,7 +167,8 @@ gewährt werden.
 § 11. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40014143","since":"2001-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40023959","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Inkrafttreten**
-§ 12. Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
+§ 12. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
+(2) § 7 Abs. 2, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
