@@ -420,7 +420,7 @@ Wird im Fall der Z 2 dem Antrag stattgegeben, so ist der Ruhegenuss rückwirkend
 (3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40010808","since":"2000-08-12","amended_by":"BGBl. I Nr. 95/2000"} -->
+<!-- {"label":"§ 22","id":"NOR40014389","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
@@ -457,6 +457,11 @@ Wird im Fall der Z 2 dem Antrag stattgegeben, so ist der Ruhegenuss rückwirkend
 (18) Es treten in Kraft:
 - 1. § 1a samt Überschrift, § 2a Abs. 1 und 2, § 3 Abs. 1, § 4 Abs. 3, § 5 Abs. 2, 3, 7 und 8, § 6 Abs. 1, § 6a Abs. 6 Z 1, § 7 Abs. 1 Z 1 und Abs. 3, § 10 Abs. 2 und 3, § 17a, § 18a Abs. 1 Z 3 und 4, § 18g samt Überschriften und § 18h in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2000 und die Aufhebung des § 5 Abs. 4 und 5 durch das Bundesgesetz BGBl. I Nr. 95/2000 mit 1. Oktober 2000,
 - 2. § 5b Abs. 2, 3, 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2000 und die Aufhebung des § 5b Abs. 4 und 5 durch das Bundesgesetz BGBl. I Nr. 95/2000 mit 1. Jänner 2003.
+(19) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten in Kraft:
+- 1. § 18g Abs. 1, Abs. 2 Z 3 und 5, Abs. 3, Abs. 6 und Abs. 7 sowie § 18h Abs. 4 mit 1. Oktober 2000,
+- 2. § 18i mit 1. Jänner 2001,
+- 3. § 5 Abs. 10, § 6a Abs. 3, § 18e Abs. 3 (Anm.: von Novelle nicht betroffen), § 18f Abs. 3 und 4 und § 18g Abs. 4 mit 1. Jänner 2002,
+- 4. § 10 Abs. 2 und 3 mit 1. Jänner 2003.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
