@@ -84,10 +84,9 @@ language_status: "official"
 (BGBl. Nr. 45/1971 Art. I Z 4)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12007272","since":"1971-02-25"} -->
+<!-- {"label":"§ 10","id":"NOR12011427","since":"1986-01-01","amended_by":"BGBl. Nr. 522/1985"} -->
 
-§ 10. Für das Abstimmungsverfahren gelten die Bestimmungen der §§ 55 bis 69, des § 70 Abs. 1 erster und zweiter Satz, Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie der §§ 71 bis 74 der Nationalrats-Wahlordnung 1971 (Wahlort und Wahlzeit, Wahlzeugen, Wahlhandlung, Ausübung des Wahlrechtes von Pfleglingen in Heil- und Pflegeanstalten) sinngemäß, jedoch mit der Maßgabe, daß Wahlzeugen von jedem zustellungsbevollmächtigten Vertreter eines behördlich veröffentlichten Wahlvorschlages (§ 9) oder von seinem Bevollmächtigten namhaft gemacht werden können und auch Wahlkartenwähler vom Wahlleiter neben dem Wahlkuvert einen amtlichen Stimmzettel erhalten.
-(BGBl. Nr. 45/1971 Art. I Z 5)
+§ 10. Für das Abstimmungsverfahren gelten die Bestimmungen der §§ 55 bis 69, des § 70 Abs. 1 erster und zweiter Satz, Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie der §§ 71 bis 74 a der Nationalrats-Wahlordnung 1971 (Wahlort und Wahlzeit, Wahlzeugen, Wahlhandlung, Ausübung des Wahlrechtes von Pfleglingen in Heil- und Pflegeanstalten, Ausübung der Wahl durch bettlägerige Wahlkartenwähler) sinngemäß, jedoch mit der Maßgabe, daß Wahlzeugen von jedem zustellungsbevollmächtigten Vertreter eines behördlich veröffentlichten Wahlvorschlages (§ 9) oder von seinem Bevollmächtigten namhaft gemacht werden können und auch Wahlkartenwähler vom Wahlleiter neben dem Wahlkuvert einen amtlichen Stimmzettel erhalten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12010223","since":"1982-10-01","amended_by":"BGBl. Nr. 355/1982"} -->
