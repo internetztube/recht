@@ -462,7 +462,7 @@ Im Executionsverfahren können die Parteien und sonstigen Betheiligten sowohl in
 (3) Eine Abschrift des Protokolles über einen mündlich vorgebrachten Antrag ist dem Gegner bei der Mittheilung des Beschlusses nur dann zuzustellen, wenn das Protokoll für die Beurtheilung der Gesetzmäßigkeit des gefaßten Beschlusses wesentliche aus dem Beschlusse selbst nicht ersichtliche Angaben enthält.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12038085","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 54","id":"NOR40013309","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 §. 54.
 (1) Der Antrag auf Executionsbewilligung muss neben den sonst vorgeschriebenen besonderen Angaben und Belegen enthalten:
@@ -476,6 +476,7 @@ anzugeben;
 Execution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Execution geführt werden soll, sowie des Ortes, wo sich dieselben befinden, und endlich alle jene Angaben, welche nach Beschaffenheit des Falles für die vom bewilligenden Gerichte oder vom Executionsgerichte im Interesse der Executionsführung zu erlassenden Verfügungen von Wichtigkeit sind.
 (2) Dem Exekutionsantrag ist eine Ausfertigung des Exekutionstitels samt Bestätigung der Vollstreckbarkeit anzuschließen, bei einem rechtskräftig für vollstreckbar erklärten ausländischen Exekutionstitel auch die Vollstreckbarerklärung samt Bestätigung der Rechtskraft dieser Entscheidung. Eine Bestätigung der Vollstreckbarkeit ist bei Beschlüssen, mit denen die Exekutionskosten bestimmt werden, bei Vergleichen und bei vollstreckbaren Notariatsakten nicht erforderlich.
 (3) Fehlt im Exekutionsantrag das gesetzlich vorgeschriebene Vorbringen oder sind ihm nicht alle vorgeschriebenen Urkunden angeschlossen, so ist der Schriftsatz zur Verbesserung zurückzustellen.
+(4) Ist die hereinzubringende Forderung eine Unterhaltsforderung oder eine Forderung auf sonstige wiederkehrende Leistungen, die auf demselben Rechtsgrund beruht, und liegen ihr mehrere Exekutionstitel zu Grunde, so genügt es, die hereinzubringende Forderung mit dem Gesamtbetrag anzuführen.
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR12020977","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->

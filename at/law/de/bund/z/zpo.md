@@ -2203,7 +2203,7 @@ Erneuerung von Urkunden.
 (2) Die gemäß §§. 303, 307 und 316 gefassten Beschlüsse können durch ein abgesondertes Rechtsmittel nicht angefochten werden.
 
 ## § 320
-<!-- {"label":"§ 320","id":"NOR12041161","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
+<!-- {"label":"§ 320","id":"NOR40013449","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 Vierter Titel.
 Beweis durch Zeugen.
@@ -2213,21 +2213,21 @@ Als Zeugen dürfen nicht vernommen werden:
 - 1. Personen, welche zur Mittheilung ihrer Wahrnehmungen unfähig sind, oder welche zur Zeit, auf welche sich ihre Aussage beziehen soll, zur Wahrnehmung der zu beweisenden Thatsache unfähig waren;
 - 2. Geistliche in Ansehung dessen, was ihnen in der Beichte oder sonst unter dem Siegel geistlicher Amtsverschwiegenheit anvertraut wurde;
 - 3. Staatsbeamte, wenn sie durch ihre Aussage das ihnen obliegende Amtsgeheimnis verletzen würden, insofern sie der Pflicht zur Geheimhaltung nicht durch ihre Vorgesetzten entbunden sind;
-- 4. Mediatoren, die im Sinn des § 99 Abs. 1 Ehegesetz zwischen Ehegatten vermitteln, in Ansehung dessen, was ihnen in den auf die gütliche Einigung abzielenden Gesprächen anvertraut oder sonst bekannt wurde.
+- 4. Mediatoren, die im Sinne des § 99 Abs. 1 Ehegesetz zwischen Ehegatten oder im Sinne des Art. XVI Kindschaftsrechts-Änderungsgesetz 2001 zwischen, wenngleich bloß möglichen, Parteien eines Pflegschaftsverfahrens oder ihren gesetzlichen Vertretern vermitteln, in Ansehung dessen, was ihnen in den auf die gütliche Einigung abzielenden Gesprächen anvertraut oder sonst bekannt wurde.
 
 ## § 321
-<!-- {"label":"§ 321","id":"NOR12037731","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 321","id":"NOR40013450","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 §. 321.
 (1) Die Aussage darf von einem Zeugen verweigert werden:
-- 1. über Fragen, deren Beantwortung dem Zeugen, seinem Ehegatten oder einer Person, mit welcher der Zeuge in gerader Linie oder in der Seitenlinie bis zum zweiten Grade verwandt oder verschwägert, oder mit welcher er durch Adoption verbunden ist, ferner seinen Pflegeeltern und Pflegekindern, sowie seinem Vormunde oder Mündel zur Schande gereichen oder die Gefahr strafgerichtlicher Verfolgung zuziehen würde;
-- 2. über Fragen, deren Beantwortung dem Zeugen oder einer der in Z. 1 bezeichneten Personen einen unmittelbaren vermögensrechtlichen Nachtheil zuziehen würde;
+- 1. über Fragen, deren Beantwortung dem Zeugen, seinem Ehegatten oder einer Person, mit welcher der Zeuge in gerader Linie oder in der Seitenlinie bis zum zweiten Grade verwandt oder verschwägert, oder mit welcher er durch Adoption verbunden ist, ferner seinen Pflegeeltern und Pflegekindern, sowie der mit der Obsorge für ihn betrauten Person, seinem Sachwalter oder seinem Pflegebefohlenen zur Schande gereichen oder die Gefahr strafgerichtlicher Verfolgung zuziehen würde;
+- 2. über Fragen, deren Beantwortung dem Zeugen oder einer der in Z 1 bezeichneten Personen einen unmittelbaren vermögensrechtlichen Nachtheil zuziehen würde;
 - 3. in Bezug auf Thatsachen, über welche der Zeuge nicht würde aussagen können, ohne eine ihm obliegende staatlich anerkannte Pflicht zur Verschwiegenheit zu verletzen, insoferne er hievon nicht giltig entbunden wurde;
 - 4. in Ansehung desjenigen, was dem Zeugen in seiner Eigenschaft als Rechtsanwalt von seiner Partei anvertraut wurde;
 - 4a. in Ansehung dessen, was dem Zeugen in seiner Eigenschaft als Funktionär oder Arbeitnehmer einer gesetzlichen Interessenvertretung oder freiwilligen kollektivvertragsfähigen Berufsvereinigung von seiner Partei in einer Arbeits- oder Sozialrechtssache anvertraut wurde;
 - 5. über Fragen, welche der Zeuge nicht würde beantworten können, ohne ein Kunst- oder Geschäftsgeheimnis zu offenbaren;
 - 6. über die Frage, wie der Zeuge sein Wahlrecht oder Stimmrecht ausgeübt hat, wenn dessen Ausübung gesetzlich für geheim erklärt ist.
-(2) Die Aussage kann in den unter Z. 1 und 2 angegebenen Fällen mit Rücksicht auf die daselbst bezeichneten Angehörigen auch dann verweigert werden, wenn das eheliche Verhältnis, welches die Angehörigkeit begründet, nicht mehr besteht.
+(2) Die Aussage kann in den unter Z 1 und 2 angegebenen Fällen mit Rücksicht auf die daselbst bezeichneten Angehörigen auch dann verweigert werden, wenn das eheliche Verhältnis, welches die Angehörigkeit begründet, nicht mehr besteht.
 
 ## § 322
 <!-- {"label":"§ 322","id":"NOR12020458","since":"1898-01-01"} -->

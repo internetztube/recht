@@ -130,12 +130,11 @@ language_status: "official"
 § 20. Auch solche Rechtsgeschäfte, die das Oberhaupt des Staates betreffen, aber auf dessen Privat-Eigenthum, oder auf die in dem bürgerlichen Rechte gegründeten Erwerbungsarten sich beziehen, sind von den Gerichtsbehörden nach den Gesetzen zu beurtheilen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12017711","since":"1973-07-01","amended_by":"BGBl. Nr. 108/1973"} -->
+<!-- {"label":"§ 21","id":"NOR40013297","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-II. Personenrechte der Minderjährigen und der sonst
-in ihrer Handlungsfähigkeit Beeinträchtigten
+**II. Personenrechte der Minderjährigen und der sonst in ihrer Handlungsfähigkeit Beeinträchtigten**
 § 21. (1) Minderjährige und Personen, die aus einem anderen Grund als dem ihrer Minderjährigkeit alle oder einzelne ihrer Angelegenheiten selbst gehörig zu besorgen nicht vermögen, stehen unter dem besonderen Schutz der Gesetze.
-(2) Unter Minderjährigen sind Personen zu verstehen, die das neunzehnte Lebensjahr noch nicht vollendet haben; inwieweit die Minderjährigkeit verlängert oder verkürzt werden kann, wird besonders bestimmt. Innerhalb der Gruppe der Minderjährigen sind unter Unmündigen diejenigen zu verstehen, die das vierzehnte, und unter Kindern diejenigen, die das siebente Lebensjahr noch nicht vollendet haben.
+(2) Minderjährige sind Personen, die das achtzehnte Lebensjahr noch nicht vollendet haben; haben sie das vierzehnte Lebensjahr noch nicht vollendet, so sind sie unmündig.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12017712","since":"1812-01-01"} -->
@@ -319,11 +318,10 @@ Mutterschaft
 § 137b. Mutter ist die Frau, die das Kind geboren hat.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR12017828","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 138","id":"NOR40013298","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 Vermutung der Ehelichkeit
-§ 138. (1) Wird ein Kind nach der Eheschließung und vor Ablauf des
-302. Tages nach Auflösung oder Nichtigerklärung der Ehe seiner Mutter geboren, so wird vermutet, daß es ehelich ist. Diese Vermutung kann nur durch eine gerichtliche Entscheidung widerlegt werden, mit der festgestellt wird, daß das Kind nicht vom Ehemann der Mutter abstammt.
+§ 138. (1) Wird ein Kind nach der Eheschließung und vor Scheidung, Aufhebung oder Nichtigerklärung der Ehe seiner Mutter geboren, so wird vermutet, dass es ehelich ist. Gleiches gilt, wenn das Kind vor Ablauf des 300. Tages nach dem Tod des Ehemannes der Mutter geboren wird. Diese Vermutung kann, vorbehaltlich des § 163e, nur durch eine gerichtliche Entscheidung widerlegt werden, mit der festgestellt wird, dass das Kind nicht vom Ehemann der Mutter abstammt.
 (2) Träfe die Vermutung des Abs. 1 auch auf einen Mann zu, mit dem die Mutter nach Eingehung, Auflösung oder Nichtigerklärung ihrer Ehe eine weitere Ehe geschlossen hat, so gilt sie nur für diesen Mann. Wird die diesbezügliche Abstammung des Kindes mit Erfolg bestritten, so gilt die Vermutung mit dem Eintritt der Rechtskraft der Entscheidung für den ersten Ehemann; frühestens mit diesem Zeitpunkt beginnt für ihn die Frist zur Bestreitung der Ehelichkeit.
 
 ## § 139
@@ -361,16 +359,17 @@ Vermutung der Ehelichkeit
 (3) Der Unterhaltsanspruch eines Eltern- oder Großelternteils mindert sich insoweit, als ihm die Heranziehung des Stammes eigenen Vermögens zumutbar ist. Überdies hat ein Kind nur insoweit Unterhalt zu leisten, als es dadurch bei Berücksichtigung seiner sonstigen Sorgepflichten den eigenen angemessenen Unterhalt nicht gefährdet.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR12017834","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 144","id":"NOR40013299","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Obsorge
-§ 144. Die Eltern haben das minderjährige Kind zu pflegen und zu erziehen, sein Vermögen zu verwalten und es zu vertreten; sie sollen bei Ausübung dieser Rechte und Erfüllung dieser Pflichten einvernehmlich vorgehen. Zur Pflege des Kindes ist bei Fehlen eines Einvernehmens vor allem derjenige Elternteil berechtigt und verpflichtet, der den Haushalt führt, in dem das Kind betreut wird.
+**Obsorge**
+§ 144. Die Eltern haben das minderjährige Kind zu pflegen und zu erziehen, sein Vermögen zu verwalten und es in diesen sowie allen anderen Angelegenheiten zu vertreten; Pflege und Erziehung sowie die Vermögensverwaltung umfassen auch die gesetzliche Vertretung in diesen Bereichen. Bei Erfüllung dieser Pflichten und Ausübung dieser Rechte sollen die Eltern einvernehmlich vorgehen.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR12017835","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 145","id":"NOR40013300","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 145. (1) Ist ein Elternteil, dem die Obsorge für das Kind gemeinsam mit dem anderen Elternteil zugekommen ist, gestorben, ist sein Aufenthalt seit mindestens sechs Monaten unbekannt, kann die Verbindung mit ihm nicht oder nur mit unverhältnismäßig großen Schwierigkeiten hergestellt werden oder ist ihm die Obsorge ganz oder teilweise entzogen, so kommt sie dem anderen Elternteil insoweit allein zu. Ist in dieser Weise der Elternteil, dem die Obsorge allein zukommt, betroffen, so hat das Gericht unter Beachtung des Wohles des Kindes zu entscheiden, ob die Obsorge ganz oder teilweise dem anderen Elternteil oder ob und welchem Großelternpaar (Großelternteil) sie zukommen soll; letzteres gilt auch, wenn beide Elternteile betroffen sind. Die Regelungen über die Obsorge gelten dann für dieses Großelternpaar (diesen Großelternteil).
+§ 145. (1) Ist ein Elternteil, der mit der Obsorge für das Kind gemeinsam mit dem anderen Elternteil betraut war, gestorben, ist sein Aufenthalt seit mindestens sechs Monaten unbekannt, kann die Verbindung mit ihm nicht oder nur mit unverhältnismäßig großen Schwierigkeiten hergestellt werden oder ist ihm die Obsorge ganz oder teilweise entzogen, so ist der andere Elternteil insoweit allein mit der Obsorge betraut. Ist in dieser Weise der Elternteil, der mit der Obsorge allein betraut ist, betroffen, so hat das Gericht unter Beachtung des Wohles des Kindes zu entscheiden, ob der andere Elternteil oder ob und welches Großelternpaar (Großelternteil) oder Pflegeelternpaar (Pflegeelternteil) mit der Obsorge zu betrauen ist; Letzteres gilt auch, wenn beide Elternteile betroffen sind. Die Regelungen über die Obsorge gelten dann für dieses Großelternpaar (diesen Großelternteil).
 (2) Auf Antrag des Elternteiles, auf den die Obsorge nach Abs. 1 erster Satz übergegangen ist, hat das Gericht diesen Übergang festzustellen.
+(3) Geht die Obsorge auf den anderen Elternteil über oder überträgt das Gericht die Obsorge, so sind, sofern sich der Übergang oder die Übertragung der Obsorge darauf bezieht, das Vermögen sowie sämtliche die Person des Kindes betreffenden Urkunden und Nachweise zu übergeben.
 
 ## § 145a
 <!-- {"label":"§ 145a","id":"NOR12017836","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
@@ -378,23 +377,21 @@ Obsorge
 § 145a. Solange ein Elternteil nicht voll geschäftsfähig ist, hat er nicht das Recht und die Pflicht, das Vermögen des Kindes zu verwalten und das Kind zu vertreten.
 
 ## § 145b
-<!-- {"label":"§ 145b","id":"NOR12017837","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 145b","id":"NOR40013301","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 145b. (1) Soweit in einem Teilbereich die Vermögensverwaltung, die Vertretung oder die Pflege und Erziehung keiner Person zusteht, der die Obsorge im übrigen zukommt, ist erforderlichenfalls ein Sachwalter zu bestellen.
-(2) Sind einzelne Handlungen der Obsorge zur Wahrung des Wohles des Kindes dringend nötig und liegen die Voraussetzungen des § 145 Abs. 1 erster Satz bei den Personen vor, denen bezüglich dieser Handlungen die Obsorge zukommt oder bis zu ihrem Tod zugekommen ist, so ist ebenfalls ein Sachwalter zu bestellen.
+§ 145b. Bei Ausübung der Rechte und Erfüllung der Pflichten nach diesem Hauptstück ist zur Wahrung des Kindeswohls alles zu unterlassen, was das Verhältnis des Minderjährigen zu anderen Personen, denen nach diesem Hauptstück das Kind betreffende Rechte und Pflichten zukommen, beeinträchtigt oder die Wahrnehmung von deren Aufgaben erschwert.
 
 ## § 145c
-<!-- {"label":"§ 145c","id":"NOR12017838","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 145c","id":"NOR40013302","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 145c. (1) Hat ein Dritter einem minderjährigen Kind ein Vermögen zugewendet und einen Elternteil von der Verwaltung dieses Vermögens ausgeschlossen, so stehen die Verwaltung dieses Vermögens und die Vertretung in diesem Bereich dem anderen Elternteil allein zu. Hat der Dritte beide Eltern von der Verwaltung ausgeschlossen oder ist der andere Elternteil in der Weise des § 145 Abs. 1 erster Satz betroffen, so gehen diese Befugnisse auf den Vormund, wenn ein solcher zu bestellen ist (§ 187), sonst auf einen vom Gericht zu bestellenden Sachwalter über.
-(2) Hat der Dritte einen Verwalter für das zugewendete Vermögen bestimmt, so ist dieser, wenn er geeignet ist, vom Gericht für dieses Vermögen unter Ausschließung anderer von der Verwaltung zum Sachwalter zu bestellen.
-(3) Hat ein Elternteil dem Kind ein Vermögen zugewendet und den anderen Elternteil von der Verwaltung ausgeschlossen oder einen Verwalter für das zugewendete Vermögen bestimmt, so gelten die Abs. 1 beziehungsweise 2 sinngemäß.
+§ 145c. Wird einem minderjährigen Kind ein Vermögen zugewendet und ein Elternteil von der Verwaltung ausgeschlossen, so ist der andere Elternteil mit der Verwaltung betraut. Sind beide Elternteile oder jener Elternteil, der mit der Obsorge allein betraut ist, ausgeschlossen, so hat das Gericht andere Personen mit der Verwaltung zu betrauen.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR12017839","since":"1979-04-28","amended_by":"BGBl. Nr. 168/1979"} -->
+<!-- {"label":"§ 146","id":"NOR40013303","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 § 146. (1) Die Pflege des minderjährigen Kindes umfaßt besonders die Wahrnehmung des körperlichen Wohles und der Gesundheit sowie die unmittelbare Aufsicht, die Erziehung besonders die Entfaltung der körperlichen, geistigen, seelischen und sittlichen Kräfte, die Förderung der Anlagen, Fähigkeiten, Neigungen und Entwicklungsmöglichkeiten des Kindes sowie dessen Ausbildung in Schule und Beruf.
 (2) Das Ausmaß der Pflege und Erziehung richtet sich nach den Lebensverhältnissen der Eltern.
+(3) Die Eltern haben in Angelegenheiten der Pflege und Erziehung auch auf den Willen des Kindes Bedacht zu nehmen, soweit dem nicht dessen Wohl oder ihre Lebensverhältnisse entgegenstehen. Der Wille des Kindes ist umso maßgeblicher, je mehr es den Grund und die Bedeutung einer Maßnahme einzusehen und seinen Willen nach dieser Einsicht zu bestimmen vermag.
 
 ## § 146a
 <!-- {"label":"§ 146a","id":"NOR12017840","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
@@ -406,28 +403,42 @@ Obsorge
 
 § 146b. Soweit die Pflege und Erziehung es erfordern, hat der hierzu berechtigte Elternteil auch das Recht, den Aufenthalt des Kindes zu bestimmen. Hält sich das Kind woanders auf, so haben die Behörden und Organe der öffentlichen Aufsicht auf Ersuchen eines berechtigten Elternteils bei der Ermittlung des Aufenthalts, notfalls auch bei der Zurückholung des Kindes mitzuwirken.
 
+## § 146c
+<!-- {"label":"§ 146c","id":"NOR40013304","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+
+§ 146c. (1) Einwilligungen in medizinische Behandlungen kann das einsichts- und urteilsfähige Kind nur selbst erteilen; im Zweifel wird das Vorliegen dieser Einsichts- und Urteilsfähigkeit bei mündigen Minderjährigen vermutet. Mangelt es an der notwendigen Einsichts- und Urteilsfähigkeit, so ist die Zustimmung der Person erforderlich, die mit Pflege und Erziehung betraut ist.
+(2) Willigt ein einsichts- und urteilsfähiges minderjähriges Kind in eine Behandlung ein, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist, so darf die Behandlung nur vorgenommen werden, wenn auch die Person zustimmt, die mit der Pflege und Erziehung betraut ist.
+(3) Die Einwilligung des einsichts- und urteilsfähigen Kindes sowie die Zustimmung der Person, die mit Pflege und Erziehung betraut ist, sind nicht erforderlich, wenn die Behandlung so dringend notwendig ist, dass der mit der Einholung der Einwilligung oder der Zustimmung verbundene Aufschub das Leben des Kindes gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit verbunden wäre.
+
+## § 146d
+<!-- {"label":"§ 146d","id":"NOR40013305","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+
+§ 146d. Weder ein minderjähriges Kind noch die Eltern können in eine medizinische Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit des minderjährigen Kindes zum Ziel hat, einwilligen.
+
 ## § 147
 <!-- {"label":"§ 147","id":"NOR12017842","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
 
 § 147. Hat das mündige Kind seine Meinung über seine Ausbildung den Eltern erfolglos vorgetragen, so kann es das Gericht anrufen. Dieses hat nach sorgfältiger Abwägung der von den Eltern und dem Kind angeführten Gründe die zum Wohl des Kindes angemessenen Verfügungen zu treffen.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR12017843","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 148","id":"NOR40013306","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 148. (1) Stehen einem Elternteil nicht die Pflege und Erziehung des minderjährigen Kindes zu, so hat er doch das Recht, mit dem Kind persönlich zu verkehren. Das Gericht hat auf Antrag die Ausübung dieses Rechtes in einer dem Wohl des Kindes gemäßen Weise zu regeln oder nötigenfalls, besonders wenn die Beziehungen des Kindes zu dem Elternteil, bei dem es aufwächst, unerträglich gestört würden, ganz zu untersagen.
-(2) Die Großeltern haben das Recht, mit dem Kind persönlich zu verkehren, soweit dadurch nicht die Ehe oder das Familienleben der Eltern (eines Elternteils) oder deren Beziehungen zu dem Kind gestört werden; im übrigen gilt der Abs. 1 zweiter Satz sinngemäß.
+§ 148. (1) Lebt ein Elternteil mit dem minderjährigen Kind nicht im gemeinsamen Haushalt, so haben das Kind und dieser Elternteil das Recht, miteinander persönlich zu verkehren. Die Ausübung dieses Rechtes sollen das Kind und die Eltern einvernehmlich regeln. Soweit ein solches Einvernehmen nicht erzielt wird, hat das Gericht auf Antrag des Kindes oder eines Elternteils die Ausübung dieses Rechtes unter Bedachtnahme auf die Bedürfnisse und Wünsche des Kindes in einer dem Wohl des Kindes gemäßen Weise zu regeln.
+(2) Das Gericht hat nötigenfalls, insbesondere wenn der berechtigte Elternteil seine Verpflichtung aus § 145b nicht erfüllt, die Ausübung des Rechtes auf persönlichen Verkehr einzuschränken oder zu untersagen.
+(3) Zwischen Enkeln und ihren Großeltern gelten Abs. 1 und 2 sinngemäß. Die Ausübung des Rechtes der Großeltern ist jedoch auch so weit einzuschränken oder zu untersagen, als sonst das Familienleben der Eltern (eines Elternteils) oder deren Beziehung zu dem Kind gestört würde.
+(4) Wäre durch das Unterbleiben des persönlichen Verkehrs des minderjährigen Kindes mit einem hiezu bereiten Dritten sein Wohl gefährdet, so hat das Gericht auf Antrag des Kindes, eines Elternteils, des Jugendwohlfahrtsträgers oder von Amts wegen die zur Regelung des persönlichen Verkehrs nötigen Verfügungen zu treffen.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR12017844","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 149","id":"NOR40013308","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 149. (1) Die Eltern haben das Vermögen eines minderjährigen Kindes mit der Sorgfalt ordentlicher Eltern zu verwalten. Sie haben es in seinem Bestand zu erhalten und nach Möglichkeit zu vermehren; Geld ist nach den Vorschriften über die Anlegung von Mündelgeld anzulegen.
+§ 149. (1) Die Eltern haben das Vermögen eines minderjährigen Kindes mit der Sorgfalt ordentlicher Eltern zu verwalten. Sofern das Wohl des Kindes nicht anderes erfordert, haben sie es in seinem Bestand zu erhalten und nach Möglichkeit zu vermehren; Geld ist nach den Vorschriften über die Anlegung von Mündelgeld anzulegen.
 (2) Aus dem Vermögen sind jedenfalls die Kosten der Verwaltung einschließlich der für die Erhaltung des Vermögens und den ordentlichen Wirtschaftsbetrieb nötigen Aufwendungen und die fälligen Zahlungen zu berichtigen; weiter auch die Kosten des Unterhalts, soweit das Kind nach den §§ 140 und 141 zur Heranziehung seines Vermögens verpflichtet ist oder die Bedürfnisse des Kindes nicht in anderer Weise gedeckt sind.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12017845","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 150","id":"NOR40013312","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 150. (1) Die Eltern haben über das Vermögen des minderjährigen Kindes dem Gericht jährlich Rechnung zu legen; über die Erträgnisse jedoch nur, soweit sie nicht für den Unterhalt des Kindes verwendet worden sind.
-(2) Das Gericht kann die Eltern von der Rechnungslegung ganz oder zum Teil befreien, soweit keine Bedenken bestehen, daß sie das Vermögen des Kindes ordentlich verwalten werden; dies ist in der Regel zu vermuten, wenn sie selbst das Vermögen oder dessen überwiegenden Teil dem Kind zugewendet haben.
+§ 150. (1) Die Eltern haben über das Vermögen des minderjährigen Kindes dem Gericht Rechnung zu legen; über die Erträgnisse jedoch nur, soweit sie nicht für den Unterhalt des Kindes verwendet worden sind. Näheres wird in den Verfahrensgesetzen bestimmt.
+(2) Das Gericht kann die Eltern von der Rechnungslegung ganz oder zum Teil befreien, soweit keine Bedenken bestehen, daß sie das Vermögen des Kindes ordentlich verwalten werden.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR12017846","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
@@ -442,16 +453,17 @@ Obsorge
 § 152. Soweit nicht anderes bestimmt ist, kann sich ein mündiges minderjähriges Kind selbständig durch Vertrag zu Dienstleistungen verpflichten, ausgenommen zu Dienstleistungen auf Grund eines Lehr- oder sonstigen Ausbildungsvertrags. Der gesetzliche Vertreter des Kindes kann das durch den Vertrag begründete Rechtsverhältnis aus wichtigen Gründen vorzeitig lösen.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12017848","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 153","id":"NOR40013314","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 153. Soweit einem minderjährigen Kind nicht bereits früher ein Verschulden zugerechnet werden kann (§ 1310), wird es, vorbehaltlich des § 866, mit der Erreichung der Mündigkeit nach den schadensersatzrechtlichen Bestimmungen verschuldensfähig.
+§ 153. Soweit einem minderjährigen Kind nicht bereits früher ein Verschulden zugerechnet werden kann (§ 1310), wird es mit der Erreichung der Mündigkeit nach den schadensersatzrechtlichen Bestimmungen verschuldensfähig.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR12017849","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 154","id":"NOR40013316","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 § 154. (1) Jeder Elternteil ist für sich allein berechtigt und verpflichtet, das Kind zu vertreten; seine Vertretungshandlung ist selbst dann rechtswirksam, wenn der andere Elternteil mit ihr nicht einverstanden ist.
 (2) Vertretungshandlungen und Einwilligungen eines Elternteils, die die Änderung des Vornamens oder des Familiennamens, den Eintritt in eine Kirche oder Religionsgesellschaft und den Austritt aus einer solchen, die Übergabe in fremde Pflege, den Erwerb einer Staatsangehörigkeit oder den Verzicht auf eine solche, die vorzeitige Lösung eines Lehr-, Ausbildungs- oder Dienstvertrags und die Anerkennung der Vaterschaft zu einem unehelichen Kind betreffen, bedürfen zu ihrer Rechtswirksamkeit der Zustimmung des anderen Elternteils. Dies gilt nicht für die Entgegennahme von Willenserklärungen und Zustellstücken.
-(3) Vertretungshandlungen und Einwilligungen eines Elternteils in Vermögensangelegenheiten bedürfen zu ihrer Rechtswirksamkeit der Zustimmung des anderen Elternteils und der Genehmigung des Gerichtes, sofern die Vermögensangelegenheit nicht zum ordentlichen Wirtschaftsbetrieb gehört. Unter dieser Voraussetzung gehören dazu besonders die Veräußerung oder Belastung von Liegenschaften, die Gründung, der Erwerb, die Umwandlung, Veräußerung oder Auflösung sowie die Änderung des Gegenstandes eines Unternehmens, der Eintritt in eine oder die Umwandlung einer Gesellschaft oder Genossenschaft, der Verzicht auf ein Erbrecht, die unbedingte Annahme oder die Ausschlagung einer Erbschaft, die Annnahme einer mit Belastungen verbundenen Schenkung oder die Ablehnung eines Schenkungsanbots, die Anlegung von Geld mit Ausnahme der in den §§ 230a und 230b geregelten Arten sowie die Erhebung einer Klage und alle verfahrensrechtlichen Verfügungen, die den Verfahrensgegenstand an sich betreffen. Dies gilt nicht für die Entgegennahme von Willenserklärungen und Zustellstücken.
+(3) Vertretungshandlungen und Einwilligungen eines Elternteils in Vermögensangelegenheiten bedürfen zu ihrer Rechtswirksamkeit der Zustimmung des anderen Elternteils und der Genehmigung des Gerichtes, sofern die Vermögensangelegenheit nicht zum ordentlichen Wirtschaftsbetrieb gehört. Unter dieser Voraussetzung gehören dazu besonders die Veräußerung oder Belastung von Liegenschaften, die Gründung, der, auch erbrechtliche, Erwerb die Umwandlung, Veräußerung oder Auflösung sowie die Änderung des Gegenstandes eines Unternehmens, der, auch erbrechtliche, Eintritt in eine oder die Umwandlung einer Gesellschaft oder Genossenschaft, der Verzicht auf ein Erbrecht, die unbedingte Annahme oder die Ausschlagung einer Erbschaft, die Annahme einer mit Belastungen verbundenen Schenkung oder die Ablehnung eines Schenkungsanbots, die Anlegung von Geld mit Ausnahme der in den §§ 230a und 230b geregelten Arten sowie die Erhebung einer Klage und alle verfahrensrechtlichen Verfügungen, die den Verfahrensgegenstand an sich betreffen. Dies gilt nicht für die Entgegennahme von Willenserklärungen und Zustellstücken.
+(4) Bedarf ein Rechtsgeschäft der Einwilligung des gesetzlichen Vertreters, der Zustimmung des anderen Elternteils oder der Genehmigung des Pflegschaftsgerichts, so ist bei deren Fehlen das volljährig gewordene Kind nur dann daraus wirksam verpflichtet, wenn es schriftlich erklärt, diese Verpflichtungen als rechtswirksam anzuerkennen. Fordert der Gläubiger den volljährig Gewordenen auf, sich nach dem ersten Satz zu erklären, so hat er ihm dafür eine angemessene Frist zu setzen.
 
 ## § 154a
 <!-- {"label":"§ 154a","id":"NOR12017850","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
@@ -459,11 +471,17 @@ Obsorge
 § 154a. (1) In zivilgerichtlichen Verfahren ist nur ein Elternteil allein zur Vertretung des Kindes berechtigt; solange sich die Eltern nicht auf den anderen Elternteil einigen oder das Gericht nach § 176 diesen oder einen Dritten als Vertreter bestimmt, ist Vertreter derjenige Elternteil, der die erste Verfahrenshandlung setzt.
 (2) Die nach § 154 erforderliche Zustimmung des anderen Elternteils und Genehmigung des Gerichtes gelten für das ganze Verfahren.
 
+## § 154b
+<!-- {"label":"§ 154b","id":"NOR40013317","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+
+§ 154b. Soweit einem Kind infolge merkbar verzögerter Entwicklung, einer psychischen Krankheit oder einer geistigen Behinderung die für eine einzelne oder einen Kreis von Angelegenheiten erforderliche Einsichts- und Urteilsfähigkeit oder Geschäftsfähigkeit fehlt, hat das Gericht dies von Amts wegen oder auf Antrag einer Person, die ganz oder zum Teil mit der Obsorge betraut ist, auszusprechen. Dieser Ausspruch wirkt, sofern er nicht vom Gericht widerrufen oder befristet wurde, längstens bis zur Volljährigkeit des Kindes.
+
 ## § 155
-<!-- {"label":"§ 155","id":"NOR12017851","since":"1992-07-01","amended_by":"BGBl. Nr. 275/1992"} -->
+<!-- {"label":"§ 155","id":"NOR40013318","since":"2001-07-01"} -->
 
 Vermutung der Unehelichkeit
-§ 155. Wird ein Kind nach Ablauf des 302. Tages nach Auflösung oder Nichtigerklärung der Ehe seiner Mutter geboren, so wird vermutet, daß es unehelich ist. Diese Vermutung kann nur durch eine gerichtliche Entscheidung widerlegt werden, mit der festgestellt wird, daß das Kind vom früheren Ehemann der Mutter abstammt; hiefür ist zu beweisen, daß während der Ehe das Kind vom Ehemann gezeugt oder die Schwangerschaft mit dem Samen des Ehemanns oder, sofern der Ehemann in Form eines gerichtlichen Protokolls oder eines Notariatsakts zugestimmt hat, mit dem Samen eines Dritten durch eine medizinisch unterstützte Fortpflanzung herbeigeführt worden ist.
+§ 155. Wird ein Kind nach Scheidung, Aufhebung oder Nichtigerklärung der Ehe seiner Mutter geboren, so wird vermutet, dass es unehelich ist; Gleiches gilt, wenn das Kind nach Ablauf des
+300. Tages nach dem Tod des Ehemannes der Mutter geboren wird. Diese Vermutung kann nur durch eine gerichtliche Entscheidung widerlegt werden, mit der festgestellt wird, daß das Kind vom früheren Ehemann der Mutter abstammt; hiefür ist zu beweisen, daß während der Ehe das Kind vom Ehemann gezeugt oder die Schwangerschaft mit dem Samen des Ehemanns oder, sofern der Ehemann in Form eines gerichtlichen Protokolls oder eines Notariatsakts zugestimmt hat, mit dem Samen eines Dritten durch eine medizinisch unterstützte Fortpflanzung herbeigeführt worden ist.
 
 ## § 156
 <!-- {"label":"§ 156","id":"NOR12017852","since":"1978-01-01"} -->
@@ -490,10 +508,10 @@ Bestreitung der Ehelichkeit
 § 158. Hat der Mann die Ehelichkeit eines Kindes nicht innerhalb eines Jahres seit der Geburt bestritten, oder ist er gestorben oder ist sein Aufenthalt unbekannt, so kann der Staatsanwalt die Ehelichkeit bestreiten, wenn er dies im öffentlichen Interesse oder im Interesse des Kindes oder seiner Nachkommenschaft für geboten erachtet.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12017855","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 159","id":"NOR40013319","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 § 159. (1) Die Bestreitung der Ehelichkeit erfolgt bei Lebzeiten des Kindes durch Erhebung der Klage. Die Klage ist gegen das Kind zu richten. Wird sie zurückgenommen, so ist die Bestreitung als nicht erfolgt anzusehen.
-(2) Nach dem Tode des Kindes kann nur der Staatsanwalt die Ehelichkeit bestreiten. Die Bestreitung erfolgt durch Antrag auf Feststellung der Unehelichkeit. Über den Antrag entscheidet das Vormundschaftsgericht.
+(2) Nach dem Tode des Kindes kann nur der Staatsanwalt die Ehelichkeit bestreiten. Die Bestreitung erfolgt durch Antrag auf Feststellung der Unehelichkeit. Über den Antrag entscheidet das Pflegschaftsgericht.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12017859","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
@@ -535,10 +553,10 @@ b) durch die nachfolgene Ehe
 (2) Eine Zustimmung ist unwirksam, wenn sie dem Standesbeamten später als drei Jahre nach der Verständigung des Zustimmungsberechtigten vom Eintritt der Legitimation durch den Standesbeamten zugekommen ist.
 
 ## § 163
-<!-- {"label":"§ 163","id":"NOR12017865","since":"1992-07-01","amended_by":"BGBl. Nr. 275/1992"} -->
+<!-- {"label":"§ 163","id":"NOR40013320","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 **Vaterschaft zu einem unehelichen Kinde**
-§163. (1) Hat ein Mann der Mutter eines unehelichen Kindes innerhalb eines Zeitraums von nicht mehr als 302 und nicht weniger als 180 Tagen vor der Entbindung beigewohnt, so wird vermutet, daß er das Kind gezeugt hat. Ist an der Mutter eine medizinisch unterstützte Fortpflanzung innerhalb dieses Zeitraums durchgeführt worden, so wird vermutet, daß der Mann dessen Samen verwendet worden ist, der Vater des Kindes ist.
+§163. (1) Hat ein Mann der Mutter eines unehelichen Kindes innerhalb eines Zeitraums von nicht mehr als 300 und nicht weniger als 180 Tagen vor der Entbindung beigewohnt, so wird vermutet, daß er das Kind gezeugt hat. Ist an der Mutter eine medizinisch unterstützte Fortpflanzung innerhalb dieses Zeitraums durchgeführt worden, so wird vermutet, daß der Mann dessen Samen verwendet worden ist, der Vater des Kindes ist.
 (2) Der Mann, auf den eine Vermutung nach Abs.1 zutrifft, kann sie durch den Beweis einer solchen Unwahrscheinlichkeit der Vaterschaft entkräften, die unter Würdigung aller Umstände gegen die Annahme spricht, daß er das Kind gezeugt hat; weiters durch den Beweis, daß seine Vaterschaft unwahrscheinlicher als die eines anderen Mannes ist, für den eine Vermutung nach Abs.1 gleichfalls gilt.
 (3) Ist an der Mutter eine medizinisch unterstützte Fortpflanzung mit dem Samen eines Dritten durchgeführt worden, so wird vermutet, daß der Mann, der dieser medizinisch unterstützten Fortpflanzung in Form eines gerichtlichen Protokolls oder eines Notariatsakts zugestimmt hat, der Vater des Kindes ist, es sei denn, er weist nach, daß das Kind nicht durch diese medizinisch unterstützte Fortpflanzung gezeugt worden ist.
 (4) Ein Dritter, dessen Samen für eine medizinisch unterstützte Fortpflanzung verwendet wird, kann nicht als Vater des mit seinem Samen gezeugten Kindes festgestellt werden.
@@ -555,10 +573,10 @@ b) durch die nachfolgene Ehe
 § 163b. Die Vaterschaft wird durch Urteil oder durch Anerkenntnis festgestellt. Die Feststellung der Vaterschaft wirkt gegenüber jedermann.
 
 ## § 163c
-<!-- {"label":"§ 163c","id":"NOR12017868","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 163c","id":"NOR40013321","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 § 163c. (1) Die Vaterschaft wird durch persönliche Erklärung in inländischer öffentlicher oder öffentlich-beglaubigter Urkunde anerkannt. Das Anerkenntnis wirkt ab dem Zeitpunkt der Erklärung, sofern die Urkunde oder ihre öffentlich-beglaubigte Abschrift dem Standesbeamten zukommt.
-(2) Das Anerkenntnis soll eine genaue Bezeichnung des Anerkennenden, der Mutter und des Kindes, sofern es bereits geboren ist, sowie des Zeitpunktes der Beiwohnung enthalten.
+(2) Das Anerkenntnis soll eine genaue Bezeichnung des Anerkennenden, der Mutter und des Kindes, sofern es bereits geboren ist, enthalten.
 (3) Handlungsunfähige können die Vaterschaft nicht anerkennen. Der beschränkt handlungsfähige Anerkennende hat sein Anerkenntnis selbst zu erklären; es bedarf der Einwilligung seines gesetzlichen Vertreters. Für diese Einwilligung gilt Abs. 1 entsprechend.
 
 ## § 163d
@@ -567,10 +585,18 @@ b) durch die nachfolgene Ehe
 § 163d. (1) Die Mutter oder das Kind können gegen das Anerkenntnis bei Gericht Widerspruch erheben. Der Widerspruch gegen das Anerkenntnis kann nur innerhalb eines Jahres ab Kenntnis erhoben werden.
 (2) Die beschränkt handlungsfähige Mutter hat den Widerspruch selbst zu erklären; er bedarf der Einwilligung ihres gesetzlichen Vertreters. Der Widerspruch des gesetzlichen Vertreters des bereits mündigen Kindes bedarf dessen Zustimmung.
 
-## § 164
-<!-- {"label":"§ 164","id":"NOR12017870","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+## § 163e
+<!-- {"label":"§ 163e","id":"NOR40013323","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 164. Das Gericht hat die Rechtsunwirksamkeit des Anerkenntnisses im Verfahren außer Streitsachen festzustellen, wenn gegen das Anerkenntnis Widerspruch erhoben wurde, bereits eine Vaterschaft zu dem Kind festgestellt ist, das Anerkenntnis den Formvorschriften nicht entspricht, zu unbestimmt ist, ein Geschäftsunfähiger die Vaterschaft anerkannt hat oder ein beschränkt Geschäftsfähiger die Vaterschaft ohne Zustimmung seines gesetzlichen Vertreters anerkannt hat, es sei denn, diese Zustimmung ist nachträglich erklärt worden oder der Anerkennende hat nach Erlangung der Eigenberechtigung das Anerkenntnis gebilligt.
+§ 163e. (1) Steht zum Zeitpunkt der Anerkennung bereits die Vaterschaft eines anderen Mannes fest, so wird das Anerkenntnis erst rechtswirksam, sobald mit allgemein verbindlicher Wirkung festgestellt ist, dass der andere Mann nicht der Vater des betreffenden Kindes ist.
+(2) Ein zu einem Zeitpunkt, zu dem die Vaterschaft eines anderen Mannes feststand, abgegebenes Vaterschaftsanerkenntnis wird jedoch rechtswirksam, wenn die Mutter den Anerkennenden als Vater bezeichnet und das Kind dem Anerkenntnis zustimmt. Das Anerkenntnis wirkt ab dem Zeitpunkt seiner Erklärung, sofern die Urkunde oder ihre öffentlich-beglaubigte Abschrift sowie die Urkunden über die Bezeichnung des Anerkennenden als Vater und die Zustimmung zum Anerkenntnis dem Standesbeamten zukommen.
+(3) Der Mann, der als Vater feststand, kann gegen das Anerkenntnis bei Gericht Widerspruch erheben. § 163d gilt sinngemäß.
+(4) Für minderjährige Kinder hat der Jugendwohlfahrtsträger die Zustimmung als gesetzlicher Vertreter zu erklären; er hat hiebei soweit wie möglich den Willen des Minderjährigen zu berücksichtigen.
+
+## § 164
+<!-- {"label":"§ 164","id":"NOR40013324","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+
+§ 164. Das Gericht hat die Rechtsunwirksamkeit des Anerkenntnisses im Verfahren außer Streitsachen festzustellen, wenn gegen das Anerkenntnis Widerspruch erhoben wurde, das Anerkenntnis den Formvorschriften nicht entspricht, zu unbestimmt ist, ein Geschäftsunfähiger die Vaterschaft anerkannt hat oder ein beschränkt Geschäftsfähiger die Vaterschaft ohne Zustimmung seines gesetzlichen Vertreters anerkannt hat, es sei denn, diese Zustimmung ist nachträglich erklärt worden oder der Anerkennende hat nach Erlangung der Eigenberechtigung das Anerkenntnis gebilligt.
 
 ## § 164a
 <!-- {"label":"§ 164a","id":"NOR12017871","since":"1989-07-01"} -->
@@ -602,14 +628,15 @@ b) durch die nachfolgene Ehe
 § 165. Das uneheliche Kind erhält den Familiennamen der Mutter.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR12017878","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 166","id":"NOR40013325","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 166. Die Obsorge für das uneheliche Kind kommt der Mutter allein zu. Im übrigen gelten, soweit nicht anderes bestimmt ist, die das eheliche Kind betreffenden Bestimmungen über den Unterhalt und die Obsorge auch für das uneheliche Kind.
+§ 166. Mit der Obsorge für das uneheliche Kind ist die Mutter allein betraut. Im übrigen gelten, soweit nicht anderes bestimmt ist, die das eheliche Kind betreffenden Bestimmungen über den Unterhalt und die Obsorge auch für das uneheliche Kind.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR12017880","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 167","id":"NOR40013326","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 167. Das Gericht hat auf gemeinsamen Antrag der Eltern zu verfügen, daß ihnen beiden die Obsorge für das Kind zukommt, wenn die Eltern mit dem Kind in dauernder häuslicher Gemeinschaft leben und diese Verfügung für das Wohl des Kindes nicht nachteilig ist. Hebt ein Elternteil die häusliche Gemeinschaft nicht bloß vorübergehend auf, so ist § 177 Abs. 1 und 2 entsprechend anzuwenden.
+§ 167. (1) Leben die Eltern des Kindes in häuslicher Gemeinschaft, so können sie vereinbaren, dass in Hinkunft beide Elternteile mit der Obsorge betraut sind. Das Gericht hat die Vereinbarung zu genehmigen, wenn sie dem Wohl des Kindes entspricht. Hebt ein Elternteil die häusliche Gemeinschaft nicht bloß vorübergehend auf, so sind die §§ 177 und 177a entsprechend anzuwenden.
+(2) Leben die Eltern nicht in häuslicher Gemeinschaft, so können sie vereinbaren, dass in Hinkunft auch der Vater ganz oder in bestimmten Angelegenheiten mit der Obsorge betraut ist, wenn sie dem Gericht eine Vereinbarung darüber vorlegen, bei welchem Elternteil sich das Kind hauptsächlich aufhalten soll. Soll sich das Kind hauptsächlich im Haushalt des Vaters aufhalten, so muss auch dieser immer mit der gesamten Obsorge betraut sein. Das Gericht hat die Vereinbarung zu genehmigen, wenn sie dem Wohl des Kindes entspricht. § 177a Abs. 2 ist entsprechend anzuwenden.
 
 ## § 168
 <!-- {"label":"§ 168","id":"NOR12017881","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
@@ -618,73 +645,62 @@ b) durch die nachfolgene Ehe
 (2) Die Forderung ist mit Ablauf von drei Jahren nach der Entbindung verjährt.
 
 ## § 172
-<!-- {"label":"§ 172","id":"NOR12017887","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 172","id":"NOR40013327","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Erlöschen der Obsorge
-§ 172. Die Obsorge für das Kind erlischt mit dem Eintritt seiner Volljährigkeit.
-
-## § 173
-<!-- {"label":"§ 173","id":"NOR12017888","since":"1989-07-01"} -->
-
-Verlängerung und Verkürzung der Minderjährigkeit
-§ 173. (1) Das Gericht hat von Amts wegen oder auf Antrag des Vaters, der Mutter oder des gesetzlichen Vertreters die Minderjährigkeit des Kindes noch vor dem Eintritt der Volljährigkeit zu verlängern, wenn es, besonders infolge merkbar verzögerter Entwicklung, seine Angelegenheiten nicht ohne Gefahr eines Nachteils für sich selbst zu besorgen vermag.
-(2) Ein Recht auf Anhörung haben die Eltern sowie die Personen, die das Recht auf gesetzliche Vertretung des Kindes haben, falls sie nicht selbst den Antrag gestellt haben, und das Kind. Die Anhörung der Genannten, außer des Kindes, entfällt, wenn sie nicht oder nur mit unverhältnismäßig großen Schwierigkeiten durchgeführt werden könnte.
-(3) Die verlängerte Minderjährigkeit endet mit der Vollendung des einundzwanzigsten Lebensjahres.
-
-## § 174
-<!-- {"label":"§ 174","id":"NOR12017889","since":"1989-07-01"} -->
-
-§ 174. (1) Das Gericht hat mit Zustimmung des minderjährigen Kindes auf Antrag des Vaters, der Mutter oder des gesetzlichen Vertreters oder auf Antrag des Kindes selbst dessen Minderjährigkeit zu verkürzen (Volljährigerklärung), wenn das Kind das achtzehnte Lebensjahr vollendet hat und zur selbständigen und gehörigen Besorgung seiner Angelegenheiten reif erscheint.
-(2) Ein Recht auf Anhörung haben die Eltern sowie die Personen, die das Recht auf gesetzliche Vertretung des Kindes haben, falls sie nicht selbst den Antrag gestellt haben. Die Anhörung entfällt, wenn sie nicht oder nur mit unverhältnismäßig großen Schwierigkeiten durchgeführt werden könnte.
+**Erlöschen der Obsorge**
+§ 172. (1) Die Obsorge für das Kind erlischt mit dem Eintritt seiner Volljährigkeit.
+(2) Der gesetzliche Vertreter hat dem volljährig gewordenen Kind dessen Vermögen sowie sämtliche dessen Person betreffenden Urkunden und Nachweise zu übergeben.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR12017890","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 175","id":"NOR40013328","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 175. (1) Heiratet ein minderjähriges Kind, so wird es mit der Eheschließung, frühestens aber mit der Vollendung des achtzehnten Lebensjahrs, volljährig und bleibt dies auch, wenn die Ehe in der Folge aufgelöst oder für nichtig erklärt wird.
-(2) Ein minderjähriges Kind, das vor Vollendung des achtzehnten Lebensjahrs heiratet, steht bis dahin, solange die Ehe dauert, hinsichtlich seiner persönlichen Verhältnisse einem Volljährigen gleich.
+§ 175. Ein verheiratetes minderjähriges Kind steht hinsichtlich seiner persönlichen Verhältnisse einem Volljährigen gleich, solange die Ehe dauert.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR12017891","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 176","id":"NOR40013329","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Entziehung oder Einschränkung der Obsorge
-§ 176. (1) Gefährden die Eltern durch ihr Verhalten das Wohl des minderjährigen Kindes, so hat das Gericht, von wem immer es angerufen wird, die zur Sicherung des Wohles des Kindes nötigen Verfügungen zu treffen; eine solche Verfügung kann auf Antrag eines Elternteils auch ergehen, wenn die Eltern in einer wichtigen Angelegenheit des Kindes kein Einvernehmen erzielen. Besonders darf das Gericht die Obsorge für das Kind ganz oder teilweise, auch gesetzlich vorgesehene Einwilligungs- und Zustimmungsrechte, entziehen. Im Einzelfall hat das Gericht auch eine gesetzlich erforderliche Einwilligung oder Zustimmung eines Elternteils zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
-(2) Die Entziehung der Pflege und Erziehung oder der Verwaltung des Vermögens des Kindes schließt die Entziehung der gesetzlichen Vertretung in dem jeweiligen Bereich mit ein; die gesetzliche Vertretung kann für sich allein entzogen werden, wenn der betroffene Elternteil seine übrigen Pflichten erfüllt.
-
-## § 176a
-<!-- {"label":"§ 176a","id":"NOR12019274","since":"1989-07-01"} -->
-
-§ 176a. Ist das Wohl des Kindes gefährdet und deshalb die gänzliche Entfernung aus seiner bisherigen Umgebung gegen den Willen der Erziehungsberechtigten notwendig und ist seine Unterbringung bei Verwandten oder anderen geeigneten nahestehenden Personen nicht möglich, so hat das Gericht die Obsorge für das Kind dem Jugendwohlfahrtsträger ganz oder teilweise zu übertragen. Der Jugendwohlfahrtsträger darf deren Ausübung Dritten übertragen.
+**Entziehung oder Einschränkung der Obsorge**
+§ 176. (1) Gefährden die Eltern durch ihr Verhalten das Wohl des minderjährigen Kindes, so hat das Gericht, von wem immer es angerufen wird, die zur Sicherung des Wohles des Kindes nötigen Verfügungen zu treffen. Besonders darf das Gericht die Obsorge für das Kind ganz oder teilweise, auch gesetzlich vorgesehene Einwilligungs- und Zustimmungsrechte, entziehen. Im Einzelfall kann das Gericht auch eine gesetzlich erforderliche Einwilligung oder Zustimmung ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
+(2) Solche Verfügungen können von einem Elternteil, etwa wenn die Eltern in einer wichtigen Angelegenheit des Kindes kein Einvernehmen erzielen, den sonstigen Verwandten in gerader aufsteigender Linie, den Pflegeeltern (einem Pflegeelternteil), dem Jugendwohlfahrtsträger und dem mündigen Minderjährigen, von diesem jedoch nur in Angelegenheiten seiner Pflege und Erziehung, beantragt werden. Andere Personen können solche Verfügungen anregen.
+(3) Die gänzliche oder teilweise Entziehung der Pflege und Erziehung oder der Verwaltung des Vermögens des Kindes schließt die Entziehung der gesetzlichen Vertretung in dem jeweiligen Bereich mit ein; die gesetzliche Vertretung in diesen Bereichen kann für sich allein entzogen werden, wenn die Eltern oder der betreffende Elternteil ihre übrigen Pflichten erfüllen.
+(4) Fordert das Gesetz die Einwilligung oder Zustimmung der mit Pflege und Erziehung betrauten Personen (Erziehungsberechtigten), so ist die Erklärung der mit der gesetzlichen Vertretung in diesem Bereich betrauten Person notwendig, aber auch hinreichend, sofern nicht Abweichendes bestimmt ist.
 
 ## § 176b
-<!-- {"label":"§ 176b","id":"NOR12019275","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 176b","id":"NOR40013330","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 176b. Durch eine Verfügung nach den §§ 176 und 176a darf das Gericht die Obsorge nur so weit beschränken, als dies zur Sicherung des Wohles des Kindes nötig ist.
+§ 176b. Durch eine Verfügung nach § 176 darf das Gericht die Obsorge nur so weit beschränken, als dies zur Sicherung des Wohles des Kindes nötig ist.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR12017892","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 177","id":"NOR40013331","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 177. (1) Ist die Ehe der Eltern eines minderjährigen ehelichen Kindes geschieden, aufgehoben oder für nichtig erklärt worden oder leben die Eltern nicht bloß vorübergehend getrennt, so können sie dem Gericht eine Vereinbarung darüber unterbreiten, wem von ihnen künftig die Obsorge für das Kind allein zukommen soll. Das Gericht hat die Vereinbarung zu genehmigen, wenn sie dem Wohl des Kindes entspricht.
-(2) Kommt innerhalb angemessener Frist eine Vereinbarung nicht zustande oder entspricht sie nicht dem Wohl des Kindes, so hat das Gericht, im Fall nicht bloß vorübergehender Trennung der Eltern jedoch nur auf Antrag eines Elternteils, zu entscheiden, welchem Elternteil die Obsorge für das Kind künftig allein zukommt.
-(3) Der § 167 gilt entsprechend.
+§ 177. (1) Wird die Ehe der Eltern eines minderjährigen ehelichen Kindes geschieden, aufgehoben oder für nichtig erklärt, so bleibt die Obsorge beider Eltern aufrecht. Sie können jedoch dem Gericht - auch in Abänderung einer bestehenden Regelung - eine Vereinbarung über die Betrauung mit der Obsorge vorlegen, wobei die Betrauung eines Elternteils allein oder beider Eltern vereinbart werden kann. Im Fall der Obsorge beider Eltern kann diejenige eines Elternteils auf bestimmte Angelegenheiten beschränkt sein.
+(2) In jedem Fall einer Obsorge beider Eltern haben sie dem Gericht eine Vereinbarung darüber vorzulegen, bei welchem Elternteil sich das Kind hauptsächlich aufhalten soll. Dieser Elternteil muss immer mit der gesamten Obsorge betraut sein.
+(3) Das Gericht hat die Vereinbarung der Eltern zu genehmigen, wenn sie dem Wohl des Kindes entspricht.
+
+## § 177a
+<!-- {"label":"§ 177a","id":"NOR40013332","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+
+§ 177a. (1) Kommt innerhalb angemessener Frist nach Scheidung, Aufhebung oder Nichtigerklärung der Ehe der Eltern eine Vereinbarung nach § 177 über den hauptsächlichen Aufenthalt des Kindes oder über die Betrauung mit der Obsorge nicht zustande oder entspricht sie nicht dem Wohl des Kindes, so hat das Gericht, wenn es nicht gelingt eine gütliche Einigung herbeizuführen, zu entscheiden, welcher Elternteil künftig allein mit der Obsorge betraut ist.
+(2) Sind beide Eltern gemäß § 177 nach Scheidung, Aufhebung oder Nichtigerklärung ihrer Ehe mit der Obsorge betraut und beantragt ein Elternteil die Aufhebung dieser Obsorge, so hat das Gericht, wenn es nicht gelingt eine gütliche Einigung herbeizuführen, nach Maßgabe des Kindeswohles einen Elternteil allein mit der Obsorge zu betrauen.
+
+## § 177b
+<!-- {"label":"§ 177b","id":"NOR40013333","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+
+§ 177b. Die vorstehenden Bestimmungen sind auch anzuwenden, wenn die Eltern eines minderjährigen ehelichen Kindes nicht bloß vorübergehend getrennt leben. Doch entscheidet das Gericht in einem solchen Fall über die Obsorge nur auf Antrag eines Elternteils.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR12017893","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 178","id":"NOR40013334","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Mindestrechte der Eltern
-§ 178. (1) Soweit einem Elternteil die Obsorge nicht zukommt, hat er, außer dem Recht auf persönlichen Verkehr, das Recht, von außergewöhnlichen Umständen, die die Person des Kindes betreffen, und von beabsichtigten Maßnahmen zu den im § 154 Abs. 2 und 3 genannten Angelegenheiten von demjenigen, dem die Obsorge zukommt, rechtzeitig verständigt zu werden und sich zu diesen, wie auch zu anderen wichtigen Maßnahmen, in angemessener Frist zu äußern; dem Vater eines unehelichen Kindes, dem die Obsorge nie zugekommen ist, steht dieses Recht nur bezüglich wichtiger Maßnahmen der Pflege und Erziehung zu. Diese Äußerung ist zu berücksichtigen, wenn der darin ausgedrückte Wunsch dem Wohl des Kindes besser entspricht.
-(2) Würde die Wahrnehmung dieser Mindestrechte das Wohl des Kindes ernstlich gefährden, so hat das Gericht sie einzuschränken oder zu entziehen.
+**Informations- und Äußerungsrechte**
+§ 178. (1) Soweit ein Elternteil nicht mit der Obsorge betraut ist, hat er, außer dem Recht auf persönlichen Verkehr, das Recht, von demjenigen, der mit der Obsorge betraut ist, von wichtigen Angelegenheiten, insbesondere von beabsichtigten Maßnahmen nach § 154 Abs. 2 und 3, rechtzeitig verständigt zu werden und sich hiezu in angemessener Frist zu äußern. Findet trotz Bereitschaft des nicht mit der Obsorge betrauten Elternteils ein persönlicher Verkehr mit dem Kind nicht regelmäßig statt, so stehen diese Rechte auch in minderwichtigen Angelegenheiten zu, sofern es sich dabei nicht bloß um Angelegenheiten des täglichen Lebens handelt. Die Äußerung ist zu berücksichtigen, wenn der darin ausgedrückte Wunsch dem Wohl des Kindes besser entspricht.
+(2) Kommt der mit der Obsorge betraute Elternteil seinen Pflichten nach Abs. 1 beharrlich nicht nach, so hat das Gericht auf Antrag, sofern das Wohl des Kindes gefährdet scheint, auch von Amts wegen angemessene Verfügungen zu treffen.
+(3) Würde die Wahrnehmung der Rechte nach Abs. 1 das Wohl des Kindes ernstlich gefährden oder nimmt sie der mit der Obsorge nicht betraute Elternteil in rechtsmissbräuchlicher oder für den anderen in unzumutbarer Weise in Anspruch, so hat das Gericht diese Rechte auf Antrag einzuschränken oder ganz zu entziehen. Die Rechte nach Abs. 1 entfallen, wenn der mit der Obsorge nicht betraute Elternteil grundlos das Recht des Kindes auf persönlichen Verkehr ablehnt.
 
 ## § 178a
 <!-- {"label":"§ 178a","id":"NOR12017894","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
 
 **Berücksichtigung des Kindeswohls**
 § 178a. Bei Beurteilung des Kindeswohls sind die Persönlichkeit des Kindes und seine Bedürfnisse, besonders seine Anlagen, Fähigkeiten, Neigungen und Entwicklungsmöglichkeiten, sowie die Lebensverhältnisse der Eltern entsprechend zu berücksichtigen.
-
-## § 178b
-<!-- {"label":"§ 178b","id":"NOR12019276","since":"1989-07-01"} -->
-
-Berücksichtigung der Meinung des Kindes
-§ 178b. Vor Verfügungen, die die Pflege oder Erziehung eines Kindes betreffen, hat das Gericht das Kind tunlichst persönlich zu hören; ein noch nicht zehnjähriges Kind kann auch durch den Jugendwohlfahrtsträger oder in anderer geeigneter Weise befragt werden. Das Kind ist nicht zu hören, wenn durch die Befragung oder durch einen Aufschub der Verfügung das Wohl des Kindes gefährdet wäre oder im Hinblick auf das Alter oder die Entwicklung des Kindes eine Meinungsäußerung nicht zu erwarten ist.
 
 ## § 179
 <!-- {"label":"§ 179","id":"NOR12017895","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
@@ -798,244 +814,99 @@ Bewilligung.
 § 185a. Ein Widerruf oder eine Aufhebung aus anderen als den in den §§ 184 und 184a angeführten Gründen ist unzulässig; ebenso eine vertragliche Einigung oder ein Rechtsstreit über die Anfechtung des Annahmevertrages.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR12017909","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 186","id":"NOR40013335","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-2. Das Pflegeverhältnis
-§ 186. (1) Pflegeeltern üben ihre Rechte auf Grund einer Ermächtigung durch die unmittelbar Erziehungsberechtigten (§ 137a) oder durch den Jugendwohlfahrtsträger (§ 176a) aus.
-(2) Pflegeeltern haben das Recht, in den die Person des Kindes betreffenden Vormundschafts- und Pflegschaftsverfahren Anträge zu stellen.
+**2. Pflegeeltern**
+§ 186. Pflegeeltern sind Personen, die die Pflege und Erziehung des Kindes ganz oder teilweise besorgen und zu denen eine dem Verhältnis zwischen leiblichen Eltern und Kindern nahe kommende Beziehung besteht oder hergestellt werden soll. Sie haben das Recht, in den die Person des Kindes betreffenden Verfahren Anträge zu stellen.
 
 ## § 186a
-<!-- {"label":"§ 186a","id":"NOR12019277","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 186a","id":"NOR40013336","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 186a. (1) Das Gericht hat Pflegeeltern auf ihren Antrag die Obsorge für das Kind ganz oder teilweise zu übertragen, wenn eine dem Verhältnis zwischen leiblichen Eltern und Kindern nahekommende Beziehung besteht, das Pflegeverhältnis nicht nur für kurze Zeit beabsichtigt ist und die Übertragung dem Wohl des Kindes entspricht. Die Regelungen über die Obsorge gelten dann für die Pflegeeltern.
-(2) Haben die Eltern oder Großeltern die Obsorge oder haben sie diese gehabt und stimmen sie der Übertragung nicht zu, so darf diese nur verfügt werden, wenn ohne sie das Wohl des Kindes gefährdet wäre.
+§ 186a. (1) Das Gericht hat einem Pflegeelternpaar (Pflegeelternteil) auf seinen Antrag die Obsorge für das Kind ganz oder teilweise zu übertragen, wenn das Pflegeverhältnis nicht nur für kurze Zeit beabsichtigt ist und die Übertragung dem Wohl des Kindes entspricht. Die Regelungen über die Obsorge gelten dann für dieses Pflegeelternpaar (diesen Pflegeelternteil).
+(2) Sind die Eltern oder Großeltern mit der Obsorge betraut und stimmen sie der Übertragung nicht zu, so darf diese nur verfügt werden, wenn ohne sie das Wohl des Kindes gefährdet wäre.
 (3) Die Übertragung ist aufzuheben, wenn dies dem Wohl des Kindes entspricht. Gleichzeitig hat das Gericht unter Beachtung des Wohles des Kindes auszusprechen, auf wen die Obsorge übergeht.
 (4) Das Gericht hat vor seiner Entscheidung die Eltern, den gesetzlichen Vertreter, weitere Erziehungsberechtigte, den Jugendwohlfahrtsträger und jedenfalls das bereits zehnjährige Kind zu hören. § 181a Abs. 2 gilt sinngemäß.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR12017910","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 187","id":"NOR40013337","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Viertes Hauptstück.
-Von den Vormundschaften und Curatelen.
-Bestimmung der Vormundschaft und Curatel.
-§ 187. Einem Minderjährigen ist ein Vormund zu bestellen, wenn nicht wengistens einer Person die beschränkte gesetzliche Vertretung im Rahmen der Obsorge zusteht. Inwieweit für Personen, die ihre Angelegenheiten selbst gehörig zu besorgen nicht vermögen, ein Kurator, ein Sachwalter oder ein anderer gesetzlicher Vertreter zu bestellen ist, wird besonders bestimmt.
+Viertes Hauptstück
+Von der Obsorge einer anderen Person, der Sachwalterschaft und
+der Kuratel
+I. Von der Obsorge einer anderen Person
+§ 187. Soweit nach dem dritten Hauptstück weder Eltern noch Großeltern oder Pflegeeltern mit der Obsorge betraut sind oder betraut werden können und kein Fall des § 211 vorliegt, hat das Gericht unter Beachtung des Wohles des Kindes eine andere geeignete Person mit der Obsorge zu betrauen.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR12017911","since":"1812-01-01"} -->
+<!-- {"label":"§ 188","id":"NOR40013338","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Unterschied zwischen der Vormundschaft und Curatel.
-§ 188. Ein Vormund hat vorzüglich für die Person des Minderjährigen zu sorgen, zugleich aber dessen Vermögen zu verwalten. Ein Curator wird zur Besorgung der Angelegenheiten derjenigen gebraucht, welche dieselben aus einem andern Grunde, als jenem der Minderjährigkeit, selbst zu besorgen unfähig sind.
+§ 188. (1) Bei der Auswahl einer anderen Person für die Obsorge ist besonders auf das Wohl des Kindes Bedacht zu nehmen. Wünsche des Kindes und der Eltern, im Falle des § 145c des Zuwendenden, sind zu berücksichtigen, sofern sie dem Wohl des Kindes entsprechen.
+(2) Mit der Obsorge dürfen nicht betraut werden
+- 1. nicht voll handlungsfähige Personen;
+- 2. Personen, von denen, besonders auch wegen der durch eine strafgerichtliche Verurteilung zutage getretenen Veranlagung oder Eigenschaft, eine dem Wohl des minderjährigen Kindes förderliche Ausübung der Obsorge nicht zu erwarten ist.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR12017912","since":"1812-01-01"} -->
+<!-- {"label":"§ 189","id":"NOR40013339","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-I. Von der Vormundschaft.
-Veranlassung zur Bestellung.
-§ 189. Wenn der Fall eintritt, daß einem Minderjährigen, er sey von ehelicher oder unehelicher Geburt, ein Vormund bestellet werden muß; sind die Verwandten des Minderjährigen oder andere mit ihm in nahem Verhältnisse stehende Personen unter angemessener Ahndung verbunden, dem Gerichte, unter dessen Gerichtsbarkeit der Minderjährige steht, die Anzeige zu machen. Auch die politischen Obrigkeiten, die weltlichen und geistlichen Vorsteher der Gemeinden, müssen sorgen, daß das Gericht hiervon benachrichtiget werde.
-
-## § 190
-<!-- {"label":"§ 190","id":"NOR12017913","since":"1812-01-01"} -->
-
-Wer den Vormund zunächst bestelle.
-§ 190. Das Gericht muß, sobald es zur Kenntniß gelanget ist, von Amts wegen die Bestellung eines tauglichen Vormundes vornehmen.
-
-## § 191
-<!-- {"label":"§ 191","id":"NOR12017914","since":"1975-01-01"} -->
-
-Nothwendige Entschuldigung von einer Vormundschaft überhaupt;
-§ 191. Zur Übernahme einer Vormundschaft sind überhaupt unfähig
-- 1. Minderjährige und Personen, die aus einem anderen Grund als dem ihrer Minderjährigkeit alle oder einzelne ihrer Angelegeneheiten selbst gehörig zu besorgen nicht vermögen;
-- 2. Personen, von denen, besonders auch wegen der durch eine strafgerichtliche Verurteilung zutage getretenen Veranlangung oder Eigenschaften, eine anständige Erziehung des Mündels oder eine sorgfältige Verwaltung des Mündelvermögens nicht zu erwarten ist.
-
-## § 192
-<!-- {"label":"§ 192","id":"NOR12017915","since":"1914-10-13"} -->
-
-§ 192. Auch Ordensgeistlichen und Ausländern soll in der Regel keine Vormundschaft aufgetragen werden.
-
-## § 193
-<!-- {"label":"§ 193","id":"NOR12017916","since":"1989-07-01"} -->
-
-§ 193. (1) Ein Ehegatte bedarf zur Übernahme einer Vormundschaft der Zustimmung des anderen Ehegatten. Das Gericht hat von der Zustimmung abzusehen, wenn der andere Ehegatte diese aus nicht gerechtfertigten Gründen verweigert. Als ein gerechtfertigter Grund ist besonders eine Gefährdung der Ehe oder des Familienlebens durch die Vormundschaft anzusehen.
-(2) Der Zustimmung nach Abs. 1 bedarf es nicht, wenn der andere Ehegatte unbekannten Aufenthaltes oder nicht nur vorübergehend zu einer verständigen Äußerung unfähig ist.
-
-## § 194
-<!-- {"label":"§ 194","id":"NOR12017917","since":"1978-01-01"} -->
-
-oder von einer bestimmten Vormundschaft
-§ 194. Zum Vormund darf nicht bestellt werden, wen ein Elternteil als gesetzlicher Vertreter von der Vormundschaft ausgeschlossen hat, wer mit den Eltern des Minderjährigen oder mit ihm selbst in Feindschaft gelebt hat oder wer mit dem Minderjährigen in einem Rechtsstreit verwickelt ist. Ob eine Person infolge des Bestandes unberichtigter Forderungen zwischen ihr und dem Minderjährigen zur Übernahme der Vormundschaft ungeeignet erscheint, hat das Gericht zu beurteilen.
-
-## § 195
-<!-- {"label":"§ 195","id":"NOR12017918","since":"1978-01-01"} -->
-
-Freiwillige Entschuldigungsgründe.
-§ 195. Wider ihren Willen können zur Übernahme einer Vormundschaft nicht angehalten werden: Geistliche, in dauernder aktiver Dienstleistung stehende Militärpersonen und öffentliche Beamte, ebenso derjenige, der sechzig Jahre alt ist, dem die Obsorge über fünf Kinder oder Enkel obliegt oder der schon eine mühsame Vormundschaft oder drei kleinere zu besorgen hat, endlich wer dieses Amt wegen der Entfernung seines Wohnsitzes von dem Vormundschaftsgerichte nur schwer oder mit erheblichen Kosten ausüben könnte.
-
-## § 196
-<!-- {"label":"§ 196","id":"NOR12017919","since":"1978-01-01"} -->
-
-Arten der Berufung zur Vormundschaft.
-1) testamentarische;
-§ 196. (1) Zum Vormund ist, wenn er geeignet ist, in erster Linie derjenige zu bestellen, den ein Elternteil als gesetzlicher Vertreter letztwillig berufen hat. Hat ein Elternteil aber bloß einen Verwalter für das Vermögen des Minderjährigen letztwillig berufen, so wird vermutet, daß er ihn zum Vormund überhaupt habe berufen wollen; sonst ist, sofern nicht der Fall des § 145c Abs. 3 vorliegt, der berufene Verwalter, wenn er geeignet ist, nur zum Sachwalter für das Vermögen zu bestellen.
-(2) Haben die Eltern letztwillig Unterschiedliches verfügt, so ist derjenige zum Vormund beziehungsweise Sachwalter zu bestellen, der besser geeignet ist.
-
-## § 198
-<!-- {"label":"§ 198","id":"NOR12017921","since":"1989-07-01"} -->
-
-2) gesetzliche;
-§ 198. Ist letztwillig kein oder kein geeigneter Vormund für ein Kind berufen worden, so ist der nächste geeignete Verwandte zum Vormund zu bestellen.
-
-## § 199
-<!-- {"label":"§ 199","id":"NOR12017922","since":"1812-01-01"} -->
-
-3) gerichtliche;
-§ 199. Kann eine Vormundschaft auf die angeführte Art nicht bestellet werden, so hängt es von dem Gerichte ab, wen es mit Rücksicht auf Fähigkeit, Stand, Vermögen und Ansässigkeit zum Vormunde ernennen will.
-
-## § 200
-<!-- {"label":"§ 200","id":"NOR12017923","since":"1812-01-01"} -->
-
-Form der wirklichen Bestellung des Vormundes.
-§ 200. Jeden ernannten Vormund, ohne Unterschied, hat das vormundschaftliche Gericht sogleich anzuweisen, daß er die Vormundschaft übernehme. Der Vormund, ob er gleich für seine Person unter einer andern Gerichtsbarkeit steht, ist schuldig, die Vormundschaft zu übernehmen, und wird in Rücksicht auf alle zu diesem Amte gehörige Angelegenheiten der vormundschaftlichen Behörde unterworfen.
-
-## § 201
-<!-- {"label":"§ 201","id":"NOR12017924","since":"1812-01-01"} -->
-
-Form, die Bestellung abzulehnen.
-§ 201. Glaubt derjenige, welchen das Gericht zur Vormundschaft berufen hat, daß er zu diesem Amte nicht geschickt sey; oder, daß ihn das Gesetz davon frey spreche, so muß er sich innerhalb vierzehn Tagen, von der Zeit des ihm bekannt gemachten gerichtlichen Auftrages, an das vormundschaftliche Gericht, oder, wenn er demselben für seine Person nicht unterworfen ist, an seine persönliche Gerichtsstelle wenden, welche seine Gründe mit ihrem Gutachten begleiten und dem vormundschaftlichen Gerichte zur Entscheidung vorlegen soll.
-
-## § 202
-<!-- {"label":"§ 202","id":"NOR12017925","since":"1812-01-01"} -->
-
-Verantwortlichkeit des Vormundes und des Gerichtes
-in Rücksicht dieses Gegenstandes.
-§ 202. Wer seine Untauglichkeit zur Vormundschaft verhehlet, hat, so wie das Gericht, das wissentlich einen nach dem Gesetze untauglichen Vormund ernennet, allen dem Minderjährigen dadurch entstandenen Schaden und entgangenen Nutzen zu verantworten.
-
-## § 203
-<!-- {"label":"§ 203","id":"NOR12017926","since":"1812-01-01"} -->
-
-§ 203. Dieser Verantwortung setzt sich auch derjenige aus, welcher ohne gegründete Ursache sich weigert, eine Vormundschaft zu übernehmen, und er soll überdieß durch angemessene Zwangsmittel dazu angehalten werden.
-
-## § 204
-<!-- {"label":"§ 204","id":"NOR12017927","since":"1812-01-01"} -->
-
-Antritt der Vormundschaft.
-§ 204. Man kann das vormundschaftliche Amt nur nach einem von dem gehörigen Gerichtsstande dazu erhaltenen Auftrage übernehmen. Wer sich eigenmächtig in eine Vormundschaft eindringt, ist verbunden, allen dem Minderjährigen dadurch erwachsenen Schaden zu ersetzen.
-
-## § 205
-<!-- {"label":"§ 205","id":"NOR12017928","since":"1989-07-01"} -->
-
-Angelobung.
-§ 205. Jeder Vormund muß mit Handschlag geloben, daß er den Minderjährigen zur Rechtschaffenheit, Gottesfurcht und Tugend anführen, daß er ihn dem Stande gemäß als einen brauchbaren Bürger erziehen, vor Gericht und außer demselben vertreten, das Vermögen getreulich und emsig verwalten, und sich in Allem nach Vorschrift der Gesetze verhalten wolle.
-
-## § 206
-<!-- {"label":"§ 206","id":"NOR12017929","since":"1978-01-01"} -->
-
-Urkunde
-§ 206. Jedem Vormund hat das Gericht eine Urkunde über seine Bestellung auszufertigen.
-
-## § 209
-<!-- {"label":"§ 209","id":"NOR12017932","since":"1978-01-01"} -->
-
-Ausschließung des Vormundes von der Vermögensverwaltung
-§ 209. Hat jemand einem Minderjährigen, der unter Vormundschaft steht, ein Vermögen zugewendet und den Vormund von der Verwaltung dieses Vermögens ausgeschlossen oder einen Verwalter für das zugewendete Vermögen bestimmt, so gilt der § 145c, sofern er nicht unmittelbar anzuwenden ist, sinngemäß.
-
-## § 210
-<!-- {"label":"§ 210","id":"NOR12017933","since":"1978-01-01"} -->
-
-Stellung mehrerer Vormünder
-§ 210. Sind mehrere Vormünder ernannt worden, so können sie zwar das Vermögen des Minderjährigen gemeinschaftlich oder theilweise verwalten. Verwalten sie es aber gemeinschaftlich, oder theilen sie die Verwaltung ohne Genehmhaltung des Gerichtes unter sich; so haftet jeder Einzelne für den ganzen dem Minderjährigen erwachsenden Schaden. Immer muß auch das Gericht veranstalten, daß die Person des Minderjährigen und die Hauptführung der Geschäfte nur von Einem besorget werde.
+§ 189. (1) Derjenige, den das Gericht mit der Obsorge betrauen will, hat alle Umstände, die ihn dafür ungeeignet erscheinen lassen, dem Gericht mitzuteilen. Unterlässt er diese Mitteilung schuldhaft, so haftet er für alle dem minderjährigen Kind daraus entstehenden Nachteile.
+(2) Eine besonders geeignete Person kann die Betrauung mit der Obsorge nur ablehnen, wenn ihr diese unzumutbar wäre.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR12017934","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 211","id":"NOR40013340","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Aufgaben des Jugendwohlfahrtsträgers
-§ 211. Wird ein Kind im Inland geboren und kommen die Vermögenswaltung (Anm.: richtig: Vermögensverwaltung) sowie die Vertretung keinem Elternteil zu oder wird ein minderjähriges Kind im Inland gefunden und sind dessen Eltern unbekannt, so ist der Jugendwohlfahrtsträger bis zu einer anderen Entscheidung des Gerichtes Vormund des Kindes.
+**Aufgaben des Jugendwohlfahrtsträgers**
+§ 211. Wird ein minderjähriges Kind im Inland gefunden und sind dessen Eltern unbekannt, so ist kraft Gesetzes der Jugendwohlfahrtsträger mit der Obsorge betraut. Dies gilt für den Bereich der Vermögensverwaltung und der Vertretung auch, wenn ein Kind im Inland geboren wird und in diesem Bereich kein Elternteil mit der Obsorge betraut ist.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR12017935","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 212","id":"NOR40013341","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 § 212. (1) Der Jugendwohlfahrtsträger hat, soweit es nach den Umständen geboten scheint, den gesetzlichen Vertreter eines im Inland geborenen Kindes innerhalb angemessener Frist nach der Geburt über die elterlichen Rechte und Pflichten, besonders über den Unterhaltsanspruch des Kindes, gegebenenfalls auch über die Feststellung der Vaterschaft, in Kenntnis zu setzen und ihm für die Wahrnehmung der Rechte des Kindes seine Hilfe anzubieten.
-(2) Für die Festsetzung oder Durchsetzung der Unterhaltsansprüche des Kindes sowie gegebenenfalls für die Feststellung der Vaterschaft ist der Jugendwohlfahrtsträger Sachwalter des Kindes, wenn die schriftliche Zustimmung des gesetzlichen Vertreters vorliegt.
-(3) Für andere Angelegenheiten ist der Jugendwohlfahrtsträger Sachwalter des Kindes, wenn er sich zur Vertretung bereit erklärt und die schriftliche Zustimmung des gesetzlichen Vertreters vorliegt.
+(2) Für die Festsetzung oder Durchsetzung der Unterhaltsansprüche des Kindes sowie gegebenenfalls für die Feststellung der Vaterschaft ist der Jugendwohlfahrtsträger Vertreter des Kindes, wenn die schriftliche Zustimmung des sonstigen gesetzlichen Vertreters vorliegt.
+(3) Für andere Angelegenheiten ist der Jugendwohlfahrtsträger Vertreter des Kindes, wenn er sich zur Vertretung bereit erklärt und die schriftliche Zustimmung des sonstigen gesetzlichen Vertreters vorliegt.
 (4) Durch die Vertretungsbefugnis des Jugendwohlfahrtsträgers wird die Vertretungsbefugnis des sonstigen gesetzlichen Vertreters nicht eingeschränkt, jedoch gilt § 154 a sinngemäß. Der Jugendwohlfahrtsträger und der sonstige gesetzliche Vertreter haben einander über ihre Vertretungshandlungen in Kenntnis zu setzen.
-(5) Die Vertretungsbefugnis des Jugendwohlfahrtsträgers endet, wenn der gesetzliche Vertreter seine Zustimmung schriftlich widerruft, der Jugendwohlfahrtsträger seine Erklärung nach Abs. 3 zurücknimmt oder das Gericht den Jugendwohlfahrtsträger auf dessen Antrag als Sachwalter enthebt, weil er zur Wahrung der Rechte und zur Durchsetzung der Ansprüche des Kindes nach Lage des Falles nichts mehr beizutragen vermag.
+(5) Die Vertretungsbefugnis des Jugendwohlfahrtsträgers endet, wenn der sonstige gesetzliche Vertreter seine Zustimmung schriftlich widerruft, der Jugendwohlfahrtsträger seine Erklärung nach Abs. 3 zurücknimmt oder das Gericht den Jugendwohlfahrtsträger auf dessen Antrag als Vertreter enthebt, weil er zur Wahrung der Rechte und zur Durchsetzung der Ansprüche des Kindes nach Lage des Falles nichts mehr beizutragen vermag.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR12017936","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 213","id":"NOR40013342","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 213. Ist einem Minderjährigen ein Vormund oder ein Sachwalter zu bestellen und läßt sich eine hiefür geeignete Person nicht finden, so hat das Gericht den Jugendwohlfahrtsträger zu bestellen.
+§ 213. Ist eine andere Person mit der Obsorge für einen Minderjährigen ganz oder teilweise zu betrauen und lassen sich dafür Verwandte oder andere nahe stehende oder sonst besonders geeignete Personen nicht finden, so hat das Gericht die Obsorge dem Jugendwohlfahrtsträger zu übertragen.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR12017937","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 214","id":"NOR40013343","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 214. (1) Die §§ 203, 205, 206, 216 Abs. 2, 237 zweiter Satz, 266 und 267 gelten für den Jugendwohlfahrtsträger nicht. Dieser ist vor der Anlegung des Vermögens eines Minderjährigen nur im Fall des § 230e verpflichtet, die Zustimmung des Gerichtes einzuholen.
+§ 214. (1) Die §§ 216, 234, 265, 266 und 267 gelten für den Jugendwohlfahrtsträger nicht. Dieser ist vor der Anlegung des Vermögens eines Minderjährigen nur im Fall des § 230e verpflichtet, die Zustimmung des Gerichtes einzuholen.
 (2) Der Jugendwohlfahrtsträger bedarf zu Klagen auf Feststellung der Vaterschaft und Leistung des Unterhalts sowie zum Abschluß von Vereinbarungen über die Höhe gesetzlicher Unterhaltsleistungen nicht der Genehmigung des Gerichtes. Vereinbarungen über die Leistung des Unterhalts eines Minderjährigen, die vor dem Jugendwohlfahrtsträger oder von ihm geschlossen und von ihm beurkundet werden, haben die Wirkung eines gerichtlichen Vergleiches.
 (3) Der Jugendwohlfahrtsträger hat Personen, die ein Kind pflegen und erziehen oder gesetzlich vertreten, über seine Vertretungstätigkeit bezüglich dieses Kindes Auskünfte zu erteilen, soweit das Wohl des Kindes hiedurch nicht gefährdet wird.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR12038989","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 215","id":"NOR40013344","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 215. (1) Der Jugendwohlfahrtsträger hat die zur Wahrung des Wohles eines Minderjährigen erforderlichen gerichtlichen Verfügungen im Bereich der Obsorge zu beantragen. Bei Gefahr im Verzug kann er die erforderlichen Maßnahmen der Pflege und Erziehung als Sachwalter vorläufig mit Wirksamkeit bis zur gerichtlichen Entscheidung selbst treffen, wenn er unverzüglich, jedenfalls aber innerhalb von acht Tagen, die erforderlichen gerichtlichen Verfügungen beantragt. Eine einstweilige Verfügung nach § 382b EO und deren Vollzug nach § 382d EO kann der Jugendwohlfahrtsträger als Sachwalter des Minderjährigen beantragen, wenn der sonstige gesetzliche Vertreter einen erforderlichen Antrag nicht unverzüglich gestellt hat; § 212 Abs. 4 gilt hiefür entsprechend.
-(2) Der Jugendwohlfahrtsträger ist erforderlichenfalls vor Verfügungen, die die Pflege und Erziehung eines Minderjährigen betreffen, zu hören, es sei denn, daß durch den damit verbundenen Aufschub der Verfügung das Wohl des Kindes gefährdet wäre. Auf Ersuchen des Gerichtes hat der Jugendwohlfahrtsträger bei der Befragung eines Kindes mitzuwirken oder eine solche selbst vorzunehmen.
+§ 215. (1) Der Jugendwohlfahrtsträger hat die zur Wahrung des Wohles eines Minderjährigen erforderlichen gerichtlichen Verfügungen im Bereich der Obsorge zu beantragen. Bei Gefahr im Verzug kann er die erforderlichen Maßnahmen der Pflege und Erziehung vorläufig mit Wirksamkeit bis zur gerichtlichen Entscheidung selbst treffen; er hat diese Entscheidung unverzüglich, jedenfalls innerhalb von acht Tagen, zu beantragen. Im Umfang der getroffenen Maßnahmen ist der Jugendwohlfahrtsträger vorläufig mit der Obsorge betraut.
+(2) Eine einstweilige Verfügung nach § 382b EO und deren Vollzug nach § 382d EO kann der Jugendwohlfahrtsträger als Vertreter des Minderjährigen beantragen, wenn der sonstige gesetzliche Vertreter einen erforderlichen Antrag nicht unverzüglich gestellt hat; § 212 Abs. 4 gilt hiefür entsprechend.
 
 ## § 215a
-<!-- {"label":"§ 215a","id":"NOR12019278","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 215a","id":"NOR40013345","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 215a. Sofern nicht anderes angeordnet ist, fallen die Aufgaben dem Jugendwohlfahrtsträger zu, in dessen Sprengel der Minderjährige seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat. Wechselt der Minderjährige seinen Aufenthalt in den Sprengel eines anderen Jugendwohlfahrtsträgers, so kann der Jugendwohlfahrtsträger seine Aufgaben dem anderen mit dessen Zustimmung übertragen. Hievon ist das Gericht zu verständigen, wenn es mit Angelegenheiten des Minderjährigen bereits befaßt war.
+§ 215a. Sofern nicht anderes angeordnet ist, fallen die Aufgaben dem Bundesland als Jugendwohlfahrtsträger zu, in dem das minderjährige Kind seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat. Fehlt ein Aufenthalt im Inland, so ist, sofern das minderjährige Kind österreichischer Staatsbürger ist, für im Inland zu besorgende Aufgaben das Bundesland als Jugendwohlfahrtsträger zuständig, in dem der Minderjährige seinen letzten Aufenthalt gehabt hat, dann dasjenige, in dem ein Elternteil seinen Aufenthalt hat oder zuletzt gehabt hat. Wechselt das minderjährige Kind seinen Aufenthalt in ein anderes Bundesland, so kann der Jugendwohlfahrtsträger seine Aufgaben dem anderen mit dessen Zustimmung übertragen. Hievon ist das Gericht zu verständigen, wenn es mit den Angelegenheiten des minderjährigen Kindes bereits befasst war.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR12017939","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 216","id":"NOR40013346","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Besondere Pflichten und Rechte des Vormundes;
-a) in Rücksicht der Erziehung der Person.
-§ 216. (1) Stehen die Pflege und Erziehung eines Minderjährigen keiner Person zu, der die Obsorge zukommt, so stehen sie dem Vormund zu.
-(2) Soweit nicht anderes bestimmt ist, hat der Vormund in wichtigen, die Person des Kindes betreffenden Angelegenheiten die Genehmigung des Gerichtes einzuholen.
-
-## § 217
-<!-- {"label":"§ 217","id":"NOR12017940","since":"1812-01-01"} -->
-
-Entsprechende Verbindlichkeit der Pflegebefohlenen.
-§ 217. Der Minderjährige ist seinem Vormunde Ehrerbiethung und Folgsamkeit schuldig; er ist aber auch berechtigt, sich bey seinen nächsten Verwandten, oder bey der gerichtlichen Behörde zu beschweren, wenn der Vormund seine Macht auf was immer für eine Art mißbrauchen, oder die Pflichten der nöthigen Obsorge und Pflege hintansetzen würde. Auch den Verwandten des Minderjährigen und jedem, der hiervon Kenntniß erhält, steht die Anzeige bevor. An diese Behörde hat sich auch der Vormund zu wenden, wenn er den Vergehungen des Minderjährigen durch die zur Erziehung ihm eingeräumte Gewalt Einhalt zu thun nicht vermag.
-
-## § 222
-<!-- {"label":"§ 222","id":"NOR12017945","since":"1812-01-01"} -->
-
-Besondere Pflichten der Vormundschaft;
-b) in Rücksicht der Vermögensverwaltung.
-Erforschung und Sicherstellung des Vermögens,
-§ 222. Die dem vormundschaftlichen Gerichte über das Vermögen des Waisen anvertraute Obsorge fordert, daß es zuerst desselben Vermögen zu erforschen und es durch Sperre, durch Inventur und Schätzung sicher zu stellen suche.
-
-## § 223
-<!-- {"label":"§ 223","id":"NOR12017946","since":"1978-01-01"} -->
-
-durch die Sperre und Inventur;
-§ 223. Gerätschaften werden durch gerichtliche Sperre in Verwahrung genommen, wenn es zur Sicherstellung notwendig ist. Ein Verzeichnis des Vermögens des Minderjährigen muß stets errichtet werden.
-
-## § 224
-<!-- {"label":"§ 224","id":"NOR12017947","since":"1812-01-01"} -->
-
-dann durch die Schätzung des Vermögens entweder
-unmittelbar von dem vormundschaftlichen Gerichte,
-§ 224. Das Verzeichniß des Vermögens und die Schätzung der beweglichen Sachen müssen ohne Zeitverlust, allenfalls auch vor Bestellung eines Vormundes, vorgenommen werden. Das Inventarium wird bey den Verlassenschafts-Acten aufbewahrt und dem Vormunde eine beglaubigte Abschrift davon mitgetheilet. Die Schätzung des unbeweglichen Vermögens muß, sobald es thunlich ist, vorgenommen werden; sie kann aber auch, wenn der Werth sich aus andern zuverlässigen Quellen darstellet, ganz unterbleiben.
-
-## § 228
-<!-- {"label":"§ 228","id":"NOR12017951","since":"1978-01-01"} -->
-
-Allgemeine Vorschrift in Rücksicht auf die Vermögensverwaltung.
-§ 228. Auf die Vermögensverwaltung durch den Vormund sind die Bestimmungen über die Verwaltung des Vermögens eines minderjährigen ehelichen Kindes durch seine Eltern anzuwenden; außerdem gelten die folgenden Bestimmungen.
+Besondere Pflichten und Rechte anderer mit der Obsorge betrauter
+Personen
+a) in Angelegenheiten der Pflege und Erziehung
+§ 216. Ist eine andere Person mit der Obsorge betraut, so hat sie, soweit nicht anderes bestimmt ist, in wichtigen, die Person des Kindes betreffenden Angelegenheiten, insbesondere in den Angelegenheiten des § 154 Abs. 2, die Genehmigung des Gerichtes einzuholen. Ohne Genehmigung getroffene Maßnahmen oder Vertretungshandlungen sind unzulässig und unwirksam, sofern nicht Gefahr im Verzug vorliegt.
 
 ## § 229
-<!-- {"label":"§ 229","id":"NOR12017952","since":"1812-01-01"} -->
+<!-- {"label":"§ 229","id":"NOR40013364","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Besondere Vorschriften in Absicht der unmittelbaren
-Vermögensverwaltung, insonderheit in Rücksicht
-der Kostbarkeiten;
-§ 229. Juwelen, andere Kostbarkeiten und die Schuldbriefe kommen, so wie alle wichtige Urkunden in gerichtliche Verwahrung; von den erstern erhält der Vormund ein Verzeichniß, von den letztern die zu seinem Gebrauche nöthigen Abschriften.
+b) in Angelegenheiten der Vermögensverwaltung
+§ 229. Die mit der gesetzlichen Vertretung in Angelegenheiten der Vermögensverwaltung betraute Person hat bei Antritt der Obsorge nach gründlicher Erforschung des Vermögensstandes dem Gericht gegenüber das Vermögen im Einzelnen anzugeben und bei Beendigung der Obsorge Rechnung zu legen. Das Gericht hat die Tätigkeit des gesetzlichen Vertreters zur Vermeidung einer Gefährdung des Wohls des minderjährigen Kindes zu überwachen und die dazu notwendigen Aufträge zu erteilen. Näheres wird in den Verfahrensgesetzen bestimmt.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR12017953","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 230","id":"NOR40013365","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-des Geldes (Anlegung von Mündelgeld)
-§ 230. (1) Soweit Geld eines Minderjährigen nicht, dem Gesetz entsprechend, für besondere Zwecke zu verwenden ist, ist es unverzüglich sicher und möglichst fruchtbringend durch Spareinlagen, den Erwerb von Wertpapieren (Forderungen), die Gewährung von Darlehen, den Erwerb von Liegenschaften oder in anderer Weise nach den folgenen Bestimmungen anzulegen.
+**Anlegung von Mündelgeld**
+§ 230. (1) Soweit Geld eines Minderjährigen nicht, dem Gesetz entsprechend, für besondere Zwecke zu verwenden ist, ist es unverzüglich sicher und möglichst fruchtbringend durch Spareinlagen, den Erwerb von Wertpapieren (Forderungen), die Gewährung von Darlehen, den Erwerb von Liegenschaften oder in anderer Weise nach den folgenden Bestimmungen anzulegen.
 (2) Ist es wirtschaftlich zweckmäßig, so ist Mündelgeld auf mehrere dieser Arten anzulegen.
 
 ## § 230a
@@ -1054,16 +925,16 @@ des Geldes (Anlegung von Mündelgeld)
 5. sonstige Wertpapiere, sofern sie durch besondere gesetzliche Vorschriften zur Anlegung von Mündelgeld geeignet erklärt worden sind.
 
 ## § 230c
-<!-- {"label":"§ 230c","id":"NOR12017956","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 230c","id":"NOR40013366","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 § 230c. (1) Darlehen sind zur Anlegung von Mündelgeld geeignet, wenn zu ihrer Sicherstellung an einer inländischen Liegenschaft eine Hypothek bestellt wird und die Liegenschaft samt ihrem Zubehör während der Laufzeit des Darlehens ausreichend feuerversichert ist. Liegenschaften, deren Wert sich wegen eines darauf befindlichen Abbaubetriebs ständig und beträchtlich vermindert, sind nicht geeignet.
-(2) Es darf jedoch eine der Land- oder Forstwirtschaft gewidmete Liegenschaft nicht über zwei Drittel, eine andere Liegenschaft nicht über die Hälfte des gemeinen Wertes belastet werden. Bei Weingärten, Wäldern und anderen Liegenschaften, deren Ertrag auf ähnliche dauernden Anpflanzungen beruht, ist die Belastungsgrenze ohne Berücksichtigung des Wertes der Kulturgattung vom Grundwert zu errechnen. Ebenso ist bei industriell oder gewerblich genutzten Liegenschaften vom bloßen Grundwert auszugehen, doch sind von diesem die Kosten der Freimachung der Liegenschaft von industriell oder gewerblich genutzten Baulichkeiten abzuziehen. Die Art (Widmung, Nutzung) der Liegenschaft und die maßgebende Belastungsgrenze sind durch einen allgemein beeideten gerichtlichen Sachverständigen festzustellen.
+(2) Es darf jedoch eine Liegenschaft nicht über die Hälfte des Verkehrswertes belastet werden. Bei Weingärten, Wäldern und anderen Liegenschaften, deren Ertrag auf ähnlichen dauernden Anpflanzungen beruht, ist die Belastungsgrenze ohne Berücksichtigung des Wertes der Kulturgattung vom Grundwert zu errechnen. Ebenso ist bei industriell oder gewerblich genutzten Liegenschaften vom bloßen Grundwert auszugehen, doch sind von diesem die Kosten der Freimachung der Liegenschaft von industriell oder gewerblich genutzten Baulichkeiten abzuziehen. Die Art (Widmung, Nutzung) der Liegenschaft und die maßgebende Belastungsgrenze sind durch einen allgemein beeideten gerichtlichen Sachverständigen festzustellen.
 
 ## § 230d
-<!-- {"label":"§ 230d","id":"NOR12017957","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 230d","id":"NOR40013367","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 230d. (1) Der Erwerb inländischer Liegenschaften ist zur Anlegung von Mündelgeld geeignet, wenn sich ihr Wert nicht wegen eines darauf befindlichen Abbaubetriebs ständig und beträchtlich vermindert und sie nicht ausschließlich oder überwiegend industriellen oder gewerblichen Zwecken dienen.
-(2) Der Kaufpreis darf den gemeinen Wert nicht übersteigen. Die Art (Widmung, Nutzung) und der gemeine Wert der Liegenschaft sind durch einen allgemein beeideten gerichtlichen Sachverständigen festzustellen.
+§ 230d. (1) Der Erwerb inländischer Liegenschaften ist zur Anlegung von Mündelgeld geeignet, wenn sich ihr Wert nicht wegen eines darauf befindlichen Abbaubetriebs ständig und beträchtlich vermindert oder sie nicht ausschließlich oder überwiegend industriellen oder gewerblichen Zwecken dienen.
+(2) Der Kaufpreis soll in der Regel den Verkehrswert nicht übersteigen.
 
 ## § 230e
 <!-- {"label":"§ 230e","id":"NOR12019246","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
@@ -1074,163 +945,83 @@ des Geldes (Anlegung von Mündelgeld)
 2. Liegenschaften, die nicht geeignet im Sinn des § 230d sind, sofern ihr Erwerb dem Mündel mit Beziehung auf die gegenwärtige oder künftige Berufsausübung oder sonst zum klaren Vorteil gereichen würde; der Kaufpreis darf auch hier den gemeinen Wert nicht übersteigen.
 
 ## § 231
-<!-- {"label":"§ 231","id":"NOR12017958","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 231","id":"NOR40013368","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-des übrigen beweglichen Vermögens;
-§ 231. Das übrige bewegliche Vermögen, das weder zum Gebrauch des Minderjährigen noch zum Andenken der Familie oder nach Anordnung der Eltern aufzubewahren ist noch auf eine andere Art vorteilhaft verwendet werden kann, muß im allgemeinen öffentlich feilgeboten werden. Das Hausgerähte kann man den Aeltern und den Miterben in dem gerichtlichen Schätzungspreise aus freyer Hand überlassen. Stücke, die bey der öffentlichen Versteigerung nicht veräußert worden sind, kann der Vormund mit Bewilligung des vormundschaftlichen Gerichtes auch unter dem Schätzungspreise verkaufen.
+§ 231. Das übrige bewegliche Vermögen, das nicht zur Befriedigung der gegenwärtigen oder zukünftigen Bedürfnisse des minderjährigen Kindes benötigt wird oder zumindest nicht dazu geeignet scheint, ist bestmöglich zu verwerten. Einer gerichtlichen Genehmigung bedarf es nur, wenn der Verkehrswert der einzelnen Sache voraussichtlich 13 000 S oder die Summe der Werte der zur Verwertung bestimmten Sachen voraussichtlich 130 000 S übersteigt.
 
 ## § 232
-<!-- {"label":"§ 232","id":"NOR12017959","since":"1812-01-01"} -->
+<!-- {"label":"§ 232","id":"NOR40013369","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-in Rücksicht des unbeweglichen;
-§ 232. Ein unbewegliches Gut kann nur im Nothfalle oder zum offenbaren Vortheile des Minderjährigen mit Genehmhaltung des vormundschaftlichen Gerichtes, und in der Regel nur vermittelst öffentlicher Versteigerung veräußert, aus wichtigen Gründen aber kann auch eine Veräußerung aus freyer Hand von dem Gerichte bewilliget werden.
+§ 232. Ein unbewegliches Gut darf nur im Notfall oder zum offenbaren Vorteil des minderjährigen Kindes mit gerichtlicher Genehmigung veräußert werden.
 
 ## § 234
-<!-- {"label":"§ 234","id":"NOR12017961","since":"1812-01-01"} -->
+<!-- {"label":"§ 234","id":"NOR40013370","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-bey Einhebung der Capitalien;
-§ 234. Ein Vormund kann für sich allein kein Capital des Minderjährigen, wenn es zurückbezahlt wird, in Empfang nehmen. Der Schuldner, dem ein solches Capital aufgekündiget wird, muß sich zu seiner Sicherheit von dem Vormunde die gerichtliche Bewilligung zur Erhebung des Capitals vorzeigen lassen, und sich nicht mit der Quittung des Vormundes allein begnügen, auch steht es ihm frey, die Zahlung unmittelbar an das Gericht selbst zu leisten.
-
-## § 236
-<!-- {"label":"§ 236","id":"NOR12017963","since":"1812-01-01"} -->
-
-zur Sicherstellung unbedeckter Forderungen.
-§ 236. Ueber Schuldforderungen, zu deren Beweise keine Urkunden vorhanden sind, muß der Vormund sich Urkunden verschaffen, und diejenigen, welche nicht sichergestellt sind, so viel möglich sicher zu stellen suchen, oder zur Verfallszeit eintreiben. Doch soll den Aeltern das Capital des Minderjährigen, wenn es auch nicht gesetzmäßig versichert, der Minderjährige jedoch wahrscheinlicher Weise keiner Gefahr eines Verlustes ausgesetzt ist, nicht aufgekündet werden, wofern ihnen die Zurückbezahlung ohne Veräußerung ihres unbeweglichen Gutes oder Abtretung von ihrem Gewerbe schwer fallen würde.
-
-## § 237
-<!-- {"label":"§ 237","id":"NOR12017964","since":"1812-01-01"} -->
-
-Caution.
-§ 237. Der Vormund ist bey Antretung der Vormundschaft nicht schuldig, Caution zu leisten. Er bleibt auch in der Folge von der Caution befreyt, so lange er die durch das Gesetz zur Sicherheit des Vermögens bestehenden Vorschriften genau beobachtet und zur gehörigen Zeit ordentlich Rechnung legt.
-
-## § 238
-<!-- {"label":"§ 238","id":"NOR12017965","since":"1978-01-01"} -->
-
-Verbindlichkeit zur Rechnungslegung.
-§ 238. Auf die Rechnungslegung des Vormundes sind die Bestimmungen über die Rechnungslegung der Eltern eines minderjährigen Kindes anzuwenden.
-
-## § 245
-<!-- {"label":"§ 245","id":"NOR12017972","since":"1978-01-01"} -->
-
-Vertretung
-§ 245. Vertreter eines unter Vormundschaft stehenden Minderjährigen ist, soweit dieser nicht durch einen besonderen Sachwalter vertreten wird, der Vormund. Soweit nicht anderes bestimmt ist, bedarf er zur Vertretung in den Angelegenheiten des § 154 Abs. 2 und 3 der Genehmigung des Gerichtes. Der § 154a Abs. 2 gilt sinngemäß.
-
-## § 249
-<!-- {"label":"§ 249","id":"NOR12017976","since":"1812-01-01"} -->
-
-Endigung der Vormundschaft:
-a) durch den Tod;
-§ 249. Eine Vormundschaft endiget sich gänzlich durch den Tod des Minderjährigen. Stirbt aber der Vormund, oder wird er entlassen; so muß nach der Vorschrift des Gesetzes (§ 198 und 199) ein anderer bestellet werden.
+§ 234. Der gesetzliche Vertreter kann 130 000 S übersteigende Zahlungen an das minderjährige Kind nur entgegennehmen und darüber quittieren, wenn er dazu vom Gericht im Einzelfall oder allgemein ermächtigt wurde. Fehlt eine solche Ermächtigung, so wird der Schuldner durch Zahlung an den Vertreter von seiner Schuld nur befreit, wenn das Gezahlte noch im Vermögen des minderjährigen Kindes vorhanden ist oder für seine Zwecke verwendet wurde.
 
 ## § 250
-<!-- {"label":"§ 250","id":"NOR12017977","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 250","id":"NOR40013371","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-b) durch das Aufleben der Befugnisse der Eltern
-§ 250. Die Vormundschaft endet auch, wenn einer Person, der die Obsorge zukommt, die Vermögensverwaltung und die Vertretung, wenn auch nur in Teilbereichen, zustehen; im zweiten Fall des § 211 endet die Vormundschaft überdies, wenn ein solcher Elternteil auftritt.
-
-## § 251
-<!-- {"label":"§ 251","id":"NOR12017978","since":"1989-07-01"} -->
-
-c) durch die Volljährigkeit
-§ 251. Die Vormundschaft erlischt mit dem Eintritt der Volljährigkeit des Minderjährigen.
+**Änderungen in der Obsorge**
+§ 250. Die Obsorge des Jugendwohlfahrtsträgers (§ 211) endet, sofern der Umstand, der die Eltern von der Ausübung der Obsorge ausgeschlossen hat, weggefallen ist; im ersten Fall des § 211 bedarf es hiezu jedoch der Übertragung der Obsorge an die Eltern durch das Gericht.
 
 ## § 253
-<!-- {"label":"§ 253","id":"NOR12017980","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 253","id":"NOR40013372","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-e) durch Entlassung des Vormundes.
-§ 253. Die Entlassung des Vormundes verordnet das Gericht in einigen Fällen von Amts wegen, in andern, wenn darum angesucht wird.
-
-## § 254
-<!-- {"label":"§ 254","id":"NOR12017981","since":"1989-07-01"} -->
-
-§ 254. Vom Amts wegen muß ein Vormund entlassen werden, wenn er die Vormundschaft pflichtwidrig verwaltet; wenn er als unfähig erkannt wird; oder, wenn sich in Ansehung seiner solche Bedenklichkeiten äußern, welche ihn kraft des Gesetzes von Uebernehmung der Vormundschaft ausgeschlossen haben würden.
-
-## § 255
-<!-- {"label":"§ 255","id":"NOR12017982","since":"1967-04-01"} -->
-
-§ 255. Gefährdet eine Vormundschaft über ein nicht eigenes Kind des Vormundes dessen Ehe oder dessen Familienleben, so hat ihn das Gericht auf Antrag des anderen Ehegatten zu entlassen, wenn dem nicht ein wichtiges Anliegen des Mündels entgegensteht.
-
-## § 256
-<!-- {"label":"§ 256","id":"NOR12019254","since":"1812-01-01"} -->
-
-§ 256. Hat der Erblasser oder das Gericht einen Vormund nur auf eine Zeit bestellt, oder ihn auf einen bestimmten Ereignungsfall ausgeschlossen; so muß er entlassen werden, sobald diese Zeit verflossen, oder der bestimmte Fall eingetreten ist.
-
-## § 257
-<!-- {"label":"§ 257","id":"NOR12017983","since":"1989-07-01"} -->
-
-§ 257. Wenn während der Vormundschaft solche Gründe eintreten, die den Vormund kraft der Gesetze von Uebernehmung derselben befreyt, oder ausgeschlossen hätten; so ist er in dem erstern Falle berechtigt, in dem letzteren aber verpflichtet, die Entlassung anzusuchen.
-
-## § 258
-<!-- {"label":"§ 258","id":"NOR12017984","since":"1812-01-01"} -->
-
-§ 258. Einem Vormunde, dem man als vermeintlichen nächsten Verwandten des Minderjährigen die Vormundschaft aufgetragen hat, steht es frey, einen später entdeckten, nähern und tauglichen Verwandten an seine Stelle vorzuschlagen: allein der nähere Verwandte hat kein Recht, zu fordern, daß ihm ein minder naher Verwandter eine bereits angetretene Vormundschaft abtrete; er wäre denn früher sich zu melden gehindert worden.
-
-## § 261
-<!-- {"label":"§ 261","id":"NOR12017987","since":"1812-01-01"} -->
-
-Bedingungen zur Entlassung des Vormundes:
-a) gewöhnlicher Zeitpunkt;
-§ 261. Ein Vormund kann in der Regel nur am Ende des vormundschaftlichen Jahres, nachdem sein Nachfolger die Verwaltung des Vermögens ordentlich übernommen hat, die Vormundschaft niederlegen. Findet aber das Gericht es zur Sicherheit der Person oder des Vermögens nothwendig, so kann es ihm dieselbe auch sogleich abnehmen.
-
-## § 262
-<!-- {"label":"§ 262","id":"NOR12017988","since":"1812-01-01"} -->
-
-b) Schlußrechnung;
-§ 262. Ein Vormund ist verbunden, längstens innerhalb zwey Monathen nach geendigter Vormundschaft dem Gerichte seine Schlußrechnung zu übergeben, und erhält von demselben nach gepflogener Richtigkeit eine Urkunde über die redlich und ordentlich geführte Verwaltung seines Amtes. Diese Urkunde spricht ihn aber von der Verbindlichkeit aus einer später entdeckten arglistigen Handlung nicht frey.
-
-## § 263
-<!-- {"label":"§ 263","id":"NOR12017989","since":"1812-01-01"} -->
-
-c) Übergabe des Vermögens.
-§ 263. Am Ende einer Vormundschaft ist es die Pflicht des Vormundes, das Vermögen dem volljährig gewordenen, oder dem neu bestellten Vormunde gegen Empfangsschein zu übergeben, und sich darüber bey Gericht auszuweisen. Das aufgenommene Verzeichniß des Vermögens, und die jährlich begnehmigten Rechnungen dienen bey solchen Uebergaben zur Richtschnur.
+§ 253. Das Gericht hat die Obsorge an eine andere Person zu übertragen, wenn das Wohl des minderjährigen Kindes dies erfordert, insbesondere wenn die mit der Obsorge betraute Person ihre Verpflichtungen aus § 145b nicht erfüllt, einer der Umstände des § 188 Abs. 2 eintritt oder bekannt wird oder die Person, die bisher mit der Obsorge betraut war, stirbt.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR12017990","since":"1812-01-01"} -->
+<!-- {"label":"§ 264","id":"NOR40013373","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Haftung des Vormundes aus fremdem Verschulden.
-§ 264. Insgemein hat ein Vormund nur für sein Verschulden und nicht auch für das Verschulden der ihm Untergeordneten zu haften. Hat er aber wissentlich unfähige Personen angestellet, hat er solche beybehalten, oder nicht auf den Ersatz des von ihnen verursachten Schadens gedrungen; so ist er auch dieser Nachlässigkeit wegen verantwortlich.
+**Haftung**
+§ 264. (1) Die nach § 187 mit der Obsorge betrauten Personen haften dem Kind gegenüber für jeden durch ihr Verschulden verursachten Schaden.
+(2) Soweit sich die mit der Obsorge betraute Person zu ihrer Ausübung rechtmäßig anderer Personen bedient, haftet sie nur insoweit, als sie schuldhaft eine untüchtige oder gefährliche Person ausgewählt, deren Tätigkeit nur unzureichend überwacht oder die Geltendmachung von Ersatzansprüchen des minderjährigen Kindes gegen diese Personen schuldhaft unterlassen hat.
+
+## § 265
+<!-- {"label":"§ 265","id":"NOR40013374","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+
+§ 265. Der Richter kann die Ersatzpflicht nach § 264 insoweit mäßigen oder ganz erlassen, als sie die mit der Obsorge betraute Person unter Berücksichtigung aller Umstände, insbesondere des Grades des Verschuldens oder eines besonderen Naheverhältnisses zwischen dem minderjährigen Kind und der mit der Obsorge betrauten Person, unbillig hart träfe.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR12017992","since":"1956-07-29","amended_by":"BGBl. Nr. 157/1956"} -->
+<!-- {"label":"§ 266","id":"NOR40013375","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Belohnung des Vormundes:
-a) jährliche
-§ 266. Emsigen Vormündern kann das Gericht aus den in Ersparung kommenden Einkünften eine verhältnißmäßige jährliche Belohnung zuerkennen; doch darf diese Belohnung nie mehr als fünf vom Hundert der reinen Einkünfte betragen.
+Entschädigung
+§ 266. (1) Der nach § 187 mit der Obsorge betrauten Person gebührt unter Bedachtnahme auf Art und Umfang ihrer Tätigkeit und des damit gewöhnlich verbundenen Aufwands an Zeit und Mühe eine jährliche Entschädigung, soweit dadurch die Befriedigung der Lebensbedürfnisse des Kindes nicht gefährdet wird.
+(2) Sofern das Gericht nicht aus besonderen Gründen eine geringere Entschädigung für angemessen findet, beträgt sie fünf vom Hundert sämtlicher Einkünfte nach Abzug der hievon zu entrichtenden gesetzlichen Steuern und Abgaben. Bezüge, die kraft besonderer gesetzlicher Anordnung zur Deckung bestimmter Aufwendungen dienen, sind nicht als Einkünfte zu berücksichtigen. Übersteigt der Wert des Vermögens des minderjährigen Kindes 130 000 S, so kann das Gericht überdies pro Jahr bis zu zwei vom Hundert des Mehrbetrags als Entschädigung gewähren, soweit sich die mit der Obsorge betraute Person um die Erhaltung des Vermögens oder dessen Verwendung zur Deckung von Bedürfnissen des Kindes besonders verdient gemacht hat. Betrifft die Obsorge nur einen Teilbereich der Obsorge oder dauert die Tätigkeit der mit der Obsorge betrauten Person nicht ein volles Jahr, so vermindert sich der Anspruch auf Entschädigung entsprechend.
+(3) Bei besonders umfangreichen und erfolgreichen Bemühungen der mit der Obsorge betrauten Person kann das Gericht die Entschädigung auch höher als nach Abs. 2 erster Satz bemessen, jedoch nicht höher als zehn vom Hundert der Einkünfte.
 
 ## § 267
-<!-- {"label":"§ 267","id":"NOR12017993","since":"1812-01-01"} -->
+<!-- {"label":"§ 267","id":"NOR40013387","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-b) oder bey dem Austritte.
-§ 267. Wenn das Vermögen des Minderjährigen so geringe ist, daß sich wenig oder nichts in jährliche Ersparung bringen läßt, so kann einem Vormunde, welcher das Vermögen unvermindert erhalten, oder dem Minderjährigen eine anständige Versorgung verschafft hat, wenigstens am Ende der Vormundschaft eine den Umständen angemessene Belohnung ertheilet werden.
+**Entgelt und Aufwandsersatz**
+§ 267. (1) Nützt die mit der Obsorge betraute Person für Angelegenheiten, deren Besorgung sonst einem Dritten übertragen werden müsste, ihre besonderen beruflichen Kenntnisse und Fähigkeiten, so hat sie hiefür einen Anspruch auf angemessenes Entgelt. Dieser Anspruch besteht für die Kosten einer rechtsfreundlichen Vertretung jedoch nicht, soweit beim minderjährigen Kind die Voraussetzungen für die Bewilligung der Verfahrenshilfe gegeben sind oder diese Kosten nach gesetzlichen Vorschriften vom Gegner ersetzt werden.
+(2) Zur zweckentsprechenden Ausübung der Obsorge notwendige Barauslagen, tatsächliche Aufwendungen und die Kosten der Versicherung der Haftpflicht nach § 264 sind der mit der Obsorge betrauten Person vom minderjährigen Kind jedenfalls zu erstatten, soweit sie nach gesetzlichen Vorschriften nicht unmittelbar von Dritten getragen werden.
+(3) Ansprüche nach den Abs. 1 und 2 bestehen insoweit nicht, als durch sie die Befriedigung der Lebensbedürfnisse des Kindes gefährdet wäre.
 
 ## § 269
-<!-- {"label":"§ 269","id":"NOR12017995","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 269","id":"NOR40013390","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-II. Von der Kuratel
-§ 269. Demjenigen, der seine oder einzelne seiner Angelegenheiten gehörig zu besorgen nicht vermag, ist, soweit er nicht durch einen Elternteil oder Vormund gesetzlich vertreten ist oder vertreten werden kann, ein Kurator oder Sachwalter zu bestellen.
-
-## § 270
-<!-- {"label":"§ 270","id":"NOR12017996","since":"1978-01-01"} -->
-
-Fälle der Curatel;
-§ 270. (Anm.: Aufgehoben durch Art. I, Z 49, BGBl. Nr. 403/1977.)
+II. Von der Kuratel und der Sachwalterschaft
+§ 269. (Anm.: aufgehoben durch BGBl. I Nr. 135/2000)
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR12017997","since":"1812-01-01"} -->
+<!-- {"label":"§ 271","id":"NOR40013391","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-a) für Minderjährige;
-§ 271. In Geschäften, welche zwischen Aeltern und einem minderjährigen Kinde, oder zwischen einem Vormunde und dem Minderjährigen vorfallen, muß das Gericht angegangen werden, für den Minderjährigen einen besondern Curator zu ernennen.
+a) im Kollisionsfall
+§ 271. (1) Widerstreiten einander in einer bestimmten Angelegenheit die Interessen einer minderjährigen oder sonst nicht voll handlungsfähigen Person und jene ihres gesetzlichen Vertreters, so hat das Gericht der Person zur Besorgung dieser Angelegenheiten einen besonderen Kurator zu bestellen.
+(2) Der Bestellung eines Kurators bedarf es nicht, wenn eine Gefährdung der Interessen des minderjährigen Kindes oder der sonst nicht voll handlungsfähigen Person nicht zu besorgen ist und die Interessen des minderjährigen Kindes oder der sonst nicht voll handlungsfähigen Person vom Gericht ausreichend wahrgenommen werden können. Dies gilt im Allgemeinen in Verfahren zur Durchsetzung der Rechte des Kindes nach § 140 und § 148, auch wenn es durch den betreuenden Elternteil vertreten wird, sowie in Verfahren über Ansprüche nach § 266 Abs. 1 und 2 oder § 267.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR12017998","since":"1812-01-01"} -->
+<!-- {"label":"§ 272","id":"NOR40013392","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 272. Fallen zwischen zwey oder mehrern Minderjährigen, welche einen und denselben Vormund haben, Rechtsstreitigkeiten vor, so darf dieser Vormund keinen der Minderjährigen vertreten; sondern er muß das Gericht angehen, daß es für jeden insbesondere einen andern Curator ernenne.
+§ 272. (1) Widerstreiten einander die Interessen zweier oder mehrerer minderjähriger oder sonst nicht voll handlungsfähiger Personen, die denselben gesetzlichen Vertreter haben, so darf dieser keine der genannten Personen vertreten. Das Gericht hat für jede von ihnen einen besonderen Kurator zu bestellen.
+(2) § 271 Abs. 2 gilt entsprechend.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR12017999","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+<!-- {"label":"§ 273","id":"NOR40013393","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 **b) für behinderte Personen;**
-§273. (1) Vermag eine Person, die an einer psychischen Krankheit leidet oder geistig behindert ist, alle oder einzelne ihrer Angelegenheiten nicht ohne Gefahr eines Nachteils für sich selbst zu besorgen, so ist ihr auf ihren Antrag oder von Amts wegen dazu ein Sachwalter zu bestellen.
+§273. (1) Vermag eine volljährige Person, die an einer psychischen Krankheit leidet oder geistig behindert ist, alle oder einzelne ihrer Angelegenheiten nicht ohne Gefahr eines Nachteils für sich selbst zu besorgen, so ist ihr auf ihren Antrag oder von Amts wegen dazu ein Sachwalter zu bestellen.
 (2) Die Bestellung eines Sachwalters ist unzulässig, wenn der Betreffende durch andere Hilfe, besonders im Rahmen seiner Familie oder von Einrichtungen der öffentlichen oder privaten Behindertenhilfe, in die Lage versetzt werden kann, seine Angelegenheiten im erforderlichen Ausmaß zu besorgen. Ein Sachwalter darf nicht nur deshalb bestellt werden, um einen Dritten vor der Verfolgung eines, wenn auch bloß vermeintlichen, Anspruchs zu schützen.
 (3) Je nach Ausmaß der Behinderung sowie Art und Umfang der zu besorgenden Angelegenheiten ist der Sachwalter zu betrauen
 - 1. mit der Besorgung einzelner Angelegenheiten, etwa der Durchsetzung oder der Abwehr eines Anspruchs oder der Eingehung und der Abwicklung eines Rechtsgeschäfts,
@@ -1245,17 +1036,17 @@ a) für Minderjährige;
 (3) Die behinderte Person hat das Recht, von beabsichtigten wichtigen Maßnahmen in ihre Person oder ihr Vermögen betreffenden Angelegenheiten vom Sachwalter rechtzeitig verständigt zu werden und sich hierzu, wie auch zu anderen Maßnahmen, in angemessener Frist zu äußern; diese Äußerung ist zu berücksichtigen, wenn der darin ausgedrückte Wunsch dem Wohl der behinderten Person nicht weniger entspricht.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR12018001","since":"1812-01-01"} -->
+<!-- {"label":"§ 274","id":"NOR40013394","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 d) für Ungeborne;
-§ 274. In Rücksicht auf Ungeborne wird ein Sachwalter entweder für die Nachkommenschaft überhaupt, oder für eine bereits vorhandene Leibesfrucht (§ 22) aufgestellet. Im ersten Falle hat der Sachwalter dafür zu sorgen, daß die Nachkommenschaft bey einem ihr bestimmten Nachlasse nicht verkürzet werde; im zweyten Falle aber, daß die Rechte des noch ungebornen Kindes erhalten werden.
+§ 274. In Rücksicht auf Ungeborne wird ein Kurator entweder für die Nachkommenschaft überhaupt, oder für eine bereits vorhandene Leibesfrucht (§ 22) aufgestellet. Im ersten Falle hat der Kurator dafür zu sorgen, daß die Nachkommenschaft bey einem ihr bestimmten Nachlasse nicht verkürzet werde; im zweyten Falle aber, daß die Rechte des noch ungebornen Kindes erhalten werden.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR12019248","since":"1812-01-01"} -->
+<!-- {"label":"§ 276","id":"NOR40013395","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 f) für Abwesende und für unbekannte Theilnehmer
 an einem Geschäfte;
-§ 276. Die Bestellung eines Curators für Abwesende, oder für die dem Gerichte zur Zeit noch unbekannten Theilnehmer an einem Geschäfte findet dann Statt, wenn sie keinen ordentlichen Sachwalter zurückgelassen haben, ohne solchen aber ihre Rechte durch Verzug gefährdet, oder die Rechte eines Andern in ihrem Gange gehemmet würden. Ist der Aufenthaltsort eines Abwesenden bekannt, so muß ihn sein Curator von der Lage seiner Angelegenheiten unterrichten, und diese Angelegenheiten, wenn keine andere Verfügung getroffen wird, wie jene eines Minderjährigen besorgen.
+§ 276. Die Bestellung eines Curators für Abwesende, oder für die dem Gerichte zur Zeit noch unbekannten Theilnehmer an einem Geschäfte findet dann Statt, wenn sie keinen ordentlichen Vertreter zurückgelassen haben, ohne solchen aber ihre Rechte durch Verzug gefährdet, oder die Rechte eines Andern in ihrem Gange gehemmet würden und nicht in anderer Weise, etwa durch die Bestellung eines Kurators in einem bestimmten gerichtlichen Verfahren durch das dort zur Entscheidung berufene Gericht, für die Wahrung dieser Rechte Sorge getragen werden kann. Ist der Aufenthaltsort eines Abwesenden bekannt, so muß ihn sein Curator von der Lage seiner Angelegenheiten unterrichten, und diese Angelegenheiten, wenn keine andere Verfügung getroffen wird, wie jene eines Minderjährigen besorgen.
 
 ## § 278
 <!-- {"label":"§ 278","id":"NOR12018004","since":"1939-07-15","amended_by":"dRGBl. I S 1186/1939"} -->
@@ -1276,10 +1067,12 @@ Bestellung
 (3) Erfordert die Besorgung der Angelegenheit der behinderten Person vorwiegend Rechtkenntnisse, so ist ein Rechtsanwalt (Rechtsanwaltsanwärter) oder Notar (Notariatskandidat) zum Sachwalter zu bestellen.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR12018008","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+<!-- {"label":"§ 282","id":"NOR40013396","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 Rechte und Pflichten
-§ 282. Soweit nicht anderes bestimmt ist, sind die Bestimmungen für den Vormund auch für die Rechte und Pflichten des Sachwalters (Kurators) maßgebend. Der Sachwalter einer behinderten Person hat auch die erforderliche Personensorge, besonders auch die ärztliche und soziale Betreuung, sicherzustellen, soweit das Gericht nicht anderes bestimmt.
+§ 282. (1) Soweit nicht anderes bestimmt ist, sind die Bestimmungen des dritten Hauptstücks sowie die Bestimmungen dieses Hauptstücks für sonstige mit der Obsorge betraute Personen auch auf die Rechte und Pflichten des Sachwalters (Kurators) entsprechend anzuwenden.
+(2) Der Sachwalter hat persönlichen Kontakt mit der behinderten Person zu halten und sich darum zu bemühen, dass die gebotene ärztliche und soziale Betreuung der behinderten Person gewährt wird.
+(3) Der Sachwalter kann einer medizinischen Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit der behinderten Person zum Ziel hat, nicht zustimmen, es sei denn, dass sonst wegen eines dauerhaften körperlichen Leidens eine ernste Gefahr für das Leben oder einer schweren Schädigung der Gesundheit der behinderten Person besteht. Die Zustimmung bedarf in jedem Fall einer gerichtlichen Genehmigung.
 
 ## § 283
 <!-- {"label":"§ 283","id":"NOR12019250","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
@@ -3005,15 +2798,15 @@ Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas au
 § 567. Wenn behauptet wird, daß der Erblasser, welcher den Gebrauch des Verstandes verloren hatte, zur Zeit der letzten Anordnung bey voller Besonnenheit gewesen sey: so muß die Behauptung durch Kunstverständige, oder durch obrigkeitliche Personen, die den Gemüthszustand des Erblassers genau erforschten, oder durch andere zuverlässige Beweise außer Zweifel gesetzt werden.
 
 ## § 568
-<!-- {"label":"§ 568","id":"NOR12018294","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+<!-- {"label":"§ 568","id":"NOR40013397","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 568. Personen, denen ein Sachwalter nach § 273 bestellt ist, können nur mündlich vor Gericht oder mündlich notariell testieren.
+§ 568. Personen, denen ein Sachwalter nach § 273 bestellt ist, können nur mündlich vor Gericht oder mündlich notariell testieren. Das Gericht muss sich durch eine angemessene Erforschung zu überzeugen suchen, dass die Erklärung des letzten Willens frei und mit Überlegung geschehe. Die Erklärung muss in ein Protokoll aufgenommen, und dasjenige, was sich aus der Erforschung ergeben hat, beigerückt werden.
 
 ## § 569
-<!-- {"label":"§ 569","id":"NOR12018295","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+<!-- {"label":"§ 569","id":"NOR40013398","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 3) unreifes Alter;
-§ 569. Unmündige sind zu testiren unfähig; Minderjährige, die das achtzehnte Jahr noch nicht zurückgelegt haben, könne nur mündlich vor Gericht oder mündlich notariell testiren. Das Gericht muß durch eine angemessene Erforschung sich zu überzeugen suchen, daß die Erklärung des letzten Willens frey und mit Ueberlegung geschehe. Die Erklärung muß in ein Protokoll aufgenommen, und dasjenige, was sich aus der Erforschung ergeben hat, beygerückt werden. Nach zurückgelegtem achzehnten Jahre kann ohne weitere Einschränkung ein letzter Wille erkläret werden.
+§ 569. Unmündige sind zu testieren unfähig. Minderjährige können nur mündlich vor Gericht oder mündlich notariell testieren. § 568 zweiter und dritter Satz gelten entsprechend.
 
 ## § 570
 <!-- {"label":"§ 570","id":"NOR12018296","since":"1812-01-01"} -->
@@ -3928,11 +3721,12 @@ II. Gesetzliches Erbrecht des Ehegatten
 § 773. Wenn bey einem sehr verschuldeten oder verschwenderischen Notherben das wahrscheinliche Besorgniß obwaltet, daß der ihm gebührende Pflichttheil ganz, oder größten Theils seinen Kindern entgehen würde:; so kann ihm der Pflichttheil von dem Erblasser, jedoch nur dergestalt entzogen werden, daß solcher den Kindern des Notherben zugewendet werde.
 
 ## § 773a
-<!-- {"label":"§ 773a","id":"NOR12019279","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
+<!-- {"label":"§ 773a","id":"NOR40013399","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 Pflichtteilsminderung
 § 773a. (1) Standen ein Elternteil und sein Kind zu keiner Zeit in einem Naheverhältnis, wie es in der Familie zwischen Eltern und Kindern gewöhnlich besteht, so mindert sich der Pflichtteil dieses Elternteils oder seiner Vorfahren dem Kind und seinen Nachkommen gegenüber und der des Kindes und seiner Nachkommen dem Elternteil und seinen Vorfahren gegenüber, wenn es der Erblasser anordnet, auf die Hälfte.
 (2) Die §§ 771 und 772 gelten sinngemäß für die Pflichtteilsminderung.
+(3) Das Recht auf Pflichtteilsminderung steht nicht zu, wenn der Erblasser die Ausübung des Rechts auf persönlichen Verkehr mit dem Pflichtteilsberechtigten grundlos abgelehnt hat.
 
 ## § 774
 <!-- {"label":"§ 774","id":"NOR12018499","since":"1812-01-01"} -->
@@ -4111,9 +3905,9 @@ Wirkung der unbedingten,
 § 804. Die Errichtung des Inventariums kann auch von demjenigen verlangt werden, dem ein Pflichttheil gebühret.
 
 ## § 805
-<!-- {"label":"§ 805","id":"NOR12018530","since":"1812-01-01"} -->
+<!-- {"label":"§ 805","id":"NOR40013400","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§ 805. Wer seine Rechte selbst verwalten kann, dem steht frey, die Erbschaft unbedingt, oder mit Vorbehalt der obigen Rechtswohlthat anzutreten oder auch auszuschlagen. Vormünder und Curatoren haben die am gehörigen Orte ertheilten Vorschriften zu befolgen (§. 233).
+§ 805. Wer seine Rechte selbst verwalten kann, dem steht frey, die Erbschaft unbedingt, oder mit Vorbehalt der obigen Rechtswohlthat anzutreten oder auch auszuschlagen.
 
 ## § 806
 <!-- {"label":"§ 806","id":"NOR12018531","since":"1812-01-01"} -->
@@ -4479,16 +4273,11 @@ Gemeinschaftliche Rechte der Theilhaber.
 § 864a. Bestimmungen ungewöhnlichen Inhaltes in Allgemeinen Geschäftsbedingungen oder Vertragsformblättern, die ein Vertragsteil verwendet hat, werden nicht Vertragsbestandteil, wenn sie dem anderen Teil nachteilig sind und er mit ihnen auch nach den Umständen, vor allem nach dem äußeren Erscheinungsbild der Urkunde, nicht zu rechnen brauchte; es sei denn, der eine Vertragsteil hat den anderen besonders darauf hingewiesen.
 
 ## § 865
-<!-- {"label":"§ 865","id":"NOR12018588","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
+<!-- {"label":"§ 865","id":"NOR40013401","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 Erfordernisse eines gültigen Vertrages:
 1) Fähigkeiten der Personen;
-§ 865. Kinder unter sieben Jahren und Personen über sieben Jahre, die den Gebrauch der Vernunft nicht haben, sind - außer in den Fällen des § 151 Abs. 3 - unfähig, ein Versprechen zu machen oder es anzunehmen. Andere Personen hingegen, die von Eltern, einem Vormund oder einem Sachwalter abhängen, können zwar ein bloß zu ihrem Vorteil gemachtes Versprechen annehmen; wenn sie aber eine damit verknüpfte Last übernehmen oder selbst etwas versprechen, hängt - außer in den Fällen des § 151 Abs. 3 und des § 273a Abs. 2 - die Gültigkeit des Vertrages nach den in dem dritten und vierten Hauptstück des ersten Teiles gegebenen Vorschriften in der Regel von der Einwilligung des Vertreters oder zugleich des Gerichtes ab. Bis diese Einwilligung erfolgt, kann der andere Theil nicht zurücktreten, aber eine angemessene Frist zur Erklärung verlangen.
-
-## § 866
-<!-- {"label":"§ 866","id":"NOR12018589","since":"1973-01-01"} -->
-
-§ 866. Wer nach Vollendung des achtzehnten Lebensjahrs listigerweise vorgibt, daß er Verträge zu schließen fähig sei, und dadurch einen anderen, der darüber nicht leicht Erkundigung einholen konnte, hintergeht, ist zur Genugtuung verpflichtet.
+§ 865. Kinder unter sieben Jahren und Personen über sieben Jahre, die den Gebrauch der Vernunft nicht haben, sind - außer in den Fällen des § 151 Abs. 3 - unfähig, ein Versprechen zu machen oder es anzunehmen. Andere Minderjährige oder Personen, denen ein Sachwalter bestellt ist, können zwar ein bloß zu ihrem Vorteil gemachtes Versprechen annehmen; wenn sie aber eine damit verknüpfte Last übernehmen oder selbst etwas versprechen, hängt - außer in den Fällen des § 151 Abs. 3 und des § 273a Abs. 2 - die Gültigkeit des Vertrages nach den in dem dritten und vierten Hauptstück des ersten Teiles gegebenen Vorschriften in der Regel von der Einwilligung des Vertreters oder zugleich des Gerichtes ab. Bis diese Einwilligung erfolgt, kann der andere Theil nicht zurücktreten, aber eine angemessene Frist zur Erklärung verlangen.
 
 ## § 867
 <!-- {"label":"§ 867","id":"NOR12018590","since":"1812-01-01"} -->
@@ -5409,10 +5198,10 @@ Von dem Darleihensvertrage.
 § 1033. Besteht aber zwischen dem Borgnehmer und dem Borggeber ein ordentliches Einschreibebuch, worin die ausgeborgten Sachen aufgezeichnet werden; so gilt die Vermuthung, daß der Ueberbringer dieses Buches bevollmächtiget sey, die Waare auf Borg zu nehmen.
 
 ## § 1034
-<!-- {"label":"§ 1034","id":"NOR12018763","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 1034","id":"NOR40013402","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 **Gerichtliche und gesetzliche Bevollmächtigung.**
-§1034. Das Recht der Vormünder und Curatoren, die Geschäfte ihrer Pflegebefohlenen zu verwalten, gründet sich auf die Anordnung des Gerichtes, von welchem sie bestellet sind. Das Recht der Eltern, ihre minderjährigen ehelichen Kinder zu vertreten, wird unmittelbar durch das Gesetz eingeräumt.
+§1034. Das Recht der Großeltern, der Pflegeeltern, anderer mit der Obsorge betrauter Personen, der Sachwalter und Kuratoren, die Geschäfte ihrer Pflegebefohlenen zu verwalten, gründet sich auf die Anordnung des Gerichtes. Die Eltern (ein Elternteil) werden unmittelbar durch das Gesetz mit der Vertretung ihrer minderjährigen Kinder betraut.
 
 ## § 1035
 <!-- {"label":"§ 1035","id":"NOR12018764","since":"1812-01-01"} -->
@@ -6647,10 +6436,10 @@ Von den Ehe-Pacten.
 §1244. Wenn die Witwe sich verehelichet; so verliert sie das Recht auf den Witwengehalt.
 
 ## § 1245
-<!-- {"label":"§ 1245","id":"NOR12018987","since":"1812-01-01"} -->
+<!-- {"label":"§ 1245","id":"NOR40013403","since":"2001-07-01"} -->
 
 **Sicherstellung des Heirathsgutes, der Widerlage und des Witwengehaltes;**
-§1245. Wer das Heirathsgut übergibt, ist berechtiget, bey der Uebergabe; oder wenn in der Folge Gefahr eintritt, von demjenigen, der es empfängt, eine angemessene Sicherstellung zu fordern. Vormünder und Curatoren einer pflegebefohlenen Braut können die Sicherstellung des Heirathsgutes, und eben so der bedungenen Widerlage und des Witwengehaltes ohne Genehmigung des obervormundschaftlichen Gerichtes nicht erlassen.
+§1245. Wer das Heirathsgut übergibt, ist berechtiget, bey der Uebergabe; oder wenn in der Folge Gefahr eintritt, von demjenigen, der es empfängt, eine angemessene Sicherstellung zu fordern.
 
 ## § 1246
 <!-- {"label":"§ 1246","id":"NOR12018988","since":"1812-01-01"} -->
@@ -7391,9 +7180,9 @@ Insonderheit durch Verzögerung der Zahlung.
 § 1373. Wer verbunden ist, eine Sicherstellung zu leisten, muß diese Verbindlichkeit durch ein Handpfand, oder durch eine Hypothek erfüllen. Nur in dem Falle, daß er ein Pfand zu geben außer Stande ist, werden taugliche Bürgen angenommen.
 
 ## § 1374
-<!-- {"label":"§ 1374","id":"NOR12019119","since":"1812-01-01"} -->
+<!-- {"label":"§ 1374","id":"NOR40013404","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§1374. Niemand ist schuldig eine Sache, die zur Sicherstellung dienen soll, in einem höheren, als dem, bey Häusern auf die Hälfte, bey Grundstücken aber, und bey beweglichen Gütern auf zwey Drittheile der Schätzung bestimmten Werthe zum Pfande anzunehmen. Wer ein angemessenes Vermögen besitzt, und in der Provinz belangt werden kann, ist ein tauglicher Bürge.
+§ 1374. Niemand ist verpflichtet, eine Sache, die zur Sicherstellung dienen soll, in einem höheren Wert als der Hälfte ihres Verkehrswertes zum Pfand anzunehmen. Wer ein angemessenes Vermögen besitzt und im Inland geklagt werden kann, ist ein tauglicher Bürge.
 
 ## § 1375
 <!-- {"label":"§ 1375","id":"NOR12019120","since":"1812-01-01"} -->
@@ -7659,10 +7448,10 @@ Insonderheit durch Verzögerung der Zahlung.
 § 1420. Wenn der Ort und die Art der Leistung nicht bestimmt sind, so müssen die oben (§ 905) aufgestellten Vorschriften angewendet werden.
 
 ## § 1421
-<!-- {"label":"§ 1421","id":"NOR12019167","since":"1812-01-01"} -->
+<!-- {"label":"§ 1421","id":"NOR40013405","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 **von wem;**
-§1421. Auch eine Person, die sonst unfähig ist, ihr Vermögen zu verwalten, kann eine richtige und verfallene Schuld rechtmäßig abtragen, und sich ihrer Verbindlichkeit entledigen. Hätte sie aber eine noch ungewisse, oder nicht verfallene Schuld abgetragen; so ist ihr Vormund oder Curator berechtiget, das Bezahlte zurück zu fordern.
+§ 1421. Auch eine Person, die sonst unfähig ist, ihr Vermögen zu verwalten, kann eine richtige und verfallene Schuld rechtmäßig abtragen, und sich ihrer Verbindlichkeit entledigen. Hätte sie aber eine noch ungewisse, oder nicht verfallene Schuld abgetragen, so sind die mit der Obsorge betrauten Personen, ihr Sachwalter oder Kurator berechtigt, das Geleistete zurückzufordern.
 
 ## § 1422
 <!-- {"label":"§ 1422","id":"NOR12019168","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -8064,9 +7853,9 @@ Insonderheit durch Verzögerung der Zahlung.
 § 1494. Gegen solche Personen, welche aus Mangel ihrer Geisteskräfte ihre Rechte selbst zu verwalten unfähig sind, wie gegen Minderjährige oder Personen, die den Gebrauch der Vernunft nicht haben, kann die Ersitzungs- oder Verjährungszeit, dafern diesen Personen keine gesetzlichen Vertreter bestellt sind, nicht anfangen. Die einmahl angefangene Ersitzungs- oder Verjährungszeit läuft zwar fort; sie kann aber nie früher als binnen zwey Jahren nach den gehobenen Hindernissen vollendet werden.
 
 ## § 1495
-<!-- {"label":"§ 1495","id":"NOR12019272","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+<!-- {"label":"§ 1495","id":"NOR40013406","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§1495. Auch zwischen Ehegatten, dann zwischen Kindern oder Pflegebefohlenen, und ihren Aeltern oder Vormündern kann, so lange erstere in ehelicher Verbindung, letztere unter älterlicher oder vormundschaftlicher Gewalt stehen, die Ersitzung oder Verjährung weder angefangen, noch fortgesetzt werden. Das gilt nicht für die Ansprüche eines Ehegatten auf Abgeltung seiner Mitwirkung im Erwerb des anderen (§98); doch wird die Verjährung so lange gehemmt, als zwischen den Ehegatten ein gerichtliches Verfahren zur Entscheidung über einen Anspruch im Sinn des §100 anhängig ist und gehörig fortgesetzt wird.
+§1495. Auch zwischen Ehegatten sowie zwischen Minderjährigen oder anderen Pflegebefohlenen und den mit der Obsorge betrauten Personen, Sachwaltern oder Kuratoren kann, solange die Ehe aufrecht ist oder die Obsorge, Sachwalterschaft oder Kuratel durch dieselbe Person andauert, die Ersitzung oder Verjährung weder angefangen, noch fortgesetzt werden. Das gilt nicht für die Ansprüche eines Ehegatten auf Abgeltung seiner Mitwirkung im Erwerb des anderen (§98); doch wird die Verjährung so lange gehemmt, als zwischen den Ehegatten ein gerichtliches Verfahren zur Entscheidung über einen Anspruch im Sinn des §100 anhängig ist und gehörig fortgesetzt wird.
 
 ## § 1496
 <!-- {"label":"§ 1496","id":"NOR12019243","since":"1812-01-01"} -->
@@ -8195,6 +7984,31 @@ Mit diesem Bundesgesetz wird die Richtlinie 1999/44/EG zu bestimmten Aspekten de
 5. Soweit in anderen Bundesgesetzen auf Bestimmungen, besonders auf den Begriff der „Entmündigung“, verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Sinn aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 6. (1) Mit der Vollziehung dieses Bundesgesetzes ist, ausgenommen die Art. VII und VIII, der Bundesminister für Justiz betraut; er hat hinsichtlich des Art. IX Z 6 das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
 (2) Mit der Vollziehung des Art. VII ist die Bundesregierung, mit der Vollziehung des Art. VIII der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz betraut.
+
+## Art. 18 § 2
+<!-- {"label":"Art. 18 § 2","id":"NOR40013555","since":"2001-07-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 135/2000, zu den §§ 144, 145, 154b, 166, 186a, 212 und 273, JGS Nr. 946/1811)**
+§ 2. (Anm.: Art. XVIII) Mit dem Inkrafttreten dieses Bundesgesetzes sind Personen, die kraft Gesetzes oder kraft gerichtlicher Verfügung zu Vormündern oder Sachwaltern für Minderjährige bestellt sind, im Umfang ihrer Bestellung mit der Obsorge betraut. Die Bestellung eines Sachwalters für eine minderjährige Person nach § 273 ABGB hat, soweit der Wirkungsbereich des Sachwalters reicht, die Wirkungen eines Ausspruchs nach § 154b ABGB. Der Sachwalter ist kraft Gesetzes enthoben. Der Jugendwohlfahrtsträger als Sachwalter nach § 212 Abs. 2 und 3 ABGB in der geltenden Fassung wird neben dem sonstigen gesetzlichen Vertreter Vertreter des Kindes nach § 212 Abs. 2 und 3 in der Fassung dieses Bundesgesetzes.
+
+## Art. 18 § 3
+<!-- {"label":"Art. 18 § 3","id":"NOR40013556","since":"2001-07-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 135/2000, zu § 163e, JGS Nr. 946/1811)**
+§ 3. (Anm.: Art. XVIII) (1) § 163e Abs. 1 ABGB gilt auch für Anerkenntnisse, die vor dem Inkrafttreten dieses Bundesgesetzes dem Standesbeamten zugekommen sind.
+(2) § 163e Abs. 2 bis 4 ABGB gelten nur für Anerkenntnisse, die nach dem Inkrafttreten dieses Bundesgesetzes dem Standesbeamten zugekommen sind.
+
+## Art. 18 § 4
+<!-- {"label":"Art. 18 § 4","id":"NOR40013557","since":"2001-07-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 135/2000, zu § 21, JGS Nr. 946/1811)**
+§ 4. (Anm.: Art. XVIII) Rechtskräftige Entscheidungen über die Verlängerung der Minderjährigkeit bleiben unberührt. Die Voraussetzungen und das Verfahren für die Verlängerung der Minderjährigkeit bestimmen sich nach dem bisher geltenden Recht, wenn das Verfahren vor Inkrafttreten dieses Bundesgesetzes eingeleitet wurde.
+
+## Art. 18 § 9
+<!-- {"label":"Art. 18 § 9","id":"NOR40013558","since":"2001-07-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 135/2000, zu § 146c, JGS Nr. 946/1811)**
+§ 9. (Anm.: Art. XVIII) Von § 146c ABGB abweichende Regelungen über die Handlungsfähigkeit minderjähriger Kinder in besonderen Vorschriften bleiben unberührt.
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160349","since":"1998-01-01"} -->

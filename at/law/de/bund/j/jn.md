@@ -257,10 +257,10 @@ Jedes Gericht bleibt in Rechtssachen, welche rechtmäßigerweise bei demselben a
 Ist ein Gericht aus einem der im §. 19 vorgesehenen Gründe an der Ausübung der Gerichtsbarkeit gehindert, so hat dasselbe diese Behinderung dem im Instanzenzuge übergeordneten Gerichte anzuzeigen. Dieses hat sodann ein anderes Gericht gleicher Gattung zur Verhandlung und Entscheidung der Rechtssache zu bestimmen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12020807","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 31","id":"NOR40013437","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§. 31.
-(1) Auch kann aus Gründen der Zweckmäßigkeit auf Antrag einer Partei von dem Oberlandesgerichte, in dessen Sprengel das zuständige Gericht gelegen ist, an Stelle desselben ein anderes im Sprengel dieses Oberlandesgerichtes gelegenes Gericht gleicher Gattung zur Verhandlung und Entscheidung bestimmt werden. Die Abhandlung einer Verlassenschaft oder die Besorgung der vormundschafts- oder curatelsbehördlichen Geschäfte kann überdies unter der gleichen Voraussetzung auf Antrag einer Partei oder des bisher zuständigen Gerichtes an ein Gericht gleicher Gattung oder von einem Bezirksgericht an einen Gerichtshof erster Instanz oder von einem Gerichtshof erster Instanz an ein Bezirksgericht übertragen werden.
+**§. 31.**
+(1) Auch kann aus Gründen der Zweckmäßigkeit auf Antrag einer Partei von dem Oberlandesgerichte, in dessen Sprengel das zuständige Gericht gelegen ist, an Stelle desselben ein anderes im Sprengel dieses Oberlandesgerichtes gelegenes Gericht gleicher Gattung zur Verhandlung und Entscheidung bestimmt werden.
 (2) Delegirungen aus einem Oberlandesgerichtssprengel in einen anderen sind dem Obersten Gerichtshofe vorbehalten.
 (3) Ein Antrag auf Delegirung hat keine das Verfahren aufschiebende Wirkung. Die Entscheidung über denselben erfolgt ohne vorgängige mündliche Verhandlung. Vor der Entscheidung sind jedoch dem Gerichte, welches zur Verhandlung oder Entscheidung an sich zuständig wäre, sowie den Parteien unter Bestimmung einer Frist die zur Aufklärung nöthigen Äußerungen abzufordern.
 
@@ -301,10 +301,11 @@ Ist ein Gericht aus einem der im §. 19 vorgesehenen Gründe an der Ausübung de
 (2) Beschlüsse eines beauftragten Richters können, sofern im Gesetze nichts anderes bestimmt ist, von dem Gerichte, welches den Auftrag ertheilt hat, auf Antrag oder von amtswegen abgeändert werden. Vor der Entscheidung sind die zur Aufklärung des Sachverhaltes erforderlichen Erhebungen zu pflegen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12020813","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 36","id":"NOR40013438","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Übertragung des Vollzuges von Amtshandlungen an andere Gerichte §. 36.
-(1) Der Vollzug von Amtshandlungen, die ein Landes-, Handelsgericht oder ein Handels- und Seegericht gemäß § 32 Abs. 1 selbst vorzunehmen hätte, ist einem im Sprengel dieses Gerichtshofes gelegenen Bezirksgerichte zu übertragen, wenn dies entweder durch besondere gesetzliche Vorschriften angeordnet ist, oder wenn dadurch die Behandlung der Sache erleichtert oder unnützer Kostenaufwand vermieden werden kann; gleiches gilt für Amtshandlungen von Bezirksgerichten, soweit sich ihre Zuständigkeit nach besonderen Bestimmungen auf Sprengel anderer Bezirksgerichte erstreckt. Wegen des Vollzuges der außerhalb seines Sprengels vorzunehmenden Amtshandlungen (Rechtshilfe) hat sich das Gericht, bei welchem die Rechtssache anhängig ist, an das Gericht zu wenden, bei welchem oder in dessen Sprengel die Handlung vorzunehmen ist.
+**Übertragung des Vollzuges von Amtshandlungen an andere Gerichte**
+**§. 36.**
+(1) Der Vollzug von Amtshandlungen, die ein Landes-, Handelsgericht oder ein Handels- und Seegericht gemäß § 32 Abs. 1 selbst vorzunehmen hätte, ist einem im Sprengel dieses Gerichtshofes gelegenen Bezirksgerichte zu übertragen, wenn dies entweder durch besondere gesetzliche Vorschriften angeordnet ist, oder wenn dadurch die Behandlung der Sache erleichtert oder unnützer Kostenaufwand vermieden werden kann. Wegen des Vollzuges der außerhalb seines Sprengels vorzunehmenden Amtshandlungen (Rechtshilfe) hat sich das Gericht, bei welchem die Rechtssache anhängig ist, an das Gericht zu wenden, bei welchem oder in dessen Sprengel die Handlung vorzunehmen ist.
 (2) Die Übertragung des Vollzuges von Amtshandlungen an ein anderes Gericht (ersuchter Richter) geschieht durch ein an dasselbe gestelltes Ersuchen. Wird ein ausländisches Gericht ersucht, so sind dabei die besonderen hierauf bezüglichen Anordnungen (Staatsverträge, Regierungserklärungen, Ministerialverordnungen) zu beobachten.
 (3) Um die Aufnahme eines Beweises darf ein Landes- oder Handelsgericht ein Bezirksgericht seines Sprengels nur dann ersuchen, wenn der Aufnahme des Beweises durch das erkennende Gericht unübersteigliche Hindernisse entgegenstehen oder sie unverhältnismäßige Kosten verursachen würde.
 
@@ -907,10 +908,10 @@ Rücksichtlich der im Geltungsgebiete dieses Gesetzes gelegenen unbeweglichen G�
 Wenn nach den darüber bestehenden gesetzlichen Vorschriften die Abhandlung über den beweglichen Nachlass eines verstorbenen Ausländers von einem im Geltungsgebiete dieses Gesetzes befindlichen Gerichte zu pflegen ist, so ist hiefür das Bezirksgericht zuständig, bei dem der Ausländer seinen allgemeinen Gerichtsstand hatte; wenn sich dieser aber nicht ermitteln lässt, das Bezirksgericht, in dessen Sprengel sich der größere Theil des hinterlassenen beweglichen Vermögens befindet.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12020900","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 109","id":"NOR40013439","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Vormundschaft und Sachverwalterschaft (Kuratel)
-§ 109. (1) Zur Bestellung des Vormundes oder des Sachverwalters (Kurators) und zur Besorgung der sonstigen Geschäfte, die nach den Bestimmungen über die Rechte zwischen Eltern und minderjährigen Kindern sowie über die Vormundschaft und die Sachverwalterschaft (Kuratel) dem Gericht obliegen, ist das Gericht zuständig, in dessen Sprengel der Minderjährige oder sonstige Pflegebefohlene seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat; handelt es sich um eine juristische Person oder ein sonstiges parteifähiges Gebilde, so ist der Sitz maßgebend.
+**Obsorge, Sachwalterschaft und Kuratel**
+§ 109. (1) Zur Besorgung der Geschäfte, die nach den Bestimmungen über die Rechte zwischen Eltern und minderjährigen Kindern, die Obsorge einer anderen Person, die Sachwalterschaft und die Kuratel dem Gericht (Pflegschaftsgericht) obliegen, ist das Gericht zuständig, in dessen Sprengel der Minderjährige oder sonstige Pflegebefohlene seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat; handelt es sich um eine juristische Person oder ein sonstiges parteifähiges Gebilde, so ist der Sitz maßgebend.
 (2) Fehlt ein Aufenthalt im Inland, so ist das Gericht zuständig, in dessen Sprengel der gesetzliche Vertreter seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland, sofern es sich um einen Minderjährigen handelt, das Gericht, in dessen Sprengel ein Elternteil den gewöhnlichen Aufenthalt hat, sofern es sich um einen sonstigen Pflegebefohlenen handelt, das Gericht seines letzten gewöhnlichen Aufenthalts im Inland; sonst das Bezirksgericht Innere Stadt Wien.
 
 ## § 109a
@@ -928,10 +929,10 @@ Vormundschaft und Sachverwalterschaft (Kuratel)
 (2) Hat der österreichische Minderjährige oder sonstige Pflegebefohlene seinen gewöhnlichen Aufenthalt oder Vermögen im Ausland oder handelt es sich um einen ausländischen Minderjährigen oder sonstigen Pflegebefohlenen, so kann das Gericht von der Einleitung oder Fortsetzung des Verfahrens absehen, soweit und solange durch die im Ausland getroffenen oder zu erwartenden Maßnahmen die Rechte und Interessen des Minderjährigen oder sonstigen Pflegebefohlenen ausreichend gewahrt werden. Im Falle eines österreichischen Minderjährigen ist vor der Entscheidung die Bezirksverwaltungsbehörde zu hören, in deren Sprengel das Gericht seinen Sitz hat.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12020903","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 111","id":"NOR40013441","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-§. 111.
-(1) Wenn dies im Interesse eines Mündels oder Pflegebefohlenen gelegen erscheint und namentlich wenn dadurch die wirksame Handhabung des dem Pflegebefohlenen zugedachten vormundschafts- oder kuratelsbehördlichen Schutzes voraussichtlich befördert wird, kann das zur Besorgung der vormundschafts- oder kuratelsbehördlichen Geschäfte zuständige Gericht von Amts wegen oder auf Antrag seine Zuständigkeit zur Gänze oder die Aufsicht und Fürsorge über die Person des Pflegebefohlenen oder die Ausübung der dem Gerichte in Ansehung der Vermögensangelegenheiten des Pflegebefohlenen zukommenden Obliegenheiten ganz oder zum Teile einem anderen Gerichte übertragen.
+**§. 111.**
+(1) Wenn dies im Interesse eines Minderjährigen oder sonst Pflegebefohlenen gelegen erscheint, insbesondere wenn dadurch die wirksame Handhabung des pflegschaftsgerichtlichen Schutzes voraussichtlich gefördert wird, kann das zur Besorgung der pflegschaftsgerichtlichen Geschäfte zuständige Gericht von Amts wegen oder auf Antrag seine Zuständigkeit ganz oder zum Teil einem anderen Gericht übertragen.
 (2) Die Übertragung wird wirksam, wenn das andere Gericht die Zuständigkeit oder die ihm übertragenen Geschäfte übernimmt. Im Falle der Weigerung des anderen Gerichtes bedarf die Übertragung zu ihrer Wirksamkeit der Genehmigung des den beiden Gerichten zunächst übergeordneten gemeinsamen höheren Gerichtes.
 
 ## § 112
@@ -942,37 +943,36 @@ Vormundschaft und Sachverwalterschaft (Kuratel)
 (2) In Ermanglung einer anderweitigen Vorschrift ist für die Bestellung eines Curators das Bezirksgericht zuständig, bei welchem die um die Bestellung eines Curators ansuchende Partei zur Zeit des Ansuchens ihren allgemeinen Gerichtsstand in Streitsachen hat.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR12020905","since":"1971-07-01","amended_by":"BGBl. Nr. 342/1970"} -->
+<!-- {"label":"§ 113","id":"NOR40013442","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Legitimation unehelicher Kinder.
-§. 113.
-Sofern bei einer Legitimation unehelicher Kinder das Gericht mitzuwirken hat, ist hiezu, wenn für die zu legitimirende Person bereits ein Vormund oder Curator bestellt ist, die Vormundschafts- oder Curatelbehörde, sonst aber das Bezirksgericht zuständig, bei dem der Vater des zu legitimirenden unehelichen Kindes den allgemeinen Gerichtsstand in Streitsachen hat.
+**Legitimation unehelicher Kinder.**
+§ 113. Sofern bei einer Legitimation unehelicher Kinder das Gericht mitzuwirken hat, ist hiezu, wenn für die zu legitimierende Person bereits ein Pflegschaftsverfahren anhängig ist, das Pflegschaftsgericht, sonst aber das Bezirksgericht zuständig, bei dem der Vater des zu legitimierenden unehelichen Kindes den allgemeinen Gerichtsstand in Streitsachen hat.
 
 ## § 113a
-<!-- {"label":"§ 113a","id":"NOR12020906","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+<!-- {"label":"§ 113a","id":"NOR40013443","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
-Annahme an Kindesstatt.
-§ 113a. (1) Zur Bewilligung der Annahme an Kindesstatt ist das zur Führung der Vormundschaft oder Pflegschaft über das Wahlkind berufene Gericht, in Ermangelung eines solchen das Bezirksgericht zuständig, in dessen Sprengel das Wahlkind seinen gewöhnlichen Aufenthalt hat. Fehlt ein solcher im Inland, so ist das Bezirksgericht zuständig, in dessen Sprengel der Annehmende, im Falle der Annahme durch Ehegatten einer von ihnen, seinen gewöhnlichen Aufenthalt hat, in Ermangelung eines solchen das Bezirksgericht Innere Stadt Wien.
+**Annahme an Kindesstatt.**
+§ 113a. (1) Zur Bewilligung der Annahme an Kindesstatt ist das zur Führung der Pflegschaft über das Wahlkind berufene Gericht, in Ermangelung eines solchen das Bezirksgericht zuständig, in dessen Sprengel das Wahlkind seinen gewöhnlichen Aufenthalt hat. Fehlt ein solcher im Inland, so ist das Bezirksgericht zuständig, in dessen Sprengel der Annehmende, im Falle der Annahme durch Ehegatten einer von ihnen, seinen gewöhnlichen Aufenthalt hat, in Ermangelung eines solchen das Bezirksgericht Innere Stadt Wien.
 (2) Die vorstehenden Bestimmungen gelten für den Widerruf der Bewilligung und die Aufhebung der Wahlkindschaft sinngemäß.
 
 ## § 113b
-<!-- {"label":"§ 113b","id":"NOR12020907","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
+<!-- {"label":"§ 113b","id":"NOR40013445","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 § 113b. (1) Für die Bewilligung der Annahme an Kindesstatt ist die inländische Gerichtsbarkeit gegeben, wenn
 - 1. der Annehmende, im Falle der Annahme durch Ehegatten einer von ihnen, oder das Wahlkind österreichischer Staatsbürger ist oder
 - 2. auch nur eine dieser Personen staatenlos ist und ihren gewöhnlichen Aufenthalt, bei Fehlen eines solchen ihren Aufenthalt im Inland hat.
 (2) Außer den Fällen des Abs. 1 ist die inländische Gerichtsbarkeit nur gegeben, wenn
 - 1. der Annehmende, im Falle der Annahme durch Ehegatten einer von ihnen, und das Wahlkind ihren gewöhnlichen Aufenthalt im Inland haben oder
-- 2. nur eine dieser Personen ihren gewöhnlichen Aufenthalt im Inland hat und überdies entweder die inländische Vormundschafts- oder Pflegschaftsgerichtsbarkeit für das Wahlkind gegeben ist oder keiner der Staaten, denen eine der genannten Personen angehört, in dieser Sache Gerichtsbarkeit für die Annahme an Kindesstatt gewährt.
+- 2. nur eine dieser Personen ihren gewöhnlichen Aufenthalt im Inland hat und überdies entweder die inländische Pflegschaftsgerichtsbarkeit für das Wahlkind gegeben ist oder keiner der Staaten, denen eine der genannten Personen angehört, in dieser Sache Gerichtsbarkeit für die Annahme an Kindesstatt gewährt.
 (3) Die vorstehenden Bestimmungen gelten für den Widerruf der Bewilligung und die Aufhebung der Wahlkindschaft sinngemäß.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12020909","since":"1971-07-01","amended_by":"BGBl. Nr. 342/1970"} -->
+<!-- {"label":"§ 114","id":"NOR40013446","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 Anerkennung der Vaterschaft; vermögensrechtliche
 Ansprüche des unehelichen Kindes
-§ 114. (1) Hat bezüglich der Anerkennung der Vaterschaft zu einem unehelichen Kinde das Gericht mitzuwirken, so ist das Bezirksgericht zuständig, das zur Führung der Vormundschaft über das uneheliche Kind berufen oder vor Erreichung seiner Volljährigkeit berufen gewesen ist. In Ermangelung eines solchen im Inland ist das Bezirksgericht zuständig, in dessen Sprengel der Anerkennende seinen gewöhnlichen Aufenthalt hat. Fehlt auch ein solcher im Inland, ist aber das Kind oder der Anerkennende österreichischer Staatsbürger, so ist das Bezirksgericht Innere Stadt Wien zuständig.
-(2) Das zur Führung der Vormundschaft berufene Bezirksgericht ist auch zur Entscheidung über Unterhaltsansprüche und sonstige dem unehelichen Kinde gesetzlich aus dem Verhältnis zwischen Eltern und Kindern zustehende Ansprüche zuständig, sofern sie im Verfahren außer Streitsachen zu erledigen sind.
+§ 114. (1) Hat bezüglich der Anerkennung der Vaterschaft zu einem unehelichen Kinde das Gericht mitzuwirken, so ist das Bezirksgericht zuständig, das zur Führung der Pflegschaft über das uneheliche Kind berufen oder vor Erreichung seiner Volljährigkeit berufen gewesen ist. In Ermangelung eines solchen im Inland ist das Bezirksgericht zuständig, in dessen Sprengel der Anerkennende seinen gewöhnlichen Aufenthalt hat. Fehlt auch ein solcher im Inland, ist aber das Kind oder der Anerkennende österreichischer Staatsbürger, so ist das Bezirksgericht Innere Stadt Wien zuständig.
+(2) Das zur Führung der Pflegschaft berufene Bezirksgericht ist auch zur Entscheidung über Unterhaltsansprüche und sonstige dem unehelichen Kinde gesetzlich aus dem Verhältnis zwischen Eltern und Kindern zustehende Ansprüche zuständig, sofern sie im Verfahren außer Streitsachen zu erledigen sind.
 
 ## § 114a
 <!-- {"label":"§ 114a","id":"NOR40013447","since":"2001-03-01","amended_by":"BGBl. I Nr. 135/2000"} -->
@@ -1074,11 +1074,10 @@ Zur Ertheilung von Bestätigungen über die gesetzmäßige Beschaffenheit der Ha
 Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die gerichtliche Aufnahme letztwilliger Anordnungen können von jedem Bezirksgerichte vorgenommen werden.
 
 ## § 121a
-<!-- {"label":"§ 121a","id":"NOR12020751","since":"1992-07-01","amended_by":"BGBl. Nr. 275/1992"} -->
+<!-- {"label":"§ 121a","id":"NOR40013448","since":"2001-07-01"} -->
 
-Beratung und Zustimmungen nach dem
-Fortpflanzungsmedizingesetz
-§ 121a. Die Beratung und die Protokollierung der Zustimmungs- und Einwilligungserklärungen nach dem Fortpflanzungsmedizingesetz können von jedem zur Gerichtsbarkeit in Vormundschafts- oder Pflegschaftssachen berufenen Bezirksgericht vorgenommen werden.
+**Beratung und Zustimmungen nach dem Fortpflanzungsmedizingesetz**
+§121a. Die Beratung und die Protokollierung der Zustimmungs- und Einwilligungserklärungen nach dem Fortpflanzungsmedizingesetz können von jedem zur Gerichtsbarkeit in Pflegschaftssachen berufenen Bezirksgericht vorgenommen werden.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12020919","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
