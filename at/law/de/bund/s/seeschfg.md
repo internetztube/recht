@@ -87,14 +87,14 @@ ein Seeschiff, das nach diesem Bundesgesetz zur Seeschiffahrt zugelassen ist;
 (4) Der Eigentümer eines österreichischen Seeschiffes hat dafür Sorge zu tragen, daß der Seebrief im Original stets an Bord mitgeführt wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12148838","since":"1994-01-01","amended_by":"BGBl. Nr. 692/1992"} -->
+<!-- {"label":"§ 8","id":"NOR12154589","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 **Zulassung zur Seeschiffahrt**
 § 8. (1) Die Zulassung zur Seeschiffahrt darf nur erteilt werden,
 - 1. einer natürlichen Person, wenn sie
   - a) die österreichische Staatsbürgerschaft besitzt,
   - b) in bezug auf die Ausübung der Seeschiffahrt verläßlich ist, als nicht verläßlich ist insbesondere anzusehen, wer wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung wegen einer aus Gewinnsucht begangenen oder gegen die öffentliche Sittlichkeit verstoßenden sonstigen strafbaren Handlung, wegen eines Vergehens gemäß § 158 bis § 161 des Strafgesetzbuches, BGBl. Nr. 60/1974, oder wegen eines Finanzvergehens von einem Gericht verurteilt worden und die Verurteilung noch nicht getilgt ist und nach der Eigenart der strafbaren Handlung sowie nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen Straftat bei Ausübung der Seeschiffahrt zu befürchten ist oder wer wegen der Finanzvergehen des Schmuggels, der Hinterziehung von Eingangs- oder Ausgangsabgaben, der Abgabenhehlerei nach § 37 Abs. 1 des Finanzstrafgesetzes, BGBl. Nr. 129/1958, der Hinterziehung von Monopoleinnahmen, des vorsätzlichen Eingriffes in ein staatliches Monopolrecht oder der Monopolhehlerei nach § 46 Abs. 1 des Finanzstrafgesetzes, BGBl. Nr. 129/1958, von einer Finanzstrafbehörde bestraft worden ist, wenn über ihn wegen eines solchen Finanzvergehens eine Geldstrafe von mehr als 10 000 S oder neben einer Geldstrafe eine Freiheitsstrafe verhängt wurde, die Bestrafung noch nicht getilgt ist und nach der Eigenart der strafbaren Handlung sowie nach der Persönlichkeit des Bestraften die Begehung der gleichen oder einer ähnlichen Straftat bei Ausübung der Seeschiffahrt zu befürchten ist,
-  - c) ihren ordentlichen Wohnsitz in Österreich oder im Hoheitsgebiet einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum hat
+  - c) ihren Hauptwohnsitz in Österreich oder im Hoheitsgebiet einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum hat
   - d) zu mehr als 50 vH Eigentümer des Seeschiffes ist,
   - e) eine einschlägige Berufserfahrung auf dem Gebiet der Seeschiffahrt in der Dauer von mindestens acht Jahren, davon mindestens vier Jahre in leitender Stellung, nachweist;
 - 2. einer Personengesellschaft des Handelsrechtes, wenn mehr als 50 vH ihrer persönlich haftenden und zur Vertretung berechtigten Gesellschafter die Voraussetzungen gemäß Z 1 lit. a bis c erfüllen, die Mehrheit dieser Personen die Voraussetzungen der Z 1 lit. e erfüllt und die Gesellschaft ihren Sitz in Österreich oder im Hoheitsgebiet einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum hat sowie die Voraussetzung gemäß Z 1 lit. d erfüllt;
@@ -153,7 +153,7 @@ ein Seeschiff, das nach diesem Bundesgesetz zur Seeschiffahrt zugelassen ist;
 (8) Der Eigentümer eines österreichischen Seeschiffes ist im Falle des Erlöschens bzw. des Widerrufes der Zulassung verpflichtet, binnen sechs Wochen den Seebrief dem Bundesministerium für öffentliche Wirtschaft und Verkehr zurückzustellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12148841","since":"1994-01-01","amended_by":"BGBl. Nr. 692/1992"} -->
+<!-- {"label":"§ 11","id":"NOR12154590","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 **III. ABSCHNITT**
 **Sondervorschriften für Jachten**
@@ -161,7 +161,7 @@ ein Seeschiff, das nach diesem Bundesgesetz zur Seeschiffahrt zugelassen ist;
 § 11. (1) Auf Jachten sind nicht anzuwenden: § 3 Abs. 4, § 4 Abs. 1, § 7 Abs. 1 letzter Satz, § 8 Abs. 1 Z 1 lit. b, c und e, § 8 Abs. 2 Z 1 und Z 6 bis 9, § 8 Abs. 5 und 6, § 9 Abs. 1, § 10 Abs. 1 Z 5, § 10 Abs. 2 Z 3, 5, 7 und 8, § 10 Abs. 3 bis 5, §§ 16 bis 21, § 23, §§ 25 bis 33, § 34 Z 3 bis 5 sowie §§ 35 bis 44 dieses Bundesgesetzes.
 (2) Für die Zulassung von Jachten mit einer Länge von weniger als 24 m ist abweichend von den Bestimmungen der § 2 Z 10, § 4 Abs. 5, § 7 Abs. 1 und 3, § 8 Abs. 7 sowie § 10 Abs. 6 und 8 der Landeshauptmann zuständig, in dessen Bereich der Wohnsitz (Sitz) des Eigentümers der Jacht liegt; in Ermangelung eines Wohnsitzes ist der Landeshauptmann von Wien zuständig.
 (3) Ist gemäß Abs. 2 der Landeshauptmann für die Zulassung zuständig, so hat er dem Bundesministerium für öffentliche Wirtschaft und Verkehr Ausfertigungen der in den §§ 7 Abs. 1 und 10 Abs. 6 genannten Bescheide sowie des Seebriefes zu übersenden; dies gilt auch für Berichtigungen des Seebriefes gemäß § 4 Abs. 5.
-(4) Für die Zulassung von Jachten ist abweichend von § 8 Abs. 1 Z 2 und 3 ein Sitz in Österreich erforderlich; abweichend von § 8 Abs. 8 und § 11 Abs. 1 müssen Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ihren ordentlichen Wohnsitz in Österreich haben.
+(4) Für die Zulassung von Jachten ist abweichend von § 8 Abs. 1 Z 2 und 3 ein Sitz in Österreich erforderlich; abweichend von § 8 Abs. 8 und § 11 Abs. 1 müssen Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ihren Hauptwohnsitz in Österreich haben.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12148842","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
@@ -211,11 +211,11 @@ ein Seeschiff, das nach diesem Bundesgesetz zur Seeschiffahrt zugelassen ist;
 § 16. Der Reeder eines österreichischen Seeschiffes hat für dessen Ausrüstung, Bemannung und Verproviantierung zu sorgen. Er bestellt und enthebt den Kapitän. Unter Vorbehalt seiner gesetzlichen Befugnisse und Pflichten werden die Aufgaben des Kapitäns vom Reeder im Rahmen des Arbeitsvertrages bestimmt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12148847","since":"1994-01-01","amended_by":"BGBl. Nr. 692/1992"} -->
+<!-- {"label":"§ 17","id":"NOR12154591","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 **Betriebliche Maßnahmen**
 § 17. (1) Die Organisation zum Betrieb eines österreichischen Seeschiffes ist von einer Geschäftsstelle der Reederei in Österreich zu führen. Diese Geschäftsstelle hat alle betrieblichen Maßnahmen anzuordnen und zu überwachen; sie gilt als Abgabestelle im Sinne des § 4 des Zustellgesetzes, BGBl. Nr. 200/1982.
-(2) Die Reederei hat dem Bundesminister für öffentliche Wirtschaft und Verkehr einen bevollmächtigten Vertreter mit einem ordentlichen Wohnsitz in Österreich zu nennen, der als Vertreter im Sinne des § 10 AVG, des § 9 VStG bzw. als Zustellbevollmächtigter im Sinne des § 9 des Zustellgesetzes gilt. Jeder Wechsel des Bevollmächtigten ist bekanntzugeben; für den Fall der vorübergehenden Abwesenheit des Bevollmächtigten hat dieser für einen Vertreter zu sorgen.
+(2) Die Reederei hat dem Bundesminister für öffentliche Wirtschaft und Verkehr einen bevollmächtigten Vertreter mit einem Hauptwohnsitz in Österreich zu nennen, der als Vertreter im Sinne des § 10 AVG, des § 9 VStG bzw. als Zustellbevollmächtigter im Sinne des § 9 des Zustellgesetzes gilt. Jeder Wechsel des Bevollmächtigten ist bekanntzugeben; für den Fall der vorübergehenden Abwesenheit des Bevollmächtigten hat dieser für einen Vertreter zu sorgen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12148848","since":"1981-04-15"} -->
