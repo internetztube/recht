@@ -12,6 +12,11 @@ language_status: "official"
 
 # Kinder- und Jugendlichen-Beschäftigungsgesetz 1987
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12113234","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+§ 3. Jugendliche im Sinne dieses Bundesgesetzes sind Personen bis zur Vollendung des 18. Lebensjahres, die nicht als Kinder im Sinne des § 2 Abs. 1 gelten.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12103092","since":"1987-12-19"} -->
 
@@ -27,6 +32,51 @@ language_status: "official"
 **Beschränkung der Beschäftigung von Kindern**
 **(BGBl. Nr. 113/1962, Art. I Z 4)**
 § 5. Kinder dürfen, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, zu Arbeiten irgendwelcher Art nicht herangezogen werden.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12113235","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+Beschäftigung von Kindern, die das zwölfte Lebensjahr vollendet haben
+§5a. (1) Kinder, die das zwölfte Lebensjahr vollendet haben, dürfen außerhalb der für den Schulbesuch vorgesehenen Stunden beschäftigt werden
+- 1. mit Arbeiten in Betrieben, in denen ausschließlich Mitglieder der Familie des Betriebsinhabers beschäftigt sind, sofern es sich hiebei um Kinder handelt, die mit dem Betriebsinhaber bis zum dritten Grad verwandt sind oder zu ihm im Verhältnis eines Stief- oder Wahlkindes stehen sowie mit ihm im gemeinsamen Haushalt leben; Kinder, die mit dem Betriebsinhaber im dritten Grad verwandt sind, dürfen nur dann beschäftigt werden, wenn ihr gesetzlicher Vertreter mit der Beschäftigung einverstanden ist,
+- 2. mit Arbeiten in einem Privathaushalt,
+- 3. mit Botengängen, mit Handreichungen auf Sport- und Spielplätzen, mit dem Sammeln von Blumen, Kräutern, Pilzen und Früchten sowie mit den diesen Arbeiten im einzelnen jeweils gleichwertigen Tätigkeiten,
+sofern es sich hiebei um leichte und vereinzelte Arbeiten handelt und die unter Z3 angeführten Arbeiten weder in einem Betrieb gewerblicher Art geleistet werden noch ein Dienstverhältnis vorliegt.
+(2) Vereinzelte Arbeiten gelten dann nicht als leichte Arbeiten im Sinne des Abs.1, wenn bei deren Ausführung das dem Kind zumutbare Leistungsausmaß unter Berücksichtigung des durch das Alter und die persönliche Veranlagung bedingten unterschiedlichen Leistungsvermögens überschritten wird; dies wird beispielsweise und im Sinne von Durchschnittswerten der Fall sein, wenn Lasten ohne mechanische Hilfsmittel bewegt oder befördert werden, die mehr als ein Fünftel des Körpergewichtes des Kindes betragen.
+(3) Kinder dürfen mit vereinzelten leichten Arbeiten im Sinne des Abs.1 nur insoweit beschäftigt werden, als sie dadurch
+- 1. weder in ihrer körperlichen und geistigen Gesundheit und Entwicklung noch in ihrer Sittlichkeit gefährdet, keinen Unfallgefahren und keinen schädlichen Einwirkungen von Hitze, Kälte oder Nässe und im Falle des Abs.1 Z1 außerdem auch keinen schädlichen Einwirkungen von gesundheitsgefährlichen Stoffen oder Strahlen, von Staub, Gasen oder Dämpfen ausgesetzt,
+- 2. im Besuch der Schule und in der Möglichkeit, dem Schulunterricht mit Nutzen zu folgen, nicht behindert und in der Erfüllung ihrer religiösen Pflichten nicht beeinträchtigt werden sowie
+- 3. sowohl an Schultagen wie an schulfreien Tagen nicht mehr als zwei Stunden in Anspruch genommen sind, wobei die Gesamtzahl der dem Schulunterricht und den leichten Arbeiten gewidmeten Stunden keinesfalls mehr als sieben betragen darf; nach Schluß des Unterrichts und bei geteiltem Unterricht nach Schluß jedes Unterrichtsabschnittes ist ohne Anrechnung auf die für den Schulweg aufgewendete Zeit eine Stunde arbeitsfrei zu halten, es sei denn, daß es sich ausschließlich um eine Beschäftigung mit einem Botengang handelt.
+(4) Die Beschäftigung von Kindern mit vereinzelten leichten Arbeiten im Sinne des Abs.1 ist verboten
+- 1. an Sonntagen und gesetzlichen Feiertagen,
+- 2. in der Zeit zwischen 20 Uhr und acht Uhr, wobei auch der Zeitaufwand für den Weg zur und von der Arbeitsstätte nicht in diesen Zeitraum fallen darf.
+(5) Die Beschäftigung eines Kindes mit Arbeiten nach Abs.1 ist nur mit Zustimmung des gesetzlichen Vertreters des Kindes zulässig; dieser darf die Zustimmung nur erteilen, wenn er sich darüber vergewissert hat, daß gegen die Beschäftigung des Kindes weder vom gesundheitlichen noch vom schulischen Standpunkt aus Bedenken bestehen. Die Zustimmung des gesetzlichen Vertreters gilt als erteilt, wenn der das Kind Beschäftigende nach den gegebenen Umständen eindeutig annehmen muß, daß der gesetzliche Vertreter des Kindes über die Beschäftigung unterrichtet wurde und dieser zugestimmt hat.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12113236","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+**Verwendung und Beschäftigung von Kindern bei öffentlichen Schaustellungen**
+§ 6. (1) Der Landeshauptmann kann die Verwendung von Kindern bei Musikaufführungen, Theatervorstellungen und sonstigen Aufführungen sowie bei Foto-, Film-, Fernseh- und Tonaufnahmen bewilligen. Die Bewilligung darf nur erteilt werden, wenn
+- 1. ein besonderes Interesse der Kunst, der Wissenschaft oder des Unterrichts vorliegt oder es sich um Werbeaufnahmen handelt und
+- 2. die Beschaffenheit und Eigenart der betreffenden Beschäftigung es rechtfertigen.
+Die Verwendung von Kindern in Varietes, Kabaretts, Bars, Sexshops, Tanzlokalen, Diskotheken und ähnlichen Betrieben darf nicht bewilligt werden.
+(2) Der Landeshauptmann kann die Bezirksverwaltungsbehörden ermächtigen, die Bewilligung zur Verwendung von Kindern nach Abs. 1 zu erteilen, wenn es sich nicht um erwerbsmäßige Aufführungen handelt.
+(3) Der Landeshauptmann und im Falle des Abs. 2 die Bezirksverwaltungsbehörden haben vor Erteilung der Bewilligung das Einvernehmen mit den zuständigen Schulbehörden herzustellen, wenn es sich um schulpflichtige Kinder handelt. Handelt es sich um erwerbsmäßige Aufführungen, so hat der Landeshauptmann auch das nach dem Standort des Betriebes zuständige Arbeitsinspektorat zu hören.
+(4) Die Bewilligung darf nur erteilt werden, wenn der gesetzliche Vertreter des Kindes schriftlich zustimmt. Bei erwerbsmäßigen Aufführungen muß die körperliche Eignung des Kindes für die Beschäftigung amtsärztlich festgestellt sein. Im Falle der Beschäftigung bei Film- und Fernsehaufnahmen oder vergleichbaren Aufnahmen darf die Bewilligung nur erteilt werden, wenn das Gutachten eines Facharztes für Augenheilkunde bescheinigt, daß gegen eine solche Beschäftigung keine Bedenken bestehen.
+(5) Die Bewilligung kann für eine bestimmte Aufführung oder jeweils für einen begrenzten Zeitraum erteilt werden. Handelt es sich um erwerbsmäßige Aufführungen, so sind in den Bewilligungsbescheid Bestimmungen über Dauer und Lage der Arbeitszeit und der Ruhepausen und über etwaige Sonn- und Feiertagsarbeit aufzunehmen. Diese Bedingungen hat das zuständige Arbeitsinspektorat dem Landeshauptmann in der gutächtlichen Äußerung (Abs. 3) bekanntzugeben.
+(6) Der Landeshauptmann hat Abschriften seiner Bewilligungsbescheide der nach dem Beschäftigungsort des Kindes zuständigen Bezirksverwaltungsbehörde zu übermitteln. Bei erwerbsmäßigen Aufführungen hat der Landeshauptmann eine weitere Bescheidabschrift dem örtlich zuständigen Arbeitsinspektorat zu übermitteln.
+(7) Die Verwendung von Kindern bei Musikaufführungen, Theatervorstellungen und sonstigen Aufführungen, die von der Schule oder einer Schulbehörde veranstaltet werden, bedarf der Bewilligung im Sinne der Abs. 1 bis 6 nicht. In diesen Fällen ist die schriftliche Zustimmung des gesetzlichen Vertreters des Kindes erforderlich.
+(8) Gegen Bescheide des Landeshauptmannes auf Grund des § 6 ist eine Berufung nicht zulässig.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12113237","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+§7. (1) Kinder dürfen nur insoweit verwendet werden, als sie dadurch in ihrer Gesundheit, in ihrer körperlichen und geistigen Entwicklung oder in der Sittlichkeit nicht gefährdet, im Besuch der Schule und in der Möglichkeit, dem Schulunterricht mit Nutzen zu folgen, nicht behindert und in der Erfüllung ihrer religiösen Pflichten nicht beeinträchtigt werden.
+(2) Für die Beschäftigung von Kindern nach §6 gelten folgende weitere Beschränkungen:
+- 1. Kinder dürfen nur in der Zeit zwischen acht und 23 Uhr und nicht vor dem Vormittagsunterricht beschäftigt werden; in diesen Grenzen muß auch die für den Weg zur und von der Arbeitsstätte aufzuwendende Zeit liegen.
+- 2. Nach dem Vormittagsunterricht ist eine mindestens zweistündige, nach dem Nachmittagsunterricht eine mindestens einstündige ununterbrochene arbeitsfreie Zeit zu gewähren; in diese Freizeiten sind die Zeiten, die zur Zurücklegung des Weges zur und von der Schule erforderlich sind, nicht einzurechnen.
+- 3. Die Beschäftigung von Kindern während der Schulferien ist nach Maßgabe des §6 zulässig, wenn durch die Bewilligung sichergestellt ist, daß die Kinder höchstens während eines Drittels der Schulferien und nur im unbedingt erforderlichen Ausmaß beschäftigt werden, die Aufführungen oder Foto-, Film-, Fernseh- und Tonaufnahmen von besonderem kulturellem oder volksbildnerischem Wert sind und nicht außerhalb der Schulferien durchgeführt werden können. Im Falle von Auslandstourneen kann in begründeten Fällen von der Beschränkung der Beschäftigung auf ein Drittel der Schulferien abgesehen werden.
+- 4. Die Bewilligung darf nur erteilt werden, wenn der Veranstalter einen guten Leumund aufweist und von der Gemeinde, in der die Aufführung oder Filmaufnahme stattfindet, eine Unbedenklichkeitserklärung vorliegt. Eine Abschrift des Bewilligungsbescheides ist dem örtlich zuständigen Arbeitsinspektorat zu übermitteln.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12103097","since":"1987-12-19"} -->
@@ -53,12 +103,78 @@ language_status: "official"
 (2) Werden Jugendliche von mehreren Dienstgebern beschäftigt, so darf die Gesamtdauer der einzelnen Beschäftigungen zusammengerechnet die in den folgenden Bestimmungen vorgesehene Höchstgrenze der Arbeitszeit nicht überschreiten.
 (3) Im Falle des Abs. 2 ist der Jugendliche verpflichtet, jedem seiner Dienstgeber mitzuteilen, in welchem Ausmaß er jeweils in den einzelnen Betrieben beschäftigt ist.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12113238","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+§ 11. (1) Die tägliche Arbeitszeit der Jugendlichen darf acht Stunden, ihre Wochenarbeitszeit 40 Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
+(2) Die nach Abs. 1 zulässige Wochenarbeitszeit kann zur Erreichung einer längeren Freizeit, die mit der Wochenfreizeit zusammenhängen muß, abweichend von der nach Abs. 1 zulässigen täglichen Arbeitszeit verteilt werden. Der Kollektivvertrag kann zulassen, daß die nach Abs. 1 zulässige Wochenarbeitszeit auf die Werktage abweichend von der nach Abs. 1 zulässigen täglichen Arbeitszeit aufgeteilt wird.
+(2a) Die Arbeitszeit kann in den einzelnen Wochen eines mehrwöchigen Durchrechnungszeitraumes ausgedehnt werden, wenn innerhalb dieses Durchrechnungszeitraumes die Wochenarbeitszeit im Durchschnitt 40 Stunden nicht übersteigt und
+- 1. der Kollektivvertrag dies zuläßt,
+- 2. für vergleichbare erwachsene Arbeitnehmer des Betriebes eine solche Arbeitszeiteinteilung besteht und
+- 3. eine abweichende Arbeitszeiteinteilung für Jugendliche dem Arbeitgeber nicht zugemutet werden kann.
+(2b) Fällt in Verbindung mit Feiertagen die Arbeitszeit an Werktagen aus, um den Jugendlichen eine längere zusammenhängende Freizeit zu ermöglichen, so kann die ausfallende Normalarbeitszeit auf die übrigen Werktage von höchstens sieben, die Ausfallstage einschließenden Wochen verteilt werden. Der Einarbeitungszeitraum kann durch Betriebsvereinbarung auf höchstens 13 Wochen verlängert werden.
+(3) Bei einer Verteilung der Arbeitszeit nach Abs. 2 bis 2b darf die Tagesarbeitszeit neun Stunden und die Arbeitszeit in den einzelnen Wochen des Durchrechnungs- bzw. Einarbeitungszeitraumes 45 Stunden nicht überschreiten.
+(4) Den Jugendlichen ist die zur Erfüllung der gesetzlichen Berufsschulpflicht erforderliche Zeit freizugeben. Für die Unterrichtszeit ist der Lohn (Lehrlingsentschädigung) weiterzuzahlen.
+(5) Die Unterrichtszeit in der Berufsschule, zu deren Besuch der Jugendliche gesetzlich verpflichtet ist, ist auf die Dauer der wöchentlichen Arbeitszeit anzurechnen.
+(6) In die Unterrichtszeit im Sinne der Abs. 4 und 5 sind einzurechnen:
+- 1. die Pausen in der Berufsschule, mit Ausnahme der Mittagspause;
+- 2. der Besuch von Freigegenständen und unverbindlichen Übungen im Ausmaß von höchstens zwei Unterrichtsstunden, Förderunterricht und Schulveranstaltungen in der Berufsschule im Sinne der §§ 12 und 13 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986;
+- 3. an ganzjährigen und saisonmäßigen Berufsschulen einzelne an einem Schultag entfallene Unterrichtsstunden oder an lehrgangsmäßigen Berufsschulen der bis zu zwei aufeinanderfolgenden Werktagen entfallene Unterricht, wenn es in jedem dieser Fälle wegen des Verhältnisses zwischen der im Betrieb zu verbringenden Zeit und der Wegzeit nicht zumutbar ist, daß der Jugendliche während dieser unterrichtsfreien Zeit den Betrieb aufsucht;
+- 4. Förderkurse im Sinne des Art. II § 2 der 5. Schulorganisationsgesetz-Novelle, BGBl. Nr. 323/1975.
+(7) Beträgt die Unterrichtszeit an einem Schultag mindestens acht Stunden, so ist eine Beschäftigung im Betrieb nicht mehr zulässig. Beträgt die Unterrichtszeit weniger als acht Stunden, so ist eine Beschäftigung nur insoweit zulässig, als die Unterrichtszeit, die notwendige Wegzeit zwischen Betrieb und Schule und die im Betrieb zu verbringende Zeit die gesetzliche Arbeitszeit nicht überschreitet.
+(8) Besucht ein Jugendlicher eine lehrgangsmäßige oder saisonmäßige Berufsschule, darf er während des tatsächlichen Besuchs des Lehrganges bzw. der saisonmäßigen Berufsschule nicht im Betrieb beschäftigt werden.
+(9) Die Lenkzeit Jugendlicher, die auf Grund des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, zu Berufskraftfahrern ausgebildet werden, darf vier Stunden täglich und 20 Stunden wöchentlich nicht überschreiten. Fahrten, die im Rahmen der Berufsausbildung in einer Fahrschule absolviert werden, sind in die Lenkzeit einzurechnen.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR12113240","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+§ 11a. Den Schülervertretern (§ 59 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986) und den Mitgliedern der Landes- und Bundesschülervertretung (§§ 6 und 21 des Schülervertretungengesetzes, BGBl. Nr. 284/1990) ist während der Unterrichtszeit die zur Erfüllung ihrer gesetzlichen Obliegenheiten, darüber hinaus die für die in die Arbeitszeit fallende Teilnahme an Landes- und Bundesschülervertretungssitzungen erforderliche Freizeit unter Fortzahlung des Entgelts zu gewähren.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12113239","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+§ 12. (1) Werden Jugendliche zu Vor- und Abschlußarbeiten herangezogen, so ist die auf diese Arbeiten entfallende Zeit grundsätzlich durch frühere Beendigung, beziehungsweise späteren Beginn der eigentlichen Betriebsarbeit entsprechend auszugleichen; der Ausgleich ist tunlichst in der gleichen, spätestens jedoch in der folgenden Kalenderwoche durchzuführen.
+(2) Wenn zwingende betriebliche Gründe es erfordern, darf zwecks Durchführung von Vor- und Abschlußarbeiten die nach § 11 zulässige Dauer der Arbeitszeit für Jugendliche über 16 Jahre um eine halbe Stunde täglich in folgenden Fällen ausgedehnt werden:
+- 1. bei Arbeiten zur Reinigung und Instandhaltung, soweit sich diese Arbeiten während des regelmäßigen Betriebes nicht ohne Unterbrechung oder erhebliche Störung ausführen lassen;
+- 2. bei Arbeiten, von denen die Wiederaufnahme oder Aufrechterhaltung des vollen Betriebes arbeitstechnisch abhängt;
+- 3. bei Arbeiten zur abschließenden Kundenbedienung einschließlich der damit zusammenhängenden notwendigen Aufräumungsarbeiten.
+(3) Die Dauer der Mehrarbeitsleistungen nach Abs. 2 darf insgesamt drei Stunden in der Woche nicht überschreiten. Die sich aus Abs. 2 und § 11 ergebende tägliche Arbeitszeit darf keinesfalls neuneinhalb Stunden überschreiten.
+(4) Das Arbeitsinspektorat bestimmt in Zweifelsfällen, welche Arbeiten als Vor- und Abschlußarbeiten gelten und ob die Voraussetzungen des Abs. 2 vorliegen. Der Berufung gegen den Bescheid des Arbeitsinspektorates kommt keine aufschiebende Wirkung zu.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12113241","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+§ 13. (1) Für Personen unter 15 Jahren, die im Rahmen eines Ferialpraktikums oder eines Pflichtpraktikums beschäftigt werden (§ 2 Abs. 1a Z 2 und 3), gelten die §§ 11 und 12 mit folgenden Abweichungen.
+(2) Während unterrichtsfreier Zeiten von mindestens einer Woche darf die tägliche Arbeitszeit sieben Stunden und die Wochenarbeitszeit 35 Stunden nicht überschreiten. In dieser Zeit sind eine abweichende Verteilung der Arbeitszeit (§ 11 Abs. 2 bis 3) und eine Arbeitszeitverlängerung durch Vor- und Abschlußarbeiten (§ 12 Abs. 2 und 3) nicht zulässig.
+(3) Beträgt die Unterrichtszeit an einem Schultag mindestens sieben Stunden oder in einer Schulwoche mindestens 35 Stunden, so ist eine Beschäftigung im Betrieb nicht mehr zulässig. Beträgt die Unterrichtszeit weniger als sieben Stunden, so ist eine Beschäftigung nur im folgenden Ausmaß zulässig:
+- 1. Die Unterrichtszeit, die notwendige Wegzeit zwischen Betrieb und Schule und die im Betrieb zu verbringende Zeit darf sieben Stunden nicht überschreiten.
+- 2. Die im Betrieb zu verbringende Zeit darf zwei Stunden nicht überschreiten.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12103104","since":"1987-12-19"} -->
 
 § 14. (1) Als Überstunde gilt jede Arbeitsleistung, die über die nach § 11 Abs. 1 und 3 festgelegte Wochenarbeitszeit hinausgeht.
 (2) Für Überstunden gebührt den Jugendlichen ein Zuschlag. Er beträgt 50 vH des auf die Zeit der Überstundenleistung entfallenden Normallohnes (Lehrlingsentschädigung).
 (BGBl. Nr. 229/1982, Art. I Z 6)
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12113242","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+**Ruhepausen und Ruhezeiten**
+§ 15. (1) Beträgt die Gesamtdauer der Tagesarbeitszeit mehr als viereinhalb Stunden, so ist die Arbeitszeit durch eine Ruhepause von mindestens einer halben Stunde zu unterbrechen.
+(2) Die Ruhepause ist spätestens nach sechs Stunden zu gewähren.
+(3) Das Arbeitsinspektorat kann für Betriebe oder Betriebsteile oder für bestimmte Arbeiten über Abs. 1 hinausgehende Ruhepausen anordnen, wenn die Schwere der Arbeit oder der sonstige Einfluß der Arbeit auf die Gesundheit der Jugendlichen dies erfordert.
+(4) Während der Ruhepausen darf den Jugendlichen keinerlei Arbeit gestattet werden, sie dürfen auch nicht zur Arbeitsbereitschaft verpflichtet werden. Für den Aufenthalt während der Ruhepausen sind nach Möglichkeit besondere Aufenthaltsräume oder freie Plätze bereitzustellen. Der Aufenthalt in den Arbeitsräumen darf nur gestattet werden, wenn dadurch die notwendige Erholung nicht beeinträchtigt wird.
+(5) Jugendlichen, die zu Berufskraftfahrern ausgebildet werden, muß bei Lehrfahrten nach einer ununterbrochenen Lenkzeit (§ 11 Abs. 9) von höchstens zwei Stunden eine Lenkpause von einer halben Stunde gewährt werden.
+(6) Die Lenkpause (Abs. 5) ist auf die Arbeitszeit anzurechnen. Fällt die Lenkpause mit der für den Jugendlichen geltenden Mittagspause zusammen, so ist sie nicht zusätzlich zu gewähren.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12113243","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+§ 16. (1) Nach Beendigung der täglichen Arbeitszeit ist
+- 1. Personen unter 15 Jahren (§ 2 Abs. 1a) eine ununterbrochene Ruhezeit von mindestens 14 Stunden zu gewähren;
+- 2. den Jugendlichen eine ununterbrochene Ruhezeit von mindestens zwölf Stunden zu gewähren.
+(2) Diese Ruhezeit ist innerhalb von 24 Stunden nach Arbeitsbeginn zu gewähren. Für die Beschäftigung von Jugendlichen (Abs. 1 Z 2) im Gastgewerbe ist Satz 1 nicht anzuwenden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12103108","since":"1992-05-01","amended_by":"BGBl. Nr. 175/1992"} -->
@@ -69,6 +185,28 @@ language_status: "official"
 (3) In den Fällen des Abs. 2 muß jeder zweite Sonntag arbeitsfrei bleiben.
 (3a) Durch Kollektivvertrag kann für das Gastgewerbe abweichend von Abs. 3 die Beschäftigung Jugendlicher an aufeinanderfolgenden Sonntagen innerhalb eines vom Kollektivvertrag festzulegenden Zeitraumes von höchstens 23 Wochen pro Kalenderjahr zugelassen werden. Innerhalb eines Kalenderjahres dürfen die Jugendlichen jedoch höchstens an 23 Sonntagen beschäftigt werden. In diese Zahl ist die Hälfte der Sonntage einzurechnen, die in die Zeit des Besuchs einer lehrgangs- oder saisonmäßigen Berufsschule fallen.
 (4) In Betrieben, auf die das Feiertagsruhegesetz Anwendung findet, gilt für die Bezahlung der Feiertage und der an Feiertagen geleisteten Arbeit, soweit sie nach diesem Bundesgesetz oder den hiezu erlassenen Durchführungsvorschriften zugelassen ist, das Feiertagsruhegesetz.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR12113246","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+**Sonderregelungen für Verkaufsstellen**
+§19a. (1) Abweichend von §19 Abs.1 dürfen Jugendliche am Samstag nach 13 Uhr in Verkaufsstellen im Sinne des §1 Abs.1 bis 3 des Öffnungszeitengesetzes1991, BGBl. Nr.50/1992, beschäftigt werden, soweit die jeweils geltenden Öffnungszeitenvorschriften ein Offenhalten dieser Verkaufsstellen vorsehen.
+(2) Wird ein Jugendlicher gemäß Abs.1 an einem Samstag nach 13 Uhr beschäftigt, hat der folgende Samstag zur Gänze arbeitsfrei zu bleiben, soweit die Abs.3 bis 5 nicht anderes bestimmen.
+(3) Ein Jugendlicher darf am folgenden Samstag beschäftigt werden, wenn er nach 13 Uhr beschäftigt wurde mit
+- 1. Verkaufstätigkeiten an den letzten vier Samstagen vor dem 24.Dezember,
+- 2. der Kundenbedienung nach §12 Abs.2 Z3 bis 15 Uhr,
+- 3. Abschlußarbeiten gemäß §12 Abs.2 Z1 und 2 bis 15 Uhr.
+(4) Die Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, die schriftliche Einzelvereinbarung mit Zustimmung der Erziehungsberechtigten, kann zulassen, daß innerhalb eines Zeitraumes von vier Wochen die Beschäftigung an zwei Samstagen zulässig ist. In diesem Fall haben die übrigen Samstage dieses Zeitraumes arbeitsfrei zu bleiben.
+(5) Der Kollektivvertrag kann weitere Abweichungen zulassen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12113247","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+**Ausnahmen**
+§ 20. (1) Bei vorübergehenden Arbeiten, die bei Notstand sofort vorgenommen werden müssen und für die keine erwachsenen Arbeitnehmer zur Verfügung stehen, findet für Jugendliche über 16 Jahre die Bestimmung des § 17 keine Anwendung. In diesen Fällen können für Jugendliche über 16 Jahre
+- 1. die Grenzen der regelmäßigen Arbeitszeit gemäß § 11 überschritten werden. Innerhalb von drei Wochen hat ein entsprechender Ausgleich zu erfolgen;
+- 2. Ruhepausen (§ 15) und Ruhezeiten (§ 16) verkürzt werden. Innerhalb von drei Wochen ist eine Ruhezeit entsprechend zu verlängern.
+(2) Der Dienstgeber hat die Vornahme solcher Arbeiten dem Arbeitsinspektorat unverzüglich anzuzeigen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12103111","since":"1987-12-19"} -->
@@ -93,6 +231,13 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 § 22. (1) Körperliche Züchtigung oder erhebliche wörtliche Beleidigung sind verboten.
 (2) Disziplinarmaßnahmen dürfen über Jugendliche nur verhängt werden, wenn dies in einem Kollektivvertrag oder in einer Betriebsvereinbarung im Sinne des § 97 Abs. 1 Z 24 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, vorgesehen ist. Geldstrafen dürfen als Disziplinarmaßnahmen nicht verhängt werden.
 (BGBl. Nr. 229/1982, Art. I Z 13)
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12113249","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+§ 24. (1) Jugendliche sind vor der Arbeitsaufnahme unter Verantwortung des Dienstgebers über die im Betrieb bestehenden Gefahren und über die zur Abwendung dieser Gefahren getroffenen Maßnahmen sowie Einrichtungen und deren Benützung zu unterweisen. Bei Personen unter 15 Jahren (§ 2 Abs. 1a) sind auch die gesetzlichen Vertreter zu unterrichten.
+(2) Jugendliche sind unter Verantwortung des Dienstgebers vor der erstmaligen Verwendung an Maschinen, zu Arbeiten mit Gasen, Chemikalien oder mit sonstigen gesundheitsschädlichen Arbeitsstoffen oder zu Arbeiten an gefährlichen Arbeitsstellen über das bei Verrichtung solcher Arbeiten notwendige Verhalten sowie über die bestehenden Schutzvorkehrungen und deren Handhabung zu unterweisen.
+(3) Die Unterweisungen nach Abs. 1 und 2, denen ein Mitglied des Betriebsrates (Jugendvertrauensrates) beizuziehen ist, sind in nach den Verhältnissen des Betriebes entsprechend angemessenen Zeiträumen, mindestens jedoch in jährlichen Abständen zu wiederholen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12103117","since":"1987-12-19"} -->
@@ -131,6 +276,12 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 (2) Die Anzeige gemäß Abs.1 hat spätestens zwei Wochen vor Beginn der Beschäftigung Jugendlicher gemäß §18 Abs.3a zu erfolgen.
 (3) Das Arbeitsinspektorat hat Anzeigen gemäß Abs.1 auf Verlangen den gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer zugänglich zu machen.
 
+## § 27b
+<!-- {"label":"§ 27b","id":"NOR12113251","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+**Gebührenfreiheit**
+§ 27b. Anzeigen gemäß § 20 Abs. 2 und § 27a sind von Stempel- und Rechtsgebühren des Bundes befreit.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12103121","since":"1987-12-19"} -->
 
@@ -138,6 +289,12 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 **Anhörung der Jugendschutzstellen**
 § 28. Die Arbeitsinspektorate sowie die Landeshauptmänner und die Bezirksverwaltungsbehörden haben vor Bewilligung von Ausnahmen und vor Erlassung von Verfügungen nach diesem Bundesgesetz die Jugendschutzstelle der zuständigen Arbeiterkammer und der zuständigen gesetzlichen Interessenvertretung der Dienstgeber zu hören.
 (BGBl. Nr. 229/1982, Art. I Z 19)
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12113252","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+**Behördenzuständigkeit**
+§ 29. Die Aufgaben und Befugnisse, die nach diesem Bundesgesetz den Arbeitsinspektoraten zukommen, haben in Betrieben, die vom Wirkungsbereich der Arbeitsinspektion nach dem Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27, ausgenommen sind, die zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden auszuüben.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12103125","since":"1987-12-19"} -->
@@ -148,200 +305,87 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 (BGBl. Nr. 81/1983, Art. IV)
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12112094","since":"1996-07-01","amended_by":"BGBl. Nr. 410/1996"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12113232","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
 **ARTIKEL I**
 **Abschnitt 1**
 **Geltungsbereich**
-§1. (1) Dieses Bundesgesetz gilt für die Beschäftigung von Kindern mit Arbeiten jeder Art und von Jugendlichen, die in einem Dienstverhältnis, einem Lehr- oder sonstigen Ausbildungsverhältnis stehen.
+§1. (1) Dieses Bundesgesetz gilt für die Beschäftigung von
+- 1. Kindern mit Arbeiten jeder Art und
+- 2. Jugendlichen bis zur Vollendung des 18. Lebensjahres, die in einem Dienstverhältnis, einem Lehr- oder sonstigen Ausbildungsverhältnis stehen.
+(1a) Abweichend von Abs.1 Z2 gelten für Lehrlinge, die das 18. Lebensjahr vollendet haben,
+- 1. §14 Abs.2 mit der Maßgabe, daß für die Berechnung des Grundlohnes und des Überstundenzuschlages der niedrigste im Betrieb vereinbarte Facharbeiterlohn bzw. Angestelltengehalt heranzuziehen ist;
+- 2. §11 Abs.4, 5, 6 Z1 und 3, Abs.7 und 8, §21 und §25 Abs.1 und 2 sinngemäß.
 (2) Dieses Bundesgesetz ist, unbeschadet des Abs.3 Z1, nicht anzuwenden auf vereinzelte, geringfügige, aus Gefälligkeit erwiesene leichte Hilfeleistungen von Kindern, sofern eine solche Hilfeleistung nur von kurzer Dauer ist, ihrer Art nach nicht einer Dienstleistung von Dienstnehmern, Lehrlingen oder Heimarbeitern entspricht, die Kinder hiebei keinen Unfallgefahren ausgesetzt und weder in ihrer körperlichen und geistigen Gesundheit und Entwicklung noch in ihrer Sittlichkeit gefährdet sind.
 (3) Dieses Bundesgesetz ist nicht anzuwenden auf die Beschäftigung von
 - 1. Kindern und Jugendlichen, für die das Landarbeitsgesetz1984, BGBl. Nr.287, gilt;
-(Art.VI Abs.1 der Kundmachung)
 - 2. Jugendlichen in privaten Haushalten.
 (4) Auf die Beschäftigung von Jugendlichen, für die das Bäckereiarbeiter/innengesetz1996 (BäckAG1996), BGBl. Nr.410/1996, gilt, sind die §§11 Abs.1 bis 3, 15, 17 Abs.2 und 27 Abs.2 nicht anzuwenden.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12103090","since":"1987-12-19"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12113233","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
 **Begriffsbestimmungen**
-§2. (1) Unter Kindern im Sinne dieses Bundesgesetzes sind Minderjährige zu verstehen, die
-- 1. die allgemeine Schulpflicht noch nicht beendet haben;
-- 2. der allgemeinen Schulpflicht nicht unterliegen oder von ihr befreit sind, bis zum 1.Juli des Kalenderjahres, in dem sie das 15. Lebensjahr vollenden.
-(BGBl. Nr.331/1973, Art.I Z1)
+§2. (1) Kinder im Sinne dieses Bundesgesetzes sind Minderjährige
+- 1. bis zur Vollendung des 15. Lebensjahres oder
+- 2. bis zur späteren Beendigung der Schulpflicht.
+(1a) Für Minderjährige (Abs.1 Z1), die die Schulpflicht vollendet haben und
+- 1. in einem Lehrverhältnis oder
+- 2. im Rahmen eines Ferialpraktikums (§20 Abs.4 des Schulunterrichtsgesetzes, BGBl. Nr.472/1986) oder
+- 3. im Rahmen eines Pflichtpraktikums nach dem Schulorganisationsgesetz, BGBl. Nr.242/1962,
+beschäftigt werden, gelten die Bestimmungen der Abschnitte 3 bis 5 für Jugendliche.
 (2) Als eigene Kinder im Sinne dieses Bundesgesetzes gelten Kinder (Abs.1), die mit jenem, der sie beschäftigt, im gemeinsamen Haushalt leben und mit ihm bis zum dritten Grad verwandt oder verschwägert sind oder zu ihm im Verhältnis von Stiefkindern oder Wahlkindern stehen. Alle übrigen Kinder gelten als fremde Kinder.
 
-## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12103091","since":"1987-12-19"} -->
-
-§3. Jugendliche im Sinne dieses Bundesgesetzes sind Personen, die nicht als Kinder im Sinne des §2 Abs.1 gelten,
-- 1. bis zur Vollendung des 18. Lebensjahres oder
-- 2. bis zur Beendigung eines Lehr- oder sonstigen mindestens einjährigen Ausbildungsverhältnisses, längstens jedoch bis zur Vollendung des 19. Lebensjahres.
-(BGBl. Nr.229/1982, Art.I Z2)
-
-## Art. 1 § 5a
-<!-- {"label":"Art. 1 § 5a","id":"NOR12103094","since":"1987-12-19"} -->
-
-Beschäftigung von Kindern, die das zwölfte Lebensjahr vollendet haben
-§5a. (1) Kinder, die das zwölfte Lebensjahr vollendet haben, dürfen außerhalb der für den Schulbesuch vorgesehenen Stunden beschäftigt werden
-- 1. mit Arbeiten in Betrieben, in denen ausschließlich Mitglieder der Familie des Betriebsinhabers beschäftigt sind, sofern es sich hiebei um Kinder handelt, die mit dem Betriebsinhaber bis zum dritten Grad verwandt sind oder zu ihm im Verhältnis eines Stief- oder Wahlkindes stehen sowie mit ihm im gemeinsamen Haushalt leben; Kinder, die mit dem Betriebsinhaber im dritten Grad verwandt sind, dürfen nur dann beschäftigt werden, wenn ihr gesetzlicher Vertreter mit der Beschäftigung einverstanden ist,
-- 2. mit Arbeiten im Haushalt,
-- 3. mit Botengängen,
-mit Handreichungen auf Sport- und Spielplätzen, mit dem Sammeln von Blumen, Kräutern,
-Pilzen und Früchten, sowie
-mit den diesen Arbeiten im einzelnen
-jeweils gleichwertigen Tätigkeiten,
-sofern es sich hiebei um leichte und vereinzelte Arbeiten handelt und die unter Z3 angeführten Arbeiten nicht in einem Gewerbebetrieb zu leisten sind.
-(2) Vereinzelte Arbeiten gelten dann nicht als leichte Arbeiten im Sinne des Abs.1, wenn bei deren Ausführung das dem Kind zumutbare Leistungsausmaß unter Berücksichtigung des durch das Alter und die persönliche Veranlagung bedingten unterschiedlichen Leistungsvermögens überschritten wird; dies wird beispielsweise und im Sinne von Durchschnittswerten der Fall sein, wenn Lasten ohne mechanische Hilfsmittel bewegt oder befördert werden, die mehr als ein Fünftel des Körpergewichtes des Kindes betragen.
-(3) Kinder dürfen mit vereinzelten leichten Arbeiten im Sinne des Abs.1 nur insoweit beschäftigt werden, als sie dadurch
-- 1. weder in ihrer körperlichen und geistigen Gesundheit und Entwicklung noch in ihrer Sittlichkeit gefährdet, keinen Unfallgefahren und keinen schädlichen Einwirkungen von Hitze, Kälte oder Nässe und im Falle des Abs.1 Z1 außerdem auch keinen schädlichen Einwirkungen von gesundheitsgefährlichen Stoffen oder Strahlen, von Staub, Gasen oder Dämpfen ausgesetzt,
-- 2. im Besuch der Schule und in der Möglichkeit, dem Schulunterricht mit Nutzen zu folgen, nicht behindert und in der Erfüllung ihrer religiösen Pflichten nicht beeinträchtigt werden sowie
-- 3. sowohl an Schultagen wie an schulfreien Tagen nicht mehr als zwei Stunden in Anspruch genommen sind, wobei die Gesamtzahl der dem Schulunterricht und den leichten Arbeiten gewidmeten Stunden keinesfalls mehr als sieben betragen darf; nach Schluß des Unterrichts und bei geteiltem Unterricht nach Schluß jedes Unterrichtsabschnittes ist ohne Anrechnung auf die für den Schulweg aufgewendete Zeit eine Stunde arbeitsfrei zu halten, es sei denn, daß es sich ausschließlich um eine Beschäftigung mit einem Botengang handelt.
-(4) Die Beschäftigung von Kindern mit vereinzelten leichten Arbeiten im Sinne des Abs.1 ist verboten
-- 1. an Sonntagen und gesetzlichen Feiertagen,
-- 2. in der Zeit zwischen 20 Uhr und acht Uhr, wobei auch der Zeitaufwand für den Weg zur und von der Arbeitsstätte nicht in diesen Zeitraum fallen darf.
-(5) Die Beschäftigung eines Kindes mit Arbeiten nach Abs.1 ist nur mit Zustimmung des gesetzlichen Vertreters des Kindes zulässig; dieser darf die Zustimmung nur erteilen, wenn er sich darüber vergewissert hat, daß gegen die Beschäftigung des Kindes weder vom gesundheitlichen noch vom schulischen Standpunkt aus Bedenken bestehen. Die Zustimmung des gesetzlichen Vertreters gilt als erteilt, wenn der das Kind Beschäftigende nach den gegebenen Umständen eindeutig annehmen muß, daß der gesetzliche Vertreter des Kindes über die Beschäftigung unterrichtet wurde und dieser zugestimmt hat.
-(BGBl. Nr.113/1962, Art.I Z4)
-
-## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR12107140","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
-
-**Verwendung und Beschäftigung von Kindern bei öffentlichen**
-**Schaustellungen**
-§6. (1) Der Landeshauptmann kann die Verwendung von Kindern bei Musikaufführungen, Theatervorstellungen und sonstigen Aufführungen sowie bei Filmaufnahmen bewilligen. Die Bewilligung darf nur erteilt werden, wenn ein besonderes Interesse der Kunst, der Wissenschaft oder des Unterrichtes vorliegt und die Beschaffenheit und Eigenart der betreffenden Beschäftigung es rechtfertigen. Die Verwendung von Kindern in Varietes, Kabaretts, Bars, Sexshops, Tanzlokalen, Diskotheken und ähnlichen Betrieben sowie bei Zirkusdarbietungen darf nicht bewilligt werden.
-(2) Der Landeshauptmann kann die Bezirksverwaltungsbehörden ermächtigen, die Bewilligung zur Verwendung von Kindern nach Abs.1 zu erteilen, wenn es sich nicht um erwerbsmäßige Aufführungen handelt.
-(3) Der Landeshauptmann und im Falle des Abs.2 die Bezirksverwaltungsbehörden haben vor Erteilung der Bewilligung das Einvernehmen mit den zuständigen Schulbehörden herzustellen, wenn es sich um schulpflichtige Kinder handelt. Handelt es sich um erwerbsmäßige Aufführungen, so hat der Landeshauptmann auch das nach dem Standort des Betriebes zuständige Arbeitsinspektorat zu hören.
-(4) Die Bewilligung darf nur erteilt werden, wenn der gesetzliche Vertreter des Kindes schriftlich zustimmt. Bei erwerbsmäßigen Aufführungen muß die körperliche Eignung des Kindes für die Beschäftigung amtsärztlich festgestellt sein. Im Falle der Beschäftigung bei Film- und Fernsehaufnahmen oder vergleichbaren Aufnahmen darf die Bewilligung nur erteilt werden, wenn das Gutachten eines Facharztes für Augenheilkunde bescheinigt, daß gegen eine solche Beschäftigung keine Bedenken bestehen.
-(5) Die Bewilligung kann für eine bestimmte Aufführung oder jeweils für einen begrenzten Zeitraum erteilt werden. Handelt es sich um erwerbsmäßige Aufführungen, so sind in den Bewilligungsbescheid Bestimmungen über Dauer und Lage der Arbeitszeit und der Ruhepausen und über etwaige Sonn- und Feiertagsarbeit aufzunehmen. Diese Bedingungen hat das zuständige Arbeitsinspektorat dem Landeshauptmann in der gutächtlichen Äußerung (Abs.3) bekanntzugeben.
-(6) Der Landeshauptmann hat Abschriften seiner Bewilligungsbescheide der nach dem Beschäftigungsort des Kindes zuständigen Bezirksverwaltungsbehörde zu übermitteln. Bei erwerbsmäßigen Aufführungen hat der Landeshauptmann eine weitere Bescheidabschrift dem örtlich zuständigen Arbeitsinspektorat zu übermitteln.
-(7) Die Verwendung von Kindern bei Musikaufführungen, Theatervorstellungen und sonstigen Aufführungen, die von der Schule oder einer Schulbehörde veranstaltet werden, bedarf der Bewilligung im Sinne der Abs.1 bis 6 nicht. In diesen Fällen ist die schriftliche Zustimmung des gesetzlichen Vertreters des Kindes erforderlich.
-(8) Gegen Bescheide des Landeshauptmannes auf Grund des §6 ist eine Berufung nicht zulässig.
-
-## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12103096","since":"1987-12-19"} -->
-
-§7. (1) Kinder dürfen nur insoweit verwendet werden, als sie dadurch in ihrer Gesundheit, in ihrer körperlichen und geistigen Entwicklung oder in der Sittlichkeit nicht gefährdet, im Besuch der Schule und in der Möglichkeit, dem Schulunterricht mit Nutzen zu folgen, nicht behindert und in der Erfüllung ihrer religiösen Pflichten nicht beeinträchtigt werden.
-(2) Für die Beschäftigung von Kindern nach §6 gelten folgende weitere Beschränkungen:
-- 1. Kinder dürfen nur in der Zeit zwischen acht und 23 Uhr und nicht vor dem Vormittagsunterricht beschäftigt werden; in diesen Grenzen muß auch die für den Weg zur und von der Arbeitsstätte aufzuwendende Zeit liegen.
-- 2. Nach dem Vormittagsunterricht ist eine mindestens zweistündige, nach dem Nachmittagsunterricht eine mindestens einstündige ununterbrochene arbeitsfreie Zeit zu gewähren; in diese Freizeiten sind die Zeiten, die zur Zurücklegung des Weges zur und von der Schule erforderlich sind, nicht einzurechnen.
-- 3. Die Beschäftigung von Kindern während der Schulferien ist nach Maßgabe des §6 zulässig, wenn durch die Bewilligung sichergestellt ist, daß die Kinder höchstens während eines Drittels der Schulferien und nur im unbedingt erforderlichen Ausmaß beschäftigt werden, die Aufführungen oder Filmaufnahmen von besonderem kulturellem oder volksbildnerischem Wert sind und nicht außerhalb der Schulferien durchgeführt werden können. Im Falle von Auslandstourneen kann in begründeten Fällen von der Beschränkung der Beschäftigung auf ein Drittel der Schulferien abgesehen werden.
-- 4. Die Bewilligung darf nur erteilt werden, wenn der Veranstalter einen guten Leumund aufweist und von der Gemeinde, in der die Aufführung oder Filmaufnahme stattfindet, eine Unbedenklichkeitserklärung vorliegt. Eine Abschrift des Bewilligungsbescheides ist dem örtlich zuständigen Arbeitsinspektorat zu übermitteln.
-(BGBl. Nr.110/1979, Art.I Z1)
-
-## Art. 1 § 11
-<!-- {"label":"Art. 1 § 11","id":"NOR12103100","since":"1987-12-19"} -->
-
-§11. (1) Die tägliche Arbeitszeit der Jugendlichen darf acht Stunden, ihre Wochenarbeitszeit 40 Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
-(2) Die nach Abs.1 zulässige Wochenarbeitszeit kann zur Erreichung einer längeren Freizeit, die mit der Wochenfreizeit zusammenhängen muß, abweichend von der nach Abs.1 zulässigen täglichen Arbeitszeit verteilt werden. Weiters kann durch Kollektivvertrag zugelassen werden, daß die nach Abs.1 zulässige Wochenarbeitszeit auf die Werktage abweichend von der nach Abs.1 zulässigen täglichen Arbeitszeit aufgeteilt wird. Durch Kollektivvertrag kann ferner zugelassen werden, daß die Wochenarbeitszeit innerhalb eines mehrwöchigen Zeitraumes so verteilt wird, daß sie im wöchentlichen Durchschnitt die nach Abs.1 zulässige Dauer nicht übersteigt.
-(3) Bei einer Verteilung der Arbeitszeit nach Abs.2 darf die Tagesarbeitszeit neun Stunden nicht überschreiten.
-(4) Den Jugendlichen ist die zur Erfüllung der gesetzlichen Berufsschulpflicht erforderliche Zeit freizugeben. Für die Unterrichtszeit ist der Lohn (Lehrlingsentschädigung) weiterzuzahlen.
-(5) Die Unterrichtszeit in der Berufsschule, zu deren Besuch der Jugendliche gesetzlich verpflichtet ist, ist auf die Dauer der wöchentlichen Arbeitszeit anzurechnen.
-(6) In die Unterrichtszeit im Sinne der Abs.4 und 5 sind einzurechnen:
-- 1. die Pausen in der Berufsschule, mit Ausnahme der Mittagspause;
-- 2. der Besuch von Freigegenständen und unverbindlichen Übungen im Ausmaß von höchstens zwei Unterrichtsstunden, Förderunterricht und Schulveranstaltungen in der Berufsschule im Sinne der §§12 und 13 des Schulunterrichtsgesetzes, BGBl. Nr.472/1986; (Art.VI Abs.4 der Kundmachung)
-- 3. an ganzjährigen und saisonmäßigen Berufsschulen einzelne an einem Schultag entfallene Unterrichtsstunden oder an lehrgangsmäßigen Berufsschulen der bis zu zwei aufeinanderfolgenden Werktagen entfallene Unterricht, wenn es in jedem dieser Fälle wegen des Verhältnisses zwischen der im Betrieb zu verbringenden Zeit und der Wegzeit nicht zumutbar ist, daß der Jugendliche während dieser unterrichtsfreien Zeit den Betrieb aufsucht;
-- 4. Förderkurse im Sinne des Art.II §2 der 5. Schulorganisationsgesetz-Novelle, BGBl. Nr.323/1975. (Art.VI Abs.5 der Kundmachung)
-(7) Beträgt die Unterrichtszeit an einem Schultag mindestens acht Stunden, so ist eine Beschäftigung im Betrieb nicht mehr zulässig. Beträgt die Unterrichtszeit weniger als acht Stunden, so ist eine Beschäftigung nur insoweit zulässig, als die Unterrichtszeit, die notwendige Wegzeit zwischen Betrieb und Schule und die im Betrieb zu verbringende Zeit die gesetzliche Arbeitszeit nicht überschreitet.
-(8) Besucht ein Jugendlicher eine lehrgangsmäßige oder saisonmäßige Berufsschule und beträgt die wöchentliche Unterrichtszeit mehr als 40 Stunden, so steht für die diesen Zeitraum übersteigende Unterrichtszeit bei einem achtwöchigen Lehrgang ein Freizeitausgleich von höchstens 40 Stunden zu. Bei länger andauernden Lehrgängen erhöht sich der Freizeitausgleich um höchstens fünf Stunden pro Woche. Dieser ist binnen vier Wochen nach Beendigung des Schulbesuches zu gewähren.
-(9) Die Lenkzeit Jugendlicher, die auf Grund des Berufsausbildungsgesetzes, BGBl. Nr.142/1969, zu Berufskraftfahrern ausgebildet werden, darf vier Stunden täglich und 20 Stunden wöchentlich nicht überschreiten. Fahrten, die im Rahmen der Berufsausbildung in einer Fahrschule absolviert werden, sind in die Lenkzeit einzurechnen. (BGBl. Nr.338/1987, Art.I Z1)
-(BGBl. Nr.229/1982, Art.I Z4)
-
-## Art. 1 § 11a
-<!-- {"label":"Art. 1 § 11a","id":"NOR12103101","since":"1987-12-19"} -->
-
-§11a. Den Schülervertretern (§59 des Schulunterrichtsgesetzes, BGBl. Nr.472/1986) und den Mitgliedern des Landes- und des Bundesschülerbeirates (§§6 und 20 des Schülervertretungsgesetzes, BGBl. Nr.56/1981) ist während der Unterrichtszeit (§11 Abs.4 und 5) die zur Erfüllung ihrer gesetzlichen Obliegenheiten, darüber hinaus die für die in die Arbeitszeit fallende Teilnahme an Landes- und Bundesschülerbeiratssitzungen erforderliche Freizeit unter Fortzahlung des Entgelts zu gewähren.
-(BGBl. Nr.229/1982, Art.I Z5 und Art.VI Abs.4 der Kundmachung)
-
-## Art. 1 § 12
-<!-- {"label":"Art. 1 § 12","id":"NOR12103102","since":"1987-12-19"} -->
-
-§12. (1) Werden Jugendliche zu Vor- und Abschlußarbeiten herangezogen, so ist die auf diese Arbeiten entfallende Zeit grundsätzlich durch frühere Beendigung, beziehungsweise späteren Beginn der eigentlichen Betriebsarbeit entsprechend auszugleichen; der Ausgleich ist tunlichst in der gleichen, spätestens jedoch in der folgenden Kalenderwoche durchzuführen.
-(2) Wenn zwingende betriebliche Gründe es erfordern, darf zwecks Durchführung von Vor- und Abschlußarbeiten die nach §11 zulässige Dauer der Arbeitszeit für Jugendliche über 16 Jahre um eine halbe Stunde täglich in folgenden Fällen ausgedehnt werden:
-- 1. bei Arbeiten zur Reinigung und Instandhaltung, soweit sich diese Arbeiten während des regelmäßigen Betriebes nicht ohne Unterbrechung oder erhebliche Störung ausführen lassen;
-- 2. bei Arbeiten, von denen die Wiederaufnahme oder Aufrechterhaltung des vollen Betriebes arbeitstechnisch abhängt;
-- 3. bei Arbeiten zur abschließenden Kundenbedienung einschließlich der damit zusammenhängenden notwendigen Aufräumungsarbeiten.
-(3) Die Dauer der Mehrarbeitsleistungen nach Abs.2 darf insgesamt drei Stunden in der Woche nicht überschreiten. Die sich aus Abs.2 und §11 ergebende tägliche Arbeitszeit darf keinesfalls zehn Stunden überschreiten. (BGBl. Nr.462/1969, Art.I Z2; BGBl. Nr.331/1973, Art.I Z4)
-(4) Das Arbeitsinspektorat bestimmt in Zweifelsfällen, welche Arbeiten als Vor- und Abschlußarbeiten gelten und ob die Voraussetzungen des Abs.2 vorliegen. Der Berufung gegen den Bescheid des Arbeitsinspektorates kommt keine aufschiebende Wirkung zu. (BGBl. Nr.331/1973, Art.I Z5)
-
-## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR12103103","since":"1987-12-19"} -->
-
-§13. (Entfällt; BGBl. Nr.462/1969, Art.I Z3)
-
-## Art. 1 § 15
-<!-- {"label":"Art. 1 § 15","id":"NOR12103105","since":"1987-12-19"} -->
-
-**Ruhepausen und Ruhezeiten**
-§15. (1) Den Jugendlichen muß nach einer Dauer der Arbeitszeit von mehr als viereinhalb Stunden eine Ruhepause von mindestens einer halben Stunde gewährt werden. (BGBl. Nr.141/1953, Art.I Z1 und Art.III; BGBl. Nr.263/1956, Art.I)
-(2) Beträgt die Arbeitszeit der Jugendlichen an einem Tag nicht mehr als fünf Stunden, kann die Ruhepause entfallen.
-(3) Das Arbeitsinspektorat kann für Betriebe oder Betriebsteile oder für bestimmte Arbeiten über Abs.1 hinausgehende Ruhepausen anordnen, wenn die Schwere der Arbeit oder der sonstige Einfluß der Arbeit auf die Gesundheit der Jugendlichen dies erfordert.
-(4) Während der Ruhepausen darf den Jugendlichen keinerlei Arbeit gestattet werden, sie dürfen auch nicht zur Arbeitsbereitschaft verpflichtet werden. Für den Aufenthalt während der Ruhepausen sind nach Möglichkeit besondere Aufenthaltsräume oder freie Plätze bereitzustellen. Der Aufenthalt in den Arbeitsräumen darf nur gestattet werden, wenn dadurch die notwendige Erholung nicht beeinträchtigt wird.
-(5) Jugendlichen, die zu Berufskraftfahrern ausgebildet werden, muß bei Lehrfahrten nach einer ununterbrochenen Lenkzeit (§11 Abs.9) von höchstens zwei Stunden eine Lenkpause von einer halben Stunde gewährt werden. (BGBl. Nr.338/1987, Art.I Z2)
-(6) Die Lenkpause (Abs.5) ist auf die Arbeitszeit anzurechnen. Fällt die Lenkpause mit der für den Jugendlichen geltenden Mittagspause zusammen, so ist sie nicht zusätzlich zu gewähren. (BGBl. Nr.338/1987, Art.I Z2)
-
-## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR12103106","since":"1987-12-19"} -->
-
-§16. Nach Beendigung der täglichen Arbeitszeit ist den Jugendlichen eine ununterbrochene Ruhezeit von mindestens zwölf Stunden zu gewähren.
-
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12112095","since":"1996-07-01","amended_by":"BGBl. Nr. 410/1996"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR12113244","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
 **Nachtruhe**
 §17. (1) Jugendliche dürfen in der Nachtzeit von 20 bis sechs Uhr nicht beschäftigt werden.
 (2) Im Gastgewerbe dürfen Jugendliche über 16 Jahre bis 22 Uhr beschäftigt werden.
 (3) In mehrschichtigen Betrieben dürfen Jugendliche über 16 Jahre im wöchentlichen Wechsel bis 22 Uhr beschäftigt werden.
-(4) Bei Musikaufführungen, Theatervorstellungen, sonstigen Aufführungen und bei Filmaufnahmen dürfen Jugendliche, soweit diese Arbeiten nach §23 erlaubt sind, bis 23 Uhr beschäftigt werden. Wenn es sich um erwerbsmäßige Aufführungen handelt, ist die Bewilligung des Arbeitsinspektorates vorher einzuholen; das Arbeitsinspektorat hat vor Erteilung der Bewilligung das Einvernehmen mit der nach dem Ort der Beschäftigung zuständigen Bezirksverwaltungsbehörde herzustellen. Das Arbeitsinspektorat kann die Beschäftigung Jugendlicher unter 16 Jahren nach 20 Uhr untersagen oder von Bedingungen abhängig machen.
-(5) (Anm.: aufgehoben durch BGBl. Nr.410/1996)
-(6) Jugendliche, die im Krankenpflegefachdienst nach dem Bundesgesetz vom 22.März 1961, BGBl. Nr.102, ausgebildet werden, dürfen im letzten Jahr ihrer Ausbildung, soweit dies für die Erreichung des Ausbildungszweckes erforderlich ist, unter folgenden Voraussetzungen während der Nachtzeit beschäftigt werden (Nachtdienst):
+(3a) In mehrschichtigen Betrieben dürfen Jugendliche ab 5 Uhr beschäftigt werden, wenn bei einem späteren Arbeitsbeginn keine zumutbare Möglichkeit zur Erreichung des Betriebes gegeben ist. Dies gilt nicht für Jugendliche unter 15 Jahren (§2 Abs.1a).
+(4) Bei Musikaufführungen, Theatervorstellungen, sonstigen Aufführungen und bei Foto-, Film-, Fernseh- und Tonaufnahmen dürfen Jugendliche bis 23 Uhr beschäftigt werden.
+(5) In Backwaren-Erzeugungsbetrieben, die nicht unter das Bäckereiarbeiter/innengesetz1996 fallen, dürfen Lehrlinge im Lehrberuf „Bäcker“, die das 15. Lebensjahr vollendet haben, ab 4 Uhr mit Arbeiten, die der Berufsausbildung dienen, beschäftigt werden.
+(6) Jugendliche, die im Krankenpflegefachdienst nach dem Krankenpflegegesetz, BGBl. Nr.102/1961, ausgebildet werden, dürfen im letzten Jahr ihrer Ausbildung, soweit dies für die Erreichung des Ausbildungszweckes erforderlich ist, unter folgenden Voraussetzungen während der Nachtzeit beschäftigt werden (Nachtdienst):
 - 1. die Höchstzahl der Nachtdienste darf im Ausbildungsjahr nicht mehr als 30 betragen;
 - 2. die Höchstzahl der Nachtdienste darf pro Monat nicht mehr als fünf betragen;
 - 3. die Leistung aufeinanderfolgender Nachtdienste ist nicht zulässig;
-- 4. Nachtdienst darf nur unter Aufsicht einer diplomierten Krankenschwester geleistet werden;
+- 4. Nachtdienst darf nur unter Aufsicht einer Diplomkrankenschwester oder eines Diplomkrankenpflegers geleistet werden;
 - 5. nach dem Nachtdienst ist eine Ruhezeit von mindestens zwölf Stunden zu gewähren.
-(7) Abs.6 gilt für die Ausbildung im Rahmen des Hebammengesetzes1963, BGBl. Nr.3/1964, sinngemäß.
+(7) Soweit die Abs.3a bis 6 eine Beschäftigung zwischen 22 und 6 Uhr zulassen, dürfen Jugendliche in dieser Zeit nur regelmäßig beschäftigt werden, wenn vor Aufnahme dieser Arbeiten und danach in jährlichen Abständen eine Untersuchung gemäß §51 des Arbeitnehmer/innenschutzgesetzes (ASchG), BGBl. Nr.450/1994, oder vergleichbarer österreichischer Rechtsvorschriften durchgeführt wurde.
 
 ## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR12103109","since":"1992-05-01","amended_by":"BGBl. Nr. 175/1992"} -->
+<!-- {"label":"Art. 1 § 19","id":"NOR12113245","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
 **Wochenfreizeit**
-§19. (1) Den Jugendlichen ist wöchentlich eine ununterbrochene Freizeit von 43 Stunden zu gewähren, in die der Sonntag zu fallen hat; diese Wochenfreizeit soll nach Möglichkeit spätestens um 14 Uhr am Samstag beginnen.
-(2) Jugendliche, die gemäß §18 Abs.2 an Sonntagen beschäftigt werden, haben Anspruch auf eine ununterbrochene 43stündige Freizeit in der der Sonntagsarbeit folgenden Arbeitswoche.
-(3) Jugendliche im Gastgewerbe haben Anspruch auf eine ununterbrochene wöchentliche Freizeit von zwei zusammenhängenden Kalendertagen. Dies gilt nicht, wenn eine Wochenfreizeit gemäß Abs.1 eingehalten wird und in die folgende Arbeitswoche ein betrieblicher Sperrtag fällt, an dem der Jugendliche nicht beschäftigt wird.
-
-## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR12103110","since":"1987-12-19"} -->
-
-**Ausnahmen**
-§20. Auf vorübergehende Arbeiten, die bei Notstand sofort vorgenommen werden müssen, finden für Jugendliche über 16 Jahre die Vorschriften des §11 über die regelmäßige Arbeitszeit und der §§15 bis 19 über die Gewährung von Ruhepausen und Ruhezeiten, über die Nachtruhe, Sonn- und Feiertagsruhe und über die Wochenfreizeit keine Anwendung; der Dienstgeber oder dessen Bevollmächtigter hat die Vornahme solcher Arbeiten dem Arbeitsinspektorat unverzüglich anzuzeigen.
-(BGBl. Nr.229/1982, Art.I Z11)
+§19. (1) Den Jugendlichen ist wöchentlich eine ununterbrochene Freizeit von zwei Kalendertagen, in die der Sonntag zu fallen hat, zu gewähren; diese Wochenfreizeit hat - mit Ausnahme von Tätigkeiten gemäß §18 Abs.2 - spätestens um 13 Uhr am Samstag, für Jugendliche, die mit unbedingt notwendigen Abschlußarbeiten gemäß §12 Abs.2 beschäftigt sind, spätestens um 15 Uhr am Samstag zu beginnen.
+(2) Werden Jugendliche am Samstag beschäftigt, so dürfen diese Jugendlichen am Montag in der darauffolgenden Kalenderwoche nicht beschäftigt werden. Ist der Montag Berufsschultag, dürfen Jugendliche an einem anderen Arbeitstag (Dienstag bis Freitag) der auf die Samstagsarbeit folgenden Kalenderwoche nicht beschäftigt werden. Jugendliche, die in der auf die Samstagsarbeit folgenden Woche zur Gänze die Berufsschule besuchen, dürfen in der Kalenderwoche vor oder nach dem Ende des Berufsschulbesuchs an einem anderen Arbeitstag (Montag bis Freitag) dieser Kalenderwoche nicht beschäftigt werden.
+(3) Jugendliche, die am Samstag und gemäß §18 Abs.2 unmittelbar darauf auch am Sonntag beschäftigt werden, haben Anspruch auf eine ununterbrochene Freizeit in der der Sonntagsarbeit folgenden Woche von zwei zusammenhängenden Kalendertagen. Jugendliche, die gemäß §18 Abs.2 nur am Sonntag beschäftigt werden, haben Anspruch auf eine ununterbrochene Freizeit in der der Sonntagsarbeit folgenden Woche von 43 Stunden.
+(4) Jugendliche im Gastgewerbe haben Anspruch auf eine ununterbrochene wöchentliche Freizeit von zwei zusammenhängenden Kalendertagen. Dies gilt nicht, wenn eine Wochenfreizeit von mindestens 43 Stunden, in die der Sonntag fällt, eingehalten wird und in die folgende Arbeitswoche ein betrieblicher Sperrtag fällt, an dem der Jugendliche nicht beschäftigt wird.
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR12103114","since":"1987-12-19"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR12113248","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
 **Gesundheits- und Sittlichkeitsschutz**
-§23. (1) Bei Verwendung Jugendlicher ist auf ihre Körperkräfte entsprechend Rücksicht zu nehmen; der Dienstgeber oder dessen Bevollmächtigte sind verpflichtet, jene Maßnahmen zur Wahrung der Sittlichkeit zu treffen, die durch Alter und Geschlecht der beschäftigten Jugendlichen geboten sind. (BGBl. Nr.229/1982, Art.I Z14)
-(2) Durch Verordnung kann die Beschäftigung von Jugendlichen in bestimmten Betrieben oder mit bestimmten Arbeiten, die mit besonderen Gefahren für die Gesundheit oder Sittlichkeit verbunden sind, untersagt oder von Bedingungen abhängig gemacht werden. (BGBl. Nr.331/1973, Art.I Z9)
+§23. (1) Der Dienstgeber hat vor Beginn der Beschäftigung und bei jeder bedeutenden Änderung der Arbeitsbedingungen die für die Sicherheit und Gesundheit des Jugendlichen sowie für die Sittlichkeit bestehenden Gefahren zu ermitteln. Dabei sind insbesondere zu berücksichtigen:
+- 1. Die Einrichtung und Gestaltung der Arbeitsstätte und des Arbeitsplatzes;
+- 2. die Gestaltung, die Auswahl und der Einsatz von Arbeitsmitteln;
+- 3. die Verwendung von Arbeitsstoffen;
+- 4. die Gestaltung der Arbeitsverfahren und der Arbeitsvorgänge und deren Zusammenwirken und
+- 5. Körperkraft, Alter und Stand der Ausbildung und der Unterweisung der Jugendlichen.
+(1a) Der Dienstgeber hat alle erforderlichen Maßnahmen zum Schutz der Sicherheit, der Gesundheit und der Sittlichkeit zu treffen.
+(1b) Der Dienstgeber hat die Präventivdienste (7. Abschnitt ASchG oder vergleichbare österreichische Rechtsvorschriften) bei der Ermittlung der Gefährdung und der Festsetzung von Schutzmaßnahmen heranzuziehen.
+(2) Durch Verordnung kann die Beschäftigung von Jugendlichen in bestimmten Betrieben, mit bestimmten Arbeiten oder unter bestimmten Einwirkungen, die mit besonderen Gefahren für die Sicherheit, Gesundheit oder Sittlichkeit verbunden sind, untersagt oder von Bedingungen abhängig gemacht werden.
 (3) Unabhängig von Abs.2 kann das Arbeitsinspektorat in einzelnen Fällen die Beschäftigung Jugendlicher mit gefährlichen Arbeiten untersagen oder von Bedingungen abhängig machen.
-(4) Vorschriften über das Verbot oder die Beschränkung der Verwendung von Jugendlichen in am 19.September 1948 geltenden Verordnungen, die auf Grund der Gewerbeordnung erlassen wurden, werden durch die Vorschriften dieses Bundesgesetzes nicht berührt. (Art.VI Abs.8 der Kundmachung)
-
-## Art. 1 § 24
-<!-- {"label":"Art. 1 § 24","id":"NOR12103115","since":"1987-12-19"} -->
-
-§24. (1) Bei Dienstantritt sind die Jugendlichen vom Dienstgeber oder von dessen Bevollmächtigten auf die im Betrieb bestehenden besonderen Unfallgefahren aufmerksam zu machen und über die zur Abwendung dieser Gefahren getroffenen Einrichtungen und deren Benützung zu unterweisen.
-(BGBl. Nr.229/1982, Art.I Z15)
-(2) Der Dienstgeber oder dessen Bevollmächtigte haben die Jugendlichen vor der erstmaligen Verwendung an Maschinen, zu Arbeiten mit Gasen, Chemikalien oder mit sonstigen gesundheitsschädlichen Arbeitsstoffen oder zu Arbeiten an gefährlichen Arbeitsstellen über das bei Verrichtung solcher Arbeiten notwendige Verhalten sowie über die bestehenden Schutzvorkehrungen und deren Handhabung zu unterweisen. (BGBl. Nr.229/1982, Art.I Z15)
-(3) Die Unterweisungen nach Abs.1 und 2, denen vom Dienstgeber oder von dessen Bevollmächtigten ein Mitglied des Betriebsrates beizuziehen ist, sind in nach den Verhältnissen des Betriebes entsprechend angemessenen Zeiträumen zu wiederholen. (BGBl. Nr.229/1982, Art.I Z15 und Art.IV Z1 der Kundmachung)
+(4) Vorschriften über das Verbot oder die Beschränkung der Verwendung von Jugendlichen in am 19.September 1948 geltenden Verordnungen, die auf Grund der Gewerbeordnung erlassen wurden, werden durch die Vorschriften dieses Bundesgesetzes nicht berührt.
 
 ## Art. 1 § 25
-<!-- {"label":"Art. 1 § 25","id":"NOR12103116","since":"1987-12-19"} -->
+<!-- {"label":"Art. 1 § 25","id":"NOR12113250","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
-§25. (1) Der Dienstgeber oder dessen Bevollmächtigter hat die Jugendlichen über die Durchführung von Jugendlichenuntersuchungen gemäß §132a ASVG rechtzeitig zu informieren und sie über den Sinn dieser Untersuchungen zu belehren. Den Jugendlichen ist die für die Durchführung der Jugendlichenuntersuchungen erforderliche Freizeit unter Fortzahlung des Entgelts zu gewähren.
-(BGBl. Nr.229/1982, Art.I Z16)
+§25. (1) Der Dienstgeber hat die Jugendlichen über die Durchführung von Jugendlichenuntersuchungen gemäß §132a ASVG rechtzeitig zu informieren, sie über den Sinn dieser Untersuchungen zu belehren und sie zur Teilnahme anzuhalten. Den Jugendlichen ist die für die Durchführung der Jugendlichenuntersuchungen erforderliche Freizeit unter Fortzahlung des Entgelts zu gewähren.
+(1a) Ergibt die Beurteilung gemäß §23 Abs.1 eine Gefahr für die Sicherheit oder Gesundheit des Jugendlichen, so hat der Dienstgeber dafür Sorge zu tragen, daß in jährlichen Abständen eine Untersuchung gemäß §132a ASVG stattfindet.
 (2) Die Jugendlichenuntersuchungen gemäß §132a ASVG sind bei Jugendlichen, die erstmalig eine Beschäftigung angetreten haben, tunlichst binnen zwei Monaten durchzuführen. Wenn dies der Wahrnehmung der Belange des Arbeitnehmerschutzes dient, kann durch Verordnung bestimmt werden, daß die Ergebnisse dieser erstmaligen Jugendlichenuntersuchungen noch vor ihrer Auswertung im Sinne des §132a Abs.6 ASVG der für die Durchführung des Arbeitnehmerschutzes jeweils zuständigen Behörde zuzuleiten sind.
-(Art.VI Abs.9 der Kundmachung)
 (3) Durch Verordnung können für Jugendliche, die in Betrieben beschäftigt sind, für die das Arbeitnehmerschutzgesetz, BGBl. Nr.234/1972, nicht gilt, unter sinngemäßer Anwendung des §8 des Arbeitnehmerschutzgesetzes Vorschriften über gesundheitsgefährdende Tätigkeiten, Eignungsuntersuchungen und die Überwachung des Gesundheitszustandes erlassen werden.
-(BGBl. Nr.331/1973, Art.I Z10)
 
 ## Art. 1 § 27
 <!-- {"label":"Art. 1 § 27","id":"NOR12103119","since":"1987-12-19"} -->
@@ -350,13 +394,6 @@ sofern es sich hiebei um leichte und vereinzelte Arbeiten handelt und die unter 
 §27. (1) Dienstgeber, die Jugendliche beschäftigen, haben einen Abdruck dieses Bundesgesetzes an geeigneter, für die Dienstnehmer zugänglicher Stelle aufzulegen.
 (2) In Betrieben, in denen keine Betriebsvereinbarungen im Sinne des §97 Abs.1 Z2 des Arbeitsverfassungsgesetzes bestehen, muß vom Dienstgeber an einer für die Arbeitnehmer des Betriebes leicht zugänglichen Stelle ein Aushang über den Beginn und das Ende der Normalarbeitszeit und der Ruhepausen sowie über die Dauer der Wochenruhezeit der Jugendlichen gut sichtbar angebracht werden.
 (BGBl. Nr.229/1982, Art.I Z18)
-
-## Art. 1 § 29
-<!-- {"label":"Art. 1 § 29","id":"NOR12103122","since":"1987-12-19"} -->
-
-**Behördenzuständigkeit**
-§29. Die Aufgaben und Befugnisse, die nach diesem Bundesgesetz den Arbeitsinspektoraten zukommen, haben in Betrieben, die vom Wirkungsbereich der Arbeitsinspektion nach dem Arbeitsinspektionsgesetz1974, BGBl. Nr.143, ausgenommen sind, die zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden auszuüben.
-(BGBl. Nr.331/1973, Art.I Z11 und Art.VI Abs.11 der Kundmachung)
 
 ## Art. 1 § 30
 <!-- {"label":"Art. 1 § 30","id":"NOR12103123","since":"1987-12-19"} -->
@@ -373,19 +410,20 @@ sofern es sich hiebei um leichte und vereinzelte Arbeiten handelt und die unter 
 (2) Außer in den im Abs.1 bezeichneten Fällen kann die Bezirksverwaltungsbehörde (Berghauptmannschaft), nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer, Dienstgebern und deren Bevollmächtigten die Beschäftigung von Jugendlichen auf bestimmte Zeit oder dauernd verbieten, wenn sie sich grober Pflichtverletzungen gegen die bei ihnen beschäftigten Jugendlichen schuldig gemacht haben oder gegen sie Tatsachen vorliegen, die sie in sittlicher Beziehung zur Beschäftigung Jugendlicher ungeeignet erscheinen lassen. (BGBl. Nr.331/1973, Art.I Z13; BGBl. Nr.229/1982, Art.I Z20)
 
 ## Art. 2 § 33
-<!-- {"label":"Art. 2 § 33","id":"NOR12103126","since":"1987-12-19"} -->
+<!-- {"label":"Art. 2 § 33","id":"NOR12113253","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
 **ARTIKEL II**
-**Änderung**
-§33. (entfällt samt Überschrift, Art.IV Z2 der Kundmachung)
+**Verweisungen**
+§33. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR12112096","since":"1996-08-21","amended_by":"BGBl. Nr. 410/1996"} -->
+<!-- {"label":"Art. 2 § 34","id":"NOR12113254","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
 **Vollziehung**
 §34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§11 Abs.6 und 11a der Bundesminister für Unterricht, Kunst und Sport im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, auch im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten;
 - 2. hinsichtlich des §17 Abs.6 und 7 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundeskanzler;
+- 2a. hinsichtlich des §27b der Bundesminister für Finanzen.
 - 3. hinsichtlich der Betriebe, die der bergbehördlichen Aufsicht unterstehen, der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
 - 4. hinsichtlich der Betriebe, die in den Wirkungsbereich der Verkehrs-Arbeitsinspektion fallen, der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
 - 5. hinsichtlich aller anderen Bestimmungen der Bundesminister für Arbeit und Soziales.
