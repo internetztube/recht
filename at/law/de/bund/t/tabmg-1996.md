@@ -24,31 +24,11 @@ language_status: "official"
 (3) Monopolgebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 (4) Drittstaat im Sinne dieses Bundesgesetzes ist ein Gebiet außerhalb des Gebietes der Europäischen Gemeinschaft.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR12054683","since":"1996-01-01"} -->
-
-**Einfuhr von Tabakerzeugnissen aus Drittstaaten**
-§ 2. (1) Die Überführung von Tabakerzeugnissen in den zollrechtlich freien Verkehr zu gewerblichen Zwecken ist im Monopolgebiet verboten, soweit nicht Abs. 2 Ausnahmen vorsieht.
-(2) Vom Verbot des Abs. 1 sind Tabakerzeugnisse ausgenommen,
-- 1. die für die Monopolverwaltung als Empfänger eingeführt werden, oder
-- 2. die von jeglichen Eingangsabgaben freizulassen sind, oder
-- 3. für die eine monopolbehördliche Einfuhrbewilligung (Abs. 3) erteilt wurde.
-(3) Der Bundesminister für Finanzen hat auf Antrag die Einfuhr von Tabakerzeugnissen zu bewilligen, insoweit dieselben für den eigenen Bedarf des Empfängers und nicht zum Handel bestimmt sind.
-
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12056462","since":"1998-01-10","amended_by":"BGBl. I Nr. 12/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40034629","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
 **Monopolverwaltung**
-§ 3. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, obliegt die Verwaltung des Tabakmonopols der Austria Tabak Aktiengesellschaft und der Monopolverwaltung GmbH (§ 13).
-(2) Zu der Verwaltung, die von der Austria Tabak Aktiengesellschaft zu besorgen ist, gehören insbesondere die gewerbliche Einfuhr, die gewerbliche Herstellung von sowie der Großhandel mit Tabakerzeugnissen.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR12056463","since":"1998-01-10"} -->
-
-**Herstellung von Tabakerzeugnissen**
-§ 4. (1) Die gewerbliche Herstellung von Tabakerzeugnissen im Monopolgebiet ist der Austria Tabak Aktiengesellschaft vorbehalten.
-(2) Es ist verboten, ohne Einverständnis der Austria Tabak Aktiengesellschaft Tabakerzeugnisse gewerblich herzustellen.
-(3) Bei der Erklärung des Einverständnisses zur gewerblichen Herstellung von Tabakerzeugnissen hat die Gesellschaft nach kaufmännischen Grundsätzen vorzugehen.
+§ 3. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, obliegt die Verwaltung des Tabakmonopols der Monopolverwaltung GmbH (§ 13).
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12054686","since":"1996-01-01"} -->
@@ -61,13 +41,13 @@ language_status: "official"
 (5) Kann die Abgabe von Tabakerzeugnissen unter Freilassung von der Tabaksteuer erfolgen, dürfen solche Tabakerzeugnisse im Rahmen der diplomatischen und berufskonsularischen Beziehungen und zur Durchführung zwischenstaatlicher Verträge sowie auf Flughäfen, in Flugzeugen und auf Donauschiffen an Reisende und als Bordvorrat abgegeben werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40013808","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40034630","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
 **2. Großhandel mit Tabakerzeugnissen**
 **Bewilligung zum Großhandel**
 § 6. (1) Großhändler im Sinne dieses Bundesgesetzes ist derjenige, dem die Bewilligung zum Großhandel erteilt wurde.
 (2) Die Bewilligung zum Großhandel mit Tabakerzeugnissen ist nur Personen oder Personenvereinigungen zu erteilen, die
-- 1. ihren Sitz oder Hauptwohnsitz im Gebiet der Europäischen Gemeinschaft haben,
+- 1. ihren Sitz oder Hauptwohnsitz in einem EWR-Vertragsstaat haben,
 - 2. gemäß § 13 Abs. 2 oder § 19 des Tabaksteuergesetzes 1995 berechtigt sind, Tabakerzeugnisse unter Steueraussetzung zu lagern oder zu beziehen, es sei denn, es werden ausschließlich Kau- oder Schnupftabake gehandelt,
 - 3. eine Gewerbeberechtigung zur Ausübung des Handelsgewerbes gemäß § 124 Z 10 der Gewerbeordnung 1994, BGBl. Nr. 194, besitzen,
 - 4. nicht Tabaktrafikanten sind und weder rechtlich noch faktisch kontrollierend an einem Unternehmen beteiligt sind, das eine Tabaktrafik führt,
@@ -155,10 +135,10 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (2) Die Gesellschaft führt die Firma „Monopolverwaltungsgesellschaft mit beschränkter Haftung“ (im folgenden Monopolverwaltung GmbH). Ihre Anteile sind zu 100% dem Bund vorbehalten. Die Verwaltung der Anteilsrechte für den Bund obliegt dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12056464","since":"1998-01-10","amended_by":"BGBl. I Nr. 12/1998"} -->
+<!-- {"label":"§ 14","id":"NOR40034631","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
 **Aufgaben und Befugnisse der Monopolverwaltung GmbH**
-§ 14. (1) Zu der Monopolverwaltung (§ 3 Abs. 1), die von der Monopolverwaltung GmbH zu besorgen ist, gehören die Angelegenheiten des Kleinhandels mit Tabakerzeugnissen. Dazu zählen insbesondere die Bestellung einer Zahl von Tabaktrafikanten, die zur Nahversorgung mit Tabakerzeugnissen erforderlich ist, und die damit im Zusammenhang stehenden Angelegenheiten. Sie hat Bewerber um Tabaktrafiken zu beraten und auf die Einhaltung der für den Kleinhandel geltenden Rechtsvorschriften und Bestellungsverträge zu achten. Sie hat alle organisatorischen Vorkehrungen zu treffen, um diese Aufgaben erfüllen zu können.
+§ 14. (1) Zu der Monopolverwaltung, die von der Monopolverwaltung GmbH zu besorgen ist, gehören die Angelegenheiten des Kleinhandels mit Tabakerzeugnissen. Dazu zählen insbesondere die Bestellung einer Zahl von Tabaktrafikanten, die zur Nahversorgung mit Tabakerzeugnissen erforderlich ist, und die damit im Zusammenhang stehenden Angelegenheiten. Sie hat Bewerber um Tabaktrafiken zu beraten und auf die Einhaltung der für den Kleinhandel geltenden Rechtsvorschriften und Bestellungsverträge zu achten. Sie hat alle organisatorischen Vorkehrungen zu treffen, um diese Aufgaben erfüllen zu können.
 (2) Soweit die der Monopolverwaltung GmbH übertragenen Aufgaben nach dem Tabakmonopolgesetz 1968, BGBl. Nr. 38, der Austria Tabak Aktiengesellschaft (Monopolverwaltungsstellen) übertragen waren, gehen diese auf die Monopolverwaltung GmbH über. Die zur Durchführung der Aufgaben erforderlichen Daten und Unterlagen sind der Gesellschaft unentgeltlich zu übertragen.
 (3) Die Gesellschaft hat in der erforderlichen Anzahl Außenstellen einzurichten.
 (4) Die Gesellschaft hat ihre Geschäfte nach den Grundsätzen der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit zu führen.
