@@ -456,7 +456,7 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (8) Die Behörde kann die Organe (Abs. 1) ermächtigen, dem Beanstandeten zu gestatten, den einzuhebenden Strafbetrag auch in bestimmten fremden Währungen zu entrichten.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12063138","since":"1991-02-01"} -->
+<!-- {"label":"§ 51","id":"NOR12064387","since":"1993-10-01","amended_by":"BGBl. Nr. 666/1993"} -->
 
 **5. Abschnitt: Rechtsschutz durch unabhängige Verwaltungssenate**
 **Berufung**
@@ -723,9 +723,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 § 66a. Verweise in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind, soweit nicht ausdrücklich anderes bestimmt ist, als Verweise auf die jeweils geltende Fassung zu verstehen.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR12064065","since":"1992-12-31","amended_by":"BGBl. Nr. 867/1992"} -->
+<!-- {"label":"§ 66b","id":"NOR12064388","since":"1993-10-01","amended_by":"BGBl. Nr. 666/1993"} -->
 
-§ 66b. § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
+§ 66b. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
+(2) § 51 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 666/1993 tritt mit 1. Oktober 1993 in Kraft.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12063174","since":"1991-02-01"} -->
