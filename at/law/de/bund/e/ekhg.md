@@ -19,17 +19,17 @@ language_status: "official"
 § 1. Wird durch einen Unfall beim Betrieb einer Eisenbahn oder beim Betrieb eines Kraftfahrzeugs ein Mensch getötet, an seinem Körper oder an seiner Gesundheit verletzt oder eine Sache beschädigt, so ist der hieraus entstehende Schaden gemäß den Bestimmungen dieses Bundesgesetzes zu ersetzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12026252","since":"1978-01-01","amended_by":"BGBl. Nr. 676/1977"} -->
+<!-- {"label":"§ 2","id":"NOR40055770","since":"2004-10-01","amended_by":"BGBl. I Nr. 115/2004"} -->
 
-§ 2. (1) Der Begriff der Eisenbahn ist im Sinn des Eisenbahngesetzes 1957, BGBl. Nr. 60, auszulegen; für den Anwendungsbereich dieses Bundesgesetzes gelten als Eisenbahnen auch die Schlepplifte (§ 179 der Gewerbeordnung 1973, BGBl. Nr. 50/1974). Soweit sich aus dem vorliegenden Bundesgesetz nichts anderes ergibt, ist dieses auf Materialbahnen und Materialseilbahnen ohne beschränkt-öffentlichen Verkehr, die Bestandteil eines Bergwerks oder eines gewerblichen oder land- oder forstwirtschaftlichen Unternehmens sind oder einer Gemeinschaft solcher Unternehmungen gehören, sowie auf Bahnen, die ohne besondere Herstellung des Unterbaus angelegt werden (Feldbahnen), nicht anzuwenden.
+§ 2. (1) Der Begriff der Eisenbahn ist im Sinn des Eisenbahngesetzes 1957, BGBl. Nr. 60, in der jeweils geltenden Fassung und des Seilbahngesetzes 2003, BGBl. I Nr. 103/2003, in der jeweils geltenden Fassung auszulegen. Soweit sich aus dem vorliegenden Bundesgesetz nichts anderes ergibt, ist dieses auf Materialbahnen und Materialseilbahnen ohne beschränkt-öffentlichen Verkehr, die Bestandteil eines Bergwerks oder eines gewerblichen oder land- oder forstwirtschaftlichen Unternehmens sind oder einer Gemeinschaft solcher Unternehmungen gehören, sowie auf Bahnen, die ohne besondere Herstellung des Unterbaus angelegt werden (Feldbahnen), nicht anzuwenden.
 (2) Der Begriff des Kraftfahrzeugs ist im Sinne des Kraftfahrgesetzes 1967, BGBl. Nr. 267, auszulegen. Soweit sich aus dem vorliegenden Bundesgesetz nichts anderes ergibt, ist dieses auf Kraftfahrzeuge, bei denen nach ihrer Bauart und ihrer Ausrüstung dauernd gewährleistet ist, daß mit ihnen auf gerader, waagrechter Fahrbahn bei Windstille eine Geschwindigkeit von 10 km in der Stunde nicht überschritten werden kann, nicht anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12026253","since":"1959-06-01"} -->
+<!-- {"label":"§ 3","id":"NOR40055771","since":"2004-10-01","amended_by":"BGBl. I Nr. 115/2004"} -->
 
 § 3. Im Falle der Tötung oder Verletzung eines durch die Eisenbahn oder das Kraftfahrzeug beförderten Menschen ist dieses Bundesgesetz hinsichtlich der befördernden Eisenbahn oder des befördernden Kraftfahrzeugs insofern nicht anzuwenden, als der Verletzte zur Zeit des Unfalls
 - 1. durch die Eisenbahn ohne den Willen des Betriebsunternehmers und ohne ein diesem zufließendes, wenn auch unangemessenes Entgelt befördert wurde oder
-- 2. durch das Kraftfahrzeug entweder ohne den Willen des Halters oder doch nur auf sein, des Verletzten, Ersuchen, in seinem ausschließlichen oder überwiegenden wirtschaftlichen Interesse und ohne ein dem Halter zufließendes, wenn auch unangemessenes Entgelt befördert wurde oder
+- 2. durch das Kraftfahrzeug ohne den Willen des Halters befördert wurde oder
 - 3. beim Betrieb der Eisenbahn oder beim Betrieb des Kraftfahrzeugs tätig war.
 
 ## § 4
@@ -123,25 +123,25 @@ ist für die Zukunft durch Entrichtung einer Geldrente zu leisten.
 (4) Der Anspruch auf Geldrente wird nicht dadurch ausgeschlossen, daß ein Dritter dem Ersatzberechtigten Unterhalt zu gewähren hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40021404","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40055772","since":"2004-10-01","amended_by":"BGBl. I Nr. 115/2004"} -->
 
 Haftungshöchstbeträge.
 § 15. (1) Die in diesem Bundesgesetz festgesetzte Haftung für Tötung und Verletzung von Menschen ist der Höhe nach mit
-- 1. einem Kapitalsbetrag von 292 000 Euro oder
-- 2. einem jährlichen Rentenbetrag von 17 520 Euro
+- 1. einem Kapitalsbetrag von 800 000 Euro oder
+- 2. einem jährlichen Rentenbetrag von 48 000 Euro
 für den einzelnen Verletzten begrenzt.
 (2) Treffen Schäden, die mit einem Kapitalsbetrag abzufinden sind, mit Schäden zusammen, für die eine Rente zu gewähren ist, so kürzt sich der im Abs. 1 für die Rente festgesetzte Höchstbetrag um den Hundertsatz, den der zu leistende Kapitalsbetrag vom Kapitalshöchstbetrag ausmacht.
 (3) Im Falle der Tötung oder der Verletzung mehrerer Menschen durch dasselbe Ereignis haftet der Halter eines Kraftfahrzeugs insgesamt nur bis zu den im folgenden genannten Höchstbeträgen. Hierbei bleiben hinsichtlich der einzelnen Verletzten die in Abs. 1 genannten Höchstbeträge unberührt. Übersteigen die mehreren Menschen zu leistenden Ersätze die nachstehenden Höchstbeträge, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht. Die Gesamthöchstbeträge sind:
-- 1. für den Halter eines jeden Kraftfahrzeugs 876 000 Euro;
-- 2. für den Halter eines Omnibusses mit nicht mehr als 19 Plätzen (Sitz- und Stehplätzen) außer dem Lenkerplatz sowie für den Halter eines Lastkraftwagens mit mehr als acht, jedoch nicht mehr als 19 Plätzen außer dem Lenkerplatz überdies 876 000 Euro bezüglich der beförderten Menschen, für den Halter eines Omnibusses und den Halter eines Lastkraftwagens mit mehr als 19 Plätzen außer dem Lenkerplatz für je weitere angefangene fünf Plätze überdies je 438 000 Euro bezüglich der beförderten Menschen;
-- 3. für den Halter eines Kraftfahrzeugs zur Beförderung gefährlicher Güter überdies 1 314 000 Euro für Schäden infolge der gefährlichen Beschaffenheit des Gutes; für Kraftfahrzeuge, die nicht ausschließlich oder überwiegend zur Beförderung gefährlicher Güter bestimmt sind, gilt dies nur für die Dauer des Transports gefährlicher Güter.
+- 1. für den Halter eines jeden Kraftfahrzeugs 2 400 000 Euro;
+- 2. für den Halter eines Omnibusses mit nicht mehr als 19 Plätzen (Sitz- und Stehplätzen) außer dem Lenkerplatz sowie für den Halter eines Lastkraftwagens mit mehr als acht, jedoch nicht mehr als 19 Plätzen außer dem Lenkerplatz überdies 2 400 000 Euro bezüglich der beförderten Menschen, für den Halter eines Omnibusses und den Halter eines Lastkraftwagens mit mehr als 19 Plätzen außer dem Lenkerplatz für je weitere angefangene fünf Plätze überdies je 1 200 000 Euro bezüglich der beförderten Menschen;
+- 3. für den Halter eines Kraftfahrzeugs, mit dem gefährliche Güter gemäß den in § 2 Z 1 des Gefahrgutbeförderungsgesetzes, BGBl. I Nr. 145/1998, in der jeweils geltenden Fassung angeführten Vorschriften befördert werden und das gemäß diesen Vorschriften zu kennzeichnen ist, überdies 3 600 000 Euro für Schäden infolge der gefährlichen Beschaffenheit des Gutes.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40021405","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40055773","since":"2004-10-01","amended_by":"BGBl. I Nr. 115/2004"} -->
 
 § 16. (1) Die in diesem Bundesgesetz festgesetzte Haftung für Schäden an Sachen ist, selbst wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden, der Höhe nach mit folgenden Beträgen begrenzt:
-- 1. für den Halter eines jeden Kraftfahrzeugs oder den Betriebsunternehmer einer Eisenbahn (§ 2) bei einem Unfall aus dem Betrieb des Kraftfahrzeugs oder der Eisenbahn mit 145 000 Euro;
-- 2. für den Halter eines Kraftfahrzeugs zur Beförderung gefährlicher Güter überdies mit 1 314 000 Euro für Schäden infolge der gefährlichen Beschaffenheit des Gutes; für Kraftfahrzeuge, die nicht ausschließlich oder überwiegend zur Beförderung gefährlicher Güter bestimmt sind, gilt dies nur für die Dauer des Transports gefährlicher Güter.
+- 1. für den Halter eines jeden Kraftfahrzeugs oder den Betriebsunternehmer einer Eisenbahn (§ 2) bei einem Unfall aus dem Betrieb des Kraftfahrzeugs oder der Eisenbahn mit 400 000 Euro;
+- 2. für den Halter eines Kraftfahrzeugs, mit dem gefährliche Güter gemäß den in § 2 Z 1 des Gefahrgutbeförderungsgesetzes, BGBl. I Nr. 145/1998, in der jeweils geltenden Fassung angeführten Vorschriften befördert werden und das gemäß diesen Vorschriften zu kennzeichnen ist, überdies mit 3 600 000 Euro für Schäden infolge der gefährlichen Beschaffenheit des Gutes.
 (2) Sind auf Grund desselben Ereignisses an mehrere Geschädigte Ersätze zu leisten, die insgesamt die im Abs. 1 genannten Höchstbeträge übersteigen, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.
 (3) Für Schäden an Liegenschaften durch einen Unfall aus dem Betrieb einer Eisenbahn gelten die Haftungsbegrenzungen des Abs. 1 nicht.
 
@@ -179,9 +179,9 @@ Inkrafttreten.
 (3) Die §§ 2, 3, 15, 16 und 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2004 treten mit 1. Oktober 2004 in Kraft. Die geänderten Bestimmungen sind auf Unfälle anzuwenden, die sich nach dem 30. September 2004 ereignet haben.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12026273","since":"1968-03-01","amended_by":"BGBl. Nr. 69/1968"} -->
+<!-- {"label":"§ 22","id":"NOR40055775","since":"2004-10-01","amended_by":"BGBl. I Nr. 115/2004"} -->
 
-Aufhebung bisheriger Vorschriften.
+**Aufhebung bisheriger Vorschriften.**
 § 22. (1) Soweit der § 23 nichts anderes bestimmt, werden mit dem Inkrafttreten dieses Bundesgesetzes folgende Vorschriften aufgehoben:
 - 1. Verordnung zur Einführung des Reichshaftpflichtgesetzes in den Reichsgauen der Ostmark und im Reichsgau Sudetenland vom 3. Mai 1940, Deutsches RGBl. I S 713, soweit sie sich auf Eisenbahnen bezieht,
 - 2. Gesetz, betreffend die Verbindlichkeit zum Schadenersatz für die bei dem Betriebe von Eisenbahnen, Bergwerken usw. herbeigeführten Tötungen und Körperverletzungen vom 7. Juni 1871, Deutsches RGBl. S. 207, soweit es sich auf Eisenbahnen bezieht;
@@ -195,7 +195,7 @@ Aufhebung bisheriger Vorschriften.
 (3) Unberührt bleiben:
 - 1. die §§ 1 und 19 Abs. 2 Eisenbahngesetz 1957, BGBl. Nr. 60,
 - 2. der § 1 Abs. 4 Kraftfahrgesetz 1967, BGBl. Nr. 267,
-- 3. das Atomhaftpflichtgesetz, BGBl. Nr. 117/1964,
+- 3. das Atomhaftungsgesetz 1999, BGBl. I Nr. 170/1998,
 - 4. das Allgemeine Sozialversicherungsgesetz, BGBl. Nr. 189/1955,
 - 5. Bestimmungen in Staatsverträgen, soweit sie die Haftung für Schäden aus Unfällen beim Betrieb von Eisenbahnen regeln.
 
