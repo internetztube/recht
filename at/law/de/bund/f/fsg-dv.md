@@ -272,6 +272,12 @@ Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen
   - 4. Personen mit mindestens dreijähriger Erfahrung in der Verkehrssicherheitsarbeit oder Jugendarbeit, die in den Bereichen Rechtskunde, Sicherheits- und Gefahrenlehre und psychologische Situationen des Jugendlichen besonders unterwiesen worden sind, wenn sie bei einer in § 12 genannten Institution tätig sind oder
   - 5. Organe der Straßenaufsicht, insbesondere der Bundessicherheitswache und der Bundesgendarmerie, mit besonderen Erfahrungen bei der Vollziehung verkehrsrechtlicher Vorschriften sowie in der Verkehrssicherheitsarbeit oder Jugendarbeit.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12157979","since":"1997-11-01","amended_by":"BGBl. II Nr. 274/2009"} -->
+
+**Verständigungspflichten**
+§ 13. Den für den Wohnsitz des Ausweisinhabers örtlich zuständigen Behörden erster Instanz sind innerhalb einer Woche jene Personen bekanntzugeben, denen ein Mopedausweis ausgestellt wurde. Der Landeshauptmann kann im Ermächtigungsbescheid dem Ermächtigten auch das Recht zur Ausstellung von Duplikaten (§ 31 Abs. 4 FSG) der von ihm ausgestellten Mopedausweise übertragen. In diesem Fall ist auch die Ausstellung von Duplikaten der Behörde bekanntzugeben.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12157980","since":"1997-11-01"} -->
 
