@@ -1627,7 +1627,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (5) Den nachstehend angeführten Lehrern der Verwendungsgruppe L 3 gebührt eine Dienstzulage:
 - 1. Fremdsprachlehrern an Hauptschulen und Polytechnischen Schulen,
 - 2. Musiklehrern an mittleren und höheren Schulen sowie an den den Akademien verwandten Lehranstalten mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
-- 3. Lehrern für Werkerziehung an Hauptschulen, Sonderschulen, Polytechnischen Schulen oder hauswirtschaftlichen Berufsschulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
+- 3. Lehrern für Werkerziehung an Hauptschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
 - 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
 Lehrern, die auf den in Z 3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Verwendungsgruppe L 2b 1 angehören.
 (6) Die im Abs. 5 angeführte Dienstzulage beträgt
@@ -1667,7 +1667,7 @@ unterrichten und die Ernennungserfordernisse für die entsprechenden Verwendunge
 (7) Lehrern der Verwendungsgruppen L 3 und L 2b 1, die
 - 1. die im § 58 Abs. 5 Z 3 und 4 angeführte Befähigung aufweisen und
 - 2. auf einem der in diesen Bestimmungen angeführten Arbeitsplätze verwendet werden, ohne auf eine entsprechende Planstelle ernannt zu sein,
-gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß der im § 58 Abs. 6 für die betreffende Verwendungsgruppe vorgesehenen Dienstzulage. Die im § 58 Abs. 6 Satz 2 und 3 vorgesehene Erhöhung kommt dabei nur bei einer Verwendung an Polytechnischen Schulen und an hauswirtschaftlichen Berufsschulen in Betracht. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
+gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß der im § 58 Abs. 6 für die betreffende Verwendungsgruppe vorgesehenen Dienstzulage. Die im § 58 Abs. 6 Satz 2 und 3 vorgesehene Erhöhung kommt dabei nur bei einer Verwendung an Polytechnischen Schulen in Betracht. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (8) Kindergärtnerinnen und Horterzieherinnen der Verwendungsgruppe
 L 2b 1 sowie Erziehern der Verwendungsgruppe L 2b 1, die
 - 1. eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder eine Befähigungsprüfung für Erzieher aufweisen und
