@@ -25,10 +25,11 @@ Bewerbung um die Aufnahme in den Bundesdienst und um Funktionen und Arbeitsplät
 beinhalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12109173","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 2","id":"NOR12113957","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Abschnitt II
-Auszuschreibende Funktionen und Arbeitsplätze
+**Abschnitt II**
+**Auszuschreibende Funktionen und Arbeitsplätze**
+**Leitungsfunktionen in Zentralstellen**
 § 2. (1) Vor der Betrauung einer Person mit der Leitung einer der folgenden Organisationseinheiten in einer Zentralstelle ist die betreffende Funktion, soweit sie nicht einer niedrigeren Funktionsgruppe als der Funktionsgruppe 5 der Verwendungsgruppe A 1 zugeordnet ist, auszuschreiben:
 - 1. Sektionen,
 - 2. Gruppen,
@@ -40,16 +41,17 @@ Auszuschreibende Funktionen und Arbeitsplätze
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12112339","since":"1997-01-01","amended_by":"BGBl. Nr. 758/1996"} -->
+<!-- {"label":"§ 3","id":"NOR12113958","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
+Leitung von nachgeordneten Dienststellen
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
 - 1. im Bereich des Bundeskanzleramtes:
   - a) Österreichisches Staatsarchiv,
   - b) Österreichisches Statistisches Zentralamt,
-  - c) Amt der Wiener Zeitung,
-  - d) Bundesanstalten für Lebensmitteluntersuchung;
+  - c) Generalsekretariat des Österreichischen Bundestheaterverbandes,
+  - d) Bundesanstalten für Lebensmitteluntersuchung,
 - 2. im Bereich des Bundesministeriums für auswärtige
-Angelegenheiten: Kulturinstitute;
+Angelegenheiten: Kulturinstitute,
 - 3. im Bereich des Bundesministeriums für wirtschaftliche
 Angelegenheiten:
   - a) Bundesbaudirektion Wien für Wien, Niederösterreich und Burgenland,
@@ -58,58 +60,47 @@ Angelegenheiten:
   - d) Österreichisches Patentamt,
   - e) Bundesgebäudeverwaltungen II,
   - f) Burghauptmannschaft in Wien,
-  - g) Schloßhauptmannschaft Schönbrunn;
-- 4. im Bereich des Bundesministeriums für Arbeit und Soziales
+- 4. im Bereich des Bundesministeriums für Arbeit, Gesundheit und Soziales:
   - a) Arbeitsinspektorate,
-  - b) Bundesämter für Soziales und Behindertenwesen;
+  - b) Bundesämter für Soziales und Behindertenwesen,
 - 5. im Bereich des Bundesministeriums für Finanzen:
   - a) Bundespensionsamt,
   - b) Finanzlandesdirektionen,
   - c) Finanzprokuratur,
-  - d) Österreichisches Postsparkassenamt,
-  - e) Hauptpunzierungs- und Probieramt,
-  - f) Verwertungsstelle des Österreichischen Branntweinmonopols,
+  - d) Hauptpunzierungs- und Probieramt,
 - 6. im Bereich des Bundesministeriums für Inneres:
   - a) Sicherheitsdirektionen,
   - b) Bundespolizeidirektionen,
-  - c) Landesgendarmeriekommanden;
+  - c) Landesgendarmeriekommanden,
 - 7. im Bereich des Bundesministeriums für Justiz:
   - a) Justizanstalten,
   - b) Dienststellen für Bewährungshilfe;
 - 8. im Bereich des Bundesministeriums für Landesverteidigung:
-  - a) Armeekommando,
-  - b) Korpskommanden,
-  - c) Landesverteidigungsakademie,
-  - d) Theresianische Militärakademie,
-  - e) Heeresgeschichtliches Museum,
-  - f) Militärkommanden,
-  - g) Kommando der Fliegerdivision,
-  - h) Kommando der Panzergrenadierdivision,
-  - i) Heeres-Materialamt;
-- 9. im Bereich des Bundesministeriums für Land- und Forstwirtschaft:
-  - a) Österreichische Bundesforste,
-  - b) alle dem Bundesministerium für Land- und Forstwirtschaft unmittelbar unterstellten Dienststellen;
-- 10. im Bereich des Bundesministeriums für Umwelt, Jugend und Familie:
-Umweltbundesamt;
-- 11. im Bereich des Bundesministeriums für Unterricht, Kunst und Sport:
-Generalsekretariat des Österreichischen Bundestheaterverbandes;
-- 12. im Bereich des Bundesministeriums für Unterricht und kulturelle Angelegenheiten:
+  - a) Korpskommanden,
+  - b) Landesverteidigungsakademie,
+  - c) Theresianische Militärakademie,
+  - d) Heeresgeschichtliches Museum,
+  - e) Militärkommanden,
+  - f) Kommando der Fliegerdivision,
+  - g) Heeres-Materialamt,
+- 9. im Bereich des Bundesministeriums für Land- und Forstwirtschaft: alle dem Bundesministerium für Land- und Forstwirtschaft unmittelbar unterstellten Dienststellen,
+- 10. im Bereich des Bundesministeriums für Umwelt, Jugend und Familie: Umweltbundesamt,
+- 11. im Bereich des Bundesministeriums für Unterricht und kulturelle Angelegenheiten:
   - a) Österreichische Nationalbibliothek,
   - b) Bundesdenkmalamt,
   - c) Staatliche Sammlungen,
-  - d) Museen;
-- 13. im Bereich des Bundesministeriums für Wissenschaft, Verkehr und Kunst:
+  - d) Museen,
+- 12. im Bereich des Bundesministeriums für Wissenschaft und Verkehr:
   - a) Zentralanstalt für Meteorologie und Geodynamik,
   - b) Institut für österreichische Geschichtsforschung,
-  - c) Bundesforschungs- und Prüfzentrum Arsenal,
-  - d) Bundesprüfanstalt für Kraftfahrzeuge,
-  - e) Geologische Bundesanstalt,
-  - f) Österreichisches Archäologisches Institut;
-- 14. im Bereich sämtlicher Ressorts:
-Leitung einer in den Z 1 bis 13 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
+  - c) Bundesprüfanstalt für Kraftfahrzeuge,
+  - d) Geologische Bundesanstalt,
+  - e) Österreichisches Archäologisches Institut,
+- 13. im Bereich sämtlicher Ressorts:
+Leitung einer in den Z 1 bis 12 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12114049","since":"1997-01-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 4","id":"NOR12113959","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 §4. (1) Vor der Betrauung einer Person mit einem Arbeitsplatz bei einer nachgeordneten Dienststelle, der nicht unter §3 fällt, ist dieser auszuschreiben, wenn dieser Arbeitsplatz
 - 1. der Funktionsgruppe 5 der Verwendungsgruppen A 1, M BO 1 oder M ZO 1 oder
@@ -121,7 +112,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (3) (Anm.: aufgehoben durch BGBl.I Nr.61/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12114050","since":"1997-01-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 5","id":"NOR12113960","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Abschnitt III
 Ausschreibung und Bewerbung
@@ -135,17 +126,19 @@ Ausschreibung und Bewerbung
 (8) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen darf.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12104162","since":"1990-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR12113961","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
+**Bewerbung**
 § 6. (1) Bewerber um die im Abschnitt II angeführten Funktionen oder Arbeitsplätze haben in ihrem Bewerbungsgesuch die Gründe anzuführen, die sie für die Ausübung dieser Funktion oder die Erfüllung der Aufgaben des Arbeitsplatzes als geeignet erscheinen lassen.
 (2) Die Bewerbungsgesuche sind unmittelbar bei der ausschreibenden Stelle einzubringen.
-(3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke, wie zB „Bewerber'', „Beamter'', „Inhaber der Funktion'', „Leiter'', „Vorsitzender'', umfassen Frauen und Männer gleichermaßen.
+(3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke, wie zB „Bewerber“, „Beamter“, „Inhaber der Funktion“, „Leiter“, „Vorsitzender“, umfassen Frauen und Männer gleichermaßen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12105039","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 7","id":"NOR12113962","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **Abschnitt IV**
 **Arten und Zusammensetzung der Begutachtungskommissionen**
+**Gemeinsame Bestimmungen**
 § 7. (1) Bei den für die Ausschreibung zuständigen Stellen (§ 5 Abs. 1) sind Begutachtungskommissionen, und zwar
 - 1. für Ausschreibungen gemäß den §§ 2 und 3 Begutachtungskommissionen im Einzelfall und
 - 2. für Ausschreibungen gemäß § 4 ständige Begutachtungskommissionen,
@@ -157,8 +150,9 @@ einzurichten.
 (6) (Verfassungsbestimmung) Die Mitglieder der Begutachtungskommissionen sind in Ausübung dieses Amtes selbständig und unabhängig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12104166","since":"1990-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR12113963","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
+Ständige Begutachtungskommission
 § 8. Für die ständigen Begutachtungskommissionen (§ 7 Abs. 1 Z 2) gilt ferner:
 - 1. Die Funktionsdauer beträgt fünf Jahre.
 - 2. Für jedes Mitglied ist für den Fall seiner Verhinderung und, um eine dem § 7 Abs. 2 letzter Satz entsprechende Zusammensetzung der Begutachtungskommission zu ermöglichen, die erforderliche Zahl von Ersatzmitgliedern zu bestellen.
@@ -167,10 +161,11 @@ einzurichten.
 - 5. Bei Bedarf ist die Begutachtungskommission durch Neubestellung von Kommissionsmitgliedern (Ersatzmitgliedern) für den Rest der Funktionsdauer zu ergänzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12106606","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 9","id":"NOR12113964","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Abschnitt V
 Tätigkeit der Begutachtungskommission
+Prüfung der Bewerbungsgesuche
 § 9. (1) Die Begutachtungskommission hat die einlangenden Bewerbungsgesuche, insbesondere die im Sinne des § 6 Abs. 1 darin angeführten Gründe, zu prüfen und sich - soweit erforderlich, auch in Form eines Bewerbungsgespräches - einen Eindruck über die Gesamtpersönlichkeit, die Fähigkeiten, die Motivationen, die Kenntnisse, die Fertigkeiten, die Ausbildung und die Erfahrungen der Bewerber zu verschaffen. Das Bewerbungsgespräch kann
 - 1. entweder mit jedem einzelnen Bewerber gesondert oder
 - 2. auf Beschluß der Begutachtungskommission in einer Form geführt werden, die einer anderen allgemein anerkannten Methode der Personalauswahl entspricht.
@@ -179,20 +174,23 @@ Tätigkeit der Begutachtungskommission
 (4) Die Eignung ist insbesondere auf Grund der bisherigen Berufserfahrung und einschlägigen Verwendung der Bewerber, ihrer Fähigkeit zur Menschenführung, ihrer organisatorischen Fähigkeiten und - wenn der Bewerber bereits in einem öffentlichen Dienstverhältnis steht - auf Grund der bisher erbrachten Leistungen festzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12104170","since":"1990-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR12113965","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
+Gutachten
 § 10. Die Begutachtungskommission hat nach den erforderlichen Erhebungen und unter Berücksichtigung ihrer Ergebnisse der ausschreibenden Stelle ein begründetes Gutachten zu erstatten. Das Gutachten hat zu enthalten:
 - 1. die Angabe, welche der Bewerber als nicht geeignet und welche Bewerber als geeignet anzusehen sind und
 - 2. welche von den geeigneten Bewerbern in höchstem, welche in hohem und welche in geringerem Ausmaß geeignet sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12105040","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 11","id":"NOR12113966","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
+**Anwendung des AVG**
 § 11. Auf das Verfahren der Begutachtungskommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12111923","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 12","id":"NOR12113967","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
+Sitzungen der Begutachtungskommission
 § 12. (1) Die Sitzungen der Begutachtungskommission sind vom Vorsitzenden vorzubereiten und einzuberufen.
 (2) Zur Beschlußfähigkeit der Begutachtungskommission ist die Anwesenheit sämtlicher gemäß § 7 Abs. 2 entsendeter und gegebenenfalls gemäß § 8 Z 2 in Betracht kommender Mitglieder erforderlich. Sind zu einer ordnungsgemäß einberufenen Sitzung nicht alle Mitglieder erschienen, so hat der Vorsitzende frühestens nach Ablauf von zwei Wochen eine neuerliche Sitzung einzuberufen. Sind auch zu dieser Sitzung nicht alle Mitglieder erschienen, so hat der Vorsitzende frühestens nach Ablauf von zwei weiteren Wochen eine dritte Sitzung einzuberufen. Auf dieser und auf den folgenden Sitzungen ist die Begutachtungskommission auch dann beschlußfähig, wenn außer dem Vorsitzenden mindestens ein weiteres Mitglied anwesend ist.
 (3) Die Begutachtungskommission hat ihre Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
@@ -201,39 +199,41 @@ Tätigkeit der Begutachtungskommission
 (6) Hat jedoch bei der Abstimmung wegen Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag gegeben, so können die bei der Abstimmung in der Minderheit gebliebenen Kommissionsmitglieder stattdessen beschließen, der ausschreibenden Stelle gemeinsam ein eigenes Gutachten vorzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12104176","since":"1990-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR12113968","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
+**Geschäftsordnung**
 § 13. (1) Die näheren Bestimmungen über die Geschäftsordnung der Begutachtungskommissionen sind von der Bundesregierung durch Verordnung (Geschäftsordnung) zu erlassen.
 (2) Für die Sacherfordernisse und die Besorgung der Verwaltungsgeschäfte, die mit der Tätigkeit einer Begutachtungskommission verbunden sind, hat die für die Ausschreibung zuständige Stelle vorzusorgen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12104178","since":"1990-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR12113969","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
+**Vertraulichkeit**
 § 14. Der Inhalt und die Auswertung der Bewerbungsgesuche sowie das Bewerbungsgespräch sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu bewahren. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12104179","since":"1990-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR12113970","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
+Rechtsstellung der Bewerber und Bewerberinnen
 § 15. (1) Der Bewerber hat keinen Rechtsanspruch auf Betrauung mit der ausgeschriebenen Funktion oder dem Arbeitsplatz. Er hat keine Parteistellung.
 (2) Wird ein Bewerber mit der ausgeschriebenen Funktion betraut, der nach dem Gutachten der Kommission eine geringere Eignung aufweist als wenigstens ein anderer Mitbewerber, so sind dem zuständigen Zentralausschuß der Personalvertretung auf dessen Verlangen die Gründe, die für die Betrauung maßgebend waren, mitzuteilen.
 (3) Nach der Vergabe der Funktion (des Arbeitsplatzes) hat die ausschreibende Stelle alle Bewerber, die nicht berücksichtigt worden sind, hievon formlos zu verständigen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12109176","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 16","id":"NOR12113971","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 ABSCHNITT VI
 WEITERBESTELLUNG
 Anwendungsbereich
-§ 16. (1) Ist eine Person nach dem Beamten-Dienstrechtsgesetz 1979 (BDG 1979), BGBl. Nr. 333, oder nach § 9 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, befristet mit einer Funktion betraut worden, hat der Leiter der zuständigen Zentralstelle spätestens drei Monate vor Ablauf der Bestellungsdauer dem Inhaber der Funktion schriftlich mitzuteilen, ob er neuerlich mit dieser Funktion betraut (weiterbestellt) wird.
+§ 16. (1) Ist eine Person nach dem Beamten-Dienstrechtsgesetz 1979 (BDG 1979), BGBl. Nr. 333, oder nach § 9 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, befristet mit einer Funktion betraut worden und beabsichtigt der Leiter der zuständigen Zentralstelle, den Inhaber dieser Funktion nicht neuerlich mit dieser Funktion zu betrauen (weiterzubestellen), so hat er ihm dies spätestens drei Monate vor Ablauf der Bestellungsdauer schriftlich mitzuteilen.
 (2) Abs. 1 und die §§ 17 bis 19 sind auf Funktionen in Dienstbereichen nicht anzuwenden, bei denen es nach der Natur des Dienstes notwendig ist, die Bediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12109177","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 17","id":"NOR12113972","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Antrag an die Weiterbestellungskommission
+**Antrag an die Weiterbestellungskommission**
 § 17. (1) Wird dem Inhaber der Funktion gemäß § 16 Abs. 1 mitgeteilt, daß eine Weiterbestellung nicht erfolgt, so kann dieser binnen zwei Wochen ab Zustellung dieser Mitteilung die Erstellung eines Gutachtens über seine Bewährung in der Funktion, insbesondere hinsichtlich der fachlichen Qualifikation, der Fähigkeit zur Menschenführung und der organisatorischen Fähigkeiten und die Eignung zur weiteren Ausübung der Funktion, durch eine Weiterbestellungskommission beantragen.
-(2) Das gleiche gilt, wenn die im § 16 Abs. 1 angeführte Mitteilung nicht fristgerecht erfolgt. In diesem Fall beginnt die zweiwöchige Antragsfrist mit dem Beginn der im § 16 Abs. 1 angeführten dreimonatigen Frist zu laufen.
-(3) Stellt der Bedienstete einen Antrag nach Abs. 1 oder 2, hat der Leiter der zuständigen Zentralstelle dafür zu sorgen, daß für den Anlaßfall innerhalb von vier Wochen bei der Zentralstelle eine Weiterbestellungskommission eingerichtet wird.
+(2) Stellt der Bedienstete einen Antrag nach Abs. 1, hat der Leiter der zuständigen Zentralstelle dafür zu sorgen, daß für den Anlaßfall innerhalb von vier Wochen bei der Zentralstelle eine Weiterbestellungskommission eingerichtet wird.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12109178","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -247,11 +247,11 @@ Antrag an die Weiterbestellungskommission
 - 2. Die Weiterbestellungskommission hat ihr Gutachten innerhalb von zehn Wochen ab der Antragstellung zu erstatten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12109179","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 19","id":"NOR12113973","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Folgen der Weiterbestellung und der Nichtweiterbestellung
+**Folgen der Weiterbestellung und der Nichtweiterbestellung**
 § 19. (1) Im Falle einer Weiterbestellung bedarf es keines neuerlichen Ausschreibungsverfahrens nach diesem Bundesgesetz.
-(2) Macht der Inhaber der Funktion in den Fällen des § 17 Abs. 1 oder 2 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
+(2) Macht der Inhaber der Funktion im Fall des § 17 Abs. 1 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12113974","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -312,7 +312,7 @@ Ausnahmen von der Ausschreibungspflicht
   - b) einen Zeitraum von zwei Jahren nicht übersteigt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12105047","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 25","id":"NOR12113980","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Fälle, in denen eine Ausschreibung nicht einzuleiten ist
 § 25. Eine Ausschreibung ist nicht einzuleiten:
@@ -321,8 +321,9 @@ Fälle, in denen eine Ausschreibung nicht einzuleiten ist
 - 3. für Bedienstete nach Art. 30 Abs. 5 B-VG,
 - 4. bei Besetzung einer Planstelle mit einem oder einer geeigneten Bediensteten einer inländischen Gebietskörperschaft oder eines Gemeindeverbandes,
 - 5. bei Besetzung einer Planstelle mit einem Teilnehmer oder einer Teilnehmerin an der Eignungsausbildung nach den §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86,
-- 6. bei Besetzung einer Planstelle mit einer Person, die sich bereits erfolgreich einem Ausschreibungs- oder Überprüfungsverfahren nach diesem Abschnitt für einen zumindest gleichwertigen Arbeitsplatz unterzogen hat und deren letzte Verwendung im Bundesdienst nicht länger als ein Jahr zurückliegt, und
-- 7. bei Besetzung einer Planstelle mit einer Person, die eine dreijährige erfolgreiche Verwendungsdauer im Bundesdienst auf einem zumindest gleichwertigen Arbeitsplatz (auf zumindest gleichwertigen Arbeitsplätzen) aufweist und
+- 6. bei Besetzung einer Planstelle mit einer Person, die sich bereits erfolgreich einem Ausschreibungs- oder Überprüfungsverfahren nach diesem Abschnitt für einen zumindest gleichwertigen Arbeitsplatz unterzogen hat und deren letzte Verwendung im Bundesdienst nicht länger als ein Jahr zurückliegt,
+- 7. bei Besetzung einer Planstelle mit einer Person, deren Bundesdienstverhältnis deswegen beendet wurde, weil die Einrichtung, an der sie tätig war, aus dem Bund ausgegliedert wurde.
+- 8. bei Besetzung einer Planstelle mit einer Person, die eine dreijährige erfolgreiche Verwendungsdauer im Bundesdienst auf einem zumindest gleichwertigen Arbeitsplatz (auf zumindest gleichwertigen Arbeitsplätzen) aufweist und
   - a) deren letzte Verwendung im Bundesdienst nicht länger als drei Jahre zurückliegt oder
   - b) die wegen der Betreuung eines Kindes aus dem Bundesdienst ausgeschieden ist und spätestens mit Beginn der Schulpflicht dieses Kindes oder eines weiteren von ihr zu betreuenden Kindes wieder in den Bundesdienst aufgenommen werden will.
 
@@ -903,7 +904,7 @@ Entscheidung über die Verlängerung des Dienstverhältnisses
 sind anstelle dieses Bundesgesetzes anzuwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12109184","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 83","id":"NOR12113981","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Ausnahmen von der Anwendung des Abschnittes VII
 § 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
@@ -916,7 +917,10 @@ Ausnahmen von der Anwendung des Abschnittes VII
 - 7. künstlerisches und technisches Personal der Bundestheater und künstlerische Mitglieder der Hofmusikkapelle,
 - 8. Bereiter der Spanischen Reitschule und
 - 9. Piloten und Pilotinnen sowie Flugverkehrsleiter und Flugverkehrsleiterinnen.
-(2) Abschnitt VII ist ferner auf die Besetzung von Planstellen nicht anzuwenden, die ausschließlich für begünstigte Behinderte im Sinne des § 2 Abs. 1 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, vorgesehen sind.
+(2) Abschnitt VII ist ferner auf die Besetzung von Planstellen nicht anzuwenden, die ausschließlich für
+- 1. begünstigte Behinderte im Sinne des § 2 Abs. 1 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, oder
+- 2. die Beschäftigung von älteren Arbeitslosen nach Punkt 2 des Allgemeinen Teiles des Stellenplanes, Anlage III des für das jeweilige Finanzjahr geltenden Bundesfinanzgesetzes,
+vorgesehen sind.
 (3) Unter den nachstehend angeführten Voraussetzungen ist außerdem die Besetzung von Planstellen für folgende Verwendungen von der Anwendung des Abschnittes VII ausgenommen:
 - 1. Militärpersonen (mit Ausnahme der Verwendungsgruppen M BO 1 und M ZO 1),
   - a) deren letzte Verwendung im Bundesdienst oder
@@ -984,7 +988,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12112332","since":"1996-11-30","amended_by":"BGBl. Nr. 654/1996"} -->
+<!-- {"label":"§ 90","id":"NOR12113982","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **Inkrafttreten**
 § 90. (1) (Verfassungsbestimmung) § 7 Abs. 6, § 18 Abs. 3 und § 34 Abs. 1 treten mit 1. September 1991 in Kraft.
@@ -1001,11 +1005,14 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 10. § 2, § 4, § 5 Abs. 1 und 4, die Überschrift zu Abschnitt VI, die §§ 16 und 17 samt Überschriften, die Überschrift zu § 18, § 18 Abs. 1 und 4, § 19 samt Überschrift, § 22 Abs. 6, § 50 Abs. 2 Z 2 lit. b, § 54 Z 1, § 64 Z 1 bis 3, § 83 Abs. 3 bis 6 und § 83a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 mit 1. Jänner 1995,
 - 11. § 28 samt Überschrift, § 36a samt Überschrift und § 58 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 sowie der Entfall des § 53 samt Überschrift mit 1. Jänner 1995,
 - 12. § 83a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 mit 1. Jänner 1995,
-- 12. in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 treten in Kraft:
+- 13. in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 treten in Kraft:
   - a) § 3 Z 12 und 13, § 64 samt Überschrift und § 87 Z 1 mit 1. Mai 1996,
   - b) § 5 Abs. 4 bis 8, § 12 Abs. 5, § 20 samt Überschrift und § 46 Abs. 1 mit dem auf die Verlautbarung des Bundesgesetzes BGBl. Nr. 375/1996 folgenden Tag;
-- 13. (Anm.: Z 13 wurde nicht vergeben)
-- 14. § 3 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 654/1996 tritt mit 1. Juli 1996 in Kraft.
+- 14. § 3 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 654/1996 tritt mit 1. Juli 1996 in Kraft,
+- 15. § 3 Z 5 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 758/1996 mit 1. Jänner 1997,
+  - 16. a) § 5 Abs. 1 und 7 und die Aufhebung des § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 mit 1. Jänner 1997,
+  - b) § 20 Abs. 1, § 23 Abs. 3, § 41 Abs. 1, § 42 Abs. 2 und 3, § 44 Abs. 1 und § 49 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 mit 15. Februar 1997,
+  - c) die Überschrift vor § 2, § 3 samt Überschrift, die Überschriften vor den §§ 4 bis 15, § 16 Abs. 1, § 17, § 19 Abs. 2, § 25 Z 6 bis 8 und § 83 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 mit 1. Juli 1997.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem Tag seiner Kundmachung erlassen werden. Sie dürfen jedoch frühestens mit dem 1. Jänner 1990 in Kraft gesetzt werden.
 (4) Abweichend vom Abs. 2
 - 1. sind Aufnahmen als Ersatzkräfte gemäß § 24 Z 1 in der ab 1. September 1991 geltenden Fassung bereits ab 1. Juli 1991 zulässig,
