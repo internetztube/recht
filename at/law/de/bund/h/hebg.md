@@ -164,7 +164,7 @@ Qualifikationsnachweis - Inland
 - 3. einer Bundeshebammenlehranstalt nach dem Bundesgesetz betreffend die Regelung des Hebammenwesens, BGBl. Nr. 214/1925.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40031682","since":"2002-06-26","amended_by":"BGBl. I Nr. 92/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40031683","since":"2003-01-01","amended_by":"BGBl. I Nr. 92/2002"} -->
 
 **Qualifikationsnachweis – EWR**
 § 12. (1) Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise, die von einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) nach dessen Inkrafttreten ausgestellt wurden, gelten als Qualifikationsnachweise, wenn diese im Anhang der Richtlinie 80/154/EWG vom 21. Jänner 1980 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise für Hebammen und über die Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (CELEX-Nr.: 380L0154) angeführt sind.
@@ -264,21 +264,13 @@ Ergänzungsausbildung und -prüfung
 erfolgen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12143558","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 19","id":"NOR40029548","since":"2003-01-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 Freiberufliche Berufsausübung
 § 19. (1) Für die freiberufliche Berufsausübung gemäß § 18 Z 1 ist ein Berufssitz in Österreich erforderlich.
-(2) Die freiberufliche Berufsausübung bedarf einer Bewilligung des auf Grund eines Berufssitzes zuständigen Landeshauptmannes. Voraussetzung für die Erteilung einer Bewilligung ist
-- 1. die Eigenberechtigung,
-- 2. ein Qualifikationsnachweis (§§ 11 bis 13),
-- 3. die für die Ausübung des Berufes notwendige Vertrauenswürdigkeit, über die eine Strafregisterbescheinigung oder bei Staatsangehörigen einer Vertragspartei des EWR-Abkommens ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates ausgestellt worden ist, und
-- 4. die für die Ausübung des Berufes notwendige gesundheitliche Eignung, über die ein ärztliches Zeugnis oder bei Staatsangehörigen einer Vertragspartei des EWR-Abkommens ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates ausgestellt worden ist.
-(3) Die in Abs. 2 Z 3 und 4 geforderten Nachweise dürfen bei Vorlage nicht älter als drei Monate sein.
-(4) Der Landeshauptmann hat über den Antrag auf Erteilung einer Bewilligung zur freiberuflichen Berufsausübung ohne unnötigen Aufschub, jedoch spätestens drei Monate nach Einreichung der vollständigen Unterlagen zu entscheiden.
-(5) Der Landeshauptmann hat eine Abschrift der erteilten Bewilligung dem Österreichischen Hebammengremium zu übermitteln.
-(6) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen.
-(7) Berufssitz ist der Ort, an dem oder von dem aus die freiberufliche Tätigkeit regelmäßig ausgeübt wird.
-(8) Jede Änderung des Berufssitzes ist dem Landeshauptmann und dem Österreichischen Hebammengremium anzuzeigen.
+(2) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen.
+(3) Berufssitz ist der Ort, an dem oder von dem aus die freiberufliche Tätigkeit regelmäßig ausgeübt wird.
+(4) Jede Begründung und Änderung eines Berufssitzes ist dem Österreichischen Hebammengremium anzuzeigen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12137393","since":"1994-04-29"} -->
@@ -527,14 +519,14 @@ eingerichtet werden.
 (3) Die Landesgeschäftsstellen des Österreichischen Hebammengremiums haben in ihre Aufschrift einen auf ihren Wirkungskreis hinweisenden Zusatz aufzunehmen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12137414","since":"1994-04-29"} -->
+<!-- {"label":"§ 40","id":"NOR40029550","since":"2003-01-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 Wirkungskreis
 § 40. (1) Das Österreichische Hebammengremium nimmt die gemeinsamen beruflichen, sozialen und wirtschaftlichen Belange der in Österreich tätigen Hebammen wahr, überwacht die Erfüllung der Berufspflichten der Hebammen und sorgt für die Wahrung des Berufsansehens des Hebammenstandes.
 (2) Das Österreichische Hebammengremium hat insbesondere folgende Aufgaben:
 - 1. Führen eines Verzeichnisses aller zur Berufsausübung in Österreich berechtigten Hebammen (Hebammenregister);
 - 2. Ausstellen von Hebammenausweisen gemäß § 16;
-- 3. Ausstellen der Bescheinigungen gemäß § 21 Abs. 4;
+- 3. Ausstellen der Bescheinigungen gemäß § 21 Abs. 4; Zulassung zur Berufsausübung gemäß § 12;
 - 4. Erstellen von Richtlinien für die Veranstaltung von Fortbildungskursen gemäß § 37 sowie Sorgetragung für deren Durchführung;
 - 5. Erstellen von Dokumentationsrichtlinien für freiberuflich tätige Hebammen;
 - 6. Zurverfügungstellen von Informationen über sanitätsrechtliche Vorschriften an Hebammen aus dem Europäischen Wirtschaftsraum, die ihren Beruf in Österreich ausüben;
@@ -671,12 +663,13 @@ Der Einhebungsmodus ist in der Beitragsordnung des Österreichischen Hebammengre
 (6) Rückständige Beiträge können durch politische Exekution eingetrieben werden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12137427","since":"1994-04-29"} -->
+<!-- {"label":"§ 53","id":"NOR40029553","since":"2003-01-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-Aufsicht
+**Aufsicht**
 § 53. (1) Das Österreichische Hebammengremium unterliegt der Aufsicht des Bundesministers für Gesundheit, Sport und Konsumentenschutz.
 (2) Die Satzung, die Geschäftsordnung, die Beitragsordnung, der Jahresvoranschlag und der Rechnungsabschluß bedürfen der Genehmigung des Bundesministers für Gesundheit, Sport und Konsumentenschutz.
 (3) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann gesetzwidrige Beschlüsse der Organe des Österreichischen Hebammengremiums aufheben.
+(4) Die Organe des Österreichischen Hebammengremiums gemäß § 45 Z 2 und 3 sind vom Bundesminister für soziale Sicherheit und Generationen abzuberufen, wenn sie ihre Befugnisse überschreiten, ihre Aufgaben vernachlässigen oder beschlussunfähig werden. Bei Abberufung des Gremialvorstandes hat der Bundesminister für soziale Sicherheit und Generationen einen Regierungskommissär zu ernennen und mit der provisorischen Geschäftsführung bis zur Durchführung der Wahlen zu betrauen. Bei Abberufung des Präsidiums ist § 49 Abs. 6 anzuwenden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12143759","since":"2002-01-01","amended_by":"BGBl. I Nr. 116/1999"} -->
@@ -686,7 +679,7 @@ Aufsicht
 § 54. (Anm.: tritt mit Ablauf des 31. Dezember 2001 außer Kraft)
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR12143562","since":"2002-01-01","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 54a","id":"NOR40031687","since":"2003-01-01","amended_by":"BGBl. I Nr. 92/2002"} -->
 
 § 54a. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
 - 1. eine Tätigkeit als Hebamme ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, oder
@@ -737,6 +730,11 @@ enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
 
 § 61. (1) 75 vH des Vermögens der Landeshebammengremien sowie der bestehenden Wohlfahrtseinrichtungen der Landeshebammengremien fließen dem Österreichischen Hebammengremium zu und sind von diesem weiter zu verwalten.
 (2) Die Gremialbeiträge sind bis zur Festlegung der Beitragsordnung durch die Hauptversammlung (§ 46) in der Höhe einzuheben, die in den Satzungen der Landeshebammengremien auf Grund des Hebammengesetzes 1963 vor Inkrafttreten dieses Gesetzes festgelegt worden sind.
+
+## § 61a
+<!-- {"label":"§ 61a","id":"NOR40029557","since":"2003-01-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+
+§ 61a. Die zum 1. Jänner 2003 anhängigen Verfahren gemäß § 12 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40031688","since":"2002-06-26","amended_by":"BGBl. I Nr. 92/2002"} -->
