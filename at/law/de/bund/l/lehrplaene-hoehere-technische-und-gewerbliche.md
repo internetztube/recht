@@ -114,7 +114,7 @@ Artikel III
 (2) Mit dem Inkrafttreten dieser Verordnung treten die in der Verordnung über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten und ihre Sonderformen, BGBl. Nr. 492/1977, in der Fassung der Verordnungen BGBl. Nr. 519/1982 und 109/1984 enthaltenen Lehrpläne der Höheren Lehranstalt für Berufstätige für Elektrotechnik (Anlage 2.2), der Höheren Lehranstalt für Berufstätige für elektrische Nachrichtentechnik und Elektronik (Anlage 2.3), des Kollegs für Elektrotechnik (Anlage 3.3.1) und des Kollegs für elektrische Nachrichtentechnik und Elektronik (Anlage 3.3.2) außer Kraft.
 
 ## Art. 3 § 1
-<!-- {"label":"Art. 3 § 1","id":"NOR12106537","since":"1992-09-01","amended_by":"BGBl. Nr. 682/1992"} -->
+<!-- {"label":"Art. 3 § 1","id":"NOR12107675","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Artikel III
 § 1. (1) Diese Verordnung tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) für den I. Jahrgang mit 1. September 1986, den II. Jahrgang mit 1. September 1987, den III. Jahrgang mit 1. September 1988, den IV. Jahrgang mit 1. September 1989 und den V. Jahrgang mit 1. September 1990 in Kraft.
@@ -127,9 +127,25 @@ Artikel III
 - 6. hinsichtlich des 6. Semesters mit Beginn des 2. Semesters des Schuljahres 1994/95,
 - 7. hinsichtlich des IV. Jahrganges mit 1. September 1995 und
 - 8. hinsichtlich des V. Jahrganges mit 1. September 1996.
+(3) Artikel I § 1 und § 2 sowie Artikel II (Anm.: idF BGBl. Nr. 734/1993) treten mit 1. September 1993 in Kraft.
+(4) Die Anlagen 1.3.2, 1.3.2.1, 1.4.8, 1.4.10, 1.7, 2.4.1, 2.6.1, 3.2.1, 4.6.1, 8.4.1 und 8.6.1 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 734/1993 treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) wie folgt in Kraft:
+- 1. hinsichtlich des I. Jahrganges und des 1. Semesters mit 1. September 1993,
+- 2. hinsichtlich des 2. Semesters mit Beginn des 2. Semesters des Schuljahres 1993/94,
+- 3. hinsichtlich des II. Jahrganges und des 3. Semesters mit 1. September 1994,
+- 4. hinsichtlich des 4. Semesters mit Beginn des 2. Semesters des Schuljahres 1994/95,
+- 5. hinsichtlich des III. Jahrganges und des 5. Semesters mit 1. September 1995,
+- 6. hinsichtlich des 6. Semesters mit Beginn des 2. Semesters des Schuljahres 1995/96,
+- 7. hinsichtlich des IV. Jahrganges und des 7. Semesters mit 1. September 1996,
+- 8. hinsichtlich des 8. Semesters mit Beginn des 2. Semesters des Schuljahres 1996/97 und
+- 9. hinsichtlich des V. Jahrganges mit 1. September 1997.
+(5) Die Anlage 1.6.2 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 734/1993 tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) wie folgt in Kraft:
+- 1. hinsichtlich des I. und II. Jahrganges mit 1. September 1993,
+- 2. hinsichtlich des III. Jahrganges mit 1. September 1994,
+- 3. hinsichtlich des IV. Jahrgangs mit 1. September 1995 und
+- 4. hinsichtlich des V. Jahrganges mit 1. September 1996.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR12106538","since":"1992-09-01","amended_by":"BGBl. Nr. 682/1992"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR12107676","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 § 2. (1) Mit dem Inkrafttreten dieser Verordnung treten die in der Verordnung über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten und ihre Sonderformen, BGBl. Nr. 492/1977, in der Fassung der Verordnungen BGBl. Nr. 519/1982 und 109/1984, enthaltenen Lehrpläne der Höheren Lehranstalt für Elektrotechnik (Anlage 1.3.1) sowie der Höheren Lehranstalt für elektrische Nachrichtentecknik und Elektronik (Anlage 1.3.2) außer Kraft.
 (2) Mit dem Inkrafttreten der Änderungen dieser Verordnung durch die Verordnung BGBl. Nr. 682/1992 treten folgende in der Verordnung über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten, BGBl. Nr. 492/1977, in der Fassung der Verordnungen BGBl. Nr. 519/1982, BGBl. Nr. 109/1984 und BGBl. Nr. 229/1987 enthaltenen Lehrpläne außer Kraft:
@@ -142,6 +158,14 @@ Artikel III
 - g) Höheren Lehranstalt für Reproduktions- und Drucktechnik (Anlage 1.6.3),
 - h) Kolleg für elektronische Datenverarbeitung und Organisation (Anlage 3.3.3) und
 - i) Kolleg für Berufstätige für elektronische Datenverarbeitung und Organisation (Anlage 4.3).
+(3) Mit dem Inkrafttreten der Änderungen dieser Verordnung durch die Verordnung BGBl. Nr. 734/1993 treten folgende in der Verordnung über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten, BGBl. Nr. 492/1977, in der Fassung der Verordnungen BGBl. Nr. 519/1982, BGBl. Nr. 109/1984 und BGBl. Nr. 229/1987 enthaltene Lehrpläne außer Kraft:
+- 1. Höhere Lehranstalt für Maschinenbau - Ausbildungszweig Waffentechnik (Anlage 1.4.8),
+- 2. Höhere Lehranstalt für Kunststofftechnik (Anlage 1.6.2),
+- 3. Höhere Lehranstalt für Fremdenverkehrsberufe (Anlage 1.7),
+- 4. Höhere Lehranstalt für Berufstätige für Maschinenbau (Anlage 2.4),
+- 5. Höhere Lehranstalt für Berufstätige für Maschinenbau - Betriebstechnik (Anlage 2.5),
+- 6. Kolleg für Maschinenbau - Betriebstechnik (Anlage 3.4.2) und
+- 7. Kolleg für Berufstätige für Maschinenbau - Betriebstechnik (Anlage 4.4).
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12102656","since":"1986-09-01"} -->
@@ -150,13 +174,14 @@ Artikel III
 Die in der Anlage 1 unter Abschnitt II wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 324/1975, bekanntgemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12106539","since":"1992-11-11","amended_by":"BGBl. Nr. 682/1992"} -->
+<!-- {"label":"Anl. 1","id":"NOR12107677","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 1
 ------------
-ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND
-GEMEINSAME UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN
-LEHRANSTALTEN
+ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,
+ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
+UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND GEWERBLICHEN
+LEHRANSTALTEN MIT AUSNAHME DER HÖHEREN LEHRANSTALT FÜR TOURISMUS
 I. ALLGEMEINES BILDUNGSZIEL
 Die Höheren technischen und gewerblichen Lehranstalten haben im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes der Erwerbung höherer Bildung auf ihrem Fachgebiet zu dienen und die Schüler zugleich zur Hochschulreife zu führen.
 Der Absolvent einer Höheren technischen Lehranstalt soll über die zur Ausübung von Ingenieurberufen der Fachrichtung nach dem Stande der Technik erforderlichen Kenntnisse und Fertigkeiten sicher verfügen. Ebenso soll er Kenntnisse und Fertigkeiten, die ihn für das Studium an einer Universität befähigen, erwerben. Er soll die durch Gesetz oder Norm festgelegten Erfordernisse der Berufspraxis kennen und beachten sowie die in der Berufspraxis verwendeten Maschinen und Geräte bedienen können.
@@ -164,6 +189,18 @@ Der Absolvent soll bei der Anwendung der naturwissenschaftlichen Erkenntnisse in
 Er soll Vorgänge und Zustände nach vorgegebenen Gesichtspunkten präzise beobachten, Wesentliches erkennen und Sachverhalte in gesprochenem und geschriebenem Deutsch und in mindestens einer Fremdsprache, in mathematisch-naturwissenschaftlicher Symbolik sowie durch graphische Darstellungen ausdrücken können.
 Der Absolvent soll zur Mitwirkung am öffentlichen Geschehen und am österreichischen Kulturleben befähigt und bereit sein; er soll die demokratischen Prinzipien sowie die Eigenart der Bevölkerung seiner engeren und weiteren Heimat und seines Berufsstandes kennen und bejahen. Er soll nach Objektivität streben und fremden Standpunkten mit Achtung und Toleranz gegenübertreten. Er soll zur Zusammenarbeit bei Problemlösungen befähigt und bereit sein. Er soll die Arbeit anderer achten. Er soll selbst zur Weiterbildung bereit sein und die Weiterbildung auch von Mitarbeitern planen und fördern.
 Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden. Er soll in kulturellen Tätigkeiten Entspannung finden. Er soll seine physische und psychische Gesundheit und seine Leistungsfähigkeit durch gesunde Bewegung und Haltung sowie durch Betätigung in Spiel und Sport fördern.
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+Soweit in der Stundentafel ein schulautonomer Pflichtgegenstandsbereich vorgesehen ist, kann im Rahmen der schulautonomen Lehrplanbestimmungen
+- 1. ein zusätzlicher Pflichtgegenstand mit zwei Wochenstunden je Jahrgang,
+- 2. die Erhöhung des Stundenausmaßes eines oder zweier Pflichtgegenstände um insgesamt zwei Wochenstunden je Jahrgang oder
+- 3. ein zusätzlicher Pflichtgegenstand mit einer Wochenstunde und die Erhöhung des Stundenausmaßes eines Pflichtgegenstandes um eine Wochenstunde je Jahrgang
+vorgesehen werden. Die schulautonomen Lehrplanbestimmungen können für alle Jahrgänge oder nur für einzelne Jahrgänge erlassen werden. Wenn ein zusätzlicher Pflichtgegenstand vorgesehen wird, tritt in den Amtsschriften dessen Bezeichnung an die Stelle des Begriffes „Schulautonomer Pflichtgegenstandsbereich''.
+Bei der Erstellung der Bildungs- und Lehraufgabe, des Lehrstoffes und der didaktischen Grundsätze dieses zusätzlichen Pflichtgegenstandes im schulautonomen Pflichtgegenstandsbereich sind die Richtlinien gemäß Abschnitt IV zu beachten.
+Soweit die Lehrpläne Pflichtgegenstände des schulautonomen Ausbildungsschwerpunktes vorsehen, ist der jeweils an der Schule zu führende Ausbildungsschwerpunkt durch schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden. Sofern der Schulgemeinschaftsausschuß den Ausbildungsschwerpunkt nicht festlegt, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen.
+Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
+Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Unterrichtsgegenstände vorgesehen werden, für die dieser Lehrplan keinen Lehrstoff enthält, haben die schulautonomen Lehrplanbestimmungen auch die diesbezüglichen Bestimmungen zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden.
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Zur Erreichung des allgemeinen Bildungszieles ist es erforderlich, von der Vorbildung der Schüler auszugehen und den Lehrstoff nach den Kriterien der Praxisnähe und des für den Fachbereich Typischen auszuwählen. Der gründlichen Arbeit in der notwendigen Begrenzung gebührt der Vorzug vor einer oberflächlichen Vielheit.
 Um die im allgemeinen Bildungsziel geforderte sprachliche Ausdrucksfähigkeit zu erreichen, sind auch in den fachlich-theoretischen Pflichtgegenständen Referate mit steigendem Schwierigkeitsgrad vorzusehen.
@@ -180,119 +217,8 @@ LEHRANSTALTEN
 (Bekanntgemacht gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 30/1984
-- b) Evangelischer Religionsunterricht
-Allgemeines Bildungsziel:
-Der Religionsunterricht an den berufsbildenden höheren Schulen hat in den Formen der Unterweisung und des Lehrgespräches das mitgebrachte Wissen zu ergänzen und durch eine Glaubens- und Lebenskunde zusammenzufassen.
-Das Ringen um das wahre Verständnis der Gnade, um die Gestalt der Kirche und um das rechte Leben des Christen in der Auseinandersetzung mit den Fragen der Gegenwart ist so zu vertiefen, daß in dem jungen Menschen die Urteils- und Entscheidungsfähigkeit geweckt wird. Er muß selbst über Glaubensfragen grundsätzlicher Art sprechen und klar Stellung beziehen können.
-Die Besonderheit der Organisation des Evangelischen Religionsunterrichtes an diesen Schulen verlangt die Aufstellung von Themenkreisen, die in den unterschiedlich und wechselnd zusammengesetzten Unterrichtsgruppen frei variiert werden können. Im Normalfall sind in einem Schuljahr drei inhaltlich verschiedene Themenkreise zu behandeln.
-Zu ihrer Erarbeitung sind Bibel und Kirchengesangbuch untentbehrlich.
-Die Themen sind nach Schulart, Geschlecht und Altersstufe entsprechend abzuwandeln.
-Lehrstoff:
-I. Jahrgang:
-Naturwissenschaft und Glaube:
-Gott, der Schöpfer des Kosmos.
-Schöpfungsbericht, Evolution.
-Gott, der Schöpfer des Menschen; „Macht euch die Erde untertan''.
-Schöpfung, Erhaltung, Vollendung.
-Mann und Frau.
-Gottes Gericht, Sündenfall.
-Turmbau zu Babel; Mensch und Technik.
-Themen aus der Geschichte der Alten Kirche:
-Apostelgeschichte und Paulus.
-Petrus und Rom.
-Die Kirche in heidnischer Umwelt (Offenbarung Johannes).
-Von der Gemeinde zur Kirche.
-Der Christ im täglichen Leben:
-Die Zehn Gebote und die Menschenrechte.
-Die soziale Frage; Innere Mission und Diakonie.
-Toleranz: Nationalismus und Konfessionalismus.
-Zehn Jahre des Lebens sind Sonntag; gleitende Arbeitswoche.
-Dienst und Selbstzucht in der Arbeit.
-Freizeitgestaltung, Gebet und Hausandacht.
-Pflicht und Urlaub, schöpferische Pause.
-Lieder und Sprüche im Zusammenhang mit dem Kirchenjahr.
-II. Jahrgang:
-Bericht von Jesus:
-Der Weg Jesu nach den Evangelien.
-Neutestamentliche Zeitgeschichte.
-Lesen eines Evangeliums in Auswahl.
-Themen aus der Geschichte der mittelalterlichen Kirche:
-„Christliches Abendland''.
-Germanenmission und frühes Christentum in Österreich. Kirchliche Erneuerungsversuche (Institution und Evangelium).
-Papsttum (Macht und Gnade).
-Der evangelische Gottesdienst:
-Sinn und Aufbau.
-Die Heilige Schrift als Wort Gottes; Schrift und Überlieferung.
-Die Predigt als lebendiges Wort.
-Bekenntnis, Gebet und Sakrament.
-Kirchenmusik.
-Kirchenbau.
-Bildende Kunst.
-Das Christusbild im Laufe der Jahrhunderte.
-Formen der Verkündigung (Literatur, Presse, Rundfunk, Film, Fernsehen).
-Unser Kirchengesangbuch.
-III. Jahrgang:
-Der Christus des Glaubens:
-Kreuz und Auferstehung.
-Gotteskindschaft im Heiligen Geist.
-Die Bergpredigt.
-Die Gemeinde: Kirche als Leib Christi.
-Christenheit (Einheit und Vielfalt).
-Sakramente.
-Die letzten Dinge.
-Die Reformation:
-Luther, Zwingli, Calvin.
-Reformation in Österreich.
-Warum ich evangelischer Christ bin.
-Der Leib:
-Der Leib als Tempel des Heiligen Geistes (1. Kor. 6, Psalm 8).
-Leibliche Schönheit, Lobpreis der Liebe (Hoheslied Salomos, 1. Kor. 13).
-Sexus-Eros-Agape.
-Verantwortung für Leib und Seele.
-Hygiene, Sport, Tanz, Genußmittel, Unterhaltung.
-Euthanasie, Schutz des keimenden Lebens, Selbstmord, Todesstrafe.
-Schutz des Leibes und Lebens: Verkehrsunfälle, Unfallverhütung.
-Krankheit, Tod, Auferstehung.
-Umgang mit der Bibel.
-IV. Jahrgang:
-Die Welt der Religionen:
-Offenbarung und Religion.
-Primitive Religionen und moderner Aberglaube.
-Polytheismus - Monotheismus.
-Israel, Buddhismus, Hinduismus, Islam.
-Leistungs-, Offenbarungs- und Erlösungsreligion.
-Christus, die Anwort auf die Erlösungssehnsucht der Welt
-(Weltmission).
-Der Nachtridentinische Katholizismus:
-Katholische Reform und Gegenreformation.
-Probleme der Los-von-Rom-Bewegung.
-Vaticanum I und II.
-Unsere römisch-katholische Umwelt.
-Der Christ in der modernen Welt:
-Evangelium und Weltanschauungen.
-Die christliche Verantwortung für die Völker.
-Das Mühen um den Frieden.
-Die Sorge für Verachtete, Verfolgte und Notleidende. Die Bedeutung der kirchlichen Handlungen im menschlichen Leben.
-V. Jahrgang:
-Die Kirche und die Kirchen:
-Heiligungs- und Erweckungsbewegungen.
-Sekten - Volkskirche - Freikirche.
-Bekenntniskirche.
-Ökumenische Bewegung.
-Evangelische Gemeinde und Kirche in Österreich.
-Der Christ im Staat - Kirche und Staat:
-Christ und Politik (Römer Kap. 13, Offenbarung Kap. 13). Kirchenstaat, Staatskirche; Trennung von Staat und Kirche.
-Staat und Kirche in Partnerschaft (Protestantengesetz 1961).
-Christliche Verantwortung in Familie und Gesellschaft:
-Die industrielle und technische Massengesellschaft. Arbeit, Arbeitswelt, Beruf, Berufswahl.
-Ehe und Ehelosigkeit.
-Die Familie in der bäuerlichen und industriellen Gesellschaft.
-Christliche Verantwortung in der Gemeinde.
-Christlicher Glaube oder Religiosität.
-Christliche Liebe oder Humanität.
-Christliche Hoffnung oder Fortschrittsglaube.
-Vielfältiger Dienst in der Gemeinde.
-Katechismus und Bekenntnisschriften (in Auswahl).
+- b) Evangelischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 515/1991.
 - c. Altkatholischer Religionsunterricht
 Allgemeine und didaktische Grundsätze:
 Der altkatholische Religionsunterricht wird maßgeblich als Gruppenunterricht gemäß § 7 a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt.
@@ -322,21 +248,19 @@ Nachstehende Themen sind dabei vorgesehen:
 - 2. die Heilsmittel der Kirche,
 - 3. die Erlösung,
 - 4. die Liebe als Grundlage der christlichen Sittlichkeit, mit Berücksichtigung der Situation im Alten und Neuen Testament,
-(Anm.: Redaktionsversehen der Novellierungsanordnung Art. II Z 2, BGBl. Nr. 682/1992. Die Novellierung wurde sinngemäß richtig durchgeführt.)
-- d) Islamischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 421/1983.
-- e) Israelitischer Religionsunterricht:
+  - d) Islamischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 421/1983.
+  - e) Israelitischer Religionsunterricht:
 Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
-- f) Neuapostolischer Religionsunterricht:
+  - f) Neuapostolischer Religionsunterricht:
 Siehe Bekanntmachung BGBl. Nr. 269/1986.
-- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
-letzten Tage:
+  - g) Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage:
 Siehe Bekanntmachung BGBl. Nr. 239/1988.
-- h) Syrisch-orthodoxer Religionsunterricht:
+  - h) Syrisch-orthodoxer Religionsunterricht:
 Siehe Bekanntmachung BGBl. Nr. 467/1988.
-- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht:
+  - i) Griechisch-orientalischer (orthodoxer) Religionsunterricht:
 Siehe Bekanntmachung BGBl. Nr. 441/1991.
-- j) Buddhistischer Religionsunterricht:
+  - j) Buddhistischer Religionsunterricht:
 Siehe Bekanntmachung BGBl. Nr. 255/1992.
 IV. BILDUNGS- UND LEHRAUFGABE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE;
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
@@ -547,7 +471,7 @@ Didaktische Grundsätze:
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Wechselwirkung zwischen dem geographischen Raum und dem Menschen, der Österreichbezug und die Bereitschaft zum Beschaffen und Verarbeiten von Informationen. Die Mehrzahl der Inhalte kann durch Fallbeispiele in den Unterricht eingebracht werden, insbesondere in den Themenbereichen „Landschafts- und Humanökologie'', „Entwicklungsländer'', „Entwickelte Länder'', „Verstädterung'' und „Raumordnung''. Werden bei den einzelnen Fallbeispielen länderkundlich-topographische Inhalte miteinbezogen und so ausgewählt, daß alle Regionen der Erde abgedeckt sind, so kann das von den Schülern früher erworbene topographische Orientierungswissen erweitert und vertieft werden.
 Wirtschaftskundliche Begriffe lassen sich am besten aus den geographischen Inhalten der einzelnen Themenbereiche entwickeln.
 Die von der Bildungs- und Lehraufgabe geforderte Anwendung erworbener Kenntnisse legt schüleraktivierende Unterrichtsformen nahe. Besonders geeignet erscheinen das möglichst selbständige Sammeln von Informationen sowie das Anfertigen und Auswerten von Karten, Diagrammen, Skizzen und ähnliches.
-WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Bildungs- und Lehraufgabe:
 Der Schüler soll die Bedeutung betriebswirtschaftlicher Überlegungen und volkswirtschaftlicher Zusammenhänge für die Produktion im Fachgebiet kennen. Er soll einfache Geschäftsfälle in doppelter Buchhaltung und in der Kostenrechnung erfassen können. Er soll einfache Formen des branchenüblichen Schriftverkehrs und Zahlungsverkehrs durchführen können.
 Der Schüler soll die für die Berufsausübung im Fachgebiet bedeutsamen Rechtsvorschriften kennen.
@@ -571,7 +495,7 @@ Unternehmerrecht:
 Privatrecht, Handelsrecht (Kaufmann, Handelsregister, Dienstleistungen, Handelsgeschäfte, Handelskauf). Gewerberecht (Antritt und Ausübung eines Gewerbes). Schutz geistigen Eigentums.
 Arbeitnehmerrecht:
 Arbeitsrecht (Arbeitsvertrag, Rechte und Pflichten der Vertragspartner, Auflösung von Arbeitsverhältnissen; Angestelltengesetz; Arbeiter, Lehrling), Arbeitsschutz (Arbeitszeitschutz, allgemeiner und besonderer technischer Arbeitsschutz, Aushangpflicht; Sozialversicherung). Schutz geistigen Eigentums.
-Staatsbürgerkunde:
+Politische Bildung:
 Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen, politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechtsstaatliches Prinzip). Rechte und Pflichten des Staatsbürgers. Verfassungen bedeutender Staaten; internationale Stellung Österreichs, immerwährende Neutralität, umfassende Landesverteidigung. Zwischenstaatliche Organisationen.
 Didaktische Grundsätze:
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
@@ -580,6 +504,13 @@ Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung 
 Die Selbständigkeit der Schüler wird erhöht, wenn der Lehrer in Diskussionen durch Zwischenfragen dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
 LEIBESÜBUNGEN
 Siehe BGBl. Nr. 37/1989.
+SCHULAUTONOMER PFLICHTGEGENSTANDSBEREICH
+Richtlinien für die Bildungs- und Lehraufgabe:
+Der Schüler soll allgemeine oder fachliche Kompetenzen erwerben, die die in den anderen Pflichtgegenständen vermittelten Haltungen, Kenntnisse und Fertigkeiten unter Berücksichtigung regionaler Erfordernisse vertiefen oder ergänzen.
+Richtlinien für den Lehrstoff:
+Im I. und II. Jahrgang soll der Lehrstoff auf die Vermittlung allgemeiner Fähigkeiten oder auf eine Vertiefung parallel laufender Pflichtgegenstände ausgerichtet sein. Ab dem III. Jahrgang kann auch die Fachausbildung des Ausbildungsschwerpunktes durch aktuelle fachtheoretische oder fachpraktische Themenbereiche ergänzt werden.
+Richtlinien für die didaktischen Grundsätze:
+Die pädagogischen Möglichkeiten sollten so eingesetzt werden, daß insbesondere die Kooperationsfähigkeit, die gedankliche Mobilität sowie die Auseinandersetzung mit dem sozialen, ökonomischen und ökologischen Umfeld gefördert werden. Wo es das Sachgebiet zuläßt, ist Projektunterricht - auch klassenübergreifend oder geblockt - zu empfehlen.
 PFLICHTPRAKTIKUM
 Bildungs- und Lehraufgabe:
 Der Schüler soll die im Unterricht der fachtheoretischen und fachpraktischen Unterrichtsgegenstände erworbenen Kenntnisse und Fertigkeiten auf die Berufspraxis seines Fachgebietes anwenden können.
@@ -671,7 +602,7 @@ Geschäftsfälle:
 Schriftverkehr (regelmäßige Erfüllung des Kaufvertrages von der Anbahnung bis zur Zahlung; Unregelmäßigkeiten. Werbung). Rechnungswesen unter Berücksichtigung des Steuerrechtes (Buchhaltung, Kostenverrechnung und Kalkulation, Statistik, Planung).
 Didaktische Grundsätze:
 Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Betriebspraxis. Dementsprechend wird die Unterrichtsform der Lösung praktischer Aufgaben vorherrschen.
-Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde'' und „Werkstätte'' auf.
+Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung'' und „Werkstätte'' auf.
 AKTUELLE FACHGEBIETE
 Bildungs- und Lehraufgabe:
 Der Schüler soll Kenntnisse und Fertigkeiten auf bestimmten, durch den Fortschritt der Technik für die Berufsausübung aktuell gewordenen Fachgebieten aufweisen.
@@ -692,7 +623,7 @@ Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist e
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 1/1
-<!-- {"label":"Anl. 1/1","id":"NOR12106545","since":"1992-09-01","amended_by":"BGBl. Nr. 682/1992"} -->
+<!-- {"label":"Anl. 1/1","id":"NOR12107682","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 1.1.7
 ------------
@@ -718,7 +649,7 @@ Sozialkunde ............. - - - 2 2 4 (III)
 Wirtschaftskunde ........ 2 2 - - - 4 (III)
 6. Wirtschaftliche Bildung,
 Rechtskunde und
-Staatsbürgerkunde ....... - - - 2 2 4 III
+Politische Bildung ...... - - - 2 2 4 III
 7. Betriebswirtschaft *1) .. 3 2 2 3 3 13 I
 8. Rechnungswesen .......... 3 2 2 2 - 9 I
 9. Leibesübungen ........... 2 2 2 1 1 8 (IVa)
@@ -752,7 +683,7 @@ Gesamtwochenstundenzahl ... 40 40 40 40 40 200
 Eintritt in den III. und V. Jahrgang.
 --------------------------------------------------------------------
 Wochenstunden Lehrver-
-Freigegenstände pflich-
+Freigegenstände *5) pflich-
 Jahrgang tungs-
 I. II. III. IV. V. gruppe
 --------------------------------------------------------------------
@@ -762,11 +693,11 @@ Zweite lebende Fremdsprache
 Aktuelle Fachgebiete
 *3) (...) ................... - - 2 2 2 I bis VI
 --------------------------------------------------------------------
-Unverbindliche Übungen
+Unverbindliche Übungen *5)
 --------------------------------------------------------------------
 Leibesübungen ...... (bis zu) 2 2 2 2 2 (IVa)
 --------------------------------------------------------------------
-Förderunterricht
+Förderunterricht *5)
 --------------------------------------------------------------------
 Deutsch ..................... *4) *4) *4) *4) *4) (I)
 Lebende Fremdsprache
@@ -792,7 +723,7 @@ Siehe Anlage 1.
 Siehe Anlage 1.
 - 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 Siehe Anlage 1.
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Bildungs- und Lehraufgabe:
 Der Schüler soll die Bedeutung volkswirtschaftlicher Zusammenhänge für die Produktion im Fachgebiet sowie die für die Berufsausübung im Fachgebiet bedeutsamen Rechtsvorschriften kennen. Der Schüler soll die für das Verständnis des politischen und sozialen Lebens und zur Wahrnehmung der staatsbürgerlichen Rechte und Pflichten erforderlichen Kenntnisse besitzen. Er soll die demokratischen Prinzipien bejahen.
 Lehrstoff:
@@ -820,7 +751,7 @@ Unternehmerrecht:
 Privatrecht, Handelsrecht (Kaufmann, Handelsregister, Dienstleistungen, Handelsgeschäfte, Handelskauf) Gewerberecht (Antritt und Ausübung eines Gewerbes), Schutz geistigen Eigentums.
 Arbeitnehmerrecht:
 Arbeitsrecht (Arbeitsvertrag, Rechte und Pflichten der Vertragspartner; Auflösung von Arbeitsverhältnissen; Angestelltengesetz; Arbeiter, Lehrling), Arbeitsschutz (Arbeitszeitschutz, allgemeiner und besonderer technischer Arbeitsschutz, Aushangpflicht; Sozialversicherung). Schutz geistigen Eigentums.
-Staatsbürgerkunde:
+Politische Bildung:
 Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechsstaatliches Prinzip). Rechte und Pflichten des Staatsbürgers. Verfassungen bedeutender Staaten; internationale Stellung Österreichs, immerwährende Neutralität, umfassende Landesverteidigung. Europäische Integration; zwischenstaatliche Organisationen.
 Didaktische Grundsätze:
 Hauptkriterium für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
@@ -1347,99 +1278,92 @@ Siehe Anlage 1.
 *2) In Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 *3) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
 *4) Als Kurs für einen oder mehrere Jahrgänge (auch mehrere Abteilungen) - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+*5) Siehe Anlage 1, Abschnitt Ia.
 
 ## Anl. 1/2
-<!-- {"label":"Anl. 1/2","id":"NOR12106546","since":"1992-09-01","amended_by":"BGBl. Nr. 682/1992"} -->
+<!-- {"label":"Anl. 1/2","id":"NOR12107686","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
-Anlage 1.2.2
-------------
-LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR CHEMISCHE BETRIEBSTECHNIK
+Anlage 1.2.4
+----------------
+LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR CHEMIE
+Ausbildungszweig Leder- und Naturstofftechnologie
 I. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 Unterrichtsgegenstände)
---------------------------------------------------------------------
-Wochenstunden Lehrver-
-Pflichtgegenstände pflich-
-Jahrgang Summe tungs-
-I. II. III. IV. V. gruppe
---------------------------------------------------------------------
-1. Religion ................ 2 2 2 2 2 10 (III)
-2. Deutsch ................. 3 2 2 2 2 11 (I)
+---------------------------------------------------------------------
+Wochenstunden Lvpfl.
+Pflichtgegenstände Jahrgang Summe Gruppe
+I. II. III. IV. V.
+---------------------------------------------------------------------
+1. Religion ...................... 2 2 2 2 2 10 (III)
+2. Deutsch ....................... 3 2 2 2 2 11 (I)
 3. Lebende Fremdsprache
-(Englisch oder
-Italienisch) ............ 2 2 2 2 2 10 (I)
-4. Geschichte und
-Sozialkunde ............. - - 2 2 - 4 (III)
+(Englisch) .................... 2 2 2 2 2 10 (I)
+4. Geschichte und Sozialkunde .... - - 2 2 - 4 (III)
 5. Geographie und
-Wirtschaftskunde ........ 2 2 - - - 4 (III)
+Wirtschaftskunde .............. 2 2 - - - 4 (III)
 6. Wirtschaftliche Bildung,
 Rechtskunde und
-Staatsbürgerkunde ....... - - - 2 2 4 III
-7. Leibesübungen ........... 2 2 2 1 1 8 (IVa)
-8. Mathematik und angewandte
-Mathematik .............. 4 3 3 3 - 13 (I)
-9. Elektronische
+Politische Bildung ............ - - - 2 2 4 III
+7. Betriebswirtschaft ............ - - - - 2 2 II
+8. Leibesübungen ................. 2 2 2 1 1 8 (IVa)
+9. Mathematik und angewandte
+Mathematik .................... 4 3 3 2 - 12 (I)
+10. Elektronische
 Datenverarbeitung und
 angewandte elektronische
-Datenverarbeitung ....... - 2 - - - 2 I
-10. Physik und angewandte
-Physik .................. 4 3 - - - 7 (II)
-11. Stöchiometrie ........... 2 - - - - 2 I
-12. Allgemeine und
-anorganische Chemie ..... 5 3 - - - 8 I
-13. Analytische Chemie ...... 2 4 2 - - 8 I
-14. Analytisches Laboratorium 9 5 6 - - 20 I
-15. Organische Chemie ....... - 5 3 2 - 10 I
-16. Organisch-präparatives
-Laboratorium ............ - - 5 - - 5 I
-17. Physikalische Chemie *1) - - 2 2 6 10 I
-18. Anorganische-chemische
-Technologie *2) ......... - - - 2 2 4 I
-19. Anorganisch-technologisches
-Laboratorium ............ - - - 3 3 6 I
-20. Organisch-chemische
-Technologie und
-Biotechnologie *2) ...... - - 2 2 2 6 I
-21. Organisch-technologisches
-Laboratorium ............ - - - 3 3 6 I
-22. Materialtechnologie *3) . - - - 4 4 8 I
-23. Grundlagen des
-Maschinenbaues *4) ...... 3 5 - - - 8 I
-24. Apparate- und Anlagenbau - - 2 4 4 10 I
-25. Elektrotechnik, Elektronik
-und Regelungstechnik *1) - - - 2 5 7 I
-26. Betriebstechnik ......... - - 2 2 2 6 I
-27. Werkstättenlaboratorium . - - 3 - - 3 III
---------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 40 40 40 40 40 200
-25. Pflichtpraktikum ........ mindestens je vier Wochen vor
-Eintritt in den III. und V. Jahrgang.
---------------------------------------------------------------------
-Wochenstunden Lehrver-
-Freigegenstände pflich-
-Jahrgang tungs-
-I. II. III. IV. V. gruppe
---------------------------------------------------------------------
-Stenotypie .................. 2 2 - - - (V)
-Zweite lebende
-Fremdsprache *5) ............ - - 3 3 3 (I)
+Datenverarbeitung ............. - 2 - - - 2 (I)
+11. Darstellende Geometrie und
+Technisches Zeichnen .......... 2 - - - - 2 II
+12. Physik und angewandte
+Physik ........................ 4 3 - - - 7 (II)
+13. Mikrobiologie *1) ............. - 3 3 - - 6 I
+14. Stöchiometrie ................. 2 - - - - 2 (I)
+15. Allgemeine und
+anorganische Chemie ........... 5 3 2 2 - 12 I
+16. Analytische Chemie ............ 2 2 2 2 - 8 (I)
+17. Analytisches
+Laboratorium *2) .............. 10 10 6 5 10 41 I
+18. Organische Chemie ............. - 4 2 2 2 10 (I)
+19. Organisch-präparatives
+Laboratorium .................. - - - 5 - 5 I
+20. Physikalische Chemie .......... - - 4 2 - 6 (I)
+21. Physikalisch-chemisches
+Laboratorium .................. - - - - 2 2 I
+22. Technologie der
+Naturstoffe *3) ............... - - 2 1 - 3 I
+23. Technologie des Leders ........ - - 3 2 3 8 I
+24. Gerbereichemie ................ - - - - 2 2 (I)
+25. Chemische
+Verfahrenstechnik ............. - - 3 3 3 9 I
+26. Werkstätte .................... - - - 3 7 10 (Va)
+---------------------------------------------------------------------
+Gesamtwochenstundenzahl ..... 40 40 40 40 40 200
+27. Pflichtpraktikum .............. mindestens je vier Wochen vor
+Eintritt in den III. bzw.
+V. Jahrgang.
+---------------------------------------------------------------------
+Wochenstunden Lvpfl.
+Freigegenstände *8) Jahrgang Summe Gruppe
+I. II. III. IV. V.
+---------------------------------------------------------------------
+Stenotypie ........................ 2 2 - - - 4 (V)
+Zweite lebende Fremdsprache *4)*5) () - - 3 3 3 9 (I)
 Angewandte elektronische
-Datenverarbeitung ........... - - 2 - - I
-Qualitätssicherung .......... - - - 2 2 I
-Betriebswirtschaft .......... - - - - 2 II
-Aktuelle Fachgebiete *6) .... - - 2 2 2 I bis VI
---------------------------------------------------------------------
-Unverbindliche Übungen
---------------------------------------------------------------------
-Leibesübungen ...... (bis zu) 2 2 2 3 3 (IVa)
---------------------------------------------------------------------
-Förderunterricht
---------------------------------------------------------------------
-Deutsch ..................... *7) *7) *7) *7) *7) (I)
-Lebende Fremdsprache
-(Englisch) .................. *7) *7) *7) *7) *7) (I)
+Datenverarbeitung ................. - - 2 - - 2 I
+Aktuelle Fachgebiete *6) ( ) ..... - 2 2 2 2 8 (I bis
+VI)
+---------------------------------------------------------------------
+Unverbindliche Übungen *8)
+---------------------------------------------------------------------
+Leibesübungen ............ (bis zu) 2 2 2 3 3 (IVa)
+---------------------------------------------------------------------
+Förderunterricht *8)
+---------------------------------------------------------------------
+Deutsch ........................... *7) (I)
+Lebende Fremdsprache (Englisch) ... *7) (I)
 Mathematik und angewandte
-Mathematik .................. *7) *7) *7) *7) (I)
+Mathematik ........................ *7) (I)
 II. ALLGEMEINES BILDUNGSZIEL
 Siehe Anlage 1.
 III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
@@ -1452,514 +1376,284 @@ GRUNDSÄTZE
 A. PFLICHTGEGENSTÄNDE
 2. DEUTSCH
 Siehe Anlage 1.
-3. LEBENDE FREMDSPRACHE
-(Englisch)
+- 3. LEBENDE FREMDSPRACHE (ENGLISCH)
 Siehe Anlage 1.
 - 4. GESCHICHTE UND SOZIALKUNDE
-III. Jahrgang (2 Wochenstunden)
-IV. Jahrgang (2 Wochenstunden)
-Siehe Anlage 1.
+III. Jahrgang (2 Wochenstunden):
+IV. Jahrgang (2 Wochenstunden):
+Im übrigen siehe Anlage 1.
 - 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 Siehe Anlage 1.
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Siehe Anlage 1.
-7. LEIBESÜBUNGEN
-Siehe Anlage 1.
-- 8. MATHEMATIK UND ANGEWANDTE MATHEMATIK
+7. BETRIEBSWIRTSCHAFT
 Bildungs- und Lehraufgabe:
+Der Schüler soll die kaufmännischen Aufgaben gewerblicher und industrieller Mittelbetriebe sowie die hiefür geltenden Rechtsvorschriften und Usancen kennen.
+Er soll häufig auftretende kaufmännische Aufgaben gewerblicher und industrieller Mittelbetriebe unter Verwendung von Büromaschinen und Organisationsmitteln lösen können.
+V. Jahrgang (2 Wochenstunden):
+Dienstleistungsbereiche:
+Geld- und Kreditwesen, Versicherungswesen, Personen- und Güterbeförderung.
+Zahlungsverkehr:
+Rechtliche Grundlagen; in- und ausländische Zahlungsmittel; Zahlungsvermittlung durch die Post und durch Geldinstitute. Mahnwesen.
+Steuerrecht:
+Umsatzsteuer; Einkommensteuer, Gewerbesteuer, Körperschaftsteuer; Lohnsummensteuer, Grundsteuer.
+Lohn- und Gehaltsverrechnung:
+Rechtliche Grundlagen; Berechnung, Verbuchung. Verkehr mit Behörden und Sozialversicherungsträgern.
+Büromaschinen und Organisationsmittel:
+Aufgaben, Arten, Pflege.
+Geschäftsfälle:
+Schriftverkehr (regelmäßige Erfüllung des Kaufvertrages von der Anbahnung bis zur Zahlung; Unregelmäßigkeiten. Werbung). Rechnungswesen unter Berücksichtigung des Steuerrechtes (Buchhaltung, Kostenverrechnung und Kalkulation, Statistik, Planung).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Betriebspraxis. Dementsprechend wird die Unterrichtsform der Lösung praktischer Aufgaben vorherrschen.
+Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung'' und „Werkstätte'' auf.
+8. LEIBESÜBUNGEN
+Siehe Anlage 1.
+- 9. MATHEMATIK UND ANGEWANDTE MATHEMATIK
 Siehe Anlage 1.2.1.
+- 10. ELEKTRONISCHE DATENVERARBEITUNG
+Siehe Anlage 1.2.1.
+- 11. TECHNISCHES ZEICHNEN UND
+DARSTELLENDE GEOMETRIE
+Siehe Anlage 1.2.1.
+- 12. PHYSIK UND ANGEWANDTE PHYSIK
+Siehe Anlage 1.2.1.
+13. MIKROBIOLOGIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die in der Praxis des Fachgebietes gebräuchlichen Theorien und Methoden der Biologie und der Mikrobiologie kennen und anwenden können.
 Lehrstoff:
-I. Jahrgang (4 Wochenstunden):
-Siehe Anlage 1.2.1.
 II. Jahrgang (3 Wochenstunden):
 Siehe Anlage 1.2.1.
 III. Jahrgang (3 Wochenstunden):
-Siehe Anlage 1.2.1.
-IV. Jahrgang (3 Wochenstunden):
-Algebra und Numerik:
-Vektoralgebra, Matrizenrechnung. Numerische Lösung von
-Differentialgleichungen.
-Analysis:
-Anwendungen der Differential- und Integralrechnung. Funktionen mit zwei unabhängigen Variablen, gewöhnliche lineare Differentialgleichungen mit konstanten Koeffizienten, partielle Ableitungen.
-Statistik:
-Testverfahren, Varianzanalyse, Korrelationskoeffizienten.
-Wahrscheinlichkeits- und Verteilungsfunktionen.
+Mikrobiologie:
+Anreicherungs- und Reinzuchtverfahren. Mikroskopie, Präparationstechniken. Färbemethoden. Keimzahlbestimmung. Sterilisations- und Entkeimungsverfahren.
+Stoffwechselvorgänge:
+Substratverwertung. Stoffwechselendprodukte. Abbau von Naturstoffen.
 Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis des Fachgebietes, weshalb besonders auf dem Stand der Naturwissenschaften angepaßte Lehrinhalte und bei den Übungen auf praxisnahe Aufgabenstellungen (Probleme der Leder- und Pelzherstellung und der naturstoffverarbeitenden Industrie) unter Berücksichtigung des Umweltschutzes zu achten sein wird. Die Anschaulichkeit des Unterrichtes wird durch den Einsatz audiovisueller Unterrichtsmittel erhöht.
+Das durchschnittliche Ausmaß der mikrobiologischen Übungen beträgt im III. Jahrgang zwei Wochenstunden, wobei sich wegen des Übungsumfanges Blockung empfiehlt.
+14. STÖCHIOMETRIE
 Siehe Anlage 1.2.1.
-- 9. ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE ELEKTRONISCHE
-DATENVERARBEITUNG
-Siehe Anlage 1.2.1.
-- 10. PHYSIK UND ANGEWANDTE PHYSIK
-Siehe Anlage 1.2.1.
-11. STÖCHIOMETRIE
-Siehe Anlage 1.2.1.
-- 12. ALLGEMEINE UND ANORGANISCHE CHEMIE
+- 15. ALLGEMEINE UND ANORGANISCHE CHEMIE
 Bildungs- und Lehraufgabe:
-Der Schüler soll die für den Ausbildungszweig bedeutsamen Begriffe, Gesetze, Eigenschaften und Reaktionen anorganischer Stoffe kennen. Er soll Vorkommen, Herstellungsverfahren und Nutzung der Elemente und ihrer Verbindungen sowie ihre Auswirkungen auf die Umwelt kennen.
+Siehe Anlage 1.2.1.
 Lehrstoff:
 I. Jahrgang (5 Wochenstunden):
-Allgemeine Chemie:
-Terminologie (Nomenklatur und Symbolik), stöchiometrische Grundgesetze, Reaktionsgleichungen. Atombau und Periodensystem der Elemente. Chemische und physikalische Bindung. Reaktionstypen.
-Anorganische Chemie:
-Gesetzmäßigkeiten chemischer Reaktionen am Beispiel technisch wichtiger Elemente.
+Siehe Anlage 1.2.1.
 II. Jahrgang (3 Wochenstunden):
+Siehe Anlage 1.2.1.
+III. Jahrgang (2 Wochenstunden):
 Allgemeine Chemie:
-Periodizität von Eigenschaften, Kristallographie, elektrochemische
-Spannungsreihe.
+Molekülbindungstheorien. Halbleiter. Energiebänder-Modell.
 Anorganische Chemie:
-Wirtschaftlich bedeutende Elemente und ihre Verbindungen
-(Vorkommen, Eigenschaften, Herstellung), Nutzung.
+Elemente der 4., 3., 2., 1. und 8. Hauptgruppe des Periodensystems (Vorkommen, Eigenschaften, Herstellung, Nutzung).
+IV. Jahrgang (2 Wochenstunden):
+Siehe Anlage 1.2.1.
 Didaktische Grundsätze:
 Siehe Anlage 1.2.1.
-13. ANALYTISCHE CHEMIE
+16. ANALYTISCHE CHEMIE
 Bildungs- und Lehraufgabe:
-Der Schüler soll die Prinzipien und Methoden der analytischen Chemie im Ausbildungszweig kennen, über ihren sinnvollen Einsatz und ihre Grenzen zur Lösung praxisnaher Aufgaben Bescheid wissen sowie die Voraussetzungen zum Gelingen experimenteller Vorgänge beherrschen.
+Siehe Anlage 1.2.1.
 Lehrstoff:
 I. Jahrgang (2 Wochenstunden):
-Laboratoriumstechnik:
-Gefahrenquellen und Sicherheitsmaßnahmen, Umgang mit Chemikalien, Glasbearbeitung, Handhabung von Laboratoriumsgeräten, Anorganischpräparative Arbeiten.
-Ionengleichgewichte:
-pH-Wert, Löslichkeitsprodukt.
-Qualitative Analyse:
-Identifizierungsreaktionen einzelner Kationen und Anionen im Makromaßstab. Trennungsgänge im Halbmikromaßstab.
-II. Jahrgang (4 Wochenstunden):
-Gravimetrie:
-Fällungen mit verschiedener morphologischer Ausbildung. Verwendung
-organischer Fällungsreagentien.
-Volumetrie:
-Säure/Base-, Redox-, Fällungs- und komplexometrische Titrationen.
-Chromatographie:
-Gesetzmäßigkeiten chromatographischer Methoden.
-Flüssigchromatographie (Papier-, Dünnschicht- und
-säulenchromatographische Trennungen anorganischer und organischer
-Stoffgemische).
-Optische Analyse:
-Refraktometrie. Polarimetrie. Molekülspektroskopie (UV-VIS-Spektralphotometrie, Fluorimetrie, Nephelometrie, Infrarot-Spektroskopie, RAMAN-Spektroskopie, Mikrowellenspektroskopie). Atomspektroskopie (optische Emissionspektroskopie, Atomabsorptionsspektroskopie, Röntgenstrahlenemissions- und -floureszenzspektroskopie, Elektronenstrahlspektroskopie).
+Siehe Anlage 1.2.1.
+II. Jahrgang (2 Wochenstunden):
+Siehe Anlage 1.2.1.
 III. Jahrgang (2 Wochenstunden):
-Elektrochemische Analyse:
-Elektrogravimetrie. Konduktometrie, Potentiometrie, Direktpotentiometrie, Voltammetrie. Elektrophorese, Ionophorese.
-Chromatographie:
-Flüssigkeitschromatographie, Hochdruckflüssigkeitschromatographie,
-Gaschromatographie.
-Thermoanalyse:
-Differentialthermoanalyse, Thermogravimetrie, Thermodilatometrie.
-Molekülspektroskopie:
-Massenspektroskopie. Magnetische Resonanzspektroskopie, Kernresonanzspektroskopie, Elektronenresonanz.
+Physikalische Identifizierungsmethoden:
+Charakterisierung organischer Verbindungen.
+Spektroskopische Verfahren:
+Spektralphotometrie, Infrarot-Spektroskopie, abgeschwächte Totalreflexion, abgeschwächte Vielfach-Totalreflexion.
+Trennmethoden:
+Papier-, dünnschicht- und säulenchromatographische Trennungen.
+Spezielle Analyseverfahren:
+Enzymatische Bestimmungsverfahren, Polarimetrie, Gasanalytik. Trennung organischer Gemische. Elementaranalyse.
+IV. Jahrgang (2 Wochenstunden):
+Trennmethoden:
+Flüssig-, Gelpermeations-, Bioaffinitäts-, Ionenaustauscher- und Gaschromatographie. Elektrophorese.
+Molekül- und Kernspektroskopie:
+Massenspektroskopie. Magnetische Resonanzspektroskopie. Aktivierungsanalyse. Tracertechnik. Radiometrie.
 Didaktische Grundsätze:
 Siehe Anlage 1.2.1.
-- 14. ANALYTISCHES LABORATORIUM
+- 17. ANALYTISCHES LABORATORIUM
 Bildungs- und Lehraufgabe:
-Der Schüler soll die in der Praxis des Ausbildungszweiges auftretenden analytischen Aufgaben lösen und die Ergebnisse protokollieren können. Er soll die erforderlichen Methoden auswählen können.
-Der Schüler soll die in chemischen Laboratorien des Fachgebietes verwendeten Geräte, Apparate und Chemikalien unter Berücksichtigung der Sicherheitsmaßnahmen handhaben können.
+Der Schüler soll die in der Praxis des Fachgebietes auftretenden physikalisch- und chemisch-analytischen sowie chemisch-technologischen Aufgaben lösen und die Ergebnisse protokollieren können. Er soll die erforderlichen Methoden auswählen können.
+Der Schüler soll die im chemischen Laboratorium des Fachgebietes verwendeten Geräte, Apparate und Chemikalien unter Berücksichtigung der Sicherheitsmaßnahmen handhaben können.
 Lehrstoff:
-I. Jahrgang (9 Wochenstunden):
-Laboratoriumstechnik:
-Gefahrenquellen und Sicherheitsmaßnahmen, Umgang mit Chemikalien, Glasbearbeitung, Handhabung von Laboratoriumsgeräten.
-Allgemein-chemische Arbeitsverfahren:
-Messung von Stoffmengen, Trennverfahren (Destillation, Extraktion, Filtration, Kristallisation, Sublimation), anorganisch-präparative Arbeiten.
-Qualitative Analyse:
-Systematische Trennungsgänge für Kationen und Anionen in anorganischen Stoffgemischen, selektive Einzelnachweise. Aufschluß und Identifizierung unlöslicher Stoffe. Abschätzen von Mengenverhältnissen in Stoffgemischen sowie des Reinheitsgrades einzelner Stoffe. Identifizierungsreaktionen.
-II. Jahrgang (5 Wochenstunden):
-Quantitative Analyse:
-Gravimetrische und titrimetrische Bestimmungen.
-Instrumentelle Analyse:
-Kolorimetrie. Photometrie.
-Chromatographie:
-Papier-, dünnschicht- und säulenchromatographische Trennungen
-anorganischer und organischer Stoffgemische.
+I. Jahrgang (10 Wochenstunden):
+Siehe Anlage 1.2.1.
+II. Jahrgang (10 Wochenstunden):
+Siehe Anlage 1.2.1.
 III. Jahrgang (6 Wochenstunden):
-Allgemein-chemische Arbeitsverfahren:
-Elektrogravimetrie, Potentiometrie, Konduktometrie. Bestimmung der Gleichgewichtskonstante und des Löslichkeitsproduktes, Puffer. Kolligative Eigenschaften von Wasser. Mikroskopie.
-Instrumentelle Analyse:
-Spektroskopie (AAS, IR-, UV-VIS-, Flammenphotometrie). Chromatographie (Gaschromatographie, Flüssigkeitschromatographie).
+Identifizierungsmethoden:
+Physikalische Kenngrößen. Polarimetrie.
+Chromatographische Trennverfahren:
+Papier-, Dünnschicht- und Säulenchromatographie.
+Gaschromatographie.
+Spektroskopische Verfahren:
+Spektalphotometrie, Infrarot-Spektroskopie, abgeschwächte Totalreflexion, abgeschwächte Vielfach-Totalreflexion.
+Analytik organischer Stoffe:
+Enzymatische Bestimmungsverfahren. Trennung organischer Gemische. Elementaranalyse.
+Gasanalyse:
+Qualitative und quantitative Bestimmungen.
+IV. Jahrgang (5 Wochenstunden):
+Herstellung technischer Produkte:
+Zucker. Präparationen aus Zucker, Zellulose und Stärke. Lederfettungsmittel. Aufarbeitung von Nebenprodukten der Lederherstellung. Fett- und Eiweißtrennung.
+Analyse technischer Produkte:
+Zucker (Kontrolle der Zwischen-, End- und Nebenprodukte). Zellulose. Stärke. Fette. Lederfettungsmittel. Eiweiß. Nebenprodukte der Lederherstellung. Nutz- und Abwasser.
+V. Jahrgang (10 Wochenstunden):
+Physikalische und chemische Analysen:
+Gerbmittel, Gerbextrakte, Gerbstoffe, Hilfsmittel. Leder- und Pelzsorten, Lederaustauschstoffe (normgerechte Eignungs- und Güteprüfung). Gerbereiabwasser, Gerbereinebenprodukte.
+Gerbereitechnologische Arbeiten:
+Herstellung von Gerbereihilfsmitteln. Prozeßüberwachung; Rezirkulierungs- und Vermeidungstechnologien. Aufarbeitungs- und Entsorgungsverfahren von Neben- und Restprodukten.
 Didaktische Grundsätze:
-Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in chemischen Laboratorien des Fachgebietes und der Beitrag zur systematischen Einführung in die praxisnahe Verwendung der analytischen Methoden. Bei der Auswahl der Analysenbeispiele bewährt sich das Ausgehen vom Ausbildungsstand des Schülers sowie von den in der beruflichen Praxis gebräuchlichsten Analyseverfahren. Die praktischen Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretischen Pflichtgegenständen. Zur Praxisnähe gehören auch die Verwendung von prozeßrechnergesteuerten Geräten sowie der Einsatz elektronischer Rechenhilfen zur Auswertung von Analysenergebnissen.
-Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische'' Chemie und „Stöchiometrie''.
-Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Laboratoriumsberichtes verlangt.
-15. ORGANISCHE CHEMIE
+Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in chemischen Laboratorien des Fachgebietes und der Beitrag zur systematischen Einführung in die praxisnahe Verwendung der analytischen Methoden. Bei der Auswahl der Analysebeispiele bewährt sich das Ausgehen vom Ausbildungsstand des Schülers sowie von den in der beruflichen Praxis gebräuchlichen Analyseverfahren. Die praktischen Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretischen Pflichtgegenständen. Zur Praxisnähe gehören auch die Verwendung von prozeßrechnergesteuerten Geräten sowie der Einsatz elektronischer Rechenhilfen zur Auswertung von Analysenergebnissen.
+Die in der Bildungs- und Lehraufgabe geforderte Gewandtheit bedingt Literaturarbeit und Arbeitsplanung.
+Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Stöchiometrie'', „Analytische Chemie'', „Technologie der Naturstoffe'', „Technologie des Leders'', „Gerbereichemie'' und „Werkstätte''.
+Den Anforderungen der Praxis entsprechend, wird von den Schülern ein Laboratoriumsbericht verlangt, der im IV. und V. Jahrgang auch eine technologische Beurteilung enthält.
+18. ORGANISCHE CHEMIE
 Bildungs- und Lehraufgabe:
 Siehe Anlage 1.2.1.
 Lehrstoff:
-II. Jahrgang (5 Wochenstunden):
-Chemie des Kohlenstoffs:
-Kohlenstoffverbindungen, Strukturen organischer Moleküle, Systematik und Nomenklatur organischer Verbindungen.
-Reaktionstypen und Reaktionsmechanismen:
-Addition, Eliminierung, Substitution, Umlagerung. Radikalische und
-ionische Mechanismen, Mehrzentrenmechanismen.
-Acyclische Verbindungen:
-Alkane, Alkene, Alkine und ihre Derivate mit einer oder mehreren funktionellen Gruppen (Alkohole, Halogenverbindungen, Ester, Ether, Schwefel, Stickstoff- und metallorganische Verbindungen, Aldehyde, Ketone, Carbonsäuren).
+II. Jahrgang (4 Wochenstunden):
+Siehe Anlage 1.2.1.
+III. Jahrgang (2 Wochenstunden):
 Kohlenhydrate:
 Mono-, Oligo- und Polysaccharide.
-III. Jahrgang (3 Wochenstunden):
+Eiweißverbindungen:
+Aminosäuren, Peptide, Proteine.
 Aromatische Verbindungen:
-Aromatizität. Benzol und seine Homologen; chemisch und technisch bedeutsame Derivate mit einer oder mehreren funktionellen Gruppen. Farbstoffe. Kondensierte Verbindungen mit zwei oder mehreren Ringsystemen.
-Acyclische Verbindungen:
-Cycloalkane, Terpenoide. Steroide.
+Benzol und seine Homologen; chemisch und technisch bedeutsame Derivate.
 IV. Jahrgang (2 Wochenstunden):
-Siehe Anlage 1.2.1.
+Aromatische Verbindungen:
+Farbstoffe. Kondensierte Verbindungen mit zwei oder mehreren Ringsystemen.
+Alicyclische Verbindungen:
+Cycloalkane, Terpenoide, Steroide.
+Petrochemie:
+Technologie des Erdgases, des Erdöls und der Kohle sowie ihrer Zwischen- und Endprodukte.
+V. Jahrgang (2 Wochenstunden):
+Heterocyclische Verbindungen:
+Sauerstoff, Schwefel und/oder Stickstoff enthaltende Heterocyclen.
+Polymerchemie:
+Technische Plaste, Elaste, Harze und synthetische Fasern (Herstellung, Eigenschaften).
 Didaktische Grundsätze:
 Siehe Anlage 1.2.1.
-- 16. ORGANISCH-PRÄPARATIVES LABORATORIUM
-III. Jahrgang (5 Wochenstunden):
+- 19. ORGANISCH PRÄPARATIVES
+LABORATORIUM
+IV. Jahrgang (5 Wochenstunden):
 Im übrigen siehe Anlage 1.2.1.
-- 17. PHYSIKALISCHE CHEMIE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die Wechselwirkungen zwischen stofflichen und energetischen Veränderungen verstehen. Er soll stoffliche Eigenschaften und Vorgänge mit Hilfe mathematischer Formulierungen beschreiben und erklären können. Er soll der Entwicklung des Fachgebietes folgen können.
-Der Schüler soll die physikalisch-chemischen Gesetze und Meßmethoden auf Probleme des Ausbildungszweiges anwenden können.
-Lehrstoff:
-III. Jahrgang (2 Wochenstunden):
-Ideale Gase:
-Boyle-Mariotte-Gesetz, Gay-Lussac-Gesetz, Zustandsgleichung.
-Reale Gase:
-Van der Waalsche Zustandsgleichung, kritische Größen.
-Flüssige und feste Stoffe:
-Dampfdruck, Siedepunkt, Gefrierpunkt.
-Mischphasen:
-Phasengesetz, Gasmischungen, Lösungen, Lösungsgleichgewichte, Mischungen, Phasendiagramme, Trennung von Mischungen.
-Chemisches Gleichgewicht:
-Kinetische Ableitung, elektrolytische Dissoziation, Ionengleichgewichte.
-IV. Jahrgang (2 Wochenstunden):
-Chemische Thermodynamik:
-- 1. Hauptsatz einschließlich Anwendung, Energieumsätze, molare
-Wärmekapazität, Mischungswärmen, Bildungsenthalpie. 2. Hauptsatz einschließlich Anwendung, Entropie, thermodynamisches Potential, Gleichgewichtsbedingungen, chemisches Potential, thermodynamische Berechnung von Gleichgewichten.
-Grenzflächenerscheinungen:
-Oberflächenspannung, Adsorption, Kolloide, elektrokinetische
-Erscheinungen.
-V. Jahrgang (6 Wochenstunden):
-Elektrochemie:
-Leitfähigkeit und Ionenwanderung, galvanische Elemente, galvanische
-Polarisation, dielektrische Polarisation.
-Kinetik thermischer Systeme:
-Diffusion, Viskosität, Reaktionskinetik, Wechselwirkung zwischen
-Strahlung und Materie.
-Didaktische Grundsätze:
-Hauptkriterien für die Lehrstoffauswahl sind zunächst die Anschaulichkeit sowie in zunehmendem Maße der Beitrag zur Schulung des analytischen und kreativen Denkens, wobei zwecks Anwendbarkeit in der Laboratoriumspraxis der Begründungszusammenhang zwischen der chemischen Problemstellung und der physikalischen Lösung im Vordergrund steht.
-Der Praxisbezug wird durch den Einsatz elektronischer Rechenhilfen sowie durch die Verwendung von Fachliteratur gefördert.
-Das durchschnittliche Ausmaß der Übungen beträgt im V. Jahrgang 4 Wochenstunden.
-- 18. ANORGANISCH-CHEMISCHE TECHNOLOGIE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die Gewinnung, die Herstellung, die Eigenschaften und die Verarbeitung der wichtigsten anorganischen Rohstoffe, Zwischen- und Endprodukte sowie deren Auswirkungen auf die Umwelt kennen, soweit sie in der Praxis des Ausbildungszweiges bedeutsam sind.
-Lehrstoff:
-IV. Jahrgang (2 Wochenstunden):
-Wasser:
-Trink-, Nutz- und Abwasser; Beurteilungskriterien, Anforderungen,
-Aufbereitung. Umwelttechnische Maßnahmen.
-Natriumcarbonat:
-Herstellung (Solvay-Verfahren), Eigenschaften, Verwendung.
-Umwelttechnische Maßnahmen.
-Chlor und seine Verbindungen:
-Herstellung, Eigenschaften und Verwendung von Chlor. Chloralkalielektrolyse, Chlorwasserstoff, Salzsäure und technisch eingesetzte Chlorsauerstoffverbindungen. Umwelttechnische Maßnahmen.
-V. Jahrgang (2 Wochenstunden):
-Phosphor, Schwefel und ihre Verbindungen:
-Herstellung, Eigenschaften und Verwendung. Umwelttechnische
-Maßnahmen.
-Abfallwirtschaft:
-Normenwesen, Recycling, innerbetriebliche Lagerung, Transport,
-Deponie.
-Kernenergie:
-Kernbrennstofftechnologie, Einsatz im Reaktor. Sicherheits- und Umwelttechnik.
-Didaktische Grundsätze:
+- 20. PHYSIKALISCHE CHEMIE
 Siehe Anlage 1.2.1.
-- 19. ANORGANISCH-TECHNOLOGISCHES LABORATORIUM
+- 21. PHYSIKALISCH-CHEMISCHES
+LABORATORIUM
+Siehe Anlage 1.2.1.
+- 22. TECHNOLOGIE DER NATURSTOFFE
 Bildungs- und Lehraufgabe:
-Der Schüler soll technisch-analytische und chemisch-technologische Aufgaben aus der Praxis des Ausbildungszweiges lösen und über die Arbeiten und deren Ergebnisse Bericht erstatten können.
-Lehrstoff:
-IV. Jahrgang (3 Wochenstunden):
-Technisch-analytische Aufgaben:
-Prüfung (Richtigkeit, Präzision), Modifizierung von Analysenmethoden.
-V. Jahrgang (3 Wochenstunden):
-Chemisch-technologische Aufgaben:
-Identifizierung und Charakterisierung vorwiegend anorganischer Rohstoffe, Zwischen- und Fertigprodukte. Probleme der Produktion und der Anwendungstechnik.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Daher kommt der Arbeits- und Versuchsplanung besondere Bedeutung zu.
-Der Praxisbezug wird durch den Einsatz von elektronischen Rechenhilfen sowie durch die Verwendung von Fachliteratur gefördert.
-Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse ist die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie'', „Anorganisch-chemische Technologie'' und „Materialtechnologie'' erforderlich. Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Laboratoriumsberichtes verlangt.
-Die Selbständigkeit des Schülers wird erhöht, wenn der Lehrer nicht alle Informationen vorgibt, sondern den Schüler zur Informationsbeschaffung und -auswertung anleitet.
-- 20. ORGANISCH-CHEMISCHE TECHNOLOGIE UND BIOTECHNOLOGIE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die Gewinnung, die Eigenschaften und die Verarbeitung organischer Rohstoffe sowie die Eigenschaften und die Verwendung von deren Verarbeitungsprodukten und ihre Auswirkungen auf die Umwelt kennen, soweit sie in der Praxis des Fachgebietes bedeutsam sind.
-Der Schüler soll technologische Methoden der Biochemie auf die Verarbeitung und die Produktion biologischer Produkte anwenden können.
+Der Schüler soll die Gewinnung, die Eigenschaften und die Verarbeitung der für die Praxis des Fachgebietes bedeutsamen regenerierbaren Rohstoffe, die Eigenschaften und die Anwendung ihrer Verarbeitungsprodukte sowie einschlägige Entsorgungsverfahren und Vermeidungstechnologien kennen.
+Der Schüler soll einschlägige instrumentelle Untersuchungsmethoden kennen und anwenden können.
 Lehrstoff:
 III. Jahrgang (2 Wochenstunden):
-Erdöl und Erdgas:
-Vorkommen, Exploration, Förderung, Aufbereitung, Transport,
-Eigenschaften. Umwelttechnische Maßnahmen.
-Erdöl-Verarbeitungsprodukte:
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung,
-Umwelttechnische Maßnahmen.
-Braun- und Steinkohle:
-Vorkommen, Verarbeitung, Produkte, Eigenschaften, Verwendung,
-Umwelttechnische Maßnahmen.
-IV. Jahrgang (2 Wochenstunden):
-Mikrobiologie:
-Zellstruktur, Morphologie, Physiologie, Wachstum, Vermehrung.
-Pflanzliche und tierische Öle, Fette und Wachse:
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
-Umwelttechnische Maßnahmen.
-Rübenzucker und Stärken:
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
-Umwelttechnische Maßnahmen.
-Holz- und Zellstoffverarbeitungsprodukte:
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
-Umwelttechnische Maßnahmen.
-V. Jahrgang (2 Wochenstunden):
-Wasch- und Reinigungsmittel:
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
-Umwelttechnische Maßnahmen.
-Pflanzenschutz- und Schädlingsbekämpfungsmittel:
-Rohstoffe, Herstellung, Produkte, Eigenschaften, Verwendung.
-Umwelttechnische Maßnahmen.
-Pharmazeutische Präparate:
-Rohstoffe, Herstellung, Produkte, Eigenschaften, Verwendung.
-Umwelttechnische Maßnahmen.
-Biotechnologie:
-Mikrobiologische Prozesse der Nahrungs- und Genußmittelindustrie und Umwelttechnologie; Herstellung von Grundchemikalien, Enzymen, Antibiotika und Vitaminen.
+Begriffe:
+Beurteilungsmaßstäbe, Optimierungsverfahren, Beschreibungsrichtlinien.
+Wasserwirtschaft:
+Wasseraufbereitung, Abwasserentsorgung, Wasserkreisläufe.
+Energieversorgung:
+Energiequellen, Energiekreisläufe, Abwärmenutzung.
+Zucker, Stärke, Zellulose:
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung. Umwelttechnische Maßnahmen, Untersuchungsmethoden.
+Zellstoff, Papier:
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung. Umwelttechnische Maßnahmen, Untersuchungsmethoden.
+Fasern, Folien:
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung. Umwelttechnische Maßnahmen, Untersuchungsmethoden.
+IV. Jahrgang (1 Wochenstunde):
+Umwelttechnik:
+Emissionen, Entsorgungsmöglichkeiten und Vermeidungstechnologien. Sonderabfall.
+Natürliche Harze, Wachse und Lackrohstoffe:
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung. Umwelttechnische Maßnahmen, Untersuchungsmethoden.
+Fette und Öle:
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung. Umwelttechnische Maßnahmen, Untersuchungsmethoden.
+Kautschuk:
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung. Umwelttechnische Maßnahmen, Untersuchungsmethoden.
+Biomasse:
+Anfall, Energieträger, Entsorgung.
 Didaktische Grundsätze:
-Hauptkriterien für die Lehrstoffauswahl sind die österreichischen Rohstoffvorkommen und die Möglichkeiten der Verarbeitung von Rohstoffen in der organisch-chemischen und biotechnolgischen Industrie Österreichs.
-- 21. ORGANISCH-TECHNOLOGISCHES LABORATORIUM
+Hauptkriterien für die Lehrstoffauswahl sind die Bedeutung für Gewerbe und Industrie nach dem Stand der Technik sowie der Beitrag zum Verständnis von Ökonomie und Ökologie.
+Exkursionen und Lehrausgänge vertiefen den Praxisbezug.
+- 23. TECHNOLOGIE DES LEDERS
 Bildungs- und Lehraufgabe:
-Der Schüler soll technisch-analytische und chemisch-technologische Aufgaben aus der Praxis des Aubildungszweiges lesen und über die Arbeiten und deren Ergebnisse Bericht erstatten können. Der Schüler soll einfachste mikrobiologische Arbeitsmethoden beherrschen.
-Lehrstoff:
-IV. Jahrgang (3 Wochenstunden):
-Technisch-analytische Aufgaben:
-Prüfung (Richtigkeit, Präzision), Modifizierung von Analysenmethoden.
-V. Jahrgang (3 Wochenstunden):
-Chemisch-technologische Aufgaben:
-Identifizierung und Charakterisierung vorwiegend organischer Rohstoffe, Zwischen- und Fertigprodukte. Probleme der Produktion und der Anwendungstechnik.
-Mikrobiologische Arbeitsmethoden:
-Umgang mit Mikroorganismen, Anwendung von Kulturgefäßen und Arbeitsgeräten, Bereitung von Nährmedien, Sterilisationstechnik, Impftechnik, Isolierungsmethoden, Färbetechnik, Keimzahlbestimmung, Nachweis von Mikroorganismen.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Daher kommt der Arbeits- und Versuchungsplanung besondere Bedeutung zu.
-Der Praxisbezug wird durch den Einsatz von elektronischen Rechenhilfen sowie durch die Verwendung von Fachliteratur gefördert.
-Zwecks rechtzeitiger Bereitstellung theoretischer Vorkenntnisse ist die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie'' und „Organisch-chemische Technologie und Biotechnologie '' erforderlich.
-Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Laboratoriumsberichtes verlangt.
-22. MATERIALTECHNOLOGIE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die Gewinnung, die Eigenschaften und die Verwendung der im Ausbildungszweig verwendeten Materialien sowie die Verfahren der begleitenden Produktionskontrolle kennen.
-Der Schüler soll zur fachlichen Weiterbildung fähig und bereit sein.
-Lehrstoff:
-IV. Jahrgang (4 Wochenstunden):
-Bindemittel:
-Rohstoffe, Herstellung von Gips, Magnesiabinder, Baukalk und Zement (Eigenschaften und Verwendung). Umwelttechnische Maßnahmen.
-Keramik:
-Rohstoffe, Verarbeitung; fein- und grokeramische Erzeugnisse, feuerfeste Materialien. Umwelttechnische Maßnahmen.
-Glas:
-Rohstoffe, Herstellungsverfahren, Glasarten. Umwelttechnische
-Maßnahmen.
-Metalle:
-Definition, Eigenschaften, technische Gewinnungsverfahren.
-Eisen und Stahl:
-Rohstoffe, Herstellung, Verarbeitung, Eigenschaften und Verwendung. Eisenlegierungen (Ferrolegierungen und Edelstähle). Umwelttechnische Maßnahmen.
-Sondermetalle:
-Rohstoffe, Herstellung, Eigenschaften, Verwendung, Umwelttechnische
-Maßnahmen.
-Buntmetalle und ihre Legierungen:
-Rohstoffe, Herstellung, Eigenschaften, Verwendung, Umwelttechnische
-Maßnahmen.
-Kunststoffe:
-Aufbau, Rohstoffe, Einteilung. Technische Synthese der Makromoleküle (Polymerisation, Polykondensation, Polyaddition).
-Additive:
-Stoffgruppen, Formulierung für verschiedene Einsatzgebiete, Eigenschaftsänderungen.
-V. Jahrgang (4 Wochenstunden):
-Leichtmetalle und ihre Legierungen:
-Rohstoffe, Herstellung, Eigenschaften, Verwendung. Umwelttechnische
-Maßnahmen.
-Sintertechnik:
-Pulvermetallurgie, Sonderkeramik, gesinterte Kunststoffe (RAM-Extrusion, Blocksinterverfahren, Bandsinterverfahren).
-Korrosion:
-Korrosionsarten und -mechanismen, wirtschaftliche Bedeutung,
-Korrosionsschutzmaßnahmen.
-Galvanotechnik:
-Betriebsablauf, Badtypen, Badbedingungen, Spülverfahren, Entfettungsmethoden. Umwelttechnische Maßnahmen (Abwasser- und Abluftreinigung; Chemikalienhandhabung, Entsorgung).
-Kunststoffe:
-Urformen, Umformen, Trennen, Verbinden, Eigenschaftsändern;
-Abfallwirtschaft und umwelttechnische Maßnahmen.
-Anstrich- und Beschichtungstechnik:
-Rohstoffe, Herstellung, Produkte, Eigenschaften,
-Applikationsverfahren. Umwelttechnische Maßnahmen.
-Klebstoffe und Verbundwerkstoffe:
-Rohstoffe, Herstellung, Produkte, Eigenschaften, Anwendungsgebiete.
-Umwelttechnische Maßnahmen.
-Materialprüfung:
-Festigkeitsprüfung, Gefügeuntersuchung, Oberflächenuntersuchung (chemische und physikalische Untersuchungsverfahren).
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Bedeutung der Werkstoffe in der österreichischen Industrie, wobei besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichts.
-Der Praxisbezug wird durch Vorträge schulfremder Personen erhöht. Für das Wissen um Weiterbildungsmöglichkeiten sind Besuche einschlägiger Einrichtungen und Nachschlageübungen in Fachbüchern wichtig.
-- 23. GRUNDLAGEN DES MASCHINENBAUES
-Bildungs- und Lehraufgabe:
-Der Schüler soll Skizzen, Werkzeichnung, Schaubilder und Pläne des Ausbildungszweiges lesen und sach- und normgerecht anfertigen können.
-Der Schüler soll die im Ausbildungszweig gebräuchlichen Maschinenteile kennen.
-Der Schüler soll die theoretischen Grundlagen für mechanisch-technische Berechnungen im Ausbildungszweig beherrschen und einfache technische Berechnungen systematisch durchführen können.
-Lehrstoff:
-I. Jahrgang (3 Wochenstunden):
-Elemente des Maschinenzeichens:
-Handhabung der Zeichengeräte, Normschrift, Zeichnen mit Bleistift und Tusche, Zeichnungsnormen, Maßeintragung, Passungen und Toleranzen. Skizzieren und Darstellen einfacher technischer Körper in den drei Hauptrissen. Herstellen normgerechter, pausfähiger Werkzeichnung nach Vorlagen und Modellaufnahmen.
-Stücklistenerstellung.
-Maschinenelemente:
-Elemente zur Bewegungs- und Leistungsübertragung. Elemente zur Fortleitung von Gasen, Flüssigkeiten und festen Stoffen.
-Mechanik:
-Kraft, Moment, Gleichgewicht.
-II. Jahrgang (5 Wochenstunden):
-Maschinenelemente:
-Konstruktion und Berechnung einfacher Maschinenteile.
-Statik:
-Ebene Kraftsysteme, Schwerpunkt, Reibung.
-Festigkeit:
-Beanspruchungsarten und Belastungsfälle, Werkstoffestigkeit und zulässige Beanspruchung. Zusammengesetzte Beanspruchung, Wärmespannung. Momentan- und Querkraftverteilung einfacher, statisch bestimmter Träger.
-Hydromechanik:
-Statik und Dynamik, nicht-newtonsche Flüssigkeiten,
-Mehrphasenströmung.
-Kinematik und Dynamik:
-Starrer Körper.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Ausbildungszweiges.
-Um die in der Bildungs- und Lehraufgabe geforderten Zeichenfertigkeiten zu erlangen, kann der Unterricht auch im unbedingt erforderlichen Außmaß durch häusliche Arbeit ergänzt werden.
-Normenblätter, Modelle, Bildtafeln, Skizzenblätter und Handbücher sind wichtige Unterrichtsmittel.
-Zur Vermeidung von Doppelgleisigkeiten ist die Abstimmung mit dem Lehrer des Pflichtgegenstandes „Physik und angewandte Physik'' erforderlich.
-Das durchschnittliche Ausmaß der Konstruktionsübungen beträgt im I. Jahrgang zwei Wochenstunden, im II. Jahrgang eine Wochenstunde.
-- 24. APPARATE- UND ANLAGEBAU
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Praxis des Fachgebietes wichtigen Apparate und Maschinen der Verfahrens- und Energietechnik auslegen und berechnen können. Er soll sich dabei rechnergestützter Methoden bedienen können.
-Der Schüler soll die einschlägigen Normen und Vorschriften kennen.
-Lehrstoff:
-III. Jahrgang (2 Wochenstunden):
-Thermische Anlagen:
-Niederdruck- und Hochdruckkessel, Schnelldampferzeuger,
-Heißwassererzeuger.
-Wärmekraftmaschinen:
-Dampfturbinen, Verbrennungskraftmaschinen (Kolbenmotor, Drehkolbenmotor, Gasturbinen).
-Turbinen zur Energierückgewinnung:
-Axialturbinen, Radialturbinen.
-Pumpen, Kompressen und Vakuumanlagen:
-Aufbau, Wirkungsweise, Betriebsverhalten, Kenngrößen.
-Zerkleinerungsmaschinen:
-Aufbau, Wirkungsweise. Brecher, Mühlen, Kalander.
-IV. Jahrgang (4 Wochenstunden):
-Thermodynamik:
-Zustandsänderung, Gasgemenge, Strömung von Gasen und Dämpfen.
-Transportphänomene:
-Wärmeübertragung (Leitung, Konvektion, Strahlung),
-Stoffübertragung.
-Mechanische Aufbereitung der Rohstoffe:
-Fördern und Lagern, Stofftrennung, Stoffvereinigung, Überwachung
-des Betriebszustandes.
-V. Jahrgang (4 Wochenstunden):
-Elemente der thermischen Verfahrenstechnik:
-Verdampfer, Wärmetauscher, Destillation, Sorption, Extraktion, Kreisprozesse, Trocknung, Kristallisation, Reaktoren.
-Anlagenplanung:
-Vorstudien, Projektorganisation, Vorplanung, Detailplanung, Abwicklung, Bauausführung, Montage, Inbetriebnahme.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der chemisch-technischen Praxis, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten seien wird.
-- 25. ELEKTROTECHNIK, ELEKTRONIK UND REGELUNGSTECHNIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für das Fachgebiet bedeutsamen Gesetze, Bauteile und Anlagen der Gleich- und Wechselstromtechnik, der elektrischen Meßtechnik und der Elektronik kennen. Er soll die elektronischen Vorschriften und Normen, insbesondere hinsichtlich der Sicherheitsmaßnahmen gegen elektrische Unfälle kennen und anwenden können.
-Der Schüler soll die Elemente, Gesetze und für das Fachgebiet bedeutsame Anwendungen der Regelungstechnik kennen.
-Lehrstoff:
-IV. Jahrgang (2 Wochenstunden):
-Gleich- und Wechselstromtechnik:
-Größen, Gesetze.
-Elektrische Maschinen und Geräte:
-Generatoren, Elektromotoren, Transformatoren (Aufbau, Wirkungsweise, Betriebsverhalten).
-Elektrische Anlagen:
-Gefahren des elektrischen Stromes, Überstromschutz,
-Berührungsschutz.
-Meßtechnik:
-Elektrische Meßgeräte. Messung nichtelektrischer Größen.
-V. Jahrgang (5 Wochenstunden):
-Elektrische Anlagen:
-Beleuchtung, Installation.
-Elektronik:
-Meßinstrumente, Bauelemente und Schaltungen.
-Regelungstechnik:
-Elemente von Regelkreisen, Aufbau und Wirkungsweise von elektronischen, pneumatischen und hydraulischen Regelkreisgliedern und Regelkreisen, digitale Bauelemente, computergesteuerte Prozeßsteuerung.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Die Anschaulichkeit wird durch Modelle und zeichnerische Darstellungen erhöht.
-Das durchschnittliche Ausmaß der Übungen beträgt im V. Jahrgang drei Wochenstunden.
-26. BETRIEBSTECHNIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll häufige Probleme der betrieblichen Praxis bewältigen und seine Leistung und ihm vertraute Leistungen anderer sicher beurteilen können.
-Der Schüler soll Verhaltensmotive und Interessenkonflikte analysieren können und Techniken der Konfliktbeseitigung beherrschen. Er soll zweckmäßige Verhaltensweisen gegenüber Kollegen, Vorgesetzten, Mitarbeiter und Kunden anwenden.
-Lehrstoff:
-III. Jahrgang (2 Wochenstunden):
-Aufbauorganisation:
-Organisationsziele und -formen, Betriebsfunktionen, Organigramme
-typischer Unternehmen.
-Arbeitsbewertung und Lohnwesen:
-Lohndifferenzierung, Akkordlohn, Prämienlohnsysteme.
-Betriebsabrechnung:
-Aufgaben der modernen Kostenrechnung, Kostenarten, Kostenstellenrechnung, Kalkulationsverfahren, Plankostenrechnung, Deckungsbeitragsrechnung.
-IV. Jahrgang (2 Wochenstunden):
-Ablauforganisation in der Fertigung:
-Ziel, Arbeitspapiere, Stücklistenorganisation, Auftragsbearbeitung; Terminplanung, Netzplantechnik, Logistik und Materialwesen.
-Arbeitsstudien und Zeitwesen:
-Begriffe, Ablaufabschnitte, Methoden der Zeitermittlung, Vorgabezeitbestimmung, Arbeitsgestaltung. Innerbetrieblicher Transport und Lagerung von Chemikalien.
-Investitionsrechnung:
-Aufgabe, statistische und dynamische Verfahren,
-Entscheidungsanalyse. Lineare Optimierung.
-V. Jahrgang (2 Wochenstunden):
-Management-Fallbeispiele der allgemeinen Betriebstechnik:
-Strukturen einfacher Betriebsformen (Schwächen, Erfordernisse); Reorganisation von Abteilungen und Funktionszuweisungen (Kritik, Alternativversuche, Wirtschaftlichkeitsvergleiche, Automatisierungsmöglichkeiten, Personalpolitik).
-Marketing:
-Preisgestaltung, Distribution, Werbung.
-Produktentwicklung und Wertanalyse:
-Diversifikation, systematische Suche nach neuen Produkten,
-Kreativitätstechniken, Wertanalysen.
-Chemische Betriebstechnik:
-Sanierung, Erweiterung und Neubau einer Chemieanlage (umweltrechtliche und sicherheitstechnische Erfordernisse). Chemikalienhandhabung (außer- und innerbetrieblicher Transport, Lagerung und Entsorgung gefährlicher Güter, Arbeitnehmerschutz).
-Didaktische Grundsätze:
-Hauptkriterien für die Lerhstoffauswahl sind die Häufigkeit der Problemstellung in der betrieblichen Praxis und ihr fachübergreifender Charakter.
-Der Situation der Praxis entsprechend, wird jedes Fallbeispiel von einem einzelnen Schüler oder von einer Kleingruppe gelöst, wobei der Schulung der Selbständigkeit, der Selbstsicherheit und des Verantwortungsbewußtseins an Aufgaben zunehmender Komplexität besondere Bedeutung zukommt.
-Als besonders motivierend und praxisnahe erweist sich die Bearbeitung von Problemen, die auf Außenkontakte (Exkursionen und Lehrausgänge in anderen Unterrichtsgegenständen, Vorträge schulfremder Personen, Pflichpraktikum (Anm.: richtig: Pflichtpraktikum)) zurückgehen. In diesem Zusammenhang können auch Aufgaben, die Kontakte mit Wirtschaft und Verwaltung erfordern, als hausübung (Anm.: richtig: Hausübung) an Kleinteams vergeben werden.
-Der praxiskonforme Einsatz von elektronischen Rechengeräten empfiehlt sich besonders bei der Behandlung von Rechenmodellen der Kalkulationsund Investitionsrechnung.
-- 27. WERKSTÄTTENLABORATORIUM
-Bildungs- und Lehraufgabe:
-Der Schüler soll die in der Praxis des Ausbildungszweiges anfallenden Arbeiten des Neubaues und der Wartung von Anlagen sowie der Produktionstechnik unter Anleitung durchführen können.
+Der Schüler soll Rohwaren, ihre Eigenschaften, ihre Einarbeitung und Veredlung sowie die Eigenschaften, Verwendung und Untersuchung von Zwischen-, Fertig- und Nebenprodukten und der einschlägigen Hilfsmittel kennen.
 Lehrstoff:
 III. Jahrgang (3 Wochenstunden):
-Stoffgebiet Rohrleistungsbau:
-Anfertigen eines Installationsplanes für feste, flüssige und gasförmige Medien. Umsetzung eines Installationsplanes in Teilschritten. (Kunststoff-, Metall-, Keramik-, Gasverarbeitung). Pumpen (Arten, Werkstoffe, Einbau, Ausbau). Absperrvorrichtung (Arten, Werkstoffe, Einbau, Ausbau). Prüfmethoden (Dichtheitsprüfung, Mengenmessung).
-Stoffgebiet Elektroinstallation:
-Niederspannungsinstallation, Montage, Inbetriebnahme von Verteil-, Sicherungs- und Schalteinrichtungen unter Beachtung der elektrischen und mechanischen Schutzmaßnahmen. Anschluß, Inbetriebnahme und Funktionsprüfung von Stromverbrauchern.
-Stoffgebiet Produktiontechnik:
-Urformen, Umformen, Verbinden, Trennen und Eigenschaftsändern unter
-Verwendung verschiedener Werkstoffe.
-Stoffgebiet Steuerungstechnik:
-Pneumatische Steuerungen (Symbole, Schaltpläne, einfache Anlagen).
-Stoffgebiet Prozeßautomation:
-Computergestützte Steuerungs- und Regelungsaufgaben.
-Stoffgebiet Arbeitsvorbereitung:
-Kalkulation, Kostenrechnung.
+Rohware:
+Häute, Felle, Edelpelze. Konservierung, Schäden.
+Naßwerkstätte:
+Weiche, Haarlockung und Hautaufschluß, Entkälkung, Beize, Entfettung. Mechanische Arbeiten. Analytische Kennzeichnung der Hilfsmittel.
+Gerbstoffe:
+Definition, Eigenschaften, Herstellung, analytische Kennzeichnung.
+IV. Jahrgang (2 Wochenstunden):
+Gerbung und Nachgerbung:
+Mineral-, Vegetabil-, Aldehyd-, Harz- und Fettgerbung, Gerbung mit synthetischen Gerbstoffen. Kombinierte Gerbverfahren. Vor- und Nachgerbung.
+Färben und Fetten:
+Farbstoffe, Lederfettungsmittel. Chemische und mechanische Verfahren der Naßzurichtung.
+V. Jahrgang (3 Wochenstunden):
+Lederzurichtung und Rauhwarenveredlung:
+Zurichtmittel für Leder und Veredlungsmittel für Pelze. Methoden der Lederzurichtung und Pelzveredlung.
+Lederarten:
+Verwendung; Lederfehler; Lederaustauschstoffe. Normgerechte Lederuntersuchung.
+Umwelttechnik:
+Entsorgungs- und Vermeidungstechnologien für Abwasser und für Gerbereinebenprodukte.
 Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung in der beruflichen Praxis. Besondere Bedeutung kommt den Schutzmaßnahmen zu.
-Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes gefordert.
-28. PFLICHTPRAKTIKUM
-Siehe Anlage 1.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der gerbereitechnologischen Praxis nach dem Stand der Technik. Daher kommt wirtschaftlichen Überlegungen, der Beachtung fachbezogener Normen und einschlägiger Sicherheitsvorschriften und Problemen des Umweltschutzes besondere Bedeutung zu.
+Die praxisbezogene Denkweise wird durch Absprache mit den Lehrern der Werkstätte und des gerbereitechnologischen Laboratoriums gefördert. Exkursionen und Lehrausgänge vertiefen ebenfalls den Praxisbezug.
+24. GERBEREICHEMIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die chemischen Vorgänge bei der Lederherstellung und bei der Hilfsstoffsynthese sowie das Prinzip der Proteinbiosynthese kennen.
+Lehrstoff:
+V. Jahrgang (2 Wochenstunden):
+Eiweißchemie:
+Kollagen, Elastin und Keratin. Enzyme, Biokatalyse. Proteinbiosynthese.
+Gerbstoffchemie:
+Natürliche und synthetische Gerbstoffe. Komplexchemie der Mineralgerbstoffe.
+Gerbereihilfsstoffe:
+Chemische und physikalische Wechselwirkungen zwischen der Haut und Gerb-, Farb-, Fett- und Hilfsstoffen.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur systematischen Einführung in die praktischen Probleme des Fachgebietes. Dem Stande der Technik angepaßte Lehrinhalte sind in diesem Zusammenhang von größter Wichtigkeit.
+- 25. CHEMISCHE VERFAHRENSTECHNIK
+Siehe Anlage 1.2.1.
+26. WERKSTÄTTE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben und instandhalten können. Er soll die Eigenschaften sowie die Verarbeitungs- und Verwendungsmöglichkeiten der Rohwaren, der Hilfsmittel und der Fertigprodukte kennen.
+Der Schüler soll facheinschlägige Erzeugnisse herstellen und facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache analysieren und protokollieren können.
+Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+Lehrstoff:
+IV. Jahrgang (3 Wochenstunden):
+Grundausbildung:
+Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Ablauf der Leder- und Pelzherstellung. Berechnen von Rezepturen. Haut-, Leder-, Pelzbearbeitung (Entfleischen, Spalten, Abwelken, Ausrecken, Falzen). Wasserwerkstattarbeiten, einfache Gerbungen, Färbe- und Fettungsversuche.
+V. Jahrgang (7 Wochenstunden):
+Rohhautlager:
+Beurteilung von Rohwaren, Bestimmung der Vorbehandlung. Konservierung.
+Wasserwerkstätte:
+Weiche, Strecken, Hautaufschluß- und Enthaarungsverfahren, Entfleischen, Spalten, Entkälken und Beizen.
+Gerberei:
+Gerbverfahren mit mineralischen, vegetabilen und synthetischen Gerbstoffen, Aldehyden und Tranen sowie Kombinationsmethoden zur Herstellung von Maß- und Gewichtsledern.
+Lederzurichtung:
+Abwelken, Falzen, Neutralisieren, Nachgerben, Färben, Fetten, Ausrecken, Trocknen, Schleifen, Millen, Spannen. Zurichten. Qualitätskontrolle.
+Pelzwerkstätte:
+Vorbereitung der Felle in der Naßwerkstätte, Zurichtung mit Mineralsalzen, Aldehyden und synthetischen Gerbstoffen. Fettung. Trocknung, mechanische Bearbeitung. Pelzveredlungsmethoden.
+Didaktische Grundsätze:
+Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Prinzipien der Prozeßabläufe und den Grundzügen des Aufbaues, der Funktion, den Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Roh- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut sein. Die in der Allgemeinen Dienstnehmerschutzverordnung und Allgemeinen Maschinen-Schutzvorrichtungsverordnung sowie im Arbeitnehmerschutzgesetz vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretisch-technischen Unterrichtsgegenstände und Laboratorien von besonderer Wichtigkeit.
+Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisungen für die einzelnen Arbeitsschritte erhöht.
+Damit der Schüler mit der Werkstättenorganisation von Fertigungsbetrieben vertraut wird, erscheint es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die organisatorischen Arbeiten vom Fertigungsauftrag bis zur Fertigungskontrolle kennenlernt. Der Praxisbezug wird durch Herstellen und Bearbeiten branchenüblicher Produkte mit Verkaufswert erhöht.
+Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+27. PFLICHTPRAKTIKUM
+Siehe Anlage 1.2.1.
 B. FREIGEGENSTÄNDE
 STENOTYPIE
 Siehe Anlage 1.
 ZWEITE LEBENDE FREMDSPRACHE
-( )
 Siehe Anlage 1.
-ANGEWANDTE ELEKTRONISCHE DATENVERARBEITUNG
+ANGEWANDTE ELEKTRONISCHE
+DATENVERARBEITUNG
 Siehe Anlage 1.2.1.
-QUALITÄTSSICHERUNG
-Bildungs- und Lehraufgabe:
-Der Schüler soll die Bedeutung der Qualitätssicherung aus volkswirtschaftlicher Sicht und die Bedeutung eines Qualitätssicherungssystems aus betriebswirtschaftlicher Sicht kennen. Er soll statistische Gesetzmäßigkeiten erfassen und interpretieren können.
-Lehrstoff:
-IV. Jahrgang (2 Wochenstunden):
-Stichprobenprüfung:
-Qualitative und quantitative Merkmale, Zuverlässigkeitsprüfung,
-Stichprobensysteme.
-Auswertungsverfahren:
-Zufallsstreubereiche, Vertrauensbereiche, statistische Tests.
-V. Jahrgang (2 Wochenstunden):
-Qualitässicherung (Anm.: richtig: Qualitätssicherung) im Betrieb:
-Qualitätsregelkarte, Qualitätssicherungssysteme, Qualitätskosten.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Praxis des Ausbildungszweiges. Wegen der zwischenbetrieblichen und oft auch internationalen Anwendung der Qualitätssicherungsverfahren ist in diesem Themenbereich die Behandlung der geltenden Normen besonders wichtig.
-BETRTIEBSWIRTSCHAFT
-(Anm.: richtig: BETRIEBSWIRTSCHAFT)
-Siehe Anlage 1.
 AKTUELLE FACHGEBIETE
 Siehe Anlage 1.
 C. UNVERBINDLICHE ÜBUNGEN
@@ -1967,17 +1661,19 @@ LEIBESÜBUNGEN
 Siehe Anlage 1.
 D. FÖRDERUNTERRICHT
 Siehe Anlage 1.
----------------------------------------------------------------------
-*1) Mit Übungen.
-*2) Einschließlich „Umwelttechnik''.
-*3) Einschließlich Kunststoffe.
-*4) Mit Konstruktionsübungen.
-*5) In Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+--------------------------------------------------------------------
+*1) Einschließlich Laboratorium.
+*2) Einschließlich Naturstoff- und gerbereitechnologischen
+Laboratorium.
+*3) Einschließlich Umwelttechnik.
+*4) In Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+*5) Nicht die im Pflichtgegenstand „Lebende Fremdsprache'' unterrichtete Sprache.
 *6) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
-*7) Als Kurs für einen oder mehrere Jahrgänge (auch mehrere Abteilungen) - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+*7) Bei Bedarf im I. bis IV. Jahrgang je ein oder zwei Kurse zu jeweils höchstens acht Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu vier Unterrichtsstunden pro Woche).
+*8) Siehe Anlage 1, Abschnitt Ia.
 
 ## Anl. 1/3
-<!-- {"label":"Anl. 1/3","id":"NOR12107708","since":"1993-09-01","amended_by":"BGBl. Nr. 734/1993"} -->
+<!-- {"label":"Anl. 1/3","id":"NOR12107690","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 1.3.2.1
 --------------
@@ -2211,7 +1907,7 @@ Anmerkung *1).
 *7) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
 
 ## Anl. 1/4
-<!-- {"label":"Anl. 1/4","id":"NOR12107709","since":"1993-09-01","amended_by":"BGBl. Nr. 734/1993"} -->
+<!-- {"label":"Anl. 1/4","id":"NOR12107697","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 1.4.10
 -------------
@@ -2588,7 +2284,7 @@ Anmerkung 1).
 *6) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
 
 ## Anl. 1/5
-<!-- {"label":"Anl. 1/5","id":"NOR12104309","since":"1989-09-01","amended_by":"BGBl. Nr. 571/1989"} -->
+<!-- {"label":"Anl. 1/5","id":"NOR12107701","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 1.5.4
 ------------
@@ -2612,7 +2308,7 @@ Sozialkunde........... - - 2 2 - 4 (III)
 Wirtschaftskunde ..... 2 2 - - - 4 (III)
 6 Wirtschaftliche
 Bildung, Rechtskunde
-und Staatsbürgerkunde - - - 2 2 4 III
+und Politische Bildung - - - 2 2 4 III
 7 Leibesübungen ........ 2 2 2 1 1 8 (IVa)
 8 Mathematik und
 angewandte Mathematik 4 3 3 2 - 12 (I)
@@ -2647,7 +2343,7 @@ Gesamtwochenstundenzahl.. 40 40 40 40 40 200
 den III. bzw. in den V. Jahrgang.
 ---------------------------------------------------------------------
 Wochenstunden Lehrver-
-Freigegenstände pflich-
+Freigegenstände *7) pflich-
 Jahrgang Summe tungs-
 I. II. III. IV. V. gruppe
 ---------------------------------------------------------------------
@@ -2658,11 +2354,11 @@ Betriebswirtschaft ....... - - - - 2 2 II
 Aktuelle Fachgebiete
 *5) (.....) .............. - - 2 2 2 6 I-VI
 ---------------------------------------------------------------------
-Unverbindliche Übungen
+Unverbindliche Übungen *7)
 ---------------------------------------------------------------------
 Leibesübungen ... (bis zu) 2 2 2 3 3 12 (IVa)
 ---------------------------------------------------------------------
-Förderunterricht
+Förderunterricht *7)
 ---------------------------------------------------------------------
 Deutsch .................. *6) (I)
 Lebende
@@ -2689,7 +2385,7 @@ IV. Jahrgang (2 Wochenstunden):
 Im übrigen siehe Anlage 1.
 - 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 Siehe Anlage 1.
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTS- UND STAATSBÜRGERKUNDE
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Siehe Anlage 1.
 7. LEIBESÜBUNGEN
 Siehe Anlage 1.
@@ -2778,7 +2474,7 @@ Trend- und Prognosenerstellung.
 Unternehmensführung:
 Berücksichtigung gesamtwirtschaftlicher, sozialer und umwelttechnischer Aspekte sowie der aktuellen branchenspezifischen Geschmacks- und Marktlage. Managementmethoden. Modelle für die systematische marktgerechte Entwicklung textiler Produkte.
 Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum Verständnis für verbraucher- und marktorientiertes Handeln. Hiefür ist die Verbindung zu den Pflichtgegenständen „Wirtschaftliche Bildung, Rechts- und Staatsbürgerkunde'' und „Textildesign'' besonders nützlich.
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum Verständnis für verbraucher- und marktorientiertes Handeln. Hiefür ist die Verbindung zu den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung'' und „Textildesign'' besonders nützlich.
 14. TEXTILTECHNOLOGIE
 Bildungs- und Lehraufgabe:
 Der Schüler soll die Anforderungen an textile Flächen kennen. Er soll die Verfahren zur Herstellung textiler Zwischen- und Endprodukte unter Berücksichtigung der Vorprodukte kennen. Er soll die Voraussetzungen zur Abstimmung von Designs auf das jeweilige Produktionsverfahren kennen.
@@ -3104,9 +2800,10 @@ unterrichtete Sprache.
 genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
 *6) Bei Bedarf im I. bis IV. Jahrgang je 1 oder 2 Kurse zu jeweils
 höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
+*7) Siehe Anlage 1, Abschnitt Ia.
 
 ## Anl. 1/6
-<!-- {"label":"Anl. 1/6","id":"NOR12107705","since":"1993-09-01","amended_by":"BGBl. Nr. 734/1993"} -->
+<!-- {"label":"Anl. 1/6","id":"NOR12107703","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 1.6.2
 LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR KUNSTSTOFFTECHNIK
@@ -5311,13 +5008,14 @@ Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder 
 *4) Wie der jeweilige Pflichtgegenstand
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12106540","since":"1992-11-11","amended_by":"BGBl. Nr. 682/1992"} -->
+<!-- {"label":"Anl. 2","id":"NOR12107710","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 2
 ____________
-ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND
-GEMEINSAME UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
-GEWERBLICHEN LEHRANSTALTEN FÜR BERUFSTÄTIGE
+ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,
+ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
+UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND GEWERBLICHEN
+LEHRANSTALTEN FÜR BERUFSTÄTIGE
 I. ALLGEMEINES BILDUNGSZIEL
 Die Höheren technischen und gewerblichen Lehranstalten für Berufstätige haben im Sinne der §§ 65 und 72 unter Bedachtnahme auf die §§ 2 und 73 Abs. 1 lit. a des Schulorganisationsgesetzes der Erwerbung höherer Bildung auf ihrem Fachgebiet zu dienen und die Schüler zugleich zur Hochschulreife zu führen.
 Der Absolvent soll über die zur Ausübung von Ingenieurberufen der Fachrichtung nach dem Stande der Technik sowie zum Studium an einer Universität erforderlichen Kenntnisse und Fertigkeiten sicher verfügen. Er soll die durch Gesetz oder Norm festgelegten Erfordernisse der Berufspraxis kennen und beachten sowie die in der Berufspraxis verwendeten Maschinen und Geräte bedienen können.
@@ -5325,6 +5023,11 @@ Der Absolvent soll bei der Anwendung der naturwissenschaftlichen Erkenntnisse in
 Er soll Vorgänge und Zustände nach vorgegebenen Gesichtspunkten präzise beobachten, Wesentliches erkennen und Sachverhalte in gesprochenem und geschriebenem Deutsch und in einer Fremdsprache, in mathematisch-naturwissenschaftlicher Symbolik sowie durch graphische Darstellungen ausdrücken können.
 Der Absolvent soll zur Mitwirkung am öffentlichen Geschehen und am österreichischen Kulturleben befähigt und bereit sein; er soll die demokratischen Prinzipien sowie die Eigenart der Bevölkerung seiner engeren und weiteren Heimat und seines Berufsstandes kennen und bejahen. Er soll nach Objektivität streben und fremden Standpunkten mit Achtung und Toleranz gegenübertreten. Er soll zur Zusammenarbeit bei Problemlösungen befähigt und bereit sein. Er soll die Arbeit anderer achten. Er soll selbst zur Weiterbildung bereit sein und die Weiterbildung auch von Mitarbeitern planen und fördern.
 Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden. Er soll in kulturellen Tätigkeiten Entspannung finden.
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+Soweit die Lehrpläne Pflichtgegenstände des schulautonomen Ausbildungsschwerpunktes vorsehen, ist der jeweils an der Schule zu führende Ausbildungsschwerpunkt durch schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden. Sofern kein Ausbildungsschwerpunkt im Rahmen der Schule festgelegt wird, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen.
+Die Ausbildungsschwerpunkte führen zu einer berufsbezogenen Spezialisierung. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden.
+Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Zur Erreichung des allgemeinen Bildungszieles ist es erforderlich, den Lehrstoff nach den Kriterien und den Anforderungen der Praxis und des für den Fachbereich Typischen auszuwählen. Der gründlichen Arbeit in der notwendigen Begrenzung gebührt der Vorzug vor einer oberflächlichen Vielheit. Durch Einbeziehung von Vorkenntnissen und Erfahrungen des erwachsenen Schülers kann das gegenüber der Normalform verminderte Stundenausmaß ausgeglichen werden.
 Damit die Motivation der Schüler, Problemlösungen anzustreben, erhöht wird, ist es zweckmäßig, daß der Schüler zu Beginn eines Unterrichtsabschnittes ein gestelltes Problem als lösenswert erkennt und es am Ende des Unterrichtsabschnittes lösen kann.
@@ -5341,111 +5044,8 @@ III. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 30/1984.
-- b) Evangelischer Religionsunterricht
-Allgemeines Bildungsziel:
-Der Religionsunterricht an den berufsbildenden Höheren Schulen hat in den Formen der Unterweisung und des Lehrgespräches das mitgebrachte Wissen zu ergänzen und durch eine Glaubens- und Lebenskunde zusammenzufassen.
-Das Ringen um das wahre Verständnis der Gnade, um die Gestalt der Kirche und um das rechte Leben des Christen in der Auseinandersetzung mit den Fragen der Gegenwart ist so zu vertiefen, daß in dem jungen Menschen die Urteils- und Entscheidungsfähigkeit geweckt wird. Er muß selbst über Glaubensfragen grundsätzlicher Art sprechen und klar Stellung beziehen können.
-Die Besonderheit der Organisation des evangelischen Religionsunterrichtes an diesen Schulen verlangt die Aufstellung von Themenkreisen, die in den unterschiedlich und wechselnd zusammengesetzten Unterrichtsgruppen frei variiert werden können. Im Normalfall sind in einem Schuljahr drei inhaltlich verschiedene Themenkreise zu behandeln.
-Zu ihrer Erarbeitung sind Bibel und Kirchengesangbuch unentbehrlich.
-Die Themen sind nach Schulart, Geschlecht und Altersstufe entsprechend abzuwandeln.
-Lehrstoff:
-I. Jahrgang:
-Naturwissenschaft und Glaube:
-Gott, der Schöpfer des Kosmos.
-Schöpfungsbericht, Evolution.
-Gott der Schöpfer des Menschen, „Machet euch die Erde untertan''.
-Schöpfung, Erhaltung, Vollendung.
-Mann und Frau.
-Gottes Gericht, Sündenfall.
-Turmbau zu Babel, Mensch und Technik.
-Themen aus der Geschichte der Alten Kirche:
-Apostelgeschichte und Paulus.
-Petrus und Rom.
-Die Kirche in heidnischer Umwelt (Offenbarung Johannes).
-Von der Gemeinde zur Kirche.
-Der Leib:
-Der Leib als Tempel des Heiligen Geistes (1. Korinther 6, Psalm 8).
-Leibliche Schönheit, Lobpreis der Liebe (Hoheslied Salomos, 1. Kor. 13).
-Sexus-Eros-Agape.
-Verantwortung für Leib und Seele.
-Hygiene, Sport, Tanz, Genußmittel, Unterhaltung.
-Euthanasie, Schutz des keimenden Lebens, Selbstmord, Todesstrafe.
-Schutz des Leibes und Lebens: Verkehrsunfälle, Unfallverhütung. Krankheit, Tod, Auferstehung.
-II. Jahrgang:
-Bericht von Jesus:
-Der Weg Jesu nach den Evangelien.
-Neutestamentliche Zeitgeschichte.
-Die Welt der Religionen:
-Offenbarung und Religion.
-Primitive Religion und moderner Aberglaube.
-Polytheismus - Monotheismus.
-Israel, Buddhismus, Hinduismus, Islam.
-Leistungs-, Offenbarungs- und Erlösungsreligionen.
-Christus, die Antwort auf die Erlösungssehnsucht der Welt (Weltmission).
-Themen aus der Geschichte der mittelalterlichen Kirche:
-„Christliches Abendland''.
-Germanenmission und frühes Christentum in Österreich. Kirchliche Erneuerungsversuche (Institution und Evangelium).
-Papsttum (Macht und Gnade).
-Der evangelische Gottesdienst:
-Sinn und Aufbau.
-Die Heilige Schrift als Wort Gottes, Schrift und Überlieferung.
-Die Predigt als lebendiges Wort.
-Bekenntnis, Gebet und Sakrament.
-Kirchenmusik.
-Kirchenbau.
-Bildende Kunst.
-Das Christusbild im Laufe der Jahrhunderte.
-Formen der Verkündigung (Literatur, Presse, Rundfunk, Film, Fernsehen).
-III. Jahrgang:
-Der Christus des Glaubens:
-Kreuz und Auferstehung.
-Gotteskindschaft im Heiligen Geist.
-Die Bergpredigt.
-Die Gemeinde: Kirche als Leib Christi.
-Christenheit (Einheit und Vielfalt).
-Sakramente.
-Die letzten Dinge.
-Die Reformation:
-Luther, Zwingli, Calvin.
-Reformation in Österreich.
-Warum ich evangelischer Christ bin.
-Der Christ in der modernen Welt:
-Evangelium und Weltanschauung.
-Die christliche Verantwortung für die Völker.
-Das Mühen um den Frieden.
-Die Sorge für Verachtete, Verfolgte und Notleidende.
-Der Christ im Staat - Kirche und Staat:
-Christ und Politik (Römer Kap. 13, Offenbarung Kap. 13). Kirchenstaat, Staatskirche, Trennung von Staat und Kirche. Staat und Kirche in Partnerschaft (Protestantengesetz 1961).
-IV. Jahrgang:
-Der Christ im täglichen Leben:
-Die Zehn Gebote und die Menschenrechte.
-Die soziale Frage, Innere Mission und Diakonie.
-Toleranz: Nationalismus und Konfessionalismus.
-10 Jahre des Lebens sind Sonntag, gleitende Arbeitswoche.
-Dienst und Selbstzucht in der Arbeit.
-Freizeitgestaltung, Gebet und Hausandacht.
-Pflicht und Urlaub, schöpferische Pause.
-Die Kirche und die Kirchen:
-Heiligungs- und Erweckungsbewegungen.
-Sekten - Volkskirche - Freikirche.
-Bekenntniskirche.
-Ökumenische Bewegung.
-Evangelische Gemeinde und Kirche in Österreich.
-Der Nachtridentinische Katholizismus:
-Katholische Reform und Gegenreformation.
-Probleme der Los-von-Rom-Bewegung.
-Vaticanum I und II.
-Unsere römisch-katholische Umwelt.
-Christliche Verantwortung in Familie und Gesellschaft:
-Die industrielle und technische Massengesellschaft.
-Arbeit, Arbeitswelt, Beruf, Berufswahl.
-Ehe und Ehelosigkeit.
-Die Familie in der bäuerlichen und industriellen Gesellschaft.
-Christliche Verantwortung in der Gemeinde.
-Christlicher Glaube oder Religiosität.
-Christliche Liebe oder Humanität.
-Christliche Hoffnung oder Fortschrittsglaube.
-Vielfältiger Dienst in der Gemeinde.
+- b) Evangelischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 515/1991.
 - c) Altkatholischer Religionsunterricht
 Der Lehrplan in Anlage 1 gilt sinngemäß.
 - d) Islamischer Religionsunterricht:
@@ -5669,7 +5269,7 @@ Verflechtung von Machtinteressen.
 Didaktische Grundsätze:
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Wechselwirkung zwischen dem geographischen Raum und dem Menschen sowie der Österreichbezug. Die Mehrzahl der Inhalte kann durch Fallbeispiele in den Unterricht eingebracht werden, insbesondere in den Themenbereichen „Landschafts- und Humanökologie'', „Entwicklungsländer'', „Entwickelte Länder'', und „Raumordnung''. Werden bei den einzelnen Fallbeispielen länderkundlich-topographische Inhalte miteinbezogen und so ausgewählt, daß alle Regionen der Erde abgedeckt sind, so kann das von den Schülern früher erworbene topographische Orientierungswissen erweitert und vertieft werden.
 Wirtschaftskundliche Begriffe lassen sich am besten aus den geographischen Inhalten der einzelnen Themenbereiche entwickeln.
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Bildungs- und Lehraufgabe:
 Der Schüler soll die Bedeutung betriebswirtschaftlicher Überlegungen und volkswirtschaftlicher Zusammenhänge für die Produktion in Betrieben des Fachgebietes kennen. Er soll einfache Geschäftsfälle in doppelter Buchhaltung und in der Kostenrechnung erstellen können. Er soll einfache Formen des Schrift- und Zahlungsverkehrs durchführen können.
 Der Schüler soll die für die Berufsausübung im Fachgebiet bedeutsamen Rechtsvorschriften kennen.
@@ -5694,7 +5294,7 @@ Kostenrechnung.
 Recht:
 Privatrecht, Handelsrecht, Arbeitsrecht, Arbeitsschutz,
 Sozialversicherung, Gewerberecht (Antritt und Ausübung eines Gewerbes), Schutz geistigen Eigentums.
-Staatsbürgerkunde:
+Politische Bildung:
 Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen, politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechtsstaatliches Prinzip).
 Didaktische Grundsätze:
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
@@ -5718,7 +5318,7 @@ Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung d
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 
 ## Anl. 2/3
-<!-- {"label":"Anl. 2/3","id":"NOR12103785","since":"1988-09-01","amended_by":"BGBl. Nr. 437/1988"} -->
+<!-- {"label":"Anl. 2/3","id":"NOR12107712","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 2.3.2
 ----------------
@@ -5738,7 +5338,7 @@ I. II. III. IV.
 5. Geographie und Wirtschaftskunde . 2 - - - 2 (III)
 6. Wirtschaftliche Bildung,
 Rechtskunde und
-Staatsbürgerkunde ............... - - 2 - 2 III
+Politische Bildung .............. - - 2 - 2 III
 7. Mathematik und angewandte
 Mathematik ...................... 4 4 - - 8 (I)
 8. Physik und angewandte Physik .... 2 - - - 2 (II)
@@ -5761,7 +5361,7 @@ Konstruktionslehre *1) .......... 3 3 3 5 14 I
 Gesamtstundenzahl ... 25 25 25 25 100
 ---------------------------------------------------------------------
 Wochenstunden Lvpfl.-
-Freigegenstände Jahrgang Summe Gruppe
+Freigegenstände *5) Jahrgang Summe Gruppe
 I. II. III. IV.
 ---------------------------------------------------------------------
 Aktuelle Fachgebiete *3) ( ) ........ - 2 2 2 6 (I
@@ -5769,7 +5369,7 @@ bis
 VI)
 ---------------------------------------------------------------------
 Wochenstunden Lvpfl.-
-Förderunterricht Jahrgang Summe Gruppe
+Förderunterricht *5) Jahrgang Summe Gruppe
 I. II. III. IV.
 ---------------------------------------------------------------------
 Deutsch .............................. *4) *4) *4) - (I)
@@ -5797,7 +5397,7 @@ Siehe Anlage 2.
 Siehe Anlage 2.
 - 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 Siehe Anlage 2.
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Siehe Anlage 2.
 - 7. MATHEMATIK UND ANGEWANDTE MATHEMATIK
 Bildungs- und Lehraufgabe:
@@ -6195,6 +5795,7 @@ Nachrichtenelektroniker
 Radio- und Fernsehmechaniker.
 *3) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
 *4) Bei Bedarf 1 Kurs zu höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 2 Unterrichtsstunden pro Woche).
+*5) Siehe Anlage 2, Abschnitt Ia.
 
 ## Anl. 2/4
 <!-- {"label":"Anl. 2/4","id":"NOR12107713","since":"1993-09-01","amended_by":"BGBl. Nr. 734/1993"} -->
@@ -7452,12 +7053,13 @@ Siehe Anlage 2.
 *5) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12106541","since":"1992-11-11","amended_by":"BGBl. Nr. 682/1992"} -->
+<!-- {"label":"Anl. 3","id":"NOR12107715","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 3
 ----------------
-ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND
-GEMEINSAME UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
+ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,
+ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
+UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
 GEWERBLICHEN LEHRANSTALTEN - KOLLEG
 I. ALLGEMEINES BILDUNGSZIEL
 Technische und gewerbliche Kollegs haben im Sinne der §§ 65 und 72 unter Bedachtnahme auf die §§ 2 und 73 Abs. 1 lit. c des Schulorganisationsgesetzes die Aufgabe, Absolventen von höheren Schulen ergänzend das Bildungsgut einer Höheren technischen oder gewerblichen Lehranstalt zu vermitteln.
@@ -7466,6 +7068,8 @@ Der Absolvent soll bei der Anwendung der naturwissenschaftlichen Erkenntnisse in
 Er soll Vorgänge und Zustände nach vorgegebenen Gesichtspunkten präzise beobachten, Wesentliches erkennen und Sachverhalte in mathematisch-naturwissenschaftlicher Symbolik sowie durch graphische Darstellungen ausdrücken können.
 Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden.
 Der Absolvent soll zur Zusammenarbeit bei Problemlösungen befähigt und bereit sein. Er soll selbst zur Weiterbildung bereit sein und die Weiterbildung auch von Mitarbeitern planen und fördern.
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+Siehe Anlage 1.
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Zur Erreichung des allgemeinen Bildungszieles ist es erforderlich, den Lehrstoff nach den Kriterien und den Anforderungen der Praxis und des für den Fachbereich Typischen auszuwählen. Der gründlichen Arbeit in der notwendigen Begrenzung gebührt der Vorzug vor einer oberflächlichen Vielheit. Durch Einbeziehung von Vorkenntnissen der Schüler kann das gegenüber der Normalform verminderte Stundenausmaß ausgeglichen werden.
 Damit die Motivation der Schüler, Problemlösungen anzustreben, erhöht wird, ist es zweckmäßig, daß der Schüler zu Beginn eines Unterrichtsabschnittes ein gestelltes Problem als lösenswert erkennt und es am Ende des Unterrichtsabschnittes lösen kann.
@@ -7482,28 +7086,8 @@ III. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 30/1984 in der jeweils geltenden Fassung.
-- b) Evangelischer Religionsunterricht
-Der Religionsunterricht am Kolleg hat auf den bisher erworbenen Kenntnissen und Fähigkeiten aufzubauen, diese auf den angestrebten Beruf und seine Anforderungen zu beziehen, vor allem in bezug auf Frieden, Gerechtigkeit und Bewahrung der Schöpfung, und sie so zu erweitern und zu aktualisieren, daß das Bewußtsein für die dem Christen aufgetragene Verantwortung gestärkt wird, verbunden mit der Erkenntnis, daß es nicht Aufgabe des Menschen ist, das Heil der Welt zu bewirken.
-Als von Gott begnadete und mit neuem Lebenssinn beschenkte Sünder sollen die Schüler befähigt werden, aus der Freude und Dankbarkeit des Glaubens, aber auch im Bewußtsein der Grenzen und der Unvollkommenheit des Menschen, begründete und sachgemäße Entscheidungen zu fällen, sie zu vertreten und nach diesen Entscheidungen ihr Leben zu gestalten.
-Für jedes der vier Semester werden im folgenden zwei Themenkreise angegeben, deren inhaltliche Füllung weitgehend von der Lage der Unterrichtsgruppen abhängen wird und die auch in ihrer Reihenfolge nicht starr festgelegt sind, sondern variiert werden können. Der Unterricht soll die selbständige Mitarbeit der Schüler wecken und einbeziehen.
-- 1. Semester
-Jesus Christus (Gott - Mensch; Retter - Herr der Welt; Gestalt und Geschichte)
-Schöpfungsauftrag I:
-„Machet euch die Erde untertan'' (Schöpfung und Umwelt, Beruf, Technik, vor allem in Gestalt von Atom-, Computer- und Gentechnik).
-- 2. Semester
-Der Mensch und die Wirtschaft (Wirtschaftsformen und Wirtschaftstheorien; Nord-Südkonflikt; Denkschriften der EKD;
-Sozialenzykliken).
-Schöpfungsauftrag II:
-„Wachset und mehret euch'' (Ehe und Familie; Sexus und Eros;
-Freundschaft und Solidarität).
-- 3. Semester
-Politische Verantwortung des Christen (Staats- und Regierungsformen; Massenkommunikationsmittel; Gehorsam und Widerstand).
-Schöpfungsauftrag III:
-Der Sabbat (Feiertag und Ruhe; Urlaub; Freizeit und Spiel;
-arbeitsfreie Lebenszeit).
-- 4. Semester
-Gemeinde und Kirche (Teilnahme an der Kirche; „Amtskirche'' und „Basis''; Diakonie; Mission).
-Die eine Menschheit und die Ökumene der Kirchen in der einen Welt.
+- b) Evangelischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 515/1991.
 - c) Altkatholischer Religionsunterricht
 Der Lehrplan in Anlage 1 gilt sinngemäß.
 - d) Islamischer Religionsunterricht:
@@ -7524,7 +7108,7 @@ IV. BILDUNGS- UND LEHRAUFGABEN DER GEMEINSAMEN
 UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN
 SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE
 A. PFLICHTGEGENSTÄNDE
-  - 1. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+  - 1. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Bildungs- und Lehraufgabe:
 Der Schüler soll die Bedeutung betriebswirtschaftlicher Überlegungen und volkswirtschaftlicher Zusammenhänge für die Produktion in Betrieben des Fachgebietes kennen. Er soll einfache Geschäftsfälle in doppelter Buchhaltung und in der Kostenrechnung erstellen können. Er soll einfache Formen des Schrift- und Zahlungsverkehrs durchführen können.
 Der Schüler soll die für die Berufsausübung im Fachgebiet bedeutsamen Rechtsvorschriften kennen.
@@ -7547,7 +7131,7 @@ Kostenrechnung.
 Recht:
 Privatrecht, Handelsrecht, Arbeitsrecht, Arbeitsschutz,
 Sozialversicherung, Gewerberecht (Antritt und Ausübung eines Gewerbes), Schutz geistigen Eigentums.
-Staatsbürgerkunde:
+Politische Bildung:
 Rechte und Pflichten des Staatsbürgers.
 Didaktische Grundsätze:
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
@@ -8100,7 +7684,7 @@ Siehe Anlage 3.
 *7) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
 
 ## Anl. 3/3
-<!-- {"label":"Anl. 3/3","id":"NOR12106554","since":"1992-09-01","amended_by":"BGBl. Nr. 682/1992"} -->
+<!-- {"label":"Anl. 3/3","id":"NOR12107718","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 3.3.3
 ------------
@@ -8141,13 +7725,13 @@ Gesamtwochenstundenzahl ... 36 36 36 36 144
 15. Pflichtpraktikum ......... 8 Wochen in der unterrichtsfreien Zeit
 --------------------------------------------------------------------
 Wochenstunden Lehrver-
-Freigegenstände Summe pflich-
+Freigegenstände *4) Summe pflich-
 je Semester tungs-
 1. 2. 3. 4. gruppe
 --------------------------------------------------------------------
 Aktuelle Fachgebiete ......... 2 2 2 2 I-VI
 --------------------------------------------------------------------
-Förderunterricht
+Förderunterricht *4)
 --------------------------------------------------------------------
 Mathematik und angewandte
 Mathematik ................... *2) (I)
@@ -8558,9 +8142,10 @@ Siehe Anlage 3.
 *1) mit Übungen
 *2) Als Kurs für ein oder mehrere Semester, gemeinsam durch einen Teil des Semesters. Der Förderunterricht kann bei Bedarf je Semester insgesamt für jeweils 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 *3) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
+*4) Siehe Anlage 3, Abschnitt Ia.
 
 ## Anl. 3/7
-<!-- {"label":"Anl. 3/7","id":"NOR12103789","since":"1988-09-01","amended_by":"BGBl. Nr. 437/1988"} -->
+<!-- {"label":"Anl. 3/7","id":"NOR12107719","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 3.7
 ---------------
@@ -8596,7 +8181,7 @@ Gesamtstundenzahl ... 40 40 40 40 160
 unterrichtsfreien Zeit
 ---------------------------------------------------------------------
 Wochenstunden Lvpfl.-
-Freigegenstände Semester Summe Gruppe
+Freigegenstände *2) Semester Summe Gruppe
 1. 2. 3. 4.
 ---------------------------------------------------------------------
 Datenverarbeitung - Organisation ... 2 2 - - 4 I
@@ -8605,11 +8190,11 @@ Aktuelle Fachgebiete *1) ( ) ...... 2 2 2 2 8 (I
 bis
 VI)
 ---------------------------------------------------------------------
-Unverbindliche Übungen
+Unverbindliche Übungen *2)
 ---------------------------------------------------------------------
 Leibesübungen ...................... 2 2 2 2 8 (IVa)
 ---------------------------------------------------------------------
-Förderunterricht
+Förderunterricht *2)
 ---------------------------------------------------------------------
 Rechnungswesen ..................... 2 2 2 - 6 I
 Schnittkonstruktion, Gradieren und
@@ -9025,15 +8610,17 @@ D. FÖRDERUNTERRICHT
 Siehe Anlage 3.
 ---------------------------------------------------------------------
 *1) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+*2) Siehe Anlage 3, Abschnitt Ia.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12103790","since":"1988-09-01","amended_by":"BGBl. Nr. 437/1988"} -->
+<!-- {"label":"Anl. 4","id":"NOR12107721","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 4
 ---------------
-ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND
-GEMEINSAME UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
-GEWERBLICHEN LEHRANSTALTEN FÜR BERUFSTÄTIGE - KOLLEG
+ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,
+ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
+UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND GEWERBLICHEN
+LEHRANSTALTEN FÜR BERUFSTÄTIGE - KOLLEG
 I. ALLGEMEINES BILDUNGSZIEL
 Technische und gewerbliche Kollegs für Berufstätige haben im Sinne der §§ 65 und 72 unter Bedachtnahme auf die §§ 2 und 73 Abs. 1 lit. c des Schulorganisationsgesetzes die Aufgabe, Absolventen von höheren Schulen ergänzend das Bildungsgut einer Höheren technischen oder gewerblichen Lehranstalt zu vermitteln.
 Der Absolvent soll über die zur Ausübung von Ingenieurberufen der Fachrichtung nach dem Stande der Technik erforderlichen Kenntnisse und Fertigkeiten sicher verfügen. Er soll die durch Gesetz oder Norm festgelegten Erfordernisse der Berufspraxis kennen und beachten sowie die in der Berufspraxis verwendeten Maschinen und Geräte bedienen können.
@@ -9041,6 +8628,8 @@ Der Absolvent soll bei der Anwendung der naturwissenschaftlichen Erkenntnisse in
 Er soll Vorgänge und Zustände nach vorgegebenen Gesichtspunkten präzise beobachten, Wesentliches erkennen und Sachverhalte in mathematisch-naturwissenschaftlicher Symbolik sowie durch graphische Darstellungen ausdrücken können.
 Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden.
 Der Absolvent soll zur Zusammenarbeit bei Problemlösungen befähigt und bereit sein. Er soll selbst zur Weiterbildung bereit sein und die Weiterbildung auch von Mitarbeitern planen und fördern.
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+Siehe Anlage 2.
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Zur Erreichung des allgemeinen Bildungszieles ist es erforderlich, den Lehrstoff nach den Kriterien und den Anforderungen der Praxis und des für den Fachbereich Typischen auszuwählen. Der gründlichen Arbeit in der notwendigen Begrenzung gebührt der Vorzug vor einer oberflächlichen Vielheit. Durch Einbeziehung von Vorkenntnissen der Schüler kann das gegenüber der Normalform verminderte Stundenausmaß ausgeglichen werden.
 Damit die Motivation der Schüler, Problemlösungen anzustreben, erhöht wird, ist es zweckmäßig, daß der Schüler zu Beginn eines Unterrichtsabschnittes ein gestelltes Problem als lösenswert erkennt und es am Ende des Unterrichtsabschnittes lösen kann.
@@ -9059,7 +8648,7 @@ IV. BILDUNGS- UND LEHRAUFGABEN DER GEMEINSAMEN
 UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN
 SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE
 A. PFLICHTGEGENSTÄNDE
-WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Bildungs- und Lehraufgabe:
 Der Schüler soll die Bedeutung betriebswirtschaftlicher Überlegungen und volkswirtschaftlicher Zusammenhänge für die Produktion in Betrieben des Fachgebietes kennen. Er soll einfache Geschäftsfälle in doppelter Buchhaltung und in der Kostenrechnung erstellen können. Er soll einfache Formen des Schrift- und Zahlungsverkehrs durchführen können.
 Der Schüler soll die für die Berufsausübung im Fachgebiet bedeutsamen Rechtsvorschriften kennen.
@@ -9082,7 +8671,7 @@ Kostenrechnung.
 Recht:
 Privatrecht, Handelsrecht, Arbeitsrecht, Arbeitsschutz,
 Sozialversicherung, Gewerberecht (Antritt und Ausübung eines Gewerbes), Schutz geistigen Eigentums.
-Staatsbürgerkunde:
+Politische Bildung:
 Rechte und Pflichten des Staatsbürgers.
 Didaktische Grundsätze:
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
@@ -9105,7 +8694,7 @@ Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung d
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 
 ## Anl. 4/3
-<!-- {"label":"Anl. 4/3","id":"NOR12106555","since":"1992-09-01","amended_by":"BGBl. Nr. 682/1992"} -->
+<!-- {"label":"Anl. 4/3","id":"NOR12107724","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 4.3.3
 ------------
@@ -9148,13 +8737,13 @@ Textverarbeitung *1) ... 2 2 - - - - 4 III
 Gesamtwochenstundenzahl ... 22 22 22 22 22 22 132
 --------------------------------------------------------------------
 Wochenstunden Lehrver-
-Freigegenstände pflich-
+Freigegenstände *4) pflich-
 je Semester tungs-
 1. 2. 3. 4. 5. 6. gruppe
 --------------------------------------------------------------------
 Aktuelle Fachgebiete ....... - - 2 2 2 2 I-VI
 --------------------------------------------------------------------
-Förderunterricht
+Förderunterricht *4)
 --------------------------------------------------------------------
 Mathematik und angewandte
 Mathematik ................. *2) (I)
@@ -9589,6 +9178,7 @@ Siehe Anlage 4.
 *1) mit Übungen
 *2) Als Kurs für eine oder mehrere Semester, gemeinsam durch einen Teil des Semesters. Der Förderunterricht kann bei Bedarf je Semester insgesamt für jeweils 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 *3) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
+*4) Siehe Anlage 4, Abschnitt Ia.
 
 ## Anl. 4/6
 <!-- {"label":"Anl. 4/6","id":"NOR12107725","since":"1993-09-01","amended_by":"BGBl. Nr. 734/1993"} -->
@@ -9955,12 +9545,13 @@ Siehe Anlage 4.
 *5) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12106542","since":"1992-11-11","amended_by":"BGBl. Nr. 682/1992"} -->
+<!-- {"label":"Anl. 7","id":"NOR12107726","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 7
 -------------
-ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND
-GEMEINSAME UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
+ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,
+ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
+UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
 GEWERBLICHEN LEHRANSTALTEN - AUFBAULEHRGANG
 I. ALLGEMEINES BILDUNGSZIEL
 Die Aufbaulehrgänge für Berufstätige haben im Sinne der §§ 65 und 72 unter Bedachtnahme auf die §§ 2 und 73 Abs. 1 lit. b des Schulorganisationsgesetzes der Erwerbung höherer Bildung auf ihrem Fachgebiet zu dienen und die Schüler zugleich zur Hochschulreife zu führen.
@@ -9969,6 +9560,8 @@ Der Absolvent soll bei der Anwendung der naturwissenschaftlichen Erkenntnisse in
 Er soll Vorgänge und Zustände nach vorgegebenen Gesichtspunkten präzise beobachten, Wesentliches erkennen und Sachverhalte in gesprochenem und geschriebenem Deutsch in einer Fremdsprache, in mathematisch-naturwissenschaftlicher Symbolik sowie durch graphische Darstellungen ausdrücken können.
 Der Absolvent soll zur Mitwirkung am öffentlichen Geschehen und am österreichischen Kulturleben befähigt und bereit sein; er soll die demokratischen Prinzipien sowie die Eigenart der Bevölkerung seiner engeren und weiteren Heimat und seines Berufsstandes kennen und bejahen. Er soll nach Objektivität streben und fremden Standpunkten mit Achtung und Toleranz gegenübertreten. Er soll zur Zusammenarbeit bei Problemlösungen befähigt und bereit sein. Er soll die Arbeit anderer achten. Er soll selbst zur Weiterbildung bereit sein und die Weiterbildung auch von Mitarbeitern planen und fördern.
 Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden. Er soll in kulturellen Tätigkeiten Entspannung finden. Er soll seine physische und psychische Gesundheit und seine Leistungsfähigkeit durch gesunde Bewegung und Haltung sowie durch Betätigung in Spiel und Sport fördern.
+Ia SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+Siehe Anlage 1.
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Zur Erreichung des allgemeinen Bildungszieles ist es erforderlich, den Lehrstoff nach den Kriterien und den Anforderungen der Praxis und des für den Fachbereich Typischen auszuwählen. Der gründlichen Arbeit in der notwendigen Begrenzung gebührt der Vorzug vor einer oberflächlichen Vielheit. Durch Einbeziehung von Vorkenntnissen der Schüler kann das gegenüber der Normalform verminderte Stundenausmaß ausgeglichen werden.
 Damit die Motivation der Schüler, Problemlösungen anzustreben, erhöht wird, ist es zweckmäßig, daß der Schüler zu Beginn eines Unterrichtsabschnittes ein gestelltes Problem als lösenswert erkennt und es am Ende des Unterrichtsabschnittes lösen kann.
@@ -9985,29 +9578,8 @@ III. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Siehe Bekanntmachung BGBl. Nr. 30/1984 in der jeweils geltenden Fassung.
-- b) Evangelischer Religionsunterricht
-Allgemeines Bildungsziel:
-Der Religionsunterricht an den 2jährigen Aufbaulehrgängen hat in den Formen der Unterweisung und des Lehrgespräches das mitgebrachte Wissen zu ergänzen und durch eine Glaubens- und Lebenskunde zusammenzufassen.
-Das Ringen um das wahre Verständnis der Gnade, um die Gestalt der Kirche und um das rechte Leben des Christen in der Auseinandersetzung mit den Fragen der Gegenwart ist zu vertiefen.
-Die Besonderheit der Organisation des evangelischen Religionsunterrichtes an diesen Schulen verlangt die Aufstellung von Themenkreisen, die in den unterschiedlich und wechselnd zusammengesetzten Unterrichtsgruppen frei variiert werden können.
-Zu ihrer Erarbeitung sind Bibel und Kirchengesangbuch unentbehrlich.
-Lehrstoff:
-I. Jahrgang:
-Gott, der Schöpfer, und der Mensch
-Gottes Gericht und die Sünde
-Reformation, Gegenreformation und Geheimprotestantismus
-Gottesdienst, Kirchenjahr, Gesangbuch
-Innere Mission, Äußere Mission
-Taufe und Heiliges Abendmahl
-II. Jahrgang:
-Das Zeugnis der Evangelien:
-Taten und Lehre Christi Jesu
-Die Bergpredigt
-Evangelische Kirche in Österreich:
-Von der Duldung zur Gleichberechtigung
-Das Gebet
-Religion und Offenbarung
-Ehe, Familie, Arbeit, Freizeit
+- b) Evangelischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 515/1991.
 - c) Altkatholischer Religionsunterricht
 Der Lehrplan in Anlage 1 gilt sinngemäß.
 - d) Islamischer Religionsunterricht:
@@ -10172,7 +9744,7 @@ Hauptkriterium für die Lehrstoffauswahl ist die Auswirkung der geschichtlichen 
 Diskussionen über Probleme, zu denen die Schüler selbständig Informationen sammeln können, fördern die Selbständigkeit der Schüler, insbesondere dadurch, daß der Lehrer bei umstrittenen Themen nicht selbst Stellung bezieht, aber dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
 Die Fähigkeit zur Analyse von Interessenkonflikten und Manipulationsversuchen wird durch Simulation gefördert, wobei die Schüler zu selbständiger Lösung angeregt werden.
 Zur Herstellung von Querverbindungen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache der Lehrer der Pflichtgegenstände „Deutsch'' und „Geschichte und Sozialkunde'' wichtig.
-WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Bildungs- und Lehraufgabe:
 Der Schüler soll die Bedeutung betriebswirtschaftlicher Überlegungen und volkswirtschaftlicher Zusammenhänge für die Produktion in Betrieben des Fachgebietes kennen. Er soll einfache Geschäftsfälle in doppelter Buchhaltung und in der Kostenrechnung erstellen können. Er soll einfache Formen des Schrift- und Zahlungsverkehrs durchführen können.
 Der Schüler soll die für die Berufsausübung im Fachgebiet bedeutsamen Rechtsvorschriften kennen.
@@ -10195,7 +9767,7 @@ Kostenrechnung.
 Recht:
 Privatrecht, Handelsrecht, Arbeitsrecht, Arbeitsschutz,
 Sozialversicherung, Gewerberecht (Antritt und Ausübung eines Gewerbes), Schutz geistigen Eigentums.
-Staatsbürgerkunde:
+Politische Bildung:
 Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen, politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechtsstaatliches Prinzip).
 Didaktische Grundsätze:
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
@@ -10232,7 +9804,7 @@ Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung d
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 
 ## Anl. 7/3
-<!-- {"label":"Anl. 7/3","id":"NOR12103794","since":"1988-09-01","amended_by":"BGBl. Nr. 437/1988"} -->
+<!-- {"label":"Anl. 7/3","id":"NOR12107727","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 7.3.2
 -----------------
@@ -10249,8 +9821,8 @@ I. II.
 2. Deutsch ......................... 2 2 4 (I)
 3. Lebende Fremdsprache (Englisch) . 2 2 4 (I)
 4. Geschichte und Sozialkunde ...... - 2 2 (III)
-5. Wirtschaftliche Bildung, Rechts-
-und Staatsbürgerkunde ........... - 2 2 III
+5. Wirtschaftliche Bildung,
+Rechtskunde und Politische Bildung - 2 2 III
 6. Mathematik und angewandte
 Mathematik ...................... 8 - 8 (I)
 7. Elektronische Datenverarbeitung
@@ -10273,18 +9845,18 @@ Gesamtstundenzahl ... 40 40 80
 unterrichtsfreien Zeit
 ---------------------------------------------------------------------
 Wochenstunden Lehrverpflich-
-Freigegenstände Jahrgang Summe tungsgruppe
+Freigegenstände *5) Jahrgang Summe tungsgruppe
 I. II.
 ---------------------------------------------------------------------
 Aktuelle Fachgebiete *3) ( ) ........ 2 2 4 (I
 bis
 VI)
 ---------------------------------------------------------------------
-Unverbindliche Übungen
+Unverbindliche Übungen *5)
 ---------------------------------------------------------------------
 Leibesübungen ............... (bis zu) 2 2 (IVa)
 ---------------------------------------------------------------------
-Förderunterricht
+Förderunterricht *5)
 ---------------------------------------------------------------------
 Deutsch .............................. *4) *4) (I)
 Lebende Fremdsprache (Englisch) ...... *4) *4) (I)
@@ -10309,10 +9881,10 @@ Siehe Anlage 7.
 Siehe Anlage 7.
 - 4. GESCHICHTE UND SOZIALKUNDE
 Siehe Anlage 7.
-- 5. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+- 5. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Siehe Anlage 7.
 - 6. MATHEMATIK UND ANGEWANDTE MATHEMATIK
-Bildungs- und lehraufgabe:
+Bildungs- und Lehraufgabe:
 Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen sowie die mathematischen Methoden auf Aufgaben der technischen Unterrichtsgegenstände sowie der Qualitätssicherung anwenden können.
 Lehrstoff:
 I. Jahrgang (8 Wochenstunden):
@@ -10615,9 +10187,10 @@ Siehe Anlage 7.
 *2) Mit Konstruktionsübungen.
 *3) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
 *4) Bei Bedarf 1 Kurs zu höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 2 Unterrichtsstunden pro Woche).
+*5) Siehe Anlage 7, Abschnitt Ia.
 
 ## Anl. 7/7
-<!-- {"label":"Anl. 7/7","id":"NOR12104299","since":"1989-09-01","amended_by":"BGBl. Nr. 571/1989"} -->
+<!-- {"label":"Anl. 7/7","id":"NOR12107728","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 7.7
 --------------
@@ -10635,7 +10208,7 @@ I. II.*2)III.
 3. Englisch ........................ 3 3 2 8 (I)
 4. Französisch ..................... 4 4 3 11 (I)
 5. Geschichte und Sozialkunde ...... - 2 2 4 (III)
-6. Staatsbürgerkunde und Rechtskunde - - 2 2 III
+6. Politische Bildung und Rechtskunde - - 2 2 III
 7. Volkswirtschaftslehre ........... - - 2 2 III
 8. Geographie (einschließlich
 Fremdenverkehrsgeographie) ...... - 2 2 4 III
@@ -10665,21 +10238,21 @@ Gesamtwochenstundenzahl ..... 37 37 35 109
 Pflichtpraktikum jeweils acht Wochen in den Hauptferien, und zwar - vor dem II. Jahrgang im gastgewerblichen Betrieb, vor dem III. Jahrgang im Reisebüro, Heilbäder- und Kurbetrieb oder in der Fremdenverkehrsverwaltung, allenfalls auch im Verwaltungsbereich oder im Empfang eines Hotels.
 ---------------------------------------------------------------------
 Wochenstunden Lvpfl.
-Freigegenstände Jahrgang Summe Gruppe
+Freigegenstände *4) Jahrgang Summe Gruppe
 I. II. III.
 ---------------------------------------------------------------------
 Dritte lebende Fremdsprache ......... 3 2 2 7 (I)
 Philosophischer Einführungsunterricht - 2 2 4 (III)
 Datenverarbeitung ................... - 2 2 4 I
 ---------------------------------------------------------------------
-Unverbindliche Übungen
+Unverbindliche Übungen *4)
 ---------------------------------------------------------------------
 Spielmusik .......................... 1 1 1 3 V
 Chorgesang .......................... 1 1 1 3 V
 Aktuelle Fachgebiete ....... (bis zu) 2 2 2 6 (I bis
 VI)
 ---------------------------------------------------------------------
-Förderunterricht *3)
+Förderunterricht *3) *4)
 ---------------------------------------------------------------------
 Deutsch ............................. 2 2 - 4 (I)
 Englisch ............................ 2 2 - 4 (I)
@@ -10826,7 +10399,7 @@ Didaktische Grundsätze:
 Das umfangreiche historische Lehrgut erfordert eine vertiefte exemplarische Behandlung ausgewählter Kapitel, während der übrige Lehrstoff so zu behandeln ist, daß er als Orientierungsrahmen die zeitliche Situierung der ausführlicher dargestellten historischen Abschnitte ermöglicht. Aus dem historischen Geschehen sind jene Elemente besonders herauszuarbeiten, die für das Verständnis der Gegenwart entscheidend sind.
 Das historische Detail hat der Verlebendigung kausaler Zusammenhänge zu dienen. Jede monokausale Verzerrung geschichtlicher Zusammenhänge ist zu vermeiden. Auf die Erfordernisse der „Politischen Bildung'' ist besonders zu achten.
 Schwerpunkte sind dort zu setzen, wo das fächerübergreifende Unterrichtsprinzip im Zusammenhang mit Nachbardisziplinen angewandt werden kann.
-- 6. STAATSBÜRGERKUNDE UND
+- 6. POLITISCHE BILDUNG UND
 RECHTSKUNDE
 Bildungs- und Lehraufgabe:
 Einführung in Wesen und Wert einer rechtsstaatlichen Demokratie und in den Aufbau der österreichischen Rechtsordnung.
@@ -11381,9 +10954,10 @@ Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder 
 *1) Absolventen der Hotelfachschule und der Gastgewerbefachschule sind im I. und II. Jahrgang von den Pflichtgegenständen „Küchenwirtschaft und Ernährungslehre'' und „Servierkunde'' sowie im I. Jahrgang vom Pflichtgegenstand „Betriebspraktikum'' befreit.
 *2) Vorprüfung zur Reifeprüfung (nur für Absolventen der Tourismusfachschule und der Fachschule für wirtschaftliche Frauenberufe) am Ende des II. Jahrganges.
 *3) Als Kurs für einen oder mehrere Jahrgänge - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang insgesamt zweimal für eine Kursdauer von jeweils höchstens acht Wochen eingerichtet werden.
+*4) Siehe Anlage 7, Abschnitt Ia.
 
 ## Anl. 7/8
-<!-- {"label":"Anl. 7/8","id":"NOR12104300","since":"1989-09-01","amended_by":"BGBl. Nr. 571/1989"} -->
+<!-- {"label":"Anl. 7/8","id":"NOR12107729","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 7.8
 --------------
@@ -11423,14 +10997,14 @@ Pflichtpraktikum vier Wochen Betriebspraxis zwischen dem I. und
 II. Jahrgang.
 ---------------------------------------------------------------------
 Wochenstunden Lvpfl.
-Freigegenstände Jahrgang Summe Gruppe
+Freigegenstände *2) Jahrgang Summe Gruppe
 I. II.
 ---------------------------------------------------------------------
 Zweite lebende Fremdsprache ........... 3 3 6 (I)
 Philosophischer Einführungsunterricht . - 2 2 (III)
 Datenverarbeitung ..................... 2 2 4 I
 ---------------------------------------------------------------------
-Unverbindliche Übungen
+Unverbindliche Übungen *2)
 ---------------------------------------------------------------------
 Arbeitsstudien ........................ 3 2 5 II
 Chorgesang ............................ 1 1 2 V
@@ -11439,7 +11013,7 @@ Leibesübungen ......................... 2 2 4 (IVa)
 Aktuelle Fachgebiete ......... (bis zu) 2 2 4 (I bis
 VI)
 ---------------------------------------------------------------------
-Förderunterricht *1)
+Förderunterricht *1) *2)
 ---------------------------------------------------------------------
 Deutsch ............................... 2 2 4 (I)
 Lebende Fremdsprache .................. 2 2 4 (I)
@@ -12167,14 +11741,16 @@ Ziel des Förderunterrichtes ist die Wiederholung und Einübung des vorauszusetz
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 --------------------------------------------------------------------
 *1) Als Kurs für einen oder mehrere Jahrgänge - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang insgesamt zweimal für eine Kursdauer von jeweils höchstens acht Wochen eingerichtet werden.
+*2) Siehe Anlage 7, Abschnitt Ia.
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR12106543","since":"1992-11-11","amended_by":"BGBl. Nr. 682/1992"} -->
+<!-- {"label":"Anl. 8","id":"NOR12107730","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 8
 ____________
-ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND
-GEMEINSAME UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
+ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,
+ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
+UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
 GEWERBLICHEN LEHRANSTALTEN FÜR BERUFSTÄTIGE - AUFBAULEHRGANG
 I. ALLGEMEINES BILDUNGSZIEL
 Die Aufbaulehrgänge für Berufstätige haben im Sinne der §§ 65 und 72 unter Bedachtnahme auf die §§ 2 und 73 Abs. 1 lit. b des Schulorganisationsgesetzes der Erwerbung höherer Bildung auf dem Fachgebiet zu dienen und die Schüler zugleich zur Hochschulreife zu führen.
@@ -12183,6 +11759,8 @@ Der Absolvent soll bei der Anwendung der naturwissenschaftlichen Erkenntnisse in
 Er soll Vorgänge und Zustände nach vorgegebenen Gesichtspunkten präzise beobachten, Wesentliches erkennen und Sachverhalte in gesprochenem und geschriebenem Deutsch in einer Fremdsprache, in mathematisch-naturwissenschaftlicher Symbolik sowie durch graphische Darstellungen ausdrücken können.
 Der Absolvent soll zur Mitwirkung am öffentlichen Geschehen und am österreichischen Kulturleben befähigt und bereit sein; er soll die demokratischen Prinzipien sowie die Eigenart der Bevölkerung seiner engeren und weiteren Heimat und seines Berufsstandes kennen und bejahen. Er soll nach Objektivität streben und fremden Standpunkten mit Achtung und Toleranz gegenübertreten. Er soll zur Zusammenarbeit bei Problemlösungen befähigt und bereit sein. Er soll die Arbeit anderer achten. Er soll selbst zur Weiterbildung bereit sein und die Weiterbildung auch von Mitarbeitern planen und fördern.
 Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden. Er soll in kulturellen Tätigkeiten Entspannung finden.
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+Siehe Anlage 2.
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Zur Erreichung des allgemeinen Bildungszieles ist es erforderlich, den Lehrstoff nach den Kriterien und den Anforderungen der Praxis und des für den Fachbereich Typischen auszuwählen. Der gründlichen Arbeit in der notwendigen Beschränkung gebührt der Vorzug vor einer oberflächlichen Vielheit. Durch Einbeziehung von Vorkenntnissen und Erfahrungen der erwachsenen Schüler kann das gegenüber der Normalform verminderte Stundenausmaß ausgeglichen werden.
 Damit die Motivation der Schüler, Problemlösungen anzustreben, erhöht wird, ist es zweckmäßig, daß der Schüler zu Beginn eines Unterrichtsabschnittes ein gestelltes Problem als lösenswert erkennt und es am Ende des Unterrichtsabschnittes lösen kann.
@@ -12199,22 +11777,8 @@ III. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 - a) Katholischer Religionsunterricht
 Siehe Bekanntmachung BGBl. Nr. 30/1984 in der jeweils geltenden Fassung.
-- b) Evangelischer Religionsunterricht
-Allgemeines Bildungsziel:
-Der Religionsunterricht für die 3jährigen Aufbaulehrgänge für Berufstätige hat in den Formen der Unterweisung und des Lehrgespräches das mitgebrachte Wissen zu ergänzen und durch eine Glaubens- und Lebenskunde zusammenzufassen.
-Das Ringen um das wahre Verständnis der Gnade, um die Gestalt der Kirche und um das rechte Leben des Christen in der Auseinandersetzung mit den Fragen der Gegenwart ist zu vertiefen.
-Zum Unterricht sind Bibel und Kirchengesangbuch unentbehrlich.
-Lehrstoff:
-I. Jahrgang:
-Gott und Mensch
-Reformation, Gegenreformation und Geheimprotestantismus
-Gottesdienst, Kirchenjahr, Gesangbuch
-Taufe und Heiliges Abendmahl
-II. Jahrgang:
-Das Zeugnis der Evangelien: Taten und Lehre Christi Jesu
-Evangelische Kirche in Österreich: Von der Duldung zur Gleichberechtigung
-Das Gebet
-Ehe, Familie, Arbeit, Freizeit
+- b) Evangelischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 515/1991.
 - c) Altkatholischer Religionsunterricht
 Der Lehrplan in Anlage 1 gilt sinngemäß.
 - d) Islamischer Religionsunterricht:
@@ -12408,7 +11972,7 @@ Verflechtung von Machtinteressen.
 Didaktische Grundsätze:
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Wechselwirkung zwischen dem geographischen Raum und dem Menschen sowie der Österreichbezug. Die Mehrzahl der Inhalte kann durch Fallbeispiele in den Unterricht eingebracht werden, insbesondere in den Themenbereichen „Landschafts- und Humanökologie'', „Entwicklungsländer'', „Entwickelte Länder'' und „Raumordnung''. Werden bei den einzelnen Fallbeispielen länderkundlich-topographische Inhalte miteinbezogen und so ausgewählt, daß alle Religionen der Erde abgedeckt sind, so kann das von den Schülern früher erworbene topographische Orientierungswissen erweitert und vertieft werden.
 Wirtschaftskundliche Begriffe lassen sich am besten aus den geographischen Inhalten der einzelnen Themenbereiche entwickeln.
-WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Bildungs- und Lehraufgabe:
 Der Schüler soll die Bedeutung betriebswirtschaftlicher Überlegungen und volkswirtschaftlicher Zusammenhänge für die Produktion in Betrieben des Fachgebietes kennen. Er soll einfache Geschäftsfälle in doppelter Buchhaltung und in der Kostenrechnung erstellen können. Er soll einfache Formen des Schrift- und Zahlungsverkehrs durchführen können.
 Der Schüler soll die für die Berufsausübung im Fachgebiet bedeutsamen Rechtsvorschriften kennen.
@@ -12432,7 +11996,7 @@ Kostenrechnung.
 Recht:
 Privatrecht, Handelsrecht, Arbeitsrecht, Arbeitsschutz,
 Sozialversicherung, Gewerberecht (Antritt und Ausübung eines Gewerbes), Schutz geistigen Eigentums.
-Staatsbürgerkunde:
+Politische Bildung:
 Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen, politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechtsstaatliches Prinzip).
 Didaktische Grundsätze:
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
@@ -12456,7 +12020,7 @@ Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung d
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 
 ## Anl. 8/3
-<!-- {"label":"Anl. 8/3","id":"NOR12106556","since":"1992-09-01","amended_by":"BGBl. Nr. 682/1992"} -->
+<!-- {"label":"Anl. 8/3","id":"NOR12107732","since":"1993-10-30","amended_by":"BGBl. Nr. 734/1993"} -->
 
 Anlage 8.3.3
 ------------
@@ -12501,13 +12065,13 @@ Textverarbeitung *1) ... 2 2 - - - - 4 III
 Gesamtwochenstundenzahl ... 26 26 26 26 22 22 148
 --------------------------------------------------------------------
 Wochenstunden Lehrver-
-Freigegenstände pflich-
+Freigegenstände *4) pflich-
 je Semester tungs-
 1. 2. 3. 4. 5. 6. gruppe
 --------------------------------------------------------------------
 Aktuelle Fachgebiete ....... - - 2 2 2 2 I-VI
 --------------------------------------------------------------------
-Förderunterricht
+Förderunterricht *4)
 --------------------------------------------------------------------
 Mathematik und angewandte
 Mathematik ................. *2) (I)
@@ -12945,6 +12509,7 @@ Siehe Anlage 8.
 *1) Mit Übungen.
 *2) Als Kurs für eine oder mehrere Semester, gemeinsam durch einen Teil des Semesters. Der Förderunterricht kann bei Bedarf je Semester insgesamt für jeweils 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 *3) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
+*4) Siehe Anlage 8, Abschnitt Ia.
 
 ## Anl. 8/4
 <!-- {"label":"Anl. 8/4","id":"NOR12107733","since":"1993-09-01","amended_by":"BGBl. Nr. 734/1993"} -->
