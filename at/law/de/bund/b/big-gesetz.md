@@ -29,9 +29,9 @@ Diese Gesellschaft trägt die Firmenbezeichnung „Bundesimmobiliengesellschaft 
 (4) Der Bundesminister für wirtschaftliche Angelegenheiten hat einen beeideten Wirtschaftsprüfer als Gründungsprüfer zu bestellen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12078644","since":"1992-07-18"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR12087588","since":"1996-03-15","amended_by":"BGBl. Nr. 120/1996"} -->
 
-§ 3. (1) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509ff. ABGB) an den in der Anlage A angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen.
+§ 3. (1) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten der Gesellschaft das Recht der Fruchtnießung (§§ 509ff. ABGB) an den in der Anlage A angeführten bundeseigenen Liegenschaften entgeltlich oder im Wege der Sacheinlage zu übertragen. Hinsichtlich der Liegenschaft, 11 East 52nd Street, New York N.Y. 10022, hat der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten analog vorzugehen.
 (2) Die Gesellschaft ist berechtigt, dem Bund für Liegenschaften, an denen sie das Recht der Fruchtnießung erworben hat, Angebote auf Erwerb des Eigentums, des Baurechtes oder ähnlicher dinglicher und sonstiger Rechte zu stellen. Das angebotene Entgelt ist auf Grund eines Gutachtens des Bundesministeriums für Finanzen zu bemessen. Der Bundesminister für Finanzen ist ermächtigt, solche Angebote anzunehmen und die entsprechenden Verfügungen zu treffen. Die Ablehnung eines Angebotes ist gegenüber der Gesellschaft zu begründen.
 (3) Die Gesellschaft kann Anbote auf Übertragung weiterer Liegenschaften des Bundes stellen. Solche Anbote sind der Bundesregierung zur Kenntnis zu bringen. Die Ablehnung ist gegenüber der Gesellschaft zu begründen.
 (4) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten die in der Anlage B angeführten Bundesmietwohngebäude und Wohnungen einer im Alleineigentum der Gesellschaft stehenden Gesellschaft zum Preis von 600 Millionen Schilling zu verkaufen. Der Kaufpreis ist nach Maßgabe der erzielten Weiterveräußerungserlöse in variablen Teilbeträgen fällig zu stellen. Mehrerlöse sind zur Verzinsung des gestundeten Kaufpreises zu verwenden. Die Weiterveräußerung hat mindestens zum Verkehrswert zu erfolgen.
@@ -81,17 +81,17 @@ Artikel III
 (2) Verfügungen über Bundesvermögen nach diesem Bundesgesetz unterliegen nicht den Bestimmungen des Bundesgesetzes vom 25. Juli 1956, BGBl. Nr. 165/1956 (1. Staatsvertragsdurchführungsgesetz)
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12078651","since":"1992-07-18"} -->
+<!-- {"label":"Art. 4","id":"NOR12087589","since":"1996-03-15","amended_by":"BGBl. Nr. 120/1996"} -->
 
 Artikel IV
 Mit der Vollziehung ist hinsichtlich
 - 1. des § 1 Abs. 2 1. Satz der Bundesminister für Justiz,
-- 2. des § 3 Abs. 1 und 4 sowie § 6 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten,
+- 2. des § 3 Abs. 1, erster Satz, und 4 sowie § 6 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten; des § 3 Abs. 1, zweiter Satz der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten,
 - 3. des § 3 Abs. 2 und 3, § 4, § 5 Abs. 2 und § 7 und des Artikels III der Bundesminister für Finanzen,
 - 4. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12079096","since":"1993-07-24","amended_by":"BGBl. Nr. 494/1993"} -->
+<!-- {"label":"Anl. 1","id":"NOR12087590","since":"1996-03-15","amended_by":"BGBl. Nr. 120/1996"} -->
 
 Anlage A
 --------
@@ -471,6 +471,8 @@ und 1444/2 )
 1828 )
 2178 )
 2219 nur Gst. 1442/2 )
+72117 GURLITSCH I 134
+457
 72127 Klagenfurt
 6. Bezirk 75
 Klagenfurt
@@ -485,6 +487,7 @@ Krems 796
 706
 92105 Feldkirch 575
 90002 Bludenz 1885
+Ausland: New York: 11 East 52nd Street, N.Y. 10022
 ---------------------------------------------------------------------
 *1) EZ und Gst.-Nr. Grundbuchstand vom 1. März 1993, Bund dzt. außerbücherlicher Erwerber, dzt. Schlußvermessung im Gange, danach sollen diese Flächen ebenfalls der be. EZ 213 zugeschrieben werden.
 
