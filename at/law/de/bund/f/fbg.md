@@ -223,11 +223,11 @@ bleiben unberührt.
 § 23. Ist die zu einer Eintragung erforderliche Erklärung von einem Notar beurkundet oder beglaubigt, so gilt dieser als ermächtigt, im Namen des zur Anmeldung Verpflichteten die Eintragung zu beantragen. Der Notar ist auch berechtigt, Zustellungen in Empfang zu nehmen und Rechtsmittel zu erheben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12035650","since":"1991-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40021422","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Zwangsstrafen**
-§ 24. (1) Wer verpflichtet ist, eine Anmeldung, eine Zeichnung der Namensunterschrift oder eine Einreichung von Schriftstücken zum Firmenbuch vorzunehmen, oder wer eine ihm nicht zustehende Firma gebraucht, ist vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten, seine Verpflichtung zu erfüllen bzw. den Gebrauch der Firma zu unterlassen oder darzutun, daß die Verpflichtung nicht besteht bzw. der Gebrauch der Firma rechtmäßig ist.
-(2) Kommt der Betroffene einer gerichtlichen Anordnung nach Abs. 1 innerhalb von zwei Monaten nach Eintritt der Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nicht nach, so ist die Zwangsstrafe bis zu 100 000 S zu erhöhen und der Beschluß über die verhängte Zwangsstrafe auf seine Kosten in den Bekanntmachungsblättern zu veröffentlichen.
+§ 24. (1) Wer verpflichtet ist, eine Anmeldung, eine Zeichnung der Namensunterschrift oder eine Einreichung von Schriftstücken zum Firmenbuch vorzunehmen, oder wer eine ihm nicht zustehende Firma gebraucht, ist vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten, seine Verpflichtung zu erfüllen bzw. den Gebrauch der Firma zu unterlassen oder darzutun, daß die Verpflichtung nicht besteht bzw. der Gebrauch der Firma rechtmäßig ist.
+(2) Kommt der Betroffene einer gerichtlichen Anordnung nach Abs. 1 innerhalb von zwei Monaten nach Eintritt der Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nicht nach, so ist die Zwangsstrafe bis zu 7 260 Euro zu erhöhen und der Beschluß über die verhängte Zwangsstrafe zu veröffentlichen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12035651","since":"1991-01-01"} -->
@@ -432,7 +432,7 @@ bleiben unberührt.
 - 3. Eine Änderung des Gesellschaftsvertrags ist nach dem 31. Dezember 2001 nur dann in das Firmenbuch einzutragen, wenn die im Gesellschaftsvertrag enthaltenen, auf Schilling lautenden Beträge durch auf Euro lautende Beträge ersetzt wurden oder gleichzeitig ersetzt werden, wobei die Rückrechnung der Schilling-Beträge auf Euro-Beträge auf jenen Euro-Betrag, von dem nach Z 2 ausgegangen worden ist, erfolgt.
 
 ## Art. 10 § 7
-<!-- {"label":"Art. 10 § 7","id":"NOR40161201","since":"1999-01-01"} -->
+<!-- {"label":"Art. 10 § 7","id":"NOR40161202","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Artikel X**
 **Inkrafttreten, Übergangsbestimmungen und Vollziehung**
@@ -519,3 +519,14 @@ Vollziehungsklausel
 - 16. die Verordnung des Staatsamtes für Justiz über die Zuständigkeit zur Führung des Handelsregisters, BGBl. Nr. 21/1946.
 (3) Die im Abs. 2 angeführten Rechtsvorschriften sind jedoch nach Maßgabe des Art. XXIII Abs. 11, soweit dies zur Führung des noch nicht auf ADV umgestellten Firmenbuchs erforderlich ist, auf Rechtsträger bis zum Zeitpunkt ihrer vollständigen Übertragung in die Datenbank (Art. XXIII Abs. 5) weiter anzuwenden.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut, hinsichtlich des Art. XX der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des § 13 Abs. 2 FBG, des Art. XXI und des Art. XXIII Abs. 8, soweit diese Bestimmung sich an die Gewerbebehörden richtet, der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Justiz.
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021423","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu § 24, BGBl. Nr. 10/1991)**
+- 1. Die Bestimmungen dieses Abschnitts treten soweit im Folgenden nichts anderes bestimmt ist mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 und 3 betreffen andere Rechtsvorschriften)
+- 4. Die Art. 36 Z 2 (§ 258 Abs. 1 AktG), 39 (Ausbeutungsverordnung), 47 (Eisenbahnbuchanlegungsgesetz), 50 (Firmenbuchgesetz), 51 (Fortpflanzungsmedizingesetz), 55 (GmbH-Gesetz), 58 (HGB), 61 Z 4 und 5 (§§ 137 Abs. 1, 142 Kartellgesetz), 69 Z 7 (§ 186 Notariatsordnung), 74 Z 3 und 4 (§§ 20, 21 Produktsicherheitsgesetz 1994), 75 Z 9 (§ 57 Rechtsanwaltsordnung), 80 Z 2 (§ 41 Rohrleitungsgesetz), 81 (Scheckgesetz), 83 Z 2 (§ 11 Abs. 2 Tiroler Grundbuchsanlegungsreichsgesetz), 83 Z 2 (§ 11 Abs. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz) sowie 94 Z 4 bis 6 und 10 (§§ 199 Abs. 1, 200 Abs. 1, 220 Abs. 1, 448a Abs. 1 ZPO) sind auf Handlungen anzuwenden, die nach dem 31. Dezember 2001 gesetzt worden sind.
+(Anm.: Z 5 bis 30 betreffen andere Rechtsvorschriften)
