@@ -156,7 +156,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 § 11. Arbeitslose, deren Dienstverhältnis infolge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig ohne triftigen Grund gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. § 10 Abs. 2 gilt sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12115443","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12115544","since":"1998-04-07","amended_by":"BGBl. I Nr. 56/1998"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer nach Beendigung seines Beschäftigungsverhältnisses keine neue Beschäftigung gefunden hat.
@@ -184,7 +184,9 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 - e) wer als geschäftsführender Gesellschafter aus dieser Tätigkeit ein Einkommen gemäß § 36a oder einen Umsatz gemäß § 36b erzielt, wenn weder das Einkommen zuzüglich Sozialversicherungsbeiträge, die als Werbungskosten geltend gemacht wurden, noch 11,1 vH des auf Grund seiner Anteile aliquotierten Umsatzes der Gesellschaft die im § 5 Abs. 2 ASVG angeführten Beträge übersteigt.
 (7) Unbeschadet des Abs. 3 lit. a gilt als arbeitslos auch eine Frau (ein Mann), bei der (dem) die Voraussetzung für den Anspruch auf Karenzgeld nach dem Karenzgeldgesetz vor Ablauf des Karenzurlaubes deswegen weggefallen ist, weil ihr (sein) Kind, dessen Geburt Anlaß für die Gewährung des Karenzurlaubes war, gestorben ist und der Dienstgeber einer vorzeitigen Beendigung des Karenzurlaubes nicht zugestimmt hat, und zwar so lange, als während der restlichen Dauer des Karenzurlaubes kein Dienstverhältnis mit einem anderen Dienstgeber besteht. Dies gilt auch, wenn die Voraussetzungen für den Bezug von Karenz(urlaubs)geld deshalb weggefallen sind, weil die Pflege bzw. Betreuung des Kindes rechtlich oder faktisch unmöglich ist.
 (8) Ebenso gilt als arbeitslos, wer auf Grund eines allenfalls auch ungerechtfertigten Ausspruches über die Lösung seines einen Kündigungs- oder Entlassungsschutz genießenden Dienstverhältnisses nicht beschäftigt wird, und zwar bis zu dem Zeitpunkt, in dem durch die zuständige Behörde das allfällige Weiterbestehen des Beschäftigungsverhältnisses rechtskräftig entschieden oder vor der zuständigen Behörde ein Vergleich geschlossen wurde.
-(Anm.: Abs. 9 bis 11 aufgehoben durch BGBl. Nr. 297/1995)
+(9) Der Umsatz gemäß § 12 Abs. 6 lit. c wird auf Grund des Umsatzsteuerbescheides für das Kalenderjahr, in dem Arbeitslosengeld bezogen wird, festgestellt. Als monatlicher Umsatz gilt bei durchgehender selbständiger Erwerbstätigkeit ein Zwölftel des sich ergebenden Jahresumsatzes, bei nur vorübergehender selbständiger Erwerbstätigkeit der anteilsmäßige Umsatz in den Monaten, in denen selbständige Erwerbstätigkeit vorlag.
+(10) Bis zur Erlassung und Vorlage des Bescheides ist die Frage der Arbeitslosigkeit bzw. der Einkommenshöhe, insbesondere auf Grund einer eidesstattlichen Erklärung des Arbeitslosen über die Höhe seines Umsatzes bzw. seiner Einkünfte, einer allenfalls bereits erfolgten Einkommensteuererklärung bzw. eines Umsatz- bzw. Einkommensteuerbescheides aus einem früheren Jahr vorzunehmen.
+(Anm.: Abs. 11 aufgehoben durch BGBl. Nr. 297/1995)
 
 ## Art. 2 § 13
 <!-- {"label":"Art. 2 § 13","id":"NOR12098175","since":"1977-12-22"} -->
@@ -763,7 +765,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (7) § 21a ist mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
 ## Art. 2 § 36a
-<!-- {"label":"Art. 2 § 36a","id":"NOR12115451","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"Art. 2 § 36a","id":"NOR12115546","since":"1998-04-07","amended_by":"BGBl. I Nr. 56/1998"} -->
 
 **Einkommen**
 § 36a. (1) Bei der Feststellung des Einkommens für die Beurteilung des Vorliegens von Arbeitslosigkeit (§ 12 Abs. 6 lit. a bis e), des Anspruchs auf Familienzuschlag (§ 20 Abs. 2 und 5), und für die Anrechnung auf die Notstandshilfe ist nach den folgenden Absätzen vorzugehen.
@@ -776,18 +778,18 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 - 1. bei Einkünften aus Land- und Forstwirtschaft 40 vH des Einheitswertes des land- und forstwirtschaftlichen Vermögens,
 - 2. bei Einkünften aus Gewerbebetrieben 10 vH dieser Einkünfte.
 (5) Das Einkommen ist wie folgt nachzuweisen:
-- 1. bei Personen, die zur Einkommensteuer veranlagt werden, durch die Vorlage des Einkommensteuerbescheides über das zuletzt veranlagte Kalenderjahr; liegt noch kein rechtskräftiger Einkommensteuerbescheid vor, so ist das Einkommen auf Grund einer Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen;
+- 1. bei Personen, die zur Einkommensteuer veranlagt werden, durch die Vorlage des Einkommensteuerbescheides; liegt noch kein rechtskräftiger Einkommensteuerbescheid vor, so ist das Einkommen auf Grund einer Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen;
 - 2. bei Einkünften aus nicht selbständiger Arbeit durch die Vorlage einer aktuellen Lohnbestätigung;
 - 3. bei Einkünften aus Land- und Forstwirtschaft, die nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt werden, durch Vorlage des zuletzt ergangenen Einheitswertbescheides;
 - 4. bei steuerfreien Bezügen durch eine Bestätigung der bezugsliquidierenden Stelle.
 (6) Über Sonderausgaben, allfällige steuerfreie Bezüge und Beträge gemäß Abs. 3 Z 2 ist eine Erklärung abzugeben.
 
 ## Art. 2 § 36b
-<!-- {"label":"Art. 2 § 36b","id":"NOR12112132","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"Art. 2 § 36b","id":"NOR12115547","since":"1998-04-07","amended_by":"BGBl. I Nr. 56/1998"} -->
 
-Umsatz
-§ 36b. (1) Der Umsatz im Sinne dieses Bundesgesetzes wird auf Grund des Umsatzsteuerbescheides für das Kalenderjahr vor dem Jahr, in dem eine Leistung nach diesem Bundesgesetz beantragt wird, festgestellt. Als monatlicher Umsatz gilt bei durchgehender selbständiger Erwerbstätigkeit ein Zwölftel des sich ergebenden Jahresumsatzes, bei nur vorübergehender selbständiger Erwerbstätigkeit der anteilsmäßige Umsatz in den Monaten, in denen selbständige Erwerbstätigkeit vorlag.
-(2) Liegt kein rechtskräftiger Umsatzsteuerbescheid vor, weil die selbständige Erwerbstätigkeit nicht umsatzsteuerpflichtig ist oder die Tätigkeit erst in dem Jahr, in dem eine Leistung nach diesem Bundesgesetz beantragt wird oder im Jahr davor begonnen wurde, so ist der Umsatz der jeweils letzten drei Monate auf Grund einer Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen. Ist für das letzte Kalenderjahr noch kein Bescheid ergangen, so ist der zuletzt ergangene heranzuziehen.
+**Umsatz**
+§ 36b. (Anm.: Abs. 1 aufgehoben durch VfGH, BGBl. I Nr. 56/1998)
+(2) Liegt kein rechtskräftiger Umsatzsteuerbescheid vor, weil die selbständige Erwerbstätigkeit nicht umsatzsteuerpflichtig ist oder die Tätigkeit erst in dem Jahr, in dem eine Leistung nach diesem Bundesgesetz beantragt wird oder im Jahr davor begonnen wurde, so ist der Umsatz der jeweils letzten drei Monate auf Grund einer Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen.
 
 ## Art. 2 § 36c
 <!-- {"label":"Art. 2 § 36c","id":"NOR12113795","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
