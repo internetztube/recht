@@ -68,12 +68,12 @@ language_status: "official"
 § 6. Ist ungeklärt, welcher der im § 3 genannten Rehabilitationsträger zuständig ist, hat jener Rehabilitationsträger, der mit der Durchführung der Rehabilitation zuerst befaßt ist, den zuständigen Rehabilitationsträger zu ermitteln. Im übrigen ist nach § 4 Abs. 2 vorzugehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12104687","since":"1990-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR12108756","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Kostentragung**
 § 7. (1) Zur Kostentragung ist jener Rehabilitationsträger vor den übrigen Leistungsträgern verpflichtet, demgegenüber ein Rechtsanspruch auf eine Maßnahme oder Leistung zur Rehabilitation besteht. Besteht gegenüber zwei oder mehreren Rehabilitationsträgern ein Rechtsanspruch auf eine gleichartige Maßnahme oder Leistung zur Rehabilitation, so sind die Kosten von den betroffenen Rehabilitationsträgern nach Maßgabe der gesetzlichen Verpflichtungen einvernehmlich zu tragen.
 (2) Einem Rechtsanspruch ist hinsichtlich der Leistungs- und Kostentragungspflicht die Gewährung von Maßnahmen der Rehabilitation nach pflichtgemäßem Ermessen im Sinne des § 301 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, gleichzuhalten.
-(3) Maßnahmen zur beruflichen Rehabilitation und damit zusammenhängende Maßnahmen der sozialen Rehabilitation sind unbeschadet der noch abzuschließenden Vereinbarungen gemäß Artikel 15a B-VG durch die Sozialversicherungsträger, die Landesinvalidenämter und die Arbeitsmarktverwaltung einvernehmlich zu erbringen. Das Ausmaß der Kostentragung richtet sich nach den gemäß § 2 abgeschlossenen Vereinbarungen.
+(3) Maßnahmen zur beruflichen Rehabilitation und damit zusammenhängende Maßnahmen der sozialen Rehabilitation sind unbeschadet der noch abzuschließenden Vereinbarungen gemäß Artikel 15a B-VG durch die Sozialversicherungsträger, die Bundesämter für Soziales und Behindertenwesen und das Arbeitsmarktservice einvernehmlich zu erbringen. Das Ausmaß der Kostentragung richtet sich nach den gemäß § 2 abgeschlossenen Vereinbarungen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12104689","since":"1990-07-01"} -->
@@ -141,18 +141,18 @@ language_status: "official"
 - 3. wenn das Mitglied (Ersatzmitglied) sich der Vernachlässigung seiner Pflichten schuldig gemacht hat.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12104699","since":"1990-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR12109822","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **ABSCHNITT III**
 **AUSKUNFT, BERATUNG UND BETREUUNG**
 **Sozial-Service**
 § 14. (1) Behinderten und von konkreter Behinderung bedrohten Menschen ist zur Bewältigung ihrer Lebensumstände Hilfe zu gewähren, wenn sie aus eigener Kraft nicht fähig sind, ihre Schwierigkeiten zu beseitigen, zu mildern oder deren Verschlimmerung zu verhüten.
-(2) Die Hilfe ist von den Landesinvalidenämtern als Sozial-Service anzubieten und hat alle Sach- und Rechtsfragen zu umfassen, die für den Hilfesuchenden von Bedeutung sein können.
-(3) Zur Durchführung der Hilfsmaßnahmen ist jenes Landesinvalidenamt zuständig, in dessen Sprengel der Hilfesuchende seinen ständigen Aufenthalt hat.
-(4) Die Hilfe ist auch außerhalb des Sitzes der Landesinvalidenämter in Form von mobilen Beratungsdiensten anzubieten. Ständige Beratungsstellen außerhalb des Sitzes der Landesinvalidenämter sind einzurichten, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
+(2) Die Hilfe ist von den Bundesämtern für Soziales und Behindertenwesen als Sozial-Service anzubieten und hat alle Sach- und Rechtsfragen zu umfassen, die für den Hilfesuchenden von Bedeutung sein können.
+(3) Zur Durchführung der Hilfsmaßnahmen ist jenes Bundesamt für Soziales und Behindertenwesen zuständig, in dessen Sprengel der Hilfesuchende seinen ständigen Aufenthalt hat.
+(4) Die Hilfe ist auch außerhalb des Sitzes der Bundesämter für Soziales und Behindertenwesen in Form von mobilen Beratungsdiensten anzubieten. Ständige Beratungsstellen außerhalb des Sitzes der Bundesämter für Soziales und Behindertenwesen sind einzurichten, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12104700","since":"1990-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR12109823","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Maßnahmen der Hilfe**
 § 15. (1) Als Maßnahmen der Hilfe kommen vor allem in Betracht:
@@ -161,53 +161,53 @@ language_status: "official"
 - 3. die Unterstützung bei der Erlangung von Hilfen,
 - 4. die Beratung in Hilfsmittelangelegenheiten unter Heranziehung der Informationen aus der Zentralen Hilfsmittelberatungsstelle,
 - 5. die Vermittlung der Inanspruchnahme aller Arten der Hilfe aus der freien Wohlfahrt.
-(2) Die Landesinvalidenämter sind verpflichtet, Anträge und Eingaben unverzüglich an die zuständigen Stellen weiterzuleiten.
-(3) Die Landesinvalidenämter haben mit den Gebietskörperschaften, mit Einrichtungen des öffentlichen und privaten Rechts und mit sonstigen Institutionen zusammenzuarbeiten, wenn dies der Erreichung des im § 1 umschriebenen Zieles dient. Wenn und soweit es erforderlich ist, haben sie zu diesem Zweck Vereinbarungen zu schließen.
+(2) Die Bundesämter für Soziales und Behindertenwesen sind verpflichtet, Anträge und Eingaben unverzüglich an die zuständigen Stellen weiterzuleiten.
+(3) Die Bundesämter für Soziales und Behindertenwesen haben mit den Gebietskörperschaften, mit Einrichtungen des öffentlichen und privaten Rechts und mit sonstigen Institutionen zusammenzuarbeiten, wenn dies der Erreichung des im § 1 umschriebenen Zieles dient. Wenn und soweit es erforderlich ist, haben sie zu diesem Zweck Vereinbarungen zu schließen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12104701","since":"1990-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR12109824","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Mitwirkung der Hilfesuchenden**
-§ 16. Hilfesuchende haben alle Tatsachen anzugeben und Beweismittel beizubringen, die für die Maßnahmen nach § 15 erheblich sind, soweit der maßgebende Sachverhalt nicht durch das Landesinvalidenamt festgestellt werden kann.
+§ 16. Hilfesuchende haben alle Tatsachen anzugeben und Beweismittel beizubringen, die für die Maßnahmen nach § 15 erheblich sind, soweit der maßgebende Sachverhalt nicht durch das Bundesamt für Soziales und Behindertenwesen festgestellt werden kann.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12104702","since":"1990-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR12109825","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Beratungsdienst für entwicklungsgestörte Kinder und Jugendliche**
-§ 17. (1) Das Landesinvalidenamt kann Beratungsdienste für entwicklungsgestörte und von Entwicklungsstörungen bedrohte Kinder und Jugendliche bis zum vollendeten 19. Lebensjahr einrichten, wenn die Notwendigkeit eines solchen Dienstes vom Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem betreffenden Land festgestellt wird.
+§ 17. (1) Das Bundesamt für Soziales und Behindertenwesen kann Beratungsdienste für entwicklungsgestörte und von Entwicklungsstörungen bedrohte Kinder und Jugendliche bis zum vollendeten 19. Lebensjahr einrichten, wenn die Notwendigkeit eines solchen Dienstes vom Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem betreffenden Land festgestellt wird.
 (2) Diese Dienste haben die Untersuchung, Beratung und Betreuung durch Ärzte, Psychologen, Sozialarbeiter und anderes Fachpersonal zu umfassen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12104703","since":"1990-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR12109826","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Zentrale Hilfsmittelberatungsstelle**
-§ 18. (1) Das Landesinvalidenamt für Wien, Niederösterreich und Burgenland hat mit Hilfe der automationsunterstützten Datenverarbeitung eine Zentrale Hilfsmittelberatungsstelle zur Erfassung und Dokumentation von Hilfsmitteln für behinderte Menschen zu führen.
+§ 18. (1) Das Bundesamt für Soziales und Behindertenwesen für Wien, Niederösterreich und Burgenland hat mit Hilfe der automationsunterstützten Datenverarbeitung eine Zentrale Hilfsmittelberatungsstelle zur Erfassung und Dokumentation von Hilfsmitteln für behinderte Menschen zu führen.
 (2) Über den im § 14 angeführten Personenkreis hinaus können auch an andere Personen Auskünfte erteilt und andere Personen beraten werden, wenn dies der Erreichung des im § 1 umschriebenen Zieles dient.
 (3) Beim Aufbau der Dokumentation sowie bei der Auskunftserteilung und Beratung sind erforderlichenfalls Ärzte, Ergotherapeuten, Psychologen, sonstige Sachverständige und das Forschungsinstitut für Orthopädietechnik beizuziehen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12108178","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 19","id":"NOR12109827","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Organisation des Sozial-Service**
-§ 19. Die Landesinvalidenämter haben die zur Durchführung der Hilfe erforderlichen Maßnahmen zu treffen. Insbesondere obliegt ihnen
+§ 19. Die Bundesämter für Soziales und Behindertenwesen haben die zur Durchführung der Hilfe erforderlichen Maßnahmen zu treffen. Insbesondere obliegt ihnen
 - 1. der Aufbau und die Führung einer Dokumentation über alle für die Auskunft, Beratung und Betreuung erforderlichen Unterlagen und Informationen;
 - 2. die Beobachtung der Probleme von behinderten und hilfesuchenden Menschen;
 - 3. die Herausgabe von Informationsmaterial für die Auskunft, Beratung und Betreuung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12108179","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 20","id":"NOR12109828","since":"1994-07-01"} -->
 
-§ 20. Zusätzlich zu den im § 19 genannten Aufgaben obliegt dem Landesinvalidenamt für Wien, Niederösterreich und Burgenland
-- 1. die Führung der Zentralen Hilfsmittelberatungsstelle (§ 18) und die Weitergabe der Informationen an die anderen Landesinvalidenämter;
+§ 20. Zusätzlich zu den im § 19 genannten Aufgaben obliegt dem Bundesamt für Soziales und Behindertenwesen für Wien, Niederösterreich und Burgenland
+- 1. die Führung der Zentralen Hilfsmittelberatungsstelle (§ 18) und die Weitergabe der Informationen an die anderen Bundesämter für Soziales und Behindertenwesen;
 - 2. die Teilnahme an den Arbeiten des Österreichischen Normungsinstituts.
-- 3. (Anm.: aufgehoben durch BGBl. Nr. 26/1994)
-- 4. (Anm.: aufgehoben durch BGBl. Nr. 26/1994)
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 26/1994)
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 26/1994)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12104706","since":"1990-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR12109829","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Zuweisung weiterer Aufgaben**
-§ 21. Der Bundesminister für Arbeit und Soziales kann den Landesinvalidenämtern zur Erreichung des im § 1 umschriebenen Zieles weitere Aufgaben aus den Sachgebieten übertragen, die dem Bundesministerium für Arbeit und Soziales in der Anlage zu § 2 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, in der jeweils geltenden Fassung zugewiesen sind.
+§ 21. Der Bundesminister für Arbeit und Soziales kann den Bundesämtern für Soziales und Behindertenwesen zur Erreichung des im § 1 umschriebenen Zieles weitere Aufgaben aus den Sachgebieten übertragen, die dem Bundesministerium für Arbeit und Soziales in der Anlage zu § 2 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, in der jeweils geltenden Fassung zugewiesen sind.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12108180","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
@@ -251,10 +251,10 @@ language_status: "official"
 (2) Bei Vorliegen berücksichtigungswürdiger Umstände, insbesondere im Bereich der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers, kann auf die Rückzahlung verzichtet, die Forderung gestundet oder die Abstattung in Raten bewilligt werden. Alle noch aushaftenden Teilbeträge werden aber sofort fällig, wenn der Ersatzpflichtige mit mindestens zwei Raten im Verzug ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12104712","since":"1990-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR12109830","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Zuständigkeit**
-§ 27. Die Ansuchen um Gewährung von Zuwendungen sind vom Bundesministerium für Arbeit und Soziales oder von dem Landesinvalidenamt, in dessen Sprengel der Förderungswerber seinen ständigen Aufenthaltsort oder der Verein seinen Sitz hat, entgegenzunehmen. Für Förderungswerber, die ihren ständigen Aufenthalt im Ausland haben, ist das Landesinvalidenamt für Wien, Niederösterreich und Burgenland zuständig. Das Vorliegen der Voraussetzungen für eine Förderung ist vom Förderungswerber nachzuweisen.
+§ 27. Die Ansuchen um Gewährung von Zuwendungen sind vom Bundesministerium für Arbeit und Soziales oder von dem Bundesamt für Soziales und Behindertenwesen, in dessen Sprengel der Förderungswerber seinen ständigen Aufenthaltsort oder der Verein seinen Sitz hat, entgegenzunehmen. Für Förderungswerber, die ihren ständigen Aufenthalt im Ausland haben, ist das Bundesamt für Soziales und Behindertenwesen für Wien, Niederösterreich und Burgenland zuständig. Das Vorliegen der Voraussetzungen für eine Förderung ist vom Förderungswerber nachzuweisen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12104713","since":"1990-07-01"} -->
@@ -314,10 +314,10 @@ language_status: "official"
 (2) Alle nicht ausschließlich dem Kuratorium vorbehaltenen Geschäfte werden von der Fondsverwaltung geführt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12104719","since":"1990-07-01"} -->
+<!-- {"label":"§ 34","id":"NOR12109831","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Verwaltung des Fonds**
-§ 34. (1) Die Verwaltung des Fonds obliegt dem Bundesminister für Arbeit und Soziales. Dieser kann die Landesinvalidenämter mit bestimmten Aufgaben betrauen. Zu den Aufgaben der Fondsverwaltung gehören:
+§ 34. (1) Die Verwaltung des Fonds obliegt dem Bundesminister für Arbeit und Soziales. Dieser kann die Bundesämter für Soziales und Behindertenwesen mit bestimmten Aufgaben betrauen. Zu den Aufgaben der Fondsverwaltung gehören:
 - 1. die Führung der laufenden Geschäfte des Fonds,
 - 2. die Anlage und Verwaltung des Fondsvermögens,
 - 3. die Überwachung der Gebarung,
@@ -334,7 +334,7 @@ language_status: "official"
 § 35. Der aus der Vollziehung der Bestimmungen über den „Nationalfonds zur besonderen Hilfe für behinderte Menschen“ erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12108182","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 36","id":"NOR12109832","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **ABSCHNITT V**
 **FÖRDERUNGEN BEI ANKAUF VON KRAFTFAHRZEUGEN**
@@ -342,7 +342,7 @@ language_status: "official"
 (2) Zuwendungen für die Abgeltung der Belastung können nach Maßgabe der für diesen Zweck im jeweiligen Bundesfinanzgesetz verfügbaren Ausgabenbeträge unter folgenden Voraussetzungen an behinderte Menschen gewährt werden:
 - 1. Zulassung des Kraftfahrzeuges für den behinderten Menschen;
 - 2. eigene Lenkerberechtigung des behinderten Menschen; von einem behinderten Menschen, der keine Lenkerberechtigung erlangen kann, ist glaubhaft zu machen, daß das Kraftfahrzeug überwiegend für seine persönliche Beförderung benützt wird und der Lenker des Kraftfahrzeuges mit ihm im gemeinsamen Haushalt lebt;
-- 3. Nachweis der dauernden starken Gehbehinderung durch einen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159, oder Feststellung der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung auf Grund eines Gutachtens eines Arztes des zuständigen Landesinvalidenamtes;
+- 3. Nachweis der dauernden starken Gehbehinderung durch einen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159, oder Feststellung der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung auf Grund eines Gutachtens eines Arztes des zuständigen Bundesamtes für Soziales und Behindertenwesen;
 - 4. Nachweis über den durch den behinderten Menschen erfolgten Erwerb des Kraftfahrzeuges.
 (3) Der Berechnung der Belastung ist der Kaufpreis des Kraftfahrzeuges bis zu einem Betrag von 250 000 S zuzüglich der Kosten für die durch die Behinderung notwendige Zusatzausstattung zugrunde zu legen.
 (4) Die Gewährung einer neuerlichen Zuwendung ist, sofern nicht besonders berücksichtigungswürdige Umstände vorliegen, erst nach Ablauf von fünf Jahren zulässig. Für die Berechnung dieser Frist sind die Daten der Zulassung der Kraftfahrzeuge maßgebend.
@@ -354,10 +354,10 @@ language_status: "official"
 § 37. Der Aufwand, der dem Fonds für die Abgeltung der Belastung nach § 36 Abs. 1 und 2 erwächst, ist vom Bund zu ersetzen, wobei bedarfsgerechte Vorschüsse zu leisten sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12108184","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 38","id":"NOR12109833","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-§ 38. (1) Ansuchen auf Zuwendungen sind bei dem Landesinvalidenamt einzubringen, in dessen Sprengel der Förderungswerber seinen ständigen Aufenthalt hat. Für Förderungswerber, die ihren ständigen Aufenthalt im Ausland haben, ist das Landesinvalidenamt für Wien, Niederösterreich und Burgenland zuständig.
-(2) Die Entscheidung über die Gewährung von Zuwendungen zur Abgeltung der Belastung obliegt den Landesinvalidenämtern.
+§ 38. (1) Ansuchen auf Zuwendungen sind bei dem Bundesamt für Soziales und Behindertenwesen einzubringen, in dessen Sprengel der Förderungswerber seinen ständigen Aufenthalt hat. Für Förderungswerber, die ihren ständigen Aufenthalt im Ausland haben, ist das Bundesamt für Soziales und Behindertenwesen für Wien, Niederösterreich und Burgenland zuständig.
+(2) Die Entscheidung über die Gewährung von Zuwendungen zur Abgeltung der Belastung obliegt den Bundesämtern für Soziales und Behindertenwesen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12108185","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
@@ -365,37 +365,37 @@ language_status: "official"
 § 39. Die § 22 Abs. 2 Z 1, §§ 25, 26 und 30 sind bei Entscheidungen über die Gewährung von Zuwendungen zur Abgeltung der Belastung anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12108186","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 40","id":"NOR12109834","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **ABSCHNITT VI**
 **BEHINDERTENPASS**
-§ 40. (1) Behinderten Menschen mit Wohnsitz oder gewöhnlichem Aufenthalt im Inland und einem Grad der Behinderung oder einer Minderung der Erwerbsfähigkeit von mindestens 50% ist auf Antrag vom zuständigen Landesinvalidenamt (§ 45) ein Behindertenpaß auszustellen, wenn
+§ 40. (1) Behinderten Menschen mit Wohnsitz oder gewöhnlichem Aufenthalt im Inland und einem Grad der Behinderung oder einer Minderung der Erwerbsfähigkeit von mindestens 50% ist auf Antrag vom zuständigen Bundesamt für Soziales und Behindertenwesen (§ 45) ein Behindertenpaß auszustellen, wenn
 - 1. ihr Grad der Behinderung (ihre Minderung der Erwerbsfähigkeit) nach bundesgesetzlichen Vorschriften durch Bescheid oder Urteil festgestellt ist oder
 - 2. sie nach bundesgesetzlichen Vorschriften wegen Invalidität, Berufsunfähigkeit, Dienstunfähigkeit oder dauernder Erwerbsunfähigkeit Geldleistungen beziehen oder
 - 3. sie nach bundesgesetzlichen Vorschriften ein Pflegegeld, eine Pflegezulage, eine Blindenzulage oder eine gleichartige Leistung erhalten oder
 - 4. für sie erhöhte Familienbeihilfe bezogen wird oder sie selbst erhöhte Familienbeihilfe beziehen oder
 - 5. sie dem Personenkreis der begünstigten Behinderten im Sinne des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, angehören.
-(2) Behinderten Menschen, die nicht dem im Abs. 1 angeführten Personenkreis angehören, ist ein Behindertenpaß auszustellen, wenn und insoweit das Landesinvalidenamt auf Grund von Vereinbarungen des Bundes mit dem jeweiligen Land oder auf Grund anderer Rechtsvorschriften hiezu ermächtigt ist.
+(2) Behinderten Menschen, die nicht dem im Abs. 1 angeführten Personenkreis angehören, ist ein Behindertenpaß auszustellen, wenn und insoweit das Bundesamt für Soziales und Behindertenwesen auf Grund von Vereinbarungen des Bundes mit dem jeweiligen Land oder auf Grund anderer Rechtsvorschriften hiezu ermächtigt ist.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12108187","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 41","id":"NOR12109835","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-§ 41. (1) Als Nachweis für das Vorliegen der im § 40 genannten Voraussetzungen gilt der letzte rechtskräftige Bescheid eines Rehabilitationsträgers (§ 3) oder ein rechtskräftiges Urteil eines Gerichtes nach dem Arbeits- und Sozialgerichtsgesetz, BGBl. Nr. 104/1985. Das örtlich zuständige Landesinvalidenamt hat den Grad der Behinderung nach den Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, einzuschätzen, wenn
+§ 41. (1) Als Nachweis für das Vorliegen der im § 40 genannten Voraussetzungen gilt der letzte rechtskräftige Bescheid eines Rehabilitationsträgers (§ 3) oder ein rechtskräftiges Urteil eines Gerichtes nach dem Arbeits- und Sozialgerichtsgesetz, BGBl. Nr. 104/1985. Das örtlich zuständige Bundesamt für Soziales und Behindertenwesen hat den Grad der Behinderung nach den Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, einzuschätzen, wenn
 - 1. nach bundesgesetzlichen Vorschriften Leistungen wegen einer Behinderung erbracht werden und die hiefür maßgebenden Bestimmungen keine Einschätzung vorsehen oder
 - 2. zwei oder mehr Einschätzungen nach bundesgesetzlichen Vorschriften vorliegen und keine Gesamteinschätzung vorgenommen wurde.
 (2) Anträge auf Ausstellung eines Behindertenpasses oder auf Einschätzung des Grades der Behinderung sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit der letzten rechtskräftigen Entscheidung noch kein Jahr vergangen ist. Dies gilt nicht, wenn eine offenkundige Änderung des Leidenszustandes glaubhaft geltend gemacht wird.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12108188","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 42","id":"NOR12109836","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-§ 42. (1) Der Behindertenpaß hat den Vor- und Familiennamen, das Geburtsdatum, eine allfällige Versicherungsnummer, den Wohnort und einen festgestellten Grad der Behinderung oder der Minderung der Erwerbsfähigkeit zu enthalten und ist mit einem Lichtbild auszustatten. Zusätzliche Eintragungen, die dem Nachweis von Rechten und Vergünstigungen dienen, sind auf Antrag des behinderten Menschen zulässig. Die Eintragung ist vom zuständigen Landesinvalidenamt vorzunehmen.
+§ 42. (1) Der Behindertenpaß hat den Vor- und Familiennamen, das Geburtsdatum, eine allfällige Versicherungsnummer, den Wohnort und einen festgestellten Grad der Behinderung oder der Minderung der Erwerbsfähigkeit zu enthalten und ist mit einem Lichtbild auszustatten. Zusätzliche Eintragungen, die dem Nachweis von Rechten und Vergünstigungen dienen, sind auf Antrag des behinderten Menschen zulässig. Die Eintragung ist vom zuständigen Bundesamt für Soziales und Behindertenwesen vorzunehmen.
 (2) Der Behindertenpaß ist unbefristet auszustellen, wenn keine Änderung in den Voraussetzungen zu erwarten ist.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12104728","since":"1990-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR12109837","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-§ 43. (1) Treten Änderungen ein, durch die behördliche Eintragungen im Behindertenpaß berührt werden, hat das Landesinvalidenamt diese zu berichtigen oder erforderlichenfalls einen neuen Behindertenpaß auszustellen. Bei Wegfall der Voraussetzungen ist der Behindertenpaß einzuziehen.
-(2) Der Besitzer des Behindertenpasses ist verpflichtet, dem Landesinvalidenamt binnen vier Wochen jede Änderung anzuzeigen, durch die behördliche Eintragungen im Behindertenpaß berührt werden, und über Aufforderung dem Landesinvalidenamt den Behindertenpaß vorzulegen.
+§ 43. (1) Treten Änderungen ein, durch die behördliche Eintragungen im Behindertenpaß berührt werden, hat das Bundesamt für Soziales und Behindertenwesen diese zu berichtigen oder erforderlichenfalls einen neuen Behindertenpaß auszustellen. Bei Wegfall der Voraussetzungen ist der Behindertenpaß einzuziehen.
+(2) Der Besitzer des Behindertenpasses ist verpflichtet, dem Bundesamt für Soziales und Behindertenwesen binnen vier Wochen jede Änderung anzuzeigen, durch die behördliche Eintragungen im Behindertenpaß berührt werden, und über Aufforderung dem Bundesamt für Soziales und Behindertenwesen den Behindertenpaß vorzulegen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12104729","since":"1990-07-01"} -->
@@ -404,11 +404,11 @@ language_status: "official"
 (2) Wenn der Behindertenpaß gemäß Abs. 1 ungültig ist oder der Verlust des Behindertenpasses glaubhaft gemacht wurde, ist ein neuer Behindertenpaß auszustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12108189","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 45","id":"NOR12109838","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-§ 45. (1) Anträge auf Ausstellung eines Behindertenpasses oder auf Einschätzung des Grades der Behinderung sind unter Anschluß der erforderlichen Nachweise bei dem Landesinvalidenamt einzubringen, in dessen Sprengel der behinderte Mensch seinen gewöhnlichen Aufenthalt hat.
+§ 45. (1) Anträge auf Ausstellung eines Behindertenpasses oder auf Einschätzung des Grades der Behinderung sind unter Anschluß der erforderlichen Nachweise bei dem Bundesamt für Soziales und Behindertenwesen einzubringen, in dessen Sprengel der behinderte Mensch seinen gewöhnlichen Aufenthalt hat.
 (2) Ein Bescheid ist nur dann zu erteilen, wenn einem Antrag gemäß Abs. 1 nicht stattgegeben oder der Paß eingezogen wird.
-(3) Über Berufungen gegen Bescheide des Landesinvalidenamtes gemäß Abs. 2 entscheidet der Landeshauptmann. Gegen seine Entscheidung ist eine weitere Berufung unzulässig.
+(3) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen gemäß Abs. 2 entscheidet der Landeshauptmann. Gegen seine Entscheidung ist eine weitere Berufung unzulässig.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12104731","since":"1990-07-01"} -->
@@ -433,9 +433,9 @@ language_status: "official"
 - 5. begünstigte Behinderte im Sinne des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ab einem Grad der Behinderung von 70%.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12104734","since":"1990-07-01"} -->
+<!-- {"label":"§ 49","id":"NOR12109839","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-§ 49. Liegt ein Nachweis über die Zugehörigkeit zu dem im § 48 angeführten Personenkreis nicht vor oder bestehen Zweifel über die Zugehörigkeit, so hat das örtlich zuständige Landesinvalidenamt auf Ansuchen des behinderten Menschen bei Vorliegen der Voraussetzungen eine Bescheinigung über die Zugehörigkeit zum angeführten Personenkreis auszustellen.
+§ 49. Liegt ein Nachweis über die Zugehörigkeit zu dem im § 48 angeführten Personenkreis nicht vor oder bestehen Zweifel über die Zugehörigkeit, so hat das örtlich zuständige Bundesamt für Soziales und Behindertenwesen auf Ansuchen des behinderten Menschen bei Vorliegen der Voraussetzungen eine Bescheinigung über die Zugehörigkeit zum angeführten Personenkreis auszustellen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12108212","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
@@ -454,17 +454,17 @@ language_status: "official"
 § 51. Alle zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben, Vollmachten, Zeugnisse, Urkunden über Rechtsgeschäfte sowie Vermögensübertragungen sind von bundesgesetzlich geregelten Gebühren, Verkehrssteuern, Verwaltungsabgaben sowie Gerichts- und Justizverwaltungsgebühren befreit.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12104737","since":"1990-07-01"} -->
+<!-- {"label":"§ 52","id":"NOR12109840","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Mitwirkung**
-§ 52. (1) Das Bundesrechenamt hat bei der Durchführung dieses Bundesgesetzes, soweit diese dem Bundesminister für Arbeit und Soziales und den Landesinvalidenämtern obliegt, mitzuwirken, wenn eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist.
-(2) Die Träger der Sozialversicherung haben auf Ersuchen der Landesinvalidenämter im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken. Im Rahmen dieser Mitwirkungspflicht haben sie auch automationsunterstützt verarbeitete Daten über sozialversicherte Personen betreffend Name, Adresse, Versicherungsnummer, Minderung der Erwerbsfähigkeit, Gesundheitsschädigungen sowie Art und Höhe von Geldleistungen an die Landesinvalidenämter zum Zweck der Gewährung von Leistungen aus dem Nationalfonds, der Ausstellung eines Behindertenpasses oder der Einräumung einer Fahrpreisermäßigung zu übermitteln.
+§ 52. (1) Das Bundesrechenamt hat bei der Durchführung dieses Bundesgesetzes, soweit diese dem Bundesminister für Arbeit und Soziales und den Bundesämtern für Soziales und Behindertenwesen obliegt, mitzuwirken, wenn eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist.
+(2) Die Träger der Sozialversicherung haben auf Ersuchen der Bundesämter für Soziales und Behindertenwesen im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken. Im Rahmen dieser Mitwirkungspflicht haben sie auch automationsunterstützt verarbeitete Daten über sozialversicherte Personen betreffend Name, Adresse, Versicherungsnummer, Minderung der Erwerbsfähigkeit, Gesundheitsschädigungen sowie Art und Höhe von Geldleistungen an die Bundesämter für Soziales und Behindertenwesen zum Zweck der Gewährung von Leistungen aus dem Nationalfonds, der Ausstellung eines Behindertenpasses oder der Einräumung einer Fahrpreisermäßigung zu übermitteln.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12104738","since":"1990-07-01"} -->
+<!-- {"label":"§ 53","id":"NOR12109841","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Verwendung von Daten**
-§ 53. Die zur Durchführung des Behinderteneinstellungsgesetzes automationsunterstützt verarbeiteten Daten über begünstigte Personen und Förderungswerber betreffend Name, Adresse, Versicherungsnummer, Grad der Behinderung, Gesundheitsschädigungen und Einkommen dürfen von den Landesinvalidenämtern zu den im § 52 Abs. 2 angeführten Zwecken verwendet werden.
+§ 53. Die zur Durchführung des Behinderteneinstellungsgesetzes automationsunterstützt verarbeiteten Daten über begünstigte Personen und Förderungswerber betreffend Name, Adresse, Versicherungsnummer, Grad der Behinderung, Gesundheitsschädigungen und Einkommen dürfen von den Bundesämtern für Soziales und Behindertenwesen zu den im § 52 Abs. 2 angeführten Zwecken verwendet werden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12108757","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
