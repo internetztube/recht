@@ -242,6 +242,12 @@ Der Gerichtskanzlei obliegt die Herstellung, Unterfertigung und Abfertigung der 
 Die Gerichtskanzlei erteilt den Parteien die nach Zulaß des Gesetzes begehrten Ausfertigungen, Auszüge und Abschriften aus den Gerichtsakten, sowie Auskünfte und Bestätigungen über den Stand der Rechtssachen, über die Einbringung von Rechtsmitteln u. s. w.
 Die in der Gerichtskanzlei verwendeten Personen haben, soweit es ihre Ausbildung und dienstliche Erfahrung gestattet, Schriftführerdienste zu leisten und für die richterliche Erledigung Entwürfe vorzubereiten. Näheres bestimmt die Geschäftsordnung.
 
+## § 56a
+<!-- {"label":"§ 56a","id":"NOR12000131","since":"1962-09-01"} -->
+
+§. 56a.
+(Anm.: Aufgehoben durch § 46 Abs. 2 Z 1 BG, BGBl. Nr. 180/1962)
+
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12000132","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
