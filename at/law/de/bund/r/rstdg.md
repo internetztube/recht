@@ -912,7 +912,7 @@ Urlaubsanspruch.
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40031347","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 72","id":"NOR40031348","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Urlaubsausmaß.
 § 72. (1) Der Erholungsurlaub beträgt für jedes Kalenderjahr
@@ -1186,11 +1186,12 @@ Wertung der im zeitlichen Ruhestand zugebrachten Zeit.
 (2) Wurde der Richter mit Abfertigung in den zeitlichen Ruhestand versetzt und während des der Berechnung der Abfertigung zugrunde gelegten Zeitraumes reaktiviert, so ist der Mehrbezug binnen zwei Jahren im Wege der Aufrechnung hereinzubringen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40020398","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 87","id":"NOR40031353","since":"2002-05-29"} -->
 
-Anspruch auf Versetzung in den dauernden Ruhestand
+**Anspruch auf Versetzung in den dauernden Ruhestand**
 § 87. (1) Der Richter ist auf seinen Antrag in den dauernden Ruhestand zu versetzen, wenn er seinen 738. Lebensmonat vollendet hat.
-(2) Der Antrag nach Abs. 1 kann schon ein Jahr vor Vollendung des 738. Lebensmonats abgegeben werden. Der Richter kann ihn bis spätestens einen Monat vor dem Wirksamwerden der Versetzung in den Ruhestand widerrufen.
+(2) Der Antrag nach Abs. 1 kann schon ein Jahr vor Vollendung des
+738. Lebensmonats abgegeben werden. Der Richter kann ihn bis spätestens einen Monat vor dem Wirksamwerden der Versetzung in den Ruhestand widerrufen. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im “Amtsblatt zur Wiener Zeitung” zur Besetzung ausgeschrieben worden ist.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40020399","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
@@ -1685,14 +1686,14 @@ Rechtsmittel gegen den Beschluß über die Suspendierung.
 (2) Die Beschwerde hat keine aufschiebende Wirkung.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12110395","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 150","id":"NOR40031354","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Kürzung der Bezüge für die Dauer der Suspendierung
+**Kürzung der Bezüge für die Dauer der Suspendierung**
 § 150. (1) Die durch Beschluß des Disziplinargerichtes verfügte Suspendierung hat für deren Dauer die Kürzung der Bezüge - mit Ausnahme der Kinderzulage - auf zwei Drittel zur Folge. Das Disziplinargericht kann jedoch auf Antrag des Richters oder von Amts wegen die Kürzung der Bezüge mindern oder aufheben, wenn und soweit dies für den notwendigen Lebensunterhalt des Richters und seiner unterhaltsberechtigten Angehörigen unbedingt erforderlich ist.
 (2) Die infolge der Kürzung gemäß Abs. 1 einbehaltenen Beträge sind dem Richter nachzuzahlen, wenn das Disziplinarverfahren
 - 1. durch gänzlichen Freispruch oder durch Verhängung einer Ordnungsstrafe endet oder
 - 2. eingestellt wird, es sei denn, daß der Richter während des Disziplinarverfahrens aus dem Dienstverhältnis ausgetreten ist.
-§ 13 Abs. 1 des Gehaltsgesetzes 1956 ist nicht anzuwenden.
+§ 13 GehG ist nicht anzuwenden.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR12094712","since":"1962-05-01"} -->
@@ -2032,7 +2033,7 @@ in der Gehaltsstufe 16 ........................... 45,7 Euro.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40020417","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 173","id":"NOR40031359","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2107,6 +2108,10 @@ mit 1. Jänner 2002.
 (29) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 treten in Kraft:
 - 1. § 166c Abs. 4 in der bis 31. Dezember 2001 geltenden Fassung mit 1. Jänner 2001,
 - 2. § 68c und § 166c Abs. 4 in der ab 1. Jänner 2002 geltenden Fassung mit 1. Jänner 2002.
+(30) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten in Kraft:
+- 1. § 169 Abs. 1 letzter Satz mit 1. Juli 2001,
+- 2. § 9a Abs. 8, § 13 Abs. 2, § 37 Abs. 3, § 72 Abs. 5 Z 1, § 76c Abs. 3 und § 76d Abs. 1 Z 2 mit 1. Jänner 2002,
+- 3. § 74 Abs. 4, § 75d samt Überschrift und die §§ 166d und 166e mit 1. September 2002.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -2166,11 +2171,11 @@ Soweit eine derartige Verarbeitung nicht als Standardanwendung im Sinne des § 1
 (4) Der Bundesminister für öffentliche Leistung und Sport ist weiters ermächtigt, nach Vorabinformation des Bundesministers für Justiz aus den von Abs. 1 erfassten Personaldatensystemen Adressdaten für Benachrichtigungen oder Befragungen zu verwenden, wenn angesichts der Auswahlkriterien für den Kreis der Betroffenen und des Gegenstandes der Benachrichtigung oder Befragung eine Beeinträchtigung der Geheimhaltungsinteressen der Betroffenen nicht zu erwarten ist.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12116582","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"Art. 7","id":"NOR40031343","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Artikel VII
 Mitwirkung bei Ernennungen
-Bei der Besetzung von Planstellen ist § 3 Abs. 6 und 7 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sinngemäß anzuwenden.
+Bei der Besetzung von Planstellen ist § 3 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sinngemäß anzuwenden.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12161137","since":"1979-07-01"} -->
