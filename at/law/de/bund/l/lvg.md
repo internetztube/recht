@@ -18,13 +18,13 @@ language_status: "official"
 §1. An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrer (Landesvertragslehrer) angestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40033199","since":"2002-09-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40061823","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 §2. (1) Auf die Landesvertragslehrer finden folgende Vorschriften Anwendung:
 - a) das Vertragsbedienstetengesetz1948 (VBG), BGBl. Nr.86,
 - b) die Reisegebührenvorschrift 1955, BGBl. Nr.133.
 (2) Die im Sinne des Abs.1 anzuwendenden gesetzlichen Vorschriften finden in ihrer jeweils geltenden Fassung (einschließlich der in den Novellen zu diesen Vorschriften sonst enthaltenen Bestimmungen), soweit sie für Bundesvertragslehrer gelten, mit der Maßgabe Anwendung, daß
-- a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt; bei der Anwendung des §42e Abs.1 VBG sind die bei mehreren Bundesländern zurückgelegten Zeiten zusammenzuzählen;
+- a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt; bei der Anwendung des §42e Abs.1 VBG sind die bei mehreren Bundesländern oder beim Bund zurückgelegten Zeiten zusammenzuzählen;
 - b) sofern in diesen Vorschriften auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen ist,
 - c) bezüglich der Erlassung von Verordnungen (Art.14 Abs.2 dritter Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929) sich die Zuständigkeit nach §7 Abs.2 richtet,
 - d) sich die Zuständigkeit als Dienstgeber nach §3 richtet,
@@ -37,12 +37,22 @@ language_status: "official"
 - k) für Vertragslehrer an allgemein bildenden Pflichtschulen an die Stelle der Bestimmungen des Vertragsbedienstetengesetzes1948 über die Lehrverpflichtung und die Abgeltung von Mehrdienstleistungen die Bestimmungen über die Jahresnorm und die Abgeltung von Mehrdienstleistungen des Landeslehrer-Dienstrechtsgesetzes1984 treten. Für teilbeschäftigte Lehrer gelten die Jahresnorm sowie die in §43 Abs.1 Z1 bis 3 vorgesehenen Jahresstunden in dem Prozentausmaß, das der Teilbeschäftigung entspricht, wobei §50 Abs.6 des Landeslehrer-Dienstrechtsgesetzes1984 sinngemäß anzuwenden ist,
 - l) abweichend von §35 Abs.1 Z2 VBG sich die Zuständigkeit für die Auswahl der Mitarbeitervorsorgekasse nach §3 richtet.
 (3) Bei der Besetzung von Leiterstellen ist das in den §§26 und 26a des Landeslehrer-Dienstrechtsgesetzes1984 vorgesehene Auswahl- und Besetzungsverfahren auf Landesvertragslehrer mit der Maßgabe anzuwenden, dass Bewerbungen von Landesvertragslehrern, die die Ernennungserfordernisse für die betreffende Stelle erfüllen, zulässig sind. An die Stelle des Reihungskriteriums “Leistungsfeststellung” tritt für Landesvertragslehrer die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
+(4) Auf den Schutz der Sicherheit, des Lebens und der Gesundheit der Landesvertragslehrer ist der 10. Abschnitt des Landeslehrer-Dienstrechtsgesetzes1984 mit Ausnahme von §113d Abs.5 und §113e Abs.6 anzuwenden.
+(5) (Verfassungsbestimmung) Hinsichtlich der Weisungsfreiheit der Sicherheitsvertrauenspersonen bei der Ausübung ihrer Aufgaben ist §113d Abs.5 und hinsichtlich der Weisungsfreiheit der Sicherheitsfachkräfte bei der Anwendung ihrer Fachkunde ist §113e Abs.6 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40018215","since":"2001-09-01","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 §2a. (1) Für Vertragslehrer des Entlohnungsschemas II L an allgemein bildenden Pflichtschulen sind bei Anwendung der §§44 und 44a des Vertragsbedienstetengesetzes1948 der dreiundzwanzigste Teil der Jahresnorm gemäß §43 Abs.1 des Landeslehrerdienstrechtsgesetzes1984 einer Jahreswochenstunde gleichzuhalten.
 (2) Vertragslehrern des Entlohnungsschemas II L an allgemein bildenden Pflichtschulen gebührt für jede gemäß §50 Abs.4 LDG gehaltene Unterrichtsstunde 1,92vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40061828","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+
+§2b. Landesvertragslehrern mit Ausnahme der Landesvertragslehrer, die in das Entlohnungsschema II L eingereiht sind, die
+- 1. für einen längstens zweimonatigen Zeitraum Schulleiter vertreten, oder die
+- 2. an Berufsschulen für einen längstens zweimonatigen Zeitraum Direktor-Stellvertreter vertreten,
+gebührt für jeden Tag der Vertretung eine Vergütung in Höhe von einem Dreißigstel der Dienstzulage gemäß §106 Abs.2 Z9 des Landeslehrer-Dienstrechtsgesetzes mit der Maßgabe, dass an die Stelle der jeweiligen Gehaltsstufe die entsprechende Entlohnungsstufe tritt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12095278","since":"1966-09-01"} -->
