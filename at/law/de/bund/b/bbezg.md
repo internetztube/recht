@@ -219,13 +219,16 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 - 2. hinsichtlich der übrigen Organe mit Ausnahme des Bundeskanzlers und deren Hinterbliebenen der Bundeskanzler, hinsichtlich des Bundeskanzlers und dessen Hinterbliebenen der Vizekanzler.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40042209","since":"2003-07-12","amended_by":"BGBl. I Nr. 38/2003"} -->
+<!-- {"label":"§ 21","id":"NOR40060213","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt mit 1. August 1997 in Kraft.
 (2) Die §§ 12 Abs. 1 und 13 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2000 treten mit 1. Oktober 2000 in Kraft.
 (3) Der Titel in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2001 tritt mit 1. August 1997 in Kraft. § 2 Abs. 1 und § 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2001 treten mit 1. Jänner 2002 in Kraft.
 (4) § 3 Abs. 3 und § 6 Abs. 1, 1a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2003 treten mit 1. Juli 2003 in Kraft.
+(5) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten in Kraft:
+- 1. § 13 Abs. 1 und § 22 samt Überschrift mit 1. Dezember 2004,
+- 2. § 12 Abs. 1a und 2, § 13 Abs. 3 und § 14a mit 1. Jänner 2005.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40060214","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
