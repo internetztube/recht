@@ -43,7 +43,7 @@ zuerkannt werden.
 - 2. gleichgestellte Ausländer und Staatenlose (§ 4).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12128345","since":"1999-03-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40010129","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
 **Österreichische Staatsbürger**
 § 3. (1) Folgende österreichische Staatsbürger können Förderungen erhalten:
@@ -56,11 +56,15 @@ zuerkannt werden.
 - 7. ordentliche Studierende an mit dem Öffentlichkeitsrecht ausgestatteten Konservatorien, wenn sie die durch Verordnung des Bundesministers für Unterricht und Kunst bezeichneten Hauptstudiengänge besuchen (§ 5 Abs. 2),
 - 8. Studierende an medizinisch-technischen Akademien und an Hebammenakademien,
 - 9. Studierende von Fachhochschul-Studiengängen.
-(2) Den im Abs. 1 genannten, mit Öffentlichkeitsrecht ausgestatteten Schulen sind Privatschulen gleichgestellt,
+(2) Den im Abs. 1 genannten österreichischen Bildungseinrichtungen sind gleichgestellt:
+- 1. in Österreich gelegene Bildungseinrichtungen, die nach den Bestimmungen des Universitäts-Akkreditierungsgesetzes – UniAkkG, BGBl. I Nr. 168/1999, als Privatuniversitäten akkreditiert sind,
+(Anm.: Z 2 tritt mit 1.9.2001 in Kraft)
+(3) Der Bundesminister für Bildung, Wissenschaft und Kultur hat durch Verordnung zu bestimmen, für welche Studiengänge an Privatuniversitäten und an Fachhochschulen und Universitäten in Südtirol Förderungen nach diesem Bundesgesetz gewährt werden können. Voraussetzung hiefür ist jedenfalls, dass diese Studiengänge zu einem akademischen Grad führen, welcher nach internationalem Standard für mindestens dreijährige Vollzeitstudien verliehen wird. Die Verordnung hat insbesondere die Anspruchsdauer auf Studienbeihilfe unter Berücksichtigung der vorgesehenen Studiendauer, den Nachweis des günstigen Studienerfolges unter Berücksichtigung der Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern und die Voraussetzungen für das Erlöschen des Anspruches festzulegen.
+(4) Den im Abs. 1 genannten, mit Öffentlichkeitsrecht ausgestatteten Schulen sind Privatschulen gleichgestellt,
 - 1. die erstmals um das Öffentlichkeitsrecht angesucht haben oder
 - 2. denen im vorangegangenen Schuljahr das Öffentlichkeitsrecht verliehen (und nicht entzogen) worden ist, wenn sie für das laufende Schuljahr um die neuerliche Verleihung angesucht haben.
-(3) Unter Akademien werden im folgenden die im Abs. 1 Z 4, 5 und 6 genannten Einrichtungen verstanden.
-(4) Voraussetzung für den Anspruch auf Studienbeihilfe für die in Abs. 1 genannten Studierenden ist die Inskription, soweit eine solche in den Studien- und Ausbildungsvorschriften vorgesehen ist. Semester, für die eine Inskription oder grundsätzlich im vollen Umfang die Zulassung zum Studien- und Prüfungsbetrieb besteht, sind für die Anspruchsdauer (§ 18) des Studiums zu berücksichtigen.
+(5) Unter Akademien werden im folgenden die im Abs. 1 Z 4, 5 und 6 genannten Einrichtungen verstanden.
+(6) Voraussetzung für den Anspruch auf Studienbeihilfe für die in Abs. 1 genannten Studierenden ist die Inskription, soweit eine solche in den Studien- und Ausbildungsvorschriften vorgesehen ist. Semester, für die eine Inskription oder grundsätzlich im vollen Umfang die Zulassung zum Studien- und Prüfungsbetrieb besteht, sind für die Anspruchsdauer (§ 18) des Studiums zu berücksichtigen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12128346","since":"1999-09-01","amended_by":"BGBl. I Nr. 23/1999"} -->
@@ -186,13 +190,20 @@ Sonderfälle der Einkommensbewertung
 (2) Bei kombinationspflichtigen Studienrichtungen ist für den Bezug von Studienbeihilfe der günstige Studienerfolg aus jeder der beiden kombinierten Studienrichtungen nachzuweisen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12128347","since":"1999-03-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 15","id":"NOR40010133","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
 Vorstudien
 § 15. (1) Vorstudien sind für die Anspruchsdauer des Studiums insoweit zu berücksichtigen, als dem Studierenden Studienzeiten angerechnet oder Prüfungen anerkannt wurden. Bescheide über die Anrechnung von Vorstudienzeiten und Prüfungen sind für die Studienbeihilfenbehörde bindend. Wurden ausschließlich Prüfungen oder Lehrveranstaltungen anerkannt, so hat die Studienbeihilfenbehörde über die Berücksichtigung der Vorstudienzeiten für die Anspruchsdauer des nunmehr betriebenen Studiums zu entscheiden. Dazu ist die Zahl der Semesterstunden der anerkannten Lehrveranstaltungen und Prüfungen den insgesamt im Studienplan vorgesehenen Lehrveranstaltungen und Prüfungen gegenüberzustellen.
 (2) Anspruch auf Studienbeihilfe besteht trotz Absolvierung eines Kurzstudiums an einer Universität oder Kunsthochschule oder eines Hauptstudienganges eines Konservatoriums, wenn diese Vorstudienzeit zur Gänze für die Anspruchsdauer eines Diplomstudiums berücksichtigt wird.
-(3) Anspruch auf Studienbeihilfe für ein Doktoratsstudium besteht trotz Absolvierung eines Diplomstudiums oder eines Fachhochschul-Studienganges, wenn der Studierende das Doktoratsstudium spätestens zwölf Monate nach Abschluss des Diplomstudiums oder des Fachhochschul-Studienganges aufgenommen hat. Kein Anspruch besteht für das Doktoratsstudium, wenn die vorgesehene Studienzeit zur Absolvierung des zweiten und dritten Studienabschnittes des Diplomstudiums um mehr als zwei Semester überschritten wurde.
-(4) Wenn für den zweiten oder dritten Studienabschnitt eines Vorstudiums Studienbeihilfe bezogen wurde, besteht außer in den Fällen des § 17 Abs. 2 und 3 kein Anspruch auf Studienbeihilfe.
+(3) Anspruch auf Studienbeihilfe für ein Magisterstudium besteht trotz Absolvierung eines Bakkalaureatsstudiums, wenn der Studierende
+- 1. das Magisterstudium spätestens 18 Monate nach Abschluss des Bakkalaureatsstudiums aufgenommen hat,
+- 2. die vorgesehene Studienzeit zur Absolvierung des Bakkalaureatsstudiums um nicht mehr als zwei Semester überschritten hat und
+- 3. zwischen Abschluss des Bakkalaureatsstudiums und Aufnahme des Magisterstudiums kein anderes Studium betrieben hat.
+(4) Anspruch auf Studienbeihilfe für ein Doktoratsstudium besteht trotz Absolvierung eines Diplomstudiums oder eines Bakkalaureatsstudiums und eines an ein Bakkalaureatsstudium anschließendes Magisterstudium oder eines Fachhochschul-Studienganges, wenn der Studierende
+- 1. das Doktoratsstudium spätestens zwölf Monate nach Abschluss des vorangegangenen Studiums aufgenommen hat,
+- 2. die vorgesehene Studienzeit zur Absolvierung des zweiten und dritten Studienabschnittes des Diplomstudiums oder des Bakkalaureatsstudiums oder des daran anschließenden Magisterstudiums oder des Fachhochschul-Studienganges um nicht mehr als zwei Semester überschritten hat und
+- 3. nach Abschluss des vorangegangenen Studiums gemäß Z 2 und vor Aufnahme des Doktoratsstudiums kein anderes Studium betrieben hat.
+(5) Wenn für den zweiten oder dritten Studienabschnitt eines Vorstudiums Studienbeihilfe bezogen wurde, besteht außer in den Fällen des § 17 Abs. 2 und 3 kein Anspruch auf Studienbeihilfe.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12126252","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -750,21 +761,21 @@ Studierende haben
 - 4. dem Antrag die erforderlichen Nachweise beizuschließen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12128373","since":"1999-09-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 56","id":"NOR40010164","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
 **Zuerkennung**
 § 56. (1) Die Höhe der Beihilfen für ein Auslandsstudium beträgt bis zu 8 000 S monatlich. Die Höhe der Beihilfe ist für die einzelnen Staaten vom Bundesminister für Wissenschaft und Verkehr durch Verordnung festzusetzen. Dabei ist auf die durchschnittlichen Mehrkosten Bedacht zu nehmen, die sich aus der Lebensführung und dem Studium im Ausland ergeben.
 (2) Beihilfe für ein Auslandsstudium ist für höchstens insgesamt 20 Monate zu gewähren.
 (3) Die Beihilfe für ein Auslandsstudium wird monatlich ausbezahlt, sobald die Inskriptionsbestätigung für das Auslandsstudium vorgelegt wurde. Dient das Auslandsstudium zur Anfertigung einer Diplomarbeit oder Dissertation, kann an die Stelle der Inskriptionsbestätigung auch eine Bestätigung der ausländischen Forschungseinrichtung treten.
-(4) Innerhalb der nächsten nach Abschluss des Auslandsstudiums beginnenden Antragsfrist ist der Studienbeihilfenbehörde ein Studienerfolgsnachweis über die im Ausland betriebenen Studien vorzulegen. Dieser Nachweis wird erbracht durch Bestätigungen der zuständigen akademischen Behörde über erfolgreich absolvierte Prüfungen und Lehrveranstaltungen oder über erfolgreich durchgeführte Arbeiten im Zusammenhang mit der Anfertigung einer Diplomarbeit oder Dissertation. Das Ausmaß der über Lehrveranstaltungen abgelegten Prüfungen hat bei Auslandsstudien von höchstens fünf Monaten mindestens sechs Semesterstunden zu betragen, für Auslandsstudien von mehr als fünf, aber nicht mehr als zehn Monaten mindestens zwölf Semesterstunden, für Auslandsstudien von mehr als zehn, aber nicht mehr als fünfzehn Monaten 18 Semesterstunden, ansonsten 24 Semesterstunden. Wird dieser Studiennachweis nicht erbracht, ist die Beihilfe für ein Auslandsstudium zurückzuzahlen.
+(4) Innerhalb der nächsten nach Abschluss des Auslandsstudiums beginnenden Antragsfrist ist der Studienbeihilfenbehörde ein Studienerfolgsnachweis über die im Ausland betriebenen Studien vorzulegen. Dieser Nachweis wird erbracht durch Bestätigungen der zuständigen akademischen Behörde über erfolgreich absolvierte Prüfungen und Lehrveranstaltungen oder über erfolgreich durchgeführte Arbeiten im Zusammenhang mit der Anfertigung einer Diplomarbeit oder Dissertation. Das Ausmaß der über Lehrveranstaltungen abgelegten Prüfungen hat bei Auslandsstudien von höchstens fünf Monaten mindestens sechs Semesterstunden zu betragen, für Auslandsstudien von mehr als fünf, aber nicht mehr als zehn Monaten mindestens zwölf Semesterstunden, für Auslandsstudien von mehr als zehn, aber nicht mehr als fünfzehn Monaten 18 Semesterstunden, ansonsten 24 Semesterstunden. Wird dieser Studiennachweis nicht erbracht, ist die Beihilfe für ein Auslandsstudium zurückzuzahlen. Sofern im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System - ECTS, 87/327/EWG, Amtsblatt Nr. L 166 vom 5. Juni 1987, CELEX-Nr. 387D0327) den im Ausland absolvierten Studien ECTS-Anrechnungspunkte zugeteilt sind, kann der Studienerfolgsnachweis auch dadurch erbracht werden, dass für jeden Monat des Auslandsstudiums mindestens drei ECTS-Anrechnungspunkte nachgewiesen werden.
 (5) Der Anspruch auf Beihilfe für ein Auslandsstudium erlischt mit Ende des Monats, mit dem das Auslandsstudium abgebrochen wurde. Im übrigen sind die Bestimmungen der §§ 50 und 51 anzuwenden.
 (6) Semester eines Auslandsstudiums, für die Studienbeihilfe oder eine Beihilfe für ein Auslandsstudium gewährt wurde, sind in die Anspruchsdauer auf Studienbeihilfe einzurechnen.
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR12128374","since":"1999-09-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 56a","id":"NOR40010166","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
 Beihilfe für ein Auslandsstudium an Akademien und Fachhochschulen
-§ 56a. (1) Zur Unterstützung der Auslandsstudien von Studierenden an Pädagogischen Akademien, Berufspädagogischen Akademien, Akademien für Sozialarbeit, land- und forstwirtschaftlichen berufspädagogischen Akademien, von Fachhochschul-Studiengängen und an medizinisch-technischen Akademien und Hebammenakademien, die Studienbeihilfe beziehen, besteht Anspruch auf Beihilfen für Auslandsstudien.
+§ 56a. (1) Zur Unterstützung der Auslandsstudien von Studierenden an Pädagogischen Akademien, Berufspädagogischen Akademien, Akademien für Sozialarbeit, Land- und forstwirtschaftlichen berufspädagogischen Akademien, von Fachhochschul-Studiengängen und an medizinisch-technischen Akademien und Hebammenakademien, die Studienbeihilfe beziehen, besteht Anspruch auf Beihilfen für Auslandsstudien in der Dauer von höchstens insgesamt zwölf Monaten.
 (2) Voraussetzung ist
 - 1. die Absolvierung von mindestens zwei Semestern (einem Ausbildungsjahr) an der Akademie oder des Fachhochschul-Studienganges,
 - 2. eine Dauer des Auslandsstudiums von mindestens einem Monat,
@@ -774,17 +785,17 @@ Beihilfe für ein Auslandsstudium an Akademien und Fachhochschulen
 (5) Im übrigen sind die Bestimmungen der §§ 55 und 56 anzuwenden.
 
 ## § 56b
-<!-- {"label":"§ 56b","id":"NOR12128375","since":"1999-09-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 56b","id":"NOR40010167","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
-Reisekostenzuschüsse
-§ 56b. (1) Reisekostenzuschüsse dienen zur Unterstützung der notwendigen Reisekosten von Studierenden, denen eine Beihilfe für ein Auslandsstudium zuerkannt wurde.
+**Reisekostenzuschüsse**
+§ 56b. (1) Reisekostenzuschüsse dienen zur Unterstützung der notwendigen Reisekosten von Studienbeihilfenbeziehern, die ein Auslandsstudium betreiben.
 (2) Reisekostenzuschüsse werden vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
 
 ## § 56c
-<!-- {"label":"§ 56c","id":"NOR12128376","since":"1999-09-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 56c","id":"NOR40010168","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
-Sprachstipendien
-§ 56c. (1) Sprachstipendien dienen zur Unterstützung von Studierenden, denen eine Beihilfe für ein Auslandsstudium zuerkannt wurde und die zur Vorbereitung auf das Auslandsstudium einen Sprachkurs absolvieren.
+**Sprachstipendien**
+§ 56c. (1) Sprachstipendien dienen zur Unterstützung von Studienbeihilfenbeziehern, die ein Auslandsstudium betreiben und zur Vorbereitung auf das Auslandsstudium einen Sprachkurs absolvieren.
 (2) Sprachstipendien werden vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
 
 ## § 57
@@ -804,17 +815,17 @@ Zuweisung der Förderungsmittel
 (2) Der Bundesminister für Wissenschaft und Verkehr hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Fakultäten, Universitäten der Künste, Theologischen Lehranstalten und Fachhochschul-Studiengänge nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen. Bei im Aufbau befindlichen Ausbildungen ist die voraussichtliche Zahl von Absolventen zu berücksichtigen. Der Betrag darf je Zuweisung 10 000 S nicht unterschreiten.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12128379","since":"1999-09-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 59","id":"NOR40010170","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
 Ausschreibung
-§ 59. (1) Leistungsstipendien sind für jedes Studienjahr auszuschreiben
-- 1. an Universitäten durch das Fakultätskollegium (Universitätskollegium),
-- 2. an Universitäten der Künste durch das Gesamtkollegium (Akademiekollegium) bzw. das Universitätskollegium,
-- 3. an Theologischen Lehranstalten durch den Leiter der Lehranstalt,
-- 4. an Fachhochschul-Studiengängen durch den Leiter.
+§ 59. (1) Leistungsstipendien sind für jedes Studienjahr auszuschreiben:
+- 1. an Universitäten durch den Studiendekan,
+- 2. an Universitäten der Künste durch das oberste Kollegialorgan; an Universitäten der Künste, die nach dem KUOG eingerichtet sind, durch den Studiendekan,
+- 3. an Theologischen Lehranstalten durch den Leiter und
+- 4. an Fachhochschul-Studiengängen durch den Studiengangsleiter.
 (2) In der Ausschreibung sind die Bewerbungsfristen, die zu erbringenden Studiennachweise und die Kriterien für die Auswahl der Stipendiaten genau anzuführen.
 (3) An Universitäten und Universitäten der Künste erfolgt die Ausschreibung im selbständigen Wirkungsbereich.
-(4) Die Ausschreibung ist dem Bundesministerium für Wissenschaft und Verkehr zu übermitteln.
+(4) Die Ausschreibung ist dem Bundesministerium für Bildung, Wissenschaft und Kultur zu übermitteln.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12128380","since":"1999-09-01","amended_by":"BGBl. I Nr. 23/1999"} -->
@@ -865,10 +876,13 @@ Zuweisung der Förderungsmittel
 (2) Der Bundesminister für Wissenschaft und Forschung hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Fakultäten, Kunsthochschulen und Theologischen Lehranstalten nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12124026","since":"1992-09-01"} -->
+<!-- {"label":"§ 65","id":"NOR40010174","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
 Ausschreibung
-§ 65. (1) Die Förderungsstipendien sind im selbständigen Wirkungsbereich durch das oberste Kollegialorgan, wenn aber die Universität in Fakultäten gegliedert ist, durch das Fakultätskollegium auszuschreiben. An Theologischen Lehranstalten sind die Förderungsstipendien durch den Leiter der Lehranstalt auszuschreiben.
+§ 65. (1) Förderungsstipendien sind auszuschreiben
+- 1. an Universitäten durch den Studiendekan,
+- 2. an Universitäten der Künste durch das oberste Kollegialorgan; an Universitäten der Künste, die nach dem KUOG eingerichtet sind, durch den Studiendekan,
+- 3. an Theologischen Lehranstalten durch den Leiter.
 (2) In der Ausschreibung sind die Studienleistungen, die mindestens erbracht werden müssen, und zumindest ein Termin pro Semester, bis zu dem Bewerbungen um ein Förderungsstipendium abgegeben werden können, anzuführen.
 
 ## § 66
@@ -882,11 +896,14 @@ Ausschreibung
 - 4. die Erfüllung der Ausschreibungsbedingungen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12126661","since":"1997-08-01","amended_by":"BGBl. I Nr. 98/1997"} -->
+<!-- {"label":"§ 67","id":"NOR40010175","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
 Zuerkennung
 § 67. (1) Ein Förderungsstipendium darf für ein Studienjahr 10 000 S nicht unterschreiten und 50 000 S nicht überschreiten. Die Zuerkennung der Förderungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung. Auf die Zuerkennung besteht kein Rechtsanspruch.
-(2) An Universitäten und Kunsthochschulen erfolgt die Zuerkennung im selbständigen Wirkungsbereich durch das oberste akademische Kollegialorgan, an in Fakultäten gegliederten Universitäten durch das Fakultätskollegium, an Universitäten, die nach dem UOG 1993 eingerichtet sind, durch den Studiendekan, an Theologischen Lehranstalten durch den Leiter der Lehranstalt nach Anhörung der an der Lehranstalt bestehenden Vertretung der Studierenden.
+(2) Die Zuerkennung der Förderungsstipendien erfolgt
+- 1. an Universitäten durch den Studiendekan,
+- 2. an Universitäten der Künste durch das oberste Kollegialorgan; an Universitäten der Künste, die nach dem KUOG eingerichtet sind, durch den Studiendekan,
+- 3. an Theologischen Lehranstalten durch den Leiter.
 (3) Den Studierenden ist bei Zuerkennung des Förderungsstipendiums aufzutragen, nach Abschluß der geförderten Arbeit dem zuerkennenden Kollegialorgan einen Bericht über die widmungsgemäße Verwendung des Förderungsstipendiums vorzulegen. In der Ausschreibung (§ 65) kann vorgesehen werden, daß bis zu 25% des Förderungsstipendiums erst nach Vorlage des Berichts ausbezahlt werden.
 (4) Die Bewerber sind von der Entscheidung über ihre Bewerbung unverzüglich zu verständigen.
 
@@ -959,7 +976,7 @@ Strafbestimmungen
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12128393","since":"1999-09-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 75","id":"NOR40010181","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
 Übergangsbestimmungen
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
@@ -968,7 +985,7 @@ Strafbestimmungen
 (4) Studierende, die nach den Vorschriften des Studienförderungsgesetzes 1983 die erforderlichen Zeiten des Selbsterhaltes bereits nachgewiesen haben, sind als Selbsterhalter im Sinne dieses Bundesgesetzes anzusehen.
 (5) Ansprüche auf Studienförderungsmaßnahmen, die vor Inkrafttreten dieses Bundesgesetzes geltend gemacht wurden, sind nach den Bestimmungen des Studienförderungsgesetzes 1983 zu beurteilen.
 (6) Das Studienförderungsgesetz 1983 ist mit der Abkürzung StudFG 1983 zu zitieren.
-(7) Für die Beurteilung von Anträgen auf Beihilfen für ein Auslandsstudium ist abweichend von § 1 Abs. 4 die Rechtslage zum Zeitpunkt der Erledigung maßgeblich.
+(7) Für die Beurteilung von Anträgen auf Beihilfen für ein Auslandsstudium ist abweichend von § 1 Abs. 4 die Rechtslage zum Zeitpunkt des Beginns des geförderten Auslandsstudiums maßgeblich.
 (8) Auf Studierende, welche das Studium, für das sie Studienbeihilfe beantragen, vor dem Studienjahr 1996/97 aufgenommen haben, oder zur darauf vorbereitenden Studienberechtigungsprüfung vor Beginn des Studienjahres 1996/97 zugelassen worden sind, ist § 6 Z 4 in der bis 31. August 1996 geltenden Fassung weiterhin anzuwenden. Auf Studierende, welche die Voraussetzungen für die Zulassung zum Studium vor Beginn des Studienjahres 1996/97 erlangt haben, ist § 6 Z 4 in der bis 31. August 1996 geltenden Fassung weiterhin hinsichtlich eines Studiums anzuwenden, das im Wintersemester 1996/97 aufgenommen wurde.
 Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 als Voraussetzung für die Gewährung einer Studienbeihilfe, daß der Studierende das Studium, für das Studienbeihilfe beantragt wird, vor Vollendung des 35. Lebensjahres begonnen hat.
 (9) Studienwechsel vor dem Studienjahr 1996/97, die gemäß § 17 in der bis 31. August 1996 geltenden Fassung nicht den Verlust des Anspruches auf Studienbeihilfe bewirkt haben, bewirken auch nach Inkrafttreten dieses Bundesgesetzes keinen Verlust des Anspruches auf Studienbeihilfe.
@@ -985,6 +1002,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (18) Im Studienjahr 1999/2000 dürfen Leistungsstipendien auch Studienabsolventen zuerkannt werden, die ihr Studium vom 1. März 1999 bis zum 30. September 1999 abgeschlossen haben.
 (19) Für Studierende, die nach einem Diplomstudium ein Doktoratsstudium spätestens im Sommersemester 1999 aufgenommen haben, ist § 15 Abs. 3 in der bis 28. Februar 1998 geltenden Fassung anzuwenden.
 (20) (Anm.: tritt mit 13. 1. 1999 außer Kraft)
+(21) Die Funktionsperiode der für das Studienjahr 2000/01 bestellten Senate der Studienbeihilfenbehörde endet mit 31. August 2001.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12125541","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
@@ -1004,7 +1022,7 @@ Vollziehung
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40010183","since":"2000-08-09","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 78","id":"NOR40010184","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
