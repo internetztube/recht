@@ -44,7 +44,7 @@ language_status: "official"
 (2) Wenn die jährlichen Veranlagungserträge abzüglich der Zinsenerträge gemäß § 48 (Anlage 2 zu § 30, Formblatt B, Pos. A. I. abzüglich der Zinsenerträge gemäß § 48) bezogen auf das für die Berechnung des Mindestertrages maßgebliche Vermögen (Anlage 2 zu § 30, Formblatt A, Summe der Aktivposten I. - X. und XI. Z 2 lit. a abzüglich des Passivposten III. Z 1) einer Veranlagungs- und Risikogemeinschaft im zeit- und volumsgewichteten Durchschnitt der letzten 60 Monate nicht mindestens die Hälfte der durchschnittlichen monatlichen Sekundärmarktrendite der Bundesanleihen oder eines an seine Stelle tretenden Indexes der vorangegangenen 60 Monate abzüglich 0,75 Prozentpunkte erreichen, so ist der Fehlbetrag dem Vermögen dieser Veranlagungs- und Risikogemeinschaft aus den Eigenmitteln der Pensionskasse gutzuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12092146","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40026599","since":"2001-12-01","amended_by":"BGBl. I Nr. 9/2002"} -->
 
 **Betriebliche Pensionskassen**
 § 3. (1) Betriebliche Pensionskassen sind berechtigt, Pensionskassengeschäfte für Anwartschafts- und Leistungsberechtigte eines Arbeitgebers durchzuführen.
@@ -52,7 +52,7 @@ language_status: "official"
 (3) Mehrere Arbeitgeber, die zu einem Konzern nach § 15 Aktiengesetz oder nach § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung gehören, sind einem Arbeitgeber im Sinne des Abs. 1 gleichzuhalten.
 (4) Einem Konzern im Sinne des Abs. 3 sind auch gleichzuhalten:
 - 1. Der Bund samt
-  - a) jenen Gesellschaften, an denen eine nach dem 1. Jänner 1990 begründete unmittelbare mehrheitliche Kapitalbeteiligung des Bundes besteht, sowie
+  - a) jenen Gesellschaften, an denen eine nach dem 1. Jänner 1990 begründete unmittelbare oder mittelbare mehrheitliche Kapitalbeteiligung des Bundes besteht; im Falle einer mittelbaren mehrheitlichen Kapitalbeteiligung des Bundes an einer Gesellschaft gilt dies allerdings nur dann, wenn die mittelbare mehrheitliche Beteiligung des Bundes an der betroffenen Gesellschaft 100 vH beträgt; sowie
   - b) jenen Stiftungen, Anstalten und Fonds, die gemäß Art. 126b Abs. 1 B-VG der Kontrolle des Rechnungshofes unterliegen;
 - 2. die durch ein Bundesgesetz oder auf Grund eines Bundesgesetzes jeweils zur Vertretung der Interessen ihrer Mitglieder errichteten Körperschaften öffentlichen Rechtes.
 
