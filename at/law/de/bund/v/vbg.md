@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12109550","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 1","id":"NOR12111989","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
@@ -470,7 +470,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40019815","since":"1995-05-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40019816","since":"1996-05-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -1744,7 +1744,7 @@ Automationsunterstützte Datenverarbeitung
 (3) Die Abs. 1 und 2 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12110802","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 76","id":"NOR12111454","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 76. (1) Es treten in Kraft:
@@ -1777,6 +1777,15 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 - 2. die §§ 39, 42b bis 42g und 44d samt Überschriften, § 45 Abs. 3, § 47b samt Überschrift, § 49 Abs. 4 und 5 und § 73b samt Überschrift sowie die Aufhebung des § 38 Abs. 3 mit 1. Jänner 1996,
 - 3. § 24 Abs. 9, § 50 Abs. 1, § 53 Z 1 und § 75a samt Überschrift mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
 (11) Die §§ 39, 42b bis 42g und 44d samt Überschriften, § 45 Abs. 3, § 47b samt Überschrift, § 49 Abs. 4 und 5 und § 73b samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 sowie die Aufhebung des § 38 Abs. 3 treten mit Ablauf des 31. August 1997 außer Kraft. Für die Zeit ab 1. September 1997 treten die entsprechenden Bestimmungen in der bis zum Ablauf des 31. Dezember 1995 geltenden Fassung wieder in Kraft. Von diesen außer Kraft tretenden Bestimmungen sind jedoch § 39 Abs. 2 und 3 und § 47b auf Vertragslehrer, die gemäß § 42g in der ab 1. Jänner 1996 geltenden Fassung in das Entlohnungsschema I L eingereiht worden sind, über den 31. August 1997 hinaus so lange weiterhin anzuwenden, bis die in diesen Bestimmungen angeführte Gesamtverwendungsdauer unter - allfälliger Einrechnung nach § 42f in der ab 1. Jänner 1996 geltenden Fassung - abgelaufen ist.
+(13) In der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten in Kraft:
+  - 1. a) § 54a Abs. 1 in der Fassung des Art. 3 Z 3 lit. a,
+  - b) § 54a Abs. 2 in der Fassung des Art. 3 Z 4 lit. a
+des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Juni 1996,
+- 2. § 45 Abs. 2 letzter Satz mit 1. September 1996,
+- 3. § 54 Abs. 2 mit 1. Oktober 1996,
+  - 4. a) § 54a Abs. 1 in der Fassung des Art. 3 Z 3 lit. b,
+  - b) § 54a Abs. 2 in der Fassung des Art. 3 Z 4 lit. b
+des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12106652","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
