@@ -1527,11 +1527,11 @@ Verhandlungsprotokolle.
 Jede Partei kann zur Begründung ihrer Anträge auch auf die ihr auf Veranlassung des Gegners zugestellten Schriftstücke Bezug nehmen. Sie kann, wenn diese Schriftstücke in Verlust gerathen sind, und sich auch kein Exemplar derselben bei Gericht befindet, verlangen, dass ihr der Gegner gestatte, auf ihre Kosten von den in seinen Händen befindlichen bezüglichen Schriftstücken Abschriften zu nehmen.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR12020353","since":"1898-01-01"} -->
+<!-- {"label":"§ 219","id":"NOR12037255","since":"1993-12-30","amended_by":"BGBl. Nr. 940/1993"} -->
 
 §. 219.
 (1) Die Parteien können von sämmtlichen ihre Rechtssache betreffenden, bei Gericht befindlichen Acten (Processacten), mit Ausnahme der Entwürfe zu Urtheilen und Beschlüssen, der Protokolle über Berathungen und Abstimmungen des Gerichtes und solcher Schriftstücke, welche Disciplinarverfügungen enthalten, Einsicht nehmen und sich davon auf ihre Kosten Abschriften und Auszüge ertheilen lassen. Zum Zwecke der Vorbereitung ihrer Vorträge ist ihnen insbesondere auch in die Protokolle und Acten eines vorbereitenden Verfahrens Einsicht zu gewähren.
-(2) Mit Zustimmung beider Parteien können auch dritte Personen von den Processacten Einsicht nehmen und Abschriften erheben. Fehlt eine solche Zustimmung, so kann einem Dritten, insoweit er ein rechtliches Interesse glaubhaft macht, eine solche Einsicht- und Abschriftnahme vom Vorsteher des Gerichtes gestattet werden.
+(2) Mit Zustimmung beider Parteien können auch dritte Personen von den Processacten Einsicht nehmen und Abschriften erheben. Fehlt eine solche Zustimmung, so kann einem Dritten, insoweit er ein rechtliches Interesse glaubhaft macht, eine solche Einsicht- und Abschriftnahme gestattet werden.
 (3) Die von einer Partei dem Gerichte übergebenen Schriftstücke sind dieser Partei auf ihr Begehren wieder auszufolgen, wenn der Zweck der Aufbewahrung entfallen ist.
 
 ## § 220
