@@ -62,12 +62,6 @@ Inhaber von Firmen und andere vertretungsberechtigte Personen, deren Namens- ode
 **§ 8.**
 Wo die Bezeichnung „kaiserlich königlich privilegiert“ (k. k. priv.) im Wortlaute von Firmen vorkommt, entfallen diese Worte mit dem Tage der Kundmachung dieser Vollzugsanweisung.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR12000681","since":"1919-04-20"} -->
-
-§ 9.
-(Anm.: Gegenstandslos.)
-
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12000683","since":"1919-04-20"} -->
 
