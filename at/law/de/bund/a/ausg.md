@@ -1034,7 +1034,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12108768","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 90","id":"NOR12108834","since":"1994-05-21","amended_by":"BGBl. Nr. 389/1994"} -->
 
 **Inkrafttreten**
 § 90. (1) (Verfassungsbestimmung) § 7 Abs. 6, § 18 Abs. 3 und § 34 Abs. 1 treten mit 1. September 1991 in Kraft.
@@ -1046,7 +1046,8 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 5. § 9 Abs. 1, § 23 Abs. 3, § 24 Z 1, § 26 Abs. 3, § 41 Abs. 1, § 42 Abs. 2 und 3, § 44 Abs. 1 und 4, § 48 samt Überschrift, § 49 Abs. 1, 2 und 5, § 51 Abs. 1, § 56 Abs. 1 und 6, § 57 Abs. 3, § 64 Z 4, § 73 Abs. 1, § 79 Abs. 3 und § 86 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993,
 - 6. § 3 Z 14 in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993,
 - 7. § 3 Z 14 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 mit 1. Jänner 1994,
-- 8. Die §§ 3 Z 4, 4 Abs. 3 und 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 mit 1. Juli 1994.
+- 8. Die §§ 3 Z 4, 4 Abs. 3 und 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 mit 1. Juli 1994,
+- 9. § 1, § 5 Abs. 2 und § 22 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 389/1994 mit 1. Jänner 1994.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem Tag seiner Kundmachung erlassen werden. Sie dürfen jedoch frühestens mit dem 1. Jänner 1990 in Kraft gesetzt werden.
 (4) Abweichend vom Abs. 2
 - 1. sind Aufnahmen als Ersatzkräfte gemäß § 24 Z 1 in der ab 1. September 1991 geltenden Fassung bereits ab 1. Juli 1991 zulässig,
