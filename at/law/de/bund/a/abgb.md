@@ -1,0 +1,5838 @@
+---
+title: "Allgemeines bürgerliches Gesetzbuch"
+short: "ABGB"
+type: "bundesgesetze"
+first_published: "JGS Nr. 946/1811"
+source_id: "10001622"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Allgemeines bürgerliches Gesetzbuch
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12017691","since":"1812-01-01"} -->
+
+**Einleitung.**
+**Von den bürgerlichen Gesetzen überhaupt.**
+**Begriff des bürgerlichen Rechtes.**
+§ 1. Der Inbegriff der Gesetze, wodurch die Privat-Rechte und Pflichten der Einwohner des Staates unter sich bestimmt werden, macht das bürgerliche Recht in demselben aus.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12017692","since":"1812-01-01"} -->
+
+§ 2. Sobald ein Gesetz gehörig kund gemacht worden ist, kann sich niemand damit entschuldigen, daß ihm dasselbe nicht bekannt geworden sey.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12017693","since":"1812-01-01"} -->
+
+**Anfang der Wirksamkeit der Gesetze.**
+§ 3. Die Wirksamkeit eines Gesetzes und die daraus entspringenden rechtlichen Folgen nehmen gleich nach der Kundmachung ihren Anfang; es wäre denn, daß in dem kund gemachten Gesetze selbst der Zeitpunct seiner Wirksamkeit weiter hinaus bestimmt würde.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12017695","since":"1812-01-01"} -->
+
+§ 5. Gesetze wirken nicht zurück; sie haben daher auf vorhergegangene Handlungen und auf vorher erworbene Rechte keinen Einfluß.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12017696","since":"1812-01-01"} -->
+
+**Auslegung.**
+§ 6. Einem Gesetze darf in der Anwendung kein anderer Verstand beygelegt werden, als welcher aus der eigenthümlichen Bedeutung der Worte in ihrem Zusammenhange und aus der klaren Absicht des Gesetzgebers hervorleuchtet.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12017697","since":"1812-01-01"} -->
+
+§ 7. Läßt sich ein Rechtsfall weder aus den Worten, noch aus dem natürlichen Sinne eines Gesetzes entscheiden, so muß auf ähnliche, in den Gesetzen bestimmt entschiedene Fälle, und auf die Gründe anderer damit verwandten Gesetze Rücksicht genommen werden. Bleibt der Rechtsfall noch zweifelhaft; so muß solcher mit Hinsicht auf die sorgfältig gesammelten und reiflich erwogenen Umstände nach den natürlichen Rechtsgrundsätzen entschieden werden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12017698","since":"1812-01-01"} -->
+
+§ 8. Nur dem Gesetzgeber steht die Macht zu, ein Gesetz auf eine allgemein verbindliche Art zu erklären. Eine solche Erklärung muß auf alle noch zu entscheidende Rechtsfälle angewendet werden, dafern der Gesetzgeber nicht hinzufügt, daß seine Erklärung bey Entscheidung solcher Rechtsfälle, welche die vor der Erklärung unternommenen Handlungen und angesprochenen Rechte zum Gegenstande haben, nicht bezogen werden solle.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12017699","since":"1812-01-01"} -->
+
+**Dauer des Gesetzes.**
+§ 9. Gesetze behalten so lange ihre Kraft, bis sie von dem Gesetzgeber abgeändert oder ausdrücklich aufgehoben werden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12017700","since":"1812-01-01"} -->
+
+**Andere Arten der Vorschriften, als:**
+**a) Gewohnheiten.**
+§ 10. Auf Gewohnheiten kann nur in den Fällen, in welchen sich ein Gesetz darauf beruft, Rücksicht genommen werden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12017701","since":"1812-01-01"} -->
+
+**b) Provinzial-Statuten.**
+§ 11. Nur jene Statuten einzelner Provinzen und Landesbezirke haben Gesetzeskraft, welche nach der Kundmachung dieses Gesetzbuches von dem Landesfürsten ausdrücklich bestätigt werden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12017702","since":"1812-01-01"} -->
+
+**c) Richterliche Aussprüche.**
+§ 12. Die in einzelnen Fällen ergangenen Verfügungen und die von Richterstühlen in besonderen Rechtsstreitigkeiten gefällten Urtheile haben nie die Kraft eines Gesetzes, sie können auf andere Fälle oder auf andere Personen nicht ausgedehnet werden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12017703","since":"1812-01-01"} -->
+
+**d) Privilegien.**
+§ 13. Die einzelnen Personen oder auch ganzen Körpern verliehenen Privilegien und Befreyungen sind, in so fern hierüber die politischen Verordnungen keine besondere Bestimmung enthalten, gleich den übrigen Rechten zu beurtheilen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12017704","since":"1812-01-01"} -->
+
+**Haupteintheilung des bürgerlichen Rechtes.**
+§ 14. Die in dem bürgerlichen Gesetzbuche enthaltenen Vorschriften haben das Personen-Recht, das Sachenrecht und die denselben gemeinschaftlich zukommenden Bestimmungen zum Gegenstande.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12017705","since":"1812-01-01"} -->
+
+**Erster Theil.**
+**Von dem Personen-Rechte.**
+**Erstes Hauptstück.**
+**Von den Rechten, welche sich auf persönliche Eigenschaften und Verhältnisse beziehen.**
+**Personen-Rechte.**
+§ 15. Die Personen-Rechte beziehen sich theils auf persönliche Eigenschaften und Verhältnisse; theils gründen sie sich in dem Familien-Verhältnisse.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12017706","since":"1812-01-01"} -->
+
+**I. Aus dem Charakter der Persönlichkeit.**
+**Angeborne Rechte.**
+§ 16. Jeder Mensch hat angeborne, schon durch die Vernunft einleuchtende Rechte, und ist daher als eine Person zu betrachten. Sclaverey oder Leibeigenschaft, und die Ausübung einer darauf sich beziehenden Macht, wird in diesen Ländern nicht gestattet.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12017707","since":"1812-01-01"} -->
+
+**Rechtliche Vermuthung derselben.**
+§ 17. Was den angebornen natürlichen Rechten angemessen ist, dieses wird so lange als bestehend angenommen, als die gesetzmäßige Beschränkung dieser Rechte nicht bewiesen wird.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12017708","since":"1812-01-01"} -->
+
+**Erwerbliche Rechte.**
+§ 18. Jedermann ist unter den von den Gesetzen vorgeschriebenen Bedingungen fähig, Rechte zu erwerben.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12017709","since":"1812-01-01"} -->
+
+**Verfolgung der Rechte.**
+§ 19. Jedem, der sich in seinem Rechte gekränkt zu seyn erachtet, steht es frey, seine Beschwerde vor der durch die Gesetze bestimmten Behörde anzubringen. Wer sich aber mit Hintansetzung derselben der eigenmächtigen Hülfe bedienet, oder, wer die Gränzen der Nothwehre überschreitet, ist dafür verantwortlich.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12017710","since":"1812-01-01"} -->
+
+§ 20. Auch solche Rechtsgeschäfte, die das Oberhaupt des Staates betreffen, aber auf dessen Privat-Eigenthum, oder auf die in dem bürgerlichen Rechte gegründeten Erwerbungsarten sich beziehen, sind von den Gerichtsbehörden nach den Gesetzen zu beurtheilen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12017712","since":"1812-01-01"} -->
+
+§ 22. Selbst ungeborne Kinder haben von dem Zeitpuncte ihrer Empfängniß an, einen Anspruch auf den Schutz der Gesetze. In so weit es um ihre und nicht um die Rechte eines Dritten zu thun ist, werden sie als Geborne angesehen; ein todtgebornes Kind aber wird in Rücksicht auf die ihm für den Lebensfall vorbehaltenen Rechte so betrachtet, als wäre es nie empfangen worden.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12017713","since":"1812-01-01"} -->
+
+§ 23. In zweifelhaftem Falle, ob ein Kind lebendig oder todt geboren worden sey, wird das Erstere vermuthet. Wer das Gegentheil behauptet, muß es beweisen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12017716","since":"1812-01-01"} -->
+
+**IV. Aus dem Verhältnisse einer moralischen Person.**
+§ 26. Die Rechte der Mitglieder einer erlaubten Gesellschaft unter sich werden durch den Vertrag oder Zweck und die besondern für dieselben bestehenden Vorschriften bestimmt. Im Verhältnisse gegen Andere genießen erlaubte Gesellschaften in der Regel gleiche Rechte mit den einzelnen Personen. Unerlaubte Gesellschaften haben als solche keine Rechte, weder gegen die Mitglieder, noch gegen Andere, und sie sind unfähig, Rechte zu erwerben. Unerlaubte Gesellschaften sind aber diejenigen, welche durch die politischen Gesetze ins besondere verbothen werden, oder offenbar der Sicherheit, öffentlichen Ordnung oder den guten Sitten widerstreiten.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12017717","since":"1812-01-01"} -->
+
+§ 27. In wie fern Gemeinden in Rücksicht ihrer Rechte unter einer besonderen Vorsorge der öffentlichen Verwaltung stehen, ist in den politischen Gesetzen enthalten.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12017718","since":"1812-01-01"} -->
+
+**V. Aus dem Verhältnisse eines Staatsbürgers.**
+§ 28. Den vollen Genuß der bürgerlichen Rechte erwirbt man durch die Staatsbürgerschaft. Die Staatsbürgerschaft in diesen Erbstaaten ist Kindern eines Oesterreichischen Staatsbürgers durch die Geburt eigen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12017720","since":"1812-01-01"} -->
+
+§ 30. Auch ohne Antretung eines Gewerbes oder Handwerkes, und vor verlaufenen zehn Jahren, kann die Einbürgerung bey den politischen Behörden angesucht, und von denselben, nachdem das Vermögen, die Erwerbfähigkeit und das sittliche Betragen des Ansuchenden beschaffen sind, verliehen werden.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12017721","since":"1812-01-01"} -->
+
+§ 31. Durch die bloße Inhabung oder zeitliche Benützung eines Landgutes, Hauses oder Grundstückes; durch die Anlegung eines Handels, einer Fabrik, oder die Theilnahme an einem von beyden, ohne persönliche Ansässigkeit in einem Lande dieser Staaten, wird die Oesterreichische Staatsbürgerschaft nicht erworben.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12017722","since":"1812-01-01"} -->
+
+wie sie verloren werde.
+§ 32. Der Verlust der Staatsbürgerschaft durch Auswanderung oder durch Verehelichung einer Staatsbürgerinn an einen Ausländer, wird durch die Auswanderungs-Gesetze bestimmt.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12017723","since":"1812-01-01"} -->
+
+**Rechte der Fremden**
+§ 33. Den Fremden kommen überhaupt gleiche bürgerliche Rechte und Verbindlichkeiten mit den Eingebornen zu, wenn nicht zu dem Genusse dieser Rechte ausdrücklich die Eigenschaft eines Staatsbürgers erfordert wird. Auch müssen die Fremden, um gleiches Recht mit den Eingebornen zu genießen, in zweifelhaften Fällen beweisen, daß der Staat, dem sie angehören, die hierländigen Staatsbürger in Rücksicht des Rechtes, wovon die Frage ist, ebenfalls wie die seinigen behandle.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12017728","since":"1812-01-01"} -->
+
+§ 38. Die Gesandten, die öffentlichen Geschäftsträger und die in ihren Diensten stehenden Personen genießen die in dem Völkerrechte und in den öffentlichen Verträgen gegründeten Befreyungen.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12017729","since":"1812-01-01"} -->
+
+**VI. Personen-Rechte aus dem Religionsverhältnisse.**
+§ 39. Die Verschiedenheit der Religion hat auf die Privat-Rechte keinen Einfluß, außer in so fern dieses bey einigen Gegenständen durch die Gesetze ins besondere angeordnet wird.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12017730","since":"1812-01-01"} -->
+
+**VII. Aus dem Familien-Verhältnisse Familie, Verwandtschaft und Schwägerschaft.**
+§ 40. Unter Familie werden die Stammältern mit allen ihren Nachkommen verstanden. Die Verbindung zwischen diesen Personen wird Verwandtschaft; die Verbindung aber, welche zwischen einem Ehegatten und den Verwandten des andern Ehegatten entsteht, Schwägerschaft genannt.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12017731","since":"1812-01-01"} -->
+
+§ 41. Die Grade der Verwandtschaft zwischen zwey Personen sind nach der Zahl der Zeugungen, mittelst welcher in der geraden Linie eine derselben von der andern, und in der Seitenlinie beyde von ihrem nächsten gemeinschaftlichen Stamme abhängen, zu bestimmen. In welcher Linie und in welchem Grade jemand mit dem einen Ehegatten verwandt ist, in eben der Linie und in eben dem Grade ist er mit dem andern Ehegatten verschwägert.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12017732","since":"1812-01-01"} -->
+
+§ 42. Unter den Nahmen Aeltern werden in der Regel ohne Unterschied des Grades alle Verwandte in der aufsteigenden; und unter dem Nahmen Kinder, alle Verwandte in der absteigenden Linie begriffen.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12017734","since":"1812-01-01"} -->
+
+**Zweytes Hauptstück.**
+**Von dem Eherechte.**
+**Begriff der Ehe,**
+§ 44. Die Familien-Verhältnisse werden durch den Ehevertrag gegründet. In dem Ehevertrage erklären zwey Personen verschiedenen Geschlechtes gesetzmäßig ihren Willen, in unzertrennlicher Gemeinschaft zu leben, Kinder zu zeugen, sie zu erziehen, und sich gegenseitigen Beystand zu leisten.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12017735","since":"1812-01-01"} -->
+
+**und des Eheverlöbnisses.**
+§ 45. Ein Eheverlöbniß oder ein vorläufiges Versprechen, sich zu ehelichen, unter was für Umständen oder Bedingungen es gegeben oder erhalten worden, zieht keine rechtliche Verbindlichkeit nach sich, weder zur Schließung der Ehe selbst, noch zur Leistung desjenigen, was auf den Fall des Rücktrittes bedungen worden ist.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12017736","since":"1812-01-01"} -->
+
+**Rechtliche Wirkung des Rücktrittes vom Eheverlöbnisse.**
+§ 46. Nur bleibt dem Theile, von dessen Seite keine gegründete Ursache zu dem Rücktritte entstanden ist, der Anspruch auf den Ersatz des wirklichen Schadens vorbehalten, welchen er aus diesem Rücktritte zu leiden beweisen kann.
+
+## § 162
+<!-- {"label":"§ 162","id":"NOR12017860","since":"1812-01-01"} -->
+
+**c) durch Begünstigung des Landesfürsten.**
+§ 162. Die uneheliche Geburt kann einem Kinde an seiner bürgerlichen Achtung und an seinem Fortkommen keinen Abbruch thun. Zu diesem Ende bedarf es keiner besondern Begünstigung des Landesfürsten, wodurch das Kind als ein eheliches erklärt wird. Nur die Aeltern können um solche ansuchen, wenn sie das Kind gleich einem ehelichen der Standesvorzüge oder des Rechtes an dem frey vererblichen Vermögen theilhaft machen wollen. In Rücksicht auf die übrigen Familien-Glieder hat diese Begünstigung keine Wirkung.
+
+## § 188
+<!-- {"label":"§ 188","id":"NOR12017911","since":"1812-01-01"} -->
+
+Unterschied zwischen der Vormundschaft und Curatel.
+§ 188. Ein Vormund hat vorzüglich für die Person des Minderjährigen zu sorgen, zugleich aber dessen Vermögen zu verwalten. Ein Curator wird zur Besorgung der Angelegenheiten derjenigen gebraucht, welche dieselben aus einem andern Grunde, als jenem der Minderjährigkeit, selbst zu besorgen unfähig sind.
+
+## § 189
+<!-- {"label":"§ 189","id":"NOR12017912","since":"1812-01-01"} -->
+
+I. Von der Vormundschaft.
+Veranlassung zur Bestellung.
+§ 189. Wenn der Fall eintritt, daß einem Minderjährigen, er sey von ehelicher oder unehelicher Geburt, ein Vormund bestellet werden muß; sind die Verwandten des Minderjährigen oder andere mit ihm in nahem Verhältnisse stehende Personen unter angemessener Ahndung verbunden, dem Gerichte, unter dessen Gerichtsbarkeit der Minderjährige steht, die Anzeige zu machen. Auch die politischen Obrigkeiten, die weltlichen und geistlichen Vorsteher der Gemeinden, müssen sorgen, daß das Gericht hiervon benachrichtiget werde.
+
+## § 190
+<!-- {"label":"§ 190","id":"NOR12017913","since":"1812-01-01"} -->
+
+Wer den Vormund zunächst bestelle.
+§ 190. Das Gericht muß, sobald es zur Kenntniß gelanget ist, von Amts wegen die Bestellung eines tauglichen Vormundes vornehmen.
+
+## § 199
+<!-- {"label":"§ 199","id":"NOR12017922","since":"1812-01-01"} -->
+
+3) gerichtliche;
+§ 199. Kann eine Vormundschaft auf die angeführte Art nicht bestellet werden, so hängt es von dem Gerichte ab, wen es mit Rücksicht auf Fähigkeit, Stand, Vermögen und Ansässigkeit zum Vormunde ernennen will.
+
+## § 200
+<!-- {"label":"§ 200","id":"NOR12017923","since":"1812-01-01"} -->
+
+Form der wirklichen Bestellung des Vormundes.
+§ 200. Jeden ernannten Vormund, ohne Unterschied, hat das vormundschaftliche Gericht sogleich anzuweisen, daß er die Vormundschaft übernehme. Der Vormund, ob er gleich für seine Person unter einer andern Gerichtsbarkeit steht, ist schuldig, die Vormundschaft zu übernehmen, und wird in Rücksicht auf alle zu diesem Amte gehörige Angelegenheiten der vormundschaftlichen Behörde unterworfen.
+
+## § 201
+<!-- {"label":"§ 201","id":"NOR12017924","since":"1812-01-01"} -->
+
+Form, die Bestellung abzulehnen.
+§ 201. Glaubt derjenige, welchen das Gericht zur Vormundschaft berufen hat, daß er zu diesem Amte nicht geschickt sey; oder, daß ihn das Gesetz davon frey spreche, so muß er sich innerhalb vierzehn Tagen, von der Zeit des ihm bekannt gemachten gerichtlichen Auftrages, an das vormundschaftliche Gericht, oder, wenn er demselben für seine Person nicht unterworfen ist, an seine persönliche Gerichtsstelle wenden, welche seine Gründe mit ihrem Gutachten begleiten und dem vormundschaftlichen Gerichte zur Entscheidung vorlegen soll.
+
+## § 202
+<!-- {"label":"§ 202","id":"NOR12017925","since":"1812-01-01"} -->
+
+Verantwortlichkeit des Vormundes und des Gerichtes
+in Rücksicht dieses Gegenstandes.
+§ 202. Wer seine Untauglichkeit zur Vormundschaft verhehlet, hat, so wie das Gericht, das wissentlich einen nach dem Gesetze untauglichen Vormund ernennet, allen dem Minderjährigen dadurch entstandenen Schaden und entgangenen Nutzen zu verantworten.
+
+## § 203
+<!-- {"label":"§ 203","id":"NOR12017926","since":"1812-01-01"} -->
+
+§ 203. Dieser Verantwortung setzt sich auch derjenige aus, welcher ohne gegründete Ursache sich weigert, eine Vormundschaft zu übernehmen, und er soll überdieß durch angemessene Zwangsmittel dazu angehalten werden.
+
+## § 204
+<!-- {"label":"§ 204","id":"NOR12017927","since":"1812-01-01"} -->
+
+Antritt der Vormundschaft.
+§ 204. Man kann das vormundschaftliche Amt nur nach einem von dem gehörigen Gerichtsstande dazu erhaltenen Auftrage übernehmen. Wer sich eigenmächtig in eine Vormundschaft eindringt, ist verbunden, allen dem Minderjährigen dadurch erwachsenen Schaden zu ersetzen.
+
+## § 217
+<!-- {"label":"§ 217","id":"NOR12017940","since":"1812-01-01"} -->
+
+Entsprechende Verbindlichkeit der Pflegebefohlenen.
+§ 217. Der Minderjährige ist seinem Vormunde Ehrerbiethung und Folgsamkeit schuldig; er ist aber auch berechtigt, sich bey seinen nächsten Verwandten, oder bey der gerichtlichen Behörde zu beschweren, wenn der Vormund seine Macht auf was immer für eine Art mißbrauchen, oder die Pflichten der nöthigen Obsorge und Pflege hintansetzen würde. Auch den Verwandten des Minderjährigen und jedem, der hiervon Kenntniß erhält, steht die Anzeige bevor. An diese Behörde hat sich auch der Vormund zu wenden, wenn er den Vergehungen des Minderjährigen durch die zur Erziehung ihm eingeräumte Gewalt Einhalt zu thun nicht vermag.
+
+## § 222
+<!-- {"label":"§ 222","id":"NOR12017945","since":"1812-01-01"} -->
+
+Besondere Pflichten der Vormundschaft;
+b) in Rücksicht der Vermögensverwaltung.
+Erforschung und Sicherstellung des Vermögens,
+§ 222. Die dem vormundschaftlichen Gerichte über das Vermögen des Waisen anvertraute Obsorge fordert, daß es zuerst desselben Vermögen zu erforschen und es durch Sperre, durch Inventur und Schätzung sicher zu stellen suche.
+
+## § 224
+<!-- {"label":"§ 224","id":"NOR12017947","since":"1812-01-01"} -->
+
+dann durch die Schätzung des Vermögens entweder
+unmittelbar von dem vormundschaftlichen Gerichte,
+§ 224. Das Verzeichniß des Vermögens und die Schätzung der beweglichen Sachen müssen ohne Zeitverlust, allenfalls auch vor Bestellung eines Vormundes, vorgenommen werden. Das Inventarium wird bey den Verlassenschafts-Acten aufbewahrt und dem Vormunde eine beglaubigte Abschrift davon mitgetheilet. Die Schätzung des unbeweglichen Vermögens muß, sobald es thunlich ist, vorgenommen werden; sie kann aber auch, wenn der Werth sich aus andern zuverlässigen Quellen darstellet, ganz unterbleiben.
+
+## § 229
+<!-- {"label":"§ 229","id":"NOR12017952","since":"1812-01-01"} -->
+
+Besondere Vorschriften in Absicht der unmittelbaren
+Vermögensverwaltung, insonderheit in Rücksicht
+der Kostbarkeiten;
+§ 229. Juwelen, andere Kostbarkeiten und die Schuldbriefe kommen, so wie alle wichtige Urkunden in gerichtliche Verwahrung; von den erstern erhält der Vormund ein Verzeichniß, von den letztern die zu seinem Gebrauche nöthigen Abschriften.
+
+## § 232
+<!-- {"label":"§ 232","id":"NOR12017959","since":"1812-01-01"} -->
+
+in Rücksicht des unbeweglichen;
+§ 232. Ein unbewegliches Gut kann nur im Nothfalle oder zum offenbaren Vortheile des Minderjährigen mit Genehmhaltung des vormundschaftlichen Gerichtes, und in der Regel nur vermittelst öffentlicher Versteigerung veräußert, aus wichtigen Gründen aber kann auch eine Veräußerung aus freyer Hand von dem Gerichte bewilliget werden.
+
+## § 234
+<!-- {"label":"§ 234","id":"NOR12017961","since":"1812-01-01"} -->
+
+bey Einhebung der Capitalien;
+§ 234. Ein Vormund kann für sich allein kein Capital des Minderjährigen, wenn es zurückbezahlt wird, in Empfang nehmen. Der Schuldner, dem ein solches Capital aufgekündiget wird, muß sich zu seiner Sicherheit von dem Vormunde die gerichtliche Bewilligung zur Erhebung des Capitals vorzeigen lassen, und sich nicht mit der Quittung des Vormundes allein begnügen, auch steht es ihm frey, die Zahlung unmittelbar an das Gericht selbst zu leisten.
+
+## § 236
+<!-- {"label":"§ 236","id":"NOR12017963","since":"1812-01-01"} -->
+
+zur Sicherstellung unbedeckter Forderungen.
+§ 236. Ueber Schuldforderungen, zu deren Beweise keine Urkunden vorhanden sind, muß der Vormund sich Urkunden verschaffen, und diejenigen, welche nicht sichergestellt sind, so viel möglich sicher zu stellen suchen, oder zur Verfallszeit eintreiben. Doch soll den Aeltern das Capital des Minderjährigen, wenn es auch nicht gesetzmäßig versichert, der Minderjährige jedoch wahrscheinlicher Weise keiner Gefahr eines Verlustes ausgesetzt ist, nicht aufgekündet werden, wofern ihnen die Zurückbezahlung ohne Veräußerung ihres unbeweglichen Gutes oder Abtretung von ihrem Gewerbe schwer fallen würde.
+
+## § 237
+<!-- {"label":"§ 237","id":"NOR12017964","since":"1812-01-01"} -->
+
+Caution.
+§ 237. Der Vormund ist bey Antretung der Vormundschaft nicht schuldig, Caution zu leisten. Er bleibt auch in der Folge von der Caution befreyt, so lange er die durch das Gesetz zur Sicherheit des Vermögens bestehenden Vorschriften genau beobachtet und zur gehörigen Zeit ordentlich Rechnung legt.
+
+## § 249
+<!-- {"label":"§ 249","id":"NOR12017976","since":"1812-01-01"} -->
+
+Endigung der Vormundschaft:
+a) durch den Tod;
+§ 249. Eine Vormundschaft endiget sich gänzlich durch den Tod des Minderjährigen. Stirbt aber der Vormund, oder wird er entlassen; so muß nach der Vorschrift des Gesetzes (§ 198 und 199) ein anderer bestellet werden.
+
+## § 256
+<!-- {"label":"§ 256","id":"NOR12019254","since":"1812-01-01"} -->
+
+§ 256. Hat der Erblasser oder das Gericht einen Vormund nur auf eine Zeit bestellt, oder ihn auf einen bestimmten Ereignungsfall ausgeschlossen; so muß er entlassen werden, sobald diese Zeit verflossen, oder der bestimmte Fall eingetreten ist.
+
+## § 258
+<!-- {"label":"§ 258","id":"NOR12017984","since":"1812-01-01"} -->
+
+§ 258. Einem Vormunde, dem man als vermeintlichen nächsten Verwandten des Minderjährigen die Vormundschaft aufgetragen hat, steht es frey, einen später entdeckten, nähern und tauglichen Verwandten an seine Stelle vorzuschlagen: allein der nähere Verwandte hat kein Recht, zu fordern, daß ihm ein minder naher Verwandter eine bereits angetretene Vormundschaft abtrete; er wäre denn früher sich zu melden gehindert worden.
+
+## § 261
+<!-- {"label":"§ 261","id":"NOR12017987","since":"1812-01-01"} -->
+
+Bedingungen zur Entlassung des Vormundes:
+a) gewöhnlicher Zeitpunkt;
+§ 261. Ein Vormund kann in der Regel nur am Ende des vormundschaftlichen Jahres, nachdem sein Nachfolger die Verwaltung des Vermögens ordentlich übernommen hat, die Vormundschaft niederlegen. Findet aber das Gericht es zur Sicherheit der Person oder des Vermögens nothwendig, so kann es ihm dieselbe auch sogleich abnehmen.
+
+## § 262
+<!-- {"label":"§ 262","id":"NOR12017988","since":"1812-01-01"} -->
+
+b) Schlußrechnung;
+§ 262. Ein Vormund ist verbunden, längstens innerhalb zwey Monathen nach geendigter Vormundschaft dem Gerichte seine Schlußrechnung zu übergeben, und erhält von demselben nach gepflogener Richtigkeit eine Urkunde über die redlich und ordentlich geführte Verwaltung seines Amtes. Diese Urkunde spricht ihn aber von der Verbindlichkeit aus einer später entdeckten arglistigen Handlung nicht frey.
+
+## § 263
+<!-- {"label":"§ 263","id":"NOR12017989","since":"1812-01-01"} -->
+
+c) Übergabe des Vermögens.
+§ 263. Am Ende einer Vormundschaft ist es die Pflicht des Vormundes, das Vermögen dem volljährig gewordenen, oder dem neu bestellten Vormunde gegen Empfangsschein zu übergeben, und sich darüber bey Gericht auszuweisen. Das aufgenommene Verzeichniß des Vermögens, und die jährlich begnehmigten Rechnungen dienen bey solchen Uebergaben zur Richtschnur.
+
+## § 264
+<!-- {"label":"§ 264","id":"NOR12017990","since":"1812-01-01"} -->
+
+Haftung des Vormundes aus fremdem Verschulden.
+§ 264. Insgemein hat ein Vormund nur für sein Verschulden und nicht auch für das Verschulden der ihm Untergeordneten zu haften. Hat er aber wissentlich unfähige Personen angestellet, hat er solche beybehalten, oder nicht auf den Ersatz des von ihnen verursachten Schadens gedrungen; so ist er auch dieser Nachlässigkeit wegen verantwortlich.
+
+## § 265
+<!-- {"label":"§ 265","id":"NOR12017991","since":"1812-01-01"} -->
+
+Subsidiarische Haftung des vormundschaftlichen Gerichtes.
+§ 265. Selbst das vormundschaftliche Gericht, welches sein Amt zum Nachtheile eines Minderjährigen veranlässiget hat, ist dafür verantwortlich, und wenn andere Mittel zum Ersatze mangeln, den Schaden zu ersetzen verbunden.
+
+## § 267
+<!-- {"label":"§ 267","id":"NOR12017993","since":"1812-01-01"} -->
+
+b) oder bey dem Austritte.
+§ 267. Wenn das Vermögen des Minderjährigen so geringe ist, daß sich wenig oder nichts in jährliche Ersparung bringen läßt, so kann einem Vormunde, welcher das Vermögen unvermindert erhalten, oder dem Minderjährigen eine anständige Versorgung verschafft hat, wenigstens am Ende der Vormundschaft eine den Umständen angemessene Belohnung ertheilet werden.
+
+## § 271
+<!-- {"label":"§ 271","id":"NOR12017997","since":"1812-01-01"} -->
+
+a) für Minderjährige;
+§ 271. In Geschäften, welche zwischen Aeltern und einem minderjährigen Kinde, oder zwischen einem Vormunde und dem Minderjährigen vorfallen, muß das Gericht angegangen werden, für den Minderjährigen einen besondern Curator zu ernennen.
+
+## § 272
+<!-- {"label":"§ 272","id":"NOR12017998","since":"1812-01-01"} -->
+
+§ 272. Fallen zwischen zwey oder mehrern Minderjährigen, welche einen und denselben Vormund haben, Rechtsstreitigkeiten vor, so darf dieser Vormund keinen der Minderjährigen vertreten; sondern er muß das Gericht angehen, daß es für jeden insbesondere einen andern Curator ernenne.
+
+## § 274
+<!-- {"label":"§ 274","id":"NOR12018001","since":"1812-01-01"} -->
+
+d) für Ungeborne;
+§ 274. In Rücksicht auf Ungeborne wird ein Sachwalter entweder für die Nachkommenschaft überhaupt, oder für eine bereits vorhandene Leibesfrucht (§ 22) aufgestellet. Im ersten Falle hat der Sachwalter dafür zu sorgen, daß die Nachkommenschaft bey einem ihr bestimmten Nachlasse nicht verkürzet werde; im zweyten Falle aber, daß die Rechte des noch ungebornen Kindes erhalten werden.
+
+## § 276
+<!-- {"label":"§ 276","id":"NOR12019248","since":"1812-01-01"} -->
+
+f) für Abwesende und für unbekannte Theilnehmer
+an einem Geschäfte;
+§ 276. Die Bestellung eines Curators für Abwesende, oder für die dem Gerichte zur Zeit noch unbekannten Theilnehmer an einem Geschäfte findet dann Statt, wenn sie keinen ordentlichen Sachwalter zurückgelassen haben, ohne solchen aber ihre Rechte durch Verzug gefährdet, oder die Rechte eines Andern in ihrem Gange gehemmet würden. Ist der Aufenthaltsort eines Abwesenden bekannt, so muß ihn sein Curator von der Lage seiner Angelegenheiten unterrichten, und diese Angelegenheiten, wenn keine andere Verfügung getroffen wird, wie jene eines Minderjährigen besorgen.
+
+## § 285
+<!-- {"label":"§ 285","id":"NOR12018010","since":"1812-01-01"} -->
+
+**Zweyter Theil**
+**des**
+**bürgerlichen Gesetzbuches.**
+**Von dem Sachenrechte.**
+**Von Sachen und ihrer rechtlichen Eintheilung.**
+**Begriff von Sachen im rechtlichen Sinne.**
+§ 285. Alles, was von der Person unterschieden ist, und zum Gebrauche der Menschen dient, wird im rechtlichen Sinne eine Sache genannt.
+
+## § 286
+<!-- {"label":"§ 286","id":"NOR12018012","since":"1812-01-01"} -->
+
+**Eintheilung der Sachen nach Verschiedenheit des Subjectes, dem sie gehören.**
+§ 286. Die Sachen in dem Staatsgebiethe sind entweder ein Staats- oder ein Privat-Gut. Das Letztere gehört einzelnen oder moralischen Personen, kleinern Gesellschaften, oder ganzen Gemeinden.
+
+## § 287
+<!-- {"label":"§ 287","id":"NOR12018013","since":"1812-01-01"} -->
+
+**Freystehende Sachen; öffentliches Gut und Staatsvermögen.**
+§ 287. Sachen, welche allen Mitgliedern des Staates zur Zueignung überlassen sind, heißen freystehende Sachen. Jenen, die ihnen nur zum Gebrauche verstattet werden, als: Landstraßen, Ströme, Flüsse, Seehäfen und Meeresufer, heißen ein allgemeines oder öffentliches Gut. Was zur Bedeckung der Staatsbedürfnisse bestimmt ist, als: das Münz- oder Post- und andere Regalien, Kammergüter-, Berg- und Salzwerke, Steuern und Zölle, wird das Staatsvermögen genannt.
+
+## § 288
+<!-- {"label":"§ 288","id":"NOR12019252","since":"1812-01-01"} -->
+
+**Gemeindegut, Gemeindevermögen.**
+§ 288. Auf gleiche Weise machen die Sachen, welche nach der Landesverfassung zum Gebrauche eines jeden Mitgliedes einer Gemeinde dienen, das Gemeindegut; diejenigen aber, deren Einkünfte zur Bestreitung der Gemeindeauslagen bestimmt sind, das Gemeindevermögen aus.
+
+## § 289
+<!-- {"label":"§ 289","id":"NOR12018014","since":"1812-01-01"} -->
+
+**Privat-Gut des Landesfürsten.**
+§ 289. Auch dasjenige Vermögen des Landesfürsten, welches er nicht als Oberhaupt des Staates besitzt, wird als ein Privat-Gut betrachtet.
+
+## § 290
+<!-- {"label":"§ 290","id":"NOR12018015","since":"1812-01-01"} -->
+
+**Allgemeine Vorschrift in Rücksicht dieser verschiedenen Arten der Güter.**
+§ 290. Die in diesem Privat-Rechte enthaltenen Vorschriften über die Art, wie Sachen rechtmäßig erworben, erhalten und auf Andere übertragen werden können, sind in der Regel auch von den Verwaltern der Staats- und Gemeindegüter, oder des Staats- und Gemeindevermögens zu beobachten. Die in Hinsicht auf die Verwaltung und den Gebrauch dieser Güter sich beziehenden Abweichungen und besondern Vorschriften sind in dem Staatsrechte und in den politischen Verordnungen enthalten.
+
+## § 291
+<!-- {"label":"§ 291","id":"NOR12018016","since":"1812-01-01"} -->
+
+**Eintheilung der Sachen nach dem Unterschiede ihrer Beschaffenheit.**
+§ 291. Die Sachen werden nach dem Unterschiede ihrer Beschaffenheit eingetheilt: in körperliche und unkörperliche; in bewegliche und unbewegliche; in verbrauchbare und unverbrauchbare; in schätzbare und unschätzbare.
+
+## § 292
+<!-- {"label":"§ 292","id":"NOR12018017","since":"1812-01-01"} -->
+
+**Körperliche und unkörperliche Sachen;**
+§ 292. Körperliche Sachen sind diejenigen, welche in die Sinne fallen; sonst heißen sie unkörperliche; z. B. das Recht zu jagen, zu fischen und alle andere Rechte.
+
+## § 293
+<!-- {"label":"§ 293","id":"NOR12018018","since":"1812-01-01"} -->
+
+**bewegliche und unbewegliche.**
+§ 293. Sachen, welche ohne Verletzung ihrer Substanz von einer Stelle zur andern versetzt werden können, sind beweglich; im entgegengesetzten Falle sind sie unbeweglich. Sachen, die an sich beweglich sind, werden im rechtlichen Sinne für unbeweglich gehalten, wenn sie vermöge des Gesetzes oder der Bestimmung des Eigenthümers das Zugehör einer unbeweglichen Sache ausmachen.
+
+## § 294
+<!-- {"label":"§ 294","id":"NOR12018019","since":"1812-01-01"} -->
+
+**Zugehör überhaupt.**
+§ 294. Unter Zugehör versteht man dasjenige, was mit einer Sache in fortdauernde Verbindung gesetzt wird. Dahin gehören nicht nur der Zuwachs einer Sache, so lange er von derselben nicht abgesondert ist, sondern auch die Nebensachen, ohne welche die Hauptsache nicht gebraucht werden kann, oder die das Gesetz oder der Eigenthümer zum fortdauernden Gebrauche der Hauptsache bestimmt hat.
+
+## § 295
+<!-- {"label":"§ 295","id":"NOR12018020","since":"1812-01-01"} -->
+
+**insbesondere bey Grundstücken und Teichen;**
+§ 295. Gras, Bäume, Früchte und alle brauchbare Dinge, welche die Erde auf ihrer Oberfläche hervorbringt, bleiben so lange ein unbewegliches Vermögen, als sie nicht von Grund und Boden abgesondert worden sind. Selbst die Fische in einem Teiche, und das Wild in einem Walde werden erst dann ein bewegliches Gut, wenn der Teich gefischet, und das Wild gefangen oder erlegt worden ist.
+
+## § 296
+<!-- {"label":"§ 296","id":"NOR12018021","since":"1812-01-01"} -->
+
+§ 296. Auch das Getreide, das Holz, das Viehfutter und alle übrige, obgleich schon eingebrachte Erzeugnisse, so wie alles Vieh und alle zu einem liegenden Gute gehörige Werkzeuge und Geräthschaften werden in so fern für unbewegliche Sachen gehalten, als sie zur Fortsetzung des ordentlichen Wirthschaftsbetriebes erforderlich sind.
+
+## § 297
+<!-- {"label":"§ 297","id":"NOR12018022","since":"1812-01-01"} -->
+
+**und bey Gebäuden.**
+§ 297. Eben so gehören zu den unbeweglichen Sachen diejenigen, welche auf Grund und Boden in der Absicht aufgeführt werden, daß sie stets darauf bleiben sollen, als: Häuser und andere Gebäude mit dem in senkrechter Linie darüber befindlichen Luftraume; ferner: nicht nur Alles, was erd- mauer- niet- und nagelfest ist, als: Braupfannen, Branntweinkessel und eingezimmerte Schränke, sondern auch diejenigen Dinge, die zum anhaltenden Gebrauche eines Ganzen bestimmt sind: z. B. Brunneneimer, Seile, Ketten, Löschgeräthe und dergleichen.
+
+## § 298
+<!-- {"label":"§ 298","id":"NOR12018024","since":"1812-01-01"} -->
+
+**Rechte sind insgemein als bewegliche Sachen anzusehen;**
+§ 298. Rechte werden den beweglichen Sachen beygezählt, wenn sie nicht mit dem Besitze einer unbeweglichen Sache verbunden, oder durch die Landesverfassung für eine unbewegliche Sache erkläret sind.
+
+## § 299
+<!-- {"label":"§ 299","id":"NOR12018025","since":"1812-01-01"} -->
+
+**auch die vorgemerkten Forderungen.**
+§ 299. Schuldforderungen werden durch die Sicherstellung auf ein unbewegliches Gut nicht in ein unbewegliches Vermögen verwandelt.
+
+## § 301
+<!-- {"label":"§ 301","id":"NOR12018027","since":"1812-01-01"} -->
+
+**Verbrauchbare und unverbrauchbare Sachen.**
+§ 301. Sachen, welche ohne ihre Zerstörung oder Verzehrung den gewöhnlichen Nutzen nicht gewähren, heißen verbrauchbare; die von entgegengesetzter Beschaffenheit aber, unverbrauchbare Sachen.
+
+## § 302
+<!-- {"label":"§ 302","id":"NOR12018028","since":"1812-01-01"} -->
+
+**Gesamtsache (universitas rerum).**
+§ 302. Ein Inbegriff von mehreren besondern Sachen, die als Eine Sache angesehen, und mit einem gemeinschaftlichen Nahmen bezeichnet zu werden pflegen, macht eine Gesammtsache aus, und wird als ein Ganzes betrachtet.
+
+## § 303
+<!-- {"label":"§ 303","id":"NOR12018029","since":"1812-01-01"} -->
+
+**Schätzbare und unschätzbare.**
+§ 303. Schätzbare Sachen sind diejenigen, deren Werth durch Vergleichung mit andern zum Verkehre bestimmt werden kann; darunter gehören auch Dienstleistungen, Hand- und Kopfarbeiten. Sachen hingegen, deren Werth durch keine Vergleichung mit andern im Verkehre befindlichen Sachen bestimmt werden kann, heißen unschätzbare.
+
+## § 304
+<!-- {"label":"§ 304","id":"NOR12018030","since":"1812-01-01"} -->
+
+**Maßstab der gerichtlichen Schätzung.**
+§ 304. Der bestimmte Werth einer Sache heißt ihr Preis. Wenn eine Sache vom Gerichte zu schätzen ist, so muß die Schätzung nach einer bestimmten Summe Geldes geschehen.
+
+## § 305
+<!-- {"label":"§ 305","id":"NOR12018031","since":"1812-01-01"} -->
+
+**Ordentlicher und außerordentlicher Preis.**
+§ 305. Wird eine Sache nach dem Nutzen geschätzt, den sie mit Rücksicht auf Zeit und Ort gewöhnlich und allgemein leistet, so fällt der ordentliche und gemeine Preis aus; nimmt man aber auf die besondern Verhältnisse und auf die in zufälligen Eigenschaften der Sache gegründete besondere Vorliebe desjenigen, dem der Werth ersetzt werden muß, Rücksicht, so entsteht ein außerordentlicher Preis.
+
+## § 306
+<!-- {"label":"§ 306","id":"NOR12018032","since":"1812-01-01"} -->
+
+**Welcher bey gerichtlichen Schätzungen zur Richtschnur zu nehmen.**
+§ 306. In allen Fällen, wo nichts Anderes entweder bedungen, oder von dem Gesetze verordnet wird, muß bey der Schätzung einer Sache der gemeine Preis zur Richtschnur genommen werden.
+
+## § 307
+<!-- {"label":"§ 307","id":"NOR12018033","since":"1812-01-01"} -->
+
+**Begriffe vom dinglichen und persönlichen Sachenrechte.**
+§ 307. Rechte, welche einer Person über eine Sache ohne Rücksicht auf gewisse Personen zustehen, werden dingliche Rechte genannt. Rechte, welche zu einer Sache nur gegen gewisse Personen unmittelbar aus einem Gesetze, oder aus einer verbindlichen Handlung entstehen, heißen persönliche Sachenrechte.
+
+## § 308
+<!-- {"label":"§ 308","id":"NOR12018034","since":"1812-01-01"} -->
+
+§ 308. Dingliche Sachenrechte sind das Recht des Besitzes, des Eigenthumes, des Pfandes, der Dienstbarkeit und des Erbrechtes.
+
+## § 309
+<!-- {"label":"§ 309","id":"NOR12018035","since":"1812-01-01"} -->
+
+**Erste Abtheilung**
+**des Sachenrechtes.**
+**Von den dinglichen Rechten.**
+**Erstes Hauptstück.**
+**Von dem Besitze.**
+**Inhaber. Besitzer.**
+§ 309. Wer eine Sache in seiner Macht oder Gewahrsame hat, heißt ihr Inhaber. Hat der Inhaber einer Sache den Willen, sie als die seinige zu behalten, so ist er ihr Besitzer.
+
+## § 311
+<!-- {"label":"§ 311","id":"NOR12018037","since":"1812-01-01"} -->
+
+**Gegenstände des Besitzes.**
+§ 311. Alle körperliche und unkörperliche Sachen, welche ein Gegenstand des rechtlichen Verkehres sind, können in Besitz genommen werden.
+
+## § 312
+<!-- {"label":"§ 312","id":"NOR12018038","since":"1812-01-01"} -->
+
+**Arten der Besitzerwerbung;**
+§ 312. Körperliche, bewegliche Sachen werden durch physische Ergreifung, Wegführung oder Verwahrung; unbewegliche aber durch Betretung, Verrainung, Einzäunung, Bezeichnung oder Bearbeitung in Besitz genommen. In den Besitz unkörperlicher Sachen oder Rechte kommt man durch den Gebrauch derselben im eigenen Nahmen.
+
+## § 313
+<!-- {"label":"§ 313","id":"NOR12018039","since":"1812-01-01"} -->
+
+**insbesondere von einem bejahenden, verneinenden oder einem Verbothsrechte.**
+§ 313. Der Gebrauch eines Rechtes wird gemacht, wenn jemand von einem Andern etwas als eine Schuldigkeit fordert, und dieser es ihm leistet; ferner, wenn jemand die einem Andern gehörige Sache mit dessen Gestattung zu seinem Nutzen anwendet; endlich, wenn auf fremdes Verboth ein Anderer das, was er sonst zu thun befugt wäre, unterläßt.
+
+## § 314
+<!-- {"label":"§ 314","id":"NOR12018040","since":"1812-01-01"} -->
+
+**Unmittelbare und mittelbare Erwerbungsart des Besitzes.**
+§ 314. Den Besitz sowohl von Rechten, als von körperlichen Sachen erlangt man entweder unmittelbar, wenn man freystehender Rechte und Sachen; oder mittelbar, wenn man eines Rechtes, oder einer Sache, die einem Andern gehört, habhaft wird.
+
+## § 315
+<!-- {"label":"§ 315","id":"NOR12018041","since":"1812-01-01"} -->
+
+**Umfang der Erwerbung.**
+§ 315. Durch die unmittelbare und durch die mittelbare eigenmächtige Besitzergreifung erhält man nur so viel in Besitz, als wirklich ergriffen, betreten, gebraucht, bezeichnet, oder in Verwahrung gebracht worden ist; bey der mittelbaren, wenn uns der Inhaber in seinem oder eines andern Nahmen ein Recht oder eine Sache überläßt, erhält man Alles, was der vorige Inhaber gehabt und durch deutliche Zeichen übergeben hat, ohne daß es nöthig ist, jeden Theil des Ganzen besonders zu übernehmen.
+
+## § 316
+<!-- {"label":"§ 316","id":"NOR12018042","since":"1812-01-01"} -->
+
+**Rechtmäßiger; unrechtmäßiger Besitz.**
+§ 316. Der Besitz einer Sache heißt rechtmäßig, wenn er auf einem gültigen Titel, das ist, auf einem zur Erwerbung tauglichen Rechtsgrunde beruhet. Im entgegen gesetzten Falle heißt er unrechtmäßig.
+
+## § 317
+<!-- {"label":"§ 317","id":"NOR12018043","since":"1812-01-01"} -->
+
+**Haupttitel des rechtmäßigen Besitzes.**
+§ 317. Der Titel liegt bey freystehenden Sachen in der angebornen Freyheit zu Handlungen, wodurch die Rechte Anderer nicht verletzt werden; bey andern in dem Willen des vorigen Besitzers, oder in dem Ausspruche des Richters, oder endlich in dem Gesetze, wodurch jemanden das Recht zum Besitze ertheilet wird.
+
+## § 318
+<!-- {"label":"§ 318","id":"NOR12018044","since":"1812-01-01"} -->
+
+**Der Inhaber hat noch keinen Titel;**
+§ 318. Dem Inhaber, der eine Sache nicht in seinem, sondern im Nahmen eines Andern inne hat, kommt noch kein Rechtsgrund zur Besitznahme dieser Sache zu.
+
+## § 319
+<!-- {"label":"§ 319","id":"NOR12018045","since":"1812-01-01"} -->
+
+**und kann ihn nicht eigenmächtig erlangen.**
+§ 319. Der Inhaber einer Sache ist nicht berechtigt, den Grund seiner Gewahrsame eigenmächtig zu verwechseln, und sich dadurch eines Titels anzumaßen; wohl aber kann derjenige, welcher bisher eine Sache in eigenem Nahmen rechtmäßig besaß, das Besitzrecht einem Andern überlassen und sie künftig in dessen Nahmen inne haben.
+
+## § 320
+<!-- {"label":"§ 320","id":"NOR12018046","since":"1812-01-01"} -->
+
+**Wirkung des bloßen Titels.**
+§ 320. Durch einen gültigen Titel erhält man nur das Recht zum Besitze einer Sache, nicht den Besitz selbst. Wer nur das Recht zum Besitze hat, darf sich im Verweigerungsfalle nicht eigenmächtig in den Besitz setzen; er muß ihn von dem ordentlichen Richter mit Anführung seines Titels im Wege Rechtens fordern.
+
+## § 321
+<!-- {"label":"§ 321","id":"NOR12018047","since":"1812-01-01"} -->
+
+**Erforderung zum wirklichen Besitzrechte.**
+§ 321. Wo so genannte Landtafeln, Stadt- oder Grundbücher, oder andere dergleichen öffentliche Register eingeführt sind, wird der rechtmäßige Besitz eines dinglichen Rechtes auf unbewegliche Sachen nur durch die ordentliche Eintragung in diese öffentlichen Bücher erlangt.
+
+## § 322
+<!-- {"label":"§ 322","id":"NOR12018048","since":"1812-01-01"} -->
+
+§ 322. Ist eine bewegliche Sache nach und nach mehreren Personen übergeben worden; so gebühret das Besitzrecht derjenigen, welche sie in ihrer Macht hat. Ist aber die Sache unbeweglich, und sind öffentliche Bücher eingeführt, so steht das Besitzrecht ausschließlich demjenigen zu, welcher als Besitzer derselben eingeschrieben ist.
+
+## § 323
+<!-- {"label":"§ 323","id":"NOR12018049","since":"1812-01-01"} -->
+
+**Der Besitzer kann zur Angabe des Rechtsgrundes nicht aufgefordert werden.**
+§ 323. Der Besitzer einer Sache hat die rechtliche Vermuthung eines gültigen Titels für sich; er kann also zur Angabe desselben nicht aufgefordert werden.
+
+## § 324
+<!-- {"label":"§ 324","id":"NOR12018050","since":"1812-01-01"} -->
+
+§ 324. Diese Aufforderung findet auch dann noch nicht Statt, wenn jemand behauptet, daß der Besitz seines Gegners mit andern rechtlichen Vermuthungen, z. B. mit der Freyheit des Eigenthumes, sich nicht vereinbaren lasse. In solchen Fällen muß der behauptende Gegner vor dem ordentlichen Richter klagen, und sein vermeintliches stärkeres Recht darthun. Im Zweifel gebührt dem Besitzer der Vorzug.
+
+## § 325
+<!-- {"label":"§ 325","id":"NOR12018051","since":"1812-01-01"} -->
+
+**Ausnahme.**
+§ 325. In wie fern der Besitzer einer Sache, deren Verkehr verbothen; oder die entwendet zu seyn scheint, den Titel seines Besitzes anzuzeigen verbunden sey, darüber entscheiden die Straf- und politischen Gesetze.
+
+## § 326
+<!-- {"label":"§ 326","id":"NOR12018052","since":"1812-01-01"} -->
+
+**Redlicher und unredlicher Besitzer.**
+§ 326. Wer aus wahrscheinlichen Gründen die Sache, die er besitzt, für die seinige hält, ist ein redlicher Besitzer. Ein unredlicher Besitzer, ist derjenige, welcher weiß oder aus den Umständen vermuthen muß, daß die in seinem Besitze befindliche Sache einem Andern zugehöre. Aus Irrthum in Thatsachen oder aus Unwissenheit der gesetzlichen Vorschriften kann man ein unrechtmäßiger (§. 316) und doch ein redlicher Besitzer seyn.
+
+## § 327
+<!-- {"label":"§ 327","id":"NOR12018053","since":"1812-01-01"} -->
+
+**Wie ein Mitbesitzer zum unredlichen oder unrechtmäßigen Besitzer werde.**
+§ 327. Besitzt eine Person die Sache selbst, eine andere aber das Recht auf alle oder auf einige Nutzungen dieser Sache; so kann eine und dieselbe Person, wenn sie die Gränzen ihres Rechtes überschreitet, in verschiedenen Rücksichten ein redlicher und unredlicher, ein rechtmäßiger und unrechtmäßiger Besitzer seyn.
+
+## § 328
+<!-- {"label":"§ 328","id":"NOR12018054","since":"1812-01-01"} -->
+
+**Entscheidung über die Redlichkeit des Besitzes.**
+§ 328. Die Redlichkeit oder Unredlichkeit des Besitzes muß im Falle eines Rechtsstreites durch richterlichen Ausspruch entschieden werden. Im Zweifel ist die Vermuthung für die Redlichkeit des Besitzes.
+
+## § 329
+<!-- {"label":"§ 329","id":"NOR12018055","since":"1812-01-01"} -->
+
+**Fortdauer des Besitzes.**
+**Rechte des redlichen Besitzes:**
+**a) in Rücksicht der Substanz der Sache;**
+§ 329. Ein redlicher Besitzer kann schon allein aus dem Grunde des redlichen Besitzes die Sache, die er besitzt, ohne Verantwortung nach Belieben brauchen, verbrauchen, auch wohl vertilgen.
+
+## § 330
+<!-- {"label":"§ 330","id":"NOR12018056","since":"1812-01-01"} -->
+
+**b) der Nutzungen;**
+§ 330. Dem redlichen Besitzer gehören alle aus der Sache entspringende Früchte, so bald sie von der Sache abgesondert worden sind; ihm gehören auch alle andere schon eingehobene Nutzungen, in so fern sie während des ruhigen Besitzes bereits fällig gewesen sind.
+
+## § 331
+<!-- {"label":"§ 331","id":"NOR12018057","since":"1812-01-01"} -->
+
+**c) des Aufwandes.**
+§ 331. Hat der redliche Besitzer an die Sache entweder zur fortwährenden Erhaltung der Substanz einen nothwendigen, oder, zur Vermehrung noch fortdauernder Nutzungen einen nützlichen Aufwand gemacht; so gebührt ihm der Ersatz nach dem gegenwärtigen Werthe, in so fern er den wirklich gemachten Aufwand nicht übersteigt.
+
+## § 332
+<!-- {"label":"§ 332","id":"NOR12018058","since":"1812-01-01"} -->
+
+§ 332. Von dem Aufwande, welcher nur zum Vergnügen und zur Verschönerung gemacht worden ist, wird nur so viel ersetzt, als die Sache dem gemeinen Werthe nach wirklich dadurch gewonnen hat; doch hat der vorige Besitzer die Wahl, Alles für sich wegzunehmen, was davon ohne Schaden der Substanz weggenommen werden kann.
+
+## § 333
+<!-- {"label":"§ 333","id":"NOR12018059","since":"1812-01-01"} -->
+
+**Anspruch auf den Ersatz des Preises.**
+§ 333. Selbst der redliche Besitzer kann den Preis, welchen er seinem Vormanne für die ihm überlassene Sache gegeben hat, nicht fordern. Wer aber eine fremde Sache, die der Eigenthümer sonst schwerlich wieder erlangt haben würde, redlicher Weise an sich gelöset, und dadurch dem Eigenthümer einen erweislichen Nutzen verschaffet hat, kann eine angemessene Vergütung fordern.
+
+## § 334
+<!-- {"label":"§ 334","id":"NOR12018060","since":"1812-01-01"} -->
+
+§ 334. Ob einem redlichen Inhaber das Recht zustehe, seiner Forderung wegen die Sache zurück zu behalten, wird in dem Hauptstücke vom Pfandrechte bestimmt.
+
+## § 335
+<!-- {"label":"§ 335","id":"NOR12018061","since":"1812-01-01"} -->
+
+**Verbindlichkeit des unredlichen Besitzers.**
+§ 335. Der unredliche Besitzer ist verbunden, nicht nur alle durch den Besitz einer fremden Sache erlangte Vortheile zurück zu stellen; sondern auch diejenigen, welche der Verkürzte erlangt haben würde, und allen durch seinen Besitz entstandenen Schaden zu ersetzen. In dem Falle, daß der unredliche Besitzer durch eine in den Strafgesetzen verbothene Handlung zum Besitze gelanget ist, erstrecket sich der Ersatz bis zum Werthe der besondern Vorliebe.
+
+## § 336
+<!-- {"label":"§ 336","id":"NOR12018062","since":"1812-01-01"} -->
+
+§ 336. Hat der unredliche Besitzer einen Aufwand auf die Sache gemacht, so ist dasjenige anzuwenden, was in Rücksicht des von einem Geschäftsführer ohne Auftrag gemachten Aufwandes in dem Hauptstücke von der Bevollmächtigung verordnet ist.
+
+## § 337
+<!-- {"label":"§ 337","id":"NOR12018063","since":"1812-01-01"} -->
+
+**Beurtheilung der Redlichkeit des Besitzes einer Gemeinde.**
+§ 337. Der Besitz einer Gemeinde wird nach der Redlichkeit oder Unredlichkeit der im Nahmen der Mitglieder handelnden Machthaber beurtheilet. Immer müssen jedoch die unredlichen sowohl den redlichen Mitgliedern, als dem Eigenthümer den Schaden ersetzen.
+
+## § 338
+<!-- {"label":"§ 338","id":"NOR12018064","since":"1812-01-01"} -->
+
+**Inwiefern durch die Klage der Besitz unredlich werde.**
+§ 338. Auch der redliche Besitzer, wenn er durch richterlichen Ausspruch zur Zurückstellung der Sache verurtheilet wird, ist in Rücksicht des Ersatzes der Nutzungen und des Schadens, wie auch in Rücksicht des Aufwandes, von dem Zeitpuncte der ihm zugestellten Klage, gleich einem unredlichen Besitzer zu behandeln; doch haftet er für den Zufall, der die Sache bey dem Eigenthümer nicht getroffen hätte, nur in dem Falle, daß er die Zurückgabe durch einen muthwilligen Rechtsstreit verzögert hat.
+
+## § 339
+<!-- {"label":"§ 339","id":"NOR12018065","since":"1812-01-01"} -->
+
+**Rechtsmittel des Besitzers bey einer Störung seines Besitzes;**
+§ 339. Der Besitz mag von was immer für einer Beschaffenheit seyn, so ist niemand befugt, denselben eigenmächtig zu stören. Der Gestörte hat das Recht, die Untersagung des Eingriffes, und den Ersatz des erweislichen Schadens gerichtlich zu fordern.
+
+## § 340
+<!-- {"label":"§ 340","id":"NOR12018066","since":"1812-01-01"} -->
+
+**besonders durch eine Bauführung;**
+§ 340. Wird der Besitzer einer unbeweglichen Sache oder eines dinglichen Rechtes durch Führung eines neuen Gebäudes, Wasserwerkes, oder andern Werkes in seinen Rechten gefährdet, ohne daß sich der Bauführer nach Vorschrift der allgemeinen Gerichtsordnung gegen ihn geschützt hat; so ist der Gefährdete berechtigt, das Verboth einer solchen Neuerung vor Gericht zu fordern, und das Gericht ist verbunden, die Sache auf das schleunigste zu entscheiden.
+
+## § 341
+<!-- {"label":"§ 341","id":"NOR12018067","since":"1812-01-01"} -->
+
+§ 341. Bis zur Entscheidung der Sache ist die Fortsetzung des Baues von dem Gerichte in der Regel nicht zu gestatten. Nur bey einer nahen, offenbaren Gefahr, oder, wenn der Bauführer eine angemessene Sicherheit leistet, daß er die Sache in den vorigen Stand setzen, und den Schaden vergüten wolle, der Verbothsleger dagegen in dem letztern Falle keine ähnliche Sicherstellung für die Folgen seines Verbothes leistet, ist die einstweilige Fortsetzung des Baues zu bewilligen.
+
+## § 342
+<!-- {"label":"§ 342","id":"NOR12018068","since":"1812-01-01"} -->
+
+§ 342. Was in den vorhergehenden §§.in Rücksicht einer neuen Bauführung verordnet wird, ist auch auf die Niederreißung eines alten Gebäudes, oder andern Werkes anzuwenden.
+
+## § 343
+<!-- {"label":"§ 343","id":"NOR12018069","since":"1812-01-01"} -->
+
+**und bey der Gefahr eines vorhandenen Baues.**
+§ 343. Kann der Besitzer eines dinglichen Rechtes beweisen, daß ein bereits vorhandener fremder Bau oder eine andere fremde Sache dem Einsturze nahe sey, und ihm offenbarer Schaden drohe; so ist er befugt, gerichtlich auf Sicherstellung zu dringen, wenn anders die politische Behörde nicht bereits hinlänglich für die öffentliche Sicherheit gesorgt hat.
+
+## § 344
+<!-- {"label":"§ 344","id":"NOR12018070","since":"1812-01-01"} -->
+
+**Rechtsmittel zur Erhaltung des Besitzstandes:**
+**a) bey dringender Gefahr;**
+§ 344. Zu den Rechten des Besitzes gehört auch das Recht, sich in seinem Besitze zu schützen, und in dem Falle, daß die richterliche Hülfe zu spät kommen würde, Gewalt mit angemessener Gewalt abzutreiben (§. 19). Uebrigens hat die politische Behörde für die Erhaltung der öffentlichen Ruhe, so wie das Strafgericht für die Bestrafung öffentlicher Gewaltthätigkeiten zu sorgen.
+
+## § 345
+<!-- {"label":"§ 345","id":"NOR12018071","since":"1812-01-01"} -->
+
+**d) gegen den unechten Besitzer;**
+§ 345. Wenn sich jemand in den Besitz eindringt, oder durch List oder Bitte heimlich einschleicht, und das, was man ihm aus Gefälligkeit, ohne sich einer fortdauernden Verbindlichkeit zu unterziehen gestattet, in ein fortwährendes Recht zu verwandeln sucht; so wird der an sich unrechtmäßige und unredliche Besitz noch überdieß unecht; in entgegengesetzten Fällen wird der Besitz für echt angesehen.
+
+## § 346
+<!-- {"label":"§ 346","id":"NOR12018072","since":"1812-01-01"} -->
+
+§ 346. Gegen jeden unechten Besitzer kann so wohl die Zurücksetzung in die vorige Lage, als auch die Schadloshaltung eingeklagt werden. Beydes muß das Gericht nach rechtlicher Verhandlung, selbst ohne Rücksicht auf ein stärkeres Recht, welches der Geklagte auf die Sache haben könnte, verordnen.
+
+## § 347
+<!-- {"label":"§ 347","id":"NOR12018073","since":"1812-01-01"} -->
+
+**c) beym Zweifel über die Echtheit des Besitzes.**
+§ 347. Zeigt es sich nicht gleich auf der Stelle, wer sich in einem echten Besitze befinde, und in wie fern der eine oder der andere Theil auf gerichtliche Unterstützung Anspruch habe; so wird die im Streite verfangene Sache so lange der Gewahrsame des Gerichtes oder eines Dritten anvertraut, bis der Streit über den Besitz verhandelt und entschieden worden ist. Der Sachfällige kann auch nach dieser Entscheidung die Klage aus einem vermeintlich stärkeren Rechte auf die Sache noch anhängig machen.
+
+## § 348
+<!-- {"label":"§ 348","id":"NOR12018074","since":"1812-01-01"} -->
+
+**Verwahrungsmittel des Inhabers gegen mehrere zusammentreffende Besitzwerber.**
+§ 348. Wenn der bloße Inhaber von mehreren Besitzwerbern zugleich um die Uebergabe der Sache angegangen wird, und sich Einer darunter befindet, in dessen Nahmen die Sache aufbewahrt wurde; so wird sie vorzüglich diesem übergeben, und die Uebergabe den Uebrigen bekannt gemacht. Kommt dieser Umstand Keinem zu Statten, so wird die Sache der Gewahrsame des Richters oder eines Dritten anvertraut. Der Richter hat die Rechtsgründe der Besitzwerber zu prüfen, und darüber zu entscheiden.
+
+## § 349
+<!-- {"label":"§ 349","id":"NOR12018075","since":"1812-01-01"} -->
+
+**Erlöschung des Besitzes:**
+**a) körperlicher Sachen;**
+§ 349. Der Besitz einer körperlichen Sache geht insgemein verloren, wenn dieselbe ohne Hoffnung, wieder gefunden zu werden, in Verlust geräth; wenn sie freywillig verlassen wird; oder, in fremden Besitz kommt.
+
+## § 350
+<!-- {"label":"§ 350","id":"NOR12018076","since":"1812-01-01"} -->
+
+**b) der in die öffentlichen Bücher eingetragenen Rechte;**
+§ 350. Der Besitz derjenigen Rechte und unbeweglichen Sachen, welche einen Gegenstand der öffentlichen Bücher ausmachen, erlischt, wenn sie aus den landtäflichen, Stadt- oder Grundbüchern gelöscht; oder, wenn sie auf den Nahmen eines Anderen eingetragen werden.
+
+## § 351
+<!-- {"label":"§ 351","id":"NOR12018077","since":"1812-01-01"} -->
+
+**c) anderer Rechte.**
+§ 351. Bey andern Rechten hört der Besitz auf, wenn der Gegentheil das, was er sonst geleistet hat, nicht mehr leisten zu wollen erkläret; wenn er die Ausübung des Rechtes eines Andern nicht mehr duldet; oder wenn er das Verboth, etwas zu unterlassen, nicht mehr achtet, der Besitzer aber in allen diesen Fällen es dabey bewenden läßt, und die Erhaltung des Besitzes nicht einklagt. Durch den bloßen Nichtgebrauch eines Rechtes geht der Besitz, außer den im Gesetze bestimmten Verjährungsfällen, nicht verloren.
+
+## § 352
+<!-- {"label":"§ 352","id":"NOR12018078","since":"1812-01-01"} -->
+
+§ 352. So lange noch Hoffnung vorhanden ist, eine verlorne Sache zu erhalten, kann man sich durch den bloßen Willen in ihrem Besitze erhalten. Die Abwesenheit des Besitzers oder die eintretende Unfähigkeit einen Besitz zu erwerben, heben den bereits erworbenen Besitz nicht auf.
+
+## § 353
+<!-- {"label":"§ 353","id":"NOR12018079","since":"1812-01-01"} -->
+
+**Zweytes Hauptstück.**
+**Von dem Eigenthumsrechte.**
+**Begriff des Eigenthumes;**
+**Eigenthum im objectiven Sinne.**
+§ 353. Alles, was jemanden zugehöret, alle seine körperlichen und unkörperlichen Sachen, heißen sein Eigenthum.
+
+## § 354
+<!-- {"label":"§ 354","id":"NOR12018080","since":"1812-01-01"} -->
+
+**im subjectiven.**
+§ 354. Als ein Recht betrachtet, ist Eigenthum das Befugniß, mit der Substanz und den Nutzungen einer Sache nach Willkühr zu schalten, und jeden Andern davon auszuschließen.
+
+## § 355
+<!-- {"label":"§ 355","id":"NOR12018081","since":"1812-01-01"} -->
+
+**Objective und subjective Möglichkeit der Erwerbung des Eigenthumes.**
+§ 355. Alle Sachen sind insgemein Gegenstände des Eigenthumsrechtes, und jedermann, den die Gesetze nicht ausdrücklich ausschließen, ist befugt, dasselbe durch sich selbst oder durch einen andern in seinem Nahmen zu erwerben.
+
+## § 356
+<!-- {"label":"§ 356","id":"NOR12018082","since":"1812-01-01"} -->
+
+§ 356. Wer also behauptet, daß der Person, die etwas erwerben will, in Rücksicht ihrer persönlichen Fähigkeit, oder in Rücksicht auf die Sache, die erworben werden soll, ein gesetzliches Hinderniß entgegen stehe, dem liegt der Beweis ob.
+
+## § 357
+<!-- {"label":"§ 357","id":"NOR12018083","since":"1812-01-01"} -->
+
+Eintheilung des Eigenthumes in vollständiges und
+und unvollständiges.
+§ 357. Wenn das Recht auf die Substanz einer Sache mit dem Rechte auf die Nutzungen in einer und der selben Person vereinigt ist, so ist das Eigenthumsrecht vollständig und ungetheilt. Kommt aber Einem nur ein Recht auf die Substanz der Sache; dem Andern dagegen nebst einem Rechte auf die Substanz, das ausschließende Recht auf derselben Nutzungen zu, dann ist das Eigenthumsrecht getheilt und für beyde unvollständig. Jener wird Obereigenthümer; dieser Nutzungseigenthümer genannt.
+
+## § 358
+<!-- {"label":"§ 358","id":"NOR12018084","since":"1812-01-01"} -->
+
+§ 358. Alle andere Arten der Beschränkungen durch das Gesetz oder durch den Willen des Eigenthümers heben die Vollständigkeit des Eigenthumes nicht auf.
+
+## § 359
+<!-- {"label":"§ 359","id":"NOR12018085","since":"1812-01-01"} -->
+
+§ 359. Die Absonderung des Rechtes auf die Substanz von dem Rechte auf die Nutzungen entsteht theils durch Verfügung des Eigenthümers; theils durch gesetzliche Verordnung. Nach Verschiedenheit der zwischen dem Ober- und Nutzungseigenthümer obwaltenden Verhältnisse werden die Güter, worin das Eigenthum getheilt ist, Lehen- Erbpacht- und Erbzinsgüter genannt. Von dem Lehen wird in dem besonders bestehenden Lehenrechte; von den Erbpacht- und Erbzinsgütern aber in dem Hauptstücke von Bestandverträgen gehandelt.
+
+## § 360
+<!-- {"label":"§ 360","id":"NOR12018086","since":"1812-01-01"} -->
+
+§ 360. Aus der bloßen Abführung eines fortdauernden Zinses, oder jährlicher Renten von einem Grundstücke kann man noch nicht auf die Theilung des Eigenthumes folgern. In allen Fällen, in welchen die Trennung des Rechtes auf die Substanz von dem Rechte auf die Nutzungen nicht ausdrücklich erhellet, ist jeder redliche Besitzer als vollständiger Eigenthümer anzusehen.
+
+## § 361
+<!-- {"label":"§ 361","id":"NOR12018087","since":"1812-01-01"} -->
+
+**Miteigenthum.**
+§ 361. Wenn eine noch ungetheilte Sache mehrern Personen zugleich zugehört; so entsteht ein gemeinschaftliches Eigenthum. In Beziehung auf das Ganze werden die Miteigenthümer für eine einzige Person angesehen; in so weit ihnen aber gewisse, obgleich unabgesonderte Theile angewiesen sind, hat jeder Miteigenthümer das vollständige Eigenthum des ihm gehörigen Theiles.
+
+## § 362
+<!-- {"label":"§ 362","id":"NOR12018088","since":"1812-01-01"} -->
+
+**Rechte des Eigenthümers.**
+§ 362. Kraft des Rechtes, frey über sein Eigenthum zu verfügen, kann der vollständige Eigenthümer in der Regel seine Sache nach Willkühr benützen oder unbenützt lassen; er kann sie vertilgen, ganz oder zum Theile auf Andere übertragen, oder unbedingt sich derselben begeben, das ist, sie verlassen.
+
+## § 363
+<!-- {"label":"§ 363","id":"NOR12018089","since":"1812-01-01"} -->
+
+**Beschränkungen derselben.**
+§ 363. Eben diese Rechte genießen auch unvollständige, sowohl Ober- als Nutzungseigenthümer; nur darf der Eine nichts vornehmen, was mit dem Rechte des Andern im Widerspruche steht.
+
+## § 365
+<!-- {"label":"§ 365","id":"NOR12018093","since":"1812-01-01"} -->
+
+§ 365. Wenn es das allgemeine Beste erheischt, muß ein Mitglied des Staates gegen eine angemessene Schadloshaltung selbst das vollständige Eigenthum einer Sache abtreten.
+
+## § 366
+<!-- {"label":"§ 366","id":"NOR12018094","since":"1812-01-01"} -->
+
+**Klagen aus dem Eigenthumsrechte.**
+**a) Eigentliche Eigenthumsklage; wem und gegen wen sie gebühre?**
+§ 366. Mit dem Rechte des Eigenthümers jeden Andern von dem Besitze seiner Sache auszuschließen, ist auch das Recht verbunden, seine ihm vorenthaltene Sache von jedem Inhaber durch die Eigenthumsklage gerichtlich zu fordern. Doch steht dieses Recht demjenigen nicht zu, welcher eine Sache zur Zeit, da er noch nicht Eigenthümer war, in seinem eigenen Nahmen veräußert, in der Folge aber das Eigenthum derselben erlangt hat.
+
+## § 367
+<!-- {"label":"§ 367","id":"NOR12018095","since":"1812-01-01"} -->
+
+§ 367. Die Eigenthumsklage findet gegen den redlichen Besitzer einer beweglichen Sache nicht Statt, wenn er beweiset, daß er diese Sache entweder in einer öffentlichen Versteigerung, oder von einem zu diesem Verkehre befugten Gewerbsmanne, oder gegen Entgeld von jemanden an sich gebracht hat, dem sie der Kläger selbst zum Gebrauche, zur Verwahrung, oder in was immer für einer andern Absicht anvertrauet hatte. In diesen Fällen wird von den redlichen Besitzern das Eigenthum erworben, und dem vorigen Eigenthümer steht nur gegen jene, die ihm dafür verantwortlich sind, das Recht der Schadloshaltung zu.
+
+## § 368
+<!-- {"label":"§ 368","id":"NOR12018096","since":"1812-01-01"} -->
+
+§368. Wird aber bewiesen, daß der Besitzer entweder schon aus der Natur der an sich gebrachten Sache, oder aus dem auffallend zu geringen Preise derselben, oder aus den bekannten persönlichen Eigenschaften seines Vormannes, aus dessen Gewerbe oder andern Verhältnissen einen gegründeten Verdacht gegen die Redlichkeit seines Besitzes hätte schöpfen können; so muß er als ein unredlicher Besitzer die Sache dem Eigenthümer abtreten.
+
+## § 369
+<!-- {"label":"§ 369","id":"NOR12018097","since":"1812-01-01"} -->
+
+**Was dem Kläger zu beweisen obliege?**
+§ 369. Wer die Eigenthumsklage übernimmt, muß den Beweis führen, daß der Geklagte die eingeklagte Sache in seiner Macht habe, und daß diese Sache sein Eigenthum sey.
+
+## § 370
+<!-- {"label":"§ 370","id":"NOR12018098","since":"1812-01-01"} -->
+
+§ 370. Wer eine bewegliche Sache gerichtlich zurückfordert, muß sie durch Merkmahle beschreiben, wodurch sie von allen ähnlichen Sachen gleicher Gattung ausgezeichnet wird.
+
+## § 371
+<!-- {"label":"§ 371","id":"NOR12018099","since":"1812-01-01"} -->
+
+§ 371. Sachen, die sich auf diese Art nicht unterscheiden lassen, wie bares Geld mit anderm baren Gelde vermenget, oder auf den Ueberbringer lautende Schuldbriefe, sind also in der Regel kein Gegenstand der Eigenthumsklage; wenn nicht solche Umstände eintreten, aus denen der Kläger sein Eigenthumsrecht beweisen kann, und aus denen der Geklagte wissen mußte, daß er die Sache sich zuzuwenden nicht berechtiget sey.
+
+## § 372
+<!-- {"label":"§ 372","id":"NOR12018100","since":"1812-01-01"} -->
+
+**b) Eigenthumsklage aus dem rechtlich vermuteten Eigenthume des Klägers.**
+**Gegen welchen Besitzer diese Vermuthung eintrete?**
+§ 372. Wenn der Kläger mit dem Beweise des erworbenen Eigenthumes einer ihm vorenthaltenen Sache zwar nicht ausreicht, aber den gültigen Titel, und die echte Art, wodurch er zu ihrem Besitze gelangt ist, dargethan hat; so wird er doch in Rücksicht eines jeden Besitzers, der keinen, oder nur einen schwächern Titel seines Besitzes anzugeben vermag, für den wahren Eigenthümer gehalten.
+
+## § 373
+<!-- {"label":"§ 373","id":"NOR12018101","since":"1812-01-01"} -->
+
+§ 373. Wenn also der Geklagte die Sache auf eine unredliche oder unrechtmäßige Weise besitzt; wenn er keinen oder nur einen verdächtigen Vormann anzugeben vermag; oder, wenn er die Sache ohne Entgeld, der Kläger aber gegen Entgeld erhalten hat; so muß er dem Kläger weichen.
+
+## § 374
+<!-- {"label":"§ 374","id":"NOR12018102","since":"1812-01-01"} -->
+
+§ 374. Haben der Geklagte und der Kläger einen gleichen Titel ihres echten Besitzes, so gebühret dem Geklagten kraft des Besitzes der Vorzug.
+
+## § 375
+<!-- {"label":"§ 375","id":"NOR12018103","since":"1812-01-01"} -->
+
+§ 375. Wer eine Sache in fremdem Nahmen besitzt, kann sich gegen die Eigenthumsklage dadurch schützen, daß er seinen Vormann nahmhaft macht, und sich darüber ausweiset.
+
+## § 376
+<!-- {"label":"§ 376","id":"NOR12018104","since":"1812-01-01"} -->
+
+**Gesetzliche Folge:**
+**a) der Abläugnung des Besitzes;**
+§ 376. Wer den Besitz einer Sache vor Gericht läugnet, und dessen überwiesen wird, muß dem Kläger deßwegen allein schon den Besitz abtreten; doch behält er das Recht, in der Folge seine Eigenthumsklage anzustellen.
+
+## § 377
+<!-- {"label":"§ 377","id":"NOR12018105","since":"1812-01-01"} -->
+
+**b) des vorgegebenen Besitzes;**
+§ 377. Wer eine Sache, die er nicht besitzt, zu besitzen vorgibt, und den Kläger dadurch irre führt, haftet für allen daraus entstehenden Schaden.
+
+## § 378
+<!-- {"label":"§ 378","id":"NOR12018106","since":"1812-01-01"} -->
+
+**c) des aufgegebenen Besitzes der streitigen Sache.**
+§ 378. Wer eine Sache im Besitze hatte, und nach zugestellter Klage fahren ließ, muß sie dem Kläger, wenn dieser sich nicht an den wirklichen Inhaber halten will, auf seine Kosten zurück verschaffen, oder den außerordentlichen Werth derselben ersetzen.
+
+## § 379
+<!-- {"label":"§ 379","id":"NOR12018107","since":"1812-01-01"} -->
+
+**Was der Besitzer dem Eigenthümer erstatte.**
+§ 379. Was sowohl der redliche als unredliche Besitzer dem Eigenthümer in Ansehung des entgangenen Nutzens, oder des erlittenen Schadens zu ersetzen habe, ist in dem vorigen Hauptstücke bestimmt worden.
+
+## § 380
+<!-- {"label":"§ 380","id":"NOR12018108","since":"1812-01-01"} -->
+
+**Drittes Hauptstück.**
+**Von der Erwerbung des Eigenthumes durch Zueignung.**
+**Rechtliche Erfordernisse der Erwerbung.**
+§ 380. Ohne Titel und ohne rechtliche Erwerbungsart kann kein Eigenthum erlangt werden.
+
+## § 381
+<!-- {"label":"§ 381","id":"NOR12018109","since":"1812-01-01"} -->
+
+**Titel und Art der unmittelbaren Erwerbung.**
+**Die Zueignung.**
+§ 381. Bey freystehenden Sachen besteht der Titel in der angebornen Freyheit, sie in Besitz zu nehmen. Die Erwerbungsart ist die Zueignung, wodurch man sich einer freystehenden Sache bemächtigt, in der Absicht, sie als die seinige zu behandeln.
+
+## § 382
+<!-- {"label":"§ 382","id":"NOR12018110","since":"1812-01-01"} -->
+
+§ 382. Freystehende Sachen können von allen Mitgliedern des Staates durch die Zueignung erworben werden, in so fern dieses Befugniß nicht durch politische Gesetze eingeschränkt ist, oder einigen Mitgliedern das Vorrecht der Zueignung zusteht.
+
+## § 383
+<!-- {"label":"§ 383","id":"NOR12018111","since":"1812-01-01"} -->
+
+**1) Durch den Thierfang;**
+§ 383. Dieses gilt insbesondere von dem Thierfange. Wem das Recht zu jagen oder zu fischen gebühre; wie der übermäßige Anwachs des Wildes gehemmet, und der vom Wilde verursachte Schade ersetzet werde; wie der Honigraub, der durch fremde Bienen geschieht, zu verhindern sey; ist in den politischen Gesetzen festgesetzt. Wie Wilddiebe zu bestrafen seyn, wird in den Strafgesetzen bestimmt.
+
+## § 384
+<!-- {"label":"§ 384","id":"NOR12018112","since":"1812-01-01"} -->
+
+§ 384. Häusliche Bienenschwärme und andere zahme oder zahm gemachte Thiere sind kein Gegenstand des freyen Thierfanges, vielmehr hat der Eigenthümer das Recht, sie auf fremdem Grunde zu verfolgen; doch soll er dem Grundbesitzer den ihm etwa verursachten Schaden ersetzen. Im Falle, daß der Eigenthümer des Mutterstockes den Schwarm durch zwey Tage nicht verfolgt hat; oder, daß ein zahm gemachtes Thier durch zwey und vierzig Tage von selbst ausgeblieben ist, kann sie auf gemeinem Grunde jedermann; auf dem seinigen der Grundeigenthümer für sich nehmen, und behalten.
+
+## § 385
+<!-- {"label":"§ 385","id":"NOR12018113","since":"1812-01-01"} -->
+
+**2) durch das Finden freystehender Sachen;**
+§ 385. Keine Privat-Person ist berechtigt, die dem Staate durch die politischen Verordnungen vorbehaltenen Erzeugnisse sich zuzueignen.
+
+## § 386
+<!-- {"label":"§ 386","id":"NOR12018114","since":"1812-01-01"} -->
+
+§386. Bewegliche Sachen, welche der Eigenthümer nicht mehr als die seinigen behalten will, und daher verläßt, kann sich jedes Mitglied des Staates eigen machen.
+
+## § 387
+<!-- {"label":"§ 387","id":"NOR12018115","since":"1812-01-01"} -->
+
+§ 387. In wie fern Grundstücke wegen gänzlicher Unterlassung ihres Anbaues, oder Gebäude wegen der unterlassenen Herstellung für verlassen anzusehen, oder einzuziehen seyn, bestimmen die politischen Gesetze.
+
+## § 388
+<!-- {"label":"§ 388","id":"NOR12018116","since":"1812-01-01"} -->
+
+Vorschriften über das Finden:
+**a) verlorner Sachen;**
+§388. Es ist im Zweifel nicht zu vermuthen, daß jemand sein Eigenthum wolle fahren lassen; daher darf kein Finder eine gefundene Sache für verlassen ansehen und sich dieselbe zueignen. Noch weniger darf sich jemand des Strandrechtes anmaßen.
+
+## § 392
+<!-- {"label":"§ 392","id":"NOR12018120","since":"1812-01-01"} -->
+
+§392. Wird die gefundene Sache innerhalb der Jahresfrist von niemanden mit Recht angesprochen, so erhält der Finder das Recht, die Sache oder den daraus gelösten Werth zu benützen. Meldet sich der vorige Inhaber in der Folge, so muß ihm nach Abzug der Kosten und des Finderlohnes die Sache, oder der gelöste Werth sammt den etwa daraus gezogenen Zinsen zurückgestellt werden. Erst nach der Verjährungszeit erlangt der Finder, gleich einem redlichen Besitzer, das Eigenthumsrecht.
+
+## § 393
+<!-- {"label":"§ 393","id":"NOR12018121","since":"1812-01-01"} -->
+
+§393. Wer immer die in den §§388 - 392 angeführten Vorschriften außer Acht läßt, haftet für alle schädliche Folgen. Läßt sie der Finder außer Acht, so verwirkt er auch den Finderlohn, und macht sich zu Folge des Strafgesetzbuches noch überdieß nach Umständen des Betruges schuldig.
+
+## § 394
+<!-- {"label":"§ 394","id":"NOR12018122","since":"1812-01-01"} -->
+
+§394. Mehrern Personen, welche eine Sache zugleich gefunden haben, kommen in Rücksicht derselben gleiche Verbindlichkeiten und Rechte zu. Unter die Mitfinder wird auch derjenige gezählt, welcher zuerst die Sache entdeckt, und nach derselben gestrebt hat, obgleich ein Anderer sie früher an sich gezogen hätte.
+
+## § 395
+<!-- {"label":"§ 395","id":"NOR12018123","since":"1812-01-01"} -->
+
+**b) verborgener Gegenstände;**
+§395. Werden vergrabene, eingemauerte oder sonst verborgene Sachen eines unbekannten Eigenthümers entdeckt; muß die Anzeige so, wie bey dem Funde überhaupt, gemacht werden.
+
+## § 396
+<!-- {"label":"§ 396","id":"NOR12018124","since":"1812-01-01"} -->
+
+§396. Wird der Eigenthümer aus den äußerlichen Merkmalen oder andern Umständen entdeckt, so ist ihm die Sache zuzustellen; er muß aber, wenn er nicht beweisen kann, schon ehe Kenntniß davon gehabt zu haben, dem Finder den §391 ausgemessenen Finderlohn entrichten.
+
+## § 397
+<!-- {"label":"§ 397","id":"NOR12018125","since":"1812-01-01"} -->
+
+§397. In dem Falle, daß sich der Eigenthümer nicht sogleich erkennen läßt, muß die Obrigkeit nach den Vorschriften der §§390 - 392 verfahren.
+
+## § 398
+<!-- {"label":"§ 398","id":"NOR12018126","since":"1812-01-01"} -->
+
+**c) eines Schatzes.**
+§ 398. Bestehen die entdeckten Sachen in Geld, Schmuck oder andern Kostbarkeiten, die so lange im Verborgenen gelegen haben, daß man ihren vorigen Eigenthümer nicht mehr erfahren kann, dann heißen sie ein Schatz. Die Entdeckung eines Schatzes ist von der Obrigkeit der Landesstelle anzuzeigen.
+
+## § 399
+<!-- {"label":"§ 399","id":"NOR12018127","since":"1812-01-01"} -->
+
+§ 399. Von einem Schatze wird der dritte Theil zum Staatsvermögen gezogen. Von den zwey übrigen Drittheilen erhält Eines der Finder, das andere der Eigenthümer des Grundes. Ist das Eigenthum des Grundes getheilt, so fällt das Drittheil dem Ober - und Nutzungseigenthümer zu gleichen Theilen zu.
+
+## § 400
+<!-- {"label":"§ 400","id":"NOR12018128","since":"1812-01-01"} -->
+
+§ 400. Wer sich dabey einer unerlaubten Handlung schuldig gemacht; wer ohne Wissen und Willen des Nutzungseigenthümers den Schatz aufgesucht; oder den Fund verheimlichet hat; dessen Antheil soll dem Angeber; oder, wenn kein Angeber vorhanden ist, dem Staate zufallen.
+
+## § 401
+<!-- {"label":"§ 401","id":"NOR12018129","since":"1812-01-01"} -->
+
+§ 401. Finden Arbeitsleute zufälliger Weise einen Schatz, so gebührt ihnen als Findern ein Drittheil davon. Sind sie aber von dem Eigenthümer ausdrücklich zur Aufsuchung eines Schatzes gedungen worden, so müssen sie sich mit ihrem ordentlichen Lohne begnügen.
+
+## § 402
+<!-- {"label":"§ 402","id":"NOR12018130","since":"1812-01-01"} -->
+
+**3) von der Beute.**
+§ 402. Ueber das Recht der Beute und der von dem Feinde zurück erbeuteten Sachen, sind die Vorschriften in den Kriegsgesetzen enthalten.
+
+## § 403
+<!-- {"label":"§ 403","id":"NOR12018131","since":"1812-01-01"} -->
+
+**Von dem Rechte aus der Rettung einer fremden beweglichen Sache.**
+§ 403. Wer eine fremde bewegliche Sache von dem unvermeidlichen Verluste oder Untergange rettet, ist berechtigt, von dem rückfordernden Eigenthümer den Ersatz seines Aufwandes, und eine verhältnismäßige Belohnung von höchstens Zehen von Hundert zu fordern.
+
+## § 404
+<!-- {"label":"§ 404","id":"NOR12018132","since":"1812-01-01"} -->
+
+**Viertes Hauptstück.**
+**Von Erwerbung des Eigenthumes durch Zuwachs.**
+**Zuwachs.**
+§ 404. Zuwachs heißt alles, was aus einer Sache entsteht, oder neu zu derselben kommt, ohne daß es dem Eigenthümer von jemand Andern übergeben worden ist. Der Zuwachs wird durch Natur, durch Kunst, oder durch beyde zugleich bewirkt.
+
+## § 405
+<!-- {"label":"§ 405","id":"NOR12018133","since":"1812-01-01"} -->
+
+**I. Natürlicher Zuwachs:**
+**a) an Natur-Producten;**
+**b) Werfen der Thiere;**
+§ 405. Die natürlichen Früchte eines Grundes, nähmlich solche Nutzungen, die er, ohne bearbeitet zu werden, hervorbringt, als: Kräuter, Schwämme und dergleichen, wachsen dem Eigenthümer des Grundes, so wie alle Nutzungen, welche aus einem Thiere entstehen, dem Eigenthümer des Thieres zu.
+
+## § 406
+<!-- {"label":"§ 406","id":"NOR12018134","since":"1812-01-01"} -->
+
+§ 406. Der Eigenthümer eines Thieres, welches durch das Thier eines andern befruchtet wird, ist diesem keinen Lohn schuldig, wenn er nicht bedungen worden ist.
+
+## § 407
+<!-- {"label":"§ 407","id":"NOR12018135","since":"1812-01-01"} -->
+
+**c) Inseln;**
+§ 407. Wenn in der Mitte eines Gewässers eine Insel entsteht, so sind die Eigenthümer der nach der Länge derselben an beyden Ufern liegenden Grundstücke ausschließend befugt, die entstandene Insel in zwey gleichen Theilen sich zuzueignen, und nach Maß der Länge ihrer Grundstücke unter sich zu theilen. Entsteht die Insel auf der einen Hälfte des Gewässers, so hat der Eigenthümer des nähern Uferlandes allein darauf Anspruch. Inseln auf schiffbaren Flüssen bleiben dem Staate vorbehalten.
+
+## § 408
+<!-- {"label":"§ 408","id":"NOR12018136","since":"1812-01-01"} -->
+
+§ 408. Werden bloß durch die Austrocknung des Gewässers, oder durch desselben Theilung in mehrere Arme, Inseln gebildet, oder Grundstücke überschwemmt; so bleiben die Rechte des vorigen Eigenthumes unverletzt.
+
+## § 409
+<!-- {"label":"§ 409","id":"NOR12018137","since":"1812-01-01"} -->
+
+**d) vom verlassenen Wasserbeete;**
+§ 409. Wenn ein Gewässer sein Beet verläßt, so haben vor Allem die Grundbesitzer, welche durch den neuen Lauf des Gewässers Schaden leiden, das Recht, aus dem verlassenen Beete oder dessen Werthe entschädigt zu werden.
+
+## § 410
+<!-- {"label":"§ 410","id":"NOR12018138","since":"1812-01-01"} -->
+
+§ 410. Außer dem Falle einer solchen Entschädigung gehört das verlassene Beet, so wie von einer entstandenen Insel verordnet wird, den angränzenden Uferbesitzern.
+
+## § 411
+<!-- {"label":"§ 411","id":"NOR12018139","since":"1812-01-01"} -->
+
+**e) vom Anspühlen;**
+§ 411. Das Erdreich, welches ein Gewässer unmerklich an ein Ufer anspühlt, gehört dem Eigenthümer des Ufers.
+
+## § 412
+<!-- {"label":"§ 412","id":"NOR12018140","since":"1812-01-01"} -->
+
+**f) vom abgerissenen Lande**
+§ 412. Wird aber ein merklicher Erdtheil durch die Gewalt des Flusses an ein fremdes Ufer gelegt; so verliert der vorige Besitzer sein Eigenthumsrecht darauf nur in dem Falle, wenn er es in einer Jahresfrist nicht ausübt.
+
+## § 413
+<!-- {"label":"§ 413","id":"NOR12018141","since":"1812-01-01"} -->
+
+§ 413. Jeder Grundbesitzer ist befugt, sein Ufer gegen das Ausreißen des Flusses zu befestigen. Allein niemand darf solche Werke oder Pflanzungen anlegen, die den ordentlichen Lauf des Flusses verändern, oder die der Schiffahrt, den Mühlen, der Fischerey oder andern fremden Rechten nachtheilig werden könnten. Ueberhaupt können ähnliche Anlagen nur mit Erlaubniß der politischen Behörde gemacht werden.
+
+## § 414
+<!-- {"label":"§ 414","id":"NOR12018142","since":"1812-01-01"} -->
+
+**II. Künstlicher Zuwachs durch Verarbeitung oder Vereinigung überhaupt;**
+§ 414. Wer fremde Sachen verarbeitet; wer sie mit den seinigen vereinigt, vermengt, oder vermischt, erhält dadurch noch keinen Anspruch auf das fremde Eigenthum.
+
+## § 415
+<!-- {"label":"§ 415","id":"NOR12018143","since":"1812-01-01"} -->
+
+§ 415. Können dergleichen verarbeitete Sachen in ihren vorigen Stand zurückgebracht; vereinigte, vermengte oder vermischte Sachen wieder abgesondert werden; so wird einem jeden Eigenthümer das Seinige zurückgestellet, und demjenigen Schadloshaltung geleistet, dem sie gebührt. Ist die Zurücksetzung in den vorigen Stand, oder die Absonderung nicht möglich, so wird die Sache den Theilnehmern gemein; doch steht demjenigen, mit dessen Sache der Andere durch Verschulden die Vereinigung vorgenommen hat, die Wahl frey, ob er den ganzen Gegenstand gegen Ersatz der Verbesserung behalten, oder ihn dem Andern ebenfalls gegen Vergütung überlassen wolle. Der Schuld tragende Theilnehmer wird nach Beschaffenheit seiner redlichen oder unredlichen Absicht behandelt. Kann aber keinem Theile ein Verschulden beygemessen werden, so bleibt dem, dessen Antheil mehr werth ist, die Auswahl vorbehalten.
+
+## § 416
+<!-- {"label":"§ 416","id":"NOR12018144","since":"1812-01-01"} -->
+
+§ 416. Werden fremde Materialien nur zur Ausbesserung einer Sache verwendet, so fällt die fremde Materie dem Eigenthümer der Hauptsache zu, und dieser ist verbunden, nach Beschaffenheit seines redlichen oder unredlichen Verfahrens, dem vorigen Eigenthümer der verbrauchten Materialien den Werth derselben zu bezahlen.
+
+## § 417
+<!-- {"label":"§ 417","id":"NOR12018145","since":"1812-01-01"} -->
+
+**insbesondere bey einem Baue;**
+§ 417. Wenn jemand auf eigenem Boden ein Gebäude aufführet, und fremde Materialien dazu verwendet hat, so bleibt das Gebäude zwar sein Eigenthum; doch muß selbst ein redlicher Bauführer dem Beschädigten die Materialien, wenn er sie außer den im § 367 angeführten Verhältnissen an sich gebracht hat, nach dem gemeinen; ein unredlicher aber muß sie nach dem höchsten Preise, und überdieß noch allen anderweitigen Schaden ersetzen.
+
+## § 418
+<!-- {"label":"§ 418","id":"NOR12018146","since":"1812-01-01"} -->
+
+§ 418. Hat im entgegen gesetzen Falle jemand mit eigenen Materialien, ohne Wissen und Willen des Eigenthümers auf fremdem Grunde gebaut, so fällt das Gebäude dem Grundeigenthümer zu. Der redliche Bauführer kann den Ersatz der nothwendigen und nützlichen Kosten fordern; der unredliche wird gleich einem Geschäftsführer ohne Auftrag behandelt. Hat der Eigenthümer des Grundes die Bauführung gewußt, und sie nicht sogleich dem redlichen Bauführer untersagt, so kann er nur den gemeinen Werth für den Grund fordern.
+
+## § 419
+<!-- {"label":"§ 419","id":"NOR12018147","since":"1812-01-01"} -->
+
+§ 419. Ist das Gebäude auf fremdem Grunde, und aus fremden Materialien entstanden, so wächst auch in diesem Falle das Eigenthum desselben dem Grundeigenthümer zu. Zwischen dem Grundeigenthümer und dem Bauführer treten die nähmlichen Rechte und Verbindlichkeiten, wie in dem vorstehenden Paragraphe, ein, und der Bauführer muß dem vorigen Eigenthümer der Materialien, nach Beschaffenheit seiner redlichen oder unredlichen Absicht, den gemeinen oder den höchsten Werth ersetzen.
+
+## § 420
+<!-- {"label":"§ 420","id":"NOR12019257","since":"1812-01-01"} -->
+
+**III. Vermischter Zuwachs.**
+§ 420. Was bisher wegen der mit fremden Materialien aufgeführten Gebäude bestimmt worden ist, gilt auch für die Fälle, wenn ein Feld mit fremden Samen besäet, oder mit fremden Pflanzen besetzt worden ist. Ein solcher Zuwachs gehört dem Eigenthümer des Grundes, wenn anders die Pflanzen schon Wurzel geschlagen haben.
+
+## § 421
+<!-- {"label":"§ 421","id":"NOR12018148","since":"1812-01-01"} -->
+
+§ 421. Das Eigenthum eines Baumes wird nicht nach den Wurzeln, die sich in einem angränzenden Grunde verbreiten, sondern nach dem Stamme bestimmt, der aus dem Grunde hervorragt. Steht der Stamm auf den Gränzen mehrerer Eigenthümer, so ist ihnen der Baum gemein.
+
+## § 422
+<!-- {"label":"§ 422","id":"NOR12018149","since":"1812-01-01"} -->
+
+§422. Jeder Grundeigenthümer kann die Wurzeln eines fremden Baumes aus seinem Boden reißen, und die über seinem Luftraume hängenden Aeste abschneiden oder sonst benützen.
+
+## § 423
+<!-- {"label":"§ 423","id":"NOR12018150","since":"1812-01-01"} -->
+
+**Fünftes Hauptstück.**
+**Von Erwerbung des Eigenthumes durch Uebergabe.**
+**Mittelbare Erwerbung.**
+§ 423. Sachen, die schon einen Eigenthümer haben, werden mittelbar erworben, indem sie auf eine rechtliche Art von dem Eigenthümer auf einen Andern übergehen.
+
+## § 424
+<!-- {"label":"§ 424","id":"NOR12018151","since":"1812-01-01"} -->
+
+**Titel derselben.**
+§ 424. Der Titel der mittelbaren Erwerbung liegt in einem Vertrage; in einer Verfügung auf den Todesfall; in dem richterlichen Ausspruche; oder, in der Anordnung des Gesetzes.
+
+## § 425
+<!-- {"label":"§ 425","id":"NOR12018152","since":"1812-01-01"} -->
+
+**Mittelbare Erwerbungsart.**
+§ 425. Der bloße Titel gibt noch kein Eigenthum. Das Eigenthum und alle dingliche Rechte überhaupt können, außer den in dem Gesetze bestimmten Fällen, nur durch die rechtliche Uebergabe und Uebernahme erworben werden.
+
+## § 426
+<!-- {"label":"§ 426","id":"NOR12018153","since":"1812-01-01"} -->
+
+**Arten der Uebergabe;**
+**1) bey beweglichen Sachen:**
+**a) körperliche Uebergabe;**
+§ 426. Bewegliche Sachen können in der Regel nur durch körperliche Uebergabe von Hand zu Hand an einen Andern übertragen werden.
+
+## § 427
+<!-- {"label":"§ 427","id":"NOR12018154","since":"1812-01-01"} -->
+
+**b) Uebergabe durch Zeichen;**
+§ 427. Bey solchen beweglichen Sachen aber, welche ihrer Beschaffenheit nach keine körperliche Uebergabe zulassen, wie bey Schuldforderungen, Frachtgütern, bey einem Waarenlager oder einer andern Gesammtsache, gestattet das Gesetz die Uebergabe durch Zeichen; indem der Eigenthümer dem Uebernehmer die Urkunden, wodurch das Eigenthum dargethan wird, oder die Werkzeuge übergibt, durch die der Uebernehmer in den Stand gesetzt wird, ausschließend den Besitz der Sache zu ergreifen; oder, indem man mit der Sache ein Merkmahl verbindet, woraus jedermann deutlich erkennen kann, daß die Sache einem Andern überlassen worden ist.
+
+## § 428
+<!-- {"label":"§ 428","id":"NOR12018155","since":"1812-01-01"} -->
+
+**c) durch Erklärung.**
+§ 428. Durch Erklärung wird die Sache übergeben, wenn der Veräußerer auf eine erweisliche Art seinen Willen an den Tag legt, daß er die Sache künftig im Nahmen des Uebernehmers inne habe; oder, daß der Uebernehmer die Sache, welche er bisher ohne ein dingliches Recht inne hatte, künftig aus einem dinglichen Rechte besitzen solle.
+
+## § 429
+<!-- {"label":"§ 429","id":"NOR12018156","since":"1812-01-01"} -->
+
+**Folge in Rücksicht der übersendeten;**
+§ 429. In der Regel werden überschickte Sachen erst dann für übergeben gehalten, wenn sie der Uebernehmer erhält; es wäre denn, daß dieser die Ueberschickungsart selbst bestimmt oder genehmiget hätte.
+
+## § 430
+<!-- {"label":"§ 430","id":"NOR12018157","since":"1812-01-01"} -->
+
+**oder, an Mehrere veräußerten Sachen.**
+§ 430. Hat ein Eigenthümer eben dieselbe bewegliche Sache an zwey verschiedene Personen, an Eine mit, an die Andere ohne Uebergabe veräußert; so gebührt sie derjenigen, welcher sie zuerst übergeben worden ist; doch hat der Eigenthümer dem verletzten Theile zu haften.
+
+## § 438
+<!-- {"label":"§ 438","id":"NOR12018165","since":"1812-01-01"} -->
+
+**Bedingte Aufzeichnung in das öffentliche Buch; oder Vormerkung.**
+§ 438. Wenn derjenige, welcher das Eigenthum einer unbeweglichen Sache anspricht, darüber zwar eine glaubwürdige, aber nicht mit allen in den §§ 434 und 435 zur Einverleibung vorgeschriebenen Erfordernissen versehene Urkunde besitzt; so kann er doch, damit ihm niemand ein Vorrecht abgewinne, die bedingte Eintragung in das öffentliche Buch bewirken, welche Vormerkung (Pränotation) genannt wird. Dadurch erhält er ein bedingtes Eigenthumsrecht, und er wird, sobald er zu Folge richterlichen Ausspruches die Vormerkung gerechtfertiget hat, von der Zeit des nach gesetzlicher Ordnung eingereichten Vormerkungsgesuches, für den wahren Eigenthümer gehalten.
+
+## § 439
+<!-- {"label":"§ 439","id":"NOR12018166","since":"1812-01-01"} -->
+
+§ 439. Die geschehene Vormerkung muß sowohl demjenigen, der sie bewirkt hat, als auch seinem Gegner durch Zustellung zu eigenen Handen bekannt gemacht werden. Der Vormerkungswerber muß binnen vierzehn Tagen, vom Tage der erhaltenen Zustellung, die ordentliche Klage zum Erweise des Eigenthumrechtes einreichen; widrigen Falls soll die bewirkte Vormerkung auf Ansuchen des Gegners gelöschet werden.
+
+## § 440
+<!-- {"label":"§ 440","id":"NOR12018167","since":"1812-01-01"} -->
+
+**Vorschrift über die Colision der Einverleibungen.**
+§ 440. Hat der Eigenthümer eben dieselbe unbewegliche Sache zwey verschiedenen Personen überlassen; so fällt sie derjenigen zu, welche früher die Einverleibung angesucht hat.
+
+## § 441
+<!-- {"label":"§ 441","id":"NOR12018168","since":"1812-01-01"} -->
+
+**Folge der Erwerbung:**
+**a) in Rücksicht des Besitzes;**
+§ 441. So bald die Urkunde über das Eigenthumsrecht in das öffentliche Buch eingetragen ist, tritt der neue Eigenthümer in den rechtmäßigen Besitz.
+
+## § 442
+<!-- {"label":"§ 442","id":"NOR12018169","since":"1812-01-01"} -->
+
+**b) der damit verbundenen Rechte:**
+§ 442. Wer das Eigenthum einer Sache erwirbt, erlangt auch die damit verbundenen Rechte. Rechte, die auf die Person des Uebergebers eingeschränkt sind, kann er nicht übergeben. Ueberhaupt kann niemand einem Andern mehr Recht abtreten, als er selbst hat.
+
+## § 443
+<!-- {"label":"§ 443","id":"NOR12018170","since":"1812-01-01"} -->
+
+**c) Lasten.**
+§ 443. Mit dem Eigenthume unbeweglicher Sachen werden auch die darauf haftenden in den öffentlichen Büchern angemerkten Lasten übernommen. Wer diese Bücher nicht einsieht, leidet in allen Fällen für seine Nachlässigkeit. Andere Forderungen und Ansprüche, die jemand an den vorigen Eigenthümer hat, gehen nicht auf den neuen Erwerber über.
+
+## § 444
+<!-- {"label":"§ 444","id":"NOR12018171","since":"1812-01-01"} -->
+
+**Erlöschung des Eigenthumsrechtes.**
+§ 444. Das Eigenthum überhaupt kann durch den Willen des Eigenthümers; durch das Gesetz; und durch richterlichen Ausspruch verloren gehen. Das Eigenthum der unbeweglichen Sachen aber wird nur durch die Löschung aus den öffentlichen Büchern aufgehoben.
+
+## § 445
+<!-- {"label":"§ 445","id":"NOR12018172","since":"1812-01-01"} -->
+
+**Ausdehnung dieser Vorschriften auf andere dingliche Rechte.**
+§ 445. Nach den in diesem Hauptstücke über die Erwerbungs- und Erlöschungsart des Eigenthumsrechtes unbeweglicher Sachen gegebenen Vorschriften hat man sich auch bey den übrigen, auf unbewegliche Sachen sich beziehenden, dinglichen Rechten zu verhalten.
+
+## § 446
+<!-- {"label":"§ 446","id":"NOR12018173","since":"1812-01-01"} -->
+
+**Form und Vorsichten der Einverleibungen.**
+§ 446. Auf was Art und mit welchen Vorsichten überhaupt bey Einverleibung dinglicher Rechte vorzugehen sey, ist in den über die Einrichtung der Landtafeln und Grundbücher bestehenden besondern Anordnungen enthalten.
+
+## § 447
+<!-- {"label":"§ 447","id":"NOR12018174","since":"1812-01-01"} -->
+
+**Sechstes Hauptstück.**
+**Von dem Pfandrechte.**
+**Begriff von dem Pfandrechte und Pfande.**
+§ 447. Das Pfandrecht ist das dingliche Recht, welches dem Gläubiger eingeräumt wird, aus einer Sache, wenn die Verbindlichkeit zur bestimmten Zeit nicht erfüllt wird, die Befriedigung zu erlangen. Die Sache, worauf dem Gläubiger dieses Recht zusteht, heißt überhaupt ein Pfand.
+
+## § 448
+<!-- {"label":"§ 448","id":"NOR12018175","since":"1812-01-01"} -->
+
+**Arten des Pfandes.**
+§ 448. Als Pfand kann jede Sache dienen, die im Verkehre steht. Ist sie beweglich, so wird sie Handpfand, oder ein Pfand in enger Bedeutung genannt; ist sie unbeweglich, so heißt sie eine Hypothek oder ein Grundpfand.
+
+## § 449
+<!-- {"label":"§ 449","id":"NOR12018176","since":"1812-01-01"} -->
+
+**Titel des Pfandrechtes.**
+§ 449. Das Pfandrecht bezieht sich zwar immer auf eine gültige Forderung, aber nicht jede Forderung gibt einen Titel zur Erwerbung des Pfandrechtes. Dieser gründet sich auf das Gesetz; auf einen richterlichen Ausspruch; auf einen Vertrag; oder den letzten Willen des Eigenthümers.
+
+## § 450
+<!-- {"label":"§ 450","id":"NOR12018177","since":"1812-01-01"} -->
+
+§ 450. Die Fälle, in welchen das Gesetz jemanden das Pfandrecht einräumt, sind am gehörigen Orte dieses Gesetzbuches und bey dem Verfahren in Concurs-Fällen angegeben. In wie fern das Gericht ein Pfandrecht einräumen könne, bestimmt die Gerichtsordnung. Soll durch die Einwilligung des Schuldners oder eines Dritten, der seine Sache für ihn verhaftet, das Pfandrecht erworben werden; so dienen die Vorschriften von Verträgen und Vermächtnissen zur Richtschnur.
+
+## § 452
+<!-- {"label":"§ 452","id":"NOR12018179","since":"1812-01-01"} -->
+
+**c) durch symbolische Uebergabe;**
+§ 452. Bey Verpfändung derjenigen beweglichen Sachen, welche keine körperliche Uebergabe von Hand zu Hand zulassen, muß man sich, wie bey der Uebertragung des Eigenthumes (§ 427), solcher Zeichen bedienen, woraus jedermann die Verpfändung leicht erfahren kann. Wer diese Vorsicht unterläßt, haftet für die nachtheiligen Folgen.
+
+## § 453
+<!-- {"label":"§ 453","id":"NOR12018180","since":"1812-01-01"} -->
+
+**d) durch die Vormerkung.**
+§ 453. Findet die Einverleibung einer Forderung in die öffentlichen Bücher wegen Mangels gesetzmäßiger Förmlichkeit in der Urkunde nicht Statt; so kann sich der Gläubiger vormerken (pränotiren) lassen. Durch diese Vormerkung erhält er ein bedingtes Pfandrecht, welches, wenn die Forderung auf die oben §§ 438 und 439 angeführte Art gerechtfertiget worden ist, von dem Zeitpuncte des nach gesetzlicher Ordnung eingereichten Vormerkungsgesuches in ein unbedingtes übergeht.
+
+## § 454
+<!-- {"label":"§ 454","id":"NOR12018181","since":"1812-01-01"} -->
+
+**Erwerbung eines Afterpfandes.**
+§ 454. Der Pfandinhaber kann sein Pfand, in so weit er ein Recht darauf hat, einem Dritten wieder verpfänden, und in so fern wird es zum Afterpfande, wenn zugleich Letzerer sich dasselbe übergeben, oder die Afterverpfändung auf das Pfandrecht in die öffentlichen Bücher eintragen läßt.
+
+## § 455
+<!-- {"label":"§ 455","id":"NOR12018182","since":"1812-01-01"} -->
+
+§ 455. Wird der Eigenthümer von der weiteren Verpfändung benachrichtiget; so kann er seine Schuld nur mit Willen dessen, der das Afterpfand hat, dem Gläubiger abführen, oder er muß sie gerichtlich hinterlegen, sonst bleibt das Pfand dem Inhaber des Afterpfandes verhaftet.
+
+## § 456
+<!-- {"label":"§ 456","id":"NOR12018183","since":"1812-01-01"} -->
+
+**Verpfändung einer fremden Sache.**
+§456. Wird eine fremde bewegliche Sache ohne Einwilligung des Eigenthümers verpfändet, so hat dieser in der Regel zwar das Recht, sie zurück zu fordern; aber in solchen Fällen, in welchen die Eigenthumsklage gegen einen redlichen Besitzer nicht Statt hat (§367), ist er verbunden, entweder den redlichen Pfandinhaber schadlos zu halten, oder das Pfand fahren zu lassen, und sich mit dem Ersatzrechte gegen den Verpfänder zu begnügen.
+
+## § 457
+<!-- {"label":"§ 457","id":"NOR12018184","since":"1812-01-01"} -->
+
+**Objectiver Umfang des Pfandrechtes.**
+§ 457. Das Pfandrecht erstreckt sich auf alle zu dem freyen Eigenthume des Verpfänders gehörige Theile, auf Zuwachs und Zugehör des Pfandes, folglich auch auf die Früchte, in so lange sie noch nicht abgesondert oder bezogen sind. Wenn also ein Schuldner einem Gläubiger sein Gut, und einem andern später die Früchte desselben verpfändet; so ist die spätere Verpfändung nur in Rücksicht auf die schon abgesonderten und bezogenen Früchte wirksam.
+
+## § 458
+<!-- {"label":"§ 458","id":"NOR12018185","since":"1812-01-01"} -->
+
+**Rechte und Verbindlichkeiten des Pfandgläubigers:**
+**a) bey Entdeckung eines unzureichenden Pfandes;**
+§ 458. Wenn der Werth eines Pfandes durch Verschulden des Pfandgebers, oder wegen eines erst offenbar gewordenen Mangels der Sache zur Bedeckung der Schuld nicht mehr zureichend gefunden wird; so ist der Gläubiger berechtigt, von dem Pfandgeber ein anderes angemessenes Pfand zu fordern.
+
+## § 459
+<!-- {"label":"§ 459","id":"NOR12018186","since":"1812-01-01"} -->
+
+**b) vor dem Verfalle;**
+§ 459. Ohne Bewilligung des Pfandgebers darf der Gläubiger das Pfandstück nicht benützen; er muß es vielmehr genau bewahren, und, wenn es durch sein Verschulden in Verlust geräth, dafür haften. Geht es ohne sein Verschulden verloren, so verliert er deßwegen seine Forderung nicht.
+
+## § 460
+<!-- {"label":"§ 460","id":"NOR12018187","since":"1812-01-01"} -->
+
+§ 460. Hat der Gläubiger das Pfand weiter verpfändet; so haftet er selbst für einen solchen Zufall, wodurch das Pfand bey ihm nicht zu Grunde gegangen oder verschlimmert worden wäre.
+
+## § 461
+<!-- {"label":"§ 461","id":"NOR12018188","since":"1812-01-01"} -->
+
+**c) nach dem Verfalle der Forderung;**
+§ 461. Wird der Pfandgläubiger nach Verlauf der bestimmten Zeit nicht befriediget; so ist er befugt, die Feilbiethung des Pfandes gerichtlich zu verlangen. Das Gericht hat dabey nach Vorschrift der Gerichtsordnung zu verfahren.
+
+## § 462
+<!-- {"label":"§ 462","id":"NOR12018189","since":"1812-01-01"} -->
+
+§ 462. Vor der Feilbiethung des Gutes ist jedem darauf eingetragenen Pfandgläubiger die Einlösung der Forderung, wegen welcher die Feilbiethung angesucht worden, zu gestatten.
+
+## § 463
+<!-- {"label":"§ 463","id":"NOR12018190","since":"1812-01-01"} -->
+
+§ 463. Schuldner haben kein Recht, bey Versteigerung einer von ihnen verpfändeten Sache mitzubiethen.
+
+## § 464
+<!-- {"label":"§ 464","id":"NOR12018191","since":"1812-01-01"} -->
+
+§ 464. Wird der Schuldbetrag aus dem Pfande nicht gelöset, so ersetzt der Schuldner das Fehlende; ihm fällt aber auch das zu, was über den Schuldbetrag gelöset wird.
+
+## § 465
+<!-- {"label":"§ 465","id":"NOR12018192","since":"1812-01-01"} -->
+
+§ 465. In wie fern ein Pfandgläubiger sich an sein Pfand zu halten schuldig; oder, auf ein anderes Vermögen seines Schuldners zu greifen berechtigt sey, bestimmt die Gerichtsordnung.
+
+## § 466
+<!-- {"label":"§ 466","id":"NOR12018193","since":"1812-01-01"} -->
+
+§ 466. Hat der Schuldner während der Verpfändungszeit das Eigenthum der verpfändeten Sache auf einen Andern übertragen; so steht dem Gläubiger frey, erst sein persönliches Recht gegen den Schuldner, und dann seine volle Befriedigung an der verpfändeten Sache zu suchen.
+
+## § 467
+<!-- {"label":"§ 467","id":"NOR12018194","since":"1812-01-01"} -->
+
+**Erlöschung des Pfandrechtes.**
+§ 467. Wenn die verpfändete Sache zerstört wird; wenn sich der Gläubiger seines Rechtes darauf gesetzmäßig begibt; oder, wenn er sie dem Schuldner ohne Vorbehalt zurückstellt; so erlischt zwar das Pfandrecht, aber die Schuldforderung besteht noch.
+
+## § 468
+<!-- {"label":"§ 468","id":"NOR12018195","since":"1812-01-01"} -->
+
+§ 468. Das Pfandrecht erlischt ferner mit der Zeit, auf welche es eingeschränkt war, folglich auch mit dem zeitlichen Rechte des Pfandgebers auf die verpfändete Sache, wenn anders dieser Umstand dem Gläubiger bekannt war, oder aus den öffentlichen Büchern bekannt seyn konnte.
+
+## § 472
+<!-- {"label":"§ 472","id":"NOR12018200","since":"1812-01-01"} -->
+
+**Siebentes Hauptstück**
+**Von Dienstbarkeiten (Servituten)**
+**Begriff des Rechtes der Dienstbarkeit**
+§ 472. Durch das Recht der Dienstbarkeit wird ein Eigenthümer verbunden, zum Vortheile eines Andern in Rücksicht seiner Sache etwas zu dulden oder zu unterlassen. Es ist ein dingliches, gegen jeden Besitzer der dienstbaren Sache wirksames Recht.
+
+## § 473
+<!-- {"label":"§ 473","id":"NOR12018201","since":"1812-01-01"} -->
+
+**Eintheilung der Dienstbarkeiten in Grunddienstbarkeiten und persönliche;**
+§ 473. Wird das Recht der Dienstbarkeit mit dem Besitze eines Grundstückes zu dessen vortheilhafteren oder bequemeren Benützung verknüpft; so entsteht eine Grunddienstbarkeit; außer dem ist die Dienstbarkeit persönlich.
+
+## § 474
+<!-- {"label":"§ 474","id":"NOR12018202","since":"1812-01-01"} -->
+
+**in Feld- und Haus-Servituten.**
+§ 474. Grunddienstbarkeiten setzen zwey Grundbesitzer voraus, deren Einem als Verpflichteten das dienstbare; dem Andern als Berechtigten das herrschende Gut gehört. Das herrschende Grundstück ist entweder zur Landwirthschaft oder zu einem andern Gebrauche bestimmt; daher unterscheidet man auch die Feld- und Haus-Servituten.
+
+## § 475
+<!-- {"label":"§ 475","id":"NOR12018203","since":"1812-01-01"} -->
+
+**Gewöhnlichere Arten:**
+**a) der Haus-Servituten;**
+§ 475. Die Haus-Servituten sind gewöhnlich:
+1) Das Recht, eine Last seines Gebäudes auf ein fremdes Gebäude zu setzen;
+2) Einen Balken oder Sparren in eine fremde Wand einzufügen;
+3) Ein Fenster in der fremden Wand zu öffnen; es sey des Lichtes oder der Aussicht wegen;
+4) Ein Dach oder einen Erker über des Nachbars Luftraum zu bauen;
+5) Den Rauch durch des Nachbars Schorstein zu führen;
+6) Die Dachtraufe auf fremden Grund zu leiten;
+7) Flüssigkeiten auf des Nachbars Grund zu gießen oder durchzuführen.
+Durch diese und ähnliche Haus-Servituten wird ein Hausbesitzer befugt, etwas auf dem Grunde seines Nachbars vorzunehmen, was dieser dulden muß.
+
+## § 476
+<!-- {"label":"§ 476","id":"NOR12018204","since":"1812-01-01"} -->
+
+§ 476. Durch andere Haus-Servituten wird der Besitzer des dienstbaren Grundes verpflichtet, etwas zu unterlassen, was ihm sonst zu thun frey stand. Dergleichen sind:
+8) Sein Haus nicht zu erhöhen;
+9) Es nicht niedriger zu machen;
+10) Dem herrschenden Gebäude Licht und Luft;
+11) Oder Aussicht nicht zu benehmen;
+12) Die Dachtraufe seines Hauses von dem Grunde des Nachbars, dem sie zur Bewässerung seines Gartens oder zur Füllung seiner Cisterne, oder auf eine andere Art nützlich seyn kann, nicht abzuleiten.
+
+## § 477
+<!-- {"label":"§ 477","id":"NOR12018205","since":"1812-01-01"} -->
+
+**b) der Feld-Servituten.**
+§ 477. Die vorzüglichen Feld-Servituten sind:
+1) das Recht, einen Fußsteig, Viehtrieb oder Fahrweg auf fremden Grund und Boden zu halten;
+2) das Wasser zu schöpfen, das Vieh zu tränken, das Wasser ab- und herzuleiten;
+3) das Vieh zu hüthen und zu weiden;
+4) Holz zu fällen, verdorrte Aeste und Reiser zu sammeln, Eicheln zu lesen, Laub zu rechen;
+5) zu jagen, zu fischen, Vögel zu fangen;
+6) Steine zu brechen, Sand zu graben, Kalk zu brennen.
+
+## § 478
+<!-- {"label":"§ 478","id":"NOR12018206","since":"1812-01-01"} -->
+
+**Arten der persönlichen Dienstbarkeiten.**
+§ 478. Die persönlichen Servituten sind: der nöthige Gebrauch einer Sache; die Fruchtnießung; und die Wohnung.
+
+## § 479
+<!-- {"label":"§ 479","id":"NOR12018207","since":"1812-01-01"} -->
+
+**Unregelmäßige und Schein-Servituten.**
+§ 479. Es können aber auch Dienstbarkeiten, welche an sich Grunddienstbarkeiten sind, der Person allein; oder, es können Begünstigungen, die ordentlicher Weise Servituten sind, nur bloß auf Widerrufen zugestanden werden. Die Abweichungen von der Natur einer Servitut werden jedoch nicht vermuthet; wer sie behauptet, dem liegt der Beweis ob.
+
+## § 480
+<!-- {"label":"§ 480","id":"NOR12018208","since":"1812-01-01"} -->
+
+**Erwerbung des Rechtes der Dienstbarkeit. Titel zur Erwerbung.**
+§ 480. Der Titel zu einer Servitut ist auf einem Vertrage; auf einer letzten Willenserklärung; auf einem bey der Theilung gemeinschaftlicher Grundstücke erfolgten Rechtsspruche; oder endlich, auf Verjährung gegründet.
+
+## § 482
+<!-- {"label":"§ 482","id":"NOR12018210","since":"1812-01-01"} -->
+
+**Rechtsverhältnis bey den Dienstbarkeiten.**
+**Allgemeine Vorschriften über das Recht der Dienstbarkeit.**
+§ 482. Alle Servituten kommen darin überein, daß der Besitzer der dienstbaren Sache in der Regel nicht verbunden ist, etwas zu thun; sondern nur einem Andern die Ausübung eines Rechtes zu gestatten, oder das zu unterlassen, was er als Eigenthümer sonst zu thun berechtiget wäre.
+
+## § 483
+<!-- {"label":"§ 483","id":"NOR12018211","since":"1812-01-01"} -->
+
+§ 483. Daher muß auch der Aufwand zur Erhaltung und Herstellung der Sache, welche zur Dienstbarkeit bestimmt ist, in der Regel von dem Berechtigten getragen werden. Wenn aber diese Sache auch von dem Verpflichteten benützet wird; so muß er verhältnißmäßig zu dem Aufwande beytragen, und nur durch die Abtretung derselben an den Berechtigten kann er sich, auch ohne dessen Beystimmung, von dem Beytrage befreyen.
+
+## § 484
+<!-- {"label":"§ 484","id":"NOR12018212","since":"1812-01-01"} -->
+
+§ 484. Der Besitzer des herrschenden Gutes kann zwar sein Recht auf die ihm gefällige Art ausüben; doch dürfen Servituten nicht erweitert, sie müssen vielmehr, in so weit es ihre Natur und der Zweck der Bestellung gestattet, eingeschränkt werden.
+
+## § 486
+<!-- {"label":"§ 486","id":"NOR12018214","since":"1812-01-01"} -->
+
+§ 486. Ein Grundstück kann mehrern Personen zugleich dienstbar seyn, wenn anders die ältern Rechte eines Dritten nicht darunter leiden.
+
+## § 487
+<!-- {"label":"§ 487","id":"NOR12018215","since":"1812-01-01"} -->
+
+**Anwendung auf die Grunddienstbarkeiten: insbesondere auf das Recht, eine Last, einen Balken auf fremdem Gebäude zu haben oder den Rauch durchzuführen.**
+§ 487. Nach den hier aufgestellten Grundsätzen sind die Rechtsverhältnisse bey den besondern Arten der Servituten zu bestimmen. Wer also die Last des benachbarten Gebäudes zu tragen; die Einfügung des fremden Balkens an seiner Wand; oder, den Durchzug des fremden Rauches in seinem Schorsteine zu dulden hat; der muß verhältnißmäßig zur Erhaltung der dazu bestimmten Mauer, Säule, Wand oder des Schorsteines beytragen. Es kann ihm aber nicht zugemuthet werden, daß er das herrschende Gut unterstützen oder den Schorstein des Nachbars ausbessern lasse.
+
+## § 488
+<!-- {"label":"§ 488","id":"NOR12018216","since":"1812-01-01"} -->
+
+**Fensterrecht.**
+§ 488. Das Fensterrecht gibt nur auf Licht und Luft Anspruch; die Aussicht muß besonders bewilligt werden. Wer kein Recht zur Aussicht hat, kann angehalten werden, das Fenster zu vergittern. Mit dem Fensterrechte ist die Schuldigkeit verbunden, die Oeffnung zu verwahren; wer diese Verwahrung vernachlässiget, haftet für den daraus entstehenden Schaden.
+
+## § 489
+<!-- {"label":"§ 489","id":"NOR12018217","since":"1812-01-01"} -->
+
+**Recht der Dachtraufe.**
+§ 489. Wer das Recht der Dachtraufe besitzt, kann das Regenwasser auf das fremde Dach frey oder durch Rinnen abfließen lassen; er kann auch sein Dach erhöhen; doch muß er solche Vorkehrungen treffen, daß dadurch die Dienstbarkeit nicht lästiger werde. Eben so muß er häufig gefallenen Schnee zeitig hinwegräumen, wie auch die zum Abflusse bestimmten Rinnen unterhalten.
+
+## § 490
+<!-- {"label":"§ 490","id":"NOR12018218","since":"1812-01-01"} -->
+
+**Recht der Ableitung des Regenwassers.**
+§ 490. Wer das Recht hat, das Regenwasser von dem benachbarten Dache auf seinen Grund zu leiten, hat die Obliegenheit, für Rinnen, Wasserkästen und andere dazu gehörige Anstalten die Auslagen allein zu bestreiten.
+
+## § 491
+<!-- {"label":"§ 491","id":"NOR12018219","since":"1812-01-01"} -->
+
+§ 491. Erfordern die abzuführenden Flüssigkeiten Gräben und Canäle; so muß sie der Eigenthümer des herrschenden Grundes errichten; er muß sie auch ordentlich decken und reinigen, und dadurch die Last des dienstbaren Grundes erleichtern.
+
+## § 492
+<!-- {"label":"§ 492","id":"NOR12018220","since":"1812-01-01"} -->
+
+**Recht des Fußsteiges, Viehtriebes und Fahrweges.**
+§ 492. Das Recht des Fußsteiges begreift das Recht in sich, auf diesem Steige zu gehen, sich von Menschen tragen, oder andere Menschen zu sich kommen zu lassen. Mit dem Viehtriebe ist das Recht, einen Schiebkarren zu gebrauchen; und mit dem Fahrwege das Recht, mit Einem oder mehreren Zügen zu fahren, verbunden.
+
+## § 493
+<!-- {"label":"§ 493","id":"NOR12018221","since":"1812-01-01"} -->
+
+§ 493. Hingegen kann, ohne besondere Bewilligung, das Recht zu gehen, nicht auf das Recht, zu reiten, oder sich durch Thiere tragen zu lassen; weder das Recht des Viehtriebes auf das Recht, schwere Lasten über den dienstbaren Grund zu schleifen; noch das Recht zu fahren, auf das Recht, frey gelassenes Vieh darüber zu treiben, ausgedehnet werden.
+
+## § 494
+<!-- {"label":"§ 494","id":"NOR12018222","since":"1812-01-01"} -->
+
+§ 494. Zur Erhaltung des Weges, der Brücken und Stege tragen verhältnißmäßig alle Personen oder Grundbesitzer, denen der Gebrauch derselben zusteht, folglich auch der Besitzer des dienstbaren Grundes, so weit bey, als er davon Nutzen zieht.
+
+## § 495
+<!-- {"label":"§ 495","id":"NOR12018223","since":"1812-01-01"} -->
+
+**Raum hierzu.**
+§ 495. Der Raum für diese drey Servituten muß dem nöthigen Gebrauche und den Umständen des Ortes angemessen seyn. Werden Wege und Steige durch Ueberschwemmung oder durch einen andern Zufall unbrauchbar; so muß, bis zu der Herstellung in den vorigen Stand, wenn nicht schon die politische Behörde eine Vorkehrung getroffen hat, ein neuer Raum angewiesen werden.
+
+## § 496
+<!-- {"label":"§ 496","id":"NOR12018224","since":"1812-01-01"} -->
+
+**Recht, Wasser zu schöpfen.**
+§ 496. Mit dem Rechte, fremdes Wasser zu schöpfen, wird auch der Zugang zu demselben gestattet.
+
+## § 497
+<!-- {"label":"§ 497","id":"NOR12018225","since":"1812-01-01"} -->
+
+**Recht der Wasserleitung.**
+§ 497. Wer das Recht hat, Wasser von fremdem Grunde auf den seinigen; oder von seinem Grunde auf fremden zu leiten, ist auch berechtigt, die dazu nöthigen Röhren, Rinnen und Schleußen auf eigene Kosten anzulegen. Das nicht zu überschreitende Maß dieser Anlagen wird durch das Bedürfniß des herrschenden Grundes festgesetzt.
+
+## § 498
+<!-- {"label":"§ 498","id":"NOR12019258","since":"1812-01-01"} -->
+
+**Weiderecht.**
+§ 498. Ist bey Erwerbung des Weiderechtes die Gattung und die Anzahl des Triebviehes; ferner, die Zeit und das Maß des Genusses nicht bestimmt worden; so ist der ruhige dreyßigjährige Besitz zu schützen. In zweifelhaften Fällen dienen folgende Vorschriften zur Richtschnur.
+
+## § 499
+<!-- {"label":"§ 499","id":"NOR12018226","since":"1812-01-01"} -->
+
+**Gesetzliche Bestimmung:**
+**a) über die Gattung des Triebviehes;**
+§ 499. Das Weiderecht erstrecket sich, in so weit die politischen, und im Forstwesen gegebenen Verordnungen nicht entgegenstehen, auf jede Gattung von Zug-, Rind- und Schafvieh, aber nicht auf Schweine und Federvieh; eben so wenig in waldigen Gegenden auf Ziegen. Unreines, ungesundes und fremdes Vieh ist stets von der Weide ausgeschlossen.
+
+## § 500
+<!-- {"label":"§ 500","id":"NOR12018227","since":"1812-01-01"} -->
+
+**b) dessen Anzahl;**
+§ 500. Hat die Anzahl des Triebviehes während der letzten dreyßig Jahre abgewechselt; so muß aus dem Triebe der drey ersten Jahre die Mittelzahl angenommen werden. Erhellet auch diese nicht; so ist theils auf den Umfang, theils auf die Beschaffenheit der Weide billige Rücksicht zu nehmen, und dem Berechtigten wenigstens nicht gestattet, daß er mehr Vieh auf der fremden Weide halte, als er mit dem auf dem herrschenden Grunde erzeugten Futter durchwintern kann. Säugevieh wird nicht zur bestimmten Anzahl gerechnet.
+
+## § 501
+<!-- {"label":"§ 501","id":"NOR12018228","since":"1812-01-01"} -->
+
+**c) Triftzeit;**
+§ 501. Die Triftzeit wird zwar überhaupt durch den in jeder Feldmarke eingeführten unangefochtenen Gebrauch bestimmt: allein in keinem Falle darf der vermöge politischer Bestimmungen geordnete Wirthschaftsbetrieb durch die Behüthung verhindert, oder erschweret werden.
+
+## § 502
+<!-- {"label":"§ 502","id":"NOR12018229","since":"1812-01-01"} -->
+
+**d) Maß des Genusses.**
+§ 502. Der Genuß des Weiderechtes erstreckt sich auf keine andere Benutzung. Der Berechtigte darf weder Gras mähen, noch in der Regel den Eigenthümer des Grundstückes von der Mitweide ausschließen, am wenigsten aber die Substanz der Weide verletzen. Wenn ein Schade zu befürchten ist, muß er sein Vieh von einem Hirten hüthen lassen.
+
+## § 503
+<!-- {"label":"§ 503","id":"NOR12018230","since":"1812-01-01"} -->
+
+**Anwendung dieser Bestimmungen auf andere Servituten.**
+§ 503. Was bisher in Rücksicht auf das Weiderecht vorgeschrieben worden, ist verhältnißmäßig auch auf die Rechte des Thierfanges, des Holzschlages, des Steinbrechens und die übrigen Servituten anzuwenden. Glaubt jemand diese Rechte auf das Miteigenthum gründen zu können; so sind die darüber entstehenden Streitigkeiten nach den, in dem Hauptstücke von der Gemeinschaft des Eigenthumes, enthaltenen Grundsätzen zu entscheiden.
+
+## § 504
+<!-- {"label":"§ 504","id":"NOR12018231","since":"1812-01-01"} -->
+
+**Persönliche Dienstbarkeiten; insbesondere:**
+**1) das Recht des Gebrauches;**
+§ 504. Die Ausübung persönlicher Servituten wird, wenn nichts anderes verabredet worden ist, nach folgenden Grundsätzen bestimmt: Die Servitut des Gebrauches besteht darin, daß jemand befugt ist, eine fremde Sache, ohne Verletzung der Substanz, bloß zu seinem Bedürfnisse zu benützen.
+
+## § 505
+<!-- {"label":"§ 505","id":"NOR12018232","since":"1812-01-01"} -->
+
+**Bestimmung in Rücksicht der Nutzungen;**
+§ 505. Wer also das Gebrauchsrecht einer Sache hat, der darf, ohne Rücksicht auf sein übriges Vermögen, den seinem Stande, seinem Gewerbe, und seinem Hauswesen angemessenen Nutzen davon ziehen.
+
+## § 506
+<!-- {"label":"§ 506","id":"NOR12018233","since":"1812-01-01"} -->
+
+§ 506. Das Bedürfniß ist nach dem Zeitpuncte der Bewilligung des Gebrauches zu bestimmen. Nachfolgende Veränderungen in dem Stande oder Gewerbe des Berechtigten geben keinen Anspruch auf einen ausgedehnteren Gebrauch.
+
+## § 507
+<!-- {"label":"§ 507","id":"NOR12018234","since":"1812-01-01"} -->
+
+**der Substanz;**
+§ 507. Der Berechtigte darf die Substanz der ihm zum Gebrauche bewilligten Sache nicht verändern; er darf auch das Recht an keinen andern übertragen.
+
+## § 508
+<!-- {"label":"§ 508","id":"NOR12018235","since":"1812-01-01"} -->
+
+**und der Lasten;**
+§ 508. Alle Benützungen, die sich ohne Störung des Gebrauchsberechtigten aus der Sache schöpfen lassen, kommen dem Eigenthümer zu Statten. Dieser ist aber verbunden, alle ordentliche und außerordentliche, auf der Sache haftende Lasten zu tragen, und sie auf seine Kosten in gutem Stande zu erhalten. Nur wenn die Kosten denjenigen Nutzen übersteigen, der dem Eigenthümer übrig bleibt, muß der Berechtigte den Ueberschuß tragen, oder vom Gebrauche abstehen.
+
+## § 509
+<!-- {"label":"§ 509","id":"NOR12018236","since":"1812-01-01"} -->
+
+**2) der Fruchtnießung.**
+§ 509. Die Fruchtnießung ist das Recht, eine fremde Sache, mit Schonung der Substanz, ohne alle Einschränkung zu genießen.
+
+## § 510
+<!-- {"label":"§ 510","id":"NOR12018237","since":"1812-01-01"} -->
+
+**In wie fern sie sich auf verbrauchbare Sachen erstrecken könne.**
+§ 510. Verbrauchbare Sachen sind an sich selbst kein Gegenstand des Gebrauches oder der Fruchtnießung, sondern nur ihr Werth. Mit dem baren Gelde kann der Berechtigte nach Belieben verfügen; Wird aber ein bereits anliegendes Capital zum Fruchtgenusse oder Gebrauche bewilliget; so kann der Berechtigte nur die Zinsen fordern.
+
+## § 511
+<!-- {"label":"§ 511","id":"NOR12018238","since":"1812-01-01"} -->
+
+**Rechte und Verbindlichkeiten des Fruchtnießers.**
+§ 511. Der Fruchtnießer hat ein Recht auf den vollen, sowohl gewöhnlichen als ungewöhnlichen, Ertrag; ihm gehört daher auch die mit Beobachtung der bestehenden Bergwerksordnung erhaltene reine Ausbeute von Bergwerksantheilen, und das forstmäßig geschlagene Holz. Auf einen Schatz, welcher in dem zur Fruchtnießung bestimmten Grunde gefunden wird, hat er keinen Anspruch.
+
+## § 512
+<!-- {"label":"§ 512","id":"NOR12018239","since":"1812-01-01"} -->
+
+**Insbesondere:**
+**a) in Rücksicht der auf der Sache haftenden Lasten;**
+§ 512. Als ein reiner Ertrag kann aber nur das angesehen werden, was nach Abzug aller nöthigen Auslagen übrig bleibt. Der Fruchtnießer übernimmt also alle Lasten, welche zur Zeit der bewilligten Fruchtnießung mit der dienstbaren Sache verbunden waren, mithin auch die Zinsen der darauf eingetragenen Capitalien. Auf ihn fallen alle ordentliche und außerordentliche, von der Sache zu leistende Schuldigkeiten, in so fern sie aus den während der Dauer der Fruchtnießung gezogenen Nutzungen bestritten werden können; er trägt auch die Kosten, ohne welche die Früchte nicht erzielet werden.
+
+## § 513
+<!-- {"label":"§ 513","id":"NOR12018240","since":"1812-01-01"} -->
+
+**b) der Erhaltung der Sache;**
+§ 513. Der Fruchtnießer ist verbunden, die dienstbare Sache als ein guter Haushälter in dem Stande, in welchem er sie übernommen hat, zu erhalten, und aus dem Ertrage die Ausbesserungen, Ergänzungen und Herstellungen zu besorgen. Wird dessen ungeachtet der Werth der dienstbaren Sache bloß durch den rechtmäßigen Genuß ohne Verschulden des Fruchtnießers verringert; so ist er dafür nicht verantwortlich.
+
+## § 514
+<!-- {"label":"§ 514","id":"NOR12018241","since":"1812-01-01"} -->
+
+**c) der Bauführungen;**
+§ 514. Wenn der Eigenthümer Bauführungen, die durch das Alter des Gebäudes, oder durch einen Zufall nothwenig gemacht werden, auf Anzeige des Fruchtnießers auf seine Kosten besorgt; ist ihm der Fruchtnießer, nach Maß der dadurch verbesserten Fruchtnießung, die Zinsen des verwendeten Capitals zu vergüten schuldig.
+
+## § 515
+<!-- {"label":"§ 515","id":"NOR12018242","since":"1812-01-01"} -->
+
+§ 515. Kann oder will der Eigenthümer dazu sich nicht verstehen; so ist der Fruchtnießer berechtigt, entweder den Bau zu führen, und nach geendigter Fruchtnießung, gleich einem redlichen Besitzer, den Ersatz zu fordern; oder, für die durch Unterbleibung des Baues vermißte Fruchtnießung, eine angemessene Vergütung zu verlangen.
+
+## § 516
+<!-- {"label":"§ 516","id":"NOR12018243","since":"1812-01-01"} -->
+
+§ 516. Bauführungen, welche nicht nothwendig, obgleich sonst zur Vermehrung des Ertrages gedeihlich sind, ist der Fruchtnießer nicht verbunden, ohne vollständige Entschädigung, zu gestatten.
+
+## § 517
+<!-- {"label":"§ 517","id":"NOR12018244","since":"1812-01-01"} -->
+
+**d) der Meliorations-Kosten.**
+§ 517. Was der Fruchtnießer ohne Einwilligung des Eigenthümers zur Vermehrung fortdauernder Nutzungen verwendet hat, kann er zurücknehmen; eine Vergütung der aus der Verbesserung noch bestehenden Nutzungen aber kann er nur fordern, in so fern sie ein Geschäftsführer ohne Auftrag zu fordern berechtigt ist.
+
+## § 518
+<!-- {"label":"§ 518","id":"NOR12018245","since":"1812-01-01"} -->
+
+**Beweismittel darüber.**
+§ 518. Zur Erleichterung des Beweises der gegenseitigen Forderungen, sollen der Eigenthümer und der Fruchtnießer eine beglaubte Beschreibung aller dienstbaren Sachen aufnehmen lassen. Ist sie unterlassen worden; so wird vermuthet, daß der Fruchtnießer die Sache sammt allen zur ordentlichen Benützung derselben erforderlichen Stücken in brauchbarem Zustande von mittlerer Beschaffenheit erhalten habe.
+
+## § 519
+<!-- {"label":"§ 519","id":"NOR12018246","since":"1812-01-01"} -->
+
+**Zutheilung der Nutzungen bey Erlöschung der Fruchtnießung.**
+§ 519. Nach geendigter Fruchtnießung gehören die noch stehenden Früchte dem Eigenthümer; doch muß er die auf deren Erzielung verwendeten Kosten dem Fruchtnießer oder dessen Erben, gleich einem redlichen Besitzer, ersetzen. Auf andere Nutzungen haben der Fruchtnießer oder dessen Erben den Anspruch nach Maß der Dauer der Fruchtnießung.
+
+## § 520
+<!-- {"label":"§ 520","id":"NOR12018247","since":"1812-01-01"} -->
+
+**In wie fern der Gebrauchsberechtigte oder der Fruchtnießer zur Sicherstellung verbunden sey.**
+§ 520. In der Regel kann der Eigenthümer von dem Gebrauchsberechtigten oder Fruchtnießer nur bey einer sich äußernden Gefahr die Sicherstellung der Substanz verlangen. Wird sie nicht geleistet; so soll die Sache entweder dem Eigenthümer gegen eine billige Abfindung überlassen, oder nach Umständen in gerichtliche Verwaltung gegeben werden.
+
+## § 521
+<!-- {"label":"§ 521","id":"NOR12018248","since":"1812-01-01"} -->
+
+**3) Dienstbarkeit der Wohnung.**
+§ 521. Die Servitut der Wohnung ist das Recht, die bewohnbaren Theile eines Hauses zu seinem Bedürfnisse zu benützen. Sie ist also eine Servitut des Gebrauches von dem Wohngebäude. Werden aber jemanden alle bewohnbare Theile des Hauses, mit Schonung der Substanz, ohne Einschränkung zu genießen überlassen; so ist es eine Fruchtnießung des Wohngebäudes. Hiernach sind die oben gegebenen Vorschriften auf das rechtliche Verhältniß zwischen dem Berechtigten und dem Eigenthümer anzuwenden.
+
+## § 522
+<!-- {"label":"§ 522","id":"NOR12018249","since":"1812-01-01"} -->
+
+§ 522. In jedem Falle behält der Eigenthümer das Recht, über alle Theile des Hauses, die nicht zur eigentlichen Wohnung gehören, zu verfügen; auch darf ihm die nöthige Aufsicht über sein Haus nicht erschweret werden.
+
+## § 523
+<!-- {"label":"§ 523","id":"NOR12018250","since":"1812-01-01"} -->
+
+**Klagerecht in Rücksicht der Servituten.**
+§ 523. In Ansehung der Servituten findet ein doppeltes Klagerecht Statt. Man kann gegen den Eigenthümer das Recht der Servitut behaupten; oder, der Eigenthümer kann sich über die Anmaßung einer Servitut beschweren. Im ersten Falle muß der Kläger die Erwerbung der Servitut oder wenigstens den Besitz derselben als eines dinglichen Rechtes; im zweyten Falle muß er die Anmaßung der Servitut in seiner Sache beweisen.
+
+## § 524
+<!-- {"label":"§ 524","id":"NOR12018251","since":"1812-01-01"} -->
+
+**Erlöschung der Dienstbarkeiten.**
+**im Allgemeinen.**
+§ 524. Die Servituten erlöschen im Allgemeinen auf diejenigen Arten, wodurch nach dem dritten und vierten Hauptstücke des dritten Theiles Rechte und Verbindlichkeiten überhaupt aufgehoben werden.
+
+## § 525
+<!-- {"label":"§ 525","id":"NOR12018252","since":"1812-01-01"} -->
+
+**Besondere Anordnung bey deren Erlöschung:**
+**a) durch den Untergang des dienstbaren oder herrschenden Grundes;**
+§ 525. Der Untergang des dienstbaren oder des herrschenden Grundes stellt zwar die Dienstbarkeit ein; sobald aber der Grund, oder das Gebäude wieder in den vorigen Stand gesetzt ist, erhält die Servitut wieder ihre vorige Kraft.
+
+## § 526
+<!-- {"label":"§ 526","id":"NOR12018253","since":"1812-01-01"} -->
+
+**b) durch Vereinigung;**
+§ 526. Wenn das Eigenthum des dienstbaren und des herrschenden Grundes in Einer Person vereinigt wird, hört die Dienstbarkeit von selbst auf. Wird aber in der Folge Einer dieser vereinigten Gründe wieder veräußert, ohne daß inzwischen in den öffentlichen Büchern die Dienstbarkeit gelöschet worden; so ist der neue Besitzer des herrschenden Grundes befugt, die Servitut auszuüben.
+
+## § 527
+<!-- {"label":"§ 527","id":"NOR12018254","since":"1812-01-01"} -->
+
+**c) durch Zeitverlauf.**
+§ 527. Hat das bloß zeitliche Recht desjenigen, der die Servitut bestellt hat, oder die Zeit, auf welche sie beschränkt worden ist, dem Servituts-Inhaber aus öffentlichen Büchern, oder auf eine andere Art bekannt seyn können; so hört nach Verlauf dieser Zeit die Servitut von selbst auf.
+
+## § 528
+<!-- {"label":"§ 528","id":"NOR12018255","since":"1812-01-01"} -->
+
+§ 528. Eine Servitut, welche jemanden bis zur Zeit, da ein Dritter ein bestimmtes Alter erreicht, verliehen wird, erlischt erst zu der bestimmten Zeit, obschon der Dritte vor diesem Alter verstorben ist.
+
+## § 529
+<!-- {"label":"§ 529","id":"NOR12018256","since":"1812-01-01"} -->
+
+**Erlöschung der persönlichen Servituten insbesondere.**
+§ 529. Persönliche Servituten hören mit dem Tode auf. Werden sie ausdrücklich auf die Erben ausgedehnt; so sind im Zweifel nur die ersten gesetzlichen Erben darunter verstanden. Das einer Familie verliehene Recht aber geht auf alle Mitglieder derselben über. Die von einer Gemeinde oder einer andern moralischen Person erworbene persönliche Servitut dauert so lange, als die moralische Person besteht.
+
+## § 530
+<!-- {"label":"§ 530","id":"NOR12018257","since":"1812-01-01"} -->
+
+**Unanwendbarkeit auf beständige Renten.**
+§ 530. Beständige jährliche Renten sind keine persönliche Servitut, und können also ihrer Natur nach auf alle Nachfolger übertragen werden.
+
+## § 531
+<!-- {"label":"§ 531","id":"NOR12018258","since":"1812-01-01"} -->
+
+**Achtes Hauptstück.**
+**Von dem Erbrechte.**
+**Verlassenschaft.**
+§ 531. Der Inbegriff der Rechte und Verbindlichkeiten eines Verstorbenen, in so fern sie nicht in bloß persönlichen Verhältnissen gegründet sind, heißt desselben Verlassenschaft oder Nachlaß.
+
+## § 532
+<!-- {"label":"§ 532","id":"NOR12018259","since":"1812-01-01"} -->
+
+**Erbrecht und Erbschaft.**
+§ 532. Das ausschließende Recht, die ganze Verlassenschaft, oder einen in Beziehung auf das Ganze bestimmten Theil derselben (z. B. die Hälfte, ein Drittheil) in Besitz zu nehmen, heißt Erbrecht. Es ist ein dingliches Recht, welches gegen einen jeden, der sich der Verlassenschaft anmaßen will, wirksam ist. Derjenige, dem das Erbrecht gebührt, wird Erbe, und die Verlassenschaft in Beziehung auf den Erben, Erbschaft genannt.
+
+## § 533
+<!-- {"label":"§ 533","id":"NOR12018260","since":"1812-01-01"} -->
+
+**Titel zu dem Erbrechte.**
+§ 533. Das Erbrecht gründet sich auf den nach gesetzlicher Vorschrift erklärten Willen des Erblassers; auf einen nach dem Gesetze zulässigen Erbvertrag (§ 602), oder auf das Gesetz.
+
+## § 534
+<!-- {"label":"§ 534","id":"NOR12018261","since":"1812-01-01"} -->
+
+§ 534. Die erwähnten drey Arten des Erbrechtes können auch neben einander bestehen, so daß einem Erben ein in Beziehung auf das Ganze bestimmter Theil aus dem letzten Willen, dem andern aus dem Vertrage, und einem dritten aus dem Gesetze gebührt.
+
+## § 535
+<!-- {"label":"§ 535","id":"NOR12018262","since":"1812-01-01"} -->
+
+**Unterschied zwischen Erbschaft und Vermächtnis.**
+§ 535. Wird jemanden kein solcher Erbtheil, der sich auf den ganzen Nachlaß bezieht; sondern nur eine einzelne Sache, Eine oder mehrere Sachen von gewisser Gattung; eine Summe; oder ein Recht zugedacht; so heißt das Zugedachte, obschon dessen Werth den größten Theil der Verlassenschaft ausmacht, ein Vermächtniß (Legat), und derjenige, dem es hinterlassen worden, ist nicht als ein Erbe, sondern nur als ein Vermächtnißnehmer (Legatar) zu betrachten.
+
+## § 536
+<!-- {"label":"§ 536","id":"NOR12018263","since":"1812-01-01"} -->
+
+**Zeitpuncte des Erbanfalles.**
+§ 536. Das Erbrecht tritt erst nach dem Tode des Erblassers ein. Stirbt ein vermeintlicher Erbe vor dem Erblasser; so hat er das noch nicht erlangte Erbrecht auch nicht auf seine Erben übertragen können.
+
+## § 537
+<!-- {"label":"§ 537","id":"NOR12018264","since":"1812-01-01"} -->
+
+§ 537. Hat der Erbe den Erblasser überlebt; so geht das Erbrecht auch vor Uebernahme der Erbschaft, wie andere frey vererbliche Rechte, auf seine Erben über, wenn es anders durch Entsagung, oder auf eine andere Art noch nicht erloschen war.
+
+## § 538
+<!-- {"label":"§ 538","id":"NOR12018265","since":"1812-01-01"} -->
+
+**Fähigkeit zu erben.**
+§ 538. Wer ein Vermögen zu erwerben berechtigt ist, kann in der Regel auch erben. Hat jemand dem Rechte etwas zu erwerben überhaupt entsagt, oder auf eine bestimmte Erbschaft gültig Verzicht gethan, so ist er dadurch des Erbrechtes überhaupt, oder des Rechtes auf eine bestimmte Erbschaft verlustig geworden.
+
+## § 539
+<!-- {"label":"§ 539","id":"NOR12018266","since":"1812-01-01"} -->
+
+§ 539. In wie fern geistliche Gemeinden, oder deren Glieder erbfähig sind, bestimmen die politischen Vorschriften.
+
+## § 542
+<!-- {"label":"§ 542","id":"NOR12018269","since":"1812-01-01"} -->
+
+§ 542. Wer den Erblasser zur Erklärung des letzten Willens gezwungen, oder betrüglicher Weise verleitet, an der Erklärung, oder Abänderung des letzten Willens gehindert, oder einen von ihm bereits errichteten letzten Willen unterdrückt hat, ist von dem Erbrechte ausgeschlossen, und bleibt für allen einem Dritten dadurch zugefügten Schaden verantwortlich.
+
+## § 543
+<!-- {"label":"§ 543","id":"NOR12018270","since":"1812-01-01"} -->
+
+§ 543. Personen, welche des Ehebruches, oder der Blutschande gerichtlich geständig, oder überwiesen sind, werden unter sich von dem Erbrechte aus einer Erklärung des letzten Willens ausgeschlossen.
+
+## § 544
+<!-- {"label":"§ 544","id":"NOR12018271","since":"1812-01-01"} -->
+
+§ 544. In wiefern Landeseingeborne, die ihr Vaterland, oder die Kriegsdienste ohne ordentliche Erlaubniß verlassen haben, des Erbrechtes verlustig werden, bestimmen die politischen Verordnungen.
+
+## § 545
+<!-- {"label":"§ 545","id":"NOR12018272","since":"1812-01-01"} -->
+
+**Nach welchem Zeitpuncte die Fähigkeit zu beurtheilen.**
+§ 545. Die Erbfähigkeit kann nur nach dem Zeitpuncte des wirklichen Erbanfalles bestimmt werden. Dieser Zeitpunct ist in der Regel der Tod des Erblassers (§. 703).
+
+## § 546
+<!-- {"label":"§ 546","id":"NOR12018273","since":"1812-01-01"} -->
+
+§ 546. Eine später erlangte Erbfähigkeit gibt kein Recht, Anderen das zu entziehen, was ihnen bereits rechtmäßig angefallen ist.
+
+## § 547
+<!-- {"label":"§ 547","id":"NOR12018274","since":"1812-01-01"} -->
+
+**Wirkung der Annahme der Erbschaft.**
+§ 547. Der Erbe stellt, sobald er die Erbschaft angenommen hat, in Rücksicht auf dieselbe den Erblasser vor. Beyde werden in Beziehung auf einen Dritten für Eine Person gehalten. Vor der Annahme des Erben wird die Verlassenschaft so betrachtet, als wenn sie noch von dem Verstorbenen besessen würde.
+
+## § 548
+<!-- {"label":"§ 548","id":"NOR12018275","since":"1812-01-01"} -->
+
+§ 548. Verbindlichkeiten, die der Erblasser aus seinem Vermögen zu leisten gehabt hätte, übernimmt sein Erbe. Die von dem Gesetze verhängten Geldstrafen, wozu der Verstorbene noch nicht verurtheilt war, gehen nicht auf den Erben über.
+
+## § 549
+<!-- {"label":"§ 549","id":"NOR12018276","since":"1812-01-01"} -->
+
+§ 549. Zu den auf einer Erbschaft haftenden Lasten gehören auch die Kosten für das dem Gebrauche des Ortes, dem Stande und dem Vermögen des Verstorbenen angemessene Begräbniß.
+
+## § 550
+<!-- {"label":"§ 550","id":"NOR12018277","since":"1812-01-01"} -->
+
+§ 550. Mehrere Erben werden in Ansehung ihres gemeinschaftlichen Erbrechtes für Eine Person angesehen. Sie stehen in dieser Eigenschaft vor der gerichtlichen Uebergabe (Einantwortung) der Erbschaft alle für Einen und Einer für Alle. In wie fern sie nach der erfolgten Uebergabe zu haften haben, wird in dem Hauptstücke von der Besitznehmung der Erbschaft bestimmt.
+
+## § 552
+<!-- {"label":"§ 552","id":"NOR12018279","since":"1812-01-01"} -->
+
+**Neuntes Hauptstück.**
+**Von der Erklärung des letzten Willens überhaupt und den Testamenten insbesondere.**
+**Erklärung des letzten Willens.**
+§ 552. Die Anordnung, wodurch ein Erblasser sein Vermögen, oder einen Theil desselben Einer oder mehreren Personen widerruflich auf den Todesfall überläßt, heißt eine Erklärung des letzten Willens.
+
+## § 553
+<!-- {"label":"§ 553","id":"NOR12018280","since":"1812-01-01"} -->
+
+**Erfordernisse:**
+**I. Innere Form.**
+§ 553. Wird in einer letzten Anordnung ein Erbe eingesetzt, so heißt sie Testament; enthält sie aber nur andere Verfügungen, so heißt sie Codicill.
+
+## § 554
+<!-- {"label":"§ 554","id":"NOR12018281","since":"1812-01-01"} -->
+
+**Zutheilung der Erbschaft:**
+**a) wenn nur Ein Erbe;**
+§ 554. Hat der Erblasser einen einzigen Erben, ohne ihn auf einen Theil der Verlassenschaft zu beschränken, unbestimmt eingesetzt; so erhält er den ganzen Nachlaß. Ist aber dem einzigen Erben nur ein in Beziehung auf das Ganze bestimmter Erbtheil ausgemessen worden; so fallen die übrigen Theile den gesetzlichen Erben zu.
+
+## § 555
+<!-- {"label":"§ 555","id":"NOR12019259","since":"1812-01-01"} -->
+
+**b) wenn mehrere ohne Theilung;**
+§ 555. Sind ohne Vorschrift einer Theilung mehrere Erben eingesetzt worden, so theilen sie zu gleichen Theilen.
+
+## § 556
+<!-- {"label":"§ 556","id":"NOR12018282","since":"1812-01-01"} -->
+
+**c) wenn alle in bestimmten Theilen;**
+§ 556. Sind mehrere Erben und zwar alle in bestimmten Erbtheilen, die aber das Ganze nicht erschöpfen, eingesetzt worden, so fallen die übrigen Theile den gesetzlichen Erben zu. Hat aber der Erblasser die Erben zum ganzen Nachlasse berufen; so haben die gesetzlichen Erben keinen Anspruch, obschon er in der Berechnung der Beträge, oder in der Aufzählung der Erbstücke etwas übergangen hätte.
+
+## § 557
+<!-- {"label":"§ 557","id":"NOR12018283","since":"1812-01-01"} -->
+
+**d) wenn einige mit Theilen, andere ohne Theile eingesetzt sind.**
+§ 557. Wird unter mehrern eingesetzten Erben einigen ein bestimmter Theil (z. B. ein Drittheil, ein Sechstheil), andern aber nichts Bestimmtes ausgemessen; so erhalten diese den übrigen Nachlaß zu gleichen Theilen.
+
+## § 558
+<!-- {"label":"§ 558","id":"NOR12018284","since":"1812-01-01"} -->
+
+§ 558. Bleibt nichts übrig, so muß von sämmtlichen bestimmten Theilen für den unbestimmt eingesetzten Erben verhältnismäßig so viel abgezogen werden, daß er einen gleichen Antheil mit demjenigen erhalte, der am geringsten bedacht worden ist. Sind die Theile der Erben gleich groß, so haben sie an den unbestimmt eingesetzten Erben so viel abzugeben, daß er einen gleichen Antheil mit ihnen empfange. In allen andern Fällen, wo ein Erblasser sich verrechnet hat, ist die Theilung auf eine Art vorzunehmen, wodurch der Wille des Erblassers nach den über das Ganze erklärten Verhältnissen auf das möglichste erfüllt wird.
+
+## § 559
+<!-- {"label":"§ 559","id":"NOR12018285","since":"1812-01-01"} -->
+
+**Welche Erben als Eine Person betrachtet werden.**
+§ 559. Treffen unter den eingesetzten Erben solche Personen zusammen, wovon einige bey der gesetzlichen Erbfolge gegen die übrigen als Eine Person angesehen werden müssen, (z. B. die Bruderskinder gegen den Bruder des Erblassers); so werden sie auch bey der Theilung aus dem Testamente nur als Eine Person betrachtet. Ein Körper, eine Gemeinde, eine Versammlung (z. B. die Armen) werden immer nur für Eine Person gerechnet.
+
+## § 560
+<!-- {"label":"§ 560","id":"NOR12018286","since":"1812-01-01"} -->
+
+**Recht des Zuwachses.**
+§ 560. Wenn alle Erben ohne Bestimmung der Theile, oder in dem allgemeinen Ausdrucke einer gleichen Theilung zur Erbschaft berufen werden, und es kann, oder will einer der Erben von seinem Erbrechte keinen Gebrauch machen; so wächst der erledigte Theil den übrigen eingesetzten Erben zu.
+
+## § 561
+<!-- {"label":"§ 561","id":"NOR12018287","since":"1812-01-01"} -->
+
+§ 561. Sind Ein oder mehrere Erben mit, ein anderer oder mehrere ohne Bestimmung des Erbtheiles eingesetzt; so wächst der erledigte Theil nur dem einzelnen, oder den mehrern noch übrigen, unbestimmt eingesetzten Erben zu.
+
+## § 562
+<!-- {"label":"§ 562","id":"NOR12018288","since":"1812-01-01"} -->
+
+§ 562. Einem bestimmt eingesetzten Erben gebührt in keinem Falle das Zuwachsrecht. Wenn also kein unbestimmt eingesetzter Erbe übrig ist; so fällt ein erledigter Erbtheil nicht einem noch übrigen, für einen bestimmten Theil eingesetzten, sondern dem gesetzlichen Erben zu.
+
+## § 563
+<!-- {"label":"§ 563","id":"NOR12018289","since":"1812-01-01"} -->
+
+§ 563. Wer den erledigten Erbtheil erhält, übernimmt auch die damit verknüpften Lasten, in sofern sie nicht auf persönliche Handlungen des eingesetzten Erben eingeschränkt sind.
+
+## § 564
+<!-- {"label":"§ 564","id":"NOR12018290","since":"1812-01-01"} -->
+
+§ 564. Der Erblasser muß den Erben selbst einsetzen; er kann dessen Ernennung nicht dem Ausspruche eines Dritten überlassen.
+
+## § 565
+<!-- {"label":"§ 565","id":"NOR12018291","since":"1812-01-01"} -->
+
+**Die Erklärung muß überlegt, bestimmt und frey seyn.**
+§ 565. Der Wille des Erblassers muß bestimmt, nicht durch bloße Bejahung eines ihm gemachten Vorschlages; er muß im Zustande der vollen Besonnenheit, mit Ueberlegung und Ernst, frey von Zwang, Betrug, und wesentlichem Irrthume erkläret werden.
+
+## § 566
+<!-- {"label":"§ 566","id":"NOR12018292","since":"1812-01-01"} -->
+
+Ursachen der Unfähigkeit zu testiren:
+1) Mangel der Besonnenheit;
+§ 566. Wird bewiesen, daß die Erklärung im Zustande der Raserey, des Wahnsinnes, Blödsinnes, oder der Trunkenheit geschehen sey, so ist sie ungültig.
+
+## § 567
+<!-- {"label":"§ 567","id":"NOR12018293","since":"1812-01-01"} -->
+
+§ 567. Wenn behauptet wird, daß der Erblasser, welcher den Gebrauch des Verstandes verloren hatte, zur Zeit der letzten Anordnung bey voller Besonnenheit gewesen sey: so muß die Behauptung durch Kunstverständige, oder durch obrigkeitliche Personen, die den Gemüthszustand des Erblassers genau erforschten, oder durch andere zuverlässige Beweise außer Zweifel gesetzt werden.
+
+## § 570
+<!-- {"label":"§ 570","id":"NOR12018296","since":"1812-01-01"} -->
+
+**4) wesentlicher Irrthum;**
+§ 570. Ein wesentlicher Irrthum des Erblassers macht die Anordnung ungültig. Der Irrthum ist wesentlich, wenn der Erblasser die Person, welche er bedenken, oder den Gegenstand, welchen er vermachen wollte, verfehlet hat.
+
+## § 571
+<!-- {"label":"§ 571","id":"NOR12018297","since":"1812-01-01"} -->
+
+§ 571. Zeigt sich, daß die bedachte Person, oder die vermachte Sache nur unrichtig benannt, oder beschrieben worden, so ist die Verfügung gültig.
+
+## § 572
+<!-- {"label":"§ 572","id":"NOR12018298","since":"1812-01-01"} -->
+
+§ 572. Auch wenn der von dem Erblasser angegebene Beweggrund falsch befunden wird, bleibt die Verfügung gültig; es wäre denn erweislich, daß der Wille des Erblassers einzig und allein auf diesem irrigen Beweggrunde beruht habe.
+
+## § 573
+<!-- {"label":"§ 573","id":"NOR12018299","since":"1812-01-01"} -->
+
+**5) Ordensgelübde;**
+§ 573. Ordenspersonen sind in der Regel nicht befugt, zu testiren: allein, wenn der Orden eine besondere Begünstigung, daß seine Glieder testiren können, erlangt hat; wenn Ordenspersonen die Auflösung von den Gelübden erhalten haben; wenn sie durch Aufhebung ihres Ordens, Stiftes oder Klosters aus ihrem Stande getreten sind; oder, wenn sie in einem solchen Verhältnisse angestellt sind, daß sie vermöge der politischen Verordnungen nicht mehr als Angehörige des Ordens, Stiftes oder Klosters angesehen werden, sondern vollständiges Eigenthum erwerben können; so ist es ihnen erlaubt, durch Erklärung des letzten Willens darüber zu verfügen.
+
+## § 575
+<!-- {"label":"§ 575","id":"NOR12018301","since":"1812-01-01"} -->
+
+**Zeitpunct der Gültigkeit der Anordnung.**
+§ 575. Ein rechtsgültig erklärter letzter Wille kann durch später eintretende Hindernisse seine Gültigkeit nicht verlieren.
+
+## § 576
+<!-- {"label":"§ 576","id":"NOR12018302","since":"1812-01-01"} -->
+
+§ 576. Einen anfänglich ungültigen letzten Willen macht die später erfolgte Aufhebung des Hindernisses nicht gültig. Wird in diesem Falle keine neue Verfügung getroffen; so tritt das gesetzliche Erbrecht ein.
+
+## § 577
+<!-- {"label":"§ 577","id":"NOR12018303","since":"1812-01-01"} -->
+
+**II. Aeußere Form der Erklärungen des letzten Willens;**
+§ 577. Man kann außergerichtlich oder gerichtlich, schriftlich oder mündlich; schriftlich aber mit, oder ohne Zeugen testiren.
+
+## § 578
+<!-- {"label":"§ 578","id":"NOR12018304","since":"1812-01-01"} -->
+
+**1) der außergerichtlichen schriftlichen;**
+§ 578. Wer schriftlich, und ohne Zeugen testiren will, der muß das Testament oder Codicill eigenhändig schreiben, und eigenhändig mit seinem Nahmen unterfertigen. Die Beysetzung des Tages, des Jahres, und des Ortes, wo der letzte Wille errichtet wird, ist zwar nicht nothwendig, aber zur Vermeidung der Streitigkeiten räthlich.
+
+## § 580
+<!-- {"label":"§ 580","id":"NOR12018306","since":"1812-01-01"} -->
+
+§ 580. Ein Erblasser, welcher nicht schreiben kann, muß nebst Beobachtung der in dem vorigen § vorgeschriebenen Förmlichkeiten, anstatt der Unterschrift sein Handzeichen, und zwar in Gegenwart aller drey Zeugen, eigenhändig beysetzen. Zur Erleichterung eines bleibenden Beweises, wer der Erblasser sey, ist es auch vorsichtig, daß Einer der Zeugen den Nahmen des Erblassers als Nahmensunterfertiger beysetze.
+
+## § 582
+<!-- {"label":"§ 582","id":"NOR12018308","since":"1812-01-01"} -->
+
+§ 582. Eine Verfügung des Erblassers durch Beziehung auf einen Zettel oder auf einen Aufsatz, ist nur dann von Wirkung, wenn ein solcher Aufsatz mit allen zur Gültigkeit einer letzten Willenserklärung nöthigen Erfordernissen versehen ist. Außer dem können dergleichen von dem Erblasser angezeigte schriftliche Bemerkungen nur zur Erläuterung seines Willens angewendet werden.
+
+## § 583
+<!-- {"label":"§ 583","id":"NOR12018309","since":"1812-01-01"} -->
+
+§ 583. In der Regel gilt ein und derselbe Aufsatz nur für Einen Erblasser. Die Ausnahme in Rücksicht der Ehegatten ist in dem Hauptstücke von den Ehe-Pacten enthalten.
+
+## § 584
+<!-- {"label":"§ 584","id":"NOR12018310","since":"1812-01-01"} -->
+
+§ 584. Einem Erblasser, welcher die zu einem schriftlichen Testamente erforderlichen Förmlichkeiten nicht beobachten kann, oder will, steht frey, ein mündliches Testament zu errichten.
+
+## § 585
+<!-- {"label":"§ 585","id":"NOR12018311","since":"1812-01-01"} -->
+
+2) der außergerichtlichen mündlichen;
+§ 585. Wer mündlich testiret, muß vor drey fähigen Zeugen, welche zugleich gegenwärtig, und zu bestätigen fähig sind, daß in der Person des Erblassers kein Betrug oder Irrthum unterlaufen sey, ernstlich seinen letzten Willen erklären. Es ist zwar nicht nothwendig, aber vorsichtig, daß die Zeugen entweder alle gemeinschaftlich, oder ein jeder für sich zur Erleichterung des Gedächtnisses, die Erklärung des Erblassers entweder selbst aufzeichnen, oder, so bald als möglich, aufzeichnen lassen.
+
+## § 587
+<!-- {"label":"§ 587","id":"NOR12018313","since":"1812-01-01"} -->
+
+3) der gerichtlichen.
+§ 587. Der Erblasser kann auch vor einem Gerichte schriftlich oder mündlich testiren. Die schriftliche Anordnung muß von dem Erblasser wenigstens eigenhändig unterschrieben seyn, und dem Gerichte persönlich übergeben werden. Das Gericht hat den Erblasser auf den Umstand, daß seine eigenhändige Unterschrift beygerückt seyn müsse, aufmerksam zu machen, dann den Aufsatz gerichtlich zu versiegeln, und auf dem Umschlage anzumerken, wessen letzter Wille darin enthalten sey. Ueber das Geschäft ist ein Protokoll aufzunehmen, und der Aufsatz gegen Ausstellung eines Empfangscheines gerichtlich zu hinterlegen.
+
+## § 588
+<!-- {"label":"§ 588","id":"NOR12018314","since":"1812-01-01"} -->
+
+§ 588. Will der Erblasser seinen Willen mündlich erklären; so ist die Erklärung in ein Protokoll aufzunehmen, und dasselbe eben so, wie in dem vorhergehenden §. von dem schriftlichen Aufsatze gemeldet worden ist, versiegelt zu hinterlegen.
+
+## § 589
+<!-- {"label":"§ 589","id":"NOR12018315","since":"1812-01-01"} -->
+
+§ 589. Das Gericht, welches die schriftliche oder mündliche Erklärung des letzten Willens aufnimmt, muß wenigstens aus zwey eidlich verpflichteten Gerichtspersonen bestehen, deren einer in dem Orte, wo die Erklärung aufgenommen wird, das Richteramt zusteht. Die Zeugenschaft der zweyten Gerichtsperson, außer dem Richter, können auch zwey andere Zeugen vertreten.
+
+## § 590
+<!-- {"label":"§ 590","id":"NOR12018316","since":"1812-01-01"} -->
+
+§ 590. Im Nothfalle können die erst bestimmten Personen sich in die Wohnung des Erblassers begeben, seinen letzten Willen schriftlich oder mündlich aufnehmen, und dann das Geschäft mit Beysetzung des Tages, Jahres und Ortes zu Protokoll bringen.
+
+## § 594
+<!-- {"label":"§ 594","id":"NOR12018320","since":"1812-01-01"} -->
+
+§ 594. Ein Erbe oder Legatar ist in Rücksicht des ihm zugedachten Nachlasses kein fähiger Zeuge, und eben so wenig dessen Gatte, Aeltern, Kinder, Geschwister, oder in eben dem Grade verschwägerte Personen und die besoldeten Hausgenossen. Die Verfügung muß, um gültig zu seyn, von dem Erblasser eigenhändig geschrieben; oder, durch drey von den gedachten Personen verschiedene Zeugen bestätigt werden.
+
+## § 595
+<!-- {"label":"§ 595","id":"NOR12018321","since":"1812-01-01"} -->
+
+§ 595. Wenn der Erblasser demjenigen, welcher den letzten Willen schreibt, oder dessen Ehegatten, Kindern, Aeltern, Geschwistern, oder in eben dem Grade verschwägerten Personen einen Nachlaß bestimmt; so muß die Anordnung auf die im vorhergehenden §. erwähnte Art außer Zweifel gesetzt seyn.
+
+## § 596
+<!-- {"label":"§ 596","id":"NOR12018322","since":"1812-01-01"} -->
+
+§ 596. Was von der Unbefangenheit und Fähigkeit des Zeugen, die Person des Erblassers außer Zweifel zu setzen, verordnet wird, ist auch auf die gerichtlichen Personen, die einen letzten Willen aufnehmen, anzuwenden.
+
+## § 598
+<!-- {"label":"§ 598","id":"NOR12018324","since":"1812-01-01"} -->
+
+§ 598. Zu diesen begünstigten letzten Anordnungen werden nur zwey Zeugen erfordert, wovon Einer das Testament schreiben kann. Bey Gefahr einer Ansteckung ist auch nicht nöthig, daß beyde zugleich gegenwärtig seyn.
+
+## § 599
+<!-- {"label":"§ 599","id":"NOR12018325","since":"1812-01-01"} -->
+
+§599. Sechs Monathe nach geendigter Schifffahrt oder Seuche verlieren die begünstigten letzten Willenserklärungen ihre Kraft.
+
+## § 600
+<!-- {"label":"§ 600","id":"NOR12018326","since":"1812-01-01"} -->
+
+§ 600. Die Begünstigungen der Militär-Testamente sind in den Militär-Gesetzen enthalten.
+
+## § 601
+<!-- {"label":"§ 601","id":"NOR12018327","since":"1812-01-01"} -->
+
+**Ungültigkeit der unförmlichen letzten Anordnungen.**
+§ 601. Wenn der Erblasser Eines der hier vorgeschriebenen, und nicht ausdrücklich der bloßen Vorsicht überlassenen Erfordernisse nicht beobachtet hat; so ist die letzte Willenserklärung ungültig.
+
+## § 602
+<!-- {"label":"§ 602","id":"NOR12018328","since":"1812-01-01"} -->
+
+**Erbverträge sind nur unter Ehegatten gültig.**
+§ 602. Erbverträge über die ganze Verlassenschaft, oder einen in Beziehung auf das Ganze bestimmten Theil derselben, können nur unter Ehegatten gültig geschlossen werden. Die Vorschriften hierüber sind in dem Hauptstücke von den Ehe-Pacten enthalten.
+
+## § 603
+<!-- {"label":"§ 603","id":"NOR12018329","since":"1812-01-01"} -->
+
+**Von Schenkungen auf den Todesfall. Beziehung.**
+§ 603. In wie fern eine Schenkung auf den Todesfall als ein Vertrag, oder als ein letzter Wille zu betrachten sey, wird in dem Hauptstücke von den Schenkungen bestimmt.
+
+## § 604
+<!-- {"label":"§ 604","id":"NOR12018330","since":"1812-01-01"} -->
+
+**Zehntes Hauptstück.**
+**Von Nacherben und Fideicommissen.**
+**Gemeine Substitution.**
+§ 604. Jeder Erblasser kann für den Fall, daß der eingesetzte Erbe die Erbschaft nicht erlangt, Einen; und wenn auch dieser sie nicht erlangt, einen zweyten, und im gleichen Falle einen dritten, oder auch noch mehrere Nacherben berufen. Diese Anordnung heißt eine gemeine Substitution. Der in der Reihe zunächst Berufene wird Erbe.
+
+## § 605
+<!-- {"label":"§ 605","id":"NOR12018331","since":"1812-01-01"} -->
+
+§ 605. Hat der Erblasser aus den bestimmten Fällen, daß der ernannte Erbe nicht Erbe seyn kann, oder, daß er nicht Erbe seyn will, nur Einen ausgedrückt; so ist der andere Fall ausgeschlossen.
+
+## § 606
+<!-- {"label":"§ 606","id":"NOR12018332","since":"1812-01-01"} -->
+
+**Rechte aus derselben.**
+§ 606. Die dem Erben aufgelegten Lasten werden auch auf den an seine Stelle tretenden Nacherben ausgedehnt, wofern sie nicht durch den ausdrücklichen Willen, oder die Beschaffenheit der Umstände, auf die Person des Erben eingeschränkt sind.
+
+## § 607
+<!-- {"label":"§ 607","id":"NOR12018333","since":"1812-01-01"} -->
+
+§ 607. Sind die Miterben allein wechselseitig zu Nacherben berufen worden; so wird angenommen, daß der Erblasser die in der Einsetzung ausgemessenen Theile auch auf die Substitution ausdehnen wollte. Wird aber in der Substitution, außer den Miterben, noch sonst jemand berufen, so fällt der erledigte Erbtheil Allen zu gleichen Theilen zu.
+
+## § 608
+<!-- {"label":"§ 608","id":"NOR12018334","since":"1812-01-01"} -->
+
+**Fideicommissarische;**
+§ 608. Der Erblasser kann seinen Erben verpflichten, daß er die angetretene Erbschaft nach seinem Tode, oder in andern bestimmten Fällen, einem zweyten ernannten Erben überlasse. Diese Anordnung wird eine fideicommissarische Substitution genannt. Die fideicommissarische Substitution begreift stillschweigend die gemeine in sich.
+
+## § 609
+<!-- {"label":"§ 609","id":"NOR12018335","since":"1812-01-01"} -->
+
+**In wie fern die Aeltern ihren Kindern subsituiren dürfen.**
+§ 609. Auch die Aeltern können ihren Kindern, selbst in dem Falle, daß diese zu testiren unfähig sind, nur in Rücksicht des Vermögens, das sie ihnen hinterlassen, einen Erben oder Nacherben ernennen.
+
+## § 610
+<!-- {"label":"§ 610","id":"NOR12018336","since":"1812-01-01"} -->
+
+**Stillschweigende fideicommissarische Substitution.**
+§ 610. Hat der Erblasser dem Erben verbothen, über den Nachlaß zu testiren; so ist es eine fideicommissarische Substitution, und der Erbe muß den Nachlaß für seine gesetzlichen Erben aufbewahren. Das Verboth, die Sache zu veräußern, schließt das Recht, darüber zu testiren, nicht aus.
+
+## § 611
+<!-- {"label":"§ 611","id":"NOR12018337","since":"1812-01-01"} -->
+
+**Einschränkung der fideicommissarischen Substitution.**
+§ 611. Die Reihe, in welcher die fideicommissarischen Erben auf einander folgen sollen, wird, wenn sie Alle Zeitgenossen des Erblassers sind, gar nicht beschränkt, sie kann sich auf den Dritten, Vierten und noch weiter ausdehnen.
+
+## § 612
+<!-- {"label":"§ 612","id":"NOR12018338","since":"1812-01-01"} -->
+
+§ 612. Sind es nicht Zeitgenossen, sondern solche Nacherben, die zur Zeit des errichteten Testamentes noch nicht geboren sind; so kann sich die fideicommissarische Substitution in Rücksicht auf Geldsummen, und andere bewegliche Sachen bis auf den zweyten Grad erstrecken. In Ansehung unbeweglicher Güter gilt sie nur auf den ersten Grad; doch wird bey Bestimmung der Grade nur derjenige Nacherbe gezählt, welcher zum Besitze der Erbschaft gelangt ist.
+
+## § 613
+<!-- {"label":"§ 613","id":"NOR12018339","since":"1812-01-01"} -->
+
+**Rechte des Erben bey einer fideicommissarischen Substitution.**
+§ 613. Bis der Fall der fideicommissarischen Substitution eintritt, kommt dem eingesetzten Erben das eingeschränkte Eigenthumsrecht, mit den Rechten und Verbindlichkeiten eines Fruchtnießers zu.
+
+## § 614
+<!-- {"label":"§ 614","id":"NOR12018340","since":"1812-01-01"} -->
+
+**Auslegung der Substitutionen.**
+§ 614. Ist eine Substitution zweifelhaft ausgedrückt so ist sie auf eine solche Art auszulegen, wodurch die Freyheit des Erben, über das Eigenthum zu verfügen, am mindesten eingeschränkt wird.
+
+## § 616
+<!-- {"label":"§ 616","id":"NOR12018342","since":"1812-01-01"} -->
+
+§ 616. Insbesondere verliert die einem Sinnlosen gemachte fideicommissarische Substitution (§§: 608 - 609) ihre Kraft, wenn bewiesen wird, daß er zur Zeit seiner letzten Anordnung bey voller Besonnenheit war; oder, wenn ihm das Gericht wegen erlangten Verstandgebrauches die freye Verwaltung des Vermögens eingeräumt hat; und die Substitution lebt nicht wieder auf, ob er gleich wegen Rückfalls wieder unter einen Curator gesetzt worden ist, und in der Zwischenzeit keine letzte Anordnung errichtet hat.
+
+## § 617
+<!-- {"label":"§ 617","id":"NOR12018343","since":"1812-01-01"} -->
+
+§ 617. Die von einem Erblasser seinem Kinde zur Zeit, da es noch keine Nachkommenschaft hatte, gemachte Substitution erlischt, wenn dasselbe erbfähige Nachkommen hinterlassen hat.
+
+## § 647
+<!-- {"label":"§ 647","id":"NOR12018372","since":"1812-01-01"} -->
+
+**Eilftes Hauptstück.**
+**Von Vermächtnissen.**
+**Von wem, wie und wem legiret;**
+§ 647. Zur Gültigkeit eines Vermächtnisses (§. 535) ist nothwendig, daß es von einem fähigen Erblasser, einer Person, die zu erben fähig ist, durch eine gültige letzte Willenserklärung hinterlassen werde.
+
+## § 648
+<!-- {"label":"§ 648","id":"NOR12018373","since":"1812-01-01"} -->
+
+§ 648. Der Erblasser kann auch Einem oder mehrern Miterben ein Vermächtniß vorausbestimmen, in Rücksicht desselben sind sie nur als Legatare zu betrachten.
+
+## § 649
+<!-- {"label":"§ 649","id":"NOR12018374","since":"1812-01-01"} -->
+
+**und wer mit der Entrichtung des Vermächtnisses beschweret werden könne.**
+§ 649. Die Vermächtnisse fallen in der Regel allen Erben, selbst in dem Falle, daß die einem Miterben gehörige Sache vermacht worden ist, nach Maß ihres Erbtheiles zur Last. Es hängt jedoch von dem Erblasser ab, ob er die Abführung des Legats einem Miterben, oder auch einem Legatar besonders auftragen wolle.
+
+## § 650
+<!-- {"label":"§ 650","id":"NOR12018375","since":"1812-01-01"} -->
+
+§ 650. Ein Legatar kann sich von der vollständigen Erfüllung des ihm aufgetragenen weitern Vermächtnisses aus dem Grunde, daß es den Werth des ihm zugedachten Legats übersteige, nicht entschlagen. Nimmt er aber das Legat nicht an; so muß derjenige, dem es zufällt, den Auftrag übernehmen, oder das ihm zugefallene Vermächtniß dem darauf gewiesenen Vermächtnißnehmer überlassen.
+
+## § 651
+<!-- {"label":"§ 651","id":"NOR12018376","since":"1812-01-01"} -->
+
+§ 651. Ein Erblasser, welcher ein Legat einer gewissen Classe von Personen, als: Verwandten, Dienstpersonen oder Armen zugedacht hat, kann die Vertheilung, welchen aus diesen Personen, und, was jeder zukommen soll, dem Erben oder einem Dritten überlassen. Hat der Erblasser hierüber nichts bestimmt; so bleibt die Wahl dem Erben vorbehalten.
+
+## § 652
+<!-- {"label":"§ 652","id":"NOR12018377","since":"1812-01-01"} -->
+
+**Substitutionen bey Vermächtnissen.**
+§ 652. Der Erblasser kann bey einem Vermächtnisse eine gemeine, oder fideicommissarische Substitution anordnen; dabey sind die in dem vorigen Hauptstücke gegebenen Vorschriften anzuwenden.
+
+## § 653
+<!-- {"label":"§ 653","id":"NOR12018378","since":"1812-01-01"} -->
+
+**Gegenstände eines Vermächtnisses.**
+§ 653. Alles, was im gemeinen Verkehre steht: Sachen, Rechte, Arbeiten, und andere Handlungen, die einen Werth haben, können vermacht werden.
+
+## § 654
+<!-- {"label":"§ 654","id":"NOR12018379","since":"1812-01-01"} -->
+
+§ 654. Werden Sachen vermacht, die zwar im gemeinen Verkehre stehen, die aber der Legatar zu besitzen für seine Person unfähig ist, so wird ihm der ordentliche Werth vergütet.
+
+## § 655
+<!-- {"label":"§ 655","id":"NOR12018380","since":"1812-01-01"} -->
+
+**Allgemeine Auslegungsregel bey Vermächtnissen.**
+§ 655. Worte werden auch bey Vermächtnissen in ihrer gewöhnlichen Bedeutung genommen; es müßte denn bewiesen werden, daß der Erblasser mit gewissen Ausdrücken einen ihm eigenen besondern Sinn zu verbinden gewohnt gewesen ist; oder, daß das Vermächtniß sonst ohne Wirkung wäre.
+
+## § 656
+<!-- {"label":"§ 656","id":"NOR12018381","since":"1812-01-01"} -->
+
+**Besondere Vorschriften über das Vermächtnis;**
+**a) von Sachen einer gewissen Gattung;**
+§ 656. Hat der Erblasser Eine oder mehrere Sachen von gewisser Gattung, aber ohne eine nähere Bestimmung, vermacht, und sind mehrere solche Sachen in der Verlassenschaft vorhanden; so steht dem Erben die Wahl zu. Er muß aber ein Stück wählen, wovon der Legatar Gebrauch machen kann. Wird dem Legatar überlassen, Eine von den mehrern Sachen zu nehmen oder zu wählen; so kann er auch die beste wählen.
+
+## § 657
+<!-- {"label":"§ 657","id":"NOR12018382","since":"1812-01-01"} -->
+
+§ 657. Wenn der Erblasser Eine oder mehrere Sachen von gewisser Gattung ausdrücklich nur aus seinem Eigenthume vermacht hat, und es finden sich dergleichen gar nicht in der Verlassenschaft; so verliert das Vermächtniß seine Wirkung. Finden sie sich nicht in der verordneten Menge; so muß sich der Legatar mit den vorhandenen begnügen.
+
+## § 658
+<!-- {"label":"§ 658","id":"NOR12018383","since":"1812-01-01"} -->
+
+§ 658. Vermacht der Erblasser Eine oder mehrere Sachen von gewisser Gattung nicht ausdrücklich aus seinem Eigenthume, und es finden sich dergleichen nicht in der Verlassenschaft; so muß der Erbe sie dem Legatar in einer, dessen Stande und Bedürfnissen angemessenen, Eigenschaft verschaffen. Das Legat einer Summe Geldes verbindet den Erben zur Zahlung derselben, ohne Rücksicht, ob bares Geld in der Verlassenschaft vorhanden sey oder nicht.
+
+## § 659
+<!-- {"label":"§ 659","id":"NOR12018384","since":"1812-01-01"} -->
+
+§ 659. Der Erblasser kann die Auswahl, welche Sache aus mehrern der Legatar haben soll, auch einem Dritten überlassen. Schlägt sie dieser aus oder ist er vor getroffener Auswahl gestorben; so bestimmt die Gerichtsbehörde das Legat mit Rücksicht auf den Stand und das Bedürfniß des Legatars. Diese gerichtliche Bestimmung tritt auch in dem Falle ein, daß der Legatar vor der ihm überlassenen Auswahl verstorben ist.
+
+## § 660
+<!-- {"label":"§ 660","id":"NOR12018385","since":"1812-01-01"} -->
+
+**b) das Vermächtniß einer bestimmten Sache;**
+§ 660. Das Vermächtniß einer bestimmten Sache kann von dem Legatar, wenn es in Einer oder in verschiedenen Anordnungen wiederholt wird, nicht zugleich in Natur, und dem Werthe nach verlangt werden. Andere Vermächtnisse, ob sie gleich eine Sache der nähmlichen Art oder den nähmlichen Betrag enthalten, gebühren dem Legatar so oft, als sie wiederhohlt worden sind.
+
+## § 661
+<!-- {"label":"§ 661","id":"NOR12018386","since":"1812-01-01"} -->
+
+§ 661. Das Vermächtniß ist ohne Wirkung, wenn das vermachte Stück zur Zeit der letzten Anordnung schon ein Eigenthum des Legatars war. Hat er es später an sich gebracht; so wird ihm der ordentliche Werth bezahlt. Wenn er es aber von dem Erblasser selbst und zwar unentgeldlich erhalten hat, ist das Vermächtniß für aufgehoben zu halten.
+
+## § 662
+<!-- {"label":"§ 662","id":"NOR12018387","since":"1812-01-01"} -->
+
+**c) einer fremden Sache;**
+§ 662. Das Vermächtniß einer fremden Sache, die weder dem Erblasser, noch dem Erben oder Legatar, welcher sie einem Dritten leisten soll, gehört, ist wirkungslos. Gebührt den erwähnten Personen ein Antheil oder Anspruch an der Sache; so ist das Vermächtniß nur von diesem Anspruche oder Antheile zu verstehen. Ist die vermachte Sache verpfändet oder belastet; so übernimmt der Empfänger auch die darauf haftenden Lasten. Wenn aber der Erblasser ausdrücklich verordnet, daß eine bestimmte fremde Sache gekauft, und dem Legatar geleistet werden solle, der Eigenthümer hingegen sie um den Schätzungspreis nicht veräußern will; so ist dem Legatar dieser Werth zu entrichten.
+
+## § 663
+<!-- {"label":"§ 663","id":"NOR12018388","since":"1812-01-01"} -->
+
+**d) einer Forderung;**
+§ 663. Das Vermächtniß einer Forderung, die der Erblasser an den Legatar zu machen hat, verpflichtet den Erben, den Schuldschein zurückzustellen; oder, dem Legatar die Befreyung von der Schuld und den rückständigen Zinsen auszufertigen.
+
+## § 664
+<!-- {"label":"§ 664","id":"NOR12018389","since":"1812-01-01"} -->
+
+§ 664. Vermacht der Erblasser jemanden eine Forderung, die er an einen Dritten zu stellen hat; so muß der Erbe die Forderung sammt den rückständigen und weiter laufenden Zinsen dem Legatar überlassen.
+
+## § 665
+<!-- {"label":"§ 665","id":"NOR12018390","since":"1812-01-01"} -->
+
+§ 665. Das Vermächtniß der Schuld, die der Erblasser dem Legatar zu entrichten hat, hat die Wirkung, daß der Erbe die von dem Erblasser bestimmt ausgedrückte, oder von dem Legatar ausgewiesene Schuld anerkennen, und sie, ohne Rücksicht auf die in der Schuldverschreibung enthaltenen Bedingungen oder Fristen, längstens in der zur Abführung der übrigen Legate bestimmten Zeitfrist berichtigen muß. Den gefährdeten Gläubigern des Erblassers aber kann dessen Anerkennung nicht zum Nachtheile gereichen.
+
+## § 666
+<!-- {"label":"§ 666","id":"NOR12018391","since":"1812-01-01"} -->
+
+§ 666. Die Erlassung der Schuld ist nur von den gegenwärtigen, nicht auch von den erst nach dem errichteten Vermächtnisse entstandenen Schulden zu verstehen. Wird durch ein Vermächtniß das Pfandrecht, oder die Bürgschaft erlassen; so folgt daraus nicht, daß auch die Schuld erlassen worden sey. Werden die Zahlungsfristen verlängert, so müssen doch die Zinsen fort bezahlt werden.
+
+## § 667
+<!-- {"label":"§ 667","id":"NOR12018392","since":"1812-01-01"} -->
+
+§ 667. Wenn der Erblasser einer Person eine Summe schuldig ist, und ihr eine gleiche Summe vermacht; so wird nicht vermuthet, daß er die Schuld mit dem Vermächtnisse habe tilgen wollen. Der Erbe bezahlt in diesem Falle die Summe doppelt; ein Mahl als Schuld, und dann als Vermächtniß.
+
+## § 668
+<!-- {"label":"§ 668","id":"NOR12018393","since":"1812-01-01"} -->
+
+§ 668. Unter dem Vermächtnisse aller ausstehenden Forderungen sind doch weder die Forderungen aus öffentlichen Credits-Papieren, noch auch die auf einem unbeweglichen Gute haftenden Capitalien, oder die aus einem dinglichen Rechte entstehenden Forderungen begriffen.
+
+## § 669
+<!-- {"label":"§ 669","id":"NOR12018394","since":"1812-01-01"} -->
+
+**e) des Heirathsgutes;**
+§669. Das Heirathsgut kann vermacht werden, entweder um den Gatten von der Zurückzahlung desselben zu befreyen; oder, um den Erben zu verpflichten, daß er der Gattinn die als Heirathsgut eingebrachte Summe oder Sache ohne Beweis, und ohne Abzug der darauf verwendeten Kosten abführe. Hier gelten die für andere vermachte Forderungen gegebenen Vorschriften.
+
+## § 671
+<!-- {"label":"§ 671","id":"NOR12018396","since":"1812-01-01"} -->
+
+§ 671. Vermachen Aeltern den Töchtern ein Heirathsgut; so wird dasselbe, wofern es nicht ausdrücklich als ein Vorausvermächtniß erkläret worden, in den gesetzlichen oder letztwilligen Erbtheil eingerechnet.
+
+## § 672
+<!-- {"label":"§ 672","id":"NOR12018397","since":"1812-01-01"} -->
+
+**f) des Unterhalts, der Erziehung; oder Kost;**
+§ 672. Das Vermächtniß des Unterhaltes begreift Nahrung, Kleidung, Wohnung und die übrigen Bedürfnisse, und zwar auf lebenslang, wie auch den nöthigen Unterricht in sich. Alles dieses wird auch unter Erziehung verstanden. Die Erziehung endigt sich mit der Volljährigkeit. Unter Kost wird Speise und Trank auf lebenslang begriffen.
+
+## § 673
+<!-- {"label":"§ 673","id":"NOR12018398","since":"1812-01-01"} -->
+
+§ 673. Das Maß der im vorstehenden §. angeführten Vermächtnisse, wenn es weder aus dem ausdrücklichen, noch aus dem stillschweigenden, durch die bisherige Unterstützung erklärten, Willen des Erblassers erhellet, muß nach dem Stande bestimmt werden, welcher dem Legatar eigen ist, oder, wozu er durch die genossene Verpflegung vorbereitet worden ist.
+
+## § 674
+<!-- {"label":"§ 674","id":"NOR12018399","since":"1812-01-01"} -->
+
+**g) der Mobilien; des Hausrathes;**
+§ 674. Unter Mobilien (Meublen) werden nur die zum anständigen Gebrauche der Wohnung; unter Hausrath oder Einrichtung zugleich die zur Führung der Haushaltung erforderlichen Geräthschaften verstanden. Die Werkzeuge zum Betriebe des Gewerbes sind, ohne eine deutlichere Erklärung darunter nicht begriffen.
+
+## § 675
+<!-- {"label":"§ 675","id":"NOR12018400","since":"1812-01-01"} -->
+
+**h) eines Behältnisses;**
+§ 675. Ist jemanden ein Behältniß vermacht worden, welches nicht für sich selbst besteht, sondern nur ein Theil eines Ganzen ist; so wird in der Regel vermuthet, daß nur diejenigen Stücke zugedacht worden sind, welche sich bey dem Ableben des Erblassers darin vorfinden, und zu deren Aufbewahrung das Behältniß seiner Natur nach bestimmt, oder von dem Erblasser gewöhnlich verwendet worden ist.
+
+## § 676
+<!-- {"label":"§ 676","id":"NOR12018401","since":"1812-01-01"} -->
+
+§ 676. Ist hingegen das Behältniß beweglich, oder doch eine für sich bestehende Sache; so hat der Legatar nur auf das Behältniß, nicht auch auf die darin befindlichen Sachen Anspruch.
+
+## § 677
+<!-- {"label":"§ 677","id":"NOR12018402","since":"1812-01-01"} -->
+
+§ 677. Wird ein Schrank, ein Kasten oder eine Lade mit allen darin befindlichen Sachen vermacht, so rechnet man dazu auch Gold und Silber, Schmuck und bares Geld, selbst die vom Legatar dem Erblasser ausgestellten Schuldscheine. Andere Schuldscheine oder Urkunden, worauf sich Forderungen und Rechte des Erblassers gründen, werden nur dann dazu gerechnet, wenn sich außer denselben nichts in dem Behältnisse befindet. Zu einem Vermächtnisse flüssiger Sachen gehören auch die zu ihrer Verführung bestimmten Gefäße.
+
+## § 678
+<!-- {"label":"§ 678","id":"NOR12018403","since":"1812-01-01"} -->
+
+**i) der Juwelen, des Schmuckes und Putzes;**
+§ 678. Unter Juwelen werden in der Regel nur Edelsteine und gute Perlen; unter Schmuck auch die unechten Steine, und das aus Gold oder Silber verfertigte oder damit überzogene Geschmeide, welches zur Zierde der Person dient; und unter Putz dasjenige verstanden, was außer Schmuck, Geschmeide und Kleidungsstücken zur Verzierung der Person gebraucht wird.
+
+## § 679
+<!-- {"label":"§ 679","id":"NOR12018404","since":"1812-01-01"} -->
+
+**k) des Goldes oder Silbers; der Wäsche; Equipage;**
+§ 679. Das Vermächtniß des Goldes oder Silbers begreift das verarbeitete und unverarbeitete, doch nicht das gemünzte, noch auch dasjenige in sich, was nur ein Theil oder eine Verzierung eines andern Verlassenschaftsstückes, z. B. einer Uhr oder Dose, ausmacht. Die Wäsche wird nicht zur Kleidung, und Spitzen werden nicht zur Wäsche, sondern zum Putze gerechnet. Unter Equipage werden die zur Bequemlichkeit des Erblassers bestimmten Zugpferde und Wagen sammt dem dazu gehörigen Geschirre; nicht auch Reitpferde und Reitzeug verstanden.
+
+## § 680
+<!-- {"label":"§ 680","id":"NOR12018405","since":"1812-01-01"} -->
+
+**l) der Barschaft;**
+§ 680. Zur Barschaft gehören auch jene öffentlichen Credits-Papiere, welche im ordentlichen Umlaufe die Stelle des baren Geldes vertreten.
+
+## § 681
+<!-- {"label":"§ 681","id":"NOR12018406","since":"1812-01-01"} -->
+
+**m) über die Benennung: Kinder;**
+§ 681. Unter dem Worte: Kinder, werden, wenn der Erblasser die Kinder eines Andern bedenkt, nur die Söhne und Töchter; wenn er aber seine eigenen Kinder bedenkt, auch die an deren Stelle tretenden Nachkömmlinge begriffen, welche bey dem Ableben des Erblassers schon erzeugt waren.
+
+## § 682
+<!-- {"label":"§ 682","id":"NOR12018407","since":"1812-01-01"} -->
+
+**n) Verwandte;**
+§ 682. Ein ohne nähere Bestimmung für die Verwandten ausgesetztes Vermächtniß wird denjenigen, welche nach der gesetzlichen Erbfolge die nächsten sind, zugewendet, und die oben in dem § 559 über die Vertheilung einer Erbschaft unter solchen Personen, welche für Eine Person angesehen werden, aufgestellte Regel ist auch auf Vermächtnisse anzuwenden.
+
+## § 683
+<!-- {"label":"§ 683","id":"NOR12018408","since":"1812-01-01"} -->
+
+**o) Dienstpersonen.**
+§ 683. Hat der Erblasser seinen Dienstpersonen ein Vermächtniß hinterlassen, und sie bloß durch das Dienstverhältniß bezeichnet; so wird vermuthet, daß es diejenigen erhalten sollen, welche zur Zeit seines Ablebens in dem Dienstverhältnisse stehen. Doch kann in diesem, so wie in den übrigen Fällen, die Vermuthung durch entgegengesetzte stärkere Vermuthungsgründe aufgehoben werden.
+
+## § 684
+<!-- {"label":"§ 684","id":"NOR12018409","since":"1812-01-01"} -->
+
+**Anfallstag bey den Vermächtnissen.**
+§ 684. Der Legatar erwirbt in der Regel (§ 699) gleich nach dem Tode des Erblassers für sich und seine Nachfolger ein Recht auf das Vermächtniß. Das Eigenthumsrecht auf die vermachte Sache aber kann nur nach den für die Erwerbung des Eigenthumes in dem fünften Hauptstücke aufgestellten Vorschriften erlanget werden.
+
+## § 685
+<!-- {"label":"§ 685","id":"NOR12018410","since":"1812-01-01"} -->
+
+**Zahlungstag.**
+§ 685. Das Vermächtniß einzelner Verlassenschaftsstücke und darauf sich beziehender Rechte, kleine Belohnungen des Dienstgesindes, und fromme Vermächnisse können sogleich; andere aber erst nach einem Jahre, von dem Tode des Erblassers, gefordert werden.
+
+## § 686
+<!-- {"label":"§ 686","id":"NOR12018411","since":"1812-01-01"} -->
+
+§ 686. Bey dem Vermächtnisse eines einzelnen Verlassenschaftsstückes kommen dem Legatar auch die seit dem Tode des Erblassers laufenden Zinsen, entstandenen Nutzungen, und jeder andere Zuwachs zu Statten. Er trägt hingegen auch alle auf dem Legate haftende Lasten und selbst den Verlust, wenn es ohne Verschulden eines Andern vermindert wird, oder gänzlich zu Grunde geht.
+
+## § 687
+<!-- {"label":"§ 687","id":"NOR12018412","since":"1812-01-01"} -->
+
+§ 687. Wird jemanden ein in wiederkehrenden Fristen, als: alle Jahre, Monathe und dergleichen zu leistender Betrag vermacht; so erhält der Legatar ein Recht auf den ganzen Betrag dieser Frist, wenn er auch nur den Anfang der Frist erlebt hat. Doch kann der Betrag erst mit Ablauf der Frist gefordert werden. Die erste Frist fängt mit dem Sterbetage des Erblassers zu laufen an.
+
+## § 688
+<!-- {"label":"§ 688","id":"NOR12018413","since":"1812-01-01"} -->
+
+**Recht des Legatars zur Sicherstellung.**
+§ 688. In allen Fällen, in welchen ein Gläubiger von einem Schuldner Sicherstellung zu fordern berechtigt ist; kann auch ein Legatar die Sicherstellung seines Legates verlangen. Wie die Einverleibung eines Vermächtnisses, zur Begründung eines dinglichen Rechtes, geschehen müsse, ist oben § 437 vorgeschrieben worden.
+
+## § 689
+<!-- {"label":"§ 689","id":"NOR12018414","since":"1812-01-01"} -->
+
+**Wem ein erledigtes Vermächtnis zufalle.**
+§ 689. Ein Vermächtniß, welches der Legatar nicht annehmen kann oder will, fällt auf den Nachberufenen (§ 652). Ist kein Nachberufener vorhanden, und ist das ganze Vermächtniß mehrern Personen ungetheilt oder ausdrücklich zu gleichen Theilen zugedacht; so wächst der Antheil, den einer von ihnen nicht erhält, den übrigen eben so, wie den Miterben die Erbschaft, zu. Außer den gedachten zwey Fällen bleibt das erledigte Vermächtniß in der Erbschafts-Masse.
+
+## § 690
+<!-- {"label":"§ 690","id":"NOR12018415","since":"1812-01-01"} -->
+
+**Recht des Erben, wenn die Lasten die Masse erschöpfen;**
+§ 690. Wenn die ganze Erbschaft durch Vermächtnisse erschöpft ist; so hat der Erbe nichts weiter, als die Vergütung seiner zum Besten der Masse gemachten Auslagen und eine seinen Bemühungen angemessene Belohnung zu fordern. Will er den Nachlaß nicht selbst verwalten; so muß er um die Aufstellung eines Curators anlangen.
+
+## § 691
+<!-- {"label":"§ 691","id":"NOR12018416","since":"1812-01-01"} -->
+
+§ 691. Können nicht alle Legatare aus der Verlassenschafts-Masse befriediget werden; so wird das Legat des Unterhaltes vor allen andern entrichtet, und dem Legatar gebührt der Unterhalt von dem Tage des Erbanfalles.
+
+## § 692
+<!-- {"label":"§ 692","id":"NOR12018417","since":"1812-01-01"} -->
+
+**oder gar übersteigen.**
+§ 692. Reicht die Verlassenschaft zur Bezahlung der Schulden, anderer pflichtmäßigen Auslagen, und zur Berichtigung aller Vermächtnisse nicht zu; so leiden die Legatare einen verhältnißmäßigen Abzug. Daher ist der Erbe, so lange eine solche Gefahr obwaltet, die Vermächtnisse ohne Sicherstellung zu berichtigen nicht schuldig.
+
+## § 693
+<!-- {"label":"§ 693","id":"NOR12018418","since":"1812-01-01"} -->
+
+§ 693. Im Falle aber, daß die Legatare die Vermächtnisse bereits empfangen haben, wird der Abzug nach dem Werthe, den das Vermächtniß zur Zeit des Empfanges hatte, und den daraus gezogenen Nutzungen bestimmt. Doch steht dem Legatar auch nach empfangenem Vermächtnisse noch immer frey, zur Vermeidung des Beytrages, das Vermächtniß, oder den oben erwähnten Werth und die bezogenen Nutzungen in die Masse zurückzustellen; in Rücksicht der Verbesserungen und Verschlimmerungen wird er als ein redlicher Besitzer behandelt.
+
+## § 694
+<!-- {"label":"§ 694","id":"NOR12018419","since":"1812-01-01"} -->
+
+**Von den gesetzlichen Beyträgen zu öffentlichen Anstalten.**
+§ 694. Die Beyträge, welche ein Erblasser nach den politischen Vorschriften zur Unterstützung der Armen-, Invaliden- und Krankenhäuser und des öffentlichen Unterrichtes in dem Testamente ausgesetzt hat, sind nicht als Vermächtnisse anzusehen; sie sind eine Staatsauflage, müssen selbst von den gesetzlichen Erben entrichtet, und können nicht nach den Grundsätzen des Privat-Rechts, sondern nur nach den politischen Verordnungen beurtheilt werden.
+
+## § 695
+<!-- {"label":"§ 695","id":"NOR12018420","since":"1812-01-01"} -->
+
+**Zwölftes Hauptstück.**
+**Von Einschränkung und Aufhebung des letzten Willens.**
+**Recht des Erblassers zur Einschränkung oder Aenderung seines letzten Willens.**
+§ 695. Der Erblasser kann seine Anordnung auf eine Bedingung; auf einen Zeitpunct; durch einen Auftrag; oder, eine erklärte Absicht einschränken. Er kann auch sein Testament oder Codicill abändern, oder es ganz aufheben.
+
+## § 696
+<!-- {"label":"§ 696","id":"NOR12018421","since":"1812-01-01"} -->
+
+**Arten der Einschränkung des letzten Willens:**
+**1) Bedingung.**
+§ 696. Eine Bedingung heißt eine Ereignung, wovon ein Recht abhängig gemacht wird. Die Bedingung ist bejahend oder verneinend, je nachdem sie sich auf den Erfolg, oder Nichterfolg der Ereignung bezieht. Sie ist aufschiebend, wenn das zugedachte Recht erst nach ihrer Erfüllung zu seiner Kraft gelangt; sie ist auflösend, wenn das zugedachte Recht bey ihrem Eintritte verloren geht.
+
+## § 697
+<!-- {"label":"§ 697","id":"NOR12018422","since":"1812-01-01"} -->
+
+**Vorschriften:**
+**a) über unverständliche;**
+§ 697. Ganz unverständliche Bedingungen sind für nicht beygesetzt zu achten.
+
+## § 698
+<!-- {"label":"§ 698","id":"NOR12018423","since":"1812-01-01"} -->
+
+**b) unmögliche oder unerlaubte;**
+§ 698. Die Anordnung, wodurch jemanden unter einer aufschiebenden unmöglichen Bedingung ein Recht ertheilt wird, ist ungültig, obschon die Erfüllung der Bedingung erst in der Folge unmöglich, und die Unmöglichkeit dem Erblasser bekannt geworden wäre. Eine auflösende unmögliche Bedingung wird als nicht beygesetzt angesehen. Alles dieses gilt auch von den unerlaubten Bedingungen.
+
+## § 699
+<!-- {"label":"§ 699","id":"NOR12018424","since":"1812-01-01"} -->
+
+**c) mögliche und erlaubte Bedingungen;**
+§ 699. Sind die Bedingungen möglich und erlaubt; so kann das davon abhängende Recht nur durch ihre genaue Erfüllung erworben werden; sie mögen vom Zufalle, von dem Willen des bedachten Erben, Legatars, oder eines Dritten abhängen.
+
+## § 701
+<!-- {"label":"§ 701","id":"NOR12018426","since":"1812-01-01"} -->
+
+**e) wenn die Bedingung bey dem Leben des Erblassers erfüllet worden.**
+§ 701. Ist die in der letzten Willenserklärung vorgeschriebene Bedingung schon bey dem Leben des Erblassers eingetroffen; so muß die Erfüllung derselben nach dem Tode des Erblassers nur dann wiederholt werden, wenn die Bedingung in einer Handlung des Erben oder Legatars besteht, welche von ihm wiederholt werden kann.
+
+## § 702
+<!-- {"label":"§ 702","id":"NOR12018427","since":"1812-01-01"} -->
+
+**Ob die Bedingung auch auf die Nachberufenen auszudehnen sey.**
+§ 702. Eine dem Erben oder Legatar beygerückte Bedingung ist, ohne ausdrückliche Erklärung des Erblassers, auf den von dem Erblasser nachberufenen Erben oder Legatar nicht auszudehnen.
+
+## § 703
+<!-- {"label":"§ 703","id":"NOR12018428","since":"1812-01-01"} -->
+
+**Wirkung einer möglichen aufschiebenden Bedingung.**
+§ 703. Zur Erwerbung eines unter einer aufschiebenden Bedingung zugedachten Nachlasses ist nothwendig, daß die bedachte Person die Erfüllung der Bedingung überlebe, und bey dem Eintritte derselben erbfähig sey.
+
+## § 704
+<!-- {"label":"§ 704","id":"NOR12018429","since":"1812-01-01"} -->
+
+**2) Zeitpunct.**
+§ 704. Ist es ungewiß, ob der Zeitpunct, auf welchen der Erblasser das zugedachte Recht einschränkt, kommen oder nicht kommen werde; so wird diese Einschränkung als eine Bedingung angesehen.
+
+## § 705
+<!-- {"label":"§ 705","id":"NOR12018430","since":"1812-01-01"} -->
+
+§ 705. Ist der Zeitpunct von der Art, daß er kommen muß; so wird das zugedachte Recht, wie andere unbedingte Rechte, auch auf die Erben der bedachten Person übertragen, und nur die Uebergabe bis zum gesetzten Termine verschoben.
+
+## § 706
+<!-- {"label":"§ 706","id":"NOR12018431","since":"1812-01-01"} -->
+
+§ 706. Wäre es offenbar, daß die in der letzten Anordnung ausgemessene Zeit nie kommen könne; so wird die Bestimmung dieser Zeit wie die Beysetzung einer unmöglichen Bedingung angesehen. Nur in dem Falle, daß der Erblasser wahrscheinlich bloß in der Berechnung der Zeit sich geirret hat, wird der Zeitpunct nach dem wahrscheinlichen Willen des Erblassers zu bestimmen seyn.
+
+## § 707
+<!-- {"label":"§ 707","id":"NOR12018432","since":"1812-01-01"} -->
+
+**Rechtsverhältnis bey einer Bedingung oder einem Zeitpuncte zwischen der bedachten und ihr nachfolgenden Person.**
+§ 707. So lange das Recht des Erben oder des Legatars wegen einer noch nicht erfüllten Bedingung, oder wegen des noch nicht gekommenen Zeitpunctes verschoben bleibt; so lange finden im ersten Falle zwischen dem gesetzlichen und eingesetzten Erben; und im zweyten Falle zwischen dem Erben und Legatar, in Hinsicht auf den einstweiligen Besitz und Genuß des Nachlasses oder Legats, die nähmlichen Rechte und Verbindlichkeiten, wie bey einer fideicommissarischen Substitution, Statt.
+
+## § 708
+<!-- {"label":"§ 708","id":"NOR12018433","since":"1812-01-01"} -->
+
+§ 708. Wer eine Erbschaft oder ein Vermächtniß unter einer verneinenden oder auflösenden Bedingung; oder, nur auf eine gewisse Zeit erhält, hat gegen den, welchem die Erbschaft, oder das Vermächtniß, beym Eintritte der Bedingung, oder des bestimmten Zeitpunctes zufällt, die nähmlichen Rechte und Verbindlichkeiten, welche einem Erben oder Legatar gegen den fideicommissarischen Substituten zukommen (§. 613).
+
+## § 709
+<!-- {"label":"§ 709","id":"NOR12018434","since":"1812-01-01"} -->
+
+**3) Auftrag.**
+§ 709. Hat der Erblasser jemanden einen Nachlaß unter einem Auftrage zugewendet; so ist dieser Auftrag als eine auflösende Bedingung anzusehen, daß durch die Nichterfüllung des Auftrages der Nachlaß verwirkt werden solle (§. 696).
+
+## § 710
+<!-- {"label":"§ 710","id":"NOR12018435","since":"1812-01-01"} -->
+
+§ 710. In dem Falle, daß der Auftrag nicht genau erfüllet werden kann, muß man demselben wenigstens nach Möglichkeit nahe zu kommen suchen. Kann auch dieses nicht geschehen; so behält doch der Belastete, wofern aus dem Willen des Erblassers nicht das Gegentheil erhellet, den zugedachten Nachlaß. Wer sich zur Erfüllung des Auftrages selbst unfähig gemacht hat, wird des ihm zugedachten Nachlasses verlustig.
+
+## § 711
+<!-- {"label":"§ 711","id":"NOR12018436","since":"1812-01-01"} -->
+
+§ 711. Wenn der Erblasser die Absicht, wozu er den Nachlaß bestimmt, zwar ausgedrückt, aber nicht zur Pflicht gemacht hat, so kann die bedachte Person nicht angehalten werden, den Nachlaß zu dieser Absicht zu verwenden.
+
+## § 712
+<!-- {"label":"§ 712","id":"NOR12018437","since":"1812-01-01"} -->
+
+§ 712. Die Anordnung, wodurch der Erblasser seinem Erben eine unmögliche oder unerlaubte Handlung mit dem Beysatze aufträgt, daß er, wofern er den Auftrag nicht befolgte, einem Dritten ein Legat entrichten soll, ist ungültig.
+
+## § 713
+<!-- {"label":"§ 713","id":"NOR12018438","since":"1812-01-01"} -->
+
+**Von Aufhebung der Anordnungen, und zwar:**
+**1) durch Errichtung einer neuen Anordnung; eines Testamentes;**
+§ 713. Ein früheres Testament wird durch ein späteres gültiges Testament nicht nur in Rücksicht der Erbseinsetzung, sondern auch in Rücksicht der übrigen Anordnungen aufgehoben; dafern der Erblasser in dem letztern nicht deutlich zu erkennen gibt, daß das frühere ganz oder zum Theil bestehen solle. Diese Vorschrift gilt auch dann, wenn in dem spätern Testamente der Erbe nur zu einem Theile der Erbschaft berufen wird. Der übrig bleibende Theil fällt nicht den in dem früheren Testamente eingesetzten, sondern den gesetzlichen Erben zu.
+
+## § 714
+<!-- {"label":"§ 714","id":"NOR12018439","since":"1812-01-01"} -->
+
+**oder Codicills;**
+§ 714. Durch ein späteres Codicill, deren mehrere neben einander bestehen können, werden frühere Vermächtnisse oder Codicille nur in so fern aufgehoben, als sie mit demselben im Widerspruche stehen.
+
+## § 715
+<!-- {"label":"§ 715","id":"NOR12018440","since":"1812-01-01"} -->
+
+§ 715. Kann man nicht entscheiden, welches Testament oder Codicill das spätere sey; so gelten, in so fern sie neben einander bestehen können, beyde, und es kommen die im Hauptstücke von der Gemeinschaft des Eigenthumes aufgestellten Vorschriften zur Anwendung.
+
+## § 717
+<!-- {"label":"§ 717","id":"NOR12018442","since":"1812-01-01"} -->
+
+**2) durch Widerruf;**
+§ 717. Will der Erblasser seine Anordnung aufheben, ohne eine neue zu errichten; so muß er sie ausdrücklich entweder mündlich, oder schriftlich widerrufen, oder die Urkunde vertilgen.
+
+## § 719
+<!-- {"label":"§ 719","id":"NOR12018444","since":"1812-01-01"} -->
+
+**a) einen ausdrücklichen;**
+§ 719. Ein mündlicher Widerruf einer gerichtlichen oder außergerichtlichen letzten Anordnung erfordert so viele und solche Zeugen, als zur Gültigkeit eines mündlichen Testamentes nöthig sind; ein schriftlicher aber, eine von dem Erblasser eigenhändig geschriebene und unterschriebene, oder wenigstens von ihm und den zu einem schriftlichen Testamente erforderlichen Zeugen unterfertigte Erklärung.
+
+## § 720
+<!-- {"label":"§ 720","id":"NOR12018445","since":"1812-01-01"} -->
+
+§ 720. Eine Anordnung des Erblassers, wodurch er dem Erben oder Legatar unter angedrohter Entziehung eines Vortheiles verbiethet, den letzten Willen zu bestreiten, soll für den Fall, daß nur die Echtheit oder der Sinn der Erklärung angefochten wird, nie von einer Wirkung seyn.
+
+## § 721
+<!-- {"label":"§ 721","id":"NOR12018446","since":"1812-01-01"} -->
+
+**b) stillschweigenden;**
+§ 721. Wer in seinem Testamente oder Codicille die Unterschrift durchschneidet; sie durchstreicht; oder, den ganzen Inhalt auslöscht, vertilgt es. Wenn von mehreren gleichlautenden Urkunden nur Eine vertilgt worden; so kann man daraus auf keinen Widerruf schließen.
+
+## § 723
+<!-- {"label":"§ 723","id":"NOR12018448","since":"1812-01-01"} -->
+
+§ 723. Hat ein Erblasser eine spätere Anordnung vernichtet, die frühere schriftliche Anordnung aber unversehrt gelassen; so kommt die frühere schriftliche wieder zur Kraft. Eine mündliche frühere Anordnung lebt dadurch nicht wieder auf.
+
+## § 724
+<!-- {"label":"§ 724","id":"NOR12018449","since":"1812-01-01"} -->
+
+**oder c) vermutheten;**
+§ 724. Ein Legat wird für widerrufen angesehen, wenn der Erblasser die vermachte Forderung eingetrieben und erhoben; wenn er die jemanden zugedachte Sache veräußert, und nicht wieder zurück erhalten; oder, wenn er sie auf eine solche Art in eine andere verwandelt hat, daß die Sache ihre vorige Gestalt und ihren vorigen Nahmen verliert.
+
+## § 725
+<!-- {"label":"§ 725","id":"NOR12018450","since":"1812-01-01"} -->
+
+§ 725. Wenn aber der Schuldner die Forderung aus eigenem Antriebe berichtiget hat; wenn die Veräußerung des Legats auf gerichtliche Anordnung geschehen; wenn die Sache ohne Einwilligung des Erblassers verwandelt worden ist; so besteht das Legat.
+
+## § 726
+<!-- {"label":"§ 726","id":"NOR12018451","since":"1812-01-01"} -->
+
+**3) durch Entsagung der Erben.**
+§ 726. Will oder kann weder ein Erbe, noch ein Nacherbe die Verlassenschaft annehmen; so fällt das Erbrecht auf die gesetzlichen Erben. Diese sind aber verpflichtet, die übrigen Verfügungen des Erblassers zu befolgen. Entsagen auch sie der Erbschaft; so werden die Legatare verhältnißmäßig als Erben betrachtet.
+
+## § 727
+<!-- {"label":"§ 727","id":"NOR12018452","since":"1812-01-01"} -->
+
+**Dreyzehntes Hauptstück.**
+**Von der gesetzlichen Erbfolge.**
+**Fälle der gesetzlichen Erbfolge.**
+§ 727. Wenn der Verstorbene keine gültige Erklärung des letzten Willens hinterlassen; wenn er in derselben nicht über sein ganzes Vermögen verfügte; wenn er die Personen, denen er kraft des Gesetzes einen Erbtheil zu hinterlassen schuldig war, nicht gehörig bedacht hat: oder, wenn die eingesetzten Erben die Erbschaft nicht annehmen können oder wollen; so findet die gesetzliche Erbfolge ganz oder zum Theile Statt.
+
+## § 728
+<!-- {"label":"§ 728","id":"NOR12018453","since":"1812-01-01"} -->
+
+§ 728. In Ermangelung einer gültigen Erklärung des letzten Willens fällt die ganze Verlassenschaft des Verstorbenen den gesetzlichen Erben zu. Ist aber eine gültige Erklärung des letzten Willens vorhanden; so kommt ihnen derjenige Erbtheil zu, welcher in derselben Niemanden zugedacht ist.
+
+## § 729
+<!-- {"label":"§ 729","id":"NOR12018454","since":"1812-01-01"} -->
+
+**Vorschrift für den Fall des verkürzten Pflichttheiles.**
+§ 729. Ist eine Person, welcher der Erblasser kraft der Gesetze einen Erbtheil zu hinterlassen schuldig war, durch eine letzte Willenserklärung verkürzt worden; so kann sie sich auf die Vorschrift des Gesetzes berufen, und den nach Maßgabe des folgenden Hauptstückes ihr gebührenden Erbtheil gerichtlich fordern.
+
+## § 733
+<!-- {"label":"§ 733","id":"NOR12018458","since":"1812-01-01"} -->
+
+§ 733. Ist ein Kind des Erblassers vor ihm gestorben, und sind von demselben Ein oder mehrere Enkel vorhanden; so fällt der Antheil, welcher dem verstorbenen Kinde gebührt hätte, diesem nachgelassenen Enkel ganz, oder den mehrern Enkeln zu gleichen Theilen zu. Ist von diesen Enkeln ebenfalls Einer gestorben und hat Urenkel nachgelassen; so wird auf die nähmliche Art der Antheil des verstorbenen Enkels unter die Urenkel gleich getheilt. Sind von einem Erblasser noch entferntere Nachkömmlinge vorhanden; so wird die Theilung verhältnißmäßig nach der eben gegebenen Vorschrift vorgenommen.
+
+## § 734
+<!-- {"label":"§ 734","id":"NOR12018459","since":"1812-01-01"} -->
+
+§ 734. Auf diese Art wird eine Erbschaft nicht nur dann getheilet, wenn Enkel von verstorbenen Kindern mit noch lebenden Kindern, oder entferntere Nachkömmlinge mit nähern Nachkömmlingen des Erblassers zusammen treffen; sondern auch dann, wenn die Erbschaft bloß zwischen Enkeln von verschiedenen Kindern; oder zwischen Urenkeln von verschiedenen Enkeln zu theilen ist. Es können also die von jedem Kinde nachgelassenen Enkel, und die von jedem Enkel nachgelassenen Urenkel, ihrer seyn viele oder wenige, nie mehr und nie weniger erhalten, als das verstorbene Kind oder der verstorbene Enkel erhalten hätten, wenn sie am Leben geblieben wären.
+
+## § 735
+<!-- {"label":"§ 735","id":"NOR12018460","since":"1812-01-01"} -->
+
+**2. Linie: Die Aeltern und ihre Nachkömmlinge.**
+§ 735. Ist niemand vorhanden, der von dem Erblasser selbst abstammt, so fällt die Erbschaft auf diejenigen, die mit ihm durch die zweyte Linie verwandt sind, nähmlich: auf seine Aeltern und ihre Nachkömmlinge. Leben noch beyde Aeltern; so gebührt ihnen die ganze Erbschaft zu gleichen Theilen. Ist Eines dieser Aeltern verstorben; so treten dessen nachgelassene Kinder oder Nachkömmlinge in sein Recht ein, und es wird die Hälfte, die dem Verstorbenen gebührt hätte, unter sie nach jenen Grundsätzen getheilt, welche in den §§. 732 – 734 wegen Theilung der Erbschaft zwischen Kindern und entferntern Nachkömmlingen des Erblassers festgesetzt worden sind.
+
+## § 736
+<!-- {"label":"§ 736","id":"NOR12018461","since":"1812-01-01"} -->
+
+§ 736. Wenn beyde Aeltern des Erblassers verstorben sind, so wird jene Hälfte der Erbschaft, welche dem Vater zugefallen wäre, unter seine hinterlassenen Kinder und derselben Nachkömmlinge; die andere Hälfte aber, welche der Mutter gebührt hätte, unter ihre Kinder und derselben Nachkömmlinge nach den §§. 732 – 734 getheilet. Sind von diesen Aeltern keine andere als von ihnen gemeinschaftlich erzeugte Kinder, oder derselben Nachkömmlinge vorhanden; so theilen sie die beyden Hälften unter sich gleich. Sind aber außer diesen noch Kinder vorhanden, die von dem Vater oder von der Mutter, oder von einem und der andern in einer andern Ehe erzeugt worden sind; so erhalten die von dem Vater und der Mutter gemeinschaftlich erzeugten Kinder oder ihre Nachkömmlinge sowohl an der väterlichen, als an der mütterlichen Hälfte ihren gebührenden, mit den einseitigen Geschwistern gleichen Antheil.
+
+## § 737
+<!-- {"label":"§ 737","id":"NOR12018462","since":"1812-01-01"} -->
+
+§ 737. Wenn Eines der verstorbenen Aeltern des Erblassers weder Kinder noch Nachkömmlinge hinterlassen hat; so fällt die ganze Erbschaft dem andern noch lebenden Aelterntheile zu. Ist dieser Theil auch nicht mehr am Leben; so wird die ganze Erbschaft unter seinen Kindern und Nachkömmlingen nach den bereits angeführten Grundsätzen vertheilet.
+
+## § 738
+<!-- {"label":"§ 738","id":"NOR12018463","since":"1812-01-01"} -->
+
+**3. Linie: Die Großältern und ihre Nachkommenschaft.**
+§ 738. Sind die Aeltern des Erblassers ohne Nachkömmlinge verstorben; so kommt die Erbschaft auf die dritte Linie, nähmlich: auf des Erblassers Großältern und ihre Nachkommenschaft. Die Erbschaft wird dann in zwey gleiche Theile getheilet. Eine Hälfte gehört den Aeltern des Vaters und ihren Nachkömmlingen; die andere den Aeltern der Mutter und ihren Nachkömmlingen.
+
+## § 739
+<!-- {"label":"§ 739","id":"NOR12018464","since":"1812-01-01"} -->
+
+§ 739. Jede dieser Hälften wird unter den Großältern der einen und der andern Seite, wenn sie beyde noch leben, gleich getheilt. Ist eines der Großältern; oder sind beyde von der einen oder andern Seite gestorben; so wird die dieser Seite zugefallenen Hälfte zwischen den Kindern und Nachkömmlingen dieser Großältern nach jenen Grundsätzen getheilt, nach welchen in der zweyten Linie die ganze Erbschaft zwischen den Kindern und Nachkömmlingen der Aeltern des Erblassers getheilt werden muß (§§. 735 – 737).
+
+## § 740
+<!-- {"label":"§ 740","id":"NOR12018465","since":"1812-01-01"} -->
+
+§ 740. Sind von der väterlichen oder von der mütterlichen Seite beyde Großältern verstorben, und weder von dem Großvater, noch von der Großmutter dieser Seite Nachkömmlinge vorhanden; dann fällt den von der andern Seite noch lebenden Großältern; oder, nach derselben Tode, ihren hinterlassenen Kindern und Nachkömmlingen die ganze Erbschaft zu.
+
+## § 750
+<!-- {"label":"§ 750","id":"NOR12018475","since":"1812-01-01"} -->
+
+§ 750. Wenn jemand mit dem Erblasser von mehr als einer Seite verwandt ist; so genießt er von jeder Seite dasjenige Erbrecht, welches ihm, als einem Verwandten von dieser Seite ins besondere betrachtet, gebührt (§. 736).
+
+## § 761
+<!-- {"label":"§ 761","id":"NOR12018487","since":"1812-01-01"} -->
+
+**Abweichungen von der allgemeinen Erbfolgeordnung.**
+§ 761. Die Abweichungen von der in diesem Hauptstücke bestimmten gesetzlichen Erbfolge in Rücksicht auf Bauerngüter, und die Verlassenschaft geistlicher Personen sind in den politischen Gesetzen enthalten.
+
+## § 763
+<!-- {"label":"§ 763","id":"NOR12018489","since":"1812-01-01"} -->
+
+§ 763. Unter dem Nahmen Kinder werden nach der allgemeinen Regel (§. 42) auch Enkel und Urenkel; und unter dem Nahmen Aeltern alle Großältern begriffen. Es findet hier zwischen dem männlichen und weiblichen Geschlechte; zwischen ehelicher und unehelicher Geburt kein Unterschied Statt, sobald für diese Personen das Recht und die Ordnung der gesetzlichen Erbfolge eintreten würde.
+
+## § 764
+<!-- {"label":"§ 764","id":"NOR12018490","since":"1812-01-01"} -->
+
+§ 764. Der Erbtheil, welchen diese Personen zu fordern berechtigt sind, heißt: Pflichttheil; sie selbst werden in dieser Rücksicht Notherben genannt.
+
+## § 766
+<!-- {"label":"§ 766","id":"NOR12018491","since":"1812-01-01"} -->
+
+§ 766. In der aufsteigenden Linie gebührt jedem Notherben als Pflichttheil ein Drittheil dessen, was er nach der gesetzlichen Erbfolge erhalten haben würde.
+
+## § 770
+<!-- {"label":"§ 770","id":"NOR12018495","since":"1812-01-01"} -->
+
+§ 770. Ueberhaupt kann einem Notherben auch solcher Handlungen wegen, die einen Erben nach den §§. 540 – 542 des Erbrechtes unwürdig machen, durch die letzte Willenserklärung der Pflichttheil entzogen werden.
+
+## § 771
+<!-- {"label":"§ 771","id":"NOR12018496","since":"1812-01-01"} -->
+
+§ 771. Die Enterbungsursache muß immer, sie mag von dem Erblasser ausgedrückt seyn oder nicht, von dem Erben erwiesen werden, und in den Worten, und dem Sinne des Gesetzes gegründet seyn.
+
+## § 772
+<!-- {"label":"§ 772","id":"NOR12018497","since":"1812-01-01"} -->
+
+§ 772. Die Enterbung wird nur durch einen ausdrücklichen in der gesetzlichen Form erklärten Widerruf aufgehoben.
+
+## § 773
+<!-- {"label":"§ 773","id":"NOR12018498","since":"1812-01-01"} -->
+
+§ 773. Wenn bey einem sehr verschuldeten oder verschwenderischen Notherben das wahrscheinliche Besorgniß obwaltet, daß der ihm gebührende Pflichttheil ganz, oder größten Theils seinen Kindern entgehen würde:; so kann ihm der Pflichttheil von dem Erblasser, jedoch nur dergestalt entzogen werden, daß solcher den Kindern des Notherben zugewendet werde.
+
+## § 774
+<!-- {"label":"§ 774","id":"NOR12018499","since":"1812-01-01"} -->
+
+**Wie der Pflichttheil zu hinterlassen.**
+§ 774. Der Pflichttheil kann in Gestalt eines Erbtheiles oder Vermächtnisses, auch ohne ausdrückliche Benennung des Pflichttheiles hinterlassen werden. Er muß aber dem Notherben ganz frey bleiben. Jede denselben einschränkende Bedingung oder Belastung ist ungültig. Wird dem Notherben ein größerer Erbtheil zugedacht; so kann sie nur auf den Theil welcher den Pflichttheil übersteigt, bezogen werden.
+
+## § 775
+<!-- {"label":"§ 775","id":"NOR12018500","since":"1812-01-01"} -->
+
+**Rechtsmittel des Notherben:**
+**a) bey einer widerrechtlichen Enterbung oder Verkürzung in dem Pflichttheile;**
+§ 775. Ein Notherbe, welcher ohne die in den §§. 768 – 773 vorgeschriebenen Bedingungen enterbt worden, kann den ihm gebührenden vollen Pflichttheil; und, wenn er in dem reinen Betrage des Pflichttheiles verkürzt worden ist, die Ergänzung desselben fordern.
+
+## § 776
+<!-- {"label":"§ 776","id":"NOR12018501","since":"1812-01-01"} -->
+
+**b) bey einer gänzlichen Uebergehung.**
+§ 776. Wenn aus mehrern Kindern, deren Daseyn dem Erblasser bekannt war, Eines ganz mit Stillschweigen übergangen wird; so kann es ebenfalls nur den Pflichttheil fordern.
+
+## § 777
+<!-- {"label":"§ 777","id":"NOR12018502","since":"1812-01-01"} -->
+
+§ 777. Wenn aber aus den Umständen erwiesen werden kann, daß die Uebergehung Eines aus mehrern Kindern nur daher rühre, weil dem Erblasser das Daseyn desselben unbekannt war, so ist der Uebergangene nicht schuldig, sich mit dem Pflichttheile zu begnügen; sondern er kann den Erbtheil, welcher für den am mindesten begünstigten Notherben ausfällt; wofern aber der einzige noch übrige Notherbe eingesetzt wird, oder alle übrige zu gleichen Theilen berufen sind, einen gleichen Erbtheil verlangen.
+
+## § 778
+<!-- {"label":"§ 778","id":"NOR12018503","since":"1812-01-01"} -->
+
+§ 778. Hat der Erblasser einen einzigen Notherben, und er übergeht ihn aus oben gedachtem Irrthume mit Stillschweigen; oder erhält ein kinderloser Erblasser erst nach Erklärung seines letzten Willens einen Notherben, für den keine Vorsehung getroffen ist; so werden nur die zu öffentlichen Anstalten, zur Belohnung geleisteter Dienste, oder zu frommen Absichten bestimmten Vermächtnisse in einem, den vierten Theil der reinen Verlassenschaft nicht übersteigenden, Betrage verhältnißmäßig entrichtet, alle übrigen Anordnungen des letzten Willens aber gänzlich entkräftet. Sie erlangen jedoch, wenn der Notherbe vor dem Erblasser verstorben ist, wieder ihre Kraft.
+
+## § 782
+<!-- {"label":"§ 782","id":"NOR12018507","since":"1812-01-01"} -->
+
+§ 782. Wenn der Erbe beweisen kann, daß ein mit Stillschweigen übergangener Notherbe sich einer der in den §§ 768. – 770 angeführten Enterbungsursachen schuldig gemacht hat; so wird die Uebergehung als eine stillschweigende rechtliche Enterbung angesehen.
+
+## § 786
+<!-- {"label":"§ 786","id":"NOR12018511","since":"1812-01-01"} -->
+
+§ 786. Der Pflichttheil wird ohne Rücksicht auf Vermächtnisse, und andere aus dem letzten Willen entspringenden Lasten berechnet. Bis zur wirklichen Zutheilung ist die Verlassenschaft, in Ansehung des Gewinnes und der Nachtheile, als ein zwischen den Haupt- und Notherben verhältnismäßig gemeinschaftliches Gut zu betrachten.
+
+## § 790
+<!-- {"label":"§ 790","id":"NOR12018515","since":"1812-01-01"} -->
+
+**oder zum Erbtheile bey der gesetzlichen Erbfolge.**
+§ 790. Die Anrechnung bey der Erbfolge der Kinder aus einem letzten Willen geschieht nur dann, wenn sie von dem Erblasser ausdrücklich verordnet wird. Dagegen muß auch bey der gesetzlichen Erbfolge ein Kind sich dasjenige, was es von dem Erblasser bey dessen Lebenszeit zu den oben (§. 788) erwähnten Zwecken empfangen hat, anrechnen lassen. Einem Enkel wird nicht nur das, was er unmittelbar selbst; sondern auch, was seine Aeltern, in deren Stelle er tritt, auf solche Art empfangen haben, in den Erbtheil eingerechnet.
+
+## § 791
+<!-- {"label":"§ 791","id":"NOR12018516","since":"1812-01-01"} -->
+
+§ 791. Was Aeltern außer den erwähnten Fällen einem Kinde zugewendet haben, wird, wenn die Aeltern nicht ausdrücklich die Erstattung sich ausbedungen haben, für eine Schenkung gehalten, und nicht angerechnet.
+
+## § 793
+<!-- {"label":"§ 793","id":"NOR12018518","since":"1812-01-01"} -->
+
+§ 793. Die Anrechnung des Empfangenen zum Erbtheile geschieht dadurch, daß jedes Kind den nähmlichen Betrag noch vor der Theilung erhält. Ist die Verlassenschaft dazu nicht hinreichend; so kann zwar das früher begünstigte Kind keinen Erbtheil ansprechen, aber auch zu keiner Erstattung angehalten werden.
+
+## § 794
+<!-- {"label":"§ 794","id":"NOR12018519","since":"1812-01-01"} -->
+
+§ 794. Bey jeder Anrechnung wird, wenn das Empfangene nicht in barem Gelde; sondern in andern beweglichen oder unbeweglichen Sachen bestand, der Werth der letztern nach dem Zeitpuncte des Empfanges; der ersten dagegen nach dem Zeitpuncte des Erbanfalles bestimmt.
+
+## § 795
+<!-- {"label":"§ 795","id":"NOR12018520","since":"1812-01-01"} -->
+
+**Anspruch des Notherben auf den notwendigen,**
+§ 795. Einem Notherben, der von seinem Pflichttheile selbst gesetzmäßig ausgeschlossen wird, muß doch immer der nothwendige Unterhalt ausgemessen werden.
+
+## § 797
+<!-- {"label":"§ 797","id":"NOR12018522","since":"1812-01-01"} -->
+
+**Fünfzehntes Hauptstück.**
+**Von Besitznehmung der Erbschaft.**
+**Bedingungen zur rechtlichen Besitznehmung einer Erbschaft.**
+§ 797. Niemand darf eine Erbschaft eigenmächtig in Besitz nehmen. Das Erbrecht muß vor Gericht verhandelt und von demselben die Einantwortung des Nachlasses, das ist, die Uebergabe in den rechtlichen Besitz, bewirket werden.
+
+## § 798
+<!-- {"label":"§ 798","id":"NOR12018523","since":"1812-01-01"} -->
+
+§ 798. Wie weit das Gericht nach einem Todesfalle von Amts wegen vorzugehen habe, und welche Fristen und Vorsichtsmittel bey diesem Abhandlungsgeschäfte zu beobachten seyn, bestimmen die besondern, über das gerichtliche Verfahren bestehenden, Vorschriften. Hier wird festgesetzt, was dem Erben, oder demjenigen, der sonst einen Anspruch an die Verlassenschaft hat, zu thun obliege, um zu dem Besitze dessen, was ihm gebühret, zu gelangen.
+
+## § 799
+<!-- {"label":"§ 799","id":"NOR12018524","since":"1812-01-01"} -->
+
+Ausweisung des Rechtstitels; Erbserklärung.
+§ 799. Wer eine Erbschaft in Besitz nehmen will, muß den Rechtstitel, ob sie ihm aus einer letzten Anordnung, aus einem gültigen Erbvertrage; oder aus dem Gesetze zufalle, dem Gerichte ausweisen, und sich ausdrücklich erklären, daß er die Erbschaft annehme.
+
+## § 800
+<!-- {"label":"§ 800","id":"NOR12018525","since":"1812-01-01"} -->
+
+§ 800. Die Antretung der Erbschaft oder die Erbserklärung muß zugleich enthalten, ob sie unbedingt, oder mit Vorbehalt der Rechtswohlthat des Inventariums geschehe.
+
+## § 801
+<!-- {"label":"§ 801","id":"NOR12018526","since":"1812-01-01"} -->
+
+Wirkung der unbedingten,
+§ 801. Die unbedingte Erbserklärung hat zur Folge, daß der Erbe allen Gläubigern des Erblassers für ihre Forderungen, und allen Legataren für ihre Vermächtnisse haften muß, wenn gleich die Verlassenschaft nicht hinreichet.
+
+## § 802
+<!-- {"label":"§ 802","id":"NOR12018527","since":"1812-01-01"} -->
+
+**und der bedingten Erklärung.**
+§ 802. Wird die Erbschaft mit Vorbehalt der rechtlichen Wohlthat des Inventariums angetreten; so ist sogleich vom Gerichte das Inventarium auf Kosten der Masse aufzunehmen. Ein solcher Erbe wird den Gläubigern und Legataren nur so weit verbunden, als die Verlassenschaft für ihre, und auch seine eigenen, außer dem Erbrechte ihm zustehenden, Forderungen hinreicht.
+
+## § 803
+<!-- {"label":"§ 803","id":"NOR12018528","since":"1812-01-01"} -->
+
+**Berechtigung zur bedingten oder unbedingten Antretung oder Ausschlagung der Erbschaft.**
+§ 803. Der Erblasser kann dem Erben den Vorbehalt dieser rechtlichen Wohlthat nicht benehmen, noch die Errichtung eines Inventariums verbiethen. Selbst die in einem Erbvertrage zwischen Ehegatten darauf geschehene Verzicht ist von keiner Wirkung.
+
+## § 804
+<!-- {"label":"§ 804","id":"NOR12018529","since":"1812-01-01"} -->
+
+§ 804. Die Errichtung des Inventariums kann auch von demjenigen verlangt werden, dem ein Pflichttheil gebühret.
+
+## § 805
+<!-- {"label":"§ 805","id":"NOR12018530","since":"1812-01-01"} -->
+
+§ 805. Wer seine Rechte selbst verwalten kann, dem steht frey, die Erbschaft unbedingt, oder mit Vorbehalt der obigen Rechtswohlthat anzutreten oder auch auszuschlagen. Vormünder und Curatoren haben die am gehörigen Orte ertheilten Vorschriften zu befolgen (§. 233).
+
+## § 806
+<!-- {"label":"§ 806","id":"NOR12018531","since":"1812-01-01"} -->
+
+§ 806. Der Erbe kann seine gerichtliche Erbserklärung nicht mehr widerrrufen, noch auch die unbedingte abändern, und sich die Rechtswohlthat den Inventariums vorbehalten.
+
+## § 807
+<!-- {"label":"§ 807","id":"NOR12018532","since":"1812-01-01"} -->
+
+§ 807. Wenn aus mehrern Miterben einige unbedingt; andere aber oder auch nur Einer aus ihnen mit Vorbehalt der erwähnten Rechtswohlthat sich zu Erben erklären; so ist ein Inventaruium zu errichten, und die auf diesen Vorbehalt beschränkte Erbserklärung der Verlassenschaftsabhandlung zum Grunde zu legen. In diesem, so wie in allen Fällen, in welchen ein Inventarium errichtet werden muß, genießt auch derjenige, welcher eine unbedingte Erbserklärung abgebeben hat, so lange ihm die Erbschaft noch nicht übergeben worden, die rechtliche Wohlthat des Inventariums.
+
+## § 808
+<!-- {"label":"§ 808","id":"NOR12018533","since":"1812-01-01"} -->
+
+§ 808. Wird jemand zum Erben eingesetzt, dem auch ohne letzte Willenserklärung das Erbrecht ganz oder zum Theile gebührt hätte; so ist er nicht befugt, sich auf die gesetzliche Erbfolge zu berufen und dadurch die Erklärung des letzten Willens zu vereiteln. Er muß die Erbschaft entweder aus dem letzten Willen antreten, oder ihr ganz entsagen. Personen aber, denen ein Pflichttheil gebühret, können die Erbschaft mit Vorbehalt ihres Pflichttheiles ausschlagen.
+
+## § 809
+<!-- {"label":"§ 809","id":"NOR12018534","since":"1812-01-01"} -->
+
+**Uebertragung des Erbrechtes.**
+§ 809. Stirbt der Erbe ehe, als er die angefallene Erbschaft angetreten oder ausgeschlagen hat; so treten seine Erben, wenn der Erblasser diese nicht ausgeschlossen, oder nicht andere Nacherben bestimmt hat, in das Recht, die Erbschaft anzunehmen, oder auszuschlagen (§. 537).
+
+## § 810
+<!-- {"label":"§ 810","id":"NOR12018535","since":"1812-01-01"} -->
+
+Vorkehrungen vor Einantwortung der Erbschaft:
+a) Verwaltung;
+§ 810. Wenn der Erbe bey Antretung der Erbschaft sein Erbrecht hinreichend ausweiset, ist ihm die Besorgung und Benützung der Verlassenschaft zu überlassen.
+
+## § 811
+<!-- {"label":"§ 811","id":"NOR12018536","since":"1812-01-01"} -->
+
+b) Sicherstellung oder Befriedigung der Gläubiger,
+§ 811. Für die Sicherstellung oder Befriedigung der Gläubiger des Erblassers wird vom Gerichte nicht weiter gesorgt, als sie selbst verlangen. Die Gläubiger sind aber nicht schuldig, eine Erbserklärung abzuwarten. Sie können ihre Ansprüche wider die Masse anbringen, und begehren: daß zur Vertretung derselben ein Curator bestellt werde, gegen welchen sie ihre Forderungen ausführen können.
+
+## § 812
+<!-- {"label":"§ 812","id":"NOR12018537","since":"1812-01-01"} -->
+
+**c) Absonderung der Verlassenschaft von dem Vermögen des Erben;**
+§ 812. Besorget ein Erbschaftsgläubiger, ein Legatar, oder ein Notherbe, daß er durch Vermengung der Verlassenschaft mit dem Vermögen des Erben für seine Forderung Gefahr laufen könne; so kann er vor der Einantwortung verlangen, daß die Erbschaft von dem Vermögen des Erben abgesondert, vom Gerichte verwahrt, oder von einem Curator verwaltet, sein Anspruch darauf vorgemerkt und berichtiget werde. In einem solchen Falle hat ihm aber der Erbe, obschon dieser sich unbedingt als Erbe erkläret hätte, aus eigenem Vermögen nicht mehr zu haften.
+
+## § 813
+<!-- {"label":"§ 813","id":"NOR12018538","since":"1812-01-01"} -->
+
+**d) Einberufung der Verlassenschaftsgläubiger.**
+§ 813. Dem Erben oder dem aufgestellten Verlassenschafts-Curator steht es frey, zur Erforschung des Schuldenstandes die Ausfertigung eines Edictes, wodurch alle Gläubiger zur Anmeldung und Darthuung ihrer Forderungen auf eine den Umständen angemessene Zeit einberufen werden, nachzusuchen, und bis nach verstrichener Frist mit der Befriedigung der Gläubiger inne zu halten.
+
+## § 814
+<!-- {"label":"§ 814","id":"NOR12018539","since":"1812-01-01"} -->
+
+**Wirkung der Einberufung:**
+§ 814. Die Wirkung dieser gerichtlichen Einberufung ist, daß den Gläubigern, welche sich binnen der bestimmten Zeitfrist nicht gemeldet haben, an die Verlassenschaft, wenn sie durch die Bezahlung der angemeldeten Forderungen erschöpft worden ist, kein weiterer Anspruch zusteht, als in so fern ihnen ein Pfandrecht gebühret.
+
+## § 815
+<!-- {"label":"§ 815","id":"NOR12018540","since":"1812-01-01"} -->
+
+oder, der Unterlassung derselben.
+§ 815. Unterläßt der Erbe die ihm bewilligte Vorsicht der gerichtlichen Einberufung; oder befriediget er sogleich einige der sich anmeldenden Gläubiger, ohne auf die Rechte der übrigen Rücksicht zu nehmen, und bleiben einige Gläubiger aus Unzulänglichkeit der Verlassenschaft unbezahlt, so haftet er ihnen, ungeachtet der bedingten Erbserklärung, mit seinem ganzen Vermögen in dem Maße, als sie die Zahlung erhalten haben würden, wenn die Verlassenschaft nach der gesetzlichen Ordnung zur Befriedigung der Gläubiger verwendet worden wäre.
+
+## § 816
+<!-- {"label":"§ 816","id":"NOR12019262","since":"1812-01-01"} -->
+
+**e) Ausweisung über die Erfüllung des letzten Willens, entweder von dem Testaments-Executor;**
+§ 816. Hat der Erblasser einen Vollzieher (Executor) seines letzten Willens ernannt; so hängt es von dessen Willkühr ab, dieses Geschäft auf sich zu nehmen. Hat er es übernommen, so ist er schuldig, entweder als ein Machthaber die Anordnungen des Erblassers selbst zu vollziehen, oder den saumseligen Erben zur Vollziehung derselben zu betreiben.
+
+## § 817
+<!-- {"label":"§ 817","id":"NOR12018541","since":"1812-01-01"} -->
+
+**oder dem Erben.**
+§ 817. Ist kein Vollzieher des letzten Willens ernannt; oder, unterzieht sich der ernannte dem Geschäfte nicht; so liegt dem Erben unmittelbar ob, den Willen des Erblassers so viel möglich zu erfüllen, oder die Erfüllung sicher zu stellen, und sich gegen das Gericht darüber auszuweisen. In Ansehung bestimmter Legatare hat er bloß darzuthun, daß er denselben von dem ihnen zugefallenen Vermächtnisse Nachricht gegeben habe (§ 688).
+
+## § 818
+<!-- {"label":"§ 818","id":"NOR12018542","since":"1812-01-01"} -->
+
+§ 818. Was der Erbe, ehe er zum Besitze der Erbschaft gelangen kann, an Abgaben zu entrichten, und im Falle, daß sein Erblasser gegen das Staats-Aerarium in Verrechnung gestanden ist, hierwegen auszuweisen habe, darüber enthalten die politischen Verordnungen die besondere Vorschrift.
+
+## § 819
+<!-- {"label":"§ 819","id":"NOR12018543","since":"1812-01-01"} -->
+
+Wann die Erbschaft einzuantworten.
+§ 819. Sobald über die eingebrachte Erbserklärung der rechtmäßige Erbe vom Gerichte erkannt, und von demselben die Erfüllung der Verbindlichkeiten geleistet ist, wird ihm die Erbschaft eingeantwortet und die Abhandlung geschlossen. Uebrigens hat der Erbe, um die Uebertragung des Eigenthumes unbeweglicher Sachen zu erwirken, die Vorschrift des § 436 zu befolgen.
+
+## § 820
+<!-- {"label":"§ 820","id":"NOR12018544","since":"1812-01-01"} -->
+
+**Haftung der gemeinschaftlichen Erben.**
+§ 820. Mehrere Erben, welche eine gemeinschaftliche Erbschaft ohne die rechtliche Wohlthat des Inventariums angetreten haben, haften allen Erbschaftsgläubigern und Legataren, selbst nach der Einantwortung, Alle für Einen und Einer für Alle. Unter sich aber sind sie nach Verhältniß ihrer Erbtheile beyzutragen schuldig.
+
+## § 821
+<!-- {"label":"§ 821","id":"NOR12018545","since":"1812-01-01"} -->
+
+§ 821. Haben die gemeinschaftlichen Erben von der rechtlichen Wohlthat des Inventariums Gebrauch gemacht; so sind sie vor der Einantwortung den Erbschaftsgläubigern und Legataren nach dem §. 550 zu haften verbunden. Nach der erfolgten Einantwortung haftet jeder Einzelne selbst für die, die Erbschafts-Masse nicht übersteigenden, Lasten nur nach Verhältniß seines Erbtheiles.
+
+## § 823
+<!-- {"label":"§ 823","id":"NOR12018547","since":"1812-01-01"} -->
+
+**Erbschaftsklagen.**
+§ 823. Auch nach erhaltener Einantwortung kann der Besitznehmer von jenem, der ein besseres oder gleiches Erbrecht zu haben behauptet, auf Abtretung oder Theilung der Erbschaft belanget werden. Das Eigenthum einzelner Erbschaftstücke wird nicht mit der Erbschafts-, sondern der Eigenthumsklage verfolgt.
+
+## § 824
+<!-- {"label":"§ 824","id":"NOR12018548","since":"1812-01-01"} -->
+
+**Wirkung derselben.**
+§ 824. Wenn der Beklagte zur Abtretung der Verlassenschaft ganz oder zum Theile verhalten wird; so sind die Ansprüche auf die Zurückstellung der von dem Besitzer bezogenen Früchte; oder auf die Vergütung der von demselben in dem Nachlasse verwendeten Kosten nach jenen Grundsätzen zu beurtheilen, welche in Rücksicht auf den redlichen oder unredlichen Besitzer in dem Hauptstücke vom Besitze überhaupt festgesetzt sind. Ein dritter redlicher Besitzer ist für die in der Zwischenzeit erworbenen Erbstücke niemanden verantwortlich.
+
+## § 825
+<!-- {"label":"§ 825","id":"NOR12018549","since":"1812-01-01"} -->
+
+**Sechzehntes Hauptstück.**
+**Von der Gemeinschaft des Eigenthumes und anderer dinglichen Rechte.**
+**Ursprung einer Gemeinschaft.**
+§ 825. So oft das Eigenthum der nähmlichen Sache, oder ein und dasselbe Recht mehreren Personen ungetheilt zukommt; besteht eine Gemeinschaft. Sie gründet sich auf eine zufällige Ereignung; auf ein Gesetz; auf eine letzte Willenserklärung; oder auf einen Vertrag.
+
+## § 826
+<!-- {"label":"§ 826","id":"NOR12018550","since":"1812-01-01"} -->
+
+§ 826. Nach Verschiedenheit der Quellen, aus denen eine Gemeinschaft entspringt, erhalten auch die Rechte und Pflichten der Theilhaber ihre nähere Bestimmung. Die besondern Vorschriften über eine durch Vertrag entstehende Gemeinschaft der Güter sind in dem sieben und zwanzigsten Hauptstücke enthalten.
+
+## § 827
+<!-- {"label":"§ 827","id":"NOR12018551","since":"1812-01-01"} -->
+
+§ 827. Wer einen Antheil an einer gemeinschaftlichen Sache anspricht, der muß sein Recht, wenn es von den übrigen Theilnehmern widersprochen wird, beweisen.
+
+## § 828
+<!-- {"label":"§ 828","id":"NOR12019263","since":"1812-01-01"} -->
+
+Gemeinschaftliche Rechte der Theilhaber.
+§ 828. So lange alle Theilhaber einverstanden sind, stellen sie nur Eine Person vor, und haben das Recht, mit der gemeinschaftlichen Sache nach Belieben zu schalten. So bald sie uneinig sind, kann kein Theilhaber in der gemeinschaftlichen Sache eine Veränderung vernehmen, wodurch über den Antheil des Andern verfügt würde.
+
+## § 829
+<!-- {"label":"§ 829","id":"NOR12018552","since":"1812-01-01"} -->
+
+**Rechte des Theilhabers auf seinen Antheil.**
+§ 829. Jeder Theilhaber ist vollständiger Eigenthümer seines Antheiles. In so fern er die Rechte seiner Mitgenossen nicht verletzt, kann er denselben, oder die Nutzungen davon willkührlich und unabhängig verpfänden, vermachen, oder sonst veräußern (§. 361).
+
+## § 830
+<!-- {"label":"§ 830","id":"NOR12018553","since":"1812-01-01"} -->
+
+§ 830. Jeder Theilhaber ist befugt, auf Ablegung der Rechnung und auf Vertheilung des Ertrages zu dringen. Er kann in der Regel auch die Aufhebung der Gemeinschaft verlangen; doch nicht zur Unzeit, oder zum Nachtheile der Uebrigen. Er muß sich daher einen, den Umständen angemessenen, nicht wohl vermeidlichen Aufschub gefallen lassen.
+
+## § 831
+<!-- {"label":"§ 831","id":"NOR12018554","since":"1812-01-01"} -->
+
+§ 831. Hat sich ein Theilhaber zur Fortsetzung der Gemeinschaft verbunden, so kann er zwar vor Verlauf der Zeit nicht austreten; allein diese Verbindlichkeit wird, wie andere Verbindlichkeiten, aufgehoben, und erstreckt sich nicht auf die Erben, wenn diese nicht selbst dazu eingewilliget haben.
+
+## § 832
+<!-- {"label":"§ 832","id":"NOR12018555","since":"1812-01-01"} -->
+
+§ 832. Auch die Anordnung eines Dritten, wodurch eine Sache zur Gemeinschaft bestimmt wird, muß zwar von den ersten Theilhabern, nicht auch von ihren Erben befolgt werden. Eine Verbindlichkeit zu einer immerwährenden Gemeinschaft kann nicht bestehen.
+
+## § 833
+<!-- {"label":"§ 833","id":"NOR12018556","since":"1812-01-01"} -->
+
+**Rechte der Theilhaber in der gemeinschaftlichen Sache:**
+**a) In Rücksicht des Hauptstammes;**
+§ 833. Der Besitz und die Verwaltung der gemeinschaftlichen Sache kommt allen Theilhabern insgesammt zu. In Angelegenheiten, welche nur die ordentliche Verwaltung und Benützung des Hauptstammes betreffen, entscheidet die Mehrheit der Stimmen, welche nicht nach den Personen, sondern nach Verhältniß der Antheile der Theilnehmer gezählet werden.
+
+## § 834
+<!-- {"label":"§ 834","id":"NOR12018557","since":"1812-01-01"} -->
+
+§ 834. Bey wichtigen Veränderungen aber, welche zur Erhaltung oder bessern Benützung des Hauptstammes vorgeschlagen werden, können die Ueberstimmten Sicherstellung für künftigen Schaden; oder, wenn diese verweigert wird, den Austritt aus der Gemeinschaft verlangen.
+
+## § 835
+<!-- {"label":"§ 835","id":"NOR12018558","since":"1812-01-01"} -->
+
+§ 835. Wollen sie nicht austreten; oder geschähe der Austritt zur Unzeit; so soll das Los, ein Schiedsmann, oder, wofern sie sich darüber nicht einhellig vereinigen, der Richter entscheiden, ob die Veränderung unbedingt oder gegen Sicherstellung Statt finden soll oder nicht. Diese Arten der Entscheidung treten auch bey gleichen Stimmen der Mitglieder ein.
+
+## § 836
+<!-- {"label":"§ 836","id":"NOR12018559","since":"1812-01-01"} -->
+
+§ 836. Ist ein Verwalter der gemeinschaftlichen Sachen zu bestellen; so entscheidet über dessen Auswahl die Mehrheit der Stimmen, und in deren Abgang der Richter.
+
+## § 837
+<!-- {"label":"§ 837","id":"NOR12018560","since":"1812-01-01"} -->
+
+§ 837. Der Verwalter des gemeinschaftlichen Gutes wird als ein Machthaber angesehen. Er ist einerseits verbunden, ordentliche Rechnung abzulegen; andererseits aber befugt, alle nützlich gemachte Auslagen in Abrechnung zu bringen. Dieses gilt auch in dem Falle, daß ein Theilgenosse ein gemeinschaftliches Gut ohne Auftrag der übrigen Theilnehmer verwaltet.
+
+## § 838
+<!-- {"label":"§ 838","id":"NOR12018561","since":"1812-01-01"} -->
+
+§ 838. Wird die Verwaltung Mehrern überlassen; so entscheidet auch unter ihnen die Mehrheit der Stimmen.
+
+## § 839
+<!-- {"label":"§ 839","id":"NOR12018562","since":"1812-01-01"} -->
+
+**b) der Nutzungen und Lasten;**
+§ 839. Die gemeinschaftlichen Nutzungen und Lasten werden nach Verhältniß der Antheile ausgemessen. Im Zweifel wird jeder Antheil gleich groß angesehen; wer das Gegentheil behauptet, muß es beweisen.
+
+## § 840
+<!-- {"label":"§ 840","id":"NOR12018563","since":"1812-01-01"} -->
+
+§ 840. Ordentlicher Weise sind die erzielten Nutzungen in Natur zu theilen. Ist aber diese Vertheilungsart nicht thunlich; so ist jeder berechtigt, auf die öffentliche Feilbiethung zu dringen. Der gelöste Werth wird den Theilhabern verhältnißmäßig entrichtet.
+
+## § 841
+<!-- {"label":"§ 841","id":"NOR12018564","since":"1812-01-01"} -->
+
+**c) der Theilung.**
+§ 841. Bey der nach aufgehobener Gemeinschaft vorzunehmenden Theilung der gemeinschaftlichen Sache gilt keine Mehrheit der Stimmen. Die Theilung muß zur Zufriedenheit eines jeden Sachgenossen vorgenommen werden. Können sie nicht einig werden; so entscheidet das Los, oder ein Schiedsmann, oder, wenn sie sich über die Bestimmung der einen oder andern dieser Entscheidungsarten nicht einhellig vereinigen, der Richter.
+
+## § 842
+<!-- {"label":"§ 842","id":"NOR12018565","since":"1812-01-01"} -->
+
+§ 842. Ein Schiedsmann oder der Richter entscheidet auch, ob bey der Theilung liegender Gründe oder Gebäude ein Theilgenosse, zur Benützung seines Antheiles, einer Servitut bedürfe, und unter welcher Bedingung sie ihm zu verwilligen sey.
+
+## § 843
+<!-- {"label":"§ 843","id":"NOR12018566","since":"1812-01-01"} -->
+
+§ 843. Kann eine gemeinschaftliche Sache entweder gar nicht, oder nicht ohne beträchtliche Verminderung des Werthes getheilt werden; so ist sie, und zwar wenn auch nur Ein Theilgenosse es verlangt, vermittelst gerichtlicher Feilbiethung zu verkaufen, und der Kaufschilling unter die Theilhaber zu vertheilen.
+
+## § 846
+<!-- {"label":"§ 846","id":"NOR12018569","since":"1812-01-01"} -->
+
+§ 846. Ueber die gemachte Theilung sind Urkunden zu errichten. Ein Theilhaber einer unbeweglichen Sache erhält auch erst dadurch ein dingliches Recht auf seinen Antheil, daß die darüber errichtete Urkunde den öffentlichen Büchern einverleibt wird. (§. 436)
+
+## § 849
+<!-- {"label":"§ 849","id":"NOR12018573","since":"1812-01-01"} -->
+
+§ 849. Was bisher von der Gemeinschaft überhaupt bestimmt worden ist, läßt sich auch auf die einer Familie, als einer Gemeinschaft, zustehenden Rechte und Sachen, z. B. Stiftungen, Fideicommisse u. dgl. anwenden.
+
+## § 854
+<!-- {"label":"§ 854","id":"NOR12019264","since":"1812-01-01"} -->
+
+**Vermuthete Gemeinschaft.**
+§ 854. Erdfurchen, Zäune, Hecken, Planken, Mauern, Privat-Bäche, Canäle, Plätze und andere dergleichen Scheidewände, die sich zwischen benachbarten Grundstücken befinden, werden für ein gemeinschaftliches Eigenthum angesehen, wenn nicht Wapen (Anm.: richtig: Wappen), Auf- oder Inschriften, oder andere Kennzeichen und Behelfe das Gegentheil beweisen.
+
+## § 855
+<!-- {"label":"§ 855","id":"NOR12019265","since":"1812-01-01"} -->
+
+§ 855. Jeder Mitgenosse kann eine gemeinschaftliche Mauer auf seiner Seite bis zur Hälfte in der Dicke benützen, auch Blindthüren und Wandschränke dort anbringen, wo auf der entgegengesetzten Seite noch keine angebracht sind. Doch darf das Gebäude durch einen Schorstein, Feuerherd oder andere Anlagen nicht in Gefahr gesetzt, und der Nachbar auf keine Art in dem Gebrauche seines Antheiles gehindert werden.
+
+## § 856
+<!-- {"label":"§ 856","id":"NOR12019266","since":"1812-01-01"} -->
+
+§ 856. Alle Miteigenthümer tragen zur Erhaltung solcher gemeinschaftlichen Scheidewände verhältnißmäßig bey. Wo sie doppelt vorhanden sind; oder das Eigenthum getheilt ist, bestreitet jeder die Unterhaltungskosten für das, was ihm allein gehört.
+
+## § 857
+<!-- {"label":"§ 857","id":"NOR12019267","since":"1812-01-01"} -->
+
+§ 857. Ist die Stellung einer Scheidewand von der Art, daß die Ziegel, Latten oder Steine nur auf einer Seite vorlaufen oder abhängen; oder sind die Pfeiler, Säulen, Ständer, Bachställe auf Einer Seite eingegraben; so ist im Zweifel auf dieser Seite das ungetheilte Eigenthum der Scheidewand, wenn nicht aus einer beyderseitigen Belastung, Einfügung, aus anderen Kennzeichen oder sonstigen Beweisen das Gegentheil erhellet. Auch derjenige wird für den ausschließenden Besitzer einer Mauer gehalten, welcher eine in der Richtung gleich fortlaufende Mauer von gleicher Höhe und Dicke unstreitig besitzt.
+
+## § 858
+<!-- {"label":"§ 858","id":"NOR12019268","since":"1812-01-01"} -->
+
+§ 858. In der Regel ist der ausschließende Besitzer nicht schuldig, seine verfallene Mauer oder Planke neu aufzuführen; nur dann muß er sie in gutem Stande erhalten, wenn durch die Oeffnung für den Gränznachbar Schaden zu befürchten stünde. Es ist aber jeder Eigenthümer verbunden, auf der rechten Seite seines Haupteinganges für die nöthige Einschließung seines Raumes, und für die Abtheilung von dem fremden Raume zu sorgen.
+
+## § 867
+<!-- {"label":"§ 867","id":"NOR12018590","since":"1812-01-01"} -->
+
+§ 867. Was zur Gültigkeit eines Vertrages mit einer unter der besondern Vorsorge der öffentlichen Verwaltung stehenden Gemeinde, (§. 27) oder ihren einzelnen Gliedern und Stellvertretern erfordert werde, ist aus der Verfassung derselben und den politischen Gesetzen zu entnehmen (§ 290).
+
+## § 869
+<!-- {"label":"§ 869","id":"NOR12018592","since":"1812-01-01"} -->
+
+**2) Wahre Einwilligung.**
+§ 869. Die Einwilligung in einen Vertrag muß frey, ernstlich, bestimmt und verständlich erkläret werden. Ist die Erklärung unverständlich; ganz unbestimmt; oder erfolgt die Annahme unter andern Bestimmungen, als unter welchen das Versprechen geschehen ist; so entsteht kein Vertrag. Wer sich, um einen Andern zu bevortheilen, undeutlicher Ausdrücke bedient, oder eine Scheinhandlung unternimmt, leistet Genugthuung.
+
+## § 872
+<!-- {"label":"§ 872","id":"NOR12018595","since":"1812-01-01"} -->
+
+§ 872. Betrifft aber der Irrthum weder die Hauptsache, noch eine wesentliche Beschaffenheit derselben, sondern einen Nebenumstand; so bleibt der Vertrag, in so fern beyde Theile in den Hauptgegenstand gewilliget, und den Nebenumstand nicht als vorzügliche Absicht erkläret haben, noch immer gültig: allein dem Irregeführten ist von dem Urheber des Irrthumes die angemessene Vergütung zu leisten.
+
+## § 874
+<!-- {"label":"§ 874","id":"NOR12018597","since":"1812-01-01"} -->
+
+§ 874. In jedem Falle muß derjenige, welcher einen Vertrag durch List oder ungerechte Furcht bewirket hat, für die nachtheiligen Folgen Genugthuung leisten.
+
+## § 877
+<!-- {"label":"§ 877","id":"NOR12018600","since":"1812-01-01"} -->
+
+§ 877. Wer die Aufhebung eines Vertrages aus Mangel der Einwilligung verlangt, muß dagegen auch alles zurückstellen, was er aus einem solchen Vertrage zu seinem Vortheile erhalten hat.
+
+## § 880
+<!-- {"label":"§ 880","id":"NOR12018603","since":"1812-01-01"} -->
+
+§ 880. Wird der Gegenstand, worüber ein Vertrag geschlossen worden, vor dessen Uebergabe dem Verkehre entzogen; so ist es eben so viel, als wenn man den Vertrag nicht geschlossen hätte.
+
+## § 883
+<!-- {"label":"§ 883","id":"NOR12018607","since":"1812-01-01"} -->
+
+**Form der Verträge.**
+§ 883. Ein Vertrag kann mündlich oder schriftlich; vor Gerichte oder außerhalb desselben; mit oder ohne Zeugen errichtet werden. Diese Verschiedenheit der Form macht, außer den im Gesetze bestimmten Fällen, in Ansehung der Verbindlichkeit keinen Unterschied.
+
+## § 888
+<!-- {"label":"§ 888","id":"NOR12018612","since":"1812-01-01"} -->
+
+**Gemeinschaftliche Verbindlichkeit oder Berechtigung.**
+§ 888. Wenn zwey oder mehrere Personen jemanden eben dasselbe Recht zu einer Sache versprechen, oder es von ihm annehmen; so wird sowohl die Forderung, als die Schuld nach den Grundsätzen der Gemeinschaft des Eigenthumes getheilt.
+
+## § 889
+<!-- {"label":"§ 889","id":"NOR12018613","since":"1812-01-01"} -->
+
+§ 889. Außer den in dem Gesetze bestimmten Fällen haftet also aus mehrern Mitschuldnern einer theilbaren Sache jeder nur für seinen Antheil, und eben so muß von mehrern Mitgenossen einer theilbaren Sache, jeder sich mit dem ihm gebührenden Theile begnügen.
+
+## § 890
+<!-- {"label":"§ 890","id":"NOR12018614","since":"1812-01-01"} -->
+
+§ 890. Betrifft es hingegen untheilbare Sachen; so kann ein Gläubiger, wenn er der einzige ist, solche von einem jeden Mitschuldner fordern. Wenn aber mehrere Gläubiger und nur Ein Schuldner da sind; so ist dieser die Sache einem einzelnen Mitgläubiger, ohne Sicherstellung heraus zu geben, nicht verpflichtet; er kann auf die Uebereinkunft aller Mitgläubiger dringen, oder die gerichtliche Verwahrung der Sache verlangen.
+
+## § 891
+<!-- {"label":"§ 891","id":"NOR12018615","since":"1812-01-01"} -->
+
+**Correalität.**
+§ 891. Versprechen mehrere Personen ein und dasselbe Ganze zur ungetheilten Hand dergestalt, daß sich Einer für Alle, und Alle für Einen ausdrücklich verbinden; so haftet jede einzelne Person für das Ganze. Es hängt dann von dem Gläubiger ab, ob er von allen, oder von einigen Mitschuldnern das Ganze, oder nach von ihm gewählten Antheilen; oder ob er es von einem Einzigen fordern wolle. Selbst nach erhobener Klage bleibt ihm, wenn er von derselben absteht, diese Wahl vorbehalten; und, wenn er von einem oder dem andern Mitschuldner nur zum Theile befriediget wird; so kann er das Rückständige von den übrigen fordern.
+
+## § 892
+<!-- {"label":"§ 892","id":"NOR12018616","since":"1812-01-01"} -->
+
+§ 892. Hat hingegen Einer mehrern Personen eben dasselbe Ganze zugesagt, und sind diese ausdrücklich berechtiget worden, es zur ungetheilten Hand fordern zu können; so muß der Schuldner das Ganze demjenigen dieser Gläubiger entrichten, der ihn zuerst darum angeht.
+
+## § 893
+<!-- {"label":"§ 893","id":"NOR12018617","since":"1812-01-01"} -->
+
+§ 893. Sobald ein Mitschuldner dem Gläubiger das Ganze entrichtet hat, darf dieser von den übrigen Mitschuldnern nichts mehr fordern; und sobald ein Mitgläubiger von dem Schuldner ganz befriediget worden ist, haben die übrigen Mitgläubiger keinen Anspruch mehr.
+
+## § 894
+<!-- {"label":"§ 894","id":"NOR12018618","since":"1812-01-01"} -->
+
+§ 894. Ein Mitschuldner kann dadurch, daß er mit dem Gläubiger lästigere Bedingungen eingeht, den übrigen keinen Nachtheil zuziehen, und die Nachsicht oder Befreyung, welche ein Mitschuldner für seine Person erhält, kommt den übrigen nicht zu Statten.
+
+## § 895
+<!-- {"label":"§ 895","id":"NOR12018619","since":"1812-01-01"} -->
+
+§ 895. Wie weit aus mehrern Mitgläubigern, welchen eben dasselbe Ganze zur ungetheilten Hand zugesagt worden ist, derjenige, welcher die ganze Forderung für sich erhalten hat, den übrigen Gläubigern hafte, muß aus den besondern, zwischen den Mitgläubigern bestehenden, rechtlichen Verhältnissen bestimmet werden. Besteht kein solches Verhältniß; so ist einer dem andern keine Rechenschaft schuldig.
+
+## § 896
+<!-- {"label":"§ 896","id":"NOR12018620","since":"1812-01-01"} -->
+
+§ 896. Ein Mitschuldner zur ungetheilten Hand, welcher die ganze Schuld aus dem Seinigen abgetragen hat, ist berechtiget, auch ohne geschehene Rechtsabtretung, von den übrigen den Ersatz, und zwar, wenn kein anderes besonderes Verhältniß unter ihnen besteht, zu gleichen Theilen zu fordern. War einer aus ihnen unfähig, sich zu verpflichten, oder ist er unvermögend, seiner Verpflichtung Genüge zu leisten; so muß ein solcher ausfallender Antheil ebenfalls von allen Mitverpflichteten übernommen werden. Die erhaltene Befreyung eines Mitverpflichteten kann den übrigen bey der Forderung des Ersatzes nicht nachtheilig seyn. (§. 894).
+
+## § 897
+<!-- {"label":"§ 897","id":"NOR12018621","since":"1812-01-01"} -->
+
+**Nebenbestimmungen bey Verträgen:**
+**1) Bedingungen;**
+§ 897. In Ansehung der Bedingungen bey Verträgen gelten überhaupt die nähmlichen Vorschriften, welche über die den Erklärungen des letzten Willens beygesetzten Bedingungen aufgestellt worden sind.
+
+## § 898
+<!-- {"label":"§ 898","id":"NOR12018622","since":"1812-01-01"} -->
+
+§ 898. Verabredungen unter solchen Bedingungen, welche bey einem letzten Willen für nicht beygesetzt angesehen werden, sind ungültig.
+
+## § 899
+<!-- {"label":"§ 899","id":"NOR12018623","since":"1812-01-01"} -->
+
+§ 899. Ist die in einem Vertrage vorgeschriebene Bedingung schon vor dem Vertrage eingetroffen; so muß sie nach dem Vertrage nur dann wiederhohlet werden, wenn sie in einer Handlung dessen, der das Recht erwerben soll, besteht, und von ihm wiederhohlet werden kann.
+
+## § 900
+<!-- {"label":"§ 900","id":"NOR12018624","since":"1812-01-01"} -->
+
+§ 900. Ein unter einer aufschiebenden Bedingung zugesagtes Recht geht auch auf die Erben über.
+
+## § 901
+<!-- {"label":"§ 901","id":"NOR12018625","since":"1812-01-01"} -->
+
+**2) Bewegungsgrund;**
+§ 901. Haben die Parteyen den Bewegungsgrund, oder den Endzweck ihrer Einwilligung ausdrücklich zur Bedingung gemacht; so wird der Bewegungsgrund oder Endzweck wie eine andere Bedingung angesehen. Außer dem haben dergleichen Aeußerungen auf die Gültigkeit entgeldlicher Verträge keinen Einfluß. Bey den unentgeldlichen aber sind die bey den letzten Anordnungen gegebenen Vorschriften anzuwenden.
+
+## § 904
+<!-- {"label":"§ 904","id":"NOR12018628","since":"1812-01-01"} -->
+
+§ 904. Ist keine gewisse Zeit für die Erfüllung des Vertrages bestimmt worden; so kann sie sogleich, nähmlich ohne unnöthigen Aufschub, gefordert werden. Hat der Verpflichtete die Erfüllungszeit seiner Willkühr vorbehalten; so muß man entweder seinen Tod abwarten, und sich an die Erben halten; oder, wenn es um eine bloß persönliche, nicht vererbliche, Pflicht zu thun ist, die Erfüllungszeit von dem Richter nach Billigkeit festsetzen lassen. Letzteres findet auch dann Statt, wenn der Verpflichtete die Erfüllung, nach Möglichkeit, oder Thunlichkeit versprochen hat. Uebrigens müssen die Vorschriften, welche oben (§§ 704 – 706) in Rücksicht der den letzten Anordnungen beygerückten Zeitbestimmung gegeben werden, auch hier angewendet werden.
+
+## § 906
+<!-- {"label":"§ 906","id":"NOR12018630","since":"1812-01-01"} -->
+
+§ 906. Kann das Versprechen auf mehrere Arten erfüllet werden; so hat der Verpflichtete die Wahl; er kann aber von der einmahl getroffenen Wahl für sich allein nicht abgehen.
+
+## § 907
+<!-- {"label":"§ 907","id":"NOR12018631","since":"1812-01-01"} -->
+
+§ 907. Wird ein Vertrag ausdrücklich mit Vorbehalt der Wahl geschlossen, und dieselbe durch zufälligen Untergang eines oder mehrerer Wahlstücke vereitelt; so ist der Theil, dem die Wahl zusteht, an den Vertrag nicht gebunden. Unterläuft aber ein Verschulden des Verpflichteten; so muß er dem Berechtigten für die Vereitlung der Wahl haften.
+
+## § 908
+<!-- {"label":"§ 908","id":"NOR12018632","since":"1812-01-01"} -->
+
+**4) Angeld;**
+§ 908. Was bey Abschließung eines Vertrages voraus gegeben wird, ist, außer dem Falle einer besondern Verabredung, nur als ein Zeichen der Abschließung, oder als eine Sicherstellung für die Erfüllung des Vertrages zu betrachten, und heißt Angeld. Wird der Vertrag durch Schuld einer Partey nicht erfüllet; so kann die schuldlose Partey das von ihr empfangene Angeld behalten, oder den doppelten Betrag des von ihr gegebenen Angeldes zurückfordern. Will sie sich aber damit nicht begnügen, so kann sie auf die Erfüllung; oder, wenn diese nicht mehr möglich ist, auf den Ersatz dringen.
+
+## § 909
+<!-- {"label":"§ 909","id":"NOR12018633","since":"1812-01-01"} -->
+
+**5) Reugeld;**
+§ 909. Wird bey Schließung eines Vertrages ein Betrag bestimmt, welchen ein oder der andere Theil in dem Falle, daß er von dem Vertrage vor der Erfüllung zurücktreten will, entrichten muß; so wird der Vertrag gegen Reugeld geschlossen. In diesem Falle muß entweder der Vertrag erfüllt, oder das Reugeld bezahlet werden. Wer den Vertrag auch nur zum Theile erfüllet; oder das, was von dem Andern auch nur zum Theile zur Erfüllung geleistet worden ist, angenommen hat, kann selbst gegen Entrichtung des Reugeldes nicht mehr zurücktreten.
+
+## § 910
+<!-- {"label":"§ 910","id":"NOR12018634","since":"1812-01-01"} -->
+
+§ 910. Wenn ein Angeld gegeben, und zugleich das Befugniß des Rücktrittes ohne Bestimmung eines besondern Reugeldes bedungen wird; so vertritt das Angeld die Stelle des Reugeldes. Im Falle des Rücktrittes verliert also der Geber das Angeld; oder der Empfänger stellt das Doppelte zurück.
+
+## § 911
+<!-- {"label":"§ 911","id":"NOR12018635","since":"1812-01-01"} -->
+
+§ 911. Wer nicht durch bloßen Zufall, sondern durch sein Verschulden an der Erfüllung des Vertrages verhindert wird, muß ebenfalls das Reugeld entrichten.
+
+## § 912
+<!-- {"label":"§ 912","id":"NOR12018636","since":"1812-01-01"} -->
+
+**6) Nebengebühren.**
+§ 912. Der Gläubiger ist von seinem Schuldner außer der Hauptschuld zuweilen auch Nebengebühren zu fordern berechtiget. Sie bestehen in dem Zuwachse, und in den Früchten der Hauptsache, in den bestimmten oder in den Zögerungs-Zinsen; oder in dem Ersatze des verursachten Schadens; oder dessen, was dem Andern daran liegt, daß die Verbindlichkeit nicht gehörig erfüllet worden; endlich in dem Betrage, welchen ein Theil sich auf diesen Fall bedungen hat.
+
+## § 913
+<!-- {"label":"§ 913","id":"NOR12018637","since":"1812-01-01"} -->
+
+§ 913. In wie weit mit einem dinglichen Rechte das Recht auf den Zuwachs, oder auf die Früchte verbunden sey, ist in dem ersten und vierten Hauptstücke des zweyten Theiles bestimmet worden. Wegen eines bloß persönlichen Rechtes hat der Berechtigte noch keinen Anspruch auf Nebengebühren. In wie weit dem Gläubiger ein Recht auf diese zukomme, ist theils aus den besondern Arten und Bestimmungen der Verträge; theils aus dem Hauptstücke, von dem Rechte des Schadenersatzes und der Genugthuung, zu entnehmen.
+
+## § 915
+<!-- {"label":"§ 915","id":"NOR12018639","since":"1812-01-01"} -->
+
+§ 915. Bey einseitig verbindlichen Verträgen wird im Zweifel angenommen, daß sich der Verpflichtete eher die geringere als die schwerere Last auflegen wollte; bey zweyseitig verbindlichen wird eine undeutliche Aeußerung zum Nachtheile desjenigen erkläret, der sich derselben bedienet hat (§. 869).
+
+## § 922
+<!-- {"label":"§ 922","id":"NOR12018647","since":"1812-01-01"} -->
+
+Gewährleistung.
+§ 922. Wenn jemand eine Sache auf eine entgeldliche Art einem Andern überläßt, so leistet er Gewähr, daß sie die ausdrücklich bedungenen, oder gewöhnlich dabey vorausgesetzten Eigenschaften habe, und daß sie der Natur des Geschäftes, oder der getroffenen Verabredung gemäß benützt, und verwendet werden könne.
+
+## § 923
+<!-- {"label":"§ 923","id":"NOR12018648","since":"1812-01-01"} -->
+
+**Fälle der Gewährleistung.**
+§ 923. Wer also der Sache Eigenschaften beylegt, die sie nicht hat, und die ausdrücklich oder vermöge der Natur des Geschäftes stillschweigend bedungen worden sind; wer ungewöhnliche Mängel, oder Lasten derselben verschweigt; wer eine nicht mehr vorhandene, oder eine fremde Sache als die seinige veräußert; wer fälschlich vorgibt, daß die Sache zu einem bestimmten Gebrauche tauglich; oder daß sie auch von den gewöhnlichen Mängeln und Lasten frey sey; der hat, wenn das Widerspiel hervorkommt, dafür zu haften.
+
+## § 929
+<!-- {"label":"§ 929","id":"NOR12018654","since":"1812-01-01"} -->
+
+§ 929. Wer eine fremde Sache wissentlich an sich bringt, hat eben so wenig Anspruch auf eine Gewährleistung, als derjenige, welcher ausdrücklich darauf Verzicht gethan hat.
+
+## § 930
+<!-- {"label":"§ 930","id":"NOR12018655","since":"1812-01-01"} -->
+
+§ 930. Werden Sachen in Pausch und Bogen, nähmlich so, wie sie stehen und liegen, ohne Zahl, Maß und Gewicht übergeben; so ist der Uebergeber, außer dem Falle, daß eine von ihm fälschlich vorgegebene, oder von dem Empfänger bedungene Beschaffenheit mangelt, für die daran entdeckten Fehler nicht verantwortlich.
+
+## § 934
+<!-- {"label":"§ 934","id":"NOR12018660","since":"1812-01-01"} -->
+
+**Schadloshaltung wegen Verkürzung über die Hälfte.**
+§ 934. Hat bey zweyseitig verbindlichen Geschäften ein Theil nicht einmahl die Hälfte dessen, was er dem andern gegeben hat, von diesem an dem gemeinen Werthe erhalten, so räumt das Gesetz dem verletzten Theile das Recht ein, die Aufhebung, und die Herstellung in den vorigen Stand zu fordern. Dem andern Theile steht aber bevor, das Geschäft dadurch aufrecht zu erhalten, daß er den Abgang bis zum gemeinen Werthe zu ersetzen bereit ist. Das Mißverhältniß des Werthes wird nach dem Zeitpuncte des geschlossenen Geschäftes bestimmt.
+
+## § 936
+<!-- {"label":"§ 936","id":"NOR12018662","since":"1812-01-01"} -->
+
+**Von der Verabredung eines künftigen Vertrages.**
+§ 936. Die Verabredung, künftig erst einen Vertrag schließen zu wollen, ist nur dann verbindlich, wenn sowohl die Zeit der Abschließung, als die wesentlichen Stücke des Vertrages bestimmt, und die Umstände inzwischen nicht dergestalt verändert worden sind, daß dadurch der ausdrücklich bestimmte, oder aus den Umständen hervorleuchtende Zweck vereitelt, oder das Zutrauen des einen oder andern Theiles verloren wird. Ueberhaupt muß auf die Vollziehung solcher Zusagen längstens in einem Jahre nach dem bedungenen Zeitpuncte gedrungen werden; widrigen Falls ist das Recht erloschen.
+
+## § 937
+<!-- {"label":"§ 937","id":"NOR12018663","since":"1812-01-01"} -->
+
+**Von dem Verzicht auf Einwendungen.**
+§ 937. Allgemeine, unbestimmte Verzichtleistungen auf Einwendungen gegen die Gültigkeit eines Vertrages sind ohne Wirkung.
+
+## § 938
+<!-- {"label":"§ 938","id":"NOR12018664","since":"1812-01-01"} -->
+
+**Achtzehntes Hauptstück.**
+**Von Schenkungen.**
+**Schenkung.**
+§ 938. Ein Vertrag, wodurch eine Sache jemanden unentgeldlich überlassen wird, heißt eine Schenkung.
+
+## § 939
+<!-- {"label":"§ 939","id":"NOR12018665","since":"1812-01-01"} -->
+
+**In wie fern eine Verzichtleistung eine Schenkung sey.**
+§ 939. Wer auf ein gehofftes, oder wirklich angefallenes, oder zweyfelhaftes Recht Verzicht thut, ohne es einem Andern ordentlich abzutreten, oder dasselbe dem Verpflichteten mit dessen Einwilligung zu erlassen, ist für keinen Geschenkgeber anzusehen.
+
+## § 940
+<!-- {"label":"§ 940","id":"NOR12018666","since":"1812-01-01"} -->
+
+**Belohnende Schenkung.**
+§ 940. Es verändert die Wesenheit der Schenkung nicht, wenn sie aus Erkenntlichkeit; oder in Rücksicht auf die Verdienste des Beschenkten; oder als eine besondere Belohnung desselben gemacht worden ist; nur darf er vorher kein Klagerecht darauf gehabt haben.
+
+## § 941
+<!-- {"label":"§ 941","id":"NOR12018667","since":"1812-01-01"} -->
+
+§ 941. Hat der Beschenkte ein Klagerecht auf die Belohnung gehabt, entweder, weil sie unter den Parteyen schon bedungen, oder durch das Gesetz vorgeschrieben war; so hört das Geschäft auf, eine Schenkung zu seyn, und ist als ein entgeldlicher Vertrag anzusehen.
+
+## § 942
+<!-- {"label":"§ 942","id":"NOR12018668","since":"1812-01-01"} -->
+
+**Wechselseitige Schenkungen.**
+§ 942. Sind Schenkungen vorher dergestalt bedungen, daß der Schenkende wieder beschenkt werden muß; so entsteht keine wahre Schenkung im Ganzen; sondern nur in Ansehung des übersteigenden Werthes.
+
+## § 943
+<!-- {"label":"§ 943","id":"NOR12018669","since":"1812-01-01"} -->
+
+**Form des Schenkungsvertrages.**
+§ 943. Aus einem bloß mündlichen, ohne wirkliche Uebergabe geschlossenen Schenkungsvertrage erwächst dem Geschenknehmer kein Klagerecht. Dieses Recht muß durch eine schriftliche Urkunde begründet werden.
+
+## § 944
+<!-- {"label":"§ 944","id":"NOR12018670","since":"1812-01-01"} -->
+
+**und Maß einer Schenkung.**
+§ 944. Ein unbeschränkter Eigenthümer kann mit Beobachtung der gesetzlichen Vorschriften auch sein ganzes gegenwärtiges Vermögen verschenken. Ein Vertrag aber, wodurch das künftige Vermögen verschenket wird, besteht nur in so weit, als er die Hälfte dieses Vermögens nicht übersteigt.
+
+## § 945
+<!-- {"label":"§ 945","id":"NOR12018671","since":"1812-01-01"} -->
+
+**In wie fern der Geber für das Geschenkte hafte.**
+§ 945. Wer wissentlich eine fremde Sache verschenkt, und dem Geschenknehmer diesen Umstand verschweigt, haftet für die nachtheiligen Folgen.
+
+## § 946
+<!-- {"label":"§ 946","id":"NOR12018672","since":"1812-01-01"} -->
+
+**Unwiderruflichkeit der Schenkungen.**
+§ 946. Schenkungsverträge dürfen in der Regel nicht widerrufen werden.
+
+## § 947
+<!-- {"label":"§ 947","id":"NOR12018673","since":"1812-01-01"} -->
+
+**Ausnahmen:**
+**1) wegen Dürftigkeit;**
+§ 947. Geräth der Geschenkgeber in der Folge in solche Dürftigkeit, daß es ihm an dem nöthigen Unterhalte gebricht; so ist er befugt, jährlich von dem geschenkten Betrage die gesetzlichen Zinsen, in so weit die geschenkte Sache, oder derselben Werth noch vorhanden ist, und ihm der nöthige Unterhalt mangelt, von dem Beschenkten zu fordern, wenn sich anders dieser nicht selbst in gleich dürftigen Umständen befindet. Aus mehrern Geschenknehmern ist der frühere nur in so weit verbunden, als die Beyträge der spätern zum Unterhalte nicht zureichen.
+
+## § 948
+<!-- {"label":"§ 948","id":"NOR12018674","since":"1812-01-01"} -->
+
+**2) Undankes;**
+§ 948. Wenn der Beschenkte sich gegen seinen Wohlthäter eines groben Undankes schuldig macht, kann die Schenkung widerrufen werden. Unter grobem Undanke wird eine Verletzung am Leibe, an Ehre, an Freyheit, oder am Vermögen verstanden, welche von der Art ist, daß gegen den Verletzer von Amts wegen, oder auf Verlangen des Verletzten nach dem Strafgesetze verfahren werden kann.
+
+## § 949
+<!-- {"label":"§ 949","id":"NOR12018675","since":"1812-01-01"} -->
+
+§ 949. Der Undank macht den Undankbaren für seine Person zum unredlichen Besitzer, und gibt selbst dem Erben des Verletzten, in so fern der letztere den Undank nicht verziehen hat, und noch etwas von dem Geschenke in Natur oder Werthe vorhanden ist, ein Recht zur Widerrufungsklage auch gegen den Erben des Verletzers.
+
+## § 950
+<!-- {"label":"§ 950","id":"NOR12018676","since":"1812-01-01"} -->
+
+**3) Verkürzung des schuldigen Unterhalts;**
+§ 950. Wer jemanden den Unterhalt zu reichen schuldig ist, kann dessen Recht durch Beschenkung eines Dritten nicht verletzen. Der auf solche Art Verkürzte ist befugt, den Beschenkten um die Ergänzung desjenigen zu belangen, was ihm der Schenkende nun nicht mehr zu leisten vermag. Bey mehrern Geschenknehmern ist die obige (§. 947) Vorschrift anzuwenden.
+
+## § 952
+<!-- {"label":"§ 952","id":"NOR12018678","since":"1812-01-01"} -->
+
+§ 952. Besitzt der Beschenkte die geschenkte Sache oder ihren Werth nicht mehr; so haftet er nur in so fern, als er sie unredlicher Weise aus dem Besitze gelassen hat.
+
+## § 953
+<!-- {"label":"§ 953","id":"NOR12018679","since":"1812-01-01"} -->
+
+**5) der Gläubiger;**
+§ 953. Unter eben dieser (§. 952) Beschränkung können auch diejenigen Geschenke zurückgefordert werden, wodurch die zur Zeit der Schenkung schon vorhandenen Gläubiger verkürzt worden sind. Auf Gläubiger, deren Forderungen jünger sind, als die Schenkung, erstreckt sich dieses Recht nur dann, wenn der Beschenkte eines hinterlistigen Einverständnisses überwiesen werden kann.
+
+## § 954
+<!-- {"label":"§ 954","id":"NOR12018680","since":"1812-01-01"} -->
+
+**6) wegen nachgeborner Kinder.**
+§ 954. Dadurch, daß einem kinderlosen Geschenkgeber nach geschlossenem Schenkungsvertrage Kinder geboren werden, erwächst weder ihm, noch den nachgebornen Kindern das Recht, die Schenkung zu widerrufen. Doch kann er, oder das nachgeborne Kind, im Nothfalle sowohl gegen den Beschenkten, als gegen dessen Erben das oben angeführte Recht auf die gesetzlichen Zinsen des geschenkten Betrages geltend machen (§. 947).
+
+## § 955
+<!-- {"label":"§ 955","id":"NOR12018681","since":"1812-01-01"} -->
+
+**Welche Schenkungen auf die Erben nicht übergehen.**
+§ 955. Hat der Geschenkgeber dem Beschenkten eine Unterstützung in gewissen Fristen zugesichert, so erwächst für die Erben derselben weder ein Recht, noch eine Verbindlichkeit; es müßte denn in dem Schenkungsvertrage ausdrücklich anders bedungen worden seyn.
+
+## § 956
+<!-- {"label":"§ 956","id":"NOR12018682","since":"1812-01-01"} -->
+
+**Schenkung auf den Todesfall.**
+§ 956. Eine Schenkung, deren Erfüllung erst nach dem Tode des Schenkenden erfolgen soll, ist mit Beobachtung der vorgeschriebenen Förmlichkeiten als ein Vermächtniß gültig. Nur dann ist sie als ein Vertrag anzusehen, wenn der Beschenkte sie angenommen, der Schenkende sich des Befugnisses, sie zu widerrufen, ausdrücklich begeben hat, und eine schriftliche Urkunde darüber dem Beschenkten eingehändiget worden ist.
+
+## § 957
+<!-- {"label":"§ 957","id":"NOR12018683","since":"1812-01-01"} -->
+
+**Neunzehntes Hauptstück.**
+**Von dem Verwahrungsvertrage.**
+**Verwahrungsvertrag;**
+§ 957. Wenn jemand eine fremde Sache in seine Obsorge übernimmt; so entsteht ein Verwahrungsvertrag. Das angenommene Versprechen, eine fremde, noch nicht übergebene Sache in die Obsorge zu übernehmen, macht zwar den versprechenden Theil verbindlich; es ist aber noch kein Verwahrungsvertrag.
+
+## § 958
+<!-- {"label":"§ 958","id":"NOR12018684","since":"1812-01-01"} -->
+
+§ 958. Durch den Verwahrungsvertrag erwirbt der Uebernehmer weder Eigenthum, noch Besitz, noch Gebrauchsrecht; er ist bloßer Inhaber mit der Pflicht, die ihm anvertraute Sache vor Schaden zu sichern.
+
+## § 959
+<!-- {"label":"§ 959","id":"NOR12018685","since":"1812-01-01"} -->
+
+**Wann er in einen Darlehens- oder Leihvertrag;**
+§ 959. Wird dem Verwahrer auf sein Verlangen, oder durch freywilliges Anerbiethen des Hinterlegers der Gebrauch gestattet; so hört im ersten Falle der Vertrag gleich nach der Verwilligung; im zweyten aber von dem Augenblicke, da das Anerbiethen angenommen, oder von der hinterlegten Sache wirklich Gebrauch gemacht worden ist, auf, ein Verwahrungsvertrag zu seyn; er wird bey verbrauchbaren Sachen in einen Darleihens-, bey unverbrauchbaren in einen Leihvertrag umgeändert, und es treten die damit verbundenen Rechte und Pflichten ein.
+
+## § 960
+<!-- {"label":"§ 960","id":"NOR12018686","since":"1812-01-01"} -->
+
+**oder in eine Bevollmächtigung übergehe.**
+§ 960. Es können bewegliche und unbewegliche Sachen in Obsorge gegeben werden. Wird aber dem Uebernehmer zugleich ein anderes, auf die anvertraute Sache sich beziehendes, Geschäft aufgetragen; so wird er als ein Gewalthaber angesehen.
+
+## § 961
+<!-- {"label":"§ 961","id":"NOR12018687","since":"1812-01-01"} -->
+
+**Pflichten und Rechte des Verwahrers;**
+§ 961. Die Hauptpflicht des Verwahrers ist: die ihm anvertraute Sache durch die bestimmte Zeit sorgfältig zu bewahren, und nach Verlauf derselben dem Hinterleger in eben dem Zustande, in welchem er sie übernommen hat, und mit allem Zuwachse zurückzustellen.
+
+## § 962
+<!-- {"label":"§ 962","id":"NOR12018688","since":"1812-01-01"} -->
+
+§ 962. Der Verwahrer muß dem Hinterleger auf Verlangen die Sache auch noch vor Verlauf der Zeit zurückstellen, und kann nur den Ersatz des ihm etwa verursachten Schadens begehren. Er kann hingegen die ihm anvertraute Sache nicht früher zurückgeben; es wäre denn, daß ein unvorhergesehener Umstand ihn außer Stand setzte, die Sache mit Sicherheit oder ohne seinen eigenen Nachtheil zu verwahren.
+
+## § 963
+<!-- {"label":"§ 963","id":"NOR12018689","since":"1812-01-01"} -->
+
+§ 963. Ist die Verwahrungszeit weder ausdrücklich bestimmt worden, noch sonst aus Nebenumständen abzunehmen; so kann die Verwahrung nach Belieben aufgekündet werden.
+
+## § 964
+<!-- {"label":"§ 964","id":"NOR12018690","since":"1812-01-01"} -->
+
+§ 964. Der Verwahrer haftet dem Hinterleger für den aus der Unterlassung der pflichtmäßigen Obsorge verursachten Schaden, aber nicht für den Zufall; selbst dann nicht, wenn er die anvertraute, obschon kostbarere Sache, mit Aufopferung seiner eigenen hätte retten können.
+
+## § 965
+<!-- {"label":"§ 965","id":"NOR12018691","since":"1812-01-01"} -->
+
+§ 965. Hat aber der Verwahrer von der hinterlegten Sache Gebrauch gemacht; hat er sie ohne Noth und ohne Erlaubniß des Hinterlegers einem Dritten in Verwahrung gegeben; oder die Zurückstellung verzögert, und die Sache leidet einen Schaden, welchem sie bey dem Hinterleger nicht ausgesetzt gewesen wäre; so kann er keinen Zufall vorschützen, und die Beschädigung wird ihm zugerechnet.
+
+## § 966
+<!-- {"label":"§ 966","id":"NOR12018692","since":"1812-01-01"} -->
+
+§ 966. Wenn Sachen verschlossen oder versiegelt hinterlegt, und in der Folge das Schloß oder Siegel verletzt worden; so ist der Hinterleger, wenn er einen Abgang behauptet, zur Beschwörung seines Schadens, in so fern derselbe nach seinem Stande, Gewerbe, Vermögen und den übrigen Umständen wahrscheinlich ist, nach Vorschrift der Gerichtsordnung zuzulassen; es wäre denn, daß der Verwahrer beweisen könnte, daß die Verletzung des Schlosses oder Siegels ohne sein Verschulden geschehen sey. Das Nähmliche hat auch dann zu gelten, wenn sämmtliche auf solche Art hinterlegte Sachen in Verlust gerathen sind.
+
+## § 967
+<!-- {"label":"§ 967","id":"NOR12018693","since":"1812-01-01"} -->
+
+**und des Hinterlegers.**
+§ 967. Der Hinterleger ist verpflichtet, dem Verwahrer den schuldbarer Weise zugefügten Schaden, und die zur Erhaltung der verwahrten Sache, oder zur Vermehrung der fortdauernden Nutzungen verwendeten Kosten zu ersetzen. Hat der Verwahrer im Nothfalle, um das hinterlegte Gut zu retten, seine eigenen Sachen aufgeopfert; so kann er einen angemessenen Ersatz fordern. Die wechselseitigen Forderungen des Verwahres und Hinterlegers einer beweglichen Sache können aber nur binnen dreyßig Tagen von Zeit der Zurückstellung angebracht werden.
+
+## § 968
+<!-- {"label":"§ 968","id":"NOR12018694","since":"1812-01-01"} -->
+
+**Sequester.**
+§ 968. Wird eine in Anspruch genommene Sache von den streitenden Parteyen oder vom Gerichte jemanden in Verwahrung gegeben; so heißt der Verwahrer, Sequester. Die Rechte und Verbindlichkeiten des Sequesters werden nach den hier festgesetzten Grundsätzen beurtheilt.
+
+## § 969
+<!-- {"label":"§ 969","id":"NOR12018695","since":"1812-01-01"} -->
+
+**Ob dem Verwahrer ein Lohn gebühre.**
+§ 969. Ein Lohn kann für die Aufbewahrung nur dann gefordert werden, wenn er ausdrücklich, oder nach dem Stande des Aufbewahrers stillschweigend bedungen worden ist.
+
+## § 971
+<!-- {"label":"§ 971","id":"NOR12018700","since":"1812-01-01"} -->
+
+**Zwanzigstes Hauptstück.**
+**Von dem Leihvertrage.**
+**c) Leihvertrag.**
+§ 971. Wenn jemanden eine unverbrauchbare Sache bloß zum unentgeldlichen Gebrauche auf eine bestimmte Zeit übergeben wird; so entsteht ein Leihvertrag. Der Vertrag, wodurch man jemanden eine Sache zu leihen verspricht, ohne sie zu übergeben, ist zwar verbindlich, aber noch kein Leihvertrag.
+
+## § 972
+<!-- {"label":"§ 972","id":"NOR12018701","since":"1812-01-01"} -->
+
+**Rechte und Pflichten des Entlehners.**
+**1) in Rücksicht des Gebrauches;**
+§ 972. Der Entlehner erwirbt das Recht, den ordentlichen oder näher bestimmten Gebrauch von der Sache zu machen. Nach Verlauf der Zeit ist er verpflichtet, eben dieselbe Sache zurückzustellen.
+
+## § 973
+<!-- {"label":"§ 973","id":"NOR12018702","since":"1812-01-01"} -->
+
+**2) der Zurückstellung;**
+§ 973. Wenn keine Zeit zur Zurückgabe festgesetzt, wohl aber die Absicht des Gebrauches bestimmt worden ist; so ist der Entlehner verbunden, mit dem Gebrauche nicht zu zögern, und die Sache so bald als möglich zurück zu geben.
+
+## § 974
+<!-- {"label":"§ 974","id":"NOR12018703","since":"1812-01-01"} -->
+
+§ 974. Hat man weder die Dauer, noch die Absicht des Gebrauches bestimmt; so entsteht kein wahrer Vertrag, sondern ein unverbindliches Bittleihen (Precarium), und der Verleiher kann die entlehnte Sache nach Willkühr zurückfordern.
+
+## § 975
+<!-- {"label":"§ 975","id":"NOR12018704","since":"1812-01-01"} -->
+
+§ 975. Bey einem Streite über die Dauer des Gebrauches muß der Entlehner das Recht auf den längern Gebrauch beweisen.
+
+## § 976
+<!-- {"label":"§ 976","id":"NOR12018705","since":"1812-01-01"} -->
+
+§ 976. Wenn gleich die verlehnte Sache vor Verlauf der Zeit und vor geendigtem Gebrauche dem Verleiher selbst unentbehrlich wird; so hat er ohne ausdrückliche Verabredung doch kein Recht, die Sache früher zurück zu nehmen.
+
+## § 977
+<!-- {"label":"§ 977","id":"NOR12018706","since":"1812-01-01"} -->
+
+§ 977. Der Entlehner ist zwar in der Regel berechtiget, die entlehnte Sache auch vor der bestimmten Zeit zurück zu geben: fällt aber die frühere Zurückgabe dem Verleiher beschwerlich; so kann sie wider seinen Willen nicht Statt finden.
+
+## § 978
+<!-- {"label":"§ 978","id":"NOR12018707","since":"1812-01-01"} -->
+
+**3) der Beschädigung;**
+§ 978. Wenn der Entlehner die geliehene Sache anders gebraucht, als es bedungen war, oder den Gebrauch derselben eigenmächtig einem Dritten gestattet; so ist er dem Verleiher verantwortlich; und dieser auch berechtiget, die Sache sogleich zurück zu fordern.
+
+## § 979
+<!-- {"label":"§ 979","id":"NOR12018708","since":"1812-01-01"} -->
+
+§ 979. Wird die geliehene Sache beschädiget, oder zu Grunde gerichtet; so muß der Entlehner nicht nur den zunächst durch sein Verschulden verursachten, sondern auch den zufälligen Schaden, den er durch eine widerrechtliche Handlung veranlaßt hat, so wie der Verwahrer einer Sache ersetzen (§. 965).
+
+## § 980
+<!-- {"label":"§ 980","id":"NOR12018709","since":"1812-01-01"} -->
+
+§ 980. Dadurch, daß der Entlehner für ein verlornes Lehnstück den Werth erlegt, hat er noch kein Recht, dasselbe, wenn es wieder gefunden wird, gegen den Willen des Eigenthümers für sich zu behalten, wenn dieser bereit ist, den empfangenen Werth zurück zu geben.
+
+## § 981
+<!-- {"label":"§ 981","id":"NOR12018710","since":"1812-01-01"} -->
+
+**4) der Erhaltungskosten.**
+§ 981. Die mit dem Gebrauche ordentlicher Weise verbundenen Kosten muß der Entlehner selbst bestreiten. Die außerordentlichen Erhaltungskosten hat er zwar, dafern er die Sache dem Verleiher nicht zur eigenen Besorgung überlassen kann oder will, inzwischen vorzuschießen; doch werden sie ihm gleich einem redlichen Besitzer vergütet.
+
+## § 982
+<!-- {"label":"§ 982","id":"NOR12018711","since":"1812-01-01"} -->
+
+**Beschränkung der wechselseitigen Klagen.**
+§ 982. Wenn der Verleiher nach der Zurücknahme des Lehnstückes dessen Mißbrauch, oder übertriebene Abnutzung innerhalb dreyßig Tagen nicht gerüget; oder, wenn der Entlehner nach der Zurückgabe von den auf die Sache verwendeten außerordentlichen Kosten binnen eben diesem Zeitraume keine Meldung gemacht hat; so ist die Klage erloschen.
+
+## § 983
+<!-- {"label":"§ 983","id":"NOR12018712","since":"1812-01-01"} -->
+
+**Ein u. zwanzigstes Hauptstück.**
+Von dem Darleihensvertrage.
+**Darleihen.**
+§983. Wenn jemanden verbrauchbare Sachen unter der Bedingung übergeben werden, daß er zwar willkürlich darüber verfügen könne, aber nach einer gewissen Zeit eben so viel von derselben Gattung und Güte zurück geben soll; so entsteht ein Darleihensvertrag. Er ist mit dem, obgleich ebenfalls verbindlichen Vertrage (§936), ein Darleihen künftig zu geben, nicht zu verwechseln.
+
+## § 984
+<!-- {"label":"§ 984","id":"NOR12018713","since":"1812-01-01"} -->
+
+**Arten desselben.**
+§984. Ein Darleihen wird entweder in Geld oder in anderen verbrauchbaren Sachen, und zwar ohne, oder gegen Zinsen gegeben. Im letzteren Falle nennt man es auch einen Zinsenvertrag.
+
+## § 985
+<!-- {"label":"§ 985","id":"NOR12018714","since":"1812-01-01"} -->
+
+**Gelddarleihen.**
+§985. Ein Gelddarleihen kann klingende Münze, oder Papiergeld, oder öffentliche Schuldscheine (Obligationen) zum Gegenstande haben.
+
+## § 986
+<!-- {"label":"§ 986","id":"NOR12018715","since":"1812-01-01"} -->
+
+**a) in klingender Münze, oder Papiergeld;**
+§986. In wie fern ein Darleihen in klingender Münze überhaupt geschlossen werden könne, und in welcher Währung (Valuta) ein solches Darleihen, oder ein Darleihen in Papiergeld zurück zu zahlen sey, bestimmen die darüber bestehenden besonderen Vorschriften.
+
+## § 987
+<!-- {"label":"§ 987","id":"NOR12018716","since":"1812-01-01"} -->
+
+§987. Wenn ein Darleiher sich die Zahlung in der besonderen, von ihm gegebenen, Münz-Sorte bedungen hat; so muß die Zahlung in eben dieser Münz-Sorte geleistet werden.
+
+## § 988
+<!-- {"label":"§ 988","id":"NOR12018717","since":"1812-01-01"} -->
+
+§988. Gesetzliche Münzveränderungen ohne Veränderung des inneren Gehaltes gehen auf Rechnung des Darleihers. Er empfängt die Zahlung in der bestimmten, gegebenen Münz-Sorte, z.B. von 1000 Stücken kaiserlicher Ducaten, oder 3000 Zwanzig-Kreuzer Stücken ohne Rücksicht, ob deren äußerer Werth in der Zwischenzeit erhöht oder vermindert worden ist. Wird aber der innere Werth geändert; so ist die Zahlung im Verhältniß zu dem inneren Werthe, den die gegebene Münz-Sorte zur Zeit des Darleihens hatte, zu leisten.
+
+## § 989
+<!-- {"label":"§ 989","id":"NOR12018718","since":"1812-01-01"} -->
+
+§989. Sind zur Zeit der Rückzahlung dergleichen Münz-Sorten im Staate nicht im Umlaufe; so muß der Schuldner den Gläubiger mit zunächst ähnlichen Geldstücken in solcher Zahl und Art befriedigen, daß derselbe den zur Zeit des Darleihens bestandenen inneren Werth dessen, was er gegeben hat, erhalte.
+
+## § 990
+<!-- {"label":"§ 990","id":"NOR12018719","since":"1812-01-01"} -->
+
+**b) in Schuldscheinen;**
+§990. In öffentlichen Schuldscheinen können Darleihen in der Art gültig geschlossen werden, daß die Tilgung der Schuld entweder mit einem durchaus gleichen öffentlichen Schuldscheine, wie der dargeliehene war, geleistet, oder der Betrag nach dem Werthe, welchen der Schuldschein zur Zeit des Darleihens hatte, zurückgezahlt werde.
+
+## § 991
+<!-- {"label":"§ 991","id":"NOR12018720","since":"1812-01-01"} -->
+
+§991. Wenn statt Geldes ein Privat-Schuldschein oder Waaren gegeben worden sind; so ist der Schuldner nur verbunden, entweder den Schuldschein oder die empfangenen Waaren unbeschädigt zurück zu stellen, oder dem Gläubiger den von diesem zu erweisenden Schaden zu ersetzen.
+
+## § 992
+<!-- {"label":"§ 992","id":"NOR12018721","since":"1812-01-01"} -->
+
+**c) Darleihen in anderen verbrauchbaren Gegenständen.**
+§992. Bey Darleihen, die nicht über Geld, sondern über andere verbrauchbare Gegenstände geschlossen werden, macht es, dafern nur die Zurückstellung in der nähmlichen Gattung, Güte und Menge bedungen worden, keinen Unterschied, wenn sie in der Zwischenzeit am Werthe gestiegen oder gefallen sind.
+
+## § 999
+<!-- {"label":"§ 999","id":"NOR12018728","since":"1812-01-01"} -->
+
+§999. Zinsen von Gelddarleihen sind in der nähmlichen Währung (Valuta), wie das Capital selbst, zu entrichten.
+
+## § 1001
+<!-- {"label":"§ 1001","id":"NOR12018730","since":"1812-01-01"} -->
+
+**Form des Schuldscheines.**
+§1001. Damit ein Schuldschein über einen Darleihensvertrag einen vollständigen Beweis mache, müssen darin der eigentliche Darleiher oder Gläubiger sowohl, als der eigentliche Anleiher oder Schuldner; der Gegenstand und Betrag des Darleihens; und, wenn es in Geld gegeben wird, die Gattung desselben, wie auch alle auf die Zahlung der Hauptschuld sowohl, als auf die etwa zu entrichtenden Zinsen sich beziehende Bedingungen redlich und deutlich bestimmt werden. Die äußere, zur Beweiskraft nöthige Form einer Schuldurkunde setzt die Gerichtsordnung fest.
+
+## § 1002
+<!-- {"label":"§ 1002","id":"NOR12018731","since":"1812-01-01"} -->
+
+**Zwey u. zwanzigstes Hauptstück.**
+**Von der Bevollmächtigung und andern Arten der Geschäftsführung.**
+**Bevollmächtigungsvertrag.**
+§ 1002. Der Vertrag, wodurch jemand ein ihm aufgetragenes Geschäft im Nahmen des Andern zur Besorgung übernimmt, heißt Bevollmächtigungsvertrag.
+
+## § 1003
+<!-- {"label":"§ 1003","id":"NOR12018732","since":"1812-01-01"} -->
+
+§ 1003. Personen, welche zur Besorgung bestimmter Geschäfte öffentlich bestellt worden, sind schuldig, über einen darauf sich beziehenden Auftrag ohne Zögerung gegen den Auftragenden sich ausdrücklich zu erklären, ob sie denselben annehmen oder nicht; widrigen Falls bleiben sie dem Auftragenden für den dadurch veranlaßten Nachtheil verantwortlich.
+
+## § 1004
+<!-- {"label":"§ 1004","id":"NOR12018733","since":"1812-01-01"} -->
+
+**Eintheilung der Bevollmächtigung in eine unentgeldliche oder entgeldliche;**
+§ 1004. Wird für die Besorgung eines fremden Geschäftes entweder ausdrücklich, oder nach dem Stande des Geschäftsträgers auch nur stillschweigend eine Belohnung bedungen; so gehört der Vertrag zu den entgeldlichen, außer dem aber zu den unentgeldlichen.
+
+## § 1005
+<!-- {"label":"§ 1005","id":"NOR12018734","since":"1812-01-01"} -->
+
+**mündliche oder schriftliche;**
+§ 1005. Bevollmächtigungsverträge können mündlich oder schriftlich geschlossen werden. Die von dem Gewaltgeber dem Gewalthaber hierüber ausgestellte Urkunde wird Vollmacht genannt.
+
+## § 1006
+<!-- {"label":"§ 1006","id":"NOR12018735","since":"1812-01-01"} -->
+
+**allgemeine oder besondere;**
+§ 1006. Es gibt allgemeine und besondere Vollmachten, je nachdem jemanden die Besorgung aller, oder nur einiger Geschäfte anvertraut wird. Die besonderen Vollmachten können bloß gerichtliche oder bloß außergerichtliche Geschäfte überhaupt; oder sie können einzelne Angelegenheiten der einen oder der andern Gattung zum Gegenstande haben.
+
+## § 1007
+<!-- {"label":"§ 1007","id":"NOR12018736","since":"1812-01-01"} -->
+
+**unumschränkte, oder beschränkte;**
+§ 1007. Vollmachten werden entweder mit unumschränkter oder mit beschränkter Freyheit zu handeln ertheilet. Durch die erstere wird der Gewalthaber berechtiget, das Geschäft nach seinem besten Wissen und Gewissen zu leiten; durch die letztere aber werden ihm die Gränzen, wie weit, und die Art, wie er dasselbe betreiben soll, vorgeschrieben.
+
+## § 1008
+<!-- {"label":"§ 1008","id":"NOR12018737","since":"1812-01-01"} -->
+
+§ 1008. Folgende Geschäfte: Wenn im Nahmen eines Andern Sachen veräußert, oder entgeldlich übernommen; Anleihen oder Darleihen geschlossen; Geld oder Geldeswerth erhoben; Processe anhängig gemacht; Eide aufgetragen, angenommen oder zurückgeschoben, oder Vergleiche getroffen werden sollen, erfordern eine besondere, auf diese Gattungen der Geschäfte lautende Vollmacht. Wenn aber eine Erbschaft unbedingt angenommen oder ausgeschlagen; Gesellschaftsverträge errichtet; Schenkungen gemacht; das Befugniß, einen Schiedsrichter zu wählen, eingeräumt, oder Rechte unentgeldlich aufgegeben werden sollen; ist eine besondere, auf das einzelne Geschäft ausgestellte Vollmacht nothwendig. Allgemeine, selbst unbeschränkte Vollmachten sind in diesen Fällen nur hinreichend, wenn die Gattung des Geschäftes in der Vollmacht ausgedrücket worden ist.
+
+## § 1009
+<!-- {"label":"§ 1009","id":"NOR12018738","since":"1812-01-01"} -->
+
+**Rechte und Verbindlichkeiten des Gewalthabers;**
+§ 1009. Der Gewalthaber ist verpflichtet, das Geschäft seinem Versprechen und der erhaltenen Vollmacht gemäß, emsig und redlich zu besorgen, und allen aus dem Geschäfte entspringenden Nutzen dem Machtgeber zu überlassen. Er ist, ob er gleich eine beschränkte Vollmacht hat, berechtiget, alle Mittel anzuwenden, die mit der Natur des Geschäftes nothwendig verbunden, oder der erklärten Absicht des Machtgebers gemäß sind. Ueberschreitet er aber die Gränzen der Vollmacht; so haftet er für die Folgen.
+
+## § 1010
+<!-- {"label":"§ 1010","id":"NOR12018739","since":"1812-01-01"} -->
+
+§ 1010. Trägt der Gewalthaber das Geschäft ohne Noth einem Dritten auf; so haftet er ganz allein für den Erfolg. Wird ihm aber die Bestellung eines Stellvertreters in der Vollmacht ausdrücklich gestattet, oder durch die Umstände unvermeidlich; so verantwortet er nur ein bey der Auswahl der Person begangenes Verschulden.
+
+## § 1011
+<!-- {"label":"§ 1011","id":"NOR12018740","since":"1812-01-01"} -->
+
+§ 1011. Wird mehreren Bevollmächtigten zugleich ein Geschäft aufgetragen; so ist die Mitwirkung Aller zur Gültigkeit des Geschäftes, und Verpflichtung des Machtgebers nothwendig; wenn nicht ausdrücklich Einem oder Mehreren aus ihnen die volle Befugniß in der Vollmacht ertheilt worden ist.
+
+## § 1012
+<!-- {"label":"§ 1012","id":"NOR12018741","since":"1812-01-01"} -->
+
+§ 1012. Der Gewalthaber ist schuldig, dem Machtgeber den durch sein Verschulden verursachten Schaden zu ersetzen, und die bey dem Geschäfte vorkommenden Rechnungen, so oft dieser es verlangt, vorzulegen.
+
+## § 1013
+<!-- {"label":"§ 1013","id":"NOR12018742","since":"1812-01-01"} -->
+
+§ 1013. Gewalthaber sind, außer dem im §. 1004 enthaltenen Falle, nicht befugt, ihrer Bemühung wegen eine Belohnung zu fordern. Es ist ihnen nicht erlaubt, ohne Willen des Machtgebers in Rücksicht auf die Geschäftsverwaltung von einem Dritten Geschenke anzunehmen. Die erhaltenen werden zur Armen-Casse eingezogen.
+
+## § 1014
+<!-- {"label":"§ 1014","id":"NOR12018743","since":"1812-01-01"} -->
+
+**des Gewaltgebers;**
+§ 1014. Der Gewaltgeber ist verbunden, dem Gewalthaber allen zur Besorgung des Geschäftes nothwendig oder nützlich gemachten Aufwand, selbst bey fehlgeschlagenem Erfolge, zu ersetzen, und ihm auf Verlangen zur Bestreitung der baren Auslagen auch einen angemessenen Vorschuß zu leisten; er muß ferner allen durch sein Verschulden entstandenen, oder mit der Erfüllung des Auftrages verbundenen Schaden vergüten.
+
+## § 1015
+<!-- {"label":"§ 1015","id":"NOR12018744","since":"1812-01-01"} -->
+
+§ 1015. Leidet der Gewalthaber bey der Geschäftsführung nur zufälliger Weise Schaden; so kann er in dem Falle, daß er das Geschäft unentgeldlich zu besorgen übernahm, einen solchen Betrag fordern, welcher ihm bey einem entgeldlichen Vertrage zur Vergütung der Bemühung nach dem höchsten Schätzungswerthe gebührt haben würde.
+
+## § 1016
+<!-- {"label":"§ 1016","id":"NOR12018745","since":"1812-01-01"} -->
+
+§ 1016. Ueberschreitet der Gewalthaber die Gränzen seiner Vollmacht; so ist der Gewaltgeber nur in so fern verbunden, als er das Geschäft genehmigt, oder den aus dem Geschäfte entstandenen Vortheil sich zuwendet.
+
+## § 1017
+<!-- {"label":"§ 1017","id":"NOR12018746","since":"1812-01-01"} -->
+
+**in Rücksicht eines Dritten.**
+§ 1017. In so fern der Gewalthaber nach dem Inhalte der Vollmacht den Gewaltgeber vorstellt, kann er ihm Rechte erwerben und Verbindlichkeiten auflegen. Hat er also innerhalb der Gränzen der offenen Vollmacht mit einem Dritten einen Vertrag geschlossen; so kommen die dadurch gegründeten Rechte und Verbindlichkeiten dem Gewaltgeber und dem Dritten; nicht aber dem Gewalthaber zu. Die dem Gewalthaber ertheilte geheime Vollmacht hat auf die Rechte des Dritten keinen Einfluß.
+
+## § 1018
+<!-- {"label":"§ 1018","id":"NOR12018747","since":"1812-01-01"} -->
+
+§ 1018. Auch in dem Falle, daß der Gewaltgeber einen solchen Gewalthaber, der sich selbst zu verbinden unfähig ist, aufgestellt hat, sind die innerhalb der Gränzen der Vollmacht geschlossenen Geschäfte sowohl für den Gewaltgeber, als für den Dritten verbindlich.
+
+## § 1020
+<!-- {"label":"§ 1020","id":"NOR12018749","since":"1812-01-01"} -->
+
+**Auflösung des Vertrages durch den Widerruf.**
+§ 1020. Es steht dem Machtgeber frey; die Vollmacht nach Belieben zu widerrufen; doch muß er dem Gewalthaber nicht nur die in der Zwischenzeit gehabten Kosten und den sonst erlittenen Schaden ersetzen; sondern auch einen der Bemühung angemessenen Theil der Belohnung entrichten. Dieses findet auch dann Statt, wenn die Vollendung des Geschäftes durch einen Zufall verhindert worden ist.
+
+## § 1021
+<!-- {"label":"§ 1021","id":"NOR12018750","since":"1812-01-01"} -->
+
+**die Aufkündung;**
+§ 1021. Auch der Machthaber kann die angenommene Vollmacht aufkünden. Wenn er sie aber vor Vollendung des ihm insbesondere aufgetragenen, oder vermöge der allgemeinen Vollmacht angefangenen Geschäftes aufkündet; so muß er, dafern nicht ein unvorgesehenes und unvermeidliches Hinderniß eingetreten ist, allen daraus entstandenen Schaden ersetzen.
+
+## § 1022
+<!-- {"label":"§ 1022","id":"NOR12018751","since":"1812-01-01"} -->
+
+**den Tod.**
+§ 1022. In der Regel wird die Vollmacht sowohl durch den Tod des Gewaltgebers als des Gewalthabers aufgehoben. Läßt sich aber das angefangene Geschäft ohne offenbaren Nachtheil der Erben nicht unterbrechen, oder erstreckt sich die Vollmacht selbst auf den Sterbfall des Gewaltgebers; so hat der Gewalthaber das Recht und die Pflicht, das Geschäft zu vollenden.
+
+## § 1023
+<!-- {"label":"§ 1023","id":"NOR12018752","since":"1812-01-01"} -->
+
+§ 1023. Die von einem Körper (Gemeinschaft) ausgestellten und übernommenen Vollmachten werden durch die Erlöschung der Gemeinschaft aufgehoben.
+
+## § 1024
+<!-- {"label":"§ 1024","id":"NOR12018753","since":"1812-01-01"} -->
+
+**oder Concurs.**
+§1024. Verfällt der Machtgeber in Concurs; so sind alle Handlungen, die der Gewalthaber nach Kundmachung des Concurses im Nahmen des Concurs-Schuldners unternommen hat, ohne Rechtskraft. Eben so erklärt die Verhängung des Concurses über das Vermögen des Machthabers schon an und für sich die ertheilte Vollmacht für aufgehoben.
+
+## § 1025
+<!-- {"label":"§ 1025","id":"NOR12018754","since":"1812-01-01"} -->
+
+**In wiefern die Verbindlichkeit fortdauere.**
+§ 1025. Wird die Vollmacht durch Widerruf, Aufkündung, oder durch den Tod des Gewaltgebers oder Gewalthabers aufgehoben; so müssen doch die Geschäfte, welche keinen Aufschub leiden, so lange fortgesetzt werden, bis von dem Machtgeber oder dessen Erben eine andere Verfügung getroffen worden ist, oder füglich getroffen werden konnte.
+
+## § 1026
+<!-- {"label":"§ 1026","id":"NOR12018755","since":"1812-01-01"} -->
+
+§ 1026. Auch bleiben die mit einem Dritten, dem die Aufhebung der Vollmacht ohne sein Verschulden unbekannt war, geschlossenen Verträge verbindlich, und der Gewaltgeber kann sich nur bey dem Gewalthaber, der die Aufhebung verschwiegen hat, wegen seines Schadens erhohlen.
+
+## § 1027
+<!-- {"label":"§ 1027","id":"NOR12018756","since":"1812-01-01"} -->
+
+**Stillschweigende Bevollmächtigung der Dienstpersonen.**
+§ 1027. Die in diesem Hauptstücke enthaltenen Vorschriften haben auch ihre Anwendung auf die Eigenthümer einer Handlung, eines Schiffes, Kaufladens oder andern Gewerbes, welche die Verwaltung einem Factor, Schiffer, Ladendiener oder andern Geschäftsträgern anvertrauen.
+
+## § 1028
+<!-- {"label":"§ 1028","id":"NOR12018757","since":"1812-01-01"} -->
+
+§ 1028. Die Rechte solcher Geschäftsführer sind vorzüglich aus der Urkunde ihrer Bestellung, dergleichen unter Handelsleuten das ordentlich kundgemachte Befugniß der Unterzeichnung (Firma) ist, zu beurtheilen.
+
+## § 1029
+<!-- {"label":"§ 1029","id":"NOR12018758","since":"1812-01-01"} -->
+
+§1029. Ist die Vollmacht nicht schriftlich gegeben worden; so wird ihr Umfang aus dem Gegenstande, und aus der Natur des Geschäftes beurtheilet. Wer einem Andern eine Verwaltung anvertraut hat, von dem wird vermuthet, daß er ihm auch die Macht eingeräumt habe, alles dasjenige zu thun, was die Verwaltung selbst erfordert und was gewöhnlich damit verbunden ist. (§. 1009).
+
+## § 1030
+<!-- {"label":"§ 1030","id":"NOR12018759","since":"1812-01-01"} -->
+
+§ 1030. Gestattet der Eigenthümer einer Handlung, oder eines Gewerbes seinem Diener oder Lehrlinge, Waaren im Laden oder außer demselben zu verkaufen; so wird vermuthet, daß sie bevollmächtigt seyn, die Bezahlung zu empfangen, und Quittungen dagegen auszustellen.
+
+## § 1031
+<!-- {"label":"§ 1031","id":"NOR12018760","since":"1812-01-01"} -->
+
+§ 1031. Die Vollmacht, Waaren im Nahmen des Eigenthümers zu verkaufen, erstreckt sich aber nicht auf das Recht, in seinem Nahmen Waaren einzukaufen; auch dürfen Fuhrleute weder den Werth der ihnen anvertrauten Güter beziehen, noch Geld darauf anleihen, wenn es nicht ausdrücklich in Frachtbriefen bestimmt worden ist.
+
+## § 1032
+<!-- {"label":"§ 1032","id":"NOR12018761","since":"1812-01-01"} -->
+
+§ 1032. Dienstgeber und Familienhäupter sind nicht verbunden, das, was von ihren Dienstpersonen oder andern Hausgenossen in ihrem Nahmen auf Borg genommen wird, zu bezahlen. Der Borger muß in solchen Fällen den gemachten Auftrag erweisen.
+
+## § 1033
+<!-- {"label":"§ 1033","id":"NOR12018762","since":"1812-01-01"} -->
+
+§ 1033. Besteht aber zwischen dem Borgnehmer und dem Borggeber ein ordentliches Einschreibebuch, worin die ausgeborgten Sachen aufgezeichnet werden; so gilt die Vermuthung, daß der Ueberbringer dieses Buches bevollmächtiget sey, die Waare auf Borg zu nehmen.
+
+## § 1035
+<!-- {"label":"§ 1035","id":"NOR12018764","since":"1812-01-01"} -->
+
+**Geschäftsführung ohne Auftrag;**
+§ 1035. Wer weder durch ausdrücklichen oder stillschweigenden Vertrag, noch vom Gerichte, noch aus dem Gesetze das Befugniß erhalten hat, darf der Regel nach sich in das Geschäft eines Andern nicht mengen. Hätte er sich dessen angemaßt; so ist er für alle Folgen verantwortlich.
+
+## § 1036
+<!-- {"label":"§ 1036","id":"NOR12018765","since":"1812-01-01"} -->
+
+**im Nothfalle;**
+§ 1036. Wer, obgleich unberufen, ein fremdes Geschäft zur Abwendung eines bevorstehenden Schadens besorgt, dem ist derjenige, dessen Geschäft er besorgt hat, den nothwendigen und zweckmäßig gemachten Aufwand zu ersetzen schuldig; wenn gleich die Bemühung ohne Verschulden fruchtlos geblieben ist (§. 403).
+
+## § 1037
+<!-- {"label":"§ 1037","id":"NOR12018766","since":"1812-01-01"} -->
+
+**oder zum Nutzen des Andern;**
+§ 1037. Wer fremde Geschäfte bloß, um den Nutzen des Andern zu befördern, übernehmen will, soll sich um dessen Einwilligung bewerben. Hat der Geschäftsführer zwar diese Vorschrift unterlassen, aber das Geschäft auf seine Kosten zu des Andern klarem, überwiegenden Vortheile geführet; so müssen ihm von diesem die darauf verwendeten Kosten ersetzt werden.
+
+## § 1038
+<!-- {"label":"§ 1038","id":"NOR12018767","since":"1812-01-01"} -->
+
+§ 1038. Ist aber der überwiegende Vortheil nicht klar; oder hat der Geschäftsführer eigenmächtig so wichtige Veränderungen in einer fremden Sache vorgenommen, daß die Sache dem Andern zu dem Zwecke, wozu er sie bisher benützte, unbrauchbar wird, so ist dieser zu keinem Ersatze verbunden; er kann vielmehr verlangen, daß der Geschäftsführer auf eigene Kosten die Sache in den vorigen Stand zurücksetze, oder, wenn das nicht möglich ist, ihm volle Genugthuung leiste.
+
+## § 1039
+<!-- {"label":"§ 1039","id":"NOR12018768","since":"1812-01-01"} -->
+
+§ 1039. Wer ein fremdes Geschäft ohne Auftrag auf sich genommen hat, muß es bis zur Vollendung fortsetzen, und gleich einem Bevollmächtigten genaue Rechnung darüber ablegen.
+
+## § 1040
+<!-- {"label":"§ 1040","id":"NOR12018769","since":"1812-01-01"} -->
+
+**gegen den Willen des Andern.**
+§ 1040. Wenn jemand gegen den gültig erklärten Willen des Eigenthümers sich eines fremden Geschäftes anmaßet, oder den rechtmäßigen Bevollmächtigten durch eine solche Einmengung an der Besorgung des Geschäftes verhindert; so verantwortet er nicht nur den hieraus erwachsenen Schaden und entgangenen Gewinn, sondern er verliert auch den gemachten Aufwand; in so fern er nicht in Natur zurückgenommen werden kann.
+
+## § 1041
+<!-- {"label":"§ 1041","id":"NOR12018770","since":"1812-01-01"} -->
+
+**Verwendung einer Sache zum Nutzen des Andern.**
+§ 1041. Wenn ohne Geschäftsführung eine Sache zum Nutzen eines Andern verwendet worden ist; kann der Eigenthümer sie in Natur, oder, wenn dieß nicht mehr geschehen kann, den Werth verlangen, den sie zur Zeit der Verwendung gehabt hat, obgleich der Nutzen in der Folge vereitelt worden ist.
+
+## § 1042
+<!-- {"label":"§ 1042","id":"NOR12018771","since":"1812-01-01"} -->
+
+§ 1042. Wer für einen Andern einen Aufwand macht, den dieser nach dem Gesetze selbst hätte machen müssen, hat das Recht, den Ersatz zu fordern.
+
+## § 1043
+<!-- {"label":"§ 1043","id":"NOR12018772","since":"1812-01-01"} -->
+
+§ 1043. Hat jemand in einem Nothfalle, um einen größern Schaden von sich und Andern abzuwenden, sein Eigenthum aufgeopfert; so müssen ihn Alle, welche daraus Vortheil zogen, verhältnißmäßig entschädigen. Die ausführlichere Anwendung dieser Vorschrift auf Seegefahren ist ein Gegenstand der Seegesetze.
+
+## § 1044
+<!-- {"label":"§ 1044","id":"NOR12018773","since":"1812-01-01"} -->
+
+§ 1044. Die Vertheilung der Kriegsschäden wird nach besondern Vorschriften von den politischen Behörden bestimmt.
+
+## § 1045
+<!-- {"label":"§ 1045","id":"NOR12018774","since":"1812-01-01"} -->
+
+**Drey u. zwanzigstes Hauptstück.**
+**Von dem Tauschvertrage.**
+**Tausch.**
+§ 1045. Der Tausch ist ein Vertrag, wodurch eine Sache gegen eine andere Sache überlassen wird. Die wirkliche Uebergabe ist nicht zur Errichtung; sondern nur zur Erfüllung des Tauschvertrages, und zur Erwerbung des Eigenthumes nothwendig.
+
+## § 1046
+<!-- {"label":"§ 1046","id":"NOR12018775","since":"1812-01-01"} -->
+
+§ 1046. Das Geld ist kein Gegenstand des Tauschvertrages; doch lassen sich Gold und Silber als eine Waare, und selbst als Münz-Sorten in so weit vertauschen; als sie nur gegen andere Münz-Sorten, goldene nähmlich gegen silberne, kleinere gegen größere Stücke verwechselt werden sollen.
+
+## § 1048
+<!-- {"label":"§ 1048","id":"NOR12018777","since":"1812-01-01"} -->
+
+**insbesondere in Rücksicht der Gefahr,**
+§ 1048. Ist eine Zeit bedungen, zu welcher die Uebergabe geschehen soll, und wird in der Zwischenzeit entweder die vertauschte bestimmte Sache durch Verboth außer Verkehr gesetzt, oder zufälliger Weise ganz, oder doch über die Hälfte am Werthe zu Grunde gerichtet, so ist der Tausch für nicht geschlossen anzusehen.
+
+## § 1049
+<!-- {"label":"§ 1049","id":"NOR12018778","since":"1812-01-01"} -->
+
+§ 1049. Andere in dieser Zwischenzeit durch Zufall erfolgte Verschlimmerungen der Sache und Lasten gehen auf die Rechnung des Besitzers. Sind jedoch Sachen in Pausch und Bogen behandelt worden; so trägt der Uebernehmer den zufälligen Untergang einzelner Stücke, wenn anders hierdurch das Ganze nicht über die Hälfte am Werthe verändert worden ist.
+
+## § 1050
+<!-- {"label":"§ 1050","id":"NOR12018779","since":"1812-01-01"} -->
+
+**und der Nutzungen vor der Übergabe.**
+§ 1050. Dem Besitzer gebühren die Nutzungen der vertauschten Sache bis zur bedungenen Zeit der Uebergabe. Von dieser Zeit an gebühren sie, sammt dem Zuwachse, dem Uebernehmer, obgleich die Sache noch nicht übergeben worden ist.
+
+## § 1051
+<!-- {"label":"§ 1051","id":"NOR12018780","since":"1812-01-01"} -->
+
+§ 1051. Ist keine Zeit zur Uebergabe der bestimmten Sache bedungen, und fällt keinem Theile ein Versehen zur Last; so sind die obigen Vorschriften wegen Gefahr und Nutzungen (§§. 1048 – 1050) auf den Zeitpunct der Uebergabe selbst anzuwenden; in so fern die Parteyen nicht etwas Anderes festgesetzt haben.
+
+## § 1053
+<!-- {"label":"§ 1053","id":"NOR12018782","since":"1812-01-01"} -->
+
+**Vier u. zwanzigstes Hauptstück.**
+**Von dem Kaufvertrage.**
+**Kaufvertrag.**
+§ 1053. Durch den Kaufvertrag wird eine Sache um eine bestimmte Summe Geldes einem Andern überlassen. Er gehört, wie der Tausch, zu den Titeln ein Eigenthum zu erwerben. Die Erwerbung erfolgt erst durch die Uebergabe des Kaufgegenstandes. Bis zur Uebergabe behält der Verkäufer das Eigenthumsrecht.
+
+## § 1054
+<!-- {"label":"§ 1054","id":"NOR12018783","since":"1812-01-01"} -->
+
+**Erfordernisse des Kaufvertrages.**
+§ 1054. Wie die Einwilligung des Käufers und Verkäufers beschaffen seyn müsse, und welche Sachen gekauft und verkauft werden dürfen, dieses wird nach den Regeln der Verträge überhaupt bestimmt. Der Kaufpreis muß im barem Gelde bestehen, und darf weder unbestimmt, noch gesetzwidrig seyn.
+
+## § 1055
+<!-- {"label":"§ 1055","id":"NOR12018784","since":"1812-01-01"} -->
+
+**Der Kaufpreis muß**
+**a) in barem Gelde bestehen;**
+§ 1055. Wird eine Sache theils gegen Geld, theils gegen eine andere Sache veräußert, so wird der Vertrag, je nachdem der Werth am Gelde mehr oder weniger, als der gemeine Werth der gegebenen Sache beträgt, zum Kaufe oder Tausche, und bey gleichem Werthe der Sache, zum Kaufe gerechnet.
+
+## § 1056
+<!-- {"label":"§ 1056","id":"NOR12018785","since":"1812-01-01"} -->
+
+**b) bestimmt;**
+§ 1056. Käufer und Verkäufer können die Festsetzung des Preises auch einer dritten bestimmten Person überlassen. Wird von dieser in dem bedungenen Zeitraume nichts festgesetzt; oder will im Falle, daß kein Zeitraum bedungen worden ist, ein Theil vor der Bestimmung des Preises zurücktreten; so wird der Kaufvertrag als nicht geschlossen angesehen.
+
+## § 1057
+<!-- {"label":"§ 1057","id":"NOR12018786","since":"1812-01-01"} -->
+
+§ 1057. Wird die Bestimmung des Preises mehreren Personen überlassen, so entscheidet die Mehrheit der Stimmen. Fallen die Stimmen so verschieden aus, daß der Preis nicht einmahl durch wirkliche Mehrheit der Stimmen festgesetzt wird; so ist der Kauf für nicht eingegangen zu achten.
+
+## § 1058
+<!-- {"label":"§ 1058","id":"NOR12018787","since":"1812-01-01"} -->
+
+§ 1058. Auch der Werth, welcher bey einer früheren Veräußerung bedungen worden ist, kann zur Bestimmung des Preises dienen. Hat man den ordentlichen Marktpreis zum Grunde gelegt, so wird der mittlere Marktpreis des Ortes und der Zeit, wo und in welcher der Vertrag erfüllet werden muß, angenommen.
+
+## § 1060
+<!-- {"label":"§ 1060","id":"NOR12018789","since":"1812-01-01"} -->
+
+§ 1060. Außer diesem Falle kann der Kauf sowohl von dem Käufer als Verkäufer nur wegen Verletzung über die Hälfte bestritten werden (§§. 934 – 935). Diese Beschwerde findet auch dann Statt, wenn der Ausspruch des Kaufpreises einem Dritten überlassen worden ist.
+
+## § 1061
+<!-- {"label":"§ 1061","id":"NOR12018790","since":"1812-01-01"} -->
+
+**Pflichten des Verkäufers,**
+§ 1061. Der Verkäufer ist schuldig, die Sache bis zur Zeit der Uebergabe sorgfältig zu verwahren und sie dem Käufer nach eben den Vorschriften zu übergeben, welche oben bey dem Tausche (§. 1047) aufgestellt worden sind.
+
+## § 1062
+<!-- {"label":"§ 1062","id":"NOR12018791","since":"1812-01-01"} -->
+
+**und des Käufers.**
+§ 1062. Der Käufer hingegen ist verbunden, die Sache sogleich, oder zur bedungenen Zeit zu übernehmen, zugleich aber auch das Kaufgeld bar abzuführen; widrigen Falls ist der Verkäufer ihm die Uebergabe der Sache zu verweigern berechtiget.
+
+## § 1063
+<!-- {"label":"§ 1063","id":"NOR12018792","since":"1812-01-01"} -->
+
+§ 1063. Wird die Sache dem Käufer von dem Verkäufer ohne das Kaufgeld zu erhalten, übergeben; so ist die Sache auf Borg verkauft, und das Eigenthum derselben geht gleich auf den Käufer über.
+
+## § 1064
+<!-- {"label":"§ 1064","id":"NOR12018793","since":"1812-01-01"} -->
+
+**Gefahr und Nutzen des Kaufgegenstandes.**
+§ 1064. In Rücksicht der Gefahr und Nutzungen einer zwar gekauften, aber noch nicht übergebenen Sache gelten die nähmlichen Vorschriften, die bey dem Tauschvertrage gegeben worden sind (§§. 1048 – 1051).
+
+## § 1065
+<!-- {"label":"§ 1065","id":"NOR12018794","since":"1812-01-01"} -->
+
+**Kauf einer gehofften Sache.**
+§ 1065. Wenn Sachen, die noch zu erwarten stehen, gekauft werden; so sind die in dem Hauptstücke von gewagten Geschäften gegebenen Anordnungen anzuwenden.
+
+## § 1066
+<!-- {"label":"§ 1066","id":"NOR12018795","since":"1812-01-01"} -->
+
+**Allgemeine Vorschrift.**
+§ 1066. In allen bey einem Kaufvertrage vorkommenden Fällen, welche in dem Gesetze nicht ausdrücklich entschieden werden, sind die in den Hauptstücken von Verträgen überhaupt, und von dem Tauschvertrage insbesondere aufgestellten Vorschriften anzuwenden.
+
+## § 1067
+<!-- {"label":"§ 1067","id":"NOR12018796","since":"1812-01-01"} -->
+
+**Besondere Arten oder Nebenverträge eines Kaufvertrages.**
+§ 1067. Besondere Arten oder Nebenverträge eines Kaufvertrages sind: der Vorbehalt des Wiederkaufes, des Rückverkaufes, des Vorkaufes; der Verkauf auf die Probe; der Verkauf mit Vorbehalt eines bessern Käufers; und der Verkaufsauftrag.
+
+## § 1068
+<!-- {"label":"§ 1068","id":"NOR12018797","since":"1812-01-01"} -->
+
+**Verkauf mit Vorbehalt des Wiederkaufes.**
+§ 1068. Das Recht eine verkaufte Sache wieder einzulösen, heißt das Recht des Wiederkaufes. Ist dieses Recht dem Verkäufer überhaupt und ohne nähere Bestimmung eingeräumt, so wird von einer Seite das Kaufstück in einem nicht verschlimmerten Zustande; von der andern Seite aber das erlegte Kaufgeld zurück gegeben, und die inzwischen beyderseits aus dem Gelde und der Sache gezogenen Nutzungen bleiben gegen einander aufgehoben.
+
+## § 1069
+<!-- {"label":"§ 1069","id":"NOR12018798","since":"1812-01-01"} -->
+
+§ 1069. Hat der Käufer das Kaufstück aus dem Seinigen verbessert; oder zu dessen Erhaltung außerordentliche Kosten verwendet, so gebührt ihm gleich einem redlichen Besitzer der Ersatz; er haftet aber auch dafür, wenn durch sein Verschulden der Werth verändert, oder die Zurückgabe vereitelt worden ist.
+
+## § 1071
+<!-- {"label":"§ 1071","id":"NOR12018800","since":"1812-01-01"} -->
+
+**Kauf mit Vorbehalt des Rückverkaufes.**
+§ 1071. Den nähmlichen Beschränkungen unterliegt das von dem Käufer ausbedungene Recht, die Sache dem Verkäufer wieder zurück zu verkaufen; und es sind auf dasselbe die für den Wiederkauf ertheilten Vorschriften anzuwenden. Ist aber die Bedingung des Wiederverkaufs oder Wiederkaufs verstellt, und eigentlich um ein Pfandrecht oder ein Borggeschäft zu verbergen, gebraucht worden, so tritt die Vorschrift des §. 916 ein.
+
+## § 1072
+<!-- {"label":"§ 1072","id":"NOR12018801","since":"1812-01-01"} -->
+
+**Vorbehalt des Vorkaufsrechtes.**
+§ 1072. Wer eine Sache mit der Bedingung verkauft, daß der Käufer, wenn er solche wieder verkaufen will, ihm die Einlösung anbiethen soll, der hat das Vorkaufsrecht.
+
+## § 1073
+<!-- {"label":"§ 1073","id":"NOR12018802","since":"1812-01-01"} -->
+
+§ 1073. Das Vorkaufsrecht ist in der Regel ein persönliches Recht. In Rücksicht auf unbewegliche Güter kann es durch Eintragung in die öffentlichen Bücher in ein dingliches verwandelt werden.
+
+## § 1074
+<!-- {"label":"§ 1074","id":"NOR12018803","since":"1812-01-01"} -->
+
+§ 1074. Auch kann das Vorkaufsrecht weder einem Dritten abgetreten, noch auf die Erben des Berechtigten übertragen werden.
+
+## § 1075
+<!-- {"label":"§ 1075","id":"NOR12018804","since":"1812-01-01"} -->
+
+§ 1075. Der Berechtigte muß bewegliche Sachen binnen vier und zwanzig Stunden; unbewegliche aber binnen dreyßig Tagen, nach der geschehenen Anbiethung, wirklich einlösen. Nach Verlauf dieser Zeit ist das Vorkaufsrecht erloschen.
+
+## § 1076
+<!-- {"label":"§ 1076","id":"NOR12018805","since":"1812-01-01"} -->
+
+§ 1076. Das Vorkaufsrecht hat im Falle einer gerichtlichen Feilbiethung der mit diesem Rechte belasteten Sachen keine andere Wirkung, als daß der den öffentlichen Büchern einverleibte Berechtigte zur Feilbiethung insbesondere vorgeladen werden muß.
+
+## § 1077
+<!-- {"label":"§ 1077","id":"NOR12018806","since":"1812-01-01"} -->
+
+§ 1077. Der zur Einlösung Berechtigte, muß außer dem Falle einer andern Verabredung, den vollständigen Preis, welcher von einem Dritten angebothen worden ist, entrichten. Kann er die außer dem gewöhnlichen Kaufpreise angebothenen Nebenbedingungen nicht erfüllen, und lassen sie sich auch durch einen Schätzungswerth nicht ausgleichen; so kann das Vorkaufsrecht nicht ausgeübt werden.
+
+## § 1078
+<!-- {"label":"§ 1078","id":"NOR12018807","since":"1812-01-01"} -->
+
+§ 1078. Das Vorkaufsrecht läßt sich auf andere Veräußerungsarten ohne eine besondere Verabredung nicht ausdehnen.
+
+## § 1079
+<!-- {"label":"§ 1079","id":"NOR12018808","since":"1812-01-01"} -->
+
+§ 1079. Hat der Besitzer dem Berechtigten die Einlösung nicht angebothen, so muß er ihm für allen Schaden haften. Im Falle eines dinglichen Vorkaufsrechtes kann die veräußerte Sache dem Dritten abgefordert werden, und dieser wird nach Beschaffenheit seines redlichen oder unredlichen Besitzes behandelt.
+
+## § 1082
+<!-- {"label":"§ 1082","id":"NOR12018811","since":"1812-01-01"} -->
+
+§1082. Ist die Probezeit durch Verabredung nicht bestimmt worden, so wird sie bey beweglichen Sachen auf drey Tage, bey unbeweglichen aber auf ein Jahr angenommen.
+
+## § 1083
+<!-- {"label":"§ 1083","id":"NOR12018812","since":"1812-01-01"} -->
+
+**Verkauf mit Vorbehalt eines besseren Käufers.**
+§ 1083. Wird das Kaufgeschäft mit dem Vorbehalte verabredet, daß der Verkäufer, wenn sich binnen einer bestimmten Zeit ein besserer Käufer meldet, denselben vorzuziehen befugt sey; so bleibt in dem Falle, daß das Kaufstück nicht übergeben worden, die Wirklichkeit des Vertrages bis zum Eintritte der Bedingung aufgeschoben.
+
+## § 1084
+<!-- {"label":"§ 1084","id":"NOR12018813","since":"1812-01-01"} -->
+
+§ 1084. Ist das Kaufstück übergeben worden, so ist der Kaufvertrag abgeschlossen; er wird aber durch den Eintritt der Bedingung wieder aufgelöset. Bey dem Mangel einer ausdrücklichen Zeitbestimmung wird der bey dem Kaufe auf die Probe angenommene Zeitraum vermuthet.
+
+## § 1085
+<!-- {"label":"§ 1085","id":"NOR12018814","since":"1812-01-01"} -->
+
+§ 1085. Ob der neue Käufer besser sey, beurtheilet der Verkäufer. Er kann den zweyten Käufer, wenn der erste auch noch mehr zahlen wollte, vorziehen. Bey der Auflösung des Vertrages heben sich die Nutzungen der Sache und des Geldes gegen einander auf. In Rücksicht der Verbesserungen oder Verschlimmerungen wird der Käufer gleich einem redlichen Besitzer behandelt.
+
+## § 1086
+<!-- {"label":"§ 1086","id":"NOR12018815","since":"1812-01-01"} -->
+
+**Verkaufsauftrag.**
+§ 1086. Wenn jemand seine bewegliche Sache einem Andern für einen gewissen Preis zum Verkaufe übergibt, mit der Bedingung, daß ihm der Uebernehmer binnen einer festgesetzten Zeit entweder das bestimmte Kaufgeld liefern oder die Sache zurückstellen soll; so ist der Uebergeber vor Verlauf der Zeit die Sache zurück zu fordern nicht berechtiget; der Uebernehmer aber muß nach deren Ablauf das bestimmte Kaufgeld entrichten.
+
+## § 1087
+<!-- {"label":"§ 1087","id":"NOR12018816","since":"1812-01-01"} -->
+
+§ 1087. Während der festgesetzten Zeit bleibt der Uebergeber Eigenthümer, der Uebernehmer haftet ihm für den durch sein Verschulden verursachten Schaden, und es werden ihm bey Zurückstellung der Sache nur solche Kosten vergütet, die dem Uebergeber zum Nutzen gereichen.
+
+## § 1088
+<!-- {"label":"§ 1088","id":"NOR12018817","since":"1812-01-01"} -->
+
+§ 1088. Ist die Sache unbeweglich; oder ist der Preis, oder die Zahlungsfrist nicht bestimmt; so wird der Uebernehmer wie ein Gewalthaber angesehen. In keinem Falle kann die zum Verkaufe anvertraute Sache dem Dritten, welcher sie von dem Uebernehmer redlicher Weise an sich gebracht hat, abgefordert werden (§. 367).
+
+## § 1089
+<!-- {"label":"§ 1089","id":"NOR12018818","since":"1812-01-01"} -->
+
+§ 1089. Auch bey gerichtlichen Verkäufen finden die über Verträge, und den Tausch- und Kaufvertrag insbesondere aufgestellten Vorschriften in der Regel Statt; in so fern nicht in diesem Gesetze, oder in der Gerichtsordnung eigene Anordnungen enthalten sind.
+
+## § 1090
+<!-- {"label":"§ 1090","id":"NOR12018819","since":"1812-01-01"} -->
+
+**Fünf u. zwanzigstes Hauptstück.**
+**Von Bestand- Erbpacht- und Erbzins-Verträgen.**
+**Bestandvertrag.**
+§ 1090. Der Vertrag, wodurch jemand den Gebrauch einer unverbrauchbaren Sache auf eine gewisse Zeit und gegen einen bestimmten Preis erhält, heißt überhaupt Bestandvertrag.
+
+## § 1091
+<!-- {"label":"§ 1091","id":"NOR12018820","since":"1812-01-01"} -->
+
+**I) Mieth- und Pachtvertrag.**
+§ 1091. Der Bestandvertrag wird, wenn sich die in Bestand gegebene Sache ohne weitere Bearbeitung gebrauchen läßt, ein Miethvertrag; wenn sie aber nur durch Fleiß und Mühe benützt werden kann, ein Pachtvertrag genannt. Werden durch einen Vertrag Sachen von der ersten und zweyten Art zugleich in Bestand gegeben; so ist der Vertrag nach der Beschaffenheit der Hauptsache zu beurtheilen.
+
+## § 1092
+<!-- {"label":"§ 1092","id":"NOR12018821","since":"1812-01-01"} -->
+
+**Erfordernisse.**
+§ 1092. Mieth- und Pachtverträge können über die nähmlichen Gegenstände und auf die nähmliche Art, als der Kaufvertrag geschlossen werden. Der Mieth- und Pachtzins wird, wenn keine andere Uebereinkunft getroffen worden ist, wie das Kaufgeld entrichtet.
+
+## § 1093
+<!-- {"label":"§ 1093","id":"NOR12018822","since":"1812-01-01"} -->
+
+§ 1093. Der Eigenthümer kann sowohl seine beweglichen und unbeweglichen Sachen, als seine Rechte in Bestand geben; er kann aber auch in den Fall kommen, den Gebrauch seiner eigenen Sache, wenn er einem Dritten gebührt, in Bestand zu nehmen.
+
+## § 1094
+<!-- {"label":"§ 1094","id":"NOR12018823","since":"1812-01-01"} -->
+
+**Wirkung.**
+§ 1094. Sind die vertragschließenden Theile über das Wesentliche des Bestandes, nähmlich über die Sache und den Preis, übereingekommen; so ist der Vertrag vollkommen abgeschlossen, und der Gebrauch der Sache für gekauft anzusehen.
+
+## § 1095
+<!-- {"label":"§ 1095","id":"NOR12018824","since":"1812-01-01"} -->
+
+§ 1095. Wenn ein Bestandvertrag in die öffentlichen Bücher eingetragen ist; so ist das Recht des Bestandnehmers als ein dingliches Recht zu betrachten, welches sich auch der nachfolgende Besitzer auf die noch übrige Zeit gefallen lassen muß.
+
+## § 1099
+<!-- {"label":"§ 1099","id":"NOR12018828","since":"1812-01-01"} -->
+
+**2) Lasten;**
+§ 1099. Bey Vermiethungen trägt alle Lasten und Abgaben der Vermiether. Bey eigentlichen Pachtungen, wenn sie in Pausch und Bogen geschehen, übernimmt der Pächter mit Ausschluß der eingetragenen Hypothecar-Lasten, alle übrige; wird aber die Pachtung nach einem Anschlage geschlossen, so trägt er jene Lasten, welche von dem Ertrage abgezogen worden sind, oder bloß von den Früchten, und nicht von dem Grunde selbst entrichtet werden müssen.
+
+## § 1103
+<!-- {"label":"§ 1103","id":"NOR12018832","since":"1812-01-01"} -->
+
+**Zins in Früchten.**
+§ 1103. Wenn der Eigenthümer sein Gut mit der Bedingung überläßt, daß der Uebernehmer die Wirthschaft betreiben, und dem Uebergeber einen auf die ganze Nutzung sich beziehenden Theil, z. B. ein Drittheil oder die Hälfte der Früchte geben solle; so entsteht kein Pacht-, sondern ein Gesellschaftsvertrag, welcher nach den darüber aufgestellten Regeln beurtheilet wird.
+
+## § 1106
+<!-- {"label":"§ 1106","id":"NOR12018835","since":"1812-01-01"} -->
+
+§ 1106. Hat der Bestandnehmer unbestimmt alle Gefahren auf sich genommen; so werden darunter nur die Feuer-, und Wasserschäden und Wetterschläge verstanden. Andere außerordentliche Unglücksfälle kommen nicht auf seine Gefahr. Verbindet er sich aber ausdrücklich, auch alle andere außerordentliche Unglücksfälle zu tragen; so wird deßwegen noch nicht vermuthet, daß er auch für den zufälligen Untergang des ganzen Pachtstückes haften wolle.
+
+## § 1108
+<!-- {"label":"§ 1108","id":"NOR12018837","since":"1812-01-01"} -->
+
+§ 1108. Behauptet der Pächter den Erlaß des ganzen Pachtzinses oder eines Theiles davon entweder aus dem Vertrage oder aus dem Gesetze; so muß er dem Verpächter ohne Zeitverlust den geschehenen Unglücksfall anzeigen, und die Begebenheit, wenn sie nicht landkündig ist, gerichtlich, oder wenigstens durch zwey sachkündige Männer erheben lassen; ohne diese Vorsicht wird er nicht angehört.
+
+## § 1110
+<!-- {"label":"§ 1110","id":"NOR12018839","since":"1812-01-01"} -->
+
+§ 1110. Wenn bey dem Bestandvertrage kein Inventarium errichtet worden ist; so tritt die nähmliche Vermuthung, wie bey der Fruchtnießung (§. 518) ein.
+
+## § 1111
+<!-- {"label":"§ 1111","id":"NOR12018840","since":"1812-01-01"} -->
+
+§ 1111. Wird das Mieth- oder Pachtstück beschädiget, oder durch Mißbrauch abgenützt; so haften Miether und Pächter sowohl für ihr eigenes, als des Afterbestandnehmers Verschulden, nicht aber für den Zufall. Doch muß der Bestandgeber den Ersatz aus dieser Haftung längstens binnen Einem Jahre nach Zurückstellung des Bestandstückes gerichtlich fordern; sonst ist das Recht erloschen.
+
+## § 1112
+<!-- {"label":"§ 1112","id":"NOR12018841","since":"1812-01-01"} -->
+
+**5) Auflösung des Bestandvertrages:**
+**a) durch Untergang der Sache;**
+§ 1112. Der Bestandvertrag löset sich von selbst auf, wenn die bestandene Sache zu Grunde geht. Geschieht dies aus Verschulden des einen Theiles, so gebührt dem andern Ersatz; geschieht es durch einen Unglücksfall, so ist kein Theil dem andern dafür verantwortlich.
+
+## § 1113
+<!-- {"label":"§ 1113","id":"NOR12018842","since":"1812-01-01"} -->
+
+**b) Verlauf der Zeit;**
+§ 1113. Der Bestandvertrag erlischt auch durch den Verlauf der Zeit, welcher ausdrücklich oder stillschweigend, entweder durch den nach einem gewissen Zeitraume ausgemessenen Zins, wie bey so genannten Tag- Wochen- und Monathzimmern, oder durch die erklärte, oder aus den Umständen hervorleuchtende Absicht des Bestandnehmers bedungen worden ist.
+
+## § 1114
+<!-- {"label":"§ 1114","id":"NOR12018843","since":"1812-01-01"} -->
+
+**Wenn keine Erneuerung geschieht;**
+§ 1114. Der Bestandvertrag kann aber nicht nur ausdrücklich; sondern auch stillschweigend erneuert werden. Ist in dem Vertrage eine vorläufige Aufkündigung bedungen worden; so wird der Vertrag durch die Unterlassung der gehörigen Aufkündigung stillschweigend erneuert. Ist keine Aufkündigung bedungen worden; so geschieht eine stillschweigende Erneuerung, wenn der Bestandnehmer nach Verlauf der Bestandzeit fortfährt, die Sache zu gebrauchen oder zu benützen, und der Bestandgeber es dabey bewenden läßt.
+
+## § 1115
+<!-- {"label":"§ 1115","id":"NOR12018844","since":"1812-01-01"} -->
+
+§ 1115. Die stillschweigende Erneuerung des Bestandvertrages geschieht unter den nähmlichen Bedingungen, unter welchen er vorher geschlossen war. Doch erstreckt sie sich bey Pachtungen nur auf Ein Jahr; wenn aber der ordentliche Genuß erst in einem späteren Zeitraume erfolgen kann, auf eine so lange Zeit, als nothwendig ist, um die Nutzungen einmahl beziehen zu können. Miethungen, wofür man den Zins erst nach einem ganzen oder halben Jahre zu bezahlen pflegt, werden auf ein halbes Jahr; alle kürzere Miethungen aber auf diejenige Zeit stillschweigend erneuert, welche vorher durch den Bestandvertrag bestimmt war. Von wiederhohlten Erneuerungen gilt das Nähmliche, was hier in Rücksicht der ersten Erneuerung vorgeschrieben ist.
+
+## § 1116
+<!-- {"label":"§ 1116","id":"NOR12018845","since":"1812-01-01"} -->
+
+**c) Aufkündigung;**
+§ 1116. In so fern die Dauer eines Bestandvertrages weder ausdrücklich, noch stillschweigend, noch durch besondere Vorschriften bestimmt ist, muß derjenige, welcher den Vertrag aufheben will, dem Andern die Pachtung sechs Monathe; die Miethung einer unbeweglichen Sache vierzehn Tage; und einer beweglichen vier und zwanzig Stunden vorher aufkündigen, als die Abtretung erfolgen soll.
+
+## § 1118
+<!-- {"label":"§ 1118","id":"NOR12018848","since":"1812-01-01"} -->
+
+§ 1118. Der Bestandgeber kann seinerseits die frühere Aufhebung des Vertrages fordern, wenn der Bestandnehmer der Sache einen erheblichen nachtheiligen Gebrauch davon macht; wenn er nach geschehener Einmahnung mit der Bezahlung des Zinses dergestalt säumig ist, daß er mit Ablauf des Termins den rückständigen Bestandzins nicht vollständig entrichtet hat; oder, wenn ein vermiethetes Gebäude neu aufgeführt werden muß. Eine nützlichere Bauführung ist der Miether zu seinem Nachtheile zuzulassen nicht schuldig, wohl aber nothwendige Ausbesserungen.
+
+## § 1119
+<!-- {"label":"§ 1119","id":"NOR12019270","since":"1812-01-01"} -->
+
+§ 1119. Wenn dem Vermiether die Nothwendigkeit der neuen Bauführung schon zur Zeit des geschlossenen Vertrages bekannt seyn mußte; oder, wenn die Nothwendigkeit der durch längere Zeit fortzusetzenden Ausbesserungen aus Vernachlässigung der kleinern Ausbesserungen entstanden ist; so muß dem Miether für den vermißten Gebrauch eine angemessene Entschädigung geleistet werden.
+
+## § 1120
+<!-- {"label":"§ 1120","id":"NOR12018849","since":"1812-01-01"} -->
+
+**d) Veräußerung der Sache;**
+§ 1120. Hat der Eigenthümer das Bestandstück an einen Andern veräußert, und ihm bereits übergeben; so muß der Bestandinhaber, wenn sein Recht nicht in die öffentlichen Bücher eingetragen ist (§. 1095), nach der gehörigen Aufkündigung dem neuen Besitzer weichen. Er ist aber berechtiget, von dem Bestandgeber in Rücksicht auf den erlittenen Schaden, und entgangenen Nutzen eine vollkommene Genugthuung zu fordern.
+
+## § 1122
+<!-- {"label":"§ 1122","id":"NOR12018851","since":"1812-01-01"} -->
+
+**II. Erbpacht.**
+§1122. Der Vertrag, wodurch jemanden das Nutzeigenthum eines Gutes erblich unter der Bedingung überlassen wird, daß er die jährlichen Nutzungen mit einer jährlichen, im Verhältnisse zu dem Ertrage bestimmten Abgabe im Gelde, in Früchten, oder auch in verhältnißmäßigen Diensten vergelten solle, heißt ein Erbpachtvertrag.
+
+## § 1123
+<!-- {"label":"§ 1123","id":"NOR12018852","since":"1812-01-01"} -->
+
+**III. Erbzinsvertrag.**
+§1123. Wird eine geringe Abgabe von dem Besitzer nur zur Anerkennung des Grundeigenthumes geleistet; so heißt der Grund ein Erbzinsgut, und der darüber errichtete Vertrag ein Erbzinsvertrag.
+
+## § 1124
+<!-- {"label":"§ 1124","id":"NOR12018853","since":"1812-01-01"} -->
+
+§1124. Im Zweifel, ob ein Nutzeigenthum ein Erbpachtgut oder ein Erbzinsgut sey, ist auf den Betrag des jährlichen Zinses, und andere Schuldigkeiten Rücksicht zu nehmen. Steht dieser Betrag mit den jährlichen reinen Nutzungen außer allem Verhältnisse; so ist das Nutzeigenthum ein Erbzinsgut; läßt sich aber wenigstens von alten Zeiten her und bey ganz öde übernommenen Gründen ein Verhältnis denken; so ist es ein Erbpachtgut (§. 359).
+
+## § 1125
+<!-- {"label":"§ 1125","id":"NOR12018854","since":"1812-01-01"} -->
+
+**IV. Bodenzins.**
+§1125. Ist ein Eigenthum dergestalt getheilt, daß einem Theile die Substanz des Grundes sammt der Benützung der Unterfläche, dem andern Theile nur die Benützung der Oberfläche erblich gehört; so heißt die jährliche von diesem letztern Besitzer zu entrichtende Abgabe, Bodenzins.
+
+## § 1126
+<!-- {"label":"§ 1126","id":"NOR12018855","since":"1812-01-01"} -->
+
+**Erwerbung des nutzbaren Eigenthumes.**
+§1126. Das getheilte Eigenthum einer unbeweglichen Sache kann eben so wenig, als das vollständige ohne Einverleibung in die öffentlichen Bücher oder Register erworben werden. Ein gültiger Titel gründet nur ein persönliches Recht gegen die verbundene Person, aber kein dingliches Recht gegen einen Dritten (§. 431).
+
+## § 1127
+<!-- {"label":"§ 1127","id":"NOR12018856","since":"1812-01-01"} -->
+
+**Gemeinschaftliche Rechte des Ober- und Nutzungseigenthümers.**
+§1127. Die Rechte des Ober- und Nutzungseigenthümers kommen überhaupt darin überein, daß ein jeder mit seinem Theile in so weit verfügen kann, als die Rechte des Andern dadurch nicht verletzt werden (§. 363).
+
+## § 1128
+<!-- {"label":"§ 1128","id":"NOR12018857","since":"1812-01-01"} -->
+
+§1128. Einer wie der Andere ist berechtiget, seinen Antheil gerichtlich zu verfolgen, ihn zu verpfänden, und unter Lebenden oder durch eine letzte Willenserklärung zu veräußern. Wer eine Einschränkung behauptet, muß solche durch die gehörigen Urkunden, durch so genannte Gewährbriefe oder Handfesten beweisen.
+
+## § 1129
+<!-- {"label":"§ 1129","id":"NOR12018858","since":"1812-01-01"} -->
+
+**Besondere Rechte und Pflichten des Obereigenthümers:**
+§1129. Der Obereigenthümer ist insbesondere berechtigt, dem Nutzungseigenthümer nicht nur die Verringerung der Nutzungssache; sondern auch alle Veränderungen zu untersagen, wodurch die Ausübung seiner Rechte vereitelt, oder erschwert werden kann.
+
+## § 1130
+<!-- {"label":"§ 1130","id":"NOR12018859","since":"1812-01-01"} -->
+
+**1) In Rücksicht der Erhaltung, Bearbeitung und Veränderungen des Gutes.**
+§1130. Er kann also verlangen, daß der Nutzungseigenthümer für die Erhaltung und Bestellung der Grundstücke Sorge trage. Vernachlässiget er, ungeachtet der geschehenen Warnung, die Erfüllung dieser Pflichten; oder ist er die auf dem Grunde haftenden Lasten zu tragen unfähig; so kann der Obereigenthümer auf die Ueberlassung des Gutes an andere Erbpacht- oder Erbzins-Männer dringen.
+
+## § 1131
+<!-- {"label":"§ 1131","id":"NOR12018860","since":"1812-01-01"} -->
+
+**2) des Erbzinses.**
+§1131. Das vorzüglichste Recht des Erbpacht- und Erbzinsherrn besteht in der Beziehung des jährlichen Zinses und anderer bedungenen Gebühren. Diese können unter keinem Vorwande erhöhet, von den zum Grunde nicht gehörigen Fahrnissen aber, so wie von andern beweglichen Sachen, gar nicht bezogen werden.
+
+## § 1132
+<!-- {"label":"§ 1132","id":"NOR12018861","since":"1812-01-01"} -->
+
+**Wann der Zins zu entrichten.**
+§1132. Der jährliche Zins muß, wenn nichts verabredet oder durch Provinzial-Gesetze bestimmt ist, in der ersten Hälfte des Monaths November abgeführt werden.
+
+## § 1133
+<!-- {"label":"§ 1133","id":"NOR12018862","since":"1812-01-01"} -->
+
+**Wann eine Erlassung Statt finde?**
+§1133. In der Regel haftet ein unvollständiger Eigenthümer dem andern nicht für den Zufall: Allein, wenn ein Erbpächter durch Ueberschwemmungen, Krieg oder Seuchen sein Pachtgut zu benützen verhindert worden ist; so muß demselben für die Zeit der vermißten Benützung ein angemessener Erlaß vom Zinse gestattet werden.
+
+## § 1134
+<!-- {"label":"§ 1134","id":"NOR12018863","since":"1812-01-01"} -->
+
+§1134. Ein Erbzinsmann hat auf einen ähnlichen Erlaß keinen Anspruch; er muß, so lange ein Theil des Erbzinsgutes vorhanden ist, den festgesetzten Erbzins voll entrichten.
+
+## § 1135
+<!-- {"label":"§ 1135","id":"NOR12018864","since":"1812-01-01"} -->
+
+**Recht bey verzögerter Entrichtung des Zinses.**
+§1135. Hat der Erbzinsmann den Zins in der bedungenen Zeit nicht abgeführt; so kann der Erbzinsherr verlangen, daß die Nutzung in Beschlag genommen, und er aus derselben schadlos gehalten werde.
+
+## § 1136
+<!-- {"label":"§ 1136","id":"NOR12018865","since":"1812-01-01"} -->
+
+§1136. Ein Erbpachtherr hat in Ansehung des über Ein Jahr ausständigen Zinses die Wahl, entweder die Pfändung der Nutzungen, oder die gerichtliche Versteigerung des Erbpachtgutes zur Berichtigung der Rückstände zu verlangen.
+
+## § 1137
+<!-- {"label":"§ 1137","id":"NOR12018866","since":"1812-01-01"} -->
+
+**3) In Rücksicht der Lasten und Verbesserungen.**
+§1137. Der Obereigenthümer ist verpflichtet, den Nutzungseigenthümer in Rücksicht des unmittelbar von ihm erhaltenen Nutzungseigenthumes zu vertreten, und wenn das Nutzungsrecht mit der Substanz wieder vereiniget wird, ihm oder seinem Nachfolger die getroffenen Verbesserungen wie einem andern redlichen Besitzer zu vergüten, und für die Richtigkeit der öffentlichen Bücher und Register, die er über seine Zinsgüter führet, zu haften.
+
+## § 1138
+<!-- {"label":"§ 1138","id":"NOR12018867","since":"1812-01-01"} -->
+
+§1138. Für andere von dem Nutzungseigenthümer aufgebürdete und den öffentlichen Büchern nicht einverleibte Lasten haftet der Obereigenthümer nicht. Der Nutzungseigenthümer kann überhaupt einem Andern nicht mehr Recht übertragen, als er selbst hat. Das Recht des Einen erlischt also mit dem Rechte des Andern.
+
+## § 1139
+<!-- {"label":"§ 1139","id":"NOR12018868","since":"1812-01-01"} -->
+
+**Rechte und Verbindlichkeiten des Nutzungseigenthümers überhaupt.**
+§1139. Die Rechte und Verbindlichkeiten des Nutzungseigenthümers stehen überhaupt mit den festgesetzten Verbindlichkeiten und Rechten des Obereigenthümers im Verhältnisse.
+
+## § 1140
+<!-- {"label":"§ 1140","id":"NOR12018869","since":"1812-01-01"} -->
+
+**Insbesondere 1) in Rücksicht der Veräußerung.**
+§1140. Der Nutzungseigenthümer bedarf zur Veräußerung die Einwilligung des Obereigenthümers nicht; doch muß er ihn dem Nachfolger zur Beurtheilung, ob derselbe dem Gute vorzustehen, und die darauf haftenden Lasten zu entrichten fähig sey, nahmhaft machen. Auf ein Vorkaufs- oder Einstandsrecht hat der Obereigenthümer keinen Anspruch.
+
+## § 1141
+<!-- {"label":"§ 1141","id":"NOR12018870","since":"1812-01-01"} -->
+
+§1141. Hat sich aber der Obereigenthümer diese Einwilligung und Rechte ausdrücklich vorbehalten; so muß er sich binnen dreyßig Tagen nach der ihm gemachten ordentlichen Anzeige erklären. Nach dieser Frist wird seine Einwilligung für ertheilt gehalten. Ohne Ausübung des Vorkaufs- oder Einstandsrechtes kann er die Einwilligung nur wegen offenbarer Gefahr der Substanz und der damit verknüpften Rechte verweigern.
+
+## § 1142
+<!-- {"label":"§ 1142","id":"NOR12018871","since":"1812-01-01"} -->
+
+§1142. Die Abgabe, welche der Obereigenthümer zuweilen von einem neuen Nutzungseigenthümer zu fordern hat, heißt, wenn die Veränderung bey Lebzeiten geschieht, Lehenwaare (Laudemium); geschieht sie aber von Todes wegen, Sterbelehen. Beyde werden auch Veränderungsgebühren genannt. Ob und wie diese Rechte gegründet seyn, entscheidet die Landesverfassung, die öffentlichen Bücher und Urkunden, oder ein dreyßigjähriger ruhiger Besitz.
+
+## § 1143
+<!-- {"label":"§ 1143","id":"NOR12018872","since":"1812-01-01"} -->
+
+**2) In Rücksicht eines Schatzes und der Verminderung der Substanz.**
+§1143. Dem Nutzungseigenthümer gebührt auch ein verhältnißmäßiger Theil von einem gefundenen Schatze (§. 399). Er ist sogar befugt, die Substanz zu verringern, wenn er dem Obereigenthümer beweisen kann, daß die Benutzung des Grundes sonst nicht Statt finde (§. 1129).
+
+## § 1144
+<!-- {"label":"§ 1144","id":"NOR12018873","since":"1812-01-01"} -->
+
+**3) der Lasten;**
+§1144. Der Nutzungseigenthümer trägt alle ordentliche und außerordentliche dem Gute anklebende Lasten; er entrichtet die Steuern, Zehenten und andere besonders vorgemerkten Abgaben. Für Lasten, die den Zins betreffen, haftet der Obereigenthümer.
+
+## § 1145
+<!-- {"label":"§ 1145","id":"NOR12018874","since":"1812-01-01"} -->
+
+**4) des Gewährbriefes.**
+§1145. Jeder neue Nutzungseigenthümer ist in der Regel verbunden, sich von dem Obereigenthümer einen Beglaubigungsschein oder eine Urkunde des erneuerten Nutzungseigenthumes zu verschaffen.
+
+## § 1146
+<!-- {"label":"§ 1146","id":"NOR12018875","since":"1812-01-01"} -->
+
+Besondere Verhältnisse zwischen Gutsbesitzern und Unterthanen.
+§1146. In wie fern die Nutzungseigenthümer gegen die Obereigenthümer noch in andern Verhältnissen stehen, und welche Rechte und Verbindlichkeiten insbesondere zwischen den Gutsbesitzern und den Gutsunterthanen bestehen, ist aus der Verfassung jeder Provinz, und den politischen Vorschriften zu entnehmen.
+
+## § 1147
+<!-- {"label":"§ 1147","id":"NOR12018876","since":"1812-01-01"} -->
+
+**Rechte aus dem Bodenzinse.**
+§1147. Wer nichts als einen Bodenzins entrichtet, hat nur auf die Benutzung der Oberfläche, als: Bäume, Pflanzen und Gebäude, und auf einen Theil des auf derselben gefundenen Schatzes Anspruch. Vergrabenen Schätze und andere unterirdische Nutzungen gehören dem Obereigenthümer allein zu.
+
+## § 1148
+<!-- {"label":"§ 1148","id":"NOR12018877","since":"1812-01-01"} -->
+
+**Erlöschung des Nutzungseigenthumes.**
+§1148. Was von der Aufhebung des vollständigen Eigenthumes bestimmt worden ist, (§. 444) gilt überhaupt auch von dem getheilten.
+
+## § 1149
+<!-- {"label":"§ 1149","id":"NOR12018878","since":"1812-01-01"} -->
+
+§1149. Erbpacht- und Erbzinsgüter gehen auf alle Erben über, die nicht ausdrücklich ausgeschlossen worden sind. Hat der Nutzungseigenthümer keinen rechtmäßigen Nachfolger; so wird das Nutzungseigenthum mit dem Obereigenthume vereiniget. Doch muß der Obereigenthümer, wenn er von diesem Rechte Gebrauch machen will, alle Schulden des Nutzungseigenthümers, die aus einem andern Vermögen nicht getilgt werden können, berichtigen. In wie fern ein Obereigenthümer das heimgefallene Gut an Andere zu überlassen verbunden sey, bestimmen die politischen Verordnungen.
+
+## § 1150
+<!-- {"label":"§ 1150","id":"NOR12018879","since":"1812-01-01"} -->
+
+§1150. Durch Zerstörung der Pflanzen, Bäume und Gebäude geht das Nutzungseigenthum der Oberfläche nicht verloren. So lange noch ein Theil des Grundes bleibt, kann ihn der Besitzer, wenn er anders seinen Zins abführt, mit neuen Pflanzen, Bäumen und Gebäuden besetzen.
+
+## § 1175
+<!-- {"label":"§ 1175","id":"NOR12018917","since":"1812-01-01"} -->
+
+**Sieben u. zwanzigst. Hauptstück.**
+**Von dem Vertrage über eine Gemeinschaft der Güter.**
+**Entstehung einer Erwerbsgesellschaft. Begriff.**
+§ 1175. Durch einen Vertrag, vermöge dessen zwey oder mehrere Personen einwilligen, ihre Mühe allein, oder auch ihre Sachen zum gemeinschaftlichen Nutzen zu vereinigen, wird eine Gesellschaft zu einem gemeinschaftlichen Erwerbe errichtet.
+
+## § 1176
+<!-- {"label":"§ 1176","id":"NOR12018918","since":"1812-01-01"} -->
+
+**Eintheilung.**
+§ 1176. Je nachdem die Mitglieder einer Gesellschaft nur einzelne Sachen, oder Summen; oder eine ganze Gattung von Sachen, z. B. alle Waaren, alle Früchte, alle liegende Gründe, oder endlich ihr ganzes Vermögen ohne Ausnahme der Gemeinschaft widmen, sind auch die Arten der Gesellschaft verschieden, und die Gesellschaftsrechte mehr oder weniger ausgedehnt.
+
+## § 1177
+<!-- {"label":"§ 1177","id":"NOR12018919","since":"1812-01-01"} -->
+
+§ 1177. Wenn ein Gesellschaftsvertrag auf das ganze Vermögen lautet; so wird doch nur das gegenwärtige darunter verstanden. Wird aber auch das künftige Vermögen mit begriffen; so versteht man darunter nur das erworbene, nicht das ererbte; außer es wäre beydes ausdrücklich bedungen worden.
+
+## § 1178
+<!-- {"label":"§ 1178","id":"NOR12018920","since":"1812-01-01"} -->
+
+**Form der Errichtung.**
+§ 1178. Gesellschaftsverträge, welche sich nur auf das gegenwärtige, oder nur auf das zukünftige Vermögen beziehen, sind ungültig, wenn das von dem einen und dem andern Theile eingebrachte Gut nicht ordentlich beschrieben, und verzeichnet worden ist.
+
+## § 1179
+<!-- {"label":"§ 1179","id":"NOR12018921","since":"1812-01-01"} -->
+
+§ 1179. Wie der gesellschaftliche Vertrag unter Handelsleuten zu errichten, in die gehörigen Register einzutragen und öffentlich bekannt zu machen sey, bestimmen die besondern Handels- und politischen Gesetze. Werden nur einzelne Geschäfte gemeinschaftlich betrieben; so ist genug, wenn der darüber errichtete Vertrag in den Handlungsbüchern erscheint.
+
+## § 1180
+<!-- {"label":"§ 1180","id":"NOR12018922","since":"1812-01-01"} -->
+
+§ 1180. Der Vertrag über eine Gemeinschaft des ganzen sowohl gegenwärtigen als künftigen Vermögens, welcher gewöhnlich nur zwischen Ehegatten errichtet zu werden pflegt, ist nach den in dem Hauptstücke von den Ehe-Pacten hierüber ertheilten Vorschriften zu beurtheilen. Die gegenwärtigen Vorschriften beziehen sich auf die übrigen Arten der durch Vertrag errichteten Gütergemeinschaft.
+
+## § 1181
+<!-- {"label":"§ 1181","id":"NOR12018923","since":"1812-01-01"} -->
+
+**Wirkung des Vertrages und des wirklichen Beytrages.**
+§ 1181. Der Gesellschaftsvertrag gehört zwar unter die Titel, ein Eigenthum zu erwerben; die Erwerbung selbst aber, und die Gemeinschaft der Güter oder Sachen kommt nur durch die Uebergabe derselben zu Stande.
+
+## § 1182
+<!-- {"label":"§ 1182","id":"NOR12018924","since":"1812-01-01"} -->
+
+**Hauptstamm.**
+§ 1182. Alles, was ausdrücklich zum Betriebe des gemeinschaftlichen Geschäftes bestimmt worden ist, macht das Capital, oder den Hauptstamm der Gesellschaft aus. Das Uebrige, was jedes Mitglied besitzt, wird als ein abgesondertes Gut betrachtet.
+
+## § 1183
+<!-- {"label":"§ 1183","id":"NOR12018925","since":"1812-01-01"} -->
+
+§ 1183. Wenn Geld, verbrauchbare, oder zwar unverbrauchbare, jedoch in Geldwerth angeschlagene Sachen eingelegt werden; so ist nicht nur der daraus verschaffte Nutzen, sondern auch der Hauptstamm in Rücksicht der Mitglieder, welche hierzu beygetragen haben, als ein gemeinschaftliches Eigenthum anzusehen. Wer nur seine Mühe zum gemeinschaftlichen Nutzen zu verwenden verspricht, hat zwar auf den Gewinn, nicht aber auf den Hauptstamm einen Anspruch (§. 1192).
+
+## § 1184
+<!-- {"label":"§ 1184","id":"NOR12018926","since":"1812-01-01"} -->
+
+**Rechte und Pflichten der Mitglieder;**
+**Beytrag zum Hauptstamme; (Fond)**
+§ 1184. Jedes Mitglied ist außer dem Fall einer besondern Verabredung, verbunden, einen gleichen Antheil zum gemeinschaftlichen Hauptstamme beyzutragen.
+
+## § 1185
+<!-- {"label":"§ 1185","id":"NOR12018927","since":"1812-01-01"} -->
+
+**Mitwirkung;**
+§ 1185. In der Regel sind alle Mitglieder verbunden, ohne Rücksicht auf ihren größern oder geringern Antheil, zu dem gemeinschaftlichen Nutzen gleich mitzuwirken.
+
+## § 1186
+<!-- {"label":"§ 1186","id":"NOR12018928","since":"1812-01-01"} -->
+
+§ 1186. Kein Mitglied ist befugt, die Mitwirkung einem Dritten anzuvertrauen; oder jemanden in die Gesellschaft aufzunehmen; oder ein der Gesellschaft schädliches Nebengeschäft zu unternehmen.
+
+## § 1187
+<!-- {"label":"§ 1187","id":"NOR12018929","since":"1812-01-01"} -->
+
+§ 1187. Die Pflichten der Mitglieder werden durch den Vertrag genauer bestimmt. Wer sich bloß zur Arbeit verbunden hat, der ist keinen Beytrag schuldig. Wer lediglich einen Geld- oder andern Beytrag verheißen hat, der hat weder die Verbindlichkeit, noch das Recht, auf eine andere Art zu dem gemeinschaftlichen Erwerbe mitzuwirken.
+
+## § 1188
+<!-- {"label":"§ 1188","id":"NOR12018930","since":"1812-01-01"} -->
+
+§ 1188. Bey der Berathschlagung und Entscheidung über die gesellschaftlichen Angelegenheiten sind, wenn keine andere Verabredung besteht, die in dem Hauptstücke von der Gemeinschaft des Eigenthumes gegebenen Vorschriften anzuwenden (§§. 833 – 842).
+
+## § 1189
+<!-- {"label":"§ 1189","id":"NOR12018931","since":"1812-01-01"} -->
+
+**Nachschuß zum Hauptstamme;**
+§ 1189. Die Mitglieder können zu einem mehreren Beytrage, als wozu sie sich verpflichtet haben, nicht gezwungen werden. Fände jedoch bey veränderten Umständen ohne Vermehrung des Beytrages die Erreichung des gesellschaftlichen Zweckes gar nicht Statt; so kann das sich weigernde Mitglied austreten, oder zum Austritte verhalten werden.
+
+## § 1190
+<!-- {"label":"§ 1190","id":"NOR12018932","since":"1812-01-01"} -->
+
+**Betrieb der anvertrauten Geschäfte;**
+§ 1190. Wird Einem oder einigen Mitgliedern der Betrieb der Geschäfte anvertraut; so sind sie als Bevollmächtigte zu betrachten. Auf ihre Berathschlagungen und Entscheidungen über gesellschaftliche Angelegenheiten sind ebenfalls, die oben (§. 833 – 842) erwähnten Vorschriften anzuwenden.
+
+## § 1191
+<!-- {"label":"§ 1191","id":"NOR12018933","since":"1812-01-01"} -->
+
+**Haftung für den Schaden;**
+§ 1191. Jedes Mitglied haftet für den Schaden, den es der Gesellschaft durch sein Verschulden zugefügt hat. Dieser Schaden läßt sich mit dem Nutzen, den es der Gesellschaft sonst verschaffte, nicht ausgleichen. Hat aber ein Mitglied durch ein eigenmächtig unternommenes neues Geschäft der Gesellschaft von einer Seite Schaden, und von der andern Nutzen verursacht; so soll eine verhältnißmäßige Ausgleichung Statt finden.
+
+## § 1192
+<!-- {"label":"§ 1192","id":"NOR12018934","since":"1812-01-01"} -->
+
+**Vertheilung des Gewinnes;**
+§ 1192. Das Vermögen, welches nach Abzug aller Kosten und erlittenen Nachtheile über den Hauptstamm zurück bleibt, ist der Gewinn. Der Hauptstamm selbst bleibt ein Eigenthum derjenigen, welche dazu beygetragen haben; außer es wäre der Werth der Arbeiten zum Capitale geschlagen und alles als ein gemeinschaftliches Gut erklärt worden.
+
+## § 1193
+<!-- {"label":"§ 1193","id":"NOR12018935","since":"1812-01-01"} -->
+
+§ 1193. Der Gewinn wird nach Verhältniß der Capitals-Beyträge vertheilt, und die von allen Mitgliedern geleisteten Arbeiten heben sich gegen einander auf. Wenn ein oder einige Mitglieder bloß arbeiten, oder nebst dem Capitals-Beytrage zugleich Arbeiten leisten; so wird für die Bemühungen, wenn keine Verabredung besteht, und die Gesellschafter sich nicht vereinigen können, der Betrag mit Rücksicht auf die Wichtigkeit des Geschäftes, die angewendete Mühe und den verschafften Nutzen vom Gerichte bestimmt.
+
+## § 1194
+<!-- {"label":"§ 1194","id":"NOR12018936","since":"1812-01-01"} -->
+
+§ 1194. Besteht der Gewinn nicht in barem Gelde, sondern in andern Arten der Nutzungen; so geschieht die Theilung nach der in dem Hauptstücke von der Gemeinschaft des Eigenthums enthaltenen Vorschrift (§§. 840 – 843).
+
+## § 1195
+<!-- {"label":"§ 1195","id":"NOR12018937","since":"1812-01-01"} -->
+
+§ 1195. Die Gesellschaft kann einem Mitgliede, seiner vorzüglichen Eigenschaften oder Bemühungen wegen, einen größern Gewinn bewilligen, als ihm nach seinem Antheile zukäme; nur dürfen dergleichen Ausnahmen nicht in gesetzwidrige Verabredungen oder Verkürzungen ausarten.
+
+## § 1197
+<!-- {"label":"§ 1197","id":"NOR12018939","since":"1812-01-01"} -->
+
+**Vertheilung des Verlustes;**
+§ 1197. Hat die Gesellschaft ihre Einlage ganz oder zum Theile verloren; so wird der Verlust in dem Verhältnisse vertheilet, wie im entgegengesetzten Falle der Gewinn vertheilt worden wäre. Wer kein Capital gegeben hat, büßt seine Bemühungen ein.
+
+## § 1198
+<!-- {"label":"§ 1198","id":"NOR12018940","since":"1812-01-01"} -->
+
+**Rechnungslegung;**
+§ 1198. Die Mitglieder, denen die Verwaltung anvertraut ist, sind verbunden, über den gemeinschaftlichen Hauptstamm und über die dahin gehörigen Einnahmen und Ausgaben ordentlich Rechnung zu führen und abzulegen.
+
+## § 1199
+<!-- {"label":"§ 1199","id":"NOR12018941","since":"1812-01-01"} -->
+
+§ 1199. Die Schlußrechnung und Theilung des Gewinnes oder Verlustes kann vor Vollendung des Geschäftes nicht gefordert werden. Wenn aber Geschäfte betrieben werden, die durch mehrere Jahre fortdauern und einen jährlichen Nutzen abwerfen sollen; so können die Mitglieder, wenn anders das Hauptgeschäft nicht darunter leidet, jährlich sowohl die Rechnung, als die Vertheilung des Gewinnes verlangen. Uebrigens kann jedes Mitglied zu jeder Zeit auf seine Kosten die Rechnungen einsehen.
+
+## § 1200
+<!-- {"label":"§ 1200","id":"NOR12018942","since":"1812-01-01"} -->
+
+§ 1200. Wer sich mit der bloßen Vorlegung des Abschlusses (Bilanz) begnügt, oder auch seinem Rechte, Rechnung zu fordern, entsagt hat, kann, wenn er einen Betrug auch nur in Einem Theile der Verwaltung beweiset, sowohl für den vergangenen Fall, als für alle künftige Fälle auf eine vollständige Rechnung dringen.
+
+## § 1201
+<!-- {"label":"§ 1201","id":"NOR12018943","since":"1812-01-01"} -->
+
+**Verhältnis gegen Nichtmitglieder.**
+§ 1201. Ohne die ausdrückliche oder stillschweigende, rechtliche Einwilligung der Mitglieder oder ihrer Bevollmächtigten kann die Gesellschaft einem Dritten nicht verbindlich gemacht werden. Bey Handelsleuten begreift das kund gemachte, Einem oder mehreren Mitgliedern ertheilte Recht, die Firma zu führen, nähmlich alle Urkunden und Schriften im Nahmen der Gesellschaft zu unterschreiben, schon eine allseitige Vollmacht in sich (§. 1028).
+
+## § 1202
+<!-- {"label":"§ 1202","id":"NOR12018944","since":"1812-01-01"} -->
+
+§ 1202. Ein Mitglied, welches nur mit einem Theile seines Vermögens in der Gesellschaft steht, kann ein von dem gemeinschaftlichen abgesondertes Vermögen besitzen, worüber es nach Belieben zu verfügen berechtiget ist. Rechte und Verbindlichkeiten, die ein Dritter gegen die Gesellschaft hat, müssen also von den Rechten und Verbindlichkeiten gegen einzelne Mitglieder unterschieden werden.
+
+## § 1203
+<!-- {"label":"§ 1203","id":"NOR12018945","since":"1812-01-01"} -->
+
+§ 1203. Was also jemand an ein einzelnes Mitglied, und nicht an die Gesellschaft zu fordern oder zu zahlen hat, kann er auch nur an das einzelne Mitglied, und nicht an die Gesellschaft fordern oder bezahlen. Eben so hat aber bey gesellschaftlichen Forderungen oder Schulden jedes Mitglied nur für seinen Antheil ein Recht oder eine Verbindlichkeit zur Zahlung, außer in dem Falle, welcher bey Handelsleuten vermuthet wird, daß alle für Einen und Einer für Alle etwas zugesagt oder angenommen haben.
+
+## § 1204
+<!-- {"label":"§ 1204","id":"NOR12018946","since":"1812-01-01"} -->
+
+§ 1204. Die geheimen Mitglieder einer Handlungsgesellschaft, solche nähmlich, welche ihr einen Theil des Fonds auf Gewinn und Verlust dargeliehen haben, aber nicht als Mitglieder angekündiget worden sind, haften in keinen Falle mit mehr als mit dem dargeliehenen Capitale. Die kund gemachten Mitglieder haften mit ihrem ganzen Vermögen.
+
+## § 1205
+<!-- {"label":"§ 1205","id":"NOR12018947","since":"1812-01-01"} -->
+
+**Auflösung der Gesellschaft, und Austritt aus derselben.**
+§ 1205. Die Gesellschaft löset sich von selbst auf, wenn das unternommene Geschäft vollendet; oder nicht mehr fortzuführen; wenn der ganze gemeinschaftliche Hauptstamm zu Grunde gegangen; oder wenn die zur Dauer der Gesellschaft festgesetzte Zeit verflossen ist.
+
+## § 1206
+<!-- {"label":"§ 1206","id":"NOR12018948","since":"1812-01-01"} -->
+
+§ 1206. Die gesellschaftlichen Rechte und Verbindlichkeiten gehen in der Regel nicht auf die Erben eines Mitgliedes über. Doch sind diese, wenn mit ihnen die Gesellschaft nicht fortgesetzt wird, berechtiget, die Rechnungen bis auf den Tod des Erblassers zu fordern und berichtigen zu lassen. Sie sind aber im entgegengesetzten Falle auch verbunden, Rechnungen zu legen, und zu berichtigen.
+
+## § 1207
+<!-- {"label":"§ 1207","id":"NOR12018949","since":"1812-01-01"} -->
+
+§ 1207. Besteht die Gesellschaft nur aus zwey Personen; so erlischt sie durch das Absterben der Einen. Besteht sie aus mehreren, so wird von den übrigen Mitgliedern vermuthet, daß sie die Gesellschaft noch unter sich fortsetzen wollen. Diese Vermuthung gilt auch überhaupt von den Erben der Handelsleute.
+
+## § 1208
+<!-- {"label":"§ 1208","id":"NOR12018950","since":"1812-01-01"} -->
+
+§ 1208. Lautet der von Personen, die keine Handelsleute sind, errichtete Gesellschaftsvertrag ausdrücklich auch auf ihre Erben; so sind diese, wenn sie die Erbschaft antreten, verpflichtet, sich nach dem Willen des Erblassers zu fügen; allein auf die Erbeserben erstreckt sich dieser Wille nicht; noch weniger vermag er eine immerwährende Gesellschaft zu begründen (§. 832).
+
+## § 1209
+<!-- {"label":"§ 1209","id":"NOR12018951","since":"1812-01-01"} -->
+
+§ 1209. Wenn der Erbe die von dem Verstorbenen für die Gesellschaft übernommenen Dienste zu erfüllen nicht im Stande ist; so muß er sich einem verhältnißmäßigen Abzuge an dem ausgemessenen Antheile unterziehen.
+
+## § 1211
+<!-- {"label":"§ 1211","id":"NOR12018953","since":"1812-01-01"} -->
+
+§ 1211. Man kann den Gesellschaftsvertrag vor Verlauf der Zeit aufkündigen, wenn dasjenige Mitglied, von welchem der Betrieb des Geschäftes vorzüglich abhing, gestorben oder ausgetreten ist.
+
+## § 1212
+<!-- {"label":"§ 1212","id":"NOR12018954","since":"1812-01-01"} -->
+
+§ 1212. Wenn die Zeit zur Dauer der Gesellschaft weder ausdrücklich bestimmt worden ist, noch aus der Natur des Geschäftes bestimmt werden kann; so mag jedes Mitglied den Vertrag nach Willkühr aufkündigen; nur darf es nicht mit Arglist oder zur Unzeit geschehen (§. 830).
+
+## § 1213
+<!-- {"label":"§ 1213","id":"NOR12018955","since":"1812-01-01"} -->
+
+§ 1213. Die Wirkungen einer zwar bestrittenen, aber in der Folge für rechtmäßig erklärten Ausschließung oder Aufkündung werden auf den Tag, wo sie geschehen sind, zurück gezogen.
+
+## § 1214
+<!-- {"label":"§ 1214","id":"NOR12018956","since":"1812-01-01"} -->
+
+§ 1214. Die Aufhebung einer Handlungsgesellschaft; die Aufnahme und der Austritt ihrer öffentlichen Mitglieder, muß eben so, wie die Errichtung, öffentlich bekannt gemacht werden. Aus dieser Bekanntmachung wird auch die Kraft und die Dauer der Vollmachten beurtheilt.
+
+## § 1215
+<!-- {"label":"§ 1215","id":"NOR12018957","since":"1812-01-01"} -->
+
+**Theilung des gesellschaftlichen Vermögens.**
+§ 1215. Bey der nach Auflösung einer Gesellschaft vorzunehmenden Theilung des gesellschaftlichen Vermögens sind nebst den obigen Bestimmungen die nähmlichen Vorschriften zu beobachten, welche in dem Hauptstücke von der Gemeinschaft des Eigenthumes über die Theilung einer gemeinschaftlichen Sache überhaupt aufgestellet worden sind.
+
+## § 1216
+<!-- {"label":"§ 1216","id":"NOR12018958","since":"1812-01-01"} -->
+
+§ 1216. Die in diesem Hauptstücke enthaltenen Anordnungen sind auch auf die Handlungsgesellschaften anzuwenden; in so fern hierüber nicht besondere Vorschriften bestehen.
+
+## § 1217
+<!-- {"label":"§ 1217","id":"NOR12018959","since":"1812-01-01"} -->
+
+**Acht und zwanzigstes Hauptstück.**
+Von den Ehe-Pacten.
+**Ehe-Pacte.**
+§1217. Ehe-Pacte heißen diejenigen Verträge, welche in Absicht auf die eheliche Verbindung über das Vermögen geschlossen werden, und haben vorzüglich das Heirathsgut; die Widerlage; Morgengabe; die Gütergemeinschaft; Verwaltung und Fruchtnießung des eigenen Vermögens; die Erbfolge, oder die auf den Todesfall bestimmte lebenslange Fruchtnießung des Vermögens, und den Witwengehalt zum Gegenstande.
+
+## § 1218
+<!-- {"label":"§ 1218","id":"NOR12018960","since":"1812-01-01"} -->
+
+**1) Heirathsgut.**
+§1218. Unter Heirathsgut versteht man dasjenige Vermögen, welches von der Ehegattin, oder für sie von einem Dritten dem Manne zur Erleichterung des mit der ehelichen Gesellschaft verbundenen Aufwandes übergeben oder zugesichert wird.
+
+## § 1221
+<!-- {"label":"§ 1221","id":"NOR12018963","since":"1812-01-01"} -->
+
+§1221. Berufen sich Aeltern oder Großältern auf ihr Unvermögen zur Bestellung eines anständigen Heirathsgutes; so soll auf Ansuchen der Brautpersonen das Gericht die Umstände, jedoch ohne strenge Erforschung des Vermögenstandes, untersuchen, und hiernach ein angemessenes Heirathsgut bestimmen, oder die Aeltern und Großältern davon freysprechen.
+
+## § 1222
+<!-- {"label":"§ 1222","id":"NOR12018964","since":"1812-01-01"} -->
+
+§1222. Wenn eine Tochter ohne Wissen, oder gegen den Willen ihrer Aeltern sich verehelichet hat, und das Gericht die Ursache der Mißbilligung gegründet findet; so sind die Aeltern selbst in dem Falle, daß sie in der Folge die Ehe genehmigen, nicht schuldig, ihr ein Heirathsgut zu geben.
+
+## § 1223
+<!-- {"label":"§ 1223","id":"NOR12018965","since":"1812-01-01"} -->
+
+§1223. Hat eine Tochter ihr Heirathsgut schon erhalten, und es, obschon ohne ihr Verschulden, verloren; so ist sie nicht mehr, selbst nicht in dem Falle einer zweyten Ehe, berechtiget, ein neues zu fordern.
+
+## § 1224
+<!-- {"label":"§ 1224","id":"NOR12018966","since":"1812-01-01"} -->
+
+§1224. Im Zweifel, ob das Heirathsgut von dem Vermögen der Aeltern oder der Braut ausgesetzt worden sey, wird das Letztere angenommen. Haben aber Aeltern das Heirathsgut ihrer minderjährigen Tochter ohne obervormundschaftliche Genehmigung bereits ausgezahlt; so wird vermuthet, daß es die Aeltern aus eigenem Vermögen gethan haben.
+
+## § 1225
+<!-- {"label":"§ 1225","id":"NOR12018967","since":"1812-01-01"} -->
+
+**Uebergabe,**
+§1225. Hat sich der Ehemann vor geschlossener Ehe kein Heirathsgut bedungen; so ist er auch keines zu fordern berechtiget. Die Uebergabe des bedungenen Heirathsgutes kann, wenn keine andere Zeit festgesetzt worden ist, gleich nach geschlossener Ehe begehret werden.
+
+## § 1226
+<!-- {"label":"§ 1226","id":"NOR12018968","since":"1812-01-01"} -->
+
+**und Beweis derselben.**
+§1226. Wenn über das Vermögen des Ehemannes ein Concurs verhängt wird; so macht seine vor Ausbruch des Concurses geschehene schriftliche oder mündliche Bestätigung, daß er das Heirathsgut empfangen habe, gegen jedermann einen Beweis. Erfolgt aber die Bestätigung erst nach ausgebrochenem Concurse; so hat sie gegen die Gläubiger keine Beweiseskraft.
+
+## § 1227
+<!-- {"label":"§ 1227","id":"NOR12018969","since":"1812-01-01"} -->
+
+**Gegenstand des Heirathsgutes und Rechte des Ehemannes und der Ehefrau in Rücksicht desselben.**
+§1227. Alles, was sich veräußern und nutzen läßt, ist zum Heirathsgute geeignet. So lange die eheliche Gesellschaft fortgesetzt wird, gehört die Fruchtnießung des Heirathsgutes, und dessen, was demselben zuwächst, dem Manne. Besteht das Heirathsgut in barem Gelde, in abgetretenen Schuldforderungen oder verbrauchbaren Sachen; so gebührt ihm das vollständige Eigenthum.
+
+## § 1228
+<!-- {"label":"§ 1228","id":"NOR12018970","since":"1812-01-01"} -->
+
+§1228. Besteht das Heirathsgut in unbeweglichen Gütern, in Rechten oder Fahrnissen, welche mit Schonung der Substanz benutzt werden können; so wird die Ehegattin so lange als Eigenthümerinn und der Mann als Fruchtnießer desselben angesehen, bis bewiesen wird, daß der Ehemann das Heirathsgut für einen bestimmten Preis übernommen, und sich nur zur Zurückgabe dieses Geldbetrages verbunden hat.
+
+## § 1229
+<!-- {"label":"§ 1229","id":"NOR12018971","since":"1812-01-01"} -->
+
+§1229. Nach dem Gesetze fällt das Heirathsgut nach dem Tode des Mannes seiner Ehegattin, und wenn sie vor ihm stirbt, ihren Erben heim. Soll sie oder ihre Erben davon ausgeschlossen seyn; so muß dieses ausdrücklich bestimmt werden. Wer das Heirathsgut freywillig bestellet, kann sich ausbedingen, daß es nach dem Tode des Mannes auf ihn zurückfalle.
+
+## § 1230
+<!-- {"label":"§ 1230","id":"NOR12018972","since":"1812-01-01"} -->
+
+**2) Widerlage.**
+§1230. Was der Bräutigam oder ein Dritter der Braut zur Vermehrung der Heirathsgutes aussetzt, des heißt Widerlage. Hiervon gebührt zwar der Ehegattinn während der Ehe kein Genuß; allein wenn sie den Mann überlebt, gebührt ihr ohne besondere Uebereinkunft auch das freye Eigenthum, obgleich dem Manne auf den Fall seines Ueberlebens das Heirathsgut nicht verschrieben worden ist.
+
+## § 1231
+<!-- {"label":"§ 1231","id":"NOR12018973","since":"1812-01-01"} -->
+
+§1231. Weder der Bräutigam, noch seine Aeltern sind verbunden, eine Widerlage zu bestimmen. Doch in eben der Art, in welcher die Aeltern der Braut schuldig sind, ihr ein Heirathsgut auszusetzen, liegt auch den Aeltern des Bräutigams ob, ihm eine ihrem Vermögen angemessene Ausstattung zu geben (§§. 1220 - 1223).
+
+## § 1232
+<!-- {"label":"§ 1232","id":"NOR12018974","since":"1812-01-01"} -->
+
+**3) Morgengabe.**
+§1232. Das Geschenk, welches der Mann seiner Gattinn am ersten Morgen zu geben verspricht, heißt Morgengabe. Ist dieselbe versprochen worden; so wird im Zweifel vermuthet, daß sie binnen den ersten drey Jahren der Ehe schon überreicht worden sey.
+
+## § 1233
+<!-- {"label":"§ 1233","id":"NOR12018975","since":"1812-01-01"} -->
+
+**4) Gütergemeinschaft.**
+§1233. Die eheliche Verbindung allein begründet noch keine Gemeinschaft der Güter zwischen den Eheleuten. Dazu wird ein besonderer Vertrag erfordert, dessen Umfang und rechtliche Form nach den §§. 1177 und 1178 des vorigen Hauptstückes beurtheilet wird.
+
+## § 1234
+<!-- {"label":"§ 1234","id":"NOR12018976","since":"1812-01-01"} -->
+
+§ 1234. Die Gütergemeinschaft unter Ehegatten wird in der Regel nur auf den Todesfall verstanden. Sie gibt dem Ehegatten das Recht auf die Hälfte dessen, was von den der Gemeinschaft wechselseitig unterzogenen Gütern nach Ableben des andern Ehegatten noch vorhanden seyn wird.
+
+## § 1235
+<!-- {"label":"§ 1235","id":"NOR12018977","since":"1812-01-01"} -->
+
+§ 1235. Bey einer Gemeinschaft, die sich auf das ganze Vermögen bezieht, sind vor der Theilung alle Schulden ohne Ausnahme; bey einer Gemeinschaft aber, die bloß das gegenwärtige, oder bloß das künftige Vermögen zum Gegenstande hat, nur diejenigen Schulden abzuziehen, die zum Nutzen des gemeinschaftlichen Gutes verwendet worden sind.
+
+## § 1236
+<!-- {"label":"§ 1236","id":"NOR12018978","since":"1812-01-01"} -->
+
+§ 1236. Besitzt ein Ehegatte ein unbewegliches Gut, und wird das Recht des andern Ehegatten zur Gemeinschaft in die öffentlichen Bücher eingetragen; so erhält dieser durch die Eintragung auf die Hälfte der Substanz des Gutes ein dingliches Recht, vermöge dessen der eine Ehegatte über diese Hälfte keine Anordnung machen kann; auf die Nutzungen aber während der Ehe erhält er durch die Einverleibung keinen Anspruch. Nach dem Tode des Ehegatten gebührt dem überlebenden Theile sogleich das freye Eigenthum seines Antheiles. Doch kann eine solche Einverleibung den auf das Gut früher eingetragenen Gläubigern nicht zum Nachtheile gereichen.
+
+## § 1242
+<!-- {"label":"§ 1242","id":"NOR12018984","since":"1812-01-01"} -->
+
+**6) Witwengehalt.**
+§1242. Das, was einer Gattinn auf den Fall des Witwenstandes zum Unterhalte bestimmt wird, heißt Witwengehalt. Dieser gebührt der Witwe gleich nach dem Tode des Mannes, und soll immer auf drey Monathe vorhinein entrichtet werden.
+
+## § 1244
+<!-- {"label":"§ 1244","id":"NOR12018986","since":"1812-01-01"} -->
+
+§1244. Wenn die Witwe sich verehelichet; so verliert sie das Recht auf den Witwengehalt.
+
+## § 1245
+<!-- {"label":"§ 1245","id":"NOR12018987","since":"1812-01-01"} -->
+
+**Sicherstellung des Heirathsgutes, der Widerlage und des Witwengehaltes;**
+§1245. Wer das Heirathsgut übergibt, ist berechtiget, bey der Uebergabe; oder wenn in der Folge Gefahr eintritt, von demjenigen, der es empfängt, eine angemessene Sicherstellung zu fordern. Vormünder und Curatoren einer pflegebefohlenen Braut können die Sicherstellung des Heirathsgutes, und eben so der bedungenen Widerlage und des Witwengehaltes ohne Genehmigung des obervormundschaftlichen Gerichtes nicht erlassen.
+
+## § 1246
+<!-- {"label":"§ 1246","id":"NOR12018988","since":"1812-01-01"} -->
+
+**Schenkungen unter Ehegatten und Verlobten;**
+§ 1246. Die Gültigkeit oder Ungültigkeit der Schenkungen zwischen Ehegatten wird nach den für die Schenkungen überhaupt bestehenden Gesetzen beurtheilt.
+
+## § 1247
+<!-- {"label":"§ 1247","id":"NOR12018989","since":"1812-01-01"} -->
+
+§ 1247. Was ein Mann seiner Ehegattinn an Schmuck, Edelsteinen und andern Kostbarkeiten zum Putze gegeben hat, wird im Zweifel nicht für gelehnt; sondern für geschenkt angesehen. Wenn aber ein verlobter Theil dem andern; oder auch ein Dritter dem einen oder andern Theile in Rücksicht auf die künftige Ehe etwas zusichert oder schenket; so kann, wenn die Ehe ohne Verschulden des Geschenkgebers nicht erfolgt, die Schenkung widerrufen werden.
+
+## § 1248
+<!-- {"label":"§ 1248","id":"NOR12018990","since":"1812-01-01"} -->
+
+**Wechselseitige Testamente;**
+§ 1248. Den Ehegatten ist gestattet, in einem und dem nähmlichen Testamente sich gegenseitig, oder auch andere Personen als Erben einzusetzen. Auch ein solches Testament ist widerruflich; es kann aber aus der Widerrufung des einen Theiles auf die Widerrufung des andern Theiles nicht geschlossen werden (§. 583).
+
+## § 1249
+<!-- {"label":"§ 1249","id":"NOR12018991","since":"1812-01-01"} -->
+
+**Erbverträge. Erfordernisse zur Gültigkeit des Erbvertrages.**
+§ 1249. Zwischen Ehegatten kann auch ein Erbvertrag, wodurch der künftige Nachlaß, oder ein Theil desselben versprochen, und das Versprechen angenommen wird, geschlossen werden (§. 602). Zur Gültigkeit eines solchen Vertrages ist jedoch nothwendig, daß er schriftlich mit allen Erfordernissen eines schriftlichen Testamentes errichtet werde.
+
+## § 1250
+<!-- {"label":"§ 1250","id":"NOR12018992","since":"1812-01-01"} -->
+
+§ 1250. Ein pflegebefohlener Ehegatte kann zwar die ihm versprochene, unnachtheilige Verlassenschaft annehmen; aber die Verfügung über seine eigene Verlassenschaft kann, ohne Genehmhaltung des Gerichtes, nur in so fern bestehen, als sie ein gültiges Testament ist.
+
+## § 1251
+<!-- {"label":"§ 1251","id":"NOR12018993","since":"1812-01-01"} -->
+
+**Vorschrift über die eingerückten Bedingungen.**
+§ 1251. Was von Bedingungen bey Verträgen überhaupt gesagt worden ist, muß auch auf Erbverträge zwischen Ehegatten angewendet werden.
+
+## § 1252
+<!-- {"label":"§ 1252","id":"NOR12018994","since":"1812-01-01"} -->
+
+**Wirkung des Erbvertrages.**
+§ 1252. Ein selbst den öffentlichen Büchern einverleibter Erbvertrag hindert den Ehegatten nicht, mit seinem Vermögen, so lange er lebt, nach Belieben zu schalten. Das Recht, welches daraus entsteht, setzt den Tod des Erblassers voraus; es kann von dem Vertragserben, wenn er den Erblasser nicht überlebt, weder auf Andere übertragen, noch der künftigen Erbschaft willen eine Sicherstellung gefordert werden.
+
+## § 1253
+<!-- {"label":"§ 1253","id":"NOR12018995","since":"1812-01-01"} -->
+
+§ 1253. Durch den Erbvertrag kann ein Ehegatte auf das Recht, zu testiren, nicht gänzlich Verzicht thun; Ein reiner Viertheil, worauf weder der jemanden gebührende Pflichttheil, noch eine andere Schuld haften darf, bleibt kraft des Gesetzes zur freyen letzten Anordnung immer vorbehalten. Hat der Erblasser darüber nicht verfügte; so fällt der doch nicht dem Vertragserben, obschon die ganze Verlassenschaft versprochen worden wäre, sondern den gesetzlichen Erben zu.
+
+## § 1254
+<!-- {"label":"§ 1254","id":"NOR12018996","since":"1812-01-01"} -->
+
+**Erlöschung desselben.**
+§ 1254. Der Erbvertrag kann zum Nachtheile des andern Gatten, mit dem er geschlossen worden ist, nicht widerrufen; sondern nur nach Vorschrift der Gesetze entkräftet werden. Den Notherben bleiben ihre Rechte, wie gegen eine andere letzte Anordnung vorbehalten.
+
+## § 1255
+<!-- {"label":"§ 1255","id":"NOR12018997","since":"1812-01-01"} -->
+
+**Fruchtnießung auf den Todesfall (Advitalitäts-Recht)**
+§1255. Wenn ein Ehegatte dem andern die Fruchtnießung seines Vermögens auf den Fall des Ueberlebens ertheilet; so wird er daduch in der freyen Verfügung durch Handlungen unter Lebenden nicht beschränkt; das Recht der Fruchtnießung (§§. 509 - 520) bezieht sich nur auf den Nachlaß des frey vererblichen Vermögens.
+
+## § 1256
+<!-- {"label":"§ 1256","id":"NOR12018998","since":"1812-01-01"} -->
+
+§1256. Wird aber die Fruchtnießung eines unbeweglichen Gutes mit Einwilligung des Verleihers den öffentlichen Büchern einverleibt; so kann dieselbe in Hinsicht dieses Gutes nicht mehr verkürzt werden.
+
+## § 1257
+<!-- {"label":"§ 1257","id":"NOR12018999","since":"1812-01-01"} -->
+
+§1257. In dem Falle, daß der überlebende Theil sich wieder verehelichet, oder die Fruchtnießung einem Andern abtreten will, haben die Kinder des verstorbenen Ehegatten das Recht zu verlangen, daß ihnen dieselbe gegen einen angemessenen jährlichen Betrag überlassen werde.
+
+## § 1258
+<!-- {"label":"§ 1258","id":"NOR12019000","since":"1812-01-01"} -->
+
+§1258. Ein Ehegatte, welcher auf die Fruchtnießung der ganzen Verlassenschaft des andern Ehegatten, oder eines Theiles derselben Anspruch macht, hat kein Recht, den ihm die den Fall der gesetzlichen Erbfolge von dem Gesetze ausgemessenen Antheil zu fordern (§§. 757 - 759).
+
+## § 1259
+<!-- {"label":"§ 1259","id":"NOR12019001","since":"1812-01-01"} -->
+
+**Einkindschaft.**
+§1259. Die Einkindschaft, das ist, ein Vertrag, wodurch Kinder aus verschiedenen Ehen in der Erbfolge einander gleich gehalten werden sollen, hat keine rechtliche Wirkung.
+
+## § 1260
+<!-- {"label":"§ 1260","id":"NOR12019002","since":"1812-01-01"} -->
+
+Absonderung des Vermögens in dem Falle:
+**1) eines Concurses;**
+§1260. Wenn über das Vermögen des Mannes bey seinen Lebzeiten ein Concurs eröffnet wird; so kann die Ehegattin zwar noch nicht die Zurückstellung des Heirathsgutes, und die Herausgabe der Widerlage, sondern nur die Sicherstellung für den Fall der Auflösung der Ehe gegen die Gläubiger verlangen. Sie ist überdieß berechtiget, von Zeit der Concurs-Eröffnung den Genuß des witiblichen Unterhaltes, und wenn keiner bedungen ist, den Genuß des Heirathsgutes anzusprechen. Dieser Anspruch auf den einen, oder den andern Genuß hat aber nicht Statt, wenn bewiesen wird, daß die Ehegattin an dem Verfalle der Vermögensumstände des Mannes Ursache sey.
+
+## § 1261
+<!-- {"label":"§ 1261","id":"NOR12019003","since":"1812-01-01"} -->
+
+§1261. Verfällt die Gattinn mit ihrem Vermögen in den Concurs; so bleiben die Ehe-Pacte unverändert.
+
+## § 1262
+<!-- {"label":"§ 1262","id":"NOR12019004","since":"1812-01-01"} -->
+
+§ 1262. Ist zwischen den Ehegatten eine Gemeinschaft der Güter bedungen; so hört dieselbe durch den Concurs des einen oder des andern Ehegatten auf, und das zwischen ihnen gemeinschaftliche Vermögen wird, wie bey dem Tode, getheilt.
+
+## § 1263
+<!-- {"label":"§ 1263","id":"NOR12019005","since":"1812-01-01"} -->
+
+**2) einer freywilligen;**
+§1263. Wenn Ehegatten übereinkommen, geschieden zu leben, so hängt es auch von ihrem Einverständnisse ab, welches immer zugleich zu treffen ist (§§. 103 - 105), ob sie ihre Ehe-Pacte fortdauern lassen, oder auf welche Art sie dieselben abändern wollen.
+
+## § 1264
+<!-- {"label":"§ 1264","id":"NOR12019006","since":"1812-01-01"} -->
+
+**oder 3) einer gerichtlichen Scheidung;**
+§1264. Ist aber auf die Scheidung durch richterliches Urtheil erkannt worden, und trägt kein Theil, oder jeder Theil Schuld an der Scheidung, so kann ein oder der andere Ehegatte verlangen, daß die Ehe-Pacte für aufgehoben erklärt werden; worüber von dem Gerichte stets ein Vergleich zu versuchen ist (§. 108). Ist ein Theil schuldlos, so steht demselben frey, die Fortsetzung oder Aufhebung der Ehe-Pacte, oder nach Umständen, den angemessenen Unterhalt zu verlangen.
+
+## § 1265
+<!-- {"label":"§ 1265","id":"NOR12019007","since":"1812-01-01"} -->
+
+**4) Nichtigerklärung;**
+§1265. Wird eine Ehe für ungültig erklärt; so zerfallen auch die Ehe-Pacte; das Vermögen kommt, in so fern es vorhanden ist, in den vorigen Stand zurück. Der schuldtragende Theil hat aber dem schuldlosen Theile Entschädigung zu leisten (§. 102).
+
+## § 1266
+<!-- {"label":"§ 1266","id":"NOR12019008","since":"1812-01-01"} -->
+
+**5) Trennung der Ehe.**
+§1266. Wird die Trennung der Ehe (§§. 115 und 133) auf Verlangen beyder Ehegatten, ihrer unüberwindlichen Abneigung wegen, verwilliget; so sind die Ehe-Pacte, so weit darüber kein Vergleich getroffen wird (§. 117), für beyde Theile erloschen. Wird auf die Trennung der Ehe durch Urtheil erkannt, so gebührt dem schuldlosen Ehegatten nicht nur volle Genugthuung, sondern von dem Zeitpuncte der erkannten Trennung alles dasjenige, was ihm in den Ehe-Pacten auf den Fall des Ueberlebens bedungen worden ist. Das Vermögen, worüber eine Gütergemeinschaft bestanden hat, wird wie bey dem Tode getheilt, und das Recht aus einem Erbvertrage bleibt dem Schuldlosen auf den Todesfall vorbehalten. Die gesetzliche Erbfolge (§§. 757 - 759) kann ein getrennter, obgleich schuldloser Ehegatte nicht ansprechen.
+
+## § 1267
+<!-- {"label":"§ 1267","id":"NOR12019009","since":"1812-01-01"} -->
+
+**Neun u. zwanzigstes Hauptstück.**
+**Von den Glücksverträgen.**
+**Glücksverträge.**
+§ 1267. Ein Vertrag, wodurch die Hoffnung eines noch ungewissen Vortheiles versprochen und angenommen wird, ist ein Glücksvertrag. Er gehört, je nachdem etwas dagegen versprochen wird oder nicht, zu den entgeltlichen oder unentgeldlichen Verträgen.
+
+## § 1268
+<!-- {"label":"§ 1268","id":"NOR12019010","since":"1812-01-01"} -->
+
+§ 1268. Bey Glücksverträgen findet das Rechtmittel wegen Verkürzung über die Hälfte des Werthes nicht Statt.
+
+## § 1269
+<!-- {"label":"§ 1269","id":"NOR12019011","since":"1812-01-01"} -->
+
+**Arten der Glücksverträge;**
+§ 1269. Glücksverträge sind: die Wette; das Spiel und das Los; alle über gehoffte Rechte, oder über künftige noch unbestimmte Sachen errichtete Kauf- und andere Verträge; ferner, die Leibrenten; die gesellschaftlichen Versorgungsanstalten; endlich die Versicherungs- und Bodmereyverträge.
+
+## § 1270
+<!-- {"label":"§ 1270","id":"NOR12019012","since":"1812-01-01"} -->
+
+**1) die Wette;**
+§ 1270. Wenn über ein beyden Theilen noch unbekanntes Ereigniß ein bestimmter Preis zwischen ihnen für denjenigen, dessen Behauptung der Erfolg entspricht, verabredet wird: so entsteht eine Wette. Hatte der gewinnende Theil von dem Ausgange Gewißheit, und verheimlichte er sie dem andern Theile; so macht er sich einer Arglist schuldig, und die Wette ist ungültig; der verlierende Theil aber, dem der Ausgang vorher bekannt war, ist als ein Geschenkgeber anzusehen.
+
+## § 1271
+<!-- {"label":"§ 1271","id":"NOR12019013","since":"1812-01-01"} -->
+
+§ 1271. Redliche und sonst erlaubte Wetten sind in so weit verbindlich, als der bedungene Preis nicht bloß versprochen; sondern wirklich entrichtet, oder hinterlegt worden ist. Gerichtlich kann der Preis nicht gefordert werden.
+
+## § 1272
+<!-- {"label":"§ 1272","id":"NOR12019014","since":"1812-01-01"} -->
+
+**2) das Spiel;**
+§ 1272. Jedes Spiel ist eine Art von Wette. Die für Wetten festgesetzten Rechte gelten auch für Spiele. Welche Spiele überhaupt, oder für besondere Classen verbothen; wie Personen, die verbothene Spiele treiben, und diejenigen, die ihnen dazu Unterschleif geben, zu bestrafen sind, bestimmen die politischen Gesetze.
+
+## § 1273
+<!-- {"label":"§ 1273","id":"NOR12019015","since":"1812-01-01"} -->
+
+**3) Los;**
+§ 1273. Ein zwischen Privat-Personen auf eine Wette oder auf ein Spiel abzielendes Los wird nach den für Wetten und Spiele festgesetzten Vorschriften beurtheilet. Soll aber eine Theilung, eine Wahl, oder eine Streitigkeit durch das Los entschieden werden; so treten dabey die Rechte der übrigen Verträge ein.
+
+## § 1274
+<!-- {"label":"§ 1274","id":"NOR12019016","since":"1812-01-01"} -->
+
+§ 1274. Staats-Lotterien sind nicht nach der Eigenschaft der Wette und des Spieles; sondern nach den jedes Mahl darüber kundgemachten Plänen, zu beurtheilen.
+
+## § 1275
+<!-- {"label":"§ 1275","id":"NOR12019017","since":"1812-01-01"} -->
+
+**4) Hoffnungskauf.**
+§ 1275. Wer für ein bestimmtes Maß von einem künftigen Erträgnisse einen verhältnißmäßigen Preis verspricht, schließt einen ordentlichen Kaufvertrag.
+
+## § 1276
+<!-- {"label":"§ 1276","id":"NOR12019018","since":"1812-01-01"} -->
+
+§ 1276. Wer die künftigen Nutzungen einer Sache in Pausch und Bogen; oder wer die Hoffnung derselben in einem bestimmten Preise kauft, errichtet einen Glücksvertrag; er trägt die Gefahr der ganz vereitelten Erwartung; es gebühren ihm aber auch alle ordentliche erzielte Nutzungen.
+
+## § 1277
+<!-- {"label":"§ 1277","id":"NOR12019019","since":"1812-01-01"} -->
+
+**insbesondere eines Kuxes;**
+§ 1277. Der Antheil an einem Bergwerke heißt Kux. Der Kauf eines Kuxes gehört zu den gewagten Verträgen. Der Verkäufer haftet nur für die Richtigkeit des Kuxes, und der Käufer hat sich nach den Gesetzen über den Bergbau zu benehmen.
+
+## § 1279
+<!-- {"label":"§ 1279","id":"NOR12019021","since":"1812-01-01"} -->
+
+§ 1279. Auf Sachen, die dem Verkäufer nicht als Erben; sondern aus einem andern Grunde, z. B. als Vorausvermächtniß, als Fideicommiß, als Substitution, als Schuldforderung aus der Verlassenschaft gebühren, und ihm auch ohne Erbrecht gebührt hätten, hat der Erbschaftskäufer keinen Anspruch. Dagegen erhält er alles, was der Erbschaft selbst zuwächst, es sey durch den Abgang eines Legatars, oder eines Miterben, oder auf was immer für eine andere Art, in so weit der Verkäufer darauf Anspruch gehabt hätte.
+
+## § 1280
+<!-- {"label":"§ 1280","id":"NOR12019022","since":"1812-01-01"} -->
+
+§ 1280. Alles, was der Erbe aus dem Erbrechte erhält, wie z. B. die bezogenen Früchte und Forderungen, wird mit zur Masse gerechnet; alles hingegen, was er aus dem Seinigen auf die Antretung der Erbschaft, oder auf die Verlassenschaft verwendet hat, wird von der Masse abgezogen. Dahin gehören die bezahlten Schulden; die schon abgeführten Vermächtnisse, Abgaben und Gerichtsgebühren; und wenn es nicht ausdrücklich anders verabredet worden ist, auch die Begräbnißkosten.
+
+## § 1281
+<!-- {"label":"§ 1281","id":"NOR12019023","since":"1812-01-01"} -->
+
+§ 1281. In so weit der Verkäufer die Verlassenschaft vor der Uebergabe verwaltet hat, haftet er dem Käufer dafür, wie ein anderer Geschäftsträger.
+
+## § 1282
+<!-- {"label":"§ 1282","id":"NOR12019024","since":"1812-01-01"} -->
+
+§ 1282. Die Erbschaftsgläubiger und Vermächtnißnehmer aber können sich ihrer Befriedigung wegen sowohl an den Käufer der Erbschaft, als an den Erben selbst halten. Ihre Rechte, so wie jene der Erbschaftsschuldner werden durch den Verkauf der Erbschaft nicht geändert, und die Erbschaftsantretung des Einen gilt auch für den Andern.
+
+## § 1283
+<!-- {"label":"§ 1283","id":"NOR12019025","since":"1812-01-01"} -->
+
+§ 1283. Hat man bey dem Verkaufe der Erbschaft ein Inventarium zum Grunde gelegt; so haftet der Verkäufer für dasselbe. Ist der Kauf ohne ein solches Verzeichniß geschehen; so haftet er für die Richtigkeit seines Erbrechtes, wie er es angegeben hat, und für allen dem Käufer durch sein Verschulden zugefügten Schaden.
+
+## § 1284
+<!-- {"label":"§ 1284","id":"NOR12019026","since":"1812-01-01"} -->
+
+**5) Leibrente;**
+§ 1284. Wird jemanden für Geld, oder gegen eine für Geld geschätzte Sache auf die Lebensdauer einer gewissen Person eine bestimmte jährliche Entrichtung versprochen; so ist es ein Leibrentenvertrag.
+
+## § 1285
+<!-- {"label":"§ 1285","id":"NOR12019027","since":"1812-01-01"} -->
+
+§ 1285. Die Dauer der Leibrente kann von dem Leben des einen oder andern Theiles, oder auch eines Dritten abhängen. Sie wird im Zweifel vierteljährig vorhinein entrichtet; und nimmt in allen Fällen mit dem Leben desjenigen, auf dessen Kopf sie beruht, ihr Ende.
+
+## § 1286
+<!-- {"label":"§ 1286","id":"NOR12019028","since":"1812-01-01"} -->
+
+§ 1286. Weder die Gläubiger, noch die Kinder desjenigen, welcher sich eine Leibrente bedingt, sind berechtiget, den Vertrag umzustoßen. Doch steht den Erstern frey, ihre Befriedigung aus den Leibrenten zu suchen; den Letztern aber, die Hinterlegung eines entbehrlichen Theiles der Rente zu fordern, um sich den ihnen nach dem Gesetze gebührenden Unterhalt darauf versichern zu lassen.
+
+## § 1287
+<!-- {"label":"§ 1287","id":"NOR12019029","since":"1812-01-01"} -->
+
+**6) gesellschaftliche Versorgungsanstalten;**
+§ 1287. Der Vertrag, wodurch vermittelst einer Einlage ein gemeinschaftlicher Versorgungsfond für die Mitglieder, ihre Gattinnen oder Waisen errichtet wird, ist aus der Natur und dem Zwecke einer solchen Anstalt, und den darüber festgesetzten Bedingungen, zu beurtheilen.
+
+## § 1288
+<!-- {"label":"§ 1288","id":"NOR12019030","since":"1812-01-01"} -->
+
+**7) Versicherungsvertrag;**
+§ 1288. Wenn jemand die Gefahr des Schadens, welcher einen Andern ohne dessen Verschulden treffen könnte, auf sich nimmt, und ihm gegen einen gewissen Preis den bedungenen Ersatz zu leisten verspricht; so entsteht der Versicherungsvertrag. Der Versicherer haftet dabey für den zufälligen Schaden, und der Versicherte für den versprochenen Preis.
+
+## § 1289
+<!-- {"label":"§ 1289","id":"NOR12019031","since":"1812-01-01"} -->
+
+§ 1289. Der gewöhnliche Gegenstand dieses Vertrages sind Waaren, die zu Wasser oder zu Lande verführt werden. Es können aber auch andere Sachen, z. B. Häuser und Grundstücke gegen Feuer- Wasser- und andere Gefahren versichert werden.
+
+## § 1290
+<!-- {"label":"§ 1290","id":"NOR12019032","since":"1812-01-01"} -->
+
+§ 1290. Ereignet sich der zufällige Schade, wofür die Entschädigung versichert worden ist; so muß der Versicherte, wenn kein unüberwindliches Hinderniß dazwischen kommt, oder nichts anderes verabredet worden ist, dem Versicherer, wenn sie sich im nähmlichen Orte befinden, binnen drey Tagen, sonst aber in derjenigen Zeitfrist davon Nachricht geben, welche zur Bekanntmachung der Annahme eines von einem Abwesenden gemachten Versprechens bestimmt worden ist (§. 862). Unterläßt er die Anzeige; kann er den Unfall nicht erweisen; oder kann der Versicherer beweisen, daß der Schade aus Verschulden des Versicherten entstanden ist; so hat dieser auch keinen Anspruch auf die versicherte Summe.
+
+## § 1291
+<!-- {"label":"§ 1291","id":"NOR12019033","since":"1812-01-01"} -->
+
+§ 1291. Wenn der Untergang der Sache dem Versicherten; oder der gefahrlose Zustand derselben dem Versicherer zur Zeit des geschlossenen Vertrages schon bekannt war; so ist der Vertrag ungültig.
+
+## § 1292
+<!-- {"label":"§ 1292","id":"NOR12019034","since":"1812-01-01"} -->
+
+**8) Bodmerey- und See-Assecuranzen.**
+§ 1292. Die Bestimmungen in Rücksicht der Versicherungen zur See; so wie die Vorschriften über den Bodmerey-Vertrag sind ein Gegenstand der Seegesetze.
+
+## § 1293
+<!-- {"label":"§ 1293","id":"NOR12019035","since":"1812-01-01"} -->
+
+**Dreyßigstes Hauptstück.**
+**Von dem Rechte des Schadensersatzes und der Genugthuung.**
+**Schade.**
+§ 1293. Schade heißt jeder Nachtheil, welcher jemanden an Vermögen, Rechten oder seiner Person zugefüget worden ist. Davon unterscheidet sich der Entgang des Gewinnes, den jemand nach dem gewöhnlichen Laufe der Dinge zu erwarten hat.
+
+## § 1294
+<!-- {"label":"§ 1294","id":"NOR12019036","since":"1812-01-01"} -->
+
+**Quellen der Beschädigung.**
+§ 1294. Der Schade entspringt entweder aus einer widerrechtlichen Handlung, oder Unterlassung eines Anderen; oder aus einem Zufalle. Die widerrechtliche Beschädigung wird entweder willkührlich, oder unwillkührlich zugefügt. Die willkührliche Beschädigung aber gründet sich theils in einer bösen Absicht, wenn der Schade mit Wissen und Willen; theils in einem Versehen, wenn er aus schuldbarer Unwissenheit, oder aus Mangel der gehörigen Aufmerksamkeit, oder des gehörigen Fleißes verursachet worden ist. Beydes wird ein Verschulden genannt.
+
+## § 1296
+<!-- {"label":"§ 1296","id":"NOR12019038","since":"1812-01-01"} -->
+
+§ 1296. Im Zweifel gilt die Vermuthung, daß ein Schade ohne Verschulden eines Anderen entstanden sey.
+
+## § 1297
+<!-- {"label":"§ 1297","id":"NOR12019039","since":"1812-01-01"} -->
+
+§ 1297. Es wird aber auch vermuthet, daß jeder welcher den Verstandesgebrauch besitzt, eines solchen Grades des Fleißes und der Aufmerksamkeit fähig sey, welcher bey gewöhnlichen Fähigkeiten angewendet werden kann. Wer bey Handlungen, woraus eine Verkürzung der Rechte eines Anderen entsteht, diesen Grad des Fleißes oder der Aufmerksamkeit unterläßt, macht sich eines Versehens schuldig.
+
+## § 1298
+<!-- {"label":"§ 1298","id":"NOR12019040","since":"1812-01-01"} -->
+
+§1298. Wer vorgibt, daß er an der Erfüllung seiner vertragsmäßigen oder gesetzlichen Verbindlichkeit ohne sein Verschulden verhindert worden sey, dem liegt der Beweis ob.
+
+## § 1299
+<!-- {"label":"§ 1299","id":"NOR12019041","since":"1812-01-01"} -->
+
+**insbesondere: a) der Sachverständigen;**
+§ 1299. Wer sich zu einem Amte, zu einer Kunst, zu einem Gewerbe oder Handwerke öffentlich bekennet; oder wer ohne Noth freywillig ein Geschäft übernimmt, dessen Ausführung eigene Kunstkenntnisse, oder einen nicht gewöhnlichen Fleiß erfordert, gibt dadurch zu erkennen, daß er sich den nothwendigen Fleiß und die erforderlichen, nicht gewöhnlichen Kenntnisse zutraue; er muß daher den Mangel derselben vertreten. Hat aber derjenige, welcher ihm das Geschäft überließ, die Unerfahrenheit desselben gewußt; oder, bey gewöhnlicher Aufmerksamkeit wissen können; so fällt zugleich dem Letzteren ein Versehen zur Last.
+
+## § 1300
+<!-- {"label":"§ 1300","id":"NOR12019042","since":"1812-01-01"} -->
+
+§ 1300. Ein Sachverständiger ist auch dann verantwortlich, wenn er gegen Belohnung in Angelegenheiten seiner Kunst oder Wissenschaft aus Versehen einen nachtheiligen Rath ertheilet. Außer diesem Falle haftet ein Rathgeber nur für den Schaden, welchen er wissentlich durch Ertheilung des Rathes dem Anderen verursachet hat.
+
+## § 1301
+<!-- {"label":"§ 1301","id":"NOR12019043","since":"1812-01-01"} -->
+
+**oder b) mehrere Theilnehmer;**
+§ 1301. Für einen widerrechtlich zugefügten Schaden können mehrere Personen verantwortlich werden, indem sie gemeinschaftlich, unmittelbarer oder mittelbarer Weise, durch Verleiten, Drohen, Befehlen, Helfen, Verhehlen u. dgl.; oder, auch nur durch Unterlassung der besonderen Verbindlichkeit, das Uebel zu verhindern, dazu beygetragen haben.
+
+## § 1302
+<!-- {"label":"§ 1302","id":"NOR12019271","since":"1812-01-01"} -->
+
+§ 1302. In einem solchen Falle verantwortet, wenn die Beschädigung in einem Versehen gegründet ist, und die Antheile sich bestimmen lassen, jeder nur den durch sein Versehen verursachten Schaden. Wenn aber der Schade vorsätzlich zugefügt worden ist; oder, wenn die Antheile der Einzelnen an der Beschädigung sich nicht bestimmen lassen, so haften Alle für Einen, und Einer für Alle; doch bleibt demjenigen, welcher den Schaden ersetzt hat, der Rückersatz gegen die Uebrigen vorbehalten.
+
+## § 1303
+<!-- {"label":"§ 1303","id":"NOR12019044","since":"1812-01-01"} -->
+
+§ 1303. In wie weit mehrere Mitschuldner bloß aus der unterlassenen Erfüllung ihrer Verbindlichkeit zu haften haben, ist aus der Beschaffenheit des Vertrages zu beurtheilen.
+
+## § 1304
+<!-- {"label":"§ 1304","id":"NOR12019045","since":"1812-01-01"} -->
+
+§ 1304. Wenn bey einer Beschädigung zugleich ein Verschulden von Seite des Beschädigten eintritt; so trägt er mit dem Beschädiger den Schaden verhältnißmäßig; und, wenn sich das Verhältniß nicht bestimmen läßt, zu gleichen Theilen.
+
+## § 1306
+<!-- {"label":"§ 1306","id":"NOR12019047","since":"1812-01-01"} -->
+
+**3. aus einer schuldlosen oder unwillkührlichen Handlung;**
+§ 1306. Den Schaden, welchen jemand ohne Verschulden oder durch eine unwillkührliche Handlung verursachet hat, ist er in der Regel zu ersetzen nicht schuldig.
+
+## § 1309
+<!-- {"label":"§ 1309","id":"NOR12019051","since":"1812-01-01"} -->
+
+§ 1309. Außer diesem Falle gebührt ihm der Ersatz von denjenigen Personen, denen der Schade wegen Vernachlässigung der ihnen über solche Personen anvertrauten Obsorge beygemessen werden kann.
+
+## § 1310
+<!-- {"label":"§ 1310","id":"NOR12019052","since":"1812-01-01"} -->
+
+§ 1310. Kann der Beschädigte auf solche Art den Ersatz nicht erhalten, so soll der Richter mit Erwägung des Umstandes, ob dem Beschädiger, ungeachtet er gewöhnlich seines Verstandes nicht mächtig ist, in dem bestimmten Falle nicht dennoch ein Verschulden zur Last liege; oder, ob der Beschädigte aus Schonung des Beschädigers die Vertheidigung unterlassen habe; oder endlich, mit Rücksicht auf das Vermögen des Beschädigers und des Beschädigten, auf den ganzen Ersatz, oder doch einen billigen Theil desselben erkennen.
+
+## § 1311
+<!-- {"label":"§ 1311","id":"NOR12019053","since":"1812-01-01"} -->
+
+**4. durch Zufall;**
+§ 1311. Der bloße Zufall trifft denjenigen, in dessen Vermögen oder Person er sich ereignet. Hat aber jemand den Zufall durch ein Verschulden veranlaßt; hat er ein Gesetz, das den zufälligen Beschädigungen vorzubeugen sucht, übertreten; oder sich ohne Noth in fremde Geschäfte gemengt, so haftet er für allen Nachtheil, welcher außer dem nicht erfolgt wäre.
+
+## § 1312
+<!-- {"label":"§ 1312","id":"NOR12019054","since":"1812-01-01"} -->
+
+§ 1312. Wer in einem Nothfalle jemanden einen Dienst geleistet hat, dem wird der Schade, welchen er nicht verhüthet hat, nicht zugerechnet; es wäre denn, daß er einen Anderen, der noch mehr geleistet haben würde, durch seine Schuld daran verhindert hätte. Aber auch in diesem Falle kann er den sicher verschafften Nutzen gegen den verursachten Schaden in Rechnung bringen.
+
+## § 1313
+<!-- {"label":"§ 1313","id":"NOR12019055","since":"1812-01-01"} -->
+
+**5) durch fremde Handlungen;**
+§ 1313. Für fremde, widerrechtliche Handlungen, woran jemand keinen Theil genommen hat, ist er in der Regel auch nicht verantwortlich. Selbst in den Fällen, wo die Gesetze das Gegentheil anordnen, bleibt ihm der Rückersatz gegen den Schuldtragenden vorbehalten.
+
+## § 1317
+<!-- {"label":"§ 1317","id":"NOR12019060","since":"1812-01-01"} -->
+
+§ 1317. In wie fern bey öffentlichen Versendungsanstalten für den Schaden eine Haftung übernommen werde, bestimmen die besonderen Vorschriften.
+
+## § 1318
+<!-- {"label":"§ 1318","id":"NOR12019061","since":"1812-01-01"} -->
+
+§ 1318. Wird jemand durch das Herabfallen einer gefährlich aufgehängten oder gestellten Sache, oder durch Herauswerfen oder Herausgießen aus einer Wohnung beschädiget; so haftet derjenige, aus dessen Wohnung geworfen oder gegossen worden, oder die Sache herabgefallen ist, für den Schaden.
+
+## § 1321
+<!-- {"label":"§ 1321","id":"NOR12019065","since":"1812-01-01"} -->
+
+§ 1321. Wer auf seinem Grund und Boden fremdes Vieh antrifft, ist deßwegen noch nicht berechtiget, es zu töten. Er kann es durch anpassende Gewalt verjagen, oder wenn er dadurch Schaden gelitten hat, das Recht der Privat-Pfändung über so viele Stücke Viehes ausüben, als zu seiner Entschädigung hinreichet. Doch muß er binnen acht Tagen sich mit dem Eigenthümer abfinden, oder seine Klage vor den Richter bringen; widrigen Falls aber das gepfändete Vieh zurückstellen.
+
+## § 1322
+<!-- {"label":"§ 1322","id":"NOR12019066","since":"1812-01-01"} -->
+
+§ 1322. Das gepfändete Vieh muß auch zurückgestellet werden, wenn der Eigenthümer eine andere angemessene Sicherheit leistet.
+
+## § 1323
+<!-- {"label":"§ 1323","id":"NOR12019067","since":"1812-01-01"} -->
+
+**Arten des Schadenersatzes.**
+§ 1323. Um den Ersatz eines verursachten Schadens zu leisten, muß Alles in den vorigen Stand zurückversetzt, oder, wenn dieses nicht thunlich ist, der Schätzungswerth vergütet werden. Betrifft der Ersatz nur den erlittenen Schaden, so wird er eigentlich eine Schadloshaltung; wofern er sich aber auch auf den entgangenen Gewinn und die Tilgung der verursachten Beleidigung erstreckt, volle Genugthuung genannt.
+
+## § 1324
+<!-- {"label":"§ 1324","id":"NOR12019068","since":"1812-01-01"} -->
+
+§ 1324. In dem Falle eines aus böser Absicht oder aus einer auffallenden Sorglosigkeit verursachten Schadens ist der Beschädigte volle Genugthung (Anm.: richtig: Genugthuung); in den übrigen Fällen aber nur die eigentliche Schadloshaltung zu fordern berechtiget. Hiernach ist in den Fällen, wo im Gesetze der allgemeine Ausdruck: Ersatz, vorkommt, zu beurtheilen, welche Art des Ersatzes zu leisten sey.
+
+## § 1325
+<!-- {"label":"§ 1325","id":"NOR12019069","since":"1812-01-01"} -->
+
+**Insbesondere**
+**1) bey Verletzungen an dem Körper;**
+§ 1325. Wer jemanden an seinem Körper verletzet, bestreitet die Heilungskosten des Verletzten; ersetzet ihm den entgangenen, oder wenn der Beschädigte zum Erwerb unfähig wird, auch den künftig entgehenden Verdienst und bezahlt ihm auf Verlangen überdieß ein den erhobenen Umständen angemessenes Schmerzengeld.
+
+## § 1326
+<!-- {"label":"§ 1326","id":"NOR12019070","since":"1812-01-01"} -->
+
+§ 1326. Ist die verletzte Person durch die Mißhandlung verunstaltet worden; so muß, zumahl wenn sie weiblichen Geschlechtes ist, in so fern auf diesen Umstand Rücksicht genommen werden, als ihr besseres Fortkommen dadurch verhindert werden kann.
+
+## § 1331
+<!-- {"label":"§ 1331","id":"NOR12019075","since":"1812-01-01"} -->
+
+**4) an dem Vermögen.**
+§ 1331. Wird jemand an seinem Vermögen vorsätzlich oder durch auffallende Sorglosigkeit eines Anderen beschädiget; so ist er auch den entgangenen Gewinn, und, wen der Schade vermittelst einer durch ein Strafgesetz verbothenen Handlung oder aus Muthwillen und Schadenfreude verursachet worden ist, den Werth der besonderen Vorliebe zu fordern berechtiget.
+
+## § 1332
+<!-- {"label":"§ 1332","id":"NOR12019076","since":"1812-01-01"} -->
+
+§ 1332. Der Schade, welcher aus einem minderen Grade des Versehens oder der Nachlässigkeit verursachet worden ist, wird nach dem gemeinen Werthe, den die Sache zur Zeit der Beschädigung hatte, ersetzet.
+
+## § 1333
+<!-- {"label":"§ 1333","id":"NOR12019078","since":"1812-01-01"} -->
+
+Insonderheit durch Verzögerung der Zahlung.
+**Verzögerungszinse.**
+§1333. Der Schade, welchen der Schuldner seinem Gläubiger durch Verzögerung der bedungenen Zahlung des schuldigen Capitals zugefügt hat, wird durch die von dem Gesetze bestimmten Zinsen vergütet (§. 995).
+
+## § 1334
+<!-- {"label":"§ 1334","id":"NOR12019079","since":"1812-01-01"} -->
+
+§1334. Eine Verzögerung fällt einem Schuldner überhaupt zur Last, wenn er den durch Gesetz oder Vertrag bestimmten Zahlungstag nicht zuhält; oder wenn er in dem Falle, daß die Zahlungszeit nicht bestimmt ist, nach dem Tage der geschehenen gerichtlichen oder außergerichtlichen Einmahnung sich nicht mit dem Gläubiger abgefunden hat.
+
+## § 1335
+<!-- {"label":"§ 1335","id":"NOR12019080","since":"1812-01-01"} -->
+
+§1335. Hat der Gläubiger ohne gerichtliche Einmahnung die Zinsen bis auf den Betrag der Hauptschuld steigen lassen; so erlischt das Recht, von dem Capitale weitere Zinsen zu fordern. Von dem Tage der erhobenen Klage können jedoch neuerdings Zinsen verlangt werden.
+
+## § 1337
+<!-- {"label":"§ 1337","id":"NOR12019082","since":"1812-01-01"} -->
+
+**Verbindlichkeit der Erben des Beschädigers.**
+§ 1337. Die Verbindlichkeit zum Ersatze des Schadens und des entgangenen Gewinnes, oder zur Entrichtung des bedungenen Vergütungsbetrages haftet auf dem Vermögen, und geht auf die Erben über.
+
+## § 1338
+<!-- {"label":"§ 1338","id":"NOR12019083","since":"1812-01-01"} -->
+
+**Rechtsmittel der Entschädigung.**
+§ 1338. Das Recht zum Schadenersatze muß in der Regel, wie jedes andere Privat-Recht, bey dem ordentlichen Richter angebracht werden. Hat der Beschädiger zugleich ein Strafgesetz übertreten; so trifft ihn auch die verhängte Strafe. Die Verhandlung über den Schadensersatz aber gehöret auch in diesem Falle, in sofern sie nicht durch die Strafgesetze dem Strafgerichte oder der politischen Behörde aufgetragen ist, zu dem Civil-Gerichte.
+
+## § 1340
+<!-- {"label":"§ 1340","id":"NOR12019085","since":"1812-01-01"} -->
+
+§ 1340. Diese Behörden haben in dem Falle, daß sich die Entschädigung unmittelbar bestimmen läßt, sogleich darüber nach den in diesem Hauptstücke ertheilten Vorschriften zu erkennen. Wenn aber der Ersatz des Schadens nicht unmittelbar bestimmt werden kann, ist in dem Erkenntnisse überhaupt auszudrücken, daß dem Beschädigtem die Entschädigung im Wege Rechtens zu suchen vorbehalten bleibe. Dieser Weg ist auch in Criminal-Fällen dem Beschädigten, und in anderen Fällen beyden Theilen dann vorbehalten, wenn sie mit der von der Strafbehörde erfolgten Bestimmung des Ersatzes sich nicht befriedigen wollten.
+
+## § 1341
+<!-- {"label":"§ 1341","id":"NOR12019086","since":"1812-01-01"} -->
+
+§ 1341. Gegen das Verschulden eines Richters beschwert man sich bey der höheren Behörde. Diese untersuchet und beurtheilet die Beschwerde von Amts wegen.
+
+## § 1342
+<!-- {"label":"§ 1342","id":"NOR12019087","since":"1812-01-01"} -->
+
+**Dritter Theil**
+**des**
+**bürgerlichen Gesetzbuches.**
+**Von den gemeinschaftlichen Bestimmungen der Personen- und Sachenrechte.**
+**Erstes Hauptstück.**
+**Von Befestigung der Rechte und Verbindlichkeiten.**
+**Gemeinschaftliche Bestimmungen der Rechte.**
+§ 1342. Sowohl Personenrechte als Sachenrechte, und daraus entspringende Verbindlichkeiten können gleichförmig befestiget, umgeändert und aufgehoben werden.
+
+## § 1343
+<!-- {"label":"§ 1343","id":"NOR12019088","since":"1812-01-01"} -->
+
+**Arten der Befestigung eines Rechtes:**
+§ 1343. Die rechtlichen Arten der Sicherstellung einer Verbindlichkeit und der Befestigung eines Rechtes, durch welche dem Berechtigten ein neues Recht eingeräumet wird, sind: die Verpflichtung eines Dritten für den Schuldner, und die Verpfändung.
+
+## § 1344
+<!-- {"label":"§ 1344","id":"NOR12019089","since":"1812-01-01"} -->
+
+**I) durch Verpflichtung eines Dritten.**
+§ 1344. Ein Dritter kann sich dem Gläubiger für den Schuldner auf dreyerley Art verpflichten: ein Mahl, wenn er mit Einwilligung des Gläubigers die Schuld als Alleinzahler übernimmt; dann, wenn er der Verbindlichkeit als Mitschuldner beytritt; endlich, wenn er sich für die Befriedigung des Gläubigers auf den Fall verbindet, daß der erste Schuldner die Verbindlichkeit nicht erfülle.
+
+## § 1345
+<!-- {"label":"§ 1345","id":"NOR12019090","since":"1812-01-01"} -->
+
+§ 1345. Wenn jemand mit Einwilligung des Gläubigers die ganze Schuld eines Andern übernimmt; so geschieht keine Befestigung, sondern eine Umänderung der Verbindlichkeit, wovon in dem folgenden Hauptstücke gehandelt wird.
+
+## § 1347
+<!-- {"label":"§ 1347","id":"NOR12019092","since":"1812-01-01"} -->
+
+**b) Als Mitschuldner;**
+§ 1347. Wenn jemand, ohne die den Bürgen zu Statten kommende Bedingung, einer Verbindlichkeit als Mitschuldner beytritt; so entsteht eine Gemeinschaft mehrerer Mitschuldner; deren rechtliche Folgen nach den in dem Hauptstücke von Verträgen überhaupt gegebenen Vorschriften zu beurtheilen sind (§§. 888 – 896).
+
+## § 1348
+<!-- {"label":"§ 1348","id":"NOR12019093","since":"1812-01-01"} -->
+
+**Entschädigungsbürge.**
+§ 1348. Wer dem Bürgen auf den Fall, daß derselbe durch seine Bürgschaft zu Schaden kommen sollte, Entschädigung zusagt, heißt Entschädigungsbürge.
+
+## § 1349
+<!-- {"label":"§ 1349","id":"NOR12019094","since":"1812-01-01"} -->
+
+**Wer sich verbürgen könne.**
+§ 1349. Fremde Verbindlichkeiten kann ohne Unterschied des Geschlechtes jedermann auf sich nehmen, dem die freye Verwaltung seines Vermögens zusteht.
+
+## § 1350
+<!-- {"label":"§ 1350","id":"NOR12019095","since":"1812-01-01"} -->
+
+**Für welche Verbindlichkeiten.**
+§ 1350. Eine Bürgschaft kann nicht nur über Summen und Sachen, sondern auch über erlaubte Handlungen und Unterlassungen in Beziehung auf den Vortheil oder Nachtheil, welcher aus denselben für den Sichergestellten entstehen kann, geleistet werden.
+
+## § 1351
+<!-- {"label":"§ 1351","id":"NOR12019096","since":"1812-01-01"} -->
+
+§ 1351. Verbindlichkeiten, welche nie zu Recht bestanden haben, oder schon aufgehoben sind, können weder übernommen, noch bekräftiget werden.
+
+## § 1352
+<!-- {"label":"§ 1352","id":"NOR12019097","since":"1812-01-01"} -->
+
+§ 1352. Wer sich für eine Person verbürgt, die sich vermöge ihrer persönlichen Eigenschaft nicht verbinden kann, ist, obschon ihm diese Eigenschaft unbekannt war, gleich einem ungetheilten Mitschuldner verpflichtet (§. 896).
+
+## § 1353
+<!-- {"label":"§ 1353","id":"NOR12019098","since":"1812-01-01"} -->
+
+**Umfang der Bürgschaft**
+§ 1353. Die Bürgschaft kann nicht weiter ausgedehnt werden, als sich der Bürge ausdrücklich erkläret hat. Wer sich für ein zinsbares Capital verbürget, haftet nur für jene rückständigen Zinsen, welche der Gläubiger noch nicht einzutreiben berechtiget war.
+
+## § 1354
+<!-- {"label":"§ 1354","id":"NOR12019099","since":"1812-01-01"} -->
+
+§ 1354. Von der Einwendung, wodurch ein Schuldner nach Vorschrift der Gesetze die Beybehaltung eines Theiles seines Vermögens zu seinem Unterhalte zu fordern berechtiget ist, kann der Bürge nicht Gebrauch machen.
+
+## § 1355
+<!-- {"label":"§ 1355","id":"NOR12019100","since":"1812-01-01"} -->
+
+**Wirkung.**
+§ 1355. Der Bürge kann in der Regel erst dann belanget werden, wenn der Hauptschuldner auf des Gläubigers gerichtliche oder außergerichtliche Einmahnung seine Verbindlichkeit nicht erfüllet hat.
+
+## § 1356
+<!-- {"label":"§ 1356","id":"NOR12019101","since":"1812-01-01"} -->
+
+§1356. Der Bürge kann aber, selbst wenn er sich ausdrücklich nur für den Fall verbürget hat, daß der Hauptschuldner zu zahlen unvermögend sey, zuerst belanget werden, wenn der Hauptschuldner in Concurs verfallen, oder wenn er zur Zeit, als die Zahlung geleistet werden sollte, unbekannten Aufenthaltes, und der Gläubiger keiner Nachlässigkeit zu beschuldigen ist.
+
+## § 1357
+<!-- {"label":"§ 1357","id":"NOR12019102","since":"1812-01-01"} -->
+
+§ 1357. Wer sich als Bürge und Zahler verpflichtet hat, haftet als ungetheilter Mitschuldner für die ganze Schuld; es hängt von der Willkühr des Gläubigers ab, ob er zuerst den Hauptschuldner, oder den Bürgen oder beyde zugleich belangen wolle (§. 891).
+
+## § 1359
+<!-- {"label":"§ 1359","id":"NOR12019104","since":"1812-01-01"} -->
+
+§ 1359. Haben für den nähmlichen ganzen Betrag mehrere Personen Bürgschaft geleistet; so haftet jede für den ganzen Betrag. Hat aber Eine von ihnen die ganze Schuld abgetragen; so gebührt ihr gleich dem Mitschuldner (§. 896) das Recht des Rückersatzes gegen die übrigen.
+
+## § 1360
+<!-- {"label":"§ 1360","id":"NOR12019105","since":"1812-01-01"} -->
+
+§ 1360. Wenn dem Gläubiger vor, oder bey Leistung der Bürgschaft noch außer derselben von dem Hauptschuldner, oder einem Dritten ein Pfand gegeben wird; so steht ihm zwar noch immer frey, den Bürgen der Ordnung nach (§. 1355) zu belangen; aber er ist nicht befugt, zu dessen Nachtheil sich des Pfandes zu begeben.
+
+## § 1361
+<!-- {"label":"§ 1361","id":"NOR12019106","since":"1812-01-01"} -->
+
+§ 1361. Hat der Bürge oder Zahler den Gläubiger befriediget, ohne sich mit dem Hauptschuldner einzuverstehen; so kann dieser Alles gegen jene einwenden, was er gegen den Gläubiger hätte einwenden können.
+
+## § 1362
+<!-- {"label":"§ 1362","id":"NOR12019107","since":"1812-01-01"} -->
+
+§ 1362. Der Bürge kann von dem Entschädigungsbürgen nur dann Entschädigung verlangen, wenn er sich den Schaden nicht durch sein eigenes Verschulden zugezogen hat.
+
+## § 1363
+<!-- {"label":"§ 1363","id":"NOR12019108","since":"1812-01-01"} -->
+
+**Arten der Erlöschung der Bürgschaft.**
+§ 1363. Die Verbindlichkeit des Bürgen hört verhältnißmäßig mit der Verbindlichkeit des Schuldners auf. Hat sich der Bürge nur auf eine gewisse Zeit verpflichtet; so haftet er nur für diesen Zeitraum. Die Entlassung eines Mitbürgen kommt diesem zwar gegen den Gläubiger; aber nicht gegen die übrigen Mitbürgen zu Statten (§. 896).
+
+## § 1364
+<!-- {"label":"§ 1364","id":"NOR12019109","since":"1812-01-01"} -->
+
+§ 1364. Durch den Verlauf der Zeit, binnen welcher der Schuldner hätte zahlen sollen, wird der Bürge, wenn auch der Gläubiger auf die Befriedigung nicht gedrungen hat, noch nicht von seiner Bürgschaft befreyet, allein er ist befugt, von dem Schuldner, wenn er mit dessen Einwilligung Bürgschaft geleistet hat, zu verlangen, daß er ihm Sicherheit verschaffe. Auch der Gläubiger ist dem Bürgen in so weit verantwortlich, als dieser wegen dessen Saumseligkeit in Eintreibung der Schuld an Erhohlung des Ersatzes zu Schaden kommt.
+
+## § 1365
+<!-- {"label":"§ 1365","id":"NOR12019110","since":"1812-01-01"} -->
+
+§ 1365. Wenn gegen den Schuldner ein gegründetes Besorgniß der Zahlungsunfähigkeit oder der Entfernung aus den Erbländern, für welche dieses Gesetzbuch vorgeschrieben ist, eintritt; so steht dem Bürgen das Recht zu, von dem Schuldner die Sicherstellung der verbürgten Schuld zu verlangen.
+
+## § 1366
+<!-- {"label":"§ 1366","id":"NOR12019111","since":"1812-01-01"} -->
+
+§ 1366. Wenn das verbürgte Geschäft beendiget ist; so kann die Abrechnung und die Aufhebung der Bürgschaft gefordert werden.
+
+## § 1367
+<!-- {"label":"§ 1367","id":"NOR12019112","since":"1812-01-01"} -->
+
+§ 1367. Ist der Bürgschaftsvertrag weder durch eine Hypothek, noch durch ein Faustpfand befestiget; so erlischt er binnen drey Jahren nach dem Tode des Bürgen, wenn der Gläubiger in der Zwischenzeit unterlassen hat, von dem Erben die verfallene Schuld gerichtlich oder außergerichtlich einzumahnen.
+
+## § 1368
+<!-- {"label":"§ 1368","id":"NOR12019113","since":"1812-01-01"} -->
+
+**II.) Durch Pfandvertrag.**
+§ 1368. Pfandvertrag heißt derjenige Vertrag, wodurch der Schuldner, oder ein Anderer anstatt seiner auf eine Sache dem Gläubiger das Pfandrecht wirklich einräumet, folglich ihm das bewegliche Pfandstück übergibt, oder das unbewegliche durch die Pfandbücher verschreibt. Der Vertrag, ein Pfand übergeben zu wollen, ist noch kein Pfandvertrag.
+
+## § 1369
+<!-- {"label":"§ 1369","id":"NOR12019114","since":"1812-01-01"} -->
+
+**Wirkung des Pfandvertrages.**
+§ 1369. Was bey Verträgen überhaupt Rechtens ist, gilt auch bey dem Pfandvertrage; er ist zweyseitig verbindlich. Der Pfandnehmer muß das Handpfand wohl verwahren und es dem Verpfänder, so bald dieser die Befriedigung leistet, zurück geben. Betrifft es eine Hypothek; so muß der befriedigte Gläubiger den Verpfänder in den Stand setzen, die Löschung der Verbindlichkeit aus den Hypotheken-Büchern bewirken zu können. Die mit dem Pfandbesitze verknüpften Rechte und Verbindlichkeiten des Pfandgebers und Pfandnehmers sind im sechsten Hauptstücke des zweyten Theiles bestimmt worden.
+
+## § 1370
+<!-- {"label":"§ 1370","id":"NOR12019115","since":"1812-01-01"} -->
+
+§ 1370. Der Handpfandnehmer ist verbunden, dem Pfandgeber einen Pfandschein auszustellen, und darin die unterscheidenden Kennzeichen des Pfandes zu beschreiben. Auch können die wesentlichen Bedingungen des Pfandvertrages in dem Pfandscheine angeführet werden.
+
+## § 1371
+<!-- {"label":"§ 1371","id":"NOR12019116","since":"1812-01-01"} -->
+
+**Unerlaubte Bedingungen.**
+§ 1371. Alle der Natur des Pfand- und Darleihensvertrages entgegen stehende Bedingungen und Nebenverträge sind ungültig. Dahin gehören die Verabredungen: daß nach der Verfallzeit der Schuldforderung das Pfandstück dem Gläubiger zufalle; daß er es nach Willkühr, oder in einem schon im voraus bestimmten Preise veräußern, oder für sich behalten könne; daß der Schuldner das Pfand niemahls einlösen, oder ein liegendes Gut keinem Andern verschreiben, oder daß der Gläubiger nach der Verfallzeit die Veräußerung des Pfandes nicht verlangen dürfe.
+
+## § 1372
+<!-- {"label":"§ 1372","id":"NOR12019117","since":"1812-01-01"} -->
+
+§ 1372. Der Nebenvertrag, daß dem Gläubiger die Fruchtnießung der verpfändeten Sache zustehen solle, ist ohne rechtliche Wirkung. Ist dem Gläubiger der bloße Gebrauch eines beweglichen Pfandstückes eingeräumt worden (§. 459), so muß diese Benützung auf eine dem Schuldner unschädliche Art geschehen.
+
+## § 1373
+<!-- {"label":"§ 1373","id":"NOR12019118","since":"1812-01-01"} -->
+
+**Auf welche Art in der Regel Sicherstellung zu leisten ist.**
+§ 1373. Wer verbunden ist, eine Sicherstellung zu leisten, muß diese Verbindlichkeit durch ein Handpfand, oder durch eine Hypothek erfüllen. Nur in dem Falle, daß er ein Pfand zu geben außer Stande ist, werden taugliche Bürgen angenommen.
+
+## § 1374
+<!-- {"label":"§ 1374","id":"NOR12019119","since":"1812-01-01"} -->
+
+§1374. Niemand ist schuldig eine Sache, die zur Sicherstellung dienen soll, in einem höheren, als dem, bey Häusern auf die Hälfte, bey Grundstücken aber, und bey beweglichen Gütern auf zwey Drittheile der Schätzung bestimmten Werthe zum Pfande anzunehmen. Wer ein angemessenes Vermögen besitzt, und in der Provinz belangt werden kann, ist ein tauglicher Bürge.
+
+## § 1375
+<!-- {"label":"§ 1375","id":"NOR12019120","since":"1812-01-01"} -->
+
+**Zweytes Hauptstück.**
+**Von Umänderung der Rechte und Verbindlichkeiten.**
+**Umänderung der Rechte und Verbindlichkeiten;**
+§ 1375. Es hängt von dem Willen des Gläubigers und des Schuldners ab, ihre gegenseitigen willkührlichen Rechte und Verbindlichkeiten umzuändern. Die Umänderung kann ohne, oder mit Hinzukunft einer dritten Person, und zwar entweder eines neuen Gläubigers, oder eines neuen Schuldners geschehen.
+
+## § 1376
+<!-- {"label":"§ 1376","id":"NOR12019121","since":"1812-01-01"} -->
+
+**1) durch Novation;**
+§ 1376. Die Umänderung ohne Hinzukunft einer dritten Person findet Statt, wenn der Rechtsgrund, oder wenn der Hauptgegenstand einer Forderung verwechselt wird, folglich die alte Verbindlichkeit in eine neue übergeht.
+
+## § 1377
+<!-- {"label":"§ 1377","id":"NOR12019122","since":"1812-01-01"} -->
+
+§ 1377. Eine solche Umänderung heißt Neuerungsvertrag (Novation). Vermöge dieses Vertrages hört die vorige Hauptverbindlichkeit auf, und die neue nimmt zugleich ihren Anfang.
+
+## § 1378
+<!-- {"label":"§ 1378","id":"NOR12019123","since":"1812-01-01"} -->
+
+§ 1378. Die mit der vorigen Hauptverbindlichkeit verknüpften Bürgschafts- Pfand- und anderen Rechte erlöschen durch den Neuerungsvertrag, wenn die Theilnehmer nicht durch ein besonderes Einverständniß hierüber etwas Anderes festgesetzt haben.
+
+## § 1379
+<!-- {"label":"§ 1379","id":"NOR12019124","since":"1812-01-01"} -->
+
+§ 1379. Die näheren Bestimmungen, wo, wann und wie eine schon vorhandene Verbindlichkeit erfüllet werden soll, und andere Nebenbestimmungen, wodurch in Rücksicht auf den Hauptgegenstand oder Rechtsgrund keine Umänderungen geschieht, sind eben so wenig als ein Neuerungsvertrag anzusehen, als die bloße Ausstellung eines neuen Schuldscheines, oder einer andern dahin gehörigen Urkunde. Auch kann eine solche Abänderung in den Nebenbestimmungen einem Dritten, welcher derselben nicht beygezogen worden ist, keine neue Last auflegen. Im Zweifel wird die alte Verbindlichkeit nicht für aufgelöst gehalten, so lange sie mit der neuen noch wohl bestehen kann.
+
+## § 1380
+<!-- {"label":"§ 1380","id":"NOR12019125","since":"1812-01-01"} -->
+
+**2) Vergleich.**
+§ 1380. Ein Neuerungsvertrag, durch welchen streitige, oder zweifelhafte Rechte dergestalt bestimmt werden, daß jede Partey sich wechselseitig etwas zu geben, zu thun, oder zu unterlassen verbindet, heißt Vergleich. Der Vergleich gehört zu den zweyseitig verbindlichen Verträgen, und wird nach eben denselben Grundsätzen beurtheilet.
+
+## § 1381
+<!-- {"label":"§ 1381","id":"NOR12019126","since":"1812-01-01"} -->
+
+§ 1381. Wer dem Verpflichteten mit dessen Einwilligung ein unstreitiges oder zweifelhaftes Recht unentgeldlich erläßt, macht eine Schenkung (§. 939).
+
+## § 1382
+<!-- {"label":"§ 1382","id":"NOR12019127","since":"1812-01-01"} -->
+
+**Ungültigkeit eines Vergleiches in Rücksicht des Gegenstandes;**
+§ 1382. Es gibt zweifelhafte Fälle, welche durch einen Vergleich nicht beygelegt werden dürfen. Dahin gehört der zwischen Eheleuten über die Gültigkeit ihrer Ehe entstandene Streit. Diesen kann nur der durch das Gesetz bestimmte Gerichtsstand entscheiden.
+
+## § 1383
+<!-- {"label":"§ 1383","id":"NOR12019128","since":"1812-01-01"} -->
+
+§ 1383. Ueber den Inhalt einer letzten Anordnung kann vor deren Bekanntmachung kein Vergleich errichtet werden. Die hierüber entstandene Wette wird nach den Grundsätzen von Glücksverträgen beurtheilt.
+
+## § 1384
+<!-- {"label":"§ 1384","id":"NOR12019129","since":"1812-01-01"} -->
+
+§ 1384. Vergleiche über Gesetzübertretungen sind nur in Hinsicht auf die Privat-Genugthuung gültig; die gesetzmäßige Untersuchung und Bestrafung kann dadurch bloß dann abgewendet werden, wenn die Uebertretungen von der Art sind, daß die Behörde nur auf Verlangen der Parteyen ihr Amt zu handeln angewiesen ist.
+
+## § 1385
+<!-- {"label":"§ 1385","id":"NOR12019130","since":"1812-01-01"} -->
+
+**oder anderer Mängel.**
+§ 1385. Ein Irrthum kann den Vergleich nur in so weit ungültig machen, als er die Wesenheit der Person, oder des Gegenstandes betrifft.
+
+## § 1386
+<!-- {"label":"§ 1386","id":"NOR12019131","since":"1812-01-01"} -->
+
+§ 1386. Aus dem Grunde einer Verletzung über die Hälfte kann ein redlich errichteter Vergleich nicht angefochten werden.
+
+## § 1387
+<!-- {"label":"§ 1387","id":"NOR12019132","since":"1812-01-01"} -->
+
+§ 1387. Eben so wenig können neu gefundene Urkunden, wenn sie auch den gänzlichen Mangel eines Rechtes auf Seite einer Partey entdeckten, einen redlich eingegangenen Vergleich entkräften.
+
+## § 1388
+<!-- {"label":"§ 1388","id":"NOR12019133","since":"1812-01-01"} -->
+
+§ 1388. Ein offenbarer Rechnungsverstoß, oder ein Fehler, welcher bey dem Abschlusse eines Vergleiches in dem Summiren oder Abziehen begangen wird, schadet keinem der vertragmachenden Theile.
+
+## § 1389
+<!-- {"label":"§ 1389","id":"NOR12019134","since":"1812-01-01"} -->
+
+**Umfang des Vergleiches.**
+§ 1389. Ein Vergleich, welcher über eine besondere Streitigkeit geschlossen worden ist, erstreckt sich nicht auf andere Fälle. Selbst allgemeine, auf alle Streitigkeiten überhaupt lautende Vergleiche sind auf solche Rechte nicht anwendbar, die geflissentlich verheimlichet worden sind, oder auf welche die sich vergleichenden Parteyen nicht denken konnten.
+
+## § 1390
+<!-- {"label":"§ 1390","id":"NOR12019135","since":"1812-01-01"} -->
+
+**Wirkung in Rücksicht der Nebenverbindlichkeiten.**
+§ 1390. Bürgen und Pfänder, welche zur Sicherheit des ganzen noch streitigen Rechtes gegeben worden sind, haften auch für den Theil, der durch den Vergleich bestimmt worden ist. Doch bleiben dem Bürgen und einem dritten Verpfänder, welche dem Vergleiche nicht beygestimmt haben, alle Einwendungen gegen den Gläubiger vorbehalten, welche ohne geschlossenen Vergleich der Forderung hätten entgegengesetzt werden können.
+
+## § 1391
+<!-- {"label":"§ 1391","id":"NOR12019136","since":"1812-01-01"} -->
+
+§ 1391. Der Vertrag, wodurch Parteyen zur Entscheidung streitiger Rechte einen Schiedsrichter bestellen, erhält seine Bestimmung in der Gerichtsordnung.
+
+## § 1392
+<!-- {"label":"§ 1392","id":"NOR12019137","since":"1812-01-01"} -->
+
+**3) Cession.**
+§ 1392. Wenn eine Forderung von einer Person an die andere übertragen, und von dieser angenommen wird; so entsteht die Umänderung des Rechtes mit Hinzukunft eines neuen Gläubigers. Eine solche Handlung heißt Abtretung (Cession), und kann mit, oder ohne Entgeld geschlossen werden.
+
+## § 1393
+<!-- {"label":"§ 1393","id":"NOR12019138","since":"1812-01-01"} -->
+
+**Gegenstände der Cession.**
+§ 1393. Alle veräußerliche Rechte sind ein Gegenstand der Abtretung. Rechte, die der Person ankleben, folglich mit ihr erlöschen, können nicht abgetreten werden. Schuldscheine, die auf den Ueberbringer lauten, werden schon durch die Uebergabe abgetreten, und bedürfen nebst dem Besitze keines andern Beweises der Abtretung.
+
+## § 1394
+<!-- {"label":"§ 1394","id":"NOR12019139","since":"1812-01-01"} -->
+
+**Wirkung.**
+§ 1394. Die Rechte des Uebernehmers sind mit den Rechten des Ueberträgers in Rücksicht auf die überlassene Forderung eben dieselben.
+
+## § 1395
+<!-- {"label":"§ 1395","id":"NOR12019140","since":"1812-01-01"} -->
+
+§ 1395. Durch den Abtretungsvertrag entsteht nur zwischen dem Ueberträger (Cedent) und dem Uebernehmer der Forderung (Cessionar); nicht aber zwischen dem Letzten und dem übernommenen Schuldner (Cessus) eine neue Verbindlichkeit. Daher ist der Schuldner, so lange ihm der Uebernehmer nicht bekannt wird, berechtiget, den ersten Gläubiger zu bezahlen, oder sich sonst mit ihm abzufinden.
+
+## § 1396
+<!-- {"label":"§ 1396","id":"NOR12019141","since":"1812-01-01"} -->
+
+§ 1396. Dieses kann der Schuldner nicht mehr, so bald ihm der Uebernehmer bekannt gemacht worden ist; allein es bleibt ihm das Recht, seine Einwendungen gegen die Forderung anzubringen. Hat er die Forderung gegen den redlichen Uebernehmer für richtig erkannt; so ist er verbunden, denselben als seinen Gläubiger zu befriedigen.
+
+## § 1397
+<!-- {"label":"§ 1397","id":"NOR12019142","since":"1812-01-01"} -->
+
+**Haftung des Cedenten.**
+§ 1397. Wer eine Forderung ohne Entgeld abtritt, also verschenkt, haftet nicht weiter für dieselbe. Kommt aber die Abtretung auf eine entgeldliche Art zu Stande; so haftet der Ueberträger dem Uebernehmer sowohl für die Richtigkeit, als für die Einbringlichkeit der Forderung, jedoch nie für mehr, als er von dem Uebernehmer erhalten hat.
+
+## § 1398
+<!-- {"label":"§ 1398","id":"NOR12019143","since":"1812-01-01"} -->
+
+§ 1398. In so fern der Uebernehmer über die Einbringlichkeit der Forderung aus den öffentlichen Pfandbüchern sich belehren konnte, gebührt ihm in Rücksicht der Uneinbringlichkeit keine Entschädigung. Auch für eine zur Zeit der Abtretung einbringliche, und durch einen bloßen Zufall oder durch Versehen des Uebernehmers uneinbringlich gewordene Forderung haftet der Ueberträger nicht.
+
+## § 1399
+<!-- {"label":"§ 1399","id":"NOR12019144","since":"1812-01-01"} -->
+
+§ 1399. Ein Versehen dieser Art begeht der Uebernehmer, wenn er die Forderung zur Zeit, als sie aufgekündiget werden kann, nicht aufkündiget, oder nach verfallener Zahlungsfrist nicht eintreibt; wenn er dem Schuldner nachsieht; wenn er die noch mögliche Sicherheit zu rechter Zeit sich zu verschaffen versäumt, oder die gerichtliche Execution zu betreiben unterläßt.
+
+## § 1411
+<!-- {"label":"§ 1411","id":"NOR12019157","since":"1812-01-01"} -->
+
+**Drittes Hauptstück.**
+**Von Aufhebung der Rechte u. Verbindlichkeiten.**
+**Aufhebung der Rechte und Verbindlichkeiten.**
+§ 1411. Rechte und Verbindlichkeiten stehen in einem solchen Zusammenhange, daß mit Erlöschung des Rechtes die Verbindlichkeit, und mit Erlöschung der letzteren das Recht aufgehoben wird.
+
+## § 1412
+<!-- {"label":"§ 1412","id":"NOR12019158","since":"1812-01-01"} -->
+
+**1) Durch die Zahlung.**
+§ 1412. Die Verbindlichkeit wird vorzüglich durch die Zahlung, das ist, durch die Leistung dessen, was man zu leisten schuldig ist, aufgelöset (§. 469).
+
+## § 1413
+<!-- {"label":"§ 1413","id":"NOR12019159","since":"1812-01-01"} -->
+
+**Wie die Zahlung zu leisten.**
+§ 1413. Gegen seinen Willen kann weder der Gläubiger gezwungen werden, etwas anderes anzunehmen, als er zu fordern hat, noch der Schuldner, etwas anders zu leisten, als er zu leisten verbunden ist. Dieses gilt auch von der Zeit, dem Orte und der Art, die Verbindlichkeit zu erfüllen.
+
+## § 1414
+<!-- {"label":"§ 1414","id":"NOR12019160","since":"1812-01-01"} -->
+
+§ 1414. Wird, weil der Gläubiger und der Schuldner einverstanden sind, oder weil die Zahlung selbst unmöglich ist, etwas anderes an Zahlungs Statt gegeben; so ist die Handlung als ein entgeldliches Geschäft zu betrachten.
+
+## § 1415
+<!-- {"label":"§ 1415","id":"NOR12019161","since":"1812-01-01"} -->
+
+§ 1415. Der Gläubiger ist nicht schuldig, die Zahlung einer Schuldpost theilweise, oder auf Abschlag anzunehmen. Sind aber verschiedene Posten zu zahlen; so wird diejenige für abgetragen gehalten, welche der Schuldner, mit Einwilligung des Gläubigers tilgen zu wollen, sich ausdrücklich erkläret hat.
+
+## § 1416
+<!-- {"label":"§ 1416","id":"NOR12019162","since":"1812-01-01"} -->
+
+§ 1416. Wird die Willensmeinung des Schuldners bezweifelt, oder von dem Gläubiger widersprochen; so sollen zuerst die Zinsen, dann das Capital, von mehreren Capitalien aber dasjenige, welches schon eingefordert, oder wenigstens fällig ist, und nach diesem dasjenige, welches schuldig zu bleiben dem Schuldner am meisten beschwerlich fällt, abgerechnet werden.
+
+## § 1417
+<!-- {"label":"§ 1417","id":"NOR12019163","since":"1812-01-01"} -->
+
+**wann;**
+§ 1417. Wenn die Zahlungsfrist auf keine Art bestimmt ist; so tritt die Verbindlichkeit, die Schuld zu zahlen, erst mit dem Tage ein, an welchem die Einmahnung geschehen ist (§. 904).
+
+## § 1418
+<!-- {"label":"§ 1418","id":"NOR12019164","since":"1812-01-01"} -->
+
+§ 1418. In gewissen Fällen wird die Zahlungsfrist durch die Natur der Sache bestimmt. Alimente werden wenigstens auf einen Monath voraus bezahlt. Stirbt der Verpflegte während dieser Zeit; so sind dessen Erben nicht schuldig, etwas von der Vorausbezahlung zurück zu geben.
+
+## § 1419
+<!-- {"label":"§ 1419","id":"NOR12019165","since":"1812-01-01"} -->
+
+§ 1419. Hat der Gläubiger gezögert, die Zahlung anzunehmen; so fallen die widrigen Folgen auf ihn.
+
+## § 1421
+<!-- {"label":"§ 1421","id":"NOR12019167","since":"1812-01-01"} -->
+
+**von wem;**
+§1421. Auch eine Person, die sonst unfähig ist, ihr Vermögen zu verwalten, kann eine richtige und verfallene Schuld rechtmäßig abtragen, und sich ihrer Verbindlichkeit entledigen. Hätte sie aber eine noch ungewisse, oder nicht verfallene Schuld abgetragen; so ist ihr Vormund oder Curator berechtiget, das Bezahlte zurück zu fordern.
+
+## § 1424
+<!-- {"label":"§ 1424","id":"NOR12019170","since":"1812-01-01"} -->
+
+**an wen;**
+§ 1424. Der Schuldbetrag muß dem Gläubiger oder dessen zum Empfange geeigneten Machthaber, oder demjenigen geleistet werden, den das Gericht als Eigenthümer der Forderung erkannt hat. Was jemand an eine Person bezahlt hat, die ihr Vermögen nicht selbst verwalten darf, ist er in so weit wieder zu zahlen verbunden, als das Bezahlte nicht wirklich vorhanden, oder zum Nutzen des Empfängers verwendet worden ist.
+
+## § 1425
+<!-- {"label":"§ 1425","id":"NOR12019171","since":"1812-01-01"} -->
+
+**Gerichtliche Hinterlegung der Schuld.**
+§ 1425. Kann eine Schuld aus dem Grunde, weil der Gläubiger unbekannt, abwesend, oder mit dem Angebothenen unzufrieden ist, oder aus andern wichtigen Gründen nicht bezahlet werden; so steht dem Schuldner bevor, die abzutragende Sache bey dem Gerichte zu hinterlegen; oder, wenn sie dazu nicht geeignet ist, die gerichtliche Einleitung zu deren Verwahrung anzusuchen. Jede dieser Handlungen; wenn sie rechtmäßig geschehen und dem Gläubiger bekannt gemacht worden ist, befreyt den Schuldner von seiner Verbindlichkeit, und wälzt die Gefahr der geleisteten Sache auf den Gläubiger.
+
+## § 1427
+<!-- {"label":"§ 1427","id":"NOR12019173","since":"1812-01-01"} -->
+
+§ 1427. Eine Quittung über das bezahlte Capital gründet die Vermuthung, daß auch die Zinsen davon bezahlt worden seyn.
+
+## § 1428
+<!-- {"label":"§ 1428","id":"NOR12019174","since":"1812-01-01"} -->
+
+§ 1428. Besitzt der Gläubiger von dem Schuldner einen Schuldschein; so ist er nebst Ausstellung einer Quittung verbunden, denselben zurück zu geben, oder die allenfalls geleistete Abschlagszahlung auf dem Schuldscheine selbst abschreiben zu lassen. Der zurück erhaltene Schuldschein ohne Quittung gründet für den Schuldner die rechtliche Vermuthung der geleisteten Zahlung; er schließt aber den Gegenbeweis nicht aus. Ist der Schuldschein, welcher zurück gegeben werden soll, in Verlust gerathen; so ist der Zahlende berechtiget, Sicherstellung zu fordern, oder den Betrag gerichtlich zu hinterlegen, und zu verlangen, daß der Gläubiger die Tödtung des Schuldscheines der Gerichtsordnung gemäß bewirke.
+
+## § 1429
+<!-- {"label":"§ 1429","id":"NOR12019175","since":"1812-01-01"} -->
+
+§ 1429. Eine Quittung, die der Gläubiger dem Schuldner für eine abgetragene neuere Schuldpost ausgestellt hat, beweiset zwar nicht, daß auch andere ältere Posten abgetragen worden seyn: wenn es aber gewisse Gefälle, Renten, oder solche Zahlungen betrifft, welche, wie Geld- Grund- Haus- oder Capitals-Zinsen, aus eben demselben Titel und zu einer gewissen Zeit geleistet werden sollen; so wird vermuthet, daß derjenige, welcher sich mit der Quittung des letzt verfallenen Termines ausweiset, auch die früher verfallenen berichtiget habe.
+
+## § 1430
+<!-- {"label":"§ 1430","id":"NOR12019176","since":"1812-01-01"} -->
+
+§ 1430. Eben so wird von Handels- und Gewerbsleuten, welche mit ihren Abnehmern (Kunden) zu gewissen Fristen die Rechnungen abzuschließen pflegen, vermuthet, daß ihnen, wenn sie über die Rechnung aus einer späteren Frist quittirt haben, auch die früheren Rechnungen bezahlt seyn.
+
+## § 1431
+<!-- {"label":"§ 1431","id":"NOR12019177","since":"1812-01-01"} -->
+
+**Zahlung einer Nichtschuld.**
+§ 1431. Wenn jemanden aus einem Irrthume, wäre es auch ein Rechtsirrthum, eine Sache oder eine Handlung geleistet worden, wozu er gegen den Leistenden kein Recht hat; so kann in der Regel im ersten Falle die Sache zurückgefordert, im zweyten aber ein dem verschafften Nutzen angemessener Lohn verlangt werden.
+
+## § 1432
+<!-- {"label":"§ 1432","id":"NOR12019178","since":"1812-01-01"} -->
+
+§ 1432. Doch können Zahlungen einer verjährten, oder einer solchen Schuld, welche nur aus Mangel der Förmlichkeiten ungültig ist, oder zu deren Eintreibung das Gesetz bloß das Klagerecht versagt, eben so wenig zurückgefordert werden, als wenn jemand eine Zahlung leistet, von der er weiß, daß er sie nicht schuldig ist.
+
+## § 1433
+<!-- {"label":"§ 1433","id":"NOR12019179","since":"1812-01-01"} -->
+
+§ 1433. Diese Vorschrift (§. 1432) kann aber auf den Fall, in welchem ein Pflegebefohlener, oder eine andere Person bezahlt hat, welche nicht frey über ihr Eigenthum verfügen kann, nicht angewendet werden.
+
+## § 1434
+<!-- {"label":"§ 1434","id":"NOR12019180","since":"1812-01-01"} -->
+
+§ 1434. Die Zurückstellung des Bezahlten kann auch dann begehret werden, wenn die Schuldforderung auf was immer für eine Art noch ungewiß ist; oder wenn sie noch von der Erfüllung einer beygesetzten Bedingung abhängt. Die Bezahlung einer richtigen und unbedingten Schuld kann aber deßwegen nicht zurückgefordert werden, weil die Zahlungsfrist noch nicht verfallen ist.
+
+## § 1435
+<!-- {"label":"§ 1435","id":"NOR12019181","since":"1812-01-01"} -->
+
+§ 1435. Auch Sachen, die als eine wahre Schuldigkeit gegeben worden sind, kann der Geber von dem Empfänger zurück fordern, wenn der rechtliche Grund, sie zu behalten, aufgehört hat.
+
+## § 1436
+<!-- {"label":"§ 1436","id":"NOR12019182","since":"1812-01-01"} -->
+
+§ 1436. War jemand verbunden, aus zwey Sachen nur Eine nach seiner Willkühr zu geben, und hat er aus Irrthum beyde gegeben; so hängt es von ihm ab, die eine oder die andere zurück zu fordern.
+
+## § 1437
+<!-- {"label":"§ 1437","id":"NOR12019183","since":"1812-01-01"} -->
+
+§ 1437. Der Empfänger einer bezahlten Nichtschuld wird als ein redlicher oder unredlicher Besitzer angesehen, je nachdem er den Irrthum des Gebers gewußt hat, oder aus den Umständen vermuthen mußte, oder nicht.
+
+## § 1438
+<!-- {"label":"§ 1438","id":"NOR12019184","since":"1812-01-01"} -->
+
+**2) Compensation.**
+§ 1438. Wenn Forderungen gegenseitig zusammentreffen, die richtig, gleichartig, und so beschaffen sind, daß eine Sache, die dem Einen als Gläubiger gebührt, von diesem auch als Schuldner dem Andern entrichtet werden kann; so entsteht, in so weit die Forderungen sich gegen einander ausgleichen, eine gegenseitige Aufhebung der Verbindlichkeiten (Compensation), welche schon für sich die gegenseitige Zahlung bewirket.
+
+## § 1439
+<!-- {"label":"§ 1439","id":"NOR12019185","since":"1812-01-01"} -->
+
+§1439. Zwischen einer richtigen und nicht richtigen, so wie zwischen einer fälligen und noch nicht fälligen Forderung findet die Compensation nicht Statt. In wie fern gegen eine Concurs-Masse die Compensation Statt finde, wird in der Gerichtsordnung bestimmt.
+
+## § 1441
+<!-- {"label":"§ 1441","id":"NOR12019187","since":"1812-01-01"} -->
+
+§ 1441. Ein Schuldner kann seinem Gläubiger dasjenige nicht in Aufrechnung bringen, was dieser einem Dritten und der Dritte dem Schuldner zu zahlen hat. Selbst eine Summe, die jemand an eine Staats-Casse zu fordern hat, kann gegen eine Zahlung, die er an eine andere Staats-Casse leisten muß, nicht abgerechnet werden.
+
+## § 1442
+<!-- {"label":"§ 1442","id":"NOR12019188","since":"1812-01-01"} -->
+
+§ 1442. Wenn eine Forderung allmählich auf mehrere übertragen wird; so kann der Schuldner zwar die Forderung, welche er zur Zeit der Abtretung an den ersten Inhaber derselben hatte, so wie auch jene, die ihm gegen den letzten Inhaber zusteht, in Abrechnung bringen; nicht aber auch diejenige, welche ihm an einen der Zwischeninhaber zustand.
+
+## § 1443
+<!-- {"label":"§ 1443","id":"NOR12019189","since":"1812-01-01"} -->
+
+§ 1443. Gegen eine den öffentlichen Büchern einverleibte Forderung kann die Einwendung der Compensation einem Cessionar nur dann entgegen gesetzt werden, wenn die Gegenforderung ebenfalls und zwar bey der Forderung selbst eingetragen, oder dem Cessionar bey Uebernehmung der letztern bekannt gemacht worden ist.
+
+## § 1444
+<!-- {"label":"§ 1444","id":"NOR12019190","since":"1812-01-01"} -->
+
+**3) Entsagung.**
+§ 1444. In allen Fällen, in welchen der Gläubiger berechtiget ist, sich seines Rechtes zu begeben, kann er demselben auch zum Vortheile seines Schuldners entsagen, und hierdurch die Verbindlichkeit des Schuldners aufheben.
+
+## § 1445
+<!-- {"label":"§ 1445","id":"NOR12019191","since":"1812-01-01"} -->
+
+**4) Vereinigung.**
+§ 1445. So oft auf was immer für eine Art das Recht mit der Verbindlichkeit in Einer Person vereiniget wird, erlöschen beyde; außer, wenn es dem Gläubiger noch frey steht, eine Absonderung seiner Rechte zu verlangen, (§§. 802 und 812), oder wenn Verhältnisse von ganz verschiedener Art eintreten. Daher wird durch die Nachfolge des Schuldners in die Verlassenschaft seines Gläubigers in den Rechten der Erbschaftsgläubiger, der Miterben oder Legatare, und durch die Beerbung des Schuldners und Bürgen in den Rechten des Gläubigers nichts geändert.
+
+## § 1447
+<!-- {"label":"§ 1447","id":"NOR12019193","since":"1812-01-01"} -->
+
+**5) Untergang der Sache.**
+§ 1447. Der zufällige gänzliche Untergang einer bestimmten Sache hebt alle Verbindlichkeit, selbst die, den Werth derselben zu vergüten, auf. Dieser Grundsatz gilt auch für diejenigen Fälle, in welchen die Erfüllung der Verbindlichkeit, oder die Zahlung einer Schuld durch einen andern Zufall unmöglich wird. In jedem Falle muß aber der Schuldner das, was er um die Verbindlichkeit in Erfüllung zu bringen, erhalten hat, zwar gleich einem redlichen Besitzer, jedoch auf solche Art zurückstellen oder vergüten, daß er aus dem Schaden des Andern keinen Gewinn zieht.
+
+## § 1448
+<!-- {"label":"§ 1448","id":"NOR12019194","since":"1812-01-01"} -->
+
+**6) Tod.**
+§ 1448. Durch den Tod erlöschen nur solche Rechte und Verbindlichkeiten, welche auf die Person eingeschränkt sind, oder die bloß persönliche Handlungen des Verstorbenen betreffen.
+
+## § 1449
+<!-- {"label":"§ 1449","id":"NOR12019195","since":"1812-01-01"} -->
+
+**7) Verlauf der Zeit.**
+§ 1449. Rechte und Verbindlichkeiten erlöschen auch durch den Verlauf der Zeit, worauf sie durch einen letzten Willen, Vertrag, richterlichen Ausspruch, oder durch das Gesetz beschränkt sind. Auf welche Art sie durch die von dem Gesetze bestimmte Verjährung aufgehoben werden, wird in dem folgenden Hauptstücke festgesetzt.
+
+## § 1450
+<!-- {"label":"§ 1450","id":"NOR12019196","since":"1812-01-01"} -->
+
+**Von der Einsetzung in den vorigen Stand.**
+§ 1450. Die bürgerlichen Gesetze, nach welchen widerrechtliche Handlungen und Geschäfte, wenn die Verjährung nicht im Wege steht, unmittelbar bestritten werden können, gestatten keine Einsetzung in den vorigen Stand. Die zum gerichtlichen Verfahren gehörigen Fälle der Einsetzung in den vorigen Stand, sind in der Gerichtsordnung bestimmt.
+
+## § 1451
+<!-- {"label":"§ 1451","id":"NOR12019197","since":"1812-01-01"} -->
+
+**Viertes Hauptstück.**
+**Von der Verjährung und Ersitzung.**
+**Verjährung.**
+§ 1451. Die Verjährung ist der Verlust eines Rechtes, welches während der von dem Gesetze bestimmten Zeit nicht ausgeübt worden ist.
+
+## § 1452
+<!-- {"label":"§ 1452","id":"NOR12019198","since":"1812-01-01"} -->
+
+**Ersitzung.**
+§ 1452. Wird das verjährte Recht vermöge des gesetzlichen Besitzes zugleich auf jemand Andern übertragen; so heißt es ein ersessenes Recht, und die Erwerbungsart Ersitzung.
+
+## § 1453
+<!-- {"label":"§ 1453","id":"NOR12019199","since":"1812-01-01"} -->
+
+**Wer verjähren und ersitzen kann.**
+§ 1453. Jeder, der sonst zu erwerben fähig ist, kann auch ein Eigenthum oder andere Rechte durch Ersitzung erwerben.
+
+## § 1454
+<!-- {"label":"§ 1454","id":"NOR12019200","since":"1812-01-01"} -->
+
+**Gegen wen;**
+§ 1454. Die Verjährung und Ersitzung kann gegen alle Privat-Personen, welche ihre Rechte selbst auszuüben fähig sind, Statt finden. Gegen Mündel und Pflegebefohlene; gegen Kirchen, Gemeinden und andere moralische Körper; gegen Verwalter des öffentlichen Vermögens und gegen diejenigen, welche ohne ihr Verschulden abwesend sind, wird sie nur unter den unten (§§. 1494, 1472 und 1475) folgenden Beschränkungen gestattet.
+
+## § 1455
+<!-- {"label":"§ 1455","id":"NOR12019201","since":"1812-01-01"} -->
+
+**Welche Gegenstände.**
+§ 1455. Was sich erwerben läßt, kann auch ersessen werden. Sachen hingegen, welche man vermöge ihrer wesentlichen Beschaffenheit, oder vermöge der Gesetze nicht besitzen kann; ferner Sachen und Rechte, welche schlechterdings unveräußerlich sind, sind kein Gegenstand der Ersitzung.
+
+## § 1456
+<!-- {"label":"§ 1456","id":"NOR12019202","since":"1812-01-01"} -->
+
+§ 1456. Aus diesem Grunde können weder die dem Staatsoberhaupte als solchem allein zukommenden Rechte, z. B. das Recht, Zölle anzulegen, Münzen zu prägen, Steuern auszuschreiben, und andere Hoheitsrechte (Regalien) durch Ersitzung erworben, noch die diesen Rechten entsprechenden Schuldigkeiten verjährt werden.
+
+## § 1457
+<!-- {"label":"§ 1457","id":"NOR12019203","since":"1812-01-01"} -->
+
+§ 1457. Andere dem Staatsoberhaupte zukommende, doch nicht ausschließend vorbehaltene Rechte, z. B. auf Waldungen, Jagden, Fischereyen u. d.gl., können zwar überhaupt von andern Staatsbürgern, doch nur binnen einem längern als dem gewöhnlichen Zeitraume (§. 1472) ersessen werden.
+
+## § 1459
+<!-- {"label":"§ 1459","id":"NOR12019205","since":"1812-01-01"} -->
+
+§ 1459. Die Rechte eines Menschen über seine Handlungen und über sein Eigenthum, z. B. eine Waare da oder dort zu kaufen, seine Wiesen oder sein Wasser zu benutzen, unterliegen, außer dem Falle, daß das Gesetz mit der binnen einem Zeitraume unterlassenen Ausübung ausdrücklich den Verlust derselben verknüpfet, keiner Verjährung. Hat aber eine Person der andern die Ausübung eines solchen Rechtes untersagt, oder sie daran verhindert; so fängt der Besitz des Untersagungsrechtes von Seite der Einen gegen die Freyheit der Andern von dem Augenblicke an, als sich diese dem Verbothe, oder der Verhinderung gefüget hat, und es wird dadurch, wenn alle übrige Erfordernisse eintreffen, die Verjährung oder die Ersitzung bewirket (§§.. 313 u. 351).
+
+## § 1460
+<!-- {"label":"§ 1460","id":"NOR12019206","since":"1812-01-01"} -->
+
+**Erfordernisse zur Ersitzung:**
+**1) Besitz;**
+§ 1460. Zur Ersitzung wird nebst der Fähigkeit der Person und des Gegenstandes erfordert: daß jemand die Sache oder das Recht, die auf diese Art erworben werden sollen, wirklich besitze; daß sein Besitz rechtmäßig, redlich und echt sey, und durch die ganze von dem Gesetze bestimmte Zeit fortgesetzt werde. (§. 309, 316, 326 und 345).
+
+## § 1461
+<!-- {"label":"§ 1461","id":"NOR12019207","since":"1812-01-01"} -->
+
+**Und zwar a) ein rechtmäßiger;**
+§ 1461. Jeder Besitz, der sich auf einen solchen Titel gründet, welcher zur Uebernahme des Eigenthumes, wenn solches dem Uebergeber gebührt hätte, hinlänglich gewesen wäre, ist rechtmäßig und zur Ersitzung hinreichend. Dergleichen sind, z. B. das Vermächtniß, die Schenkung, das Darleihen, der Kauf und Verkauf, der Tausch, die Zahlung, u.s.w.
+
+## § 1462
+<!-- {"label":"§ 1462","id":"NOR12019208","since":"1812-01-01"} -->
+
+§ 1462. Verpfändete, geliehene, in Verwahrung, oder zur Fruchtnießung gegebene Sachen können von Gläubigern, Entlehnern und Verwahrern oder Fruchtnießern, aus Mangel eines rechtmäßigen Titels, niemahls ersessen werden. Ihre Erben stellen die Erblasser vor, und haben nicht mehr Titel als dieselben. Nur dem dritten rechtmäßigen Besitzer kann die Ersitzungszeit zu Statten kommen.
+
+## § 1463
+<!-- {"label":"§ 1463","id":"NOR12019209","since":"1812-01-01"} -->
+
+**b) redlicher,**
+§ 1463. Der Besitz muß redlich seyn. Die Unredlichkeit des vorigen Besitzers hindert aber einen redlichen Nachfolger oder Erben nicht, die Ersitzung von dem Tage seines Besitzes anzufangen (§. 1493).
+
+## § 1464
+<!-- {"label":"§ 1464","id":"NOR12019210","since":"1812-01-01"} -->
+
+**c) echter.**
+§ 1464. Der Besitz muß auch echt seyn. Wenn jemand sich einer Sache mit Gewalt oder List bemächtiget, oder in den Besitz heimlich einschleicht, oder eine Sache nur bittweise besitzt; so kann weder er selbst, noch können seine Erben dieselbe verjähren.
+
+## § 1465
+<!-- {"label":"§ 1465","id":"NOR12019211","since":"1812-01-01"} -->
+
+**2) Verlauf der Zeit.**
+§ 1465. Zur Ersitzung und Verjährung ist auch der in dem Gesetze vorgeschriebene Verlauf der Zeit nothwendig. Außer dem durch die Gesetze für einige besondere Fälle festgesetzten Zeitraume, wird hier das in allen übrigen Fällen zur Ersitzung oder Verjährung nöthige Zeitmaß überhaupt bestimmt. Es kommt dabey sowohl auf die Verschiedenheit der Rechte und der Sachen, als der Personen an.
+
+## § 1466
+<!-- {"label":"§ 1466","id":"NOR12019212","since":"1812-01-01"} -->
+
+**Ersitzungszeit. Ordentliche;**
+§ 1466. Das Eigenthumsrecht, dessen Gegenstand eine bewegliche Sache ist, wird durch einen dreyjährigen rechtlichen Besitz ersessen.
+
+## § 1468
+<!-- {"label":"§ 1468","id":"NOR12019214","since":"1812-01-01"} -->
+
+§ 1468. Wo noch keine ordentlichen öffentlichen Bücher eingeführt sind, und die Erwerbung unbeweglicher Sachen aus den Gerichts-Acten und andern Urkunden zu erweisen ist, oder wenn die Sache auf den Nahmen desjenigen, der die Besitzrechte darüber ausübet, nicht eingetragen ist; wird die Ersitzung erst nach dreyßig Jahren vollendet.
+
+## § 1470
+<!-- {"label":"§ 1470","id":"NOR12019216","since":"1812-01-01"} -->
+
+§ 1470. Wo noch keine ordentlichen öffentlichen Bücher bestehen, oder ein solches Recht denselben nicht einverleibt ist, kann es der redliche Inhaber erst nach dreyßig Jahren ersitzen.
+
+## § 1471
+<!-- {"label":"§ 1471","id":"NOR12019217","since":"1812-01-01"} -->
+
+§ 1471. Bey Rechten, die selten ausgeübt werden können, z. B. bey dem Rechte, eine Pfründe zu vergeben, oder jemanden bey Herstellung einer Brücke zum Beytrage anzuhalten, muß derjenige, welcher die Ersitzung behauptet, nebst einem Verlaufe von dreyßig Jahren, zugleich erweisen, daß der Fall zur Ausübung binnen dieser Zeit wenigstens drey Mahl sich ergeben, und er jedes Mahl dieses Recht ausgeübt habe.
+
+## § 1472
+<!-- {"label":"§ 1472","id":"NOR12019218","since":"1812-01-01"} -->
+
+**Außerordentliche.**
+§ 1472. Gegen den Fiscus, das ist: gegen die Verwalter der Staatsgüter und des Staatsvermögens, in so weit die Verjährung Platz greift (§§. 287, 289 u. 1456 – 1457), ferner gegen die Verwalter der Güter der Kirchen, Gemeinden und anderer erlaubten Körper, reicht die gemeine ordentliche Ersitzungszeit nicht zu. Der Besitz beweglicher Sachen, so wie auch der Besitz der unbeweglichen, oder der darauf ausgeübten Dienstbarkeiten und anderer Rechte, wenn sie auf den Nahmen des Besitzers den öffentlichen Büchern einverleibt sind, muß durch sechs Jahre fortgesetzt werden. Rechte solcher Art, die auf den Nahmen des Besitzers in die öffentlichen Bücher nicht einverleibt sind, und alle übrige Rechte lassen sich gegen den Fiscus und die hier angeführten begünstigten Personen nur durch den Besitz von vierzig Jahren erwerben.
+
+## § 1473
+<!-- {"label":"§ 1473","id":"NOR12019219","since":"1812-01-01"} -->
+
+§ 1473. Wer mit einer von dem Gesetze in Ansehung der Verjährungszeit begünstigten Person in Gemeinschaft steht, dem kommt die nähmliche Begünstigung zu Statten. Begünstigungen der längeren Verjährungsfrist haben auch gegen andere, darin ebenfalls begünstigte Personen ihre Wirkung.
+
+## § 1474
+<!-- {"label":"§ 1474","id":"NOR12019220","since":"1812-01-01"} -->
+
+§1474. Die Eigenschaft eines Familien-Fideicommisses, eines Erbpacht- und Erbzinsgutes geht nur durch einen frey eigenthümlichen Besitz von vierzig Jahren verloren.
+
+## § 1475
+<!-- {"label":"§ 1475","id":"NOR12019221","since":"1812-01-01"} -->
+
+§ 1475. Der Aufenthalt des Eigenthümers außer der Provinz, in welcher sich die Sache befindet, steht der ordentliche Ersitzung und Verjährung in so weit entgegen, daß die Zeit einer willkührlichen und schuldlosen Abwesenheit nur zur Hälfte, folglich ein Jahr nur für sechs Monathe gerechnet wird. Doch soll auf kurze Zeiträume der Abwesenheit, welche durch kein volles Jahr ununterbrochen gedauert haben, nicht Bedacht genommen, und überhaupt die Zeit nie weiter als bis auf dreyßig Jahre zusammen ausgedehnet werden. Schuldbare Abwesenheit genießt keine Ausnahme von der ordentlichen Verjährungszeit.
+
+## § 1476
+<!-- {"label":"§ 1476","id":"NOR12019222","since":"1812-01-01"} -->
+
+§ 1476. Auch derjenige, welcher eine bewegliche Sache unmittelbar von einem unechten oder von einem unredlichen Besitzer an sich gebracht hat, oder seinen Vormann anzugeben nicht vermag; muß den Verlauf der sonst ordentlichen Ersitzungszeit doppelt abwarten.
+
+## § 1477
+<!-- {"label":"§ 1477","id":"NOR12019223","since":"1812-01-01"} -->
+
+§ 1477. Wer die Ersitzung auf einen Zeitraum von dreyßig oder vierzig Jahren stützt, bedarf keiner Angabe des rechtmäßigen Titels. Die gegen ihn erwiesene Unredlichkeit des Besitzes schließt aber auch in diesem längeren Zeitraume die Ersitzung aus.
+
+## § 1479
+<!-- {"label":"§ 1479","id":"NOR12019225","since":"1812-01-01"} -->
+
+§ 1479. Alle Rechte gegen einen Dritten, sie mögen den öffentlichen Büchern einverleibt seyn oder nicht, erlöschen also in der Regel längstens durch den dreyßigjährigen Nichtgebrauch, oder durch ein so lange Zeit beobachtetes Stillschweigen.
+
+## § 1481
+<!-- {"label":"§ 1481","id":"NOR12019227","since":"1812-01-01"} -->
+
+**Ausnahmen:**
+§ 1481. Die in dem Familien- und überhaupt in dem Personen-Rechte gegründeten Verbindlichkeiten, z. B. den Kindern den unentbehrlichen Unterhalt zu verschaffen, so wie diejenigen, welche dem oben (§. 1459) angeführten Rechte, mit seinem Eigenthume frey zu schalten, zusagen, z. B. die Verbindlichkeit, die Theilung einer gemeinschaftlichen Sache oder die Gränzbestimmung vornehmen zu lassen, können nicht verjährt werden.
+
+## § 1482
+<!-- {"label":"§ 1482","id":"NOR12019228","since":"1812-01-01"} -->
+
+§ 1482. Auf gleiche Weise wird derjenige, welcher ein Recht auf einem fremden Grunde in Ansehung des Ganzen oder auf verschiedene beliebige Arten ausüben konnte, bloß dadurch, daß er es durch noch so lange Zeit nur auf einem Theile des Grundes oder nur auf eine bestimmte Weise ausübte, in seinem Rechte nicht eingeschränkt; sondern die Beschränkung muß durch Erwerbung oder Ersitzung des Untersagungs- oder Hinderungsrechtes bewirkt werden (§. 351). Eben dieses ist auch auf den Fall anzuwenden, wenn jemand ein gegen alle Mitglieder einer Gemeinde zustehendes Recht bisher nur gegen gewisse Mitglieder derselben ausgeübt hat.
+
+## § 1483
+<!-- {"label":"§ 1483","id":"NOR12019229","since":"1812-01-01"} -->
+
+§ 1483. So lange der Gläubiger das Pfand in Händen hat, kann ihm die unterlassene Ausübung des Pfandrechtes nicht eingewendet und das Pfandrecht nicht verjährt werden. Auch das Recht des Schuldners, sein Pfand einzulösen, bleibt unverjährt. In so fern aber die Forderung den Werth des Pfandes übersteigt, kann sie inzwischen durch Verjährung erlöschen.
+
+## § 1484
+<!-- {"label":"§ 1484","id":"NOR12019230","since":"1812-01-01"} -->
+
+§ 1484. Zur Verjährung solcher Rechte, die nur selten ausgeübt werden können, wird erfordert, daß während der Verjährungszeit von dreyßig Jahren von drey Gelegenheiten, ein solches Recht auszuüben, kein Gebrauch gemacht worden sey (§. 1471).
+
+## § 1488
+<!-- {"label":"§ 1488","id":"NOR12019235","since":"1812-01-01"} -->
+
+§ 1488. Das Recht der Dienstbarkeit wird durch den Nichtgebrauch verjährt, wenn sich der verpflichtete Theil der Ausübung der Servitut widersetzt, und der Berechtigte durch drey auf einander folgende Jahre sein Recht nicht geltend gemacht hat.
+
+## § 1491
+<!-- {"label":"§ 1491","id":"NOR12019238","since":"1812-01-01"} -->
+
+§ 1491. Einige Rechte sind von den Gesetzen auf eine noch kürzere Zeit eingeschränkt. Hierüber kommen die Vorschriften an den Orten, wo diese Rechte abgehandelt werden, vor.
+
+## § 1492
+<!-- {"label":"§ 1492","id":"NOR12019239","since":"1812-01-01"} -->
+
+§ 1492. Wie lange das Wechselrecht einem Wechselbriefe zu Statten komme, ist in der Wechselordnung bestimmt.
+
+## § 1493
+<!-- {"label":"§ 1493","id":"NOR12019240","since":"1812-01-01"} -->
+
+**Einrechnung der Verjährungszeit des Vorfahrers.**
+§ 1493. Wer eine Sache von einem rechtmäßigen und redlichen Besitzer redlich übernimmt, der ist als Nachfolger berechtiget, die Ersitzungszeit seines Vorfahrers mit einzurechnen (§. 1463). Eben dieses gilt auch von der Verjährungszeit. Bey einer Ersitzung von dreyßig oder vierzig Jahren findet diese Einrechnung auch ohne einen rechtmäßigen Titel, und bey der eigentlichen Verjährung selbst ohne guten Glauben, oder schuldlose Unwissenheit Statt.
+
+## § 1494
+<!-- {"label":"§ 1494","id":"NOR12019241","since":"1812-01-01"} -->
+
+**Hemmung der Verjährung.**
+§1494. Gegen solche Personen, welche aus Mangel ihrer Geisteskräfte ihre Rechte selbst zu verwalten unfähig sind, wie gegen Pupillen, Wahn- oder Blödsinnige, kann die Ersitzungs- oder Verjährungszeit, dafern diesen Personen keine gesetzlichen Vertreter bestellt sind, nicht anfangen. Die einmahl angefangene Ersitzungs- oder Verjährungszeit läuft zwar fort; sie kann aber nie früher als binnen zwey Jahren nach den gehobenen Hindernissen vollendet werden.
+
+## § 1496
+<!-- {"label":"§ 1496","id":"NOR12019243","since":"1812-01-01"} -->
+
+§ 1496. Durch Abwesenheit in Civil- oder Kriegsdiensten, oder durch gänzlichen Stillstand der Rechtspflege, z. B. in Pest- oder Kriegszeiten, wird nicht nur der Anfang, sondern so lange dieses Hinderniß dauert, auch die Fortsetzung der Ersitzung oder Verjährung gehemmet.
+
+## § 1497
+<!-- {"label":"§ 1497","id":"NOR12019245","since":"1812-01-01"} -->
+
+**Unterbrechung der Verjährung.**
+§ 1497. Die Ersitzung sowohl, als die Verjährung wird unterbrochen, wenn derjenige, welcher sich auf dieselbe berufen will, vor dem Verlaufe der Verjährungszeit entweder ausdrücklich oder stillschweigend das Recht des Andern anerkannt hat; oder wenn er von dem Berechtigten belangt, und die Klage gehörig fortgesetzt wird. Wird aber die Klage durch einen rechtskräftigen Spruch für unstatthaft erklärt; so ist die Verjährung für ununterbrochen zu halten.
+
+## § 1498
+<!-- {"label":"§ 1498","id":"NOR12019247","since":"1812-01-01"} -->
+
+**Wirkung der Ersitzung oder Verjährung.**
+§ 1498. Wer eine Sache oder ein Recht ersessen hat, kann gegen den bisherigen Eigenthümer bey dem Gerichte die Zuerkennung des Eigenthumes ansuchen, und das zuerkannte Recht, wofern es einen Gegenstand der öffentlichen Bücher ausmacht, den letzteren einverleiben lassen.
+
+## § 1499
+<!-- {"label":"§ 1499","id":"NOR12019249","since":"1812-01-01"} -->
+
+§ 1499. Auf gleiche Art kann nach Verlauf der Verjährung der Verpflichtete die Löschung seiner in den öffentlichen Büchern eingetragenen Verbindlichkeit, oder die Nichtigerklärung des dem Berechtigten bisher zugestandenen Rechtes und der darüber ausgestellten Urkunden erwirken.
+
+## § 1500
+<!-- {"label":"§ 1500","id":"NOR12019251","since":"1812-01-01"} -->
+
+§ 1500. Das aus der Ersitzung oder Verjährung erworbene Recht kann aber demjenigen, welcher im Vertrauen auf die öffentlichen Bücher noch vor der Einverleibung desselben eine Sache oder ein Recht an sich gebracht hat, zu keinem Nachtheile gereichen.
+
+## § 1501
+<!-- {"label":"§ 1501","id":"NOR12019253","since":"1812-01-01"} -->
+
+§ 1501. Auf die Verjährung ist, ohne Einwendung der Parteyen, von Amts wegen kein Bedacht zu nehmen.
+
+## § 1502
+<!-- {"label":"§ 1502","id":"NOR12019255","since":"1812-01-01"} -->
+
+**Entsagung oder Verlängerung der Verjährung.**
+§ 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
