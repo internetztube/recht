@@ -395,8 +395,7 @@ Visakategorie
 geltenden
 Gebühr.
 5. Aufenthaltsvisum (Visum D) ...................... 600 S.
-(2) 1. Die Erteilung von Einreisetiteln gemäß Abs. 1 sowie die Ausstellung von Diplomatenvisa und Dienstvisa, sind von den Verwaltungsabgaben
-des Bundes befreit;
+(2) 1. Die Erteilung von Einreisetiteln gemäß Abs. 1 sowie die Ausstellung von Diplomatenvisa und Dienstvisa, sind von den Verwaltungsabgaben des Bundes befreit;
 2. Einreisetitel gemäß Abs. 1, wenn diese der Wahrung kultureller, außenpolitischer, entwicklungspolitischer, humanitärer oder sonstiger erheblicher öffentlicher Interessen dienen oder dafür eine völkerrechtliche Verpflichtung besteht, sowie Diplomatenvisa und Dienstvisa, sofern Gegenseitigkeit besteht, sind von den Gebühren befreit.
 (3) Die Gebührenschuld für die Erteilung von Einreisetiteln gemäß Abs. 1 entsteht mit der Hinausgabe (Aushändigung) durch die Behörde. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Einreisetitel ausgestellt wird. Die Behörde darf den Einreisetitel nur nach erfolgter Entrichtung der Gebühr aushändigen.
 (4) Erfolgt die Ausstellung des Einreisetitels gemäß Abs. 1 durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je erteiltem Einreisetitel ein Pauschalbetrag von 30 S zu.
@@ -407,30 +406,32 @@ Tarifpost
 9 Reisedokumente
 (1) Reisepässe
 1. gewöhnlicher Reisepass, Fremdenpass,
-Konventionsreisepass ............................ 490 S,
-2. Verlängerung der Gültigkeitsdauer ............... 390 S,
-3. Erweiterung des Geltungsbereiches ............... 375 S,
-4. nachträgliche Miteintragung von Kindern ......... 195 S,
+Konventionsreisepass .............................. 950 S,
+2. Verlängerung der Gültigkeitsdauer ................. 850 S,
+3. Erweiterung des Geltungsbereiches ................. 835 S,
+4. nachträgliche Miteintragung von Kindern ........... 360 S,
 5. sonstige über Antrag erfolgte Änderungen oder
-Ergänzungen, ohne Rücksicht auf deren Anzahl .... 180 S.
+Ergänzungen, ohne Rücksicht auf deren Anzahl ...... 360 S,
+6. Ausstellung eines Identitätsausweises ............. 780 S.
 (2) Passersätze
-1. Personalausweis ................................. 320 S,
-2. Sammelreisepass ................................. 300 S
-plus 15 S
-pro Person,
+1. Personalausweis ................................... 780 S,
+2. Sammelreisepass ................................... 300 S
+plus
+50 S pro
+Person,
 mindestens
-jedoch 70 S,
-3. sonstiger Passersatz (zB Grenzkarte,
-Ausflugsschein)
-a) Bewilligung zum einmaligen Grenzübertritt .... 10 S,
+jedoch
+450 S,
+3. sonstiger Passersatz (zB Grenzkarte, Ausflugsschein)
+a) Bewilligung zum einmaligen Grenzübertritt ...... 15 S,
 b) Bewilligung zum mehrmaligen Grenzübertritt
 - bei einer Gültigkeitsdauer bis zu einem
-halben Jahr ................................ 20 S,
+halben Jahr .................................. 30 S,
 - bei einer Gültigkeitsdauer von mehr als
-einem halben Jahr .......................... 30 S,
+einem halben Jahr ............................ 45 S,
 c) Bewilligung zum mehrmaligen Grenzübertritt im
 Ausflugsverkehr für mehrere Personen
-(Sammelausflugsschein) je Person ............. 15 S.
+(Sammelausflugsschein) je Person ............... 25 S.
 (3) Die Ausstellung der in den Abs. 1 und 2 angeführten Schriften
 und die Vornahme der darin angeführten Amtshandlungen sind von den
 Verwaltungsabgaben des Bundes befreit.
@@ -439,17 +440,20 @@ des Reisedokumentes durch die Behörde. Gebührenschuldner ist
 derjenige, für den oder in dessen Interesse das Reisedokument
 ausgestellt wird. Die Behörde darf das Reisedokument nur nach
 erfolgter Entrichtung der Gebühr aushändigen.
-(5) Erfolgt die Ausstellung des Reisedokumentes durch eine Behörde
+(5) Erfolgt die Ausstellung des Reisedokuments durch eine Behörde
 eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft
 je Reisedokument ein Pauschalbetrag zu. Dieser beträgt in den Fällen
-- des Abs. 1 Z 1 ................................... 130 S,
-- des Abs. 1 Z 2 ................................... 30 S,
-- des Abs. 1 Z 3 und 4 ............................. 15 S,
-- des Abs. 2 Z 1 ................................... 20 S,
-- des Abs. 2 Z 2 ................................... 15 S je
+- des Abs. 1 Z 1 ..................................... 590 S,
+- des Abs. 1 Z 2 ..................................... 490 S,
+- des Abs. 1 Z 3 ..................................... 475 S,
+- des Abs. 1 Z 4 ..................................... 180 S,
+- des Abs. 1 Z 6 ..................................... 420 S,
+- des Abs. 2 Z 1 ..................................... 480 S,
+- des Abs. 2 Z 2 ..................................... 50 S je
 Person,
 mindestens
-jedoch 70 S.
+jedoch
+450 S.
 In den Fällen des Abs. 2 Z 3 steht der Gebietskörperschaft der gesamte Betrag zu.
 Tarifpost
 10 Übersetzungen,
@@ -567,29 +571,30 @@ der jeweils geltenden Fassung) .................... 360 S.
 Tarifpost
 16 Führerscheine
 (1) Führerscheine, ausgestellt
-1. auf Grund der Erteilung der Lenkberechtigung .... 660 S,
+1. auf Grund der Erteilung der Lenkberechtigung ...... 760 S,
 ausgenommen solche gemäß § 22 Abs. 1 FSG, BGBl. I
 Nr. 120/1997, in der jeweils geltenden Fassung,
-2. als Duplikat .................................... 540 S,
+2. als Duplikat ...................................... 630 S,
 3. auf Grund der Umschreibung einer ausländischen
-Lenkberechtigung ................................ 660 S,
+Lenkberechtigung .................................. 760 S,
 4. auf Grund der Verlängerung einer befristeten
-Lenkberechtigung ................................ 540 S,
+Lenkberechtigung .................................. 630 S,
 ausgenommen solche gemäß §§ 20 Abs. 4 oder 21
 Abs. 2 FSG, BGBl. I Nr. 120/1997, in der jeweils
 geltenden Fassung,
 5. auf Grund der Ausdehnung der Lenkberechtigung auf
-weitere Klassen oder Unterklassen ............... 540 S,
+weitere Klassen oder Unterklassen ................. 630 S,
 6. auf Grund von sonstigen Änderungen oder
-Ergänzungen, ohne Rücksicht auf ihre Anzahl ..... 540 S.
+Ergänzungen, ohne Rücksicht auf ihre Anzahl ....... 630 S.
 (2) 1. Vornahme von Änderungen oder Ergänzungen in
 einem Führerschein, ohne Rücksicht auf ihre
-Anzahl ...................................... 360 S,
+Anzahl ........................................ 450 S,
 2. Wiederausfolgung des Führerscheines nach
-Ablauf der Entziehungsdauer ................. 410 S.
-(3) Ausstellung eines Mopedausweises für eine Person, die das 6. Lebensjahr noch nicht vollendet hat 410 S.
+Ablauf der Entziehungsdauer ................... 500 S.
+(3) Ausstellung eines Mopedausweises für eine Person,
+die das 16. Lebensjahr noch nicht vollendet hat ........ 500 S.
 (4) Die in den Abs. 1 bis 3 angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
-(5) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages gilt § 14 Tarifpost 9 Abs. 4 und 5 sinngemäß mit der Maßgabe, dass der Pauschalbetrag in den Fällen des Abs. 1 Z 1 und 3 je Schrift 200 S, in allen anderen Fällen 180 S je Schrift oder Amtshandlung beträgt. Die Behörde darf den Führerschein oder den Mopedausweis nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(5) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages gilt § 14 Tarifpost 9 Abs. 4 und 5 sinngemäß mit der Maßgabe, dass der Pauschalbetrag in den Fällen des Abs. 1 Z 1 und 3 je Schrift 300 S, in allen anderen Fällen 270 S je Schrift oder Amtshandlung beträgt. Die Behörde darf den Führerschein oder den Mopedausweis nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
 17 Katastralumschreibungen
 (Anm.: Aufgehoben durch § 58 Z 3 BG, BGBl. Nr. 306/1968)
