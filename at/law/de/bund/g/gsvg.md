@@ -62,7 +62,7 @@ aus, so erstreckt sich ihre Pflichtversicherung in der Kranken- und Pensionsvers
 (5) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 handelt, stehen den Pflichtversicherten in der Pensionsversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40022763","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40055172","since":"2004-07-01","amended_by":"BGBl. I Nr. 105/2004"} -->
 
 **Ausnahmen von der Pflichtversicherung**
 § 4. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung sind ausgenommen:
@@ -94,7 +94,7 @@ Die Ausnahme tritt frühestens mit Beginn des Kalenderjahres, in dem der Antrag 
 (5) War die Pflichtversicherung in einer anderen gesetzlichen Krankenversicherung bzw. die Mitgliedschaft zu einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers nicht länger als sechs Monate unterbrochen oder waren die Voraussetzungen für eine Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz nicht länger als sechs Monate weggefallen, so lebt die Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz im Sinne des Abs. 4 wieder auf.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40049994","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40055173","since":"2004-07-01","amended_by":"BGBl. I Nr. 105/2004"} -->
 
 **Ausnahmen von der Pflichtversicherung für einzelne Berufsgruppen**
 § 5. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung oder in der Kranken- oder Pensionsversicherung sind Personen ausgenommen, wenn diese Personen auf Grund ihrer Zugehörigkeit zu einer gesetzlichen beruflichen Vertretung (Kammer) und auf Grund der Ausübung einer selbständigen Erwerbstätigkeit im Sinne des § 2 Abs. 1 Z 4 Anspruch auf Leistungen haben, die den Leistungen nach diesem Bundesgesetz gleichartig oder zumindest annähernd gleichwertig sind, und zwar
@@ -409,7 +409,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40049996","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 25","id":"NOR40055174","since":"2004-07-01","amended_by":"BGBl. I Nr. 105/2004"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -1521,21 +1521,16 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 § 111. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der Erwerbsunfähigkeit und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40011958","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
+<!-- {"label":"§ 112","id":"NOR40043304","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Leistungen**
-§ 112. (1) In der Pensionsversicherung nach diesem Bundesgesetz sind zu gewähren:
-- 1. aus den Versicherungsfällen des Alters
-  - a) die Alterspension (§ 130),
-  - b) die vorzeitige Alterspension bei langer Versicherungsdauer (§ 131),
-  - c) die vorzeitige Alterspension bei Arbeitslosigkeit (§ 131a),
-  - d) die Gleitpension (§ 131b);
-(Anm.: lit. e aufgehoben durch BGBl. I Nr. 43/2000)
-- 2. aus dem Versicherungsfall der Erwerbsunfähigkeit die Erwerbsunfähigkeitspension (§ 132);
+§112. (1) In der Pensionsversicherung nach diesem Bundesgesetz sind zu gewähren:
+- 1. aus dem Versicherungsfall des Alters die Alterspension;
+- 2. aus dem Versicherungsfall der Erwerbsunfähigkeit die Erwerbsunfähigkeitspension (§132);
 - 3. aus dem Versicherungsfall des Todes
-  - a) die Hinterbliebenenpensionen (§ 135),
-  - b) die Abfindung (§ 148a).
-(2) Der Versicherungsträger trifft überdies Maßnahmen der Rehabilitation (§ 158); er kann Maßnahmen der Gesundheitsvorsorge (§ 169) treffen.
+  - a) die Hinterbliebenenpensionen (§135),
+  - b) die Abfindung (§148a).
+(2) Der Versicherungsträger trifft überdies Maßnahmen der Rehabilitation (§158); er kann Maßnahmen der Gesundheitsvorsorge (§169) treffen.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12116037","since":"1996-09-01","amended_by":"BGBl. I Nr. 139/1998"} -->
@@ -1701,7 +1696,7 @@ Beitragszeit der freiwilligen Versicherung.
   - b) die Z 2 und 3 anzuwenden, so ist dieser Monat als Versicherungsmonat sowohl gemäß Z 2 als auch gemäß Z 3 zu zählen.
 
 ## § 119a
-<!-- {"label":"§ 119a","id":"NOR40034695","since":"2002-09-01","amended_by":"BGBl. I Nr. 141/2002"} -->
+<!-- {"label":"§ 119a","id":"NOR40043315","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Berücksichtigung von Versicherungsmonaten**
 § 119a. (1) Für die Bildung der Bemessungsgrundlagen (§§ 122 und 123), die Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages (§ 125), die Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage (§ 127) und für die Bemessung des Steigerungsbetrages (§ 139) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
@@ -1710,7 +1705,7 @@ leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 116a
 Beitragsmonat der freiwilligen Versicherung,
 Ersatzmonat nach den §§ 116a und 116b,
 leistungsunwirksamer Ersatzmonat.
-(2) Für die Feststellung und Erfüllung der Wartezeit (§ 120) und für die Erfüllung der Anspruchsvoraussetzungen nach den §§ 131 Abs. 1 Z 2, 131a Abs. 1 Z 2 und 131b Abs. 1 Z 1 sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+(2) Für die Feststellung und Erfüllung der Wartezeit (§ 120) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
 Beitragsmonat der Pflichtversicherung,
 Ersatzmonat nach den §§ 116a und 116b, der als Beitragsmonat (der Pflichtversicherung) zu berücksichtigen ist,
 leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 116a und 116b,
@@ -1720,7 +1715,7 @@ leistungsunwirksamer Ersatzmonat.
 (3) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung, geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 139) als leistungswirksamer Ersatzmonat zu zählen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40050011","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 120","id":"NOR40050012","since":"2004-07-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Wartezeit**
 § 120. (1) Der Anspruch auf jede der im § 112 Abs. 1 angeführten Leistungen ist, abgesehen von den im 2. Unterabschnitt festgesetzten besonderen Voraussetzungen, an die allgemeine Voraussetzung geknüpft, daß die Wartezeit durch Versicherungsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a des Allgemeinen Sozialversicherungsgesetzes, soweit sie zwölf Versicherungsmonate überschreiten, im Sinne des § 119 erfüllt ist.
@@ -1899,35 +1894,17 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 101/2000)
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40018002","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 130","id":"NOR40043325","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **2. Unterabschnitt:**
 **Besondere Bestimmungen**
 **Alterspension**
 § 130. (1) Anspruch auf Alterspension hat der Versicherte nach Vollendung des 65. Lebensjahres (Regelpensionsalter), die Versicherte nach Vollendung des 60. Lebensjahres (Regelpensionsalter), wenn die Wartezeit (§ 120) erfüllt ist.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 101/2000)
-(3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 131a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 131) oder eine Gleitpension (§ 131b) besteht.
-
-## § 131
-<!-- {"label":"§ 131","id":"NOR40022783","since":"2002-01-01"} -->
-
-**Vorzeitige Alterspension bei langer Versicherungsdauer**
-§ 131. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
-- 1. die Wartezeit (§ 120) erfüllt ist,
-  - 2. a) am Stichtag 450 für die Bemessung der Leistung zu berücksichtigende Versicherungsmonate oder
-  - b) 420 Beitragsmonate der Pflichtversicherung erworben sind, wobei die im § 120 Abs. 7 genannten Ersatzzeiten als Beitragszeiten der Pflichtversicherung gelten,
-(Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
-- 4. der (die) Versicherte am Stichtag (§ 113 Abs. 2) weder der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und (oder) dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegt noch aus sonstigen selbständigen oder unselbständigen Erwerbstätigkeiten ein Erwerbseinkommen bezieht, das das gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes jeweils in Betracht kommende Monatseinkommen übersteigt. Eine Pflichtversicherung auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes bleibt hiebei außer Betracht, sofern das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes jeweils in Betracht kommende Monatseinkommen nicht übersteigt; das gleiche gilt für eine Pflichtversicherung in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz, wenn der Einheitswert des land(forst)wirtschaftlichen Betriebes 2 400 € nicht übersteigt. Eine Pflichtversicherung für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) gemäß § 11 Abs. 2 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes bleibt ebenfalls außer Betracht.
-(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. Zeiten, in denen die Pflichtversicherung in der Pensionsversicherung
-- 1. nach § 471h ASVG trotz Nichtüberschreitung der Geringfügigkeitsgrenze (§ 5 Abs. 2 ASVG) oder
-- 2. nach § 2 Abs. 1 Z 4 trotz Nichtüberschreitung des zwölffachen Betrages nach § 5 Abs. 2 Z 2 ASVG bei Einkünften nach § 25 Abs. 1 aus dieser Erwerbstätigkeit
-(weiter) besteht, führen nicht zum Wegfall der Pension; in den Fällen der Z 2 gilt dies jedoch nur dann, wenn sowohl die Aufnahme der Ausübung der Erwerbstätigkeit als auch deren Unterbrechung oder Beendigung rechtzeitig (§ 18) gemeldet wird.
-(3) Als Zeiten einer Erwerbstätigkeit im Sinne des Abs. 2 gelten auch Zeiten des Bezuges einer Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung).
-(4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 139 ermittelte Pension zu diesem Zeitpunkt gemäß § 143 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 130 Abs. 1.
-(5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40050014","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 132","id":"NOR40050016","since":"2004-07-01","amended_by":"BGBl. I Nr. 145/2003"} -->
 
 **Erwerbsunfähigkeitspension**
 § 132. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
@@ -2087,7 +2064,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40021960","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 145","id":"NOR40060151","since":"2004-07-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 145. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -3182,7 +3159,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
 ## § 229d
-<!-- {"label":"§ 229d","id":"NOR12113599","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 229d","id":"NOR40055176","since":"2004-07-01","amended_by":"BGBl. I Nr. 105/2004"} -->
 
 **Mitwirkung für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension**
 § 229d. Die zur Durchführung der im § 145 Abs. 5 genannten Rechtsvorschriften zuständigen Stellen gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 183.
@@ -4165,7 +4142,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Abweichend von § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt an die Stelle des ab 1. Jänner 2004 geltenden Prozentsatzes von 203% im Kalenderjahr 2004 der Prozentsatz von 216%.
 
 ## § 298
-<!-- {"label":"§ 298","id":"NOR40060154","since":"2004-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 298","id":"NOR40060155","since":"2004-07-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Schlussbestimmungen zu Art. 74 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 298. (1) Es treten in Kraft:
