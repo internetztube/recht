@@ -13,7 +13,7 @@ language_status: "official"
 # Teilpensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12112855","since":"2001-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40031423","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Artikel 13**
 **Bundesgesetz über das Zusammentreffen von öffentlich-rechtlichen**
@@ -29,7 +29,7 @@ gebührt;
 - 3. Pensionistin oder Pensionist: Person, die Anspruch auf eine oder mehrere Pensionen hat;
 - 4. Erwerbseinkommen:
   - a) das Entgelt aus einer unselbständigen Erwerbstätigkeit,
-  - b) das Einkommen aus einer selbständigen Erwerbstätigkeit, ausgenommen Ansprüche aus der Verwertung von Urheberrechten, sowie
+  - b) das Einkommen aus einer selbständigen Erwerbstätigkeit sowie
   - c) die Bezüge der
     - aa) im § 1 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997,
     - bb) im § 1 Abs. 1 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997,
@@ -102,7 +102,7 @@ von allen weiteren Beträgen ........................... 50%.
 § 5. Die im § 2 genannten Beträge sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40020547","since":"2001-01-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40031425","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **3. Abschnitt**
 **Übergangs- und Schlußbestimmungen**
@@ -126,6 +126,7 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 2. Jänner 1942 bis 1. April 1942 ................. 732.
 2. April 1942 bis 1. Juli 1942 ................... 734.
 2. Juli 1942 bis 1. Oktober 1942 ................. 736.
+(5) Auf Pensionen, die vor dem 1. Jänner 2003 neu angefallen sind, ist § 1 Z 4 lit. b in der bis zum Ablauf des 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12112861","since":"2001-01-01"} -->
