@@ -132,6 +132,13 @@ language_status: "official"
 (2) Die Bestimmungen des § 111 sind auch auf andere als die im § 111 bezeichneten Personen bei Verstößen gegen die ihnen auf Grund dieses Bundesgesetzes obliegende Melde-, Anzeige- und Auskunftspflicht anzuwenden.
 (3) Für Geldstrafen, die über einen Bevollmächtigten verhängt werden, haftet der Dienstgeber zur ungeteilten Hand mit dem Bestraften.
 
+## § 118
+<!-- {"label":"§ 118","id":"NOR12093596","since":"1967-01-01"} -->
+
+§ 118. (1) An Stelle der Anstaltspflege kann neben der Krankenbehandlung und gegebenenfalls neben dem Krankengeld Hauspflege (§ 151) gewährt werden.
+(2) Zahnbehandlung und Zahnersatz sowie Hilfe bei körperlichen Gebrechen werden nach Maßgabe der Bestimmungen der §§ 153 und 154 gewährt.
+(3) Überdies können Leistungen der erweiterten Heilfürsorge (§ 155) und Leistungen zur Verhütung des Eintrittes und der Verbreitung von Krankheiten (§ 156) gewährt werden.
+
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12093598","since":"1956-01-01"} -->
 
@@ -666,6 +673,30 @@ language_status: "official"
 § 478. (1) Die Versicherungsanstalt der österreichischen Eisenbahnen ist berechtigt, für in der Pensionsversicherung pflichtversicherte Bedienstete der Österreichischen Bundesbahnen und der Versicherungsanstalt selbst eine zusätzliche Pensionsversicherung durchzuführen.
 (2) Die Durchführung der zusätzlichen Pensionsversicherung wird durch ein besonderes Bundesgesetz geregelt. Bis zum Inkrafttreten des besonderen Bundesgesetzes ist die zusätzliche Pensionsversicherung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und auf die wirtschaftlichen Bedürfnisse der Versicherten durch die Satzung des Versicherungsträgers zu regeln.
 
+## § 479a
+<!-- {"label":"§ 479a","id":"NOR12094068","since":"1967-01-01","amended_by":"BGBl. Nr. 67/1967"} -->
+
+**ABSCHNITT IIa**
+**Krankenversicherung der öffentlich-rechtlichen Bediensteten der Wiener Stadtwerke – Verkehrsbetriebe**
+**Pflichtversicherung**
+§ 479a. (1) Unbeschadet der in § 26 Abs. 1 Z. 3 geregelten sachlichen Zuständigkeit der Betriebskrankenkasse der Wiener Verkehrsbetriebe sind bei diesem Versicherungsträger die nachstehend bezeichneten Gruppen von Personen in der Krankenversicherung pflichtversichert:
+- 1. Die in einem öffentlich-rechtlichen Dienstverhältnis stehenden Bediensteten der Wiener Stadtwerke – Verkehrsbetriebe mit Ausnahme der rechtskundigen Beamten, der im technischen Dienst sowie im Verwaltungs- und Kanzleidienst tätigen Beamten und der Ärzte;
+- 2. Personen, die von den Wiener Stadtwerken – Verkehrsbetriebe einen Ruhe(Versorgungs)genuß oder eine außerordentliche, nicht auf einem Rechtsanspruch beruhende Zuwendung erhalten, sofern der Ruhe(Versorgungs)genuß beziehungsweise die außerordentliche Zuwendung von einer Beschäftigung abgeleitet wird, welche die Pflichtversicherung nach Z. 1 begründet hat oder bei früherem Wirksamkeitsbeginn der Bestimmungen der Z. 1 über die Versicherungspflicht begründet hätte.
+(2) Für die Durchführung der Krankenversicherung der im Abs. 1 genannten Personen und für die sonstigen Rechtsverhältnisse der Betriebskrankenkasse der Wiener Verkehrsbetriebe als Träger dieser Krankenversicherung gelten, soweit im folgenden nichts Abweichendes bestimmt wird, die Vorschriften des Ersten, Zweiten, Fünften, Sechsten, Siebenten, Achten und Zehnten Teiles dieses Bundesgesetzes.
+
+## § 479b
+<!-- {"label":"§ 479b","id":"NOR12094069","since":"1967-01-01","amended_by":"BGBl. Nr. 67/1967"} -->
+
+**Beginn und Ende der Pflichtversicherung**
+§ 479b. (1) Die Krankenversicherung der im § 479a Abs. 1 Z. 1 genannten Personen beginnt mit der Aufnahme in das öffentlich-rechtliche Dienstverhältnis. Die Krankenversicherung der im § 479a Abs. 1 Z. 2 genannten Personen beginnt mit dem Anfall des Ruhe(Versorgungs)genusses oder der außerordentlichen, nicht auf einem Rechtsanspruch beruhenden Zuwendung.
+(2) Die Krankenversicherung endet mit dem Ausscheiden aus dem öffentlich-rechtlichen Dienstverhältnis beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig ein Ruhe(Versorgungs)genuß oder eine außerordentliche, nicht auf einem Rechtsanspruch beruhende Zuwendung ausgezahlt wird.
+
+## § 479c
+<!-- {"label":"§ 479c","id":"NOR12094070","since":"1967-01-01","amended_by":"BGBl. Nr. 67/1967"} -->
+
+**Meldungen und Auskunftspflicht**
+§ 479c. Die Bestimmungen im Ersten Teil dieses Bundesgesetzes über Meldungen und Auskunftspflicht gelten mit der Maßgabe, daß die Wiener Stadtwerke – Verkehrsbetriebe auch hinsichtlich der im § 479a Abs. 1 Z. 2 angeführten Versicherten die Verpflichtungen eines Dienstgebers zu erfüllen haben.
+
 ## § 480a
 <!-- {"label":"§ 480a","id":"NOR12094074","since":"1962-01-01"} -->
 
@@ -762,11 +793,13 @@ language_status: "official"
 **Übernahme der Ansprüche und Anwartschaften aus der Ruhestands- und Hinterbliebenenversorgung der Notarkasse in München.**
 § 495. In der Pensionsversicherung bei der Versicherungsanstalt des österreichischen Notariates übernommene Anwartschaften der Ruhestands- und Hinterbliebenenversorgung der ehemaligen Notarkasse in München werden bei Eintritt des Versicherungsfalles in der Leistung nach den Bestimmungen des Notarversicherungsgesetzes 1938 in der jeweils geltenden Fassung über die Pensionsversicherung berücksichtigt. Hiebei gelten die bei der Notarkasse in der Zeit vom 1. Juli 1939 bis 9. April 1945 erworbenen Dienstzeiten (auch die Zeiten eines Anwärterdienstes) als anrechenbare Beitragszeiten. Soweit für die Bemessung der Leistungen die Monatseinkommen zugrunde zu legen sind, von denen der veränderliche Beitrag gemäß § 36 Abs. 2 des Notarversicherungsgesetzes 1938 zu bemessen gewesen wäre, tritt an deren Stelle der auf den Monat entfallende Teil der Jahreseinkünfte, von denen in dem betreffenden Jahre der veränderliche Teil der Abgabe zur Notarkasse bemessen worden ist.
 
-## § 496
-<!-- {"label":"§ 496","id":"NOR12094092","since":"1956-01-01"} -->
+## § 497
+<!-- {"label":"§ 497","id":"NOR12094093","since":"1967-01-01"} -->
 
-**Versicherungsbeiträge.**
-§ 496. Bemessungsgrundlage für den veränderlichen Beitrag der Notare (§ 36 Abs. 2 lit. b des Notarversicherungsgesetzes 1938 in der jeweils geltenden Fassung) sind die nach den Vorschriften über die Einkommensteuer versteuerbaren Einkünfte des Vormonates aus dem Notariate; im übrigen bleiben die Vorschriften über den veränderlichen Beitrag unverändert.
+**Pensionsversicherung nach diesem Bundesgesetz und Pensionsversicherung nach dem Notarversicherungsgesetz.**
+§ 497. (1) Bei der Feststellung eines Überweisungsbetrages (§ 308) aus der Pensionsversicherung nach diesem Bundesgesetz sind die in der Pensionsversicherung nach dem Notarversicherungsgesetz 1938 in der jeweils geltenden Fassung erworbenen Beitragsmonate für die Anrechenbarkeit der Versicherungsmonate in gleicher Weise zu berücksichtigen wie Beitragsmonate der Pensionsversicherung nach diesem Bundesgesetz.
+(2) § 12 Abs. 1 und § 24b Abs. 2 des Notarversicherungsgesetzes 1938 in der am 31. Dezember 1955 geltenden Fassung werden aufgehoben. Im § 24 Abs. 1 des gleichen Gesetzes sind die Worte „unbeschadet der Bestimmungen des § 70 des Bundesgesetzes, betreffend die gewerbliche Sozialversicherung“ zu streichen. § 24c Abs. 5 letzter Satz des bezeichneten Gesetzes hat zu lauten: „§ 24b Abs. 1 letzter Satz ist entsprechend anzuwenden.“
+(3) Die Bestimmungen des Abs. 1 gelten für Überweisungsbeträge aus der Pensionsversicherung nach diesem Bundesgesetz, wenn der Stichtag (§ 308 Abs. 4) nach dem Inkrafttreten des vorliegenden Bundesgesetzes liegt.
 
 ## § 499
 <!-- {"label":"§ 499","id":"NOR12094095","since":"1956-01-01"} -->
@@ -1033,47 +1066,53 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161016","since":"1966-07-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161017","since":"1967-01-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 168/1966, zu BGBl. Nr. 189/1955)**
-Die Bestimmungen des Artikels I Z. 7 bis 13 sind auch anzuwenden, wenn der Versicherungsfall der Krankheit beziehungsweise der Arbeitsunfähigkeit infolge Krankheit vor dem Wirksamkeitsbeginn dieses Bundesgesetzes eingetreten ist und der Anspruch auf Anstaltspflege am 30. Juni 1966 noch nicht erschöpft war.
+**(Anm.: aus BGBl. Nr. 67/1967, zu BGBl. Nr. 189/1955)**
+(1) Die Bestimmungen des Artikels I Z. 9 bis 11, 13, 15 bis 17 und 19 dieses Bundesgesetzes sind auch anzuwenden, wenn der Versicherungsfall der Krankheit vor dem Wirksamkeitsbeginn dieses Bundesgesetzes eingetreten ist und der Anspruch auf Krankenbehandlung am 31. Dezember 1966 noch nicht erschöpft war.
+(2) Die Bestimmung des Artikels I Z. 12 dieses Bundesgesetzes ist auf Antrag ab 1. Jänner 1967 auch anzuwenden, wenn Anspruch auf die Leistungen der Krankenversicherung für Angehörige am 31. Dezember 1966 nur deswegen nicht bestanden hat, weil der Angehörige an diesem Tage das 26. Lebensjahr bereits überschritten hatte.
+(3) Die Bestimmung des Artikels I Z. 20 dieses Bundesgesetzes ist auf Antrag auch auf Versicherungsfälle anzuwenden, die vor dem 1. Jänner 1967 eingetreten sind.
+(4) Die Bestimmung des Artikels I Z. 26 dieses Bundesgesetzes ist auf Antrag auch auf Versicherungsfälle anzuwenden, in denen der Stichtag vor dem 1. Jänner 1967 liegt beziehungsweise der Versicherungsfall vor dem 1. Jänner 1956 eingetreten ist.
+(5) In den Fällen der Abs. 3 und 4 gebührt die Leistung ab 1. Jänner 1967, wenn der Antrag bis 31. Juli 1967 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten.
+(6) Leistungen aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, bei denen der Stichtag vor dem 1. Jänner 1967 liegt und zu denen ein besonderer Steigerungsbetrag auf Grund der gemäß § 248 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes aufgewerteten Beiträge gebührt, sind mit Wirksamkeit ab 1. Jänner 1967 unter Berücksichtigung der seit dem Leistungsanfall beziehungsweise seit dem Stichtag jeweils in Geltung gestandenen Neubemessungs(Neuberechnungs)vorschriften nach Maßgabe der folgenden Bestimmungen neu zu berechnen:
+- a) an Stelle des besonderen Steigerungsbetrages gebühren für die diesem zugrunde gelegten Zeiten Steigerungsbeträge nach § 261 Abs. 3 beziehungsweise § 284 Abs. 3 beziehungsweise § 285 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes;
+- b) liegen mehrere Bemessungsgrundlagen vor, ist der Ermittlung der Steigerungsbeträge nach lit. a die Bemessungsgrundlage nach § 238 des Allgemeinen Sozialversicherungsgesetzes oder, wenn dies für den Leistungsberechtigten günstiger ist, die Bemessungsgrundlage nach § 240 des Allgemeinen Sozialversicherungsgesetzes zugrunde zu legen.
+(7) Ergibt die Neuberechnung nach Abs. 6 einen niedrigeren monatlichen Pensionsbetrag, als er nach den bisherigen Bestimmungen gebührt, so ist bei sonst unverändertem Sachverhalt die monatliche Pension in dem Ausmaß weiter zu gewähren, das sich nach den bisherigen Bestimmungen ergibt.
+(8) Zu der nach Abs. 6 neu berechneten Leistung treten die Steigerungsbeträge hinzu, die für jene Beiträge gebühren, die nach dem 31. März 1952 bis zum Eintritt des Versicherungsfalles, längstens jedoch für die Zeit bis zum 31. März 1959, nachentrichtet wurden, es sei denn, daß für den gleichen Zeitraum bereits Ersatzzeiten nach § 62 Abs. 1 Z. 3 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes oder nach § 60 Abs. 1 Z. 3 des Landwirtschaftlichen Zuschußrentenversicherungsgesetzes berücksichtigt wurden.
+(9) Die Bestimmungen der Abs. 6 bis 8 gelten bei Anwendung der Bestimmungen des § 506 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Artikels I Z. 44 entsprechend.
+(10) Personen, die erst auf Grund der Bestimmungen des Artikels I Z. 42 dieses Bundesgesetzes Anspruch auf eine Leistung aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz erhalten, gebührt diese Leistung ab 1. Jänner 1967, wenn der Antrag bis zum 31. Dezember 1967 gestellt wird, sonst ab dem auf die Antragstellung folgenden Tag. Befindet sich der Antragsteller im Zeitpunkt der Antragstellung in Auswirkung einer aus den Gründen des § 500 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes erfolgten Auswanderung noch im Ausland, ist das Zutreffen der Voraussetzungen für den Leistungsanspruch abweichend von der Bestimmung des § 223 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes zum Zeitpunkt des Eintrittes des Versicherungsfalles zu prüfen.
+(11) Die Bestimmungen des § 502 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Artikels I Z. 42 dieses Bundesgesetzes sind auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 1966 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 1967, wenn der Antrag bis 31. Dezember 1967 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+(12) In Fällen, in denen der Stichtag nach dem 31. Dezember 1966 liegt, gelten Zeiten, für die gemäß § 502 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1966 in Geltung gestandenen Fassung durch Nachzahlung von Beiträgen Steigerungsbeträge erworben wurden, als Beitragszeiten der Pflichtversicherung nach § 251 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Artikels I Z. 25 dieses Bundesgesetzes, und zwar in dem Zweig der Pensionsversicherung, den der Versicherungsträger durchführt, der den Erwerb der Steigerungsbeträge bewilligt hat.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161015","since":"1965-07-30"} -->
+<!-- {"label":"Art. 3","id":"NOR12161018","since":"1967-01-01"} -->
 
 **Artikel III**
-**(Anm.: aus BGBl. Nr. 220/1965, zu BGBl. Nr. 189/1955)**
-(1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, mit dem der Kundmachung folgenden Tag in Kraft.
-(2) Es treten in Kraft
-- a) mit 1. September 1965 die Bestimmungen des Art. I Z. 13 und des Art. II;
-- b) mit 1. April 1966 die Bestimmungen des Art. I Z. 2, 3, 9, 10 und 14.
-(3) Die Bestimmungen des Art. I Z. 15 lit. b bis e treten mit der Maßgabe in Kraft, daß die Hauptversammlung und der Präsidialausschuß des Hauptverbandes der österreichischen Sozialversicherungsträger die ihnen obliegenden Geschäfte bis längstens 30. Juni 1966 in der Zusammensetzung fortzuführen haben, die sich aus den am Tage der Kundmachung dieses Bundesgesetzes in Geltung gestandenen Rechtsvorschriften ergeben hat.
+**(Anm.: aus BGBl. Nr. 67/1967, zu BGBl. Nr. 189/1955)**
+(1) Von dem nach Anwendung des § 80 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes verbleibenden Restbetrag an Bundesbeitrag für das Jahr 1966 erhält die Land- und Forstwirtschaftliche Sozialversicherungsanstalt vor Durchführung des § 80 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes einen Betrag von 44,6 Millionen Schilling als außerordentlichen Bundesbeitrag, der einer Bindung im Sinne des § 80 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes nicht unterliegt.
+(2) Der ohne Berücksichtigung der Abzweigung gemäß Abs. 1 auf die einzelnen Versicherungsträger nach Durchführung des § 80 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes entfallende Restbetrag an Bundesbeitrag für das Jahr 1966 vermindert sich bei der
+Pensionsversicherungsanstalt der Arbeiter um 20,6 Millionen Schilling
+Versicherungsanstalt der österreichischen Eisenbahnen um 0,6 Millionen Schilling
+Pensionsversicherungsanstalt der Angestellten um 20,5 Millionen Schilling
+Versicherungsanstalt des österreichischen Bergbaues um 2,9 Millionen Schilling.
+(3) Aufwände und Erträge (Einnahmen) aus der Abrechnung der Ersatzansprüche nach § 247 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1965 in Geltung gestandenen Fassung bleiben bei der Anwendung der Bestimmungen des § 80 des Allgemeinen Sozialversicherungsgesetzes für das Jahr 1966 und die folgenden Jahre außer Betracht.
+(4) Ist die Frist zur Stellung eines Antrages nach § 308 des Allgemeinen Sozialversicherungsgesetzes vor dem 1. Jänner 1967 abgelaufen, ohne daß innerhalb dieser Frist ein Antrag auf Leistung des Überweisungsbetrages gestellt worden ist, so ist der Antrag noch bis zum 31. Dezember 1967 zulässig.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161011","since":"1965-05-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161019","since":"1967-01-01"} -->
 
 **Artikel IV**
-**Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 96/1965, zu BGBl. Nr. 189/1955)**
-(1) Personen, die am 31. Dezember 1965 nach den in diesem Zeitpunkt geltenden Vorschriften pflichtversichert waren, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr pflichtversichert wären, bleiben pflichtversichert, solange die Beschäftigung, welche die Pflichtversicherung nach den bisherigen Vorschriften begründet hat, weiter ausgeübt wird. Im übrigen sind die Bestimmungen dieses Bundesgesetzes auf eine solche Pflichtversicherung anzuwenden, jedoch kann der Versicherte bis 30. Juni 1966 bei dem für die Einhebung der Beiträge in Betracht kommenden Versicherungsträger den Antrag stellen, aus der Pflichtversicherung ausgeschieden zu werden; einem solchen Antrag hat der Versicherungsträger mit Wirkung von dem auf den Antrag folgenden Monatsersten stattzugeben.
-(2) Die Bestimmung des Art. I Z. 8 lit. b dieses Bundesgesetzes findet nur auf Fälle Anwendung, in denen der Beginn der Weiterversicherung nach dem 31. Dezember 1960 liegt.
-(3) Bei der Anwendung des § 94 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes, des § 42 Abs. 4 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes und des § 40 Abs. 4 des Landwirtschaftlichen Zuschußrentenversicherungsgesetzes für das Jahr 1965 ist so vorzugehen, als ob § 94 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 11, § 42 Abs. 1 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes in der Fassung des Art. II Z. 6 und § 40 Abs. 1 des Landwirtschaftlichen Zuschußrentenversicherungsgesetzes in der Fassung des Art. III Z. 1 während des ganzen Jahres 1965 in Geltung gestanden wären.
-(4) Abweichend von den Bestimmungen des § 108a des Allgemeinen Sozialversicherungsgesetzes ist bei der Ermittlung von durchschnittlichen Beitragsgrundlagen für die Zeit vor dem 1. Jänner 1966 von den statistischen Nachweisungen auszugehen, die die Träger der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz gemäß § 444 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes zu verfassen haben.
-(5) Abweichend von den Bestimmungen des § 108c des Allgemeinen Sozialversicherungsgesetzes ist die Aufwertung vorzunehmen:
-| für das Jahr | mit dem Faktor |
-| 1960 | 1,310 |
-| 1961 | 1,240 |
-| 1962 | 1,170 |
-| 1963 | 1,110 |
-| 1964 | 1,050, |
-und zwar so lange, als die nach § 108c des Allgemeinen Sozialversicherungsgesetzes festzusetzenden Aufwertungsfaktoren für die einzelnen Jahre nicht höher sind.
-(6) Für das Jahr 1966 gilt als Richtzahl und als Anpassungsfaktor 1,070.
-(7) Die Bestimmungen des § 108g Abs. 1 und 2 des Allgemeinen Sozialversicherungsgesetzes gelten auch für die Feststellung (Neufeststellung) von Leistungen nach dem 31. Dezember 1965.
-(8) Abweichend von den Bestimmungen des § 108h des Allgemeinen Sozialversicherungsgesetzes sind Pensionen aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz mit einem Stichtag in den Jahren 1963 und 1964 am 1. Jänner 1966 mit dem Anpassungsfaktor 1,035 zu vervielfachen. Bei Hinterbliebenenpensionen ist jedoch die Vervielfachung mit dem Anpassungsfaktor 1,070 vorzunehmen, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Stichtag Anspruch hatte.
-(9) Die Bestimmungen des Art. I Z. 21, 22, 23 lit. d und 24 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Mai 1965 liegt. Liegt der Stichtag im Jahre 1965, sind an Stelle der Aufwertungsfaktoren nach § 108c des Allgemeinen Sozialversicherungsgesetzes die Faktoren nach Anlage 5 des Allgemeinen Sozialversicherungsgesetzes heranzuziehen.
-(10) Die auf Grund der Bestimmungen des § 292 Abs. 2 lit. l des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 34 und auf Grund der Bestimmungen des § 89 Abs. 2 lit. k des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes in der Fassung des Art. II Z. 13 gebührende Ausgleichszulage ist von Amts wegen festzustellen.
-(11) Die mit Inkrafttreten der Bestimmungen des Art. I Z. 35 und Art. II Z. 14 auf Grund dieser Bestimmungen gebührende Ausgleichszulage ist von Amts wegen festzustellen.
+**(Anm.: aus BGBl. Nr. 67/1967, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, am 1. Jänner 1967 in Kraft.
+(2) Es treten in Kraft
+- a) rückwirkend mit 1. Jänner 1962 die Bestimmungen des Artikels I Z. 22 lit. b und Z. 46;
+- b) rückwirkend mit 1. Juni 1965 die Bestimmungen des Artikels I Z. 30;
+- c) rückwirkend mit 1. Jänner 1966 die Bestimmungen des Artikels I Z. 31;
+- d) mit Beginn der Beitragsperiode Jänner 1967 die Bestimmungen des Artikels I Z. 5;
+- e) mit 1. Jänner 1968 die Bestimmungen des Artikels I Z. 27 lit. b und c und Z. 29.
+(3) Die Bestimmungen des Artikels I Z. 14 und 18 sind nur anzuwenden, wenn der Versicherungsfall nach dem 31. Dezember 1966 eingetreten ist.
+(4) Die Bestimmungen des Artikels I Z. 21, 23 und 25 sind nur anzuwenden, wenn der Stichtag nicht vor dem 1. Jänner 1967 liegt.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161012","since":"1966-01-01"} -->
