@@ -41,16 +41,6 @@ language_status: "official"
 (2) Dem Österreichischen Rat für Wissenschaft und Forschung sind von den Bundesministerien Gesetz- und Verordnungsentwürfe, die sich mit Angelegenheiten von Wissenschaft und Forschung befassen, zur Begutachtung zu übermitteln.
 (3) Der Österreichische Rat für Wissenschaft und Forschung dient auch zur Beratung der Landesregierungen, wenn er von diesen dazu aufgefordert wird.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12120704","since":"1991-07-01"} -->
-
-§ 4. (Anm.: Aufgehoben durch BGBl. Nr. 407/1991.)
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR12120705","since":"1991-07-01"} -->
-
-§ 5. (Anm.: Aufgehoben durch BGBl. Nr. 407/1991.)
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12120706","since":"1981-07-25"} -->
 
