@@ -430,6 +430,13 @@ language_status: "official"
 § 45. (1) Die Wahlbehörden und das Wahlbüro sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, ermächtigt, die zur Durchführung der Wahl der Vollversammlung notwendigen personenbezogenen Daten wie Name, Sozialversicherungsnummer des Arbeitnehmers, dessen Wohnanschrift und Beschäftigungsort (Anschrift der Betriebsstätte), Name des Arbeitgebers, dessen Dienstgeberkontonummer beim Krankenversicherungsträger sowie die Art der Beschäftigung und den Wahlkörper zu ermitteln und zu verarbeiten.
 (2) Das Wahlbüro ist verpflichtet, zwei Wochen vor Auflage der Wählerlisten auf Verlangen und gegen Ersatz der Kosten den wahlwerbenden Gruppen, die einen gültigen Wahlvorschlag für einen Wahlkörper eingebracht haben, die Namen der in diesem Wahlkörper Wahlberechtigten, deren Geburtsdaten, Wohnanschriften, Beschäftigungsorte und Wahlsprengel zu übermitteln. Eine Weitergabe dieser Daten durch die wahlwerbenden Gruppen ist verboten.
 
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR12111035","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+
+**Befragung der Kammerzugehörigen**
+§ 45a. (1) Die Arbeiterkammern und die Bundesarbeitskammer sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung ermächtigt, die zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45) zu ermitteln und zu verarbeiten.
+(2) Für die Mitwirkung der Sozialversicherungsträger, der Krankenfürsorgeeinrichtungen und der Arbeitgeber bei der Erfassung der Kammerzugehörigen gilt § 33 sinngemäß mit der Maßgabe, daß die ansonsten dem Wahlbüro und den Wahlbehörden übertragenen Aufgaben von der Arbeiterkammer wahrzunehmen sind.
+
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12105818","since":"1992-01-01"} -->
 
