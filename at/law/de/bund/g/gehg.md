@@ -133,7 +133,7 @@ Auszahlung
 (4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12103275","since":"1988-09-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 12","id":"NOR12103221","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -149,7 +149,7 @@ Auszahlung
   - c) der nach dem Ärztegesetz 1984, BGBl. Nr. 373, zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte,
   - d) der Eignungsausbildung nach den §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, soweit sie in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde,
   - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren und diese Zeit in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde;
-- 5. die Zeit einer Verwendung oder Ausbildung, wenn sie in der Anlage 1 des Beamten-Dienstrechtsgesetzes 1979, in einer Verordnung zu diesem Bundesgesetz oder in einer gemäß § 186 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 weiter anzuwendenden Rechtsvorschrift für die Verwendung des Beamten
+- 5. die Zeit einer Verwendung oder Ausbildung, wenn sie in der Anlage 1 des Beamten-Dienstrechtsgesetzes 1979, in einer Verordnung zu diesem Bundesgesetz oder in einer gemäß § 233 Abs. 4 BDG 1979 weiter anzuwendenden Rechtsvorschrift für die Verwendung des Beamten
   - a) in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen über das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist;
   - b) in einer der Verwendungsgruppen B, L 2b, W 1 oder H 2 über das Erfordernis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
 ferner die nach der Erlangung des Reifezeugnisses einer höheren Schule für die Ausbildung zur Ablegung der Befähigungsprüfung für den Fremdsprachunterricht aufgewendete Zeit, soweit sie ein Jahr nicht übersteigt;
@@ -210,7 +210,7 @@ Besoldungs- oder Verwendungsgruppen, ist seine besoldungsrechtliche Stellung mit
 (9) Ist der jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als der Gehalt, der dem Beamten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Beamten eine für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf diesen Gehalt. Ist jedoch der Gehalt, den der Beamte bei einer Überstellung in eine andere Besoldungsgruppe oder in eine niedrigere Verwendungsgruppe erhält, niedriger als der bisherige Gehalt, so gebührt dem Beamten abweichend vom ersten Satz eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf den bisherigen Gehalt. Für die Bemessung des Ruhegenusses anrechenbare Zulagen - ausgenommen die Verwendungszulage und die Dienstzulage nach § 82c - sind bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen. Für die Bemessung des Ruhegenusses anrechenbare Zulagen - ausgenommen die Verwendungszulage und die Dienstzulagen nach §§ 44 und 82c dieses Bundesgesetzes sowie nach §§ 68 und 68a des Richterdienstgesetzes - sind bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12103778","since":"1988-09-01","amended_by":"BGBl. Nr. 602/1988"} -->
+<!-- {"label":"§ 13","id":"NOR12103563","since":"1988-10-01","amended_by":"BGBl. Nr. 602/1988"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -406,7 +406,7 @@ monatlich, jedenfalls aber die Kosten eines vom Beamten zu benützenden innerst�
 (9) Der Fahrtkostenzuschuß gilt als Aufwandsentschädigung.
 
 ## § 20c
-<!-- {"label":"§ 20c","id":"NOR12101044","since":"1987-01-01","amended_by":"BGBl. Nr. 548/1984"} -->
+<!-- {"label":"§ 20c","id":"NOR12103223","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 Jubiläumszuwendung
 § 20c. (1) Dem Beamten kann aus Anlaß der Vollendung einer Dienstzeit von 25 und 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Die Jubiläumszuwendung beträgt bei einer Dienstzeit von 25 Jahren 200 vH und bei einer Dienstzeit von 40 Jahren 400 vH des Monatsbezuges, der der besoldungsrechtlichen Stellung des Beamten in dem Monat entspricht, in den das Dienstjubiläum fällt.
@@ -415,7 +415,7 @@ Jubiläumszuwendung
 - 2. die im § 12 Abs. 2 angeführten Zeiten, soweit sie für die Ermittlung des Vorrückungsstichtages berücksichtigt wurden,
 - 3. die in Teilbeschäftigung in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft zurückgelegten Zeiten, soweit sie für die Vorrückung wirksam sind,
 - 4. die im Ausbildungs- oder Dienstverhältnis zu einer inländischen Gebietskörperschaft zurückgelegten Zeiten, die für die Vorrückung bloß deshalb nicht wirksam sind, weil sie vor der Vollendung des 18. Lebensjahres liegen oder durch die Anwendung der Überstellungsbestimmungen für die Vorrückung unwirksam geworden sind,
-- 5. Dienstzeiten als Universitäts(Hochschul)assistent, die gemäß § 49 für die Vorrückung nicht wirksam sind.
+- 5. Dienstzeiten als Universitäts(Hochschul)assistent, die gemäß § 49 in der bis zum Ablauf des 30. September 1988 geltenden Fassung für die Vorrückung nicht wirksam sind,
 - 6. die in einem Unternehmen zurückgelegte Zeit, wenn das Unternehmen vom Bund übernommen worden und der Bund gegenüber den Dienstnehmern in die Rechte des Dienstgebers eingetreten ist.
 (3) Die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges kann auch gewährt werden, wenn der Beamte nach einer Dienstzeit von mindestens 35 Jahren aus dem Dienststand ausscheidet. In diesem Fall ist der Jubiläumszuwendung der Monatsbezug im Zeitraum des Ausscheidens aus dem Dienststand zugrunde zu legen.
 (4) Hat der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
@@ -925,14 +925,14 @@ satz
 § 47. Wird ein Beamter einer anderen Besoldungsgruppe zum Staatsanwalt ernannt, so richten sich seine Gehaltsstufe und sein allfälliger Anspruch auf eine Dienstalterszulage nach der Zeit, die für seine Vorrückung als Staatsanwalt gemäß § 42 Abs. 6 maßgebend gewesen wäre.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12103489","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 48","id":"NOR12103224","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 ABSCHNITT IV
 Hochschullehrer
 ---------------
 Gehalt
 § 48. (1) Auf den Gehalt des Universitäts(Hochschul)assistenten sind die Bestimmungen über den Gehalt der Lehrer der Verwendungsgruppe L 1 anzuwenden.
-(2) Dem Universitäts(Hochschul)assistenten, der das Doktorat seiner Fachrichtung (in Fächern, in denen eine Erlangung des Doktorates nicht möglich ist, eine gleichzuwertende künstlerische Eignung) und eine tatsächliche Verwendungsdauer von sechs Jahren als Universitäts(Hochschul)assistent aufweist, gebührt eine ruhegenußfähige Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzulage erhöht sich auf zweieinhalb Vorrückungsbeträge ab dem Zeitpunkt, in dem der Universitäts(Hochschul)assistent nach Erlangung der Habilitation (an künstlerischen Hochschulen und in jenen Fächern, in denen eine Habilitation nicht möglich ist, nach Erlangung einer gleichzuwertenden Befähigung) weiterbestellt wird.
+(2) Dem Universitäts(Hochschul)assistenten, der eine tatsächliche Verwendungsdauer von mehr als sechs Jahren als Universitäts(Hochschul)assistent aufweist, gebührt eine ruhegenußfähige Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzulage erhöht sich auf zweieinhalb Vorrückungsbeträge ab dem der Erlangung der Lehrbefugnis als Universitäts(Hochschul)dozent (an künstlerischen Hochschulen und in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung) folgenden Monatsersten.
 (3) Der Gehalt der Universitäts(Hochschul)professoren beträgt:
 ---------------------------------------------------------------------
 ! für
@@ -967,13 +967,7 @@ dem vier Jahre übersteigenden Ausmaß als außerordentlicher
 Universitätsprofessor zurückgelegt hätte.
 (6) Bei einer Ernennung zum außerordentlichen Universitätsprofessor gebührt dem Beamten, der vorher nicht Universitätsassistent war, die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er zum Universitätsassistenten ernannt und zum außerordentlichen Universitätsprofessor überstellt worden wäre.
 (7) Wird ein außerordentlicher Universitätsprofessor zum ordentlichen Universitäts(Hochschul)professor ernannt, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, in dem 12 Jahre übersteigenden Ausmaß als ordentlicher Universitäts(Hochschul)professor zurückgelegt hätte. Die in der höchsten Gehaltsstufe der außerordentlichen Universitätsprofessoren verbrachte Zeit ist bis zum Ausmaß von vier Jahren anzurechnen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
-(8) § 12 ist auf Universitäts(Hochschul)professoren nicht anzuwenden; diese Bestimmungen sind jedoch bei Universitäts(Hochschul)professoren, die aus einem anderen Dienstverhältnis als Bundesbeamter zum Universitäts(Hochschul)professor überstellt wurden, hinsichtlich der Festsetzung der besoldungsrechtlichen Stellung im früheren Dienstverhältnis anzuwenden.
-
-## § 49
-<!-- {"label":"§ 49","id":"NOR12098081","since":"1977-06-18"} -->
-
-Vorrückung
-§ 49. Ein Universitäts(Hochschul)assistent, der die Lehrbefugnis als Universitätsdozent oder eine gleichzuhaltende künstlerische oder praktische Eignung nicht besitzt, kann nur innerhalb der ersten 12 Jahre seiner Dienstzeit vorrücken. Die Zeit einer nach dieser Bestimmung eingetretenen Hemmung der Vorrückung ist mit Wirkung von dem Tag anzurechnen, an dem der Universitäts(Hochschul)assistent die Lehrbefugnis erwirbt.
+(8) § 12 ist auf Ordentliche Universitäts(Hochschul)professoren nicht anzuwenden; diese Bestimmungen sind jedoch bei Ordentlichen Universitäts(Hochschul)professoren, die aus einem anderen Dienstverhältnis als Bundesbeamter zum Ordentlichen Universitäts(Hochschul)professor überstellt wurden, hinsichtlich der Festsetzung der besoldungsrechtlichen Stellung im früheren Dienstverhältnis anzuwenden.
 
 ## § 49a
 <!-- {"label":"§ 49a","id":"NOR12103564","since":"1988-09-01","amended_by":"BGBl. Nr. 602/1988"} -->
@@ -1023,10 +1017,10 @@ Universitäts(Hochschul)professoren
 (3) Mit Anfall dieser besonderen Dienstalterszulage vermindert sich eine gemäß § 52 Abs. 1 Z 2 zuerkannte Kollegiengeldabgeltung um den siebenfachen Betrag der besonderen Dienstalterszulage, höchstens jedoch auf die gemäß den §§ 51 und 51a gebührende Kollegiengeldabgeltung.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12101016","since":"1985-01-01","amended_by":"BGBl. Nr. 548/1984"} -->
+<!-- {"label":"§ 51","id":"NOR12103225","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 Kollegiengeld an Universitäten
-§ 51. (1) Ordentlichen und außerordentlichen Universitätsprofessoren sowie Universitätsassistenten, die zur verantwortlichen Mitarbeit bei Lehrveranstaltungen herangezogen werden (§ 5 Abs. 2 des Hochschulassistentengesetzes, BGBl. Nr. 216/1962), gebührt für jedes Semester, in dem sie Lehrveranstaltungen abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
+§ 51. (1) Ordentlichen und außerordentlichen Universitätsprofessoren sowie Universitätsassistenten, die zur verantwortlichen Mitarbeit bei Lehrveranstaltungen herangezogen werden (§ 184 Abs. 2 BDG 1979) gebührt für jedes Semester, in dem sie Lehrveranstaltungen abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
 (2) Die Kollegiengeldabgeltung für die im Abs. 1 angeführten Universitätsprofessoren besteht aus einem Grundbetrag und Zuschlägen.
 - a) Der Grundbetrag gebührt in voller Höhe nach einer tatsächlichen Lehrtätigkeit von wenigstens sechs Wochenstunden im Semester und beträgt ab 1. Oktober 1973 12 000 S im Semester. Die Kollegiengeldabgeltung erhöht sich jeweils mit 1. Oktober des folgenden Jahres um den Hundertsatz, um den der Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. Oktober vorangegangenen Jahr ansteigt.
 - b) Zum Grundbetrag kommt ein Zuschlag von 25 vH, sofern der Universitätsprofessor im Rahmen der Lehrtätigkeit von sechs Wochenstunden im Semester wenigstens zwei Wochenstunden für Seminare, Privatissima, Konversatorien oder für Doktoranden bestimmte Spezialvorlesungen aufgewendet hat.
@@ -1037,7 +1031,7 @@ Kollegiengeld an Universitäten
 (5) Lehrt der Universitätsprofessor weniger als sechs Wochenstunden im Semester, so vermindert sich der Grundbetrag um je 25 vH für jede auf sechs fehlende Wochenstunde im Semester. Zuschläge nach Abs. 2 lit. b, c und d gebühren in diesen Fällen nicht.
 (6) Übt der Universitätsprofessor seine Lehrtätigkeit nur während eines Teiles des Semesters aus, so vermindert sich die Kollegiengeldabgeltung nach dem Verhältnis seiner tatsächlichen Lehrtätigkeit zu seiner auf das ganze Semester bezogenen vollen Lehrverpflichtung.
 (7) Wenn nach den Studienvorschriften Lehrveranstaltungen eines Fachgebietes auf zwei Semester eines Studienjahres ungleich verteilt sind, ist für die Berechnung der Kollegiengeldabgeltung vom Durchschnitt der gemäß Abs. 1 bis 4 anrechenbaren Wochenstundenzahl im Studienjahr auszugehen.
-(8) Einem Universitätsassistenten, der bei Pflichtlehrveranstaltungen ohne remunerierten Lehrauftrag im Sinne des § 5 Abs. 2 des Hochschulassistentengesetzes verantwortlich mitgearbeitet hat, gebührt in den nachstehend angeführten Fällen eine Kollegiengeldabgeltung in der Höhe eines Achtels des Grundbetrages gemäß Abs. 2 lit. a für jede Wochenstunde im Semester, höchstens jedoch in der Höhe des Grundbetrages.
+(8) Einem Universitätsassistenten, der bei Pflichtlehrveranstaltungen ohne remunerierten Lehrauftrag im Sinne des § 184 Abs. 2 BDG 1979 mitgearbeitet hat, gebührt in den nachstehend angeführten Fällen eine Kollegiengeldabgeltung in der Höhe eines Achtels des Grundbetrages gemäß Abs. 2 lit. a für jede Wochenstunde im Semester, höchstens jedoch in der Höhe des Grundbetrages.
 - a) Die Abgeltung gebührt nur für Lehrveranstaltungen, die von wenigstens 30 Hörern inskribiert wurden.
 - b) Die Abgeltung gebührt für die einzige abgehaltene, zur Erfüllung des Studienplanes notwendige Pflichtveranstaltung ihrer Art. c) Ist eine dieser Pflichtveranstaltungen, soweit es sich um
 Proseminare, Übungen, Arbeitsgemeinschaften oder Repetitorien handelt, in Gruppen für je 30 Hörer abgehalten worden, so gebührt die Abgeltung jedem Assistenten, der die Lehrveranstaltungen für eine Gruppe abgehalten hat. Einem Assistenten, der eine Lehrveranstaltung in mehreren solchen Gruppen zu verschiedenen Zeiten abgehalten hat, gebührt die Abgeltung für jede Gruppe.
@@ -1046,7 +1040,7 @@ Proseminare, Übungen, Arbeitsgemeinschaften oder Repetitorien handelt, in Grupp
 (9) Alle Lehrveranstaltungen eines ordentlichen oder außerordentlichen Universitätsprofessors an der eigenen oder einer anderen Fakultät oder Universität oder Akademie der bildenden Künste oder Kunsthochschule sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen. Remunerierte Lehraufträge nach § 43 des Universitäts-Organisationsgesetzes dürfen nur für eine 10 Wochenstunden im Semester übersteigende Lehrtätigkeit, an der eigenen Fakultät und Universität überdies nur zur Vertretung eines vorübergehend unbesetzten Dienstpostens eines ordentlichen Universitätsprofessors, erteilt werden.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR12101017","since":"1985-01-01","amended_by":"BGBl. Nr. 548/1984"} -->
+<!-- {"label":"§ 51a","id":"NOR12103226","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 Kollegiengeldabgeltung an Kunsthochschulen und an der Akademie
 der bildenden Künste
@@ -1056,7 +1050,7 @@ der bildenden Künste
 Voraussetzungen tritt
 ---------+------------------------------------------------
 in I die Erteilung des Einzelunterrichtes an ...
-lit. I Hochschüler (Kunsthochschüler)
+lit. I Hörer
 ---------+------------------------------------------------
 a I 10
 b I 12
@@ -1064,13 +1058,13 @@ c I 15
 d I 20
 - 2. Einem Hochschulassistenten, der an einer Meisterschule, einer Meisterklasse oder an einer Klasse künstlerischer Ausbildung ohne remunerierten Lehrauftrag in der Lehre verantwortlich mitarbeitet, gebührt eine Kollegiengeldabgeltung im Ausmaß von 50 vH der Kollegiengeldabgeltung, die der Leiter der genannten Studieneinrichtung ohne Mitarbeit des Hochschulassistenten erhalten hätte.
 - 3. Bei verantwortlicher Mitarbeit eines Hochschulassistenten im Sinne der Z 2 vermindert sich die Kollegiengeldabgeltung des Leiters der genannten Studieneinrichtung um 50 vH.
-- 4. Die Verminderung gemäß § 51 Abs. 5 beträgt für jeden auf 10 fehlenden Hochschüler (Kunsthochschüler) 15 vH des Grundbetrages.
-- 5. Bei Anwendung des § 51 Abs. 9 sind Kunsthochschulen und die Akademie der bildenden Künste wie Hochschulen ohne Fakultätsgliederung zu behandeln; den im § 51 Abs. 9 angeführten 10 Wochenstunden entspricht an den Klassen künstlerischer Ausbildung, Meisterklassen und Meisterschulen die unter Z 1 lit. d angeführte Zahl von Kunsthochschülern. Für Lehrveranstaltungen, die von ordentlichen Hochschulprofessoren außerhalb ihres Nominalfaches abgehalten werden, sind Lehraufträge (§ 9 Abs. 1 Z 4 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) zu erteilen. Diese Lehrveranstaltungen sind bei der Berechnung der Kollegiengeldabgeltung nicht zu berücksichtigen.
+- 4. Die Verminderung gemäß § 51 Abs. 5 beträgt für jeden auf 10 fehlenden Hörer 15 vH des Grundbetrages.
+- 5. Bei Anwendung des § 51 Abs. 9 sind Kunsthochschulen und die Akademie der bildenden Künste wie Hochschulen ohne Fakultätsgliederung zu behandeln; den im § 51 Abs. 9 angeführten 10 Wochenstunden entspricht an den Klassen künstlerischer Ausbildung, Meisterklassen und Meisterschulen die unter Z 1 lit. d angeführte Zahl von Hörern. Für Lehrveranstaltungen, die von ordentlichen Hochschulprofessoren außerhalb ihres Nominalfaches abgehalten werden, sind Lehraufträge (§ 22 AOG, BGBl. Nr. 25/1988 und und § 9 Abs. 1 Z 4 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) zu erteilen. Diese Lehrveranstaltungen sind bei der Berechnung der Kollegiengeldabgeltung nicht zu berücksichtigen.
 - 6. Wird im Rahmen einer ergänzenden Lehrveranstaltung Ensembleunterricht erteilt, so ist für die Berechnung der Kollegiengeldabgeltung die Zahl der hiefür notwendigen Wochenstunden maßgebend.
 (3) Bei Hochschulprofessoren, bei denen sowohl die Voraussetzungen des Abs. 1 als auch des Abs. 2 zutreffen, ist die Kollegiengeldabgeltung für beide Tätigkeiten gesondert zu ermitteln und zusammenzuzählen; hiedurch darf der Höchstbetrag nicht überschritten werden.
 
 ## § 51b
-<!-- {"label":"§ 51b","id":"NOR12098083","since":"1977-06-18","amended_by":"BGBl. Nr. 318/1977"} -->
+<!-- {"label":"§ 51b","id":"NOR12103227","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 Amtszulagen
 § 51b. (1) Den in Abs. 4 bis 6 aufgezählten akademischen Funktionären der Universitäten, der Kunsthochschulen sowie der Akademie der bildenden Künste gebührt für die Dauer der Ausübung der Funktion eine Amtszulage, die durch die Funktion und die Amtszulagengruppe bestimmt wird.
@@ -1097,7 +1091,7 @@ für den Rektor 130 000 105 000 85 000 70 000
 ------------------------------------------------------------------
 für den Dekan 70 000 60 000 45 000 30 000
 (5) Dem Prorektor und dem Stellvertreter des Rektors gebührt eine Amtszulage in der Höhe von 50 vH der Amtszulage des Rektors seiner Universität (Hochschule); dem Prodekan gebührt eine Amtszulage von 50 vH der Amtszulage des Dekans seiner Fakultät.
-(6) Für Abteilungsleiter an Kunsthochschulen (§ 23 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) beträgt die Amtszulage bei mehr als 100 an der Abteilung inskribierten Kunsthochschülern 15 000 S, in den übrigen Fällen 10 000 S im Studienjahr.
+(6) Für Abteilungsleiter an Kunsthochschulen (§ 23 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) beträgt die Amtszulage bei mehr als 100 an der Abteilung inskribierten ordentlichen Kunsthochschülern 15 000 S, in den übrigen Fällen 10 000 S im Studienjahr.
 (7) Wird die Funktion nur während eines Teiles des Studienjahres ausgeübt, so gebührt für jeden vollen Monat der Ausübung ein Zwölftel der Amtszulage.
 (8) Die Amtszulage erhöht sich jeweils zum 1. Oktober eines Jahres um den Hundertsatz, um den der Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. Oktober vorangegangen Jahr ansteigt.
 (9) Die Amtszulage ist jeweils zur Hälfte am 31. Jänner und am 30. Juni auszuzahlen.
@@ -1116,29 +1110,22 @@ Universitäts(Hochschul)professoren
 (4) Tritt ein Universitäts(Hochschul)professor, dem eine Begünstigung nach Abs. 1 gewährt worden ist, innerhalb der im Abs. 3 genannten Frist aus dem Bundesdienst aus, so sind die Leistungen aus einer nach Abs. 1 Z 3 gewährten Begünstigung dem Bund zu ersetzen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12098115","since":"1978-01-01","amended_by":"BGBl. Nr. 662/1977"} -->
+<!-- {"label":"§ 54","id":"NOR12103228","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 Abfertigung
-§ 54. (1) Universitäts(Hochschul)assistenten, deren Dienstverhältnis durch Ablauf der Bestellungsdauer endet, gebührt eine Abfertigung. Die Abfertigung gebührt jedoch Universitäts(Hochschul)assistenten, die keinen Antrag auf Weiterbestellung gestellt haben, nur dann, wenn der unmittelbare Vorgesetzte (§ 4 Abs. 3 des Hochschulassistentengesetzes) schriftlich bestätigt, daß eine Weiterbestellung nicht befürwortet wird.
-(2) Die Abfertigung beträgt, soweit nicht die Abs. 3 oder 4
-anzuwenden sind, nach einer Verwendungsdauer als
-Universitäts(Hochschul)assistent
-von mehr als 2 Jahren ..................... 5 Monatsbezüge,
-von 6 Jahren .............................. 8 Monatsbezüge,
-und von 10 Jahren ......................... 10 Monatsbezüge.
-(3) Die Abfertigung für Universitäts(Hochschul)assistenten,
-die nach § 6 Abs. 6 des Hochschulassistentengesetzes 1962, BGBl.
-Nr. 216, weiter bestellt wurden und die die Lehrbefugnis als
-Universitätsdozent oder eine gleichzuhaltende künstlerische oder
-praktische Eignung besitzen, beträgt, soweit nicht Abs. 4
-anzuwenden ist, nach einer Verwendungsdauer
-von 10 Jahren ............................ 12 Monatsbezüge,
-von 12 Jahren ............................ 14 Monatsbezüge,
-von 14 Jahren ............................ 16 Monatsbezüge,
-von 16 Jahren ............................ 18 Monatsbezüge,
-von 18 Jahren ............................ 20 Monatsbezüge.
-(4) Die Abfertigung eines Universitäts(Hochschul)assistenten, dessen Dienstverhältnis gemäß Abs. 1 geendet hat und der eine ihm angetragene Planstelle im Bundesdienst, für die volle Hochschulbildung vorgeschrieben ist, nicht angenommen hat, darf jedoch im Falle des Abs. 2 fünf Monatsbezüge und im Falle des Abs. 3 zwölf Monatsbezüge nicht übersteigen.
-(5) Wird ein ehemaliger Universitäts(Hochschul)assistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 bis 4 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Haushaltszulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13a Abs. 2 bis 4 hereinzubringen.
+§ 54. (1) Dem Universitäts(Hochschul)assistenten, dessen Dienstverhältnis durch Ablauf der Bestellungsdauer gemäß § 175 BDG 1979 oder mit Zeitablauf von Gesetzes wegen gemäß § 177 Abs. 3 BDG 1979 endet, gebührt eine Abfertigung.
+(2) Die Abfertigung beträgt im Falle des
+1. § 175 BDG 1979 ............................ 6 Monatsbezüge,
+2. § 175 im Zusammenhang mit § 189 BDG 1979
+a) bei einer tatsächlichen Verwendungsdauer
+bis zu sechs Jahren .................... 6 Monatsbezüge,
+b) bei einer tatsächlichen Verwendungsdauer
+von mehr als sechs Jahren .............. 8 Monatsbezüge
+ohne die
+Dienstzulage
+gemäß § 48 Abs. 2,
+3. § 177 BDG 1979 ............................ 10 Monatsbezüge.
+(3) Wird ein ehemaliger Universitäts(Hochschul)assistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Haushaltszulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12103491","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
@@ -1538,11 +1525,11 @@ L 3 2 309 2 422 2 640 2 879 3 119
 (12) Von der Erzieherzulage und dem der Erzieherzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12102987","since":"1987-06-20","amended_by":"BGBl. Nr. 237/1987"} -->
+<!-- {"label":"§ 61","id":"NOR12103229","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 Vergütung für Mehrdienstleistung
 § 61. (1) Wird durch dauernde Unterrichtserteilung sowie Einrechnung von Nebenleistungen nach § 9 BLVG und Einrechnung von Erziehertätigkeiten und Aufsichtsführung nach § 10 BLVG das Ausmaß der Lehrverpflichtung überschritten, so gebührt hiefür dem Lehrer an Stelle der in den §§ 16 bis 18 angeführten Nebengebühren eine besondere Vergütung.
-(2) Bei Lehrern, auf die das BLVG anzuwenden ist, sind der Bemessung der Vergütung die Werteinheiten zugrundezulegen, um die das Ausmaß der Lehrverpflichtung überschritten wird.
+(2) Bei Lehrern, auf die das BLVG oder § 194 des BDG 1979 anzuwenden ist, sind der Bemessung der Vergütung die Werteinheiten zugrunde zu legen, um die das Ausmaß der Lehrverpflichtung überschritten wird.
 (3) Bei Lehrern, auf die Abs. 2 nicht anzuwenden ist, sind für die Bemessung der Vergütung Mehrleistungswochenstunden nach dem für sie geltenden Höchstausmaß der Lehrverpflichtung mit den Werteinheiten zu berücksichtigen, die sich aus der Teilung der Zahl 21 durch die um 1 erhöhte Wochenstundenzahl des Höchstausmaßes der betreffenden Lehrverpflichtung ergeben.
 (4) Die Vergütung beträgt für jede volle Werteinheit im Monat 6,8 vH des Gehaltes des Lehrers; für die Berechnung dieser Vergütung sind Ergänzungszulagen, Teuerungszulagen, die Dienstalterszulage und die Dienstzulage nach § 58 Abs. 4 bis 8, § 59 Abs. 3 bis 7, § 59a Abs. 1 bis 5, § 60 und § 85b dem Gehalt zuzurechnen.
 (5) Die Vergütung nach Abs. 1 gebührt auch den Lehrern, die zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden, wenn der Grund oder unmittelbar aufeinanderfolgende Gründe der Verhinderung länger als drei aufeinanderfolgende Kalendertage besteht beziehungsweise bestehen. Die Vergütung gebührt in diesem Fall ab dem ersten Tag der Vertretung und beträgt für jede Unterrichtsstunde 25 vH der gemäß Abs. 1 bis 4 für den Monat gebührenden Vergütung.
@@ -1734,7 +1721,7 @@ Im übrigen gelten für das Gehalt der Wachebeamten die Bestimmungen des Abschni
 - 2. § 30a auf Wachebeamte aller Verwendungsgruppen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12103505","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 73","id":"NOR12103230","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 Dienstzulagen
 § 73. (1) Dem Wachebeamten gebührt eine ruhegenußfähige
@@ -1780,7 +1767,7 @@ IV Hauptmann 1 770
 ab der Dienstklasse V 1 939
 (2) In der Verwendungsgruppe W 3 wird die Dienstzulage durch die tatsächliche Dienstzeit in der Verwendungsgruppe bestimmt. Die als zeitverpflichteter Soldat, als gemäß § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogener Beamter oder Vertragsbediensteter oder als Vertragsbediensteter des Wachdienstes zurückgelegte Zeit ist hiebei der tatsächlichen Dienstzeit zuzurechnen.
 (3) Eine Dienstzulage der Dienststufe 1 nach den unter lit. b angeführten Ansätzen gebührt den Wachebeamten der Verwendungsgruppe W 2, die
-- 1. die Grundausbildung für dienstführende Wachebeamte oder für Kriminalbeamte der Verwendungsgruppe W 2 (Anlage 1 Z 12.3 des Beamten-Dienstrechtsgesetzes 1979) gemäß den §§ 25 bis 35 des Beamten-Dienstrechtsgesetzes 1979 erfolgreich abgeschlossen haben oder die die Ernennungserfordernisse für die Verwendungsgruppe W 2 gemäß § 192 Abs. 2 des Beamten-Dienstrechtsgesetzes 1979 erfüllt haben, oder
+- 1. die Grundausbildung für dienstführende Wachebeamte oder für Kriminalbeamte der Verwendungsgruppe W 2 (Anlage 1 Z 12.3 des Beamten-Dienstrechtsgesetzes 1979) gemäß den §§ 25 bis 35 des Beamten-Dienstrechtsgesetzes 1979 erfolgreich abgeschlossen haben oder die die Ernennungserfordernisse für die Verwendungsgruppe W 2 gemäß § 239 Abs. 2 BDG 1979 erfüllt haben, oder
 - 2. die bis zum 31. Dezember 1972 zu Wachebeamten der Verwendungsgruppe W 2 ernannt oder bis zu diesem Zeitpunkt in die Verwendungsgruppe W 2 übernommen wurden,
 wenn ihnen nicht eine Dienstzulage einer höheren Dienststufe gebührt.
 (4) In der Verwendungsgruppe W 2 gebührt die Dienstzulagenstufe 1 ab der Ernennung in die betreffende Grundstufe oder Dienststufe. Die Vorrückungsfrist in die Dienstzulagenstufe 2 beträgt in der Grundstufe 14 und in den anderen Dienststufen vier Jahre. Im Falle der Ernennung auf eine Planstelle der
@@ -2015,7 +2002,7 @@ Sterbekostenbeitrag
 (2) Sind anspruchsberechtigte gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teile den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tode gepflegt haben.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR12103405","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 82a","id":"NOR12103514","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 ABSCHNITT IX
 Beamte der Post- und Telegraphenverwaltung
@@ -2047,7 +2034,7 @@ stufe ! Schilling
 15 12 313 14 504 15 103 17 390 18 279 21 885 22 942 24 216 29 440
 16 12 493 14 920 15 551 18 152 19 305 22 909 24 148 25 615 30 907
 17 12 678 15 359 16 020 18 960 20 412 23 983 25 419 27 095 32 425
-(3) Den im § 184b Abs. 4 BDG 1979 angeführten Beamten gebührt während der Zeit ihrer innerbetrieblichen Ausbildung zu dem gemäß Abs. 2 in Betracht kommenden Gehalt eine ruhegenußfähige Ergänzungszulage von 2 267 S. Diese Ergänzungszulage erhöht sich nach zweijähriger Verwendung auf 2 472 S.
+(3) Den im § 229 Abs. 4 BDG 1979 angeführten Beamten gebührt während der Zeit ihrer innerbetrieblichen Ausbildung zu dem gemäß Abs. 2 in Betracht kommenden Gehalt eine ruhegenußfähige Ergänzungszulage von 2 267 S. Diese Ergänzungszulage erhöht sich nach zweijähriger Verwendung auf 2 472 S.
 (4) Das Gehalt des Beamten der Post- und Telegraphenverwaltung beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten der Post- und Telegraphenverwaltung bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und die künftige Verwendung des Beamten Bedacht zu nehmen.
 
 ## § 82b
@@ -2613,11 +2600,14 @@ durchzuführen.
 (5) Bei Beamten, auf die Abs. 1 angewendet worden ist und die innerhalb eines Jahres ab dem Wirksamwerden dieser Maßnahme in die nächsthöhere Dienstklasse befördert wurden oder werden, kann aus Anlaß dieser Beförderung mit ihrer Wirksamkeit die besoldungsrechtliche Stellung im Einvernehmen mit dem Bundeskanzler unter Bedachtnahme auf Abs. 2 günstiger festgesetzt werden, als sich aus § 33 des Gehaltsgesetzes 1956 ergibt.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12161489","since":"1988-07-01"} -->
+<!-- {"label":"Art. 9","id":"NOR12161467","since":"1988-10-01"} -->
 
 **Artikel IX**
-**(Anm.: aus BGBl. Nr. 342/1988, zu § 85d, BGBl. Nr. 54/1956)**
-Auf die ab 1. Juli 1988 gemäß Art. IV Z 2 gebührenden Bezugsansprüche sind die für die gleiche Zeit ausgezahlten Beträge der Heeresdienstzulage sowie eine allenfalls als Truppenverwendungs-Sonderzulage gewährte Nebengebühr anzurechnen.
+**Abfertigung der Universitäts(Hochschul)assistenten und Anrechnung von Hemmungszeiträumen**
+**(Anm.: aus BGBl. Nr. 148/1988, zu § 54, BGBl. Nr. 54/1956)**
+(1) Einem Universitäts(Hochschul)assistenten, der sowohl am 30. September 1988 als auch am 1. Oktober 1988 dem Dienststand angehört und dessen Dienstverhältnis entweder kraft Gesetzes oder wegen Ablehnung des Antrages auf Überleitung in ein Dienstverhältnis gemäß Art. VI endet, gebührt eine Abfertigung in der Höhe, wie sie im § 54 des Gehaltsgesetzes 1956 in der bis zum Ablauf des 30. September 1988 geltenden Fassung vorgesehen ist.
+(2) § 54 Abs. 3 des Gehaltsgesetzes 1956 ist auch auf Abfertigungen anzuwenden, die der Universitäts(Hochschul)assistent nach § 54 Abs. 2 bis 4 des Gehaltsgesetzes 1956 in der vor dem 1. Oktober 1988 geltenden Fassung erhalten hat.
+(3) Einem Universitäts(Hochschul)assistenten, dessen Vorrückung nach § 49 des Gehaltsgesetzes 1956 in der bis zum Ablauf des 30. September 1988 geltenden Fassung gehemmt war und der nach Art. VI Abs. 3 Z 1 oder nach Art. VI Abs. 3 Z 2 in Verbindung mit Art. VI Abs. 4 in das definitive Dienstverhältnis übergeleitet wird, ist die Zeit der Hemmung mit Wirkung von dem dem Tage der Definitivstellung folgenden Monatsersten anzurechnen.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161512","since":"1988-09-01"} -->
