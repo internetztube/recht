@@ -143,14 +143,6 @@ Sozialversicherungsgesetzes bzw. § 120 des Bauern-Sozialversicherungsgesetzes l
 
 § 19. Die im Zeitpunkt der Beendigung des Dienstverhältnisses bestandene Leistungszugehörigkeit und Leistungszuständigkeit gemäß den §§ 245 und 246 des Allgemeinen Sozialversicherungsgesetzes bleibt gewahrt, auch wenn nach Beendigung eines Dienstverhältnisses im Sinne des § 1 Abs. 1 Z 1 lit. b Versicherungszeiten in einem anderen Zweig der Pensionsversicherung erworben werden.
 
-## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12112118","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
-
-Artikel IV
-Schlußbestimmungen
-(1) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz vom 10. März 1967, BGBl. Nr. 117, über die Gewährung einer Sonderunterstützung an im Kohlenbergbau beschäftigte Personen im Falle ihrer Arbeitslosigkeit in der Fassung der Novellen BGBl. Nr. 262/1967, BGBl. Nr. 238/1969 und BGBl. Nr. 166/1972 außer Kraft.
-(2) § 12 tritt mit Ablauf des 31. Dezember 1993 außer Kraft.
-
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12111396","since":"1996-03-30","amended_by":"BGBl. Nr. 153/1996"} -->
 
