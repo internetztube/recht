@@ -58,13 +58,13 @@ language_status: "official"
 (4) Eine Vereinbarung, durch welche der Versicherungsnehmer darauf verzichtet, den Vertrag wegen Irrtums anzufechten, ist unwirksam.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR12039290","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 5b","id":"NOR40058544","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
 
 § 5b. (1) Gibt der Versicherungsnehmer seine schriftliche Vertragserklärung dem Versicherer oder seinem Beauftragten persönlich ab, so hat dieser ihm unverzüglich eine Kopie dieser Vertragserklärung auszuhändigen.
 (2) Der Versicherungsnehmer kann binnen zweier Wochen vom Vertrag zurücktreten, sofern er
 - 1. entgegen Abs. 1 keine Kopie seiner Vertragserklärung erhalten hat,
 - 2. die Versicherungsbedingungen einschließlich der Bestimmungen über die Festsetzung der Prämie, soweit diese nicht im Antrag bestimmt ist, und über vorgesehene Änderungen der Prämie nicht vor Abgabe seiner Vertragserklärung erhalten hat oder
-- 3. die in den §§ 9a und 18b VAG vorgesehenen Mitteilungen nicht erhalten hat.
+- 3. die in den §§ 9a und 18b VAG und, sofern die Vermittlung durch einen Versicherungsvermittler in der Form “Versicherungsagent” erfolgte, die in den §§ 137f Abs. 7 bis 8 und 137g GewO 1994 unter Beachtung des § 137h GewO 1994 vorgesehenen Mitteilungen nicht erhalten hat.
 (3) Dem Versicherer obliegt der Beweis, daß die in Abs. 2 Z 1 und 2 angeführten Urkunden rechtzeitig ausgefolgt und die in Abs. 2 Z 3 angeführten Mitteilungspflichten rechtzeitig erfüllt worden sind.
 (4) Die Frist zum Rücktritt nach Abs. 2 beginnt erst zu laufen, wenn die in Abs. 2 Z 3 angeführten Mitteilungspflichten erfüllt worden sind, dem Versicherungsnehmer der Versicherungsschein und die Versicherungsbedingungen ausgefolgt worden sind und er über sein Rücktrittsrecht belehrt worden ist.
 (5) Der Rücktritt bedarf zu seiner Rechtwirksamkeit der Schriftform; es genügt, wenn die Erklärung innerhalb der Frist abgesendet wird. Das Rücktrittsrecht erlischt spätestens einen Monat nach Zugang des Versicherungsscheins einschließlich einer Belehrung über das Rücktrittsrecht. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
@@ -366,7 +366,7 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 § 42. Auf eine Vereinbarung, die von den Vorschriften der §§ 37 bis 41a zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12037679","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 43","id":"NOR40058545","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
 
 **Viertes Kapitel.**
 **Versicherungsagenten.**
@@ -376,6 +376,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 - 2. die Anzeigen, welche während der Dauer des Versicherungsverhältnisses zu machen sind, sowie Kündigungs- und Rücktrittserklärungen oder sonstige das Versicherungsverhältnis betreffende Erklärungen vom Versicherungsnehmer entgegenzunehmen;
 - 3. die vom Versicherer ausgefertigten Versicherungsscheine oder Verlängerungsscheine auszuhändigen;
 - 4. Prämien nebst Zinsen und Kosten anzunehmen, sofern er sich im Besitz einer vom Versicherer unterzeichneten Prämienrechnung befindet; zur Unterzeichnung genügt eine Nachbildung der eigenhändigen Unterschrift.
+(3) Hat ein Versicherungskunde dem Versicherungsagenten einen für den Versicherer bestimmten Geldbetrag gezahlt, so gilt die Zahlung als direkt an den Versicherer erfolgt. Geldbeträge, die der Versicherer dem Versicherungsagenten zur Weiterleitung an den Versicherungsnehmer zahlt, gelten erst dann als an den Versicherungsnehmer gezahlt, wenn dieser sie tatsächlich erhält.
+(4) Der Versicherungsagent hat gegenüber dem Versicherungskunden die Pflicht, die Informationen gemäß § 137f Abs. 7 bis 8 und § 137g der GewO 1994 unter Beachtung des § 137h der GewO 1994 zu erteilen.
+(5) Vom Versicherungskunden für den Versicherer oder vom Versicherer für den Versicherungskunden bestimmte Geldbeträge sind stets über streng getrennte Kundenkonten (offene Treuhandkonten, Anderkonten) weiterzuleiten. Für diese Konten gelten zugunsten der berechtigten Versicherungskunden das Widerspruchsrecht gemäß § 37 EO sowie das Aussonderungsrecht gemäß § 44 KO und § 21 AO.
 
 ## § 43a
 <!-- {"label":"§ 43a","id":"NOR12037680","since":"1995-01-01"} -->
@@ -1296,10 +1299,12 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (3) Die im § 39 vorgesehene Bestimmung einer Zahlungsfrist muß einen Hinweis auf die eintretende Umwandlung der Versicherung enthalten.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR12037709","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 176","id":"NOR40058546","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
 
 § 176. (1) Wird eine Kapitalversicherung für den Todesfall, die in der Art genommen ist, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, durch Rücktritt, Kündigung oder Anfechtung aufgehoben, so hat der Versicherer den auf die Versicherung entfallenden Rückkaufswert zu erstatten.
 (2) Das gleiche gilt bei einer Versicherung der in Abs. 1 bezeichneten Art auch dann, wenn nach dem Eintritt des Versicherungsfalls der Versicherer von der Verpflichtung zur Zahlung des vereinbarten Kapitals frei ist. Im Fall des § 170 Abs. 1 ist jedoch der Versicherer zur Erstattung des Rückkaufswerts nicht verpflichtet.
+(2a) Bei der Berechnung des Rückkaufswertes eines Vertrages, der von einem Versicherungsvermittler (§ 137 Abs. 1 GewO 1994) vermittelt wurde, der zum Zeitpunkt des Versicherungsvertrages nicht in das Register eingetragen war, darf die Provision nicht berücksichtigt werden.
+(3a) Bei der Berechnung der prämienfreien Versicherungsleistung für einen Vertrag, der von einem Versicherungsvermittler (§ 137 Abs. GewO 1994) vermittelt wurde, der zum Zeitpunkt des Versicherungsvertrages nicht in das Register eingetragen war, darf die Provision nicht berücksichtigt werden.
 (3) Der Rückkaufswert ist nach den anerkannten Regeln der Versicherungsmathematik auf Grund der Rechnungsgrundlagen der Prämienkalkulation für den Schluß der laufenden Versicherungsperiode als Zeitwert der Versicherung zu berechnen. Prämienrückstände werden vom Rückkaufswert abgesetzt.
 (4) Der Versicherer ist zu einem Abzug nur berechtigt, wenn dieser vereinbart und angemessen ist.
 
