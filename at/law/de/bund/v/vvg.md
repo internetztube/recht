@@ -63,10 +63,10 @@ b) Zwangsstrafen
 (2) Bei der Vollziehung der Haft sind die §§ 360 bis 362 und 365 EO sinngemäß anzuwenden. Wird die Haft durch die Gerichte vollzogen, so sind die damit verbundenen Kosten durch die Gerichte nach den für die Einbringung der Kosten des Vollzuges gerichtlicher Strafen bestehenden Vorschriften vom Verpflichteten einzutreiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12063183","since":"1991-02-01"} -->
+<!-- {"label":"§ 7","id":"NOR12065017","since":"1995-07-01","amended_by":"BGBl. Nr. 472/1995"} -->
 
-c) Anwendung unmittelbaren Zwanges
-§ 7. Sofern die Gesetze nicht anderes bestimmen, kann der einem Bescheid entsprechende Zustand durch Anwendung unmittelbaren Zwanges hergestellt werden, wenn dies auf andere Weise nicht oder nicht rechtzeitig möglich ist.
+**c) Anwendung unmittelbaren Zwanges**
+§ 7. Sofern die Gesetze nicht anderes bestimmen, kann der einem Bescheid entsprechende Zustand durch Anwendung unmittelbaren Zwanges hergestellt werden, wenn dies auf andere Weise nicht oder nicht rechtzeitig möglich ist. Im Fall der Festnahme ist der Festgenommene ehestens, womöglich bei seiner Festnahme, in einer ihm verständlichen Sprache über die Gründe seiner Festnahme zu unterrichten. Für diese Festnahme gilt weiters § 36 Abs. 2 und 3 VStG.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12063184","since":"1991-02-01"} -->
