@@ -35,7 +35,7 @@ Geltungsbereich
 § 2a. Personenbezogene Bezeichnungen in diesem Bundesgesetz gelten jeweils auch in ihrer weiblichen Form.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12124118","since":"1992-09-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 3","id":"NOR12124412","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 2. ABSCHNITT
 AUFNAHME IN DIE SCHULE
@@ -117,7 +117,7 @@ Durchführung der Aufnahms- und Eignungsprüfungen
 (5) Unbeschadet des Abs. 4 ist der Aufnahmsbewerber zur nochmaligen Ablegung der Aufnahms- oder Eignungsprüfung in den beiden Schuljahren berechtigt, die jenem, für das die Prüfung abgelegt wurde, folgen; macht der Aufnahmsbewerber von diesem Recht Gebrauch, so ist dem Aufnahmsverfahren jeweils das bessere Prüfungsergebnis zugrunde zu legen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12121765","since":"1986-09-06"} -->
+<!-- {"label":"§ 9","id":"NOR12124449","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 4. ABSCHNITT
 UNTERRICHTSORDNUNG
@@ -218,7 +218,7 @@ Unterrichtssprache
 (3) Darüber hinaus kann der Bundesminister für Unterricht und Kunst auf Antrag der Schulbehörde erster Instanz die Verwendung einer lebenden Fremdsprache als Unterrichtssprache in einer öffentlichen Schule anordnen, wenn dies wegen der Zahl von fremdsprachigen Personen, die sich in Österreich aufhalten, oder zur besseren Ausbildung in Fremdsprachen zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit der einzelnen Formen und Fachrichtungen der Schularten nicht beeinträchtigt wird. Diese Anordnung kann sich auch auf einzelne Klassen oder einzelne Unterrichtsgegenstände beziehen. Bei Privatschulen ist die Verwendung einer lebenden Fremdsprache auf Ansuchen des Schulerhalters bei Vorliegen dieser Voraussetzungen vom Bundesminister für Unterricht und Kunst zu bewilligen. Zwischenstaatliche Vereinbarungen bleiben davon unberührt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12124126","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 17","id":"NOR12124448","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 5. ABSCHNITT
 UNTERRICHTSARBEIT UND SCHÜLERBEURTEILUNG
@@ -228,7 +228,7 @@ Unterrichtsarbeit
 (3) Der Bundesminister für Unterricht und Kunst kann bestimmen, daß der Unterricht in allen oder einzelnen Schulstufen aller oder bestimmter Schulen an bestimmten Tagen oder in einem bestimmten Zeitraum unter Berücksichtigung eines Themas zu gestalten ist, das aus erzieherischen Gründen von besonderer Bedeutung ist. Solche Themen dürfen, von Einzelfällen abgesehen, nicht für alle Schularten jährlich wiederholt werden; die Zahl solcher Themen darf die Erfüllung des Lehrplanes nicht beeinträchtigen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12124127","since":"1992-09-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 18","id":"NOR12124416","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Leistungsbeurteilung
 § 18. (1) Die Beurteilung der Leistungen der Schüler in den einzelnen Unterrichtsgegenständen hat der Lehrer durch Feststellung der Mitarbeit der Schüler im Unterricht sowie durch besondere in die Unterrichtsarbeit eingeordnete mündliche, schriftliche und praktische oder nach anderen Arbeitsformen ausgerichtete Leistungsfeststellungen zu gewinnen. Maßstab für die Leistungsbeurteilung sind die Forderungen des Lehrplanes unter Bedachtnahme auf den jeweiligen Stand des Unterrichtes.
@@ -246,7 +246,7 @@ Leistungsbeurteilung
 (13) Pflichtpraktika und Praktika außerhalb des schulischen Unterrichtes, verbindliche und unverbindliche Übungen, therapeutische und funktionelle Übungen sowie Kurse im Zusammenhang mit der Feststellung der Sonderschulbedürftigkeit sind nicht zu beurteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12124128","since":"1992-09-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 19","id":"NOR12124417","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Information der Erziehungsberechtigten und der Lehrberechtigten
 § 19. (1) Die Erziehungsberechtigten sind von der Beurteilung der Leistungen des Schülers durch Schulnachrichten im Sinne der folgenden Bestimmungen in Kenntnis zu setzen. Darüber hinaus ist den Erziehungsberechtigten an allgemeinbildenden Pflichtschulen durch zwei Sprechtage im Unterrichtsjahr, an allen anderen Schularten - ausgenommen an Berufsschulen - durch die wöchentliche Sprechstunde des einzelnen Lehrers sowie bei Bedarf durch Sprechtage Gelegenheit zu Einzelaussprachen zu geben. An allgemeinbildenden Pflichtschulen haben die Lehrer den Erziehungsberechtigten, an Berufsschulen den Erziehungsberechtigten und den Lehrberechtigten auf deren Verlangen zu Einzelaussprachen zur Verfügung zu stehen.
@@ -284,7 +284,7 @@ Beurteilung des Verhaltens in der Schule
 (4) Die Beurteilung ist durch die Klassenkonferenz auf Antrag des Klassenvorstandes zu beschließen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12124130","since":"1992-09-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 22","id":"NOR12124418","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Jahreszeugnis, Abschlußzeugnis, Schulbesuchsbestätigung
 § 22. (1) Am Ende eines jeden Unterrichtsjahres, bei lehrgangsmäßigen Berufsschulen am Ende des Lehrganges, ist dem Schüler ein Jahreszeugnis über die betreffende Schulstufe auszustellen, soweit in den Abs. 7 und 8 nicht anderes bestimmt ist.
@@ -340,7 +340,7 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend'' gemäß 
 (2) Wenn nicht schulpflichtige außerordentliche Schüler innerhalb der ersten beiden Monate beantragen, daß ihre Leistungen in den von ihnen besuchten Unterrichtsgegenständen beurteilt werden, sind die §§ 17 bis 21 und § 23 sinngemäß anzuwenden. In diesem Fall hat die Schulbesuchsbestätigung auch die Beurteilung der Leistungen in den Unterrichtsgegenständen zu enthalten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12121770","since":"1986-09-06"} -->
+<!-- {"label":"§ 25","id":"NOR12124419","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 6. ABSCHNITT
 AUFSTEIGEN, WIEDERHOLEN VON SCHULSTUFEN
@@ -524,7 +524,7 @@ Wenn ein Mitglied der Prüfungskommission verhindert ist, hat der Schulleiter ei
 (4) Stimmenthaltungen sind unzulässig. Der Vorsitzende entscheidet im Falle der Stimmengleichheit, stimmt jedoch selbst nicht mit.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12124140","since":"1992-09-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 36","id":"NOR12124421","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Prüfungstermine und Zulassung zur Prüfung
 § 36. (1) Die Schulbehörde erster Instanz hat unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse für Reifeprüfungen, Reife- und Befähigungsprüfungen, für Befähigungs- oder Abschlußprüfungen den Haupt- und die Nebentermine für die Hauptprüfung und die allfällige Vorprüfung zu bestimmen.
@@ -600,7 +600,7 @@ Befähigungsprüfung
 (3) Die §§ 35 bis 40 sind auf die Zusatzprüfungen zur Reifeprüfung sowie zur Reife- und Befähigungsprüfung sinngemäß anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12124144","since":"1992-09-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 42","id":"NOR12124422","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Externistenprüfungen
 § 42. (1) Die mit dem Zeugnis über den erfolgreichen Besuch einer Schulstufe oder einer Schulart (Form bzw. Fachrichtung einer Schulart) sowie die mit der erfolgreichen Ablegung einer Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungsprüfung oder Abschlußprüfung verbundenen Berechtigungen können auch ohne vorhergegangenen Schulbesuch durch die erfolgreiche Ablegung einer entsprechenden Externistenprüfung erworben werden.
@@ -676,7 +676,7 @@ Mitwirkung der Schule an der Erziehung
 § 48. Wenn es die Erziehungssituation eines Schülers erfordert, haben der Klassenvorstand oder der Schulleiter (der Abteilungsvorstand) das Einvernehmen mit den Erziehungsberechtigten zu pflegen. Wenn die Erziehungsberechtigten ihre Pflichten offenbar nicht erfüllen oder in wichtigen Fragen uneinig sind, hat der Schulleiter dies dem zuständigen Jugendwohlfahrtsträger gemäß § 37 des Jugendwohlfahrtsgesetzes, BGBl. Nr. 161/1989, in der jeweils geltenden Fassung, mitzuteilen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12121784","since":"1986-09-06"} -->
+<!-- {"label":"§ 49","id":"NOR12124426","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Ausschluß eines Schülers
 § 49. (1) Wenn ein Schüler seine Pflichten (§ 43) in schwerwiegender Weise verletzt und die Anwendung von Erziehungsmitteln (§ 47) erfolglos bleibt oder wenn das Verhalten eines Schülers eine dauernde Gefährdung anderer Schüler hinsichtlich ihrer Sittlichkeit, körperlichen Sicherheit oder ihres Eigentums darstellt, ist der Schüler von der Schule auszuschließen, soweit Abs. 9 nicht entgegensteht.
@@ -740,7 +740,7 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
 (3) Der Bundesminister für Unterricht und Kunst hat durch Verordnung festzulegen, ab welcher Zahl von Klassen bzw. Schülergruppen die Bestellung eines Fachkoordinators im Hinblick auf den Lernstoff des betreffenden Pflichtgegenstandes erforderlich ist.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12124150","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 55","id":"NOR12124428","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Abteilungsvorstand und Fachvorstand
 § 55. (1) Dem Abteilungsvorstand an berufsbildenden Schulen obliegt außer den ihm als Lehrer zukommenden Aufgaben die Leitung einer Fachabteilung in Unterordnung unter den Schulleiter.
@@ -763,7 +763,7 @@ Schulleiter
 (7) In Schulen, in denen ein Lehrer zur Unterstützung des Schulleiters bestellt wird, obliegt ihm die Wahrnehmung jener Verwaltungsaufgaben, die in engem Zusammenhang mit der pädagogischen Arbeit in der Schule stehen. Die diesem Lehrer im einzelnen obliegenden Pflichten sind durch Dienstanweisung des Bundesministers für Unterricht und Kunst festzulegen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12124152","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 57","id":"NOR12124447","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Lehrerkonferenzen
 § 57. (1) Lehrerkonferenzen sind die Schulkonferenz, die Abteilungskonferenz, die Werkstättenlehrer(Bauhoflehrer)konferenz und die Klassenkonferenz.
@@ -808,7 +808,7 @@ Die in Z 1 lit. d und Z 2 genannten Rechte stehen erst ab der 9. Schulstufe zu. 
 (4) Veranstaltungen der Schülermitverwaltung (Abs. 3) unterliegen nicht der Aufsichtspflicht des Lehrers (des Schulleiters). Die Befugnis der Lehrer (des Schulleiters), an diesen Veranstaltungen teilzunehmen, wird davon nicht berührt.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12124153","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 59","id":"NOR12124168","since":"1993-09-01","amended_by":"BGBl. Nr. 455/1992"} -->
 
 Schülervertreter; Versammlung der
 Schülervertreter
@@ -828,6 +828,31 @@ An allgemeinbildenden Pflichtschulen mit Ausnahme der Polytechnischen Lehrgänge
 (9) Die gewählten Schülervertreter bedürfen keiner Bestätigung. Die Funktion eines Schülervertreters endet durch Zeitablauf, Ausscheiden aus dem Verband, für den er gewählt wurde (Klasse, Fachabteilung, Schule), Rücktritt oder Abwahl. Ein Schülervertreter ist abgewählt, wenn es die unbedingte Mehrheit der jeweils Wahlberechtigten (Abs. 2) beschließt. Auf die Abwahl ist Abs. 7 mit der Abweichung anzuwenden, daß zu diesem Zweck der Klassenvorstand bzw. der Abteilungsvorstand bzw. der Schulleiter oder ein von ihm beauftragter Lehrer die jeweils Wahlberechtigten einzuberufen hat, wenn es ein Drittel von diesen verlangt. Die Frist für die Einberufung beträgt zwei Wochen, gerechnet von dem Zeitpunkt, zu dem das Verlangen gestellt wurde.
 (10) Bei Ausscheiden eines Schülervertreters aus seiner Funktion sind unverzüglich Neuwahlen durchzuführen. Die Funktion des neugewählten Schülervertreters dauert bis zur nächsten gemäß Abs. 7 durchzuführenden Wahl.
 (11) Der Bundesminister für Unterricht, Kunst und Sport hat durch Verordnung die näheren Bestimmungen über die Durchführung der Wahl der Schülervertreter zu erlassen.
+
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR12124154","since":"1993-09-01","amended_by":"BGBl. Nr. 455/1992"} -->
+
+Wahl und Abwahl der Schülervertreter
+§ 59a. (1) Die Schülervertreter (§ 59 Abs. 2) sind von den Schülern in gleicher, unmittelbarer, geheimer und persönlicher Wahl zu wählen.
+(2) Wahlberechtigt sind zur Wahl
+- 1. des Klassensprechers (Jahrgangssprechers) die Schüler einer Klasse (eines Jahrganges),
+- 2. des Abteilungssprechers die Schüler einer Fachabteilung,
+- 3. des Tagessprechers die Schüler des Schultages einer Woche einer ganzjährigen Berufsschule,
+- 4. des Schulsprechers die Schüler einer Schule, an allgemeinbildenden höheren Schulen die Schüler der Oberstufe, an ganzjährigen Berufsschulen die Tagessprecher.
+(3) Wählbar sind
+- 1. zum Klassensprecher (Jahrgangssprecher) jeder Schüler der betreffenden Klasse (des betreffenden Jahrganges) ab der 5. Schulstufe,
+- 2. zum Abteilungssprecher jeder Schüler der betreffenden Fachabteilung,
+- 3. zum Tagessprecher jeder Schüler des betreffenden Schultages,
+- 4. zum Schulsprecher jeder Schüler der Schule, an allgemeinbildenden höheren Schulen jedoch nur Schüler der Oberstufe.
+(4) Gleichzeitig mit der Wahl der Schülervertreter hat die Wahl der Stellvertreter der Schülervertreter (§ 59 Abs. 3) sowie die Wahl der Stellvertreter der Vertreter der Schüler im Schulgemeinschaftsausschuß (§ 64 Abs. 5) zu erfolgen.
+(5) Die Wahl zum Klassensprecher, Jahrgangssprecher, Abteilungssprecher, Tagessprecher und zum Schulsprecher sowie die Wahl der Stellvertreter hat unter der Leitung des Schulleiters oder eines von ihm beauftragten Lehrers möglichst zu einem Termin innerhalb der ersten fünf Wochen des Schuljahres für die Zeit bis zur nächsten Wahl stattzufinden; an lehrgangsmäßigen Berufsschulen hat die Wahl der Klassensprecher und deren Stellvertreter innerhalb der ersten Woche eines Lehrganges und die Wahl der Schulsprecher und deren Stellvertreter innerhalb der ersten zwei Wochen eines Lehrganges stattzufinden. Rechtzeitig vor dem Wahltag hat der Schulleiter den Wahlberechtigten die Möglichkeit zu geben, die Kandidaten kennenzulernen.
+(6) Die Wahl ist mittels zur Verfügung gestellter Stimmzettel durchzuführen. Auf dem Stimmzettel sind durch Druck oder sonstige Vervielfältigung für die Wahl zum Schulsprecher, zu dessen Stellvertreter und zu den Stellvertretern im Schulgemeinschaftsausschuß sechs Zeilen, zu den übrigen Wahlen zwei Zeilen zu setzen und an der linken Seite fortlaufend zu numerieren. Auf der rechten Seite sind in umgekehrter arithmetischer Reihen folge die Wahlpunkte anzugeben.
+(7) Zum Schülervertreter ist gewählt, wer auf mehr als der Hälfte der Stimmzettel an erster Stelle gereiht wurde.
+(8) Erreicht keiner der Kandidaten die gemäß Abs. 7 erforderliche Mehrheit, so ist eine Stichwahl zwischen jenen beiden Kandidaten durchzuführen, die auf den meisten Stimmzetteln an erster Stelle gereiht wurden. Wäre danach die Stichwahl zwischen mehr als zwei Kandidaten durchzuführen, entscheidet die Zahl an Wahlpunkten, zwischen welchen beiden Kandidaten die Stichwahl durchzuführen ist.
+(9) Stellvertreter eines Schülervertreters gemäß § 59 Abs. 2 Z 1 bis 3 ist der im ersten Wahlgang mit der höchsten Zahl an Wahlpunkten (unter Außerachtlassung der Punktezahl des Schülervertreters) gewählte Kandidat. Stellvertreter des Schulsprechers sind die im ersten Wahlgang mit der höchsten und zweithöchsten Zahl an Wahlpunkten (unter Außerachtlassung der Punktezahl des Schulsprechers) gewählten Kandidaten.
+(10) Die gewählten Schülervertreter bedürfen keiner Bestätigung. Die Funktion eines Schülervertreters endet durch Zeitablauf, Ausscheiden aus dem Verband, für den er gewählt wurde (Klasse, Fachabteilung, Schule), Rücktritt oder Abwahl. Ein Schülervertreter ist abgewählt, wenn es die unbedingte Mehrheit der jeweils Wahlberechtigten (Abs. 2) beschließt. Auf die Abwahl ist Abs. 5 mit der Abweichung anzuwenden, daß die Abwahl von einem Drittel der Wahlberechtigten beantragt werden muß.
+(11) Bei Ausscheiden eines Klassensprechers oder eines Jahrgangssprechers aus seiner Funktion sind unverzüglich Neuwahlen durchzuführen. Auf Abteilungssprecher, Tagessprecher oder Schulsprecher ist der erste Satz nur anzuwenden, wenn kein Stellvertreter vorhanden ist. Die Funktion neugewählter Schülervertreter dauert bis zur nächsten gemäß Abs. 5 durchzuführenden Wahl.
+(12) Der Bundesminister für Unterricht und Kunst hat durch Verordnung die näheren Bestimmungen über die Durchführung der Wahl der Schülervertreter zu erlassen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12121790","since":"1986-09-06"} -->
@@ -858,7 +883,7 @@ Diese haben folgende Rechte:
 (BGBl. Nr. 211/1986, Art. I Z 36)
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12121792","since":"1986-09-06"} -->
+<!-- {"label":"§ 62","id":"NOR12124432","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Beratung zwischen Lehrern und Erziehungsberechtigten
 § 62. (1) Lehrer und Erziehungsberechtigte haben eine möglichst enge Zusammenarbeit in allen Fragen der Erziehung und des Unterrichtes der Schüler zu pflegen. Zu diesem Zweck sind Einzelaussprachen (§ 19 Abs. 1) und gemeinsame Beratungen zwischen Lehrern und Erziehungsberechtigten über Fragen der Erziehung, den Leistungsstand, den geeignetsten Bildungsweg (§ 3 Abs. 1 des Schulorganisationsgesetzes) und die Schulgesundheitspflege durchzuführen.
@@ -875,7 +900,7 @@ Elternvereine
 (4) Die Rechte gemäß den Abs. 1 bis 3 stehen nur zu, wenn an einer Schule nur ein Elternverein errichtet werden soll oder besteht und sich dessen Wirkungsbereich nur auf diese Schule bezieht; sie stehen ferner zu, wenn sich der Wirkungsbereich des Elternvereines auf mehrere in einem engen örtlichen Zusammenhang stehende Schulen oder der Wirkungsbereich des Elternvereines einer Volks-, Haupt- oder Sonderschule auch auf einen Polytechnischen Lehrgang bezieht. (BGBl. Nr. 211/1986, Art. I Z 37)
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR12124155","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 63a","id":"NOR12124835","since":"1993-09-01","amended_by":"BGBl. Nr. 324/1993"} -->
 
 13. ABSCHNITT
 LEHRER, SCHÜLER UND ERZIEHUNGSBERECHTIGTE
@@ -916,7 +941,7 @@ Klassen- und Schulforum
 (18) In den Angelegenheiten der Klassenforen, des Schulforums sowie des Ausschusses obliegt die Vertretung des Klassenlehrers oder Klassenvorstandes bei dessen Verhinderung einem für ihn vom Schulleiter zu bestellenden Lehrer und die Vertretung des Schulleiters bei dessen Verhinderung einem von ihm namhaft gemachten Lehrer. Bei Verhinderung eines Klassenelternvertreters ist dieser von seinem Stellvertreter zu vertreten. Ein Mitglied, das im Sinne des § 7 AVG 1950 befangen ist, gilt als verhindert. Ein Klassenlehrer (Klassenvorstand), der gleichzeitig Klassenelternvertreter ist, gilt in seiner Funktion als Klassenelternvertreter bei Sitzungen des Schulforums als verhindert. Erziehungsberechtigte, die für mehr als eine Klasse Klassenelternvertreter sind, dürfen in den Sitzungen des Schulforums diese Funktion nur bezüglich einer Klasse ausüben. Hinsichtlich der anderen zu vertretenden Klasse(n) gilt der Klassenelternvertreter als verhindert.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12124156","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 64","id":"NOR12124836","since":"1993-09-01","amended_by":"BGBl. Nr. 324/1993"} -->
 
 Schulgemeinschaftsausschuß
 § 64. (1) In den Polytechnischen Lehrgängen, in den Sonderschulen, die nach dem Lehrplan des Polytechnischen Lehrganges geführt werden, in den Berufsschulen und in den mittleren und höheren Schulen ist zur Förderung und Festigung der Schulgemeinschaft (§ 2) ein Schulgemeinschaftsausschuß zu bilden.
@@ -1021,7 +1046,7 @@ Handlungsfähigkeit des nichteigenberechtigten Schülers
 § 69. Macht der nichteigenberechtigte Schüler von der ihm eingeräumten Befugnis zum selbständigen Handeln in den im § 68 angeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des § 68, in denen Handlungen des nichteigenberechtigten Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechtigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend; dies gilt nicht für die Anmeldung zur Teilnahme am Freigegenstand Religion an Berufsschulen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12124159","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 70","id":"NOR12124433","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
 
 Verfahren
 § 70. (1) Soweit zur Durchführung von Verfahren auf Grund dieses Bundesgesetzes andere Organe als die Schulbehörden des Bundes (Schulleiter, Lehrerkonferenz, Prüfungskommission usw.) berufen sind, sind in den nachstehend angeführten Angelegenheiten die Abs. 2 bis 4 anzuwenden:
