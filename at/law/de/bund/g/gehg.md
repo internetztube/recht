@@ -189,13 +189,13 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 (10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe E 1 oder W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 5 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40001745","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 12a","id":"NOR40010648","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Überstellung
 § 12a. (1) Überstellung ist die Ernennung zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe.
 (2) Für die Ermittlung des in der neuen Besoldungs- oder Verwendungsgruppe gebührenden Gehaltes werden die nachstehenden Besoldungs- und Verwendungsgruppen wie folgt zusammengefaßt:
 - 1. Verwendungsgruppen A 1 bis A 7, B, C, D, E, P 1 bis P 5, L 2b,
-L 3, E 1, E 2a, E 2b, E 2c, W 1 bis W 3, M BO 1, M BO 2,
+L 3, E 1, E 2a, E 2b, E 2c, W 1, W 2, M BO 1, M BO 2,
 M BUO 1, M B UO 2, M ZO 1, M ZO 2, M ZUO 1, M ZUO 2, M ZCh,
 H 2, PT 1 bis PT 9, PF 1 bis PF 9 und K 1 bis K 6;
 - 2. Verwendungsgruppen L 2a;
@@ -866,7 +866,7 @@ besonderen Fällen
 (5) Die Anwendung der Abs. 3 und 4 schließt eine Anwendung der Abs. 1 und 2 aus.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12111537","since":"1998-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 34","id":"NOR40010688","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Verwendungszulage
 § 34. (1) Dem Beamten des Allgemeinen Verwaltungsdienstes gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd auf einem einer höherwertigen Verwendungsgruppe zugeordneten Arbeitsplatz verwendet wird, ohne in diese ernannt zu sein. Diese Verwendungszulage beträgt 50% des Betrages, um den das Gehalt des Beamten vom Gehalt derselben Gehaltsstufe der höherwertigen Verwendungsgruppe überschritten wird.
@@ -879,9 +879,14 @@ Verwendungszulage
 (4) Ist der Arbeitsplatz, auf dem der Beamte gemäß Abs. 1 verwendet wird, der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe A 1 zugeordnet, so gebührt dem Beamten abweichend vom Abs. 1 eine ruhegenußfähige Verwendungszulage in der Höhe von 50% des Unterschiedsbetrages von seinem Gehalt (zuzüglich einer allfälligen Funktionszulage und der nach § 12b Abs. 3 zu berücksichtigenden Zulagen) und dem für diesen Arbeitsplatz vorgesehenen höheren Fixgehalt.
 (5) Durch eine Verwendungszulage nach Abs. 4 gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Verwendungszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (6) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 5 an die Stelle der dauernden Verwendung auf einem Arbeitsplatz einer höheren Verwendungsgruppe die Verwendung auf einem Arbeitsplatz einer höheren Verwendungsgruppe für einen Zeitraum, der nach Bestätigung der Dienstbehörde ein Jahr übersteigen soll.
+(7) Abweichend von den Abs. 1 bis 6 gebührt die Verwendungszulage auch, wenn
+- 1. der Beamte
+  - a) für einen sechs Monate überschreitenden Zeitraum eine im § 36b Abs. 3 angeführte zeitlich befristete Verwendung ausübt oder
+  - b) im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes verwendet wird und
+- 2. diese Verwendung einer höheren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12110714","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 35","id":"NOR40010689","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Verwendungsänderung und Versetzung
 § 35. (1) Wird ein Beamter durch Verwendungsänderung oder durch Versetzung von seinem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung des Beamten durch Änderung der Bewertung des Arbeitsplatzes gemäß § 3 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
@@ -901,15 +906,13 @@ angehört hat,
 (5) Gründe, die vom Beamten nicht zu vertreten sind, sind insbesondere
 - 1. Organisationsänderungen und
 - 2. Krankheit oder Gebrechen, wenn sie der Beamte nicht vorsätzlich herbeigeführt hat.
-(6) Endet der Zeitraum einer befristeten Ernennung eines Beamten ohne Weiterbestellung oder wird der Beamte von einem Arbeitsplatz der Funktionsgruppen 7, 8 oder 9 der Verwendungsgruppe A 1 abberufen und ist in diesen Fällen für die neue Verwendung ein niedrigeres Fixgehalt oder kein Fixgehalt vorgesehen,
-- 1. so gebührt dem Beamten für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, abweichend von Abs. 1 anstelle des bisherigen Fixgehaltes der für die neue Verwendung vorgesehene Monatsbezug,
-- 2. so gebührt bei einer Abberufung aus Gründen, die vom Beamten nicht zu vertreten sind, sowie im Falle der Nichtweiterbestellung zumindest die Funktionszulage der Funktionsgruppe 4.
-(6a) Solange der Beamte der betreffenden Verwendungsgruppe angehört und er nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 2, 3 Z 1 oder 6 Z 2 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese aus Gründen erfolgen, die vom Beamten nicht zu vertreten sind.
+(6) Endet der Zeitraum einer befristeten Ernennung oder einer befristeten Betrauung nach § 141 Abs. 2 Z 2 BDG 1979 ohne Weiterbestellung oder wird der Beamte von einem Arbeitsplatz der Funktionsgruppen 7, 8 oder 9 der Verwendungsgruppe A 1 oder von einem Arbeitsplatz, mit dem er gemäß § 141a Abs. 9 und 10 BDG 1979 - nicht dauernd - betraut worden ist, abberufen, gebührt ihm ab dem nächstfolgenden Monatsersten das für die neue Einstufung vorgesehene Fixgehalt oder das für die neue Einstufung vorgesehene Gehalt einschließlich einer allfälligen Funktionszulage. Die Abs. 2 und 3 sind in diesen Fällen nicht anzuwenden.
+(6a) Solange der Beamte der betreffenden Verwendungsgruppe angehört und er nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 2 oder 3 Z 1 oder auf Grund des Abs. 6 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese aus Gründen erfolgen, die vom Beamten nicht zu vertreten sind.
 (7) Erfolgt die Verwendungsänderung oder die Versetzung mit einem Monatsersten, so werden die besoldungsrechtlichen Folgen abweichend von den Abs. 1 und 6 mit dem betreffenden Monatsersten wirksam.
 (8) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 oder 6 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt dem Beamten für die Zeit, in der er wegen dieser Versetzung oder Verwendungsänderung wegen Anwendung der Abs. 1 bis 7 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihm gebührt hätte, wenn er auf dem bisherigen Arbeitsplatz verblieben wäre.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12116548","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 36","id":"NOR40010690","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Ergänzungszulage**
 § 36. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die vom Beamten nicht zu vertreten sind, gebührt ihm bei Anwendung des § 35 Abs. 1 bis 7 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
@@ -946,9 +949,11 @@ so sind 69,11% der bisherigen Funktionszulage der Bemessung der Ergänzungszulag
 - 2. besteht für die neue Verwendung weder Anspruch auf ein Fixgehalt noch auf Funktionszulage,
 so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage nach Abs. 2 zugrunde zu legen.
 (9) Die Ergänzungszulagen nach den Abs. 7 und 8 sind der Bemessung von Nebengebühren für zeit- oder mengenmäßige Mehrleistungen abweichend von den §§ 15 bis 19 nicht zugrunde zu legen.
-(10) Eine Ergänzungszulage nach den Abs. 1 bis 9 gebührt nicht, wenn
-- 1. der Beamte in eine andere Besoldungs- oder Verwendungsgruppe überstellt wird oder
-- 2. der neue Arbeitsplatz einer höheren Verwendungsgruppe zugeordnet ist als die bisherige Funktion.
+(10) Eine Ergänzungszulage nach den Abs. 1 bis 9 gebührt nicht,
+- 1. wenn der Beamte in eine andere Besoldungs- oder Verwendungsgruppe überstellt wird oder
+- 2. wenn der neue Arbeitsplatz einer höheren Verwendungsgruppe zugeordnet ist als die bisherige Funktion oder
+- 3. aus Anlass einer früheren Tätigkeit auf einem höher bewerteten Arbeitsplatz, wenn der Beamte während der gesamten Dauer dieser Tätigkeit an Stelle des für diese Funktionsgruppe vorgesehenen Fixgehaltes oder der für diese Funktionsgruppe vorgesehenen Funktionszulage eine Ergänzungszulage nach § 36b erhalten hat.
+Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 141 Abs. 2 Z 2 und Abs. 8 BDG 1979 nicht anzuwenden.
 
 ## § 36a
 <!-- {"label":"§ 36a","id":"NOR12117389","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -958,8 +963,42 @@ so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage na
 - 2. neuer Bezug: Gehalt, Funktionszulage und allfällige Verwendungszulage, Dienstalterszulage und Teuerungszulage des Beamten in seiner neuen Einstufung.
 (2) Abs. 1 gilt auch für Beamte von Dienststellen gemäß § 254 Abs. 16 BDG, auf die § 31 Abs. 4 anzuwenden ist, sowie diesen Dienststellen dienstzugeteilte Beamte.
 
+## § 36b
+<!-- {"label":"§ 36b","id":"NOR40010694","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+
+Ergänzungszulage für bestimmte vorübergehende Verwendungen
+§ 36b. (1) Dem Beamten gebührt eine ruhegenussfähige Ergänzungszulage, wenn
+- 1. er
+  - a) gemäß § 141 Abs. 2 BDG 1979 oder gemäß § 141a Abs. 9 in Verbindung mit § 141a Abs. 10 erster Satz BDG 1979 mit einer in diesen Bestimmungen angeführten Funktion betraut ist oder
+  - b) für einen sechs Monate überschreitenden Zeitraum mit einer im Abs. 3 angeführten Tätigkeit auf einem Arbeitsplatz betraut ist, ohne damit dauernd oder gemäß § 141 Abs. 1 oder 2 oder § 141a Abs. 9 BDG 1979 betraut zu sein, und
+- 2. ihm für den Fall einer dauernden Betrauung oder einer Betrauung gemäß § 141 Abs. 1 mit dieser Verwendung ein Monatsbezug gebühren würde, der den Monatsbezug des Beamten übersteigt.
+(2) Die Ergänzungszulage gebührt,
+- 1. wenn dem Beamten im Fall einer Betrauung gemäß § 141 Abs. 1 BDG 1979 ein Fixgehalt gebührte, in der Höhe des Unterschiedes zwischen
+  - a) seinem Monatsbezug mit Ausnahme der Kinderzulage und einer allfälligen Ergänzungszulage nach § 36 und
+  - b) dem jeweiligen Fixgehalt,
+- 2. wenn dem Beamten, dem eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine höhere Funktionszulage gebühren würde, in der Höhe des Unterschiedes zwischen
+  - a) seiner Funktionszulage und
+  - b) der jeweiligen höheren Funktionszulage,
+- 3. wenn dem Beamten, der sich nicht in der Ausbildungsphase befindet und dem weder ein Fixgehalt noch eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine Funktionszulage gebühren würde, in der Höhe dieser Funktionszulage abzüglich einer allfälligen Ergänzungszulage nach § 36.
+(3) Tätigkeiten im Sinne des Abs. 1 Z 1 lit. b sind
+- 1. Tätigkeiten im Zuge einer Nachbesetzung von Arbeitsplätzen von Beamten,
+  - a) die unter Entfall der Bezüge außer Dienst gestellt sind oder
+  - b) die nach § 2 des Bundesgesetzes über dienstrechtliche Sonderregelungen für ausgegliederten Einrichtungen zur Dienstleistung zugewiesene Beamte (DRSG-AE), BGBl. I Nr. 138/1997, karenziert sind oder
+  - c) wenn die Arbeitsplätze durchgehend länger als sechs Monate unbesetzt sind,
+- 2. Tätigkeiten in Sonderfunktionen im Bereich des Exekutivdienstes, deren Ausübung aus in der Natur der Sache liegenden Gründen nur zeitlich begrenzt möglich ist,
+- 3. die Tätigkeit als Leiter eines Projekts.
+(4) Ein Projekt im Sinne des Abs. 3 Z 3 liegt vor, wenn alle folgenden Kriterien erfüllt sind:
+- 1. Projektdauer mindestens sechs Monate und maximal zwei Jahre; in begründeten Ausnahmefällen ist das überschreiten der Höchstdauer um bis zu sechs Monate möglich,
+- 2. der Projektarbeitsplatz wurde vor Projektstart einem Bewertungsverfahren gemäß § 137 BDG 1979 unterzogen und entsprechend zugeordnet und
+- 3. mit den Qualitäten des Stellenplanes kann das Auslangen gefunden werden.
+(5) Verwendungen nach den Abs. 1 oder 3 sind, wenn sie noch nicht bewertet worden sind, nach den Kriterien des § 137 BDG 1979 zu bewerten und zuzuordnen. Ist eine im Abs. 1 oder 3 angeführte Verwendung einer der Funktionsgruppen 5 bis 9 der Verwendungsgruppe A 1 oder der Funktionsgruppe 8 der Verwendungsgruppe A 2 zugeordnet, gelten durch die Ergänzungszulage alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Dabei gilt jener Teil der Ergänzungszulage als Abgeltung für zeitliche Mehrleistungen, der dem Betrag entspricht, der sich gemäß § 30 Abs. 4 letzter Satz oder gemäß § 31 Abs. 4 letzter Satz im Fall einer Ernennung auf den betreffenden Arbeitsplatz ergäbe.
+(6) Es sind gleichzuhalten:
+- 1. für die Anwendung des § 32 Abs. 1 bis 4 und des § 33 Abs. 3 die Zeit des Anspruchs auf Ergänzungszulage nach den Abs. 1 bis 5 auf ein Fixgehalt der Zeit eines Anspruchs auf ein Fixgehalt,
+- 2. für die Anwendung des § 33 Abs. 1 die Zeit des Anspruchs auf Ergänzungszulage nach den Abs. 1 bis 5 auf eine Funktionszulage oder auf eine höhere Funktionszulage der Zeit eines Anspruchs auf diese Funktionszulage oder höhere Funktionszulage.
+(7) Der Bezug einer Verwendungszulage nach § 34 Abs. 4 in Verbindung mit § 34 Abs. 7 schließt eine Ergänzungszulage nach Abs. 2 Z 1 aus.
+
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12113902","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 37","id":"NOR40010698","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Funktionsabgeltung
 § 37. (1) Einem Beamten des Allgemeinen Verwaltungsdienstes, der vorübergehend, aber an mindestens 29 aufeinanderfolgenden Kalendertagen auf einem gegenüber seiner Funktionsgruppe um mindestens zwei Funktionsgruppen höher zugeordneten Arbeitsplatz verwendet wird, gebührt eine nicht ruhegenußfähige Funktionsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
@@ -985,6 +1024,7 @@ GL GL GL GL GL GL GL
 8 5
 (5) Bei einem Beamten der Funktionsgruppe 7 der Verwendungsgruppe A 1 ist die Funktionsabgeltung so zu ermitteln, als ob er gemäß § 28 Anspruch auf ein Gehalt der Verwendungsgruppe A 1 hätte.
 (6) Wird der Beamte ständig auf einem gegenüber seiner Einstufung höher eingestuften Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für die vorübergehende Verwendung auf einem noch höher eingestuften Arbeitsplatz nicht von der Einstufung des Beamten, sondern von der Einstufung des ständig zu besorgenden Arbeitsplatzes auszugehen.
+(6a) Ein Anspruch auf Ergänzungszulage nach § 36b schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Funktionsabgeltung aus. Wird der Beamte während der Zeit, in der er Anspruch auf Ergänzungszulage nach § 36b oder auf eine Verwendungszulage nach § 34 Abs. 7 hat, gemäß Abs. 1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für eine vorübergehende Verwendung auf einem anderen Arbeitsplatz abweichend von den Abs. 1 bis 6 nicht von der Einstufung des Beamten, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage oder Ergänzungszulage gebührt. Gebührt jedoch dem Beamten eine Verwendungszulage nach § 34 Abs. 2, ist dabei nicht von der der Einstufung des Arbeitsplatzes entsprechenden Funktionszulage auszugehen, sondern von der Funktionszulage, die dem Beamten tatsächlich gebührt.
 (7) Würde die Funktionsabgeltung gemeinsam mit
 - 1. einer allfälligen Funktionszulage für den ständigen Arbeitsplatz des Beamten und
 - 2. einer allfälligen Ergänzungszulage nach § 36
@@ -995,11 +1035,11 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 (9) Für Beamte, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs. 1 bis 8 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Funktionsabgeltung ist je nach Zuordnung der Arbeitsplätze, auf denen der Beamte verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (10) Die Abs. 1 bis 9 sind nicht anzuwenden
 - 1. auf Zeiten, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört,
-- 2. auf Stellvertreter, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion'' ausgewiesen ist,
+- 2. auf Stellvertreter, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion” ausgewiesen ist,
 - 3. auf probeweisen Verwendungen auf wechseln den Arbeitsplätzen der Verwendungsgruppe, der der Beamte angehört, solange er sich in der Ausbildungsphase befindet.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12109214","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 38","id":"NOR40010700","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Verwendungsabgeltung
 § 38. (1) Wird ein Beamter des Allgemeinen Verwaltungsdienstes vorübergehend, aber durch mindestens 29 aufeinanderfolgende Kalendertage auf einem Arbeitsplatz einer höheren Verwendungsgruppe verwendet, ohne in die betreffende Verwendungsgruppe ernannt zu sein, so gebührt ihm hiefür eine nicht ruhegenußfähige Verwendungsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
@@ -1009,20 +1049,21 @@ Verwendungsabgeltung
 - 2. von den Verwendungsgruppen A 4 bis A 7 auf die jeweils nächsthöhere Verwendungsgruppe einen halben Vorrückungsbetrag.
 (4) Beträgt der Unterschied zwischen der Einstufung des Beamten und der Zuordnung des Arbeitsplatzes, auf dem der Beamte vorübergehend verwendet wird, mehr als eine Verwendungsgruppe, so sind die sich aus Abs. 3 ergebenden ganzen oder halben Vorrückungsbeträge dem Unterschied der Verwendungsgruppen entsprechend zusammenzuzählen.
 (5) Wird der Beamte ständig auf einem gegenüber seiner Einstufung höher eingestuften Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf einem noch höher eingestuften Arbeitsplatz nicht von der Verwendungsgruppe des Beamten, sondern von der Verwendungsgruppe des ständig zu besorgenden Arbeitsplatzes auszugehen.
+(5a) Ein Anspruch auf Verwendungszulage nach § 34 Abs. 7 schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Verwendungsabgeltung aus. Hat der Beamte Anspruch auf eine Verwendungszulage nach § 34 Abs. 7 und wird er gemäß Abs. 1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf dem anderen Arbeitsplatz abweichend von den Abs. 1 bis 5 nicht von der Einstufung des Beamten, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage gebührt.
 (6) Die Verwendungsabgeltung darf die Höhe einer Verwendungszulage nach § 34 nicht übersteigen, die dem Beamten im Fall einer dauernden Verwendung auf dem betreffenden Arbeitsplatz gebührte.
 (7) Für Beamte, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs. 1 bis 6 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Verwendungsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen der Beamte verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (8) Gebührt die Verwendungsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Verwendungsabgeltung, so entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Verwendungsabgeltung.
-(9) Die Abs. 1 bis 8 sind nicht auf Stellvertreter anzuwenden, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion'' ausgewiesen ist.
+(9) Die Abs. 1 bis 8 sind nicht auf Stellvertreter anzuwenden, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion” ausgewiesen ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12117390","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 39","id":"NOR40010703","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung,
 Verwendungszulage und Verwendungsabgeltung
 § 39. (1) Wird ein Beamter des Allgemeinen Verwaltungsdienstes vorübergehend auf einem höherwertigen Arbeitsplatz des Exekutivdienstes oder des Militärischen Dienstes verwendet, sind eine allfällige Funktionsabgeltung und eine allfällige Verwendungsabgeltung in einer den Bemessungskriterien der §§ 37 und 38 entsprechenden Höhe zu ermitteln.
-(2) In der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 138 BDG 1979 gebührt nur dann eine Funktionszulage oder eine Funktionsabgeltung oder eine Verwendungszulage nach § 34 oder eine Verwendungsabgeltung nach § 38, wenn der Beamte im Wege eines Ausschreibungsverfahrens mit einer Leitungsfunktion betraut ist.
+(2) In der Ausbildungsphase kann nur dann eine Funktionszulage oder eine Funktionsabgeltung oder eine Verwendungszulage nach § 34 oder eine Verwendungsabgeltung nach § 38 oder eine Ergänzungszulage nach § 36b gebühren, wenn auf den Beamten die Ausnahmebestimmungen des § 138 Abs. 5 Z 1 oder 2 BDG 1979 zutreffen.
 (3) Für denselben Zeitraum kann dem Beamten nur eine einzige nach den §§ 37 und 38 anspruchsbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt er zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
-(4) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einem Beamten eine Funktionsabgeltung oder Verwendungsabgeltung gebühren. Wird die Vertretung gleichzeitig von mehreren Bediensteten wahrgenommen, gebührt die Funktionsabgeltung oder Verwendungsabgeltung ausschließlich dem Beamten, der diese Vertretung nach Art und Umfang der Tätigkeit überwiegend wahrnimmt.
+(4) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einem Beamten eine Funktionszulage oder eine Verwendungszulage nach § 34 oder eine Ergänzungszulage nach § 36b oder eine Funktionsabgeltung oder Verwendungsabgeltung gebühren. Wird eine Vertretung gleichzeitig von mehreren Bediensteten wahrgenommen, gebührt die Verwendungszulage nach § 34 Abs. 7 oder die Ergänzungszulage nach § 36b oder die Funktionsabgeltung oder die Verwendungsabgeltung ausschließlich dem Beamten, der diese Vertretung nach Art und Umfang der Tätigkeit überwiegend wahrnimmt.
 (5) Maßgebend für den Anspruch auf Funktionsabgeltung und auf Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Allgemeinen Verwaltungsdienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Allgemeinen Verwaltungsdienst angehört.
 (6) Werden Beamte des Allgemeinen Verwaltungsdienstes in der Zeit
 - 1. vom 1. Jänner 1995 bis zum 31. Dezember 1995 auf einem Arbeitsplatz der Verwendungsgruppen A 1, A 2, E 1, M BO 1,
@@ -1361,7 +1402,7 @@ Kollegiengeldabgeltung an Universitäten
 (11) Eine gemäß § 52 Abs. 1 Z 2 in der bis zum Ablauf des 28. Februar 1998 geltenden Fassung in Form eines Zuschlages zur gemäß § 51 gebührenden Kollegiengeldabgeltung gewährte höhere Kollegiengeldabgeltung darf zusammen mit der Kollegiengeldabgeltung gemäß Abs. 1 bis 8 und 10 den Betrag von 110 741 S je Semester nicht übersteigen.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR12117399","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 51a","id":"NOR40010707","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Kollegiengeldabgeltung an Universitäten der Künste
 § 51a. (1) (Ordentlichen) Universitätsprofessoren (§ 154 Z 2 lit. a BDG 1979) und Universitätsdozenten (§ 154 Z 2 lit. b BDG 1979) gebührt für jedes Semester, in dem sie Lehrveranstaltungen in einem Zentralen Künstlerischen Fach oder in einem anderen künstlerischen Fach persönlich abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
@@ -1387,10 +1428,10 @@ Diese Beträge erhöhen sich jeweils mit 1. Oktober eines Jahres um den Prozents
 (13) Hält ein (Ordentlicher) Universitätsprofessor oder ein Universitätsdozent im Rahmen seiner Lehrbefugnis Lehrveranstaltungen sowohl aus einem Zentralen Künstlerischen Fach oder in einem anderen künstlerischen Fach als auch aus einem wissenschaftlichen (künstlerisch-wissenschaftlichen) Fach ab, sind diese Lehrveranstaltungen je nach ihrer fachlichen Zugehörigkeit in die Berechnung der Kollegiengeldabgeltung gemäß Abs. 1 und gemäß § 51 einzubeziehen.
 (14) Lehrveranstaltungen, mit deren Abhaltung ein für ein (Zentrales) künstlerisches Fach ernannter (Ordentlicher) Universitätsprofessor oder Universitätsdozent außerhalb seines Nominalfaches beauftragt wurde, sind je nach der fachlichen Zuordnung dieser Lehrveranstaltungen in die Berechnung der Kollegiengeldabgeltung gemäß Abs. 1 oder gemäß § 51 einzubeziehen.
 (15) In den Fällen der Abs. 13 und 14 gebührt eine Kollegiengeldabgeltung gemäß Abs. 1 jedoch nur, wenn der Anteil der Lehrveranstaltungen aus dem (Zentralen) künstlerischen Fach mindestens zwölf Semesterstunden beträgt. In diesem Fall ist bezüglich der Abgeltung der Lehrveranstaltungen aus dem wissenschaftlichen (künstlerisch-wissenschaftlichen) Fach § 51 Abs. 4 zweiter Satz nicht anzuwenden.
-(16) Die Kollegiengeldabgeltungen gemäß Abs. 1 bis 10 und gemäß § 51 dürfen zusammen den Betrag von 72 114 S je Semester nicht übersteigen.
+(16) Die Kollegiengeldabgeltungen gemäß Abs. 1 bis 10 und gemäß § 51 dürfen zusammen den Betrag von 72 114 S je Semester nicht übersteigen. Auf diesen Betrag ist Abs. 2 letzter Satz anzuwenden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40001799","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 52","id":"NOR40010708","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Abgeltung der Lehrtätigkeit der Universitätsassistenten
 § 52. (1) Dem Universitätsassistenten, der auf Grund einer Beauftragung gemäß § 180b Abs. 3, 5 und 7 BDG 1979 Lehrveranstaltungen im Ausmaß von mindestens zwei Semesterstunden abhält, gebührt für die Dauer dieses Semesters eine ruhegenußfähige Dienstzulage (Lehrzulage) von monatlich 4 162 S. Für den Anspruch auf diese Dienstzulage gelten sechs Monate als ein Semester. Die Ansprüche nach § 49 Abs. 2 werden hiedurch nicht berührt.
@@ -1401,6 +1442,7 @@ Abgeltung der Lehrtätigkeit der Universitätsassistenten
 (5) Wird die Lehrtätigkeit gemäß § 180b BDG 1979 nicht zur Gänze persönlich ausgeübt, ist die Abgeltung gemäß Abs. 1 bis 4 anteilig zu kürzen.
 (6) Bei ungleicher Verteilung der Lehrtätigkeit auf die beiden Semester eines Studienjahres ist für die Berechnung der Abgeltungen gemäß Abs. 1 bis 4 vom Durchschnitt der anrechenbaren Semesterstunden im Studienjahr auszugehen.
 (7) Werden einem Universitätsassistenten von einer anderen Fakultät, Universität oder Universität der Künste Lehraufträge erteilt, sind diese Lehrauftragsstunden in die Berechnung der Abgeltung der Lehrtätigkeit des Universitätsassistenten gemäß Abs. 3, 5 und 6 einzubeziehen. In die Berechnung der Abgeltung gemäß Abs. 1 sind solche Lehrauftragsstunden nur im Falle einer Lehrtätigkeit an einer Universität (Hochschule künstlerischer Richtung) des Dienstortes zu berücksichtigen. Eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen gebührt nicht.
+(8) Die Beträge gemäß Abs. 3 und 4 erhöhen sich jeweils mit 1. Oktober eines Jahres um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1. Oktober vorangegangenen Jahr angestiegen ist.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40001800","since":"2000-01-14"} -->
@@ -2281,9 +2323,9 @@ Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
 (5) Ist ein Beamter des Exekutivdienstes einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in seiner Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12110185","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 75","id":"NOR40010719","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
-Verwendungszulage
+**Verwendungszulage**
 § 75. (1) Dem Beamten des Exekutivdienstes gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd auf einem einer höherwertigen Verwendungsgruppe zugeordneten Arbeitsplatz verwendet wird, ohne in diese ernannt zu sein. Diese Verwendungszulage beträgt 50% des Betrages, um den das Gehalt des Beamten vom Gehalt derselben Gehaltsstufe der höherwertigen Verwendungsgruppe überschritten wird.
 (1a) Ist für die Berechnung der Verwendungszulage als Gehalt der höherwertigen Verwendungsgruppe das Gehalt der Verwendungsgruppe E 2a oder E 1
 - 1. der Gehaltsstufe 3 heranzuziehen, so ist dabei von dem Betrag auszugehen, der sich aus der Gehaltsstufe 4 abzüglich des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufen 4 und 5,
@@ -2295,9 +2337,14 @@ der betreffenden Verwendungsgruppe ergibt.
   - a) der Funktionsgruppe, der der betreffende Arbeitsplatz zugeordnet ist, und
   - b) der Funktionsstufe, der der Beamte des Exekutivdienstes angehört,
 - 2. dem Gehalt der niedrigeren Verwendungsgruppe die Funktionszulage der Funktionsgruppe und der Funktionsstufe, der der Beamte des Exekutivdienstes angehört.
+(4) Abweichend von den Abs. 1 bis 3 gebührt die Verwendungszulage auch, wenn
+- 1. der Beamte des Exekutivdienstes
+  - a) für einen sechs Monate überschreitenden Zeitraum eine im § 77a Abs. 3 angeführte zeitlich befristete Verwendung ausübt oder
+  - b) im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes verwendet wird und
+- 2. diese Verwendung einer höheren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12110716","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 76","id":"NOR40010720","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Verwendungsänderung und Versetzung
 § 76. (1) Wird ein Beamter des Exekutivdienstes durch Verwendungsänderung oder durch Versetzung von seinem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung des Beamten durch Änderung der Bewertung des Arbeitsplatzes gemäß § 3 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
@@ -2315,11 +2362,12 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (6) Gründe, die vom Beamten des Exekutivdienstes nicht zu vertreten sind, sind insbesondere
 - 1. Organisationsänderungen und
 - 2. Krankheit oder Gebrechen, wenn sie der Beamte nicht vorsätzlich herbeigeführt hat.
-(6a) Solange der Beamte des Exekutivdienstes der betreffenden Verwendungsgruppe angehört und er nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 3 oder 4 Z 1 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese ans Gründen erfolgen, die vom Beamten nicht zu vertreten sind.
-(7) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt dem Beamten des Exekutivdienstes für die Zeit, in der er wegen dieser Versetzung oder Verwendungsänderung wegen Anwendung der Abs. 1 bis 6 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihm gebührt hätte, wenn er auf dem bisherigen Arbeitsplatz verblieben wäre.
+(7) Wird der Beamte des Exekutivdienstes von einem Arbeitsplatz, mit dem er gemäß § 145b Abs. 9 und 10 BDG 1979 - nicht dauernd - betraut worden ist, abberufen, gebührt ihm ab dem nächstfolgenden Monatsersten das für die neue Einstufung vorgesehene Gehalt einschließlich einer allfälligen Funktionszulage. Die Abs. 3 und 4 sind in diesem Fall nicht anzuwenden.
+(8) Solange der Beamte des Exekutivdienstes der betreffenden Verwendungsgruppe angehört und er nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 3 oder 4 Z 1 oder auf Grund des Abs. 7 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese aus Gründen erfolgen, die vom Beamten nicht zu vertreten sind.
+(9) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt dem Beamten des Exekutivdienstes für die Zeit, in der er wegen dieser Versetzung oder Verwendungsänderung wegen Anwendung der Abs. 1 bis 6 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihm gebührt hätte, wenn er auf dem bisherigen Arbeitsplatz verblieben wäre.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12111554","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 77","id":"NOR40010721","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Ergänzungszulage
 § 77. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die der Beamte des Exekutivdienstes nicht zu vertreten hat, gebührt ihm bei Anwendung des § 76 Abs. 1 bis 4 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
@@ -2338,12 +2386,40 @@ des Unterschiedsbetrages zwischen seiner jeweiligen neuen Funktionszulage und de
 - 1. ist dies bei der neuen Funktionszulage nicht der Fall oder
 - 2. besteht für die neue Verwendung kein Anspruch auf eine Funktionszulage, so sind 69,11% der bisherigen Funktionszulage der Bemessung der Ergänzungszulage nach Abs. 1 zugrunde zu legen.
 (5) Die Ergänzungszulage nach Abs. 4 ist der Bemessung von Nebengebühren für zeit- oder mengenmäßige Mehrleistungen abweichend von den §§ 15 bis 19 nicht zugrunde zu legen.
-(6) Eine Ergänzungszulage nach den Abs. 1 bis 5 gebührt nicht, wenn
-- 1. der Beamte des Exekutivdienstes in eine andere Besoldungs- oder Verwendungsgruppe überstellt wird oder
-- 2. der neue Arbeitsplatz einer höheren Verwendungsgruppe zugeordnet ist als die bisherige Funktion.
+(6) Eine Ergänzungszulage nach den Abs. 1 bis 5 gebührt nicht,
+- 1. wenn der Beamte des Exekutivdienstes in eine andere Besoldungs- oder Verwendungsgruppe überstellt wird oder
+- 2. wenn der neue Arbeitsplatz einer höheren Verwendungsgruppe zugeordnet ist als die bisherige Funktion oder
+- 3. aus Anlass einer früheren Tätigkeit auf einem höher bewerteten Arbeitsplatz, wenn der Beamte des Exekutivdienstes während der gesamten Dauer dieser Tätigkeit an Stelle des für diese Funktionsgruppe vorgesehenen Fixgehaltes oder der für diese Funktionsgruppe vorgesehenen Funktionszulage eine Ergänzungszulage nach § 77a erhalten hat.
+
+## § 77a
+<!-- {"label":"§ 77a","id":"NOR40010722","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+
+Ergänzungszulage für bestimmte vorübergehende Verwendungen
+§ 77a. (1) Dem Beamten des Exekutivdienstes gebührt eine ruhegenussfähige Ergänzungszulage, wenn
+- 1. er
+  - a) gemäß § 145b Abs. 8 in Verbindung mit § 145b Abs. 9 erster Satz BDG 1979 mit einer in diesen Bestimmungen angeführten Funktion betraut ist oder
+  - b) für einen sechs Monate überschreitenden Zeitraum mit einer im Abs. 3 angeführten Tätigkeit auf einem Arbeitsplatz betraut ist, ohne damit dauernd oder gemäß § 145b Abs. 8 BDG 1979 betraut zu sein, und
+- 2. ihm für den Fall einer dauernden Betrauung mit dieser Verwendung ein Monatsbezug gebühren würde, der den Monatsbezug des Beamten übersteigt.
+(2) Die Ergänzungszulage gebührt,
+- 1. wenn dem Beamten des Exekutivdienstes, dem eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine höhere Funktionszulage gebührte, in der Höhe des Unterschiedes zwischen
+  - a) seiner Funktionszulage zuzüglich einer allfälligen Ergänzungszulage nach § 77 und
+  - b) der jeweiligen höheren Funktionszulage,
+- 2. wenn dem Beamten des Exekutivdienstes, dem keine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine Funktionszulage gebühren würde, in der Höhe dieser Funktionszulage abzüglich einer allfälligen Ergänzungszulage nach § 77.
+(3) Tätigkeiten im Sinne des Abs. 1 Z 1 lit. b sind
+- 1. Tätigkeiten im Zuge einer Nachbesetzung von Arbeitsplätzen von Beamten,
+  - a) die unter Entfall der Bezüge außer Dienst gestellt sind oder
+  - b) die nach § 2 DRSG-AE karenziert sind oder
+  - c) wenn die Arbeitsplätze durchgehend länger als sechs Monate unbesetzt sind,
+- 2. Tätigkeiten in Sonderfunktionen im Bereich des Exekutivdienstes, deren Ausübung aus in der Natur der Sache liegenden Gründen nur zeitlich begrenzt möglich ist,
+- 3. die Tätigkeit als Leiter eines Projekts.
+(4) Ein Projekt im Sinne des Abs. 3 Z 3 liegt vor, wenn alle folgenden Kriterien erfüllt sind:
+- 1. Projektdauer mindestens sechs Monate und maximal zwei Jahre; in begründeten Ausnahmefällen ist das Überschreiten der Höchstdauer um bis zu sechs Monate möglich,
+- 2. der Projektarbeitsplatz wurde vor Projektstart einem Bewertungsverfahren gemäß § 143 BDG 1979 unterzogen und entsprechend zugeordnet und
+- 3. mit den Qualitäten des Stellenplanes kann das Auslangen gefunden werden.
+(5) Verwendungen nach Abs. 3 sind, wenn sie noch nicht bewertet worden sind, nach den Kriterien des § 143 BDG 1979 zu bewerten und zuzuordnen. Ist eine im Abs. 3 angeführte Verwendung einer der Funktionsgruppen 8 bis 11 der Verwendungsgruppe E 1 zugeordnet, gelten durch die Ergänzungszulage alle Mehrleistungen des Beamten des Exekutivdienstes in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Dabei gilt jener Teil der Ergänzungszulage als Abgeltung für zeitliche Mehrleistungen, der dem Betrag entspricht, der sich gemäß § 74 Abs. 4 letzter Satz im Fall einer Ernennung auf den betreffenden Arbeitsplatz ergäbe.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12113907","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 78","id":"NOR40010723","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Funktionsabgeltung
 § 78. (1) Einem Beamten des Exekutivdienstes, der vorübergehend, aber an mindestens 29 aufeinanderfolgenden Kalendertagen auf einem gegenüber seiner Funktionsgruppe um mindestens zwei Funktionsgruppen höher zugeordneten Arbeitsplatz verwendet wird, gebührt eine nicht ruhegenußfähige Funktionsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
@@ -2365,6 +2441,7 @@ GL GL GL
 6 4
 7 5
 (5) Wird der Beamte des Exekutivdienstes ständig auf einem gegenüber seiner Einstufung höher eingestuften Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für die vorübergehende Verwendung auf einem noch höher eingestuften Arbeitsplatz nicht von der Einstufung des Beamten, sondern von der Einstufung des ständig zu besorgenden Arbeitsplatzes auszugehen.
+(5a) Ein Anspruch auf Ergänzungszulage nach § 77a schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Funktionsabgeltung aus. Wird der Beamte des Exekutivdienstes während der Zeit, in der er Anspruch auf Ergänzungszulage nach § 77a oder auf eine Verwendungszulage nach § 75 Abs. 4 hat, gemäß Abs. 1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für eine vorübergehende Verwendung auf einem anderen Arbeitsplatz abweichend von den Abs. 1 bis 5 nicht von der Einstufung des Beamten, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage oder Ergänzungszulage gebührt. Gebührt jedoch dem Beamten eine Verwendungszulage nach § 75 Abs. 2, ist dabei nicht von der der Einstufung des Arbeitsplatzes entsprechenden Funktionszulage auszugehen, sondern von der Funktionszulage, die dem Beamten tatsächlich gebührt.
 (6) Würde die Funktionsabgeltung gemeinsam mit
 - 1. einer allfälligen Funktionszulage für den ständigen Arbeitsplatz des Beamten des Exekutivdienstes und
 - 2. einer allfälligen Ergänzungszulage nach § 77
@@ -2375,10 +2452,10 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 (8) Für Beamte des Exekutivdienstes, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs. 1 bis 7 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Funktionsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen der Beamte verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (9) Die Abs. 1 bis 8 sind nicht anzuwenden
 - 1. auf Zeiten, in denen die vom Beamten des Exekutivdienstes ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört,
-- 2. auf Stellvertreter, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter Funktion'' ausgewiesen ist.
+- 2. auf Stellvertreter, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter Funktion” ausgewiesen ist.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12109227","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 79","id":"NOR40010724","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Verwendungsabgeltung
 § 79. (1) Wird ein Beamter des Exekutivdienstes vorübergehend, aber durch mindestens 29 aufeinanderfolgende Kalendertage auf einem Arbeitsplatz einer höheren Verwendungsgruppe verwendet, ohne in die betreffende Verwendungsgruppe ernannt zu sein, so gebührt ihm hiefür eine nicht ruhegenußfähige Verwendungsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
@@ -2388,19 +2465,20 @@ Verwendungsabgeltung
 - 2. von der Verwendungsgruppe E 2b auf die Verwendungsgruppe E 2a einen halben Vorrückungsbetrag.
 (4) Beträgt der Unterschied zwischen der Einstufung des Beamten des Exekutivdienstes und der Zuordnung des Arbeitsplatzes, auf dem der Beamte vorübergehend verwendet wird, mehr als eine Verwendungsgruppe, so sind die sich aus Abs. 3 ergebenden ganzen oder halben Vorrückungsbeträge dem Unterschied der Verwendungsgruppen entsprechend zusammenzuzählen.
 (5) Wird der Beamte des Exekutivdienstes ständig auf einem gegenüber seiner Einstufung höher eingestuften Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf einem noch höher eingestuften Arbeitsplatz nicht von der Verwendungsgruppe des Beamten, sondern von der Verwendungsgruppe des ständig zu besorgenden Arbeitsplatzes auszugehen.
+(5a) Ein Anspruch auf Verwendungszulage nach § 75 Abs. 4 schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Verwendungsabgeltung aus. Hat der Beamte des Exekutivdienstes Anspruch auf eine Verwendungszulage nach § 75 Abs. 4 und wird er gemäß Abs. 1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf dem anderen Arbeitsplatz abweichend von den Abs. 1 bis 5 nicht von der Einstufung des Beamten, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage gebührt.
 (6) Die Verwendungsabgeltung darf die Höhe einer Verwendungszulage nach § 75 nicht übersteigen, die dem Beamten des Exekutivdienstes im Fall einer dauernden Verwendung auf dem betreffenden Arbeitsplatz gebührte.
 (7) Für Beamte des Exekutivdienstes, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs. 1 bis 6 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Verwendungsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen der Beamte verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (8) Gebührt die Verwendungsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Verwendungsabgeltung, so entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Verwendungsabgeltung.
-(9) Die Abs. 1 bis 8 sind nicht auf Stellvertreter anzuwenden, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion'' ausgewiesen ist.
+(9) Die Abs. 1 bis 8 sind nicht auf Stellvertreter anzuwenden, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion” ausgewiesen ist.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12117415","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 80","id":"NOR40010725","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung,
 Verwendungszulage und Verwendungsabgeltung
 § 80. (1) Wird ein Beamter des Exekutivdienstes vorübergehend auf einem höherwertigen Arbeitsplatz des Allgemeinen Verwaltungsdienstes oder des Militärischen Dienstes verwendet, sind eine allfällige Funktionsabgeltung und eine allfällige Verwendungsabgeltung in einer den Bemessungskriterien der §§ 78 und 79 entsprechenden Höhe zu ermitteln.
 (2) Für denselben Zeitraum kann dem Beamten des Exekutivdienstes nur eine einzige nach den §§ 78 und 79 anspruchbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt er zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
-(3) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einem Beamten eine Funktionsabgeltung oder Verwendungsabgeltung gebühren.
+(3) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einem Beamten eine Funktionszulage oder eine Verwendungszulage nach § 75 oder eine Ergänzungszulage nach § 77a oder eine Funktionsabgeltung oder Verwendungsabgeltung gebühren. Wird eine Vertretung gleichzeitig von mehreren Bediensteten wahrgenommen, gebührt die Verwendungszulage nach § 75 Abs. 4 oder die Ergänzungszulage nach § 77a oder die Funktionsabgeltung oder die Verwendungsabgeltung ausschließlich dem Beamten, der diese Vertretung nach Art und Umfang der Tätigkeit überwiegend wahrnimmt.
 (4) Maßgebend für den Anspruch auf die Funktionsabgeltung und auf die Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Exekutivdienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Exekutivdienst angehört.
 (5) Werden Beamte des Exekutivdienstes in der Zeit
 - 1. vom 1. Jänner 1995 bis zum 31. Dezember 1995 auf einem Arbeitsplatz der Verwendungsgruppen E 1, A 1, A 2, M BO 1,
@@ -2714,9 +2792,9 @@ M ZUO 2
 (5) Ist eine Militärperson einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihr die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in ihrer Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12111559","since":"1998-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 92","id":"NOR40010729","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
-Verwendungszulage
+**Verwendungszulage**
 § 92. (1) Der Militärperson gebührt eine ruhegenußfähige Verwendungszulage, wenn sie dauernd auf einem einer höherwertigen Verwendungsgruppe zugeordneten Arbeitsplatz verwendet wird, ohne in diese ernannt zu sein. Diese Verwendungszulage beträgt 50% des Betrages, um den das Gehalt der Militärperson vom Gehalt derselben Gehaltsstufe der höherwertigen Verwendungsgruppe überschritten wird.
 (1a) Ist für die Berechnung der Verwendungszulage als Gehalt der höherwertigen Verwendungsgruppe das Gehalt der Verwendungsgruppe M BUO 1 oder M ZUO 1
 - 1. der Gehaltsstufe 2 heranzuziehen, so ist dabei von dem Betrag auszugehen, der sich aus der Gehaltsstufe 4 abzüglich des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufen 4 und 5,
@@ -2730,9 +2808,14 @@ der betreffenden Verwendungsgruppe ergibt.
 - 2. dem Gehalt der niedrigeren Verwendungsgruppe die Funktionszulage der Funktionsgruppe und der Funktionsstufe, der die Militärperson angehört.
 (4) Ist der Arbeitsplatz, auf dem die Militärperson gemäß Abs. 1 verwendet wird, der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe M BO 1 zugeordnet, so gebührt der Militärperson eine ruhegenußfähige Verwendungszulage in der Höhe von 50% des Unterschiedsbetrages von ihrem Gehalt (zuzüglich einer allfälligen Funktionszulage und der nach § 12b Abs. 3 zu berücksichtigenden Zulagen) und dem für diesen Arbeitsplatz vorgesehenen höheren Fixgehalt.
 (5) Durch eine Verwendungszulage nach Abs. 4 gelten alle Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Verwendungszulage gelten als Abgeltung für zeitliche Mehrleistungen.
+(6) Abweichend von den Abs. 1 bis 5 gebührt die Verwendungszulage auch, wenn
+- 1. die Militärperson
+  - a) für einen sechs Monate überschreitenden Zeitraum eine im § 94a Abs. 3 angeführte zeitlich befristete Verwendung ausübt oder
+  - b) im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes verwendet wird und
+- 2. diese Verwendung einer höheren Verwendungsgruppe zugeordnet ist als jener, der die Militärperson angehört.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12116732","since":"1999-01-01","amended_by":"BGBl. I Nr. 6/1999"} -->
+<!-- {"label":"§ 93","id":"NOR40010730","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Verwendungsänderung und Versetzung
 § 93. (1) Wird eine Militärperson durch Verwendungsänderung oder durch Versetzung von ihrem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung der Militärperson durch Änderung der Bewertung des Arbeitsplatzes gemäß § 3 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
@@ -2751,10 +2834,8 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (5) Gründe, die von der Militärperson nicht zu vertreten sind, sind insbesondere
 - 1. Organisationsänderungen und
 - 2. Krankheit oder Gebrechen, wenn sie der Beamte nicht vorsätzlich herbeigeführt hat.
-(6) Endet der Zeitraum einer befristeten Ernennung einer Militärperson ohne Weiterbestellung oder wird die Militärperson von einem Arbeitsplatz der Funktionsgruppen 7, 8 oder 9 der Verwendungsgruppe M BO 1 abberufen und ist in diesen Fällen für die neue Verwendung ein niedrigeres Fixgehalt oder kein Fixgehalt vorgesehen, so gebührt
-- 1. der Militärperson für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, abweichend von Abs. 1 anstelle des bisherigen Fixgehaltes der für die neue Verwendung vorgesehene Monatsbezug,
-- 2. bei einer Abberufung aus Gründen, die von der Militärperson nicht zu vertreten sind, sowie im Falle der Nichtweiterbestellung zumindest die Funktionszulage der Funktionsgruppe 4.
-(6a) Solange die Militärperson der betreffenden Verwendungsgruppe angehört und nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 2, 3 Z 1 oder 6 Z 2 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese aus Gründen erfolgen, die von der Militärperson nicht zu vertreten sind.
+(6) Endet der Zeitraum einer befristeten Ernennung oder einer befristeten Betrauung nach § 152b Abs. 2 Z 2 BDG 1979 ohne Weiterbestellung oder wird die Militärperson von einem Arbeitsplatz der Funktionsgruppen 7, 8 oder 9 der Verwendungsgruppe M BO 1 oder von einem Arbeitsplatz, mit dem sie gemäß § 152c Abs. 11 und 12 BDG 1979 - nicht dauernd - betraut worden ist, abberufen, gebührt ihr ab dem nächstfolgenden Monatsersten das für die neue Einstufung vorgesehene Fixgehalt oder das für die neue Einstufung vorgesehene Gehalt einschließlich einer allfälligen Funktionszulage. Die Abs. 2 und 3 sind in diesen Fällen nicht anzuwenden.
+(6a) Solange die Militärperson der betreffenden Verwendungsgruppe angehört und sie nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 2 oder 3 Z 1 oder auf Grund des Abs. 6 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese aus Gründen erfolgen, die von der Militärperson nicht zu vertreten sind.
 (7) Erfolgt die Verwendungsänderung oder die Versetzung mit einem Monatsersten, so werden die besoldungsrechtlichen Folgen abweichend von den Abs. 1 und 6 mit dem betreffenden Monatsersten wirksam.
 (8) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 oder 6 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt der Militärperson für die Zeit, in der sie wegen dieser Versetzung oder Verwendungsänderung wegen der Anwendung der Abs. 1 bis 7 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihr gebührt hätte, wenn sie auf dem bisherigen Arbeitsplatz verblieben wäre.
 (9) Einer Militärperson, die aus Gründen, die sie nicht zu vertreten hat, aus ihrer Verwendung als Zugskommandant abberufen worden ist und diese Verwendung mindestens acht Jahre hindurch ausgeübt hat, gebührt, solange sie ständig mit einem Arbeitsplatz betraut ist, der der Funktionsgruppe 1 der Verwendungsgruppe M BUO 1 oder M ZUO 1 zugeordnet ist, die für die Funktionsgruppe 2 dieser Verwendungsgruppe vorgesehene Funktionszulage. Dies gilt auch dann, wenn die Abberufung vor der Überleitung in den Militärischen Dienst erfolgt ist.
@@ -2762,7 +2843,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (11) Auf Kompaniekommandanten, die bis zum 31. Dezember 1998 abberufen worden sind, ist § 93 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 weiter anzuwenden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12116556","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 94","id":"NOR40010731","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Ergänzungszulage
 § 94. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die von der Militärperson nicht zu vertreten sind, gebührt ihr bei Anwendung des § 93 Abs. 1 bis 7 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
@@ -2799,12 +2880,48 @@ so sind 69,11% der bisherigen Funktionszulage der Bemessung der Ergänzungszulag
 - 2. besteht für die neue Verwendung weder Anspruch auf ein Fixgehalt noch auf eine Funktionszulage,
 so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage nach Abs. 2 zugrunde zu legen.
 (9) Die Ergänzungszulagen nach den Abs. 7 und 8 sind der Bemessung von Nebengebühren für zeit- oder mengenmäßige Mehrleistungen abweichend von den §§ 15 bis 19 nicht zugrunde zu legen.
-(10) Eine Ergänzungszulage nach den Abs. 1 bis 9 gebührt nicht, wenn
-- 1. die Militärperson in eine andere Besoldungs oder Verwendungsgruppe überstellt wird oder
-- 2. der neue Arbeitsplatz einer höheren Verwendungsgruppe zugeordnet ist als die bisherige Funktion.
+(10) Eine Ergänzungszulage nach den Abs. 1 bis 9 gebührt nicht,
+- 1. wenn die Militärperson in eine andere Besoldungs- oder Verwendungsgruppe überstellt wird oder
+- 2. wenn der neue Arbeitsplatz einer höheren Verwendungsgruppe zugeordnet ist als die bisherige Funktion oder
+- 3. aus Anlass einer früheren Tätigkeit auf einem höher bewerteten Arbeitsplatz, wenn die Militärperson während der gesamten Dauer dieser Tätigkeit an Stelle des für diese Funktionsgruppe vorgesehenen Fixgehaltes oder der für diese Funktionsgruppe vorgesehenen Funktionszulage eine Ergänzungszulage nach § 94a erhalten hat.
+Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 152b Abs. 2 Z 2 und Abs. 8 nicht anzuwenden.
+
+## § 94a
+<!-- {"label":"§ 94a","id":"NOR40010733","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+
+Ergänzungszulage für bestimmte vorübergehende Verwendungen
+§ 94a. (1) Der Militärperson gebührt eine ruhegenussfähige Ergänzungszulage, wenn
+- 1. sie
+  - a) gemäß § 152b Abs. 2 BDG 1979 oder gemäß § 152c Abs. 11 in Verbindung mit § 152c Abs. 12 erster Satz BDG 1979 mit einer in diesen Bestimmungen angeführten Funktion betraut ist oder
+  - b) für einen sechs Monate überschreitenden Zeitraum mit einer im Abs. 3 angeführten Tätigkeit auf einem Arbeitsplatz betraut ist, ohne damit dauernd oder gemäß § 152b Abs. 1 oder 2 oder § 152c Abs. 11 BDG 1979 betraut zu sein, und
+- 2. ihr für den Fall einer dauernden Betrauung oder einer Betrauung gemäß § 152b Abs. 1 BDG 1979 mit dieser Verwendung ein Monatsbezug gebühren würde, der den Monatsbezug der Militärperson übersteigt.
+(2) Die Ergänzungszulage gebührt,
+- 1. wenn der Militärperson im Fall einer Betrauung gemäß § 152b Abs. 1 BDG 1979 ein Fixgehalt gebührte, in der Höhe des Unterschiedes zwischen
+  - a) ihrem Monatsbezug mit Ausnahme der Kinderzulage und
+  - b) dem jeweiligen Fixgehalt,
+- 2. wenn der Militärperson, der eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine höhere Funktionszulage gebühren würde, in der Höhe des Unterschiedes zwischen
+  - a) ihrer Funktionszulage zuzüglich einer allfälligen Ergänzungszulage nach § 94 und
+  - b) der jeweiligen höheren Funktionszulage,
+- 3. wenn der Militärperson, die sich nicht in der Ausbildungsphase befindet und der weder ein Fixgehalt noch eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine Funktionszulage gebühren würde, in der Höhe dieser Funktionszulage abzüglich einer allfälligen Ergänzungszulage nach § 94.
+(3) Tätigkeiten im Sinne des Abs. 1 Z 1 lit. b sind
+- 1. Tätigkeiten im Zuge einer Nachbesetzung von Arbeitsplätzen von Militärpersonen,
+  - a) die unter Entfall der Bezüge außer Dienst gestellt sind oder
+  - b) die nach § 2 DRSG-AE karenziert sind oder
+  - c) wenn die Arbeitsplätze durchgehend länger als sechs Monate unbesetzt sind,
+- 2. Tätigkeiten in Sonderfunktionen im Bereich des Exekutivdienstes, deren Ausübung aus in der Natur der Sache liegenden Gründen nur zeitlich begrenzt möglich ist,
+- 3. die Tätigkeit als Leiter eines Projekts.
+(4) Ein Projekt im Sinne des Abs. 3 Z 4 liegt vor, wenn alle folgenden Kriterien erfüllt sind:
+- 1. Projektdauer mindestens sechs Monate und maximal zwei Jahre; in begründeten Ausnahmefällen ist das Überschreiten der Höchstdauer um bis zu sechs Monate möglich,
+- 2. der Projektarbeitsplatz wurde vor Projektstart einem Bewertungsverfahren gemäß § 147 BDG 1979 unterzogen und entsprechend zugeordnet und
+- 3. mit den Qualitäten des Stellenplanes kann das Auslangen gefunden werden.
+(5) Verwendungen nach den Abs. 1 oder 3 sind, wenn sie noch nicht bewertet worden sind, nach den Kriterien des § 147 BDG 1979 zu bewerten und zuzuordnen. Ist eine im Abs. 1 oder 3 angeführte Verwendung einer der Funktionsgruppen 5 bis 9 der Verwendungsgruppe
+M BO 1 oder der Funktionsgruppen 5 bis 7 der Verwendungsgruppe
+M ZO 1 oder der Funktionsgruppen 8 oder 9 der Verwendungsgruppen M BO 2 oder M ZO 2 zugeordnet, gelten durch die Ergänzungszulage alle Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Dabei gilt jener Teil der Ergänzungszulage als Abgeltung für zeitliche Mehrleistungen, der dem Betrag entspricht, der sich gemäß § 87 Abs. 4 letzter Satz oder gemäß § 91 Abs. 4 letzter Satz im Fall einer Ernennung auf den betreffenden Arbeitsplatz ergäbe.
+(6) Für die Anwendung des § 88 Abs. 1 bis 4 ist die Zeit des Anspruchs auf Ergänzungszulage nach den Abs. 1 bis 5 auf ein Fixgehalt der Zeit eines Anspruchs auf ein Fixgehalt gleichzuhalten.
+(7) Der Bezug einer Verwendungszulage nach § 92 Abs. 4 in Verbindung mit § 92 Abs. 6 schließt eine Ergänzungszulage nach Abs. 2 Z 1 aus.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12113910","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 95","id":"NOR40010734","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Funktionsabgeltung
 § 95. (1) Einer Militärperson, die vorübergehend, aber an mindestens 29 aufeinanderfolgenden Kalendertagen auf einem gegenüber ihrer Funktionsgruppe um mindestens zwei Funktionsgruppen höher zugeordneten Arbeitsplatz verwendet wird gebührt eine nicht ruhegenußfähige Funktionsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
@@ -2833,6 +2950,7 @@ GL GL GL GL GL
 8, 9 5
 (6) Bei einer Militärperson der Funktionsgruppe 7 der Verwendungsgruppe M BO 1 ist die Funktionszulage so zu ermitteln, als ob sie gemäß § 85 Anspruch auf ein Gehalt der Verwendungsgruppe M BO 1 hätte.
 (7) Wird die Militärperson ständig auf einem gegenüber ihrer Einstufung höher eingestuften Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für die vorübergehende Verwendung auf einem noch höher eingestuften Arbeitsplatz nicht von der Einstufung der Militärperson, sondern von der Einstufung des ständig zu besorgenden Arbeitsplatzes auszugehen.
+(7a) Ein Anspruch auf Ergänzungszulage nach § 94a schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Funktionsabgeltung aus. Wird die Militärperson während der Zeit, in der sie Anspruch auf Ergänzungszulage nach § 94a oder auf eine Verwendungszulage nach § 92 Abs. 6 hat, gemäß Abs. 1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Funktionsabgeltung für eine vorübergehende Verwendung auf einem anderen Arbeitsplatz abweichend von den Abs. 1 bis 7 nicht von der Einstufung der Militärperson, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage oder Ergänzungszulage gebührt. Gebührt jedoch der Militärperson eine Verwendungszulage nach § 92 Abs. 2, ist dabei nicht von der der Einstufung des Arbeitsplatzes entsprechenden Funktionszulage auszugehen, sondern von der Funktionszulage, die der Militärperson tatsächlich gebührt.
 (8) Würde die Funktionsabgeltung gemeinsam mit
 - 1. einer allfälligen Funktionszulage für den ständigen Arbeitsplatz der Militärperson und
 - 2. einer allfälligen Ergänzungszulage nach § 94
@@ -2847,7 +2965,7 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 - 3. auf probeweisen Verwendungen auf wechseln den Arbeitsplätzen der Verwendungsgruppe, der die Militärperson angehört, solange sie sich in der Ausbildungsphase befindet.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12109262","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 96","id":"NOR40010736","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Verwendungsabgeltung**
 § 96. (1) Wird eine Militärperson vorübergehend, aber durch mindestens 29 aufeinanderfolgende Kalendertage auf einem Arbeitsplatz einer höheren Verwendungsgruppe verwendet, ohne in die betreffende Verwendungsgruppe ernannt zu sein, so gebührt ihr hiefür eine nicht ruhegenußfähige Verwendungsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
@@ -2857,20 +2975,21 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 - 2. von den Verwendungsgruppen M BUO 2, M ZUO 2 und M ZCh auf die jeweils nächsthöhere Verwendungsgruppe einen halben Vorrückungsbetrag.
 (4) Beträgt der Unterschied zwischen der Einstufung der Militärperson und der Zuordnung des Arbeitsplatzes, auf dem die Militärperson vorübergehend verwendet wird, mehr als eine Verwendungsgruppe, so sind die sich aus Abs. 3 ergebenden ganzen oder halben Vorrückungsbeträge dem Unterschied der Verwendungsgruppen entsprechend zusammenzuzählen.
 (5) Wird die Militärperson ständig auf einem gegenüber ihrer Einstufung höher eingestuften Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf einem noch höher eingestuften Arbeitsplatz nicht von der Verwendungsgruppe der Militärperson, sondern von der Verwendungsgruppe des ständig zu besorgenden Arbeitsplatzes auszugehen.
+(5a) Ein Anspruch auf Verwendungszulage nach § 92 Abs. 6 schließt für die Verwendung auf dem betreffenden Arbeitsplatz einen Anspruch auf Verwendungsabgeltung aus. Hat die Militärperson Anspruch auf eine Verwendungszulage nach § 92 Abs. 2 und wird sie gemäß Abs. 1 auf einem anderen Arbeitsplatz verwendet, ist für die Ermittlung der Verwendungsabgeltung für die vorübergehende Verwendung auf dem anderen Arbeitsplatz abweichend von den Abs. 1 bis 5 nicht von der Einstufung der Militärperson, sondern von der Einstufung des Arbeitsplatzes auszugehen, für den diese Verwendungszulage gebührt.
 (6) Die Verwendungsabgeltung darf die Höhe einer Verwendungszulage nach § 92, nicht übersteigen, die der Militärperson im Fall einer dauernden Verwendung auf dem betreffenden Arbeitsplatz gebührte.
 (7) Für Militärpersonen, die in unmittelbarer Aufeinanderfolge vertretungsweise auf wechselnden Arbeitsplätzen verwendet werden, gelten die Abs. 1 bis 6 mit der Maßgabe, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Verwendungsabgeltung ist je nach der Zuordnung der Arbeitsplätze, auf denen die Militärperson verwendet wird, anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (8) Gebührt die Verwendungsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Verwendungsabgeltung, so entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Verwendungsabgeltung.
 (9) Die Abs. 1 bis 8 sind nicht auf Stellvertreter anzuwenden, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion” ausgewiesen ist.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12117419","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 97","id":"NOR40010737","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung,
 Verwendungszulage und Verwendungsabgeltung
 § 97. (1) Wird eine Militärperson vorübergehend auf einem höherwertigen Arbeitsplatz des Allgemeinen Verwaltungsdienstes oder des Exekutivdienstes verwendet, sind eine allfällige Funktionsabgeltung und eine allfällige Verwendungsabgeltung in einer den Bemessungskriterien der §§ 95 und 96 entsprechenden Höhe zu ermitteln.
-(2) In der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 148 BDG 1979 gebührt nur dann eine Funktionszulage oder eine Funktionsabgeltung oder eine Verwendungszulage nach § 92 oder eine Verwendungsabgeltung nach § 96, wenn die Militärperson im Wege eines Ausschreibungsverfahrens mit einer Leitungsfunktion betraut ist.
+(2) In der Ausbildungsphase kann nur dann eine Funktionszulage oder eine Funktionsabgeltung oder eine Verwendungszulage nach § 92 oder eine Verwendungsabgeltung nach § 96 oder eine Ergänzungszulage nach § 94a gebühren, wenn auf die Militärperson die Ausnahmebestimmungen des § 148 Abs. 6 Z 1 oder 2 BDG 1979 zutreffen.
 (3) Für denselben Zeitraum kann der Militärperson nur eine einzige nach den §§ 95 und 96 anspruchsbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt sie zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
-(4) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einer Militärperson eine Funktionsabgeltung oder Verwendungsabgeltung gebühren.
+(4) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einer Militärperson eine Funktionszulage oder eine Verwendungszulage nach § 92 oder eine Ergänzungszulage nach § 94a oder eine Funktionsabgeltung oder eine Verwendungsabgeltung gebühren. Wird die Vertretung gleichzeitig von mehreren Bediensteten wahrgenommen, gebührt eine Verwendungszulage nach § 92 oder eine Ergänzungszulage nach § 94a oder die Funktionsabgeltung oder die Verwendungsabgeltung ausschließlich der Militärperson, die diese Vertretung nach Art und Umfang der Tätigkeit überwiegend wahrnimmt.
 (5) Maßgebend für den Anspruch auf Funktionsabgeltung und auf Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Militärischen Dienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Militärischen Dienst angehört.
 (6) Werden Militärpersonen in der Zeit
 - 1. vom 1. Jänner 1995 bis zum 31. Dezember 1995 auf einem Arbeitsplatz der Verwendungsgruppen M BO 1, M ZO 1, M BO 2,
@@ -4252,7 +4371,7 @@ mit der Maßgabe anzuwenden, daß hiebei von der Einstufung in dieser höheren B
 wirksam sind.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40031193","since":"2000-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 138","id":"NOR40031194","since":"2000-08-12","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 UNTERABSCHNITT F
 Wachebeamte
@@ -4288,24 +4407,12 @@ ____________________________________________________________________
 - 2. § 121 und § 122 auf Wachebeamte aller Verwendungsgruppen.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40001952","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 140","id":"NOR40010751","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Dienstzulagen
 § 140. (1) Dem Wachebeamten gebührt eine ruhegenußfähige
 Dienstzulage. Sie beträgt während der Dauer des provisorischen
 Dienstverhältnisses 329 S und im definitiven Dienstverhältnis
-____________________________________________________________________
-in der Verwendungsgruppe W 3
-____________________________________________________________________
-Dienstzeit Dienstzulage
-____________________________________________________________________
-Jahre Schilling
-____________________________________________________________________
-- 527
-10 682
-16 960
-22 1 216
-30 1 448
 ____________________________________________________________________
 in der Verwendungsgruppe W 2
 ____________________________________________________________________
@@ -4335,12 +4442,8 @@ ______________________________________________________
 Hauptmann 2 362
 ____________________________________________________________________
 ab der Dienstklasse V 2 586
-(2) In der Verwendungsgruppe W 3 wird die Dienstzulage durch die tatsächliche Dienstzeit in der Verwendungsgruppe bestimmt. Die
-- 1. als zeitverpflichteter Soldat oder
-- 2. als gemäß § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogener Beamter oder Vertragsbediensteter oder
-- 3. als Vertragsbediensteter des Wachdienstes
-zurückgelegte Zeit ist hiebei der tatsächlichen Dienstzeit zuzurechnen.
-(3) Wachebeamten der Grundstufe der Verwendungsgruppe W 2 gebührt nach einer im Exekutivdienst tatsächlich zurückgelegten Dienstzeit von 30 Jahren anstelle der in der Dienstzulagenstufe 2 vorgesehenen Dienstzulage die nach Abs. 1 für die Verwendungsgruppe W 3 vorgesehene höchste Dienstzulage.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 94/2000)
+(3) Wachebeamten der Grundstufe der Verwendungsgruppe W 2 gebührt nach einer im Exekutivdienst tatsächlich zurückgelegten Dienstzeit von 30 Jahren anstelle der in der Dienstzulagenstufe 2 vorgesehenen Dienstzulage eine Dienstzulage in Höhe von 1 448 S.
 (4) Eine Dienstzulage der Dienststufe 1 nach den unter lit. b angeführten Ansätzen gebührt den Wachebeamten der Verwendungsgruppe W 2, die
 - 1. die Grundausbildung für dienstführende Wachebeamte oder für Kriminalbeamte der Verwendungsgruppe W 2 (Anlage 1 Z 56.3 BDG 1979) gemäß den §§ 25 bis 35 BDG 1979 erfolgreich abgeschlossen haben oder die die Ernennungserfordernisse für die Verwendungsgruppe W 2 gemäß § 261 Abs. 2 BDG 1979 erfüllt haben oder
 - 2. die bis zum 31. Dezember 1972 zu Wachebeamten der Verwendungsgruppe W 2 ernannt oder bis zu diesem Zeitpunkt in die Verwendungsgruppe W 2 übernommen wurden,
@@ -4349,16 +4452,16 @@ wenn ihnen nicht eine Dienstzulage einer höheren Dienststufe gebührt.
 - 1. Dienststufe 1 ist die in der Dienstzulagenstufe 2 der Grundstufe,
 - 2. Dienststufe 2 ist die in der Dienstzulagenstufe 2 der Dienststufe 1
 zurückgelegte Zeit bis zum Höchstausmaß von vier Jahren für die Vorrückung in die Dienstzulagenstufe 2 anzurechnen.
-(6) Die §§ 8 und 10 sind auf die in den Abs. 2 und 5 angeführten Zeiten anzuwenden.
+(6) Die §§ 8 und 10 sind auf die im Abs. 5 angeführten Zeiten anzuwenden.
 (7) Die im Abs. 1 für Wachebeamte der Verwendungsgruppe W 1 vorgesehenen Dienstzulagen gebühren Erziehern an Justizanstalten in der Verwendungsgruppe W 1 in jener Höhe, die ihnen gebühren würde, wenn auf sie die Bestimmungen über die Amtstitel der übrigen Wachebeamten der Verwendungsgruppe W 1 anzuwenden wären.
 (8) Beamte, die in die Verwendungsgruppe W 1 überstellt wurden und die am Überstellungstag nach Abs. 1 in der Verwendungsgruppe W 2 Anspruch auf eine höhere als die für sie in den Dienstklassen III und IV der Verwendungsgruppe W 1 vorgesehene Dienstzulage hätten, gebührt ab dem 1. Juli 1979 anstelle der für sie in der Verwendungsgruppe W 1 vorgesehenen Dienstzulage die Dienstzulage nach der Verwendungsgruppe W 2 bis zur Ernennung in die Dienstklasse V.
 (9) Wird ein Beamter der Verwendungsgruppe W 1 in die Dienstklasse V ernannt und ist sein Gehalt (zuzüglich einer allfälligen Dienstzulage nach Abs. 1) niedriger als das Gehalt (zuzüglich einer allfälligen Dienstzulage nach Abs. 8), auf das er Anspruch hätte, wenn er in der Dienstklasse IV geblieben wäre, so gebührt ihm eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf das bisherige Gehalt (zuzüglich einer allfälligen Dienstzulage nach Abs. 8).
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40001953","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 141","id":"NOR40010752","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Besondere Dienstzulage
-§ 141. Den Wachebeamten gebührt eine ruhegenußfähige besondere Dienstzulage. Sie beträgt in der Verwendungsgruppe W 3 1 103 S, in der Verwendungsgruppe W 2 1 162 S und in der Verwendungsgruppe W 1 1 379 S.
+§ 141. Den Wachebeamten gebührt eine ruhegenußfähige besondere Dienstzulage. Sie beträgt in der Verwendungsgruppe W 2 1 162 S und in der Verwendungsgruppe W 1 1 379 S.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40001954","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
@@ -4372,7 +4475,7 @@ Dienstzulage
 (4) Die im Abs. 1 angeführte Dienstzulage ist auch dann der Bemessung des Ruhegenusses zugrunde zu legen, wenn sie der Beamte bis zum Beginn einer Dienstunfähigkeit bezogen hat, die für seine Versetzung in den Ruhestand maßgebend war.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40001956","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 143","id":"NOR40010753","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Wachdienstzulage
 § 143. (1) Dem Wachebeamten gebührt,
@@ -4384,7 +4487,6 @@ eine Wachdienstzulage. Sie beträgt
 ____________________________________________________________________
 in der Verwendungsgruppe Schilling
 ____________________________________________________________________
-W 3 809
 W 2 947
 W 1 1 085
 (2) Für den Wachebeamten, der auf Grund seiner Ausbildung zur Verwendung als Pilot befähigt ist und als solcher im Rahmen des Exekutivdienstes regelmäßig zu Einsatzflügen herangezogen wird, erhöht sich die Wachdienstzulage um das 6,3fache des im § 142 Abs. 1 genannten Betrages.
@@ -5024,7 +5126,7 @@ Dienstzulagen
 (2) § 12a Abs. 5 bis 8 und § 12b sind anzuwenden.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40010758","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 169","id":"NOR40010759","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Betrauung mit Aufgaben der Schulaufsicht
 § 169. (1) Ist ein Lehrer vor dem 1. September 1999 mit der Funktion eines Beamten des Schulaufsichtsdienstes betraut worden, gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage. Die Höhe der Dienstzulage ist gleich dem Unterschiedsbetrag zwischen seinem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), auf den er Anspruch hätte, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre. Das gleiche gilt sinngemäß, wenn ein Beamter des Schulaufsichtsdienstes mit der Funktion eines Beamten des Schulaufsichtsdienstes einer höheren Verwendungsgruppe betraut wird.
@@ -5079,7 +5181,7 @@ Automationsunterstützte Datenverarbeitung
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40001971","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 175","id":"NOR40010796","since":"2000-08-12","amended_by":"BGBl. I Nr. 95/2000"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
