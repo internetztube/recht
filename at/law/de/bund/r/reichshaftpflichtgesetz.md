@@ -112,6 +112,18 @@ Für die Alpen- und Donau-Reichsgaue und für den Reichsgau Sudetenland gilt fol
 - 2. im Artikel 1 Nr. 7 dieses Gesetzes (§ 9a des Reichshaftpflichtgesetzes) treten an Stelle der Worte „Unberührt bleiben die reichsgesetzlichen Vorschriften“ die Worte „Unberührt bleiben die Vorschriften des Allgemeinen Bürgerlichen Gesetzbuchs“;
 - 3. sind bei einem durch eine Anlage im Sinne des § 1a verursachten Schaden mehrere Haftpflichtige vorhanden, so haften sie zur ungeteilten Hand, auch soweit sie nicht Inhaber einer schädigenden Anlage sind.
 
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160345","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 3, 3a, 5, 7, 7a. 7b, 8 und 9, dRGBl. S 207/1871)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 und 4 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 5. Die Art. I Z 4 (§ 970a ABGB), IV (Reichshaftpflichtgesetz), X (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), XIV (EKHG), XVI (Atomhaftpflichtgesetz) und XX (Rohrleitungsgesetz) sind auf Schadensereignisse anzuwenden, die sich nach dem 30. Juni 1998 ereignet haben.
+(Anm.: Z 6 bis 20 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+
 ## Art. 41
 <!-- {"label":"Art. 41","id":"NOR12160135","since":"1989-08-01"} -->
 
