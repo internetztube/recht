@@ -3170,7 +3170,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40053560","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
+<!-- {"label":"§ 107","id":"NOR40058554","since":"2004-11-30","amended_by":"BGBl. I Nr. 131/2004"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3220,6 +3220,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (41) § 76 Abs. 2 Z 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2004 tritt mit 1. August 2004 in Kraft.
 (42) § 3 Abs. 1 Z 8 in der Fassung BGBl. I Nr. 70/2004 tritt mit 1. September 2004 in Kraft.
 (43) § 2 Z 25 lit. c bis e, § 2 Z 26, § 4 Abs. 5, § 20 Abs. 2a, § 23 Abs. 13, § 23 Abs. 14, § 24 Abs. 1, § 30 Abs. 7a, § 30 Abs. 9a, § 63 Abs. 4 Z 2b, § 69, § 70 Abs. 1 Z 3, § 70 Abs. 4, § 70a Abs. 5, § 73 Abs. 3, § 74 Abs. 3 und § 77 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2004 treten mit 1. Jänner 2005 in Kraft.
+(45) § 1 Abs. 3, § 21 Abs. 1 Z 8 und Abs. 4 bis 6 in der Fassung BGBl. I Nr. 131/2004 treten mit 15. Jänner 2005 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
