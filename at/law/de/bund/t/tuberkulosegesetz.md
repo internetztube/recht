@@ -219,6 +219,39 @@ vorweist.
 **Vergütung der Reisekosten**
 § 35. Personen, die Untersuchungen gemäß den §§ 6, 7, 23, 26, 27 und 32 unterzogen werden, haben Anspruch auf Vergütung der notwendigen Reisekosten. Hiebei sind die Bestimmungen des Gebührenanspruchsgesetzes über die Reisekosten der Zeugen sinngemäß anzuwenden. Der Vergütungsanspruch ist bei sonstigem Ausschluß binnen zwei Wochen nach Abschluß der Untersuchung bei der Bezirksverwaltungsbehörde geltend zu machen.
 
+## § 37
+<!-- {"label":"§ 37","id":"NOR12131306","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
+
+**III. HAUPTSTÜCK**
+**Behandlungskosten**
+§ 37. (1) Der Bund trägt die Kosten der Behandlung einer Erkrankung an Tuberkulose, so lange beim Erkrankten zumindest ein sicheres Aktivitätszeichen vorliegt.
+(2) Behandlungskosten sind über den im Abs. 1 genannten Zeitpunkt hinaus nach Maßgabe der in der Anlage vorgesehenen Fristen zu übernehmen, wenn dies zur Vermeidung von Rückfällen oder zur Durchführung von Rehabilitationsmaßnahmen erforderlich ist.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12131308","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
+
+§ 39. (1) Die Kosten der Behandlung werden übernommen für:
+- a) ärztliche Hilfe in dem für in der Krankenversicherung nach dem ASVG Versicherte vorgesehenen Ausmaß;
+- b) Versorgung mit den notwendigen Arznei-, Verband- und Heilmitteln, mit orthopädischen Behelfen, Zahnersatz sowie anderen Hilfsmitteln oder Heilbehandlung;
+- c) Pflege und Behandlung in Krankenanstalten, Pflegeheimen, Kuranstalten, und ähnlichen Einrichtungen in der allgemeinen Gebührenklasse;
+- d) Maßnahmen zur gesundheitlichen und beruflichen Rehabilitation.
+(2) Die Kosten einer von der Bezirksverwaltungsbehörde angeordneten stationären Untersuchung in einer Krankenanstalt zur Feststellung, ob eine aktive Tuberkulose vorliegt, sind bis zur Höchstdauer von 21 Tagen zu übernehmen, auch wenn sich als Ergebnis der Untersuchung herausstellt, daß eine aktive Tuberkulose (§ 37 Abs. 1) nicht vorliegt.
+(3) Sofern mit der Behandlung Reise- oder Transportkosten verbunden sind, sind diese nach Maßgabe der Bestimmungen des § 35 zu ersetzen; bei Erkrankten unter 16 Jahren auch für eine Begleitperson.
+(4) (Anm.: Aufgehoben durch BGBl. Nr. 17/1992.)
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12131314","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
+
+§ 45. (1) Die Übernahme der Behandlungskosten ist auf Antrag des Erkrankten oder eines seiner Familienangehörigen oder von Amts wegen zu gewähren. Der Antrag ist bei der zuständigen Bezirksverwaltungsbehörde einzubringen.
+(2) Die Träger der Sozialversicherung, die Krankenfürsorgeanstalten und die gesetzlichen Interessenvertretungen sind zur Erteilung der zur Vollziehung dieses Hauptstückes notwendigen Auskünfte verpflichtet.
+(3) Die Entscheidung auf Übernahme von Behandlungskosten obliegt dem Landeshauptmann. Gegen den Bescheid des Landeshauptmannes ist eine Berufung an den Bundesminister für Gesundheit, Sport und Konsumentenschutz zulässig.
+(4) Bescheide, mit denen entgegen diesem Hauptstück Behandlungskosten übernommen wurden, leiden an einem mit Nichtigkeit bedrohten Fehler (§ 68 Abs. 4 Z 4 AVG).
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12131318","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
+
+§ 49. Wer vorsätzlich durch unwahre Angaben oder durch Verschweigen wesentlicher Umstände Leistungen nach diesem Bundesgesetz in Anspruch nimmt oder genießt oder zu solchen Mißbräuchen anstiftet oder Hilfe leistet, macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 20.000 S oder mit Arrest bis zu vier Wochen zu bestrafen.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12131319","since":"1968-07-01"} -->
 
@@ -258,7 +291,7 @@ vorweist.
 (2) Mit dem Inkrafttreten der entsprechenden, auf Grund des zweiten Hauptstückes dieses Bundesgesetzes erlassenen Verordnungen, treten die Bestimmungen des Runderlasses des Reichsministers des Inneren vom 30. April 1942, Zl. IV g 330/42-5508, MBliV. S. 951 (Schulseuchen-Erlaß), soweit sie sich auf die Tuberkulose beziehen, außer Wirksamkeit.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161697","since":"1973-10-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161698","since":"1992-01-11","amended_by":"BGBl. Nr. 344/1993"} -->
 
 **Artikel II – ÜR**
 **(Anm.: aus BGBl. Nr. 372/1973, zu § 50 Abs. 2, BGBl. Nr. 127/1968)**
