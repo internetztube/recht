@@ -232,7 +232,7 @@ Kinderzulage und Fahrtkostenzuschuß
 § 28. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40019919","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 29","id":"NOR40034563","since":"2002-08-14","amended_by":"BGBl. I Nr. 136/2002"} -->
 
 Aufhebung von Rechtsvorschriften,
 Inkrafttreten und Vollziehung
@@ -244,6 +244,7 @@ Inkrafttreten und Vollziehung
 (2b) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 in Kraft:
 - 1. § 4 Abs. 1, § 17 Abs. 2 und § 18 Abs. 1 und 2 mit 1. Juli 2001,
 - 2. § 17 Abs. 1 mit 1. Jänner 2002.
+(2c) § 6 Abs. 3 und § 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2002 treten mit 1. September 2002 in Kraft.
 (3) Folgende Rechtsvorschriften werden aufgehoben:
 - 1. §§ 16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896,
 - 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
