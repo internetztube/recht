@@ -1106,6 +1106,15 @@ Eigener Wirkungsbereich der Gemeinde
 (2) Die Sitzungen des Zivilluftfahrtbeirates sind nicht öffentlich. Der Bundesminister für öffentliche Wirtschaft und Verkehr hat die Beiratsmitglieder anläßlich ihrer Bestellung und jedes Ersatzmitglied vor seiner erstmaligen Teilnahme an einer Sitzung mit Handschlag zu verpflichten, über die im Zusammenhang mit ihrer Tätigkeit im Zivilluftfahrtbeirat zu ihrer Kenntnis gelangten Angelegenheiten Stillschweigen zu bewahren.
 (3) Die Beschlüsse des Zivilluftfahrtbeirates werden mit Zweidrittelmehrheit gefaßt, wobei der Vorsitzende oder sein Vertreter nicht mitstimmt.
 
+## § 148
+<!-- {"label":"§ 148","id":"NOR12145800","since":"1993-12-29"} -->
+
+XI. Teil: Schluß- und Übergangsbestimmungen.
+§ 148. Inkrafttreten.
+Dieses Bundesgesetz tritt am 1. Jänner 1958 in Kraft.
+(2) Die §§ 3 Abs. 2, 5 Abs. 1 und 4, 7 Abs. 3, 119, 120 Abs. 2, 122 Abs. 2, 2a und 3, 129 Abs. 1, 139, 140 Abs. 1 und 3, 140b, 142, 145 Abs. 1, 145a, 146 Abs. 1, 146a und 147 in der Fassung des Bundesgesetzes BGBl. Nr. 898/1993 treten am 1. Jänner 1994 in Kraft.
+(3) Die §§ 85 Abs. 3 bis 6, 91, 91a bis 91c, 92 Abs. 1 und 3, 93 und 95 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 898/1993 treten am 1. Juli 1994 in Kraft.
+
 ## § 149
 <!-- {"label":"§ 149","id":"NOR12145801","since":"1958-01-01"} -->
 
