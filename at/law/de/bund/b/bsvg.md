@@ -34,6 +34,19 @@ language_status: "official"
 - 2. mit dem Tag des Austrittes;
 - 3. wenn der fällige Beitrag nicht binnen einem Monat nach schriftlicher Mahnung gezahlt worden ist, mit dem Ende des Monates, für den zuletzt ein Beitrag entrichtet worden ist.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR40006024","since":"1979-01-01"} -->
+
+**Zugehörigkeit zum Hauptverband der österreichischen Sozialversicherungsträger**
+§ 14. Die Sozialversicherungsanstalt der Bauern gehört dem Hauptverband der österreichischen Sozialversicherungsträger an.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40006025","since":"1979-01-01"} -->
+
+**Rechtliche Stellung des Versicherungsträgers**
+§ 15. (1) Die Sozialversicherungsanstalt der Bauern ist eine Körperschaft des öffentlichen Rechtes und hat Rechtspersönlichkeit. Sie ist berechtigt, das Wappen der Republik Österreich in Siegeln, Drucksorten und Aufschriften zu führen.
+(2) Der allgemeine Gerichtsstand des Versicherungsträgers ist das sachlich und örtlich zuständige Gericht seines Sitzes.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40006032","since":"1979-01-01"} -->
 
@@ -85,6 +98,16 @@ language_status: "official"
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen**
 § 65. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tag der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 70
+<!-- {"label":"§ 70","id":"NOR40006091","since":"1979-01-01"} -->
+
+**Hilflosenzuschuß**
+§ 70. (1) Beziehern einer Pension, die derart hilflos sind, daß sie ständig der Wartung und Hilfe bedürfen, gebührt zu der Pension ein Hilflosenzuschuß. Zu einer Waisenpension wird der Hilflosenzuschuß frühestens ab dem Zeitpunkt gewährt, in dem die Waise das 14. Lebensjahr vollendet hat.
+(2) Der Hilflosenzuschuß gebührt im halben Ausmaß der Pension, jedoch mindestens 1608 S und höchstens 2207 S monatlich; an die Stelle des Betrages von 1608 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit dem jeweiligen Anpassungsfaktor (§ 45) vervielfachte Betrag. An die Stelle des Betrages von 2207 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit dem um 0,5 erhöhten halben Anpassungsfaktor (§ 45) vervielfachte Betrag. Bei der Bemessung des Hilflosenzuschusses bleiben Kinderzuschüsse außer Betracht.
+(3) Der Hilflosenzuschuß ruht während der Pflege in einer Krankenanstalt, Heilanstalt oder Siechenanstalt ab dem Beginn der fünften Woche dieser Pflege, wenn ein Träger der Sozialversicherung die Kosten der Pflege trägt.
+(4) Treffen mehrere Pensionsansprüche aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz oder treffen Pensionsansprüche aus einer dieser Pensionsversicherungen mit einem Rentenanspruch aus der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz zusammen, wobei in beiden in Betracht kommenden Versicherungszweigen die Voraussetzungen für den Hilflosenzuschuß erfüllt sein müssen, so ist der Hilflosenzuschuß von der Summe dieser Pensions(Renten)ansprüche unter Bedachtnahme auf die im Abs. 2 genannten Mindest- und Höchstbeträge zu ermitteln. Ist aber die halbe Vollrente aus der gesetzlichen Unfallversicherung höher als der im Abs. 2 genannte Höchstbetrag, gebührt der Hilflosenzuschuß in der Höhe der halben Vollrente.
+(5) In den Fällen des Abs. 4 erster Satz ist der Hilflosenzuschuß von dem Versicherungsträger festzustellen und flüssigzumachen, demgegenüber der höhere oder höchste Pensions(Renten)anspruch besteht. Erhöht sich jedoch nach Aufnahme der laufenden Zahlung des Hilflosenzuschusses der vom anderen Pensionsversicherungsträger flüssiggemachte Pensionsanspruch und wird dadurch zur höheren Leistung bzw. fällt eine höhere Pension neu an, tritt hinsichtlich der Zuständigkeit für die Feststellung bzw. Flüssigmachung des Hilflosenzuschusses keine Änderung ein. In den Fällen des Abs. 4 zweiter Satz ist der Hilflosenzuschuß vom Träger der Unfallversicherung festzustellen und flüssigzumachen.
+
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40006099","since":"1979-01-01"} -->
 
@@ -104,6 +127,18 @@ language_status: "official"
 § 84. (1) Die Krankenbehandlung wird während der Versicherung für die Dauer der Krankheit ohne zeitliche Begrenzung gewährt.
 (2) Besteht die Notwendigkeit der Krankenbehandlung für eine Erkrankung, die vor dem Ende der Versicherung eingetreten ist, über diesen Zeitpunkt hinaus, so wird für diese Erkrankung, solange es sich um ein und denselben Versicherungsfall handelt, die Krankenbehandlung ohne zeitliche Begrenzung gewährt.
 (3) Wird im Falle des Abs. 2 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit der Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung versicherungszuständig, so geht die Zuständigkeit zur Erbringung von Leistungen aus dem betreffenden Versicherungsfall auf den versicherungszuständig gewordenen Träger der Krankenversicherung mit der Maßgabe über, daß dieser die Leistungen nach den für ihn geltenden Vorschriften weiterzugewähren hat.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR40006176","since":"1979-01-01"} -->
+
+**Witwerpension**
+§ 128. (1) Witwerpension gebührt dem Ehegatten nach dem Tode seiner versicherten Ehegattin, wenn diese seinen Lebensunterhalt überwiegend bestritten hat und er im Zeitpunkt ihres Todes dauernd erwerbsunfähig (§ 124) und bedürftig ist, solange die beiden letzten Voraussetzungen zutreffen.
+(2) Witwerpension gebührt auch dem Mann, dessen Ehe mit der Versicherten geschieden worden ist, wenn
+- a) das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 Ehegesetz enthält,
+- b) die Ehe mindestens fünfzehn Jahre gedauert hat,
+- c) der Mann im Zeitpunkt der Einbringung der Klage der Frau auf Ehescheidung das 40. Lebensjahr vollendet hat oder seit diesem Zeitpunkt erwerbsunfähig ist und
+- d) der Mann im Zeitpunkt des Todes der Frau erwerbsunfähig und bedürftig ist und die Frau zu diesem Zeitpunkt seinen Lebensunterhalt überwiegend bestritten hat.
+Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftigkeit.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40006177","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
