@@ -430,6 +430,37 @@ Für Personen, die weder im Inland noch anderswo einen Wohnsitz oder einen gewö
 (1) Sofern nichts anderes in allgemein verbindlicher Weise festgesetzt ist, bestimmt sich der allgemeine Gerichtsstand von offenen Handelsgesellschaften, Commanditgesellschaften, Actiengesellschaften, Genossenschaften, Gewerkschaften, öffentlichen Fonden und Corporationen, Kirchen, Pfründen, Stiftungen, zu öffentlichen Zwecken bestehenden Anstalten, Vermögensmassen, Vereinen und anderen nicht zu den physischen Personen gehörigen Rechtssubjecten, welche nicht unter die Bestimmungen des §. 74 fallen, nach ihrem Sitze. Als Sitz gilt im Zweifel der Ort, wo die Verwaltung geführt wird.
 (2) Hat für eines dieser Rechtssubjecte der Vertreter des Ärars oder eines Landes einzuschreiten oder untersteht dasselbe der Verwaltung einer Gemeinde, so ist der allgemeine Gerichtsstand nach den Bestimmungen des §. 74 zu beurtheilen.
 
+## § 76
+<!-- {"label":"§ 76","id":"NOR12020855","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+
+**Besondere Gerichtsstände.**
+**1. Ausschließliche.**
+**Streitigkeiten aus dem Eheverhältnis §76.**
+(1) Für Streitigkeiten über die Scheidung, die Aufhebung, die Nichtigerklärung oder die Feststellung des Bestehens oder Nichtbestehens einer Ehe zwischen den Parteien ist das Gericht ausschließlich zuständig, in dessen Sprengel die Ehegatten ihren gemeinsamen gewöhnlichen Aufenthalt haben oder zuletzt gehabt haben. Hat zur Zeit der Erhebung der Klage keiner der Ehegatten seinen gewöhnlichen Aufenthalt in diesem Sprengel oder haben sie im Inland einen gemeinsamen gewöhnlichen Aufenthalt nicht gehabt, so ist das Gericht ausschließlich zuständig, in dessen Sprengel der gewöhnliche Aufenthalt des beklagten Ehegatten oder, falls ein solcher gewöhnlicher Aufenthalt im Inland fehlt, der gewöhnliche Aufenthalt des klagenden Ehegatten liegt, sonst das Bezirksgericht Innere Stadt Wien.
+(2) Die inländische Gerichtsbarkeit für die im Abs.1 genannten Streitigkeiten ist gegeben, wenn
+- 1. einer der Ehegatten österreichischer Staatsbürger ist oder
+- 2. der Beklagte, im Fall der Nichtigkeitsklage gegen beide Ehegatten zumindest einer von ihnen, seinen gewöhnlichen Aufenthalt im Inland hat oder
+- 3. der Kläger seinen gewöhnlichen Aufenthalt im Inland hat und entweder beide Ehegatten ihren letzten gemeinsamen gewöhnlichen Aufenthalt im Inland gehabt haben oder der Kläger staatenlos ist oder zur Zeit der Eheschließung österreichischer Staatsbürger gewesen ist.
+
+## § 76a
+<!-- {"label":"§ 76a","id":"NOR12020856","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+
+§ 76a. Das Gericht, bei dem eine im § 76 Abs. 1 genannte Streitigkeit anhängig ist oder gleichzeitig anhängig gemacht wird, ist für die aus dem gegenseitigen Verhältnis der Ehegatten entspringenden sonstigen Streitigkeiten einschließlich jener über den gesetzlichen Unterhalt (§ 49 Abs. 2 Z 2 und 2 c sowie Abs. 3) ausschließlich zuständig. Das gilt nicht, wenn die Verhandlung über die Scheidung, die Aufhebung, die Nichtigerklärung oder das Bestehen oder Nichtbestehen der Ehe in erster Instanz bereits geschlossen ist.
+
+## § 76b
+<!-- {"label":"§ 76b","id":"NOR12020857","since":"1987-01-01"} -->
+
+Streitigkeiten über die Vaterschaft
+§ 76b. (1) Für Streitigkeiten über die eheliche Abstammung eines Kindes ist das Gericht ausschließlich zuständig, in dessen Sprengel das Kind seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland ist das Gericht ausschließlich zuständig, in dessen Sprengel der Mann, dessen eheliche Vaterschaft vermutet wird, seinen gewöhnlichen Aufenthalt hat. Fehlt auch ein solcher im Inland, so ist das Gericht ausschließlich zuständig, in dessen Sprengel die Mutter des Kindes ihren gewöhnlichen Aufenthalt hat oder zur Zeit ihres Todes gehabt hat, sonst das Bezirksgericht Innere Stadt Wien.
+(2) Die inländische Gerichtsbarkeit für die im Abs. 1 genannten Streitigkeiten ist gegeben, wenn das Kind, der Mann, dessen eheliche Vaterschaft vermutet wird, oder die Mutter des Kindes österreichischer Staatsbürger ist oder entweder das Kind oder der Mann seinen gewöhnlichen Aufenthalt im Inland hat.
+
+## § 76c
+<!-- {"label":"§ 76c","id":"NOR12020858","since":"1987-01-01"} -->
+
+§ 76c. (1) Für Streitigkeiten über die Feststellung der Vaterschaft zu einem unehelichen Kind und für die damit verbundenen Streitigkeiten über die dem Vater dem Kinde gegenüber gesetzlich obliegenden Pflichten ist das Gericht ausschließlich zuständig, in dessen Sprengel das Kind seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland ist das Gericht ausschließlich zuständig, in dessen Sprengel der in Anspruch genommene Mann seinen gewöhnlichen Aufenthalt hat, sonst das Bezirksgericht Innere Stadt Wien.
+(2) Für Klagen eines unehelichen Kindes auf Feststellung der Vaterschaft gegen mehrere Männer ist, sofern nach Abs. 1 verschiedene Bezirksgerichte zuständig wären, das Bezirksgericht ausschließlich zuständig, bei dem das uneheliche Kind die erste, im Zeitpunkt der Anbringung weiterer Klagen noch nicht rechtskräftig erledigte Klage angebracht hat. Werden die Klagen gleichzeitig angebracht, so hat der Kläger unter den in Betracht kommenden Bezirksgerichten die Wahl; das von ihm gewählte Bezirksgericht ist für alle Klagen ausschließlich zuständig.
+(3) Die inländische Gerichtsbarkeit für die im Abs. 1 genannten Streitigkeiten ist gegeben, wenn das Kind oder der in Anspruch genommene Mann österreichischer Staatsbürger ist oder eine dieser Personen den gewöhnlichen Aufenthalt im Inland hat.
+
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12020859","since":"1898-01-01"} -->
 
@@ -607,6 +638,12 @@ Besitzstörungsklagen (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) können, s
 (3) Ausländische Anstalten, Vermögensmassen, Gesellschaften, Genossenschaften und andere Personenvereine können überdies auch bei dem inländischen Gerichte geklagt werden, in dessen Sprengel sich ihre ständige Vertretung für das Inland oder ein mit der Besorgung der Geschäfte solcher Anstalten und Gesellschaften betrautes Organ befindet.
 (4) Für Streitigkeiten, welche sich auf Seeschiffe und Seefahrten beziehen, gilt der im Inlande gelegene Heimatshafen des betreffenden Seeschiffes als der Ort, an welchem sich das Vermögen befindet.
 
+## § 100
+<!-- {"label":"§ 100","id":"NOR12020889","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+
+**Klagen aus dem Eheverhältnis.**
+§100. Das im §76 Abs.1 bezeichnete Gericht ist auch für andere Klagen wegen nicht rein vermögensrechtlicher Streitigkeiten aus dem Eheverhältnis zuständig.
+
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12020891","since":"1898-01-01"} -->
 
@@ -718,6 +755,14 @@ Ansprüche des unehelichen Kindes
 § 114. (1) Hat bezüglich der Anerkennung der Vaterschaft zu einem unehelichen Kinde das Gericht mitzuwirken, so ist das Bezirksgericht zuständig, das zur Führung der Vormundschaft über das uneheliche Kind berufen oder vor Erreichung seiner Volljährigkeit berufen gewesen ist. In Ermangelung eines solchen im Inland ist das Bezirksgericht zuständig, in dessen Sprengel der Anerkennende seinen gewöhnlichen Aufenthalt hat. Fehlt auch ein solcher im Inland, ist aber das Kind oder der Anerkennende österreichischer Staatsbürger, so ist das Bezirksgericht Innere Stadt Wien zuständig.
 (2) Das zur Führung der Vormundschaft berufene Bezirksgericht ist auch zur Entscheidung über Unterhaltsansprüche und sonstige dem unehelichen Kinde gesetzlich aus dem Verhältnis zwischen Eltern und Kindern zustehende Ansprüche zuständig, sofern sie im Verfahren außer Streitsachen zu erledigen sind.
 
+## § 114a
+<!-- {"label":"§ 114a","id":"NOR12020910","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+
+§ 114a. (1) Für die Zuständigkeit in Eheangelegenheiten gelten die §§ 76 Abs. 1 und 104 sinngemäß.
+(2) Ist bei einem Gericht ein Antrag auf Feststellung der Rechtmäßigkeit des Verlangens auf Verlegung der gemeinsamen Wohnung, der Weigerung mitzuziehen oder der gesonderten Wohnungsnahme durch einen Ehegatten, ein Antrag auf angemessene Abgeltung der Mitwirkung im Erwerb des anderen Ehegatten oder auf Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse oder ein Antrag auf Untersagung der Namensführung anhängig und ist das Verfahren hierüber in erster Instanz noch nicht beendet, so ist dieses Gericht auch für jeden weiteren derartigen Antrag zuständig; dies schließt jedoch die Zulässigkeit einer Vereinbarung über die Zuständigkeit eines anderen Gerichtes nicht aus.
+(3) Der Abs. 2 gilt sinngemäß für ein Gericht, bei dem eine im § 76 Abs. 1 genannte Streitigkeit anhängig, die mündliche Streitverhandlung in erster Instanz aber noch nicht geschlossen ist.
+(4) Die inländische Gerichtsbarkeit in Eheangelegenheiten ist gegeben, wenn einer der Ehegatten österreichischer Staatsbürger ist oder seinen gewöhnlichen Aufenthalt im Inland hat.
+
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12020914","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
 
@@ -744,3 +789,25 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 
 **Mehrheit von Bezirksgerichten an einem Orte.**
 § 122. Sind die zur nicht streitigen Gerichtsbarkeit gehörigen Rechtssachen bei dem Bezirksgericht an einem Ort anzubringen, für den mehrere Bezirksgerichte eingerichtet sind, so wird das zuständige Gericht durch den Wohnsitz, den gewöhnlichen Aufenthalt oder, wenn sie an diesem Ort keines von beiden hat, durch den Aufenthalt derjenigen Personen bestimmt, deren allgemeiner Gerichtsstand in Streitsachen für die Zuständigkeit entscheiden soll. Hat diese Person an diesem Ort weder Wohnsitz noch Aufenthalt, so kann die Rechtssache bei jedem der an diesem Ort befindlichen Bezirksgericht anhängig gemacht werden.
+
+## Art. 17 § 2
+<!-- {"label":"Art. 17 § 2","id":"NOR12160152","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+
+**Artikel XVII**
+**Inkrafttreten, Übergangsbestimmungen, Aufhebungen, Vollziehung**
+**(Anm.: aus BGBl. Nr. 135/1983, zu RGBl. Nr. 111/1895)**
+§ 2. (1) Es sind anzuwenden
+- 1. Art. II Z 7, wenn alle den Streitsachen zugrundeliegenden Klagen nach dem 30. April 1983 bei den Gerichten eingelangt sind;
+- 2. Art. II Z 8 bis 10, Art. III Z 2 und 3, Art. IV Z 3, 49, 52, 53, 56, 57, 59 bis 63 und 64 lit. a sowie Art. V Z 14 auf Vorgänge, die nach dem 30. April 1983 vorzunehmen sind beziehungsweise vorgenommen werden;
+(Anm.: Z 3 bis Z 5 ÜR zu den sonstigen Novellen zu BGBl. Nr. 135/1983)
+- 6. Art. II Z 13 und 54 lit. a, Art. IV Z 38, 54, 58, 72 lit. b, 106 und 112 sowie Art. VIII Z 1, wenn der betreffende Beschluß nach dem 30. April 1983 gefaßt wird (§ 416 Abs. 2 ZPO);
+(Anm.: Z 7 bis Z 11 ÜR zu den sonstigen Novellen zu BGBl. Nr. 135/1983)
+- 12. Art. II Z 21 lit. a bezüglich der im § 51 Abs. 1 Z 6 und 7 JN vorgesehenen Änderungen und Z 42 bezüglich der Einfügung eines § 92b JN auf Klagen, die nach dem 31. Dezember 1985 bei Gericht einlangen;
+- 13. Art. II Z 19, 20 und 46 sowie die durch diese Verschiebung der sachlichen Zuständigkeit bedingten Änderungen auf Eheverfahren, die nach dem 31. Dezember 1986 gerichtsanhängig werden; über Eheverfahren einschließlich der damit verbundenen vermögensrechtlichen Streitigkeiten aus dem Eheverhältnis, die vor diesem Zeitpunkt gerichtsanhängig werden, entscheidet ohne Rücksicht auf deren Wert der Einzelrichter des Gerichtshofs nach den hiefür geltenden Vorschriften.
+(2) Art. II Z 51 bis 53 und 54 lit. b sowie Art. IV Z 32 bis 35 sind nach dem 30. April 1983 auch auf Verfahren anzuwenden, die vorher anhängig geworden sind. Verfügungen, mit denen vor dem 1. Mai 1983 Sachen zu Ferialsachen erklärt worden sind, verlieren mit dem 1. Mai 1983 ihre Wirksamkeit.
+(Anm.: Abs. 3 bis Abs. 6 ÜR zu den sonstigen Novellen zu BGBl. Nr. 135/1983.)
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12020920","since":"1987-01-01"} -->
+
+(Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 70/1985.)

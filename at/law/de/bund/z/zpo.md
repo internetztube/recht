@@ -29,6 +29,11 @@ Eine Person ist insoweit fähig, selbständig vor Gericht als Partei zu handeln 
 
 § 2. Ein mündiger Minderjähriger bedarf in Rechtsstreitigkeiten über Gegenstände, in denen er nach dem bürgerlichen Recht geschäftsfähig ist, nicht der Mitwirkung seines gesetzlichen Vertreters.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12020132","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+
+§ 2a. In Ehesachen (§ 49 Abs. 2 Z 2b JN) sind Personen, die sonst wegen ihrer Minderjährigkeit nur beschränkt geschäftsfähig sind, fähig, selbständig vor Gericht als Partei zu handeln. Der § 35 Abs. 1 zweiter Satz EheG bleibt unberührt.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12020133","since":"1898-01-01"} -->
 
@@ -3064,6 +3069,23 @@ Auf Grund des in der Klage gestellten Begehrens, im Sinne der §§. 340 bis 342 
 **§. 458.**
 Der Richter kann während der Verhandlung die Anwendung einer oder mehrerer der im Gesetze über das Executions- und Sicherungsverfahren zugelassenen einstweiligen Vorkehrungen anordnen, sofern dies zur Abwendung der dringenden Gefahr widerrechtlicher Beschädigung, zur Verhütung von Gewaltthätigkeiten oder zur Hintanhaltung eines unwiederbringlichen Schadens nöthig erscheint. Die Erlassung einer derartigen Verfügung kann von der Leistung einer angemessenen Sicherstellung abhängig gemacht werden.
 
+## § 460
+<!-- {"label":"§ 460","id":"NOR12020601","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+
+Besondere Bestimmungen für das
+Verfahren in Ehesachen
+§ 460. In Ehesachen (§ 49 Abs. 2 Z 2b JN) und Verfahren in anderen nicht rein vermögensrechtlichen aus dem gegenseitigen Verhältnis zwischen Ehegatten entspringenden Streitigkeiten (§ 49 Abs. 2 Z 2c JN) gelten folgende besondere Bestimmungen:
+- 1. Das Gericht soll die Parteien zum persönlichen Erscheinen auffordern, wenn nicht wichtige Gründe dagegen sprechen. Das Erscheinen der Parteien ist erforderlichenfalls nach § 87 GOG durchzusetzen.
+- 2. Es findet keine erste Tagsatzung statt.
+- 3. Die Verhandlung ist nicht öffentlich.
+- 4. Im Verfahren über die Nichtigerklärung oder die Feststellung des Bestehens oder Nichtbestehens einer Ehe hat das Gericht von Amts wegen dafür zu sorgen, daß alle für die Entscheidung maßgeblichen tatsächlichen Umstände aufgeklärt werden; der § 183 Abs. 2 gilt nicht.
+- 5. Erscheint der Kläger zur mündlichen Verhandlung nicht, so ist die Klage auf Antrag des Beklagten vom Gericht als ohne Verzicht auf den Anspruch zurückgenommen zu erklären.
+- 6. Im Protokoll sind auch die Geburtsdaten und die Religion der Parteien, Anzahl und Alter ihrer Kinder und der Zeitpunkt des Abschlusses ihrer Ehe festzuhalten sowie, ob Ehepakte errichtet worden sind.
+- 7. Im Verfahren wegen Scheidung der Ehe hat das Gericht am Beginn der mündlichen Streitverhandlung zunächst eine Versöhnung der Ehegatten anzustreben (Versöhnungsversuch) und überdies in jeder Lage des Verfahrens, soweit tunlich, auf eine Versöhnung hinzuwirken.
+- 8. Stirbt einer der Ehegatten vor der Rechtskraft des Urteils, so ist der Rechtsstreit in Ansehung der Hauptsache als erledigt anzusehen. Er kann nur mehr wegen der Verfahrenskosten fortgesetzt werden. Ein bereits ergangenes Urteil ist wirkungslos.
+- 9. Urteile auf Grund eines Verzichtes oder eines Anerkenntnisses sowie Vergleiche sind unzulässig, der § 442 ist nicht anzuwenden.
+- 10. Wird ein Antrag auf Scheidung nach § 55a EheG gestellt, so ist ein wegen Ehescheidung anhängiger Rechtsstreit zu unterbrechen. Wird dem Scheidungsantrag stattgegeben, so gilt die Scheidungsklage mit Eintritt der Rechtskraft des Scheidungsbeschlusses als zurückgenommen; die Prozeßkosten sind gegeneinander aufzuheben. Wird der Scheidungsantrag zurückgezogen oder rechtskräftig abgewiesen, so ist das unterbrochene Scheidungsverfahren auf Antrag wiederaufzunehmen.
+
 ## § 462
 <!-- {"label":"§ 462","id":"NOR12020603","since":"1898-01-01"} -->
 
@@ -3245,6 +3267,12 @@ Zeigt sich schon bei Anberaumung der Tagsatzung die Nothwendigkeit, in der Beruf
 (2) Diese Einwilligung ist als vorhanden anzusehen, wenn der anwesende Gegner, ohne gegen die Änderung Einsprache zu erheben, über die abgeänderten Anträge oder über die neu geltend gemachten Berufungsgründe verhandelt.
 (3) Bis zum Schluß der mündlichen Berufungsverhandlung oder, in den Fällen des § 492, bis zur Entscheidung des Berufungsgerichtes (§ 416 Abs. 2) können die Parteien vereinbaren, daß das Verfahren ruhen solle (§§ 168 bis 170). Bis zum gleichen Zeitpunkt kann auch die Klage, soweit sie Gegenstand des Berufungsverfahrens ist, zurückgenommen werden, wenn der Beklagte zustimmt oder wenn gleichzeitig auf den Anspruch verzichtet wird; im Umfang der Zurücknahme der Klage wird das angefochtene Urteil wirkungslos; dies hat das Berufungsgericht mit Beschluß festzustellen.
 (4) Eine Änderung der dem angefochtenen Urtheile zugrunde liegenden Klage ist selbst mit Einwilligung des Gegners nicht zulässig.
+
+## § 483a
+<!-- {"label":"§ 483a","id":"NOR12020626","since":"1987-01-01","amended_by":"BGBl. Nr. 70/1985"} -->
+
+§ 483a. (1) In Ehesachen (§ 49 Abs. 2 Z 2b JN) gilt § 483 Abs. 3 letzter Satz mit der Maßgabe sinngemäß, daß der Kläger die Klage auch nach dem Schluß der mündlichen Verhandlung bis zur Rechtskraft des Urteils mit Zustimmung des Beklagten zurücknehmen kann.
+(2) Im Verfahren über die Nichtigerklärung oder die Feststellung des Bestehens oder Nichtbestehens einer Ehe sind die §§ 482 sowie 483 Abs. 1, 2 und 4 nicht anzuwenden.
 
 ## § 484
 <!-- {"label":"§ 484","id":"NOR12020627","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -3958,6 +3986,14 @@ Aufhebung des Schiedsspruches
 §. 599.
 (1) Die Vorschriften dieses Abschnittes finden auf Schiedsgerichte sinngemäße Anwendung, die in gesetzlich zulässiger Weise durch letztwillige oder andere nicht auf Vereinbarung der streitenden Theile beruhende Verfügungen oder durch Statuten angeordnet werden. Die Anwendung der §§. 586, 592 und 595 kann auch nicht durch einseitige Verfügungen oder durch Statutenbestimmungen wirksam ausgeschlossen werden.
 (2) Die in Gemäßheit des Gesetzes vom 15. November 1867, R. G. Bl. Nr. 134, zur Schlichtung von Streitigkeiten aus dem Vereinsverhältnisse errichteten Schiedsgerichte sind den Bestimmungen dieses Abschnittes nicht unterworfen.
+
+## Art. 5 § 2
+<!-- {"label":"Art. 5 § 2","id":"NOR12160249","since":"1987-01-01"} -->
+
+**Artikel V**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 70/1985, zu den §§ 2a, 460, 483a, RGBl. Nr. 113/1895)**
+§ 2. Die Art. I, II und IV sind auf Verfahren anzuwenden, die nach dem 31. Dezember 1986 gerichtsanhängig werden.
 
 ## Art. 8 § 2
 <!-- {"label":"Art. 8 § 2","id":"NOR12160148","since":"1986-03-01"} -->
