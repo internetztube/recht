@@ -118,7 +118,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 7. Hatte eine Handlung im Sinne des § 1 Abs. 2 den Tod eines Menschen zur Folge, dann sind die Kosten der Bestattung demjenigen, der sie bestritten hat, bis zur Höhe des Betrages von 23 411 S zu ersetzen. Dieser Betrag ist ab 1. Jänner 1992 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf volle Schillinge zu runden. Auf diesen Betrag sind einmalige Leistungen, die aus Anlaß des Todes aus Mitteln der Sozialversicherung oder sonstigen öffentlichen Mitteln gewährt werden, anzurechnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12107117","since":"1993-02-13","amended_by":"BGBl. Nr. 112/1993"} -->
+<!-- {"label":"§ 8","id":"NOR12107119","since":"1993-07-01","amended_by":"BGBl. Nr. 112/1993"} -->
 
 **Ausschlußbestimmungen**
 § 8. (1) Von den Hilfeleistungen sind Beschädigte ausgeschlossen, wenn sie
@@ -176,7 +176,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 12. Können Personen, denen Leistungen nach diesem Bundesgesetz erbracht werden, den Ersatz des Schadens, der ihnen durch die Handlung im Sinne des § 1 Abs. 2 erwachsen ist, auf Grund anderer gesetzlicher Vorschriften beanspruchen, so geht der Anspruch auf den Bund insoweit über, als dieser Leistungen nach diesem Bundesgesetz erbringt. Für die Wirksamkeit dieses Forderungsüberganges gegenüber dem Schadenersatzpflichtigen gelten der letzte Satz des § 1395 und der erste Satz des § 1396 des allgemeinen bürgerlichen Gesetzbuches sinngemäß.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12105945","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
+<!-- {"label":"§ 13","id":"NOR40149747","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
 
 **Ersatz von Leistungen der Sozial- oder Behindertenhilfe**
 § 13. (1) Unterstützt ein Träger der Sozial- oder Behindertenhilfe auf Grund einer gesetzlichen Pflicht einen Beschädigten oder Hinterbliebenen für eine Zeit, für die ihm nachträglich Hilfe nach diesem Bundesgesetz gewährt wird, so sind dem Träger der Sozial- oder Behindertenhilfe die von diesem geleisteten Unterstützungen bis zur Höhe der nach diesem Bundesgesetz bewilligten Leistungen durch den Bund zu ersetzen.
@@ -214,6 +214,13 @@ _________________________
 (2) Personen, die auf Grund dieses Bundesgesetzes in den anspruchsberechtigten Personenkreis einbezogen werden und innerhalb von zwei Jahren nach Inkrafttreten dieses Bundesgesetzes ein Ansuchen um Hilfeleistungen beim zuständigen Landesinvalidenamt einbringen, erhalten die Hilfeleistungen nach Maßgabe der §§ 3 bis 6 des Bundesgesetzes BGBl. Nr. 288/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 330/1973, wenn die Handlung im Sinne des § 1 Abs. 2 in der Fassung des Art. I Z. 1 vor Inkrafttreten dieses Bundesgesetzes, aber nach dem 25. Oktober 1955 gesetzt worden ist, von dem Monat an, in dem die Voraussetzungen erfüllt sind, frühestens ab 1. September 1972. Wurde die Gewährung von Hilfeleistungen mangels Vorliegens der Anspruchsvoraussetzungen verweigert, ist von Amts wegen zu prüfen, ob ein Anspruch auf Hilfeleistungen nach diesem Bundesgesetz besteht. Ergibt die Prüfung, daß die Anspruchsvoraussetzungen vorliegen, sind die Hilfeleistungen rückwirkend in dem im ersten Satz angeführten Umfang von dem Monat an, in dem die Voraussetzungen erfüllt sind, frühestens jedoch ab 1. September 1972 zu bewilligen.
 (3) Wurde die Gewährung von Geldleistungen wegen Überschreitens der Einkommensgrenzen gemäß § 3 des Bundesgesetzes BGBl. Nr. 288/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 330/1973 verweigert, ist von Amts wegen zu prüfen, ob auf Grund des § 3 in der Fassung des Art. I Z. 4 ein Anspruch auf Ersatz des Verdienst- oder Unterhaltsentganges ab Inkrafttreten dieses Bundesgesetzes besteht. Bei Zutreffen der Anspruchsvoraussetzungen ist der Ersatz des Verdienst- oder Unterhaltsentganges von Amts wegen mit Inkrafttreten dieses Bundesgesetzes gemäß § 3 in der Fassung des Art. I Z. 4 zu bewilligen.
 (4) Die Bestimmung des § 7 in der Fassung des Art. I Z. 7 ist auch dann anzuwenden, wenn die Handlung im Sinne des § 1 Abs. 2 in der Fassung des Art. I Z. 1 vor Inkrafttreten dieses Bundesgesetzes gesetzt worden ist.
+
+## Art. 2 § 13
+<!-- {"label":"Art. 2 § 13","id":"NOR12107097","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Ersatz von Leistungen der Sozial- oder Behindertenhilfe**
+§ 13. (1) Unterstützt ein Träger der Sozial- oder Behindertenhilfe auf Grund einer gesetzlichen Pflicht einen Beschädigten oder Hinterbliebenen für eine Zeit, für die ihm nachträglich Hilfe nach diesem Bundesgesetz gewährt wird, so sind dem Träger der Sozial- oder Behindertenhilfe die von diesem geleisteten Unterstützungen bis zur Höhe der nach diesem Bundesgesetz bewilligten Leistungen durch den Bund zu ersetzen. Dies gilt jedoch nicht für das nach Landesgesetzen erbrachte Pflegegeld.
+(2) Die Hilfe nach diesem Bundesgesetz vermindert sich um die Beträge, die zur Befriedigung des Ersatzanspruches des Trägers der Sozial- oder Behindertenhilfe aufgewendet wurden.
 
 ## Art. 2 § 15
 <!-- {"label":"Art. 2 § 15","id":"NOR12096411","since":"1972-09-01"} -->
