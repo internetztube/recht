@@ -66,9 +66,9 @@ language_status: "official"
 (2) Das für die Gewährung der Förderung zuständige Organ des Bundes hat in den im Abs. 1 Z. 2 genannten Fällen die rückzuzahlenden Förderungsmittel von den in Betracht kommenden Rechtsträgern zurückzuverlangen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40255139","since":"1980-01-01","amended_by":"BGBl. Nr. 555/1979"} -->
+<!-- {"label":"§ 6","id":"NOR40255140","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
 
-§ 6. Dem familienpolitischen Beirat beim Bundesministerium für Finanzen (BGBl. Nr. 112/1967) ist zweimal jährlich ein Bericht über die gemäß diesem Bundesgesetz gewährten Förderungen vorzulegen. Dieser Bericht hat eine Aufstellung über alle Förderungswerber, die gegebenen Förderungszusagen und die Begründung über die Gewährung bzw. Nichtgewährung von Förderungsmitteln zu enthalten.
+§ 6. Dem familienpolitischen Beirat beim Bundesministerium für Familie, Jugend und Konsumentenschutz (BGBl. Nr. 112/1967) ist zweimal jährlich ein Bericht über die gemäß diesem Bundesgesetz gewährten Förderungen vorzulegen. Dieser Bericht hat eine Aufstellung über alle Förderungswerber, die gegebenen Förderungszusagen und die Begründung über die Gewährung bzw. Nichtgewährung von Förderungsmitteln zu enthalten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40255141","since":"1974-01-01"} -->
@@ -77,9 +77,9 @@ language_status: "official"
 (2) Die Gewährung von Förderungsmitteln an die im § 3 genannten juristischen Personen unterliegt nicht der Körperschaftsteuer.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40255143","since":"1980-01-01","amended_by":"BGBl. Nr. 555/1979"} -->
+<!-- {"label":"§ 8","id":"NOR40255144","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
 
-(Anm.: § 8.) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 7 Abs. 2 der Bundesminister für Finanzen, im übrigen der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12097221","since":"1974-01-01"} -->
