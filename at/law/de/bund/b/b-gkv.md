@@ -25,7 +25,7 @@ im jeweils richtigen grammatikalischen Zusammenhang tritt.
 (3) Verweise auf die GKV 2001 beziehen sich auf die in Abs. 1 angeführte Fassung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40036298","since":"2002-11-01"} -->
+<!-- {"label":"§ 2","id":"NOR40040631","since":"2003-04-26","amended_by":"BGBl. II Nr. 231/2003"} -->
 
 Übergangsbestimmungen
 § 2. (1) Gemäß § 104 Abs. 4 B-BSG wird festgestellt, dass mit dem In-Kraft-Treten dieser Verordnung außer Kraft treten:
@@ -33,3 +33,4 @@ im jeweils richtigen grammatikalischen Zusammenhang tritt.
 - 2. der gemäß § 99 Abs. 5 B-BSG als Bundesgesetz geltende letzte Satz des § 16 Abs. 5 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983 in der Fassung BGBl. Nr. 450/1994.
 (2) Gemäß § 101 Abs. 4 B-BSG wird festgestellt, dass § 71 Abs. 2 B-BSG hinsichtlich der Verwendung eindeutig krebserzeugender Arbeitsstoffe gleichzeitig mit dieser Verordnung in Kraft tritt.
 (3) Diese Verordnung tritt mit 1. November 2002 in Kraft.
+(4) § 1 Abs. 1 bis 3 samt Überschrift in der Fassung BGBl. II Nr. 231/2003 tritt mit 1. Oktober 2003 in Kraft.
