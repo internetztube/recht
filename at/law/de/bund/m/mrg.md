@@ -804,6 +804,15 @@ Vorzugspfandrecht für Erhaltungsarbeiten
 (8) § 44 MRG in der Fassung der Wohnrechtsnovelle 1999, BGBl. I Nr. 147/1999, ist auf Verfahren über die Unwirksamkeit von Mietzinsvereinbarungen, die vor dem 1. Juli 2000 bei Gericht (bei der Gemeinde, § 39) anhängig gemacht worden sind, weiter anzuwenden.
 (9) Im übrigen ist die Wohnrechtsnovelle 2000, BGBl. I Nr. 36/2000, ab dem 1. Juli 2000 auch auf Mietverträge anzuwenden, die vor ihrem Inkrafttreten geschlossen worden sind.
 
+## § 49d
+<!-- {"label":"§ 49d","id":"NOR40026138","since":"2001-12-29","amended_by":"BGBl. I Nr. 161/2001"} -->
+
+**Übergangsregelung zur Mietrechtsnovelle 2001**
+§ 49d. (1) Die Änderungen der §§ 1, 2, 9, 16, 20, 30, 37 und 45 durch die Mietrechtsnovelle 2001, BGBl. I Nr. 161/2001, treten mit 1. Jänner 2002 in Kraft.
+(2) § 1 Abs. 2 und 4, § 16 und § 30 Abs. 2 jeweils in der Fassung der Mietrechtsnovelle 2001, BGBl. I Nr. 161/2001, gelten für Mietverträge, die nach dem 31. Dezember 2001 geschlossen wurden.
+(3) Ein Erhaltungs- und Verbesserungsbeitrag, der vor dem 1. Jänner 2002 eingehoben wurde, ist bei der Anhebung des Hauptmietzinses gemäß § 45 in der Fassung der Mietrechtsnovelle 2001, BGBl. I Nr. 161/2001, durch Hinzurechnung zum bisherigen Hauptmietzins zu berücksichtigen, sodass eine Anhebung nur zulässig ist, soweit die Summe aus dem bisherigen Hauptmietzins und dem Erhaltungs- und Verbesserungsbeitrag unter dem jeweils anzuwendenden Betrag nach § 45 Abs. 1 liegt. Ein Erhaltungs- und Verbesserungsbeitrag, der nach dem 28. Februar 1994 und vor dem 1. Jänner 2002 eingehoben wurde, gilt ab 1. Jänner 2002 als Teil des Hauptmietzinses; ein nach dem 28. Februar 1994 und vor dem 1. Jänner 2002 gestelltes Verlangen des Vermieters nach Entrichtung eines Erhaltungs- und Verbesserungsbeitrags gilt ab 1. Jänner 2002 als Anhebungsbegehren gemäß § 45 in der Fassung der Mietrechtsnovelle 2001, BGBl. I Nr. 161/2001.
+(4) Im Übrigen ist die Mietrechtsnovelle 2001, BGBl. I Nr. 161/2001, ab dem 1. Jänner 2002 auch auf Mietverträge anzuwenden, die vor ihrem In-Kraft-Treten geschlossen worden sind.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12032540","since":"1982-01-01"} -->
 
