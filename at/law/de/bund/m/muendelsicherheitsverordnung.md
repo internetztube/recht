@@ -39,9 +39,10 @@ language_status: "official"
 § 4. Der Bericht über das Ergebnis der Prüfung gemäß § 63 Abs. 4 Z 4 BWG ist vom Bankprüfer in den bankaufsichtlichen Prüfungsbericht aufzunehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12052033","since":"1994-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40040602","since":"2003-04-16","amended_by":"BGBl. II Nr. 219/2003"} -->
 
-§ 5. Diese Verordnung tritt mit 1. Jänner 1994 in Kraft.
+§ 5. (1) Diese Verordnung tritt mit 1. Jänner 1994 in Kraft.
+(2) § 2 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 219/2003 tritt am 1. Mai 2003 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12052034","since":"1994-01-01"} -->
