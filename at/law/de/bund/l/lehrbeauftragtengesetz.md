@@ -13,21 +13,28 @@ language_status: "official"
 # Lehrbeauftragtengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12124838","since":"1993-08-01","amended_by":"BGBl. Nr. 325/1993"} -->
+<!-- {"label":"§ 1","id":"NOR40026542","since":"2001-09-01","amended_by":"BGBl. I Nr. 10/2002"} -->
 
-§ 1. (1) Dieses Bundesgesetz gilt für die Lehrbeauftragten an den Bundesanstalten für Leibeserziehung, Bildungsanstalten für Kindergartenpädagogik, Bildungsanstalten für Erzieher, land- und forstwirtschaftlichen berufspädagogischen Lehranstalten und Instituten, Akademien für Sozialarbeit, Berufspädagogischen Akademien, Pädagogischen Akademien, Pädagogischen Instituten, Religionspädagogischen Akademien und Religionspädagogischen Instituten sowie für die Veranstaltungsleiter für Fortbildungsveranstaltungen an den Pädagogischen und Religionspädagogischen Instituten. Weiters gilt dieses Gesetz für Besuchskindergärtner(innen) und Besuchserzieher, die die Schüler der Bildungsanstalten für Kindergartenpädagogik sowie der Bildungsanstalten für Erzieher im Rahmen der lehrplanmäßig vorgesehenen Praxis an den Besuchspraxisstätten dieser Bildungsanstalten während des Unterrichtsjahres zu betreuen haben.
+§ 1. (1) Dieses Bundesgesetz gilt für die Lehrbeauftragten, deren Einsatz durch das Bundesgesetz BGBl. Nr. 242/1962 über die Schulorganisation (Schulorganisationsgesetz), durch das Bundesgesetz vom 6. Februar 1974, BGBl. Nr. 140, über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern oder durch das Land- und forstwirtschaftliche Bundesschulgesetz, BGBl. Nr. 175/1966, vorgesehen ist. Weiters gilt dieses Gesetz für Besuchskindergärtner (innen) und Besuchserzieher, die die Schüler der Bildungsanstalten für Kindergartenpädagogik sowie der Bildungsanstalten für Sozialpädagogik im Rahmen der lehrplanmäßig vorgesehenen Praxis an den Besuchspraxisstätten dieser Bildungsanstalten während des Unterrichtsjahres zu betreuen haben.
 (2) Für die Lehrbeauftragten und Veranstaltungsleiter an Privatschulen gilt dieses Bundesgesetz nur im Rahmen der Voraussetzungen der §§ 18 und 21 des Privatschulgesetzes, BGBl. Nr. 244/1962, in der jeweils geltenden Fassung, soweit es sich um Schulen mit gesetzlich geregelter Schulartbezeichnung oder um Privatschulen mit Organisationsstatut handelt, welche mit den im Abs. 1 genannten gesetzlich geregelten Schulen hinsichtlich Bildungshöhe, Bildungsinhalt und Organisation vergleichbar sind.
 (3) Ein Dienstverhältnis zum Bund wird durch die im Abs. 1 genannten Tätigkeiten nicht begründet. Durch diese Tätigkeiten wird, sofern sie nicht jeweils als Hauptberuf ausgeübt werden und die Hauptquelle der jeweiligen Einnahmen bilden, eine Sozialversicherung im Sinne des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, nicht begründet.
-(4) Die Vergütung für Lehrbeauftragte beträgt je Unterrichtsstunde
-1. für Unterrichtsveranstaltungen, für die eine
-LPA-Verwendungsgruppe vorgesehen ist ................ S 566,-
-2. für fachtheoretische und didaktische
-Unterrichtsveranstaltungen,
-soweit sie nicht unter Z 1 fallen, sowie für
-Unterrichtsveranstaltungen der Schulpraxis .......... S 404,-
-3. für den Unterricht in einer praktischen
-Unterrichtsveranstaltung
-oder in einer Fertigkeit ............................ S 278,-.
+(4) Die Vergütung für Lehrbeauftragte beträgt je
+Lehrveranstaltungs- bzw. Unterrichtsstunde
+1. für Lehr- bzw. Unterrichtsveranstaltungen,
+für die eine LPA-Verwendungsgruppe vorgesehen
+ist ......................................... 566 S
+2. für fachwissenschaftliche und fachdidaktische
+Lehr- bzw. Unterrichtsveranstaltungen, soweit
+sie nicht unter Z 1 fallen, für Lehr- bzw.
+Unterrichtsveranstaltungen der Schulpraxis
+sowie für didaktische Lehrveranstaltungen im
+Rahmen der Akademielehrgänge für
+Unterrichtspraktikanten an Pädagogischen
+Instituten .................................. 404 S
+3. für die Lehrtätigkeit bzw. den Unterricht in
+einer praktischen Lehr- bzw.
+Unterrichtsveranstaltung oder in einer
+Fertigkeit .................................. 278 S.
 (5) Die Vergütung für Veranstaltungsleiter für
 Fortbildungsveranstaltungen an den Pädagogischen und
 Religionspädagogischen Instituten sowie an den land- und
@@ -51,8 +58,7 @@ für eine Praxisstunde mit zwei Schülern .......... S 30,-
 und für eine Praxisstunde mit drei oder
 mehr Schülern .................................... S 40,-.
 (7) Die in den Abs. 4 bis 6 angeführten Beträge erhöhen sich jeweils zum 1. September eines Jahres um den Hundertsatz, um den das Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. September vorangegangenen Jahr ansteigt.
-(8) Weiters gebührt zu den Vergütungen nach den Abs. 4 bis 6 im Zusammenhang mit den Abs. 7 und 9 ein Zuschlag von 75 vH des jeweiligen Umsatzsteuersatzes, sofern die Vergütungen der Umsatzsteuer unterliegen.
-(9) Die sich nach den Abs. 7 und 8 ergebenden Beträge sind in der Weise auf volle Schillingbeträge zu runden, daß Restbeträge unter 50 Groschen vernachlässigt und Restbeträge von 50 und mehr Groschen auf den nächsten vollen Schillingbetrag aufgefüllt werden. Der Berechnung einer allfälligen weiteren Erhöhung sind jedoch die ungerundeten Beträge zugrunde zu legen.
+(8) Die sich nach den Abs. 7 und 8 ergebenden Beträge sind in der Weise auf volle Schillingbeträge zu runden, daß Restbeträge unter 50 Groschen vernachlässigt und Restbeträge von 50 und mehr Groschen auf den nächsten vollen Schillingbetrag aufgefüllt werden. Der Berechnung einer allfälligen weiteren Erhöhung sind jedoch die ungerundeten Beträge zugrunde zu legen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12122162","since":"1988-01-01"} -->
@@ -60,9 +66,9 @@ mehr Schülern .................................... S 40,-.
 § 2. Auf den Rückersatz zu Unrecht empfangener Vergütungen sind §§ 13a und 13b des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der jeweils geltenden Fassung, sinngemäß anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12124839","since":"1993-08-01","amended_by":"BGBl. Nr. 325/1993"} -->
+<!-- {"label":"§ 3","id":"NOR40026544","since":"2001-09-01","amended_by":"BGBl. I Nr. 10/2002"} -->
 
-§ 3. Der Bundesminister für Unterricht und Kunst, bezüglich der land- und forstwirtschaftlichen Lehranstalten jedoch der Bundesminister für Land- und Forstwirtschaft, hat im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen durch Verordnung oder im Einzelfall festzulegen, welche Unterrichtsveranstaltungen in die einzelnen Gruppen von Unterrichtsveranstaltungen gemäß § 1 Abs. 4 Z 1 bis 3 einzureihen sind.
+§ 3. Der Bundesminister für Bildung, Wissenschaft und Kultur, bezüglich der land- und forstwirtschaftlichen Lehranstalten jedoch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hat durch Verordnung oder im Einzelfall festzulegen, welche Lehr- bzw. Unterrichtsveranstaltungen in die einzelnen Gruppen von Lehr- bzw. Unterrichtsveranstaltungen gemäß § 1 Abs. 4 Z 1 bis 3 einzureihen sind.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12124840","since":"1993-08-01","amended_by":"BGBl. Nr. 325/1993"} -->
