@@ -1571,9 +1571,9 @@ Abfertigung der Vertragslehrer
 
 Abschnitt III
 Sonderbestimmungen für Vertragslehrer und Vertragsassistenten an
-Universitäten (Hochschulen)
+Universitäten und an Universitäten der Künste
 Vertragslehrer
-§ 50. (1) Die §§ 155 bis 160a, der Unterabschnitt E des 6. Abschnittes des Besonderen Teiles sowie die Anlage 1 Z 21a des BDG 1979 sind auf Vertragslehrer, die ausschließlich an Universitäten (Hochschulen) verwendet werden, sinngemäß mit der Maßgabe anzuwenden, daß der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1 des Entlohnungsschemas I L entspricht.
+§ 50. (1) Die §§ 155 bis 160a, der Unterabschnitt E des 6. Abschnittes des Besonderen Teiles sowie die Anlage 1 Z 21a des BDG 1979 sind auf Vertragslehrer, die ausschließlich an Universitäten und an Universitäten der Künste verwendet werden, sinngemäß mit der Maßgabe anzuwenden, daß der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1 des Entlohnungsschemas I L entspricht.
 (2) Auf die im Abs. 1 angeführten Vertragslehrer sind, soweit in diesem Abschnitt nicht anderes bestimmt ist, folgende Bestimmungen anzuwenden:
 - 1. Abschnitt I - ausgenommen § 1 Abs. 3 Z 2 und § 30 Abs. 5 und 6 -,
 - 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 41, 45 und 49,
@@ -1586,13 +1586,13 @@ Vertragslehrer
 
 Vertragsassistenten
 § 51. (1) Vertragsassistenten sind Vertragsbedienstete des Bundes. Auf sie ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 und des § 30 Abs. 5 und 6 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
-(2) Als Vertragsassistenten können nur Personen aufgenommen werden, die die Erfordernisse für die Ernennung zum Universitäts(Hochschul)assistenten erfüllen.
+(2) Als Vertragsassistenten können nur Personen aufgenommen werden, die die Erfordernisse für die Ernennung zum Universitätsassistenten erfüllen.
 (3) Die Aufnahme ist nur zulässig
 - 1. als teilbeschäftigter Vertragsassistent,
-- 2. für eine vorübergehende Verwendung zu Lasten einer von einem anderen Bundesbediensteten besetzten Planstelle, die nach den Bestimmungen des Stellenplanes für die Dauer eines Karenzurlaubes oder einer anderen Abwesenheit besetzt werden darf und die für eine Verwendung bestimmt ist, die zumindest der Verwendung eines Universitäts(Hochschul)assistenten oder eines Beamten des höheren Dienstes in wissenschaftlicher Verwendung entspricht, oder
-- 3. als vollbeschäftigter Vertragsassistent, wenn der Bewerber die Voraussetzungen für eine Ernennung zum Universitäts(Hochschul)assistenten mit Ausnahme des in § 4 Abs. 1 Z 4 BDG 1979 genannten Erfordernisses erfüllt und keine entsprechende Nachsicht gemäß § 4 Abs. 4 BDG 1979 erteilt worden ist.
-(4) Eine Beschäftigung als teilbeschäftigter Vertragsassistent ist nur in besonders begründeten Ausnahmefällen zulässig, in denen es Umstände in Forschung (Erschließung der Künste) und Lehre erfordern oder nur ein Teil einer Planstelle zur Verfügung steht. Das Beschäftigungsausmaß darf nicht unter der Hälfte und nicht über drei Viertel des für Vollbeschäftigte vorgesehenen Ausmaßes liegen.
-(5) Außer in den Fällen des Abs. 3 können Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, abweichend vom § 3 als Vertragsassistenten aufgenommen werden. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 70 des Universitäts-Studiengesetzes, BGBl. I Nr. 48/1997) ist nicht erforderlich.
+- 2. für eine vorübergehende Verwendung zu Lasten einer von einem anderen Bundesbediensteten besetzten Planstelle, die nach den Bestimmungen des Stellenplanes für die Dauer eines Karenzurlaubes oder einer anderen Abwesenheit besetzt werden darf und die für eine Verwendung bestimmt ist, die zumindest der Verwendung eines Universitätsassistenten oder eines Beamten des höheren Dienstes in wissenschaftlicher Verwendung entspricht, oder
+- 3. als vollbeschäftigter Vertragsassistent, wenn der Bewerber die Voraussetzungen für eine Ernennung zum Universitätsassistenten mit Ausnahme des in § 4 Abs. 1 Z 4 BDG 1979 genannten Erfordernisses erfüllt und keine entsprechende Nachsicht gemäß § 4 Abs. 4 BDG 1979 erteilt worden ist.
+(4) Eine Beschäftigung als teilbeschäftigter Vertragsassistent ist nur in besonders begründeten Ausnahmefällen zulässig, in denen es Umstände in Forschung (Entwicklung und Erschließung der Künste) und Lehre erfordern oder nur ein Teil einer Planstelle zur Verfügung steht. Das Beschäftigungsausmaß darf nicht unter der Hälfte und nicht über drei Viertel des für Vollbeschäftigte vorgesehenen Ausmaßes liegen.
+(5) Außer in den Fällen des Abs. 3 können Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, abweichend vom § 3 als Vertragsassistenten aufgenommen werden. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitätsassistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 70 des Universitäts-Studiengesetzes, BGBl. I Nr. 48/1997) ist nicht erforderlich.
 (6) Überdies dürfen Vertragsassistenten, deren Personalaufwand nicht vom Bund, sondern von einem Dritten getragen wird, vorübergehend weiterverwendet werden; Neuaufnahmen sind unzulässig.
 
 ## § 52
@@ -1691,14 +1691,14 @@ in der Entlohnungsstufe Schilling
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40019868","since":"1999-10-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-Dienstzulage (Forschungszulage)
+**Dienstzulage (Forschungszulage)**
 § 54a. (1) Dem vollbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche, zahnärztliche und tierärztliche Journaldienste und ärztliche, zahnärztliche und tierärztliche Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
 (2) Die Dienstzulage (Forschungszulage) gemäß Abs. 1 beträgt 10,91% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
 (3) Dem halbbeschäftigten Vertragsassistenten gebührt eine Dienstzulage (Forschungszulage) im Ausmaß von 1,56% des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung. Bei einem höheren Teilbeschäftigungsausmaß erhöht sich das Ausmaß der Dienstzulage (Forschungszulage) entsprechend. Durch die Dienstzulage (Forschungszulage) gelten alle mengenmäßigen Mehrleistungen als abgegolten. Die Ansprüche nach Abs. 4 werden hiedurch nicht berührt.
 (4) Dem Vertragsassistenten, der
 - 1. eine tatsächliche Verwendungsdauer von mehr als sechs Jahren als vollbeschäftigter Vertragsassistent oder von mehr als acht Jahren als teilbeschäftigter Vertragsassistent aufweist und
 - 2. das Erfordernis des § 52a Abs. 2 Z 2 erfüllt,
-gebührt eine Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzulage erhöht sich auf zweieinhalb Vorrückungsbeträge ab dem der Erlangung der Lehrbefugnis als Universitäts(Hochschul)dozent (an künstlerischen Hochschulen und in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung) folgenden Monatsersten.
+gebührt eine Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzulage erhöht sich auf zweieinhalb Vorrückungsbeträge ab dem der Erlangung der Lehrbefugnis als Universitätsdozent (in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung) folgenden Monatsersten.
 
 ## § 54b
 <!-- {"label":"§ 54b","id":"NOR12112004","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
@@ -1742,9 +1742,9 @@ Abfertigung des Vertragsassistenten
 
 Abschnitt IV
 Sonderbestimmungen für Vertragsprofessoren an Universitäten und
-Vertragsdozenten an Universitäten und Hochschulen
+Vertragsdozenten an Universitäten und Universitäten der Künste
 Vertragsdozenten
-§ 55. (1) Ein Vertragsassistent mit der Lehrbefugnis als Universitätsdozent (§ 27 Abs. 3 UOG 1993, § 35 Abs. 1 UOG) oder als Hochschuldozent (§ 18 AOG, BGBl. Nr. 25/1988) ist auf Ansuchen und unter Bindung der bisher innegehabten Planstelle mit Beginn des auf die Verleihung der Lehrbefugnis als Universitäts(Hochschul)dozent folgenden Semesters in die Entlohnungsgruppe der Vertragsdozenten zu überstellen, wenn die Lehrbefugnis für seine Verwendung als Vertragsassistent in Betracht kommt. Eine Änderung der organisationsrechtlichen Gruppenzugehörigkeit tritt hiedurch nicht ein.
+§ 55. (1) Ein Vertragsassistent mit der Lehrbefugnis als Universitätsdozent (§ 27 Abs. 3 UOG 1993, § 35 Abs. 1 UOG, § 28 Abs. 3 KUOG, § 18 AOG, BGBl. Nr. 25/1988) ist auf Ansuchen und unter Bindung der bisher innegehabten Planstelle mit Beginn des auf die Verleihung der Lehrbefugnis als Universitätsdozent folgenden Semesters in die Entlohnungsgruppe der Vertragsdozenten zu überstellen, wenn die Lehrbefugnis für seine Verwendung als Vertragsassistent in Betracht kommt. Eine Änderung der organisationsrechtlichen Gruppenzugehörigkeit tritt hiedurch nicht ein.
 (2) Ein vor der Überstellung allenfalls noch gemäß § 52a zeitlich befristetes Dienstverhältnis wird mit dem Zeitpunkt der Überstellung zum Vertragsdozenten auf unbestimmte Zeit verlängert.
 (3) Auf Vertragsdozenten sind die §§ 155 bis 160a, 172, 172a und 172c sowie die Anlage 1 Z 20 des BDG 1979 anzuwenden.
 (4) Auf Vertragsdozenten ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 9 bis 14, 20, 22 Abs. 2 bis 4, 27a Abs. 1 und 4 bis 7, 27d, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nichts anderes ergibt.
@@ -1828,16 +1828,21 @@ Krankenanstalt
 
 Vertragsprofessoren
 Aufnahme
-§ 57. (1) Vertragsprofessoren sind auf bestimmte Zeit aufgenommene Bedienstete des Bundes, die die Funktion eines Universitätsprofessors (§ 21 UOG 1993, § 23 Abs. 1 lit. a Z 1 UOG) ausüben.
-(2) Das Dienstverhältnis des Vertragsprofessors ist mit längstens fünf Jahren zu befristen. Eine einmalige Verlängerung um höchstens weitere fünf Jahre ist zulässig.
-(3) Die Aufnahme darf nur erfolgen
+§ 57. (1) Vertragsprofessoren sind Bedienstete des Bundes, die die Funktion eines Universitäts(Hochschul)professors (§ 21 UOG 1993, § 23 Abs. 1 lit. a Z 1 UOG, § 22 KUOG, § 9 Abs. 1 Z 1 KH-OG, § 14 AOG) ausüben. Sie stehen in einem zeitlich befristeten (Abs. 2) oder in einem unbefristeten (Abs. 3 und 4) Dienstverhältnis. Das zeitlich befristete Dienstverhältnis ist mit längstens fünf Jahren zu begrenzen, eine einmalige Verlängerung um höchstens fünf Jahre ist zulässig.
+(2) Die Aufnahme in ein zeitlich befristetes Dienstverhältnis darf erfolgen:
 - 1. als Ersatzkraft für einen unter Entfall der Bezüge beurlaubten oder freigestellten (§ 160 BDG 1979) Universitätsprofessor oder
 - 2. als teilbeschäftigter Vertragsprofessor oder
 - 3. wenn aus studienrechtlichen Gründen oder wegen der besonderen Bedingungen des zu vertretenden Faches nur eine vorübergehende Verwendung geboten ist oder
-- 4. wenn die Personalkosten für den Vertragsprofessor dem Bund von der Universität oder einer ihrer Einrichtungen aus Mitteln der Teilrechtsfähigkeit (§ 4 Abs. 7 UOG, § 3 Abs. 1a UOG 1993) ersetzt werden.
-(4) Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, können mit Zustimmung des für die Angelegenheiten der Universitäten und Universitäten der Künste zuständigen Bundesministers aufgenommen werden.
-(5) Auf Vertragsprofessoren sind die §§ 155 bis 160a, 165 und 167 sowie die Anlage 1 Z 19 BDG 1979 anzuwenden.
-(6) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 5a bis 6c, 9 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28a bis c, 29, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+- 4. wenn die Personalkosten für den Vertragsprofessor dem Bund von der Universität oder der Universität der Künste oder einer ihrer Einrichtungen aus Mitteln der Teilrechtsfähigkeit (§ 4 Abs. 7 UOG, § 3 Abs. 1a UOG 1993, § 3 Abs. 3 KUOG, § 2 Abs. 5 KH-OG, § 5 Abs. 2 AOG) ersetzt werden oder
+- 5. in den Fällen des § 76 Abs. 2 Z 4 KUOG.
+(3) Das Dienstverhältnis ist in den Fällen des § 76 Abs. 2 Z 4 KUOG unbefristet, wenn die Bestellung zum Gastprofessor ohne zeitliche Begrenzung erfolgt ist.
+(4) Ausschließlich an Universitäten der Künste verwendete Vertragslehrer sind auf ihr Ansuchen unter folgenden Voraussetzungen mit Wirkung vom 1. März 2000 in ein zeitlich unbefristetes Dienstverhältnis als Vertragsprofessor überzuleiten:
+- 1. selbständige Lehrtätigkeit in einem Zentralen Künstlerischen Fach oder einem gleichzuhaltenden künstlerischen Fach der Lehramtsstudien seit dem Wintersemester 1988/89 und im Ausmaß von mindestens neun Semesterstunden einer Lehrverpflichtung gemäß § 194 Abs. 1 Z 2 lit. b BDG 1979 im Sommersemester 1998 oder im Durchschnitt der Studienjahre 1995/96 bis 1997/98;
+- 2. Bestätigung des zuständigen Kollegialorgans der betreffenden Universität der Künste, daß diese selbständige Lehrtätigkeit der Lehrtätigkeit eines (Ordentlichen) Universitätsprofessors gleichwertig ist und weiterhin Bedarf an dieser Lehrtätigkeit im Zentralen Künstlerischen Fach oder im gleichzuhaltenden künstlerischen Fach der Lehramtsstudien besteht.
+Das Ausmaß der Lehrtätigkeit als Vertragsprofessor ist anläßlich der Überstellung festzulegen. Dabei ist vom Ausmaß der Lehrtätigkeit als Vertragslehrer in dem für die Überstellung relevanten Zeitraum auszugehen. Diese Festlegung bedarf der Zustimmung des für die Angelegenheiten der Universitäten der Künste zuständigen Bundesministers und des Bundesministers für Finanzen.
+(5) Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, können mit Zustimmung des für die Angelegenheiten der Universitäten und Universitäten der Künste zuständigen Bundesministers aufgenommen werden.
+(6) Auf Vertragsprofessoren sind die §§ 155 bis 160a, 165 und 167 sowie die Anlage 1 Z 19 BDG 1979 anzuwenden.
+(7) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 5a bis 6c, 9 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28a bis c, 29, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR12117492","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
