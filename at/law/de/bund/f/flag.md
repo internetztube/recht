@@ -983,6 +983,11 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 50s. (1) § 8 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2002 tritt mit 1. Jänner 2003 in Kraft.
 (2) Abschnitt IIc in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2002 tritt mit 1. Juli 2002 in Kraft.
 
+## § 50t
+<!-- {"label":"§ 50t","id":"NOR40032737","since":"2002-07-17","amended_by":"BGBl. I Nr. 106/2002"} -->
+
+§ 50t. § 39l in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2002 tritt mit 1. Juli 2002 in Kraft.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12113206","since":"1997-01-11","amended_by":"BGBl. I Nr. 14/1997"} -->
 
