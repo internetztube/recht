@@ -309,46 +309,47 @@ ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
 (2) Auf eingeführte Waren mit Ursprung im Ausland werden keine Beiträge erhoben, wenn vom Beitragsschuldner der Ursprung im Ausland nachgewiesen wird.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR12087834","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
+<!-- {"label":"§ 21d","id":"NOR40022997","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 Beitragshöhe
 § 21d. (1) Die AMA hat bis Ende Oktober jedes Jahres für das nächstfolgende Kalenderjahr durch Verordnung die Beitragshöhe für die in § 21c Abs. 1 Z 1 bis 7 genannten Erzeugnisse unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen, höchstens aber bis zu den in Abs. 2 jeweils angeführten Sätzen, festzusetzen. Dabei ist insbesondere auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland Rücksicht zu nehmen.
 (1a) Für das Kalenderjahr 1996 sind die Beitragssätze für die in Abs. 2 Z 9 bis 16 genannten Erzeugnisse abweichend von Abs. 1 durch die AMA bis 31. August 1996 festzusetzen.
-(2) Der Höchstbeitrag beträgt Schilling je Bezugseinheit
-1. Milch ................ 75 S je t übernommene Milch
-2. Getreide ............. 45 S je t Handelsvermahlung
+(2) Der Höchstbeitrag beträgt für
+Euro je Bezugseinheit
+1. Milch ................... 5,45 € je t übernommene Milch
+2. Getreide ................ 3,27 € je t Handelsvermahlung
 3. Rinder, zum Schlachten
-bestimmt ............. 150 S je Stück geschlachtetem Rind
+bestimmt ................ 10,90 € je Stück geschlachtetes
+Rind
 4. Kälber, zum Schlachten
-bestimmt ............. 30 S je Stück geschlachtetem Kalb
-5. Schweine, zum
-Schlachten bestimmt .. 30 S je Stück geschlachtetem Schwein
+bestimmt ................ 2,18 € je Stück geschlachtetes
+Kalb
+5. Schweine, zum Schlachten
+bestimmt ................ 2,18 € je Stück geschlachtetes
+Schwein
 6. Lämmer, Schafe, zum
-Schlachten bestimmt .. 30 S je Stück geschlachtetem Lamm,
-Schaf
-7. Schlachtgeflügel ..... 30 S je 100 kg Lebendgewicht
-8. Legehennen ........... 0,90 S je Legehenne
+Schlachten bestimmt ..... 2,18 € je Stück geschlachtetes
+Lamm, Schaf
+7. Schlachtgeflügel ........ 2,18 € je 100 kg Lebendgewicht
+8. Legehennen .............. 6,54 € je 100 Stück Legehennen
 9. Gemüse, im Glashaus
-gezogen .............. 10 000 S je Hektar
+gezogen ................. 726,73 € je ha
 10. Gemüse, im Folienhaus
-gezogen .............. 7 000 S je Hektar
+gezogen ................. 508,71 € je ha
 11. Frischmarktgemüse
-intensiv (mit
-mindestens zwei Ernten
-pro Jahr und Fläche) . 1 300 S je Hektar
+intensiv (mit mindestens
+zwei Ernten pro Jahr und
+Fläche) ................. 94,47 € je ha
 12. Frischmarktgemüse
-extensiv (eine Ernte
-pro Jahr und Fläche) . 650 S je Hektar
-13. Einlegegurken ........ 500 S je Hektar
+extensiv (eine Ernte pro
+Jahr und Fläche) ........ 47,24 € je ha
+13. Einlegegurken ........... 36,34 € je ha
 14. sonstiges
-Verarbeitungsgemüse .. 200 S je Hektar
-15. Intensivobstanbau .... 1 000 S je Hektar
-16. Kartoffeln ........... 400 S je Hektar
-17. Gartenbauerzeugnisse . 3 S je Flächeneinheit
-(3) Der Beitrag beträgt für
-Wein ....................... 750 S je Hektar Weingartenfläche
-sowie
-0,15 S je Liter Wein.
+Verarbeitungsgemüse ..... 14,53 € je ha
+15. Intensivobstbau ......... 72,67 € je ha
+16. Kartoffeln .............. 29,07 € je ha
+17. Gartenbauerzeugnisse .... 2,18 € je zehn Flächeneinheiten
+(3) Der Beitrag beträgt für Wein 54,50 € je ha Weingartenfläche sowie 1,09 € je 100 l Wein.
 
 ## § 21e
 <!-- {"label":"§ 21e","id":"NOR12092171","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
@@ -371,9 +372,9 @@ Werden die unter den lit. a und b genannten Pflanzen miteinander im zeitlichen W
 (2) Der Verwaltungsrat kann festlegen, in welchem Ausmaß in den Fällen des Abs. 1 Z 1, 2, 3 und 4 der zu entrichtende Beitrag auf den jeweiligen Erzeuger überwälzt werden kann.
 
 ## § 21f
-<!-- {"label":"§ 21f","id":"NOR12092172","since":"1999-08-18","amended_by":"BGBl. I Nr. 154/1999"} -->
+<!-- {"label":"§ 21f","id":"NOR40022998","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-Entstehung der Beitragsschuld
+**Entstehung der Beitragsschuld**
 § 21f. (1) Die Beitragsschuld entsteht
 - 1. in den Fällen des § 21c Abs. 1 Z 1 im Zeitpunkt der Übernahme der Waren durch den Beitragsschuldner,
 - 2. in den Fällen des § 21c Abs. 1 Z 2 im Zeitpunkt der Vermahlung des Getreides,
@@ -385,7 +386,7 @@ Entstehung der Beitragsschuld
   - c) in den Fällen des § 21c Abs. 1 Z 8 jeweils am 1. Jänner für die im vorangegangenen Kalenderjahr bewirtschafteten Weingartenflächen,
 - 6. in den Fällen des § 21c Abs. 1 Z 9 jeweils am 1. Jänner, 1. April, 1. Juli, 1. Oktober, erstmals aber am 1. April 1995 für die in den vorangegangenen drei Monaten erstmals in Verkehr gebrachten Mengen an Wein in Behältnissen mit einem Inhalt bis zu 50 Liter sowie erstmals am 1. Jänner 2000 für die in den vorangegangenen drei Monaten außerhalb des Bundesgebietes verbrachten Mengen an Wein in Behältnissen mit einem Inhalt über 50 Liter.
 (2) Der Beitrag ist spätestens am letzten Tag des der Entstehung folgenden Kalendermonats an die AMA zu entrichten.
-(3) Wenn der Beitragsschuldner der AMA glaubhaft macht, daß in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 zu entrichtende Beitrag geringer als 5 000 S ist, kann die AMA eine Entrichtung für jeweils drei Kalendermonate genehmigen oder verfügen. Die abweichende Entrichtungsform ist zu widerrufen, wenn die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 5 000 S beträgt oder wenn die Einbringlichkeit gefährdet erscheint.
+(3) Wenn der Beitragsschuldner der AMA glaubhaft macht, daß in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 zu entrichtende Beitrag geringer als 363 € ist, kann die AMA eine Entrichtung für jeweils drei Kalendermonate genehmigen oder verfügen. Die abweichende Entrichtungsform ist zu widerrufen, wenn die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 363 € beträgt oder wenn die Einbringlichkeit gefährdet erscheint.
 
 ## § 21g
 <!-- {"label":"§ 21g","id":"NOR40022999","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
@@ -442,10 +443,10 @@ Beitragserklärung
 (2) In den Fällen des § 21c Abs. 1 Z 8 und 9 wird - unbeschadet der Kontrolle durch Organe der AMA oder von ihr beauftragte Sachverständige - auch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (Bundeskellereiinspektion) ermächtigt, Kontrollen gemäß Abs. 1 durchzuführen.
 
 ## § 21l
-<!-- {"label":"§ 21l","id":"NOR12083549","since":"1994-11-01","amended_by":"BGBl. Nr. 664/1994"} -->
+<!-- {"label":"§ 21l","id":"NOR40023002","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 Strafbestimmung
-§ 21l. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, ist wegen Verwaltungsübertretung von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 S zu bestrafen, wer
+§ 21l. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, ist wegen Verwaltungsübertretung von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 630 € zu bestrafen, wer
 - 1. seinen Verpflichtungen gemäß § 21g Abs. 1 oder § 21h Abs. 1 nicht nachkommt oder
 - 2. eine Prüfung, Besichtigung oder Einsichtnahme in geschäftliche Unterlagen nicht duldet oder sonst einer Verpflichtung gemäß § 21k nicht nachkommt oder
 - 3. durch unrichtige oder unvollständige Angaben bewirkt, daß der Beitrag ganz oder teilweise nicht entrichtet wird.
@@ -686,10 +687,11 @@ Datenverkehr
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR12087842","since":"1996-07-01","amended_by":"BGBl. Nr. 420/1996"} -->
+<!-- {"label":"§ 42a","id":"NOR40023016","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-Strafbestimmungen
-§ 42a. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung, wer entgegen einer Vorschrift in Verordnungen auf Grund des § 12 Z 12 einer Meldungs-, Aufzeichnungs- oder Aufbewahrungspflicht zuwiderhandelt. Die Verwaltungsübertretung ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 S zu bestrafen.
+**Strafbestimmungen**
+§ 42a. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung, wer entgegen einer Vorschrift in Verordnungen auf Grund des § 12 Z 12 einer Meldungs-, Aufzeichnungs- oder Aufbewahrungspflicht zuwiderhandelt. Die Verwaltungsübertretung ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 630 €
+zu bestrafen.
 (2) Der Versuch ist strafbar. Für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieser Bestimmung anhängigen Strafverfahren zu verständigen.
 
