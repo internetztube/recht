@@ -1782,6 +1782,12 @@ Mündliche Streitverhandlung.
 (1) Ob thatsächliche Behauptungen einer Partei mangels eines ausdrücklichen Geständnisses des Gegners als zugestanden anzusehen seien, hat das Gericht unter sorgfältiger Berücksichtigung des gesammten Inhaltes des gegnerischen Vorbringens zu beurtheilen.
 (2) In gleicher Weise hat das Gericht insbesondere auch zu beurtheilen, ob die Erklärung mit Nichtwissen oder Nichterinnern als eine die Annahme eines Zugeständnisses ausschließende oder aber ein Zugeständnis in sich schließende Erklärung anzusehen sei.
 
+## § 268
+<!-- {"label":"§ 268","id":"NOR12020403","since":"1990-11-16"} -->
+
+§. 268.
+(Anm.: Aufgehoben durch VfGH, BGBl. Nr. 706/1990)
+
 ## § 269
 <!-- {"label":"§ 269","id":"NOR12020404","since":"1898-01-01"} -->
 
