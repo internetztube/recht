@@ -21,7 +21,7 @@ Definitionen
 (3) Als Träger der Kalibrierstelle im Sinne dieser Verordnung gilt jene physische oder juristische Person oder Personengesellschaft des Handelsrechtes, die den Antrag auf Akkreditierung der Kalibrierstelle stellt und diese durch Bescheid erhält (Antragsteller).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12154735","since":"1994-01-19"} -->
+<!-- {"label":"§ 2","id":"NOR12155626","since":"1994-10-08","amended_by":"BGBl. Nr. 809/1994"} -->
 
 Akkreditierungsvoraussetzungen
 § 2. (1) Die staatliche Anerkennung als Kalibrierstelle erfolgt, wenn zusätzlich zu den Anforderungen der §§ 20 und 21 Akkreditierungsgesetz (AkkG), BGBl. Nr. 468/1992, die Anforderungen der Abs. 2 bis 6 erfüllt sind.
@@ -44,10 +44,11 @@ Akkreditierungsvoraussetzungen
 - 2. die erforderliche Sachkunde nicht nachgewiesen ist.
 (8) Den Nachweis der erforderlichen Sachkunde als Leiter oder Stellvertreter der Kalibrierstelle hat erbracht, wer mindestens zwei Jahre lang eine vergleichbare Tätigkeit ausgeführt hat und
 - 1. entweder über eine einschlägige Hochschul- oder Universitätsausbildung verfügt oder
-- 2. das Reifeprüfungszeugnis einer einschlägigen Fachrichtung einer Höheren technischen Lehranstalt besitzt.
+- 2. das Reifeprüfungszeugnis einer einschlägigen Fachrichtung einer Höheren technischen Lehranstalt oder eine gleichwertige einschlägige Ausbildung besitzt.
+(9) Den Nachweis der erforderlichen Ausbildung als stellvertretender Leiter der Beglaubigungsstelle hat auch erbracht, wer die Meisterprüfung oder eine gleichwertige einschlägige Ausbildung auf dem beantragten Meßgerätegebiet besitzt und mindestens fünf Jahre lang eine vergleichbare Tätigkeit ausgeführt hat.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12154736","since":"1994-01-19"} -->
+<!-- {"label":"§ 3","id":"NOR12155627","since":"1994-10-08","amended_by":"BGBl. Nr. 809/1994"} -->
 
 Pflichten von staatlich akkreditierten Kalibrierstellen
 § 3. (1) Kalibrierstellen haben auf den kalibrierten Gegenständen das der Kalibrierstelle zugeordnete Kalibrierzeichen anzubringen und entsprechende Kalibrierscheine (§ 5) auszustellen.
@@ -59,7 +60,7 @@ Pflichten von staatlich akkreditierten Kalibrierstellen
 - 4. Kalibrierdatum und -zeitraum;
 - 5. Datum der Ausfertigung des Kalibrierscheines und der Rücksendung des Gegenstandes;
 - 6. Kalibriernummer (laufende Nummer und Monat, Jahr vierstellig);
-(4) Die Normale und Normalmeßeinrichtungen der Kalibrierstellen sind mindestens jährlich überprüfen zu lassen. Bei Bedarf sind unter Berücksichtigung der Eigenart der Normale und Normalmeßeinrichtungen weitere Überprüfungen und Kontrollmessungen in kürzeren Abständen durchzuführen, um festzustellen, ob die festgelegten Meßunsicherheiten eingehalten werden. Der Träger der Kalibrierstelle hat für diese Untersuchungen Hilfskräfte und Einrichtungen zur Verfügung zu stellen. Wo keine Möglichkeit der Rückführung auf nationale oder internationale Meßnormale besteht oder diese aus wirtschaftlichen Gründen nicht tragbar ist, muß an nationalen oder internationalen Ringversuchen unter Aufsicht des Bundesministeriums für wirtschaftliche Angelegenheiten auf eigene Kosten teilgenommen werden.
+(4) Die Normale und Normalmeßeinrichtungen der Kalibrierstellen sind vor der erstmaligen Verwendung, nach Reparaturen und dann mindestens in den im Akkreditierungsbescheid festgelegten Abständen überprüfen zu lassen. Bei Bedarf sind unter Berücksichtigung der Eigenart der Normale und Normalmeßeinrichtungen weitere Überprüfungen und Kontrollmessungen in kürzeren Abständen durchzuführen, um festzustellen, ob die festgelegten Meßunsicherheiten eingehalten werden. Der Träger der Kalibrierstelle hat für diese Untersuchungen Hilfskräfte und Einrichtungen zur Verfügung zu stellen. Wo keine Möglichkeit der Rückführung auf nationale oder internationale Meßnormale besteht oder diese aus wirtschaftlichen Gründen nicht tragbar ist, muß an nationalen oder internationalen Ringversuchen unter Aufsicht des Bundesministeriums für wirtschaftliche Angelegenheiten auf eigene Kosten teilgenommen werden.
 (5) Wenn die im Akkreditierungsbescheid festgelegten Auflagen nicht eingehalten werden können, dürfen Kalibrierungen in den davon betroffenen Meßgrößen so lange nicht durchgeführt werden, bis der ordnungsgemäße Betrieb wieder möglich ist.
 
 ## § 4
