@@ -188,14 +188,14 @@ Bei Veräußerungen ist darüber hinaus § 47 des 1. Staatsvertragsdurchführung
 § 22. Die „Burghauptmannschaft Österreich“ ist eine nachgeordnete Dienststelle des Bundesministers für Wirtschaft und Arbeit im Sinne des § 2 der Dienstrechtsverfahrensverordnung, BGBl. Nr. 162/1981. Sie ist Dienstbehörde erster Instanz, gegen deren Entscheidungen der Rechtszug an den Bundesminister für Wirtschaft und Arbeit offen steht. Der Umfang ihrer Befugnisse richtet sich nach § 1 der Dienstrechtsverfahrensverordnung, BGBl. Nr. 162/1981, in der jeweils geltenden Fassung. Der Burghauptmannschaft Österreich obliegt spätestens ab 1. Jänner 2001 die Verwaltung und bautechnische Betreuung aller bundeseigenen Liegenschaften – insbesondere der historischen Objekte gemäß Anlage B (§ 1 Abs. 2) – die in die Zuständigkeit des Bundesministers für Wirtschaft und Arbeit fallen, soweit nicht Sonderregelungen getroffen wurden bzw. werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40044022","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 23","id":"NOR40054173","since":"2004-07-27","amended_by":"BGBl. I Nr. 86/2004"} -->
 
 **Bundesminister für Wirtschaft und Arbeit**
 § 23. (1) Die strategischen ministeriellen Kompetenzen des Bundesministers für Wirtschaft und Arbeit für die Bau- und Liegenschaftsverwaltung, die im Abschnitt L Z 21 des Teiles 2 der Anlage zu § 2 Bundesministeriengesetz 1986 idF BGBl. I Nr. 16/2000 beispielhaft aufgezählt sind, bleiben auch nach der Neuorganisation und den Eigentumsübertragungen aufrecht. Zu diesen Aufgaben zählen weiters insbesondere
 - 1. die Errichtung und Wartung einer raumgenauen, bundesweiten, ressortübergreifenden Immobiliendatenbank zum Zweck der Erstellung eines jährlichen Bedarfsplanes für die Raumnutzungen auf Grundlage der Planungen der jeweiligen Nutzerressorts, wobei von der Bundesimmobiliengesellschaft mbH und den raumnutzenden Organisationen die erforderlichen Daten zur Verfügung zu stellen sind, und die Kompatibilität zu bestehenden und künftig Bezug habenden Datenbanken (Facility Management-Programme) von den jeweiligen Nutzerressorts zu gewährleisten ist;
 - 2. die Koordination des gesamten Raummanagements des Bundes im In- und Ausland, einschließlich in Bestand genommener Objekte und solcher, die ansonsten in die Verwaltung eines anderen Ressorts fallen, weshalb die haushaltsleitenden Organe dem Bundesminister für Wirtschaft und Arbeit, der hiezu binnen angemessener Frist zwischen zwei und sechs Monaten Stellung nimmt, vor beabsichtigten Neubauvorhaben über 500 m2, unabhängig davon, bei welchem Bauträger diese bestellt und in welcher Form die Errichtungskosten finanziert werden, sowie bei Neuanmietungen im Ausmaß einer Nutzfläche von mehr als 500 m2 und einer Mietdauer von mehr als drei Jahren, ihre Raum- und Funktionsprogramme zu übermitteln, und vor beabsichtigter gänzlicher oder teilweiser Rückgabe von Bestandsobjekten Mitteilung zu machen haben;
 - 3. die Darstellung der Kennzahlen der Raumkosten verknüpft mit den Personaldaten für jede raumnutzende Organisation und deren jährliche Bekanntgabe an Nationalrat, Rechnungshof und Bundesregierung;
-- 4. die Überwachung des Controlling-Instrumentariums der Bundesimmobiliengesellschaft mbH, insbesondere durch nachträgliche Revision sowie stichprobenartige Ermittlungen;
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 86/2004)
 - 5. die Wahrnehmung der Eigentümerrechte und der Bauherren- und Betreuungsaufgaben hinsichtlich der nicht übertragenen Liegenschaften (§ 22 letzter Satz) sowie
 - 6. die Koordination der Initiative Kunst und Bau.
 (2) Daten, deren Geheimhaltung aus Gründen der umfassenden Landesverteidigung geboten ist, werden nicht in die bundesweite Immobiliendatenbank aufgenommen und nicht dem Bundesministerium für Wirtschaft und Arbeit übermittelt. Hinsichtlich sicherheitsbehördlicher Liegenschaften gilt die Einschränkung, dass die Zuordnung von Belegungsdaten zu Raumdaten nur in generalisierender Form zu erfolgen hat, soweit sicherheitsbehördliche Geheimhaltungsinteressen dies erfordern.
@@ -393,7 +393,7 @@ betraut.
 § 48. Die §§ 4 Abs. 4, 16, 17, 19 Abs. 1 und 22 samt Anlagen in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit Ablauf des 31. Dezember 2002 in Kraft.
 
 ## Anl. 1/1
-<!-- {"label":"Anl. 1/1","id":"NOR40044026","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Anl. 1/1","id":"NOR40054174","since":"2004-07-27","amended_by":"BGBl. I Nr. 86/2004"} -->
 
 **ANLAGE A zu Art. 1**
 **IMMOBILIENVERMÖGEN DES BUNDES, DAS IN DAS EIGENTUM DER**
@@ -804,7 +804,6 @@ N 06001 Angern 524 630.494
 N 06006 Gänserndorf 1613 630.017
 N 06006 Gänserndorf 1740 630.036
 N 06031 Deutsch Wagram 1295 637.271
-N 06033 Stallingerfeld 154 630.439
 N 06106 Dürnkrut 283 630.175
 N 06112 Hohenau 2660 630.132
 N 06207 Großenzersdorf 1 630.248
@@ -880,7 +879,6 @@ N 12114 Krems 4482 637.555
 N 12132 Stein 244 630.303
 N 12162 Mautern 110 637.758
 N 12162 Mautern 477 637.751 1
-N 12162 Mautern 1358 630.042
 N 12211 Hadersdorf am Kamp 1004 631.007
 N 13024 Laa an der Thaya 7 630.148
 N 13024 Laa an der Thaya 3155 630.203
@@ -910,7 +908,6 @@ N 15028 Mistelbach 3523 630.095
 N 15028 Mistelbach 3716 630.930
 N 15028 Mistelbach 3889 630.302
 N 15028 Mistelbach 4135 630.508
-N 15028 Mistelbach 4435 630.027
 N 15105 Bernhardsthal 2073 630.144
 N 15106 Drasenhofen 1596 630.018
 N 15106 Drasenhofen 2129 630.985
@@ -981,6 +978,7 @@ N 19580 Spratzern 1211 637.971 1
 N 19580 Spratzern 1463 630.347 BS
 N 19580 Spratzern 1567 630.347 BS
 N 19580 Spratzern 1613 630.421
+N 19580 Spratzern 1715 637.971
 N 19621 Wilhelmsburg 1031 630.010 WE 1869/45393
 N 19628 Wolfenberg 11 630.510
 N 19702 Altlengbach 1521 630.187
@@ -1749,7 +1747,6 @@ St 65225 Stadl 629 667.880
 St 65404 Obdach 182 660.180
 St 65605 Oberzeiring 68 660.038
 St 66002 Arnfels 161 660.368
-St 66008 Glanz 36 660.858 S
 St 66012 Großwalz 98 660.107
 St 66014 Hardegg 26 660.369 S
 St 66019 Langegg 59 660.383
@@ -1858,7 +1855,6 @@ T 81111 Hötting 1569 670.023 WE 146/3030
 T 81111 Hötting 1934 670.087
 T 81111 Hötting 2667 670.225
 T 81111 Hötting 3616 670.032
-T 81111 Hötting 3984 670.088
 T 81111 Hötting 4038 677.060
 T 81111 Hötting 4526 670.041 BS
 T 81112 Igls 421 670.366
@@ -2400,8 +2396,6 @@ W 01669 Kaisermühlen 190 690.219
 W 01669 Kaisermühlen 191 690.219
 W 01669 Kaisermühlen 198 690.219
 W 01801 Atzgersdorf 540 690.177
-W 01802 Erlaa 151 690.924
-W 01803 Inzersdorf 3781 690.924
 W 01805 Liesing 724 690.433
 W 01806 Mauer 878 690.242
 W 01806 Mauer 881 690.242
@@ -2467,10 +2461,10 @@ SF Superädifikat eines Dritten auf be. Liegenschaft
 WE Wohnungseigentum
 
 ## Anl. 1/2
-<!-- {"label":"Anl. 1/2","id":"NOR40044044","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Anl. 1/2","id":"NOR40054175","since":"2004-07-27","amended_by":"BGBl. I Nr. 86/2004"} -->
 
-Anlage A.1.2
-(Anm.: Anlage nicht darstellbar)
+**Anlage A.1.2**
+(Anm.: Anlage ist als PDF dokumentiert.)
 
 ## Anl. 1/3
 <!-- {"label":"Anl. 1/3","id":"NOR40014567","since":"2000-12-30"} -->
@@ -2755,12 +2749,12 @@ Anmerkung
 1 nur Teilfläche an der FG-Recht der BIG bestand
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40044045","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Anl. 2","id":"NOR40054176","since":"2004-07-27","amended_by":"BGBl. I Nr. 86/2004"} -->
 
 **ANLAGE B zu Art. 1**
 **HISTORISCHE OBJEKTE**
 **Anlage B**
-(Anm.: Anlage B und Änderung BGBl. I Nr. 71/2003 als PDF dokumentiert)
+(Anm.: Anlage B und Änderungen BGBl. I Nr. 71/2003 und BGBl. I Nr. 86/2004 als PDF dokumentiert)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40044046","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
