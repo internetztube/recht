@@ -3177,7 +3177,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 <!-- {"label":"§ 227","id":"NOR40022492","since":"2002-01-01","amended_by":"BGBl. I Nr. 100/2001"} -->
 
 **Genehmigungspflicht**
-§ 227. Die Satzung und jede ihrer Änderungen bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales und sind binnen vier Monaten nach der Genehmigung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren. Nach jeder fünften Änderung der Satzung, frühestens am Beginn der Amtsdauer (§ 202), ist diese unverzüglich neu zu beschließen.
+§ 227. Die Satzung und jede ihrer Änderungen bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales und sind unverzüglich nach der Genehmigung im Internet zu verlautbaren. Nach jeder fünften Änderung der Satzung, frühestens am Beginn der Amtsdauer (§ 202), ist diese unverzüglich neu zu beschließen.
 
 ## § 227a
 <!-- {"label":"§ 227a","id":"NOR40022493","since":"2002-01-01","amended_by":"BGBl. I Nr. 100/2001"} -->
@@ -3185,7 +3185,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 **Geschäftsordnungen der Verwaltungskörper**
 § 227a. (1) Die einzelnen Verwaltungskörper des Versicherungsträgers haben zur Regelung der Vorgangsweise bei der Wahrnehmung der ihnen obliegenden Geschäfte für ihre jeweiligen Zuständigkeitsbereiche Geschäftsordnungen zu beschließen, die insbesondere nähere Bestimmungen über die ordnungsgemäße Einberufung und Abwicklung der Sitzungen (Verhandlungsleitung, Berichterstattung, Antragsrechte, Protokollführung usw.) zu enthalten haben.
 (2) Die Geschäftsordnungen der Verwaltungskörper und jede ihrer Änderungen sind innerhalb von vier Wochen nach der Beschlußfassung dem Bundesminister für Arbeit und Soziales als Aufsichtsbehörde gesondert zur Kenntnis zu bringen.
-(3) Die Geschäftsordnung des Vorstandes hat einen Anhang zu enthalten, in dem Zeitpunkt und Wortlaut der Beschlüsse dieses Verwaltungskörpers anzuführen sind, mit denen dieser einzelne seiner Obliegenheiten Ausschüssen oder dem Obmann oder die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers übertragen hat. Dieser Anhang ist in seiner jeweils gültigen Form unverzüglich allen Versicherungsvertretern und dem Vorsitzenden des Beirates des Versicherungsträgers sowie dem Bundesminister für Arbeit und Soziales als Aufsichtsbehörde zur Kenntnis zu bringen und außerdem in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
+(3) Die Geschäftsordnung des Vorstandes hat einen Anhang zu enthalten, in dem Zeitpunkt und Wortlaut der Beschlüsse dieses Verwaltungskörpers anzuführen sind, mit denen dieser einzelne seiner Obliegenheiten Ausschüssen oder dem Obmann oder die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers übertragen hat. Dieser Anhang ist in seiner jeweils gültigen Form unverzüglich allen Versicherungsvertretern und dem Vorsitzenden des Beirates des Versicherungsträgers sowie dem Bundesminister für Arbeit und Soziales als Aufsichtsbehörde zur Kenntnis zu bringen und außerdem im Internet zu verlautbaren.
 
 ## § 228
 <!-- {"label":"§ 228","id":"NOR12098733","since":"1979-01-01"} -->
