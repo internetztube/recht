@@ -234,6 +234,44 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 **Persönliche Abgabenfreiheit**
 § 43. Der Versicherungsträger genießt die persönliche Gebührenfreiheit von den Stempel- und Rechtsgebühren. Inwieweit er körperschaftsteuerpflichtig ist, wird durch das Körperschaftsteuergesetz 1988, BGBl. Nr. 401 bestimmt.
 
+## § 45
+<!-- {"label":"§ 45","id":"NOR40006063","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+
+**ABSCHNITT VII**
+**Pensionsanpassung**
+**Aufwertungszahl, Aufwertungsfaktoren, Beitragsbelastungsfaktor, Anpassungsrichtwert, Anpassungsfaktor**
+§ 45. Die nach den Vorschriften des Abschnittes VIa des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes ermittelte und kundgemachte Aufwertungszahl, die Aufwertungsfaktoren, der Beitragsbelastungsfaktor und der Anpassungsrichtwert gelten auch für die Pensionsversicherung nach diesem Bundesgesetz; der Bundesminister für Arbeit und Soziales hat den für den Bereich des Allgemeinen Sozialversicherungsgesetzes durch Verordnung festgesetzten Anpassungsfaktor auch für den Bereich dieses Bundesgesetzes für verbindlich zu erklären.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40006064","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+
+**Anpassung der Pensionen aus der Pensionsversicherung**
+§ 46. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
+- a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 104 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
+- b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 104 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
+mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt.
+(2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage und vor Anwendung von Ruhensbestimmungen. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
+(3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage nach den hiefür geltenden Vorschriften.
+(4) An die Stelle des Betrages der Bemessungsgrundlage aus einem früheren Versicherungsfall tritt der Betrag, der sich aus der Vervielfachung dieser Bemessungsgrundlage mit dem Anpassungsfaktor ergibt, der auf die entzogene (erloschene) Pension im Falle ihrer Weitergewährung anzuwenden gewesen wäre. Sind in zeitlicher Folge mehrere Anpassungsfaktoren anzuwenden, ist die Vervielfachung in der Weise vorzunehmen, daß ihr jeweils der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist. Als Anpassungsfaktor für das Jahr 1990 ist das Produkt der Faktoren 1,030 und 1,010 heranzuziehen.
+(5) Abs. 4 gilt entsprechend bei der Anwendung des § 139.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR40006065","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+
+**Anpassung fester Beträge**
+§ 47. Sind nach den Bestimmungen dieses Bundesgesetzes feste Beträge mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor zu vervielfachen, ist diese Vervielfachung mit Wirksamkeit ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor der am 31. Dezember des vorangegangenen Jahres in Geltung gestandene Betrag zugrunde zu legen ist. Die vervielfachten Beträge sind auf volle Schilling zu runden. Die sich hienach ergebenden Beträge sind kundzumachen.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR40006066","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+
+**Anpassung der Leistung von Amts wegen**
+§ 48. Die Anpassung der Leistungen gemäß § 46 ist von Amts wegen vorzunehmen.
+
+## § 49a
+<!-- {"label":"§ 49a","id":"NOR40006068","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+
+§ 49a. Die Aufwertungszahl (§ 45) beträgt für das Kalenderjahr 1992 1,055.
+
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40006071","since":"1979-01-01"} -->
 
@@ -406,20 +444,6 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
 § 108b. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 108a bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
-## § 113a
-<!-- {"label":"§ 113a","id":"NOR40006152","since":"1990-07-01"} -->
-
-§ 113a. (1) Kommen für den Versicherten gemäß § 120 Abs. 1 die Leistungen aus der Pensionsversicherung nach diesem Bundesgesetz in Betracht, so tritt für männliche Versicherte, die nach Vollendung des 50. Lebensjahres und für weibliche Versicherte, die nach Vollendung des 45. Lebensjahres aus einem Dienstverhältnis ausscheiden und ein anderes Dienstverhältnis erstmalig mit einer geringeren Entlohnung aufnehmen (Abs. 3), wenn es für sie günstiger ist, die nach Abs. 4 ermittelte Bemessungsgrundlage an die Stelle der Bemessungsgrundlage nach § 113.
-(2) Abs. 1 gilt entsprechend, wenn nach dem Ausscheiden aus einem Dienstverhältnis eine selbständige Erwerbstätigkeit, die die Pflichtversicherung nach diesem Bundesgesetz bzw. nach dem Allgemeinen Sozialversicherungsgesetz bzw. nach dem Gewerblichen Sozialversicherungsgesetz begründet, mit geringeren Einkünften aufgenommen worden ist, sofern diese selbständige Erwerbstätigkeit nicht schon während des Bestandes des Dienstverhältnisses ausgeübt worden ist.
-(3) Die Aufnahme eines Dienstverhältnisses mit geringerer Entlohnung bzw. die Aufnahme einer selbständigen Erwerbstätigkeit mit geringeren Einkünften ist dann anzunehmen, wenn die durchschnittlichen monatlichen Beitragsgrundlagen von Beitragsmonaten der Pflichtversicherung des Jahres, das auf das Jahr der Aufnahme des neuen Dienstverhältnisses bzw. der selbständigen Erwerbstätigkeit folgt, kleiner sind als die durchschnittlichen monatlichen Beitragsgrundlagen von Beitragsmonaten der Pflichtversicherung des Jahres, das vor dem Jahr des Ausscheidens aus dem Dienstverhältnis liegt. Die Bestimmungen der §§ 118 Abs. 5 und 118a dieses Bundesgesetzes, 242 Abs. 4 und 5 des Allgemeinen Sozialversicherungsgesetzes und 127 Abs. 4 des Gewerblichen Sozialversicherungsgesetzes sind entsprechend anzuwenden.
-(4) Die Bemessungsgrundlage ist unter entsprechender Anwendung des § 113 mit der Maßgabe zu ermitteln, daß als Bemessungszeitpunkt der 1. Jänner des Jahres herangezogen wird, in dem der Versicherte aus dem Dienstverhältnis im Sinne des Abs. 1 ausgeschieden ist.
-
-## § 115
-<!-- {"label":"§ 115","id":"NOR40006154","since":"1985-01-01"} -->
-
-**Bemessungsgrundlage für die erhöhte Alterspension**
-§ 115. Hat der Versicherte einen Anspruch auf die erhöhte Alterspension gemäß § 134 erworben, so gebühren, wenn es für ihn günstiger ist, die auf die Zeit bis zum Beginn des Pensionsaufschubes entfallenden Steigerungsbeträge von der Bemessungsgrundlage, die sich bei Beginn des Pensionsaufschubes nach den am Stichtag der erhöhten Alterspension in Geltung gestandenen Rechtsvorschriften ergeben hätte.
-
 ## § 124a
 <!-- {"label":"§ 124a","id":"NOR40006171","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
 
@@ -437,6 +461,58 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 
 **Waisenpension**
 § 129. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 119 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird eine Waisenpension nur auf besonderen Antrag gewährt.
+
+## § 132
+<!-- {"label":"§ 132","id":"NOR40006180","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+
+**Besonderer Steigerungsbetrag für Beiträge zur Höherversicherung**
+§ 132. (1) Für Beiträge zur Höherversicherung, die für Versicherungszeiten geleistet wurden oder gemäß den §§ 118b und 133 als geleistet gelten, ist ein besonderer Steigerungsbetrag zur Alters(Erwerbsunfähigkeits)pension zu gewähren.
+(Anm.: Abs. 2 und 3 aufgehoben durch BGBl. Nr. 337/1993)
+(4) Für die Bemessung des besonderen Steigerungsbetrages gemäß Abs. 1 sind Beiträge zur Höherversicherung, die für vor dem 1. Jänner 1986 gelegene Versicherungszeiten geleistet wurden oder als geleistet gelten, mit den ihrer zeitlichen Lagerung entsprechenden Aufwertungsfaktoren (§ 45) aufzuwerten. Der besondere Steigerungsbetrag beträgt für Beiträge zur Höherversicherung für Versicherungszeiten aus der Zeit vor dem 1. Jänner 1986 monatlich 1 vH der Beiträge zur Höherversicherung.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 337/1993)
+(6) Für die Bemessung des besonderen Steigerungsbetrages sind Beiträge zur Höherversicherung, die für nach dem 31. Dezember 1985 gelegene Versicherungszeiten geleistet wurden oder als geleistet gelten, mit dem ihrer zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 45) aufzuwerten und mit einem Faktor zu vervielfachen. Dieser Faktor ist durch Verordnung des Bundesministers für soziale Verwaltung nach versicherungsmathematischen Grundsätzen festzusetzen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
+(7) Der monatlich gebührende besondere Steigerungsbetrag für nach dem 31. Dezember 1985 gelegene Versicherungszeiten ist die Summe der nach Maßgabe des Abs. 6 berechneten Beträge für die jeweiligen Kalenderjahre, in denen Beiträge zur Höherversicherung geleistet wurden oder als geleistet gelten.
+
+## § 134a
+<!-- {"label":"§ 134a","id":"NOR40006183","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+
+**Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
+§ 134a. (1) Anspruch auf die erhöhte Alterspenion hat der (die) Versicherte, der (die) die Alterspension gemäß § 121 Abs. 1 erst nach Erreichung des Anfallsalters in Anspruch nimmt, wenn er (sie) die Wartezeit (§ 111) nach den am Stichtag der erhöhten Alterspension in Geltung gestandenen Rechtsvorschriften erfüllt hat und vor diesem Zeitpunkt nicht bereits ein bescheidmäßig zuerkannter Anspruch auf Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen des Versicherungsfalles des Todes besteht bzw. bestanden hat. Die Erhöhung beträgt für je weitere zwölf Versicherungsmonate des Pensionsaufschubes
+vom 61. bis zum 65. Lebensjahr 2 v. H.,
+vom 66. bis zum 70. Lebensjahr 3 v. H.,
+vom 71. Lebensjahr an 5 v. H.
+der Alterspension gemäß § 121 Abs. 1, die nach den am Stichtag der erhöhten Alterspension in Geltung gestandenen Rechtsvorschriften mit Beginn des Pensionsaufschubes gebührt hätte.
+(2) Für die Berechnung der Alterspension gemäß § 130 sind auch die nach der Erreichung des Anfallsalters erworbenen Versicherungszeiten heranzuziehen.
+
+## § 138
+<!-- {"label":"§ 138","id":"NOR40006188","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+
+**Waisenpension, Ausmaß**
+§ 138. Die Waisenpension beträgt für jedes einfach verwaiste Kind 40 vH, für jedes doppelt verwaiste Kind 60 vH einer nach dem verstorbenen Elternteil mit dem Hundertsatz 60 ermittelten Witwen(Witwer)pension nach § 136 Abs. 1.
+
+## § 139a
+<!-- {"label":"§ 139a","id":"NOR40006190","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+
+**Abfindung**
+§ 139a. (1) Anspruch auf Abfindung haben im Falle des Todes des (der) Versicherten
+- 1. sofern Hinterbliebenenpensionen nur mangels Erfüllung der Wartezeit (§ 111) nicht gebühren, jedoch mindestens ein Beitragsmonat vorliegt, die Witwe (der Witwer) und zu gleichen Teilen die Kinder (§ 119);
+- 2. wenn die Wartezeit für den Anspruch auf Hinterbliebenenpensionen erfüllt ist, aber anspruchsberechtigte Hinterbliebene nicht vorhanden sind, der Reihe nach die Kinder, die Mutter, der Vater, die Geschwister des oder der Versicherten, wenn sie mit dem (der) Versicherten zur Zeit seines (ihres) Todes ständig in Hausgemeinschaft gelebt haben, unversorgt sind und überwiegend von ihm (ihr) erhalten worden sind. Eine vorübergehende Unterbrechung der Hausgemeinschaft oder deren Unterbrechung wegen schulmäßiger (beruflicher) Ausbildung oder wegen Heilbehandlung bleibt außer Betracht. Kindern und Geschwistern gebührt die Abfindung zu gleichen Teilen.
+(2) Die Abfindung beträgt im Falle des Abs. 1 Z 1 das Sechsfache der Bemessungsgrundlage (§ 113), wenn aber weniger als sechs Versicherungsmonate vorliegen, die Summe der monatlichen Beitragsgrundlagen (§ 118 Abs. 1) in diesen Versicherungsmonaten. Im Falle des Abs. 1 Z 2 beträgt die Abfindung das Dreifache der Bemessungsgrundlage (§ 113).
+(3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 137 Abs. 2 wieder auflebt.
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR40006193","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+
+**Unterhaltsansprüche und Nettoeinkommen**
+§ 142. (1) Bei Anwendung des § 140 sind Unterhaltsansprüche des Pensionsberechtigten gegen
+- a) den Ehegatten (die Ehegattin), sofern er (sie) mit dem Pensionsberechtigten nicht im gemeinsamen Haushalt lebt,
+- b) den geschiedenen Ehegatten (die geschiedene Ehegattin),
+- c) die Eltern, sofern sie mit dem Pensionsberechtigten im gemeinsamen Haushalt leben,
+gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, dadurch zu berücksichtigen, daß dem Nettoeinkommen des Pensionsberechtigten in den Fällen der lit. a 25 vH und in den Fällen der lit. b und c 12,5 vH des monatlichen Nettoeinkommens der dort genannten Personen zuzurechnen sind. Der so festgestellte Betrag vermindert sich jedoch in dem Ausmaß, in dem das dem Verpflichteten verbleibende Nettoeinkommen den Richtsatz gemäß § 141 Abs. 1 lit. b unterschreitet.
+(2) Ist eine der im Abs. 1 angeführten Personen auch gegenüber anderen Angehörigen als dem Pensionsberechtigten unterhaltspflichtig, so ist der gemäß Abs. 1 in Betracht kommende Hundertsatz des monatlichen Nettoeinkommens für jeden dieser Unterhaltsberechtigten um 2 v. H. zu vermindern.
+(3) Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen in den Fällen des Abs. 1 lit. a und b nicht nachgewiesen wird, ist anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH der Höchstbeitragsgrundlage gemäß § 48 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes beträgt. Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
+(4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) (§ 140 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe der Höchstbeitragsgrundlage gemäß § 48 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes anzunehmen.
+(5) Eine Anrechnung nach Abs. 1 erfolgt nicht, wenn die Ehe aus dem Verschulden des anderen Ehegatten geschieden wurde, eine Unterhaltsleistung aus dieser Scheidung auf Grund eines Unterhaltsverzichtes nicht erbracht wird und dieser Verzicht spätestens 10 Jahre vor dem Stichtag abgegeben wurde.
 
 ## § 143
 <!-- {"label":"§ 143","id":"NOR40006194","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
@@ -475,6 +551,33 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 § 151. (1) Als Angehörige gelten der Ehegatte und die Kinder im Sinne des § 78.
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
+## § 162
+<!-- {"label":"§ 162","id":"NOR40006259","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+
+**Geldleistungen während der Gewährung von Maßnahmen der Gesundheitsvorsorge durch den Versicherungsträger**
+§ 162. (1) Für die Dauer der Unterbringung eines Versicherten in einer der im § 161 Abs. 2 genannten Einrichtungen hat der Versicherungsträger dem Versicherten Familiengeld für seine Angehörigen (§ 78), wenn sie ihren gewöhnlichen Aufenthalt im Inland haben, bzw. Taggeld zu gewähren, wenn ein Krankengeldanspruch gemäß § 139 Abs. 1 bis 4 des Allgemeinen Sozialversicherungsgesetzes weggefallen ist. Das Familiengeld kann unmittelbar den Angehörigen ausgezahlt werden.
+(2) Leistungen gemäß Abs. 1 sind nur zu gewähren, wenn unmittelbar vor der Unterbringung des Versicherten in einer der im § 161 Abs. 2 genannten Einrichtungen seine persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war.
+(3) Das Familiengeld beträgt 27 S täglich, das Taggeld beträgt 12 S täglich.
+(4) Kommen mehrere Angehörige (§ 151) in Betracht, ist der Anspruch auf Familiengeld gegeben, wenn die Voraussetzungen dafür auch nur bei einem Angehörigen erfüllt sind.
+(5) Anspruch auf Familiengeld besteht nicht für einen Angehörigen, der aus selbständiger oder unselbständiger Erwerbstätigkeit, aus einem Lehr- oder Ausbildungsverhältnis oder auf Grund von Pensions(Renten)ansprüchen aus der Unfallversicherung oder aus einer Pensionsversicherung ausgenommen von Einkünften, die wegen des besonderen körperlichen Zustandes gewährt werden, ein Einkommen von mehr als 2 707 S (Anm. 1) monatlich bezieht. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
+(_________________
+Anm. 1: gemäß BGBl. Nr. 5/1986 für 1986: 2 818 S
+gemäß BGBl. Nr. 633/1986 für 1987: 2 934 S
+gemäß BGBl. Nr. 691/1987 für 1988: 3 025 S
+gemäß BGBl. Nr. 729/1988 für 1989: 3 104 S
+gemäß BGBl. Nr. 653/1989 für 1990: 3 182 S
+gemäß BGBl. Nr. 792/1990 für 1991: 3 319 S
+gemäß BGBl. Nr. 716/1991 für 1992: 3 502 S
+gemäß BGBl. Nr. 854/1992 für 1993: 3 716 S
+gemäß BGBl. Nr. 889/1993 für 1994: 3 939 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 4 136 S
+gemäß BGBl. Nr. 808/1995 für 1996: 4 314 S
+gemäß BGBl. Nr. 732/1996 für 1997: 4 482 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 4 590 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 4 673 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 4 766 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 4 885 S)
+
 ## § 163
 <!-- {"label":"§ 163","id":"NOR40006260","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
 
@@ -508,6 +611,15 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 **Beziehungen des Versicherungsträgers zu den Trägern der Sozialhilfe**
 **Pflichten der Träger der Sozialhilfe**
 § 172. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
+
+## § 173
+<!-- {"label":"§ 173","id":"NOR40006275","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+
+**Ersatzanspruch des Trägers der Sozialhilfe**
+§ 173. (1) Unterstützt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Verpflichtung einen Hilfsbedürftigen für eine Zeit, für die er einen Anspruch auf eine Versicherungsleistung nach diesem Bundesgesetz hat, so hat der Versicherungsträger dem Träger der Sozialhilfe die von diesem geleisteten Unterstützungen gemäß den Bestimmungen der §§ 174 und 175 zu ersetzen, jedoch bei Geldleistungen nur bis zur Höhe der Versicherungsleistung, auf die der Unterstützte während dieser Zeit Anspruch hat; für Sachleistungen sind dem Träger der Sozialhilfe die erwachsenen Kosten soweit zu ersetzen, als dem Versicherungsträger selbst Kosten für derartige Sachleistungen erwachsen wären. Das gleiche gilt, wenn Angehörige des Berechtigten unterstützt werden, für solche Ansprüche, die dem Berechtigten mit Rücksicht auf diese Angehörigen zustehen.
+(2) Der Ersatz gemäß Abs. 1 gebührt sowohl für Sachleistungen als auch für Geldleistungen, für letztere jedoch nur, wenn sie entweder während des Laufes des Verfahrens zur Feststellung der Versicherungsleistung oder bei nachgewiesener nicht rechtzeitiger Auszahlung einer bereits festgestellten Versicherungsleistung gewährt werden.
+(3) Wird ein Pensionsberechtigter auf Kosten eines Trägers der Sozialhilfe oder auf Kosten eines Trägers der Jugendwohlfahrt in einem Alters(Siechen)heim oder Fürsorgeerziehungsheim, einer Heil- und Pflegeanstalt für Nerven- und Geisteskranke, einer Trinkerheilstätte oder einer ähnlichen Einrichtung bzw. außerhalb einer dieser Einrichtungen im Rahmen eines Familienverbandes oder auf einer von einem Träger der öffentlichen Wohlfahrtspflege oder von einer kirchlichen oder anderen karitativen Vereinigung geführten Pflegestelle verpflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pension (einschließlich allfälliger Zulagen und Zuschläge) bis zur Höhe der Verpflegskosten, höchstens jedoch bis zu 80 vH, wenn der Pensionsberechtigte aufgrund einer gesetzlichen Verpflichtung für den Unterhalt eines Angehörigen zu sorgen hat, bis zu 50 vH dieses Anspruches auf den Träger der Sozialhilfe oder auf den Träger der Jugendwohlfahrt über; das gleiche gilt in Fällen, in denen ein Pensionsberechtigter auf Kosten eines Landes im Rahmen der Behindertenhilfe in einer der genannten Einrichtungen oder auf einer der genannten Pflegestellen untergebracht wird, mit der Maßgabe, daß der vom Anspruchsübergang erfaßte Teil der Pension auf das jeweilige Land übergeht. Der vom Anspruchsübergang erfaßte Betrag vermindert sich für jeden weiteren unterhaltsberechtigten Angehörigen um je 10 v. H. dieses Anspruches. Der vom Anspruchsübergang erfaßte Betrag vermindert sich in dem Maß, als der dem unterhaltsberechtigten Angehörigen verbleibende Teil der Pension zuzüglich seines sonstigen Nettoeinkommens (§ 140 Abs. 3) den jeweils geltenden Richtsatz gemäß § 141 Abs. 1 lit. a sublit. bb nicht erreicht. Die dem Pensionsberechtigten für seine Angehörigen zu belassenden Beträge können vom Versicherungsträger unmittelbar an die Angehörigen ausgezahlt werden.
+(4) Abs. 3 ist in den Fällen, in denen ein Pensionsberechtigter auf Kosten des Bundes in einer Anstalt für geistig abnorme Rechtsbrecher gemäß § 21 Abs. 1 des Strafgesetzbuches untergebracht ist, mit der Maßgabe sinngemäß anzuwenden, daß der vom Anspruchsübergang erfaßte Betrag dem Bund gebührt.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40006276","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
