@@ -1289,7 +1289,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 **Umfang und Dauer der Anstaltspflege oder der medizinischen Hauskrankenpflege**
 § 95. (1) Anstaltspflege in Krankenanstalten im Sinne des Bundesgesetzes über Krankenanstalten und Kuranstalten, ist als Pflichtleistung ohne zeitliche Begrenzung zu gewähren, wenn und solange es die Krankheit erfordert. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren (§ 99). Anstaltspflege kann auch gewährt werden, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
 (2) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 3 des Bundesgesetzes über Krankenanstalten und Kuranstalten), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 KAKuG) oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
-(3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
+(3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt, so wird sie nicht gewährt.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40034694","since":"2002-01-01","amended_by":"BGBl. I Nr. 141/2002"} -->
