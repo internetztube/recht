@@ -269,6 +269,17 @@ entfällt jener Teil des Monatsbezuges, mit dem zeit- und mengenmäßige Mehrlei
 - 3. § 44 Abs. 1 Z 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296,
 aus gesundheitlichen Gründen, die in der Person des Lehrers liegen, herabgesetzt ist, gebührt im Ausmaß von 75%. Ist die Lehrverpflichtung auf ein Ausmaß von mehr als 75% herabgesetzt, gebührt jedoch der Monatsbezug in dem Ausmaß, das dem Anteil der herabgesetzten Lehrverpflichtung an der vollen Lehrverpflichtung entspricht. Die Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 bis 3 gilt.
 (11) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 anzuwenden sind, und die Erzieherzulage sowie - bei Erfüllung der dort genannten Anspruchsvoraussetzungen - auch die Dienstzulage (Lehrzulage) gemäß § 52 Abs. 1 bleiben von den Abs. 2, 10 und 10a unberührt.
+(12) Für die Dauer der Dienstleistungszeit nach § 213a Abs. 2 oder § 213b Abs. 2 BDG 1979 gebührt dem Lehrer der Monatsbezug in dem Ausmaß, das
+- 1. seiner besoldungsrechtlichen Stellung und
+- 2. dem Ausmaß seiner Lehrverpflichtung im jeweiligen Schuljahr und
+- 3. dem Anteil der Dienstleistungszeit an der gesamten Rahmenzeit
+entspricht. Auf die nach Abschnitt V dieses Bundesgesetzes gebührenden Dienstzulagen und Ergänzungszulagen und auf die Erzieherzulage ist die Aliquotierungsbestimmung des ersten Satzes nicht anzuwenden. Allfällige Nebengebühren gebühren während der Dienstleistungszeit in demjenigen Ausmaß, in dem sie gebühren würden, wenn keine Freistellung gewährt worden wäre.
+(13) Für die Dauer der Freistellung nach § 213a oder § 213b BDG 1979 gebührt dem Lehrer der Monatsbezug, der
+- 1. seiner besoldungsrechtlichen Stellung und
+- 2. dem durchschnittlichen Ausmaß seiner Lehrverpflichtung während der Rahmenzeit
+entspricht. Während der Freistellung gebühren keine der im Abs. 12 zweiter Satz angeführten Zulagen und - abgesehen von einer allfälligen Jubiläumszuwendung - keine Nebengebühren.
+(14) Ändert sich das Ausmaß der Lehrverpflichtung während der Dienstleistungszeit oder wird die Freistellung vorzeitig beendet, so sind die für die Dauer der Rahmenzeit gebührenden Bezüge, soweit erforderlich, neu zu berechnen. Gegen eine sich daraus ergebende Bundesforderung kann Empfang in gutem Glauben nicht eingewendet werden.
+(15) Scheidet der Lehrer vor Ablauf der Rahmenzeit aus dem Dienststand oder aus der Besoldungsgruppe der Lehrer aus, so sind die während des abgelaufenen Teiles der Rahmenzeit gebührenden Bezüge unter Berücksichtigung der bis zum Ausscheiden tatsächlich erbrachten Dienstleistung neu zu berechnen. Eine sich daraus allenfalls ergebende Bundesforderung ist zunächst unter Anwendung des § 39 des Pensionsgesetzes 1965 durch Abzug von den Ruhebezügen des Lehrers hereinzubringen. Gegen eine solche Bundesforderung kann Empfang in gutem Glauben nicht eingewendet werden. Ist eine Hereinbringung durch Abzug von den Ruhebezügen nicht möglich, so ist die Ersatzpflicht durch Bescheid festzusetzen. Solche Bescheide sind nach dem VVG, BGBl. Nr. 53/1991, zu vollstrecken.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12110157","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -569,6 +580,7 @@ umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 bis 3 angeführten Geldleistun
 - 2. Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 1990 oder Zivildienstes nach dem Zivildienstgesetz 1986
 keinen Anspruch auf Bezüge hat, ist kein Pensionsbeitrag zu leisten.
 (11) Rechtmäßig entrichtete Pensionsbeiträge kann der Beamte nicht zurückfordern. Hat der Beamte für die Zeit eines Karenzurlaubes Pensionsbeiträge entrichtet und erhält der Bund für diese Zeit oder einen Teil dieser Zeit einen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen, so ist der Überweisungsbetrag auf die in Betracht kommenden Monate gleichmäßig aufzuteilen. Die entrichteten Pensionsbeiträge sind dem Beamten insoweit zu erstatten, als sie durch die Teile des Überweisungsbetrages gedeckt sind.
+(12) Während der Rahmenzeit nach § 213a oder § 213b BDG 1979 umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in derjenigen Höhe, wie sie sich aus § 13 Abs. 12 und 13 ergibt.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12113660","since":"1998-01-01","amended_by":"BGBl. I Nr. 23/1997"} -->
@@ -1796,7 +1808,24 @@ Dienstzulage beträgt an Sonderschulen mit
 7 Klassen der 5. bis 9. Schulstufe .......................... 145%
 mehr als 7 Klassen der 5. bis 9. Schulstufe ................. 160%
 von 404 S. Die Dienstzulage gebührt je Sonderschule nur einem Lehrer.
-Je Sonderschule darf nur ein Lehrer als Schülerberater verwendet werden.
+Je Sonderschule darf nur ein Lehrer als Schülerberater verwendet
+werden.
+(6) Dem Lehrer, der als Schülerberater an einer selbständigen
+Polytechnischen Schule verwendet wird, gebührt für die Dauer dieser
+Verwendung eine Dienstzulage. Die Dienstzulage beträgt an
+Polytechnischen Schulen mit
+1 bis 2 Klassen .................... 40%
+3 bis 4 Klassen .................... 60%
+5 bis 6 Klassen .................... 80%
+7 bis 8 Klassen .................... 100%
+9 bis 10 Klassen .................... 120%
+11 bis 12 Klassen .................... 140%
+13 bis 14 Klassen .................... 160%
+15 bis 16 Klassen .................... 180%
+17 bis 18 Klassen .................... 200%
+19 bis 20 Klassen .................... 220%
+mehr als 20 Klassen .................. 240%
+von 1 228 S. Die Dienstzulage gebührt je Polytechnischer Schule nur einem Lehrer. An einer Polytechnischen Schule darf nur ein Lehrer als Schülerberater verwendet werden.
 
 ## § 59c
 <!-- {"label":"§ 59c","id":"NOR12106704","since":"1992-09-01","amended_by":"BGBl. Nr. 873/1992"} -->
