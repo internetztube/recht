@@ -1964,10 +1964,7 @@ tatsächlich das Ausmaß der wöchentlichen Lehrverpflichtung, so gebührt ihm h
   - a) Schulungsveranstaltungen für Personalvertreter oder
   - b) gewerkschaftlichen Schulungsveranstaltungen
 mit den im § 25 Abs. 6 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967, angeführten Inhalten entfallen.
-(5) Bei der Anwendung der Abs. 1 bis 3 sind ferner Zeiten
-- 1. der Aufsichtsführung während der Klausurprüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung sowie
-- 2. der Vorbereitung von Prüfungskandidaten auf die mündliche Prüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung nach der Klausurprüfung
-insgesamt bis zum Ausmaß der vor der Klausurprüfung stundenplanmäßig vorgesehenen einschlägigen Unterrichtsstunden wie tatsächlich gehaltene Unterrichtsstunden zu behandeln.
+(5) Bei der Anwendung der Abs. 1 bis 3 sind ferner Zeiten der Aufsichtsführung während der Klausurprüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung insgesamt bis zum Ausmaß der vor der Klausurprüfung stundenplanmäßig vorgesehenen einschlägigen Unterrichtsstunden wie tatsächlich gehaltene Unterrichtsstunden zu behandeln.
 (6) Eine vom Lehrer auf Grund der Anordnung einer Supplierung tatsächlich erbrachte Unterrichtserteilung, die über das Ausmaß der gemäß der bestehenden Lehrfächerverteilung zu haltenden Unterrichtsstunden hinausgeht, ist auch dann gemäß Abs. 2 zu berücksichtigen, wenn in der betreffenden Woche die wöchentliche Lehrverpflichtung infolge Erkrankung oder Pflegefreistellung nicht erfüllt wird und soweit dadurch die wöchentliche Lehrverpflichtung im Falle der Abhaltung der wegen der Erkrankung oder Pflegefreistellung entfallenen Unterrichtsstunden überschritten worden wäre.
 (7) Auf einen Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt, sind die Abs. 1 bis 6 mit folgenden Abweichungen anzuwenden:
 1. Die herabgesetzte Lehrverpflichtung des Lehrers gilt als wöchentliche Lehrverpflichtung im Sinne des Abs. 1. 2. Für Zeiten, mit denen der Lehrer lediglich das Ausmaß der
@@ -2667,10 +2664,8 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (7) Erfolgt die Verwendungsänderung oder die Versetzung mit einem Monatsersten, so werden die besoldungsrechtlichen Folgen abweichend von den Abs. 1 und 6 mit dem betreffenden Monatsersten wirksam.
 (8) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 oder 6 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt der Militärperson für die Zeit, in der sie wegen dieser Versetzung oder Verwendungsänderung wegen der Anwendung der Abs. 1 bis 7 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihr gebührt hätte, wenn sie auf dem bisherigen Arbeitsplatz verblieben wäre.
 (9) Einer Militärperson, die aus Gründen, die sie nicht zu vertreten hat, aus ihrer Verwendung als Zugskommandant abberufen worden ist und diese Verwendung mindestens acht Jahre hindurch ausgeübt hat, gebührt, solange sie ständig mit einem Arbeitsplatz betraut ist, der der Funktionsgruppe 1 der Verwendungsgruppe M BUO 1 oder M ZUO 1 zugeordnet ist, die für die Funktionsgruppe 2 dieser Verwendungsgruppe vorgesehene Funktionszulage. Dies gilt auch dann, wenn die Abberufung vor der Überleitung in den Militärischen Dienst erfolgt ist.
-(10) Einer Militärperson, die aus Gründen, die sie nicht zu vertreten hat, aus ihrer Verwendung als Kompaniekommandant abberufen worden ist und diese Verwendung mindestens vier Jahre hindurch ausgeübt hat, gebührt,
-- 1. solange sie ständig mit einem Arbeitsplatz betraut ist, der der Funktionsgruppe 1a der Verwendungsgruppe M BO 2 oder M ZO 2 zugeordnet ist, die für die Funktionsgruppe 1b dieser Verwendungsgruppe vorgesehene Funktionszulage,
-- 2. wenn der zuletzt innegehabte Arbeitsplatz des Kompaniekommandanten der Funktionsgruppe 2 zugeordnet ist, solange die Militärperson ständig mit einem Arbeitsplatz betraut ist, der der Funktionsgruppe 1b der Verwendungsgruppe M BO 2 oder M ZO 2 zugeordnet ist, die für die Funktionsgruppe 2 dieser Verwendungsgruppe vorgesehene Funktionszulage.
-Dies gilt auch dann, wenn die Abberufung vor der Überleitung in den Militärischen Dienst erfolgt ist. In den Zeitraum von vier Jahren sind Zeiten einer Verwendung als Zugskommandant bis zum Höchstausmaß von einem Jahr einzurechnen.
+(10) Einer Militärperson, die aus Gründen, die sie nicht zu vertreten hat, aus ihrer Verwendung als Kompaniekommandant, Bataillonskommandant oder Regimentskommandant abberufen wird und die diese Verwendung mindestens fünf Jahre hindurch ausgeübt hat, gebührt, solange sie ständig mit einem Arbeitsplatz betraut ist, der lediglich eine Funktionsgruppe niedriger bewertet ist als der Arbeitsplatz, von dem sie abberufen wird, die für die Funktionsgruppe jenes Arbeitsplatzes vorgesehene Funktionszulage, von dem sie abberufen wird.
+(11) Auf Kompaniekommandanten, die bis zum 31. Dezember 1998 abberufen worden sind, ist § 93 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 weiter anzuwenden.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12116556","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -4236,6 +4231,18 @@ W 1 1 043
 **Vergütung für besondere Gefährdung**
 § 144. § 82 ist auf Wachebeamte anzuwenden.
 
+## § 144a
+<!-- {"label":"§ 144a","id":"NOR12116733","since":"1999-01-01","amended_by":"BGBl. I Nr. 6/1999"} -->
+
+**Vergütung für Erschwernisse und Aufwendungen des Exekutivdienstes im Nachtdienst**
+§ 144a. § 82a ist auch auf Wachebeamte anzuwenden.
+
+## § 144b
+<!-- {"label":"§ 144b","id":"NOR12116734","since":"1999-01-01","amended_by":"BGBl. I Nr. 6/1999"} -->
+
+**Ausgleichsmaßnahmen für besondere Erschwernisse des Exekutivdienstes im Nachtdienst**
+§ 144b. § 82b ist auch auf Wachebeamte anzuwenden.
+
 ## § 145
 <!-- {"label":"§ 145","id":"NOR12109297","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
@@ -4971,21 +4978,6 @@ anzurechnen.
 **Bemessung von Versorgungsbezügen**
 **(Anm.: aus BGBl. Nr. 334/1993, zu den §§ 22 und 161, BGBl. Nr. 54/1956)**
 Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
-
-## Art. 21
-<!-- {"label":"Art. 21","id":"NOR12161358","since":"1983-09-01"} -->
-
-Artikel XXI
-(1) (Anm.: Inkrafttreten und zu § 59 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Soweit in diesem Bundesgesetz nicht anderes angeordnet wird, treten in Kraft:
-...
-3. ... - für die Unterrichtserteilung in der 3. Schulstufe
-- Art. XII ... mit 1. September 1983,
-...
-- 6. - für die Unterrichtserteilung in der 4. Schulstufe - Art. XII mit 1. September 1984.
-(2) (Anm.: Änderung der 41. Gehaltsgesetz-Novelle, BGBl. Nr. 656/1983)
-(3) (Anm.: Zu § 59 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Für eine gemeinsame Unterrichtserteilung in der (un)verbindlichen Übung "Lebende Fremdsprache" für die 3. und 4. Schulstufe innerhalb derselben Volksschulklasse ist Art. XII ab 1. September 1984 anzuwenden. Diese gemeinsame Unterrichtserteilung ist im Schuljahr 1983/84 letztmalig nach den für den Schulversuch "Lebende Fremdsprache" an Volksschulen maßgebenden Bestimmungen abzugelten.
-(4) (Anm.: aufgehoben durch BGBl. Nr. 43/1995)
-(5) (Anm.: Vollziehungsklausel)
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161523","since":"1990-07-01"} -->
