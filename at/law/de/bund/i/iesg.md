@@ -313,7 +313,7 @@ Strafbestimmungen
 (6) Der Reservefonds der Arbeitslosenversicherung (§64 AlVG1958) hat bis zu 200 Millionen Schilling je nach Bedarf auf das Konto des Insolvenz-Ausfallgeld-Fonds im Jahre 1978 zu überweisen. Bei dieser Überweisung handelt es sich um ein verzinsliches Darlehen, das bis spätestens 31.Dezember 1981 zurückzuzahlen ist. Die Zinsen sind in der Höhe des jeweiligen Eckzinssatzes bei zweijähriger Bindung zu leisten. Bei der Festsetzung des Beitragszuschlages ist auf die Rückzahlung des Darlehens entsprechend Bedacht zu nehmen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12112734","since":"1997-08-20","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"§ 17a","id":"NOR12115403","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Novellen; Inkrafttreten und Übergangsbestimmungen
 § 17a. (1) § 1 Abs. 1 Z 3, § 1a, § 3 Abs. 2 Z 1 und Abs. 3a, § 6 Abs. 1 Z 3 und Z 4, der an § 7 Abs. 1 angefügte Satz, § 7 Abs. 6 letzter Satz, § 7 Abs. 7 und die im § 13 Abs. 4 anstelle des letzten Satzes tretenden Sätze in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -330,6 +330,7 @@ Novellen; Inkrafttreten und Übergangsbestimmungen
 (12) § 1 Abs. 6 Z 5, § 1a Abs. 1, § 2, § 3 Abs. 2, § 5 Abs. 4, § 12 Abs. 1 Z 4 und § 13b in der Fassung des Bundesgesetzes BGBl. I Nr. 107/1997 treten mit 1. Oktober 1997 in Kraft. Bis zur Erlassung der Verordnung gemäß Abs. 13 ist § 3 Abs. 2 mit der Maßgabe anzuwenden, daß Insolvenz-Ausfallgeld für Zinsen für Zeiträume ab dem nach § 6 Abs. 1 in Frage kommenden Zeitpunkt im Ausmaß von sechs Monaten gebührt.
 (13) § 13 Abs. 5 und § 13 Abs. 8 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/1997 treten in Kraft, wenn die notwendigen technischen und personellen Voraussetzungen vorliegen. Der Bundesminister für Arbeit, Gesundheit und Soziales hat das Vorliegen dieser Voraussetzungen mit Verordnung festzustellen. Die entsprechende Verordnung ist bis spätestens 31. Dezember 2002 zu erlassen.
 (14) § 13 Abs. 1 fünfter bis achter Satz, § 13 Abs. 2 und § 13 Abs. 8 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/1997 treten mit 1. September 1997 mit der Maßgabe in Kraft, daß abweichend von § 13 Abs. 1 letzter Satz in den Geschäftsjahren des Insolvenz-Ausfallgeld-Fonds 1998 bis einschließlich 2002 der gesamte Gegenwert der gemäß § 13 Abs. 1 fünfter Satz zulässigen finanziellen Mittel den 175fachen Jahresbezug nach dem fünften Satz nicht überschreiten darf. Der Plan gemäß § 13 Abs. 1 fünfter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 107/1997 für das Geschäftsjahr 1998 ist bis spätestens 1. Jänner 1998 zu erstellen.
+(15) § 3c Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12098270","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
