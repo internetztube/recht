@@ -117,15 +117,20 @@ Bei einem Durchschnittsverbrauch von nicht mehr als drei Litern bzw. Kilogramm (
 (3) Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den in den Abs. 1 oder 2 genannten Fälligkeitstag.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12052909","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 12","id":"NOR40034457","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
 **Vergütung**
 § 12. (1) Eine von einem Unternehmer zu entrichtende Abgabe ist dem Empfänger der Leistung auf Antrag zu vergüten, wenn
 - 1. feststeht, daß eine Zulassung zum Verkehr im Inland aus rechtlichen oder tatsächlichen Gründen nicht oder nicht mehr in Betracht kommt oder
 - 2. innerhalb von fünf Jahren ab der Lieferung tatsächlich keine Zulassung erfolgt ist oder
 - 3. eine Steuerbefreiung gemäß § 3 Z 3 vorliegt.
-(2) Zuständig für die Vergütung ist in den Fällen der Z 1 und 2 das Finanzamt, in dessen Amtsbereich der Antragsteller seinen Sitz, seinen (Haupt-)-Wohnsitz oder seinen gewöhnlichen Aufenthalt hat in den Fällen der Z 3 das für die Erhebung der, Umsatzsteuer des Leistungsempfängers zuständige Finanzamt. Ansonsten ist jenes Finanzamt örtlich zuständig, das auf Antrag mit der Sache befaßt wird.
+(2) Zuständig für die Vergütung ist in den Fällen der Z 1 und 2 das Finanzamt, in dessen Amtsbereich der Antragsteller seinen Sitz, seinen (Haupt-)-Wohnsitz oder seinen gewöhnlichen Aufenthalt hat in den Fällen der Z 3 das für die Erhebung der, Umsatzsteuer des Leistungsempfängers zuständige Finanzamt. Ansonsten ist jenes Finanzamt örtlich zuständig, das auf Antrag mit der Sache befaßt wird. Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer und der Motornummer (des Motorcodes) des Fahrzeuges, für das die Vergütung beantragt wird.
 (3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40034458","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+
+§ 12a. Wird ein Fahrzeug, das gemäß § 1 Z 2 der gewerblichen Vermietung dient, nach Ablauf der Vermietung im Inland nachweisbar in das Ausland verbracht, dann wird die Abgabe vom gemeinen Wert zum Zeitpunkt der Beendigung der Zulassung zum Verkehr im Inland an den Vermieter vergütet. Voraussetzung für die Vergütung ist die Bekanntgabe der Fahrgestellnummer und der Motornummer (des Motorcodes) des Fahrzeuges, für das die Vergütung beantragt wird.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12056877","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
