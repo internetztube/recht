@@ -13,75 +13,74 @@ language_status: "official"
 # Feuerschutzsteuergesetz 1952
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12052254","since":"1994-01-01","amended_by":"BGBl. Nr. 13/1993"} -->
+<!-- {"label":"§ 1","id":"NOR12056033","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-Gegenstand der Steuer.
+**Gegenstand der Steuer**
 § 1. (1) Der Steuer unterliegt die Entgegennahme von Versicherungsentgelten aus Feuerversicherungen, wenn die versicherten Gegenstände bei der Entgegennahme des Versicherungsentgeltes im Inland sind. Als Feuerversicherungen gelten auch Versicherungen, wenn das Versicherungsentgelt teilweise auf Gefahren entfällt, die Gegenstand einer Feuerversicherung sein können, unabhängig davon, ob das Versicherungsentgelt dem Versicherungsnehmer in einem Gesamtbetrag oder in Teilbeträgen in Rechnung gestellt wird.
 (2) Eine Feuerversicherung wird auch begründet, wenn zwischen mehreren Personen oder Personenvereinigungen vereinbart wird, solche Schäden gemeinsam zu tragen, die den Gegenstand einer Feuerversicherung bilden können.
 (3) Der Steuer unterliegt nicht die Entgegennahme von Versicherungsentgelten aus Feuerversicherungen bei bäuerlichen Brandschadenversicherungsvereinen, die vorwiegend die Gewährung von Sachleistungen (Hand- und Spanndienste) zum Gegenstand haben.
 (4) Für die Steuerpflicht gelten die Vorschriften des § 1 Abs. 2 Versicherungssteuergesetz 1953 in der jeweils geltenden Fassung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12052207","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
+<!-- {"label":"§ 2","id":"NOR12056034","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-Versicherungsentgelt.
+**Versicherungsentgelt**
 § 2. (1) Versicherungsentgelt im Sinne dieses Gesetzes ist jede Leistung, die für die Begründung und zur Durchführung des Versicherungsverhältnisses an den Versicherer zu bewirken ist, mit Ausnahme der vom Versicherungsnehmer gesondert angeforderten Feuerschutzsteuer selbst (Beispiele: Prämien, Beiträge, Vorbeiträge, Vorschüsse, Nachschüsse, Umlagen, außerdem Eintrittsgelder, Kosten für die Ausfertigung des Versicherungsscheines und sonstige Nebenkosten). Zum Versicherungsentgelt gehört nicht, was zur Abgeltung einer Sonderleistung des Versicherers oder aus einem sonstigen in der Person des einzelnen Versicherungsnehmers liegenden Grund gezahlt wird (Beispiele: Kosten für die Ausstellung einer Ersatzurkunde, Mahnkosten). Wird das Versicherungsentgelt für eine Versicherung, die außer einer Feuerversicherung noch andere Risken umfaßt, nur in einem Gesamtbetrag angegeben, ist Versicherungsentgelt der auf die Feuerversicherung entfallende Teil des Gesamtbetrages.
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12052208","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
+<!-- {"label":"§ 3","id":"NOR12056035","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-Steuerberechnung.
-§ 3. (1) Die Steuer wird, soweit nichts anderes bestimmt wird, vom Gesamtbetrag der in jedem Kalendervierteljahr vereinnahmten Versicherungsentgelte berechnet.
+**Steuerberechnung**
+§ 3. (1) Die Steuer wird vom Gesamtbetrag der in jedem Kalendermonat vereinnahmten Versicherungsentgelte berechnet.
 (2) Der Gesamtbetrag darf um die für Rückversicherungen gezahlten Versicherungsentgelte nicht gekürzt werden.
 (3) Werte in fremder Währung sind zur Berechnung der Steuer nach den für die Umsatzsteuer geltenden Vorschriften umzurechnen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12042358","since":"1952-11-22"} -->
+<!-- {"label":"§ 4","id":"NOR12056036","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-Steuersatz.
+**Steuersatz**
 § 4. Die Steuer beträgt 8 vH des Gesamtbetrages des Versicherungsentgeltes.
-(BGBl. Nr. 57/1948, Art. II lit. d.)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12052209","since":"1994-01-01","amended_by":"BGBl. Nr. 13/1993"} -->
+<!-- {"label":"§ 5","id":"NOR12056037","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-Steuerschuldner.
+Steuerschuldner
 § 5. (1) Steuerschuldner ist der Versicherer.
 (2) Hat der Versicherer keinen Wohnsitz (Sitz) in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, ist aber ein Bevollmächtigter zur Entgegennahme des Versicherungsentgeltes bestellt, so haftet dieser für die Steuer.
 (3) Der Steuerschuldner ist berechtigt, die Steuer bis zur Höhe von 4 vH des Versicherungsentgeltes neben dem Versicherungsentgelt vom Versicherungsnehmer gesondert anzufordern. Nimmt er Rückversicherung, ist er berechtigt, das an den Rückversicherer zu entrichtende Entgelt um jenen entsprechenden Hundertsatz der Steuer zu kürzen, den er vom Versicherungsnehmer nicht gesondert angefordert hat. Dies gilt auch für den Rückversicherer, der seinerseits Rückversicherung nimmt.
 (4) Die Steuer, die vom Versicherungsnehmer neben dem Versicherungsentgelt gesondert angefordert wird (Abs. 3) ist jeweils auf einen vollen Schillingbetrag zu runden; hiebei werden Beträge von weniger als 50 Groschen abgerundet; Beträge ab einschließlich 50 Groschen aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12055706","since":"1997-01-01","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 6","id":"NOR12056038","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-Steuererhebung
-§ 6. (1) Der Versicherer (§ 5 Abs. 1) oder der Bevollmächtigte (§ 5 Abs. 2) hat spätestens am zwanzigsten Tag (Fälligkeitstag) des auf ein Kalendervierteljahr (Anmeldungszeitraum) folgenden Kalendermonates die Steuer für den Anmeldungszeitraum nach den Prämieneinnahmen selbst zu berechnen. Stehen die Prämieneinnahmen der Höhe nach noch nicht fest, so ist die Steuer nach dem wahrscheinlichen Prämienverlauf zu berechnen. Weicht die zeitgerecht entrichtete Abgabe von der auf die tatsächlichen Einnahmen entfallenden Abgabe um nicht mehr als ein Prozent ab, so bleibt diese Differenz für die Verpflichtung zur Entrichtung eines Säumniszuschlages außer Betracht. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
-(2) Der Versicherer (§ 5 Abs. 1) oder der Bevollmächtigte (§ 5 Abs. 2) hat bis zum 30. April eine Jahressteuererklärung für das abgelaufene Kalenderjahr beim Finanzamt einzureichen.
-(3) Eine nach § 201 BAO festgesetzte oder gemäß § 202 BAO geltend gemachte Steuer hat den in Abs. 1 genannten Fälligkeitstag.
-(4) Der Versicherer (§ 5 Abs. 1) oder der Bevollmächtigte (§ 5 Abs. 2) ist verpflichtet, zur Feststellung der Steuer und der Grundlage ihrer Berechnung im Inland Aufzeichnungen zu führen. Diese müssen alle Angaben enthalten, die für die Berechnung der Steuer von Bedeutung sind. Ausländische Versicherer, die im Inland gelegene Risken versichern (§ 1 Abs. 1 und 4), haben auf Anforderung dem Finanzamt für Gebühren und Verkehrsteuern in Wien ein vollständiges Verzeichnis dieser Versicherungsverhältnisse mit allen Angaben, die für die Berechnung der Steuer von Bedeutung sind, zu übermitteln. Diese Verpflichtung besteht auch dann, wenn der Versicherer die Voraussetzungen für die Steuerpflicht oder für die Steuerentrichtung nicht für gegeben hält.
+**Steuererhebung**
+§6. (1) Der Versicherer (§5 Abs.1) oder der Bevollmächtigte (§5 Abs.2) hat spätestens am 15. Tag (Fälligkeitstag) des auf einen Kalendermonat (Anmeldungszeitraum) zweitfolgenden Kalendermonates die Steuer für den Anmeldungszeitraum nach den Prämieneinnahmen selbst zu berechnen. Stehen die Prämieneinnahmen der Höhe nach noch nicht fest, so ist die Steuer nach dem wahrscheinlichen Prämienverlauf zu berechnen. Weicht die zeitgerecht entrichtete Abgabe von der auf die tatsächlichen Einnahmen entfallenden Abgabe um nicht mehr als ein Prozent ab, so bleibt diese Differenz für die Verpflichtung zur Entrichtung eines Säumniszuschlages außer Betracht. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
+(2) Der Versicherer (§5 Abs.1) oder der Bevollmächtigte (§5 Abs.2) hat bis zum 30.April eine Jahressteuererklärung für das abgelaufene Kalenderjahr beim Finanzamt einzureichen.
+(3) Eine nach §201 BAO festgesetzte oder gemäß §202 BAO geltend gemachte Steuer hat den in Abs.1 genannten Fälligkeitstag.
+(4) Der Versicherer (§5 Abs.1) oder der Bevollmächtigte (§5 Abs.2) ist verpflichtet, zur Feststellung der Steuer und der Grundlage ihrer Berechnung im Inland Aufzeichnungen zu führen. Diese müssen alle Angaben enthalten, die für die Berechnung der Steuer von Bedeutung sind. Ausländische Versicherer, die im Inland gelegene Risken versichern (§1 Abs.1 und 4), haben auf Anforderung dem Finanzamt für Gebühren und Verkehrsteuern in Wien ein vollständiges Verzeichnis dieser Versicherungsverhältnisse mit allen Angaben, die für die Berechnung der Steuer von Bedeutung sind, zu übermitteln. Diese Verpflichtung besteht auch dann, wenn der Versicherer die Voraussetzungen für die Steuerpflicht oder für die Steuerentrichtung nicht für gegeben hält.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12042361","since":"1952-11-22"} -->
+<!-- {"label":"§ 7","id":"NOR12056039","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-Erstattung der Steuer.
+Erstattung der Steuer
 § 7. Wird das Versicherungsentgelt ganz oder zum Teil zurückgewährt, weil die Versicherung vorzeitig aufhört oder das Versicherungsentgelt herabgesetzt worden ist, so wird die Steuer auf Antrag insoweit erstattet, als sie bei Berücksichtigung dieser Umstände nicht zu erheben gewesen wäre.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12042362","since":"1952-11-22"} -->
+<!-- {"label":"§ 8","id":"NOR12056040","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-Vollzug.
+**Vollzug**
 § 8. Mit der Vollziehung dieses Gesetzes ist das Bundesministerium für Finanzen betraut.
-(BGBl. Nr. 57/1948, Art. II lit. f.)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12055707","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 9","id":"NOR12056041","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-Inkrafttreten.
+Inkrafttreten
 § 9. (1) Das Gesetz ist in seiner ursprünglichen Fassung am 1. April 1942 in Kraft getreten. Die durch die Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, bewirkten Änderungen sind am 1. April 1948 wirksam geworden.
 (2) § 6 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 ist ab dem 1. Jänner 1993 anzuwenden.
 (3) Die §§ 1 Abs. 4 und 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 (4) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993 tritt mit 1. Mai 1993 in Kraft.
 (5) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 tritt am 1. Jänner 1997 in Kraft.
+(6) § 3 Abs. 1 und § 6 Abs. 1 erster Satz in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist letztmalig auf Versicherungsentgelte anzuwenden, die vor dem 1. Jänner 1998 vereinnahmt werden.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
