@@ -32,6 +32,57 @@ Ersatz zu Unrecht empfangener Leistungen
 (4) Soweit die Ersatzforderung des Bundes durch Abzug hereinzubringen ist, geht sie den Forderungen anderer Personen vor.
 (5) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundesministerium für Finanzen Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder wenn das Verfahren zur Hereinbringung mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR12096362","since":"1972-12-01","amended_by":"BGBl. Nr. 214/1972"} -->
+
+Journaldienstzulage
+§ 17a. (1) Dem Beamten, der außerhalb der im Dienstplan vorgeschriebenen Dienststunden zu einem Journaldienst herangezogen wird, gebührt für die im Journaldienst enthaltene Bereitschaftszeit und Dienstleistung an Stelle der Vergütungen nach den §§ 16 und 17 eine Journaldienstzulage.
+(2) Die Höhe der Journaldienstzulage ist unter Bedachtnahme auf die Dauer des Dienstes und die durchschnittliche Inanspruchnahme während dieses Dienstes festzusetzen; ihre Bemessung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+
+## § 17b
+<!-- {"label":"§ 17b","id":"NOR12096363","since":"1972-12-01","amended_by":"BGBl. Nr. 214/1972"} -->
+
+Bereitschaftsentschädigung
+§ 17b. (1) Dem Beamten, der sich außerhalb der im Dienstplan vorgeschriebenen Dienststunden auf Anordnung in einer Dienststelle oder an einem bestimmten anderen Ort aufzuhalten hat, um bei Bedarf auf der Stelle seine dienstliche Tätigkeit aufnehmen zu können, gebührt hiefür an Stelle der in den §§ 16 bis 17a bestimmten Nebengebühren eine Bereitschaftsentschädigung, bei deren Bemessung auf die Dauer der Bereitschaft Bedacht zu nehmen ist.
+(2) Dem Beamten, der sich außerhalb der im Dienstplan vorgeschriebenen Dienststunden sowohl in seiner Wohnung erreichbar zu halten, als auch von sich aus bei Eintritt von ihm zu beobachtender Umstände seine dienstliche Tätigkeit aufzunehmen hat, gebührt hiefür an Stelle der in den §§ 16 bis 17a bestimmten Nebengebühren eine Bereitschaftsentschädigung, bei deren Bemessung auf die Dauer der Bereitschaft und die Häufigkeit allenfalls vorgeschriebener Beobachtungen Bedacht zu nehmen ist.
+(3) Dem Beamten, der sich außerhalb der im Dienstplan vorgeschriebenen Dienststunden erreichbar zu halten hat (Rufbereitschaft), gebührt hiefür an Stelle der in den §§ 16 bis 17a bestimmten Nebengebühren eine Bereitschaftsentschädigung, deren Höhe nach der Dauer der Bereitschaft zu bemessen ist.
+(4) Die Bemessung der Bereitschaftsentschädigungen nach den Abs. 1 bis 3 bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12096364","since":"1972-12-01","amended_by":"BGBl. Nr. 214/1972"} -->
+
+Mehrleistungszulagen
+§ 18. (1) Dem Beamten, der eine in fachlicher Hinsicht zumindest gute Leistung erbringt, die - bezogen auf eine Zeiteinheit - in mengenmäßiger Hinsicht erheblich über der Normalleistung liegt, gebührt eine Mehrleistungszulage.
+(2) Bei der Bemessung der Mehrleistungszulage ist auf das Verhältnis der Mehrleistung zur Normalleistung Bedacht zu nehmen. Die Bemessung der Mehrleistungszulage bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR12096365","since":"1972-12-01","amended_by":"BGBl. Nr. 214/1972"} -->
+
+Erschwerniszulage
+§ 19a. (1) Dem Beamten, der seinen Dienst unter besonderen körperlichen Anstrengungen oder sonstigen besonders erschwerten Umständen verrichten muß, gebührt eine Erschwerniszulage.
+(2) Bei der Bemessung der Erschwerniszulage ist auf die Art und das Ausmaß der Erschwernis angemessen Rücksicht zu nehmen. Die Bemessung der Erschwerniszulage bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+
+## § 19b
+<!-- {"label":"§ 19b","id":"NOR12096383","since":"1972-12-01","amended_by":"BGBl. Nr. 214/1972"} -->
+
+Gefahrenzulage
+§ 19b. (1) Dem Beamten, der Dienste verrichtet, die mit besonderen Gefahren für Gesundheit und Leben verbunden sind, gebührt eine Gefahrenzulage.
+(2) Bei der Bemessung der Gefahrenzulage ist auf die Art und das Ausmaß der Gefahr angemessen Rücksicht zu nehmen. Die Bemessung der Gefahrenzulage bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12096360","since":"1972-12-01","amended_by":"BGBl. Nr. 214/1972"} -->
+
+Aufwandsentschädigung
+§ 20. (1) Der Beamte hat Anspruch auf Ersatz des Mehraufwandes, der ihm in Ausübung des Dienstes oder aus Anlaß der Ausübung des Dienstes notwendigerweise entstanden ist.
+(2) Der Ersatz des Mehraufwandes, der einem Beamten durch eine auswärtige Dienstverrichtung oder eine Versetzung entsteht, wird durch ein besonderes Bundesgesetz geregelt.
+
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR12096361","since":"1972-12-01","amended_by":"BGBl. Nr. 214/1972"} -->
+
+Fehlgeldentschädigung
+§ 20a. (1) Dem Beamten, der in erheblichem Ausmaß mit der Annahme oder Auszahlung von Bargeld, mit dem Verschleiß von Wertzeichen oder mit der Einlösung von Wertpapieren und Zinsscheinen beschäftigt ist, gebührt zum Ausgleich von Verlusten, die ihm durch entschuldbare Fehlleistungen im Verkehr mit Parteien und im inneren Amtsverkehr entstehen können, eine Fehlgeldentschädigung.
+(2) Die Fehlgeldentschädigung ist unter Zugrundelegung von Erfahrungswerten nach Billigkeit zu bemessen. Die Bemessung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12095817","since":"1969-09-01","amended_by":"BGBl. Nr. 198/1969"} -->
 
@@ -225,11 +276,11 @@ am Eintritt in den öffentlichen Dienst behindert war, sofern nicht die Vorausse
 (5) (Anm.: Gegenstandslos)
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161223","since":"1969-10-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161232","since":"1972-12-01"} -->
 
-Artikel IV
-(1) (Anm.: Gegenstandslos)
-(2) (Anm.: Zu § 51 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Hochschulprofessoren, deren Kollegiengeldabgeltung gemäß Art. I Z 15 niedriger ist als der von ihnen in den letzten sechs Semestern bezogene durchschnittliche Kollegiengeldanteil, gebührt eine Kollegiengeldabgeltung bei Aufrechterhaltung der in der Zeit vom 1. Oktober 1966 bis 1. Oktober 1969 abgehaltenen durchschnittlichen Lehrtätigkeit im Ausmaß der um 25 vH erhöhten durchschnittlichen Kollegiengeldanteile. Umfaßt die Dienstzeit weniger als sechs Semester, so ist von dem in dieser Zeit bezogenen Kollegiengeldanteil auszugehen.
+**Artikel IV**
+**(Anm.: aus BGBl. Nr. 214/1972, zu den §§ 16 und 17, BGBl. Nr. 54/1956)**
+Soweit für einzelne Gruppen von Beamten im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine günstigere Regelung für die Abgeltung von Überstunden besteht, als in den §§ 16 und 17 des Gehaltsgesetzes 1956 in der Fassung des Art. I Z 3 vorgesehen ist, bleiben diese Regelungen in Geltung.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161228","since":"1969-03-01"} -->
@@ -239,7 +290,7 @@ Artikel V
 Werden eine Verbesserung der besoldungsrechtlichen Stellung auf Grund des Art. III Abs. 1 bis 9 und 11 der 19. Gehaltsgesetz-Novelle bzw. des Art. X der 20. Gehaltsgesetz-Novelle und eine Beförderung oder Ernennung auf einen anderen Dienstposten mit demselben Tag wirksam, so ist der Beamte so zu behandeln, als ob die angeführte Verbesserung der besoldungsrechtlichen Stellung zuerst wirksam geworden wäre. Art. III Abs. 10 der 19. Gehaltsgesetz-Novelle ist anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161224","since":"1971-08-06"} -->
+<!-- {"label":"Art. 6","id":"NOR12161233","since":"1972-12-01"} -->
 
 Artikel VI
 (Anm.: Zu BGBl. Nr. 54/1956)
