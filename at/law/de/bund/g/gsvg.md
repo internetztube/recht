@@ -27,6 +27,45 @@ language_status: "official"
 **Sprachliche Gleichbehandlung**
 § 1a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12098470","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Teilversicherung in der Kranken- bzw. Pensionsversicherung**
+§ 3. (1) Pflichtversichert in der Krankenversicherung sind überdies die Bezieher einer Pension (Übergangspension) und die Bezieher von Übergangsgeld gemäß § 164, wenn sie nicht gemäß Abs. 2 oder gemäß § 4 Abs. 1 Z 8 des Allgemeinen Sozialversicherungsgesetzes versichert sind, solange sich diese Personen ständig im Inland aufhalten.
+(2) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 bzw. um einen Pflichtversicherten gemäß § 8 Abs. 1 Z. 1 lit. d und Z. 4 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes handelt, stehen den Pflichtversicherten in der Krankenversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
+(3) Pflichtversichert in der Pensionsversicherung sind überdies:
+- 1. die der Kammer der Wirtschaftstreuhänder auf Grund einer Berufsbefugnis nach der Wirtschaftstreuhänder-Berufsordnung, BGBl. Nr. 125/1955, angehörenden Mitglieder einschließlich der Gesellschafter einer offenen Handelsgesellschaft, der persönlich haftenden Gesellschafter einer Kommanditgesellschaft, der Gesellschafter einer offenen Erwerbsgesellschaft und der persönlich haftenden Gesellschafter einer Kommandit-Erwerbsgesellschaft, sofern
+  - a) diese Gesellschaften Mitglieder der Kammer der Wirtschaftstreuhänder sind und
+  - b) die Berufsbefugnis dieser Personen nicht ausschließlich im Rahmen einer Beschäftigung ausgeübt wird, auf Grund der sie der Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz unterliegen oder auf Grund dieser Pflichtversicherung Anspruch auf Kranken- oder Wochengeld aus der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz haben, auch wenn dieser Anspruch ruht, oder auf Rechnung eines Versicherungsträgers Anstaltspflege erhalten oder in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt untergebracht sind oder Anspruch auf Ersatz der Pflegegebühren gemäß § 131 oder § 150 des Allgemeinen Sozialversicherungsgesetzes einem Versicherungsträger gegenüber haben;
+ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bzw. ein Deszendentenfortbetrieb nach der Wirtschaftstreuhänder-Berufsordnung geführt wird;
+- 2. die Mitglieder der Österreichischen Dentistenkammer;
+- 3. die freiberuflich tätigen Journalisten, wenn diese Erwerbstätigkeit ihren Hauptberuf und die Hauptquelle ihrer Einnahmen bildet;
+- 4. die freiberuflich tätigen bildenden Künstler, wenn diese Tätigkeit ihren Hauptberuf und die Hauptquelle ihrer Einnahmen bildet;
+- 5. die freiberuflich tätigen Pflichtmitglieder der Tierärztekammern.
+(4) Die Pflichtversicherung in der Pensionsversicherung besteht für die im Abs. 3 genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
+(5) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 handelt, stehen den Pflichtversicherten in der Pensionsversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12098474","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Ende der Pflichtversicherung**
+§ 7. (1) Die Pflichtversicherung in der Krankenversicherung endet
+- 1. bei den im § 2 Abs. 1 Z. 1 genannten Pflichtversicherten mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung erloschen ist;
+- 2. bei den im § 2 Abs. 1 Z 2 genannten Gesellschaftern nach Maßgabe des Abs. 3 mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung der Gesellschaft erloschen ist, beim Ausscheiden des Gesellschafters aus der Gesellschaft mit dem Letzten des Kalendermonates, in dem die Löschung der Eintragung des Gesellschafters im Firmenbuch beantragt worden ist;
+- 3. bei den in § 2 Abs. 1 Z 3 genannten Gesellschaftern nach Maßgabe des Abs. 3 mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung der Gesellschaft erloschen ist bzw. in dem die Eintragung des Widerrufes der Bestellung zum Geschäftsführer im Firmenbuch beantragt worden ist bzw. in dem der Geschäftsführer als Gesellschafter aus der Gesellschaft ausgeschieden ist;
+- 4. bei den im § 3 Abs. 2 genannten Pflichtversicherten mit dem Tag der Beendigung der Ausbildung;
+(Anm.: Z 5 aufgehoben durch BGBl. Nr. 610/1987)
+- 6. bei den im § 3 Abs. 1 genannten Personen mit dem Ablauf des Kalendermonates, für den letztmalig die Pension oder das Übergangsgeld ausgezahlt wird bzw. in dem die Voraussetzung gemäß § 3 Abs. 1 letzter Halbsatz weggefallen ist. Die vorläufige Krankenversicherung (§ 6 Abs. 2) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
+- 7. bei Eintritt eines Ausnahmegrundes mit dem Letzten des Kalendermonates, in dem der Ausnahmegrund eintritt.
+(2) Die Pflichtversicherung in der Pensionsversicherung endet
+- 1. bei den im § 2 Abs. 1 Z. 1 und § 3 Abs. 3 Z. 1, 2 und 5 genannten pflichtversicherten Kammermitgliedern mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung erloschen ist;
+- 2. bei den im § 2 Abs. 1 Z 2 und § 3 Abs. 3 Z 1 genannten Gesellschaftern nach Maßgabe des Abs. 3 mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung der Gesellschaft erloschen ist, beim Ausscheiden des Gesellschafters aus der Gesellschaft mit dem Letzten des Kalendermonates, in dem die Löschung der Eintragung des Gesellschafters im Firmenbuch beantragt worden ist;
+- 3. bei den in § 2 Abs. 1 Z 3 genannten Gesellschaftern nach Maßgabe des Abs. 3 mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung begründende Berechtigung der Gesellschaft erloschen ist bzw. in dem die Eintragung des Widerrufes der Bestellung zum Geschäftsführer im Firmenbuch beantragt worden ist bzw. in dem der Geschäftsführer als Gesellschafter aus der Gesellschaft ausgeschieden ist;
+- 4. bei den im § 3 Abs. 3 Z. 3 und 4 genannten Pflichtversicherten mit dem Letzten des Kalendermonates, in dem die die Pflichtversicherung nach diesem Bundesgesetz begründende Tätigkeit endet;
+- 5. bei den im § 3 Abs. 5 genannten Pflichtversicherten mit dem Tag der Beendigung der Ausbildung;
+- 6. bei Eintritt eines Ausnahmegrundes mit dem Letzten des Kalendermonates, in dem der Ausnahmegrund eintritt.
+(3) In den Fällen des Abs. 1 Z 2 und 3 und des Abs. 2 Z 2 und 3 endet die Pflichtversicherung unter der Voraussetzung, daß am Stichtag für die Feststellung eines Pensionsanspruches nach diesem oder einem anderen Bundesgesetz das Gesellschaftsverhältnis bzw. die Geschäftsführungsbefugnis erloschen ist, spätestens mit dem Tag vor diesem Stichtag; fällt die Pension vor dem Stichtag an, endet die Pflichtversicherung mit dem Tag vor dem Anfall der Pension.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12098476","since":"1986-01-01","amended_by":"BGBl. Nr. 112/1986"} -->
 
@@ -209,6 +248,13 @@ der Beitragsgrundlage (§ 25) zu leisten. Zahlungen, die von einer Einrichtung z
 
 **Abfuhr der Zusatzbeiträge an den Ausgleichsfonds für die Krankenanstaltenfinanzierung**
 § 27b. Der Versicherungsträger hat die in einem Kalendervierteljahr bei ihm eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des dem jeweiligen Kalendervierteljahr folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12098500","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
+§ 29. (1) Von jeder an eine der im § 3 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 genannten Personen ausgezahlt wird, ist ein Betrag von 3,75 vH einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
+(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 265 vH der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12098501","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
@@ -523,6 +569,16 @@ mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 - 1. wenn der Entziehungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Anspruchsberechtigten gelegen ist, mit dem Ablauf des Kalendermonates, der auf die Zustellung des Bescheides folgt;
 - 2. in allen anderen Fällen mit dem Ende des Kalendermonates, in dem der Entziehungsgrund eingetreten ist.
 (4) Die Entziehung einer Leistung aus dem Versicherungsfall der Erwerbsunfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension (§ 130) nicht mehr zulässig.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12098545","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Erlöschen von Leistungsansprüchen**
+§ 68. (1) Der Anspruch auf eine laufende Leistung erlischt ohne weiteres Verfahren
+- a) in der Krankenversicherung, wenn die Voraussetzungen für den Anspruch weggefallen sind;
+- b) in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung der pensionsberechtigten Witwe (des pensionsberechtigten Witwers), mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenpensionen und Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld sowie nach Ablauf der Dauer, für die eine Pension zuerkannt wurde; für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Pension, der Ausgleichszulage, des Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
+- c) in der Pensionsversicherung überdies in den Fällen des § 174; die Pension und allfällige Zuschüsse gebühren noch für den Monat, der dem Einlangen des Antrages gemäß § 172 Abs. 1 dieses Bundesgesetzes, gemäß § 308 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes oder gemäß § 164 Abs. 1 des Bauern-Sozialversicherungsgesetzes beim zuständigen Versicherungsträger folgt.
+(2) Der Anspruch auf eine laufende Leistung aus eigener Pensionsversicherung erlischt ferner mit dem Anfall eines Anspruches auf eine andere laufende Leistung aus eigener Pensionsversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz. Beträge, die nach Erlöschen des früheren Anspruches noch geleistet wurden, sind von den aus dem neuen Anspruch für den gleichen Zeitraum zu leistenden Beträgen einzubehalten und gegebenenfalls dem aus dem früheren Anspruch verpflichteten Versicherungsträger zu überweisen.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12098546","since":"1979-01-01"} -->
@@ -1273,6 +1329,17 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 
 **Einleitung von Maßnahmen der Rehabilitation des Versicherungsträgers**
 § 163. Der Behinderte ist vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Behinderte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
+
+## § 164
+<!-- {"label":"§ 164","id":"NOR12098661","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Übergangsgeld**
+§ 164. (1) Der Versicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 161 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Werden in den Fällen des § 194 Abs. 1 Z 2 lit. a medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
+(2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, die zu diesem Zeitpunkt gebührt hätte; ein allenfalls gebührender Zurechnungszuschlag ist ohne Anwendung des § 140 Abs. 3 zu ermitteln. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 83) zu erhöhen, und zwar für den Ehegatten um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Die Berechnungsgrundlage darf die Bemessungsgrundlage (§§ 122 Abs. 1 bzw. 126) nicht übersteigen. Das Übergangsgeld ist unter Bedachtnahme auf § 51 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
+(3) Das Übergangsgeld gemäß Abs. 2 ist mindestens im Ausmaß des jeweils in Betracht kommenden Richtsatzes für die Ausgleichszulage festzusetzen.
+(4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 149 Abs. 5 und 6 entsprechend anzuwenden.
+(5) Während der Dauer einer Ausbildung gemäß § 161 Abs. 2 Z. 1 kann der Versicherungsträger dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 159) leisten, soweit billigerweise anzunehmen ist, daß der Versicherte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
+(6) Der Versicherungsträger kann für die Dauer der Gewährung der im § 158 Abs. 2 bezeichneten medizinischen Maßnahmen der Rehabilitation an Angehörige (§ 159) dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen gewähren, wenn der Versicherte im Zusammenhang mit der Inanspruchnahme der Rehabilitation durch den Angehörigen in dieser Zeit eine erhebliche finanzielle Mehrbelastung zu tragen hat.
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR12098662","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -2244,6 +2311,77 @@ Die Anwartschaft (Pension) darf das im § 197 Abs. 5 und den darauf beruhenden R
 <!-- {"label":"§ 265","id":"NOR12098777","since":"1996-03-30","amended_by":"BGBl. Nr. 153/1996"} -->
 
 § 265. § 131a Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 tritt am 1. April 1996 in Kraft.
+
+## § 266
+<!-- {"label":"§ 266","id":"NOR12098778","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+§ 266. (1) Es treten in Kraft:
+- 1. rückwirkend mit 1. Jänner 1996 die §§ 34 Überschrift und 34 Abs. 2 in der Fassung des Art. 35 Z 4 und 5 und 34b in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996;
+- 2. mit 1. April 1996 der § 27 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996;
+- 3. mit 1. Juli 1996 die §§ 20 Abs. 2 Z 1, 22 Abs. 1 und 2, 55 Abs. 2 Z 2, 67 Abs. 4, 68 Abs. 1 lit. c, 83 Abs. 4 Z 1, 86 Abs. 5 lit. a, 99a Abs. 7, 100 Abs. 3 und 4, 111, 112 Abs. 1 Z 1 lit. e und Z 2, 113 Abs. 1 Z 2, 116 Abs. 8 bis 10, 120 Abs. 2 und 3 Z 1, 121 Z 6 lit. a, 127b Abs. 1, 128 Abs. 2 Z 1, 129 Abs. 1 und 5, 130 Abs. 3, 131 Abs. 5, 131a Abs. 5, 131b Abs. 9, 132 Abs. 1 und 2, 133 Überschrift und Abs. 1 bis 4, 133b, 160 Abs. 4, 163, 164 Abs. 2, 165, 167, 169 Abs. 2 Z 3 und Abs. 5, 172 Abs. 3 und Abs. 5 bis 7, 173, 174 Überschrift und 174, 175 Abs. 3, 176, 177 Überschrift, 177 und 239 Abs. 1 Z 1 und Abs. 12 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, § 120 Abs. 3 Z 2 lit. b in der Fassung des Art. 35 Z 21 und § 131c Überschrift und Abs. 1 in der Fassung des Art. 35 Z 48 des Bundesgesetzes BGBl. Nr. 201/1996;
+- 4. mit 1. September 1996 die §§ 120 Abs. 3 Z 2, Abs. 4 Z 2 und Abs. 6, 122 Abs. 3, 123 Abs. 1 und 4, 125, 126, 131a Abs. 1 bis 4, 139 Abs. 1 bis 6, 140 Abs. 2, 143 Abs. 4 und 6 sowie 145 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, § 120 Abs. 3 Z 2 in der Fassung des Art. 35 Z 29 und § 131c Abs. 1 in der Fassung des Art. 35 Z 47 des Bundesgesetzes BGBl. Nr. 201/1996 sowie die Aufhebung des § 120 Abs. 4 Z 3;
+- 5. mit 1. Jänner 1997 die §§ 55 Abs. 2 Z 1, 68 Abs. 1 lit. b, 72 Abs. 2 und 131 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 und die Aufhebung des § 131 Abs. 1 Z 3;
+- 6. mit 1. Jänner 1998 § 34 Überschrift und Abs. 2 in der Fassung des Art. 35 Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996.
+(2) Anstelle des verhältnismäßigen Teiles der Pension gemäß § 68 Abs. 1 lit. b letzter Halbsatz in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 gebührt Personen, die im Dezember 1996 eine Pension beziehen und bei denen der Leistungsanspruch am 31. Dezember 1996 aufrecht ist, für den Kalendermonat, in dem der Grund des Wegfalles der Pension eintritt, eine Vorschußzahlung. Die Vorschußzahlung ist in der Höhe der im Dezember 1996 ausgezahlten Pension einschließlich der Zuschüsse und Ausgleichszulage spätestens am 1. Jänner 1997 flüssigzumachen. Alle auf die Pension anzuwendenden Bestimmungen gelten auch für die Vorschußzahlung.
+(3) Abweichend von § 55 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 fallen Hinterbliebenenpensionen nach dem Tode eines Pensionsempfängers, der eine Vorschußzahlung gemäß Abs. 2 bezogen hat, mit Beginn des Kalendermonats, der dem Tod des Pensionsempfängers folgt, an. Für den Kalendermonat, in dem der Grund des Wegfalls der Hinterbliebenenpension eintritt, gebührt anstelle des verhältnismäßigen Teiles der Hinterbliebenenpension gemäß § 68 Abs. 1 lit. b letzter Halbsatz in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 eine Vorschußzahlung. Die Vorschußzahlung ist in der Höhe der erstmalig zur Auszahlung gelangenden Hinterbliebenenpension einschließlich der Zuschüsse und Ausgleichszulage spätestens am Ersten des Kalendermonats, der dem Tod des Pensionsempfängers folgt, flüssigzumachen. Zu Vorschußzahlungen, die spätestens am 1. Mai oder am 1. Oktober flüssig zu machen sind, gebührt eine Sonderzahlung. Alle auf die Pension anzuwendenden Bestimmungen gelten auch für die Vorschußzahlung.
+(4) Die §§ 99a Abs. 7, 100 Abs. 3, 160 Abs. 4 und 169 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind nur auf Fälle anzuwenden, in denen die Unterbringung nach dem 30. Juni 1996 beginnt.
+(5) Versicherte, die am 31. Dezember 1996 das 40. Lebensjahr bereits vollendet und bis zu diesem Zeitpunkt einen Antrag auf Erwerb von Ersatzzeiten gemäß § 116 Abs. 7 gestellt haben, können diese auf Grund der Beitragsgrundlage gemäß § 116 Abs. 9 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 erwerben, wobei § 116 Abs. 9 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 keine Anwendung findet. Die Entrichtung der Beiträge in Teilbeträgen ist zulässig; hiebei darf die Gesamtzahl der Teilbeträge – unter Berücksichtigung der Einkommens- und Familienverhältnisse des (der) Versicherten – das Dreifache der Anzahl der Ersatzmonate, deren Erwerb beantragt wurde, nicht überschreiten. Die Beitragshöhe ist neu festzusetzen, wenn
+- 1. die Zahlung der Teilbeträge ohne triftigen Grund unterbrochen wird oder
+- 2. der Gesamtbetrag – soweit keine Teilbeträge vereinbart wurden – nicht innerhalb von drei Monaten ab der schriftlichen Verständigung durch den Versicherungsträger über die Berechtigung zur Beitragsentrichtung entrichtet wird.
+(6) Versicherte, die vor dem 1. Juli 1996 bereits einen Antrag auf Erwerb von Ersatzzeiten gemäß § 116 Abs. 7 gestellt haben, können diese auf Grund der Beitragsgrundlage gemäß § 116 Abs. 9 in der am 30. Juni 1996 geltenden Fassung erwerben. Die Entrichtung der Beiträge in Teilbeträgen ist zulässig; hiebei darf die Gesamtzahl der Teilbeträge – unter Berücksichtigung der Einkommens- und Familienverhältnisse des (der) Versicherten – das Dreifache der Anzahl der Ersatzmonate, deren Erwerb beantragt wurde, nicht überschreiten. Die Beitragshöhe ist neu festzusetzen, wenn
+- 1. die Zahlung der Teilbeträge ohne triftigen Grund unterbrochen wird oder
+- 2. der Gesamtbetrag – soweit keine Teilbeträge vereinbart wurden – nicht innerhalb von drei Monaten ab der schriftlichen Verständigung durch den Versicherungsträger über die Berechtigung zur Beitragsentrichtung entrichtet wird.
+(7) Abweichend von § 116 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind die in den § 116 Abs. 7 genannten Zeiten mit folgender Maßgabe weiterhin ohne Beitragsentrichtung anspruchswirksam, und zwar
+- 1. bei männlichen Versicherten der Geburtsjahrgänge bis 1936 im vollen Ausmaß,
+bei männlichen Versicherten des Geburtsjahrganges 1937 mit fünf Sechsteln ihres Ausmaßes,
+bei männlichen Versicherten des Geburtsjahrganges 1938 mit zwei Dritteln ihres Ausmaßes,
+bei männlichen Versicherten des Geburtsjahrganges 1939 im halben Ausmaß,
+bei männlichen Versicherten des Geburtsjahrganges 1940 mit einem Drittel ihres Ausmaßes,
+bei männlichen Versicherten des Geburtsjahrganges 1941 mit einem Sechstel ihres Ausmaßes;
+- 2. bei weiblichen Versicherten der Geburtsjahrgänge bis 1941 im vollen Ausmaß,
+bei weiblichen Versicherten des Geburtsjahrganges 1942 mit fünf Sechsteln ihres Ausmaßes,
+bei weiblichen Versicherten des Geburtsjahrganges 1943 mit zwei Dritteln ihres Ausmaßes,
+bei weiblichen Versicherten des Geburtsjahrganges 1944 im halben Ausmaß,
+bei weiblichen Versicherten des Geburtsjahrganges 1945 mit einem Drittel ihres Ausmaßes,
+bei weiblichen Versicherten des Geburtsjahrganges 1946 mit einem Sechstel ihres Ausmaßes.
+(8) Verordnungen gemäß § 116 Abs. 9 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 können bereits nach Ablauf des Tages seiner Kundmachung erlassen werden; sie dürfen frühestens mit 1. Juli 1996 in Kraft gesetzt werden.
+(9) § 131 Abs. 1 Z 2 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1996 liegt, und zwar mit der Maßgabe, daß das Ausmaß von 450 Versicherungsmonaten
+- 1. bei männlichen Versicherten, die vor dem 1. Jänner 1937 geboren sind, durch 420 Versicherungsmonate,
+bei männlichen Versicherten, die nach dem 31. Dezember 1936 und vor dem 1. Juli 1937 geboren sind, durch 423 Versicherungsmonate,
+bei männlichen Versicherten, die nach dem 30. Juni 1937 und vor dem 1. Jänner 1938 geboren sind, durch 426 Versicherungsmonate,
+bei männlichen Versicherten, die nach dem 31. Dezember 1937 und vor dem 1. Juli 1938 geboren sind, durch 429 Versicherungsmonate,
+bei männlichen Versicherten, die nach dem 30. Juni 1938 und vor dem 1. Jänner 1939 geboren sind, durch 432 Versicherungsmonate,
+bei männlichen Versicherten, die nach dem 31. Dezember 1938 und vor dem 1. Juli 1939 geboren sind, durch 435 Versicherungsmonate,
+bei männlichen Versicherten, die nach dem 30. Juni 1939 und vor dem 1. Jänner 1940 geboren sind, durch 438 Versicherungsmonate,
+bei männlichen Versicherten, die nach dem 31. Dezember 1939 und vor dem 1. Juli 1940 geboren sind, durch 441 Versicherungsmonate,
+bei männlichen Versicherten, die nach dem 30. Juni 1940 und vor dem 1. Jänner 1941 geboren sind, durch 444 Versicherungsmonate,
+- 2. bei weiblichen Versicherten, die vor dem 1. Jänner 1942 geboren sind, durch 420 Versicherungsmonate,
+bei weiblichen Versicherten, die nach dem 31. Dezember 1941 und vor dem 1. Juli 1942 geboren sind, durch 423 Versicherungsmonate,
+bei weiblichen Versicherten, die nach dem 30. Juni 1942 und vor dem 1. Jänner 1943 geboren sind, durch 426 Versicherungsmonate,
+bei weiblichen Versicherten, die nach dem 31. Dezember 1942 und vor dem 1. Juli 1943 geboren sind, durch 429 Versicherungsmonate,
+bei weiblichen Versicherten, die nach dem 30. Juni 1943 und vor dem 1. Jänner 1944 geboren sind, durch 432 Versicherungsmonate,
+bei weiblichen Versicherten, die nach dem 31. Dezember 1943 und vor dem 1. Juli 1944 geboren sind, durch 435 Versicherungsmonate,
+bei weiblichen Versicherten, die nach dem 30. Juni 1944 und vor dem 1. Jänner 1945 geboren sind, durch 438 Versicherungsmonate,
+bei weiblichen Versicherten, die nach dem 31. Dezember 1944 und vor dem 1. Juli 1945 geboren sind, durch 441 Versicherungsmonate,
+bei weiblichen Versicherten, die nach dem 30. Juni 1945 und vor dem 1. Jänner 1946 geboren sind, durch 444 Versicherungsmonate
+zu ersetzen ist.
+(10) Für Personen, die vor dem 1. Juli 1996 in ein pensionsversicherungsfreies Dienstverhältnis aufgenommen worden sind, ist § 172 Abs. 3 in der am 30. Juni 1996 geltenden Fassung weiterhin anzuwenden. Gemäß der genannten Bestimmung erstattete Beiträge können auch nach dem 30. Juni 1996 weiterhin gemäß den §§ 175 bis 177 in der am 30. Juni 1996 geltenden Fassung an den Versicherungsträger zurückgezahlt werden.
+(11) Der gemäß § 563 Abs. 12 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 festgelegte Anpassungsfaktor von 1,000 gilt im Sinne des § 47 letzter Halbsatz auch für den Bereich des GSVG.
+(12) Personen, die im Jänner 1997 bzw. Juli 1997
+- 1. eine Ausgleichszulage gemäß § 150 Abs. 1 lit. a aa beziehen oder
+- 2. mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben und deren Gesamteinkommen (Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 151 zu berücksichtigenden Beträge) unter Anwendung der §§ 149 ff nicht die Höhe von 12 752 S übersteigt oder
+- 3. eine Ausgleichszulage gemäß § 150 Abs. 1 lit. a bb, b bzw. c beziehen oder
+- 4. nicht mit dem Ehegatten (der Ehegattin) in einem gemeinsamen Haushalt leben und deren Gesamteinkommen (Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 151 zu berücksichtigenden Beträge unter Anwendung der §§ 149 ff nicht die Höhe von 8 886 S übersteigt,
+gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusätzliche Ausgleichszulage.
+(13) Die zusätzliche Ausgleichszulage beträgt für Personen gemäß Abs. 12 Z 1 und 2 jeweils 1 500 S, für Personen gemäß Abs. 12 Z 3 und 4 jeweils 1 000 S. Falls beide Ehegatten Anspruch auf eine Pension mit Ausgleichszulage haben und im gemeinsamen Haushalt leben, gebührt die zusätzliche Ausgleichszulage zur jeweils höheren Pension. Die zusätzliche Ausgleichszulage gebührt nicht, wenn im gleichen Haushalt eine andere Person Anspruch auf die zusätzliche Ausgleichszulage zu einer Witwen(Witwer)pension hat.
+(14) Der gemäß Abs. 13 gebührende Betrag vermindert sich für je 250 S, um die das Gesamteinkommen den anzuwendenden Richtsatz gemäß § 150 Abs. 1 übersteigt, um je 250 S. Hiebei ist für Waisenpensionen jedenfalls der Richtsatz gemäß § 150 Abs. 1 lit. b anzuwenden.
+(15) Bei der Ermittlung des Nettoeinkommens (§ 149 Abs. 3) haben die Beträge gemäß Abs. 13 und die Vorschußzahlungen gemäß Abs. 2 und 3 außer Betracht zu bleiben.
+(Anm.: Abs. 16 wurde nicht vergeben)
+(17) § 156 ist für die zusätzliche Ausgleichszulage nicht anzuwenden. Der Aufwand ist vom Bund zu tragen.
+(18) Für Personen, die am 1. September 1996 das 60. Lebensjahr (bei Männern) bzw. das 55. Lebensjahr (bei Frauen) bereits vollendet haben, sind die Bestimmungen über die Pensionsberechnung nach der am 31. August 1996 geltenden Rechtslage weiterhin anzuwenden.
+(19) Bei Versicherungsfällen mit einem Stichtag vom 1. September 1996 bis zum 1. Dezember 1996 ist § 259 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 336/1993 mit der Maßgabe anzuwenden, daß an die Stelle der für die Bemessung der Pension maßgeblichen Bestimmungen, die ab 1. Juli 1993 gegolten haben, jene Bestimmungen treten, die am 1. September 1996 gemäß dem Bundesgesetz BGBl. Nr. 201/1996 in Kraft treten; § 259 Abs. 7 in der Fassung des Bundesgesetzes BGBl. Nr. 336/1993 ist mit der Maßgabe anzuwenden, daß anstelle der Pension, die auf Grund der ab 1. Juli 1993 geltenden Rechtslage gebühren würde, jene Pension tritt, die ab 1. September 1996 gebühren würde.
+(20) Für weibliche Versicherte, die am 1. September 1996 das 55. Lebensjahr bereits vollendet haben, ist § 131c in Verbindung mit § 120 in der am 31. August 1996 geltenden Fassung weiterhin anzuwenden.
+(21) Für Personen, denen vor dem 1. Jänner 1996 ein Arbeitslosengeld gemäß § 18 Abs. 2 lit. c des Arbeitslosenversicherungsgesetzes 1977 in der am 31. Juli 1993 geltenden Fassung zuerkannt wurde, ist § 131c Abs. 1 in der am 31. August 1996 geltenden Fassung weiterhin anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
