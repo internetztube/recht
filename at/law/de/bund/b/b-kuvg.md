@@ -318,6 +318,13 @@ der Beitragsgrundlage.
 - 4. wenn und solange der (die) Angehörige den Versicherten (die Versicherte) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
 (4) Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 292 ASVG des (der) Versicherten den Richtsatz nach § 293 Abs. 1 lit. a aa ASVG nicht übersteigt.
 
+## § 20c
+<!-- {"label":"§ 20c","id":"NOR40043418","since":"2004-01-01"} -->
+
+**Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung**
+§ 20c. (1) Für in der Krankenversicherung pflichtversicherte und Versicherte nach § 1 Abs. 1 Z 7, 12, 14 lit. b und 18 sowie § 7 Abs. 2 Z 3 ist ein Ergänzungsbeitrag im Ausmaß von 0,1% der Beitragsgrundlage (des Ruhegenusses) zur Finanzierung unfallbedingter Leistungen der Krankenversicherung zu entrichten. Dieser Beitrag entfällt zur Gänze auf den (die) Versicherte(n).
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12095484","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
 
