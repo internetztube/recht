@@ -26,6 +26,13 @@ language_status: "official"
 (2) Dienstnehmer, die Barlohn nicht unmittelbar vom Dienstgeber erhalten, haben den Beitrag wöchentlich an den Dienstgeber abzuführen.
 (3) Bis zur Abfuhr an die einhebende Stelle ist der vom Dienstgeber einbehaltene oder an ihn abgeführte Beitrag des Dienstnehmers ein dem Dienstgeber anvertrautes Gut. Der Beitrag des Dienstnehmers gilt als im Abzugswege einbehalten, wenn dem Dienstnehmer nur das um seinen Beitrag verkürzte Entgelt ausbezahlt wurde.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12145437","since":"1954-08-01","amended_by":"BGBl. Nr. 155/1954"} -->
+
+§ 6. (1) Soweit die Wohnbauförderungsbeiträge nicht von einem Versicherungsträger nach § 5 einzuheben sind, haben die beitragspflichtigen Dienstgeber die Beiträge nach § 3 jeweils bis zum Fünfzehnten des der Zahlung des Entgeltes nachfolgenden Monates unmittelbar an den Bundes-Wohn- und Siedlungsfonds abzuführen. Die Bestimmung des § 5 Abs. 5 letzter Satz gilt sinngemäß.
+(2) Gleichzeitig mit der Abfuhr hat der Dienstgeber (Abs. 1) dem Bundes-Wohn- und Siedlungsfonds eine schriftliche Mitteilung zu machen, die den Zeitraum, auf den sich die Beitragsleistung bezieht, die Anzahl der beitragspflichtigen Dienstnehmer sowie die Summe der abgeführten Beiträge zu enthalten hat.
+(3) Gemeindeverbände und Gemeinden, die nicht mehr als zehn in einem öffentlich-rechtlichen Dienstverhältnis stehende Bedienstete beschäftigen, die nicht bei der Krankenversicherungsanstalt der Bundesangestellten krankenversichert sind, haben die gemäß § 3 zu leistenden Beiträge unbeschadet der Bestimmungen des § 4 Abs. 1 halbjährlich im nachhinein, und zwar jeweils bis längstens 15. Juni und 15. Dezember jedes Jahr abzurechnen und an den Bundes-Wohn- und Siedlungsfonds einzuzahlen.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12145438","since":"1952-01-01"} -->
 
