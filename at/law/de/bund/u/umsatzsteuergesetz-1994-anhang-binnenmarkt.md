@@ -13,7 +13,7 @@ language_status: "official"
 # Umsatzsteuergesetz 1994 – Anhang (Binnenmarkt)
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12054862","since":"1996-12-31","amended_by":"BGBl. Nr. 756/1996"} -->
+<!-- {"label":"Art. 1","id":"NOR12057907","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Innergemeinschaftlicher Erwerb**
 Art. 1. (1) Der Umsatzsteuer unterliegt auch der innergemeinschaftliche Erwerb im Inland gegen Entgelt.
@@ -42,7 +42,7 @@ Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in
   - a) ein Unternehmer, der nur steuerfreie Umsätze ausführt, die zum Ausschluß vom Vorsteuerabzug führen,
   - b) ein Unternehmer, der den Gegenstand zur Ausführung von Umsätzen verwendet, für die die Steuer nach den Durchschnittssätzen des § 22 festgesetzt ist, oder
   - c) eine juristische Person, die nicht Unternehmer ist oder die den Gegenstand nicht für ihr Unternehmen erwirbt, und
-- 2. der Gesamtbetrag der Entgelte für Erwerbe im Sinne des Abs. 2 Z 1 und des Abs. 3 hat den Betrag von 150 000 S im vorangegangenen Kalenderjahr nicht überstiegen und wird diesen Betrag im laufenden Kalenderjahr voraussichtlich nicht übersteigen (Erwerbsschwelle). In die Erwerbsschwelle sind die Entgelte für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren nicht einzubeziehen.
+- 2. der Gesamtbetrag der Entgelte für Erwerbe im Sinne des Abs. 2 Z 1 und des Abs. 3 hat den Betrag von 150 000 S im vorangegangenen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen (Erwerbsschwelle); ab dem Entgelt für den Erwerb, mit dem im laufenden Jahr die Erwerbsschwelle überstiegen wird, unterliegt der Erwerb der Besteuerung. In die Erwerbsschwelle sind die Entgelte für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren nicht einzubeziehen.
 (5) Der Erwerber kann auf die Anwendung des Abs. 4 verzichten. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, schriftlich zu erklären und bindet den Erwerber mindestens für zwei Kalenderjahre. Die Erklärung kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
 (6) Abs. 4 gilt nicht für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren. Verbrauchsteuerpflichtige Waren im Sinne dieses Gesetzes sind Mineralöle, Alkohol und alkoholische Getränke sowie Tabakwaren.
 Erwerb neuer Fahrzeuge
@@ -69,7 +69,7 @@ Diese Einrichtungen gelten nicht als Erwerber im Sinne des Abs. 2 Z 2. Die Abs. 
 Art. 2. Wer im Inland ein neues Fahrzeug liefert, das bei der Lieferung in das übrige Gemeinschaftsgebiet gelangt, wird, wenn er nicht Unternehmer im Sinne des § 2 ist, für diese Lieferung wie ein Unternehmer behandelt. Dasselbe gilt, wenn der Lieferer eines neuen Fahrzeugs Unternehmer im Sinne des § 2 ist und die Lieferung nicht im Rahmen des Unternehmens ausführt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12054863","since":"1996-12-31","amended_by":"BGBl. Nr. 756/1996"} -->
+<!-- {"label":"Art. 3","id":"NOR12057908","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Lieferung**
 Art. 3. (1) Als Lieferung gegen Entgelt gilt:
@@ -92,7 +92,7 @@ Versandhandel
   - c) ein Unternehmer ist, der nach dem Recht des für die Besteuerung zuständigen Mitgliedstaates die Pauschalregelung für landwirtschaftliche Erzeuger anwendet, oder
   - d) eine juristische Person ist, die nicht Unternehmer ist oder die den Gegenstand nicht für ihr Unternehmen erwirbt,
 und als einer der in den lit. a bis d genannten Abnehmer weder die maßgebende Erwerbsschwelle (Art. 1 Abs. 4 Z 2) überschreitet noch auf ihre Anwendung verzichtet. Im Fall der Beendigung der Beförderung oder Versendung im Gebiet eines anderen Mitgliedstaates ist die von diesem Mitgliedstaat festgesetzte Erwerbsschwelle maßgebend.
-(5) Der Gesamtbetrag der Entgelte, der den Lieferungen in den jeweiligen Mitgliedstaat zuzurechnen ist, muß bei dem Lieferer im vorangegangenen oder voraussichtlich im laufenden Kalenderjahr die maßgebende Lieferschwelle übersteigen. Maßgebende Lieferschwelle ist
+(5) Abs. 3 ist anzuwenden, wenn der Gesamtbetrag der Entgelte, der den Lieferungen in den jeweiligen Mitgliedstaat zuzurechnen ist, bei dem Lieferer im vorangegangenen Kalenderjahr die maßgebliche Lieferschwelle überstiegen hat. Weiters ist Abs. 3 ab dem Entgelt für die Lieferung, mit dem im laufenden Kalenderjahr die Lieferschwelle überstiegen wird, anzuwenden. Maßgebende Lieferschwelle ist
 - 1. im Fall der Beendigung der Beförderung oder Versendung im Inland der Betrag von 1,4 Millionen Schilling,
 - 2. im Fall der Beendigung der Beförderung oder Versendung im Gebiet eines anderen Mitgliedstaates der von diesem Mitgliedstaat festgesetzte Betrag.
 (6) Wird die maßgebliche Lieferschwelle nicht überschritten, gilt die Lieferung auch dann am Ort der Beendigung der Beförderung oder Versendung als ausgeführt, wenn der Lieferer auf die Anwendung des Abs. 5 verzichtet. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals eine Lieferung im Sinne des Abs. 3 getätigt worden ist, schriftlich zu erklären. Er bindet den Lieferer mindestens für zwei Kalenderjahre. Die Erklärung kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals eine Lieferung im Sinne des Abs. 3 getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
@@ -124,12 +124,12 @@ Art. 4. (1) Bei dem innergemeinschaftlichen Erwerb sind Verbrauchsteuern, die vo
 (2) Der Umsatz wird bei Verbringen eines Gegenstandes im Sinne des Art. 1 Abs. 3 Z 1 und Art. 3 Abs. 1 Z 1 gemäß § 4 Abs. 8 lit. a bemessen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12054865","since":"1996-12-31","amended_by":"BGBl. Nr. 756/1996"} -->
+<!-- {"label":"Art. 6","id":"NOR12057909","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Steuerbefreiungen**
 Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7).
 (2) Steuerfrei ist der innergemeinschaftliche Erwerb
-- 1. der in § 6 Abs. 1 Z 8 lit. f bis k sowie in Z 21 bezeichneten Gegenstände,
+- 1. der in § 6 Abs. 1 Z 8 lit. f bis j sowie in Z 21 bezeichneten Gegenstände,
 - 2. der in § 6 Abs. 1 Z 4 und Z 8 lit. b und d, in § 9 Abs. 1 Z 1, 2 und 3 sowie der in § 9 Abs. 2 Z 1, 2 und 3 bezeichneten Gegenstände unter den in diesen Vorschriften bezeichneten Voraussetzungen,
 - 3. der Gegenstände, deren Einfuhr (§ 1 Abs. 1 Z 3) nach den für die Einfuhrumsatzsteuer geltenden Vorschriften steuerfrei wäre,
 - 4. der Gegenstände, die zur Ausführung von steuerfreien Umsätzen verwendet werden, für die der Ausschluß vom Vorsteuerabzug nach § 12 Abs. 3 nicht eintritt.
@@ -255,12 +255,24 @@ Art. 24. (1) Die Differenzbesteuerung gemäß § 24 findet keine Anwendung,
 (2) Der innergemeinschaftliche Erwerb unterliegt nicht der Umsatzsteuer, wenn auf die Lieferung der Gegenstände an den Erwerber im Sinne des Art. 1 Abs. 2 im übrigen Gemeinschaftsgebiet die Differenzbesteuerung (§ 24) angewendet worden ist.
 (3) Die Anwendung des Art. 3 Abs. 3 und die Steuerbefreiung für innergemeinschaftliche Lieferungen (Art. 7 Abs. 1) sind bei der Differenzbesteuerung (§ 24) ausgeschlossen.
 
+## Art. 24a
+<!-- {"label":"Art. 24a","id":"NOR12057910","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+
+**Sonderregelung für Anlagegold**
+Art. 24a. Die Bestimmungen des § 24a Abs. 1 lit. b und § 24a Abs. 2 lit. a gelten auch für den innergemeinschaftlichen Erwerb.
+
+## Art. 24b
+<!-- {"label":"Art. 24b","id":"NOR12057911","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+
+**Zoll- und Steuerlager**
+Art. 24b. Die Verordnungsermächtigung des § 24b gilt sinngemäß für Erwerbe von Gegenständen, die in eine im § 24b Abs. 1 Z 2 genannte Regelung überführt werden sollen.
+
 ## Art. 25
-<!-- {"label":"Art. 25","id":"NOR12054214","since":"1995-01-01"} -->
+<!-- {"label":"Art. 25","id":"NOR12057912","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 Dreiecksgeschäft
 Begriff
-Art. 25. (1) Ein Dreiecksgeschäft liegt vor, wenn bei einem Reihengeschäft drei Unternehmer in drei verschiedenen Mitgliedstaaten unter den in Abs. 3 genannten Voraussetzungen beteiligt sind.
+Art. 25. (1) Ein Dreiecksgeschäft liegt vor, wenn drei Unternehmer in drei verschiedenen Mitgliedstaaten über denselben Gegenstand Umsatzgeschäfte abschließen, dieser Gegenstand unmittelbar vom ersten Lieferer an den letzten Abnehmer gelangt und die in Abs. 3 genannten Voraussetzungen erfüllt werden. Das gilt auch, wenn der letzte Abnehmer eine juristische Person ist, die nicht Unternehmer ist oder den Gegenstand nicht für ihr Unternehmen erwirbt.
 Ort des innergemeinschaftlichen Erwerbs beim Dreiecksgeschäft
 (2) Der innergemeinschaftliche Erwerb im Sinne des Art. 3 Abs. 8 zweiter Satz gilt als besteuert, wenn der Unternehmer (Erwerber) nachweist, daß ein Dreiecksgeschäft vorliegt und daß er seiner Erklärungspflicht gemäß Abs. 6 nachgekommen ist. Kommt der Unternehmer seiner Erklärungspflicht nicht nach, fällt die Steuerfreiheit rückwirkend weg.
 Steuerbefreiung beim innergemeinschaftlichen Erwerb von Gegenständen
@@ -268,7 +280,7 @@ Steuerbefreiung beim innergemeinschaftlichen Erwerb von Gegenständen
 - a) Der Unternehmer (Erwerber) hat keinen Wohnsitz oder Sitz im Inland, wird jedoch im Gemeinschaftsgebiet zur Umsatzsteuer erfaßt;
 - b) der Erwerb erfolgt für Zwecke einer anschließenden Lieferung des Unternehmers (Erwerbers) im Inland an einen Unternehmer oder eine juristische Person, der bzw. die für Zwecke der Umsatzsteuer im Inland erfaßt ist;
 - c) die erworbenen Gegenstände stammen aus einem anderen Mitgliedstaat als jenem, in dem der Unternehmer (Erwerber) zur Umsatzsteuer erfaßt wird;
-- d) die Verfügungsmacht über die erworbenen Gegenstände wird unmittelbar vom ersten Unternehmer dem letzten Abnehmer (Empfänger) verschafft;
+- d) die Verfügungsmacht über die erworbenen Gegenstände wird unmittelbar vom ersten Unternehmer oder ersten Abnehmer dem letzten Abnehmer (Empfänger) verschafft;
 - e) die Steuer wird gemäß Abs. 5 vom Empfänger geschuldet.
 Rechnungsausstellung durch den Erwerber
 (4) Die Rechnung muß bei Anwendung der Befreiung des Abs. 3 zusätzlich folgende Angaben enthalten:
