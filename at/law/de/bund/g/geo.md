@@ -2559,14 +2559,6 @@ zu b) die Empfangsbestätigung des Empfängers oder die Abschreibungsverfügung 
 (2) Die Aufsicht über die Bücherei ist, wenn sie nicht vom Gerichtsvorsteher selbst geführt wird, einem Richter zu übertragen.
 (3) Die Bücherei ist sorgfältig in Ordnung zu halten, die Bücherverzeichnisse sind fortlaufend zu ergänzen; über die Entlehnungen sind geeignete Vormerke zu führen.
 
-## § 273
-<!-- {"label":"§ 273","id":"NOR12004118","since":"1995-02-11"} -->
-
-5. Kapitel.
-Postscheckverkehr der Gerichte.
-§ 273. Allgemeine Bestimmungen.
-(Anm.: aufgehoben durch Art. I Z 4, BGBl. Nr. 105/1995)
-
 ## § 274
 <!-- {"label":"§ 274","id":"NOR12004119","since":"1953-01-01"} -->
 
