@@ -43,11 +43,11 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12054979","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 4","id":"NOR12055703","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 **§ 4. Ausnahmen von der Besteuerung.**
 (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
-- 1. für die im § 6 Abs. 1 Z 1 bezeichneten Versicherungen (ausgenommen Erbschaftssteuerversicherungen), wenn die Versicherungssumme 10.000 S oder die versicherte Jahresrente 2400 S nicht übersteigt;
+(Anm.: Z 1 aufgehoben durch BGBl. Nr. 797/1996)
   - 2. a) für Versicherungen, die nach den sozialversicherungsrechtlichen Vorschriften zu behandeln sind,
   - b) für Alters-, Invaliditäts-, Hinterbliebenen-, Unfall- und Krankenversicherungen, die bei Versorgungseinrichtungen der Kammern selbständig Erwerbstätiger sowie bei der Pharmazeutischen Gehaltskasse für Österreich eingegangen werden,
   - c) für Alters-, Invaliditäts-, Hinterbliebenen-, Unfall- und Krankenversicherungen, die bei von Gebietskörperschaften für ihre Bediensteten geschaffenen Versorgungseinrichtungen eingegangen werden, soweit auf Grund öffentlich-rechtlicher Vorschriften eine Verpflichtung zum Eingehen einer solchen Versicherung besteht;
@@ -98,16 +98,22 @@ language_status: "official"
 (7) Bei der Berechnung der Steuer für die einzelne Versicherung sind die vom Versicherungsentgelt und von der Versicherungssumme zu berechnende Versicherungssteuer sowie die motorbezogene Versicherungssteuer jeweils auf einen vollen Schillingbetrag zu runden; hiebei werden Beträge von weniger als 50 Groschen abgerundet. Beträge ab einschließlich 50 Groschen aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12054981","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 6","id":"NOR12055704","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 § 6. Steuersatz.
 (1) Die Steuer beträgt:
 - 1. bei der Lebens- und Invaliditätsversicherung (Kapital- und Rentenversicherungen aller Art) und bei ähnlichen Versicherungen:
-  - a) 11 vH des Versicherungsentgeltes für Kapitalversicherungen einschließlich fondsgebundene Lebensversicherungen auf den Er- oder den Er- und Ablebensfall sowie für Rentenversicherungen, bei denen auch das Risiko des Ablebens mitversichert ist, mit einer Höchstlaufzeit von weniger als zehn Jahren, wenn keine laufende, im wesentlichen gleichbleibende Prämienzahlung vereinbart ist,
+  - a) 11 vH des Versicherungsentgeltes für Kapitalversicherungen einschließlich fondsgebundene Lebensversicherungen auf den Er- oder den Er- und Ablebensfall mit einer Höchstlaufzeit von weniger als zehn Jahren, wenn keine laufende, im wesentlichen gleichbleibende Prämienzahlung vereinbart ist,
   - b) 4 vH des Versicherungsentgeltes in allen übrigen Fällen,
 - 2. bei der Alters-, Hinterbliebenen- und Invaliditätsversorgung im Sinne des Pensionskassengesetzes 2,5 vH der Beiträge,
 - 3. bei der Krankenversicherung 1 v. H. des Versicherungsentgeltes,
 - 4. bei den anderen Versicherungen mit Ausnahme der im Abs. 2 bezeichneten Versicherungen 11 vH des Versicherungsentgeltes.
+(1a) Bei Lebensversicherungen unterliegt das gezahlte Versicherungsentgelt nachträglich einer weiteren Steuer von 7 vH, wenn
+- 1. das Versicherungsverhältnis in welcher Weise immer in eine in Abs. 1 Z 1 lit. a bezeichnete Versicherung verändert wird;
+- 2. bei einem Versicherungsverhältnis, bei dem keine laufende, im wesentlichen gleichbleibende Prämienzahlung vereinbart ist,
+  - a) im Fall einer Kapitalversicherung einschließlich einer fondsgebundenen Lebensversicherung oder einer Rentenversicherung vor Ablauf von zehn Jahren ab Vertragsabschluß ein Rückkauf erfolgt und die Versicherung dem Steuersatz des Abs. 1 Z 1 lit. b unterlegen hat;
+  - b) im Fall einer Rentenversicherung, bei der der Beginn der Rentenzahlungen vor Ablauf von zehn Jahren ab Vertragsabschluß vereinbart ist, diese mit einer Kapitalzahlung abgefunden wird.
+Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehenden Versicherungsvertrages, der dem Steuersatz des Abs. 1 Z 1 lit. b unterliegt, auf insgesamt mehr als das Zweifache der ursprünglichen Versicherungssumme gegen eine nicht laufende, im wesentlichen gleichbleibende Prämienzahlung für die Frage der Versicherungssteuerpflicht gemäß Abs. 1 Z 1 lit. a als selbständiger Abschluß eines neuen Versicherungsvertrages. Wird das Zweifache der Versicherungssumme erst nach mehrmaligen Aufstockungen überschritten, so unterliegt das gezahlte Versicherungsentgelt für die vorangegangenen Aufstockungen nachträglich einer weiteren Versicherungssteuer von 7 vH.
 (2) Bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnissen gegen Hagelschaden beträgt die Steuer für jedes Versicherungsjahr 20 Groschen für je 1000 S der Versicherungssumme oder einen Teil davon.
 (3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages über die Kraftfahrzeug-Haftpflichtversicherung gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung (motorbezogene Versicherungssteuer) bei
 - a) Krafträdern um 0,22 S je Kubikzentimeter Hubraum;
@@ -175,7 +181,7 @@ language_status: "official"
 Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12054984","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 12","id":"NOR12055705","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 § 12. Vollziehung und Aufhebung bisher geltender Rechtsvorschriften.
 (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
@@ -194,6 +200,7 @@ Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb i
   - b) Personenkraftwagen und Kombinationskraftwagen, für die ein Wechselkennzeichen zugewiesen ist, und wenigstens eines davon ein anderes Kraftfahrzeug als ein Personenkraftwagen oder Kombinationskraftwagen ist,
   - c) haftpflichtversicherte Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen der in § 59 Abs. 2 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung angeführten Fahrzeugbesitzer,
 die vor dem 1. Jänner 1997 fällig geworden sind, sind die Bestimmungen über die motorbezogene Versicherungssteuer in der am 1. Jänner 1997 geltenden Fassung auch dann und soweit anzuwenden, als die Zahlung des Versicherungsentgeltes Versicherungszeiträume betrifft, die nach dem 31. Dezember 1996 liegen. Der Versicherungsnehmer hat die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer bei Aufforderung an den Versicherer zu bezahlen. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung gelten entsprechend. Die Aufforderung hat so rechtzeitig zu ergehen, daß die Versicherungssteuer vom Versicherungsnehmer bis 25. März 1997 entrichtet werden kann. Der Versicherer haftet für die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer; die Haftung entfällt, wenn der Versicherer gemäß § 38 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung vom Versicherungsvertrag zurückgetreten ist oder dem Versicherungsnehmer eine Zahlungsfrist im Sinne des § 39 Abs. 1 Versicherungsvertragsgesetz bestimmt hat.
+- 11. § 4 Abs. 1 Z 1 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 ist auf die Zahlung von Versicherungsentgelten für Versicherungsverträge anzuwenden, die vor dem 1. Jänner 1997 abgeschlossen wurden. § 6 Abs. 1 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist auf die Zahlung von Versicherungsentgelten anzuwenden, die nach dem 31. Mai 1996 fällig wurden. § 6 Abs. 1a erster Satz ist auf Versicherungsverträge anzuwenden, die nach dem 31. Oktober 1996 abgeschlossen worden sind; § 6 Abs. 1a zweiter und dritter Satz ist auf die Zahlung von Versicherungsentgelten anzuwenden, die nach dem 31. Oktober 1996 erfolgen.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
