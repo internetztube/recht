@@ -261,6 +261,14 @@ Artikel V
 (4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
 (5) Auf die nach Abs. 1 bis 4 zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß anzuwenden.
 
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12160036","since":"1988-07-01"} -->
+
+**Artikel VI**
+Das Bezügegesetz, BGBl. Nr. 273/1972, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 262/1988, wird wie folgt geändert:
+(1) Die Bezüge, die den im § 1 Abs. 1 des Bezügegesetzes genannten obersten Organen gebühren, sind für die Zeit vom 1. Juli 1988 bis zum 31. Dezember 1988 auf der Bemessungsgrundlage des Gehaltes eines Bundesbeamten des Dienststandes der Allgemeinen Verwaltung, Dienstklasse IX, im Jahre 1987 zu ermitteln.
+(2) Abs. 1 ist bei der Ermittlung der Ruhe- und Versorgungsbezüge, die gemäß Abschnitt II und III des Bezügegesetzes gebühren, sinngemäß anzuwenden.
+
 ## Art. 6 § 35
 <!-- {"label":"Art. 6 § 35","id":"NOR12007583","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
 
