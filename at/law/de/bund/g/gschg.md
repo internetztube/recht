@@ -29,7 +29,7 @@ language_status: "official"
 - 4. gegen die ein Strafverfahren wegen des Verdachtes einer gerichtlich strafbaren Handlung anhängig ist, die von Amts wegen zu verfolgen und mit mehr als sechs Monaten Freiheitsstrafe bedroht ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12035406","since":"1991-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12037616","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 § 3. Als Geschworene oder Schöffen sind nicht zu berufen:
 - 1. der Bundespräsident,
@@ -38,7 +38,7 @@ language_status: "official"
 - 4. Geistliche und Ordenspersonen der gesetzlich anerkannten Kirchen und Religionsgesellschaften,
 - 5. Richter, Staatsanwälte, Notare, Rechtsanwälte, die Anwärter dieser Berufe, andere in die Verteidigerliste eingetragene Personen und hauptamtlich tätige Bewährungshelfer,
 - 6. Bedienstete der Bundesministerien für Inneres und für Justiz sowie deren nachgeordneter Bundesdienststellen und Angehörige eines Gemeindewachkörpers,
-- 7. Personen, die keinen ordentlichen Wohnsitz im Inland haben.
+- 7. Personen, die keinen Hauptwohnsitz im Inland haben.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12035407","since":"1991-01-01"} -->
@@ -49,10 +49,10 @@ language_status: "official"
 - 2. Personen, bei denen die Erfüllung ihrer Pflicht als Geschworene oder Schöffen mit einer unverhältnismäßigen persönlichen oder wirtschaftlichen Belastung für sie selbst oder Dritte oder mit einer schwerwiegenden und nicht anders abwendbaren Gefährdung öffentlicher Interessen verbunden wäre.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12035408","since":"1991-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR12037617","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
-Verfahren der Gemeinden
-§ 5. (1) Der Bürgermeister oder eine von ihm bestimmte oder sonst zu seiner Vertretung befugte Person hat jedes zweite Jahr die Namen von fünf (in Wien zehn) von tausend der in der Wählerevidenz (§ 1 des Wählerevidenzgesetzes 1973, BGBl. Nr. 601) enthaltenen Personen durch ein Zufallsverfahren zu ermitteln. Diese Auslosung hat so zu geschehen, daß die Auswahl einer jeden in Betracht kommenden Person mit annähernd gleicher Wahrscheinlichkeit möglich ist. Sie hat entweder durch ein automationsunterstütztes Datenprogramm oder auf eine andere, willkürliche Beeinflussung ausschließende Weise zu erfolgen. Personen, die die Voraussetzungen des § 1 Abs. 2 nicht erfüllen oder keinen ordentlichen Wohnsitz im Inland haben (§ 3 Z 7), sind nicht zu berücksichtigen.
+**Verfahren der Gemeinden**
+§ 5. (1) Der Bürgermeister oder eine von ihm bestimmte oder sonst zu seiner Vertretung befugte Person hat jedes zweite Jahr die Namen von fünf (in Wien zehn) von tausend der in der Wählerevidenz (§ 1 des Wählerevidenzgesetzes 1973, BGBl. Nr. 601) enthaltenen Personen durch ein Zufallsverfahren zu ermitteln. Diese Auslosung hat so zu geschehen, daß die Auswahl einer jeden in Betracht kommenden Person mit annähernd gleicher Wahrscheinlichkeit möglich ist. Sie hat entweder durch ein automationsunterstütztes Datenprogramm oder auf eine andere, willkürliche Beeinflussung ausschließende Weise zu erfolgen. Personen, die die Voraussetzungen des § 1 Abs. 2 nicht erfüllen oder keinen Hauptwohnsitz im Inland haben (§ 3 Z 7), sind nicht zu berücksichtigen.
 (2) Die im Abs. 1 genannte Amtshandlung ist zuvor in ortsüblicher Weise, jedenfalls aber durch öffentlichen Anschlag, kundzumachen. Die Amtshandlung ist öffentlich; über sie ist eine Niederschrift abzufassen.
 (3) Der Bürgermeister hat ein fortlaufend numeriertes, alphabetisch geordnetes Verzeichnis der ausgelosten Personen in einem allgemein zugänglichen Raum der Gemeinde mindestens acht Tage lang zur öffentlichen Einsicht aufzulegen. Es hat Vor- und Familiennamen, Geburtsdatum und Wohnanschrift der eingetragenen Personen zu enthalten. Die Auflegung des Verzeichnisses ist vorher in ortsüblicher Weise, jedenfalls aber durch öffentlichen Anschlag, kundzutun. Die Kundmachung hat eine Belehrung über das Einspruchsrecht und das Recht, Befreiungsgründe geltend zu machen, zu enthalten.
 (4) Jedermann kann innerhalb der Auflegungsfrist wegen der Eintragung von Personen, die die persönlichen Voraussetzungen für das Amt eines Geschworenen oder Schöffen (§§ 1 bis 3) nicht erfüllen, schriftlich oder mündlich Einspruch erheben. Die eingetragenen Personen können überdies in gleicher Weise einen Befreiungsantrag (§ 4) stellen.
