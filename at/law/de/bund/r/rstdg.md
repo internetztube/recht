@@ -1002,13 +1002,13 @@ Verfall des Erholungsurlaubes
 § 73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des nächstfolgenden Kalenderjahres ein.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12094634","since":"1984-10-13","amended_by":"BGBl. Nr. 395/1984"} -->
+<!-- {"label":"§ 74","id":"NOR12114071","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Sonderurlaub
 § 74. (1) Dem Richter kann auf sein Ansuchen aus wichtigen persönlichen oder familiären Gründen oder aus einem sonstigen besonderen Anlaß ein Sonderurlaub gewährt werden.
 (2) Für die Zeit des Sonderurlaubes behält der Richter den Anspruch auf die vollen Bezüge.
 (3) Der Sonderurlaub darf nur gewährt werden, wenn keine zwingenden dienstlichen Erfordernisse entgegenstehen. Der Sonderurlaub darf die dem Anlaß angemessene Dauer nicht übersteigen. Er ist in den Erholungsurlaub nicht einzurechnen.
-(4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+(4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundesministers für Finanzen.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12106089","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
@@ -1945,14 +1945,14 @@ Gleichbehandlung
 Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12110638","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"Art. 6","id":"NOR12114070","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Artikel VI
 Automationsunterstützte Datenverarbeitung
 (1) Der Bundesminister für Justiz ist ermächtigt, die dienstrechtlichen, besoldungsrechtlichen, ausbildungsbezogenen und sonstigen mit dem Dienstverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten der Richter und Richteramtsanwärter automationsunterstützt zu verarbeiten.
 Soweit eine derartige Verarbeitung nicht als Standardverarbeitung im Sinne des § 8 Abs. 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978, zu melden ist, darf sie erst nach ihrer Registrierung im Datenverarbeitungsregister aufgenommen werden.
-(2) Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, soweit dies zur Wahrnehmung der ihnen in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von Abs. 1 erfaßten Personaldatensysteme direkt Einsicht zu nehmen.
-(3) Der Bundeskanzler und der Bundesminister für Finanzen sind weiters ermächtigt, Daten aus den von Abs. 1 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
+(2) Der Bundesminister für Finanzen ist ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von Abs. 1 erfaßten Personaldatensysteme direkt Einsicht zu nehmen.
+(3) Der Bundesminister für Finanzen ist weiters ermächtigt, Daten aus den von Abs. 1 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161491","since":"1988-01-01"} -->
