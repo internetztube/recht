@@ -240,7 +240,7 @@ Lärm und Erschütterungen
 (3) An Arbeitsplätzen muß das Ausmaß von Erschütterungen, die auf den menschlichen Körper übertragen werden können, durch geeignete Maßnahmen möglichst niedrig gehalten werden. Bei Arbeiten mit Betriebseinrichtungen und Betriebsmitteln, wie Schlagwerkzeugen oder Kettensägen, müssen gesundheitsgefährdende Erschütterungen durch entsprechende Vorkehrungen, wie Beistellung geeigneter Einrichtungen und Mittel oder Regelung der Beschäftigungsdauer, möglichst vermieden werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40044994","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
+<!-- {"label":"§ 19","id":"NOR40054935","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
 Allgemeine Bestimmungen über Arbeitsstoffe
 § 19. (1) Ist für den Arbeitgeber aus der Zusammensetzung und der Art der Anwendung von Arbeitsstoffen nicht sicher erkennbar, daß die Anwendung dieser Arbeitsstoffe ohne Gefahr für Leben und Gesundheit der Arbeitnehmer möglich ist, hat er diese Arbeitsstoffe vor deren Anwendung dem Arbeitsinspektorat unter Angabe der Handels- oder sonstigen Bezeichnung, des Erzeugers oder Vertreibers sowie des Ortes und der Art der Anwendung bekanntzugeben.
@@ -248,20 +248,20 @@ Allgemeine Bestimmungen über Arbeitsstoffe
 - 1. in gekennzeichneten Originalbehältnissen oder
 - 2. in sonstigen geeigneten Behältnissen, die nach den genannten Rechtsvorschriften gekennzeichnet sind.
 (3) Abgesaugte Gase, Dämpfe oder Stäube sind so abzuleiten, daß Arbeitnehmer nicht gefährdet sind. Absaugeanlagen sind nach Bedarf zu reinigen.
-(4) Vor der erstmaligen Inbetriebnahme von Absaugeanlagen gemäß § 20 Abs. 8, § 21 Abs. 3 und § 98 Abs. 8 ist deren Wirksamkeit durch Messungen nachzuweisen. Die Messungen sind von einer fachkundigen Person durchzuführen. Die Absaugeanlagen dürfen erst in Betrieb genommen werden, wenn der Nachweis der Wirksamkeit, zB im Rahmen eines Probebetriebes, erbracht wird. Absaugeanlagen sind mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Über das Ergebnis der Messungen und Prüfungen sind Vormerke zu führen.
+(4) Vor der erstmaligen Inbetriebnahme von Absaugeanlagen gemäß § 21 Abs. 3 und § 98 Abs. 8 ist deren Wirksamkeit durch Messungen nachzuweisen. Die Messungen sind von einer fachkundigen Person durchzuführen. Die Absaugeanlagen dürfen erst in Betrieb genommen werden, wenn der Nachweis der Wirksamkeit, zB im Rahmen eines Probebetriebes, erbracht wird. Absaugeanlagen sind mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151) zu unterziehen. Über das Ergebnis der Messungen und Prüfungen sind Vormerke zu führen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12108450","since":"1995-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40054936","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
-Brandgefährliche und explosionsgefährliche Arbeitsstoffe
+**Brandgefährliche und explosionsgefährliche Arbeitsstoffe**
 § 20. (1) Arbeitsvorgänge und Arbeitsverfahren, bei denen brandgefährliche oder explosionsgefährliche Arbeitsstoffe verwendet oder gelagert werden, sind in einer solchen Weise und unter solchen Sicherheitsvorkehrungen vorzubereiten, zu gestalten und durchzuführen, daß eine Gefährdung der Arbeitnehmer durch Brände oder Explosionen möglichst vermieden wird.
 (2) Bei der Lagerung von brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen müssen die durch deren Eigenschaften bedingten Schutzmaßnahmen insbesondere gegen Entzünden derselben getroffen sein. Dies gilt insbesondere bei der Lagerung von leicht brennbaren, leicht entzündlichen oder selbstentzündlichen Abfällen, Rückständen, Putzmaterialien, losem Papier, Holzwolle u. dgl. sowie von Behältern, die Reste von leicht entzündlichen oder entzündlichen Arbeitsstoffen enthalten. Solche Lagerungen müssen so eingerichtet und angelegt sein, daß ein Brand rasch und ungehindert bekämpft werden kann.
 (3) Brandgefährliche oder explosionsgefährliche Arbeitsstoffe dürfen über Arbeitsplätzen und Verkehrswegen, sowie auf oder unter Stiegen, Laufstegen, Podesten, Plattformen, Rampen und ähnlichen Verkehrswegen nicht gelagert werden. Behälter, die solche Arbeitsstoffe enthalten, dürfen nicht aufeinandergestellt werden, wenn die Gefahr besteht, daß die Behälter dadurch beschädigt oder undicht werden. Mit Ausnahme des Tagesbedarfs dürfen solche Arbeitsstoffe nicht in Räumen gelagert werden, die sich unter oder über Räumen oder Bereichen befinden, in denen sich Arbeitnehmer regelmäßig aufhalten.
-(4) Sofern Gase oder Dämpfe von brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen schwerer als Luft sind, muß Vorsorge getroffen sein, daß sich solche Gase und Dämpfe in tiefer gelegenen Räumen in gefahrdrohender Menge nicht ansammeln können.
+(4) Sofern Gase oder Dämpfe von explosionsgefährlichen Arbeitsstoffen schwerer als Luft sind, muß Vorsorge getroffen sein, daß sich solche Gase und Dämpfe in tiefer gelegenen Räumen in gefahrdrohender Menge nicht ansammeln können.
 (5) Für die Aufbewahrung von brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen dürfen Trinkgefäße, Getränkeflaschen und Gefäße, die ihrer Art nach für die Aufbewahrung von Lebens- und Genußmitteln bestimmt sind, nicht verwendet werden. Dies gilt auch für Behälter, die mit solchen Gefäßen oder Flaschen verwechselt werden können.
-(6) Brandgefährliche oder explosionsgefährliche Arbeitsstoffe dürfen an Arbeitsplätzen nur in der für den Fortgang der Arbeiten erforderlichen Menge, höchstens jedoch jener eines Tagesbedarfs, vorhanden sein. Verschüttete Arbeitsstoffe sind unverzüglich unter Beachtung der nötigen Vorsichtsmaßnahmen zu beseitigen. Abfälle und Rückstände sind gefahrlos zu entfernen, ordnungsgemäß zwischenzulagern und gefahrlos abzutransportieren.
-(7) Bei Arbeiten mit brandgefährlichen oder explosionsgefährlichen Arbeitsstoffen dürfen sich in unmittelbarer Nähe des Arbeitsplatzes oder der Lagerstelle keine wirksamen Zündquellen befinden. Erforderlichenfalls ist dieser Bereich abzuschranken und durch entsprechende Warnschilder, die auf die Brand- oder Explosionsgefahr hinweisen, zu kennzeichnen. Geeignete Feuerlöscher in ausreichender Zahl sind bereitzustellen.
-(8) Bei Arbeiten, bei denen sich Gase, Dämpfe oder Staub leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe in einer für die Sicherheit der Arbeitnehmer gefährlichen Konzentration entwickeln können, ist für eine ausreichende Lüftung zu sorgen oder die mit diesen Arbeitsstoffen verunreinigte Luft durch geräuscharm arbeitende Absaugeanlagen möglichst an der Entstehungs- oder Austrittsstelle zu erfassen und abzuführen. Eine Konzentration im Sinne des ersten Satzes liegt jedenfalls dann vor, wenn sie 50% der unteren Explosionsgrenze erreicht. Absaugeanlagen und Raumlüftung müssen so gestaltet und wirksam sein, daß sich Gase, Dämpfe oder Staub leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe in einer für die Sicherheit der Arbeitnehmer gefährlichen Konzentration nicht ansammeln können.
+(6) Explosionsgefährliche Arbeitsstoffe dürfen an Arbeitsplätzen nur in der für den Fortgang der Arbeiten erforderlichen Menge, höchstens jedoch jener eines Tagesbedarfs, vorhanden sein. Verschüttete Arbeitsstoffe sind unverzüglich unter Beachtung der nötigen Vorsichtsmaßnahmen zu beseitigen. Abfälle und Rückstände sind gefahrlos zu entfernen, ordnungsgemäß zwischenzulagern und gefahrlos abzutransportieren.
+(7) Bei Arbeiten mit explosionsgefährlichen Arbeitsstoffen dürfen sich in unmittelbarer Nähe des Arbeitsplatzes oder der Lagerstelle keine wirksamen Zündquellen befinden. Erforderlichenfalls ist dieser Bereich abzuschranken und durch entsprechende Warnschilder, die auf die Brand- oder Explosionsgefahr hinweisen, zu kennzeichnen. Geeignete Feuerlöscher in ausreichender Zahl sind bereitzustellen.
+(Anm.: Abs. 8 aufgehoben durch BGBl. II Nr. 309/2004)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40044995","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
@@ -520,13 +520,13 @@ Waschgelegenheiten
 (5) In Krankenstuben sind Trinkwasser oder Getränke gemäß § 33 Abs. 1 zur Verfügung zu stellen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12108472","since":"1995-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40054937","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
-5. ABSCHNITT
-Brandschutzmaßnahmen
-Allgemeines
-§ 42. (1) An brandgefährdeten und explosionsgefährdeten Arbeitsplätzen ist das Rauchen und die Verwendung von offenem Feuer und Licht verboten. Durch deutlich sichtbare und dauerhafte Anschläge ist auf diese Verbote hinzuweisen.
-(2) Schweiß-, Schneide- und Lötarbeiten sowie sonstige funkenbildende Arbeiten an explosionsgefährdeten Arbeitsplätzen sind nur zulässig, wenn durch geeignete Maßnahmen sichergestellt ist, daß für die Dauer dieser Arbeiten Gase, Dämpfe oder Staub leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe nicht vorhanden sind und sich auch nicht bilden können. An brandgefährdeten Arbeitsplätzen sind solche Arbeiten nur zulässig, wenn geeignete Maßnahmen getroffen wurden, durch die das Entstehen eines Brandes verhindert wird.
+**5. ABSCHNITT**
+**Brandschutzmaßnahmen**
+**Allgemeines**
+§ 42. (1) An brandgefährdeten Arbeitsplätzen ist das Rauchen und die Verwendung von offenem Feuer und Licht verboten. Durch deutlich sichtbare und dauerhafte Anschläge ist auf diese Verbote hinzuweisen.
+(2) Schweiß-, Schneide- und Lötarbeiten sowie sonstige funkenbildende Arbeiten an brandgefährdeten Arbeitsplätzen sind nur zulässig, wenn geeignete Maßnahmen getroffen wurden, durch die das Entstehen eines Brandes verhindert wird.
 (3) Schweiß-, Schneide- und Lötarbeiten sind so durchzuführen, daß durch Flammenwirkung oder heiße Metallteile, insbesondere durch Schweißperlen, brennbare oder entzündliche Materialien nicht entzündet werden können. Erforderlichenfalls sind Brandwachen vorzusehen.
 
 ## § 43
@@ -1122,30 +1122,30 @@ ist unverzüglich die überwachende fachkundige Person nach Abs. 2 beizuziehen. 
 (8) Bei Vortrieben durch Sprengen sind Sprengstoffe einzusetzen, die in den Schwaden einen möglichst geringen Anteil von giftigen Gasen aufweisen, wie Emulsions-Slurrys.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40044997","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
+<!-- {"label":"§ 96","id":"NOR40054938","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
 Bewetterung
 § 96. (1) Bei Untertagebauarbeiten ist für eine ausreichende, gleichmäßige und möglichst zugfreie Belüftung (Bewetterung) der Arbeitsplätze und Verkehrswege zu sorgen. Die Bewetterung ist als ausreichend anzusehen, wenn
 - 1. ein Volumenanteil des Sauerstoffes in der Atemluft von mehr als 19% vorhanden ist,
 - 2. eine gefährliche oder in anderer Weise für die Gesundheit nachteilige Konzentration gesundheitsgefährdender Stoffe, wie Kohlenmonoxid, Stickoxid, Schwefeldioxid oder lungengängiger Quarz- oder Silikatstaub, im Sinne des § 21 Abs. 3 vermieden wird,
-- 3. eine für die Sicherheit der Arbeitnehmer gefährliche Konzentration brandgefährlicher Gase, wie Methan, im Sinne § 20 Abs. 8 vermieden wird, und
+- 3. (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
 - 4. die in Brusthöhe gemessene Luftgeschwindigkeit mindestens 0,20 m/s beträgt.
 (2) Bei der Bemessung der Bewetterung nach Abs. 1 ist zusätzlich zu berücksichtigen, daß für jeden in Untertagebauten beschäftigten Arbeitnehmer eine Frischluftmenge von mindestens 2 m3/min und für jeden eingesetzten Verbrennungsmotor mindestens 4 m3/min pro kW Nennleistung zugeführt werden muß.
-(3) Die Behörde kann geringere Frischluftmengen als die in Abs. 2 genannten zulassen, wenn entsprechend einem von einer fachkundigen Person erstellten Nachweis sichergestellt ist, daß durch geeignete Maßnahmen, wie die Verwendung von schadstoffarmen Motoren und Sprengstoffen, dem zusätzlichen Einbau von Ventilatoren und Auslässen in den Luttenleitungen, sowie einem koordinierten Geräteeinsatz, die in Abs. 1 Z 1 bis 3 angeführten Werte jederzeit eingehalten werden.
+(3) Die Behörde kann geringere Frischluftmengen als die in Abs. 2 genannten zulassen, wenn entsprechend einem von einer fachkundigen Person erstellten Nachweis sichergestellt ist, daß durch geeignete Maßnahmen, wie die Verwendung von schadstoffarmen Motoren und Sprengstoffen, dem zusätzlichen Einbau von Ventilatoren und Auslässen in den Luttenleitungen, sowie einem koordinierten Geräteeinsatz, die in Abs. 1 Z 1 und 2 angeführten Werte jederzeit eingehalten werden.
 (4) Luttenleitungen müssen möglichst nahe bis vor Ort herangeführt und nach Erfordernis, mindestens jedoch wöchentlich, auf Dichtheit geprüft werden.
-(5) Die Einhaltung der in den Abs. 1 Z 1 bis 3 angeführten Werte, insbesondere für Sauerstoff, Kohlenmonoxid, Stickstoffdioxid und Methan, ist durch Messungen zu kontrollieren, die mindestens einmal täglich, bei Sprengvortrieb jedenfalls nach jedem Abschlag, durchzuführen sind. Die Einhaltung des im Abs. 1 Z 4 angeführten Wertes ist durch Messungen zu kontrollieren, die mindestens einmal wöchentlich durchzuführen sind. Die Einhaltung des in Abs. 1 Z 2 angeführten Wertes für Staub ist
+(5) Die Einhaltung der in den Abs. 1 Z 1 und 2 angeführten Werte, insbesondere für Sauerstoff, Kohlenmonoxid, Stickstoffdioxid, ist durch Messungen zu kontrollieren, die mindestens einmal täglich, bei Sprengvortrieb jedenfalls nach jedem Abschlag, durchzuführen sind. Die Einhaltung des im Abs. 1 Z 4 angeführten Wertes ist durch Messungen zu kontrollieren, die mindestens einmal wöchentlich durchzuführen sind. Die Einhaltung des in Abs. 1 Z 2 angeführten Wertes für Staub ist
 - 1. durch eine Erstmessung, die nach erfolgter Lüftungsinstallation, längstens aber bei einer Vortriebslänge des Tunnels oder Stollens von 70 m durchzuführen ist, und
 - 2. durch weitere Messungen, die in Abhängigkeit von den geologischen Verhältnissen und der vorangegangenen Messung, im Regelfall alle 2 Monate durchzuführen sind, zu kontrollieren. Über diese Messungen sind Aufzeichnungen zu führen.
-(6) Zeigen die Messungen, daß eine Konzentration brandgefährlicher Gase von mehr als 10% der unteren Explosionsgrenze erreicht wird, ist unverzüglich das zuständige Arbeitsinspektorat zu verständigen.
+(6) (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
 (7) Bei Sprengvortrieb müssen nach jedem Abschlag die Aufsichtsperson oder der gemäß § 4 Abs. 4 bestellte Arbeitnehmer der Arbeitsgruppe, die sich der Ortsbrust nähert, mit einer geeigneten Warneinrichtung ausgerüstet sein. Diese Warneinrichtung muß entweder beim Erreichen des in der Grenzwerteverordnung 2001 - GKV 2001, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung verlautbarten Kurzzeitwertes für Kohlenmonoxid oder des entsprechenden Wertes für Stickstoffdioxid ein optisches und akustisches Warnsignal abgeben. Im Falle einer Warnung ist eine Annäherung an die Ortsbrust erst nach Absaugung des Gases möglichst an der Entstehungs- oder Austrittsstelle oder nach ausreichender Frischluftzufuhr zulässig.
-(8) Zeigen die Meßwerte gemäß Abs. 5 eine Überschreitung der in den Abs. 1 Z 1 bis 3 angeführten Werte, dürfen die Arbeitsplätze vor Ort erst betreten werden, wenn durch entsprechende technische Maßnahmen, wie eine verstärkte Bewetterung oder Besprühung des Haufwerks zur Staubvermeidung, die angeführten Werte unterschritten sind. Abweichend hievon dürfen, wenn trotz dieser technischen Maßnahmen der in der Grenzwerteverordnung 2001 - GKV 2001, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung verlautbarte MAK-Wert für Quarzstaub überschritten wird, Arbeitnehmer die Arbeitsplätze vor Ort betreten, wenn sie mit geeigneten Feinstaubfiltermasken ausgerüstet sind.
-(9) Muß von vornherein oder aufgrund der Meßergebnisse nach Abs. 6 mit dem Auftreten explosionsfähiger Atmosphäre gerechnet werden, müssen im Bereich vor Ort geeignete Warneinrichtungen vorhanden sein, die beim Erreichen einer Konzentration brandgefährlicher Gase von 50% der unteren Explosionsgrenze ein optisches und akustisches Warnsignal geben.
+(8) Zeigen die Meßwerte gemäß Abs. 5 eine Überschreitung der in den Abs. 1 Z 1 und 2 angeführten Werte, dürfen die Arbeitsplätze vor Ort erst betreten werden, wenn durch entsprechende technische Maßnahmen, wie eine verstärkte Bewetterung oder Besprühung des Haufwerks zur Staubvermeidung, die angeführten Werte unterschritten sind. Abweichend hievon dürfen, wenn trotz dieser technischen Maßnahmen der in der Grenzwerteverordnung 2001 - GKV 2001, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung verlautbarte MAK-Wert für Quarzstaub überschritten wird, Arbeitnehmer die Arbeitsplätze vor Ort betreten, wenn sie mit geeigneten Feinstaubfiltermasken ausgerüstet sind.
+(9) (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12108527","since":"1995-01-01"} -->
+<!-- {"label":"§ 97","id":"NOR40054939","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
 Elektrische Anlagen und Beleuchtung
-§ 97. (1) Innerhalb von Untertagebauten müssen die elektrischen Anlagen und Betriebsmittel zusätzlich zu den für Baustellen geltenden SNT-Vorschriften auch jenen für feuchte und nasse Räume entsprechen. Ist mit dem Auftreten explosionsfähiger Atmosphäre zu rechnen, sind die elektrischen Anlagen und Betriebsmittel in explosionsgeschützter Ausführung zu verwenden.
+§ 97. (1) Innerhalb von Untertagebauten müssen die elektrischen Anlagen und Betriebsmittel zusätzlich zu den für Baustellen geltenden SNT-Vorschriften auch jenen für feuchte und nasse Räume entsprechen.
 (2) Schalt- und Verteilerschränke müssen gegen Beschädigung geschützt aufgestellt und jederzeit zugänglich sein. Leitungen sind so zu verlegen, daß sie gegen mechanische Beschädigung geschützt sind. Zwischen Leitungen und metallischen oder ähnlich guten elektrischen Leitern muß ein ausreichender Abstand oder eine ausreichende zusätzliche Isolierung vorhanden sein. Bei Vortrieben durch Sprengarbeit mit elektrischer Zündung müssen die Zündleitungen zur Vermeidung einer gefährlichen Induktion in einem Abstand von mindestens 2,00 m von anderen elektrischen Leitungen verlegt oder zusätzlich ausreichend abgeschirmt sein.
 (3) Zur Erzielung eines einheitlichen Erdpotentials muß ein zusätzlicher Leiter aus Kupfer oder Stahl mit mindestens 50 mm2 Querschnitt unabhängig von der elektrischen Versorgungsleitung mitgeführt werden. Dieser Leiter ist in Abständen von nicht mehr als 100 m mit vorhandenen metallischen Leitern, wie Rohrleitungen und Schienen, elektrisch leitend zu verbinden und über Tage fachgemäß zu erden.
 (4) Leuchten müssen strahlwassergeschützt ausgeführt und dort, wo sie der Gefahr einer mechanischen Beschädigung ausgesetzt sind, insbesondere im Vortriebsbereich, gegen diese geschützt sein. Leuchten und elektrische Betriebsmittel, wie Lampen und Werkzeuge, die bei ihrer Verwendung in der Hand gehalten werden, dürfen nur an Steckvorrichtungen angeschlossen werden, die mit Fehlerstromschutzschaltung mit einem Auslösestrom von nicht mehr als 30 mA, mit Schutzkleinspannung oder mit einem Schutztrenntrafo betrieben werden.
@@ -1424,49 +1424,37 @@ beträgt.
 (7) § 85 ist anzuwenden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40044998","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
+<!-- {"label":"§ 120","id":"NOR40054940","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
-17. ABSCHNITT
-Arbeiten in oder an Behältern, Silos, Schächten, Gruben, Gräben,
-Künetten, Kanälen und Rohrleitungen
-Allgemeines
+**17. ABSCHNITT**
+**Arbeiten in oder an Behältern, Silos, Schächten, Gruben, Gräben, Künetten, Kanälen und Rohrleitungen**
+**Allgemeines**
 § 120. (1) Für Arbeiten in oder an Behältern, Silos, Schächten, Gruben, Gräben, Künetten, Kanälen und Rohrleitungen gelten Abs. 2 bis 5, wenn nicht sichergestellt ist, daß in diesen Einrichtungen oder bei Arbeiten an diesen Einrichtungen weder Sauerstoffmangel auftreten kann, noch gesundheitsgefährdende oder brandgefährliche Stoffe vorhanden sind oder sich ansammeln können.
 (2) Vor Betreten der Einrichtungen und vor Beginn der Arbeiten an diesen Einrichtungen hat die Aufsichtsperson die notwendigen Schutzmaßnahmen für die Durchführung der Arbeiten schriftlich anzuordnen. Die Einhaltung dieser Schutzmaßnahmen muß durch die Aufsichtsperson oder bei deren Abwesenheit durch einen ständig anwesenden gemäß § 4 Abs. 4 bestellten Arbeitnehmer sichergestellt werden.
 (3) Die Einrichtungen dürfen erst betreten werden, nachdem die in Abs. 2 genannte Person die Erlaubnis erteilt hat. Diese darf die Erlaubnis erst erteilen, wenn sie sich davon überzeugt hat, daß die angeordneten Schutzmaßnahmen durchgeführt sind.
-(4) In den Einrichtungen und bei Arbeiten an diesen Einrichtungen dürfen Lampen oder Lötwerkzeuge mit flüssigen Brennstoffen nicht verwendet werden. Sofern das Vorhandensein von Gasen oder Dämpfen leicht entzündlicher, entzündlicher oder schwer entzündlicher Stoffe nicht mit Sicherheit ausgeschlossen ist, dürfen nur explosionsgeschützte Leuchten benützt werden.
+(4) In den Einrichtungen und bei Arbeiten an diesen Einrichtungen dürfen Lampen oder Lötwerkzeuge mit flüssigen Brennstoffen nicht verwendet werden.
 (5) Einrichtungen, die brandgefährliche Stoffe enthalten, enthalten haben oder in denen sich solche Stoffe ansammeln können, dürfen mit offener Flamme nicht ab- oder ausgeleuchtet werden.
 (6) Bei Arbeiten an unter Druck stehenden Behältern oder Leitungen hat die Aufsichtsperson jedenfalls auch festzulegen, unter Einhaltung welcher Bedingungen austretende Gase abgefackelt oder Schrauben nachgezogen oder ausgewechselt werden dürfen. Das Öffnen solcher Behälter ist nur in drucklosem Zustand zulässig.
 (7) Sofern Schüttgut in Einrichtungen, wie Silos oder Bunkern, zur Bildung von Stauungen, Brücken oder Ansätzen neigt, müssen zur Beseitigung der Störungen oder zum Lockern des Schüttgutes entsprechende Vorrichtungen vorhanden oder geeignete Geräte beigestellt sein. Diese Vorrichtungen oder Geräte müssen in der Regel ein Beseitigen von Störungen von außen ermöglichen. Arbeitnehmer dürfen sich im Inneren von solchen Einrichtungen nicht unterhalb von anstehendem oder haftendem Schüttgut aufhalten. Solches Schüttgut darf nur von oben her gelöst oder beseitigt werden. Während des Abziehens von losem Material aus Bunkern oder Silos ist das Befahren unzulässig.
 
-## § 121
-<!-- {"label":"§ 121","id":"NOR12108551","since":"1995-01-01"} -->
-
-Feuerarbeiten
-§ 121. (1) Feuerarbeiten sind funkenbildende Arbeiten, Arbeiten mit offenen Flammen oder Arbeiten, bei denen ein Erglühen von Teilen oder Funkenbildung eintreten kann.
-(2) Bei Durchführung von Feuerarbeiten in und an Betriebseinrichtungen gemäß § 120 Abs. 1, die brandgefährliche Stoffe enthalten, enthalten haben oder in denen sich solche Stoffe ansammeln können, sind geeignete Schutzmaßnahmen zu treffen. Solche Schutzmaßnahmen sind insbesondere Sperren aller Zuleitungen, ausreichendes Durchlüften, Drucklosmachen oder Entleeren, Öffnen der Verschlüsse unter Vermeidung von Funkenbildung, Entfernen allenfalls vorhandener Rückstände, gründliches Spülen mit Wasser, Wasserdampf oder Inertgas.
-(3) Bei Feuerarbeiten muß für eine ausreichende, allenfalls mechanische Lüftung gesorgt sein. Gasflaschen müssen außerhalb der Betriebseinrichtung verbleiben.
-(4) Feuerarbeiten an Fässern, Kanistern und ähnlichen Behältern, von denen nicht mit Sicherheit ausgeschlossen werden kann, daß sie brandgefährliche Arbeitsstoffe enthalten haben, dürfen nur durchgeführt werden, wenn die Behälter mit Wasser oder Inertgas vollständig gefüllt sind.
-
 ## § 122
-<!-- {"label":"§ 122","id":"NOR12108552","since":"1995-01-01"} -->
+<!-- {"label":"§ 122","id":"NOR40054941","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
-Einsteigen
+**Einsteigen**
 § 122. (1) Das Einsteigen in Einrichtungen gemäß § 120 Abs. 1 ist nur unter Anwendung entsprechender Schutzmaßnahmen zulässig. Als Schutzmaßnahmen sind insbesondere das Einblasen von Frischluft möglichst in die Nähe des Arbeitsplatzes, eine ausreichende, allenfalls mechanische Lüftung der Betriebseinrichtung und das Bereitstellen von geeigneten Atemschutzgeräten außerhalb der Betriebseinrichtung anzuwenden. Das Einblasen von Sauerstoff zur Belüftung ist verboten.
-(2) Sofern nicht auszuschließen ist, daß in der Einrichtung ein Sauerstoffmangel oder eine Konzentration von Gasen, Dämpfen oder Schwebstoffen gesundheitsgefährdender Arbeitsstoffe im Sinne des § 21 Abs. 3 auftreten kann, darf das Einsteigen nur mit einem geeigneten Atemschutzgerät und erforderlichenfalls mit einer geeigneten Schutzkleidung erfolgen. Falls das Auftreten einer mehr als 50% der unteren Explosionsgrenze betragenden Konzentration von Gasen, Dämpfen oder Staub leicht entzündlicher, entzündlicher oder schwer entzündlicher Arbeitsstoffe nicht ausgeschlossen werden kann, ist ein Einsteigen in die Betriebseinrichtung nicht zulässig.
+(2) Sofern nicht auszuschließen ist, daß in der Einrichtung ein Sauerstoffmangel oder eine Konzentration von Gasen, Dämpfen oder Schwebstoffen gesundheitsgefährdender Arbeitsstoffe im Sinne des § 21 Abs. 3 auftreten kann, darf das Einsteigen nur mit einem geeigneten Atemschutzgerät und erforderlichenfalls mit einer geeigneten Schutzkleidung erfolgen.
 (3) An der Einstiegstelle muß außerhalb der Einrichtung während der Dauer des Befahrens eine mit den Arbeiten vertraute und über die in Betracht kommenden Schutz- und Rettungsmaßnahmen unterrichtete Person ständig anwesend sein. Diese Person muß in der Lage sein, den Eingefahrenen, wenn er angeseilt ist, allein zu bergen. Wenn der Einfahrende nicht angeseilt werden kann, wie bei Behinderungen durch Einbauten in der Einrichtung, muß die im ersten Satz genannte Person Hilfe herbeiholen können, ohne sich entfernen zu müssen. In diesem Fall muß, sofern eine Sichtverbindung mit dem Eingefahrenen nicht besteht und eine Verständigung durch Zuruf nicht möglich ist, durch technische Maßnahmen, wie Funk- oder Fernsprechverbindung, eine verläßliche Überwachung des Eingefahrenen möglich sein.
 (4) Der Einfahrende ist, soweit nicht Befahreinrichtungen, wie Arbeitssitze, eingesetzt werden, unter Verwendung eines Sicherheitsgeschirres so anzuseilen, daß eine allenfalls erforderliche Bergung rasch erfolgen kann. Das Seilende ist außerhalb der Einrichtung derart zu befestigen, daß es nicht in diese hineinfallen kann. Schlaffseilbildung ist nach Möglichkeit zu vermeiden. Muß die Bergung nach oben erfolgen, so müssen hiezu erforderlichenfalls geeignete Bergeeinrichtungen, wie Seilwinden oder Hubzüge, beigestellt sein. Sofern die Einrichtung brandgefährliche Stoffe enthält, enthalten hat oder sich solche Stoffe in der Einrichtung ansammeln können, dürfen nur Seile mit ausreichender Hitzebeständigkeit verwendet werden.
 (5) Falls der Einfahrende nicht durch Anseilen gesichert werden kann, müssen geeignete Ausstiegseinrichtungen vorhanden sein, die ein Verlassen der Einrichtung auch ohne fremde Hilfe ermöglichen.
 (6) Zur Bergung von Eingefahrenen dürfen weitere entsprechend gesicherte und ausgerüstete Personen in die Einrichtung erst dann einsteigen, wenn zur Sicherung dieser Eingefahrenen genügend Personen anwesend sind.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR12108553","since":"1995-01-01"} -->
+<!-- {"label":"§ 123","id":"NOR40054942","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
-18. ABSCHNITT
-Besondere Bauarbeiten
-Arbeiten im Bereich von Deponien
-§ 123. (1) Wird im Bereich von Deponien in unter Niveau gelegenen Einrichtungen gemäß § 120 Abs. 1 gearbeitet, müssen zusätzlich zu den Maßnahmen nach §§ 120 bis 122 geeignete Warneinrichtungen vorhanden sein, die ein optisches und akustisches Warnsignal geben, wenn
-- 1. ein Sauerstoffgehalt unter 17% vorliegt oder
-- 2. eine Konzentration von explosiblen Gasen von 50% der unteren Explosionsgrenze erreicht wird.
+**18. ABSCHNITT**
+**Besondere Bauarbeiten**
+**Arbeiten im Bereich von Deponien**
+§ 123. (1) Wird im Bereich von Deponien in unter Niveau gelegenen Einrichtungen gemäß § 120 Abs. 1 gearbeitet, müssen zusätzlich zu den Maßnahmen nach §§ 120 und 122 geeignete Warneinrichtungen vorhanden sein, die ein optisches und akustisches Warnsignal geben, wenn ein Sauerstoffgehalt unter 17% vorliegt.
 (2) In Einrichtungen nach Abs. 1 darf nur die für die Arbeitsdurchführung unbedingt notwendige Zahl von Arbeitnehmern eingesetzt werden. Ein Arbeitnehmer allein darf nicht beschäftigt sein.
 (3) Die in Einrichtungen nach Abs. 1 tätigen Arbeitnehmer sind mit geeigneten Atemschutzgeräten für die Selbstrettung auszustatten.
 
@@ -1555,14 +1543,14 @@ vier Versandbehälter bis zu je 15 kg oder zwei Versandbehälter bis zu je 33 kg
 (9) Auf Fahrzeugen, ausgenommen Straßenfertigern und Straßenfräsen, müssen die Flüssiggasbehälter in Außenschränken untergebracht sein, die nur von außen zugänglich sein dürfen und gegen das Fahrzeuginnere dicht abgeschlossen sein müssen. Dies gilt nicht, wenn sich aus den Angaben des Herstellers anderes ergibt. Flaschenschränke müssen im oder direkt über dem Boden liegende, ins Freie führende Lüftungsöffnungen haben.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40045002","since":"2003-09-13","amended_by":"BGBl. II Nr. 425/2003"} -->
+<!-- {"label":"§ 130","id":"NOR40054943","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
-Verwendung von Versandbehältern unter Erdgleiche
+**Verwendung von Versandbehältern unter Erdgleiche**
 § 130. (1) An Orten unter Erdgleiche, wie in Tunneln, Stollen, Schächten, Baugruben, sonstigen Gruben, Gräben oder Künetten, dürfen Versandbehälter nicht gelagert werden und flüssiggasbetriebene Fahrzeuge nicht verwendet werden.
 (2) Werden Gasverbrauchseinrichtungen an Orten nach Abs. 1 verwendet, sind grundsätzlich die an die Gasverbrauchseinrichtungen angschlossenen Versandbehälter, wenn sie mehr als 3 kg Füllgewicht haben, außerhalb dieser Orte nach den Grundsätzen des § 129 Abs. 2 aufzustellen.
 (3) Ist eine Aufstellung der Versandbehälter gemäß Abs. 2 aus arbeitstechnischen Gründen nicht möglich, dann dürfen an Orten nach Abs. 1 Versandbehälter mit mehr als 3 kg Füllgewicht verwendet werden, wenn die Aufsichtsperson dies ausdrücklich angeordnet und unter Berücksichtigung der örtlichen Verhältnisse die erforderlichen Schutzmaßnahmen, wie Lüftungsmaßnahmen, Brandschutzmaßnahmen oder Festlegung von Fluchtwegen, schriftlich festgelegt hat.
-(4) An Orten nach Abs. 1 dürfen nur jene Versandbehälter eingebracht werden, die unmittelbar für den Fortgang der Arbeiten erforderlich sind. Durch natürliche oder künstliche Lüftung muß sichergestellt sein, daß sich an diesen Orten weder eine gesundheitsgefährdende Konzentration im Sinne des § 21 Abs. 3 noch explosible Gas-Luftgemische im Sinne des § 20 Abs. 8 ansammeln können. Leere Behälter müssen sofort entfernt werden. Nach Arbeitsschluß sind auch noch nicht entleerte Behälter zu entfernen.
-(5) Werden an Orten nach Abs. 1 Versandbehälter mit mehr als 3 kg Füllgewicht verwendet, sind in unmittelbarer Nähe der Aufstandsfläche der Versandbehälter Warngeräte vorzusehen, die durch akustische und optische Signale die Bildung eines explosiblen Gas-Luftgemisches (§ 20 Abs. 8) rechtzeitig anzeigen.
+(4) An Orten nach Abs. 1 dürfen nur jene Versandbehälter eingebracht werden, die unmittelbar für den Fortgang der Arbeiten erforderlich sind. Durch natürliche oder künstliche Lüftung muß sichergestellt sein, daß sich an diesen Orten weder eine gesundheitsgefährdende Konzentration im Sinne des § 21 Abs. 3 noch eine Konzentration explosionsfähiger Gas-Luftgemische von 50% oder mehr der unteren Explosionsgrenze ansammeln können. Leere Behälter müssen sofort entfernt werden. Nach Arbeitsschluß sind auch noch nicht entleerte Behälter zu entfernen.
+(5) Werden an Orten nach Abs. 1 Versandbehälter mit mehr als 3 kg Füllgewicht verwendet, sind in unmittelbarer Nähe der Aufstandsfläche der Versandbehälter Warngeräte vorzusehen, die durch akustische und optische Signale rechtzeitig anzeigen, dass die Konzentration eines explosionsfähigen Gas-Luftgemisches 50% der unteren Explosionsgrenze erreicht.
 (6) Abweichend von Abs. 5 und § 128 Abs. 3 dürfen in Baugruben Versandbehälter mit Schlauchbruchsicherungen und ohne Warngeräte verwendet werden, sofern
 - 1. diese Baugruben eine, verglichen mit den Grundrißabmessungen, sehr geringe Tiefe aufweisen,
 - 2. eine ausreichende natürliche Lüftung gewährleistet, und
