@@ -13,7 +13,7 @@ language_status: "official"
 # Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40044331","since":"2003-08-22","amended_by":"BGBl. I Nr. 74/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40059195","since":"2005-01-01","amended_by":"BGBl. I Nr. 167/2004"} -->
 
 **Begriffsbestimmungen**
 § 1. Im Sinne dieses Bundesgesetzes gilt als
@@ -26,17 +26,19 @@ language_status: "official"
 - 7. “Werbung” mündliche, schriftliche oder bildliche Kommunikation durch Druckwerke, Rundfunk, Fernsehen oder Film, deren Ziel die Verkaufsförderung für ein Tabakerzeugnis ist, einschließlich jeder Form der Gratisverteilung, der verbilligten Abgabe und der Zusendung sowie des Sponsorings,
 - 8. “Feinschnitt” Rauchtabak, der auf eine Breite von weniger als 1,4 mm zerkleinert ist,
 - 9. “Inhaltsstoff” jeder bei der Herstellung oder Zubereitung eines Tabakerzeugnisses verwendete und im Endprodukt, auch in veränderter Form, noch vorhandene Stoff oder Bestandteil einschließlich Papier, Filter, Druckerfarbe und Klebstoff, jedoch mit Ausnahme des Tabakblatts und anderer natürlicher oder nicht verarbeiteter Teile der Tabakpflanze,
-- 10. “vermarkten” die Weitergabe von Tabakerzeugnissen durch die Herstellerin oder den Hersteller bzw. die Importeurin oder den Importeur.
+- 10. “vermarkten” die Weitergabe von Tabakerzeugnissen durch die Herstellerin oder den Hersteller bzw. die Importeurin oder den Importeur,
+- 11. „öffentlicher Ort“ jeder Ort, der von einem nicht von vornherein beschränkten Personenkreis ständig oder zu bestimmten Zeiten betreten werden kann einschließlich der nicht ortsfesten Einrichtungen des öffentlichen und privaten Bus-, Schienen-, Flug- und Schiffsverkehrs.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12138743","since":"1995-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40059197","since":"2005-01-01","amended_by":"BGBl. I Nr. 167/2004"} -->
 
 **Verbot des Inverkehrbringens**
 § 2. (1) Das Inverkehrbringen von Tabakerzeugnissen,
 - 1. die den §§ 3 bis 7 oder auf ihrer Grundlage erlassenen Verordnungen nicht entsprechen oder
 - 2. die für einen anderen oralen Gebrauch als den im Rauchen oder Kauen bestehenden bestimmt sind,
 ist verboten.
-(2) Verbote des Inverkehrbringens von Tabakerzeugnissen auf Grund anderer Rechtsvorschriften bleiben unberührt.
+(2) Das In-Verkehr-Bringen von Einzelzigaretten, unverpackten Zigaretten oder Zigarettenpackungen unter einer Mindestgröße von 20 Stück ist verboten.
+(3) Verbote des In-Verkehr-Bringens von Tabakerzeugnissen auf Grund anderer Rechtsvorschriften bleiben unberührt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12138744","since":"1995-07-01"} -->
@@ -194,15 +196,24 @@ versehen werden.
 (3) Abs. 1 und 2 gelten nicht für ausschließlich privaten Zwecken dienende Räume.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12138755","since":"1995-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40059200","since":"2005-01-01","amended_by":"BGBl. I Nr. 167/2004"} -->
 
-§ 13. (1) Unbeschadet arbeitsrechtlicher Bestimmungen und der Regelung des § 12 gilt Rauchverbot in allgemein zugänglichen Räumen folgender Einrichtungen:
-- 1. Amtsgebäuden,
-- 2. schulischen oder anderen Einrichtungen, in denen Kinder und Jugendliche beaufsichtigt, aufgenommen oder beherbergt werden,
-- 3. Hochschulen oder Einrichtungen der beruflichen Bildung,
-- 4. der Darbietung von Vorführungen oder Ausstellungen dienenden Einrichtungen.
-(2) Als Ausnahme vom Verbot des Abs. 1 können in jenen von Abs. 1 umfaßten Einrichtungen, die über eine ausreichende Anzahl von Räumlichkeiten verfügen, Räume bezeichnet werden, in denen das Rauchen gestattet ist, wenn gewährleistet ist, daß der Tabakrauch nicht in den mit Rauchverbot belegten Bereich dringt und das Rauchverbot dadurch nicht umgangen wird. Diese Ausnahme gilt nicht für Einrichtungen im Sinne des Abs. 1 Z 2.
-(3) In ortsfesten Einrichtungen des öffentlichen und privaten Bus-, Schienen-, Flug- und Schiffverkehrs sind in ausreichendem Maße Nichtraucherzonen einzurichten.
+**Nichtraucherschutz**
+§ 13. (1) Unbeschadet arbeitsrechtlicher Bestimmungen und der Regelung des § 12 gilt Rauchverbot in Räumen öffentlicher Orte.
+(2) Als Ausnahme vom Verbot des Abs. 1 können in jenen von Abs. 1 umfassten Einrichtungen, die über eine ausreichende Anzahl von Räumlichkeiten verfügen, Räume bezeichnet werden, in denen das Rauchen gestattet ist, wenn gewährleistet ist, dass der Tabakrauch nicht in den mit Rauchverbot belegten Bereich dringt und das Rauchverbot dadurch nicht umgangen wird.
+(3) Die Ausnahme des Abs. 2 gilt nicht für schulische oder anderen Einrichtungen, in denen Kinder oder Jugendliche beaufsichtigt, aufgenommen oder beherbergt werden.
+(4) Abs. 1 gilt nicht für
+- 1. Betriebe des Gastgewerbes,
+- 2. Betriebe nach § 111 Abs. 2 Z 2, 3, 4 oder 5 GewO,
+- 3. Veranstaltungen im Sinne des § 2 Abs. 1 Z 25 GewO,
+- 4. Tabaktrafiken.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40059201","since":"2005-01-01","amended_by":"BGBl. I Nr. 167/2004"} -->
+
+§ 13a. (1) Rauchverbote nach §§ 12 und 13 sind in den unter das Rauchverbot fallenden Räumen und Einrichtungen durch den Rauchverbotshinweis „Rauchen verboten“ kenntlich zu machen.
+(2) Anstatt des Rauchverbotshinweises nach Abs. 1 können Rauchverbote nach §§ 12 und 13 auch durch Rauchverbotssymbole, aus denen eindeutig das bestehende Rauchverbot hervorgeht, kenntlich gemacht werden.
+(3) Die Rauchverbotshinweise nach Abs. 1 oder die Rauchverbotssymbole nach Abs. 2 sind in ausreichender Zahl und Größe so anzubringen, dass sie überall im Raum oder der Einrichtung klar ersichtlich sind.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40059202","since":"2004-12-31","amended_by":"BGBl. I Nr. 167/2004"} -->
