@@ -63,35 +63,6 @@ Religionslehrbücher können jedoch erst dann diese Genehmigung erhalten, wenn s
 
 §. 9. Der Staat übt die oberste Leitung und Aufsicht über das gesammte Unterrichts- und Erziehungswesen durch das Unterrichtsministerium aus.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR12117842","since":"1868-07-11"} -->
-
-§. 10. Zur Leitung und Aufsicht über das Erziehungswesen, dann über die Volksschulen und Lehrerbildungsanstalten werden in jedem Königreiche und Lande
-- a) ein Landesschulrath als oberste Landesschulbehörde,
-- b) ein Bezirksschulrath für jeden Schulbezirk,
-- c) ein Ortsschulrath für jede Schulgemeinde bestellt.
-Die Eintheilung des Landes in Schulbezirke erfolgt durch die Landesgesetzgebung.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR12117843","since":"1868-07-11"} -->
-
-§. 11. Der bisherige Wirkungskreis der geistlichen und weltlichen Schulbehörden, und zwar:
-- a) der Landesstelle, der kirchlichen Oberbehörden und Schuloberaufseher;
-- b) der politischen Bezirksbehörde und der Schuldistrictsaufseher;
-- c) der Ortsseelsorger und Ortsschulaufseher hat, unbeschadet der Bestimmung des §. 2, an die im §. 10, bezeichneten Organe überzugehen.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR12117844","since":"1868-07-11"} -->
-
-§. 12. In den Landesschulrath sind unter dem Vorsitze des Statthalters (Landeschefs) oder seines Stellvertreters Mitglieder der politischen Landesstelle, Abgeordnete des Landesausschusses, Geistliche aus den im Lande bestehenden Konfessionen und Fachmänner im Lehrwesen zu berufen.
-Die Zusammensetzung der im §. 10, lit. b und c bezeichneten Bezirks- und Ortsschulräthe wird durch die Landesgesetzgebung festgestellt.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR12117845","since":"1868-07-11"} -->
-
-§. 13. Durch die Landesgesetzgebung sind die näheren Bestimmungen in Betreff der Zusammensetzung und Einrichtung des Landes-, Bezirks- und Orthsschulrathes, dann die gegenseitige Abgränzung des Wirkungsbereiches derselben, ferner die näheren Bestimmungen rücksichtlich des Ueberganges des Wirkungsbereiches der bisherigen geistlichen und weltlichen Schulbehörden an den Landes-, Bezirks- und Orthsschulrath festzustellen.
-Ebenso ist durch das Landesgesetz zu bestimmen, ob und wieferne ausnahmesweise auch Abgeordnete von bedeutenden Gemeinden in den Landesschulrath einzutreten haben.
-
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12117846","since":"1868-07-11"} -->
 
