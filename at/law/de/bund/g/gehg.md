@@ -2057,6 +2057,23 @@ in den Verwendungsgruppen L 2 ................ 9,4 Promille und
 in der Verwendungsgruppe L 3 ................. 6,0 Promille
 des Gehalts der Gehaltsstufe 11 der Verwendungsgruppe L 1.
 
+## § 63b
+<!-- {"label":"§ 63b","id":"NOR12116896","since":"1999-04-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+
+Abgeltung für die Vorbereitung auf die mündliche Prüfung im
+Rahmen einer Reifeprüfung, Reife- und Diplomprüfung,
+Diplomprüfung und Abschlußprüfung
+§ 63b. (1) Für die Vorbereitung von Prüfungskandidaten auf die mündliche Prüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung nach der Klausurprüfung gebührt
+- 1. Lehrern der Verwendungsgruppe L 1 eine Abgeltung von 2 727 S und
+- 2. Lehrern der Verwendungsgruppen L 2 eine Abgeltung von 2 378 S
+für jede Monatswochenstunde je Klasse im Höchstausmaß der vor der Klausurprüfung für ihn an dieser Klasse vorgesehenen einschlägigen Unterrichtsstunden. Im Fall einer Unterschreitung des Ausmaßes einer Monatswochenstunde gebührt die Abgeltung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung.
+(2) War in dem für die Zulassung zur Prüfung maßgebenden Jahrgang der betreffende Unterrichtsgegenstand nicht stundenplanmäßig zu unterrichten, ist bei der Anwendung des Abs. 1 von der Zahl der Monatswochenstunden auszugehen, die für diesen Gegenstand stundenplanmäßig in jenem Jahrgang vorgesehen waren, in dem dieser Gegenstand zuletzt unterrichtet worden ist.
+(3) Sind für die gemäß Abs. 1 für eine Klasse vorgesehene Prüfung mehrere Prüfungstermine vorgesehen, gebührt die Abgeltung nach Abs. 1 ausschließlich für einen Prüfungstermin.
+(4) Hatte der Lehrer in einem bestimmten Unterrichtsgegenstand eine Gruppe von Schülern verschiedener Klassen stundenplanmäßig gemeinsam zu unterrichten, zählt diese Gruppe für den Lehrer bei der Anwendung der Abs. 1 bis 3 als eine einzelne Klasse.
+(5) Die Abgeltung nach Abs. 1 erhöht sich
+- 1. für Lehrer der Verwendungsgruppe L 1 um 351 S und
+- 2. für Lehrer der Verwendungsgruppen L 2 um 305 S für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
+
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12103502","since":"1988-09-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
