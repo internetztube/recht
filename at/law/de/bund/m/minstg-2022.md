@@ -49,7 +49,7 @@ language_status: "official"
 (7) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12054477","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 3","id":"NOR12054954","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Steuersätze**
 § 3. (1) Die Mineralölsteuer beträgt:
@@ -59,7 +59,7 @@ language_status: "official"
 - 4. für 1 000 l Gasöle der Unterposition 2710 00 69 und ihnen im Siedeverhalten entsprechende Mineralöle der Unterposition 2707 91 00 der Kombinierten Nomenklatur, ausgenommen gekennzeichnetes Gasöl, 3 890 S;
 - 5. für 1 000 l gekennzeichnetes Gasöl (§ 9) 950 S;
 - 6. für 1 000 kg gasförmige Kohlenwasserstoffe nach § 2 Abs. 1 Z 5, die als Treibstoff verwendet werden, 3 600 S;
-- 7. für 1 000 kg Heizöle der Unterpositionen 2710 00 74, 2710 00 76, 2710 00 77 und 2710 00 78 der Kombinierten Nomenklatur, wenn sie zum Verheizen oder zum Betrieb einer Gesamtenergieanlage (§ 8 Abs. 2) verwendet werden, 500 S, ansonsten für 1 000 l 3 890 S;
+- 7. für 1 000 kg Heizöle der Unterpositionen 2710 00 74, 2710 00 76, 2710 00 77 und 2710 00 78 der Kombinierten Nomenklatur, wenn sie zum Verheizen verwendet werden, 500 S, ansonsten für 1 000 l 3 890 S;
 - 8. für 1 000 kg Flüssiggase, wenn sie als Treibstoff verwendet werden, 3 600 S, ansonsten 600 S;
 - 9. andere als die in Z 1 bis 8 angeführten Mineralöle unterliegen demselben Steuersatz wie jene Mineralöle, denen sie nach ihrer Beschaffenheit und ihrem Verwendungszweck am nächsten stehen.
 (2) Die Mineralölsteuer für Kraftstoffe, ausgenommen biogene Stoffe, beträgt 5 610 S für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 3 890 S.
@@ -68,7 +68,7 @@ language_status: "official"
 (5) Liter (1) im Sinne dieses Bundesgesetzes ist das Liter bei +15 ºC. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12054479","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 4","id":"NOR12054955","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Steuerbefreiungen**
 § 4. (1) Von der Mineralölsteuer sind befreit:
@@ -85,7 +85,7 @@ language_status: "official"
 - 9. Mineralöl
   - a) der im § 3 Abs. 1 Z 1 bis 4, Z 7 und Z 8 bezeichneten Art, das zu anderen Zwecken als zur Verwendung als Treibstoff oder zur Herstellung von Treibstoffen oder zum Verheizen oder zur Herstellung eines Mineralöls zum Verheizen verwendet werden soll, oder
   - b) das im Rahmen von chemischen Reduktionsverfahren in Hochöfen eingeblasen und als Zusatz zu dem als Hauptbrennstoff verwendeten Koks eingesetzt wird oder
-  - c) der im § 2 Abs. 5 bezeichneten Art, das bei der Erzeugung elektrischer Energie verwendet wird,
+  - c) der im § 2 Abs. 5 und im § 3 Abs. 1 Z 7 bezeichneten Art, das zur Erzeugung elektrischer Energie verwendet werden soll,
 wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder in einem Steuerlager zu einem solchen Zweck verwendet wird;
 - 10. andere als die im § 3 Abs. 1 Z 1 bis 8 angeführten Mineralöle, die nicht als Treibstoff oder zur Herstellung von Treibstoffen oder zum Verheizen verwendet werden sollen;
 - 11. gasförmige Kohlenwasserstoffe, die bei der Verwertung von Abfällen aus der Verarbeitung landwirtschaftlicher Rohstoffe oder bei der Tierhaltung, bei der Lagerung von Abfällen oder bei der Abwasserreinigung anfallen und als Treibstoffe oder zum Verheizen verwendet werden;
@@ -258,7 +258,7 @@ Kraftstoffbetriebe
 (2) Die Bestimmungen des § 19 Abs. 2 und 3 gelten sinngemäß.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12053703","since":"1995-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR12054956","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 6. Entstehung, Anmeldung und Fälligkeit der Steuer
 Steuerschuld
@@ -266,7 +266,7 @@ Steuerschuld
 - 1. daß Mineralöl aus einem Steuerlager weggebracht wird, ohne daß sich ein weiteres Steueraussetzungsverfahren oder Zollverfahren gemäß § 30 Abs. 1 Z 3 anschließt, oder dadurch, daß es in einem Steuerlager zum Verbrauch entnommen wird (Entnahme in den freien Verkehr);
 - 2. daß ein auf Grund eines Freischeins steuerfrei bezogenes Mineralöl
   - a) nicht in den Verwendungsbetrieb aufgenommen wird oder
-  - b) zu einem anderen als dem im Freischein genannten Zweck verwendet wird;
+  - b) zu einem anderen als dem im Freischein genannten Zweck verwendet wird; in jenen Fällen, in denen Mineralöl der im § 3 Abs. 1 Z 7 bezeichneten Art nicht ausschließlich zur Erzeugung elektrischer Energie verwendet wird, gilt § 24 Abs. 4;
 - 3. daß der Verbleib eines auf Grund eines Freischeins steuerfrei bezogenen Mineralöls nicht festgestellt werden kann;
 - 4. daß ein nach § 4 Abs. 1 Z 10 steuerfrei bezogenes Mineralöl als Treibstoff oder zur Herstellung von Treibstoffen oder zum Verheizen verwendet oder zu einem solchen Zweck abgegeben wird;
 durch eine Verwendung nach dieser Abgabe entsteht keine Steuerschuld;
@@ -297,22 +297,23 @@ durch eine Verwendung nach dieser Abgabe entsteht keine Steuerschuld,
 - 5. in den Fällen des § 21 Abs. 3 der Hersteller.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12054487","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 23","id":"NOR12054957","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Anmeldung, Selbstberechnung und Fälligkeit**
-§ 23. (1) Der Steuerschuldner hat bis zum 25. eines jeden Kalendermonats bei dem Hauptzollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, jene Mineralöl-, Kraftstoff- und Heizstoffmengen anzumelden, für die im vorangegangenen Monat die Steuerschuld nach § 21 Abs. 1 Z 1 oder 5 entstanden ist. In einem Steuerlager verbrauchtes Mineralöl, auf das sich die Aufzeichnungspflicht (§ 52 Abs. 1 Z 1 lit. c) nicht erstreckt, und nach § 4 Abs. 1 Z 7 steuerfreie Kraftstoffe sowie Mengen, die bis zum Tag der Aufzeichnung (§ 61) aus dem freien Verkehr zurückgenommen worden sind, müssen nicht angemeldet werden.
+§ 23. (1) Der Steuerschuldner hat bis zum 25. eines jeden Kalendermonats bei dem Hauptzollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, jene Mineralöl-, Kraftstoff- und Heizstoffmengen anzumelden, für die im vorangegangenen Monat die Steuerschuld nach § 21 Abs. 1 Z 1 oder 5 entstanden ist. Für die jeweils im Kalendermonat November entstandene Steuerschuld ist die Anmeldung jedoch bis zum nachfolgenden 20. Dezember vorzunehmen. In einem Steuerlager verbrauchtes Mineralöl, auf das sich die Aufzeichnungspflicht (§ 52 Abs. 1 Z 1 lit. c) nicht erstreckt, und nach § 4 Abs. 1 Z 7 steuerfreie Kraftstoffe sowie Mengen, die bis zum Tag der Aufzeichnung (§ 61) aus dem freien Verkehr zurückgenommen worden sind, müssen nicht angemeldet werden.
 (2) Die angemeldeten Mineralöl-, Kraftstoff- und Heizstoffmengen sind nach Arten getrennt auszuweisen. Der Steuerschuldner hat in der Anmeldung jene in der Gesamtmenge enthaltenen Mengen abzuziehen, die gemäß § 4 von der Mineralölsteuer befreit sind. Die abgezogenen Mengen sind nach den Befreiungsgründen des § 4 aufzugliedern. Von den nach Vornahme dieser Abzüge verbleibenden Mengen hat der Steuerschuldner in der Anmeldung die Mineralölsteuer zu berechnen (Selbstberechnung). Der Steuerschuldner kann bei der Selbstberechnung Steuerbeträge abziehen, die gemäß § 5 Abs. 1 Z 1 oder § 46 Abs. 1 zu erstatten oder zu vergüten sind. Die Vornahme eines solchen Abzugs gilt als Antrag im Sinne des § 5 Abs. 1 Z 1 oder § 46 Abs. 1.
 (3) Der Steuerschuldner hat für jedes Steuerlager, jeden Kraftstoffbetrieb und jeden Heizstoffbetrieb eine gesonderte Anmeldung einzureichen. Die Verpflichtung zur Anmeldung besteht auch dann, wenn für die anzumeldenden Mengen keine Mineralölsteuer zu entrichten ist.
-(4) Entsteht die Steuerschuld nach § 21 Abs. 1 Z 1 oder 5, ist die Mineralölsteuer bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten.
+(4) Entsteht die Steuerschuld nach § 21 Abs. 1 Z 1 oder 5, ist die Mineralölsteuer bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Abweichend davon ist die Mineralölsteuer, für die die Steuerschuld im Kalendermonat November entsteht, jeweils bis zum nachfolgenden 20. Dezember zu entrichten.
 (5) Mineralölmengen, Kraftstoffmengen und Heizstoffmengen, für welche die Steuerschuld nach § 21 Abs. 1 Z 2 bis 4 und Z 6 sowie Abs. 2 und Abs. 3 entstanden ist, hat der Steuerschuldner binnen einer Woche nach deren Entstehen bei dem Hauptzollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet oder in dessen Bereich der Verwender seinen Geschäfts- oder Wohnsitz hat oder in dessen Bereich die Verwendung stattgefunden hat, schriftlich anzumelden. Weiters hat der Steuerschuldner die auf die anzumeldenden Mengen entfallende Mineralölsteuer selbst zu berechnen und den errechneten Steuerbetrag bis zum Ablauf der Anmeldefrist zu entrichten. In jenen Fällen, in denen nach § 4 Abs. 1 Z 10 steuerfrei bezogene Mineralöle in einem Betrieb nicht nur gelegentlich zu einem in § 21 Abs. 1 Z 4 genannten Zweck verwendet oder abgegeben werden und dadurch die Steuerschuld entsteht, kann das Hauptzollamt, in dessen Bereich sich der Betrieb des Steuerschuldners befindet, auf Antrag des Steuerschuldners mit Bescheid zulassen, daß die Anmeldung und Entrichtung der Mineralölsteuer innerhalb der Fristen der Abs. 1 und 4 erfolgt, wenn durch eine derartige Fristerstreckung eine Gefährdung der Einbringlichkeit der Mineralölsteuer nicht zu befürchten ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12054488","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 24","id":"NOR12054958","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Nachversteuerung**
 § 24. (1) Mineralöle und Kraftstoffe, für die die Mineralölsteuer zu einem niedrigeren Steuersatz entrichtet wurde, weil sie für einen bestimmten Zweck bestimmt waren, dürfen ohne vorherige Anzeige bei dem in Abs. 3 angeführten Zollamt zu keinem Zweck verwendet werden, für welchen die Anwendung eines höheren Steuersatzes vorgesehen ist. Die wissentliche Weitergabe zu einem solchen Zweck gilt als Verwendung.
 (2) Wer im Abs. 1 bezeichnete Mineralöle oder Kraftstoffe verbotswidrig verwendet oder abgibt, hat für die verbotswidrig verwendeten oder abgegebenen Mengen den Unterschiedsbetrag zwischen der entrichteten und der auf Grund der Verwendung zur Anwendung kommenden Mineralölsteuer zu entrichten (Nachversteuerung). Er hat die verbotswidrige Verwendung oder Abgabe unverzüglich dem Hauptzollamt, in dessen Bereich diese stattgefunden hat oder festgestellt wurde, anzuzeigen und die für die Steuerbemessung maßgeblichen Angaben zu machen. Das Hauptzollamt setzt durch Bescheid den Unterschiedsbetrag fest, der binnen einer Woche nach Bekanntgabe des Bescheides zu entrichten ist. In jenen Fällen, in denen zur Nachversteuerung derselben Mineralölmenge mehrere Personen verpflichtet sind, ist der Unterschiedsbetrag nur einmal zu entrichten.
 (3) In jenen Fällen, in denen die Verwendung oder Abgabe vorher dem Hauptzollamt, in dessen Bereich diese stattfinden soll, angezeigt wurde (Abs. 1), ist der Unterschiedsbetrag zwischen der entrichteten und der auf Grund der Verwendung zur Anwendung kommenden Mineralölsteuer innerhalb der Fristen des § 23 Abs. 1 und 4 selbst zu berechnen, schriftlich anzumelden und zu entrichten (Nachversteuerung). Wird dieses Verfahren nicht eingehalten, gilt Abs. 2 sinngemäß. In jenen Fällen, in denen zur Nachversteuerung derselben Mineralölmenge mehrere Personen verpflichtet sind, ist der Unterschiedsbetrag nur einmal zu entrichten.
+(4) Wer Mineralöl der im § 3 Abs. 1 Z 7 bezeichneten Art gemäß § 4 Abs. 1 Z 9 lit. c auf Grund eines Freischeines unter Steueraussetzung bezieht und zu anderen Zwecken als zur Erzeugung elektrischer Energie verwendet, hat für jene Heizölmengen, die nicht auf die Erzeugung elektrischer Energie entfallen, die Mineralölsteuer zu entrichten (Nachversteuerung). Wird das Mineralöl zum Betrieb einer Gesamtenergieanlage (§ 8 Abs. 2) verwendet, ist auf Antrag des zur Nachversteuerung Verpflichteten anstelle dieser Nachversteuerung für die gesamte zum Betrieb der Gesamtenergieanlage verwendete Heizölmenge die Mineralölsteuer zu entrichten, wobei in diesem Fall die Mineralölsteuer für 1 000 kg Heizöle 200 S beträgt. Die Mineralölsteuer ist innerhalb der Fristen des § 23 Abs. 1 und 4 selbst zu berechnen, bei dem im § 12 Abs. 4 angeführten Zollamt schriftlich anzumelden und zu entrichten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12053707","since":"1995-01-01"} -->
