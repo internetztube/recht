@@ -63,26 +63,30 @@ language_status: "official"
 (2) Die Bestimmungen des Artikels V dieser Kaiserlichen Verordnung und des § 39, Absatz 3, der Ausgleichsordnung finden entsprechende Anwendung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12039680","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 7","id":"NOR40030030","since":"2002-05-31"} -->
 
-§ 7. (Anm.: betrifft d. Gesetz vom 5. Dezember 1877, RGBl. Nr. 111/1877).
+EU-Insolvenzverordnung - Insolvenzedikt
+§ 7. (1) Öffentliche Bekanntmachungen nach der Verordnung (EG) Nr. 1346/2000 vom 29. Mai 2000 über Insolvenzverfahren (EU-Insolvenzverordnung) sind an das Handelsgericht Wien zu richten, das die bekannt gegebenen Daten in die Insolvenzdatei aufzunehmen hat.
+(2) Die öffentliche Bekanntmachung der Eröffnung eines Insolvenzverfahrens hat zu enthalten:
+- 1. die Bezeichnung des Gerichts der Verfahrenseröffnung samt Adresse;
+- 2. Namen (Firma) und Wohnort des Schuldners, Sitz des Unternehmens (der Niederlassung) sowie gegebenenfalls die Firmenbuchnummer und das Geburtsdatum;
+- 3. den wesentlichen Inhalt der Entscheidung über die Verfahrenseröffnung unter Angabe, ob sich die Zuständigkeit aus Art. 3 Abs. 1 oder aus Art. 3 Abs. 2 der EU-Insolvenzverordnung ergibt;
+- 4. Namen, Anschrift, Telefon- und Telefaxnummer sowie E-Mail-Adresse des Verwalters und, wenn eine juristische Person bestellt wurde, der Person, die sie bei Ausübung der Verwaltung vertritt;
+- 5. die Aufforderung an die Gläubiger, ihre Forderungen innerhalb einer bestimmten Frist anzumelden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12039681","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 8","id":"NOR40030031","since":"2002-05-31"} -->
 
-Übergangsbestimmungen.
-§ 8. (1) Die vor dem Tage der Wirksamkeit der Konkursordnung eröffneten Konkurse sind nach den bisherigen Vorschriften zu Ende zu führen.
-(2) Doch ist in nachstehenden Fällen die Konkursordnung auf anhängige Konkurse anzuwenden:
-- 1. Konkurse auch von anderen als Kaufleuten, deren Firma im Firmenbuch eingetragen ist, können durch Zwangsausgleich nach den Bestimmungen der §§ 140 bis 165 K. O. beendigt werden;
-- 2. über Anträge auf Abschluß eines Zwangsausgleiches, die nach Inkrafttreten der Konkursordnung gestellt werden, ist nach den Bestimmungen der Konkursordnung zu verfahren;
-- 3. die Bestimmungen der §§ 169 bis 171 K. O. über geringfügige Konkurse sind anzuwenden.
+Verpflichtende Bekanntmachung und Registereintragung
+§ 8. (1) Wird auf Grund der EU-Insolvenzverordnung ein Hauptinsolvenzverfahren im Ausland eröffnet und hat der Schuldner im Inland eine Niederlassung, so ist die Eröffnung des Hauptinsolvenzverfahrens im Inland öffentlich bekannt zu machen.
+(2) Hat der Schuldner im Inland unbewegliches Vermögen oder eine Niederlassung, so hat der im Rahmen des Hauptinsolvenzverfahrens bestellte Verwalter oder die nach dem Recht des Staates der Verfahrenseröffnung zuständige Stelle die Eröffnung des Verfahrens dem Grundbuchs- bzw. Firmenbuchgericht bekanntzugeben. Das Grundbuchs- bzw. Firmenbuchgericht hat die Eröffnung des Verfahrens einzutragen.
+(3) Der im Rahmen eines ausländischen Hauptinsolvenzverfahrens bestellte Verwalter ist allen Beteiligten für Vermögensnachteile, die ihnen durch Verletzung seiner Pflichten nach Abs. 1 und Abs. 2 entstehen, verantwortlich.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12039682","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 9","id":"NOR40030032","since":"2002-05-31"} -->
 
-§ 9. (1) Die Zulässigkeit einer Aufrechnung und die Anfechtbarkeit von Rechtshandlungen sind nach den zur Zeit des Erwerbes der Gegenforderung oder der Vornahme der Rechtshandlung bestehenden Vorschriften zu beurteilen. Jedoch finden die Bestimmungen der Konkursordnung über die Anfechtbarkeit von Rechtshandlungen und die Bestimmungen der Anfechtungsordnung auch schon auf alle Rechtshandlungen Anwendung, die nach dem Tage der Kundmachung dieser Kaiserlichen Verordnung vorgenommen worden sind.
-(2) In einem nach Beginn der Wirksamkeit dieser Kaiserlichen Verordnung eröffneten Konkurs- oder Ausgleichsverfahren sind die Bestimmungen der Konkursordnung und der Ausgleichsordnung über Absonderungsrechte und diesen gleichgestellte Rechte (§§ 10, Absatz 3, K. O. und Ausgl. O.) sowie über sonstige einen Vorzug im Konkurs- oder im Ausgleichsverfahren genießenden Rechte anzuwenden, auch wenn diese Rechte vor Beginn der Wirksamkeit dieser Kaiserlichen Verordnung erworben worden sind.
-(3) Die Zeit, während der gegen den Schuldner eine Geschäftsaufsicht angeordnet ist, wird in die Fristen nicht eingerechnet, die in der Konkursordnung und in der Anfechtungsordnung für die Anfechtung von Rechtshandlungen bestimmt sind. Die Zeit, während der nach dem 1. Jänner 1915 eine Geschäftsaufsicht angeordnet ist, wird in die Frist der §§ 12, Absatz 1, K. O. und Ausgl. O. nicht eingerechnet.
+Zuständigkeit für Sicherungsmaßnahmen
+§ 9. Für Sicherungsmaßnahmen nach Art. 38 der EU-Insolvenzverordnung ist das in § 63 KO bezeichnete Gericht zuständig.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12039549","since":"1997-10-01"} -->
