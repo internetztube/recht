@@ -13,20 +13,20 @@ language_status: "official"
 # Versorgungssicherungsgesetz
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12090258","since":"1999-01-01","amended_by":"BGBl. I Nr. 176/1998"} -->
+<!-- {"label":"Art. 1","id":"NOR40025792","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
 **Artikel I**
 **(Verfassungsbestimmung)**
-(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des Versorgungssicherungsgesetzes – VerssG 1992, BGBl. Nr. 380, in der Fassung der Bundesgesetze BGBl. Nr. 836/1995, BGBl. Nr. 790/1996 und in den Z 2 bis 6 des Bundesgesetzes, mit dem das VerssG 1992 geändert wird, BGBl. I Nr. 176/1998, enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 2001 auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können – unbeschadet der Stellung des Landeshauptmannes gemäß Art. 102 Abs. 1 B-VG – nach Maßgabe des § 4 Abs. 3 von Einrichtungen der gesetzlichen Interessenvertretungen und nach Maßgabe des § 5 Abs. 1 von juristischen Personen im übertragenen Wirkungsbereich als Bundesbehörden unmittelbar versehen werden.
-(2) Dieser Artikel tritt mit 1. Jänner 1999 in Kraft.
+(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des Versorgungssicherungsgesetzes – VerssG 1992, BGBl. Nr. 380, in der Fassung der Bundesgesetze BGBl. Nr. 836/1995, BGBl. Nr. 790/1996, BGBl. I Nr. 176/1998 und in den Z 2 bis 9 des Bundesgesetzes, mit dem das VerssG 1992 geändert wird, BGBl. I Nr. 148/2001, enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 2006 auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können – unbeschadet der Stellung des Landeshauptmannes gemäß Art. 102 Abs. 1 B-VG – nach Maßgabe des § 4 Abs. 3 von Einrichtungen der gesetzlichen Interessenvertretungen und nach Maßgabe des § 5 Abs. 1 von juristischen Personen im übertragenen Wirkungsbereich als Bundesbehörden unmittelbar versehen werden.
+(2) Dieser Artikel tritt mit 1. Jänner 2002 in Kraft.
 (3) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR12087396","since":"1996-12-31","amended_by":"BGBl. Nr. 790/1996"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR40025793","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
-Artikel II
-Erlassung von Lenkungsmaßnahmen
-§ 1. (1) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung für die in der Anlage angeführten Wirtschafts- und Bedarfsgüter (Waren) im Falle einer unmittelbar drohenden Störung der Versorgung oder zur Behebung einer bereits eingetretenen Störung unbedingt erforderliche Lenkungsmaßnahmen anordnen, sofern diese Störungen
+**Artikel II**
+**Erlassung von Lenkungsmaßnahmen**
+§ 1. (1) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung für die in der Anlage angeführten Wirtschafts- und Bedarfsgüter (Waren) im Falle einer unmittelbar drohenden Störung der Versorgung oder zur Behebung einer bereits eingetretenen Störung unbedingt erforderliche Lenkungsmaßnahmen anordnen, sofern diese Störungen
 - 1. keine saisonale Verknappungserscheinung darstellen und
 - 2. durch marktkonforme Maßnahmen nicht, nicht rechtzeitig oder nur mit unverhältnismäßigen Mitteln abgewendet oder behoben werden können,
 und insoweit diese Waren nicht Lenkungsmaßnahmen nach anderen Bundesgesetzen unterliegen.
@@ -53,24 +53,24 @@ und insoweit diese Waren nicht Lenkungsmaßnahmen nach anderen Bundesgesetzen un
 (2) Lenkungsmaßnahmen dürfen nur in einem solchen Ausmaß und für eine solche Dauer ergriffen werden, als dies zur Abwendung oder Behebung einer Störung der Versorgung oder zur Erfüllung völkerrechtlicher Verpflichtungen im Sinne des § 1 Abs. 2 unbedingt erforderlich ist. Sie dürfen jeweils nur für die Dauer von sechs Monaten ergriffen werden und sind nach Wegfall der sie begründenden Umstände unverzüglich, auch schon vor Ablauf dieser Frist, aufzuheben. Im Falle einer bereits eingetretenen Störung der Versorgung oder zur Erfüllung völkerrechtlicher Verpflichtungen im Sinne des § 1 Abs. 2 ist die Verlängerung ergriffener Lenkungsmaßnahmen für die Dauer der Störung jeweils um weitere sechs Monate zulässig. Durch Lenkungsmaßnahmen darf in die Unverletzlichkeit des Eigentums oder in die Freiheit der Erwerbstätigkeit nur eingegriffen werden, wenn die im § 1 genannten Ziele nicht anders erreicht werden können.
 
 ## Art. 2 § 4
-<!-- {"label":"Art. 2 § 4","id":"NOR12087006","since":"1996-01-01","amended_by":"BGBl. Nr. 836/1995"} -->
+<!-- {"label":"Art. 2 § 4","id":"NOR40025794","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
-Lenkungsbehörden
-§ 4. (1) Der Bundesminister für wirtschaftliche Angelegenheiten kann
+**Lenkungsbehörden**
+§ 4. (1) Der Bundesminister für Wirtschaft und Arbeit kann
 - 1. sofern eine Störung der Versorgung nur Teile des Bundesgebietes bedroht oder betrifft und eine solche Störung dadurch besser abgewendet oder behoben werden kann, die Landeshauptmänner der Bundesländer, in welchen die von dieser Störung der Versorgung bedrohten oder betroffenen Teile des Bundesgebietes liegen, oder
 - 2. wenn auf Grund der Art und des Umfanges der unmittelbar drohenden oder bereits eingetretenen Störung der Versorgung die bei der Anordnung von Lenkungsmaßnahmen zu berücksichtigenden Umstände in Teilen des Bundesgebietes verschieden sind oder dies sonst im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, die Landeshauptmänner
 durch Verordnung beauftragen, die ihm auf Grund dieses Bundesgesetzes zustehenden Befugnisse in ihrer Gesamtheit, einzeln oder in Verbindung miteinander an seiner Stelle auszuüben.
 (2) Vor der Erlassung oder Aufhebung von Verordnungen hat
-- 1. der Bundesminister für wirtschaftliche Angelegenheiten den Bundes-Versorgungssicherungsausschuß (§ 14 Abs. 1 Z 1),
+- 1. der Bundesminister für Wirtschaft und Arbeit den Bundes-Versorgungssicherungsausschuß (§ 14 Abs. 1 Z 1),
 - 2. der Landeshauptmann den Landes-Versorgungssicherungsausschuß (§ 14 Abs. 1 Z 2)
 zu hören. Die Anhörung des zuständigen Versorgungssicherungsausschusses hat bei Gefahr im Verzug zu entfallen. Er ist jedoch nachträglich unverzüglich mit der Angelegenheit zu befassen.
-(3) Die Durchführung von Verordnungen und die Kontrolle ihrer Einhaltung obliegt den Behörden der allgemeinen staatlichen Verwaltung sowie den Gemeinden im übertragenen Wirkungsbereich. Die Aufgaben, die von den einzelnen Behörden wahrzunehmen sind, sind in den Verordnungen unter Bedachtnahme auf die Zweckmäßigkeit, Einfachheit, Raschheit, Kostenersparnis und Wirksamkeit der Durchführung festzulegen. Darüber hinaus kann der Bundesminister für wirtschaftliche Angelegenheiten aus den gleichen Gründen Einrichtungen der gesetzlichen Interessenvertretungen, insbesondere die Wirtschaftskammer Österreich, im übertragenen Wirkungsbereich heranziehen.
+(3) Die Durchführung von Verordnungen und die Kontrolle ihrer Einhaltung obliegt den Behörden der allgemeinen staatlichen Verwaltung sowie den Gemeinden im übertragenen Wirkungsbereich. Die Aufgaben, die von den einzelnen Behörden wahrzunehmen sind, sind in den Verordnungen unter Bedachtnahme auf die Zweckmäßigkeit, Einfachheit, Raschheit, Kostenersparnis und Wirksamkeit der Durchführung festzulegen. Darüber hinaus kann der Bundesminister für Wirtschaft und Arbeit aus den gleichen Gründen Einrichtungen der gesetzlichen Interessenvertretungen, insbesondere die Wirtschaftskammer Österreich, im übertragenen Wirkungsbereich heranziehen.
 
 ## Art. 2 § 5
-<!-- {"label":"Art. 2 § 5","id":"NOR12078109","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 5","id":"NOR40025795","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
-§ 5. (1) Falls der Bundesminister für wirtschaftliche Angelegenheiten Einrichtungen der gesetzlichen Interessenvertretungen im Sinne des § 4 Abs. 3 heranzieht, kann er durch Verordnung die Organwalter der gesetzlichen Interessenvertretungen bezeichnen, welche die übertragenen Aufgaben wahrzunehmen haben. Darüber hinaus kann er durch Verordnung bestimmte juristische Personen bezeichnen, die von gesetzlichen Interessenvertretungen mit der Durchführung und Kontrolle bestimmter ihnen gemäß § 4 Abs. 3 übertragenen Aufgaben herangezogen werden können. Vom Bundesminister für wirtschaftliche Angelegenheiten können nur solche juristischen Personen bezeichnet werden, die in der Lage sind, zur Zielerreichung (§ 1 Abs. 3) entscheidend beizutragen.
-(2) Die gesetzlichen Interessenvertretungen haben eine solche Beauftragung durch Verordnung mit Zustimmung des Bundesministers für wirtschaftliche Angelegenheiten vorzunehmen.
+§ 5. (1) Falls der Bundesminister für Wirtschaft und Arbeit Einrichtungen der gesetzlichen Interessenvertretungen im Sinne des § 4 Abs. 3 heranzieht, kann er durch Verordnung die Organwalter der gesetzlichen Interessenvertretungen bezeichnen, welche die übertragenen Aufgaben wahrzunehmen haben. Darüber hinaus kann er durch Verordnung bestimmte juristische Personen bezeichnen, die von gesetzlichen Interessenvertretungen mit der Durchführung und Kontrolle bestimmter ihnen gemäß § 4 Abs. 3 übertragenen Aufgaben herangezogen werden können. Vom Bundesminister für Wirtschaft und Arbeit können nur solche juristischen Personen bezeichnet werden, die in der Lage sind, zur Zielerreichung (§ 1 Abs. 3) entscheidend beizutragen.
+(2) Die gesetzlichen Interessenvertretungen haben eine solche Beauftragung durch Verordnung mit Zustimmung des Bundesministers für Wirtschaft und Arbeit vorzunehmen.
 
 ## Art. 2 § 6
 <!-- {"label":"Art. 2 § 6","id":"NOR12078110","since":"1992-07-01"} -->
@@ -79,33 +79,33 @@ zu hören. Die Anhörung des zuständigen Versorgungssicherungsausschusses hat b
 § 6. Verordnungen nach diesem Bundesgesetz sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen und treten mit Beginn des Tages der Kundmachung in Kraft, sofern nicht ein späterer Zeitpunkt für das Inkrafttreten bestimmt wird. Ist eine Kundmachung im „Amtsblatt zur Wiener Zeitung“ nicht oder nicht zeitgerecht möglich, ist die Verordnung in anderer geeigneter Weise insbesondere durch Rundfunk oder sonstige akustische Mittel oder Veröffentlichung in einem oder mehreren periodischen Medienwerken, die Anzeigen veröffentlichen, insbesondere in Tageszeitungen kundzumachen.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR12078111","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40025796","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
-Beschlagnahme
-§ 7. (1) Zur Erreichung der in § 1 Abs. 3 genannten Ziele kann der Bundesminister für wirtschaftliche Angelegenheiten Waren und Einrichtungen, für die Lenkungsmaßnahmen gemäß § 2 Z 1 und 2 angeordnet wurden, beschlagnahmen und zu deren Ablieferung verpflichten.
+**Beschlagnahme**
+§ 7. (1) Zur Erreichung der in § 1 Abs. 3 genannten Ziele kann der Bundesminister für Wirtschaft und Arbeit Waren und Einrichtungen, für die Lenkungsmaßnahmen gemäß § 2 Z 1 und 2 angeordnet wurden, beschlagnahmen und zu deren Ablieferung verpflichten.
 (2) Ausgenommen von den Bestimmungen des Abs. 1 sind Waren,
 - 1. die im Zeitpunkt des Inkrafttretens von Lenkungsmaßnahmen bereits im Eigentum oder zur Verfügung eines Bundeslandes oder einer Gemeinde stehen und für die Versorgung der eigenen Bevölkerung vorrätig gehalten werden,
 - 2. die der Deckung des eigenen betrieblichen Bedarfes im Rahmen von Lenkungsmaßnahmen dienen, sowie solche, die für Zwecke der militärischen Landesverteidigung vorrätig gehalten werden und nicht zur Abgabe an Dritte bestimmt sind,
 - 3. die im Eigentum oder Besitz eines Letztverbrauchers stehen und der Deckung seines persönlichen Bedarfes oder des Bedarfes seiner Haushaltsangehörigen dienen.
-(3) Vorräte gemäß Abs. 2 Z 1 und Vorräte für die militärische Landesverteidigung gemäß Abs. 2 Z 2, die nicht der militärischen Geheimhaltungspflicht unterliegen, sind dem Bundesministerium für wirtschaftliche Angelegenheiten innerhalb von 48 Stunden nach Inkrafttreten von Lenkungsmaßnahmen sowie während der Dauer von Lenkungsmaßnahmen jeweils zum Monatsende schriftlich zu melden. Meldungen von Gemeinden sind eine Angelegenheit des eigenen Wirkungsbereiches der Gemeinde.
-(4) Für Vermögensnachteile, die durch Maßnahmen auf Grund des Abs. 1 entstanden sind, ist eine Entschädigung in Geld zu leisten. Über die Entschädigung ist auf Antrag vom Bundesminister für wirtschaftliche Angelegenheiten durch Bescheid abzusprechen. Dieser Bescheid ist innerhalb von acht Wochen nach Antragstellung zu erlassen. Innerhalb von drei Monaten nach Zustellung des Bescheides kann die Festsetzung einer Entschädigung durch das ordentliche Gericht beantragt werden. Zuständig ist das Bezirksgericht, in dessen Sprengel der Antragsteller seinen Wohnsitz, sofern der Antragsteller eine juristische Person oder eine Personengesellschaft des Handelsrechtes ist, diese ihren Sitz hat. Hat der Antragsteller keinen Wohnsitz bzw. Sitz im Inland, so ist das Bezirksgericht zuständig, in dessen Sprengel die Maßnahme gesetzt worden ist. Das Verfahren richtet sich nach den Bestimmungen über das gerichtliche Verfahren außer Streitsachen, wobei die Bestimmungen des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, über die gerichtliche Feststellung der Entschädigung sinngemäß anzuwenden sind. Mit dem Einlangen des Antrages beim Bezirksgericht tritt der nach diesem Absatz zweiter Satz erlassene Bescheid außer Kraft. Wird der Antrag zurückgezogen, so tritt der Bescheid wieder im vollen Umfang in Kraft.
+(3) Vorräte gemäß Abs. 2 Z 1 und Vorräte für die militärische Landesverteidigung gemäß Abs. 2 Z 2, die nicht der militärischen Geheimhaltungspflicht unterliegen, sind dem Bundesministerium für Wirtschaft und Arbeit innerhalb von 48 Stunden nach Inkrafttreten von Lenkungsmaßnahmen sowie während der Dauer von Lenkungsmaßnahmen jeweils zum Monatsende schriftlich zu melden. Meldungen von Gemeinden sind eine Angelegenheit des eigenen Wirkungsbereiches der Gemeinde.
+(4) Für Vermögensnachteile, die durch Maßnahmen auf Grund des Abs. 1 entstanden sind, ist eine Entschädigung in Geld zu leisten. Über die Entschädigung ist auf Antrag vom Bundesminister für Wirtschaft und Arbeit durch Bescheid abzusprechen. Dieser Bescheid ist innerhalb von acht Wochen nach Antragstellung zu erlassen. Innerhalb von drei Monaten nach Zustellung des Bescheides kann die Festsetzung einer Entschädigung durch das ordentliche Gericht beantragt werden. Zuständig ist das Bezirksgericht, in dessen Sprengel der Antragsteller seinen Wohnsitz, sofern der Antragsteller eine juristische Person oder eine Personengesellschaft des Handelsrechtes ist, diese ihren Sitz hat. Hat der Antragsteller keinen Wohnsitz bzw. Sitz im Inland, so ist das Bezirksgericht zuständig, in dessen Sprengel die Maßnahme gesetzt worden ist. Das Verfahren richtet sich nach den Bestimmungen über das gerichtliche Verfahren außer Streitsachen, wobei die Bestimmungen des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, über die gerichtliche Feststellung der Entschädigung sinngemäß anzuwenden sind. Mit dem Einlangen des Antrages beim Bezirksgericht tritt der nach diesem Absatz zweiter Satz erlassene Bescheid außer Kraft. Wird der Antrag zurückgezogen, so tritt der Bescheid wieder im vollen Umfang in Kraft.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR12078112","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40025830","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
-Begleitende Bestimmungen
-§ 8. (1) Für den Fall, daß konkrete Anhaltspunkte für einen möglichen Eintritt einer Versorgungsstörung im Sinne des § 1 Abs. 1 bei bestimmten Waren (störungsanfällige Waren) vorliegen, kann der Bundesminister für wirtschaftliche Angelegenheiten vor einer allfälligen Erlassung von Verordnungen gemäß § 1 zu Zwecken der vorbeugenden Versorgungssicherung
-- 1. in bezug auf störungsanfällige Waren Daten über Art, Menge und Wert der Erzeugung, des Handels und des Verbrauches, über den Wert der Lagerbestände und die Kapazität der Betriebe, die in Erfüllung der Auskunftspflicht nach dem Bundesstatistikgesetz 1965 bekanntgegeben worden sind, verwenden;
+**Begleitende Bestimmungen**
+§ 8. (1) Für den Fall, daß konkrete Anhaltspunkte für einen möglichen Eintritt einer Versorgungsstörung im Sinne des § 1 Abs. 1 bei bestimmten Waren (störungsanfällige Waren) vorliegen, kann der Bundesminister für Wirtschaft und Arbeit vor einer allfälligen Erlassung von Verordnungen gemäß § 1 zu Zwecken der vorbeugenden Versorgungssicherung
+- 1. in bezug auf störungsanfällige Waren Daten über Art, Menge und Wert der Erzeugung, des Handels und des Verbrauches, über den Wert der Lagerbestände und die Kapazität der Betriebe, die in Erfüllung der Auskunftspflicht nach dem Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, in der jeweils geltenden Fassung, bekanntgegeben worden sind, verwenden;
 - 2. Interessenvertretungen auffordern, in bezug auf störungsanfällige Waren in Z 1 genannte Daten zur Verfügung zu stellen, die für eigene Statistiken der Interessenvertretungen erhoben worden sind, und diese Daten verwenden;
 - 3. bestimmte Adressaten des im § 2 Z 3 genannten Personenkreises auffordern, bezüglich störungsanfälliger Waren Meldungen im Sinne des § 2 Z 3 auf freiwilliger Basis zu erstatten.
 (2) Soweit der Zweck des Abs. 1 durch die Verwendung von anonymisierten Daten erreicht werden kann, dürfen personenbezogene Daten bei Anwendung von Z 1 und 2 nicht herangezogen werden.
 (3) Abs. 1 darf nur nach Anhörung des Bundes-Versorgungssicherungsausschusses angewendet werden und nur soweit dies zur Einleitung und Überwachung von freiwilligen Selbstbeschränkungsmaßnahmen geboten ist, die entweder von Interessenvertretungen oder von wesentlichen Teilen der betroffenen Wirtschaftszweige getragen werden.
-(4) Wird die Erstattung der in Abs. 1 Z 3 genannten Meldungen abgelehnt, kann der Bundesminister für wirtschaftliche Angelegenheiten durch Bescheid die Erstattung dieser Meldungen auftragen. § 9 Abs. 1 und 2 sind sinngemäß anzuwenden.
+(4) Wird die Erstattung der in Abs. 1 Z 3 genannten Meldungen abgelehnt, kann der Bundesminister für Wirtschaft und Arbeit durch Bescheid die Erstattung dieser Meldungen auftragen. § 9 Abs. 1 und 2 sind sinngemäß anzuwenden.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR12078113","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40025831","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
-§ 9. (1) Der Bundesminister für wirtschaftliche Angelegenheiten oder die im § 4 Abs. 3 genannten Behörden können nach Maßgabe ihres Aufgabenbereiches durch gehörig legitimierte Organe die gemäß § 2 Z 3 zu erteilenden Meldungen und Auskünfte überprüfen lassen und, sofern die Meldepflichtigen die Meldungen trotz ausdrücklicher Aufforderung nicht rechtzeitig abgegeben haben, diese an Ort und Stelle auf Kosten des Meldepflichtigen erstellen lassen.
+§ 9. (1) Der Bundesminister für Wirtschaft und Arbeit oder die im § 4 Abs. 3 genannten Behörden können nach Maßgabe ihres Aufgabenbereiches durch gehörig legitimierte Organe die gemäß § 2 Z 3 zu erteilenden Meldungen und Auskünfte überprüfen lassen und, sofern die Meldepflichtigen die Meldungen trotz ausdrücklicher Aufforderung nicht rechtzeitig abgegeben haben, diese an Ort und Stelle auf Kosten des Meldepflichtigen erstellen lassen.
 (2) Diesen Organen ist jederzeit Zutritt zu den Betriebsstätten und Lagerräumen und die Einsichtnahme in jene Betriebsbereiche und Aufzeichnungen zu gewähren, deren Kenntnis für die Durchführung der Lenkungsmaßnahmen unbedingt erforderlich ist (Bedarf, Lagerbestand, Zu- und Abgang von Waren, ihre Erzeugung, Bearbeitung, Verarbeitung und den Verbrauch); den Organen ist jede für die Überprüfung erforderliche Auskunft zu erteilen.
 (3) Die im § 8 Abs. 1 genannten Daten sowie der Inhalt von Meldungen gemäß § 8 Abs. 1 und 3 und § 2 Z 3 sowie das Ergebnis der Erhebungen gemäß Abs. 1 und 2 dürfen nur für Zwecke der Vollziehung dieses Bundesgesetzes verwendet werden.
 
@@ -132,33 +132,33 @@ Begleitende Bestimmungen
 § 13. Die Gemeinden sind ermächtigt, zum Zwecke der Versorgungssicherung Meldedaten zu benützen.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12090259","since":"1999-01-01","amended_by":"BGBl. I Nr. 176/1998"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40025833","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
 Errichtung und Aufgaben der
 Versorgungssicherungsausschüsse
 § 14. (1) Zur Begutachtung von Verordnungen, zur Beratung und Empfehlung von Maßnahmen gemäß § 8 und anderen Vollzugsmaßnahmen sowie zur Beratung in grundsätzlichen Fragen der vorbeugenden Versorgungssicherung hat sich
-- 1. der Bundesminister für wirtschaftliche Angelegenheiten eines Bundes-Versorgungssicherungsausschusses und
+- 1. der Bundesminister für Wirtschaft und Arbeit eines Bundes-Versorgungssicherungsausschusses und
 - 2. der jeweilige Landeshauptmann eines Landes-Versorgungssicherungsausschusses zu bedienen.
-(2) Dem Bundes-Versorgungssicherungsausschuß haben als Mitglieder anzugehören:
-- 1. je zwei Vertreter des Bundeskanzlers und des Bundesministers für wirtschaftliche Angelegenheiten sowie je ein Vertreter der Bundesminister für auswärtige Angelegenheiten, für Arbeit, Gesundheit und Soziales, für Finanzen, für Inneres, für Landesverteidigung, für Land- und Forstwirtschaft und für Wissenschaft und Verkehr,
+(2) Dem Bundes-Versorgungssicherungsausschuss haben als Mitglieder anzugehören:
+- 1. je zwei Vertreter des Bundeskanzlers und des Bundesministers für Wirtschaft und Arbeit sowie je ein Vertreter der Bundesminister für auswärtige Angelegenheiten, für soziale Sicherheit und Generationen, für Finanzen, für Inneres, für Landesverteidigung, für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und für Verkehr, Innovation und Technologie,
 - 2. je vier Vertreter der Wirtschaftskammer Österreich und der Bundesarbeitskammer,
 - 3. je zwei Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und des Österreichischen Gewerkschaftsbundes,
 - 4. je ein Vertreter jedes Bundeslandes.
-(3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Die Vertreter des Bundeskanzlers und deren Ersatzmitglieder sind durch den Bundeskanzler, die Vertreter der Bundesminister und deren Ersatzmitglieder sind jeweils durch den entsendenden Bundesminister zu bestellen und zu entlassen. Die im Abs. 2 Z 2 und 3 genannten Mitglieder und deren Ersatzmitglieder sind von der entsendenden Interessenvertretung, die im Abs. 2 Z 4 genannten Mitglieder und deren Ersatzmitglieder sind durch den zuständigen Landeshauptmann namhaft zu machen und vom Bundesminister für wirtschaftliche Angelegenheiten zu bestellen und zu entlassen. Sie üben ihre Funktion ehrenamtlich aus. Die im Abs. 2 Z 2 und 3 genannten Mitglieder und deren Ersatzmitglieder haben Anspruch auf den Ersatz der ihnen aus ihrer Tätigkeit im Bundes-Versorgungssicherungsausschuß erwachsenden Barauslagen.
+(3) Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Die Vertreter des Bundeskanzlers und deren Ersatzmitglieder sind durch den Bundeskanzler, die Vertreter der Bundesminister und deren Ersatzmitglieder sind jeweils durch den entsendenden Bundesminister zu bestellen und zu entlassen. Die im Abs. 2 Z 2 und 3 genannten Mitglieder und deren Ersatzmitglieder sind von der entsendenden Interessenvertretung, die im Abs. 2 Z 4 genannten Mitglieder und deren Ersatzmitglieder sind durch den zuständigen Landeshauptmann namhaft zu machen und vom Bundesminister für Wirtschaft und Arbeit zu bestellen und zu entlassen. Sie üben ihre Funktion ehrenamtlich aus. Die im Abs. 2 Z 2 und 3 genannten Mitglieder und deren Ersatzmitglieder haben Anspruch auf den Ersatz der ihnen aus ihrer Tätigkeit im Bundes-Versorgungssicherungsausschuss erwachsenden Barauslagen.
 (4) Außer den in Abs. 2 genannten Mitgliedern können mit Zustimmung des Vorsitzenden weitere Personen als Sachverständige an den Sitzungen des Bundes-Versorgungssicherungsausschusses teilnehmen.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR12078119","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40025834","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
-§ 15. (1) Den Vorsitz im Bundes-Versorgungssicherungsausschuß führt der Bundesminister für wirtschaftliche Angelegenheiten, der sich durch einen Beamten seines Bundesministeriums vertreten lassen kann.
-(2) Der Bundes-Versorgungssicherungsausschuß hat seine Geschäftsordnung, die der Genehmigung des Bundesministers für wirtschaftliche Angelegenheiten bedarf, mit einfacher Mehrheit zu beschließen. Die Geschäftsordnung hat die Tätigkeit des Bundes-Versorgungssicherungsausschusses möglichst zweckmäßig zu regeln und vorzusehen, daß seine Beschlußfähigkeit nach ordnungsgemäßer Ladung der Mitglieder unter Bekanntgabe der Tagesordnung gegeben ist, wenn mindestens zwei Drittel der Mitglieder (Ersatzmitglieder) anwesend sind. Sollte jedoch zu Beginn der Sitzung die erforderliche Anzahl von Mitgliedern nicht anwesend sein, so hat der Bundes-Versorgungssicherungsausschuß eine Stunde nach dem in der Einladung genannten Termin neuerlich zusammenzutreten und die Tagesordnung ohne Rücksicht auf die Zahl der anwesenden Mitglieder (Ersatzmitglieder) zu behandeln. Sie hat weiters vorzusehen, daß in jenen Fällen, in denen sich die anwesenden Mitglieder (Ersatzmitglieder) nicht auf ein einheitliches Gutachten einigen, die Stellungnahmen aller anwesenden Mitglieder (Ersatzmitglieder) im Sitzungsprotokoll wiederzugeben sind. Die Geschäftsordnung ist zu genehmigen, wenn sie diesen Voraussetzungen entspricht.
+§ 15. (1) Den Vorsitz im Bundes-Versorgungssicherungsausschuß führt der Bundesminister für Wirtschaft und Arbeit, der sich durch einen Beamten seines Bundesministeriums vertreten lassen kann.
+(2) Der Bundes-Versorgungssicherungsausschuß hat seine Geschäftsordnung, die der Genehmigung des Bundesministers für Wirtschaft und Arbeit bedarf, mit einfacher Mehrheit zu beschließen. Die Geschäftsordnung hat die Tätigkeit des Bundes-Versorgungssicherungsausschusses möglichst zweckmäßig zu regeln und vorzusehen, daß seine Beschlußfähigkeit nach ordnungsgemäßer Ladung der Mitglieder unter Bekanntgabe der Tagesordnung gegeben ist, wenn mindestens zwei Drittel der Mitglieder (Ersatzmitglieder) anwesend sind. Sollte jedoch zu Beginn der Sitzung die erforderliche Anzahl von Mitgliedern nicht anwesend sein, so hat der Bundes-Versorgungssicherungsausschuß eine Stunde nach dem in der Einladung genannten Termin neuerlich zusammenzutreten und die Tagesordnung ohne Rücksicht auf die Zahl der anwesenden Mitglieder (Ersatzmitglieder) zu behandeln. Sie hat weiters vorzusehen, daß in jenen Fällen, in denen sich die anwesenden Mitglieder (Ersatzmitglieder) nicht auf ein einheitliches Gutachten einigen, die Stellungnahmen aller anwesenden Mitglieder (Ersatzmitglieder) im Sitzungsprotokoll wiederzugeben sind. Die Geschäftsordnung ist zu genehmigen, wenn sie diesen Voraussetzungen entspricht.
 (3) In der Geschäftsordnung können auch Regelungen über die Errichtung von Fachausschüssen, insbesondere zur Beratung und Begutachtung von anderen Vollzugsmaßnahmen im Sinne des § 14 Abs. 1, vorgesehen werden. Die Mitglieder der Fachausschüsse müssen nicht dem Bundes-Versorgungssicherungsausschuß angehören.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR12078120","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40025835","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
 § 16. (1) Dem Landes-Versorgungssicherungsausschuß haben als Mitglieder jedenfalls anzugehören:
-- 1. je ein Vertreter der Bundesminister für wirtschaftliche Angelegenheiten, für Landesverteidigung und für Inneres,
+- 1. je ein Vertreter der Bundesminister für Wirtschaft und Arbeit, für Landesverteidigung und für Inneres,
 - 2. je ein Vertreter der Kammer für Arbeiter und Angestellte, der Kammer der gewerblichen Wirtschaft, der Landwirtschaftskammer und des Österreichischen Gewerkschaftsbundes in dem jeweiligen Bundesland.
 Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (2) Den Vorsitz im Landes-Versorgungssicherungsausschuß führt der Landeshauptmann, der sich durch einen Beamten des Amtes der Landesregierung vertreten lassen kann.
@@ -170,12 +170,12 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 § 17. Die Mitglieder des Bundes-Versorgungssicherungsausschusses, der Landes-Versorgungssicherungsausschüsse, der Fachausschüsse sowie deren Ersatzmitglieder und Sachverständige dürfen Geschäfts- oder Betriebsgeheimnisse sowie sonstige Tatsachen, die ihnen ausschließlich in dieser Eigenschaft anvertraut worden oder zugänglich geworden sind, während der Dauer ihrer Bestellung und auch nach ihrer Entlassung nicht offenbaren oder verwerten, wenn dies im Interesse einer Gebietskörperschaft oder der Parteien geboten ist.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR12087008","since":"1996-01-01","amended_by":"BGBl. Nr. 836/1995"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40025836","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
-Strafbestimmungen
+**Strafbestimmungen**
 § 18. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
-- 1. mit Geldstrafe bis zu 200 000 S, wer den Bestimmungen des § 9 Abs. 1 und 2 oder den auf Grund des § 2 Z 3 erlassenen Verordnungen zuwiderhandelt;
-- 2. mit Geldstrafe bis zu 1 Million Schilling, wer
+- 1. mit Geldstrafe bis zu 14 530 Euro, wer den Bestimmungen des § 9 Abs. 1 und 2 oder den auf Grund des § 2 Z 3 erlassenen Verordnungen zuwiderhandelt;
+- 2. mit Geldstrafe bis zu 72 600 Euro, wer
   - a) vorsätzlich oder grob fahrlässig Lenkungsmaßnahmen im Sinne des § 2 Z 1 und 2 zuwiderhandelt;
   - b) vorsätzlich die Durchführung von Verboten und Geboten gemäß §§ 2 Z 1 und 7 Abs. 1 erschwert oder unmöglich macht, sofern die Tat nicht nach lit. a zu bestrafen ist.
 (2) Der Versuch ist strafbar.
@@ -196,25 +196,26 @@ Strafbestimmungen
 § 20. Die auf Grund des Versorgungssicherungsgesetzes, BGBl. Nr. 282/1980, in der Fassung BGBl. Nr. 334/1988 eingerichteten Versorgungssicherungsausschüsse gelten nach Maßgabe der §§ 4 und 16 als Versorgungssicherungsausschüsse im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR12090260","since":"1998-12-05","amended_by":"BGBl. I Nr. 176/1998"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40025837","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
 Geltungsdauer und Vollziehung
 § 21. (1) Artikel II tritt mit 1. Juli 1992 in Kraft.
 (2) § 4 Abs. 3 letzter Satz, § 14 Abs. 2 Z 1, § 14 Abs. 2 Z 2, § 18 Abs. 1 lit. b und § 22 in der Fassung des Bundesgesetzes BGBl. Nr. 836/1995 treten mit 1. Jänner 1996 in Kraft.
 (3) § 14 Abs. 2 Z 1 und § 22 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 790/1996 treten mit 1. Jänner 1997 in Kraft.
 (4) § 14 Abs. 2 Z 1, § 14 Abs. 3 und § 22 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/1998 treten mit 1. Jänner 1999 in Kraft.
-(5) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
+(5) § 1 Abs. 1, § 4 Abs. 1, 2 Z 1 und Abs. 3, § 5 Abs. 1 und 2, § 7 Abs. 1, 3 und 4, § 8 Abs. 1 und 4, § 9 Abs. 1, § 14, § 15 Abs. 1 und 2, § 16 Abs. 1 Z 1, § 18 Abs. 1, § 21 Abs. 5 und 6, § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2001 treten mit 1. Jänner 2002 in Kraft.
+(6) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR12090261","since":"1999-01-01","amended_by":"BGBl. I Nr. 176/1998"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40025838","since":"2002-01-01","amended_by":"BGBl. I Nr. 148/2001"} -->
 
 § 22. Mit der Vollziehung des Art. II dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 14 Abs. 2 Z 1 der Bundeskanzler beziehungsweise nach Maßgabe ihrer Zuständigkeit der Bundesminister für auswärtige Angelegenheiten, der Bundesminister für Arbeit, Gesundheit und Soziales, der Bundesminister für Finanzen, der Bundesminister für Inneres, der Bundesminister für Landesverteidigung, der Bundesminister für Land- und Forstwirtschaft und der Bundesminister für Wissenschaft und Verkehr;
+- 1. hinsichtlich des § 14 Abs. 2 Z 1 der Bundeskanzler beziehungsweise nach Maßgabe ihrer Zuständigkeit der Bundesminister für auswärtige Angelegenheiten, der Bundesminister für soziale Sicherheit und Generationen, der Bundesminister für Finanzen, der Bundesminister für Inneres, der Bundesminister für Landesverteidigung, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für Verkehr, Innovation und Technologie;
 - 2. hinsichtlich des § 16 Abs. 1 Z 1 nach Maßgabe ihrer Zuständigkeit der Bundesminister für Landesverteidigung und der Bundesminister für Inneres;
 - 3. hinsichtlich der §§ 13 zweiter Satz und 19 der Bundesminister für Inneres;
 - 4. hinsichtlich des § 7 Abs. 4 vierter bis siebenter Satz und des § 11 der Bundesminister für Justiz;
 - 5. hinsichtlich des § 12 nach Maßgabe ihrer Zuständigkeit die Bundesregierung beziehungsweise der Bundesminister für Finanzen;
-- 6. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten.
+- 6. im Übrigen der Bundesminister für Wirtschaft und Arbeit.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12078132","since":"1992-07-01"} -->
