@@ -53,9 +53,9 @@ Leitung von nachgeordneten Dienststellen
   - c) Bundesgebäudeverwaltungen II,
   - d) Burghauptmannschaft,
   - e) Arbeitsinspektorate,
-- 4. im Bereich des Bundesministeriums für soziale Sicherheit und Generationen:
-  - a) Bundesämter für Soziales und Behindertenwesen,
-  - b) Bundesanstalten für Lebensmitteluntersuchungen,
+- 4. im Bereich des Bundesministeriums für soziale Sicherheit, Generationen und Konsumentenschutz:
+  - a) Bundessozialamt,
+  - b) Landesstellen des Bundessozialamtes,
 - 5. im Bereich des Bundesministeriums für Finanzen:
   - a) Bundespensionsamt,
   - b) Finanzlandesdirektionen,
@@ -65,20 +65,21 @@ Leitung von nachgeordneten Dienststellen
   - a) Sicherheitsdirektionen,
   - b) Bundespolizeidirektionen,
   - c) Landesgendarmeriekommanden,
-  - d) die Gendarmeriezentralschule Mödling,
+  - d) die Gendarmeriezentralschule,
   - e) das Bundesasylamt,
 - 7. im Bereich des Bundesministeriums für Justiz:
   - a) Justizanstalten,
   - b) Bundespersonalstelle für Bewährungshilfe,
 - 8. im Bereich des Bundesministeriums für Landesverteidigung:
-  - a) Korpskommanden,
-  - b) Landesverteidigungsakademie,
-  - c) Theresianische Militärakademie,
-  - d) Heeresgeschichtliches Museum,
-  - e) Militärkommanden,
-  - f) Kommando der Fliegerdivision,
-  - g) Heeres-Materialamt,
-  - h) Heeresbauverwaltungen,
+  - a) Kommando Landstreitkräfte,
+  - b) Kommando Luftstreitkräfte,
+  - c) Kommando Internationale Einsätze,
+  - d) Kommando Einsatzunterstützung,
+  - e) Heeresbauverwaltungen,
+  - f) Landesverteidigungsakademie,
+  - g) Theresianische Militärakademie,
+  - h) Militärkommanden,
+  - i) Heeresgeschichtliches Museum,
 - 9. im Bereich des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft: alle dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unmittelbar unterstellten Dienststellen,
 - 10. im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur:
   - a) Bundesdenkmalamt,
