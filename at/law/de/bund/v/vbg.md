@@ -1681,6 +1681,11 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 § 58a. (1) Dem Vertragsprofessor gebührt für jedes Semester, in dem er Lehrveranstaltungen abhält, eine Kollegiengeldabgeltung gemäß § 51 des Gehaltsgesetzes 1956.
 (2) Auf die Abgeltung der Prüfungstätigkeit sind die §§ 4 und 5 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen anzuwenden.
 
+## § 58b
+<!-- {"label":"§ 58b","id":"NOR12113272","since":"1997-10-01"} -->
+
+§ 58b. Die §§ 53 und 53a des Gehaltsgesetzes 1956 sind auf einen Vertragsprofessor, der eine der aufgezählten akademischen Funktionen ausübt, anzuwenden.
+
 ## § 58c
 <!-- {"label":"§ 58c","id":"NOR12113273","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
 
