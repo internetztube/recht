@@ -12,6 +12,264 @@ language_status: "official"
 
 # Bauern-Sozialversicherungsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40006008","since":"1979-01-01"} -->
+
+**ERSTER TEIL**
+**Allgemeine Bestimmungen**
+**ABSCHNITT I**
+**Geltungsbereich**
+§ 1. Dieses Bundesgesetz regelt die Kranken- und die Pensionsversicherung sowie die Unfallversicherung der im Inland in der Land- und Forstwirtschaft selbständig Erwerbstätigen und ihrer mittätigen Angehörigen, sowie die Krankenversicherung der Bezieher einer Pension (Übergangspension) aus der Pensionsversicherung nach diesem Bundesgesetz.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40006021","since":"1979-01-01"} -->
+
+**Selbstversicherung in der Unfallversicherung**
+§ 11. (1) In der Unfallversicherung können der Selbstversicherung beitreten:
+- 1. selbständig Erwerbstätige in der Land- und Forstwirtschaft, wenn der Sitz ihres Betriebes im Inland ist,
+- 2. mit Zustimmung des selbständig Erwerbstätigen dessen Ehegatte, Kinder, Enkel, Wahl-, Stief- und Schwiegerkinder, sowie die Eltern, Großeltern, Wahl-, Stief- und Schwiegereltern, wenn diese in seinem Betrieb tätig sind.
+(2) Die Selbstversicherung gemäß Abs. 1 beginnt mit dem auf den Beitritt folgenden Tag.
+(3) Die Selbstversicherung endet
+- 1. mit dem Wegfall ihrer Voraussetzungen;
+- 2. mit dem Tag des Austrittes;
+- 3. wenn der fällige Beitrag nicht binnen einem Monat nach schriftlicher Mahnung gezahlt worden ist, mit dem Ende des Monates, für den zuletzt ein Beitrag entrichtet worden ist.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40006032","since":"1979-01-01"} -->
+
+**Verstöße gegen die Melde-, Anzeige- und Auskunftspflicht**
+§ 21. Personen, die der ihnen auf Grund dieses Bundesgesetzes oder einer Bevollmächtigung gemäß § 16 Abs. 3 obliegenden Verpflichtung zur Erstattung von Meldungen und Anzeigen nicht oder nicht rechtzeitig nachkommen, die Erfüllung der Auskunftspflicht oder die Vorlage von Belegen verweigern oder in den ihnen obliegenden Meldungen, Anzeigen und Auskünften unwahre Angaben machen, begehen, wenn die Handlung nicht nach anderer Bestimmung einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und werden von der Bezirksverwaltungsbehörde mit Geld bis zu 6000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen bestraft.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40006047","since":"1979-01-01"} -->
+
+**Dauer der Beitragspflicht**
+§ 32. (1) Die Beiträge sind, sofern im folgenden nichts anderes bestimmt wird, für die Dauer der Versicherung zu leisten. Für den Kalendermonat, in dem die Pflichtversicherung bis einschließlich 15. dieses Monates beginnt oder nach dem 15. endet, ist der volle Beitrag zu leisten. Beginnt die Pflichtversicherung nach dem 15., beginnt die Beitragspflicht mit dem folgenden Kalendermonat. Endet die Pflichtversicherung am 15. oder vorher, so endet die Beitragspflicht mit dem vorangegangenen Kalendermonat.
+(2) Für die Dauer der Weiterversicherung bzw. Selbstversicherung gilt Abs. 1 entsprechend, es sei denn, daß im Kalendermonat, in dem die Weiterversicherung bzw. Selbstversicherung beginnt bzw. endet, der Beitrag zur Pflichtversicherung fällig wird.
+(3) Für Versicherte, die nicht oder nicht rechtzeitig abgemeldet werden, sind Beiträge bis zum Ende des Kalendermonates, in dem die Abmeldung erfolgt oder in dem der Versicherungsträger sonst von dem Ende der Versicherung Kenntnis erhält, längstens aber bis zum Ende des dritten Kalendermonates nach dem Ende der Versicherung weiter zu entrichten. Der Versicherungsträger kann auf die weitere Entrichtung der Beiträge über das Ende der Versicherung hinaus zur Gänze oder zum Teil verzichten und bereits entrichtete Beiträge dieser Art rückerstatten.
+(4) Die Verlängerung der Beitragspflicht gemäß Abs. 3 bewirkt keine Formalversicherung.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40006053","since":"1979-01-01"} -->
+
+**Mitteilung über Beitragsrückstände**
+§ 35. Der Versicherungsträger hat dem Beitragsschuldner auf Verlangen schriftlich mitzuteilen, ob und in welcher Höhe Rückstände an Beiträgen, Beitragszuschlägen und Nebengebühren aushaften.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40006054","since":"1979-01-01"} -->
+
+**Verfahren zur Eintreibung der Beiträge**
+§ 36. (1) Dem Versicherungsträger ist zur Eintreibung nicht rechtzeitig entrichteter Beiträge die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
+(2) Der Versicherungsträger hat zur Eintreibung nicht rechtzeitig entrichteter Beiträge einen Rückstandsausweis auszufertigen. Dieser Ausweis hat den Namen und die Anschrift des Beitragsschuldners, den rückständigen Betrag, die Art des Rückstandes samt Nebengebühren, den Beitragszeitraum, auf den die rückständigen Beiträge entfallen, allenfalls vorgeschriebene Beitragszuschläge und sonstige Nebengebühren sowie den Vermerk des Versicherungsträgers zu enthalten, daß der Rückstandsausweis einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegt. Der Rückstandsausweis ist Exekutionstitel im Sinne des § 1 der Exekutionsordnung. Im Rückstandsausweis können, wenn dies aus Gründen der Verwaltungsvereinfachung angezeigt erscheint, die Beiträge zur Kranken-, Unfall- und Pensionsversicherung als einheitliche Summe und die darauf entfallenden Beitragszuschläge und Nebengebühren ebenfalls als einheitliche Summe ausgewiesen werden.
+(3) Der Rückstandsausweis darf erst nach erfolgloser Mahnung (§ 34 Abs. 3) ausgestellt werden.
+(4) Als Nebengebühren kann der Versicherungsträger in den Rückstandsausweis einen pauschalierten Kostenersatz für die durch die Einleitung und Durchführung der zwangsweisen Eintreibung bedingten Verwaltungsauslagen mit Ausnahme der im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten aufnehmen; der Anspruch auf die im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten wird hiedurch nicht berührt. Der pauschalierte Kostenersatz beträgt ein Halbes vom Hundert des einzutreibenden Betrages, mindestens jedoch 20 S. Der Ersatz kann für dieselbe Schuldigkeit nur einmal vorgeschrieben werden. Allfällige Anwaltskosten des Verfahrens zur Eintreibung der Beiträge dürfen nur insoweit beansprucht werden, als sie im Verfahren über Rechtsmittel auflaufen. Die vorgeschriebenen und eingehobenen Verwaltungskostenersätze verbleiben dem Versicherungsträger.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40006055","since":"1979-01-01"} -->
+
+**Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sowie bei der Zwangsverwaltung und Zwangsverpachtung im Exekutions- und Sicherungsverfahren**
+§ 37. (1) Für die Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sind die jeweils geltenden Vorschriften der Konkurs- und der Ausgleichsordnung maßgebend.
+(2) Bei der Zwangsverwaltung von Betriebsliegenschaften sowie bei der Zwangsverwaltung oder Zwangsverpachtung von land- und forstwirtschaftlichen Betrieben und ähnlichen wirtschaftlichen Unternehmungen sind rückständige Beiträge aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung oder Zwangsverpachtung, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb oder Unternehmen beziehen, vor den rückständigen Steuern und öffentlichen Abgaben zu berichtigen (§ 120 Abs. 2 Z. 3, § 121 Abs. 1, § 340 Abs. 2 und § 344 Exekutionsordnung). Im übrigen sind bei der Zwangsverwaltung von Betriebsliegenschaften rückständige Beiträge, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb beziehen, wie von der Liegenschaft zu entrichtende öffentliche Abgaben zu berichtigen (§ 120 Abs. 2 Z. 1 und § 124 Z. 2 Exekutionsordnung).
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR40006071","since":"1979-01-01"} -->
+
+**Verschollenheit**
+§ 52. (1) Die Verschollenheit ist bei der Anwendung der Bestimmungen dieses Bundesgesetzes dem Tode gleichzuhalten. Als verschollen gilt hiebei, wessen Aufenthalt länger als ein Jahr unbekannt ist, ohne daß Nachrichten darüber vorliegen, ob er in dieser Zeit noch gelebt hat oder gestorben ist, sofern nach den Umständen hiedurch ernstliche Zweifel an seinem Fortleben begründet werden. Als verschollen gilt nicht, wessen Tod nach den Umständen nicht zweifelhaft ist.
+(2) Als Todestag ist der Tag anzunehmen, den der Verschollene nach den Umständen wahrscheinlich nicht überlebt hat, spätestens der erste Tag nach Ablauf des Jahres, während dessen keine Nachrichten im Sinne des Abs. 1 mehr eingelangt sind.
+(3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der gemäß Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR40006086","since":"1979-01-01"} -->
+
+**Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen**
+§ 65. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tag der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR40006099","since":"1979-01-01"} -->
+
+**Anspruchsberechtigung**
+§ 77. Der Versicherte hat Anspruch auf die Leistungen für sich und seine Angehörigen (§ 78), wenn der Versicherungsfall während der Versicherung eingetreten ist. Die Leistungen aus dem Versicherungsfall der Krankheit werden auch gewährt, wenn die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung hinaus weiter zu gewähren, solange die Voraussetzungen für den Anspruch gegeben sind.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR40006101","since":"1979-01-01"} -->
+
+**Sonderregelung für Pensionisten**
+§ 79. Ist der Pensionist (§ 4 Z. 1) oder ein Angehöriger des Pensionisten (§ 78) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR40006109","since":"1979-01-01"} -->
+
+**Dauer der Krankenbehandlung**
+§ 84. (1) Die Krankenbehandlung wird während der Versicherung für die Dauer der Krankheit ohne zeitliche Begrenzung gewährt.
+(2) Besteht die Notwendigkeit der Krankenbehandlung für eine Erkrankung, die vor dem Ende der Versicherung eingetreten ist, über diesen Zeitpunkt hinaus, so wird für diese Erkrankung, solange es sich um ein und denselben Versicherungsfall handelt, die Krankenbehandlung ohne zeitliche Begrenzung gewährt.
+(3) Wird im Falle des Abs. 2 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit der Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung versicherungszuständig, so geht die Zuständigkeit zur Erbringung von Leistungen aus dem betreffenden Versicherungsfall auf den versicherungszuständig gewordenen Träger der Krankenversicherung mit der Maßgabe über, daß dieser die Leistungen nach den für ihn geltenden Vorschriften weiterzugewähren hat.
+
+## § 145
+<!-- {"label":"§ 145","id":"NOR40006196","since":"1979-01-01"} -->
+
+**Verwaltungshilfe der Träger der Sozialhilfe**
+§ 145. Der Versicherungsträger kann, wenn nicht schon unter Berücksichtigung des ihm bekannten Nettoeinkommens der anzuwendende Richtsatz überschritten wird, zur Feststellung der Ausgleichszulage die Verwaltungshilfe des zuständigen Trägers der Sozialhilfe in Anspruch nehmen. Insbesondere kann der zuständige Träger der Sozialhilfe um die Ermittlung von Sachbezügen ersucht werden.
+
+## § 146
+<!-- {"label":"§ 146","id":"NOR40006197","since":"1979-01-01"} -->
+
+**Verpflichtung zur Anzeige von Änderungen des Nettoeinkommens und des in Betracht kommenden Richtsatzes**
+§ 146. (1) Der Pensionsberechtigte, der eine Ausgleichszulage bezieht, ist verpflichtet, jede Änderung des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Versicherungsträger gemäß § 18 anzuzeigen.
+(2) Der Versicherungsträger hat jeden Pensionsberechtigten, der eine Ausgleichszulage bezieht, innerhalb von jeweils drei Jahren mindestens einmal zu einer Meldung seines Nettoeinkommens und seiner Unterhaltsansprüche sowie aller Umstände, die für die Höhe des Richtsatzes maßgebend sind, zu verhalten. Kommt der Pensionsberechtigte der Aufforderung des Versicherungsträgers innerhalb von zwei Monaten nach ihrer Zustellung nicht nach, so hat der Versicherungsträger die Ausgleichszulage mit dem dem Ablauf von weiteren zwei Monaten folgenden Monatsersten zurückzuhalten. Die Ausgleichszulage ist, sofern sie nicht wegzufallen hat, unter Bedachtnahme auf die Bestimmungen des § 144 nachzuzahlen, wenn der Pensionsberechtigte seine Meldepflicht erfüllt oder der Versicherungsträger auf andere Weise von der maßgebenden Sachlage Kenntnis erhalten hat.
+(3) Die Träger der Sozialhilfe haben bezüglich aller Bezieher einer Ausgleichszulage, die sich gewöhnlich in ihrem Zuständigkeitsbereich aufhalten, ihnen bekanntgewordene Änderungen des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Versicherungsträger mitzuteilen.
+
+## § 172
+<!-- {"label":"§ 172","id":"NOR40006274","since":"1979-01-01"} -->
+
+**ABSCHNITT II**
+**Beziehungen des Versicherungsträgers zu den Trägern der Sozialhilfe**
+**Pflichten der Träger der Sozialhilfe**
+§ 172. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
+
+## § 175
+<!-- {"label":"§ 175","id":"NOR40006277","since":"1979-01-01"} -->
+
+**Ersatzleistungen aus der Pensionsversicherung**
+§ 175. Aus den Pensionen der Pensionsversicherung gebührt dem Träger der Sozialhilfe Ersatz für jede Leistung der Sozialhilfe im Sinne des § 173, für die nicht schon ein Ersatzanspruch gemäß § 174 oder gegenüber einem sonstigen Träger der Krankenversicherung bzw. gegenüber einem Träger der Unfallversicherung besteht. Andere Leistungen der Pensionsversicherung als die Pensionen dürfen zur Befriedigung des Ersatzanspruches nicht herangezogen werden.
+
+## § 176
+<!-- {"label":"§ 176","id":"NOR40006278","since":"1979-01-01"} -->
+
+**Abzug von den Geldleistungen**
+§ 176. Der Versicherungsträger hat die Beträge, die er zur Befriedigung der Ersatzansprüche der Träger der Sozialhilfe für erbrachte Geldleistungen (§§ 173 bis 175) aufgewendet hat, von den Geldleistungen der Kranken- bzw. Pensionsversicherung abzuziehen, doch darf der Abzug bei wiederkehrenden Geldleistungen aus der Pensionsversicherung jeweils den halben Betrag der einzelnen fälligen Geldleistung nicht übersteigen. Für den Abzug bedarf es nicht der Zustimmung des Unterstützten.
+
+## § 177
+<!-- {"label":"§ 177","id":"NOR40006279","since":"1979-01-01"} -->
+
+**Frist für die Geltendmachung des Ersatzanspruches**
+§ 177. (1) Der Ersatzanspruch des Trägers der Sozialhilfe für Sachleistungen ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Ablauf der Leistung der Sozialhilfe beim Versicherungsträger geltend gemacht wird.
+(2) Für Geldleistungen kann der Anspruch auf Ersatz vom Träger der Sozialhilfe nur erhoben werden, wenn
+- 1. die Leistung der Sozialhilfe innerhalb von 14 Tagen nach der Zuerkennung, sofern jedoch der Träger der Sozialhilfe erst später vom Anspruch des Versicherten auf die Geldleistungen nach diesem Bundesgesetz Kenntnis erhält, innerhalb von 14 Tagen nach diesem Zeitpunkt dem Versicherungsträger angezeigt wird und
+- 2. der Anspruch auf Ersatz spätestens innerhalb von zwei Monaten nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Anfall der Geldleistung durch den Versicherungsträger benachrichtigt worden ist.
+(3) Der Ersatzanspruch des Trägers der Sozialhilfe für Geldleistungen ist für eine Zeit ausgeschlossen, für die eine Geldleistung fällig geworden ist, wenn der Träger der Sozialhilfe nach einer gemäß Abs. 2 Z. 1 erstatteten Anzeige vom Anfall der Geldleistung durch den Versicherungsträger benachrichtigt worden ist.
+
+## § 179
+<!-- {"label":"§ 179","id":"NOR40006281","since":"1979-01-01"} -->
+
+**Konkurrenz von Ersatzansprüchen mehrerer Versicherungsträger**
+§ 179. Trifft ein Ersatzanspruch des Versicherungsträgers mit Ersatzansprüchen anderer Träger der Sozialversicherung aus demselben Ereignis zusammen und übersteigen diese Ersatzansprüche zusammen die aus einer bestehenden Haftpflichtversicherung zur Verfügung stehende Versicherungssumme, so sind sie aus dieser unbeschadet der weiteren Haftung des Ersatzpflichtigen im Verhältnis ihrer Ersatzforderungen zu befriedigen. Ein gerichtlich festgestellter Schmerzengeldanspruch geht hiebei den Ersatzansprüchen der Versicherungsträger im Range vor.
+
+## § 180
+<!-- {"label":"§ 180","id":"NOR40006282","since":"1979-01-01"} -->
+
+**Verjährung der Ersatzansprüche**
+§ 180. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
+
+## § 203
+<!-- {"label":"§ 203","id":"NOR40006310","since":"1979-01-01"} -->
+
+**ABSCHNITT IV**
+**Vermögensverwaltung**
+**Jahresvoranschlag**
+§ 203. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
+(2) Geschäftsjahr ist das Kalenderjahr.
+
+## § 216
+<!-- {"label":"§ 216","id":"NOR40006325","since":"1979-01-01"} -->
+
+**ABSCHNITT VII**
+**Versicherungsunterlagen**
+**Führung der Versicherungsunterlagen**
+§ 216. (1) Der Versicherungsträger hat für jeden Versicherten, für den er Beiträge zur Pensionsversicherung einhebt, die Versicherungsunterlagen, die zur Feststellung der Leistungen der Pensionsversicherung erforderlich sind, genau aufzuzeichnen, diese Aufzeichnungen durch eine im Verordnungsweg zu bestimmende Frist aufzubewahren und auf Verlangen dem Hauptverband der österreichischen Sozialversicherungsträger bekanntzugeben.
+(2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
+
+## § 220
+<!-- {"label":"§ 220","id":"NOR40006332","since":"1979-01-01"} -->
+
+**FÜNFTER TEIL**
+**Übergangs- und Schlußbestimmungen**
+**ABSCHNITT I**
+**Übergangsbestimmungen**
+**1. Unterabschnitt**
+**Übergangsbestimmungen zum Ersten Teil**
+**Fortdauer einer nach früherer Vorschrift bestehenden Pflichtversicherung**
+§ 220. Personen, die am 31. Dezember 1978 nach den in diesem Zeitpunkt geltenden Vorschriften pflichtversichert waren, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr pflichtversichert wären, bleiben pflichtversichert, solange die für den Bestand der Pflichtversicherung nach den bisherigen Vorschriften maßgeblichen Voraussetzungen weiterhin zutreffen. Im übrigen sind auf eine solche Pflichtversicherung auch die Bestimmungen dieses Bundesgesetzes anzuwenden, jedoch kann der Versicherte den Antrag stellen, aus der Pflichtversicherung ausgeschieden zu werden; einem solchen Antrag hat der Versicherungsträger mit Wirkung von dem auf den Antrag folgenden Ersten eines Kalendervierteljahres zu entsprechen.
+
+## § 221
+<!-- {"label":"§ 221","id":"NOR40006333","since":"1979-01-01"} -->
+
+**Befreiung von der Pflichtversicherung**
+§ 221. Personen, die am 31. Dezember 1978 gemäß § 141 des Bauern-Pensionsversicherungsgesetzes von der Bauern-Pensionsversicherung befreit sind, bleiben für die Dauer der bestehenden Weiterversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz von der Pflichtversicherung in der Bauern-Pensionsversicherung befreit.
+
+## § 222
+<!-- {"label":"§ 222","id":"NOR40006334","since":"1979-01-01"} -->
+
+**Weiterversicherung**
+§ 222. (1) Personen, die am 31. Dezember 1978 auf Grund der bisherigen Vorschriften in der Krankenversicherung freiwillig versichert bzw. selbstversichert sind, gelten als Weiterversicherte im Sinne des § 8.
+(2) Personen, die am 31. Dezember 1978 auf Grund der bisherigen Vorschriften in der Pensionsversicherung freiwillig versichert sind, gelten als Weiterversicherte im Sinne des § 9.
+(3) Für Personen, die vor dem 1. Jänner 1978 aus der Pflichtversicherung nach dem Bauern-Pensionsversicherungsgesetz ausgeschieden sind, gilt als Beitragsgrundlage im Sinne des § 28 Abs. 1 jener Betrag, der sich als Beitragsgrundlage unter der Annahme eines Ausscheidens aus der Pflichtversicherung nach dem Bauern-Pensionsversicherungsgesetz am 1. Februar 1978 ergeben hätte.
+
+## § 223
+<!-- {"label":"§ 223","id":"NOR40006335","since":"1979-01-01"} -->
+
+**Höherversicherung**
+§ 223. Versicherte, die nach den Bestimmungen des Landwirtschaftlichen Zuschußrentenversicherungsgesetzes bzw. des Bauern-Pensionsversicherungsgesetzes einen Beitrag zur Höherversicherung wirksam entrichtet haben, sind ohne Rücksicht auf ihr Lebensalter berechtigt, Beiträge zur Höherversicherung nach diesem Bundesgesetz zu entrichten. Bei der Anwendung des § 132 sind auch Beiträge zur Höherversicherung zu berücksichtigen, die nach dem Landwirtschaftlichen Zuschußrentenversicherungsgesetz bzw. nach dem Bauern-Pensionsversicherungsgesetz entrichtet worden sind.
+
+## § 226
+<!-- {"label":"§ 226","id":"NOR40006338","since":"1979-01-01"} -->
+
+**Berücksichtigung von zurückgezahlten Überweisungsbeträgen (erstatteten Beiträgen)**
+§ 226. Bei der Anwendung der Bestimmungen des § 106 Abs. 1 Z. 5 sind den Zeiten, für die ein Überweisungsbetrag oder erstattete Beiträge gemäß § 167 dieses Bundesgesetzes bzw. gemäß § 175 des Gewerblichen Sozialversicherungsgesetzes zurückgezahlt worden sind, den Zeiten gleichzuhalten, für die ein Überweisungsbetrag oder erstattete Beiträge gemäß § 99d des Bauern-Pensionsversicherungsgesetzes bzw. gemäß § 101d des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes zurückgezahlt worden sind.
+
+## § 227
+<!-- {"label":"§ 227","id":"NOR40006339","since":"1979-01-01"} -->
+
+**Berücksichtigung von Versicherungszeiten nach dem Landwirtschaftlichen Zuschußrentenversicherungsgesetz**
+§ 227. Sind nach den Bestimmungen dieses Bundesgesetzes Versicherungszeiten zu berücksichtigen, die nach den Bestimmungen des Landwirtschaftlichen Zuschußrentenversicherungsgesetzes erworben sind, so sind für jedes Versicherungsjahr zwölf Monate an Beitragszeiten als erworben anzunehmen. Wurden Beiträge gemäß Art. II Abs. 4 oder 6 der 14. Novelle zum Landwirtschaftlichen Zuschußrentenversicherungsgesetz wirksam entrichtet, so gelten die Monate Jänner bis einschließlich September 1970 als Beitragsmonate. Bei Anwendung des § 106 Abs. 1 Z. 2 gilt auch das Jahr 1957 als Beitragszeit, wenn die Beiträge hiefür bis längstens 31. Dezember 1959 wirksam entrichtet worden sind.
+
+## § 228
+<!-- {"label":"§ 228","id":"NOR40006340","since":"1979-01-01"} -->
+
+**Erwerbung von Versicherungszeiten bei Gewährung von strafrechtlichen Entschädigungen**
+§ 228. Soweit Beiträge gemäß § 108 für die Zeit
+- a) vor dem 1. Oktober 1970,
+- b) nach dem 30. September 1970 und vor dem 1. Jänner 1978,
+- c) nach dem 31. Dezember 1977 und vor dem 1. Jänner 1979
+nachzuentrichten sind, sind in den Fällen der lit. a die jeweils nach den Bestimmungen des Landwirtschaftlichen Zuschußrentenversicherungsgesetzes festgesetzt gewesenen Beiträge zugrundezulegen, in den Fällen der lit. b die Beiträge, die sich nach den jeweils in Geltung gestandenen Bestimmungen des Bauern-Pensionsversicherungsgesetzes auf Grund einer Einreihung in die Versicherungsklasse nach dem Zeitpunkt des Beginnes der Anhaltung ergeben hätten, in den Fällen der lit. c die Beiträge, die sich in Anwendung der Bestimmungen der §§ 12 und 12a des Bauern-Pensionsversicherungsgesetzes ergeben hätten.
+
+## § 229
+<!-- {"label":"§ 229","id":"NOR40006341","since":"1979-01-01"} -->
+
+**Erhöhung des Einheitswertes**
+§ 229. (1) Ist für die Beurteilung eines Sachverhaltes der Einheitswert maßgebend, der noch nicht der zum 1. Jänner 1956 vorgenommenen Hauptfeststellung der Einheitswerte (§ 81 des Bewertungsgesetzes 1955, BGBl. Nr. 148) unterworfen war, so ist dieser Einheitswert mit dem fünffachen Betrag anzusetzen.
+(2) Soweit nach den Bestimmungen dieses Bundesgesetzes Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei für Zeiträume ab 1. Jänner 1979 jeweils auch Erhöhungen dieser Einheitswerte nach dem Abgabenänderungsgesetz 1976, BGBl. Nr. 143, zu berücksichtigen.
+
+## § 230
+<!-- {"label":"§ 230","id":"NOR40006342","since":"1979-01-01"} -->
+
+**Wanderversicherung**
+§ 230. (1) Die Bestimmungen des § 120 gelten nur für Leistungen, bei denen der Stichtag nach dem 31. Dezember 1978 liegt. Sie gelten nicht für Leistungen aus dem Versicherungsfall des Todes, wenn der Stichtag zwar nach dem 31. Dezember 1978 liegt, aber im Zeitpunkt des Todes ein zu einem Stichtag vor dem 1. Jänner 1979 bescheidmäßig zuerkannter Anspruch auf eine Leistung (Gesamtleistung) aus eigener Pensionsversicherung nach dem Bauern-Pensionsversicherungsgesetz, dem Allgemeinen Sozialversicherungsgesetz mit Ausnahme des Knappschaftssoldes und der Knappschaftspension oder dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz besteht oder ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1979 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tode zuerkannt wird; wurden in der Leistung aus eigener Pensionsversicherung, für die der Stichtag nach dem 30. Juni 1958 liegt, vor dem Stichtag liegende Versicherungszeiten nach dem Allgemeinen Sozialversicherungsgesetz und (oder) dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz nicht berücksichtigt, so ist vor Anwendung des § 136 Abs. 1 lit. b oder c die Leistung aus eigener Pensionsversicherung gemäß Abs. 2 neu zu bemessen. Sind bei Eintritt des Versicherungsfalles des Todes Ansprüche auf zwei oder mehrere Leistungen aus eigener Pensionsversicherung gegeben, ist vor Anwendung des § 136 Abs. 1 lit. b oder c Abs. 2 mit der Maßgabe anzuwenden, daß sich die Leistungszuständigkeit nach dem später liegenden Stichtag richtet und die höhere bzw. höchste Bemessungsgrundlage heranzuziehen ist.
+(2) Die Bestimmungen des § 120 Abs. 7 Z. 1, 2 und 5 sind auf Antrag auf jene Leistungen aus der Pensionsversicherung anzuwenden, die am 1. Jänner 1979 gebühren, und für die der Stichtag nach dem 30. Juni 1958, aber vor dem 1. Jänner 1979 liegt, wenn vor dem Stichtag liegende Versicherungszeiten nach dem Allgemeinen Sozialversicherungsgesetz und (oder) dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz nicht berücksichtigt wurden. Stichtag für die Neubemessung der Leistung ist der Tag der Antragstellung, wenn sie an einem Monatsersten erfolgt, sonst der der Antragstellung folgende Monatserste. Bei der Neubemessung verbleibt es bei der bisherigen Leistungszuständigkeit und den bisherigen Bemessungsgrundlagen nach dem Bauern-Pensionsversicherungsgesetz; in der Pensionsversicherung, in der bereits Versicherungsmonate festgestellt worden sind, erfolgt keine Neufeststellung von Versicherungsmonaten; neu festgestellte Versicherungsmonate sind nur insoweit zu berücksichtigen, als sie sich nicht mit bereits festgestellten Versicherungsmonaten decken; ergibt sich bei der Neubemessung ein niedrigerer Betrag als der vorher gebührende, ist dieser weiter zu gewähren. Eine sich aus der Anwendung der Bestimmungen des § 120 Abs. 7 Z. 1, 2 und 5 ergebende Erhöhung gebührt ab 1. Jänner 1979, wenn der Antrag bis zum 31. Dezember 1979 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten.
+(3) Handelt es sich bei der gemäß Abs. 2 neu festzustellenden Leistung um eine Leistung aus dem Versicherungsfall des Todes und hatte der Verstorbene im Zeitpunkt des Todes einen bescheidmäßig zuerkannten Anspruch auf eine Leistung (Gesamtleistung) aus eigener Pensionsversicherung nach dem Bauern-Pensionsversicherungsgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz oder wurde ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1979 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tode anerkannt, so gelten die Bestimmungen des Abs. 1 für die Neufeststellung der Leistung aus eigener Pensionsversicherung und die Leistungszuständigkeit entsprechend.
+
+## § 231
+<!-- {"label":"§ 231","id":"NOR40006344","since":"1979-01-01"} -->
+
+**Pensionsversicherungsfreies Dienstverhältnis**
+§ 231. Wurde ein Versicherter in ein pensionsversicherungsfreies Dienstverhältnis aufgenommen und liegt der Stichtag im Sinne des § 164 Abs. 7 nach dem 30. Juni 1958, aber vor dem 1. Jänner 1972, und rechnet der Dienstgeber nach den für ihn geltenden Vorschriften Beitragsmonate nach diesem Bundesgesetz für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt oder unbedingt an, so sind dem Versicherten auf seinen Antrag die von ihm entrichteten Beiträge für solche Beitragsmonate, für die ein besonderer Pensionsbeitrag zur Entrichtung vorgeschrieben wurde, aufgewertet mit dem am 1. Jänner 1972 für das Jahr ihrer Entrichtung geltenden Aufwertungsfaktor (§ 45) zu erstatten; dasselbe gilt auch in den Fällen, in denen vor dem 1. Februar 1973 über Anträge gemäß § 308 des Allgemeinen Sozialversicherungsgesetzes in der vor dem 1. Jänner 1972 in Geltung gestandenen Fassung rechtskräftig entschieden worden ist. Die §§ 165 bis 169 gelten entsprechend.
+
+## § 232
+<!-- {"label":"§ 232","id":"NOR40006345","since":"1979-01-01"} -->
+
+**3. Unterabschnitt**
+**Übergangsbestimmungen zum Dritten Teil**
+**Verfahren**
+§ 232. Ist auf Grund von Übergangsbestimmungen im Bereich der Bauern-Pensionsversicherung der Anspruch auf eine Leistung oder auf Erhöhung einer Leistung von einer Antragstellung abhängig und ist das Recht auf Antragstellung am 31. Dezember 1978 noch nicht erloschen, so ist die in Betracht kommende Übergangsbestimmung auch nach dem 31. Dezember 1978 weiterhin anzuwenden.
+
+## § 233
+<!-- {"label":"§ 233","id":"NOR40006346","since":"1979-01-01"} -->
+
+**4. Unterabschnitt**
+**Übergangsbestimmungen zum Vierten Teil**
+**Verwaltungskörper**
+§ 233. Die am 31. Dezember 1978 im Amt befindlichen Verwaltungskörper haben die Geschäfte so lange weiterzuführen, bis die neuen Verwaltungskörper zusammentreten. Die Zeit der Weiterführung der Geschäfte durch die alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer der neuen Verwaltungskörper.
+
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR40006391","since":"1978-01-01"} -->
 
@@ -45,3 +303,46 @@ language_status: "official"
 - a) an die Stelle der im Abs. 1 lit. c vorgesehenen Beitragsmonate der Pflichtversicherung in der Pensionsversicherung Beitragsmonate der freiwilligen Weiterversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz treten, sofern während dieser Zeit eine Erwerbstätigkeit ausgeübt wurde, die an sich die Pflichtversicherung nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz bzw. nach dem Bauern-Pensionsversicherungsgesetz begründen würde und daß
 - b) neben der Voraussetzung des Abs. 1 lit. d die weitere Voraussetzung des § 72 Abs. 2 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes bzw. des § 68 Abs. 2 des Bauern-Pensionsversicherungsgesetzes erfüllt sein muß.
 (Anm.: Abs. 17 bis 20 betreffen andere Rechtsvorschriften)
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40006389","since":"1979-01-01"} -->
+
+**Anlage 1**
+**Beitragsgrundlagen gemäß § 118**
+| Beitragsgrundlagen für die gemäß § 2 Abs. 1 Z 1 des Bauern-Pensionsversicherungsgesetzes Pflichtversicherten |
+| Monatliche Beitragsgrundlage in Schilling |
+| Versicherungsklasse | 1970 | 1971 | 1972 | 1973 | 1974 | 1975 | 1976 | 1977 |
+| I | 1 001 | 1 074 | 1 154 | 1 257 | 1 383 | 1 520 | 1 691 | 2 000 |
+| II | 1 094 | 1 177 | 1 269 | 1 383 | 1 531 | 1 691 | 1 886 | 2 263 |
+| III | 1 240 | 1 326 | 1 429 | 1 554 | 1 714 | 1 886 | 2 103 | 2 514 |
+| IV | 1 386 | 1 486 | 1 600 | 1 749 | 1 931 | 2 126 | 2 366 | 2 800 |
+| V | 1 531 | 1 646 | 1 771 | 1 931 | 2 137 | 2 354 | 2 629 | 3 143 |
+| VI | 1 677 | 1 794 | 1 931 | 2 103 | 2 320 | 2 560 | 2 857 | 3 429 |
+| VII | 1 897 | 2 034 | 2 183 | 2 377 | 2 629 | 2 891 | 3 223 | 3 829 |
+| VIII | 2 189 | 2 343 | 2 514 | 2 743 | 3 029 | 3 337 | 3 726 | 4 400 |
+| IX | 2 480 | 2 651 | 2 846 | 3 097 | 3 417 | 3 760 | 4 194 | 4 971 |
+| X | 2 771 | 2 971 | 3 189 | 3 474 | 3 840 | 4 229 | 4 720 | 5 600 |
+| XI | 3 211 | 3 440 | 3 691 | 4 023 | 4 446 | 4 903 | 5 463 | 6 446 |
+| XII | 3 794 | 4 069 | 4 366 | 4 754 | 5 246 | 5 783 | 6 446 | 7 600 |
+| XIII | 4 377 | 4 686 | 5 029 | 5 486 | 6 057 | 6 674 | 7 440 | 8 800 |
+| XIV | 4 960 | 5 314 | 5 703 | 6 217 | 6 869 | 7 566 | 8 434 | 10 000 |
+| XV | 5 543 | 5 931 | 6 366 | 6 937 | 7 657 | 8 434 | 9 406 | 11 143 |
+| XVI | 6 114 | 6 549 | 7 029 | 7 657 | 8 457 | 9 314 | 10 389 | 12 286 |
+| XVII | 6 629 | 7 097 | 7 623 | 8 309 | 9 177 | 10 114 | 11 280 | 13 314 |
+| XVIII | 7 086 | 7 589 | 8 149 | 8 880 | 9 806 | 10 811 | 12 057 | 14 229 |
+| XIX | 7 486 | 8 023 | 8 617 | 9 394 | 10 366 | 11 429 | 12 743 | 15 086 |
+| XX | 7 650 | 8 194 | 8 800 | 9 589 | 10 583 | 11 657 | 12 994 | 15 429 |
+| Beitragsgrundlagen für die gemäß § 2 Abs. 1 Z 2 des Bauern-Pensionsversicherungsgesetzes Pflichtversicherten |
+| Monatliche Beitragsgrundlage in Schilling |
+| Versicherungsklasse | 1970 | 1971 | 1972 | 1973 | 1974 | 1975 | 1976 | 1977 |
+| I bis X | 1 001 | 1 074 | 1 154 | 1 257 | 1 383 | 1 520 | 1 691 | 2 000 |
+| XI | 1 071 | 1 143 | 1 223 | 1 337 | 1 474 | 1 623 | 1 806 | 2 149 |
+| XII | 1 265 | 1 360 | 1 463 | 1 600 | 1 771 | 1 954 | 2 183 | 2 537 |
+| XIII | 1 459 | 1 566 | 1 680 | 1 829 | 2 023 | 2 229 | 2 480 | 2 937 |
+| XIV | 1 654 | 1 771 | 1 897 | 2 069 | 2 286 | 2 514 | 2 800 | 3 337 |
+| XV | 1 843 | 1 977 | 2 126 | 2 320 | 2 560 | 2 823 | 3 143 | 3 714 |
+| XVI | 2 038 | 2 183 | 2 343 | 2 549 | 2 811 | 3 097 | 3 451 | 4 091 |
+| XVII | 2 209 | 2 366 | 2 537 | 2 766 | 3 051 | 3 360 | 3 749 | 4 434 |
+| XVIII | 2 362 | 2 526 | 2 709 | 2 949 | 3 257 | 3 589 | 4 000 | 4 743 |
+| XIX | 2 495 | 2 674 | 2 869 | 3 131 | 3 451 | 3 806 | 4 240 | 5 029 |
+| XX | 2 550 | 2 731 | 2 937 | 3 200 | 3 531 | 3 897 | 4 343 | 5 143 |
