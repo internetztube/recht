@@ -97,7 +97,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12116950","since":"2000-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 5","id":"NOR40022617","since":"2000-07-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -142,7 +142,7 @@ Anm. 2: für 2000: 3 977 S)
 § 6. Die Gleichwertigkeit der Anwartschaft auf Ruhe- und Versorgungsgenüsse mit den Leistungen der Pensions- oder Unfallversicherung im Sinne des § 5 Abs. 1 Z. 3 ist als gegeben anzunehmen, wenn die Anwartschaft auf bundesgesetzlicher oder einer der bundesgesetzlichen Regelung gleichartigen landesgesetzlichen Regelung beruht. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls nicht gegeben, wenn auf die vom Dienstgeber zugesicherten Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12116951","since":"1999-08-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 7","id":"NOR40022623","since":"2000-07-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Teilversicherung von im § 4 genannten Personen.**
 § 7. Nur in den nachstehend angeführten Versicherungen sind von den im § 4 genannten Personen auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -3369,7 +3369,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 221. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der geminderten Arbeitsfähigkeit (Invalidität, Berufsunfähigkeit, Dienstunfähigkeit) und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR12093719","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 222","id":"NOR40011840","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Leistungen der Pensionsversicherung.**
 § 222. (1) In der Pensionsversicherung der Arbeiter und in der Pensionsversicherung der Angestellten sind zu gewähren:
@@ -3377,8 +3377,8 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
   - a) die Altersrente (§§ 253, 270),
   - b) die vorzeitige Altersrente bei Arbeitslosigkeit (§§ 253a, 270),
   - c) die vorzeitige Altersrente bei langer Versicherungsdauer (§§ 253b, 270),
-  - d) die Gleitpension (§§ 253c, 270),
-  - e) die vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§§ 253d, 270);
+  - d) die Gleitpension (§§ 253c, 270);
+(Anm.: lit. e aufgehoben durch BGBl. I Nr. 43/2000)
 - 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
   - a) bei Invalidität die Invaliditätsrente aus der Pensionsversicherung der Arbeiter (§ 254),
   - b) bei Berufsunfähigkeit die Berufsunfähigkeitsrente aus der Pensionsversicherung der Angestellten (§ 271);
@@ -3392,8 +3392,8 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
   - b) die Knappschaftsaltersrente (§ 276),
   - c) die vorzeitige Knappschaftsaltersrente bei Arbeitslosigkeit (§ 276a),
   - d) die vorzeitige Knappschaftsaltersrente bei langer Versicherungsdauer (§ 276b),
-  - e) die Knappschaftsgleitpension (§ 276c),
-  - f) die vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit (§ 276d).
+  - e) die Knappschaftsgleitpension (§ 276c);
+(Anm.: lit. f aufgehoben durch BGBl. I Nr. 43/2000)
 - 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
   - a) bei Dienstunfähigkeit die Knappschaftsrente (§ 277),
   - b) bei Invalidität die Knappschaftsvollrente (§ 279);
@@ -3706,7 +3706,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - c) der Versicherungsfall die Folge einer anerkannten Dienstbeschädigung im Sinne der für Wehrpflichtige oder für Frauen im Ausbildungsdienst geltenden versorgungsrechtlichen Vorschriften ist.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR12115899","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 236","id":"NOR40011841","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Erfüllung der Wartezeit**
 § 236. (1) Die Wartezeit ist erfüllt, wenn am Stichtag (§ 223 Abs. 2) Versicherungsmonate im Sinne des § 235 Abs. 2 in folgender Mindestzahl vorliegen:
@@ -3715,7 +3715,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
   - b) wenn der Stichtag nach Vollendung des 50. Lebensjahres liegt, erhöht sich die Wartezeit nach lit. a je nach dem Lebensalter des (der) Versicherten für jeden weiteren Lebensmonat um jeweils einen Monat bis zum Höchstausmaß von 180 Monaten;
 - 2. für eine Leistung aus einem Versicherungsfall des Alters, und zwar
   - a) für die Alterspension (Knappschaftsalterspension) 180 Monate;
-  - b) für die vorzeitige Alterspension (Knappschaftsalterspension) wegen geminderter Arbeitsfähigkeit 180 Beitragsmonate der Pflichtversicherung;
+(Anm.: lit. b aufgehoben durch BGBl. I Nr. 43/2000)
   - c) für die vorzeitige Alterspension (Knappschaftsalterspension) bei Arbeitslosigkeit, die vorzeitige Alterspension (Knappschaftsalterspension) bei langer Versicherungsdauer – unbeschadet des § 276 Abs. 3 –, die Gleitpension (Knappschaftsgleitpension) und den Knappschaftssold 240 Monate.
 (2) Die gemäß Abs. 1 für die Erfüllung der Wartezeit erforderliche Mindestzahl von Versicherungsmonaten muß
 - 1. im Falle des Abs. 1 Z 1 innerhalb der letzten 120 Kalendermonate vor dem Stichtag liegen; dieser Zeitraum verlängert sich, wenn der Stichtag nach Vollendung des 50. Lebensjahres liegt, je nach dem Lebensalter des (der) Versicherten für jeden weiteren Lebensmonat um jeweils zwei Kalendermonate bis zum Höchstausmaß von 360 Kalendermonaten;
@@ -3726,7 +3726,7 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - 1. für die Alterspension (Knappschaftsalterspension) und für Leistungen aus einem Versicherungsfall der geminderten Arbeitsfähigkeit und des Todes, wenn bis zum Stichtag
   - a) mindestens 180 Beitragsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a, soweit sie zwölf Versicherungsmonate überschreiten, oder
   - b) Beitragsmonate und/oder nach dem 31. Dezember 1955 zurückgelegte sonstige Versicherungsmonate in einem Mindestausmaß von 300 Monaten erworben sind;
-- 2. für die vorzeitige Alterspension (Knappschaftsalterspension) bei Arbeitslosigkeit, die vorzeitige Alterspension (Knappschaftsalterspension) bei langer Versicherungsdauer, die Gleitpension (Knappschaftsgleitpension) und die vorzeitige Alterspension (Knappschaftsalterspension) wegen geminderter Arbeitsfähigkeit, wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind;
+- 2. für die vorzeitige Alterspension (Knappschaftsalterspension) bei Arbeitslosigkeit, die vorzeitige Alterspension (Knappschaftsalterspension) bei langer Versicherungsdauer und die Gleitpension (Knappschaftsgleitpension), wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind;
 - 3. für eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit sowie aus dem Versicherungsfall des Todes, wenn der Versicherungsfall vor der Vollendung des 27. Lebensjahres des (der) Versicherten eingetreten ist und bis zu diesem Zeitpunkt mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a beruhen, erworben sind.
 (5) Für den Knappschaftssold müssen während der für die Erfüllung der Wartezeit erforderlichen Versicherungsmonate wenigstens durch 120 Monate wesentlich bergmännische oder ihnen gleichgestellte Arbeiten (Abs. 6) verrichtet worden sein. Bei Angestellten müssen für die Knappschaftspension während der für die Erfüllung der Wartezeit erforderlichen Versicherungsmonate wenigstens durch 30 Monate solche Arbeiten verrichtet worden sein. Als Angestellte sind Personen anzusehen, die, wenn nicht ihre Zugehörigkeit zur knappschaftlichen Pensionsversicherung begründet wäre, nach § 14 zur Pensionsversicherung der Angestellten gehören würden.
 (6) Als wesentlich bergmännische oder ihnen gleichgestellte Arbeiten gelten die in der Anlage 9 zu diesem Bundesgesetz bezeichneten Arbeiten unter den dort angeführten Voraussetzungen. Eine solche Arbeit gilt für einen nicht dienstunfähigen Versicherten als nicht unterbrochen,
@@ -3957,14 +3957,14 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 ## § 253
-<!-- {"label":"§ 253","id":"NOR12113484","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 253","id":"NOR40011842","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **ABSCHNITT II.**
 **Pensionsversicherung der Arbeiter.**
 **Alterspension**
 § 253. (1) Anspruch auf Alterspension hat der Versicherte nach Vollendung des 65. Lebensjahres (Regelpensionsalter), die Versicherte nach Vollendung des 60. Lebensjahres (Regelpensionsalter), wenn die Wartezeit (§ 236) erfüllt ist.
 (2) Ab dem Tag, ab dem der (die) Versicherte eine die Versicherungspflicht nach diesem Bundesgesetz oder dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz begründende Erwerbstätigkeit ausübt, gebührt die Alterspension als Teilpension im Ausmaß von 85 vH der nach § 261 ermittelten Pension, sofern am Stichtag nicht mehr als 360 Beitragsmonate vorliegen. Der Hundertsatz von 85 erhöht sich ab dem 361. Beitragsmonat für jeden Beitragsmonat um 0,25 bis zum Höchstausmaß von 100; erreicht eine Teilpension das Ausmaß von 100 vH, gilt sie weiter als Teilpension, solange eine die Versicherungspflicht begründende Erwerbstätigkeit ausgeübt wird. Eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das den nach § 293 Abs. 1 lit. a bb jeweils in Betracht kommenden Richtsatz nicht übersteigt, bleibt hiebei unberücksichtigt. Endet die Erwerbstätigkeit, gebührt die Alterspension ab dem dem Ende der Erwerbstätigkeit folgenden Monatsersten in der sich nach § 261b ergebende Höhe.
-(3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 253a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 253b), eine Gleitpension (§ 253c) oder eine vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§ 253d) besteht.
+(3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 253a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 253b) oder eine Gleitpension (§ 253c) besteht.
 
 ## § 253a
 <!-- {"label":"§ 253a","id":"NOR12115911","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
@@ -4048,20 +4048,6 @@ Anm. 2: für 1999: 16 240 S
 Anm. 3: für 1999: 20 300 S
 Anm. 4: für 1999: 24 360 S)
 
-## § 253d
-<!-- {"label":"§ 253d","id":"NOR12115915","since":"1998-01-01"} -->
-
-**Vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit**
-§ 253d. (1) Anspruch auf vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit hat der Versicherte nach Vollendung des 57. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn er (sie)
-- 1. die Wartezeit erfüllt hat (§ 236),
-- 2. innerhalb der letzten 180 Kalendermonate vor dem Stichtag 72 Beitragsmonate der Pflichtversicherung nachweist,
-- 3. in mindestens der Hälfte der Beitragsmonate nach diesem Bundesgesetz während der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) eine gleiche oder gleichartige Tätigkeit ausgeübt hat,
-- 4. infolge seines (ihres) körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch diese Tätigkeit (Z 3) wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt und
-- 5. bereits seit mindestens 20 Wochen gemäß Z 4 gemindert arbeitsfähig ist, wobei Zeiten des Anspruches auf Entgeltfortzahlung oder auf Krankengeld zu berücksichtigen sind.
-(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 253b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. § 253b Abs. 3 ist anzuwenden.
-(3) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 261 ermittelte Pension zu diesem Zeitpunkt gemäß § 261b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 253 Abs. 1.
-(4) Ein Antrag auf vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
-
 ## § 254
 <!-- {"label":"§ 254","id":"NOR12113528","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
@@ -4081,14 +4067,15 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 223 Abs. 1 
 (5) Wurden Maßnahmen der Rehabilitation gewährt und wurde durch diese Maßnahmen das im § 300 Abs. 3 angestrebte Ziel erreicht, fällt die Invaliditätspension mit dem Monatsersten weg, ab dem das im Monat gebührende Erwerbseinkommen aus einer Beschäftigung, zu der der Pensionsbezieher durch die Rehabilitation befähigt wurde, das Zweifache der Bemessungsgrundlage und das 30fache der jeweils geltenden Höchstbeitragsgrundlage (§ 45 Abs. 1) übersteigt. Ist die Pension aus diesem Grund weggefallen, so lebt sie auf die dem Träger der Pensionsversicherung erstattete Anzeige mit dem Ersten des Monats wieder auf, in dem das Erwerbseinkommen unter die genannten Grenzbeträge abgesunken ist.
 
 ## § 255
-<!-- {"label":"§ 255","id":"NOR12093767","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 255","id":"NOR40011843","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Begriff der Invalidität.**
 § 255. War der Versicherte überwiegend in erlernten (angelernten) Berufen tätig, gilt er als invalid, wenn seine Arbeitsfähigkeit infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten in jedem dieser Berufe herabgesunken ist.
 (2) Ein angelernter Beruf im Sinne des Abs. 1 liegt vor, wenn der Versicherte eine Tätigkeit ausübt, für die es erforderlich ist, durch praktische Arbeit qualifizierte Kenntnisse oder Fähigkeiten zu erwerben, welche jenen in einem erlernten Berufe gleichzuhalten sind. Als überwiegend im Sinne des Abs. 1 gelten solche erlernte (angelernte) Berufstätigkeiten, wenn sie in mehr als der Hälfte der Beitragsmonate nach diesem Bundesgesetz während der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) ausgeübt wurden.
 (3) War der Versicherte nicht überwiegend in erlernten (angelernten) Berufen im Sinne der Abs. 1 und 2 tätig, gilt er als invalid, wenn er infolge seines körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch eine Tätigkeit, die auf dem Arbeitsmarkt noch bewertet wird und die ihm unter billiger Berücksichtigung der von ihm ausgeübten Tätigkeiten zugemutet werden kann, wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt.
-(4) Abweichend von Abs. 1 und 2 ist dem (der) Versicherten jedenfalls eine Tätigkeit zumutbar, für die er (sie) unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit durch Leistungen der beruflichen Rehabilitation mit Erfolg ausgebildet oder umgeschult worden ist.
-(5) Wurden dem Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 300 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er auch als invalid, wenn seine Arbeitsfähigkeit in den Berufen, zu denen ihn die Rehabilitation befähigt hat, infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten in jedem dieser Berufe herabgesunken ist.
+(4) Als invalid gilt auch der (die) Versicherte, der (die) das 57. Lebensjahr vollendet hat, wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande ist, einer Tätigkeit, die er (sie) in den letzten 180 Kalendermonaten vor dem Stichtag mindestens 120 Kalendermonate hindurch ausgeübt hat, nachzugehen. Dabei sind zumutbare Änderungen dieser Tätigkeit zu berücksichtigen.
+(5) Abweichend von Abs. 1 und 2 ist dem (der) Versicherten jedenfalls eine Tätigkeit zumutbar, für die er (sie) unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit durch Leistungen der beruflichen Rehabilitation mit Erfolg ausgebildet oder umgeschult worden ist.
+(6) Wurden dem Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 300 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er auch als invalid, wenn seine Arbeitsfähigkeit in den Berufen, zu denen ihn die Rehabilitation befähigt hat, infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten in jedem dieser Berufe herabgesunken ist.
 
 ## § 256
 <!-- {"label":"§ 256","id":"NOR12093769","since":"1996-07-01"} -->
@@ -4152,11 +4139,11 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (7) Bei Anwendung des Abs. 4 ist, wenn zum Zeitpunkt der Inanspruchnahme der Leistung bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat, der Stichtag dieser Pension heranzuziehen.
 
 ## § 261b
-<!-- {"label":"§ 261b","id":"NOR12117685","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"§ 261b","id":"NOR40011844","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
 § 261b. (1) Wird in den Fällen des § 253 Abs. 2, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist. Das gleiche gilt in den Fällen des § 253c Abs. 9.
-(2) In den Fällen der §§ 253a, 253b und 253d, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 253 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
+(2) In den Fällen der §§ 253a und 253b, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 253 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
 (3) Der Prozentsatz des Steigerungsbetrages der Pension, von der die Teilpension berechnet wurde, ist
 - 1. für je zwölf Kalendermonate des Bezuges der Teilpension
   - a) bei einer Teilpension von mehr als 60% mit dem Faktor 1,01,
@@ -4186,7 +4173,7 @@ der Alterspension gemäß § 253, die nach den am Stichtag der erhöhten Altersp
 (2) Der Kinderzuschuß beträgt 300 S monatlich.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR12115920","since":"2000-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 264","id":"NOR40011913","since":"2000-07-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -4273,12 +4260,12 @@ Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 16 936 S)
 (3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 265 Abs. 2 wieder auflebt.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR12093787","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 270","id":"NOR40011845","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **ABSCHNITT III.**
 **Pensionsversicherung der Angestellten.**
 **Leistungen mit Ausnahme der Berufsunfähigkeitspension**
-§ 270. In der Pensionsversicherung der Angestellten gelten für die Begründung der Ansprüche auf die Alterspension, die erhöhte Alterspension, die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer, die Gleitpension, die vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit, die Hinterbliebenenpensionen und die Abfindung sowie für die Bemessung dieser Leistungen, für die Gewährung von Zuschüssen zu diesen und für die Abfertigung der Witwen(Witwer)pension die in Abschnitt II für die bezüglichen Leistungen aus der Pensionsversicherung der Arbeiter getroffenen Bestimmungen entsprechend.
+§ 270. In der Pensionsversicherung der Angestellten gelten für die Begründung der Ansprüche auf die Alterspension, die erhöhte Alterspension, die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer, die Gleitpension, die Hinterbliebenenpensionen und die Abfindung sowie für die Bemessung dieser Leistungen, für die Gewährung von Zuschüssen zu diesen und für die Abfertigung der Witwen(Witwer)pension die in Abschnitt II für die bezüglichen Leistungen aus der Pensionsversicherung der Arbeiter getroffenen Bestimmungen entsprechend.
 
 ## § 271
 <!-- {"label":"§ 271","id":"NOR12115922","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
@@ -4292,11 +4279,11 @@ Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 16 936 S)
 (3) § 254 Abs. 3 bis 5 und § 256 sind entsprechend anzuwenden.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR12093790","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 273","id":"NOR40011846","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Begriff der Berufsunfähigkeit.**
 § 273. (1) Als berufsunfähig gilt der Versicherte, dessen Arbeitsfähigkeit infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten herabgesunken ist.
-(2) § 255 Abs. 4 und 5 gilt entsprechend.
+(2) § 255 Abs. 4 bis 6 gilt entsprechend.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 335/1993)
 
 ## § 274
@@ -4315,13 +4302,13 @@ Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 16 936 S)
 (2) Der Anspruch auf Knappschaftssold ruht für die Dauer des bescheidmäßig zuerkannten Anspruches auf eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit sowie auf eine vorzeitige Knappschaftsalterspension. Er fällt mit dem Anfall des Anspruches auf die Knappschaftsalterspension weg; § 100 Abs. 2 letzter Satz ist entsprechend anzuwenden.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR12113496","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 276","id":"NOR40011847","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Knappschaftsalterspension**
 § 276. (1) Anspruch auf Knappschaftsalterspension hat der Versicherte nach Vollendung des 65. Lebensjahres (Regelpensionsalter), die Versicherte nach Vollendung des 60. Lebensjahres (Regelpensionsalter), wenn die Wartezeit (§ 236) erfüllt ist.
 (2) Ab dem Tag, ab dem der (die) Versicherte eine die Versicherungspflicht nach diesem Bundesgesetz oder dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz begründende Erwerbstätigkeit ausübt, gebührt die Alterspension als Teilpension im Ausmaß von 85 vH der nach § 284 ermittelten Pension, sofern am Stichtag nicht mehr als 360 Beitragsmonate vorliegen. Der Hundertsatz von 85 erhöht sich ab dem 361. Beitragsmonat für jeden Beitragsmonat um 0,25 bis zum Höchstausmaß von 100; erreicht eine Teilpension das Ausmaß von 100 vH, gilt sie weiter als Teilpension, solange eine die Versicherungspflicht begründende Erwerbstätigkeit ausgeübt wird. Eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das den nach § 293 Abs. 1 lit. a bb jeweils in Betracht kommenden Richtsatz nicht übersteigt, bleibt hiebei unberücksichtigt. Endet die Erwerbstätigkeit, gebührt die Alterspension ab dem dem Ende der Erwerbstätigkeit folgenden Monatsersten in der sich nach § 284b ergebenden Höhe.
 (3) Anspruch auf Knappschaftsalterspension hat ferner der männliche Versicherte nach Vollendung des 60. Lebensjahres, wenn die Wartezeit (§ 236) für den Knappschaftssold erfüllt ist.
-(4) Ein Antrag auf Knappschaftsalterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit (§ 276a), eine vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer (§ 276b), eine Knappschaftsgleitpension (§ 276c) oder eine vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit (§ 276d) besteht.
+(4) Ein Antrag auf Knappschaftsalterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit (§ 276a), eine vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer (§ 276b) oder eine Knappschaftsgleitpension (§ 276c) besteht.
 
 ## § 276a
 <!-- {"label":"§ 276a","id":"NOR12115925","since":"1998-08-01"} -->
@@ -4404,20 +4391,6 @@ Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 12 253 S
 Anm. 2: für 2000: 16 337 S
 Anm. 3: für 2000: 20 422 S
 Anm. 4: für 2000: 24 506 S)
-
-## § 276d
-<!-- {"label":"§ 276d","id":"NOR12115929","since":"1998-01-01"} -->
-
-**Vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit**
-§ 276d. (1) Anspruch auf vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit hat der Versicherte nach Vollendung des 57. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn er (sie)
-- 1. die Wartezeit erfüllt hat (§ 236),
-- 2. innerhalb der letzten 180 Kalendermonate vor dem Stichtag 72 Beitragsmonate der Pflichtversicherung nachweist,
-- 3. in mindestens der Hälfte der Beitragsmonate nach diesem Bundesgesetz während der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) eine gleiche oder gleichartige Tätigkeit ausgeübt hat,
-- 4. infolge seines (ihres) körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch diese Tätigkeit (Z 3) wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt und
-- 5. bereits seit mindestens 20 Wochen gemäß Z 4 gemindert arbeitsfähig ist, wobei Zeiten des Anspruches auf Entgeltfortzahlung oder auf Krankengeld zu berücksichtigen sind.
-(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 276b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. § 276b Abs. 3 ist anzuwenden.
-(3) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 284 ermittelte Pension zu diesem Zeitpunkt gemäß § 284b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1.
-(4) Ein Antrag auf vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme des Knappschaftssoldes, der Knappschaftspension sowie von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 277
 <!-- {"label":"§ 277","id":"NOR12093799","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -4515,11 +4488,11 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 1 105 S)
 (8) Bei Anwendung des Abs. 4 ist, wenn zum Zeitpunkt der Inanspruchnahme der Leistung bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat, der Stichtag dieser Pension heranzuziehen.
 
 ## § 284b
-<!-- {"label":"§ 284b","id":"NOR12117687","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"§ 284b","id":"NOR40011848","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
 § 284b. (1) Wird in den Fällen des § 276 Abs. 2, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist. Das gleiche gilt in den Fällen des § 276c Abs. 9.
-(2) In den Fällen der §§ 276a, 276b und 276d, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 276 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
+(2) In den Fällen der §§ 276a und 276b, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 276 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
 (3) Der Prozentsatz des Steigerungsbetrages der Pension, von der die Teilpension berechnet wurde, ist
 - 1. für je zwölf Kalendermonate des Bezuges der Teilpension
   - a) bei einer Teilpension von mehr als 60% mit dem Faktor 1,01,
@@ -5546,11 +5519,11 @@ Ein Antrag auf eine Pension aus den Versicherungsfällen der geminderten Arbeits
 eingebracht, so ist er ohne unnötigen Aufschub an den zuständigen Versicherungsträger weiterzuleiten. Er gilt mit dem Tage des Einlangens bei der anderen Stelle als bei dem zuständigen Versicherungsträger rechtswirksam eingebracht. Wird der Antrag bei einer Gemeinde eingebracht, ist er je nach dem Begehren ohne unnötigen Aufschub an einen Versicherungsträger weiterzuleiten und gilt, wenn zwischen der Einbringung bei der Gemeinde und dem Einlangen bei einem Versicherungsträger nicht mehr als zwei Monate verstrichen sind, mit dem Tage des Einlangens bei der Gemeinde als beim zuständigen Versicherungsträger eingebracht.
 
 ## § 362
-<!-- {"label":"§ 362","id":"NOR12093911","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 362","id":"NOR40011849","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Zurückweisung von Leistungsanträgen in der Unfall- und Pensionsversicherung.**
 § 362. (1) Ist die Zuerkennung des Anspruches auf eine Versehrtenrente oder der Antrag auf eine Erhöhung der Versehrtenrente mangels einer entsprechenden Einbuße an Erwerbsfähigkeit abgewiesen oder eine solche Rente aus dem gleichen Grunde entzogen worden und wird vor Ablauf eines Jahres nach Rechtskraft der Entscheidung der Antrag auf Zuerkennung (Erhöhung) der Versehrtenrente neuerlich eingebracht, ohne daß eine wesentliche Änderung (§ 183 Abs. 1 zweiter Satz) der zuletzt festgestellten Unfallsfolgen glaubhaft bescheinigt ist oder innerhalb einer vom Versicherungsträger gesetzten angemessenen Frist bescheinigt wird, so ist der Antrag zurückzuweisen.
-(2) Abs. 1 ist entsprechend anzuwenden, wenn mangels entsprechender Minderung der Arbeitsfähigkeit ein Antrag auf Zuerkennung einer Invaliditäts-, Berufsunfähigkeits-, Knappschafts-, Knappschaftsvollpension oder vorzeitigen Alters- oder Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit abgelehnt oder eine solche Pension entzogen worden ist.
+(2) Abs. 1 ist entsprechend anzuwenden, wenn mangels entsprechender Minderung der Arbeitsfähigkeit ein Antrag auf Zuerkennung einer Invaliditäts-, Berufsunfähigkeits-, Knappschafts- oder Knappschaftsvollpension abgelehnt oder eine solche Pension entzogen worden ist.
 
 ## § 363
 <!-- {"label":"§ 363","id":"NOR12093912","since":"1994-09-01","amended_by":"BGBl. I Nr. 131/2006"} -->
@@ -5772,7 +5745,7 @@ sein.
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 421
-<!-- {"label":"§ 421","id":"NOR12093971","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 421","id":"NOR40016396","since":"2000-07-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Bestellung der Versicherungsvertreter**
 § 421. (1) Die Versicherungsvertreter sind unbeschadet des Abs. 6 und des § 427 Abs. 2 von den örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber nach ihrer fachlichen Eignung unter Bedachtnahme auf die einzelnen, von den entsendeberechtigten Stellen jeweils zu vertretenden Berufsgruppen in die Verwaltungskörper der Versicherungsträger zu entsenden. Bestehen solche Interessenvertretungen nicht, so sind die Versicherungsvertreter der Dienstnehmergruppe vom Österreichischen Gewerkschaftsbund, und zwar von der in Betracht kommenden Gewerkschaft, und die Versicherungsvertreter der Dienstgebergruppe vom Landeshauptmann, wenn sich aber der Sprengel des Versicherungsträgers auf mehr als ein Land erstreckt, vom Bundesminister für Arbeit und Soziales, bei der Allgemeinen Unfallversicherungsanstalt vom gleichen Bundesminister auf Vorschlag der Wirtschaftskammer Österreich, zu entsenden. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter sowohl in die Kontrollversammlung als auch in die Generalversammlung desselben Versicherungsträgers ist unzulässig.
@@ -5978,18 +5951,22 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (2) Das nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, in Betracht kommende Organ der Betriebsvertretung hat dem Obmann des Versicherungsträgers die für die Teilnahme an den Sitzungen der Verwaltungskörper vorgesehenen Vertreter namhaft zu machen. Diese Vertreter sind von jeder Sitzung des Verwaltungskörpers ebenso in Kenntnis zu setzen wie die Mitglieder dieses Verwaltungskörpers; es sind ihnen auch die diesen zur Verfügung gestellten Behelfe (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu übermitteln.
 
 ## § 440
-<!-- {"label":"§ 440","id":"NOR12093990","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 440","id":"NOR40011852","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **ABSCHNITT IV**
 **Beiräte**
 **Aufgaben des Beirates**
 § 440. (1) Die Versicherungsträger, ausgenommen die Betriebskrankenkassen, und der Hauptverband haben zur Wahrnehmung sozialversicherungsrechtlicher Anliegen der Versicherten und der Leistungsbezieher (§ 440a) an ihrem Sitz einen Beirat zu errichten.
 (2) Der Beirat hat jährlich mindestens einmal zusammenzutreten. Er ist vom Vorsitzenden des Beirates einzuberufen.
-(3) Der Beirat kann unter Bedachtnahme auf die Aufgaben des Versicherungsträgers (Hauptverbandes) in Fragen von grundsätzlicher Bedeutung seine Anhörung verlangen. Darüber kann nur mit der absoluten Mehrheit der Stimmen aller Mitglieder des Beirates Beschluß gefaßt werden. Der Obmann (Präsident) oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
+(3) Der Beirat kann unter Bedachtnahme auf die Aufgaben des Versicherungsträgers (Hauptverbandes) in Fragen von grundsätzlicher Bedeutung seine Anhörung verlangen, Anträge stellen und Stellungnahmen abgeben. Darüber kann nur mit der absoluten Mehrheit der Stimmen aller Mitglieder des Beirates Beschluß gefaßt werden. Abweichend davon genügt für die Beschlussfassung über Anträge eines Beiratsmitgliedes nach § 440a Abs. 1 Z 1 oder 4 die absolute Stimmenmehrheit der in diesen Ziffern genannten Beiratsmitglieder.
 (4) Das Nähere über die Sitzungen und die Beschlußfassung hat die vom Beirat zu beschließende Geschäftsordnung zu bestimmen. Für die Beschlußfassung der Geschäftsordnung und jede ihrer Änderungen gilt Abs. 3 zweiter Satz.
+(5) Der Vorsitzende des Beirates und sein(e) Stellvertreter sind – unbeschadet des Anhörungsrechtes des Beirates in grundsätzlichen Fragen – berechtigt,
+- 1. an den Sitzungen der Generalversammlung (Verbandskonferenz) und des Vorstandes (Verbandsvorstandes) mit beratender Stimme teilzunehmen;
+- 2. die nach Abs. 3 beschlossenen Anträge und Stellungnahmen des Beirates im zuständigen Verwaltungskörper einzubringen.
+(6) Auf Antrag des Vorsitzenden hat der Beirat Vertreter in erforderlicher Anzahl zu wählen, die berechtigt sind, an den Sitzungen der Landesstellenausschüsse und der Ausschüsse des Vorstandes mit beratender Stimme teilzunehmen. Sie müssen der Personengruppe nach § 440a Abs. 1 Z 1 oder 4 angehören. Abs. 3 dritter Satz ist anzuwenden.
 
 ## § 440a
-<!-- {"label":"§ 440a","id":"NOR12093991","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 440a","id":"NOR40011853","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Mitglieder des Beirates**
 § 440a. (1) Die bei den Versicherungsträgern errichteten Beiräte bestehen aus Vertretern von
@@ -5998,12 +5975,15 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 - 3. Dienstgebern der in Z 2 bezeichneten Dienstnehmer,
 - 4. Beziehern einer Leistung nach dem Bundespflegegeldgesetz oder nach einer gleichartigen landesgesetzlichen Vorschrift, sofern sie die Voraussetzungen bezüglich der Altersgrenze für eine Leistung aus einem der Versicherungsfälle des Alters nicht erfüllen.
 (2) Die Beiratsmitglieder müssen im Zeitpunkt ihrer Bestellung das 19. Lebensjahr vollendet und ihren Wohnsitz, Beschäftigungsort (ihre Betriebsstätte) im Sprengel des in Betracht kommenden Versicherungsträgers haben. Überdies müssen sie zu diesem Zeitpunkt diesem Versicherungsträger als Leistungsberechtigter, pflichtversicherter Dienstnehmer oder Dienstgeber von solchen angehören. Beiratsmitglieder können auch Vorstandsmitglieder oder Bedienstete von gemäß § 440c Abs. 2 vorschlagsberechtigten Vereinen und deren Verbänden sein.
-(3) Der beim Hauptverband errichtete Beirat setzt sich aus den Vorsitzenden der Beiräte jener Versicherungsträger, welche in der Verbandskonferenz (§ 441 Abs. 2) vertreten sind, zusammen.
+(3) Der beim Hauptverband errichtete Beirat setzt sich zusammen
+- 1. aus einem Vorsitzenden und zwei Vorsitzenden-Stellvertretern, die vom Bundesminister für soziale Sicherheit und Generationen auf Vorschlag der drei mitgliederstärksten im Bundesseniorenbeirat vertretenen Seniorenorganisationen (§ 3 des Bundes-Seniorengesetzes, BGBl. I Nr. 84/1998) zu entsenden sind,
+- 2. aus einem weiteren Vorsitzenden-Stellvertreter, der vom Bundesminister für soziale Sicherheit und Generationen auf Vorschlag des Bundesbehindertenbeirates (§§ 8 ff. des Bundesbehindertengesetzes, BGBl. Nr. 283/1990) zu entsenden ist, und
+- 3. aus den Vorsitzenden der Beiräte jener Versicherungsträger, die in der Verbandskonferenz (§ 441 Abs. 2) vertreten sind, wobei der jeweilige Vorsitzende durch ein anderes – aus der Mitte des jeweiligen Beirates zu wählendes – Mitglied vertreten werden kann.
+Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit deren Entsendung und auf dieselbe Art Stellvertreter zu entsenden.
 (4) Versicherungsvertreter, Bedienstete eines Versicherungsträgers und des Hauptverbandes sind von der Bestellung als Beiratsmitglied ausgeschlossen.
-(5) § 420 Abs. 5 Z 1 ist mit der Maßgabe anzuwenden, daß Reise- und Aufenthaltskosten
-- 1. höchstens viermal im Kalenderjahr, beschränkt auf die Teilnahme an Sitzungen des Beirates gemäß § 440 Abs. 2,
-- 2. für die Teilnahme an Sitzungen der Generalversammlung (Verbandskonferenz) und des Vorstandes (Verbandsvorstandes) (§ 453 Abs. 1 Z 5)
-gebühren.
+(5) § 420 Abs. 5 Z 1 ist so anzuwenden, dass Anspruch auf Ersatz der Reise- und Aufenthaltskosten besteht
+- 1. für die Teilnahme an Sitzungen des Beirates nach § 440 Abs. 2 höchstens viermal im Kalenderjahr,
+- 2. für die Teilnahme an Sitzungen der Generalversammlung (Verbandskonferenz), des Vorstandes (Verbandsvorstandes) und seiner Ausschüsse sowie der Landesstellenausschüsse.
 
 ## § 440b
 <!-- {"label":"§ 440b","id":"NOR12093992","since":"1994-01-01"} -->
@@ -6015,7 +5995,7 @@ gebühren.
 (2) § 424 erster und zweiter Satz ist anzuwenden.
 
 ## § 440c
-<!-- {"label":"§ 440c","id":"NOR12093993","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 440c","id":"NOR40011854","since":"2000-07-01"} -->
 
 **Bestellung der Beiratsmitglieder**
 § 440c. (1) Die Mitglieder des bei den Versicherungsträgern errichteten Beirates werden über Vorschlag eines gemäß Abs. 2 in Betracht kommenden Vereins von der Generalversammlung des Versicherungsträgers für die Amtsdauer der Verwaltungskörper (§ 425) bestellt. Für jedes Mitglied des Beirates ist gleichzeitig mit dessen Bestellung auf dieselbe Art ein Stellvertreter zu bestellen. Bei der Bestellung der Beiratsmitglieder ist für jede der im Beirat vertretenen Gruppen im Verhältnis der Zahl der den Vereinen angehörenden Mitgliedern nach dem System d’Hondt vorzugehen und nach Möglichkeit auf regionale, betriebliche oder wirtschaftliche Interessen der Gruppen Bedacht zu nehmen.
@@ -6046,12 +6026,13 @@ gebühren.
 - 2. je einem Sechstel aus Vertretern der im § 440a Abs. 1 Z 3 und 4 bezeichneten Gruppen.
 
 ## § 440f
-<!-- {"label":"§ 440f","id":"NOR12093996","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 440f","id":"NOR40011855","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **Vorsitz im Beirat, Sitzungen**
-§ 440f. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 440a Abs. 1 Z 1 und Z 4 genannten Personen und für dessen Amtsdauer gewählte Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
-(2) Die erstmalige Sitzung des Beirates ist vom Obmann des Versicherungsträgers (Präsidenten des Hauptverbandes) einzuberufen. Er hat dabei auf die Wahl des Vorsitzenden des Beirates hinzuwirken. Bis zu dessen Wahl hat seine Obliegenheiten der Obmann (Präsident) wahrzunehmen.
-(3) Die Sitzungen des Beirates sind nichtöffentlich. Der ordnungsgemäß einberufene Beirat ist bei Anwesenheit des Vorsitzenden und von mindestens zwei Drittel seiner Mitglieder beschlußfähig.
+§ 440f. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 440a Abs. 1 Z 1 und 4 genannten Personen und für dessen Amtsdauer gewählte oder nach § 440a Abs. 3 Z 1 entsendete Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art, ausgenommen im Falle des § 440a Abs. 3 Z 1, ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
+(2) Die erstmalige Sitzung des Beirates – mit Ausnahme des beim Hauptverband errichteten Beirates – ist vom Obmann des Versicherungsträgers einzuberufen. Er hat dabei auf die Wahl des Vorsitzenden des Beirates hinzuwirken. Bis zu dessen Wahl hat seine Obliegenheiten der Obmann wahrzunehmen.
+(3) Die Sitzungen des Beirates sind nicht öffentlich. Der ordnungsgemäß einberufene Beirat ist bei Anwesenheit des Vorsitzenden und von mindestens der Hälfte seiner Mitglieder beschlussfähig.
+(4) Der Obmann (Präsident) oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
 
 ## § 441
 <!-- {"label":"§ 441","id":"NOR12115940","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
@@ -6414,7 +6395,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 5 854 S)
 § 452. Die Kosten der von der Aufsichtsbehörde angeordneten Maßnahmen belasten den Versicherungsträger (Hauptverband). Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten haben die Versicherungsträger (der Hauptverband) durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für Arbeit und Soziales nach Anhörung des betreffenden Versicherungsträgers (des Hauptverbandes) zu bestimmen.
 
 ## § 453
-<!-- {"label":"§ 453","id":"NOR12094023","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 453","id":"NOR40011856","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
 
 **ABSCHNITT VII**
 **Satzung, Krankenordnung und Geschäftsordnungen**
@@ -6423,8 +6404,8 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 5 854 S)
 - 1. über Rechte und Pflichten der Versicherten (Anspruchsberechtigten) sowie der Beitragsschuldner;
 - 2. über die Form der Kundmachungen und rechtsverbindlichen Akte;
 - 3. über die in regelmäßigen Abständen abzuhaltenden Informationsveranstaltungen, zu der Versicherte und Dienstgeber einzuladen sind;
-- 4. über die Zahl der Mitglieder der Beiräte und deren Bestellung;
-- 5. über die Teilnahme der Vorsitzenden und der Vorsitzenden-Stellvertreter der Beiräte an den Sitzungen der Generalversammlung (Verbandskonferenz) und des Vorstandes (Verbandsvorstandes) mit beratender Stimme.
+- 4. über die Zahl der Mitglieder der Beiräte und deren Bestellung.
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 43/2000)
 (2) Durch die Satzung des Versicherungsträgers (des Hauptverbandes) kann vorgesehen werden, daß Angelegenheiten, die in den Wirkungsbereich der Generalversammlung (Verbandskonferenz) oder des Vorstandes (Verbandsvorstandes) fallen, bei Gefahr im Verzug zur Abwendung eines dem Versicherungsträger (dem Hauptverband) drohenden Schadens bzw. zur Sicherung eines dem Versicherungsträger (dem Hauptverband) entgehenden Vorteiles vorläufig durch Verfügung des Obmannes (Präsidenten) des Versicherungsträgers (des Hauptverbandes) zu regeln sind, wenn der in Betracht kommende Verwaltungskörper nicht rechtzeitig zusammentreten kann. Die Verfügungen sind im Einvernehmen mit den Stellvertretern des Obmannes (Präsidenten) zu treffen, bei ihrer Abwesenheit oder ihrer Verhinderung auch ohne deren Mitwirkung. Der Obmann (Präsident) hat in derartigen Fällen vom zuständigen Verwaltungskörper die nachträgliche Genehmigung einzuholen.
 (3) Änderungen der Mustersatzung (§ 455 Abs. 2 und 3), der Satzung des Hauptverbandes (§ 454) oder der Satzungen der Versicherungsträger, die durch Änderungen der Gesetzeslage oder der Vertragslage (§ 338 Abs. 1) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Gesetzeslage oder Vertragslage (§ 338 Abs. 1) geändert hat.
 
@@ -6435,7 +6416,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 5 854 S)
 § 454. Die Satzung des Hauptverbandes hat außer den im § 453 Abs. 1 Einleitung und Abs. 1 Z 2 genannten Bestimmungen auch Bestimmungen über die Aufbringung der Mittel für die Verbandszwecke zu enthalten.
 
 ## § 455
-<!-- {"label":"§ 455","id":"NOR12094025","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 455","id":"NOR40011931","since":"2000-07-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Genehmigungspflicht**
 § 455. (1) Die Satzung und jede ihrer Änderungen bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales und sind binnen vier Monaten nach der Genehmigung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren. Nach jeder fünften Änderung der Satzung, frühestens am Beginn der Amtsdauer (§ 425), ist diese unverzüglich neu zu beschließen.
@@ -7631,7 +7612,7 @@ Die Anwartschaft (Pension) darf das im § 420 Abs. 5 und den darauf beruhenden R
 § 562. Die §§ 253a Abs. 1 Z 7 und 276a Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 treten am 1. April 1996 in Kraft.
 
 ## § 563
-<!-- {"label":"§ 563","id":"NOR40003912","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 563","id":"NOR40023776","since":"2000-07-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Schlußbestimmungen zu Art. 34 des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201**
 § 563. (1) Es treten in Kraft:
