@@ -13,7 +13,7 @@ language_status: "official"
 # Forstgesetz 1975
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12132130","since":"1988-01-01","amended_by":"BGBl. Nr. 576/1987"} -->
+<!-- {"label":"§ 1","id":"NOR12139784","since":"1996-08-21","amended_by":"BGBl. Nr. 419/1996"} -->
 
 **I. ABSCHNITT**
 **WALD, ALLGEMEINES**
@@ -30,7 +30,7 @@ language_status: "official"
 - f) Grenzflächen im Sinne des § 1 Z 2 des Staatsgrenzgesetzes, BGBl. Nr. 9/1974, soweit sie auf Grund von Staatsverträgen, die die Vermessung und Vermarkung der Staatsgrenze regeln, von Bewuchs freizuhalten sind.
 Die Bestimmungen der §§ 43 bis 46 sowie jene der §§ 83 und 84 finden Anwendung.
 (5) Nicht als Wald im Sinne des Abs. 1 gelten auch Flächen, die im Kurzumtrieb mit einer Umtriebszeit bis zu 30 Jahren genutzt werden, sowie Forstgärten, Forstsamenplantagen, Christbaumkulturen und Plantagen von Holzgewächsen zum Zwecke der Gewinnung von Früchten wie Walnuß oder Edelkastanie, soweit sie nicht auf Waldboden angelegt wurden und ihre Inhaber die beabsichtigte Betriebsform der Behörde binnen 10 Jahren nach Durchführung der Aufforstung oder Errichtung dieser Anlagen gemeldet hat. Erfolgt eine solche Meldung nicht, findet § 4 Anwendung.
-(6) Auf die im Abs. 5 erster Satz angeführten Anlagen finden die Bestimmungen der §§ 43 bis 46, auf Forstgärten und Forstsamenplantagen überdies jene des XI. Abschnittes, auf Christbaumkulturen überdies jene der §§ 83 und 84 Anwendung.
+(6) Auf die im Abs. 5 erster Satz angeführten Anlagen finden die Bestimmungen der §§ 43 bis 45, auf Forstgärten und Forstsamenplantagen überdies jene des Forstlichen Vermehrungsgutgesetzes, auf Christbaumkulturen überdies jene der §§ 83 und 84 Anwendung.
 (7) Wald, dessen Bewuchs eine Überschirmung von weniger als drei Zehnteln aufweist, wird als Räumde, Waldboden ohne jeglichen Bewuchs als Kahlfläche bezeichnet.
 
 ## § 2
@@ -1376,7 +1376,7 @@ Ausbildungsgang für Forstorgane
 (5) Den Kostenaufwand der Prüfung, die Entschädigung der Mitglieder der Prüfungskommission und deren Reisekosten hat der Bund zu tragen. Die Tätigkeit der Prüfer, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehen, ist eine Nebentätigkeit im Sinne des § 37 Abs. 1 Beamten-Dienstrechtsgesetz 1979, BGBl. Nr. 333, und ist nach § 25 Abs. 1 Gehaltsgesetz 1956, BGBl. Nr. 54, zu vergüten. Die Tätigkeit der Prüfer, die nicht in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehen, ist im gleichen Ausmaß zu vergüten.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12132240","since":"1994-01-01","amended_by":"BGBl. Nr. 970/1993"} -->
+<!-- {"label":"§ 109","id":"NOR12139785","since":"1996-08-21","amended_by":"BGBl. Nr. 419/1996"} -->
 
 **Anerkennung ausländischer Prüfungszeugnisse**
 § 109. (1) Eine im Ausland mit Erfolg abgelegte fachliche Prüfung hat der Bundesminister für Land- und Forstwirtschaft als den im § 105 Abs. 1 lit. c und d genannten Prüfungen gleichwertig anzuerkennen, wenn
@@ -1384,7 +1384,10 @@ Ausbildungsgang für Forstorgane
 - b) der durchlaufene Ausbildungsgang, insbesondere hinsichtlich der Zulassungsbedingungen zur Prüfung und des Umfanges des Stoffes der abgelegten Prüfung, im wesentlichen dem entsprechenden inländischen Ausbildungsgang gleichgesetzt werden kann.
 (2) Sind die Voraussetzungen gemäß Abs. 1 nicht gegeben, so kann der Bundesminister für Land- und Forstwirtschaft die Anerkennung von der Ablegung einer Ergänzungsprüfung abhängig machen. Diese ist vor der jeweils zuständigen Prüfungskommission abzulegen. Sie hat die einschlägigen österreichischen Rechtsvorschriften und jene Sachgebiete zum Gegenstand, die im Ausbildungsgang des Bewerbers nicht in einem den österreichischen Vorschriften entsprechenden Ausmaße berücksichtigt wurden. Die Bestimmungen des § 108 Abs. 4 und 5 sind sinngemäß anzuwenden.
 (3) Eine durch Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum im Heimat- oder Herkunftmitgliedstaat erfolgreich abgelegte fachliche Prüfung hat der Bundesminister für Land- und Forstwirtschaft als den im § 105 genannten Prüfungen gleichgestellt anzuerkennen, wenn die Ausbildung im Heimat- oder Herkunftmitgliedstaat der österreichischen Ausbildung für Forstorgane zumindest gleichzuhalten ist.
-(4) Angehörige jener Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, in denen die Ausbildung für Forstorgane der österreichischen Ausbildung nicht gleichzuhalten ist, haben eine Eignungsprüfung im Sinne des § 109 Abs. 2 abzulegen, wobei dem Umstand Rechnung getragen werden muß, daß der Antragsteller in seinem Heimat- oder Herkunftmitgliedstaat über eine einschlägige berufliche Qualifikation verfügt.
+(4) Angehörige jener Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, in denen die Ausbildung für Forstorgane der österreichischen Ausbildung nicht gleichzuhalten ist, haben entweder einen Anpassungslehrgang unter Verantwortung eines leitenden Forstorganes zu absolvieren oder eine Eignungsprüfung im Sinne des Abs. 2 abzulegen, wobei in letzterem Fall dem Umstand Rechnung getragen werden muß, daß der Antragsteller in seinem Heimat- oder Herkunftmitgliedstaat über eine einschlägige berufliche Qualifikation verfügt. Dem Zugangswerber zu einer Tätigkeit als Forstorgan ist hiebei die Wahlmöglichkeit zwischen Anpassungslehrgang und Eignungsprüfung zu gewähren.
+(5) Der Anpassungslehrgang ist als praktische Tätigkeit in einem Pflichtbetrieb zu absolvieren, und zwar für Forstadjunkten und Förster nach Maßgabe des § 107 Abs. 3 lit. b, wobei die Lehrgangsdauer zwei Jahre nicht überschreiten darf, für Forstassistenten und Forstwirte nach Maßgabe des § 106 Abs. 3 lit. c, wobei die Lehrgangsdauer drei Jahre nicht überschreiten darf.
+(6) Nach Vollendung des Anpassungslehrganges ist durch das verantwortliche leitende Forstorgan unverzüglich eine schriftliche Bewertung der Tätigkeit des Zulassungswerbers vorzunehmen, welche genaue Ausführungen über die Eignung des Zulassungswerbers zur Berufsausübung beinhalten muß und zu begründen ist.
+(7) Der Bundesminister für Land- und Forstwirtschaft hat dem Zulassungswerber mit Bescheid den Zugang zu den genannten Forstberufen nach Maßgabe des Ergebnisses der schriftlichen Bewertung zu gewähren oder zu versagen.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12132241","since":"1988-01-01","amended_by":"BGBl. Nr. 576/1987"} -->
@@ -1767,270 +1770,6 @@ nicht übersteigt.
 (5) Gebietskörperschaften und deren Betriebe erhalten keine Prämienzuschüsse.
 (6) Die Überprüfung der widmungsgemäßen Verwendung der Zuschüsse obliegt dem Bundesminister für Land- und Forstwirtschaft. Die Versicherungsanstalten sind verpflichtet, die erforderlichen Auskünfte zu erteilen und in die bezüglichen Unterlagen Einsicht nehmen zu lassen.
 
-## § 148
-<!-- {"label":"§ 148","id":"NOR12132279","since":"1976-01-01"} -->
-
-**XI. ABSCHNITT**
-**FORSTSAAT- UND FORSTPFLANZGUT**
-**A. Allgemeines**
-**Anwendungsbereich**
-§ 148. (1) Dieser Abschnitt ist, nach Maßgabe des § 150, auf forstliches Vermehrungsgut (§ 149 Abs. 1), das in Verkehr gebracht wird, sowie auf das für solches Vermehrungsgut bestimmte Ausgangsmaterial (§ 149 Abs. 2) anzuwenden.
-(2) Die Bestimmung des Abs. 1 gilt nicht für forstliches Vermehrungsgut, das nachweislich
-- a) für wissenschaftliche Zwecke (wie für Versuche oder Züchtungsvorhaben) verwendet wird oder
-- b) für andere Zwecke als für solche der Waldkultur bestimmt ist.
-
-## § 149
-<!-- {"label":"§ 149","id":"NOR12132280","since":"1988-01-01"} -->
-
-**Begriffsbestimmungen**
-§ 149. (1) Forstliches Vermehrungsgut (im nachfolgenden kurz Vermehrungsgut genannt) ist
-- a) Saatgut, das sind zur Pflanzenerzeugung bestimmte Zapfen, Fruchtstände, Früchte und Samen;
-- b) Pflanzgut, das sind
-  - 1. die aus Saatgut herangezogenen Pflanzen, ferner Wildlinge von Tanne und Rotbuche (generatives Pflanzgut),
-  - 2. Stecklinge, Setzstangen, Ableger, Pfropfreiser oder sonstige Pflanzenteile und die aus diesen herangezogenen Pflanzen (vegetatives Pflanzgut).
-(2) Ausgangsmaterial für Vermehrungsgut sind
-- a) für Saatgut und generatives Pflanzgut:
-Waldbestände im Sinne dieses Bundesgesetzes sowie künstliche Pflanzungen zur Erzeugung von Saatgut (Samenplantagen;
-- b) für vegetatives Pflanzgut:
-im Sinne dieses Abschnittes als zur Gewinnung von Pflanzgut geeignet anerkannte Mutterbäume, in einem Mutterquartier zusammengefaßte Mutterstöcke und erste Stecklingsaufwüchse von Pappeln, Klone und Klongemische mit festgelegten Anteilen der einzelnen Klone.
-(4) unter Herkunft ist der Wuchsort eines bodenständigen oder nicht bodenständigen Bestandes zu verstehen.
-(5) Ein Herkunftsgebiet ist ein unter Berücksichtigung der natürlichen Verbreitung der forstlichen Baumarten abgegrenztes größeres Gebiet in dem in der gleichen Höhenlage die standörtlichen und klimatischen Voraussetzungen für ein gesundes Gedeihen (Wuchsbedingungen) forstlicher Baumarten gleich oder gleichartig sind.
-(6) Ein Wuchsgebiet ist die Zusammenfassung von Herkunftsgebieten mit einander ähnlichen Wuchsbedingungen.
-(7) Forstsamen- und Forstpflanzenbetriebe sind
-- a) Betriebe, die Saatgut verarbeiten (Klengbetriebe) oder Pflanzgut heranziehen (Forstgärten), um das gewonnene Saat- oder Pflanzgut in Verkehr zu bringen, und
-- b) die Forstsamen- und Forstpflanzenhandlungen.
-(8) Ernteunternehmer sind Waldeigentümer oder sonstige Personen, die in anerkannten Beständen (§ 157 Abs. 1) oder Samenplantagen auf eigene Rechnung Saatgut ernten oder ernten lassen, um es in Verkehr zu bringen.
-
-## § 150
-<!-- {"label":"§ 150","id":"NOR12132281","since":"1976-01-01"} -->
-
-**Forstliche Baumarten**
-§ 150. (1) Forstliche Baumarten, auf deren Vermehrungsgut und Ausgangsmaterial dieser Abschnitt anzuwenden ist, sind:
-- a) von den Baumarten, bei denen die generative Vermehrung die Regel ist, jene, die für die inländische Forstwirtschaft von Bedeutung sind und bei denen die Kenntnis der Herkunft für die richtige Auswahl des standortstauglichen Saat- und Pflanzgutes unerläßlich ist;
-- b) von den Baumarten, bei denen die vegetative Vermehrung die Regel ist, die Pappel.
-(2) Die Baumarten gemäß Abs. 1 lit. 1 hat der Bundesminister für Land- und Forstwirtschaft durch Verordnung festzustellen.
-
-## § 151
-<!-- {"label":"§ 151","id":"NOR12132282","since":"1976-01-01"} -->
-
-**Herkunftsgebiete**
-§ 151. (1) Der Bundesminister für Land- und Forstwirtschaft hat durch Verordnung das Bundesgebiet in Herkunftsgebiete einzuteilen und diese, soweit ein Bedarf hiezu gegeben ist, in Wuchsgebiete zusammenzufassen.
-(2) In der Verordnung gemäß Abs. 1 sind die Herkunftsgebiete unter Bedachtnahme auf die Klimaunterschiede in den einzelnen Höhenlagen in Höhengürtel unterzuteilen.
-
-## § 152
-<!-- {"label":"§ 152","id":"NOR12132283","since":"1976-01-01"} -->
-
-**Behandlung des Saatgutes**
-§ 152. (1) Saatgut aus anerkannten Beständen darf mit Saatgut aus nicht anerkannten Beständen nicht vermengt werden.
-(2) Saatgut aus anerkannten Beständen ist nach folgenden Merkmalen getrennt zu halten:
-- a) Gattung, Art, gegebenenfalls Unterart, und Sorte,
-- b) Anerkennungseinheit, gegebenenfalls Höhengürtel,
-- c) bodenständige oder nicht bodenständige Herkunft,
-- d) Reifejahr.
-(3) Der Landeshauptmann hat die Vermengung von Saatgut auf Antrag oder von Amts wegen zuzulassen, wenn verschiedene Anerkennungseinheiten des gleichen Herkunftsgebietes und Höhengürtels hinsichtlich ihrer genetischen oder morphologischen Eigenschaften als gleichwertig angesehen werden können. Über die Gleichwertigkeit hat der Antragsteller ein Gutachten der Anstalt beizubringen.
-
-## § 153
-<!-- {"label":"§ 153","id":"NOR12132284","since":"1988-01-01"} -->
-
-**Verkehr mit Vermehrungsgut; Allgemeines**
-§ 153. (1) Vermehrungsgut darf nur in Verkehr gebracht werden, wenn es
-- a) anerkannt worden,
-- b) handelsüblich verpackt,
-- c) getrennt gehalten und ordnungsgemäß bezeichnet (§ 154) sowie
-- d) Saatgut überdies auch handelsüblich verschlossen ist.
-(2) Der Verschluß gemäß Abs. 1 lit. d hat so beschaffen zu sein, daß er nach dem Öffnen unbrauchbar ist.
-(3) In Krisenzeiten der Unterversorgung mit anerkanntem Forstsaat- und Forstpflanzgut infolge ungenügender Fruktifikation der Waldbäume darf bisher nicht anerkanntes forstliches Vermehrungsgut in Verkehr gebracht werden, wenn die qualitative Eignung gegeben und die behördliche Kennzeichnung erfolgt ist. Der Bundesminister für Land- und Forstwirtschaft hat durch Verordnung die Erfordernisse für die Eignungsprüfung und für die behördliche Kennzeichnung sowie die Dauer einer solchen Ausnahmeregelung festzulegen.
-
-## § 154
-<!-- {"label":"§ 154","id":"NOR12132285","since":"1976-01-01"} -->
-
-**Bezeichnung von Vermehrungsgut**
-§ 154. (1) Die Bezeichnung von Saatgut hat zu enthalten:
-- a) die Baumart und das Reifejahr sowie
-- b) das Anerkennungszeichen des Ausgangsmaterials.
-(2) Die Bezeichnung von Pflanzgut hat zu enthalten:
-- a) die Baumart und das Alter, dieses getrennt nach Sämlings- und Verschulalter, überdies
-- b) bei generativem Pflanzgut das Anerkennungszeichen des Ausgangsmaterials, und
-- c) bei Pappeln die Sorte und den Klon des Ausgangsmaterials sowie dessen Pappel-Anerkennungsnummer.
-(3) Für die Bezeichnung von eingeführtem Vermehrungsgut gilt § 164 Abs. 3.
-(4) Im geschäftlichen Verkehr mit Vermehrungsgut ist ein Lieferschein oder eine Rechnung beizuschließen. Diese Bestimmung gilt nicht für Warenproben. Die Vorschriften der Abs. 1 und 2 gelten für Lieferscheine und Rechnungen sinngemäß.
-
-## § 155
-<!-- {"label":"§ 155","id":"NOR12132286","since":"1976-01-01"} -->
-
-**Betriebsbücher**
-§ 155. (1) Die Inhaber der nachfolgend näher bezeichneten Forstsamen- und Forstpflanzenbetriebe haben folgende Betriebsbücher zu führen:
-- a) Klengbetrieb:
-ein Zapfenbuch über Eingang und Verarbeitung der Zapfen sowie ein Saatgutbuch über Ein- und Ausgang und Verwendung von Saatgut;
-- b) Forstgarten:
-ein Aussaatbuch über die Aussaat von Saatgut und über das erzeugte generative Pflanzgut und, soweit auch Pappeln erzeugt werden, ein Pappelbuch über Ein- und Ausgang und Verwendung von Pappelpflanzgut sowie ein Pflanzenbuch über Ein- und Ausgang und Verwendung von Pflanzgut;
-- c) Forstsamenhandlung:
-ein Saatgutbuch;
-- d) Forstpflanzenhandlung:
-ein Pflanzenbuch.
-(2) Die Betriebsbücher sind so zu führen, daß ein lückenloser Nachweis der Eingänge und Ausgänge, der Herkunft, der Verwendung und Verarbeitung des Saat- und Pflanzgutes jederzeit möglich ist. Sie sind durch mindestens fünf Jahre, gerechnet ab der letzten Eintragung, aufzubewahren.
-(3) Inhaber von Forstgärten haben überdies Lagepläne über die für die Heranzucht von Forstpflanzgut bestimmten Forstgartenflächen (Quartiere) anzufertigen. Diesen Plänen muß jeweils entnommen werden können, mit welchem Pflanzgut die einzelnen Quartiere besetzt sind.
-
-## § 156
-<!-- {"label":"§ 156","id":"NOR12132287","since":"1976-01-01"} -->
-
-**Überwachung**
-§ 156. (1) Der Bundesminister für Land- und Forstwirtschaft hat die Ein- und Ausfuhr, der Landeshauptmann die Betriebe, die Saatgut oder Vermehrungsgut von Pappel erzeugen oder damit handeln, überwachen zu lassen.
-(2) Der Landeshauptmann hat sich, sofern bei Durchführung der Überwachung die Abgabe von Gutachten erforderlich ist, der Anstalt zu bedienen.
-(3) Die Überwachungsorgane dürfen in Ausübung ihres Amtes Erzeugungs- und Lagerstätten, Sammelstellen, Betriebs- und Geschäftsräume der Ernteunternehmer, Forstsamen- und Forstpflanzenbetriebe sowie Transportmittel betreten, soweit dies zur Überwachung der Einhaltung der Bestimmungen dieses Abschnittes notwendig ist. Der Betriebsinhaber oder sein Vertreter ist spätestens beim Betreten des Betriebes zu verständigen. Er ist berechtigt, bei der Überwachungstätigkeit anwesend zu sein. Auf Verlangen ist ihm Auskunft über Art und Ergebnis der Überwachungstätigkeit zu geben. Die Betriebsinhaber oder deren Beauftragte sind verpflichtet, den Überwachungsorganen auf deren Verlangen das Betreten zu gestatten, ihnen Einsicht in die einschlägigen Aufzeichnungen des Betriebes zu gewähren und geforderte Auskünfte zu erteilen sowie ihren Anordnungen bezüglich Bereitstellung der zu überprüfenden Ware Folge zu leisten.
-(4) Wurden bei einer Nachschau Zuwiderhandlungen gegen die Bestimmungen dieses Abschnittes festgestellt, so sind, abgesehen von etwaigen Straffolgen (§ 174), sämtliche Kosten der Nachschau vom Betriebsinhaber zu tragen.
-
-## § 157
-<!-- {"label":"§ 157","id":"NOR12132288","since":"1988-01-01"} -->
-
-**B. Gewinnung und Anerkennung von Vermehrungsgut**
-**Bestandesanerkennung**
-§ 157. (1) Ein Waldbestand ist anzuerkennen, wenn
-- a) seine Baumarten bodenständig sind oder, sofern dies nicht zutrifft, besondere forstwirtschaftliche Vorzüge aufweisen,
-- b) er von Bäumen der gleichen Art, die eine unbefriedigende Anlage, schlechten Gesundheitszustand oder sonstige, die Verwendung als Vermehrungsgut beeinträchtigende Mängel aufweisen, so weit entfernt liegt, daß eine Einkreuzung tunlichst ausgeschlossen ist,
-- c) seine Baumarten keine erkennbaren Erbmängel aufweisen und
-- d) er unter den gegebenen Wuchsbedingungen wegen seiner Vorzüge hinsichtlich der Güte des Holzes, der Massenleistung, der Stamm- und Kronenform und der Widerstandsfähigkeit für die Nachzucht geeignet erscheint (anerkannter Bestand).
-(2) Die Anerkennung ist für Anerkennungseinheiten auszusprechen. Anerkennungseinheit ist ein flächenmäßig abgegrenzter Waldteil, dessen Bestand wegen seiner Gleichwertigkeit in genetischer oder morphologischer Hinsicht für die Ernte von Saatgut als Einheit anzusehen ist. Die Anerkennungseinheit kann auch aus mehreren Waldteilen, auch räumlich getrennten Gebieten, bestehen, soferne diese innerhalb eines Herkunftsgebietes liegen. Erstreckt sich eine Anerkennungseinheit über mehrere Höhengürtel, so ist sie gemäß § 151 Abs. 2 zu unterteilen.
-(3) Eine Samenplantage ist anzuerkennen, wenn ihre Bäume aus anerkannten Beständen eines einzigen Herkunftsgebietes stammen und eine Fremdbestäubung der Bäume, soweit sie nicht forstlich erwünscht ist, tunlichst ausgeschlossen ist.
-(4) Die Anerkennung von Beständen hat der Waldeigentümer, die Anerkennung von Samenplantagen deren Inhaber, beim Landeshauptmann zu beantragen. Der Antrag hat Angaben über die Baumart, die örtliche Lage und das Flächenausmaß der Bestände oder der Samenplantage sowie eine Lageskizze zu enthalten. Die Anerkennung von Beständen ist auch von Amts wegen möglich, wenn eine Zustimmung des Waldeigentümers vorliegt.
-(5) Über den Anerkennungsantrag entscheidet der Landeshauptmann. Dieser hat bei der Entscheidung die Anstalt zur Abgabe eines Gutachtens, dem eine örtliche Besichtigung voranzugehen hat, beizuziehen. Die Besichtigung kann entfallen, sofern der Anstalt geeignete Angaben zur Beurteilung der Bestände zur Verfügung stehen.
-(6) Im Anerkennungsbescheid ist jeder Anerkennungseinheit – getrennt nach Baumarten – eine Kennummer zuzuweisen, die aus der Nummer des Bestandes und aus der Bezeichnung des Wuchs- und des Herkunftsgebietes sowie des Höhengürtels zu bestehen hat (Anerkennungszeichen). Über die Anerkennungseinheiten hat die Anstalt ein Verzeichnis zu führen. Die Einsicht in das Verzeichnis steht jeder Person frei, die ein wissenschaftliches oder wirtschaftliches Interesse glaubhaft macht.
-(7) Der Landeshauptmann hat den Anerkennungsbescheid zu widerrufen, wenn durch nachteilige Veränderungen in der Bestandeszusammensetzung oder auf Grund negativer Ergebnisse von Nachkommenschaftsprüfungen die im Abs. 1 genannten Voraussetzungen nicht mehr zutreffen. Die Anerkennung erlischt, wenn der Bestand gefällt oder durch höhere Gewalt zerstört wird.
-
-## § 158
-<!-- {"label":"§ 158","id":"NOR12132289","since":"1976-01-01"} -->
-
-**Ernte in anerkannten Beständen**
-§ 158. (1) Der Ernteunternehmer hat
-- a) den beabsichtigten Beginn der Ernte tunlichst einen Monat vorher und deren tatsächlichen Beginn drei Werktage vorher der Bezirksverwaltungsbehörde anzuzeigen,
-- b) für die Errichtung von Sammelstellen, in denen für die ordnungsgemäße Lagerung und Weiterleitung des Saatgutes an die Verarbeitungsstelle bestimmte Einrichtungen vorhanden sein müssen, vorzusorgen,
-- c) für jede Sammelstelle eine für die ordnungsgemäße Sammeltätigkeit und Ablieferung des Saatgutes verantwortliche Person zu bestellen,
-- d) schriftliche Unterlagen über die nach Baumarten und Anerkennungseinheiten gegliederte Erfassung der Ernteergebnisse zu führen und diese der Bezirksverwaltungsbehörde zur Einsichtnahme bereitzustellen und
-- e) von jeder Anerkennungseinheit eine der durchschnittlichen Saatgutbeschaffenheit entsprechende Probe an die Anstalt einzusenden.
-(2) Die Ernte unterliegt der Aufsicht der Behörde. Diese hat, wenn sie sich von der Einhaltung der Bestimmungen des § 152 Abs. 1 und 2 und des § 154 Abs. 1 durch den Ernteunternehmer überzeugt hat, über die erzielten Erntemengen eine Bescheinigung (Begleitschein) auszustellen.
-
-## § 159
-<!-- {"label":"§ 159","id":"NOR12132290","since":"1988-01-01"} -->
-
-**Anerkennung des Saatgutes**
-§ 159. (1) Der Inhaber des Verarbeitungsbetriebes hat die Aufnahme und Beendigung der Saatgutaufarbeitung dem nach dem Standort des Verarbeitungsbetriebes zuständigen Landeshauptmann anzuzeigen.
-(2) Der Inhaber des Verarbeitungsbetriebes hat die Anerkennung von Saatgut beim Landeshauptmann zu beantragen. Der Antrag hat je Anerkennungseinheit die Menge, die anerkannt werden soll, im Falle einer Vermengung im Sinne des § 152 Abs. 3 die Gesamtmenge der Mischung und die Teilmengen aus den verschiedenen Anerkennungseinheiten sowie die weiteren für die Bezeichnung (§ 154) erforderlichen Angaben zu enthalten.
-(3) Die Anstalt hat auf Antrag, soweit erforderlich, auch ohne einen solchen, durch Probeklengung bei Zapfenproben den Hundertsatz der Ausbeute je Anerkennungseinheit festzustellen und das Ergebnis dem Antragsteller und dem Landeshauptmann mitzuteilen.
-(4) Der Landeshauptmann hat Saatgut, das entsprechend den Bestimmungen dieses Abschnittes geerntet und verarbeitet wurde, mit Bescheid anzuerkennen. Soweit gemäß Abs. 3 eine Probeklengung durchgeführt wurde, ist die Anerkennung vom Ergebnis dieser Klengung abhängig zu machen.
-(5) Anläßlich der ersten Anerkennung hat der Landeshauptmann dem Verarbeitungsbetrieb eine Nummer zuzuteilen (Betriebsnummer).
-(6) Wird anerkanntes Saatgut entgegen den Bestimmungen des § 152 vermengt, so gilt die gesamte Mischung nicht mehr als anerkanntes Saatgut.
-
-## § 160
-<!-- {"label":"§ 160","id":"NOR12132291","since":"1976-01-01"} -->
-
-**Anerkennung von generativem Pflanzgut**
-§ 160. (1) Der Inhaber eines Forstgartens hat die Anerkennung von generativem Pflanzgut spätestens vier Wochen vor dessen Aushub bei der Behörde zu beantragen.
-(2) Die Behörde hat generatives Pflanzgut mit Bescheid anzuerkennen, wenn
-- a) zur Aussaat anerkanntes Saatgut verwendet wurde,
-- b) das Pflanzgut bei der Aufzucht gemäß § 152 Abs. 2 getrennt gehalten wurde und
-- c) die Pflanzen gesund, von guter Wuchsform und Bewurzelung sind.
-(3) Die Behörde hat Wildlinge von Tanne und Rotbuche mit Bescheid anzuerkennen, wenn sie aus anerkannten Beständen stammen und die Erfordernisse gemäß Abs. 2 lit.c gegeben sind. § 158 Abs. 2 findet sinngemäß Anwendung.
-(4) Anläßlich der ersten Anerkennung hat die Behörde dem Forstgarten eine Nummer zuzuteilen (Forstgartennummer).
-(5) Anerkanntes generatives Pflanzgut darf mit solchem aus einem anderen Herkunftsgebiet oder Höhengürtel, mit nicht anerkanntem oder mit vegetativem Pflanzgut oder mit Pflanzgut verschiedenen Ursprungs oder Alters nicht vermengt werden. § 152 Abs. 3 findet sinngemäß Anwendung.
-
-## § 161
-<!-- {"label":"§ 161","id":"NOR12132292","since":"1976-01-01"} -->
-
-**Anerkennung des Ausgangsmaterials von vegetativem Pflanzgut (Pappel)**
-§ 161. (1) Der Eigentümer von Ausgangsmaterial der Pappel hat dessen Anerkennung beim Landeshauptmann zu beantragen. Im Antrag sind die Sorte, die örtliche Lage und das Alter der beantragten Ausgangspflanzen anzugeben. Dem Antrag ist eine örtliche Lageskizze beizuschließen.
-(2) Über den Anerkennungsantrag entscheidet der Landeshauptmann. Dieser hat vor der Entscheidung die Anstalt zur Abgabe eines Gutachtens, dem eine örtliche Besichtigung voranzugehen hat, beizuziehen. Die Besichtigung kann entfallen, sofern geeignete Angaben zur Beurteilung des Ausgangsmaterials der Anstalt zur Verfügung stehen.
-(3) Der Landeshauptmann hat Ausgangsmaterial der Pappel anzuerkennen, wenn dieses gesund, sortenrein und für die Weiterzucht wertvoll befunden wurde.
-(4) Im Anerkennungsbescheid hat der Landeshauptmann für das Ausgangsmaterial, getrennt nach Pappelsorten, eine Nummer zuzuweisen (Pappel-Anerkennungsnummer). § 157 Abs. 6 zweiter und dritter Satz ist sinngemäß anzuwenden.
-
-## § 162
-<!-- {"label":"§ 162","id":"NOR12132293","since":"1988-01-01"} -->
-
-**Anerkennung von Pflanzgut der Pappel**
-§ 162. (1) Der Inhaber eines Vermehrungsbetriebes hat die Anerkennung von Pflanzgut der Pappel spätestens vier Wochen vor dessen Gewinnung bei der Behörde zu beantragen.
-(2) Die Behörde hat das Pflanzgut mit Bescheid anzuerkennen, wenn es
-- a) von anerkanntem Ausgangsmaterial stammt,
-- b) nach Sorten getrennt herangezogen wurde und
-- c) gesund ist.
-(3) Anläßlich der ersten Anerkennung hat die Behörde dem Vermehrungsbetrieb eine Forstgartennummer zuzuteilen.
-(4) Das Vermehrungsgut der Pappel ist nach Sorten getrennt zu halten.
-
-## § 163
-<!-- {"label":"§ 163","id":"NOR12132294","since":"1976-01-01"} -->
-
-**C. Ein- und Ausfuhr von Vermehrungsgut**
-**Einfuhrbewilligung**
-§ 163. (1) Unbeschadet einer nach anderen Gesetzen allenfalls erforderlichen Bewilligung oder Genehmigung darf Vermehrungsgut nur mit Bewilligung des Bundesministers für Land- und Forstwirtschaft über die Grenze des österreichischen Zollgebietes eingeführt werden (Einfuhrbewilligung).
-(2) Eine Einfuhrbewilligung darf für Saatgut und generatives Pflanzgut nur erteilt werden, wenn
-- a) von einer nach den Vorschriften des Herkunftsstaates hiezu ermächtigten Stelle bestätigt wird, daß es aus dem angegebenen Herkunftsgebiet oder -ort und aus amtlich zugelassenen Beständen stammt und unter behördlicher Überwachung gewonnen wurde (Herkunftszeugnis) und
-- b) es hinsichtlich der angegebenen Herkunft, bei Pflanzgut auch hinsichtlich der Wuchsform, für den Anbau im Bundesgebiet oder in bestimmten Gebieten hievon geeignet ist. Über diese Eignung hat das Bundesministerium für Land- und Forstwirtschaft ein Gutachten der Anstalt einzuholen.
-(3) Für Pappel darf die Einfuhrbewilligung nur erteilt werden, wenn von einer der im Abs. 2 lit. a angeführten Stellen bestätigt wird, daß die Pappel einer Sorte gemäß § 161 Abs. 4 zugehört und unter behördlicher Überwachung gewonnen wurde (Sortenbescheinigung).
-(4) Keiner Einfuhrbewilligung bedarf die Einfuhr von
-- a) Pflanzgut und Pflanzenteilen von weniger als 500 Stück oder von Saatgut bis 250 g oder von Zapfen bis 10 kg oder
-- b) Saatgut und Pflanzgut, solange es nicht nach den zollrechtlichen Vorschriften in den freien Verkehr verbracht oder darüber entgegen den zollrechtlichen Vorschriften oder in einem Vormerkverkehr so verfügt wird, als wäre es im freien Verkehr.
-(5) Wildlinge von Tanne und Rotbuche sind zur Einfuhr nicht zugelassen.
-(6) Wenn Vermehrungsgut im Eingangsvormerkverkehr im Sinne der zollrechtlichen Vorschriften eingebracht wird, hat der Vormerknehmer im Sinne der zollrechtlichen Vorschriften die Einfuhr und Wiederausfuhr der Anstalt bekanntzugeben.
-
-## § 164
-<!-- {"label":"§ 164","id":"NOR12132295","since":"1994-01-01"} -->
-
-**Bewilligungsverfahren**
-§ 164. (1) Die Erteilung der Einfuhrbewilligung ist beim Bundesminister für Land- und Forstwirtschaft zu beantragen. Der Antrag hat die für die Entscheidung und für die Beurteilung der Sendung erforderlichen Angaben zu enthalten, wie über Menge, Baumart, Alter – bei Saatgut Reifejahr –, Herkunftsgebiet, Inlandsbestimmungsort (Entladeort) sowie Namen und Anschrift des Verfügungsberechtigten.
-(2) Die Einfuhrbewilligung kann befristet oder mit Auflagen erteilt werden, die zur Sicherung der Einhaltung der Bestimmungen dieses Bundesgesetzes erforderlich erscheinen. So können, über die Bestimmungen des § 166 hinaus, Einzelheiten über den näheren Vorgang der Kontrolle am Bestimmungsort vorgeschrieben werden, insbesondere soweit diese Überprüfungen gemäß § 160 Abs. 2 lit. c zum Gegenstand haben; es kann weiters auch vorgeschrieben werden, daß die Einfuhr von Pflanzgut nur über ein bestimmtes Zollamt durchgeführt werden darf.
-(3) Eingeführtes Vermehrungsgut, für das eine Einfuhrbewilligung erteilt, für Pflanzgut überdies ein Freigabeschein oder ein Bescheid des Bundesministers für Land- und Forstwirtschaft gemäß § 166 Abs. 7 ausgestellt wurde, gilt als anerkanntes Vermehrungsgut im Sinne der §§ 159 Abs. 4, 160 Abs. 2 und 162 Abs. 2. Die durch die Bezeichnung der Herkunft ergänzte Geschäftszahl der Einfuhrbewilligung ersetzt das Anerkennungszeichen (§ 157 Abs. 6), im Falle der Einfuhr von Pappel, die Pappel-Anerkennungsnummer (§ 162 Abs. 4).
-
-## § 165
-<!-- {"label":"§ 165","id":"NOR12132296","since":"1976-01-01"} -->
-
-**Einfuhrkontrolle von Saatgut**
-§ 165. (1) Die Einfuhrbewilligung ist Voraussetzung für die Abfertigung von Saatgut zum freien Verkehr.
-(2) Der Verfügungsberechtigte hat unter Aufsicht des Zollorgans eine Probe des Saatgutes zu entnehmen und diese nach zollamtlicher Sicherung der Nämlichkeit zur Untersuchung an die Anstalt einzusenden.
-(3) Saatgut darf erst in Verkehr gesetzt werden, wenn die Anstalt binnen drei Werktagen nach Einlangen der Probe dagegen keinen Einwand erhebt.
-
-## § 166
-<!-- {"label":"§ 166","id":"NOR12132297","since":"1976-01-01"} -->
-
-**Einfuhrkontrolle von Pflanzgut**
-§ 166. (1) Die fachliche Kontrolle von eingeführtem Pflanzgut hat der forsttechnische Dienst der Behörde (Kontrollorgan) durchzuführen.
-(2) Der Inhaber der Einfuhrbewilligung hat nach deren Erhalt die nach dem jeweiligen Ort der zollamtlichen Abfertigung der Sendung zuständige Behörde
-- a) vom voraussichtlichen Eintreffen der Sendung am Bestimmungsort mindestens eine Woche vor diesem Zeitpunkt und
-- b) vom Einlangen der Sendung am Bestimmungsort spätestens einen Werktag vorher auf kürzestem Wege
-zu verständigen.
-(3) Das Kontrollorgan hat sich nach Eintreffen der Sendung unverzüglich an den Ort der zollamtlichen Abfertigung zu begeben und bei dieser anwesend zu sein.
-(4) Das Kontrollorgan hat vorerst zu prüfen, ob zu der Sendung die Einfuhrbewilligung und das Herkunftszeugnis sowie – bei Pappeln – die Sortenbescheinigung vorliegen.
-(5) Liegen die Unterlagen gemäß Abs. 4 vor, so hat das Kontrollorgan zu prüfen, ob das einzuführende Pflanzgut
-- a) mit den Angaben in der Einfuhrbewilligung und dem Herkunftszeugnis (Sortenbescheinigung) übereinstimmt,
-- b) entsprechend den Bestimmungen der §§ 153 und 154 verpackt und gekennzeichnet ist,
-- c) innerhalb der Sendung gemäß den Bestimmungen dieses Abschnittes getrennt gehalten ist,
-- d) den in der Einfuhrbewilligung allenfalls vorgeschriebenen Bedingungen oder Auflagen entspricht und
-- e) gesund, von guter Wuchsform und Bewurzelung ist.
-(6) Ist das Kontrollorgan außerstande, die Untersuchung ohne Hilfeleistung durch andere Personen durchzuführen und hat der Empfänger für die Hilfeleistung nicht vorgesorgt, so hat, wenn auch das Verkehrsunternehmen außerstande ist, diese Hilfe zu leisten oder eine solche Hilfeleistung ablehnt, das Kontrollorgan die Durchführung der Kontrolle zu verweigern.
-(7) Bei einwandfreiem Ergebnis der Untersuchung hat das Kontrollorgan hierüber eine Bescheinigung auszustellen (Freigabeschein), andernfalls hat es das Bundesministerium für Land- und Forstwirtschaft unter Angabe der festgestellten Mängel unverzüglich zu verständigen. Der Bundesminister für Land- und Forstwirtschaft hat über die Zulässigkeit der Einfuhr durch Bescheid zu entscheiden.
-(8) Der Freigabeschein oder der Bescheid des Bundesministers für Land- und Forstwirtschaft über die Zulässigkeit der Einfuhr ist Voraussetzung für die Abfertigung von Pflanzgut zum freien Verkehr durch das Zollamt.
-
-## § 167
-<!-- {"label":"§ 167","id":"NOR12132298","since":"1976-01-01"} -->
-
-**Behandlung von Vermehrungsgut, das zur Einfuhr**
-**nicht zugelassen ist**
-§ 167. Darf das Vermehrungsgut im Inland nicht in Verkehr gesetzt werden, ist der Verfügungsberechtigte verpflichtet, die Sendung wieder über die Grenze zu bringen. Ist dies nicht möglich oder lehnt der Verfügungsberechtigte die Rücksendung ab, so hat das Bundesministerium für Land- und Forstwirtschaft die Sendung als verfallen zu erklären und, sofern eine den Vorschriften dieses Bundesgesetzes entsprechende Verwertung nicht möglich ist, auf Kosten des Verfügungsberechtigten vernichten zu lassen.
-
-## § 168
-<!-- {"label":"§ 168","id":"NOR12132299","since":"1976-01-01"} -->
-
-**Kontrollgebühren**
-§ 168. (1) Für die Durchführung der Einfuhrkontrolle gemäß § 166 hat der Inhaber der Einfuhrbewilligung eine Gebühr (Kontrollgebühr) zu entrichten.
-(2) Die Höhe der Kontrollgebühren hat der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen. Die Kontrollgebühren sind nach Art und Dauer der Amtshandlung, dem Arbeitsaufwand sowie der Menge und Art der Einfuhrsendung, zu bemessen.
-(3) Die Kontrollgebühren sind Einnahmen des Bundes.
-(4) Die Höhe der Kontrollgebühr ist dem Inhaber der Einfuhrbewilligung vom Kontrollorgan schriftlich bekanntzugeben. Der Inhaber der Einfuhrbewilligung hat die Kontrollgebühr binnen einer Woche an das Bundesministerium für Land- und Forstwirtschaft einzuzahlen. Auf Verlangen des Inhabers der Einfuhrbewilligung hat der Bundesminister für Land- und Forstwirtschaft über die Höhe der Gebühr einen Bescheid zu erlassen.
-(5) Für das Verfahren in Angelegenheiten der Kontrollgebühren gelten die Bestimmungen der Verwaltungsverfahrensgesetze.
-
-## § 169
-<!-- {"label":"§ 169","id":"NOR12132300","since":"1976-01-01"} -->
-
-**Ausfuhrzeugnisse**
-§ 169. (1) Reichen die für den Inlandsverkehr vorgesehenen Begleitpapiere für Vermehrungsgut für die Zulassung zur Ausfuhr in ein bestimmtes Land nicht aus, so kann die Ausstellung eines Ausfuhrzeugnisses beantragt werden. Das Ausfuhrzeugnis hat die Anstalt auszustellen.
-(2) Sofern im Sinne des Abs. 1 Bedarf danach besteht, hat der Bundesminister für Land- und Forstwirtschaft unter Bedachtnahme auf die Anforderungen des Einfuhrstaates nähere Vorschriften über die Form, den wesentlichen Inhalt und die Gültigkeitsdauer des Ausfuhrzeugnisses sowie über die sonstigen Erfordernisse im Sinne dieses Abschnittes durch Verordnung zu erlassen.
-
 ## § 170
 <!-- {"label":"§ 170","id":"NOR12132301","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
 
@@ -2094,7 +1833,7 @@ sofern der Waldeigentümer den zu begutachtenden Sachverhalt nachzuweisen imstan
 (4) Die Behörde kann die Abgabe von Gutachten gemäß Abs. 2, für die umfangreiche Erhebungen erforderlich wären oder für die ausreichende Unterlagen nicht beigebracht werden, ablehnen.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR12132305","since":"1988-01-01","amended_by":"BGBl. Nr. 576/1987"} -->
+<!-- {"label":"§ 174","id":"NOR12139786","since":"1996-08-21","amended_by":"BGBl. Nr. 419/1996"} -->
 
 **Strafbestimmungen**
 § 174. (1) Wer
@@ -2133,12 +1872,12 @@ sofern der Waldeigentümer den zu begutachtenden Sachverhalt nachzuweisen imstan
 - 32. entgegen einer Vorschreibung gemäß § 100 Abs. 1 lit. f Fällungen zur Vermeidung unmittelbar drohender Abrutschungen nicht durchführt;
 - 33. gemäß § 101 Abs. 4 bewilligungspflichtige Bringungen ohne behördliche Bewilligung oder unter Nichtbeachtung vorgeschriebener Bedingungen und Auflagen durchführt;
 - 34. als Waldeigentümer der gemäß § 113 Abs. 1 bis 3 vorgeschriebenen Pflicht zur Bestellung von Forstorganen nicht nachkommt;
-- 35. Saatgut entgegen § 152 Abs. 1 vermengt oder nicht gemäß Abs. 2 dieser Bestimmung getrennt hält;
-- 36. Vermehrungsgut entgegen § 153 in Verkehr bringt;
-- 37. anerkanntes Pflanzgut entgegen § 160 Abs. 5 vermengt;
-- 38. Vermehrungsgut der Pappel nicht gemäß § 162 Abs. 4 nach Sorten getrennt hält;
-- 39. Vermehrungsgut ohne die gemäß § 163 Abs. 1 vorgesehene Einfuhrbewilligung oder Wildlinge von Tanne oder Rotbuche entgegen dem Verbot des Abs. 5 dieser Bestimmung einführt oder den Vorschreibungen in der Einfuhrbewilligung (§ 164 Abs. 2) nicht nachkommt;
-- 40. Vermehrungsgut ungeachtet der gemäß § 167 vorgeschriebenen Vorgangsweise im Inland in Verkehr setzt;
+- 35. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
+- 36. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
+- 37. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
+- 38. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
+- 39. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
+- 40. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
 - 41. für die Zeit der Geltungsdauer der Übergangsbestimmungen des § 184
 Räumden nicht innerhalb der in Z 1 vorgesehenen Fristen wiederbewaldet,
 einem gemäß Z 7 erlassenen Bescheid über Ausnahmen vom Verbot des Feueranzündens zuwiderhandelt,
@@ -2177,9 +1916,9 @@ Vermehrungsgut entgegen der gemäß Z 15 näher bezeichneten Übergangsregelung 
 - 27. als Berechtigter oder als Waldeigentümer der Verpflichtung gemäß § 90 Abs. 1 nicht nachkommt;
 - 28. Fällungspläne erstellt, ohne hiezu gemäß § 93 Abs. 4 befugt zu sein;
 - 29. trotz einer gemäß § 100 Abs. 2 verfügten behördlichen Übertragung der Bewirtschaftung eines Bannwaldes an eine Dienststelle gemäß § 102 Abs. 1 lit. b die Bewirtschaftung fortsetzt;
-- 30. die gemäß § 155 vorgeschriebenen Betriebsbücher und Lagepläne nicht oder nicht vorschriftsmäßig führt;
-- 31. Als Inhaber eines Verarbeitungsbetriebes die gemäß § 159 Abs. 1 vorgesehene Anzeige unterläßt;
-- 32. Saatgut entgegen § 165 Abs. 3 in Verkehr setzt;
+- 30. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
+- 31. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
+- 32. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
 - 33. es den Organen der Behörden verwehrt oder erschwert, die gemäß § 172 Abs. 1 dritter Satz und Abs. 2 erster Satz im Rahmen der Forstaufsicht vorgesehenen Aufgaben durchzuführen oder den gemäß Abs. 6 bezeichneten Vorkehrungen nicht nachkommt oder diesen zuwiderhandelt;
 - 34. entgegen dem Verbot des § 172 Abs. 7 den behördlichen Waldhammer nachahmt, unbefugt besitzt oder gebraucht;
 - 35. Überhappsverträge entgegen dem Verbot des § 177 Abs. 1 abschließt;
@@ -2196,9 +1935,9 @@ Vermehrungsgut entgegen der gemäß Z 15 näher bezeichneten Übergangsregelung 
 - 10. eine Berufsbezeichnung entgegen § 105 Abs. 2 führt;
 - 11. die gemäß § 115 Abs. 1 vorgeschriebenen Fristen nicht einhält;
 - 12. den im § 116 Abs. 1 und 5 enthaltenen Verpflichtungen nicht nachkommt;
-- 13. den im § 156 Abs. 3 letzter Satz und im § 158 Abs. 1 festgelegten Verpflichtungen nicht nachkommt;
-- 14. es als Vormerknehmer unterläßt, die gemäß § 163 Abs. 6 vorgeschriebene Einfuhr und Wiederausfuhr der Anstalt bekanntzugeben;
-- 15. als Verfügungsberechtigter der Verpflichtung gemäß § 165 Abs. 2 nicht nachkommt,
+- 13. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
+- 14. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
+- 15. (Anm.: aufgehoben durch BGBl. Nr. 419/1996)
 begeht eine Verwaltungsübertretung.
 Diese Übertretungen sind in den Fällen
   - 1. der lit. a mit einer Geldstrafe bis zu 100 000 S oder mit Arrest bis zu vier Wochen,
@@ -2400,13 +2139,13 @@ Personen, die am 31. Dezember 1975, unbeschadet ihrer Funktionsbezeichnung (wie 
 - 17. Für am 31. Dezember 1987 in Verwendung stehende Wildwintergatter gelten bis 30. Juni 1988 die Benützungsbeschränkungen des § 34 in der bisherigen Fassung.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12138427","since":"1995-08-11","amended_by":"BGBl. Nr. 532/1995"} -->
+<!-- {"label":"§ 185","id":"NOR12139787","since":"1996-08-21","amended_by":"BGBl. Nr. 419/1996"} -->
 
 **Vollziehung**
 § 185. (1) Mit der Vollziehung dieses Bundesgesetzes und der zu einzelnen Bestimmungen erlassenen Ausführungsgesetze der Länder ist, sofern die Abs. 2 bis 6 nicht anderes bestimmen, der Bundesminister für Land- und Forstwirtschaft betraut, und zwar im Einvernehmen mit dem
 - 1. Bundeskanzler hinsichtlich des § 46 Abs. 1;
 - 2. Bundesminister für wirtschaftliche Angelegenheiten hinsichtlich der §§ 3 Abs. 3 und 5, 46 Abs. 1 und 48;
-- 3. Bundesminister für Finanzen hinsichtlich der §§ 44 Abs. 4, 45 Abs. 2 lit. c und d, 117 Abs. 1 und 2, 124 Abs. 4, 129 Abs. 1 und 2, 132 Abs. 1, 138 Abs. 2, 145 Abs. 1, 147 Abs. 3, 163 Abs. 4 lit. b und Abs. 6, 165 Abs. 1 und 2, 166 Abs. 3 und 8 und 168 Abs. 2;
+- 3. Bundesminister für Finanzen hinsichtlich der §§ 44 Abs. 4, 117 Abs. 1 und 2, 124 Abs. 4, 129 Abs. 1 und 2, 132 Abs. 1, 138 Abs. 2, 145 Abs. 1 und 147 Abs. 3;
 - 4. Bundesminister für Inneres hinsichtlich des § 33 Abs. 6 und der §§ 83 Abs. 8 und 84 Abs. 2, soweit sich diese Bestimmungen auf die Organe des öffentlichen Sicherheitsdienstes beziehen;
 - 5. Bundesminister für Landesverteidigung hinsichtlich des § 17 Abs. 5;
 - 6. Bundesminister für Umwelt, Jugend und Familie hinsichtlich des § 48;
