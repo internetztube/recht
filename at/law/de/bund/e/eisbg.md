@@ -658,8 +658,57 @@ Für nicht-öffentliche Eisenbahnen geltende Bestimmungen
 § 53. (1) Für das Verhalten gegenüber der Eisenbahn und im Eisenbahnverkehr gelten die Bestimmungen der §§ 39 bis 44 und § 46 sinngemäß; § 38 gilt sinngemäß, wenn dem Eisenbahnunternehmen die Gemeinnützigkeit zuerkannt wird. Wurden mit Genehmigung der Behörde auf Anschlussbahnen sowie auf Materialbahnen mit beschränkt-öffentlichem Verkehr Eisenbahnaufsichtsorgane bestimmt, so sind für diese die Bestimmungen des § 45 gleichfalls sinngemäß anzuwenden. Bei Anschlussbahnen, die von einem öffentlichen Eisenbahnunternehmen betrieben werden, können Eisenbahnbedienstete dieses Eisenbahnunternehmens auf der Anschlussbahn zu Eisenbahnaufsichtsorganen bestimmt werden.
 (2) Für Anschlussbahnen und Materialbahnen mit beschränkt-öffentlichem Verkehr gelten die Bestimmungen der §§ 48 und 49 sinngemäß. Für die übrigen Materialbahnen gelten die Bestimmungen des § 49 mit der Maßgabe, dass die Kosten der Sicherungseinrichtungen, soweit nicht eine andere Vereinbarung besteht oder getroffen wird, vom Eisenbahnunternehmen allein zu tragen sind.
 
+## § 53a
+<!-- {"label":"§ 53a","id":"NOR40051637","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+5. Teil
+Verknüpfung von Schienenbahnen
+Anschluss und Mitbenützung
+§ 53a. (1) Ein Eisenbahnunternehmen hat für die Verknüpfung seiner Eisenbahn mit einer anderen den Anschluss oder die Mitbenützung seiner Schieneninfrastruktur sowie seiner für den Betrieb notwendigen Anlagen durch andere Eisenbahnunternehmen gegen angemessenen Kostenersatz und branchenübliches Entgelt diskriminierungsfrei einzuräumen.
+(2) Ein Eisenbahninfrastrukturunternehmen hat außerdem Unternehmen, die Fahrbetriebsmittel erzeugen, die Mitbenützung der Schieneninfrastruktur für eine behördlich genehmigte Erprobung von Fahrbetriebsmitteln gegen Kostenersatz einzuräumen; diese Unternehmen haben hiebei die Pflichten auf Grund des § 19 sinngemäß einzuhalten.
+(3) Die Einräumung des Anschlusses oder der Mitbenützung hat in Form eines schriftlichen Vertrages zu erfolgen, der sämtliche mit dem Anschluss oder der Mitbenützung zusammenhängende Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten hat.
+
+## § 53b
+<!-- {"label":"§ 53b","id":"NOR40051638","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**Behandlung von Anschluss- und Mitbenützungsbegehren**
+§ 53b. Jedes Eisenbahnunternehmen hat ein schriftliches Begehren von Anschluss- und Mitbenützungsberechtigten auf Anschluss oder Mitbenützung zu prüfen und Verhandlungen zu führen. Die Entscheidung über das Begehren hat entweder in der im § 53a Abs. 3 vorgesehenen Form oder durch schriftlich begründete Ablehnung des Begehrens zu erfolgen.
+
+## § 53c
+<!-- {"label":"§ 53c","id":"NOR40051639","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Beschwerde an die Schienen-Control Kommission
+§ 53c. (1) Wird das Begehren von Anschluss- und Mitbenützungsberechtigten auf Abschluss eines schriftlichen Vertrages über den Anschluss oder die Mitbenützung abgelehnt oder kommt eine Einigung zwischen dem Eisenbahnunternehmen und dem Anschluss- und Mitbenützungsberechtigten längstens binnen drei Monaten ab Einlangen des Begehrens beim Eisenbahnunternehmen nicht zustande, kann der Anschluss- oder Mitbenützungsberechtigte Beschwerde an die Schienen-Control Kommission erheben. Die Beschwerde hat schriftlich zu erfolgen und einen Antrag auf Anschluss oder Mitbenützung samt Bezeichnung des wesentlichen Inhaltes des angestrebten Vertrages zu enthalten.
+(2) Das Eisenbahnunternehmen, an das das Begehren gestellt wurde, hat der Schienen-Control Kommission die für die Entscheidung über die Beschwerde erforderlichen Unterlagen binnen einer Woche nach Anforderung durch die Schienen-Control Kommission vorzulegen.
+(3) Die Schienen-Control Kommission darf die in den Unterlagen gemäß Abs. 2 enthaltenen Angaben nur für die Entscheidung über die Beschwerde verwenden.
+(4) Die Schienen-Control Kommission hat nach Anhörung des Eisenbahnunternehmens und der Anschluss- oder Mitbenützungsberechtigten nach Einlangen der Beschwerde mit Bescheid zu entscheiden.
+(5) Der Beschwerde, mit der Anschluss oder Mitbenützung begehrt wird, ist bei Vorliegen der gesetzlichen Voraussetzungen für den begehrten Anschluss oder die begehrte Mitbenützung stattzugeben; in diesem Fall hat der vom Eisenbahnunternehmen begehrte Anschluss oder die begehrte Mitbenützung oder die vom Fahrbetriebsmittel erzeugenden Unternehmen begehrte Mitbenützung durch den die Beschwerde erledigenden Bescheid zu erfolgen, der den Abschluss eines schriftlichen Vertrages über den Anschluss oder die Mitbenützung ersetzt; der Bescheid hat sämtliche Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten.
+(6) Ein gemäß Abs. 5 erlassener Bescheid steht einem zeitlich späteren Abschluss eines schriftlichen Vertrages über den Anschluss oder die Mitbenützung zwischen dem beschwerdeführenden Anschluss- oder Mitbenützungsberechtigten und dem Eisenbahnunternehmen nicht entgegen.
+
+## § 53d
+<!-- {"label":"§ 53d","id":"NOR40051640","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**Vorlage von Verträgen**
+§ 53d. Das Eisenbahnunternehmen ist verpflichtet, abgeschlossene Verträge über den Anschluss oder die Mitbenützung innerhalb eines Monats nach Vertragsabschluss zur Gänze der Schienen-Control GmbH vorzulegen.
+
+## § 53e
+<!-- {"label":"§ 53e","id":"NOR40051641","since":"2004-06-01"} -->
+
+**Zwangsmaßnahmen**
+§ 53e. (1) Verhindert ein Eisenbahnunternehmen trotz Vorliegens eines gültigen Vertrages oder trotz eines rechtskräftigen Bescheides gemäß § 53c Abs. 5 unabhängig von der Einleitung eines Strafverfahrens faktisch den Anschluss oder die Mitbenützung, hat die Schienen-Control GmbH das Eisenbahnunternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, drei Tage nicht überschreitenden Frist aufzufordern.
+(2) Kommt das Eisenbahnunternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so darf die Schienen-Control GmbH mit Bescheid die zur Ermöglichung des Anschlusses oder der Mitbenützung erforderlichen Maßnahmen verfügen.
+
+## § 53f
+<!-- {"label":"§ 53f","id":"NOR40051642","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**Wettbewerbsaufsicht**
+§ 53f. (1) Die Schienen-Control Kommission hat von Amts wegen
+- 1. einem Eisenbahnunternehmen hinsichtlich des Anschlusses oder der Mitbenützung einschließlich sämtlicher damit verbundener Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten wie etwa angemessener Kostenersatz und branchenübliches Entgelt ein nichtdiskriminierendes Verhalten aufzuerlegen oder das diskriminierende Verhalten zu untersagen oder
+- 2. diskriminierende Verträge ganz oder teilweise für unwirksam zu erklären.
+(2) Die Zuständigkeiten des Kartellgerichtes bleiben unberührt.
+
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40051643","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 54","id":"NOR40051644","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 Abschnitt IVa
 Regulierung des Schienenverkehrsmarktes
@@ -674,114 +723,235 @@ Zweck
 zu gewährleisten.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40051645","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 55","id":"NOR40051646","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 Anschluss und Mitbenützung
 § 55. (1) Das Eisenbahnunternehmen hat für die Verknüpfung seiner Eisenbahn mit einer anderen den Anschluss oder die Mitbenützung seiner Schieneninfrastruktur sowie seiner für den Betrieb notwendigen Anlagen durch andere Eisenbahnunternehmen gegen angemessenen Kostenersatz und branchenübliches Entgelt diskriminierungsfrei zu gestatten.
 (2) Ein Eisenbahninfrastrukturunternehmen hat außerdem Unternehmen, die Fahrbetriebsmittel erzeugen, die Mitbenützung der Schieneninfrastruktur für eine behördlich genehmigte Erprobung von Fahrbetriebsmitteln gegen Kostenersatz zu gestatten; diese Unternehmen haben hiebei die Pflichten auf Grund des § 19 sinngemäß einzuhalten.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12159933","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 56","id":"NOR40051647","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
+2. Hauptstück
+Zugang zur Schieneninfrastruktur der Haupt- und Nebenbahnen
+1. Abschnitt
+Allgemeines
 Zugang zur Schieneninfrastruktur
-§ 56. Eisenbahninfrastrukturunternehmen haben Zugangsberechtigten (§ 57) den Zugang zur Schieneninfrastruktur der Haupt- oder Nebenbahnen gegen Benützungsentgelt diskriminierungsfrei zu gestatten.
+§ 56. Die Zuweisungsstelle hat Zugangsberechtigten (§ 57) den Zugang zur Schieneninfrastruktur der Haupt- und der Nebenbahnen, die mit anderen Haupt- oder Nebenbahnen vernetzt sind, durch Zuweisung von Zugtrassen diskriminierungsfrei einzuräumen, wobei Zugangsberechtigte außerdem eine Sicherheitsbescheinigung (§ 61) vorzulegen haben.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12159934","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 57","id":"NOR40051648","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 Zugangsberechtigte
-§ 57. Der Zugang zur Schieneninfrastruktur nach § 56 ist zu gestatten:
-- 1. Eisenbahnverkehrsunternehmen mit Sitz in Österreich, die zur Erbringung von Eisenbahnverkehrsleistungen auf Haupt- bzw. Nebenbahnen berechtigt sind;
-- 2. internationalen Gruppierungen
-  - a) wenn eines der ihnen angeschlossenen Eisenbahnunternehmen seinen Sitz in Österreich hat, für grenzüberschreitende Verkehrsleistungen von oder nach Österreich oder
-  - b) für grenzüberschreitende Verkehrsleistungen im Transit zwischen den Mitgliedstaaten, in denen die der Gruppierung angeschlossenen Eisenbahnunternehmen ihren Sitz haben;
-- 3. Eisenbahnverkehrsunternehmen, deren Tätigkeit nicht auf den Regionalverkehr beschränkt ist, mit Sitz in einem Mitgliedstaat der Europäischen Union oder einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, für Verkehrsleistungen im grenzüberschreitenden kombinierten Güterverkehr;
-- 4. Eisenbahnverkehrsunternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, für sonstige grenzüberschreitende Verkehrsleistungen im Güterverkehr, soweit die Gegenseitigkeit gewährleistet ist und in dem Ausmaß, in dem jeweils der Zugang für Eisenbahnverkehrsunternehmen mit Sitz in Österreich zu Anlagen in dem anderen Staat gestattet wird;
+§ 57. Zugangsberechtigte sind:
+- 1. Eisenbahnverkehrsunternehmen mit Sitz in Österreich;
+- 2. internationale Gruppierungen
+  - a) wenn eines der ihnen angeschlossenen Eisenbahnverkehrsunternehmen seinen Sitz in Österreich hat, für grenzüberschreitende Eisenbahnverkehrsleistungen von oder nach Österreich oder
+  - b) für grenzüberschreitende Verkehrsleistungen im Transit zwischen folgenden Staaten, in denen die der Gruppierung angeschlossenen Eisenbahnverkehrsunternehmen ihren Sitz haben:
+    - aa) Mitgliedstaaten der Europäischen Union;
+    - bb) Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum;
+    - cc) die Schweizerische Eidgenossenschaft;
+- 3. Eisenbahnverkehrsunternehmen, deren Tätigkeit nicht ausschließlich auf den Stadt-, Vorort- oder Regionalverkehr beschränkt ist, mit Sitz in einem Mitgliedstaat der Europäischen Union, in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft, für Eisenbahnverkehrsleistungen im grenzüberschreitenden kombinierten Güterverkehr;
+- 4. Eisenbahnverkehrsunternehmen, deren Tätigkeit nicht ausschließlich auf den Stadt-, Vorort- oder Regionalverkehr beschränkt ist, mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft für sonstige grenzüberschreitende Eisenbahnverkehrsleistungen im Güterverkehr;
 - 5. Eisenbahnunternehmen mit Sitz in anderen Staaten, soweit für den Zugang staatsvertragliche Regelungen bestehen;
 - 6. Eisenbahnunternehmen mit Sitz in anderen Staaten, wenn der Zugang im öffentlichen Verkehrsinteresse gelegen ist und wenn die Gegenseitigkeit gewährleistet ist, wobei Durchführungsbestimmungen in zwischenstaatlichen Vereinbarungen zu treffen sind.
 
-## § 58
-<!-- {"label":"§ 58","id":"NOR12159935","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR40051649","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
-Leistungen und Anlagen, die für den Zugang zur
-Schieneninfrastruktur notwendig sind
-§ 58. (1) Zwecks Zuganges zur Schieneninfrastruktur der Haupt- und Nebenbahnen haben die Eisenbahnunternehmen nach Maßgabe verfügbarer Kapazitäten und der Zumutbarkeit den Zugangsberechtigten auch jene sonstigen Leistungen und Anlagen (über die Schieneninfrastruktur hinaus) diskriminierungsfrei gegen angemessenen Kostenersatz und branchenübliches Entgelt insoweit zur Verfügung zu stellen, als dies für die Ausübung der Zugangsrechte durch die Zugangsberechtigten in einer dem technischen Stand des Eisenbahnwesens entsprechenden Art und Weise und zu wettbewerbsfähigen wirtschaftlichen Bedingungen notwendig ist. Dazu zählen insbesondere
-- 1. die Mitbenützung ihrer Ausbildungseinrichtungen für Personal, das für die Sicherheit des Eisenbahnbetriebes und Eisenbahnverkehrs verantwortlich ist und dessen Ausbildung für die Ausübung des Zugangsrechtes erforderlich ist,
-- 2. im Güterverkehr die Mitbenützung der für den allgemeinen Verkehr bestimmten Umschlaganlagen für den kombinierten Verkehr (Terminals),
-- 3. die Zurverfügungstellung der Traktionsenergie,
-- 4. die Zurverfügungstellung jener Leistungen der Kommunikations- und Informationssysteme, ohne die die Ausübung der Zugangsrechte durch Zugangsberechtigte aus rechtlichen, faktischen und wirtschaftlichen Gründen unmöglich ist, wobei Geschäfts- und Betriebsgeheimnisse des Eisenbahnunternehmens gewahrt bleiben müssen.
-(2) Abs. 1 gilt zugunsten von Zugangsberechtigten mit Sitz in einem anderen Staat nur, soweit die Gegenseitigkeit gewährleistet ist und in dem Ausmaß, in dem jeweils diese Leistungen und Anlagen für Eisenbahnunternehmen mit Sitz in Österreich in dem anderen Staat zur Verfügung gestellt werden.
+**Anforderungen an Zugangsberechtigte**
+§ 57a. (1) Eisenbahninfrastrukturunternehmen können mit Rücksicht auf legitime Erwartungen hinsichtlich ihrer künftigen Erlöse und der Fahrwegnutzung Anforderungen an Zugangsberechtigte festlegen, die angemessen, transparent und diskriminierungsfrei sein müssen, die in den Schienennetz-Nutzungsbedingungen zu veröffentlichen und der Europäischen Kommission mitzuteilen sind.
+(2) Die Anforderungen gemäß Abs. 1 dürfen eine Finanzgarantie nur in angemessener Höhe im Verhältnis zum geplanten Umfang der Tätigkeit des Zugangsberechtigten sowie einen Nachweis der Fähigkeit zur Abgabe entsprechender Begehren auf Zuweisung von Zugtrassen vorsehen.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR40051650","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Sonstige Leistungen
+§ 58. (1) Das Eisenbahninfrastrukturunternehmen hat unter Ausschluss jeglicher Diskriminierung Zugangsberechtigten zwecks Zuganges zur Schieneninfrastruktur über diesen Zugang hinaus folgende Leistungen als Mindestzugangspaket zur Verfügung zu stellen:
+- 1. die Nutzung von Weichen und Abzweigungen;
+- 2. die Zugsteuerung einschließlich der Signalisierung, Regelung, Abfertigung und der Übermittlung und Bereitstellung von Informationen über Zugbewegungen;
+- 3. jene Leistungen der Kommunikations- und Informationssysteme, ohne die die Ausübung der Zugangsrechte durch Zugangsberechtigte aus rechtlichen, faktischen und wirtschaftlichen Gründen unmöglich ist.
+(2) Falls vertretbare Alternativen unter Marktbedingungen nicht vorhanden sind, haben Eisenbahninfrastrukturunternehmen und Eisenbahnverkehrsunternehmen, letztere nach Maßgabe verfügbarer Kapazitäten und der Zumutbarkeit, unter Ausschluss jeglicher Diskriminierung den Zugangsberechtigten zwecks Zuganges zur Schieneninfrastruktur über diesen Zugang hinaus ihre folgenden Serviceleistungen zur Verfügung zu stellen:
+- 1. die Mitbenützung ihrer Ausbildungseinrichtungen für Personal, das für die Sicherheit des Eisenbahnbetriebes und des Eisenbahnverkehrs verantwortlich ist und dessen Ausbildung für die Ausübung des Zugangsrechtes erforderlich ist;
+- 2. die Mitbenützung von Personenbahnhöfen einschließlich zugehöriger Gebäude und Einrichtungen, von Güterterminals, von Häfen, von Verschubbahnhöfen, von Zugbildungseinrichtungen, von Abstellgleisen, von Wartungseinrichtungen und anderen technischen Einrichtungen;
+- 3. die Nutzung von Versorgungseinrichtungen für Traktionsstrom und von Einrichtungen für die Brennstoffaufnahme.
+(3) Bietet ein Eisenbahninfrastrukturunternehmen nachstehende Zusatzleistungen an, so hat es diese Zusatzleistungen sämtlichen Zugangsberechtigten, die dies begehren, zwecks Zuganges zur Schieneninfrastruktur unter Ausschluss jeglicher Diskriminierung zur Verfügung zu stellen:
+- 1. das Vorheizen von Personenzügen;
+- 2. die Bereitstellung von Traktionsstrom und von Brennstoffen;
+- 3. die Durchführung von Verschubbetrieb sowie aller weiteren Leistungen, die in Personenbahnhöfen, Güterterminals, Verschubbahnhöfen, Zugbildungseinrichtungen, Abstelleinrichtungen und Wartungseinrichtungen erbracht werden;
+- 4. der Abschluss kundenspezifischer Verträge über die Überwachung von Gefahrguttransporten und über die Unterstützung beim Betrieb ungewöhnlicher Züge.
+(4) Folgende Nebenleistungen kann das Eisenbahninfrastrukturunternehmen Zugangsberechtigten zwecks Zuganges zur Schieneninfrastruktur zur Verfügung stellen, ist hiezu aber nicht verpflichtet:
+- 1. einen über Abs. 1 Z 3 hinausgehenden Zugang zum Telekommunikationsnetz;
+- 2. Bereitstellung zusätzlicher Informationen;
+- 3. die technische Inspektion rollenden Materials.
+(5) Ein Eisenbahninfrastrukturunternehmen hat Zugangsberechtigten für den Zugang zur Schieneninfrastruktur die benötigten sonstigen Leistungen und ein Eisenbahnverkehrsunternehmen Zugangsberechtigten für den Zugang zur Schieneninfrastruktur die benötigten Serviceleistungen transparent, angemessen, wirtschaftlich realistisch und ausreichend entbündelt anzubieten, sodass Zugangsberechtigte nicht für Leistungen zu zahlen brauchen, die sie für die Ausübung des Zugangsrechtes nicht benötigen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12159936","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 59","id":"NOR40051651","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
-Allgemeine Geschäftsbedingungen
-§ 59.(1) Für den Zugang zur Schieneninfrastruktur der Haupt- und Nebenbahnen durch Zugangsberechtigte (§ 57) und für die Zurverfügungstellung der sonstigen Leistungen und Anlagen (§ 58) haben die betreffenden Eisenbahnunternehmen allgemeine Geschäftsbedingungen zu erstellen, in denen sie die Bedingungen festlegen, unter denen sie diesen Zugang gestatten und unter denen sie diese sonstigen Leistungen und Anlagen zur Verfügung stellen. Diese allgemeinen Geschäftsbedingungen haben alle wesentlichen administrativen, technischen und finanziellen Modalitäten zu enthalten.
-(2) Die allgemeinen Geschäftsbedingungen sowie deren Änderungen bedürfen der Genehmigung durch die Schienen-Control Kommission; diese ist zu erteilen, wenn die allgemeinen Geschäftsbedingungen oder deren Änderungen den Bestimmungen dieses Abschnittes nicht entgegen stehen.
-(3) Die betreffenden Eisenbahnunternehmen haben die allgemeinen Geschäftsbedingungen sowie deren Änderungen unentgeltlich im Internet bereitzustellen und der Schienen-Control GmbH mitzuteilen.
+**Schienennetz-Nutzungsbedingungen**
+§ 59. (1) Für den Zugang zur Schieneninfrastruktur durch Zugangsberechtigte und für die Zurverfügungstellung sonstiger Leistungen haben Eisenbahninfrastrukturunternehmen Schienennetz-Nutzungsbedingungen zu erstellen, in denen sie die Bedingungen festlegen, unter denen sie diesen Zugang einräumen und unter denen sie diese sonstigen Leistungen zur Verfügung stellen. Die Schienennetz-Nutzungsbedingungen sind auf dem neuesten Stand zu halten, gegenüber jedem Zugangsberechtigten in gleicher Weise anzuwenden und haben die wesentlichen administrativen, technischen und finanziellen Modalitäten, insbesondere folgendes zu enthalten:
+- 1. einen Abschnitt, der die Art der Schieneninfrastruktur, die den Zugangsberechtigten zur Verfügung steht, und Zugangsbedingungen angibt, insbesondere
+  - a) die technische Beschreibung und betrieblichen Bedingungen für den Zugang zu den einzelnen Strecken, Streckenteilen oder sonstigen Abschnitten der Schieneninfrastruktur;
+  - b) die nicht schon in Rechtsvorschriften vorgegebenen, in betrieblichen Vorschriften des Eisenbahninfrastrukturunternehmens enthaltenen Anforderungen, deren Einhaltung für die und bei der Ausübung des Zugangs vorgeschrieben werden soll;
+- 2. einen Abschnitt, der die Entgeltsätze und die Tarife darlegt und insbesondere beinhaltet
+  - a) hinreichende Einzelheiten der Benützungsentgeltregelung;
+  - b) ausreichende Informationen zu den Entgelten für die zur Verfügung zu stellenden sonstigen Leistungen, die nur von einem einzigen Anbieter erbracht werden;
+  - c) ob und welche Verfahren, Regeln und gegebenenfalls Tabellen zur Durchführung des § 67 Abs. 2 bis 4 sowie des § 69 Abs. 3 angewandt werden;
+  - d) jeweilige Angaben zu beschlossenen oder vorgesehenen Entgeltänderungen;
+- 3. einen Abschnitt über die Grundsätze und die Kriterien der Zuweisung von Zugtrassen; es sind Angaben zu den allgemeinen Kapazitätsmerkmalen der Schieneninfrastruktur, die den Zugangsberechtigten zur Verfügung steht, sowie zu etwaigen Nutzungseinschränkungen, einschließlich des zu erwartenden Kapazitätsbedarfes für Instandhaltungszwecke zu machen; ferner sind die Abwicklung und die Fristen des Verfahrens der Zuweisung von Zugtrassen anzugeben; des Weiteren sind spezifische Kriterien anzugeben, die für dieses Verfahren von Belang sind, insbesondere
+  - a) die Verfahren für die Stellung von Begehren auf Zuweisung von Zugtrassen durch die Zugangsberechtigten bei der Zuweisungsstelle;
+  - b) Anforderungen an Zugangsberechtigte;
+  - c) Zeitplan für die Stellung von Begehren auf Zuweisung von Zugtrassen bei der Zuweisungsstelle und des Zuweisungsverfahrens;
+  - d) Grundsätze des Koordinierungsverfahrens;
+  - e) im Fall einer Überlastung der Schieneninfrastruktur durchzuführende Verfahren und anzuwendende Kriterien;
+  - f) Einzelheiten zur Nutzungsbeschränkung von Schieneninfrastruktur und
+  - g) sonstige Bedingungen, durch die dem Grad der bisherigen Inanspruchnahme von Schieneninfrastruktur bei der Festlegung von Rangfolgen im Zuweisungsverfahren Rechnung getragen wird.
+Zusätzlich ist im Einzelnen anzugeben, welche Maßnahmen getroffen wurden, um eine angemessene Behandlung der Eisenbahnverkehrsleistungen im Güterverkehr, der grenzüberschreitenden Eisenbahnverkehrsleistungen und der Begehren auf Zuweisung von Zugtrassen, die außerhalb des Netzfahrplanerstellungsverfahrens gestellt werden, sicherzustellen.
+(2) Die Eisenbahninfrastrukturunternehmen haben die Schienennetz-Nutzungsbedingungen sowie deren Änderungen mindestens vier Monate vor Ablauf der Frist (§ 65 Abs. 3) für die Einbringung von Begehren auf Zuweisung von Zugtrassen unentgeltlich im Internet bereitzustellen und der Schienen-Control GmbH innerhalb eines Monats ab Erstellung oder Änderung derselben vorzulegen.
+
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR40051652","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**Allgemeine Geschäftsbedingungen**
+§ 59a. (1) Für die Zurverfügungstellung von Serviceleistungen haben Eisenbahnverkehrsunternehmen allgemeine Geschäftsbedingungen zu erstellen, in denen sie die Bedingungen festlegen, unter denen sie diese Serviceleistungen zur Verfügung stellen. Diese allgemeinen Geschäftsbedingungen haben alle wesentlichen administrativen, technischen und finanziellen Modalitäten zu enthalten.
+(2) Die Eisenbahnverkehrsunternehmen haben die allgemeinen Geschäftsbedingungen sowie deren Änderungen unentgeltlich im Internet bereitzustellen und der Schienen-Control GmbH innerhalb eines Monats ab Erstellung oder Änderung derselben vorzulegen.
+
+## § 59b
+<!-- {"label":"§ 59b","id":"NOR40051653","since":"2004-06-01"} -->
+
+**Reservierungskosten**
+§ 59b. Zugangsberechtigte, die im Zuge des Netzfahrplanerstellungsverfahrens die Zuweisung von Zugtrassen begehren, haben für jene Zugtrassen, die sie begehrt haben, aber für deren Inanspruchnahme auf Grund von Umständen, die nur sie selbst zu vertreten haben, keine Zuweisung zustande gekommen ist, an das Eisenbahninfrastrukturunternehmen Kosten in angemessener Höhe für die Reservierung dieser begehrten Zugtrassen zu ersetzen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12159937","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 60","id":"NOR40051654","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
-Voraussetzungen für die Ausübung von Zugangsrechten
-§ 60. Für die Ausübung von Zugangsrechten durch Zugangsberechtigte sind erforderlich:
-- 1. der Nachweis einer aufrechten Berechtigung als Eisenbahnverkehrsunternehmen (§ 14 Abs. 5 oder 6) für die betreffenden Verkehrsleistungen;
-- 2. die Sicherheitsbescheinigung (§ 61);
-- 3. der Nachweis der aufrechten Deckung der Haftpflicht durch Versicherung oder gleichwertige Vorkehrungen;
-- 4. die Zuweisung von Fahrwegkapazität durch Zuteilung von Zugtrassen an Zugangsberechtigte (§ 57).
+**Entziehung von Zugtrassen**
+§ 60. Die Zuweisungsstelle ist berechtigt, durch einseitige, schriftliche und empfangsbedürftige Erklärung solche zugewiesenen Zugtrassen zu entziehen, auf denen der Zugangsberechtigte innerhalb der letzten drei Monate sein Zugangsrecht auf Grund von Umständen, die der Zugangsberechtigte zu vertreten hat, nicht ausgeübt hat.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40051655","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 61","id":"NOR40051656","since":"2004-06-01"} -->
 
 Sicherheitsbescheinigung
-§ 61. (1) Das Eisenbahninfrastrukturunternehmen hat auf Begehren eines Zugangsberechtigten (§ 57) eine Sicherheitsbescheinigung auszustellen, in der die Sicherheitsanforderungen an die Zugangsberechtigten zur Gewährleistung eines gefahrlosen Verkehrsdienstes auf den vom Zugang betroffenen Strecken festgelegt sind. Die Sicherheitsbescheinigung ist vom Eisenbahninfrastrukturunternehmen auszustellen, wenn die für die von dem Begehren betroffenen Verkehrsdienste und Strecken maßgeblichen Bestimmungen über die Sicherheit und Ordnung des Eisenbahnverkehrs sowie die Sicherheit des Eisenbahnbetriebes insbesondere bezüglich Organisation, Fahrbetriebsmittel und des Personals zur Gewährleistung der Sicherheit nachgewiesen wurde. Dabei muss insbesondere der Nachweis erbracht werden, dass das Fahr- und Begleitpersonal der betroffenen Züge die erforderliche Ausbildung besitzt, um die für die Strecken maßgeblichen Verkehrsregeln einzuhalten und die im Interesse des Eisenbahnbetriebes auferlegten Sicherheitsvorschriften zu beachten. Weiters ist nachzuweisen, dass die zum Einsatz vorgesehenen Fahrbetriebsmittel hinsichtlich der für die betroffenen Strecken geltenden technischen und betrieblichen Vorschriften geprüft und geeignet sind; wenn es zur Überprüfung dessen notwendig ist, kann das Eisenbahninfrastrukturunternehmen die Durchführung einer Probefahrt auf Kosten des Zugangsberechtigten verlangen.
-(2) Auf Antrag des Zugangsberechtigten (§ 57) oder des Eisenbahninfrastrukturunternehmens hat die Schienen-Control GmbH eine angemessene Frist für die Ausstellung einer Sicherheitsbescheinigung festzusetzen. Stellt das Eisenbahninfrastrukturunternehmen eine Sicherheitsbescheinigung nicht antragsgemäß oder nicht in der von der Schienen-Control GmbH gesetzten Frist aus, hat über Antrag die Schienen-Control GmbH festzustellen, ob alle Voraussetzungen für die Ausstellung einer Sicherheitsbescheinigung vorliegen. Hat die Schienen-Control GmbH festgestellt, dass alle Voraussetzungen für die Ausstellung einer Sicherheitsbescheinigung vorliegen, hat das Eisenbahninfrastrukturunternehmen die Sicherheitsbescheinigung binnen 14 Tagen auszustellen.
-(3) Das Eisenbahninfrastrukturunternehmen ist verpflichtet, Standardsicherheitsbescheinigungen für alle seine Strecken auszustellen, in denen die Sicherheitsanforderungen zur Gewährleistung eines gefahrlosen Verkehrsdienstes auf diesen Strecken festgelegt sind.
-(4) Das Eisenbahninfrastrukturunternehmen hat die Standardsicherheitsbescheinigungen sowie deren Änderungen der Schienen-Control GmbH mitzuteilen.
+§ 61. (1) Das Eisenbahninfrastrukturunternehmen hat auf Begehren eines Zugangsberechtigten eine Sicherheitsbescheinigung auszustellen, in der die Sicherheitsanforderungen an die Zugangsberechtigten zur Gewährleistung eines gefahrlosen Verkehrsdienstes auf den vom Zugang betroffenen Strecken festgelegt sind. Die Sicherheitsbescheinigung ist vom Eisenbahninfrastrukturunternehmen auszustellen, wenn die für die von dem Begehren betroffenen Verkehrsdienste und Strecken maßgeblichen Bestimmungen über die Sicherheit und Ordnung des Eisenbahnverkehrs sowie die Sicherheit des Eisenbahnbetriebes insbesondere bezüglich Organisation, Fahrbetriebsmittel und des Personals zur Gewährleistung der Sicherheit nachgewiesen wurden. Dabei muss insbesondere der Nachweis erbracht werden, dass das Fahr- und Begleitpersonal der betroffenen Züge die erforderliche Ausbildung besitzt, um die für die Strecken maßgeblichen Verkehrsregeln einzuhalten und die im Interesse des Eisenbahnbetriebes auferlegten Sicherheitsvorschriften zu beachten. Weiters ist nachzuweisen, dass die zum Einsatz vorgesehenen Fahrbetriebsmittel hinsichtlich der für die betroffenen Strecken geltenden technischen und betrieblichen Vorschriften geprüft und geeignet sind; wenn es zur Überprüfung dessen notwendig ist, kann das Eisenbahninfrastrukturunternehmen die Durchführung einer Probefahrt auf Kosten des Zugangsberechtigten verlangen.
+(2) Auf Antrag des Zugangsberechtigten hat die Schienen-Control GmbH eine angemessene Frist für die Ausstellung einer Sicherheitsbescheinigung festzusetzen. Stellt das Eisenbahninfrastrukturunternehmen eine Sicherheitsbescheinigung nicht antragsgemäß oder nicht in der von der Schienen-Control GmbH gesetzten Frist aus, hat über Antrag die Schienen-Control GmbH festzustellen, ob alle Voraussetzungen für die Ausstellung einer Sicherheitsbescheinigung vorliegen. Hat die Schienen-Control GmbH festgestellt, dass alle Voraussetzungen für die Ausstellung einer Sicherheitsbescheinigung vorliegen, hat das Eisenbahninfrastrukturunternehmen die Sicherheitsbescheinigung binnen 14 Tagen auszustellen.
+(3) Die Eisenbahninfrastrukturunternehmen haben der Schienen-Control GmbH ausgestellte Sicherheitsbescheinigungen innerhalb eines Monats ab Ausstellung vorzulegen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12159939","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 62","id":"NOR40051657","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 Zuweisungsstelle
-§ 62. Die Wahrnehmung der Aufgaben der Zuweisungsstelle, welche die Zuweisung von Fahrwegkapazität vornimmt, obliegt dem Eisenbahninfrastrukturunternehmen für seine Schieneninfrastruktur. Das Eisenbahninfrastrukturunternehmen kann aber auch eine Vereinbarung mit einer anderen Zuweisungsstelle treffen, welche die Aufgaben in seinem Namen wahrnimmt; dies bedarf der Zustimmung der Behörde, die zu erteilen ist, wenn dadurch der Zugang zur Schieneninfrastruktur der Haupt- und Nebenbahnen für Zugangsberechtigte nicht erheblich erschwert wird.
+§ 62. (1) Zuweisungsstelle ist das Eisenbahninfrastrukturunternehmen.
+(2) Ein Eisenbahninfrastrukturunternehmen, das rechtlich, organisatorisch und in seinen Entscheidungen von Eisenbahnverkehrsunternehmen unabhängig ist, kann die mit der Funktion als Zuweisungsstelle verbundenen Aufgaben ganz oder teilweise aber auch an die im Schieneninfrastrukturfinanzierungsgesetz vorgesehene Gesellschaft oder an ein anderes geeignetes Unternehmen bzw. an eine andere geeignete Stelle mit schriftlichem Vertrag übertragen.
+(3) Die Wahrnehmung der mit der Funktion einer Zuweisungsstelle verbundenen Aufgaben durch ein Eisenbahninfrastrukturunternehmen, das rechtlich, organisatorisch und in seinen Entscheidungen von Eisenbahnverkehrsunternehmen nicht unabhängig ist, ist jedoch unzulässig. Ein solches Eisenbahninfrastrukturunternehmen hat sämtliche mit der Funktion einer Zuweisungsstelle verbundenen Aufgaben entweder an die im Schieneninfrastrukturfinanzierungsgesetz vorgesehene Gesellschaft oder an ein anderes geeignetes Unternehmen bzw. eine andere geeignete Stelle, an die beiden Letztgenannten aber nur dann, wenn diese rechtlich, organisatorisch und in ihren Entscheidungen von Eisenbahnverkehrsunternehmen unabhängig sind, mit schriftlichem Vertrag zu übertragen, die sodann diese Aufgaben als Zuweisungsstelle an Stelle des Eisenbahninfrastrukturunternehmens eigenverantwortlich wahrzunehmen haben; der Vertrag darf keine Regelung enthalten, die eine gesetzeskonforme Ausübung der mit der Funktion einer Zuweisungsstelle verbundenen Aufgaben beeinträchtigen oder unmöglich machen würde.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12159940","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 63","id":"NOR40051658","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
-Trennung von Unternehmensbereichen
-§ 63. (1) Integrierte Eisenbahnunternehmen haben im Rechnungswesen die Funktion Eisenbahninfrastrukturunternehmen als Fahrwegbetreiber einschließlich der Zuweisungsstelle getrennt von anderen Unternehmensbereichen auszuweisen; ein Transfer von Mitteln vom Bereich Schieneninfrastruktur zu anderen Unternehmensbereichen ist unzulässig.
-(2) Integrierte Eisenbahnunternehmen, deren Tätigkeit nicht ausschließlich auf Stadt-, Vororte- oder Regionalverkehr beschränkt ist, haben überdies die Funktion Eisenbahninfrastrukturunternehmen als Fahrwegbetreiber einschließlich der Zuweisungsstelle getrennt von anderen Unternehmensbereichen zu organisieren.
+**2. Abschnitt**
+**Zuweisung von Zugtrassen**
+**Zuweisungsgrundsätze**
+§ 63. (1) Die Zuweisungsstelle hat die Zuweisung von Zugtrassen an Zugangsberechtigte nach den Grundsätzen der Gleichbehandlung und einer effizienten Nutzung der Schieneninfrastruktur vorzunehmen.
+(2) Ein Zugangsberechtigter darf ihm zugewiesene Zugtrassen nicht an andere Zugangsberechtigte übertragen oder eine andere Art von Eisenbahnverkehrsleistung als die erbringen, für die ihm von der Zuweisungsstelle eine Zugtrasse zugewiesen worden ist.
+(3) Die Dauer der Zuweisung einer Zugtrasse an einen Zugangsberechtigten ist mit einer Netzfahrplanperiode begrenzt. Die Zuweisungsstelle und ein Zugangsberechtigter können jedoch eine Rahmenregelung über die Zuweisung von Fahrwegkapazität auf der betreffenden Schieneninfrastruktur vereinbaren, die eine Laufzeit von mehr als einer Netzfahrplanperiode hat.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12159941","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 64","id":"NOR40051659","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
-Behandlung von Fahrwegskapazitätszuweisungsbegehren
-§ 64. Begehren auf Zuweisung von Fahrwegkapazität sind nach den Grundsätzen der Gleichbehandlung und einer effizienten Nutzung der Schieneninfrastruktur zu erledigen; dabei sind gemeinwirtschaftliche Verkehrsdienste nach Artikel 4 der Richtlinie 95/19/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn und die Berechnung von Wegeentgelten (ABl. Nr. L 143 vom 27. 6. 1995, S 75) vorrangig zu berücksichtigen und ist auf sonstige im öffentlichen Interesse gebotene Systemverkehre angemessen Bedacht zu nehmen.
+**Rahmenregelung**
+§64. (1) Die Zuweisungsstelle kann mit einem Zugangsberechtigten eine Regelung treffen, die die Zuweisung von Fahrwegkapazität für einen längeren Zeitraum als eine Netzfahrplanperiode vorsieht. Es kann die zeitliche Bandbreite festlegt werden, innerhalb der Zugtrassen anzubieten sind, wenn die beantragte Zugtrasse nicht verfügbar ist. Die Zuweisung einzelner Zugtrassen darf nicht geregelt werden.
+(2) Die Zuweisung von Fahrwegkapazität für einen längeren Zeitraum als eine Netzfahrplanperiode hat, ausgenommen im Falle des Abs.3, in Form eines schriftlichen Rahmenvertrages zu erfolgen. Sofern ein Eisenbahninfrastrukturunternehmen nicht selbst die Funktion einer Zuweisungsstelle ausübt, haben die Zuweisungsstellen Rahmenverträge mit den Zugangsberechtigten im Namen und auf Rechnung des Eisenbahninfrastrukturunternehmens abzuschließen.
+(3) Die Zuweisung von Fahrwegkapazität für einen längeren Zeitraum als eine Netzfahrplanperiode an ein integriertes Eisenbahnunternehmen zur Ausübung von Zugangsrechten auf seiner Schieneninfrastruktur hat in Form einer von der Zuweisungsstelle und dem integrierten Eisenbahnunternehmen unterfertigten Rahmenurkunde zu erfolgen.
+(4) Rahmenregelungen dürfen den Zugang zur betreffenden Schieneninfrastruktur durch andere Zugangsberechtigte nicht ausschließen. Rahmenregelungen müssen eine Regelung enthalten, die ihre Änderung im Interesse einer besseren Nutzung der betreffenden Schieneninfrastruktur ermöglicht; in einem solchen Fall der Änderung einer Rahmenregelung kann eine Pönale vereinbart werden.
+(5) Rahmenregelungen sollen auf die Dauer von fünf Jahren befristet sein. Rahmenregelungen sind der Schienen-Control GmbH innerhalb eines Monats ab ihrer Erstellung von der Zuweisungsstelle vorzulegen; Rahmenregelungen mit einer Laufzeit von mehr als fünf Jahren sind Angaben über die der Rahmenregelung als Motiv zugrunde liegenden geschäftlichen Verträge, besonderen Investitionen oder Risiken beizugeben. Rahmenregelungen mit einer Laufzeit von mehr als zehn Jahren unterliegen der Genehmigung der Schienen-Control Kommission; diese ist insbesondere bei umfangreichen und langfristigen Investitionen, vor allem in Verbindung mit vertraglichen Verpflichtungen, sowie sonstigen vergleichbaren Risiken zu erteilen.
+(6) Unter Wahrung des Geschäftsgeheimnisses sind die wesentlichen Merkmale jeder Rahmenregelung von der Zuweisungsstelle anderen Zugangsberechtigten auf Verlangen bekannt zu machen.
+
+## § 64a
+<!-- {"label":"§ 64a","id":"NOR40051660","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**Zusammenarbeit von Zuweisungsstellen**
+§ 64a. (1) Inländische Zuweisungsstellen sind verpflichtet, im Interesse einer effizienten Schaffung von Fahrwegkapazität und Zuweisung von Zugtrassen mit anderen inländischen Zuweisungsstellen, mit anderen Zuweisungsstellen in anderen Mitgliedstaaten der Europäischen Union, in anderen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft zusammenzuarbeiten.
+(2) Dabei haben sie insbesondere bestrebt zu sein, die bestmögliche Wettbewerbsfähigkeit von Eisenbahnverkehrsleistungen im Güterverkehr zu gewährleisten und die effiziente Nutzung des Transeuropäischen Schienengüternetzes (Artikel 10a und Anhang I der Richtlinie 91/440/EG zur Entwicklung der Eisenbahnunternehmen in der Gemeinschaft, ABl. Nr. L 237 vom 29.07.1991 S 25, in der Fassung der Richtlinie 2001/12/EG, ABl. Nr. L 75 vom 26.02.2001 S 1) sicherzustellen.
+(3) Die inländischen Zuweisungsstellen sind verpflichtet, ihre Teilnahme an dieser Zusammenarbeit, die Funktionsweise dieser Zusammenarbeit und alle für die Bewertung und Zuweisung von Fahrwegkapazität relevanten Kriterien kostenlos im Internet öffentlich zugänglich zu machen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40051661","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 65","id":"NOR40051662","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 Reservierungskosten
 § 65. (1) Zugangsberechtigte, die auf der ihnen zugewiesenen Zugtrasse ihr Zugangsrecht auf Grund von Umständen, die sie selbst zu vertreten haben, nicht ausüben, haben jedenfalls an das Eisenbahninfrastrukturunternehmen Kosten in angemessener Höhe für die Reservierung dieser zugewiesenen Zugtrasse zu entrichten, wenn die Zuweisung dieser Zugtrasse dazu geführt hat, dass ein anderer an der Ausübung des Zugangsrechtes auf dieser Zugtrasse interessierter Zugangsberechtigter diese Zugtrasse nicht zugewiesen erhalten hat. Dies gilt nicht, wenn auf dieser reservierten Zugtrasse ein Zugangsrecht durch einen Zugangsberechtigten ausgeübt wird.
 (2) Das Eisenbahninfrastrukturunternehmen ist berechtigt, Verträge mit Zugangsberechtigten über den Zugang zu seiner Schieneninfrastruktur zu kündigen, wenn der Zugangsberechtigte innerhalb der letzten drei Monate sein Zugangsrecht auf zugewiesenen Zugtrassen auf Grund von Umständen, die der Zugangsberechtigte zu vertreten hat, nicht ausgeübt hat.
 
+## § 65a
+<!-- {"label":"§ 65a","id":"NOR40051663","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**Fahrwegkapazität für regelmäßige Instandhaltung**
+§ 65a. Die Vorhaltung von Fahrwegkapazität für Instandhaltungszwecke ist im Rahmen der Netzfahrplanerstellung zu berücksichtigen. Die Zuweisungsstelle ist verpflichtet, den Auswirkungen dieser Vorhaltung von Fahrwegkapazität auf Zugangsberechtigte angemessen Rechnung zu tragen.
+
+## § 65b
+<!-- {"label":"§ 65b","id":"NOR40051664","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Koordinierungsverfahren
+§ 65b. (1) Ergeben sich bei der Netzfahrplanerstellung Unvereinbarkeiten zwischen verschiedenen Begehren von Zugangsberechtigten auf Zuweisung von Zugtrassen, die bei der Netzfahrplanerstellung zu berücksichtigen wären, so hat sich die Zuweisungsstelle durch Koordinierung dieser Begehren und durch Verhandlungen mit den Zugangsberechtigten um die Erzielung einer einvernehmlichen Lösung zu bemühen. Dazu kann sie innerhalb vertretbarer Bandbreiten Zugtrassen anbieten, die von der begehrten Zugtrasse abweichen.
+(2) Die Grundsätze des Koordinierungsverfahrens sind in den Schienennetz-Nutzungsbedingungen festzulegen. Sie müssen insbesondere der Schwierigkeit, vertaktete Verkehre und grenzüberschreitende Zugtrassen zu vereinbaren, und den Auswirkungen etwaiger Änderungen auf andere Eisenbahninfrastrukturunternehmen Rechnung tragen.
+(3) Die Zuweisungsstelle hat zum Zwecke der raschen Beilegung von Streitigkeiten zwischen Zugangsberechtigten im Hinblick auf die Zuweisung von begehrten Zugtrassen ein Streitbeilegungssystem einzurichten, das Entscheidungen über Streitigkeiten innerhalb von zehn Arbeitstagen gewährleistet.
+
+## § 65c
+<!-- {"label":"§ 65c","id":"NOR40051665","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Überlastete Schieneninfrastruktur
+§ 65c. (1) In den Fällen, in denen Begehren von Zugangsberechtigten auf Zuweisung von Zugtrassen, die bei der Netzfahrplanerstellung zu berücksichtigen wären, nach Koordinierung der beantragten Zugtrassen und nach Konsultation der begehrenden Zugangsberechtigten nicht in angemessenem Umfang stattgegeben werden kann, hat die Zuweisungsstelle den betreffenden Schieneninfrastrukturabschnitt unverzüglich für überlastet zu erklären. Dies hat auch bei Schieneninfrastruktur zu erfolgen, bei der abzusehen ist, dass ihre Kapazität in naher Zukunft nicht ausreichen wird.
+(2) Wurde Schieneninfrastruktur für überlastet erklärt, so hat das Eisenbahninfrastrukturunternehmen die Kapazitätsanalyse (§ 65d) durchzuführen, sofern nicht bereits ein Plan zur Erhöhung der Fahrwegkapazität (§ 65e) umgesetzt wird.
+(3) Wurden Entgelte nach § 67 Abs. 2 nicht erhoben oder haben sie nicht zu einem befriedigenden Ergebnis geführt und wurde Schieneninfrastruktur für überlastet erklärt, so hat die Zuweisungsstelle bei der Netzfahrplanerstellung jene Begehren, die die Zuweisung von Zugtrassen zur Erbringung gemeinwirtschaftlicher Leistungen zum Gegenstand haben, vorrangig zu berücksichtigen. Anderen Begehren, die nicht die Zuweisung von Zugtrassen zur Erbringung gemeinwirtschaftlicher Leistungen zum Gegenstand haben, ist nach der Reihenfolge der Höhe des gesellschaftlichen Nutzens der ihnen zugrunde liegenden Eisenbahnverkehrsleistungen Vorrang einzuräumen; Güterverkehrsleistungen, insbesondere grenzüberschreitenden Güterverkehrsleistungen, ist dabei ein höherer gesellschaftlicher Nutzen als Personenverkehrsleistungen einzuräumen.
+(4) Die in Bezug auf überlastete Schieneninfrastruktur zu befolgenden Verfahren und anzuwendenden Vorrangkriterien sind in den Schienennetz-Nutzungsbedingungen festzulegen.
+
+## § 65d
+<!-- {"label":"§ 65d","id":"NOR40051666","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**Kapazitätsanalyse**
+§ 65d. (1) Zweck einer Kapazitätsanalyse ist die Ermittlung der Engpässe bei der Schieneninfrastruktur, die verhindern, dass Begehren auf Zuweisung von Zugtrassen in angemessener Weise stattgegeben werden kann, und die Darlegung, auf welche Weise zusätzlichen Begehren stattgegeben werden kann. In der Analyse sind die Gründe für Überlastungen zu ermitteln und mögliche kurz- und mittelfristige Abhilfemaßnahmen darzulegen.
+(2) Gegenstand der Analyse sind die Schieneninfrastruktur, die Betriebsverfahren, die Art der verschiedenen durchgeführten Eisenbahnverkehrsleistungen und die Auswirkungen all dieser Faktoren auf die Fahrwegkapazität. Zu den prüfungsbedürftigen Maßnahmen gehören insbesondere die Umleitung von Eisenbahnverkehrsleistungen, die zeitliche Verlagerung von Eisenbahnverkehrsleistungen, Änderungen der Fahrgeschwindigkeit und Verbesserungen der Schieneninfrastruktur.
+(3) Die Kapazitätsanalyse ist innerhalb von sechs Monaten abzuschließen, nachdem eine Schieneninfrastruktur als überlastet ausgewiesen wurde.
+
+## § 65e
+<!-- {"label":"§ 65e","id":"NOR40051667","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**Plan zur Erhöhung der Fahrwegkapazität**
+§ 65e. (1) Innerhalb von sechs Monaten nach Abschluss einer Kapazitätsanalyse ist nach Konsultation der Zugangsberechtigten, denen eine Zugtrasse auf der betreffenden überlasteten Schieneninfrastruktur zugewiesen worden ist, ein Plan zur Erhöhung der Fahrwegkapazität zu erstellen. Darin ist Folgendes darzulegen:
+- 1. die Gründe für die Überlastung;
+- 2. die zu erwartende künftige Verkehrsentwicklung;
+- 3. den Ausbau der Schieneninfrastruktur betreffende Beschränkungen;
+- 4. die möglichen Maßnahmen und Kosten für die Erhöhung der Fahrwegkapazität, einschließlich der zu erwartenden Änderungen der Benützungsentgelte.
+(2) Auf der Grundlage einer Kosten-Nutzen-Analyse der ermittelten möglichen Maßnahmen (Abs. 1 Z 4) ist zu bestimmen, welche Maßnahmen zur Erhöhung der Fahrwegkapazität ergriffen werden sollen; hierzu gehört auch ein Zeitplan für die Durchführung der Maßnahmen.
+(3) Das Eisenbahninfrastrukturunternehmen muss die Einhebung der gemäß § 67 Abs. 2 erhobenen Entgelte in den Fällen einstellen, in denen es
+- 1. keinen Plan zur Erhöhung der Fahrwegkapazität vorlegt oder
+- 2. mit dem im Plan zur Erhöhung der Fahrwegkapazität aufgeführten Maßnahmenkatalog keine Fortschritte erzielt.
+(4) Das Eisenbahninfrastrukturunternehmen darf jedoch vorbehaltlich der Genehmigung der Schienen-Control Kommission weiterhin diese Entgelte einheben, wenn
+- 1. der Plan zur Erhöhung der Fahrwegkapazität aus Gründen, die sich seinem Einfluss entziehen, nicht verwirklicht werden kann oder
+- 2. die möglichen Maßnahmen wirtschaftlich oder finanziell nicht tragbar sind.
+
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40051668","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 66","id":"NOR40051669","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 Anzahlung eines Teiles des Benützungsentgeltes
 § 66. (1) Das Eisenbahninfrastrukturunternehmen ist berechtigt, vom Zugangsberechtigten den Erlag einer angemessenen Anzahlung eines Teiles des Benützungsentgeltes vorschussweise zu verlangen.
 (2) Auf Antrag des Zugangsberechtigten hat die Schienen-Control Kommission darüber zu entscheiden, ob die vom Eisenbahninfrastrukturunternehmen geforderte Anzahlung angemessen ist.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12159944","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 67","id":"NOR40051670","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
-Benützungsentgelt
-§ 67. (1) Für den Zugang zur Schieneninfrastruktur hat der Zugangsberechtigte ein Benützungsentgelt an das Eisenbahninfrastrukturunternehmen zu entrichten. Für die Festsetzung der Höhe des Benützungsentgeltes durch das Eisenbahninfrastrukturunternehmen gilt Abs. 2.
-(2) Das Benützungsentgelt ist insbesondere nach Art und Zeit der Verkehrsleistungen, Art einschließlich Nutzung und Abnützung der Schieneninfrastruktur sowie Marktlage festzusetzen, wobei für gleichartige Verkehrsleistungen auf demselben Markt keine Ungleichbehandlung erfolgen darf. Für Leistungen nach Verordnung (EWG) Nr. 1191/69 in der Fassung der Verordnung (EWG) Nr. 1893/91 kann eine globale Vereinbarung über die zu zahlenden Benützungsentgelte getroffen werden.
-(3) Nähere Bestimmungen über die weitere Ausgestaltung der Kriterien für die Festsetzung des Benützungsentgeltes sind - nach Anhörung der Eisenbahninfrastrukturunternehmen und der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH - durch Verordnung des Bundesministers für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen festzulegen, soweit dies jeweils insbesondere zur Umsetzung der Richtlinie 95/19/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn und die Berechnung von Wegeentgelten (ABl. Nr. L 143 vom 27. 6. 1995, S 75) sowie zur Berücksichtigung der öffentlichen Interessen notwendig ist.
+**3. Abschnitt**
+**Benützungsentgelte und sonstige Entgelte**
+**Regelungen für die Ermittlung der Benützungsentgelte**
+§ 67. (1) Benützungsentgelte für den Zugang zur Schieneninfrastruktur einschließlich des Mindestzugangspaketes (§ 58 Abs. 1) sind grundsätzlich in Höhe der Kosten zu ermitteln, die unmittelbar aufgrund des Zugbetriebes anfallen.
+(2) Zuschläge sind für zeitliche und örtliche Kapazitätsengpässe auf einer Strecke, einem Streckenteil oder sonstigen Abschnitt der Schieneninfrastruktur für die Dauer der Überlastung derselben zulässig.
+(3) Höhere Benützungsentgelte können für den Zugang auf einer Schieneninfrastruktur festgesetzt werden, wenn deren Bau oder Ausbau nach dem 15. März 1986 abgeschlossen wurde oder wird, zu einer erhöhten Leistungsfähigkeit oder verminderten Kosten für die Nutzung führt, und wenn dieser Bau oder Ausbau ohne erhöhte Benützungsentgelte nicht durchgeführt worden wäre oder durchführbar wäre. Bei der Festsetzung solcher höherer Benützungsentgelte können dabei unter Berücksichtigung der Wettbewerbssituation der betroffenen Eisenbahnverkehrsleistungen die langfristigen Investitionskosten zugrunde gelegt werden.
+(4) Sofern die Benützungsentgelte nach den in Abs. 1 bis 3 genannten Grundsätzen und sonstige Erlöse aus dem Betreiben der Schieneninfrastruktur nicht ausreichen, um eine volle Deckung der Kosten zu erreichen, können hiezu weitere Zuschläge festgesetzt werden, die aber die Nutzung der Schieneninfrastruktur für Arten von Eisenbahnverkehrsleistungen nicht ausschließen dürfen, die mindestens die unmittelbar aufgrund des Zugbetriebes anfallenden Kosten zuzüglich einer marktgerechten Rendite decken können.
+(5) Die Benützungsentgelte können über einen angemessenen Zeitraum wie insbesondere ein Kalenderjahr oder eine Netzfahrplanperiode und pro Art und Zeit der Eisenbahnverkehrsleistungen gemittelt festgesetzt werden. Dabei muss die relative Höhe der pauschalierten Benützungsentgelte zu den von den Eisenbahnverkehrsleistungen verursachten Kosten in Beziehung bleiben.
+(6) Ausgehend von den genannten Grundsätzen sind für ein Eisenbahninfrastrukturunternehmen Benützungsentgeltregeln, einschließlich gemittelter Entgeltsätze, zu erstellen, die für das Schienennetz dieses Unternehmens anzuwenden sind. In ihren Unterscheidungen für Teile des Netzes sind sie so auszugestalten, dass Diskriminierungen potenzieller Zugangsberechtigter vermieden werden, sie für gleichartige Nutzungen der Schieneninfrastruktur eines Eisenbahninfrastrukturunternehmens vergleichbar sind und für vergleichbare Eisenbahnverkehrsleistungen in einem Segment des Schienenverkehrsmarktes keine Ungleichbehandlung Zugangsberechtigter auslösen.
+(7) Die Benützungsentgeltregeln müssen überdies leistungsabhängige Bestandteile enthalten, die den Zugangsberechtigten und dem Eisenbahninfrastrukturunternehmen Anreize zur Vermeidung von Betriebsstörungen und zur Erhöhung der Leistung der Schieneninfrastruktur bieten. Das können insbesondere Pönalen für Betriebsstörungen der Schieneninfrastruktur, eine Entschädigung für von den Störungen betroffene Zugangsberechtigte und eine Bonusregelung für Leistungen, die das vereinbarte Leistungsniveau übersteigen, sein.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40051671","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 68","id":"NOR40051672","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 Verhandlungspflicht
 § 68. (1) Jedes Eisenbahninfrastrukturunternehmen hat ein schriftliches Begehren von Zugangsberechtigten auf Abschluss eines Vertrages über die Zuweisung von Zugtrassen zu prüfen.
@@ -791,8 +961,14 @@ Verhandlungspflicht
 (5) Jedes Eisenbahnunternehmen hat ein schriftliches Begehren von Anschluss- und Mitbenützungsberechtigten auf Abschluss eines Vertrages über den Anschluss oder die Mitbenützung und ein schriftliches Begehren von Zugangsberechtigten auf Abschluss eines Vertrages über die Zurverfügungstellung von sonstigen Leistungen und Anlagen (§ 58) zu prüfen. Die Entscheidung über das Begehren hat entweder durch Abschluss eines schriftlichen Vertrages, der sämtliche Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten enthält, zu erfolgen oder ist mit schriftlicher Begründung abzulehnen.
 (6) Das Eisenbahninfrastrukturunternehmen hat für den Zugang zur Schieneninfrastruktur die von ihm benötigten Leistungen dem Zugangsberechtigten (§ 57) transparent, angemessen, wirtschaftlich realistisch und ausreichend entbündelt anzubieten, sodass der Zugangsberechtigte nicht für Leistungen zu zahlen braucht, die er für die Ausübung des Zugangsrechtes nicht benötigt. § 65 Abs. 2 gilt sinngemäß.
 
+## § 68a
+<!-- {"label":"§ 68a","id":"NOR40051673","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**Verhandlungen über die Höhe des Benützungsentgeltes**
+§ 68a. Verhandlungen zwischen Zugangsberechtigten und der Zuweisungsstelle über die Höhe des zu entrichtenden Benützungsentgeltes sind nur zulässig, wenn sie unter Aufsicht der Schienen-Control GmbH geführt werden.
+
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40051674","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 69","id":"NOR40051675","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 Anrufung der Schienen-Control Kommission durch Zugangsberechtigte
 § 69. (1) Wird das Begehren von Zugangsberechtigten (§ 57) auf Abschluss eines Vertrages über die Zuweisung von Zugtrassen abgelehnt oder kommt ein solcher Vertrag in einzelnen Punkten zwischen dem Eisenbahninfrastrukturunternehmen und dem Zugangsberechtigten binnen zwei Monaten ab Einlangen des Begehrens beim Eisenbahninfrastrukturunternehmen nicht zustande, kann der Zugangsberechtigte Beschwerde an die Schienen-Control Kommission erheben. Die Beschwerde hat schriftlich zu erfolgen und den Text des angestrebten Vertrages zu enthalten.
@@ -802,13 +978,25 @@ Anrufung der Schienen-Control Kommission durch Zugangsberechtigte
 (5) Ein gemäß Abs. 4 erlassener Bescheid steht einem zeitlich späteren Abschluss eines Vertrages über die Zuweisung von Zugtrassen zwischen dem beschwerdeführenden Zugangsberechtigten und dem Eisenbahninfrastrukturunternehmen nicht entgegen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12159947","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 70","id":"NOR40051710","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
-Mangel aktuell verfügbarer Zugtrassen
-§ 70. Ist die begehrte Zuweisung von Zugtrassen mangels aktuell verfügbarer Zugtrassen nicht möglich, ist dieses Begehren vom Eisenbahninfrastrukturunternehmen, bei dem das ursprüngliche Begehren eingebracht wurde, bei der nächsten Fahrplan- oder sonstigen Änderung neuerlich zu behandeln, wenn der Zugangsberechtigte dies ausdrücklich verlangt. Die Termine dieser Änderungen sind den interessierten Zugangsberechtigten bekanntzugeben.
+**Sonstige Entgelte**
+§ 70. (1) Die für sonstige nötige Leistungen nach § 58 Abs. 2 bis 4 für den Zugang zur Schieneninfrastruktur zu entrichtenden Entgelte sind nach den Grundsätzen angemessenen Kostenersatzes und branchenüblichen Entgeltes zu ermitteln.
+(2) Die Entgelte für von einem Eisenbahninfrastrukturunternehmen zur Verfügung zu stellende Leistungen nach § 58 Abs. 2 bis 4 hat die Zuweisungsstelle, im Falle dass dies nicht das Eisenbahninfrastrukturunternehmen selbst ist, nach Anhörung desselben, festzusetzen. Für die Höhe des Entgelts für Serviceleistungen ist die Wettbewerbsituation auf dem Schienenverkehrsmarkt zu berücksichtigen. Werden Zusatzleistungen oder sonstige Nebenleistungen nur von einem Unternehmen angeboten, so muss das Entgelt in Beziehung zu den Kosten für die Leistungserbringung bleiben, berechnet auf der Grundlage des tatsächlichen Nutzungsumfanges.
+(3) Entgelte für von einem Eisenbahnverkehrsunternehmen zur Verfügung zu stellende Serviceleistungen sind von diesem Unternehmen mit dem Zugangsberechtigten zu vereinbaren.
+
+## § 70a
+<!-- {"label":"§ 70a","id":"NOR40051713","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**4. Abschnitt**
+**Behandlung von Begehren, Beschwerde, Wettbewerbsaufsicht**
+**Rechtsform**
+§ 70a. (1) Die Zuweisung von Zugtrassen und die Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens hat, ausgenommen im Falle des Abs. 2, in Form eines schriftlichen Vertrages zu erfolgen, der sämtliche mit dem Zugang zur Schieneninfrastruktur und der Zurverfügungstellung sonstiger Leistungen zusammenhängende Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten hat. Sofern ein Eisenbahninfrastrukturunternehmen nicht selbst die Funktion einer Zuweisungsstelle ausübt, haben die Zuweisungsstellen Verträge mit den Zugangsberechtigten im Namen und auf Rechnung des Eisenbahninfrastrukturunternehmens abzuschließen.
+(2) Die Zuweisung von Zugtrassen an ein integriertes Eisenbahnunternehmen zur Ausübung von Zugangsrechten auf seiner Schieneninfrastruktur und die Zurverfügungstellung sonstiger Leistungen, die das integrierte Eisenbahnunternehmen hiefür erbringt, hat in Form einer von der Zuweisungsstelle und dem integrierten Eisenbahnunternehmen unterfertigten Urkunde zu erfolgen, welche sämtliche mit dem Zugang zur Schieneninfrastruktur und der Zurverfügungstellung sonstiger Leistungen zusammenhängenden Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten hat.
+(3) Die Zurverfügungstellung von Serviceleistungen durch ein Eisenbahnverkehrsunternehmen hat in Form eines schriftlichen Vertrages zu erfolgen, der sämtliche mit der Zurverfügungstellung der Serviceleistungen zusammenhängende Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten hat.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40051711","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 71","id":"NOR40051712","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 Anrufung der Schienen-Control Kommission bezüglich Anschluss- und
 Mitbenützungsrechte sowie sonstigen Leistungen und Anlagen
@@ -819,33 +1007,51 @@ Mitbenützungsrechte sowie sonstigen Leistungen und Anlagen
 (5) Ein gemäß Abs. 4 erlassener Bescheid steht einem zeitlich späteren Abschluss eines Vertrages über den Anschluss, die Mitbenützung oder die Zurverfügungstellung von sonstigen Leistungen und Anlagen (§ 58) zwischen dem beschwerdeführenden Anschluss-, Mitbenützungs- oder Zugangsberechtigten und dem Eisenbahnunternehmen nicht entgegen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40051714","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 72","id":"NOR40051715","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 Mitteilung von Verträgen
 § 72. (1) Das Eisenbahninfrastrukturunternehmen ist verpflichtet, abgeschlossene Verträge über die Zuweisung von Zugtrassen zur Gänze der Schienen-Control GmbH mitzuteilen.
 (2) Abs. 1 gilt auch für Eisenbahnunternehmen im Hinblick auf Verträge über den Anschluss, die Mitbenützung oder die Zurverfügungstellung von sonstigen Leistungen und Anlagen (§ 58).
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12159950","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 73","id":"NOR40051716","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
-Wettbewerbsaufsicht
-§ 73. (1) Die Schienen-Control Kommission hat von Amts wegen einem Eisenbahninfrastrukturunternehmen hinsichtlich des Zuganges zur Schieneninfrastruktur einschließlich sämtlicher damit verbundener Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten wie etwa das Benützungsentgelt und die Reservierungskosten und einem Eisenbahnverkehrsunternehmen hinsichtlich sonstiger Leistungen und Anlagen (§ 58) einschließlich sämtlicher damit verbundener Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten wie etwa angemessener Kostenersatz und branchenübliches Entgelt ein nichtdiskriminierendes Verhalten aufzuerlegen oder das diskriminierende Verhalten zu untersagen oder/und Verträge ganz oder teilweise für unwirksam zu erklären, wenn ein solches Unternehmen unter vergleichbaren Umständen nicht zu gleichwertigen Bedingungen in derselben Qualität Leistungen bereitstellt, die es am Markt anbietet oder die es für seine eigenen Dienste oder für Dienste verbundener Unternehmen anbietet.
-(2) Die Zuständigkeiten des Kartellgerichtes bleiben unberührt.
+**Beschwerde gegen ein Eisenbahnverkehrsunternehmen**
+§ 73. (1) Wird das an ein Eisenbahnverkehrsunternehmen gerichtete Begehren von Zugangsberechtigten auf Zurverfügungstellung von Serviceleistungen abgelehnt oder kommt eine Einigung zwischen dem Eisenbahnverkehrsunternehmen und dem Zugangsberechtigten längstens binnen einem Monat ab Einlangen des Begehrens beim Eisenbahnverkehrsunternehmen nicht zustande, kann der Zugangsberechtigte Beschwerde an die Schienen-Control Kommission erheben. Die Beschwerde hat schriftlich zu erfolgen und einen Antrag auf Zurverfügungstellung von Serviceleistungen samt Bezeichnung des wesentlichen Inhaltes des angestrebten Vertrages zu enthalten.
+(2) Das Eisenbahnverkehrsunternehmen, an das das Begehren gestellt wurde, hat der Schienen-Control Kommission die für die Entscheidung über die Beschwerde erforderlichen Unterlagen binnen einer Woche nach Anforderung durch die Schienen-Control Kommission vorzulegen.
+(3) Die Schienen-Control Kommission darf die in den Unterlagen gemäß Abs. 2 enthaltenen Angaben nur für die Entscheidung über die Beschwerde verwenden.
+(4) Die Schienen-Control Kommission hat nach Anhörung des Eisenbahnverkehrsunternehmens und des Zugangsberechtigten innerhalb einer Frist von zwei Monaten nach Einlangen der Beschwerde mit Bescheid zu entscheiden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung die Beschwerde als eingelangt gilt.
+(5) Der Beschwerde, mit der die Zurverfügungstellung von Serviceleistungen begehrt wird, ist bei Vorliegen der gesetzlichen Voraussetzungen für die Zurverfügungstellung von Serviceleistungen stattzugeben; in diesem Fall hat die Zurverfügungstellung der vom beschwerdeführenden Zugangsberechtigten begehrten Serviceleistungen durch den die Beschwerde erledigenden Bescheid zu erfolgen, der den Abschluss eines schriftlichen Vertrages über die Zurverfügungstellung von Serviceleistungen ersetzt; der Bescheid hat sämtliche Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten.
+(6) Ein gemäß Abs. 5 erlassener Bescheid steht einem zeitlich späteren Abschluss eines Vertrages über die Zurverfügungstellung von Serviceleistungen zwischen dem beschwerdeführenden Zugangsberechtigten und dem Eisenbahnverkehrsunternehmen nicht entgegen.
+
+## § 73a
+<!-- {"label":"§ 73a","id":"NOR40051717","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Vorlage von Verträgen und Urkunden
+§ 73a. (1) Die Zuweisungsstelle ist verpflichtet, abgeschlossene Verträge oder erstellte Urkunden über die Zuweisung von Zugtrassen und abgeschlossene Verträge oder erstellte Urkunden über die Zurverfügungstellung sonstiger Leistungen innerhalb eines Monats nach Vertragsabschluss oder Urkundenerstellung der Schienen-Control GmbH vorzulegen. Die abgeschlossenen Verträge über die Zuweisung von Zugtrassen und abgeschlossene Verträge über die Zurverfügungstellung sonstiger Leistungen sind im Falle des § 62 Abs. 2 auch dem Eisenbahninfrastrukturunternehmen unverzüglich von der Zuweisungsstelle vorzulegen.
+(2) Abs. 1 erster Satz gilt auch für Eisenbahnverkehrsunternehmen im Hinblick auf Verträge über die Zurverfügungstellung von Serviceleistungen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40051718","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 74","id":"NOR40051719","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 Auskunftspflichten
 § 74. (1) Die Eisenbahnunternehmen haben der Schienen-Control GmbH und der Schienen-Control Kommission auf Verlangen die Auskünfte zu erteilen, die für den ihnen übertragenen Vollzug eisenbahnrechtlicher Regelungen erforderlich sind, sowie diesen und den von ihnen Beauftragten zur Überprüfung der Einhaltung der ihnen zum Vollzug übertragenen eisenbahnrechtlichen Verpflichtungen auf Verlangen die erforderlichen Auskünfte zu erteilen und Einschau in die Aufzeichnungen und Bücher zu gewähren.
 (2) Die Eisenbahninfrastrukturunternehmen haben der Schienen-Control GmbH periodisch alle Fahrpläne bzw. die sonstige Trassennutzung mitzuteilen sowie die zur Nachprüfung der Plausibilität der Angaben erforderlichen Unterlagen zu übermitteln.
 (3) Die Eisenbahninfrastrukturunternehmen unterrichten die Schienen-Control GmbH sowie das Eisenbahnverkehrsunternehmen, das Zugangsrechte auf dessen Schieneninfrastruktur ausübt oder sein Interesse am Zugang durch ein Begehren auf Abschluss eines Vertrages über die Zuweisung von Zugtrassen kundgetan hat, rechtzeitig über alle wichtigen Änderungen der Qualität oder der Kapazität der Schieneninfrastruktur, insbesondere über Fahrplanänderungen und sonstige Änderungen im Trassenmanagement.
 
-## § 75
-<!-- {"label":"§ 75","id":"NOR40051721","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+## § 74a
+<!-- {"label":"§ 74a","id":"NOR40051720","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
-Zwangsmaßnahmen
-§ 75. (1) Verhindert ein Eisenbahnunternehmen trotz Vorliegens eines gültigen Vertrages oder trotz eines rechtskräftigen Bescheides gemäß § 69 Abs. 4 und § 71 Abs. 4 unabhängig von der Einleitung eines Strafverfahrens faktisch den Anschluss, die Mitbenützung, die Zurverfügungstellung von sonstigen Leistungen und Anlagen (§ 58) oder den Zugang zur Schieneninfrastruktur, hat die Schienen-Control GmbH das Eisenbahnunternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, drei Tage nicht überschreitenden und von der Behörde zu bestimmenden Frist aufzufordern.
-(2) Kommt das Eisenbahnunternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so darf die Schienen-Control GmbH mit Bescheid die zur Ermöglichung des Anschlusses, der Mitbenützung, der Zurverfügungstellung von sonstigen Leistungen und Anlagen (§ 58) oder des Zuganges zur Schieneninfrastruktur erforderlichen Maßnahmen verfügen.
+**Auskunftspflichten**
+§ 74a. (1) Die Zuweisungsstellen, Eisenbahninfrastrukturunternehmen und Eisenbahnverkehrsunternehmen haben der Schienen-Control GmbH und der Schienen-Control Kommission auf Verlangen die Auskünfte zu erteilen, die für den ihnen übertragenen Vollzug eisenbahnrechtlicher Regelungen erforderlich sind, sowie diesen und den von ihnen Beauftragten zur Überprüfung der Einhaltung der ihnen zum Vollzug übertragenen eisenbahnrechtlichen Verpflichtungen auf Verlangen die erforderlichen Auskünfte zu erteilen und Einschau in die Aufzeichnungen und Bücher zu gewähren.
+(2) Die Zuweisungsstellen haben der Schienen-Control GmbH den jeweils geltenden Netzfahrplan sowie die für die Netzfahrplanerstellung maßgeblichen Unterlagen innerhalb eines Monats nach Erstellung des Netzfahrplanes vorzulegen. Die Zuweisungsstellen und Eisenbahninfrastrukturunternehmen haben darüber hinaus die Schienen-Control GmbH rechtzeitig über alle wichtigen Änderungen der Qualität oder der Kapazität der Schieneninfrastruktur zu unterrichten.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR40051722","since":"2004-06-01"} -->
+
+**Zwangsmaßnahmen**
+§ 75. (1) Verhindert ein Eisenbahnunternehmen trotz Vorliegens eines gültigen schriftlichen Vertrages oder trotz eines rechtskräftigen Bescheides gemäß § 72 Abs. 5 und 6 oder § 73 Abs. 5 unabhängig von der Einleitung eines Strafverfahrens faktisch den Zugang zur Schieneninfrastruktur oder die Zurverfügungstellung von sonstigen Leistungen, hat die Schienen-Control GmbH das Eisenbahnunternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, drei Tage nicht überschreitenden Frist aufzufordern.
+(2) Kommt das Eisenbahnunternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so darf die Schienen-Control GmbH mit Bescheid die zur Ermöglichung des Zuganges zur Schieneninfrastruktur oder der Zurverfügungstellung von sonstigen Leistungen erforderlichen Maßnahmen verfügen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40051723","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
@@ -862,7 +1068,7 @@ Zwangsmaßnahmen
 (5) Das Stammkapital für die Gründung der Gesellschaft ist beim bundesfinanzgesetzlichen Ansatz 1/65133 im Jahr 1999 zu budgetieren.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40051873","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 77","id":"NOR40051724","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 Aufgaben der Schienen-Control GmbH
 § 77. (1) Der Schienen-Control GmbH obliegen neben den ihr im 1. Teil dieses Abschnittes zugewiesenen Zuständigkeiten (§§ 61 und 75) folgende Aufgaben:
@@ -900,7 +1106,7 @@ Aufgaben der Schienen-Control GmbH
 (2) Die Höhe dieser Kostenbeiträge hat der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung zu regeln, wobei von den Grundsätzen einer pauschalierten anteiligen Anlastung entsprechend der Inanspruchnahme der Schieneninfrastruktur und der Begrenzung der Höhe nach nach dem für die Erfüllung der Aufgaben bei wirtschaftlicher, zweckmäßiger und sparsamer Gebarung notwendigen Aufwand auszugehen ist. In dieser Verordnung kann auch die Art und das Ausmaß der Vorschreibung von Vorauszahlungen für die laufende Benützung der Schieneninfrastruktur während eines Kalenderjahres geregelt werden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40051728","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 81","id":"NOR40051729","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 2. Hauptstück
 Schienen-Control Kommission
@@ -1107,6 +1313,177 @@ EG-Prüferklärung
 **EG-Prüfung**
 § 102. Auf die EG-Prüfung ist Anhang VI der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems anzuwenden.
 
+## § 103
+<!-- {"label":"§ 103","id":"NOR40051755","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**2. Hauptstück**
+**Interoperabilität – konventionelles transeuropäisches Eisenbahnsystem**
+**1. Abschnitt**
+**Allgemeines**
+**Zweck**
+§ 103. Zweck der Bestimmungen dieses Hauptstückes ist die Sicherstellung der Interoperabilität des konventionellen österreichischen Eisenbahnsystems mit dem übrigen transeuropäischen konventionellen Eisenbahnsystem.
+
+## § 104
+<!-- {"label":"§ 104","id":"NOR40051756","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Konventionelles österreichisches Eisenbahnsystem
+§ 104. Zum konventionellen österreichischen Eisenbahnsystem gehören:
+- 1. Nebenbahnen und vom Geltungsbereich des 1. Hauptstückes nicht erfasste Hauptbahnen, soweit diese Schienenbahnen in der Entscheidung Nr. 1692/96/EG über gemeinschaftliche Leitlinien für den Aufbau eines transeuropäischen Verkehrsnetzes (ABl. Nr. L 228 vom 9.09.1996 S 1) oder jeder Aktualisierung dieser Entscheidung auf Grund der nach Artikel 21 dieser Leitlinien vorgesehenen Überprüfung angeführt sind;
+- 2. Fahrbetriebsmittel, die für den Fahrbetrieb auf dem gesamten konventionellen transeuropäischen Eisenbahnsystem oder einem oder mehreren Teilen desselben geeignet sind.
+
+## § 105
+<!-- {"label":"§ 105","id":"NOR40051757","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**Interoperabilität**
+§ 105. Unter Interoperabilität versteht man die Tauglichkeit des konventionellen transeuropäischen Eisenbahnsystems für den sicheren und durchgehenden Zugverkehr, indem den für die dazu gehörenden Haupt- und Nebenbahnen erforderlichen Leistungskennwerten entsprochen wird.
+
+## § 106
+<!-- {"label":"§ 106","id":"NOR40051758","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**Technische Spezifikationen für die Interoperabilität (TSI)**
+§ 106. Unter technischen Spezifikationen für die Interoperabilität (TSI) versteht man die Spezifikationen, die für jedes Teilsystem oder Teile davon im Hinblick auf die Erfüllung der grundlegenden Anforderungen gelten.
+
+## § 107
+<!-- {"label":"§ 107","id":"NOR40051759","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Umrüstung
+§ 107. Unter Umrüstung versteht man eine umfangreiche Änderung eines Teilsystems oder von Teilen desselben.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR40051760","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Erneuerung
+§ 108. Unter Erneuerung versteht man umfangreiche Arbeiten zum Ersatz eines Teilsystems oder von Teilen desselben.
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR40051761","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Benannte Stellen
+§ 109. (1) Benannte Stellen sind für die in diesem Hauptstück vorgesehenen Prüfungen und Bewertungen
+- 1. aufgrund des Akkreditierungsgesetzes, BGBl. Nr. 468/1992, heranzuziehende akkreditierte Stellen oder
+- 2. heranzuziehende Stellen, die in der von der Europäischen Kommission gemäß Artikel 20 Abs. 1 der Richtlinie 2001/16/EG über die Interoperabilität des konventionellen transeuropäischen Eisenbahnsystems, ABl. Nr. L 110 vom 20.04.2001 S 1, im Amtsblatt der Europäischen Gemeinschaften veröffentlichten Liste mit ihrer Kennnummer und mit Angabe ihres Zuständigkeitsbereiches eingetragen sind.
+(2) Der Bundesminister für Wirtschaft und Arbeit hat jene akkreditierten Stellen, die zur Durchführung von Verfahren zur Bewertung der Konformität und der Gebrauchstauglichkeit von Interoperabilitätskomponenten sowie zur Durchführung von EG-Prüfverfahren für Teilsysteme akkreditiert sind, der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union unter Bekanntgabe des Umfanges der Akkreditierung und der ihnen von der Europäischen Kommission zugeteilten Kennnummer mitzuteilen.
+
+## § 110
+<!-- {"label":"§ 110","id":"NOR40051762","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Grundlegende Anforderungen
+§ 110. Die grundlegenden Anforderungen sind jene Bedingungen, die das konventionelle transeuropäische Eisenbahnsystem, die Teilsysteme und die Interoperabilitätskomponenten einschließlich der Schnittstellen erfüllen müssen und die im Anhang III der Richtlinie 2001/16/EG über die Interoperabilität des konventionellen transeuropäischen Eisenbahnsystems angeführt sind.
+
+## § 111
+<!-- {"label":"§ 111","id":"NOR40051763","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Bereitstellung von Daten
+§ 111. Der Bundesminister für Verkehr, Innovation und Technologie hat dem mit der Ausarbeitung der TSI beauftragten Gremium (Art. 2 lit. h der Richtlinie 2001/16/EG über die Interoperabilität des konventionellen transeuropäischen Eisenbahnsystems) alle Daten bereitzustellen, die erforderlich sind, um diesem Gremium bei der Ausarbeitung, Annahme oder Überarbeitung jeder TSI die Berücksichtigung aller absehbaren Kosten und des absehbaren Nutzens aller geprüften technischen Lösungen sowie der Schnittstelle zwischen ihnen mit dem Ziel zu ermöglichen, die vorteilhaftesten Lösungen zu ermitteln und zu verwirklichen. Die Eisenbahnunternehmen haben derartige, verfügbare Daten dem Bundesminister für Verkehr, Innovation und Technologie zur Verfügung zu stellen.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR40051764","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**2. Abschnitt**
+**Interoperabilitätskomponenten**
+**Begriffsbestimmung**
+§ 112. Interoperabilitätskomponenten sind Bauteile, Bauteilgruppen, Unterbaugruppen oder komplette Materialbaugruppen, die in ein Teilsystem eingebaut sind oder eingebaut werden sollen und von denen die Interoperabilität des konventionellen transeuropäischen Eisenbahnsystems direkt oder indirekt abhängt. Unter Komponenten sind materielle, aber auch immaterielle Produkte wie Software zu verstehen.
+
+## § 113
+<!-- {"label":"§ 113","id":"NOR40051765","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**In-Verkehr-Bringen**
+§ 113. (1) Es dürfen nur solche Interoperabilitätskomponenten in den inländischen Verkehr gebracht werden, die die Verwirklichung der Interoperabilität des konventionellen transeuropäischen Eisenbahnsystems ermöglichen und den grundlegenden Anforderungen entsprechen. Dies gilt nicht für Interoperabilitätskomponenten, die anderwärtig oder für andere als im § 104 Z 1 angeführte Schienenbahnen verwendet werden. Als In-Verkehr-Bringen gilt nicht das Überlassen von Interoperabilitätskomponenten zum Zwecke der Lagerung, der Verschrottung, ihrer Konformitäts- oder Gebrauchstauglichkeitsprüfung.
+(2) Beeinträchtigt eine Interoperabiltätskomponente, für die eine EG-Erklärung (§ 115) vorliegt, die in Verkehr gebracht worden ist und die bestimmungsgemäß verwendet wird, die Einhaltung der grundlegenden Anforderungen, so hat der Bundesminister für Verkehr, Innovation und Technologie mit Verordnung ein Verbot des In-Verkehr-Bringens von und des freien Warenverkehrs mit Komponenten der gleichen Type zu erlassen.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie hat die Erlassung einer Verordnung nach Abs. 2 der Europäischen Kommission unter Angabe der der Erlassung einer solchen Verordnung zugrunde liegenden Gründe mitzuteilen, wobei insbesondere anzuführen ist, ob die betreffende Interoperabilitätskomponente deshalb nicht konform ist, weil
+- 1. die grundlegenden Anforderungen nicht erfüllt werden,
+- 2. die in Anspruch genommenen europäischen Spezifikationen (§ 20 Z 16 BVergG) nicht ordnungsgemäß angewandt worden sind, oder
+- 3. die europäischen Spezifikationen unvollständig sind.
+(4) Die Verordnung ist vom Bundesminister für Verkehr, Innovation und Technologie aufzuheben, wenn die Europäische Kommission der Republik Österreich mitteilt, dass sie das Verbot des In-Verkehr-Bringens von und des freien Warenverkehrs mit dieser Interoperabilitätskomponente für unbegründet hält.
+(5) Die Überwachung der Einhaltung der Bestimmungen über das In-Verkehr-Bringen von und den freien Warenverkehr mit Interoperabilitätskomponenten nach Abs. 1 und 2 obliegt der Bezirksverwaltungsbehörde. Die Organe der Bezirksverwaltungsbehörde sind in Ausübung dieser Überwachung befugt, Geschäfts- und Betriebsräume sowie dem Geschäft und Betrieb dienende Grundstücke, in oder auf denen Interoperabilitätskomponenten hergestellt werden, zum Zwecke des In-Verkehr-Bringens lagern oder ausgestellt sind, zu den Betriebs- und Geschäftszeiten zu betreten, die Interoperabilitätskomponenten zu besichtigen und zu prüfen.
+
+## § 114
+<!-- {"label":"§ 114","id":"NOR40051766","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Feststellung der Konformität
+§ 114. (1) Die Konformität einer Interoperabilitätskomponente mit den sie betreffenden grundlegenden Anforderungen und gegebenenfalls ihre Gebrauchstauglichkeit sind anhand der von der TSI vorgesehenen Bedingungen, einschließlich der europäischen Spezifikationen (§ 20 Z 16 BVergG), sofern solche existieren, festzustellen.
+(2) Ist eine TSI für nicht anwendbar erklärt oder liegen vor Erlassung einer TSI keine europäischen Spezifikationen vor, so ist
+- 1. die Konformität einer Interoperabilitätskomponente mit den sie betreffenden grundlegenden Anforderungen anhand der gebräuchlichen Normen (§ 20 Z 21 BVergG) und technischen Spezifikationen (§ 20 Z 30 BVergG) festzustellen und hat
+- 2. der Bundesminister für Verkehr, Innovation und Technologie den anderen Mitgliedstaaten der Europäischen Union und der Europäischen Kommission ein Verzeichnis dieser gebräuchlichen Normen (§ 20 Z 21 BVergG) und technischen Spezifikationen (§ 20 Z 30 BVergG) vorzulegen.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie hat die Fundstellen der für die Feststellung der Konformität einer Interoperabilitätskomponente mit den sie betreffenden grundlegenden Anforderungen heranzuziehenden österreichischen Normen, mit denen europäische Normen umgesetzt werden, und ein Verzeichnis der gebräuchlichen Normen und technischen Spezifikationen gemäß Abs. 2 Z 2 im Internet zu veröffentlichen.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR40051767","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+EG-Erklärung
+§ 115. (1) Für eine Interoperabilitätskomponente ist vom Hersteller oder seinem in der Gemeinschaft ansässigen Bevollmächtigten eine EG-Erklärung auszustellen, die dem Anhang IV der Richtlinie 2001/16/EG über die Interoperabilität des konventionellen transeuropäischen Eisenbahnsystems zu entsprechen hat. Dabei sind die die Interoperabilitätskomponente betreffenden TSI-Bestimmungen, einschließlich der europäischen Spezifikationen, sofern solche existieren, anzuwenden; liegt keine einschlägige TSI vor oder ist eine solche für nicht anwendbar erklärt, und liegt auch keine europäische Spezifikation vor, sind die gebräuchlichen Normen und technischen Spezifikationen anzuwenden.
+(2) Die Konformität oder Gebrauchstauglichkeit einer Interoperabilitätskomponente ist von der benannten Stelle zu bewerten, die der Hersteller oder sein in der Gemeinschaft ansässiger Bevollmächtigter beauftragt haben.
+(3) Hat eine Interoperabilitätskomponente auch noch anderen Anforderungen, die in anderen in Umsetzung von Gemeinschaftsrichtlinien ergangenen Bundesgesetzen normiert sind, zu entsprechen, muss aus der EG-Erklärung auch die Erfüllung dieser anderen Anforderungen ersichtlich sein.
+(4) Haben der Hersteller oder sein in der Gemeinschaft ansässiger Bevollmächtigter entgegen Abs. 1 keine EG-Erklärung ausgestellt, entgegen Abs. 2 keine benannte Stelle mit der Bewertung der Konformität oder Gebrauchstauglichkeit beauftragt oder entspricht die EG-Erklärung nicht dem Abs. 3, gehen die Verpflichtungen der Abs. 1 bis 3 auf denjenigen über, der die Interoperabilitätskomponente in Verkehr bringt.
+(5) Das Vorliegen einer EG-Erklärung für eine Interoperabilitätskomponente begründet die widerlegbare Vermutung, dass diese den sie betreffenden grundlegenden Anforderungen entspricht.
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR40051768","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**Unrichtige EG-Erklärung**
+§ 116. Erweist sich eine Interoperabilitätskomponente, für die eine EG-Erklärung vorliegt, als nicht konform, hat der Bundesminister für Verkehr, Innovation und Technologie mit Bescheid die betreffende EG-Erklärung für ungültig zu erklären. Der Bundesminister für Verkehr, Innovation und Technologie hat diese Maßnahme der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union unter Angabe der Gründe mitzuteilen.
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR40051769","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+3. Abschnitt
+Teilsysteme
+Begriffsbestimmung
+§ 117. Unter Teilsystemen versteht man die Unterteilung des konventionellen transeuropäischen Eisenbahnsystems in strukturelle oder funktionale Teilsysteme gemäß Anhang II der Richtlinie 2001/16/EG über die Interoperabilität des konventionellen transeuropäischen Eisenbahnsystems.
+
+## § 118
+<!-- {"label":"§ 118","id":"NOR40051770","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Erfüllung der grundlegenden Anforderungen
+§ 118. (1) Die Teilsysteme müssen den grundlegenden Anforderungen entsprechen. Sofern eine einschlägige anzuwendende TSI vorliegt, ist die Interoperabilität eines Teilsystems im Hinblick auf die Erfüllung der grundlegenden Anforderungen anhand dieser festzustellen.
+(2) Liegt keine einschlägige TSI vor oder ist eine solche für nicht anwendbar erklärt, so ist
+- 1. eine Baugenehmigung, eine Genehmigung nach § 36 und eine Betriebsbewilligung für ein strukturelles Teilsystem zusätzlich zu anderen Genehmigungserfordernissen nur unter der Voraussetzung zu erteilen, dass es unter Zugrundelegung der gebräuchlichen technischen Vorschriften den grundlegenden Anforderungen entspricht und hat
+- 2. der Bundesminister für Verkehr, Innovation und Technologie den anderen Mitgliedstaaten der Europäischen Union und der Europäischen Kommission ein Verzeichnis dieser gebräuchlichen technischen Vorschriften vorzulegen; er hat dieses Verzeichnis überdies im Internet zu veröffentlichen.
+
+## § 119
+<!-- {"label":"§ 119","id":"NOR40051771","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Nichtanwendbarkeit der TSI
+§ 119. (1) In folgenden Fällen hat der Bundesminister für Verkehr, Innovation und Technologie bestimmte TSI, auch solche für Fahrbetriebsmittel, mit Bescheid für nicht anwendbar zu erklären:
+- 1. bei Vorhaben zum Bau neuer oder zur Umrüstung bestehender Haupt- oder Nebenbahnen, die sich zum Zeitpunkt der Veröffentlichung der betreffenden TSI in einem fortgeschrittenen Entwicklungsstadium befinden oder die Gegenstand eines in der Durchführung befindlichen Vertrages sind;
+- 2. bei Vorhaben zur Erneuerung oder Umrüstung bestehender Haupt- oder Nebenbahnen, wenn die TSI für das Lichtraumprofil, die Spurweite, den Gleisabstand oder die elektrische Spannung Werte vorsehen, die mit den entsprechenden Werten dieser bestehenden Haupt- oder Nebenbahnen unvereinbar sind;
+- 3. bei Vorhaben zur Erneuerung, Erweiterung, oder Umrüstung einer bestehenden Haupt- oder Nebenbahn, bei denen die Anwendung der betreffenden TSI die wirtschaftliche Lebensfähigkeit des Vorhabens gefährden würde oder die Kohärenz mit anderen Schienenbahnen beeinträchtigt werden würde;
+- 4. bei Vorhaben zur raschen Wiederherstellung einer durch Unfall oder einer durch Naturkatastrophe zerstörten oder beschädigten Haupt- oder Nebenbahn, wenn die Bedingungen hiefür eine teilweise oder vollständige Anwendung der TSI wirtschaftlich oder technisch nicht erlauben;
+- 5. bei Fahrbetriebsmitteln mit Herkunft aus Staaten, die nicht Mitglied der Europäischen Union sind, oder bei solchen Fahrbetriebsmitteln, die in solchen Staaten eingesetzt werden, und eine Spurweite aufweisen, die einen Einsatz auf Haupt- oder Nebenbahnen unmöglich machen.
+(2) In all den im Abs. 1 angeführten Fällen hat der Bundesminister für Verkehr, Innovation und Technologie im Ermittlungsverfahren die Europäische Kommission von der geplanten Ausnahme zu unterrichten und ihr eine Unterlage zu übermitteln, in der die TSI oder Teile davon, welche nicht angewendet werden sollen, sowie die entsprechenden anzuwendenden Spezifikationen aufgeführt sind. In den im Abs. 1 Z 2, 3 und 5 angeführten Fällen ist vor Bescheiderlassung die Beschlussfassung der Europäischen Kommission abzuwarten.
+
+## § 120
+<!-- {"label":"§ 120","id":"NOR40051772","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+EG-Prüferklärung
+§ 120. (1) Für ein Teilsystem, für das eine TSI vorliegt und die anzuwenden ist, ist vom Auftraggeber oder seinem Bevollmächtigten eine EG-Prüferklärung, die dem Anhang V der Richtlinie 2001/16/EG über die Interoperabilität des transeuropäischen konventionellen Eisenbahnsystems zu entsprechen hat, auszustellen. Diese haben bei einer benannten Stelle ihrer Wahl die EG-Prüfung durchführen zu lassen. Der Auftrag der mit der EG-Prüfung betrauten benannten Stelle hat sich über den gesamten Zeitraum von der Planung über den Bau bis hin zur Abnahme vor Inbetriebnahme des Teilsystems zu erstrecken. Der Auftrag hat auch die Prüfung der Schnittstellen des betreffenden Teilsystems mit dem System, dessen Teil es bildet, zu umfassen; soweit solche Informationen existieren, hat diese Prüfung auf Grundlage der in der jeweiligen TSI, ausgenommen eine solche, die für nicht anwendbar erklärt wurde, und der in dem Infrastruktur- und Fahrbetriebsmittelregister verfügbaren Informationen zu erfolgen.
+(2) Die benannte Stelle hat alle technischen Unterlagen zu erstellen, die einer EG-Prüferklärung beiliegen müssen. Die technischen Unterlagen müssen enthalten:
+- 1. alle erforderlichen Schriftstücke hinsichtlich der Merkmale des Teilsystems;
+- 2. gegebenenfalls alle Bescheinigungen über die Konformität der Interoperabilitätskomponenten;
+- 3. Angaben über Einsatzbedingungen und -beschränkungen, Wartung, laufende oder periodische Überwachung, Betrieb und Instandhaltung.
+(3) Das Vorliegen einer EG-Prüferklärung begründet die widerlegbare Vermutung, dass das strukturelle Teilsystem den grundlegenden Anforderungen entspricht.
+(4) Eine Betriebsbewilligung für ein Teilsystem, für das eine TSI vorliegt und die anzuwenden ist, ist zusätzlich zu anderen Genehmigungserfordernissen nur unter der Voraussetzung zu erteilen, dass eine diesem Bundesgesetz entsprechende EG-Prüferklärung für dieses Teilsystem der Behörde vorgelegt wird.
+
+## § 121
+<!-- {"label":"§ 121","id":"NOR40051773","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+**EG-Prüfung**
+§ 121. Auf die EG-Prüfung ist Anhang VI der Richtlinie 2001/16/EG über die Interoperabilität des transeuropäischen konventionellen Eisenbahnsystems anzuwenden.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR40051774","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+3. Hauptstück
+Infrastruktur- und Fahrbetriebsmittelregister
+Inhalt der Register
+§ 122. Eisenbahninfrastrukturunternehmen und Eisenbahnverkehrsunternehmen haben für ihre unter das erste und zweite Hauptstück fallenden Hauptbahnen, Nebenbahnen und Fahrbetriebsmittel ein Infrastrukturregister und ein Fahrbetriebsmittelregister zu erstellen. In diesen Registern sind für das jeweilige Teilsystem oder Teilen davon die Hauptmerkmale und deren Übereinstimmung mit den in den anzuwendenden TSI vorgeschriebenen Merkmalen darzustellen. Weiters haben die Register die Angaben zu enthalten, deren Darstellung in den TSI hiefür vorgeschrieben sind.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR40051775","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+
+Veröffentlichung der Register
+§ 123. Die Infrastrukturregister und Fahrbetriebsmittelregister sind von den Eisenbahninfrastrukturunternehmen und Eisenbahnverkehrsunternehmen im Internet zu veröffentlichen und im Jahresabstand zu aktualisieren. Dem Bundesminister für Verkehr, Innovation und Technologie sind unentgeltlich zwei Ausfertigungen dieser Register sowie deren jährliche Aktualisierung vorzulegen. Eine Ausfertigung dieser Register sowie der jährlichen Aktualisierung hat der Bundesminister für Verkehr, Innovation und Technologie dem im § 111 genannten Gremium zu übermitteln.
+
 ## § 124
 <!-- {"label":"§ 124","id":"NOR40051788","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
@@ -1127,12 +1504,12 @@ Strafen, Verwalterbestellung
 - 3. die Ahndung von Verwaltungsübertretungen mit Organstrafverfügungen bis zu einem Höchstbetrag von 36 Euro (§ 50 VStG).
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40051789","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 125","id":"NOR40051790","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 § 125. Wer eine öffentliche Eisenbahn ohne die erforderliche Konzession oder eine nicht-öffentliche Eisenbahn ohne die erforderliche Genehmigung baut oder betreibt, begeht eine Verwaltungsübertretung und ist hiefür von der Behörde (§ 12) mit einer Geldstrafe bis zu 7 267 Euro zu bestrafen.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40051791","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 126","id":"NOR40051792","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 § 126. (1) Eisenbahnunternehmen begehen eine Verwaltungsübertretung und sind vom Bundesminister für Wissenschaft und Verkehr mit einer Geldstrafe bis zu 7 267 Euro zu bestrafen, wenn sie
 - a) entgegen § 59 Abs. 1 der Verpflichtung zur Erstellung von allgemeinen Geschäftsbedingungen nicht nachkommen,
@@ -1156,7 +1533,7 @@ Strafen, Verwalterbestellung
 (3) Ein Eisenbahnunternehmen und ein Eisenbahninfrastrukturunternehmen begehen eine Verwaltungsübertretung und sind vom Bundesminister für Wissenschaft und Verkehr mit einer Geldstrafe bis zu 36 336 Euro zu bestrafen, wenn sie trotz Vorliegens eines gültigen Vertrages oder eines rechtskräftigen Bescheides nach § 69 Abs. 4 und § 71 Abs. 4 faktisch den Anschluss, die Mitbenützung, den Zugang zur Schieneninfrastruktur oder die Zurverfügungstellung von sonstigen Leistungen und Anlagen verhindern.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40051793","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 127","id":"NOR40051794","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 § 127. Eine Verwaltungsübertretung begeht und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen, wer
 - 1. entgegen § 94 Abs. 1 eine Interoperabilitätskomponente in Verkehr bringt,
@@ -1171,7 +1548,7 @@ Strafen, Verwalterbestellung
 (3) Die Kosten der Verwaltung sind vom Eisenbahnunternehmen zu tragen. Die Bestellung eines Verwalters schließt die Verhängung von Strafen nicht aus. Die Verwaltung ist aufzuheben, wenn eine ordentliche Verwaltung durch die Organe des Eisenbahnunternehmens gewährleistet ist.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40051797","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 130","id":"NOR40051798","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
 
 2. Hauptstück
 Verhältnis zu anderen und Aufhebung von Rechtsvorschriften
