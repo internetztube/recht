@@ -573,6 +573,12 @@ VIII. Schlußvorschriften
 Anlage 1
 (Anm.: Anlage (Querformat) nicht darstellbar!)
 
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40040523","since":"1941-03-29","amended_by":"DJ S 405/1941"} -->
+
+Anlage 2
+(Anm.: Anlage (Querformat) nicht darstellbar!)
+
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40040525","since":"1941-01-01"} -->
 
