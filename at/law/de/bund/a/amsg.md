@@ -665,7 +665,7 @@ zu enthalten.
 - 5. die Mitgliedschaft in einer Personenvereinigung, wenn der Mitgliedsbeitrag in einem Jahr 5 Millionen Schilling übersteigt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12108647","since":"1994-07-01"} -->
+<!-- {"label":"§ 48","id":"NOR40013475","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Kreditaufnahmen
 § 48. (1) Das Arbeitsmarktservice darf über Beschluß des Verwaltungsrates mit Zustimmung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen Kredite aufnehmen, wenn
@@ -685,7 +685,7 @@ Sonderbewertungsrechte
 (2) Ebenso ist das Arbeitsmarktservice berechtigt, im Falle von Kreditaufnahmen gemäß § 48 Abs. 1 Z 1 den Ersatzanspruch gegen den Bund gemäß § 48 Abs. 6 in voller Höhe der aushaftenden Kreditschuld zu aktivieren.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12108649","since":"1994-07-01"} -->
+<!-- {"label":"§ 50","id":"NOR40013476","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Arbeitsmarktrücklage
 § 50. (1) Das durch Überweisungen des Bundes gemäß § 1 Abs. 2 Z 9 in Verbindung mit § 6 Abs. 4 des Arbeitsmarktpolitikfinanzierungsgesetzes entstehende Vermögen ist durch Bildung einer besonderen Rücklage (Arbeitsmarktrücklage) zu binden.
@@ -694,7 +694,7 @@ Arbeitsmarktrücklage
 (4) Die Rücklage ist gewinnbringend so anzulegen, daß die Zwecke gemäß § 1 Abs. 1 Z 4 in Verbindung mit § 6 Abs. 4 des Arbeitsmarktpolitikfinanzierungsgesetzes sowie die Zwecke gemäß Abs. 2 und 3 und § 51 erfüllt werden können. Die Einnahmen aus Provisionen für Haftungen sind der Haftungsrücklage zuzuführen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12108650","since":"1994-07-01"} -->
+<!-- {"label":"§ 51","id":"NOR40013477","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Auflösung der Rücklage
 § 51. (1) Das Arbeitsmarktservice darf die Arbeitsmarktrücklage jährlich im Höchstausmaß von 1,5 vH der im Bundesfinanzgesetz für das jeweilige Jahr veranschlagten Einnahmen aus Arbeitslosenversicherungsbeiträgen (§ 1 Abs. 1 Z 1 des Arbeitsmarktpolitikfinanzierungsgesetzes) auflösen und die dadurch freiwerdenden Mittel für Baumaßnahmen und die Ausstattung von Geschäftsstellen des Arbeitsmarktservice heranziehen, wenn es für die Durchführung des Kundendienstes des Arbeitsmarktservice erforderlich ist.
@@ -800,17 +800,16 @@ Auflösung der Rücklage
 (3) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und Vollmachten sind von den Stempelgebühren des Bundes befreit.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12108663","since":"1995-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR40014580","since":"2001-01-01","amended_by":"BGBl. I Nr. 141/2000"} -->
 
-8. TEIL
-Übergangsbestimmungen
-1. HAUPTSTÜCK
-Übergang bestehender Rechte und Pflichten auf das
-Arbeitsmarktservice
+**8. TEIL**
+**Übergangsbestimmungen**
+**1. HAUPTSTÜCK**
+**Übergang bestehender Rechte und Pflichten auf das Arbeitsmarktservice**
 § 62. (1) Das Arbeitsmarktservice ist der Rechtsnachfolger des Fonds der Arbeitsmarktverwaltung (§ 64 des Arbeitslosenversicherungsgesetzes 1977) und des Bundes, soweit dieser für Zwecke der Arbeitsmarktverwaltung Rechte erworben hat bzw. Pflichten eingegangen ist. Die wechselseitigen Verpflichtungen des Fonds und des Bundes, die mit Ablauf des 31. Dezember 1993 unter Berücksichtigung des Bundesrechnungsabschlusses 1993 bestanden, erlöschen.
 (2) Das in der Anlage angeführte, im Eigentum des Bundes stehende und ausschließlich dem Aufgabenbereich der Arbeitsmarktverwaltung gewidmete Vermögen geht mit 1. Jänner 1995 unentgeltlich in das Eigentum des Arbeitsmarktservice über.
 (3) Der Bundesminister für Finanzen hat auf Verlangen des Arbeitsmarktservice eine Bescheinigung über das Eigentumsrecht an den in der Anlage angeführten Vermögensbestandteilen auszustellen. Eine solche Bescheinigung gilt als öffentliche Urkunde im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39.
-(4) Für die Nutzung von Räumlichkeiten in Gebäuden, die im Eigentum des Bundes stehen und nicht ausschließlich dem Aufgabenbereich der Arbeitsmarktverwaltung gewidmet sind, ist kein Nutzungsentgelt zu entrichten, sofern sie nicht im Nutzungsrecht der Bundesimmobiliengesellschaft stehen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 141/2000)
 (5) Der Übergang der Bestandsverhältnisse im Wege der Gesamtrechtsnachfolge stellt keine Veräußerung im Sinne des § 12a Abs. 1 des Mietrechtsgesetzes, BGBl. Nr. 520/1981, und keine Änderung der rechtlichen und wirtschaftlichen Einflußmöglichkeiten im Sinne des § 12a Abs. 3 leg. cit. dar.
 
 ## § 63
