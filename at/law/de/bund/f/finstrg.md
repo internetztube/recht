@@ -1536,13 +1536,13 @@ Vollzug der Freiheitsstrafen (Ersatzfreiheitsstrafen).
 (6) Wird gegen die Verhängung einer Freiheitsstrafe Beschwerde an den Verfassungsgerichtshof oder an den Verwaltungsgerichtshof eingebracht, so ist mit dem Vollzug dieser Strafe bis zur Entscheidung des Gerichtshofes zuzuwarten, es sei denn, daß Fluchtgefahr (§ 86 Abs. 1 lit. a und Abs. 2) besteht.
 
 ## Art. 1 § 176
-<!-- {"label":"Art. 1 § 176","id":"NOR12043206","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 176","id":"NOR12056906","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 § 176. (1) Ist ein dem Wesen der Freiheitsstrafe entsprechender Strafvollzug wegen einer Krankheit oder Verletzung, wegen Invalidität oder eines sonstigen körperlichen oder geistigen Schwächezustandes des Bestraften nicht durchführbar, so hat die Finanzstrafbehörde erster Instanz den Strafvollzug so lange aufzuschieben, bis dieser Zustand aufgehört hat.
 (2) Ist die bestrafte Person schwanger oder hat sie entbunden, so hat die Finanzstrafbehörde den Strafvollzug bis zum Ablauf der sechsten Woche nach der Entbindung und darüber hinaus solange aufzuschieben, als sich das Kind in der Pflege der Bestraften befindet, höchstens aber bis zum Ablauf eines Jahres nach der Entbindung. Die Strafe ist jedoch zu vollziehen, sobald es die Bestrafte selbst verlangt, vom Strafvollzug keine Gefährdung ihrer Gesundheit oder des Kindes zu besorgen und ein dem Wesen der Freiheitsstrafe entsprechender Vollzug durchführbar ist.
 (3) Stellt sich nachträglich heraus, daß der Strafvollzug wegen eines der in den Abs. 1 und 2 bezeichneten Umstände aufzuschieben gewesen wäre und bestehen die den Aufschub begründenden Umstände fort, so sind die Abs. 1 und 2 dem Sinne nach anzuwenden.
 (4) Auf Antrag des Standeskörpers darf aus militärdienstlichen Gründen eine Freiheitsstrafe nicht vollzogen werden
-- a) an Wehrpflichtigen, die einen Präsenzdienst gemäß § 28 des Wehrgesetzes leisten,
+- a) an Soldaten, die den Grundwehrdienst oder Truppenübungen oder die ersten sechs Monate des Ausbildungsdienstes leisten,
 - b) an Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, im Falle eines Einsatzes des Bundesheeres nach § 2 Abs. 1 des Wehrgesetzes oder im Falle der unmittelbaren Vorbereitung dieses Einsatzes.
 
 ## Art. 1 § 177
