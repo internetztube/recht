@@ -36,10 +36,10 @@ language_status: "official"
 (3) Im Rahmen ihrer Aufsichtspflicht nach § 7 Abs. 1 kann auch die zuständige Rechtsanwaltskammer von den in Österreich tätigen dienstleistenden europäischen Rechtsanwälten den Nachweis ihrer Berechtigung nach § 1 verlangen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40007621","since":"2000-05-24"} -->
+<!-- {"label":"§ 4","id":"NOR40045486","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 **Rechte und Pflichten**
-§ 4. (1) Bei Ausübung einer Tätigkeit, die mit der Vertretung oder Verteidigung eines Mandanten im Bereich der Rechtspflege oder vor Behörden zusammenhängt, haben dienstleistende europäische Rechtsanwälte die Stellung eines in die Liste der Rechtsanwälte einer österreichischen Rechtsanwaltskammer eingetragenen Rechtsanwalts, insbesondere dessen Rechte und Pflichten, soweit diese nicht die Zugehörigkeit zu einer Rechtsanwaltskammer oder den Kanzleisitz betreffen. Vor der erstmaligen Ausübung einer derartigen Tätigkeit in Österreich haben sie die zuständige Rechtsanwaltskammer (§ 7 Abs. 1) schriftlich zu verständigen.
+§ 4. (1) Bei Ausübung einer Tätigkeit, die mit der Vertretung oder Verteidigung eines Mandanten im Bereich der Rechtspflege oder vor Behörden zusammenhängt, haben dienstleistende europäische Rechtsanwälte die Stellung eines in die Liste der Rechtsanwälte einer österreichischen Rechtsanwaltskammer eingetragenen Rechtsanwalts, insbesondere dessen Rechte und Pflichten, soweit diese nicht die Zugehörigkeit zu einer Rechtsanwaltskammer oder den Kanzleisitz betreffen. Vor dem erstmaligen Einschreiten im Sprengel einer Rechtsanwaltskammer haben sie die jeweils zuständige Rechtsanwaltskammer (§ 7 Abs. 1) schriftlich zu verständigen.
 (2) Bei der Ausübung sonstiger rechtsanwaltlicher Tätigkeiten haben dienstleistende europäische Rechtsanwälte die in Österreich geltenden Regeln für die Ausübung der Rechtsanwaltschaft soweit einzuhalten, als sie von ihnen als dienstleistende Rechtsanwälte beachtet werden können, und nur insoweit, als ihre Einhaltung objektiv gerechtfertigt ist, um eine ordnungsgemäße Ausübung der Tätigkeit des Rechtsanwalts sowie die Beachtung der Würde des Berufes und der Unvereinbarkeiten zu gewährleisten.
 
 ## § 5
@@ -205,7 +205,7 @@ language_status: "official"
 § 25. Die Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse des Bewerbers betreffende staatliche Prüfung, mit der seine Fähigkeit, den Beruf eines Rechtsanwalts in Österreich auszuüben, beurteilt werden soll. Die Eignungsprüfung muß dem Umstand Rechnung tragen, dass der Bewerber in einem Staat, der Mitglied der Europäischen Union oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, über eine berufliche Qualifikation zur Ausübung eines Anwaltsberufs verfügt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40007643","since":"2000-05-24"} -->
+<!-- {"label":"§ 26","id":"NOR40045487","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 **Prüfungskommission**
 § 26. (1) Die Eignungsprüfung ist vor einem Senat der Rechtsanwaltsprüfungskommission (§ 3 des Rechtsanwaltsprüfungsgesetzes - RAPG, BGBl. Nr. 556/1985) abzulegen.
@@ -213,7 +213,7 @@ language_status: "official"
 - 1. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Wien für Bewerber aus dem Königreich Dänemark, aus der Bundesrepublik Deutschland, aus der Republik Finnland, aus der Republik Island, aus dem Königreich Norwegen und aus dem Königreich Schweden;
 - 2. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Graz für Bewerber aus der Griechischen Republik, aus dem Königreich Spanien, aus der Italienischen Republik und der Portugiesischen Republik;
 - 3. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Linz für Bewerber aus der Französischen Republik, aus dem Vereinigten Königreich Großbritannien und Nordirland und aus Irland;
-- 4. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Innsbruck für Bewerber aus dem Königreich Belgien, dem Großherzogtum Luxemburg, dem Königreich der Niederlande und dem Fürstentum Liechtenstein.
+- 4. die Rechtsanwaltsprüfungskommission beim Oberlandesgericht Innsbruck für Bewerber aus dem Königreich Belgien, dem Großherzogtum Luxemburg, dem Königreich der Niederlande, dem Fürstentum Liechtenstein und der Schweizerischen Eidgenossenschaft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40007644","since":"2000-05-24"} -->
