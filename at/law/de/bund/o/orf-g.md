@@ -1,0 +1,398 @@
+---
+title: "ORF-Gesetz"
+short: "ORF-G"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 379/1984"
+source_id: "10000785"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# ORF-Gesetz
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12010882","since":"1984-09-29"} -->
+
+§ 2. (1) Der Österreichische Rundfunk hat durch die Herstellung und Sendung von Hörfunk- und Fernsehprogrammen sowie durch die Planung, die Errichtung und den Betrieb der hiefür notwendigen technischen Einrichtungen, insbesondere von Studios und Sendeanlagen, vor allem zu sorgen für
+- 1. die umfassende Information der Allgemeinheit über alle wichtigen politischen, wirtschaftlichen, kulturellen und sportlichen Fragen durch
+  - a) objektive Auswahl und Vermittlung von Nachrichten und Reportagen, einschließlich der Berichterstattung über die Tätigkeit der gesetzgebenden Organe und der Übertragung ihrer Verhandlungen,
+  - b) Wiedergabe und Vermittlung von für die Allgemeinheit wesentlichen Kommentaren, Standpunkten und kritischen Stellungnahmen unter angemessener Berücksichtigung der Vielfalt der im öffentlichen Leben vertretenen Meinungen,
+  - c) eigene Kommentare und Sachanalysen unter Wahrung des Grundsatzes der Objektivität;
+- 2. die Verbreitung von Volks- und Jugendbildung unter besonderer Beachtung der Förderung der Schul- und Erwachsenenbildung sowie des Verständnisses für alle Fragen des demokratischen Zusammenlebens;
+- 3. die Vermittlung und Förderung von Kunst und Wissenschaft;
+- 4. die Darbietung von einwandfreier Unterhaltung;
+- 5. die Förderung des Interesses der Bevölkerung an aktiver sportlicher Betätigung.
+(2) Der Österreichische Rundfunk hat bei Erfüllung seiner öffentlichen Aufgaben auf die Grundsätze der österreichischen Verfassungsordnung, inbesondere auf die bundesstaatliche Gliederung nach dem Grundsatz der Gleichbehandlung der Länder sowie auf die Grundsätze der Freiheit der Kunst, der Objektivität und Unparteilichkeit der Berichterstattung, der Berücksichtigung der Meinungsvielfalt und der Ausgewogenheit der Programme, Bedacht zu nehmen. Die Unabhängigkeit gemäß den Bestimmungen dieses Bundesgesetzes von Personen und Organen des Österreichischen Rundfunks ist zu gewährleisten. (BGBl. Nr. 246/1984, Art. I Z 1)
+(3) Bei der Planung des Gesamtprogramms ist die Bedeutung der gesetzlich anerkannten Kirchen und Religionsgesellschaften angemessen zu berücksichtigen.
+(4) Vor allem die künstlerischen, volksbildenden und staatspolitischen Sendungen des Hörfunks und des Fernsehens haben sich durch hohes Niveau auszuzeichnen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12010883","since":"1984-09-29"} -->
+
+§ 3. (1) Der Österreichische Rundfunk hat unter Mitwirkung aller Studios für mindestens drei Programme des Hörfunks und mindestens zwei Programme des Fernsehens zu sorgen, wobei anzustreben ist, daß alle zum Betrieb eines Rundfunkempfanggerätes (Hörfunk und Fernsehen) berechtigten Bewohner des Bundesgebietes gleichmäßig und ständig in bezug auf Programm- und Empfangsqualität nach Maßgabe der technischen Entwicklung und der wirtschaftlichen Tragbarkeit angemessen versorgt werden.
+(2) Eines der Programme des Hörfunks ist ein Regionalprogramm, das von den Länderstudios gestaltet wird. In den Programmen des Fernsehens sind die Interessen der Länder zu berücksichtigen. Die Beiträge werden von den Landesintendanten festgelegt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12010884","since":"1984-09-29"} -->
+
+§ 4. Der Österreichische Rundfunk hat im Auftrag der Bundesregierung und auf Rechnung des Bundes unter Bedachtnahme auf § 2 Abs. 1 einen ausreichenden Auslandsdienst auf Kurzwelle zu gestalten und zu besorgen. Mit der Leitung des Auslandsdienstes ist vom Generalintendanten im Einvernehmen mit der Bundesregierung ein Intendant des Auslandsdienstes unter Bedachtnahme auf die §§ 13 und 14 zu betrauen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12010885","since":"1984-09-29"} -->
+
+§ 5. (1) Der Österreichische Rundfunk hat einen Teil seiner Sendezeit an die im Nationalrat vertretenen politischen Parteien und an Interessenverbände zu vergeben. Dieser Teil darf je Programm 1 vH der Sendezeit nicht überschreiten und ist auf die Bewerber um die Zuteilung dieser Sendezeit entsprechend ihrer Bedeutung im öffentlichen Leben aufzuteilen. Der Österreichische Rundfunk hat die Veröffentlichung einer Belangsendung im Hörfunk oder im Fernsehen davon abhängig zu machen, daß ihm ein Bevollmächtigter genannt wird. (BGBl. Nr. 314/1981, Art. III Abs. 1 Z 1)
+(2) Der Österreichische Rundfunk hat Bundes- und Landesbehörden für Aufrufe in Krisen- und Katastrophenfällen und andere wichtige Meldungen an die Allgemeinheit zu jeder Zeit die notwendige und zweckentsprechende Sendezeit kostenlos zur Verfügung zu stellen.
+(3) Der Österreichische Rundfunk kann im Rahmen seiner Hörfunk- und Fernsehprogramme Sendezeiten gegen Bezahlung für kommerzielle Werbung vergeben.
+(4) Eines der Programme des Hörfunks hat von Werbesendungen frei zu bleiben; den Umfang der Werbesendungen (Spots, Kurzsendungen und gestaltete Werbesendungen einschließlich gestalteter An- und Absagen von Patronanzsendungen) in den übrigen Programmen setzt auf Vorschlag des Generalintendanten das Kuratorium fest, jedoch dürfen die Werbesendungen im Wochendurchschnitt im Fernsehen in beiden Programmen die tägliche Dauer von insgesamt 20 Minuten und im Hörfunk insgesamt die tägliche Dauer von 120 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind. Sendezeiten für kommerzielle Werbung an Sonntagen, gesetzlichen Feiertagen, am Aschermittwoch, Gründonnerstag, Karfreitag und 2. November dürfen überhaupt nicht, am 24. und 31. Dezember nur vor 13.00 Uhr vergeben werden. Werden dieselben Werbesendungen zur gleichen Zeit in mehreren Programmen gesendet, so sind sie nicht mehrfach zu zählen. Ferner sind Werbesendungen, die in Lokalprogrammen des Hörfunks gesendet werden, nur einmal zu zählen. Werbesendungen für Tabakwaren und Spirituosen sowie unter der Wahrnehmungsgrenze liegende Werbesendungen sind unzulässig. Das Kuratorium kann auf Vorschlag des Bundesministers für Gesundheit und Umweltschutz weitere im Interesse der Volksgesundheit notwendige Beschränkungen hinsichtlich der kommerziellen Werbung festlegen.
+(5) Sendungen nach den Abs. 1 und 3 sind in der An- und Absage entsprechend zu kennzeichnen.
+(6) Abs. 4 ist auf Patronanzsendungen nicht anzuwenden, soweit es sich dabei nicht um gestaltete An- und Absagen handelt. Weiters ist Abs. 4 auch auf Sendungen nicht anzuwenden, die von einem Gericht oder von der Kommission (§ 29) angeordnet werden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12010886","since":"1984-09-29"} -->
+
+**ABSCHNITT II**
+**Organe des Österreichischen Rundfunks**
+§ 6. (1) Die Organe des Österreichischen Rundfunks sind:
+- 1. das Kuratorium (§§ 7 und 8),
+- 2. der Generalintendant (§§ 9 und 10),
+- 3. die Hörer- und Sehervertretung (§§ 15 und 16),
+- 4. die Prüfungskommission (§ 31).
+(2) Die Mitglieder der Kollegialorgane gemäß Abs. 1 sind bei der Ausübung ihrer Funktion im Österreichischen Rundfunk an keine Weisungen und Aufträge gebunden; sie haben ausschließlich die sich aus den Gesetzen und der Geschäftsordnung ergebenden Pflichten zu erfüllen.
+(3) Die Funktion als Mitglied des Kuratoriums und der Hörer- und Sehervertretung ist ein Ehrenamt. Die Mitglieder haben Anspruch auf Ersatz von angemessenen Reisekosten und Barauslagen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12010887","since":"1984-09-29"} -->
+
+§ 7. (1) Die Mitglieder des Kuratoriums werden nach Maßgabe der nachfolgenden Bestimmungen bestellt: (BGBl. Nr. 246/1984, Art. I Z 2)
+- 1. Sechs Mitglieder, die von der Bundesregierung unter Berücksichtigung des Stärkeverhältnisses der politischen Parteien im Nationalrat unter Bedachtnahme auf deren Vorschläge bestellt werden, wobei jede im Hauptausschuß des Nationalrates vertretene Partei durch mindestens ein Mitglied im Kuratorium vertreten sein muß;
+- 2. neun Mitglieder bestellen die Länder, wobei jedem Land das Recht auf Bestellung eines Mitgliedes zukommt; (BGBl. Nr. 246/1984, Art. I Z 3)
+- 3. neun Mitglieder bestellt die Bundesregierung; (BGBl. Nr. 246/1984, Art. I Z 3)
+- 4. sechs Mitglieder bestellt die Hörer- und Sehervertretung;
+- 5. fünf Mitglieder werden unter Anwendung des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, vom Zentralbetriebsrat bestellt.
+(2) Bei der Bestellung der Mitglieder gemäß Abs. 1 Z 3 bis 5 ist darauf zu achten, daß diese keine im Art. 147 Abs. 4 B-VG genannte Funktion bekleiden.
+(3) Die Funktionsperiode des Kuratoriums dauert drei Jahre vom Tag seines ersten Zusammentretens an gerechnet, jedenfalls aber bis zu dem Tag, an dem das neu bestellte Kuratorium zusammentritt. Die Mitglieder können vom bestellenden Organ nur dann vorzeitig abberufen werden, wenn sich in der Zusammensetzung dieses Organs seit der Bestellung eine Änderung ergeben hat. Im Fall des vorzeitigen Ausscheidens ist unverzüglich ein neues Mitglied für den Rest der Funktionsperiode zu bestellen.
+(4) Wenn die zur Bestellung von Mitgliedern des Kuratoriums berechtigten Organe gemäß Abs. 1 von diesem Recht keinen Gebrauch machen und keine Mitglieder bestellen, so bleiben bei einer Feststellung der Beschlußfähigkeit des Kuratoriums gemäß Abs. 5 die nicht bestellten Mitglieder außer Betracht.
+(5) Das Kuratorium gibt sich seine Geschäftsordnung selbst. Es wählt aus seiner Mitte einen Vorsitzenden und einen Vorsitzenden-Stellvertreter. Die Sitzungen des Kuratoriums werden von dessen Vorsitzenden einberufen; der Vorsitzende ist zur unverzüglichen Einberufung des Kuratoriums verpflichtet, wenn dies von einem Drittel seiner Mitglieder oder vom Generalintendanten schriftlich unter Beifügung des Entwurfes einer Tagesordnung verlangt wird. Es ist bei Anwesenheit von mindestens der Hälfte seiner Mitglieder beschlußfähig. Es faßt – mit Ausnahme der Beschlüsse gemäß § 9 Abs. 1 und 4 – seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Der Vorsitzende stimmt mit; bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Bei Beschlüssen gemäß § 20 Abs. 1 und 2 sind die vom Zentralbetriebsrat bestellten Mitglieder des Kuratoriums nicht stimmberechtigt und bei der Feststellung der Beschlußfähigkeit nicht mitzuzählen.
+(6) Der Generalintendant und der Vorsitzende der Hörer- und Sehervertretung oder sein Vertreter haben das Recht, an den Sitzungen des Kuratoriums mit beratender Stimme teilzunehmen.
+(7) Für die Dauer einer Sitzung kann sich im Falle der Verhinderung ein Mitglied des Kuratoriums durch ein anderes Mitglied in allen seinen Rechten vertreten lassen. Das verhinderte Mitglied hat eine solche Vertretung dem Vorsitzenden des Kuratoriums schriftlich mitzuteilen.
+(8) Wenn das Kuratorium in einer Angelegenheit des § 8 Abs. 1 Z 2 bis 13 und Abs. 2 innerhalb von drei Monaten nach der erstmaligen Befassung nicht entscheidet, ist dies von der Kommission (§ 25) unverzüglich festzustellen. Ist innerhalb von vier Wochen nach dieser Feststellung noch immer keine Erledigung erfolgt, stellt die Kommission die Auflösung des Kuratoriums fest. In diesem Fall ist das Kuratorium unverzüglich neu zu bestellen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12010888","since":"1984-09-29"} -->
+
+§ 8. (1) Dem Kuratorium obliegt, abgesehen von den sonstigen ihm durch dieses Bundesgesetz übertragenen Aufgaben,
+- 1. die Bestellung und Abberufung des Generalintendanten;
+- 2. die Vertretung des Österreichischen Rundfunks gegenüber dem Generalintendanten, insbesondere die Geltendmachung von Haftungsansprüchen;
+- 3. die Bestellung und Abberufung der Direktoren, der Intendanten und Landesintendanten; (BGBl. Nr. 246/1984, Art. I Z 4)
+- 4. die Genehmigung langfristiger Pläne für Programm, Technik und Finanzen und von Stellenplänen;
+- 5. die Beschlußfassung über die Festsetzung des Programmentgeltes (§ 10 Abs. 2 Z 8 und § 20) sowie die Genehmigung von Tarifwerken des Werbefunks (§ 10 Abs. 2 Z 8);
+- 6. die Genehmigung des Abschlusses von Kollektivverträgen, Vertragswerken mit kollektivvertragsähnlicher Wirkung und des Redakteurstatuts;
+- 7. die Beschlußfassung über eine Dienstordnung für den Österreichischen Rundfunk;
+- 8. die Beschlußfassung über Maßnahmen, die aufgrund von Prüfungsberichten zu ergreifen sind, einschließlich der Veröffentlichung von Prüfungsberichten;
+- 9. die Prüfung und Genehmigung des Rechnungsabschlusses sowie die Entlastung des Generalintendanten;
+- 10. die Beratung von grundsätzlichen Problemen des Rundfunks und seiner Programmgestaltung, die Entgegennahme von Berichten des Generalintendanten sowie die Beschlußfassung über Empfehlungen hiezu;
+- 11. die Entscheidung über die Vergabe von Sendezeit an Interessenverbände (§ 5 Abs. 1);
+- 12. die Beschlußfassung über Beschränkungen für kommerzielle Werbesendungen (§ 5 Abs. 4);
+- 13. die Bestellung der Mitglieder der Prüfungskommission (§ 31 Abs. 1) und die Erteilung von Prüfungsaufträgen an diese.
+(2) Weiters ist die Zustimmung des Kuratoriums in den nachstehend angeführten Fällen notwendig:
+- 1. zu den vom Generalintendanten zu erlassenden allgemeinen Richtlinien für die Programmgestaltung, Programmerstellung und Programmkoordinierung in Hörfunk und Fernsehen (§ 10 Abs. 2 Z 1);
+- 1a. zu den unter Beachtung der langfristigen Programmpläne (Abs. 1 Z 4) und der Programmrichtlinien (Z 1) vom Generalintendanten im Zusammenwirken mit dem Hörfunk- und den Fernseh-Intendanten zu erstellenden und dem Kuratorium bis zum 15. November jeweils für das folgende Kalenderjahr vorzulegenden Sendeschemen für Hörfunk und Fernsehen (Jahressendeschemen); (BGBl. Nr. 246/1984, Art. I Z 5)
+- 2. zum Erwerb, zur Veräußerung oder Belastung von Liegenschaften;
+- 3. zur Übernahme von Bürgschaften;
+- 4. zur Vornahme aller Geschäfte, die eine dauernde Belastung oder eine über den Rahmen des gewöhnlichen Geschäftsbetriebes hinausgehende Verpflichtung mit sich bringen, soweit diese nicht ohnedies im Rahmen der jährlichen Finanzpläne genehmigt wurden;
+- 5. zur Festsetzung der für jedes Geschäftsjahr aufzustellenden und dem Kuratorium bis zum 15. November vorzulegenden Ausgabenetats und Stellenpläne für das folgende Kalenderjahr und seiner Bedeckung (Finanz- und Stellenplan); (BGBl. Nr. 246/1984, Art. I Z 6)
+- 6. zu Investitionsprogrammen und zur Vornahme von Neubauten, Umbauten, Neuanschaffungen und sonstigen Investitionen außerhalb der genehmigten und in Kraft befindlichen Investitionsprogramme, soweit sie nicht laufende Betriebsausgaben darstellen und ihr Wert im Einzelfall 1 Million Schilling bzw. im Geschäftsjahr insgesamt 3 Millionen Schilling übersteigt;
+- 7. zur Einführung bleibender sozialer Maßnahmen;
+- 8. zur Aufnahme von Krediten über 3 Millionen Schilling;
+- 9. zum Erwerb und zur Veräußerung von Patent- und von Verwertungsrechten an Urheberrechten, deren Wert im Einzelfall 1 Million Schilling übersteigt;
+- 10. zur Festsetzung der Zuständigkeitsverteilung im Fernsehen (§ 10 Abs. 4). (BGBl. Nr. 246/1984, Art. I Z 7)
+(3) Die Mitglieder des Kuratoriums sind befugt, den Generalintendanten, die Direktoren, die Intendanten und die Landesintendanten im Rahmen der Sitzungen des Kuratoriums über alle von ihnen zu besorgenden Aufgaben des Österreichischen Rundfunks zu befragen und alle einschlägigen Auskünfte zu verlangen. (BGBl. Nr. 246/1984, Art. I Z 4)
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12010889","since":"1984-09-29"} -->
+
+§ 9. (1) Der Generalintendant wird vom Kuratorium für die Dauer von 4 Jahren mit Zweidrittelmehrheit bestellt.
+(2) Kommt das Kuratorium seiner Pflicht gemäß Abs. 1 nicht innerhalb von zwei Monaten nach dem Ende der Ausschreibungsfrist nach, so hat es mit einfacher Mehrheit der abgegebenen Stimmen unter Bedachtnahme auf § 13 aus dem Kreis der Bewerber um die betreffende Funktion für die Dauer von höchstens drei Monaten eine Person mit der vorläufigen Führung dieser Geschäfte zu betrauen. In diesem Fall ist die betreffende Funktion unverzüglich neuerlich öffentlich auszuschreiben. Kommt es auch innerhalb dieser drei Monate zu keiner Entscheidung gemäß Abs. 1, so erfolgt die definitive Bestellung für den Rest der Funktionsperiode mit einfacher Mehrheit.
+(3) Der Generalintendant ist außer an die sich aus den Gesetzen oder aus den Beschlüssen des Kuratoriums ergebenden Pflichten an keinerlei Weisungen und Aufträge gebunden.
+(4) Der Generalintendant kann vom Kuratorium nur mit Zweidrittelmehrheit abberufen werden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12010890","since":"1984-09-29"} -->
+
+§ 10. (1) Der Generalintendant besorgt die Führung der Geschäfte des Österreichischen Rundfunks und vertritt ihn gerichtlich und außergerichtlich.
+(2) Dem Generalintendanten obliegt insbesondere
+- 1. die Festlegung allgemeiner Richtlinien für die Programmgestaltung, Programmerstellung und Programmkoordinierung im Hörfunk und Fernsehen sowie die Erstellung der Jahressendeschemen jeweils mit Zustimmung des Kuratoriums (§ 8 Abs. 2 Z 1 und 1a); (BGBl. Nr. 246/1984, Art. I Z 8)
+- 2. die Ausschreibung der Posten von Direktoren, Intendanten und Landesintendanten; (BGBl. Nr. 246/1984, Art. I Z 4)
+- 3. die Erstattung von Vorschlägen an das Kuratorium für die Bestellung und Abberufung von Direktoren, Intendanten und Landesintendanten, bei letzteren nach Einholung einer Stellungnahme des betreffenden Landes; (BGBl. Nr. 246/1984, Art. I Z 4)
+- 4. die Erteilung von Prokura und Handlungsvollmacht an Direktoren, Intendanten und leitende Angestellte; (BGBl. Nr. 246/1984, Art. I Z 4)
+- 5. die Kontrolle der Tätigkeit der Direktoren, Intendanten und Landesintendanten sowie die Koordinierung ihrer Tätigkeit, vor allem auch hinsichtlich der Programmpläne für Hörfunk und Fernsehen unter Berücksichtigung der bundesstaatlichen Gliederung durch die Mitwirkung aller Studios; (BGBl. Nr. 246/1984, Art. I Z 4)
+- 6. die Ausarbeitung von Vorschlägen an das Kuratorium für langfristige Pläne für Programm, Technik, Finanzen und für Stellenpläne im Zusammenwirken mit den Direktoren, Intendanten und Landesintendanten; (BGBl. Nr. 246/1984, Art. I Z 4)
+- 7. die Festsetzung der Geschäftsverteilung gemäß Abs. 3;
+- 8. die Erstattung von Vorschlägen über die Festsetzung des Programmentgelts (§ 8 Abs. 1 Z 5 und § 20) und des Tarifwerkes des Werbefunks (§ 8 Abs. 1 Z 5) an das Kuratorium;
+- 9. die Vollziehung der Beschlüsse des Kuratoriums;
+- 10. die Festsetzung der Zuständigkeitsverteilung im Fernsehen mit Zustimmung des Kuratoriums gemäß Abs. 4. (BGBl. Nr. 246/1984, Art. I Z 9)
+(3) Der Generalintendant hat jene Geschäfte, die weder dem Kuratorium noch der Hörer- und Sehervertretung noch ihm selbst vorbehalten sind, unter Wahrung des § 11 so zu verteilen, daß eine initiative Führung der wesentlichen Sach- und Gebietsbereiche ermöglicht wird.
+(4) Der Generalintendant hat mit Zustimmung des Kuratoriums und im Zusammenwirken mit den Fernseh-Intendanten diesen ihre Zuständigkeitsbereiche gemäß § 11 Abs. 3 Z 2 und 3 zuzuordnen (Zuständigkeitsverteilung im Fernsehen). (BGBl. Nr. 246/1984, Art. I Z 10)
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12010891","since":"1984-09-29"} -->
+
+§ 11. (1) Die Direktoren, Intendanten und Landesintendanten werden vom Kuratorium auf Vorschlag des Generalintendanten für die Dauer von vier Jahren bestellt. Bestellt das Kuratorium innerhalb von 6 Wochen nach Erstattung von Vorschlägen des Generalintendanten keinen Direktor, Intendanten oder Landesintendanten, so hat der Generalintendant nach Ablauf dieser Frist dem Kuratorium unverzüglich einen neuen Vorschlag vorzulegen. (BGBl. Nr. 246/1984, Art. I Z 4 und 11)
+(2) Es sind zwei Direktoren zu bestellen, und zwar je ein Direktor für
+- 1. die technischen Angelegenheiten des Hörfunks und des Fernsehens (Technischer Direktor);
+- 2. die Verwaltungsangelegenheiten des Hörfunks und des Fernsehens (Kaufmännischer Direktor).
+(3) Es sind drei Intendanten zu bestellen, und zwar je ein Intendant für
+- 1. die Informations- und Programmangelegenheiten des Hörfunks (Hörfunk-Intendant);
+- 2. die durch die Zuständigkeitsverteilung (§ 10 Abs. 4) näher zu bestimmenden Informationsangelegenheiten des Fernsehens (Informations-Intendant des Fernsehens);
+- 3. die durch die Zuständigkeitsverteilung (§ 10 Abs. 4) näher zu bestimmenden Programmangelegenheiten des Fernsehens (Programm-Intendant des Fernsehens). (BGBl. Nr. 246/1984, Art. I Z 12)
+(4) Für jedes Landesstudio ist ein Landesintendant zu bestellen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12010892","since":"1984-09-29"} -->
+
+§ 12. (1) Die Intendanten haben im Rahmen der langfristigen Pläne für Programm, Technik und Finanzen, der Stellenpläne und der Jahressendeschemen sowie unter Bedachtnahme auf die §§ 3 Abs. 2 und 12 Abs. 2 in ihrem Zuständigkeitsbereich alle ihnen obliegenden Angelegenheiten (§ 11 Abs. 3) selbständig und eigenverantwortlich zu besorgen. Es steht ihnen frei, unter Bedachtnahme auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit einerseits sowie im Streben nach größtmöglicher Meinungsvielfalt andererseits, Sendungen, Sendereihen und Teile von Sendungen fallweise oder regelmäßig gemeinsam zu gestalten. (BGBl. Nr. 246/1984, Art. I Z 13)
+(2) Die Intendanten sind in Ausübung ihrer Tätigkeit nach Abs. 1 grundsätzlich an keine Weisungen und Aufträge gebunden. Ein Weisungsrecht gegenüber den Intendanten hat der Generalintendant nur insoweit, als dies zur Sicherstellung der Einhaltung der Bestimmungen dieses Bundesgesetzes und der Beschlüsse des Kuratoriums notwendig ist. Solche Weisungen sind unverzüglich dem Kuratorium mitzuteilen. (BGBl. Nr. 246/1984, Art. I Z 4)
+(3) Die Direktoren und die Landesintendanten haben im Rahmen der langfristigen Pläne für Programm, Technik und Finanzen, der Stellenpläne sowie der Jahressendeschemen die laufenden Geschäfte ihres Bereiches selbständig zu führen. Sie sind außer an die Weisungen des Generalintendanten an keine Weisungen und Aufträge gebunden. (BGBl. Nr. 246/1984, Art. I Z 14)
+(4) Die Landesintendanten nehmen die Belange des Österreichischen Rundfunks für das Land wahr, für das sie bestellt sind. Hiebei sind sie für das in ihrem Studiobereich zu gestaltende Regionalprogramm und für alle in ihrem Bereich zu gestaltenden Hörfunk- und Fernsehprogramme verantwortlich. Ihnen unterstehen weiters die Betriebsstätten und Sendeanlagen ihres Studios sowie das dort tätige Personal.
+(5) Die Direktoren, Intendanten und Landesintendanten haben das Recht, vom Kuratorium gehört zu werden, wenn der Generalintendant Vorschlägen von ihrer Seite nicht Rechnung trägt. In diesem Falle sind die Betroffenen den diesbezüglichen Beratungen des Kuratoriums beizuziehen. (BGBl. Nr. 246/1984, Art. I Z 4)
+(6) Die Direktoren, Intendanten und Landesintendanten schlagen die Ausschreibung von Posten, die Aufnahme von geeignetem Personal sowie Personalbeförderungen, Kündigungen und Entlassungen jeweils für ihren Bereich nach Maßgabe der Geschäftsverteilung dem Generalintendanten vor. (BGBl. Nr. 246/1984, Art. I Z 4)
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12010893","since":"1984-09-29"} -->
+
+§ 13. (1) Personen, die im Österreichischen Rundfunk die Funktion des Generalintendanten, eines Direktors, eines Intendanten, eines Landesintendanten oder eines leitenden Angestellten ausüben, müssen folgende Voraussetzungen erfüllen: (BGBl. Nr. 246/1984, Art. I Z 4)
+- 1. sie müssen voll geschäftsfähige Personen sein;
+- 2. sie müssen österreichische Staatsbürger sein; Ausnahmen bedürfen der Genehmigung des Kuratoriums;
+- 3. sie müssen eine entsprechende Vorbildung oder eine fünfjährige einschlägige oder verwandte Berufserfahrung nachweisen können.
+(2) Mit den Funktionen des Generalintendanten, eines Direktors, eines Intendanten oder eines Landesintendanten dürfen Personen nicht betraut werden, die eine der im Art. 147 Abs. 4 B-VG genannten Funktionen innehaben. (BGBl. Nr. 246/1984, Art. I Z 4)
+(3) Zum Generalintendanten, zu Intendanten oder Landesintendanten darf auch nicht bestellt werden, wer eine der im Art. 147 Abs. 4 B-VG bezeichneten Funktionen in den letzten vier Jahren innegehabt hat. (BGBl. Nr. 246/1984, Art. I Z 4)
+(4) Die im Abs. 1 genannten Personen dürfen ohne Genehmigung des Kuratoriums keinen Nebenerwerb ausüben.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12010894","since":"1984-09-29"} -->
+
+§ 14. (1) Sämtliche Stellen im Österreichischen Rundfunk – einschließlich der im § 13 Abs. 1 genannten Funktionen – sind neben der internen Ausschreibung durch Verlautbarung im „Amtsblatt zur Wiener Zeitung“ öffentlich auszuschreiben, soweit es sich nicht um untergeordnete Dienstleistungen handelt. Die Funktion des Generalintendanten ist vom Vorsitzenden des Kuratoriums auszuschreiben.
+(2) Bei der Auswahl von Bewerbern um eine ausgeschriebene Stelle sowie bei der Beförderung von Dienstnehmern ist in erster Linie die fachliche Eignung zu berücksichtigen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12010895","since":"1984-09-29"} -->
+
+§ 15. (1) Zur Wahrung der Interessen der Hörer und Seher ist am Sitz des Österreichischen Rundfunks eine Hörer- und Sehervertretung einzurichten, die aus 35 Mitgliedern besteht.
+(2) Die Hörer- und Sehervertretung ist wie folgt zu bestellen:
+- 1. die Bundeskammer der gewerblichen Wirtschaft, die Präsidentenkonferenz der Landwirtschaftskammern Österreichs und der Österreichische Arbeiterkammertag bestellen je zwei Mitglieder;
+- 2. der Österreichische Gewerkschaftsbund bestellt drei Mitglieder;
+- 3. die Kammern der freien Berufe bestellen gemeinsam ein Mitglied;
+- 4. die römisch-katholische Kirche bestellt ein Mitglied;
+- 5. die evangelische Kirche bestellt ein Mitglied;
+- 6. die Rechtsträger der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (BGBl. Nr. 369/1984) bestellen je ein Mitglied.
+(3) Der Bundeskanzler bestellt 20 weitere Mitglieder, durch die die nachstehenden Bereiche bzw. Gruppen eine besondere Vertretung erhalten sollen: die Wissenschaft, die Volksbildung, die Kunst, der Sport, die Jugend, die älteren Menschen, die Eltern bzw. Familien, die Touristik, die Kraftfahrer sowie die Konsumenten. Bei der Bestellung dieser Mitglieder ist insbesondere auf Vorschläge Bedacht zu nehmen, die von Einrichtungen bzw. Organisationen erstattet werden, die für diese Bereiche bzw. Gruppen repräsentativ sind.
+(4) Der Bundeskanzler hat zu diesem Zweck vor der Bestellung von im Abs. 3 genannten Mitgliedern die in Frage kommenden Einrichtungen und Organisationen durch Verlautbarung in der Wiener Zeitung zur Erstattung von Vorschlägen einzuladen und die eingelangten Vorschläge vor der Bestellung des betreffenden Mitgliedes gleichfalls öffentlich bekanntzumachen. (BGBl. Nr. 80/1975, Art. I Z 2)
+(5) Die Funktionsperiode der Hörer- und Sehervertretung dauert drei Jahre vom Tag ihres ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tag, an dem die neue Hörer- und Sehervertretung zusammentritt.
+(6) Die Hörer- und Sehervertretung gibt sich ihre Geschäftsordnung selbst. Sie wählt aus ihrer Mitte einen Vorsitzenden und einen Vorsitzenden-Stellvertreter.
+(7) Die Hörer- und Sehervertretung ist vom Vorsitzenden wenigstens dreimal jährlich, ansonsten binnen 14 Tagen, wenn dies wenigstens ein Viertel ihrer Mitglieder oder ein Viertel der Mitglieder des Kuratoriums verlangt, zu einer Sitzung einzuberufen.
+(8) Die Hörer- und Sehervertretung faßt ihre Beschlüsse bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit der einfachen Mehrheit der abgegebenen Stimmen. Für Beschlüsse gemäß § 16 Abs. 1 Z 2 ist eine Zweidrittelmehrheit erforderlich. § 7 Abs. 4 gilt sinngemäß.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12010896","since":"1984-09-29"} -->
+
+§ 16. (1) Der Hörer- und Sehervertretung obliegt
+- 1. die Erstattung von Empfehlungen hinsichtlich der Programmgestaltung und von Vorschlägen für den technischen Ausbau;
+- 2. die Bestellung von sechs Mitgliedern des Kuratoriums (§ 7 Abs. 1 Z 4), wobei jedenfalls je ein Mitglied aus den Bereichen der gesetzlich anerkannten Kirchen und Religionsgesellschaften, der Wissenschaft, der Volksbildung, der Kunst und des Sports zu bestellen ist;
+- 3. die Erstellung von Vorschlägen für die Ernennung von vier Mitgliedern der Kommission;
+- 4. die Anrufung der Kommission;
+- 5. die Genehmigung von Beschlüssen des Kuratoriums, mit denen die Höhe des Programmentgelts (Rundfunkentgelt, Fernsehrundfunkentgelt) festgelegt wird.
+(2) Die Hörer- und Sehervertretung ist zur Erfüllung der im Abs. 1 genannten Aufgaben befugt, den Generalintendanten, die Direktoren, die Intendanten und die Landesintendanten über alle von ihnen zu besorgenden Aufgaben des Österreichischen Rundfunks zu befragen und alle einschlägigen Auskünfte zu verlangen. Die Befragten haben die an sie gerichteten Anfragen längstens innerhalb von zwei Monaten schriftlich oder auf Verlangen auch mündlich zu beantworten. Eine Antwort darf nur soweit verweigert werden, als überwiegende Interessen des Österreichischen Rundfunks oder das öffentliche Interesse es erfordern. (BGBl. Nr. 246/1984, Art. I Z 4)
+(3) Hat die Hörer- und Sehervertretung Empfehlungen hinsichtlich der Programmgestaltung erstattet, so hat der Generalintendant innerhalb einer angemessenen, drei Monate nicht überschreitenden Frist der Hörer- und Sehervertretung zu berichten, ob und in welcher Form der Empfehlung entsprochen worden ist oder aus welchen Gründen der Empfehlung nicht gefolgt wird.
+(4) An den Sitzungen der Hörer- und Sehervertretung hat der Generalintendant oder ein von ihm bestellter Vertreter mit beratender Stimme teilzunehmen. Die Hörer- und Sehervertretung ist befugt, auf Grund eines an den Generalintendanten gerichteten Ersuchens die Anwesenheit eines Direktors, eines Intendanten oder eines Landesintendanten zu verlangen. Die Mitglieder des Kuratoriums sind berechtigt, an den Sitzungen der Hörer- und Sehervertretung mit beratender Stimme teilzunehmen. (BGBl. Nr. 246/1984, Art. I Z 4)
+(5) Die Hörer- und Sehervertretung kann – zusätzlich zu der vom Österreichischen Rundfunk selbst durchgeführten Meinungsbefragung – verlangen, daß der Österreichische Rundfunk einmal im Jahr eine repräsentative Teilnehmerbefragung zu von der Hörer- und Sehervertretung festzulegenden Themenbereichen durchführen läßt. Die Ergebnisse aller Meinungsbefragungen des Österreichischen Rundfunks sind der Hörer- und Sehervertretung zur Kenntnis zu bringen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12010897","since":"1984-09-29"} -->
+
+**ABSCHNITT III**
+**Stellung der programmgestaltenden Mitarbeiter des Österreichischen Rundfunks**
+§ 17. (1) Der Österreichische Rundfunk hat die Unabhängigkeit und Eigenverantwortlichkeit aller programmgestaltenden Mitarbeiter sowie die Freiheit der journalistischen Berufsausübung aller journalistischen Mitarbeiter bei Besorgung aller ihnen übertragenen Aufgaben im Rahmen dieses Bundesgesetzes zu beachten. Die journalistischen Mitarbeiter dürfen in Ausübung ihrer Tätigkeit insbesondere nicht verhalten werden, etwas abzufassen oder zu verantworten, was der Freiheit der journalistischen Berufsausübung widerspricht. Aus einer gerechtfertigten Weigerung darf ihnen kein Nachteil erwachsen.
+(2) Programmgestaltende Mitarbeiter im Sinne dieses Bundesgesetzes sind alle Personen, die an der inhaltlichen Gestaltung von Hörfunk- und Fernsehsendungen mitwirken. (BGBl. Nr. 48/1982, Art. I Z 1)
+(3) Journalistische Mitarbeiter im Sinne dieses Bundesgesetzes sind alle Personen, die an der journalistischen Gestaltung von Programmen im Hörfunk und Fernsehen mitwirken, insbesondere Redakteure, Reporter, Korrespondenten und Gestalter. (BGBl. Nr. 48/1982, Art. I Z 1)
+(4) Programmgestaltende und journalistische Mitarbeiter im Sinne diese Bundesgesetzes sind entweder Arbeitnehmer oder freie Mitarbeiter des Österreichischen Rundfunks. (BGBl. Nr. 48/1982, Art. I Z 2)
+(5) Für journalistische und programmgestaltende Mitarbeiter des Österreichischen Rundfunks gelten auch dann, wenn sie in einem Arbeitsverhältnis zum Österreichischen Rundfunk stehen, sofern die vereinbarte oder tatsächlich geleistete Arbeitszeit während eines Zeitraumes von sechs Monaten im Monatsdurchschnitt nicht mehr als vier Fünftel des 4,3fachen der durch Gesetz oder Kollektivvertrag vorgesehenen wöchentlichen Normalarbeitszeit beträgt, folgende Bestimmungen:
+- 1. Befristete Arbeitsverhältnisse können ohne zahlenmäßige Begrenzung und auch unmittelbar hintereinander abgeschlossen werden, ohne daß hiedurch ein Arbeitsverhältnis auf unbestimmte Zeit entsteht.
+- 2. Beabsichtigt das Unternehmen, ein weiteres befristetes Arbeitsverhältnis nicht mehr abzuschließen, so ist der Arbeitnehmer von dieser Absicht schriftlich zu verständigen. Die Verständigung hat, wenn ab Beginn des ersten Arbeitsverhältnisses mit oder ohne Unterbrechungen ein Zeitraum von nicht mehr als drei Jahren verstrichen ist, vier Wochen vor Ende des laufenden Arbeitsverhältnisses zu erfolgen. Beträgt dieser Zeitraum ab Beginn des ersten Arbeitsverhältnisses mehr als drei Jahre, so hat die Verständigung acht Wochen, und wenn der Zeitraum mehr als fünf Jahre beträgt, hat die Verständigung zwölf Wochen vor Ablauf des bestehenden Arbeitsverhältnisses zu erfolgen. Erfolgt die Verständigung nicht oder nicht rechtzeitig, so gebührt ein Entschädigungsanspruch. Dieser beträgt bei einer Verständigungsfrist von vier Wochen 8,33 vH, bei einer Verständigungsfrist von acht Wochen 16,66 vH und bei einer Verständigungsfrist von zwölf Wochen 24,99 vH des vom Österreichischen Rundfunk im letzten Jahr bezogenen Entgelts.
+(BGBl. Nr. 48/1982, Art. I Z 2)
+(6) Erstrecken sich befristete Arbeitsverhältnisse im Sinne des Abs. 5 ab Beginn des ersten Arbeitsverhältnisses mit oder ohne Unterbrechungen über einen Zeitraum von fünf Jahren, so gebührt bei einer gemäß Abs. 5 Z 2 vorgenommenen Beendigung des Arbeitsverhältnisses eine Abfertigung. Diese gebührt auch dann, wenn das Unternehmen die Verständigung unterläßt, jedoch kein weiteres befristetes Arbeitsverhältnis abschließt, oder das Arbeitsverhältnis durch berechtigten vorzeitigen Austritt oder unverschuldete Entlassung des Arbeitnehmers endet. Die Abfertigung beträgt bei einer Dauer von mehr als fünf Jahren ab Beginn des ersten Arbeitsverhältnisses ein Zwölftel, bei einer Dauer von mehr als zehn Jahren ein Neuntel, bei mehr als fünfzehn Jahren ein Sechstel, bei mehr als zwanzig Jahren zwei Neuntel und bei mehr als fünfundzwanzig Jahren ein Drittel jenes Entgelts, das der Arbeitnehmer in den letzten drei Jahren vor Beendigung des Arbeitsverhältnisses erhalten hat. Auf diese Abfertigung ist eine nach anderen Bestimmungen allenfalls gebührende Abfertigung anzurechnen. (BGBl. Nr. 48/1982, Art. I Z 2)
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12010898","since":"1984-09-29"} -->
+
+§ 18. (1) Zur Sicherstellung der im § 17 Abs. 1 für die journalistischen Mitarbeiter niedergelegten Grundsätze ist zwischen dem Österreichischen Rundfunk einerseits und einer nach den Grundsätzen des gleichen, unmittelbaren und geheimen Verhältniswahlrechtes gewählten Vertretung der journalistischen Mitarbeiter andererseits ein Redakteurstatut abzuschließen. An den Verhandlungen über den Abschluß eines Redakteurstatuts sind auch zwei Vertreter der für die journalistischen Mitarbeiter zuständigen Gewerkschaft sowie zwei Vertreter des Zentralbetriebsrates zu beteiligen.
+(2) Ein Redakteurstatut kommt nicht zustande, wenn die journalistischen Mitarbeiter in einer, innerhalb von drei Wochen nach Abschluß der Verhandlungen durchzuführenden, Abstimmung dem Verhandlungsergebnis, das unmittelbar nach Abschluß der Verhandlungen zu veröffentlichen ist, mehrheitlich die Zustimmung verweigern. Zwischen dem Abschluß der Verhandlungen und dem Wirksamwerden des Redakteurstatuts muß ein Zeitraum von mindestens drei Wochen liegen. Hinsichtlich des Stimmrechtes bei einer Abstimmung über das Verhandlungsergebnis gilt Abs. 6.
+(3) Das Redakteurstatut hat insbesondere nähere Bestimmungen zu enthalten über
+- 1. die Sicherstellung der Eigenverantwortlichkeit und der Freiheit der journalistischen Berufsausübung aller journalistischen Mitarbeiter bei der Besorgung der ihnen übertragenen Aufgaben;
+- 2. den Schutz der journalistischen Mitarbeiter gegen jede Verletzung ihrer Rechte;
+- 3. die Mitwirkung an personellen und sachlichen Entscheidungen, welche die journalistischen Mitarbeiter betreffen;
+- 4. Schaffung einer Schiedsinstanz zur Entscheidung von Streitigkeiten aus dem Redakteurstatut.
+(4) Durch das Redakteurstatut dürfen die Rechte der Betriebsräte, überdies durch die Schaffung der vorstehend erwähnten Schiedsinstanz eine gesetzlich vorgesehene Anrufung von Gerichten oder Verwaltungsbehörden nicht berührt werden.
+(5) Die Wahrnehmung der sich aus dem Redakteurstatut ergebenden Rechte der journalistischen Mitarbeiter obliegt den Redakteurssprechern, dem Redakteursausschuß bzw. dem Redakteursrat, die nach Maßgabe der nachfolgenden Bestimmungen für eine Funktionsperiode von zwei Jahren gewählt werden. In jedem Betriebsbereich des Österreichischen Rundfunks (Landesstudios, Hauptabteilungen) wählt eine Versammlung aller journalistischen Mitarbeiter aus ihrer Mitte nach den Grundsätzen des Verhältniswahlrechtes in geheimer Wahl einen Redakteurssprecher. Umfaßt der betreffende Betriebsbereich mehr als zehn journalistische Mitarbeiter, so ist für je angefangene weitere zehn journalistische Mitarbeiter ein weiterer Redakteurssprecher zu wählen.
+(6) Spätestens sechs Wochen vor der Wahl ist vom kaufmännischen Direktor eine Liste der wahlberechtigten journalistischen Mitarbeiter jedes Betriebsbereiches zu erstellen und zu veröffentlichen. Gegen diese Liste kann binnen zwei Wochen Einspruch erhoben werden von Personen, die behaupten, zu Unrecht in die Liste nicht aufgenommen worden zu sein, sowie von Wahlberechtigten, die behaupten, daß andere Personen zu Unrecht in die Liste aufgenommen wurden. Über Einsprüche entscheidet binnen weiterer zwei Wochen der gemäß § 28 Abs. 1 zuständige Senat der Kommission. (BGBl. Nr. 352/1981, Art. I Z 1; BGBl. Nr. 246/1984, Art. I Z 15)
+(7) Die gewählten Redakteurssprecher bilden gemeinsam den Redakteursausschuß, der die im Redakteurstatut vorgesehenen Aufgaben zu erfüllen hat. Der Redakteursausschuß gibt sich seine Geschäftsordnung selbst.
+(8) Der Redakteursausschuß kann aus seiner Mitte nach den Grundsätzen der Verhältniswahl einen Redakteursrat wählen und diesem bestimmte einmalige oder wiederkehrende Aufgaben übertragen; der Redakteursrat ist dem Redakteursausschuß verantwortlich.
+(9) An den Sitzungen des Redakteursausschusses bzw. des Redakteursrates können Sachverständige und Auskunftspersonen bzw. Vertreter der zuständigen Gewerkschaft und des Zentralbetriebsrates mit beratender Stimme teilnehmen, wenn dies der Redakteursausschuß bzw. der Redakteursrat für einzelne Sitzungen oder bis auf Widerruf mit Mehrheit beschließt.
+(10) Die Wahl der Redakteurssprecher ist erstmals von der gewählten Vertretung der journalistischen Mitarbeiter (Abs. 1), in weiterer Folge vom jeweils zuletzt gewählten Redakteursausschuß auszuschreiben. Zwischen der Wahlausschreibung und dem Wahltag müssen mindestens fünf Wochen liegen. Der Tag der Wahlausschreibung ist zugleich der Stichtag für die Wahlberechtigung.
+(11) Die Kündigung eines journalistischen Mitarbeiters kann vom Betriebsrat beim Einigungsamt angefochten werden, wenn sie wegen seiner Tätigkeit als Mitglied des Redakteursausschusses bzw. des Redakteursrates oder wegen seiner Bewerbung um eine solche Funktion bzw. seiner früheren Tätigkeit in einer solchen Funktion erfolgte. Im übrigen gilt § 105 des Arbeitsverfassungsgesetzes sinngemäß.
+(12) Beschlüsse des Redakteursausschusses bzw. des Redakteursrates sind dem Generalintendanten und dem Zentralbetriebsrat bekanntzugeben.
+(13) Den erforderlichen Sachaufwand, der dem Redakteursausschuß bzw. dem Redakteursrat zur Erfüllung seiner durch Gesetz bzw. durch das Redakteurstatut übertragenen Aufgaben entsteht, trägt der Österreichische Rundfunk.
+(14) Bei allen Wahlen und Abstimmungen, an denen sämtliche journalistische Mitarbeiter teilnehmen, ist Briefwahl zulässig.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12010899","since":"1984-09-29"} -->
+
+§ 19. (1) Der Österreichische Rundfunk und der Redakteursausschuß können ein Redakteurstatut gegenseitig jeweils schriftlich mit einer Kündigungsfrist von sechs Monaten aufkündigen. Im Falle der Kündigung sind unverzüglich Verhandlungen über den Abschluß eines neuen Redakteurstatuts aufzunehmen. Zum Abschluß auf Seiten der Dienstnehmer ist der zuletzt gewählte Redakteursausschuß berechtigt.
+(2) Wenn bis zum Ende des vierten Monates nach Aufkündigung des Redakteurstatuts kein neues vereinbart und wirksam wird, so hat ein Schiedsgericht (Abs. 3) binnen sechs Wochen ein Redakteurstatut zu erlassen.
+(3) Dieses Schiedsgericht besteht aus je einem vom Redakteursausschuß und dem Österreichischen Rundfunk bestellten Mitglied sowie einem von diesen beiden Mitgliedern des Schiedsgerichtes innerhalb von einer Woche zu bestellenden außerhalb des Unternehmens stehenden rechtskundigen Vorsitzenden. Können sich die vom Redakteursausschuß und dem Österreichischen Rundfunk bestellten Mitglieder nicht innerhalb einer Woche einigen, so hat der Vorsitzende der Kommission (§ 26) den Vorsitzenden im Schiedsgericht zu bestellen.
+(4) Ein nach Abs. 2 zustande gekommenes Redakteurstatut tritt außer Kraft, sobald ein neues Redakteurstatut vereinbart und wirksam geworden ist.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12010900","since":"1984-09-29"} -->
+
+**ABSCHNITT IV**
+**Programmentgelt**
+§ 20. (1) Mit der Erteilung der Rundfunk-(Fernsehrundfunk)Hauptbewilligung ist für die Dauer ihres Bestehens der Inhaber zum Empfang der Rundfunk- bzw. Fernsehrundfunksendungen des Österreichischen Rundfunks gegen ein fortlaufendes Programmentgelt (Rundfunkentgelt, Fernsehrundfunkentgelt) berechtigt. Die Höhe des Programmentgelts wird vom Kuratorium festgesetzt, wobei dafür zu sorgen ist, daß unter Zugrundelegung einer sparsamen Verwaltung die gesetzmäßigen Aufgaben des Rundfunks kostendeckend erfüllt werden können; hiebei ist auf die gesamtwirtschaftliche Entwicklung Bedacht zu nehmen.
+(2) Der Beschluß, mit dem die Höhe des Programmentgelts festgesetzt wird, bedarf der Genehmigung der Hörer- und Sehervertretung. Wird innerhalb von sechs Monaten nach der Beschlußfassung im Kuratorium von der Hörer- und Sehervertretung kein Einspruch erhoben, so gilt die Genehmigung als erteilt. Wird jedoch innerhalb dieser Frist von der Hörer- und Sehervertretung die Genehmigung ausdrücklich versagt, so wird der Beschluß des Kuratoriums nur dann wirksam, wenn es einen Beharrungsbeschluß faßt.
+(3) Das Programmentgelt ist unabhängig von der Häufigkeit oder der Güte der Sendungen oder ihres Empfanges zu zahlen. Der Beginn und das Ende der Pflicht zur Entrichtung dieses Programmentgelts sowie die Befreiung von dieser Pflicht richten sich nach den für die Rundfunk(Fernsehrundfunk)gebühren geltenden bundesgesetzlichen Vorschriften.
+(4) Die Post- und Telegraphenverwaltung hat das Programmentgelt gleichzeitig mit den Rundfunk(Fernsehrundfunk)gebühren und in gleicher Weise wie diese einzuheben; eine andere Art der Zahlung tilgt die Schuld nicht. Der Bund (Post- und Telegraphenverwaltung) ist berechtigt, als Vergütung für die Einhebung 4 vH des Gesamtbetrages der eingehobenen Programmentgelte einzubehalten.
+(5) Rückständige Programmentgelte können zugunsten des Österreichischen Rundfunks von den Fernmeldebehörden in gleicher Weise wie rückständige Rundfunk(Fernsehrundfunk)gebühren im Verwaltungsweg hereingebracht werden.
+(6) Das Tarifwerk des Werbefunks sowie die Höhe der Programmentgelte sind im „Amtsblatt zur Wiener Zeitung“ bekanntzumachen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12010901","since":"1984-09-29"} -->
+
+§ 21 (Entfällt; BGBl. Nr. 314/1981, Art. III Abs. 1 Z 2; Abschnitt A Art. III Abs. 2 Z 1 der Kundmachung BGBl. Nr. 379/1984)
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12010902","since":"1984-09-29"} -->
+
+§ 22 (Entfällt; BGBl. Nr. 314/1981, Art. III Abs. 1 Z 2; Abschnitt A Art. III Abs. 2 Z 1 der Kundmachung BGBl. Nr. 379/1984)
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12010903","since":"1984-09-29"} -->
+
+§ 23 (Entfällt; BGBl. Nr. 314/1981, Art. III Abs. 1 Z 2; Abschnitt A Art. III Abs. 2 Z 1 der Kundmachung BGBl. Nr. 379/1984)
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12010904","since":"1984-09-29"} -->
+
+§ 24 (Entfällt; BGBl. Nr. 314/1981, Art. III Abs. 1 Z 2; Abschnitt A Art. III Abs. 2 Z 1 der Kundmachung BGBl. Nr. 379/1984)
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12010905","since":"1984-09-29"} -->
+
+**ABSCHNITT V**
+**Rechtliche und finanzielle Kontrolle**
+§ 25. (1) Die Aufsicht des Bundes über den Österreichischen Rundfunk beschränkt sich auf eine Aufsicht nach Maßgabe dieses Bundesgesetzes, unbeschadet der Prüfung durch den Rechnungshof. Die Rechtsaufsicht obliegt der Kommission zur Wahrung des Rundfunkgesetzes (Kommission), die beim Bundeskanzleramt errichtet wird und über behauptete Verletzungen von Bestimmungen dieses Bundesgesetzes zu entscheiden hat. Ferner entscheidet die Kommission über Einsprüche gemäß § 18 Abs. 6.
+(2) Die Kommission besteht aus 17 Mitgliedern, von denen neun Mitglieder dem Richterstand angehören müssen. Alle Mitglieder der Kommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen und Aufträge gebunden.
+(3) Die Mitglieder der Kommission ernennt der Bundespräsident auf Vorschlag der Bundesregierung für die Dauer von vier Jahren.
+- 1. Für jedes der neun Mitglieder, die dem Richterstand anzugehören haben, hat die Bundesregierung Besetzungsvorschläge einzuholen, bestehend aus jeweils drei dem Richterstand angehörenden und alphabetisch gereihten Personen, und zwar:
+  - a) einen Besetzungsvorschlag vom Präsidenten des Obersten Gerichtshofes,
+  - b) je einen Besetzungsvorschlag von den Präsidenten der Oberlandesgerichte Wien, Graz, Linz und Innsbruck,
+  - c) einen Besetzungsvorschlag von einer repräsentativen Vereinigung österreichischer Richter,
+  - d) zwei Besetzungsvorschläge vom Österreichischen Rechtsanwaltskammertag,
+  - e) einen Besetzungsvorschlag von der Österreichischen Notariatskammer. (BGBl. Nr. 162/1977, Art. II Z 1)
+Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung durch den Präsidenten des Obersten Gerichtshofes für den Obersten Gerichtshof, die Erstattung von Besetzungsvorschlägen gemäß lit. b durch die Oberlandesgerichtspräsidenten für ihren Amtsbereich vorauszugehen. Die Ausschreibung hat durch Verlautbarung im „Amtsblatt zur Wiener Zeitung“ zu erfolgen. Zur Überreichung der Bewerbungsschreiben ist eine Frist von mindestens zwei Wochen ab der Veröffentlichung zu setzen. Die Besetzungsvorschläge (lit. a bis e) sind ohne Verzug zu erstatten.
+- 2. Hinsichtlich der übrigen Mitglieder der Kommission ist die Bundesregierung für je vier Mitglieder an Besetzungsvorschläge des Zentralbetriebsrates sowie der Hörer- und Sehervertretung gebunden.
+(BGBl. Nr. 80/1975, Art. I Z 3)
+(4) Der Kommission dürfen nicht angehören:
+- 1. Personen, die nicht zum Nationalrat wählbar sind;
+- 2. Mitglieder des Kuratoriums, der Generalintendant, die Direktoren, die Intendanten und die Landesintendanten sowie Arbeitnehmer des Österreichischen Rundfunks; (BGBl. Nr. 246/1984, Art. I Z 4)
+- 3. freie Mitarbeiter des Österreichischen Rundfunks, sofern sie diese Tätigkeit ständig und nicht bloß als wirtschaftlich unbedeutende Nebenbeschäftigung ausüben;
+- 4. Mitglieder der Bundesregierung oder einer Landesregierung sowie Staatssekretäre;
+- 5. Personen, die bereits zweimal in unmittelbarer Aufeinanderfolge Mitglieder der Kommission waren.
+(5) Hat ein Mitglied der Kommission drei aufeinanderfolgenden Einladungen zu einer Verhandlung ohne genügende Entschuldigung keine Folge geleistet, oder tritt bei einem Mitglied ein Ausschließungsgrund gemäß Abs. 4 nachträglich ein, so hat dies nach seiner Anhörung die Kommission durch Beschluß festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge.
+(6) Scheidet ein Mitglied der Kommission vorzeitig aus, so ist an seiner Stelle für den noch verbleibenden Rest der Amtsdauer ein neues Mitglied unter Bedachtnahme auf Abs. 3 zu ernennen.
+(7) Die Mitglieder der Kommission haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld, das von der Bundesregierung durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der von der Kommission zu besorgenden Aufgaben festzusetzen ist.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12010906","since":"1984-09-29"} -->
+
+§ 26. (1) Die Kommission wählt aus dem Kreis der dem Richterstand angehörenden Mitglieder einen Vorsitzenden und einen Vorsitzenden-Stellvertreter.
+(2) Die Kommission entscheidet mit einfacher Stimmenmehrheit bei Anwesenheit von mindestens zwei Dritteln ihrer Mitglieder.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12010907","since":"1984-09-29"} -->
+
+§ 27. (1) Die Kommission entscheidet – soweit dafür nicht eine andere Verwaltungsbehörde oder ein Gericht zuständig ist – über die Verletzung von Bestimmungen dieses Bundesgesetzes
+- 1. auf Grund von Beschwerden
+  - a) einer Person, die durch eine Rechtsverletzung unmittelbar geschädigt zu sein behauptet;
+  - b) eines Inhabers einer Rundfunk-(Fernsehrundfunk)Hauptbewilligung, sofern eine solche Beschwerde von mindestens 500 weiteren Inhabern einer derartigen Bewilligung unterstützt wird sowie
+- 2. auf Antrag
+  - a) des Bundes oder eines Landes;
+  - b) der Hörer- und Sehervertretung;
+  - c) des Kuratoriums.
+(2) Die Unterstützung einer Beschwerde gemäß Abs. 1 Z 1 lit. b ist durch eine Unterschriftenliste nachzuweisen, aus der die Identität der Personen, die die Beschwerde unterstützen, festgestellt werden kann.
+(3) Beschwerden sind innerhalb von sechs Wochen, gerechnet vom Zeitpunkt der behaupteten Verletzung dieses Bundesgesetzes, einzubringen.
+(4) Der Österreichische Rundfunk hat von allen seinen Sendungen Aufzeichnungen herzustellen und diese mindestens zehn Wochen aufzubewahren. Im Falle einer Aufforderung der Kommission hat er ihr die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies hat er jedermann, der daran ein rechtliches Interesse darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren. (BGBl. Nr. 314/1981, Art. III Abs. 1 Z 3)
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12010908","since":"1984-09-29"} -->
+
+§ 28. (1) Zur Entscheidung über die während eines Zeitraumes von drei Monaten einlangenden Beschwerden werden jeweils zu Jahresbeginn Senate, bestehend aus fünf Mitgliedern, gebildet. Drei Mitglieder der Senate werden aus dem Kreis der dem Richterstand angehörenden Mitglieder der Kommission und je ein weiteres Mitglied wird aus dem Kreis der vom Zentralbetriebsrat sowie von der Hörer- und Sehervertretung vorgeschlagenen Mitglieder der Kommission vom Vorsitzenden der Kommission in Anwesenheit des Vorsitzenden-Stellvertreters sowie eines Beamten des Bundeskanzleramtes als Schriftführer durch das Los bestimmt. Für jedes Mitglied eines Senates ist nach dem gleichen Verfahren ein Ersatzmitglied zu bestellen, das im Falle der Verhinderung des Mitgliedes während des Verfahrens an dessen Stelle tritt. (BGBl. Nr. 246/1984, Art. I Z 16)
+(2) Den Vorsitz im Senat führt der Vorsitzende der Kommission, sofern er ihm angehört, ansonsten der Vorsitzende-Stellvertreter. Ist auch dieser nicht Mitglied des Senates, so ist der Senatsvorsitzende von dem Senat aus dem Kreis der dem Richterstand angehörenden Mitglieder zu wählen.
+(3) Der Senat entscheidet mit einfacher Stimmenmehrheit; der Vorsitzende gibt seine Stimme als Letzter ab.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12010909","since":"1984-09-29"} -->
+
+§ 29. (1) Die Entscheidung der Kommission besteht in der Feststellung, ob und durch welchen Sachverhalt eine Bestimmung dieses Bundesgesetzes verletzt worden ist.
+(2) Wird von der Kommission eine Verletzung des Rundfunkgesetzes durch eines der im § 6 genannten Organe festgestellt, die im Zeitpunkt dieser Feststellung noch andauert, dann kann die Kommission die Entscheidung des betreffenden Organs aufheben. Das betreffende Organ hat unverzüglich einen der Rechtsansicht der Kommission entsprechenden Zustand herzustellen; kommt das betreffende Organ dieser Verpflichtung nicht nach, dann kann die Kommission unter gleichzeitiger Verständigung des Kuratoriums, erfolgt die Verletzung des Rundfunkgesetzes jedoch durch das Kuratorium selbst, dann unter gleichzeitiger Verständigung der Bundesregierung das betreffende Kollegialorgan auflösen bzw. das betreffende Organ abberufen. In diesem Falle ist das betreffende Organ unverzüglich nach diesem Bundesgesetz neu zu bestellen.
+(3) Die Kommission hat über Beschwerden innerhalb von vier Wochen, gerechnet vom Zeitpunkt des Einlangens der Beschwerde, zu entscheiden.
+(4) Die Kommission kann auf Veröffentlichung ihrer Entscheidung erkennen und dem Österreichischen Rundfunk auftragen, wann, in welcher Form und in welchem Programm diese Veröffentlichung zu erfolgen hat.
+(5) Die Entscheidungen der Kommission unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12010910","since":"1984-09-29"} -->
+
+§ 30. (1) Auf das Verfahren der Kommission ist – soweit in diesem Bundesgesetz nicht anderes bestimmt ist – das Allgemeine Verwaltungsverfahrensgesetz 1950 anzuwenden. Dem Generalintendanten oder einem von ihm bestellten Vertreter kommt jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
+(2) Bei Beschwerden an die Kommission werden die Tage des Postenlaufs in die Frist nicht eingerechnet. (BGBl. Nr. 352/1981, Art. I Z 2)
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12010911","since":"1984-09-29"} -->
+
+§ 31. (1) Zur Prüfung der Betriebsführung des Österreichischen Rundfunks ist gemäß § 8 Abs. 1 Z 13 eine aus höchstens drei Mitgliedern bestehende Prüfungskommission einzusetzen; die Mitglieder werden jeweils zur Prüfung der Betriebsführung von drei Geschäftsjahren bestellt. Zu Mitgliedern der Prüfungskommission dürfen nur Wirtschaftsprüfer und Betriebswissenschafter bestellt werden.
+(2) Die von der Prüfungskommission – unbeschadet der Kontrolle durch den Rechnungshof – alljährlich vorzunehmende Prüfung hat sich nicht nur auf die ziffernmäßige Richtigkeit der Buchführung, sondern auch auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Führung der Geschäfte sowie auf deren Übereinstimmung mit den gesetzlichen Vorschriften zu erstrecken. Die Prüfungskommission hat das Ergebnis ihrer Prüfung dem Kuratorium vorzulegen.
+(3) Sämtliche Organe und Bedienstete des Österreichischen Rundfunks haben der Prüfungskommission Einsicht in alle Unterlagen zu gewähren und ihr alle erforderlichen Auskünfte zu erteilen.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR12010914","since":"1984-09-29"} -->
+
+§ 31a. (1) (Verfassungsbestimmung) Die Gebarung des Österreichischen Rundfunks unterliegt der Kontrolle des Rechnungshofes.
+(2) Bei der Ausübung der Kontrolle ist § 12 Abs. 1, 3 und 5 des Rechnungshofgesetzes, BGBl. Nr. 144/1948, sinngemäß anzuwenden; das Ergebnis seiner Prüfung hat der Rechnungshof dem Kuratorium mitzuteilen.
+(BGBl. Nr. 352/1981, Art. I Z 3)
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12010912","since":"1984-09-29"} -->
+
+§ 32. (Entfällt; Abschnitt A Art. III Abs. 1 und Abs. 2 Z 2 der Kundmachung, BGBl. Nr. 379/1984)
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12010913","since":"1984-09-29"} -->
+
+§ 33. (Entfällt; Abschnitt A Art. III Abs. 1 und Abs. 2 Z 2 der Kundmachung, BGBl. Nr. 379/1984)
+
+## Art. 1 § 1
+<!-- {"label":"Art. 1 § 1","id":"NOR40272201","since":"1984-09-29"} -->
+
+**Artikel I**
+**ABSCHNITT I**
+**Aufgaben und Einrichtung des Österreichischen Rundfunks**
+§ 1. (1) Zur Besorgung der in diesem Bundesgesetz angeführten Aufgaben wird unter der Bezeichnung „Österreichischer Rundfunk“ ein eigener Wirtschaftskörper gebildet. Er hat seinen Sitz in Wien und besitzt Rechtspersönlichkeit. (BGBl. Nr. 80/1975, Art. I Z 1)
+(2) Der Österreichische Rundfunk ist nicht auf Gewinn gerichtet; er ist in der Abteilung A des Handelsregisters beim Handelsgericht Wien zu protokollieren und gilt als Kaufmann im Sinne des Handelsgesetzbuches.
+(3) Der Österreichische Rundfunk ist von der Körperschaftsteuer sowie der Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital befreit.
+(4) Der Österreichische Rundfunk ist als Arbeitgeber kollektivvertragsfähig.
+
+## Art. 2 § 34
+<!-- {"label":"Art. 2 § 34","id":"NOR12011185","since":"1984-09-29"} -->
+
+**Artikel II**
+§ 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind, soweit sie nicht der Bundesregierung obliegt, nach Maßgabe des Bundesministeriengesetzes 1973, BGBl. Nr. 389, der Bundeskanzler, der Bundesminister für Justiz, der Bundesminister für Finanzen, der Bundesminister für Verkehr und der Bundesminister für soziale Verwaltung betraut.
+(2) Für die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung ist der Bundeskanzler zuständig.
