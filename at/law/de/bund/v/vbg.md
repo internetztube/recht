@@ -1325,14 +1325,14 @@ verwendet werden, gebührt keine Erzieherzulage.
 (6) Dem Vertragslehrer des Entlohnungsschemas II L gebühren auch Sonderzahlungen nach §8a Abs.2.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12111449","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 45","id":"NOR12112913","since":"1998-09-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Vergütung für Mehrdienstleistung
 § 45. (1) Soweit die folgenden Absätze nicht anderes bestimmen, ist
 § 61 des Gehaltsgesetzes 1956 auf Vertragslehrer sinngemäß
 anzuwenden.
-(2) Ein teilbeschäftigter Vertragslehrer des Entlohnungsschemas I L kann, wenn der Unterricht sonst nicht sichergestellt ist, in einem seine vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden. Soweit dadurch eine volle Lehrverpflichtung nicht überschritten wird, ist auf die Vergütung § 61 Abs. 13 Z 2 des Gehaltsgesetzes 1956 anzuwenden.
-(3) Ein Vertragslehrer des Entlohnungsschemas II L kann unter den Voraussetzungen des Abs. 2 Satz 1 zur Vertretung herangezogen werden. Für jede gemäß § 61 Abs. 5 oder 6 des Gehaltsgesetzes 1956 zu bezahlende Stunde einer solchen Vertretung gebührt ihm 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung. Für die Berechnung der Vergütung sind Teuerungszulagen und die Dienstzulagen gemäß § 44a der Jahresentlohnung zuzurechnen.
+(2) Ein teilbeschäftigter Vertragslehrer des Entlohnungsschemas I L kann, wenn der Unterricht sonst nicht sichergestellt ist, in einem seine vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden. Soweit dadurch eine volle Lehrverpflichtung nicht überschritten wird, ist auf die Vergütung § 61 Abs. 7 Z 2 des Gehaltsgesetzes 1956 anzuwenden.
+(3) Ein Vertragslehrer des Entlohnungsschemas II L kann unter den Voraussetzungen des Abs. 2 Satz 1 zur Vertretung herangezogen werden. Für jede gemäß § 61 Abs. 1 des Gehaltsgesetzes 1956 zu bezahlende Stunde einer solchen Vertretung gebührt ihm 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung. Für die Berechnung der Vergütung sind Teuerungszulagen und die Dienstzulagen gemäß § 44a der Jahresentlohnung zuzurechnen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12110537","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -1915,7 +1915,7 @@ Verweisungen auf andere Bundesgesetze
 § 72. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 72a
-<!-- {"label":"§ 72a","id":"NOR12114675","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 72a","id":"NOR40010813","since":"1998-09-01"} -->
 
 Karenzurlaub
 § 72a. (1) Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 29b Abs. 6 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
