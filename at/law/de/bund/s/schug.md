@@ -211,7 +211,7 @@ Schulbezogene Veranstaltungen
 (3) Schüler, die zur Teilnahme an der schulbezogenen Veranstaltung angemeldet sind und deren Teilnahme nicht untersagt worden ist, sind zur Teilnahme verpflichtet, sofern kein Grund für das Fernbleiben im Sinne der Vorschriften über das Fernbleiben von der Schule (§ 45) gegeben ist. Sofern die Anmeldung für eine Reihe von Veranstaltungen erfolgt ist, darf sich der Schüler frühestens nach der ersten Veranstaltung, spätestens jedoch vier Wochen vor einer weiteren abmelden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12126562","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 14","id":"NOR12127789","since":"1998-09-01","amended_by":"BGBl. I Nr. 22/1998"} -->
 
 Unterrichtsmittel
 § 14. (1) Unterrichtsmittel sind Hilfsmittel, die der Unterstützung oder der Bewältigung von Teilaufgaben des Unterrichtes und zur Sicherung des Unterrichtsertrages dienen.
@@ -220,7 +220,7 @@ Unterrichtsmittel
 (4) Der Lehrer darf nur solche Unterrichtsmittel im Unterricht einsetzen, die nach dem Ergebnis seiner gewissenhaften Prüfung den Voraussetzungen nach Abs. 2 entsprechen oder vom Bundesminister für Unterricht und kulturelle Angelegenheiten als für den Unterrichtsgebrauch geeignet erklärt worden sind (Abs. 5).
 (5) Auf Antrag des Urhebers, Herausgebers, Verlegers oder Herstellers hat der Bundesminister für Unterricht und kulturelle Angelegenheiten ein Unterrichtsmittel als für den Unterrichtsgebrauch geeignet zu erklären, wenn es den Voraussetzungen nach Abs. 2 entspricht. Diese Eignungserklärung darf sich nicht auf Lesestoffe (Originaltexte der Literatur) oder auf Arbeitsmittel (Behelfe zum Schreiben, Zeichnen, Messen, Rechnen und für den praktischen Unterricht sowie Fachskizzen) beziehen.
 (6) Das Schulforum bzw., wo ein solches nicht eingerichtet ist, die Schulkonferenz (in Schulen, die in Fachabteilungen gegliedert sind, die Abteilungskonferenz) hat festzulegen, mit welchen Unterrichtsmitteln (ausgenommen Lesestoffe und Arbeitsmittel) die Schüler auszustatten sind. Der Klassenvorstand hat den Schülern bis zum Ende des Unterrichtsjahres die im nächsten Schuljahr erforderlichen Unterrichtsmittel bekanntzugeben.
-(7) (Anm.: aufgehoben durch BGBl. Nr. 767/1996)
+(7) Das Schulforum bzw. der Schulgemeinschaftsausschuß können Richtlinien über die Wiederverwendung von Schulbüchern in der Schule erstellen.
 (8) Die vorstehenden Absätze sind auf Unterrichtsmittel für den Religionsunterricht nicht anzuwenden.
 (9) Mit welchen Lesestoffen und Arbeitsmitteln die Schüler auszustatten sind, hat der Lehrer nach den Erfordernissen für die Erfüllung des Lehrplanes festzulegen, wobei er aus didaktischen Gründen oder zum Zweck der Arbeitsvereinfachung auch Richtlinien hinsichtlich der Art, Größe und Ausstattung von Arbeitsmitteln geben kann.
 
@@ -256,7 +256,7 @@ Unterrichtsarbeit
 Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die für ihn bestmögliche Förderung erhält. Gegen eine Entscheidung gemäß lit. a ist eine Berufung an die Schulbehörde zweiter Instanz zulässig; gegen die Entscheidung der Schulbehörde zweiter Instanz ist ein ordentliches Rechtsmittel nicht zulässig.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12126565","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 18","id":"NOR12127413","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
 
 Leistungsbeurteilung
 § 18. (1) Die Beurteilung der Leistungen der Schüler in den einzelnen Unterrichtsgegenständen hat der Lehrer durch Feststellung der Mitarbeit der Schüler im Unterricht sowie durch besondere in die Unterrichtsarbeit eingeordnete mündliche, schriftliche und praktische oder nach anderen Arbeitsformen ausgerichtete Leistungsfeststellungen zu gewinnen. Maßstab für die Leistungsbeurteilung sind die Forderungen des Lehrplanes unter Bedachtnahme auf den jeweiligen Stand des Unterrichtes.
@@ -274,11 +274,11 @@ Leistungsbeurteilung
 (13) Pflichtpraktika und Praktika außerhalb des schulischen Unterrichtes, verbindliche und unverbindliche Übungen sowie therapeutische und funktionelle Übungen sowie Kurse im Zusammenhang mit der Feststellung des sonderpädagogischen Förderbedarfes (§ 8 Abs. 2 und 3 des Schulpflichtgesetzes 1985) sind nicht zu beurteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12126566","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 19","id":"NOR12127790","since":"1998-09-01","amended_by":"BGBl. I Nr. 22/1998"} -->
 
 Information der Erziehungsberechtigten und der Lehrberechtigten
 § 19. (1) Die Erziehungsberechtigten sind von der Beurteilung der Leistungen des Schülers durch Schulnachrichten im Sinne der folgenden Bestimmungen in Kenntnis zu setzen. Darüber hinaus ist den Erziehungsberechtigten an allgemeinbildenden Pflichtschulen durch zwei Sprechtage im Unterrichtsjahr, an allen anderen Schularten - ausgenommen an Berufsschulen - durch die wöchentliche Sprechstunde des einzelnen Lehrers sowie bei Bedarf durch Sprechtage Gelegenheit zu Einzelaussprachen zu geben. An allgemeinbildenden Pflichtschulen haben die Lehrer den Erziehungsberechtigten, an Berufsschulen den Erziehungsberechtigten und den Lehrberechtigten auf deren Verlangen zu Einzelaussprachen zur Verfügung zu stehen.
-(2) Am Ende des ersten Semesters ist - ausgenommen die Vorschulstufe, die lehrgangs- und saisonmäßigen Berufsschulen, die Lehrgänge und Kurse mit einer kürzeren Unterrichtsdauer als einem Unterrichtsjahr - für jeden Schüler eine Schulnachricht auszustellen. Die Schulnachricht hat die Noten des Schülers in den einzelnen Unterrichtsgegenständen (§ 18) zu enthalten. Sofern der Unterricht in Leistungsgruppen erfolgt, ist zur Note auch die bisher besuchte Leistungsgruppe und im Falle der Umstufung in eine andere Leistungsgruppe mit dem Ende des ersten Semesters auch die neue Leistungsgruppe anzugeben; an Berufsschulen entfällt die Angabe der Leistungsgruppe, doch ist im Falle des Besuches von Pflichtgegenständen mit erweitertem oder vertieftem Bildungsangebot (§ 47 Abs. 3 des Schulorganisationsgesetzes) ein diesbezüglicher Vermerk aufzunehmen, sofern dieser Vermerk nicht wegen der besonderen Bezeichnung dieser Pflichtgegenstände entbehrlich ist. Im Falle des § 31d ist ein diesbezüglicher Vermerk aufzunehmen. Sofern für Schüler mit sonderpädagogischem Förderbedarf Lehrpläne verschiedener Schularten oder Schulstufen Anwendung finden, sind Abweichungen vom Lehrplan der Schulart und der Schulstufe, die der Schüler besucht, zu vermerken. Ferner hat die Schulnachricht die Note des Schülers für das Verhalten in der Schule (§ 21) zu enthalten. Für verbindliche und unverbindliche Übungen sowie für therapeutische und funktionelle Übungen sind nur Teilnahmevermerke aufzunehmen. Der Bundesminister für Unterricht und kulturelle Angelegenheiten kann durch Verordnung für die erste oder die ersten beiden Stufen der Volksschule und für Sonderschulen mit Klassenlehrersystem bestimmen, daß für alle oder mehrere Unterrichtsgegenstände, ausgenommen Religion, nur eine Gesamtnote einzutragen ist. In Sonderschulen für schwerstbehinderte Kinder ist anstelle der Noten der erreichte Entwicklungsstand des Schülers darzustellen; dies gilt auch in Sonderschulen für mehrfach behinderte Kinder, wenn Arten und Ausmaß der Mehrfachbehinderung diese Form der Beurteilung erforderlich machen.
+(2) Am Ende des ersten Semesters ist - ausgenommen die Vorschulstufe und die lehrgangs- und saisonmäßigen Berufsschulen - für jeden Schüler eine Schulnachricht auszustellen. Die Schulnachricht hat die Noten des Schülers in den einzelnen Unterrichtsgegenständen (§ 18) zu enthalten. Sofern der Unterricht in Leistungsgruppen erfolgt, ist zur Note auch die bisher besuchte Leistungsgruppe und im Falle der Umstufung in eine andere Leistungsgruppe mit dem Ende des ersten Semesters auch die neue Leistungsgruppe anzugeben; an Berufsschulen entfällt die Angabe der Leistungsgruppe, doch ist im Falle des Besuches von Pflichtgegenständen mit erweitertem oder vertieftem Bildungsangebot (§ 47 Abs. 3 des Schulorganisationsgesetzes) ein diesbezüglicher Vermerk aufzunehmen, sofern dieser Vermerk nicht wegen der besonderen Bezeichnung dieser Pflichtgegenstände entbehrlich ist. Im Falle des § 31d ist ein diesbezüglicher Vermerk aufzunehmen. Sofern für Schüler mit sonderpädagogischem Förderbedarf Lehrpläne verschiedener Schularten oder Schulstufen Anwendung finden, sind Abweichungen vom Lehrplan der Schulart und der Schulstufe, die der Schüler besucht, zu vermerken. Ferner hat die Schulnachricht die Note des Schülers für das Verhalten in der Schule (§ 21) zu enthalten. Für verbindliche und unverbindliche Übungen sowie für therapeutische und funktionelle Übungen sind nur Teilnahmevermerke aufzunehmen. Der Bundesminister für Unterricht und kulturelle Angelegenheiten kann durch Verordnung für die erste oder die ersten beiden Stufen der Volksschule und für Sonderschulen mit Klassenlehrersystem bestimmen, daß für alle oder mehrere Unterrichtsgegenstände, ausgenommen Religion, nur eine Gesamtnote einzutragen ist. In Sonderschulen für schwerstbehinderte Kinder ist anstelle der Noten der erreichte Entwicklungsstand des Schülers darzustellen; dies gilt auch in Sonderschulen für mehrfach behinderte Kinder, wenn Arten und Ausmaß der Mehrfachbehinderung diese Form der Beurteilung erforderlich machen.
 (3) Wenn die Leistungen eines Schülers allgemein oder in einzelnen Unterrichtsgegenständen in besonderer Weise nachlassen, hat der Klassenvorstand oder der Lehrer des betreffenden Unterrichtsgegenstandes mit den Erziehungsberechtigten Verbindung aufzunehmen.
 (4) Wenn die Leistungen des Schülers auf Grund der bisher erbrachten Leistungen in einem Pflichtgegenstand im zweiten Semester mit „Nicht genügend'' zu beurteilen wären, ist dies den Erziehungsberechtigten unverzüglich mitzuteilen und dem Schüler sowie den Erziehungsberechtigten vom Klassenvorstand oder vom unterrichtenden Lehrer Gelegenheit zu einem beratenden Gespräch zu geben. Dabei sind insbesondere leistungsfördernde Maßnahmen zur Vermeidung dieser negativen Beurteilung (zB Analyse der Lerndefizite, Fördermöglichkeiten, Leistungsnachweise, individuelles Förderkonzept) zu erarbeiten und zu beraten. Dies gilt für Berufsschulen mit der Maßgabe, daß die Verständigung auch an den Lehrberechtigten zu ergehen hat und an lehrgangsmäßigen Berufsschulen an die Stelle des zweiten Semesters die zweite Hälfte des Lehrganges tritt; diese Verständigungspflicht besteht nicht an lehrgangsmäßigen Berufsschulen mit einer geringeren Dauer als acht Wochen.
 (5) An Schularten mit Leistungsgruppen ist den Erziehungsberechtigten die Umstufung in eine andere Leistungsgruppe während des Unterrichtsjahres innerhalb von einer Woche mitzuteilen.
@@ -312,7 +312,7 @@ Beurteilung des Verhaltens in der Schule
 (4) Die Beurteilung ist durch die Klassenkonferenz auf Antrag des Klassenvorstandes zu beschließen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12127792","since":"1998-01-10","amended_by":"BGBl. I Nr. 22/1998"} -->
+<!-- {"label":"§ 22","id":"NOR12127414","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
 
 Jahreszeugnis, Abschlußzeugnis, Schulbesuchsbestätigung
 § 22. (1) Am Ende eines jeden Unterrichtsjahres, bei lehrgangsmäßigen Berufsschulen am Ende des Lehrganges, ist dem Schüler ein Jahreszeugnis über die betreffende Schulstufe auszustellen, soweit in den Abs. 7 und 8 nicht anderes bestimmt ist.
@@ -351,14 +351,14 @@ an Berufsschulen ist ein „Befriedigend'' in einem Pflichtgegenstand mit erweit
 (11) Schulpflichtigen außerordentlichen Schülern ist im Zeitpunkt ihres Ausscheidens bzw. am Ende eines jeden Unterrichtsjahres eine Schulbesuchsbestätigung über die Dauer ihres Schulbesuches bzw. über das Unterrichtsjahr auszustellen, die die Beurteilung ihrer Leistungen in den einzelnen Pflichtgegenständen enthält. Hiebei ist eine Leistungsbeurteilung in den Fällen des § 4 Abs. 2 lit. a insoweit nicht aufzunehmen, als der Schüler wegen mangelnder Kenntnis der Unterrichtssprache im Sinne des § 3 Abs. 1 lit. b die erforderlichen Leistungen nicht erbringt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12126573","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 23","id":"NOR12127794","since":"1998-09-01","amended_by":"BGBl. I Nr. 22/1998"} -->
 
 Wiederholungsprüfung
 § 23. (1) Ein Schüler darf - ausgenommen in der Grundschule sowie in Sonderschulen mit Klassenlehrersystem - zu Beginn des folgenden Schuljahres in einem oder zwei Pflichtgegenständen eine Wiederholungsprüfung ablegen, wenn im Jahreszeugnis
 - 1. der Schüler in Pflichtgegenständen ohne Leistungsgruppen mit „Nicht genügend'' beurteilt worden ist, oder
 - 2. der Schüler in der niedrigsten Leistungsgruppe eingestuft war und mit „Nicht genügend'' beurteilt worden ist, oder
 - 3. der Schüler in der letzten Stufe einer Schulart in einer höheren Leistungsgruppe eingestuft war und mit „Nicht genügend'' beurteilt worden ist;
-hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend'' gemäß Z 1 bis 3 zwei nicht übersteigen. An lehrgangs- und saisonmäßigen Berufsschulen, über kein ganzes Unterrichtsjahr dauernde Berufsschulstufen sowie an Lehrgängen und Kursen, die nicht mit dem Ende des Unterrichtsjahres schließen, darf die Wiederholungsprüfung frühestens zwei Wochen nach Abschluß des Lehrganges (Kurses) und spätestens zu Beginn des folgenden, für den Schüler in Betracht kommenden Lehrganges (Kurses) abgelegt werden. Macht ein Schüler, der gemäß § 25 Abs. 2 trotz der Note „Nicht genügend'' zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist, von dieser Befugnis Gebrauch, so bleibt die Berechtigung zum Aufsteigen ohne Rücksicht auf die Beurteilung seiner Leistungen bei der Wiederholungsprüfung erhalten. Eine Wiederholungsprüfung ist nicht zulässig, wenn die Note auf dem Ergebnis einer Nachtragsprüfung (§ 20 Abs. 3) beruht.
+hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend'' gemäß Z 1 bis 3 zwei nicht übersteigen. An lehrgangs- und saisonmäßigen Berufsschulen sowie an über kein ganzes Unterrichtsjahr dauernden Berufsschulstufen darf die Wiederholungsprüfung frühestens zwei Wochen nach Abschluß des Lehrganges und spätestens zu Beginn des folgenden, für den Schüler in Betracht kommenden Lehrganges abgelegt werden. Macht ein Schüler, der gemäß § 25 Abs. 2 trotz der Note „Nicht genügend'' zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist, von dieser Befugnis Gebrauch, so bleibt die Berechtigung zum Aufsteigen ohne Rücksicht auf die Beurteilung seiner Leistungen bei der Wiederholungsprüfung erhalten. Eine Wiederholungsprüfung ist nicht zulässig, wenn die Note auf dem Ergebnis einer Nachtragsprüfung (§ 20 Abs. 3) beruht.
 (2) Wenn die Leistungen eines Schülers im Jahreszeugnis in mehr als zwei Pflichtgegenständen mit „Nicht genügend'' beurteilt worden sind, aber nur höchstens zwei dieser Beurteilungen einem Übertritt in eine andere Schulart gemäß § 29 entgegenstehen, darf der Schüler aus den betreffenden Pflichtgegenständen eine Wiederholungsprüfung ablegen. Die erfolgreiche Ablegung der Wiederholungsprüfung ist mit dem Hinweis auf den beabsichtigten Übertritt in eine andere Schulart auf dem Jahreszeugnis zu vermerken. Dies gilt sinngemäß, wenn die Beurteilung mit „Nicht genügend'' in höchstens zwei Pflichtgegenständen einem erfolgreichen Abschluß der 8. Schulstufe im Sinne des § 28 Abs. 3 entgegensteht.
 (3) Die Wiederholungsprüfung darf im Falle eines Schulwechsels an der neuen Schule abgelegt werden, wenn mit dem Schulwechsel ein Wechsel der Schulart oder des Schulortes verbunden ist und es sich um eine Schule gleicher oder größerer Bildungshöhe handelt oder der Wechsel von der allgemeinbildenden höheren Schule in die Hauptschule erfolgt. Die erfolgreiche Ablegung der Wiederholungsprüfung ist auf dem Jahreszeugnis zu vermerken.
 (4) Eine Wiederholungsprüfung darf außer in den Fällen der Abs. 1 bis 3 auch in einem oder zwei Freigegenständen, in denen der Schüler mit „Nicht genügend'' beurteilt worden ist, abgelegt werden.
@@ -393,7 +393,7 @@ Aufsteigen
 (9) Bei der Entscheidung über das Aufsteigen in die nächsthöhere Schulstufe gilt ein nachgewiesener mindestens fünfmonatiger und längstens einjähriger fremdsprachiger Schulbesuch im Ausland als erfolgreicher Schulbesuch in Österreich.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12124132","since":"1992-09-01","amended_by":"BGBl. Nr. 455/1992"} -->
+<!-- {"label":"§ 26","id":"NOR12127415","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
 
 Überspringen von Schulstufen
 § 26. (1) Ein Schüler, der auf Grund seiner außergewöhnlichen Leistungen und Begabungen die geistige Reife besitzt, am Unterricht der übernächsten Schulstufe teilzunehmen, ist auf sein Ansuchen in die übernächste Stufe der betreffenden Schulart aufzunehmen. Die Aufnahme in die übernächste Schulstufe ist nur zulässig, wenn eine Überforderung in körperlicher und geistiger Hinsicht nicht zu befürchten ist. Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer schulpsychologischen und (oder) schulärztlichen Untersuchung zu unterziehen. Schüler der Grundschule dürfen nur dann in die übernächste Schulstufe aufgenommen werden, wenn sie dadurch in eine Schulstufe gelangen, die unter Bedachtnahme auf eine etwaige vorzeitige Aufnahme in die Schule (§ 7 des Schulpflichtgesetzes 1985) ihrem Alter entspricht.
@@ -409,7 +409,7 @@ Wiederholen von Schulstufen
 (3) Wenn ein Schüler im Falle der Wiederholung der Schulstufe die nach § 32 zulässige Höchstdauer des Schulbesuches überschreiten würde oder wenn der Schulbesuch gemäß § 33 Abs. 2 lit. f zu beenden ist, darf er die betreffende Schulstufe nicht wiederholen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12126582","since":"1997-09-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 28","id":"NOR12127416","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
 
 Aufnahme in die 1. Stufe einer Hauptschule, einer mittleren oder
 einer höheren Schule
@@ -468,7 +468,7 @@ Einstufung in die Leistungsgruppen
 (4) Die Einstufung in die Leistungsgruppe ist dem Schüler innerhalb von drei Tagen, an ganzjährigen Berufsschulen innerhalb von acht Tagen schriftlich bekanntzugeben. Der Schüler ist berechtigt, sich beim Schulleiter für die Ablegung der Aufnahmsprüfung in eine höhere Leistungsgruppe innerhalb von fünf Tagen, an ganzjährigen Berufsschulen innerhalb von acht Tagen, anzumelden. Diese Aufnahmsprüfung ist vor einer Prüfungskommission abzulegen, der als Prüfer ein vom Schulleiter zu bestimmender, den Pflichtgegenstand unterrichtender Lehrer und als Beisitzer der Lehrer, der den Schüler im Beobachtungszeitraum unterrichtet hat, angehören. Die Beurteilung ist von beiden Lehrern gemeinsam vorzunehmen; kommt ein Einvernehmen nicht zustande, so hat der Schulleiter zu entscheiden. Bis zum Vorliegen des Prüfungsergebnisses hat der Schüler jene Leistungsgruppe zu besuchen, die er mit der Ablegung der Aufnahmsprüfung anstrebt. Die erfolgreiche Ablegung der Aufnahmsprüfung ersetzt die Einstufung in die angestrebte Leistungsgruppe; besteht der Schüler die Aufnahmsprüfung nicht, hat er die Leistungsgruppe zu besuchen, in die er ursprünglich eingestuft wurde (Abs. 3).
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR12125948","since":"1995-07-22","amended_by":"BGBl. Nr. 468/1995"} -->
+<!-- {"label":"§ 31c","id":"NOR12127417","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
 
 Umstufung in höhere und niedrigere
 Leistungsgruppen
@@ -488,7 +488,7 @@ Leistungsgruppen
 (BGBl. Nr. 367/1982, Art. I Z 31)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12126585","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 32","id":"NOR12127418","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
 
 7. ABSCHNITT
 HÖCHSTDAUER UND BEENDIGUNG DES
@@ -554,7 +554,7 @@ Wenn ein Mitglied der Prüfungskommission verhindert ist, hat der Schulleiter ei
 (4) Stimmenthaltungen sind unzulässig. Der Vorsitzende entscheidet im Falle der Stimmengleichheit, stimmt jedoch selbst nicht mit.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12127800","since":"1998-04-01","amended_by":"BGBl. I Nr. 22/1998"} -->
+<!-- {"label":"§ 36","id":"NOR12127420","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
 
 Prüfungstermine und Zulassung zur Prüfung
 § 36. (1) Die Schulbehörde erster Instanz hat unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse für die Prüfungen gemäß § 34 Abs. 1 die Haupt- und die Nebentermine für die Hauptprüfung und die allfällige Vorprüfung zu bestimmen.
@@ -566,7 +566,7 @@ Prüfungstermine und Zulassung zur Prüfung
 (7) Die Ablegung der Prüfung im ersten Nebentermin statt im Haupttermin ist vom Schulleiter auf Ansuchen des Prüfungskandidaten aus wichtigen Gründen zu bewilligen. Zur Ablegung der Hauptprüfung im ersten Nebentermin sind ferner jene Prüfungskandidaten berechtigt, welche die Wiederholungsprüfung erfolgreich abgelegt haben.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12126593","since":"1997-04-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 37","id":"NOR12127421","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
 
 Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang
 § 37. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart die Prüfungsgebiete zu bestimmen und die näheren Vorschriften über die Durchführung der Prüfungen auf Grund der §§ 35 bis 41 zu erlassen (Prüfungsvorschriften). Ein Prüfungsgebiet hat einen oder mehrere Unterrichtsgegenstände zu umfassen.
@@ -810,7 +810,7 @@ Schulleiter
 (8) An ganztägigen Schulformen, in denen ein Lehrer oder Erzieher zur Unterstützung des Schulleiters bezüglich des Betreuungsteiles bestellt wird (Leiter des Betreuungsteiles), obliegt ihm die Wahrnehmung jener Verwaltungsaufgaben, die in engem Zusammenhang mit diesem Bereich der Schule stehen; die diesem Lehrer einzeln obliegenden Pflichten können generell durch Dienstanweisung des Bundesministers für Unterricht und kulturelle Angelegenheiten oder im Einzelfall durch den Schulleiter festgelegt werden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12124431","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 57","id":"NOR12127422","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
 
 Lehrerkonferenzen
 § 57. (1) Lehrerkonferenzen sind die Schulkonferenz, die Abteilungskonferenz, die Werkstättenlehrer(Bauhoflehrer)konferenz und die Klassenkonferenz.
@@ -947,7 +947,7 @@ Wahl und Abwahl der Schülervertreter
 (4) Die Rechte gemäß den Abs. 1 und 2 stehen nur zu, wenn an einer Schule nur ein Elternverein errichtet werden soll oder besteht und sich dessen Wirkungsbereich nur auf diese Schule bezieht; sie stehen ferner zu, wenn sich der Wirkungsbereich des Elternvereines auf mehrere in einem engen örtlichen Zusammenhang stehende Schulen oder der Wirkungsbereich des Elternvereines einer Volks-, Haupt- oder Sonderschule auch auf eine Polytechnische Schule bezieht.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR12127804","since":"1998-01-10","amended_by":"BGBl. I Nr. 22/1998"} -->
+<!-- {"label":"§ 63a","id":"NOR12127423","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
 
 13. ABSCHNITT
 LEHRER, SCHÜLER UND ERZIEHUNGSBERECHTIGTE
@@ -992,7 +992,7 @@ Klassen- und Schulforum
 (18) In den Angelegenheiten der Klassenforen, des Schulforums sowie des Ausschusses obliegt die Vertretung des Klassenlehrers oder Klassenvorstandes bei dessen Verhinderung einem für ihn vom Schulleiter zu bestellenden Lehrer und die Vertretung des Schulleiters bei dessen Verhinderung einem von ihm namhaft gemachten Lehrer. Bei Verhinderung eines Klassenelternvertreters ist dieser von seinem Stellvertreter zu vertreten. Ein Mitglied, das im Sinne des § 7 AVG befangen ist, gilt als verhindert. Ein Klassenlehrer (Klassenvorstand), der gleichzeitig Klassenelternvertreter ist, gilt in seiner Funktion als Klassenelternvertreter bei Sitzungen des Schulforums als verhindert. Erziehungsberechtigte, die für mehr als eine Klasse Klassenelternvertreter sind, dürfen in den Sitzungen des Schulforums diese Funktion nur bezüglich einer Klasse ausüben. Hinsichtlich der anderen zu vertretenden Klasse(n) gilt der Klassenelternvertreter als verhindert.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12127806","since":"1998-01-10","amended_by":"BGBl. I Nr. 22/1998"} -->
+<!-- {"label":"§ 64","id":"NOR12127807","since":"1998-09-01","amended_by":"BGBl. I Nr. 22/1998"} -->
 
 Schulgemeinschaftsausschuß
 § 64. (1) In den Polytechnischen Schulen, in den Sonderschulen, die nach dem Lehrplan der Polytechnischen Schule geführt werden, in den Berufsschulen und in den mittleren und höheren Schulen ist zur Förderung und Festigung der Schulgemeinschaft (§ 2) ein Schulgemeinschaftsausschuß zu bilden.
@@ -1065,7 +1065,7 @@ Schulgesundheitspflege
 § 67. In den Angelegenheiten dieses Bundesgesetzes werden Schüler (Prüfungskandidaten), die nicht eigenberechtigt sind, soweit im folgenden nicht anderes bestimmt ist, von den Erziehungsberechtigten vertreten.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12127809","since":"1998-01-10","amended_by":"BGBl. I Nr. 22/1998"} -->
+<!-- {"label":"§ 68","id":"NOR12127810","since":"1998-09-01","amended_by":"BGBl. I Nr. 22/1998"} -->
 
 Handlungsfähigkeit des nichteigenberechtigten Schülers
 § 68. Ab der 9. Schulstufe ist der nichteigenberechtigte Schüler (Prüfungskandidat) zum selbständigen Handeln in nachstehenden Angelegenheiten befugt, sofern die Kenntnisnahme durch die Erziehungsberechtigten nachgewiesen wird. Die Kenntnisnahme hat an lehrgangsmäßigen Berufsschulen zu entfallen. Die Erziehungsberechtigten können durch Erklärung dem Klassenvorstand gegenüber auf die Kenntnisnahme in allen oder einzelnen in lit. a bis w genannten Angelegenheiten schriftlich verzichten, diesen Verzicht jedoch jederzeit schriftlich widerrufen.
