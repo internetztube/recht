@@ -196,28 +196,45 @@ auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten.
 (10) Inwieweit Nebenleistungen, die vom Erzieher außerhalb der gemäß Abs. 1 bis 7 und 9 genannten Leistungen und außerhalb der durch die Erzieherzulage gemäß § 60a des Gehaltsgesetzes 1956 abgegoltenen Leistungen erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen unter Bedachtnahme auf die daraus erwachsende zusätzliche Belastung des Erziehers im Vergleich zu den im § 9 angeführten Leistungen allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12095180","since":"1964-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR12105353","since":"1991-02-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
-Übergangs- und Schlußbestimmungen
-§ 11. (Anm.: Gegenstandslos.)
+Mitverwendung an einer Schule im Ausland
+§ 11. (1) Wird der Lehrer mit einem Teil seiner Lehrverpflichtung an einer Schule im Ausland verwendet, sind die Unterrichtsstunden an der Schule im Ausland auf die Lehrverpflichtung anzurechnen.
+(2) Diese Unterrichtsstunden sind dabei mit jener Zahl von Werteinheiten je Wochenstunde anzurechnen, die sich
+- 1. ausgehend vom entsprechenden österreichischen Unterrichtsgegenstand (§ 2 Abs. 1) und
+- 2. unter Berücksichtigung einer abweichenden Dauer der Unterrichtsstunde und der jährlichen Unterrichtszeit ergibt.
+(3) Besteht kein entsprechender österreichischer Unterrichtsgegenstand, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen jene Zahl von Werteinheiten im Einzelfall festzulegen, die der Anrechnung zugrunde zu legen ist. Maßgebend hiefür ist die zeitliche Belastung des Lehrers mit dem ausländischen Unterrichtsgegenstand im Vergleich zur zeitlichen Belastung mit den im § 2 Abs. 1 genannten Unterrichtsgegenständen.
+(4) Eine Verwendung nach Abs. 1 darf nur unterrichtliche Tätigkeiten umfassen und ist nur an Schulen in grenznahen Orten zulässig. Sie darf nicht so gestaltet sein, daß der Lehrer
+- 1. im Ausland wohnen muß oder
+- 2. an der Erfüllung seiner dienstlichen Aufgaben an der inländischen Schule beeinträchtigt wird.
+(5) Eine solche Verwendung bedarf
+- 1. eines Auftrages des Bundesministers für Unterricht und Kunst und
+- 2. der Zustimmung des ausländischen Schulerhalters und des Lehrers.
+(6) Erhält der Lehrer für oder im Zusammenhang mit seiner Verwendung nach Abs. 1 Zuwendungen von dritter Seite, hat er diese dem Bund abzuführen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12095181","since":"1964-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR12105354","since":"1991-02-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
-§ 12. Soweit durch die Bestimmungen dieses Bundesgesetzes für Lehrer, die sich am 31. August 1964 im Dienststande befanden, eine Erhöhung des Ausmaßes der Lehrverpflichtung in einzelnen Unterrichtsgegenständen eintritt, gilt für sie das am 31. August 1964 geltende Ausmaß der Lehrverpflichtung für diese Unterrichtsgegenstände weiter.
+Übergangs- und Schlußbestimmungen
+§ 12. (Anm.: Gegenstandslos.)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12103805","since":"1988-09-01","amended_by":"BGBl. Nr. 287/1988"} -->
+<!-- {"label":"§ 13","id":"NOR12105355","since":"1991-02-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
-§ 13. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
-(2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die im § 11 Abs. 1 enthaltene Zitierung.
+§ 13. Soweit durch die Bestimmungen dieses Bundesgesetzes für Lehrer, die sich am 31. August 1964 im Dienststande befanden, eine Erhöhung des Ausmaßes der Lehrverpflichtung in einzelnen Unterrichtsgegenständen eintritt, gilt für sie das am 31. August 1964 geltende Ausmaß der Lehrverpflichtung für diese Unterrichtsgegenstände weiter.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12105356","since":"1991-02-01","amended_by":"BGBl. Nr. 362/1991"} -->
+
+§ 14. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
+(2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die im § 12 Abs. 1 enthaltene Zitierung.
 (3) Mit dem Inkrafttreten dieses Bundesgesetzes treten die bisher geltenden Bestimmungen über die Lehrverpflichtung der unter dieses Bundesgesetz fallenden Lehrer außer Kraft.
 (4) Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können mit Wirksamkeit vom Tage des Inkrafttretens dieses Bundesgesetzes erlassen werden.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR12095183","since":"1964-09-01"} -->
+## § 15
+<!-- {"label":"§ 15","id":"NOR12105357","since":"1991-02-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
-§ 14. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nichts anderes bestimmt ist, jedes Bundesministerium, und zwar insoweit betraut, als es oberste Dienstbehörde ist.
+§ 15. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nichts anderes bestimmt ist, jedes Bundesministerium, und zwar insoweit betraut, als es oberste Dienstbehörde ist.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161160","since":"1982-02-01"} -->
