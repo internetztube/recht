@@ -100,13 +100,13 @@ dienen;
 (4) Die prozentuelle Gesamtbelastung gemäß Abs. 3 lit. d ist der jährliche, dekursive Zinsfuß, der sich finanzmathematisch aus jenem Abzinsungsfaktor ableitet, zu dem sämtliche während der Kreditlaufzeit vertraglich bedungenen Zins- und Tilgungszahlungen auf den Barwert zum Zeitpunkt der Begebung abgezinst dem Nettoerlös aus der Kreditoperation entsprechen. Für die Beurteilung der Gesamtbelastung bei Kreditoperationen, bei welchen die Zinssätze variabel festgesetzt werden, ist für die vertragliche Laufzeit als Basis der Zinssatz für die erste Verzinsungsperiode, ermittelt zum Zeitpunkt der Vertragsunterzeichnung, heranzuziehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12050953","since":"1990-05-01","amended_by":"BGBl. Nr. 254/1990"} -->
+<!-- {"label":"§ 7","id":"NOR12053053","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 § 7. (1) Für die Übernahme von Verpflichtungen des Bundes gemäß §§ 1 bis 3 sowie 11 und der Haftung des Bundes gemäß § 6 ist kein Entgelt zu erheben.
 (2) Durch dieses Bundesgesetz unmittelbar veranlaßte Rechtsgeschäfte und Rechtsvorgänge sind von der Gesellschaftsteuer und von den Stempel- und Rechtsgebühren des Bundes befreit.
 (3) Grundbücherliche Eingaben und grundbücherliche Eintragungen zur pfandrechtlichen Sicherstellung der von der Gesellschaft garantierten Finanzierungen sind von Gerichtsgebühren befreit.
 (4) Die Gesellschaft ist soweit sie im Rahmen dieses Bundesgesetzes tätig ist von den bundesgesetzlich geregelten Abgaben vom Einkommen und vom Vermögen sowie von der Gewerbesteuer (Bundesgewerbesteuer) und den Kapitalverkehrsteuern befreit.
-(5) Die Gesellschaft ist von der Sonderabgabe für Banken (Bundesgesetz, BGBl. Nr. 553/1980) befreit.
+(5) Die Gesellschaft ist von der Sonderabgabe für Kreditinstitute (Bundesgesetz, BGBl. Nr. 553/1980) befreit.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR12046663","since":"1984-01-01"} -->
