@@ -13,7 +13,7 @@ language_status: "official"
 # Studienstandortverordnung Technische Universität Wien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40024269","since":"2001-10-01","amended_by":"BGBl. II Nr. 347/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40035729","since":"2002-09-21","amended_by":"BGBl. II Nr. 346/2002"} -->
 
 §1. An der Technischen Universität Wien werden eingerichtet:
 An der Fakultät für Technische Naturwissenschaften und Informatik:
@@ -90,6 +90,22 @@ wissenschaften”,
 abgekürzt “Mag.
 rer. soc.
 oec.”
+____________________________________________________________________
+Versicherungs- Bakkalaureatsstudium 6 “Bakkalaurea der
+mathematik Versicherungsmathematik technischen
+Wissenschaften” bzw.
+“Bakkalaureus der
+technischen
+Wissenschaften”,
+abgekürzt jeweils
+“Bakk. techn.”
+___________________________________________________
+Magisterstudium 4 “Diplom-Ingenieurin”
+Versicherungsmathematik bzw.
+“Diplom-Ingenieur”,
+abgekürzt jeweils
+“Dipl.-Ing.” oder
+“DI”
 ____________________________________________________________________
 
 ## § 2
