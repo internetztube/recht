@@ -1,0 +1,57 @@
+---
+title: "Gesundheitsförderungsgesetz"
+short: "GfG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 51/1998"
+source_id: "10011127"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Gesundheitsförderungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12142317","since":"1998-03-28"} -->
+
+**Gegenstand**
+§ 1. (1) Gegenstand dieses Bundesgesetzes sind Maßnahmen und Initiativen, die zur Erreichung folgender Zielsetzungen beitragen:
+- 1. Erhaltung, Förderung und Verbesserung der Gesundheit der Bevölkerung im ganzheitlichen Sinn und in allen Phasen des Lebens;
+- 2. Aufklärung und Information über vermeidbare Krankheiten sowie über die die Gesundheit beeinflussenden seelischen, geistigen und sozialen Faktoren.
+(2) Maßnahmen und Initiativen, die in den Aufgabenbereich der gesetzlichen Sozialversicherung fallen, bzw. auf Grundlage anderer gesetzlicher Bestimmungen durchgeführt werden, sind nicht Gegenstand dieses Bundesgesetzes.
+(3) Soweit in diesem Gesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12142318","since":"1998-03-28"} -->
+
+**Erreichung der Ziele**
+§ 2. Folgende grundlegende Strategien sind zur Erreichung der in § 1 genannten Zielsetzungen vorzusehen:
+- 1. Strukturaufbau für Gesundheitsförderung und Krankheitsprävention unter Berücksichtigung und Einbindung bestehender Einrichtungen und Strukturen;
+- 2. Entwicklung und Vergabe von bevölkerungsnahen, kontextbezogenen Programmen und Angeboten in Gemeinden, Städten, Schulen, Betrieben und im öffentlichen Gesundheitswesen;
+- 3. Entwicklung zielgruppenspezifischer Programme zur Information und Beratung über gesunden Lebensstil, Krankheitsprävention sowie Umgang mit chronischen Krankheiten und Krisensituationen;
+- 4. wissenschaftliche Programme zur Weiterentwicklung der Gesundheitsförderung und Krankheitsprävention sowie der Epidemiologie, Evaluation und Qualitätssicherung in diesem Bereich;
+- 5. Unterstützung der Fortbildung von Personen, die in der Gesundheitsförderung und Krankheitsprävention tätig sind;
+- 6. Abstimmung der Maßnahmen und Initiativen im Sinne dieses Bundesgesetzes mit bestehenden Aktivitäten im Bereich der Gesundheitsförderung.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12142319","since":"1998-03-28"} -->
+
+Durchführung der Aufgaben
+§ 3. (1) Die Durchführung von Maßnahmen und Initiativen im Sinne dieses Bundesgesetzes wird dem gemeinnützigen Fonds „Gesundes Österreich'', Fonds im Sinne des Bundes-Stiftungs- und Fondsgesetzes BGBl. Nr. 11/1975 in der jeweils geltenden Fassung, mit Sitz in Wien, übertragen.
+(2) Die Tätigkeit des Fonds „Gesundes Österreich'' kann vom Bund unter Verwendung der nach dem jeweiligen Bundesfinanzgesetz verfügbaren Bundesmittel gemäß § 4 gefördert werden. Diese für das jeweilige Kalenderjahr gewährten Zuschüsse können durch allfällige Auflösung von Rücklagen von in den Vorjahren nicht in Anspruch genommenen Mitteln erhöht werden.
+(3) Vor der Gewährung von Zuschüssen hat sich der Fonds „Gesundes Österreich'' dem Bund gegenüber zu verpflichten, zum Zweck der Überwachung der widmungsgemäßen Verwendung der Zuschüsse, Organen des Bundes oder von diesen beauftragten Personen die Überprüfung der Durchführung durch Einsicht in die Aufzeichnungen und Belege sowie durch Einschau an Ort und Stelle zu gestatten und ihnen die erforderlichen Auskünfte zu erteilen. Ferner hat sich der Fonds „Gesundes Österreich'' zu verpflichten, bei nicht widmungsgemäßer Verwendung von Zuschüssen diese dem Bund zurückzuzahlen.
+(4) Die langfristige sowie jährliche Planung zur Umsetzung der Maßnahmen und Initiativen hat unter Bedachtnahme auf die von anderen Gebietskörperschaften gesetzten Maßnahmen und Initiativen durch den Fonds „Gesundes Österreich'' zu erfolgen. Der Fonds „Gesundes Österreich'' hat einen jährlichen Geschäftsbericht zu erstellen und zu veröffentlichen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12142320","since":"1998-03-28"} -->
+
+**Finanzaufkommen**
+§ 4. Für Zwecke der Gesundheitsförderung, -aufklärung und -information werden ab dem Jahr 1998 jährlich Anteile am Aufkommen an der Umsatzsteuer nach Maßgabe des jeweiligen Finanzausgleichsgesetzes zur Verfügung gestellt.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12142321","since":"1998-03-28"} -->
+
+**Vollziehung**
+§ 5. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nichts anderes bestimmt, der Bundesminister für Arbeit, Gesundheit und Soziales betraut.
+(2) Mit der Vollziehung des § 4 ist der Bundesminister für Finanzen betraut.
