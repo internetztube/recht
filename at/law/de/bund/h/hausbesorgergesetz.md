@@ -59,6 +59,21 @@ language_status: "official"
 **Verschwiegenheitspflicht**
 § 6. Der Hausbesorger ist zur Verschwiegenheit über die Privat- und Familienverhältnisse der Hausbewohner verpflichtet und darf hierüber nur behördlichen Organen, die sich als solche ausweisen, und in den Fällen des § 3 auch dem Hauseigentümer Auskunft geben.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12096143","since":"1970-07-01","amended_by":"BGBl. Nr. 314/1971"} -->
+
+**Entgelt**
+§7. (1) Der Hauseigentümer hat an den Hausbesorger für die nach den §§3 und 4 Abs.1 zu erbringenden Dienstleistungen ein angemessenes Entgelt monatlich im nachhinein zu leisten.
+(2) Ferner gebührt dem Hausbesorger ein Urlaubszuschuß in der Höhe des für den Monat Mai gebührenden Entgelts und eine Weihnachtsremuneration in der Höhe des für den Monat November gebührenden Entgelts. Der Urlaubszuschuß ist bei Antritt des Urlaubes, spätestens jedoch bis zum 30.Juni, die Weihnachtsremuneration spätestens bis zum 30.November eines jeden Jahres auszuzahlen. Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, so gebühren dem Hausbesorger Urlaubszuschuß und Weihnachtsremuneration, entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit, anteilsmäßig.
+(3) Dem Hausbesorger ist eine Abrechnung, aus der die Berechnung und Höhe des monatlichen Bruttoentgeltes sowie die Abzüge zu ersehen sind, insbesondere dann auszuhändigen, wenn sich die Höhe des Brutto- oder Nettoentgelts ändert.
+(4) Der Landeshauptmann hat durch Verordnung die Höhe des Entgeltes gemäß Abs.1 für die Dienstleistungen gemäß den §§3 und 4 Abs.1 unter vergleichsweiser Heranziehung kollektivvertraglicher Lohnbestimmungen für im wesentlichen gleichartige Arbeitsverrichtungen zu regeln.
+(5) In dieser Verordnung ist festzusetzen, welche Beträge (Entgeltanteile) zu bezahlen sind:
+- a) für Wohnungen und
+- b) für andere Räumlichkeiten
+- c) für das Reinigen der Gehsteige und deren Bestreuung bei Glatteis nach §4 Abs.1 Z1 lit.e.
+(6) Die Entgeltanteile für Wohnungen und für andere Räumlichkeiten sind nach deren Nutzflächenausmaß, der Entgeltanteil für das Reinigen der Gehsteige und deren Bestreuung bei Glatteis pro m2 der zu reinigenden Flächen, in monatlich gleicher Höhe festzusetzen.
+(7) Ändert der Landeshauptmann durch eine spätere Verordnung die gemäß Abs.5 festgesetzten Beträge ab, so ist das Ausmaß dieser Abänderung überdies durch einen auf die abgeänderten Beträge bezogenen Hundertsatz anzugeben.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12096144","since":"1970-07-01"} -->
 
@@ -84,6 +99,17 @@ language_status: "official"
 **Anderweitiges Entgelt**
 §12. (1) Das Ausmaß der Entlohnung für andere Dienstleistungen (§4 Abs.3) bleibt einer besonderen Vereinbarung überlassen. Die Bestimmungen des ArbVG betreffend die Erlassung von Mindestlohntarifen, bleiben unberührt.
 (2) In Ermangelung einer Vereinbarung oder Festsetzung durch Mindestlohntarif ist für das Ausmaß der Entlohnung der Ortsgebrauch maßgebend.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12096149","since":"1970-07-01","amended_by":"BGBl. Nr. 314/1971"} -->
+
+**Dienstwohnung**
+§ 13. (1) Dem Hausbesorger ist eine den gesundheits-, bau- und feuerpolizeilichen Vorschriften entsprechende, für die dauernde Bewohnung bestimmte, baulich in sich abgeschlossene, normal ausgestattete Wohnung, die mindestens aus Zimmer, Küche, Vorraum, Klosett und Badegelegenheit (Baderaum oder Badenische) zu bestehen hat, als Dienstwohnung unentgeltlich einzuräumen.
+(2) Die durch die normale Abnützung notwendige Instandhaltung der Dienstwohnung obliegt dem Hauseigentümer.
+(3) Für die Kosten des Stromverbrauches hat der Hauseigentümer an den Hausbesorger einen monatlichen Pauschalbetrag zu leisten, der den Kosten eines Stromverbrauches von 16 kWh entspricht.
+(4) Die Vornahme von Änderungen an der Dienstwohnung, die einer baubehördlichen Bewilligung nicht bedürfen und einem wichtigen Interesse des Hausbesorgers dienen, kann der Hauseigentümer nicht untersagen, falls durch die Änderung keine Schädigung für das Haus, für den Hauseigentümer oder die Hausbewohner herbeigeführt wird. Die Kosten hat der Hausbesorger zu tragen. Nach Beendigung des Dienstverhältnisses hat der Hausbesorger den früheren Zustand wieder herzustellen, wenn nicht ein Einverständnis über die Belassung erzielt wird.
+(5) Steht dem Hausbesorger im Zeitpunkt der Begründung des Dienstverhältnisses eine der ihm sonst zustehenden Dienstwohnung (Abs. 1 und § 30) entsprechende Wohnung zur Verfügung, so kann er auf den Anspruch auf Dienstwohnung schriftlich verzichten.
+(6) Hat der Hausbesorger auf den Anspruch auf Dienstwohnung gemäß Abs. 5 verzichtet, so gebührt ihm an Stelle dieses Sachbezuges ein monatliches Entgelt in der Höhe der für die Zwecke der Sozialversicherung festgesetzten Bewertungssätze.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12096154","since":"1970-07-01"} -->
@@ -180,6 +206,12 @@ language_status: "official"
 
 **Zwingende Vorschriften**
 § 28. Die Rechte, die dem Hausbesorger auf Grund der Bestimmungen des § 4 Abs. 3, der §§ 7, 8 und 10, des § 13 – sofern nicht gemäß dessen Abs. 5 auf den Anspruch auf Dienstwohnung schriftlich verzichtet wurde –, der §§ 14, 15, 17 Abs. 2, 18, 19, 21 und 23 bis 26 zustehen, können durch Vereinbarung weder aufgehoben noch beschränkt werden.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12096167","since":"1970-07-01","amended_by":"BGBl. Nr. 314/1971"} -->
+
+**Bestehende Entgeltansprüche**
+§ 29. Durch das Inkrafttreten dieses Bundesgesetzes werden bestehende, für den Hausbesorger günstigere Entgeltansprüche nicht berührt.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12096168","since":"1970-07-01"} -->
