@@ -13,11 +13,11 @@ language_status: "official"
 # Europäisches Rechtsanwaltsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40007618","since":"2000-05-24"} -->
+<!-- {"label":"§ 1","id":"NOR40021393","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **1. Teil**
 **Anwendungsbereich**
-§ 1. Dieses Bundesgesetz regelt die Ausübung des freien Dienstleistungsverkehrs und die Niederlassung zur Ausübung der Rechtsanwaltschaft in Österreich durch Staatsangehörige der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, die berechtigt sind, als Rechtsanwalt unter einer der in der Anlage zu diesem Bundesgesetz angeführten Bezeichnungen beruflich tätig zu sein (europäische Rechtsanwälte).
+§ 1. Dieses Bundesgesetz regelt die Ausübung des freien Dienstleistungsverkehrs und die Niederlassung zur Ausübung der Rechtsanwaltschaft in Österreich durch Staatsangehörige der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft, die berechtigt sind, als Rechtsanwalt unter einer der in der Anlage zu diesem Bundesgesetz angeführten Bezeichnungen beruflich tätig zu sein (europäische Rechtsanwälte).
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40007619","since":"2000-05-24"} -->
@@ -102,10 +102,10 @@ language_status: "official"
 (3) Die im § 5 Abs. 5 der Rechtsanwaltsordnung geregelten inländischen Anzeige- und Veröffentlichungspflichten gelten sinngemäß auch für die Eintragung in die Liste der niedergelassenen europäischen Rechtsanwälte. In die vom Österreichischen Rechtsanwaltskammertag oder der jeweiligen Rechtsanwaltskammer aufgelegten Rechtsanwaltsverzeichnisse sind auch die niedergelassenen europäischen Rechtsanwälte aufzunehmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40007629","since":"2000-05-24"} -->
+<!-- {"label":"§ 12","id":"NOR40021394","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Berufsbezeichnung**
-§ 12. Niedergelassene europäische Rechtsanwälte haben die Berufsbezeichnung zu verwenden, die sie im Herkunftsstaat nach dem dort geltenden Recht zu führen berechtigt sind. Wer danach berechtigt ist, die Berufsbezeichnung „Rechtsanwalt“ zu führen, hat zusätzlich die Berufsorganisation anzugeben, der er im Herkunftsstaat angehört.
+§ 12. Niedergelassene europäische Rechtsanwälte haben die Berufsbezeichnung zu verwenden, die sie im Herkunftsstaat nach dem dort geltenden Recht zu führen berechtigt sind. Wer danach berechtigt ist, die Berufsbezeichnung „Rechtsanwalt“ oder „Anwalt“ zu führen, hat zusätzlich die Berufsorganisation anzugeben, der er im Herkunftsstaat angehört.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40007630","since":"2000-05-24"} -->
@@ -190,12 +190,12 @@ language_status: "official"
 § 23. Niedergelassene europäische Rechtsanwälte, die gemäß den Bestimmungen dieses Hauptstücks in die Liste der Rechtsanwälte eingetragen wurden, sind berechtigt, neben der Berufsbezeichnung „Rechtsanwalt“ auch die Berufsbezeichnung des Herkunftsstaats (§ 12) zu führen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40007641","since":"2000-05-24"} -->
+<!-- {"label":"§ 24","id":"NOR40021395","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **3. Hauptstück**
 **Eintragung in die Liste der Rechtsanwälte nach Ablegung einer Eignungsprüfung**
 **Voraussetzungen**
-§ 24. (1) Staatsangehörige der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, die ein Diplom erlangt haben, aus dem hervorgeht, dass der Inhaber über die beruflichen Voraussetzungen verfügt, die für den unmittelbaren Zugang zu einem in der Anlage zu diesem Bundesgesetz angeführten Beruf erforderlich sind, sind auf Antrag in die Liste der Rechtsanwälte (§ 1 Abs. 1 der Rechtsanwaltsordnung) einzutragen, wenn sie mit Erfolg eine Eignungsprüfung abgelegt haben.
+§ 24. (1) Staatsangehörige der Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft, die ein Diplom erlangt haben, aus dem hervorgeht, dass der Inhaber über die beruflichen Voraussetzungen verfügt, die für den unmittelbaren Zugang zu einem in der Anlage zu diesem Bundesgesetz angeführten Beruf erforderlich sind, sind auf Antrag in die Liste der Rechtsanwälte (§ 1 Abs. 1 der Rechtsanwaltsordnung) einzutragen, wenn sie mit Erfolg eine Eignungsprüfung abgelegt haben.
 (2) Diplome im Sinn des Abs. 1 sind Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise im Sinn der Richtlinie 89/48/EWG des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (ABl. Nr. L 19 vom 24. 1. 1989, S 16). Ein Diplom auf Grund einer Ausbildung, die nicht überwiegend in der Europäischen Union oder im Europäischen Wirtschaftsraum stattgefunden hat, berechtigt zur Niederlassung im Sinn des Abs. 1, wenn der Inhaber einen in der Anlage zu diesem Bundesgesetz angeführten Beruf tatsächlich und rechtmäßig mindestens drei Jahre ausgeübt hat und dies vom Mitgliedstaat der Europäischen Union oder vom Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum bescheinigt wird, der das Diplom ausgestellt oder anerkannt hat.
 
 ## § 25
@@ -328,10 +328,10 @@ language_status: "official"
 (Anm.: Z 12 bis 30 betreffen andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40007657","since":"2000-05-24"} -->
+<!-- {"label":"Anl. 1","id":"NOR40021396","since":"2002-06-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Anlage zu § 1**
-**Rechtsanwaltsberufe in den Mitgliedstaaten der Europäischen Unionund anderen Vertragsstaaten des Abkommens über den EuropäischenWirtschaftsraum**
+**Rechtsanwaltsberufe in den Mitgliedstaaten der Europäischen Unionund anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum**
 | – in Belgien: | Avocat/Advocaat/Rechtsanwalt |
 | – in Dänemark: | Advokat |
 | – in Deutschland: | Rechtsanwalt |
@@ -349,3 +349,4 @@ language_status: "official"
 | – in Island: | Lögmaur |
 | – in Liechtenstein: | Rechtsanwalt |
 | – in Norwegen: | Advokat |
+| – in der Schweiz: | Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech/Avocat/Avvocato |
