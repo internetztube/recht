@@ -135,7 +135,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 § 10. Inhabern von Amtsbescheinigungen und Opferausweisen wird auf Ansuchen, soweit und solange die Bedürftigkeit gegeben ist, ein Nachlaß oder eine Ermäßigung von Studien- und Prüfungsgeldern gewährt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12092776","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
+<!-- {"label":"§ 11","id":"NOR12104395","since":"1990-07-01","amended_by":"BGBl. Nr. 285/1990"} -->
 
 **Rentenfürsorge.**
 § 11. (1) Gegenstand der Rentenfürsorge sind die Opferrente, die Hinterbliebenenrente, die Unterhaltsrente und die Beihilfe.
@@ -143,9 +143,9 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (3) Hinterbliebenenrente gebührt den Inhabern einer Amtsbescheinigung nach § 1 Abs. 3 lit. a oder b; sie ist in der Höhe der Grundrente zu leisten, die Witwen nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957 gebührt. Elternpaare erhalten die Hinterbliebenenrente in der Höhe der Elternpaarrente nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957.
 (4) Opfer- und Hinterbliebenenrente (Abs. 2 und 3) sind im übrigen nach den jeweils für die Entschädigung der Kriegsopfer geltenden Grundsätzen und Bestimmungen und im Ausmaß der für die Kriegsopfer vorgesehenen Vergütungen zu leisten.
 (5) Die Unterhaltsrente ist zur Sicherung des Lebensunterhaltes an Inhaber einer Amtsbescheinigung auf die Dauer und in dem Ausmaß zu leisten, als deren Einkommen die Höhe der Unterhaltsrente nicht erreicht. Die Unterhaltsrente beträgt monatlich für
-| a) anspruchsberechtigte Opfer | 8 030 S, |
-| b) anspruchsberechtigte Hinterbliebene | 7 093 S, |
-| c) anspruchsberechtigte Opfer, die verheiratet sind oder in Lebensgemeinschaft leben | 10 162 S. |
+| a) anspruchsberechtigte Opfer | 8 S, |
+| b) anspruchsberechtigte Hinterbliebene | 7 233 S, |
+| c) anspruchsberechtigte Opfer, die verheiratet sind oder in Lebensgemeinschaft leben | 10 362 S. |
 Haben beide Ehegatten (Lebensgefährten) Anspruch auf Unterhaltsrente, gebührt Unterhaltsrente nach lit. c nur einem Ehegatten (Lebensgefährten). An die Stelle der angeführten Beträge treten mit Wirkung vom 1. Jänner 1991 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres die unter Bedachtnahme auf die Bestimmung des § 11a vervielfachten Beträge.
 (6) Witwen (Witwer), Lebensgefährtinnen (Lebensgefährten) und Waisen nach Opfern, die unmittelbar vor dem Tod im Bezug einer Opferrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 60 vH gestanden sind, erhalten, ohne daß ein Anspruch auf Zuerkennung einer Amtsbescheinigung gegeben ist, Hinterbliebenenrente gemäß Abs. 3 und Unterhaltsrente gemäß Abs. 5.
 (7) Witwen (Witwer), Lebensgefährtinnen (Lebensgefährten) und Waisen nach Inhabern einer Amtsbescheinigung erhalten bei Bedürftigkeit eine Beihilfe im Höchstausmaß der nach Abs. 5 gebührenden Unterhaltsrente. Die Beihilfe ist insoweit zu leisten, als das Einkommen der Witwe (des Witwers) oder der Lebensgefährtin (des Lebensgefährten) beziehungweise der Waise das Ausmaß der Unterhaltsrente zuzüglich eines Betrages von zwei Dritteln der Hinterbliebenenrente nicht erreicht. Sie gebührt mindestens im Betrag von 70 S monatlich.
@@ -159,11 +159,11 @@ Haben beide Ehegatten (Lebensgefährten) Anspruch auf Unterhaltsrente, gebührt 
 (Anm.: Abs. 15 aufgehoben durch BGBl. Nr. 352/1970)
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR12092777","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
+<!-- {"label":"§ 11a","id":"NOR12104396","since":"1990-07-01","amended_by":"BGBl. Nr. 285/1990"} -->
 
 **Anpassung von Versorgungsleistungen**
 § 11a. (1) Der Bundesminister für soziale Verwaltung hat den für den Bereich des Allgemeinen Sozialversicherungsgesetzes 1955, BGBl. Nr. 189, festgesetzten Anpassungsfaktor auch für den Bereich des Opferfürsorgegesetzes mit Verordnung für verbindlich zu erklären. Der aus dem Ausgleichstaxfonds bereitgestellte Betrag (§ 6 Z 5), die Zulage (§ 11 Abs. 2), die Unterhaltsrenten (§ 11 Abs. 5) und das Sterbegeld (§ 12a) sind mit Wirkung vom 1. Jänner eines jeden Jahres mit diesem Anpassungsfaktor zu vervielfachen.
-(2) Die Anpassung ist in der Weise vorzunehmen, daß der im § 6 Z 5 angeführte Betrag mit Wirkung vom 1. Jänner 1982, der im § 11 Abs. 2 angeführte Betrag mit Wirkung vom 1. Jänner 1984, die im § 11 Abs. 5 angeführten Beträge mit Wirkung vom 1. Jänner 1991 und die im § 12a Abs. 1 angeführten Beträge mit Wirkung vom 1. Jänner 1978 mit dem jeweiligen Anpassungsfaktor (Abs. 1) zu vervielfachen und sodann auf volle Schillingbeträge zu runden sind. Mit Wirkung vom 1. Jänner der folgenden Jahre ist der Vervielfachung der für das jeweils vorangegangene Jahr ermittelte Betrag zugrunde zu legen.
+(2) Die Anpassung ist in der Weise vorzunehmen, daß die im § 12a Abs. 1 angeführten Beträge mit Wirkung vom 1. Jänner 1978, der im § 11 Abs. 2 angeführte Betrag mit Wirkung vom 1. Jänner 1984 sowie der im § 6 Z 5 angeführte Betrag und die im § 11 Abs. 5 angeführten Beträge mit Wirkung vom 1. Jänner 1991 mit dem jeweiligen Anpassungsfaktor (Abs. 1) zu vervielfachen und sodann auf volle Schillingbeträge zu runden sind. Mit Wirkung vom 1. Jänner der folgenden Jahre ist der Vervielfachung der für das jeweils vorangegangene Jahr ermittelte Betrag zugrunde zu legen.
 (3) Der Bundesminister für soziale Verwaltung hat die sich aus Abs. 2 ergebenden Beträge für jedes Jahr durch Verordnung festzustellen.
 (4) Bescheide über die Anpassung von Geldleistungen sind nur auf Verlangen der Anspruchsberechtigten zu erlassen.
 
@@ -326,11 +326,12 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (3) Gegen die gemäß Abs. 2 erlassenen Bescheide des Landeshauptmannes steht das Recht der Berufung an den Bundesminister für soziale Verwaltung zu.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12092794","since":"1957-04-01","amended_by":"BGBl. Nr. 77/1957"} -->
+<!-- {"label":"§ 16","id":"NOR12104398","since":"1990-07-01","amended_by":"BGBl. Nr. 285/1990"} -->
 
 **Verfahrensbestimmungen.**
 § 16. (1) Auf das Verfahren finden, soweit dieses Bundesgesetz nicht anderes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1950 Anwendung.
 (2) Bescheide, die den materiellrechtlichen Bestimmungen dieses Bundesgesetzes widersprechen, leiden an einem mit Nichtigkeit bedrohten Fehler.
+(3) Die Verpflichtung zur Erlassung von Bescheiden über die Neubemessung von Versorgungsleistungen als Folge von Änderungen dieses Bundesgesetzes oder über die Anpassung von Versorgungsleistungen gemäß § 11a oder über die Neubemessung von Versorgungsleistungen infolge von gesetzlichen Änderungen bei Pensionen, Renten oder sonstigen Bezügen oder einer Pensions- oder Rentenanpassung oder der Anpassung von Einkommensbeträgen oder der Änderung der Bewertungssätze besteht nur, wenn dies der Versorgungsberechtigte innerhalb einer Frist von zwei Monaten nach der Auszahlung der geänderten Rente beantragt.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12092795","since":"1983-01-01","amended_by":"BGBl. Nr. 650/1982"} -->
@@ -380,6 +381,16 @@ Werden Anträge auf Anerkennung als Opfer der politischen Verfolgung und Ausstel
 (Anm.: Abs. 1 und Abs. 2 betrifft das Kriegsopferversorgungsgesetz)
 (3) Die bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes gemäß § 76 des Kriegsopferversorgungsgesetzes 1957 und § 15a des Opferfürsorgegesetzes bewilligten Härteausgleiche gelten als gemäß Art. I Z 18 und Art. II Z 4 zuerkannte Ausgleiche.
 (Anm.: Abs. 4 betrifft das Kriegsopferversorgungsgesetz)
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12161521","since":"1990-07-01"} -->
+
+**Artikel V**
+**(Anm.: aus BGBl. Nr. 285/1990, zu den §§ 11 und 11a, BGBl. Nr. 183/1947)**
+(1) Zu den Versorgungsleistungen, die nach dem Kriegsopferversorgungsgesetz 1957, dem Heeresversorgungsgesetz und dem Opferfürsorgegesetz für den Monat Juli 1990 gebühren, ist von Amts wegen eine einmalige Sonderzahlung zu gewähren. Diese Sonderzahlung errechnet sich aus jeweils 1 vH der für den Zeitraum vom 1. Jänner 1990 bis 30. Juni 1990 gebührenden, wiederkehrenden Versorgungsleistungen nach dem Kriegsopferversorgungsgesetz 1957, dem Heeresversorgungsgesetz und dem Opferfürsorgegesetz, soweit sie der alljährlichen Anpassung unterliegen, einschließlich der Sonderzahlungen. Der sich hieraus ergebende Betrag ist auf volle Schillingbeträge zu runden; hiebei sind Beträge unter 50 Groschen zu vernachlässigen und Beträge von 50 Groschen an auf einen Schilling zu ergänzen. Eine Verpflichtung zur Erlassung von Bescheiden besteht nicht.
+(2) Mit Wirkung vom 1. Juli 1990 sind die im § 63 des Kriegsopferversorgungsgesetzes 1957 angeführten Versorgungsleistungen, Einkommensbeträge und Krankenversicherungsbeiträge mit Ausnahme der in den §§ 12 Abs. 3 und 42 Abs. 3 des Kriegsopferversorgungsgesetzes 1957 genannten Beträge sowie die im § 11a des Opferfürsorgegesetzes angeführten Versorgungsleistungen mit Ausnahme der im § 11 Abs. 5 des Opferfürsorgegesetzes genannten Beträge mit dem 1,010fachen zu vervielfachen. Die vervielfachten Beträge sind auf volle Schillingbeträge zu runden; hiebei sind Beträge unter 50 Groschen zu vernachlässigen und Beträge von 50 Groschen an auf einen Schilling zu ergänzen. Die sich hieraus ergebenden Beträge sind durch Verordnung des Bundesministers für Arbeit und Soziales festzustellen. Das gleiche gilt für die nach § 11 Abs. 1, § 11a Abs. 4 und § 35 Abs. 2 des Kriegsopferversorgungsgesetzes 1957 errechneten und gerundeten Beträge. Die Anpassung der Versorgungsleistungen ist von Amts wegen vorzunehmen.
+(3) Die sich aus diesem Bundesgesetz für die Monate Jänner bis Juni 1990 ergebenden einmaligen Sonderzahlungen und die für diesen Zeitraum zu Pensionen und Renten aus der gesetzlichen Sozialversicherung geleisteten außerordentlichen Sonderzahlungen haben bei der Ermittlung des anrechenbaren Einkommens gemäß § 13 des Kriegsopferversorgungsgesetzes 1957 und § 25 des Heeresversorgungsgesetzes außer Betracht zu bleiben.
+(4) Mit Wirkung vom 1. Juli 1990 sind die Beschädigtenrenten (einschließlich der Familienzuschläge) und Hinterbliebenenrenten nach dem Heeresversorgungsgesetz mit dem 1,010fachen zu vervielfachen, wenn der Anfall oder die letzte Neubemessung der Rente gemäß § 24 Abs. 8 des Heeresversorgungsgesetzes vor dem 1. Jänner 1989 eingetreten ist. Der Vervielfachung ist die Rente zugrunde zu legen, auf die nach den am 30. Juni 1990 in Geltung stehenden Vorschriften Anspruch besteht. In gleicher Weise sind die im § 53 Abs. 2 des Heeresversorgungsgesetzes angeführten Krankenversicherungsbeiträge zu vervielfachen. Die vervielfachten Beträge sind auf volle Schillingbeträge zu runden; hiebei sind Beträge unter 50 Groschen zu vernachlässigen und Beträge von 50 Groschen an auf einen Schilling zu ergänzen.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12160966","since":"1988-01-01"} -->
