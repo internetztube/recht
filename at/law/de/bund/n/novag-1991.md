@@ -13,13 +13,13 @@ language_status: "official"
 # Normverbrauchsabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12054296","since":"1995-01-01","amended_by":"BGBl. Nr. 21/1995"} -->
+<!-- {"label":"§ 1","id":"NOR12056875","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 **Steuerbare Vorgänge**
 § 1. Der Normverbrauchsabgabe unterliegen die folgenden Vorgänge:
 - 1. Die Lieferung von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen sowie von Vorführkraftfahrzeugen, die ein Unternehmer (§ 2 UStG 1972) im Inland gegen Entgelt im Rahmen seines Unternehmens ausführt, ausgenommen die Lieferung an einen anderen Unternehmer zur gewerblichen Weiterveräußerung oder zur gewerblichen Vermietung.
 - 2. Die gewerbliche Vermietung im Inland von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen und von Vorführkraftfahrzeugen durch einen Unternehmer, ausgenommen die gewerbliche Vermietung von Vorführkraftfahrzeugen an Unternehmer im Sinne der Z 1 und zum Zwecke der gewerblichen Weitervermietung. Der Ort der Vermietung richtet sich nach § 3 Abs. 11 UStG 1972; § 28 Abs. 7 UStG 1994 ist nicht anzuwenden.
-- 3. Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, ausgenommen von Vorführkraftfahrzeugen, sofern die Steuerpflicht nicht bereits nach Z 1 oder 2 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 Abs. 1 erfolgt ist.
+- 3. Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, ausgenommen von Vorführkraftfahrzeugen, sofern die Steuerpflicht nicht bereits nach Z 1 oder 2 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 Abs. 1 erfolgt ist. Als erstmalige Zulassung gilt auch die Zulassung eines Fahrzeuges, das bereits im Inland zugelassen war, aber nicht der Normverbrauchsabgabe unterlag oder befreit war, ausgenommen es wird ein Nachweis über die Entrichtung der Normverbrauchsabgabe erbracht.
 - 4. Die Lieferung, der Eigenverbrauch durch Entnahme (§ 1 Abs. 1 Z 2 lit. a UStG 1972) und die Änderung der begünstigten Nutzung von nach § 3 Z 3 befreiten Kraftfahrzeugen und von Vorführkraftfahrzeugen, weiters der Wegfall der Voraussetzungen für eine Steuerbefreiung nach § 3 Z 4. Inland ist das Bundesgebiet, ausgenommen Zollausschlußgebiete (§ 1 Abs. 2 Zollgesetz 1988).
 
 ## § 2
@@ -58,13 +58,13 @@ language_status: "official"
 (3) Die Normverbrauchsabgabe gehört nicht zur Bemessungsgrundlage.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12054935","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 6","id":"NOR12056876","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 **Tarif**
 § 6. (1) Der Steuersatz beträgt für Motorräder 0,02% vervielfacht mit dem um 100 Kubikzentimeter verminderten Hubraum in Kubikzentimetern. Bei einem Hubraum von nicht mehr als 125 Kubikzentimetern beträgt der Steuersatz 0%.
 (2) Der Steuersatz beträgt für andere Kraftfahrzeuge 2% vervielfacht mit dem um 3 Liter (bei Dieselfahrzeugen um 2 Liter) verminderten Kraftstoffverbrauch in Litern, wobei der Gesamtverbrauch gemäß MVEG-Zyklus nach der EU-Richtlinie 80/1268 in der Fassung 93/116 zugrunde zu legen ist. Bei einem Durchschnittsverbrauch von nicht mehr als 3 Litern (bei Dieselfahrzeugen von nicht mehr als 2 Litern) beträgt der Steuersatz 0%.
 (3) Die errechneten Steuersätze sind auf volle Prozentsätze auf- oder abzurunden. Die Abgabe beträgt höchstens 16% der Bemessungsgrundlage.
-(4) Für die Berechnung des Durchschnittsverbrauchs sind die gemäß § 30 Abs. 1b KFG bekanntzugebenden Werte maßgebend. Besteht keine Verpflichtung zur Bekanntgabe des Gesamtverbrauchs gemäß MVEG-Zyklus, so hat bei Kraftfahrzeugen gemäß § 2 Z 2 der Steuerschuldner den Kraftstoffverbrauch durch eine Bestätigung des Herstellers des Kraftfahrzeuges nachzuweisen. Bei ausländischen Herstellern trifft die Verpflichtung den gemäß § 29 Abs. 2 KFG Bevollmächtigten. Wird keine derartige Bestätigung beigebracht, so ist der Durchschnittsverbrauch mit dem 0,2fachen der Leistung in Kilowatt anzunehmen.
+(4) Für die Berechnung des Durchschnittsverbrauchs sind die gemäß § 30 Abs. 1b KFG bekanntzugebenden Werte maßgebend. Besteht keine Verpflichtung zur Bekanntgabe des Gesamtverbrauchs gemäß MVEG-Zyklus, so hat bei Kraftfahrzeugen gemäß § 2 Z 2 der Steuerschuldner den Kraftstoffverbrauch durch eine Bestätigung des Herstellers des Kraftfahrzeuges nachzuweisen. Bei ausländischen Herstellern trifft die Verpflichtung den gemäß § 29 Abs. 2 KFG Bevollmächtigten. Wird keine derartige Bestätigung beigebracht, so ist der Steuersatz mit dem 0,2fachen der Leistung in Kilowatt anzunehmen.
 (5) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat auf Antrag des Abgabenschuldners oder des Bundesministers für Finanzen den Gesamtverbrauch gemäß MVEG-Zyklus festzustellen, wenn begründete Zweifel an den Angaben gemäß Abs. 4 bestehen. Dem Antrag ist ein Gutachten eines gemäß § 125 KFG bestellten Sachverständigen, der Bundesprüfanstalt für Kraftfahrzeuge (§ 131 KFG) oder eines Ziviltechnikers beizulegen. Diese Werte treten an die Stelle der Werte nach Abs. 4. Sie sind dem Bundesminister für Finanzen mitzuteilen und von diesem im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Sie gelten ab dem der Kundmachung folgenden Kalendertag für alle Kraftfahrzeuge der beurteilten Type.
 (6) Die Steuer erhöht sich in jenen Fällen, in denen die Normverbrauchsabgabe nicht Teil der Bemessungsgrundlage für die Umsatzsteuer ist, um 20%.
 
@@ -123,13 +123,11 @@ language_status: "official"
 (3) Der Antrag kann binnen fünf Jahren ab der Verwirklichung des Vergütungstatbestandes gestellt werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12053998","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"§ 13","id":"NOR12056877","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 **Mitwirkung anderer Behörden**
 § 13. (1) Im Falle einer erstmaligen Zulassung zum Verkehr im Inland hat die Zulassungsbehörde zu überprüfen, ob eine Bescheinigung im Sinne des § 10 vorliegt. Liegt keine Bescheinigung vor, so hat die Zulassungsbehörde auf Grund der zur Zulassung vorgelegten Unterlagen zu prüfen, ob das Kraftfahrzeug von einem inländischen Unternehmer im Inland erworben wurde oder von einem inländischen Unternehmer angemietet worden ist.
-(2) Die Zulassungsbehörde hat dem Finanzamt, das für die Erhebung der Kraftfahrzeugsteuer zuständig ist, jedenfalls halbjährlich Zulassungsfälle zu übermitteln, bei denen die erstmalige Zulassung zum Verkehr im Inland vorgenommen wurde und
-- a) weder eine Bescheinigung im Sinne des § 10 vorliegt
-- b) noch sich aus den zur Zulassung vorgelegten Unterlagen ergibt, daß das Kraftfahrzeug von einem inländischen Unternehmer im Inland erworben wurde oder von einem inländischen Unternehmer angemietet worden ist.
+(2) Liegen die Voraussetzungen des Abs. 1 nicht vor und ist der Vorgang nicht gemäß § 3 Z 2 bis 4 befreit, dann darf eine Zulassung nur dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß hinsichtlich der Normverbrauchsabgabe gegen eine Zulassung keine steuerlichen Bedenken bestehen. Die Bescheinigung ist auszustellen, wenn der Betrag in Höhe der voraussichtlichen Normverbrauchsabgabe entrichtet worden ist. Wird das Fahrzeug nicht im Inland zum Verkehr zugelassen, dann ist die entrichtete Normverbrauchsabgabe vom Finanzamt zu erstatten.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12051122","since":"1991-12-31"} -->
@@ -138,13 +136,14 @@ language_status: "official"
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12054936","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 15","id":"NOR12056878","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
 (2) Für Kraftfahrzeuge, die auf Grund einer Lieferung oder einer Einfuhr einem Umsatzsteuersatz von 32% unterzogen worden sind, ohne daß der Empfänger der Lieferung oder der Importeur einen Vorsteuerabzug in Anspruch nehmen konnte, ist die erstmalige Zulassung zum Verkehr im Inland nicht abgabepflichtig. Für Kraftfahrzeuge, bei denen die gewerbliche Vermietung einem Umsatzsteuersatz von 32% unterliegt, ist die erstmalige Zulassung zum Verkehr im Inland nicht abgabepflichtig.
 (3) Abweichend von § 11 Abs. 1 ist der Fälligkeitstag für den Monat Jänner 1992 der 10. April 1992.
 (4) § 6 Abs. 1 zweiter Satz, § 6 Abs. 2, § 6 Abs. 3 zweiter Satz, § 6 Abs. 4 zweiter Satz und § 6 Abs. 5 erster Satz, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
+(5) § 1 Z 3 letzter Satz und § 13 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 9/1998, ist auf Vorgänge nach dem 1. Dezember 1997 anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12051124","since":"1991-12-31"} -->
