@@ -102,6 +102,7 @@ Leitung einer in den Z 1 bis 12 nicht angeführten Dienststelle mit mehr als 50 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12113959","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
+**Sonstige auszuschreibende Arbeitsplätze**
 §4. (1) Vor der Betrauung einer Person mit einem Arbeitsplatz bei einer nachgeordneten Dienststelle, der nicht unter §3 fällt, ist dieser auszuschreiben, wenn dieser Arbeitsplatz
 - 1. der Funktionsgruppe 5 der Verwendungsgruppen A 1, M BO 1 oder M ZO 1 oder
 - 2. der Funktionsgruppe 8 der Verwendungsgruppen A 2, E 1, M BO 2 oder M ZO 2
@@ -116,6 +117,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 
 Abschnitt III
 Ausschreibung und Bewerbung
+Ausschreibung
 § 5. (1) Die Ausschreibung nach den §§ 2 und 3 hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit einer Funktion wirksam werden soll. In den Fällen des § 4 haben die Ausschreibungen von jenen Dienststellen zu erfolgen, die Dienstbehörden erster Instanz sind und in deren Bereich die Betrauung mit dem Arbeitsplatz wirksam werden soll.
 (2) Die Ausschreibung hat neben den Aufnahme- oder Ernennungserfordernissen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder des Arbeitsplatzes verbundenen Anforderungen von den Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. Die Ausschreibung hat darüber hinaus über die Aufgaben des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluß zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
 (3) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monates nach Freiwerden der Funktion oder des Arbeitsplatzes zu erfolgen. Die Frist von einem Monat verlängert sich auf drei Monate, wenn noch nicht feststeht, ob diese Funktion oder dieser Arbeitsplatz bestehenbleiben oder aufgelassen werden soll. Wird eine Funktion neu begründet oder ein Arbeitsplatz neu geschaffen, so sind diese innerhalb eines Monates ab dem Tag der diesbezüglichen organisatorischen Maßnahme auszuschreiben.
