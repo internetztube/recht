@@ -13,14 +13,15 @@ language_status: "official"
 # Preisauszeichnungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12078387","since":"1992-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40009454","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
 
 Geltungsbereich
-§ 1. (1) Dieses Bundesgesetz gilt für die Auszeichnung der Preise von Sachgütern und Leistungen, deren Anbieten der Gewerbeordnung 1973 in der jeweils geltenden Fassung unterliegt.
-(2) Dieses Bundesgesetz gilt überdies für das Anbieten anderer Sachgüter als rezeptpflichtiger Arzneimittel in Apotheken sowie für Schieß- und Sprengmittel und für Tabakerzeugnisse.
-(3) Dieses Bundesgesetz gilt nicht
-- 1. für Sachgüter und Leistungen, die ausschließlich Unternehmern angeboten werden,
-- 2. für Sachgüter und Leistungen, für die die Preisauszeichnung in anderen Bundesgesetzen geregelt ist.
+§ 1. (1) Dieses Bundesgesetz gilt
+- 1. für die Auszeichnung der Verkaufspreise und Grundpreise von Sachgütern (Preise von Sachgütern), sofern diese Verbrauchern von Unternehmern (§ 1 des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979, in der jeweils geltenden Fassung) gewerbsmäßig angeboten werden;
+- 2. für die Auszeichnung der Preise von Leistungen, deren Anbieten der Gewerbeordnung 1994 in der jeweils geltenden Fassung unterliegt, sofern diese Verbrauchern von Unternehmern (§ 1 des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979, in der jeweils geltenden Fassung) angeboten werden.
+(2) Dieses Bundesgesetz gilt nicht
+- 1. für Leistungen, für die die Preisauszeichnung in anderen Bundesgesetzen geregelt ist;
+- 2. für Sachgüter, die im Rahmen einer Leistung angeboten werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12078388","since":"1992-06-01"} -->
@@ -80,11 +81,49 @@ Inhalt der Auszeichnung
 (4) Wird zusätzlich der Nettopreis angegeben, so ist der Bruttopreis in dessen unmittelbarer Nähe auszuzeichnen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12078396","since":"1992-06-01"} -->
+<!-- {"label":"§ 10","id":"NOR40009455","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
 
-§ 10. (1) Die Preise für Sachgüter sind unter Angabe der handelsüblichen Gütebezeichnung und Verkaufseinheit auszuzeichnen. Bei vorverpackten und bei vorportionierten Sachgütern ist der Preis der Packung auszuzeichnen.
-(2) Wird bei Selbstbedienung der Preis nicht auf dem Sachgut oder seiner Umhüllung (Behältnis) ersichtlich gemacht und wird zur Erstellung der Rechnung ein automatisches Ablesesystem verwendet, so ist in der Rechnung beim Preis des jeweiligen Sachgutes auch dessen handelsübliche Bezeichnung oder deren allgemein verständliche Abkürzung anzuführen.
+§ 10. (1) Bei Sachgütern ist der Preis für die Verkaufseinheit eines Sachgutes unter Angabe der handelsüblichen Gütebezeichnung und Verkaufseinheit auszuzeichnen (Verkaufspreis). Bei vorverpackten und bei vorportionierten Sachgütern ist der Preis der Packung auszuzeichnen.
+(2) Wird bei Selbstbedienung der Verkaufspreis nicht auf dem Sachgut oder seiner Umhüllung (Behältnis) ersichtlich gemacht und wird zur Erstellung der Rechnung ein automatisches Ablesesystem verwendet, so ist in der Rechnung beim Verkaufspreis des jeweiligen Sachgutes auch dessen handelsübliche Bezeichnung oder deren allgemein verständliche Abkürzung anzuführen.
 (3) Unternehmer, die Sachgüter anbieten, für deren Entsorgung sie gesondert Kosten verrechnen, haben auch diese in der in § 4 Abs. 1 bezeichneten Art auszuzeichnen.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40009456","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
+
+§ 10a. (1) Bei Sachgütern, die nach Volumen, Gewicht, Länge oder Fläche angeboten werden, ist neben dem Verkaufspreis auch der Preis je Maßeinheit (Grundpreis) auszuzeichnen, sofern im Folgenden nicht anderes bestimmt ist.
+(2) Bei Sachgütern, die in Anwesenheit des Verbrauchers abgewogen oder abgemessen werden und die nicht vorher verpackt werden (in losem Zustand zum Verkauf angebotene Sachgüter), ist lediglich der Grundpreis auszuzeichnen.
+(3) Die Maßeinheit, auf die sich der Grundpreis bezieht, ist jeweils 1 Kilogramm, 1 Liter, 1 Meter, 1 Quadratmeter oder 1 Kubikmeter, sofern in einer Verordnung gemäß § 10c Abs. 3 nicht anderes bestimmt ist.
+(4) Die Auszeichnung des Grundpreises kann entfallen, wenn dieser mit dem Verkaufspreis übereinstimmt.
+(5) Bei Sachgütern, bei denen das Abtropfgewicht anzugeben ist, ist der Grundpreis auf das angegebene Abtropfgewicht zu beziehen.
+
+## § 10b
+<!-- {"label":"§ 10b","id":"NOR40009457","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
+
+§ 10b. (1) Die Auszeichnung des Grundpreises im Sinne des § 10a ist nicht erforderlich bei
+- 1. anderen Sachgütern als Lebensmitteln gemäß § 2 des Lebensmittelgesetzes 1975, BGBl. Nr. 86/1975, (Anm.: ab 21.1.2006: Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006) in der jeweils geltenden Fassung, sofern in einer Verordnung gemäß § 10c Abs. 2 nicht anderes bestimmt ist;
+- 2. Sachgütern, die ein Nenngewicht oder Nennvolumen von weniger als 20 Gramm oder 20 Milliliter haben;
+- 3. verschiedenartigen Sachgütern, die zu einem Gesamtpreis angeboten werden;
+- 4. Fertiggerichten sowie konzentrierten und diätetischen Lebensmitteln, die durch Zusatz von Flüssigkeit Fertiggerichte oder fertige Teilgerichte werden, sowie Sachgütern in konzentrierter Form, auf denen die zur Zubereitung erforderliche Flüssigkeitsmenge angegeben ist.
+(2) Die Auszeichnung eines neuen Grundpreises im Sinne des § 10a ist nicht erforderlich bei
+- 1. Lebensmitteln, wenn der Verkaufspreis wegen bevorstehender Erreichung des Mindesthaltbarkeitsdatums oder wegen drohender Gefahr des Verderbens herabgesetzt wird;
+- 2. Sachgütern ungleichen Nenngewichts oder volumens oder ungleicher Nennlänge oder fläche mit gleichem Grundpreis, wenn der Verkaufspreis kurzfristig um einen einheitlichen Betrag herabgesetzt wird.
+(3) Unternehmer,
+- 1. in deren Gesamtunternehmen höchstens neun Beschäftigte vollzeitig tätig sind oder
+- 2. die ihr Unternehmen ausschließlich oder überwiegend in Form eines Bedienungsgeschäftes betreiben und in deren Gesamtunternehmen höchstens 50 Beschäftigte vollzeitig tätig sind, oder
+- 3. deren Betriebsstätte über eine Verkaufsfläche von maximal 250 m2 verfügt, sofern diese Betriebsstätte nicht Bestandteil eines Unternehmens ist, das mehr als zehn Filialen betreibt oder
+- 4. die auf Gelegenheitsmärkten im Sinne des § 286 Abs. 2 der Gewerbeordnung 1994 in der jeweils geltenden Fassung oder durch mobile Verkaufseinrichtungen Sachgüter anbieten,
+sind zur Auszeichnung des Grundpreises im Sinne des § 10a nicht verpflichtet.
+
+## § 10c
+<!-- {"label":"§ 10c","id":"NOR40009459","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
+
+§ 10c. (1) Der Bundesminister für Wirtschaft und Arbeit hat durch Verordnung Lebensmittel oder Gruppen von Lebensmitteln festzulegen, bei denen die Auszeichnung des Grundpreises im Sinne des § 10a nicht erforderlich ist, weil eine solche Grundpreisauszeichnung auf Grund der Beschaffenheit oder Zweckbestimmung der Sachgüter nicht sinnvoll oder geeignet ist, bei den Verbrauchern zu Verwechslungen zu führen.
+(2) Der Bundesminister für Wirtschaft und Arbeit hat durch Verordnung
+- 1. andere Sachgüter als Lebensmittel,
+- 2. Sachgüter, die nach Stück angeboten werden,
+zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, wenn dies zur besseren Information der Verbraucher und für einen leichten und sicheren Preisvergleich durch die Verbraucher erforderlich ist.
+(3) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung für Sachgüter, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, eine einzige andere Mengeneinheit als 1 Kilogramm, 1 Liter, 1 Meter, 1 Quadratmeter oder 1 Kubikmeter als Bezugsgröße für die Auszeichnung des Grundpreises festlegen, wenn diese andere Mengeneinheit für diese Sachgüter üblich ist und allgemein verwendet wird.
+(4) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung neben den Unternehmern gemäß § 10b Abs. 3 weitere Unternehmer von der Pflicht zur Auszeichnung des Grundpreises im Sinne des § 10a ausnehmen, bei denen die Auszeichnung des Grundpreises auf Grund der Zahl der zum Verkauf angebotenen Erzeugnisse, der Verkaufsfläche, der Art des Verkaufsortes, der Bedingungen für bestimmte Handelsformen, bei denen das Erzeugnis für den Verbraucher nicht unmittelbar zugänglich ist, oder bestimmter Formen der Geschäftstätigkeit, wie bestimmte Arten mobiler Geschäfte, eine übermäßige Belastung für diese Unternehmen darstellen würde.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12078397","since":"1992-06-01"} -->
@@ -109,13 +148,12 @@ Inhalt der Auszeichnung
 (2) Die §§ 9 und 12 Abs. 2 gelten auch für Anbote und Kostenvoranschläge.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12078400","since":"1992-06-01"} -->
+<!-- {"label":"§ 14","id":"NOR40009461","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
 
-Sonderregelungen
-§ 14. (1) Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung eine von den §§ 4 und 6 bis 8 abweichende Art oder einen von den §§ 9 bis 13 abweichenden Inhalt der Preisauszeichnung festzulegen, wenn
+**Sonderregelungen**
+§ 14. Der Bundesminister für Wirtschaft und Arbeit hat durch Verordnung eine von den §§ 4 und 6 bis 8 abweichende Art oder einen von den §§ 9 bis 13 abweichenden Inhalt der Preisauszeichnung festzulegen, wenn
 - 1. dies zur Ermöglichung eines leichten und sicheren Preisvergleichs erforderlich und nach der Übung des geschäftlichen Verkehrs tunlich ist oder
 - 2. die in den §§ 4 und 6 bis 12 vorgesehene Preisauszeichnung für die Unternehmer eine übermäßige Erschwerung wäre und ein leichter und sicherer Preisvergleich nicht nennenswert beeinträchtigt wird.
-(2) Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung Sachgüter von der Pflicht zur Preisauszeichnung auszunehmen, wenn die Preisauszeichnung für die Verbraucher nur von geringer Bedeutung wäre.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12078401","since":"1992-06-01"} -->
@@ -154,11 +192,13 @@ Strafbestimmungen
 § 18. Die §§ 73 Abs. 2 und 3, 202 und 368 Z 9 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 686/1991, werden aufgehoben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12078405","since":"1992-06-01"} -->
+<!-- {"label":"§ 19","id":"NOR40009464","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
 
-Übergangsbestimmungen
+**Übergangsbestimmungen**
 § 19. (1) Die Bundesgendarmerie, in Orten, in denen Bundespolizeibehörden bestehen, die Sicherheitswachen dieser Behörden haben in den ersten sechs Monaten ab Inkrafttreten dieses Bundesgesetzes als Organe der Bezirksverwaltungsbehörde bei der Vollziehung des § 15 Abs. 1 durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind, mitzuwirken.
 (2) Auf Verwaltungsübertretungen, die vor dem Inkrafttreten dieses Bundesgesetzes begangen wurden, ist weiterhin das Preisgesetz, BGBl. Nr. 260/1976, zuletzt geändert durch die Preisgesetznovelle 1988, BGBl. Nr. 337, anzuwenden.
+(3) Auf Verwaltungsübertretungen, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 55/2000 begangen wurden, sind weiterhin das Preisauszeichnungsgesetz 1992, BGBl. Nr. 146/ 1992, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 191/1999, und die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten betreffend Ausnahme bestimmter Sachgüter von der Preisauszeichnungspflicht, BGBl. Nr. 614/1993, anzuwenden.
+(4) Hinsichtlich der Pflicht zur doppelten Währungsangabe im Sinne des Euro-Währungsangabengesetzes, BGBl. I Nr. 110/1999, in der jeweils geltenden Fassung findet weiterhin § 1 des Preisauszeichnungsgesetzes 1992 in der Stammfassung, BGBl. Nr. 146/1992, Anwendung.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12078406","since":"1992-06-01"} -->
