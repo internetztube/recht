@@ -577,6 +577,15 @@ Erkrankung während des Erholungsurlaubes
 Verfall des Erholungsurlaubes
 § 73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des nächstfolgenden Kalenderjahres ein.
 
+## § 75
+<!-- {"label":"§ 75","id":"NOR12094635","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
+
+Karenzurlaub
+§ 75. (1) Dem Richter kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
+(2) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen, soweit in den Besoldungsvorschriften nicht anderes bestimmt ist.
+(3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann der Bundesminister für Justiz verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
+(4) Für die Gewährung eines Karenzurlaubes, der ununterbrochen mehr als drei Monate dauern soll, ausgenommen er soll im Anschluß an einen Karenzurlaub gemäß § 15 Abs. 1 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, gewährt werden, sowie für eine Verfügung gemäß Abs. 3 ist die Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen erforderlich.
+
 ## § 75a
 <!-- {"label":"§ 75a","id":"NOR12094636","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
 
