@@ -315,11 +315,49 @@ Eröffnungsbilanz, Spaltungs-, Übernahmeverträge, Umgründungsplan
 **Rechtswirksamkeit der Umstrukturierungsmaßnahmen**
 § 41. Die in den §§ 7, 11, 15, 18, 27 und 29 angeführten Umstrukturierungsmaßnahmen werden unabhängig von ihrer Eintragung in das Firmenbuch mit Ablauf des 31. Dezember 2004 rechtswirksam.
 
+## § 42
+<!-- {"label":"§ 42","id":"NOR40048008","since":"2005-01-01","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**4. Teil**
+**Schieneninfrastruktur**
+**Bereitstellung der Schieneninfrastruktur**
+§ 42. (1) Die ÖBB-Infrastruktur Betrieb AG trägt die Kosten für die Erfüllung ihrer Aufgaben. Der Bund leistet der ÖBB-Infrastruktur Betrieb AG über deren Ersuchen hiefür insoweit und solange einen Zuschuss, als die unter den jeweiligen Marktbedingungen von den Nutzern der Schieneninfrastruktur zu erzielenden Erlöse die bei sparsamer und wirtschaftlicher Geschäftsführung anfallenden Aufwendungen nicht abdecken.
+(2) Über den Zuschuss gemäß Abs. 1 ist zwischen dem Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen und der ÖBB-Infrastruktur Betrieb AG ein sechsjähriger Vertrag abzuschließen, in dem der Förderungsgegenstand und die Höhe des insgesamt dafür zu gewährenden Zuschusses festzulegen sind. Kosten für aktivierungspflichtige Ersatzinvestitionen, soweit sie über Wartung oder Instandsetzung hinausgehen, sind von der ÖBB-Infrastruktur Bau AG zu tragen und von dieser entsprechend in den Rahmenplan (§ 43) aufzunehmen. Dieser Vertrag ist jährlich jeweils um ein Jahr zu ergänzen und auf den neuen sechsjährigen Zeitraum anzupassen. In diesem Vertrag ist insbesondere zu regeln:
+- 1. der Gegenstand des Zuschusses unter Berücksichtigung der Sicherung und der laufenden Verbesserung der Qualität der Schieneninfrastruktur und ihrer Sicherheit durch die ÖBB-Infrastruktur Betrieb AG, insbesondere bezüglich der Strecken unter Berücksichtigung des technischen Ausrüstungsstandes, der Verfügbarkeit und der Personalproduktivität;
+- 2. die Höhe des jährlichen Zuschusses für die Vertragsdauer;
+- 3. die allgemeinen und besonderen Zuschussbedingungen sowie die Zahlungsmodalitäten.
+(3) Grundlage des Vertrages gemäß Abs. 2 bildet insbesondere der von der ÖBB-Infrastruktur Betrieb AG zu erstellende und dem Bundesminister für Verkehr, Innovation und Technologie und dem Bundesminister für Finanzen vorzulegende sechsjährige Geschäftsplan mit einer genauen Beschreibung der zur Erfüllung ihrer Aufgaben erforderlichen Maßnahmen zur bedarfsgerechten und sicheren Bereitstellung der Schieneninfrastruktur einschließlich der Zeit- und Kostenpläne sowie der Rationalisierungspläne und einer Vorschau der Benützungs- und anderen Entgelte. Der Geschäftsplan ist jährlich jeweils um ein Jahr zu ergänzen und auf den neuen sechsjährigen Zeitraum anzupassen.
+(4) In dem Vertrag gemäß Abs. 2 ist weiters vorzusehen, dass die ÖBB-Infrastruktur Betrieb AG dem Bundesminister für Verkehr, Innovation und Technologie und dem Bundesminister für Finanzen einen jährlichen Rationalisierungs- und Einsparungsplan mit einer halbjährlichen Vorschaurechnung vorzulegen hat.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40048010","since":"2005-01-01","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**Besonderes regionales Interesse**
+§ 44. Die Gewährung eines Zuschusses für die Bereitstellung (§ 42) oder die Aufnahme in den Rahmenplan für die Planung und den Bau von Schieneninfrastrukturvorhaben (§ 43 Abs. 1) im besonderen regionalen Interesse kann davon abhängig gemacht werden, dass entsprechende Beiträge von Dritten, insbesondere von betroffenen Gebietskörperschaften, zu den Investitions- und Bereitstellungskosten geleistet werden.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40048011","since":"2005-01-01","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**Überwachung vertraglicher Verpflichtungen**
+§ 45. Der Bundesminister für Verkehr, Innovation und Technologie bzw. die von ihm betraute
+Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat
+- 1. die Einhaltung der von der ÖBB-Infrastruktur Betrieb AG übernommenen vertraglichen Verpflichtungen für die Bereitstellung der Schieneninfrastruktur zu überwachen,
+- 2. die Einhaltung des Rahmenplanes für die Planung und den Bau von Schieneninfrastrukturvorhaben zu überwachen und
+- 3. die finanzielle Abwicklung der Zuschussverträge zu besorgen.
+Die hiezu erforderlichen Voraussetzungen, insbesondere die Vorlage von laufenden Tätigkeitsberichten einschließlich der Planerfüllung hinsichtlich Zeit und Kosten, ist in den Verträgen zu regeln bzw. bei der Zustimmung zum Rahmenplan festzulegen.
+
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40048012","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **Benützungsentgelte und sonstige Entgelte**
 § 46. Die für den Zugang zur Schieneninfrastruktur festzulegenden Benützungsentgeltkategorien und Benützungsentgeltsätze und die für die Zurverfügungstellung sonstiger Leistungen festzulegenden Kategorien und Sätze sonstiger Entgelte bedürfen der Zustimmung des Bundesministers für Verkehr, Innovation und Technologie.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR40048013","since":"2005-01-01","amended_by":"BGBl. I Nr. 138/2003"} -->
+
+**Erforderliche Mittel, Bundeshaftung**
+§ 47. (1) Der Bund, vertreten durch den Bundesminister für Verkehr, Innovation und Technologie gemeinsam mit dem Bundesminister für Finanzen, hat dafür zu sorgen, dass der ÖBB-Infrastruktur Betrieb AG die zur Erfüllung ihrer Aufgaben und zur Aufrechterhaltung ihrer Liquidität und des Eigenkapitals gemäß dem genehmigten Geschäftsplan (§ 42 Abs. 3) und der ÖBB-Infrastruktur Bau AG die zur Erfüllung ihrer Aufgaben und zur Aufrechterhaltung ihrer Liquidität und des Eigenkapitals gemäß dem genehmigten Rahmenplan (§ 43 Abs. 1) erforderlichen Mittel zur Verfügung stehen.
+(2) Der Bundesminister für Finanzen wird ermächtigt im Namen des Bundes zur Finanzierung von Schieneninfrastruktur für Anleihen, Darlehen, Kredite und sonstige Kreditoperationen der ÖBB-Infrastruktur Bau AG, einschließlich der damit verbundenen Finanzierungskosten, eine Haftung gemäß § 66 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, zu übernehmen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40048014","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
@@ -366,7 +404,7 @@ Konzessionsfreiheit
 (2) Die Gesellschaften haben das ausschließliche Recht zur Erbringung der Leistungen gemäß Abs. 1.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40055195","since":"2004-08-10","amended_by":"BGBl. I Nr. 106/2004"} -->
+<!-- {"label":"§ 52","id":"NOR40067120","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 7. Teil
 Bedienstete, Ruhe- und Versorgungsgenussempfänger
