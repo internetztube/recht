@@ -417,10 +417,10 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (5) Eine Wiederaufnahme des Verfahrens ist in Angelegenheiten der Verfahrenshilfe (§ 61) nicht zulässig. (BGBl. Nr. 298/1984, Art. I Z 15)
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12011231","since":"1985-01-05"} -->
+<!-- {"label":"§ 46","id":"NOR12011434","since":"1986-02-01","amended_by":"BGBl. Nr. 564/1985"} -->
 
-**Wiedereinsetzung in den vorigen Stand**
-§ 46. (1) Die Wiedereinsetzung in den vorigen Stand ist einer Partei, die im Verfahren vor dem Verwaltungsgerichtshof eine Frist versäumt hat und dadurch einen Rechtsnachteil erleidet, auf Antrag zu bewilligen, wenn sie durch ein unvorhergesehenes oder unabwendbares Ereignis ohne ihr Verschulden verhindert war, die Frist einzuhalten.
+| Wiedereinsetzung in den vorigen Stand |
+§ 46. (1) Wenn eine Partei durch ein unvorhergesehenes oder unabwendbares Ereignis - so dadurch, daß sie von einer Zustellung ohne ihr Verschulden keine Kenntnis erlangt hat - eine Frist versäumt und dadurch einen Rechtsnachteil erleidet, so ist dieser Partei auf Antrag die Wiedereinsetzung in den vorigen Stand zu bewilligen. Daß der Partei ein Verschulden an der Versäumung zur Last liegt, hindert die Bewilligung der Wiedereinsetzung nicht, wenn es sich nur um einen minderen Grad des Versehens handelt.
 (2) Die Wiedereinsetzung in den vorigen Stand wegen Versäumung der Beschwerdefrist ist auch dann zu bewilligen, wenn die Beschwerdefrist versäumt wurde, weil der anzufechtende Bescheid fälschlich ein Rechtsmittel eingeräumt und die Partei das Rechtsmittel ergriffen hat.
 (3) Der Antrag ist beim Verwaltungsgerichtshof in den Fällen des Abs. 1 binnen zwei Wochen nach Aufhören des Hindernisses, in den Fällen des Abs. 2 spätestens zwei Wochen nach Zustellung des Bescheides zu stellen, der das Rechtsmittel als unzulässig zurückgewiesen hat. Die versäumte Handlung ist gleichzeitig nachzuholen.
 (4) Über den Antrag ist in nichtöffentlicher Sitzung mit Beschluß zu entscheiden.
