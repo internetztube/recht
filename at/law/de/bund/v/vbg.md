@@ -45,20 +45,20 @@ Kollektivverträge
 (2) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 5 durch Verordnung der Bundesregierung der Anwendung dieses Bundesgesetzes unterstellt, so erlöschen die Rechtswirkungen eines für sie geltenden oder nach § 13 des Arbeitsverfassungsgesetzes weiterwirkenden Kollektivvertrages, einer für sie geltenden Satzung (§ 18 des Arbeitsverfassungsgesetzes) oder der sonst für sie geltenden Bestimmungen in dem Zeitpunkt, in dem für sie die Bestimmungen dieses Bundesgesetzes wirksam werden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12098118","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
+<!-- {"label":"§ 2a","id":"NOR12113034","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Stellenplan und Planstellen
 § 2a. (1) Der Stellenplan ist jener Teil des jährlichen Bundesfinanzgesetzes, der durch die Festlegung von Planstellen die zulässige Anzahl der Bundesbediensteten für das betreffende Jahr bestimmt. Im Stellenplan sind die Planstellen nach Bereichen der Personalverwaltung (Planstellenbereichen) und innerhalb dieser nach dienstrechtlichen Merkmalen zu gliedern.
 (2) Im Stellenplan dürfen Planstellen für Vertragsbedienstete nur in der Art und Anzahl vorgesehen werden, die zur Bewältigung der Aufgaben des Bundes zwingend notwendig sind.
-(3) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung des Bundeskanzlers an der Besetzung einer Planstelle bzw. die Antragstellung hiefür sind auf Vertragsbedienstete sinngemäß anzuwenden.
+(3) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung des Bundesministers für Finanzen an der Besetzung einer Planstelle und die Antragstellung hiefür sind auch auf Vertragsbedienstete anzuwenden.
 (4) Die Abs. 1 bis 3 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 (5) Durch die Abs. 1 bis 4 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR12108705","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
+<!-- {"label":"§ 2b","id":"NOR12113035","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Eignungsausbildung
-§ 2b. (1) Zur fachlichen Vorbereitung und Feststellung der Eignung von Bewerbern für Verwendungen des Gehobenen und des Mittleren Dienstes kann der jeweils zuständige Bundesminister in seinem Ressort eine Eignungsausbildung einrichten. Er hat die Anzahl der jährlich zur Eignungsausbildung zuzulassenden Teilnehmer im voraus im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen festzulegen.
+§ 2b. (1) Zur fachlichen Vorbereitung und Feststellung der Eignung von Bewerbern für Verwendungen des Gehobenen und des Mittleren Dienstes kann der jeweils zuständige Bundesminister in seinem Ressort eine Eignungsausbildung einrichten. Er hat die Anzahl der jährlich zur Eignungsausbildung zuzulassenden Teilnehmer im voraus im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
 (2) Zu dieser Eignungsausbildung kann der zuständige Bundesminister Bewerber zulassen, die
   - 1. a) bei Tätigkeiten, die den im § 6b genannten Verwendungen entsprechen, die österreichische Staatsbürgerschaft,
   - b) bei sonstigen Tätigkeiten die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes
@@ -100,7 +100,7 @@ ist der auf die tatsächliche Teilnahme an der Eignungsausbildung entfallende ve
 (3) Teilnehmerinnen gebührt für die Zeit, während der sie in sinngemäßer Anwendung des § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979 an der Eignungsausbildung nicht teilnehmen können, kein Ausbildungsbeitrag, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe des vollen Ausbildungsbeitrages erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf den vollen Ausbildungsbeitrag.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12108706","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
+<!-- {"label":"§ 3","id":"NOR12113036","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Aufnahme
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -111,12 +111,12 @@ Aufnahme
 - 4. ein Lebensalter von mindestens 18 Jahren.
 (1a) Die Voraussetzung der fachlichen Eignung gemäß Abs. 1 Z 3 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
 (2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann
-- 1. der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler vom Erfordernis der österreichischen Staatsbürgerschaft,
+- 1. der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen vom Erfordernis der österreichischen Staatsbürgerschaft,
 - 2. der zuständige Bundesminister vom Erfordernis des Mindestalters von 18 Jahren,
 - 3. die Bundesregierung von den Voraussetzungen des Abs. 1 Z 3
 in begründeten Ausnahmefällen absehen.
 (3) Ein Absehen von der Erfüllung des Erfordernisses der österreichischen Staatsbürgerschaft wird nur für die Einstufung und Verwendung sowie - bei Teilbeschäftigung - für das Beschäftigungsausmaß wirksam, die für den Vertragsbediensteten vorgesehen sind. Eine Änderung der Entlohnungsgruppe, der Beschäftigungsart oder eine Anhebung des Beschäftigungsausmaßes auf Vollbeschäftigung sind nur nach neuerlicher Maßnahme gemäß Abs. 2 Z 1 zulässig.
-(4) Abweichend vom Abs. 2 Z 1 bedarf das Absehen vom Erfordernis der österreichischen Staatsbürgerschaft bei Personen, die in die Entlohnungsgruppen e des Entlohnungsschemas I oder in die Entlohnungsgruppe p 4 und p 5 des Entlohnungsschemas II eingestuft werden oder einer dieser Entlohnungsgruppen weiterhin angehören, nicht der Herstellung des Einvernehmens mit dem Bundeskanzler. Ein Absehen ist dann nicht erforderlich, wenn der Vertragsbedienstete lediglich von einer der in diesem Absatz angeführten Entlohnungsgruppen in eine andere der in diesem Absatz angeführten Entlohnungsgruppen überstellt wird.
+(4) Abweichend vom Abs. 2 Z 1 bedarf das Absehen vom Erfordernis der österreichischen Staatsbürgerschaft bei Personen, die in die Entlohnungsgruppen e des Entlohnungsschemas I oder in die Entlohnungsgruppe p 4 und p 5 des Entlohnungsschemas II eingestuft werden oder einer dieser Entlohnungsgruppen weiterhin angehören, nicht der Herstellung des Einvernehmens mit dem Bundesminister für Finanzen. Ein Absehen ist dann nicht erforderlich, wenn der Vertragsbedienstete lediglich von einer der in diesem Absatz angeführten Entlohnungsgruppen in eine andere der in diesem Absatz angeführten Entlohnungsgruppen überstellt wird.
 (5) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 24, 27a, 28a und 28b zu berücksichtigen.
 (6) Abweichend vom Abs. 1 Z 4 gilt für Vertragsbedienstete der Entlohnungsgruppen e und d, p 5 und p 4 ein Lebensalter von mindestens 15 Jahren oder die Erfüllung der Schulpflicht. Eine Nachsicht von diesem Erfordernis ist nicht zulässig.
 
@@ -470,7 +470,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40019816","since":"1996-05-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40019817","since":"1997-02-15","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -677,13 +677,13 @@ Heimaturlaub
 (4) Das Nähere ist durch Verordnung der Bundesregierung zu regeln, insbesondere inwieweit dem Vertragsbediensteten anläßlich des Heimaturlaubes für ihn, für seinen Ehegatten und für die bei der Bemessung der Kinderzulage berücksichtigten Kinder die Kosten der Reise vom Dienstort nach Österreich und zurück zu ersetzen sind.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR12098096","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+<!-- {"label":"§ 29a","id":"NOR12113044","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Sonderurlaub
 § 29a. (1) Dem Vertragsbediensteten kann auf sein Ansuchen aus wichtigen persönlichen oder familiären Gründen oder aus einem sonstigen besonderen Anlaß ein Sonderurlaub gewährt werden.
 (2) Für die Zeit des Sonderurlaubes behält der Vertragsbedienstete den Anspruch auf die vollen Bezüge.
 (3) Der Sonderurlaub darf nur gewährt werden, wenn keine zwingenden dienstlichen Erfordernisse entgegenstehen, und darf die dem Anlaß angemessene Dauer nicht übersteigen.
-(4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+(4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundesministers für Finanzen.
 
 ## § 29b
 <!-- {"label":"§ 29b","id":"NOR12110541","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -932,11 +932,11 @@ Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dien
 hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12108374","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 36","id":"NOR12113052","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Sonderverträge
-§ 36. (1) In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von diesem Bundesgesetz abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
-(2) Der Bundeskanzler kann im Einvernehmen mit dem Bundesminister für Finanzen bei Bedarf verbindliche Richtlinien für die einheitliche Gestaltung bestimmter Arten von Sonderverträgen festlegen. Für den Abschluß solcher Sonderverträge kann vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen eine generelle Genehmigung erteilt werden.
+§ 36. (1) In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von diesem Bundesgesetz abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundesministers für Finanzen.
+(2) Der Bundesminister für Finanzen kann bei Bedarf verbindliche Richtlinien für die einheitliche Gestaltung bestimmter Arten von Sonderverträgen festlegen. Für den Abschluß solcher Sonderverträge kann vom Bundesminister für Finanzen eine generelle Genehmigung erteilt werden.
 (3) Bei Bedarf kann in den Richtlinien nach Abs. 2 auch bestimmt werden, daß der Abschluß solcher Sonderverträge nur mit Inhabern bestimmter, in den Richtlinien angeführter Arten von Arbeitsplätzen zulässig ist.
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Funktion nach § 9 Z 1 bis 3 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, oder mit einer Leitungsfunktion an nachgeordneten Dienststellen befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
@@ -1356,7 +1356,7 @@ Vertragslehrer
 (3) § 51c des Gehaltsgesetzes 1956 ist auf einen Vertragslehrer, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 ausübt, anzuwenden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12111997","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 51","id":"NOR12113059","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Vertragsassistenten
 § 51. (1) Vertragsassistenten sind Vertragsbedienstete des Bundes. Auf sie ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 und des § 30 Abs. 5 und 6 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
@@ -1366,11 +1366,11 @@ Vertragsassistenten
 - 2. für eine vorübergehende Verwendung zu Lasten einer von einem anderen Bundesbediensteten besetzten Planstelle, die nach den Bestimmungen des Stellenplanes für die Dauer eines Karenzurlaubes oder einer anderen Abwesenheit besetzt werden darf und die für eine Verwendung bestimmt ist, die zumindest der Verwendung eines Universitäts(Hochschul)assistenten oder eines Beamten des höheren Dienstes in wissenschaftlicher Verwendung entspricht, oder
 - 3. als vollbeschäftigter Vertragsassistent, wenn der Bewerber die Voraussetzungen für eine Ernennung zum Universitäts(Hochschul)assistenten mit Ausnahme des in § 4 Abs. 1 Z 4 BDG 1979 genannten Erfordernisses erfüllt und keine entsprechende Nachsicht gemäß § 4 Abs. 4 BDG 1979 erteilt worden ist.
 (4) Eine Beschäftigung als teilbeschäftigter Vertragsassistent ist nur in besonders begründeten Ausnahmefällen zulässig, in denen es Umstände in Forschung (Erschließung der Künste) und Lehre erfordern oder nur ein Teil einer Planstelle zur Verfügung steht. Das Beschäftigungsausmaß darf nicht unter der Hälfte und nicht über drei Viertel des für Vollbeschäftigte vorgesehenen Ausmaßes liegen.
-(5) Außer in den Fällen des Abs. 3 können Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, mit Zustimmung des Bundeskanzlers abweichend vom § 3 als Vertragsassistenten aufgenommen werden. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 40 des Allgemeinen Hochschul-Studiengesetzes, § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983) ist nicht erforderlich.
+(5) Außer in den Fällen des Abs. 3 können Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, mit Zustimmung des Bundesministers für Finanzen abweichend vom § 3 als Vertragsassistenten aufgenommen werden. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 40 des Allgemeinen Hochschul-Studiengesetzes, § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983) ist nicht erforderlich.
 (6) Überdies dürfen Vertragsassistenten, deren Personalaufwand nicht vom Bund, sondern von einem Dritten getragen wird, vorübergehend weiterverwendet werden; Neuaufnahmen sind unzulässig.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12113060","since":"1996-10-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 52","id":"NOR12114664","since":"1997-02-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Verwendungsdauer
 § 52. (1) Das Dienstverhältnis des Vertragsassistenten ist vorerst mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann in begründeten Fällen vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht.
@@ -1406,7 +1406,7 @@ Verwendungsdauer
 - 3. Zeiten von Karenzurlauben gemäß § 29b Abs. 8.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR12112000","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 52b","id":"NOR12114668","since":"1997-02-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Dienstverhältnis auf unbestimmte Zeit
 § 52b. (1) Auf Antrag des Vertragsassistenten ist eine Verlängerung seines Dienstverhältnisses auf unbestimmte Zeit zulässig.
@@ -1528,7 +1528,7 @@ Monatsentgelt
 (2) Bei Anwendung des Abs. 1 sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.''
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12109555","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 59","id":"NOR12113062","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 ABSCHNITT V
 Sonderbestimmungen für Vertragsbedienstete des
@@ -1542,7 +1542,7 @@ Anwendungsbereich
 für die Ausübung einer in diesen Bundesgesetzen geregelten Tätigkeit erfüllt,
 - 2. die betreffende Tätigkeit tatsächlich ausübt und
 - 3. nicht nach § 11 des Wehrgesetzes 1990, BGBl. Nr. 305, zur Ausübung einer Unteroffiziersfunktion herangezogen ist.
-(2) Werden medizinisch-technische Tätigkeiten außerhalb einer Krankenanstalt, einer Justizanstalt, einer Stellungskommission oder einer Feldambulanz ausgeübt, bedarf ihre Zuordnung zum Abs. 1 des Einvernehmens mit dem Bundeskanzler.
+(2) Werden medizinisch-technische Tätigkeiten außerhalb einer Krankenanstalt, einer Justizanstalt, einer Stellungskommission oder einer Feldambulanz ausgeübt, bedarf ihre Zuordnung zum Abs. 1 des Einvernehmens mit dem Bundesminister für Finanzen.
 (3) Den im MTD-Gesetz geregelten Tätigkeiten der medizinisch-technischen Dienste sind bei der Anwendung des Abs. 1 ferner folgende Tätigkeiten gleichzuhalten:
 - 1. Tätigkeiten der veterinärmedizinisch-technischen Dienste und
 - 2. medizinisch-technische Tätigkeiten an bakteriologischserologischen Bundesanstalten.
@@ -1666,7 +1666,7 @@ treten.
 (4) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12105580","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 69","id":"NOR12114672","since":"1997-02-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Vertragsbedienstete in Unteroffiziersfunktion
 in einer Verwendung des Krankenpflegedienstes
@@ -1689,10 +1689,10 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (7) Ist das jeweilige Monatsentgelt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) des im Abs. 1 angeführten Vertragsbediensteten höher als das Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so vermindert sich die im Abs. 6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12110115","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 70","id":"NOR12113064","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 70. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener Vertragsbediensteten, mit denen vor dem 1. Jänner 1995 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1995 um 2,87% erhöht.
-(2) Ergeben sich bei Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
+(2) Ergeben sich bei Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundesministers für Finanzen.
 (3) Eine Erhöhung nach den Abs. 1 und 2 ist jedoch nur dann vorzunehmen, wenn
 - 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
 - 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
@@ -1811,7 +1811,7 @@ Sonderausbildung
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR12110801","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 75a","id":"NOR12113068","since":"1997-02-15"} -->
 
 Automationsunterstützte Datenverarbeitung
 § 75a. (1) Im Sinne des § 274a BDG 1979 sind der Bundeskanzler und der Bundesminister für Finanzen ermächtigt, soweit dies zur Wahrnehmung der ihnen in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 274a Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundeskanzler oder dem Bundesminister für Finanzen ein Mitwirkungsrecht zukommt.
