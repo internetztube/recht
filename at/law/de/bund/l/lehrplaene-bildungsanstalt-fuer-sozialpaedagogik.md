@@ -29,7 +29,7 @@ Für die Bildungsanstalt für Sozialpädagogik und ihre Sonderformen werden die 
 Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 518/1993, werden die Unterrichtsgegenstände der in den Anlagen enthaltenen Lehrpläne, soweit sie nicht schon in den Anlagen 1 bis 6 leg. cit. erfaßt sind, im Einvernehmen mit dem Bundeskanzler in die in der Rubrik „Lehrverpflichtungsgruppe“ der Stundentafel der Lehrpläne angeführten Lehrverpflichtungsgruppen eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 leg. cit. erfaßt sind, wird in der Stundentafel die Lehrverpflichtungsgruppe in Klammern gesetzt.
 
 ## Art. 3 § 1
-<!-- {"label":"Art. 3 § 1","id":"NOR12112038","since":"1996-07-12","amended_by":"BGBl. Nr. 328/1996"} -->
+<!-- {"label":"Art. 3 § 1","id":"NOR12115203","since":"1998-12-16","amended_by":"BGBl. II Nr. 427/1998"} -->
 
 **ARTIKEL III**
 § 1. (1) Art. I, Art. II sowie die Anlagen I, II und III dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 701/1993 treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) wie folgt in Kraft:
@@ -37,12 +37,14 @@ Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr.
 - 2. Abschnitt VI der Anlage I hinsichtlich der 1. und 2. Klasse mit 1. September 1993, hinsichtlich der 3. Klasse mit 1. September 1994, hinsichtlich der 4. Klasse mit 1. September 1995 und hinsichtlich der 5. Klasse mit 1. September 1996.
 (2) Die Abschnitte I, IIa und IV der Anlage I dieser Verordnung in der Fassung der Verordnungen BGBl. Nr. 481/1986 und BGBl. Nr. 352/1994 treten hinsichtlich der 3., 4. und 5. Klasse mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft. Die Anlagen II und III dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 352/1994 treten mit 1. September 1994 in Kraft.
 (3) Artikel I und die Abschnitte I, IV und VI der Anlage I dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 328/1996 treten mit 1. September 1996 in Kraft.
+(4) Die Abschnitte I, IV und VI der Anlage I dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. xx/1998 (Anm.: richtig: 427/1998) treten mit 1. September 1999 in Kraft.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR12112039","since":"1996-07-12","amended_by":"BGBl. Nr. 328/1996"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR12115205","since":"1998-12-16","amended_by":"BGBl. II Nr. 427/1998"} -->
 
 § 2. Die Anlagen II und III dieser Verordnung treten (mit Ausnahme der Lehrpläne für Religion) hinsichtlich des 1. Semesters mit 1. September 1985, des 2. Semesters mit 1. Feber 1986, des 3. Semesters mit 1. September 1986 und des 4. Semesters mit 1. Feber 1987 in Kraft.
 (2) Die Anlagen II und III dieser Verordnung (mit Ausnahme der Lehrpläne für den Religionsunterricht) jeweils in der Fassung der Verordnung BGBl. Nr. 328/1996 treten mit 1. September 1996 semesterweise aufsteigend in Kraft.
+(3) Die Abschnitte I, IV und VI der Anlage II dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 427/1998 treten mit 1. September 1999 in Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR12112040","since":"1996-07-12","amended_by":"BGBl. Nr. 328/1996"} -->
