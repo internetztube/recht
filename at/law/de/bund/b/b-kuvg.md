@@ -2246,11 +2246,12 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 § 186. § 1 Abs. 1 Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit dem Zeitpunkt in Kraft, in dem für das betreffende Land des Amtsführenden Präsidenten und des Vizepräsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, gemäß Art. 5 des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997, außer Kraft tritt.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR12116128","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 187","id":"NOR40003715","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
 
 **Schlußbestimmungen zu Art. 12 des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (25. Novelle)**
 § 187. (1) § 56 Abs. 9 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
-(2) Die §§ 24b Abs. 1 und 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 2000 in Kraft.
+(2) § 24b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2000 in Kraft.
+(2a) § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2002 in Kraft.
 (3) § 2 Abs. 1 Z 5 tritt mit Ablauf des 31. Dezember 1999 außer Kraft.
 (4) Bezieher eines Ruhe(Versorgungs)bezuges, die am 31. Dezember 1999 gemäß § 2 Abs. 1 Z 5 von der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, bleiben ausgenommen, solange jener Sachverhalt unverändert bleibt, der für die Ausnahme von der Krankenversicherung am 31. Dezember 1999 maßgeblich war.
 
@@ -2288,14 +2289,21 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) § 110 Abs. 1 und 2 ASVG in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR12117814","since":"1999-08-20","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 193","id":"NOR40003716","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 174/1999 (27. Novelle)**
 § 193. (1) Es treten in Kraft:
 - 1. mit 1. August 1999 die §§ 7 Abs. 2 Z 2, 13 Abs. 1 Z 5 und Abs. 3, 19 Abs. 1 Z 1 lit. f und g sowie Abs. 2, 26 Abs. 1 Z 1 lit. d und e, 35 Abs. 1, 53 Abs. 1 Z 2 und 3, 55 Abs. 4, 55a, 79 Abs. 1 und 3, 84 in der Fassung der Z 19, 90 Abs. 2 Z 2, 93 Abs. 1 in der Fassung der Z 23 sowie die Überschrift zu § 191 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999;
-- 2. mit 1. Jänner 2000 § 57 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999;
+- 2. mit 1. Jänner 2002 § 57 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999;
 - 3. rückwirkend mit 1. Jänner 1999 die §§ 6 Abs. 4, 22 Abs. 5 und 6, 30a samt Überschrift, 84 in der Fassung der Z 20, 85 samt Überschrift, 93 Abs. 1 in der Fassung der Z 22, Abs. 3a und 4 sowie 151a und die Überschrift zu Abschnitt VI des Ersten Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999.
 (2) § 75 samt Überschrift tritt mit Ablauf des 31. Juli 1999 außer Kraft.
+
+## § 194
+<!-- {"label":"§ 194","id":"NOR40003717","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+
+**Schlussbestimmungen zu Art. 4 des Sozialversicherungs-Änderungsgesetzes 1999, BGBl. I Nr. 2/2000**
+§ 194. (1) § 19 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2000 tritt mit 1. Jänner 2000 in Kraft.
+(2) Bis zum Inkrafttreten des § 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/1999 mit 1. Jänner 2002 sind die im § 1 Abs. 1 bezeichneten Personen, die nach einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert sind, in der Krankenversicherung nach diesem Bundesgesetz nur dann versichert, wenn ihre Beitragsgrundlage nach § 19 die Geringfügigkeitsgrenze nach § 5 Abs. 2 Z 2 ASVG übersteigt und das Versicherungsverhältnis nach dem 31. Dezember 1999 begründet wird.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
