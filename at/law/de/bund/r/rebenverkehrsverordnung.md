@@ -57,6 +57,11 @@ Gebühren
 (6) Gebühren für sonstige Untersuchungen sind im Einzelfall nach den erbrachten Aufwendungen (Personal- und Sachaufwand) zu verrechnen.
 (7) Bei der Verrechnung der Gebühren ist die Endsumme auf einen vollen Schillingbetrag abzurunden oder aufzurunden. Hiebei werden Beträge bis einschließlich 49 Groschen abgerundet, Beträge ab 50 Groschen aufgerundet.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12140353","since":"1996-12-13","amended_by":"BGBl. Nr. 706/1996"} -->
+
+§ 7. § 6 Abs. 4 in der Fassung der Verordnung BGBl. Nr. 706/1996 tritt mit 1. Jänner 1997 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12139830","since":"1996-09-06"} -->
 
