@@ -90,6 +90,17 @@ language_status: "official"
 - 4. wenn das Urlaubsjahr nicht nach dem Arbeitsjahr berechnet wird, der Zeitpunkt, ab dem die Umstellung gilt, und die Norm, auf Grund der die Umstellung erfolgt ist, sowie das Ausmaß der dem Arbeitnehmer für den Umstellungszeitraum gebührenden Urlaubsansprüche und der Zeitraum, in dem dieser Urlaub verbraucht wurde.
 (2) Die Verpflichtung nach Abs. 1 ist auch dann erfüllt, wenn diese Angaben aus Aufzeichnungen hervorgehen, die der Arbeitgeber zum Nachweis der Erfüllung anderer Verpflichtungen führt.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12097981","since":"1991-12-07"} -->
+
+§ 11. (Anm.: aufgehoben durch BGBl. Nr. 628/1991)
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12097982","since":"1991-12-07","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Unabdingbarkeit**
+§ 12. Die Rechte, die dem Arbeitnehmer auf Grund der §§ 2 bis 10 zustehen, können durch Arbeitsvertrag, Arbeits-(Dienst)ordnung oder, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, durch Kollektivvertrag oder Betriebsvereinbarung weder aufgehoben noch beschränkt werden.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12097983","since":"1976-08-04"} -->
 
