@@ -232,12 +232,13 @@ Verhältnis zum Urheberrechtsgesetz
 § 26. Die in diesem Bundesgesetz genannten bundesgesetzlichen Bestimmungen sind in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40025000","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40059602","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 Inkrafttreten
 § 27. (1) Dieses Bundesgesetz tritt mit dem Beginn des dritten auf seine Kundmachung folgenden Monates in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (3) § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 tritt mit 1. Jänner 2002 in Kraft.
+(4) § 9 Abs. 3, § 10 Abs. 1, § 14 Abs. 3 und 4, § 16 Abs. 4 bis 7, §§ 17, 21 Abs. 1, §§ 22, 26a, die Überschrift des § 26b, §§ 26b und 28 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten § 9 Abs. 3, die Überschrift des § 25, §§ 25 und 28 Z 1 in der bisher geltenden Fassung außer Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12034575","since":"1988-10-01"} -->
