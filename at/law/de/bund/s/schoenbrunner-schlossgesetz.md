@@ -13,7 +13,7 @@ language_status: "official"
 # Schönbrunner Schloßgesetz
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12082197","since":"1992-04-25","amended_by":"BGBl. Nr. 117/1994"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12082198","since":"1994-02-18","amended_by":"BGBl. Nr. 117/1994"} -->
 
 Artikel 1
 § 1. (1) Der Bundesminister für wirtschaftliche Angelegenheiten wird ermächtigt, zur Erhaltung, Verwaltung und dem Betrieb des Schlosses Schönbrunn, soweit dies nicht durch das Bundesgesetz über die Errichtung einer Schönbrunner Tiergarten-Gesellschaft m. b. H. (Schönbrunner Tiergartengesetz), BGBl. Nr. 420/1991, anders bestimmt ist, eine Gesellschaft mit beschränkter Haftung mit dem Firmenwortlaut „Schloß Schönbrunn Kultur- und Betriebsgesellschaft m. b. H.'', im folgenden Gesellschaft bezeichnet, und den Sitz in Wien zu gründen.
@@ -27,7 +27,7 @@ Artikel 1
 (6) Die Gründungsvorgänge gemäß Abs. 1 bis 5 sind von allen bundesgesetzlich geregelten Steuern und Abgaben befreit.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12078444","since":"1992-04-25"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12082199","since":"1994-02-18","amended_by":"BGBl. Nr. 117/1994"} -->
 
 § 2. (1) Im Gesellschaftsvertrag sind hinsichtlich des Unternehmensgegenstandes neben einem allgemeinem Kontrahierungszwang und ganzjähriger Betriebspflicht insbesondere folgende Aufgaben vorzusehen:
 - 1. Erhaltung der Substanz, Bewahrung, Förderung und Pflege des Kulturdenkmales Schloß Schönbrunn als Gesamtanlage, insbesondere als Baudenkmal, Kulturgut, historische Gartenanlage und Stätte wissenschaftlicher Betätigung unter besonderer Bedachtnahme auf die geschichtliche Bedeutung des Schlosses Schönbrunn,
@@ -37,6 +37,8 @@ Artikel 1
 - 5. Zusammenarbeit mit der Schönbrunner Tiergarten-Gesellschaft m. b. H.,
 - 6. Zusammenarbeit mit den Bundesgärten.
 (2) Unbeschadet der Bestimmungen des Denkmalschutzgesetzes sind im Gesellschaftsvertrag hinsichtlich der Verfügung über von der Republik Österreich eingebrachten beweglichen Sachen von kultureller Bedeutung Zustimmungsrechte der Gesellschafterversammlung vorzusehen.
+(3) Zum Unternehmensgegenstand der Gesellschaft gehört auch die Übernahme von vergleichbaren Aufgaben im Sinne des Abs. 1 Z 2 bis 4 an anderen Kulturdenkmälern des Bundes.
+(4) Zu den Aufgaben der Gesellschaft gehört auch die Wiedererrichtung des Veranstaltungsraumes „Orangerie“, dies in Abstimmung mit den Bundesgärten.
 
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR12078445","since":"1992-04-25"} -->
@@ -59,13 +61,13 @@ Sofern zur Gewährleistung der notwendigen Kontinuität im Bereich des Schlosses
 (Anm.: Änderung des Bundesfinanzgesetzes 1992, BGBl. Nr. 1/1992)
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12078448","since":"1992-04-25"} -->
+<!-- {"label":"Art. 3","id":"NOR12082200","since":"1994-02-18","amended_by":"BGBl. Nr. 117/1994"} -->
 
-Artikel 3
+**Artikel 3**
 Mit der Vollziehung dieses Bundesgesetzes ist
-- 1. hinsichtlich des § 1 Abs. 1 und 4 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen,
-- 2. hinsichtlich des § 1 Abs. 3 Z 2 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft,
-- 3. hinsichtlich des Art. 2 der Bundesminister für Finanzen,
+- 1. hinsichtlich des Art. 1 § 1 Abs. 1 und 4 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen,
+- 2. hinsichtlich des Art. 1 § 1 Abs. 3 Z 4 der Bundesminister für Land- und Forstwirtschaft,
+- 3. hinsichtlich des Art. 1 § 1 Abs. 3 Z 2 und des Art. 2 der Bundesminister für Finanzen,
 - 4. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten betraut.
 
 ## Anl. 1

@@ -67,10 +67,10 @@ language_status: "official"
 (2) Pensionsbehörde für die im § 5 Abs. 1 Z 2 genannten Beamten, welche in den Ruhestand treten, ist das Bundesrechenamt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12077429","since":"1991-08-03"} -->
+<!-- {"label":"§ 7","id":"NOR12082196","since":"1994-02-18","amended_by":"BGBl. Nr. 117/1994"} -->
 
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist
-- 1. hinsichtlich des § 1 Abs. 1, 3 und 4 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen,
+- 1. hinsichtlich des § 1 Abs. 1 erster Satz und Abs. 3 und 4 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen.
 - 2. hinsichtlich des § 1 Abs. 6 der Bundesminister für Finanzen,
 - 3. hinsichtlich des § 2 Abs. 1 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten,
 - 4. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten
