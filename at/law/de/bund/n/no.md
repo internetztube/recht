@@ -1878,6 +1878,14 @@ Der Justizminister wird für die Dauer von drei Jahren, vom Beginne der Wirksamk
 **Artikel IX.**
 Mit dem Vollzuge dieses Gesetzes ist der Justizminister beauftragt.
 
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40030074","since":"2003-01-01"} -->
+
+**Artikel X**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 76/2002, zu § 188, RGBl. Nr. 75/1871)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
+
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40021908","since":"2002-01-01"} -->
 
