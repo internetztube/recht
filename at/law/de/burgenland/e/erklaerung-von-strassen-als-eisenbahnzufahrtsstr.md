@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010400","since":"1998-02-25","amended_by":"LGBl. Nr. 23/1998"} -->
+<!-- {"label":"§ 1","id":"LBG40010401","since":"1999-01-29","amended_by":"LGBl. Nr. 3/1999"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -21,8 +21,7 @@ Bahnhöfe
 - 2. (aufgelassen gem. der Verordnung LGBl. Nr. 62/1987 und außer Kraft mit 62/1987)
 - 3. Zurndorf:
 Von der Nickelsdorfer Landesstraße bei km. 23,320 bis zum Gütermagazin des Bahnhofes Zurndorf, 877 Meter.
-- 4. Nickelsdorf:
-Von der Nickelsdorfer Landesstraße bei km. 15,866 bis zu H. u. L.St. Nickelsdorf, 767 Meter.
+- 4. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 3/1999)
 - 5. Neudorf:
 Von der Ortsstraße in Neudorf (Bahn-km. 47,224) bis zur Einfahrt zum dem Gütermagazin des Bahnhofes Neudorf (Bahnkm. 46,982), 250 Meter.
 - 6. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 41/1995)
