@@ -3940,6 +3940,14 @@ gebührt zu der für Jänner 1999 auszuzahlenden Pension eine zusätzliche Ausgl
 2015 20,25%
 der Beitragsgrundlage zu leisten.
 
+## § 280
+<!-- {"label":"§ 280","id":"NOR12117769","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+
+**Schlußbestimmungen zu Art. XIX des Bundesgesetzes BGBl. I Nr. 106/1999**
+§ 280. (1) Die §§ 35 Abs. 1, 46 Abs. 1 und 71 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 treten mit 1. Oktober 1999 in Kraft.
+(2) § 46 Abs. 2 tritt mit Ablauf des 30. September 1999 außer Kraft.
+(3) § 46 Abs. 1 und 2 in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
