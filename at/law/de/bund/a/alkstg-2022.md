@@ -1155,21 +1155,6 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 (2) Soweit in Abs. 1 genannte Abfindungsberechtigte vor Inkrafttreten dieses Bundesgesetzes andere als selbstgewonnene Stoffe verarbeiten durften, bleibt das Recht, alkoholbildende Stoffe zuzukaufen, aufrecht.
 (3) Wer innerhalb von fünf Jahren vor Inkrafttreten dieses Bundesgesetzes Branntwein in anderen Brennereien als Verschlußbrennereien aus Getreide hergestellt hat, kann, abweichend von der Regelung des § 58 Abs. 2, Alkohol unter Abfindung aus Getreide herstellen, wenn er die Voraussetzungen für die Herstellung von Alkohol unter Abfindung erfüllt.
 
-## § 112
-<!-- {"label":"§ 112","id":"NOR12053440","since":"1995-01-01"} -->
-
-§ 112. Bezugserlaubnisscheine, Ankauferlaubnisscheine und Genehmigungen, die am Tag vor Inkrafttreten dieses Bundesgesetzes deren Inhaber berechtigt haben, Branntwein bei der Verwertungsstelle des österreichischen Branntweinmonopols zu beziehen, gelten bis 31. Dezember 1995 als Freischeine gemäß § 11 Abs. 2.
-
-## § 113
-<!-- {"label":"§ 113","id":"NOR12053441","since":"1995-01-01"} -->
-
-§ 113. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die im § 114 bezeichneten Vorschriften bis zum 31. Dezember 1995 auf Branntwein und Branntweinerzeugnisse anzuwenden, für die vor Inkrafttreten dieses Bundesgesetzes ein Gebot oder Verbot gegolten hat oder ein Tatbestand verwirklicht worden ist, an den die Vorschriften das, Entstehen eines Anspruches, eines Rechtes oder einer Pflicht geknüpft haben.
-(2) Auf Antrag des Gewerbetreibenden, der im Abs. 1 bezeichnete Branntweinerzeugnisse vor Inkrafttreten dieses Bundesgesetzes auf Dauer aus dem Steuergebiet verbracht hat, hat
-- 1. das Hauptzollamt, in dessen Bereich der Betrieb gelegen ist, in dem die Erzeugnisse hergestellt worden sind, die Ausfuhrvergütung soweit sie als Branntweinaufschlag,
-- 2. die Verwertungsstelle die Ausfuhrvergütung, soweit sie als Verkaufspreis entrichtet wurde,
-zu erstatten oder zu vergüten. Dem Antrag sind die Begleitpapiere anzuschließen.
-(3) Die Bestimmungen dieses Bundesgesetzes sind auf im Abs. 1 bezeichneten Alkohol anzuwenden, der zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Gewahrsame der Verwertungsstelle steht. Auf Antrag der Verwertungsstelle ist dieser Alkohol von dem Hauptzollamt, in dessen Bereich er sich befindet, durch geeignete Maßnahmen gegen eine bestimmungswidrige Verwendung zu sichern. Für solchen Alkohol gilt die Alkoholsteuer als ausgesetzt. § 109 Abs. 1 und 2 gelten sinngemäß.
-
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12053442","since":"1995-01-01"} -->
 
@@ -1219,6 +1204,11 @@ ______________________________________
 <!-- {"label":"§ 116c","id":"NOR40030668","since":"2002-05-25"} -->
 
 § 116c. § 3 Abs. 3, § 17 Abs. 6, § 21 Abs. 3 zweiter Satz, § 23 Abs. 4 zweiter Satz, § 29 Abs. 3 zweiter Satz, § 33 Abs. 4, § 69 Abs. 3 dritter Satz, § 85 Abs. 3 und der Entfall des § 90 in der Fassung der BGBl. I Nr. 84/2002 treten am 1. Juli 2002 in Kraft.
+
+## § 116d
+<!-- {"label":"§ 116d","id":"NOR40047854","since":"2003-12-20"} -->
+
+§ 116d. § 30 Abs. 2 in der Fassung des BGBl. I Nr. 124/2003 tritt mit 1. Mai 2004 in Kraft.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12053445","since":"1995-01-01"} -->
