@@ -2268,11 +2268,13 @@ S. 489;
 (2) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und zwar hinsichtlich der §§117 und 118 im Einvernehmen mit dem Bundesministerium für Inneres und hinsichtlich der §§82, 158 Abs.3, 160, 229, 233 und 234 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160480","since":"1983-12-14"} -->
+<!-- {"label":"Art. 2","id":"NOR12160481","since":"1985-12-21"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 587/1983, zu § 34 Abs. 1, BGBl. Nr. 194/1961)**
-Art. I Z 1 ist auf Tatbestände anzuwenden, die nach dem 31. Dezember 1983 verwirklicht werden.
+**(Anm.: aus BGBl. Nr. 557/1985, zu den §§ 210 und 212, BGBl. Nr. 194/1961)**
+- 1. Art. I tritt mit 1. Jänner 1986 in Kraft.
+- 2. Die Fristen des Art. I gelten auch für jene Fälle, in denen die Fristen des § 210 BAO in der bisherigen Fassung am 1. Jänner 1986 noch nicht abgelaufen sind.
+- 3. Art. I Z 7 ist auf Zahlungserleichterungen gemäß § 212 Abs. 1 BAO insoweit anzuwenden, als der Zahlungsaufschub Zeiträume nach Ablauf des 31. Dezember 1985 betrifft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160477","since":"1976-12-17"} -->
