@@ -540,11 +540,11 @@ der sich gemäß § 4 ergebenden Ruhegenussberechnungsgrundlage des Beamten. § 
 Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen,
 des Gehaltes und der ruhegenussfähigen Zulagen
 § 37. (1) Änderungen dieses Bundesgesetzes, durch die weder die Höhe der Leistungen nach diesem Bundesgesetz geändert wird noch die Anspruchsvoraussetzungen auf diese Leistungen geändert werden, gelten auch für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz haben. Änderungen von Bemessungsvorschriften oder von Anspruchsvoraussetzungen auf Leistungen gelten für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf Leistungen nach diesem Bundesgesetz haben, nur dann, wenn dies ausdrücklich bestimmt ist.
-(2) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge mit Ausnahme der Zulagen gemäß §§ 23 und 24 sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem jeweils in Betracht kommenden Anpassungsfaktor nach Abs. 3 zu vervielfachen, wenn auf sie bereits
+(2) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge mit Ausnahme der Zulagen gemäß §§ 23 und 24 sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
 - 1. vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat oder
 - 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat.
 Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst mit Wirksamkeit ab 1. Jänner des dem Beginn des Anspruches auf den Ruhebezug zweitfolgenden Kalenderjahres vorzunehmen.
-(3) Der Anpassungsfaktor entspricht dem für das jeweilige Kalenderjahr gemäß § 108 Abs. 5 und § 108f ASVG festgesetzten Anpassungsfaktor.
+(3) Die in § 617 Abs. 9 ASVG festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Beamten, die sich am 31. Dezember 2004 im Dienststand befinden, bei den ersten drei Anpassungen ihrer Ruhebezüge oder der von diesen abgeleiteten Versorgungsbezüge anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40048631","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -991,7 +991,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 4. im Jahr 2004 ................. 40%
 der Vollpension nicht überschreiten.
 (4) § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist in nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten Ruhestandsversetzungsverfahren nach § 2 Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 anzuwenden. § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist bereits in allen zum Zeitpunkt seines In-Kraft-Tretens anhängigen Ruhestandsversetzungsverfahren nach § 2 Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 anzuwenden.
-(Anm.: Abs. 5 tritt mit 1.1.2005 in Kraft.)
+(5) § 37 Abs. 2 und § 64 Abs. 3 sind auf vor dem 1. Jänner 2005 angefallene Ruhegenüsse anzuwenden.
 (6) Folgende Bestimmungen sind auch auf Personen anzuwenden, die zum Zeitpunkt des In-Kraft-Tretens der jeweiligen Änderung Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz hatten:
 - 1. § 16 Abs. 3 und 4 in der Fassung des Art. 9 Z 4 des Bundesgesetzes BGBl. I Nr. 130/2003,
 - 2. die §§ 14b und 14c in der Fassung des Art. 2 Z 2 des Bundesgesetzes BGBl. I Nr. 134/2004 und
