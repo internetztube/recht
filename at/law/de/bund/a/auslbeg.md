@@ -13,7 +13,7 @@ language_status: "official"
 # Ausländerbeschäftigungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12112580","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 1","id":"NOR40023447","since":"2001-08-24","amended_by":"BGBl. I Nr. 115/2001"} -->
 
 Abschnitt I
 Allgemeine Bestimmungen
@@ -31,7 +31,7 @@ Geltungsbereich
 - i) Ausländer hinsichtlich ihrer Tätigkeit als Honorarprofessoren, Gastprofessoren, Lektoren, Instruktoren, Lehrbeauftragte oder Vertragsassistenten an österreichischen Universitäten, an der Akademie der bildenden Künste oder an Kunsthochschulen;
 - j) Ausländer hinsichtlich ihrer Tätigkeit im Rahmen von Aus- und Weiterbildungs- oder Forschungsprogrammen der Europäischen Union;
 - k) (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
-- l) Ausländer, die Ehegatten österreichischer Staatsbürger sind, sowie Kinder (einschließlich Adoptiv- und Stiefkinder) österreichischer Staatsbürger, die noch nicht 21 Jahre alt sind oder denen der österreichische Staatsbürger Unterhalt gewährt, sofern sie über einen Aufenthaltstitel gemäß dem Fremdengesetz 1997 - FrG, BGBl. I Nr. 75/1997, verfügen;
+- l) Ausländer, die Ehegatten österreichischer Staatsbürger sind, sowie Kinder (einschließlich Adoptiv- und Stiefkinder) österreichischer Staatsbürger, die noch nicht 21 Jahre alt sind oder denen der österreichische Staatsbürger Unterhalt gewährt;
 - m) Staatsangehörige eines EWR-Mitgliedstaates sowie Ehegatten eines Staatsangehörigen eines EWR-Mitgliedstaates, der eine selbständige oder unselbständige Beschäftigung im Bundesgebiet ausübt, sowie die Kinder dieses Staatsangehörigen, die noch nicht 21 Jahre alt sind oder denen er Unterhalt gewährt, selbst wenn sie nicht die Staatsangehörigkeit eines EWR-Mitgliedstaates besitzen.
 (3) Zwischenstaatliche Vereinbarungen über die Beschäftigung von Ausländern werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
 (4) Der Bundesminister für Arbeit, Gesundheit und Soziales kann nach Anhörung des Ausländerausschusses (§ 22) durch Verordnung weitere Ausnahmen vom Geltungsbereich dieses Bundesgesetzes festlegen, sofern es sich um Personengruppen handelt, deren Beschäftigung die allgemeine Lage und Entwicklung des Arbeitsmarktes unter besonderer Berücksichtigung der Schutzinteressen der betroffenen inländischen Arbeitnehmer zuläßt.
@@ -58,7 +58,7 @@ Begriffsbestimmungen
 Arbeitsleistungen für die Gesellschaft erbringt, die typischerweise in einem Arbeitsverhältnis geleistet werden, es sei denn, die regionale Geschäftsstelle des Arbeitsmarktservice stellt auf Antrag fest, daß ein wesentlicher Einfluß auf die Geschäftsführung der Gesellschaft durch den Gesellschafter tatsächlich persönlich ausgeübt wird. Den Nachweis hiefür hat der Antragsteller zu erbringen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12112586","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40023449","since":"2001-08-24","amended_by":"BGBl. I Nr. 115/2001"} -->
 
 Voraussetzungen für die Beschäftigung von Ausländern
 § 3. (1) Ein Arbeitgeber darf, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, einen Ausländer nur beschäftigen, wenn ihm für diesen eine Beschäftigungsbewilligung oder Entsendebewilligung erteilt oder eine Anzeigebestätigung oder eine EU-Entsendebestätigung ausgestellt wurde oder wenn der Ausländer eine für diese Beschäftigung gültige Arbeitserlaubnis oder einen Befreiungsschein besitzt.
@@ -74,7 +74,7 @@ ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom 
 beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Verrichten Ausländer Hilfsarbeiten, einfache angelernte Tätigkeiten oder Arbeiten auf Baustellen, liegt kein Volontariat im Sinne dieses Bundesgesetzes vor. Als Ferial- oder Berufspraktikum im Sinne dieses Bundesgesetzes gilt nur eine Tätigkeit, welche Schülern eines geregelten Lehr- oder Studienganges an einer inländischen Bildungseinrichtung mit Öffentlichkeitsrecht vorgeschrieben ist. Die Beschäftigung eines ausländischen Volontärs oder Ferial- oder Berufspraktikanten ist vom Inhaber des Betriebs, in dem der/die Ausländer/in beschäftigt wird, spätestens zwei Wochen vor Beginn der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice und der Arbeitsinspektion anzuzeigen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice hat binnen zweier Wochen eine Anzeigebestätigung auszustellen. Nach Ablauf dieser Frist darf die Beschäftigung aber auch vor Ausstellung der Anzeigebestätigung aufgenommen werden. Bei einer allfälligen Ablehnung der Anzeigebestätigung nach Ablauf dieser Frist ist die bereits begonnene Beschäftigung umgehend, spätestens jedoch binnen einer Woche nach Zustellung der Ablehnung, zu beenden. Die Anzeigebestätigung ist nur auszustellen, wenn die Gewähr gegeben ist, daß der wahre wirtschaftliche Gehalt der beabsichtigten Beschäftigung dem eines Volontariates oder Ferial- oder Berufspraktikums entspricht.
 (6) Der Arbeitgeber hat die Beschäftigungsbewilligung, die Entsendebewilligung, die EU-Entsendebestätigung oder die Anzeigebestätigung gemäß Abs. 5 im Betrieb zur Einsichtnahme bereitzuhalten. Der Ausländer hat eine Ausfertigung der Beschäftigungsbewilligung, der Entsendebewilligung, der EU-Entsendebestätigung oder der Anzeigebestätigung gemäß Abs. 5 oder die Arbeitserlaubnis oder den Befreiungsschein oder die ihm gemäß Abs. 8 ausgestellte Bestätigung an seiner jeweiligen Arbeitsstelle zur Einsichtnahme bereitzuhalten.
 (7) Ein Arbeitgeber darf einen Ausländer, auf den zum Zeitpunkt der Beschäftigungsaufnahme die Bestimmungen dieses Bundesgesetzes nicht anzuwenden waren, auch nach dem Wegfall der dafür maßgeblichen persönlichen Umstände des Ausländers bis zum Ende des Beschäftigungsverhältnisses weiter beschäftigen.
-(8) Ausländischen Familienangehörigen eines österreichischen Staatsbürgers im Sinne des § 1 Abs. 2 lit. l ist vor der erstmaligen Aufnahme einer Beschäftigung von der regionalen Geschäftsstelle des Arbeitsmarktservice, in deren Sprengel sich ihr Hauptwohnsitz befindet, eine Bestätigung auszustellen, daß die Voraussetzungen des § 1 Abs. 2 lit. 1 (Anm.: richtig: lit. l) vorliegen.
+(8) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 115/2001)
 (9) Die Beschäftigung eines Volontärs gemäß Abs. 5 kann auf bis zu zwölf Monate verlängert werden, wenn
 - a) der Volontär über eine Ausbildung verfügt, die einer österreichischen Reifeprüfung entspricht, und
 - b) die Ausbildung in Österreich zu einer beruflichen Qualifikation führen soll, die diesem Niveau entspricht, und
