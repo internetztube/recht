@@ -96,14 +96,14 @@ language_status: "official"
 § 8. Eine Bedingung des Angebots und ein Vorbehalt des Rücktritts sind nur zulässig, wenn sie sachlich gerechtfertigt sind, insbesondere wenn sie auf Rechtspflichten des Bieters beruhen, oder der Eintritt der Bedingung oder die Geltendmachung des Rücktrittsrechts nicht ausschließlich vom Ermessen des Bieters abhängt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12040161","since":"1999-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40022151","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Prüfung des Angebots, Beiziehung eines Sachverständigen durch den Bieter**
 § 9. (1) Der Bieter hat zu seiner Beratung während des gesamten Verfahrens und zur Prüfung der Angebotsunterlage einen hiefür geeigneten, von ihm unabhängigen Sachverständigen zu bestellen. Dieser hat die Vollständigkeit und Gesetzmäßigkeit der Angebotsunterlage insbesondere hinsichtlich der angebotenen Gegenleistung zu prüfen. Er hat darüber einen schriftlichen Bericht zu erstellen und das Ergebnis seiner Prüfung in einer abschließenden Bestätigung zusammenzufassen; in dieser hat er auch eine Erklärung darüber abzugeben, daß dem Bieter die zur vollständigen Erfüllung des Angebots notwendigen Mittel zur Verfügung stehen (§ 4 Z 1).
 (2) Als Sachverständige geeignet sind:
-- a) Beeidete Wirtschaftsprüfer und Wirtschaftsprüfungsgesellschaften, die bei einem im Inland zur Geschäftsausübung berechtigten Versicherungsunternehmen eine Haftpflichtversicherung abgeschlossen haben, welche das Risiko aus der Berater- und Prüfertätigkeit für Übernahmeangebote mit mindestens 100 Millionen Schilling für eine einjährige Versicherungsperiode abdeckt, vorausgesetzt, daß die Versicherungsprämie vor Ausfolgung des Prüfungsberichts bezahlt ist; der Versicherer hat das Bestehen der Versicherung und den Erhalt der Prämie der Übernahmekommission schriftlich zu bestätigen;
-- b) Kreditinstitute im Sinn des § 1 Abs. 1 und 3 BWG mit der Berechtigung zum Betrieb von Geschäften gemäß § 1 Abs. 2 Z 3 BWG mit anrechenbaren Eigenmitteln von mindestens 250 Millionen Schilling sowie Finanzinstitute gemäß § 1 Abs. 2 Z 3 BWG mit Eigenmitteln von mindestens 250 Millionen Schilling; und
-- c) Kredit- oder Finanzinstitute, die ihre Tätigkeit in Österreich auf Grund der §§ 9, 11 oder 13 BWG über eine Zweigstelle oder im Weg des freien Dienstleistungsverkehrs erbringen, sofern sie im Herkunftsmitgliedstaat (§ 2 Z 6 BWG) zur Erbringung vergleichbarer Geschäfte, wie sie in § 1 Abs. 1 Z 11 BWG genannt sind, berechtigt sind und über anrechenbare Eigenmittel beziehungsweise Eigenmittel von mindestens 250 Millionen Schilling verfügen.
+- a) Beeidete Wirtschaftsprüfer und Wirtschaftsprüfungsgesellschaften, die bei einem im Inland zur Geschäftsausübung berechtigten Versicherungsunternehmen eine Haftpflichtversicherung abgeschlossen haben, welche das Risiko aus der Berater- und Prüfertätigkeit für Übernahmeangebote mit mindestens 7,3 Millionen Euro für eine einjährige Versicherungsperiode abdeckt, vorausgesetzt, daß die Versicherungsprämie vor Ausfolgung des Prüfungsberichts bezahlt ist; der Versicherer hat das Bestehen der Versicherung und den Erhalt der Prämie der Übernahmekommission schriftlich zu bestätigen;
+- b) Kreditinstitute im Sinn des § 1 Abs. 1 und 3 BWG mit der Berechtigung zum Betrieb von Geschäften gemäß § 1 Abs. 2 Z 3 BWG mit anrechenbaren Eigenmitteln von mindestens 18,2 Millionen Euro sowie Finanzinstitute gemäß § 1 Abs. 2 Z 3 BWG mit Eigenmitteln von mindestens 18,2 Millionen Euro; und
+- c) Kredit- oder Finanzinstitute, die ihre Tätigkeit in Österreich auf Grund der §§ 9, 11 oder 13 BWG über eine Zweigstelle oder im Weg des freien Dienstleistungsverkehrs erbringen, sofern sie im Herkunftsmitgliedstaat (§ 2 Z 6 BWG) zur Erbringung vergleichbarer Geschäfte, wie sie in § 1 Abs. 1 Z 11 BWG genannt sind, berechtigt sind und über anrechenbare Eigenmittel beziehungsweise Eigenmittel von mindestens 18,2 Millionen Euro verfügen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12040162","since":"1999-01-01"} -->
@@ -277,7 +277,7 @@ Die Übernahmekommission kann durch Verordnung die Tatbestände der Z 1 bis 4 n�
 (3) Beschlüsse zur Änderung von Satzungsbestimmungen im Sinn des Abs. 1 Z 1 und 2 bedürfen überdies der Zustimmung aller Inhaber von Beteiligungspapieren, wenn damit die Stimmrechtsgrenze nach Abs. 1 Z 1 oder der Abschlag nach Abs. 1 Z 2 angehoben wird.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12040180","since":"1999-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40022152","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **4. Teil**
 **Verfahren und Sanktionen**
@@ -289,7 +289,7 @@ Die Übernahmekommission kann durch Verordnung die Tatbestände der Z 1 bis 4 n�
 - 3. drei Mitgliedern, die auf Vorschlag der Wirtschaftskammer Österreich bestellt werden,
 - 4. drei Mitgliedern, die auf Vorschlag der Österreichischen Bundesarbeitskammer bestellt werden.
 Die Mitglieder müssen über die erforderlichen Kenntnisse auf dem Gebiet des Kapitalmarkt- und Wertpapierwesens, des Gesellschaftsrechts oder der Unternehmensbewertung verfügen. Die vorschlagsberechtigten Stellen haben ihre Vorschläge an den Bundesminister für Justiz zu richten. Sie haben in ihrem Vorschlag für jedes Mitglied wenigstens drei Personen aufzunehmen. Das Vorschlagsrecht erlischt, wenn es nicht binnen einer angemessenen, vom Bundesminister für Justiz zu bestimmenden Frist ausgeübt wird. Die vorschlagsberechtigte Stelle hat die Voraussetzungen für die Bestellung und die Bereitschaft der vorgeschlagenen Personen zur Übernahme der Funktion glaubhaft zu machen.
-(3) Die Mitglieder der Übernahmekommission sind in Ausübung dieses Amtes unabsetzbar und an keine Weisungen gebunden. Wenn in diesem Bundesgesetz nichts anderes vorgesehen ist, entscheidet die Übernahmekommission in Senaten von vier Mitgliedern, wobei jedem Senat je ein Mitglied aus den in Abs. 2 Z 1 bis 4 aufgezählten Gruppen angehören muß. Im übrigen wird die Zusammensetzung der Senate und die Verteilung der Geschäfte durch eine Geschäftsordnung geregelt, welche die Übernahmekommission zu erlassen hat; dabei ist auf das Erfordernis rascher Entscheidungen Bedacht zu nehmen. Dem Vorsitzenden können verfahrensleitende Verfügungen vorbehalten bleiben. Der Senat entscheidet mit einfacher Mehrheit, bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
+(3) Die Mitglieder der Übernahmekommission sind in Ausübung dieses Amtes unabsetzbar und an keine Weisungen gebunden. Wenn in diesem Bundesgesetz nichts anderes vorgesehen ist, entscheidet die Übernahmekommission in Senaten von vier Mitgliedern, wobei jedem Senat mindestens je ein Mitglied aus den in Abs. 2 Z 1 und 2 aufgezählten Gruppen angehören muss. Im Übrigen wird die Zusammensetzung der Senate und die Verteilung der Geschäfte durch eine Geschäftsordnung geregelt, welche die Übernahmekommission zu erlassen hat; dabei ist auf das Erfordernis rascher Entscheidungen Bedacht zu nehmen. Die Übernahmekommission hat bis zum Tätigwerden eines Senats durch ihren Vorsitzenden unter Mitwirkung der Geschäftsstelle den Markt von Amts wegen zu beobachten; der Vorsitzende der Übernahmekommission kann im Rahmen der amtswegigen Überwachung vor Tätigwerden des zuständigen Senats um Auskünfte ersuchen. Dem Senatsvorsitzenden sind im Rahmen von Senatsverfahren verfahrensleitende Verfügungen vorbehalten, es sei denn der Senat entscheidet im Einzelfall anders. Der Senat entscheidet mit einfacher Mehrheit, bei Stimmengleichheit gibt die Stimme des Senatsvorsitzenden den Ausschlag.
 (4) Der Bundesminister für Justiz hat im Einvernehmen mit dem Bundesminister für Finanzen den Vorsitzenden, dessen Stellvertreter und die übrigen Mitglieder für jeweils fünf Jahre zu bestellen. Eine Wiederbestellung ist zulässig. Ist ein Mitglied dauernd verhindert oder scheidet es vorzeitig aus, so ist für seine restliche Amtsperiode ein Ersatzmitglied zu bestellen.
 (5) Der Übernahmekommission dürfen nicht angehören
 - 1. Mitglieder der Bundesregierung oder einer Landesregierung sowie Staatssekretäre;
@@ -304,6 +304,9 @@ Die Mitglieder müssen über die erforderlichen Kenntnisse auf dem Gebiet des Ka
 In den Fällen der Z 4 bis 6 erlischt die Mitgliedschaft erst mit der Feststellung durch die Übernahmekommission, die darüber nach Anhörung der betreffenden Person zu entscheiden hat.
 (7) Über die Erlassung der Geschäftsordnung (Abs. 3), die Feststellung des Erlöschens der Mitgliedschaft (Abs. 6 Z 4 bis 6), ihre Stellungnahme zur Gebührenordnung (§ 31 Abs. 3) und über die Erlassung von Verordnungen entscheidet die Vollversammlung aller Mitglieder mit einfacher Mehrheit; die Anwesenheit der Hälfte aller Mitglieder ist zur Beschlußfähigkeit ausreichend. Die Stimme des Vorsitzenden gibt bei Stimmengleichheit den Ausschlag. In gleicher Weise entscheidet die Vollversammlung, wenn sie zu Rechtsfragen von grundsätzlicher Bedeutung oder zu Rechtsfragen, die unterschiedlich entschieden wurden, ohne Anlaßfall allgemein Stellung nimmt.
 (8) Die Geschäftsordnung der Übernahmekommission und die in diesem Bundesgesetz vorgesehenen Verordnungen sind nach Anhörung des Bundesministers für Justiz, des Bundesministers für Finanzen und des die Wiener Börse leitenden und verwaltenden Börseunternehmens zu erlassen, soweit diese nicht selbst für die Erlassung zuständig sind. Unbeschadet sonstiger Veröffentlichungspflichten sind alle in diesem Bundesgesetz vorgesehenen Verordnungen im Veröffentlichungsblatt des die Wiener Börse leitenden und verwaltenden Börseunternehmens zu veröffentlichen.
+(9) Über die allfällige Befangenheit von Mitgliedern entscheidet in Abwesenheit des Betroffenen der für die Rechtssache zuständige Senat, sofern sich das Mitglied nicht selbst für befangen erklärt. Der Vorsitzende der Übernahmekommission hat zur Senatssitzung, in der über die Befangenheit entschieden werden soll, das nach der Geschäftsordnung vorgesehene Ersatzmitglied des Betroffenen einzuberufen.
+(10) Bescheide nach § 57 AVG können im Umlaufweg beschlossen werden, wenn kein Senatsmitglied diesem Vorgehen widerspricht.
+(11) Alle Organe des Bundes, der Länder und der Gemeinden sowie alle sonstigen mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sind im Rahmen ihres gesetzlichen Wirkungsbereichs zur Hilfestellung und Auskunftserteilung an die Übernahmekommission verpflichtet, um sie in ihrer Wirksamkeit zu unterstützen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12040181","since":"1999-01-01"} -->
@@ -313,7 +316,7 @@ In den Fällen der Z 4 bis 6 erlischt die Mitgliedschaft erst mit der Feststellu
 (2) Hängt die Entscheidung in einem zivilgerichtlichen Verfahren von der noch nicht vorliegenden Entscheidung einer Vorfrage ab, die nach diesem Bundesgesetz zu treffen ist, so hat das Gericht das Verfahren zu unterbrechen und einen Feststellungsbescheid der Übernahmekommission betreffend die Vorfrage herbeizuführen. Parteien des Feststellungsverfahrens sind die Parteien des zivilgerichtlichen Verfahrens, der Bieter und die Zielgesellschaft. An den Bescheid, der über die Vorfrage abspricht, ist das Gericht gebunden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12040787","since":"1999-08-20","amended_by":"BGBl. I Nr. 189/1999"} -->
+<!-- {"label":"§ 30","id":"NOR40022153","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Verfahren**
 § 30. (1) Die Entscheidung ist möglichst rasch, längstens innerhalb eines Monats, in Verfahren gemäß § 33 binnen angemessener Frist zu treffen; dies gilt nicht für Entscheidungen gemäß § 35. Die Bescheide der Übernahmekommission unterliegen keiner Aufhebung oder Abänderung im Verwaltungsweg.
@@ -323,10 +326,10 @@ In den Fällen der Z 4 bis 6 erlischt die Mitgliedschaft erst mit der Feststellu
 - 2. die Verpflichtung zur Stellung eines Angebots oder zur Erstattung einer Mitteilung (§§ 22 bis 25);
 - 3. die Überprüfung der Angemessenheit des Preises des Pflichtangebots (§ 26 Abs. 5);
 - 4. zivilrechtliche Sanktionen (§ 34).
-(4) Der Bieter, die mit ihm gemeinsam vorgehenden Rechtsträger (§ 23 Abs. 1), die Verwaltungsorgane der Zielgesellschaft und die Sachverständigen (§§ 9 und 13) sowie alle sonstigen Berater haben der Übernahmekommission die zur Beurteilung des Angebots zweckdienlichen Angaben zu machen und jederzeit auf ihr Verlangen alle verfügbaren Informationen über das Angebot mitzuteilen sowie die Auskünfte zu geben und Unterlagen auszufolgen, welche die Übernahmekommission zur Erfüllung ihrer Aufgaben für notwendig erachtet. Bei Erfüllung dieser Pflicht besteht die Verpflichtung zur Wahrung des Bankgeheimnisses nicht, soweit ein Kreditinstitut Sachverständiger im Sinn der §§ 9 und 13 ist.
+(4) Börsenotierte Gesellschaften (§ 2), der Bieter und die mit ihm gemeinsam vorgehenden Rechtsträger (§ 23 Abs. 1) sowie deren unmittelbare oder mittelbare Gesellschafter samt deren verbundenen Unternehmen, die Sachverständigen (§§ 9 und 13) sowie alle sonstigen Berater haben dem zuständigen Senat der Übernahmekommission die zur Beurteilung des Angebots zweckdienlichen Angaben zu machen und jederzeit auf ihr Verlangen alle verfügbaren Informationen über das Angebot mitzuteilen sowie die Auskünfte zu geben und Unterlagen auszufolgen, welche für die Übernahmekommission zur Erfüllung ihrer Aufgaben notwendig sind; die Auskunftspflicht gilt insbesondere auch für die Ermittlung von Sachverhalten nach §§ 5 f und §§ 22 ff. Bei Erfüllung dieser Pflicht besteht die Verpflichtung zur Wahrung des Bankgeheimnisses nicht, soweit ein Kreditinstitut Sachverständiger im Sinn der §§ 9 und 13 ist.
 (5) Alle Veröffentlichungen, Bekanntmachungen, in die Öffentlichkeit gelangten Stellungnahmen und sonstigen Äußerungen des Bieters, der Verwaltungsorgane der Zielgesellschaft, der Sachverständigen und aller sonstigen Berater sind der Übernahmekommission unverzüglich zur Kenntnis zu bringen, soweit sie ihr nicht vor der Veröffentlichung anzuzeigen sind.
 (6) Die Übernahmekommission kann ihre Stellungnahmen und Bescheide veröffentlichen, wenn dies zur Information der Inhaber von Beteiligungspapieren der Zielgesellschaft zweckmäßig ist.
-(7) Das die Wiener Börse leitende und verwaltende Börseunternehmen hat den Sach- und Personalaufwand der Übernahmekommission zu tragen; es hat ihr ein Sekretariat und entsprechend qualifizierte Fachkräfte im erforderlichen Umfang zur Verfügung zu stellen.
+(7) Das die Wiener Börse leitende und verwaltende Börseunternehmen hat den Sach- und Personalaufwand der Übernahmekommission zu tragen; es hat ihr ein Sekretariat (Geschäftsstelle) und entsprechend qualifizierte Fachkräfte im erforderlichen Umfang zur Verfügung zu stellen.
 (8) Die mit den Angelegenheiten der Übernahmekommission befaßten Mitarbeiter des die Wiener Börse leitenden und verwaltenden Börseunternehmens sind zur Verschwiegenheit verpflichtet; alle ihnen aus ihrer Tätigkeit nach diesem Bundesgesetz bekanntgewordenen Tatsachen dürfen sie nur zur Erfüllung ihrer Aufgaben verwenden.
 
 ## § 31
@@ -387,15 +390,17 @@ zu erstatten.
 Die Übernahmekommission kann ihre Entscheidungen unter Bedingungen und Auflagen erlassen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12040788","since":"1999-08-20","amended_by":"BGBl. I Nr. 189/1999"} -->
+<!-- {"label":"§ 35","id":"NOR40022154","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
-§ 35. (1) Sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt, begehen eine Verwaltungsübertretung
-- 1. der Bieter, die Mitglieder der vertretungsbefugten Organe des Bieters sowie jeder, der mit dem Bieter gemeinsam vorgeht (§ 23 Abs. 1), ebenso die Mitglieder der vertretungsbefugten Organe eines Rechtsträgers, die gemeinsam mit dem Bieter vorgehen (§ 23 Abs. 1), wenn sie einer der folgenden Bestimmungen zuwiderhandeln: § 4 Z 3 zweiter Halbsatz, § 5 Abs. 1, Abs. 2 sowie Abs. 3, die letztgenannten beiden Absätze in Verbindung mit Abs. 4 erster Satz, § 11 Abs. 1 und Abs. 2, § 16 Abs. 1, Abs. 3 und Abs. 5, § 19 Abs. 2, § 21 Abs. 1 und Abs. 2, § 22 Abs. 1, § 25 Abs. 1 Z 1 bis 4 sowie § 30 Abs. 4 und Abs. 5;
-- 2. die Mitglieder der vertretungsbefugten Organe der Zielgesellschaft, wenn sie einer der folgenden Bestimmungen zuwiderhandeln: § 4 Z 3 zweiter Halbsatz in Verbindung mit § 12, § 6 Abs. 2, § 11 Abs. 3, § 14 Abs. 1 und Abs. 3 sowie § 30 Abs. 4 und Abs. 5.
-(2) Die Tat ist mit einer Geldstrafe von 50 000 Schilling bis 500 000 Schilling zu bestrafen.
+§ 35. (1) Sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt, begeht eine Verwaltungsübertretung, wer
+- 1. als Bieter, als Mitglied eines Verwaltungsorgans des Bieters sowie als Rechtsträger, der mit dem Bieter gemeinsam vorgeht (§ 23 Abs. 1), ebenso als Mitglied eines Verwaltungsorgans eines Rechtsträgers, der gemeinsam mit dem Bieter vorgeht (§ 23 Abs. 1), einer der folgenden Bestimmungen zuwiderhandelt: § 4 Z 3 zweiter Halbsatz, § 5 Abs. 1, Abs. 2 sowie Abs. 3, die letztgenannten beiden Absätze in Verbindung mit Abs. 4 erster Satz, § 11 Abs. 1 und Abs. 2, § 16 Abs. 1, Abs. 3 und Abs. 5, § 19 Abs. 2, § 21 Abs. 1 und Abs. 2, § 22 Abs. 1, § 25 Abs. 1 Z 1 bis 4 sowie § 30 Abs. 5;
+- 2. als Mitglied eines Verwaltungsorgans der Zielgesellschaft einer der folgenden Bestimmungen zuwiderhandelt: § 4 Z 3 zweiter Halbsatz in Verbindung mit § 12, § 6 Abs. 2, § 11 Abs. 3, § 14 Abs. 1 und Abs. 3 sowie § 30 Abs. 5;
+- 3. als Mitglied eines Verwaltungsorgans eines in § 30 Abs. 4 genannten Rechtsträgers beziehungsweise als Bieter, gemeinsam mit ihm vorgehender Rechtsträger, mittelbare und unmittelbare Gesellschafter von Bieter oder börsenotierten Gesellschaften, Sachverständiger oder sonstiger Berater entgegen § 30 Abs. 4 eine Auskunft unrichtig, unvollständig, verspätet oder gar nicht erteilt oder eine Unterlage unvollständig, verspätet oder gar nicht vorlegt;
+- 4. eine Auskunft nach § 28 Abs. 3 vorsätzlich unrichtig erteilt.
+(2) Die Tat ist mit einer Geldstrafe von 3 600 Euro bis 36 000 Euro zu bestrafen.
 (3) Für das Strafverfahren ist in erster Instanz die Übernahmekommission zuständig, über Berufungen entscheidet gemäß § 51 VStG der Unabhängige Verwaltungssenat Wien.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 189/1999)
+(4) Bei Verwaltungsübertretungen gemäß Abs. 1 gilt anstelle der Verjährungsfrist des § 31 Abs. 2 VStG von sechs Monaten eine Verjährungsfrist von 18 Monaten.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12040187","since":"1999-01-01"} -->
