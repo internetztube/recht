@@ -299,7 +299,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 <!-- {"label":"§ 20a","id":"NOR40055180","since":"2005-01-01","amended_by":"BGBl. I Nr. 105/2004"} -->
 
 **Aufzeichnungspflicht**
-§ 20a. Die im § 2 Abs. 1 Z 1 genannten Personen haben die zur Ermittlung der Beitragsgrundlage gemäß § 23 Abs. 4b erforderlichen Aufzeichnungen über die Einnahmen aus den entsprechenden Tätigkeiten zu führen.
+§ 20a. Die im § 2 Abs. 1 Z 1 genannten Personen haben die zur Ermittlung der Beitragsgrundlage gemäß § 23 Abs. 4b erforderlichen Aufzeichnungen über die Einnahmen aus den entsprechenden Tätigkeiten zu führen. Einnahmen aus Dienstleistungen, die auf Selbstkostenbasis und ohne Verrechnung der eigenen Arbeitskraft erbracht werden, und aus Vermietungen im Rahmen der zwischenbetrieblichen Zusammenarbeit sind von der Aufzeichnungspflicht ausgenommen.
 
 ## § 20b
 <!-- {"label":"§ 20b","id":"NOR40055181","since":"2005-01-01","amended_by":"BGBl. I Nr. 105/2004"} -->
@@ -308,7 +308,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 20b. (1) Unternehmen und Körperschaften, die Dienstleistungen im Sinne der Anlage 2 in Auftrag gegeben haben, haben auf Anfrage des Versicherungsträgers binnen zwei Wochen über Personen, die für sie solche Leistungen erbracht haben, Folgendes mitzuteilen:
 - 1. Name und Anschrift des Auftragnehmers;
 - 2. Art der erbrachten Leistung;
-- 3. Entgelt für die erbrachte Leistung, ausgenommen für die in der Anlage 2 Z 3.2.1 und 3.2.2 genannten Dienstleistungen.
+- 3. Entgelt für die erbrachte Leistung.
 (2) Personen, die Dienstleistungen im Sinne der Anlage 2 erbracht haben, sind verpflichtet, den in Abs. 1 genannten Unternehmen und Körperschaften alle Auskünfte zu erteilen, welche diese zur Erfüllung ihrer Auskunftspflicht benötigen.
 
 ## § 21
@@ -399,20 +399,19 @@ Die Beitragsgrundlage ist jeweils auf Cent zu runden.
 - b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten ein Drittel des in lit. a genannten Betrages, gerundet auf Cent;
 - c) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die Hälfte des in lit. a genannten Betrages, gerundet auf Cent.
 (10) Die Beitragsgrundlage beträgt mindestens
-- a) für die gemäß § 2 Abs. 1 Z 1 oder 3 Pflichtversicherten mit Ausnahme der in lit. c genannten Versicherten 546,61 € (Anm. 2) monatlich (Mindestbeitragsgrundlage); im Falle der Option gemäß Abs. 1a für die Beitragsgrundlage nach Abs. 4 1 827,45 € (Anm. 3) (Mindestbeitragsgrundlage). An die Stelle dieser Beträge tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag;
+- a) für die gemäß § 2 Abs. 1 Z 1 oder 3 Pflichtversicherten mit Ausnahme der in lit. c genannten Versicherten € 546,61 (Anm. 2) monatlich (Mindestbeitragsgrundlage); im Falle der Option gemäß Abs. 1a für die Beitragsgrundlage nach Abs. 4 1 950,70 € (Anm. 3) (Mindestbeitragsgrundlage) in der Pensionsversicherung und 1 096,42 € (Anm. 4) (Mindestbeitragsgrundlage) in der Krankenversicherung. An die Stelle dieser Beträge tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag;
 - b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten mit Ausnahme der in lit. d genannten Versicherten den Betrag nach § 5 Abs. 2 Z 2 ASVG (Mindestbeitragsgrundlage);
 - c) für die gemäß §§ 2a Abs. 1 und 2b Abs. 1 gemeinsam mit ihrem Ehegatten Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. a genannten Betrages gerundet auf Cent;
 - d) für die gemäß §§ 2a Abs. 2 und 2b Abs. 2 gemeinsam als Ehegatten auf Grund einer Beschäftigung im selben land(forst)wirtschaftlichen Betrieb Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. b genannten Betrages gerundet auf Cent;
 - e) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die Hälfte des in lit. a genannten Betrages, gerundet auf Cent (Mindestbeitragsgrundlage).
-(10a) Für Einkünfte auf Grund von betrieblichen Tätigkeiten nach § 2 Abs. 1 Z 1 letzter Satz, für die die Beitragsgrundlage nach den Abs. 4c bis 4e zu bilden ist, ist der jeweiligen Beitragsgrundlage nach § 23 Abs. 1 Z 1 oder 2 mindestens ein Betrag von € 556,45 (Anm. 2) monatlich hinzuzurechnen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
+(10a) Für Einkünfte auf Grund von betrieblichen Tätigkeiten nach § 2 Abs. 1 Z 1 letzter Satz, für die die Beitragsgrundlage nach den Abs. 4c bis 4e zu bilden ist, ist der jeweiligen Beitragsgrundlage nach § 23 Abs. 1 Z 1 oder 2 mindestens ein Betrag von 556,45 € (Anm. 2) monatlich hinzuzurechnen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag.
 (11) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 (12) Die vorläufigen Beitragsgrundlagen gemäß Abs. 4a, die zum Stichtag (§ 104 Abs. 2) noch nicht nachbemessen sind, gelten als endgültig.
 (______________________
-Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 456/2002 und BGBl. II Nr. 612/2003
-Anm. 2: gemäß BGBl. II Nr. 479/2002 für 2003: 570,92 €
-gemäß BGBl. II Nr. 611/2003 für 2004: 583,48 €
-Anm. 3: für 2003: 1 908,71 €
-für 2004: 1 950,70 €)
+Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 530/2004
+Anm. 2: gemäß BGBl. II Nr. 531/2004 für 2005: 596,90 €
+Anm. 3: für 2005: 1 995,57 €
+Anm. 4: für 2005: 1 121,64 €)
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40061337","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
@@ -517,7 +516,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 <!-- {"label":"§ 30","id":"NOR40055184","since":"2005-01-01","amended_by":"BGBl. I Nr. 105/2004"} -->
 
 **Beiträge zur Unfallversicherung**
-§ 30. (1) Die Beitragsgrundlage für den Betriebsbeitrag gemäß § 22 Abs. 2 lit. a ist in entsprechender Anwendung der für die Pensionsversicherung geltenden Bestimmungen des § 23 festzustellen. Die gemäß § 3 Abs. 1 Z 1 pflichtversicherten Betriebsführer haben als Beitrag 1,9 vH der Beitragsgrundlage zu leisten. Der Beitrag ist auf Cent zu runden. Wenn mehrere Personen ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr führen, ist der Betriebsbeitrag nur von einer Person zu leisten, jedoch haften alle Beteiligten für den Betriebsbeitrag zur ungeteilten Hand.
+§ 30. (1) Die Beitragsgrundlage für den Betriebsbeitrag gemäß § 22 Abs. 2 lit. a ist in entsprechender Anwendung der für die Pensionsversicherung geltenden Bestimmungen des § 23 mit der Maßgabe festzustellen, dass im Falle der Option nach § 23 Abs. 1a die Mindestbeitragsgrundlage in der Krankenversicherung nach § 23 Abs. 10 lit. a erster Satz zweiter Halbsatz heranzuziehen ist. Die gemäß § 3 Abs. 1 Z 1 pflichtversicherten Betriebsführer haben als Beitrag 1,9 vH der Beitragsgrundlage zu leisten. Der Beitrag ist auf Cent zu runden. Wenn mehrere Personen ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr führen, ist der Betriebsbeitrag nur von einer Person zu leisten, jedoch haften alle Beteiligten für den Betriebsbeitrag zur ungeteilten Hand.
 (2) Den gemäß Abs. 1 ermittelten Betriebsbeitrag schuldet der Betriebsführer. Hiebei ist anzunehmen, daß der Eigentümer des land(forst)wirtschaftlichen Betriebes (der land(forst)wirtschaftlichen Fläche) diesen Betrieb (diese Fläche) auf seine Rechnung und Gefahr führt (bewirtschaftet). Diese Vermutung gilt bis zu dem Ersten des Kalendermonates, in dem der Eigentümer nachweist, daß der ihm gehörige Betrieb (die ihm gehörige Fläche) durch eine andere Person (andere Personen) bewirtschaftet wird (werden).
 (3) Der Zuschlag gemäß § 22 Abs. 2 lit. b ist
 - 1. für alle land(forst)wirtschaftlichen Betriebe im Sinne des § 1 Abs. 2 Z. 1 des Grundsteuergesetzes 1955,
@@ -528,9 +527,11 @@ in einem Hundertsatz der Beitragsgrundlage zu entrichten. Beitragsgrundlage hins
 (6) Für gemäß § 3 Abs. 1 Z. 1 pflichtversicherte Betriebsführer, für die hinsichtlich einer diese Unfallversicherung begründenden Tätigkeit weder ein Betriebsbeitrag gemäß § 22 Abs. 2 lit. a noch ein Beitrag gemäß den §§ 51 oder 74 des Allgemeinen Sozialversicherungsgesetzes ermittelt werden kann, und für Personen, deren land(forst)wirtschaftliche Tätigkeit in der Ausübung der sich aus einer Jagd- oder Fischereipachtung ergebenden Berechtigung besteht, sind Beiträge zu entrichten, die zur Gänze vom Inhaber (von den Inhabern) des Betriebes zu tragen sind. Die Beiträge sind von einer kalendertäglichen Beitragsgrundlage zu bemessen, deren Höhe durch die Satzung des Versicherungsträgers einheitlich für alle in Betracht kommenden Versicherten mit einem festen Betrag im Rahmen des Erforderlichen, mindestens mit 2,18 €, höchstens mit dem Betrag der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes festzusetzen ist. Der Beitragssatz und die Einziehung der Beiträge sind in der Satzung des Versicherungsträgers zu regeln.
 (7) Beitragsgrundlage für den Kalendertag ist für in der Unfallversicherung Selbstversicherte der durch die Satzung des Versicherungsträgers festgesetzte Betrag, der nicht niedriger als 12,28 € (Anm. 1) täglich und nicht höher als die Höchstbeitragsgrundlage gemäß § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes sein darf; an die Stelle des satzungsmäßig festgesetzten Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Der Beitragssatz wird durch die Satzung des Versicherungsträgers im Rahmen des Erforderlichen festgesetzt.
 (______________________
-Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 12,50 €
-gemäß BGBl. II Nr. 479/2002 für 2003: 12,83 €
-gemäß BGBl. II Nr. 611/2003 für 2004: 13,11 €)
+Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 13,41 €
+gemäß BGBl. II Nr. 446/2005 für 2006: 13,81 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 14,14 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 14,47 €
+gemäß BGBl. II Nr. 289/2008 für 2009: 14,85 €)
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40060107","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -3285,6 +3286,7 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (3) In der Kranken-, Unfall- und Pensionsversicherung hat der Versicherungsträger für jede dieser Versicherungen die Erfolgsrechnung und die statistischen Nachweisungen getrennt zu erstellen. Gemeinsame Erträge und Aufwendungen sind auf die genannten Versicherungen nach den Bestimmungen der Rechnungsvorschriften aufzuteilen.
 (4) Die Bundesministerin für Gesundheit und Frauen hat nach Anhörung des Hauptverbandes im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz Weisungen für die Rechnungsführung, Rechnungslegung, die Erstellung des Jahresvoranschlages sowie des Jahresberichtes (Abs. 1) zu erlassen. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat nach Anhörung des Hauptverbandes im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen Weisungen für die statistischen Nachweisungen (Abs. 2) zu erlassen.
 (5) Der Versicherungsträger hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
+(6) Der Versicherungsträger ist ermächtigt, aus der allgemeinen Rücklage der Unfallversicherung jährlich Mittel in die allgemeine Rücklage der Krankenversicherung zu übertragen.
 
 ## § 206
 <!-- {"label":"§ 206","id":"NOR40043398","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -4344,7 +4346,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (3) Auf Personen, die durch das In-Kraft-Treten des § 2a in der Fassung des Bundesgesetzes BGBl. Nr. 678/1991 der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz unterliegen, gemäß Art. III Abs. 2 des Bundesgesetzes BGBl. Nr. 678/1991 in der Fassung des Bundesgesetzes BGBl. Nr. 337/1993 berechtigt waren einen Antrag auf Befreiung von der Pflichtversicherung in der Pensionsversicherung zu stellen, einen solchen Antrag jedoch nicht gestellt haben, ist zur Erfüllung der Wartezeit für eine Erwerbsunfähigkeitspension bei Vorliegen von Erwerbsunfähigkeit nach § 124 Abs. 2 die Bestimmung des § 111 Abs. 3 Z 2 lit. b in Verbindung mit Abs. 4 Z 3 in der am 31. August 1996 in Geltung gestandenen Fassung weiterhin anzuwenden.
 (4) Die §§ 97 Abs. 8 und 99 gelten ab 1. Juli 2001 auch für Personen, die auf Grund des § 262 Abs. 3 nach dem 31. Dezember 1998 von der Krankenversicherung ausgenommen bleiben.
 (4a) § 149l in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001 ist nur anzuwenden, wenn der letzte Versicherungsfall nach dem 31. Juli 2001 eingetreten ist.
-(5) Der Versicherungsträger ist ermächtigt, aus der allgemeinen Rücklage der Unfallversicherung in die allgemeine Rücklage der Krankenversicherung so lange jährlich Mittel zu übertragen, bis die in der Schlussbilanz zum 31. Dezember 2000 in der Krankenversicherung nachgewiesene nicht gedeckte allgemeine Rücklage in Summe abgedeckt ist.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 105/2004)
 
 ## § 281
 <!-- {"label":"§ 281","id":"NOR40034988","since":"2001-08-08","amended_by":"BGBl. I Nr. 142/2002"} -->
