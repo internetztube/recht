@@ -522,6 +522,12 @@ Exterritoriale Personen.
 §. 85.
 Die Vorschriften über den ausschließlichen Gerichtsstand der gelegenen unbeweglichen Sache (§. 81), sowie über die in §§. 82 und 83 bezeichneten Gerichtsstände finden auch auf exterritoriale Personen und auf diejenigen Personen Anwendung, welche ihren Gerichtsstand vor dem Obersthofmarschallamte haben.
 
+## § 86a
+<!-- {"label":"§ 86a","id":"NOR12020872","since":"1989-01-01","amended_by":"BGBl. Nr. 233/1988"} -->
+
+**2. Wahlgerichtsstände.**
+§ 86a. Die Rechtssubjekte, für welche die Finanzprokuratur einzuschreiten hat, können bei den sachlich zuständigen Gerichten in der Landeshauptstadt des Landes geklagt werden, in dem der Kläger seinen allgemeinen Gerichtsstand hat. Für das Land Vorarlberg tritt an die Stelle der Landeshauptstadt die Stadt Feldkirch. Im Bereiche der Stadt Wien sind solche Klagen bei den für den ersten Bezirk örtlich zuständigen Gerichten einzubringen.
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12020873","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 

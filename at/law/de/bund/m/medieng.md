@@ -392,11 +392,11 @@ Ort der Begehung
 (3) Unbeschadet der Abs. 1 und 2 gilt als Tatort für ein in einem Film begangenes Medieninhaltsdelikt jeder Ort, an dem der Film im Inland öffentlich vorgeführt worden ist.
 
 ## Art. 1 § 41
-<!-- {"label":"Art. 1 § 41","id":"NOR12010121","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 41","id":"NOR12012421","since":"1989-01-01","amended_by":"BGBl. Nr. 233/1988"} -->
 
 Ergänzende Verfahrensbestimmungen
 § 41. (1) Für das Strafverfahren und das selbständige Verfahren wegen eines Medieninhaltsdelikts gelten, soweit im folgenden nichts anderes bestimmt ist, die Bestimmungen der Strafprozeßordnung 1975.
-(2) Für die im Abs. 1 bezeichneten Verfahren ist das mit der Gerichtsbarkeit in Strafsachen betraute Landesgericht zuständig, in dessen Sprengel die Tat begangen worden ist. Insoweit erstreckt sich der Sprengel des Landesgerichtes auf das Bundesland, in dem sich das Landesgericht befindet. Ist die Tat in Wien oder in Niederösterreich begangen worden, so ist das Landesgericht für Strafsachen Wien zuständig. Dieser Gerichtshof ist auch zuständig, wenn die mit Strafe bedrohte Handlung in einer inländischen oder ausländischen Rundfunksendung begangen wurde.
+(2) Für die im Abs. 1 bezeichneten Verfahren ist das mit der Gerichtsbarkeit in Strafsachen betraute Landesgericht jenes Bundeslandes zuständig, in dem die Tat begangen worden ist. Das Landesgericht für Strafsachen Wien ist jedenfalls zuständig, wenn die mit Strafe bedrohte Handlung in einer inländischen oder ausländischen Rundfunksendung begangen wurde.
 (3) Der Gerichtshof erster Instanz übt seine Tätigkeit in den im Abs. 1 bezeichneten Verfahren, wenn sonst nach Art und Höhe der angedrohten Strafe das Bezirksgericht zuständig wäre, durch den Einzelrichter aus. Dieser ist auch an Stelle des Geschwornen- und Schöffengerichtes zur Verhandlung und Entscheidung im selbständigen Verfahren zuständig.
 (4) In jedem Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz ist § 455 Abs. 3 StPO anwendbar.
 (5) In den im Abs. 1 bezeichneten Verfahren ist der Medieninhaber (Verleger) zur Hauptverhandlung zu laden. Er hat die Rechte des Beschuldigten; insbesondere steht ihm das Recht zu, alle Verteidigungsmittel wie der Beschuldigte vorzubringen und das Urteil in der Hauptsache anzufechten. Doch werden das Verfahren und die Urteilsfällung durch sein Nichterscheinen nicht gehemmt; auch kann er gegen ein in seiner Abwesenheit gefälltes Urteil keinen Einspruch erheben.
@@ -511,3 +511,19 @@ Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 4. hinsichtlich der §§ 47 und 48 der Bundesminister für Inneres und der Bundesminister für Justiz;
 - 5. hinsichtlich des Artikels II der Bundeskanzler und sämtliche Bundesminister und
 - 6. hinsichtlich der Artikel III und IV der Bundeskanzler.
+
+## Art. 8 § 2
+<!-- {"label":"Art. 8 § 2","id":"NOR12160037","since":"1989-01-01"} -->
+
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 233/1988, zu § 41 Abs. 2, BGBl. Nr. 314/1981)**
+§ 2. (1) Auf Verfahren, die vor dem 1. Jänner 1989 anhängig geworden sind, sind die bisherigen Vorschriften anzuwenden. Dies gilt auch für Entscheidungen und Verfügungen, die nach der rechtskräftigen Beendigung dieser Verfahren etwa auch infolge einer Nichtigkeits- oder Wiederaufnahmsklage zu treffen sind.
+(2) Wird aber ein vom Landesgericht für Strafsachen Wien rechtskräftig beendetes Strafverfahren nach dem 31. Dezember 1988 erneuert (§§ 292, 359, 362 StPO), so richtet sich die Zuständigkeit für dieses Verfahren nach dem Art. VII.
+(3) Soweit in anderen Vorschriften als in den Art. I bis VII auf die Zuständigkeitsbereiche des Landesgerichtes für Zivilrechtssachen Wien, des Landesgerichtes für Strafsachen Wien oder des Handelsgerichtes Wien verwiesen wird, sind die bisher geltenden Bestimmungen anzuwenden.
+
+## Art. 8 § 3
+<!-- {"label":"Art. 8 § 3","id":"NOR12160038","since":"1989-01-01"} -->
+
+**Verwaltungsmaßnahmen**
+**(Anm.: aus BGBl. Nr. 233/1988, zu § 41 Abs. 2, BGBl. Nr. 314/1981)**
+§ 3. Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an (Anm.: Das ist der 12. Mai 1988) können organisatorische und personelle Maßnahmen im Zusammenhang mit den Art. I bis VII vorbereitet und Durchführungsverordnungen erlassen werden; sie dürfen aber erst mit dem im § 1 genannten Zeitpunkt (Anm.: Das ist der 1. Jänner 1989) in Wirksamkeit gesetzt werden.
