@@ -1584,7 +1584,9 @@ Prüfung von Flüssiggasanlagen
 ## § 139
 <!-- {"label":"§ 139","id":"NOR40193923","since":"2000-07-01","amended_by":"BGBl. II Nr. 313/2000"} -->
 
-Allgemeine Bestimmungen über Bauaufzüge ohne Personenbeförderung
+**20. ABSCHNITT**
+**Bauaufzüge**
+**Allgemeine Bestimmungen über Bauaufzüge ohne Personenbeförderung**
 § 139. (1) Bauaufzüge ohne Personenbeförderung sind Hebezeuge mit einer Hubhöhe von mehr als 2,00 m, die ausschließlich der Beförderung von Lasten auf Baustellen dienen, nach Beendigung der Bauarbeiten wieder abgebaut werden und bei denen die Lastaufnahmemittel während des Betriebes die Führungskonstruktionen nicht verlassen.
 (2) Bauaufzüge müssen standsicher aufgestellt und in diesem Zustand erhalten werden. Verankerungen am Bauwerk müssen entsprechend dem statischen Nachweis ausgebildet sein und müssen die auftretenden Kräfte in alle erforderlichen Richtungen übertragen können.
 (3) Es dürfen nur Lastaufnahmemittel betreten werden, die eine mindestens 1,00 m hohe Umwehrung besitzen. Weiters dürfen sie nur betreten werden, wenn
@@ -1597,7 +1599,7 @@ Allgemeine Bestimmungen über Bauaufzüge ohne Personenbeförderung
 - 1. auf die zulässige Nutzlast und
 - 2. auf das Verbot des Mitfahrens von Personen
 hinzuweisen.
-(8) Bauaufzüge ohne Personenbeförderung sind vor ihrer Inbetriebnahme sowie nach größeren Instandsetzungen oder wesentlichen Änderungen einer Abnahmeprüfung (§ 151 Abs. 3) zu unterziehen. Bauaufzüge sind ferner nach jeder neuerlichen Aufstellung, mindestens jedoch einmal jährlich einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
+(Anm.: Abs. 8 aufgehoben durch BGBl. II Nr. 313/2002)
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR12108570","since":"1995-01-01"} -->
