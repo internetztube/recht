@@ -231,7 +231,7 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (2) Der Wirkungskreis in Schiffsregistersachen umfaßt die Geschäfte des Seeschiffahrts-, Binnenschiffahrts- und Schiffbauregisters.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12035621","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 22","id":"NOR12036754","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 **Wirkungskreis in Sachen des Firmenbuchs**
 § 22. (1) Der Wirkungskreis in Sachen des Firmenbuchs umfaßt alle mit seiner Führung zusammenhängenden Geschäfte.
@@ -250,7 +250,7 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 - 4. Maßnahmen auf Grund von Anmeldungen auf Eintragung in das Firmenbuch im Zusammenhang mit
   - a) Verschmelzungen und Vermögensübertragungen nach dem neunten und zehnten Teil des AktG, nach § 96 GmbHG, nach dem Genossenschaftsverschmelzungsgesetz und nach den §§ 59, 60 VAG,
   - b) Umwandlungen nach dem elften Teil des AktG, nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften und nach § 61 VAG,
-  - c) Angelegenheiten nach dem Strukturverbesserungsgesetz.
+  - c) Angelegenheiten nach dem Artikel I (SpaltG) und Artikel V Z 1 lit. b (§ 3 Z 15 FBG) des GesRÄG 1993.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12033916","since":"1986-01-01"} -->
