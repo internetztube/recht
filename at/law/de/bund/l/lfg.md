@@ -68,11 +68,11 @@ Luftraumbeschränkungen.
 § 6. Die im § 5 bezeichneten Verordnungen über Luftraumbeschränkungen und Hinweise auf Gefahrengebiete sind in luftfahrtüblicher Weise kundzumachen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12145652","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+<!-- {"label":"§ 7","id":"NOR12159868","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
 § 7. Übungsbereiche und Erprobungsbereiche.
 (1) Übungsbereich ist ein allseits umgrenzter Luftraum, in dem die Führung von Luftfahrzeugen im Fluge durch Personen zulässig ist, die nicht Inhaber des hiefür erforderlichen Luftfahrerscheines (§ 29) sind.
-(2) Erprobungsbereich ist ein allseits umgrenzter Luftraum, in dem die Verwendung nicht zugelassener Luftfahrzeuge im Fluge zulässig ist.
+(2) Erprobungsbereich ist ein allseits umgrenzter Luftraum, in dem die Verwendung im Fluge von Luftfahrzeugen, die noch nicht allen Voraussetzungen des § 12 entsprechen, zulässig ist.
 (3) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat im Einvernehmen mit dem Bundesminister für Landesverteidigung und unter Bedachtnahme auf öffentliche Interessen die für die Zivilluftfahrt erforderlichen Übungsbereiche und Erprobungsbereiche durch Verordnung festzulegen. Der Bundesminister für öffentlich Wirtschaft und Verkehr hat im Einvernehmen mit dem Bundesminister für Landesverteidigung nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt die Voraussetzungen, unter denen die in den Abs. 1 und 2 genannten Tätigkeiten von der Austro Control GmbH zu bewilligen sind, durch Verordnung festzulegen.
 (4) Der Bundesminister für Landesverteidigung hat im Einvernehmen mit dem Bundesminister für Verkehr und Elektrizitätswirtschaft und unter Bedachtnahme auf die Interessen der Landesverteidigung und auf sonstige öffentliche Interessen die für die Militärluftfahrt erforderlichen Übungsbereiche und Erprobungsbereiche durch Verordnung festzulegen.
 
@@ -125,32 +125,23 @@ A. Luftfahrzeuge.
 - b) ein Luftfahrzeug leichter als Luft vom Zeitpunkt der Loslösung von der Erdoberfläche bis zur Beendigung des neuerlichen Festmachens auf ihr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12157671","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 12","id":"NOR12159869","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
-§ 12. Voraussetzungen für die Verwendung im Fluge.
-(1) Soweit in den §§ 7 und 20 nichts anderes bestimmt ist, darf ein Zivilluftfahrzeug im Fluge nur verwendet werden, wenn
-- a) es von der Autro Control GmbH durch Bescheid gemäß § 13 zugelassen ist, oder
-- b) die Zulassung in einem anderen Staat von der Austro Control GmbH gemäß § 18 durch Bescheid anerkannt worden ist, oder
-- c) die Zulassung in einem anderen Staat auf Grund zwischenstaatlicher Vereinbarungen als anerkannt gilt.
-(2) Militärluftfahrzeuge dürfen im Fluge nur verwendet werden, wenn und solange ihre Lufttüchtigkeit (§ 17) gegeben ist.
+Voraussetzungen für die Verwendung im Fluge
+§ 12. (1) Soweit in den §§ 7, 18 und 20 nichts anderes bestimmt ist, darf ein Zivilluftfahrzeug im Fluge nur verwendet werden, wenn von der Austro Control GmbH durch eine öffentliche Urkunde bestätigt worden ist, daß es
+- 1. die österreichische Staatszugehörigkeit (§ 15) besitzt,
+- 2. für die jeweilige Verwendung lufttüchtig (§ 17) und technisch so ausgerüstet ist, daß das durch seinen Betrieb entstehende Geräusch das nach dem jeweiligen Stand der Technik unvermeidbare Maß nicht übersteigt, und
+- 3. gemäß den §§ 163 bis 165 versichert ist.
+Durch Verordnung kann festgesetzt werden, daß die Bestätigung der für die jeweilige Verwendung notwendigen Lufttüchtigkeitserfordernisse von Luftfahrzeugen, die von Luftfahrtunternehmen (§ 101 Z 1) betrieben werden, vom Bundesminister für Wissenschaft und Verkehr zu erfolgen hat.
+(2) Für Fallschirme, Hänge- und Paragleiter entfällt die Voraussetzung gemäß Abs. 1 Z 1.
+(3) Die näheren Voraussetzungen für die Verwendung im Fluge sind vom Bundesminister für Wissenschaft und Verkehr durch Verordnung zu regeln. Dabei können Sonderbestimmungen für Ultraleichtflugzeuge, motorisierte Hänge- und Paragleiter, Fallschirme, Hänge- und Paragleiter festgesetzt werden, soweit dadurch nicht die Sicherheit der Luftfahrt beeinträchtigt wird.
+(4) Militärluftfahrzeuge dürfen im Fluge nur verwendet werden, wenn und solange ihre Lufttüchtigkeit (§ 17) gegeben ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12157672","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 13","id":"NOR12159870","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
-§ 13. Zulassung von Zivilluftfahrzeugen.
-(1) Zivilluftfahrzeuge sind von der Austro Control GmbH auf Antrag des Luftfahrzeughalters durch schriftlichen Bescheid (Zulassungsschein) zuzulassen, wenn die in § 14 bezeichneten Voraussetzungen gegeben sind. Die Zulassung ist im Rahmen des Antrages für alle Verwendungsarten auszusprechen, für die das Luftfahrzeug nach seiner Bauart und technischen Ausrüstung geeignet ist.
-(2) Halter eines Zivilluftfahrzeuges ist, wer das Zivilluftfahrzeug auf eigene Rechnung betreibt und jene Verfügungsmacht darüber besitzt, die ein solcher Betrieb voraussetzt.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12145659","since":"1958-01-01"} -->
-
-§ 14. Voraussetzungen für die Zulassung von
-Zivilluftfahrzeugen.
-(1) Ein Zivilluftfahrzeug ist gemäß § 13 zuzulassen, wenn es
-- a) die österreichische Staatszugehörigkeit (§ 15) besitzt,
-- b) lufttüchtig (§ 17) und technisch so ausgerüstet ist, daß das durch seinen Betrieb entstehende Geräusch das nach dem jeweiligen Stande der Technik unvermeidbare Maß nicht übersteigt, und
-- c) in gesetzlich vorgeschriebener Weise haftpflichtversichert ist.
-(2) Für Fallschirme entfällt die Voraussetzung gemäß Abs. 1 lit. a.
+**Halter eines Luftfahrzeuges**
+§ 13. Halter eines Zivilluftfahrzeuges ist, wer das Zivilluftfahrzeug auf eigene Rechnung betreibt und jene Verfügungsmacht darüber besitzt, die ein solcher Betrieb voraussetzt.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12157673","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
@@ -162,7 +153,7 @@ Zivilluftfahrzeugen.
 (4) Der Bundesminister für Wissenschaft und Verkehr kann auf Antrag des Halters des Luftfahrzeuges die Frist gemäß Abs. 3 um längstens zwölf Monate verlängern, wenn öffentliche Interessen nicht entgegenstehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12157701","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 16","id":"NOR12159871","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
 Luftfahrzeugregister
 § 16. (1) Die Austro Control GmbH hat ein Verzeichnis der Zivilluftfahrzeuge (Luftfahrzeugregister) zu führen. Hievon ausgenommen sind jene Zivilluftfahrzeuge, für die diese Aufgabe gemäß § 140b mit Verordnung einer anderen Behörde übertragen wurde. Für motorisierte Hänge- und Paragleiter kann durch Verordnung vorgesehen werden, daß das Luftfahrzeugregister in Form einfacher Listen zu führen ist.
@@ -175,8 +166,11 @@ Luftfahrzeugregister
 - 3. es im Falle seiner Einfuhr aus einem Drittland einer ordnungsgemäßen Zollbehandlung zugeführt wurde. Dies gilt nicht für Luftfahrzeuge, die innerhalb des Zollgebietes aus in einem Drittland erzeugten, verzollten Bestandteilen hergestellt worden sind.
 (3) Der Bundesminister für Wissenschaft und Verkehr hat die näheren Bestimmungen über die Anlegung und Führung des Luftfahrzeugregisters sowie über die Löschung von Eintragungen durch Verordnung zu treffen. Eine Löschung hat insbesondere dann zu erfolgen, wenn
 - 1. die im Abs. 2 genannten Voraussetzungen nicht mehr gegeben sind oder zum Zeitpunkt der Eintragung nicht gegeben waren oder
-- 2. innerhalb von drei Monaten nach der Eintragung keine Zulassung (§ 14) beantragt worden ist oder
-- 3. die Zulassung rechtskräftig widerrufen wurde (§19) und innerhalb von drei Monaten keine neue Zulassung beantragt wurde.
+- 2. Innerhalb von drei Monaten nach der Eintragung nicht die Ausstellung der übrigen Beurkundungen gemäß § 12 beantragt worden ist, oder
+- 3. rechtskräftig festgestellt wurde, daß das Luftfahrzeug nicht mehr verwendet werden darf (§ 19) und nicht innerhalb von drei Monaten erneut die Beurkundungen gemäß § 12 beantragt worden sind.
+(Anm.: vgl. Z 6, BGBl. I Nr. 105/1999:
+- 2. innerhalb von drei Monaten nach der Eintragung nicht alle Voraussetzungen gemäß § 12 vorliegen oder
+- 3. rechtskräftig festgestellt wurde, daß das Luftfahrzeug nicht mehr verwendet werden darf (§ 19).)
 (4) Die Einsichtnahme in das Luftfahrzeugregister steht jedermann frei.
 
 ## § 17
@@ -186,26 +180,31 @@ Luftfahrzeugregister
 Ein Luftfahrzeug ist lufttüchtig, wenn nach dem jeweiligen Stand der Technik auf Grund seiner Bauart und technischen Ausrüstung die Betriebssicherheit gewährleistet ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12157674","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 18","id":"NOR12159872","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
-§ 18. Bescheidmäßige Anerkennung ausländischer
-Zulassungen.
-Ausländische Zulassungen von Zivilluftfahrzeugen sind auf Antrag von der Austro Control GmbH durch schriftlichen Bescheid anzuerkennen (§ 12 Abs. 1 lit. b), wenn
-- a) in dem betreffenden Staate die Vorschriften über die Zulassung eines Luftfahrzeuges mindestens die gleichen Anforderungen hinsichtlich der Lufttüchtigkeit stellen wie die entsprechenden österreichischen Vorschriften,
-- b) der Zulassungswerber eine den österreichischen Vorschriften entsprechende Haftpflichtdeckung nachweist,
-- c) österreichische Luftfahrzeuge (§ 15) in dem betreffenden anderen Staat unter den gleichen Voraussetzungen zugelassen werden wie inländische Luftfahrzeuge.
+Voraussetzung für die Verwendung von ausländischen Luftfahrzeugen
+im Fluge
+§ 18. (1) Ausländisch registrierte Zivilluftfahrzeuge dürfen im Fluge nur verwendet werden, wenn
+- 1. die von einem anderen Staat erfolgte Bestätigung der zulässigen Verwendung im Fluge von der Austro Control GmbH durch Bescheid anerkannt worden ist (Abs. 2), oder
+- 2. die Zulässigkeit der Verwendung im Fluge auf Grund einer zwischenstaatlichen Vereinbarung als anerkannt gilt. Dessen unbeschadet muß der Nachweis der den §§ 163 bis 165 entsprechenden Versicherungen erbracht werden.
+(2) Ausländische Bestätigungen der zulässigen Verwendung von Zivilluftfahrzeugen im Fluge sind auf Antrag des Halters von der Austro Control GmbH durch schriftlichen Bescheid anzuerkennen, wenn
+- 1. in dem betreffenden Staat die Vorschriften über die zulässige Verwendung eines Luftfahrzeuges im Fluge mindestens die gleichen Anforderungen hinsichtlich der Lufttüchtigkeit stellen wie die entsprechenden österreichischen Vorschriften,
+- 2. der Antragsteller den §§ 163 bis 165 entsprechende Versicherungen nachweist,
+- 3. österreichische Luftfahrzeuge (§ 15) in dem betreffenden anderen Staat unter den gleichen Voraussetzungen für eine Verwendung im Fluge zugelassen werden wie inländische.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12157702","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 19","id":"NOR12159873","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
-Widerruf von Zulassungen und Anerkennungen
-§ 19. Zulassungen (§ 13) und Anerkennungen ausländischer Zulassungen (§ 18) sind von der Austro Control GmbH zu widerrufen, wenn eine der Voraussetzungen gemäß §§ 14 oder 18 nicht mehr vorliegt oder im Zeitpunkt der Zulassung nicht erfüllt war und dieser Mangel noch fortdauert. Gleichzeitig mit dem Widerruf ist die Rückgabe der ausgestellten Urkunden vorzuschreiben.
+Feststellung der mangelnden Voraussetzungen für die Verwendung im
+Fluge und Widerruf der Anerkennungen
+§ 19. (1) Werden die Voraussetzungen, die zur Ausstellung der Beurkundungen nach § 12 geführt haben, nicht mehr erfüllt, ist eine Verwendung des Luftfahrzeuges im Fluge nicht mehr zulässig. Wird der Mangel nicht innerhalb der von der Beurkundungsbehörde festgesetzten, einen Monat nicht unterschreitenden Frist behoben, hat die Austro Control GmbH oder die auf Grund einer Übertragung gemäß § 140b zuständige Behörde mit Bescheid von Amts wegen festzustellen, daß das Luftfahrzeug nicht mehr verwendet werden darf. Gleichzeitig ist die Rückgabe der ausgestellten Urkunden (§ 12) vorzuschreiben.
+(2) Anerkennungen ausländischer Bestätigungen der zulässigen Verwendung im Fluge sind von der Austro Control GmbH zu widerrufen, wenn eine der Voraussetzungen des § 18 nicht mehr vorliegt oder im Zeitpunkt der Anerkennung nicht erfüllt war und dieser Mangel noch fortdauert.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12157681","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 20","id":"NOR12159874","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
 § 20. Zwischenbewilligung für Zivilluftfahrzeuge.
-(1) Nicht zugelassene Zivilluftfahrzeuge und Zivilluftfahrzeuge, deren ausländische Zulassung nicht gemäß § 12 lit. b und c anerkannt ist, dürfen nur mit schriftlicher Bewilligung der Austro Control GmbH von einem Flugplatz auf einen anderen im Fluge überstellt und außerhalb von Erprobungsbereichen (§ 7) im Fluge technisch erprobt werden (Zwischenbewilligung).
+(1) Zivilluftfahrzeuge, die noch nicht allen Voraussetzungen nach § 12 entsprechen, und ausländische Zivilluftfahrzeuge, bei denen nicht alle Voraussetzungen für eine zulässige Verwendung im Fluge vorliegen (§ 18), dürfen nur mit schriftlicher Bewilligung der Austro Control GmbH von einem Flugplatz auf einen anderen im Fluge überstellt und außerhalb von Erprobungsbereichen (§ 7) im Fluge technisch erprobt werden (Zwischenbewilligung).
 (2) Die Austro Control GmbH hat auf Antrag des Luftfahrzeughalters die Zwischenbewilligung zu erteilen, wenn das Zivilluftfahrzeug verkehrssicher ist und der Luftfahrzeughalter eine den österreichischen Vorschriften entsprechende Haftpflichtdeckung nachgewiesen hat. Insoweit die Verkehrssicherheit es erfordert, ist die Zwischenbewilligung befristet, bedingt oder mit Auflagen zu erteilen.
 
 ## § 21
@@ -1184,10 +1183,10 @@ Insbesondere sind zu regeln:
 - 13. die zur Vermeidung von rechtswidrigen Eingriffen zu treffenden Maßnahmen.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12157724","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 132","id":"NOR12159876","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
 § 132. Besondere Verwendung von Zivilluftfahrzeugen.
-(1) Für die vorübergehende Verwendung von Zivilluftfahrzeugen zu einem Zweck, für den sie nicht zugelassen sind (§ 13 und 18), zum Beispiel für Schleppflüge oder für Flüge mit Akrobatik am Luftfahrzeug, ist die Bewilligung der Austro Control GmbH erforderlich.
+(1) Für die vorübergehende Verwendung von Zivilluftfahrzeugen für eine Verwendung, die nicht gemäß § 12 als zulässig beurkundet worden ist, zum Beispiel für Schleppflüge oder für Flüge mit Akrobatik am Luftfahrzeug, ist die Bewilligung der Austro Control GmbH erforderlich.
 (2) Die Bewilligung ist zu erteilen, wenn die Verkehrssicherheit nicht gefährdet ist. Die Bewilligung ist insoweit bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die Sicherheit des Luftverkehrs erforderlich ist.
 (3) Die Lautsprecherwerbung aus Luftfahrzeugen ist verboten.
 
@@ -1229,23 +1228,22 @@ Die Verpflichtung, wahrgenommene Unfälle und Störungen in der Zivilluftfahrt u
 - d) den Organen des öffentlichen Sicherheitsdienstes.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR12145785","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+<!-- {"label":"§ 137","id":"NOR12159877","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
-Flugunfallkommission
-§ 137. (1) Unfälle von Luftfahrzeugen, die zur Tötung oder schweren Verletzung von Personen oder zur erheblichen Beschädigung eines Luftfahrzeuges geführt haben, sind unbeschadet sonstiger behördlicher Erhebungen von einer Flugunfallkommission zu untersuchen. Zweck der Untersuchung ist es, ein Gutachten über die Unfallursachen zu erstatten und Maßnahmen zur Vermeidung derartiger Unfälle vorzuschlagen.
-(2) Die Flugunfallkommission ist,
-- a) wenn ein Zivilluftfahrzeug betroffen ist, vom Bundesminister für öffentliche Wirtschaft und Verkehr,
-- b) wenn ein Militärluftfahrzeug betroffen ist, vom Bundesminister für Landesverteidigung für jeden Unfall gesondert zu bestellen. Es dürfen nur Personen bestellt werden, deren Unbefangenheit außer Zweifel steht.
-(3) Die Flugunfallkommission setzt sich aus einem vom jeweils zuständigen Bundesminister zu bestellenden Bediensteten seines Ressorts als Leiter und einer nach Art und Ausmaß des Unfalles notwendigen Anzahl von Mitgliedern zusammen, die aus einer vom jeweils zuständigen Bundesministerium zu führenden Liste von Sachverständigen zu bestimmen sind.
-(4) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann in die gemäß Abs. 2 lit. b zu bildende Kommission einen Ressortvertreter entsenden, wenn bei einem Unfall eines Militärluftfahrzeuges die Interessen der Sicherheit der Luftfahrt berührt werden. Der Bundesminister für Landesverteidigung kann in die gemäß Abs. 2 lit. a zu bildende Kommission einen Ressortvertreter entsenden, wenn bei einem Unfall eines Zivilluftfahrzeuges militärische Interessen berührt werden.
-(5) Soweit zur Erreichung des Zweckes einer Flugunfalluntersuchung behördliche Ermittlungen wie insbesondere Obduktionen oder Sicherstellungen erforderlich erscheinen, sind diese vom Leiter der Flugunfallkommission unter Bedachtnahme darauf anzuordnen, daß hiedurch Beweisaufnahmen im Zuge von Gerichtsverfahren nicht behindert werden.
-(6) Der jeweils zuständige Bundesminister hat die näheren Vorschriften über die Führung der Untersuchungen unter Bedachtnahme auf den Zweck der Untersuchung durch Verordnung festzulegen.
+Flugunfalluntersuchungen
+§ 137. (1) Die Untersuchung von Unfällen und schweren Störungen ziviler Luftfahrzeuge ist gemäß dem Flugunfall-Untersuchungs-Gesetz, BGBl. I Nr. 105/1999, durchzuführen.
+(2) Unfälle und schwere Störungen von in- und ausländischen Militärluftfahrzeugen, die zur Tötung oder schweren Verletzung von Personen oder zur erheblichen Beschädigung des Luftfahrzeuges geführt haben, sind unbeschadet sonstiger behördlicher Erhebungen von einer militärischen Flugunfallkommission zu untersuchen. Zweck der Untersuchung ist es, ein Gutachten über die Unfallursachen zu erstatten und Maßnahmen zur Vermeidung derartiger Unfälle vorzuschlagen.
+(3) Die Flugunfallkommission gemäß Abs. 2 ist vom Bundesminister für Landesverteidigung für jeden Unfall gesondert zu bestellen. Es dürfen nur Personen bestellt werden, deren Unbefangenheit außer Zweifel steht.
+(4) Die Flugunfallkommission gemäß Abs. 2 setzt sich aus einem vom Bundesminister für Landesverteidigung zu bestellenden Bediensteten seines Ressorts als Leiter und einer nach Art und Ausmaß des Unfalles notwendigen Anzahl von Mitgliedern zusammen, die aus einer vom Bundesministerium für Landesverteidigung zu führenden Liste von Sachverständigen zu bestimmen sind.
+(5) Der Bundesminister für Wissenschaft und Verkehr kann in die gemäß Abs. 2 zu bildende militärische Flugunfallkommission einen Ressortvertreter entsenden, wenn bei einem Unfall eines Militärluftfahrzeuges die Interessen der Sicherheit der Luftfahrt berührt werden. Der Bundesminister für Landesverteidigung kann für die gemäß Abs. 1 durchzuführende Untersuchung einen Ressortvertreter entsenden, wenn bei einem Unfall eines Zivilluftfahrzeuges militärische Interessen berührt werden.
+(6) Soweit zur Erreichung des Zweckes einer militärischen Flugunfalluntersuchung behördliche Ermittlungen wie insbesondere Obduktionen oder Sicherstellungen erforderlich erscheinen, sind diese vom Leiter der militärischen Flugunfallkommission unter Bedachtnahme darauf anzuordnen, daß hiedurch Beweisaufnahmen im Zuge von Gerichtsverfahren nicht behindert werden.
+(7) Der Bundesminister für Landesverteidigung hat die näheren Vorschriften über die Führung der Untersuchungen unter Bedachtnahme auf den Zweck der Untersuchung durch Verordnung festzulegen.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR12145786","since":"1958-01-01"} -->
+<!-- {"label":"§ 138","id":"NOR12159878","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
-§ 138. Zulassung ausländischer Beobachter.
-Der Heimatstaat eines ausländischen Zivilluftfahrzeuges, das im Bundesgebiet verunglückt, ist berechtigt, einen Beobachter zu der Unfallsuntersuchung zu entsenden, wenn er bei Unfällen österreichischer Zivilluftfahrzeuge auf seinem Staatsgebiet einen österreichischen Beobachter zur Unfallsuntersuchung zuläßt. Anderslautende zwischenstaatliche Vereinbarungen bleiben unberührt.
+**Zulassung ausländischer militärischer Fachorgane**
+§ 138. Für den Fall, daß sich im Bundesgebiet beim Betrieb eines ausländischen Militärluftfahrzeuges ein Unfall oder eine schwere Störung ereignet, kann der Bundesminister für Landesverteidigung militärische Fachorgane des betroffenen Staates zur Teilnahme an der Untersuchung der Flugunfallkommission zum Zwecke der Anhörung bestellen.
 
 ## § 139
 <!-- {"label":"§ 139","id":"NOR12145787","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
@@ -1256,12 +1254,13 @@ Austro Control GmbH
 § 139. Die Austro Control GmbH hat ihren Sitz in Wien. Sie ist dem Bundesminister für öffentliche Wirtschaft und Verkehr weisungsgebunden. Ihr örtlicher Wirkungsbereich umfaßt das ganze Bundesgebiet.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR12157725","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 140","id":"NOR12159879","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
 § 140. Oberbehörde und Instanzenzug.
 (1) Der Bundesminister für öffentliche Wirtschaft und Verkehr ist in den Angelegenheiten der Zivilluftfahrt im Verhältnis zum Landeshauptmann und zur Austro Control GmbH die sachlich in Betracht kommende Oberbehörde und im Instanzenzug unmittelbar übergeordnet.
 (2) Gegen eine Entscheidung des Landeshauptmannes ist in den Fällen der §§ 9, 126, 128, 129 und 133 eine Berufung nicht zulässig.
 (3) Wenn es im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann der Bundesminister für öffentliche Wirtschaft und Verkehr die Austro Control GmbH zur Wahrnehmung von Aufgaben und Befugnissen einschließlich der Entscheidungsbefugnisse hinsichtlich der in den §§ 102 und 108 geregelten Angelegenheiten durch Verordnung ermächtigen.
+(4) Im Interesse der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit kann der Bundesminister für Wissenschaft und Verkehr durch Verordnung festlegen, daß das Ermittlungsverfahren für von ihm zu erteilende Bewilligungen von der Austro Control GmbH durchzuführen ist.
 
 ## § 140a
 <!-- {"label":"§ 140a","id":"NOR12145789","since":"1969-12-31","amended_by":"BGBl. Nr. 20/1970"} -->
@@ -1270,14 +1269,15 @@ Eigener Wirkungsbereich der Gemeinde
 § 140a. Das den Gemeinden gemäß den §§ 70 Abs. 2 und 3, 82 Abs. 2, 105 Abs. 1 und 117 Abs. 2 zustehende Recht auf Stellungnahme wird von den Gemeinden im eigenen Wirkungsbereich wahrgenommen.
 
 ## § 140b
-<!-- {"label":"§ 140b","id":"NOR12157726","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 140b","id":"NOR12159880","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
 **Übertragung von Zuständigkeiten**
 § 140b. (1) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann im Interesse der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit und, sofern die Sicherheit der Luftfahrt nicht beeinträchtigt wird, durch Verordnung die Wahrnehmung von Aufgaben einschließlich der Entscheidungsbefugnis von im Luftfahrtgesetz oder in den auf Grund dieses Gesetzes erlassenen Verordnungen geregelten Angelegenheiten, insbesondere die
-- 1. Ausstellung bestimmter Kategorien von Zivilluftfahrerscheinen,
-- 2. Stückprüfung, periodische Nachprüfung von Luftfahrzeugen, Feststellung der Lufttüchtigkeit und Zulassung für Hänge-, Paragleiter, Fallschirme und Ultraleichtflugzeuge,
+- 1. Ausstellung und Widerruf bestimmter Kategorien von Zivilluftfahrerscheinen,
+- 2. Stückprüfung, periodische Nachprüfung von Luftfahrzeugen; Feststellung der Lufttüchtigkeit und der unzulässigen Verwendung im Fluge für motorisierte Hänge- und Paragleiter, Hänge-, Paragleiter, Fallschirme und Ultraleichtflugzeuge,
 - 3. Führung des Luftfahrzeugregisters für bestimmte Arten von Zivilluftfahrzeugen,
-- 4. Ausübung der Aufsicht (§ 141 Luftfahrtgesetz) für bestimmte Unternehmen
+- 4. Ausübung der Aufsicht (§ 141 Luftfahrtgesetz) für bestimmte Unternehmen,
+- 5. Erteilung von Bewilligungen für bestimmte Kategorien von Zivilluftfahrerschulen
 an Personen mit entsprechender Ausbildung, nach Art und Umfang ihrer Tätigkeit geeignete Gesellschaften, Unternehmen oder Organisationen, welche über entsprechend qualifiziertes Personal sowie die notwendigen technischen Einrichtungen verfügen, übertragen.
 (2) In Verwaltungsverfahren sind das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG) mit Ausnahme dessen §§ 77 und 78 sowie das Gebührengesetz 1957 anzuwenden. Der Bundesminister für öffentliche Wirtschaft und Verkehr ist sachlich in Betracht kommende Oberbehörde und im Instanzenzug unmittelbar übergeordnet. Er hat auch die Aufsicht und das Weisungsrecht auszuüben. Er kann durch Verordnung festlegen, daß die Aufsicht von der Austro Control GmbH auszuüben ist.
 (3) Die gemäß Abs. 1 Beauftragten werden ermächtigt, für die Erbringung ihrer Leistungen kostendeckende Gebühren vorzuschreiben. Diese Gebühren unterliegen der Bewilligung durch den Bundesminister für öffentliche Wirtschaft und Verkehr.
@@ -1298,11 +1298,11 @@ Die Bestimmungen der Abs. 2 bis 4 sind sinngemäß anzuwenden.
 § 140c. Der Bundesminister für Wissenschaft und Verkehr kann im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung für seinen Vollzugsbereich kostenpflichtige Tatbestände und die Höhe der Gebühren festlegen. Bei der Ermittlung der Höhe der Gebühren ist unter Anwendung des Äquivalenzprinzips das Kostendeckungsprinzip zu beachten.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR12159153","since":"1998-08-21","amended_by":"BGBl. I Nr. 147/1998"} -->
+<!-- {"label":"§ 141","id":"NOR12159881","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
 § 141. Aufsicht.
 (1) Zivilluftfahrerschulen, Zivilflugplätze, Luftfahrzeug-Vermietungsunternehmen und Luftverkehrsunternehmen unterliegen der Aufsicht der Behörde, die zur Bewilligung des Betriebes zuständig ist (Aufsichtsbehörde).
-(1a) Ein Flughafen, der im Rahmen einer Mitbenützungsbewilligung gemäß § 62 Abs. 1 lit. a für Zwecke der Zivilluftfahrt betrieben wird, unterliegt der Aufsicht des Bundesministers für Wissenschaft und Verkehr. Die Aufsicht kann daneben auch vom Bundesminister für Landesverteidigung ausgeübt werden, soweit dies für die Wahrung militärischer Interessen erforderlich ist.
+(1a) Ein Flughafen, der im Rahmen einer Mitbenützungsbewilligung gemäß § 62 Abs. 1 lit. a für Zwecke der Zivilluftfahrt betrieben wird, unterliegt der Aufsicht des Bundesministers für Wissenschaft und Verkehr. Die Aufsicht kann daneben auch vom Bundesminister für Landesverteidigung ausgeübt werden, soweit dies für die Wahrung militärischer Interessen erforderlich ist. Die Abs. 2 bis 6 sind sinngemäß anzuwenden.
 (2) Unternehmer von Zivilluftfahrerschulen, Halter von Zivilflugplätzen, Luftfahrzeug-Vermietungsunternehmer und Luftverkehrsunternehmer haben der Aufsichtsbehörde jede im Interesse der Verkehrssicherheit oder der Luftverkehrsstatistik erforderliche Auskunft über ihren Betrieb zu erteilen. Bei juristischen Personen trifft diese Verpflichtung die verantwortlichen Organe.
 (3) Die Aufsichtsbehörde hat den in Abs. 2 erster Satz bezeichneten Personen die Durchführung jener Maßnahmen aufzuerlegen, die zur Wahrung der Sicherheit der Luftfahrt erforderlich sind.
 (4) Haupt- oder Generalversammlungen und Aufsichtsratssitzungen von Kapitalgesellschaften, die Zivilluftfahrerschulen, Zivilflugplätze, Luftfahrzeug-Vermietungsunternehmen oder Luftverkehrsunternehmen betreiben, sind der Aufsichtsbehörde rechtzeitig und unter Anschluß der für die Beurteilung der vorgesehenen Beschlüsse erforderlichen Unterlagen anzuzeigen.
@@ -1385,7 +1385,7 @@ Solidarhaftung
 § 148. Hat ein Luftfahrzeug oder Flugmodell mehrere Halter, so haften diese zur ungeteilten Hand. Das gleiche gilt für mehrere an einem Unfall Beteiligte. Es haftet jedoch jeder Beteiligte nach den für seine Ersatzpflicht geltenden Vorschriften und, soweit seine Ersatzpflicht begrenzt ist, nur bis zu den für ihn maßgeblichen Haftungshöchstbeträgen.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR12157732","since":"1998-01-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 149","id":"NOR12159882","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
 Haftungshöchstbeträge
 § 149. (1) Der Ersatzpflichtige haftet für jeden Unfall bis zu folgenden Beträgen:
@@ -1395,7 +1395,7 @@ Höchstgewicht ........................ 12 Millionen Schilling
 Höchstgewicht und bei Luftfahrzeugen,
 soweit sie nicht durch einen
 Verbrennungsmotor angetrieben werden,
-bis zu 750 kg Höchstgewicht .......... 20 Millionen Schilling
+bis zu 750 kg Höchstgewicht .......... 17 Millionen Schilling
 3. bei Luftfahrzeugen, welche nicht unter
 Z 2 fallen, bis 1 200 kg Höchstgewicht 40 Millionen Schilling
 4. bei Luftfahrzeugen mit mehr als
@@ -1548,7 +1548,7 @@ Versicherungsnachweis
 (2) Der Versicherungsnachweis über die aufrechte Versicherung gemäß den §§ 163 bis 165 ist in den Luftfahrzeugen mitzuführen und jederzeit auf Verlangen den Organen der Aufsichtsbehörde, den Organen der Austro Control GmbH und sonstigen, mit der Überwachung der Einhaltung der in der Luftfahrt geltenden Rechts- und Sicherheitsvorschriften (§ 119 lit. e) betrauten Personen (§ 120) vorzulegen.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR12157752","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 169","id":"NOR12159883","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
 
 XI. Teil
 Strafbestimmungen und einstweilige Zwangs- und Sicherheitsmaßnahmen
@@ -1557,8 +1557,9 @@ Strafbestimmungen
 - 1. diesem Bundesgesetz,
 - 2. den auf Grund dieses Bundesgesetzes erlassenen Verordnungen,
 - 3. der Verordnung (EWG) Nr. 2407/92 des Rates vom 23. Juli 1992 über die Erteilung von Betriebsgenehmigungen an Luftfahrtunternehmen, CELEX Nr. 392R2407, oder
+- 3a. den auf Grund der in Z 1 bis 3 genannten Normen erlassenen Bescheide und den darin enthaltenen Auflagen, oder
 - 4. den Anordnungen der Flugsicherungsorgane
-zuwiderhandelt oder zuwiderzuhandeln versucht, begeht, wenn nicht ein gerichtlich strafbarer Tatbestand vorliegt, eine Verwaltungsübertretung und ist vom Landeshauptmann mit einer Geldstrafe bis zu 300 000 S zu bestrafen. Liegen erschwerende Umstände vor, so kann neben einer Geldstrafe auch eine Freiheitsstrafe bis zu sechs Wochen verhängt werden. In Fällen der gewerbsmäßigen Beförderung von Personen ohne die nach § 102 erforderlichen Bewilligungen ist eine Geldstrafe von mindestens 50 000 S zu verhängen.
+zuwiderhandelt oder zuwiderzuhandeln versucht, begeht, wenn nicht ein gerichtlich strafbarer Tatbestand vorliegt, eine Verwaltungsübertretung und ist vom Landeshauptmann mit einer Geldstrafe bis zu 300 000 S zu bestrafen. Liegen erschwerende Umstände vor, so kann neben einer Geldstrafe auch eine Freiheitsstrafe bis zu sechs Wochen verhängt werden. In Fällen der gewerbsmäßigen Beförderung von Personen ohne die nach § 102 erforderlichen Bewilligungen ist eine Geldstrafe von mindestens 50 000 S zu verhängen. Die Organe des öffentlichen Sicherheitsdienstes haben den Landeshauptmann durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu unterstützen.
 (2) Auf Zuwiderhandlungen, die von Angehörigen des Bundesheeres in Ausübung des Dienstes begangen werden, findet Abs. 1 keine Anwendung.
 (3) Verwaltungsübertretungen nach Abs. 1 sind auch strafbar, wenn sie bei der Verwendung eines Luftfahrzeuges österreichischer Staatszugehörigkeit (§ 15) im Ausland begangen werden und nicht bereits eine Strafverfolgung durch eine ausländische Behörde eingeleitet wurde.
 
