@@ -2180,6 +2180,12 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 **Schlußbestimmung zu Art. 11 des Gesetzes über die Ausbildung von Frauen im Bundesheer, BGBl. I Nr. 30/1998**
 § 188. § 22a und § 26c, jeweils samt Überschrift, sowie § 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
+## § 189
+<!-- {"label":"§ 189","id":"NOR12116099","since":"1998-08-15","amended_by":"BGBl. I Nr. 174/1999"} -->
+
+**Schlußbestimmung zu Art. XXI des Bundesgesetzes BGBl. I Nr. 123/1998**
+§ 189. § 2 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 tritt mit 1. Juli 1998 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
