@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12116100","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 1","id":"NOR12116993","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -82,7 +82,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (2) Die Versicherung der Lehrer des Bundeslandes Wien und der Bezieher einer im Zusammenhang mit einem solchen Dienstverhältnis gewährten Pensionsleistung der in § 1 Abs. 1 Z. 7 bezeichneten Art wird durch die Bestimmung des Abs. 1 Z. 2 nicht berührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12095343","since":"1990-07-01","amended_by":"BGBl. Nr. 297/1990"} -->
+<!-- {"label":"§ 3","id":"NOR12116994","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **Ausnahmen von der Unfallversicherung**
 § 3. Von der Unfallversicherung sind ausgenommen:
@@ -97,7 +97,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 4. Die Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien, auf die die in § 1 Abs. 1 Z. 2 lit. a und b genannten Voraussetzungen zutreffen und bei denen nicht ein Ausnahmegrund nach § 2 Abs. 1 Z. 2 bzw. § 3 Z. 2 gegeben ist, sind auf Antrag des Dienstgebers durch Verordnung des Bundesministers für soziale Verwaltung in die Kranken- bzw. Unfallversicherung nach diesem Bundesgesetz einzubeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Im Falle der Einbeziehung der Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien in die Krankenversicherung sind auch diejenigen Personen versichert, die auf Grund eines früheren Dienstverhältnisses von dieser gesetzlichen beruflichen Vertretung (der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Wiener Börsekammer bzw. der Kammer der Börse für landwirtschaftliche Produkte in Wien) Ruhe(Versorgungs)bezüge erhalten, sofern sie ihren Wohnsitz im Inland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12095345","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 5","id":"NOR12116995","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **Beginn der Versicherung**
 § 5. (1) Die Versicherung beginnt, unabhängig von der Erstattung der Anmeldung,
@@ -110,7 +110,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12095346","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 6","id":"NOR12117793","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
@@ -122,7 +122,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (3) Bei den in § 1 Abs. 1 Z. 8 bis 11 genannten Versicherten bleibt die Versicherung auch nach Beendigung der die Versicherung begründenden Tätigkeit für die Zeit weiterbestehen, für die auf Grund dieser Tätigkeit eine Entschädigung weiter gewährt wird. Bei den in § 1 Abs. 1 Z 8 und 9 genannten Versicherten bleibt die Versicherung auch nach der Beendigung der die Versicherung begründenden Tätigkeit bis zum Ende des betreffenden Monats dann weiterbestehen, wenn ihnen oder ihren Hinterbliebenen ab Beginn des folgenden Monats auf Grund dieser Tätigkeit Ruhe- oder Versorgungsbezüge gebühren.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12095347","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 7","id":"NOR12116997","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **Unterbrechung der Versicherung**
 § 7. (1) Die Versicherung wird für die Zeit eines Urlaubes gegen Einstellung der Bezüge (Karenzurlaub) unterbrochen.
@@ -181,7 +181,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 12a. Die zum Zweck der Ermittlung und Erfassung der zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45a des Arbeiterkammergesetzes 1992) sind von den Dienstgebern der Versicherungsanstalt innerhalb der im § 11 genannten Fristen zu melden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12095475","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 13","id":"NOR12116998","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **Dienstgeber**
 § 13. (1) Als Dienstgeber im Sinne dieses Bundesgesetzes gilt
@@ -193,7 +193,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Die dem Dienstgeber obliegenden Pflichten hat bezüglich der in § 1 Abs. 1 Z 8, 9, 10 lit. a, 11, 15 und 16 genannten Versicherten der Bund bzw. das Land, dessen Landtag, Landesregierung oder Landes(Stadt)schulrat der Versicherte angehört, bezüglich der in § 1 Abs. 1 Z. 10 lit. b genannten Versicherten die Gemeinde, deren Gemeindevertretung der Versicherte angehört bzw. in der er als Ortsvorsteher (Ortsvertreter) tätig ist, und bezüglich der in § 1 Abs. 1 Z. 13 genannten Versicherten die in Betracht kommende Dienststelle für Bewährungshilfe bzw. die in Betracht kommende private Vereinigung, der die Führung der Bewährungshilfe übertragen ist, zu erfüllen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12095476","since":"1978-05-01","amended_by":"BGBl. Nr. 685/1978"} -->
+<!-- {"label":"§ 14","id":"NOR12116999","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **Meldung über die Bezieher von Pensionsleistungen**
 § 14. Die Dienstgeber (§ 13) haben die für den Beginn und das Ende der Krankenversicherung gemäß § 1 Abs. 1 Z. 7, 12 und 14 lit. b maßgebenden Umstände sowie jede für diese Versicherung bedeutsame Änderung unverzüglich der Versicherungsanstalt bekanntzugeben.
@@ -227,7 +227,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12095481","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 19","id":"NOR12117000","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -304,7 +304,7 @@ der Beitragsgrundlage.
 (2) Der Zusatzbeitrag nach § 20a ist unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12095485","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 22","id":"NOR12117797","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
 
 **Aufteilung der Beitragslast**
 § 22. (1) Von den nach den §§ 20 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,7 vH der Beitragsgrundlage und auf den Dienstgeber 2,9 vH der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
@@ -356,7 +356,7 @@ der Beitragsgrundlage.
 § 25. Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber aufgebracht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12095492","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 26","id":"NOR12117001","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **Beitragsgrundlage**
 § 26. (1) Grundlage für die Bemessung der Beiträge ist (sind)
@@ -627,7 +627,7 @@ gewährt werden.
 (5) Beim Tod des Versicherten, des sonst nach § 55 Anspruchsberechtigten oder eines Angehörigen (§ 56) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit der Versicherungsanstalt ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12095522","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 52","id":"NOR12117004","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **Leistungen**
 § 52. Als Leistungen der Krankenversicherung werden nach Maßgabe der Bestimmungen dieses Bundesgesetzes gewährt:
@@ -893,12 +893,12 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 § 68a. Zu den Kosten einer anderweitigen Inanspruchnahme der Anstaltspflege ist in der Satzung ein Pflegekostenzuschuß in einem Ausmaß festzusetzen, das der Regelung in den Verträgen gemäß § 149 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes entspricht. Kommen keine Verträge zustande, so ist das Ausmaß des Pflegekostenzuschusses unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt als Krankenversicherungsträger sowie das wirtschaftliche Bedürfnis des Versicherten festzusetzen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12095547","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
+<!-- {"label":"§ 69","id":"NOR12116106","since":"1999-01-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
 **Zahnbehandlung und Zahnersatz**
 § 69. (1) Zahnbehandlung ist nach Maßgabe der Bestimmungen der Satzung zu gewähren. Als Leistungen der Zahnbehandlung kommen chirurgische Zahnbehandlung, konservierende Zahnbehandlung und Kieferregulierungen, letztere soweit sie zur Verhütung von schweren Gesundheitsschädigungen oder zur Beseitigung von berufsstörenden Verunstaltungen notwendig sind, in Betracht.
 (2) Die Versicherungsanstalt hat den unentbehrlichen Zahnersatz zu gewähren.
-(3) Zahnbehandlung und Zahnersatz werden als Sachleistungen durch Vertragsärzte, Wahlärzte, nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Vertragsdentisten oder durch Wahldentisten oder durch Ärzte beziehungsweise Dentisten in eigenen hiefür ausgestatteten Einrichtungen der Versicherungsanstalt oder in Vertragseinrichtungen gewährt. § 63 Abs. 2 gilt hiebei entsprechend. Insoweit Zuzahlungen zu den Leistungen der Zahnbehandlung und des Zahnersatzes vorgesehen sind, müssen diese in den Zahnambulatorien und bei den freiberuflich tätigen Vertragsfachärzten und Vertragsdentisten gleich hoch sein. In der Satzung und im Vertrag nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die am 31. Dezember 1972 Gegenstand eines Vertrages waren.
+(3) Zahnbehandlung und Zahnersatz werden als Sachleistungen durch Vertragsärzte, Wahlärzte, nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Vertragsdentisten oder durch Wahldentisten oder durch Ärzte beziehungsweise Dentisten in eigenen hiefür ausgestatteten Einrichtungen der Versicherungsanstalt oder in Vertragseinrichtungen gewährt. § 63 Abs. 2 gilt hiebei entsprechend. Insoweit Zuzahlungen zu den Leistungen der Zahnbehandlung und des Zahnersatzes vorgesehen sind, müssen diese in den Zahnambulatorien und bei den freiberuflich tätigen Vertragsfachärzten und Vertragsdentisten gleich hoch sein. In gesamtvertraglichen Vereinbarungen (§§ 341, 343c Abs. 1 Z 1 ASVG) nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die Gegenstand des letztgültigen Vertrages gemäß § 341 bzw. § 343c Abs. 1 Z 1 ASVG sind oder waren.
 (4) Bei der Inanspruchnahme der chirurgischen oder konservierenden Zahnbehandlung durch einen Vertragsarzt oder Vertragsdentisten oder in einer eigenen Einrichtung (Vertragseinrichtung) der Versicherungsanstalt ist ein Zahnbehandlungsschein vorzulegen.
 (5) Bei der Inanspruchnahme der Zahnbehandlung (der Gewährung des Zahnersatzes) als Sachleistung hat der Versicherte einen Behandlungsbeitrag zu entrichten. § 63 Abs. 4 ist entsprechend anzuwenden, wobei im Falle der Inanspruchnahme skelettierter Metallprothesen einschließlich der Klammerzähne sowie von kieferorthopädischen Behandlungen die Satzung auch einen höheren Behandlungsbeitrag vorsehen kann.
 (6) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 128) oder die eigenen Einrichtungen (Vertragseinrichtungen) der Versicherungsanstalt zur Erbringung der Sachleistung der Zahnbehandlung (des Zahnersatzes) in Anspruch, so gebührt ihm der Ersatz der Kosten einer anderweitigen Zahnbehandlung (der anderweitigen Beschaffung eines unentbehrlichen Zahnersatzes) in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. § 59 ist entsprechend anzuwenden.
@@ -1007,7 +1007,7 @@ für 2001: 203 S)
 § 78. Für die Entbindung ist Pflege in einer Krankenanstalt zu gewähren; die Bestimmungen der §§ 59, 67 und 68 sind hiebei entsprechend anzuwenden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12095559","since":"1968-07-01","amended_by":"BGBl. Nr. 284/1968"} -->
+<!-- {"label":"§ 79","id":"NOR12117016","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **Wochengeld**
 § 79. (1) Das Wochengeld beträgt 70 v. H. der Bemessungsgrundlage nach Abs. 3.
@@ -1015,7 +1015,7 @@ für 2001: 203 S)
 (3) Als Bemessungsgrundlage gilt die Beitragsgrundlage (§ 19) im Monat des Eintrittes des Versicherungsfalles zuzüglich eines Sechstels dieser Beitragsgrundlage, höchstens jedoch eines Sechstels der Höchstbeitragsgrundlage.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12095561","since":"1982-01-01","amended_by":"BGBl. Nr. 592/1981"} -->
+<!-- {"label":"§ 81","id":"NOR12117006","since":"1999-01-01"} -->
 
 **Wochengeld beim Tod der Wöchnerin**
 § 81. Stirbt eine Wöchnerin bei der Entbindung oder innerhalb von drei Monaten danach, so wird das gebührende Wochengeld an denjenigen gezahlt, der für den Unterhalt des Kindes sorgt.
@@ -1111,7 +1111,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 (3) Eine Krankheit, die ihrer Art nach nicht in Anlage 1 zum Allgemeinen Sozialversicherungsgesetz im Sinne des Abs. 1 oder 2 enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn die Versicherungsanstalt auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Beschäftigung oder bei einem Auslandseinsatz (§ 91 Abs. 2) entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministeriums für soziale Verwaltung.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12095573","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
+<!-- {"label":"§ 93","id":"NOR12117810","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
 
 **Bemessungsgrundlage**
 § 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2 und 3 das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, und allfällige Teuerungszulagen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
@@ -1285,7 +1285,7 @@ Die in Z 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem
 (2) Ist zu erwarten, daß nur eine vorläufige Versehrtenrente zu gewähren ist, so kann die Versicherungsanstalt den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 101 die entsprechende Versehrtenrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12095594","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 108","id":"NOR12116110","since":"1999-01-01","amended_by":"BGBl. I Nr. 142/1998"} -->
 
 **Entschädigung aus mehreren Versicherungsfällen**
 § 108. (1) Wird ein Versehrter neuerlich durch einen Dienstunfall oder eine Berufskrankheit geschädigt und beträgt die durch diese neuerliche Schädigung allein verursachte Minderung der Erwerbsfähigkeit mindestens 10 vH, so ist die Entschädigung aus diesen mehreren Versicherungsfällen nach Maßgabe der Abs. 2 bis 4 festzustellen, sofern die Gesamtminderung der Erwerbsfähigkeit 20 vH (bei Mitberücksichtigung einer Berufskrankheit im Sinne des § 92 Abs. 3 50 vH) erreicht. Bei der Feststellung der Gesamtminderung der Erwerbsfähigkeit sind auch zu berücksichtigen:
@@ -1294,9 +1294,10 @@ Die in Z 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem
 - c) eine anerkannte Schädigung nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972,
 - d) ein Unfall bzw. eine Krankheit nach § 76 Abs. 2 bis 4 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969,
 - e) Schäden, für die nach Maßgabe des Impfschadengesetzes, BGBl. Nr. 371/1973, Entschädigung zu leisten ist,
-- f) Schädigungen, die von einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung anerkannt sind.
-(2) Spätestens vom Beginn des dritten Jahres nach dem Eintritt des neuerlichen Versicherungsfalles an ist die Rente nach dem Grad der durch alle Versicherungsfälle verursachten Minderung der Erwerbsfähigkeit festzustellen. Eine abgefundene Versehrtenrente ist bei Bildung der Gesamtrente so zu berücksichtigen, daß die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
-(3) Die Gesamtrente ist nach der höchsten für die einzelnen Versicherungsfälle in Betracht kommenden Bemessungsgrundlage zu bestimmen. Sie ist, wenn zur Entschädigung der einzelnen Versicherungsfälle verschiedene Träger der Unfallversicherung zuständig sind, von dem für den letzten Versicherungsfall zuständigen Versicherungsträger zu erbringen. Der für die Leistung der Gesamtrente zuständige Versicherungsträger hat auch alle anderen in Betracht kommenden Leistungen aus der Unfallversicherung zu gewähren.
+- f) Schädigungen, die von einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung anerkannt sind,
+- g) ein Arbeitsunfall oder eine Berufskrankheit nach den §§ 148c bis 148e des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978.
+(2) Spätestens vom Beginn des dritten Jahres nach dem Eintritt des neuerlichen Versicherungsfalles an ist die Rente nach dem Grad der durch alle Versicherungsfälle – ausgenommen Versicherungsfälle nach den §§ 108c bis 108e BSVG – verursachten Minderung der Erwerbsfähigkeit festzustellen. Eine abgefundene Versehrtenrente ist bei Bildung der Gesamtrente so zu berücksichtigen, daß die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
+(3) Die Gesamtrente ist nach der höchsten für die einzelnen Versicherungsfälle – ausgenommen Versicherungsfälle nach den §§ 108c bis 108e BSVG – in Betracht kommenden Bemessungsgrundlage zu bestimmen. Sie ist, wenn zur Entschädigung der einzelnen Versicherungsfälle verschiedene Träger der Unfallversicherung zuständig sind, von dem für den letzten Versicherungsfall zuständigen Versicherungsträger zu erbringen. Der für die Leistung der Gesamtrente zuständige Versicherungsträger hat auch alle anderen in Betracht kommenden Leistungen aus der Unfallversicherung zu gewähren.
 (4) Dem für die Erbringung der Gesamtleistung nach Abs. 3 zuständigen Versicherungsträger steht ein Anspruch auf Ersatz gegenüber dem Versicherungsträger zu, der zur Entschädigung des vorangegangenen Versicherungsfalles zuständig war. Für die Höhe des Ersatzanspruches gilt § 184 Abs. 4 und 5 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß der Berechnung die Versehrtenrente des zur Entschädigung des vorangegangenen Versicherungsfalles zuständigen Versicherungsträgers zugrunde zu legen ist, die im letzten Monat vor Bildung der Gesamtrente gebührt hat.
 (5) Solange die Gesamtrente nach Abs. 2 nicht festgestellt ist, gebührt dem Versehrten unter den Voraussetzungen des Abs. 1 eine Rente entsprechend dem Grade der durch die neuerliche Schädigung allein verursachten Minderung der Erwerbsfähigkeit; dies gilt auch, wenn nur ein Versicherungsfall (Dienstunfall oder Berufskrankheit) vorliegt und diesem eine anerkannte Schädigung nach einer der in Abs. 1 angeführten gesetzlichen Vorschriften vorangegangen ist.
 
@@ -2181,7 +2182,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 § 188. § 22a und § 26c, jeweils samt Überschrift, sowie § 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR12116130","since":"1998-08-19","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 189","id":"NOR12116099","since":"1998-08-15","amended_by":"BGBl. I Nr. 174/1999"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 142/1998 (26. Novelle)**
 § 189. (1) Es treten in Kraft:
