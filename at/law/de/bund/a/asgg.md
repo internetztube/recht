@@ -103,11 +103,13 @@ Bei einem Wohnsitz oder gewöhnlichen Aufenthalt des Versicherten
 (2) Unter diesen Voraussetzungen kann bei dem im Abs. 1 bezeichneten Gericht auch ein anderer zivilrechtlicher Anspruch zwischen einem Arbeitgeber und einem Arbeitnehmer, zwischen einem Arbeitgeber und einem Dritten oder einem Arbeitnehmer und einem Dritten eingeklagt werden, sofern für die Geltendmachung dieses Anspruchs nicht eine ausschließliche Zuständigkeit eines anderen Gerichts gegeben ist, die auch durch eine Parteienvereinbarung nicht geändert werden könnte.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12014757","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 9","id":"NOR12016424","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 4. Zuständigkeits- und Schiedsgerichtsvereinbarungen
 § 9. (1) In Arbeits- und Sozialrechtssachen kann durch Parteienvereinbarung die sachliche Zuständigkeit nicht, die örtliche Zuständigkeit nur für einen bestimmten einzelnen Rechtsstreit der im § 50 Abs. 1 Z 1 bis 3 genannten Art sowie für besondere Feststellungsverfahren nach § 54 Abs. 1 geändert werden.
+(1a) Eine Parteienvereinbarung der inländischen Gerichtsbarkeit in Sozialrechtssachen ist unwirksam, in Arbeitsrechtssachen ist sie nur für bereits entstandene Streitigkeiten wirksam.
 (2) Eine Vereinbarung der Parteien, wonach ein Rechtsstreit durch einen oder mehrere Schiedsrichter entschieden werden soll, ist in Arbeitsrechtssachen nach § 50 Abs. 2 und in Sozialrechtssachen unwirksam; in Arbeitsrechtssachen nach § 50 Abs. 1 ist eine solche Vereinbarung nur für bereits entstandene Streitigkeiten wirksam; zur Aufhebung von Schiedssprüchen ist das zuständige Landesgericht als Arbeits- und Sozialgericht (§ 36) berufen.
+(3) Die Abs. 1, 1a und 2 sind insoweit zur Gänze oder zum Teil nicht anzuwenden, als nach Völkerrecht oder besonderen gesetzlichen Anordnungen ausdrücklich anderes bestimmt ist.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12011270","since":"1987-01-01"} -->
@@ -127,7 +129,7 @@ Bei einem Wohnsitz oder gewöhnlichen Aufenthalt des Versicherten
 (4) Über die Ablehnung eines Richters oder fachkundigen Laienrichters haben die Landesgerichte, die Oberlandesgerichte und der Oberste Gerichtshof durch Senate zu entscheiden, die sich aus drei Richtern zusammensetzen.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR12015024","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 11a","id":"NOR12016425","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Weitere Befugnisse des Vorsitzenden des Gerichts erster Instanz;
 Aufgaben der Dreiersenate der Oberlandesgerichte und des Obersten
@@ -149,13 +151,15 @@ Gerichtshofs
   - j) die Berichtigung von Urteilen und Beschlüssen (§§ 419, 430 ZPO);
   - k) die Ergänzung von Beschlüssen (§ 430 ZPO), die der Vorsitzende nach den lit. a bis j oder nach den Z 1 oder 3 gefaßt hat.
 (2) Die Oberlandesgerichte haben durch Senate, die sich nur aus drei Richtern zusammensetzen (Dreiersenate der Oberlandesgerichte), zu entscheiden über
-- 1. Angelegenheiten nach dem Abs. 1 Z 2 bis 4 sowie
+- 1. Angelegenheiten nach dem Abs. 1 Z 2 bis 4,
 - 2. Rekurse, die gegen Beschlüsse erhoben werden
   - a) die nur der Vorsitzende des Gerichts erster Instanz gefaßt hat;
-  - b) über den Kostenpunkt.
+  - b) über den Kostenpunkt sowie
+- 3. eine Mitteilung an den Berufungsgegner nach § 473a ZPO, wenn darüber in nicht öffentlicher Sitzung befunden wird.
 (3) Der Oberste Gerichtshof hat durch einen Dreiersenat (§ 7 des Bundesgesetzes über den Obersten Gerichtshof) zu entscheiden über
 - 1. Angelegenheiten nach dem Abs. 1 Z 3 und 4 sowie
-- 2. Rechtsmittel gegen die nach Abs. 2 gefaßten Beschlüsse.
+- 2. Rechtsmittel gegen die nach Abs. 2 Z 1 und 2 gefaßten
+Beschlüsse.
 (4) Eine Nichtigkeit (§ 477 Abs. 1 Z 2 ZPO) liegt auch dann nicht vor, wenn an Stelle der Dreiersenate (Abs. 2 und 3) Senate nach § 11 Abs. 1 entschieden haben.
 
 ## § 11b
@@ -444,14 +448,14 @@ oder
 (3) Wird die Richtigkeit der Gerichtsbesetzung bezweifelt, so hat das Gericht, sofern nicht nach Abs. 1 eine Heilung eingetreten ist, mit Beschluß auszusprechen, in welcher Gerichtsbesetzung das Verfahren fortzuführen ist. Gleichzeitig mit der Verkündung dieses Beschlusses kann der Senat anordnen, daß sogleich in der Hauptsache verhandelt wird; der § 261 Abs. 2 zweiter und dritter Satz sowie Abs. 3 ZPO ist sinngemäß anzuwenden. Ändert sich nach dem Beschluß die Gerichtsbesetzung, so ist § 412 Abs. 2 ZPO anzuwenden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12014759","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 38","id":"NOR12016426","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-Wahrnehmung von Unzuständigkeiten
-§ 38. (1) Soweit im folgenden nichts anderes bestimmt ist, haben die Gerichte ihre sachliche und örtliche Unzuständigkeit in jeder Lage des Verfahrens von Amts wegen wahrzunehmen. Die Unzuständigkeit wird jedoch nach § 104 Abs. 3 JN - gegebenenfalls im Zusammenhalt mit § 40 Abs. 3 - geheilt.
+**Wahrnehmung von Unzuständigkeiten**
+§38. (1) Soweit im folgenden nichts anderes bestimmt ist, haben die Gerichte das Fehlen der inländischen Gerichtsbarkeit sowie der sachlichen und örtlichen Zuständigkeit in jeder Lage des Verfahrens von Amts wegen wahrzunehmen. Das Fehlen der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit wird jedoch nach §104 Abs.3 JN - gegebenenfalls im Zusammenhang mit §40 Abs.3 - geheilt; dies, soweit nach Völkerrecht oder besonderen gesetzlichen Anordnungen nicht ausdrücklich anderes bestimmt ist.
 (2) Ist für eine Rechtsstreitigkeit anstelle des angerufenen Gerichts ein anderes Gericht als Arbeits- und Sozialgericht zuständig, so hat sie das angerufene Gericht, sofern seine Unzuständigkeit nicht geheilt ist, nach Anhörung des Klägers an das nicht offenbar unzuständige Gericht von Amts wegen zu überweisen.
-(3) Eine Änderung der Zuständigkeit nach § 7 Abs. 3 ist nur zu beachten, wenn der Versicherte sie unverzüglich, spätestens jedoch am Beginn der nächsten Tagsatzung zur mündlichen Streitverhandlung, geltend macht. In diesem Fall ist die Rechtsstreitigkeit an das nunmehr zuständige Gericht zu überweisen.
+(3) Eine Änderung der Zuständigkeit nach §7 Abs.3 ist nur zu beachten, wenn der Versicherte sie unverzüglich, spätestens jedoch am Beginn der nächsten Tagsatzung zur mündlichen Streitverhandlung, geltend macht. In diesem Fall ist die Rechtsstreitigkeit an das nunmehr zuständige Gericht zu überweisen.
 (4) Das Gericht, an das die Rechtsstreitigkeit überwiesen worden ist, ist an den rechtskräftigen Ausspruch über die sachliche Zuständigkeit gebunden; seine örtliche Unzuständigkeit darf es nicht mit der Begründung aussprechen, daß doch das überweisende Gericht zuständig ist.
-(5) Erklären sich in einer Sozialrechtssache (§ 65) mehrere Landesgerichte als Arbeits- und Sozialgerichte für zuständig, so hat dasjenige den Vorrang, bei dem die Rechtssache als erstem anhängig gemacht worden ist.
+(5) Erklären sich in einer Sozialrechtssache (§65) mehrere Landesgerichte als Arbeits- und Sozialgerichte für zuständig, so hat dasjenige den Vorrang, bei dem die Rechtssache als erstem anhängig gemacht worden ist.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12015037","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
@@ -520,40 +524,35 @@ Sachverständigengebühren
 (3) Der Inhalt kollektivrechtlicher Normen ist von Amts wegen zu ermitteln, wenn sich eine Partei auf sie beruft; dies gilt auch für das Rechtsmittelverfahren.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12015039","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 44","id":"NOR12016427","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Berufung und Rekurs
-§ 44. (1) Die §§ 500 Abs. 2 bis 4, 501 und 517 ZPO sind nicht anzuwenden.
-(2) Hat das Erstgericht über einen Streitgegenstand entschieden, der an Geld oder Geldeswert 15 000 S nicht übersteigt, so ist eine mündliche Verhandlung über die Berufung nur anzuberaumen, wenn das Gericht dies im einzelnen Fall für erforderlich hält.
+§ 44. (1) Die §§ 500 Abs. 2 bis 4, 501, 508 und 517 ZPO sind nicht anzuwenden.
+(2) Hat das Erstgericht über einen Streitgegenstand entschieden, der an Geld oder Geldeswert 26 000 S nicht übersteigt, so ist eine mündliche Verhandlung über die Berufung nur anzuberaumen, wenn das Gericht dies im einzelnen Fall für erforderlich hält.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12015040","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 45","id":"NOR12016428","since":"1998-01-01"} -->
 
-§ 45. (1) Das Berufungsgericht hat in seinem Urteil auszusprechen, ob die Revision nach § 46 Abs. 1 zulässig ist; der Ausspruch ist kurz zu begründen; die Unrichtigkeit des Ausspruchs kann nur in einer außerordentlichen Revision (§ 505 Abs. 3 ZPO) beziehungsweise in der Beantwortung einer ordentlichen Revision (§ 507 Abs. 2 ZPO) geltend gemacht werden.
+§ 45. (1) Das Berufungsgericht hat in seinem Urteil auszusprechen, ob die Revision nach § 46 Abs. 1 zulässig ist; der Ausspruch ist kurz zu begründen; die Unrichtigkeit des Ausspruchs kann nur in einer außerordentlichen Revision beziehungsweise in der Beantwortung einer ordentlichen Revision geltend gemacht werden.
 (2) Das Rekursgericht hat den Abs. 1 sinngemäß anzuwenden; es darf die Zulässigkeit des Rekurses nach § 527 Abs. 2 erster Satz ZPO nur aussprechen, wenn der Rekurs nicht schon nach § 528 Abs. 2 Z 3 bis 6 ZPO unzulässig ist und es die Voraussetzungen des § 46 Abs. 1 für gegeben erachtet.
 (3) In Verfahren nach § 46 Abs. 3 hat ein Ausspruch nach Abs. 1 oder 2 zu unterbleiben; ein Ausspruch über die Zulässigkeit des Rekurses nach § 519 Abs. 1 Z 2 ZPO oder nach § 527 Abs. 2 erster Satz ZPO ist auch bei Fehlen der Voraussetzungen des § 46 Abs. 1 zulässig.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12015041","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 46","id":"NOR12016429","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Revision und Rekurs an den Obersten Gerichtshof
 § 46. (1) Anstelle des § 502 ZPO gilt, daß die Revision nur zulässig ist, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Berufungsgericht von der Rechtsprechung des Obersten Gerichtshof abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 (2) Der Abs. 1 tritt, soweit in gesetzlichen Bestimmungen auf den § 502 ZPO hingewiesen wird, an dessen Stelle.
 (3) Die Revision ist auch bei Fehlen der Voraussetzungen des Abs. 1 in Verfahren zulässig
-- 1. über die Beendigung des Arbeitsverhältnisses, wenn der Streitgegenstand, über den das Berufungsgericht entschieden hat, insgesamt 50 000 S übersteigt oder wenn der Fortbestand des Arbeitsverhältnisses strittig ist;
+- 1. über die Beendigung des Arbeitsverhältnisses, wenn der Streitgegenstand, über den das Berufungsgericht entschieden hat, insgesamt 52 000 S übersteigt oder wenn der Fortbestand des Arbeitsverhältnisses strittig ist;
 - 2. nach § 50 Abs. 2 sowie in besonderen Feststellungsverfahren nach § 54 Abs. 1;
 - 3. über wiederkehrende Leistungen in Sozialrechtssachen und über vertragliche Ruhegenüsse.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12015042","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 47","id":"NOR12016430","since":"1998-01-01"} -->
 
-§ 47. (1) Die Rekursbeschränkungen des § 528 Abs. 1 und 2 Z 1 und 2 ZPO sind nicht anzuwenden; an deren Stelle gelten die Voraussetzungen des § 46 Abs. 1 sinngemäß.
+§ 47. (1) Die Rekursbeschränkungen des § 528 Abs. 1, Abs. 2 Z 1, 1a und 2 und Abs. 2a ZPO sind nicht anzuwenden; an deren Stelle gelten die Voraussetzungen des § 46 Abs. 1 sinngemäß. Die Beschränkungen der Zulässigkeit eines außerordentlichen Revisionsrekurses nach § 528 Abs. 3 ZPO gelten nicht.
 (2) In Verfahren nach § 46 Abs. 3 ist ein Rekurs an den Obersten Gerichtshof auch bei Fehlen der Voraussetzungen des § 46 Abs. 1 zulässig.
-
-## § 48
-<!-- {"label":"§ 48","id":"NOR12011308","since":"1987-01-01"} -->
-
-§ 48. Bestätigt der Oberste Gerichtshof das Urteil (den Beschluß) des Berufungs-(Rekurs)gerichts und erachtet er dessen Begründung für zutreffend, so reicht es aus, wenn er auf deren Richtigkeit hinweist; im übrigen bleibt der § 510 Abs. 3 ZPO unberührt.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12011309","since":"1987-01-01"} -->
@@ -564,10 +563,10 @@ Revision und Rekurs an den Obersten Gerichtshof
 § 49. Für Arbeitsrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR12015043","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 49a","id":"NOR12016431","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Zinsen
-§ 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen zwei von Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Diskontsatz der Oesterreichischen Nationalbank (§ 48 Abs. 2 Nationalbankgesetz 1984, BGBl. Nr. 50, in der jeweils geltenden Fassung). Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
+§ 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen sechs von Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Diskontsatz der Oesterreichischen Nationalbank (§ 48 Abs. 2 Nationalbankgesetz 1984, BGBl. Nr. 50, in der jeweils geltenden Fassung). Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12015968","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
@@ -809,10 +808,10 @@ Einteilung der Parteien
 (2) Im Fall einer Unterbrechung nach Abs. 1 hat das Gericht auf Antrag des Klägers dem Beklagten eine vorläufige Leistung bis zur rechtskräftigen Beendigung des gerichtlichen Verfahrens durch Beschluß aufzuerlegen, soweit der Kläger seinen Anspruch dem Grunde und der Höhe nach glaubhaft macht. Dem Rekurs gegen den dem Antrag des Klägers zur Gänze oder teilweise stattgebenden Beschluß kann aufschiebende Wirkung nicht zuerkannt werden. Im übrigen sind die für einstweilige Verfügungen geltenden Bestimmungen sinngemäß anzuwenden, ausgenommen jene über die Gefährdungsbescheinigung und die Sicherheitsleistung. Wird in der Folge die Klage rechtskräftig abgewiesen oder die dem Kläger zustehende Leistung rechtskräftig in einer geringeren Höhe festgesetzt, so gilt für seine Rückzahlungspflicht der § 91 Abs. 2 bis 5 sinngemäß.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12015052","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 75","id":"NOR12016432","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Weitere Verfahrensbesonderheiten
-§ 75. (1) Die Bestimmungen über das Ruhen des Verfahrens infolge Nichterscheinens der Parteien (§ 170 ZPO), über das Urteil in Versäumnisfällen (§§ 396 bis 403 ZPO) sowie über die gekürzte Urteilsausfertigung, den Protokollsvermerk und die Notwendigkeit der Anmeldung einer Berufung (§§ 417 a, 459 letzter Satz, 461 Abs. 2 und § 518 Abs. 1 letzter Satz ZPO) sind, ausgenommen in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 3 und 7, nicht anzuwenden.
+§ 75. (1) Die Bestimmungen über das Ruhen des Verfahrens infolge Nichterscheinens der Parteien (§ 170 ZPO), über das Urteil in Versäumnisfällen (§§ 396 bis 403 ZPO) sowie über die gekürzte Urteilsausfertigung, und die Notwendigkeit der Anmeldung einer Berufung (§§ 417 a, 459 letzter Satz, 461 Abs. 2 und § 518 Abs. 1 letzter Satz ZPO) sind, ausgenommen in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 3 und 7, nicht anzuwenden.
 (1a) Der Erlag eines Kostenvorschusses zur Deckung der mit der Aufnahme eines Beweises verbundenen Kosten ist nicht anzuordnen.
 (2) Auch im Falle einer schriftlichen Begutachtung ist der Sachverständige von Amts wegen zur Erörterung des Gutachtens (§ 357 ZPO) zur mündlichen Streitverhandlung zu laden, es sei denn, daß es offenkundig der Erörterung nicht bedarf.
 (3) Rechtsstreitigkeiten können im Umfang des Klagebegehrens durch gerichtlichen Vergleich ganz oder teilweise beigelegt werden.
@@ -992,7 +991,7 @@ Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12016653","since":"1997-07-12","amended_by":"BGBl. I Nr. 70/1997"} -->
+<!-- {"label":"§ 98","id":"NOR12016433","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 FÜNFTES HAUPTSTÜCK
 Schluß- und Übergangsbestimmungen
@@ -1002,8 +1001,8 @@ Inkrafttreten
 (3) § 4 Abs. 1 Z 3 und § 50 Abs. 1 Z 5a in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Mai 1996 in Kraft.
 (4) § 7 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 133/1995 tritt mit 1. Jänner 1995 in Kraft. Wird in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 7 das Arbeitsamt oder die regionale Geschäftsstelle des Arbeitsmarktservice als Beklagter genannt, so ist als solcher ab dem 1. Jänner 1995 das zuständige Bundesamt für Soziales und Behindertenwesen anzusehen.
 (5) § 93 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/1997 tritt am 1. Jänner 1997 in Kraft; der auf den 1. April 1997 entfallende Erhöhungsbetrag von 30 Millionen Schilling ist am 1. Juli 1997 zur Zahlung fällig.
-(5) § 5b und § 50 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 601/1996 treten mit dem 22. September 1996 in Kraft.
-(6) § 65 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 tritt mit 1. Juli 1997 in Kraft.
+(6) § 5b und § 50 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 601/1996 treten mit dem 22. September 1996 in Kraft.
+(7) § 65 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 tritt mit 1. Juli 1997 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
@@ -1115,6 +1114,26 @@ im Verhältnis zur Partei bleibt eine andere Vereinbarung über die Höhe der En
 
 **(Anm.: aus BGBl. Nr. 624/1994, zu § 93, BGBl. Nr. 104/1985)**
 § 4. Auf Grund des bisherigen § 93 Abs. 2 ASGG hat der Hauptverband der österreichischen Sozialversicherungsträger am 1. April 1994 70 Millionen Schilling an den Bundesminister für Justiz überwiesen; am 1. Oktober 1994 hat der Hauptverband der österreichischen Sozialversicherungsträger an den Bundesminister für Justiz einen weiteren Betrag von 90 Millionen Schilling zu entrichten; ein darüber hinausgehender Betrag ist für das Jahr 1994 nicht zu leisten.
+
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160098","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 9, 11a, 38, 44, 45, 46, 47, 48, 49a und 75 ASGG, BGBl. Nr. 104/1985)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 4. Der Art. XXVI Z 9 (§ 49a ASGG) ist anzuwenden, wenn die Forderung nach dem 31. Dezember 1997 entstanden ist.
+(Anm.: Z 5 bis 7 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 8. Die Art. VI Z 1 bis 9 lit. a (§§ 7a, 27a, 28, 29, 32, 42 bis 44 und 49 Abs. 1 JN), 10 bis 12 (§§ 51, 52 und 56 JN) und 14 (§ 104 JN), VII Z 1 und 2 (§§ 27 und 29 ZPO), 11 bis 18 (§§ 182, 230, 230a, 239, 240, 243, 260 und 261 ZPO), 24 und 25 (§§ 448 und 451 ZPO), 29, 31 und 32 (§§ 471, 475 und 477 ZPO), 35 (§ 501 ZPO), 44 und 45 (§§ 517 und 518 ZPO) und 49 (§ 550 ZPO), VIII Z 1 bis 3 (§§ 38, 54b und 66 EO), XIII (§ 15b VersVG), XV Z 1 (§ 2 GEG 1962), XVIII (§ 1 des Bundesgesetzes über die Bestimmung der Kosten, die einem durch die Bezirksverwaltungsbehörde vertretenen Minderjährigen in gerichtlichen Verfahren zu ersetzen sind), XXIII (§ 14 KSchG), XXVI Z 1, 3 und 4 (§§ 9, 38 und 44 ASGG – soweit sich dessen Abs. 1 nicht auf den § 508 ZPO bezieht), XXVII Z 2 (§ 32 UVG 1985) und XXVIII (§§ 19 und 22 RpflG) sind auf Verfahren anzuwenden, in denen die Klagen oder verfahrenseinleitenden Anträge bei Gericht nach dem 31. Dezember 1997 angebracht werden.
+(Anm.: Z 9 bis 11 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
+- 12. Die Art. VII Z 23 (§ 417a ZPO) und 26 (§ 461 ZPO) sowie XXVI
+Z 10 (§ 75 ASGG) sind anzuwenden, wenn die Entscheidung nach dem 31. Dezember 1997 verkündet worden ist.
+- 13. Die Art. VII Z 28, 30 und 33 (§§ 468, 473a und 492 ZPO). XVII Z 2 lit. b (§ 23 Abs. 9 und 10 RATG) sowie XXVI Z 2 (§ 11a ASGG) sind anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. Dezember 1997 liegt.
+- 14. Die Art. II Z 1 bis 3 (§§ 13, 14, 14a, 14b und 16 AußStrG), VI Z 9 lit. b und c (§ 49 Abs. 2 Z 1 und 1a JN), VII Z 34 und 36 bis 42 (§§ 500, 502, 505 bis 508a ZPO), 43 lit. b (§ 510 Abs. 3 dritter Satz ZPO) und 46 bis 48 (§§ 521a, 527 und 528 ZPO), VIII Z 5 (§ 371 EO), XII Z 1 bis 4 (§§ 125 bis 127 und 129 GBG 1955), XXI (§ 26 WEG 1975), XXII (§ 22 WGG), XXIV Z 2 (§ 37 MRG), XXVI Z 4 lit. a (§ 44 Abs. 1 ASGG – soweit sich dieser auf den § 508 ZPO bezieht), 5 bis 7 (§§ 45, 46 und 47 ASGG), XXVII Z 1 (§ 15 Abs. 3 UVG 1985) und XXIX (§ 25 HeizKG) sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1997 liegt.
+- 15. Die Art. VII Z 43 lit. a (§ 510 Abs. 3 zweiter Satz ZPO) und XXVI Z 8 (§ 48 ASGG) sind anzuwenden, wenn das Datum der Entscheidung des Obersten Gerichtshofs nach dem 31. Dezember 1997 liegt.
+(Anm.: Z 16 bis 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
 
 ## Art. 40
 <!-- {"label":"Art. 40","id":"NOR12160053","since":"1989-08-01"} -->
