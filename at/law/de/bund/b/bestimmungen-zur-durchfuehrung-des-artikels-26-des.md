@@ -23,10 +23,10 @@ language_status: "official"
 - c) für die altkatholische Kirche in Österreich der Synodalrat der altkatholischen Kirche in Wien.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12005216","since":"1955-12-30"} -->
+<!-- {"label":"§ 2","id":"NOR40256354","since":"1956-12-29","amended_by":"BGBl. Nr. 270/1956"} -->
 
 § 2. (1) Die Ansprüche gemäß § 1 sind beim Bundesministerium für Finanzen anzumelden, welches die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland in Wien zur Entgegennahme dieser Anmeldungen in seinem Namen durch Verordnung ermächtigen kann.
-(2) Über das weitere Verfahren und über die Regelung, von wem und wie die Ansprüche zu befriedigen sind, ergeht innerhalb eines Jahres nach dem Inkrafttreten dieses Bundesgesetzes ein gesondertes Bundesgesetz.
+(2) Über das weitere Verfahren und über die Regelung, von wem und wie die Ansprüche zu befriedigen sind, ergeht innerhalb zweier Jahre nach dem Inkrafttreten dieses Bundesgesetzes ein gesondertes Bundesgesetz.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12005217","since":"1955-12-30"} -->
