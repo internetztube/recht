@@ -716,14 +716,11 @@ Gemeinsame Bestimmungen
 ## Art. 2 § 33
 <!-- {"label":"Art. 2 § 33","id":"NOR12115449","since":"1998-04-01","amended_by":"BGBl. I Nr. 6/1998"} -->
 
-**Abschnitt 3**
-**Notstandshilfe**
-**Voraussetzungen des Anspruches**
+Abschnitt 3
+Notstandshilfe
+Voraussetzungen des Anspruches
 § 33. (1) Arbeitslosen, die den Anspruch auf Arbeitslosengeld oder Karenzgeld erschöpft haben, kann auf Antrag Notstandshilfe gewährt werden.
-(2) Voraussetzung für die Gewährung der Notstandshilfe ist, daß der Arbeitslose
-- a) die österreichische Staatsbürgerschaft besitzt,
-- b) arbeitsfähig und arbeitswillig ist und
-- c) sich in Notlage befindet.
+(2) Notstandshilfe ist nur zu gewähren, wenn der (die) Arbeitslose der Vermittlung zur Verfügung steht (§ 7 Abs. 2), die Voraussetzungen gemäß § 34 erfüllt und sich in Notlage befindet.
 (3) Notlage liegt vor, wenn dem Arbeitslosen die Befriedigung der notwendigen Lebensbedürfnisse unmöglich ist.
 (4) Notstandshilfe kann nur gewährt werden, wenn sich der Arbeitslose innerhalb dreier Jahre nach Erschöpfung des Anspruches auf Arbeitslosengeld oder Karenzgeld um die Notstandshilfe bewirbt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 2.
 (5) Der Anspruch auf Karenz(urlaubs)geld ist erschöpft, wenn das Höchstausmaß erreicht ist. Der Anspruch auf Karenz(urlaubs)geld gilt auch als erschöpft, wenn nach Beendigung des Bezuges von Karenz(urlaubs)geld wegen Aufnahme eines Dienstverhältnisses das Dienstverhältnis vor Erfüllung der Anwartschaft endet. Der Anspruch auf Karenz(urlaubs)geld gilt weiters als erschöpft, wenn die Voraussetzungen für den Bezug von Karenz(urlaubs)geld deshalb weggefallen sind, weil die Pflege bzw. Betreuung des Kindes rechtlich oder faktisch unmöglich ist.
