@@ -2504,7 +2504,7 @@ sind, sofern der Betrag sich auf mindestens 100 000 Euro oder Euro-Gegenwert bel
 - 1. die Voraussetzungen, die für die Anordnung maßgebend waren, weggefallen sind oder
 - 2. seit der Anordnung der Geschäftsaufsicht ein Jahr verstrichen ist.
 (3) Die Aufhebung der Geschäftsaufsicht ist nach Rechtskraft des Aufhebungsbeschlusses öffentlich bekanntzumachen. Weiters hat das Gericht zu veranlassen, daß im Firmenbuch die Aufbebung der Geschäftsaufsicht eingetragen und die Eintragung der Aufsichtsperson gelöscht wird.
-(4) Ist die Geschäftsaufsicht infolge Eröffnung des Konkursverfahrens erloschen oder wird ein Konkursverfahren auf Grund eines binnen 14 Tagen nach Erlöschen der Geschäftsaufsicht eingebrachten Antrages eröffnet, so sind die nach der Konkursordnung vom Tage des Antrages auf Eröffnung eines solchen Verfahrens zurückzurechnenden Fristen von dem Tage an zu berechnen, an dem die Geschäftsaufsicht in Wirksamkeit getreten ist.
+(4) Ist die Geschäftsaufsicht infolge Eröffnung des Konkursverfahrens erloschen oder wird ein Konkursverfahren auf Grund eines binnen 14 Tagen nach Erlöschen der Geschäftsaufsicht eingebrachten Antrages eröffnet, so sind die nach der Konkursordnung vom Tage des Antrages auf Eröffnung eines solchen Verfahrens oder vom Tage der Eröffnung eines solchen Verfahrens zurückzurechnenden Fristen von dem Tage an zu berechnen, an dem die Geschäftsaufsicht in Wirksamkeit getreten ist.
 (5) Gegen die Abweisung des Antrages auf Anordnung der Geschäftsaufsicht und gegen die Aufhebung der Geschäftsaufsicht steht sowohl dem Kreditinstitut als auch der FMA der Rekurs offen, gegen Beschlüsse, womit die Höhe der Vergütung der Aufsichtsperson und der ihr zu ersetzenden Barauslagen bestimmt wird, jedoch nur dem Kreditinstitut. Andere Entscheidungen können nicht angefochten werden. Gegen die Entscheidungen des Oberlandesgerichtes findet ein weiterer Rechtszug nicht statt.
 
 ## § 91
@@ -3068,6 +3068,10 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (31) § 1 Abs. 1 Z 20, § 2 Z 58, § 3 Abs. 6, § 5 Abs. 4, § 9 Abs. 1, § 69 und § 70 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 treten mit 2. April 2002 in Kraft und § 103 Z 21 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2002 tritt mit 2. April 2002 außer Kraft.
 (32) § 1 Abs. 1 Z 21, § 2 Z 59, § 3 Abs. 6 und 7, § 5 Abs. 5, § 69, § 70 Abs. 4, § 93 Abs. 2a Z 3 und 4 und § 93 Abs. 3d Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 (33) Die Bestimmungen der §§ 30 Abs. 2a und 5 sowie 73 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2002 treten mit 1. September 2002 in Kraft.
+(35) Das Inhaltsverzeichnis hinsichtlich der folgenden Bestimmungen, § 4 Abs. 6, die Überschrift zum X. Abschnitt, die Überschrift zu § 39, § 39 Abs. 3, die Überschrift zu § 40, § 40 Abs. 1, 8 und 9, § 41 Abs. 1 Z 2 und 3, § 44 Abs. 1 und § 99 Z 17, in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 treten mit 15. Juni 2003 in Kraft.
+(36) § 40 Abs. 2 und 2a treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 mit 1. Oktober 2003 in Kraft.
+(37) Das Inhaltsverzeichnis hinsichtlich der folgenden Bestimmungen, § 1 Abs. 1 Z 22 und 23, der Entfall von § 1 Abs. 2 Z 2, § 1 Abs. 3, § 3 Abs. 1 Z 8 und 9 und Abs. 5 Z 2, § 4 Abs. 3 Z 6 und 7, § 35 Abs. 3, § 69 Z 3 bis 5, § 69a Abs. 8, § 70 Abs. 10, § 73 Abs. 1 Z 13 und 14 und Abs. 2, § 94 Abs. 1, § 98 Abs. 3 Z 11a, § 103 Z 1 und der Entfall von § 103 Z 2 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2003 treten mit 1. Jänner 2004 in Kraft.
+(38) Die Abschnittsbezeichnung des XVI. und XVII. Abschnittes und die Bestimmungen der §§ 6 Abs. 2, 7a, 70 Abs. 2b, § 73 Abs. 1 Z 1, §§ 81, 81a bis 81m und § 83 Abs. 4 bis Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2003 treten mit 5. Mai 2004 in Kraft; § 7 Abs. 1 Z 4 und 5 und die Abschnittsbezeichnung vor § 82 treten mit 5. Mai 2004 außer Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3097,6 +3101,15 @@ Durch Art. 2 dieses Bundesgesetzes werden die Richtlinien 2002/13/EG (ABl. Nr. L
 **Übergangsbestimmung und Vollziehungsklausel**
 **(Anm.: aus BGBl. I Nr. 49/1999, zu den §§ 44, 59, 59a, 60 und 65, BGBl. Nr. 532/1993)**
 § 1. Die Bestimmungen dieses Bundesgesetzes können erstmalig auf Geschäftsjahre angewendet werden, die nach dem 31. Dezember 1997 beginnen.
+
+## Art. 6 § 2
+<!-- {"label":"Art. 6 § 2","id":"NOR40041855","since":"2003-06-14"} -->
+
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 36/2003, zu den §§ 6, 7, 7a, 70 73, 81, 81a 81m, 82, 83, 90 und 107, BGBl. Nr. 532/1993)**
+§ 2. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
+- 1. Richtlinie 2001/17/EG über die Sanierung und Liquidation von Versicherungsunternehmen, ABl. Nr. L 110/28 vom 20. April 2001;
+- 2. Richtlinie 2001/24/EG über die Sanierung und Liquidation von Kreditinstituten, ABl. Nr. L 125/15 vom 5. Mai 2001.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12055654","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
