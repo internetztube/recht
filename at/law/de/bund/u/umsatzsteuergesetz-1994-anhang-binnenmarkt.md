@@ -124,12 +124,12 @@ Art. 4. (1) Bei dem innergemeinschaftlichen Erwerb sind Verbrauchsteuern, die vo
 (2) Der Umsatz wird bei Verbringen eines Gegenstandes im Sinne des Art. 1 Abs. 3 Z 1 und Art. 3 Abs. 1 Z 1 gemäß § 4 Abs. 8 lit. a bemessen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12057909","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"Art. 6","id":"NOR40025073","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 **Steuerbefreiungen**
 Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7).
 (2) Steuerfrei ist der innergemeinschaftliche Erwerb
-- 1. der in § 6 Abs. 1 Z 8 lit. f bis j sowie in Z 21 bezeichneten Gegenstände,
+- 1. der in § 6 Abs. 1 Z 8 lit. f bis j, in Abs. 1 Z 20 und der in Abs. 1 Z 21 angeführten Gegenstände;
 - 2. der in § 6 Abs. 1 Z 4 und Z 8 lit. b und d, in § 9 Abs. 1 Z 1, 2 und 3 sowie der in § 9 Abs. 2 Z 1, 2 und 3 bezeichneten Gegenstände unter den in diesen Vorschriften bezeichneten Voraussetzungen,
 - 3. der Gegenstände, deren Einfuhr (§ 1 Abs. 1 Z 3) nach den für die Einfuhrumsatzsteuer geltenden Vorschriften steuerfrei wäre,
 - 4. der Gegenstände, die zur Ausführung von steuerfreien Umsätzen verwendet werden, für die der Ausschluß vom Vorsteuerabzug nach § 12 Abs. 3 nicht eintritt.
@@ -193,7 +193,7 @@ Aus den Aufzeichnungen des Erwerbers, der eine inländische Umsatzsteuer-Identif
 (3) Gegenstände, die der Unternehmer aus einem anderen Mitgliedstaat zur Ausführung einer sonstigen Leistung im Sinne des Art. 3a Abs. 6 erhält, müssen aufgezeichnet werden.
 
 ## Art. 19
-<!-- {"label":"Art. 19","id":"NOR12054869","since":"1996-12-31","amended_by":"BGBl. Nr. 756/1996"} -->
+<!-- {"label":"Art. 19","id":"NOR40025074","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 **Steuerschuldner, Entstehung der Steuerschuld**
 Art. 19. (1) Steuerschuldner ist in den Fällen
@@ -201,7 +201,7 @@ Art. 19. (1) Steuerschuldner ist in den Fällen
 - 2. des Art. 7 Abs. 4 der Abnehmer;
 - 3. Bei den in Art. 3a genannten Leistungen – unabhängig davon, ob bei diesen Leistungen Art. 3a Abs. 1 erster Satz zur Anwendung kommt – wird die Steuer vom Empfänger der Leistung geschuldet, wenn
   - – der leistende Unternehmer im Inland weder einen Wohnsitz (Sitz) noch seinen gewöhnlichen Aufenthalt oder eine Betriebsstätte hat und
-  - – der Leistungsempfänger Unternehmer ist und im Inland Wohnsitz (Sitz), gewöhnlichen Aufenthalt oder eine Betriebsstätte hat.
+  - – der Leistungsempfänger im Inland für Zwecke der Umsatzsteuer erfasst ist.
 Der leistende Unternehmer haftet für diese Steuer.
 (2) Die Steuerschuld entsteht
 - 1. für den innergemeinschaftlichen Erwerb im Sinne des Art. 1 Abs. 1 bis 6 mit Ausstellung der Rechnung, spätestens jedoch am 15. Tag des dem Erwerb folgenden Kalendermonates;
