@@ -247,7 +247,7 @@ Verwendung nach bestandener Richteramtsprüfung.
 § 24. Nach bestandener Richteramtsprüfung hat der Präsident des Oberlandesgerichtes die Verwendung des Richteramtsanwärters so zu bestimmen, daß dieser zu möglichst selbständiger Tätigkeit herangezogen wird; eine Verwendung bei der Finanzprokuratur, beim Rechtsanwalt oder beim Notar ist nicht mehr zulässig.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12105229","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 25","id":"NOR12105333","since":"1991-07-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
 III. ABSCHNITT.
 Ernennung zum Richter.
@@ -255,7 +255,7 @@ Erste und spätere Planstelle.
 § 25. (1) Der Richter erhält seine erste und jede spätere Planstelle durch Ernennung.
 (2) Eine rückwirkende Ernennung ist, soweit nicht durch Gesetz etwas anderes bestimmt wird, rechtsunwirksam.
 (3) Der Richter wird auf Grund eines Bewerbungsgesuches nach Einholung von Besetzungsvorschlägen der Personalsenate ernannt.
-(4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder eines Beschlusses nach § 82 Abs. 1 dieses Bundesgesetzes erfolgt. Der Bundesminister für Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
+(4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder des Dienstgerichtes erfolgt. Der Bundesminister für Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12105334","since":"1991-01-01","amended_by":"BGBl. Nr. 362/1991"} -->
@@ -747,7 +747,7 @@ Dienstzulage.
 Die Hälfte der Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12104904","since":"1990-07-01","amended_by":"BGBl. Nr. 330/1990"} -->
+<!-- {"label":"§ 68a","id":"NOR12105335","since":"1991-07-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
 § 68a. (1) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1:
 Hundert-
@@ -771,6 +771,7 @@ c) Richter der Gehaltsgruppe III ab der Gehaltsstufe 13 69,4
 b) Vizepräsidenten des Obersten Gerichtshofes .......... 80,3
 8. Präsident des Obersten Gerichtshofes ................... 91,3
 (2) Den Richtern der Gehaltsgruppe III sowie dem Präsidenten und den Vizepräsidenten des Obersten Gerichtshofes gebührt zur Dienstzulage gemäß Abs. 1 ein Zuschlag von 11 vH des Gehaltes eines Richters der Gehaltsgruppe III, Gehaltsstufe 13.
+(3) Richtern, die auf eine Planstelle eines Gerichtshofs erster Instanz ernannt sind und dort verwendet werden oder zur Dienstleistung zu einer anderen Justizbehörde in den Ländern zugeteilt sind, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 10,03 vH des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I.
 
 ## § 68b
 <!-- {"label":"§ 68b","id":"NOR12104315","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
@@ -959,10 +960,10 @@ Außerdienststellung
 (2) Dem § 17 Abs. 1 BDG 1979 ist bei der Geschäftsverteilung Rechnung zu tragen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12094643","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+<!-- {"label":"§ 82","id":"NOR12105336","since":"1991-07-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
 **Unfreiwillige Versetzung auf eine andere Planstelle**
-§ 82. (1) Der Richter ist auf Grund eines Beschlusses des Dienstgerichtes auf eine andere Planstelle derselben Gehaltsgruppe zu versetzen, wenn
+§ 82. (1) Der Richter ist auf Grund eines Erkenntnisses des Dienstgerichtes auf eine andere Planstelle derselben Gehaltsgruppe zu versetzen, wenn
 - 1. vom Richter nicht verschuldete, außerhalb seiner Amtsausübung gelegene Umstände sein Ansehen und seine Tätigkeit auf seiner Planstelle dauernd so schwer beeinträchtigen, daß das Verbleiben des Richters auf seiner Planstelle der Rechtspflege zum Abbruch gereichen würde;
 - 2. der Richter ein Angehörigenverhältnis im Sinne des § 34 zu einem anderen, bei demselben Gericht ernannten Richter begründet hat oder sich von einem solchen Richter an Kindesstatt hat annehmen lassen;
 - 3. der Richter die Voraussetzungen eines der im § 17 Abs. 2 BDG 1979 angeführten Tatbestände erfüllt.
@@ -1642,10 +1643,11 @@ Fristen.
 § 170. (Anm.: Gegenstandslos)
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12104905","since":"1990-07-01","amended_by":"BGBl. Nr. 330/1990"} -->
+<!-- {"label":"§ 171","id":"NOR12105337","since":"1991-07-01","amended_by":"BGBl. Nr. 362/1991"} -->
 
 § 171. (1) Bei Richtern, die vor dem 1. Juli 1990 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 2 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrundezulegen.
-(2) Abs. 1 gilt für Hinterbliebene nach solchen Richtern hinsichtlich der Bemessung des Versorgungsgenusses.
+(2) Bei Richtern, die vor dem 1. Juli 1991 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 3 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrunde zu legen.
+(3) Die Abs. 1 und 2 gelten für Hinterbliebene nach solchen Richtern für die Bemessung des Versorgungsgenusses.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12094733","since":"1962-05-01"} -->
