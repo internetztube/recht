@@ -133,7 +133,7 @@ Zurechnungsunfähigkeit.
 (3) Bei Finanzvergehen, deren Ahndung nicht dem Gericht vorbehalten ist, darf eine Freiheitsstrafe nur in den Fällen des §58 Abs.2 lit.a verhängt werden; sie darf das Höchstmaß von drei Monaten nicht übersteigen.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR12043047","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40024953","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Geldstrafen.
 § 16. Die Mindestgeldstrafe beträgt 100 S. Die Geldstrafen fließen dem Bund zu.
@@ -387,14 +387,14 @@ Daneben ist nach Maßgabe des § 15 auf Freiheitsstrafe bis zu drei Jahren zu er
 (2) Die Strafdrohung gilt nur für diejenigen Beteiligten, deren Vorsatz die im Abs. 1 bezeichneten erschwerenden Umstände umfaßt.
 
 ## Art. 1 § 39
-<!-- {"label":"Art. 1 § 39","id":"NOR12043070","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 39","id":"NOR40024954","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Wertzeichenvergehen.
 § 39. (1) Des Wertzeichenvergehens macht sich schuldig, wer verwendete inländische Stempelwertzeichen vorsätzlich wiederverwendet oder mit dem Vorsatz, daß sie wiederverwendet werden, sich verschafft, feilhält oder einem anderen überläßt.
 (2) Das Wertzeichenvergehen wird mit einer Geldstrafe bis zu 200.000 S geahndet. Auf Verfall der zur Wiederverwendung bestimmten Wertzeichen ist nach Maßgabe des § 17 zu erkennen; ein Wertersatz ist jedoch nicht aufzuerlegen.
 
 ## Art. 1 § 40
-<!-- {"label":"Art. 1 § 40","id":"NOR12043071","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 40","id":"NOR40024956","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 § 40. Wer verwendete inländische Stempelwertzeichen fahrlässig wiederverwendet, macht sich eines Finanzvergehens schuldig und wird mit einer Geldstrafe bis zu 100.000 S bestraft.
 
@@ -446,7 +446,7 @@ Wertzeichenvergehen.
 (3) Die Strafschärfung gilt nur für diejenigen Beteiligten, bei denen die Voraussetzungen des Abs. 1 vorliegen.
 
 ## Art. 1 § 48
-<!-- {"label":"Art. 1 § 48","id":"NOR12043079","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 48","id":"NOR40024958","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Verletzung der Verschlußsicherheit.
 § 48. (1) Der Verletzung der Verschlußsicherheit macht sich schuldig, wer vorsätzlich oder fahrlässig
@@ -457,7 +457,7 @@ Verletzung der Verschlußsicherheit.
 (2) Die Tat wird mit einer Geldstrafe geahndet, deren Höchstmaß bei vorsätzlicher Begehung 200.000 S, bei fahrlässiger Begehung 50.000 S beträgt. Die Tat unterliegt nicht der gesonderten Verfolgung nach § 272 StGB.
 
 ## Art. 1 § 48a
-<!-- {"label":"Art. 1 § 48a","id":"NOR12054021","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 48a","id":"NOR40024960","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Herbeiführung unrichtiger Präferenznachweise
 § 48a. (1) Der Herbeiführung unrichtiger Präferenznachweise macht sich schuldig, wer
@@ -477,13 +477,13 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 (2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe geahndet, deren Höchstmaß die Hälfte des nicht oder verspätet entrichteten oder abgeführten Abgabenbetrages oder der geltend gemachten Abgabengutschrift beträgt.
 
 ## Art. 1 § 50
-<!-- {"label":"Art. 1 § 50","id":"NOR12043081","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 50","id":"NOR40024963","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 § 50. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer vorsätzlich unter Verletzung der abgabenrechtlichen Offenlegungs- oder Wahrheitspflicht für die Entrichtung von Abgabenschuldigkeiten ungerechtfertigt Zahlungserleichterungen erwirkt.
 (2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50.000 S geahndet.
 
 ## Art. 1 § 51
-<!-- {"label":"Art. 1 § 51","id":"NOR12054022","since":"1995-01-01","amended_by":"BGBl. Nr. 681/1994"} -->
+<!-- {"label":"Art. 1 § 51","id":"NOR40024964","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 § 51. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer, ohne hiedurch den Tatbestand eines anderen Finanzvergehens zu erfüllen, vorsätzlich
 - a) eine abgaben- oder monopolrechtliche Anzeige-, Offenlegungs- oder Wahrheitspflicht verletzt,
@@ -495,14 +495,14 @@ vorsätzlich oder fahrlässig unrichtige oder unvollständige Angaben macht oder
 (2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50.000 S geahndet.
 
 ## Art. 1 § 52
-<!-- {"label":"Art. 1 § 52","id":"NOR12043083","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 52","id":"NOR40024966","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Selbstverschuldete Berauschung.
 § 52. (1) Der selbstverschuldeten Berauschung macht sich schuldig, wer sich vorsätzlich oder fahrlässig durch den Genuß von Alkohol oder den Gebrauch eines anderen berauschenden Mittels in einen die Zurechnungsfähigkeit ausschließenden Rausch versetzt und im Rausch eine Handlung begeht, die ihm außer diesem Zustand als Finanzvergehen zugerechnet würde.
 (2) Die selbstverschuldete Berauschung wird mit einer Geldstrafe bis zu 20.000 S geahndet; die Geldstrafe darf jedoch nicht höher bemessen werden, als sie das Gesetz für das im Rausch begangene Finanzvergehen androht. Daneben ist nach Maßgabe des § 17 auf Verfall zu erkennen; der Umfang des Verfalls richtet sich nach den Strafbestimmungen des Finanzvergehens, das dem Berauschten nicht zugerechnet werden kann.
 
 ## Art. 1 § 53
-<!-- {"label":"Art. 1 § 53","id":"NOR12057369","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"Art. 1 § 53","id":"NOR40018922","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 ZWEITER ABSCHNITT.
 Finanzstrafverfahren.
@@ -512,8 +512,8 @@ Abgrenzung der gerichtlichen von der
 finanzstrafbehördlichen Zuständigkeit.
 § 53. (1) Das Gericht ist zur Ahndung von Finanzvergehen zuständig,
 - a) (Anm.: aufgehoben durch BGBl. I Nr. 28/1999)
-- b) wenn das Finanzvergehen vorsätzlich begangen wurde und der Wertbetrag, nach dem sich die Strafdrohung richtet (strafbestimmender Wertbetrag), 1 Million Schilling übersteigt oder wenn die Summe der strafbestimmenden Wertbeträge aus mehreren zusammentreffenden vorsätzlich begangenen Finanzvergehen 1 Million Schilling übersteigt und alle diese Vergehen in die örtliche und sachliche Zuständigkeit derselben Finanzstrafbehörde fielen.
-(2) Im Abs. 1 lit. b tritt an die Stelle des Wertbetrages von 1 Million Schilling der Wertbetrag von 500 000 S in den Fällen
+- b) wenn das Finanzvergehen vorsätzlich begangen wurde und der Wertbetrag, nach dem sich die Strafdrohung richtet (strafbestimmender Wertbetrag), 75 000 Euro übersteigt oder wenn die Summe der strafbestimmenden Wertbeträge aus mehreren zusammentreffenden vorsätzlich begangenen Finanzvergehen 75 000 Euro übersteigt und alle diese Vergehen in die örtliche und sachliche Zuständigkeit derselben Finanzstrafbehörde fielen.
+(2) Im Abs. 1 lit. b tritt an die Stelle des Wertbetrages von 75 000 Euro der Wertbetrag von 37 500 Euro in den Fällen
 - a) des Schmuggels und der Hinterziehung von Eingangs- oder Ausgangsabgaben (§ 35),
 - b) der Abgabenhehlerei nach § 37 Abs. 1 mit Sachen oder mit Erzeugnissen aus Sachen, hinsichtlich derer ein Schmuggel, eine Verzollungsumgehung oder eine Verkürzung von Eingangs- oder Ausgangsabgaben begangen wurde.
 (3) Ist das Gericht nach den Abs. 1 oder 2 zur Ahndung von Finanzvergehen zuständig, so ist es auch zur Ahndung von mit diesen zusammentreffenden anderen Finanzvergehen zuständig, wenn alle diese Vergehen in die örtliche und sachliche Zuständigkeit derselben Finanzstrafbehörde fielen.
@@ -554,7 +554,7 @@ Allgemeine Bestimmungen.
 (4) (Anm.: Aufgehoben durch Art. I Z 24 lit. b BG, BGBl. Nr. 335/1975)
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR12057370","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR40018923","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 II. Hauptstück.
 Behörden des verwaltungsbehördlichen Finanzstrafverfahrens.
@@ -568,7 +568,7 @@ A. Zuständigkeit.
 - f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Abgabenvorschriften zuständigen Finanzämter; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
 - g) für die unter lit. a und b angeführten Finanzvergehen im vereinfachten Verfahren gemäß § 146 außer den unter lit. a bezeichneten Zollämtern auch alle anderen Zollämter, wenn sie solche Finanzvergehen entdecken oder auf andere Weise von ihnen zuerst Kenntnis erlangen.
 (2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß § 53 gegeben ist, einem Spruchsenat (§ 65) als Organ der Finanzstrafbehörde erster Instanz,
-- a) wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 150 000 S, bei allen übrigen Finanzvergehen 300 000 S übersteigt,
+- a) wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 11 000 Euro, bei allen übrigen Finanzvergehen 22 000 Euro übersteigt,
 - b) wenn der Beschuldigte oder ein Nebenbeteiligter die Fällung des Erkenntnisses durch einen Spruchsenat beantragt. Im Fall eines vorausgegangenen vereinfachten Verfahrens (§ 143) ist ein solcher Antrag im Einspruch gegen die Strafverfügung, in den übrigen Fällen bis zum Beginn der mündlichen Verhandlung oder, wenn eine solche gemäß § 125 Abs. 3 nicht stattfindet, bis zur Abgabe der Verzichtserklärung zu stellen.
 (3) Die Finanzstrafbehörden erster Instanz sind im Rahmen ihrer sachlichen Zuständigkeit auch zur Leistung von Amtshilfe zuständig, wenn die Amtshilfehandlung in ihrem Amtsbereich oder in Ermangelung eines solchen im Bereich der ihnen übergeordneten Finanzlandesdirektionen vorzunehmen ist.
 
@@ -1107,12 +1107,12 @@ Gang des Verfahrens.
 (2) Ergibt das Untersuchungsverfahren, daß die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses einem Spruchsenat obliegt (§ 58 Abs. 2), so hat der Vorstand der Finanzstrafbehörde erster Instanz einen Amtsbeauftragten zu bestellen. Dieser hat die Akten dem Spruchsenat mit seiner schriftlichen Stellungnahme zu den Ergebnissen des Untersuchungsverfahrens zuzuleiten. Die Stellungnahme hat insbesondere die deutliche Beschreibung der dem Beschuldigten zur Last gelegten Tat unter Angabe der anzuwendenden Strafvorschrift und des strafbestimmenden Wertbetrages zu enthalten und die Beweismittel zu bezeichnen. Ausfertigungen der Stellungnahme sind dem Beschuldigten und den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten zuzustellen.
 
 ## Art. 1 § 125
-<!-- {"label":"Art. 1 § 125","id":"NOR12043155","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 125","id":"NOR40018924","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
 
-B. Mündliche Verhandlung; Beschlußfassung der Spruchsenate.
-§ 125. (1) Stellt der Spruchsenat, dem gemäß § 124 Abs. 2 die Akten zugeleitet wurden, fest, daß die Voraussetzungen für sein Tätigwerden nicht gegeben sind, so hat er dies mit Bescheid auszusprechen; dieser Bescheid ist dem Beschuldigten, den gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten und dem Amtsbeauftragten zuzustellen und kann von diesen mit Beschwerde angefochten werden. Andernfalls hat der Vorsitzende des Spruchsenates die mündliche Verhandlung so anzuberaumen, daß in der Regel zwischen der Zustellung der Vorladungen und dem Tag der mündlichen Verhandlung ein Zeitraum von wenigstens zwei Wochen liegt. Zur mündlichen Verhandlung sind unter Bekanntgabe der Namen der Senatsmitglieder, des Schriftführers und des Amtsbeauftragten der Beschuldigte und die gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten vorzuladen. Ist der Beschuldigte durch einen Verteidiger vertreten, so ist diesem die Anberaumung der mündlichen Verhandlung bekanntzugeben.
-(2) Obliegt die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses nicht einem Spruchsenat, so hat die Finanzstrafbehörde erster Instanz die mündliche Verhandlung nach Maßgabe des Abs. 1 anzuberaumen. Das gleiche gilt, wenn der Spruchsenat festgestellt hat, daß die Voraussetzungen für sein Tätigwerden nicht gegeben sind; in diesem Fall darf der Bestrafung bei den im § 53 Abs. 2 bezeichneten Finanzvergehen kein 150 000 S, bei allen übrigen Finanzvergehen kein 300 000 S übersteigender strafbestimmender Wertbetrag (§ 58 Abs. 2 lit. a) zugrunde gelegt werden.
-(3) Die mündliche Verhandlung unterbleibt, wenn der Beschuldigte und die gemäß § 122 dem Verfahren zugezogenen Nebenbeteiligten auf die Durchführung einer solchen verzichtet haben. Von der Durchführung einer mündlichen Verhandlung kann abgesehen werden, wenn das Verfahren einzustellen ist.
+**B. Mündliche Verhandlung; Beschlußfassung der Spruchsenate.**
+§125. (1) Stellt der Spruchsenat, dem gemäß §124 Abs.2 die Akten zugeleitet wurden, fest, daß die Voraussetzungen für sein Tätigwerden nicht gegeben sind, so hat er dies mit Bescheid auszusprechen; dieser Bescheid ist dem Beschuldigten, den gemäß §122 dem Verfahren zugezogenen Nebenbeteiligten und dem Amtsbeauftragten zuzustellen und kann von diesen mit Beschwerde angefochten werden. Andernfalls hat der Vorsitzende des Spruchsenates die mündliche Verhandlung so anzuberaumen, daß in der Regel zwischen der Zustellung der Vorladungen und dem Tag der mündlichen Verhandlung ein Zeitraum von wenigstens zwei Wochen liegt. Zur mündlichen Verhandlung sind unter Bekanntgabe der Namen der Senatsmitglieder, des Schriftführers und des Amtsbeauftragten der Beschuldigte und die gemäß §122 dem Verfahren zugezogenen Nebenbeteiligten vorzuladen. Ist der Beschuldigte durch einen Verteidiger vertreten, so ist diesem die Anberaumung der mündlichen Verhandlung bekanntzugeben.
+(2) Obliegt die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses nicht einem Spruchsenat, so hat die Finanzstrafbehörde erster Instanz die mündliche Verhandlung nach Maßgabe des Abs.1 anzuberaumen. Das gleiche gilt, wenn der Spruchsenat festgestellt hat, daß die Voraussetzungen für sein Tätigwerden nicht gegeben sind; in diesem Fall darf der Bestrafung bei den im §53 Abs.2 bezeichneten Finanzvergehen kein 11000 Euro, bei allen übrigen Finanzvergehen kein 22000Euro übersteigender strafbestimmender Wertbetrag (§58 Abs.2 lit.a) zugrunde gelegt werden.
+(3) Die mündliche Verhandlung unterbleibt, wenn der Beschuldigte und die gemäß §122 dem Verfahren zugezogenen Nebenbeteiligten auf die Durchführung einer solchen verzichtet haben. Von der Durchführung einer mündlichen Verhandlung kann abgesehen werden, wenn das Verfahren einzustellen ist.
 
 ## Art. 1 § 126
 <!-- {"label":"Art. 1 § 126","id":"NOR12057322","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
@@ -1120,7 +1120,7 @@ B. Mündliche Verhandlung; Beschlußfassung der Spruchsenate.
 § 126. Kommt der Beschuldigte oder ein Nebenbeteiligter einer Vorladung zu einer gemäß § 125 anberaumten mündlichen Verhandlung oder einer sonstigen amtlichen Aufforderung nicht nach, ohne durch Krankheit, Behinderung oder ein sonstiges begründetes Hindernis abgehalten zu sein, so hindert dies nicht die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses auf Grund der Verfahrensergebnisse. Der Beschuldigte kann jedoch unter den Voraussetzungen des § 117 Abs. 2 vorgeführt werden, wobei die Unterstützung durch die Organe des öffentlichen Sicherheitsdienstes in Anspruch genommen werden kann.
 
 ## Art. 1 § 127
-<!-- {"label":"Art. 1 § 127","id":"NOR12057323","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
+<!-- {"label":"Art. 1 § 127","id":"NOR40024968","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 § 127. (1) Die mündliche Verhandlung wird vom Vorsitzenden des Spruchsenates, in den Fällen des § 125 Abs. 2 von einem Einzelbeamten der Finanzstrafbehörde erster Instanz geleitet (Verhandlungsleiter). Der mündlichen Verhandlung ist ein Schriftführer und, wenn der Beschuldigte oder ein Nebenbeteiligter der Verhandlungssprache nicht hinreichend kundig, gehörlos oder hochgradig hörbehindert ist, ein Dolmetscher beizuziehen. Der Verhandlungsleiter kann, wenn er es für notwendig erachtet, die mündliche Verhandlung vertagen.
 (2) Die mündliche Verhandlung vor dem Spruchsenat ist öffentlich.
@@ -1282,7 +1282,7 @@ Die Öffentlichkeit ist auszuschließen:
 (5) Ist ein Einspruch nicht mehr zulässig, so hat die Strafverfügung die Wirkung eines rechtskräftigen Erkenntnisses.
 
 ## Art. 1 § 146
-<!-- {"label":"Art. 1 § 146","id":"NOR12057371","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"Art. 1 § 146","id":"NOR40024970","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 § 146. (1) Unter der Voraussetzung des § 58 Abs. 1 lit. g können die Zollämter bei geringfügigen Finanzvergehen auf Grund eines Geständnisses durch Strafverfügung Geldstrafen nach Maßgabe der Strafsätze der §§ 33 bis 37, 44 bis 46 und 51, jedoch nur bis zu einem Höchstausmaß von 20 000 S verhängen und, soweit dies in den §§ 35, 37, 44 und 46 vorgesehen ist, den Verfall aussprechen (vereinfachte Strafverfügung). Gegen diese Strafverfügung ist ein Einspruch unzulässig. Eine solche Strafverfügung darf nur erlassen werden, wenn sich der Beschuldigte nach Bekanntgabe der in Aussicht genommenen Strafe und nach Belehrung, daß ein Einspruch unzulässig sei, mit der Erlassung der vereinfachten Strafverfügung einverstanden erklärt. Kosten des Strafverfahrens sind nicht zu ersetzen.
 (2) Als geringfügige Finanzvergehen gelten:
@@ -1600,7 +1600,7 @@ C. Besondere Bestimmungen.
 § 184. Für Personen, die zum Zeitpunkt des Antrittes einer Ersatzfreiheitsstrafe das 19. Lebensjahr noch nicht vollendet haben, gelten die Bestimmungen des Jugendgerichtsgesetzes 1988 über den Jugendstrafvollzug sinngemäß.
 
 ## Art. 1 § 185
-<!-- {"label":"Art. 1 § 185","id":"NOR12057324","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
+<!-- {"label":"Art. 1 § 185","id":"NOR40024972","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 XI. Hauptstück.
 Kosten des Strafverfahrens und des Strafvollzuges.
