@@ -38,16 +38,17 @@ language_status: "official"
 (4) Vor allem die künstlerischen, volksbildenden und staatspolitischen Sendungen des Hörfunks und des Fernsehens haben sich durch hohes Niveau auszuzeichnen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12014164","since":"1994-01-01","amended_by":"BGBl. Nr. 505/1993"} -->
+<!-- {"label":"§ 2a","id":"NOR12017387","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
 
 § 2a. (1) Alle Sendungen des Österreichischen Rundfunks müssen im Hinblick auf ihre Aufmachung und ihren Inhalt die Menschenwürde und die Grundrechte anderer achten.
-(2) Die Sendungen dürfen nicht zu Haß auf Grund von Rasse, Geschlecht, Religion oder Nationalität aufreizen.
-(3) Fernsehsendungen dürfen keine Programme enthalten, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen schwer beeinträchtigen können, insbesondere solche, die Pornographie oder grundlose Gewalttätigkeiten zeigen. Bei Fernsehsendungen, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen beeinträchtigen können, ist durch die Wahl der Sendezeit dafür zu sorgen, daß diese Sendungen von Minderjährigen üblicherweise nicht wahrgenommen werden.
+(2) Die Sendungen dürfen nicht zu Haß auf Grund von Rasse, Geschlecht, Religion oder Nationalität aufstacheln.
+(3) Fernsehprogramme dürfen keine Sendungen enthalten, die die körperliche, geistige oder sittliche Entwicklung von Minderjährigen schwer beeinträchtigen können, insbesondere solche, die Pornographie oder grundlose Gewalttätigkeiten zeigen. Bei Fernsehsendungen, die die körperliche, geistige, moralische oder sittliche Entwicklung von Minderjährigen beeinträchtigen können, ist durch die Wahl der Sendezeit oder durch technische Mittel dafür zu sorgen, daß diese Sendungen von Minderjährigen üblicherweise nicht wahrgenommen werden.
+(4) Die unverschlüsselte Ausstrahlung von Sendungen gemäß Abs. 3 letzter Satz ist durch akustische Zeichen anzukündigen oder durch optische Mittel während der gesamten Sendung kenntlich zu machen.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR12014165","since":"1994-01-01","amended_by":"BGBl. Nr. 505/1993"} -->
+<!-- {"label":"§ 2b","id":"NOR12017388","since":"1999-01-01"} -->
 
-§ 2b. (1) Der Österreichische Rundfunk hat bei der Erfüllung seiner Aufgaben gemäß § 2 im Rahmen des praktisch Durchführbaren und mit angemessenen Mitteln dafür Sorge zu tragen, daß der Hauptanteil seiner Sendezeit im Fernsehen, die nicht aus Nachrichten, Sportberichten, Spielshows oder Werbe- und Teletextleistungen besteht, der Sendung von europäischen Werken entsprechend der Richtlinie des Rates der Europäischen Gemeinschaften vom 3. Oktober 1989 zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr. L 298 vom 17. Oktober 1989, S 23, in der für Österreich gemäß Art. X des EWR-Abkommens geltenden Fassung, vorbehalten bleibt. Dieser Anteil soll in den Bereichen Information, Bildung, Kultur und Unterhaltung schrittweise anhand geeigneter Kriterien erreicht werden.
+§ 2b. (1) Der Österreichische Rundfunk hat bei der Erfüllung seiner Aufgaben gemäß § 2 im Rahmen des praktisch Durchführbaren und mit angemessenen Mitteln dafür Sorge zu tragen, daß der Hauptanteil seiner Sendezeit im Fernsehen, die nicht aus Nachrichten, Sportberichten, Spielshows, Werbung oder Teletextleistungen besteht, der Sendung von europäischen Werken entsprechend Art. 6 der Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit (Fernsehrichtlinie), ABl. Nr. L 298 vom 17. Oktober 1989, S 23, in der Fassung der Richtlinie 97/36/EG, ABl. Nr. L 202 vom 30. Juli 1997, S 60, vorbehalten bleibt. Dieser Anteil soll in den Bereichen Information, Bildung, Kultur und Unterhaltung schrittweise anhand geeigneter Kriterien erreicht werden.
 (2) Kann der Anteil gemäß Abs. 1 nicht erreicht werden, so darf er nicht niedriger als der im Jahre 1988 erreichte Anteil sein.
 
 ## § 2c
@@ -56,9 +57,9 @@ language_status: "official"
 § 2c. Der Österreichische Rundfunk hat bei der Erfüllung seiner Aufgaben gemäß § 2 im Rahmen des praktisch Durchführbaren und mit angemessenen Mitteln dafür Sorge zu tragen, daß mindestens 10 vH seiner Sendezeit im Fernsehen, die nicht aus Nachrichten, Sportberichten, Spielshows oder Werbe- und Teletextleistungen besteht, oder alternativ mindestens 10 vH seiner Haushaltsmittel für die Programmgestaltung der Sendung europäischer Werke von Herstellern vorbehalten bleibt, die von Fernsehveranstaltern unabhängig sind. Dieser Anteil soll in den Bereichen Information, Bildung, Kultur und Unterhaltung schrittweise anhand geeigneter Kriterien erreicht werden. Dazu muß ein angemessener Anteil neueren Werken vorbehalten bleiben, das sind Werke, die innerhalb eines Zeitraums von fünf Jahren nach ihrer Herstellung ausgestrahlt werden.
 
 ## § 2d
-<!-- {"label":"§ 2d","id":"NOR12014167","since":"1994-01-01","amended_by":"BGBl. Nr. 505/1993"} -->
+<!-- {"label":"§ 2d","id":"NOR12017389","since":"1999-01-01"} -->
 
-§ 2d. Der Österreichische Rundfunk hat bis zum 30. Juni eines jeden Jahres der Bundesregierung einen Bericht über die Durchführung des § 2b Abs. 1 und des § 2c im vorangegangenen Kalenderjahr zu übermitteln. Bis zum 30. Juni 1994 hat der Österreichische Rundfunk der Bundesregierung einen Bericht gemäß § 2b Abs. 2 für das Jahr 1988 zu übermitteln.
+§ 2d. Der Österreichische Rundfunk hat bis zum 30. Juni eines jeden Jahres der Bundesregierung einen Bericht über die Durchführung des § 2b Abs. 1 und des § 2c im vorangegangenen Kalenderjahr zu übermitteln.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12010883","since":"1984-09-29"} -->
@@ -72,16 +73,21 @@ language_status: "official"
 § 4. Der Österreichische Rundfunk hat im Auftrag der Bundesregierung und auf Rechnung des Bundes unter Bedachtnahme auf § 2 Abs. 1 einen ausreichenden Auslandsdienst auf Kurzwelle zu gestalten und zu besorgen. Mit der Leitung des Auslandsdienstes ist vom Generalintendanten im Einvernehmen mit der Bundesregierung ein Intendant des Auslandsdienstes unter Bedachtnahme auf die §§ 13 und 14 zu betrauen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12014178","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1993"} -->
+<!-- {"label":"§ 5","id":"NOR12017392","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
 
-§ 5. (1) Der Österreichische Rundfunk hat einen Teil seiner Sendezeit an die im Nationalrat vertretenen politischen Parteien und an Interessenverbände zu vergeben. Dieser Teil darf je Programm 1 vH der Sendezeit nicht überschreiten und ist auf die Bewerber um die Zuteilung dieser Sendezeit entsprechend ihrer Bedeutung im öffentlichen Leben aufzuteilen. Der Österreichische Rundfunk hat die Veröffentlichung einer Belangsendung im Hörfunk oder im Fernsehen davon abhängig zu machen, daß ihm ein Bevollmächtigter genannt wird.
-(2) Der Österreichische Rundfunk hat Bundes- und Landesbehörden für Aufrufe in Krisen- und Katastrophenfällen und andere wichtige Meldungen an die Allgemeinheit zu jeder Zeit die notwendige und zweckentsprechende Sendezeit kostenlos zur Verfügung zu stellen.
-(3) Der Österreichische Rundfunk kann im Rahmen seiner Hörfunk- und Fernsehprogramme Sendezeiten gegen Bezahlung für kommerzielle Werbung vergeben.
-(4) Eines der Programme des Hörfunks hat von Werbesendungen frei zu bleiben. Den Umfang der Werbesendungen (Spots, Kurzsendungen und gestaltete Werbesendungen einschließlich gestalteter An- und Absagen von Patronanzsendungen) in den übrigen Programmen setzt auf Vorschlag des Generalintendanten das Kuratorium fest; sowohl in den beiden Programmen des Fernsehens als auch in den bundesweit verbreiteten Programmen des Hörfunks sind Werbesendungen nur bundesweit zulässig. Sendezeiten für kommerzielle Werbung dürfen am Aschermittwoch, Gründonnerstag, Karfreitag, am 1. und 2. November sowie am 24. Dezember weder im Hörfunk noch im Fernsehen vergeben werden. Werden im Hörfunk dieselben Werbesendungen zur gleichen Zeit in mehreren Programmen gesendet, so sind sie nicht mehrfach zu zählen. Werbesendungen für Tabakwaren und Spirituosen sowie unter der Wahrnehmungsgrenze liegende Werbesendungen sind unzulässig. Das Kuratorium kann auf Vorschlag des Bundesministers für Gesundheit, Sport und Konsumentenschutz weitere im Interesse der Volksgesundheit notwendige Beschränkungen hinsichtlich der kommerziellen Werbung festlegen.
-(5) Werbesendungen im Hörfunk dürfen im Wochendurchschnitt die tägliche Dauer von insgesamt 120 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind. Werbesendungen, die in Lokalprogrammen des Hörfunks gesendet werden, sind nur einmal zu zählen und dürfen im Wochendurchschnitt die tägliche Dauer von 5 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind.
-(6) Werbesendungen in den Programmen des Fernsehens dürfen im Wochendurchschnitt die tägliche Dauer von 25 Minuten pro Programm nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind. Innerhalb einer vollen Stunde darf die Dauer der Fensehwerbung 20 vH nicht überschreiten. Unter Stunde sind die 24 gleichen Teile eines Kalendertages zu verstehen.
-(7) Sendungen nach den Abs. 1 und 3 sind in der An- und Absage entsprechend zu kennzeichnen.
-(8) Abs. 4 bis 6 sind auf Patronanzsendungen nicht anzuwenden, soweit es sich dabei nicht um gestaltete An- und Absagen handelt. Weiters sind Abs. 4 bis 6 auch auf Sendungen nicht anzuwenden, die von einem Gericht oder von der Kommission (§ 29) angeordnet werden.
+§ 5. (1) Der Österreichische Rundfunk hat einen Teil seiner Sendezeit an die im Nationalrat vertretenen politischen Parteien und gesetzliche berufliche Interessenvertretungen, den Österreichischen Gewerkschaftsbund und die Vereinigung der österreichischen Industrie zu vergeben. Dieser Teil darf je Programm 1 vH dieser Sendezeit nicht überschreiten und ist auf die im Nationalrat vertretenen politischen Parteien nach ihrem Stärkeverhältnis und auf die anderen Bewerber um die Zuteilung dieser Sendezeit entsprechend ihrer Bedeutung im öffentlichen Leben aufzuteilen. Belangsendungen sind in ihrer An- und Absage zu kennzeichnen.
+(2) Der Österreichische Rundfunk hat
+- 1. Bundes- und Landesbehörden für Aufrufe in Krisen- und Katastrophenfällen und andere wichtige Meldungen an die Allgemeinheit sowie
+- 2. Privaten für Aufrufe in begründeten und dringenden Notfällen zur Vermeidung von Gefahren für Gesundheit und Leben von Menschen zu jeder Zeit die notwendige und zweckentsprechende Sendezeit kostenlos zur Verfügung zu stellen.
+(3) Der Österreichische Rundfunk kann im Rahmen seiner Hörfunk- und Fernsehprogramme Sendezeiten gegen Bezahlung für kommerzielle Werbung vergeben. Kommerzielle Werbung ist jede Äußerung bei der Ausübung eines Handels, Gewerbes, Handwerks oder freien Berufs, die gegen Entgelt oder eine ähnliche Gegenleistung oder als Eigenwerbung gesendet wird, mit dem Ziel den Absatz von Waren oder die Erbringung von Dienstleistungen, einschließlich unbeweglicher Sachen, Rechte und Verpflichtungen, gegen Entgelt zu fördern.
+(4) Die Vergabe von Sendezeiten für direkte Angebote an die Öffentlichkeit für den Absatz von Waren oder die Erbringung von Dienstleistungen, einschließlich unbeweglicher Sachen, Rechte und Verpflichtungen gegen Entgelt (Teleshopping), ist dem Österreichischen Rundfunk untersagt.
+(5) Werbung muß klar als solche erkennbar sein. Sie ist durch optische oder akustische Mittel eindeutig von anderen Programmteilen zu trennen.
+(6) Unter der Wahrnehmungsgrenze liegende Werbesendungen sowie jede Form der Werbung für Spirituosen und Tabakwaren sind untersagt. Das Kuratorium kann auf Vorschlag des Bundesministers für Arbeit, Gesundheit und Soziales weitere im Interesse der Volksgesundheit notwendige Beschränkungen hinsichtlich der kommerziellen Werbung festlegen.
+(7) Soweit nach diesem Bundesgesetz nicht anderes bestimmt ist, setzt das Kuratorium auf Vorschlag des Generalintendanten den Umfang der Werbesendungen (Spots, Kurzsendungen und gestaltete Werbesendungen einschließlich gestalteter An- und Absagen von Patronanzsendungen) in den Programmen des Österreichischen Rundfunks fest. Sendezeiten für kommerzielle Werbung dürfen am Karfreitag sowie am 1. November und am 24. Dezember nicht vergeben werden. Für die Berechnung der höchstzulässigen Werbezeit nach diesem Bundesgesetz gelten Hinweise des Österreichischen Rundfunks auf eigene Programme und Sendungen sowie auf Begleitmaterialien, die direkt von diesen abgeleitet sind, sowie Beiträge im Dienste der Allgemeinheit und kostenlose Spendenaufrufe zu wohltätigen Zwecken nicht als Werbung.
+(8) Eines der Programme des Hörfunks hat von Werbesendungen frei zu bleiben. In bundesweit verbreiteten Hörfunkprogrammen sind Werbesendungen nur bundesweit zulässig. Werden dieselben Hörfunkwerbesendungen zur gleichen Zeit in mehreren Programmen gesendet, so sind sie nicht mehrfach zu zählen.
+Hörfunkwerbesendungen dürfen im Jahresdurchschnitt die tägliche Dauer von insgesamt 120 Minuten nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind. Hörfunkwerbesendungen, die in Lokalprogrammen gesendet werden, sind nur einmal zu zählen und dürfen im Jahresdurchschnitt die tägliche Dauer von fünf Minuten nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind.
+(9) In den Programmen des Fernsehens sind Werbesendungen nur bundesweit zulässig. Fernsehwerbesendungen dürfen im Jahresdurchschnitt die tägliche Dauer von 35 Minuten pro Programm nicht überschreiten, wobei Abweichungen von höchstens 20 vH pro Tag zulässig sind. Innerhalb einer vollen Stunde darf der Sendezeitanteil der Fernsehwerbung nicht 20 vH überschreiten. Unter einer Stunde sind die 24 gleichen Teile eines Kalendertages zu verstehen.
+(10) Abs. 6, 7 erster und zweiter Satz, 8 und 9 sind auf Patronanzsendungen nicht anzuwenden, soweit es sich dabei nicht um gestaltete An- und Absagen handelt. Weiters sind Abs. 6, 7 erster und zweiter Satz, 8 und 9 auch auf Sendungen nicht anzuwenden, die von einem Gericht oder einer Verwaltungsbehörde, insbesondere von der Kommission (§ 29), angeordnet werden.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR12014169","since":"1994-01-01"} -->
@@ -92,13 +98,13 @@ language_status: "official"
 (4) Ein Werbetreibender darf keinen redaktionellen Einfluß auf den Programminhalt ausüben.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR12014170","since":"1994-01-01","amended_by":"BGBl. Nr. 505/1993"} -->
+<!-- {"label":"§ 5b","id":"NOR12017393","since":"1999-01-01"} -->
 
-§ 5b. (1) Fernsehwerbung ist grundsätzlich in Blöcken und zwischen einzelnen Sendungen auszustrahlen. Einzeln gesendete Werbespots müssen die Ausnahme bilden. Unter den in den Abs. 2 bis 5 genannten Voraussetzungen kann die Fernsehwerbung auch in die laufenden Sendungen eingefügt werden, sofern sie den Zusammenhang und den Wert der Sendungen nicht beeinträchtigt, wobei die natürlichen Programmunterbrechungen und die Länge und Art des Programmes zu berücksichtigen sind; gegen die Rechte von Rechtsinhabern darf dabei nicht verstoßen werden.
+§ 5b. (1) Fernsehwerbung ist grundsätzlich in Blöcken und zwischen einzelnen Sendungen auszustrahlen. Einzeln gesendete Werbespots müssen die Ausnahme bilden. Unter den in den Abs. 2 bis 5 genannten Voraussetzungen kann die Fernsehwerbung auch in die laufenden Sendungen eingefügt werden, sofern sie den Zusammenhang und den Wert der Sendungen nicht beeinträchtigt, wobei die natürlichen Sendungsunterbrechungen und die Länge und Art der Sendung zu berücksichtigen sind; gegen die Rechte von Rechtsinhabern darf dabei nicht verstoßen werden.
 (2) Bei Sendungen, die aus eigenständigen Teilen bestehen, oder bei Sportsendungen und Sendungen über ähnlich strukturierte Ereignisse und Darbietungen mit Pausen darf die Werbung nur zwischen die eigenständigen Teile oder in die Pausen eingefügt werden.
 (3) Die Übertragung audiovisueller Werke, wie Kinospielfilme und Fernsehfilme darf nicht unterbrochen werden.
 (4) Werden andere als die unter Abs. 2 fallenden Sendungen durch Werbung unterbrochen, so hat zwischen zwei aufeinanderfolgenden Unterbrechungen innerhalb der Sendung ein Abstand von mindestens 20 Minuten zu liegen.
-(5) Die Übertragung von Gottesdiensten, Sendungen religiösen Inhalts und Kinderprogrammen darf nicht durch Werbung unterbrochen werden. Nachrichten, Magazine über das aktuelle Zeitgeschehen und Dokumentarfilme, die eine programmierte Sendezeit von weniger als 30 Minuten haben, dürfen nicht durch Werbung unterbrochen werden. Beträgt ihre programmierte Sendezeit mindestens 30 Minuten, so gelten die Bestimmungen der vorangegangenen Absätze.
+(5) Die Übertragung von Gottesdiensten, Sendungen religiösen Inhalts und Kindersendungen darf nicht durch Werbung unterbrochen werden. Nachrichten, Magazine über das aktuelle Zeitgeschehen und Dokumentarfilme, die eine programmierte Sendezeit von weniger als 30 Minuten haben, dürfen nicht durch Werbung unterbrochen werden. Beträgt ihre programmierte Sendezeit mindestens 30 Minuten, so gelten die Bestimmungen der vorangegangenen Absätze.
 
 ## § 5c
 <!-- {"label":"§ 5c","id":"NOR12014171","since":"1994-01-01","amended_by":"BGBl. Nr. 505/1993"} -->
@@ -111,10 +117,10 @@ language_status: "official"
 - 5. Verhaltensweisen fördern, die den Schutz der Umwelt gefährden.
 
 ## § 5d
-<!-- {"label":"§ 5d","id":"NOR12014172","since":"1994-01-01","amended_by":"BGBl. Nr. 505/1993"} -->
+<!-- {"label":"§ 5d","id":"NOR12017395","since":"1999-01-01"} -->
 
-§ 5d. (1) Fernsehwerbung für Arzneimittel und für medizinische Behandlungen, die nur auf ärztliche Verordnung erhältlich sind, ist untersagt.
-(2) Fernsehwerbung für alle anderen Arzneimittel und für medizinische Behandlungen muß klar als solche erkennbar, ehrlich, wahrheitsgemäß und nachprüfbar sein. Sie darf den Menschen nicht schaden.
+§ 5d. (1) Werbung für Arzneimittel und für medizinische Behandlungen, die nur auf ärztliche Verordnung erhältlich sind, ist untersagt.
+(2) Werbung für alle anderen Arzneimittel und für medizinische Behandlungen muß klar als solche erkennbar, ehrlich, wahrheitsgemäß und nachprüfbar sein. Sie darf den Menschen nicht schaden.
 (3) § 51 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, bleibt unberührt.
 
 ## § 5e
@@ -138,15 +144,21 @@ language_status: "official"
 - 4. Sie darf Minderjährige nicht ohne berechtigten Grund in gefährlichen Situationen zeigen.
 
 ## § 5g
-<!-- {"label":"§ 5g","id":"NOR12014175","since":"1994-01-01","amended_by":"BGBl. Nr. 505/1993"} -->
+<!-- {"label":"§ 5g","id":"NOR12017396","since":"1999-01-01"} -->
 
 § 5g. (1) Eine Patronanzsendung im Fernsehen liegt vor, wenn ein nicht im Bereich der Produktion von audiovisuellen Werken tätiges öffentliches oder privates Unternehmen einen Beitrag zur Finanzierung solcher Werke mit dem Ziel leistet, den Namen, die Marke, das Erscheinungsbild, die Tätigkeit oder die Leistungen des Unternehmens zu fördern.
 (2) Patronanzsendungen müssen folgenden Anforderungen genügen:
 - 1. Inhalt und Programmplatz einer Patronanzsendung dürfen vom Auftraggeber auf keinen Fall in der Weise beeinflußt werden, daß die Verantwortung und die redaktionelle Unabhängigkeit des Österreichischen Rundfunks in bezug auf die Sendungen angetastet werden.
-- 2. Sie sind als Patronanzsendung durch den Namen oder das Firmenemblem des Auftraggebers am Programmanfang und am Programmende eindeutig zu kennzeichnen (An- und Absage).
+- 2. Sie sind als Patronanzsendung durch den Namen oder das Firmenemblem des Auftraggebers am Anfang und Ende eindeutig zu kennzeichnen (An- und Absage).
 - 3. Sie dürfen nicht zu Kauf, Miete oder Pacht von Erzeugnissen oder zur Inanspruchnahme von Dienstleistungen des Auftraggebers oder eines Dritten, insbesondere durch spezifische verkaufsfördernde Hinweise auf diese Erzeugnisse oder Dienstleistungen, anregen.
-(3) Patronanzsendungen dürfen nicht von natürlichen oder juristischen Personen in Auftrag gegeben werden, deren Haupttätigkeit die Herstellung oder der Verkauf von Erzeugnissen oder die Erbringung von Dienstleistungen ist, für die die Werbung gemäß § 5 Abs. 4 oder nach anderen gesetzlichen Bestimmungen verboten ist.
+(3) Patronanzsendungen dürfen nicht von natürlichen oder juristischen Personen in Auftrag gegeben werden, deren Haupttätigkeit die Herstellung oder der Verkauf von Erzeugnissen oder die Erbringung von Dienstleistungen ist, für die die Werbung gemäß § 5 Abs. 6 und § 5d oder nach anderen gesetzlichen Bestimmungen verboten ist.
 (4) Nachrichtensendungen und Sendungen zur politischen Information dürfen nicht im Sinne von Abs. 1 finanziell unterstützt werden.
+
+## § 5h
+<!-- {"label":"§ 5h","id":"NOR12017397","since":"1999-01-01"} -->
+
+**Anwendung auf Teletext und Online-Dienste**
+§ 5h. Auf die Veranstaltung von Teletext und Online-Diensten finden § 2 Abs. 1 Z 1, § 2 Abs. 2, § 2a, § 5 Abs. 4, Abs. 5 erster Satz, Abs. 6 und § 5a Abs. 1, 2 und 4 sowie §§ 5c bis 5f dieses Bundesgesetzes Anwendung. Soweit es sich um Darbietungen zur Information mittels schriftlicher und grafischer Zeichen und Symbole handelt, darf der Anteil der Werbung an diesem Angebot täglich höchstens 11 vH betragen, wobei diese nicht auf die Werbezeit gemäß § 5 Abs. 9 anzurechnen ist.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12010886","since":"1984-09-29"} -->
@@ -179,7 +191,7 @@ language_status: "official"
 (8) Wenn das Kuratorium in einer Angelegenheit des § 8 Abs. 1 Z 2 bis 13 und Abs. 2 innerhalb von drei Monaten nach der erstmaligen Befassung nicht entscheidet, ist dies von der Kommission (§ 25) unverzüglich festzustellen. Ist innerhalb von vier Wochen nach dieser Feststellung noch immer keine Erledigung erfolgt, stellt die Kommission die Auflösung des Kuratoriums fest. In diesem Fall ist das Kuratorium unverzüglich neu zu bestellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12010888","since":"1984-09-29"} -->
+<!-- {"label":"§ 8","id":"NOR12017398","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
 
 § 8. (1) Dem Kuratorium obliegt, abgesehen von den sonstigen ihm durch dieses Bundesgesetz übertragenen Aufgaben,
 - 1. die Bestellung und Abberufung des Generalintendanten;
@@ -192,8 +204,8 @@ language_status: "official"
 - 8. die Beschlußfassung über Maßnahmen, die aufgrund von Prüfungsberichten zu ergreifen sind, einschließlich der Veröffentlichung von Prüfungsberichten;
 - 9. die Prüfung und Genehmigung des Rechnungsabschlusses sowie die Entlastung des Generalintendanten;
 - 10. die Beratung von grundsätzlichen Problemen des Rundfunks und seiner Programmgestaltung, die Entgegennahme von Berichten des Generalintendanten sowie die Beschlußfassung über Empfehlungen hiezu;
-- 11. die Entscheidung über die Vergabe von Sendezeit an Interessenverbände (§ 5 Abs. 1);
-- 12. die Beschlußfassung über Beschränkungen für kommerzielle Werbesendungen (§ 5 Abs. 4);
+- 11. die Entscheidung über die Vergabe von Sendezeit an gesetzliche berufliche Interessenvertretungen, den Österreichischen Gewerkschaftsbund und die Vereinigung der Österreichischen Industrie (§ 5 Abs. 1);
+- 12. die Beschlußfassung über Beschränkungen für kommerzielle Werbesendungen (§ 5 Abs. 6);
 - 13. die Bestellung der Mitglieder der Prüfungskommission (§ 31 Abs. 1) und die Erteilung von Prüfungsaufträgen an diese.
 (2) Weiters ist die Zustimmung des Kuratoriums in den nachstehend angeführten Fällen notwendig:
 - 1. zu den vom Generalintendanten zu erlassenden allgemeinen Richtlinien für die Programmgestaltung, Programmerstellung und Programmkoordinierung in Hörfunk und Fernsehen (§ 10 Abs. 2 Z 1);
@@ -249,12 +261,12 @@ language_status: "official"
 (4) Für jedes Landesstudio ist ein Landesintendant zu bestellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12010892","since":"1984-09-29"} -->
+<!-- {"label":"§ 12","id":"NOR12017399","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
 
 § 12. (1) Die Intendanten haben im Rahmen der langfristigen Pläne für Programm, Technik und Finanzen, der Stellenpläne und der Jahressendeschemen sowie unter Bedachtnahme auf die §§ 3 Abs. 2 und 12 Abs. 2 in ihrem Zuständigkeitsbereich alle ihnen obliegenden Angelegenheiten (§ 11 Abs. 3) selbständig und eigenverantwortlich zu besorgen. Es steht ihnen frei, unter Bedachtnahme auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit einerseits sowie im Streben nach größtmöglicher Meinungsvielfalt andererseits, Sendungen, Sendereihen und Teile von Sendungen fallweise oder regelmäßig gemeinsam zu gestalten. (BGBl. Nr. 246/1984, Art. I Z 13)
 (2) Die Intendanten sind in Ausübung ihrer Tätigkeit nach Abs. 1 grundsätzlich an keine Weisungen und Aufträge gebunden. Ein Weisungsrecht gegenüber den Intendanten hat der Generalintendant nur insoweit, als dies zur Sicherstellung der Einhaltung der Bestimmungen dieses Bundesgesetzes und der Beschlüsse des Kuratoriums notwendig ist. Solche Weisungen sind unverzüglich dem Kuratorium mitzuteilen. (BGBl. Nr. 246/1984, Art. I Z 4)
 (3) Die Direktoren und die Landesintendanten haben im Rahmen der langfristigen Pläne für Programm, Technik und Finanzen, der Stellenpläne sowie der Jahressendeschemen die laufenden Geschäfte ihres Bereiches selbständig zu führen. Sie sind außer an die Weisungen des Generalintendanten an keine Weisungen und Aufträge gebunden. (BGBl. Nr. 246/1984, Art. I Z 14)
-(4) Die Landesintendanten nehmen die Belange des Österreichischen Rundfunks für das Land wahr, für das sie bestellt sind. Hiebei sind sie für das in ihrem Studiobereich zu gestaltende Regionalprogramm und für alle in ihrem Bereich zu gestaltenden Hörfunk- und Fernsehprogramme verantwortlich. Ihnen unterstehen weiters die Betriebsstätten und Sendeanlagen ihres Studios sowie das dort tätige Personal.
+(4) Die Landesintendanten nehmen die Belange des Österreichischen Rundfunks für das Land wahr, für das sie bestellt sind. Hiebei sind sie für das in ihrem Studiobereich zu gestaltende Lokalprogramm und für alle in ihrem Bereich zu gestaltenden Hörfunk- und Fernsehsendungen verantwortlich. Ihnen unterstehen weiters die Betriebsstätten und Sendeanlagen ihres Studios sowie das dort tätige Personal.
 (5) Die Direktoren, Intendanten und Landesintendanten haben das Recht, vom Kuratorium gehört zu werden, wenn der Generalintendant Vorschlägen von ihrer Seite nicht Rechnung trägt. In diesem Falle sind die Betroffenen den diesbezüglichen Beratungen des Kuratoriums beizuziehen. (BGBl. Nr. 246/1984, Art. I Z 4)
 (6) Die Direktoren, Intendanten und Landesintendanten schlagen die Ausschreibung von Posten, die Aufnahme von geeignetem Personal sowie Personalbeförderungen, Kündigungen und Entlassungen jeweils für ihren Bereich nach Maßgabe der Geschäftsverteilung dem Generalintendanten vor. (BGBl. Nr. 246/1984, Art. I Z 4)
 
@@ -384,7 +396,7 @@ language_status: "official"
 § 24 (Entfällt; BGBl. Nr. 314/1981, Art. III Abs. 1 Z 2; Abschnitt A Art. III Abs. 2 Z 1 der Kundmachung BGBl. Nr. 379/1984)
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12011768","since":"1986-11-21","amended_by":"BGBl. Nr. 612/1986"} -->
+<!-- {"label":"§ 25","id":"NOR12017400","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
 
 **ABSCHNITT V**
 **Rechtliche und finanzielle Kontrolle**
@@ -403,8 +415,9 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 - 1. Personen, die nicht zum Nationalrat wählbar sind;
 - 2. Mitglieder des Kuratoriums, der Generalintendant, die Direktoren, die Intendanten und die Landesintendanten sowie Arbeitnehmer des Österreichischen Rundfunks;
 - 3. freie Mitarbeiter des Österreichischen Rundfunks, sofern sie diese Tätigkeit ständig und nicht bloß als wirtschaftlich unbedeutende Nebenbeschäftigung ausüben;
-- 4. Mitglieder der Bundesregierung oder einer Landesregierung sowie Staatssekretäre;
-- 5. Personen, die bereits zweimal in unmittelbarer Aufeinanderfolge Mitglieder der Kommission waren.
+- 4. Personen, die in einem Arbeits- oder Gesellschaftsverhältnis zu einem in- oder ausländischen Hörfunk- oder Fernsehveranstalter stehen, dessen Programme in Österreich empfangen werden können;
+- 5. Mitglieder der Bundesregierung oder einer Landesregierung sowie Staatssekretäre;
+- 6. Personen, die bereits zweimal in unmittelbarer Aufeinanderfolge Mitglieder der Kommission waren.
 (5) Hat ein Mitglied der Kommission drei aufeinanderfolgenden Einladungen zu einer Verhandlung ohne genügende Entschuldigung keine Folge geleistet, oder tritt bei einem Mitglied ein Ausschließungsgrund gemäß Abs. 4 nachträglich ein, so hat dies nach seiner Anhörung die Kommission durch Beschluß festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge.
 (6) Scheidet ein Mitglied der Kommission vorzeitig aus, so ist an seiner Stelle für den noch verbleibenden Rest der Amtsdauer ein neues Mitglied unter Bedachtnahme auf Abs. 3 zu ernennen.
 (7) Die Mitglieder der Kommission haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld, das von der Bundesregierung durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der von der Kommission zu besorgenden Aufgaben festzusetzen ist.
@@ -416,19 +429,23 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (2) Die Kommission entscheidet mit einfacher Stimmenmehrheit bei Anwesenheit von mindestens zwei Dritteln ihrer Mitglieder.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12010907","since":"1984-09-29"} -->
+<!-- {"label":"§ 27","id":"NOR12017401","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
 
 § 27. (1) Die Kommission entscheidet – soweit dafür nicht eine andere Verwaltungsbehörde oder ein Gericht zuständig ist – über die Verletzung von Bestimmungen dieses Bundesgesetzes
 - 1. auf Grund von Beschwerden
   - a) einer Person, die durch eine Rechtsverletzung unmittelbar geschädigt zu sein behauptet;
-  - b) eines Inhabers einer Rundfunk-(Fernsehrundfunk)Hauptbewilligung, sofern eine solche Beschwerde von mindestens 500 weiteren Inhabern einer derartigen Bewilligung unterstützt wird sowie
+  - b) eines Inhabers einer Rundfunk-(Fernsehrundfunk)Hauptbewilligung, sofern eine solche Beschwerde von mindestens 500 weiteren Inhabern einer derartigen Bewilligung unterstützt wird;
+  - c) einer Person, die begründet behauptet, durch eine unrichtige Tatsachendarstellung oder durch eine Verletzung des Rundfunkgesetzes in ihren Rechten verletzt zu sein.
 - 2. auf Antrag
   - a) des Bundes oder eines Landes;
   - b) der Hörer- und Sehervertretung;
   - c) des Kuratoriums.
 (2) Die Unterstützung einer Beschwerde gemäß Abs. 1 Z 1 lit. b ist durch eine Unterschriftenliste nachzuweisen, aus der die Identität der Personen, die die Beschwerde unterstützen, festgestellt werden kann.
-(3) Beschwerden sind innerhalb von sechs Wochen, gerechnet vom Zeitpunkt der behaupteten Verletzung dieses Bundesgesetzes, einzubringen.
-(4) Der Österreichische Rundfunk hat von allen seinen Sendungen Aufzeichnungen herzustellen und diese mindestens zehn Wochen aufzubewahren. Im Falle einer Aufforderung der Kommission hat er ihr die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies hat er jedermann, der daran ein rechtliches Interesse darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren. (BGBl. Nr. 314/1981, Art. III Abs. 1 Z 3)
+(3) Die Beschwerde gemäß Abs. 1 Z 1 lit. c hat neben der Behauptung der Verletzung durch eine unrichtige Tatsachendarstellung oder einer Verletzung des Rundfunkgesetzes jedenfalls folgende Angaben zu enthalten:
+- 1. Den Nachweis der tatsächlichen Empfangsmöglichkeit der Sendung, in der die behauptete Verletzung stattgefunden hat,
+- 2. die begründete Darlegung, in welchen Rechten sich der Beschwerdeführer verletzt erachtet und aus welchen Gründen.
+(4) Beschwerden sind innerhalb von sechs Wochen, gerechnet vom Zeitpunkt der behaupteten Verletzung dieses Bundesgesetzes, einzubringen. Offensichtlich unbegründete Beschwerden sind ohne weiteres Verfahren zurückzuweisen.
+(5) Der Österreichische Rundfunk hat von allen seinen Sendungen Aufzeichnungen herzustellen und diese mindestens zehn Wochen aufzubewahren. Im Falle einer Aufforderung der Kommission hat er ihr die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies hat er jedermann, der daran ein rechtliches Interesse darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren. (BGBl. Nr. 314/1981, Art. III Abs. 1 Z 3)
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12010908","since":"1984-09-29"} -->
@@ -446,10 +463,19 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (4) Die Kommission kann auf Veröffentlichung ihrer Entscheidung erkennen und dem Österreichischen Rundfunk auftragen, wann, in welcher Form und in welchem Programm diese Veröffentlichung zu erfolgen hat.
 (5) Die Entscheidungen der Kommission unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
 
-## § 30
-<!-- {"label":"§ 30","id":"NOR12014176","since":"1993-07-31","amended_by":"BGBl. Nr. 505/1993"} -->
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR12017402","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
 
-§ 30. (1) Auf das Verfahren der Kommission ist – soweit in diesem Bundesgesetz nicht anderes bestimmt ist – das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden. Dem Generalintendanten oder einem von ihm bestellten Vertreter kommt jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
+§ 29a. (1) Der Österreichische Rundfunk begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 500 000 S zu bestrafen, wenn er
+- 1. die Programmgrundsätze des § 2a verletzt oder
+- 2. den § 5 Abs. 4 bis 6, Abs. 7 zweiter Satz oder Abs. 8 bis 10 oder den §§ 5a bis 5g zuwiderhandelt.
+(2) Eine Verwaltungsübertretung gemäß Abs. 1 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
+(3) Verwaltungsstrafen gemäß Abs. 1 sind durch die Kommission in der gemäß § 28 ausgelosten Senatsbesetzung zu verhängen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12017403","since":"1999-01-01"} -->
+
+§ 30. (1) Auf das Verfahren der Kommission ist – soweit in diesem Bundesgesetz nicht anderes bestimmt ist – das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, in Verfahren wegen Verwaltungsübertretungen das Verwaltungsstrafgesetz 1991, BGBl. Nr. 52, anzuwenden. Dem Generalintendanten oder einem von ihm bestellten Vertreter kommt jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
 (2) Bei Beschwerden an die Kommission werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
 
 ## § 31
@@ -474,26 +500,35 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 32. Die Umwandlung der „Österreichischer Rundfunk Gesellschaft m. b. H.“ in den im § 1 Abs. 1 bezeichneten eigenen Wirtschaftskörper ist von allen bundesgesetzlich geregelten Gebühren und Abgaben befreit.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12014177","since":"1993-07-31","amended_by":"BGBl. Nr. 505/1993"} -->
+<!-- {"label":"§ 33","id":"NOR12017404","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
 
-§ 33. (1) Mit der Vollziehung dieses Bundesgesetzes sind, soweit sie nicht der Bundesregierung obliegt, nach Maßgabe des Bundesministeriengesetzes 1973 der Bundeskanzler, der Bundesminister für Finanzen, der Bundesminister für Justiz, der Bundesminister für soziale Verwaltung und der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
+§ 33. (1) Mit der Vollziehung dieses Bundesgesetzes sind, soweit sie nicht der Bundesregierung obliegt, nach Maßgabe des Bundesministeriengesetzes 1986, BGBl. Nr. 76, der Bundeskanzler, der Bundesminister für Finanzen, der Bundesminister für Justiz, der Bundesminister für Arbeit, Gesundheit und Soziales und der Bundesminister für Wissenschaft und Verkehr betraut.
 (2) Für die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung ist der Bundeskanzler zuständig.
-(3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-(4) § 2a, § 2b, § 2c, § 2d, § 5 Abs. 4 bis 8, § 5a, § 5b, § 5c, § 5d, § 5e, § 5f und § 5g in der Fassung des Bundesgesetzes BGBl. Nr. 505/1993. treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
----------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12017405","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
+
+§ 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12017406","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
+
+§ 35. Durch dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 1/1999 wird die Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr. L 298 vom 17. Oktober 1989, S 23, in der Fassung der Richtlinie 97/36/EG, ABl. Nr. L 202 vom 30. Juli 1997, S 60, umgesetzt.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12017407","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
+
+§ 36. § 2a Abs. 2 bis 4, § 2b Abs. 1, § 2d, § 5, § 5b Abs. 1 und Abs. 5, § 5d Abs. 1 und 2, § 5g Abs. 2 und 3, § 5f (Anm.: von Novelle nicht betroffen), § 5h, § 8, § 12 Abs. 4, § 25 Abs. 4, § 27 Abs. 1, 3, 4 und 5, § 29 Abs. 6 (Anm.: von Novelle nicht betroffen), § 29a, § 30 Abs. 1, § 32 (Anm.: von Novelle nicht betroffen), §§ 33 bis 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 1/1999 treten mit 1. Jänner 1999 in Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160079","since":"1993-07-31"} -->
+<!-- {"label":"Art. 2","id":"NOR12160103","since":"1999-01-01","amended_by":"BGBl. I Nr. 1/1999"} -->
 
 **Artikel II**
 **(Anm.: aus BGBl. Nr. 505/1993, zu § 5, BGBl. Nr. 379/1984)**
 (Anm.: Z 1 Änderung des § 5 des Rundfunkgesetzes)
 - 2. Mit Wirkung vom 1. Jänner 1997 ist in § 5 Abs. 6 die Wortfolge „25 Minuten pro Programm“ durch die Wortfolge „30 Minuten pro Programm“ zu ersetzen.
 - 3. Mit Wirkung vom 1. Jänner 1999 ist in § 5 Abs. 6 die Wortfolge „30 Minuten pro Programm“ durch die Wortfolge „35 Minuten pro Programm“ zu ersetzen.
-- 4. Mit Wirkung vom 1. Jänner 2001 gilt § 5 Abs. 6 mit der Maßgabe, daß Fernsehwerbung im Wochendurchschnitt die Dauer von 5 vH der täglichen Sendezeit pro Programm nicht überschreiten darf, wobei für die Ermittlung der Dauer der zulässigen Fernsehwerbung die tägliche Sendezeit unabhängig vom tatsächlichen Ausmaß mit höchstens 14 Stunden pro Tag und Programm angenommen wird.
-- 5. Mit Wirkung vom 1. Jänner 2000 entfällt in § 5 Abs. 4 der Satz „Werden im Hörfunk dieselben Werbesendungen zur gleichen Zeit in mehreren Programmen gesendet, so sind sie nicht mehrfach zu zählen.“ und ist in § 5 Abs. 5 die Wortfolge „die tägliche Dauer von insgesamt 120 Minuten“ durch die Wortfolge „die tägliche Dauer von insgesamt 172 Minuten“ zu ersetzen und folgender Satz 3 anzufügen:
-„In einem Programm dürfen Werbesendungen im Wochendurchschnitt 8 vH der täglichen Sendezeit nicht überschreiten.“
+(Anm.: Z 4 und Z 5 aufgehoben durch BGBl. I Nr. 1/1999)
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12160096","since":"1997-08-01"} -->
