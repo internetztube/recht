@@ -305,17 +305,10 @@ des Ruhegenusses.
 <!-- {"label":"§ 18a","id":"NOR40066967","since":"2004-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. Nr. 297/1995**
-§ 18a. (1) § 3 Abs. 1, § 4 Abs. 1 und § 6 sind auf Bundestheaterbedienstete, die vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer österreichischen Gebietskörperschaft aufgenommen worden sind und seither bis zum Zeitpunkt ihres Ausscheidens aus dem Dienststand oder ihres Todes ununterbrochen in einem Dienstverhältnis zu einer österreichischen Gebietskörperschaft stehen oder unter Wahrung der Anwartschaft auf Ruhegenuß nach diesem Bundesgesetz aus dem Dienstverhältnis ausgeschieden sind, mit folgenden Maßgaben anzuwenden:
+§ 18a. (1) Die §§ 3 Abs. 1, § 4 Abs. 1 und 5b Abs. 7 sind auf Bundestheaterbedienstete, die vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer österreichischen Gebietskörperschaft aufgenommen worden sind und seither bis zum Zeitpunkt ihres Ausscheidens aus dem Dienststand oder ihres Todes ununterbrochen in einem Dienstverhältnis zu einer österreichischen Gebietskörperschaft stehen oder unter Wahrung der Anwartschaft auf Ruhegenuß nach diesem Bundesgesetz aus dem Dienstverhältnis ausgeschieden sind, mit folgenden Maßgaben anzuwenden:
 - 1. Die zur Entstehung des Anspruches auf Ruhegenuß erforderliche Gesamtdienstzeit beträgt abweichend von § 3 Abs. 1 zehn Jahre.
 - 2. Bei der Anwendung des § 4 Abs. 1 tritt an die Stelle des Ausdrucks „15 Jahre“ der Ausdruck „zehn Jahre“ und an die Stelle des Ausdrucks „15 Dienstjahre“ der Ausdruck „zehn Dienstjahre“.
-- 3. Der Ruhegenuss beträgt abweichend von § 6 Abs. 1 bei einer ruhegenussfähigen Gesamtdienstzeit von zehn Jahren 50% der Ruhegenussbemessungsgrundlage und erhöht sich
-  - a) für jedes weitere nach den Bestimmungen des § 7 Abs. 1 Z 1 und 2 und Abs. 2 anrechenbare volle Dienstjahr als
-    - aa) Ballettmitglied oder Solosänger um 2,8%,
-    - bb) sonstiger Bundestheaterbediensteter um 2%,
-  - b) für jedes weitere nach den Bestimmungen des § 7 Abs. 1 Z 1 und 2 und Abs. 2 anrechenbare volle Dienstmonat als
-    - aa) Ballettmitglied oder Solosänger um 0,233%,
-    - bb) sonstiger Bundestheaterbediensteter um 0,167%
-der Ruhegenussbemessungsgrundlage. Das sich daraus ergebende Prozentausmaß ist auf zwei Kommastellen zu runden.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 71/2003)
 - 4. § 5b Abs. 7 ist mit der Maßgabe anzuwenden, dass die Ruhegenussbemessungsgrundlage bei Vorliegen einer als Ballettmitglied zurückgelegten Dienstzeit von 336 Monaten 71% der Ruhegenussermittlungsgrundlage nicht unterschreiten darf und sich dieser Prozentsatz für jeweils zwölf auf 336 fehlende Monate um einen Prozentpunkt vermindert, jedoch 62 nicht unterschreiten darf.
 (2) Ist am 1. Jänner 1996 bereits die Hälfte des
 - 1. für die nächste Vorrückung oder
@@ -396,15 +389,16 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 
 § 18f. (1) Ist der Ruhegenuß höher als der Vergleichsruhegenuß, gebührt keine Erhöhung des Ruhegenusses nach den Abs. 3 oder 4.
 (2) Ist der Vergleichsruhegenuß höher als der Ruhegenuß, ist die in den Abs. 3 oder 4 vorgesehene Vergleichsberechnung durchzuführen. Ergibt diese Vergleichsberechnung einen Erhöhungsbetrag, ist der Ruhegenuß um diesen Erhöhungsbetrag zu erhöhen.
-(3) Übersteigt der Vergleichsruhegenuß den Betrag von 2 034,8 Euro, so ist der Ruhegenuß wie folgt zu berechnen:
+(3) Übersteigt der Vergleichsruhegenuß den Betrag von 2 034,8 €, so ist der Ruhegenuß wie folgt zu berechnen:
 - 1. Zunächst ist der Ruhegenuß vom Vergleichsruhegenuß abzuziehen. Der sich daraus ergebende Betrag ist in einem auf drei Kommastellen gerundeten Prozentsatz des Vergleichsruhegenusses auszudrücken.
-- 2. Derjenige Teil des Vergleichsruhegenusses, der über dem Betrag von 2 034,8 Euro liegt, ist mit dem sich aus Z 1 ergebenden Prozentsatz zu multiplizieren.
+- 2. Derjenige Teil des Vergleichsruhegenusses, der über dem Betrag von 2 034,8 € liegt, ist mit dem sich aus Z 1 ergebenden Prozentsatz zu multiplizieren.
 - 3. Zu dem sich aus Z 2 ergebenden Betrag ist ein Betrag zu addieren, der 7% von 28 000 (Anm.: richtig: 2 034,8) entspricht.
 - 4. Ist der sich aus Z 1 ergebende Betrag höher als der sich aus Z 3 ergebende Betrag, so entspricht der Erhöhungsbetrag der Differenz zwischen den sich aus Z 1 und aus Z 3 ergebenden Beträgen. Andernfalls gebührt kein Erhöhungsbetrag.
-(4) Übersteigt der Vergleichsruhegenuß den Betrag von 2 034,8 Euro nicht, so ist der Ruhegenuß wie folgt zu berechnen:
-- 1. Vom Vergleichsruhegenuß ist zunächst der Betrag von 508,7 Euro abzuziehen und das Resultat durch die Zahl 21 802 zu dividieren.
+(4) Übersteigt der Vergleichsruhegenuß den Betrag von 2 034,8 € nicht, so ist der Ruhegenuß wie folgt zu berechnen:
+- 1. Vom Vergleichsruhegenuß ist zunächst der Betrag von 508,7 € abzuziehen und das Resultat durch die Zahl 21 802 zu dividieren.
 - 2. Das Ergebnis dieser Division ist auf drei Stellen zu runden und von der Zahl 1 abzuziehen.
 - 3. Ist der Ruhegenuß niedriger als das Produkt des Vergleichsruhegenusses mit der sich aus Z 2 ergebenden Zahl, so entspricht der Erhöhungsbetrag dieser Differenz. Andernfalls gebührt kein Erhöhungsbetrag.
+(4a) Der Erhöhungsbetrag nach den Abs. 2 bis 4 ist bei der Anwendung des § 6 Abs. 3 und des § 18j Abs. 2 beim Ruhegenuss nicht zu berücksichtigen.
 (5) Die in den Abs. 3 und 4 genannten Beträge sowie der Divisor in Abs. 4 Z 1 sind mit dem jeweiligen Anpassungsfaktor gemäß § 108 Abs. 5 und § 108f ASVG zu vervielfachen.
 
 ## § 18g
@@ -585,7 +579,7 @@ __________________________________________
 - 2. § 5 samt Überschrift in der Fassung des Art. XX Z 1, § 6 Abs. 3 in der Fassung des Art. XX Z 3, § 6a Abs. 4 in der Fassung des Art. XX Z 6, § 8 Abs. 1 in der Fassung des Art. XX Z 8, § 10 Abs. 1 und 3 in der Fassung der Art. XX Z 10 und 13, § 11 und § 18c Abs. 4 und 5 mit 1. Jänner 1998,
 - 3. § 18c Abs. 6 und 7 mit 1. Jänner 2000,
 - 4. die §§ 5 bis 5b samt Überschriften in der Fassung des Art. XX Z 2, § 6 Abs. 3 in der Fassung des Art. XX Z 4, § 6a Abs. 3, § 6a Abs. 4 in der Fassung des Art. XX Z 7, § 8 Abs. 1 in der Fassung des Art. XX Z 9, § 10 Abs. 1 bis 3 in der Fassung des Art. XX Z 11, 12 und 14 und § 18c Abs. 1 bis 3 mit 1. Jänner 2003.
-(15) Die §§ 18d bis 18f samt Überschrift treten mit 1. Jänner 2003 in Kraft und mit Ablauf des 30. Juni 2021 außer Kraft. Im Zeitraum vom 1. Jänner 2020 bis zum 30. Juni 2021 sind sie nur auf Bundestheaterbedienstete anzuwenden, die ihr 60. Lebensjahr vor dem 1. Dezember 2019 vollendet haben werden. Die genannten Bestimmungen sind auf Ruhe- oder Versorgungsgenüsse, bei deren Bemessung sie anzuwenden waren, auch nach dem Zeitpunkt des Außer-Kraft-Tretens weiter anzuwenden.
+(15) Die §§ 18d bis 18f samt Überschrift treten mit 1. Jänner 2003 in Kraft und mit Ablauf des 31. Dezember 2024 außer Kraft. Im Zeitraum vom 1. Jänner 2020 bis zum 31. Dezember 2024 sind sie nur auf Bundestheaterbedienstete anzuwenden, die ihr 60. Lebensjahr vor dem 1. Dezember 2019 vollendet haben. Die angeführten Bestimmungen sind auf Ruhe- und Versorgungsgenüsse, bei deren Bemessung sie anzuwenden waren, auch nach dem Zeitpunkt des Außer-Kraft-Tretens weiter anzuwenden.
 (16) Die Aufhebung des § 1 Abs. 4 durch das Bundesgesetz BGBl. I Nr. 127/1999 tritt mit 1. Juli 1998 in Kraft.
 (17) § 18f Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. Jänner 2003 in Kraft.
 (18) Es treten in Kraft:
