@@ -295,11 +295,11 @@ Artikel III
 (6) Entschädigungen gemäß den Abs. 1 bis 5 dürfen jeweils nur für die Dauer der Durchführung des Schulversuches gewährt werden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161232","since":"1972-12-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161244","since":"1973-10-01"} -->
 
-**Artikel IV**
-**(Anm.: aus BGBl. Nr. 214/1972, zu den §§ 16 und 17, BGBl. Nr. 54/1956)**
-Soweit für einzelne Gruppen von Beamten im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine günstigere Regelung für die Abgeltung von Überstunden besteht, als in den §§ 16 und 17 des Gehaltsgesetzes 1956 in der Fassung des Art. I Z 3 vorgesehen ist, bleiben diese Regelungen in Geltung.
+Artikel IV
+(Anm.: Zu § 51 Abs. 2 lit. a des Gehaltsgesetzes 1956, BGBl. Nr. 54)
+Die Bestimmungen des § 51 Abs. 2 lit. a zweiter Satz des Gehaltsgesetzes 1956 in der Fassung des Art. I Z 10 gelten ab 1. Oktober 1974 auch für die Kollegiengeldabgeltungen, die gemäß Art. IV Abs. 2 der 20. Gehaltsgesetz-Novelle, BGBl. Nr. 245/1970, gebühren.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161228","since":"1969-03-01"} -->
