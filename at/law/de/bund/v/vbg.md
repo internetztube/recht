@@ -934,8 +934,42 @@ in der Entlohnungsgruppe l 3 ................ 16 997S.
 ## § 44b
 <!-- {"label":"§ 44b","id":"NOR12101789","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
 
+§ 44b. (1) Vertragslehrern des Entlohnungsschemas II L, die an Polytechnischen Lehrgängen Deutsch bzw. Mathematik unterrichten, gebührt für die Dauer der Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
+- 1. 5 388 S, wenn sie in einer Schülergruppe oder Klasse leistungsdifferenzierten Unterricht erteilen,
+- 2. 6 732 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen leistungsdifferenzierten Unterricht erteilen.
+(2) Vertragslehrern des Entlohnungsschemas II L, die an Berufsschulen in den leistungsdifferenzierten Pflichtgegenständen im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts unterrichten, gebührt für die Dauer der Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
+- 1. 5 388 S, wenn sie in einer oder zwei,
+- 2. 6 732 S, wenn sie in drei oder vier,
+- 3. 7 440 S, wenn sie in fünf oder mehr
+Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
+
+## § 44c
+<!-- {"label":"§ 44c","id":"NOR12101790","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
+
+§ 44c. (1) Vertragslehrern (Vertragserziehern) des Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt - sofern nicht § 10 Abs. 9 BLVG anzuwenden ist - für die Dauer der Verwendung eine Erzieherzulage. Die Erzieherzulage beträgt jährlich
+in der Entlohnungsgruppe l 1 ........................... 32 262 S,
+in den Entlohnungsgruppen l 2a .......................... 28 498 S,
+in den Entlohnungsgruppen l 2b .......................... 23 690 S,
+in der Entlohnungsgruppe l 3 ........................... 17 796 S.
+§ 60a Abs. 3, 4, 8 und 9 des Gehaltsgesetzes 1956 ist sinngemäß
+anzuwenden.
+(2) Vertragslehrern des Entlohnungsschemas II L, die zwar nicht in
+dem im Abs. 1 angeführten Ausmaß, aber mindestens im Ausmaß von drei
+Achtel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder
+Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet
+werden, gebührt - sofern nicht § 10 Abs. 9 BLVG anzuwenden ist - für
+die Dauer der Verwendung eine Erzieherzulage im halben Ausmaß der im
+Abs. 1 angeführten Ansätze. § 60a Abs. 6 bis 9 des Gehaltsgesetzes
+1956 ist sinngemäß anzuwenden.
+(3) Vertragslehrern des Entlohnungsschemas II L, die mit weniger als
+dem Ausmaß von drei Achtel ihrer Lehrverpflichtung als Erzieher
+verwendet werden, gebührt keine Erzieherzulage.
+
+## § 44d
+<!-- {"label":"§ 44d","id":"NOR12101791","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
+
 Auszahlung der Jahresentlohnung und der Dienstzulagen
-§ 44b. (1) Die Jahresentlohnung ist in gleich hohen Teilbeträgen als Monatsentgelt auszuzahlen. Wird die Zeit der Hauptferien von der Dauer des Dienstverhältnisses nicht erfaßt, so gebührt dem Vertragslehrer an Stelle dieses Monatsentgeltes ein Monatsentgelt, das sich ergeben hätte, wenn für jeden Monat der Unterrichtserteilung ein Zehntel der Jahresentlohnung ausgezahlt worden wäre.
+§ 44d. (1) Die Jahresentlohnung ist in gleich hohen Teilbeträgen als Monatsentgelt auszuzahlen. Wird die Zeit der Hauptferien von der Dauer des Dienstverhältnisses nicht erfaßt, so gebührt dem Vertragslehrer an Stelle dieses Monatsentgeltes ein Monatsentgelt, das sich ergeben hätte, wenn für jeden Monat der Unterrichtserteilung ein Zehntel der Jahresentlohnung ausgezahlt worden wäre.
 (2) Abs. 1 gilt bei der Anwendung des § 8a Abs. 1 zweiter Satz für die Berechnung des monatlichen Teilbetrages der Dienstzulagen sinngemäß.
 
 ## § 45
