@@ -394,9 +394,11 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 § 53a. Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12131324","since":"1968-07-01"} -->
+<!-- {"label":"§ 54","id":"NOR40029470","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-§ 54. Dieses Bundesgesetz tritt mit 1. Juli 1968 in Kraft. Die Durchführungsverordnungen können bereits von dem seiner Kundmachung nachfolgenden Tag an erlassen werden; sie treten frühestens zugleich mit diesem Bundesgesetz in Kraft.
+§ 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1968 in Kraft. Die Durchführungsverordnungen können bereits von dem seiner Kundmachung nachfolgenden Tag an erlassen werden; sie treten frühestens zugleich mit diesem Bundesgesetz in Kraft.
+(2) § 45 Abs. 3 und § 47 Abs. 2 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft.
+(3) Zum in Abs. 2 bestimmten In-Kraft-Tretens-Zeitpunkt anhängige Verfahren sind nach der vor diesem Zeitpunkt in Kraft gestandenen Rechtslage durchzuführen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12131325","since":"1968-07-01"} -->
