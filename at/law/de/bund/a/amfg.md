@@ -226,6 +226,37 @@ und zwar im Falle der lit. c in der Höhe von höchstens 80 vH des letzten Brutt
 (2) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen nach den Vorschriften dieses Abschnittes zu berücksichtigen.
 (3) Soweit der Berechnung von Beihilfen der tatsächliche Aufwand zugrunde zu legen ist, können vom Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik die Beihilfen für Förderungsfälle, für die sich im Hinblick auf ihre Gleichartigkeit und Häufigkeit Durchschnittssätze ermitteln lassen, in Form von Pauschalbeträgen festgesetzt werden.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12095867","since":"1988-01-01"} -->
+
+Sozialversicherung der Beihilfenbezieher
+§ 25. (1) Personen, die eine Beihilfe gemäß § 20 Abs. 2 lit. c beziehen, sind, soweit die Abs. 2 bis 4 nicht anderes bestimmen, in der Arbeitslosen-, Kranken-, Unfall- und Pensionsversicherung pflichtversichert. Für diese Versicherungen gelten, soweit die §§ 25a bis 25c nicht anderes bestimmen, die Vorschriften des Arbeitslosenversicherungsgesetzes 1977 und des Allgemeinen Sozialversicherungsgesetzes über die gesetzliche Kranken-, Unfall- und Pensionsversicherung für Pflichtversicherte.
+(2) Bei Minderung des Entgeltsanspruches infolge der Einbeziehung in eine der im § 19 Abs. 1 lit. b genannten Maßnahmen hat das Landesarbeitsamt die auf den Dienstgeber und den Versicherten entfallenden Beiträge einzuzahlen, soweit sie dem Teil der Beitragsgrundlage entsprechen, der über das zustehende geminderte Entgelt hinausgeht.
+(3) Personen, die während einer Arbeitsunterbrechung infolge Urlaubes ohne Entgeltzahlung, sofern dieser Urlaub die Dauer eines Monates nicht überschreitet (§ 11 Abs. 3 lit. a des Allgemeinen Sozialversicherungsgesetzes), von den im § 19 Abs. 1 lit. b genannten Maßnahmen erfaßt werden und hiefür eine Beihilfe gemäß § 20 Abs. 2 lit. c beziehen, haben Anspruch auf Ersatz der gemäß § 53 Abs. 3 lit. c des Allgemeinen Sozialversicherungsgesetzes und der gemäß § 61 Abs. 6 lit. c des Arbeitslosenversicherungsgesetzes 1977 entrichteten Beiträge zur Sozialversicherung und zur Arbeitslosenversicherung durch die Arbeitsmarktverwaltung. Sie unterliegen hinsichtlich des Beihilfenbezuges nicht den Bestimmungen des Abs. 1.
+(4) Personen, die von Maßnahmen im Sinne des § 19 Abs. 1 lit. b erfaßt werden, gelten, sofern sie nicht schon gemäß Abs. 1 der Vollversicherung unterliegen, als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c des Allgemeinen Sozialversicherungsgesetzes, gleichgültig ob diese Maßnahmen von der Arbeitsmarktverwaltung selbst oder von einem von ihr damit betrauten Betrieb oder einer solchen Einrichtung durchgeführt werden.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR12095868","since":"1988-01-01"} -->
+
+§ 25a. (1) Der Beitrag zur Arbeitslosen-, Unfall- und Pensionsversicherung für nach § 25 Abs. 1 Versicherte ist mit dem Hundertsatz der allgemeinen Beitragsgrundlage zu bemessen, wie er jeweils für Dienstnehmer festgesetzt ist, die der Pensionsversicherung der Arbeiter zugehören.
+(2) Als allgemeine Beitragsgrundlage für nach § 25 Abs. 1 Versicherte gilt für die Krankenversicherung der doppelte Betrag und für die übrigen Pflichtversicherungen der einfache Betrag der Beihilfe.
+(3) Das Krankengeld für nach § 25 Abs. 1 Versicherte gebührt in der Höhe der letzten Beihilfe gemäß § 20 Abs. 2 lit. c. Als Wochengeld gebührt ein Betrag in der Höhe der um 80 vH erhöhten Beihilfe.
+(4) Personen, die während des Bezuges einer Beihilfe gemäß § 20 Abs. 2 lit. c erkranken, gebührt, wenn sie auf Grund der für die Krankenversicherung maßgebenden Bestimmungen in den ersten drei Tagen der Erkrankung kein Krankengeld erhalten oder sich in Anstaltspflege befinden und für Angehörige zu sorgen haben, jedoch kein Familiengeld erhalten, für diese Zeit die bisher bezogene Beihilfe.
+(5) Wenn Ansprüche auf Leistungen der Krankenversicherung davon abhängen, ob der Leistungsbezieher seinen Angehörigen aus seinem Entgelt Unterhalt geleistet hat, gilt die Beihilfe gemäß § 20 Abs. 2 lit. c als Entgelt.
+
+## § 25b
+<!-- {"label":"§ 25b","id":"NOR12095869","since":"1988-01-01"} -->
+
+§ 25b. (1) Die Bestimmungen des Allgemeinen Sozialversicherungsgesetzes über die Krankenversicherung beim Ausscheiden aus einer durch eine Beschäftigung begründeten Pflichtversicherung und anschließender Erwerbslosigkeit sind auf Personen, deren Beihilfenbezug endet, anzuwenden; der Anspruch der aus dem Beihilfenbezug ausgeschiedenen Personen auf die Pflichtleistungen der Krankenversicherungen durch eine Selbstversicherung (Abs. 2) bleibt unberührt.
+(2) Personen, die vor dem Beihilfenbezug krankenversichert waren, können nach dessen Ende die frühere Krankenversicherung freiwillig fortsetzen. Hiefür gelten die Bestimmungen des Allgemeinen Sozialversicherungsgesetzes über die Selbstversicherung in der Krankenversicherung.
+
+## § 25c
+<!-- {"label":"§ 25c","id":"NOR12095870","since":"1988-01-01"} -->
+
+§ 25c. (1) Die Beiträge zur Pflichtversicherung von Beihilfenbeziehern gemäß § 25 Abs. 1 werden aus Mitteln der Arbeitslosenversicherung bestritten.
+(2) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen wird den Trägern der gesetzlichen Krankenversicherung 50 vH der Aufwendungen für das Wochengeld ersetzt (§ 39a des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376).
+(3) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, haben die Dienststellen der Arbeitsmarktverwaltung zu erstatten. Der Bundesminister für Arbeit und Soziales kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge zur Arbeitslosen-, Kranken-, Unfall- und Pensionsversicherung erlassen.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12095871","since":"1976-07-01"} -->
 
@@ -306,6 +337,13 @@ tätig werden, kann eine Beihilfe gewährt werden.
 
 § 33. Die näheren Bestimmungen über die Gewährung von Beihilfen gemäß § 27 Abs. 1 lit. b und d sind vom Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik im Einvernehmen mit den Bundesministern für Finanzen und für Handel, Gewerbe und Industrie zu treffen.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR12095885","since":"1988-01-01","amended_by":"BGBl. Nr. 616/1987"} -->
+
+§ 34. (1) Begehren um Gewährung einer Beihilfe gemäß § 27 Abs. 1 und § 28c sind von jedem Arbeitsamt entgegenzunehmen. Über Begehren um Gewährung von Beihilfen befindet sich nach Anhörung des Verwaltungsausschusses, sofern die Gesamtsumme im Einzelfall den Betrag von 1 000 000 S nicht übersteigt, das nach dem Wohnsitz oder Aufenthalt des Beihilfenwerbers zuständige Landesarbeitsamt. Handelt es sich um eine Einrichtung oder einen Betrieb, befindet das nach dem Standort der Einrichtung bzw. des Betriebes zuständige Landesarbeitsamt, sofern der Arbeitsplatz aber außerhalb des Standortes der Einrichtung oder des Betriebes gelegen ist, das nach dem Arbeitsplatz zuständige Landesarbeitsamt. Übersteigt die Gesamtsumme im Einzelfall den Betrag von 1 000 000 S, befindet der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik, soweit es sich um Beihilfen gemäß § 27 Abs. 1 lit. a und b handelt, im Einvernehmen mit dem Bundesminister für Finanzen, dessen Äußerung zur Herstellung des Einvernehmens innerhalb von vier Wochen zu erfolgen hat, andernfalls die Zustimmung als gegeben anzunehmen ist. Wenn es besondere öffentliche Interessen wegen Gefahr im Verzuge erfordern, daß über Begehren unverzüglich befunden wird, können das Einvernehmen mit dem Bundesminister für Finanzen und die Anhörung des Verwaltungsausschusses entfallen. Über die getroffenen Maßnahmen ist dem Verwaltungsausschuß jedoch ehestmöglich zu berichten. Der Beirat für Arbeitsmarktpolitik ist in solchen Fällen im Wege des ständigen Ausschusses gemäß § 43 Abs. 2 anzuhören.
+(2) Das Landesarbeitsamt kann nach Anhörung des Verwaltungsausschusses seine Befugnis zur Gewährung von Beihilfen gemäß § 27 Abs. 1 lit. c hinsichtlich aller oder bestimmter, nach allgemeinen Kriterien umschriebener Beihilfenarten den Arbeitsämtern mit der Maßgabe übertragen, daß dies bei Beihilfen zur Deckung der erhöhten Kosten des Lebensunterhaltes bei getrennter Haushaltsführung nur gilt, sofern es sich um Begehren handelt, bei denen der arbeitsmarktpolitische Zweck eine sofortige Beihilfengewährung erfordert.
+(3) Die Vorschriften des § 24 Abs. 3 finden sinngemäß Anwendung.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12095886","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
 
@@ -351,6 +389,13 @@ tätig werden, kann eine Beihilfe gewährt werden.
 tätig werden, kann eine Beihilfe gewährt werden.
 (2) Die Beihilfe gemäß Abs. 1 kann als Zuschuß bis zur Höhe des entstehenden laufenden finanziellen Aufwandes, ausgenommen der Kosten für Investitionen, bis zu einem halben Jahr, in Fällen eines besonderen arbeitsmarktpolitischen Interesses bis zu einem Jahr gewährt werden. Sie kann bis zu einem weiteren Jahr verlängert werden, wenn der Verwirklichung des Aufgabenzieles besondere Schwierigkeiten entgegenstehen und der angestrebte arbeitsmarktpolitische Erfolg nur durch Weitergewährung erreicht werden kann.
 (3) Mit Aufgaben im Sinne des Abs. 1 können auch geeignete Fachleute für die im Abs. 2 genannten Zeiträume gegen Vergütung betraut werden. Durch diese Tätigkeit wird kein Dienstverhältnis zum Bund begründet.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12095892","since":"1988-01-01","amended_by":"BGBl. Nr. 616/1987"} -->
+
+§ 39. (1) Begehren um Gewährung einer Beihilfe gemäß § 35 Abs. 1 lit. a und b sowie § 38a sind von dem nach dem Standort des Betriebes bzw. der Einrichtung zuständigen Landesarbeitsamt, sofern der Arbeitsplatz aber außerhalb des Standortes des Betriebes oder der Einrichtung gelegen ist, von dem nach dem Arbeitsplatz zuständigen Landesarbeitsamt entgegenzunehmen. Begehren gemäß § 35 Abs. 1 lit. c sind von dem nach dem Wohnsitz oder Aufenthalt des Beihilfenwerbers zuständigen Landesarbeitsamt entgegenzunehmen.
+(2) Über Begehren um Gewährung von Beihilfen befindet nach Anhörung des Verwaltungsausschusses, sofern die Gesamtsumme im Einzelfall den Betrag von 1 000 000 S nicht übersteigt, das Landesarbeitsamt. In allen anderen Fällen befindet der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik im Einvernehmen mit den Bundesministern für Finanzen und für Handel, Gewerbe und Industrie, deren Äußerungen zur Herstellung des Einvernehmens bei Vorliegen von konjunkturellen oder betrieblichen Schwierigkeiten innerhalb von vier Wochen zu erfolgen haben, andernfalls die Zustimmung als gegeben anzunehmen ist. Wenn es besondere öffentliche Interessen wegen Gefahr im Verzuge erfordern, daß über Begehren unverzüglich befunden wird, können das Einvernehmen mit den Bundesministern für Finanzen und für Handel, Gewerbe und Industrie und die Anhörung des Verwaltungsausschusses entfallen. Über die getroffenen Maßnahmen ist dem Verwaltungsausschuß jedoch ehestmöglich zu berichten. Der Beirat für Arbeitsmarktpolitik ist in solchen Fällen im Wege des ständigen Ausschusses gemäß § 43 Abs. 2 anzuhören.
+(3) Die Vorschriften des § 24 Abs. 3 finden sinngemäß Anwendung.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12095895","since":"1973-05-01"} -->
@@ -443,6 +488,17 @@ zu bestimmen.
 (6) Die §§ 41 Abs. 5, 42 Abs. 2 und 3, 42a Abs. 1, 2 und 6 und § 43 sind sinngemäß anzuwenden.
 (7) Zur näheren Regelung der Tätigkeit der Vermittlungsausschüsse erläßt der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik eine Geschäftsordnung.
 
+## § 45
+<!-- {"label":"§ 45","id":"NOR12095902","since":"1988-01-01"} -->
+
+Abschnitt VI
+Allgemeine Bestimmungen
+Zusammenarbeit der Dienststellen der Arbeitsmarktverwaltung mit
+anderen Stellen
+§ 45. (1) Die Dienststellen der Arbeitsmarktverwaltung haben bei der Durchführung ihrer Aufgaben auf die Zusammenarbeit mit den Arbeitsinspektoraten und den sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörden, mit den Trägern der Sozialversicherung, den Krankenanstalten, den kollektivvertragsfähigen Körperschaften der Dienstgeber und der Dienstnehmer sowie mit den Organen der Arbeitnehmerschaft des Betriebes Bedacht zu nehmen.
+(2) Die Mitwirkung bei der Berechnung und die Zahlbarstellung der Beihilfen nach den §§ 19 und 20 dieses Bundesgesetzes obliegen nach Maßgabe des § 6 des Bundesrechenamtsgesetzes, BGBl. Nr. 123/1978, dem Bundesrechenamt. Generelle Änderungen in der Höhe dieser Beihilfen sind auf Mitteilung des Bundesministeriums für Arbeit und Soziales vom Bundesrechenamt vorzunehmen, sofern sie automationsunterstützt durchführbar sind.
+(3) Die näheren Bestimmungen über die Auszahlung der Beihilfen nach den §§ 19 und 20 dieses Bundesgesetzes werden durch Verordnung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen erlassen.
+
 ## § 45b
 <!-- {"label":"§ 45b","id":"NOR12095904","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
 
@@ -512,3 +568,11 @@ S. 903.
 (2) Der Beirat für Arbeitsmarktpolitik einschließlich seiner Ausschüsse, die Verwaltungs- und Vermittlungsausschüsse im Sinne dieses Bundesgesetzes sind spätestens mit Ablauf der nach den im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltenden Bestimmungen bestehenden Funktionsdauer der Mitglieder des Beirates für Arbeitsmarktpolitik einschließlich seiner Ausschüsse sowie der Verwaltungs- und Vermittlungsausschüsse, sofern eine Funktionsdauer nicht festgesetzt ist, bis spätestens zwölf Monate nach Inkrafttreten dieses Bundesgesetzes zu errichten.
 (3) Auf die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestellten Mitglieder des Beirates für Arbeitsmarktpolitik einschließlich seiner Ausschüsse, der Verwaltungs- und Vermittlungsauschüsse bei den Landesarbeitsämtern und Arbeitsämtern sind, sofern bundesgesetzlich nicht anders geregelt, die Bestimmungen dieses Bundesgesetzes anzuwenden.
 (4) Mit der Errichtung des Beirates für Arbeitsmarktpolitik einschließlich seiner Ausschüsse, der Verwaltungsausschüsse bei den Landesarbeitsämtern und der Vermittlungsausschüsse bei den Arbeitsämtern nach diesem oder einem anderen Bundesgesetz erlischt die Funktion des beim Bundesministerium für soziale Verwaltung bisher errichteten Beirates für Arbeitsmarktpolitik einschließlich seiner Ausschüsse sowie des bei einem Landesarbeitsamt bzw. Arbeitsamt bisher bestehenden Verwaltungsausschusses bzw. Vermittlungsausschusses und gleichzeitig damit auch die Tätigkeit der hiefür bestellten Mitglieder (Ersatzmitglieder).
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161206","since":"1988-01-01"} -->
+
+**Artikel IV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. Nr. 616/1987, zu § 25c, BGBl. Nr. 31/1969)**
+Die Verordnung gemäß § 25 c Abs. 3 des Arbeitsmarktförderungsgesetzes hat weiters vorzusehen, wie die Beiträge für jene Beihilfenempfänger, die im Zeitpunkt des Inkrafttretens der Verordnung eine Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c des Arbeitsmarktförderungsgesetzes beziehen, abzurechnen sind, und wie die entsprechenden Meldungen zu erstatten sind. Abweichend von den Vorschriften des Allgemeinen Sozialversicherungsgesetzes ist für die Erstattung dieser Meldungen nach Möglichkeit ein automationsunterstütztes Verfahren vorzusehen und auf schriftliche Einzelmeldungen zu verzichten.
