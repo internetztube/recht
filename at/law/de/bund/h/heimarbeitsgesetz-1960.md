@@ -338,6 +338,14 @@ dem Österreichischen Statistischen Zentralamt in Wien, den nach dem örtlichen 
 **Auskunft über Entgelte**
 § 51. Auftraggeber, Zwischenmeister, Mittelspersonen und Heimarbeiter sind verpflichtet, über alle die Arbeits- und Lieferungsbedingungen berührenden Fragen den Arbeitsinspektoraten, den Heimarbeitskommissionen, den Entgeltberechnungsausschüssen und der Berufungskommission sowie deren Organen Auskunft zu geben, auf Verlangen in Ausgabe- und Abrechnungsnachweise und sonstige für die Entgeltermittlung notwendige Unterlagen Einsicht zu gewähren und, sofern es erforderlich ist, diese sowie Arbeitsstücke und Stoffproben vorzulegen.
 
+## § 52
+<!-- {"label":"§ 52","id":"NOR12094793","since":"1992-10-30","amended_by":"BGBl. Nr. 836/1992"} -->
+
+Überwachung der Entgeltzahlung
+§ 52. (1) Das Arbeitsinspektorat hat, unbeschadet der Bestimmung des Abs. 3, die Einhaltung der durch gesetzliche Vorschriften, Heimarbeitsgesamtvertrag, Heimarbeitstarif (Kollektivvertrag, Tarifordnung) oder Einzelvertrag festgesetzten Arbeits- und Lieferungsbedingungen zu überwachen; hiebei hat das Arbeitsinspektorat auch zu prüfen, ob nicht eine Unterentlohnung vorliegt.
+(2) Eine Unterentlohnung liegt vor, wenn infolge Anwendung unrichtiger Entgeltsätze im Vergleich zu dem nach diesem Bundesgesetze, nach Heimarbeitsgesamtvertrag oder Heimarbeitstarif (Kollektivvertrag, Tarifordnung) oder, wenn solche Regelungen nicht bestehen, nach Einzelvertrag gebührenden Entgelt ein geringeres Entgelt gezahlt wurde oder die Ansprüche auf Feiertagsentgelt, Urlaubsentgelt, Abfindung, Entgelt gemäß § 25, Weihnachtsremuneration oder Urlaubszuschuß nicht ordnungsgemäß erfüllt wurden.
+(3) Stellt das Arbeitsinspektorat eine Unterentlohnung fest, so hat es den Auftraggeber (Zwischenmeister, Mittelsperson) aufzufordern, den Minderbetrag nachzuzahlen und dem Arbeitsinspektorat innerhalb einer von diesem festzusetzenden angemessenen Frist den Zahlungsnachweis vorzulegen.
+
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12094794","since":"1961-04-27"} -->
 
