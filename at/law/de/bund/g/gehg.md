@@ -573,7 +573,7 @@ des Monatsbezuges.
 (5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ausscheidens des Beamten aus dem Dienstverhältnis zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12103724","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 28","id":"NOR12104439","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 ABSCHNITT II
 Beamte der Allgemeinen Verwaltung und in handwerklicher Verwendung
@@ -591,49 +591,49 @@ der Verwendungsgruppe D - die Dienstklassen III und IV,
 der Verwendungsgruppe E - die Dienstklasse III.
 Der Beamte ist bei seiner Anstellung in die Dienstklasse III einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Beamte bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar in eine höhere, für seine Verwendungsgruppe vorgesehene Dienstklasse eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Beamten Bedacht zu nehmen.
 (3) Das Gehalt beträgt
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Dienstklasse III
----------------------------------------------------------------------
-I in der Verwendungsgruppe
-in der I----------------------------------------------------------
-Gehalts- I E D C B A
-stufe I----------------------------------------------------------
-I Schilling
----------------------------------------------------------------------
-1 9 370 9 892 10 416 11 986 15 469
-2 9 514 10 127 10 729 12 377 -
-3 9 658 10 364 11 043 12 770 -
-4 9 801 10 599 11 357 13 161 -
-5 9 944 10 834 11 671 13 553 -
-6 10 088 11 068 11 986 13 956 -
-7 10 233 11 305 12 298 14 371 -
-8 10 376 11 540 12 612 - -
-9 10 520 11 777 12 926 - -
-10 10 665 12 010 13 240 - -
-11 10 809 12 247 13 553 - -
-12 10 953 12 481 13 875 - -
-13 11 095 12 716 - - -
-14 11 240 12 952 - - -
-15 11 384 13 189 - - -
-16 11 529 13 424 - - -
-17 11 671 14 057 - - -
-18 11 816 - - - -
----------------------------------------------------------------------
-I in der Dienstklasse
-in der I----------------------------------------------------------
-Gehalts- I IV V VI VII VIII IX
-stufe I----------------------------------------------------------
-I Schilling
----------------------------------------------------------------------
-1 - - 22 414 27 451 37 293 53 412
-2 - 18 918 23 112 28 365 39 299 56 440
-3 14 726 19 619 23 807 29 275 41 303 59 466
-4 15 425 20 313 24 721 31 280 44 332 62 496
-5 16 122 21 014 25 633 33 284 47 356 65 523
-6 16 820 21 711 26 541 35 291 50 384 68 550
-7 17 519 22 414 27 451 37 293 53 412 -
-8 18 221 23 112 28 365 39 299 56 440 -
-9 18 918 23 807 29 275 41 303 - -
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+in der -----------------------------------------------------
+Gehalts- E D C B A
+stufe -----------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 9 720 10 242 10 766 12 336 15 819
+2 9 864 10 477 11 079 12 727 -
+3 10 008 10 714 11 393 13 120 -
+4 10 151 10 949 11 707 13 511 -
+5 10 294 11 184 12 021 13 903 -
+6 10 438 11 418 12 336 14 306 -
+7 10 583 11 655 12 648 14 721 -
+8 10 726 11 890 12 962 - -
+9 10 870 12 127 13 276 - -
+10 11 015 12 360 13 590 - -
+11 11 159 12 597 13 903 - -
+12 11 303 12 831 14 225 - -
+13 11 445 13 066 - - -
+14 11 590 13 302 - - -
+15 11 734 13 539 - - -
+16 11 879 13 774 - - -
+17 12 021 14 407 - - -
+18 12 166 - - - -
+--------------------------------------------------------------------
+in der Dienstklasse
+--------------------------------------------------------------------
+in der IV V VI VII VIII IX
+Gehalts- ------------------------------------------------------
+stufe Schilling
+--------------------------------------------------------------------
+1 - - 22 764 27 801 37 643 53 762
+2 - 19 268 23 462 28 715 39 649 56 790
+3 15 076 19 969 24 157 29 625 41 653 59 816
+4 15 775 20 663 25 071 31 630 44 682 62 846
+5 16 472 21 364 25 983 33 634 47 706 65 873
+6 17 170 22 061 26 891 35 641 50 734 68 900
+7 17 869 22 764 27 801 37 643 53 762 -
+8 18 571 23 462 28 715 39 649 56 790 -
+9 19 268 24 157 29 625 41 653 - -
 (4) Das Gehalt beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 1. In der Dienstklasse IV beginnt das Gehalt in den Verwendungsgruppen D und C mit der Gehaltsstufe 3, in der Verwendungsgruppe B mit der Gehaltsstufe 4 und in der Verwendungsgruppe A mit der Gehaltsstufe 5. In der Dienstklasse V beginnt das Gehalt in den Verwendungsgruppen C und B mit der Gehaltsstufe 2 und in der Verwendungsgruppe A mit der Gehaltsstufe 3. In der Dienstklasse VI beginnt das Gehalt in der Verwendungsgruppe A mit der Gehaltsstufe 2. Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; Abs. 2 letzter Halbsatz ist auch in diesen Fällen anzuwenden.
 
 ## § 29
@@ -753,7 +753,7 @@ eine Omnibuslenkerzulage von 642 S.
 (2) Von der Omnibuslenkerzulage und dem der Omnibuslenkerzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12103730","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 39","id":"NOR12104440","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 UNTERABSCHNITT B
 Beamte in handwerklicher Verwendung
@@ -766,31 +766,31 @@ und IV,
 der Verwendungsgruppen P 3 bis P 5 - die Dienstklasse III.
 § 28 Abs. 2 zweiter und dritter Satz ist sinngemäß anzuwenden.
 (3) Das Gehalt beträgt in der Dienstklasse III
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Verwendungsgruppe
-in der ----------------------------------------------------------
-Gehalts- P 1 P 2 P 3 P 4 P 5
-stufe ----------------------------------------------------------
+in der -----------------------------------------------------
+Gehalts- P1 P2 P3 P4 P5
+stufe -----------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 10 416 10 154 9 892 9 630 9 370
-2 10 729 10 416 10 127 9 815 9 514
-3 11 043 10 677 10 364 9 997 9 658
-4 11 357 10 939 10 599 10 181 9 801
-5 11 671 11 201 10 834 10 364 9 944
-6 11 986 11 463 11 068 10 545 10 088
-7 12 298 11 722 11 305 10 729 10 233
-8 12 612 11 986 11 540 10 913 10 376
-9 12 926 12 247 11 777 11 095 10 520
-10 13 240 12 507 12 010 11 279 10 665
-11 13 553 12 770 12 247 11 463 10 809
-12 13 875 13 032 12 481 11 645 10 953
-13 14 202 13 294 12 716 11 828 11 095
-14 14 542 13 553 12 952 12 010 11 240
-15 - 13 820 13 189 12 195 11 384
-16 - 14 093 13 424 12 377 11 529
-17 - 14 626 14 057 12 560 11 671
-18 - - - 12 744 11 816
+--------------------------------------------------------------------
+1 10 766 10 504 10 242 9 980 9 720
+2 11 079 10 766 10 477 10 165 9 864
+3 11 393 11 027 10 714 10 347 10 008
+4 11 707 11 289 10 949 10 531 10 151
+5 12 021 11 551 11 184 10 714 10 294
+6 12 336 11 813 11 418 10 895 10 438
+7 12 648 12 072 11 655 11 079 10 583
+8 12 962 12 336 11 890 11 263 10 726
+9 13 276 12 597 12 127 11 445 10 870
+10 13 590 12 857 12 360 11 629 11 015
+11 13 903 13 120 12 597 11 813 11 159
+12 14 225 13 382 12 831 11 995 11 303
+13 14 552 13 644 13 066 12 178 11 445
+14 14 892 13 903 13 302 12 360 11 590
+15 - 14 170 13 539 12 545 11 734
+16 - 14 443 13 774 12 727 11 879
+17 - 14 976 14 407 12 910 12 021
+18 - - - 13 094 12 166
 (4) Für das Gehalt der Dienstklasse IV sind die im § 28 Abs. 3 für diese Dienstklasse vorgesehenen Gehaltsstufen und Gehaltsansätze maßgebend.
 (5) Das Gehalt beginnt, soweit im folgenden nichts anderes bestimmt ist, mit der Gehaltsstufe 1. In der Dienstklasse IV beginnt das Gehalt mit der Gehaltsstufe 3. Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und die künftige Verwendung des Beamten Bedacht zu nehmen.
 
@@ -817,39 +817,37 @@ Richteramtsanwärter und Richter
 § 41. Die besoldungsrechtlichen Sonderbestimmungen für Richteramtsanwärter und Richter sind im Richterdienstgesetz geregelt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12103731","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 42","id":"NOR12104441","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 UNTERABSCHNITT B
 Staatsanwälte
 -------------
 Gehalt
-§ 42. (1) Das Gehalt des Staatsanwaltes wird durch die
-Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt und
-beträgt
----------------------------------------------------------------------
+§ 42. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt
+--------------------------------------------------------------------
 in der Gehaltsgruppe
-in der -------------------------------------------------------
+in der -----------------------------------------------------
 Gehalts- I II III
-stufe -------------------------------------------------------
+stufe -----------------------------------------------------
 Schilling
----------------------------------------------------------------------
-1 18 486 - -
-2 20 700 - -
-3 22 917 - -
-4 25 134 - -
-5 27 350 - -
-6 29 566 - -
-7 31 785 - -
-8 33 999 34 183 -
-9 36 216 36 402 39 136
-10 38 431 38 617 41 353
-11 40 649 40 834 45 786
-12 42 865 43 051 52 436
-13 45 080 47 482 54 651
-14 47 297 51 914 56 868
-15 49 511 56 345 59 083
-16 51 729 58 563 61 301
-Das Gehalt des Leiters der Generalprokuratur beträgt 67 152 S.
+--------------------------------------------------------------------
+1 18 836 - -
+2 21 050 - -
+3 23 267 - -
+4 25 484 - -
+5 27 700 - -
+6 29 916 - -
+7 32 135 - -
+8 34 349 34 533 -
+9 36 566 36 752 39 486
+10 38 781 38 967 41 703
+11 40 999 41 184 46 136
+12 43 215 43 401 52 786
+13 45 430 47 832 55 001
+14 47 647 52 264 57 218
+15 49 861 56 695 59 433
+16 52 079 58 913 61 651
+Das Gehalt des Leiters der Generalprokuratur beträgt 67 502 S.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe I: Staatsanwälte, Erste Stellvertreter des Leiters einer Staatsanwaltschaft, Leiter einer Staatsanwaltschaft;
 - 2. Gehaltsgruppe II: Stellvertreter des Leiters einer Oberstaatsanwaltschaft, Erste Stellvertreter des Leiters einer Oberstaatsanwaltschaft, Leiter einer Oberstaatsanwaltschaft;
@@ -917,7 +915,7 @@ satz
 § 47. Wird ein Beamter einer anderen Besoldungsgruppe zum Staatsanwalt ernannt, so richten sich seine Gehaltsstufe und sein allfälliger Anspruch auf eine Dienstalterszulage nach der Zeit, die für seine Vorrückung als Staatsanwalt gemäß § 42 Abs. 6 maßgebend gewesen wäre.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12103733","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 48","id":"NOR12104442","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 ABSCHNITT IV
 Hochschullehrer
@@ -926,30 +924,30 @@ Gehalt
 § 48. (1) Auf den Gehalt des Universitäts(Hochschul)assistenten sind die Bestimmungen über den Gehalt der Lehrer der Verwendungsgruppe L 1 anzuwenden.
 (2) Dem Universitäts(Hochschul)assistenten, der eine tatsächliche Verwendungsdauer von mehr als sechs Jahren als Universitäts(Hochschul)assistent aufweist, gebührt eine ruhegenußfähige Dienstzulage im Ausmaß eines Vorrückungsbetrages. Diese Dienstzulage erhöht sich auf zweieinhalb Vorrückungsbeträge ab dem der Erlangung der Lehrbefugnis als Universitäts(Hochschul)dozent (an künstlerischen Hochschulen und in jenen Fächern, in denen eine Habilitation nicht möglich ist, ab der Erlangung einer gleichzuwertenden Befähigung) folgenden Monatsersten.
 (3) Der Gehalt der Universitäts(Hochschul)professoren beträgt:
----------------------------------------------------------------------
-I für
---------------------------------------------------------
-in der I Außerordentliche I Ordentliche
-Gehalts- I Universitätsprofessoren I Universitäts(Hoch-
-stufe I I schul)professoren
---------------------------------------------------------
-I Schilling
----------------------------------------------------------------------
-1 26 141 34 554
-2 27 001 36 278
-3 27 858 38 002
-4 28 717 39 726
-5 29 578 42 018
-6 31 108 44 331
-7 32 828 47 335
-8 34 554 50 344
-9 36 278 53 350
-10 38 002 56 360
-11 39 726 -
-12 42 018 -
-13 44 331 -
-14 47 335 -
-15 50 344 -
+--------------------------------------------------------------------
+für
+-----------------------------------------------------
+in der Außerordentliche Ordentliche
+Gehalts- Universitätsprofessoren Universitäts(Hochschul)
+stufe professoren
+-----------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 26 491 34 904
+2 27 351 36 628
+3 28 208 38 352
+4 29 067 40 076
+5 29 928 42 368
+6 31 458 44 681
+7 33 178 47 685
+8 34 904 50 694
+9 36 628 53 700
+10 38 352 56 710
+11 40 076 -
+12 42 368 -
+13 44 681 -
+14 47 685 -
+15 50 694 -
 (4) Der Gehalt des Universitäts(Hochschul)professors beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 1.
 (5) Wird ein Universitätsassistent zum außerordentlichen
 Universitätsprofessor ernannt, so gebühren ihm die Gehaltsstufe und
@@ -1120,38 +1118,38 @@ gemäß § 48 Abs. 2,
 (3) Wird ein ehemaliger Universitäts(Hochschul)assistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Haushaltszulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12103735","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 55","id":"NOR12104443","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 ABSCHNITT V
 Lehrer
 ------
 Gehalt
 § 55. (1) Das Gehalt des Lehrers wird durch die Verwendungsgruppe und durch die Gehaltsstufe bestimmt und beträgt:
----------------------------------------------------------------------
-in in der Verwendungsgruppe
-der --------------------------------------------------------------
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+in der -------------------------------------------------------------
 Ge- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
-halts- --------------------------------------------------------------
+halts- -------------------------------------------------------------
 stufe Schilling
----------------------------------------------------------------------
-1 11 592 12 893 13 829 14 335 14 193 15 272 - 19 038
-2 11 815 13 166 14 049 14 564 14 662 15 769 17 441 19 038
-3 12 034 13 435 14 266 14 793 15 127 16 270 18 087 19 038
-4 12 255 13 706 14 496 15 023 15 600 16 767 18 730 20 762
-5 12 477 13 987 14 724 15 252 16 065 17 264 19 662 22 485
-6 12 825 14 728 15 636 16 168 17 003 18 266 21 229 24 210
-7 13 362 15 479 16 554 17 084 17 976 19 481 22 800 25 933
-8 13 905 16 235 17 471 18 000 18 946 20 695 24 370 27 655
-9 14 475 16 988 18 388 18 918 20 069 22 101 25 936 29 381
-10 15 060 17 741 19 307 19 835 21 191 23 506 27 505 31 108
-11 15 649 18 492 20 223 20 748 22 315 24 912 29 074 32 828
-12 16 235 19 534 21 319 21 848 23 435 26 318 30 644 34 554
-13 16 819 20 571 22 415 22 944 24 562 27 723 32 212 36 278
-14 17 406 21 612 23 511 24 038 25 683 29 130 33 781 38 002
-15 18 221 22 650 24 611 25 139 26 805 30 534 35 351 39 726
-16 19 032 23 690 25 708 26 236 27 930 31 942 36 918 42 018
-17 19 848 24 727 26 800 27 330 29 054 33 349 38 494 44 312
-18 - - - - - - 40 672 46 605
+--------------------------------------------------------------------
+1 11 942 13 243 14 179 14 685 14 543 15 622 - 19 388
+2 12 165 13 516 14 399 14 914 15 012 16 119 17 791 19 388
+3 12 384 13 785 14 616 15 143 15 477 16 620 18 437 19 388
+4 12 605 14 056 14 846 15 373 15 950 17 117 19 080 21 112
+5 12 827 14 337 15 074 15 602 16 415 17 614 20 012 22 835
+6 13 175 15 078 15 986 16 518 17 353 18 616 21 579 24 560
+7 13 712 15 829 16 904 17 434 18 326 19 831 23 150 26 283
+8 14 255 16 585 17 821 18 350 19 296 21 045 24 720 28 005
+9 14 825 17 338 18 738 19 268 20 419 22 451 26 286 29 731
+10 15 410 18 091 19 657 20 185 21 541 23 856 27 855 31 458
+11 15 999 18 842 20 573 21 098 22 665 25 262 29 424 33 178
+12 16 585 19 884 21 669 22 198 23 785 26 668 30 994 34 904
+13 17 169 20 921 22 765 23 294 24 912 28 073 32 562 36 628
+14 17 756 21 962 23 861 24 388 26 033 29 480 34 131 38 352
+15 18 571 23 000 24 961 24 489 27 155 30 884 35 701 40 076
+16 19 382 24 040 26 058 26 586 28 280 32 292 37 268 42 368
+17 20 198 25 077 27 150 27 680 29 404 33 699 38 844 44 662
+18 - - - - - - 41 022 46 955
 (2) Das Gehalt des Lehrers beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1, in der Verwendungsgruppe L 1 jedoch mit der Gehaltsstufe 2. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Lehrer bei der Anstellung als Lehrer durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Lehrers Bedacht zu nehmen.
 (3) § 10 Abs. 1 Z 1 und § 10 Abs. 3 sind auf Lehrer mit der Abweichung anzuwenden, daß an die Stelle des Kalenderjahres das Schuljahr tritt. Als Schuljahr gilt der Zeitraum vom 1. September bis zum 31. August.
 
@@ -1591,31 +1589,30 @@ Vergütung für Unterrichtspraktika
 § 64. Wird ein Beamter des Schulaufsichtsdienstes zum Lehrer ernannt, so ist er bei der Überstellung so zu behandeln, als ob er bei der Ernennung zum Beamten des Schulaufsichtsdienstes zum Lehrer der Verwendungsgruppe L 1 ernannt worden oder in dieser Verwendungsgruppe geblieben wäre. Wird ein Beamter des Schulaufsichtsdienstes in die Verwendungsgruppe der Lehrer überstellt, in der er sich vor seiner Ernennung befunden hat, so gebührt ihm jedenfalls die Gehaltsstufe und allfällige Dienstalterszulage, die er erreicht hätte, wenn er in seiner Verwendungsgruppe als Lehrer geblieben wäre.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12103745","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 65","id":"NOR12104444","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 ABSCHNITT VI
 Beamte des Schulaufsichtsdienstes
 ---------------------------------
 Gehalt
-§ 65. (1) Das Gehalt des Beamten des Schulaufsichtsdienstes wird
-(1) Das Gehalt des Beamten des Schulaufsichtsdienstes wird durch die Verwendungsgruppe und durch die Gehaltsstufe bestimmt und beträgt:
--------------+-------------------------------------------------------
-I in der Verwendungsgruppe
-in der I--------------------+----------------------------------
-Gehalts- I S 2 I S 1
-stufe I--------------------+----------------------------------
-I Schilling
--------------+-------------------------------------------------------
-1 26 409 33 287
-2 27 700 35 183
-3 28 990 37 079
-4 30 277 38 973
-5 31 567 40 870
-6 33 725 42 765
-7 35 883 44 967
-8 38 041 47 166
-9 40 202 49 691
-10 42 361 52 221
+§ 65. (1) Das Gehalt des Beamten des Schulaufsichtsdienstes wird durch die Verwendungsgruppe und durch die Gehaltsstufe bestimmt und beträgt:
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+in der -----------------------------------------------------
+Gehalts- S 2 S 1
+stufe -----------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 26 759 33 637
+2 28 050 35 533
+3 29 340 37 429
+4 30 627 39 323
+5 31 917 41 220
+6 34 075 43 115
+7 36 233 45 317
+8 38 391 47 516
+9 40 552 50 041
+10 42 711 52 571
 (2) Der Gehalt des Beamten beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 1. Wird ein Landeslehrer zum Beamten des Schulaufsichtsdienstes ernannt, so gebührt ihm die Gehaltsstufe, die ihm zukäme, wenn er vor seiner Anstellung als Beamter des Schulaufsichtsdienstes Bundeslehrer gewesen wäre. In sonstigen Fällen kann dem Beamten des Schulaufsichtsdienstes bei seiner Anstellung, wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Beamten Bedacht zu nehmen.
 (3) Beamten der Verwendungsgruppe S 1, die durch sechs Jahre dieser Verwendungsgruppe angehören, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 1 240 S. Diese Zulage erhöht sich auf 2 480 S, wenn diese Beamten der Verwendungsgruppe S 1 durch zwölf Jahre angehören und zwei Jahre in der höchsten Gehaltsstufe verbracht haben. In die Zeiträume von sechs und zwölf Jahren sind einzurechnen:
 - 1. Zeiten, in denen der Beamte mit der Funktion eines Landesschulinspektors betraut war (§ 71),
@@ -1685,26 +1682,26 @@ Betrauung mit Aufgaben der Schulaufsicht
 (3) Lehrern, die im schulpsychologischen Dienst bei den Schulbehörden des Bundes in leitender Funktion tätig sind, gebührt eine Dienstzulage, für die Abs. 1 und 2 sinngemäß anzuwenden sind.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12103746","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 72","id":"NOR12104445","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 ABSCHNITT VII
 Wachebeamte
 -----------
 Gehalt und Dienstalterszulage
 § 72. (1) Für die Wachebeamten der Verwendungsgruppe W 3 ist die Dienstklasse III vorgesehen. Das Gehalt dieser Wachebeamten beträgt:
----------------------------------------------------------------------
-in der Gehaltsstufe I Schilling
----------------------------------------------------------------------
-1 10 023
-2 10 174
-3 10 324
-4 10 473
-5 10 623
-6 10 990
-7 11 233
-8 11 477
-9 11 718
-10 11 961
+--------------------------------------------------------------------
+in der Gehaltsstufe Schilling
+--------------------------------------------------------------------
+1 10 373
+2 10 524
+3 10 674
+4 10 823
+5 10 973
+6 11 340
+7 11 583
+8 11 827
+9 12 068
+10 12 311
 Im übrigen gelten für das Gehalt der Wachebeamten die Bestimmungen des Abschnittes II mit der Abweichung, daß die Verwendungsgruppe W 2 der Verwendungsgruppe C und die Verwendungsgruppe W 1 der Verwendungsgruppe B entspricht und daß für Wachebeamte der Verwendungsgruppe W 1 die Dienstklassen III bis VIII in Betracht kommen.
 (2) Es sind sinngemäß anzuwenden:
 - 1. § 29 (mit Ausnahme der Z 2) auf Wachebeamte der Verwendungsgruppen W 1 und W 2,
@@ -1893,31 +1890,31 @@ eine Truppendienstzulage von 861 S.
 (3) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12103754","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 78","id":"NOR12104447","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 UNTERABSCHNITT B
 Zeitverpflichtete Soldaten
 --------------------------
 Gehalt
 § 78. (1) Das Gehalt des zeitverpflichteten Soldaten wird durch die Verwendungsgruppe, Dienststufe und Gehaltsstufe bestimmt und beträgt:
-----------+----------------------------------------------------------
-I in der Verwendungsgruppe
-I------------------------------+---------------------------
-I H 4 I H 3
-in der I------------------------------+---------------------------
-Gehalts- I in der Dienststufe
-stufe I----------------------------------------------------------
-I 1 2 3 4 5 6 7
-I----------------------------------------------------------
-I Schilling
-----------+----------------------------------------------------------
-1 8 843 9 064 9 179 9 289 9 856 - -
-2 8 893 9 116 9 230 9 338 9 967 10 004 10 040
-3 8 944 9 166 9 280 9 392 10 079 10 116 10 153
-4 8 994 9 216 9 331 9 442 10 191 10 199 10 324
-5 9 045 9 268 9 381 9 491 10 301 10 420 10 545
-6 9 149 9 370 9 483 9 595 10 524 10 645 10 771
-7 9 250 9 472 9 585 9 697 10 747 10 869 10 993
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+-------------------------------------------------------------
+in der H 4 H 3
+Ge- -------------------------------------------------------------
+halts- in der Dienststufe
+stufe -------------------------------------------------------------
+1 2 3 4 5 6 7
+-------------------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 9 193 9 414 9 529 9 639 10 206 - -
+2 9 243 9 466 9 580 9 688 10 317 10 354 10 390
+3 9 294 9 516 9 630 9 742 10 429 10 466 10 503
+4 9 344 9 566 9 681 9 792 10 541 10 549 10 674
+5 9 395 9 618 9 731 9 841 10 651 10 770 10 895
+6 9 499 9 720 9 833 9 945 10 874 10 995 11 121
+7 9 600 9 822 9 935 10 047 11 097 11 219 11 343
 (2) Den zeitverpflichteten Soldaten ist die Zeit des Präsenzdienstes für die Vorrückung anzurechnen. Die Bestimmungen des § 12 sind auf sie nicht anzuwenden.
 (3) § 30a ist auf zeitverpflichtete Soldaten anzuwenden.
 (4) Die §§ 30b und 30c sind auf zeitverpflichtete Soldaten sinngemäß mit der Maßgabe anzuwenden, daß
@@ -1993,7 +1990,7 @@ Sterbekostenbeitrag
 (2) Sind anspruchsberechtigte gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teile den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tode gepflegt haben.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR12104083","since":"1990-01-01","amended_by":"BGBl. Nr. 344/1989"} -->
+<!-- {"label":"§ 82a","id":"NOR12104448","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 ABSCHNITT IX
 Beamte der Post- und Telegraphenverwaltung
@@ -2001,35 +1998,59 @@ Beamte der Post- und Telegraphenverwaltung
 Anwendungsbereich und Gehalt
 § 82a. (1) Dieser Abschnitt ist auf die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung anzuwenden.
 (2) Das Gehalt des Beamten der Post- und Telegraphenverwaltung wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
--------+-------------------------------------------------------------
-in I in der Verwendungsgruppe
-der I------------------------------------------------------------
-Ge- I PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
-halts- I------------------------------------------------------------
-stufe I Schilling
--------+-------------------------------------------------------------
-1 11 040 11 549 11 668 12 084 12 084 13 752 13 752 13 752 16 770
-2 11 141 11 675 11 834 12 228 12 228 14 059 14 059 14 059 16 770
-3 11 249 11 823 12 021 12 419 13 086 14 426 14 426 14 426 16 770
-4 11 363 11 993 12 230 12 659 13 132 14 855 14 864 14 864 17 673
-5 11 485 12 186 12 461 12 943 13 264 15 339 15 372 15 756 18 629
-6 11 611 12 403 12 715 13 278 13 483 15 878 15 948 16 344 19 639
-7 11 744 12 640 12 991 13 658 13 789 16 471 16 598 17 021 20 705
-8 11 883 12 901 13 289 14 087 14 180 17 118 17 314 17 785 21 825
-9 12 029 13 185 13 610 14 562 14 660 17 820 18 101 18 640 22 996
-10 12 182 13 490 13 951 15 085 15 225 18 578 18 957 19 584 24 223
-11 12 340 13 817 14 315 15 656 15 877 19 388 19 885 20 616 25 506
-12 12 504 14 169 14 701 16 275 16 616 20 254 20 884 21 738 26 840
-13 12 676 14 543 15 110 16 940 17 443 21 173 21 951 22 951 28 231
-14 12 853 14 938 15 540 17 652 18 355 22 146 23 086 24 251 29 676
-15 13 037 15 358 15 992 18 413 19 354 23 173 24 292 25 641 31 173
-16 13 228 15 798 16 466 19 220 20 441 24 257 25 569 27 122 32 725
-17 13 424 16 262 16 963 20 076 21 613 25 395 26 915 28 690 34 333
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+in der -------------------------------------------------------------
+Ge- PT 9 PT 8 PT 7 PT 6 PT 5
+halts- -------------------------------------------------------------
+stufe Schilling
+--------------------------------------------------------------------
+1 11 390 11 899 12 018 12 434 12 434
+2 11 491 12 025 12 184 12 578 12 578
+3 11 599 12 173 12 371 12 769 13 436
+4 11 713 12 343 12 580 13 009 13 482
+5 11 835 12 536 12 811 13 293 13 614
+6 11 961 12 753 13 065 13 628 13 833
+7 12 094 12 990 13 341 14 008 14 139
+8 12 233 13 251 13 639 14 437 14 530
+9 12 379 13 535 13 960 14 912 15 010
+10 12 532 13 840 14 301 15 435 15 575
+11 12 690 14 167 14 665 16 006 16 227
+12 12 854 14 519 15 051 16 625 16 966
+13 13 026 14 893 15 460 17 290 17 793
+14 13 203 15 288 15 890 18 002 18 705
+15 13 387 15 708 16 342 18 763 19 704
+16 13 578 16 148 16 816 19 570 20 791
+17 13 774 16 612 17 313 20 426 21 963
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+in der -------------------------------------------------------------
+Ge- PT 4 PT 3 PT 2 PT 1
+halts- -------------------------------------------------------------
+stufe Schilling
+--------------------------------------------------------------------
+1 14 102 14 102 14 102 17 120
+2 14 409 14 409 14 409 17 120
+3 14 776 14 776 14 776 17 120
+4 15 205 15 214 15 214 18 023
+5 15 689 15 722 16 106 18 979
+6 16 228 16 298 16 694 19 989
+7 16 821 16 948 17 371 21 055
+8 17 468 17 664 18 135 22 175
+9 18 170 18 451 18 990 23 346
+10 18 928 19 307 19 934 24 573
+11 19 738 20 235 20 966 25 856
+12 20 604 21 234 22 088 27 190
+13 21 523 22 301 23 301 28 581
+14 22 496 23 436 24 601 30 026
+15 23 523 24 642 25 991 31 523
+16 24 607 25 919 27 472 33 075
+17 25 745 27 265 29 040 34 683
 (3) Den im § 229 Abs. 4 BDG 1979 angeführten Beamten gebührt während der Zeit ihrer innerbetrieblichen Ausbildung zu dem gemäß Abs. 2 in Betracht kommenden Gehalt eine ruhegenußfähige Ergänzungszulage von 2 401 S. Diese Ergänzungszulage erhöht sich nach zweijähriger Verwendung auf 2 618 S.
 (4) Das Gehalt des Beamten der Post- und Telegraphenverwaltung beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten der Post- und Telegraphenverwaltung bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und die künftige Verwendung des Beamten Bedacht zu nehmen.
 (5) An Stelle des im Abs. 2 für die Verwendungsgruppe PT 1 vorgesehenen Gehaltes gebührt
-- 1. den Leitern einer Gruppe der Generaldirektion für die Post- und Telegraphenverwaltung und dem Leiter der Post- und Telegraphendirektion für Wien, Niederösterreich und Burgenland ein Gehalt im Ausmaß von 79 000 S und
-- 2. den Leitern der übrigen Post- und Telegraphendirektionen ein Gehalt im Ausmaß von 75 000 S.
+- 1. den Leitern einer Gruppe der Generaldirektion für die Post- und Telegraphenverwaltung und dem Leiter der Post- und Telegraphendirektion für Wien, Niederösterreich und Burgenland ein Gehalt im Ausmaß von 79 350 S und
+- 2. den Leitern der übrigen Post- und Telegraphendirektionen ein Gehalt im Ausmaß von 75 350 S.
 (6) Für die im Abs. 5 Z 1 oder 2 angeführten Beamten gelten durch das Gehalt alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Für diese Beamten gelten 20 vH des Gehaltes als Abgeltung für zeitliche Mehrleistungen. Die §§ 82 b bis 82 d sind auf diese Beamten nicht anzuwenden.
 (7) Wird ein im Abs. 5 Z 1 oder 2 angeführter Beamter auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12 a Abs. 9 nicht in Betracht.''
 
@@ -2317,93 +2338,100 @@ ABSCHNITT X
 (3) § 75 Abs. 4 ist auf die dem Anwendungsbereich des Heeresdisziplinargesetzes 1985 unterliegenden Beamten, die nach § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, sinngemäß anzuwenden.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12103761","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 86","id":"NOR12104449","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 § 86. (1) Die Zeit, die ein Beamter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
 (2) Ein Beamter, der dem im Abs. 1 umschriebenen Personenkreis angehört, kann durch Vorrückung die nachstehenden weiteren Gehaltsstufen erreichen:
 1. Beamte der Allgemeinen Verwaltung, Wachebeamte und
 Berufsoffiziere
 a) in den Verwendungsgruppen E und D
----------------------------------------------------------------------
-in der in der
-Verwendungsgruppe E, Verwendungsgruppe D,
+--------------------------------------------------------------------
+in der Verwendungsgruppe E, in der Verwendungsgruppe D,
 Dienstklasse III Dienstklasse III
----------------------------------------------------------------------
-die Gehalts- Schilling die Gehalts- Schilling
-stufe stufe
----------------------------------------------------------------------
-19 11 960 18 14 726
-20 12 103 19 15 425
+--------------------------------------------------------------------
+die Gehaltsstufe Schilling die Gehaltsstufe Schilling
+--------------------------------------------------------------------
+19 12 310 18 15 076
+20 12 453 19 15 775
 b) in den Verwendungsgruppen A, H 1, B, W 1, H 2, C und W 2
----------------------------------------------------------------------
+--------------------------------------------------------------------
 die Gehaltsstufe
-in der ---------------------------------------------------------
+in der -----------------------------------------------------
 Dienst- 10 9 7
-klasse ---------------------------------------------------------
+klasse -----------------------------------------------------
 Schilling
----------------------------------------------------------------------
-IV 20 313 - -
-V 24 721 - -
-VI 31 280 - -
-VII 44 332 - -
-VIII - 59 466 -
-IX - - 71 577
+--------------------------------------------------------------------
+IV 20 663 - -
+V 25 071 - -
+VI 31 630 - -
+VII 44 682 - -
+VIII - 59 816 -
+IX - - 71 927
 2. Beamte in handwerklicher Verwendung
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Dienstklasse
-----------------------------------------------------------
-IV III
-die ----------------------------------------------------------
-Gehalts- P 1 P 2 P 3 P 4 P 5
-stufe ----------------------------------------------------------
+-----------------------------------------------------
+in der IV III
+Gehalts- -----------------------------------------------------
+stufe P1 P2 P3 P4 P5
+-----------------------------------------------------
 Schilling
----------------------------------------------------------------------
-10 20 313 - - - -
-18 - 15 166 14 726 - -
-19 - 15 711 15 425 12 927 11 960
-20 - - - 13 112 12 103
+--------------------------------------------------------------------
+10 20 663 - - - -
+18 - 15 516 15 076 - -
+19 - 16 061 15 775 13 277 12 310
+20 - - - 13 462 12 453
 3. Universitäts(Hochschul)professoren
----------------------------------------------------------------------
-I für
---------------------------------------------------------
-in der I Außerordentliche I Ordentliche
-Gehalts- I Universitätsprofessoren I Universitäts(Hoch-
-stufe I I schul)professoren
---------------------------------------------------------
-I Schilling
----------------------------------------------------------------------
-11 - 59 364
-16 53 350 -
+--------------------------------------------------------------------
+für
+-----------------------------------------------------
+in der Außerordentliche Ordentliche
+Gehalts- Universitätsprofessoren Universitäts(Hochschul)
+stufe professoren
+-----------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+11 - 59 714
+16 53 700 -
 4. Lehrer
----------------------------------------------------------------------
+--------------------------------------------------------------------
 in der Verwendungsgruppe
-die --------------------------------------------------------------
+die -------------------------------------------------------------
 Ge- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
-halts- --------------------------------------------------------------
+halts- -------------------------------------------------------------
 stufe Schilling
----------------------------------------------------------------------
-18 20 661 25 769 27 901 28 430 30 179 34 758 - -
-19 21 473 26 806 28 998 29 527 31 301 36 163 42 851 48 898
-20 - - - - - - 45 027 51 190
+--------------------------------------------------------------------
+18 21 011 26 119 28 251 28 780 30 529 35 108 - -
+19 21 823 27 156 29 348 29 877 31 651 36 513 43 201 49 248
+20 - - - - - - 45 377 51 540
 5. Beamte des Schulaufsichtsdienstes
--------------+-------------------------------------------------------
-I in der Verwendungsgruppe
-die I--------------------+----------------------------------
-Gehalts- I S 2 I S 1
-stufe I--------------------+----------------------------------
-I Schilling
--------------+-------------------------------------------------------
-11 44 522 54 748
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+die -----------------------------------------------------
+Gehalts- S 2 S 1
+stufe -----------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+11 44 872 55 098
 6. Beamte der Post- und Telegraphenverwaltung
--------+-------------------------------------------------------------
-in I in der Verwendungsgruppe
-der I------------------------------------------------------------
-Ge- I PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
-halts- I------------------------------------------------------------
-stufe I Schilling
--------+-------------------------------------------------------------
-18 13 620 16 726 17 459 20 931 22 785 26 532 28 261 30 259 35 939
-19 13 815 17 190 17 957 - - - - - -
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+in der -------------------------------------------------------------
+Ge- PT 9 PT 8 PT 7 PT 6 PT 5
+halts- -------------------------------------------------------------
+stufe Schilling
+--------------------------------------------------------------------
+18 13 970 17 076 17 809 21 281 23 135
+19 14 165 17 540 18 307 - -
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+in der -------------------------------------------------------------
+Ge- PT 4 PT 3 PT 2 PT 1
+halts- -------------------------------------------------------------
+stufe Schilling
+--------------------------------------------------------------------
+18 26 882 28 611 30 609 36 289
+19 - - - -"
 Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Dienstalterszulage außer Betracht zu lassen.
 (3) Staatsanwälten, die dem im Abs. 1 umschriebenen Personenkreis angehören, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 075 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 (4) Abs. 3 ist auch auf die im § 43 Abs. 2 genannten Staatsanwälte anzuwenden, wenn ihre gemäß § 42 Abs. 6 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Erhöhung des Gehaltes gemäß Abs. 3 erforderliche Dauer erreicht.
@@ -2565,36 +2593,36 @@ stufe
 (5) In der Zeit vom 1. Jänner 1984 bis zum 31. Dezember 1985 ist der Bemessung der Dienstzulage nach § 48 Abs. 2 des Gehaltsgesetzes 1956 anstelle des Vorrückungsbetrages von der Gehaltsstufe 17 auf die Gehaltsstufe 18, der sich aus Abs. 3 ergibt, der Vorrückungsbetrag von der Gehaltsstufe 17 auf die Gehaltsstufe 18 zugrundezulegen, der sich gemäß § 55 Abs. 1 des Gehaltsgesetzes 1956 für die Lehrer der Verwendungsgruppe L 1 ergibt.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161497","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"Art. 4","id":"NOR12161522","since":"1990-04-01","amended_by":"BGBl. Nr. 179/1990"} -->
 
 Artikel IV
 (Anm.: Zu § 48 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
 (1) Einem Universitäts(Hochschul)assistenten, der sich vor dem 1. Jänner 1978 im Dienststand befunden hat, gebührt zu seinem Gehalt gemäß § 48 Abs. 1 des Gehaltsgesetzes 1956 eine ruhegnußfähige Ergänzungszulage auf den jeweiligen Gehalt der entsprechenden Gehaltsstufe des Gehaltes gemäß Abs. 3.
-(2) Einem Universitäts(Hochschul)assistenten, der vor dem 1. Jänner 1978 im Bezug einer Verwendungszulage gemäß § 30a Abs. 1 Z 2 des Gehaltsgesetzes 1956 im Zusammenhang mit § 48 Abs. 8 des Gehaltsgesetzes 1956 in der bis zum 31. Dezember 1977 geltenden Fassung stand, gebührt ab 1. Jänner 1978 zu seinem Gehalt und einer allfälligen ruhegenußfähigen Ergänzungszulage gemäß Abs. 1 eine weitere ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen der jeweiligen Dienstzulage gemäß § 48 Abs. 2 des Gehaltsgesetzes 1956 und der ihm vor dem 1. Jänner 1978 zuerkannten Verwendungszulage. Bei der Ermittlung der vor dem 1. Jänner 1978 zuerkannten Verwendungszulage ist der auf volle Schillingbeträge gerundete durchschnittliche Vorrückungsbetrag zwischen den Gehaltsstufen 8 und 13 aus dem Gehalt gemäß Abs. 3 heranzuziehen.
+2) Einem Universitäts(Hochschul)assistenten, der vor dem 1. Jänner 1978 im Bezug einer Verwendungszulage gemäß § 30a Abs. 1 Z 2 des Gehaltsgesetzes 1956 im Zusammenhang mit § 48 Abs. 8 des Gehaltsgesetzes 1956 in der bis zum 31. Dezember 1977 geltenden Fassung stand, gebührt ab 1. Jänner 1978 zu seinem Gehalt und einer allfälligen ruhegenußfähigen Ergänzungszulage gemäß Abs. 1 eine weitere ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen der jeweiligen Dienstzulage gemäß § 48 Abs. 2 des Gehaltsgesetzes 1956 und der ihm vor dem 1. Jänner 1978 zuerkannten Verwendungszulage. Bei der Ermittlung der vor dem 1. Jänner 1978 zuerkannten Verwendungszulage ist der auf volle Schillingbeträge gerundete durchschnittliche Vorrückungsbetrag zwischen den Gehaltsstufen 8 und 13 aus dem Gehalt gemäß Abs. 3 heranzuziehen.
 (3) Der Berechnung der Ergänzungszulage ist folgender Gehalt zugrunde zu legen:
----------------------------------------------------------------------
-I Gehalt
-Gehaltsstufe I----------------------------------
-I Schilling
----------------------------------------------------------------------
-2 17 038
-3 17 038
-4 17 038
-5 17 038
-6 18 293
-7 20 791
-8 22 045
-9 23 298
-10 24 546
-11 25 801
-12 27 051
-13 28 304
-14 29 555
-15 30 806
-16 31 354
-17 31 896
-18 1. und 2. Jahr 32 438
-18 ab 3. Jahr 32 983
+--------------------------------------------------------------------
+Gehalt
+-----------------------------------------
+Gehaltsstufe Schilling
+--------------------------------------------------------------------
+2 17 388
+3 17 388
+4 17 388
+5 17 388
+6 18 643
+7 21 141
+8 22 395
+9 23 648
+10 24 896
+11 26 151
+12 27 401
+13 28 654
+14 29 905
+15 31 156
+16 31 704
+17 32 246
+18 1. und 2. Jahr 32 788
+18 ab 3. Jahr 33 333
 (4) (Anm.: Aufgehoben durch Art. XI Z 5 des Bundesgesetzes BGBl. Nr. 306/1981)
 
 ## Art. 5
