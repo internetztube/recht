@@ -30,3 +30,12 @@ language_status: "official"
 
 **Zumutbarkeit geförderter Arbeiten**
 § 40. Im Falle einer Förderung nach diesem Bundesgesetz finden die Bestimmungen des § 4 Abs. 4 und des § 8 Abs. 2 und 3 Mietrechtsgesetz auch auf Objekte Anwendung, für die sie nach § 1 Abs. 4 Mietrechtsgesetz nicht gelten würden.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12161770","since":"1988-07-30"} -->
+
+**Abschnitt II**
+**Andere gebührenrechtliche Bestimmungen**
+**Artikel I**
+**(Anm.: aus BGBl. Nr. 407/1988, zu § 42 Abs. 1 und 2, BGBl. Nr. 483/1984)**
+§ 53 Abs. 1 und 2 Wohnbauförderungsgesetz 1984, BGBl. Nr. 482, in der Fassung des Bundesgesetzes BGBl. Nr. 340/1987, § 42 Abs. 1 und 2 Wohnhaussanierungsgesetz, BGBl. Nr. 483/1984, in der Fassung des Bundesgesetzes BGBl. Nr. 559/1985 und § 13 Abs. 1 Startwohnungsgesetz, BGBl. Nr. 264/1982, in der Fassung des Bundesgesetzes BGBl. Nr. 483/1984, sind nur noch auf jene Fälle anzuwenden, für die die Förderungszusicherung vor dem 1. Jänner 1988 erfolgt ist oder der begünstigte Zweck vor diesem Zeitpunkt nachgewiesen wurde.
