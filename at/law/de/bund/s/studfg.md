@@ -939,7 +939,7 @@ Vollziehung
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12127847","since":"1998-05-16","amended_by":"BGBl. I Nr. 71/1998"} -->
+<!-- {"label":"§ 78","id":"NOR12127354","since":"1998-06-19","amended_by":"BGBl. I Nr. 77/1998"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -954,3 +954,4 @@ Vollziehung
 (9) Die §§ 27 Abs. 3 und 49 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 (10) Der § 3 Abs. 5, der § 20 Abs. 1, der § 49 Abs. 1 und der § 78 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/1998 treten mit 1. März 1998 in Kraft.
 (11) Der § 6 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/1998 tritt mit 1. September 1998 in Kraft.
+(12) Der § 30 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/1998 tritt mit 1. Jänner 1999 in Kraft.
