@@ -793,11 +793,12 @@ zum Europäischen Parlament gleichzeitig mit anderen Wahlen
 § 90. Mit der Vollziehung der §§ 2 Abs. 1 und 2 sowie 89 Abs. 7 ist die Bundesregierung, mit der Vollziehung des § 89 Abs. 1 bis 6 sind je nach ihrem Wirkungsbereich der Bundesminister für Inneres und der Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung der übrigen Bestimmungen dieses Artikels mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres und hinsichtlich des § 46 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung betraut. Die Vollziehung des § 86 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40045302","since":"2003-10-29","amended_by":"BGBl. I Nr. 90/2003"} -->
+<!-- {"label":"§ 91","id":"NOR40054259","since":"2003-12-31","amended_by":"BGBl. I Nr. 89/2004"} -->
 
 **In-Kraft-Treten**
 § 91. (1) Die §§ 16 Abs. 4, 31 Abs. 5 und 6, 45 Abs. 3, 48 Abs. 3, 50 Abs. 2, 52 Abs. 4 und 61 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
 (2) § 10, § 29, § 30 Abs. 2 und 3, § 39 Abs. 6, § 59 Abs. 2, § 61 Abs. 5 erster Satz und § 90 letzter Satz sowie die Anlage 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2003 treten mit 1. Jänner 2004 in Kraft.
+(3) § 27 Abs. 1 und § 28 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2003 treten mit 1. Jänner 2004 in Kraft. § 59 Abs. 3, § 66 Abs. 2, 3 und 4, § 68 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2003 treten gleichzeitig mit dem Beschluss des Rates der Europäischen Union vom 25. Juni 2002 (2002/772/EG, Euratom) zur Änderung des Akts zur Einführung allgemeiner unmittelbarer Wahlen der Abgeordneten des Europäischen Parlaments im Anhang zum Beschluss 76/787/EGKS, EWG, Euratom in Kraft; gleichzeitig tritt § 89 samt Überschrift außer Kraft. Der Bundeskanzler hat diesen Zeitpunkt im Bundesgesetzblatt I kundzumachen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12015745","since":"1996-03-15"} -->
