@@ -539,9 +539,9 @@ nicht übersteigen.
 <!-- {"label":"§ 45","id":"NOR40034950","since":"1999-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **ABSCHNITT VII**
-**Pensionsanpassung**
+**Pensionsanpassung und Anpassung der Renten aus der Unfallversicherung**
 **Aufwertungszahl, Aufwertungsfaktoren, Beitragsbelastungsfaktor, Anpassungsrichtwert, Anpassungsfaktor**
-§ 45. Die nach den Vorschriften des Abschnittes VIa des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes ermittelte und kundgemachte Aufwertungszahl, die Aufwertungsfaktoren, der Beitragsbelastungsfaktor und der Anpassungsrichtwert gelten auch für die Pensionsversicherung nach diesem Bundesgesetz; der Bundesminister für Arbeit und Soziales hat den für den Bereich des Allgemeinen Sozialversicherungsgesetzes durch Verordnung festgesetzten Anpassungsfaktor auch für den Bereich dieses Bundesgesetzes für verbindlich zu erklären.
+§ 45. Die nach den Vorschriften des Abschnittes VIa des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes ermittelte und kundgemachte Aufwertungszahl, die Aufwertungsfaktoren, der Beitragsbelastungsfaktor und der Anpassungsrichtwert gelten auch für die Pensionsversicherung nach diesem Bundesgesetz; der Bundesminister für Arbeit und Soziales hat den für den Bereich des Allgemeinen Sozialversicherungsgesetzes durch Verordnung festgesetzten Anpassungsfaktor auch für den Bereich dieses Bundesgesetzes für verbindlich zu erklären. Für die Anpassung der Renten aus der Unfallversicherung gilt § 108g ASVG sinngemäß.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40006064","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
@@ -1521,13 +1521,13 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 - 2. die Wartezeit erfüllt ist (§ 111) und
 - 3. er (sie) am Stichtag (§ 104 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension oder eine vorzeitige Alterspension bei langer Versicherungsdauer nach diesem Bundesgesetz oder nach dem Allgemeinen Sozialversicherungsgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz erfüllt hat.
 (2) Nach Anfall einer Pension aus einem Versicherungsfall des Alters nach diesem Bundesgesetz, nach dem Allgemeinen Sozialversicherungsgesetz mit Ausnahme des Knappschaftssoldes oder nach dem Gewerblichen Sozialversicherungsgesetz sowie nach dem Anfall einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit nach dem Allgemeinen Sozialversicherungsgesetz oder aus dem Versicherungsfall der Erwerbsunfähigkeit nach dem Gewerblichen Sozialversicherungsgesetz kann ein Anspruch auf Erwerbsunfähigkeitspension nicht mehr entstehen.
-(3) Ein Pensionsbezieher, dem Maßnahmen der Rehabilitation gewährt worden sind (§ 149 Abs. 1), hat Anspruch auf Erwerbsunfähigkeitspension, wenn
-- 1. durch diese Maßnahmen das im § 149 Abs. 3 angestrebte Ziel erreicht wurde;
+(3) Ein Pensionsbezieher, dem Maßnahmen der Rehabilitation gewährt worden sind (§ 150 Abs. 1), hat Anspruch auf Erwerbsunfähigkeitspension, wenn
+- 1. durch diese Maßnahmen das im § 150 Abs. 3 angestrebte Ziel erreicht wurde;
 - 2. er als erwerbsunfähig im Sinne des § 124 Abs. 3 gilt;
 - 3. er während des Anspruches auf Pension mindestens 36 Beitragsmonate der Pflichtversicherung durch eine selbständige Erwerbstätigkeit erworben hat und
 - 4. er zu dieser Erwerbstätigkeit durch die Rehabilitation in der Unfallversicherung oder in der Pensionsversicherung nach diesem Bundesgesetz befähigt wurde.
 Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 104 Abs. 1 Z. 2 entsprechend.
-(4) Wurden Maßnahmen der Rehabilitation gewährt und wurde durch diese Maßnahmen das im § 149 Abs. 3 angestrebte Ziel erreicht, fällt die Erwerbsunfähigkeitspension mit dem Monatsersten weg, ab dem das im Monat gebührende Erwerbseinkommen, zu der der Pensionsbezieher durch die Rehabilitation befähigt wurde, das Zweifache der Bemessungsgrundlage und die jeweils geltende Höchstbeitragsgrundlage (§ 23 Abs. 9) übersteigt. Ist die Pension aus diesem Grund weggefallen, so lebt sie auf die dem Versicherungsträger erstattete Anzeige mit dem Ersten des Monats wieder auf, in dem das Erwerbseinkommen unter die genannten Grenzbeträge abgesunken ist.
+(4) Wurden Maßnahmen der Rehabilitation gewährt und wurde durch diese Maßnahmen das im § 150 Abs. 3 angestrebte Ziel erreicht, fällt die Erwerbsunfähigkeitspension mit dem Monatsersten weg, ab dem das im Monat gebührende Erwerbseinkommen, zu der der Pensionsbezieher durch die Rehabilitation befähigt wurde, das Zweifache der Bemessungsgrundlage und die jeweils geltende Höchstbeitragsgrundlage (§ 23 Abs. 9) übersteigt. Ist die Pension aus diesem Grund weggefallen, so lebt sie auf die dem Versicherungsträger erstattete Anzeige mit dem Ersten des Monats wieder auf, in dem das Erwerbseinkommen unter die genannten Grenzbeträge abgesunken ist.
 
 ## § 124
 <!-- {"label":"§ 124","id":"NOR40034978","since":"1999-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
@@ -1535,7 +1535,7 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 104 Abs. 1 
 **Begriff der Erwerbsunfähigkeit**
 § 124. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 337/1993)
-(3) Wurden dem (der) Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 149 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er (sie) auch als erwerbsunfähig, wenn seine (ihre) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, zu der die Rehabilitation den Versicherten (die Versicherte) befähigt hat und die er (sie) zuletzt durch mindestens 36 Kalendermonate ausgeübt hat. Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
+(3) Wurden dem (der) Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 150 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er (sie) auch als erwerbsunfähig, wenn seine (ihre) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, zu der die Rehabilitation den Versicherten (die Versicherte) befähigt hat und die er (sie) zuletzt durch mindestens 36 Kalendermonate ausgeübt hat. Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
 
 ## § 124a
 <!-- {"label":"§ 124a","id":"NOR40006171","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
