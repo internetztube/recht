@@ -60,6 +60,7 @@ language_status: "official"
 - 27. Elektrogeräte und -komponenten, Elektronikgeräte und -komponenten sowie deren Instandhaltung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40018645","since":"2001-06-01"} -->
+<!-- {"label":"§ 2","id":"NOR40034142","since":"2002-08-07","amended_by":"BGBl. II Nr. 312/2002"} -->
 
-§ 2. Diese Verordnung tritt mit 1. Juni 2001 in Kraft.
+§ 2. (1) Diese Verordnung tritt mit 1. Juni 2001 in Kraft.
+(2) § 1 Z 9 bis 27 in der Fassung der Verordnung BGBl. II Nr. 312/2002 tritt am Tag nach der Kundmachung in Kraft.
