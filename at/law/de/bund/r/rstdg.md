@@ -676,13 +676,13 @@ Präsident des Obersten Gerichtshofes Gehalt
 ---------------------------------------------------------------------
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12106218","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 65a","id":"NOR12106581","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Gehalt des Richteramtsanwärters
-§ 65a. Der Gehalt des Richteramtsanwärters beträgt 19 309 S.
+§ 65a. Der Gehalt des Richteramtsanwärters beträgt 20 072 S.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12106219","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 66","id":"NOR12107440","since":"1993-01-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 Gehalt des Richters.
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
@@ -739,14 +739,14 @@ Ein festes Gehalt gebührt dem
 - 2. er Mitglied eines unabhängigen Verwaltungssenates war und keinen Anspruch auf Ruhebezug hatte.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12106220","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 67","id":"NOR12106583","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Dienstalterszulage
-§ 67. (1) Dem Richter, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 3 736 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind auf diesen Zeitraum anzuwenden.
+§ 67. (1) Dem Richter, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 3 884 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind auf diesen Zeitraum anzuwenden.
 (2) Für die im § 66 Abs. 2 letzter Satz angeführten Richter fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem ihre gemäß § 66 Abs. 3, 4 und 6 bis 9 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12104906","since":"1990-08-01","amended_by":"BGBl. Nr. 455/1990"} -->
+<!-- {"label":"§ 68","id":"NOR12104907","since":"1993-01-01","amended_by":"BGBl. Nr. 455/1990"} -->
 
 Dienstzulage.
 § 68. Den Richtern und Richteramtsanwärtern gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind
@@ -757,7 +757,7 @@ Dienstzulage.
 Die Hälfte der Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12105335","since":"1991-07-01","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 68a","id":"NOR12107442","since":"1993-01-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 § 68a. (1) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1:
 Hundert-
@@ -796,10 +796,10 @@ b) Vizepräsidenten des Obersten Gerichtshofes .......... 80,3
 (2) Im Falle einer Überstellung nach Abs. 1 kann der Richter auch in eine höhere als die Gehaltsgruppe I ernannt werden.
 
 ## § 68d
-<!-- {"label":"§ 68d","id":"NOR12106221","since":"1992-01-01","amended_by":"BGBl. Nr. 12/1992"} -->
+<!-- {"label":"§ 68d","id":"NOR12106584","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 § 68d. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 396 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 und 14 sind auf diesen Zeitraum anzuwenden.
+(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 530 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 und 14 sind auf diesen Zeitraum anzuwenden.
 (3) Abs. 2 ist auf die im § 66 Abs. 2 letzter Satz genannten Richter anzuwenden, wenn deren gemäß § 66 Abs. 3 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Erhöhung des Gehaltes gemäß Abs. 2 erforderliche Dauer erreicht.
 
 ## § 68e
@@ -942,19 +942,26 @@ Karenzurlaub
 (8) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung des Karenzurlaubes verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 75b
-<!-- {"label":"§ 75b","id":"NOR12106091","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 75b","id":"NOR12106585","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Pflegefreistellung
-§ 75b. (1) Der Richter, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat - unbeschadet der Bestimmung des § 74 - Anspruch auf Pflegefreistellung. Diese Pflegefreistellung darf im Kalenderjahr sechs Werktage nicht übersteigen.
+§ 75b. (1) Der Richter hat - unbeschadet des § 74 - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
+- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder
+- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15b Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
 (2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Richter in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Richter in Lebensgemeinschaft lebt.
+(3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr sechs Werktage nicht übersteigen.
+(4) Darüber hinaus besteht - unbeschadet des § 74 - Anspruch auf Pflegefreistellung bis zum Höchstausmaß von weiteren sechs Werktagen im Kalenderjahr, wenn der Richter
+- 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
+- 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes, Wahl- oder Pflegekindes, das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
+(5) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige kalendermäßige Festlegung nach § 71 Abs. 3 angetreten werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12094637","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
+<!-- {"label":"§ 76","id":"NOR12106586","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
 Unterbrechung des Erholungsurlaubes und Verhinderung des
 Urlaubsantrittes
 § 76. (1) Die kalendermäßige Festlegung des Erholungsurlaubes schließt eine aus besonderen dienstlichen Rücksichten gebotene abändernde Verfügung nicht aus. Der Antritt oder die Fortsetzung des Erholungsurlaubes ist zu ermöglichen, sobald es der Dienst zuläßt.
-(2) Durch eine unvorhergesehene Rückberufung vom Erholungsurlaub verursachte Reisen gelten als Dienstreisen.
+(2) Konnte ein Richter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Richter aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 75b Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Richter nicht zumutbar ist.
 
 ## § 76a
 <!-- {"label":"§ 76a","id":"NOR12106092","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
@@ -1720,7 +1727,7 @@ Fristen.
 § 170. (Anm.: Gegenstandslos)
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12105337","since":"1991-07-01","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 171","id":"NOR12107445","since":"1993-01-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 § 171. (1) Bei Richtern, die vor dem 1. Juli 1990 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 2 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrundezulegen.
 (2) Bei Richtern, die vor dem 1. Juli 1991 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 3 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrunde zu legen.
