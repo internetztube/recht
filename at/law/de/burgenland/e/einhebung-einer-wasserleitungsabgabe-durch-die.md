@@ -55,22 +55,24 @@ In der Berechnungsfläche sind Nebenräume, die nicht unmittelbar der Erzeugung,
 (3) Miteigentümer von Baulichkeiten haften für die Entrichtung der Abgabe zur ungeteilten Hand.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40009514","since":"1963-01-01","amended_by":"LGBl. Nr. 2/1963"} -->
+<!-- {"label":"§ 6","id":"LBG40009515","since":"1970-02-12","amended_by":"LGBl. Nr. 9/1970"} -->
 
+**VI. Eigener Wirkungsbereich**
 **§ 6**
-(Anm.: aufgehoben mit LGBl. Nr. 2/1963)
+Die Gemeinde hat ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40009516","since":"1963-01-01","amended_by":"LGBl. Nr. 2/1963"} -->
+<!-- {"label":"§ 7","id":"LBG40009517","since":"1970-02-12","amended_by":"LGBl. Nr. 9/1970"} -->
 
+**VII. Straf- und Schlußbestimmungen**
 **§ 7**
-(Anm.: aufgehoben mit LGBl. Nr. 2/1963)
+Handlungen und Unterlassungen, wodurch die Abgabe verkürzt oder der Verkürzung ausgesetzt wird, werden als Verwaltungsübertretungen von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zum Zehnfachen des Betrages bestraft, um den die Abgabe verkürzt oder der Verkürzung ausgesetzt wurde. Läßt sich das Ausmaß der Abgabenverkürzung oder Gefährdung nicht feststellen, ist die volle Abgabenschuld der Strafbemessung zugrundezulegen. Im Falle der Uneinbringlichkeit tritt an Stelle der Geldstrafe eine Arreststrafe bis zu 3 Monaten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40009518","since":"1963-01-01","amended_by":"LGBl. Nr. 2/1963"} -->
+<!-- {"label":"§ 8","id":"LBG40009519","since":"1970-02-12","amended_by":"LGBl. Nr. 9/1970"} -->
 
 **§ 8**
-(Anm.: aufgehoben mit LGBl. Nr. 2/1963)
+Das Recht der Gemeinden zur Einhebung von Gebühren für den Bezug von Wasser und für die Benützung von Wassermessern auf Grund des § 15 Abs. 3 lit. d) des Finanzausgleichsgesetzes in seiner jeweils gültigen Fassung wird durch dieses Gesetz nicht berührt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG40016113","since":"1962-03-08"} -->
