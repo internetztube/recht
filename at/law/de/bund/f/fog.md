@@ -42,6 +42,19 @@ language_status: "official"
 
 § 7. Jeder Bundesminister hat vorzusorgen, daß von nachgeordneten Dienststellen seines Bereiches, die mit der Durchführung wissenschaftlicher Arbeiten betraut sind, sowie von Rechtsträgern, die im Rahmen seines Zuständigkeitsbereiches Mittel zu der Durchführung wissenschaftlicher Arbeiten erhalten, ein jährlicher Bericht vorgelegt wird. Diese Berichte haben die wissenschaftlichen Tätigkeiten und Ergebnisse, die Finanzierung, die Personalsituation, die apparative und räumliche Ausstattung sowie allfällige Bedarfsanalysen, hinsichtlich von vom Bund verschiedenen Rechtsträgern nur, soweit diese Angaben im Zusammenhang mit der vom Bund zur Verfügung gestellten Finanzierung stehen, zu enthalten und sind vom zuständigen Bundesminister dem Bundesminister für Wissenschaft und Forschung zur Kenntnis zu bringen, soweit nicht aus Gründen der Landesverteidigung eine Geheimhaltung geboten ist.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12120708","since":"1981-10-03","amended_by":"BGBl. Nr. 448/1981"} -->
+
+§ 9. Nachstehende Daten dürfen automationsunterstützt ermittelt, verarbeitet und übermittelt sowie veröffentlicht werden:
+- 1. Empfänger von Forschungsförderungen des Bundes bzw. Auftragnehmer bei Forschungsaufträgen des Bundes,
+- 2. Bezeichnung und Kurzbeschreibung des Forschungsprojektes bzw. der Förderung,
+- 3. Verantwortlicher Projektleiter,
+- 4. Fristigkeit,
+- 5. Finanzierung durch den Bund,
+- 6. Bezeichnung der Geräte, die innerhalb der Förderung oder des Auftrages angeschafft werden sollen bzw. wurden,
+- 7. Angabe der Stelle, bei der der Abschlußbericht aufliegt,
+- 8. Verwertungen.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12120709","since":"1981-07-25"} -->
 
