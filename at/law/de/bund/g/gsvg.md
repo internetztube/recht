@@ -1615,6 +1615,12 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 § 108. (1) Solange das Krankengeld gemäß § 107 Abs. 1 Z. 2 ruht, gebührt an Stelle des Krankengeldes ein Taggeld. Das Taggeld ist mindestens in der Höhe des sich gemäß § 106 ergebenden Krankengeldes zu gewähren. Durch die Satzung kann das Taggeld erhöht werden. Es darf höchstens in der doppelten Höhe des Krankengeldes gewährt werden.
 (2) Der Zeitraum, für den Taggeld gemäß Abs. 1 gewährt wird, ist auf die Höchstdauer des Krankengeldanspruches anzurechnen.
 
+## § 109
+<!-- {"label":"§ 109","id":"NOR40061374","since":"2005-01-01"} -->
+
+**Verwendung von Chipkarten**
+§ 109. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit des Versicherungsträgers Bedacht zu nehmen. Die Einhebung erfolgt durch den Versicherungsträger.
+
 ## § 111
 <!-- {"label":"§ 111","id":"NOR12098593","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -3104,7 +3110,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 <!-- {"label":"§ 218a","id":"NOR40061375","since":"2005-01-01"} -->
 
 **Genehmigung der Beteiligung an fremden Einrichtungen**
-§ 218a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 15 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 43 Abs. 2.
+§ 218a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 15 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 43 Abs. 2 sowie für die Gründung von Tochtergesellschaften bzw. die Beteiligung an weiteren Vereinen und Gesellschaften im Rahmen solcher Finanzierungs- und Betreibermodelle.
 
 ## § 219
 <!-- {"label":"§ 219","id":"NOR40043344","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
