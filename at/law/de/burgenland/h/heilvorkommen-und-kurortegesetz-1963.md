@@ -29,12 +29,12 @@ language_status: "official"
 (7) Unter Kuranstalten und Kureinrichtungen im Sinne dieses Gesetzes sind Einrichtungen zu verstehen, die der stationären oder ambulanten Anwendung jener medizinischen Behandlungsarten dienen, die sich aus dem ortsgebundenen Heilvorkommen oder dessen Produkten ergeben. Eine Kuranstalt in diesem Sinne liegt vor, wenn eine solche Einrichtung nach Art und Umfang, im Interesse der Kurgäste die Regelung des inneren Betriebes durch eine Anstaltsordnung (§ 33) erfordert.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12006788","since":"1963-12-01"} -->
+<!-- {"label":"§ 2","id":"LBG40010529","since":"1969-10-15","amended_by":"LGBl. Nr. 37/1969"} -->
 
 **II. Heilvorkommen**
 **§ 2**
-**Anerkennung als Heilvorkommen**
-(1) Heilvorkommen, ausgenommen Heilfaktoren (§ 1 Abs. 2 lit. c), bedürfen einer Anerkennung durch die Landesregierung. Die Anerkennung ist im Landesgesetzblatt für das Burgenland kundzumachen.
+**Anerkennung, Allgemeines**
+(1) Heilvorkommen, ausgenommen Heilfaktoren (§ 1 Abs. 2 lit. c), bedürfen einer Anerkennung durch die Landesregierung. Die Anerkennung ist im Landesamtsblatt für das Burgenland kundzumachen.
 (2) Die Landesregierung hat die Anerkennung eines Heilvorkommens (Abs. 1) mit Bescheid auszusprechen, wenn hiefür die nach diesem Gesetz geforderten Voraussetzungen gegeben sind. Im Anerkennungsbescheid sind die zur Sicherstellung der Einhaltung der gesetzlichen Bestimmungen nach den Erkenntnissen der balneologischen Wissenschaft erforderlichen Bedingungen und Auflagen vorzuschreiben.
 (3) Die Anerkennung erfolgt auf Antrag, den nur der Eigentümer des Vorkommens zu stellen berechtigt ist. Der Antragsteller hat die in den §§ 3, 4 und 5 geforderten Voraussetzungen durch eine Vollanalyse (im Sinne des Anhanges III, IV oder VI) und ein schriftliches Gutachten eines Sachverständigen nachzuweisen. Die Nachweise dürfen nicht älter als ein Jahr sein. Im Anerkennungsverfahren ist ein Gutachten des Landeshauptmannes einzuholen, das zu dem Antrag vom Standpunkte der sanitären Aufsicht Stellung nimmt.
 (4) Die Landesregierung kann jedoch bei Zutreffen der Voraussetzungen dieses Gesetzes und, sofern der Landeshauptmann aus dem Titel der sanitären Aufsicht keine Einwendungen erhebt (II. Teil des Bundesgesetzes BGBl. Nr. 272/1958) bestimmte natürliche Vorkommen in Ermangelung entsprechender Anträge auch von Amts wegen als Heilvorkommen erklären.
@@ -141,7 +141,7 @@ Ein Peloid darf nur dann als Heilpeloid anerkannt werden, wenn nachgewiesen wird
 (3) Die Zurücknahme einer Anerkennung als Heilvorkommen ist in gleicher Weise kundzumachen wie die Anerkennung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12004905","since":"1963-12-01"} -->
+<!-- {"label":"§ 12","id":"LBG40010535","since":"1969-10-15","amended_by":"LGBl. Nr. 37/1969"} -->
 
 **III. Kurorte**
 **§ 12**
@@ -163,7 +163,7 @@ Ein Peloid darf nur dann als Heilpeloid anerkannt werden, wenn nachgewiesen wird
   - 7. das Vorhandensein entsprechender Desinfektionseinrichtungen;
   - 8. Maßnahmen gegen die Gefährdung der Kurgäste durch den Verkehr;
   - 9. das Vorhandensein von Grünflächen.
-(5) Die Anerkennung als Kurort ist im Landesgesetzblatt für das Burgenland kundzumachen.
+(5) Die Anerkennung als Kurort ist im Landesamtsblatt für das Burgenland kundzumachen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG12000534","since":"1963-12-01"} -->
@@ -207,11 +207,11 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 (2) Bezüglich der für die Erstellung der Gutachten (Klimabeschreibungen) zugelassenen Institute, Laboratorien und Untersuchungsanstalten ist § 8 Abs. 3, bezüglich der Bereithaltung der Gutachten ist § 8 Abs. 4 sinngemäß anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12000537","since":"1963-12-01"} -->
+<!-- {"label":"§ 16","id":"LBG40010537","since":"1969-10-15","amended_by":"LGBl. Nr. 37/1969"} -->
 
 **§ 16**
 **Kurbezirk**
-(1) Wird ein Gebiet als Kurort anerkannt, so ist sein Umfang (Kurbezirk) von der Landesregierung durch Verordnung genau festzusetzen.
+(1) Wird ein Gebiet als Kurort anerkannt, so ist sein Umfang (Kurbezirk) nach Anhören der beteiligten Gemeinde (Gemeinden) von der Landesregierung durch Verordnung genau festzusetzen.
 (2) Der Kurbezirk hat das gesamte Gebiet zu umfassen, auf dem Einrichtungen bestehen, die der Nutzung eines Heilvorkommens dienen. Die Grenzen des Kurbezirkes sind grundsätzlich vom Verlauf der Gemeindegrenzen unabhängig, sollen aber nach Möglichkeit über die Gemeindegrenzen nicht hinausgehen.
 
 ## § 17
@@ -483,6 +483,17 @@ durchführen zu lassen.
 **§ 40**
 **Verhältnis zu anderen Rechtsvorschriften**
 Durch die Bestimmungen dieses Gesetzes werden die Vorschriften des Allgemeinen Sozialversicherungsgesetzes (ASVG), soweit sie in diesen Bestimmungen enthalten sind, die sich auf die Kuranstalten im Sinne dieses Gesetzes beziehen, nicht berührt.
+
+## § 40a
+<!-- {"label":"§ 40a","id":"LBG12004921","since":"1969-10-15","amended_by":"LGBl. Nr. 37/1969"} -->
+
+**§ 40a**
+**Eigener Wirkungsbereich der Gemeinde**
+Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigenen Wirkungsbereiches:
+- a) Stellung eines Antrages auf Anerkennung als Kurort (§ 12 Abs. 3);
+- b) Abgabe von Stellungnahmen der Gemeinde im Zuge der Festsetzung des Kurbezirkes (§ 16 Abs. 1) und der Erlassung der Kurordnung (§ 29);
+- c) Entsendung von Mitgliedern und Ersatzmitgliedern in die Kurkommission durch den Gemeinderat sowie Abberufung dieser Mitglieder und Ersatzmitglieder (§ 18 Abs. 1 lit. a in Verbindung mit Abs. 3 lit. a, § 18 Abs. 1 lit. b in Verbindung mit Abs. 3 lit. b, letzter Halbsatz, § 18 Abs. 6);
+- d) Stellung eines Antrages auf Enteignung zugunsten einer Gemeinde (§ 36 Abs. 1) und damit im Zusammenhang die Einbringung eines Antrages auf Feststellung des Entschädigungsbetrages durch das zuständige Bezirksgericht (§ 36 Abs. 4 lit. c).
 
 ## § 41
 <!-- {"label":"§ 41","id":"LBG12004922","since":"1963-12-01"} -->
