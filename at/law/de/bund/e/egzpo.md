@@ -84,6 +84,12 @@ Insoferne sich die Civilprocessordnung auf die Bestimmung des bürgerlichen Rech
 **Artikel XXXI.**
 Die nach dem bürgerlichen Rechte einer Partei, die von der Gewährleistung Gebrauch machen will, obliegende Verpflichtung, die Vertretungsleistung zu begehren, ist als Verpflichtung zur Streitverkündigung anzusehen. Die Unterlassung der Streitverkündigung ist mit den nach dem bürgerlichen Rechte an das unterlassene Begehren um Vertretungsleistung geknüpften Rechtsfolgen verbunden.
 
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12020106","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**Artikel XXXII.**
+Die Bestimmungen der Civilprocessordnung über Rechtsanwälte und deren Stellvertreter sind sinngemäß auch auf die Finanzprocuraturen anzuwenden.
+
 ## Art. 35
 <!-- {"label":"Art. 35","id":"NOR12020109","since":"1895-09-23"} -->
 
