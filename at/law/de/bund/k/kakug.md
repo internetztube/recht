@@ -29,20 +29,21 @@ bestimmt sind.
 (2) Ferner sind als Krankenanstalten auch Einrichtungen anzusehen, die zur ärztlichen Betreuung und besonderen Pflege von chronisch Kranken bestimmt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40010389","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40029739","since":"2002-04-20","amended_by":"BGBl. I Nr. 64/2002"} -->
 
-§ 2. (1) Krankenanstalten im Sinne des § 1 sind:
-- 1. Allgemeine Krankenanstalten, das sind Krankenanstalten für Personen ohne Unterschied des Geschlechts, des Alters oder der Art der ärztlichen Betreuung (§ 1);
+§2. (1) Krankenanstalten im Sinne des §1 sind:
+- 1. Allgemeine Krankenanstalten, das sind Krankenanstalten für Personen ohne Unterschied des Geschlechts, des Alters oder der Art der ärztlichen Betreuung (§1);
 - 2. Sonderkrankenanstalten, das sind Krankenanstalten für die Untersuchung und Behandlung von Personen mit bestimmten Krankheiten oder von Personen bestimmter Altersstufen oder für bestimmte Zwecke;
 - 3. Heime für Genesende, die ärztlicher Behandlung und besonderer Pflege bedürfen;
 - 4. Pflegeanstalten für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen;
 - 5. Gebäranstalten und Entbindungsheime;
 - 6. Sanatorien, das sind Krankenanstalten, die durch ihre besondere Ausstattung höheren Ansprüchen hinsichtlich Verpflegung und Unterbringung entsprechen;
 - 7. selbständige Ambulatorien (Röntgeninstitute, Zahnambulatorien und ähnliche Einrichtungen), das sind organisatorisch selbständige Einrichtungen, die der Untersuchung oder Behandlung von Personen dienen, die einer Aufnahme in Anstaltspflege nicht bedürfen. Der Verwendungszweck eines selbständigen Ambulatoriums erfährt dann keine Änderung, wenn dieses Ambulatorium über eine angemessene Zahl von Betten verfügt, die für eine kurzfristige Unterbringung zur Durchführung ambulanter diagnostischer und therapeutischer Maßnahmen unentbehrlich ist.
-(2) Als Krankenanstalten im Sinne des § 1 gelten nicht:
+(2) Als Krankenanstalten im Sinne des §1 gelten nicht:
 - a) Anstalten, die für die Unterbringung geistig abnormer oder entwöhnungsbedürftiger Rechtsbrecher bestimmt sind, sowie Krankenabteilungen in Justizanstalten;
-- b) Einrichtungen, die von Betrieben für die Leistung erster Hilfe bereitgehalten werden, und arbeitsmedizinische Zentren gemäß § 80 ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994, zuletzt geändert durch BGBl. I Nr. 70/1999 (ASchG);
-- c) Einrichtungen zur Anwendung von medizinischen Behandlungsarten, die sich aus einem ortsgebundenen Heilvorkommen oder dessen Produkten ergeben, einschließlich der Anwendung von solchen Zusatztherapien, die zur Ergänzung der Kurbehandlung nach ärztlicher Anordnung angewendet werden und bei denen nach dem Stand der Wissenschaft davon auszugehen ist, daß die ärztliche Aufsicht über den Betrieb ausreicht, um schädliche Wirkungen auf das Leben oder die Gesundheit von Menschen auszuschließen.
+- b) Einrichtungen, die von Betrieben für die Leistung erster Hilfe bereitgehalten werden, und arbeitsmedizinische Zentren gemäß §80 ArbeitnehmerInnenschutzgesetz, BGBl. Nr.450/1994, zuletzt geändert durch BGBl.I Nr.70/1999 (ASchG);
+- c) Einrichtungen zur Anwendung von medizinischen Behandlungsarten, die sich aus einem ortsgebundenen Heilvorkommen oder dessen Produkten ergeben, einschließlich der Anwendung von solchen Zusatztherapien, die zur Ergänzung der Kurbehandlung nach ärztlicher Anordnung angewendet werden und bei denen nach dem Stand der Wissenschaft davon auszugehen ist, daß die ärztliche Aufsicht über den Betrieb ausreicht, um schädliche Wirkungen auf das Leben oder die Gesundheit von Menschen auszuschließen;
+- d) die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH im Sinne des Bundesgesetzes BGBl.I Nr.63/2002.
 (3) Einrichtungen, die eine gleichzeitige Behandlung von mehreren Personen ermöglichen und deren Organisation der einer Anstalt entspricht, sind nicht als Ordinationsstätten von Ärzten oder Zahnärzten anzusehen. Sie unterliegen den Bestimmungen dieses Bundesgesetzes.
 
 ## § 2a
@@ -904,7 +905,7 @@ Die Strukturkommission kann auf Vorschlag des beim ÖBIG eingerichteten Transpla
 (3) Die finanziellen Leistungen des Strukturfonds an die Landesfonds und die Mittel für Transplantationen unterliegen weder der Umsatzsteuer noch den Steuern vom Einkommen und Vermögen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12130421","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
+<!-- {"label":"§ 60","id":"NOR40029745","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 Hauptstück E.
 Sanitäre Aufsicht.
@@ -913,12 +914,12 @@ Sanitäre Aufsicht.
 (3) Erlangt eine Bezirksverwaltungsbehörde davon Kenntnis, daß in einer Krankenanstalt ihres örtlichen Wirkungsbereiches sanitäre Vorschriften im Sinne des Abs. 1 verletzt werden bzw. verletzt wurden, so hat sie hievon unverzüglich den Landeshauptmann zu benachrichtigen. Ist nach den der Bezirksverwaltungsbehörde bekanntgewordenen Umständen damit zu rechnen, daß eine Gefährdung des Lebens oder der Gesundheit von Pfleglingen einer Krankenanstalt gegeben ist, so hat sie unverzüglich eine Einschau in der Krankenanstalt gemäß Abs. 2 vorzunehmen und dem Landeshauptmann hievon zu berichten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12130422","since":"1957-01-08"} -->
+<!-- {"label":"§ 61","id":"NOR40029746","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 § 61. Werden in einer Krankenanstalt sanitäre Vorschriften im Sinne des § 60 Abs. 1 verletzt, so hat der Landeshauptmann dem Leiter der Anstalt die eheste Beseitigung der Mißstände mit Bescheid aufzutragen. Im Wiederholungsfalle sowie dann, wenn derartige anders nicht zu behebende gesundheitliche Mißstände vorliegen, daß die Krankenanstalt den Anforderungen der öffentlichen Gesundheitspflege nicht mehr entspricht, kann der Landeshauptmann die Weiterführung des Betriebes einer Krankenanstalt untersagen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40010411","since":"2002-01-01","amended_by":"BGBl. I Nr. 80/2000"} -->
+<!-- {"label":"§ 62","id":"NOR40029747","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 § 62. Wer Amtshandlungen im Sinne des § 60 Abs. 2 zu verhindern oder zu beeinträchtigen sucht, begeht, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 2180 Euro oder mit Arrest bis zu einem Monat zu ahnden ist. Liegen schwerwiegende Umstände vor, so kann sowohl eine Geldstrafe als auch eine Arreststrafe verhängt werden.
 
@@ -963,11 +964,13 @@ zum Zwecke der Transplantation
 § 64a. Soweit in diesem Bundesgesetz bei personenbezogenen Bezeichnungen nur die männlichen Formen angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12130432","since":"1957-01-08"} -->
+<!-- {"label":"§ 65","id":"NOR40029740","since":"2002-04-20","amended_by":"BGBl. I Nr. 64/2002"} -->
 
 § 65. (1) Dieses Bundesgesetz tritt gegenüber den Bundesländern für die Ausführungsgesetzgebung mit dem Tage der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
 (2) Die Ausführungsgesetze der Bundesländer zu den im Ersten Teil dieses Bundesgesetzes enthaltenen grundsatzgesetzlichen Bestimmungen sind binnen Jahresfrist, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen (Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
 (3) In den zur Ausführung dieses Bundesgesetzes zu erlassenden Landesgesetzen ist festzustellen, daß die sonstigen auf dem Gebiete des Krankenanstaltenwesens in Geltung stehenden Landesgesetze aufgehoben werden.
+(4) Die Landesgesetzgebung hat Ausführungsbestimmungen zu § 2 Abs. 2 lit. d innerhalb eines Jahres, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen.
+(5) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich des § 2 Abs. 2 lit. d ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12130433","since":"1957-01-08"} -->
@@ -983,7 +986,7 @@ zum Zwecke der Transplantation
 - 8. Abschnitt C der Ersten Ausführungsanordnung zur XVII. Verordnung zur Einführung steuergesetzlicher Vorschriften in Österreich, RMBliV Nr. 34/1939, S. 1727.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40015104","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 67","id":"NOR40029749","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 § 67. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich der im Ersten Teil dieses Bundesgesetzes enthaltenen Angelegenheiten ist der Bundeskanzler betraut.
 (2) Mit der Vollziehung
