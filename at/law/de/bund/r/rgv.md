@@ -622,6 +622,14 @@ Richter
 **Lehrer**
 § 49. Bei Lehrern, die mehreren Schulen zugewiesen sind, gilt als Dienststelle die Stammschule.
 
+## § 49a
+<!-- {"label":"§ 49a","id":"NOR12101917","since":"1986-02-01","amended_by":"BGBl. Nr. 572/1985"} -->
+
+§49a. (1) Für die mit der Teilnahme an Schulveranstaltungen im Sinne der Verordnung des Bundesministers für Unterricht und Kunst über die Art, die Anzahl und die Durchführung von Schulveranstaltungen, BGBl. Nr.369/1974, verbundenen Aufwendungen haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetzes Anspruch auf Reisegebühren, die unter Bedachtnahme auf die Art dieser Veranstaltungen und die mit der Teilnahme an ihnen verbundenen Gegebenheiten vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen durch Verordnung festzusetzen sind.
+(2) In der Verordnung sind die Ermittlungsgrundlagen der Reisekostenvergütung unter Berücksichtigung der tatsächlichen Aufwendungen zu regeln. Die Festsetzung der Reisezulage hat in der Verordnung je nach Art der Schulveranstaltung in einheitlichen Sätzen zu erfolgen, wobei vom Betrag der Tagesgebühr des Tarifes I 1. der Gebührenstufe 3 (für Lehrer an Pflichtschulen) und
+2. der Gebührenstufe 4 (für Lehrer an mittleren und höheren Schulen)
+auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber hinaus unter Zugrundelegung der Nächtigungskosten festzusetzen, die an der Schulveranstaltung teilnehmende Schüler je Nacht zu tragen haben.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12093303","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
