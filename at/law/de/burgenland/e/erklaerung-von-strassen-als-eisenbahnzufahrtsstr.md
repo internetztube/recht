@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010402","since":"1999-10-16","amended_by":"LGBl. Nr. 58/1999"} -->
+<!-- {"label":"§ 1","id":"LBG40010403","since":"2002-05-03","amended_by":"LGBl. Nr. 55/2002"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -90,8 +90,7 @@ Von der Steinamangerer Bundesstraße bei km. 16,1 bis zum Bahnhofvorplatz, 23 Me
 - 3. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
 - 4. Hannersdorf:
 Von der Niveaukreuzung bei km. 27,1 bis zum Magazinsplatz des Bahnhofes Hannersdorf, 116 Meter.
-- 5. Großpetersdorf:
-Von der Güssinger Bundesstraße bei km. 0,6 bis zum Bahnhofvorplatz, 108 Meter.
+- 5. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 55/2002)
 - 6. (aufgelassen gem. der Verordnung LGBl. Nr. 27/1964)
 - 7. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 23/1998)
 - 8. Oberschützen:
