@@ -58,7 +58,7 @@ die Umwelt (insbesondere die Ökosysteme) vor schädlichen Auswirkungen durch ge
 - 5. Bei Genanalysen und Gentherapien am Menschen ist auf die Wahrung der Menschenwürde Bedacht zu nehmen; der Verantwortung des Menschen für Tier, Pflanze und Ökosystem ist Rechnung zu tragen (ethisches Prinzip).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12142352","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 4","id":"NOR40031691","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Begriffsbestimmungen**
 § 4. Im Sinne dieses Bundesgesetzes bedeuten:
@@ -76,21 +76,21 @@ die Umwelt (insbesondere die Ökosysteme) vor schädlichen Auswirkungen durch ge
   - a) derselbe Betreiber Absender und Empfänger ist und
   - b) der innerhalb des Betriebsgeländes oder über eine kurze Strecke außerhalb des Betriebsgeländes in einer Weise stattfindet, daß eine ständige Überwachung des Transportvorganges bei gleichzeitig einsatzbereiten betriebseigenen Sicherheitsvorkehrungen gewährleistet ist;
 - 6. Gentechnische Anlage: eine örtlich gebundene Einrichtung, die zur Durchführung von Arbeiten mit GVO in einem oder mehreren geschlossenen Systemen bestimmt ist;
-- 7. Geschlossenes System: ein System, bei dem entsprechend den Erfordernissen der jeweiligen Sicherheitsstufe die nach dem Stand von Wissenschaft und Technik zur Verhinderung oder zumindest zur Minimierung des Kontakts des verwendeten GVO mit der Außenwelt gebotenen physischen Schranken - gegebenenfalls in Verbindung mit biologischen oder chemischen Schranken oder einer Kombination der beiden - mit dem Ziel angewandt werden, eine unkontrollierte Vermehrung des GVO in der Außenwelt zu verhindern;
+- 7. Geschlossenes System: ein System, bei dem entsprechend den Erfordernissen der jeweiligen Sicherheitsstufe die nach dem Stand von Wissenschaft und Technik erforderlichen spezifischen organisatorischen und technischen Sicherheitsmaßnahmen angewendet werden, um den Kontakt der verwendeten GVO mit der Bevölkerung und der Umwelt mit dem Ziel zu begrenzen, eine unkontrollierte Vermehrung dieser GVO in der Außenwelt zu verhindern, und auf diese Weise ein hohes Sicherheitsniveau für die Bevölkerung und die Umwelt zu erreichen;
 - 8. Stand der Technik: der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen, Bau- und Betriebsweisen;
 - 9. Arbeiten im kleinen Maßstab: Arbeiten mit gentechnisch veränderten Mikroorganismen (GVM)
-  - a) der Sicherheitsstufe 1: bis zu 300 Liter Kulturvolumen
-  - b) der Sicherheitsstufe 2: bis zu 50 Liter Kulturvolumen
+  - a) der Sicherheitsstufe 1: bis zu 600 Liter Kulturvolumen
+  - b) der Sicherheitsstufe 2: bis zu 100 Liter Kulturvolumen
   - c) der Sicherheitsstufen 3 und 4: bis zu 10 Liter Kulturvolumen
 und Arbeiten mit gentechnisch veränderten Pflanzen und Tieren;
-- 10. Arbeiten des Typs A sind Arbeiten (einschließlich Arbeitsreihen) mit GVM im kleinen Maßstab für Lehr-, Forschungs- oder Entwicklungszwecke oder für nichtindustrielle oder nichtkommerzielle Zwecke; alle anderen Arbeiten (einschließlich Arbeitsreihen) mit GVM sind Arbeiten des Typs B;
+- 10. (Anm.: aufgehoben durch BGBl. I Nr. 94/2002)
 - 11. Arbeiten im großen Maßstab: alle anderen als die unter Z 9 angeführten Arbeiten mit GVM;
 - 12. Unfall bei Arbeiten mit GVO im geschlossenen System: jedes Vorkommnis, das eine Kontamination mit oder eine bedeutende, mißbräuchliche oder unbeabsichtigte Vermehrung von gentechnisch veränderten Organismen oder Organismen, die unmittelbar in Arbeiten mit GVO einbezogen sind, außerhalb des geschlossenen Systems in einem Ausmaß mit sich bringt, das nach dem Stand von Wissenschaft und Technik in Anbetracht der Menge und der Eigenschaften dieser Organismen zu einer Gefährdung der Sicherheit (§ 1 Z 1) führen kann;
 - 13. Unfall im Zuge von Freisetzungen: jede unvorhergesehene Abweichung vom geplanten Versuchsablauf, bei der es zu einer Vermehrung von GVO über den vorgesehenen Versuchsbereich hinaus in einer solchen Weise kommt, daß sie nach dem Stand von Wissenschaft und Technik in Anbetracht der Menge und Eigenschaften dieser Organismen oder ihres genetischen Materials zu einer Gefährdung der Sicherheit (§ 1 Z 1) führen kann;
-- 14. Vektoren: Trägermoleküle für das Einfügen von Nukleinsäuresequenzen in Zellen;
+- 14. Vektoren: Trägermoleküle und Trägermikroorganismen für das Einfügen von Nukleinsäuresequenzen in Zellen;
 - 15. Transgene Tiere: Tiere, die durch Einfügen eines oder mehrerer Gene in die Keimbahn oder durch Deletion eines oder mehrerer Gene aus der Keimbahn entstehen;
 - 16. Anwendungen von GVO an Tieren: Arbeiten mit GVO an Tieren;
-- 17. Arbeiten mit GVM zu Entwicklungszwecken im großen Maßstab bzw. des Typs B: Arbeiten zur Entwicklung oder Steigerung der Effizienz von Produktionsverfahren bis zur Markteinführung des Produkts oder - sofern diese zeitlich vorangehen - bis zur ersten Registrierung oder Zulassung des Produktes im In- oder Ausland;
+- 17. Arbeiten mit GVM zu Entwicklungszwecken: Arbeiten der Sicherheitsstufe 3 im großen Maßstab zur Entwicklung oder Steigerung der Effizienz von Produktionsverfahren bis zur Markteinführung des Produkts oder - sofern diese zeitlich vorangehen - bis zur ersten Registrierung oder Zulassung des Produktes im In- oder Ausland;
 - 18. Betreiber: eine natürliche oder juristische Person oder eine Personengesellschaft des Handelsrechtes oder eine Erwerbsgesellschaft, die unter ihrem Namen eine gentechnische Anlage betreibt oder Arbeiten mit GVO oder Freisetzungen durchführt;
 - 19. Biologische Sicherheitsmaßnahmen: die Anwendung von nach dem Stand von Wissenschaft und Technik anerkannten Maßnahmen oder Systemen, die außerhalb des Verwendungsortes die Vermehrungsfähigkeit von GVO oder den Transfer von gentechnisch veränderter Nukleinsäure ausschließen oder zumindest minimieren;
 - 20. Freisetzung: das absichtliche Ausbringen von
@@ -107,51 +107,51 @@ und Arbeiten mit gentechnisch veränderten Pflanzen und Tieren;
 Bei allen personenbezogenen Formulierungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12137648","since":"1995-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40031692","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **II. ABSCHNITT**
-**Arbeiten mit gentechnisch veränderten Organismen in geschlossenen**
-**Systemen**
+**Arbeiten mit gentechnisch veränderten Organismen in geschlossenen Systemen**
 **Sicherheitsstufen**
 § 5. Arbeiten mit GVO werden in vier Sicherheitsstufen eingeteilt:
-- 1. Die Sicherheitsstufe 1 umfaßt Arbeiten, bei denen nach dem Stand von Wissenschaft und Technik von keinem Risiko für die Sicherheit (§ 1 Z 1) auszugehen ist.
+- 1. Die Sicherheitsstufe 1 umfasst Arbeiten, bei denen nach dem Stand von Wissenschaft und Technik von keinem oder nur einem vernachlässigbarem Risiko für die Sicherheit (§ 1 Z 1) auszugehen ist.
 - 2. Die Sicherheitsstufe 2 umfaßt Arbeiten, bei denen nach dem Stand von Wissenschaft und Technik von einem geringen Risiko für die Sicherheit (§ 1 Z 1) auszugehen ist.
 - 3. Die Sicherheitsstufe 3 umfaßt Arbeiten, bei denen nach dem Stand von Wissenschaft und Technik von einem mäßigen Risiko für die Sicherheit (§ 1 Z 1) auszugehen ist.
-- 4. Die Sicherheitsstufe 4 umfaßt Arbeiten, bei denen nach dem Stand von Wissenschaft und Technik von einem hohen Risiko oder einem begründeten Verdacht eines solchen Risikos für die Sicherheit (§ 1 Z 1) auszugehen ist.
+- 4. Die Sicherheitsstufe 4 umfasst Arbeiten, bei denen nach dem Stand von Wissenschaft und Technik von einem hohen Risiko für die Sicherheit (§ 1 Z 1) auszugehen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12137649","since":"1995-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40031693","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Sicherheitseinstufung**
-§ 6. (1) Der Betreiber hat vor der Aufnahme jeder Arbeit mit GVO oder Arbeitsreihe eine Sicherheitseinstufung dieser Arbeit oder Arbeitsreihe unter Berücksichtigung der Risikogruppe dieser GVO im Fall der Herstellung von GVO auch der Spender- und Empfängerorganismen - und der beabsichtigten biologischen Sicherheitsmaßnahmen vorzunehmen.
+§ 6. (1) Der Betreiber hat vor der Aufnahme jeder Arbeit mit GVO oder Arbeitsreihe eine Sicherheitseinstufung dieser Arbeit oder Arbeitsreihe unter Berücksichtigung der Risikogruppe dieser GVO im Fall der Herstellung von GVO auch der Spender- und Empfängerorganismen und der beabsichtigten Sicherheitsmaßnahmen und der geplanten Beseitigung der Abfälle und Abwässer vorzunehmen.
 (2) Die Zuordnung eines GVO zu einer Risikogruppe hat auf der Grundlage einer Gesamtbewertung der für die Sicherheit (§ 1 Z 1) nach dem Stand von Wissenschaft und Technik bedeutsamen Eigenschaften
 - 1. der verwendeten Spender- und Empfängerorganismen,
 - 2. der verwendeten Vektoren,
 - 3. der eingefügten fremden Nukleinsäureabschnitte,
 - 4. des hergestellten oder verwendeten GVO und
 - 5. der von diesem GVO auf Grund der neu eingefügten Nukleinsäureabschnitte gebildeten Genprodukte zu erfolgen.
-(3) Ein GVM darf der Risikogruppe 1 unter Bedachtnahme auf den Stand von Wissenschaft und Technik jedenfalls nur dann zugeordnet werden, wenn
-- 1. im Falle von Arbeiten im kleinen Maßstab auf Grund einer Gesamtbewertung der Spender- und Empfängerorganismen, des Vektors und der eingefügten NS-Abschnitte unter Laborbedingungen unter Berücksichtigung der allenfalls in Aussicht genommenen biologischen Sicherheitsmaßnahmen keine pathogenen Eigenschaften des GVM für Menschen, Tiere und Pflanzen zu erwarten sind;
-- 2. im Falle von Arbeiten im großen Maßstab
-  - a) die Empfängerorganismen für Menschen, Tiere und Pflanzen nicht pathogen sind oder für sie eine experimentell nachgewiesene oder eine tatsächliche lange sichere Verwendung nachgewiesen ist oder wenn sie biologische Sicherheitssysteme besitzen, die eine verminderte Vermehrungsfähigkeit des GVM außerhalb des Verwendungsortes bewirken und keine nachteiligen Folgen für die Sicherheit (§ 1 Z 1) bewirken können, und
-  - b) auf Grund einer Gesamtbewertung der Spender- und Empfängerorganismen, des Vektors und der eingefügten NS-Abschnitte unter Berücksichtigung der allenfalls in Aussicht genommenen biologischen Sicherheitsmaßnahmen keine pathogenen Eigenschaften des GVM für Menschen, Tiere und Pflanzen und keine nachteiligen Folgen für die Sicherheit (§ 1 Z 1) zu erwarten sind, diese GVM keinen Transfer von neuen Resistenzgenen auf andere Mikroorganismen verursachen, die diese nicht von Natur aus aufnehmen, wenn eine solche Aufnahme die Anwendung von Arzneimitteln zur Kontrolle von Infektionskrankheiten des Menschen in Frage stellen könnte, und der Vektorschlecht mobilisierbar ist.
+(3) Ein GVM darf der Risikogruppe 1 dann zugeordnet werden, wenn unter Bedachtnahme auf den Stand von Wissenschaft und Technik
+- 1. von dem Empfänger-Mikroorganismus nicht zu erwarten ist, dass er bei Menschen, Tieren oder Pflanzen Krankheiten verursacht,
+- 2. die Eigenschaften des Vektors und des Inserts derart sind, dass sie den GVM nicht mit einem Phänotyp ausstatten, von dem zu erwarten ist, dass er bei Menschen, Tieren oder Pflanzen Krankheiten verursacht, oder von dem zu erwarten ist, dass er schädliche Auswirkungen auf die standortbedingt allenfalls betroffene Umwelt hat und
+- 3. von dem GVM nicht zu erwarten ist, dass er bei Menschen, Tieren oder Pflanzen Krankheiten verursacht und es nicht zu erwarten ist, dass er schädliche Auswirkungen auf die standortbedingt allenfalls betroffene Umwelt hat,
+wobei unter Tieren und Pflanzen organismen- und standortbedingt allenfalls betroffene Tiere und Pflanzen zu verstehen sind.
 (4) GVM, die die Voraussetzungen gemäß Abs. 3 für eine Zuordnung zur Risikogruppe 1 nicht erfüllen, sind den Risikogruppen 2, 3 oder 4 zuzuordnen, je nachdem, ob nach dem Stand von Wissenschaft und Technik der jeweilige GVM ein geringes, ein mäßiges oder ein hohes Risiko für die Sicherheit (§ 1 Z 1) darstellt.
-(5) Transgene Pflanzen und Tiere dürfen der Risikogruppe 1 nur dann zugeordnet werden, wenn nach dem Stand von Wissenschaft und Technik auf Grund einer Gesamtbewertung der Spender- und Empfängerorganismen, des Vektors und der eingefügten NS-Abschnitte unter Laborbedingungen unter Berücksichtigung der allenfalls in Aussicht genommenen biologischen Sicherheitsmaßnahmen keine pathogenen Eigenschaften des GVO für Menschen, Tiere und Pflanzen und keine nachteiligen Folgen für die Sicherheit (§ 1 Z 1) zu erwarten sind.
+(5) Transgene Pflanzen und Tiere dürfen der Risikogruppe 1 nur dann zugeordnet werden, wenn nach dem Stand von Wissenschaft und Technik auf Grund einer Gesamtbewertung der Spender- und Empfängerorganismen, des Vektors und der eingefügten Nukleinsäureabschnitte unter Laborbedingungen unter Berücksichtigung der allenfalls in Aussicht genommenen Sicherheitsmaßnahmen keine pathogenen Eigenschaften des GVO für Menschen, Tiere und Pflanzen und keine nachteiligen Folgen für die Sicherheit (§ 1 Z 1) zu erwarten sind.
 (6) Bei der Anwendung von GVO an Tieren richtet sich die Sicherheitseinstufung dieser Arbeiten nach der Risikogruppe der verwendeten GVO unter Berücksichtigung der allenfalls in Aussicht genommenen biologischen Sicherheitsmaßnahmen.
 (7) Bei Verwendung biologischer Sicherheitsmaßnahmen kann eine Einstufung in eine niedrigere Sicherheitsstufe erfolgen, als es der Risikogruppe der GVO entspricht, wenn die biologischen Sicherheitsmaßnahmen eine Herabsetzung des Risikos bewirken.
 (8) Die Sicherheitseinstufung ist schriftlich festzuhalten und zu begründen. Dabei ist im Fall von Arbeiten mit GVM auch das Kulturvolumen der geplanten Arbeiten anzugeben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12137650","since":"1995-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40031694","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Feststellungsverfahren**
-§ 7. Bestehen Zweifel über die richtige Sicherheitseinstufung einer bestimmten Arbeit mit GVO, so hat die Behörde von Amts wegen oder auf Antrag des Betreibers nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission die Sicherheitsstufe dieser Arbeit mit GVO unter Bedachtnahme auf die Bestimmungen des § 6 mit Bescheid festzustellen.
+§ 7. (1) Bestehen Zweifel darüber, in welche Sicherheitsstufe eine bestimmte Arbeit mit GVO einzustufen ist, so sind die Sicherheitsmaßnahmen der höheren Sicherheitsstufe anzuwenden, sofern nicht im Einverständnis mit der Behörde ausreichend nachgewiesen wird, dass die Anwendung weniger strenger Maßnahmen gerechtfertigt ist.
+(2) Die Behörde hat im Falle des Abs. 1 von Amts wegen oder auf Antrag des Betreibers nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission die Sicherheitsstufe dieser Arbeit mit GVO unter Bedachtnahme auf die Bestimmungen des § 6 mit Bescheid festzustellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12137651","since":"1995-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40031695","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Verordnungsermächtigung**
-§ 8. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat zur Gewährleistung der Sicherheit (§ 1 2 1) nach dem Stand von Wissenschaft und Technik unter Berücksichtigung internationaler Richtlinien und Empfehlungen nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung
+§ 8. Der Bundesminister für soziale Sicherheit und Generationen hat zur Gewährleistung der Sicherheit (§ 1 2 1) nach dem Stand von Wissenschaft und Technik unter Berücksichtigung internationaler Richtlinien und Empfehlungen nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur
 - 1. Kriterien für die Sicherheitseinstufung und die Zuordnung von Spender- und Empfängerorganismen zu Risikogruppen festzulegen und
 - 2. Beispiele für die Zuordnung von Spender- und Empfängerorganismen zu Risikogruppen anzuführen.
 
@@ -164,14 +164,16 @@ Bei allen personenbezogenen Formulierungen gilt die gewählte Form für beide Ge
 (3) Bestehen Zweifel, ob mit einer Arbeit zur Herstellung von transgenen Wirbeltieren oder mit einer Arbeit mit transgenen Wirbeltieren eine Durchbrechung der Artgrenze verbunden ist, so hat die Behörde über Antrag des Betreibers nach Anhörung des wissenschaftlichen Ausschusses für Arbeiten mit GVO im geschlossenen System (§ 86) mit Bescheid festzustellen, ob mit dieser Arbeit eine Durchbrechung der Artgrenze verbunden ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12137653","since":"1995-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40031696","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Sicherheitsmaßnahmen**
 § 10. (1) Arbeiten mit GVO dürfen nur unter Einhaltung der dem Stand von Wissenschaft und Technik entsprechenden Maßnahmen zur Gewährleistung der Sicherheit (§ 1 Z 1) vor Gefährdungen durch GVO durchgeführt werden.
-(2) Abwasser, Abfall und Abluft aus geschlossenen Systemen, in denen Arbeiten mit GVO durchgeführt wurden, sind nach dem Stand von Wissenschaft und Technik so zu behandeln, daß entsprechend den Erfordernissen der jeweiligen Sicherheitsstufe der Kontakt der verwendeten GVO mit der Außenwelt ausgeschlossen oder zumindest minimiert wird mit dem Ziel, eine unkontrollierte Vermehrung der GVO in der Außenwelt zu verhindern; unter Umweltbedingungen vermehrungsfähige GVO der Risikogruppen 2 bis 4 müssen dabei inaktiviert werden.
+(2) In begründeten Ausnahmefällen können einzelne organisatorische oder technische Sicherheitsmaßnahmen einer bestimmten Sicherheitsstufe nicht angewendet oder Maßnahmen aus zwei unterschiedlichen Sicherheitsstufen kombiniert werden.
+(3) Die Behörde hat im Falle des Abs. 2 auf Antrag des Betreibers nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission die Zulässigkeit dieser Maßnahmen mit Bescheid festzustellen, wenn durch deren Anwendung nach dem Stand von Wissenschaft und Technik keine nachteiligen Auswirkungen auf die Sicherheit (§ 1 Z 1) zu erwarten sind.
+(4) Abwasser, Abfall und Abluft aus geschlossenen Systemen, in denen Arbeiten mit GVO durchgeführt wurden, sind nach dem Stand von Wissenschaft und Technik so zu behandeln, daß entsprechend den Erfordernissen der jeweiligen Sicherheitsstufe der Kontakt der verwendeten GVO mit der Bevölkerung und der Umwelt mit dem Ziel begrenzt wird, eine unkontrollierte Vermehrung dieser GVO in der Außenwelt zu verhindern; unter Umweltbedingungen vermehrungsfähige GVO der Risikogruppen 2 bis 4 müssen dabei inaktiviert werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12137654","since":"1995-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40031697","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 Unfall, Notfallplan
 **§ 11. (1) Der Betreiber einer gentechnischen Anlage**
@@ -183,7 +185,7 @@ Unfall, Notfallplan
 (2) Bei Unfällen bei Arbeiten mit GVM der Sicherheitsstufe 2 im kleinen Maßstab und bei Unfällen bei Arbeiten mit transgenen Pflanzen und Tieren, die nicht der Risikogruppe 1 zugeordnet werden dürfen, sind der Unfallshergang und die ergriffenen Maßnahmen in den Aufzeichnungen gemäß § 34 Abs. 1 und 2 zu protokollieren. Über Unfälle bei Arbeiten mit GVM in den Sicherheitsstufen 3 und 4 im kleinen Maßstab und in den Sicherheitsstufen 2 bis 4 im großen Maßstab hat der Betreiber die Behörde über den Unfall zu unterrichten. Der Behörde sind hiebei vom Betreiber unverzüglich, spätestens jedoch binnen eines Monats nach Eintritt des Unfallgeschehens
 - 1. der Unfallshergang,
 - 2. die Bezeichnung, Risikogruppe und Menge der ausgetretenen GVM,
-- 3. alle für die Bewertung der Auswirkungen des Unfalls notwendigen Informationen,
+- 3. alle für die Bewertung der Auswirkungen des Unfalls auf die Gesundheit der Bevölkerung und auf die Umwelt notwendigen Informationen,
 - 4. die getroffenen Notfallmaßnahmen und
 - 5. die Maßnahmen zur Beseitigung der Unfallfolgen
 schriftlich mitzuteilen.
@@ -192,16 +194,23 @@ schriftlich mitzuteilen.
 (5) Bei Unfällen gemäß Abs. 3 sind der örtlich zuständige Landeshauptmann sowie die örtlich zuständige Bezirksverwaltungsbehörde und Gemeinde zu verständigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12137655","since":"1995-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40031698","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Verordnungsermächtigung**
-§ 12. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission unter Bedachtnahme auf die in § 3 Abs. 1 und 2 genannten Grundsätze durch Verordnung im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und mit dem Bundesminister für Wissenschaft und Forschung und bezüglich der Z 3 auch im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft nach dem Stand von Wissenschaft und Technik und unter Bedachtnahme auf einschlägige Regelungen der EG und sonstiger internationaler Richtlinien und Empfehlungen nähere Bestimmungen
-- 1. über organisatorische und technische Sicherheitsmaßnahmen bei Arbeiten mit GVO in geschlossenen Systemen, die für die jeweilige Sicherheitsstufe unter besonderer Berücksichtigung der Erfordernisse des kleinen und des großen Maßstabes notwendig sind,
+§ 12. Der Bundesminister für soziale Sicherheit und Generationen hat nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission unter Bedachtnahme auf die in § 3 Abs. 1 und 2 genannten Grundsätze durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und mit dem Bundesminister für Bildung, Wissenschaft und Kultur und nach dem Stand von Wissenschaft und Technik und unter Bedachtnahme auf einschlägige Regelungen der EU und sonstiger internationaler Richtlinien und Empfehlungen nähere Bestimmungen
+- 1. über organisatorische und technische Sicherheitsmaßnahmen bei Arbeiten mit GVO in geschlossenen Systemen, die für die jeweilige Sicherheitsstufe unter besonderer Berücksichtigung der Art der vorzunehmenden Arbeiten mit GVO notwendig sind,
 - 2. über Anforderungen an gentechnische Anlagen zur Vermeidung, Begrenzung und Beseitigung der Auswirkungen von Unfällen,
 - 3. über Kriterien für die Sicherheitsmaßnahmen in Räumen zur Haltung transgener Pflanzen oder Tiere,
 - 4. über allgemeine Kriterien zur Beurteilung der Wirksamkeit von biologischen Sicherheitsmaßnahmen und
 - 5. für die Aufstellung und den Inhalt von Notfallplänen
 festzulegen und Beispiele für anerkannte Wirt-Vektor-Systeme anzuführen.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40031699","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+
+**Verordnungsermächtigung**
+§ 12a. (1) Der Bundesminister für soziale Sicherheit und Generationen hat, nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur nach dem Stand von Wissenschaft und Technik und unter Bedachtnahme auf Anhang II Teil C der Richtlinie 90/219/EWG über die Anwendung genetisch veränderter Mikroorganismen in geschlossenen Systemen in der jeweils geltenden Fassung, Typen von GVO aufzulisten, die sicher für die menschliche Gesundheit und die Umwelt sind.
+(2) Arbeiten mit GVO in geschlossenen Systemen, bei denen ausschließlich Typen von GVO einbezogen werden, die in dieser Liste angeführt sind, unterliegen nicht den Vorschriften der Abschnitte II. und IVa.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12137656","since":"1995-01-01"} -->
@@ -212,18 +221,18 @@ festzulegen und Beispiele für anerkannte Wirt-Vektor-Systeme anzuführen.
 (3) Durch die Bestellung eines Beauftragten für die biologische Sicherheit, eines Projektleiters oder eines Komitees für die biologische Sicherheit wird die Verantwortung des Betreibers für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf beruhenden Verwaltungsakte nicht berührt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12137657","since":"1995-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40031701","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Beauftragter für die biologische Sicherheit**
 § 14. (1) Der Betreiber hat für jede gentechnische Anlage einen Beauftragten für die biologische Sicherheit sowie mindestens einen Stellvertreter mit deren Einverständnis zu bestellen und unverzüglich der örtlichen Feuerwehr bekanntzugeben.
 (2) Der Beauftragte für die biologische Sicherheit und jeder Stellvertreter muß über eine mindestens zweijährige praktische Erfahrung mit Arbeiten mit GVO, wie sie in der Anlage vorwiegend durchgeführt werden, sowie über ausreichende Kenntnisse auf dem Gebiet der Maßnahmen zur Gewährleistung der Sicherheit (§ 1 Z 1) vor Gefährdungen durch GVO verfügen.
-(3) Der Beauftragte für die biologische Sicherheit und seine Stellvertreter müssen In einem Dienstverhältnis zum Betreiber der Anlage stehen; jeweils zumindest einer von ihnen muß bei Arbeiten in den Sicherheitsstufen 3 oder 4 im kleinen Maßstab sowie bei Arbeiten in den Sicherheitsstufen 2, 3 oder 4 im großen Maßstab während der Arbeiten mit GVO anwesend oder zumindest kurzfristig erreichbar sein.
+(3) Der Beauftragte für die biologische Sicherheit und seine Stellvertreter müssen in einem Dienstverhältnis zum Betreiber der gentechnischen Anlage stehen oder überwiegend in der gentechnischen Anlage beschäftigt sein; jeweils zumindest einer von ihnen muss bei Arbeiten in den Sicherheitsstufen 3 oder 4 im kleinen Maßstab sowie bei Arbeiten in den Sicherheitsstufen 2, 3 oder 4 im großen Maßstab während der Arbeiten mit GVO anwesend oder zumindest kurzfristig erreichbar sein. Im Klinischen Bereich der Medizinischen Fakultäten ist ein Dienstverhältnis des Beauftragten für die biologische Sicherheit im Rahmen der universitären Einrichtung dem Dienstverhältnis zum Betreiber, soweit dieser der Träger der Krankenanstalt ist, gleichzusetzen. Die Bestellung des Beauftragten für die biologische Sicherheit hat in diesem Fall im Einvernehmen mit dem jeweiligen Klinik- bzw. Institutsvorstand zu erfolgen.
 (4) Der Beauftragte für die biologische Sicherheit hat
   - 1. a) die Einhaltung der Sicherheitsmaßnahmen regelmäßig zu überwachen und den Betreiber und den Projektleiter über festgestellte sicherheitsrelevante Mängel unverzüglich zu informieren,
   - b) den Notfallplan zu überprüfen und dem Betreiber gegebenenfalls vorzuschlagen,
   - c) Maßnahmen für die Unterweisung und Ausbildung der Mitarbeiter hinsichtlich der Gewährleistung der Sicherheit (§ 1 Z 1) vor Gefährdungen durch GVO dem Betreiber vorzuschlagen und
 - 2. schriftliche Aufzeichnungen über diese Tätigkeiten zu führen und diese zur Einsichtnahme durch die Behörde bereitzuhalten.
-(5) Der Betreiber hat den Beauftragten für die biologische Sicherheit bei der Erfüllung seiner Aufgaben zu unterstützen, ihm hiefür ausreichend Zeit während der Arbeitszeit zu gewähren, und - soweit notwendig - Hilfspersonal, Weiterbildungsmöglichkeiten, Räume, Einrichtungen und Arbeitsmittel zur Verfügung zu stellen sowie Gelegenheit zu geben, ihm bei Meinungsunterschieden mit dem Projektleiter Vorschläge und Bedenken vorzutragen.
+(5) Der Betreiber hat den Beauftragten für die biologische Sicherheit bei der Erfüllung seiner Aufgaben zu unterstützen, ihm hiefür ausreichend Zeit während der Arbeitszeit zu gewähren, und soweit notwendig Hilfspersonal, Weiterbildungsmöglichkeiten, Räume, Einrichtungen und Arbeitsmittel zur Verfügung zu stellen sowie Gelegenheit zu geben, ihm bei Meinungsunterschieden mit dem Projektleiter Vorschläge und Bedenken vorzutragen.
 (6) Scheidet der Beauftragte für die biologische Sicherheit aus dieser Funktion aus oder wird seine Bestellung vom Betreiber widerrufen, so ist unverzüglich ein neuer Beauftragter für die biologische Sicherheit zu bestellen; gleiches gilt für dessen Stellvertreter, soweit nicht noch ein anderer Stellvertreter bestellt ist.
 (7) Der Betreiber hat der Behörde das Ausscheiden und jeden Wechsel des Beauftragten für die biologische Sicherheit oder eines seiner Stellvertreter unverzüglich unter Anschluß der für die vom Betreiber bestellte Ersatzperson erforderlichen Nachweise (Abs. 2) schriftlich bekanntzugeben.
 (8) Die Behörde hat, wenn sie im Falle der Bestellung einer Ersatzperson (Abs. 6) auf Grund der vorgelegten Nachweise feststellt, daß die bestellte Person den an sie gestellten Anforderungen nicht entspricht, den Betreiber innerhalb von sechs Wochen ab Bekanntgabe der Ersatzperson aufzufordern, entweder
@@ -262,10 +271,10 @@ andernfalls vom Betreiber eine andere geeignete Person zu bestellen ist.
 (8) Von der Bestellung eines Komitees für die biologische Sicherheit gemäß Abs. 1 kann abgesehen werden, wenn die Arbeit mit GVO nur die Lagerung und den innerbetrieblichen Transport von GVO umfaßt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12137660","since":"1995-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40031714","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Verordnungsermächtigung**
-§ 17. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist, nach dem Stand von Wissenschaft und Technik und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung nähere Bestimmungen über die erforderlichen Erfahrungen im Arbeiten mit GVO und die Kenntnisse insbesondere von Sicherheitsmaßnahmen zu erlassen, über die die Beauftragten für die biologische Sicherheit, die Projektleiter und die Mitglieder eines Komitees für biologische Sicherheit verfügen müssen.
+§ 17. Der Bundesminister für soziale Sicherheit und Generationen hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist, nach dem Stand von Wissenschaft und Technik und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur nähere Bestimmungen über die erforderlichen Erfahrungen im Arbeiten mit GVO und die Kenntnisse insbesondere von Sicherheitsmaßnahmen zu erlassen, über die die Beauftragten für die biologische Sicherheit, die Projektleiter und die Mitglieder eines Komitees für biologische Sicherheit verfügen müssen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12137661","since":"1995-01-01"} -->
@@ -274,73 +283,77 @@ andernfalls vom Betreiber eine andere geeignete Person zu bestellen ist.
 § 18. Der Beauftragte für biologische Sicherheit, der Projektleiter und das Komitee für biologische Sicherheit haben bei der Wahrnehmung ihrer Aufgaben zur Beratung des Betreibers mit den nach gesetzlichen Vorschriften zum Schutz der in der Anlage Beschäftigten bestehenden innerbetrieblichen Einrichtungen und mit den in dieser Anlage zur Wahrnehmung von Umweltschutzaufgaben bestellten Beauftragten zusammenzuarbeiten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12137662","since":"1995-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40031715","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
-Anmeldung von Arbeiten mit GVO
+**Anmeldung von Arbeiten mit GVO**
 § 19. Der Betreiber hat die Durchführung
-- 1. erstmaliger Arbeiten des Typs A oder des Typs B in einer gentechnischen Anlage in der Sicherheitsstufe 1,
-- 2. erstmaliger Arbeiten mit transgenen Pflanzen oder Tieren in einer gentechnischen Anlage,
-- 3. weiterer Arbeiten des Typs A in einer gentechnischen Anlage in den Sicherheitsstufen 2, 3 und 4,
-- 4. weiterer Arbeiten des Typs B in einer gentechnischen Anlage in der Sicherheitsstufe 1,
+- 1. erstmaliger Arbeiten mit GVM in einer gentechnischen Anlage in der Sicherheitsstufe 1,
+- 2. erstmaliger Arbeiten mit GVM in einer gentechnischen Anlage in der Sicherheitsstufe 2,
+- 3. weiterer Arbeiten mit GVM in einer gentechnischen Anlage in der Sicherheitsstufe 2,
+- 4. erstmaliger Arbeiten mit transgenen Pflanzen oder Tieren in einer gentechnischen Anlage,
 - 5. weiterer Arbeiten mit transgenen Pflanzen oder Tieren in einer gentechnischen Anlage, sofern eine Sicherheitseinstufung in die Sicherheitsstufe 1 nicht zulässig ist, und
 - 6. weiterer Arbeiten mit transgenen Wirbeltieren in der Sicherheitsstufe 1 in einer gentechnischen Anlage
-vor Beginn der Arbeiten bei der Behörde unter Anschluß der in der Anlage 1 hiefür genannten Unterlagen anzumelden. Die Anmeldungen und die dazugehörigen Unterlagen sind im Original und in drei Kopien vorzulegen.
+vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hierfür genannten Unterlagen anzumelden. Die Anmeldungen und die dazugehörigen Unterlagen sind im Original und in einer Kopie vorzulegen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12137663","since":"1995-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40031716","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
-Genehmigungsanträge für Arbeiten mit GVO
-§ 20. Der Betreiber hat die Genehmigung zur Durchführung
-- 1. erstmaliger Arbeiten des Typs A in einer gentechnischen Anlage in den Sicherheitsstufen 2, 3 und 4,
-- 2. erstmaliger Arbeiten des Typs B in einer gentechnischen Anlage in den Sicherheitsstufen 2, 3 und 4 und
-- 3. weiterer Arbeiten des Typs B in einer gentechnischen Anlage in den Sicherheitsstufen 2, 3 und 4
-vor Beginn der Arbeiten bei der Behörde unter Anschluß der in der Anlage 1 hiefür genannten Unterlagen zu beantragen. Der Antrag und die dazugehörigen Unterlagen sind im Original und in drei Kopien vorzulegen.
+**Genehmigungsanträge für Arbeiten mit GVO**
+§ 20. Der Betreiber hat die Genehmigung zur Durchführung von
+- 1. Arbeiten mit GVM in einer gentechnischen Anlage in der Sicherheitsstufe 3 und
+- 2. Arbeiten mit GVM in einer gentechnischen Anlage in der Sicherheitsstufe 4
+vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hierfür genannten Unterlagen zu beantragen. Der Antrag und die dazugehörigen Unterlagen sind im Original und in einer Kopie vorzulegen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12137664","since":"1995-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40031717","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Verordnungsermächtigung**
-§ 21. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat, soweit dies unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit eines Verfahrens zur Prüfung einer Anmeldung gemäß § 19 oder eines Antrages gemäß § 20 und zur Beurteilung der Voraussetzungen gemäß § 23 erforderlich ist, unter Bedachtnahme auf die Gewährleistung der Sicherheit (§ 1 Z 1) und auf den Stand von Wissenschaft und Technik und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung nähere Bestimmungen über Inhalt, Umfang und Form der der Anmeldung gemäß § 19 oder dem Antrag gemäß § 20 anzuschließenden Unterlagen zu erlassen. In der Verordnung kann auch angeordnet werden, daß diese Unterlagen unter Verwendung der von der Behörde zur Verfügung gestellten Programme auf elektronischen Datenträgern vorzulegen sind.
+§ 21. Der Bundesminister für soziale Sicherheit und Generationen hat, soweit dies unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit eines Verfahrens zur Prüfung einer Anmeldung gemäß § 19 oder eines Antrages gemäß § 20 und zur Beurteilung der Voraussetzungen gemäß § 23 erforderlich ist, unter Bedachtnahme auf die Gewährleistung der Sicherheit (§ 1 Z 1) und auf den Stand von Wissenschaft und Technik und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur nähere Bestimmungen über Inhalt, Umfang und Form der der Anmeldung gemäß § 19 oder dem Antrag gemäß § 20 anzuschließenden Unterlagen zu erlassen. In der Verordnung kann auch angeordnet werden, daß diese Unterlagen unter Verwendung der von der Behörde zur Verfügung gestellten Programme auf elektronischen Datenträgern vorzulegen sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12137665","since":"1995-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40031718","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Behördliches Verfahren**
 § 22. (1) Die Behörde hat dem Anmelder oder Antragsteller den Eingang und das Eingangsdatum der Anmeldung oder des Antrages sowie der beigefügten Unterlagen unverzüglich durch Einlaufstempel oder sonst schriftlich zu bestätigen.
-(2) Die Behörde hat, soweit dies zur Beurteilung der Voraussetzungen für das Arbeiten mit GVO gemäß § 23 erforderlich ist, dem Anmelder oder Antragsteller aufzuerlegen, weitere Informationen zur Verbesserung der Anmeldung oder des Antrages zur Verfügung zu stellen.
-(3) Die Behörde hat vor der Entscheidung
-- 1. über Anträge auf Genehmigung von erstmaligen Arbeiten der Sicherheitsstufen 3 und 4 im kleinen Maßstab, oder der Sicherheitsstufen 2 bis 4 im großen Maßstab, über Anmeldungen erstmaliger Arbeiten in der Sicherheitsstufe 1 im großen Maßstab und weiterer Arbeiten mit GVO in den Sicherheitsstufen 3 und 4 im kleinen Maßstab und über Anträge auf Genehmigung weiterer Arbeiten in den Sicherheitsstufen 3 und 4 im großen Maßstab ein Gutachten des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission einzuholen und
-- 2. über Anträge auf Genehmigung erstmaliger Arbeiten in der Sicherheitsstufe 2 im großen Maßstab, sofern diese Arbeiten nicht zu Entwicklungszwecken dienen oder nicht mit zumindest zwei Arten von Schranken im Sinne des § 4 Z 7 durchgeführt werden, weiters über Anträge auf Genehmigung erstmaliger Arbeiten in der Sicherheitsstufe 3 im großen Maßstab, sofern diese Arbeiten nicht zu Entwicklungszwecken dienen, weiters über Anträge auf Genehmigung erstmaliger Arbeiten mit GVO in der Sicherheitsstufe 4 im kleinen Maßstab oder in der Sicherheitsstufe 4 im großen Maßstab, weiters über Anträge auf Genehmigung weiterer Arbeiten in der Sicherheitsstufe 3 im großen Maßstab, sofern diese Arbeiten nicht zu Entwicklungszwecken dienen, und über jeden Antrag auf Genehmigung weiterer Arbeiten in der Sicherheitsstufe 4 im großen Maßstab ein Anhörungsverfahren durchzuführen.
+(2) Die Behörde hat die Übereinstimmung der Anmeldung oder des Antrages mit den Bestimmungen dieses Bundesgesetzes und der darauf beruhenden Verordnungen, insbesondere die Genauigkeit und Vollständigkeit der vorgelegten Unterlagen, die Richtigkeit der Sicherheitseinstufung (§ 6) in eine Sicherheitsstufe (§ 5) sowie gegebenenfalls die Angemessenheit der Sicherheitsmaßnahmen (Einschließungs- und anderen Schutzmaßnahmen), der Abfallentsorgungsmaßnahmen und Notfallpläne (§ 11) zu prüfen.
+(3) Die Behörde hat, soweit dies zur Beurteilung der Voraussetzungen für das Arbeiten mit GVO gemäß § 23 erforderlich ist, dem Anmelder oder Antragsteller aufzuerlegen, weitere Informationen zur Verbesserung der Anmeldung oder des Antrages zur Verfügung zu stellen.
+(4) Sofern die Arbeiten nicht gemäß § 24 Abs. 2, Abs. 3 erster Satz oder Abs. 4 zweiter Satz bereits unmittelbar nach ihrer Anmeldung aufgenommen werden dürfen, kann die Behörde, soweit dies im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist,
+- 1. dem Anmelder oder Antragsteller auferlegen, die Voraussetzungen, unter welchen die vorgesehene Arbeit mit GVO durchgeführt werden soll, oder die Sicherheitseinstufung zu ändern und
+- 2. anordnen, dass diese Arbeit mit GVO erst aufgenommen oder falls sie sich schon in der Durchführung befindet vorübergehend eingestellt wird, bis die Behörde auf Grund der zusätzlich gemäß Abs. 3 erhaltenen Informationen oder der geänderten Voraussetzungen oder Sicherheitseinstufung dieser Arbeit mit GVO eine Entscheidung gemäß § 23 trifft, oder im Falle einer gemäß § 19 anmeldepflichtigen Arbeit mit GVO binnen 45 Tagen ab dieser Anordnung ausspricht, dass sie die Anmeldung zur Kenntnis nimmt.
+(5) Die Behörde hat vor der Entscheidung
+- 1. über Anträge auf Genehmigung von Arbeiten mit GVO in den Sicherheitsstufen 3 und 4 sowie über Anmeldungen von Arbeiten mit transgenen Wirbeltieren zu anderen als biomedizinischen Zwecken oder Zwecken der entwicklungsbiologischen Forschung, wenn Grund zur Annahme besteht, dass die Artgrenze durchbrochen wird, ein Gutachten des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission einzuholen und
+- 2. über Anträge auf Genehmigung von Arbeiten in der Sicherheitsstufe 3 im großen Maßstab, ausgenommen Arbeiten zu Entwicklungszwecken, sowie über Anträge auf Genehmigung erstmaliger Arbeiten in Sicherheitsstufe 4 oder weiterer Arbeiten in der Sicherheitsstufe 4 im großen Maßstab ein Anhörungsverfahren gemäß § 28 durchzuführen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12142353","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 23","id":"NOR40031722","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Behördliche Entscheidung**
 § 23. (1) Die Genehmigung zur Durchführung von Arbeiten mit GVO gemäß § 20 ist zu erteilen, wenn
 - 1. sichergestellt ist, daß vom Betreiber insbesondere im Hinblick auf die Sicherheitsausstattung der gentechnischen Anlage die sich aus den Bestimmungen dieses Abschnittes und der darauf beruhenden Verordnungen ergebenden Verpflichtungen für die vorgesehenen Arbeiten mit GVO erfüllt werden und diese Arbeiten nach dem Stand von Wissenschaft und Technik durchgeführt werden,
 - 2. gewährleistet ist, daß die nach dem Stand von Wissenschaft und Technik für die erforderliche Sicherheitsstufe notwendigen Vorkehrungen getroffen sind und deshalb nachteilige Folgen für die Sicherheit (§ 1 Z 1) nicht zu erwarten sind, und
 - 3. der Betreiber den Nachweis einer Haftpflichtversicherung nach § 79j Abs. 1 zweiter oder dritter Satz vorlegt.
-(2) Die Durchführung von Arbeiten mit GVO gemäß § 19 sowie von Arbeiten mit GVO gemäß § 20 ist zu untersagen, wenn eine oder mehrere der gemäß Abs. 1 genannten Voraussetzungen nicht gegeben sind.
-(3) Die Behörde hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist, den Zeitraum, innerhalb dessen eine Arbeit mit GVO durchgeführt werden darf, zu befristen oder für die Durchführung der Arbeiten und für die für die Sicherheit (§ 1 Z 1) der gentechnischen Anlage maßgeblichen Teile bestimmte geeignete Bedingungen oder Auflagen vorzuschreiben. Arbeiten mit GVO zu Entwicklungszwecken sind mit längstens drei Jahren zu befristen.
+(2) Die Durchführung von Arbeiten mit GVO gemäß § 19 Z 1 oder 2 in Verbindung mit § 24 Abs. 1, § 19 Abs. 3 in Verbindung mit § 24 Abs. 3 zweiter Satz, § 19 Z 4 in Verbindung mit § 24 Abs. 4 erster Satz sowie von Arbeiten mit GVO gemäß § 20 ist zu untersagen, wenn eine oder mehrere der in Abs. 1 genannten Voraussetzungen nicht gegeben sind.
+(3) Die Behörde hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist, den Zeitraum, innerhalb dessen eine Arbeit mit GVO durchgeführt werden darf, zu befristen oder für die Durchführung der Arbeiten und für die für die Sicherheit (§ 1 Z 1) der gentechnischen Anlage maßgeblichen Teile bestimmte geeignete Bedingungen oder Auflagen vorzuschreiben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12137667","since":"1995-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40031723","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Beginn der Arbeiten**
-§ 24. (1) Die im § 19 Z 1 genannten Arbeiten und die im § 19 Z 3 genannten Arbeiten in der Sicherheitsstufe 4 dürfen 90 Tage nach deren Anmeldung aufgenommen werden, sofern nicht die Behörde innerhalb dieser Wartefrist eine andere Entscheidung gemäß § 23 Abs. 2 oder 3 trifft.
-(2) Die im § 19 Z 2,5 und 6 genannten Arbeiten dürfen 30 Tage nach deren Anmeldung aufgenommen werden, sofern nicht die Behörde innerhalb dieser Wartefrist eine andere Entscheidung gemäß § 23 Abs. 2 oder 3 trifft.
-(3) Die im § 19 Z 3 genannten Arbeiten in den Sicherheitsstufen 2 und 3 und die im § 19 Z 4 genannten Arbeiten dürfen 60 Tage nach deren Anmeldung aufgenommen werden, sofern die Behörde innerhalb dieser Wartefrist nicht eine andere Entscheidung gemäß § 23 Abs. 2 oder 3 trifft.
-(4) Die in den Abs. 1, 2 und 3 genannten Arbeiten dürfen früher als dort genannt aufgenommen werden, wenn die Behörde dem früheren Arbeitsbeginn zugestimmt hat. Für die im § 19 Z 1 genannten Arbeiten des Typs A beträgt die Wartefrist bis zur Aufnahme der Arbeit 30 Tage, wenn der Anmeldung das Protokoll des Komitees für die biologische Sicherheit über die erfolgte Freigabe (§ 16 Abs. 4 Z 4) beiliegt. Für die im § 19 Z 5 und 6 genannten Arbeiten entfällt die Wartefrist, wenn der Anmeldung das Protokoll des Komitees für die biologische Sicherheit über die erfolgte Freigabe (§ 16 Abs. 4 Z 4) beiliegt. Beantragt der Betreiber, daß die Behörde einem früheren Beginn der Arbeiten zustimmt und liegt diesem Antrag das Protokoll des Komitees für die biologische Sicherheit über die erfolgte Freigabe (§ 16 Abs. 4 Z 4) bei, so hat die Behörde über diesen Antrag bei Arbeiten gemäß Abs. 1 (ausgenommen bei Arbeiten gemäß § 19 Z 1 des Typs A) binnen 60 Tagen und bei Arbeiten gemäß Abs. 3 binnen 30 Tagen nach dessen Einlangen zu entscheiden.
-(5) Arbeiten im Sinne des § 20 dürfen nicht vor deren Genehmigung durch die Behörde aufgenommen werden. Die Behörde hat über den Antrag auf Genehmigung binnen 90 Tagen nach dessen Einlangen zu entscheiden. Liegt dem Antrag auf Genehmigung zur Durchführung von Arbeiten gemäß § 20 (ausgenommen erstmalige Arbeiten des Typs A in der Sicherheitsstufe 2) das Protokoll des Komitees für die biologische Sicherheit über die erfolgte Freigabe (§ 16 Abs. 4 Z 4) bei, so hat die Behörde über den Antrag binnen 60 Tagen zu entscheiden.
-(6) Erstmalige Arbeiten des Typs A in der Sicherheitsstufe 2 sind wie weitere derartige Arbeiten (§ 19 Z 3) anmeldepflichtig, wenn das Protokoll des Komitees für die biologische Sicherheit über die erfolgte Freigabe (§ 16 Abs. 4 Z 4) mit der Anmeldung der Behörde vorgelegt wird.
-(7) Erstmalige und weitere Arbeiten des Typs B in der Sicherheitsstufe 2 zu Entwicklungszwecken sind wie weitere Arbeiten des Typs B in der Sicherheitsstufe 1 (§ 19 Z 4) anmeldepflichtig, wenn das Protokoll des Komitees für die biologische Sicherheit über die erfolgte Freigabe (§ 16 Abs. 4 Z 4) mit der Anmeldung der Behörde vorgelegt wird.
-(8) In den Fällen der Abs. 6 und 7 hat die Behörde bei Vorliegen der Voraussetzungen der Z 1 und 2 des § 23 Abs. 1 unbeschadet der dem Betreiber aus Abs. 6 und 7 erwachsenden Rechte innerhalb der jeweils geltenden Wartefrist auszusprechen, daß sie die Anmeldung zur Kenntnis nimmt und damit der angemeldeten Arbeit zustimmt; bei Vorliegen der Voraussetzungen des § 23 Abs. 2 oder 3 hat sie die dort angeführten Entscheidungen zu treffen.
+§ 24. (1) Die in § 19 Z 1 und 2 genannten Arbeiten dürfen 45 Tage nach ihrer Anmeldung aufgenommen werden, sofern nicht die Behörde innerhalb dieser Wartefrist eine andere Entscheidung gemäß § 23 Abs. 3 trifft. Wenn der Anmeldung das Protokoll des Komitees für die biologische Sicherheit über die erfolgte Freigabe (§ 16 Abs. 4 Z 4) beiliegt, dürfen diese Arbeiten bereits 30 Tage nach ihrer Anmeldung, sofern die Behörde dem früheren Arbeitsbeginn zugestimmt hat, auch vor Ablauf dieser Wartefrist aufgenommen werden.
+(2) Die in § 19 Z 1 und 2 genannten Arbeiten dürfen unmittelbar nach ihrer Anmeldung aufgenommen werden, wenn die Behörde für Arbeiten mit GVM in einer höheren Sicherheitsstufe in der selben gentechnischen Anlage bereits eine Anmeldung zur Kenntnis genommen oder eine Genehmigung erteilt hat.
+(3) Die in § 19 Z 3 genannten Arbeiten dürfen unmittelbar nach ihrer Anmeldung aufgenommen werden. Stellt der Betreiber jedoch einen Antrag auf Genehmigung dieser Arbeiten, so hat die Behörde binnen 45 Tagen nach Einlangen dieses Antrags zu entscheiden.
+(4) Die in § 19 Z 4, 5 und 6 genannten Arbeiten dürfen, wenn auf sie die §§ 26 und 27 nicht anwendbar sind, 30 Tage nach ihrer Anmeldung aufgenommen werden, sofern nicht die Behörde innerhalb dieser Wartefrist eine andere Entscheidung gemäß § 23 Abs. 3 trifft; diese Arbeiten dürfen früher als 30 Tage nach ihrer Anmeldung aufgenommen werden, wenn die Behörde dem früheren Arbeitsbeginn zugestimmt hat. Für die in § 19 Z 5 und 6 genannten Arbeiten entfällt in diesen Fällen die Wartefrist, wenn der Anmeldung das Protokoll des Komitees für die biologische Sicherheit über die erfolgte Freigabe (§ 16 Abs. 4 Z 4) beiliegt und wenn auf sie die §§ 26 und 27 nicht anwendbar sind.
+(5) Die in § 20 genannten Arbeiten dürfen nicht vor ihrer Genehmigung durch die Behörde aufgenommen werden. Die Behörde hat über den Antrag auf Genehmigung erstmaliger Arbeiten mit GVM in der Sicherheitsstufe 3, wenn bereits eine Genehmigung für Arbeiten mit GVM in der selben gentechnischen Anlage in der Sicherheitsstufe 4 erteilt wurde, sowie über den Antrag auf Genehmigung weiterer Arbeiten mit GVM in der Sicherheitsstufe 3 in einer gentechnischen Anlage binnen 45 Tagen nach Einlangen zu entscheiden. Über den Antrag auf Genehmigung erstmaliger Arbeiten mit GVM in der Sicherheitsstufe 3 oder von Arbeiten mit GVM in der Sicherheitsstufe 4 in einer gentechnischen Anlage hat die Behörde, wenn dem Antrag das Protokoll des Komitees für die biologische Sicherheit über die erfolgte Freigabe (§ 16 Abs. 4 Z 4) beiliegt, binnen 60 Tagen, sonst binnen 90 Tagen zu entscheiden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12137668","since":"1995-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40031724","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Hemmung des Fristenlaufes**
-§ 25. Die Mitteilung des Ergebnisses des Ermittlungsverfahrens an den Anmelder oder Antragsteller und der Auftrag zur Verbesserung der Anmeldung oder des Antrages oder der dazugehörigen Unterlagen hemmen die Fristen gemäß § 24 bis zum Einlangen einer Stellungnahme des Anmelders oder Antragstellers oder der Verbesserung.
+§ 25. Der Lauf der Fristen gemäß § 24 wird gehemmt durch
+- 1. die Mitteilung des Ergebnisses des Ermittlungsverfahrens an den Anmelder oder Antragsteller bis zum Einlangen seiner Stellungnahme,
+- 2. den Auftrag zur Verbesserung der Anmeldung oder des Antrages bis zum Einlangen einer Stellungnahme des Anmelders oder Antragstellers oder der Verbesserung,
+- 3. die Durchführung eines Anhörungsverfahrens gemäß § 28,
+- 4. eine gutachterliche Befassung des wissenschaftlichen Ausschusses der Gentechnikkommission gemäß §§ 86, 91 und 92 für die Dauer von höchstens drei Wochen, wenn die Behörde ein Feststellungsverfahren gemäß § 7, § 9 Abs. 3 oder § 10 Abs. 3 durchführt oder ein Gutachten gemäß § 26 einholt.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12137669","since":"1995-01-01"} -->
@@ -351,24 +364,26 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluß der in der Anlage 1 hie
 - 2. bei Arbeiten zu anderen als biomedizinischen Zwecken oder Zwecken der entwicklungsbiologischen Forschung Grund zur Annahme besteht, daß die Artgrenze durchbrochen wird.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12137670","since":"1995-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40031725","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Behördliche Entscheidung über Arbeiten mit transgenen Tieren**
-§ 27. (1) Die Genehmigung des Tierversuches nach dem Tierversuchsgesetz 1988 ersetzt im Rahmen ihres Geltungsumfanges die nach diesem Bundesgesetz erforderliche Anmeldung von Arbeiten mit transgenen Tieren.
-(2) Die Genehmigung des Tierversuches nach dem Tierversuchsgesetz 1988 ist zu versagen, wenn bei Arbeiten mit GVO die Voraussetzungen der § 9 oder § 10 nicht vorliegen.
+§ 27. (1) Die Anmeldung oder Genehmigung nach dem Tierversuchsgesetz - TVG und den darauf beruhenden Verordnungen ersetzt im Rahmen ihres Geltungsumfanges die nach diesem Bundesgesetz erforderliche Anmeldung von Arbeiten mit transgenen Tieren.
+(2) Die Durchführung des Tierversuches nach dem Tierversuchsgesetz - TVG ist zu untersagen, wenn bei Arbeiten mit GVO die Voraussetzungen der § 9 oder § 10 nicht vorliegen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12137671","since":"1995-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40031726","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Anhörung**
-§ 28. (1) Die Behörde hat in den Fällen des § 22 Abs. 3 Z 2 im Amtsblatt zur Wiener Zeitung und in zwei örtlichen Tageszeitungen auf Kosten des Betreibers kundzumachen, daß ein Antrag auf Genehmigung einer Arbeit mit GVO vorgelegt wurde, diesbezügliche Unterlagen bei der Behörde während eines Zeitraumes von drei Wochen zur öffentlichen Einsichtnahme aufliegen und daß es jedermann freisteht, der Behörde innerhalb der Auflegungsfrist begründete Einwendungen schriftlich zu übermitteln.
-(2) Die Behörde hat im Rahmen des Ermittlungsverfahrens eine Anhörung anzuberaumen; diese Anhörung hat innerhalb von drei Wochen ab Ende der Auflegung zur öffentlichen Einsichtnahme stattzufinden. Die Behörde hat dazu jeden, der fristgerecht begründete Einwendungen schriftlich übermittelt hat, sowie die Mitglieder des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission, den Betreiber und die Mitglieder des Komitees für die biologische Sicherheit zu laden. Die Anhörung dient der Erörterung der fristgerecht übermittelten Einwendungen; den Einwendern ist Gelegenheit zur näheren Erläuterung ihrer Einwendungen zu geben.
+§ 28. (1) Die Behörde hat in den Fällen des § 22 Abs. 5 Z 2 im Amtsblatt zur Wiener Zeitung und im redaktionellen Teil zweier im Bundesland weitverbreiteter Tageszeitungen kundzumachen, dass ein Antrag auf Genehmigung einer Arbeit mit GVO vorgelegt wurde, diesbezügliche Unterlagen bei der Behörde während eines Zeitraumes von sechs Wochen zur öffentlichen Einsichtnahme aufliegen, darüber eine Anhörung durchgeführt wird und dass es jedermann freisteht, an der Anhörung teilzunehmen.
+(2) Die Behörde hat die Anhörung im Rahmen des Ermittlungsverfahrens innerhalb von drei Wochen ab Ende der Auflegung zur öffentlichen Einsichtnahme durchzuführen. Die Behörde hat dazu die Öffentlichkeit gemäß Abs. 1, sowie die Mitglieder des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission, den Betreiber und die Mitglieder des Komitees für die biologische Sicherheit zu laden.
+(3) Die Anhörung ist öffentlich und dient der Erörterung des Antrages und der dazugehörigen Unterlagen. Es ist jedermann gestattet, Fragen zu stellen und sich zum Vorhaben zu äußern.
+(4) Über die öffentliche Anhörung ist eine Niederschrift zu erstellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12137672","since":"1995-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40031727","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Verordnungsermächtigung**
-§ 29. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat, soweit dies im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit der Anhörung erforderlich ist, im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung durch Verordnung nähere Bestimmungen über Kundmachung und Ablauf des Anhörungsverfahrens, Art und Umfang der Einsichtnahme in den Antrag und die dazugehörigen Unterlagen unter besonderer Berücksichtigung der Vertraulichkeit von Daten gemäß § 105, über die Anberaumung und den Ablauf des Anhörungstermines festzulegen.
+§ 29. Der Bundesminister für soziale Sicherheit und Generationen hat, soweit dies im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit der Anhörung erforderlich ist, im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung nähere Bestimmungen über Kundmachung und Ablauf des Anhörungsverfahrens, Art und Umfang der Einsichtnahme in den Antrag und die dazugehörigen Unterlagen unter besonderer Berücksichtigung der Vertraulichkeit von Daten gemäß § 105, über die Anberaumung und den Ablauf des Anhörungstermines festzulegen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12137673","since":"1995-01-01"} -->
@@ -391,10 +406,10 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluß der in der Anlage 1 hie
 § 32. Durch einen Wechsel in der Person des Betreibers werden die Zulässigkeit der Durchführung von Arbeiten mit GVO und die sich daraus ergebenden Verpflichtungen nicht berührt. Der Rechtsnachfolger hat der Behörde den Wechsel unverzüglich schriftlich zu melden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12137676","since":"1995-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40031728","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
-**Nachträgliche Auflagen**
-§ 33. Werden nach Erteilung der Genehmigung oder nach Ablauf der Untersagungsfrist (§ 24 Abs. 1, 2, 3 und 5) Umstände bekannt, die sich erheblich nachteilig auf die Sicherheit (§ 1 Z 1) auswirken können, so hat die Behörde, soweit dies zur Hintanhaltung der unmittelbaren Gefahren erforderlich ist, unter möglichster Schonung erworbener Rechte zusätzliche geeignete Sicherheitsauflagen zu erteilen, die Durchführung der Arbeit mit GVO zu beschränken oder zu verbieten und die schadlose Beseitigung von GVO anzuordnen.
+**Nachträgliche Maßnahmen**
+§ 33. Werden nach Erteilung der Genehmigung, nach Ablauf der Untersagungsfrist oder nach Beginn der Arbeiten Umstände bekannt, die sich erheblich nachteilig auf die Sicherheit (§ 1 Z 1) auswirken können, so hat die Behörde, soweit dies zur Hintanhaltung der unmittelbaren Gefahren erforderlich ist, unter möglichster Schonung erworbener Rechte zusätzliche geeignete Sicherheitsauflagen zu erteilen, die Durchführung der Arbeit mit GVO zu beschränken, zu verbieten oder die vorübergehende Einstellung zu verfügen und die schadlose Beseitigung von GVO anzuordnen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12137677","since":"1995-01-01"} -->
@@ -417,10 +432,10 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluß der in der Anlage 1 hie
 (6) Aufzeichnungen über Arbeiten in den Sicherheitsstufen 1 oder 2 im kleinen Maßstab müssen zumindest drei Jahre nach Abschluß der Arbeit oder Arbeitsreihe aufbewahrt werden. Alle anderen Aufzeichnungen müssen mindestens fünf Jahre nach Abschluß der Arbeit mit GVO aufbewahrt werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12137678","since":"1995-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40031729","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Verordnungsermächtigung**
-§ 35. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) nach dem Stand von Wissenschaft und Technik erforderlich ist, nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung nähere Bestimmungen über Art, Inhalt und Form der Aufzeichnungen gemäß § 34 festzulegen.
+§ 35. Der Bundesminister für soziale Sicherheit und Generationen hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) nach dem Stand von Wissenschaft und Technik erforderlich ist, nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur nähere Bestimmungen über Art, Inhalt und Form der Aufzeichnungen gemäß § 34 festzulegen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12137679","since":"1995-01-01"} -->
@@ -1011,45 +1026,41 @@ das Vorschlagsrecht haben die entsendenden Bundesminister;
 (2) Die Mitglieder der wissenschaftlichen Ausschüsse sind vom Bundeskanzler auf Grund der Vorschläge gemäß §§ 86 bis 89 für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied ist - ebenfalls auf fünf Jahre - ein Ersatzmitglied zu bestellen; das Nominierungsrecht hiezu besteht in gleicher Weise wie für die zu vertretenden Mitglieder.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12137729","since":"1994-07-13"} -->
+<!-- {"label":"§ 86","id":"NOR40031730","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Aufgaben und Zusammensetzung des wissenschaftlichen Ausschusses für Arbeiten mit GVO im geschlossenen System**
-§ 86. (1) Dem wissenschaftlichen Ausschuß für Arbeiten mit GVO im geschlossenen System obliegt die Begutachtung von Anmeldungen und Anträgen für Arbeiten mit GVO gemäß dem II. Abschnitt, die Abgabe von Stellungnahmen in den Feststellungsverfahren gemäß §§ 7 und 9 Abs. 3 sowie die Vorbereitung von Abschnitten des Gentechnikbuches und die Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß diesem Bundesgesetz betreffend Arbeiten mit GVO im geschlossenen System.
+§ 86. (1) Dem wissenschaftlichen Ausschuß für Arbeiten mit GVO im geschlossenen System obliegt die Begutachtung von Anmeldungen und Anträgen für Arbeiten mit GVO gemäß dem II. Abschnitt, die Abgabe von Stellungnahmen in den Feststellungsverfahren gemäß §§ 7, 9 Abs. 3, 10 Abs. 3 und 26 Z 2 sowie die Vorbereitung von Abschnitten des Gentechnikbuches und die Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß diesem Bundesgesetz betreffend Arbeiten mit GVO im geschlossenen System.
 (2) Diesem wissenschaftlichen Ausschuß haben anzugehören:
 - 1. je ein Experte aus den Bereichen
   - a) Molekularbiologie,
   - b) molekulare Virologie,
-  - c) molekulare Mikrobiologie (nominiert vom Bundesminister für Gesundheit, Sport und Konsumentenschutz),
-  - d) Hygiene (nominiert vom Bundesminister für Arbeit und Soziales),
+  - c) molekulare Mikrobiologie (nominiert vom Bundesminister für soziale Sicherheit und Generationen),
+  - d) Hygiene (nominiert vom Bundesminister für Wirtschaft und Arbeit),
   - e) Genetik,
-  - f) Ökologie insbesondere mikrobielle Ökologie (nominiert vom Bundesminister für Umwelt, Jugend und Familie);
+  - f) Ökologie insbesondere mikrobielle Ökologie (nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft);
 - 2. zusätzlich zu den unter Abs. 1 Z 1 genannten Experten sind bei der Begutachtung von Anmeldungen und Anträgen betreffend Arbeiten
   - a) mit Mikroorganismen: ein Experte für Mikrobiologie oder Virologie,
-  - b) im großen Maßstab: ein Experte für Biotechnologie (nominiert vom Bundesminister für wirtschaftliche Angelegenheiten) und ein Experte für Sicherheitstechnik (nominiert vom Bundesminister für wirtschaftliche Angelegenheiten),
+  - b) im großen Maßstab: ein Experte für Biotechnologie (nominiert vom Bundesminister für Wirtschaft und Arbeit) und ein Experte für Sicherheitstechnik (nominiert vom Bundesminister für Wirtschaft und Arbeit),
   - c) mit Zellkulturen: ein Experte für Zellkultur,
   - d) mit Pflanzen: ein Experte für Pflanzenphysiologie,
   - e) mit Tieren: ein Experte für Zoologie zuzuziehen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12142372","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 87","id":"NOR40031731","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 Aufgaben und Zusammensetzung des wissenschaftlichen Ausschusses für
 Freisetzungen und Inverkehrbringen
 § 87. (1) Dem wissenschaftlichen Ausschuß für Freisetzungen und Inverkehrbringen obliegt die Begutachtung von Anträgen für Freisetzungen von GVO in die Umwelt und von Anträgen für das Inverkehrbringen von Erzeugnissen gemäß dem III. Abschnitt sowie die Vorbereitung von Abschnitten des Gentechnikbuches und die Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß diesem Bundesgesetz betreffend den III. Abschnitt.
-(2) Diesem wissenschaftlichen Ausschuß haben anzugehören:
+(2) Diesem wissenschaftlichen Ausschuss haben anzugehören:
 - 1. je ein Experte aus den Bereichen
-  - a) Molekularbiologie (nominiert vom Bundeskanzler),
-  - b) Ökologie (nominiert vom Bundesminister für Umwelt, Jugend und Familie) und
-das unter § 81 Abs. 1 Z 6 lit. d genannte Mitglied der Gentechnikkommission;
+  - a) Molekularbiologie (nominiert vom Bundesminister für soziale Sicherheit und Generationen),
+  - b) Ökologie (nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft) und das unter § 81 Abs. 1 Z 6 lit. d genannte Mitglied der Gentechnikkommission;
 - 2. zusätzlich zu den unter Abs. 2 Z 1 genannten Experten sind bei der Begutachtung betreffend Freisetzung von
-  - a) Mikroorganismen:
-ein Experte für molekulare Mikrobiologie (nominiert vom Bundesminister für wirtschaftliche Angelegenheiten), ein Experte für mikrobielle Ökologie (nominiert vom Bundesminister für Umwelt, Jugend und Familie), ein Experte für Pflanzen- oder Tierpathologie (nominiert vom Bundeskanzler), ein Experte für Umwelthygiene (nominiert vom Bundesminister für Arbeit, Gesundheit und Soziales);
-  - b) Pflanzen:
-ein Experte für Pflanzengenetik (nominiert vom Bundesminister für Wissenschaft und Verkehr), ein Experte für Pflanzenzucht (nominiert vom Bundesminister für Land- und Forstwirtschaft), ein Experte für Vegetationskunde (nominiert vom Bundesminister für Umwelt, Jugend und Familie), ein Experte für Pflanzenphysiologie (nominiert vom Bundesminister für Land- und Forstwirtschaft), ein Experte für Bodenkunde (nominiert vom Bundesminister für Land- und Forstwirtschaft), ein Experte für Pflanzenpathologie (nominiert vom Bundeskanzler), ein Experte für Insektenkunde (nominiert vom Bundesminister für Umwelt, Jugend und Familie), ein Experte für Mykologie (nominiert vom Bundesminister für Umwelt, Jugend und Familie), ein Experte für Populationsbiologie (nominiert vom Bundesminister für Umwelt, Jugend und Familie);
-  - c) Tieren:
-ein Experte für Tiergenetik (nominiert vom Bundeskanzler),
-ein Experte für Tierzucht (nominiert vom Bundesminister für Land- und Forstwirtschaft), ein Experte für Zoologie (nominiert vom Bundesminister für Umwelt, Jugend und Familie).
-(3) Bei der Begutachtung von Anträgen betreffend Freisetzungen und bei der Vorbereitung von Abschnitten des Gentechnikbuches und der Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß dem III. Abschnitt Teil A dieses Bundesgesetzes ist ein Vertreter des Bundesministeriums für Umwelt, Jugend und Familie mit beratender Stimme beizuziehen; diesem ist Gelegenheit zu geben, die Stellungnahme des Bundesministeriums für Umwelt, Jugend und Familie (§ 37 Abs. 6) zu erläutern.
+  - a) Mikroorganismen: ein Experte für molekulare Mikrobiologie (nominiert vom Bundesminister für Wirtschaft und Arbeit), ein Experte für mikrobielle Ökologie (nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft), ein Experte für Pflanzen- oder Tierpathologie (nominiert vom Bundesminister für soziale Sicherheit und Generationen), ein Experte für Umwelthygiene (nominiert vom Bundesminister für Wirtschaft und Arbeit),
+  - b) Pflanzen: ein Experte für Pflanzengenetik (nominiert vom Bundesminister für Bildung, Wissenschaft und Kultur), je ein Experte für Pflanzenzucht, Vegetationskunde, Pflanzenphysiologie, Bodenkunde, Insektenkunde, Mykologie und für Populationsbiologie (jeweils nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft) sowie ein Experte für Pflanzenpathologie (nominiert vom Bundesminister für soziale Sicherheit und Generationen),
+  - c) Tieren: ein Experte für Tiergenetik (nominiert vom Bundesminister für soziale Sicherheit und Generationen) sowie je ein Experte für Tierzucht und Zoologie (nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft) zuzuziehen;
+- 3. Zusätzlich zu den unter Abs. 2 Z 1 und 2 genannten Experten sind bei der Begutachtung von Anträgen betreffend das In-Verkehr-Bringen von Erzeugnissen gemäß § 54 Abs. 1 ein Experte für Toxikologie (nominiert vom Bundesminister für soziale Sicherheit und Generationen) und ein Experte für Qualitätssicherung und Kennzeichnung (nominiert vom Bundesminister für Wirtschaft und Arbeit) zuzuziehen.
+(3) Bei der Begutachtung von Anträgen betreffend Freisetzungen und bei der Vorbereitung von Abschnitten des Gentechnikbuches und der Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß dem III. Abschnitt Teil A dieses Bundesgesetzes ist ein Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit beratender Stimme beizuziehen; diesem ist Gelegenheit zu geben, die Stellungnahme des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (§ 37 Abs. 6) zu erläutern.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12137731","since":"1994-07-13"} -->
@@ -1178,14 +1189,14 @@ Mitglieder der Kommission und ihrer wissenschaftlichen Ausschüsse
 zu enthalten hat. Die Kommission hat die dabei beobachteten Entwicklungen im Hinblick auf die Beachtung der in § 3 festgehaltenen Grundsätze zu bewerten und die bildungs- und forschungspolitischen und wirtschaftlichen Konsequenzen der beobachteten Entwicklung für Österreich zu untersuchen und darzustellen. Dieser Bericht ist vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung unter Beifügung einer Darstellung der von ihnen getroffenen Maßnahmen zur Förderung der Sicherheitsforschung (§ 102) dem Nationalrat vorzulegen.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12137743","since":"1995-01-01"} -->
+<!-- {"label":"§ 100","id":"NOR40031732","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **VI. ABSCHNITT**
 **Behördenzuständigkeit, Kontrollen**
 **Behördenzuständigkeit**
 § 100. Behörde im Sinne dieses Gesetzes ist
-- 1. hinsichtlich der Arbeit mit GVO im geschlossenen System und der Freisetzung von GVO - soweit diese in wissenschaftlichen Hochschulen oder in wissenschaftlichen Einrichtungen des Bundes in seinem Ressortbereich oder durch diese erfolgen - der Bundesminister für Wissenschaft und Forschung,
-- 2. im übrigen der Bundesminister für Gesundheit, Sport und Konsumentenschutz.
+- 1. hinsichtlich der Arbeit mit GVO im geschlossenen System und der Freisetzung von GVO - soweit diese in wissenschaftlichen Hochschulen oder in wissenschaftlichen Einrichtungen des Bundes in seinem Ressortbereich oder durch diese erfolgen - der Bundesminister für Bildung, Wissenschaft und Kultur,
+- 2. im übrigen der Bundesminister für soziale Sicherheit und Generationen.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12142374","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
@@ -1227,10 +1238,10 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 (4) Die Ermittlung und Verarbeitung von Daten zum Zweck der automationsunterstützten Führung des Gentechnikregisters ist zulässig.
 
 ## § 101d
-<!-- {"label":"§ 101d","id":"NOR12142378","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 101d","id":"NOR40031733","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Sicherheitsdokumentation**
-§ 101d. (1) Für die Kontrolle der Sicherheit (§ 1 Z 1) von in Verkehr gebrachten Erzeugnissen gemäß § 54 Abs. 1 ist beim Bundeskanzleramt eine Dokumentationsstelle über sicherheitsrelevante Eigenschaften und für die Identifikation der in diesen Erzeugnissen enthaltenen GVO notwendige Informationen einzurichten.
+§ 101d. (1) Für die Kontrolle der Sicherheit (§ 1 Z 1) von in Verkehr gebrachten Erzeugnissen gemäß § 54 Abs. 1 ist beim Bundesministerium für soziale Sicherheit und Generationen eine Dokumentationsstelle über sicherheitsrelevante Eigenschaften und für die Identifikation der in diesen Erzeugnissen enthaltenen GVO notwendige Informationen einzurichten.
 (2) Die dafür erforderlichen Angaben und Informationen werden der Dokumentationsstelle mit dem Antrag auf Genehmigung des Inverkehrbringens von Erzeugnissen (§ 54 Abs. 1) übermittelt. Diese Angaben haben jedenfalls zu enthalten:
 - 1. Bezeichnung des Erzeugnisses und der darin enthaltenen GVO,
 - 2. Name und Anschrift des Genehmigungsinhabers,
@@ -1240,10 +1251,10 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 - 6. Anleitungen und Empfehlungen für die Lagerung und Handhabung und eine Beschreibung der entstehenden Reststoffe und deren Behandlung sowie der Notfallpläne und adäquate Informationen zur Identifikation des GVO (insbesondere eingebrachte Nukleotidsequenzen).
 
 ## § 101e
-<!-- {"label":"§ 101e","id":"NOR12142379","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 101e","id":"NOR40031734","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Verordnungsermächtigung**
-§ 101e. (1) Soweit dies zur Gewährleistung der Kontrolle der Sicherheit (§ 1 Z 1) von Erzeugnissen gemäß § 54 Abs. 1 erforderlich ist, hat der Bundeskanzler nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Verkehr unter Bedachtnahme auf Zweckmäßigkeit, Raschheit und Vollständigkeit sicherheitsrelevanter Angaben durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form der gemäß § 57 Z 2 vorzunehmenden Unterrichtung der Behörde zu erlassen.
+§ 101e. (1) Soweit dies zur Gewährleistung der Kontrolle der Sicherheit (§ 1 Z 1) von Erzeugnissen gemäß § 54 Abs. 1 erforderlich ist, hat der Bundesminister für soziale Sicherheit und Generationen nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Wissenschaft und Verkehr (Anm.: richtig: Bundesminister für Bildung, Wissenschaft und Kultur) unter Bedachtnahme auf Zweckmäßigkeit, Raschheit und Vollständigkeit sicherheitsrelevanter Angaben durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form der gemäß § 57 Z 2 vorzunehmenden Unterrichtung der Behörde zu erlassen.
 (2) Zusätzlich sind in die Sicherheitsdokumentation Informationen aufzunehmen, die die Behörde gemäß § 57 Z 2 erhält.
 
 ## § 102
@@ -1270,17 +1281,25 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 (2) Die Behörde kann auf Antrag die Frist gemäß Abs. 1 aus wichtigem Grund um insgesamt höchstens ein Jahr verlängern, wenn die Sicherheit (§ 1 Z 1) nach dem Stand von Wissenschaft und Technik weiterhin gewährleistet ist.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12142380","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 105","id":"NOR40031735","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **X. ABSCHNITT**
 **Vertraulichkeit von Daten und Datenverkehr**
 **Vertraulichkeit von Daten im Auflegungsverfahren**
 § 105. (1) Daten, die von der Behörde als vertraulich anerkannt werden, sind der Öffentlichkeit auch im Auflegungsverfahren nicht zugänglich zu machen.
-(2) Der Betreiber kann in der von ihm eingereichten Anmeldung oder in dem von ihm eingereichten Antrag die Daten angeben, deren Bekanntwerden seiner Wettbewerbsstellung schaden könnte und die somit der Öffentlichkeit auch im Auflegungsverfahren nicht zugänglich gemacht werden sollen. In solchen Fällen ist eine nachprüfbare Begründung zu geben. Die Behörde entscheidet nach Anhörung des Anmelders oder Antragstellers darüber, welche Daten als vertraulich anerkannt werden.
+(2) Der Betreiber kann in der von ihm eingereichten Anmeldung oder in dem von ihm eingereichten Antrag, sofern durch die darin enthaltenen Informationen
+- a) die internationalen Beziehungen und die Landesverteidigung,
+- b) die öffentliche Sicherheit,
+- c) Angelegenheiten, die bei Gericht anhängig oder Gegenstand von Ermittlungsverfahren (einschließlich Disziplinarverfahren) sind oder waren oder die Gegenstand von Vorverfahren sind,
+- d) Geschäfts- und Betriebsgeheimnisse einschließlich des geistigen Eigentums,
+- e) die Vertraulichkeit personenbezogener Daten oder Akten,
+- f) Unterlagen, die von einem Dritten übermittelt worden sind, der dazu nicht gesetzlich verpflichtet war,
+- g) Informationen, deren Bekanntgabe die Wahrscheinlichkeit einer Schädigung der Umwelt in dem betreffenden Bereich noch erhöhen würde,
+berührt werden, die Daten angeben, die vertraulich behandelt und somit der Öffentlichkeit auch im Auflegungsverfahren nicht zugänglich gemacht werden sollen. In solchen Fällen ist eine nachprüfbare Begründung zu geben. Die Behörde entscheidet nach Anhörung des Anmelders oder Antragstellers darüber, welche Daten als vertraulich anerkannt werden.
 (3) Auf keinen Fall dürfen die folgenden Daten als vertraulich anerkannt werden:
-- 1. Beschreibung des verwendeten gentechnisch veränderten Organismus;
+- 1. Allgemeine Beschreibung des GVO;
 - 2. Name und Anschrift des Anmelders oder Antragstellers;
-  - 3. a) Zweck der Arbeiten mit GVO und Ort der Anwendung;
+  - 3. a) Sicherheitsstufe, Einschließungsmaßnahmen und Ort der Arbeiten mit GVO;
   - b) Zweck der Freisetzung und Ort der Freisetzung;
 - 4. Methoden und Pläne zur Überwachung des GVO und für Notfallmaßnahmen;
 - 5. Beurteilung der vorhersehbaren Wirkungen, insbesondere der für die Sicherheit (§ 1 Z 1) nachteiligen Wirkungen.
@@ -1296,17 +1315,16 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 - 3. die zuständigen Behörden ausländischer Staaten, sofern dies zur Abwehr einer konkreten Gefährdung des Lebens oder der Gesundheit von Menschen oder der Umwelt erforderlich ist, oder sofern dies zwischenstaatliche Vereinbarungen vorsehen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12142381","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 107","id":"NOR40031736","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **XI. ABSCHNITT**
-**Internationaler Informationsaustausch**
-§ 107. (1) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat der Europäischen Kommission unter Berücksichtigung der Bestimmungen über die Vertraulichkeit gemäß § 105 und den Datenverkehr gemäß § 106
+**Mitteilungspflichten an die Europäische Kommission**
+§ 107. Der Bundesminister für soziale Sicherheit und Generationen hat der Europäischen Kommission unter Berücksichtigung der Bestimmungen über die Vertraulichkeit gemäß § 105 und den Datenverkehr gemäß § 106
 - 1. so rasch wie möglich alle Unfälle bei Arbeiten mit GVO im geschlossenen System mitzuteilen und dabei Einzelheiten über die Umstände des Unfalls, die Identität und Mengen der freigesetzten GVO, die angewandten Notfallmaßnahmen und ihre Wirksamkeit sowie eine Analyse des Unfalls einschließlich Empfehlungen zur Begrenzung seiner Auswirkungen und Vermeidung ähnlicher Unfälle in der Zukunft anzugeben,
-- 2. zum Ende eines jeden Jahres einen zusammenfassenden Bericht über gemeldete und zur Genehmigung beantragte Arbeiten in den Sicherheitsstufen 2, 3 und 4 im großen Maßstab in geschlossenen Systemen, in dem auch die Beschreibung und die Risken der GVO anzugeben sind, zu übermitteln und alle drei Jahre und zum ersten Mal am 1. September 1997 einen zusammenfassenden Bericht über seine Erfahrungen mit der Anwendung der EG-Richtlinie 90/219/EG, zu übermitteln,
+- 2. zum Ende eines jeden Jahres einen zusammenfassenden Bericht über zur Genehmigung beantragte Arbeiten in den Sicherheitsstufen 3 und 4 in geschlossenen Systemen, in dem auch die Beschreibung, der Zweck und die Risken der GVO anzugeben sind, zu übermitteln und alle drei Jahre und zum ersten Mal am 5. Juni 2003 einen zusammenfassenden Bericht über seine Erfahrungen mit der Anwendung der EG-Richtlinie 90/219/EG in der Fassung der EG-Richtlinie 98/81/EG zu übermitteln,
 - 3. die behördlichen Entscheidungen gemäß § 40 mitzuteilen,
 - 4. nach Ablauf eines jeden Jahres einen kurzen Bericht über die Kontrolle der Verwendung aller gemäß § 58 Abs. 5 genehmigten und in Verkehr gebrachten Erzeugnisse (§ 54 Abs. 1) zu übermitteln und
 - 5. alle drei Jahre und zum ersten Mal am 1. September 1997 einen Bericht über die Maßnahmen zur Durchführung der Richtlinie 90/220/EWG zu übermitteln.
-(2) Die Kontakte gemäß Abs. 1 mit der Europäischen Kommission haben im Wege des Bundesministeriums für wirtschaftliche Angelegenheiten zu erfolgen.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12137751","since":"1995-01-01"} -->
@@ -1323,7 +1341,7 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 (7) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) bereits begonnene klinische Prüfungen zum Zweck der somatischen Gentherapie sind weiterhin bis zu ihrer Beendigung zulässig. Wer solche klinische Prüfungen durchführt, hat diesen Umstand binnen zwölf Monaten ab Inkrafttreten dieses Bundesgesetzes der Behörde schriftlich zu melden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40021392","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 109","id":"NOR40031737","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Strafbestimmungen, Beschlagnahme, Verfall**
 § 109. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 36 300 Euro zu bestrafen, wer
@@ -1345,7 +1363,7 @@ Der Versuch ist strafbar.
 - 8. entgegen den Bestimmungen des § 16 Abs. 1, 5, 6 oder 7 es unterläßt, das Komitee für biologische Sicherheit oder Mitglieder dieses Komitees zu bestellen oder bekanntzugeben,
 - 9. entgegen den Bestimmungen des § 19 Arbeiten mit GVO durchführt, ohne sie bei der Behörde angemeldet zu haben,
 - 10. entgegen den Bestimmungen des § 20 oder des § 23 Abs. 2 Arbeiten mit GVO ohne behördliche Genehmigung durchführt,
-- 11. einer gemäß § 23 Abs. 3 erteilten Bedingung oder Auflage zuwiderhandelt,
+- 11. einer gemäß § 22 Abs. 4 erteilten behördlichen Anordnung oder einer gemäß § 23 Abs. 3 erteilten Bedingung oder Auflage zuwiderhandelt,
 - 12. mit Arbeiten mit GVM oder transgenen Tieren oder Pflanzen früher als gemäß § 24 zulässig, beginnt,
 - 13. es unterläßt, sich gemäß § 30 Abs. 2 über Umstände, die die Sicherheit (§ 1 Z 1) gefährden können, zu informieren, oder solche Umstände gemäß § 30 Abs. 3 der Behörde zu melden,
 - 14. entgegen den Bestimmungen des § 31 es unterläßt, Änderungen der Sicherheitsausstattung der Behörde anzuzeigen,
@@ -1393,35 +1411,40 @@ Der Versuch ist strafbar.
 (2) Durch dieses Bundesgesetz werden andere bundesgesetzliche Vorschriften in ihrer Geltung nicht berührt.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12142385","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 111","id":"NOR40031738","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
 
 **Vollziehung**
 § 111. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der gemäß § 8 zu erlassenden Verordnung der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung,
-- 2. hinsichtlich der gemäß § 12 zu erlassenden Verordnung der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung und bezüglich der Z 3 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft,
-- 3. hinsichtlich der gemäß §§ 17, 44 und 72 zu erlassenden Verordnungen der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung,
-- 4. hinsichtlich der gemäß §§ 21 und 29 zu erlassenden Verordnungen der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung,
-- 5. hinsichtlich der gemäß § 35 zu erlassenden Verordnung der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung,
-- 6. hinsichtlich der gemäß §§ 38, 42 und 53 zu erlassenden Verordnungen der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung,
-- 7. hinsichtlich der gemäß § 50 zu erlassenden Verordnung der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Wissenschaft und Forschung,
-- 8. hinsichtlich der gemäß § 56 zu erlassenden Verordnung der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung,
-- 9. hinsichtlich der gemäß § 62 Abs. 3 zu erlassenden Verordnungen der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem dort genannten Bundesminister,
-- 10. hinsichtlich der gemäß § 62 Abs. 4 zu erlassenden Verordnung der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für wirtschaftliche Angelegenheiten,
+- 1. hinsichtlich der gemäß § 8 zu erlassenden Verordnung der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur,
+- 2. hinsichtlich der gemäß § 12 und § 12a zu erlassenden Verordnungen der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Bildung, Wissenschaft und Kultur,
+- 3. hinsichtlich der gemäß §§ 17, 44 und 72 zu erlassenden Verordnungen der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur,
+- 4. hinsichtlich der gemäß §§ 21 und 29 zu erlassenden Verordnungen der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft und dem Bundesminister für Bildung, Wissenschaft und Kultur,
+- 5. hinsichtlich der gemäß § 35 zu erlassenden Verordnung der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft und dem Bundesminister für Bildung, Wissenschaft und Kultur,
+- 6. hinsichtlich der gemäß §§ 38, 42 und 53 zu erlassenden Verordnungen der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Arbeit und Wirtschaft und dem Bundesminister für Bildung, Wissenschaft und Kultur,
+- 7. hinsichtlich der gemäß § 50 zu erlassenden Verordnung der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Arbeit und Wirtschaft und dem Bundesminister für Bildung, Wissenschaft und Kultur,
+- 8. hinsichtlich der gemäß § 56 zu erlassenden Verordnung der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Arbeit und Wirtschaft und dem Bundesminister für Bildung, Wissenschaft und Kultur,
+- 9. hinsichtlich der gemäß § 62 Abs. 3 zu erlassenden Verordnungen der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem dort genannten Bundesminister,
+- 10. hinsichtlich der gemäß § 62 Abs. 4 zu erlassenden Verordnung der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Arbeit und Wirtschaft und dem Bundesminister für Bildung, Wissenschaft und Kultur,
 - 11. hinsichtlich der gemäß § 63 Abs. 2 zu erlassenden Verordnungen die Bundesregierung,
 - 12. hinsichtlich des § 26 und des § 27 Abs. 2
-  - a) in Angelegenheiten des Hochschulwesens (Art. 14 Abs. 1 B-VG) der Bundesminister für Wissenschaft und Forschung,
+  - a) in Angelegenheiten des Hochschulwesens (Art. 14 Abs. 1 B-VG) der Bundesminister für Bildung, Wissenschaft und Kultur,
   - b) in Angelegenheiten der wissenschaftlichen Einrichtungen des Bundes (Art. 10 Abs. 1 Z 13 B-VG) der für die jeweilige wissenschaftliche Einrichtung des Bundes zuständige Bundesminister,
-  - c) in Angelegenheiten des Gewerbes und der Industrie (Art. 10 Abs. 1 Z 8 B-VG) der Bundesminister für wirtschaftliche Angelegenheiten,
-  - d) in Angelegenheiten des Gesundheitswesens, des Veterinärwesens und des Ernährungswesens einschließlich der Nahrungsmittelkontrolle (Art. 10 Abs. 1 Z 12 B-VG) der Bundesminister für Gesundheit, Sport und Konsumentenschutz sowie
-  - e) in Angelegenheiten betreffend Maßnahmen des Umweltschutzes, soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angelegenheiten des Chemikaliengesetzes, BGBl. Nr. 326/1987, der Bundesminister für Umwelt, Jugend und Familie,
-- 13. hinsichtlich der §§ 58 Abs. 8 und 108 Abs. 3 letzter Satz der Bundesminister für Land- und Forstwirtschaft,
-- 13a. hinsichtlich des IVa. Abschnitts der Bundesminister für Justiz, hinsichtlich der Aufgaben nach § 79j Abs. 1 letzter Satz aber nach Maßgabe des § 100 der Bundesminister für Wissenschaft und Verkehr oder der Bundeskanzler,
+  - c) in Angelegenheiten des Gewerbes und der Industrie (Art. 10 Abs. 1 Z 8 B-VG) der Bundesminister für Arbeit und Wirtschaft,
+  - d) in Angelegenheiten des Gesundheitswesens, des Veterinärwesens und des Ernährungswesens einschließlich der Nahrungsmittelkontrolle (Art. 10 Abs. 1 Z 12 B-VG) der Bundesminister für soziale Sicherheit und Generationen sowie
+  - e) in Angelegenheiten betreffend Maßnahmen des Umweltschutzes, soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angelegenheiten des Chemikaliengesetzes, BGBl. Nr. 326/1987, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
+- 13. hinsichtlich der §§ 58 Abs. 8 und 108 Abs. 3 letzter Satz der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
+- 13a. hinsichtlich des IVa. Abschnitts der Bundesminister für Justiz, hinsichtlich der Aufgaben nach § 79j Abs. 1 letzter Satz aber nach Maßgabe des § 100 der Bundesminister für Bildung, Wissenschaft und Kultur oder der Bundesminister für soziale Sicherheit und Generationen,
 - 14. hinsichtlich der Nominierungsrechte zur Gentechnikkommission und ihrer Ausschüsse die jeweils in den §§ 81 Abs. 1, 86 Abs. 2 und 87 Abs. 2 genannten Bundesminister,
-- 15. hinsichtlich des § 99 Abs. 4 der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit den gemäß den dort genannten Verordnungsermächtigungen einvernehmensberechtigten Bundesministern,
-- 16. hinsichtlich der Vorlage des Berichtes über die Anwendungen der Gentechnik gemäß § 99 Abs. 5 der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung,
-- 17. hinsichtlich der Aufgaben als Behörde gemäß § 100 Z 1 und hinsichtlich des § 102 in Verbindung mit § 101 Z 1 der Bundesminister für Wissenschaft und Forschung,
-- 18. hinsichtlich des § 107 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten,
-- 19. im übrigen der Bundeskanzler.
+- 15. hinsichtlich des § 99 Abs. 4 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit den gemäß den dort genannten Verordnungsermächtigungen einvernehmensberechtigten Bundesministern,
+- 16. hinsichtlich der Vorlage des Berichtes über die Anwendungen der Gentechnik gemäß § 99 Abs. 5 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur,
+- 17. hinsichtlich der Aufgaben als Behörde gemäß § 100 Z 1 und hinsichtlich des § 102 in Verbindung mit § 101 Z 1 der Bundesminister für Bildung, Wissenschaft und Kultur,
+- 18. im Übrigen der Bundesminister für soziale Sicherheit und Generationen.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR40031739","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+
+**Umsetzungshinweis**
+§ 112. Durch dieses Bundesgesetz wird die Richtlinie 98/81/EWG des Rates vom 26. Oktober 1998 zur Änderung der Richtlinie 90/219/EWG über die Anwendung genetisch veränderter Mikroorganismen in geschlossenen Systemen, ABl. Nr. L 330 vom 26. Oktober 1998 S 13, umgesetzt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40021882","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
