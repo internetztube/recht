@@ -21,13 +21,13 @@ language_status: "official"
 Artikel 1. Österreich ist eine demokratische Republik. Ihr Recht geht vom Volk aus.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12002677","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 3","id":"NOR40045729","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 3. (1) Das Bundesgebiet umfaßt die Gebiete der Bundesländer.
 (2) Eine Änderung des Bundesgebietes, die zugleich Änderung eines Landesgebietes ist, ebenso die Änderung einer Landesgrenze innerhalb des Bundesgebietes kann - abgesehen von Friedensverträgen - nur durch übereinstimmende Verfassungsgesetze des Bundes und jenes Landes erfolgen, dessen Gebiet eine Änderung erfährt.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12002678","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 4","id":"NOR40045730","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 4. (1) Das Bundesgebiet bildet ein einheitliches Währungs-, Wirtschafts- und Zollgebiet.
 (2) Innerhalb des Bundes dürfen Zwischenzollinien oder sonstige Verkehrsbeschränkungen nicht errichtet werden.
@@ -39,14 +39,14 @@ Artikel 5. (1) Bundeshauptstadt und Sitz der obersten Organe des Bundes ist Wien
 (2) Für die Dauer außergewöhnlicher Verhältnisse kann der Bundespräsident auf Antrag der Bundesregierung den Sitz oberster Organe des Bundes in einen anderen Ort des Bundesgebietes verlegen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12014985","since":"1995-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
+<!-- {"label":"Art. 6","id":"NOR40045731","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 6. (1) Für die Republik Österreich besteht eine einheitliche Staatsbürgerschaft.
 (2) Jene Staatsbürger, die in einem Land den Hauptwohnsitz haben, sind dessen Landesbürger; die Landesgesetze können jedoch vorsehen, daß auch Staatsbürger, die in einem Land einen Wohnsitz, nicht aber den Hauptwohnsitz haben, dessen Landesbürger sind.
 (3) Der Hauptwohnsitz einer Person ist dort begründet, wo sie sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, hier den Mittelpunkt ihrer Lebensbeziehungen zu schaffen; trifft diese sachliche Voraussetzung bei einer Gesamtbetrachtung der beruflichen, wirtschaftlichen und gesellschaftlichen Lebensbeziehungen einer Person auf mehrere Wohnsitze zu, so hat sie jenen als Hauptwohnsitz zu bezeichnen, zu dem sie das überwiegende Naheverhältnis hat.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12017005","since":"1998-05-16","amended_by":"BGBl. I Nr. 68/1998"} -->
+<!-- {"label":"Art. 7","id":"NOR40045877","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 7. (1) Alle Bundesbürger sind vor dem Gesetz gleich. Vorrechte der Geburt, des Geschlechtes, des Standes, der Klasse und des Bekenntnisses sind ausgeschlossen. Niemand darf wegen seiner Behinderung benachteiligt werden. Die Republik (Bund, Länder und Gemeinden) bekennt sich dazu, die Gleichbehandlung von behinderten und nichtbehinderten Menschen in allen Bereichen des täglichen Lebens zu gewährleisten.
 (2) Bund, Länder und Gemeinden bekennen sich zur tatsächlichen Gleichstellung von Mann und Frau. Maßnahmen zur Förderung der faktischen Gleichstellung von Frauen und Männern insbesondere durch Beseitigung tatsächlich bestehender Ungleichheiten sind zulässig.
@@ -54,13 +54,13 @@ Artikel 7. (1) Alle Bundesbürger sind vor dem Gesetz gleich. Vorrechte der Gebu
 (4) Den öffentlichen Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist die ungeschmälerte Ausübung ihrer politischen Rechte gewährleistet.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR40010109","since":"2000-08-01","amended_by":"BGBl. I Nr. 68/2000"} -->
+<!-- {"label":"Art. 8","id":"NOR40045732","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 8. (1) Die deutsche Sprache ist, unbeschadet der den sprachlichen Minderheiten bundesgesetzlich eingeräumten Rechte, die Staatssprache der Republik.
 (2) Die Republik (Bund, Länder und Gemeinden) bekennt sich zu ihrer gewachsenen sprachlichen und kulturellen Vielfalt, die in den autochthonen Volksgruppen zum Ausdruck kommt. Sprache und Kultur, Bestand und Erhaltung dieser Volksgruppen sind zu achten, zu sichern und zu fördern.
 
 ## Art. 8a
-<!-- {"label":"Art. 8a","id":"NOR12010019","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 8a","id":"NOR40045733","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art.8a. (1) Die Farben der Republik Österreich sind rot-weiß-rot. Die Flagge besteht aus drei gleichbreiten waagrechten Streifen, von denen der mittlere weiß, der obere und der untere rot sind.
 (2) Das Wappen der Republik Österreich (Bundeswappen) besteht aus einem freischwebenden, einköpfigen, schwarzen, golden gewaffneten und rot bezungten Adler, dessen Brust mit einem roten, von einem silbernen Querbalken durchzogenen Schild belegt ist. Der Adler trägt auf seinem Haupt eine goldene Mauerkrone mit drei sichtbaren Zinnen. Die beiden Fänge umschließt eine gesprengte Eisenkette. Er trägt im rechten Fang eine goldene Sichel mit einwärts gekehrter Schneide, im linken Fang einen goldenen Hammer.
@@ -73,7 +73,7 @@ Artikel 9. (1) Die allgemein anerkannten Regeln des Völkerrechtes gelten als Be
 (2) Durch Gesetz oder durch einen gemäß Art. 50 Abs. 1 zu genehmigenden Staatsvertrag können einzelne Hoheitsrechte des Bundes auf zwischenstaatliche Einrichtungen und ihre Organe übertragen und kann die Tätigkeit von Organen fremder Staaten im Inland sowie die Tätigkeit österreichischer Organe im Ausland im Rahmen des Völkerrechtes geregelt werden.
 
 ## Art. 9a
-<!-- {"label":"Art. 9a","id":"NOR12016979","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"Art. 9a","id":"NOR40045734","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihre Aufgabe ist es, die Unabhängigkeit nach außen sowie die Unverletzlichkeit und Einheit des Bundesgebietes zu bewahren, insbesondere zur Aufrechterhaltung und Verteidigung der immerwährenden Neutralität. Hiebei sind auch die verfassungsmäßigen Einrichtungen und ihre Handlungsfähigkeit sowie die demokratischen Freiheiten der Einwohner vor gewaltsamen Angriffen von außen zu schützen und zu verteidigen.
 (2) Zur umfassenden Landesverteidigung gehören die militärische, die geistige, die zivile und die wirtschaftliche Landesverteidigung.
@@ -81,7 +81,7 @@ Art. 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihre A
 (4) Österreichische Staatsbürgerinnen können freiwillig Dienst im Bundesheer als Soldatinnen leisten und haben das Recht, diesen Dienst zu beenden.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12017351","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 10","id":"NOR40045735","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -122,7 +122,7 @@ Dienstrecht und Personalvertretungsrecht der Bundesbediensteten;
 (6) (Anm.: aufgehoben durch BGBl. Nr. 1013/1994)
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40046305","since":"2000-12-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 11","id":"NOR40046306","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in folgenden Angelegenheiten:
 - 1. Staatsbürgerschaft;
@@ -146,7 +146,7 @@ Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in
 - 4. die Befugnis, in bestimmten Fällen Auskünfte und die Vorlage von Akten zu verlangen, soweit dies zur Ausübung anderer Befugnisse notwendig ist.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12010774","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 12","id":"NOR40045738","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessache die Erlassung von Ausführungsgesetzen und die Vollziehung in folgenden Angelegenheiten:
 - 1. Armenwesen; Bevölkerungspolitik, soweit sie nicht unter Art. 10 fällt; Volkspflegestätten, Mutterschafts-, Säuglings- und Jugendfürsorge; Heil- und Pflegeanstalten; vom gesundheitlichen Standpunkt aus an Kurorte sowie Kuranstalten und Kureinrichtungen zu stellende Anforderungen; natürliche Heilvorkommen;
@@ -160,13 +160,13 @@ Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessa
 (4) Grundsatzgesetze und Grundsatzbestimmungen in Bundesgesetzen sind als solche ausdrücklich zu bezeichnen.
 
 ## Art. 13
-<!-- {"label":"Art. 13","id":"NOR12011518","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
+<!-- {"label":"Art. 13","id":"NOR40045897","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 13. (1) Die Zuständigkeiten des Bundes und der Länder auf dem Gebiete des Abgabenwesens werden durch ein eigenes Bundesverfassungsgesetz ("Finanz-Verfassungsgesetz") geregelt.
 (2) Bund, Länder und Gemeinden haben bei ihrer Haushaltsführung die Sicherstellung des gesamtwirtschaftlichen Gleichgewichtes anzustreben.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"NOR12008093","since":"1975-04-28","amended_by":"BGBl. Nr. 316/1975"} -->
+<!-- {"label":"Art. 14","id":"NOR40045739","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel14. (1) Bundessache ist die Gesetzgebung und die Vollziehung auf dem Gebiete des Schulwesens sowie auf dem Gebiete des Erziehungswesens in den Angelegenheiten der Schüler- und Studentenheime, soweit in den folgenden Absätzen nicht anderes bestimmt ist. Zum Schul- und Erziehungswesen im Sinne dieses Artikels zählen nicht die im Art.14a geregelten Angelegenheiten.
 (2) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Lehrer für öffentliche Pflichtschulen, soweit im Absatz 4 lit.a nicht anderes bestimmt ist. In diesen Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen; hiebei finden die Bestimmungen des Artikels 15 Abs.6 sinngemäß Anwendung. Durchführungsverordnungen zu diesen Bundesgesetzen sind, soweit darin nicht anderes bestimmt ist, vom Bund zu erlassen.
@@ -190,7 +190,7 @@ Artikel14. (1) Bundessache ist die Gesetzgebung und die Vollziehung auf dem Gebi
 (11) (Anm.: Aufgehoben durch Art.I Z2 BVG, BGBl. Nr.316/1975.)
 
 ## Art. 14a
-<!-- {"label":"Art. 14a","id":"NOR12008094","since":"1975-04-28","amended_by":"BGBl. Nr. 316/1975"} -->
+<!-- {"label":"Art. 14a","id":"NOR40045740","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 **Artikel14a**
 (1) Auf dem Gebiete des land- und forstwirtschaftlichen Schulwesens sowie auf dem Gebiete des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime, ferner in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Lehrer und Erzieher an den unter diesen Artikel fallenden Schulen und Schülerheimen sind Gesetzgebung und Vollziehung Landessache, soweit in den folgenden Absätzen nicht anderes bestimmt ist. Angelegenheiten des Hochschulwesens gehören nicht zum land- und forstwirtschaftlichen Schulwesen.
@@ -249,7 +249,7 @@ Gemeinden gelten unabhängig von der Zahl ihrer Einwohner als Rechtsträger, die
 (6) Die für die Durchführung der Nachprüfungsverfahren zuständigen Verwaltungsbehörden können gesetzlich auch zur Kontrolle der in Art. 19 Abs. 1 bezeichneten obersten Organe der Vollziehung, der Gemeinden und der Gemeindeverbände und von Privaten berufen werden.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12017352","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 15","id":"NOR40045741","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
 (2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet ist, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden, wie die Wahrung des öffentlichen Anstandes und die Abwehr ungebührlicherweise hervorgerufenen störenden Lärmes, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Artikel 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinde entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
@@ -263,14 +263,14 @@ Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesve
 (10) Landesgesetze, durch die die bestehende Organisation der Behörden der allgemeinen staatlichen Verwaltung in den Ländern geändert oder neu geregelt wird, dürfen nur mit Zustimmung der Bundesregierung kundgemacht werden.
 
 ## Art. 15a
-<!-- {"label":"Art. 15a","id":"NOR12007821","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 15a","id":"NOR40045742","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 15a. (1) Bund und Länder können untereinander Vereinbarungen über Angelegenheiten ihres jeweiligen Wirkungsbereiches schließen. Der Abschluß solcher Vereinbarungen namens des Bundes obliegt je nach dem Gegenstand der Bundesregierung oder den Bundesministern. Vereinbarungen, die auch die Organe der Bundesgesetzgebung binden sollen, dürfen nur von der Bundesregierung mit Genehmigung des Nationalrates abgeschlossen werden, wobei Artikel 50 Absatz 3 auf solche Beschlüsse des Nationalrates sinngemäß anzuwenden ist; sie sind im Bundesgesetzblatt kundzumachen.
 (2) Vereinbarungen der Länder untereinander können nur über Angelegenheiten ihres selbständigen Wirkungsbereiches getroffen werden und sind der Bundesregierung unverzüglich zur Kenntnis zu bringen.
 (3) Die Grundsätze des völkerrechtlichen Vertragsrechtes sind auf Vereinbarungen im Sinne des Absatzes 1 anzuwenden. Das gleiche gilt auch für Vereinbarungen im Sinne des Absatzes 2, soweit nicht durch übereinstimmende Verfassungsgesetze der betreffenden Länder anderes bestimmt ist.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"NOR12015121","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 16","id":"NOR40045743","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 16. (1) Die Länder können in Angelegenheiten, die in ihren selbständigen Wirkungsbereich fallen, Staatsverträge mit an Österreich angrenzenden Staaten oder deren Teilstaaten abschließen.
 (2) Der Landeshauptmann hat die Bundesregierung vor der Aufnahme von Verhandlungen über einen solchen Staatsvertrag zu unterrichten. Vor dessen Abschluß ist vom Landeshauptmann die Zustimmung der Bundesregierung einzuholen. Die Zustimmung gilt als erteilt, wenn die Bundesregierung nicht binnen acht Wochen von dem Tage, an dem das Ersuchen um Zustimmung beim Bundeskanzleramt eingelangt ist, dem Landeshauptmann mitgeteilt hat, daß die Zustimmung verweigert wird. Die Bevollmächtigung zur Aufnahme von Verhandlungen und der Abschluß des Staatsvertrages obliegen dem Bundespräsidenten auf Vorschlag der Landesregierung und mit Gegenzeichnung des Landeshauptmannes.
@@ -280,12 +280,12 @@ Artikel 16. (1) Die Länder können in Angelegenheiten, die in ihren selbständi
 (6) (Anm.: aufgehoben durch BGBl. Nr. 1013/1994)
 
 ## Art. 17
-<!-- {"label":"Art. 17","id":"NOR12007823","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 17","id":"NOR40045744","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 17. Durch die Bestimmungen der Artikel 10 bis 15 über die Zuständigkeit in Gesetzgebung und Vollziehung wird die Stellung des Bundes und der Länder als Träger von Privatrechten in keiner Weise berührt.
 
 ## Art. 18
-<!-- {"label":"Art. 18","id":"NOR40024397","since":"2002-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
+<!-- {"label":"Art. 18","id":"NOR40045745","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 18. (1) Die gesamte staatliche Verwaltung darf nur auf Grund der Gesetze ausgeübt werden.
 (2) Jede Verwaltungsbehörde kann auf Grund der Gesetze innerhalb ihres Wirkungsbereiches Verordnungen erlassen.
@@ -294,7 +294,7 @@ Artikel 18. (1) Die gesamte staatliche Verwaltung darf nur auf Grund der Gesetze
 (5) Die im Absatz 3 bezeichneten Verordnungen dürfen nicht eine Abänderung bundesverfassungsgesetzlicher Bestimmungen bedeuten und weder eine dauernde finanzielle Belastung des Bundes, noch eine finanzielle Belastung der Länder, Bezirke oder Gemeinden, noch finanzielle Verpflichtungen der Bundesbürger, noch eine Veräußerung von Staatsgut, noch Maßnahmen in den im Art. 10 Abs. 1 Z 11 bezeichneten Angelegenheiten, noch endlich solche auf dem Gebiet des Koalitionsrechtes oder des Mieterschutzes zum Gegenstand haben.
 
 ## Art. 19
-<!-- {"label":"Art. 19","id":"NOR12002693","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 19","id":"NOR40045746","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 19. (1) Die obersten Organe der Vollziehung sind der Bundespräsident, die Bundesminister und Staatssekretäre sowie die Mitglieder der Landesregierungen.
 (2) Durch Bundesgesetz kann die Zulässigkeit der Betätigung der im Absatz 1 bezeichneten Organe und von sonstigen öffentlichen Funktionären in der Privatwirtschaft beschränkt werden.
@@ -308,7 +308,7 @@ Artikel 20. (1) Unter der Leitung der obersten Organe des Bundes und der Länder
 (4) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sowie die Organe anderer Körperschaften des öffentlichen Rechts haben über Angelegenheiten ihres Wirkungsbereiches Auskünfte zu erteilen, soweit eine gesetzliche Verschwiegenheitspflicht dem nicht entgegensteht; berufliche Vertretungen sind nur gegenüber den ihnen jeweils Zugehörigen auskunftspflichtig und dies insoweit, als dadurch die ordnungsgemäße Erfüllung ihrer gesetzlichen Aufgaben nicht verhindert wird. Die näheren Regelungen sind hinsichtlich der Organe des Bundes sowie der durch die Bundesgesetzgebung zu regelnden Selbstverwaltung in Gesetzgebung und Vollziehung Bundessache, hinsichtlich der Organe der Länder und Gemeinden sowie der durch die Landesgesetzgebung zu regelnden Selbstverwaltung in der Grundsatzgesetzgebung Bundessache, in der Ausführungsgesetzgebung und in der Vollziehung Landessache.
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR40024398","since":"1999-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
+<!-- {"label":"Art. 21","id":"NOR40045747","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 21. (1) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Dienstrechtes einschließlich des Dienstvertragsrechtes und des Personalvertretungsrechtes der Bediensteten der Länder, der Gemeinden und der Gemeindeverbände, soweit für alle diese Angelegenheiten in Abs. 2, in Art. 14 Abs. 2, Abs. 3 lit. d und Abs. 5 lit. c und in Art. 14a Abs. 2 lit. e und Abs. 3 lit. b nicht anderes bestimmt ist. Über Streitigkeiten aus vertraglichen Dienstverhältnissen entscheiden die Gerichte.
 (2) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Arbeitnehmerschutzes der Bediensteten (Abs. 1) und der Personalvertretung der Bediensteten der Länder, soweit die Bediensteten nicht in Betrieben tätig sind. Soweit nach dem ersten Satz nicht die Zuständigkeit der Länder gegeben ist, fallen die genannten Angelegenheiten in die Zuständigkeit des Bundes.
@@ -326,7 +326,7 @@ Artikel 21. (1) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Ang
 Artikel 22. Alle Organe des Bundes, der Länder und der Gemeinden sind im Rahmen ihres gesetzmäßigen Wirkungsbereiches zur wechselseitigen Hilfeleistung verpflichtet.
 
 ## Art. 23
-<!-- {"label":"Art. 23","id":"NOR12007825","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 23","id":"NOR40045748","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 23. (1) Der Bund, die Länder, die Bezirke, die Gemeinden und die sonstigen Körperschaften und Anstalten des öffentlichen Rechts haften für den Schaden, den die als ihre Organe handelnden Personen in Vollziehung der Gesetze durch ein rechtswidriges Verhalten wem immer schuldhaft zugefügt haben.
 (2) Personen, die als Organe eines im Absatz 1 bezeichneten Rechtsträgers handeln, sind ihm, soweit ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt, für den Schaden haftbar, für den der Rechtsträger dem Geschädigten Ersatz geleistet hat.
@@ -335,7 +335,7 @@ Artikel 23. (1) Der Bund, die Länder, die Bezirke, die Gemeinden und die sonsti
 (5) Ein Bundesgesetz kann auch bestimmen, inwieweit auf dem Gebiete des Post- und Fernmeldewesens von den in den Absätzen 1 bis 3 festgelegten Grundsätzen abweichende Sonderbestimmungen gelten.
 
 ## Art. 23a
-<!-- {"label":"Art. 23a","id":"NOR12015123","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 23a","id":"NOR40045749","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 B. Europäische Union
 Artikel 23a. (1) Die von der Republik Österreich zu entsendenden Abgeordneten zum Europäischen Parlament werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechtes der Männer und Frauen, die vor dem 1. Jänner des Jahres der Wahl das 18. Lebensjahr vollendet haben und am Stichtag der Wahl entweder die österreichische Staatsbürgerschaft besitzen und nicht nach Maßgabe des Rechts der Europäischen Union vom Wahlrecht ausgeschlossen sind oder die Staatsangehörigkeit eines anderen Mitgliedstaates der Europäischen Union besitzen und nach Maßgabe des Rechts der Europäischen Union wahlberechtigt sind, nach den Grundsätzen der Verhältniswahl gewählt. Durch Bundesgesetz werden die näheren Bestimmungen über das Wahlverfahren getroffen.
@@ -353,7 +353,7 @@ Artikel 23b. (1) Öffentlich Bediensteten ist, wenn sie sich um ein Mandat im Eu
 (3) Insoweit dieses Bundesverfassungsgesetz die Unvereinbarkeit von Funktionen mit der Zugehörigkeit oder mit der ehemaligen Zugehörigkeit zum Nationalrat vorsieht, sind diese Funktionen auch mit der Zugehörigkeit oder mit der ehemaligen Zugehörigkeit zum Europäischen Parlament unvereinbar.
 
 ## Art. 23c
-<!-- {"label":"Art. 23c","id":"NOR12015125","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 23c","id":"NOR40045750","since":"2004-01-01","amended_by":"BGBl. I Nr. 57/2010"} -->
 
 Artikel 23c. (1) Die österreichische Mitwirkung an der Ernennung von Mitgliedern der Kommission, des Gerichtshofes, des Gerichtes erster Instanz, des Rechnungshofes, des Verwaltungsrates der Europäischen Investitionsbank, des Wirtschafts- und Sozialausschusses sowie des Ausschusses der Regionen im Rahmen der Europäischen Union obliegt der Bundesregierung.
 (2) Für die Mitglieder der Kommission, des Gerichtshofes, des Gerichtes erster Instanz, des Rechnungshofes und des Verwaltungsrates der Europäischen Investitionsbank hat die Bundesregierung dabei das Einvernehmen mit dem Hauptausschuß des Nationalrates herzustellen. Die Bundesregierung hat den Hauptausschuß des Nationalrates und den Bundespräsidenten gleichzeitig von der von ihr beabsichtigten Entscheidung zu unterrichten.
@@ -371,7 +371,7 @@ Artikel23d. (1) Der Bund hat die Länder unverzüglich über alle Vorhaben im Ra
 (5) Die Länder sind verpflichtet, Maßnahmen zu treffen, die in ihrem selbständigen Wirkungsbereich zur Durchführung von Rechtsakten im Rahmen der europäischen Integration erforderlich werden; kommt ein Land dieser Verpflichtung nicht rechtzeitig nach und wird dies von einem Gericht im Rahmen der Europäischen Union gegenüber Österreich festgestellt, so geht die Zuständigkeit zu solchen Maßnahmen, insbesondere zur Erlassung der notwendigen Gesetze, auf den Bund über. Eine gemäß dieser Bestimmung vom Bund getroffene Maßnahme, insbesondere ein solcherart erlassenes Gesetz oder eine solcherart erlassene Verordnung, tritt außer Kraft, sobald das Land die erforderlichen Maßnahmen getroffen hat.
 
 ## Art. 23e
-<!-- {"label":"Art. 23e","id":"NOR40024401","since":"1998-01-31","amended_by":"BGBl. I Nr. 121/2001"} -->
+<!-- {"label":"Art. 23e","id":"NOR40045751","since":"2004-01-01","amended_by":"BGBl. I Nr. 57/2010"} -->
 
 Artikel 23e. (1) Das zuständige Mitglied der Bundesregierung hat den Nationalrat und den Bundesrat unverzüglich über alle Vorhaben im Rahmen der Europäischen Union zu unterrichten und ihnen Gelegenheit zur Stellungnahme zu geben.
 (2) Liegt dem zuständigen Mitglied der Bundesregierung eine Stellungnahme des Nationalrates zu einem Vorhaben im Rahmen der Europäischen Union vor, das durch Bundesgesetz umzusetzen ist oder das auf die Erlassung eines unmittelbar anwendbaren Rechtsaktes gerichtet ist, der Angelegenheiten betrifft, die bundesgesetzlich zu regeln wären, so ist es bei Verhandlungen und Abstimmungen in der Europäischen Union an diese Stellungnahme gebunden. Es darf davon nur aus zwingenden außen- und integrationspolitischen Gründen abweichen.
@@ -381,7 +381,7 @@ Artikel 23e. (1) Das zuständige Mitglied der Bundesregierung hat den Nationalra
 (6) Liegt dem zuständigen Mitglied der Bundesregierung eine Stellungnahme des Bundesrates zu einem Vorhaben im Rahmen der Europäischen Union vor, das zwingend durch ein Bundesverfassungsgesetz umzusetzen ist, das nach Art. 44 Abs. 2 der Zustimmung des Bundesrates bedürfte, so ist es bei Verhandlungen und Abstimmungen in der Europäischen Union an diese Stellungnahme gebunden. Es darf davon nur aus zwingenden außen- und integrationspolitischen Gründen abweichen. Die Wahrnehmung der Zuständigkeiten des Bundesrates gemäß Abs. 1 und diesem Absatz wird durch die Geschäftsordnung des Bundesrates näher geregelt. Dabei kann insbesondere geregelt werden, inwieweit für die Behandlung von Vorhaben im Rahmen der Europäischen Union anstelle des Bundesrates ein hiezu bestimmter Ausschuß zuständig ist und die Wahrnehmung der Zuständigkeiten gemäß dem ersten Absatz und diesem Absatz dem Bundesrat selbst vorbehalten ist.
 
 ## Art. 23f
-<!-- {"label":"Art. 23f","id":"NOR40024402","since":"2003-02-01","amended_by":"BGBl. I Nr. 121/2001"} -->
+<!-- {"label":"Art. 23f","id":"NOR40045752","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 23f. (1) Österreich wirkt an der Gemeinsamen Außen- und Sicherheitspolitik der Europäischen Union auf Grund des Titels V des Vertrages über die Europäische Union in der Fassung des Vertrages von Nizza mit. Dies schließt die Mitwirkung an Aufgaben gemäß Art. 17 Abs. 2 dieses Vertrages sowie an Maßnahmen ein, mit denen die Wirtschaftsbeziehungen zu einem oder mehreren dritten Ländern ausgesetzt, eingeschränkt oder vollständig eingestellt werden. Beschlüsse des Europäischen Rates zu einer gemeinsamen Verteidigung der Europäischen Union sowie zu einer Integration der Westeuropäischen Union in die Europäische Union bedürfen der Beschlußfassung des Nationalrates und des Bundesrates in sinngemäßer Anwendung des Art. 44 Abs. 1 und 2.
 (2) Für Beschlüsse im Rahmen der Gemeinsamen Außen- und Sicherheitspolitik der Europäischen Union auf Grund des Titels V sowie für Beschlüsse im Rahmen der polizeilichen und justitiellen Zusammenarbeit in Strafsachen auf Grund des Titels VI des Vertrages über die Europäische Union in der Fassung des Vertrages von Nizza gilt Art. 23e Abs. 2 bis 5.
@@ -389,7 +389,7 @@ Artikel 23f. (1) Österreich wirkt an der Gemeinsamen Außen- und Sicherheitspol
 (4) Eine Zustimmung zu Maßnahmen gemäß Abs. 3 darf, wenn der zu fassende Beschluß eine Verpflichtung Österreichs zur Entsendung von Einheiten oder einzelnen Personen bewirken würde, nur unter dem Vorbehalt gegeben werden, daß es diesbezüglich noch der Durchführung des für die Entsendung von Einheiten oder einzelnen Personen in das Ausland verfassungsrechtlich vorgesehenen Verfahrens bedarf.
 
 ## Art. 24
-<!-- {"label":"Art. 24","id":"NOR12002698","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 24","id":"NOR40045753","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 **Zweites Hauptstück.**
 Gesetzgebung des Bundes.
@@ -403,7 +403,7 @@ Artikel 25. (1) Der Sitz des Nationalrates ist die Bundeshauptstadt Wien.
 (2) Für die Dauer außerordentlicher Verhältnisse kann der Bundespräsident auf Antrag der Bundesregierung den Nationalrat in einen anderen Ort des Bundesgebietes berufen.
 
 ## Art. 26
-<!-- {"label":"Art. 26","id":"NOR12014986","since":"1995-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
+<!-- {"label":"Art. 26","id":"NOR40045754","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechtes der Männer und Frauen, die vor dem 1. Jänner des Jahres der Wahl das 18. Lebensjahr vollendet haben, nach den Grundsätzen der Verhältniswahl gewählt. Durch Bundesgesetz werden die näheren Bestimmungen über das Wahlverfahren getroffen.
 (2) Das Bundesgebiet wird in räumlich geschlossene Wahlkreise geteilt, deren Grenzen die Landesgrenzen nicht schneiden dürfen; diese Wahlkreise sind in räumlich geschlossene Regionalwahlkreise zu untergliedern. Die Zahl der Abgeordneten wird auf die Wahlberechtigten der Wahlkreise (Wahlkörper) im Verhältnis der Zahl der Staatsbürger, die nach dem Ergebnis der letzten Volkszählung im jeweiligen Wahlkreis den Hauptwohnsitz hatten, vermehrt um die Zahl der Staatsbürger, die am Zähltag im Bundesgebiet zwar nicht den Hauptwohnsitz hatten, aber in einer Gemeinde des jeweiligen Wahlkreises in der Wählerevidenz eingetragen waren, verteilt; in gleicher Weise wird die Zahl der einem Wahlkreis zugeordneten Abgeordneten auf die Regionalwahlkreise verteilt. Die Wahlordnung zum Nationalrat hat ein abschließendes Ermittlungsverfahren im gesamten Bundesgebiet vorzusehen, durch das sowohl ein Ausgleich der den wahlwerbenden Parteien in den Wahlkreisen zugeteilten als auch eine Aufteilung der noch nicht zugeteilten Mandate nach den Grundsätzen der Verhältniswahl erfolgt. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
@@ -414,13 +414,13 @@ Art. 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmitte
 (7) Die Wählerverzeichnisse werden von den Gemeinden im übertragenen Wirkungsbereich angelegt.
 
 ## Art. 27
-<!-- {"label":"Art. 27","id":"NOR12002701","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 27","id":"NOR40045755","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 27. (1) Die Gesetzgebungsperiode des Nationalrates dauert vier Jahre, vom Tag seines ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neue Nationalrat zusammentritt.
 (2) Der neugewählte Nationalrat ist vom Bundespräsidenten längstens innerhalb dreißig Tagen nach der Wahl einzuberufen. Diese ist von der Bundesregierung so anzuordnen, daß der neugewählte Nationalrat am Tag nach dem Ablauf des vierten Jahres der Gesetzgebungsperiode zusammentreten kann.
 
 ## Art. 28
-<!-- {"label":"Art. 28","id":"NOR12015900","since":"1996-09-15","amended_by":"BGBl. Nr. 437/1996"} -->
+<!-- {"label":"Art. 28","id":"NOR40045756","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 28. (1) Der Bundespräsident beruft den Nationalrat in jedem Jahr zu einer ordentlichen Tagung ein, die nicht vor dem 15. September beginnen und nicht länger als bis zum 15. Juli des folgenden Jahres währen soll.
 (2) Der Bundespräsident kann den Nationalrat auch zu außerordentlichen Tagungen einberufen. Wenn es die Bundesregierung oder mindestens ein Drittel der Mitglieder des Nationalrates oder der Bundesrat verlangt, ist der Bundespräsident verpflichtet, den Nationalrat zu einer außerordentlichen Tagung einzuberufen, und zwar so, daß der Nationalrat spätestens binnen zwei Wochen nach Eintreffen des Verlangens beim Bundespräsidenten zusammentritt; die Einberufung bedarf keiner Gegenzeichnung. Zur Einberufung einer außerordentlichen Tagung auf Antrag von Mitgliedern des Nationalrates oder auf Antrag des Bundesrates ist ein Vorschlag der Bundesregierung nicht erforderlich.
@@ -430,14 +430,14 @@ Artikel 28. (1) Der Bundespräsident beruft den Nationalrat in jedem Jahr zu ein
 (6) Für den Fall, daß die gewählten Präsidenten des Nationalrates an der Ausübung ihres Amtes verhindert oder deren Ämter erledigt sind, hat das Bundesgesetz über die Geschäftsordnung des Nationalrates Sonderbestimmungen über die Einberufung des Nationalrates zu treffen.
 
 ## Art. 29
-<!-- {"label":"Art. 29","id":"NOR12002703","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 29","id":"NOR40045757","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 29. (1) Der Bundespräsident kann den Nationalrat auflösen, er darf dies jedoch nur einmal aus dem gleichen Anlaß verfügen. Die Neuwahl ist in diesem Fall von der Bundesregierung so anzuordnen, daß der neugewählte Nationalrat längstens am hundertsten Tag nach der Auflösung zusammentreten kann.
 (2) Vor Ablauf der Gesetzgebungsperiode kann der Nationalrat durch einfaches Gesetz seine Auflösung beschließen.
 (3) Nach einer gemäß Absatz 2 erfolgten Auflösung sowie nach Ablauf der Zeit, für die der Nationalrat gewählt ist, dauert die Gesetzgebungsperiode bis zum Tag, an dem der neugewählte Nationalrat zusammentritt.
 
 ## Art. 30
-<!-- {"label":"Art. 30","id":"NOR12017596","since":"1999-08-01","amended_by":"BGBl. I Nr. 148/1999"} -->
+<!-- {"label":"Art. 30","id":"NOR40045878","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zweiten und dritten Präsidenten.
 (2) Die Geschäfte des Nationalrates werden auf Grund eines besonderen Bundesgesetzes geführt. Das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
@@ -447,7 +447,7 @@ Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zw
 (6) Bei der Vollziehung der nach diesem Artikel dem Präsidenten des Nationalrates zustehenden Verwaltungsangelegenheiten ist dieser oberstes Verwaltungsorgan und übt diese Befugnisse allein aus. Die Erlassung von Verordnungen steht dem Präsidenten des Nationalrates insoweit zu, als diese ausschließlich in diesem Artikel geregelte Verwaltungsangelegenheiten betreffen.
 
 ## Art. 31
-<!-- {"label":"Art. 31","id":"NOR12008098","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
+<!-- {"label":"Art. 31","id":"NOR40045758","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 31. Zu einem Beschluß des Nationalrates ist, soweit in diesem Gesetz nicht anderes bestimmt oder im Bundesgesetz über die Geschäftsordnung des Nationalrates für einzelne Angelegenheiten nicht anderes festgelegt ist, die Anwesenheit von mindestens einem Drittel der Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich.
 
@@ -463,7 +463,7 @@ Artikel 32. (1) Die Sitzungen des Nationalrates sind öffentlich.
 Artikel 33. Wahrheitsgetreue Berichte über die Verhandlungen in den öffentlichen Sitzungen des Nationalrates und seiner Ausschüsse bleiben von jeder Verantwortung frei.
 
 ## Art. 34
-<!-- {"label":"Art. 34","id":"NOR12002708","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 34","id":"NOR40045879","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 **B. Bundesrat.**
 Artikel 34. (1) Im Bundesrat sind die Länder im Verhältnis zur Bürgerzahl im Land gemäß den folgenden Bestimmungen vertreten.
@@ -471,7 +471,7 @@ Artikel 34. (1) Im Bundesrat sind die Länder im Verhältnis zur Bürgerzahl im 
 (3) Die Zahl der demnach von jedem Land zu entsendenden Mitglieder wird vom Bundespräsidenten nach jeder allgemeinen Volkszählung festgesetzt.
 
 ## Art. 35
-<!-- {"label":"Art. 35","id":"NOR12002709","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 35","id":"NOR40045759","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 35. (1) Die Mitglieder des Bundesrates und ihre Ersatzmänner werden von den Landtagen für die Dauer ihrer Gesetzgebungsperiode nach dem Grundsatz der Verhältniswahl gewählt, jedoch muß wenigstens ein Mandat der Partei zufallen, die die zweithöchste Anzahl von Sitzen im Landtag oder, wenn mehrere Parteien die gleiche Anzahl von Sitzen haben, die zweithöchste Zahl von Wählerstimmen bei der letzten Landtagswahl aufweist. Bei gleichen Ansprüchen mehrerer Parteien entscheidet das Los.
 (2) Die Mitglieder des Bundesrates müssen nicht dem Landtag angehören, der sie entsendet; sie müssen jedoch zu diesem Landtag wählbar sein.
@@ -479,7 +479,7 @@ Artikel 35. (1) Die Mitglieder des Bundesrates und ihre Ersatzmänner werden von
 (4) Die Bestimmungen der Artikel 34 und 35 können nur abgeändert werden, wenn im Bundesrat - abgesehen von der für seine Beschlußfassung überhaupt erforderlichen Stimmenmehrheit - die Mehrheit der Vertreter von wenigstens vier Ländern die Änderung angenommen hat.
 
 ## Art. 36
-<!-- {"label":"Art. 36","id":"NOR12012614","since":"1988-07-01","amended_by":"BGBl. Nr. 341/1988"} -->
+<!-- {"label":"Art. 36","id":"NOR40045760","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 36. (1) Im Vorsitz des Bundesrates wechseln die Länder halbjährlich in alphabetischer Reihenfolge.
 (2) Als Vorsitzender fungiert der an erster Stelle entsendete Vertreter des zum Vorsitz berufenen Landes; die Bestellung der Stellvertreter regelt die Geschäftsordnung des Bundesrates. Der Vorsitzende führt den Titel "Präsident des Bundesrates", seine Stellvertreter den Titel "Vizepräsident des Bundesrates".
@@ -487,20 +487,20 @@ Artikel 36. (1) Im Vorsitz des Bundesrates wechseln die Länder halbjährlich in
 (4) Die Landeshauptmänner sind berechtigt, an allen Verhandlungen des Bundesrates teilzunehmen. Sie haben nach den näheren Bestimmungen der Geschäftsordnung des Bundesrates das Recht, auf ihr Verlangen jedesmal zu Angelegenheiten ihres Landes gehört zu werden.
 
 ## Art. 37
-<!-- {"label":"Art. 37","id":"NOR12017355","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 37","id":"NOR40045761","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel37. (1) Zu einem Beschluß des Bundesrates ist, soweit in diesem Gesetz nicht anders bestimmt ist oder in der Geschäftsordnung des Bundesrates für einzelne Angelegenheiten nicht anders festgelegt ist, die Anwesenheit von mindestens einem Drittel der Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich.
 (2) Der Bundesrat gibt sich seine Geschäftsordnung durch Beschluß. Dieser Beschluß kann nur bei Anwesenheit der Hälfte der Mitglieder mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen gefaßt werden. In der Geschäftsordnung können auch über den inneren Bereich des Bundesrates hinauswirkende Bestimmungen getroffen werden, sofern dies für die Regelung der Geschäftsbehandlung im Bundesrat erforderlich ist. Der Geschäftsordnung kommt die Wirkung eines Bundesgesetzes zu; sie ist durch den Bundeskanzler im Bundesgesetzblatt kundzumachen.
 (3) Die Sitzungen des Bundesrates sind öffentlich. Die Öffentlichkeit kann jedoch gemäß den Bestimmungen der Geschäftsordnung durch Beschluß aufgehoben werden. Die Bestimmungen des Artikels 33 gelten auch für öffentliche Sitzungen des Bundesrates und seiner Ausschüsse.
 
 ## Art. 38
-<!-- {"label":"Art. 38","id":"NOR12002712","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 38","id":"NOR40045762","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 **C. Bundesversammlung.**
 Artikel 38. Der Nationalrat und der Bundesrat treten als Bundesversammlung in gemeinsamer öffentlicher Sitzung zur Angelobung des Bundespräsidenten, ferner zur Beschlußfassung über eine Kriegserklärung am Sitz des Nationalrates zusammen.
 
 ## Art. 39
-<!-- {"label":"Art. 39","id":"NOR40024403","since":"2002-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
+<!-- {"label":"Art. 39","id":"NOR40045763","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 39. (1) Die Bundesversammlung wird - abgesehen von den Fällen des Artikels 60, Absatz 6, des Artikels 63, Absatz 2, des Artikels 64, Absatz 4 und des Artikels 68, Absatz 2 - vom Bundespräsidenten einberufen. Der Vorsitz wird abwechselnd vom Präsidenten des Nationalrates und vom Vorsitzenden des Bundesrates, das erstemal von jenem, geführt.
 (2) In der Bundesversammlung wird das Bundesgesetz über die Geschäftsordnung des Nationalrates sinngemäß angewendet.
@@ -513,14 +513,14 @@ Artikel 40. (1) Die Beschlüsse der Bundesversammlung werden von ihrem Vorsitzen
 (2) Die Beschlüsse der Bundesversammlung über eine Kriegserklärung sind vom Bundeskanzler amtlich kundzumachen.
 
 ## Art. 41
-<!-- {"label":"Art. 41","id":"NOR12014987","since":"1995-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
+<!-- {"label":"Art. 41","id":"NOR40045764","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 D. Der Weg der Bundesgesetzgebung.
 Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat als Anträge seiner Mitglieder, des Bundesrates oder eines Drittels der Mitglieder des Bundesrates sowie als Vorlagen der Bundesregierung.
 (2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Bundeswahlbehörde dem Nationalrat zur Behandlung vorzulegen. Stimmberechtigt bei Volksbegehren ist, wer am Stichtag das Wahlrecht zum Nationalrat besitzt und in einer Gemeinde des Bundesgebietes den Hauptwohnsitz hat. Das Volksbegehren muß eine durch Bundesgesetz zu regelnde Angelegenheit betreffen und kann in Form eines Gesetzesantrages gestellt werden.
 
 ## Art. 42
-<!-- {"label":"Art. 42","id":"NOR12011519","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
+<!-- {"label":"Art. 42","id":"NOR40045765","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 42. (1) Jeder Gesetzesbeschluß des Nationalrates ist unverzüglich von dessen Präsidenten dem Bundesrat zu übermitteln.
 (2) Ein Gesetzesbeschluß kann, soweit nicht verfassungsgesetzlich anderes bestimmt ist, nur dann beurkundet und kundgemacht werden, wenn der Bundesrat gegen diesen Beschluß keinen mit Gründen versehenen Einspruch erhoben hat.
@@ -529,12 +529,12 @@ Artikel 42. (1) Jeder Gesetzesbeschluß des Nationalrates ist unverzüglich von 
 (5) Insoweit Gesetzesbeschlüsse des Nationalrates die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, ein Bundesfinanzgesetz, eine vorläufige Vorsorge im Sinne von Art. 51 Abs. 5 oder eine Verfügung über Bundesvermögen, die Übernahme oder Umwandlung einer Haftung des Bundes, das Eingehen oder die Umwandlung einer Finanzschuld des Bundes oder die Genehmigung eines Bundesrechnungsabschlusses betreffen, steht dem Bundesrat keine Mitwirkung zu.
 
 ## Art. 43
-<!-- {"label":"Art. 43","id":"NOR12002717","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 43","id":"NOR40045766","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 43. Einer Volksabstimmung ist jeder Gesetzesbeschluß des Nationalrates nach Beendigung des Verfahrens gemäß Artikel 42, jedoch vor seiner Beurkundung durch den Bundespräsidenten, zu unterziehen, wenn der Nationalrat es beschließt oder die Mehrheit der Mitglieder des Nationalrates es verlangt.
 
 ## Art. 44
-<!-- {"label":"Art. 44","id":"NOR12010777","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 44","id":"NOR40045767","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 44. (1) Verfassungsgesetze oder in einfachen Gesetzen enthaltene Verfassungsbestimmungen können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden; sie sind als solche ("Verfassungsgesetz", "Verfassungsbestimmung") ausdrücklich zu bezeichnen.
 (2) Verfassungsgesetze oder in einfachen Gesetzen enthaltene Verfassungsbestimmungen, durch die die Zuständigkeit der Länder in Gesetzgebung oder Vollziehung eingeschränkt wird, bedürfen überdies der in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen zu erteilenden Zustimmung des Bundesrates.
@@ -547,33 +547,33 @@ Artikel 45. (1) In der Volksabstimmung entscheidet die unbedingte Mehrheit der g
 (2) Das Ergebnis der Volksabstimmung ist amtlich zu verlautbaren.
 
 ## Art. 46
-<!-- {"label":"Art. 46","id":"NOR12002720","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 46","id":"NOR40045243","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 Artikel 46. (1) Das Verfahren für das Volksbegehren und die Volksabstimmung wird durch Bundesgesetz geregelt.
-(2) Stimmberechtigt ist jeder zum Nationalrat wahlberechtigte Bundesbürger.
+(2) Stimmberechtigt bei Volksabstimmungen ist, wer am Abstimmungstag das Wahlrecht zum Nationalrat besitzt.
 (3) Der Bundespräsident ordnet die Volksabstimmung an.
 
 ## Art. 47
-<!-- {"label":"Art. 47","id":"NOR12010016","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 47","id":"NOR40045880","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 47. (1) Das verfassungsmäßige Zustandekommen der Bundesgesetze wird durch die Unterschrift des Bundespräsidenten beurkundet.
 (2) Die Vorlage zur Beurkundung erfolgt durch den Bundeskanzler.
 (3) Die Beurkundung ist vom Bundeskanzler gegenzuzeichnen.
 
 ## Art. 48
-<!-- {"label":"Art. 48","id":"NOR12002722","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 48","id":"NOR40045768","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 48. Bundesgesetze und die in Artikel 50 bezeichneten Staatsverträge werden mit Berufung auf den Beschluß des Nationalrates, Bundesgesetze, die auf einer Volksabstimmung beruhen, mit Berufung auf das Ergebnis der Volksabstimmung kundgemacht.
 
 ## Art. 49
-<!-- {"label":"Art. 49","id":"NOR12016019","since":"1997-01-01","amended_by":"BGBl. Nr. 659/1996"} -->
+<!-- {"label":"Art. 49","id":"NOR40045881","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 49. (1) Die Bundesgesetze und die im Art. 50 bezeichneten Staatsverträge sind vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Ihre verbindende Kraft beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem die Nummer des Bundesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet; dies gilt jedoch nicht für Staatsverträge, die durch Erlassung von Gesetzen zu erfüllen sind (Art. 50 Abs. 2).
 (2) Anläßlich der Genehmigung von Staatsverträgen gemäß Art. 50 kann der Nationalrat beschließen, daß der Staatsvertrag oder einzelne genau bezeichnete Teile des Staatsvertrages nicht im Bundesgesetzblatt, sondern in anderer zweckentsprechender Weise kundzumachen sind. Ein solcher Beschluß des Nationalrates hat die Kundmachungsweise, die die Zugänglichkeit des Staatsvertrages für die Dauer seiner Geltung gewährleisten muß, anzugeben und ist vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Die verbindende Kraft solcher Staatsverträge beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem die Nummer des Bundesgesetzblattes, das die Kundmachung des Beschlusses des Nationalrates enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet.
 (3) Über das Bundesgesetzblatt ergeht ein besonderes Bundesgesetz.
 
 ## Art. 49a
-<!-- {"label":"Art. 49a","id":"NOR12016262","since":"1997-07-25","amended_by":"BGBl. I Nr. 82/1997"} -->
+<!-- {"label":"Art. 49a","id":"NOR40045769","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesministern ermächtigt, Bundesgesetze, mit Ausnahme dieses Gesetzes, und im Bundesgesetzblatt kundgemachte Staatsverträge mit verbindlicher Wirkung in der geltenden Fassung durch Kundmachung im Bundesgesetzblatt wiederzuverlautbaren.
 (2) Anläßlich der Wiederverlautbarung können
@@ -586,14 +586,14 @@ Art. 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesministe
 (3) Von dem der Herausgabe der Wiederverlautbarung folgenden Tag an sind alle Gerichte und Verwaltungsbehörden für die danach verwirklichten Tatbestände an den wiederverlautbarten Text gebunden.
 
 ## Art. 49b
-<!-- {"label":"Art. 49b","id":"NOR12014988","since":"1995-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
+<!-- {"label":"Art. 49b","id":"NOR40045770","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel49b. (1) Eine Volksbefragung über eine Angelegenheit von grundsätzlicher und gesamtösterreichischer Bedeutung, zu deren Regelung der Bundesgesetzgeber zuständig ist, hat stattzufinden, sofern der Nationalrat dies auf Grund eines Antrages seiner Mitglieder oder der Bundesregierung nach Vorberatung im Hauptausschuß beschließt. Wahlen sowie Angelegenheiten, über die ein Gericht oder eine Verwaltungsbehörde zu entscheiden hat, können nicht Gegenstand einer Volksbefragung sein.
 (2) Ein Antrag gemäß Abs.1 hat einen Vorschlag für die der Volksbefragung zugrunde zu legende Fragestellung zu enthalten. Diese hat entweder aus einer mit „ja“ oder „nein“ zu beantwortenden Frage oder aus zwei alternativen Lösungsvorschlägen zu bestehen.
 (3) Volksbefragungen sind unter sinngemäßer Anwendung von Art.45 und 46 durchzuführen. Stimmberechtigt bei Volksbefragungen ist, wer am Stichtag das Wahlrecht zum Nationalrat besitzt und in einer Gemeinde des Bundesgebietes den Hauptwohnsitz hat. Die Bundeswahlbehörde hat das Ergebnis einer Volksbefragung dem Nationalrat sowie der Bundesregierung vorzulegen.
 
 ## Art. 50
-<!-- {"label":"Art. 50","id":"NOR12012627","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 50","id":"NOR40045771","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 **E. Mitwirkung des Nationalrates und des Bundesrates an der Vollziehung des Bundes.**
 Artikel 50. (1) Politische Staatsverträge, andere nur, sofern sie gesetzändernden oder gesetzesergänzenden Inhalt haben und nicht unter Art. 16 Abs. 1 fallen, dürfen nur mit Genehmigung des Nationalrates abgeschlossen werden. Soweit solche Staatsverträge Angelegenheiten des selbständigen Wirkungsbereiches der Länder regeln, bedürfen sie überdies der Zustimmung des Bundesrates.
@@ -601,7 +601,7 @@ Artikel 50. (1) Politische Staatsverträge, andere nur, sofern sie gesetzändern
 (3) Auf Beschlüsse des Nationalrates nach Abs. 1 und Abs. 2 sind Art. 42 Abs. 1 bis 4 und, wenn durch den Staatsvertrag Verfassungsrecht geändert oder ergänzt wird, Art. 44 Abs. 1 und 2 sinngemäß anzuwenden; in einem gemäß Abs. 1 gefaßten Genehmigungsbeschluß sind solche Staatsverträge oder solche in Staatsverträgen enthaltene Bestimmungen ausdrücklich als “verfassungsändernd” zu bezeichnen.
 
 ## Art. 51
-<!-- {"label":"Art. 51","id":"NOR12011520","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
+<!-- {"label":"Art. 51","id":"NOR40045772","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 51. (1) Der Nationalrat beschließt das Bundesfinanzgesetz; den Beratungen ist der Entwurf der Bundesregierung zugrunde zu legen.
 (2) Die Bundesregierung hat dem Nationalrat spätestens zehn Wochen vor Ablauf des Finanzjahres den Entwurf eines Bundesfinanzgesetzes für das folgende Finanzjahr vorzulegen.
@@ -614,7 +614,7 @@ Unter Berücksichtigung der auf Grund von Gesetzen eingetretenen Änderungen der
 (6) Die näheren Bestimmungen über die Erstellung des Bundesfinanzgesetzes und über die Haushaltsführung des Bundes sind nach einheitlichen Grundsätzen durch Bundesgesetz zu treffen. In diesem sind insbesondere die Vorgangsweise bei Eingehen und Umwandlung von Verbindlichkeiten aus Geldmittelbeschaffungen, die nicht innerhalb desselben Finanzjahres getilgt werden, oder aus langfristigen Finanzierungen (Finanzschulden), bei Begründung von Vorbelastungen, bei Bildung von Haushaltsrücklagen, bei Verfügungen über Bundesvermögen und bei Haftungsübernahmen des Bundes sowie die Mitwirkung des Rechnungshofes an der Ordnung des Rechnungswesens zu regeln.
 
 ## Art. 51a
-<!-- {"label":"Art. 51a","id":"NOR12011521","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
+<!-- {"label":"Art. 51a","id":"NOR40045773","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 51a. (1) Der Bundesminister für Finanzen hat dafür zu sorgen, daß bei der Haushaltsführung zuerst die zur Erfüllung fälliger Verpflichtungen erforderlichen Ausgaben und sodann die übrigen vorgesehenen Ausgaben, diese jedoch nur nach Maßgabe der jeweils zur Verfügung stehenden Einnahmen, unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit geleistet werden.
 (2) Wenn es die Entwicklung der Einnahmen und Ausgaben erfordert oder sich im Verlauf des Finanzjahres eine wesentliche Änderung der gesamtwirtschaftlichen Entwicklung abzeichnet, kann
@@ -622,7 +622,7 @@ Art. 51a. (1) Der Bundesminister für Finanzen hat dafür zu sorgen, daß bei de
 - 2. der Bundesminister für Finanzen mit Zustimmung der Bundesregierung vorläufige Ausgabenbindungen für die Dauer von jeweils längstens sechs Monaten oder endgültige Ausgabenbindungen verfügen, sofern dadurch die Erfüllung fälliger Verpflichtungen des Bundes nicht berührt wird.
 
 ## Art. 51b
-<!-- {"label":"Art. 51b","id":"NOR12017356","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 51b","id":"NOR40045774","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 51b. (1) Ausgaben, die im Bundesfinanzgesetz ihrer Art nach nicht vorgesehen sind (außerplanmäßige Ausgaben) oder die eine Überschreitung von Ausgabenansätzen des Bundesfinanzgesetzes erfordern (überplanmäßige Ausgaben), dürfen im Rahmen der Haushaltsführung nur auf Grund bundesfinanzgesetzlicher Ermächtigungen geleistet werden.
 (2) Bei Gefahr im Verzug dürfen jedoch auf Grund einer Verordnung der Bundesregierung im Einvernehmen mit dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß des Nationalrates unvorhersehbare und unabweisbare
@@ -643,7 +643,7 @@ erforderlich werden.
 (6) Im Verteidigungsfall dürfen für Zwecke der umfassenden Landesverteidigung (Art. 9a) unabweisliche außerplanmäßige und überplanmäßige Ausgaben innerhalb eines Finanzjahres bis zur Höhe von insgesamt 10 vH der durch Bundesfinanzgesetz vorgesehenen Gesamtausgabensumme auf Grund einer Verordnung der Bundesregierung im Einvernehmen mit dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß des Nationalrates geleistet werden. Soweit die Bedeckung solcher Mehrausgaben nicht durch Einsparungen oder durch Mehreinnahmen sichergestellt werden kann, hat die Verordnung der Bundesregierung den Bundesminister für Finanzen zu ermächtigen, durch Eingehen oder Umwandlung von Finanzschulden für die erforderliche Bedeckung zu sorgen.
 
 ## Art. 51c
-<!-- {"label":"Art. 51c","id":"NOR12011523","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
+<!-- {"label":"Art. 51c","id":"NOR40045775","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 51c. (1) Die Mitwirkung des Nationalrates an der Haushaltsführung gemäß Art. 51b und Abs. 2 obliegt dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß des Nationalrates. Dieser kann bestimmte Aufgaben einem ständigen Unterausschuß übertragen, dem auch die Mitwirkung an der Haushaltsführung obliegt, wenn der Nationalrat vom Bundespräsidenten nach Art. 29 Abs. 1 aufgelöst wird. Der mit der Vorberatung von Bundesfinanzgesetzen betraute Ausschuß bzw. sein Ständiger Unterausschuß sind auch außerhalb der Tagungen des Nationalrates (Art. 28) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt. Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
 (2) Der Bundesminister für Finanzen hat dem im Abs. 1 genannten Ausschuß des Nationalrates über die gemäß Art. 51a Abs. 2 sowie Art. 51b Abs. 2 bis 4 getroffenen Maßnahmen vierteljährlich zu berichten. Weitere Berichte sind diesem Ausschuß nach Maßgabe besonderer bundesgesetzlicher Vorschriften zu übermitteln.
@@ -657,7 +657,7 @@ Artikel 52. (1) Der Nationalrat und der Bundesrat sind befugt, die Geschäftsfü
 (4) Die nähere Regelung hinsichtlich des Fragerechtes wird durch das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, sowie durch die Geschäftsordnung des Bundesrates getroffen.
 
 ## Art. 52a
-<!-- {"label":"Art. 52a","id":"NOR12013615","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
+<!-- {"label":"Art. 52a","id":"NOR40045776","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 52a. (1) Zur Überprüfung von Maßnahmen zum Schutz der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit sowie von nachrichtendienstlichen Maßnahmen zur Sicherung der militärischen Landesverteidigung wählen die zuständigen Ausschüsse des Nationalrates je einen ständigen Unterausschuß. Jedem Unterausschuß muß mindestens ein Mitglied jeder im Hauptausschuß des Nationalrates vertretenen Partei angehören.
 (2) Die ständigen Unterausschüsse sind befugt, von den zuständigen Bundesministern alle einschlägigen Auskünfte und Einsicht in die einschlägigen Unterlagen zu verlangen. Dies gilt nicht für Auskünfte und Unterlagen, insbesondere über Quellen, deren Bekanntwerden die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde.
@@ -665,20 +665,20 @@ Artikel 52a. (1) Zur Überprüfung von Maßnahmen zum Schutz der verfassungsmä�
 (4) Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
 
 ## Art. 52b
-<!-- {"label":"Art. 52b","id":"NOR12017357","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 52b","id":"NOR40045777","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 52b. (1) Zur Überprüfung eines bestimmten Vorganges in einer der Kontrolle des Rechnungshofes unterliegenden Angelegenheit der Bundesgebarung wählt der Ausschuß gemäß Art. 126d Abs. 2 einen ständigen Unterausschuß. Diesem Unterausschuß muß mindestens ein Mitglied jeder im Hauptausschuß des Nationalrates vertretenen Partei angehören.
 (2) Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
 
 ## Art. 53
-<!-- {"label":"Art. 53","id":"NOR12008099","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
+<!-- {"label":"Art. 53","id":"NOR40045778","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 53. (1) Der Nationalrat kann durch Beschluß Untersuchungsausschüsse einsetzen.
 (2) Die nähere Regelung hinsichtlich der Einsetzung und des Verfahrens von Untersuchungsausschüssen wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates getroffen.
 (3) Die Gerichte und alle anderen Behörden sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen Folge zu leisten; alle öffentlichen Ämter haben auf Verlangen ihre Akten vorzulegen.
 
 ## Art. 55
-<!-- {"label":"Art. 55","id":"NOR12016438","since":"1997-01-01","amended_by":"BGBl. I Nr. 2/1997"} -->
+<!-- {"label":"Art. 55","id":"NOR40045779","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 55. (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der Verhältniswahl den Hauptausschuß.
 (2) Der Hauptausschuß ist auch außerhalb der Tagungen des Nationalrates (Art. 28) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
@@ -687,7 +687,7 @@ Artikel 55. (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der V
 (5) Für Verordnungen des zuständigen Bundesministers über Lenkungsmaßnahmen zur Sicherung einer ungestörten Produktion oder der Versorgung der Bevölkerung und sonstiger Bedarfsträger mit wichtigen Wirtschafts- und Bedarfsgütern ist die Zustimmung des Hauptausschusses des Nationalrates vorzusehen, wobei für den Fall von Gefahr im Verzug und über die Aufhebung solcher Verordnungen besondere gesetzliche Regelungen getroffen werden können. Beschlüsse des Hauptausschusses, mit denen derartigen Verordnungen die Zustimmung erteilt wird, können nur in Anwesenheit von mindestens der Hälfte seiner Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gefaßt werden.
 
 ## Art. 56
-<!-- {"label":"Art. 56","id":"NOR12015130","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 56","id":"NOR40045780","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 F. Stellung der Mitglieder des Nationalrates
 und des Bundesrates.
@@ -697,7 +697,7 @@ Artikel 56. (1) Die Mitglieder des Nationalrates und die Mitglieder des Bundesra
 (4) Abs. 2 und 3 gelten auch, wenn ein Mitglied der Bundesregierung oder ein Staatssekretär die Wahl zum Mitglied des Nationalrates nicht angenommen hat.
 
 ## Art. 57
-<!-- {"label":"Art. 57","id":"NOR12009291","since":"1979-10-01","amended_by":"BGBl. Nr. 134/1979"} -->
+<!-- {"label":"Art. 57","id":"NOR40045781","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 57. (1) Die Mitglieder des Nationalrates dürfen wegen der in Ausübung ihres Berufes geschehenen Abstimmungen niemals, wegen der in diesem Beruf gemachten mündlichen oder schriftlichen Äußerungen nur vom Nationalrat verantwortlich gemacht werden.
 (2) Die Mitglieder des Nationalrates dürfen wegen einer strafbaren Handlung - den Fall der Ergreifung auf frischer Tat bei Verübung eines Verbrechens ausgenommen - nur mit Zustimmung des Nationalrates verhaftet werden. Desgleichen bedürfen Hausdurchsuchungen bei Mitgliedern des Nationalrates der Zustimmung des Nationalrates.
@@ -718,7 +718,7 @@ Artikel 58. Die Mitglieder des Bundesrates genießen während der ganzen Dauer i
 Artikel 59. Kein Mitglied des Nationalrates, des Bundesrates oder des Europäischen Parlamentes kann gleichzeitig einem der beiden anderen Vertretungskörper angehören.
 
 ## Art. 59a
-<!-- {"label":"Art. 59a","id":"NOR12015875","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"Art. 59a","id":"NOR40045782","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 59a. (1) Dem öffentlich Bediensteten ist, wenn er sich um ein Mandat im Nationalrat bewirbt, die für die Bewerbung um das Mandat erforderliche freie Zeit zu gewähren.
 (2) Der öffentlich Bedienstete, der Mitglied des Nationalrates oder des Bundesrates ist, ist auf seinen Antrag in dem zur Ausübung seines Mandates erforderlichen Ausmaß dienstfrei oder außer Dienst zu stellen. Während der Dienstfreistellung gebühren die Dienstbezüge in dem Ausmaß, das der im Dienstverhältnis tatsächlich erbrachten Arbeitsleistung entspricht, höchstens aber 75 vH der Dienstbezüge; diese Grenze gilt auch, wenn weder die Dienstfreistellung noch die Außerdienststellung in Anspruch genommen wird. Die Außerdienststellung bewirkt den Entfall der Dienstbezüge.
@@ -738,7 +738,7 @@ Die Mitglieder gemäß Z 3 bis 5 sind vom Bundespräsidenten zu ernennen, wobei 
 (3) Das Mitglied des Nationalrates oder des Bundesrates, das öffentlich Bediensteter ist, ist verpflichtet, der Kommission jährlich mitzuteilen, welche Regelung es betreffend seine Dienstfreistellung oder Außerdienststellung gemäß Art. 59a getroffen hat und auf welche Weise die von ihm zu erbringende Arbeitsleistung überprüft wird. Für Erhebungen der Kommission gilt Art. 53 Abs. 3 sinngemäß. Die Kommission gibt sich eine Geschäftsordnung. Die Kommission hat jährlich dem Nationalrat – soweit Mitglieder des Bundesrates betroffen sind, dem Bundesrat – einen Bericht zu erstatten, der zu veröffentlichen ist.
 
 ## Art. 60
-<!-- {"label":"Art. 60","id":"NOR12017358","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 60","id":"NOR40045783","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Drittes Hauptstück.
 Vollziehung des Bundes.
@@ -758,7 +758,7 @@ Artikel 61. (1) Der Bundespräsident darf während seiner Amtstätigkeit keinem 
 (2) Der Titel „Bundespräsident“ darf auch mit einem Zusatz oder im Zusammenhange mit anderen Bezeichnungen von niemandem anderen geführt werden. Er ist gesetzlich geschützt.
 
 ## Art. 62
-<!-- {"label":"Art. 62","id":"NOR12002736","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 62","id":"NOR40045784","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 62. (1) Der Bundespräsident leistet bei Antritt seines Amtes vor der Bundesversammlung das Gelöbnis:
 ,,Ich gelobe, daß ich die Verfassung und alle Gesetze der Republik getreulich beobachten und meine Pflicht nach bestem Wissen und Gewissen erfüllen werde.”
@@ -771,7 +771,7 @@ Artikel 63. (1) Eine behördliche Verfolgung des Bundespräsidenten ist nur zul�
 (2) Der Antrag auf Verfolgung des Bundespräsidenten ist von der zuständigen Behörde beim Nationalrat zu stellen, der beschließt, ob die Bundesversammlung damit zu befassen ist. Spricht sich der Nationalrat dafür aus, hat der Bundeskanzler die Bundesversammlung sofort einzuberufen.
 
 ## Art. 64
-<!-- {"label":"Art. 64","id":"NOR12008922","since":"1977-06-23","amended_by":"BGBl. Nr. 323/1977"} -->
+<!-- {"label":"Art. 64","id":"NOR40045785","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 64. (1) Wenn der Bundespräsident verhindert ist, gehen alle seine Funktionen zunächst auf den Bundeskanzler über. Dauert die Verhinderung jedoch länger als 20 Tage, oder ist der Bundespräsident gemäß Art. 60 Abs. 6 an der ferneren Ausübung seines Amtes verhindert, so üben der Präsident, der zweite Präsident und der dritte Präsident des Nationalrates als Kollegium die Funktionen des Bundespräsidenten aus. Das gleiche gilt, wenn die Stelle des Bundespräsidenten dauernd erledigt ist.
 (2) Das nach Abs. 1 mit der Ausübung der Funktion des Bundespräsidenten betraute Kollegium entscheidet mit Stimmenmehrheit. Der Vorsitz im Kollegium obliegt dem Präsidenten des Nationalrates, ebenso dessen Vertretung in der Öffentlichkeit.
@@ -779,7 +779,7 @@ Artikel 64. (1) Wenn der Bundespräsident verhindert ist, gehen alle seine Funkt
 (4) Im Falle der dauernden Erledigung der Stelle des Bundespräsidenten hat die Bundesregierung sofort die Wahl des neuen Bundespräsidenten anzuordnen; das Kollegium hat nach erfolgter Wahl die Bundesversammlung unverzüglich zur Angelobung des Bundespräsidenten einzuberufen.
 
 ## Art. 65
-<!-- {"label":"Art. 65","id":"NOR12012628","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 65","id":"NOR40045786","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 65. (1) Der Bundespräsident vertritt die Republik nach außen, empfängt und beglaubigt die Gesandten, genehmigt die Bestellung der fremden Konsuln, bestellt die konsularischen Vertreter der Republik im Ausland und schließt die Staatsverträge ab. Er kann anläßlich des Abschlusses eines nicht unter Art. 50 fallenden Staatsvertrages oder eines Staatsvertrages gemäß Art. 16 Abs. 1, der weder gesetzändernd noch gesetzesergänzend ist, anordnen, daß dieser Staatsvertrag durch Erlassung von Verordnungen zu erfüllen ist.
 (2) Weiter stehen ihm - außer den ihm nach anderen Bestimmungen dieser Verfassung übertragenen Befugnissen - zu:
@@ -790,7 +790,7 @@ Artikel 65. (1) Der Bundespräsident vertritt die Republik nach außen, empfäng
 (3) Inwieweit dem Bundespräsidenten außerdem noch Befugnisse hinsichtlich Gewährung von Ehrenrechten, außerordentlichen Zuwendungen, Zulagen und Versorgungsgenüssen, Ernennungs- oder Bestätigungsrechten und sonstigen Befugnissen in Personalangelegenheiten zustehen, bestimmen besondere Gesetze.
 
 ## Art. 66
-<!-- {"label":"Art. 66","id":"NOR12014765","since":"1994-07-09","amended_by":"BGBl. Nr. 506/1994"} -->
+<!-- {"label":"Art. 66","id":"NOR40045787","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 66. (1) Der Bundespräsident kann das ihm zustehende Recht der Ernennung von Bundesbeamten bestimmter Kategorien den zuständigen Mitgliedern der Bundesregierung übertragen und sie ermächtigen, ihrerseits diese Befugnis für bestimmte Kategorien von Bundesbeamten an ihnen nachgeordnete Organe weiter zu übertragen.
 (2) Der Bundespräsident kann zum Abschluß bestimmter Kategorien von Staatsverträgen, die weder unter Art. 16 Abs. 1 noch unter Art. 50 fallen, die Bundesregierung oder die zuständigen Mitglieder der Bundesregierung ermächtigen; eine solche Ermächtigung erstreckt sich auch auf die Befugnis zur Anordnung, daß diese Staatsverträge durch Erlassung von Verordnungen zu erfüllen sind.
@@ -803,14 +803,14 @@ Artikel 67. (1) Alle Akte des Bundespräsidenten erfolgen, soweit nicht verfassu
 (2) Alle Akte des Bundespräsidenten bedürfen, soweit nicht verfassungsgesetzlich anderes bestimmt ist, zu ihrer Gültigkeit der Gegenzeichnung des Bundeskanzlers oder der zuständigen Bundesminister.
 
 ## Art. 68
-<!-- {"label":"Art. 68","id":"NOR12002742","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 68","id":"NOR40045788","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 68. (1) Der Bundespräsident ist für die Ausübung seiner Funktionen der Bundesversammlung gemäß Artikel 142 verantwortlich.
 (2) Zur Geltendmachung dieser Verantwortung ist die Bundesversammlung auf Beschluß des Nationalrates oder des Bundesrates vom Bundeskanzler einzuberufen.
 (3) Zu einem Beschluß, mit dem eine Anklage im Sinne des Artikels 142 erhoben wird, bedarf es der Anwesenheit von mehr als der Hälfte der Mitglieder jedes der beiden Vertretungskörper und einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 
 ## Art. 69
-<!-- {"label":"Art. 69","id":"NOR12016144","since":"1997-09-01","amended_by":"BGBl. I Nr. 87/1997"} -->
+<!-- {"label":"Art. 69","id":"NOR40045789","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 2. Bundesregierung.
 Artikel 69. (1) Mit den obersten Verwaltungsgeschäften des Bundes sind, soweit diese nicht dem Bundespräsidenten übertragen sind, der Bundeskanzler, der Vizekanzler und die übrigen Bundesminister betraut. Sie bilden in ihrer Gesamtheit die Bundesregierung unter dem Vorsitz des Bundeskanzlers.
@@ -818,45 +818,45 @@ Artikel 69. (1) Mit den obersten Verwaltungsgeschäften des Bundes sind, soweit 
 (3) Die Bundesregierung ist beschlußfähig, wenn mehr als die Hälfte ihrer Mitglieder anwesend ist.
 
 ## Art. 70
-<!-- {"label":"Art. 70","id":"NOR12008101","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
+<!-- {"label":"Art. 70","id":"NOR40045790","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 70. (1) Der Bundeskanzler und auf seinen Vorschlag die übrigen Mitglieder der Bundesregierung werden vom Bundespräsidenten ernannt. Zur Entlassung des Bundeskanzlers oder der gesamten Bundesregierung ist ein Vorschlag nicht erforderlich; die Entlassung einzelner Mitglieder der Bundesregierung erfolgt auf Vorschlag des Bundeskanzlers. Die Gegenzeichnung erfolgt, wenn es sich um die Ernennung des Bundeskanzlers oder der gesamten Bundesregierung handelt, durch den neubestellten Bundeskanzler; die Entlassung bedarf keiner Gegenzeichnung.
 (2) Zum Bundeskanzler, Vizekanzler oder Bundesminister kann nur ernannt werden, wer zum Nationalrat wählbar ist; die Mitglieder der Bundesregierung müssen nicht dem Nationalrat angehören.
 (3) Wird vom Bundespräsidenten eine neue Bundesregierung zu einer Zeit bestellt, in welcher der Nationalrat nicht tagt, so hat er den Nationalrat zum Zweck der Vorstellung der neuen Bundesregierung zu einer außerordentlichen Tagung (Artikel 28 Absatz 2) einzuberufen, und zwar so, daß der Nationalrat binnen einer Woche zusammentritt.
 
 ## Art. 71
-<!-- {"label":"Art. 71","id":"NOR12011525","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
+<!-- {"label":"Art. 71","id":"NOR40045791","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 71. Ist die Bundesregierung aus dem Amt geschieden, hat der Bundespräsident bis zur Bildung der neuen Bundesregierung Mitglieder der scheidenden Bundesregierung mit der Fortführung der Verwaltung und einen von ihnen mit dem Vorsitz in der einstweiligen Bundesregierung zu betrauen. Mit der Fortführung der Verwaltung kann auch ein dem ausgeschiedenen Bundesminister beigegebener Staatssekretär oder ein leitender Beamter des betreffenden Bundesministeriums betraut werden. Diese Bestimmung gilt sinngemäß, wenn einzelne Mitglieder aus der Bundesregierung ausgeschieden sind. Der mit der Fortführung der Verwaltung Beauftragte trägt die gleiche Verantwortung wie ein Bundesminister (Art. 76).
 
 ## Art. 72
-<!-- {"label":"Art. 72","id":"NOR12002746","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 72","id":"NOR40045792","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 72. (1) Die Mitglieder der Bundesregierung werden vor Antritt ihres Amtes vom Bundespräsidenten angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
 (2) Die Bestallungsurkunden des Bundeskanzlers, des Vizekanzlers und der übrigen Bundesminister werden vom Bundespräsidenten mit dem Tag der Angelobung ausgefertigt und vom neubestellten Bundeskanzler gegengezeichnet.
 (3) Diese Bestimmungen sind auch auf die Fälle des Artikels 71 sinngemäß anzuwenden.
 
 ## Art. 73
-<!-- {"label":"Art. 73","id":"NOR12016145","since":"1997-09-01","amended_by":"BGBl. I Nr. 87/1997"} -->
+<!-- {"label":"Art. 73","id":"NOR40045793","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 73. (1) Im Falle der zeitweiligen Verhinderung eines Bundesministers betraut der Bundespräsident auf Vorschlag des Bundeskanzlers im Einvernehmen mit dem zu vertretenden Bundesminister oder, falls dies nicht möglich ist, im Einvernehmen mit dem Vizekanzler einen der Bundesminister, einen dem verhinderten Bundesminister beigegebenen Staatssekretär oder einen leitenden Beamten des betreffenden Bundesministeriums mit der Vertretung. Dieser Vertreter trägt die gleiche Verantwortung wie ein Bundesminister (Art. 76). Ein Aufenthalt in einem anderen Mitgliedstaat der Europäischen Union gilt nicht als Verhinderung.
 (2) Der jeweils zuständige Bundesminister kann die Befugnis, an den Tagungen des Rates der Europäischen Union teilzunehmen und in diesem Rahmen zu einem bestimmten Vorhaben die Verhandlungen zu führen und die Stimme abzugeben, einem anderen Bundesminister oder einem Staatssekretär übertragen.
 (3) Ein Mitglied der Bundesregierung, das sich in einem anderen Mitgliedstaat der Europäischen Union aufhält, kann seine Angelegenheiten im Nationalrat oder Bundesrat durch einen ihm beigegebenen Staatssekretär oder einen anderen Bundesminister wahrnehmen lassen. Ein Mitglied der Bundesregierung, das nicht vertreten ist, kann sein Stimmrecht in der Bundesregierung einem anderen Bundesminister übertragen; seine Verantwortlichkeit wird dadurch nicht berührt. Das Stimmrecht kann nur einem Mitglied der Bundesregierung übertragen werden, das nicht bereits mit der Vertretung eines anderen Mitgliedes der Bundesregierung betraut ist und dem nicht schon ein Stimmrecht übertragen worden ist.
 
 ## Art. 74
-<!-- {"label":"Art. 74","id":"NOR12012630","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 74","id":"NOR40045794","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 74. (1) Versagt der Nationalrat der Bundesregierung oder einzelnen ihrer Mitglieder durch ausdrückliche Entschließung das Vertrauen, so ist die Bundesregierung oder der betreffende Bundesminister des Amtes zu entheben.
 (2) Zu einem Beschluß des Nationalrates, mit dem das Vertrauen versagt wird, ist die Anwesenheit der Hälfte der Mitglieder des Nationalrates erforderlich. Doch ist, wenn es die im Bundesgesetz über die Geschäftsordnung des Nationalrates festgesetzte Anzahl der Mitglieder verlangt, die Abstimmung auf den zweitnächsten Werktag zu vertagen. Eine neuerliche Vertagung der Abstimmung kann nur durch Beschluß des Nationalrates erfolgen.
 (3) Unbeschadet der dem Bundespräsidenten nach Artikel 70, Absatz 1, sonst zustehenden Befugnis sind die Bundesregierung oder ihre einzelnen Mitglieder vom Bundespräsidenten in den gesetzlich bestimmten Fällen oder auf ihren Wunsch des Amtes zu entheben.
 
 ## Art. 75
-<!-- {"label":"Art. 75","id":"NOR12008102","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
+<!-- {"label":"Art. 75","id":"NOR40045795","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 75. Die Mitglieder der Bundesregierung sowie die Staatssekretäre sind berechtigt, an allen Verhandlungen des Nationalrates, des Bundesrates und der Bundesversammlung sowie der Ausschüsse (Unterausschüsse) dieser Vertretungskörper teilzunehmen, jedoch an Verhandlungen des ständigen Unterausschusses des Hauptausschusses und der Untersuchungsausschüsse des Nationalrates nur auf besondere Einladung. Sie haben nach den näheren Bestimmungen des Bundesgesetzes über die Geschäftsordnung des Nationalrates sowie der Geschäftsordnung des Bundesrates das Recht, auf ihr Verlangen jedesmal gehört zu werden. Der Nationalrat, der Bundesrat und die Bundesversammlung sowie deren Ausschüsse (Unterausschüsse) können die Anwesenheit der Mitglieder der Bundesregierung verlangen und diese um die Einleitung von Erhebungen ersuchen.
 
 ## Art. 76
-<!-- {"label":"Art. 76","id":"NOR12002750","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 76","id":"NOR40045796","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 76. (1) Die Mitglieder der Bundesregierung (Artikel 69 und 71) sind dem Nationalrat gemäß Artikel 142 verantwortlich.
 (2) Zu einem Beschluß, mit dem eine Anklage gemäß Artikel 142 erhoben wird, bedarf es der Anwesenheit von mehr als der Hälfte der Mitglieder.
@@ -877,7 +877,7 @@ Artikel 78. (1) In besonderen Fällen können Bundesminister auch ohne gleichzei
 (3) Der Bundesminister kann den Staatssekretär mit dessen Zustimmung auch mit der Besorgung bestimmter Aufgaben betrauen. Der Staatssekretär ist dem Bundesminister auch bei Erfüllung dieser Aufgaben unterstellt und an seine Weisungen gebunden.
 
 ## Art. 78a
-<!-- {"label":"Art. 78a","id":"NOR12013616","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
+<!-- {"label":"Art. 78a","id":"NOR40045871","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 3. Sicherheitsbehörden des Bundes
 Artikel 78a. (1) Oberste Sicherheitsbehörde ist der Bundesminister für Inneres. Ihm sind die Sicherheitsdirektionen, ihnen nachgeordnet die Bezirksverwaltungsbehörden und die Bundespolizeidirektionen als Sicherheitsbehörden nachgeordnet.
@@ -885,26 +885,26 @@ Artikel 78a. (1) Oberste Sicherheitsbehörde ist der Bundesminister für Inneres
 (3) Inwieweit Organe der Gemeinden als Sicherheitsbehörden einzuschreiten haben, bestimmen die Bundesgesetze.
 
 ## Art. 78b
-<!-- {"label":"Art. 78b","id":"NOR12013617","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
+<!-- {"label":"Art. 78b","id":"NOR40045872","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 78b. (1) Für jedes Land besteht eine Sicherheitsdirektion. An ihrer Spitze steht der Sicherheitsdirektor. Für Wien ist die Bundespolizeidirektion zugleich Sicherheitsdirektion, der Polizeipräsident auch Sicherheitsdirektor.
 (2) Der Bundesminister für Inneres bestellt den Sicherheitsdirektor im Einvernehmen mit dem Landeshauptmann.
 (3) Der Bundesminister für Inneres hat jede staatspolitisch wichtige oder für die Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit im gesamten Land maßgebliche Weisung, die er einem Sicherheitsdirektor erteilt, dem Landeshauptmann mitzuteilen.
 
 ## Art. 78c
-<!-- {"label":"Art. 78c","id":"NOR12013618","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
+<!-- {"label":"Art. 78c","id":"NOR40045873","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 78c. (1) An der Spitze einer Bundespolizeidirektion steht der Polizeidirektor, an der Spitze der Bundespolizeidirektion Wien der Polizeipräsident.
 (2) Die Errichtung von Bundespolizeidirektionen und die Festsetzung ihres örtlichen Wirkungsbereiches erfolgen durch Verordnung der Bundesregierung.
 
 ## Art. 78d
-<!-- {"label":"Art. 78d","id":"NOR12017359","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 78d","id":"NOR40045874","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 78d. (1) Wachkörper sind bewaffnete oder uniformierte oder sonst nach militärischem Muster eingerichtete Formationen, denen Aufgaben polizeilichen Charakters übertragen sind. Zu den Wachkörpern sind insbesondere nicht zu zählen: Das zum Schutz einzelner Zweige der Landeskultur, wie der Land- und Forstwirtschaft (Feld-, Flur- und Forstschutz), des Bergbaues, der Jagd, der Fischerei oder anderer Wasserberechtigungen aufgestellte Wachpersonal, die Organe der Marktaufsicht, der Feuerwehr.
 (2) Im örtlichen Wirkungsbereich einer Bundespolizeidirektion, der eine Bundessicherheitswache beigegeben ist, darf von einer anderen Gebietskörperschaft ein Wachkörper nicht aufgestellt oder unterhalten werden.
 
 ## Art. 79
-<!-- {"label":"Art. 79","id":"NOR12013620","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
+<!-- {"label":"Art. 79","id":"NOR40045797","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 **4. Bundesheer.**
 Artikel79. (1) Dem Bundesheer obliegt die militärische Landesverteidigung. Es ist nach den Grundsätzen eines Milizsystems einzurichten.
@@ -919,7 +919,7 @@ außergewöhnlichen Umfanges.
 (5) Selbständiges militärisches Einschreiten zu den im Absatz 2 genannten Zwecken ist nur zulässig, wenn entweder die zuständigen Behörden durch höhere Gewalt außerstande gesetzt sind, das militärische Einschreiten herbeizuführen, und bei weiterem Zuwarten ein nicht wieder gutzumachender Schaden für die Allgemeinheit eintreten würde, oder wenn es sich um die Zurückweisung eines tätlichen Angriffes oder um die Beseitigung eines gewalttätigen Widerstandes handelt, die gegen eine Abteilung des Bundesheeres gerichtet sind.
 
 ## Art. 80
-<!-- {"label":"Art. 80","id":"NOR12002754","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 80","id":"NOR40045798","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 80. (1) Den Oberbefehl über das Bundesheer führt der Bundespräsident.
 (2) Soweit nicht nach dem Wehrgesetz der Bundespräsident über das Heer verfügt, steht die Verfügung dem zuständigen Bundesminister innerhalb der ihm von der Bundesregierung erteilten Ermächtigung zu.
@@ -931,7 +931,7 @@ Artikel 80. (1) Den Oberbefehl über das Bundesheer führt der Bundespräsident.
 Artikel 81. Durch Bundesgesetz wird geregelt, inwieweit die Länder bei der Ergänzung, Verpflegung und Unterbringung des Heeres und der Beistellung seiner sonstigen Erfordernisse mitwirken.
 
 ## Art. 81a
-<!-- {"label":"Art. 81a","id":"NOR12013621","since":"1993-05-01","amended_by":"BGBl. Nr. 565/1991"} -->
+<!-- {"label":"Art. 81a","id":"NOR40045799","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 **5. Schulbehörden des Bundes.**
 Artikel81a. (1) Die Verwaltung des Bundes auf dem Gebiete des Schulwesens und auf dem Gebiete des Erziehungswesens in den Angelegenheiten der Schülerheime ist vom zuständigen Bundesminister und - soweit es sich nicht um das Hochschul- und Kunstakademiewesen sowie um das land- und forstwirtschaftliche Schulwesen und das land- und forstwirtschaftliche Erziehungswesen in den Angelegenheiten der Schülerheime handelt - von den dem zuständigen Bundesminister unterstehenden Schulbehörden des Bundes zu besorgen. Zur Führung von Verzeichnissen der Schulpflichtigen können im übertragenen Wirkungsbereich des Bundes die Gemeinden herangezogen werden.
@@ -946,7 +946,7 @@ Artikel81a. (1) Die Verwaltung des Bundes auf dem Gebiete des Schulwesens und au
 (5) Der zuständige Bundesminister kann sich persönlich oder durch Organe des von ihm geleiteten Bundesministeriums vom Zustand und von den Leistungen auch jener Schulen und Schülerheime überzeugen, die dem Bundesministerium im Wege der Landesschulräte unterstehen. Festgestellte Mängel - soweit es sich nicht um solche im Sinne des Artikels 14 Abs.8 handelt - sind dem Landesschulrat zum Zwecke ihrer Abstellung bekanntzugeben.
 
 ## Art. 81b
-<!-- {"label":"Art. 81b","id":"NOR12006152","since":"1962-07-18","amended_by":"BGBl. Nr. 215/1962"} -->
+<!-- {"label":"Art. 81b","id":"NOR40045800","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 81b. (1) Die Landesschulräte haben Dreiervorschläge zu erstatten
 - a) für die Besetzung der Dienstposten des Bundes für Schulleiter, sonstige Lehrer und Erzieher an den den Landesschulräten unterstehenden Schulen und Schülerheimen,
@@ -956,7 +956,7 @@ Artikel 81b. (1) Die Landesschulräte haben Dreiervorschläge zu erstatten
 (3) Bei jedem Landesschulrat sind Qualifikations- und Disziplinarkommissionen erster Instanz für Schulleiter und sonstige Lehrer sowie für Erzieher einzurichten, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehen und an einer dem Landesschulrat unterstehenden Schule (Schülerheim) verwendet werden. Das Nähere ist durch Bundesgesetz zu regeln.
 
 ## Art. 82
-<!-- {"label":"Art. 82","id":"NOR12002756","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 82","id":"NOR40045801","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 **B. Gerichtsbarkeit.**
 Artikel 82. (1) Alle Gerichtsbarkeit geht vom Bund aus.
@@ -986,14 +986,14 @@ Artikel 86. (1) Die Richter werden, sofern nicht in diesem Gesetz anderes bestim
 (2) Der dem zuständigen Bundesminister vorzulegende und der von ihm an die Bundesregierung zu leitende Besetzungsvorschlag hat, wenn genügend Bewerber vorhanden sind, mindestens drei Personen, wenn aber mehr als eine Stelle zu besetzen ist, mindestens doppelt so viele Personen zu umfassen, als Richter zu ernennen sind.
 
 ## Art. 87
-<!-- {"label":"Art. 87","id":"NOR12014766","since":"1994-07-01","amended_by":"BGBl. Nr. 506/1994"} -->
+<!-- {"label":"Art. 87","id":"NOR40045802","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 87. (1) Die Richter sind in Ausübung ihres richterlichen Amtes unabhängig.
 (2) In Ausübung seines richterlichen Amtes befindet sich ein Richter bei Besorgung aller ihm nach dem Gesetz und der Geschäftsverteilung zustehenden gerichtlichen Geschäfte, mit Ausschluß der Justizverwaltungssachen, die nicht nach Vorschrift des Gesetzes durch Senate oder Kommissionen zu erledigen sind.
 (3) Die Geschäfte sind unter die Richter eines Gerichtes für die in der Gerichtsverfassung bestimmte Zeit im voraus zu verteilen. Eine nach dieser Geschäftsverteilung einem Richter zufallende Sache darf ihm nur durch Verfügung des durch die Gerichtsverfassung hiezu berufenen Senates und nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn er wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
 
 ## Art. 87a
-<!-- {"label":"Art. 87a","id":"NOR12006153","since":"1962-07-04","amended_by":"BGBl. Nr. 162/1962"} -->
+<!-- {"label":"Art. 87a","id":"NOR40045803","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 87a. (1) Durch Bundesgesetz kann die Besorgung einzelner, genau zu bezeichnender Arten von Geschäften der Gerichtsbarkeit erster Instanz in Zivilrechtssachen besonders ausgebildeten nichtrichterlichen Bundesangestellten übertragen werden.
 (2) Der nach der Geschäftsverteilung zuständige Richter kann jedoch jederzeit die Erledigung solcher Geschäfte sich vorbehalten oder an sich ziehen.
@@ -1001,20 +1001,20 @@ Art. 87a. (1) Durch Bundesgesetz kann die Besorgung einzelner, genau zu bezeichn
 Artikel 20 Absatz 1 dritter Satz ist anzuwenden.
 
 ## Art. 88
-<!-- {"label":"Art. 88","id":"NOR12002762","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 88","id":"NOR40046307","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 88. (1) In der Gerichtsverfassung wird eine Altersgrenze bestimmt, nach deren Erreichung die Richter in den dauernden Ruhestand zu versetzen sind.
 (2) Im übrigen dürfen Richter nur in den vom Gesetz vorgeschriebenen Fällen und Formen und auf Grund eines förmlichen richterlichen Erkenntnisses ihres Amtes entsetzt oder wider ihren Willen an eine andere Stelle oder in den Ruhestand versetzt werden. Diese Bestimmungen finden jedoch auf Übersetzungen und Versetzungen in den Ruhestand keine Anwendung, die durch Veränderungen in der Verfassung der Gerichte nötig werden. In einem solchen Fall wird durch das Gesetz festgestellt, innerhalb welchen Zeitraumes Richter ohne die sonst vorgeschriebenen Förmlichkeiten übersetzt und in den Ruhestand versetzt werden können.
 (3) Die zeitweise Enthebung der Richter vom Amt darf nur durch Verfügung des Gerichtsvorstandes oder der höheren Gerichtsbehörde bei gleichzeitiger Verweisung der Sache an das zuständige Gericht stattfinden.
 
 ## Art. 88a
-<!-- {"label":"Art. 88a","id":"NOR12016261","since":"1997-07-25","amended_by":"BGBl. I Nr. 82/1997"} -->
+<!-- {"label":"Art. 88a","id":"NOR40045804","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 88a
 Die Gerichtsverfassung kann bestimmen, daß bei einem übergeordneten Gericht Stellen für Sprengelrichter vorgesehen werden können. Die Zahl der Sprengelrichterstellen darf 2 vH der bei den nachgeordneten Gerichten bestehenden Richterstellen nicht übersteigen. Die Verwendung der Sprengelrichter bei den nachgeordneten Gerichten wird von dem durch die Gerichtsverfassung hiezu berufenen Senat des übergeordneten Gerichtes bestimmt. Sprengelrichter dürfen nur mit der Vertretung von Richtern nachgeordneter Gerichte und nur im Falle der Verhinderung dieser Richter oder dann betraut werden, wenn diese Richter wegen des Umfangs ihrer Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert sind.
 
 ## Art. 89
-<!-- {"label":"Art. 89","id":"NOR12008104","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
+<!-- {"label":"Art. 89","id":"NOR40045805","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 89. (1) Die Prüfung der Gültigkeit gehörig kundgemachter Gesetze, Verordnungen und Staatsverträge steht, soweit in diesem Artikel nicht anderes bestimmt wird, den Gerichten nicht zu.
 (2) Hat ein Gericht gegen die Anwendung einer Verordnung aus dem Grund der Gesetzwidrigkeit Bedenken, so hat es den Antrag auf Aufhebung dieser Verordnung beim Verfassungsgerichtshof zu stellen. Hat der Oberste Gerichtshof oder ein zur Entscheidung in zweiter Instanz zuständiges Gericht gegen die Anwendung eines Gesetzes aus dem Grund der Verfassungswidrigkeit Bedenken, so hat es den Antrag auf Aufhebung dieses Gesetzes beim Verfassungsgerichtshof zu stellen.
@@ -1023,7 +1023,7 @@ Art. 89. (1) Die Prüfung der Gültigkeit gehörig kundgemachter Gesetze, Verord
 (5) Durch Bundesgesetz ist zu bestimmen, welche Wirkungen ein Antrag gemäß Abs. 2, Abs. 3 oder Abs. 4 für das beim Gericht anhängige Verfahren hat.
 
 ## Art. 90
-<!-- {"label":"Art. 90","id":"NOR12002764","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 90","id":"NOR40045806","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 90. (1) Die Verhandlungen in Zivil- und Strafrechtssachen vor dem erkennenden Gericht sind mündlich und öffentlich. Ausnahmen bestimmt das Gesetz.
 (2) Im Strafverfahren gilt der Anklageprozeß.
@@ -1052,7 +1052,7 @@ Artikel 93. Amnestien wegen gerichtlich strafbarer Handlungen werden durch Bunde
 Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
 
 ## Art. 95
-<!-- {"label":"Art. 95","id":"NOR12015877","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"Art. 95","id":"NOR40045807","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Viertes Hauptstück.
 Gesetzgebung und Vollziehung der Länder.
@@ -1063,14 +1063,14 @@ Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. D
 (4) Für öffentlich Bedienstete, die sich um ein Mandat im Landtag bewerben oder die zu Abgeordneten eines Landtages gewählt werden, gilt Art. 59a, strengere Regelungen sind zulässig. Durch Landesverfassungsgesetz kann eine Einrichtung mit den gleichen Befugnissen und der gleichen Pflicht zur Veröffentlichung eines Berichtes wie die der Kommission gemäß Art. 59b geschaffen werden.
 
 ## Art. 96
-<!-- {"label":"Art. 96","id":"NOR12014045","since":"1993-05-01","amended_by":"BGBl. Nr. 470/1992"} -->
+<!-- {"label":"Art. 96","id":"NOR40045808","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 96. (1) Die Mitglieder des Landtages genießen die gleiche Immunität wie die Mitglieder des Nationalrates; die Bestimmungen des Artikels 57 sind sinngemäß anzuwenden.
 (2) Die Bestimmungen der Artikel 32 und 33 gelten auch für die Sitzungen der Landtage und ihrer Ausschüsse.
 (3) Durch Landesgesetz kann für Mitglieder des Landtages, die aus Anlaß ihrer Wahl in den Bundesrat oder in die Landesregierung auf ihr Mandat verzichten, eine dem Art. 56 Abs. 2 bis 4 entsprechende Regelung getroffen werden.
 
 ## Art. 97
-<!-- {"label":"Art. 97","id":"NOR12010781","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 97","id":"NOR40045809","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 97. (1) Zu einem Landesgesetz ist der Beschluß des Landtages, die Beurkundung und Gegenzeichnung nach den Bestimmungen der Landesverfassung und die Kundmachung durch den Landeshauptmann im Landesgesetzblatt erforderlich.
 (2) Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muß hiezu die Zustimmung der Bundesregierung eingeholt werden. Die Zustimmung gilt als gegeben, wenn die Bundesregierung nicht binnen acht Wochen von dem Tage, an dem der Gesetzesbeschluß beim Bundeskanzleramt eingelangt ist, dem Landeshauptmann mitgeteilt hat, daß die Mitwirkung der Bundesorgane verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung ausdrücklich zugestimmt hat.
@@ -1078,7 +1078,7 @@ Artikel 97. (1) Zu einem Landesgesetz ist der Beschluß des Landtages, die Beurk
 (4) Die im Abs. 3 bezeichneten Verordnungen dürfen jedenfalls nicht eine Abänderung landesverfassungsgesetzlicher Bestimmungen bedeuten und weder eine dauernde finanzielle Belastung des Landes, noch eine finanzielle Belastung des Bundes, der Bezirke oder Gemeinden, noch finanzielle Verpflichtungen der Staatsbürger, noch eine Veräußerung von Staatsgut, noch Maßnahmen in den im Art. 12 Abs. 1 Z 6 bezeichneten Angelegenheiten, noch endlich solche in Angelegenheiten der Kammern für Arbeiter und Angestellte auf land- und forstwirtschaftlichem Gebiet zum Gegenstand haben.
 
 ## Art. 98
-<!-- {"label":"Art. 98","id":"NOR12010549","since":"1983-07-01","amended_by":"BGBl. Nr. 175/1983"} -->
+<!-- {"label":"Art. 98","id":"NOR40045810","since":"2004-01-01"} -->
 
 Artikel 98. (1) Alle Gesetzesbeschlüsse der Landtage sind unmittelbar nach der Beschlußfassung des Landtages vor ihrer Kundmachung vom Landeshauptmann dem Bundeskanzleramt bekanntzugeben.
 (2) Wegen Gefährdung von Bundesinteressen kann die Bundesregierung gegen den Gesetzesbeschluß eines Landtages binnen acht Wochen von dem Tag, an dem der Gesetzesbeschluß beim Bundeskanzleramt eingelangt ist, einen mit Gründen versehenen Einspruch erheben. Wenn dem Bund vor Einleitung des Gesetzgebungsverfahrens über den Gesetzesbeschluß Gelegenheit zur Stellungnahme zum zugrunde liegenden Entwurf gegeben worden ist, darf sich der Einspruch nur auf einen behaupteten Eingriff in die Zuständigkeit des Bundes gründen. Im Falle eines Einspruches darf der Gesetzesbeschluß nur kundgemacht werden, wenn ihn der Landtag bei Anwesenheit von mindestens der Hälfte der Mitglieder wiederholt.
@@ -1092,7 +1092,7 @@ Artikel 99. (1) Die durch Landesverfassungsgesetz zu erlassende Landesverfassung
 (2) Ein Landesverfassungsgesetz kann nur bei Anwesenheit der Hälfte der Mitglieder des Landtages und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 
 ## Art. 100
-<!-- {"label":"Art. 100","id":"NOR12010782","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 100","id":"NOR40045811","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 100. (1) Jeder Landtag kann auf Antrag der Bundesregierung mit Zustimmung des Bundesrates vom Bundespräsidenten aufgelöst werden; eine solche Auflösung darf jedoch nur einmal aus dem gleichen Anlaß verfügt werden. Die Zustimmung des Bundesrates muß bei Anwesenheit der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden. An der Abstimmung dürfen die Vertreter des Landes, dessen Landtag aufgelöst werden soll, nicht teilnehmen.
 (2) Im Falle der Auflösung sind nach den Bestimmungen der Landesverfassung binnen drei Wochen Neuwahlen auszuschreiben; die Einberufung des neugewählten Landtages hat binnen vier Wochen nach der Wahl zu erfolgen.
@@ -1106,7 +1106,7 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 (4) Der Landeshauptmann wird vom Bundespräsidenten, die anderen Mitglieder der Landesregierung werden vom Landeshauptmann vor Antritt des Amtes auf die Bundesverfassung angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
 
 ## Art. 102
-<!-- {"label":"Art. 102","id":"NOR40031754","since":"2003-01-01","amended_by":"BGBl. I Nr. 99/2002"} -->
+<!-- {"label":"Art. 102","id":"NOR40045812","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 102. (1) Im Bereich der Länder üben die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Landeshauptmann und die ihm unterstellten Landesbehörden aus (mittelbare Bundesverwaltung). Soweit in Angelegenheiten, die in mittelbarer Bundesverwaltung besorgt werden, Bundesbehörden, insbesondere Bundespolizeidirektionen, mit der Vollziehung betraut sind, unterstehen diese Bundesbehörden in den betreffenden Angelegenheiten dem Landeshauptmann und sind an dessen Weisungen (Artikel 20 Absatz 1) gebunden; ob und inwieweit solche Bundesbehörden mit Akten der Vollziehung betraut werden, bestimmen die Bundesgesetze; sie dürfen, soweit es sich nicht um die Betrauung mit der Vollziehung von im Absatz 2 angeführten Angelegenheiten handelt, nur mit Zustimmung der beteiligten Länder kundgemacht werden.
 (2) Folgende Angelegenheiten können im Rahmen des verfassungsmäßig festgestellten Wirkungsbereiches unmittelbar von Bundesbehörden versehen werden:
@@ -1116,7 +1116,7 @@ Grenzvermarkung, Waren- und Viehverkehr mit dem Ausland, Zollwesen, Regelung und
 (5) Wenn in einem Land in Angelegenheiten der unmittelbaren Bundesverwaltung die sofortige Erlassung von Maßnahmen zur Abwehr eines offenkundigen, nicht wieder gutzumachenden Schadens für die Allgemeinheit zu einer Zeit notwendig wird, zu der die obersten Organe der Verwaltung des Bundes wegen höherer Gewalt dazu nicht in der Lage sind, hat der Landeshauptmann an deren Stelle die Maßnahmen zu treffen.
 
 ## Art. 103
-<!-- {"label":"Art. 103","id":"NOR40000009","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
+<!-- {"label":"Art. 103","id":"NOR40045813","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 103. (1) In den Angelegenheiten der mittelbaren Bundesverwaltung ist der Landeshauptmann an die Weisungen der Bundesregierung sowie der einzelnen Bundesminister gebunden (Artikel 20) und verpflichtet, um die Durchführung solcher Weisungen zu bewirken, auch die ihm in seiner Eigenschaft als Organ des selbständigen Wirkungsbereiches des Landes zu Gebote stehenden Mittel anzuwenden.
 (2) Die Landesregierung kann bei Aufstellung ihrer Geschäftsordnung beschließen, daß einzelne Gruppen von Angelegenheiten der mittelbaren Bundesverwaltung wegen ihres sachlichen Zusammenhanges mit Angelegenheiten des selbständigen Wirkungsbereiches des Landes im Namen des Landeshauptmannes von Mitgliedern der Landesregierung zu führen sind. In diesen Angelegenheiten sind die betreffenden Mitglieder der Landesregierung an die Weisungen des Landeshauptmannes ebenso gebunden (Artikel 20) wie dieser an die Weisungen der Bundesregierung oder der einzelnen Bundesminister.
@@ -1124,13 +1124,13 @@ Artikel 103. (1) In den Angelegenheiten der mittelbaren Bundesverwaltung ist der
 (4) In den Angelegenheiten der mittelbaren Bundesverwaltung endet der administrative Instanzenzug, sofern der Landeshauptmann als Rechtsmittelbehörde zu entscheiden hat und nicht durch Bundesgesetz ausnahmsweise auf Grund der Bedeutung der Angelegenheit ausdrücklich anderes bestimmt ist, beim Landeshauptmann; steht die Entscheidung in erster Instanz dem Landeshauptmann zu, so geht der Instanzenzug in den Angelegenheiten der mittelbaren Bundesverwaltung, wenn nicht bundesgesetzlich anderes bestimmt ist, bis zum zuständigen Bundesminister.
 
 ## Art. 104
-<!-- {"label":"Art. 104","id":"NOR12010784","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 104","id":"NOR40045814","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 104. (1) Die Bestimmungen des Artikels 102 sind auf Einrichtungen zur Besorgung der im Artikel 17 bezeichneten Geschäfte des Bundes nicht anzuwenden.
 (2) Die mit der Verwaltung des Bundesvermögens betrauten Bundesminister können jedoch die Besorgung solcher Geschäfte dem Landeshauptmann und den ihm unterstellten Behörden im Land übertragen. Eine solche Übertragung kann jederzeit ganz oder teilweise widerrufen werden. Inwieweit in besonderen Ausnahmefällen für die bei Besorgung solcher Geschäfte aufgelaufenen Kosten vom Bund ein Ersatz geleistet wird, wird durch Bundesgesetz bestimmt. Art. 103 Abs. 2 und 3 gilt sinngemäß.
 
 ## Art. 105
-<!-- {"label":"Art. 105","id":"NOR12002780","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 105","id":"NOR40045816","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 105. (1) Der Landeshauptmann vertritt das Land. Er trägt in den Angelegenheiten der mittelbaren Bundesverwaltung die Verantwortung gegenüber der Bundesregierung gemäß Artikel 142. Der Landeshauptmann wird durch das von der Landesregierung bestimmte Mitglied der Landesregierung (Landeshauptmann-Stellvertreter) vertreten. Diese Bestellung ist dem Bundeskanzler zur Kenntnis zu bringen. Tritt der Fall der Vertretung ein, so ist das zur Vertretung bestellte Mitglied der Landesregierung bezüglich der Angelegenheiten der mittelbaren Bundesverwaltung gleichfalls der Bundesregierung gemäß Artikel 142 verantwortlich. Der Geltendmachung einer solchen Verantwortung des Landeshauptmannes oder des ihn vertretenden Mitgliedes der Landesregierung steht die Immunität nicht im Weg. Ebenso steht die Immunität auch nicht der Geltendmachung der Verantwortung eines Mitgliedes der Landesregierung im Falle des Artikels 103, Absatz 3, im Weg.
 (2) Die Mitglieder der Landesregierung sind dem Landtag gemäß Artikel 142 verantwortlich.
@@ -1142,13 +1142,13 @@ Artikel 105. (1) Der Landeshauptmann vertritt das Land. Er trägt in den Angeleg
 Artikel 106. Zur Leitung des inneren Dienstes des Amtes der Landesregierung wird ein rechtskundiger Verwaltungsbeamter als Landesamtsdirektor bestellt. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
 
 ## Art. 108
-<!-- {"label":"Art. 108","id":"NOR12008924","since":"1978-01-01","amended_by":"BGBl. Nr. 539/1977"} -->
+<!-- {"label":"Art. 108","id":"NOR40045817","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 B. Die Bundeshauptstadt Wien.
 Artikel 108. Für die Bundeshauptstadt Wien als Land hat der Gemeinderat auch die Funktion des Landtages, der Stadtsenat auch die Funktion der Landesregierung, der Bürgermeister auch die Funktion des Landeshauptmannes, der Magistrat auch die Funktion des Amtes der Landesregierung und der Magistratsdirektor auch die Funktion des Landesamtsdirektors.
 
 ## Art. 109
-<!-- {"label":"Art. 109","id":"NOR12007837","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 109","id":"NOR40045818","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 109. In den Angelegenheiten der mittelbaren Bundesverwaltung geht der Instanzenzug, soweit ein solcher nicht durch Bundesgesetz ausgeschlossen ist, im Lande Wien vom Magistrat als Bezirksverwaltungsbehörde oder, soweit in erster Instanz Bundesbehörden mit der Vollziehung betraut sind (Artikel 102 Absatz 1 zweiter Satz), von diesen an den Bürgermeister als Landeshauptmann; im übrigen gilt Artikel 103 Absatz 4.
 
@@ -1158,13 +1158,13 @@ Artikel 109. In den Angelegenheiten der mittelbaren Bundesverwaltung geht der In
 Artikel 111. In den Angelegenheiten des Bauwesens und des Abgabenwesens steht die Entscheidung in oberster Instanz besonderen Kollegialbehörden zu. Die Zusammensetzung und Bestellung dieser Kollegialbehörden wird landesgesetzlich geregelt.
 
 ## Art. 112
-<!-- {"label":"Art. 112","id":"NOR12015134","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 112","id":"NOR40045819","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 112.
 Nach Maßgabe der Art. 108 bis 111 gelten für die Bundeshauptstadt Wien im übrigen die Bestimmungen des Abschnittes C dieses Hauptstückes mit Ausnahme des Art. 117 Abs. 6 zweiter Satz, des Art. 119 Abs. 4 und des Art. 119a. Art. 142 Abs. 2 lit. e findet auch auf die Führung des vom Bund der Bundeshauptstadt Wien übertragenen Wirkungsbereiches Anwendung.
 
 ## Art. 115
-<!-- {"label":"Art. 115","id":"NOR12017362","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 115","id":"NOR40045820","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 C. Gemeinden.
 Artikel 115.
@@ -1173,7 +1173,7 @@ Artikel 115.
 (3) Der Österreichische Gemeindebund und der Österreichische Städtebund sind berufen, die Interessen der Gemeinden zu vertreten.
 
 ## Art. 116
-<!-- {"label":"Art. 116","id":"NOR12010786","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 116","id":"NOR40045821","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 116.
 (1) Jedes Land gliedert sich in Gemeinden. Die Gemeinde ist Gebietskörperschaft mit dem Recht auf Selbstverwaltung und zugleich Verwaltungssprengel. Jedes Grundstück muß zu einer Gemeinde gehören.
@@ -1182,7 +1182,7 @@ Artikel 116.
 (4) (Anm.: Aufgehoben durch Art. I Z 14 BVG, BGBl. Nr. 490/1984.)
 
 ## Art. 116a
-<!-- {"label":"Art. 116a","id":"NOR12010787","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 116a","id":"NOR40045822","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches können sich Gemeinden durch Vereinbarung zu Gemeindeverbänden zusammenschließen. Eine solche Vereinbarung bedarf der Genehmigung der Aufsichtsbehörde. Die Genehmigung ist durch Verordnung zu erteilen, wenn eine dem Gesetz entsprechende Vereinbarung der beteiligten Gemeinden vorliegt und die Bildung des Gemeindeverbandes
 - 1. im Falle der Besorgung von Aufgaben der Hoheitsverwaltung die Funktion der beteiligten Gemeinden als Selbstverwaltungskörper nicht gefährdet,
@@ -1193,7 +1193,7 @@ Art. 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches k�
 (5) Die Zuständigkeit zur Regelung der von den Gemeindeverbänden zu besorgenden Angelegenheiten bestimmt sich nach den allgemeinen Vorschriften dieses Bundesverfassungsgesetzes.
 
 ## Art. 117
-<!-- {"label":"Art. 117","id":"NOR12016021","since":"1996-11-30","amended_by":"BGBl. Nr. 659/1996"} -->
+<!-- {"label":"Art. 117","id":"NOR40045823","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 **Artikel117.**
 (1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
@@ -1209,7 +1209,7 @@ Art. 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches k�
 (8) In Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann der Landesgesetzgeber die unmittelbare Teilnahme und Mitwirkung der zum Gemeinderat Wahlberechtigten vorsehen.
 
 ## Art. 118
-<!-- {"label":"Art. 118","id":"NOR12017363","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 118","id":"NOR40045824","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 118.
 (1) Der Wirkungsbereich der Gemeinde ist ein eigener und ein vom Bund oder vom Land übertragener.
@@ -1234,14 +1234,14 @@ Artikel 118.
 (8) Die Errichtung eines Gemeindewachkörpers oder eine Änderung seiner Organisation ist der Bundesregierung anzuzeigen.
 
 ## Art. 118a
-<!-- {"label":"Art. 118a","id":"NOR12017364","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 118a","id":"NOR40045825","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 118a
 (1) Durch Bundes- oder Landesgesetz kann bestimmt werden, daß die Angehörigen eines Gemeindewachkörpers mit Zustimmung der Gemeinde zur Besorgung des Exekutivdienstes für die zuständige Behörde ermächtigt werden können.
 (2) Mit Zustimmung der Gemeinde kann die Bezirksverwaltungsbehörde Angehörige eines Gemeindewachkörpers ermächtigen, an der Handhabung des Verwaltungsstrafgesetzes im selben Umfang mitzuwirken wie die übrigen Organe des öffentlichen Sicherheitsdienstes. Diese Ermächtigung kann nur erteilt werden, soweit die Organe des öffentlichen Sicherheitsdienstes in der den Gegenstand des Verwaltungsstrafverfahrens bildenden Angelegenheit die Einhaltung der Verwaltungsvorschriften zu überwachen haben oder soweit diese Angelegenheit im Wirkungsbereich der Gemeinde zu besorgen ist.
 
 ## Art. 119
-<!-- {"label":"Art. 119","id":"NOR12006288","since":"1963-11-22","amended_by":"BGBl. Nr. 267/1963"} -->
+<!-- {"label":"Art. 119","id":"NOR40045826","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 119.
 (1) Der übertragene Wirkungsbereich umfaßt die Angelegenheiten, die die Gemeinde nach Maßgabe der Bundesgesetze im Auftrag und nach den Weisungen des Bundes oder nach Maßgabe der Landesgesetze im Auftrag und nach den Weisungen des Landes zu besorgen hat.
@@ -1250,7 +1250,7 @@ Artikel 119.
 (4) Wegen Gesetzesverletzung sowie wegen Nichtbefolgung einer Verordnung oder einer Weisung können die in den Absätzen 2 und 3 genannten Organe, soweit ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt, wenn sie auf dem Gebiet der Bundesvollziehung tätig waren, vom Landeshauptmann, wenn sie auf dem Gebiet der Landesvollziehung tätig waren, von der Landesregierung ihres Amtes verlustig erklärt werden. Die allfällige Mitgliedschaft einer solchen Person zum Gemeinderat wird hiedurch nicht berührt.
 
 ## Art. 119a
-<!-- {"label":"Art. 119a","id":"NOR12010790","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 119a","id":"NOR40045827","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 119a.
 (1) Der Bund und das Land üben das Aufsichtsrecht über die Gemeinde dahin aus, daß diese bei Besorgung des eigenen Wirkungsbereiches die Gesetze und Verordnungen nicht verletzt, insbesondere ihren Wirkungsbereich nicht überschreitet und die ihr gesetzlich obliegenden Aufgaben erfüllt.
@@ -1270,7 +1270,7 @@ Artikel 119a.
 Artikel 120. Die Zusammenfassung von Ortsgemeinden zu Gebietsgemeinden, deren Einrichtung nach dem Muster der Selbstverwaltung sowie die Festsetzung weiterer Grundsätze für die Organisation der allgemeinen staatlichen Verwaltung in den Ländern ist Sache der Bundesverfassungsgesetzgebung; die Ausführung obliegt der Landesgesetzgebung. Die Regelung der Zuständigkeit in Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Bediensteten der Gebietsgemeinden ist Sache der Bundesverfassungsgesetzgebung.
 
 ## Art. 121
-<!-- {"label":"Art. 121","id":"NOR12012634","since":"1990-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 121","id":"NOR40045828","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Fünftes Hauptstück.
 Rechnungs- und Gebarungskontrolle.
@@ -1289,13 +1289,13 @@ Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat. Er ist
 (5) Der Präsident des Rechnungshofes darf keinem allgemeinen Vertretungskörper angehören und in den letzten vier Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
 
 ## Art. 123
-<!-- {"label":"Art. 123","id":"NOR12015137","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 123","id":"NOR40045829","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 123. (1) Der Präsident des Rechnungshofes ist hinsichtlich der Verantwortlichkeit den Mitgliedern der Bundesregierung oder den Mitgliedern der in Betracht kommenden Landesregierung gleichgestellt, je nachdem der Rechnungshof als Organ des Nationalrates oder eines Landtages tätig ist.
 (2) Er kann durch Beschluß des Nationalrates abberufen werden.
 
 ## Art. 123a
-<!-- {"label":"Art. 123a","id":"NOR12015138","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 123a","id":"NOR40045830","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 123a. (1) Der Präsident des Rechnungshofes ist berechtigt, an den Verhandlungen über die Berichte des Rechnungshofes, die Bundesrechnungsabschlüsse, Anträge betreffend die Durchführung besonderer Akte der Gebarungsüberprüfung durch den Rechnungshof und die den Rechnungshof betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes im Nationalrat sowie in seinen Ausschüssen (Unterausschüssen) teilzunehmen.
 (2) Der Präsident des Rechnungshofes hat nach den näheren Bestimmungen des Bundesgesetzes über die Geschäftsordnung des Nationalrates das Recht, auf sein Verlangen in den Verhandlungen zu den in Absatz 1 angeführten Gegenständen jedesmal gehört zu werden.
@@ -1307,7 +1307,7 @@ Artikel 124. (1) Der Präsident des Rechnungshofes wird im Falle seiner Verhinde
 (2) Im Falle der Stellvertretung des Präsidenten gelten für den Stellvertreter die Bestimmungen des Art. 123 Abs. 1.
 
 ## Art. 125
-<!-- {"label":"Art. 125","id":"NOR12017365","since":"1999-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 125","id":"NOR40045831","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 125. (1) Die Beamten des Rechnungshofes ernennt auf Vorschlag und unter Gegenzeichnung des Präsidenten des Rechnungshofes der Bundespräsident; das gleiche gilt für die Verleihung der Amtstitel. Doch kann der Bundespräsident den Präsidenten des Rechnungshofes ermächtigen, Beamte bestimmter Kategorien zu ernennen.
 (2) Die Hilfskräfte ernennt der Präsident des Rechnungshofes.
@@ -1319,12 +1319,12 @@ Artikel 125. (1) Die Beamten des Rechnungshofes ernennt auf Vorschlag und unter 
 Artikel 126. Kein Mitglied des Rechnungshofes darf an der Leitung und Verwaltung von Unternehmungen beteiligt sein, die der Kontrolle durch den Rechnungshof unterliegen. Ebensowenig darf ein Mitglied des Rechnungshofes an der Leitung und Verwaltung sonstiger auf Gewinn gerichteter Unternehmungen teilnehmen.
 
 ## Art. 126a
-<!-- {"label":"Art. 126a","id":"NOR12014186","since":"1993-07-31","amended_by":"BGBl. Nr. 508/1993"} -->
+<!-- {"label":"Art. 126a","id":"NOR40045832","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 126a. Entstehen zwischen dem Rechnungshof und einem Rechtsträger (Art. 121 Abs. 1) Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes regeln, so entscheidet auf Antrag der Bundesregierung oder einer Landesregierung oder des Rechnungshofes der Verfassungsgerichtshof. Alle Rechtsträger sind verpflichtet, entsprechend der Rechtsanschauung des Verfassungsgerichtshofes eine Überprüfung durch den Rechnungshof zu ermöglichen. Die Exekution dieser Verpflichtung wird von den ordentlichen Gerichten durchgeführt. Das Verfahren wird durch Bundesgesetz geregelt.
 
 ## Art. 126b
-<!-- {"label":"Art. 126b","id":"NOR40000010","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
+<!-- {"label":"Art. 126b","id":"NOR40045833","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 126b. (1) Der Rechnungshof hat die gesamte Staatswirtschaft des Bundes, ferner die Gebarung von Stiftungen, Fonds und Anstalten zu überprüfen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind.
 (2) Der Rechnungshof überprüft weiter die Gebarung von Unternehmungen, an denen der Bund allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern mit mindestens 50 v. H. des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die der Bund allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Einer solchen finanziellen Beteiligung ist die Beherrschung von Unternehmungen durch andere finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen gleichzuhalten. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen.
@@ -1333,18 +1333,18 @@ Artikel 126b. (1) Der Rechnungshof hat die gesamte Staatswirtschaft des Bundes, 
 (5) Die Überprüfung des Rechnungshofes hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu erstrecken.
 
 ## Art. 126c
-<!-- {"label":"Art. 126c","id":"NOR12003725","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+<!-- {"label":"Art. 126c","id":"NOR40045875","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 126c. Der Rechnungshof ist befugt, die Gebarung der Träger der Sozialversicherung zu überprüfen.
 
 ## Art. 126d
-<!-- {"label":"Art. 126d","id":"NOR12011530","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
+<!-- {"label":"Art. 126d","id":"NOR40045834","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 126d. (1) Der Rechnungshof erstattet dem Nationalrat über seine Tätigkeit im vorausgegangenen Jahr spätestens bis 31. Dezember jeden Jahres Bericht. Überdies kann der Rechnungshof über einzelne Wahrnehmungen jederzeit unter allfälliger Antragstellung an den Nationalrat berichten. Der Rechnungshof hat jeden Bericht gleichzeitig mit der Vorlage an den Nationalrat dem Bundeskanzler mitzuteilen. Die Berichte des Rechnungshofes sind nach Vorlage an den Nationalrat zu veröffentlichen.
 (2) Für die Verhandlung der Berichte des Rechnungshofes wird im Nationalrat ein ständiger Ausschuß eingesetzt. Bei der Einsetzung ist der Grundsatz der Verhältniswahl einzuhalten.
 
 ## Art. 127
-<!-- {"label":"Art. 127","id":"NOR12012636","since":"1990-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 127","id":"NOR40045835","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 127. (1) Der Rechnungshof hat die in den selbständigen Wirkungsbereich der Länder fallende Gebarung sowie die Gebarung von Stiftungen, Fonds und Anstalten zu überprüfen, die von Organen eines Landes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen eines Landes bestellt sind. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken; sie umfaßt jedoch nicht die für die Gebarung maßgebenden Beschlüsse der verfassungsmäßig zuständigen Vertretungskörper.
 (2) Die Landesregierungen haben alljährlich die Voranschläge und Rechnungsabschlüsse dem Rechnungshof zu übermitteln.
@@ -1356,7 +1356,7 @@ Artikel 127. (1) Der Rechnungshof hat die in den selbständigen Wirkungsbereich 
 (8) Die Bestimmungen dieses Artikels gelten auch für die Überprüfung der Gebarung der Stadt Wien, wobei an die Stelle des Landtages der Gemeinderat und an Stelle der Landesregierung der Stadtsenat tritt.
 
 ## Art. 127a
-<!-- {"label":"Art. 127a","id":"NOR12012637","since":"1990-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 127a","id":"NOR40045836","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 127a. (1) Der Kontrolle durch den Rechnungshof unterliegt die Gebarung der Gemeinden mit mindestens 20.000 Einwohnern sowie die Gebarung von Stiftungen, Fonds und Anstalten, die von Organen einer Gemeinde oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen einer Gemeinde bestellt sind. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken.
 (2) Die Bürgermeister haben alljährlich die Voranschläge und Rechnungsabschlüsse dem Rechnungshof und gleichzeitig der Landesregierung zu übermitteln.
@@ -1368,7 +1368,7 @@ Artikel 127a. (1) Der Kontrolle durch den Rechnungshof unterliegt die Gebarung d
 (8) Die für die Überprüfung der Gebarung der Gemeinden mit mindestens 20.000 Einwohnern geltenden Bestimmungen sind bei der Überprüfung der Gebarung der Gemeindeverbände sinngemäß anzuwenden.
 
 ## Art. 127b
-<!-- {"label":"Art. 127b","id":"NOR40000013","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
+<!-- {"label":"Art. 127b","id":"NOR40045837","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 127b. (1) Der Rechnungshof ist befugt, die Gebarung der gesetzlichen beruflichen Vertretungen zu überprüfen.
 (2) Die gesetzlichen beruflichen Vertretungen haben dem Rechnungshof alljährlich den Voranschlag und den Rechnungsabschluß zu übermitteln.
@@ -1376,7 +1376,7 @@ Artikel 127b. (1) Der Rechnungshof ist befugt, die Gebarung der gesetzlichen ber
 (4) Der Rechnungshof hat das Ergebnis seiner Überprüfung dem Vorsitzenden des satzungsgebenden Organs (Vertretungskörpers) der gesetzlichen beruflichen Vertretung bekanntzugeben. Dieser hat das Ergebnis der Überprüfung samt einer allfälligen Stellungnahme dazu dem satzungsgebenden Organ (Vertretungskörper) der gesetzlichen beruflichen Vertretung vorzulegen. Der Rechnungshof hat das Ergebnis der Überprüfung gleichzeitig auch der zur obersten Aufsicht über die gesetzliche berufliche Vertretung zuständigen Behörde mitzuteilen. Die Berichte des Rechnungshofes sind nach Vorlage an das satzungsgebende Organ (den Vertretungskörper) zu veröffentlichen.
 
 ## Art. 127c
-<!-- {"label":"Art. 127c","id":"NOR12017597","since":"1999-08-01","amended_by":"BGBl. I Nr. 148/1999"} -->
+<!-- {"label":"Art. 127c","id":"NOR40045838","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 127c
 Schaffen die Länder für ihren Bereich dem Rechnungshof gleichartige Einrichtungen, so kann durch Landesverfassungsgesetz eine dem Art. 126a erster Satz entsprechende Regelung getroffen werden. Art. 126a zweiter bis vierter Satz gilt auch in diesem Fall.
@@ -1387,14 +1387,14 @@ Schaffen die Länder für ihren Bereich dem Rechnungshof gleichartige Einrichtun
 Artikel 128. Die näheren Bestimmungen über die Einrichtung und Tätigkeit des Rechnungshofes werden durch Bundesgesetz getroffen.
 
 ## Art. 129
-<!-- {"label":"Art. 129","id":"NOR12016146","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/1997"} -->
+<!-- {"label":"Art. 129","id":"NOR40045839","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Sechstes Hauptstück.
 Garantien der Verfassung und Verwaltung.
 Artikel 129. Zur Sicherung der Gesetzmäßigkeit der gesamten öffentlichen Verwaltung sind die unabhängigen Verwaltungssenate und der Verwaltungsgerichtshof in Wien berufen.
 
 ## Art. 129a
-<!-- {"label":"Art. 129a","id":"NOR12012639","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 129a","id":"NOR40045840","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 A. Unabhängige Verwaltungssenate in den Ländern
 Artikel 129a. (1) Die unabhängigen Verwaltungssenate erkennen nach Erschöpfung des administrativen Instanzenzuges, sofern ein solcher in Betracht kommt,
@@ -1406,7 +1406,7 @@ Artikel 129a. (1) Die unabhängigen Verwaltungssenate erkennen nach Erschöpfung
 (3) Art. 89 gilt sinngemäß auch für die unabhängigen Verwaltungssenate.
 
 ## Art. 129b
-<!-- {"label":"Art. 129b","id":"NOR12012640","since":"1991-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 129b","id":"NOR40045841","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 129b. (1) Die unabhängigen Verwaltungssenate bestehen aus einem Vorsitzenden, einem Stellvertretenden Vorsitzenden und der erforderlichen Zahl von sonstigen Mitgliedern. Ihre Mitglieder werden von der Landesregierung für mindestens sechs Jahre ernannt. Wenigstens der vierte Teil der Mitglieder soll aus Berufsstellungen im Bund entnommen werden.
 (2) Die Mitglieder der unabhängigen Verwaltungssenate sind bei Besorgung der ihnen nach den Art. 129a und 129b zukommenden Aufgaben an keine Weisungen gebunden. Die Geschäfte sind auf die Mitglieder der unabhängigen Verwaltungssenate für die landesgesetzlich bestimmte Zeit im voraus zu verteilen; eine nach dieser Einteilung einem Mitglied eines unabhängigen Verwaltungssenates zufallende Sache darf ihm nur im Falle der Behinderung durch Verfügung des Vorsitzenden abgenommen werden.
@@ -1416,7 +1416,7 @@ Artikel 129b. (1) Die unabhängigen Verwaltungssenate bestehen aus einem Vorsitz
 (6) Die Organisation der unabhängigen Verwaltungssenate sowie das Dienstrecht ihrer Mitglieder werden durch Landesgesetze, das Verfahren durch Bundesgesetz geregelt.
 
 ## Art. 129c
-<!-- {"label":"Art. 129c","id":"NOR12017598","since":"1999-08-01","amended_by":"BGBl. I Nr. 148/1999"} -->
+<!-- {"label":"Art. 129c","id":"NOR40046320","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 B. Unabhängiger Bundesasylsenat
 Artikel 129c. (1) Durch Bundesgesetz kann ein weiterer unabhängiger Verwaltungssenat als oberste Berufungsbehörde in Asylsachen eingerichtet werden (unabhängiger Bundesasylsenat).
@@ -1428,7 +1428,7 @@ Artikel 129c. (1) Durch Bundesgesetz kann ein weiterer unabhängiger Verwaltungs
 (7) Die näheren Bestimmungen werden durch Bundesgesetz getroffen. Darin wird insbesondere geregelt, in welchen Angelegenheiten der Senat durch mehrere und in welchen Angelegenheiten er durch einzelne Mitglieder entscheidet.
 
 ## Art. 130
-<!-- {"label":"Art. 130","id":"NOR12016148","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/1997"} -->
+<!-- {"label":"Art. 130","id":"NOR40045842","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 C. Verwaltungsgerichtshof
 Artikel 130. (1) Der Verwaltungsgerichtshof erkennt über Beschwerden, womit
@@ -1438,7 +1438,7 @@ behauptet wird. Der Verwaltungsgerichtshof erkennt außerdem über Beschwerden g
 (2) Rechtswidrigkeit liegt nicht vor, soweit die Gesetzgebung von einer bindenden Regelung des Verhaltens der Verwaltungsbehörde absieht und die Bestimmung dieses Verhaltens der Behörde selbst überläßt, die Behörde aber von diesem freien Ermessen im Sinne des Gesetzes Gebrauch gemacht hat.
 
 ## Art. 131
-<!-- {"label":"Art. 131","id":"NOR40031755","since":"2003-01-01","amended_by":"BGBl. I Nr. 99/2002"} -->
+<!-- {"label":"Art. 131","id":"NOR40045843","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtswidrigkeit Beschwerde erheben:
 - 1. wer durch den Bescheid in seinen Rechten verletzt zu sein behauptet, nach Erschöpfung des Instanzenzuges;
@@ -1453,7 +1453,7 @@ Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtsw
 Artikel 132. Beschwerde wegen Verletzung der Entscheidungspflicht durch Verwaltungsbehörden einschließlich der unabhängigen Verwaltungssenate kann erheben, wer im Verwaltungsverfahren als Partei zur Geltendmachung der Entscheidungspflicht berechtigt war. In Verwaltungsstrafsachen ist eine Beschwerde wegen Verletzung der Entscheidungspflicht nicht zulässig; dies gilt nicht für Privatanklage- und für Finanzstrafsachen.
 
 ## Art. 133
-<!-- {"label":"Art. 133","id":"NOR12007995","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 133","id":"NOR40046334","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 133. Ausgeschlossen von der Zuständigkeit des Verwaltungsgerichtshofes sind:
 - 1. die Angelegenheiten, die zur Zuständigkeit des Verfassungsgerichtshofes gehören;
@@ -1462,7 +1462,7 @@ Artikel 133. Ausgeschlossen von der Zuständigkeit des Verwaltungsgerichtshofes 
 - 4. die Angelegenheiten, über die in oberster Instanz die Entscheidung einer Kollegialbehörde zusteht, wenn nach dem die Einrichtung dieser Behörde regelnden Bundes- oder Landesgesetz unter den Mitgliedern sich wenigstens ein Richter befindet, auch die übrigen Mitglieder in Ausübung dieses Amtes an keine Weisungen gebunden sind, die Bescheide der Behörde nicht der Aufhebung oder Abänderung im Verwaltungsweg unterliegen und nicht, ungeachtet des Zutreffens dieser Bedingungen, die Anrufung des Verwaltungsgerichtshofes ausdrücklich für zulässig erklärt ist.
 
 ## Art. 134
-<!-- {"label":"Art. 134","id":"NOR12003569","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
+<!-- {"label":"Art. 134","id":"NOR40045844","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 134. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten und der erforderlichen Zahl von sonstigen Mitgliedern (Senatspräsidenten und Räten).
 (2) Den Präsidenten, den Vizepräsidenten und die übrigen Mitglieder des Verwaltungsgerichtshofes ernennt der Bundespräsident auf Vorschlag der Bundesregierung. Die Bundesregierung erstattet ihre Vorschläge, soweit es sich nicht um die Stelle des Präsidenten oder des Vizepräsidenten handelt, auf Grund von Dreiervorschlägen der Vollversammlung des Verwaltungsgerichtshofes.
@@ -1472,7 +1472,7 @@ Artikel 134. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, eine
 (6) Alle Mitglieder des Verwaltungsgerichtshofes sind berufsmäßig angestellte Richter. Die Bestimmungen des Artikels 87, Abs. (1) und (2), und des Artikels 88, Abs. (2), finden auf sie Anwendung. Am 31. Dezember des Jahres, in dem sie das 65. Lebensjahr vollenden, treten die Mitglieder des Verwaltungsgerichtshofes kraft Gesetzes in den dauernden Ruhestand.
 
 ## Art. 135
-<!-- {"label":"Art. 135","id":"NOR12008242","since":"1976-07-01","amended_by":"BGBl. Nr. 302/1975"} -->
+<!-- {"label":"Art. 135","id":"NOR40045845","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 135. (1) Der Verwaltungsgerichtshof erkennt in Senaten, die von der Vollversammlung aus den Mitgliedern des Gerichtshofes zu bilden sind.
 (2) Die Geschäfte sind durch die Vollversammlung auf die Senate für die durch Bundesgesetz bestimmte Zeit im voraus zu verteilen.
@@ -1480,12 +1480,12 @@ Art. 135. (1) Der Verwaltungsgerichtshof erkennt in Senaten, die von der Vollver
 (4) Art. 89 gilt sinngemäß auch für den Verwaltungsgerichtshof.
 
 ## Art. 136
-<!-- {"label":"Art. 136","id":"NOR12006427","since":"1964-08-19","amended_by":"BGBl. Nr. 212/1964"} -->
+<!-- {"label":"Art. 136","id":"NOR40045846","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 136. Die näheren Bestimmungen über Einrichtung, Aufgabenkreis und Verfahren des Verwaltungsgerichtshofes werden durch ein besonderes Bundesgesetz und auf Grund dieses durch eine von der Vollversammlung zu beschließende Geschäftsordnung geregelt.
 
 ## Art. 137
-<!-- {"label":"Art. 137","id":"NOR12016149","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/1997"} -->
+<!-- {"label":"Art. 137","id":"NOR40045882","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 D. Verfassungsgerichtshof
 Artikel 137. Der Verfassungsgerichtshof erkennt über vermögensrechtliche Ansprüche an den Bund, die Länder, die Bezirke, die Gemeinden und Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen, noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind.
@@ -1500,13 +1500,13 @@ Artikel 138. (1) Der Verfassungsgerichtshof erkennt ferner über Kompetenzkonfli
 (2) Der Verfassungsgerichtshof stellt weiters auf Antrag der Bundesregierung oder einer Landesregierung fest, ob ein Akt der Gesetzgebung oder Vollziehung in die Zuständigkeit des Bundes oder der Länder fällt.
 
 ## Art. 138a
-<!-- {"label":"Art. 138a","id":"NOR12007984","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 138a","id":"NOR40045847","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 138a. (1) Auf Antrag der Bundesregierung oder einer beteiligten Landesregierung stellt der Verfassungsgerichtshof fest, ob eine Vereinbarung im Sinne des Artikels 15a Absatz 1 vorliegt und ob von einem Land oder dem Bund die aus einer solchen Vereinbarung folgenden Verpflichtungen, soweit es sich nicht um vermögensrechtliche Ansprüche handelt, erfüllt worden sind.
 (2) Wenn es in einer Vereinbarung im Sinne des Artikels 15a Absatz 2 vorgesehen ist, stellt der Verfassungsgerichtshof ferner auf Antrag einer beteiligten Landesregierung fest, ob eine solche Vereinbarung vorliegt und ob die aus einer solchen Vereinbarung folgenden Verpflichtungen, soweit es sich nicht um vermögensrechtliche Ansprüche handelt, erfüllt worden sind.
 
 ## Art. 139
-<!-- {"label":"Art. 139","id":"NOR12016022","since":"1996-11-30","amended_by":"BGBl. Nr. 659/1996"} -->
+<!-- {"label":"Art. 139","id":"NOR40045848","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 139. (1) Der Verfassungsgerichtshof erkennt über Gesetzwidrigkeit von Verordnungen einer Bundes- oder Landesbehörde auf Antrag eines Gerichtes oder eines unabhängigen Verwaltungssenates, sofern aber der Verfassungsgerichtshof eine solche Verordnung in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Gesetzwidrigkeit von Verordnungen einer Landesbehörde auch auf Antrag der Bundesregierung und über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde auch auf Antrag einer Landesregierung und über Gesetzwidrigkeit von Verordnungen einer Gemeindeaufsichtsbehörde nach Art. 119a Abs. 6 auch auf Antrag der betreffenden Gemeinde. Er erkennt ferner über die Gesetzwidrigkeit von Verordnungen auf Antrag einer Person, die unmittelbar durch diese Gesetzwidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
 (2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof eine Verordnung anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Gesetzmäßigkeit der Verordnung dennoch fortzusetzen.
@@ -1521,12 +1521,12 @@ wurde, so hat er die ganze Verordnung als gesetzwidrig aufzuheben. Dies gilt nic
 (6) Ist eine Verordnung wegen Gesetzwidrigkeit aufgehoben worden oder hat der Verfassungsgerichtshof gemäß Abs. 4 ausgesprochen, daß eine Verordnung gesetzwidrig war, so sind alle Gerichte und Verwaltungsbehörden an den Spruch des Verfassungsgerichtshofes gebunden. Auf die vor der Aufhebung verwirklichten Tatbestände mit Ausnahme des Anlaßfalles ist jedoch die Verordnung weiterhin anzuwenden, sofern der Verfassungsgerichtshof nicht in seinem aufhebenden Erkenntnis anderes ausspricht. Hat der Verfassungsgerichtshof in seinem aufhebenden Erkenntnis eine Frist gemäß Abs. 5 gesetzt, so ist die Verordnung auf alle bis zum Ablauf dieser Frist verwirklichten Tatbestände mit Ausnahme des Anlaßfalles anzuwenden.
 
 ## Art. 139a
-<!-- {"label":"Art. 139a","id":"NOR12010021","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 139a","id":"NOR40045883","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 139a. Der Verfassungsgerichtshof erkennt über die Frage, ob bei der Wiederverlautbarung einer Rechtsvorschrift die Grenzen der erteilten Ermächtigung überschritten wurden, auf Antrag eines Gerichtes; sofern aber die Wiederverlautbarung der Rechtsvorschrift die Voraussetzung eines Erkenntnisses des Verfassungsgerichtshofes selbst bildet, von Amts wegen; bei Rechtsvorschriften, die vom Bund wiederverlautbart wurden, auch auf Antrag einer Landesregierung, bei Rechtsvorschriften, die von einem Land wiederverlautbart wurden, auch auf Antrag der Bundesregierung. Er erkennt ferner über die Frage, ob bei der Wiederverlautbarung einer Rechtsvorschrift die Grenzen der erteilten Ermächtigung überschritten wurden, auf Antrag einer Person, die dadurch unmittelbar in ihren Rechten verletzt zu sein behauptet, sofern die wiederverlautbarte Rechtsvorschrift ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist. Art. 89 Abs. 2, 3 und 5 sowie Art. 139 Abs. 2 bis 6 sind sinngemäß anzuwenden.
 
 ## Art. 140
-<!-- {"label":"Art. 140","id":"NOR12013669","since":"1992-06-06","amended_by":"BGBl. Nr. 276/1992"} -->
+<!-- {"label":"Art. 140","id":"NOR40045849","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit eines Bundes- oder Landesgesetzes auf Antrag des Verwaltungsgerichtshofes, des Obersten Gerichtshofes, eines zur Entscheidung in zweiter Instanz berufenen Gerichtes oder eines unabhängigen Verwaltungssenates, sofern aber der Verfassungsgerichtshof ein solches Gesetz in einer anhängigen Rechtssache anzuwenden hätte, von Amts wegen. Er erkennt über Verfassungswidrigkeit von Landesgesetzen auch auf Antrag der Bundesregierung und über Verfassungswidrigkeit von Bundesgesetzen auch auf Antrag einer Landesregierung, eines Drittels der Mitglieder des Nationalrates oder eines Drittels der Mitglieder des Bundesrates. Durch Landesverfassungsgesetz kann bestimmt werden, daß ein solches Antragsrecht hinsichtlich der Verfassungswidrigkeit von Landesgesetzen auch einem Drittel der Mitglieder des Landtages zusteht. Der Verfassungsgerichtshof erkennt ferner über Verfassungswidrigkeit von Gesetzen auf Antrag einer Person, die unmittelbar durch diese Verfassungswidrigkeit in ihren Rechten verletzt zu sein behauptet, sofern das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für diese Person wirksam geworden ist; für solche Anträge gilt Art. 89 Abs. 3 sinngemäß.
 (2) Wird in einer beim Verfassungsgerichtshof anhängigen Rechtssache, in der der Verfassungsgerichtshof ein Gesetz anzuwenden hat, die Partei klaglos gestellt, so ist ein bereits eingeleitetes Verfahren zur Prüfung der Verfassungsmäßigkeit des Gesetzes dennoch fortzusetzen.
@@ -1537,13 +1537,13 @@ Art. 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit ein
 (7) Ist ein Gesetz wegen Verfassungswidrigkeit aufgehoben worden oder hat der Verfassungsgerichtshof gemäß Abs. 4 ausgesprochen, daß ein Gesetz verfassungswidrig war, so sind alle Gerichte und Verwaltungsbehörden an den Spruch des Verfassungsgerichtshofes gebunden. Auf die vor der Aufhebung verwirklichten Tatbestände mit Ausnahme des Anlaßfalles ist jedoch das Gesetz weiterhin anzuwenden, sofern der Verfassungsgerichtshof nicht in seinem aufhebenden Erkenntnis anderes ausspricht. Hat der Verfassungsgerichtshof in seinem aufhebenden Erkenntnis eine Frist gemäß Abs. 5 gesetzt, so ist das Gesetz auf alle bis zum Ablauf dieser Frist verwirklichten Tatbestände mit Ausnahme des Anlaßfalles anzuwenden.
 
 ## Art. 140a
-<!-- {"label":"Art. 140a","id":"NOR12012647","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 140a","id":"NOR40045850","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 140a. (1) Der Verfassungsgerichtshof erkennt über die Rechtswidrigkeit von Staatsverträgen. Dabei ist auf die mit Genehmigung des Nationalrates gemäß Art. 50 abgeschlossenen Staatsverträge und die gesetzändernden oder gesetzesergänzenden Staatsverträge gemäß Art. 16 Abs. 1 der Art. 140, auf alle anderen Staatsverträge der Art. 139 mit der Maßgabe anzuwenden, daß Staatsverträge, deren Gesetz- oder Verfassungswidrigkeit der Verfassungsgerichtshof feststellt, vom Tage der Kundmachung des Erkenntnisses an von den zu ihrer Vollziehung berufenen Organen nicht anzuwenden sind, wenn der Verfassungsgerichtshof nicht eine Frist bestimmt, innerhalb welcher ein solcher Staatsvertrag weiter anzuwenden ist. Diese Frist darf bei den in Art. 50 bezeichneten Staatsverträgen und bei den Staatsverträgen gemäß Art. 16 Abs. 1, die gesetzändernd oder gesetzesergänzend sind, zwei Jahre, bei allen anderen Staatsverträgen ein Jahr nicht überschreiten.
 (2) Stellt der Verfassungsgerichtshof die Gesetz- oder Verfassungswidrigkeit eines Staatsvertrages fest, der durch Erlassung von Gesetzen oder Verordnungen zu erfüllen ist, so erlischt die Wirksamkeit des Genehmigungsbeschlusses oder der Anordnung, den Staatsvertrag durch Verordnung zu erfüllen.
 
 ## Art. 141
-<!-- {"label":"Art. 141","id":"NOR12015141","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 141","id":"NOR40045851","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 141. (1) Der Verfassungsgerichtshof erkennt
 - a) über die Anfechtung der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern, zum Europäischen Parlament und zu den satzungsgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen;
@@ -1556,7 +1556,7 @@ Die Anfechtung (der Antrag) kann auf die behauptete Rechtswidrigkeit des Wahlver
 (3) Unter welchen Voraussetzungen der Verfassungsgerichtshof über Anfechtungen des Ergebnisses von Volksbegehren, Volksbefragungen oder Volksabstimmungen zu entscheiden hat, wird durch Bundesgesetz geregelt. Bundesgesetzlich kann auch angeordnet werden, wie lang im Hinblick auf eine solche Anfechtungsmöglichkeit mit der Kundmachung des Bundesgesetzes, über das eine Volksabstimmung erfolgte, zugewartet werden muß.
 
 ## Art. 142
-<!-- {"label":"Art. 142","id":"NOR12015142","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 142","id":"NOR40045852","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der die verfassungsmäßige Verantwortlichkeit der obersten Bundes- und Landesorgane für die durch ihre Amtstätigkeit erfolgten schuldhaften Rechtsverletzungen geltend gemacht wird.
 (2) Die Anklage kann erhoben werden:
@@ -1575,12 +1575,12 @@ Landessache wäre: durch gleichlautende Beschlüsse aller Landtage;
 (5) Der Bundespräsident kann von dem ihm nach Art. 65 Abs. 2 lit. c zustehenden Recht nur auf Antrag des Vertretungskörpers oder der Vertretungskörper, von dem oder von denen die Anklage beschlossen worden ist, wenn aber die Bundesregierung die Anklage beschlossen hat, nur auf deren Antrag Gebrauch machen, und zwar in allen Fällen nur mit Zustimmung des Angeklagten.
 
 ## Art. 143
-<!-- {"label":"Art. 143","id":"NOR12002822","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 143","id":"NOR40045854","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 143. Die Anklage gegen die in Artikel 142 Genannten kann auch wegen strafgerichtlich zu verfolgender Handlungen erhoben werden, die mit der Amtstätigkeit des Anzuklagenden in Verbindung stehen. In diesem Falle wird der Verfassungsgerichtshof allein zuständig; die bei den ordentlichen Strafgerichten etwa bereits anhängige Untersuchung geht auf ihn über. Der Verfassungsgerichtshof kann in solchen Fällen neben dem Artikel 142, Absatz 4, auch die strafgesetzlichen Bestimmungen anwenden.
 
 ## Art. 144
-<!-- {"label":"Art. 144","id":"NOR12017366","since":"1991-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 144","id":"NOR40045855","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 144. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Bescheide der Verwaltungsbehörden einschließlich der unabhängigen Verwaltungssenate, soweit der Beschwerdeführer durch den Bescheid in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet. Die Beschwerde kann erst nach Erschöpfung des Instanzenzuges erhoben werden.
 (2) Der Verfassungsgerichtshof kann die Behandlung einer Beschwerde bis zur Verhandlung durch Beschluß ablehnen, wenn sie keine hinreichende Aussicht auf Erfolg hat oder von der Entscheidung die Klärung einer verfassungsrechtlichen Frage nicht zu erwarten ist. Die Ablehnung der Behandlung ist unzulässig, wenn es sich um einen Fall handelt, der nach Art. 133 von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
@@ -1592,13 +1592,13 @@ Art. 144. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Beschei
 Artikel 145. Der Verfassungsgerichtshof erkennt über Verletzungen des Völkerrechtes nach den Bestimmungen eines besonderen Bundesgesetzes.
 
 ## Art. 146
-<!-- {"label":"Art. 146","id":"NOR12002825","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 146","id":"NOR40045856","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 146. (1) Die Exekution der Erkenntnisse des Verfassungsgerichtshofes über Ansprüche nach Artikel 137 wird von den ordentlichen Gerichten durchgeführt.
 (2) Die Exekution der übrigen Erkenntnisse des Verfassungsgerichtshofes liegt dem Bundespräsidenten ob. Sie ist nach dessen Weisungen durch die nach seinem Ermessen hiezu beauftragten Organe des Bundes oder der Länder einschließlich des Bundesheeres durchzuführen. Der Antrag auf Exekution solcher Erkenntnisse ist vom Verfassungsgerichtshof beim Bundespräsidenten zu stellen. Die erwähnten Weisungen des Bundespräsidenten bedürfen, wenn es sich um Exekutionen gegen den Bund oder gegen Bundesorgane handelt, keiner Gegenzeichnung nach Artikel 67.
 
 ## Art. 147
-<!-- {"label":"Art. 147","id":"NOR40024405","since":"1999-08-01","amended_by":"BGBl. I Nr. 121/2001"} -->
+<!-- {"label":"Art. 147","id":"NOR40045857","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
 (2) Den Präsidenten, den Vizepräsidenten, sechs weitere Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Vorschlag der Bundesregierung; diese Mitglieder und Ersatzmitglieder sind aus dem Kreis der Richter, Verwaltungsbeamten und Professoren eines rechtswissenschaftlichen Faches an einer Universität zu entnehmen. Die übrigen sechs Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Grund von Vorschlägen, die für drei Mitglieder und zwei Ersatzmitglieder der Nationalrat und für drei Mitglieder und ein Ersatzmitglied der Bundesrat erstatten. Drei Mitglieder und zwei Ersatzmitglieder müssen ihren ständigen Wohnsitz außerhalb der Bundeshauptstadt Wien haben. Verwaltungsbeamte des Dienststandes, die zu Mitgliedern oder Ersatzmitgliedern ernannt werden, sind unter Entfall ihrer Bezüge außer Dienst zu stellen. Dies gilt nicht für zum Ersatzmitglied ernannte Verwaltungsbeamte, die von allen weisungsgebundenen Tätigkeiten befreit worden sind, für die Dauer dieser Befreiung.
@@ -1609,12 +1609,12 @@ Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, eine
 (7) Wenn ein Mitglied oder Ersatzmitglied drei aufeinanderfolgenden Einladungen zu einer Verhandlung des Verfassungsgerichtshofes ohne genügende Entschuldigung keine Folge geleistet hat, so hat dies nach seiner Anhörung der Verfassungsgerichtshof festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft oder der Eigenschaft als Ersatzmitglied zur Folge.
 
 ## Art. 148
-<!-- {"label":"Art. 148","id":"NOR12006430","since":"1964-08-19","amended_by":"BGBl. Nr. 212/1964"} -->
+<!-- {"label":"Art. 148","id":"NOR40045858","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 148. Die näheren Bestimmungen über die Organisation und das Verfahren des Verfassungsgerichtshofes werden durch ein besonderes Bundesgesetz und auf Grund dieses durch eine vom Verfassungsgerichtshof zu beschließende Geschäftsordnung geregelt.
 
 ## Art. 148a
-<!-- {"label":"Art. 148a","id":"NOR12012651","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 148a","id":"NOR40045859","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 SIEBENTES HAUPTSTÜCK
 Volksanwaltschaft
@@ -1624,33 +1624,33 @@ Art. 148a. (1) Jedermann kann sich bei der Volksanwaltschaft wegen behaupteter M
 (4) Die Volksanwaltschaft ist in Ausübung ihres Amtes unabhängig.
 
 ## Art. 148b
-<!-- {"label":"Art. 148b","id":"NOR12010040","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 148b","id":"NOR40045860","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 148b. (1) Alle Organe des Bundes, der Länder und der Gemeinden haben die Volksanwaltschaft bei der Besorgung ihrer Aufgaben zu unterstützen, ihr Akteneinsicht zu gewähren und auf Verlangen die erforderlichen Auskünfte zu erteilen. Amtsverschwiegenheit besteht nicht gegenüber der Volksanwaltschaft.
 (2) Die Volksanwaltschaft unterliegt der Amtsverschwiegenheit im gleichen Umfang wie das Organ, an das die Volksanwaltschaft in Erfüllung ihrer Aufgaben herangetreten ist. Bei der Erstattung der Berichte an den Nationalrat ist die Volksanwaltschaft zur Wahrung der Amtsverschwiegenheit aber nur insoweit verpflichtet, als dies im Interesse der Parteien oder der nationalen Sicherheit geboten ist.
 
 ## Art. 148c
-<!-- {"label":"Art. 148c","id":"NOR12012652","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 148c","id":"NOR40045861","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 148c. Die Volksanwaltschaft kann den mit den obersten Verwaltungsgeschäften des Bundes betrauten Organen Empfehlungen für die in einem bestimmten Fall oder aus Anlaß eines bestimmten Falles zu treffenden Maßnahmen erteilen. In Angelegenheiten der Selbstverwaltung oder der Verwaltung durch weisungsfreie Behörden kann die Volksanwaltschaft dem zuständigen Organ der Selbstverwaltung oder der weisungsfreien Behörde Empfehlungen erteilen; derartige Empfehlungen sind auch dem obersten Verwaltungsorgan des Bundes zur Kenntnis zu bringen. Das betreffende Organ hat binnen einer bundesgesetzlich zu bestimmenden Frist entweder diesen Empfehlungen zu entsprechen und dies der Volksanwaltschaft mitzuteilen oder schriftlich zu begründen, warum der Empfehlung nicht entsprochen wurde.
 
 ## Art. 148d
-<!-- {"label":"Art. 148d","id":"NOR12016151","since":"1997-09-01","amended_by":"BGBl. I Nr. 87/1997"} -->
+<!-- {"label":"Art. 148d","id":"NOR40045862","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 148d. Die Volksanwaltschaft hat dem Nationalrat und dem Bundesrat jährlich über ihre Tätigkeit zu berichten. Die Mitglieder der Volksanwaltschaft haben das Recht, an den Verhandlungen über die Berichte der Volksanwaltschaft im Nationalrat und im Bundesrat sowie in deren Ausschüssen (Unterausschüssen) teilzunehmen und auf ihr Verlangen jedesmal gehört zu werden. Dieses Recht steht den Mitgliedern der Volksanwaltschaft auch hinsichtlich der Verhandlungen über die die Volksanwaltschaft betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes im Nationalrat und in seinen Ausschüssen (Unterausschüssen) zu. Näheres bestimmen das Bundesgesetz über die Geschäftsordnung des Nationalrates und die Geschäftsordnung des Bundesrates.
 
 ## Art. 148e
-<!-- {"label":"Art. 148e","id":"NOR12010043","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 148e","id":"NOR40045863","since":"2004-01-01"} -->
 
 Art. 148e. Auf Antrag der Volksanwaltschaft erkennt der Verfassungsgerichtshof über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde.
 
 ## Art. 148f
-<!-- {"label":"Art. 148f","id":"NOR12010044","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 148f","id":"NOR40045864","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 148f. Entstehen zwischen der Volksanwaltschaft und der Bundesregierung oder einem Bundesminister Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, so entscheidet auf Antrag der Bundesregierung oder der Volksanwaltschaft der Verfassungsgerichtshof in nichtöffentlicher Verhandlung.
 
 ## Art. 148g
-<!-- {"label":"Art. 148g","id":"NOR12010045","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 148g","id":"NOR40045865","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 148g. (1) Die Volksanwaltschaft hat ihren Sitz in Wien. Sie besteht aus drei Mitgliedern, von denen jeweils eines den Vorsitz ausübt. Die Funktionsperiode beträgt sechs Jahre. Eine mehr als einmalige Wiederwahl der Mitglieder der Volksanwaltschaft ist unzulässig.
 (2) Die Mitglieder der Volksanwaltschaft werden vom Nationalrat auf Grund eines Gesamtvorschlages des Hauptausschusses gewählt. Der Hauptausschuß erstellt seinen Gesamtvorschlag bei Anwesenheit von mindestens der Hälfte seiner Mitglieder, wobei die drei mandatsstärksten Parteien des Nationalrates das Recht haben, je ein Mitglied für diesen Gesamtvorschlag namhaft zu machen. Die Mitglieder der Volksanwaltschaft leisten vor Antritt ihres Amtes dem Bundespräsidenten die Angelobung.
@@ -1659,25 +1659,25 @@ Art. 148g. (1) Die Volksanwaltschaft hat ihren Sitz in Wien. Sie besteht aus dre
 (5) Die Mitglieder der Volksanwaltschaft müssen zum Nationalrat wählbar sein; sie dürfen während ihrer Amtstätigkeit weder der Bundesregierung noch einer Landesregierung noch einem allgemeinen Vertretungskörper angehören und keinen anderen Beruf ausüben.
 
 ## Art. 148h
-<!-- {"label":"Art. 148h","id":"NOR12010046","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 148h","id":"NOR40045866","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 148h. (1) Die Beamten der Volksanwaltschaft ernennt auf Vorschlag und unter Gegenzeichnung des Vorsitzenden der Volksanwaltschaft der Bundespräsident; das gleiche gilt für die Verleihung von Amtstiteln. Der Bundespräsident kann jedoch den Vorsitzenden der Volksanwaltschaft ermächtigen, Beamte bestimmter Kategorien zu ernennen. Die Hilfskräfte ernennt der Vorsitzende der Volksanwaltschaft. Der Vorsitzende der Volksanwaltschaft ist insoweit oberstes Verwaltungsorgan und übt diese Befugnisse allein aus.
 (2) Die Diensthoheit des Bundes gegenüber den bei der Volksanwaltschaft Bediensteten wird vom Vorsitzenden der Volksanwaltschaft ausgeübt.
 (3) Die Volksanwaltschaft gibt sich eine Geschäftsordnung sowie eine Geschäftsverteilung, in der zu bestimmen ist, welche Aufgaben von den Mitgliedern der Volksanwaltschaft selbständig wahrzunehmen sind. Die Beschlußfassung über die Geschäftsordnung und die Geschäftsverteilung erfordert Einstimmigkeit der Mitglieder der Volksanwaltschaft.
 
 ## Art. 148i
-<!-- {"label":"Art. 148i","id":"NOR12010047","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 148i","id":"NOR40045867","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 148i. (1) Durch Landesverfassungsgesetz können die Länder die Volksanwaltschaft auch für den Bereich der Verwaltung des betreffenden Landes für zuständig erklären. In diesem Falle sind die Art. 148e und 148f sinngemäß anzuwenden.
 (2) Schaffen die Länder für den Bereich der Landesverwaltung Einrichtungen mit gleichartigen Aufgaben wie die Volksanwaltschaft, so kann durch Landesverfassungsgesetz eine den Art. 148e und 148f entsprechende Regelung getroffen werden.
 
 ## Art. 148j
-<!-- {"label":"Art. 148j","id":"NOR12010048","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 148j","id":"NOR40045868","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Art. 148j. Nähere Bestimmungen zur Ausführung dieses Hauptstückes sind bundesgesetzlich zu treffen.
 
 ## Art. 149
-<!-- {"label":"Art. 149","id":"NOR12017373","since":"1991-01-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 149","id":"NOR40045869","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Achtes Hauptstück
 Schlußbestimmungen.
@@ -1697,7 +1697,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40045246","since":"2003-10-29","amended_by":"BGBl. I Nr. 90/2003"} -->
+<!-- {"label":"Art. 151","id":"NOR40045870","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
