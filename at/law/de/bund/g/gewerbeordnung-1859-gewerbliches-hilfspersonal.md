@@ -108,6 +108,14 @@ Wenn der Gewerbsinhaber ohne einen gesetzlich zulässigen Grund (§§. 82 und 10
 **§. 86.**
 Wenn ein Hilfsarbeiter ohne gesetzlich zulässigen Grund (§§ 82 und 101) das Arbeitsverhältnis vorzeitig auflöst, so haftet für den gemäß § 1162a des allgemeinen bürgerlichen Gesetzbuches dem Hilfsarbeiter obliegenden Schadenersatz auch jener Gewerbeinhaber, der ihn zum Vertragsbruche verleitet hat oder ihn vor rechtmäßiger Beendigung des früheren Arbeitsverhältnisses in Kenntnis der unrechtmäßigen Lösung in Verwendung nimmt oder in Arbeit behält.
 
+## § 88
+<!-- {"label":"§ 88","id":"NOR40042598","since":"1925-09-01","amended_by":"BGBl. Nr. 277/1925"} -->
+
+**§. 88.**
+**Arbeiterverzeichnisse.**
+In jeder Gewerbsunternehmung ist über alle Hilfsarbeiter ein Verzeichnis in Buchform mit Angabe des Vor- und Zunamens, des Alters, der Heimatsgemeinde, der Gemeinde, welche die Ausweiskarte ausgestellt hat, des Eintrittes in die Gewerbsunternehmung, des Namens des Gewerbsinhabers, bei dem der Hilfsarbeiter zuletzt in Arbeit stand, der Verwendungsart im Gewerbe, der Krankencasse, welcher der Hilfsarbeiter angehört, und des Austrittes aus der Gewerbsunternehmung, zu führen und den behördlichen Organen auf jedesmaliges Verlangen vorzuweisen.
+Die polizeilichen Meldungsvorschriften bleiben durch dieses Gesetz unberührt.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40042599","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
 
