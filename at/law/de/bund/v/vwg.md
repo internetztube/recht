@@ -129,97 +129,16 @@ C. In der Lebensversicherung:
 § 16. Den Versicherungsunternehmungen ist verboten, Leistungen zu erbringen, deren Höhe von dem in diesem Bundesgesetz festgesetzten Ausmaß abweicht.
 
 ## Art. 4 § 17
-<!-- {"label":"Art. 4 § 17","id":"NOR40268622","since":"1955-10-01"} -->
+<!-- {"label":"Art. 4 § 17","id":"NOR12068732","since":"1979-01-01","amended_by":"BGBl. Nr. 569/1978"} -->
 
 **ARTIKEL IV.**
 **Rekonstruktionsmaßnahmen.**
-§ 17. (1) Versicherungsunternehmungen, die bereits am 11. März 1938 im Inland zum Geschäftsbetrieb zugelassen und bei Wirksamkeitsbeginn dieses Bundesgesetzes zum Neugeschäft befugt waren, können an Stelle der Jahresabschlüsse für die einzelnen Geschäftsjahre einen den Zeitraum vom Beginn des Geschäftsjahres 1945 bis zum Ende des Geschäftsjahres 1954 umfassenden Jahresabschluß (Rekonstruktionsbilanz und Gewinn- und Verlustrechnung) aufstellen. Von der Veröffentlichung dieses Jahresabschlusses kann abgesehen werden.
-(2) Der Jahresabschluß ist binnen zwölf Monaten nach Wirksamkeitsbeginn dieses Bundesgesetzes festzustellen. Das Bundesministerium für Finanzen kann bei Vorliegen von Umständen, die einer rechtzeitigen Feststellung des Jahresabschlusses entgegenstehen, diese Frist um höchstens sechs Monate erstrecken.
-(3) Versicherungsunternehmungen, die eine Rekonstruktionsbilanz aufstellen, haben die Schillingeröffnungsbilanz zum 1. Jänner 1955 zu erstellen.
-
-## Art. 4 § 18
-<!-- {"label":"Art. 4 § 18","id":"NOR12068733","since":"1955-10-01"} -->
-
-§ 18. (1) Versicherungsunternehmungen, die bereits am 11. März 1938 im Inland zum Geschäftsbetrieb zugelassen und bei Wirksamkeitsbeginn dieses Bundesgesetzes zum Neugeschäft befugt waren, wird auf Antrag vom Bund eine Vergütung der Mehrleistungen, die sie nach dem 7. Mai 1945 in der Lebensversicherung gegenüber der Anwendung des § 6 auf Grund gesetzlicher Verpflichtungen erbracht haben und erbringen werden, zuerkannt.
-(2) Der Anspruch auf Vergütung der Mehrleistungen gemäß Abs. 1 wird drei Monate nach dem Tage fällig, an dem er beim Bundesministerium für Finanzen mit allen zu seiner Überprüfung erforderlichen Unterlagen angemeldet wurde.
-(3) Der Anspruch auf Vergütung der Mehrleistungen ist in der Rekonstruktionsbilanz gesondert auszuweisen. Die künftigen Mehrleistungen sind hiebei mit ihrem versicherungstechnischen Barwert zu aktivieren. Das Ausmaß dieses Aktivums ist alljährlich nach versicherungstechnischen Grundsätzen neu festzustellen.
-
-## Art. 4 § 19
-<!-- {"label":"Art. 4 § 19","id":"NOR12068734","since":"1955-10-01"} -->
-
-§ 19. (1) Einer Versicherungsunternehmung, die eine Rekonstruktionsbilanz aufstellt, wird, falls das am Ende des Geschäftsjahres 1944 ausgewiesene Eigenkapital (Eigenkapital 1944) nicht vorhanden ist, auf Antrag vom Bundesministerium für Finanzen eine Forderung gegen den Bund zuerkannt.
-(2) Zum Zweck der Feststellung dieser Forderung hat die Versicherungsunternehmung nach Bewertungsvorschriften, die vom Bundesministerium für Finanzen unter Bedachtnahme auf die tatsächlichen Verhältnisse im Zeitpunkt der Rekonstruktionsbilanz erlassen werden, die in der Rekonstruktionsbilanz ausgewiesenen Aktiven und Passiven, unter Einbeziehung des Eigenkapitals 1944 in einer gesonderten Vermögensübersicht gegenüberzustellen. Der Unterschiedsbetrag aus dieser Vermögensübersicht ergibt die Forderung der Versicherungsunternehmung gegen den Bund. Diese Forderung ist in der Rekonstruktionsbilanz gesondert auszuweisen. Entstehen bei Aktiven oder Passiven gemäß § 10 und § 37 Abs. 8 lit. d und e des Schillingeröffnungsbilanzengesetzes vom 7. Juli 1954, BGBl. Nr. 190, in den auf den Stichtag der Rekonstruktionsbilanz folgenden Geschäftsjahren Gewinne oder Verluste, so ist die Forderung gegen den Bund nachträglich zu berichtigen.
-(3) Für die Berechnung des Unterschiedsbetrages dürfen Rückstellungen für Ruhegenüsse und Anwartschaften auf solche nicht höher als zu Beginn des Geschäftsjahres 1945 angesetzt werden.
-(4) Als Eigenkapital einer Versicherungsunternehmung gemäß Abs. 1 gilt das eingezahlte Kapital (Grund- oder Stammkapital) zuzüglich der Rücklagen und des Gewinnvortrages, jedoch abzüglich eines allfälligen Verlustvortrages. Bei der inländischen Zweigniederlassung einer ausländischen Versicherungsunternehmung gilt als Eigenkapital der Unterschied zwischen den Aktiven und Passiven unter Ausschluß des Verrechnungssaldos mit der Zentrale.
-
-## Art. 4 § 20
-<!-- {"label":"Art. 4 § 20","id":"NOR12068735","since":"1955-10-01"} -->
-
-§ 20. Bei Lebensversicherungsunternehmungen, die den Geschäftsbetrieb im Inland (§ 2) in der Zeit vom 13. März 1938 bis 8. Mai 1945 aufgenommen haben, kann das Bundesministerium für Finanzen, wenn die Interessen der Versicherten auf anderem Wege nicht gewahrt werden können, die Deckung der laufenden Ausgaben (Versicherungszahlungen und Verwaltungskosten), soweit sie nicht aus den Mitteln der Unternehmung bestritten werden können, durch Gewährung von Darlehen sicherstellen.
+(Anm.: § 17 aufgehoben durch BGBl. Nr. 569/1978)
 
 ## Art. 4 § 21
 <!-- {"label":"Art. 4 § 21","id":"NOR12068736","since":"1955-10-01"} -->
 
 § 21. Das Bundesministerium für Finanzen hat dem Hilfsfonds für ehemalige Pensionisten der Lebensversicherungsgesellschaft „Phönix“ für die von ihm nach Maßgabe der Satzung zu gewährenden Unterstützungen, für seine Abwicklungskosten und für seine Verbindlichkeiten laufend die erforderlichen Mittel bis zu einem Gesamtbetrag von 3 Millionen Schilling in barem zur Verfügung zu stellen. Der Hilfsfonds hat mit Zustimmung des Bundesministeriums für Inneres die künftigen Unterstützungsbeträge auf Grund einer versicherungstechnischen Bilanz, die dem Bundesministerium für Finanzen zur Genehmigung vorzulegen ist, nach sozialen Gesichtspunkten festzusetzen.
-
-## Art. 4 § 22
-<!-- {"label":"Art. 4 § 22","id":"NOR12068737","since":"1962-03-07"} -->
-
-§ 22. (1) Das Bundesministerium für Finanzen hat für die zuerkannten Forderungen, die auf die bis zum Stichtag der Rekonstruktionsbilanz bezahlten Mehrleistungen gemäß § 18 und auf den Unterschiedsbetrag gemäß § 19 entfallen, an die Versicherungsunternehmungen Bundesschuldverschreibungen in zwei Serien auszugeben. Die Serie I erhalten die Versicherungsunternehmungen für Forderungen gemäß § 19, die Serie II für Forderungen gemäß § 18.
-(2) Die Versicherungsunternehmungen haben die Bundesschuldverschreibungen in der Bilanz zum Nennwert anzusetzen. Sie dürfen sie nicht veräußern und nur an Kreditunternehmungen, Versicherungsunternehmungen und das österreichische Postsparkassenamt verpfänden; das Bundesministerium für Finanzen kann hievon aus wirtschaftlichen Gründen Ausnahmen zulassen.
-(3) Die Mehrleistungen (§ 18) aus den am Stichtag der Rekonstruktionsbilanz noch aufrechten Versicherungen und Schadenreserven sind vom Bund laufend den Versicherungsunternehmungen in barem zu vergüten.
-(4) Die Versicherungsunternehmungen, die am 1. Jänner 1962 einen Anspruch auf die Vergütung künftiger Mehrleistungen gemäß Abs. 3 haben, erhalten für diese vom Bund eine einmalige Abfindung in der Höhe von insgesamt 46,8 Millionen Schilling; sie wird in sechs aufeinanderfolgenden gleichen Jahresraten von je 7,8 Millionen Schilling, jeweils am 1. November, erstmalig am 1. November 1962, fällig. Die Aufteilung auf die einzelnen anspruchsberechtigten Versicherungsunternehmungen erfolgt im Verhältnis des von ihnen gemäß § 18 Abs. 3 letzter Satz zum 31. Dezember 1958 ausgewiesenen Barwertes.
-
-## Art. 4 § 23
-<!-- {"label":"Art. 4 § 23","id":"NOR12068738","since":"1955-10-01"} -->
-
-§ 23. (1) Die Bundesschuldverschreibungen (§ 22) sind mit jährlich 4 vom Hundert zu verzinsen und innerhalb von 20 Jahren, beginnend mit dem Jahr 1956, zu tilgen.
-(2) Die Zinsen werden im nachhinein jeweils am 1. Mai und 1. November fällig. Die erste Zinsenfälligkeit tritt am 1. Mai 1956 ein und umfaßt die Zeit vom 1. Jänner 1955 bis 30. April 1956.
-(3) Das Bundesministerium für Finanzen hat für die Bundesschuldverschreibungen der Serie I einen Tilgungsplan aufzustellen, der für jedes Tilgungsjahr die gleiche, Zinsen und Tilgung umfassende Annuität vorzusehen hat. Die Bundesschuldverschreibungen der Serie II sind jährlich mit einem Zwanzigstel des begebenen Nennbetrages, mindestens aber mit einem Betrag zu tilgen, der 1 vom Hundert der im vorangegangenen Geschäftsjahr im direkten inländischen Lebensversicherungsgeschäft erzielten Prämieneinnahmen entspricht.
-(4) Die Tilgung hat jährlich zum 1. Mai, erstmalig zum 1. Mai 1956 zu erfolgen. Die Tilgungsbeträge sind nach dem Besitzstand an Bundesschuldverschreibungen jeder der beiden Serien am Tilgungstage aufzuteilen. Der Bund ist berechtigt, die Bundesschuldverschreibungen jederzeit zur Gänze oder zum Teil zur Barrückzahlung zum Nennwert aufzurufen.
-(5) Die gemäß § 24 eingelieferten Bundesschuldverschreibungen sind auf die im Tilgungsplan vorgesehenen Tilgungsquoten anzurechnen. Soweit die eingelieferten Bundesschuldverschreibungen das Ausmaß der laufenden Tilgungsquote übersteigen, sind sie der zusätzlichen Tilgung zuzuführen.
-
-## Art. 4 § 24
-<!-- {"label":"Art. 4 § 24","id":"NOR12068739","since":"1955-10-01"} -->
-
-§ 24. (1) Als Beitrag für die Vergütung der Mehrleistungen durch den Bund (§ 18) haben die Versicherungsunternehmungen, die solche Mehrleistungen vergütet erhalten, vom Jahre 1955 an jährlich 1 vom Hundert der im vorangegangenen Geschäftsjahr im direkten inländischen Lebensversicherungsgeschäfte erzielten Prämieneinnahmen so lange an den Bund zu entrichten, bis ein Gesamtbetrag von 45 Millionen Schilling erreicht ist. Die Entrichtung dieses Beitrages kann durch Hingabe von Bundesschuldverschreibungen der Serie II zum Nennwert oder in barem erfolgen.
-(2) Hat eine Versicherungsunternehmung eine Forderung gemäß § 19 gegen den Bund erworben, so hat sie einen Betrag in der Höhe dieser Forderung, höchstens jedoch im Ausmaße des Eigenkapitals 1944 (§ 19) in Bundesschuldverschreibungen der Serie I oder in barem an den Bund abzuführen. Diese Abfuhr hat nach einem vom Bundesministerium für Finanzen zu genehmigenden Plan längstens in 15 Jahren stattzufinden.
-(3) Die nach Abs. 1 und 2 entrichteten Beträge sind steuerlich als Betriebsausgaben zu behandeln.
-
-## Art. 4 § 25
-<!-- {"label":"Art. 4 § 25","id":"NOR12068740","since":"1955-10-01"} -->
-
-§ 25. (1) Für Versicherungsunternehmungen, die eine Rekonstruktionsbilanz gemäß § 17 Abs. 1 aufstellen, gilt der Zeitraum vom Beginn des Geschäftsjahres 1945 bis zum Ende des Geschäftsjahres 1954 als ein besonderes Geschäftsjahr im Sinne des § 5 Abs. 2 Körperschaftssteuergesetz. Der Besteuerung des Einkommens ist bei allen Versicherungsunternehmungen (§ 1), welche eine Rekonstruktionsbilanz gemäß § 17 Abs. 1 aufstellen, das Ergebnis der Rekonstruktionsbilanz zugrunde zu legen.
-(2) Ergibt sich auf Grund der Rekonstruktionsbilanz ein Einkommen (Ertrag), worauf ein niedrigerer Betrag an Körperschaftssteuer samt Zuschlägen und Gewerbesteuer samt Zuschlägen entfallen würde als auf die genannten Steuern für die Geschäftsjahre 1945 bis einschließlich 1954 vorgeschrieben wurde, so sind die genannten Steuern für das besondere Geschäftsjahr (Abs. 1) mit dem Betrage der Vorschreibung festzusetzen.
-(3) Nach Inkrafttreten dieses Bundesgesetzes haben Festsetzungen oder Berichtigungen der Vermögensteuer, des Besatzungskostenbeitrages vom Vermögen, der Aufbringungsumlage, der Vermögensabgabe, der Vermögenszuwachsabgabe und der Gewerbesteuer nach dem Gewerbekapital für Stichtage oder Veranlagungszeiträume, die vor dem Stichtag der Rekonstruktionsbilanz liegen, zu unterbleiben; sind Zahlungen für die genannten Abgaben geleistet worden, werden diese nicht erstattet.
-
-## Art. 4 § 26
-<!-- {"label":"Art. 4 § 26","id":"NOR12068741","since":"1955-10-01"} -->
-
-§ 26. (1) Versicherungsunternehmungen können in der Rekonstruktionsbilanz aus einem allfälligen Gewinn zur Deckung der besonderen Geschäftsrisken steuerfrei eine Rücklage bis zur Höhe von 10 vom Hundert der Eigenbehaltsprämie des Kalenderjahres 1954 bilden.
-(2) Versicherungsunternehmungen können in den auf den Stichtag der Aufstellung der Rekonstruktionsbilanz unmittelbar folgenden zehn Geschäftsjahren jeweils bis zu 20 vom Hundert des Gewinnes dieser Rücklage steuerfrei zuweisen. Eine Zuweisung an die steuerfrei gebildete Rücklage hat jedoch zu unterbleiben, wenn sie 10 vom Hundert der Eigenbehaltsprämie des Rechnungsjahres erreicht.
-(3) Gewinn im Sinne der Abs. 1 und 2 ist der um eine allfällige Rückstellung für die Gewinnbeteiligung oder Beitragsrückgewähr erhöhte steuerpflichtige Gewinn. Eine allfällige Gewerbesteuerrückstellung ist von dem nach Dotierung der Rücklage nach Abs. 1 und 2 verbleibenden Gewinn zu berechnen.
-(4) Die Rücklage (Abs. 1 und 2) darf nur zum Ausgleich von Wertminderungen und zur Deckung von sonstigen Verlusten verwendet werden; sie ist in der Bilanz gesondert auszuweisen. Der Verwendung dieser Rücklage steht nicht entgegen, daß freie zum Ausgleich von Wertminderungen und zur Deckung von sonstigen Verlusten bestimmte Rücklagen vorhanden sind. Bei der Feststellung des zulässigen Verhältnisses der Dotierung der gesetzlichen Rücklage und der Dotierung freier und zweckgebundener Rücklagen gemäß § 12 Abs. 3 und 5 des Schillingeröffnungsbilanzengesetzes bleibt diese Rücklage außer Betracht.
-
-## Art. 4 § 27
-<!-- {"label":"Art. 4 § 27","id":"NOR12068742","since":"1955-10-01"} -->
-
-§ 27. Rückstellungen für die Gewinnbeteiligung oder Beitragsrückgewähr zugunsten der Versicherten, die in der Bilanz zu Beginn des Geschäftsjahres 1945 enthalten sind, sind in der Rekonstruktionsbilanz steuerfrei der gesetzlichen Rücklage zuzuführen. Eine Dotierung dieser Rückstellungen darf in der Rekonstruktionsbilanz nur erfolgen, sofern darin sämtliche Schulden und andere Rückstellungen voll bedeckt sind.
-
-## Art. 4 § 28
-<!-- {"label":"Art. 4 § 28","id":"NOR12068743","since":"1955-10-01"} -->
-
-§ 28. Die Versicherungsunternehmungen sind verpflichtet, an den Bund die der Bedeckung von Verpflichtungen aus Lebensversicherungsverträgen gewidmeten verbrieften und nicht verbrieften Forderungen gegen das Deutsche Reich sowie die Obligationen des Versicherungsfonds Berlin, sämtliche mit den nicht eingelösten Zinsscheinen, abzuführen. Die Abfuhrverpflichtung ist mit dem Reichsmark-Nennwert begrenzt, der dem Schillingbetrag entspricht, um den sich die Verbindlichkeiten der Versicherungsunternehmung zufolge Kürzung ihrer vertraglichen Leistungen gemäß § 6 vermindern.
-
-## Art. 4 § 29
-<!-- {"label":"Art. 4 § 29","id":"NOR12068744","since":"1955-10-01"} -->
-
-§ 29. Der in § 21 genannte Hilfsfonds ist verpflichtet, sämtliche in seinem Besitz befindlichen Werte der in § 28 angeführten Art an den Bund abzuliefern.
-
-## Art. 4 § 30
-<!-- {"label":"Art. 4 § 30","id":"NOR12068745","since":"1955-10-01"} -->
-
-§ 30. Das Bundesministerium für Finanzen überprüft die Höhe des Rekonstruktionsverlustes (§ 19) und der Mehrleistungen der Lebensversicherungsunternehmungen (§ 18). Es kann sich dazu eigener Organe sowie von ihm zu bestimmender Kontrolleinrichtungen bedienen. Die Kosten der Überprüfung bilden einen Bestandteil der Kosten der Versicherungsaufsicht. Das Bundesministerium für Finanzen und die von ihm bestimmten Prüfungsorgane können von den Versicherungsunternehmungen alle Auskünfte, die zur Erfüllung ihrer Aufgaben notwendig oder zweckmäßig sind, verlangen und deren Richtigkeit durch Einsichtnahme in die Bücher der Versicherungsunternehmungen überprüfen.
 
 ## Art. 5 § 31
 <!-- {"label":"Art. 5 § 31","id":"NOR12068746","since":"1955-10-01"} -->
@@ -227,21 +146,6 @@ C. In der Lebensversicherung:
 **ARTIKEL V.**
 **Allgemeine Bestimmungen.**
 § 31. § 36 Abs. 1 des Schillingeröffnungsbilanzengesetzes gilt nicht für Versicherungsunternehmungen.
-
-## Art. 5 § 32
-<!-- {"label":"Art. 5 § 32","id":"NOR12068747","since":"1955-10-01"} -->
-
-§ 32. Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den Gerichts- und Justiz-Verwaltungsgebühren befreit.
-
-## Art. 5 § 33
-<!-- {"label":"Art. 5 § 33","id":"NOR12068748","since":"1955-10-01"} -->
-
-§ 33. Auf das Verfahren finden, soweit dieses Bundesgesetz nichts anderes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes – AVG. 1950 Anwendung.
-
-## Art. 5 § 34
-<!-- {"label":"Art. 5 § 34","id":"NOR12068749","since":"1955-10-01"} -->
-
-§ 34. Die für öffentliche Abgaben geltenden Vorschriften über die Vollstreckbarkeit, den Säumniszuschlag und die Verjährung des Einforderungsrechtes finden auf die gemäß § 24 abzuführenden Beträge sinngemäß Anwendung. Mit der Bestätigung der Vollstreckbarkeit versehene Zahlungsaufträge des Bundesministeriums für Finanzen sind Exekutionstitel im Sinne der Exekutionsordnung.
 
 ## Art. 5 § 35
 <!-- {"label":"Art. 5 § 35","id":"NOR12068750","since":"1955-10-01"} -->
@@ -252,13 +156,6 @@ C. In der Lebensversicherung:
 <!-- {"label":"Art. 5 § 36","id":"NOR12068751","since":"1955-10-01"} -->
 
 § 36. Artikel I des Versicherungsüberleitungsgesetzes vom 13. Juni 1946, BGBl. Nr. 108, wird insoweit aufgehoben, als er die Errichtung einer Versicherungsverrechnungsstelle verfügt.
-
-## Art. 5 § 37
-<!-- {"label":"Art. 5 § 37","id":"NOR12068752","since":"1955-10-01"} -->
-
-§ 37. (1) Die Bestimmungen des § 26 und des § 27, zweiter Satz, finden auf die kleineren Versicherungsvereine auf Gegenseitigkeit, die keine Rekonstruktionsbilanz aufstellen, mit der Maßgabe Anwendung, daß an Stelle der Rekonstruktionsbilanz die Bilanz über das Jahr 1954 tritt. Gleiches gilt für sonstige Versicherungsunternehmungen, die nach dem 7. Mai 1945 im Inland zum Geschäftsbetrieb zugelassen wurden. Sie können in der Bilanz zum 31. Dezember 1953 ausgewiesene Rückstellungen für Gewinnbeteiligung oder Beitragsrückgewähr in der Bilanz über das Jahr 1954 steuerfrei der Rücklage gemäß § 26 Abs. 1 zuführen.
-(2) Die Versicherungsunternehmungen „Wiener Verein, Lebens- und Bestattungsversicherung auf Gegenseitigkeit“ und „Merkur, Wechselseitige Krankenversicherungs-Anstalt“ werden jenen Versicherungsunternehmungen gleichgehalten, die bereits am 11. März 1938 im Inlande zum Geschäftsbetriebe zugelassen waren.
-(3) Kleinere Versicherungsvereine auf Gegenseitigkeit, deren Sicherheitsrücklage die vom Bundesministerium für Finanzen vorgeschriebene Höhe noch nicht erreicht hat, können ab dem Geschätfsjahr 1955 (1954/1955) bis zur Auffüllung die erzielten Gewinne dieser Rücklage steuerfrei zuführen.
 
 ## Art. 6 § 38
 <!-- {"label":"Art. 6 § 38","id":"NOR12068753","since":"1955-10-01"} -->
