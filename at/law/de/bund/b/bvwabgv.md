@@ -49,7 +49,7 @@ language_status: "official"
 § 6. Die Verwaltungsabgaben sind bei den Bundesbehörden durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomat- oder Kreditkarte oder durch andere bargeldlose elektronische Zahlungsformen zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die Verwaltungsabgaben zu entrichten sind, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten Verwaltungsabgaben im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40025499","since":"2001-12-19","amended_by":"BGBl. II Nr. 462/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40028652","since":"2002-03-01","amended_by":"BGBl. II Nr. 101/2002"} -->
 
 **IV. Schlußbestimmungen**
 § 7. (1) Diese Verordnung tritt mit 1. März 1983 in Kraft.
@@ -58,9 +58,10 @@ language_status: "official"
 (4) § 6 Abs. 1 und Abs. 2 letzter Teilsatz in der Fassung der Verordnung BGBl. II Nr. 226/1999 treten mit 1. Juli 1999 in Kraft.
 (5) Die festen Abgabenansätze des Tarifes der Bundesverwaltungsabgabenverordnung 1983 in der Fassung der Verordnung BGBl. II Nr. 146/2000 treten mit 1. Juni 2000 in Kraft. Abschnitt XIXa. tritt mit 1. Juli 2000 in Kraft.
 (6) § 6 und die festen Abgabenansätze des Tarifes der Bundesverwaltungsabgabenverordnung 1983, jeweils in der Fassung der Verordnung BGBl. II Nr. 462/2001, treten mit 1. Jänner 2002 in Kraft.
+(7) Die Tarifpost 17 in der Fassung der Verordnung BGBl. II Nr. 101/2002 tritt mit 1. März 2002 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40165840","since":"2002-01-01","amended_by":"BGBl. II Nr. 462/2001"} -->
+<!-- {"label":"Anl. 1","id":"NOR40166495","since":"2002-03-01","amended_by":"BGBl. II Nr. 101/2002"} -->
 
 **TARIF**
 **über das Ausmaß der Verwaltungsabgaben in den Angelegenheiten der Bundesverwaltung**
@@ -88,7 +89,7 @@ Euro
 - c) Nachträgliche Miteintragung von Kindern in einen gewöhnlichen Reisepaß, Fremdenpaß oder in ein Reisedokument gemäß Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, jeweils unabhängig von der Anzahl der einzutragenden Kinder 1,80
 - 12. Bewilligung zum Überschreiten der Grenze im Reiseverkehr in grenznahe Gebiete (§ 36 Abs. 1 Paßgesetz 1969)
 - a) Bewilligung zum einmaligen Grenzübertritt 1
-  - b) Bewilligung zum mehrmaligen Grenzübertritt
+- b) Bewilligung zum mehrmaligen Grenzübertritt
 - 1. bei einer Gültigkeitsdauer bis zu einem halben Jahr 2,10
 - 2. bei einer Gültigkeitsdauer von mehr als einem halben Jahr 3,20
 - c) Bewilligung zum mehrmaligen Grenzübertritt im Ausflugsverkehr für mehrere Personen (Sammelausflugsschein) je Person 1,80
@@ -97,12 +98,12 @@ Euro
 - 15. Aufschub der Vollstreckung eines Aufenthaltsverbotes (§ 6 Abs. 2 Fremdenpolizeigesetz) 16,30
 - 16. Erteilung einer Bewilligung nach § 6 Abs. 1 Fremdenpolizeigesetz 16,30
 - 17. Erteilung
-- a) einer Meldeauskunft (§ 18 Meldegesetz 1991, BGBl. Nr. 9/1992) 2,10
-- b) einer Meldebestätigung (§ 19 Meldegesetz 1991) 2,10
-  - c) einer Auskunft gemäß § 20 Meldegesetz 1991
+- a) einer Meldeauskunft unter Inanspruchnahme des lokalen Melderegisters (§ 18 in Verbindung mit § 14 Meldegesetz 1991) 2,10
+- b) einer Meldebestätigung gemäß § 19 Abs. 1 und Abs. 2 erster Satz, Meldegesetz 1991 2,10
+  - c) einer Auskunft gemäß § 20 Abs. 1 Meldegesetz 1991 ..............................................
 - aa) für die erste in die Auskunft aufzunehmende Person 5,45
 - bb) für jede weitere in die Auskunft aufzunehmende Person 2,10
-- 18. Beurkundung eines im Ausland oder auf hoher See eingetretenen Personenstandsfalles (§ 2 Abs. 2 und 3 Personenstandsgesetz PStG, BGBl. Nr. 60/1983) 3,20
+- 18. Beurkundung eines im Ausland oder auf hoher See eingetretenen Personenstandsfalles (§ 2 Abs. 2 und 3 Personenstandsgesetz – PStG, BGBl. Nr. 60/1983) 3,20
 - 19. Berücksichtigung einer abweichenden Schreibweise des Familiennamens oder Vornamens (§ 11 PStG) 3,20
 - 20. Ausstellung einer Personenstandsurkunde (§ 31 PStG) 2,10
 - 21. Erteilung von Abschriften aus einem Personenstandsbuch oder einer Altmatrik mit Ausnahme von Abschriften aus dem früheren Familienbuch (§ 36 PStG) 2,10
