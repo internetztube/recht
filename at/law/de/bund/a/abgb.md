@@ -221,6 +221,18 @@ language_status: "official"
 **c) durch Begünstigung des Landesfürsten.**
 § 162. Die uneheliche Geburt kann einem Kinde an seiner bürgerlichen Achtung und an seinem Fortkommen keinen Abbruch thun. Zu diesem Ende bedarf es keiner besondern Begünstigung des Landesfürsten, wodurch das Kind als ein eheliches erklärt wird. Nur die Aeltern können um solche ansuchen, wenn sie das Kind gleich einem ehelichen der Standesvorzüge oder des Rechtes an dem frey vererblichen Vermögen theilhaft machen wollen. In Rücksicht auf die übrigen Familien-Glieder hat diese Begünstigung keine Wirkung.
 
+## § 165b
+<!-- {"label":"§ 165b","id":"NOR12017876","since":"1971-07-01"} -->
+
+§ 165b. (1) Das Zustimmungsrecht einer der im § 165a Abs. 2 genannten Personen entfällt, wenn sie zu einer verständigen Äußerung nicht nur vorübergehend unfähig, ihr Aufenthalt seit mindestens sechs Monaten unbekannt ist oder die Verbindung mit ihr nicht oder nur mit unverhältnismäßig großen Schwierigkeiten hergestellt werden könnte. Das Zustimmungsrecht der Ehefrau des Vaters oder des Ehemannes der Mutter entfällt, wenn die häusliche Gemeinschaft der Ehegatten seit mindestens drei Jahren aufgehoben ist. Über den Entfall des Zustimmungsrechtes hat in jedem Fall das Gericht, auf Antrag eines Beteiligten, zu entscheiden.
+(2) Wird eine der nach dem § 165a Abs. 2 erforderlichen Zustimmungen ohne gerechtfertigten Grund verweigert, so hat sie das Gericht auf Antrag eines Beteiligten zu ersetzen, wenn dies dem Wohle des Kindes entspricht; die Zustimmung des Kindes kann nicht ersetzt werden.
+
+## § 165c
+<!-- {"label":"§ 165c","id":"NOR12017877","since":"1971-07-01"} -->
+
+§ 165c. (1) Die Namensgebung und die Zustimmungen hierzu sind dem Standesbeamten in öffentlicher oder öffentlich beglaubigter Urkunde zu erklären.
+(2) Die Namensgebung kommt zustande, sobald die erforderlichen Erklärungen und, gegebenenfalls, die gerichtlichen Entscheidungen dem Standesbeamten zugekommen sind.
+
 ## § 179
 <!-- {"label":"§ 179","id":"NOR12017895","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
 
