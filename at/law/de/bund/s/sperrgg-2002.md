@@ -80,10 +80,11 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 § 6. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung zu verstehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40033210","since":"2002-07-17","amended_by":"BGBl. I Nr. 103/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40047388","since":"2003-12-31","amended_by":"BGBl. I Nr. 137/2003"} -->
 
 § 7. (1) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 (2) § 1 Abs. 5 und § 3 Abs. 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2002 treten mit 1. Dezember 2002 in Kraft.
+(3) § 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2003 tritt mit 1. Jänner 2004 in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40027951","since":"2002-03-01"} -->
