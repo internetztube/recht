@@ -1329,28 +1329,6 @@ I Schilling
 
 § 95. Verordnungen auf Grund dieses Bundesgesetzes können mit Wirksamkeit vom 1. Jänner 1969 erlassen werden.
 
-## § 95d
-<!-- {"label":"§ 95d","id":"NOR12110100","since":"1995-01-13","amended_by":"BGBl. Nr. 43/1995"} -->
-
-Inkrafttreten von Änderungen dieses Bundesgesetzes
-§ 95d. (1) § 21 Abs. 2, § 24 Abs. 2, § 25 Abs. 4, § 28 Abs. 12, § 29 Abs. 2, § 29a, § 51 Abs. 2, die §§ 57 und 57a samt Überschriften und § 93a in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 treten mit 1. Jänner 1993 in Kraft.
-(2) § 5 und § 70 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
-(3) Es treten in Kraft:
-- 1. § 82a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
-- 2. § 81 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1994,
-- 3. § 77 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
-(4) § 67 Abs. 3b bis 3e und § 76 Abs. 2a in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 treten mit 1. Juli 1993 in Kraft.
-(5) § 3 Abs. 3, § 18a, § 21 Abs. 2, § 24 Abs. 2, § 25 Abs. 4, § 28 Abs. 12, § 29 Abs. 2, § 29a, § 42, § 47, § 49 Abs. 2, § 51 Abs. 1, § 52 Abs. 5, § 65, § 65a samt Überschrift und § 93a Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
-(6) § 3 Abs. 1 Z 1 und Abs. 1a, § 10a samt Überschrift, § 66 Abs. 4 und 4a, § 67 Abs. 2 und § 72 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 389/1994 treten mit 1. Jänner 1994 in Kraft.
-(7) Es treten in Kraft:
-- 1. § 29 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 mit 1. Jänner 1995,
-- 2. § 7a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 mit 1. Jänner 1998.
-(8) Es treten in Kraft:
-- 1. § 89 Abs. 2 und § 91 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. April 1994,
-- 2. § 23 Abs. 3 Satz 1 und § 76 Abs. 2a in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Juli 1994,
-- 3. § 57a Abs. 1, Abs. 2 Z 2, Abs. 4 bis 5a und Abs. 8 und 9 sowie § 81 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Oktober 1994.
-(9) § 21 Abs. 2, § 24 Abs. 2, § 25 Abs. 4, § 28 Abs. 12, § 29 Abs. 2, § 29a, § 76 Abs. 4, § 77 Abs. 1 und § 93a Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 treten mit 1. Jänner 1995 in Kraft.
-
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12110497","since":"1995-05-01"} -->
 
@@ -1379,6 +1357,29 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 **Übergangsbestimmung zu § 67**
 § 100. (1) Hat eine Bedienstete eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
 (2) Hat ein Bediensteter eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12110501","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+
+Inkrafttreten von Änderungen dieses Bundesgesetzes
+§ 101. (1) § 21 Abs. 2, § 24 Abs. 2, § 25 Abs. 4, § 28 Abs. 12, § 29 Abs. 2, § 29a, § 51 Abs. 2, die §§ 57 und 57a samt Überschriften und § 93a in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 treten mit 1. Jänner 1993 in Kraft.
+(2) § 5 und § 70 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
+(3) Es treten in Kraft:
+- 1. § 82a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
+- 2. § 81 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1994,
+- 3. § 77 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
+(4) § 67 Abs. 3b bis 3e und § 76 Abs. 2a in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 treten mit 1. Juli 1993 in Kraft.
+(5) § 3 Abs. 3, § 18a, § 21 Abs. 2, § 24 Abs. 2, § 25 Abs. 4, § 28 Abs. 12, § 29 Abs. 2, § 29a, § 42, § 47, § 49 Abs. 2, § 51 Abs. 1, § 52 Abs. 5, § 65, § 65a samt Überschrift und § 93a Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
+(6) § 3 Abs. 1 Z 1 und Abs. 1a, § 10a samt Überschrift, § 66 Abs. 4 und 4a, § 67 Abs. 2 und § 72 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 389/1994 treten mit 1. Jänner 1994 in Kraft.
+(7) Es treten in Kraft:
+- 1. § 29 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 mit 1. Jänner 1995,
+- 2. § 7a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 mit 1. Jänner 1998.
+(8) Es treten in Kraft:
+- 1. § 89 Abs. 2 und § 91 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. April 1994,
+- 2. § 23 Abs. 3 Satz 1 und § 76 Abs. 2a in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Juli 1994,
+- 3. § 57a Abs. 1, Abs. 2 Z 2, Abs. 4 bis 5a und Abs. 8 und 9 sowie § 81 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Oktober 1994.
+(9) § 21 Abs. 2, § 24 Abs. 2, § 25 Abs. 4, § 28 Abs. 12, § 29 Abs. 2, § 29a, § 76 Abs. 4, § 77 Abs. 1 und § 93a Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 treten mit 1. Jänner 1995 in Kraft.
+(10) § 20 Abs. 2, § 31 samt Überschrift, § 37 Abs. 6, § 56 Abs. 6, § 75 Abs. 1 und 2, § 76 Abs. 1, § 78 Abs. 2, § 81 Abs. 3, § 86 Abs. 3 und die §§ 94 bis 100 und 102 samt Überschriften in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12110502","since":"1995-05-01"} -->
