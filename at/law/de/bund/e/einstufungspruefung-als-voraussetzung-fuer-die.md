@@ -75,3 +75,9 @@ language_status: "official"
 **Verhinderung und Rücktritt des Prüfungskandidaten**
 § 15. (1) Ist ein Prüfungskandidat an der Ablegung der Teilprüfung verhindert, so darf er diese mit neuer Aufgabenstellung zu einem vom Schulleiter festzusetzenden Prüfungstermin nachholen. Die Frist hiefür ist mit acht Unterrichtstagen, gerechnet vom Wegfall des Hinderungsgrundes, zu bemessen. Ist ein Prüfungskandidat jedoch nur vorübergehend verhindert, so ist ihm nach Möglichkeit Gelegenheit zur Fortsetzung der betreffenden Teilprüfung, erforderlichenfalls unter neuer Aufgabenstellung, zu geben.
 (2) Abs. 1 erster und zweiter Satz finden sinngemäß auf jene Fälle Anwendung, in denen der Prüfungskandidat von einer Teilprüfung zurücktritt. Nach Entgegennahme der Aufgabenstellung ist der Rücktritt nicht mehr zulässig; die betreffende Teilprüfung ist zu beurteilen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12120218","since":"1992-08-19","amended_by":"BGBl. Nr. 501/1992"} -->
+
+**Inkrafttreten**
+§ 16. § 1 Abs. 1 und 2, § 3, § 4 Abs. 2 und 7, § 6, § 7 Abs. 2, 3 und 7, § 13 Abs. 3 und § 14 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 501/1992 treten mit 1. September 1992 in Kraft.
