@@ -1,0 +1,32 @@
+---
+title: "AMS-Buchhaltungsverordnung"
+short: "AMS-Buchhaltungsverordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 338/2004"
+source_id: "20003532"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# AMS-Buchhaltungsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40054932","since":"2004-02-09"} -->
+
+§ 1. Die in § 7 des Bundeshaushaltsgesetzes angeführten Buchhaltungsaufgaben folgender anweisender Organe werden an folgende Buchhaltungen übertragen:
+- 1. Die finanzielle Leistungen gemäß § 33 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003, mit Ausnahme der beruflichen und geographischen Mobilitätsbeihilfen betreffenden Buchhaltungsaufgaben des Leiters der Bundesgeschäftsstelle des Arbeitsmarktservice und der Leiter der Landesgeschäftsstellen des Arbeitsmarktservice werden an die Buchhaltung des Bundesamtes für Soziales und Behindertenwesen übertragen.
+- 2. Die sonstigen Buchhaltungsaufgaben des Leiters der Bundesgeschäftsstelle des Arbeitsmarktservice und Leiters des Amtes des Arbeitsmarktservice bei der Bundesgeschäftsstelle sowie die Buchhaltungsaufgaben der Leiter der Landesgeschäftsstellen des Arbeitsmarktservice Wien, Niederösterreich und Burgenland, jeweils auch in ihrer Funktion als Leiter der Ämter des Arbeitsmarktservice, werden an die Buchhaltung des Bundesamtes für Soziales und Behindertenwesen übertragen.
+- 3. Die sonstigen Buchhaltungsaufgaben des Leiters der Landesgeschäftsstelle Vorarlberg des Arbeitsmarktservice und Leiters des Amtes des Arbeitsmarktservice Vorarlberg werden an die Buchhaltung der Landesstelle Tirol des Bundesamtes für Soziales und Behindertenwesen übertragen.
+- 4. Die sonstigen Buchhaltungsaufgaben der übrigen Leiter der Landesgeschäftsstellen des Arbeitsmarktservice, jeweils auch in ihrer Funktion als Leiter der Ämter des Arbeitsmarktservice, werden an die sich jeweils am gleichen Ort befindliche Buchhaltung der Landesstelle des Bundesamtes für Soziales und Behindertenwesen übertragen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40054933","since":"2004-02-09"} -->
+
+§ 2. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung des Bundesministers für Wirtschaft und Arbeit über die Übertragung von Aufgaben gemäß § 6 Abs. 1 des Bundeshaushaltsgesetzes, BGBl. II Nr. 408/2003, außer Kraft.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40054934","since":"2004-02-09"} -->
+
+§ 3. Diese Verordnung tritt mit 9. Februar 2004 in Kraft.
