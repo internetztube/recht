@@ -18,18 +18,18 @@ language_status: "official"
 §1. An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrer (Landesvertragslehrer) angestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40033198","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40033199","since":"2002-09-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 §2. (1) Auf die Landesvertragslehrer finden folgende Vorschriften Anwendung:
-- a) Das Vertragsbedienstetengesetz1948, BGBl. Nr.86,
+- a) das Vertragsbedienstetengesetz1948 (VBG), BGBl. Nr.86,
 - b) die Reisegebührenvorschrift 1955, BGBl. Nr.133.
 (2) Die im Sinne des Abs.1 anzuwendenden gesetzlichen Vorschriften finden in ihrer jeweils geltenden Fassung (einschließlich der in den Novellen zu diesen Vorschriften sonst enthaltenen Bestimmungen), soweit sie für Bundesvertragslehrer gelten, mit der Maßgabe Anwendung, daß
-- a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt,
+- a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt; bei der Anwendung des §42e Abs.1 VBG sind die bei mehreren Bundesländern zurückgelegten Zeiten zusammenzuzählen;
 - b) sofern in diesen Vorschriften auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen ist,
 - c) bezüglich der Erlassung von Verordnungen (Art.14 Abs.2 dritter Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929) sich die Zuständigkeit nach §7 Abs.2 richtet,
 - d) sich die Zuständigkeit als Dienstgeber nach §3 richtet,
 - e) bezüglich des Erholungsurlaubes der Landesvertragslehrer anstelle des §47 Abs.1 des Vertragsbedienstetengesetzes1948 der §56 des Landeslehrer-Dienstrechtsgesetzes1984, BGBl. Nr.302, anzuwenden ist,
-- f) bezüglich der Pflegefreistellung der Landesvertragslehrer anstelle der §§29d und 47 Abs.2 des Vertragsbedienstetengesetzes1948 der §59 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist,
+- f) bezüglich der Pflegefreistellung der Landesvertragslehrer anstelle der §§29f und 47 Abs.2 des Vertragsbedienstetengesetzes1948 der §59 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist,
 - g) bezüglich der Zuweisung und Versetzung der Landesvertragslehrer zusätzlich zu §6 des Vertragsbedienstetengesetzes1948 der §19 Abs.1 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist,
 - h) bezüglich der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Lehrerfortbildung §22 Abs.1 letzter Satz des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist und
 - i) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen ArtikelII der Anlage zum Landeslehrer-Dienstrechtsgesetz1984 anzuwenden ist,
