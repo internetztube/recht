@@ -71,11 +71,11 @@ Geltungsbereich
 (2) Gastgewerbetreibende haben bei den für die Gäste bestimmten Sprechstellen den je Gebühreneinheit geforderten Preis auszuzeichnen. Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung zu bestimmen, daß zusätzlich der geforderte Preis für eine Zeiteinheit bestimmter Ferngespräche (Gesprächsverbindungen) auszuzeichnen ist, wenn dies zur ausreichenden Information der Verbraucher erforderlich ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12078395","since":"1992-06-01"} -->
+<!-- {"label":"§ 9","id":"NOR12090632","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 Inhalt der Auszeichnung
 § 9. (1) Die Preise sind einschließlich der Umsatzsteuer sowie aller sonstigen Abgaben und Zuschläge auszuzeichnen (Bruttopreise).
-(2) Die Preise sind in österreichischer Währung auszuzeichnen.
+(2) Die Preise sind in österreichischer Währung auszuzeichnen, wobei jedenfalls der Schillingbetrag anzuführen ist.
 (3) Werden zusätzlich Teile des Preises oder der Preis in ausländischer Währung angegeben, so ist der gemäß Abs. 1 und 2 auszuzeichnende Preis mindestens in gleicher Schriftgröße und Auffälligkeit zu schreiben.
 (4) Wird zusätzlich der Nettopreis angegeben, so ist der Bruttopreis in dessen unmittelbarer Nähe auszuzeichnen.
 
