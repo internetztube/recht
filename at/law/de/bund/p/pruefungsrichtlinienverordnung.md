@@ -121,12 +121,13 @@ Gegenstand der Prüfung
 (2) Stellt der Revisionsverband fest, daß Mängel nicht behoben oder erforderliche Vorkehrungen nicht getroffen wurden, so hat er der Aufsichtsbehörde Mitteilung zu machen. Im Zweifelsfall und in besonders dringenden Fällen ist es in das pflichtgemäße Ermessen des Revisionsverbandes gestellt, eine Nachprüfung an Ort und Stelle durchführen zu lassen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12148741","since":"1995-06-01","amended_by":"BGBl. Nr. 365/1995"} -->
+<!-- {"label":"§ 16","id":"NOR40015393","since":"2001-01-17","amended_by":"BGBl. II Nr. 31/2001"} -->
 
 Inkrafttreten
 § 16. (1) Diese Verordnung tritt mit 29. Dezember 1979 in Kraft.
 (2) § 9 Abs. 1 bis 1b, § 13 Abs. 1 und § 15 in der Fassung der Verordnung BGBl. Nr. 316/1990 treten mit 23. Juni 1990 in Kraft.
 (3) § 4 Abs. 3 und § 5 Abs. 5 in der Fassung der Verordnung BGBl. Nr. 926/1994 treten mit 1. Jänner 1995 in Kraft.
+(3a) § 1, § 3 Abs. 1, § 4 Abs. 2, § 5 Abs. 1 und 5, § 8, § 9 Abs. 1, § 11 Abs. 6, § 12 Abs. 3 und 4 sowie § 13 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 31/2001 treten mit 1. Jänner 2001 in Kraft.
 (4) Die Vollständigkeitserklärung (Anlage zu § 10 Abs. 3) in der Fassung der Verordnung BGBl. Nr. 365/1995 ist erstmals bei der Prüfung der Jahresabschlüsse für das Geschäftsjahr 1994 zugrunde zu legen.
 
 ## Anl. 1
