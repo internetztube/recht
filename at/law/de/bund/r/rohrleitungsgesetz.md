@@ -13,13 +13,13 @@ language_status: "official"
 # Rohrleitungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12070981","since":"1976-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40013098","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
 
 **Geltungsbereich**
 § 1. (1) Die Bestimmungen dieses Bundesgesetzes gelten für die gewerbsmäßige Beförderung von Gütern in Rohrleitungen, ausgenommen brennbare Gase mit einem Betriebsdruck von unter 0,5 bar Überdruck und Wasser, sowie für die Errichtung, Erweiterung, Änderung, den Betrieb, die Instandhaltung und die Beseitigung der hiefür erforderlichen Leitungen und Anlagen.
 (2) Die Bestimmungen dieses Bundesgesetzes gelten nicht für Rohrleitungsanlagen,
 - 1. die bergrechtlichen Vorschriften unterliegen oder
-- 2. für Gasleitungen, soweit es sich nicht um Gasfernleitungen im Sinne des § 2 Abs. 4 handelt, oder
+- 2. für Erdgasleitungen oder
 - 3. die sich innerhalb der gewerblichen Betriebsstätte
   - a) von Unternehmen, die der Gewerbeordnung 1973 oder
   - b) von Unternehmen, die dem Betriebsanlagenrecht der Gewerbeordnung 1973 unterliegen,
@@ -28,13 +28,13 @@ befinden.
 (4) Soweit im übrigen dieses Bundesgesetz keine Regelungen enthält, gelten für die gewerbsmäßige Beförderung von Gütern in Rohrleitungen die Bestimmungen der Gewerbeordnung 1973.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12070982","since":"1976-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40013099","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Unter Rohrleitungsanlagen im Sinne dieses Bundesgesetzes sind alle jene Einrichtungen zu verstehen, welche das zu befördernde Gut allseits umschließen und als Transportweg für dieses Gut dienen; ferner alle mit dem Betrieb der Rohrleitung örtlich verbundenen Baulichkeiten und technischen Einrichtungen, welche ausschließlich für die Beförderung von Gütern in Rohrleitungen dienen. Insbesondere sind darunter auch örtlich gebundene Baulichkeiten und technische Einrichtungen zu verstehen, welche das zu befördernde Gut von der Abgabestelle aufnehmen, für die Beförderung in Rohrleitungen verteilen, zeitweise lagern oder nach der Beförderung von der Rohrleitung für eine weitere Beförderung, Verwendung oder Verarbeitung abgeben oder Wartungszwecken dienen.
 (2) Unter Änderung einer Rohrleitung oder einer Anlage ist jene Maßnahme zu verstehen, durch welche, über bloße für den ordnungsgemäßen Betrieb notwendige Erhaltung hinausgehend, mit der Rohrleitung oder einer Anlage in Verbindung stehende Baulichkeiten oder technische Einrichtungen den technischen Erkenntnissen oder neuen wirtschaftlichen Zielsetzungen des die Rohrleitung betreibenden Unternehmens angepaßt werden sollen.
 (3) Unter Erweiterung einer Rohrleitung oder einer Anlage ist jene Maßnahme zu verstehen, welche darauf abzielt, durch Änderung der Rohrleitung oder der mit der Rohrleitung oder einer Anlage in Verbindung stehenden Baulichkeiten oder technischen Einrichtungen eine Erhöhung der Durchsatzkapazität oder Durchsatzgeschwindigkeit zu erzielen.
-(4) Gasfernleitungen im Sinne des § 1 Abs. 2 sind Rohrleitungsanlagen, welche nicht ausschließlich oder vorwiegend Gasversorgungszwecken dienen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 121/2000)
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12070983","since":"1976-01-01"} -->
@@ -50,7 +50,7 @@ befinden.
 § 4. Eine Konzession gemäß § 3 ist nicht erforderlich, wenn die durch die Rohrleitung beförderten Güter von einem eigenen im Inland gelegenen Betrieb zu einem anderen im Inland gelegenen Betrieb zum Verbrauch oder zur Verwendung, Lagerung, Verarbeitung, Veredelung oder Reinigung geleitet werden oder nach Erzeugung, Verarbeitung, Lagerung, Veredelung oder Reinigung zu einem anderen im Inland gelegenen Betrieb rück- oder weitergeleitet werden und die einzelne Rohrleitung nicht mehr als 50 km über das Werksgelände des Betriebes hinausgeht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12070985","since":"1994-01-01","amended_by":"BGBl. Nr. 127/1993"} -->
+<!-- {"label":"§ 5","id":"NOR40013100","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
 
 **Konzessionen**
 § 5. (1) Die Behörde hat Konzessionen gemäß § 3 zu erteilen, wenn
@@ -69,7 +69,7 @@ befinden.
 (4) Wenn im öffentlichen Interesse, so insbesondere aus den im Abs. 1 Z. 6 oder 7 angeführten Gesichtspunkten, die Erteilung einer unbefristeten Konzession bedenklich wäre, kann die Konzession auch befristet erteilt werden, doch darf die Frist nicht weniger als 20 Jahre betragen. Dem Ansuchen des Konzessionsinhabers auf Verlängerung dieser Frist, das spätestens sechs Monate vor Fristablauf bei der Behörde einlangen muß, ist stattzugeben, wenn die Verlängerung aus den in Abs. 1 Z. 6 oder 7 angeführten Gesichtspunkten nicht bedenklich ist.
 (5) Die Behörde hat anläßlich der Erteilung von Konzessionen eine Frist für die Fertigstellung der Rohrleitungsanlage festzusetzen, wobei diese Frist mindestens drei Jahre betragen muß. Die Frist ist auf Ansuchen des Konzessionsinhabers zu verlängern, wenn vom Konzessionsinhaber nicht verschuldete Hindernisse der Fertigstellung der Rohrleitungsanlage innerhalb des von der Behörde bestimmten Zeitraumes entgegenstehen. Die Konzession ist zurückzunehmen, wenn die von der Behörde gesetzte Frist nicht eingehalten wurde.
 (6) Die Konzession ist unter Bedingungen, mit Beschränkungen oder Auflagen zu erteilen, wenn die allgemeinen oder die besonderen Voraussetzungen nur bei Erfüllung dieser Bedingungen, bei Einhaltung dieser Beschränkungen oder Auflagen gesichert sind.
-(7) Hinsichtlich der in Abs. 1 Z. 5 genannten Erfordernisse eines gegenwärtigen oder künftigen volkswirtschaftlichen Bedarfes an der Beförderung von Gütern in Rohrleitungen oder eines volkswirtschaftlichen Interesses an der Errichtung der Rohrleitung ist mit dem Bundesminister für Handel, Gewerbe und Industrie das Einvernehmen herzustellen, sofern es sich bei den zu befördernden Gütern um Energieträger handelt.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 121/2000)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12070986","since":"1976-01-01"} -->
@@ -82,17 +82,6 @@ befinden.
 (5) Kommt über die vom Interessenten für diese erweiterte Nutzung zu erbringende Gegenleistung keine Einigung zustande, so entscheidet hierüber das Gericht im Verfahren außer Streitsachen. Der Bemessung sind die verhältnismäßig anteiligen Kosten für die Errichtung und den Betrieb der Rohrleitung zugrunde zu legen, wobei davon auszugehen ist, daß dem Konzessionswerber und den Interessenten die der Art nach gleichen Vorteile und Lasten zu angemessenen Anteilen zukommen sollen. Bei dieser Bemessung ist von betriebswirtschaftlichen Grundsätzen auszugehen.
 (6) Die Voraussetzungen für die Konzessionserteilung gelten sinngemäß für die erweiterte Nutzung.
 (7) Über sonstige Streitigkeiten aus der erweiterten Nutzung ist im streitigen Verfahren zu entscheiden.
-
-## § 6a
-<!-- {"label":"§ 6a","id":"NOR12070987","since":"1994-01-01"} -->
-
-§ 6a. Ein im Abkommen über den Europäischen Wirtschaftsraum, Anhang IV, Anlage 2, Rubrik Österreich, in der für Österreich jeweils geltenden Fassung, angeführtes Rohrleitungsunternehmen ist verpflichtet, den durch Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr festzulegenden Bestimmungen zur Umsetzung der Richtlinie des Rates vom 31. Mai 1991 über den Transit von Erdgas über große Netze (91/296/EWG), ABl. Nr. L 147 vom 12. Juni 1991, S 37, nach Maßgabe der im Anhang IV Z 9 des Abkommens über den Europäischen Wirtschaftsraum normierten Anpassungen, zu entsprechen. Die Verordnung hat insbesondere zu enthalten:
-- 1. Die Verpflichtung, dem nach Anhang IV Z 9 des Abkommens über den Europäischen Wirtschaftsraum zuständigen Organ und dem Bundesminister für öffentliche Wirtschaft und Verkehr jeden Antrag auf Erdgastransit mitzuteilen;
-- 2. die Verpflichtung zur Aufnahme von Verhandlungen über die Bedingungen des beantragten Erdgastransits;
-- 3. Regelungen über die Ausgestaltung der Bedingungen für den beantragten Erdgastransit;
-- 4. die Verpflichtung, das nach Anhang IV Z 9 des Abkommens über den Europäischen Wirtschaftsraum zuständige Organ und den Bundesminister für öffentliche Wirtschaft und Verkehr über den Abschluß eines Erdgastransitvertrages zu unterrichten;
-- 5. die Verpflichtung, dem nach dem Anhang IV Z 9 des Abkommens über den Europäischen Wirtschaftsraum zuständigen Organ und dem Bundesminister für öffentliche Wirtschaft und Verkehr die Gründe mitzuteilen, sofern die Verhandlungen über den Abschluß eines Erdgastransitvertrages innerhalb von 12 Monaten nach Mitteilung des Antrages gemäß Z 1 nicht zum Abschluß dieses Vertrages geführt haben;
-- 6. die Verpflichtung, an den von dem nach Anhang IV Z 9 des Abkommens über den Europäischen Wirtschaftsraum zuständigen Organ eingeleiteten Schlichtungsverfahren mitzuwirken und insbesondere den bei den Verhandlungen über den Abschluß eines Erdgastransitvertrages eingenommenen Standpunkt vor der von dem nach Anhang IV Z 9 des Abkommens über den Europäischen Wirtschaftsraum zuständigen Organ eingesetzten Schlichtungsstelle zu vertreten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12070988","since":"1976-01-01"} -->
@@ -288,12 +277,10 @@ befinden.
 (2) Die Bestellung eines Geschäftsführers bedarf der Genehmigung durch die Behörde, um die der Konzessionsinhaber anzusuchen hat. Diese ist zu erteilen, wenn gegen die Zuverlässigkeit keine Bedenken bestehen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12071008","since":"1976-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40013102","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
 
 **Enteignung**
-§ 27. (1)
-- 1. Wenn der dauernde Bestand der Rohrleitungsanlage an einem bestimmten Ort aus zwingenden technischen Gründen oder mit Rücksicht auf die unverhältnismäßigen Kosten ihrer Verlegung die Enteignung erfordert, ist von der Behörde über Antrag die Enteignung auszusprechen.
-- 2. Vor der Entscheidung über die Enteignung hat die Behörde den Bundesminister für Land- und Forstwirtschaft und den Bundesminister für Handel, Gewerbe und Industrie zu hören.
+§ 27. (1) Wenn der dauernde Bestand der Rohrleitungsanlage an einem bestimmten Ort aus zwingenden technischen Gründen oder mit Rücksicht auf die unverhältnismäßigen Kosten ihrer Verlegung die Enteignung erfordert, ist von der Behörde über Antrag die Enteignung auszusprechen.
 (2) Die Enteignung umfaßt:
 - 1. die Bestellung von Dienstbarkeiten an unbeweglichen Sachen,
 - 2. die Abtretung von Eigentum an Grundstücken,
@@ -418,7 +405,7 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 § 40. Verordnungen gemäß § 16 gelten auch für schon genehmigte Rohrleitungsanlagen, Regelungen gemäß § 16 Z. 1 bis 3 jedoch nur dann, wenn die hiedurch erforderlichen Änderungen der Rohrleitungsanlage ohne wesentliche Beeinträchtigung der erworbenen Rechte durchführbar sind, es sei denn, daß diese Regelungen zur Abwehr von Gefahren für das Leben oder die Gesundheit von Menschen erforderlich sind, oder daß die gestellten Anforderungen ohne unverhältnismäßigen Kostenaufwand und ohne größere Betriebsstörung durchführbar sind. Die Behörde hat im Einzelfall auf Antrag des Konzessionsinhabers durch Bescheid festzustellen, ob und inwieweit Regelungen gemäß § 16 Z. 1 bis 3 auf schon bestehende Betriebe anzuwenden sind.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12071022","since":"1994-01-01","amended_by":"BGBl. Nr. 127/1993"} -->
+<!-- {"label":"§ 41","id":"NOR40013101","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
 
 **Strafbestimmungen**
 § 41. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von 10.000 S bis 100.000 S, im Nichteinbringungsfall mit einer Ersatzfreiheitsstrafe von einer Woche bis zu drei Monaten zu bestrafen:
@@ -431,7 +418,7 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 - 4. wer trotz der Verpflichtung des § 15 ohne die Genehmigung der Bestellung eines Betriebsleiters eine Tätigkeit gemäß § 1 Abs. 1 ausübt,
 - 5. wer der Entscheidung der Behörde gemäß § 6 Abs. 4 nicht Folge leistet,
 - 6. wer keine Beschreibung des Vorhabens im Sinne des § 6 Abs. 3 veröffentlicht,
-- 6a. wer den Verpflichtungen gemäß § 6a und der auf Grund dieser Bestimmung erlassenen Verordnung nicht Folge leistet,
+(Anm.: Z 6a aufgehoben durch BGBl. I Nr. 121/2000)
 - 7. wer in den Fällen unmittelbar drohender Gefahr nicht die Behörde im Sinne des § 24 Abs. 1 verständigt,
 - 8. wer der im § 26 aufgestellten Verpflichtung zur Bestellung eines Geschäftsführers nicht nachkommt und keine Genehmigung der Behörde einholt,
 - 9. wer ein Vorhaben ausführt, das die Sicherheit einer Rohrleitungsanlage beeinträchtigt, ohne die gemäß § 30 erforderliche Bewilligung der Behörde einzuholen,
@@ -444,13 +431,13 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 (5) Diese Bestimmungen finden auf ein strafbares Verhalten nur insofern Anwendung, als dieses nicht in die gerichtliche Zuständigkeit fällt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12071023","since":"1994-01-01","amended_by":"BGBl. Nr. 127/1993"} -->
+<!-- {"label":"§ 42","id":"NOR40013103","since":"2000-12-02"} -->
 
 **Strafe der Entziehung der Konzession**
-§ 42. Mit der Entziehung der Konzession ist zu bestrafen, wer ungeachtet vorangegangener wiederholter Bestrafungen nach ausdrücklicher Androhung des Konzessionsentzuges eine neuerliche Verwaltungsübertretung gemäß den Bestimmungen des § 41 Abs. 1 Z 2 und Abs. 2 Z 3, 4, 5, 6a, 7, 9, 10 und 12 begeht.
+§ 42. Mit der Entziehung der Konzession ist zu bestrafen, wer ungeachtet vorangegangener wiederholter Bestrafungen nach ausdrücklicher Androhung des Konzessionsentzuges eine neuerliche Verwaltungsübertretung gemäß den Bestimmungen des § 41 Abs. 1 Z 2 und Abs. 2 Z 3, 4, 5, 7, 9, 10 und 12 begeht.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12071024","since":"1976-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40013104","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
 
 **Übergangs- und Schlußbestimmungen**
 § 43. (1) Bestehende Berechtigungen für die Ausübung von Tätigkeiten, für die gemäß § 3 eine Konzession erforderlich ist, gelten als Konzessionen im Sinne dieses Bundesgesetzes; sofern solche Berechtigungen nicht auf bestimmte Leitungswege, auf bestimmte Durchsatzkapazitäten und auf bestimmte Anschlußstellen eingeschränkt sind, gelten sie jedoch nur für jene Leitungswege, Durchsatzkapazitäten und Anschlußstellen von Rohrleitungsanlagen, für die am Tage der Kundmachung dieses Bundesgesetzes Errichtungsbewilligungen vorliegen.
@@ -458,17 +445,17 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 (3) Der Inhaber von Berechtigungen gemäß Abs. 1 und 2 ist verpflichtet, seine Berechtigung binnen drei Monaten nach Inkrafttreten dieses Bundesgesetzes dem Landeshauptmann, wenn sich die Rohrleitungen über mehrere Bundesländer erstrecken oder die Grenzen des Bundesgebietes überschreiten, dem Bundesminister für Verkehr anzuzeigen.
 (4) Bereits bestehende Haftpflichtversicherungen für den Betrieb von Rohrleitungsanlagen gelten als Versicherungen im Sinne des § 13 dieses Bundesgesetzes, sofern volle Deckung für die im § 11 normierten Haftungsgrenzen vorliegt.
 (5) Die Bestimmungen des § 15 finden auf vor Inkrafttreten dieses Bundesgesetzes bestellte Betriebsleiter keine Anwendung.
-(6) Auf Gasfernleitungen im Sinne des § 2 Abs. 4 findet das Energiewirtschaftsgesetz vom 13. Dezember 1935, GBlÖ. Nr. 156/1939, samt den dazu ergangenen Verordnungen und Erlässen keine Anwendung. Wird jedoch aus einer Gasfernleitung Gas an Gasversorgungsunternehmen oder Endverbraucher abgegeben, so findet ab den jeweiligen Abgabestellen für jene Leitungsteile, welche dieser Versorgung dienen, das Energiewirtschaftsgesetz samt den dazu ergangenen Verordnungen und Erlässen Anwendung.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 121/2000)
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12071025","since":"1993-02-19","amended_by":"BGBl. Nr. 127/1993"} -->
+<!-- {"label":"§ 44","id":"NOR40013105","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
 
 **Vollziehung**
 § 44. (1) Dieses Bundesgesetz tritt sechs Monate nach dem seiner Kundmachung folgenden Monatsersten in Kraft. §§ 5 Abs. 1 Z 1 lit. c, 6a, 41 Abs. 2 Z 6a und 42 zweiter Halbsatz treten mit Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
 (2) Verordnungen auf Grund der Vorschriften dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr betraut und zwar
 - 1. im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft hinsichtlich des § 16, soweit Verordnungen über die Vermeidung der Verunreinigung der ober- und unterirdischen Gewässer, der Vermeidung von Beeinträchtigungen von Wasseranlagen und der Vermeidung der Verschlechterung der physikalischen und biologischen Beschaffenheit der Grundstücke in Betracht kommen;
-- 2. im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie hinsichtlich des § 5 Abs. 7 und des § 16, soweit Verordnungen zur Abwendung von Gefahren, von die Sicherheit bedrohenden Betriebsarten und zur Vermeidung von Gefährdungen der öffentlichen Energieversorgung und des Bergbaues in Betracht kommen.
+- 2. im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie hinsichtlich des § 16, soweit Verordnungen zur Abwendung von Gefahren, von die Sicherheit bedrohenden Betriebsarten und zur Vermeidung von Gefährdungen des Bergbaues in Betracht kommen.
 (4) Mit der Vollziehung der §§ 6 Abs. 5, 10 bis 13 und 28 Z. 3 und 6 zweiter bis vierter Satz ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Verkehr betraut.
 (5) Mit der Vollziehung des § 29 Abs. 2 ist der Bundesminister für Handel, Gewerbe und Industrie betraut.
 _______________________
