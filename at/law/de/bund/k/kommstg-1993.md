@@ -102,7 +102,7 @@ Zerlegung und Zuteilung der Bemessungsgrundlage
 (6) Ist ein Kommunalsteuerbescheid von einem Zerlegungs- oder Zuteilungsbescheid abzuleiten ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Falle der nachträglichen Abänderung, Aufhebung oder Erlassung des Zerlegungs oder Zuteilungsbescheides von Amts wegen von der Gemeinde durch einen neuen Kommunalsteuerbescheid zu ersetzen, oder, wenn die Voraussetzungen für die Erlassung eines abgeleiteten Kommunalsteuerbescheides nicht mehr vorliegen, aufzuheben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40013806","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40034459","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
 Entstehung der Steuerschuld, Selbstberechnung, Fälligkeit und
 Steuererklärung
@@ -110,12 +110,13 @@ Steuererklärung
 (2) Die Kommunalsteuer ist vom Unternehmer für jeden Kalendermonat selbst zu berechnen und bis zum 15. des darauffolgenden Monates (Fälligkeitstag) an die Gemeinde zu entrichten.
 (3) Erweist sich die Selbstberechnung des Unternehmers als nicht richtig oder wird die selbstberechnete Kommunalsteuer nicht oder nicht vollständig entrichtet, hat die Gemeinde einen Kommunalsteuerbescheid zu erlassen.
 (4) Für jedes abgelaufene Kalenderjahr ist bis 31. März des darauffolgenden Kalenderjahres der Gemeinde eine nach Kalendermonaten aufgegliederte Steuererklärung über die Berechnungsgrundlagen abzugeben; im Falle der Aufgabe einer Betriebsstätte ist die Steuererklärung binnen einem Monat ab Aufgabe abzugeben.
+(5) Der Unternehmer hat jene Aufzeichnungen zu führen, die zur Erfassung der abgabepflichtigen Tatbestände dienen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12052708","since":"1993-12-01"} -->
+<!-- {"label":"§ 12","id":"NOR40034460","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
-Eigener Wirkungsbereich der Gemeinde
-§ 12. Die in den §§ 5, 10 und 11 geregelten Aufgaben der Gemeinde sind solche des eigenen Wirkungsbereiches.
+**Eigener Wirkungsbereich der Gemeinde**
+§ 12. Die in den §§ 5, 10, 11 und 14 geregelten Aufgaben der Gemeinde sind solche des eigenen Wirkungsbereiches.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12052709","since":"1993-12-01"} -->
@@ -125,11 +126,12 @@ Eigener Wirkungsbereich der Gemeinde
 (2) Ist diese im Ausland, ist das Finanzamt örtlich zuständig, in dessen Bereich sich die wirtschaftlich bedeutendste inländische Betriebsstätte des ausländischen Unternehmers befindet; für Wanderunternehmen ist die (voraussichtlich) längste inländische Betriebsdauer maßgebend, bei gleich langer Dauer die zuletzt ausgeübte unternehmerische Tätigkeit.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12052710","since":"1993-12-01"} -->
+<!-- {"label":"§ 14","id":"NOR40034461","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
-Beistandsleistung
-§ 14. (1) Die erhebungsberechtigten Gemeinden haben den Abgabenbehörden des Bundes die anläßlich einer gemeindebehördlichen Prüfung der Kommunalsteuer rechtskräftig festgestellten Bemessungsgrundlagen mitzuteilen. Die Abgabenbehörden des Bundes haben den erhebungsberechtigten Gemeinden die anläßlich einer abgabenbehördlichen Prüfung des Dienstgeberbeitrags rechtskräftig festgestellten Bemessungsgrundlagen mitzuteilen.
-(2) Die in einer Gemeinde zum 31. Dezember eines jeden Jahres erfaßten Dienstgeber sowie die Summe der ihnen für dieses Jahr gebarungsmäßig vorgeschriebenen Dienstgeberbeiträge sind der jeweiligen Gemeinde von der Bundesfinanzverwaltung bis 15. Februar des Folgejahres bekanntzugeben. Eine Bekanntgabe dieser Daten hat erstmalig für das Kalenderjahr 1993 bis 15. Februar 1994 zu erfolgen.
+Kommunalsteuerprüfung
+§ 14. (1) Die Prüfung der für Zwecke der Kommunalsteuer zu führenden Aufzeichnungen (Kommunalsteuerprüfung) obliegt dem für die Lohnsteuerprüfung zuständigen Finanzamt (§ 81 EStG 1988) oder dem für die Sozialversicherungsprüfung zuständigen Krankenversicherungsträger (§ 41a Abs. 1 und 2 ASVG). Die Prüfung ist gemeinsam mit der Lohnsteuerprüfung (§ 86 EStG 1988) und mit der Sozialversicherungsprüfung (§ 41a ASVG) durchzuführen. Den Prüfungsauftrag hat jenes Finanzamt oder jener Krankenversicherungsträger zu erteilen, das/der den Prüfungsauftrag für die Lohnsteuerprüfung oder die Sozialversicherungsprüfung zu erteilen hat. Für die Kommunalsteuerprüfung gelten die für Prüfungen gemäß § 151 der Bundesabgabenordnung maßgeblichen Vorschriften der Bundesabgabenordnung. Bei der Durchführung der Kommunalsteuerprüfung ist das Prüfungsorgan des Finanzamtes oder des Krankenversicherungsträgers als Organ der jeweils berührten Gemeinde tätig. Die berührten Gemeinden sind von der Prüfung sowie vom Inhalt des Prüfungsberichtes oder der aufgenommenen Niederschrift zu verständigen. Die Gemeinden sind berechtigt, in begründeten Einzelfällen eine Kommunalsteuerprüfung anzuregen. Das Recht der Gemeinden auf Durchführung einer Nachschau gemäß der jeweils für sie geltenden Landesabgabenordnung (Abgabenverfahrensgesetz) bleibt unberührt, wobei § 148 Abs. 3 der Bundesabgabenordnung sinngemäß anzuwenden ist.
+(2) Die Gemeinden haben den Finanzämtern (§ 81 EStG 1988) und den Krankenversicherungsträgern (§ 23 Abs. 1 ASVG) alle für die Erhebung der Kommunalsteuer bedeutsamen Daten zur Verfügung zu stellen. Diese Daten dürfen nur in der Art und dem Umfang verwendet werden, als dies zur Wahrnehmung der gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die Verwendung nicht notwendiger Daten (Ballastwissen, Überschusswissen) ist unzulässig. Daten, die mit an Sicherheit grenzender Wahrscheinlichkeit nicht mehr benötigt werden, sind möglichst rasch zu löschen.
+(3) Der Aufwand für die Kommunalsteuerprüfung ist bei Prüfungen durch das Finanzamt vom Bund, bei Prüfungen durch den Krankenversicherungsträger vom Krankenversicherungsträger zu tragen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40025066","since":"2001-12-19"} -->
@@ -140,7 +142,7 @@ Strafbestimmungen
 (3) Die Ahndung der Verwaltungsübertretungen richtet sich nach dem Verwaltungsstrafgesetz 1991.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40025067","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40034462","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
 Inkrafttreten
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
@@ -149,6 +151,7 @@ Inkrafttreten
 (4) § 2, § 5 Abs. 1 letzter Satz, § 6 erster Satz und § 11 Abs. 1 erster Satz, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, sind erstmals für den Monat Jänner 2001 anzuwenden.
 (5) § 9 sowie § 15 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001, sind erstmals für den Monat Jänner 2002 anzuwenden.
 (6) § 2 lit. b, § 5 Abs. 1, § 6, § 7 Abs. 1, § 9, § 15 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2001 sind erstmals für den Monat Jänner 2002 anzuwenden.
+(7) § 11 Abs. 5 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002, sind erstmals für den Monat Jänner 2003 anzuwenden. § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 ist erstmals auf Kommunalsteuerprüfungen anzuwenden, die nach dem 31. Dezember 2002 begonnen werden. § 14 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 132/2002 ist letztmals für Dienstgeberbeiträge anzuwenden, für die der Anspruch vor dem 1. Jänner 2003 entsteht.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
