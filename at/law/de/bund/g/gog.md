@@ -60,6 +60,13 @@ Ernennung der richterlichen und staatsanwaltschaftlichen Beamten.
 §. 18.
 Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlichen Beamten werden durch das gegenwärtige Gesetz nicht berührt.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12000096","since":"1975-01-01","amended_by":"BGBl. Nr. 499/1974"} -->
+
+§. 21.
+Die fachmännischen Laienrichter werden vor Antritt ihres Amtes vom Präsidenten des Gerichtshofes, für den sie ernannt wurden, beeidet. Bei Wiederernennung genügt die Verweisung auf den bereits geleisteten Eid.
+Nach der Eidesleistung kommen den fachmännischen Laienrichtern für die Dauer ihres Amtes in Ansehung der Ausübung desselben die Rechte und Pflichten eines selbstständigen Richters zu. Sie können weder zeitweise ihres Amtes enthoben noch an eine andere Stelle versetzt werden; zur Amtsentsetzung ist zu schreiten, wenn der fachmännische Laienrichter die Eigenberechtigung verliert, ohne genügende Entschuldigung die Pflichten seines Amtes dauernd vernachlässigt, oder innerhalb seiner Amtsperiode durch ein inländisches Gericht wegen einer mit Bereicherungsvorsatz begangenen strafbaren Handlung oder wegen einer strafbaren Handlung gegen die Sittlichkeit verurteilt wird. Die Amtsentsetzung kann, außer den Fällen strafrechtlicher Verurtheilung und des Verlustes der Eigenberechtigung, nur nach vorausgegangener mündlicher Verhandlung durch Erkenntnis des Oberlandesgerichtes verhängt werden (Gesetz vom 21. Mai 1868, R. G. Bl. Nr. 46).
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12000097","since":"1959-05-22","amended_by":"BGBl. Nr. 126/1959"} -->
 
@@ -218,6 +225,16 @@ Zur Besorgung der Kanzleigeschäfte und zur Unterstützung der Beamten der Geric
 Als Kanzleigehilfen gegen festen Gehalt dürfen nur Personen verwendet werden, welche die Prüfung als Beamte der Gerichtskanzlei oder eine besondere Prüfung bestanden haben.
 Die näheren Vorschriften über diese Prüfung und die sonstigen Bestimmungen über die Befähigung zur Verwendung als Kanzleigehilfe, sowie die Bezeichnung der zur Entlassung von Kanzleigehilfen berechtigten Organe bleiben den im Verordnungswege zu erlassenden Dienstvorschriften und den zu deren Durchführung vom Justizminister erlassenden Anordnungen vorbehalten.
 Die Kanzleigehilfen haben die genaue Erfüllung der ihnen ertheilten Dienstaufträge und die Verschwiegenheit in Sachen des gerichtlichen Dienstes eidlich zu geloben.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12000127","since":"1975-01-01","amended_by":"BGBl. Nr. 499/1974"} -->
+
+§. 52.
+Dem Bedürfnis nach vorübergehender Personalvermehrung, das sich durch die Behinderung eines Kanzleibeamten, stärkeren Geschäftsandrang oder aus anderen Gründen ergibt, kann der Präsident des Oberlandesgerichtes durch einstweilige Zuweisungen aus dem Kanzleipersonale seines Sprengels abhelfen.
+Für unaufschiebbare Geschäfte kann die Vertretung eines behinderten Beamten der Gerichtskanzlei durch eine jede vom Richter berufene Person erfolgen. Dieselbe ist, wenn sie nicht schon einen Diensteid abgelegt hat, vorher an Eidesstatt zu verpflichten.
+Zur Besorgung der im Abs. 2 genannten Geschäfte darf nicht aufgenommen werden, wer durch ein inländisches Gericht
+- 1. wegen einer oder mehrerer mit Vorsatz begangenen strafbaren Handlungen zu einer mehr als einjährigen Freiheitsstrafe oder
+- 2. wegen einer mit Bereicherungsvorsatz begangenen strafbaren Handlung oder wegen einer strafbaren Handlung gegen die Sittlichkeit verurteilt worden ist.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12000128","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
