@@ -21,20 +21,6 @@ language_status: "official"
 A. Slg. Nr. 2, lauten, sind so zu vollziehen, als ob sie auf Freiheitsstrafe im Sinne des Strafgesetzbuches lauteten.
 - 2. Verschärfungen einer Kerker- oder Arreststrafe im Sinne des Österreichischen Strafgesetzes 1945, A. Slg. Nr. 2, sind nicht mehr zu vollziehen.
 
-## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12029537","since":"1988-03-01"} -->
-
-Artikel III
-Anhaltung geistig abnormer Rechtsbrecher
-(Anm.: Aufgehoben durch Art. IV, BGBl. Nr. 605/1987)
-
-## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12029538","since":"1988-03-01"} -->
-
-Artikel IV
-Anhaltung entwöhnungsbedürftiger Rechtsbrecher
-(Anm.: Aufgehoben durch Art. IV, BGBl. Nr. 605/1987)
-
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12029539","since":"1975-01-01"} -->
 
