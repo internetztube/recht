@@ -27,14 +27,16 @@ II. Nicht-öffentliche Eisenbahnen, und zwar:
 - 2. Materialbahnen und Materialseilbahnen.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR12146234","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+<!-- {"label":"§ 1a","id":"NOR12159922","since":"1999-08-20","amended_by":"BGBl. I Nr. 166/1999"} -->
 
 § 1a. (1) Eisenbahnunternehmen werden im Bereich des Schienenverkehrs auf Haupt- und Nebenbahnen unterschieden in:
 - 1. Eisenbahninfrastrukturunternehmen,
 die dem Bau und Betrieb von Schieneninfrastruktur dienen, darüber verfügungsberechtigt sind und sie zur Benützung zwecks Eisenbahnverkehrs bereithalten;
 - 2. Eisenbahnverkehrsunternehmen,
 die dem Eisenbahnverkehr auf Eisenbahnanlagen von Eisenbahninfrastrukturunternehmen dienen und die selbst die Traktion sicherstellen.
-Eisenbahnunternehmen können sowohl Eisenbahninfrastrukturunternehmen als auch Eisenbahnverkehrsunternehmen sein.
+Eisenbahnunternehmen können Eisenbahninfrastrukturunternehmen, Eisenbahnverkehrsunternehmen oder sowohl Eisenbahninfrastrukturunternehmen als auch Eisenbahnverkehrsunternehmen (integrierte Eisenbahnunternehmen) sein; in letzterem Falle beziehen sich die in diesem Bundesgesetz
+  - a) für Eisenbahninfrastrukturunternehmen statuierten Rechte und Pflichten auf die Funktion des Eisenbahnunternehmens als Eisenbahninfrastrukturunternehmen und die
+  - b) für Eisenbahnverkehrsunternehmen statuierten Rechte und Pflichten auf die Funktion des Eisenbahnunternehmens als Eisenbahnverkehrsunternehmen.
 (2) Eine internationale Gruppierung ist die Verbindung von mindestens zwei Eisenbahnverkehrsunternehmen, deren Tätigkeit nicht auf den Regionalverkehr beschränkt ist und deren Sitz in verschiedenen Mitgliedstaaten der Europäischen Union oder von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum liegt, zum Zweck der Erbringung grenzüberschreitender Verkehrsleistungen zwischen Mitgliedstaaten.
 (3) Regionalverkehr sind jene Verkehrsleistungen, die den Verkehrsbedarf einer Region decken.
 
@@ -340,13 +342,13 @@ Rechte des Eisenbahnunternehmens.
 § 25. Die Zuständigkeit zur Bestellung oder Auferlegung von Leistungen nach der Verordnung (EWG) Nr. 1191/69 in der Fassung der Verordnung (EWG) Nr. 1893/91 richtet sich auf Bundesseite nach den Aufgaben gemäß den besonderen bundesgesetzlichen Bestimmungen. Diese gesondert geregelten Bestellzuständigkeiten des Bundes beziehen sich nicht auf die Schülerfreifahrten und Lehrlingsfreifahrten nach dem Familienlastenausgleichsgesetz 1967.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12146271","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+<!-- {"label":"§ 26","id":"NOR12159927","since":"1999-08-20","amended_by":"BGBl. I Nr. 166/1999"} -->
 
 § 26. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 15/1998)
 (2) Ein Eisenbahnunternehmen, dessen Vermögen dem Heimfall (§ 31) unterliegt, bedarf zur Aufnahme von Darlehen der Genehmigung des Bundesministeriums für Verkehr und Elektrizitätswirtschaft im Einvernehmen mit dem Bundesministerium für Finanzen; sie darf nur erteilt werden, wenn öffentliche Interessen nicht entgegenstehen.
 (3) Die Veräußerung oder Verpachtung einer Eisenbahn oder Eisenbahnstrecke sowie die sonstige Überlassung des ganzen oder eines Teiles des Betriebes bedarf der Genehmigung der Behörde; sie ist zu erteilen, wenn öffentliche Interessen nicht entgegenstehen.
-(4) Die Veräußerung oder Belastung von Liegenschaften, die Eisenbahnanlagen sind, bedarf der Genehmigung der Behörde; das gleiche gilt für die Vermietung und die Verpachtung mit einer mehr als einjährigen Kündigungsfrist. Die Genehmigung darf nur erteilt werden, wenn öffentliche Interessen nicht entgegenstehen.
-(5) Wurden die in Abs. 2 bis 4 bezeichneten Rechtsakte ohne Genehmigung gesetzt, so sind sie, unbeschadet der Bestimmungen des § 54 Abs. 2, nichtig.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 166/1999)
+(5) Wurden die in Abs. 2 und 3 bezeichneten Rechtsakte ohne Genehmigung gesetzt, so sind sie, unbeschadet der Bestimmungen des § 86 Abs. 2, nichtig.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12146272","since":"1957-03-08"} -->
@@ -674,3 +676,15 @@ ABSCHNITT VIII.
 **ABSCHNITT IX.**
 **Vollziehung.**
 § 61. Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Bundesministerium für Verkehr und Elektrizitätswirtschaft betraut.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12159953","since":"1999-08-20","amended_by":"BGBl. I Nr. 166/1999"} -->
+
+2. Teil
+Schienen-Control GmbH
+Gründung der Schienen-Control GmbH
+§ 76. (1) Zur Wahrung der ihr durch dieses Bundesgesetz übertragenen Aufgaben wird eine Gesellschaft mit beschränkter Haftung mit einem Stammkapital von 10 Millionen Schilling gegründet. Der Sitz der Gesellschaft ist Wien. Sie ist nicht gewinnorientiert.
+(2) Die Gesellschaft mit beschränkter Haftung führt die Firma „Schienen-Control Österreichische Gesellschaft für Schienenverkehrsmarktregulierung mit beschränkter Haftung'' (Schienen-Control GmbH). Ihre Anteile sind zu 100% dem Bund vorbehalten. Die Verwaltung der Anteilsrechte für den Bund obliegt dem Bundesminister für Wissenschaft und Verkehr.
+(3) Der Bundesminister für Wissenschaft und Verkehr wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen Kapitalerhöhungen zuzustimmen.
+(4) Der Bundesminister für Wissenschaft und Verkehr hat dafür Sorge zu tragen, daß dem Aufsichtsrat der Schienen-Control GmbH auch ein Vertreter des Bundesministers für Finanzen angehört.
+(5) Das Stammkapital für die Gründung der Gesellschaft ist beim bundesfinanzgesetzlichen Ansatz 1/65133 im Jahr 1999 zu budgetieren.
