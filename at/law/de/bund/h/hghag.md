@@ -247,11 +247,12 @@ ABSCHNITT III.
 (2) Das Bundesgesetz vom 26. Februar 1920, StGBl. Nr. 101, über den Dienstvertrag der Hausgehilfen (Hausgehilfengesetz) in der geltenden Fassung wird außer Kraft gesetzt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40262715","since":"1962-09-01"} -->
+<!-- {"label":"§ 27","id":"NOR40262716","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->
 
 **Inkraftsetzung und Vollziehung.**
 § 27. (1) Dieses Bundesgesetz tritt am 1. September 1962 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Justiz betraut.
+(3) § 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft. Zugleich tritt Abschnitt III außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40260937","since":"1962-09-01"} -->
