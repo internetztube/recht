@@ -47,6 +47,17 @@ Versetzung
 Nebenbeschäftigung
 § 8. Der Vertragsbedienstete hat jede erwerbsmäßige Nebenbeschäftigung, die voraussichtlich die Dauer von vier Wochen überschreitet, seiner vorgesetzten Dienststelle zu melden.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12096241","since":"1971-08-06","amended_by":"BGBl. Nr. 281/1971"} -->
+
+**Entlohnungsgruppen des Entlohnungsschemas I**
+§ 10. Das Entlohnungsschema I umfaßt die folgenden Entlohnungsgruppen:
+Entlohnungsgruppe a = höherer Dienst,
+Entlohnungsgruppe b = gehobener Dienst,
+Entlohnungsgruppe c = Fachdienst,
+Entlohnungsgruppe d = mittlerer Dienst,
+Entlohnungsgruppe e = Hilfsdienst.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12094482","since":"1956-01-03","amended_by":"BGBl. Nr. 174/1959"} -->
 
@@ -120,6 +131,21 @@ Vorschuß und Geldaushilfe
 (3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des zweifachen Monatsentgeltes übersteigt oder der binnen einem Zeitraum von mehr als 18 Monaten zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für Finanzen erforderlich.
 (4) Die Bestimmungen der Abs. 1 bis 3 sind auf Vertragsbedienstete, mit denen ein Dienstverhältnis auf bestimmte Zeit eingegangen wurde, nicht anzuwenden.
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12096243","since":"1971-08-06","amended_by":"BGBl. Nr. 281/1971"} -->
+
+Enden des Dienstverhältnisses
+§ 30. (1) Das Dienstverhältnis des Vertragsbediensteten endet, unbeschadet der Bestimmungen des § 24 Abs. 9 und des § 46 Abs. 6,
+- a) durch Tod,
+- b) durch einverständliche Lösung,
+- c) durch Übernahme des Vertragsbediensteten in ein öffentlich-rechtliches Dienstverhältnis zum Bund,
+- d) durch Übernahme des Vertragsbediensteten in ein anderes Dienstverhältnis zum Bund, aus dem dem Vertragsbediensteten eine Anwartschaft auf einen Ruhe(Versorgungs)genuß erwächst oder
+- e) durch vorzeitige Auflösung.
+Ein auf bestimmte Zeit eingegangenes Dienstverhältnis endet auch mit dem Ablauf der Zeit, für die es eingegangen wurde, oder mit dem Abschluß der Arbeit, auf die es abgestellt war; ein auf unbestimmte Zeit eingegangenes Dienstverhältnis endet ferner durch Kündigung mit Ablauf der Kündigungsfrist.
+(2) Ein Dienstverhältnis auf Probe kann von jedem Vertragsteil jederzeit gelöst werden.
+(3) Eine entgegen den Vorschriften des § 32 ausgesprochene Kündigung ist rechtsunwirksam. Eine entgegen den Vorschriften des § 34 ausgesprochene Entlassung gilt als Kündigung, wenn der angeführte Auflösungsgrund einen Kündigungsgrund im Sinne des § 32 Abs. 2 darstellt; liegt auch kein Kündigungsgrund vor, so ist die ausgesprochene Entlassung rechtsunwirksam.
+(4) In den Fällen des Abs. 3 ist § 17 Abs. 3 zweiter und dritter Satz sinngemäß anzuwenden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12094513","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
