@@ -144,6 +144,21 @@ grundbücherlich sichergestellt sind, haben als Beitrag 5 v. H. der nach diesem 
 (2) Das Bundesministerium für Handel und Wiederaufbau stellt nach Anhörung der Kommission (§ 5) und der Landesregierungen Richtlinien über die Reihenfolge, in der der Wiederaufbau im allgemeinen und die Wiederherstellung im Einzelfalle durchzuführen ist, auf, die für die mit der Handhabung dieses Bundesgesetzes betrauten Behörden bindend sind. Die Gewährung der Fondshilfe kann von Auflagen, insbesondere hinsichtlich der bautechnischen und bauwirtschaftlichen Gestaltung sowie hinsichtlich der Ausführung und Überwachung der Wiederherstellungsarbeiten, abhängig gemacht werden. Bei der Gewährung von Fondshilfe ist darauf Bedacht zu nehmen, daß die Fondsmittel in einem Ausmaß den Bundesländern zufließen, das der Höhe der vom Bundesministerium für Handel und Wiederaufbau festgestellten Kriegsschäden an Wohnhäusern in den einzelnen Bundesländern entspricht.
 (3) Ansuchen um Fondshilfe nach § 15 Abs. 1 lit. b können, soweit im folgenden nichts anderes bestimmt wird, nur bis 30. Juni 1954 eingereicht werden. Ansuchen, die nach diesem Zeitpunkt eingereicht werden, sind abzuweisen. Über diesen Zeitpunkt hinaus können solche Ansuchen von Personen, denen bisher eine Fondshilfe nach § 15 Abs. 1 lit. b nicht oder in einer Gesamthöhe von nicht mehr als 3000 S gewährt wurde, in der Zeit vom 1. Juli 1958 bis 31. Dezember 1959 und von Kriegsgefangenen und Zivilinternierten, die nach dem 31. Dezember 1959 oder innerhalb eines Zeitraumes von sechs Monaten unmittelbar vorher aus der Kriegsgefangenschaft (Internierung) entlassen werden, bis zum Ablauf eines Jahres nach der Entlassung eingebracht werden.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR12145139","since":"1967-02-16","amended_by":"BGBl. Nr. 54/1967"} -->
+
+§ 19. (1) Durch den Bescheid, mit dem die Fondshilfe bewilligt wird, erwirbt der Bewerber einen Anspruch auf Abschluß eines diesem Bundesgesetz entsprechenden Vertrages. Der Bescheid tritt mit Abschluß dieses Vertrages außer Wirksamkeit.
+(2) Der Fonds hat, solange ein Vertrag gemäß Abs. 1 nicht abgeschlossen ist, den Bewilligungsbescheid zu widerrufen, andernfalls das Darlehen unter Beachtung einer vierteljährlichen Kündigungsfrist zur Rückzahlung zu kündigen, wenn
+- a) der Bewerber durch sein Verschulden mit den Wiederherstellungsarbeiten nicht binnen drei Monaten nach Verständigung von der Bewilligung begonnen, sie nicht gehörig fortgesetzt oder nicht zeitgerecht beendet hat, oder
+- b) der Bewerber bei der Durchführung der Wiederherstellungsarbeiten in wesentlichen Punkten eigenmächtig von dem der Bewilligung zugrunde gelegten Bauvorhaben abweicht, oder
+- c) der Bewerber eine Handlung setzt, die auf Grund der §§ 24 und 25 dieses Bundesgesetzes mit Strafe bedroht ist, oder
+- d) das Darlehen erschlichen ist, oder
+- e) an einer Wohnung Wohnungseigentum begründet wurde und die Wohnung nicht zur Befriedigung des Wohnbedürfnisses des Wohnungseigentümers, seines nahen Angehörigen im Sinne des § 19 Abs. 2 Z 10 des Mietengesetzes oder seines Dienstnehmers regelmäßig verwendet wird, es sei denn, daß der Wohnungseigentümer wegen nachgewiesener Krankheit, zu Kur- oder Unterrichtszwecken oder aus zwingenden beruflichen Gründen abwesend ist, oder
+- f) an einem Geschäftsraum Wohnungseigentum begründet wurde und der Geschäftsraum weder vom Wohnungseigentümer noch von einem nahen Angehörigen im Sinne des § 19 Abs. 2 Z 10 des Mietengesetzes zur Befriedigung regelmäßiger geschäftlicher Betätigung verwendet wird, es sei denn, daß der Wohnungseigentümer sein im Geschäftsraum betriebenes Unternehmen verpachtet hat.
+(3) Ist an einer Wohnung (Geschäftsraum) vor dem 1. Feber 1967 Wohnungseigentum begründet worden, so darf die Kündigung nach Abs. 2 lit. e und f nicht vor dem 1. Jänner 1968 ausgesprochen werden. In der Fällen des Abs. 2 lit. e und f ist die Kündigung nur hinsichtlich des auf die betreffende Wohnung (Geschäftsraum) entfallenden Darlehensteilbetrages zulässig und nur der Eigentümer dieser Wohnung (Geschäftsraum) zur Rückzahlung des gekündigten Darlehensteilbetrages verpflichtet.
+(4) Über den Anspruch des Bewerbers auf die Fondshilfe kann weder durch Abtretung, Anweisung oder Verpfändung noch auf irgendeine andere Weise unter Lebenden verfügt werden. Dieser Anspruch kann auch nicht von Dritten in Exekution gezogen werden. Ausnahmsweise kann in den Fällen des § 15 Abs. 3 mit schriftlicher Zustimmung des Fonds über den Anspruch des Bewerbers auf die Fondshilfe durch Abtretung verfügt werden.
+(5) Im Falle der Zwangsversteigerung einer Liegenschaft sind pfandrechtlich sichergestellte Forderungen des Fonds aus Darlehen nach § 15, soweit sie in der Verteilungsmasse (§ 215 EO.) Deckung finden, durch Barzahlung zu berichtigen, andernfalls vom Ersteher ohne Anrechnung auf das Meistbot zu übernehmen.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12145140","since":"1951-01-01","amended_by":"BGBl. Nr. 26/1951"} -->
 
@@ -196,6 +211,11 @@ grundbücherlich sichergestellt sind, haben als Beitrag 5 v. H. der nach diesem 
 
 **Viertes Hauptstück.**
 § 30. Auf die Behebung von Kriegsschäden, für die Fondshilfe nach § 17 lit. d nicht gewährt werden darf, an Bestandobjekten, die hinsichtlich der Mietzinsbildung dem Mietengesetz unterliegen, finden die Bestimmungen der §§ 7 und 8 des Mietengesetzes Anwednung.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR12145152","since":"1967-02-16","amended_by":"BGBl. Nr. 54/1967"} -->
+
+§ 31a. Das an einer mit Fondshilfe wiederhergestellten Wohnung (einem Geschäftsraum) begründete Wohnungseigentum darf innerhalb eines Zeitraumes von sechs Jahren, falls das Wohnungseigentum nach dem 31. Jänner 1967 begründet wurde, innerhalb eines Zeitraumes von zehn Jahren nach seiner grundbücherlichen Eintragung nur mit Zustimmung des Fonds weiterveräußert werden; das Veräußerungsverbot ist auf Antrag des Fonds zu seinem Gunsten im Grundbuch einzuverleiben.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12145153","since":"1951-01-01"} -->
