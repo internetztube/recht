@@ -37,12 +37,12 @@ language_status: "official"
 § 4. Die Frist für die Geltendmachung von Rückstellungsansprüchen gemäß den Bestimmungen des Ersten, des Zweiten und des Dritten sowie der §§ 6, 8 und 10 Abs. 2 des Fünften Rückstellungsgesetzes, die erst nach Durchführung eines Verfahrens nach § 3 Abs. 2 beziehungsweise § 5 des Fünften Rückstellungsgesetzes gestellt werden, wird, sofern der Antrag nach § 2 des Fünften Rückstellungsgesetzes spätestens am 30. Juni 1954 eingebracht worden ist, bis zum Ablauf von drei Monaten nach Rechtskraft des Erkenntnisses nach § 3 Abs. 2 beziehungsweise § 5 Abs. 2 des Fünften Rückstellungsgesetzes verlängert.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40200936","since":"1954-12-01","amended_by":"BGBl. Nr. 252/1954"} -->
+<!-- {"label":"§ 5","id":"NOR40200937","since":"1955-10-21","amended_by":"BGBl. Nr. 201/1955"} -->
 
-§ 5. Die Frist für die Geltendmachung von Rückstellungsansprüchen nach dem Ersten, dem Zweiten, dem Dritten und dem Fünften Rückstellungsgesetz wird bis 31. Dezember 1955 verlängert:
-- 1. für Ansprüche auf Vermögen, das Stiftungen und Fonds entzogen worden ist, die während der deutschen Besetzung Österreichs aufgelöst worden sind und am 1. Dezember 1953 in ihrer Rechtspersönlichkeit noch nicht wiederhergestellt waren,
-- 2. für Ansprüche auf Vermögen, das am 30. Juni 1952 ganz oder teilweise unter öffentlicher Verwaltung gemäß § 2 Abs. 1 lit. e des Verwaltergesetzes, BGBl. Nr. 157/1946, gestanden ist,
-- 3. für Ansprüche auf Vermögen, sofern die Anwendung der österreichischen Rechtsvorschriften von einer Tatsache abhängt, die außerhalb der österreichischen Rechtsordnung liegt oder das Recht durch eine solche Tatsache betroffen wird. Die zur Entscheidung über den Rückstellungsanspruch zuständige Stelle hat, falls eine Partei sich auf eine solche Tatsache beruft und die Stelle das Vorliegen dieser Tatsache verneinen zu müssen glaubt, vom Bundesministerium für Finanzen eine Äußerung einzuholen, die im Einvernehmen mit den beteiligten Bundesministerien abzugeben ist.
+§ 5. Die Frist für die Geltendmachung von Rückstellungsansprüchen nach dem Ersten, dem Zweiten, dem Dritten und dem Fünften Rückstellungsgesetz wird bis 31. Juli 1956 verlängert:
+- 1. für Ansprüche auf Vermögen, das Stiftungen und Fonds entzogen worden ist, die während der deutschen Besetzung Österreichs aufgelöst worden sind und am 1. Dezember 1953 in ihrer Rechtspersönlichkeit noch nicht wiederhergestellt waren;
+- 2. für Ansprüche auf Vermögen, das entweder am 30. Juni 1952 oder in einem späteren Zeitpunkte ganz oder teilweise unter öffentlicher Verwaltung gemäß § 2 Abs. 1 lit. e des Verwaltergesetzes, BGBl. Nr. 157/1946, gestanden oder gestellt worden ist;
+- 3. für Ansprüche auf Vermögen, sofern in der Zeit nach Beendigung der deutschen Besetzung Österreichs die Anwendung der österreichischen Rechtsvorschriften von einer Tatsache abgehangen ist, die außerhalb der österreichischen Rechtsordnung lag, oder das Recht durch eine solche Tatsache betroffen war. Die zur Entscheidung über den Rückstellungsanspruch zuständige Stelle hat, falls eine Partei sich auf eine solche Tatsache beruft und die Stelle das Vorliegen dieser Tatsache verneinen zu müssen glaubt, vom Bundesministerium für Finanzen eine Äußerung einzuholen, die im Einvernehmen mit den beteiligten Bundesministerien abzugeben ist.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40200934","since":"1953-12-01"} -->
