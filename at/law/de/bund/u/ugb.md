@@ -1251,6 +1251,11 @@ Handelsgeschäfte.
 **Reeder und Reederei.**
 § 484. Reeder ist der Eigentümer eines ihm zum Erwerbe durch die Seefahrt dienenden Schiffes.
 
+## § 485
+<!-- {"label":"§ 485","id":"NOR12022016","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 485. Der Reeder ist für den Schaden verantwortlich, den eine Person der Schiffsbesatzung einem Dritten durch ihr Verschulden in Ausführung ihrer Dienstverrichtungen zufügt. Er haftet den Ladungsbeteiligten jedoch nur soweit, wie der Verfrachter ein Verschulden der Schiffsbesatzung zu vertreten hat.
+
 ## § 486
 <!-- {"label":"§ 486","id":"NOR12022017","since":"1939-03-01"} -->
 
@@ -1591,6 +1596,12 @@ am ersten geeigneten Orte, wenn die Reise endet, ohne daß der Bestimmungshafen 
 (2) Auch in diesen Fällen kann er die Ladung nur zusammen mit dem Schiffe und der Fracht verbodmen (§ 680, Abs. 2).
 (3) Er hat die Verbodmung vor dem Verkaufe zu wählen, es sei denn, daß die Verbodmung einen unverhältnismäßigen Schaden für den Reeder zur Folge haben würde.
 
+## § 541
+<!-- {"label":"§ 541","id":"NOR12022072","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 541. (1) Die Verbodmung der Ladung oder die Verfügung über Ladungsteile durch Verkauf oder Verwendung wird in den Fällen des § 540 als ein für Rechnung des Reeders abgeschlossenes Kreditgeschäft (§ 528, § 754, Nr. 6) angesehen.
+(2) Auf den Ersatz, den der Reeder zu leisten hat, findet § 658 Anwendung. Übersteigt im Fall der Verfügung über die Güter durch Verkauf der Reinerlös den im § 658 bezeichneten Wert, so tritt an dessen Stelle der Reinerlös.
+
 ## § 542
 <!-- {"label":"§ 542","id":"NOR12022073","since":"1939-03-01"} -->
 
@@ -1693,6 +1704,12 @@ Der Bezug der Heuer wird während des Aufenthalts in einer Krankenanstalt nicht 
 
 § 558. In der Verfrachtung eines ganzen Schiffes ist die Kajüte nicht einbegriffen; es dürfen jedoch ohne Einwilligung des Befrachters in die Kajüte keine Güter verladen werden.
 
+## § 559
+<!-- {"label":"§ 559","id":"NOR12022090","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 559. (1) Bei jeder Art von Frachtvertrag hat der Verfrachter dafür zu sorgen, daß das Schiff in seetüchtigem Stand, gehörig eingerichtet, ausgerüstet, bemannt und mit genügenden Vorräten versehen ist (Seetüchtigkeit) sowie daß sich die Laderäume einschließlich der Kühl- und Gefrierräume in dem für die Aufnahme, Beförderung und Erhaltung der Güter erforderlichen Zustand befinden (Ladungstüchtigkeit).
+(2) Er haftet dem Ladungsbeteiligten für den Schaden, der auf einem Mangel der See- oder Ladungstüchtigkeit beruht, es sei denn, daß der Mangel bei Anwendung der Sorgfalt eines ordentlichen Verfrachters bis zum Antritt der Reise nicht zu entdecken war.
+
 ## § 560
 <!-- {"label":"§ 560","id":"NOR12022091","since":"1939-03-01"} -->
 
@@ -1709,6 +1726,37 @@ Der Bezug der Heuer wird während des Aufenthalts in einer Krankenanstalt nicht 
 
 § 562. (1) Der Verfrachter ist verpflichtet, statt der vertragsmäßigen Güter andere, von dem Befrachter zur Verschiffung nach demselben Bestimmungshafen ihm angebotene Güter anzunehmen, wenn dadurch seine Lage nicht erschwert wird.
 (2) Diese Vorschrift findet keine Anwendung, wenn die Güter im Vertrage nicht bloß nach Art oder Gattung, sondern speziell bezeichnet sind.
+
+## § 563
+<!-- {"label":"§ 563","id":"NOR12022094","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 563. (1) Der Befrachter und der Ablader sind dem Verfrachter für die Richtigkeit ihrer Angaben über Maß, Zahl oder Gewicht sowie über Merkzeichen der Güter verantwortlich. Jeder haftet dem Verfrachter für den Schaden, der aus der Unrichtigkeit seiner Angaben entsteht. Den übrigen im § 512 Abs. 1 bezeichneten Personen haftet er nur, wenn ihm dabei ein Verschulden zur Last fällt.
+(2) Die Verpflichtungen, die dem Verfrachter auf Grund des Frachtvertrages gegenüber anderen Personen als dem Befrachter oder dem Ablader obliegen, werden durch Abs. 1 nicht berührt.
+
+## § 564
+<!-- {"label":"§ 564","id":"NOR12022095","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 564. (1) Bei unrichtigen Angaben über die Art und die Beschaffenheit der Güter haftet der Befrachter oder der Ablader, wenn ihm dabei ein Verschulden zur Last fällt, dem Verfrachter und den übrigen im § 512 Abs. 1 bezeichneten Personen für den Schaden, der aus der Unrichtigkeit der Angaben entsteht.
+(2) Das gleiche gilt, wenn er Kriegskonterbande oder Güter schuldhaft verladet, deren Ausfuhr, Einfuhr oder Durchfuhr verboten ist, oder wenn er bei der Abladung die gesetzlichen Vorschriften, insbesondere die Polizei-, Steuer- und Zollgesetze schuldhaft übertritt.
+(3) Seine Verantwortlichkeit den übrigen Personen gegenüber wird nicht dadurch ausgeschlossen, daß er mit Zustimmung des Schiffers handelt.
+(4) Er kann aus der Beschlagnahme der Güter keinen Grund herleiten, die Bezahlung der Fracht zu verweigern.
+(5) Gefährden die Güter das Schiff oder die übrige Ladung, so ist der Schiffer befugt, die Güter ans Land zu setzen oder in dringenden Fällen über Bord zu werfen.
+
+## § 564a
+<!-- {"label":"§ 564a","id":"NOR12022096","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 564a. Auch wer ohne Kenntnis des Schiffers Güter an Bord bringt, ist nach § 564 zum Ersatz des daraus entstehenden Schadens verpflichtet. Der Schiffer ist befugt, solche Güter wieder ans Land zu setzen oder, wenn sie das Schiff oder die übrige Ladung gefährden, nötigenfalls über Bord zu werfen. Hat der Schiffer die Güter an Bord behalten, so ist dafür die höchste, am Abladungsort zur Abladungszeit für solche Reisen und Güter bedungene Fracht zu bezahlen.
+
+## § 564b
+<!-- {"label":"§ 564b","id":"NOR12022097","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 564b. (1) Werden entzündliche, explosive oder sonst gefährliche Güter an Bord gebracht, ohne daß der Schiffer von ihnen oder ihrer gefährlichen Art oder Beschaffenheit Kenntnis erlangt hat, so haftet der Befrachter oder der Ablader nach § 564, auch ohne daß ihn ein Verschulden trifft. Der Schiffer ist in diesem Fall befugt, die Güter jederzeit und an jedem beliebigen Ort auszuschiffen, zu vernichten oder sonst unschädlich zu machen.
+(2) Hat der Schiffer der Abladung in Kenntnis der gefährlichen Art oder Beschaffenheit der Güter zugestimmt, so ist er berechtigt, in gleicher Weise zu verfahren, wenn die Güter das Schiff oder die übrige Ladung gefährden. Auch in diesem Fall ist der Verfrachter und der Schiffer zum Ersatz des Schadens nicht verpflichtet. Die Vorschriften über die Verteilung des Schadens im Fall der großen Haverei bleiben unberührt.
+
+## § 564c
+<!-- {"label":"§ 564c","id":"NOR12022098","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 564c. In den Fällen der §§ 564 bis 564b steht der Kenntnis des Schiffers die Kenntnis des Verfrachters oder des Schiffsagenten gleich.
 
 ## § 565
 <!-- {"label":"§ 565","id":"NOR12022099","since":"1939-03-01"} -->
@@ -1962,6 +2010,59 @@ verhindert ist.
 
 § 605. Hat bei der Verfrachtung des Schiffes im ganzen oder eines verhältnismäßigen Teiles oder eines bestimmt bezeichneten Raumes des Schiffes der Befrachter Unterfrachtverträge über Stückgüter geschlossen, so bleiben für die Rechte und Pflichten des ursprünglichen Verfrachters die Vorschriften der §§ 594 bis 602 maßgebend.
 
+## § 606
+<!-- {"label":"§ 606","id":"NOR12022140","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 606. Der Verfrachter ist verpflichtet, beim Einladen, Stauen, Befördern, Behandeln und Ausladen der Güter mit der Sorgfalt eines ordentlichen Verfrachters zu verfahren. Er haftet für den Schaden, der durch Verlust oder Beschädigung der Güter in der Zeit von der Annahme bis zur Ablieferung entsteht, es sei denn, daß der Verlust oder die Beschädigung auf Umständen beruht, die durch die Sorgfalt eines ordentlichen Verfrachters nicht abgewendet werden konnten.
+
+## § 607
+<!-- {"label":"§ 607","id":"NOR12022141","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 607. (1) Der Verfrachter hat ein Verschulden seiner Leute und der Schiffsbesatzung in gleichem Umfang zu vertreten wie eigenes Verschulden.
+(2) Ist der Schaden durch ein Verhalten bei der Führung oder der sonstigen Bedienung des Schiffes oder durch Feuer entstanden, so hat der Verfrachter nur sein eigenes Verschulden zu vertreten. Zur Bedienung des Schiffes gehören nicht solche Maßnahmen, die überwiegend im Interesse der Ladung getroffen werden.
+
+## § 608
+<!-- {"label":"§ 608","id":"NOR12022142","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 608. (1) Der Verfrachter haftet nicht für Schäden, die entstehen:
+- 1. aus Gefahren oder Unfällen der See oder anderer schiffbarer Gewässer;
+- 2. aus kriegerischen Ereignissen, Unruhen, Handlungen öffentlicher Feinde oder Verfügungen von hoher Hand sowie aus Quarantänebeschränkungen;
+- 3. aus gerichtlicher Beschlagnahme;
+- 4. aus Streik, Aussperrung oder einer sonstigen Arbeitsbehinderung;
+- 5. aus Handlungen oder Unterlassungen des Abladers oder Eigentümers des Gutes, seiner Agenten oder Vertreter;
+- 6. aus der Rettung oder dem Versuch der Rettung von Leben oder Eigentum zur See;
+- 7. aus Schwund an Raumgehalt oder Gewicht oder aus verborgenen Mängeln oder der eigentümlichen natürlichen Art oder Beschaffenheit des Gutes.
+(2) Ist ein Schaden eingetreten, der nach den Umständen des Falles aus einer der im Abs. 1 bezeichneten Gefahren entstehen konnte, so wird vermutet, daß der Schaden aus dieser Gefahr entstanden ist.
+(3) Die Haftungsbefreiung tritt nicht ein, wenn nachgewiesen wird, daß der Eintritt der Gefahr auf einem Umstand beruht, den der Verfrachter zu vertreten hat.
+
+## § 609
+<!-- {"label":"§ 609","id":"NOR12022143","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 609. Der Verfrachter ist von jeder Haftung frei, wenn der Befrachter oder der Ablader wissentlich bewirkt hat, daß die Art oder der Wert des Gutes im Konnossement falsch angegeben ist.
+
+## § 610
+<!-- {"label":"§ 610","id":"NOR12022144","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 610. Bevor der Empfänger die Güter übernimmt, kann er und der Schiffer, um den Zustand der Güter oder um deren Maß, Zahl oder Gewicht festzustellen, sie durch die zuständige Behörde oder durch die hierzu amtlich bestellten Sachverständigen besichtigen lassen. Die Gegenpartei ist, soweit tunlich, zuzuziehen.
+
+## § 611
+<!-- {"label":"§ 611","id":"NOR12022145","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 611. (1) Ein Verlust oder eine Beschädigung der Güter ist dem Verfrachter oder seinem Vertreter im Löschungshafen spätestens bei der Auslieferung der Güter an den schriftlich anzuzeigen, der nach dem Frachtvertrag zum Empfang der Güter berechtigt ist. War der Verlust oder die Beschädigung äußerlich nicht erkennbar, so genügt es, wenn die Anzeige innerhalb von drei Tagen nach diesem Zeitpunkt abgesandt wird. In der Anzeige ist der Verlust oder die Beschädigung allgemein zu kennzeichnen.
+(2) Der Anzeige bedarf es nicht, wenn der Zustand der Güter oder deren Maß, Zahl oder Gewicht spätestens in dem im Abs. 1 Satz 1 genannten Zeitpunkt unter Zuziehung beider Parteien durch die zuständige Behörde oder durch die hierzu amtlich bestellten Sachverständigen festgestellt worden ist.
+(3) Ist ein Verlust oder eine Beschädigung der Güter weder angezeigt noch festgestellt worden, so wird vermutet, daß der Verfrachter die Güter so abgeliefert hat, wie sie im Konossement beschrieben sind, und daß, falls ein Verlust oder eine Beschädigung der Güter nachgewiesen ist, dieser Schaden auf einem Umstand beruht, den der Verfrachter nicht zu vertreten hat.
+
+## § 612
+<!-- {"label":"§ 612","id":"NOR12022146","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 612. Der Verfrachter wird von jeder Haftung für Verluste oder Beschädigungen der Güter frei, wenn der Anspruch nicht innerhalb eines Jahres seit der Auslieferung der Güter (§ 611 Abs. 1 Satz 1) oder seit dem Zeitpunkt, zu dem sie hätten ausgeliefert werden müssen, gerichtlich geltend gemacht wird.
+
+## § 613
+<!-- {"label":"§ 613","id":"NOR12022147","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 613. (1) Die Kosten der Besichtigung trägt der Antragsteller.
+(2) Ist die Besichtigung von dem Empfänger beantragt und wird ein Verlust oder eine Beschädigung ermittelt, wofür der Verfrachter Ersatz zu leisten hat, so fallen diesem die Kosten zur Last.
+
 ## § 614
 <!-- {"label":"§ 614","id":"NOR12022148","since":"1939-03-01"} -->
 
@@ -2044,6 +2145,12 @@ verhindert ist.
 
 § 626. Hat der Verfrachter die Güter nicht ausgeliefert und von dem Rechte des Pfandverkaufs Gebrauch gemacht, jedoch durch den Verkauf seine vollständige Befriedigung nicht erhalten, so kann er sich an dem Befrachter erholen, soweit er wegen seiner Forderungen aus dem zwischen ihm und dem Befrachter abgeschlossenen Frachtvertrage nicht befriedigt ist.
 
+## § 627
+<!-- {"label":"§ 627","id":"NOR12022161","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 627. (1) Werden die Güter vom Empfänger nicht abgenommen, so ist der Befrachter verpflichtet, den Verfrachter wegen der Fracht und der übrigen Forderungen dem Frachtvertrage gemäß zu befriedigen.
+(2) Bei der Abnahme der Güter durch den Befrachter kommen die Vorschriften der §§ 592 bis 624 und der §§ 658 bis 661 mit der Maßgabe zur Anwendung, daß an die Stelle des Empfängers der Befrachter tritt. Insbesondere steht in einem solchen Falle dem Verfrachter wegen seiner Forderungen das Zurückbehaltungs- und Pfandrecht an den Gütern nach den Vorschriften der §§ 623, 624 sowie das im § 615 bezeichnete Recht zu.
+
 ## § 628
 <!-- {"label":"§ 628","id":"NOR12022162","since":"1939-03-01"} -->
 
@@ -2122,6 +2229,11 @@ In allen diesen Fällen berechtigt jedoch die Verfügung von hoher Hand nur dann
 (3) Tritt der Zufall nach dem Antritte der Reise ein, so hat der Befrachter für den dadurch betroffenen Teil der Ladung die volle Fracht auch dann zu entrichten, wenn der Schiffer diesen Teil in einem anderen als dem Bestimmungshafen zu löschen sich genötigt gefunden und hierauf mit oder ohne Aufenthalt die Reise fortgesetzt hat.
 (4) Die Vorschriften der §§ 617, 618 bleiben unberührt.
 
+## § 636a
+<!-- {"label":"§ 636a","id":"NOR12022171","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 636a. Eine Abweichung von dem Reiseweg, die der Schiffer zum Zwecke der Rettung von Leben oder Eigentum zur See oder sonst gerechtfertigterweise vornimmt, hat auf die Rechte und Pflichten der Parteien keinen Einfluß, insbesondere haftet der Verfrachter nicht für den daraus entstehenden Schaden.
+
 ## § 637
 <!-- {"label":"§ 637","id":"NOR12022172","since":"1939-03-01"} -->
 
@@ -2153,6 +2265,161 @@ In allen diesen Fällen berechtigt jedoch die Verfügung von hoher Hand nur dann
 - 3. im Falle des § 637 steht dem Befrachter das Recht der einstweiligen Löschung nur zu, wenn die übrigen Befrachter ihre Genehmigung erteilen;
 - 4. im Falle des § 638 kann der Befrachter die Güter gegen Entrichtung der vollen Fracht und der übrigen Forderungen nur zurücknehmen, wenn während der Ausbesserung die Löschung dieser Güter ohnehin erfolgt ist.
 (2) Die Vorschriften der §§ 587, 589 bleiben unberührt.
+
+## § 642
+<!-- {"label":"§ 642","id":"NOR12022177","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 642. (1) Der Verfrachter hat, sobald die Güter an Bord genommen sind, dem Ablader unverzüglich gegen Rückgabe des etwa bei der Annahme der Güter erteilten vorläufigen Empfangsscheins oder Übernahmekonnossements (Abs. 5) ein Konnossement in so vielen Ausfertigungen auszustellen, als der Ablader verlangt (Bordkonnossement).
+(2) Alle Ausfertigungen des Konnossements müssen gleichlautend sein; in ihnen muß angegeben sein, wie viele Ausfertigungen ausgestellt sind.
+(3) Der Ablader hat dem Verfrachter auf Verlangen eine von ihm unterschriebene Abschrift des Konnossements zu erteilen.
+(4) Der Schiffer und jeder andere dazu ermächtigte Vertreter des Reeders ist zur Ausstellung des Konnossements auch ohne besondere Ermächtigung des Verfrachters befugt.
+(5) Das Konnossement kann mit Zustimmung des Abladers auch über Güter ausgestellt werden, die zur Beförderung übernommen, aber noch nicht an Bord genommen sind (Übernahmekonnossement). Der Ausstellung eines Bordkonnossement steht es gleich, wenn in dem Übernahmekonnossement vermerkt wird, wann und in welches Schiff die Güter an Bord genommen sind.
+
+## § 643
+<!-- {"label":"§ 643","id":"NOR12022178","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 643. Das Konnossement enthält:
+- 1. den Namen des Verfrachters;
+- 2. den Namen des Schiffers;
+- 3. den Namen und die Nationalität des Schiffes;
+- 4. den Namen des Abladers;
+- 5. den Namen des Empfängers;
+- 6. den Abladungshafen;
+- 7. den Löschungshafen oder den Ort, an dem Weisung über ihn einzuholen ist;
+- 8. die Art der an Bord genommenen oder zur Beförderung übernommenen Güter, deren Maß, Zahl oder Gewicht, ihre Merkzeichen und ihre äußerlich erkennbare Verfassung und Beschaffenheit;
+- 9. die Bestimmung über die Fracht;
+- 10. den Ort und den Tag der Ausstellung;
+- 11. die Zahl der ausgestellten Ausfertigungen.
+
+## § 644
+<!-- {"label":"§ 644","id":"NOR12022179","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 644. Ist in einem vom Schiffer oder einem anderen Vertreter des Reeders ausgestellten Konnossement der Name des Verfrachters nicht angegeben, so gilt der Reeder als Verfrachter. Ist der Name des Verfrachters unrichtig angegeben, so haftet der Reeder dem Empfänger für den Schaden, der aus der Unrichtigkeit der Angabe entsteht.
+
+## § 645
+<!-- {"label":"§ 645","id":"NOR12022180","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 645. (1) Maß, Zahl oder Gewicht der Güter, ihre Merkzeichen sowie ihre äußerlich erkennbare Verfassung und Beschaffenheit sind auf Verlangen des Abladers im Konnossement so anzugeben, wie sie der Ablader vor dem Beginn des Einladens schriftlich mitgeteilt hat.
+(2) Dies gilt nicht:
+- 1. für solche Merkzeichen, die nicht auf den Gütern selbst oder im Fall der Verpackung auf deren Behältnissen oder Umhüllungen aufgedruckt oder in anderer Weise derart angebracht sind, daß sie unter gewöhnlichen Umständen bis zum Ende der Reise lesbar bleiben;
+- 2. wenn der Verfrachter Grund zu der Annahme hat, daß die Angaben des Abladers ungenau sind, oder wenn er keine ausreichende Gelegenheit hat, diese Angaben nachzuprüfen.
+
+## § 646
+<!-- {"label":"§ 646","id":"NOR12022181","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 646. Im Fall des § 645, Abs. 2, kann das Konnossement die Angaben des Abladers wiedergeben, wenn es einen entsprechenden Zusatz enthält.
+
+## § 647
+<!-- {"label":"§ 647","id":"NOR12022182","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 647. (1) Auf Verlangen des Abladers ist das Konnossement, wenn nicht das Gegenteil vereinbart ist, an die Order des Empfängers oder lediglich an Order zu stellen. Im letzteren Fall ist unter der Order die Order des Abladers zu verstehen.
+(2) Das Konnossement kann auch auf den Namen des Verfrachters oder des Schiffers als Empfängers lauten.
+
+## § 648
+<!-- {"label":"§ 648","id":"NOR12022183","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 648. (1) Zur Empfangnahme der Güter legitimiert ist der, an den die Güter nach dem Konnossement abgeliefert werden sollen, oder auf den das Konnossement, wenn es an Order lautet, durch Indossament übertragen ist.
+(2) Sind mehrere Ausfertigungen des Konnossements ausgestellt, so sind die Güter an den legitimierten Inhaber auch nur einer Ausfertigung auszuliefern.
+
+## § 649
+<!-- {"label":"§ 649","id":"NOR12022184","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 649. (1) Melden sich mehrere legitimierte Konnossementsinhaber, so ist der Schiffer verpflichtet, sie sämtlich zurückzuweisen, die Güter in einem öffentlichen Lagerhaus oder sonst in sicherer Weise zu hinterlegen und die Konnossementsinhaber, die sich gemeldet haben, unter Angabe der Gründe seines Verfahrens hiervon zu benachrichtigen.
+(2) Er ist befugt, über sein Verfahren und dessen Gründe eine öffentliche Urkunde errichten zu lassen und wegen der daraus entstehenden Kosten in gleicher Art wie wegen der Fracht sich an die Güter zu halten.
+
+## § 650
+<!-- {"label":"§ 650","id":"NOR12022185","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 650. Die Übergabe des Konnossements an den, der durch das Konnossement zur Empfangnahme legitimiert wird, hat, sobald die Güter von dem Schiffer oder einem anderen Vertreter des Verfrachters zur Beförderung übernommen sind, für den Erwerb von Rechten an den Gütern dieselben Wirkungen wie die Übergabe der Güter.
+
+## § 651
+<!-- {"label":"§ 651","id":"NOR12022186","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 651. Sind mehrere Ausfertigungen eines an Order lautenden Konnossements ausgestellt, so können von dem Inhaber der einen Ausfertigung die im § 650 bezeichneten Wirkungen der Übergabe des Konnossements nicht zum Nachteil dessen geltend gemacht werden, der auf Grund einer anderen Ausfertigung gemäß § 648 die Auslieferung der Güter von dem Schiffer erlangt hat, bevor der Anspruch auf Auslieferung von dem Inhaber der ersteren Ausfertigung erhoben worden ist.
+
+## § 652
+<!-- {"label":"§ 652","id":"NOR12022187","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 652. (1) Hat der Schiffer die Güter noch nicht ausgeliefert, so geht unter mehreren sich meldenden Konnossementsinhabern, soweit die von ihnen auf Grund der Konnossementsübergabe an den Gütern geltend gemachten Rechte einander entgegenstehen, der vor, dessen Ausfertigung von dem gemeinschaftlichen Vormann, der mehrere Konnossementsausfertigungen an verschiedene Personen übertragen hat, zuerst der einen dieser Personen so übergeben worden ist, daß sie zur Empfangnahme der Güter legitimiert wurde.
+(2) Bei der nach einem anderen Ort übersandten Ausfertigung wird die Zeit der Übergabe durch den Zeitpunkt der Absendung bestimmt.
+
+## § 653
+<!-- {"label":"§ 653","id":"NOR12022188","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 653. Die Güter brauchen nur gegen Rückgabe einer Ausfertigung des Konnossements, auf der ihre Ablieferung bescheinigt ist, ausgeliefert zu werden.
+
+## § 654
+<!-- {"label":"§ 654","id":"NOR12022189","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 654. (1) Ist ein an Order lautendes Konnossement ausgestellt, so darf der Schiffer den Anweisungen des Abladers wegen Rückgabe oder Auslieferung der Güter nur dann Folge leisten, wenn ihm die sämtlichen Ausfertigungen des Konnossements zurückgegeben werden.
+(2) Dasselbe gilt, wenn ein Konnossementsinhaber die Auslieferung der Güter verlangt, bevor das Schiff den Bestimmungshafen erreicht hat.
+(3) Handelt der Schiffer diesen Vorschriften entgegen, so bleibt der Verfrachter dem rechtmäßigen Inhaber des Konnossements verpflichtet.
+(4) Lautet das Konnossement nicht an Order, so sind die Güter, auch wenn keine Ausfertigung des Konnossements beigebracht wird, zurückzugeben oder auszuliefern, wenn der Ablader und der im Konnossement bezeichnete Empfänger damit einverstanden sind. Werden jedoch nicht sämtliche Ausfertigungen des Konnossements zurückgegeben, so kann der Verfrachter verlangen, daß ihm wegen der deshalb zu besorgenden Nachteile zuvor Sicherheit geleistet wird.
+
+## § 655
+<!-- {"label":"§ 655","id":"NOR12022190","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 655. § 654 gilt auch, wenn der Frachtvertrag vor der Erreichung des Bestimmungshafens infolge eines Zufalls nach den §§ 628 bis 641 aufgelöst wird.
+
+## § 656
+<!-- {"label":"§ 656","id":"NOR12022191","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 656. (1) Das Konnossement ist für das Rechtsverhältnis zwischen dem Verfrachter und dem Empfänger der Güter maßgebend.
+(2) Das Konnossement begründet insbesondere die Vermutung, daß der Verfrachter die Güter so übernommen hat, wie sie nach § 643 Nr. 8, § 660 beschrieben sind. Dies gilt nicht:
+- 1. wenn das Konnossement einen Zusatz nach § 646 enthält;
+- 2. hinsichtlich des Inhalts solcher Güter, die nach dem Konnossement dem Schiffer in Verpackung oder in geschlossenen Gefäßen übergeben worden sind, wenn das Konnossement mit dem Zusatz: „Inhalt unbekannt“ oder mit einem gleichbedeutenden Zusatz versehen ist.
+(3) Für das Rechtsverhältnis zwischen dem Verfrachter und dem Befrachter bleiben die Bestimmungen des Frachtvertrages maßgebend.
+
+## § 657
+<!-- {"label":"§ 657","id":"NOR12022192","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 657. (1) Ist die Fracht nach der Menge (Maß, Zahl oder Gewicht) der Güter bedungen und im Konnossement die Menge angegeben, so ist diese Angabe für die Berechnung der Fracht entscheidend, wenn nicht das Konnossement eine abweichende Bestimmung enthält. Als eine solche ist ein Zusatz nach § 646 nicht anzusehen.
+(2) Wird wegen der Fracht auf den Frachtvertrag verwiesen, so sind hierin die Bestimmungen über Löschzeit, Überliegezeit und Liegegeld nicht als einbegriffen anzusehen.
+
+## § 658
+<!-- {"label":"§ 658","id":"NOR12022193","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 658. (1) Ist in den Fällen der §§ 606, 607 für gänzlichen oder teilweisen Verlust von Gütern Ersatz zu leisten, so hat der Verfrachter den gemeinen Handelswert oder den gemeinen Wert zu ersetzen, den Güter derselben Art und Beschaffenheit am Bestimmungsort der Güter bei Beginn der Löschung des Schiffes oder, wenn das Schiff an diesem Ort nicht entlöscht wird, bei seiner Ankunft daselbst haben; hiervon kommt in Abzug, was infolge des Verlustes an Zöllen und sonstigen Kosten sowie an Fracht erspart ist.
+(2) Wird der Bestimmungsort der Güter nicht erreicht, so tritt an dessen Stelle der Ort, wo die Reise endet, oder, wenn die Reise durch Verlust des Schiffes endet, der Ort, wohin die Ladung in Sicherheit gebracht ist.
+
+## § 659
+<!-- {"label":"§ 659","id":"NOR12022194","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 659. Ist in den Fällen der §§ 606, 607 für Beschädigung von Gütern Ersatz zu leisten, so hat der Verfrachter den Unterschied zwischen dem Verkaufswert der Güter im beschädigten Zustand und dem gemeinen Handelswert oder dem gemeinen Wert zu ersetzen, den die Güter ohne die Beschädigung am Bestimmungsort zur Zeit der Löschung des Schiffes gehabt haben würden; hiervon kommt in Abzug, was infolge der Beschädigung an Zöllen und sonstigen Kosten erspart ist.
+
+## § 661
+<!-- {"label":"§ 661","id":"NOR12022196","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 661. § 244 des Bürgerlichen Gesetzbuchs findet Anwendung; jedoch erfolgt die Umrechnung nach dem Kurswert, der zur Zeit der Ankunft des Schiffes am Bestimmungsort maßgebend ist. § 658 Abs. 2 gilt sinngemäß.
+
+## § 662
+<!-- {"label":"§ 662","id":"NOR12022197","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 662. (1) Ist ein Konnossement ausgestellt, so können die Verpflichtungen des Verfrachters aus:
+§ 559 (See- und Ladungstüchtigkeit), § 563 Abs. 2 und §§ 606 bis 608 (Schadensersatzpflicht), §§ 611, 612 (Schadensermittlung), § 656 (Beweisvermutung des Konnossements) und § 660 (Haftungssumme)
+durch Rechtsgeschäft im voraus nicht ausgeschlossen oder beschränkt werden. Das gleiche gilt für die sich aus diesen Verpflichtungen ergebenden Schiffsgläubigerrechte.
+(2) Dem Ausschluß der Haftung steht die Vereinbarung, durch die dem Verfrachter der Anspruch aus der Versicherung abgetreten wird, sowie jede ähnliche Vereinbarung gleich.
+(3) Vereinbarungen über die Erweiterung der Haftung bedürfen der Aufnahme in das Konnossement.
+
+## § 663
+<!-- {"label":"§ 663","id":"NOR12022198","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 663. (1) § 662 steht einer für den Fall der großen Haverei getroffenen Vereinbarungen nicht entgegen.
+(2) Er findet ferner keine Anwendung:
+- 1. wenn sich der Vertrag auf lebende Tiere oder eine Ladung bezieht, die im Konnossement als Deckladung bezeichnet und tatsächlich so befördert wird;
+- 2. auf die Verpflichtung, die dem Verfrachter hinsichtlich der Güter in der Zeit vor ihrer Einladung und nach ihrer Ausladung obliegen;
+- 3. auf solche Vereinbarungen, die über eine nicht handelsübliche im regelmäßigen Handelsverkehr zu bewirkende Verschiffung getroffen werden und durch die Eigenart oder Beschaffenheit der Güter oder durch die besonderen Umstände der Verschiffung gerechtfertigt sind, wenn das Konnossement diese Vereinbarungen enthält und mit dem Vermerk „nicht an Order“ versehen ist;
+- 4. auf Chartepartien (§ 557).
+
+## § 663a
+<!-- {"label":"§ 663a","id":"NOR12022199","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 663a. Wird bei einer Raumverfrachtung (§ 556 Nr. 1) ein Konnossement ausgestellt, so gilt § 662 von dem Zeitpunkt ab, in dem das Konnossement an einen Dritten begeben wird.
+
+## § 663b
+<!-- {"label":"§ 663b","id":"NOR12022200","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 663b. Auf die Beförderung von Gütern zur See durch die Reichspost finden die Vorschriften dieses Abschnitts keine Anwendung.
 
 ## § 664
 <!-- {"label":"§ 664","id":"NOR12022201","since":"1939-03-01"} -->
@@ -2205,6 +2472,13 @@ In allen diesen Fällen berechtigt jedoch die Verfügung von hoher Hand nur dann
 <!-- {"label":"§ 672","id":"NOR12022209","since":"1939-03-01"} -->
 
 § 672. Für die Beförderung des Reiseguts, welches der Reisende nach dem Überfahrtsvertrag an Bord zu bringen befugt ist, hat er, wenn nicht ein anderes bedungen ist, neben dem Überfahrtsgeld keine besondere Vergütung zu zahlen.
+
+## § 673
+<!-- {"label":"§ 673","id":"NOR12022210","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 673. (1) Auf das an Bord gebrachte Reisegut finden die Vorschriften der §§ 561, 593, 617 Anwendung.
+(2) Ist das Reisegut von dem Schiffer oder einem dazu bestellten Dritten übernommen, so gelten für den Fall seines Verlustes oder seiner Beschädigung die §§ 606 bis 608, 610 bis 613. Für Kostbarkeiten, Kunstgegenstände, Geld und Wertpapiere haftet der Verfrachter nur, wenn diese Art oder der Wert des Gutes bei der Übergabe dem Schiffer oder dem Dritten angegeben worden ist.
+(3) Auf sämtliche von dem Reisenden an Bord gebrachte Sachen finden außerdem die Vorschriften der §§ 563 bis 565, 619 Anwendung.
 
 ## § 674
 <!-- {"label":"§ 674","id":"NOR12022211","since":"1939-03-01"} -->
@@ -2438,6 +2712,14 @@ Dahin werden insbesondere gezählt der Verlust an den während der Reise verkauf
 - 2. die Reklamekosten, auch wenn Schiff und Ladung zusammen und beide mit Erfolg reklamiert werden;
 - 3. die durch Prangen verursachte Beschädigung des Schiffes, seines Zubehörs und der Ladung, selbst wenn, um der Strandung oder Nehmung zu entgehen, geprangt worden ist.
 
+## § 708
+<!-- {"label":"§ 708","id":"NOR12022245","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 708. In den Fällen der großen Haverei bleiben bei der Schadensberechnung die Beschädigungen und Verluste außer Ansatz, welche die nachstehenden Gegenstände betreffen:
+- 1. nicht unter Deck geladene Güter; diese Vorschrift findet jedoch bei der Küstenschiffahrt insofern keine Anwendung, als Deckladungen durch die Landesgesetze für zulässig erklärt sind (§ 566);
+- 2. Güter, über die weder ein Konnossement ausgestellt ist noch das Manifest oder Ladebuch Auskunft gibt;
+- 3. Kostbarkeiten, Kunstgegenstände, Geld und Wertpapiere, die dem Schiffer nicht gehörig bezeichnet worden sind.
+
 ## § 709
 <!-- {"label":"§ 709","id":"NOR12022246","since":"1939-03-01"} -->
 
@@ -2528,6 +2810,17 @@ Dahin werden insbesondere gezählt der Verlust an den während der Reise verkauf
 
 § 722. Haftet auf einem beitragspflichtigen Gegenstand eine durch einen späteren Notfall begründete Forderung, so trägt der Gegenstand nur mit seinem Werte nach Abzug dieser Forderung bei.
 
+## § 723
+<!-- {"label":"§ 723","id":"NOR12022260","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 723. (1) Zur großen Haverei tragen nicht bei:
+- 1. die Kriegs- und Mundvorräte des Schiffes;
+- 2. die Heuer und die Habe der Schiffsbesatzung;
+- 3. das Reisegut der Reisenden.
+(2) Sind Sachen dieser Art aufgeopfert oder haben sie eine zur großen Haverei gehörige Beschädigung erlitten, so wird dafür nach Maßgabe der §§ 711 bis 715 Vergütung gewährt: für Kostbarkeiten, Kunstgegenstände, Geld und Wertpapiere wird jedoch nur dann Vergütung gewährt, wenn sie dem Schiffer gehörig bezeichnet worden sind (§ 673, Abs. 2). Sachen, für die eine Vergütung gewährt wird, tragen mit dem Werte oder dem Wertsunterschiede bei, welcher als große Haverei in Rechnung kommt.
+(3) Die im § 708 erwähnten Gegenstände sind beitragspflichtig, soweit sie gerettet sind.
+(4) Die Bodmereigelder sind nicht beitragspflichtig.
+
 ## § 724
 <!-- {"label":"§ 724","id":"NOR12022261","since":"1939-03-01"} -->
 
@@ -2573,6 +2866,12 @@ Dahin werden insbesondere gezählt der Verlust an den während der Reise verkauf
 § 731. (1) Der Schiffer darf Güter, auf denen Havereibeiträge haften, vor der Berichtigung oder Sicherstellung der letzteren (§ 615) nicht ausliefern, widrigenfalls er, unbeschadet der Haftung der Güter, für die Beiträge persönlich verantwortlich wird.
 (2) Hat der Reeder die Handlungsweise des Schiffers angeordnet, so kommen die Vorschriften des § 512, Abs. 2, 3, zur Anwendung.
 (3) Das an den beitragspflichtigen Gütern den Vergütungsberechtigten zustehende Pfandrecht wird für diese durch den Verfrachter ausgeübt. Die Geltendmachung des Pfandrechts durch den Verfrachter erfolgt nach Maßgabe der Vorschriften, die für das Pfandrecht des Verfrachters wegen der Fracht und der Auslagen gelten.
+
+## § 732
+<!-- {"label":"§ 732","id":"NOR12022269","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 732. (1) Hat der Schiffer zur Fortsetzung der Reise, jedoch zum Zwecke einer nicht zur großen Haverei gehörenden Aufwendung, die Ladung verbodmet oder über einen Teil der Ladung durch Verkauf oder Verwendung verfügt, so ist der Verlust, den ein Ladungsbeteiligter dadurch erleidet, daß er wegen seiner Ersatzansprüche aus Schiff und Fracht gar nicht oder nicht vollständig befriedigt werden kann (§§ 540, 541) von sämtlichen Ladungsbeteiligten nach den Grundsätzen der großen Haverei zu tragen.
+(2) Bei der Ermittelung des Verlustes ist im Verhältnisse zu den Ladungsbeteiligten in allen Fällen, namentlich auch im Falle des § 541, Abs. 2, Satz 2, die im § 711 bezeichnete Vergütung maßgebend. Mit dem Werte, durch welchen diese Vergütung bestimmt wird, tragen die verkauften Güter auch zu einer etwa eintretenden großen Haverei bei (§ 718).
 
 ## § 733
 <!-- {"label":"§ 733","id":"NOR12022270","since":"1939-03-01"} -->
@@ -3343,6 +3642,11 @@ für die nachstehenden Folgen eines solchen Aufenthalts: Verderb und Verminderun
 (2) Mit der Zahlung der Versicherungssumme gehen die Rechte des Versicherten an der versicherten Sache auf den Versicherer über.
 (3) Erfolgt erst nach der Zahlung der Versicherungssumme eine vollständige oder teilweise Rettung, so hat auf das nachträglich Gerettete nur der Versicherer Anspruch. War nicht zum vollen Werte versichert, so gebührt dem Versicherer nur ein verhältnismäßiger Teil des Geretteten.
 
+## § 860
+<!-- {"label":"§ 860","id":"NOR12022397","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 860. Sind bei einem Totalverlust in Ansehung des imaginären Gewinns (§ 856) die Güter während der Reise so günstig verkauft, daß der Reinerlös mehr beträgt als der Versicherungswert der Güter, oder ist für die Güter, wenn sie in Fällen der großen Haverei aufgeopfert worden sind oder wenn dafür nach Maßgabe der §§ 541, 658 Ersatz geleistet werden muß, mehr als jener Wert vergütet, so kommt von der Versicherungssumme des imaginären Gewinns der Überschuß in Abzug.
+
 ## § 861
 <!-- {"label":"§ 861","id":"NOR12022398","since":"1939-03-01"} -->
 
@@ -3437,6 +3741,13 @@ für die nachstehenden Folgen eines solchen Aufenthalts: Verderb und Verminderun
 
 § 874. (1) Der Beginn der Ausbesserung schließt die Ausübung des im § 873 dem Versicherten eingeräumten Rechtes nicht aus, wenn erst später erhebliche Schäden entdeckt werden, die dem Versicherten ohne sein Verschulden unbekannt geblieben waren.
 (2) Macht der Versicherte von dem Rechte nachträglich Gebrauch, so muß der Versicherer die bereits aufgewendeten Ausbesserungskosten insoweit besonders vergüten, als durch die Ausbesserung bei dem Verkaufe des Schiffes ein höherer Erlös erzielt worden ist.
+
+## § 875
+<!-- {"label":"§ 875","id":"NOR12022412","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 875. (1) Bei Gütern, die beschädigt im Bestimmungshafen ankommen, ist durch Vergleichung des Bruttowertes, den sie daselbst im beschädigten Zustande haben, mit dem Bruttowerte, welchen sie dort im unbeschädigten Zustande haben würden, zu ermitteln, wieviele Prozente des Wertes der Güter verloren sind. Ebenso viele Prozente des Versicherungswertes sind als der Betrag des Schadens anzusehen.
+(2) Die Ermittelung des Wertes, welchen die Güter im beschädigten Zustande haben, erfolgt durch öffentlichen Verkauf oder, wenn der Versicherer einwilligt, durch Abschätzung. Der Wert, welchen die Güter im unbeschädigten Zustande haben würden, bestimmt sich nach § 658, Abs. 1.
+(3) Der Versicherer hat außerdem die Besichtigungs-, Abschätzungs- und Verkaufskosten zu tragen.
 
 ## § 876
 <!-- {"label":"§ 876","id":"NOR12022413","since":"1939-03-01"} -->
@@ -3605,6 +3916,21 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 § 901. Die im § 754, Nr. 1 bis 9, aufgeführten Forderungen verjähren in einem Jahre. Es beträgt jedoch die Verjährungsfrist zwei Jahre:
 - 1. für die aus den Dienst- und Heuerverträgen herrührenden Forderungen der Schiffsbesatzung, wenn die Entlassung jenseits des Vorgebirgs der Guten Hoffnung oder des Kap Horn erfolgt ist;
 - 2. für die Entschädigungsforderungen aus einem Zusammenstoße von Schiffen oder aus einem unter § 738 fallenden Ereignis sowie für die Forderungen auf Berge- oder Hilfslohn.
+
+## § 902
+<!-- {"label":"§ 902","id":"NOR12022439","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 902. Die nach § 901 eintretende Verjährung bezieht sich zugleich auf die persönlichen Ansprüche, die dem Gläubiger etwa gegen den Reeder oder eine Person der Schiffsbesatzung zustehen. § 612 wird hierdurch nicht berührt.
+
+## § 903
+<!-- {"label":"§ 903","id":"NOR12022440","since":"1940-01-01","amended_by":"dRGBl. I S 2501/1939"} -->
+
+§ 903. Die Verjährung beginnt:
+- 1. in Ansehung der Forderungen der Schiffsbesatzung (§ 754, Nr. 3) mit dem Ablaufe des Jahres, in welchem das Dienst- oder Heuerverhältnis endet und, falls die Anstellung der Klage früher möglich und zulässig ist, mit dem Ablaufe des Jahres, in welchem die Voraussetzung eintritt; jedoch kommt das Recht, Vorschuß- und Abschlagszahlungen zu verlangen, für den Beginn der Verjährung nicht in Betracht;
+- 2. in Ansehung der Forderungen wegen Beschädigung oder verspäteter Ablieferung von Ladungsgütern und Reisegut (§ 754, Nr. 7, 9) und wegen der Beiträge zur großen Haverei (§ 754, Nr. 5) mit der Auslieferung der Güter (§ 611 Abs. 1 Satz 1), in Ansehung der Forderung wegen Nichtablieferung von Gütern mit dem Zeitpunkt, zu dem die Güter hätten ausgeliefert werden müssen;
+- 3. in Ansehung der nicht unter Nr. 2 fallenden Forderungen aus dem Verschulden einer Person der Schiffsbesatzung (§ 754, Nr. 9) mit dem Ablaufe des Jahres, in welchem der Beteiligte von dem Schaden Kenntnis erlangt hat, in Ansehung der Entschädigungsforderungen aus dem Zusammenstoße von Schiffen oder aus einem unter den § 738 fallenden Ereignis mit dem Ablaufe des Tages, an welchem das Ereignis stattgefunden hat;
+- 3a. in Ansehung der Forderungen auf Berge- und Hilfslohn mit dem Ablaufe des Tages, an welchem das Bergungs- oder Hilfeleistungswerk beendigt worden ist;
+- 4. in Ansehung aller anderen Forderungen mit dem Ablaufe des Jahres, in welchem die Forderung fällig geworden ist.
 
 ## § 904
 <!-- {"label":"§ 904","id":"NOR12022441","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
