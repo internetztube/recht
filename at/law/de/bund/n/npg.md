@@ -69,10 +69,10 @@ language_status: "official"
 § 11. Der Prüfungssenat besteht aus vier Mitgliedern, und zwar dem Präses oder seinem Stellvertreter als Vorsitzendem, einem weiteren Mitglied aus dem Kreis der Richter und zwei Mitgliedern aus dem Kreis der von der im § 6 genannten Notariatskammer gewählten Notare; sind der Präses und sein Stellvertreter verhindert, so tritt an deren Stelle der an Lebensjahren älteste Prüfungskommissär aus dem Kreis der Richter.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12034195","since":"1988-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR12040936","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
 
 § 12. (1) Der Vorsitzende des Prüfungssenats hat im Einvernehmen mit den übrigen Mitgliedern des Prüfungssenats die Aufteilung der Prüfungsgegenstände vorzunehmen. Die Aufgabe für die schriftliche Prüfung der ersten Teilprüfung aus dem Strafrecht ist von den Mitgliedern des Prüfungssenats aus dem Kreis der Richter auszuwählen, die anderen Aufgaben für die schriftliche Prüfung der ersten Teilprüfung und die Aufgaben für die schriftliche Prüfung der zweiten Teilprüfung sind von den Mitgliedern des Prüfungssenats aus dem Kreis der Notare auszuwählen.
-(2) Die Rechtsgebiete gemäß § 20 Abs. 1 Z 2, 3 und 6, Abs. 2 Z 2, 4 bis 7 sind jedenfalls von den Notaren zu prüfen.
+(2) Die Rechtsgebiete gemäß § 20 Abs. 1 Z 2, 3 und 6, Abs. 2 Z 2, 4 bis 8 sind jedenfalls von den Notaren zu prüfen.
 (3) Bei den mündlichen Prüfungen sind die Mitglieder des Prüfungssenats berechtigt, Fragen auch aus den von ihnen nicht übernommenen Prüfungsgegenständen zu stellen, sofern sie mit ihrem Prüfungsgegenstand in Zusammenhang stehen.
 
 ## § 13
@@ -117,7 +117,7 @@ jeweils mit abgaben- und tarifrechtlicher Beurteilung und allfälligen zur Durch
 § 19. Der Zeitpunkt der mündlichen Prüfungen ist mindestens zwei Wochen vorher auch durch Anschlag in den beteiligten Notariatskammern bekanntzugeben. Die mündlichen Prüfungen sind öffentlich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12034203","since":"1988-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR12040937","since":"1999-06-01","amended_by":"BGBl. I Nr. 72/1999"} -->
 
 § 20. (1) Gegenstand der mündlichen Prüfung der ersten Teilprüfung sind:
 - 1. Zivilgerichtliches Verfahrensrecht unter besonderer Berücksichtigung des Verlassenschafts- und des Grundbuchsverfahrens;
@@ -133,7 +133,8 @@ jeweils mit abgaben- und tarifrechtlicher Beurteilung und allfälligen zur Durch
 - 4. Abgabenrecht unter besonderer Berücksichtigung der Gebühren und Verkehrsteuern, einschließlich Finanzstrafrecht und Verfahrensrecht;
 - 5. Vertragsgestaltung und Urkundenverfassung;
 - 6. Vorschriften über die Amtsführung der Notare sowie Tarifrecht;
-- 7. Pflichten des Notars als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung.
+- 7. Pflichten des Notars als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung;
+- 8. Grundzüge des Europarechts.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12036323","since":"1993-11-01"} -->
@@ -197,3 +198,15 @@ jeweils mit abgaben- und tarifrechtlicher Beurteilung und allfälligen zur Durch
 (8) Art. IV Z 5 dritter Satz des Gesetzes vom 1. August 1895, RGBl. Nr. 112, betreffend die Einführung der Zivilprozeßordnung bleibt unberührt.
 (9) Die im Art. I § 28 dieses Bundesgesetzes vorgesehene Verordnung kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Ab diesem Zeitpunkt können auch nach Art. I dieses Bundesgesetzes erforderliche organisatorische Maßnahmen getroffen werden. Die Verordnung und die Maßnahmen können jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft beziehungsweise in Wirksamkeit gesetzt werden.
 (10) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des Art. I § 27 der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministern, des Art. I § 28 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, des Art. II Z 14 der Bundesminister für Inneres, hinsichtlich der übrigen Bestimmungen der Bundesminister für Justiz betraut.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12160379","since":"1999-06-01"} -->
+
+**ArtikelV**
+**Inkrafttreten, Übergangsbestimmungen**
+(Anm.: Zu den §§12 und 20, BGBl. Nr.522/1987)
+- 1. Dieses Bundesgesetz tritt - soweit im folgenden nichts anderes bestimmt ist - mit dem 1.Juni 1999 in Kraft.
+(Anm.: Die Z2 und 3 betreffen andere Rechtsvorschriften)
+- 4. Art.II (Notariatsprüfungsgesetz) ist anzuwenden, wenn der Prüfungswerber nach dem 31.Mai 1999 die Zulassung zur Notariatsprüfung beantragt.
+- 5. Maßnahmen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an getroffen werden. Sie dürfen frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Wirksamkeit gesetzt werden.
+- 6. Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
