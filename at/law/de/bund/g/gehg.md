@@ -1873,7 +1873,7 @@ Sterbekostenbeitrag
 (2) Sind anspruchsberechtigte gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teile den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tode gepflegt haben.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR12101039","since":"1985-01-01","amended_by":"BGBl. Nr. 548/1984"} -->
+<!-- {"label":"§ 82a","id":"NOR12101920","since":"1985-03-01","amended_by":"BGBl. Nr. 572/1985"} -->
 
 ABSCHNITT IX
 Beamte der Post- und Telegraphenverwaltung
@@ -1890,17 +1890,17 @@ stufe ! Schilling
 -------+-------------------------------------------------------------
 1 9.262 9.720 9.838 10.200 10.200 11.799 11.799 11.799 14.457
 2 9.360 9.852 10.004 10.351 10.351 12.070 12.070 12.070 14.457
-3 9.464 10.002 10.187 10.541 10.840 12.392 12.392 12.392 14.457
-4 9.573 10.168 10.387 10.768 11.001 12.770 12.779 12.779 15.252
-5 9.688 10.353 10.604 11.032 11.213 13.197 13.226 13.564 16.093
-6 9.808 10.555 10.838 11.334 11.474 13.672 13.733 14.081 16.983
-7 9.933 10.774 11.087 11.674 11.786 14.194 14.305 14.677 17.920
-8 10.064 11.011 11.355 12.050 12.149 14.764 14.935 15.351 18.906
+3 9.464 10.002 10.187 10.541 11.180 12.392 12.392 12.392 14.457
+4 9.573 10.168 10.387 10.768 11.230 12.770 12.779 12.779 15.252
+5 9.688 10.353 10.604 11.032 11.353 13.197 13.226 13.564 16.093
+6 9.808 10.555 10.838 11.334 11.547 13.672 13.733 14.081 16.983
+7 9.933 10.774 11.087 11.674 11.813 14.194 14.305 14.677 17.920
+8 10.064 11.011 11.355 12.050 12.151 14.764 14.935 15.351 18.906
 9 10.200 11.266 11.640 12.475 12.576 15.381 15.629 16.103 19.938
-10 10.341 11.538 11.940 12.948 13.059 16.048 16.383 16.934 21.019
-11 10.488 11.828 12.258 13.461 13.596 16.762 17.199 17.843 22.147
-12 10.640 12.135 12.608 14.012 14.186 17.523 18.078 18.831 23.323
-13 10.797 12.469 12.977 14.604 14.826 18.333 19.018 19.897 24.547
+10 10.341 11.538 11.940 12.948 13.080 16.048 16.383 16.934 21.019
+11 10.488 11.828 12.258 13.461 13.660 16.762 17.199 17.843 22.147
+12 10.640 12.135 12.608 14.012 14.315 17.523 18.078 18.831 23.323
+13 10.797 12.469 12.977 14.604 15.045 18.333 19.018 19.897 24.547
 -------+-------------------------------------------------------------
 in der ! in der Verwendungsgruppe
 der !-------------------------------------------------------------
@@ -1908,10 +1908,10 @@ Ge- !PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
 halts- !-------------------------------------------------------------
 stufe ! Schilling
 -------+-------------------------------------------------------------
-14 10.960 12.827 13.362 15.234 15.521 19.189 20.017 21.044 25.819
-15 11.127 13.203 13.765 15.903 16.267 20.094 21.079 22.267 27.137
-16 11.301 13.597 14.187 16.612 17.066 21.048 22.203 23.570 28.504
-17 11.479 14.010 14.626 17.359 17.917 22.049 23.388 24.951 29.918
+14 10.960 12.827 13.362 15.234 15.852 19.189 20.017 21.044 25.819
+15 11.127 13.203 13.765 15.903 16.732 20.094 21.079 22.267 27.137
+16 11.301 13.597 14.187 16.612 17.689 21.048 22.203 23.570 28.504
+17 11.479 14.010 14.626 17.359 18.720 22.049 23.388 24.951 29.918
 (3) Den im § 184b Abs. 4 BDG 1979 angeführten Beamten gebührt während der Zeit ihrer innerbetrieblichen Ausbildung zu dem gemäß Abs. 2 in Betracht kommenden Gehalt eine ruhegenußfähige Ergänzungszulage von 2 088 S. Diese Ergänzungszulage erhöht sich nach zweijähriger Verwendung auf 2 277 S.
 (4) Das Gehalt des Beamten der Post- und Telegraphenverwaltung beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten der Post- und Telegraphenverwaltung bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und die künftige Verwendung des Beamten Bedacht zu nehmen.
 
@@ -2130,7 +2130,7 @@ ABSCHNITT X
 (3) § 75 Abs. 4 bis 8 ist auf die im § 1 des Heeresdisziplinargesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 369/1975 angeführten Beamten, die nach § 11 des Wehrgesetzes zur Ausübung einer Unteroffiziersfunktion herangezogen sind, sinngemäß anzuwenden.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12101043","since":"1985-01-01","amended_by":"BGBl. Nr. 548/1984"} -->
+<!-- {"label":"§ 86","id":"NOR12101921","since":"1985-03-01","amended_by":"BGBl. Nr. 572/1985"} -->
 
 § 86. (1) Die Zeit, die ein Beamter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
 (2) Ein Beamter, der dem im Abs. 1 umschriebenen Personenkreis angehört, kann durch Vorrückung die nachstehenden weiteren Gehaltsstufen erreichen:
@@ -2212,7 +2212,7 @@ halts- PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
 stufe --------------------------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-18 11.658 14.422 15.063 18.108 18.769 23.050 24.574 26.332 31.333
+18 11.658 14.422 15.063 18.108 19.751 23.050 24.574 26.332 31.333
 19 11.837 14.836 15.502 -- -- -- -- -- --
 Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Dienstalterszulage außer Betracht zu lassen.
 (3) Staatsanwälten, die dem im Abs. 1 umschriebenen Personenkreis angehören, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 2 675 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
