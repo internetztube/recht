@@ -437,7 +437,7 @@ Wird im Fall der Z 2 dem Antrag stattgegeben, so ist der Ruhegenuss rückwirkend
 (3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40021095","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40031422","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
@@ -484,6 +484,10 @@ Wird im Fall der Z 2 dem Antrag stattgegeben, so ist der Ruhegenuss rückwirkend
 - 2. § 18g Abs. 4 in der bis 31. Dezember 2001 geltenden Fassung mit 1. Jänner 2001,
 - 3. § 5 Abs. 3 und 10, § 6a Abs. 3, § 18g Abs. 4 in der ab 1. Jänner 2002 geltenden Fassung und § 18i mit 1. Jänner 2002,
 - 4. § 5b Abs. 3 und § 18e Abs. 3 mit 1. Jänner 2003.
+(21) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten in Kraft:
+- 1. § 18i Abs. 2 mit 1. Oktober 2000,
+- 2. § 1 Abs. 3 lit. o und § 18g Abs. 2 Z 5 mit 1. Jänner 2002,
+- 3. § 10 Abs. 2 und 3, § 18c Abs. 2 und 3 und § 18f Abs. 4 Z 1 und Abs. 5 mit 1. Jänner 2003.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
