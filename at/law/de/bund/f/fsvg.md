@@ -21,44 +21,40 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Kranken-, Unfall- und Pensionsversicherung einiger Gruppen im Inland freiberuflich selbständig Erwerbstätiger nach Maßgabe der folgenden Bestimmungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12098436","since":"1979-01-01","amended_by":"BGBl. Nr. 533/1979"} -->
+<!-- {"label":"§ 2","id":"NOR12112661","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Pflichtversicherung**
-§ 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Kranken-, Unfall- und Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
-- 1. die ordentlichen Kammerangehörigen einer Ärztekammer, sofern sie freiberuflich tätig sind;
-- 2. die Mitglieder der Rechtsanwaltskammern;
-- 3. die Mitglieder der Österreichischen Apothekerkammer in der Abteilung für selbständige Apotheker;
-- 4. die Mitglieder der Ingenieurkammern, soweit sie nicht schon auf Grund der diese Mitgliedschaft begründenden selbständigen Erwerbstätigkeit der Pflichtversicherung in der gesetzlichen Sozialversicherung unterliegen;
-- 5. die Mitglieder der Österreichischen Patentanwaltskammer;
-- 6. die Mitglieder der Kammer der Wirtschaftstreuhänder.
-(2) Die Pflichtversicherung der im Abs. 1 bezeichneten Personengruppen wird durch Verordnung des Bundesministers für soziale Verwaltung begründet, sofern die wirtschaftlichen Bedürfnisse der Angehörigen dieser Personengruppen die Einführung eines Versicherungsschutzes rechtfertigen und für diese Personengruppe nicht bereits Versicherungsschutz in den in Betracht kommenden Zweigen der gesetzlichen Sozialversicherung besteht. Das Verfahren zur Erlassung der Verordnung wird auf Antrag der für das Bundesgebiet jeweils in Betracht kommenden gesetzlichen beruflichen Vertretung eingeleitet. Eine solche Pflichtversicherung kann sich auch auf einzelne Zweige der Sozialversicherung (Kranken-, Unfall- und Pensionsversicherung) erstrecken.
-(3) Die Pflichtversicherung in der Pensionsversicherung besteht für die im Abs. 1 genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
+§ 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
+- 1. die Mitglieder der Österreichischen Apothekerkammer in der Abteilung für selbständige Apotheker;
+- 2. die Mitglieder der Österreichischen Patentanwaltskammer.
+(2) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Unfall- und Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen die ordentlichen Kammerangehörigen einer Ärztekammer, sofern sie freiberuflich tätig sind, pflichtversichert.
+(3) Die Pflichtversicherung in der Pensionsversicherung besteht nur, wenn sie das 15. Lebensjahr vollendet haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12098437","since":"1979-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12112662","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Abschnitt II**
 **SONDERBESTIMMUNGEN**
 **Anwendung von Bestimmungen des Gewerblichen Sozialversicherungsgesetzes und des Allgemeinen Sozialversicherungsgesetzes**
-§ 3. (1) Auf die Kranken- und Pensionsversicherung der nach § 2 in diesen Versicherungen pflichtversicherten Personen sind, soweit im folgenden nichts anderes bestimmt wird, die Vorschriften des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, anzuwenden.
+§ 3. (1) Auf die Pensionsversicherung der nach § 2 pflichtversicherten Personen sind, mit Ausnahme des § 5 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, und soweit im folgenden nichts anderes bestimmt wird, die für Personen gemäß § 2 Abs. 1 Z 1 bis 3 des Gewerblichen Sozialversicherungsgesetzes maßgeblichen Vorschriften dieses Bundesgesetzes anzuwenden.
 (2) Auf die Unfallversicherung der nach § 2 in diesem Versicherungszweig pflichtversicherten Personen sind die gesetzlichen Bestimmungen entsprechend anzuwenden, die für die Unfallversicherung der gemäß § 8 Abs. 1 Z. 3 lit. a des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, teilversicherten Personen gelten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12098438","since":"1996-08-01","amended_by":"BGBl. Nr. 415/1996"} -->
+<!-- {"label":"§ 4","id":"NOR12112663","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Krankenversicherung der Pensionisten**
 § 4. (1) Bezieher einer Pension aus der Pensionsversicherung nach § 2 unterliegen der Pflichtversicherung in der Krankenversicherung nur,
-- 1. wenn der Pensionsbezug im wesentlichen auf eine Erwerbstätigkeit – bei Hinterbliebenenpensionen auf eine Erwerbstätigkeit des Verstorbenen – zurückgeht, die die Pflichtversicherung nach § 2 Abs. 1 Z. 1 bis 3 des Gewerblichen Sozialversicherungsgesetzes begründet hat oder
+- 1. wenn der Pensionsbezug im wesentlichen auf eine Erwerbstätigkeit – bei Hinterbliebenenpensionen auf eine Erwerbstätigkeit des Verstorbenen – zurückgeht, die die Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 4 des Gewerblichen Sozialversicherungsgesetzes begründet hat oder
 - 2. wenn und sobald für die Personengruppe, der der Pensionist auf Grund seiner früheren Erwerbstätigkeit angehört hat, die Pflichtversicherung in der Krankenversicherung durch Verordnung begründet worden ist oder bei früherem Wirksamkeitsbeginn der Verordnung begründet worden wäre.
 (2) Bei der Ermittlung des Aufwandes nach § 29 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes sind Pensionen und Pensionssonderzahlungen an Personen nach § 2 nur soweit zu berücksichtigen, als diese Personen der Pflichtversicherung in der Krankenversicherung unterliegen.
 (3) Dem Einbehalt nach § 29 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes hat der Versicherungsträger in den Fällen des Abs. 1 Z. 1 die gesamte Pension (Pensionssonderzahlung) zugrunde zu legen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12098439","since":"1996-08-01","amended_by":"BGBl. Nr. 415/1996"} -->
+<!-- {"label":"§ 5","id":"NOR12112664","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Ausnahmen von der Pflichtversicherung in der Pensionsversicherung**
 § 5. Von der Pflichtversicherung in der Pensionsversicherung nach § 2 sind ausgenommen
-- 1. Personen im Sinne des § 2 Abs. 1 Z 1, die die Nichtausübung ihrer freiberuflichen Tätigkeit (Schließung der Ordination) der Ärztekammer angezeigt haben;
+- 1. Personen im Sinne des § 2 Abs. 2, die die Nichtausübung ihrer freiberuflichen Tätigkeit (Schließung der Ordination) der Ärztekammer angezeigt haben;
 - 2. Personen, die auf Grund einer Beschäftigung in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft oder zu von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds stehen, wenn ihnen aus ihrem Dienstverhältnis die Anwartschaft auf Ruhe- und Versorgungsgenuß zusteht, oder die auf Grund eines solchen Dienstverhältnisses einen Ruhegenuß beziehen;
 - 3. Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie.
 
@@ -96,7 +92,7 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 § 7. Übt ein in der Pensionsversicherung nach § 2 Pflichtversicherter zugleich auch eine Erwerbstätigkeit aus, die die Pflichtversicherung in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz begründet und übersteigt die Summe der Beitragsgrundlagen die Höchstbeitragsgrundlage, so ist Beitragsgrundlage in der Pensionsversicherung nach § 2 nur der Betrag, der im Rahmen der Höchstbeitragsgrundlage verhältnismäßig dem Anteil der Einkünfte aus der die Pflichtversicherung in der Pensionsversicherung nach § 2 begründenden Erwerbstätigkeit an den Gesamteinkünften entspricht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12098444","since":"1987-01-01","amended_by":"BGBl. Nr. 158/1987"} -->
+<!-- {"label":"§ 8","id":"NOR12116139","since":"1998-01-01","amended_by":"BGBl. I Nr. 141/1998"} -->
 
 **Beiträge in der Pensionsversicherung**
 § 8. Als Beitrag zur Pensionsversicherung haben für die Dauer der Versicherung die Pflichtversicherten und die Weiterversicherten 20 vH der Beitragsgrundlage zu leisten.
@@ -123,10 +119,10 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 (2) Wurden jedoch die monatlichen Beiträge gemäß § 20 Abs. 9 herabgesetzt, gilt als der für die Ermittlung der Bemessungsgrundlage heranzuziehende Betrag nur jener Teil des Betrages nach Abs. 1, der dem Ausmaß des herabgesetzten Beitrages verhältnismäßig entspricht.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12098451","since":"1979-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR12112665","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Gebarungsaufzeichnungen**
-§ 15. Unbeschadet der Bestimmungen des § 216 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft getrennte Aufzeichnungen über die Gebarung der in der Krankenversicherung und Pensionsversicherung nach diesem Bundesgesetz pflichtversicherten Personen für jede der im § 2 Abs. 1 Z. 1 bis 6 bezeichneten Gruppen zu führen.
+§ 15. Unbeschadet der Bestimmungen des § 216 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft getrennte Aufzeichnungen über die Gebarung der in der Krankenversicherung und Pensionsversicherung nach diesem Bundesgesetz pflichtversicherten Personen für jede der im § 2 bezeichneten Gruppen zu führen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12098452","since":"1986-01-01"} -->
@@ -140,7 +136,7 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 sind von der Pflichtversicherung in der Pensionsversicherung nach § 2 auf Antrag zu befreien, in den Fällen der Z. 2 für die Dauer der bestehenden Weiterversicherung, wenn dieser Antrag innerhalb eines Jahres nach dem Zeitpunkt der Einbeziehung bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft gestellt wird. Die Befreiung gilt rückwirkend ab dem Zeitpunkt der Einbeziehung. Die Entscheidung über den Befreiungsantrag obliegt der Sozialversicherungsanstalt der gewerblichen Wirtschaft.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40259172","since":"1979-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR12098453","since":"1998-01-01"} -->
 
 **Erstmalige Meldungen**
 § 17. (1) Personen, die nach den Bestimmungen dieses Bundesgesetzes in die Pflichtversicherung einbezogen werden, haben sich innerhalb von sechs Monaten nach ihrer Einbeziehung bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft anzumelden und den für die Feststellung der Beitragsgrundlage maßgebenden rechtskräftigen Einkommensteuerbescheid vorzulegen.
