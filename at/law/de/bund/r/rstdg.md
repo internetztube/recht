@@ -25,7 +25,7 @@ Aufnahme in das Dienstverhältnis.
 (2) Der Richteramtsanwärter ist ohne Bestimmung eines Dienstortes für einen Oberlandesgerichtssprengel zu ernennen. Eine spätere Ernennung für einen anderen Oberlandesgerichtssprengel ist auf Ansuchen des Richteramtsanwärters zulässig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12103629","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 2","id":"NOR12107788","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Aufnahmeerfordernisse.
 § 2. (1) Erfordernisse für die Aufnahme in den richterlichen Vorbereitungsdienst sind:
@@ -261,7 +261,7 @@ Erste und spätere Planstelle.
 (4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder des Dienstgerichtes erfolgt. Der Bundesminister für Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12105334","since":"1991-01-01","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 26","id":"NOR12107790","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Ernennungserfordernisse.
 § 26. (1) Zum Richter kann nur ernannt werden, wer
@@ -297,7 +297,7 @@ Ich schwöre, daß ich die Verfassung und die Gesetze der Republik Österreich u
 - 3. der Bundespräsident hinsichtlich der übrigen Richter.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12094582","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+<!-- {"label":"§ 30","id":"NOR12107791","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Ausschreibung der Planstellen.
 § 30. (1) Jede zu besetzende Planstelle ist auszuschreiben, mehrere gleichartige Planstellen können gemeinsam ausgeschrieben werden. Mit der Ausschreibung einer Planstelle kann die Ausschreibung der durch die Besetzung dieser Planstelle allenfalls freiwerdenden Planstelle (Folgeposten) verbunden werden.
@@ -305,7 +305,7 @@ Ausschreibung der Planstellen.
 (3) Die Ausschreibung ist mindestens einmal im "Amtsblatt zur Wiener Zeitung" zu veröffentlichen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12094583","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+<!-- {"label":"§ 31","id":"NOR12107792","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Bewerbungsgesuche.
 § 31. (1) Zur Überreichung der Bewerbungsgesuche ist ein Termin zu setzen, der vier Wochen nach der letzten Veröffentlichung der Ausschreibung liegen soll.
@@ -313,7 +313,7 @@ Bewerbungsgesuche.
 (3) Die Bewerbungsgesuche sind im Dienstweg an den Präsidenten des Gerichtshofes zu richten, dessen Personalsenat zur Erstattung des ersten Besetzungsvorschlages zuständig ist. Bewerbungsgesuche um die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes sind an das Bundesministerium für Justiz zu richten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12094584","since":"1980-03-01","amended_by":"BGBl. Nr. 90/1980"} -->
+<!-- {"label":"§ 32","id":"NOR12107793","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Besetzungsvorschläge.
 § 32. (1) Für die Planstellen bei den Bezirksgerichten und Gerichtshöfen erster Instanz, mit Ausnahme der Planstellen der Vizepräsidenten und der Präsidenten, hat der Personalsenat des Gerichtshofes erster Instanz, in dessen Sprengel oder bei dem die Planstelle besetzt werden soll, einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist an das übergeordnete Oberlandesgericht weiterzuleiten, dessen Personalsenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
@@ -324,7 +324,7 @@ Besetzungsvorschläge.
 (6) Verspätet überreichte Bewerbungsgesuche sind bei der Erstattung von Besetzungsvorschlägen so lange zu berücksichtigen, als der erstberufene Personalsenat den Besetzungsvorschlag nicht beschlossen hat.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12094585","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+<!-- {"label":"§ 33","id":"NOR12107797","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Grundsätze für die Erstattung der Besetzungsvorschläge.
 § 33. (1) Bei der Beratung des Personalsenates über die Erstattung der Besetzungsvorschläge hat jeder Stimmführer sachlich, gerecht und nach eigener Überzeugung vorzugehen. In den Besetzungsvorschlag sind die fähigsten und vertrauenswürdigsten Bewerber aufzunehmen. Der Personalsenat hat hiebei auf die Eignung, die bewiesenen Fähigkeiten und Kenntnisse, den Fleiß und Eifer, die besonderen Verdienste sowie das dienstliche und außerdienstliche Verhalten der Bewerber genau zu achten. Bei gleichwertigen Bewerbern entscheidet, soweit es sich um eine Planstelle bei einem Gericht handelt, bei dem der Richter tätig ist, die bei diesem Gericht zurückgelegte Dienstzeit. Ist keiner der Bewerber bei diesem Gericht tätig, entscheidet der für die besoldungsrechtliche Stellung maßgebliche Vorrückungsstichtag.
@@ -333,13 +333,13 @@ Grundsätze für die Erstattung der Besetzungsvorschläge.
 (4) Der Personalsenat hat seinen Besetzungsvorschlag zu begründen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12094586","since":"1980-03-01","amended_by":"BGBl. Nr. 90/1980"} -->
+<!-- {"label":"§ 34","id":"NOR12107798","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Hindernis des Angehörigenverhältnisses
 § 34. Bei demselben Bezirksgericht dürfen Richter, zwischen denen Verwandtschaft in auf- und absteigender Linie, Seitenverwandtschaft oder Schwägerschaft bis zum dritten Grad, ein Ehe- oder Wahlkindschaftsverhältnis besteht, nicht ernannt oder verwendet werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12094587","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
+<!-- {"label":"§ 35","id":"NOR12107799","since":"1994-07-01"} -->
 
 Hinweis auf ein Angehörigkeitsverhältnis im Bewerbungsgesuch.
 § 35. Der Bewerber um eine Planstelle hat in seinem Gesuch auf eine die Ernennung hindernde Verwandtschaft, Schwägerschaft oder auf ein solches Ehe- oder Wahlkindschaftsverhältnis hinzuweisen.
@@ -438,20 +438,20 @@ Anfechtung der Wahl.
 (2) Über die Anfechtung entscheidet der Personalsenat des Oberlandesgerichtes, beim Obersten Gerichtshof dessen Personalsenat.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12094599","since":"1962-05-01"} -->
+<!-- {"label":"§ 47","id":"NOR12107813","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Einberufung des Personalsenates.
 § 47. (1) Die Sitzungen des Personalsenates sind vom Präsidenten des Gerichtshofes, bei Verhinderung des Präsidenten von seinem Stellvertreter einzuberufen.
 (2) Der Personalsenat ist auch auf Verlangen von mindestens zwei gewählten Mitgliedern binnen zwei Wochen einzuberufen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12094600","since":"1962-05-01"} -->
+<!-- {"label":"§ 48","id":"NOR12107814","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Beschlußfähigkeit des Personalsenates.
 § 48. Der Personalsenat hat seine Beschlüsse in Vollsitzungen zu fassen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12094601","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+<!-- {"label":"§ 49","id":"NOR12107815","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Geschäftsführung und Beschlußfassung des Personalsenates.
 § 49. (1) Den Vorsitz im Personalsenat hat der Präsident des Gerichtshofes, bei Verhinderung des Präsidenten sein Stellvertreter zu führen.
@@ -473,7 +473,7 @@ Standesausweis.
 (4) Nähere Bestimmungen über die Einrichtung des Standesausweises können durch Verordnung des Bundesministeriums für Justiz getroffen werden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12103653","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 51","id":"NOR12107816","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Dienstbeschreibung.
 § 51. (1) Der Richteramtsanwärter ist im ersten Viertel jedes Kalenderjahres für das abgelaufene Kalenderjahr zu beschreiben.
@@ -485,7 +485,7 @@ Dienstbeschreibung.
 (7) Von einer Dienstbeschreibung kann Abstand genommen werden, wenn sich die Dienstleistung des Richters ausschließlich aus nicht in seinem Verschulden gelegenen Gründen vorübergehend verschlechtert hat. In diesem Fall ist der Richter für jenes nächstfolgende Kalenderjahr zu beschreiben, in dem die Voraussetzungen für den Entfall der Dienstbeschreibung nicht gegeben sind, falls er für jenes Kalenderjahr nicht bereits nach Abs. 2 bis 5 zu beschreiben ist.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12103654","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 52","id":"NOR12107817","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Zuständigkeit für die Dienstbeschreibung.
 § 52. (1) Für die Dienstbeschreibung der Richter ist zuständig:
@@ -526,7 +526,7 @@ Gesamtbeurteilung.
 - 5. nicht entsprechend, wenn das zur ordnungsgemäßen Versehung des Dienstes unerläßliche Mindestmaß an Leistung nicht erreicht wird.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12094607","since":"1971-08-01","amended_by":"BGBl. Nr. 283/1971"} -->
+<!-- {"label":"§ 55","id":"NOR12107818","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Mitteilung der Gesamtbeurteilung.
 Rechtsmittel.
@@ -536,7 +536,7 @@ Rechtsmittel.
 (4) Je eine vom Vorsitzenden des Personalsenates eigenhändig unterschriebene Ausfertigung der Dienstbeschreibung ist der Stelle, die zur Aufbewahrung eines Standesausweises berufen ist, zum Anschluß an den Standesausweis zu übermitteln.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12094608","since":"1962-05-01"} -->
+<!-- {"label":"§ 56","id":"NOR12107819","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Dienstbeschreibung durch eine andere Behörde.
 § 56. Die Dienstbeschreibung der Richter und Richteramtsanwärter, die bei einer anderen Behörde als einem Gericht verwendet werden, ist nach den für diese Behörde geltenden Qualifikationsvorschriften und nur für die Dauer der Verwendung bei dieser Behörde vorzunehmen.
@@ -595,15 +595,14 @@ Abwesenheit wegen Krankheit oder eines anderen Hindernisses.
 (3) Eine durch Krankheit oder aus anderen stichhältigen Gründen verursachte Abwesenheit vom Dienst ist nicht als Urlaub anzusehen und hat eine Schmälerung der Bezüge oder eine Beeinträchtigung der Vorrückung nicht zur Folge.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR12094615","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+<!-- {"label":"§ 62a","id":"NOR12109793","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-Dienstbefreiung wegen Kuraufenthaltes und wegen Unterbringung in
-einem Genesungsheim
+**Dienstbefreiung wegen Kuraufenthaltes und wegen Unterbringung in einem Genesungsheim**
 § 62a. (1) Dem Richter ist auf Antrag für die Dauer eines Kuraufenthaltes Dienstbefreiung zu gewähren, wenn
-- a) ein Sozialversicherungsträger oder ein Landesinvalidenamt die Kosten der Kur trägt oder einen Kurkostenbeitrag leistet und
-- b) die Kur in der Benützung einer Mineralquelle oder eines Moorbades oder im Aufenthalt in einem vorgeschriebenen Klima oder in der therapeutischen Anwendung von kaltem Wasser (sogenannte "Kneipp-Kuren") besteht und ärztlich überwacht wird.
+- a) ein Sozialversicherungsträger oder ein Bundesamt für Soziales und Behindertenwesen die Kosten der Kur trägt oder einen Kurkostenbeitrag leistet und
+- b) die Kur in der Benützung einer Mineralquelle oder eines Moorbades oder im Aufenthalt in einem vorgeschriebenen Klima oder in der therapeutischen Anwendung von kaltem Wasser (sogenannte „Kneipp-Kuren“) besteht und ärztlich überwacht wird.
 (2) Bei der zeitlichen Einteilung der Dienstbefreiung ist auf zwingende dienstliche Gründe Rücksicht zu nehmen.
-(3) Dem Richter ist auf Antrag auch für die Dauer der Unterbringung in einem Genesungsheim Dienstbefreiung zu gewähren, wenn der Richter zur völligen Herstellung der Gesundheit von einem Sozialversicherungsträger oder einem Landesinvalidenamt nach einem chirurgischen Eingriff oder nach einer schweren Erkrankung in ein Genesungsheim eingewiesen wird und die Kosten des Aufenthaltes im Genesungsheim vom Sozialversicherungsträger oder vom Landesinvalidenamt satzungsgemäß getragen werden.
+(3) Dem Richter ist auf Antrag auch für die Dauer der Unterbringung in einem Genesungsheim Dienstbefreiung zu gewähren, wenn der Richter zur völligen Herstellung der Gesundheit von einem Sozialversicherungsträger oder einem Bundesamt für Soziales und Behindertenwesen nach einem chirurgischen Eingriff oder nach einer schweren Erkrankung in ein Genesungsheim eingewiesen wird und die Kosten des Aufenthaltes im Genesungsheim vom Sozialversicherungsträger oder vom Bundesamt für Soziales und Behindertenwesen satzungsgemäß getragen werden.
 (4) Eine Dienstbefreiung nach Abs. 1 und 3 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 63
@@ -752,7 +751,7 @@ Dienstzulage.
 § 68. Den Richtern und Richteramtsanwärtern gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. Die Hälfte der Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12107822","since":"1994-01-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 68a","id":"NOR12107823","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 § 68a. (1) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1:
 Hundertsatz
@@ -836,7 +835,7 @@ Hundertsatz
 3. alle übrigen Richter ........................ 2,50
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12094627","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+<!-- {"label":"§ 69","id":"NOR12107824","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Personalstandesverzeichnis.
 § 69. (1) Die Richter eines Personalstandes sind in einem Personalstandesverzeichnis nach Gehaltsgruppen und Planstellen getrennt anzuführen. Das Personalstandesverzeichnis ist jährlich mit 1. Jänner anzulegen.
@@ -882,7 +881,7 @@ Urlaubsanspruch.
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12105233","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 72","id":"NOR12107825","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Urlaubsausmaß.
 § 72. (1) Hat das Dienstverhältnis ununterbrochen sechs Monate gedauert, so beträgt der Erholungsurlaub in jedem Kalenderjahr
@@ -1040,7 +1039,7 @@ Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Ze
 (5) § 11c des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, ist mit der Maßgabe anzuwenden, daß bei einem Richter an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung und an die Stelle des Begriffes der wöchentlichen Normalarbeitszeit der Begriff des regelmäßigen Dienstes treten.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12103669","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 77","id":"NOR12107826","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 VIII. ABSCHNITT.
 Änderung der Verwendung, des Dienstverhältnisses und Auflösung des
@@ -1055,20 +1054,20 @@ Dienstverhältnisses.
 (7) Betrifft bei einem der den Landesgerichten für Zivilrechtssachen Wien und Graz unterstellten Bezirksgerichte ein Bedarfsfall gemäß Abs. 3 eine Gerichtsabteilung, in der ausschließlich oder weit überwiegend Strafsachen zu bearbeiten sind, obliegt die Vertretung einem vom Personalsenat des jeweiligen Landesgerichtes für Strafsachen bestimmten Richter.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12094639","since":"1962-05-01"} -->
+<!-- {"label":"§ 78","id":"NOR12107827","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Dienstleistung bei Bundesministerien.
 § 78. Die Zuteilung des Richters zu einem Bundesministerium oder zu einem unmittelbar einem Bundesministerium angegliederten Amt ist nur zulässig, wenn er während der letzten fünf Jahre mindestens sehr gut qualifiziert war.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12094640","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+<!-- {"label":"§ 79","id":"NOR12107828","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Außerdienststellung
 § 79. (1) § 17 Abs. 1 bis 3 und 5 und die §§ 18 und 19 BDG 1979 sind auf Richteramtsanwärter zur Gänze und auf Richter mit der Maßnahme anzuwenden, daß anstelle einer Verfügung im Sinne des § 17 Abs. 2 oder 3 BDG 1979 § 82 anzuwenden ist.
 (2) Dem § 17 Abs. 1 BDG 1979 ist bei der Geschäftsverteilung Rechnung zu tragen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12105336","since":"1991-07-01","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 82","id":"NOR12107829","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 **Unfreiwillige Versetzung auf eine andere Planstelle**
 § 82. (1) Der Richter ist auf Grund eines Erkenntnisses des Dienstgerichtes auf eine andere Planstelle derselben Gehaltsgruppe zu versetzen, wenn
@@ -1087,7 +1086,7 @@ Anspruch auf Versetzung in den zeitlichen Ruhestand.
 (2) Der Anspruch besteht auch ohne Nachweis der Dienstunfähigkeit, wenn der Richter eine der in § 17 oder § 19 BDG 1979 angeführten Funktionen innehat.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12105234","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 84","id":"NOR12107830","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Versetzung in den zeitlichen Ruhestand von Amts wegen.
 § 84. (1) Der Richter ist in den zeitlichen Ruhestand zu versetzen, wenn
@@ -1153,13 +1152,13 @@ Aufforderung an den Richter
 (3) Die Aufforderung hat der Präsident des Oberlandesgerichtes (Präsident des Obersten Gerichtshofes) hinsichtlich der ihm unterstellten Richter, bezüglich der übrigen Richter der Bundesminister für Justiz zu erlassen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12105240","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 92","id":"NOR12107831","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Nichtbefolgung der Aufforderung
 § 92. Kommt der Richter einer Aufforderung nach § 91 Abs. 1 oder 2 nicht nach, so hat die Stelle, die die Aufforderung erlassen hat, die Beschlußfassung des Dienstgerichtes zu veranlassen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12105241","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 93","id":"NOR12107832","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 Besetzung des Dienstgerichtes und Verfahren
 § 93. (1) Auf die Besetzung des Dienstgerichtes und das Verfahren vor dem Dienstgericht sind die §§ 112 bis 120, 123 bis 136, 137 Abs. 3, 138 bis 140, 142, 143, 146 Abs. 2, 157 und 161 bis 165 sinngemäß anzuwenden.
@@ -1385,7 +1384,7 @@ Verteidigung.
 (4) Der Verteidiger ist zur Verschwiegenheit über alle ihm in seiner Eigenschaft als Verteidiger zukommenden vertraulichen Mitteilungen verpflichtet.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12094682","since":"1962-05-01"} -->
+<!-- {"label":"§ 121","id":"NOR12107833","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 III. ABSCHNITT.
 Disziplinarverfahren.
@@ -1729,7 +1728,7 @@ Fristen.
 § 166. Einen Antrag nach § 76a Abs. 1 kann der Richter hinsichtlich eines Kindes, das vor dem 1. Juli 1992 geboren ist, bis zum 1. September 1992 auch ohne Einhaltung der im § 76a Abs. 4 festgelegten Frist stellen.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR12094728","since":"1962-05-01"} -->
+<!-- {"label":"§ 167","id":"NOR12107834","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 § 167. Der Bundesminister für Justiz kann verfügen, daß von der Ausschreibung der erstmalig zu besetzenden Richterposten eines Bezirksgerichtes am Sitz eines Gerichtshofes erster Instanz abgesehen und die Bewerbungsaufforderung in anderer Weise bekanntgemacht wird.
 
@@ -1812,7 +1811,7 @@ Dieses Bundesgesetz ist auf die Richter und die Richteramtsanwärter anzuwenden.
 (3) Übt der Richter im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Nebentätigkeit aus, so hat er um die Zustimmung der Dienstbehörde binnen drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes anzusuchen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12106080","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"Art. 3","id":"NOR12107785","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 ARTIKEL III.
 Richteramtsanwärter.
@@ -1821,7 +1820,7 @@ Richteramtsanwärter.
 (3) Ein Richteramtsanwärter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat gegen Entfall der Bezüge beurlaubt (Karenzurlaub). Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161139","since":"1986-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12107786","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 **Artikel IV**
 **(Anm.: aus BGBl. Nr. 574/1985, zu BGBl. Nr. 305/1961)**
@@ -1831,7 +1830,7 @@ Richteramtsanwärter.
 (4) Soweit die Amtsdauer von Beisitzern der Arbeitsgerichte, der arbeitsgerichtlichen Berufungssenate und des besonderen Senates des Obersten Gerichtshofes während des Jahres 1986 enden würde, wird die Amtsdauer bis zum Ablauf des 31. Dezember 1986 verlängert.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161135","since":"1979-07-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12107787","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
 **Artikel V**
 (1) Mit Wirkung vom 1. Juli 1979 gilt
