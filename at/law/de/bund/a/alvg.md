@@ -162,18 +162,21 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 - c) wer ein Urlaubsentgelt nach dem Bauarbeiter-Urlaubsgesetz 1972, BGBl. Nr. 414, in der jeweils geltenden Fassung bezieht, in der Zeit, für die das Urlaubsentgelt gebührt;
 - d) wer, ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Eltern oder Kinder tätig ist;
 - e) wer eine Freiheitsstrafe verbüßt oder auf behördliche Anordnung in anderer Weise angehalten wird.
-- f) wer in einer Schule oder einem geregelten Lehrgang – so als ordentlicher Hörer einer Hochschule, als Schüler einer Fachschule oder einer mittleren Lehranstalt – ausgebildet wird oder, ohne daß ein Dienstverhältnis vorliegt, sich einer praktischen Ausbildung unterzieht.
-(4) Von den Bestimmungen des Abs. 3 lit. f kann das Arbeitsamt in berücksichtigungswürdigen Fällen Ausnahmen zulassen, insbesondere, wenn der Arbeitslose dem Studium oder der praktischen Ausbildung bereits während des Dienstverhältnisses, das der Arbeitslosigkeit unmittelbar vorangegangen ist, oblag.
+- f) wer in einer Schule oder einem geregelten Lehrgang – so als ordentlicher Hörer einer Hochschule, als Schüler einer Fachschule oder einer mittleren Lehranstalt – ausgebildet wird oder, ohne daß ein Dienstverhältnis vorliegt, sich einer praktischen Ausbildung unterzieht;
+- g) wer einen Leistungsbezug nicht länger als 30 Tage unterbricht und aus einer oder mehreren vorübergehenden unselbständigen Beschäftigungen oder aus selbständiger Erwerbstätigkeit, die an einem oder mehreren Tagen im Monat ausgeübt wird, innerhalb eines Monats als unselbständig Erwerbstätiger einen sozialversicherungspflichtigen Bruttolohn oder als selbständiger Erwerbstätiger Einkünfte im Sinne des § 2 Abs. 3 Z 2 und 3 EStG 1988 erzielt, der bzw. die den 40fachen Wert des täglichen Arbeitslosengeldes in der höchsten Lohnklasse übersteigt bzw. übersteigen, für diesen Monat;
+- h) ein Lehrbeauftragter in den Semester- und Sommerferien.
+(4) Von den Bestimmungen des Abs. 3 lit. f kann das Arbeitsamt Ausnahmen zulassen, sofern der Arbeitslose dem Studium oder der praktischen Ausbildung bereits während des Dienstverhältnisses, das der Arbeitslosigkeit unmittelbar vorangegangen ist, durch längere Zeit hindurch oblag und die Beschäftigung nicht vom Arbeitslosen selbst zwecks Fortsetzung des Studiums oder der praktischen Ausbildung freiwillig gelöst wurde.
 (5) Nach- und Umschulung und der Besuch einzelner Lehrkurse zur Erweiterung der fachlichen oder Allgemeinbildung gelten nicht als Beschäftigung im Sinne der Abs. 1 und 2.
 (6) Als arbeitslos gilt jedoch,
 - a) wer aus einer oder mehreren Beschäftigungen ein Entgelt erzielt, das die im § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes angeführten Beträge nicht übersteigt, wobei bei einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, der Entgeltwert für die Dienstwohnung unberücksichtigt bleibt;
 - b) wer einen land(forst)wirtschaftlichen Betrieb bewirtschaftet, dessen nach den jeweils geltenden gesetzlichen Vorschriften festgestellter Einheitswert 54 000 S nicht übersteigt;
-- c) wer auf andere Art selbständig erwerbstätig ist und daraus ein nach Maßgabe des Abs. 9 festgestelltes Einkommen erzielt, das die im § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes angeführten Beträge nicht übersteigt,
+- c) wer auf andere Art selbständig erwerbstätig ist und daraus im Zeitraum der selbständigen Erwerbstätigkeit einen Umsatz erzielt, von dem 11,1 vH die im § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes angeführten Beträge nicht übersteigt;
 - d) wer, ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Eltern oder Kinder tätig ist, sofern das Entgelt aus dieser Tätigkeit, würde sie von einem Dienstnehmer ausgeübt, die im § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes angeführten Beträge nicht übersteigen würde.
 (7) Unbeschadet der Bestimmung des Abs. 3 lit. a gilt als arbeitslos auch eine Frau, bei der die Voraussetzung des § 26 Abs. 1 Z. 1 lit. c für den Anspruch auf Karenzurlaubsgeld vor Ablauf des Karenzurlaubes deswegen weggefallen ist, weil ihr Kind, dessen Geburt Anlaß für die Gewährung des Karenzurlaubes war, gestorben ist und der Dienstgeber einer vorzeitigen Beendigung des Karenzurlaubes nicht zugestimmt hat, und zwar so lange, als während der restlichen Dauer des Karenzurlaubes kein Dienstverhältnis mit einem anderen Dienstgeber besteht.
 (8) Ebenso gilt als arbeitslos, wer auf Grund eines allenfalls auch ungerechtfertigten Ausspruches über die Lösung seines einen Kündigungs- oder Entlassungsschutz genießenden Dienstverhältnisses nicht beschäftigt wird, und zwar bis zu dem Zeitpunkt, in dem durch die zuständige Behörde das allfällige Weiterbestehen des Beschäftigungsverhältnisses rechtskräftig entschieden oder vor der zuständigen Behörde ein Vergleich geschlossen wurde.
-(9) Das Einkommen aus selbständiger Erwerbstätigkeit wird auf Grund des Einkommensteuerbescheides für das Kalenderjahr, in dem Arbeitslosengeld bezogen wird, festgestellt, wobei dem Einkommen nach § 2 Abs. 2 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in der jeweils geltenden Fassung, unter Außerachtlassung von Einkünften aus nichtselbständiger Arbeit (§ 25 EStG 1988) die im Einkommensteuerbescheid angeführten Freibeträge und Sonderausgaben sowie die Beträge nach den §§ 9 und 10 EStG 1988 hinzuzurechnen sind. Der Leistungsbezieher ist verpflichtet, den Einkommensteuerbescheid für das Kalenderjahr, in dem Arbeitslosengeld bezogen wurde, binnen zwei Wochen nach Erlassung dem zuständigen Arbeitsamt vorzulegen. Bis zur Erlassung und Vorlage des Bescheides ist die Frage der Arbeitslosigkeit insbesondere auf Grund einer eidesstattlichen Erklärung des Arbeitslosen über die Höhe seines Bruttoeinkommens, einer allenfalls bereits erfolgten Einkommensteuererklärung bzw. eines Einkommensteuerbescheides aus einem früheren Jahr vorzunehmen. Des weiteren hat der Arbeitslose schriftlich seine Zustimmung zur Einholung von Auskünften beim Finanzamt zu erteilen. Für die von den Finanzämtern erteilten Auskünfte gilt die abgabenrechtliche Geheimhaltepflicht des § 48a der Bundesabgabenordnung, BGBl. Nr. 194/1961, sinngemäß. Lehnt der Arbeitslose die Abgabe der eidesstattlichen Erklärung bzw. der Zustimmungserklärung ab, ist ein geringfügiges Einkommen nicht anzunehmen. Als monatliches Einkommen gilt ein Zwölftel des sich ergebenden Jahreseinkommens.
-(10) Bei der Ermittlung des Einkommens aus selbständiger Erwerbstätigkeit für die Beurteilung des Anspruches auf Familienzuschlag (§ 20 Abs. 2) und Karenzurlaubsgeld (§ 26 Abs. 4 und § 27 Abs. 3) ist Abs. 9 sinngemäß anzuwenden.
+(9) Der Umsatz gemäß § 12 Abs. 6 lit. c wird auf Grund des Umsatzsteuerbescheides für das Kalenderjahr, in dem Arbeitslosengeld bezogen wird, festgestellt. Als monatlicher Umsatz gilt bei durchgehender selbständiger Erwerbstätigkeit ein Zwölftel des sich ergebenden Jahresumsatzes, bei nur vorübergehender selbständiger Erwerbstätigkeit der anteilsmäßige Umsatz in den Monaten, in denen selbständige Erwerbstätigkeit vorlag.
+(10) Der Leistungsbezieher ist verpflichtet, den Umsatz- bzw. Einkommensteuerbescheid für das Kalenderjahr, in dem Arbeitslosengeld bezogen wurde, binnen zwei Wochen nach Erlassung dem zuständigen Arbeitsamt vorzulegen. Bis zur Erlassung und Vorlage des Bescheides ist die Frage der Arbeitslosigkeit bzw. der Einkommenshöhe, insbesondere auf Grund einer eidesstattlichen Erklärung des Arbeitslosen über die Höhe seines Umsatzes bzw. seiner Einkünfte, einer allenfalls bereits erfolgten Einkommensteuererklärung bzw. eines Umsatz- bzw. Einkommensteuerbescheides aus einem früheren Jahr vorzunehmen. Des weiteren hat der Arbeitslose schriftlich seine Zustimmung zur Einholung von Auskünften beim Finanzamt zu erteilen. Für die von den Finanzämtern erteilten Auskünfte gilt die abgabenrechtliche Geheimhaltepflicht des § 48a der Bundesabgabenordnung, BGBl. Nr. 194/1961. Lehnt der Arbeitslose die Abgabe einer eidesstattlichen Erklärung bzw. der Zustimmungserklärung ab, ist ein geringfügiges Einkommen nicht anzunehmen.
+(11) Bei der Ermittlung des Umsatzes oder des Einkommens aus selbständiger Erwerbstätigkeit für die Beurteilung des Anspruches auf Familienzuschlag (§ 20 Abs. 2) und Karenzurlaubsgeld (§§ 26 Abs. 4 und 27 Abs. 3) sind die Abs. 9 und 10 und § 36 Abs. 3 lit. A sublit. f und lit. B sublit. d sinngemäß anzuwenden.
 
 ## Art. 2 § 13
 <!-- {"label":"Art. 2 § 13","id":"NOR12098175","since":"1977-12-22"} -->
@@ -237,7 +240,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
-- a) des Bezuges von Kranken- oder Wochengeld,
+- a) des Bezuges von Kranken- oder Wochengeld sowie bei Nichtgewährung von Krankengeld gemäß § 142 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes,
 - b) des Bezuges von Sonderunterstützung nach den Bestimmungen des Mutterschutzgesetzes,
 - c) der Unterbringung des Arbeitslosen in einer Heil- oder Pflegeanstalt,
 - d) des Bezuges einer Pension aus dem Versicherungsfall der Invalidität, der Berufsunfähigkeit oder der dauernden Erwerbsunfähigkeit, ausgenommen diese Pension wird im Anschluß an eine Maßnahme der beruflichen Rehabilitation, deren Ziel erreicht wurde (§ 300 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes), gewährt und der Anspruch auf Arbeitslosengeld wurde nach dieser Maßnahme erworben,
@@ -313,7 +316,7 @@ Die Frist nach lit. a verlängert sich um Ruhenszeiträume gemäß § 16 Abs. 1 
 - 2. für den Angehörigen kein Anspruch auf Familienbeihilfe besteht und dieser kein Einkommen erzielt, das einen im § 5 Abs. 1 erster Satz des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der geltenden Fassung angeführten Betrag übersteigt.
 Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zugemutet werden kann, den Aufwand für ihren Lebensunterhalt aus eigenen Kräften, insbesondere durch eigene Arbeit, zu bestreiten.
 (3) Für eine zuschlagsberechtigte Person ist der Familienzuschlag nur einmal zu gewähren. Tragen mehr als ein Arbeitsloser zum Unterhalt dieser Person tatsächlich wesentlich bei, so gebührt der Familienzuschlag jenem Arbeitslosen, in dessen Haushalt die zuschlagsberechtigte Person wohnt bzw. jenem Arbeitslosen, der die zuschlagsberechtigte Person überwiegend betreut.
-(4) Der Familienzuschlag beträgt für jede zuschlagsberechtigte Person 16,60 S täglich. Dieser Betrag ist mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
+(4) Der Familienzuschlag beträgt für jede zuschlagsberechtigte Person 20,30 S täglich. Dieser Betrag ist mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
 
 ## Art. 2 § 21
 <!-- {"label":"Art. 2 § 21","id":"NOR12107769","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
@@ -471,89 +474,89 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 | monatlich über 21.190 bis 21.450 | 297,70 |
 | 74 | wöchentlich über 4.950 bis 5.010 |
 | monatlich über 21.450 bis 21.710 | 299,90 |
-| 75 | wöchentlich über 5.010 bis 5.070 |
-| monatlich über 21.710 bis 21.970 | 303,30 |
-| 76 | wöchentlich über 5.070 bis 5.130 |
-| monatlich über 21.970 bis 22.230 | 305,50 |
-| 77 | wöchentlich über 5.130 bis 5.190 |
-| monatlich über 22.230 bis 22.490 | 309,00 |
-| 78 | wöchentlich über 5.190 bis 5.250 |
-| monatlich über 22.490 bis 22.750 | 312,40 |
-| 79 | wöchentlich über 5.250 bis 5.310 |
-| monatlich über 22.750 bis 23.010 | 314,60 |
-| 80 | wöchentlich über 5.310 bis 5.370 |
-| monatlich über 23.010 bis 23.270 | 318,10 |
-| 81 | wöchentlich über 5.370 bis 5.430 |
-| monatlich über 23.270 bis 23.530 | 321,50 |
-| 82 | wöchentlich über 5.430 bis 5.490 |
-| monatlich über 23.530 bis 23.790 | 323,70 |
-| 83 | wöchentlich über 5.490 bis 5.550 |
-| monatlich über 23.790 bis 24.050 | 327,10 |
-| 84 | wöchentlich über 5.550 bis 5.610 |
-| monatlich über 24.050 bis 24.310 | 329,30 |
-| 85 | wöchentlich über 5.610 bis 5.670 |
-| monatlich über 24.310 bis 24.570 | 332,80 |
-| 86 | wöchentlich über 5.670 bis 5.730 |
-| monatlich über 24.570 bis 24.830 | 336,30 |
-| 87 | wöchentlich über 5.730 bis 5.790 |
-| monatlich über 24.830 bis 25.090 | 338,50 |
-| 88 | wöchentlich über 5.790 bis 5.850 |
-| monatlich über 25.090 bis 25.350 | 341,90 |
-| 89 | wöchentlich über 5.850 bis 5.910 |
-| monatlich über 25.350 bis 25.610 | 345,30 |
-| 90 | wöchentlich über 5.910 bis 5.970 |
-| monatlich über 25.610 bis 25.870 | 347,50 |
-| 91 | wöchentlich über 5.970 bis 6.030 |
-| monatlich über 25.870 bis 26.130 | 351,00 |
-| 92 | wöchentlich über 6.030 bis 6.090 |
-| monatlich über 26.130 bis 26.390 | 353,20 |
-| 93 | wöchentlich über 6.090 bis 6.150 |
-| monatlich über 26.390 bis 26.650 | 356,60 |
-| 94 | wöchentlich über 6.150 bis 6.210 |
-| monatlich über 26.650 bis 26.910 | 360,10 |
-| 95 | wöchentlich über 6.210 bis 6.270 |
-| monatlich über 26.910 bis 27.170 | 362,40 |
-| 96 | wöchentlich über 6.270 bis 6.330 |
-| monatlich über 27.170 bis 27.430 | 365,90 |
-| 97 | wöchentlich über 6.330 bis 6.390 |
-| monatlich über 27.430 bis 27.690 | 369,30 |
-| 98 | wöchentlich über 6.390 bis 6.450 |
-| monatlich über 27.690 bis 27.950 | 371,40 |
-| 99 | wöchentlich über 6.450 bis 6.510 |
-| monatlich über 27.950 bis 28.210 | 374,80 |
-| 100 | wöchentlich über 6.510 bis 6.570 |
-| monatlich über 28.210 bis 28.470 | 379,00 |
-| 101 | wöchentlich über 6.570 bis 6.630 |
-| monatlich über 28.470 bis 28.730 | 381,30 |
-| 102 | wöchentlich über 6.630 bis 6.690 |
-| monatlich über 28.730 bis 28.990 | 384,70 |
-| 103 | wöchentlich über 6.690 bis 6.750 |
-| monatlich über 28.990 bis 29.250 | 386,90 |
-| 104 | wöchentlich über 6.750 bis 6.810 |
-| monatlich über 29.250 bis 29.510 | 390,40 |
-| 105 | wöchentlich über 6.810 bis 6.870 |
-| monatlich über 29.510 bis 29.770 | 393,80 |
-| 106 | wöchentlich über 6.870 bis 6.930 |
-| monatlich über 29.770 bis 30.030 | 396,00 |
-| 107 | wöchentlich über 6.930 bis 6.990 |
-| monatlich über 30.030 bis 30.290 | 396,40 |
-| 108 | wöchentlich über 6.990 bis 7.050 |
-| monatlich über 30.290 bis 30.550 | 399,80 |
-| 109 | wöchentlich über 7.050 bis 7.110 |
-| monatlich über 30.550 bis 30.810 | 402,00 |
-| 110 | wöchentlich über 7.110 bis 7.170 |
-| monatlich über 30.810 bis 31.070 | 405,40 |
-| 111 | wöchentlich über 7.170 bis 7.230 |
-| monatlich über 31.070 bis 31.330 | 407,50 |
-| 112 | wöchentlich über 7.230 bis 7.290 |
-| monatlich über 31.330 bis 31.590 | 411,00 |
-| 113 | wöchentlich über 7.290 |
-| monatlich über 31.590 | 414,50 |
+| 75 | wöchentlich über 5 010 bis 5 064 |
+| monatlich über 21 710 bis 21 943 | 303,30 |
+| 76 | wöchentlich über 5 064 bis 5 118 |
+| monatlich über 21 943 bis 22 176 | 304,00 |
+| 77 | wöchentlich über 5 118 bis 5 171 |
+| monatlich über 22 176 bis 22 409 | 304,70 |
+| 78 | wöchentlich über 5 171 bis 5 232 |
+| monatlich über 22 409 bis 22 674 | 305,50 |
+| 79 | wöchentlich über 5 232 bis 5 293 |
+| monatlich über 22 674 bis 22 939 | 309,00 |
+| 80 | wöchentlich über 5 293 bis 5 354 |
+| monatlich über 22 939 bis 23 204 | 312,40 |
+| 81 | wöchentlich über 5 354 bis 5 415 |
+| monatlich über 23 204 bis 23 469 | 314,60 |
+| 82 | wöchentlich über 5 415 bis 5 476 |
+| monatlich über 23 469 bis 23 734 | 318,10 |
+| 83 | wöchentlich über 5 476 bis 5 537 |
+| monatlich über 23 734 bis 23 999 | 321,50 |
+| 84 | wöchentlich über 5 537 bis 5 598 |
+| monatlich über 23 999 bis 24 264 | 323,70 |
+| 85 | wöchentlich über 5 598 bis 5 659 |
+| monatlich über 24 264 bis 24 529 | 327,10 |
+| 86 | wöchentlich über 5 659 bis 5 720 |
+| monatlich über 24 529 bis 24 794 | 329,30 |
+| 87 | wöchentlich über 5 720 bis 5 781 |
+| monatlich über 24 794 bis 25 059 | 332,80 |
+| 88 | wöchentlich über 5 781 bis 5 842 |
+| monatlich über 25 059 bis 25 324 | 336,30 |
+| 89 | wöchentlich über 5 842 bis 5 903 |
+| monatlich über 25 324 bis 25 589 | 338,50 |
+| 90 | wöchentlich über 5 903 bis 5 964 |
+| monatlich über 25 589 bis 25 854 | 341,90 |
+| 91 | wöchentlich über 5 964 bis 6 025 |
+| monatlich über 25 854 bis 26 119 | 345,30 |
+| 92 | wöchentlich über 6 025 bis 6 086 |
+| monatlich über 26 119 bis 26 384 | 347,50 |
+| 93 | wöchentlich über 6 086 bis 6 147 |
+| monatlich über 26 384 bis 26 649 | 351,00 |
+| 94 | wöchentlich über 6 147 bis 6 208 |
+| monatlich über 26 649 bis 26 914 | 353,20 |
+| 95 | wöchentlich über 6 208 bis 6 269 |
+| monatlich über 26 914 bis 27 179 | 356,60 |
+| 96 | wöchentlich über 6 269 bis 6 330 |
+| monatlich über 27 179 bis 27 444 | 360,10 |
+| 97 | wöchentlich über 6 330 bis 6 391 |
+| monatlich über 27 444 bis 27 709 | 362,40 |
+| 98 | wöchentlich über 6 391 bis 6 452 |
+| monatlich über 27 709 bis 27 974 | 365,90 |
+| 99 | wöchentlich über 6 452 bis 6 513 |
+| monatlich über 27 974 bis 28 239 | 369,30 |
+| 100 | wöchentlich über 6 513 bis 6 574 |
+| monatlich über 28 239 bis 28 504 | 371,40 |
+| 101 | wöchentlich über 6 574 bis 6 635 |
+| monatlich über 28 504 bis 28 769 | 374,80 |
+| 102 | wöchentlich über 6 635 bis 6 696 |
+| monatlich über 28 769 bis 29 034 | 379,00 |
+| 103 | wöchentlich über 6 696 bis 6 757 |
+| monatlich über 29 034 bis 29 299 | 381,30 |
+| 104 | wöchentlich über 6 757 bis 6 818 |
+| monatlich über 29 299 bis 29 564 | 384,70 |
+| 105 | wöchentlich über 6 818 bis 6 879 |
+| monatlich über 29 564 bis 29 829 | 386,90 |
+| 106 | wöchentlich über 6 879 bis 6 940 |
+| monatlich über 29 829 bis 30 094 | 390,40 |
+| 107 | wöchentlich über 6 940 bis 7 001 |
+| monatlich über 30 094 bis 30 359 | 393,80 |
+| 108 | wöchentlich über 7 001 bis 7 062 |
+| monatlich über 30 359 bis 30 624 | 396,00 |
+| 109 | wöchentlich über 7 062 bis 7 123 |
+| monatlich über 30 624 bis 30 889 | 396,40 |
+| 110 | wöchentlich über 7 123 bis 7 184 |
+| monatlich über 30 889 bis 31 154 | 399,80 |
+| 111 | wöchentlich über 7 184 bis 7 245 |
+| monatlich über 31 154 bis 31 419 | 402,00 |
+| 112 | wöchentlich über 7 245 bis 7 306 |
+| monatlich über 31 419 bis 31 684 | 405,40 |
+| 113 | wöchentlich über 7 306 |
+| monatlich über 31 684 | 407,50 |
 (4) Der Bundesminister für Arbeit und Soziales hat die Lohnklassentabelle wie folgt zu ändern bzw. zu ergänzen:
 - 1. Bei Erhöhung der für den Arbeitslosenversicherungsbeitrag maßgeblichen Höchstbeitragsgrundlage (§ 61 Abs. 1) ist die Lohnklassentabelle mit folgenden Wirksamkeitsbeginn zu ergänzen:
-  - a) wenn der Beitragszeitraum Kalendermonate umfaßt, ein Jahr nach Wirksamwerden der Erhöhung dieser Höchstbeitragsgrundlage;
-  - b) wenn der Beitragszeitraum Wochen umfaßt, ein Jahr nach Wirksamwerden der Erhöhung dieser Höchstbeitragsgrundlage, sofern jedoch der Jahrestag nicht auf einen Monatsersten fällt, mit dem nächstfolgenden Monatsersten.
-Hiebei ist der monatliche Arbeitsverdienst von Lohnklasse zu Lohnklasse jeweils um 260 S abzustufen. Der Grundbetrag in den ergänzten Lohnklassen ist mit 57,9 vH des täglichen Nettoeinkommens festzusetzen. Zur Ermittlung des täglichen Nettoeinkommens ist das mittlere Bruttoeinkommen in einer Lohnklasse um die für einen alleinstehenden Angestellten maßgeblichen sozialen Abgaben und maßgebliche Einkommensteuer unter Berücksichtigung der ohne Antrag gebührenden Freibeträge zu vermindern und sodann mit zwölf zu multiplizieren und durch 365 zu teilen. Die für die Ergänzung der Lohnklassentabelle errechneten Grundbeträge sind auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
+  - a) wenn der Beitragszeitraum Kalendermonate umfaßt, zwei Jahre nach Wirksamwerden der Erhöhung dieser Höchstbeitragsgrundlage;
+  - b) wenn der Beitragszeitraum Wochen umfaßt, zwei Jahre nach Wirksamwerden der Erhöhung dieser Höchstbeitragsgrundlage, sofern jedoch der Jahrestag nicht auf einen Monatsersten fällt, mit dem nächstfolgenden Monatsersten.
+Hiebei ist der monatliche Arbeitsverdienst von Lohnklasse zu Lohnklasse jeweils um 265 S abzustufen. Der Grundbetrag in den ergänzten Lohnklassen ist mit 57 vH des täglichen Nettoeinkommens festzusetzen. Zur Ermittlung des täglichen Nettoeinkommens ist das mittlere Bruttoeinkommen in einer Lohnklasse um die für einen alleinstehenden Angestellten maßgeblichen sozialen Abgaben und maßgebliche Einkommensteuer unter Berücksichtigung der ohne Antrag gebührenden Freibeträge zu vermindern und sodann mit zwölf zu multiplizieren und durch 365 zu teilen. Die für die Ergänzung der Lohnklassentabelle errechneten Grundbeträge sind auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
 - 2. Wird die Geringfügigkeitsgrenze (§ 1 Abs. 4 erster Satz) erhöht und liegt dadurch in einer Lohnklasse der obere monatliche Arbeitsverdienst unter der Geringfügigkeitsgrenze, so ist mit Wirksamkeit unter sinngemäßer Anwendung der Z 1 lit. a und b festzusetzen, daß für Verdienste dieser Lohnklasse der Grundbetrag der nächsthöheren Lohnklasse gebührt.
 (5) Das Arbeitslosengeld (Grundbetrag zuzüglich allfälliger Familienzuschläge) darf im Monat 80 v. H. des der Einreihung in die Lohnklasse zugrunde gelegten Entgeltes nicht überschreiten. Durch eine Ergänzung der Lohnklassentabelle gemäß Abs. 4 tritt eine Änderung des Leistungsanspruches nicht ein.
 (6) Eine Beihilfe zur Deckung des Lebensunterhaltes (§ 20 Abs. 2 lit. c des Arbeitsmarktförderungsgesetzes) ist zur Lohnklassenberechnung nicht heranzuziehen, wenn ein Entgelt aus vorhergehender Beschäftigung vorliegt, das eine Bemessung nach Abs. 1 ermöglicht und das höher als das für die Bemessung der Beihilfe herangezogene Bruttoentgelt ist. Liegt kein solches Entgelt vor, so ist die Beihilfe einem Nettoentgelt gleichzuhalten und der Lohnklassenberechnung ein diesem Nettoentgelt entsprechendes Bruttoentgelt zugrunde zu legen.
@@ -593,7 +596,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 ## Art. 2 § 25
 <!-- {"label":"Art. 2 § 25","id":"NOR12107770","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
-§ 25. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Arbeitslosengeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Die Verpflichtung zum Ersatz des empfangenen Arbeitslosengeldes besteht auch dann, wenn im Falle des § 12 Abs. 8 das Weiterbestehen des Beschäftigungsverhältnisses festgestellt wurde, sowie in allen Fällen, in denen rückwirkend das Bestehen eines Beschäftigungsverhältnisses festgestellt oder vereinbart wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich auf Grund seines bzw. seines Angehörigen nachträglich vorgelegten Einkommensteuerbescheides ergibt, daß die Leistung nicht oder nicht in dieser Höhe gebührte.
+§ 25. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Arbeitslosengeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Die Verpflichtung zum Ersatz des empfangenen Arbeitslosengeldes besteht auch dann, wenn im Falle des § 12 Abs. 8 das Weiterbestehen des Beschäftigungsverhältnisses festgestellt wurde, sowie in allen Fällen, in denen rückwirkend das Bestehen eines Beschäftigungsverhältnisses festgestellt oder vereinbart wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich auf Grund seines bzw. seines Angehörigen nachträglich vorgelegten Einkommensteuerbescheides ergibt, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Ebenso ist der Empfänger des Arbeitslosengeldes (der Notstandshilfe) zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn nachträglich festgestellt wird, daß der Empfänger nicht arbeitslos im Sinne des § 12 Abs. 3 lit. g war.
 (2) Hat der Empfänger des Arbeitslosengeldes (der Notstandshilfe) eine Tätigkeit nicht binnen drei Tagen gemeldet, die gemäß § 12 das Vorliegen von Arbeitslosigkeit ausschließt, so ist unbeschadet einer Rückforderung des unberechtigt Empfangenen und unbeschadet allfälliger Straffolgen der Anspruch auf Arbeitslosengeld (auf Notstandshilfe) für die Dauer von vier auf die Beendigung der verschwiegenen Tätigkeit folgenden Wochen abzuerkennen, es sei denn, der Empfänger des Arbeitslosengeldes (der Notstandshilfe) kann glaubhaft machen, daß er mit einer rechtzeitigen Abmeldung vom Bezug des Arbeitslosengeldes (der Notstandshilfe) durch eine Anmeldung zur Sozialversicherung rechnen konnte. Eine Berufung auf die in § 50 festgelegte Meldefrist ist für sich alleine nicht geeignet, die Aberkennung des Anspruches auf Arbeitslosengeld hintanzuhalten. Wurde während des Zeitraumes, für den der Anspruch auf Arbeitslosengeld (auf Notstandshilfe) aberkannt wurde, bereits Arbeitslosengeld (Notstandshilfe) bezogen, so ist der Bezug zurückzufordern.
 (3) Wenn eine dritte Person eine ihr nach diesem Bundesgesetz obliegende Anzeige vorsätzlich oder aus grober Fahrlässigkeit unterlassen oder falsche Angaben gemacht und hiedurch einen unberechtigten Bezug verursacht hat, kann sie zum Ersatz verpflichtet werden.
 (4) Rückforderungen, die gemäß Abs. 1 vorgeschrieben wurden, können auf die zu erbringenden Leistungen aus der Arbeitslosenversicherung mit der Maßgabe aufgerechnet werden, daß dem Leistungsbezieher die Hälfte des Leistungsbezuges freibleiben muß; sie vermindern den Anspruch auf die zu erbringenden Leistungen, auch wenn er gepfändet ist. Die Arbeitsämter können anläßlich der Vorschreibung von Rückforderungen Ratenzahlungen gewähren, wenn auf Grund der wirtschaftlichen Verhältnisse des Schuldners die Hereinbringung der Forderung in einem Betrag nicht möglich ist. Die Höhe der Raten ist unter Berücksichtigung der wirtschaftlichen Verhältnisse des Schuldners festzusetzen.
@@ -622,12 +625,13 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 - a) in einem Dienstverhältnis stehen;
 - b) selbständig erwerbstätig sind;
 - c) Anspruch auf Geldleistungen an öffentlich Bedienstete während des Karenzurlaubes aus Anlaß der Mutterschaft nach den Bestimmungen des Bundesgesetzes BGBl. Nr. 395/1974 oder gleichartige Leistungen auf Grund landesgesetzlicher Vorschriften haben;
-- d) ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Eltern oder Kinder tätig sind.
+- d) ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Eltern oder Kinder tätig sind;
+- e) einen Karenzurlaubsgeldbezug nicht länger als 30 Tage unterbrechen und aus einer oder mehreren vorübergehenden Beschäftigungen oder aus selbständiger Erwerbstätigkeit, die an einem oder mehreren Tagen im Monat ausgeübt wird, innerhalb eines Monats als unselbständig Erwerbstätige einen sozialversicherungspflichtigen Bruttolohn oder als selbständig Erwerbstätige Einkünfte im Sinne des § 2 Abs. 3 Z 2 und 3 EStG 1988 erzielen, der bzw. die den 40fachen Wert des täglichen Arbeitslosengeldes in der höchsten Lohnklasse übersteigt bzw. übersteigen, für diesen Monat.
 (4) Anspruch auf Karenzurlaubsgeld haben jedoch bei Erfüllung der sonstigen Voraussetzungen Mütter, die
 - a) aus einer oder mehreren Beschäftigungen ein Entgelt erzielen, daß die im § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes angeführten Beträge nicht übersteigt;
 - b) sich auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, im Karenzurlaub befinden und aus einer oder mehreren Beschäftigungen ein Entgelt erzielen, das die im § 5 Abs. 2 lit. a bis c ASVG angeführten Beträge nicht übersteigt, wobei der Entgeltwert für die Dienstwohnung unberücksichtigt bleibt;
 - c) einen land(forst)wirtschaftlichen Betrieb bewirtschaften, dessen nach den jeweils geltenden gesetzlichen Vorschriften festgestellter Einheitswert 54 000 S nicht übersteigt;
-- d) auf andere Art selbständig erwerbstätig sind und daraus ein Einkommen erzielen, das die im § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes angeführten Beträge nicht übersteigt;
+- d) auf andere Art selbständig erwerbstätig sind und daraus im Zeitraum der selbständigen Erwerbstätigkeit einen Umsatz erzielen, von dem 11,1 vH die im § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes angeführten Beträge nicht übersteigt;
 - e) ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Eltern oder Kinder tätig sind, sofern das Entgelt aus dieser Tätigkeit, würde sie von einer Dienstnehmerin ausgeübt, die im § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes angeführten Beträge nicht übersteigen würde.
 (5) Der Bezug von Karenzurlaubsgeld schließt den Anspruch auf weitere Leistungen nach § 6 Abs. 1 aus.
 
@@ -651,10 +655,10 @@ In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemut
 ## Art. 2 § 27
 <!-- {"label":"Art. 2 § 27","id":"NOR12107772","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
-§ 27. (1) Verheiratete Mütter und nicht alleinstehende Mütter erhalten ein Karenzurlaubsgeld von 128,90 S täglich.
-(2) Alleinstehende Mütter erhalten ein Karenzurlaubsgeld von 192,80 S täglich.
-(3) Verheiratete Mütter, deren Ehegatte jedoch kein oder nur ein Einkommen erzielt, das bei Anwendung des § 6 der Verordnung des Bundesministers für soziale Verwaltung vom 10. Juli 1973, BGBl. Nr. 352, betreffend Richtlinien für die Gewährung der Notstandshilfe (Notstandshilfeverordnung) unberücksichtigt zu bleiben hätte (Freibetrag), oder deren Ehegatte erwiesenermaßen für den Unterhalt des Kindes nicht sorgt, erhalten ein Karenzurlaubsgeld von 192,80 S täglich. Übersteigt das Einkommen des Ehegatten die vorgenannte Freigrenze, so ist das Tageseinkommen auf den Unterschiedsbetrag zwischen 128,90 S und 192,80 S täglich anzurechnen.
-(4) Als nicht alleinstehend gilt eine Mutter, die ledig, geschieden oder verwitwet ist und mit dem Vater des Kindes nach den Vorschriften des Meldegesetzes 1972, BGBl. Nr. 30/1973, an der gleichen Adresse angemeldet ist oder anzumelden wäre oder vom Vater des unehelichen Kindes für sich Unterhalt in einem Ausmaß erhält, das den Freibetrag nach § 6 der Notstandshilfeverordnung zuzüglich des Unterschiedsbetrages zwischen § 27 Abs. 1 und 2 übersteigt.
+§ 27. (1) Verheiratete Mütter und nicht alleinstehende Mütter erhalten ein Karenzurlaubsgeld von 180,80 S täglich.
+(2) Alleinstehende Mütter erhalten Karenzurlaubsgeld von 268,30 S täglich.
+(3) Verheiratete Mütter, deren Ehegatte jedoch kein oder nur ein Einkommen erzielt, das bei Anwendung des § 6 Abs. 3 erster Satz der Verordnung des Bundesministers für soziale Verwaltung vom 10. Juli 1973, BGBl. Nr. 352, betreffend Richtlinien für die Gewährung der Notstandshilfe (Notstandshilfeverordnung) unberücksichtigt zu bleiben hätte (Freibetrag), oder deren Ehegatte erwiesenermaßen für den Unterhalt des Kindes nicht sorgt, erhalten ein Karenzurlaubsgeld von 268,30 S täglich. Übersteigt das Einkommen des Ehegatten die vorgenannte Freigrenze, so ist das Tageseinkommen auf den Unterschiedsbetrag zwischen 180,80 S und 268,30 S täglich anzurechnen.
+(4) Als nicht alleinstehend gilt eine Mutter, die ledig, geschieden oder verwitwet ist und mit dem Vater des Kindes nach den Vorschriften des Meldegesetzes 1972, BGBl. Nr. 30/1973, an der gleichen Adresse angemeldet ist oder anzumelden wäre oder vom Vater des unehelichen Kindes für sich Unterhalt in einem Ausmaß erhält, das den Freibetrag nach § 6 Abs. 3 erster Satz der Notstandshilfeverordnung zuzüglich des Unterschiedsbetrages zwischen § 27 Abs. 1 und 2 übersteigt.
 (5) Die Bestimmungen des Abs. 3 finden auf nicht alleinstehende Mütter im Sinne des Abs. 4 sinngemäß Anwendung.
 (6) Bei Anwendung der Abs. 3 bis 5 ist das Einkommen nach Maßgabe der für die Notstandshilfe geltenden Vorschriften zu ermitteln.
 
@@ -718,7 +722,16 @@ ein Anspruch auf Wochengeld entstanden ist.
 ## Art. 2 § 32
 <!-- {"label":"Art. 2 § 32","id":"NOR12107773","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
-§ 32. Die im § 27 angeführten Beträge sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor dieses Kalenderjahres (§ 108f ASVG) zu vervielfachen. Die vervielfachten Beträge sind auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
+§ 32. (1) Mit 1. Jänner 1995 sind die Karenzurlaubsgeldwerte im Sinne des § 27 Abs. 1 bis 3 um jenen Betrag zu erhöhen, der der Erhöhung des Karenzurlaubsgeldwertes im Sinne des § 27 Abs. 1 um den Anpassungsfaktor (§ 108f ASVG) für das Kalenderjahr 1995 entspricht. Basis für diese Erhöhung sind die Karenzurlaubsgeldwerte des Jahres 1993.
+(2) Mit 1. Jänner 1996 sind die Karenzurlaubsgeldwerte im Sinne des § 27 Abs. 1 bis 3 um jenen Betrag zu erhöhen, der der Erhöhung des Karenzurlaubsgeldwertes im Sinne des § 27 Abs. 1 um den Anpassungsfaktor (§ 108f ASVG) für das Kalenderjahr 1996 entspricht. Basis für diese Erhöhung sind die Karenzurlaubsgeldwerte des Jahres 1995.
+(3) In den Folgejahren sind die geltenden Karenzurlaubsgeldwerte jeweils mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor dieses Kalenderjahres (§ 108f ASVG) zu vervielfachen.
+(4) Bei der Anwendung der Abs. 1 bis 3 sind die vervielfachten Beträge auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
+
+## Art. 2 § 32a
+<!-- {"label":"Art. 2 § 32a","id":"NOR12107774","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
+
+§ 32a. (1) Mütter bzw. Väter, die Karenzurlaubsgeld beziehen und deren Ehepartner ein Einkommen erzielt, das für die Höhe des Karenzurlaubsgeldes zu berücksichtigen ist, haben dem Arbeitsamt anläßlich von Einkommensüberprüfungen auch eine Lohnbestätigung (Jahresausgleich) des Finanzamtes über die im vorangegangenen Kalenderjahr erzielten Einkünfte vorzulegen. Dies gilt sinngemäß auch für nicht alleinstehende Mütter bzw. Väter im Sinne des § 27 Abs. 4.
+(2) Beziehern bzw. Bezieherinnen von Karenzurlaubsgeld, die grob fahrlässig oder vorsätzlich unwahre Angaben gemacht oder maßgebliche Tatsachen verschwiegen und dadurch zu Unrecht Karenzurlaubsgeld bezogen haben, hat das Arbeitsamt nach Anhörung des Vermittlungsausschusses unbeschadet der Bestimmungen des § 25 einen Zuschlag in der Höhe des zu Unrecht bezogenen Karenzurlaubsgeldes zur Zahlung vorzuschreiben. Im Falle außergewöhnlicher sozialer Härten kann die Höhe dieses Zuschlages gesenkt werden. §§ 25 Abs. 4 und 5 sowie 73 finden Anwendung.
 
 ## Art. 2 § 33
 <!-- {"label":"Art. 2 § 33","id":"NOR12098199","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
@@ -771,12 +784,12 @@ A. Berücksichtigung des Einkommens des Arbeitslosen:
 - c) Das sonstige Einkommen des Arbeitslosen ist nach Abzug des zur Erzielung des Einkommens notwendigen Aufwandes auf die Notstandshilfe anzurechnen.
 - d) Bei der Ermittlung des Einkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 bis 9 des Bauern-Sozialversicherungsgesetzes sinngemäß anzuwenden.
 - e) Beim Bezug einer Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz bzw. dem Bauern-Sozialversicherungsgesetz und beim Bezug eines Ruhegenusses aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft ist Notlage nicht anzunehmen. Diesen Leistungen ist eine ausländische Alterspension bzw. Altersrente mindestens in der Höhe des Ausgleichszulagenrichtsatzes (§ 293 Abs. 1 lit. a ASVG) gleichgestellt.
-- f) Bei der Ermittlung des Einkommens aus einer selbständigen Erwerbstätigkeit – ausgenommen einem Einkommen aus einem land(forst)wirtschaftlichen Betrieb – ist § 12 Abs. 9 sinngemäß anzuwenden.
+- f) Bei der Ermittlung des Einkommens aus Einkünften im Sinne des § 2 Abs. 3 Z 2, 3 und 5 bis 7 EStG 1988 ist vom Gesamtbetrag der Einkünfte die darauf entfallende Einkommensteuer abzuziehen.
 B. Berücksichtigung des Einkommens des Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin):
 - a) Vom Einkommen des Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) ist bei der Anrechnung ein zur Bestreitung des Lebensunterhaltes notwendiger Betrag (Freibetrag) freizulassen, der nach der Größe der Familie verschieden bemessen werden kann.
 - b) Der Freibetrag nach sublit. a ist um 100 vH zu erhöhen, wenn der Arbeitslose nach dem 50. Lebensjahr einen Anspruch auf Arbeitslosengeld für die Dauer von 52 Wochen (§ 18 Abs. 2 lit. b) oder länger erschöpft hat. Der Freibetrag nach sublit. a ist um 200 vH zu erhöhen, wenn der Arbeitslose bei Eintritt der Arbeitslosigkeit nach dem 55. Lebensjahr einen Anspruch auf Arbeitslosengeld für die Dauer von 52 Wochen (§ 18 Abs. 2 lit. b) oder länger erschöpft und auf die Anwartschaft anrechenbare Zeiten (§ 14 Abs. 4) von mindestens 240 Monaten oder von 1 040 Wochen nachgewiesen hat. In beiden Fällen ist eine Freibetragserhöhung nur zulässig, wenn die Arbeitsmarktverwaltung dem Arbeitslosen auch unter weitestmöglichem Einsatz von Förderungsmaßnahmen im Sinne des § 19 Abs. 1 des Arbeitsmarktförderungsgesetzes keine zumutbare Beschäftigung vermitteln konnte und der Vermittlungsausschuß vor der Zuerkennung und jeweiligen Verlängerung der Notstandshilfe zur Erhöhung des Freibetrages angehört wurde.
 - c) Bei der Ermittlung des Einkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 bis 9 des Bauern-Sozialversicherungsgesetzes sinngemäß anzuwenden.
-- d) Bei der Ermittlung des Einkommens einer selbständigen Erwerbstätigkeit – ausgenommen einem Einkommen aus einem land(forst)wirtschaftlichen Betrieb – ist § 12 Abs. 9 sinngemäß anzuwenden. Lehnt der selbständig erwerbstätige Angehörige die Abgabe der eidesstattlichen Erklärung bzw. der Zustimmungserklärung zur Einholung von Auskünften beim Finanzamt ab, so besteht kein Anspruch auf Notstandshilfe des Arbeitslosen.
+- d) Bei der Ermittlung des Einkommens aus Einkünften im Sinne des § 2 Abs. 3 Z 2, 3 und 5 bis 7 EStG 1988 ist vom Gesamtbetrag der Einkünfte die darauf entfallende Einkommensteuer abzuziehen. Lehnt der selbständig erwerbstätige Angehörige die Abgabe der eidesstattlichen Erklärung bzw. der Zustimmungserklärung zur Einholung von Auskünften beim Finanzamt ab, so besteht kein Anspruch auf Notstandshilfe des Arbeitslosen.
 - e) Hat der Ehepartner (Lebensgefährte bzw. die Lebensgefährtin) ein schwankendes Einkommen, wie zB Akkordverdienste, regelmäßige, aber ungleiche Überstundenleistungen, so kann der Anrechnung jeweils das durchschnittliche Erwerbseinkommen der letzten drei vollen Monate für den Anspruch auf Notstandshilfe für die darauffolgenden 52 Wochen zugrunde gelegt werden. Zwischenzeitige Erhöhungen oder Verminderungen des schwankenden Einkommens bewirken keine Änderung der zuerkannten Notstandshilfe. Fällt das schwankende Erwerbseinkommen zur Gänze weg, ist der Anspruch auf Notstandshilfe neu zu bemessen.
 (4) Wird Einkommen auf die Notstandshilfe angerechnet, so ist der Betrag der freibleibenden Notstandshilfe auf volle Schillingbeträge zu runden; hiebei sind Beträge unter 50 Groschen zu vernachlässigen und Beträge von 50 Groschen und mehr auf einen Schilling zu ergänzen.
 
