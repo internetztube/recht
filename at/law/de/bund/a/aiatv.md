@@ -13,7 +13,7 @@ language_status: "official"
 # Verordnung Arbeitsinspektorate
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12106860","since":"1993-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR12109978","since":"1996-01-01","amended_by":"BGBl. Nr. 693/1995"} -->
 
 **Aufsichtsbezirke der allgemeinen Arbeitsinspektorate**
 § 1. Das Bundesgebiet wird in folgende Aufsichtsbezirke der allgemeinen Arbeitsinspektorate eingeteilt:
@@ -24,10 +24,10 @@ language_status: "official"
 - 3. Aufsichtsbezirk:
 8., 9., 16., 17., 18. und 19. Wiener Gemeindebezirk;
 - 4. Aufsichtsbezirk:
-7., 13., 14. und 15. Wiener Gemeindebezirk;
+7., 12., 13., 14. und 15. Wiener Gemeindebezirk;
 - 5. Aufsichtsbezirk:
-- 12. und 23. Wiener Gemeindebezirk; die Verwaltungsbezirke Bruck
-a. d. Leitha, Mödling und Tulln; das rechts der Donau gelegene Gebiet des Verwaltungsbezirks Wien-Umgebung;
+- 23. Wiener Gemeindebezirk; die Verwaltungsbezirke Bruck a. d.
+Leitha, Mödling und Tulln; das rechts der Donau gelegene Gebiet des Verwaltungsbezirks Wien-Umgebung;
 - 6. Aufsichtsbezirk:
 - 21. und 22. Wiener Gemeindebezirk; die Verwaltungsbezirke
 Gänserndorf, Hollabrunn, Korneuburg und Mistelbach; das links der Donau gelegene Gebiet des Verwaltungsbezirks Wien-Umgebung;
