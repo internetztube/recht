@@ -665,6 +665,14 @@ Bei Arzneispezialitäten der Z 2 lit. d hat der Bundesminister für Gesundheit u
 (7) Der Bundesminister für Gesundheit und Konsumentenschutz kann unter Bedachtnahme auf die Arzneimittelsicherheit nähere Bestimmungen über die Chargenfreigabe erlassen.
 (8) Wenn dies unter Bedachtnahme auf die Arzneimittelsicherheit erforderlich erscheint, hat der Bundesminister für Gesundheit und Konsumentenschutz durch Verordnung Arzneispezialitäten gemäß Abs. 1 und 2 zu bestimmen, die nur in Verkehr gebracht werden dürfen, wenn der Handelspackung eine der darin enthaltenen Arzneimittelstückzahl entsprechende Anzahl von Klebeetiketten beigefügt ist, die die Identifizierung der Arzneispezialität und der jeweiligen Charge ermöglichen. Die Verordnung hat auch nähere Bestimmungen über Inhalt, Form, Größe und Beschaffenheit sowie Art der Beifügung der Klebeetiketten zu enthalten.
 
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR12139701","since":"1997-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
+
+**Einfuhranalyse**
+§ 26a. (1) Bei Arzneispezialitäten, die in Österreich zugelassen sind und von außerhalb des Europäischen Wirtschaftsraumes eingeführt werden, ist jede Charge von Arzneispezialitäten vom Importeur einer vollständigen qualitativen und quantitativen Analyse, zumindest im Hinblick auf wirksame Bestandteile, sowie sämtlichen sonstigen Versuchen oder Prüfungen zu unterziehen, die erforderlich sind, um die Qualität der Arzneispezialität entsprechend den der Zulassung zugrundegelegten Anforderungen zu gewährleisten.
+(2) In einem anderen Mitgliedstaat des Europäischen Wirtschaftsraums im Sinne des Abs. 1 geprüfte Chargen von Arzneispezialitäten sind bei der Einfuhr nach Österreich von den genannten Kontrollen befreit, wenn von der für die Durchführung der entsprechenden Prüfungen im jeweiligen pharmazeutischen Unternehmen verantwortlichen Person unterzeichnete Kontrollberichte beigefügt sind.
+(3) Wenn zwischen der Europäischen Union und dem Ausfuhrland entsprechende Vereinbarungen getroffen worden sind, die gewährleisten, daß der Hersteller des Arzneimittels bei der Herstellung Vorschriften befolgt, die mindestens den im Rahmen der Europäischen Union gemeinschaftsrechtlich festgelegten Vorschriften entsprechen, und daß die Kontrollen im Sinne des Abs. 1 bereits im Ausfuhrland durchgeführt worden sind, so ist der pharmazeutische Unternehmer von der Verpflichtung im Sinne des Abs. 1 befreit.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12137120","since":"1994-02-17","amended_by":"BGBl. Nr. 107/1994"} -->
 
