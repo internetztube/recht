@@ -66,10 +66,11 @@ begeht, sofern die Tat nicht nach arbeitsrechtlichen oder anderen Vorschriften m
 § 6. Bis zur Erlassung der im § 3 dieses Bundesgesetzes vorgesehenen Verordnungen, jedenfalls aber nicht länger als bis einschließlich 31. Dezember 1985, bleiben Verordnungen, die der Landeshauptmann auf Grund des § 1 Art. VII oder IX des Gesetzes vom 16. Jänner 1895, RGBl. Nr. 21, betreffend die Regelung der Sonn- und Feiertagsruhe im Gewerbebetriebe, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 156/1958, erlassen hat, soweit sie noch in Geltung stehen und diesem Bundesgesetz unterliegende Tätigkeiten betreffen, im bisherigen Umfang, und zwar als Bundesgesetze, in Geltung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12073791","since":"1984-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR12086972","since":"1995-12-07","amended_by":"BGBl. Nr. 804/1995"} -->
 
 **Inkrafttreten**
 § 7. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
+(1a) § 3a tritt mit 1. Dezember 1995 außer Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 8
