@@ -849,6 +849,20 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (11) Die §§ 3 bis 11, 13 Abs. 2 und 29 bis 37 FBG, die §§ 9, 13, 13a des HGB in der Fassung des Art. II dieses Bundesgesetzes, die §§ 29 Abs. 2 Z 3, 33 Abs. 1 Z 3, 91, 233 Abs. 7, 240 Abs. 1 zweiter Satz, 249 des AktG in der Fassung des Art. III dieses Bundesgesetzes, die §§ 9 Abs. 2 Z 2, 3 und 4, 12 und 30f GmbHG in der Fassung des Art. IV dieses Bundesgesetzes, die §§ 5b, 6, 24b des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften in der Fassung des Art. V dieses Bundesgesetzes, Art. 6 Nr. 7 Abs. 2 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich in der Fassung des Art. VII dieses Bundesgesetzes, § 38 des VAG in der Fassung des Art. X dieses Bundesgesetzes, § 120 Abs. 2 und 3 der Jurisdiktionsnorm in der Fassung des Art. XII dieses Bundesgesetzes, § 55 des Gerichtsorganisationsgesetzes in der Fassung des Art. XIII dieses Bundesgesetzes sowie Art. XXII Abs. 3 dritter Satz sind auf einen Rechtsträger ab dem Zeitpunkt seiner vollständigen Übertragung (Abs. 5) anzuwenden.
 (12) (Anm.: betrifft andere Rechtsvorschriften)
 
+## Art. 33
+<!-- {"label":"Art. 33","id":"NOR40007725","since":"2000-05-20"} -->
+
+**Artikel 33**
+**Schlussbestimmungen zu Art. 3 bis 8, 11 und 27 bis 29**
+**(Anm.: aus BGBl. I Nr. 26/2000, zu RGBl. Nr. 217/1896)**
+(1) Dieses Bundesgesetz tritt soweit sich dies nicht bereits aus den einzelnen Artikeln ergibt in Kraft:
+- 1. hinsichtlich des Art. 7 (Gerichtsgebührengesetz): Z 1 bis 3 (§ 4 Abs. 2 und 4, Entfall des § 6a) und 5 bis 13 (§ 31; Anmerkung 9 zu Tarifpost 1, Anmerkung 6 zu Tarifpost 2, Anmerkung 6 zu Tarifpost 3; Tarifpost 6, 13 und 14) mit 1. Juni 2000, Z 4 (§ 21 Abs. 4) mit 1. Jänner 2001;
+- 2. hinsichtlich des Art. 8 (Gerichtliches Einbringungsgesetz 1962) mit 1. Jänner 2001;
+- 3. hinsichtlich der Art. 3 (Gerichtsorganisationsgesetz), 4 (Zivilprozessordnung), 5 (Strafprozessordnung 1975), 6 (Strafvollzugsgesetz), 11 (Finanzstrafgesetz), 27 (Altlastensanierungsgesetz), 28 (Umweltförderungsgesetz) und 29 (Telekommunikationsgesetz) mit 1. Juni 2000.
+(2) § 31a GGG ist für die mit Art. 7 dieses Bundesgesetzes sowie mit dem Bundesgesetz BGBl. I Nr. 106/1999 jeweils zahlenmäßig geänderten Gerichtsgebührenbeträge mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung der geänderten Gebührenbeträge die für August 1994 verlautbarte Indexzahl des vom Österreichischen Statistischen Zentralamt veröffentlichten Verbraucherpreisindex 1986 ist.
+(3) Art. 7 Z 1 bis 3 und 5 bis 13 sind auf alle Schriften und Amtshandlungen anzuwenden, hinsichtlich deren der Anspruch auf die Gebühr nach dem 31. Mai 2000 begründet wird.
+(4) Mit Ablauf des 31. Dezember 2000 werden die Einbringungsstellen bei den Oberlandesgerichten Linz, Graz und Innsbruck aufgelassen. Die Einbringungsstelle beim Oberlandesgericht Wien erhält mit Wirkung vom 1. Jänner 2001 die Bezeichnung „Einbringungsstelle“ und ist mit diesem Tag auch für die Aufgaben der aufgelassenen Einbringungsstellen bei den anderen Oberlandesgerichten zuständig. Eintreibungen sowie Stundungs- und Nachlassverfahren, die im Zeitpunkt des Inkrafttretens des Art. 8 bei den Einbringungsstellen bei den Oberlandesgerichten Linz, Graz und Innsbruck anhängig sind, sind ab diesem Zeitpunkt von der Einbringungsstelle weiter zu führen.
+
 ## Art. 40
 <!-- {"label":"Art. 40","id":"NOR12160047","since":"1989-08-01"} -->
 
