@@ -74,6 +74,18 @@ in besonders begründeten Ausnahmefällen abgesehen werden. (BGBl. Nr. 169/1972,
 (4) Sofern sich aus Abs. 5 nicht etwas anderes ergibt, kann ein Dienstverhältnis, das auf bestimmte Zeit eingegangen worden ist, auf bestimmte Zeit nur einmal verlängert werden. Diese Verlängerung darf ein Jahr nicht überschreiten. Wird das Dienstverhältnis darüber hinaus fortgesetzt, so wird es von da ab so angesehen, als ob es von Anfang an auf unbestimmte Zeit eingegangen worden wäre. (BGBl. Nr. 594/1980, Art. I Z 1)
 (5) Die Einschränkungen des Abs. 4 erster Satz gelten nicht für Forstadjunkten (§ 105 Abs. 1 lit. b des Forstgesetzes 1975, BGBl. Nr. 440). (BGBl. Nr. 594/1980, Art. I Z 1)
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12102076","since":"1988-01-01"} -->
+
+**ABSCHNITT II**
+**PFLICHTEN DER BEDIENSTETEN**
+**Allgemeine Pflichten; Pflichtenangelobung**
+§ 7. (1) Die Bediensteten sind verpflichtet, die ihnen übertragenen Dienstverrichtungen fleißig und gewissenhaft nach bestem Wissen und Können zu vollziehen, die dienstlichen Anordnungen der Vorgesetzten zu befolgen, ihren Vorgesetzten und Mitbediensteten mit Achtung zu begegnen und sich sowohl im Dienst wie außerhalb des Dienstes eines angemessenen und ehrenhaften, auf das Standesansehen Bedacht nehmenden Verhaltens zu befleißigen.
+(2) Der Bedienstete kann die Befolgung einer Weisung ablehnen, wenn die Weisung entweder von einem unzuständigen Organ erteilt worden ist oder die Befolgung gegen strafgesetzliche Vorschriften verstoßen würde.
+(3) Hält der Bedienstete eine Weisung eines Vorgesetzten aus einem anderen Grund für rechtswidrig, so hat er, wenn es sich nicht wegen Gefahr im Verzug um eine unaufschiebbare Maßnahme handelt, vor Befolgung der Weisung seine Bedenken dem Vorgesetzten mitzuteilen. Der Vorgesetzte hat eine solche Weisung schriftlich zu erteilen, widrigenfalls sie als zurückgezogen gilt.
+(4) Die Bediensteten haben bei Besorgung des ihnen übertragenen Dienstes die für die einzelnen Dienstzweige etwa bestehenden oder künftig zu erlassenden besonderen Dienstvorschriften gewissenhaft einzuhalten.
+(5) Die Bediensteten haben beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich stets einzuhalten, sich mit ganzer Kraft dem Dienst zu widmen, ihre Dienstobliegenheiten gewissenhaft, unparteiisch und uneigennützig zu erfüllen, jederzeit auf die Wahrung der Interessen des Bundes, im besonderen der Österreichischen Bundesforste, bedacht zu sein, die dienstlichen Anordnungen ihrer Vorgesetzten zu befolgen, das Dienstgeheimnis zu wahren und bei ihrem Verhalten in und außer Dienst sich ihrer Stellung angemessen zu betragen. Über die Pflichtangelobung ist eine Niederschrift aufzunehmen, die der Bedienstete zu unterfertigen hat.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12102077","since":"1986-06-12"} -->
 
@@ -81,6 +93,13 @@ in besonders begründeten Ausnahmefällen abgesehen werden. (BGBl. Nr. 169/1972,
 § 8. (1) Der Bedienstete hat Anbringen, die sich auf sein Dienstverhältnis oder auf seine dienstlichen Aufgaben beziehen, bei seinem unmittelbaren Vorgesetzten einzubringen.
 (2) Von der Einbringung im Dienstweg darf bei Gefahr im Verzug sowie dann abgesehen werden, wenn die Einhaltung des Dienstweges dem Bediensteten billigerweise nicht zumutbar ist.
 (BGBl. Nr. 594/1980, Art. I Z 2)
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12102078","since":"1988-01-01"} -->
+
+**Dienstverschwiegenheit**
+§ 9. (1) Der Bedienstete ist über alle ihm ausschließlich aus seiner dienstlichen Tätigkeit bekanntgewordenen Tatsachen, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist, gegenüber jedermann, dem er über solche Tatsachen nicht eine amtliche Mitteilung zu machen hat, zur Verschwiegenheit verpflichtet. Der Bedienstete hat das Dienstgeheimnis auch nach Ende des Dienstverhältnisses zu wahren.
+(2) Eine Ausnahme hievon tritt nur so weit ein, als der Bedienstete für einen bestimmten Fall von der Verpflichtung zur Dienstverschwiegenheit durch die Generaldirektion entbunden wird.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12102079","since":"1986-06-12"} -->
