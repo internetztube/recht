@@ -494,12 +494,6 @@ Urlaubsabfindung
 (2) Eine Abfindung im Sinne des Abs. 1 gebührt den Erben, wenn das Dienstverhältnis durch den Tod des Dienstnehmers endet.
 (3) Die Abfindung gebührt nicht, wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt.
 
-## § 56
-<!-- {"label":"§ 56","id":"NOR12099469","since":"1980-07-01"} -->
-
-Pfändungsschutz
-§ 56. Das Urlaubsentgelt, die Urlaubsentschädigung und die Urlaubsabfindung sind der Exekution entzogen, soweit sie nicht Unterhaltsansprüche betrifft.
-
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12099470","since":"1980-07-01"} -->
 
@@ -843,3 +837,19 @@ Kollektivverträge, Arbeits- oder Dienstordnungen, Betriebsvereinbarungen und Ei
 (Anm.: Abs. 8 betrifft das Betriebshilfegesetz, BGBl. Nr. 359/1982)
 (Anm.: Abs. 9 Inkrafttretensbestimmung)
 (Anm.: Abs. 10 und 11 Vollziehungsklausel)
+
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR12161547","since":"1992-03-01"} -->
+
+**Artikel XXXIV**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 628/1991, zu § 56, BGBl. Nr. 280/1980)**
+(1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
+(2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
+(3) Abs. 2 ist auch bei jeder Änderung durch Verordnung nach § 292g EO anzuwenden (Anm.: tritt mit Ablauf des 31. 12. 2003 außer Kraft, vgl. Art. III Z 4, BGBl. I Nr. 31/2003).
+(Anm.: die Absätze 4 bis 10 betreffen die Exekutionsordnung)
+(Anm.: die Absätze 11 und 12 betreffen die Konkursordnung, die Ausgleichsordnung und die Zivilprozeßordnung)
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
+(Anm.: Abs. 16 Außerkrafttretensbestimmung zur Exekutionsordnung)
