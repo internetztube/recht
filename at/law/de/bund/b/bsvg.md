@@ -267,6 +267,12 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 **Anpassung der Leistung von Amts wegen**
 § 48. Die Anpassung der Leistungen gemäß § 46 ist von Amts wegen vorzunehmen.
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR40006067","since":"1993-07-01"} -->
+
+**Vorausberechnung der Gebarung der Pensionsversicherung**
+§ 49. Der Bundesminister für Arbeit und Soziales hat alljährlich mit der Berechnung gemäß § 108e Abs. 11 des Allgemeinen Sozialversicherungsgesetzes dem Beirat für die Renten- und Pensionsanpassung (§ 108e des Allgemeinen Sozialversicherungsgesetzes) auch eine Berechnung der voraussichtlichen Gebarung des Versicherungsträgers in der Pensionsversicherung für die folgenden fünf Jahre vorzulegen.
+
 ## § 49a
 <!-- {"label":"§ 49a","id":"NOR40006068","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
 
@@ -459,6 +465,18 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
 § 108b. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 108a bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
+
+## § 118a
+<!-- {"label":"§ 118a","id":"NOR40006158","since":"1993-07-01"} -->
+
+**Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage bei gleichzeitiger Ausübung mehrerer versicherungspflichtiger Erwerbstätigkeiten (Beschäftigungen)**
+§ 118a. (1) Übt ein nach diesem Bundesgesetz in der Pensionsversicherung Pflichtversicherter in einem Kalenderjahr auch eine oder mehrere Erwerbstätigkeit(en) bzw. Beschäftigung(en) aus, die die Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) nach dem Gewerblichen Sozialversicherungsgesetz begründet (begründen), so sind allen monatlichen Beitragsgrundlagen gemäß § 242 Abs. 1 Z 3 des Allgemeinen Sozialversicherungsgesetzes im Kalenderjahr sechs Siebentel der Beitragsgrundlagen im Kalenderjahr nach diesem Bundesgesetz und (oder) sechs Siebentel der Beitragsgrundlagen im Kalenderjahr nach dem Gewerblichen Sozialversicherungsgesetz zuzuschlagen.
+(2) Der nach Abs. 1 ermittelte Betrag ist durch die Zahl der im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung zu teilen, wobei sich deckende Beitragsmonate nur einmal zu zählen sind.
+(3) Die nach Abs. 2 ermittelte monatliche Beitragsgrundlage darf sechs Siebentel der im jeweiligen Beitragsjahr geltenden bzw. in Geltung gestandenen Höchstbeitragsgrundlage in der Pensionsversicherung (§ 23 Abs. 9) nicht übersteigen.
+(4) Den monatlichen Beitragsgrundlagen gemäß Abs. 2 und 3 in einem Kalenderjahr sind die gemäß § 242 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes zu berücksichtigenden Sonderzahlungen und ein Siebentel der Beitragsgrundlagen aller in der Pensionsversicherung nach diesem Bundesgesetz und (oder) nach dem Gewerblichen Sozialversicherungsgesetz im Kalenderjahr erworbenen Versicherungsmonate zuzuschlagen. Alle zugeschlagenen Beträge dürfen zusammen den für Sonderzahlungen vorgesehenen Höchstbetrag gemäß § 54 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nicht überschreiten.
+(5) Aus der gemäß Abs. 4 ermittelten Summe ist für jedes Kalenderjahr eine monatliche Gesamtbeitragsgrundlage zu ermitteln, indem diese Summe durch die Zahl der im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung geteilt wird, wobei sich deckende Beitragsmonate nur einmal zu zählen sind. Die monatliche Gesamtbeitragsgrundlage darf die im jeweiligen Beitragsjahr geltende bzw. in Geltung gestandene Höchstbeitragsgrundlage (§ 23 Abs. 9) in der Pensionsversicherung nicht überschreiten.
+(6) Monatliche Gesamtbeitragsgrundlagen (Abs. 5) sind mit dem ihrer zeitlichen Lagerung entsprechenden, am Stichtag oder zum Bemessungszeitpunkt gemäß § 134 in Geltung stehenden Aufwertungsfaktor (§ 45) aufzuwerten und mit dem ihrer zeitlichen Lagerung entsprechenden Beitragsbelastungsfaktor (§ 45) zu vervielfachen.
+(7) Ein Beitragsmonat mit Beitragsgrundlagen nach diesem Bundesgesetz und nach dem Allgemeinen Sozialversicherungsgesetz oder nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz und dem Gewerblichen Sozialversicherungsgesetz gilt nur in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz als erworben. Ein Beitragsmonat mit Beitragsgrundlagen nach diesem Bundesgesetz und nach dem Gewerblichen Sozialversicherungsgesetz gilt nur in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz als erworben.
 
 ## § 124a
 <!-- {"label":"§ 124a","id":"NOR40006171","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
