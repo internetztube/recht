@@ -318,18 +318,18 @@ Die Bestellung als sachverständiger Arzt für Allgemeinmedizin kann für bis zu
 (7) Die Behörde hat eine Liste der sachverständigen Ärzte für Allgemeinmedizin in ihrem örtlichen Wirkungsbereich zur Einsicht aufzulegen. Personen, die auf Grund der voranstehenden Bestimmungen jedenfalls eine fachärztliche oder verkehrspsychologische Stellungnahme beizubringen haben, können von der Behörde unmittelbar eine Zuweisung zum Amtsarzt verlangen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12159002","since":"1998-05-06","amended_by":"BGBl. II Nr. 138/1998"} -->
+<!-- {"label":"§ 23","id":"NOR40026975","since":"2002-01-12","amended_by":"BGBl. II Nr. 16/2002"} -->
 
 **Gebühren für ärztliche Gutachten und Kosten einer**
 **verkehrspsychologischen Untersuchung**
 § 23. (1) Für ein ärztliches Gutachten gemäß § 8 Abs. 1 FSG sind vom zu Untersuchenden dem sachverständigen Arzt zu zahlen:
 1. von einem Bewerber um eine Lenkberechtigung der
-Gruppe 1 .......................................... 400 S
+Gruppe 1 .......................................... 29 Euro
 2. von einem Bewerber um eine Lenkberechtigung
-der Gruppe 2 ...................................... 550 S,
+der Gruppe 2 ...................................... 39,90 Euro,
 wobei in diesem Betrag die Untersuchung für die
 Gruppe 1 enthalten ist
-3. für Wiederholungsuntersuchungen ................... 350 S
+3. für Wiederholungsuntersuchungen ................... 25,40 Euro
 Wird eine Person gemäß § 22 Abs. 4 dem Amtsarzt zugewiesen, so
 gebühren dem sachverständigen Arzt nur 50 vH des oben angeführten
 Honorars.
@@ -339,10 +339,10 @@ fachärztlicher oder verkehrspsychologischer Stellungnahmen,
 Entzuges der Lenkberechtigung sind vom zu Untersuchenden vor der
 Zuweisung zum Amtsarzt an die Behörde folgende Beträge als Vergütung
 für das amtsärztliche Gutachten zu entrichten:
-1. ohne Beobachtungsfahrt ............................ 650 S
+1. ohne Beobachtungsfahrt ............................ 47,20 Euro
 2. mit Beobachtungsfahrt mit einem
-Ausgleichkraftfahrzeug gemäß § 2 Z 24 KFG 1967 .... 650 S
-3. mit sonstiger Beobachtungsfahrt zusätzlich ........ 250 S,
+Ausgleichkraftfahrzeug gemäß § 2 Z 24 KFG 1967 .... 47,20 Euro
+3. mit sonstiger Beobachtungsfahrt zusätzlich ........ 18 Euro,
 wobei 75 vH der Vergütung nach Z 1 oder 2 der Gebietskörperschaft
 gebührt, die den Aufwand für die Behörde zu tragen hat, bei der der
 Amtsarzt tätig ist, die restlichen 25 vH gebühren dem Amtsarzt. Die
@@ -350,15 +350,15 @@ Vergütung nach Z 3 gebührt anteilig den Sachverständigen, die die
 Beobachtungsfahrt durchführen. Wurde die zu untersuchende Person
 gemäß § 22 Abs. 4 von einem sachverständigen Arzt dem Amtsarzt
 zugewiesen, so sind von den in Z 1 und 2 genannten Tarifen jeweils
-200 S abzuziehen.
+14 Euro abzuziehen.
 (3) Für eine verkehrspsychologische Untersuchung sind vom zu
 Untersuchenden zu zahlen:
-1. Screening gemäß § 18 Abs. 4 ....................... 1 800 S
-2. kraftfahrspezifische Leistungsfähigkeit ........... 2 500 S
-3. volle verkehrspsychologische Untersuchung ......... 5 000 S
+1. Screening gemäß § 18 Abs. 4 ....................... 130 Euro
+2. kraftfahrspezifische Leistungsfähigkeit ........... 181 Euro
+3. volle verkehrspsychologische Untersuchung ......... 363 Euro
 4. verkehrspsychologische Untersuchung gemäß § 18
-Abs. 4a ........................................... 2 500 S
-(4) Für die Bestellung als sachverständiger Arzt gemäß § 34 Abs. 1 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 2 000 S zu entrichten. Für die Ermächtigung als verkehrspsychologische Untersuchungsstelle gemäß § 36 Abs. 2 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 5 000 S zu entrichten.
+Abs. 4a ........................................... 181 Euro
+(4) Für die Bestellung als sachverständiger Arzt gemäß § 34 Abs. 1 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 145 Euro zu entrichten. Für die Ermächtigung als verkehrspsychologische Untersuchungsstelle gemäß § 36 Abs. 2 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 363 Euro zu entrichten.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12159003","since":"1998-05-06","amended_by":"BGBl. II Nr. 138/1998"} -->
@@ -372,11 +372,12 @@ Abs. 4a ........................................... 2 500 S
 darf entgegen den Bestimmungen des § 8 Abs. 5 die Lenkberechtigung für die Klasse C verlängert werden, wenn beim sehenden Auge keine weiteren Beeinträchtigungen entstanden sind und sie nachweislich in den letzten zwei Jahren vor der Wiederholungsuntersuchung Kraftfahrzeuge der Klasse C gelenkt haben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12158027","since":"1997-11-01"} -->
+<!-- {"label":"§ 25","id":"NOR40026977","since":"2002-01-12","amended_by":"BGBl. II Nr. 16/2002"} -->
 
 **Inkrafttreten**
 § 25. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung treten die §§ 30 bis 35 und § 66 Abs. 1 Z 5 und 6 der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, in der Fassung der Verordnung BGBl. II Nr. 80/1997 außer Kraft.
+(3) § 23 in der Fassung BGBl. II Nr. 16/2002 tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Bundesgesetzblattes folgenden Tag, in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12158028","since":"1997-11-01"} -->
