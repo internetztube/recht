@@ -13,6 +13,15 @@ language_status: "official"
 # Regionalverband Region Rosalia, Errichtung
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG12004870","since":"1993-06-30"} -->
+<!-- {"label":"Art. 1","id":"LBG40010348","since":"1995-04-27","amended_by":"LGBl. Nr. 30/1995"} -->
 
-Es wird der Regionalverband Region Rosalia errichtet, dem die örtlichen Tourismusverbände der Gemeinden Mattersburg, Forchtenstein, Wiesen, Marz und Neudörfl angehören.
+Es wird der Regionalverband Region Rosalia errichtet, dem die örtlichen Tourismusverbände der Gemeinden
+Mattersburg
+Forchtenstein
+Wiesen
+Marz
+Neudörfl
+Bad Sauerbrunn
+Pöttelsdorf
+Schattendorf
+angehören.
