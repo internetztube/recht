@@ -99,7 +99,7 @@ language_status: "official"
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40018865","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40041902","since":"2003-06-12","amended_by":"BGBl. I Nr. 33/2003"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
@@ -120,9 +120,9 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 - a) Krafträdern um 0,022 Euro je Kubikzentimeter Hubraum;
 - b) anderen Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen bei Zugmaschinen und Motorkarren, um 0,55 Euro je Kilowatt der um 24 Kilowatt verringerten Motorleistung, mindestens um 5,50 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen oder Kombinationskraftwagen höchstens aber um 60 Euro. Für mit einem Fremdzündungsmotor ausgestattete Personenkraftwagen und Kombinationskraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die motorbezogene Versicherungssteuer um 20%, sofern nicht nachgewiesen wird, dass das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält.
 - 2. Die motorbezogene Versicherungssteuer gemäß Z 1 erhöht sich, wenn das Versicherungsentgelt
-  - – halbjährlich zu entrichten ist, um 6%;
-  - – vierteljährlich zu entrichten ist, um 8%;
-  - – monatlich zu entrichten ist, um 10%.
+  - - halbjährlich zu entrichten ist, um 6%;
+  - - vierteljährlich zu entrichten ist, um 8%;
+  - - monatlich zu entrichten ist, um 10%.
 (Anm.: Z 2a aufgehoben durch BGBl. I Nr. 59/2001)
 - 3. Für Zeiträume, die kürzer sind als ein Monat, ist die motorbezogene Versicherungssteuer für den von einem vollen Monat abweichenden Zeitraum anteilig zu entrichten. Hiebei ist der Monat mit 30 Tagen anzusetzen.
 - 4. Wird für zwei oder drei Kraftfahrzeuge nur ein Zulassungsschein ausgefertigt (Wechselkennzeichen), so ist die Steuer gemäß Z 1 bis 3 nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder gemäß Z 1 der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
@@ -130,8 +130,7 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 - 6. Der Versicherungsnehmer hat dem Versicherer alle für den Bestand und Umfang der Abgabepflicht bedeutsamen Umstände vollständig und wahrheitsgemäß darzulegen.
 - 7. Der Versicherer hat unrichtige Berechnungen der motorbezogenen Versicherungssteuer zu berichtigen. Berichtigungen können nur für das laufende und die zwei vorangegangenen Kalenderjahre erfolgen. Nachforderungen auf Grund von Berichtigungen sind vom Versicherungsnehmer ab Aufforderung zu entrichten. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, gelten entsprechend. Lehnt der Versicherer eine vom Versicherungsnehmer verlangte Berichtigung ab, hat er dem Versicherungsnehmer eine Bescheinigung über die von ihm entrichtete motorbezogene Versicherungssteuer auszustellen. Der Versicherungsnehmer kann vom Finanzamt (§ 7 Abs. 1 Kraftfahrzeugsteuergesetz 1992, BGBl. Nr. 449) die Rückzahlung einer zu Unrecht entrichteten motorbezogenen Versicherungssteuer beantragen. Anträge können bis zum Ablauf des zweiten Jahres gestellt werden, in welchem das Verlangen auf Richtigstellung schriftlich gestellt wurde.
 - 8. Für die motorbezogene Versicherungssteuer gelten, sofern sich nichts anderes ergibt, die Bestimmungen über die vom Versicherungsentgelt zu berechnende Steuer.
-(4) Die unmittelbare oder mittelbare Zahlung des Versicherungsentgeltes an einen Versicherer mit Sitz (Wohnsitz) außerhalb eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum unterliegt mit Ausnahme der im § 4 Abs. 2 bezeichneten Fälle der Besteuerung nach den fünffachen Steuersätzen der Abs. 1 und 2, höchstens jedoch einer Besteuerung von 50%, es sei denn, daß der Versicherer zum Geschäftsbetrieb in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen ist und die Zahlung an diese Niederlassung erfolgt. Die im § 4 Abs. 1 unter Z 1 und Z 4 angeführten Ausnahmen von der Besteuerung gelten in diesem Falle nicht.
-(5) Der Bundesminister für Finanzen kann aus allgemeinen handels- oder wirtschaftspolitischen Gründen Ausnahmen von der Bestimmung des Abs. 4 zulassen.
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 33/2003)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12056047","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
