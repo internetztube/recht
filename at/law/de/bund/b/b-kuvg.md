@@ -154,6 +154,20 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Leistungen nach Abs. 4 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 2 Z. 1) verursacht hat, rechtskräftig festgestellt ist.
 (6) Der Aufenthalt in Grenzorten (§ 1 Abs. 4) der benachbarten Staaten ist dem Aufenthalt im Inland gleichzuhalten.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR12095506","since":"1984-01-01","amended_by":"BGBl. Nr. 593/1983"} -->
+
+**Beginn und Ende des Ruhens von Leistungsansprüchen**
+§ 36. Das Ruhen von Leistungsansprüchen in der Kranken- und Unfallversicherung wird mit dem Tag des Eintritts des Ruhensgrundes wirksam. Die Leistungen sind von dem Tag an wieder zu gewähren, mit dem der Ruhensgrund weggefallen ist.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12095507","since":"1984-01-01","amended_by":"BGBl. Nr. 593/1983"} -->
+
+**Wirksamkeitsbeginn von Änderungen in den Rentenansprüchen**
+§ 37. (1) Eine wiederzuerkannte oder neu festgestellte Versehrtenrente (§ 94) wird mit dem Zeitpunkt der Anmeldung des Anspruches bzw. der Einleitung des amtswegigen Verfahrens wirksam.
+(2) Die Erhöhung der Witwen(Witwer)rente wegen Krankheit oder Gebrechen ist auch für die Zeit der Minderung der Erwerbsfähigkeit vor der Anmeldung des Anspruches, längstens jedoch bis zu drei Monaten vor der Anmeldung zu gewähren. Das gleiche gilt für die Erhöhung von Waisenrenten, für die Erhöhung von Renten infolge Zuerkennung von Kinderzuschüssen sowie für die Weitergewährung von Kinderzuschüssen oder Waisenrenten.
+(3) Die Herabsetzung einer Rente wird, wenn der Herabsetzungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Rentners oder seines Kindes (§ 105 Abs. 3 Z. 2) gelegen ist, mit dem Ablauf des Kalendermonates wirksam, der auf die Zustellung des Bescheides folgt, sonst mit dem Ende des Kalendermonates, in dem der Herabsetzungsgrund eingetreten ist.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12095510","since":"1967-07-01"} -->
 
@@ -607,13 +621,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161186","since":"1983-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161187","since":"1984-01-01"} -->
 
 **Artikel II**
-**Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 78/1983, zu BGBl. Nr. 200/1967)**
-(1) Die Versicherungsanstalt hat eine am 31. Dezember 1982 vorhandene gesonderte Rücklage (§ 151 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes in der vor dem 1. Jänner 1983 geltenden Fassung) mit Ablauf des 31. Dezember 1982 im Wege über die Vermögensrechnung aufzulösen.
-(2) Der Anspruch auf die Leistungen der Krankenversicherung der Personen, die am 31. Dezember 1982 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für den am 31. Dezember 1982 bestandenen Leistungsanspruch gegeben sind.
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. Nr. 593/1983, zu BGBl. Nr. 200/1967)**
+Die Bestimmungen des § 37 Abs. 2 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z 2 sind nur anzuwenden, wenn die Antragstellung nach dem 31. Dezember 1983 erfolgt ist.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161183","since":"1981-01-01"} -->
