@@ -946,7 +946,7 @@ Entscheidung über die Verlängerung des Dienstverhältnisses
 sind anstelle dieses Bundesgesetzes anzuwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12115409","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 83","id":"NOR40002019","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Ausnahmen von der Anwendung des Abschnittes VII
 § 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
@@ -954,7 +954,7 @@ Ausnahmen von der Anwendung des Abschnittes VII
 - 2. Höherer und Gehobener Dienst im Verwaltungsgerichtshof, im Rechnungshof und in der Volksanwaltschaft,
 - 3. Höherer, Gehobener und Mittlerer Dienst im Bundesministerium für auswärtige Angelegenheiten sowie Hilfsdienst und handwerklicher Dienst an österreichischen Dienststellen im Ausland,
 - 4. Seelsorger,
-- 5. Tätigkeiten im Sinne des § 2 Abs. 1 und 2 des Ärztegesetzes 1984, BGBl. Nr. 373,
+- 5. Tätigkeiten im Sinne des § 3 Abs. 1 und 2 des Ärztegesetzes 1998, BGBl. I Nr. 169,
 - 6. Redakteure und Redakteurinnen der Wiener Zeitung,
 - 7. künstlerisches und technisches Personal der Bundestheater und künstlerische Mitglieder der Hofmusikkapelle,
 - 8. Bereiter der Spanischen Reitschule und
