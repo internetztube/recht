@@ -74,11 +74,11 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (7) Der Anspruch auf die Ausgleichszahlung geht auf die Kinder, für die sie zu gewähren ist, über, wenn der Anspruchsberechtigte vor rechtzeitiger Geltendmachung des Anspruches gestorben ist. Sind mehrere anspruchsberechtigte Kinder vorhanden, ist die Ausgleichszahlung durch die Anzahl der anspruchsberechtigten Kinder zu teilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12095365","since":"1989-01-01","amended_by":"BGBl. Nr. 733/1988"} -->
+<!-- {"label":"§ 5","id":"NOR12109693","since":"1994-11-22","amended_by":"BGBl. Nr. 902/1994"} -->
 
 § 5. (1) Kein Anspruch auf Familienbeihilfe besteht für Kinder, die das 18. Lebensjahr vollendet haben und selbst Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400 in einem 3 500 S monatlich übersteigenden Betrag beziehen. Bei einem erheblich behinderten Kind (§ 8 Abs. 5 und 6) erhöht sich dieser Betrag auf die Höhe des Richtsatzes gemäß § 293 Abs. 1 lit. a, bb im Zusammenhang mit Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955. Bei der Ermittlung der Einkünfte des Kindes bleiben außer Betracht:
 - a) die durch Gesetz als einkommensteuerfrei erklärten Bezüge,
-- b) Entschädigungen aus einem gesetzlich anerkannten Lehrverhältnis,
+- b) Entschädigungen aus einem anerkannten Lehrverhältnis,
 - c) Waisenpensionen und Waisenversorgungsgenüsse,
 - d) Bezüge, die ein in Schulausbildung befindliches Kind aus einer ausschließlich während der Schulferien ausgeübten Beschäftigung bezieht.
 (2) Keinen Anspruch auf Familienbeihilfe haben Personen für Kinder, die das 18. Lebensjahr vollendet haben und im Betrieb dieser Person oder deren Ehegatten hauptberuflich tätig sind, sofern nicht ein gesetzlich anerkanntes Lehrverhältnis vorliegt, welches unmittelbar nach Beendigung der Schulausbildung des Kindes begonnen wurde. Eine hauptberufliche Tätigkeit des Kindes liegt nicht vor, wenn ein Kind, das sich in Schulausbildung befindet, ausschließlich während der Schulferien im Betrieb des Anspruchsberechtigten oder dessen Ehegatten beschäftigt ist.
