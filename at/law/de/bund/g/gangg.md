@@ -292,6 +292,19 @@ Bei Inanspruchnahme eines Karenzurlaubes (§ 105 LAG) ist der Austritt späteste
 **Verhältnis zu anderen Gesetzen.**
 § 41. Insoweit dieses Gesetz nichts anderes bestimmt, finden die Vorschriften des allgemeinen bürgerlichen Rechtes über den Dienstvertrag auf die in diesem Gesetze geregelten Dienstverhältnisse Anwendung.
 
+## § 42
+<!-- {"label":"§ 42","id":"NOR12092546","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
+
+**Wirksamkeit des Gesetzes.**
+§ 42. (1) Dieses Gesetz tritt am 1. November 1923 in Kraft. An diesem Tag erlischt die Wirksamkeit des Gesetzes vom 13. Jänner 1914, R. G. Bl. Nr. 9, über den Dienstvertrag der in land- und forstwirtschaftlichen Betrieben zu Diensten höherer Art angestellten Personen (Güterbeamtengesetz).
+(2) Die Bestimmungen dieses Gesetzes finden auf die am Tage seines Wirksamkeitsbeginnes bestehenden Dienstverhältnisse auch dann Anwendung, wenn die Kündigung nach dem 31. Dezember 1922 erklärt wurde. Dienstnehmer, deren Dienstverhältnisse am Tage des Wirksamkeitsbeginnes dieses Gesetzes bereits bestanden, können innerhalb zweier Monate nach dem genannten Tage die Ausfolgung der im § 7 vorgesehenen schriftlichen Aufzeichnung verlangen.
+(3) § 1 Abs. 1 und § 17 Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
+(4) § 13 und § 22a Abs. 1, 1a und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 335/1993 treten mit 1. Juli 1993 in Kraft.
+(5) § 7 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 459/1993 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *) in Kraft.
+(6) § 20 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit 1. August 1993 in Kraft.
+_________________________
+*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12092547","since":"1923-11-01"} -->
 
