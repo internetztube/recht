@@ -311,11 +311,10 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (4) Die Abgabenbehörden haben dem Fonds jene Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der ihnen durch dieses Bundesgesetz übertragenen Aufgaben darstellen, elektronisch zu übermitteln. Der Bundesminister für Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen den Inhalt und das Verfahren der elektronischen Übermittlung durch Verordnung festzulegen. In dieser Verordnung kann auch ein Verfahren festgelegt werden, das die Gewährung einer Zuwendung nach § 33 Abs. 1 bis 4 und die auf Grund einer Veranlagung zur Einkommensteuer anfallende Abgabenschuld zeitlich abstimmt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40018840","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 35","id":"NOR40059704","since":"2004-01-01"} -->
 
-§ 35. (1) Aus Mitteln der Allgemeinen Unfallversicherungsanstalt sind dem Fonds für Zwecke der Abgeltung von Aufwendungen nach diesem Abschnitt 100 Millionen Schilling jährlich zu überweisen. Die erste Zahlung hat zum 1. Juli 2001 zu erfolgen; die weiteren Zahlungen jeweils bis Ende Jänner der darauf folgenden Jahre.
-(2) Der Aufwand, der dem Fonds für die Abgeltung der Mehrbelastungen nach diesem Abschnitt erwächst, ist vom Bund insoweit zu ersetzen, als er den jährlichen Beitrag der Allgemeinen Unfallversicherungsanstalt nach diesem Abschnitt übersteigt, wobei bedarfsgerechte Vorschüsse zu leisten sind.
-(3) Der Fonds ist verpflichtet, die Mittel gemäß Abs. 1 von den übrigen Fondsmitteln zu trennen und in einem gesonderten Verrechnungskreis darzustellen. Die Abrechnung hat mit dem Rechnungsabschluss zu erfolgen.
+§ 35. (1) Der Aufwand, der dem Fonds für die Abgeltung der Mehrbelastungen nach diesem Abschnitt erwächst, ist vom Bund insoweit zu ersetzen, als er den von der Allgemeinen Unfallversicherungsanstalt für Zwecke der Abgeltung von Aufwendungen nach diesem Abschnitt bis zum 31. Dezember 2003 geleisteten Beitrag übersteigt, wobei bedarfsgerechte Vorschüsse zu leisten sind.
+(2) Der Fonds ist verpflichtet, die Mittel für die Abgeltung der Mehrbelastungen nach diesem Abschnitt von den übrigen Fondsmitteln zu trennen und in einem gesonderten Verrechnungskreis darzustellen. Die Abrechnung hat mit dem Rechnungsabschluss zu erfolgen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40035673","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
