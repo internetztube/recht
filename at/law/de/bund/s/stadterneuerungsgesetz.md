@@ -319,6 +319,23 @@ Enteignungsverfahren
 (11) Soweit dies der Finanzierungsplan zur Erfüllung der Aufgaben der Erneuerungsgemeinschaft vorsieht, sind von den Mitgliedern nach ihrem Anteil Beiträge zu leisten. Das gleiche gilt auch für nicht im Finanzierungsplan enthaltene Kosten, sofern nicht die Generalversammlung mit Stimmenmehrheit eine andere Bedeckung beschließt. Die Pflicht zur Leistung von Beiträgen muß in dem zwischen den Eigentümern abgeschlossenen Vertrag (Statut) auf einen bestimmten Betrag beschränkt werden; ohne diese Beschränkung ist eine die Beitragspflicht festsetzende Bestimmung des Vertrages (Statutes) wirkungslos. Eine Abänderung des Vertrages (Statutes), durch die der Betrag, auf den die Beitragsleistung beschränkt ist, erhöht werden soll, bedarf zu ihrer Wirksamkeit eines einhelligen Beschlusses aller Mitglieder. Nach Bildung der Erneuerungsgemeinschaft eintretende Mitglieder haben einen ihrem Anteil entsprechenden Beitrag zu den bisher von den Mitgliedern geleisteten Beiträgen zu zahlen. Mitglieder, die nach § 12 Abs. 5, erster Satz oder Abs. 11 aus der Erneuerungsgemeinschaft ausscheiden, sind, vorbehaltlich anderer Vereinbarungen, von dieser Beitragspflicht befreit.
 (12) Im übrigen finden auf die Erneuerungsgemeinschaft (§ 12) die für Genossenschaften mit Geschäftsanteilshaftung geltenden Bestimmungen des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften, RGBl. Nr. 70/1873, in der jeweils geltenden Fassung, sinngemäß Anwendung.
 
+## Art. 1 § 37
+<!-- {"label":"Art. 1 § 37","id":"NOR12148345","since":"1985-01-01","amended_by":"BGBl. Nr. 483/1984"} -->
+
+**ABSCHNITT V**
+**WIRKUNGSBEREICH UND ABGABENRECHTLICHE VORSCHRIFTEN**
+**Eigener Wirkungsbereich der Gemeinden**
+§ 37. Die Gemeinde hat ihre in diesem Bundesgesetz geregelten Aufgaben im eigenen Wirkungebereich zu besorgen.
+
+## Art. 1 § 39
+<!-- {"label":"Art. 1 § 39","id":"NOR12148347","since":"1985-01-01","amended_by":"BGBl. Nr. 483/1984"} -->
+
+§ 39. (Verfassungsbestimmung) (1) Mit dem Inkrafttreten dieses Bundesgesetzes wird das Bundes-Verfassungsgesetz in der Fassung von 1929 wie folgt geändert:
+- 1. Im Art. 10 Abs. 1 Z 6 wird der Ausdruck „Enteignung zu Zwecken der Assanierung sonstige“ gestrichen.
+- 2. Im Art. 11 Abs. 1 wird in der Z 4 der Punkt nach dem Worte „Straßenpolizei“ durch einen Strichpunkt ersetzt und folgende Z 5 angefügt:
+- „5. Assanierung.“
+(2) Gleichzeitig verliert die Verfassungsbestimmung des § 9 Abs. 1 des Bundesgesetzes vom 14. Juni 1929, BGBl. Nr. 202/1929, betreffend die Enteignung zu Wohn- und Assanierungszwecken ihre Wirksamkeit.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12148248","since":"1974-05-29"} -->
 
