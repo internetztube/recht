@@ -43,6 +43,17 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 - 1. die Österreichischen Bundesbahnen und die in Art. I des Bundesbahnstrukturgesetzes 2003 angeführten Gesellschaften, deren Rechtsnachfolger und Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen sind, sowie
 - 2. Unternehmen, auf die die Dienstverhältnisse der am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigten Bediensteten infolge eines (auch mehrmaligen) Betriebsüberganges übergegangen sind.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40058607","since":"2004-12-10","amended_by":"BGBl. I Nr. 134/2004"} -->
+
+**Übermittlung personenbezogener Daten über Einkünfte**
+§ 1a. (1) Die Behörden des Bundes und der Länder, die Träger der Kranken-, Unfall- und Pensionsversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, den dieses Bundesgesetz vollziehenden Einrichtungen auf Verlangen diejenigen personenbezogenen Daten über Einkünfte zu übermitteln, von deren Höhe die Höhe wiederkehrender Leistungen nach diesem Bundesgesetz abhängig ist.
+(2) Nach Abs. 1 zu übermitteln sind Daten über
+- 1. die Höhe des Einkommens nach § 14 Abs. 4 und von Einkünften nach § 16 Abs. 11 und
+- 2. die Höhe des Erwerbseinkommens nach § 55 Abs. 2 Z 4.
+(3) Die Übermittlung von Daten nach Abs. 1 hat nach Möglichkeit automationsunterstützt zu erfolgen.
+(4) Sobald sie nicht mehr benötigt werden, sind nach Abs. 1 übermittelte Daten zu löschen oder zu vernichten.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40048628","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
@@ -993,7 +1004,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40048635","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 62","id":"NOR40058619","since":"2004-12-10","amended_by":"BGBl. I Nr. 134/2004"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1013,6 +1024,7 @@ der Vollpension nicht überschreiten.
 (9) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
 - 1. § 53d Abs. 5 mit 1. Dezember 2003,
 - 2. § 2 Abs. 1, § 14 Abs. 3 bis 6 und 8, § 16 Abs. 3 und 4, § 53d Abs. 4a, § 64 Abs. 2 und § 65 samt Überschrift sowie die Aufhebung des § 38 Abs. 1 lit. c mit 1. Jänner 2004.
+(10) Die §§ 14 bis 14d samt Überschriften und § 66 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2004 treten mit 1. Juli 2004 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
