@@ -806,8 +806,3 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 - 13. Art. II Z 19, 20 und 46 sowie die durch diese Verschiebung der sachlichen Zuständigkeit bedingten Änderungen auf Eheverfahren, die nach dem 31. Dezember 1986 gerichtsanhängig werden; über Eheverfahren einschließlich der damit verbundenen vermögensrechtlichen Streitigkeiten aus dem Eheverhältnis, die vor diesem Zeitpunkt gerichtsanhängig werden, entscheidet ohne Rücksicht auf deren Wert der Einzelrichter des Gerichtshofs nach den hiefür geltenden Vorschriften.
 (2) Art. II Z 51 bis 53 und 54 lit. b sowie Art. IV Z 32 bis 35 sind nach dem 30. April 1983 auch auf Verfahren anzuwenden, die vorher anhängig geworden sind. Verfügungen, mit denen vor dem 1. Mai 1983 Sachen zu Ferialsachen erklärt worden sind, verlieren mit dem 1. Mai 1983 ihre Wirksamkeit.
 (Anm.: Abs. 3 bis Abs. 6 ÜR zu den sonstigen Novellen zu BGBl. Nr. 135/1983.)
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12020920","since":"1987-01-01"} -->
-
-(Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 70/1985.)
