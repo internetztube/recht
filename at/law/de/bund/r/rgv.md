@@ -12,6 +12,24 @@ language_status: "official"
 
 # Reisegebührenvorschrift 1955
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12098809","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+**I. HAUPTSTÜCK**
+**Gemeinsame Bestimmungen**
+**ABSCHNITT I**
+**Allgemeine Bestimmungen**
+§1. (1) Die Bundesbeamten (§1 Abs.1 des BDG) - im folgenden kurz Beamte genannt - haben nach Maßgabe dieser Verordnung Anspruch auf den Ersatz des Mehraufwandes, der ihnen
+- a) durch eine Dienstreise,
+- b) durch eine Dienstverrichtung im Dienstort,
+- c) durch eine Dienstzuteilung,
+- d) durch eine Versetzung
+erwächst.
+(2) Kein Anspruch auf Ersatz des Mehraufwandes besteht, soweit
+- a) als der Beamte durch Nichtbenützung eines zur Verfügung stehenden Massenbeförderungsmittels, durch eine dienstlich unbegründete Verlängerung der Dauer der Dienstreise, durch Unterlassung der zweckmäßigen Verbindung mehrerer Dienstverrichtungen oder auf eine sonstige Weise dem Bund einen ungerechtfertigten Aufwand verursachen würde,
+- b) als der Zweck der Dienstverrichtung infolge einer durch Disziplinarerkenntnis festgestellten Verletzung der Amtspflichten nicht erreicht worden ist.
+(3) Der Beamte hat auch dann Anspruch auf Ersatz des Mehraufwandes, wenn dieser nicht vom Bund getragen wird. In diesen Fällen dürfen von dem Beamten nur die nach dieser Verordnung entfallenden Gebühren verrechnet werden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12093273","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
 
