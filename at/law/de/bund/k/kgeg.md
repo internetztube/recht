@@ -28,6 +28,12 @@ haben Anspruch auf eine Leistung nach Maßgabe der Bestimmungen dieses Bundesges
 **Ausschlussbestimmung**
 § 2. Von der in diesem Bundesgesetz vorgesehenen Geldleistung sind Personen ausgeschlossen, deren Verhalten in Wort oder Tat mit den Gedanken und Zielen eines freien, demokratischen Österreich unvereinbar war.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40013644","since":"2001-01-01"} -->
+
+**Anspruchsvoraussetzungen**
+§ 3. Die im § 1 genannten Personen haben Anspruch auf eine Leistung nach diesem Bundesgesetz, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40013645","since":"2001-01-01"} -->
 
