@@ -379,7 +379,7 @@ Kurze mündliche Anfragen
 (13) Sofern Anfragen nicht innerhalb von acht Wochen nach ihrem Einlangen beim Präsidenten des Landtages aufgerufen wurden, weil während dieser Zeit keine Landtagssitzung stattfindet, kann der Fragesteller binnen weiterer acht Tage erklären, daß er eine schriftliche Beantwortung wünscht. Die schriftliche Beantwortung hat binnen zwei Wochen nach dieser Erklärung des Fragestellers zu erfolgen. Ist die Erteilung der gewünschten Auskunft nicht möglich, so ist dies in der schriftlichen Beantwortung zu begründen. Der Präsident des Landtages gibt das Einlangen der schriftlichen Beantwortung in der nächstfolgenden Sitzung des Landtages bekannt.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"LBG40011992","since":"1993-06-21","amended_by":"LGBl. Nr. 50/1993"} -->
+<!-- {"label":"§ 31a","id":"LBG12006036","since":"1996-05-04","amended_by":"LGBl. Nr. 44/1996"} -->
 
 **§ 31a**
 **Aussprache über Themen von allgemeinem aktuellem Interesse**
@@ -443,7 +443,7 @@ Volksbegehren, selbständige Anträge von Landtagsabgeordneten, selbständige An
 Wahrheitsgetreue Berichte über die Verhandlung in den öffentlichen Sitzungen des Landtages und seiner Ausschüsse bleiben von jeder rechtlichen Verantwortung frei.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40010659","since":"1993-06-22","amended_by":"LGBl. Nr. 50/1993"} -->
+<!-- {"label":"§ 38","id":"LBG12006037","since":"1996-05-04","amended_by":"LGBl. Nr. 44/1996"} -->
 
 VI. Bildung der Ausschüsse und Verfahren
 Bildung der Ausschüsse
@@ -471,7 +471,7 @@ Bildung der Ausschüsse
 (4) In der Landtagsdirektion ist ein Terminplan mit Angabe der Tagesordnung über die Sitzungen der Ausschüsse und Unterausschüsse aufzulegen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40010661","since":"1993-06-22","amended_by":"LGBl. Nr. 50/1993"} -->
+<!-- {"label":"§ 41","id":"LBG12006038","since":"1996-05-04","amended_by":"LGBl. Nr. 44/1996"} -->
 
 **Zutritt zu den Ausschußsitzungen**
 § 41. (1) Die Ausschußsitzungen sind nicht öffentlich. Die Mitglieder des Landtagspräsidiums, der Landesregierung, der Landesamtsdirektor und der Landtagsdirektor können mit beratender Stimme teilnehmen. Dem Ausschuß nicht angehörige Landtagsabgeordnete können den Sitzungen als Zuhörer beiwohnen, ohne sich aber an der Beratung und Abstimmung beteiligen zu dürfen.
@@ -573,6 +573,12 @@ Sollte der Bericht des Ausschusses von einer Vorfrage abhängen, so kann der Aus
 (2) Der Hauptausschuß ist auch außerhalb der Tagungen des Landtages (§ 54) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
 (3) Die Mitglieder und Ersatzmitglieder des Hauptausschusses bleiben auch nach Ablauf der Gesetzgebungsperiode oder nach Auflösung des Landtages im Amt und behalten ihre Mandate solange, bis der Landtag andere Mitglieder und Ersatzmitglieder gewählt hat.
 
+## § 50b
+<!-- {"label":"§ 50b","id":"LBG12007430","since":"1996-05-04"} -->
+
+Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit
+§ 50b. Der Landtag hat einen Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit zu bilden, dem insbesondere die Besorgung von Aufgaben obliegt, die der Landtag gemäß Artikel 84a L-VG in Angelegenheiten der europäischen Integration wahrzunehmen hat. Dieser besteht aus dem Obmann, dem Obmann-Stellvertreter und der vom Landtag zu bestimmenden Zahl von weiteren Mitgliedern. Sie werden aus seiner Mitte nach dem Grundsatz der Verhältniswahl gewählt, wobei jedoch unter Bedachtnahme auf diesen Grundsatz dem Ausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß. § 38 ist dabei sinngemäß anzuwenden. Für jedes Mitglied ist ein Ersatzmitglied zu wählen. Der Ausschuß wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
+
 ## § 51
 <!-- {"label":"§ 51","id":"LBG12002455","since":"1982-10-04"} -->
 
@@ -597,7 +603,7 @@ Landesausschüsse
 (9) Die Bestimmungen über die Bildung der Ausschüsse und die Geschäftsbehandlung in den Ausschüssen (§§ 38 bis 49) sind im übrigen sinngemäß anzuwenden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40011987","since":"1993-06-22","amended_by":"LGBl. Nr. 50/1993"} -->
+<!-- {"label":"§ 53","id":"LBG40011993","since":"1996-05-04","amended_by":"LGBl. Nr. 44/1996"} -->
 
 **Untersuchungsausschüsse**
 § 53. (1) Der Landtag kann durch Beschluß Untersuchungsausschüsse einsetzen. Der Antrag ist beim Präsidenten des Landtages einzubringen und hat den Gegenstand der Untersuchung sowie die Zusammensetzung des Untersuchungsausschusses zu enthalten. Jedem Untersuchungsausschuß muß jedoch mindestens ein Mitglied jeder in der Präsidialkonferenz vertretenen Partei angehören.
@@ -855,7 +861,7 @@ Sitzungsberichte
 (5) Die Stenographischen Protokolle und ihre Beilagen sind den Landtagsabgeordneten zuzumitteln.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40011989","since":"1993-06-22","amended_by":"LGBl. Nr. 50/1993"} -->
+<!-- {"label":"§ 78","id":"LBG12006040","since":"1996-05-04","amended_by":"LGBl. Nr. 44/1996"} -->
 
 **IX. Gebarungskontrolle des Landes**
 **Landeskontrollausschuß**
