@@ -15,12 +15,12 @@ language_status: "official"
 ## § 1
 <!-- {"label":"§ 1","id":"NOR12038605","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
-I. Hauptstück.
-Organisatorische Bestimmungen.
-Erster Abschnitt.
-Errichtung der Gesellschaft.
-§ 1.
-(1) Gesellschaften mit beschränkter Haftung können nach Maßgabe der Bestimmungen dieses Gesetzes zu jedem gesetzlich zulässigen Zwecke errichtet werden.
+**I. Hauptstück.**
+**Organisatorische Bestimmungen.**
+**Erster Abschnitt.**
+**Errichtung der Gesellschaft.**
+**§ 1.**
+(1) Gesellschaften mit beschränkter Haftung können nach Maßgabe der Bestimmungen dieses Gesetzes zu jedem gesetzlich zulässigen Zweck durch eine oder mehrere Personen errichtet werden.
 (2) Von dem Betriebe von Versicherungsgeschäften sowie von der Tätigkeit als politische Vereine sind solche Gesellschaften jedoch ausgeschlossen.
 
 ## § 2
@@ -33,10 +33,11 @@ Errichtung der Gesellschaft.
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12038606","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
-§ 3.
-Die Eintragung einer Gesellschaft mit beschränkter Haftung in das Firmenbuch hat zur Voraussetzung:
+**§ 3.**
+(1) Die Eintragung einer Gesellschaft mit beschränkter Haftung in das Firmenbuch hat zur Voraussetzung:
 - 1. den Abschluß des Gesellschaftsvertrages;
 - 2. die Bestellung der Geschäftsführer (des Vorstandes).
+(2) Wird die Gesellschaft nur durch eine Person errichtet, so wird der Gesellschaftsvertrag durch die Erklärung über die Errichtung der Gesellschaft ersetzt. Auf diese Erklärung sind die Vorschriften über den Gesellschaftsvertrag sinngemäß anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12022989","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -174,6 +175,8 @@ Sparkasse, Landesbank, Landesanstalt u. dgl. m.
 (2) Zu Willenserklärungen, insbesondere zur Zeichnung der Geschäftsführer für die Gesellschaft bedarf es der Mitwirkung sämtlicher Geschäftsführer, wenn im Gesellschaftsvertrage nicht etwas anderes bestimmt ist. Die Zeichnung geschieht in der Weise, daß die Zeichnenden zu der Firma der Gesellschaft ihre Unterschrift hinzufügen.
 (3) Der Gesellschaftsvertrag kann, wenn mehrere Geschäftsführer vorhanden sind, zur Vertretung der Gesellschaft auch einen Geschäftsführer in Gemeinschaft mit einem Prokuristen, der zur Mitzeichnung der Firma berechtigt ist (Artikel 41, Absatz 3, H. G. B.), berufen.
 (4) Die Abgabe einer Erklärung und die Behändigung von Vorladungen und anderen Zustellungen an die Gesellschaft geschieht mit rechtlicher Wirkung an jede Person, die zu zeichnen oder mitzuzeichnen befugt ist.
+(5) Über Rechtsgeschäfte, die der einzige Gesellschafter sowohl im eigenen Namen als auch im Namen der Gesellschaft abschließt, ist unverzüglich eine Urkunde zu errichten. Dabei ist vorzusorgen, daß nachträgliche Änderungen des Inhaltes und Zweifel über den Zeitpunkt des Abschlusses ausgeschlossen sind; die Bestellung eines Kurators ist nicht erforderlich.
+(6) Eine Urkunde muß nicht errichtet werden, wenn das Geschäft zum gewöhnlichen Geschäftsbetrieb gehört und zu geschäftsüblichen Bedingungen abgeschlossen wird.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12023006","since":"1906-06-15"} -->
@@ -200,7 +203,7 @@ Die Gesellschaft wird durch die von den Geschäftsführern in ihrem Namen geschl
 
 § 22. (1) Die Geschäftsführer haben Sorge zu tragen, daß die erforderlichen Bücher der Gesellschaft geführt werden.
 (2) Jedem Gesellschafter sind ohne Verzug nach Aufstellung des Jahresabschlusses samt Lagebericht und des Konzernabschlusses samt Konzernlagebericht Abschriften zuzusenden. Er kann innerhalb von vierzehn Tagen vor der zur Prüfung des Jahresabschlusses berufenen Versammlung der Gesellschafter oder vor Ablauf der für die schriftliche Abstimmung festgesetzten Frist in die Bücher und Schriften der Gesellschaft Einsicht nehmen. Eine Bestimmung, daß den Gesellschaftern das Einsichtsrecht nicht zustehe, oder daß es innerhalb einer kürzeren Frist auszuüben oder sonstigen Beschränkungen unterworfen sei, darf in den Gesellschaftsvertrag nur aufgenommen werden, wenn ein Aufsichtsrat zu bestellen ist.
-(3) Ist das Einsichtsrecht der Gesellschafter gemäß Abs. 3 ausgeschlossen, die hiefür bestehende gesetzliche Frist verkürzt oder sonstigen Beschränkungen unterworfen worden, so sind der Lagebericht, der Vorschlag der Geschäftsführer für die Gewinnverteilung, der Prüfungsbericht und der Konzernprüfungsbericht jedem Gesellschafter unverzüglich zuzusenden.
+(3) Ist das Einsichtsrecht der Gesellschafter gemäß Abs. 2 ausgeschlossen, die hiefür bestehende gesetzliche Frist verkürzt oder sonstigen Beschränkungen unterworfen worden, so sind der Lagebericht, der Vorschlag der Geschäftsführer für die Gewinnverteilung, der Prüfungsbericht und der Konzernprüfungsbericht jedem Gesellschafter unverzüglich zuzusenden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12023010","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -405,7 +408,7 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12038609","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
-§ 35.
+**§ 35.**
 (1) Der Beschlußfassung der Gesellschafter unterliegen nebst den in diesem Gesetze an anderen Stellen bezeichneten Gegenständen:
 - 1. die Prüfung und Feststellung des Jahresabschlusses, die Verteilung des Bilanzgewinns, falls letzterer im Gesellschaftsvertrag einer besonderen Beschlußfassung von Jahr zu Jahr vorbehalten ist, und die Entlastung der Geschäftsführer sowie des etwa bestehenden Aufsichtsrats; diese Beschlüsse sind in den ersten acht Monaten jedes Geschäftsjahrs für das abgelaufene Geschäftsjahr zu fassen;
 - 2. die Einforderung von Einzahlungen auf die Stammeinlagen;
@@ -414,7 +417,7 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 - 5. die Maßregeln zur Prüfung und Überwachung der Geschäftsführung;
 - 6. die Geltendmachung der Ersatzansprüche, die der Gesellschaft aus der Errichtung oder Geschäftsführung gegen die Geschäftsführer, deren Stellvertreter oder den Aufsichtsrat zustehen, sowie die Bestellung eines Vertreters zur Prozeßführung, wenn die Gesellschaft weder durch die Geschäftsführer noch durch den Aufsichtsrat vertreten werden kann;
 - 7. der Abschluß von Verträgen, durch welche die Gesellschaft vorhandene oder herzustellende, dauernd zu ihrem Geschäftsbetriebe bestimmte Anlagen oder unbewegliche Gegenstände für eine den Betrag des fünften Teiles des Stammkapitals übersteigende Vergütung erwerben soll, sowie die Abänderung solcher Verträge zu Lasten der Gesellschaft, sofern es sich nicht um den Erwerb von Liegenschaften im Wege der Zwangsversteigerung handelt. Dieser Beschluß kann nur mit einer Mehrheit von drei Vierteilen der abgegebenen Stimmen gefaßt werden.
-(2) Die Gegenstände, die der Beschlußfassung durch die Gesellschafter unterliegen sollen, können im Gesellschaftsvertrag vermehrt oder verringert werden. Jedoch muß über die in Abs. 1 Z 1, 3 und 6 bezeichneten Gegenstände immer, über den in Abs. 1 Z 7 bezeichneten Gegenstand jedenfalls in den ersten zwei Jahren nach der Eintragung der Gesellschaft ein Beschluß der Gesellschafter eingeholt werden. Die Fristverlängerungen gemäß § 22 Abs. 2 und gemäß Abs. 1 Z 1 können im Gesellschaftsvertrag der Beschlußfassung durch den Aufsichtsrat übertragen werden.
+(2) Die Gegenstände, die der Beschlußfassung durch die Gesellschafter unterliegen sollen, können im Gesellschaftsvertrag vermehrt oder verringert werden. Jedoch muß über die in Abs. 1 Z 1, 3 und 6 bezeichneten Gegenstände immer, über den in Abs. 1 Z 7 bezeichneten Gegenstand jedenfalls in den ersten zwei Jahren nach der Eintragung der Gesellschaft ein Beschluß der Gesellschafter eingeholt werden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12023035","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -455,20 +458,19 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12038610","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
-§ 40.
-(1) Die Beschlüsse der Generalversammlung und die auf schriftlichem Wege gefaßten Beschlüsse der Gesellschafter sind ohne Verzug in ein besonderes Protokollbuch einzutragen, in das jeder Gesellschafter während der Geschäftsstunden Einsicht nehmen kann.
-(2) Jedem Gesellschafter ist ohne Verzug nach Abhaltung der Generalversammlung oder nach einer auf schriftlichem Wege erfolgten Abstimmung der Inhalt der gefaßten Beschlüsse unter Angabe des Tages der Eintragung derselben in das Protokollbuch in einer von den Geschäftsführern unterzeichneten Abschrift (Abdruck) mittels rekommandierten Schreibens zuzusenden.
+§ 40. (1) Die Beschlüsse der Generalversammlung sind unverzüglich nach der Beschlußfassung in eine Niederschrift aufzunehmen. Diese Niederschriften sowie die auf schriftlichem Weg gefaßten Beschlüsse der Gesellschafter sind geordnet aufzubewahren. Jeder Gesellschafter kann darin während der Geschäftsstunden Einsicht nehmen.
+(2) Jedem Gesellschafter ist ohne Verzug nach Abhaltung der Generalversammlung oder nach einer auf schriftlichem Wege erfolgten Abstimmung eine Kopie der gefaßten Beschlüsse unter Angabe des Tages der Aufnahme derselben in die Niederschrift mittels eingeschriebenen Briefes zuzusenden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12038611","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
-§ 41.
+**§ 41.**
 (1) Die Nichtigerklärung eines Beschlusses der Gesellschafter kann mittels Klage verlangt werden:
 - 1. wenn der Beschluß nach diesem Gesetze oder dem Gesellschaftsvertrage als nicht zu stande gekommen anzusehen ist;
 - 2. wenn der Beschluß durch seinen Inhalt zwingende Vorschriften des Gesetzes verletzt oder, ohne daß bei der Beschlußfassung die Vorschriften über die Abänderung des Gesellschaftsvertrages eingehalten worden wären, mit letzterem in Widerspruch steht.
 (2) Klageberechtigt ist jeder Gesellschafter, der in der Versammlung der Gesellschafter erschienen ist und gegen den Beschluß Widerspruch zu Protokoll gegeben hat, sowie jeder nicht erschienene Gesellschafter, der zu der Versammlung unberechtigterweise nicht zugelassen oder durch Mängel in der Berufung der Versammlung am Erscheinen gehindert worden ist. Wurde ein Beschluß durch Abstimmung im schriftlichen Wege gefaßt, so ist jeder Gesellschafter klageberechtigt, der seine Stimme gegen den Beschluß abgegeben hat oder bei dieser Abstimmung übergangen worden ist.
 (3) Außerdem sind die Geschäftsführer, der Aufsichtsrat und, wenn der Beschluß eine Maßregel zum Gegenstande hat, durch deren Ausführung die Geschäftsführer oder die Mitglieder des Aufsichtsrates ersatzpflichtig oder strafbar würden, auch jeder einzelne Geschäftsführer und jedes Mitglied des Aufsichtsrates klageberechtigt.
-(4) Die Klage muß binnen einem Monate vom Tage der Eintragung des Beschlusses im Protokollbuche erhoben werden.
+(4) Die Klage muß binnen einem Monat vom Tag der Absendung der Kopie gemäß § 40 Abs. 2 erhoben werden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12023041","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -918,8 +920,50 @@ Liquidation.
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12038612","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
-§ 96.
-Die Liquidation unterbleibt, wenn das Vermögen einer Gesellschaft mit beschränkter Haftung als Ganzes einschließlich der Schulden an eine Aktiengesellschaft gegen Gewährung von Aktien der letzteren oder an eine andere Gesellschaft mit beschränkter Haftung gegen Gewährung von Geschäftsanteilen dieser übertragen wird (Fusion) und beide Teile auf die Durchführung der Liquidation verzichten. Ein solcher Beschluß bedarf der Einstimmigkeit, wenn im Gesellschaftsvertrage nichts anderes bestimmt ist. Im übrigen haben die Vorschriften des Artikels 247 des Handelsgesetzbuches sinngemäß Anwendung zu finden.
+**Dritter Abschnitt**
+**Verschmelzung**
+**Begriff der Verschmelzung**
+§ 96. (1) Gesellschaften mit beschränkter Haftung können unter Ausschluß der Abwicklung verschmolzen werden. Die Verschmelzung kann erfolgen
+- 1. durch Übertragung des Vermögens einer Gesellschaft oder mehrerer Gesellschaften (übertragende Gesellschaften) im Wege der Gesamtrechtsnachfolge auf eine andere bestehende Gesellschaft (übernehmende Gesellschaft) gegen Gewährung von Geschäftsanteilen dieser Gesellschaft (Verschmelzung durch Aufnahme) oder
+- 2. durch Übertragung der Vermögen zweier oder mehrerer Gesellschaften (übertragende Gesellschaften) jeweils im Wege der Gesamtrechtsnachfolge auf eine von ihnen dadurch gegründete neue Gesellschaft gegen Gewährung von Geschäftsanteilen dieser Gesellschaft (Verschmelzung durch Neugründung).
+(2) Soweit im folgenden nichts Abweichendes bestimmt wird, sind die §§ 220 bis 233 AktG sinngemäß anzuwenden.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12038613","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+
+**Vorbereitung der Verschmelzung**
+§ 97. (1) Unbeschadet von § 100 sind die gemäß § 221a Abs. 2 AktG erforderlichen Unterlagen den Gesellschaftern zu übersenden. Zwischen dem Tag der Aufgabe der Sendung zur Post und der Beschlußfassung muß mindestens ein Zeitraum von 14 Tagen liegen. Die Einreichung der Unterlagen bei dem Gericht und die Veröffentlichung eines Hinweises darauf sowie die Auflegung zur Einsicht sind nicht erforderlich.
+(2) Die Geschäftsführer haben jedem Gesellschafter auf Verlangen ab dem Zeitpunkt der Einberufung jederzeit Auskunft auch über alle für die Verschmelzung wesentlichen Angelegenheiten der anderen Gesellschaft zu geben. In der Einberufung ist auf dieses Recht ausdrücklich hinzuweisen.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12038614","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+
+**Beschluß der Gesellschafter**
+§ 98. Der Beschluß der Gesellschafter über die Verschmelzung bedarf einer Mehrheit von drei Vierteln der abgegebenen Stimmen. Er kann im Gesellschaftsvertrag an weitere Erfordernisse geknüpft sein. Der Beschluß bedarf der notariellen Beurkundung.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12038615","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+
+**Besondere Zustimmungserfordernisse**
+§ 99. (1) Werden bei der übertragenden Gesellschaft durch die Verschmelzung die einzelnen Gesellschaftern durch den Gesellschaftsvertrag eingeräumten Rechte, insbesondere Rechte in der Geschäftsführung der Gesellschaft oder bei der Bestellung der Geschäftsführer oder des Aufsichtsrats beeinträchtigt, so bedarf der Verschmelzungsbeschluß der übertragenden Gesellschaft der Zustimmung dieses Gesellschafters, es sei denn, daß die übernehmende oder neu gegründete Gesellschaft gleichwertige Rechte gewährt.
+(2) Sieht der Gesellschaftsvertrag einer beteiligten Gesellschaft ein Zustimmungsrecht bei der Übertragung von Geschäftsanteilen vor, so bedarf der Verschmelzungsbeschluß der Zustimmung dieses Gesellschafters; § 77 erster und zweiter Satz ist sinngemäß anwendbar.
+(3) Sieht der Gesellschaftsvertrag einer beteiligten Gesellschaft für einzelne Beschlußgegenstände, die nach dem Gesetz nur einer Mehrheit von drei Viertel der abgegebenen Stimmen oder einer geringeren Mehrheit bedürfen, eine darüber hinausgehende Beschlußmehrheit vor, so bedarf auch der Verschmelzungsbeschluß dieser Gesellschaft derselben Mehrheit, es sei denn, daß im Gesellschaftsvertrag der übernehmenden oder der neu gegründeten Gesellschaft durch entsprechende Anhebung der Mehrheitserfordernisse für dieselben Beschlußgegenstände die Rechte der Minderheit gewahrt werden.
+(4) Sind die Geschäftsanteile der übertragenden Gesellschaft frei übertragbar und macht der Gesellschaftsvertrag der übernehmenden oder neu gegründeten Gesellschaft die Übertragung von bestimmten Voraussetzungen, insbesondere von der Zustimmung der Gesellschaft, abhängig, so bedarf der Verschmelzungsbeschluß der Zustimmung aller Gesellschafter der übertragenden Gesellschaft.
+(5) Sind bei einer beteiligten Gesellschaft die Einzahlungen auf die bar zu leistenden Stammeinlagen noch nicht vollständig geleistet, so bedarf der Verschmelzungsbeschluß der Zustimmung aller Gesellschafter der übrigen Gesellschaften.
+(6) Ist nach den vorhergehenden Vorschriften die Zustimmung eines Gesellschafters erforderlich, so kann diese auch außerhalb der Generalversammlung erteilt werden. In diesem Fall muß sie gerichtlich oder notariell beglaubigt unterfertigt sein und der übernehmenden Gesellschaft spätestens innerhalb einer Frist von drei Monaten nach der Beschlußfassung zugehen; der Verschmelzungsvertrag ist in die Zustimmungserklärung aufzunehmen oder dieser als Anlage beizufügen.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12038616","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+
+**Bericht der Geschäftsführer, Prüfung der Verschmelzung**
+§ 100. (1) Der Bericht der Geschäftsführer gemäß § 220a AktG ist nicht erforderlich, wenn alle Gesellschafter schriftlich oder in der Niederschrift zur Generalversammlung darauf verzichten. Dies gilt auch für die Prüfung durch den jeweiligen Aufsichtsrat der beteiligten Gesellschaften, es sei denn, daß der Aufsichtsrat auf Grund gesetzlicher Vorschrift zu bestellen ist.
+(2) Der Verschmelzungsvertrag oder sein Entwurf ist auf Verlangen eines ihrer Gesellschafter gemäß § 220b AktG zu prüfen. Ist kein Aufsichtsrat bestellt, so bestellt das Gericht den Prüfer auf Antrag der Geschäftsführer. Die Kosten trägt die Gesellschaft. Wurde dem Verlangen eines Gesellschafters auf Prüfung der Verschmelzung nicht entsprochen, so hat er dies anläßlich der Beschlußfassung zur Niederschrift zu erklären. Dies gilt auch als Widerspruch gegen den Verschmelzungsbeschluß.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12038617","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+
+**Erhöhung des Stammkapitals**
+§ 101. Erhöht die übernehmende Gesellschaft zur Durchführung der Verschmelzung das Stammkapital, so entfällt die Übernahmserklärung; § 52 Abs. 2 bis 5 und § 53 Abs. 2 Z 1 sind nicht anwendbar.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12023100","since":"1981-01-01","amended_by":"BGBl. Nr. 320/1980"} -->
@@ -938,39 +982,15 @@ Die Liquidation unterbleibt, wenn das Vermögen einer Gesellschaft mit beschrän
 
 VI. Hauptstück.
 Ausländische Gesellschaften.
-§ 107.
-(1) Gesellschaften der in diesem Gesetze bezeichneten Art, die ihren Sitz außerhalb des Geltungsgebietes dieses Gesetzes haben, können im Inlande durch eine Niederlassung Geschäfte betreiben, wenn sie vor Beginn dieses Geschäftsbetriebes bei dem durch den Sitz der Niederlassung bestimmten Handelsgerichte die Eintragung einer inländischen Niederlassung in das Firmenbuch erwirken.
-(2) Zur Eintragung ist eine Anmeldung erforderlich, der eine beglaubigte Abschrift des Gesellschaftsvertrages und die Zeichnung der zur Zeichnung der Firma der inländischen Niederlassung berechtigten Personen in beglaubigter Form beizuschließen sind. In diese Anmeldung sind ferner die Tätigkeit der Zweigniederlassung, das Register der Gesellschaft und die Nummer der Eintragung in dieses Register aufzunehmen.
-
-## § 108
-<!-- {"label":"§ 108","id":"NOR12023106","since":"1981-01-01"} -->
-
-§ 108. Die Eintragung ist zu versagen, wenn die Gesellschaft nicht nachweist:
-- 1. daß sie in dem Staat, in dem sich ihr Sitz befindet, nach dessen Gesetzen rechtlich besteht und sich dort in wirklicher und regelmäßiger Geschäftstätigkeit befindet;
-- 2. daß sie für ihren gesamten Geschäftsbetrieb im Inland eine zur gültigen Zeichnung der Firma ihrer inländischen Niederlassung berechtigte Vertretung bestellt hat, deren Mitglieder im Inland ihren gewöhnlichen Aufenthalt haben;
-- 3. daß in dem Staat, dem die Gesellschaft angehört, die inländischen Gesellschaften gleicher Art zur Errichtung von Niederlassungen auf Grundlage der Gegenseitigkeit gleich den dort einheimischen Gesellschaften zugelassen sind.
-
-## § 109
-<!-- {"label":"§ 109","id":"NOR12023107","since":"1991-01-01"} -->
-
-§ 109.
-(1) Soweit nicht Staatsverträge oder durch das Bundesgesetzblatt kundgemachte Regierungserklärungen bestehen, vermöge deren die ausländische Gesellschaft sich nach ihrer gesetzlichen Grundlage als eine Gesellschaft der in diesem Gesetz bezeichneten Art darstellt und die Gegenseitigkeit verbürgt ist, muß der Nachweis hiefür durch eine vom Bundesminister für Justiz im Zusammenwirken mit den beteiligten Bundesministern ausgestellte Erklärung erbracht werden.
-(2) Kann der Bestand der Gegenseitigkeit nicht nachgewiesen werden, so bedarf es zur Eintragung einer besonderen Zulassungsbewilligung des Ministeriums des Inneren.
-
-## § 110
-<!-- {"label":"§ 110","id":"NOR12023108","since":"1991-01-01"} -->
-
-§ 110.
-(1) Auf die Anmeldung finden die § 11 und 12 sinngemäß Anwendung.
-(2) Der Veröffentlichung unterliegen ferner Name, Geburtsdatum und die für die Zustellungen maßgebliche Anschrift der für das Inland bestellten Vertreter sowie die Bestimmungen über die Art, in der sie ihre Willenserklärungen abzugeben haben.
-
-## § 111
-<!-- {"label":"§ 111","id":"NOR12023109","since":"1991-01-01"} -->
-
-§ 111.
-(1) Die Erstattung aller weiteren Anmeldungen zum Firmenbuch liegt der für das Inland bestellten Vertretung der Gesellschaft ob.
-(2) Die Wirksamkeit von Änderungen der in das Firmenbuch eingetragenen Tatsachen ist hinsichtlich der inländischen Niederlassung lediglich nach dem Zeitpunkte der im Inlande erfolgten Eintragung zu beurteilen.
-(3) Werden weitere Niederlassungen im Inlande errichtet, so sind die erste als inländische Hauptniederlassung, die übrigen als inländische Zweigniederlassungen zu bezeichnen. Auf die inländische Hauptniederlassung finden die in dem gegenwärtigen Gesetze bezüglich der Hauptniederlassungen enthaltenen Bestimmungen, auf die Zweigniederlassungen die Vorschriften für Zweigniederlassungen inländischer Gesellschaften sinngemäß Anwendung.
+Zweigniederlassungen von Gesellschaften mit beschränkter
+Haftung mit Sitz im Ausland
+§ 107. (1) Liegt der Sitz einer Gesellschaft mit beschränkter Haftung im Ausland, so ist die Gesellschaft durch die Geschäftsführer zur Eintragung in das Firmenbuch anzumelden, wenn sie eine inländische Zweigniederlassung hat.
+(2) Gesellschaften, deren Personalstatut nicht das Recht eines Mitgliedstaats der Europäischen Union oder eines Vertragsstaats des Abkommens über die Schaffung eines Europäischen Wirtschaftsraumes, BGBl. Nr. 909/1993, ist, haben für den gesamten Geschäftsbetrieb der Zweigniederlassung mindestens eine Person zu bestellen, die zur ständigen gerichtlichen und außergerichtlichen Vertretung der Gesellschaft befugt ist und ihren gewöhnlichen Aufenthalt im Inland hat; eine Beschränkung des Umfangs ihrer Vertretungsmacht ist Dritten gegenüber unwirksam. Die Vertretungsbefugnis kann jedoch an mehrere Personen gemeinschaftlich erteilt werden (Gesamtvertretung). Gesellschaften, deren Personalstatut das Recht eines Mitgliedstaats der Europäischen Union oder des Europäischen Wirtschaftsraums ist, können einen solchen ständigen Vertreter bestellen.
+(3) Die Geschäftsführer der Gesellschaft haben ihre Namensunterschrift zur Aufbewahrung beim Gericht zu zeichnen; wird ein ständiger Vertreter gemäß Abs. 2 bestellt, so hat auch dieser seine Namensunterschrift zur Aufbewahrung beim Gericht zu zeichnen.
+(4) Für die Anmeldung gilt § 13 Abs. 2 HGB. Der Anmeldung sind die für den Sitz der Gesellschaft ergangene gerichtliche Veröffentlichung und der Gesellschaftsvertrag in der geltenden Fassung in öffentlich beglaubigter Abschrift und, sofern der Gesellschaftsvertrag nicht in deutscher Sprache erstellt ist, eine beglaubigte Übersetzung in deutscher Sprache beizufügen.
+(5) In das Firmenbuch einzutragen sind neben den in § 13 Abs. 3 HGB geforderten auch die Angaben gemäß § 11 und gemäß §§ 3 und 5 FBG mit Ausnahme der Angaben über die Gesellschafter, die von ihnen übernommenen Stammeinlagen und die hierauf geleisteten Einzahlungen sowie der Angaben über die Aufsichtsratsmitglieder. Ist gemäß Abs. 2 ein ständiger Vertreter bestellt, so sind der Name, das Geburtsdatum und die für Zustellungen maßgebliche inländische Geschäftsanschrift dieses Vertreters sowie der Beginn und die Art (Einzel- oder Gesamtvertretung) seiner Vertretungsbefugnis einzutragen.
+(6) Die Eröffnung oder die Abweisung eines Insolvenz- oder ähnlichen Verfahrens über das Vermögen der Gesellschaft sowie Änderungen des Gesellschaftsvertrags sind zur Eintragung in das Firmenbuch anzumelden. Für die Anmeldung der Änderung des Gesellschaftsvertrags gilt § 51 Abs. 1 und 2 sinngemäß, soweit nicht das ausländische Recht Abweichungen notwendig macht.
+(7) Für Anmeldungen zur Eintragung in das Firmenbuch, ausgenommen die Anmeldung gemäß Abs. 1, ist neben den Geschäftsführern auch der Vertreter gemäß Abs. 2 befugt. Im übrigen gilt § 13 Abs. 4 HGB.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12023110","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
@@ -980,18 +1000,14 @@ Ausländische Gesellschaften.
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12038619","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
-§ 113.
-(1) Die Auflösung der inländischen Niederlassungen einer ausländischen Gesellschaft kann in sinngemäßer Anwendung des § 86 erfolgen. Außerdem kann sie von der politischen Landesbehörde, in deren Sprengel die inländische Hauptniederlassung ihren Sitz hat, verfügt werden:
-- 1. wenn die Gesellschaft in ihrem Heimatstaate rechtlich zu bestehen aufgehört oder die volle Verfügungs- und Verkehrsfähigkeit hinsichtlich ihres Vermögens verloren hat;
-2.wenn die für das Inland bestellte Vertretung nicht mehr besteht und deren neuerliche Bestellung binnen drei Monaten, nachdem die Gesellschaft vom Handelsgerichte dazu aufgefordert worden ist, nicht erfolgt;
-- 3. wenn sich ergibt, daß der Staat, dem die Gesellschaft angehört, in der Behandlung inländischer Gesellschaften gleicher Art die Gegenseitigkeit nicht beobachtet.
-(2) Die Auflösung ist auf Antrag der Finanzprokuratur durch Beschluß des Handelsgerichtes, in dessen Sprengel die inländische Hauptniederlassung ihren Sitz hat, auszusprechen, wenn die Eintragung entgegen den Vorschriften des § 108 bewilligt wurde; für das Verfahren gelten die Bestimmungen des § 43.
-(3) Die Abwicklung der Geschäfte der inländischen Niederlassungen hat unter sinngemäßer Anwendung der Bestimmungen über die Liquidation von Gesellschaften mit beschränkter Haftung zu erfolgen.
+**Auflösung der Niederlassung**
+§ 113. (1) Die Auflösung der inländischen Zweigniederlassung einer ausländischen Gesellschaft kann in sinngemäßer Anwendung des § 86 erfolgen.
+(2) Die Abwicklung der Geschäfte der inländischen Zweigniederlassung hat unter sinngemäßer Anwendung der Bestimmungen über die Abwicklung von Gesellschaften mit beschränkter Haftung zu erfolgen.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12038620","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
-§ 114. Der § 102 ist auf ausländische Gesellschaften sinngemäß anzuwenden. Weitere Einzahlungen auf die nicht voll eingezahlten Stammeinlagen und sonstige Veränderungen des Stammkapitals sind von der für das Inland bestellten Vertretung zum Firmenbuch anzumelden.
+§ 114. Der § 102 ist auf ausländische Gesellschaften sinngemäß anzuwenden.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12023113","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
