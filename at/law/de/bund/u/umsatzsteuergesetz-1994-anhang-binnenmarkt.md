@@ -124,13 +124,13 @@ Art. 4. (1) Bei dem innergemeinschaftlichen Erwerb sind Verbrauchsteuern, die vo
 (2) Der Umsatz wird bei Verbringen eines Gegenstandes im Sinne des Art. 1 Abs. 3 Z 1 und Art. 3 Abs. 1 Z 1 gemäß § 4 Abs. 8 lit. a bemessen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40025073","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Art. 6","id":"NOR40044040","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Steuerbefreiungen**
 Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7).
 (2) Steuerfrei ist der innergemeinschaftliche Erwerb
 - 1. der in § 6 Abs. 1 Z 8 lit. f bis j, in Abs. 1 Z 20 und der in Abs. 1 Z 21 angeführten Gegenstände;
-- 2. der in § 6 Abs. 1 Z 4 und Z 8 lit. b und d, in § 9 Abs. 1 Z 1, 2 und 3 sowie der in § 9 Abs. 2 Z 1, 2 und 3 bezeichneten Gegenstände unter den in diesen Vorschriften bezeichneten Voraussetzungen,
+- 2. der in § 6 Abs. 1 Z 4, Z 8 lit. b und d, Z 10 lit. c, in § 9 Abs. 1 Z 1, 2 und 3 sowie in § 9 Abs. 2 Z 1, 2 und 3 angeführten Gegenstände unter den in diesen Bestimmungen genannten Voraussetzungen;
 - 3. der Gegenstände, deren Einfuhr (§ 1 Abs. 1 Z 3) nach den für die Einfuhrumsatzsteuer geltenden Vorschriften steuerfrei wäre,
 - 4. der Gegenstände, die zur Ausführung von steuerfreien Umsätzen verwendet werden, für die der Ausschluß vom Vorsteuerabzug nach § 12 Abs. 3 nicht eintritt.
 (3) Steuerfrei ist die Einfuhr der Gegenstände, die vom Anmelder im Anschluß an die Einfuhr unmittelbar zur Ausführung von innergemeinschaftlichen Lieferungen (Art. 7) verwendet werden; der Anmelder hat das Vorliegen der Voraussetzungen des Art. 7 buchmäßig nachzuweisen. Die Befreiung ist nur anzuwenden, wenn derjenige, für dessen Unternehmen der Gegenstand eingeführt worden ist, die anschließende innergemeinschaftliche Lieferung tätigt.
@@ -194,16 +194,13 @@ Aus den Aufzeichnungen des Erwerbers, der eine inländische Umsatzsteuer-Identif
 (3) Gegenstände, die der Unternehmer aus einem anderen Mitgliedstaat zur Ausführung einer sonstigen Leistung im Sinne des Art. 3a Abs. 6 erhält, müssen aufgezeichnet werden.
 
 ## Art. 19
-<!-- {"label":"Art. 19","id":"NOR40025074","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"Art. 19","id":"NOR40044041","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Steuerschuldner, Entstehung der Steuerschuld**
 Art. 19. (1) Steuerschuldner ist in den Fällen
 - 1. des Art. 1 der Erwerber und
 - 2. des Art. 7 Abs. 4 der Abnehmer;
-- 3. Bei den in Art. 3a genannten Leistungen – unabhängig davon, ob bei diesen Leistungen Art. 3a Abs. 1 erster Satz zur Anwendung kommt – wird die Steuer vom Empfänger der Leistung geschuldet, wenn
-  - – der leistende Unternehmer im Inland weder einen Wohnsitz (Sitz) noch seinen gewöhnlichen Aufenthalt oder eine Betriebsstätte hat und
-  - – der Leistungsempfänger im Inland für Zwecke der Umsatzsteuer erfasst ist.
-Der leistende Unternehmer haftet für diese Steuer.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 71/2003)
 (2) Die Steuerschuld entsteht
 - 1. für den innergemeinschaftlichen Erwerb im Sinne des Art. 1 Abs. 1 bis 6 mit Ausstellung der Rechnung, spätestens jedoch am 15. Tag des dem Erwerb folgenden Kalendermonates;
 - 2. für den innergemeinschaftlichen Erwerb von neuen Fahrzeugen im Sinne des Art. 1 Abs. 7 am Tag des Erwerbs;
@@ -217,7 +214,7 @@ Art. 20. (1) Bei der Berechnung der Steuer ist die Summe der Umsätze gem. Art. 
 (2) Beim innergemeinschaftlichen Erwerb neuer Fahrzeuge durch andere Erwerber als die in Art. 1 Abs. 2 Z 2 genannten Personen ist die Steuer für jeden einzelnen steuerpflichtigen Erwerb zu berechnen (Fahrzeugeinzelbesteuerung).
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR40018957","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"Art. 21","id":"NOR40044042","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Voranmeldung und Vorauszahlung, Veranlagung
 **Nichtunternehmer**
@@ -225,7 +222,7 @@ Art. 21. (1) Die Bestimmung des § 21 gilt sinngemäß auch für juristische Per
 **Fahrzeugeinzelbesteuerung**
 (2) In den Fällen der Fahrzeugeinzelbesteuerung (Art. 20 Abs. 2) hat der Erwerber spätestens bis zum Ablauf eines Monates, nach dem die Steuerschuld entstanden ist (Fälligkeitstag), eine Steuererklärung auf amtlichem Vordruck abzugeben, in der er die zu entrichtende Steuer selbst zu berechnen hat (Steueranmeldung). Gibt der Erwerber die Steueranmeldung nicht ab oder erweist sich die Selbstberechnung als nicht richtig, so kann das Finanzamt die Steuer festsetzen. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
 **Zusammenfassende Meldung**
-(3) Der Unternehmer im Sinne des § 2 hat bis zum Ablauf des auf jedes Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates, in dem er innergemeinschaftliche Warenlieferungen ausgeführt hat, beim Finanzamt eine Meldung auf amtlichem Vordruck abzugeben (Zusammenfassende Meldung), in der er die Angaben nach Abs. 6 zu machen hat. Für die Anwendung dieser Vorschrift gelten auch nichtselbständige juristische Personen im Sinne des § 2 Abs. 2 Z 2 als Unternehmer, sofern sie eine eigene Umsatzsteuer-Identifikationsnummer haben. Die Zuständigkeit in Angelegenheiten der Zusammenfassenden Meldung richtet sich nach der Zuständigkeit für die Festsetzung der Umsatzsteuer des Unternehmers.
+(3) Der Unternehmer im Sinne des § 2 hat bis zum Ablauf des auf jedes Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates, in dem er innergemeinschaftliche Warenlieferungen ausgeführt hat, beim Finanzamt eine Meldung abzugeben (Zusammenfassende Meldung), in der er die Angaben nach Abs. 6 zu machen hat. Für die Anwendung dieser Vorschrift gelten auch nichtselbständige juristische Personen im Sinne des § 2 Abs. 2 Z 2 als Unternehmer, sofern sie eine eigene Umsatzsteuer-Identifikationsnummer haben. Die Zuständigkeit in Angelegenheiten der Zusammenfassenden Meldung richtet sich nach der Zuständigkeit für die Festsetzung der Umsatzsteuer des Unternehmers.
 (4) Eine innergemeinschaftliche Warenlieferung im Sinne dieser Vorschrift ist
 - 1. eine innergemeinschaftliche Lieferung im Sinne des Art. 7 Abs. 1 mit Ausnahme der Lieferungen neuer Fahrzeuge an Abnehmer ohne Umsatzsteuer-Identifikationsnummer;
 - 2. eine innergemeinschaftliche Lieferung im Sinne des Art. 7 Abs. 2 Z 1;
@@ -242,7 +239,8 @@ Art. 21. (1) Die Bestimmung des § 21 gilt sinngemäß auch für juristische Per
 (7) Die Angaben nach Abs. 6 Z 1 und 2 sind für den Meldezeitraum zu machen, in dem die Rechnung für die innergemeinschaftliche Warenlieferung ausgestellt wird, spätestens jedoch für den Meldezeitraum, in dem der auf die Ausführung der innergemeinschaftlichen Warenlieferung folgende Monat endet.
 (8) Erkennt der Unternehmer nachträglich, daß eine von ihm abgegebene Zusammenfassende Meldung unrichtig oder unvollständig ist, so ist er verpflichtet, die ursprüngliche Zusammenfassende Meldung innerhalb eines Monates zu berichtigen.
 (9) Die Zusammenfassende Meldung gilt als Steuererklärung. § 135 der Bundesabgabenordnung ist sinngemäß mit der Maßgabe anzuwenden, daß der Verspätungszuschlag 1% der Summe aller nach Abs. 6 Z 1 lit. b und Z 2 lit. b zu meldenden Bemessungsgrundlagen für innergemeinschaftliche Warenlieferungen im Sinne des Abs. 4 nicht übersteigen und höchstens 2 200 Euro betragen darf.
-(10) Die Zusammenfassende Meldung kann im Wege des Datenträgeraustausches oder der automationsunterstützten Datenübermittlung abgegeben werden. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt der Meldung und das Verfahren des Datenträgeraustausches und der automationsunterstützten Datenübermittlung mit Verordnung festzulegen. In der Verordnung kann vorgesehen werden, daß sich der Unternehmer einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle zu bedienen hat; weiters kann ein von Abs. 3 abweichender Abgabetermin bestimmt werden.
+(10) Die Übermittlung der Zusammenfassenden Meldung hat elektronisch zu erfolgen. Ist dem Unternehmer die elektronische Übermittlung der Steuererklärung mangels technischer Voraussetzungen unzumutbar, hat die Übermittlung der Zusammenfassenden Meldung auf dem amtlichen Vordruck zu erfolgen.
+Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung der Zusammenfassenden Meldung mit Verordnung festzulegen. In der Verordnung kann vorgesehen werden, dass sich der Unternehmer einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle zu bedienen hat; weiters kann ein vom Abs. 3 abweichender Abgabetermin bestimmt werden.
 **Gesonderte Erklärung innergemeinschaftlicher Lieferungen im Besteuerungsverfahren**
 (11) Der Unternehmer im Sinne des § 2 hat für jeden Voranmeldungszeitraum in der Voranmeldung (§ 21 Abs. 1 und 2) die Bemessungsgrundlagen seiner innergemeinschaftlichen Lieferungen und seiner Lieferungen im Sinne des Art. 25 Abs. 5 gesondert zu erklären. Die Angaben sind in dem Voranmeldungszeitraum zu machen, in dem die Rechnung für die innergemeinschaftliche Lieferung ausgestellt wird, spätestens jedoch in dem Voranmeldungszeitraum, in dem der auf die Ausführung der innergemeinschaftlichen Lieferung folgende Monat endet. Der zweite Satz gilt für die Steuererklärung (§ 21 Abs. 4) entsprechend.
 
@@ -346,10 +344,10 @@ Fiskalvertreter
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 21/1995)
 
 ## Art. 28
-<!-- {"label":"Art. 28","id":"NOR40034478","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"Art. 28","id":"NOR40044043","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Umsatzsteuer-Identifikationsnummer**
-Art. 28. (1) Das Finanzamt hat Unternehmern im Sinne des § 2 eine Umsatzsteuer-Identifikationsnummer zu erteilen. Juristischen Personen, die nicht Unternehmer sind, erteilt das Finanzamt auf Antrag eine Umsatzsteuer-Identifikationsnummer, wenn sie diese für innergemeinschaftliche Lieferungen oder innergemeinschaftliche Erwerbe benötigen. Im Falle der Organschaft wird auf Antrag für jede juristische Person eine eigene Umsatzsteuer-Identifikationsnummer erteilt. Der Antrag auf Erteilung einer Umsatzsteuer-Identifikationsnummer ist schriftlich zu stellen. In dem Antrag sind Name, Anschrift und Steuernummer, unter der der Antragsteller umsatzsteuerlich geführt wird, anzugeben.
+Art. 28. (1) Das Finanzamt hat Unternehmern im Sinne des § 2, die im Inland Lieferungen oder sonstige Leistungen erbringen, für die das Recht auf Vorsteuerabzug besteht, eine Umsatzsteuer-Identifikationsnummer zu erteilen. Das Finanzamt hat Unternehmern, die ihre Umsätze ausschließlich gemäß § 22 versteuern oder die nur Umsätze ausführen, die zum Ausschluss vom Vorsteuerabzug führen, auf Antrag eine Umsatzsteuer-Identifikationsnummer zu erteilen, wenn sie diese für innergemeinschaftliche Lieferungen oder innergemeinschaftliche Erwerbe benötigen. Der zweite Satz gilt für juristische Personen, die nicht Unternehmer sind, entsprechend. Im Falle der Organschaft wird auf Antrag für jede juristische Person eine eigene Umsatzsteuer-Identifikationsnummer erteilt. Der Antrag auf Erteilung einer Umsatzsteuer-Identifikationsnummer ist schriftlich zu stellen. In dem Antrag sind Name, Anschrift und Steuernummer, unter der der Antragsteller umsatzsteuerlich geführt wird, anzugeben. Der Bescheid über die Erteilung der Umsatzsteuer-Identifikationsnummer ist zurückzunehmen, wenn sich die tatsächlichen oder rechtlichen Verhältnisse geändert haben, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind oder wenn das Vorhandensein dieser Verhältnisse zu Unrecht angenommen worden ist.
 Bestätigungsverfahren
 (2) Das Bundesministerium für Finanzen bestätigt dem Unternehmer im Sinne des § 2 auf Anfrage die Gültigkeit einer Umsatzsteuer-Identifikationsnummer sowie den Namen und die Anschrift der Person, der die Umsatzsteuer-Identifikationsnummer von einem anderen Mitgliedstaat erteilt wurde. Der Bundesminister für Finanzen kann mit Verordnung das Bestätigungsverfahren regeln.
 (3) Anfragen und Bestätigungen über die Gültigkeit einer Umsatzsteuer-Identifikationsnummer sind von den Stempelgebühren befreit.
