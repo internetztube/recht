@@ -271,13 +271,13 @@ Rechte des Eisenbahnunternehmens.
 § 25. Die Zuständigkeit zur Bestellung oder Auferlegung von Leistungen nach der Verordnung (EWG) Nr. 1191/69 in der Fassung der Verordnung (EWG) Nr. 1893/91 richtet sich auf Bundesseite nach den Aufgaben gemäß den besonderen bundesgesetzlichen Bestimmungen. Diese gesondert geregelten Bestellzuständigkeiten des Bundes beziehen sich nicht auf die Schülerfreifahrten und Lehrlingsfreifahrten nach dem Familienlastenausgleichsgesetz 1967.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40025729","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40029846","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
 
 § 26. (1) (Anm.: aufgehoben durch BGBl. I Nr. 15/1998)
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 151/2001)
 (3) Die Veräußerung oder Verpachtung einer Eisenbahn oder Eisenbahnstrecke sowie die sonstige Überlassung des ganzen oder eines Teiles des Betriebes bedarf der Genehmigung der Behörde; sie ist zu erteilen, wenn öffentliche Interessen nicht entgegenstehen.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 166/1999)
-(5) Wurden die in Abs. 3 bezeichneten Rechtsakte ohne Genehmigung gesetzt, so sind sie, unbeschadet der Bestimmungen des § 86 Abs. 2, nichtig.
+(5) Wurden die in Abs. 3 bezeichneten Rechtsakte ohne Genehmigung gesetzt, so sind sie, unbeschadet der Bestimmungen des § 103 Abs. 2, nichtig.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12146272","since":"1957-03-08"} -->
@@ -299,12 +299,12 @@ Betriebseinstellung.
 (3) Bei den Bahnen gemäß § 12 Abs. 2 und 3 hat der Landeshauptmann, dessen örtlicher Wirkungsbereich betroffen ist, zu entscheiden, welche Eisenbahnanlagen zu beseitigen und welche baulichen Maßnahmen zur Herstellung des Zustandes zu treffen sind, der dem vor dem Bau der Eisenbahn bestandenen entspricht, wobei auf öffentliche Interessen, insbesondere auf die Belange der öffentlichen Sicherheit, Bedacht zu nehmen ist. Wenn es sich um die Beseitigung von Eisenbahnanlagen auf Straßen handelt, ist die zuständige Straßenverwaltung anzuhören.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12159929","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 30","id":"NOR40029847","since":"2002-06-01"} -->
 
 Erlöschen der Konzession.
 § 30. Die Konzession erlischt:
 - a) mit Zeitablauf;
-- b) bei Nichteinhaltung der in der Konzession festgesetzten Betriebseröffnungsfrist (§ 17 Abs. 4 und § 17a Abs. 2), durch Erklärung der Behörde bei gänzlicher und dauernder Einstellung (§ 29 Abs. 2) oder bei Konzessionsentzug (§ 17a Abs. 2 und § 90);
+- b) bei Nichteinhaltung der in der Konzession festgesetzten Betriebseröffnungsfrist (§ 17 Abs. 4 und § 17a Abs. 2), durch Erklärung der Behörde bei gänzlicher und dauernder Einstellung (§ 29 Abs. 2) oder bei Konzessionsentzug (§ 17a Abs. 2 und § 108);
 - c) mit dem Tod oder dem sonstigen Erlöschen der Rechtspersönlichkeit des Konzessionsinhabers.
 
 ## § 31
@@ -767,11 +767,168 @@ Kosten und Entschädigung der Mitglieder
 § 85. Die Mitglieder der Schienen-Control Kommission haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld. Der Bundesminister für Wissenschaft und Verkehr kann im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf den Umfang der von der Schienen-Control Kommission zu besorgenden Aufgaben durch Verordnung pauschalierte Beträge für das Sitzungsgeld der Mitglieder festlegen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40025740","since":"2002-01-01","amended_by":"BGBl. I Nr. 151/2001"} -->
+<!-- {"label":"§ 86","id":"NOR40029852","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+Abschnitt IVb
+Interoperabilität des Hochgeschwindigkeitsbahnsystems
+1. Unterabschnitt
+Allgemeines
+Zweck
+§ 86. Zweck der Bestimmungen des Abschnittes IVb ist die Sicherstellung der Interoperabilität des österreichischen Hochgeschwindigkeitsbahnsystems mit dem übrigen transeuropäischen Hochgeschwindigkeitsbahnsystem.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR40029853","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+Anwendungsbereich
+§ 87. Abschnitt IVb ist auf das österreichische Hochgeschwindigkeitsbahnsystem anzuwenden.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR40029854","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+Österreichisches Hochgeschwindigkeitsbahnsystem
+§ 88. Zum österreichischen Hochgeschwindigkeitsbahnsystem gehören:
+- 1. Hauptbahnen oder Teile derselben, die eigens
+  - a) für die Benützung durch Hochgeschwindigkeitszüge gebaut worden sind oder werden und die so ausgelegt sind, dass auf ihnen Hochgeschwindigkeitszüge im Allgemeinen mit einer Mindestgeschwindigkeit von 250 km/h zur Erbringung von Eisenbahnverkehrsleistungen eingesetzt werden oder eingesetzt werden sollen,
+  - b) für die Benützung durch Hochgeschwindigkeitszüge ausgebaut worden sind oder werden und die so ausgelegt sind, dass auf ihnen Hochgeschwindigkeitszüge mit einer Geschwindigkeit von rund 200 km/h zur Erbringung von Eisenbahnverkehrsleistungen eingesetzt werden oder eingesetzt werden sollen, oder
+  - c) für die Benützung durch Hochgeschwindigkeitszüge ausgebaut worden sind oder werden und die auf Grund der sich aus der Topographie, der Oberflächengestaltung oder der städtischen Umgebung ergebenden Notwendigkeiten von spezifischer Beschaffenheit sind und auf denen die Geschwindigkeit der Hochgeschwindigkeitszüge im Einzelfall festgelegt werden muss;
+- 2. Fahrbetriebsmittel, die so ausgelegt sind, dass sie bei folgenden Geschwindigkeiten einen sicheren Fahrbetrieb ohne Unterbrechung erlauben:
+  - a) bei mindestens 250 km/h auf eigens für Hochgeschwindigkeitszüge gebauten oder zu bauenden Hauptbahnen, wobei es möglich sein muss, in geeigneten Fällen eine Geschwindigkeit von mehr als 300 km/h zu erzielen,
+  - b) bei rund 200 km/h auf eigens ausgebauten oder auszubauenden bestehenden Hauptbahnen,
+  - c) bei der jeweils höchsten Geschwindigkeit auf den in Z 1 lit. c angeführten Hauptbahnen.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR40029855","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+**Interoperabilität**
+§ 89. Unter Interoperabilität versteht man die Tauglichkeit des transeuropäischen Hochgeschwindigkeitsbahnsystems für den sicheren und durchgehenden Verkehr von Hochgeschwindigkeitszügen, die den spezifizierten Leistungskennwerten entsprechen.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR40029856","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+Technische Spezifikationen für die Interoperabilität (TSI)
+§ 90. Unter technischen Spezifikationen für die Interoperabilität (TSI) versteht man Spezifikationen für ein Teilsystem im Hinblick auf die Erfüllung der grundlegenden Anforderungen; die TSI werden im Auftrag der Europäischen Kommission von einem Gremium im Sinne des Art. 2 lit. h der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems ausgearbeitet, in dem Eisenbahninfrastrukturunternehmen, Eisenbahnverkehrsunternehmen und die Industrieunternehmen vertreten sind.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR40029857","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+Benannte Stellen
+§ 91. (1) Benannte Stellen sind für die im Abschnitt IVb vorgesehenen Prüfungen und Bewertungen
+- 1. auf Grund des Akkreditierungsgesetzes, BGBl. Nr. 468/1992, heranzuziehende akkreditierte Stellen oder
+- 2. heranzuziehende Stellen, die in der von der Europäischen Kommission gemäß Artikel 20 Abs. 1 der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems im Amtsblatt der Europäischen Gemeinschaften veröffentlichten Liste mit ihrer Kennnummer und mit Angabe ihres Zuständigkeitsbereiches eingetragen sind.
+(2) Der Bundesminister für Wirtschaft und Arbeit hat jene akkreditierten Stellen, die zur Durchführung von Verfahren zur Bewertung der Konformität und der Gebrauchstauglichkeit von Interoperabilitätskomponenten sowie zur Durchführung von EG-Prüfverfahren für Teilsysteme akkreditiert sind, der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union unter Bekanntgabe des Umfanges der Akkreditierung mitzuteilen.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR40029858","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+**Grundlegende Anforderungen**
+§ 92. Die grundlegenden Anforderungen sind jene Bedingungen, die das Hochgeschwindigkeitsbahnsystem, die Teilsysteme und die Interoperabilitätskomponenten erfüllen müssen und die im Anhang III der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems angeführt sind.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR40029859","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+2. Unterabschnitt
+Interoperabilitätskomponenten
+Begriffsbestimmung
+§ 93. Interoperabilitätskomponenten sind Bauteile, Bauteilgruppen, Unterbaugruppen oder komplette Materialbaugruppen, die in ein Teilsystem eingebaut sind oder eingebaut werden sollen und von denen die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems direkt oder indirekt abhängt.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR40029860","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+In-Verkehr-Bringen
+§ 94. (1) Es dürfen nur solche Interoperabilitätskomponenten in den inländischen Verkehr gebracht werden, die die Verwirklichung der Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems ermöglichen und den grundlegenden Anforderungen entsprechen. Dies gilt nicht für Interoperabilitätskomponenten, die anderwärtig oder für andere als im § 88 Z 1 angeführte Schienenbahnen verwendet werden. Als In-Verkehr-Bringen gilt nicht das Überlassen von Interoperabilitätskomponenten zum Zwecke der Lagerung, der Verschrottung, ihrer Konformitäts- oder Gebrauchstauglichkeitsprüfung.
+(2) Beeinträchtigt eine Interoperabiltätskomponente, für die eine EG-Erklärung (§ 96) vorliegt, die in Verkehr gebracht worden ist und die bestimmungsgemäß verwendet wird, die Einhaltung der grundlegenden Anforderungen, so hat der Bundesminister für Verkehr, Innovation und Technologie mit Verordnung ein Verbot des In-Verkehr-Bringens von und des freien Warenverkehrs mit Komponenten der gleichen Type zu erlassen.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie hat die Erlassung einer Verordnung nach Abs. 2 der Europäischen Kommission unter Angabe der der Erlassung einer solchen Verordnung zugrunde liegenden Gründe mitzuteilen, wobei insbesondere anzuführen ist, ob die betreffende Interoperabilitätskomponente deshalb nicht konform ist, weil
+- 1. die grundlegenden Anforderungen nicht erfüllt werden,
+- 2. die in Anspruch genommenen europäischen Spezifikationen (§ 15 Z 21 Bundesvergabegesetz, BGBl. I Nr. 56/1997 - BVergG) nicht ordnungsgemäß angewandt worden sind, oder
+- 3. die europäischen Spezifikationen unvollständig sind.
+(4) Die Verordnung ist vom Bundesminister für Verkehr, Innovation und Technologie aufzuheben, wenn die Europäische Kommission der Republik Österreich mitteilt, dass sie das Verbot des In-Verkehr-Bringens von und des freien Warenverkehrs mit dieser Interoperabilitätskomponente für unbegründet hält.
+(5) Die Überwachung der Einhaltung der Bestimmungen über das In-Verkehr-Bringen von und den freien Warenverkehr mit Interoperabilitätskomponenten nach Abs. 1 und 2 obliegt der Bezirksverwaltungsbehörde. Die Organe der Bezirksverwaltungsbehörde sind in Ausübung dieser Überwachung befugt, Geschäfts- und Betriebsräume sowie dem Geschäft und Betrieb dienende Grundstücke, in oder auf denen Interoperabilitätskomponenten hergestellt werden, zum Zwecke des In-Verkehr-Bringens lagern oder ausgestellt sind, zu den Betriebs- und Geschäftszeiten zu betreten, die Interoperabilitätskomponenten zu besichtigen und zu prüfen.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR40029861","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+Feststellung der Konformität
+§ 95. (1) Sofern einschlägige europäische Spezifikationen (§ 15 Z 21 BVergG) vorliegen, ist die Konformität einer Interoperabilitätskomponente mit den sie betreffenden grundlegenden Anforderungen anhand dieser festzustellen.
+(2) Liegen keine europäischen Spezifikationen vor, so ist
+- 1. die Konformität einer Interoperabilitätskomponente mit den sie betreffenden grundlegenden Anforderungen anhand der gebräuchlichen Normen (§ 15 Z 17 BVergG) und technischen Spezifikationen (§ 15 Z 16 BVergG) festzustellen und hat
+- 2. der Bundesminister für Verkehr, Innovation und Technologie den anderen Mitgliedstaaten der Europäischen Union und der Europäischen Kommission ein Verzeichnis dieser gebräuchlichen Normen (§ 15 Z 17 BVergG) und technischen Spezifikationen (§ 15 Z 16 BVergG) vorzulegen.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie hat die Fundstellen der für die Feststellung der Konformität einer Interoperabilitätskomponente mit den sie betreffenden grundlegenden Anforderungen heranzuziehenden österreichischen Normen, mit denen europäische Normen umgesetzt werden, und ein Verzeichnis der gebräuchlichen Normen und technischen Spezifikationen gemäß Abs. 2 Z 2 im Internet zu veröffentlichen.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR40029862","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+Inkraftreten, Außerkrafttreten
+§ 96. (1) § 10a, § 14 Abs. 6 erster Satz, § 17 Abs. 2, § 22 Abs. 1 letzter Satz, § 28, § 30 lit. b, § 52 Abs. 1, die §§ 54 bis 75 samt Überschriften, die §§ 77 bis 85 samt Überschriften, § 88, § 91 Abs. 7 und 8, § 93 Abs. 4 und § 96 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 166/1999 sowie die Änderung der Bezeichnung der §§ 54 bis 61 treten mit 1. Jänner 2000 in Kraft.
+(2) Die §§ 24 bis 24g treten mit Ablauf des 31. Dezember 1999 außer Kraft.
+(3) § 12 Abs. 1 bis 3, § 13 Abs. 1 bis 3, § 15 samt Überschrift, § 16, § 17 Abs. 1, § 19 Abs. 1, § 26 Abs. 5, § 37 Abs. 3, § 43 Abs. 7, § 48, § 49 Abs. 1 und 2, § 51 Abs. 1, § 52 Abs. 1, § 81 Abs. 2 und § 93 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2001 treten drei Monate nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 151/2001 folgenden Monatsersten in Kraft. Gleichzeitig treten § 26 Abs. 2 und § 33 vierter und fünfter Satz außer Kraft. § 31 Abs. 1 bis 4 tritt mit Ablauf des 31. Dezember 2001 außer Kraft. § 86 Abs. 1 bis 3 und 6 Z 3, § 87 und § 88 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2001 treten mit 1. Jänner 2002 in Kraft.
+(4) § 26 Abs. 5, § 30 lit. b, Abschnitt IVb (§§ 86 bis 102), § 106, § 109 Abs. 8 und 9 sowie § 111 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2002 sowie die Änderung der Bezeichnung der §§ 86 bis 96 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 67/2002 folgenden Monatsersten in Kraft.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR40029863","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+**Unrichtige EG-Erklärung**
+§ 97. Erweist sich eine Interoperabilitätskomponente, für die eine EG-Erklärung vorliegt, als nicht konform, hat der Bundesminister für Verkehr, Innovation und Technologie mit Bescheid die betreffende EG-Erklärung für ungültig zu erklären. Der Bundesminister für Verkehr, Innovation und Technologie hat diese Maßnahme der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union unter Angabe der Gründe mitzuteilen.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR40029864","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+3. Unterabschnitt
+Teilsysteme
+Begriffsbestimmung
+§ 98. Unter Teilsystemen versteht man die Unterteilung des Hochgeschwindigkeitsbahnsystems in strukturelle oder funktionale Teilsysteme gemäß Anhang II der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR40029865","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+Erfüllung der grundlegenden Anforderungen
+§ 99. (1) Die Teilsysteme müssen den grundlegenden Anforderungen entsprechen. Sofern eine einschlägige TSI vorliegt, ist die Interoperabilität eines Teilsystems im Hinblick auf die Erfüllung der grundlegenden Anforderungen anhand dieser festzustellen.
+(2) Liegt keine einschlägige TSI vor, so ist
+- 1. die Interoperabilität eines strukturellen Teilsystems im Hinblick auf die Erfüllung der grundlegenden Anforderungen anhand der gebräuchlichen technischen Vorschriften zu prüfen und hat
+- 2. der Bundesminister für Verkehr, Innovation und Technologie den anderen Mitgliedstaaten der Europäischen Union und der Europäischen Kommission ein Verzeichnis dieser gebräuchlichen technischen Vorschriften vorzulegen; er hat dieses Verzeichnis überdies im Internet zu veröffentlichen.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR40029866","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+Nichtanwendbarkeit der TSI
+§ 100. (1) Im Zuge folgender Vorhaben hat der Bundesminister für Verkehr, Innovation und Technologie bestimmte TSI, auch solche für Fahrbetriebsmittel, mit Bescheid für nicht anwendbar zu erklären:
+- 1. Vorhaben zum Bau neuer oder zum Ausbau bestehender Hauptbahnen für den Hochgeschwindigkeitsbahnverkehr, die sich zum Zeitpunkt der Veröffentlichung der betreffenden TSI in einem fortgeschrittenen Entwicklungsstadium befinden;
+- 2. Vorhaben zum Ausbau bestehender Hauptbahnen für den Hochgeschwindigkeitsbahnverkehr, wenn das Lichtraumprofil, die Spurweite oder der Gleisabstand dieser Hauptbahn sich von den entsprechenden Werten auf dem größten Teil der europäischen Schienenbahnen unterscheiden und die betreffende Hauptbahn keine direkte Verbindung zu dem in das transeuropäische Hochgeschwindigkeitsbahnnetz eingebundenen Hochgeschwindigkeitsnetz eines anderen Mitgliedstaates der Europäischen Union darstellt;
+- 3. Vorhaben zum Ausbau bestehender Hauptbahnen für den Hochgeschwindigkeitsbahnverkehr, bei denen die Anwendung der betreffenden TSI die wirtschaftliche Lebensfähigkeit des Vorhabens gefährden würde.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat Folgendes durchzuführen:
+- 1. Bei Vorhaben nach Abs. 1 Z 1 hat er die Europäische Kommission von der geplanten Ausnahme zu unterrichten, ihr den Entwicklungsstand des Vorhabens mitzuteilen und eine Unterlage zu übermitteln, in der aufgeführt sind:
+  - a) die TSI oder Teile davon, welche nicht angewendet werden sollen;
+  - b) die Maßnahmen, welche bei Durchführung des Vorhabens im Hinblick auf dessen auf längere Sicht zu erreichende Interoperabilität zu ergreifen beabsichtigt sind;
+  - c) die technischen, verwaltungsbedingten oder wirtschaftlichen Gründe für diese Ausnahme.
+- 2. Bei Vorhaben nach Abs. 1 Z 2 hat er die Europäische Kommission von der geplanten Ausnahme zu unterrichten und ihr eine Unterlage zu übermitteln, in der aufgeführt sind:
+  - a) die TSI oder Teile davon betreffend den oder die genannten materiellen Eckwerte, die nicht angewendet werden sollen;
+  - b) die Maßnahmen, die bei der Durchführung des Vorhabens im Hinblick auf dessen auf längere Sicht zu erreichende Interoperabilität zu ergreifen beabsichtigt sind;
+  - c) die Übergangsmaßnahmen zur Gewährleistung der Betriebskompatibilität;
+  - d) die technischen, verwaltungsbedingten oder wirtschaftlichen Gründe für diese Ausnahme.
+- 3. Bei Vorhaben nach Abs. 1 Z 3 hat er im Ermittlungsverfahren die Europäische Kommission von der geplanten Ausnahme zu unterrichten und ihr eine Unterlage zu übermitteln, in der die TSI oder Teile davon, welche nicht angewendet werden sollen, aufgeführt sind. Vor Bescheiderlassung ist die Beschlussfassung der Europäischen Kommission abzuwarten.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR40029867","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+EG-Prüferklärung
+§ 101. (1) Für ein Teilsystem ist vom Auftraggeber oder seinem Bevollmächtigten eine EG-Prüferklärung, die dem Anhang V der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems zu entsprechen hat, auszustellen. Diese haben bei einer benannten Stelle ihrer Wahl die EG-Prüfung durchführen zu lassen. Der Auftrag der mit der EG-Prüfung betrauten benannten Stelle hat sich über den gesamten Zeitraum von der Planung über den Bau bis hin zur Abnahme vor Inbetriebnahme des Teilsystems zu erstrecken.
+(2) Die benannte Stelle hat alle technischen Unterlagen zu erstellen, die einer EG-Prüferklärung beiliegen müssen. Die technischen Unterlagen müssen enthalten:
+- 1. alle erforderlichen Schriftstücke hinsichtlich der Merkmale des Teilsystems;
+- 2. gegebenenfalls alle Bescheinigungen über die Konformität der Interoperabilitätskomponenten;
+- 3. Angaben über Einsatzbedingungen und -beschränkungen, Wartung, laufende oder periodische Überwachung, Regelung und Instandhaltung.
+(3) Das Vorliegen einer EG-Prüferklärung begründet die widerlegbare Vermutung, dass das strukturelle Teilsystem den grundlegenden Anforderungen entspricht.
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR40029868","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+**EG-Prüfung**
+§ 102. Auf die EG-Prüfung ist Anhang VI der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems anzuwenden.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR40029849","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
 
 ABSCHNITT V.
 Strafen, Verwalterbestellung.
-§ 86. (1) Wer den Bestimmungen der §§ 38 bis 44 oder den auf Grund der §§ 46 und 49 durch Verordnung erlassenen Vorschriften zuwiderhandelt, begeht, sofern im folgenden nichts anderes bestimmt ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 726 Euro zu bestrafen.
+§ 103. (1) Wer den Bestimmungen der §§ 38 bis 44 oder den auf Grund der §§ 46 und 49 durch Verordnung erlassenen Vorschriften zuwiderhandelt, begeht, sofern im folgenden nichts anderes bestimmt ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 726 Euro zu bestrafen.
 (2) Organe oder Bedienstete des Eisenbahnunternehmens, die trotz wiederholter Ermahnung den Bestimmungen der §§ 20 bis 27 und 37 oder den Bestimmungen der gemäß §§ 19 Abs. 4 und 46 erlassenen Verordnungen zuwiderhandeln oder die die auf Grund dieses Bundesgesetzes ergehenden behördlichen Anordnungen nicht befolgen, begehen eine Verwaltungsübertretung und sind hiefür von der Behörde (§ 12) mit Geld bis zu 2 180 Euro oder mit Arrest bis zu sechs Wochen zu bestrafen.
 (3) Zuwiderhandlungen gegen die auf Grund dieses Bundesgesetzes erlassenen Vorschriften über das Verhalten bei Annäherung an schienengleiche Eisenbahnübergänge und bei Übersetzung solcher Übergänge sowie über die Beachtung der den schienengleichen Eisenbahnübergang sichernden Verkehrszeichen sind mit einer Geldstrafe bis zu 726 Euro zu bestrafen. Ist eine Person bereits einmal wegen einer derartigen Zuwiderhandlung bestraft worden, so kann an Stelle der Geldstrafe eine Arreststrafe bis zu zwei Wochen verhängt werden; ist eine solche Person bereits zweimal bestraft worden, so können Geld- und Arreststrafe auch nebeneinander verhängt werden. Die Verhängung einer Arreststrafe ist in diesen Fällen aber nur zulässig, wenn es ihrer bedarf, um die betreffende Person von weiteren Verwaltungsübertretungen der gleichen Art abzuhalten.
 (4) Zuwiderhandlungen gegen Vorschriften gemäß Abs. 3, die sich ausschließlich auf im Verlaufe von Straßen mit öffentlichem Verkehr (§ 1 Abs. 1 der Straßenverkehrsordnung 1960, BGBl. Nr. 159) angelegte schienengleiche Bahnübergänge beziehen, sind im örtlichen Wirkungsbereich einer Bundespolizeidirektion von dieser zu bestrafen.
@@ -783,15 +940,15 @@ Strafen, Verwalterbestellung.
 - 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind, wie insbesondere die Festnahme und Vorführung von auf frischer Tat betretenen Personen (§ 45 Abs. 3, §§ 35 und 36 VStG), die Festsetzung und Einhebung einer vorläufigen Sicherheit (§ 37a VStG) und die Erstattung von Anzeigen;
 - 3. die Ahndung von Verwaltungsübertretungen mit Organstrafverfügungen bis zu einem Höchstbetrag von 36 Euro (§ 50 VStG).
 
-## § 87
-<!-- {"label":"§ 87","id":"NOR40025741","since":"2002-01-01","amended_by":"BGBl. I Nr. 151/2001"} -->
+## § 104
+<!-- {"label":"§ 104","id":"NOR40029850","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
 
-§ 87. Wer eine öffentliche Eisenbahn ohne die erforderliche Konzession oder eine nicht-öffentliche Eisenbahn ohne die erforderliche Genehmigung baut oder betreibt, begeht eine Verwaltungsübertretung und ist hiefür von der Behörde (§ 12) mit einer Geldstrafe bis zu 7 267 Euro zu bestrafen.
+§ 104. Wer eine öffentliche Eisenbahn ohne die erforderliche Konzession oder eine nicht-öffentliche Eisenbahn ohne die erforderliche Genehmigung baut oder betreibt, begeht eine Verwaltungsübertretung und ist hiefür von der Behörde (§ 12) mit einer Geldstrafe bis zu 7 267 Euro zu bestrafen.
 
-## § 88
-<!-- {"label":"§ 88","id":"NOR40025742","since":"2002-01-01","amended_by":"BGBl. I Nr. 151/2001"} -->
+## § 105
+<!-- {"label":"§ 105","id":"NOR40029851","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
 
-§ 88. (1) Eisenbahnunternehmen begehen eine Verwaltungsübertretung und sind vom Bundesminister für Wissenschaft und Verkehr mit einer Geldstrafe bis zu 7 267 Euro zu bestrafen, wenn sie
+§ 105. (1) Eisenbahnunternehmen begehen eine Verwaltungsübertretung und sind vom Bundesminister für Wissenschaft und Verkehr mit einer Geldstrafe bis zu 7 267 Euro zu bestrafen, wenn sie
 - a) entgegen § 59 Abs. 1 der Verpflichtung zur Erstellung von allgemeinen Geschäftsbedingungen nicht nachkommen,
 - b) entgegen § 59 Abs. 3 die allgemeinen Geschäftsbedingungen nicht unentgeltlich im Internet bereitstellen;
 - c) entgegen § 59 Abs. 3 die allgemeinen Geschäftsbedingungen nicht mitteilen,
@@ -812,26 +969,34 @@ Strafen, Verwalterbestellung.
 - i) einem Bescheid der Schienen-Control GmbH nach § 77 Abs. 3 nicht Folge leisten.
 (3) Ein Eisenbahnunternehmen und ein Eisenbahninfrastrukturunternehmen begehen eine Verwaltungsübertretung und sind vom Bundesminister für Wissenschaft und Verkehr mit einer Geldstrafe bis zu 36 336 Euro zu bestrafen, wenn sie trotz Vorliegens eines gültigen Vertrages oder eines rechtskräftigen Bescheides nach § 69 Abs. 4 und § 71 Abs. 4 faktisch den Anschluß, die Mitbenützung, den Zugang zur Schieneninfrastruktur oder die Zurverfügungstellung von sonstigen Leistungen und Anlagen verhindern.
 
-## § 89
-<!-- {"label":"§ 89","id":"NOR12159966","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+## § 106
+<!-- {"label":"§ 106","id":"NOR40029877","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
 
-§ 89. (1) Wenn der Konzessionsinhaber ein Betriebsunternehmer oder der verantwortliche Betriebsleiter des Eisenbahnunternehmens die auf Grund dieses Bundesgesetzes ergehenden behördlichen Anordnungen beharrlich mißachtet, kann die Behörde einen Verwalter bestellen.
+§ 106. Eine Verwaltungsübertretung begeht und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen, wer
+- 1. entgegen § 94 Abs. 1 eine Interoperabilitätskomponente in Verkehr bringt,
+- 2. einer Verordnung nach § 94 Abs. 2 zuwider handelt, oder
+- 3. entgegen § 94 Abs. 5 den Organen der Bezirksverwaltungsbehörde den Zutritt zu den Geschäfts- und Betriebsräumen oder den dem Geschäft und Betrieb dienenden Grundstücken verweigert.
+
+## § 107
+<!-- {"label":"§ 107","id":"NOR40029869","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
+
+§ 107. (1) Wenn der Konzessionsinhaber ein Betriebsunternehmer oder der verantwortliche Betriebsleiter des Eisenbahnunternehmens die auf Grund dieses Bundesgesetzes ergehenden behördlichen Anordnungen beharrlich mißachtet, kann die Behörde einen Verwalter bestellen.
 (2) Der von der Behörde bestellte Verwalter ist zu allen gerichtlichen und außergerichtlichen Geschäften und Rechtshandlungen befugt, die zur ordentlichen Verwaltung der Eisenbahn gehören. Insbesondere kann er alle Handlungen vornehmen, die erforderlich sind, um die Eisenbahn nach den Rechtsvorschriften und den Bestimmungen der Konzession ordnungsgemäß zu betreiben und zu erhalten. Er untersteht der Eisenbahnaufsicht im gleichen Umfang wie das Eisenbahnunternehmen.
 (3) Die Kosten der Verwaltung sind vom Eisenbahnunternehmen zu tragen.
 (4) Die Verwaltung ist aufzuheben, wenn eine ordentliche Verwaltung durch die Organe des Eisenbahnunternehmens gewährleistet ist.
 (5) Die Bestellung eines Verwalters schließt die Verhängung von Strafen nicht aus.
 
-## § 90
-<!-- {"label":"§ 90","id":"NOR12159967","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+## § 108
+<!-- {"label":"§ 108","id":"NOR40029870","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
 
-§ 90. Die Behörde kann die Konzession für erloschen erklären, wenn sich der Konzessionsinhaber trotz wiederholter Ermahnung so verhält, daß die Voraussetzungen für eine ordnungsgemäße Betriebsführung nicht mehr gegeben sind und dadurch die Sicherheit wesentlich beeinträchtigt wird.
+§ 108. Die Behörde kann die Konzession für erloschen erklären, wenn sich der Konzessionsinhaber trotz wiederholter Ermahnung so verhält, daß die Voraussetzungen für eine ordnungsgemäße Betriebsführung nicht mehr gegeben sind und dadurch die Sicherheit wesentlich beeinträchtigt wird.
 
-## § 91
-<!-- {"label":"§ 91","id":"NOR12159968","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+## § 109
+<!-- {"label":"§ 109","id":"NOR40029871","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
 
 ABSCHNITT VI.
 Verhältnis zu anderen Rechtsvorschriften.
-§ 91. (1) Das Gesetz vom 13. April 1920, StGBl. Nr. 180, über die Mitwirkung der Nationalversammlung an der Regelung von Eisenbahntarifen, Post-, Telegraphen- und Telephongebühren und Preisen der Monopolgegenstände sowie von Bezügen der in staatlichen Betrieben Beschäftigten, bleibt unberührt.
+§ 109. (1) Das Gesetz vom 13. April 1920, StGBl. Nr. 180, über die Mitwirkung der Nationalversammlung an der Regelung von Eisenbahntarifen, Post-, Telegraphen- und Telephongebühren und Preisen der Monopolgegenstände sowie von Bezügen der in staatlichen Betrieben Beschäftigten, bleibt unberührt.
 (2) Die in anderen Rechtsvorschriften enthaltenen Bestimmungen, die die Beförderung von Personen und Gütern regeln, sowie die, die für Eisenbahnanlagen eine Genehmigung durch andere Behörden oder eine Beteiligung anderer Behörden beim eisenbahnrechtlichen Baugenehmigungsverfahren vorsehen, bleiben unberührt.
 (3) Die Bestimmung des § 27 des Verwaltungsgerichtshofgesetzes 1952, BGBl. Nr. 96, wird durch die Bestimmung des § 17 Abs. 6 nicht berührt.
 (4) Die Bestimmung des § 21 Abs. 2 des Bundesstraßengesetzes, BGBl. Nr. 59/1948, die Straßenpolizeivorschriften und die Bestimmung des § 1 Abs. 2 des Kraftfahrgesetzes 1955, BGBl. Nr. 223, bleiben unberührt.
@@ -841,14 +1006,16 @@ Verhältnis zu anderen Rechtsvorschriften.
 (8) Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 91/440/EWG zur Entwicklung der Eisenbahnunternehmen der Gemeinschaft;
 - 2. Richtlinie 95/18/EG über die Erteilung von Genehmigungen an Eisenbahnunternehmen;
-- 3. Richtlinie 95/19/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn und die Berechnung von Wegeentgelten.
+- 3. Richtlinie 95/19/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn und die Berechnung von Wegeentgelten;
+- 4. Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems.
+(9) Soweit in diesem Bundesgesetzes auf die Anhänge der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems verwiesen wird, sind diese in der im Amtsblatt der Europäischen Gemeinschaften Nr. L 235 vom 17. September 1996, Seiten 16 bis 23, veröffentlichten Fassung anzuwenden.
 
-## § 92
-<!-- {"label":"§ 92","id":"NOR12159969","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+## § 110
+<!-- {"label":"§ 110","id":"NOR40029872","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
 
 ABSCHNITT VII.
 Aufhebung von Rechtsvorschriften.
-§ 92. Folgende Rechtsvorschriften treten - soweit sie noch in Geltung stehen - außer Kraft:
+§ 110. Folgende Rechtsvorschriften treten - soweit sie noch in Geltung stehen - außer Kraft:
 I.
 - 1. Das Gesetz über die Deutsche Reichsbahn (Reichsbahngesetz) vom 4. Juli 1939, Deutsches RGBl. I S. 1205,
 - 2. der Erlaß des Führers und Reichskanzlers zur Änderung des Reichsbahngesetzes vom 7. November 1939, Deutsches RGBl. I S. 2179,
@@ -880,11 +1047,11 @@ IV.
 - 25. die zweite Verordnung zur Durchführung der Verordnung zur Bekämpfung von Notständen im Verkehr (Verordnung über die Entladung und Abfuhr von Waren) vom 30. Dezember 1940, Deutsches RGBl. 1941
 I S. 15;
 V.
-- 26. die Verordnung über Bau und Betrieb von Eisenbahnen der Reichswerke Aktiengesellschaft für Erzbergbau und Eisenhütten „Hermann Göring'' vom 20. Februar 1940, Deutsches RGBl. I S. 400,
-- 27. die Bau- und Betriebsvorschrift für die Eisenbahnen der Reichswerke Aktiengesellschaft für Erzbergbau und Eisenhütten „Hermann Göring'' vom 1. März 1940, Deutsches RGBl. I S. 460,
-- 28. die Anordnung betreffend die Ausübung der Aufsicht über die Eisenbahnen der Reichswerke Aktiengesellschaft für Erzbergbau und Eisenhütten „Hermann Göring'' vom 5. März 1940, Deutsches RGBl. I S. 566,
-- 29. die Verordnung zur Änderung der Verordnung über Bau und Betrieb von Eisenbahnen der Reichswerke Aktiengesellschaft für Erzbergbau und Eisenhütten „Hermann Göring'' vom 18. September 1941, Deutsches RGBl. I S. 583,
-- 30. die Anordnung, betreffend die Ausübung der Genehmigungshoheit über die Eisenbahnen der Reichswerke Aktiengesellschaft für Berg- und Hüttenbetriebe „Hermann Göring'' und ihrer Konzernunternehmen vom 2. Dezember 1941 Deutsches RGBl. I S. 796;
+- 26. die Verordnung über Bau und Betrieb von Eisenbahnen der Reichswerke Aktiengesellschaft für Erzbergbau und Eisenhütten „Hermann Göring” vom 20. Februar 1940, Deutsches RGBl. I S. 400,
+- 27. die Bau- und Betriebsvorschrift für die Eisenbahnen der Reichswerke Aktiengesellschaft für Erzbergbau und Eisenhütten „Hermann Göring” vom 1. März 1940, Deutsches RGBl. I S. 460,
+- 28. die Anordnung betreffend die Ausübung der Aufsicht über die Eisenbahnen der Reichswerke Aktiengesellschaft für Erzbergbau und Eisenhütten „Hermann Göring” vom 5. März 1940, Deutsches RGBl. I S. 566,
+- 29. die Verordnung zur Änderung der Verordnung über Bau und Betrieb von Eisenbahnen der Reichswerke Aktiengesellschaft für Erzbergbau und Eisenhütten „Hermann Göring” vom 18. September 1941, Deutsches RGBl. I S. 583,
+- 30. die Anordnung, betreffend die Ausübung der Genehmigungshoheit über die Eisenbahnen der Reichswerke Aktiengesellschaft für Berg- und Hüttenbetriebe „Hermann Göring” und ihrer Konzernunternehmen vom 2. Dezember 1941 Deutsches RGBl. I S. 796;
 VI.
 - 31. die Verordnung zur Einführung reichsrechtlicher Vorschriften über Straßenbahnen im Lande Österreich vom 29. Juni 1938, Deutsches RGBl. I S. 706, und das Gesetz über die Beförderung von Personen zu Lande vom 4. Dezember 1934, Deutsches RGBl. I S. 1217, in der Fassung vom 6. Dezember 1937, Deutsches RGBl. I S. 1319, sowie die hiezu ergangene Durchführungsverordnung vom 26. März 1935, Deutsches RGBl. I S. 473,
 - 32. die Verordnung über den Bau und Betrieb der Straßenbahnen (Straßenbahn-Bau- und. Betriebsordnung - BOStrab -) vom 13. November 1937, Deutsches RGBl. I S. 1247, samt Ausführungsbestimmungen;
@@ -893,34 +1060,35 @@ VII.
 - 34. die Verordnung über die Einführung des Gesetzes über Kreuzungen von Eisenbahnen und Straßen in den Reichsgauen der Ostmark und im Reichsgau Sudetenland vom 13. Juli 1940, Deutsches RGBl. I S. 988,
 - 35. die Verordnung zur Durchführung des Gesetzes über Kreuzungen von Eisenbahnen und Straßen vom 5. Juli 1939, Deutsches RGBl. I S. 1215 und 36. die zweite Verordnung zur Durchführung des Gesetzes über Kreuzungen von Eisenbahnen und Straßen vom 30. August 1941, Deutsches RGBl. I S. 546.
 
-## § 93
-<!-- {"label":"§ 93","id":"NOR40025743","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
+## § 111
+<!-- {"label":"§ 111","id":"NOR40029873","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
 
 ABSCHNITT VIII.
 Übergangsbestimmungen.
-§ 93. (1) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits bestehenden Eisenbahnen bleiben im Genuß der ihnen in diesem Zeitpunkt zustehenden Begünstigungen.
+§ 111. (1) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits bestehenden Eisenbahnen bleiben im Genuß der ihnen in diesem Zeitpunkt zustehenden Begünstigungen.
 (2) Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen finden unter der Voraussetzung, daß die Sicherheit und Ordnung des Eisenbahnbetriebes und Eisenbahnverkehrs gewahrt ist, auf bereits bestehende Eisenbahnen nur insofern Anwendung, als die hiedurch bedingten Änderungen keine unverhältnismäßig hohen Kosten verursachen.
 (3) Bundeseigene Eisenbahnen im Sinn des § 14 Abs. 2 bzw. Abs. 5 bedürfen für die Erbringung von Verkehrsleistungen in dem zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 15/1998 bestehenden Umfang keiner Konzession nach § 17 Abs. 2a.
 (4) Die gemäß § 24g in der Fassung des Bundesgesetzes BGBl. I Nr. 15/1998 ernannten Mitglieder und Ersatzmitglieder der unabhängigen Schiedsstelle gelten als gemäß § 82 ernannte Mitglieder und Ersatzmitglieder der Schienen-Control Kommission. Ihre Mitgliedschaft endet nach Ablauf des Jahres 2001. Bis zu diesem Zeitpunkt besteht die Schienen-Control Kommission abweichend von § 82 Abs. 1 aus einem Vorsitzenden und fünf weiteren Mitgliedern.
 (5) Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 151/2001 anhängige Verwaltungsverfahren sind nach den bisherigen Bestimmungen weiterzuführen.
+(6) Abschnitt IVb dieses Bundesgesetzes ist auf die unter § 88 Z 1 fallenden Hauptbahnen oder Teile derselben, für die bereits vor dem 1. April 1999 die für die Einleitung eines Verfahrens zur Erlassung einer Verordnung nach § 3 Abs. 1 Hochleistungsstreckengesetz erforderlichen Unterlagen dem Bundesminister für Verkehr, Innovation und Technologie vorgelegt worden sind oder für deren Bau oder Veränderung ein Antrag auf Erteilung einer eisenbahnrechtlichen Baugenehmigung bei der Behörde eingebracht worden ist, sowie für die unter § 88 Z 2 fallenden Fahrbetriebsmittel, für deren Bau oder Veränderung bereits zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 67/2002 eine eisenbahnrechtliche Baugenehmigung erteilt worden ist, nicht anzuwenden.
 
-## § 94
-<!-- {"label":"§ 94","id":"NOR12159971","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+## § 112
+<!-- {"label":"§ 112","id":"NOR40029874","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
 
-§ 94. Bis zum Inkrafttreten gesetzlicher Vorschriften, womit die Sperrstunde und der Ladenschluß allgemein neu geregelt werden, setzt das Bundesministerium für Verkehr und Elektrizitätswirtschaft unter Berücksichtigung der jeweiligen Verkehrslage und der Bedürfnisse der Bahnbenützer fest, innerhalb welcher Zeiten Eisenbahnnebenbetriebe offenzuhalten sind. Diese Festsetzung ist bei Gast- und Schankgewerbebetrieben im Einvernehmen mit dem Bundesministerium für Handel und Wiederaufbau, bei den übrigen Eisenbahnnebenbetrieben im Einvernehmen mit dem Bundesministerium für soziale Verwaltung und, wenn es sich um sonstige Eisenbahnnebenbetriebe handelt, die der Gewerbeordnung unterliegen, auch im Einvernehmen mit dem Bundesministerium für Handel und Wiederaufbau zu treffen.
+§ 112. Bis zum Inkrafttreten gesetzlicher Vorschriften, womit die Sperrstunde und der Ladenschluß allgemein neu geregelt werden, setzt das Bundesministerium für Verkehr und Elektrizitätswirtschaft unter Berücksichtigung der jeweiligen Verkehrslage und der Bedürfnisse der Bahnbenützer fest, innerhalb welcher Zeiten Eisenbahnnebenbetriebe offenzuhalten sind. Diese Festsetzung ist bei Gast- und Schankgewerbebetrieben im Einvernehmen mit dem Bundesministerium für Handel und Wiederaufbau, bei den übrigen Eisenbahnnebenbetrieben im Einvernehmen mit dem Bundesministerium für soziale Verwaltung und, wenn es sich um sonstige Eisenbahnnebenbetriebe handelt, die der Gewerbeordnung unterliegen, auch im Einvernehmen mit dem Bundesministerium für Handel und Wiederaufbau zu treffen.
 
-## § 95
-<!-- {"label":"§ 95","id":"NOR12159972","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+## § 113
+<!-- {"label":"§ 113","id":"NOR40029875","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
 
 **ABSCHNITT IX.**
 **Vollziehung.**
-§ 95. Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Bundesministerium für Verkehr und Elektrizitätswirtschaft betraut.
+§ 113. Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Bundesministerium für Verkehr und Elektrizitätswirtschaft betraut.
 
-## § 96
-<!-- {"label":"§ 96","id":"NOR40029968","since":"2002-04-27","amended_by":"BGBl. I Nr. 67/2002"} -->
+## § 114
+<!-- {"label":"§ 114","id":"NOR40029876","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
 
 Inkraftreten, Außerkrafttreten
-§ 96. (1) § 10a, § 14 Abs. 6 erster Satz, § 17 Abs. 2, § 22 Abs. 1 letzter Satz, § 28, § 30 lit. b, § 52 Abs. 1, die §§ 54 bis 75 samt Überschriften, die §§ 77 bis 85 samt Überschriften, § 88, § 91 Abs. 7 und 8, § 93 Abs. 4 und § 96 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 166/1999 sowie die Änderung der Bezeichnung der §§ 54 bis 61 treten mit 1. Jänner 2000 in Kraft.
+§ 114. (1) § 10a, § 14 Abs. 6 erster Satz, § 17 Abs. 2, § 22 Abs. 1 letzter Satz, § 28, § 30 lit. b, § 52 Abs. 1, die §§ 54 bis 75 samt Überschriften, die §§ 77 bis 85 samt Überschriften, § 88, § 91 Abs. 7 und 8, § 93 Abs. 4 und § 96 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 166/1999 sowie die Änderung der Bezeichnung der §§ 54 bis 61 treten mit 1. Jänner 2000 in Kraft.
 (2) Die §§ 24 bis 24g treten mit Ablauf des 31. Dezember 1999 außer Kraft.
 (3) § 12 Abs. 1 bis 3, § 13 Abs. 1 bis 3, § 15 samt Überschrift, § 16, § 17 Abs. 1, § 19 Abs. 1, § 26 Abs. 5, § 37 Abs. 3, § 43 Abs. 7, § 48, § 49 Abs. 1 und 2, § 51 Abs. 1, § 52 Abs. 1, § 81 Abs. 2 und § 93 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2001 treten drei Monate nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 151/2001 folgenden Monatsersten in Kraft. Gleichzeitig treten § 26 Abs. 2 und § 33 vierter und fünfter Satz außer Kraft. § 31 Abs. 1 bis 4 tritt mit Ablauf des 31. Dezember 2001 außer Kraft. § 86 Abs. 1 bis 3 und 6 Z 3, § 87 und § 88 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2001 treten mit 1. Jänner 2002 in Kraft.
 (4) § 26 Abs. 5, § 30 lit. b, Abschnitt IVb (§§ 86 bis 102), § 106, § 109 Abs. 8 und 9 sowie § 111 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2002 sowie die Änderung der Bezeichnung der §§ 86 bis 96 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 67/2002 folgenden Monatsersten in Kraft.
