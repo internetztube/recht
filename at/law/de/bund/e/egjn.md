@@ -102,6 +102,12 @@ Die ordentlichen Gerichte haben den Gewerbe- und den Schiedsgerichten, sowie den
 **Artikel XV.**
 Wenn in Gesetzen und Verordnungen, die durch das Inkrafttreten der Jurisdictionsnorm nicht berührt werden, auf Rechtssachen der Realgerichtsbarkeit Bezug genommen wird, so ist dies auf die in den §§. 81, 83 und 117 der Jurisdictionsnorm bezeichneten Angelegenheiten zu beziehen.
 
+## Art. 17
+<!-- {"label":"Art. 17","id":"NOR12020768","since":"1956-03-01"} -->
+
+Artikel XVII.
+(Anm.: Aufgehoben durch Art. I, BGBl. Nr. 282/1955)
+
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12020769","since":"1898-01-01"} -->
 
