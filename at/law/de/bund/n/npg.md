@@ -18,9 +18,9 @@ language_status: "official"
 § 1. Durch die Notariatsprüfung sollen die für die Ausübung des Berufs eines Notars nötigen theoretischen und praktischen Kenntnisse und Fähigkeiten des Prüfungswerbers nachgewiesen werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12034185","since":"1988-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12036322","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
 
-§ 2. (1) Die Notariatsprüfung besteht aus zwei Teilprüfungen. Jede Teilprüfung besteht aus einer schriftlichen und einer mündlichen Prüfung. Die erste Teilprüfung kann nach einer praktischen Verwendung als Notariatskandidat im Ausmaß von mindestens einem Jahr und sechs Monaten abgelegt werden. Die zweite Teilprüfung kann nach bestandener erster Teilprüfung und einer weiteren praktischen Verwendung im Ausmaß von einem Jahr und sechs Monaten, hievon mindestens ein Jahr als Notariatskandidat, abgelegt werden.
+§ 2. (1) Die Notariatsprüfung besteht aus zwei Teilprüfungen. Jede Teilprüfung besteht aus einer schriftlichen und einer mündlichen Prüfung. Die erste Teilprüfung kann nach einer praktischen Verwendung als Notariatskandidat im Ausmaß von mindestens einem Jahr und sechs Monaten abgelegt werden. Die zweite Teilprüfung kann nach bestandener erster Teilprüfung und einer weiteren praktischen Verwendung als Notariatskandidat im Ausmaß von mindestens einem Jahr abgelegt werden.
 (2) Voraussetzung für die Zulassung zu den Teilprüfungen ist überdies die Teilnahme an den für Notariatskandidaten verbindlichen Ausbildungsveranstaltungen.
 
 ## § 3
@@ -136,9 +136,9 @@ jeweils mit abgaben- und tarifrechtlicher Beurteilung und allfälligen zur Durch
 - 7. Pflichten des Notars als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12034204","since":"1988-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR12036323","since":"1993-11-01"} -->
 
-§ 21. Hat der Prüfungswerber das Doktorat der Rechtswissenschaften nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften erlangt, so ist er auf seinen Antrag von der Ablegung der mündlichen Notariatsprüfung über diejenigen Gegenstände, die Prüfungsfächer des Rigorosums gewesen sind, zu befreien.
+§ 21. Hat der Prüfungswerber das Doktorat der Rechtswissenschaften nach dem Bundesgesetz vom 2. März 1978, BGBl. Nr. 140, über das Studium der Rechtswissenschaften erlangt, so ist er auf seinen Antrag von der Ablegung der mündlichen Notariatsprüfung über diejenigen Gegenstände, die Prüfungsfächer des Rigorosums gewesen sind, zu befreien. In diesem Fall sind auch die Ergebnisse der Prüfungsfächer des Rigorosums bei der Beurteilung des Prüfungsergebnisses der betreffenden Teilprüfung der Notariatsprüfung zu berücksichtigen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12034205","since":"1988-01-01"} -->
