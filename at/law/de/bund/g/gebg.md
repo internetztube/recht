@@ -641,11 +641,11 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12050912","since":"1990-07-01","amended_by":"BGBl. Nr. 281/1990"} -->
+<!-- {"label":"§ 33","id":"NOR12051033","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
-Tarifpost
-1 Annahmeverträge
+Tarifpost 1
+Annahmeverträge
 (1) Annahmeverträge, das sind Verträge über Annahme
 an Kindes Statt, wenn der Wert des Vermögens des
 Annehmenden
@@ -653,14 +653,14 @@ Annehmenden
 2. 300.000 S übersteigt, vom Wert des Vermögens ....... 1 v.H.
 (2) Annahmeverträge über die Annahme von Minderjährigen, von Stiefkindern und von eigenen unehelichen Kindern an Kindes Statt unterliegen ohne Rücksicht auf die Höhe des Wertes des Vermögens des Annehmenden einer festen Gebühr von 400 S.
 (3) Die Gebühr nach Abs. 1 Z 2 ermäßigt sich auf je 1/3 v.H. des Wertes des Vermögens bei Annahme einer zweiten und jeder weiteren Person an Kindes Statt.
-Tarifpost
-2 Advitalitätsverträge
+Tarifpost 2
+Advitalitätsverträge
 (Anm.: Aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981)
-Tarifpost
-3 Alimentationsverträge
+Tarifpost 3
+Alimentationsverträge
 (Anm.: Aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981)
-Tarifpost
-4 Anweisungen
+Tarifpost 4
+Anweisungen
 (1) Anweisungen, wodurch von dem Anweisenden einem
 Dritten eine Leistung an eine andere Person aufgetragen
 wird, vom Werte der Leistung ............................ 2 v.H.
@@ -668,8 +668,8 @@ wird, vom Werte der Leistung ............................ 2 v.H.
 1. amtliche Anweisungen;
 2. kaufmännische Anweisungen von Kaufleuten oder auf
 Kaufleute, unbeschadet der Bestimmungen der TP. 22.
-Tarifpost
-5 Bestandverträge
+Tarifpost 5
+Bestandverträge
 (1) Bestandverträge (§§ 1090 ff. ABGB) und sonstige Verträge,
 wodurch jemand den Gebrauch einer unverbrauchbaren Sache auf eine
 gewisse Zeit und gegen einen bestimmten Preis erhält, nach dem Wert
@@ -682,11 +682,11 @@ gewisse Zeit und gegen einen bestimmten Preis erhält, nach dem Wert
 - 2. Werknutzungsverträge sowie Patent-, Marken- und Musterlizenzverträge;
 - 3. Bestandverträge, bei denen der für die Gebührenbemessung maßgebliche Wert 2 000 S nicht übersteigt;
 - 4. Aufforderungsschreiben, mit denen die Entrichtung eines Erhaltungsbeitrages gemäß § 45 MRG begehrt wird.
-Tarifpost
-6 Bodenzinsverträge
+Tarifpost 6
+Bodenzinsverträge
 (Anm.: Aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981)
-Tarifpost
-7 Bürgschaftserklärungen
+Tarifpost 7
+Bürgschaftserklärungen
 (1) Bürgschaftserklärungen; der Bürgschaftserklärung
 steht die Erklärung gleich, durch die jemand einer
 Verbindlichkeit als Mitschuldner beitritt (§ 1347 ABGB.),
@@ -702,8 +702,8 @@ Vertragsverhältnisse gegeben werden müssen.
 Körperschaften des öffentlichen Rechtes sowie an
 Eisenbahnunternehmungen, die dem öffentlichen
 Verkehre dienen.
-Tarifpost
-8 Darlehensverträge
+Tarifpost 8
+Darlehensverträge
 (1) Darlehensverträge nach dem Werte der
 dargeliehenen Sache .................................... 0,8 v.H.
 (2) Der Gebühr unterliegen nicht:
@@ -713,8 +713,8 @@ dargeliehenen Sache .................................... 0,8 v.H.
 (3) Erklärt der Darlehensschuldner in der Darlehensurkunde, die dargeliehenen Sachen erhalten zu haben, so wird bei Erhebung der Gebühr vermutet, daß der Darlehensvertrag gültig zustande gekommen ist; diese Vermutung kann durch die Einrede der nicht erfolgten Zuzählung der Darlehensvaluta nicht widerlegt werden.
 (4) Wurde über ein Darlehen eines Gesellschafters an seine Gesellschaft keine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet, so gelten die nach den abgabenrechtlichen Vorschriften im Inland zu führenden Bücher und Aufzeichnungen des Darlehensschuldners, in die das Darlehen aufgenommen wurde, als Urkunde. Die Gesellschaft hat die Gebühr selbst zu berechnen und innerhalb von drei Monaten nach dem Entstehen der Gebührenschuld bei dem Finanzamt, in dessen Amtsbereich sich die Geschäftsleitung der Gesellschaft befindet, für Rechnung des Gebührenschuldners zu entrichten. Ein Auszug aus den Büchern oder Aufzeichnungen ist innerhalb derselben Frist an dieses Finanzamt zu übersenden. Die Übersendung gilt als Gebührenanzeige gemäß § 31.
 (5) Bei Umschuldungen von Darlehensverträgen ist § 33 Tarifpost 19 Abs. 5 sinngemäß anzuwenden.
-Tarifpost
-9 Dienstbarkeiten
+Tarifpost 9
+Dienstbarkeiten
 Dienstbarkeiten, wenn jemandem der Titel zur
 Erwerbung einer Dienstbarkeit entgeltlich
 eingeräumt oder die entgeltliche Erwerbung von
@@ -741,8 +741,8 @@ Dienstleistungen, wenn die auf ein Jahr
 entfallende Vergütung den Betrag von 42 000 S
 nicht übersteigt.
 (4) Den Verträgen über Dienstleistungen stehen gleich Pensionszusicherungen von Privatpersonen für Dienstleistungen nach einer bestimmten Dienstzeit.
-Tarifpost
-11 Ehepakte
+Tarifpost 11
+Ehepakte
 (1) Ehepakte, das sind Verträge, die in Absicht
 auf die eheliche Verbindung geschlossen werden,
 nach dem Wert ............................................ 1 v.H.
@@ -764,15 +764,15 @@ als Hypothekarvertrag zu betrachten, weil in der
 Urkunde über das Hauptgeschäft eine Hypothek nicht
 eingeräumt wurde, so unterliegt sie der Gebühr für
 Hypothekarverträge.
-Tarifpost
-13 Erbpachtverträge, Erbzinsverträge,
+Tarifpost 13
+Erbpachtverträge, Erbzinsverträge,
 (Anm.: Aufgehoben durch Art. I Z 22 BG,
 BGBl. Nr. 48/1981.)
-Tarifpost
-14 Erbverträge
+Tarifpost 14
+Erbverträge
 vom ersten Bogen feste Gebühr............................. S 400.-
-Tarifpost
-15 Erwerbs- und Wirtschaftsgenossenschaften
+Tarifpost 15
+Erwerbs- und Wirtschaftsgenossenschaften
 (1) 1. Der Vertrag über die Errichtung einer
 Genossenschaft und über jede Erhöhung des
 Nennbetrages der Geschäftsanteile vom Werte der
@@ -789,8 +789,8 @@ mindestens jedoch 10 S.
 (2) Für die Gebührenpflicht ist der schriftlichen Erklärung (Abs. 1 Z 2) die Eintragung in das Verzeichnis der Genossenschafter gleichzuhalten.
 (3) Die unter Abs. 1 Z 1 und 2 angeführten Gebühren können über Antrag mit einem Pauschale festgesetzt
 werden.
-Tarifpost
-16 Gesellschaftsverträge
+Tarifpost 16
+Gesellschaftsverträge
 (1) Gesellschaftsverträge, ausgenommen solche über
 Kapitalgesellschaften im Sinne des
 Kapitalverkehrsteuergesetzes, wodurch sich zwei
@@ -815,11 +815,11 @@ Niederlassung gewidmet wird .................... 2 v.H.;
 2. bei Beteiligung mit einer Vermögenseinlage
 als stiller Gesellschafter vom Werte der
 Vermögenseinlage oder ihrer Erhöhung ................... 2 v.H.
-(2) Wurde über den Gesellschaftsvertrag keine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet, so ist die Anmeldung zur Eintragung ins Handelsregister als Urkunde über das Rechtsgeschäft anzusehen.
+(2) Wurde über den Gesellschaftsvertrag keine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet, so ist die Anmeldung zur Eintragung ins Firmenbuch als Urkunde über das Rechtsgeschäft anzusehen.
 (3) Werden in eine Gesellschaft unbewegliche Sachen oder Anteile an Kapitalgesellschaften eingebracht, so finden die Vorschriften des Grunderwerbsteuergesetzes und des Kapitalverkehrsteuergesetzes Anwendung.
 (4) Vereinigungen von Banken sowie von Banken mit Versicherungsunternehmen zur gemeinsamen Kredit- oder Darlehensgewährung sind gebührenfrei.
-Tarifpost
-17 Glücksverträge
+Tarifpost 17
+Glücksverträge
 (1) Glücksverträge, wodurch die Hoffnung eines
 noch ungewissen Vorteiles versprochen und
 angenommen wird:
@@ -893,8 +893,8 @@ Glücksspielgesetzes durch Erteilung einer Konzession
 (4) Werden die in Waren oder in geldwerten Leistungen bestehenden Gewinste in Geld abgelöst, so ist unbeschadet der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. a oder der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. c vom Ablösebetrag eine Gebühr von 25 v.H. zu entrichten.
 (5) Die Gebühr nach Abs. 1 Z 7 lit. a und die Gebühr von 12 v.H. nach Abs. I Z 7 lit. c kann auf Antrag bis auf 5 v.H. ermäßigt werden, wenn das gesamte Reinerträgnis der Veranstaltung ausschließlich für gemeinnützige, mildtätige oder kirchliche Zwecke verwendet wird.
 (6) Die Treffer der von inländischen Gebietskörperschaften begebenen Anleihen, die mit einer Verlosung verbunden sind, sind gebührenfrei.
-Tarifpost
-18 Hypothekarverschreibungen
+Tarifpost 18
+Hypothekarverschreibungen
 (1) Hypothekarverschreibungen, wodurch zur
 Sicherstellung einer Verbindlichkeit eine Hypothek
 bestellt wird, nach dem Werte der Verbindlichkeit,
@@ -906,8 +906,8 @@ werden, so hat sich die Gebühr nach dem Werte der
 Hypothek, soweit dieser nicht durch vorhergehende
 Hypothekarsicherstellungen erschöpft ist, zu richten,
 sie beträgt jedoch mindestens ............................ S 120.-.
-Tarifpost
-19 Kreditverträge
+Tarifpost 19
+Kreditverträge
 (1) Kreditverträge, mit welchen den Kreditnehmern die Verfügung
 über einen bestimmten Geldbetrag eingeräumt wird, von der
 vereinbarten Kreditsumme,
@@ -952,8 +952,8 @@ vom Gesamtwerte der von jeder Partei übernommenen Leistungen.
 - 2. Vergleiche mit Versicherungsunternehmungen über Ansprüche aus Kranken- oder Schadensversicherungsverträgen;
 - 3. Vergleiche, die mit einem Sozialhilfeträger über Ersatzansprüche abgeschlossen werden;
 - 4. Vergleiche mit dem Bundesminister für Finanzen namens des Bundes über Ansprüche aus Haftungen nach dem Ausfuhrförderungsgesetz 1964.
-Tarifpost
-21 Zessionen
+Tarifpost 21
+Zessionen
 (1) Zessionen oder Abtretungen überhaupt von Schuldforderungen
 oder anderen Rechten
 1. im allgemeinen vom Entgelt ........................ 0,8 vH;
@@ -970,8 +970,8 @@ Forderungen zur Erfüllung eines Factoringvertrages, in dem eine gemäß § 33 T
 soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1964 übernommen hat;
 - 5. Zessionen von Forderungen, für die der Bundesminister für
 Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1964 übernommen hat, an den Bund nach Eintritt eines Haftungsfalles.
-Tarifpost
-22 Wechsel
+Tarifpost 22
+Wechsel
 (1) Im Inland oder Ausland ausgestellte, gezogene und eigene Wechsel, sowohl mit bestimmter Zahlungsfrist als auch auf Sicht oder auf eine bestimmte Zeit nach Sicht unterliegen der Gebühr von 1/8 v. H. der Wechselsumme.
 (2) Alle Vervielfältigungen eines Wechsels (Secunda, Tertia usw.) sowie alle girierten Wechselkopien unterliegen derselben Gebühr wie das erste Exemplar. Ebenso unterliegt jede schriftliche Prolongation eines Wechsels der gleichen Gebühr wie der Wechsel.
 (3) Die einem Wechsel beigesetzten Einverleibungsbewilligungen und Hypothekarverschreibungen unterliegen den in den Tarifposten 12 und 18 festgesetzten Gebühren. Alle sonstigen wechselrechtlichen Zusätze sind gebührenfrei.
