@@ -562,7 +562,7 @@ Verweisungen
 § 32c. Auf Lenker von Kraftfahrzeugen, die auf Grund der Ausnahmebestimmung des Art. II Abs. 1 der 15. Kraftfahrgesetz-Novelle, BGBl. Nr. 456/1993, noch nicht mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 ausgerüstet sind, ist § 28 Abs. 1b Z 2 bis zum 31. Dezember 1994 nicht anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12112121","since":"1996-08-21","amended_by":"BGBl. Nr. 417/1996"} -->
+<!-- {"label":"§ 33","id":"NOR12113178","since":"1997-01-11","amended_by":"BGBl. I Nr. 8/1997"} -->
 
 Inkrafttreten und Vollziehung
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
@@ -572,6 +572,7 @@ Inkrafttreten und Vollziehung
 (1d) Die §§ 3 Abs. 1, 4 Abs. 1 bis 6, 8 und 9, 4a, 4b, 4c, 5, 5a, 6 Abs. 1 und 1a, 8 Abs. 5, 9, 12 Abs. 2a und 2b, 13, 14, 15, 15a bis 15e, 16, 17 Abs. 1, 2, 5, 6 und Überschrift, 18 Abs. 1 und 2, 19 Abs. 3, 20 Abs. 1 erster Halbsatz, 25, 26, 27 Abs. 2, 28, 32a, 32b, 32c und 33 Abs. 2, in der Fassung des Bundesgesetzes BGBl. Nr. 446/1994 treten mit 1. Juli 1994 in Kraft. Mit diesem Tag tritt auch § 19 Abs. 4 außer Kraft. Verordnungen gemäß § 15e können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch frühestens gemeinsam mit § 15e in Kraft.
 (1e) § 24 in der Fassung des Bundesgesetzes BGBl. Nr. 446/1994 tritt mit 1. Jänner 1995 in Kraft.
 (1f) § 4 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. Nr. 417/1996 tritt mit 1. Juli 1996 in Kraft.
+(1g) § 1 Abs. 2 Z 10 und 11, § 9 Abs. 2 und 3, § 20 Abs. 1, § 23, § 27 Abs. 2, § 28 Abs. 1 Z 1, 2 und 7, § 29 Abs. 2 und § 32b in der Fassung des Bundesgesetzes BGBl. I Nr. 8/1997 treten mit 1. Jänner 1997 in Kraft. § 19 tritt mit Ablauf des 31. Dezember 1996 außer Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (3) Die Bestimmungen des § 3 werden für Arbeitnehmer, auf die die Sonderbestimmungen des Abschnittes 6 Anwendung finden, wirksam, wenn eine Arbeitszeitverkürzung für den überwiegenden Teil der Arbeitnehmer in öffentlichen Heil- und Pflegeanstalten (Krankenanstalten) der Gebietskörperschaften erfolgt ist. Dieser Zeitpunkt ist durch Kundmachung des Bundesministers für soziale Verwaltung festzustellen.
 (4) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
