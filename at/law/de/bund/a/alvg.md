@@ -337,7 +337,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 ## Art. 2 § 21
 <!-- {"label":"Art. 2 § 21","id":"NOR40002168","since":"2000-01-01","amended_by":"BGBl. II Nr. 451/1999"} -->
 
-§ 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen die nach den vorstehenden Sätzen heranzuziehenden Jahresbeitragsgrundlagen nicht vor, so sind jeweils die letzten vorliegenden Jahresbeitragsgrundlagen eines vorhergehenden Jahres heranzuziehen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen, in denen eine Herabsetzung der Arbeitszeit im Sinne des § 27 Abs. 1 oder der Bezug von Karenz(urlaubs)geld bei Teilzeitbeschäftigung oder eine Beschäftigung neben einer Gleitpension (§ 253c ASVG) vorliegt, bleiben außer Betracht. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung des Arbeitslosengeldes älter als ein Jahr, so sind diese mit dem/den Aufwertungsfaktor/en gemäß § 108 Abs. 4 ASVG des betreffenden Jahres/der betreffenden Jahre aufzuwerten.
+§ 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen die nach den vorstehenden Sätzen heranzuziehenden Jahresbeitragsgrundlagen nicht vor, so sind jeweils die letzten vorliegenden Jahresbeitragsgrundlagen eines vorhergehenden Jahres heranzuziehen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen, in denen der Bezug von Karenz(urlaubs)geld bei Teilzeitbeschäftigung enthalten ist, bleiben außer Betracht. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung des Arbeitslosengeldes älter als ein Jahr, so sind diese mit dem/den Aufwertungsfaktor/en gemäß § 108 Abs. 4 ASVG des betreffenden Jahres/der betreffenden Jahre aufzuwerten.
 (2) Liegen noch keine Jahresbeitragsgrundlagen vor, so ist für die Festsetzung der Lohnklasse das Entgelt der letzten sechs Kalendermonate vor der Geltendmachung des Arbeitslosengeldes heranzuziehen. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Abs. 1 fünfter und sechster Satz ist anzuwenden.
 (3) Als Grundbetrag des Arbeitslosengeldes gebührt täglich:
 | Lohnklasse | bei einem Arbeitsverdienst | Grundbetrag täglich |
@@ -620,8 +620,22 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 | monatlich über 38 309 bis 38 574 | 468,00 |
 | 139 | wöchentlich über 8 918 bis 8 980 |
 | monatlich über 38 574 bis 38 839 | 469,30 |
-| 140 | wöchentlich über 8 980 |
-| monatlich über 38 839 | 470,60 |
+| 140 | wöchentlich über 8 980 bis 9 042 |
+| monatlich über 38 839 bis 39 104 | 470,60 |
+| 141 | wöchentlich über 9 042 bis 9 104 |
+| monatlich über 39 104 bis 39 369 | 473,50 |
+| 142 | wöchentlich über 9 104 bis 9 166 |
+| monatlich über 39 369 bis 39 634 | 476,40 |
+| 143 | wöchentlich über 9 166 bis 9 228 |
+| monatlich über 39 634 bis 39 899 | 478,10 |
+| 144 | wöchentlich über 9 228 bis 9 290 |
+| monatlich über 39 899 bis 40 164 | 481,00 |
+| 145 | wöchentlich über 9 290 bis 9 352 |
+| monatlich über 40 164 bis 40 429 | 482,70 |
+| 146 | wöchentlich über 9 352 bis 9 414 |
+| monatlich über 40 429 bis 40 694 | 485,60 |
+| 147 | wöchentlich über 9 414 |
+| monatlich über 40 694 | 488,50 |
 (4) Der Bundesminister für Arbeit und Soziales hat die Lohnklassentabelle wie folgt zu ändern bzw. zu ergänzen:
 - 1. Bei Erhöhung der für den Arbeitslosenversicherungsbeitrag maßgeblichen Höchstbeitragsgrundlage (§ 2 Abs. 1 AMPFG) ist die Lohnklassentabelle mit folgenden Wirksamkeitsbeginn zu ergänzen:
   - a) wenn der Beitragszeitraum Kalendermonate umfaßt, drei Jahre nach Wirksamwerden der Erhöhung dieser Höchstbeitragsgrundlage;
@@ -634,7 +648,7 @@ Hiebei ist der monatliche Arbeitsverdienst von Lohnklasse zu Lohnklasse jeweils 
 - 1. War der Arbeitslose nach seiner Beschäftigung im Ausland mindestens vier Wochen im Inland beschäftigt, so ist das im Inland erzielte Entgelt maßgeblich.
 - 2. War der Arbeitslose nach seiner Beschäftigung im Ausland weniger als vier Wochen im Inland beschäftigt, so ist das Entgelt maßgeblich, das am Wohnort oder Aufenthaltsort des Arbeitslosen für eine Beschäftigung üblich ist, die der Beschäftigung, die er zuletzt im Ausland ausgeübt hat, gleichwertig oder vergleichbar ist.
 - 3. War der Arbeitslose Grenzgänger, so ist das im Ausland erzielte Entgelt maßgeblich.
-(8) Abweichend von Abs. 1 ist ein für den Anspruch auf Arbeitslosengeld herangezogenes Entgelt auch bei weiteren Ansprüchen auf Arbeitslosengeld so lange heranzuziehen, bis entweder arbeitslosenversicherungspflichtige Beschäftigungszeiten mit einer Gesamtdauer von 26 Wochen vorliegen oder sich ein höheres maßgebliches Entgelt ergibt. War im Zeitpunkt des Eintrittes der Arbeitslosigkeit bei Männern das 50., bei Frauen das 45. Lebensjahr vollendet, so ist das hiebei für den Anspruch auf Arbeitslosengeld herangezogene Entgelt auch bei weiteren Ansprüchen auf Arbeitslosengeld so lange heranzuziehen, bis sich ein höheres maßgebliches Entgelt ergibt.
+(8) Abweichend von Abs. 1 ist ein für den Anspruch auf Arbeitslosengeld herangezogenes Entgelt auch bei weiteren Ansprüchen auf Arbeitslosengeld so lange heranzuziehen, bis entweder arbeitslosenversicherungspflichtige Beschäftigungszeiten mit einer Gesamtdauer von 26 Wochen vorliegen oder sich ein höheres maßgebliches Entgelt ergibt. Hat ein Arbeitsloser das 45. Lebensjahr vollendet, so ist ein für den Anspruch auf Arbeitslosengeld herangezogenes Entgelt auch bei weiteren Ansprüchen auf Arbeitslosengeld so lange heranzuziehen, bis sich ein höheres maßgebliches Entgelt ergibt.
 (9) Wurde ein Bezug des Arbeitslosengeldes gemäß § 18 Abs. 2 lit. c oder Abs. 5 vor mehr als zwei Jahren zuerkannt, so ist der Grundbetrag dieses Arbeitslosengeldes mit Wirkung vom 1. Jänner eines jeden darauffolgenden Jahres mit dem Anpassungsfaktor des betreffenden Kalenderjahres (§ 108f ASVG) zu vervielfachen.
 (10) Besteht der Leistungsanspruch nur auf Grund einer Rahmenfristerstreckung um Zeiträume, für die der Versicherte einen Sicherungsbeitrag entrichtet hat, so darf der tägliche Grundbetrag der Leistung mit keinem höheren Betrag als einem Dreißigstel des Ausgleichszulagenrichtsatzes (§ 293 Abs. 1 lit. a sublit. bb ASVG) festgesetzt werden.
 
