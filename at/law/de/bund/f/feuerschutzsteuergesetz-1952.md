@@ -73,11 +73,12 @@ Vollzug.
 (BGBl. Nr. 57/1948, Art. II lit. f.)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12052211","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
+<!-- {"label":"§ 9","id":"NOR12052325","since":"1993-04-21","amended_by":"BGBl. Nr. 254/1993"} -->
 
 Inkrafttreten.
 § 9. (1) Das Gesetz ist in seiner ursprünglichen Fassung am 1. April 1942 in Kraft getreten. Die durch die Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, bewirkten Änderungen sind am 1. April 1948 wirksam geworden.
 (2) § 6 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 ist ab dem 1. Jänner 1993 anzuwenden.
 (3) Die §§ 1 Abs. 4 und 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
+(4) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993 tritt mit 1. Mai 1993 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
