@@ -476,11 +476,11 @@ Anklageberechtigung
 § 42. Wird gegen ein periodisches Medium eine strafbare Handlung gegen die Ehre gerichtet, ohne daß erkennbar ist, auf welche Person der Angriff abzielt, so ist der Herausgeber berechtigt, die Anklage zu erheben.
 
 ## Art. 1 § 43
-<!-- {"label":"Art. 1 § 43","id":"NOR12010123","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 43","id":"NOR40010122","since":"2000-08-09","amended_by":"BGBl. I Nr. 75/2000"} -->
 
 Sechster Abschnitt
 Bibliotheksstücke
-Anbietungs- und Ablieferungspflicht
+Anbietungs- und Ablieferungspflicht bei Druckwerken
 § 43. (1) Von jedem Druckwerk, das im Inland verlegt wird oder erscheint, hat der Medieninhaber (Verleger) eine durch Verordnung zu bestimmende Anzahl von Stücken
 - 1. an die Österreichische Nationalbibliothek und an die durch Verordnung zu bestimmenden Universitäts-, Studien- oder Landesbibliotheken abzuliefern und
 - 2. der Parlamentsbibliothek und der Administrativen Bibliothek des Bundeskanzleramtes anzubieten und, wenn diese das binnen einem Monat verlangen, auf eigene Kosten zu übermitteln.
@@ -578,6 +578,13 @@ ARTIKEL VI
 (6) Auf Veröffentlichungen in einem Medium, die vor Ablauf des 31. Dezember 1981 erfolgt sind, sind die §§ 29 Abs. 2 und 30 des Bundesgesetzes vom 7. April 1922, BGBl. Nr. 218, über die Presse in der geltenden Fassung weiterhin anzuwenden, sofern die Veröffentlichung den Tatbestand der Verleumdung, der üblen Nachrede oder der Verspottung herstellt.
 (7) Die §§ 29 bis 32, 36, 37 und 39 bis 41 dieses Bundesgesetzes sind auch auf die im Zeitpunkt dessen Inkrafttretens bereits anhängigen Verfahren mit der Maßgabe anzuwenden, daß die Änderungen der Zuständigkeit der Gerichte durch dieses Bundesgesetz auf bereits anhängige Strafverfahren keinen Einfluß haben.
 (8) Mit Inkrafttreten dieses Bundesgesetzes sind Strafverfahren, die nach dem § 19 Abs. 2 oder § 22 (im Hinblick auf eine Verletzung des § 20) des Bundesgesetzes vom 7. April 1922, BGBl. Nr. 218, über die Presse geführt werden, ohne Rücksicht auf den Stand des Verfahrens einzustellen.
+
+## Art. 6a
+<!-- {"label":"Art. 6a","id":"NOR40010126","since":"2000-08-09","amended_by":"BGBl. I Nr. 75/2000"} -->
+
+Artikel VIa
+Schlussbestimmungen zu Novellen
+Art. I §§ 43a, 44 und 45 sowie Art. VII in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2000 treten mit 1. September 2000 in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12160097","since":"1997-08-20"} -->
