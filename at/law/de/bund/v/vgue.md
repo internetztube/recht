@@ -86,7 +86,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (4) Sonstige besondere Untersuchungen gemäß Abs. 1 und 3 dürfen nur von Ärzten/Ärztinnen vorgenommen werden, die den Anforderungen für Arbeitsmediziner gemäß § 79 Abs. 2 ASchG entsprechen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40001626","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40054470","since":"2004-07-24","amended_by":"BGBl. II Nr. 306/2004"} -->
 
 **Gemeinsame Bestimmungen**
 § 6. (1) Bei Aufnahme der Tätigkeit dürfen Eignungsuntersuchungen höchstens zwei Monate zurückliegen.
@@ -94,7 +94,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (3) Eignungs- und Folgeuntersuchungen gemäß § 49 ASchG, Untersuchungen der Hörfähigkeit gemäß § 50 ASchG und sonstige besondere Untersuchungen gemäß § 51 ASchG sind in dem in Anlage 2 (Untersuchungsrichtlinien) festgelegten Umfang durchzuführen.
 (4) Bei Durchführung der Untersuchungen ist nach den anerkannten Regeln der Arbeitsmedizin vorzugehen.
 (5) Werden zu Teilbereichen der Untersuchungen andere Ärzte/Ärztinnen oder Labors herangezogen, so sind die Ergebnisse dieser Teiluntersuchungen bei der Beurteilung zu berücksichtigen.
-(6) Bei Eignungs- und Folgeuntersuchungen sind zur Vereinheitlichung der Anamnese, des Untersuchungsganges und der Befundermittlung die vom Bundesministerium für Arbeit, Gesundheit und Soziales vorgeschriebenen Untersuchungsformulare, die jenen von der Staatsdruckerei bisher herausgegebenen Formularen entsprechen, zu verwenden. Diese können auch elektronisch hergestellt werden, sofern sie den Untersuchungsformularen inhaltlich entsprechen und gut lesbar sind.
+(6) Bei Eignungs- und Folgeuntersuchungen sind zur Vereinheitlichung der Anamnese, des Untersuchungsganges und der Befundermittlung die auf der Website des Bundesministeriums für Wirtschaft und Arbeit (www.bmwa.gv.at) zum Download zur Verfügung stehenden Untersuchungsformulare zu verwenden. Es können auch Untersuchungsformulare verwendet werden, die diesen inhaltlich entsprechen und gut lesbar sind.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12112426","since":"1997-03-01"} -->
@@ -126,22 +126,21 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 ASchG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40035724","since":"2002-09-21","amended_by":"BGBl. II Nr. 343/2002"} -->
+<!-- {"label":"§ 11","id":"NOR40054471","since":"2004-07-24","amended_by":"BGBl. II Nr. 306/2004"} -->
 
 **Schlußbestimmungen**
 § 11. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
 (2) Die übrigen Bestimmungen dieser Verordnung treten mit 1. März 1997 in Kraft.
 (3) § 5 Abs. 1 Z 2 tritt mit Inkrafttreten einer Verordnung über die Verwendung biologischer Arbeitsstoffe in Kraft.
-(4) Hinsichtlich der Untersuchungen auf Einwirkungen im Sinne von § 2 Abs. 1 Z 15 und 16 wird abweichend von Anlage 2 geregelt, daß bei Röntgenaufnahmen das Erfordernis der Erstellung eines Großformats bis 31. Dezember 1998 entfallen kann.
-(5) Gemäß § 125 Abs. 8 ASchG wird festgestellt, daß mit Inkrafttreten dieser Verordnung die gemäß § 112 Abs. 2 Z 1 ASchG als Bundesgesetz in Geltung stehenden § 2 Abs. 2 und 3, § 3 Abs. 1 bis 3, Abs. 4 erster Satz, Abs. 5 und 9, § 4 Abs. 1 letzter Satz, Abs. 2 erster bis dritter Satz und Abs. 3 erster Satz sowie die Anlage der Verordnung über die gesundheitliche Eignung von Arbeitnehmern für bestimmte Tätigkeiten, BGBl. Nr. 39/1974, außer Kraft treten.
-(6) § 2 Abs. 1 Z 1 und 3, § 2 Abs. 1 Z 14, § 2 Abs. 3, § 3 Abs. 1 Z 2, § 3 Abs. 2, § 4 Abs. 1, § 6 Abs. 6, § 10, § 11 (Anm.: Überschrift fehlt) Abs. 5, 6, 7 und 8 sowie Anlage 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 412/1999 treten mit 1. Jänner 2000 in Kraft.
-(7) Folgende gemäß § 195 Abs. 1 des Mineralrohstoffgesetzes (MinroG), BGBl. I Nr. 38/1999, als Bundesgesetz weitergeltende Bestimmungen, die ausschließlich Belange des Arbeitnehmerschutzes regeln, treten mit Inkrafttreten dieser Verordnung außer Kraft:
+(4) Gemäß § 125 Abs. 8 ASchG wird festgestellt, daß mit Inkrafttreten dieser Verordnung die gemäß § 112 Abs. 2 Z 1 ASchG als Bundesgesetz in Geltung stehenden § 2 Abs. 2 und 3, § 3 Abs. 1 bis 3, Abs. 4 erster Satz, Abs. 5 und 9, § 4 Abs. 1 letzter Satz, Abs. 2 erster bis dritter Satz und Abs. 3 erster Satz sowie die Anlage der Verordnung über die gesundheitliche Eignung von Arbeitnehmern für bestimmte Tätigkeiten, BGBl. Nr. 39/1974, außer Kraft treten.
+(5) § 2 Abs. 1 Z 1 und 3, § 2 Abs. 1 Z 14, § 2 Abs. 3, § 3 Abs. 1 Z 2, § 3 Abs. 2, § 4 Abs. 1, § 6 Abs. 6, § 10, § 11 (Anm.: Überschrift fehlt) Abs. 5, 6, 7 und 8 sowie Anlage 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 412/1999 treten mit 1. Jänner 2000 in Kraft.
+(6) Folgende gemäß § 195 Abs. 1 des Mineralrohstoffgesetzes (MinroG), BGBl. I Nr. 38/1999, als Bundesgesetz weitergeltende Bestimmungen, die ausschließlich Belange des Arbeitnehmerschutzes regeln, treten mit Inkrafttreten dieser Verordnung außer Kraft:
 - 1. § 15 Abs. 2, § 16, § 27 Abs. 1 letzter Satz und Anlage 1 der Bergpolizeiverordnung über das Grubenrettungswesen, BGBl. Nr. 21/1972, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975,
 - 2. §§ 288, 326, 326a, 326b und 327 der Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, in der Fassung der Verordnungen BGBl. Nr. 185/1969, 22/1972, 12/1984, 53/1995, BGBl. II Nr. 108/1997 und BGBl. II Nr. 134/1997 sowie der Bundesgesetze BGBl. Nr. 259/1975, 355/1990 und 518/1995,
 - 3. Staubschädenbekämpfungsverordnung, BGBl. Nr. 185/1954, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975.
-(8) Durch diese Verordnung wird hinsichtlich der Tätigkeit in mineralgewinnenden Betrieben Art. 8 der Richtlinie 92/104/EWG in österreichisches Recht umgesetzt.
-(9) § 5 Abs. 3 Z 2 und Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 343/2002 treten mit 1. August 2002 in Kraft.
-(10) § 3a und § 5 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 343/2002 sowie die Ergänzung des Inhaltsverzeichnisses der Anlage 2, Teil I um “Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau” und die Ergänzung der Anlage 2, Teil I um die Untersuchungsrichtlinien für die Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(7) Durch diese Verordnung wird hinsichtlich der Tätigkeit in mineralgewinnenden Betrieben Art. 8 der Richtlinie 92/104/EWG in österreichisches Recht umgesetzt.
+(8) § 5 Abs. 3 Z 2 und Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 343/2002 treten mit 1. August 2002 in Kraft.
+(9) § 3a und § 5 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 343/2002 sowie die Ergänzung des Inhaltsverzeichnisses der Anlage 2, Teil I um “Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau” und die Ergänzung der Anlage 2, Teil I um die Untersuchungsrichtlinien für die Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40035725","since":"2002-08-01","amended_by":"BGBl. II Nr. 343/2002"} -->
@@ -263,7 +262,7 @@ Biologische Arbeitsstoffe 1 Jahr
 *3) Ruß mit hohem Anteil an polycyclischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren ergibt, daß eine Gesundheitsgefährdung bestehen könnte.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40035726","since":"2002-10-01","amended_by":"BGBl. II Nr. 343/2002"} -->
+<!-- {"label":"Anl. 2","id":"NOR40054472","since":"2004-07-24","amended_by":"BGBl. II Nr. 306/2004"} -->
 
 Anlage 2
 zur Verordnung über die
@@ -350,7 +349,7 @@ ALA-U: 10 mg/l (Davis; Männer, Frauen 45 a)
 3.2.1. Bei Überschreiten bzw. Unterschreiten der angeführten Grenzwerte.
 3.2.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich bei Rostschutzarbeiten auf zwei Wochen, bei Spritzlackierarbeiten auf drei Monate, bei allen anderen Tätigkeiten auf sechs Wochen, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
 3.3. Nichteignung:
-Bei Überschreitung folgender Grenzwerte (Expositionskarenz bis zur Normalisierung der Werte für EPP, Blutblei und ALA-U):
+Bei Überschreitung folgender Grenzwerte (Expositionskarenz bis zur Normalisierung der Werte für Blutblei und ALA-U):
 3.3.1. Blut:
 Blutblei: 70 myg/100 ml (Männer, Frauen 45 a)
 45 myg/100 ml (Frauen ≤ 45 a)
@@ -583,7 +582,7 @@ Die Blutuntersuchung ist bei der Erstuntersuchung und alle sechs Monate durchzuf
 2.3. Harn:
 Die Harnuntersuchung ist am Ende der Arbeitswoche und kurz vor Ende der Arbeitsschicht durchzuführen (der Zeitpunkt der Untersuchung ist anzugeben).
 - - Spezifisches Gewicht
-- - Bis 30. Juni 1997 entweder Phenol oder t,t-Muconsäure, ab 1. Juli 1997: t,t-Muconsäure
+- - t,t-Muconsäure
 Für die t,t-Muconsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 ml/mg beträgt.
   - 3. Beurteilung:
 3.1. Eignung:
@@ -627,7 +626,7 @@ Kopfschmerzen, Schwindelgefühl, leichte Ermüdbarkeit, Merkfähigkeitsstörunge
 Die Blutuntersuchung ist bei der Erstuntersuchung und einmal jährlich durchzuführen:
 - Blutstatus (Hämoglobin, Leukozyten, Erythrozyten, Thrombozyten, Differentialblutbild)
 2.3. Harn:
-Diese Untersuchungen sind spätestens ab 1. 7. 1997 durchzuführen. Die Harnuntersuchung ist kurz vor Ende der Arbeitsschicht durchzuführen (der Zeitpunkt der Untersuchung ist anzugeben).
+Die Harnuntersuchung ist kurz vor Ende der Arbeitsschicht durchzuführen (der Zeitpunkt der Untersuchung ist anzugeben).
 - - Spezifisches Gewicht
 - - bei Toluolexposition: o-Cresol
 - - bei Xylolexposition: Methylhippursäure
@@ -710,7 +709,8 @@ Eosinophile: 1-4%
 Basophile: 0-1%
 Monozyten: 2-8%
 Lymphozyten: 20-40%
-Leberfunktionsprüfung: SGOT 30 U/I + SGPT 30 U/I + Gamma-GT 50 U/I
+Leberfunktionsprüfung: SGOT (AST) 60 U/I + SGPT (ALT) 60 U/I +
+Gamma-GT 100 U/I
 3.2. Eignung mit vorzeitiger Folgeuntersuchung:
 3.2.1. Bei Unterschreiten bzw. Überschreiten der Grenzwerte, bei positiver Webster Probe oder bei positivem Ergebnis der zytologischen Harnuntersuchung PAP III-IV.
 3.2.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
@@ -778,7 +778,8 @@ Neurologischer Status: Zu berücksichtigen sind: Motorik, Sensibilität, Verhalt
 3.1. Eignung:
 Als noch zulässige Grenzwerte sind anzusehen:
 3.1.1. Blut:
-Leberfunktionsprüfung: SGOT 30 U/I + SGPT 30 U/I + Gamma-GT 50 U/I
+Leberfunktionsprüfung: SGOT (AST) 60 U/I + SGPT (ALT) 60 U/I +
+Gamma-GT 100 U/I
 3.2. Eignung mit vorzeitiger Folgeuntersuchung:
 3.2.1. Bei Überschreiten der Grenzwerte im Blut.
 3.2.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
@@ -828,8 +829,7 @@ Das Erreichen der Leistungsgrenzwerte darf nicht dazu führen, daß routinemäß
 2.5. Harn:
 - - Sediment
 - - Kreatinin
-- - spätestens ab 1. Juli 1997: 2-Thioxothiazolidin-4-carbonsäure
-(TTCA)
+- - 2-Thioxothiazolidin-4-carbonsäure (TTCA)
 Für die TTCA-Bestimmung ist nur eine Harnprobe geeignet, deren Kreatininkonzentration 0,5 g/l ml/mg beträgt.
   - 3. Beurteilung:
 3.1. Eignung mit vorzeitiger Folgeuntersuchung:
@@ -879,7 +879,7 @@ es können auch Röntgenbilder, die diesen Anforderungen entsprechen und nicht �
 3.1. Eignung mit vorzeitiger Folgeuntersuchung:
 3.1.1. Eine wesentliche Beeinträchtigung der Lungenfunktion, die bei der Beurteilung der Eignung zu berücksichtigen ist, liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den Untersuchten maßgebenden Sollwert mit 20% unterschreitet bzw. den MEF tief 50-Sollwert mit 50% unterschreitet.
 Eine Nichteignung aus diesem Grund sollte jedoch erst nach kurzfristiger Kontrolle dieser Werte ausgesprochen werden. Auch ist auf Veränderungen der Lungenfunktionswerte gegenüber Werten vorangegangener Untersuchungen zu achten.
-3.1.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf ein Jahr, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
+3.1.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf ein Jahr, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist. Sofern eine vorzeitige Folgeuntersuchung lediglich auf Grund veränderter Lungenfunktionswerte erfolgt, ist die Lungenfunktionsprüfung durchzuführen, jedoch keine Röntgen-Aufnahme erforderlich.
 3.2. Nichteignung:
 Eine Eignung für die oben angeführten Tätigkeiten ist im allgemeinen nicht gegeben oder eingeschränkt bei:
 Mißbildungen, chronischen Entzündungen und Pleuraschwarten, Deformierungen des Brustkorbes oder der Wirbelsäule, nach Lungenoperationen oder Lungenverletzungen, chronisch-obstruktiver Bronchitis, Bronchialasthma, Emphysem, sonstigen Störungen der Lungenfunktion, aktiver Tuberkulose, ausgedehnten inaktiven Tuberkuloseformen, manifester oder vorzeitig zu erwartender Herzinsuffizienz, röntgenologisch eindeutiger Staublunge, anderen fibrotischen oder granulomatösen Veränderungen der Lunge, sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen. Eine röntgenologisch eindeutige Staublungenerkrankung liegt vor, wenn die im genannten Klassifikationsschema angeführten typischen Veränderungen erkennbar sind und der nach der Staubexposition in Betracht kommenden Staublungenerkrankungen zugeordnet werden können. Hinsichtlich der Silikose müssen auf der Röntgenaufnahme zumindest punktförmige Schatten (p-Form) in einer Durchsetzungsdichte (Streuung) von mindestens 2/1 oder 1/2 und in einer Verteilung auf mehr als ein Lungenfeld erkennbar sein, hinsichtlich der Asbestose unregelmäßige Streifenschatten (s, t-förmig) in einer Durchsetzungsdichte von zumindest 1/1 und in einer vorwiegend auf die Mittel- und Unterfelder beschränkten Verteilung erkennbar sein.
@@ -887,7 +887,7 @@ Mißbildungen, chronischen Entzündungen und Pleuraschwarten, Deformierungen des
 Schweißrauch oder Aluminiumstaub ausgesetzt sind
 - 1. Hinsichtlich der Untersuchung von Arbeitnehmer/innen, die einer Einwirkung von Schweißrauch oder Aluminiumstaub ausgesetzt sind, gelten die bei Einwirkung von quarz- oder asbesthaltigen Staub anzuwendenden Grundsätze (siehe dort).
 - 2. Bei Eignung mit vorzeitiger Folgeuntersuchung verkürzt sich der Zeitabstand zur Folgeuntersuchung auf ein Jahr, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
-Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch
+**Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch**
 Rohbaumwoll- oder Flachsstaub ausgesetzt sind
 - 1. Allgemeine Anamnese, Arbeitsanamnese, Beschwerden:
 Die Anamnese ist anhand beiliegenden speziellen standardisierten Fragebogens zu erheben (Muster siehe Teil IV).
@@ -908,7 +908,7 @@ Bei den Untersuchungen ist Großformat mit Hartstrahltechnik erforderlich; es k�
   - 3. Beurteilung:
 3.1. Eignung mit vorzeitiger Folgeuntersuchung:
 3.1.1. Eine Verkürzung des Untersuchungsintervalles ist bei Arbeitnehmer/innen, welche in der Anamnese über Beklemmungen und Kurzatmigkeit klagen, vorwiegend am ersten Tag einer Arbeitsunterbrechung (entspricht Stadium 1 der Klassifikation nach Schilling) oder regelmäßig an allen Arbeitstagen (entspricht Stadium 2 der Klassifikation nach Schilling) oder eine 1-Sekunden-Kapazität von weniger als 80% des Sollwertes aufweisen, angezeigt.
-3.1.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
+3.1.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist. Sofern eine vorzeitige Folgeuntersuchung lediglich auf Grund veränderter Lungenfunktionswerte erfolgt, ist die Lungenfunktionsprüfung durchzuführen, jedoch keine Röntgen-Aufnahme erforderlich.
 3.2. Nichteignung:
 Vor einer Nichteignungserklärung ist der Arbeitnehmer/die Arbeitnehmerin auch Ende der Woche einer Lungenfunktionsprüfung wie angeführt zu unterziehen.
 Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Rohbaumwoll- oder Flachsstaub verbunden sind, ist im allgemeinen nicht gegeben bei:
@@ -967,7 +967,8 @@ Es ist besonders zu achten auf: Magen-Darm-Beschwerden, Erkrankungen der Leber.
 3.1. Eignung:
 Als noch zulässige Grenzwerte sind anzusehen:
 3.1.1. Blut:
-Leberfunktionsprüfung: SGOT 30 U/I + GPT 30 U/I + Gamma-GT 50 U/I
+Leberfunktionsprüfung: SGOT (AST) 60 U/I + SGPT (ALT) 60 U/I +
+Gamma-GT 100 U/I
 3.2. Eignung mit vorzeitiger Folgeuntersuchung:
 3.2.1. Bei Überschreiten der Grenzwerte im Blut.
 3.2.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
@@ -1184,7 +1185,7 @@ Es ist besonders zu achten auf Hautekzeme.
 - - FEV 1
 - - MEF tief 50
 2.5. Bei unklaren Fällen wird eventuell zusätzlich eine Röntgenaufnahme des Thorax im Großformat (bzw. Berücksichtigung eines Röntgenbefundes nicht älter als ein Jahr) und eine Elektrophorese empfohlen.
-„Teil IV
+Teil IV
 **TABELLE 1**
 **Regressionsgleichungen**
 Männer: n = 4.928, 18 - 90 Jahre, 1,44 - 2,00 m
@@ -1246,7 +1247,7 @@ FEV tief 1 % FVC = 118.993-3.0320 H tief 2 -
 TLC = (1.2413 + 0.0036 A) VC s tief e = 1.36 s tief e (VC)
 H = Größe (m), A = Alter (J)
 r tief 2 = Bestimmheitsgrad, s tief e = Standardabweichung der
-Regression”
+Regression
 Standardisierter Fragebogen
 bei Einwirkung von Rohbaumwoll- oder Flachsstaub
 Name ........................ Versicherungsnummer .............
