@@ -91,13 +91,14 @@ Abgeordnete derselben wahlwerbenden Partei haben das Recht, sich in einem Klub z
 Jeder Abgeordnete, dessen Wahlschein in der Parlamentsdirektion hinterlegt ist, hat für die Dauer der jeweiligen Gesetzgebungsperiode so lange Sitz und Stimme im Nationalrat, als nicht seine Mitgliedschaft aus einem der im § 2 genannten Gründe erloschen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40264946","since":"1975-10-01"} -->
+<!-- {"label":"§ 10","id":"NOR12009341","since":"1979-10-01","amended_by":"BGBl. Nr. 302/1979"} -->
 
-**§ 10**
-(1) Die Abgeordneten können wegen der in Ausübung ihres Berufes geschehenen Abstimmungen niemals, wegen der in diesem Beruf gemachten mündlichen Äußerungen nur vom Nationalrat verantwortlich gemacht werden.
-(2) Kein Abgeordneter darf wegen einer strafbaren Handlung — den Fall der Ergreifung auf frischer Tat bei Verübung eines Verbrechens ausgenommen — ohne Zustimmung des Nationalrates verhaftet oder sonst behördlich verfolgt werden. Der Nationalrat hat über ein Ersuchen der zur Verfolgung berufenen Behörde um Zustimmung zur Verhaftung oder sonstigen behördlichen Verfolgung eines Abgeordneten binnen sechs Wochen zu beschließen. Beschließt der Nationalrat innerhalb dieser Frist, dem Ersuchen nicht stattzugeben, so ist die Verfolgung gemäß Art. 57 Abs. 2 B-VG auf die Dauer der Gesetzgebungsperiode aufzuschieben; andernfalls darf die Verhaftung oder sonstige behördliche Verfolgung stattfinden. Die tagungsfreie Zeit wird weder in diese Frist noch in die Verjährungszeit eingerechnet.
-(3) Im Fall der Ergreifung auf frischer Tat bei Verübung eines Verbrechens hat die Behörde dem Präsidenten des Nationalrates sogleich die geschehene Verhaftung bekanntzugeben. Wenn es der Nationalrat oder in der tagungsfreien Zeit der mit diesen Angelegenheiten betraute ständige Ausschuß (Immunitätsausschuß) verlangt, muß die Haft aufgehoben oder die Verfolgung überhaupt auf die Dauer der Gesetzgebungsperiode aufgeschoben werden.
-(4) Die Immunität der Abgeordneten (Abs. 1 bis 3) endigt mit dem Tag des Zusammentrittes des neugewählten Nationalrates, bei Organen des Nationalrates, deren Funktion über diesen Zeitpunkt hinausgeht, mit dem Erlöschen dieser Funktion.
+§ 10. (1) Die Abgeordneten dürfen wegen der in Ausübung ihres Berufes geschehenen Abstimmungen niemals, wegen der in diesem Beruf gemachten mündlichen oder schriftlichen Äußerungen nur vom Nationalrat verantwortlich gemacht werden.
+(2) Die Abgeordneten dürfen wegen einer strafbaren Handlung — den Fall der Ergreifung auf frischer Tat bei Verübung eines Verbrechens ausgenommen — nur mit Zustimmung des Nationalrates verhaftet werden. Desgleichen bedürfen Hausdurchsuchungen bei Abgeordneten der Zustimmung des Nationalrates.
+(3) Ansonsten dürfen Abgeordnete ohne Zustimmung des Nationalrates wegen einer strafbaren Handlung nur dann behördlich verfolgt werden, wenn diese offensichtlich in keinem Zusammenhang mit der politischen Tätigkeit des betreffenden Abgeordneten steht. Die Behörde hat jedoch eine Entscheidung des Nationalrates über das Vorliegen eines solchen Zusammenhanges einzuholen, wenn dies der betreffende Abgeordnete oder ein Drittel der Mitglieder des mit diesen Angelegenheiten betrauten ständigen Ausschusses verlangt. Im Falle eines solchen Verlangens hat jede behördliche Verfolgungshandlung sofort zu unterbleiben oder ist eine solche abzubrechen. Entscheidet der Nationalrat, daß ein Zusammenhang mit der politischen Tätigkeit des betreffenden Abgeordneten besteht, hat er gleichzeitig über seine Zustimmung zur behördlichen Verfolgung des betreffenden Abgeordneten zu beschließen.
+(4) Die Zustimmung des Nationalrates gilt in allen diesen Fällen als erteilt, wenn der Nationalrat über ein entsprechendes Ersuchen der zur Verfolgung berufenen Behörde nicht innerhalb von acht Wochen entschieden hat.
+(5) Im Falle der Ergreifung auf frischer Tat bei Verübung eines Verbrechens hat die Behörde dem Präsidenten des Nationalrates sogleich die geschehene Verhaftung bekanntzugeben. Wenn es der Nationalrat oder in der tagungsfreien Zeit der mit diesen Angelegenheiten betraute ständige Ausschuß verlangt, muß die Haft aufgehoben oder die Verfolgung überhaupt unterlassen werden.
+(6) Die Immunität der Abgeordneten endigt mit dem Tag des Zusammentrittes des neugewählten Nationalrates, bei Organen des Nationalrates, deren Funktion über diesen Zeitpunkt hinausgeht, mit dem Erlöschen dieser Funktion.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12008315","since":"1975-10-01"} -->
@@ -127,16 +128,17 @@ Jeder Abgeordnete, dessen Wahlschein in der Parlamentsdirektion hinterlegt ist, 
 (6) Schriftliche Ausfertigungen, die vom Nationalrat ausgehen, sind vom Präsidenten und einem Schriftführer zu unterzeichnen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40264947","since":"1975-10-01"} -->
+<!-- {"label":"§ 14","id":"NOR12009342","since":"1979-10-01","amended_by":"BGBl. Nr. 302/1979"} -->
 
-**§ 14**
+§ 14
 (1) Der Präsident übt das Hausrecht im Parlamentsgebäude aus und erläßt nach Beratung in der Präsidialkonferenz die Hausordnung.
 (2) Er erstellt im Einvernehmen mit dem Zweiten und dem Dritten Präsidenten den Voranschlag für den Nationalrat und übermittelt ihn samt Anlagen und Erläuterungen dem Bundesminister für Finanzen. Der Präsident verfügt über die den Nationalrat betreffenden finanzgesetzlichen Ansätze des Bundesvoranschlages.
-(3) Die Ernennung der Bediensteten der Parlamentsdirektion steht dem Präsidenten des Nationalrates zu. Ihm kommen auch alle übrigen Befugnisse in Personalangelegenheiten dieser Bediensteten zu; er ist insoweit oberstes Verwaltungsorgan und übt diese Befugnisse allein aus.
+(3) Dem Präsidenten des Nationalrates stehen insbesondere auch die Ernennung der Bediensteten der Parlamentsdirektion und alle übrigen Befugnisse in Personalangelegenheiten dieser Bediensteten zu.
 (4) Die Bediensteten der Parlamentsdirektion werden hinsichtlich ihrer Stellung, ihrer Pflichten und Rechte den übrigen Bundesbediensteten gleichgehalten.
-(5) Dem Präsidenten obliegt die Vorsorge für den Stenographendienst und allfällige andere Aufnahmen von den Verhandlungen (Ton- und Bildaufnahmen).
-(6) Am Beginn jeder Gesetzgebungsperiode und nach größeren Veränderungen auch während einer solchen veranlaßt der Präsident die Herausgabe einer Liste der Abgeordneten durch die Parlamentsdirektion. Diese Liste hat neben dem Namen des jeweiligen Abgeordneten folgende Angaben zu enthalten: in welchem Wahlkreis (Wahlkreisverband) er gewählt wurde, welchem Klub er angehört und schließlich seine Wohn- beziehungsweise Postanschrift. Die Aufnahme weiterer Angaben kann der Präsident nach Beratung in der Präsidialkonferenz verfügen.
-(7) Andere Veröffentlichungen sind dem Präsidenten anheimgestellt, wobei er einen Beschluß des Nationalrates einholen kann.
+(5) Bei der Vollziehung der dem Präsidenten des Nationalrates nach Art. 30 B-VG zustehenden Verwaltungsangelegenheiten ist dieser oberstes Verwaltungsorgan und übt diese Befugnisse allein aus. Die Erlassung von Verordnungen steht dem Präsidenten des Nationalrates insoweit zu, als diese ausschließlich im Art. 30 B-VG geregelte Verwaltungsangelegenheiten betreffen.
+(6) Dem Präsidenten obliegt die Vorsorge für den Stenographendienst und allfällige andere Aufnahmen von den Verhandlungen (Ton- und Bildaufnahmen).
+(7) Am Beginn jeder Gesetzgebungsperiode und nach größeren Veränderungen auch während einer solchen veranlaßt der Präsident die Herausgabe einer Liste der Abgeordneten durch die Parlamentsdirektion. Diese Liste hat neben dem Namen des jeweiligen Abgeordneten folgende Angaben zu enthalten: in welchem Wahlkreis (Wahlkreisverband) er gewählt wurde, welchem Klub er angehört und schließlich seine Wohn- beziehungsweise Postanschrift. Die Aufnahme weiterer Angaben kann der Präsident nach Beratung in der Präsidialkonferenz verfügen.
+(8) Andere Veröffentlichungen sind dem Präsidenten anheimgestellt, wobei er einen Beschluß des Nationalrates einholen kann.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12008318","since":"1975-10-01"} -->
@@ -182,7 +184,7 @@ Die Ordner unterstützen den Präsidenten bei der Leitung der Verhandlungen und 
 (4) Der Nationalrat sowie dessen Ausschüsse und deren Unterausschüsse können die Anwesenheit des Präsidenten und des Vizepräsidenten des Rechnungshofes verlangen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40264960","since":"1975-10-01"} -->
+<!-- {"label":"§ 21","id":"NOR40264961","since":"1979-10-01","amended_by":"BGBl. Nr. 302/1979"} -->
 
 **V. Gegenstände der Verhandlung**
 **§ 21**
@@ -195,7 +197,7 @@ Einsprüche des Bundesrates;
 Berichte der vom Nationalrat oder von Nationalrat und Bundesrat in internationale parlamentarische Organisationen entsendeten Delegationen;
 Berichte der Bundesregierung und ihrer Mitglieder;
 Berichte des Rechnungshofes und Bundesrechnungsabschlüsse;
-Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und Mitteilungen von Behörden gemäß § 10 Abs. 3;
+Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und Abs. 3 erster Satz, Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des § 10 Abs. 3 und Mitteilungen von Behörden gemäß § 10 Abs. 5;
 Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG;
 Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates;
 Petitionen.
@@ -216,13 +218,13 @@ Wahlen.
 Die im § 21 angeführten Gegenstände der Verhandlung mit Ausnahme der Petitionen gelten als Bestandteile der Verhandlungen in den öffentlichen Sitzungen des Nationalrates (Art. 33 B-VG). Dasselbe gilt für die Berichte der Ausschüsse beziehungsweise Minderheitsberichte.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40264962","since":"1975-10-01"} -->
+<!-- {"label":"§ 23","id":"NOR40264963","since":"1979-10-01","amended_by":"BGBl. Nr. 302/1979"} -->
 
 **§ 23**
 (1) Nach Einlangen von Vorlagen der Bundesregierung, Gesetzesanträgen des Bundesrates, Volksbegehren, Einsprüchen des Bundesrates, Berichten parlamentarischer Delegationen, Berichten der Bundesregierung und ihrer Mitglieder, Berichten des Rechnungshofes beziehungsweise Bundesrechnungsabschlüssen sowie schriftlichen Anfragen und schriftlichen Anfragebeantwortungen verfügt der Präsident deren Vervielfältigung sowie Verteilung an die Abgeordneten.
 (2) Der Präsident kann von der Vervielfältigung von Verhandlungsgegenständen beziehungsweise von Teilen von Verhandlungsgegenständen nach Rücksprache mit den Mitgliedern der Präsidialkonferenz ausnahmsweise absehen, wenn dies die gebotene Rücksicht auf eine sparsame und zweckmäßige Verwaltung notwendig erscheinen läßt. Er hat jedoch in jedem dieser Fälle zu verfügen, daß die gesamte Vorlage in der Parlamentsdirektion zur Einsichtnahme aufliegt.
-(3) Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und Mitteilungen von Behörden gemäß § 10 Abs. 3, Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG, Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates, Zuschriften über die Ernennung von Mitgliedern der Bundesregierung und von Staatssekretären sowie Petitionen werden nicht vervielfältigt und verteilt.
-(4) Die schriftlich eingelangten Verhandlungsgegenstände — mit Ausnahme der Selbständigen Anträge von Ausschüssen sowie der Berichte von Untersuchungsausschüssen und des Hauptausschusses – sind in den Sitzungen des Nationalrates bekanntzugeben. Diese Mitteilungen (§ 49 Abs. 1 oder 2) haben bei den gemäß Abs. 1 beziehungsweise § 26 Abs. 6 zu vervielfältigenden und zu verteilenden Verhandlungsgegenständen in der auf die Verteilung nächstfolgenden Sitzung, bei den im Abs. 3 aufgezählten Verhandlungsgegenständen in der auf das Einlangen folgenden Sitzung zu erfolgen.
+(3) Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und Abs. 3 erster Satz, Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des § 10 Abs. 3 und Mitteilungen von Behörden gemäß § 10 Abs. 5, Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG, Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates, Zuschriften über die Ernennung von Mitgliedern der Bundesregierung und von Staatssekretären sowie Petitionen werden nicht vervielfältigt und verteilt.
+(4) Die schriftlich eingelangten Verhandlungsgegenstände — mit Ausnahme der Selbständigen Anträge von Ausschüssen sowie der Berichte von Untersuchungsausschüssen und des Hauptausschusses — sind in den Sitzungen des Nationalrates bekanntzugeben. Diese Mitteilungen (§ 49 Abs. 1 oder 2) haben bei den gemäß Abs. 1 beziehungsweise § 26 Abs. 6 zu vervielfältigenden und zu verteilenden Verhandlungsgegenständen in der auf die Verteilung nächstfolgenden Sitzung, bei den im Abs. 3 aufgezählten Verhandlungsgegenständen in der auf das Einlangen folgenden Sitzung zu erfolgen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12008323","since":"1975-10-01"} -->
@@ -479,13 +481,13 @@ Kann ein Untersuchungsausschuß innerhalb einer ihm gemäß § 43 gesetzten Fris
 (5) Das Protokoll wird vom Präsidenten und einem Schriftführer unterfertigt. Eine Vervielfältigung findet nicht statt, doch hat der Präsident in der auf die Genehmigung des Protokolls folgenden Sitzung darüber Mitteilung zu machen, ob gegen das Protokoll Einwendungen erhoben wurden beziehungsweise wie er über diese entschieden hat.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40264976","since":"1975-10-01"} -->
+<!-- {"label":"§ 52","id":"NOR40264977","since":"1979-10-01","amended_by":"BGBl. Nr. 302/1979"} -->
 
 **§ 52**
 (1) Über die öffentlichen Sitzungen des Nationalrates werden Stenographische Protokolle verfaßt und gedruckt herausgegeben; diese haben die Verhandlungen vollständig wiederzugeben.
 (2) Jeder Redner erhält vor der Drucklegung seiner Ausführungen für einen Zeitraum von längstens 24 Stunden eine Niederschrift der stenographischen Aufzeichnungen zwecks Vornahme stilistischer Korrekturen. Im Zweifelsfall entscheidet der Präsident über deren Zulässigkeit. Werden keine Einwendungen erhoben oder erfolgt keine Rückgabe innerhalb der erwähnten Korrekturfrist, wird die Niederschrift in Druck gelegt.
 (3) Jedes Stenographische Protokoll hat die in der Sitzung beziehungsweise seit der letzten Sitzung eingelangten Verhandlungsgegenstände zu verzeichnen.
-(4) Die im § 21 Abs. 1 und 2 angeführten Verhandlungsgegenstände mit Ausnahme der Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und der Mitteilungen von Behörden gemäß § 10 Abs. 3, der Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG, der Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates und der Petitionen werden als Beilagen zu den Stenographischen Protokollen herausgegeben. Dasselbe gilt für die schriftlichen Anfragen und Anfragebeantwortungen sowie die Berichte der Ausschüsse beziehungsweise Minderheitsberichte.
+(4) Die im § 21 Abs. 1 und 2 angeführten Verhandlungsgegenstände mit Ausnahme der Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und Abs. 3 erster Satz, der Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des § 10 Abs. 3 und der Mitteilungen von Behörden gemäß § 10 Abs. 5, der Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG, der Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates und der Petitionen werden als Beilagen zu den Stenographischen Protokollen herausgegeben. Dasselbe gilt für die schriftlichen Anfragen und Anfragebeantwortungen sowie die Berichte der Ausschüsse beziehungsweise Minderheitsberichte.
 (5) Die Regierungsvorlagen betreffend das Bundesfinanzgesetz, die Bundesrechnungsabschlüsse und die Berichte des Rechnungshofes dürfen vor Beginn der Beratung im Nationalrat nicht veröffentlicht werden. Als Beginn der Beratung gilt die nach Verteilung dieser Vorlagen erfolgte Mitteilung ihres Einlangens gemäß § 49 Abs. 1 oder 2.
 (6) Wurde von der Vervielfältigung und Verteilung von Verhandlungsgegenständen oder Teilen von solchen Abstand genommen (§ 23 Abs. 2), so ist auch von deren Herausgabe als Beilagen zu den Stenographischen Protokollen abzusehen.
 
@@ -726,13 +728,13 @@ Läßt sich einer der Präsidenten in die Rednerliste eintragen, so übernimmt e
 (4) Beim Bundesrechnungsabschluß hat der Ausschußantrag im Falle der Genehmigung einen diesbezüglichen Gesetzesvorschlag zum Gegenstand. Der Nationalrat tritt in diesem Fall in die zweite Lesung gemäß den Besonderen Bestimmungen über die Behandlung von Gesetzesvorschlägen ein.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40264989","since":"1975-10-01"} -->
+<!-- {"label":"§ 80","id":"NOR12009343","since":"1979-10-01","amended_by":"BGBl. Nr. 302/1979"} -->
 
-**§ 80**
-(1) Ersuchen um Zustimmung zur behördlichen Verfolgung eines Abgeordneten gemäß § 10 Abs. 2, Mitteilungen von Behörden gemäß § 10 Abs. 3, Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG sowie Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates weist der Präsident dem mit diesen Angelegenheiten betrauten ständigen Ausschuß (Immunitätsausschuß) sofort nach dem Einlangen zu.
-(2) Der Vorberatung durch den Ausschuß folgen die Debatte und Abstimmung gemäß den Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates. Bei Mitteilungen von Behörden gemäß § 10 Abs. 3 obliegt die Beschlußfassung in der tagungsfreien Zeit an Stelle des Nationalrates dem Immunitätsausschuß.
-(3) Über Auslieferungsbegehren hat der Ausschuß dem Nationalrat so rechtzeitig Bericht zu erstatten, daß dieser spätestens am vorletzten Tag der gemäß § 10 Abs. 2 vorgesehenen sechswöchigen Frist hierüber abstimmen kann.
-(4) Für den Fall, daß der Ausschuß nicht rechtzeitig Bericht erstattet, hat der Präsident das Auslieferungsbegehren spätestens am vorletzten Tag der sechswöchigen Frist zur Abstimmung zu stellen.
+§ 80
+(1) Ersuchen um Zustimmung zur behördlichen Verfolgung eines Abgeordneten gemäß § 10 Abs. 2 und Abs. 3 erster Satz, Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des § 10 Abs. 3, Mitteilungen von Behörden gemäß § 10 Abs. 5, Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG sowie Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates weist der Präsident dem mit diesen Angelegenheiten betrauten ständigen Ausschuß (Immunitätsausschuß) sofort nach dem Einlangen zu.
+(2) Der Vorberatung durch den Ausschuß folgen die Debatte und Abstimmung gemäß den Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates. Bei Mitteilungen von Behörden gemäß § 10 Abs. 5 obliegt die Beschlußfassung in der tagungsfreien Zeit an Stelle des Nationalrates dem Immunitätsausschuß.
+(3) Über Auslieferungsbegehren hat der Ausschuß dem Nationalrat so rechtzeitig Bericht zu erstatten, daß dieser spätestens am vorletzten Tag der gemäß § 10 Abs. 4 vorgesehenen achtwöchigen Frist hierüber abstimmen kann.
+(4) Für den Fall, daß der Ausschuß nicht rechtzeitig Bericht erstattet, hat der Präsident das Auslieferungsbegehren spätestens am vorletzten Tag der achtwöchigen Frist zur Abstimmung zu stellen.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40264990","since":"1975-10-01"} -->
@@ -957,16 +959,15 @@ Wenn der Präsident einen Redner unterbricht, hat dieser sofort innezuhalten, wi
 Die deutsche Sprache ist die ausschließliche Verhandlungssprache des Nationalrates und seiner Ausschüsse.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40264995","since":"1975-10-01"} -->
+<!-- {"label":"§ 106","id":"NOR12009344","since":"1979-10-01","amended_by":"BGBl. Nr. 302/1979"} -->
 
-**§ 106.**
-Verlangen auf Einberufung einer außerordentlichen Tagung gemäß § 46 Abs. 2, Verlangen auf Durchführung einer Volksabstimmung gemäß §§ 84 Abs. 1 oder 85 sowie Begehren auf Aufhebung eines Bundesgesetzes durch den Verfassungsgerichtshof gemäß § 86 sind schriftlich mit den eigenhändigen Unterschriften der Abgeordneten an den Präsidenten zur weiteren verfassungsmäßigen Behandlung zu richten.
+§ 106. Verlangen eines Drittels der Mitglieder des Immunitätsausschusses auf Einholung einer Entscheidung des Nationalrates im Sinne des § 10 Abs. 3, Verlangen auf Einberufung einer außerordentlichen Tagung gemäß § 46 Abs. 2, Verlangen auf Durchführung einer Volksabstimmung gemäß §§ 84 Abs. 1 oder 85 sowie Begehren auf Aufhebung eines Bundesgesetzes durch den Verfassungsgerichtshof gemäß § 86 sind schriftlich mit den eigenhändigen Unterschriften der Abgeordneten an den Präsidenten zur weiteren verfassungsmäßigen Behandlung zu richten.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40264996","since":"1975-10-01"} -->
+<!-- {"label":"§ 107","id":"NOR12009345","since":"1979-10-01","amended_by":"BGBl. Nr. 302/1979"} -->
 
-**§ 107**
-Bei Berechnung der Fristen nach diesem Bundesgesetz bleibt außer im Falle des § 10 Abs. 2 auch in den Fällen der §§ 2 Abs. 1 Z. 2, 24 Abs. 2, 26 Abs. 7, 79 Abs. 3 und 100 Abs. 5 die tagungsfreie Zeit außer Betracht.
+§ 107
+Bei Berechnung der Fristen nach diesem Bundesgesetz bleibt außer im Falle des § 10 Abs. 4 auch in den Fällen der §§ 2 Abs. 1 Z. 2, 24 Abs. 2, 26 Abs. 7, 79 Abs. 3 und 100 Abs. 5 die tagungsfreie Zeit außer Betracht.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12008381","since":"1975-10-01"} -->
