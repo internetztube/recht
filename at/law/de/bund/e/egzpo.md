@@ -27,6 +27,17 @@ Wo in Gesetzen und Verordnungen, die durch das Inkrafttreten der Civilprocessord
 1. je nach Verschiedenheit des zuständigen Gerichtes die in der Civilprocessordnung für das Verfahren vor Gerichtshöfen oder die für das bezirksgerichtliche Verfahren aufgestellten Vorschriften zur Anwendung zu kommen haben, und
 (Anm.: Z 2 Gegenstandslos infolge Aufhebung des Bagatellverfahrens durch die ZVN 1983, BGBl. Nr. 135/1983.)
 
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12020076","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+
+**Artikel IV.**
+Unberührt bleiben:
+1. Die Vorschriften über die Vertretung des Staates, der von demselben verwalteten oder dotirten Fonde, Kirchen, Pfründen und anderer Vermögenschaften durch die Finanzprocuratur. Inwiefern die landesfürstlichen Steuerämter zum Behufe der Hereinbringung von Steuern, Gebüren oder anderen öffentlichen Abgaben zu gerichtlichem Einschreiten ermächtigt sind, wird durch besondere Vorschriften bestimmt.
+2. Die gesetzlichen Vorschriften über die gerichtliche Vertretung von Gemeinden, Gesellschaften, Genossenschaften, Bruderladen und Hilfscassen, sowie über die Behändigung von Ladungen und anderen Zustellungen an dieselben.
+(Z 3Anm.: gegenstandslos)
+4. Die Vorschriften der Gesetze vom 24. April 1874, R. G. Bl. Nr. 48 und 49, über die Bestellung eines gemeinsamen Curators der Besitzer von Pfandbriefen und von auf Inhaber lautenden oder indossablen Theilschuldverschreibungen.
+5. Die Vorschriften der §§. 1, 2, 3 und 5 der Justizministerialverordnung vom 8. Juni 1857, R. G. Bl. Nr. 114, betreffend die Behandlung der Winkelschreiber. Gegen die Entscheidung, wodurch jemand wegen Winkelschreiberei bestraft wird, steht demselben der Recurs nach Maßgabe der §§. 514 bis 528 C. P. O. zu. Von der Einleitung einer Untersuchung hat das Gericht die zuständige Rechtsanwalts- und Notariatskammer zu verständigen; diese Kammern sind zur Akteneinsicht und Antragstellung berechtigt; Beschlüsse, womit eine Untersuchung eingestellt oder der Beschuldigte freigesprochen wird, sind ihnen zuzustellen; sie können dagegen Rekurs nach Maßgabe der §§ 514 bis 528 Z P. O. erheben.
+
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12020078","since":"1895-09-23"} -->
 
