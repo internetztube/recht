@@ -13,19 +13,19 @@ language_status: "official"
 # Beschußgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40255089","since":"1951-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR12145401","since":"1984-06-09","amended_by":"BGBl. Nr. 233/1984"} -->
 
 **I. Abschnitt.**
 **Erprobung von Handfeuerwaffen und höchstbeanspruchten Teilen von Handfeuerwaffen.**
-§ 1. (1) Alle im Inland angefertigten Handfeuerwaffen und höchstbeanspruchten Teile von Handfeuerwaffen sind, ehe sie feilgeboten oder in den Verkehr gebracht werden, auf ihre Sicherheit zu erproben.
+§ 1. (1) Im Inland hergestellte Handfeuerwaffen und höchstbeanspruchte Teile von Handfeuerwaffen sind, bevor sie in den Verkehr gebracht werden, auf ihre Sicherheit zu erproben. Die Prüfungen sind grundsätzlich Einzelprüfungen. Durch Verordnung des Bundesministers für Bauten und Technik können jedoch für bestimmte Arten von Handfeuerwaffen anstelle der Einzelprüfungen Typenprüfungen vorgesehen werden, wenn wegen der konstruktiven Merkmale, der verwendeten Werkstoffe oder der Art der Benützung solcher Handfeuerwaffen keine Beeinträchtigung ihrer Funktions- und Handhabungssicherheit zu erwarten ist. Dabei ist auf die Beschlüsse der Ständigen Internationalen Kommission für die Prüfung von Handfeuerwaffen (BGBl. Nr. 269/1971 in der Fassung des Bundesgesetzes BGBl. Nr. 476/1975) Bedacht zu nehmen. In der Verordnung sind nähere Regelungen über die Durchführung der Typenprüfung zu treffen.
 (2) Ebenso sind Handfeuerwaffen und höchstbeanspruchte Teile von Handfeuerwaffen, die bereits im Verkehr stehen, aber kein gültiges Beschußzeichen aufweisen, zu erproben. Das gleiche gilt für die aus dem Ausland eingeführten Handfeuerwaffen und höchstbeanspruchten Teile von Handfeuerwaffen, sofern sie nicht mit einem dem inländischen gleichzuachtenden ausländischen Beschußzeichen versehen sind.
 (3) Welche Waffen im Sinne dieses Bundesgesetzes als Handfeuerwaffen und welche Waffenbestandteile als höchstbeanspruchte Teile von Handfeuerwaffen anzusehen sind, wird durch Verordnung festgelegt.
-(4) Das Bundesministerium für Handel und Wiederaufbau kann aus Sicherheitsgründen bestimmte Handfeuerwaffen und höchstbeanspruchte Teile von Handfeuerwaffen durch Verordnung von der Erprobung ausschließen.
+(4) Der Bundesminister für Bauten und Technik kann aus Sicherheitsgründen bestimmte Handfeuerwaffen und höchstbeanspruchte Teile von Handfeuerwaffen durch Verordnung von der Erprobung ausschließen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40255090","since":"1951-08-01"} -->
+<!-- {"label":"§ 2","id":"NOR12145402","since":"1984-06-09","amended_by":"BGBl. Nr. 233/1984"} -->
 
-§ 2. Die Erprobung von Handfeuerwaffen und der höchstbeanspruchten Teile von Handfeuerwaffen obliegt den Beschußämtern. Diese unterstehen unmittelbar dem Bundesministerium für Handel und Wiederaufbau. Ihr Sitz und die Errichtung von Nebenstellen wird durch Verordnung geregelt.
+§ 2. Die Erprobung von Handfeuerwaffen und der höchstbeanspruchten Teile von Handfeuerwaffen obliegt den Beschußämtern. Diese unterstehen dem Bundesministerium für Bauten und Technik. Ihr Sitz und die Errichtung von Nebenstellen wird durch Verordnung geregelt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12145403","since":"1951-08-01"} -->
@@ -54,9 +54,9 @@ language_status: "official"
 (2) Ferner haben die Handfeuerwaffen Kennzeichen aufzuweisen, welche über den Ursprung der Waffe, über die Qualität des verwendeten Laufmaterials und über die Patronenart Aufschluß geben, für die die Waffe eingerichtet ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40255093","since":"1971-07-08","amended_by":"BGBl. Nr. 241/1971"} -->
+<!-- {"label":"§ 7","id":"NOR12145407","since":"1984-06-09","amended_by":"BGBl. Nr. 233/1984"} -->
 
-§ 7. (1) Zeigt die Waffe nach dem Endbeschuß die Sicherheit beeinträchtigende Mängel, so ist sie ohne Beschußzeichen, jedoch mit der Protokollnummer versehen, zurückzugeben (§ 3).
+§ 7. (1) Zeigt die Waffe nach dem Endbeschuß die Sicherheit beeinträchtigende Mängel, so ist sie ohne Beschußzeichen, jedoch mit der Protokollnummer versehen, zurückzugeben.
 (2) Sind die Mängel derart, daß sie ohne Gefahr für die Haltbarkeit der Waffe nicht behoben werden können, so sind die mangelhaften Waffenteile vor der Rückgabe unbrauchbar zu machen.
 
 ## § 8
@@ -81,11 +81,11 @@ language_status: "official"
 (2) Die Waffen erhalten, wenn sie die verstärkte Probe bestehen, ein besonderes Beschußzeichen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40255094","since":"1951-08-01"} -->
+<!-- {"label":"§ 12","id":"NOR12145412","since":"1984-06-09","amended_by":"BGBl. Nr. 233/1984"} -->
 
 **II. Abschnitt.**
 **Erprobung von Patronen.**
-§ 12. Patronen für Handfeuerwaffen dürfen gewerbemäßig nur feilgehalten oder anderen überlassen werden, wenn sie den Vorschriften über Funktionssicherheit, Höchstgasdruck, Maßhaltigkeit, Kennzeichnung und Verpackung, welche durch Verordnung erlassen werden, entsprechen.
+§ 12. Patronen für Handfeuerwaffen dürfen gewerbsmäßig nur in Verkehr gebracht werden, wenn sie den Vorschriften über Funktionssicherheit, Höchstgasdruck, Maßhaltigkeit, Kennzeichnung und Verpackung, welche durch Verordnung erlassen werden, entsprechen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12145413","since":"1951-08-01"} -->
@@ -107,10 +107,10 @@ language_status: "official"
 § 15. Welcher Vorgang von den Beschußämtern bei der Erprobung von Handfeuerwaffen, der höchstbeanspruchten Teile von Handfeuerwaffen und Patronen sowie bei der Anbringung der Beschußzeichen einzuhalten ist, wird in einer Beschußvorschrift festgelegt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40255095","since":"1951-08-01"} -->
+<!-- {"label":"§ 16","id":"NOR12145416","since":"1984-06-09","amended_by":"BGBl. Nr. 233/1984"} -->
 
 § 16. (1) Das Verfahren der Beschußämter regelt, soweit sie behördliche Aufgaben nach diesem Bundesgesetz besorgen, das Allgemeine Verwaltungsverfahrensgesetz – AVG. 1950.
-(2) Über das Ergebnis der Erprobung und über die Zurückweisung (§ 7) von Handfeuerwaffen und höchstbeanspruchten Teilen von Handfeuerwaffen ist ein Bescheid nicht zu erlassen.
+(2) Über das Ergebnis der Erprobung und über die Zurückweisung (§ 7) von Handfeuerwaffen und höchstbeanspruchten Teilen von Handfeuerwaffen ist, sofern die Erprobung nicht als Typenprüfung durchgeführt wird, ein Bescheid nicht zu erlassen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12145417","since":"1951-08-01"} -->
@@ -142,16 +142,11 @@ language_status: "official"
 (2) Die Beschußämter sind berechtigt, für diese Versuchstätigkeit vom Antragsteller angemessene Vergütungen einzuheben, die mindestens die aufgelaufenen Selbstkosten decken.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40255096","since":"1951-08-01"} -->
+<!-- {"label":"§ 22","id":"NOR12145422","since":"1984-06-09","amended_by":"BGBl. Nr. 233/1984"} -->
 
-§ 22. Die Beschußämter werden dem Bundesministerium für Handel und Wiederaufbau mit Wirkung vom 1. Jänner 1952 unterstellt. Bis zu diesem Zeitpunkt unterstehen sie dem Bundesamt für Eich- und Vermessungswesen.
+§ 22. Der Bundesminister für Bauten und Technik kann im Bereich dieses Gesetzes ÖNORMEN oder Teile von ihnen für verbindlich erklären.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40255098","since":"1971-07-08","amended_by":"BGBl. Nr. 241/1971"} -->
+<!-- {"label":"§ 23","id":"NOR12145423","since":"1984-06-09","amended_by":"BGBl. Nr. 233/1984"} -->
 
-§ 23. Der Bundesminister für Bauten und Technik kann im Bereich dieses Gesetzes ÖNORMEN oder Teile von ihnen für verbindlich erklären.
-
-## § 24
-<!-- {"label":"§ 24","id":"NOR40255099","since":"1971-07-08","amended_by":"BGBl. Nr. 241/1971"} -->
-
-§ 24. Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft. Mit seiner Vollziehung ist der Bundesminister für Bauten und Technik, hinsichtlich § 19 im Einvernehmen mit dem Bundesminister für Inneres, betraut.
+§ 23. Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft. Mit seiner Vollziehung ist der Bundesminister für Bauten und Technik, hinsichtlich § 19 im Einvernehmen mit dem Bundesminister für Inneres, betraut.
