@@ -19,19 +19,19 @@ language_status: "official"
 § 1. Lehrlinge im Sinne dieses Bundesgesetzes sind Personen, die auf Grund eines Lehrvertrages (§ 12) zur Erlernung eines in der Lehrberufsliste (§ 7) angeführten Lehrberufes bei einem Lehrberechtigten (§ 2) fachlich ausgebildet und im Rahmen dieser Ausbildung verwendet (§ 9) werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12080949","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 2","id":"NOR12089073","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Der Lehrberechtigte
 § 2. (1) Lehrberechtigte im Sinne dieses Bundesgesetzes sind nach Maßgabe der Abs. 2 bis 5 natürliche und juristische Personen sowie Personengesellschaften des Handelsrechtes, bei denen Lehrlinge (§ 1) auf Grund eines Lehrvertrages (§ 12) zur Erlernung eines in der Lehrberufsliste (§ 7) angeführten Lehrberufes fachlich ausgebildet und im Rahmen dieser Ausbildung verwendet (§ 9) werden.
 (2) Inhaber eines Gewerbes dürfen Lehrlinge in einem in der Lehrberufsliste angeführten Lehrberuf nur ausbilden, wenn
-- a) sie nach den Bestimmungen der Gewerbeordnung 1973, BGBl. Nr. 50/1974, zur Ausübung der Tätigkeit befugt sind, in der der Lehrling ausgebildet werden soll,
+- a) sie nach den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 50/1974 (Anm.: richtig: 194/1994), zur Ausübung der Tätigkeit befugt sind, in der der Lehrling ausgebildet werden soll,
 - b) sie nicht nach den Bestimmungen des § 4 dieses Bundesgesetzes vom Recht zur Ausbildung von Lehrlingen ausgeschlossen sind,
-- c) sie, oder in den Fällen des § 3 der Ausbilder, die erforderlichen Fachkenntnisse besitzen und, sofern Abs. 7 und Abs. 8 nicht anderes bestimmen, die Ausbilderprüfung (§§ 29a ff) erfolgreich abgelegt haben und
+- c) sie, oder in den Fällen des § 3 der Ausbilder, die erforderlichen Fachkenntnisse besitzen und, sofern Abs. 8 und 9 nicht anders bestimmen, die Ausbilderprüfung erfolgreich abgelegt oder einen Ausbilderkurs erfolgreich absolviert haben und
 - d) die im Abs. 6 festgelegten Voraussetzungen gegeben sind.
-(3) Inhaber eines Gewerbes, dessen Ausübung die Erbringung des Befähigungsnachweises voraussetzt (§ 16 Abs. 1 der Gewerbeordnung 1973), dürfen Lehrlinge in den ihrem Gewerbe entsprechenden Lehrberufen nur ausbilden, wenn sie - ausgenommen die Fälle des § 17 Abs. 1 der Gewerbeordnung 1973 - die erforderlichen Fachkenntnisse durch die Erfüllung der im § 16 Abs. 2 der Gewerbeordnung 1973 angeführten Voraussetzungen nachweisen. Dieser Nachweis ist nicht erforderlich, wenn ein Ausbilder (§ 3) mit der Ausbildung von Lehrlingen betraut ist.
-(4) Die für den Gewerbeinhaber einschließlich des Fortbetriebsberechtigten (§ 41 der Gewerbeordnung 1973) geltenden Bestimmungen dieses Bundesgesetzes finden auf den gewerberechtlichen Geschäftsführer (§ 39 der Gewerbeordnung 1973), den gewerberechtlichen Pächter (§ 40 der Gewerbeordnung 1973) und den Filialgeschäftsführer (§ 47 der Gewerbeordnung 1973) sinngemäß Anwendung.
+(3) Inhaber eines Gewerbes, dessen Ausübung die Erbringung des Befähigungsnachweises voraussetzt (§ 16 Abs. 1 der Gewerbeordnung 1994), dürfen Lehrlinge in den ihrem Gewerbe entsprechenden Lehrberufen nur ausbilden, wenn sie - ausgenommen die Fälle des § 17 Abs. 1 der Gewerbeordnung 1994 - die erforderlichen Fachkenntnisse durch die Erfüllung der im § 16 Abs. 2 der Gewerbeordnung 1994 angeführten Voraussetzungen nachweisen. Dieser Nachweis ist nicht erforderlich, wenn ein Ausbilder (§ 3) mit der Ausbildung von Lehrlingen betraut ist.
+(4) Die für den Gewerbeinhaber einschließlich des Fortbetriebsberechtigten (§ 41 der Gewerbeordnung 1994) geltenden Bestimmungen dieses Bundesgesetzes finden auf den gewerberechtlichen Geschäftsführer (§ 39 der Gewerbeordnung 1994), den gewerberechtlichen Pächter (§ 40 der Gewerbeordnung 1994) und den Filialgeschäftsführer (§ 47 der Gewerbeordnung 1994) sinngemäß Anwendung.
 (5) Das Ausbilden von Lehrlingen in einem in der Lehrberufsliste angeführten Lehrberuf ist ferner zulässig
-- a) durch die Inhaber von Betrieben, die nicht den Bestimmungen der Gewerbeordnung 1973 unterliegen, deren Inhaber aber Mitglied einer Landeskammer der gewerblichen Wirtschaft sind,
+- a) durch die Inhaber von Betrieben, die nicht den Bestimmungen der Gewerbeordnung 1994 unterliegen, deren Inhaber aber Mitglied einer Landeskammer der gewerblichen Wirtschaft sind,
 - b) in von land- und forstwirtschaftlichen Erwerbs- und Wirtschaftsgenossenschaften betriebenen Sägen, Harzverarbeitungsstätten, Mühlen und Molkereien, sofern in diesen Betrieben dauernd eine größere Anzahl von Dienstnehmern beschäftigt wird, als gemäß § 2 des Landarbeitsgesetzes, BGBl. Nr. 140/1948, in der jeweils geltenden Fassung, bestimmt ist, auch wenn diese Genossenschaft nicht Mitglied einer Landeskammer der gewerblichen Wirtschaft ist,
 - c) durch die Österreichischen Bundesforste, die Österreichischen Salinen, die Post- und Telegraphenverwaltung, die Elektrizitätsversorgungsunternehmen, die gemeinnützigen Wohnungsunternehmen, die Sozialversicherungsträger, die Bauarbeiter-Urlaubskasse und die gesetzlichen beruflichen Interessenvertretungen von Arbeitgebern und Arbeitnehmern,
 - d) durch die Inhaber von Betrieben, die der Herausgabe periodischer Druckschriften durch deren Herausgeber dienen,
@@ -40,8 +40,9 @@ Der Lehrberechtigte
 - g) durch Vereine und sonstige juristische Personen, die nicht unter Abs. 2 fallen, sofern die Ausbildung von Lehrlingen im Rahmen ihres Wirkungsbereiches nicht den Hauptzweck bildet,
 wenn für die erforderliche Anzahl von Personen, die die persönlichen Voraussetzungen für das Ausbilden von Lehrlingen besitzen (Abs. 2 lit. b und c) vorgesorgt ist und die Voraussetzungen des Abs. 6 gegeben sind.
 (6) Die Ausbildung von Lehrlingen ist nur zulässig, wenn der Betrieb oder die Werkstätte so eingerichtet ist und so geführt wird, daß den Lehrlingen die für die praktische Erlernung im betreffenden Lehrberuf nötigen Fertigkeiten und Kenntnisse vermittelt werden können.
-(7) Wird bei erstmaligem Ausbilden von Lehrlingen (§ 3a) bescheidmäßig festgestellt, daß die im § 3a Abs. 1 festgelegten Voraussetzungen vorliegen, so darf der Lehrberechtigte oder der Ausbilder innerhalb von 18 Monaten nach Rechtskraft des Bescheides Lehrlinge auch dann ausbilden, wenn er die Ausbilderprüfung noch nicht erfolgreich abgelegt hat. Nach diesem Zeitpunkt dürfen die bereits aufgenommenen Lehrlinge zwar weiter ausgebildet, neue Lehrlinge jedoch nicht aufgenommen werden.
-(8) Scheidet während des Ausbildens von Lehrlingen ein Ausbilder unvorhergesehen aus und hat der Lehrberechtigte gemäß § 3 Abs. 1 unverzüglich einen anderen Ausbilder zu betrauen, so darf der Lehrberechtigte auch eine sonst geeignete Person, die noch nicht die Ausbilderprüfung erfolgreich abgelegt hat, mit der weiteren Ausbildung von Lehrlingen betrauen. Legt ein solcher Ausbilder innerhalb von 18 Monaten die Ausbilderprüfung nicht erfolgreich ab, so dürfen nach Ablauf dieser Frist die bereits aufgenommenen Lehrlinge zwar weiter ausgebildet, neue Lehrlinge jedoch nicht aufgenommen werden.
+(7) In Teilgewerben (§ 31 GewO 1994) ist die Ausbildung von Lehrlingen unzulässig. Der Bundesminister für wirtschaftliche Angelegenheiten kann mit Verordnung festlegen, unter welchen Bedingungen in einem Teilgewerbe in einem Lehrberuf die Ausbildung von Lehrlingen zulässig ist.
+(8) Lehrberechtigte, die erstmals Lehrlinge aufnehmen und die die Fachkenntnisse für die Ausbildung von Lehrlingen gemäß Abs. 2 lit. c noch nicht nachweisen können, dürfen selbst oder durch eine sonst geeignete und im Betrieb tätige Person, die zumindest die beruflichen Qualifikationen gemäß § 29c Abs. 1 besitzt, Lehrlinge ausbilden, müssen jedoch spätestens 18 Monate nach bescheidmäßiger Feststellung, daß die im § 3a Abs. 1 festgelegten Voraussetzungen vorliegen, den Nachweis der Fachkenntnisse für die Ausbildung von Lehrlingen gemäß Abs. 2 lit. c erbringen oder die Bestellung eines Ausbilders anzeigen. Wird innerhalb dieser Frist der Nachweis nicht erbracht oder die Bestellung eines Ausbilders nicht angezeigt, dürfen die bereits aufgenommenen Lehrlinge zwar weiter ausgebildet, neue Lehrlinge jedoch nicht aufgenommen werden. Dies gilt sinngemäß auch in Fällen, in denen vom Lehrberechtigten gemäß § 3 Abs. 1 ein Ausbilder bestellt werden muß.
+(9) Scheidet während des Ausbildens von Lehrlingen ein Ausbilder unvorhergesehen aus und hat der Lehrberechtigte gemäß § 3 Abs. 1 unverzüglich einen anderen Ausbilder zu bestellen, so darf der Lehrberechtigte auch eine sonst geeignete und im Betrieb tätige Person, die zumindest die beruflichen Qualifikationen gemäß § 29c Abs. 1 besitzt, jedoch die Fachkenntnisse für die Ausbildung von Lehrlingen gemäß Abs. 2 lit. c noch nicht nachweisen kann, mit der weiteren Ausbildung von Lehrlingen betrauen. Innerhalb von 18 Monaten nach dem unvorhergesehenen Ausscheiden eines Ausbilders hat der Lehrberechtigte die Bestellung eines Ausbilders anzuzeigen. Ist dies nicht der Fall, so dürfen die bereits aufgenommenen Lehrlinge zwar weiter ausgebildet, neue Lehrlinge jedoch nicht aufgenommen werden.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR12080950","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
@@ -52,15 +53,15 @@ wenn für die erforderliche Anzahl von Personen, die die persönlichen Vorausset
 (3) Wurde in einem Verfahren gemäß § 3a festgestellt, daß die Ausbildung von Lehrlingen nur dann zulässig ist, wenn eine ergänzende Ausbildung durch Ausbildungsmaßnahmen in einem anderen hiefür geeigneten Betrieb oder einer anderen hiefür geeigneten Einrichtung erfolgt, und wird ein Lehrvertrag bei der Lehrlingsstelle angemeldet, der keine solche ergänzende Ausbildung vorsieht, so hat die Lehrlingsstelle, wenn der Lehrvertrag nicht innerhalb angemessener Frist ergänzt wird, unter Anwendung des § 3a Abs. 3 mit Bescheid festzustellen, ob und inwieweit diese ergänzende Ausbildung noch erforderlich ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12071848","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
+<!-- {"label":"§ 3","id":"NOR12089074","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
-Der Ausbilder
-§ 3. (1) Der Lehrberechtigte hat mit der Ausbildung von Lehrlingen andere Personen, die den Anforderungen des § 2 Abs. 2 lit. c entsprechen, in der Lage sind sich im Betrieb entsprechend zu betätigen, und nicht nach § 4 von der Ausbildung von Lehrlingen ausgeschlossen sind, zu betrauen (Ausbilder), sofern es sich
-- a) bei dem Lehrberechtigten um eine juristische Person oder eine Personengesellschaft des Handelsrechtes,
-- b) um ein Unternehmen, dessen Art oder Umfang eine fachliche Ausbildung des Lehrlings in dem betreffenden Lehrberuf unter Aufsicht des Lehrberechtigten nicht zuläßt, oder
-- c) um einen Fortbetrieb gemäß § 41 der Gewerbeordnung 1973 handelt.
-(2) Ein Lehrberechtigter, der gemäß Abs. 1 nicht verpflichtet ist, einen Ausbilder mit der Ausbildung von Lehrlingen zu betrauen, ist dazu berechtigt; dies gilt insbesondere, wenn es sich um ein durch Abs. 1 lit. b nicht erfaßtes, in der Form eines Industriebetriebes ausgeübtes Gewerbe oder um die Ausübung von Rechten handelt, die dem Gewerbeinhaber im Rahmen seiner Gewerbeberechtigung zustehen, wie die Durchführung von Instandsetzungs- und Vollendungsarbeiten oder die Führung eines Nebenbetriebes.
-(3) Ein gewerberechtlicher Geschäftsführer oder ein Filialgeschäftsführer darf als Ausbilder herangezogen werden, wenn er den Anforderungen des Abs. 1 entspricht.
+**Der Ausbilder**
+§3. (1) Der Lehrberechtigte hat mit der Ausbildung von Lehrlingen andere Personen (Ausbilder) zu betrauen, die die Anforderungen des §2 Abs.2 lit.b und c erfüllen und in der Lage sind, sich im Lehrbetrieb (in der Ausbildungsstätte) entsprechend zu betätigen, sofern
+- 1. der Lehrberechtigte eine juristische Person, eine Personengesellschaft des Handelsrechts, eine eingetragene Erwerbsgesellschaft oder eine natürliche Person, die zur Gewerbeausübung einen Geschäftsführer zu bestellen hat (§16 GewO1994) und selbst nicht die Fachkenntnisse für die Ausbildung von Lehrlingen gemäß §2 Abs.2 lit.c nachweisen kann, ist,
+- 2. die Art oder der Umfang des Unternehmens die fachliche Ausbildung des Lehrlings in dem betreffenden Lehrberuf unter der alleinigen Aufsicht der Lehrberechtigten nicht zuläßt oder
+- 3. der Lehrberechtigte ein Fortbetriebsberechtigter im Sinne des §41 der Gewerbeordnung1994 ist.
+(2) Ein Lehrberechtigter, der gemäß Abs.1 nicht verpflichtet ist, einen Ausbilder mit der Ausbildung von Lehrlingen zu betrauen, ist dazu berechtigt; dies gilt insbesondere, wenn es sich um ein durch Abs.1 Z2 nicht erfaßtes, in der Form eines Industriebetriebes ausgeübtes Gewerbe oder um die Ausübung von Rechten handelt, die dem Gewerbeinhaber im Rahmen seiner Gewerbeberechtigung zustehen, wie die Durchführung von Instandsetzungs- und Vollendungsarbeiten oder die Führung eines Nebenbetriebes.
+(3) Ein gewerberechtlicher Geschäftsführer oder ein Filialgeschäftsführer darf als Ausbilder herangezogen werden, wenn er den Anforderungen des Abs.1 entspricht.
 (4) Der Ausbilder hat sich im Betrieb entsprechend zu betätigen.
 (5) Sofern in einem Unternehmen mehrere Ausbilder mit der Ausbildung von Lehrlingen betraut wurden, hat der Lehrberechtigte eine Person mit der Koordination der gesamten Ausbildung zu betrauen (Ausbildungsleiter), wenn es zur sachgemäßen Ausbildung der Lehrlinge erforderlich ist.
 
@@ -93,19 +94,19 @@ Der Ausbilder
 (10) Das Verfahren zur Untersagung der Ausbildung von Lehrlingen gemäß Abs.4 ist von Amts wegen oder auf Antrag der Lehrlingsstelle, der Landeskammer der gewerblichen Wirtschaft oder der Kammer für Arbeiter und Angestellte einzuleiten. Anträge auf Untersagung der Ausbildung sind schriftlich zu stellen und zu begründen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12080953","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 5","id":"NOR12089075","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Lehrberufe
 § 5. (1) Lehrberufe sind Tätigkeiten,
-- a) die alle oder einzelne Teile einer den Bestimmungen der Gewerbeordnung 1973 unterliegenden Beschäftigung oder mehrere solcher Beschäftigungen zum Gegenstand haben,
+- a) die alle oder einzelne Teile einer den Bestimmungen der Gewerbeordnung 1994 unterliegenden Beschäftigung oder mehrere solcher Beschäftigungen zum Gegenstand haben,
 - b) die geeignet sind, im Wirtschaftsleben den Gegenstand eines Berufes zu bilden, und
 - c) deren sachgemäße Erlernung mindestens zwei Jahre erfordert.
-(2) Die in § 94 der Gewerbeordnung 1973 angeführten Handwerke sind nach Maßgabe des Berufsausbildungsgesetzes Lehrberufe. Lehrberufe sind für solche Handwerke einzurichten, für welche die fachliche Ausbildung nicht bereits durch einen bestehenden Lehrberuf in einem auf Grund der Gewerbeordnung 1973 verwandten Handwerk oder verwandten gebundenen Gewerbe sichergestellt ist.
+(2) Die in § 94 der Gewerbeordnung 1994 angeführten Handwerke sind nach Maßgabe des Berufsausbildungsgesetzes Lehrberufe. Lehrberufe sind für solche Handwerke einzurichten, für welche die fachliche Ausbildung nicht bereits durch einen bestehenden Lehrberuf in einem auf Grund der Gewerbeordnung 1994 verwandten Handwerk oder verwandten gebundenen Gewerbe sichergestellt ist.
 (3) Lehrberufe sind ferner Tätigkeiten,
-- a) die hinsichtlich der Berufsausbildung der Gesetzgebung und der Vollziehung des Bundes, nicht jedoch der Gewerbeordnung 1973 unterliegende Beschäftigungen zum Gegenstand haben,
+- a) die hinsichtlich der Berufsausbildung der Gesetzgebung und der Vollziehung des Bundes, nicht jedoch der Gewerbeordnung 1994 unterliegende Beschäftigungen zum Gegenstand haben,
 - b) bei denen die Ausbildung in dieser Beschäftigung als Lehrling im Sinne dieses Bundesgesetzes im Hinblick auf die für diese Tätigkeiten erforderlichen Fertigkeiten und Kenntnisse zweckmäßig ist, und
 - c) bei denen die Voraussetzungen des Abs. 1 lit. b und c vorliegen.
-(4) Verwandte Lehrberufe sind solche Lehrberufe, in denen gleiche oder ähnliche Roh- und Hilfsstoffe und Werkzeuge verwendet werden oder Tätigkeiten zu verrichten sind, die gleiche oder ähnliche Arbeitsvorgänge erfordern und die in der Lehrberufsliste als solche bezeichnet sind.
+(4) Lehrberufe, die auf Grund dieses Bundesgesetzes oder auf Grund anderer Rechtsvorschriften des Bundes oder der Länder eingerichtet sind, können in der Lehrberufsliste zueinander verwandt gestellt werden, wenn gleiche oder ähnliche Roh- oder Hilfsstoffe und Werkzeuge verwendet werden oder Tätigkeiten zu verrichten sind, die gleiche oder ähnliche Arbeitsgänge erfordern. Lehrberufe, die auf Grund anderer Rechtsvorschriften des Bundes oder der Länder eingerichtet sind, können jedoch nur dann zu Lehrberufen, die auf Grund dieses Bundesgesetzes eingerichtet sind, verwandt gestellt werden, wenn darüber hinaus in diesen anderen Rechtsvorschriften eine Verwandtschaft zu den entsprechenden auf Grund dieses Bundesgesetzes eingerichteten Lehrberufen festgelegt ist. Hinsichtlich der Zusatzprüfung gilt § 27. Lehrberufe, die Gewerben entsprechen, die zu einem verbundenen Gewerbe zusammengefaßt sind, sowie Lehrberufe, die verwandten Gewerben entsprechen, sind jedenfalls verwandt zu stellen.
 (5) Verwandte Lehrberufe im Sinne des Abs. 4 können zu einem Lehrberuf zusammengefaßt werden. Eine solche Zusammenfassung darf nur erfolgen, wenn zumindest der Ersatz der Lehrabschlußprüfung für einen dieser von diesem neuen Lehrberuf erfaßten einzelnen Lehrberufe vorgesehen werden kann. Wenn das Zeugnis über die erfolgreiche Ablegung der Lehrabschlußprüfung in einem solchen neuen Lehrberuf das Zeugnis über die erfolgreiche Ablegung der Lehrabschlußprüfung in den von diesem neuen Lehrberuf erfaßten einzelnen Lehrberufen ersetzt, dürfen die von einem solchen neuen Lehrberuf erfaßten einzelnen Lehrberufe nicht im Rahmen einer Doppellehre ausgebildet werden. Werden einzelne Lehrberufe zu einem neuen Lehrberuf zusammengefaßt so ist gleichzeitig zu überprüfen, ob einer oder mehrere von diesen einzelnen Lehrberufen noch den Voraussetzungen des Abs. 1 entsprechen. Gegebenenfalls ist die Lehrberufsliste entsprechend zu ändern.
 (6) Außer in den im Abs. 5 dritter Satz und im Abs. 7 angeführten Fällen ist die gleichzeitige Ausbildung eines Lehrlings in zwei Lehrberufen zulässig.
 (7) Die gleichzeitige Ausbildung ist nicht zulässig:
@@ -115,13 +116,15 @@ Lehrberufe
 (8) Die Ausbildung eines Lehrlings durch einen Lehrberechtigten, dessen Betrieb nur saisonmäßig geführt wird, ist nur dann zulässig, wenn für die Erfüllung der Berufsschulpflicht und für die Erreichung des Ausbildungsziels, beispielsweise im Rahmen eines Ausbildungsverbundes, vorgesorgt ist. Dies ist im Lehrvertrag unter sinngemäßer Anwendung des § 12 Abs. 4 darzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12071851","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
+<!-- {"label":"§ 6","id":"NOR12089076","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Dauer der Lehrzeit
 § 6. (1) Die Dauer der Lehrzeit in einem Lehrberuf hat in der Regel drei Jahre zu betragen; sie darf innerhalb eines Zeitraumes von zwei bis höchstens vier Jahren nur in ganzen oder halben Jahren festgesetzt werden. Für die Festsetzung der Dauer der Lehrzeit eines Lehrberufes sind die in diesem zu erlernenden Fertigkeiten und Kenntnisse, der Schwierigkeitsgrad der Ausbildung in dem betreffenden Lehrberuf sowie die Anforderungen, die die Berufsausübung stellt, maßgebend.
 (2) Bei gleichzeitiger Ausbildung in zwei Lehrberufen beträgt die Dauer der Gesamtlehrzeit die Hälfte der Gesamtdauer der beiden festgesetzten Lehrzeiten, vermehrt um ein Jahr; die gesamte Lehrzeit darf höchstens vier Jahre betragen.
 (3) Die Dauer der Lehrzeit verwandter Lehrberufe ist gegenseitig anrechenbar.
 (4) Für die Festsetzung des Ausmaßes der Anrechnung von Lehrzeiten verwandter Lehrberufe in den einzelnen Lehrjahren ist maßgebend, ob und in welchem Umfang in den verwandten Lehrberufen während der einzelnen Lehrjahre gleiche oder ähnliche Roh- und Hilfsstoffe und Werkzeuge verwendet werden oder Tätigkeiten zu verrichten sind, die gleiche oder ähnliche Arbeitsgänge erfordern; hiebei ist auf die Berufsbilder (§ 8 Abs. 2) dieser Lehrberufe Bedacht zu nehmen.
+(5) Das Ausmaß der Anrechnung von Lehrzeiten in nach § 5 Abs. 4 letzter Satz verwandten Lehrberufen beträgt zumindest die Hälfte der Lehrzeit.
+(6) Der Bundesminister für wirtschaftliche Angelegenheiten hat mit Verordnung die Lehrberufe, die in einer verkürzten Lehrzeit erlernt werden können sowie das Ausmaß der Verkürzung, die allenfalls notwendige Vorbildung und die Grundzüge, wie diese verkürzte Ausbildung gestaltet werden muß, festzulegen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12080954","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
@@ -137,7 +140,7 @@ Dauer der Lehrzeit
 (3) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlußprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form zu bezeichnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12074593","since":"1986-07-23","amended_by":"BGBl. Nr. 381/1986"} -->
+<!-- {"label":"§ 8","id":"NOR12089077","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Ausbildungsvorschriften
 § 8. (1) Der Bundesminister für Handel, Gewerbe und Industrie hat für die einzelnen Lehrberufe nach Maßgabe der Abs. 2, 3, 6 und 7 durch Verordnung Ausbildungsvorschriften festzulegen.
@@ -145,7 +148,7 @@ Ausbildungsvorschriften
 (3) In den Ausbildungsvorschriften sind zur Sicherung einer sachgemäßen Ausbildung des Lehrlings Verhältniszahlen festzulegen, die bestimmen,
 - a) wie viele Lehrlinge im Verhältnis zur Zahl der im Betrieb beschäftigten, fachlich einschlägig ausgebildeten Personen ausgebildet werden dürfen und ergänzend hiezu
 - b) wie viele Lehrlinge von einem im Betrieb beschäftigten nicht ausschließlich und wie viele Lehrlinge von einem im Betrieb beschäftigten ausschließlich mit Ausbildungsaufgaben betrauten Ausbilder ausgebildet werden dürfen.
-(4) Die Lehrlingsstelle hat auf Antrag des Lehrberechtigten die gemäß Abs. 3 lit. a festgesetzte Lehrlingshöchstzahl bis zu 30 Prozent, mindestens jedoch um einen Lehrling, durch Bescheid zu erhöhen, wenn nach den gegebenen Verhältnissen des betreffenden Einzelfalles eine sachgemäße Ausbildung bei der erhöhten Lehrlingszahl zu erwarten ist, dies in einem Gutachten des Landes-Berufsausbildungsbeirates festgestellt wird und ansonsten die Ausbildung von Lehrstellenbewerbern in dem betreffenden Lehrberuf nicht gewährleistet ist. Die Lehrlingsstelle hat unverzüglich ein Gutachten des Landes-Berufsausbildungsbeirates einzuholen; dieser hat das Gutachten innerhalb von vier Wochen zu erstatten. Die Lehrlingsstelle hat innerhalb von acht Wochen nach Einlangen des Antrages zu entscheiden. Der Antrag ist jedenfalls abzuweisen, wenn unter Nichtbeachtung der auf Grund des Abs. 3 festgesetzten Verhältniszahl ein Lehrling bereits aufgenommen wurde. Bei Wegfall einer der im ersten Satz angeführten Voraussetzungen ist die Erhöhung der Lehrlingshöchstzahl zu widerrufen. Gegen auf Grund dieses Absatzes getroffene Entscheidungen der Lehrlingsstelle ist eine Berufung nicht zulässig.
+(4) Die Lehrlingsstelle hat auf Antrag des Lehrberechtigten die gemäß Abs. 3 lit. a festgesetzte Lehrlingshöchstzahl bis zu 30 Prozent, mindestens jedoch um einen Lehrling, durch Bescheid zu erhöhen, wenn nach den gegebenen Verhältnissen des betreffenden Einzelfalles eine sachgemäße Ausbildung bei der erhöhten Lehrlingszahl zu erwarten ist, dies in einem Gutachten des Landes-Berufsausbildungsbeirates festgestellt wird und ansonsten die Ausbildung von Lehrstellenbewerbern in dem betreffenden Lehrberuf nicht gewährleistet ist. Die Lehrlingsstelle hat unverzüglich ein Gutachten des Landes-Berufsausbildungsbeirates einzuholen; dieser hat das Gutachten innerhalb von drei Wochen zu erstatten. Die Lehrlingsstelle hat innerhalb von vier Wochen nach Einlangen des Antrages zu entscheiden. Der Antrag ist jedenfalls abzuweisen, wenn unter Nichtbeachtung der auf Grund des Abs. 3 festgesetzten Verhältniszahl ein Lehrling bereits aufgenommen wurde. Bei Wegfall einer der im ersten Satz angeführten Voraussetzungen ist die Erhöhung der Lehrlingshöchstzahl zu widerrufen. Gegen auf Grund dieses Absatzes getroffene Entscheidungen der Lehrlingsstelle ist eine Berufung nicht zulässig.
 (5) Wenn der Lehrlingsstelle Umstände bekannt werden, die die sachgemäße Ausbildung bei einem Lehrberechtigten in Frage stellen, hat sie eine entsprechende Überprüfung einzuleiten, ob durch eine Herabsetzung der gemäß Abs. 3 lit. a festgesetzten Lehrlingshöchstzahl eine sachgemäße Ausbildung aufrechterhalten werden kann. Die Lehrlingsstelle hat hiezu ein Gutachten des Landes-Berufsausbildungsbeirates einzuholen; dieser hat das Gutachten innerhalb von vier Wochen zu erstatten. Wird auf Grund des Gutachtens des Landes-Berufsausbildungsbeirates festgestellt, daß durch eine solche Maßnahme eine sachgemäße Ausbildung bei dem Lehrberechtigten aufrechterhalten werden kann, so hat die Lehrlingsstelle durch Bescheid die gemäß Abs. 3 lit. a festgesetzte Lehrlingshöchstzahl entsprechend zu verringern. Durch diese Verringerung der Lehrlingshöchstzahl werden bestehende Lehrverhältnisse nicht berührt. Sind die Voraussetzungen für die Verringerung weggefallen, so hat die Lehrlingsstelle diese Maßnahme zu widerrufen. Gegen auf Grund dieses Absatzes getroffene Entscheidungen der Lehrlingsstelle ist eine Berufung nicht zulässig.
 (6) In den Ausbildungsvorschriften ist ferner vorzusehen, daß den Lehrlingen, insbesondere auch solchen, die bei einem Lehrberechtigten, dessen Betrieb nur saisonmäßig geführt wird, ausgebildet werden, die Möglichkeit gegeben wird, vor einer von der Lehrlingsstelle in sinngemäßer Anwendung des § 22 gebildeten Kommission Teilprüfungen zur Feststellung des jeweiligen Ausbildungsstandes abzulegen, wenn eine solche Maßnahme im Hinblick auf die besonderen Anforderungen des Lehrberufes zweckmäßig ist und die Lehrlingsstellen in der Lage sind, die erforderliche Anzahl von Prüfungskommissionen einzurichten.
 (7) Wenn im Rahmen der gemäß Abs. 6 vorgesehenen Teilprüfungen die Fertigkeiten und Kenntnisse, die Gegenstand der Lehrabschlußprüfung sind, geprüft werden, ist in den Ausbildungsvorschriften festzulegen, daß durch die erfolgreiche Ablegung der Teilprüfungen und die Erreichung des Lehrzieles der letzten Klasse der Berufsschule die Ablegung der Lehrabschlußprüfung ersetzt wird.
@@ -198,13 +201,13 @@ Ausbildungsvorschriften
 § 11. Die Eltern oder die sonstigen Erziehungsberechtigten eines minderjährigen Lehrlings haben im Zusammenwirken mit dem Lehrberechtigten den Lehrling dazu anzuhalten, seine Pflichten auf Grund der Vorschriften über die Berufsausbildung und auf Grund des Lehrvertrages zu erfüllen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12080955","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 12","id":"NOR12089078","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Lehrverhältnis und Lehrvertrag
 § 12. (1) Das Lehrverhältnis wird durch den Eintritt des Lehrlings in die fachliche Ausbildung und Verwendung begründet und durch den Lehrvertrag geregelt. Der Lehrvertrag ist unter Bedachtnahme auf den Zweck der Ausbildung in einem in der Lehrberufsliste angeführten Lehrberuf zwischen dem Lehrberechtigten und dem Lehrling schriftlich abzuschließen. Der Abschluß des Lehrvertrages eines minderjährigen Lehrlings bedarf der Zustimmung des gesetzlichen Vertreters des Lehrlings.
 (2) Verträge, deren Gegenstand die Erlernung von Tätigkeiten ist, die nicht in der Lehrberufsliste als Lehrberufe festgesetzt sind, begründen kein Lehrverhältnis im Sinne dieses Bundesgesetzes.
 (3) Der Lehrvertrag hat zu enthalten:
-- 1. Bei physischen Personen den Vornamen, den Familiennamen und den Wohnort des Lehrberechtigten, bei juristischen Personen oder Personengesellschaften des Handelsrechtes die Firma und den Sitz des Lehrberechtigten; weiters den Gegenstand des Betriebes und den Standort der festen Betriebsstätten, in denen der Lehrling ausgebildet werden soll, gegebenenfalls den Vornamen, den Familiennamen und den Wohnort des Stellvertreters oder den Vornamen und den Familiennamen des Ausbilders; sofern jedoch ein Ausbildungsleiter (§ 3 Abs. 5) betraut wurde, dessen Vornamen und Familiennamen;
+- 1. Bei physischen Personen den Vornamen, den Familiennamen und den Wohnort des Lehrberechtigten, bei juristischen Personen oder Personengesellschaften des Handelsrechtes oder eingetragenen Erwerbsgesellschaften die Firma und den Sitz des Lehrberechtigten; weiters den Gegenstand des Betriebes und den Standort der festen Betriebsstätten, in denen der Lehrling ausgebildet werden soll, gegebenenfalls den Vornamen, den Familiennamen und den Wohnort des gewerberechtlichen Geschäftsführers oder den Vornamen und den Familiennamen des Ausbilders; sofern jedoch ein Ausbildungsleiter (§ 3 Abs. 5) betraut wurde, dessen Vornamen und Familiennamen;
 - 2. den Vornamen und den Familiennamen des Lehrlings, sein Geburtsdatum und seinen Geburtsort, seinen Wohnort, bei minderjährigen ehelichen Lehrling den Vornamen, Familiennamen und den Wohnort beider Elternteile, ansonsten bei minderjährigen Lehrlingen den Vornamen, den Familiennamen und den Wohnort seines gesetzlichen Vertreters sowie die Bezeichnung und den Sitz des allfälligen Amtsvormundes;
 - 3. die Bezeichnung des Lehrberufes, den der Lehrling erlernen soll und die für diesen Lehrberuf festgesetzte Dauer der Lehrzeit;
 - 4. das Eintrittsdatum als den kalendermäßigen Beginn und das kalendermäßige Ende des Lehrverhältnisses;
@@ -224,7 +227,7 @@ Lehrverhältnis und Lehrvertrag
 (7) Durch die Nichteinhaltung der Schriftform und der Bestimmungen der Abs. 3 und 4 wird keine Nichtigkeit des Lehrvertrages bewirkt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12080956","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 13","id":"NOR12089079","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Dauer des Lehrverhältnisses
 § 13. (1) Der Lehrvertrag ist für die für den Lehrberuf festgesetzte Dauer der Lehrzeit (§ 7 Abs. 1 lit. b), bei gleichzeitiger Ausbildung in zwei Lehrberufen für die sich aus § 6 Abs. 2 ergebende Zeit, abzuschließen. Eine kürzere als diese Zeit darf nur vereinbart werden, wenn
@@ -236,7 +239,7 @@ Dauer des Lehrverhältnisses
 - a) die Teile der Lehrzeit, die in demselben Lehrberuf bereits zurückgelegt worden sind, in vollem Ausmaß,
 - b) die in einem verwandten Lehrberuf zurückgelegte, in der Lehrberufsliste festgesetzte Lehrzeit, in dem gemäß § 7 Abs. 1 lit. d bezeichneten Ausmaß,
 - c) die in einem verwandten Lehrberuf zurückgelegten Teile einer Lehrzeit - sofern sie nicht ohnehin im vollen Ausmaß anzurechnen sind - im Verhältnis des Anteiles der zurückgelegten Lehrzeit zu dem in der Lehrberufsliste gemäß § 7 Abs. 1 lit. d bezeichneten Ausmaß der Anrechnung,
-- d) die in einem Ausbildungszweig der Land- und Forstwirtschaft zurückgelegte Lehrzeit unter Bedachtnahme auf das in einer fachlich nahestehenden Beschäftigung Gelernte und dessen Verwertbarkeit für den Lehrberuf im Höchstausmaß von zwei Dritteln der für den Lehrberuf festgesetzten Dauer der Lehrzeit,
+- d) die in einem Ausbildungszweig der Land- und Forstwirtschaft zurückgelegte Lehrzeit unter Bedachtnahme auf das in einer fachlich nahestehenden Beschäftigung Gelernte und dessen Verwertbarkeit für den Lehrberuf im Höchstausmaß von zwei Dritteln der für den Lehrberuf festgesetzten Dauer der Lehrzeit, es sei denn, daß für diesen Ausbildungszweig eine Verwandtschaftsregelung in der Lehrberufsliste festgelegt ist,
 - e) nach Einholung eines binnen vier Wochen zu erstattenden Gutachtens des Landes-Berufsausbildungsbeirates im Ausland zurückgelegte Lehrzeiten oder vergleichbare berufsorientierte Ausbildungszeiten, wenn ein Vergleich der ausländischen Rechtsvorschriften mit den Bestimmungen des österreichischen Rechtes, insbesondere auch mit den gemäß § 8 erlassenen Ausbildungsvorschriften und den schulrechtlichen Vorschriften betreffend die Berufsschule ergibt, daß die im Ausland zurückgelegte Ausbildung mit einer in Österreich zurückgelegten Lehrzeit in dem in Betracht kommenden Lehrberuf gleichgesetzt werden kann,
 - f) die Zeiten des Weiterbesuches der Berufsschule gemäß § 21 Abs. 2 des Schulpflichtgesetzes, BGBl. Nr. 241/1962,
 - g) im Ausland zurückgelegte Ausbildungszeiten, wenn sie gemäß § 27b gleichgehalten sind.
@@ -258,11 +261,11 @@ Dauer des Lehrverhältnisses
 (3) Wenn ein Lehrverhältnis gemäß Abs. 2 lit. d endet und der Lehrberechtigte innerhalb von sechs Monaten nach Endigung des Lehrverhältnisses seine Tätigkeit wieder aufnimmt, ist das Lehrverhältnis fortzusetzen, wenn der Lehrling innerhalb von zwei Wochen nach Verständigung von der Wiederaufnahme der Tätigkeit durch den Lehrberechtigten oder sonst innerhalb von zwei Monaten nach Wiederaufnahme der Tätigkeit eine diesbezügliche schriftliche Erklärung abgibt. Die vier Monate übersteigende Zeit zwischen der Endigung des Lehrverhältnisses und seiner Fortsetzung ist auf die für den Lehrberuf festgesetzte Lehrzeit nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12080957","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 15","id":"NOR12089080","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Vorzeitige Auflösung des Lehrverhältnisses
 § 15. (1) Das Lehrverhältnis kann rechtswirksam nur bei Vorliegen einer der Voraussetzungen der Abs. 2 bis 5 vorzeitig aufgelöst werden. Die Auflösung bedarf ferner zur Rechtswirksamkeit der Schriftform und bei minderjährigen Lehrlingen in den Fällen der Abs. 2 und 4 überdies der Zustimmung des gesetzlichen Vertreters, jedoch keiner vormundschaftsbehördlichen Genehmigung.
-(2) Während der ersten zwei Monate - sofern in dieser Zeit der Lehrling seine Schulpflicht in einer lehrgangsmäßigen Berufsschule erfüllt, jedoch während des ersten Monates der Ausbildung im Betrieb - kann sowohl der Lehrberechtigte als auch der Lehrling das Lehrverhältnis jederzeit einseitig auflösen.
+(2) Während der ersten zwei Monate - sofern in dieser Zeit der Lehrling seine Schulpflicht in einer lehrgangsmäßigen Berufsschule erfüllt, jedoch während der ersten sechs Wochen der Ausbildung im Lehrbetrieb (in der Ausbildungsstätte) - kann sowohl der Lehrberechtigte als auch der Lehrling das Lehrverhältnis jederzeit einseitig auflösen.
 (3) Gründe, die den Lehrberechtigten zur vorzeitigen Auflösung des Lehrverhältnisses berechtigen, liegen vor, wenn
 - a) der Lehrling sich eines Diebstahls, einer Veruntreuung oder einer sonstigen strafbaren Handlung schuldig macht, die ihn des Vertrauens des Lehrberechtigten unwürdig macht oder der Lehrling länger als einen Monat in Haft, ausgenommen Untersuchungshaft, gehalten wird;
 - b) der Lehrling den Lehrberechtigten, dessen Betriebs- oder Haushaltsangehörige tätlich oder erheblich wörtlich beleidigt oder gefährlich bedroht hat oder der Lehrling die Betriebsangehörigen zur Nichtbefolgung von betrieblichen Anordnungen, zu unordentlichem Lebenswandel oder zu unsittlichen oder gesetzwidrigen Handlungen zu verleiten sucht;
@@ -283,12 +286,12 @@ Vorzeitige Auflösung des Lehrverhältnisses
 (5) Bei einvernehmlicher Auflösung des Lehrverhältnisses nach Ablauf der gemäß Abs. 2 zutreffenden Frist muß eine Amtsbestätigung eines Gerichts (§ 92 ASGG) oder eine Bescheinigung einer Kammer für Arbeiter und Angestellte vorliegen, aus der hervorgeht, daß der Lehrling über die Bestimmungen betreffend die Endigung und die vorzeitige Auflösung des Lehrverhältnisses belehrt wurde.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12071861","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
+<!-- {"label":"§ 16","id":"NOR12089081","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
-Lehrzeugnis
+**Lehrzeugnis**
 § 16. (1) Nach Endigung oder vorzeitiger Auflösung des Lehrverhältnisses hat der Lehrberechtigte auf eigene Kosten dem Lehrling ein Zeugnis (Lehrzeugnis) auszustellen. Dieses Zeugnis muß Angaben über den Lehrberuf und kalendermäßige Angaben über die Dauer des Lehrverhältnisses enthalten; es können auch Angaben über die erworbenen Fertigkeiten und Kenntnisse aufgenommen werden. Angaben, die dem Lehrling das Fortkommen erschweren könnten, sind nicht zulässig.
 (2) Das Lehrzeugnis unterliegt nicht der Gebührenpflicht im Sinne des Gebührengesetzes 1957, BGBl. Nr. 267.
-(3) Die Lehrlingsstelle hat die Richtigkeit der Angaben über den Lehrberuf und die Dauer des Lehrverhältnisses in Lehrzeugnissen auf Antrag des Zeugnisinhabers zu bestätigen, wenn und insoweit der dem Antrag zu Grunde liegende Lehrvertrag bei der Lehrlingsstelle eingetragen ist. Bestätigte Lehrzeugnisse begründen für die Zulassung zur Lehrabschlußprüfung, zu einer Zusatzprüfung und für einen Befähigungsnachweis im Sinne der Gewerbeordnung 1973 vollen Beweis über die so beurkundete Lehrzeit.
+(3) Die Lehrlingsstelle hat die Richtigkeit der Angaben über den Lehrberuf und die Dauer des Lehrverhältnisses in Lehrzeugnissen auf Antrag des Zeugnisinhabers zu bestätigen, wenn und insoweit der dem Antrag zu Grunde liegende Lehrvertrag bei der Lehrlingsstelle eingetragen ist. Bestätigte Lehrzeugnisse begründen für die Zulassung zur Lehrabschlußprüfung, zu einer Zusatzprüfung und für einen Befähigungsnachweis im Sinne der Gewerbeordnung 1994 vollen Beweis über die so beurkundete Lehrzeit.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12071862","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
@@ -383,24 +386,25 @@ Prüfungskommissionen für die Lehrabschlußprüfungen
 (9) Die Lehrlingsstellen haben die Mitglieder der von ihnen errichteten Prüfungskommission bei der Durchführung der Prüfungen, insbesondere auch hinsichtlich einer einheitlichen Handhabung der Prüfungsbestimmungen, zu unterstützen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12080961","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 23","id":"NOR12089082","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Zulassung zur Lehrabschlußprüfung
 § 23. (1) Zur Lehrabschlußprüfung im erlernten oder in einem verwandten Lehrberuf sind unter der Voraussetzung, daß die im Abs. 3 geforderten Nachweise erbracht werden, zuzulassen:
 - a) Lehrlinge;
 - b) Personen, die die festgesetzte Lehrzeit allenfalls unter Anrechnung einer schulmäßigen Ausbildung gemäß § 28 dieses Bundesgesetzes oder von Zeiten gemäß § 29 dieses Bundesgesetzes beendet haben; und
 - c) Personen, die auf Grund einer schulmäßigen Ausbildung keine Lehrzeit zurücklegen müssen.
-(2) Die Zulassung zur Lehrabschlußprüfung ist in den Fällen des Abs. 1 lit. a und lit. b bei der für die Ausbildungsstätte des Lehrlings örtlich zuständigen Lehrlingsstelle frühestens vier Monate vor Beendigung der festgesetzten Lehrzeit, sonst nach Wahl des Prüfungswerbers entweder bei der nach dem Arbeitsort oder bei der nach dem Wohnort des Prüfungswerbers örtlich zuständigen Lehrlingsstelle zu beantragen. Diese Lehrlingsstelle hat über den Antrag zu entscheiden und den Prüfungstermin festzusetzen, der bei Lehrlingen auch in den letzten acht Wochen der festgesetzten Lehrzeit, jedoch bei ganzjährigen oder saisonmäßigen Berufsschulen nicht früher als vier Wochen vor dem Ende des Unterrichtsjahres, bei Lehrberufen mit zweieinhalb- oder dreieinhalbjähriger Dauer der Lehrzeit vier Wochen vor Beendigung der Berufsschulpflicht und bei lehrgangsmäßigen Berufsschulen nicht vor dem Ende des letzten Lehrganges liegen darf. Wenn der Prüfungswerber eine lehrgangsmäßige Berufsschule in einem anderen Bundesland besucht, dort am Ende dieses Berufsschulbesuches die Möglichkeit der Ablegung der Lehrabschlußprüfung hat, von dieser Möglichkeit Gebrauch machen will und dies der nach dem ersten Satz zuständigen Lehrlingsstelle bekanntgibt, hat diese Lehrlingsstelle die andere Lehrlingsstelle zu verständigen, daß dieser Prüfungswerber die Prüfung im anderen Bundesland ablegen darf. Wenn das Zusammentreten der Prüfungskommission nicht zeitgerecht (§ 21 Abs. 2) möglich ist, so hat die nach dem ersten Satz zuständige Lehrlingsstelle auf Antrag des Prüfungswerbers eine andere Lehrlingsstelle, bei der die Ablegung der Lehrabschlußprüfung zeitgerecht möglich ist, zu ersuchen, daß die Prüfung vor der Prüfungskommission dieser Lehrlingsstelle abgelegt werden kann. Die ersuchte Lehrlingsstelle hat diesem Ersuchen zu entsprechen.
+(2) Die Zulassung zur Lehrabschlußprüfung ist im Fall des Abs. 1 lit. a bei der für den Lehrbetrieb (die Ausbildungsstätte) des Lehrlings örtlich zuständigen Lehrlingsstelle frühestens sechs Monate vor Beendigung der festgesetzten Lehrzeit, sonst nach Wahl des Prüfungswerbers entweder bei der nach dem Arbeitsort oder bei der nach dem Wohnort des Prüfungswerbers örtlich zuständigen Lehrlingsstelle zu beantragen. Diese Lehrlingsstelle hat über den Antrag zu entscheiden und den Prüfungstermin festzusetzen, der bei Lehrlingen auch in den letzten zehn Wochen der festgesetzten Lehrzeit, jedoch bei ganzjährigen oder saisonmäßigen Berufsschulen nicht früher als sechs Wochen vor dem Ende des Unterrichtsjahres, bei Lehrberufen mit zweieinhalb- oder dreieinhalbjähriger Dauer der Lehrzeit sechs Wochen vor Beendigung der Berufsschulpflicht und bei lehrgangsmäßigen Berufsschulen nicht vor dem Ende des letzten Lehrgangs liegen darf. Wenn der Prüfungswerber eine Berufsschule in einem anderen Bundesland besucht, dort am Ende dieses Berufsschulbesuches die Möglichkeit der Ablegung der Lehrabschlußprüfung hat, von dieser Möglichkeit Gebrauch machen will und dies der nach dem ersten Satz zuständigen Lehrlingsstelle bekanntgibt, hat diese Lehrlingsstelle die andere Lehrlingsstelle davon zu verständigen, daß der Lehrling die Prüfung im anderen Bundesland ablegen darf. Will ein Lehrling auch die Wiederholungsprüfung bei der Lehrlingsstelle, in dessen Wirkungsbereich sich die von ihm besuchte lehrgangsmäßige Berufsschule befindet, ablegen, so kann er seinen Antrag auf Zulassung zur Wiederholungsprüfung direkt an diese Lehrlingsstelle richten. Wenn das Zusammentreten der Prüfungskommission nicht rechtzeitig möglich ist, so hat die nach dem ersten Satz zuständige Lehrlingsstelle auf Antrag des Prüfungswerbers eine andere Lehrlingsstelle, bei der die Ablegung der Lehrabschlußprüfung rechtzeitig möglich ist, darum zu ersuchen, daß die Prüfung von der Prüfungskommission dieser Lehrlingsstelle abgelegt werden kann. Die ersuchte Lehrlingsstelle hat diesem Ersuchen zu entsprechen.
+(2a) Lehrlinge, die die Berufsschule erfolgreich abgeschlossen haben, können bereits ab Beginn ihres letzten Lehrjahres die Zulassung zur Lehrabschlußprüfung beantragen und zur Lehrabschlußprüfung antreten, wenn der Lehrberechtigte in dem Antrag auf Zulassung zur Lehrabschlußprüfung der vorzeitigen Ablegung der Lehrabschlußprüfung zugestimmt hat oder das Lehrverhältnis einvernehmlich vorzeitig aufgelöst wurde oder vor Ablauf der vereinbarten Lehrzeit geendet hat.
 (3) Dem Antrag des Prüfungswerbers um Zulassung zur Lehrabschlußprüfung sind anzuschließen:
 - a) Nachweise über die Dauer der zurückgelegten Lehrzeit oder der gemäß § 13 Abs. 2 anzurechnenden Lehrzeit oder das Zeugnis einer Schule, deren erfolgreicher Besuch die Lehrzeit ganz oder teilweise ersetzt;
 - b) der Nachweis über den Besuch der Berufsschule oder über die Befreiung von der Berufsschulpflicht und
 - c) der Nachweis über die Entrichtung der Prüfungstaxe.
 (4) Die Prüfung ist vor einer Prüfungskommission abzulegen, die bei der Lehrlingsstelle, die über die Zulassung entschieden hat, errichtet worden ist. Ist im örtlichen Bereich dieser Lehrlingsstelle keine Prüfungskommission für diesen Lehrberuf errichtet worden (§ 22 Abs. 8) oder liegt ein Fall des § 23 Abs. 2 vorletzter oder letzter Satz vor, so kann die Prüfung vor einer entsprechenden Prüfungskommission einer anderen Lehrlingsstelle abgelegt werden.
 (5) Die Bezirksverwaltungsbehörde hat auf Grund eines Antrages ausnahmsweise einen Prüfungswerber auch ohne Nachweis der Voraussetzungen gemäß Abs. 1 und Abs. 3 lit. a und b nach Anhörung der Landeskammer der gewerblichen Wirtschaft und der Kammer für Arbeiter und Angestellte zur Lehrabschlußprüfung zuzulassen,
-- a) wenn dieser das 21. Lebensjahr vollendet hat und glaubhaft macht, daß er auf eine andere Weise die im betreffenden Lehrberuf erforderlichen Fertigkeiten und Kenntnisse, beispielsweise durch eine entsprechend lange und einschlägige Anlerntätigkeit oder sonstige praktische Tätigkeit oder durch den Besuch entsprechender Kursveranstaltungen erworben hat; oder
+- a) wenn dieser das 20. Lebensjahr vollendet hat und glaubhaft macht, daß er auf eine andere Weise die im betreffenden Lehrberuf erforderlichen Fertigkeiten und Kenntnisse, beispielsweise durch eine entsprechend lange und einschlägige Anlerntätigkeit oder sonstige praktische Tätigkeit oder durch den Besuch entsprechender Kursveranstaltungen erworben hat; oder
 - b) wenn dieser die Zurücklegung von mindestens der Hälfte der für den Lehrberuf festgesetzten Lehrzeit, allenfalls unter Berücksichtigung eines Lehrzeitersatzes, nachweist und für ihn keine Möglichkeit besteht, einen Lehrvertrag für die auf die im Lehrberuf festgesetzte Dauer der Lehrzeit fehlende Zeit abzuschließen.
 Auf Grund der vom Antragsteller der Bezirksverwaltungsbehörde bekanntgegebenen Wahl, ob er die Prüfung vor der Prüfungskommission der nach seinem Arbeitsort oder der nach seinem Wohnort örtlich zuständigen Lehrlingsstelle ablegen will, hat die Bezirksverwaltungsbehörde diese Lehrlingsstelle von der rechtskräftigen Zulassung zur Lehrabschlußprüfung zu verständigen. Die Lehrlingsstelle hat den Prüfungstermin festzusetzen, der in den Fällen der lit. b nicht vor dem Zeitpunkt liegen darf, zu dem der Prüfungswerber als Lehrling frühestens die Prüfung hätte ablegen dürfen.
-(6) Behinderte, die die im betreffenden Lehrberuf erforderlichen Fertigkeiten und Kenntnisse oder einen Teil davon im Wege von Maßnahmen zu ihrer Rehabilitation erworben haben, sind ohne Rücksicht auf das im Abs. 5 lit. a verlangte Mindestalter bei Vorliegen der in dieser Bestimmung sonst geforderten Voraussetzungen zur Lehrabschlußprüfung zuzulassen; andere Personen, für die das Erfordernis der Vollendung des im Abs. 5 lit. a verlangten Mindestalters eine besondere Härte darstellen würde, sind bei Vorliegen der in dieser Bestimmung sonst geforderten Voraussetzungen zur Lehrabschlußprüfung zuzulassen, wenn sie das 20. Lebensjahr vollendet haben.
+(6) Personen, die die im betreffenden Lehrberuf erforderlichen Fertigkeiten und Kenntnisse oder einen Teil davon im Wege von Maßnahmen zu ihrer Rehabilitation erworben haben, sind ohne Rücksicht auf das im Abs. 5 lit. a verlangte Mindestalter bei Vorliegen der in dieser Bestimmung sonst geforderten Voraussetzung zur Lehrabschlußprüfung zuzulassen; andere Personen, für die das Erfordernis der Vollendung des im Abs. 5 lit. a verlangten Mindestalters eine besondere Härte darstellen würde, sind bei Vorliegen der in dieser Bestimmung sonst geforderten Voraussetzungen zur Lehrabschlußprüfung zuzulassen, wenn sie das 19. Lebensjahr vollendet haben.
 (7) Wenn es im Interesse der Verbesserung der Vorbereitung auf die Lehrabschlußprüfung der unter Abs. 5 lit. a fallenden Prüfungswerber gelegen ist, hat der Bundesminister für Handel, Gewerbe und Industrie durch Verordnung die Mindestdauer für Kurse festzusetzen, die dieser Vorbereitung dienen; er hat hiebei die in den Berufsbildern der in Betracht kommenden Lehrberufe angeführten Fertigkeiten und Kenntnisse, die erforderliche Gestaltung der Kurse sowie die in Betracht kommenden Altersgruppen der Kursteilnehmer zu berücksichtigen. Die im Abs. 5 lit. a verlangte Glaubhaftmachung wird jedenfalls durch die Vorlage einer Bestätigung über die Teilnahme an einem solchen Kurs erbracht.
 (8) Bei der Lehrabschlußprüfung entfällt die theoretische Prüfung, wenn der Prüfungswerber die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluß einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule, deren Sonderformen einschließlich der Schulversuche nachweist.
 
@@ -447,11 +451,11 @@ Prüfungszeugnis und Lehrbrief
 (5) Auf Antrag des Prüflings hat die Lehrlingsstelle einen Lehrbrief in Form einer entsprechend gestalteten Urkunde auszustellen. In dem Lehrbrief ist die Beendigung des Lehrverhältnisses und die erfolgreiche Ablegung der Lehrabschlußprüfung in dem betreffenden Lehrberuf, im Falle der Bewertung der Prüfung mit Auszeichnung auch dies zu beurkunden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12080963","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 27","id":"NOR12089083","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Zusatzprüfung
 § 27. (1) Nach erfolgreicher Ablegung einer Lehrabschlußprüfung kann eine Zusatzprüfung in einem verwandten Lehrberuf (§ 5 Abs. 4) abgelegt werden. Handelt es sich um einen verwandten Lehrberuf, dessen festgesetzte Lehrzeit länger als die des erlernten Berufes ist, so ist eine Tätigkeit im erlernten Beruf oder im verwandten Lehrberuf mindestens im Ausmaß der auf die im verwandten Lehrberuf festgesetzte Lehrzeit fehlenden Dauer nachzuweisen.
-(2) Die Zusatzprüfung erstreckt sich grundsätzlich auf die Gegenstände der praktischen Prüfung. Der Bundesminister für wirtschaftliche Angelegenheiten hat in der Prüfungsordnung des verwandten Lehrberufs davon abweichend festzulegen, daß andere oder zusätzliche Gegenstände zu prüfen sind oder daß Teile der praktischen Prüfung nicht zu prüfen sind, wenn dies auf Grund der Verwandtschaft der Lehrberufe zueinander im Hinblick auf den im § 21 Abs. 1 festgelegten Zweck sachlich vertretbar ist.
+(2) Die Zusatzprüfung erstreckt sich grundsätzlich auf die Gegenstände der praktischen Prüfung. Der Bundesminister für wirtschaftliche Angelegenheiten hat in der Prüfungsordnung des verwandten Lehrberufs davon abweichend festzulegen, daß andere oder zusätzliche Gegenstände zu prüfen sind oder daß Teile der praktischen Prüfung nicht zu prüfen sind, wenn dies auf Grund der Verwandtschaft der Lehrberufe zueinander, insbesondere bei Verwandtschaften gemäß § 5 Abs. 4 letzter Satz, im Hinblick auf den im § 21 Abs. 1 festgelegten Zweck sachlich vertretbar ist.
 (3) Die Zusatzprüfung gilt als Lehrabschlußprüfung im verwandten Lehrberuf; §§ 21 bis 23, 25 und 26 haben sinngemäß Anwendung zu finden.
 
 ## § 27a
@@ -515,10 +519,10 @@ Ausbilderprüfung
 (5) Der Landeshauptmann hat der Lehrlingsstelle sowie der Kammer für Arbeiter und Angestellte jene Personen bekanntzugeben, die die Ausbilderprüfung erfolgreich abgelegt haben.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR12071884","since":"1979-07-01","amended_by":"BGBl. Nr. 232/1978"} -->
+<!-- {"label":"§ 29b","id":"NOR12089084","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Prüfungskommissionen für die Ausbilderprüfung
-§ 29b. (1) Die Ausbilderprüfungen sind, sofern § 23a der Gewerbeordnung 1973 nicht anderes bestimmt, vor Prüfungskommissionen abzulegen, die der Landeshauptmann zu errichten hat. Jede Prüfungskommission besteht aus einem Vorsitzenden und zwei Beisitzern.
+§ 29b. (1) Die Ausbilderprüfungen sind, sofern § 23a der Gewerbeordnung 1994 nicht anderes bestimmt, vor Prüfungskommissionen abzulegen, die der Landeshauptmann zu errichten hat. Jede Prüfungskommission besteht aus einem Vorsitzenden und zwei Beisitzern.
 (2) Die Mitglieder der Prüfungskommission müssen die für die Lehrlingsausbildung erforderlichen Kenntnisse sowie entweder
 - a) eine mindestens dreijährige Ausbildungspraxis besitzen und die Lehrabschlußprüfung erfolgreich abgelegt haben bzw. eine diese Prüfung gemäß § 8 Abs. 7 oder § 28 ersetzende Ausbildung oder
 - b) eine mindestens sechsjährige Ausbildungspraxis
@@ -554,30 +558,34 @@ Prüfungsvorgang
 (5) Die Ausbilderprüfung kann im Falle des Nichtbestehens frühestens nach drei Monaten wiederholt werden.
 
 ## § 29f
-<!-- {"label":"§ 29f","id":"NOR12071888","since":"1979-07-01","amended_by":"BGBl. Nr. 232/1978"} -->
+<!-- {"label":"§ 29f","id":"NOR12089085","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Prüfungszeugnis
 § 29f. (1) Der Landeshauptmann hat dem Prüfling nach Ablegung der Ausbilderprüfung ein Prüfungszeugnis auszustellen, das die Beurteilung des Prüfungsergebnisses zu enthalten hat.
-(2) Das Prüfungszeugnis sowie das Zeugnis über den bestandenen Prüfungsteil Ausbilderprüfung gemäß § 350 Abs. 6 letzter Satz der Gewerbeordnung 1973 unterliegen nicht der Gebührenpflicht im Sinne des Gebührengesetzes 1957, BGBl. Nr. 267.
+(2) Das Prüfungszeugnis sowie das Zeugnis über den bestandenen Prüfungsteil Ausbilderprüfung gemäß § 350 Abs. 6 letzter Satz der Gewerbeordnung 1994 unterliegen nicht der Gebührenpflicht im Sinne des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## § 29g
-<!-- {"label":"§ 29g","id":"NOR12080968","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 29g","id":"NOR12089086","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
-Vorbereitung auf die Ausbilderprüfung
-§ 29g. (1) Wer anerkannte Kurse zur Vorbereitung auf die Ausbilderprüfung durchführen will, hat einen diesbezüglichen Antrag an den Bundesminister für Handel, Gewerbe und Industrie zu stellen und die die Kursveranstaltung betreffenden Unterlagen anzuschließen. Ergibt sich auf Grund der Prüfung durch den Bundesminister für Handel, Gewerbe und Industrie, daß durch den Kurs die für die Ablegung der Ausbilderprüfung notwendigen Kenntnisse vermittelt werden können, so hat der Bundesminister für Handel, Gewerbe und Industrie dem Antragsteller die Berechtigung zu erteilen, solche Kurse als anerkannte Kurse zu bezeichnen. Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung diesbezügliche Richtlinien festlegen.
-(2) Die von den gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer sowie von Bildungseinrichtungen, die von diesen Interessenvertretungen getragen werden, durchgeführten Kurse zur Vorbereitung auf die Ausbilderprüfung dürfen ohne eine Berechtigung gemäß Abs. 1 als anerkannte Kurse bezeichnet werden.
-(3) Wenn die im Abs. 1 genannten Voraussetzungen nicht mehr gegeben sind, ist dem Inhaber der Berechtigung unter Androhung des Entzuges der Berechtigung eine angemessene, höchstens sechs Monate dauernde Frist zur Behebung der Mängel zu setzen. Werden die Mängel innerhalb der gesetzten Frist nicht behoben, so hat der Bundesminister für Handel, Gewerbe und Industrie die Berechtigung zu entziehen.
+**Ausbilderkurs**
+§ 29g. (1) Zweck des Ausbilderkurses ist es, Lehrberechtigten oder Ausbildern die für die Ausbildung von Lehrlingen erforderlichen Fachkenntnisse in den im § 29a Abs. 2 lit. a bis e angeführten Bereichen und die Befähigung zu deren praktischer Anwendung zu vermitteln. Der Ausbilderkurs hat zumindest 40 Unterrichtseinheiten zu umfassen und ist mit einem Fachgespräch abzuschließen.
+(2) Wer Ausbilderkurse durchführen will, hat einen diesbezüglichen Antrag an die Lehrlingsstelle zu stellen und die die Kursveranstaltung betreffenden Unterlagen anzuschließen. Ergibt sich auf Grund der Prüfung durch die Lehrlingsstelle, daß durch den Kurs die für die Ausbildung von Lehrlingen erforderlichen pädagogisch-psychologischen, ausbildungsplanerischen und ausbildungsmethodischen sowie rechtlichen Kenntnisse und Fertigkeiten vermittelt werden, so hat die Lehrlingsstelle dem Antragsteller die Berechtigung zu erteilen, solche Kurse als Ausbilderkurse zu bezeichnen.
+(3) Die von den Wirtschaftskammern und Arbeiterkammern sowie von Bildungseinrichtungen, die von diesen Interessenvertretungen getragen werden, durchgeführten Ausbilderkurse dürfen ohne eine Berechtigung gemäß Abs. 2 als Ausbilderkurse bezeichnet werden.
+(4) Wenn die in Abs. 2 genannten Voraussetzungen nicht mehr gegeben sind, ist dem Inhaber der Berechtigung eine angemessene, höchstens sechs Wochen dauernde Frist zur Behebung der Mängel zu setzen. Werden die Mängel innerhalb der gesetzten Frist nicht behoben, so hat die Lehrlingsstelle die Berechtigung zu entziehen. Das Verfahren zur Behebung von Mängel sowie zum Entzug der Berechtigung ist von Amts wegen oder über begründeten schriftlichen Antrag einer Landeskammer der gewerblichen Wirtschaft oder der Kammer für Arbeiter und Angestellte von der Lehrlingsstelle einzuleiten.
+(5) Der Inhaber der Berechtigung hat hinsichtlich der Zulassung zu Ausbilderkursen § 29c und hinsichtlich des Zeugnisses § 29f sinngemäß anzuwenden.
 
 ## § 29h
-<!-- {"label":"§ 29h","id":"NOR12080969","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 29h","id":"NOR12089087","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
-Ersatz der Ausbilderprüfung
-§ 29h. (1) Eine Prüfung, die auf Grund ihres Inhaltes unter Bedachtnahme auf die Aufgabenbereiche der Ausbilderprüfung (§ 29a Abs. 2) der Ausbilderprüfung gleichgehalten werden kann und die in einer Verordnung gemäß Abs. 2 bezeichnet wird, ersetzt die Ausbilderprüfung; die erfolgreiche Ablegung dieser Prüfung gilt als erfolgreiche Ablegung der Ausbilderprüfung.
-(2) Der Bundesminister für Handel, Gewerbe und Industrie hat mit Verordnung festzulegen, welche Prüfungen die Ausbilderprüfung gemäß Abs. 1 ersetzen.
-(3) Im Ausland erfolgreich abgelegte Prüfungen, die auf Grund ihres Inhaltes unter Bedachtnahme auf die Aufgabenbereiche der Ausbilderprüfung (§ 29a Abs. 2) im wesentlichen gleichwertig sind, sind der Ausbilderprüfung gleichgehalten, wenn dies in Staatsverträgen festgelegt worden ist. Hierüber ist über Antrag eine Bestätigung durch die Lehrlingsstelle auszustellen. Der Bundesminister für wirtschaftliche Angelegenheiten hat weiters auf Antrag im Ausland erfolgreich abgelegte Prüfungen, die auf Grund ihres Inhaltes unter Bedachtnahme auf die Aufgabenbereiche der Ausbilderprüfung (§ 29a Abs. 2) im wesentlichen gleichwertig sind, der Ausbilderprüfung gleichzuhalten, wenn der Antragsteller außerdem die Kenntnis der einschlägigen österreichischen Rechtsvorschriften glaubhaft macht.
+**Gleichhaltung der Ausbilderprüfung oder des Ausbilderkurses**
+§29h. (1) Eine Prüfung oder eine Ausbildung, die sich auch auf die Aufgabenbereiche gemäß §29a Abs.2 bezieht, kann durch Verordnung des Bundesministers für wirtschaftliche Angelegenheiten der Ausbilderprüfung oder einem Ausbilderkurs gleichgehalten werden.
+(2) Der Bundesminister für wirtschaftliche Angelegenheiten kann eine im Inland erfolgreich abgelegte, durch Abs.1 nicht erfaßte Prüfung oder eine im Inland erfolgreich absolvierte, durch Abs.1 nicht erfaßte Ausbildung, die sich weitgehend auf die Aufgabenbereiche gemäß §29a Abs.2 bezieht und daher im wesentlichen gleichwertig ist, auf Antrag desjenigen, der diese Prüfung abgelegt oder diese Ausbildung absolviert hat, der Ausbilderprüfung oder einem Ausbilderkurs gleichhalten.
+(3) Eine im Ausland erfolgreich abgelegte Prüfung oder erfolgreich absolvierte Ausbildung, die sich weitgehend auf die Aufgabenbereiche gemäß §29a Abs.2 bezieht und daher im wesentlichen gleichwertig ist, ist der Ausbilderprüfung oder einem Ausbilderkurs gleichgehalten, wenn dies in Staatsverträgen festgelegt worden ist. Hierüber ist über Antrag eine Bestätigung durch die Lehrlingsstelle auszustellen.
+(4) Der Bundesminister für wirtschaftliche Angelegenheiten hat eine im Ausland erfolgreich abgelegte Prüfung oder erfolgreich absolvierte Ausbildung, die sich weitgehend auf die Aufgabenbereiche gemäß §29a Abs.2 bezieht und daher im wesentlichen gleichwertig ist, der Ausbilderprüfung oder einem Ausbilderkurs gleichzuhalten, wenn der Antragsteller die Kenntnis der einschlägigen österreichischen Rechtsvorschriften glaubhaft macht.
+(5) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung Berufe bezeichnen, die Lehrlinge ausbilden dürfen, ohne den Anforderungen des §2 Abs.2 lit.c zu entsprechen, wenn in den für die jeweiligen Berufe geltenden Berufszugangsregelungen ein Fachgespräch betreffend ausreichende Kenntnisse über die Aufgabenbereiche gemäß §29a Abs.2 integriert ist oder zusätzlich absolviert wird.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12071872","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
+<!-- {"label":"§ 30","id":"NOR12089088","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Besondere selbständige Ausbildungseinrichtungen
 § 30. (1) Das Ausbilden von Personen in einem Lehrberuf in besonderen selbständigen Ausbildungseinrichtungen, die weder von einem Lehrberechtigten geführt werden, noch Schulen oder im § 29 angeführte Anstalten sind, bedarf einer Bewilligung.
@@ -587,7 +595,7 @@ Besondere selbständige Ausbildungseinrichtungen
 - c) die Gestaltung der Ausbildung im wesentlichen dem Berufsbild des betreffenden Lehrberufes und das Ausbildungsziel den in der Prüfungsordnung dieses Lehrberufes gestellten Anforderungen entspricht und die Ausbildung mit der Ablegung der Lehrabschlußprüfung abgeschlossen wird,
 - d) glaubhaft gemacht wird, daß die Führung der Ausbildungseinrichtung für mehrere Jahre mit einem hohen Grad der Wahrscheinlichkeit sichergestellt ist, und
 - e) für die Wirtschaft und die Lehrstellenbewerber ein Bedarf nach einer selbständigen Ausbildungseinrichtung besteht und die Ausbildung von Lehrstellenbewerbern im betreffenden Lehrberuf in betrieblichen Lehrverhältnissen nicht gewährleistet ist.
-(3) Die Bewilligung darf bis zum Ausbau sämtlicher Ausbildungsjahrgänge jeweils nur für ein Jahr erteilt werden. Nach Erreichung des vollen Ausbaues ist die Bewilligung unter Bedachtnahme auf die Ausbildungserfolge für die Dauer des Vorliegens der im Abs. 2 festgesetzten Voraussetzungen zu erteilen.
+(3) Die erstmalige Bewilligung ist unter Bedachtnahme auf die Lehrzeit der beantragten Lehrberufe auf die Dauer des längsten der beantragten Lehrberufe zu erteilen. Sodann ist die Bewilligung unbefristet zu erteilen.
 (4) Um die Bewilligung hat der Inhaber der Ausbildungseinrichtung anzusuchen und die für die Prüfung des Vorliegens der im Abs. 2 geforderten Voraussetzungen notwendigen Angaben zu machen und die erforderlichen Unterlagen vorzulegen.
 (5) Wenn die im Abs. 2 lit. a bis d genannten Voraussetzungen nicht mehr gegeben sind, ist dem Inhaber der Bewilligung unter Androhung des Entzuges oder der Nichtverlängerung der Bewilligung eine angemessene, höchstens ein Jahr dauernde Frist zur Behebung der Mängel zu setzen. Werden die Mängel innerhalb der gesetzten Frist nicht behoben, so hat der Bundesminister für Handel, Gewerbe und Industrie die Bewilligung zu entziehen oder nicht zu verlängern.
 (6) Auf die Inhaber einer Bewilligung gemäß Abs. 1, auf die dort in Ausbildung Stehenden und die Ausbildungsverhältnisse überhaupt, finden die Bestimmungen dieses Bundesgesetzes mit Ausnahme der §§ 17 und 18 mit der Maßgabe sinngemäß Anwendung, daß
@@ -595,16 +603,16 @@ Besondere selbständige Ausbildungseinrichtungen
 - b) die in einer besonderen selbständigen Ausbildungseinrichtung zurückgelegte Zeit der Ausbildung der Lehrzeit im betreffenden Lehrberuf gleichgestellt ist.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12080970","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 30a","id":"NOR12089089","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Auszeichnung
-§ 30a. (1) Der Bundesminister für wirtschaftliche Angelegenheiten kann auf einstimmigen Antrag des Bundes-Berufsausbildungsbeirates einem Ausbildungsbetrieb die Auszeichnung verleihen, im geschäftlichen Verkehr das Wappen der Republik Österreich (Bundeswappen) mit dem Hinweis „Staatlich ausgezeichneter Ausbildungsbetrieb'' als Kopfaufdruck auf Geschäftspapieren, auf Druckschriften und Verlautbarungen sowie in der äußeren Geschäftsbezeichnung und in sonstigen Ankündigungen führen zu dürfen.
+§ 30a. (1) Der Bundesminister für wirtschaftliche Angelegenheiten kann auf einstimmigen Antrag des Bundes-Berufsausbildungsbeirates einem Ausbildungsbetrieb die Auszeichnung verleihen, im geschäftlichen Verkehr das Wappen der Republik Österreich (Bundeswappen) mit dem Hinweis „Staatlich ausgezeichneter Ausbildungsbetrieb'' als Kopfaufdruck auf Geschäftspapieren, auf Druckschriften und Verlautbarungen sowie in der äußeren Geschäftsbezeichnung und in sonstigen Ankündigungen führen zu dürfen. Dieses Recht wird durch eine Änderung der Rechtsform nicht berührt. Auszeichnungen unterliegen nicht der Gebührenpflicht im Sinne des Gebührengesetzes 1957, BGBl. Nr. 267, und keinen Bundesverwaltungsabgaben.
 (2) Die Auszeichnung darf nur verliehen werden, wenn der Ausbildungsbetrieb sich durch außergewöhnliche Leistungen in der Ausbildung von Lehrlingen und im Lehrlingswesen Verdienste um die österreichische Wirtschaft erworben hat und eine allgemein geachtete Stellung einnimmt.
 (3) Der Bundesminister für wirtschaftliche Angelegenheiten hat die Auszeichnung zu widerrufen, wenn diese trotz Abmahnung nicht der Vorschrift des Abs. 1 entsprechend geführt wird oder wenn die Voraussetzungen für die Verleihung der Auszeichnung nach Abs. 2 nicht mehr gegeben sind. Der Bundes-Berufsausbildungsbeirat, die Landeskammer der gewerblichen Wirtschaft oder die Kammer für Arbeiter und Angestellte können den Widerruf der Auszeichnung beantragen.
 (4) Ausbildungsbetriebe (Ausbildungsstätten), denen die Auszeichnung nicht verliehen oder diese widerrufen worden ist, dürfen diese nicht führen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12080971","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 31","id":"NOR12089090","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Bundes-Berufsausbildungsbeirat
 § 31. (1) Bei der Bundeskammer der gewerblichen Wirtschaft ist ein Bundes-Berufsausbildungsbeirat zu errichten, der aus zwölf Mitgliedern mit beschließender Stimme und aus zwei Mitgliedern mit beratender Stimme besteht. Niemand kann gleichzeitig dem Bundes-Berufsausbildungsbeirat und einem Landes-Berufsausbildungsbeirat als Mitglied oder Ersatzmitglied angehören.
@@ -612,7 +620,7 @@ Bundes-Berufsausbildungsbeirat
 - a) die Erstattung von Gutachten, in welchen die Notwendigkeit der Erlassung oder Abänderung von Verordnungen auf Grund dieses Bundesgesetzes unter gleichzeitiger Bekanntgabe und Begründung von diesbezüglichen Vorschlägen aufgezeigt wird,
 - b) die Erstattung von Gutachten und Vorschlägen zu Fragen der durch dieses Bundesgesetz geregelten Berufsausbildung an den Bundesminister für wirtschaftliche Angelegenheiten,
 - c) die Erstattung von Gutachten und Vorschlägen zu Fragen der durch dieses Bundesgesetz geregelten Berufsausbildung an die Bundesschulbehörden,
-- d) die Erstattung von Gutachten im Verfahren über die Gleichhaltung von im Ausland abgelegten Lehrabschlußprüfungen und Ausbilderprüfungen, über die Erteilung und Entziehung einer Bewilligung zur Ausbildung von Personen in besonderen selbständigen Ausbildungseinrichtungen sowie über die Erteilung und die Entziehung einer Berechtigung, Kurse zur Vorbereitung auf die Ausbilderprüfung als anerkannte Kurse zu bezeichnen und
+- d) die Erstattung von Gutachten im Verfahren über die Gleichhaltung von im Ausland abgelegten Lehrabschlußprüfungen, von in- und ausländischen Prüfungen oder Ausbildungen, die sich auf die Aufgabenbereiche gemäß § 29a Abs. 2 beziehen und über die Erteilung und Entziehung einer Bewilligung zur Ausbildung von Personen in besonderen selbständigen Ausbildungseinrichtungen und
 - e) das Stellen von Anträgen, mit denen die Verleihung einer öffentlichen Auszeichnung an Ausbildungsbetriebe mit außergewöhnlichen Leistungen in der Ausbildung von Lehrlingen und im Lehrlingswesen empfohlen wird.
 Bei der Erstattung von Gutachten hat der Beirat auf die Ergebnisse der Berufsbildungsforschung entsprechend Bedacht zu nehmen.
 (3) Wenn der Bundesminister für Handel, Gewerbe und Industrie die Erlassung oder Abänderung einer der im Abs. 2 lit. a angeführten Verordnungen beabsichtigt, hat er unter Setzung einer angemessenen, mindestens zweimonatigen Frist ein Gutachten des Beirates einzuholen und auf ein fristgerecht erstattetes Gutachten bei Erlassung der entsprechenden Verordnung Bedacht zu nehmen.
@@ -626,14 +634,14 @@ Bei der Erstattung von Gutachten hat der Beirat auf die Ergebnisse der Berufsbil
 (10) Die Mitglieder (Ersatzmitglieder) des Beirates versehen ihr Amt auf Grund einer öffentlichen Verpflichtung als ein Ehrenamt; sie und die sonst bei den Sitzungen des Beirates Anwesenden sind verpflichtet, über den Verlauf der Beratungen des Beirates Verschwiegenheit zu bewahren. Die Mitglieder und die Ersatzmitglieder des Beirates haben das Recht, der Durchführung von Lehrabschlußprüfungen, Ausbilderprüfungen und allfälligen Teilprüfungen jederzeit beizuwohnen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR12080972","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 31a","id":"NOR12089091","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Landes-Berufsausbildungsbeiräte
 § 31a. (1) Bei jeder Lehrlingsstelle ist ein Landes-Berufsausbildungsbeirat zu errichten, der aus vier Mitgliedern mit beschließender Stimme besteht.
 (2) Dem Beirat obliegt
 - 1. Die Erstattung von Gutachten, Vorschlägen und Anregungen
   - a) über die Vorgangsweise bei der Durchführung der den Lehrlingsstellen übertragenen Aufgaben,
-  - b) zur Durchführung der Lehrabschlußprüfungen, allfälliger Teilprüfungen und der Ausbilderprüfungen,
+  - b) zur Durchführung der Lehrabschlußprüfungen, allfälliger Teilprüfungen und der Ausbilderprüfungen sowie Ausbilderkurse,
   - c) im Zusammenhang mit den unterstützenden Maßnahmen der Lehrlingsstelle gemäß § 22 Abs. 9,
   - d) zu Ausbildungsmaßnahmen im Rahmen eines Ausbildungsverbundes, insbesondere zu dessen Förderung auf Landesebene,
   - e) über finanzielle Förderungsmaßnahmen in Ausbildungsangelegenheiten,
@@ -646,7 +654,8 @@ an den Bundes-Berufsausbildungsbeirat in Angelegenheiten, für die dieser Beirat
 - 6. die Erstattung von Gutachten, Vorschlägen und Anregungen in
 sonstigen Berufsausbildungsangelegenheiten im Bundesland;
 - 7. die Erstattung von Vorschlägen und Anregungen im Zusammenhang
-mit Beschwerden bezüglich der dem Lehrberechtigten im § 9 Abs. 8 auferlegten Pflichten.
+mit Beschwerden bezüglich der dem Lehrberechtigten im § 9 Abs. 8 auferlegten Pflichten;
+- 8. die Erstattung von Gutachten an die Lehrlingsstelle über die Erteilung und Entziehung einer Berechtigung, Ausbilderkurse zu führen.
 (3) Bei Einholung eines Gutachtens oder Vorschlages ist dem Beirat, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, eine angemessene, mindestens zweimonatige Frist zu setzen und auf fristgerecht erstattete Gutachten und Vorschläge des Beirates bei der Entscheidung Bedacht zu nehmen.
 (4) Der Landeshauptmann hat die Mitglieder des Landes-Berufsausbildungsbeirates sowie für jedes Mitglied ein Ersatzmitglied auf Grund von Vorschlägen zu bestellen, welche die Landeskammer der gewerblichen Wirtschaft und die Kammer für Arbeiter und Angestellte für je zwei Mitglieder und Ersatzmitglieder zu erstatten haben. Ferner hat der Landeshauptmann aus dem Kreis der Mitglieder auf Vorschlag der Landeskammer der gewerblichen Wirtschaft nach Anhörung der Kammer für Arbeiter und Angestellte einen Vorsitzenden und auf Vorschlag der Kammer für Arbeiter und Angestellte nach Anhörung der Landeskammer der gewerblichen Wirtschaft einen weiteren Vorsitzenden zu bestellen. Die Vorsitzenden haben einander in der Vorsitzführung zu Beginn jeder Sitzung abzuwechseln.
 (5) Der Landeshauptmann hat ein Mitglied (Ersatzmitglied) abzuberufen, wenn das Mitglied (Ersatzmitglied) selbst oder die Stelle, welche es vorgeschlagen hat, dies beantragt, wenn es zum Mitglied (Ersatzmitglied) des Bundes-Berufsausbildungsbeirates bestellt wird oder wenn es nicht die Gewähr bietet, daß es seine Aufgaben zu erfüllen vermag; gleichzeitig ist ein anderes Mitglied (Ersatzmitglied) zu bestellen.
@@ -654,10 +663,10 @@ mit Beschwerden bezüglich der dem Lehrberechtigten im § 9 Abs. 8 auferlegten P
 (7) Für das Zustandekommen von Beschlüssen des Landes-Berufsausbildungsbeirates ist Stimmeneinhelligkeit erforderlich; kommt keine Stimmeneinhelligkeit zustande, so hat der Vorsitzende dies der für die in Beratung stehende Angelegenheit zuständigen Stelle mitzuteilen, die übereinstimmende Ansicht von mindestens zwei bei der Beschlußfassung anwesenden Mitgliedern (Ersatzmitgliedern) aber nur dann als deren Stellungnahme anzuschließen, wenn der Beirat um ein Gutachten ersucht worden ist oder wenn die Mitglieder (Ersatzmitglieder) die Weiterleitung ihrer Stellungnahme verlangen.
 (8) Der Vorsitzende hat erforderlichenfalls für einzelne Beratungsgegenstände Sachverständige den Sitzungen des Beirates beizuziehen. Die Sachverständigen werden durch Beschluß des Beirates bestellt; es dürfen für einen Beratungsgegenstand nicht mehr als drei Sachverständige bestellt werden. Die Sachverständigen besitzen kein Stimmrecht.
 (9) Die Bürogeschäfte des Landes-Berufsausbildungsbeirates sind von der Lehrlingsstelle zu führen. Der Beirat hat eine Geschäftsordnung zu beschließen, in welcher der Geschäftsgang auf Grund der gesetzlichen Vorschriften so geordnet wird, daß die Erfüllung der dem Beirat übertragenen Aufgaben sichergestellt ist.
-(10) Die Mitglieder (Ersatzmitglieder) des Landes-Berufsausbildungsbeirates versehen ihr Amt auf Grund einer öffentlichen Verpflichtung als ein Ehrenamt; sie und die sonst bei den Sitzungen des Beirates Anwesenden sind verpflichtet, über den Verlauf der Beratungen des Beirates Verschwiegenheit zu bewahren. Die Mitglieder und die Ersatzmitglieder des Beiraten haben das Recht, der Durchführung von Lehrabschlußprüfungen, Ausbilderprüfungen und allfälligen Teilprüfungen jederzeit beizuwohnen.
+(10) Die Mitglieder (Ersatzmitglieder) des Landes-Berufsausbildungsbeirates versehen ihr Amt auf Grund einer öffentlichen Verpflichtung als ein Ehrenamt; sie und die sonst bei den Sitzungen des Beirates Anwesenden sind verpflichtet, über den Verlauf der Beratungen des Beirates Verschwiegenheit zu bewahren. Die Mitglieder und die Ersatzmitglieder des Beiraten haben das Recht, der Durchführung von Lehrabschlußprüfungen, Ausbilderprüfungen und Ausbilderkursen und allfälligen Teilprüfungen jederzeit beizuwohnen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12080973","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 32","id":"NOR12089092","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 **Strafbestimmungen**
 § 32. (1) Wer zwar befugt ist, einen Lehrling im Sinne dieses Bundesgesetzes auszubilden, aber seiner Verpflichtung nicht nachgekommen ist,
@@ -674,7 +683,7 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 - b) wer einen Lehrling im Sinne dieses Bundesgesetzes ausbildet, obwohl dies gemäß § 3a Abs. 1 unzulässig ist, im Falle der Unterlassung der Antragstellung zur Feststellung der Ausbildungseignung in weiteren Lehrberufen gemäß § 3a Abs. 1 jedoch nur dann, wenn der Antrag gemäß § 3a trotz Aufforderung durch die Lehrlingsstelle nicht binnen drei Wochen gestellt wird oder der Lehrvertrag durch die Lehrlingsstelle nicht für aufrecht erklärt wird oder
 - c) wer einen Lehrling im Sinne dieses Bundesgesetzes ausbildet, obwohl ihm die Ausbildung von Lehrlingen gemäß § 4 verboten ist, oder
 - d) wer die Ausbildung im Sinne dieses Bundesgesetzes fortsetzt, obwohl die Eintragung des Lehrvertrages gemäß § 20 rechtskräftig verweigert oder gelöscht wurde,
-- e) wer einen Kurs zur Vorbereitung auf die Ausbilderprüfung als anerkannten Kurs bezeichnet, ohne im Besitz einer Berechtigung gemäß § 29g zu sein, oder
+- e) wer einen Ausbilderkurs führt, ohne im Besitz einer Berechtigung gemäß § 29g zu sein, oder
 - f) wer Personen in einem Lehrberuf in einer besonderen selbständigen Ausbildungseinrichtung ausbildet, ohne im Besitz einer Bewilligung gemäß § 30 Abs. 1 zu sein, oder
 - g) wer als Lehrberechtigter entgegen einer Verpflichtung gemäß § 2a eine Ausbildung im Rahmen eines Ausbildungsverbundes nicht durchführt,
 begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 45 000 S zu bestrafen.
@@ -734,25 +743,23 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 § 34a. Für den Bereich der beruflichen Qualifikationen, des Arbeitsrechtes einschließlich der Kollektivverträge sowie des Sozialversicherungsrechtes gilt das Prüfungszeugnis, mit dem der erfolgreiche Abschluß einer mindestens dreijährigen berufsbildenden mittleren Schule, einer berufsbildenden höheren Schule oder deren Sonderformen einschließlich der Schulversuche nachgewiesen wird, zumindest als Nachweis einer mit einer facheinschlägigen Lehrabschlußprüfung abgeschlossenen beruflichen Ausbildung.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12080976","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1993"} -->
+<!-- {"label":"§ 35","id":"NOR12089093","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Vollziehung
 § 35. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für wirtschaftliche Angelegenheiten betraut, und zwar
 - 1. im Einvernehmen mit dem gemäß dem Bundesministeriengesetz 1986 zuständigen Bundesminister hinsichtlich der Verordnungen gemäß den §§ 7, 8, 8a, 24 und 28 bezüglich der Lehrberufe gemäß § 5 Abs. 3, die Tätigkeiten zum Gegenstand haben, die in den Wirkungsbereich des jeweiligen Bundesministers fallen;
 - 2. im Einvernehmen mit dem Bundesminister für Unterricht und Kunst hinsichtlich der Erlassung der Verordnungen gemäß § 28 bezüglich der der Aufsicht dieses Bundesministers unterliegenden Schulen;
 - 3. im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung hinsichtlich der Erlassung der Verordnungen gemäß § 28 bezüglich der Universitäten und Kunsthochschulen;
-- 4. im Einvernehmen mit dem Bundesminister für Arbeit und Soziales hinsichtlich der Erlassung der Verordnungen gemäß § 7 Abs. 1, § 8 Abs. 3 und § 8a;
+- 4. im Einvernehmen mit dem Bundesminister für Arbeit und Soziales hinsichtlich der Erlassung der Verordnungen gemäß § 2 Abs. 7, § 6 Abs. 6 und § 29h Abs. 5 § 7 Abs. 1, § 8 Abs. 3 und § 8a;
 - 5. im Einvernehmen mit dem Bundesminister für Finanzen hinsichtlich des § 12 Abs. 6, § 16 Abs. 2, § 19 Abs. 9, § 26 Abs. 4 und § 29f Abs. 2;
 - 6. im Einvernehmen mit dem Bundesminister für Justiz hinsichtlich des § 4 Abs. 9.
 (2) Mit der Vollziehung des § 18 sind der Bundesminister für wirtschaftliche Angelegenheiten und der Bundesminister für Arbeit und Soziales gemeinsam betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12081160","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 36","id":"NOR12089094","since":"1997-07-01","amended_by":"BGBl. I Nr. 67/1997"} -->
 
 Inkrafttreten
-§ 36. (1) Dieses Bundesgesetz tritt hinsichtlich seiner Stammfassung, BGBl. Nr. 142/1969, und der Fassungen durch die Novellen durch die Bundesgesetze BGBl. Nr. 22/1974, 399/1974, 475/1974, 232/1978, 381/1986 und 563/1986 zu den sich aus diesen Bundesgesetzen ergebenden Zeitpunkten in Kraft.
-(2) Der § 2 Abs. 5 lit. f, § 2 Abs. 5 lit. g, § 2a, § 2 Abs. 7, § 2 Abs. 8, § 3a Abs. 1 und 2, § 4 Abs. 4 lit. d und e, § 4 Abs. 6, § 4 Abs. 10, § 5 Abs. 2, § 5 Abs. 5, 6, 7 und 8, § 7 Abs. 1 lit. c, d und e, § 7 Abs. 3, § 12 Abs. 3 Z 6 lit. b, § 12 Abs. 4, 5, 6 und 7, § 13 Abs. 2 lit. e, § 13 Abs. 2 lit. f und g, § 13 Abs. 5, § 15 Abs. 3 lit. e, f und g, § 15 Abs. 4 lit. f, g und h, § 18 Abs. 2, § 19 Abs. 3, § 19 Abs. 4, § 20 Abs. 3 lit. g, h und i, § 23 Abs. 1, § 23 Abs. 3 lit. a, § 23 Abs. 5 lit. b, § 23 Abs. 8, § 27 Abs. 2, §§ 27a, 27b und 28, § 29a Abs. 5, § 29g Abs. 1, § 29h Abs. 3, § 30a, § 31 Abs. 2, § 31 Abs. 4a, § 31a Abs. 2 Z 1 lit. d, § 31a Abs. 2 Z 5, § 32 Abs. 1, § 32 Abs. 2, 3 und 4, § 33 Abs. 1, § 33 Abs. 1a, § 34a, § 35 in der Fassung des Bundesgesetzes BGBl. Nr. 23/1993 treten mit 1. Juli 1993 in Kraft.
-(3) Die Aufhebung des § 13 Abs. 1 lit. b und des § 24 Abs. 2 erster Satz tritt mit Ablauf des 30. Juni 1993 in Kraft.
+§ 36. Dieses Bundesgesetz tritt hinsichtlich seiner Stammfassung, BGBl. Nr. 142/1969, und der Fassungen durch die Novellen durch die Bundesgesetze BGBl. Nr. 22/1974, 399/1974, 475/1974, 232/1978, 381/1986, 563/1986, 23/1993, 256/1993 und BGBl. I Nr. 67/1997 zu den sich aus diesen Bundesgesetzen ergebenden Zeitpunkten in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160797","since":"1978-08-01"} -->
