@@ -1417,6 +1417,11 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden Rechtsvorschriften in der am 31. Dezember 1993 in Geltung gestandenen Fassung festgesetzte Mindestausmaß nicht übersteigen.
 (6) Die Bestimmungen des § 132 Abs. 5 in der am 31. Dezember 1993 in Geltung gestandenen Fassung und die darauf beruhenden Rechtsvorschriften sind, soweit sie sich auf Entschädigungsleistungen an ausgeschiedene Funktionäre und deren Hinterbliebene beziehen, auf die im Abs. 3 angeführten, aber aus ihrer Funktion bis spätestens zum Ende der Amtsdauer der alten Verwaltungskörper ausgeschiedenen Personen sowie deren Hinterbliebene weiterhin anzuwenden.
 
+## § 177
+<!-- {"label":"§ 177","id":"NOR12095680","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+
+§ 177. Die §§ 99b und 159b in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
