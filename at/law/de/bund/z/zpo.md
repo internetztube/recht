@@ -578,6 +578,14 @@ Wenn die Zustellung eines vorbereitenden Schriftsatzes oder einer Protokollsabsc
 **§. 141.**
 Die erste Verlängerung einer Frist und die erste Erstreckung einer Tagsatzung kann durch ein Rechtsmittel nicht angefochten werden, soferne die bewilligte Fristverlängerung die Dauer der ursprünglichen Frist und die bewilligte Erstreckung der Tagsatzung die Dauer von vier Wochen nicht überschreitet. Gegen die Verweigerung der Abkürzung einer Frist ist ein Rechtsmittel ausgeschlossen.
 
+## § 142
+<!-- {"label":"§ 142","id":"NOR12020275","since":"1925-07-03","amended_by":"BGBl. Nr. 183/1925"} -->
+
+**§. 142.**
+(1) Der Partei, welche zur Verlängerung einer Frist oder zur Erstreckung einer Tagsatzung Anlass gegeben hat, ist auf Antrag des Gegners oder von Amts wegen der Ersatz der diesem hiedurch verursachten Kosten in dem vom Gerichte festzustellenden Betrage aufzuerlegen. Die Wiedererstattung dieser Kosten kann auch dann nicht begehrt werden, wenn der Gegner in der Hauptsache zum Ersatze der Gerichtskosten verurtheilt wird.
+(2) Wird ein solcher Antrag auf Kostenersatz bei einer Tagsatzung gestellt, so ist über denselben unverweilt, nach Anhörung des anwesenden Gegners, zu entscheiden.
+(3) Wird eine Tagsatzung durch das Nichterscheinen beider Parteien vereitelt, so fällt jeder Partei die Hälfte der dadurch verursachten Kosten zur Last.
+
 ## § 143
 <!-- {"label":"§ 143","id":"NOR12020276","since":"1898-01-01"} -->
 
@@ -1217,6 +1225,13 @@ Thatsachen, für deren Vorhandensein das Gesetz eine Vermuthung aufstellt, bedü
 (1) Das Gericht hat, soferne in diesem Gesetze nicht etwas anderes bestimmt ist, unter sorgfältiger Berücksichtigung der Ergebnisse der gesammten Verhandlung und Beweisführung nach freier Überzeugung zu beurtheilen, ob eine thatsächliche Angabe für wahr zu halten sei oder nicht.
 (2) Es hat insbesondere in gleicher Weise zu entscheiden, welchen Einfluss es auf die Beurtheilung des Falles hat, wenn eine Partei die Beantwortung von Fragen verweigert, welche durch den Vorsitzenden oder mit dessen oder des Senates Zustimmung an sie gestellt werden.
 (3) Die Umstände und Erwägungen, welche für die Überzeugung des Gerichtes maßgebend waren, sind in der Begründung der Entscheidung anzugeben.
+
+## § 273
+<!-- {"label":"§ 273","id":"NOR12020408","since":"1925-07-03","amended_by":"BGBl. Nr. 183/1925"} -->
+
+§. 273.
+(1) Wenn feststeht, dass einer Partei der Ersatz eines Schadens oder des Interesses gebürt oder dass sie sonst eine Forderung zu stellen hat, der Beweis über den streitigen Betrag des zu ersetzenden Schadens oder Interesses oder der Forderung aber gar nicht oder nur mit unverhältnismäßigen Schwierigkeiten zu erbringen ist, so kann das Gericht auf Antrag oder von amtswegen selbst mit Übergehung eines von der Partei angebotenen Beweises diesen Betrag nach freier Überzeugung festsetzen. Der Festsetzung des Betrages kann auch die eidliche Vernehmung einer der Parteien über die für die Bestimmung des Betrages maßgebenden Umstände vorausgehen.
+(2) Sind von mehreren in derselben Klage geltend gemachten Ansprüchen einzelne, im Verhältnis zum Gesamtbetrag unbedeutende streitig und ist die vollständige Aufklärung aller für sie maßgebenden Umstände mit Schwierigkeiten verbunden, die zur Bedeutung der streitigen Ansprüche in keinem Verhältnisse stehen, so kann das Gericht darüber in der gleichen Weise (Absatz 1) nach freier Überzeugung entscheiden.
 
 ## § 274
 <!-- {"label":"§ 274","id":"NOR12020409","since":"1898-01-01"} -->

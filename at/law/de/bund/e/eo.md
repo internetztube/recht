@@ -589,6 +589,13 @@ Verkauf.
 (2) Alle Gläubiger, welchen während der Anhängigkeit eines Verkaufsverfahrens der Verkauf derselben, auch zu ihren Gunsten gepfändeten Sachen bewilligt wird, treten damit dem bereits eingeleiteten Verkaufsverfahren bei und müssen dasselbe in der Lage annehmen, in welcher es sich zur Zeit ihres Beitrittes befindet.
 (3) Die beitretenden Gläubiger haben vom Zeitpunkte ihres Beitrittes an dieselben Rechte, als wenn das Verfahren auf ihren Antrag eingeleitet worden wäre.
 
+## § 271
+<!-- {"label":"§ 271","id":"NOR12021196","since":"1925-07-03","amended_by":"BGBl. Nr. 183/1925"} -->
+
+§. 271.
+(1) Wenn sich jemand spätestens acht Tage vor dem Versteigerungstermin unter gleichzeitiger Leistung einer Sicherheit in der Höhe von mindestens einem Viertel des Schätzungswertes bereit erklärt, die gepfändeten Sachen im ganzen oder größere Partien derselben um einen Preis zu übernehmen, welcher ihren Schätzungswert um mindestens ein Viertel übersteigt, und nebst den etwaigen Schätzungskosten auch alle bisher aufgelaufenen, dem Verpflichteten zur Last fallenden Executionskosten ohne Anrechnung auf den Übernahmspreis zu tragen, so kann das Gericht diesem Antrage nach Einvernehmung des Verpflichteten stattgeben, wenn der betreibende Gläubiger und diejenigen Personen zustimmen, die ein Pfandrecht an diesen Gegenständen erworben haben, deren Forderungen aber durch den Übernahmspreis nicht unzweifelhaft vollständig gedeckt werden.
+(2) Für das weitere Verfahren, einschließlich der Aufschiebung und Einstellung der Versteigerung, gelten die Vorschriften des §. 204.
+
 ## § 279
 <!-- {"label":"§ 279","id":"NOR12021204","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
 
@@ -696,6 +703,20 @@ Executionshandlungen zur Sicherung von
 Geldforderungen (Execution zur Sicherstellung.)
 §. 370.
 Zur Sicherung von Geldforderungen kann auf Grund der von inländischen Civilgerichten in nicht streitigen Rechtsangelegenheiten erlassenen, einstweilen noch nicht vollziehbaren Verfügungen, sowie auf Grund von Endurtheilen und Zahlungsaufträgen inländischer Civilgerichte schon vor Eintritt ihrer Rechtskraft oder vor Ablauf der für die Leistung bestimmten Frist auf Antrag die Vornahme von Executionshandlungen bewilligt werden, wenn dem Gerichte glaubhaft gemacht wird, dass ohne diese die Einbringung der gerichtlich zuerkannten Geldforderung vereitelt oder erheblich erschwert werden würde oder dass zum Zwecke ihrer Einbringung das Urtheil im Auslande vollstreckt werden müsste.
+
+## § 371a
+<!-- {"label":"§ 371a","id":"NOR12021323","since":"1925-07-03","amended_by":"BGBl. Nr. 183/1925"} -->
+
+§ 371a. Auf Grund von Endurteilen erster oder zweiter Instanz, wider die Berufung oder Revision erhoben wurde, sind Exekutionshandlungen zur Sicherung von Geldforderungen ohne die im § 370 geforderte Bescheinigung auch dann zulässig, wenn der betreibende Gläubiger eine vom Gerichte nach freiem Ermessen zu bestimmende Sicherheit für den dem Verpflichteten durch die Exekutionshandlungen drohenden Schaden (§ 376 Absatz 2) leistet. Vor Nachweis des gerichtlichen Erlages der zu leistenden Sicherheit darf mit dem Vollzuge der Exekutionshandlungen nicht begonnen werden.
+
+## § 377
+<!-- {"label":"§ 377","id":"NOR12021329","since":"1925-07-03","amended_by":"BGBl. Nr. 183/1925"} -->
+
+**§. 377.**
+(1) Wenn der Verpflichtete zu bescheinigen vermag, dass zur Sicherung einer Geldforderung Executionshandlungen in weiterem Umfange bewilligt oder vollzogen wurden, als zur vollständigen Sicherstellung der Forderung sammt Nebengebüren nothwendig ist, so hat das Gericht auf seinen Antrag eine verhältnismäßige Einschränkung der Executionshandlungen anzuordnen.
+(2) Nach Ablauf des Zeitraumes, für dessen Dauer die Sicherung gewährt wurde, sind die vollzogenen Executionshandlungen auf Antrag des Verpflichteten aufzuheben, falls die Vollstreckbarkeit der sichergestellten Geldforderung bis dahin noch nicht eingetreten ist.
+(3) Der Antrag auf Unterlassung des Vollzuges bewilligter Executionshandlungen oder auf Aufhebung oder Einschränkung derselben ist bei dem Gerichte, das gemäß §. 375 zur Bewilligung berufen war, oder bei dem Executionsgerichte anzubringen, je nachdem der Antrag vor oder nach Beginn des Vollzuges der Executionshandlungen (§. 33) gestellt wird. Der Entscheidung über diese Anträge hat eine Einvernehmung des betreibenden Gläubigers vorauszugehen.
+(4) Eine zur Deckung der Schadenersatzansprüche des Verpflichteten von dem betreibenden Gläubiger erlegte Sicherheit (§ 371a) darf diesem erst nach Ablauf von 14 Tagen seit Eintritt der Rechtskraft des Beschlusses ausgefolgt werden, womit dem Antrage auf Unterlassung des Vollzuges bewilligter Exekutionshandlungen oder auf deren Aufhebung aus den im § 376 Abs. 1 Z 1 bis 3, bezeichneten Gründen stattgegeben wurde.
 
 ## § 381
 <!-- {"label":"§ 381","id":"NOR12021333","since":"1898-01-01"} -->
