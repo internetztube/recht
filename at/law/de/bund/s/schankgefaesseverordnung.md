@@ -24,18 +24,18 @@ language_status: "official"
 (2) Für den einmaligen Gebrauch sind Papierbecher und dünnwandige Becher aus Kunststoff als Schankgefäße zulässig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12152785","since":"1993-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40026183","since":"2001-12-29","amended_by":"BGBl. II Nr. 494/2001"} -->
 
 § 3. (1) Der Nenninhalt ist das auf dem Schankgefäß angegebene Volumen.
 (2) Schankgefäße sind nur mit den folgenden Nenninhalten und Rauminhaltsbezeichnungen zulässig:
 - 1. 0,01 l; 0,02 l; 0,025 l; 1/32 l; 0,04 l; 0,05 l; 1/16 l;
-0,1 l; 1/8 l; 0,2 l; 0,25 l oder 1/4 l; 0,3 l; 0,4 l;
-0,5 l; 1 l; 1,5 l; 2 l; 3 l; 4 l; 5 l;
-- 2. an Stelle des Zeichens „l'' dürfen auch die
+0,1 l; 1/8 l; 0,2 l; 0,25 l oder 1/4 l; 0,3 l; 0,4 l; 0,5 l;
+0,75 l; 1 l; 1,5 l; 2 l; 3 l; 4 l; 5 l;
+- 2. an Stelle des Zeichens „l“ dürfen auch die
 folgenden Zeichen verwendet werden: dm3,
 cm3, dl, cl, ml, L. Die Angabe des Nenninhaltes ist an das verwendete Zeichen anzupassen.
 (3) Zur Begrenzung des Nenninhaltes muß auf jedem Schankgefäß ein Füllstrich angegeben sein.
-(4) Das Füllvolumen ist das Wasservolumen bei 20 Grad C, das das auf waagrechter Unterlage aufgestellte Schankgefäß bis zur Unterkante des Füllstrichs aufzunehmen vermag.
+(4) Das Füllvolumen ist das Wasservolumen bei 20 ºC, das das auf waagrechter Unterlage aufgestellte Schankgefäß bis zur Unterkante des Füllstrichs aufzunehmen vermag.
 (5) Die zulässigen Abweichungen der Füllvolumen vom Nenninhalt betragen:
 - 1. bei Schankgefäßen mit einem Nenninhalt von
 1 cl bis 5 cl und bei Schankgefäßen aus
@@ -73,8 +73,8 @@ mindestens 10 mm.
 | mehr als 0,5 l | 6 |
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12152789","since":"1993-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40026184","since":"2001-12-29","amended_by":"BGBl. II Nr. 494/2001"} -->
 
-§ 7. (1) Diese Verordnung tritt mit 1. Jänner 1993 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministeriums für Handel und Wiederaufbau vom 11. Juli 1953, BGBl. Nr. 122, idF der Verordnungen BGBl. Nr. 139/1958 und BGBl. Nr. 296/1961 außer Kraft.
-(2) Bis zum 30. Juni 1993 dürfen Schankgefäße, die den bisherigen Bestimmungen entsprechen, noch in den Handel gebracht werden.
-(3) Schankgefäße, die im Zeitpunkt des Inkrafttretens dieser Verordnung in Verwendung stehen und den Vorschriften dieser Verordnung nicht entsprechen, dürfen bis zum 31. Dezember 1999 weiterverwendet werden, sofern sie den bisherigen Bestimmungen entsprechen.
+§ 7. (1) In einem Mitgliedstaat der Europäischen Union oder des EWR zugelassene oder registrierte Herstellerzeichen oder Kennzeichnungen von Schankgefäßen sind den inländischen gleichzuhalten, wenn der Hersteller die ausländische Zulassung oder die ausländische Registrierung oder die ausländische Kennzeichnung den Organen der Marktüberwachung des Bundesamts für Eich- und Vermessungswesen nachweist.
+(2) Als Nachweis im Sinne von Abs. 1 kann die Registrierungsurkunde, das erteilte Zertifikat, andere einschlägige Dokumente oder die Ermächtigung zur Anbringung einschlägiger amtlicher metrologischer Stempelungen vorgelegt oder der Hinweis auf die Rechtslage des jeweiligen Mitgliedstaates der Europäischen Union oder des EWR gegeben werden.
+(3) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG, ABl. Nr. L 204 vom 21. Juli 1998, S 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5. August 1998, S 18, notifiziert (Notifikationsnummer 2001/191/A).
