@@ -281,7 +281,7 @@ festzusetzen.
 (7) Der Bundeskanzler und der Bundesminister für Finanzen haben, soweit ihnen eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereiche sämtlicher Bundesdienststellen gewährleistet ist.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12100999","since":"1985-01-01","amended_by":"BGBl. Nr. 548/1984"} -->
+<!-- {"label":"§ 15a","id":"NOR12102456","since":"1986-07-01","amended_by":"BGBl. Nr. 387/1986"} -->
 
 § 15a. (1) Für Zeiträume, in denen die Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist, gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Nebengebühren der im § 15 Abs. 1 Z 1 und 3 bis 6 angeführten Art. Laufende pauschalierte Nebengebühren dieser Art erlöschen abweichend vom § 15 Abs. 6 mit dem Wirksamwerden der Herabsetzung der Wochendienstzeit.
 (2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei sinngemäßer Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Wochendienstzeit herabgesetzt worden ist.
@@ -782,7 +782,7 @@ Richteramtsanwärter und Richter
 § 41. Die besoldungsrechtlichen Sonderbestimmungen für Richteramtsanwärter und Richter sind im Richterdienstgesetz geregelt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12101886","since":"1986-01-01","amended_by":"BGBl. Nr. 572/1985"} -->
+<!-- {"label":"§ 42","id":"NOR12102440","since":"1986-07-01","amended_by":"BGBl. Nr. 164/1986"} -->
 
 UNTERABSCHNITT B
 Staatsanwälte
@@ -821,20 +821,20 @@ Schilling
 16 47 156 53 430 55 942
 Der Gehalt des Leiters der Generalprokuratur beträgt 61 312 S.
 (2) Es haben Anspruch auf ein Gehalt der
-- 1. Gehaltsgruppe I: Staatsanwälte, Leiter einer Staatsanwaltschaft;
+- 1. Gehaltsgruppe I: Staatsanwälte, Erste Stellvertreter des Leiters einer Staatsanwaltschaft, Leiter einer Staatsanwaltschaft;
 - 2. Gehaltsgruppe II: Stellvertreter des Leiters einer Oberstaatsanwaltschaft, Erste Stellvertreter des Leiters einer Oberstaatsanwaltschaft, Leiter einer Oberstaatsanwaltschaft;
 - 3. Gehaltsgruppe III: Stellvertreter des Leiters der Generalprokuratur, Erste Stellvertreter des Leiters der Generalprokuratur.
-(3) Durch die Ernennung eines Staatsanwaltes zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 1 letzter Satz, Abs. 4 oder 5 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht. Abweichend vom ersten Satz gebührt jedoch dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe; eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt nach Maßgabe der gemäß Abs. 6 für die Vorrückung maßgebenden Dienstzeit.
+(3) Durch die Ernennung eines Staatsanwaltes zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich - sofern sich nicht aus Abs. 1 letzter Satz oder Abs. 4 anderes ergibt - die Gehaltsstufe und der Vorrückungstermin nicht. Abweichend vom ersten Satz gebührt jedoch dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe; eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt nach Maßgabe der gemäß Abs. 6 für die Vorrückung maßgebenden Dienstzeit.
 (4) Dem Leiter der Oberstaatsanwaltschaft und dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft gebührt zumindest der Gehalt der Gehaltsstufe 13. Die Vorrückung in die Gehaltsstufe 14 erfolgt nach Maßgabe der gemäß Abs. 6 für die Vorrückung maßgebenden Dienstzeit. Bei Ernennung auf eine Staatsanwaltsplanstelle anderer Art gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich aus der gemäß Abs. 6 für die Vorrückung maßgebenden Dienstzeit ergeben.
-(5) Die übrigen Stellvertreter des Leiters der Oberstaatsanwaltschaft erreichen höchstens die Gehaltsstufe 14. Bei Ernennung auf eine Staatsanwaltsplanstelle anderer Art gebühren ihnen - unbeschadet des Abs. 4 erster und zweiter Satz - die Gehaltsstufe und der Vorrückungstermin, die sich aus der gemäß Abs. 6 für die Vorrückung maßgebenden Dienstzeit ergeben.
+(5) (Anm.: Aufgehoben durch BGBl. Nr. 164/1986)
 (6) Für die Vorrückung der Staatsanwälte ist die Dienstzeit maßgebend, die sich aus der Anwendung der §§ 8 und 10 und der Bestimmungen über den Vorrückungsstichtag ergibt, soweit sie vier Jahre übersteigt. § 66 Abs. 3 und 4 des Richterdienstgesetzes ist sinngemäß anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12101887","since":"1986-01-01","amended_by":"BGBl. Nr. 572/1985"} -->
+<!-- {"label":"§ 43","id":"NOR12102441","since":"1986-07-01","amended_by":"BGBl. Nr. 164/1986"} -->
 
 Dienstalterszulage
 § 43. (1) Dem Staatsanwalt, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 3 067 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
-(2) Für den Leiter der Generalprokuratur und die im § 42 Abs. 5 genannten Stellvertreter des Leiters der Oberstaatsanwaltschaft fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem ihre Dienstzeit, die gemäß § 42 Abs. 6 für die Vorrückung maßgebend ist, die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
+(2) Für den Leiter der Generalprokuratur fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem seine Dienstzeit, die gemäß § 42 Abs. 6 für die Vorrückung maßgebend ist, die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12098812","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
@@ -863,10 +863,10 @@ Verwendungszulage
 (2) Durch die Verwendungszulage gelten alle Mehrleistungen des Staatsanwaltes in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte der Verwendungszulage gilt als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12098813","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+<!-- {"label":"§ 46","id":"NOR12102442","since":"1986-07-01","amended_by":"BGBl. Nr. 164/1986"} -->
 
 Überstellung
-§ 46. Wird ein Richter zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein nächster Vorrückungstermin nicht, sofern sich nicht aus § 42 Abs. 1 letzter Satz, Abs. 4 oder 5 anderes ergibt.
+§ 46. Wird ein Richter zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein nächster Vorrückungstermin nicht, sofern sich nicht aus § 42 Abs. 1 letzter Satz oder Abs. 4 anderes ergibt.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12098814","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
@@ -1071,7 +1071,7 @@ von 18 Jahren ............................ 20 Monatsbezüge.
 (5) Wird ein ehemaliger Universitäts(Hochschul)assistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 bis 4 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Haushaltszulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13a Abs. 2 bis 4 hereinzubringen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12101891","since":"1986-01-01","amended_by":"BGBl. Nr. 572/1985"} -->
+<!-- {"label":"§ 55","id":"NOR12102461","since":"1986-07-01","amended_by":"BGBl. Nr. 387/1986"} -->
 
 ABSCHNITT V
 Lehrer
@@ -1701,7 +1701,7 @@ Besondere Dienstzulage
 § 73a. Den Wachebeamten gebührt eine ruhegenußfähige besondere Dienstzulage. Sie beträgt in der Verwendungsgruppe W 3 792 S, in der Verwendungsgruppe W 2 838 S und in der Verwendungsgruppe W 1 992 S.
 
 ## § 73b
-<!-- {"label":"§ 73b","id":"NOR12101904","since":"1986-01-01","amended_by":"BGBl. Nr. 572/1985"} -->
+<!-- {"label":"§ 73b","id":"NOR12102464","since":"1986-07-01","amended_by":"BGBl. Nr. 387/1986"} -->
 
 Dienstzulage
 § 73b. (1) Dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 2, der eine in der Anlage 1 Z 12.3 zum BDG 1979 angeführte Grundausbildung erfolgreich absolviert hat und ständig mit der Wahrnehmung der Aufgaben einer im Abs. 2 angeführten Richtverwendung oder einer gemäß Abs. 3 gleichzuhaltenden Verwendung betraut ist, ist für die Dauer der Betrauung mit dieser Verwendung eine ruhegenußfähige Dienstzulage von 468 S zuzuerkennen. Diese Dienstzulage ist auch dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 1 zuzuerkennen. Die Zuerkennung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
@@ -2488,7 +2488,7 @@ Die Dienstzulage beträgt im Fall der Z 1 50 vH und im Fall der Z 2 75 vH der im
 Auf die Vergütung nach § 62a Abs. 2, 3 und 5 des Gehaltsgesetzes 1956 sind die für die nebengebührenzulagenrechtliche Behandlung der Mehrdienstleistungsvergütung gemäß § 61 des Gehaltsgesetzes 1956 maßgebenden Bestimmungen des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sinngemäß anzuwenden.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12161416","since":"1985-09-01"} -->
+<!-- {"label":"Art. 8","id":"NOR12161432","since":"1986-07-01"} -->
 
 Artikel VIII
 (Anm.: Zu § 59b Abs.1 des Gehaltsgesetzes 1956, BGBl. Nr. 54/1956)
