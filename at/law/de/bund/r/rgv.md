@@ -45,7 +45,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundesminister für öffentliche Leistung und Sport festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40013985","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40035434","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -73,7 +73,7 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - dd) der Verwendungsgruppen M BUO 1 und M ZUO 1 bis Gehaltsstufe 12,
     - ee) der Verwendungsgruppen M BO 2 und M ZO 2 bis Gehaltsstufe 7,
   - e) Beamte des Post- und Fernmeldewesens und Beamte der Post- und Fernmeldehoheitsverwaltung
-    - aa) der Verwendungsgruppen PT 9, PT 8, PT 7, PF 9, PF 8 und PF 7,
+    - aa) der Verwendungsgruppen PT 9, PT 8 und PT 7,
     - bb) der Verwendungsgruppen PT 6, PT 5, PF 6 und PF 5 bis Gehaltsstufe 12,
     - cc) der Verwendungsgruppen PT 4, PT 3, PT 2 (ohne Hochschulbildung), PF 4, PF 3 und PF 2 (ohne Hochschulbildung) bis Gehaltsstufe 7,
   - f) Beamte des Krankenpflegedienstes
@@ -1076,7 +1076,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40020056","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 77","id":"NOR40035439","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Inkrafttreten von Änderungen dieses**
 **Bundesgesetzes**
@@ -1123,6 +1123,9 @@ Mit Ablauf des 31.Juli 1999 tritt §62 samt Überschrift in der bis zu diesem Ze
 - 3. §22 Abs.2 Z2 mit 1.September 2000.
 (20) §3 Abs.5, §10 Abs.3 und 4, §11 Abs.1 und 6, §12 Abs.4, §13 Abs.1, §25a Abs.1 lit.d, §25b Abs.2, §36a Abs.1, §39 Abs.2 und §64 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.142/2000 treten mit 1.Jänner 2002 in Kraft.
 (21) §74 Z2, 3 und 4 in der Fassung des Bundesgesetzes BGBl.I Nr.87/2001 tritt mit 30.September 2001 in Kraft.
+(22) In der Fassung des Bundesgesetzes BGBl.I Nr.119/2002 treten in Kraft:
+- 1. §3 Abs.1 Z1 lit.b, Z2 lit.d und e und Z3 lit.e und §74 Z1 lit.e und Z2 lit.d mit 1.September 2002,
+- 2. §35i Abs.5 und §35j samt Überschrift mit 1.Jänner 2003.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
