@@ -129,26 +129,6 @@ Strafbestimmungen
 - 5. als Bauherr im Fall des § 9 Abs. 3 nicht dafür sorgt, daß der Koordinator die Verpflichtungen nach § 4 Abs. 2 und § 5 erfüllt,
 - 6. als Projektleiter im Fall des § 9 Abs. 4 nicht dafür sorgt, daß der Koordinator die Verpflichtungen nach § 4 Abs. 2 und § 5 erfüllt.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40023942","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
-
-Inkrafttreten
-§ 11. (1) Dieses Bundesgesetz tritt mit 1. Juli 1999 in Kraft.
-(2) Dieses Bundesgesetz ist auf Bauvorhaben im Sinne des § 6, die am 1. Juli 1999 bereits in der Ausführungsphase sind, ab 1. Juli 2000 anzuwenden. Auf sonstige Bauvorhaben, die am 1. Juli 1999 bereits in der Ausführungsphase sind, ist dieses Bundesgesetz nicht anzuwenden.
-(3) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR12117218","since":"1999-06-25","amended_by":"BGBl. I Nr. 85/1999"} -->
-
-Vollziehung
-§ 12. (1) Für die Überwachung der Einhaltung dieses Bundesgesetzes ist zuständig:
-- 1. die Verkehrs-Arbeitsinspektion, soweit es sich um Betriebe oder Tätigkeiten handelt, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion (VAIG 1994), BGBl. Nr. 650/1994, unterliegen,
-- 2. im übrigen die Arbeitsinspektion.
-(2) Das Bundesgesetz über die Arbeitsinspektion (Arbeitsinspektionsgesetz 1993 - ArbIG), BGBl. Nr. 27, und das VAIG 1994 sind anzuwenden. Dies gilt mit der Maßgabe, daß die Aufgaben und Befugnisse, die der Arbeitsinspektion und der Verkehrs-Arbeitsinspektion nach dem ArbIG und dem VAIG 1994 gegenüber Arbeitgebern obliegen, auch gegenüber Bauherren, Projektleitern und Koordinatoren für Sicherheit und Gesundheitsschutz gelten und daß die im ArbIG und im VAIG 1994 für Arbeitgeber vorgesehenen Pflichten auch für Bauherren, Projektleiter und Koordinatoren für Sicherheit und Gesundheitsschutz gelten.
-(3) Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. soweit es sich um Betriebe oder Tätigkeiten handelt, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, der Bundesminister für Wissenschaft und Verkehr,
-- 2. im übrigen der Bundesminister für Arbeit, Gesundheit und Soziales.
-
 ## Art. 2 § 6
 <!-- {"label":"Art. 2 § 6","id":"NOR12116328","since":"1999-07-01"} -->
 
@@ -177,3 +157,24 @@ Vollziehung
 (2) Abs. 1 gilt nicht, wenn ein Betriebsangehöriger des Bauherrn als Projektleiter eingesetzt ist.
 (3) Wenn ein Betriebsangehöriger des Bauherrn als Planungs- oder Baustellenkoordinator eingesetzt ist, ist anstelle des Koordinators der Bauherr für die Einhaltung der Pflichten nach § 4 Abs. 2 und § 5 dieses Bundesgesetzes verantwortlich.
 (4) Wenn ein Betriebsangehöriger des Projektleiters als Planungs- oder Baustellenkoordinator eingesetzt ist, ist anstelle des Koordinators der Projektleiter für die Einhaltung der Pflichten nach § 4 Abs. 2 und § 5 dieses Bundesgesetzes verantwortlich.
+
+## Art. 2 § 11
+<!-- {"label":"Art. 2 § 11","id":"NOR40026540","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
+
+**Inkrafttreten**
+§ 11. (1) Dieses Bundesgesetz tritt mit 1. Juli 1999 in Kraft.
+(2) Dieses Bundesgesetz ist auf Bauvorhaben im Sinne des § 6, die am 1. Juli 1999 bereits in der Ausführungsphase sind, ab 1. Juli 2000 anzuwenden. Auf sonstige Bauvorhaben, die am 1. Juli 1999 bereits in der Ausführungsphase sind, ist dieses Bundesgesetz nicht anzuwenden.
+(3) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+(4) §§ 1 Abs. 3 Z 2, 2 Abs. 1, 2, 6 und 7, 3 Abs. 1 bis 5, 5 Abs. 3 Z 4 und Abs. 4, 7 Abs. 3 und 6a, 8 Abs. 2 und 6 sowie 10 Abs. 1 und 2 in der Fassung BGBl. I Nr. 159/2001 treten mit 1. Jänner 2002 in Kraft.
+
+## Art. 2 § 12
+<!-- {"label":"Art. 2 § 12","id":"NOR40026541","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
+
+**Vollziehung**
+§ 12. (1) Für die Überwachung der Einhaltung dieses Bundesgesetzes ist zuständig:
+- 1. die Verkehrs-Arbeitsinspektion, soweit es sich um Betriebe oder Tätigkeiten handelt, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion (VAIG 1994), BGBl. Nr. 650/1994, unterliegen,
+- 2. im übrigen die Arbeitsinspektion.
+(2) Das Bundesgesetz über die Arbeitsinspektion (Arbeitsinspektionsgesetz 1993 - ArbIG), BGBl. Nr. 27, und das VAIG 1994 sind anzuwenden. Dies gilt mit der Maßgabe, daß die Aufgaben und Befugnisse, die der Arbeitsinspektion und der Verkehrs-Arbeitsinspektion nach dem ArbIG und dem VAIG 1994 gegenüber Arbeitgebern obliegen, auch gegenüber Bauherren, Projektleitern und Koordinatoren für Sicherheit und Gesundheitsschutz gelten und daß die im ArbIG und im VAIG 1994 für Arbeitgeber vorgesehenen Pflichten auch für Bauherren, Projektleiter und Koordinatoren für Sicherheit und Gesundheitsschutz gelten.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist betraut:
+- 1. soweit es sich um Betriebe oder Tätigkeiten handelt, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, der Bundesminister für Verkehr, Innovation und Technologie,
+- 2. im übrigen der Bundesminister für Wirtschaft und Arbeit.
