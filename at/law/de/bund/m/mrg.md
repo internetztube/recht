@@ -639,13 +639,13 @@ Verlängerung der Räumungsfrist im Urteil
 (4) Ergibt sich in einem Verfahren nach Abs. 1 ein Anspruch des antragstellenden Mieters auf Rückforderung oder Ersatz, so ist sein Gegner auch zur Zahlung des hienach zustehenden Betrages samt Zinsen binnen 14 Tagen bei Exekution zu verhalten.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12032528","since":"1982-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR12040722","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
 
-Stellungnahme der Gemeinde als Baubehörde
+**Stellungnahme der Gemeinde als Baubehörde**
 § 38. Das Gericht (die Gemeinde, § 39) hat vor der Entscheidung über einen Antrag auf
 - 1. Durchführung von Erhaltungs-, Verbesserungs- oder Wiederherstellungsarbeiten,
 - 2. Bewilligung eines erhöhten Hauptmietzinses oder
-- 3. Vornahme von Verbesserungen oder Änderungen am Mietgegenstand der für die Baulichkeit als Baubehörde zuständigen Gemeinde die Gelegenheit zu geben, binnen angemessener Frist zu den beantragten Arbeiten und den damit in Zusammenhang stehenden Fragen, wie im besonderen deren Notwendigkeit, Zweckmäßigkeit, Preisangemessenheit, Beeinträchtigung der äußeren Erscheinung des Hauses oder des Ausmaßes der Beeinträchtigung eines Mietgegenstandes, Stellung zu nehmen.
+- 3. Vornahme von Verbesserungen oder Änderungen am Mietgegenstand der für die Baulichkeit als Baubehörde zuständigen Gemeinde die Gelegenheit zu geben, binnen angemessener Frist zu den beantragten Arbeiten und den damit in Zusammenhang stehenden Fragen, wie im besonderen deren Notwendigkeit, Zweckmäßigkeit, Preisangemessenheit, Beeinträchtigung der äußeren Erscheinung des Hauses oder des Ausmaßes der Beeinträchtigung eines Mietgegenstandes, Stellung zu nehmen. Die Gemeinde kann auch einen Dritten zur Abgabe dieser Stellungnahme ermächtigen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12040789","since":"1999-01-01","amended_by":"BGBl. I Nr. 19/1999"} -->
@@ -699,13 +699,20 @@ Vorzugspfandrecht für Erhaltungsarbeiten
 § 43. (1) Insoweit im folgenden nichts anderes bestimmt ist, gilt das I. Hauptstück auch für Mietverträge, die vor dem Inkrafttreten dieses Bundesgesetzes geschlossen worden sind.
 (2) Ist eine vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Vereinbarung über die Höhe des Mietzinses nach den bisher in Geltung gestandenen Vorschriften rechtsunwirksam, so sind diesbezüglich die bisher in Geltung gestandenen Vorschriften weiter anzuwenden.
 
+## § 44
+<!-- {"label":"§ 44","id":"NOR12040723","since":"1999-09-01"} -->
+
+Frist für die Geltendmachung der Unwirksamkeit einer
+Mietzinsvereinbarung
+§ 44. § 16 Abs. 8 zweiter bis vierter Satz und § 26 Abs. 3 zweiter und dritter Satz gelten nicht für Mietzinsvereinbarungen, die vor dem 1. März 1994 geschlossen wurden.
+
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12037225","since":"1994-03-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"§ 45","id":"NOR12040724","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
 
 **Erhaltungs- und Verbesserungsbeitrag**
 § 45. (1) Ist der Hauptmietzins, den der Hauptmieter für einen vor dem 1. März 1994 gemieteten Mietgegenstand auf Grund der bisherigen Vorschriften oder einer vorher geschlossenen Vereinbarung zu entrichten hat, bei einer Wohnung der Ausstattungskategorie A sowie bei einer Geschäftsräumlichkeit niedriger als 19,70 S je Quadratmeter der Nutzfläche und Monat, bei einer Wohnung der Ausstattungskategorie B niedriger als 14,80 S je Quadratmeter der Nutzfläche und Monat, bei einer Wohnung der Ausstattungskategorie C oder bei einer Wohnung der Ausstattungskategorie D in brauchbarem Zustand niedriger als 9,90 S je Quadratmeter der Nutzfläche und Monat und bei einer Wohnung der Ausstattungskategorie D in nicht brauchbarem Zustand niedriger als 7,40 S je Quadratmeter der Nutzfläche und Monat, so darf der Vermieter den Unterschiedsbetrag zwischen diesen Beträgen und dem bisherigen Hauptmietzins als Erhaltungs- und Verbesserungsbeitrag verlangen; diese Beträge valorisieren sich entsprechend der Regelung des § 16 Abs. 6. Der Vermieter darf einen Erhaltungs- und Verbesserungsbeitrag neben dem bisherigen Hauptmietzins aber nur verlangen, wenn der Mietgegenstand in einem Gebäude gelegen ist, für das die Baubehörde den Abbruch weder bewilligt noch aufgetragen hat.
 (1a) Ist der nach § 16 Abs. 1 und 9 zulässige Hauptmietzins bei einer Geschäftsräumlichkeit niedriger als 29,60 S je m2 der Nutzfläche und Monat, so darf der Vermieter abweichend von Abs. 1 nur den Unterschiedsbetrag zwischen dem bisherigen Hauptmietzins und zwei Drittel des nach § 16 Abs. 1 und 9 angemessenen Betrages als Erhaltungs- und Verbesserungsbeitrag verlangen; der Betrag von 29,60 S valorisiert sich entsprechend der Regelung des § 16 Abs. 6.
-(2) Der Erhaltungs- und Verbesserungsbeitrag dient dem Interesse einer rechtzeitigen und vorausschauenden Sicherstellung der Finanzierung der Kosten der jeweils erkennbaren und in absehbarer Zeit notwendig werdenden Erhaltungsarbeiten sowie von nützlichen Verbesserungsarbeiten. Der Vermieter muß sein Verlangen dem Hauptmieter spätestens einen Monat vor dem Zinstermin, zu dem er die Entrichtung des Erhaltungs- und Verbesserungsbeitrags fordert, schriftlich mit der Verpflichtung bekanntgeben, daß er den so geforderten Erhaltungs- und Verbesserungsbeitrag zur Finanzierung von Erhaltungs- und Verbesserungsarbeiten, deren Kosten durch die anrechenbare Mietzinsreserve nicht gedeckt sind, verwenden werde; die schriftliche Aufforderung hat ferner die Höhe des für den Mietgegenstand zu entrichtenden Hauptmietzinses, die Nutzfläche und bei Wohnungen auch die Ausstattungskategorie zum Zeitpunkt des Abschlusses des Mietvertrags zu enthalten.
+(2) Der Erhaltungs- und Verbesserungsbeitrag dient dem Interesse einer rechtzeitigen und vorausschauenden Sicherstellung der Finanzierung der Kosten der jeweils erkennbaren und in absehbarer Zeit notwendig werdenden Erhaltungsarbeiten sowie von nützlichen Verbesserungsarbeiten. Der Vermieter muß sein Verlangen dem Hauptmieter spätestens einen Monat vor dem Zinstermin, zu dem er die Entrichtung des Erhaltungs- und Verbesserungsbeitrags fordert, schriftlich mit der Verpflichtung bekanntgeben, daß er den so geforderten Erhaltungs- und Verbesserungsbeitrag zur Finanzierung von Erhaltungs- und Verbesserungsarbeiten, deren Kosten durch die anrechenbare Mietzinsreserve nicht gedeckt sind, verwenden werde; die schriftliche Aufforderung hat ferner die Höhe des für den Mietgegenstand zu entrichtenden Hauptmietzinses, die Nutzfläche und bei Wohnungen auch die Ausstattungskategorie zum Zeitpunkt des Abschlusses des Mietvertrags zu enthalten; zur Erfüllung der Schriftform reicht bei automationsunterstützt hergestellten Erklärungen an Stelle der eigenhändigen Unterschrift des Erklärenden auch die drucktechnische Anführung von dessen Namen aus.
 (3) Für Erhaltungs- und (oder) Verbesserungsarbeiten, die erhebliche Mittel erfordern, dürfen Erhaltungs- und Verbesserungsbeiträge nur dann herangezogen werden, wenn der Vermieter spätestens zwei Monate vor Inangriffnahme dieser Arbeiten diese den Mietern bekanntgibt. Diese Frist darf unterschritten werden, wenn es sich um Erhaltungsarbeiten nach § 3 Abs. 3 Z 2 handelt. Die Bekanntgabe hat den Umfang der beabsichtigten Arbeiten und die Höhe der voraussichtlichen Kosten zu umfassen. Sie hat durch Auflage beim Hausbesorger oder an einer sonst geeigneten Stelle im Haus zu geschehen; ist ein auf Antrag der Mehrheit der Hauptmieter eingeleitetes Verfahren zur Durchsetzung von Erhaltungsarbeiten nach § 6 anhängig oder wird ein solches Verfahren innerhalb von einem Monat nach der Bekanntgabe anhängig gemacht, so kann das Gericht (die Gemeinde, § 39) anordnen, daß mit der Inangriffnahme von Verbesserungsarbeiten bis zur rechtskräftigen Beendigung des Verfahrens zuzuwarten ist.
 (4) Im übrigen gelten für die Erhaltungs- und Verbesserungsbeiträge die sonstigen Bestimmungen über die Mietzinse.
 (5) Begehrt der Vermieter den Erhaltungs- und Verbesserungsbeitrag für einen im § 1 Abs. 4 Z 1 oder 2 genannten Mietgegenstand, so gelten für die Mietgegenstände dieses Hauses ab diesem Zeitpunkt die Bestimmungen des I. Hauptstückes mit Ausnahme der Bestimmungen über die Mietzinsbildung nach § 16 Abs. 2 bis 7 und 10 und über die Richtwerte nach RichtWG. In diesen Fällen darf der Vermieter in der Hauptmietzinsabrechnung (§ 20) auch die Beträge als Ausgaben absetzen, die in den jeweiligen Verrechnungsjahren zur Amortisation der seinerzeit aufgewendeten Bau-, Grund- oder Aufschließungskosten zu entrichten sind.
@@ -944,6 +951,21 @@ Vorzugspfandrecht für Erhaltungsarbeiten
 **Schluß- und Übergangsbestimmungen**
 **(Anm.: aus BGBl. Nr. 654/1989, zu § 37, BGBl. Nr. 520/1981)**
 § 2. Die Art. I bis III sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1989 liegt.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12160372","since":"1999-09-01"} -->
+
+**Artikel IX**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 147/1999, zu den §§ 17, 24, 33a und 34, BGBl. Nr. 520/1981)**
+- 1. Artikel I Z 24, 25, 34, 36 und 39, Artikel II Z 1 bis 9, Artikel III Z 5 lit. a, Z 6, 7, 8 lit. a und Z 9, Artikel V Z 1 sowie Artikel VI Z 3 und 6 treten mit 1. Jänner 2000 in Kraft.
+- 2. Artikel VII und VIII treten mit 1. Jänner 1999 in Kraft.
+- 3. Im übrigen treten die Bestimmungen dieses Bundesgesetzes mit 1. September 1999 in Kraft.
+(Anm.: Z 3a bis 5 betreffen andere Rechtsvorschriften)
+- 6. Auf am 1. Jänner 2000 anhängige Verfahren gemäß § 22 Abs. 1 Z 7 WGG oder § 37 Abs. 1 Z 9 MRG sind § 16 Abs. 2 WGG, § 17 Abs. 2 MRG und § 24 Abs. 2a MRG jeweils in der Fassung dieses Bundesgesetzes anzuwenden, wenn die Entscheidung erster Instanz nicht bis zum Ablauf des 31. Dezember 1999 ergangen ist. Wenn in einem solchen Verfahren ein Mieter oder sonstiger Nutzungsberechtigter nur wegen der durch Art. I Z 34 oder Art. II Z 3 lit. b dieses Bundesgesetzes vorgesehenen Änderungen unterliegt, hat die Bauvereinigung beziehungsweise der Vermieter dem Mieter oder sonstigen Nutzungsberechtigten ungeachtet dieses Verfahrensausgangs die Kosten des Verfahrens mit Ausnahme der Kosten rechtsfreundlicher Vertretung zu ersetzen.
+- 7. Auf am 1. Jänner 2000 anhängige Verfahren ist nicht § 33a MRG, sondern weiterhin der bisherige § 34 Abs. 3 MRG anzuwenden.
+(Anm.: Z 8 bis 10 betreffen andere Rechtsvorschriften)
+- 11. Im übrigen sind die Bestimmungen dieses Bundesgesetzes ab dem jeweiligen Zeitpunkt ihres Inkrafttretens auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen worden sind.
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160360","since":"1998-01-01"} -->
