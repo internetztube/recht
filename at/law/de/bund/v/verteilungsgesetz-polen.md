@@ -60,10 +60,10 @@ language_status: "official"
   - b) die auf dem Gebiet des okkupierten Polen bereits am 1. September 1939 bestanden haben und bei denen eine Veränderung der Rechtsform, ein Wechsel von Beteiligungen oder ein Umtausch von Aktien während der Zeit der Okkupation Polens erfolgt ist, es sei denn, daß diese Veränderung, dieser Wechsel oder dieser Umtausch auf Grund einer Anordnung deutscher Behörden oder der von diesen bestellten Verwalter erfolgt ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40277840","since":"1974-02-20"} -->
+<!-- {"label":"§ 7","id":"NOR12007941","since":"1976-04-28","amended_by":"BGBl. Nr. 155/1976"} -->
 
 § 7. (1) Eine österreichische physische Person im Sinne dieses Bundesgesetzes ist jede physische Person, die sowohl am 27. April 1945 als auch zum Zeitpunkt der Maßnahme (§ 4) und am 6. Oktober 1970 die österreichische Staatsbürgerschaft besessen hat.
-(2) Ist eine physische Person vor dem 6. Oktober 1970 verstorben und besaß sie sowohl am 27. April 1945 und zum Zeitpunkt der Maßnahme als auch im Zeitpunkt ihres Todes die österreichische Staatsbürgerschaft, so ist die Entschädigung Rechtsnachfolgern von Todes wegen nach ihren Anteilen in der Rechtsnachfolge zu leisten, wenn sie sowohl im Zeitpunkt der Rechtsnachfolge als auch zu den im Abs. 1 genannten Zeitpunkten entweder als physische Personen die österreichische Staatsbürgerschaft besessen oder als juristische Personen zu diesen Zeitpunkten ihren Sitz im Gebiet der Republik Österreich gehabt haben.
+(2) Ist eine physische Person vor dem 6. Oktober 1970 verstorben und besaß sie sowohl am 27. April 1945 als auch zum Zeitpunkt der Maßnahme die österreichische Staatsbürgerschaft, so ist die Entschädigung Rechtsnachfolgern von Todes wegen entsprechend ihren Quoten in der Rechtsnachfolge zu leisten, wenn sie am 6. Oktober 1970 österreichische Staatsbürger waren oder als juristische Personen an diesem Tag ihren Sitz im Gebiet der Republik Österreich gehabt haben.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12007942","since":"1974-02-20"} -->
