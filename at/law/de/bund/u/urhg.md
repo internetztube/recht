@@ -377,6 +377,14 @@ Freie Werknutzungen an Werken der bildenden Künste.
 (2) Abs. 1 gilt jedoch für Bildnisse, die in einem Druckverfahren, in einem photographischen oder in einem der Photographie ähnlichen Verfahren hergestellt sind, nur, wenn sich die im Abs. 1 angeführten Personen weitere in diesen Verfahren hergestellte Werkstücke von dem Berechtigten überhaupt nicht oder nur mit unverhältnismäßig großen Schwierigkeiten beschaffen können.
 (3) Vervielfältigungsstücke, deren Herstellung nach den Absätzen 1 und 2 zulässig ist, dürfen unentgeltlich verbreitet werden.
 
+## § 56
+<!-- {"label":"§ 56","id":"NOR12024458","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
+
+**Benutzung von Bild- oder Schallträgern und Rundfunksendungen in bestimmten Geschäftsbetrieben.**
+§ 56. (1) In Geschäftsbetrieben, die die Herstellung, den Vertrieb oder die Instandsetzung von Bild- oder Schallträgern oder von Vorrichtungen zu ihrer Herstellung oder zu ihrem Gebrauch zum Gegenstand haben, dürfen Vorträge, Aufführungen und Vorführungen von Werken auf Bild- oder Schallträgern festgehalten und Bild- oder Schallträger zu öffentlichen Vorträgen, Aufführungen und Vorführungen der darauf festgehaltenen Werke benutzt werden, soweit es notwendig ist, um die Kunden mit den Bild- oder Schallträgern oder mit Vorrichtungen zu ihrer Herstellung oder zu ihrem Gebrauch bekanntzumachen oder die Brauchbarkeit zu prüfen.
+(2) Dasselbe gilt für die Benutzung von Rundfunksendungen zur öffentlichen Wiedergabe eines Werkes durch Lautsprecher oder eine andere technische Einrichtung in Geschäftsbetrieben, die die Herstellung, den Vertrieb oder die Instandsetzung von Rundfunkgeräten zum Gegenstand haben.
+(3) Absatz 1 gilt nicht, wenn ein Bild- oder Schallträger benutzt wird, der mit Verletzung eines ausschließlichen Rechtes, das darauf festgehaltene Werk zu vervielfältigen oder zu verbreiten, hergestellt oder verbreitet worden ist.
+
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12024461","since":"1936-07-01"} -->
 
@@ -415,6 +423,30 @@ Lieferungswerke.
 
 **Die Schutzfrist überdauernde Rechte.**
 § 65. Der Schöpfer eines Werkes kann die ihm nach den §§ 19 und 21, Absatz 3, zustehenden Rechte zeit seines Lebens geltend machen, wenngleich die Schutzfrist schon abgelaufen ist.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12024474","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
+
+Schutz geistiger Interessen.
+§ 68. (1) Auf Verlangen eines nach § 66 Abs. 1 Verwertungsberechtigten ist sein Name (Deckname) auf den Bild- oder Schallträgern anzugeben. Ohne seine Einwilligung darf das nicht geschehen. Die Einwilligung kann zurückgenommen werden, wenn ein Bild- oder Schallträger den Vortrag oder die Aufführung mit solchen Änderungen oder so mangelhaft wiedergibt, daß seine Benutzung geeignet ist, den künstlerischen Ruf des Verwertungsberechtigten zu beeinträchtigen.
+(2) Die im Absatz 1 bezeichneten Rechte enden keinesfalls vor dem Tode des nach § 66 Abs. 1 Verwertungsberechtigten. Nach seinem Tode stehen sie bis zum Erlöschen der Verwertungsrechte den Personen zu, auf die die Verwertungsrechte übergegangen sind.
+(3) Die Abs. 1 und 2 gelten nicht für Personen, die bloß im Chor oder Orchester oder auf ähnliche Art mitwirken.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12024477","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
+
+**3. Verwertung zur öffentlichen Wiedergabe.**
+§ 71. (1) Vorträge oder Aufführungen eines Werkes der Literatur oder Tonkunst dürfen nur mit Einwilligung der Personen, deren Einwilligung nach § 66 Abs. 1 und 5 zur Festhaltung auf Bild- oder Schallträgern erforderlich ist, durch Lautsprecher oder durch eine andere technische Einrichtung außerhalb des Ortes (Theater, Saal, Platz, Garten u. dgl.), wo sie stattfinden, öffentlich wiedergegeben werden; § 66 Abs. 6 gilt entsprechend. Doch bedarf es nur der Einwilligung des Veranstalters der Vorträge oder Aufführungen, wenn diese mit Hilfe von Bild- oder Schallträgern oder Rundfunksendungen vorgenommen werden, die hiezu nach den Vorschriften dieses Abschnittes benutzt werden dürfen.
+(2) Eine dem § 70 entsprechende Rundfunksendung des Vortrages oder der Aufführung eines Werkes der Literatur oder Tonkunst darf zu einer öffentlichen Wiedergabe des Vortrages oder der Aufführung durch Lautsprecher oder durch eine andere technische Einrichtung benutzt werden.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12024479","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
+
+II. Abschnitt.
+Schutz von Lichtbildern, Schallträgern und Rundfunksendungen
+1. Lichtbilder.
+§ 73. (1) Lichtbilder im Sinne dieses Gesetzes sind durch ein photographisches Verfahren hergestellte Abbildungen. Als photographisches Verfahren ist auch ein der Photographie ähnliches Verfahren anzusehen.
+(2) Derart hergestellte Laufbilder (kinematographische Erzeugnisse) unterliegen, unbeschadet der urheberrechtlichen Vorschriften zum Schutze von Filmwerken, den für Lichtbilder geltenden Vorschriften.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12024481","since":"1936-07-01"} -->
@@ -519,12 +551,25 @@ Beschlagnahme.
 **Werke der Staatsbürger.**
 § 94. Ein Werk genießt ohne Rücksicht darauf, ob und wo es erschienen ist, den urheberrechtlichen Schutz dieses Gesetzes, wenn der Urheber (§ 10, Absatz 1) oder ein Miturheber österreichischer Staatsbürger ist.
 
+## § 95
+<!-- {"label":"§ 95","id":"NOR12024503","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
+
+**Im Inland erschienene und mit inländischen Liegenschaften verbundene Werke.**
+§ 95. Den urheberrechtlichen Schutz dieses Gesetzes genießen ferner alle nicht schon nach § 94 geschützten Werke, die im Inland erschienen sind, sowie die Werke der bildenden Künste, die Bestandteile oder Zugehör einer inländischen Liegenschaft sind.
+
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12024506","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->
 
 **3. Lichtbilder.**
 § 98. (1) Für die Anwendbarkeit der Vorschriften zum Schutze von Lichtbildern (§§ 73 bis 74) gelten die Vorschriften der §§ 94 bis 96 entsprechend.
 (2) Ist der Hersteller eine juristische Person, so ist dem Erfordernis der österreichischen Staatsbürgerschaft genügt, wenn die juristische Person ihren Sitz im Inland hat.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR12024509","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
+
+**5. Nachrichtenschutz und Titelschutz.**
+§ 100. (1) Ausländern, die im Inland keine Hauptniederlassung haben, kommt der Schutz nach §§ 79 und 80 nur nach Maßgabe von Staatsverträgen oder unter Voraussetzung der Gegenseitigkeit zu; der Bundesminister für Justiz ist ermächtigt, im Bundesgesetzblatt kundzumachen, daß und allenfalls wieweit die Gegenseitigkeit nach den innerstaatlichen Rechtsvorschriften des fremden Staates verbürgt ist.
+(2) Dem Urheber eines geschützten Werkes und den Personen, denen ein Werknutzungsrecht daran zusteht, wird der im § 80 bezeichnete Schutz auch dann gewährt, wenn die im Absatz 1 bezeichneten Voraussetzungen nicht vorliegen.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12024510","since":"1936-07-01"} -->
@@ -608,3 +653,11 @@ Beschlagnahme.
 (5) Der Art. I Z 18 gilt nicht für eine Rundfunksendung oder öffentliche Wiedergabe, die vor dem Inkrafttreten dieses Bundesgesetzes stattgefunden hat.
 (6) Der Art. I Z 22 gilt nicht für Rundfunksendungen, die vor dem Inkrafttreten dieses Bundesgesetzes ausgestrahlt worden sind.
 (7) Die Abs. 1 und 2 des Art. III der Urheberrechtsgesetznovelle 1953, BGBl. Nr. 106, werden aufgehoben.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160192","since":"1973-06-01","amended_by":"BGBl. Nr. 492/1972"} -->
+
+**Artikel III.**
+**(Anm.: aus BGBl. Nr. 106/1953, zu den §§ 24 und 26, BGBl. Nr. 111/1936)**
+(Anm.: Abs. 1 und 2 aufgehoben durch Art. II Abs. 7, BGBl. Nr. 492/1972.)
+(3) Hat der Urheber (§ 10 Abs. 2 Urheberrechtsgesetz) vor dem Inkrafttreten dieses Bundesgesetzes ein Werknutzungsrecht begründet oder eine Werknutzungsbewilligung erteilt, so erstreckt sich diese Verfügung im Zweifel nicht auf den Zeitraum der durch Abs. 1 bewirkten Verlängerung der Schutzfristen; wer jedoch ein Werknutzungsrecht oder eine Werknutzungsbewilligung gegen Entgelt erworben hat, bleibt gegen Bezahlung einer angemessenen Vergütung zur Werknutzung auch während dieser Verlängerung berechtigt. Dies gilt entsprechend für Verfügungen über die geschützten Rechte an den im Abs. 1 lit. b bis d genannten Vorträgen und Aufführungen, Lichtbildern und Schallträgern.
