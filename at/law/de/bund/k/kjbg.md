@@ -302,6 +302,13 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 **Behördenzuständigkeit**
 § 29. Die Aufgaben und Befugnisse, die nach diesem Bundesgesetz den Arbeitsinspektoraten zukommen, haben in Betrieben, die vom Wirkungsbereich der Arbeitsinspektion nach dem Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27, ausgenommen sind, die zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden auszuüben.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR40022530","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+
+**Verbot der Beschäftigung Jugendlicher**
+§ 31. (1) Dienstgebern und deren Bevollmächtigten, die wiederholt wegen Übertretungen nach § 30 bestraft wurden, kann die Bezirksverwaltungsbehörde auf Antrag des Arbeitsinspektorates oder der zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörde die Beschäftigung von Jugendlichen auf bestimmte Zeit oder dauernd untersagen.
+(2) Außer in den im Abs. 1 bezeichneten Fällen kann die Bezirksverwaltungsbehörde, nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer, Dienstgebern und deren Bevollmächtigten die Beschäftigung von Jugendlichen auf bestimmte Zeit oder dauernd verbieten, wenn sie sich grober Pflichtverletzungen gegen die bei ihnen beschäftigten Jugendlichen schuldig gemacht haben oder gegen sie Tatsachen vorliegen, die sie in sittlicher Beziehung zur Beschäftigung Jugendlicher ungeeignet erscheinen lassen.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12103125","since":"1987-12-19"} -->
 
@@ -415,13 +422,6 @@ zur Anwendung kommt. Die Vereinbarung ist im Verzeichnis der Jugendlichen (§26)
 §30. Wer diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung zuwiderhandelt, ist, sofern die Tat nicht nach anderen Gesetzen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde (Berghauptmannschaft) mit Geldstrafe von 1000S bis 15000S, im Wiederholungsfall von 3000S bis 30000S, oder mit Arrest von drei Tagen bis zu sechs Wochen zu bestrafen. Beide Strafen können auch nebeneinander verhängt werden. Die Verjährungsfrist (§31 Abs.2 VStG1950, BGBl. Nr.172, in der jeweils geltenden Fassung) beträgt sechs Monate.
 (BGBl. Nr.331/1973, Art.I Z12 und Art.VI Abs.12 der Kundmachung)
 
-## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR12103124","since":"1987-12-19"} -->
-
-**Verbot der Beschäftigung Jugendlicher**
-§31. (1) Dienstgebern und deren Bevollmächtigten, die wiederholt wegen Übertretungen nach §30 bestraft wurden, kann die Bezirksverwaltungsbehörde (Berghauptmannschaft) auf Antrag des Arbeitsinspektorates oder der zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörde die Beschäftigung von Jugendlichen auf bestimmte Zeit oder dauernd untersagen. (BGBl. Nr.331/1973, Art.I Z13; BGBl. Nr.229/1982, Art.I Z20)
-(2) Außer in den im Abs.1 bezeichneten Fällen kann die Bezirksverwaltungsbehörde (Berghauptmannschaft), nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer, Dienstgebern und deren Bevollmächtigten die Beschäftigung von Jugendlichen auf bestimmte Zeit oder dauernd verbieten, wenn sie sich grober Pflichtverletzungen gegen die bei ihnen beschäftigten Jugendlichen schuldig gemacht haben oder gegen sie Tatsachen vorliegen, die sie in sittlicher Beziehung zur Beschäftigung Jugendlicher ungeeignet erscheinen lassen. (BGBl. Nr.331/1973, Art.I Z13; BGBl. Nr.229/1982, Art.I Z20)
-
 ## Art. 2 § 33
 <!-- {"label":"Art. 2 § 33","id":"NOR12113253","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
 
@@ -430,17 +430,17 @@ zur Anwendung kommt. Die Vereinbarung ist im Verzeichnis der Jugendlichen (§26)
 §33. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR12113255","since":"1997-07-15","amended_by":"BGBl. I Nr. 79/1997"} -->
+<!-- {"label":"Art. 2 § 34","id":"NOR40022531","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Vollziehung**
 §34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der §§11 Abs.6 und 11a der Bundesminister für Unterricht, Kunst und Sport im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, auch im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten;
+- 1. hinsichtlich der §§11 Abs.6 und 11a der Bundesminister für Unterricht, Kunst und Sport im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
 - 2. hinsichtlich des §17 Abs.6 und 7 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundeskanzler;
-- 2a. hinsichtlich des §27b der Bundesminister für Finanzen.
-- 3. hinsichtlich der Betriebe, die der bergbehördlichen Aufsicht unterstehen, der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
+- 3. hinsichtlich des §27b der Bundesminister für Finanzen.
 - 4. hinsichtlich der Betriebe, die in den Wirkungsbereich der Verkehrs-Arbeitsinspektion fallen, der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
 - 5. hinsichtlich aller anderen Bestimmungen der Bundesminister für Arbeit und Soziales.
 (2) Die §§18 Abs.3a, 19 Abs.2 und 3 sowie §27a, in der Fassung des Bundesgesetzes BGBl. Nr.175/1992, treten mit 1.Mai 1992 in Kraft.
 (3) §6 Abs.8 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 tritt mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren ist er jedoch noch nicht anzuwenden.
 (4) §1 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.410/1996 tritt mit 1.Juli 1996 in Kraft. Mit diesem Zeitpunkt tritt §17 Abs.5 außer Kraft.
 (5) §1 Abs.1 und 1a, §2 Abs.1 und 1a, §3, §5a Abs.1, §6 Abs.1, §7 Abs.2 Z3, §11 Abs.2, 2a, 2b, 3 und 8, §11a, §12 Abs.3, §13, §15 Abs.1 und 2, §16, §17 Abs.3a bis 7, §19, §19a, §20, §23 Abs.1, 1a, 1b und 2, §24, §25 Abs.1 und 1a, §27b, §29 und §33 und §34 Abs.1 Z2a in der Fassung des Bundesgesetzes BGBl.I Nr.79/1997 treten mit 1.Juli 1997 in Kraft.
+(6) §30 in der Fassung des Bundesgesetzes BGBl.I Nr.98/2001 tritt mit 1.Jänner 2002 in Kraft.
