@@ -171,6 +171,14 @@ Melderegister
 (6) Zur Vorbereitung und Durchführung eines Reklamationsverfahrens sind die Bürgermeister ermächtigt, für die Feststellung, ob der Betroffene In der Gemeinde einen Mittelpunkt seiner Lebensbeziehungen hat, alle von der Meldebehörde ermittelten Daten sowie all jene Daten zu verarbeiten, die sie selbst in Vollziehung eines Bundes- oder Landesgesetzes ermittelt haben.
 (7) Ist ein Mensch mehr als einmal mit Hauptwohnsitz gemeldet, so hat er seinen Hauptwohnsitz an jener Unterkunft, an der er sich zuletzt mit Hauptwohnsitz angemeldet hat. An den anderen Unterkünften ist er durch den Sicherheitsdirektor, sofern die betroffenen Gemeinden nicht im selben Bundesland liegen, durch den Bundesminister für Inneres von Amts wegen umzumelden; Abs. 2 gilt mit der Maßgabe, daß die Weisung an die betroffene Meldebehörde, ihr Melderegister zu berichtigen, zugleich mit der Verständigung des Betroffenen zu ergehen hat. Gegen den Bescheid des Sicherheitsdirektors ist eine Berufung nicht zulässig.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12064747","since":"1998-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+
+Zentrales Melderegister
+§ 16. (1) Der Bundesminister für Inneres führt das Zentrale Melderegister. Sofern Meldebehörden ihr Melderegister automationsunterstützt führen oder bei Dienstleistungen im Datenverkehr andere Rechtsträger in Anspruch nehmen, haben sie die Meldedaten mit Ausnahme der Angaben zum Religionsbekenntnis samt allenfalls bestehenden Auskunftsstellen sowie zugehörige Abmeldungen durch Austausch maschinell lesbarer Datenträger oder im Wege der Datenfernübertragung dem Bundesminister für Inneres zu übermitteln. Dieser hat die Daten zu verarbeiten und deren Auswählbarkeit aus der gesamten Menge nach den Namen der an- und abgemeldeten Menschen vorzusehen; für Zwecke der Sicherheitspolizei und der Strafrechtspflege kann die Auswählbarkeit auch nach anderen Kriterien vorgesehen werden (Verknüpfungsanfrage). Näheres über die mit der Führung des Zentralen Melderegisters betraute Stelle und über die Vorgangsweise beim Datenverkehr mit ihr ist vom Bundesminister für Inneres durch Verordnung festzulegen.
+(2) Der Bundesminister für Inneres ist auf Anfrage einer Meldebehörde verpflichtet, dieser die von ihm verarbeiteten Meldedaten eines bestimmbaren Menschen samt allenfalls bestehenden Auskunftsstellen sowie zugehörige Abmeldungen im Umfang der Anfrage zu übermitteln.
+(3) Meldedaten, die im Zentralen Melderegister verarbeitet werden, sind vom Bundesminister für Inneres nach Ablauf von 30 Jahren ab der Abmeldung zu löschen.
+
 ## § 16a
 <!-- {"label":"§ 16a","id":"NOR12065239","since":"1995-06-01","amended_by":"BGBl. Nr. 352/1995"} -->
 
@@ -197,7 +205,7 @@ Wanderungsstatistik
 (6) Gegen den Bescheid können die Bürgermeister, die im Verfahren Parteienstellung hatten, Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12064750","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 18","id":"NOR12064751","since":"1998-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
 
 Meldeauskunft
 § 18. (1) Die Meldebehörde hat auf Verlangen aus dem Melderegister Auskunft zu erteilen. Die Auskunft hat sich auf die Mitteilung zu beschränken, ob und zutreffendenfalls wo innerhalb ihres Wirkungsbereiches ein bestimmbarer Mensch angemeldet ist oder zuletzt angemeldet war. In der Auskunft über abgemeldete Menschen ist nach Möglichkeit auch die Ortsgemeinde der nächsten meldepflichtigen Unterkunft anzugeben. Scheint der gesuchte Mensch im Melderegister weder als angemeldet noch als abgemeldet auf, so hat die Auskunft zu lauten: „Es liegen über den/die Gesuchte(n) keine Daten für eine Meldeauskunft vor''.
@@ -293,7 +301,7 @@ Vollziehung
 Artikel I Z 6 tritt am 1. Jänner 1997 in Kraft; Meldezettel in der bis dahin geltenden Form können bis 1. Jänner 1998 verwendet werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12064779","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"Anl. 1","id":"NOR12065242","since":"1997-01-01","amended_by":"BGBl. Nr. 352/1995"} -->
 
 Anlage A
 --------
