@@ -75,3 +75,8 @@ language_status: "official"
 <!-- {"label":"§ 10","id":"NOR12092710","since":"1937-07-15"} -->
 
 § 10. Mit der Vollziehung dieses Bundesgesetzes sind je nach dem Gegenstande der Bundesminister für soziale Verwaltung und der Bundesminister für Justiz, ersterer im Einvernehmen mit dem Bundeskanzler (dem gemäß Artikel 91 Absatz 4 der Verfassung 1934 zuständigen Bundesminister), betraut.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40022543","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+
+§ 11. § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2001 ereignen.
