@@ -13,17 +13,17 @@ language_status: "official"
 # Bäckereiarbeiter/innengesetz 1996
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12112069","since":"1996-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40044454","since":"2003-07-01","amended_by":"BGBl. I Nr. 79/2003"} -->
 
 **ABSCHNITT 1**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für Arbeitnehmer/innen, die in Backwaren-Erzeugungsbetrieben beschäftigt und überwiegend bei der Erzeugung von Backwaren verwendet werden. Als Backwaren-Erzeugungsbetriebe sind Betriebe anzusehen, in denen Brot oder sonstige für den menschlichen Genuß bestimmte Backwaren für den Verkauf oder den Verbrauch im Betrieb erzeugt werden.
-(2) Dieses Bundesgesetz gilt nicht für die Erzeugung von Backwaren in Gastgewerbebetrieben im Sinne des § 142 der Gewerbeordnung 1994 (GewO 1994). Wird in einem Betrieb oder Betriebsteil ohne räumliche und organisatorische Trennung sowohl
+(2) Dieses Bundesgesetz gilt nicht für die Erzeugung von Backwaren in Gastgewerbebetrieben im Sinne des § 111 der Gewerbeordnung 1994 (GewO 1994). Wird in einem Betrieb oder Betriebsteil ohne räumliche und organisatorische Trennung sowohl
 - 1. das Gastgewerbe als auch
-- 2. das Gewerbe der Bäcker im Sinne des § 94 Z 59 GewO 1994 oder das Gewerbe der Konditoren im Sinne des § 94 Z 60 GewO 1994
+- 2. das Gewerbe der Bäcker im Sinne des § 94 Z 3 GewO 1994 oder das Gewerbe der Konditoren im Sinne des § 94 Z 40 GewO 1994
 ausgeübt, ist der gesamte Betrieb oder Betriebsteil von diesem Bundesgesetz ausgenommen.
 (3) Dieses Bundesgesetz gilt weiters nicht für
-- 1. die Erzeugung von Backwaren in Betrieben oder Betriebsteilen, in denen ohne räumliche und organisatorische Trennung Tätigkeiten der Konditoren im Sinne des § 103 GewO 1994 ausgeübt werden;
+- 1. die Erzeugung von Backwaren in Betrieben oder Betriebsteilen, in denen ohne räumliche und organisatorische Trennung Tätigkeiten der Konditoren im Sinne des § 150 Abs. 11 GewO 1994 ausgeübt werden;
 - 2. die Erzeugung von Backwaren in privaten Haushalten, wenn die Backwaren ausschließlich für den Eigenverbrauch bestimmt sind.
 (4) Auf Jugendliche im Sinne des § 3 des Bundesgesetzes über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599, sind die §§ 2 Abs. 5, 3, 4, 7, 9, 10, 11, 12, 14, 16, 17 und 19 nicht anzuwenden.
 
@@ -75,22 +75,16 @@ nicht überschreiten.
 (2) Arbeitsbedingte Unterbrechungen und Arbeitsunterbrechungen, die kürzer als eine Viertelstunde dauern, gelten nicht als Ruhepausen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12112075","since":"1996-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40044455","since":"2003-07-01","amended_by":"BGBl. I Nr. 79/2003"} -->
 
 **Tägliche Ruhezeit**
-§ 7. (1) Nach Beendigung der Tagesarbeitszeit ist den Arbeitnehmer/innen eine ununterbrochene Ruhezeit von mindestens elf aufeinanderfolgenden Stunden zu gewähren.
-(2) Diese Ruhezeit muß für Arbeitnehmerinnen, die keine Lehre im Lehrberuf „Bäcker“ abgeschlossen haben, die Zeit zwischen 20 Uhr und 5 Uhr in sich schließen, soweit nicht § 8 Anwendung findet.
-(3) Durch Kollektivvertrag kann abweichend von Abs. 2 die Beschäftigung von Arbeitnehmerinnen ab drei Uhr zugelassen werden, wenn
-- 1. dies durch Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, durch schriftliche Vereinbarung geregelt wird,
-- 2. in der Person der Arbeitnehmerin gelegene oder wichtige betriebliche Gründe eine Verlegung der Ruhezeit rechtfertigen und
-- 3. der Arbeitnehmerin das sichere Erreichen des Betriebes bzw. der Wohnung in einem zumutbaren Zeitraum möglich ist oder der/die Arbeitgeber/in für eine entsprechende Transportmöglichkeit sorgt.
+§ 7. Nach Beendigung der Tagesarbeitszeit ist den Arbeitnehmer/innen eine ununterbrochene Ruhezeit von mindestens elf aufeinanderfolgenden Stunden zu gewähren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12112076","since":"1996-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40044457","since":"2003-07-01","amended_by":"BGBl. I Nr. 79/2003"} -->
 
 **Ruhezeiten für Lehrlinge**
-§ 8. (1) Lehrlinge im Lehrberuf „Bäcker“, die das 15. Lebensjahr vollendet haben, dürfen ab 4 Uhr mit Arbeiten, die der Berufsausbildung dienen, beschäftigt werden. Die regelmäßige Beschäftigung vor 6 Uhr ist nur zulässig, wenn vor Aufnahme dieser Arbeiten und danach in jährlichen Abständen eine Untersuchung gemäß § 51 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, durchgeführt wurde.
-(2) Die Beschäftigung von weiblichen Lehrlingen gemäß Abs. 1 ist nur zulässig, wenn der Arbeitnehmerin das sichere Erreichen des Betriebes bzw. der Wohnung in einem zumutbaren Zeitraum möglich ist oder der/die Arbeitgeber/in für eine entsprechende Transportmöglichkeit sorgt.
+§ 8. Jugendliche Lehrlinge im Lehrberuf „Bäcker“, die das 15. Lebensjahr vollendet haben, dürfen ab 4 Uhr mit Arbeiten, die der Berufsausbildung dienen, beschäftigt werden. Die regelmäßige Beschäftigung vor 6 Uhr ist nur zulässig, wenn vor Aufnahme dieser Arbeiten und danach in jährlichen Abständen eine Jugendlichenuntersuchung gemäß § 132a ASVG oder eine dieser Untersuchung vergleichbare ärztliche Untersuchung, vorzugsweise durch Ärzte mit arbeitsmedizinischer Ausbildung, durchgeführt wurde.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40034244","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
