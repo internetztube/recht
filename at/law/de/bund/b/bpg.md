@@ -270,6 +270,13 @@ Wird das Arbeitsverhältnis unter Inanspruchnahme einer Gleitpension fortgesetzt
 (3) Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen (zB Arbeitnehmer, Arbeitgeber, Anwartschaftsberechtigter) gilt die gewählte Form für beide Geschlechter.
 (4) Im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. Nr. 754/1996 bestehende, für die Arbeitnehmer günstigere Regelungen in Betriebsvereinbarungen oder Einzelvereinbarungen für die Übertragung eines Unverfallbarkeitsbetrages gemäß § 5 Abs. 2 werden durch die Bestimmungen des Bundesgesetzes BGBl. Nr. 754/1996 nicht berührt, sofern diese Betriebsvereinbarungen (Einzelvereinbarung) im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. Nr. 754/1996 für den Arbeitnehmer gegolten haben (hat).
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40062803","since":"2005-02-16"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 8/2005, zu den §§ 2, 3, 5, 6a bis 6d, 7 13, 17 und 18, BGBl. Nr. 282/1990)**
+Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. Nr. L 235 vom 23. September 2003, S 10) in Österreichisches Recht umgesetzt.
+
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12088325","since":"1997-01-01","amended_by":"BGBl. Nr. 754/1996"} -->
 
@@ -290,7 +297,7 @@ vorsehen, bleiben unberührt.
 (9) Artikel V Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 tritt mit 1. Jänner 1997 in Kraft.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40028937","since":"2002-03-30","amended_by":"BGBl. I Nr. 51/2002"} -->
+<!-- {"label":"Art. 6","id":"NOR40062802","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Artikel VI**
 **Inkrafttreten und Vollziehung**
@@ -300,6 +307,7 @@ vorsehen, bleiben unberührt.
 - 4. Für Übertragungen gemäß § 48 PKG von Anwartschaften und Leistungsverpflichtungen aus direkten Leistungszusagen in Kollektivverträgen tritt § 3 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 rückwirkend mit 1. Juli 1996 in Kraft, wobei für bis zum 31. Dezember 1996 begonnene Übertragungen anstelle des Stichtages 1. Jänner 1997 im § 3 Abs. 1a der 1. Jänner 1996 zu treten hat.
 - 5. § 3 Abs. 4 vorletzter und letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
 - 6. § 3 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2002 tritt mit 1. Jänner 2002 in Kraft.
+- 7. Die §§ 2 Z 1, 3 Abs. 1 Z 1, 5 Abs. 2 Z 2 und Abs. 5, Abschnitt 2a, 7 Abs. 3 Z 1, 13 Abs. 1 Z 2, 17 Abs. 2 und 18 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 treten mit 23. September 2005 in Kraft.
 (2) Mit der Vollziehung sind betraut:
 - 1. hinsichtlich Artikel I § 4, § 11 Abs. 1 Satz 1 und 2 sowie Abs. 2 und § 12 Abs. 2 der Bundesminister für Justiz;
 - 2. hinsichtlich Artikel I § 11 Abs. 3 der Bundesminister für Finanzen;
