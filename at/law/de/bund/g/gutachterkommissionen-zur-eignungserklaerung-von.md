@@ -162,10 +162,11 @@ language_status: "official"
 § 10. Das Gutachten ist schriftlich abzufassen, vom Vorsitzenden und vom Schriftführer zu unterfertigen und binnen zwei Wochen nach Beschlußfassung dem Bundesminister für Unterricht und Kunst zu übermitteln.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12125216","since":"1994-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR12127863","since":"1998-07-30","amended_by":"BGBl. II Nr. 248/1998"} -->
 
 **Inkrafttreten**
-§ 11. Diese Verordnung tritt mit 1. September 1994 in Kraft.
+§ 11. (1) Diese Verordnung tritt mit 1. September 1994 in Kraft.
+(2) § 1, § 2 samt Überschrift und § 9 Abs. 1 Z 1 sowie der Entfall des § 6 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 248/1998 treten mit 1. September 1998 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12125217","since":"1994-09-01"} -->
