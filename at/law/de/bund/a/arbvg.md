@@ -2209,7 +2209,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters 
 (3) Auf das Strafverfahren ist § 56 Abs. 2 bis 4 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, anzuwenden.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR12112323","since":"1996-11-01","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 208","id":"NOR12112365","since":"1996-12-31","amended_by":"BGBl. Nr. 754/1996"} -->
 
 VI. Teil
 Wirksamkeitsbeginn und Vollziehung
@@ -2233,6 +2233,7 @@ Wirksamkeitsbeginn und Vollziehung
 (5) §§ 92a, 105 Abs. 3 Z 1 lit. g, 113 Abs. 2 Z 5 und Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Jänner 1995 in Kraft. § 99a tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 (6) § 146 Abs. 2a in der Fassung des Bundesgesetzes BGBl. Nr. 417/1996 tritt mit 1. August 1996 in Kraft und ist auf Verfahren vor der Schlichtungsstelle anzuwenden, deren Errichtung nach dem 31. Juli 1996 beantragt worden ist.
 (7) § 1 Abs. 2 Z 1, § 21 Abs. 1 erster Satz, § 49 Abs. 1 erster Satz, § 62c Abs. 1, § 70 Z 4, § 105 Abs. 3 Z 1 lit. h, § 110 Abs. 6b, § 112 Abs. 4, § 129 Abs. 3 Z 3, § 141 Abs. 2 und 3, § 145 Abs. 2 und 5, § 160 Abs. 3 und § 169 in der Fassung des Bundesgesetzes BGBl. Nr. 601/1996 treten mit 1. Oktober 1996 in Kraft. Die §§ 166 bis 168 treten mit Ablauf des 30. September 1996 außer Kraft. § 40 Abs. 4b, § 105 Abs. 3 Z 1 lit. j, § 113 Abs. 2 Z 6 und 7, Abs. 4 Z 4 und 5, Abs. 5 Z 5 und 6 sowie die Bestimmungen des V. Teiles in der Fassung des Bundesgesetzes BGBl. Nr. 601/1996 treten mit 22. September 1996 in Kraft.
+(8) § 89 Z 3 erster Satz in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 tritt mit 1. Jänner 1997 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen
