@@ -369,7 +369,7 @@ Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
 (4) § 51 tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40017917","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 53","id":"NOR40023567","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Inkrafttreten und Vollziehung**
 § 53. (1) Dieses Bundesgesetz tritt am 1. Jänner 1969 in Kraft. Ausführungsbestimmungen können bereits vor diesem Zeitpunkt erlassen werden, sie treten jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
@@ -384,6 +384,7 @@ Arbeitsmarktpolitische Maßnahmen aus Bundesmitteln
 (10) Die §§ 29 Abs. 1 lit. b (Anm.: richtig: Abs. 2 lit. b) und Abs. 5 sowie 45a in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
 (11) § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit 1. Oktober 2000 in Kraft und gilt für die Kündigung von Arbeitsverhältnissen durch den Arbeitgeber, die nach dem 30. September 2000, jedoch vor dem 1. Oktober 2002 ausgesprochen wird.
 (12) Die §§ 27a Abs. 8, 35a Abs. 4 und 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
+(13) Die §§ 34 Abs. 1, 39 Abs. 1 und 48 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen.
