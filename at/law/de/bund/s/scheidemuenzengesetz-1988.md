@@ -24,16 +24,16 @@ language_status: "official"
 (6) Die Münze Österreich Aktiengesellschaft kann nur durch Bundesgesetz aufgelöst werden. Im Falle der Auflösung ist den Aktionären der Wert der Aktien der Münze Österreich Aktiengesellschaft zu erstatten. Im übrigen gehen die Aktiven und Passiven der Münze Österreich Aktiengesellschaft auf jene Stelle über, die ihre Geschäfte weiterführt. Diese Stelle hat insbesondere auch das aktive Personal der Münze Österreich Aktiengesellschaft mit allen seinen Rechten und Pflichten sowie die Pensionsverpflichtungen zu übernehmen. Für den Tag der Übernahme ist eine Abschlußbilanz aufzustellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12050001","since":"1989-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40010246","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
 
-§ 2. Ausschließlich die Münze Österreich Aktiengesellschaft ist berechtigt, Scheidemünzen und Handelsmünzen nach diesem Bundesgesetz zu prägen und Münzgeld in Verkehr zu setzen und einzuziehen. Die Münze Österreich Aktiengesellschaft führt in ihrem Siegel das Wappen der Republik Österreich.
+§ 2. Ausschließlich die Münze Österreich Aktiengesellschaft ist berechtigt, in Österreich Scheidemünzen und Handelsmünzen nach diesem Bundesgesetz zu prägen und Münzgeld in Verkehr zu setzen und einzuziehen. Die Münze Österreich Aktiengesellschaft führt in ihrem Siegel das Wappen der Republik Österreich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12050003","since":"1989-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40010247","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
 
 § 3. (1) Der Bundesminister für Finanzen ist ermächtigt, die gegen Sacheinlage gemäß § 1 Abs. 1 gewährten Aktien an die Oesterreichische Nationalbank mit Wirkung vom 1. Jänner 1989 gegen die Entrichtung eines Kaufpreises von mindestens acht Milliarden Schilling zu übertragen. Diese wird ermächtigt, die Aktien zu erwerben und Vorauszahlungen auf den Kaufpreis ab 1. Jänner 1989 zu entrichten. Der Kaufpreis ist bis spätestens 31. Dezember 1989 zu entrichten. Für die Zeit vom 1. Jänner 1989 bis zur Entrichtung des Kaufpreises ist dieser mit den gewichteten durchschnittlichen Gesamtkosten für die erste Bundesanleihe des Jahres 1989 zu verzinsen.
 (2) Jede vermögensrechtliche Verfügung über die Aktien der Münze Österreich Aktiengesellschaft, insbesondere die gänzliche oder teilweise Veräußerung der Aktien der Münze Österreich Aktiengesellschaft durch die Oesterreichische Nationalbank oder durch spätere Erwerber dieser Aktien bedarf zu ihrer Wirksamkeit der Bewilligung des Bundesministers für Finanzen; diese Bewilligung darf nur erteilt werden, wenn ihr volkswirtschaftliche Interessen nicht entgegenstehen.
-(3) Die Münze Österreich Aktiengesellschaft hat für die Verpflichtungen gemäß §§ 11 und 13 Abs. 2 keine Rückstellungen zu bilden.
+(3) Die Münze Österreich Aktiengesellschaft hat für die Verpflichtungen gemäß § 8 Abs. 4 und § 11 keine Rückstellungen zu bilden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12050005","since":"1989-01-01"} -->
@@ -71,54 +71,67 @@ language_status: "official"
 (4) Bei Grundbuchseintragungen über Rechte, die gemäß § 1 Abs. 1 und 3 auf die Münze Österreich Aktiengesellschaft übergehen, ist auf deren Antrag die bisherige Bezeichnung des Berechtigten durch die Bezeichnung „Münze Österreich Aktiengesellschaft“ zu ersetzen; § 136 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39, ist sinngemäß anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12050015","since":"1989-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40010248","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
 
 **Scheidemünzen**
-§ 8. (1) Die von der Münze Österreich Aktiengesellschaft auszuprägenden Scheidemünzen haben die Bezeichnung „Republik Österreich“ zu tragen, sind gesetzliche Zahlungsmittel nach Maßgabe der Kundmachungen nach den §§ 9 und 10 und müssen bis zu den in § 13 genannten Gesamtbeträgen zum Nennwert in Zahlung genommen werden.
-(2) Die Oesterreichische Nationalbank hat die von der Münze Österreich Aktiengesellschaft geprägten Scheidemünzen - mit Ausnahme der Scheidemünzen gemäß § 12 - gegen Bezahlung des vollen Nennwertes zu übernehmen und in Umlauf zu bringen.
-(3) Die Menge, die Nennwerte, die Legierung, das Aussehen und die Ausmaße der auszuprägenden Scheidemünzen bedürfen der Zustimmung der Oesterreichischen Nationalbank. Die Ausprägung von Scheidemünzen mit neuen, bisher noch nicht im Umlauf befindlichen Nennwerten bedarf überdies der Bewilligung des Bundesministers für Finanzen. Diese Zustimmungen sind zu erteilen, wenn dies dem volkswirtschaftlichen Interesse an einer ausreichenden Versorgung Österreichs mit Münzgeld nicht widerspricht.
+§ 8. (1) Scheidemünzen im Sinne dieses Bundesgesetzes sind:
+- 1. Euro- und Cent-Münzen, die gemäß den Bestimmungen des Artikels 106 Abs. 2 EG-Vertrag und Artikel 11 der Verordnung (EG) Nr. 974/98 über die Einführung des Euro, ABl. Nr. L 139 vom 11. Mai 1998, von
+  - a) der Münze Österreich Aktiengesellschaft oder
+  - b) von anderen an der dritten Stufe der Wirtschafts- und Währungsunion ohne Ausnahmeregelung teilnehmenden Mitgliedstaaten ausgegeben wurden,
+- 2. Sammlermünzen gemäß § 12 und
+- 3. Schilling- und Groschen-Münzen.
+(2) Scheidemünzen gemäß Abs. 1 sind bis zu ihrer Außerkurssetzung gemäß § 10 Abs. 3 gesetzliche Zahlungsmittel. § 2 Eurogesetz, BGBl. I Nr. 72/2000, bleibt unberührt.
+(3) Bei einer einzelnen Zahlung müssen noch nicht außer Kurs gesetzte Scheidemünzen gemäß Abs. 1
+- 1. von der Oesterreichischen Nationalbank und der Münze Österreich Aktiengesellschaft ohne Begrenzung,
+- 2. von den Gebietskörperschaften bis zu einhundert Stück und
+- 3. von allen übrigen Personen im Ausmaß von bis zu fünfzig Stück gemäß Artikel 11 der Verordnung (EG) Nr. 974/98 über die Einführung des Euro, ABl. Nr. L 139 vom 11. Mai 1998, davon Scheidemünzen gemäß § 12 Abs. 1 Z 1 und Z 3 jedoch nur bis zu zehn Stück,
+angenommen werden.
+(4) Die Münze Österreich Aktiengesellschaft ist verpflichtet, noch nicht außer Kurs gesetzte Scheidemünzen ohne Begrenzung gegen Banknoten oder andere Scheidemünzen umzutauschen.
+(5) Die Oesterreichische Nationalbank hat die von der Münze Österreich Aktiengesellschaft geprägten Scheidemünzen gemäß Abs. 1 Z 1 lit. a gegen Bezahlung des vollen Nennwertes zu übernehmen und in Umlauf zu bringen.
+(6) Die Menge, die Nennwerte, die Legierung, das Aussehen und die Ausmaße der von der Münze Österreich Aktiengesellschaft auszuprägenden Scheidemünzen bedarf der Zustimmung der Oesterreichischen Nationalbank, wobei diese auf eine ausreichende Versorgung der österreichischen Volkswirtschaft mit Münzgeld Bedacht zu nehmen hat. Die Oesterreichische Nationalbank darf die Zustimmung jedoch nur erteilen, wenn
+- 1. der Umfang der Ausgabe der Scheidemünzen von der Europäischen Zentralbank (EZB) genehmigt wurde und
+- 2. die Scheidemünzen nicht mit den vom Rat gemäß Artikel 106 Abs. 2 des EG-Vertrages erlassenen Vorschriften im Widerspruch stehen.
+(7) Scheidemünzen gemäß Abs. 1 Z 3 dürfen ab dem 1. Jänner 2002 weder ausgeprägt noch ausgegeben werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12050017","since":"1989-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40010249","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
 
-§ 9. Vor der Ausgabe neuer Scheidemünzen (§ 8 Abs. 3) hat die Münze Österreich Aktiengesellschaft im Amtsblatt zur Wiener Zeitung kundzumachen:
+§ 9. (1) Vor der Ausgabe neuer Scheidemünzen gemäß § 8 Abs. 1 Z 1 lit. a und Z 2 hat die Münze Österreich Aktiengesellschaft im Amtsblatt zur Wiener Zeitung kundzumachen:
 - 1. den Ausgabetag;
 - 2. den Nennwert;
 - 3. die Zusammensetzung der Legierung sowie Aussehen und Ausmaße der Scheidemünzen;
-- 4. die Stückzahl bei Scheidemünzen aus Edelmetallen oder Edelmetallegierungen.
+- 4. die Stückzahl bei Sammlermünzen gemäß § 12.
+(2) Zur Information der Bevölkerung hat die Münze Österreich Aktiengesellschaft die von anderen an der dritten Stufe der Wirtschafts- und Währungsunion ohne Ausnahmeregelung teilnehmenden Mitgliedstaaten verfügte Ausgabe von Euro- und Cent-Münzen, die in allen an der dritten Stufe der Wirtschafts- und Währungsunion teilnehmenden Mitgliedstaaten gesetzliche Zahlungsmittel sind, unverzüglich im Amtsblatt zur Wiener Zeitung bekannt zu machen. Die Bekanntmachung hat die in Abs. 1 Z 1 bis 3 vorgesehenen Angaben zu enthalten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12055254","since":"1996-08-21","amended_by":"BGBl. Nr. 425/1996"} -->
+<!-- {"label":"§ 10","id":"NOR40010250","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
 
-§ 10. (1) Die Münze Österreich Aktiengesellschaft kann ausgegebene Scheidemünzen mit Zustimmung des Bundesministers für Finanzen und der Oesterreichischen Nationalbank einziehen, sofern dies aus münzpolitischen Gründen erforderlich ist.
-(2) Vor der Einziehung von Scheidemünzen hat die Münze Österreich Aktiengesellschaft im Amtsblatt zur Wiener Zeitung kundzumachen:
+§ 10. (1) Die Münze Österreich Aktiengesellschaft hat Scheidemünzen einzuziehen, soweit die Einziehung auf Grund von Maßnahmen des Rates gemäß Artikel 106 Abs. 2 EG-Vertrag notwendig wird. Sofern dies mit solchen Maßnahmen nicht im Widerspruch steht, kann sie darüber hinaus von ihr ausgeprägte Scheidemünzen mit Zustimmung der Oesterreichischen Nationalbank einziehen, wenn dies aus münzpolitischen Gründen erforderlich ist.
+(2) Vor der Einziehung von Scheidemünzen gemäß § 8 Abs. 1 Z 1 lit. a, Z 2 und Z 3 hat die Münze Österreich Aktiengesellschaft im Amtsblatt zur Wiener Zeitung kundzumachen:
 - 1. die Bezeichnung der einzuziehenden Scheidemünzen;
 - 2. Beginn und Ende der Einlieferungsfrist;
-- 3. die Einlieferungsstellen;
-- 4. das Ende der mit längstens 20 Jahren festzusetzenden Frist, innerhalb derer die einzuziehenden Scheidemünzen auch nach Ablauf der Einlieferungsfrist noch bei der Münze Österreich Aktiengesellschaft und an den Schaltern der Oesterreichischen Nationalbank gegen gesetzliche Zahlungsmittel umgewechselt werden können.
-(3) Ab dem Beitritt Österreichs zur dritten Stufe der Wirtschafts- und Währungsunion ist zur Einziehung von Scheidemünzen keine Zustimmung des Bundesministers für Finanzen mehr erforderlich.
+- 3. die Einlieferungsstellen.
+(3) Mit Ablauf der Einlieferungsfrist gemäß Abs. 2 endet die gesetzliche Zahlungsmitteleigenschaft der eingezogenen Scheidemünzen. Die Außerkurssetzung von Euro- und Cent-Münzen gemäß § 8 Abs. 1 Z 1 lit. b bestimmt sich nach den nationalen Rechtsvorschriften des ausgebenden Mitgliedstaates.
+(4) Sofern keine anders lautende gemeinschaftsrechtliche Regelung getroffen wird, können außer Kurs gesetzte Scheidemünzen unbefristet bei der Münze Österreich Aktiengesellschaft und an den Schaltern der Oesterreichischen Nationalbank gegen gesetzliche Zahlungsmittel umgewechselt werden. Für außer Kurs gesetzte Scheidemünzen gemäß § 8 Abs. 1 Z 1 lit. b, für die nach den nationalen Regeln des ausgebenden Mitgliedstaates nur eine befristete Umwechslung vorgesehen ist, endet die Verpflichtung zur Umwechslung durch die Münze Österreich Aktiengesellschaft und die Oesterreichische Nationalbank drei Wochen vor Ende dieser Umwechslungsfrist.
+(5) Zur Information der Bevölkerung hat die Münze Österreich Aktiengesellschaft die von anderen an der dritten Stufe der Wirtschafts- und Währungsunion ohne Ausnahmeregelung teilnehmenden Mitgliedstaaten verfügte Einziehung der von ihnen ausgegebenen Euro- und Cent-Münzen, die in allen an der dritten Stufe der Wirtschafts- und Währungsunion ohne Ausnahmeregelung teilnehmenden Mitgliedstaaten gesetzliches Zahlungsmittel sind, unverzüglich im Amtsblatt zur Wiener Zeitung bekannt zu machen. Die Bekanntmachung hat, unter Berücksichtigung der Einziehungsmodalitäten des betreffenden Mitgliedstaates, die in Abs. 2 vorgesehenen Angaben und die Kundmachung des Endes der Frist zur Umwechslung gemäß Abs. 4 bei der Münze Österreich Aktiengesellschaft und der Oesterreichischen Nationalbank zu enthalten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12051532","since":"1989-01-01","amended_by":"BGBl. Nr. 22/1992"} -->
+<!-- {"label":"§ 11","id":"NOR40010251","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
 
-§ 11. (1) Sammeln sich in den Kassen der Oesterreichischen Nationalbank Scheidemünzen aus unedlen Metallen einer Sorte an, deren Gesamtbetrag während eines ununterbrochenen Zeitraumes von neun Monaten über 15 vH des Umlaufes dieser Sorte liegt, so ist die Oesterreichische Nationalbank berechtigt, den 15 vH am Schluß des letzten Monats übersteigenden Betrag an Scheidemünzen dieser Sorte der Münze Österreich Aktiengesellschaft in Rechnung zu stellen und ihr die entsprechenden Scheidemünzen zurückzustellen.
-(2) Für andere Scheidemünzen gilt Abs. 1 mit der Maßgabe, daß anstelle des Satzes von 15 vH der Satz von 7,5 vH tritt; für Silbermünzen nach § 21 Abs. 1 beträgt der Satz 0 vH.
+§ 11. (1) Sammeln sich in den Kassen der Oesterreichischen Nationalbank Scheidemünzen gemäß § 8 Abs. 1 Z 1 lit. a und Z 3 einer Sorte an, deren Gesamtbetrag während eines ununterbrochenen Zeitraumes von neun Monaten über 15 vH des Umlaufes einer Sorte liegt, so ist die Oesterreichische Nationalbank berechtigt, den 15 vH am Schluss des letzten Monats übersteigenden Betrag an derartigen Scheidemünzen der Münze Österreich Aktiengesellschaft in Rechnung zu stellen und ihr die entsprechenden Scheidemünzen zurückzustellen.
+(2) Für Sammlermünzen gemäß § 12 gilt Abs. 1 mit der Maßgabe, dass anstelle des Satzes von 15 vH der Satz von 7,5 vH tritt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12050023","since":"1989-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40010252","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
 
-§ 12. (1) Die Münze Österreich Aktiengesellschaft ist ermächtigt, im Rahmen der Kundmachung nach § 9 Sonderanfertigungen von Scheidemünzen herzustellen und selbst in Umlauf zu bringen. Bei Ausgabe dieser Scheidemünzen kann die Münze Österreich Aktiengesellschaft im Einvernehmen mit der Oesterreichischen Nationalbank einen über dem Nennwert liegenden Verkaufspreis festsetzen. Menge und Nennwert dieser Scheidemünzen sind der Oesterreichischen Nationalbank zu melden.
-(2) Die Münze Österreich Aktiengesellschaft ist berechtigt, Scheidemünzen mit einem Feingewicht von einer Troy-Unze und einem Mischungsverhältnis von 999 vT auszuprägen und zum jeweiligen Tageswert für Barrengold (Londoner Goldfixing, umgerechnet zum Devisenmittelkurs an der Wiener Börse für den US-Dollar) zuzüglich einer Prägegebühr in Umlauf zu bringen; gleiches gilt für Scheidemünzen gleicher Feinheit mit einem Bruchteil des Goldgewichtes. Menge und Nennwert dieser Scheidemünzen sind der Oesterreichischen Nationalbank zu melden.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR12050025","since":"1989-01-01"} -->
-
-§ 13. (1) Scheidemünzen der nachstehenden Nennwerte sind pro Zahlungsvorgang bis zu den folgenden Gesamtbeträgen in Zahlung zu nehmen:
-- unter 10 g 1 S,
-- unter 50 g 10 S,
-- 50 g bis 1 S 25 S,
-alle übrigen Nennwerte ohne Begrenzung.
-(2) Für die Gebietskörperschaften und ihre Betriebe erhöht sich die Annahmepflicht gegenüber Abs. 1 auf das Doppelte. Die Münze Österreich Aktiengesellschaft und die Oesterreichische Nationalbank haben Scheidemünzen ohne Begrenzung in Zahlung zu nehmen und gegen Banknoten oder andere Scheidemünzen umzutauschen.
+§ 12. (1) Sammlermünzen im Sinne dieses Bundesgesetzes sind von der Münze Österreich Aktiengesellschaft ausgeprägte
+- 1. auf Euro oder Cent lautende Gedenkmünzen,
+- 2. Sonderanfertigungen von Scheidemünzen gemäß § 8 Abs. 1 Z 1 lit. a, die auf Grund besonderer Prägequalität oder Verpackung zu einem über dem Nennwert liegenden Verkaufspreis ausgegeben werden und
+- 3. auf Euro oder Cent lautende Münzen aus Gold mit einem Feingewicht von einer Troy-Unze oder einem Bruchteil einer Troy-Unze und jeweils einem Mischungsverhältnis von 999 vT, die zum jeweiligen Tageswert für Barrengold (Londoner Goldfixing, umgerechnet zum Devisenmittelkurs für den US-Dollar) zuzüglich einer Prägegebühr in Umlauf gebracht werden.
+(2) Sammlermünzen gemäß Abs. 1 Z 1 und 3 müssen die Bezeichnung „Republik Österreich“ tragen.
+(3) Bei Ausgabe der Sammlermünzen gemäß Abs. 1 Z 1 kann die Münze Österreich Aktiengesellschaft im Einvernehmen mit der Oesterreichischen Nationalbank einen über dem Nennwert liegenden Verkaufspreis festsetzen; die Festlegung des Verkaufspreises für Sammlermünzen gemäß Abs. 1 Z 2 hat im Einvernehmen mit der Oesterreichischen Nationalbank zu erfolgen.
+(4) Die Münze Österreich Aktiengesellschaft ist berechtigt, Sammlermünzen gemäß Abs. 1 selbst in Umlauf zu bringen.
+(5) Die Münze Österreich Aktiengesellschaft hat Menge und Nennwert der selbst in Umlauf gebrachten Sammlermünzen der Oesterreichischen Nationalbank zu melden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12050027","since":"1989-01-01"} -->
@@ -144,7 +157,7 @@ alle übrigen Nennwerte ohne Begrenzung.
 § 16. Neu geprägte Handelsmünzen nach § 15 Abs. 1 müssen in der Zusammensetzung ihrer Legierung, ihren Ausmaßen und ihrem Aussehen den gesetzlichen Vorschriften entsprechen, die für ihre seinerzeitige Ausprägung gegolten haben; sie haben ein Prägejahr zu tragen, das in die Zeit ihrer seinerzeitigen Ausprägung in der für die Neuprägung gewählten Ausstattung fällt. Die Prägung darf nicht in Ausstattungen erfolgen, in denen sie für besondere Anlässe als Gedenkmünzen geprägt wurden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40011353","since":"2000-08-09","amended_by":"BGBl. I Nr. 72/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40010253","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
 
 **Verbote und Strafbestimmungen**
 § 17. (1) Verboten ist
@@ -163,7 +176,7 @@ die Anwendung der für Goldmünzen bestehenden devisenrechtlichen Bestimmungen a
 § 18. Der Bundesminister für Finanzen hat auf Antrag festzustellen, ob eine Verwechslungsgefahr im Sinne des § 17 Abs. 1 Z 3 und 4 besteht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40010254","since":"2000-08-09","amended_by":"BGBl. I Nr. 72/2000"} -->
+<!-- {"label":"§ 19","id":"NOR40010255","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
 
 **Übergangs- und Schlußbestimmungen**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1989 in Kraft.
@@ -184,13 +197,13 @@ die Anwendung der für Goldmünzen bestehenden devisenrechtlichen Bestimmungen a
 (2) Die Verweise auf das Österreichische Hauptmünzamt (Hauptmünzamt, Münzamt) im Nationalbankgesetz 1984, BGBl. Nr. 50, im Punzierungsgesetz, BGBl. Nr. 68/1954, in der Strafprozeßordnung 1975, BGBl. Nr. 631, und in den in Abs. 1 genannten Bundesgesetzen gelten sinngemäß als Verweise auf die Münze Österreich Aktiengesellschaft.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12057043","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
+<!-- {"label":"§ 21","id":"NOR40010256","since":"2002-01-01","amended_by":"BGBl. I Nr. 72/2000"} -->
 
 § 21. (1) Sammeln sich in den Kassen der Oesterreichischen Nationalbank Silbermünzen im Nennwert von 25, 50, 100 und 500 S an, die bis zum 31. Dezember 1988 ausgegeben wurden, so ist die Oesterreichische Nationalbank berechtigt,
 - 1. diese Silbermünzen dem Bund zurückzustellen,
 - 2. die Nennwerte der angesammelten Silbermünzen in eine unverzinste Forderung gegen den Bund einzustellen.
 Die dem Bund zurückgestellten Silbermünzen sind einzuschmelzen, der Einschmelzerlös ist zur Tilgung der nach dem ersten Satz entstandenen Bundesschuld zu verwenden.
-(2) Der Bund hat die nach Abs. 1 entstehende Schuld abzüglich jenes Betrages, der 7,5 vH des Nennwertes des Umlaufs der betroffenen Silbermünzen entspricht und nicht in die Tilgung mit einzubeziehen ist, beginnend ab 1992 in jährlichen Raten zu 80 Millionen Schilling zu tilgen. Der Bund hat die am 31. Dezember 2040 noch bestehende tilgbare Schuld im Jahre 2041 und in den vier Folgejahren in gleichen jährlichen Raten zu tilgen. Sammeln sich in den Kassen der Oesterreichischen Nationalbank nach dem 31. Dezember 2040 weitere Silbermünzen gemäß Abs. 1 an, so ist darauf Abs. 1 mit der Maßgabe anzuwenden, daß die daraus entstehende tilgbare Bundesschuld vom Bund unverzüglich nach Aufforderung durch die Oesterreichische Nationalbank zu tilgen ist. Zum Zweck dieser Tilgung hat die Oesterreichische Nationalbank die Auszahlung des Reingewinnanteiles des Bundes gemäß § 69 Abs. 3 Nationalbankgesetz entsprechend zu verringern.
+(2) Der Bund hat die nach Abs. 1 entstehende Schuld abzüglich jenes Betrages, der 7,5 vH des Nennwertes des Umlaufs der betroffenen Silbermünzen entspricht und nicht in die Tilgung mit einzubeziehen ist, beginnend ab 1992 in jährlichen Raten zu 5 813 800 Euro zu tilgen. Der Bund hat die am 31. Dezember 2040 noch bestehende tilgbare Schuld im Jahre 2041 und in den vier Folgejahren in gleichen jährlichen Raten zu tilgen. Sammeln sich in den Kassen der Oesterreichischen Nationalbank nach dem 31. Dezember 2040 weitere Silbermünzen gemäß Abs. 1 an, so ist darauf Abs. 1 mit der Maßgabe anzuwenden, daß die daraus entstehende tilgbare Bundesschuld vom Bund unverzüglich nach Aufforderung durch die Oesterreichische Nationalbank zu tilgen ist. Zum Zweck dieser Tilgung hat die Oesterreichische Nationalbank die Auszahlung des Reingewinnanteiles des Bundes gemäß § 69 Abs. 3 Nationalbankgesetz entsprechend zu verringern.
 (3) Die Münze Österreich Aktiengesellschaft und die Oesterreichische Nationalbank oder ein späterer Erwerber der Aktien der Münze Österreich Aktiengesellschaft haben alles zu unternehmen, um ein Ansammeln von Silbermünzen nach Abs. 1 zu vermeiden.
 
 ## § 22
