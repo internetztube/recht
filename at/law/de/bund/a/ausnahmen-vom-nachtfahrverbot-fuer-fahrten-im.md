@@ -13,7 +13,7 @@ language_status: "official"
 # Ausnahmen vom Nachtfahrverbot für Fahrten im Rahmen des Kombinierten Verkehrs
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12155687","since":"1995-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12158890","since":"1998-04-01","amended_by":"BGBl. II Nr. 110/1998"} -->
 
 § 1. (1) Vom Nachtfahrverbot des § 42 Abs. 6 StVO sind Fahrten im Rahmen des Kombinierten Verkehrs im Sinne des § 2 Z 40 KFG 1967 zu und von den nachstehend angeführten Bahnhöfen auf folgenden Straßen und Straßenstrecken in beiden Fahrtrichtungen ausgenommen:
 (2) Zum Wiener Südbahnhof auf der
@@ -28,8 +28,12 @@ language_status: "official"
 (5) Zum Verschiebebahnhof Wels auf der
 - 1. A 8 Innkreisautobahn vom Grenzübergang Suben bis zur A 25 Linzer Autobahn, weiter über A 25 Linzer Autobahn, Terminalausfahrt 13;
 - 2. A 1 Westautobahn vom Grenzübergang Walserberg bis zur Abfahrt Sattledt, weiter über B 138 Pyhrnpaß Bundesstraße, B 137 Innviertler Bundesstraße bis zur A 25 Linzer Autobahn, weiter über A 25 Linzer Autobahn, Terminalausfahrt 13.
+- 3. B 125 Prager Bundesstraße vom Grenzübergang Wullowitz bis zur
+A 7 Mühlkreisautobahn, weiter über A 7 Mühlkreisautobahn, A 1 Westautobahn über A 25 Linzer Autobahn,
+Terminalausfahrt 13.
 (6) Zum Bahnhof Brennersee auf der
 1. A 13 Brennerautobahn vom Grenzübergang Brenner bis zur Abfahrt Brennersee, weiter über B 182 Brenner Bundesstraße.
+(7) Zum Salzburger Hauptbahnhof auf der A1 Westautobahn vom Grenzübergang Walserberg bis Abfahrt Salzburg Nord (Exit 288), weiter über die Salzburgerstraße, Vogelweiderstraße, Gnigler Straße, Lastenstraße.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12155688","since":"1995-01-01"} -->
