@@ -963,7 +963,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40043236","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 60","id":"NOR40048634","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -975,7 +975,6 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 4. im Jahr 2004 ................. 40%
 der Vollpension nicht überschreiten.
 (4) § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist in nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten Ruhestandsversetzungsverfahren nach § 2 Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 anzuwenden. § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist bereits in allen zum Zeitpunkt seines In-Kraft-Tretens anhängigen Ruhestandsversetzungsverfahren nach § 2 Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 anzuwenden.
-(5) § 2 Abs. 1 und 2, § 4, § 8, § 53 Abs. 2, § 53a Abs. 2, § 54a und § 64 samt Überschrift sowie die Aufhebung des § 53a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
@@ -988,7 +987,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40035058","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 62","id":"NOR40048635","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1004,6 +1003,10 @@ der Vollpension nicht überschreiten.
 - 5. § 16 Abs. 1, § 22 Abs. 3, § 23 samt Überschrift und § 32 Abs. 5 mit 1. April 2002,
 - 6. § 5 in der ab 1. Jänner 2003 geltenden Fassung, § 53c Abs. 3 und § 53d Abs. 3, 4 und 5 mit 1. Jänner 2003.
 (7) § 27 samt Überschrift, § 32 Abs. 3 und 4 und § 54b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 treten mit 1. Jänner 2003 in Kraft.
+(8) § 2 Abs. 1 und 2, § 4, § 8, § 53 Abs. 2, § 53a Abs. 2, § 54a und § 64 samt Überschrift sowie die Aufhebung des § 53a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft.
+(9) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
+- 1. § 53d Abs. 5 mit 1. Dezember 2003,
+- 2. § 2 Abs. 1, § 14 Abs. 3 bis 6 und 8, § 16 Abs. 3 und 4, § 53d Abs. 4a, § 64 Abs. 2 und § 65 samt Überschrift sowie die Aufhebung des § 38 Abs. 1 lit. c mit 1. Jänner 2004.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
