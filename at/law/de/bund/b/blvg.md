@@ -164,7 +164,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (3) (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12114007","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 8","id":"NOR12114703","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 8. (1) Über das Ausmaß der Lehrverpflichtung hinaus kann ein Lehrer nur aus zwingenden Gründen zu Mehrdienstleistungen bis zu einem Viertel des Ausmaßes seiner Lehrverpflichtung verhalten werden.
 (2) Die Lehrverpflichtung kann auf Ansuchen des Lehrers herabgesetzt werden (Lehrpflichtermäßigung). Eine Lehrpflichtermäßigung ist nur zulässig:
@@ -173,7 +173,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 - 3. zur Ausübung anderer der Aufgabe der österreichischen Schule gemäßen Tätigkeiten auf kulturellem, sozialem, religiösem, sportlichem oder wissenschaftlichem Gebiet, wenn dem Bund, von der Einrichtung, für die der Lehrer tätig wird, Ersatz nach Abs. 7 geleistet wird.
 (3) Eine Lehrpflichtermäßigung nach Abs. 2 Z 2 oder 3 darf nur dann eingeräumt werden, wenn
 - 1. dies unter Bedachtnahme auf die Erfordernisse des Unterrichtes möglich ist und
-- 2. die Ausübung der Tätigkeit, für die die Lehrpflichtermäßigung beantragt ist, nicht neben den lehramtlichen Pflichten ausgeübt werden kann.
+- 2. die Tätigkeit, für die die Lehrpflichtermäßigung beantragt ist, nicht neben den lehramtlichen Pflichten ausgeübt werden kann.
 (4) Das Ausmaß der Lehrpflichtermäßigung beträgt in den Fällen des Abs. 2 Z 1 bis zu 50%. Lehrpflichtermäßigungen gemäß Abs. 2 Z 2 und 3 dürfen nur bis zu jenem Ausmaß gewährt werden, das sicherstellt, daß mit der verbleibenden Unterrichtsverpflichtung eine dauernde Unterrichtserteilung in zumindest einem Unterrichtsgegenstand erfolgt.
 (5) Lehrpflichtermäßigungen nach Abs. 2 Z 1 sind nur im Gesamtausmaß von höchstens zwei Jahren, Lehrpflichtermäßigungen nach Abs. 2 Z 2 sind nur im Gesamtausmaß von höchstens fünf Jahren, Lehrpflichtermäßigungen nach Abs. 2 Z 3 sind nur im Gesamtausmaß von höchstens zehn Jahren zulässig. Lehrpflichtermäßigungen nach Abs. 2 Z 2 und nach Abs. 2 Z 3 dürfen zusammen ein Gesamtausmaß von zehn Jahren nicht übersteigen.
 (6) Eine Lehrpflichtermäßigung nach Abs. 2 Z 2 hat eine anteilige Minderung der Bezüge zur Folge. Davon kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen aus wichtigen öffentlichen Interessen abgehen. Die anteilige Minderung der Bezüge tritt nicht ein, wenn dem Bund die dem Ausmaß der Lehrpflichtermäßigung entsprechenden anteiligen Bezüge ersetzt werden.
@@ -282,12 +282,12 @@ Mitverwendung an einer Schule im Ausland
 § 14. Soweit durch die Bestimmungen dieses Bundesgesetzes für Lehrer, die sich am 31. August 1964 im Dienststande befanden, eine Erhöhung des Ausmaßes der Lehrverpflichtung in einzelnen Unterrichtsgegenständen eintritt, gilt für sie das am 31. August 1964 geltende Ausmaß der Lehrverpflichtung für diese Unterrichtsgegenstände weiter.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR12114008","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 14a","id":"NOR12114706","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
-Ermäßigung der Lehrverpflichtung
+**Ermäßigung der Lehrverpflichtung**
 § 14a. (1) Auf Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind § 8 Abs. 8 und 9 in der bis zum 30. Juni 1997 geltenden Fassung und § 22 Abs. 4 des Gehaltsgesetzes 1956 in der bis zum 30. Juni 1997 geltenden Fassung weiterhin anzuwenden.
 (2) Das Außerkrafttreten des § 8 Abs. 8 mit 30. Juni 1997 bewirkt kein vorzeitiges Enden einer nach dieser Bestimmung erfolgten Ermäßigung der Lehrverpflichtung.
-(3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 2 BDG 1979 nicht anzurechnen.
+(3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 3 BDG 1979 nicht anzurechnen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12112742","since":"1997-12-30","amended_by":"BGBl. I Nr. 138/1997"} -->
