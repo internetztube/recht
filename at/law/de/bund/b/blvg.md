@@ -21,7 +21,7 @@ Anwendungsbereich
 (3) Dieses Bundesgesetz findet überdies auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer (Bundeslehrer), die an Schulen im Ausland - mit Ausnahme der Hochschulen - sowie an Schülerheimen im Ausland verwendet werden, Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12095171","since":"1986-09-01","amended_by":"BGBl. Nr. 389/1986"} -->
+<!-- {"label":"§ 2","id":"NOR12103801","since":"1988-09-01","amended_by":"BGBl. Nr. 287/1988"} -->
 
 Ausmaß der Lehrverpflichtung
 § 2. (1) Das Ausmaß der Lehrverpflichtung der Lehrer (Erzieher) beträgt 20 Wochenstunden. Die Unterrichtsstunden in den einzelnen Unterrichtsgegenständen sind auf die Lehrverpflichtung mit folgenden Werteinheiten je Wochenstunde anzurechnen:
@@ -50,12 +50,12 @@ gruppe VI (Anlage 6) .................................. 0,75.
 wobei je Lehrbesuch, Lehrübung oder Lehrbesprechung die Einrechnung nur einem Lehrer gebührt.
 (4) Die Unterrichtsstunden der Lehrer an Übungsschulen entsprechen der Lehrverpflichtungsgruppe III. Die Teilnahme dieser Lehrer an Lehrbesuchen, Lehrübungen und Lehrbesprechungen ist dem Unterricht an diesen Übungsschulen gleichzuhalten.
 (5) Für das Ausmaß der Lehrverpflichtung der Lehrer an der Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich und an den Berufsschulen des Bundes im Bereich der Justizanstalten gelten die Bestimmungen des LDG 1984, BGBl. Nr. 302, über das Ausmaß der Lehrverpflichtung der Berufsschullehrer.
-(6) Die Unterrichtsstunden der Lehrer am Bundes-Blindenerziehungsinstitut in Wien und am Bundes-Taubstummeninstitut in Wien sind mit einer Werteinheit von eins anzurechnen; für Lehrer, die praktischen Unterricht im Korbflechten und Bürstenmachen erteilen, gelten jedoch die Werteinheiten der Lehrverpflichtungsgruppe VI.
+(6) Die Unterrichtsstunden der Lehrer am Bundes-Blindenerziehungsinstitut in Wien und am Bundesinstitut für Gehörlosenbildung in Wien sind mit einer Werteinheit von eins anzurechnen; für Lehrer, die praktischen Unterricht im Korbflechten und Bürstenmachen erteilen, gelten jedoch die Werteinheiten der Lehrverpflichtungsgruppe VI.
 (7) Die Beschäftigungsstunden der Kindergärtnerinnen, Sonderkindergärtnerinnen und Horterzieherinnen an Übungskindergärten, Übungs-Sonderkindergärten und Übungshorten sind je Beschäftigungsstunde mit 0,875 Werteinheiten auf die Lehrverpflichtung anzurechnen.
 (8) Die Lehrer sind nach Möglichkeit im vollen Ausmaß ihrer Lehrverpflichtung zur Unterrichtserteilung heranzuziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12095172","since":"1986-09-01","amended_by":"BGBl. Nr. 389/1986"} -->
+<!-- {"label":"§ 3","id":"NOR12103802","since":"1988-09-01","amended_by":"BGBl. Nr. 287/1988"} -->
 
 § 3. (1) Das Ausmaß der Lehrverpflichtung der Leiter der unter § 1 Abs. 1 fallenden Schulen und der Leiter der Bundeskonvikte vermindert sich je nach der Zuweisung dieser Schulen und Bundeskonvikte zu den Dienstzulagengruppen im Sinne des § 57 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Das Ausmaß der Verminderung der Lehrverpflichtung des Leiters beträgt bei Zuweisung der Schule zur
 - a) Dienstzulagengruppe V 8 Wochenstunden,
@@ -65,7 +65,7 @@ wobei je Lehrbesuch, Lehrübung oder Lehrbesprechung die Einrechnung nur einem L
 - e) Dienstzulagengruppe I 18 Wochenstunden der Lehrverpflichtungsgruppe III.
 (2) Leiter von berufsbildenden höheren Schulen und der Höheren technischen Bundeslehranstalt und Bundes-Handelsschule Wien V, deren Dienstzulage gemäß § 57 Abs. 6 des Gehaltsgesetzes 1956 erhöht ist, ferner Leiter von Pädagogischen und Berufspädagogischen Akademien sind von der Unterrichtserteilung befreit.
 (3) Soweit es erhöhte Verwaltungsaufgaben der Schule erfordern, kann das zuständige Bundesministerium für Leiter, deren Lehrverpflichtungsausmaß sich nach Abs. 1 richtet, eine Herabsetzung des Ausmaßes der Lehrverpflichtung oder Befreiung von der Lehrverpflichtung verfügen.
-(4) Das Ausmaß der Lehrverpflichtung der Direktor-Stellvertreter und der Erziehungsleiter an Bundeserziehungsanstalten vermindert sich um 14 Wochenstunden der Lehrverpflichtungsgruppe III.
+(4) Das Ausmaß der Lehrverpflichtung der Direktor-Stellvertreter und der Erziehungsleiter an Höheren Internatsschulen des Bundes vermindert sich um 14 Wochenstunden der Lehrverpflichtungsgruppe III.
 (5) Das Ausmaß der Lehrverpflichtung der Fachvorstände an höheren technischen und gewerblichen Lehranstalten, an gewerblichen, technischen und kunstgewerblichen Fachschulen mit Ausnahme der Fachschulen für Bekleidungsgewerbe sowie an der Höheren technischen Bundeslehranstalt und Bundeshandelsschule Wien V vermindert sich um je eine Wochenstunde der Lehrverpflichtungsgruppe I für jede ihnen unterstehende Klasse, höchstens jedoch um 14 Wochenstunden der Lehrverpflichtungsgruppe I.
 (6) Das Ausmaß der Lehrverpflichtung der Fachvorstände, die nicht unter Abs. 5 fallen, vermindert sich um zwei Wochenstunden der Lehrverpflichtungsgruppe V und zusätzlich um je eine Wochenstunde der Lehrverpflichtungsgruppe V für jede ihnen unterstehende Klasse, höchstens jedoch um 18 Wochenstunden der Lehrverpflichtungsgruppe V.
 (7) Abteilungsvorstände von Pädagogischen Akademien eingegliederten Übungsschulen sind von der Unterrichtserteilung befreit. Sie sind jedoch verpflichtet,
@@ -161,8 +161,13 @@ Einrechnung von Nebenleistungen
 (4) Für Lehrer der Verwendungsgruppe L PA finden die Abs. 1 bis 3 keine Anwendung.
 (5) Auf Klassenlehrer an allgemeinbildenden Übungsschulen findet Abs. 1 keine Anwendung.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR12103803","since":"1988-09-01","amended_by":"BGBl. Nr. 287/1988"} -->
+
+§ 9a. Die von einem Unterrichtspraktikanten in einem Unterrichtsgegenstand zu haltenden Unterrichtsstunden sind in die Lehrverpflichtung des Lehrers einzurechnen, der mit der Betreuung des Unterrichtspraktikanten im betreffenden Unterrichtsgegenstand betraut ist.
+
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12095179","since":"1983-01-01","amended_by":"BGBl. Nr. 350/1982"} -->
+<!-- {"label":"§ 10","id":"NOR12103804","since":"1988-09-01","amended_by":"BGBl. Nr. 287/1988"} -->
 
 Einrechnung von Erziehertätigkeiten und Aufsichtsführung
 in die Lehrverpflichtung
@@ -174,7 +179,7 @@ in die Lehrverpflichtung
 - 2. an einem Werktag beginnen und an einem Sonn- oder Feiertag enden, mit 3 Werteinheiten,
 - 3. zur Gänze auf Sonn- beziehungsweise Feiertage fallen, mit 3,375 Werteinheiten
 auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten.
-(5) Für Erzieher am Bundes-Blindeninstitut, am Bundesinstitut für Gehörlosenbildung und an der Höheren Technischen Bundeslehranstalt und Bundes-Handelsschule Wien V sind die Nachtdienste mit 150 vH jener Zahl von Werteinheiten auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten, die im Abs. 3 oder 4 für die betreffende Art des Nachtdienstes vorgesehen sind.
+(5) Für Erzieher am Bundes-Blindenerziehungsinstitut, am Bundesinstitut für Gehörlosenbildung und an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III sind die Nachtdienste mit 150 vH jener Zahl von Werteinheiten auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten, die im Abs. 3 oder 4 für die betreffende Art des Nachtdienstes vorgesehen sind.
 (6) Wird ein Erzieher während der Unterrichtszeit der Zöglinge zur Dienstleistung, während der er nicht von vornherein mit der Betreuung und Beaufsichtigung von Zöglingen beauftragt ist, eingeteilt, so ist diese Zeit je Stunde in der Woche mit 0,25 Werteinheiten auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten.
 (7) Für Lehrer ist nach Möglichkeit neben ihrer Erziehertätigkeit eine unterrichtliche Verwendung vorzusehen, wenn sie hiefür die entsprechenden Ernennungserfordernisse erfüllen.
 (8) § 2 Abs. 8 ist mit der Maßgabe anzuwenden, daß für die Berechnung des vollen Ausmaßes der Lehrverpflichtung neben der Unterrichtserteilung auch jene Erziehertätigkeit heranzuziehen ist, die nicht durch die Erzieherzulage nach § 60a des Gehaltsgesetzes 1956 abgegolten wird.
@@ -193,10 +198,10 @@ auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten.
 § 12. Soweit durch die Bestimmungen dieses Bundesgesetzes für Lehrer, die sich am 31. August 1964 im Dienststande befanden, eine Erhöhung des Ausmaßes der Lehrverpflichtung in einzelnen Unterrichtsgegenständen eintritt, gilt für sie das am 31. August 1964 geltende Ausmaß der Lehrverpflichtung für diese Unterrichtsgegenstände weiter.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12095182","since":"1964-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR12103805","since":"1988-09-01","amended_by":"BGBl. Nr. 287/1988"} -->
 
-§ 13. (1) Dieses Bundesgesetz tritt, soweit im Abs. 2 nichts anderes bestimmt ist, mit 1. September 1964 in Kraft.
-(2) (Anm.: Gegenstandslos.)
+§ 13. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
+(2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die im § 11 Abs. 1 enthaltene Zitierung.
 (3) Mit dem Inkrafttreten dieses Bundesgesetzes treten die bisher geltenden Bestimmungen über die Lehrverpflichtung der unter dieses Bundesgesetz fallenden Lehrer außer Kraft.
 (4) Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können mit Wirksamkeit vom Tage des Inkrafttretens dieses Bundesgesetzes erlassen werden.
 
