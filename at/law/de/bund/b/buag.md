@@ -195,7 +195,7 @@ Urlaubsentgelt
 § 13. Die dem Arbeitnehmer durch dieses Bundesgesetz zustehenden Ansprüche können durch Arbeitsvertrag, Arbeits(Dienst)ordnung, Betriebsvereinbarung und - soweit dieses Bundesgesetz nichts anderes bestimmt - durch Kollektivvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40040269","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 13a","id":"NOR40052749","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
 
 ABSCHNITT III
 ABFERTIGUNGSBESTIMMUNGEN
@@ -212,11 +212,11 @@ ABFERTIGUNGSBESTIMMUNGEN
 (1a) Dem Arbeitnehmer gebührt bei Erfüllung der Voraussetzungen gemäß §§ 13b und 13c eine Abfertigung auch dann, wenn das Arbeitsverhältnis unter Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortgesetzt wird. In diesem Fall entsteht der Anspruch auf Abfertigung mit dem Zeitpunkt der Herabsetzung der Arbeitszeit.
 (2) Arbeitnehmerinnen haben bei Erfüllung der Voraussetzungen gemäß § 13b und Vorliegen von mindestens 260 Beschäftigungswochen Anspruch auf die Hälfte der zustehenden Abfertigung (§§ 13b Abs. 7, 13d), höchstens jedoch auf drei Monatsentgelte, wenn sie
 - 1. nach der Geburt eines lebenden Kindes innerhalb der Schutzfrist (§ 5 Abs. 1 des Mutterschutzgesetzes 1979 - MSchG, BGBl. Nr. 221, in der jeweils geltenden Fassung) oder
-- 2. nach der Annahme eines Kindes, welches das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt (§ 15 Abs. 6 Z 1 MSchG) oder nach Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG) innerhalb von acht Wochen
-ihren vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Bei Inanspruchnahme eines Karenzurlaubes nach dem MSchG ist der Austritt spätestens drei Monate vor Ende des Karenzurlaubes zu erklären.
-(3) Abs. 2 gilt auch für männliche Arbeitnehmer, sofern sie einen Karenzurlaub nach dem Eltern-Karenzurlaubsgesetz (EKUG), BGBl. Nr. 651/1989, in der jeweils geltenden Fassung oder gleichartigen österreichischen Rechtsvorschriften in Anspruch nehmen und ihren vorzeitigen Austritt aus dem Arbeitsverhältnis spätestens drei Monate vor Ende des Karenzurlaubes erklären.
+- 2. nach der Annahme eines Kindes, welches das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt (§ 15c Abs. 1 Z 1 MSchG) oder nach Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2 MSchG) innerhalb von acht Wochen
+ihren vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Bei Inanspruchnahme einer Karenz nach dem MSchG ist der Austritt spätestens drei Monate vor Ende der Karenz zu erklären.
+(3) Abs. 2 gilt auch für männliche Arbeitnehmer, sofern sie eine Karenz nach dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, in der jeweils geltenden Fassung oder gleichartigen österreichischen Rechtsvorschriften in Anspruch nehmen und ihren vorzeitigen Austritt aus dem Arbeitsverhältnis spätestens drei Monate vor Ende der Karenz erklären.
 (4) Ein Abfertigungsanspruch gebührt nicht, wenn der männliche Arbeitnehmer seinen Austritt im Sinne des Abs. 3 erklärt, nachdem der gemeinsame Haushalt mit dem Kind aufgehoben oder die überwiegende Betreuung des Kindes beendet wurde.
-(4a) Ein Abfertigungsanspruch gemäß Abs. 2 oder 3 gebührt auch, wenn das Arbeitsverhältnis während einer Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG durch Kündigung seitens des Arbeitnehmers beendet wird.
+(4a) Ein Abfertigungsanspruch gemäß Abs. 2 oder 3 gebührt auch, wenn das Arbeitsverhältnis während einer Teilzeitbeschäftigung gemäß MSchG oder VKG durch Kündigung seitens des Arbeitnehmers beendet wird.
 (5) Bei Auflösung des Arbeitsverhältnisses durch den Tod des Arbeitnehmers und Vorliegen der Voraussetzungen gemäß §§ 13b und 13c gebührt den gesetzlichen Erben, zu deren Erhaltung der Arbeitnehmer gesetzlich verpflichtet war, die Hälfte der zustehenden Abfertigung (§§ 13b Abs. 7, 13d).
 
 ## § 13b
