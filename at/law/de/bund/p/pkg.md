@@ -860,7 +860,7 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 - 5. Durch die Überleitung werden die bisherigen Arbeitgeberbeiträge in Arbeitnehmerbeiträge (§ 25 Abs. 1 Z 2 lit. a EStG 1988) umgewandelt. Übergeleitete Arbeitgeberbeiträge unterliegen einer pauschalen Einkommensteuer von 25 vH. Die Pensionskasse hat die Steuer im Zuge der Überleitung einzubehalten und spätestens am 15. Tag nach Ablauf des Kalendermonats, in dem die Überleitung durchgeführt wurde, an das Finanzamt der Betriebsstätte abzuführen. Diese Umwandlung von Arbeitgeberbeiträgen in Arbeitnehmerbeiträge gilt als Zufluss eines Ruhe- und Versorgungsbezuges.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40021009","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 49","id":"NOR40050309","since":"2004-01-01","amended_by":"BGBl. I Nr. 13/2004"} -->
 
 **Übergangsbestimmungen**
 § 49. Nach Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
@@ -878,7 +878,7 @@ Veranlagungen in nationale Währungseinheiten jener Mitgliedstaaten, die an der 
 - 10. Die Wirksamkeit der vom Bundesminister für Finanzen bis 31. März 2002 in Vollziehung des § 33 erlassenen Bescheide wird durch den mit BGBl. I Nr. 97/2001 bewirkten Übergang der Zuständigkeit zur Ausübung der Pensionskassenaufsicht auf die FMA nicht berührt.
 - 11. Die bis zum 31. März 2002 entstandenen und bis zu diesem Zeitpunkt noch nicht eingehobenen Kosten für die im § 33 Abs. 8 in der Fassung BGBl. I Nr. 142/2000 genannten Maßnahmen sind von der FMA den betroffenen Rechtsträgern zum Kostenersatz vorzuschreiben und an den Bund abzuführen.
 - 12. Soweit in den in § 51 Abs. 1k genannten Bestimmungen auf die FMA Bezug genommen wird, tritt bis zum 31. März 2002 an die Stelle der FMA der Bundesminister für Finanzen.
-- 13. Der Ausschließungsgrund gemäß § 31 Abs. 1 ist auf jene Abschlussprüfer, Prüfungsleiter und Personen, die den Bestätigungsvermerk unterfertigt haben, erstmals in jenem Geschäftsjahr anzuwenden, das nach dem 31. Dezember 2003 beginnt.
+- 13. Der Ausschließungsgrund gemäß § 31 Abs. 1 ist auf jene Abschlussprüfer, Prüfungsleiter und Personen, die den Bestätigungsvermerk unterfertigt haben, erstmals in jenem Geschäftsjahr anzuwenden, das nach dem 31. Dezember 2005 beginnt.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12088364","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
