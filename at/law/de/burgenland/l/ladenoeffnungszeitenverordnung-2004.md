@@ -48,8 +48,7 @@ Abweichend von den Bestimmungen des § 1 dürfen darüber hinaus offen gehalten 
 (2) Familienbetriebe im Sinne des ersten Absatzes sind Verkaufsstellen, in denen lediglich die Gewerbetreibende oder der Gewerbetreibende selbst und höchstens zwei weitere Familienangehörige tätig sind. Zu den Familienangehörigen gehören die Ehegattin des Gewerbetreibenden oder der Ehegatte der Gewerbetreibenden, die Wahl- und Pflegeeltern der Gewerbetreibenden oder des Gewerbetreibenden, die Wahl- und Pflegekinder der Gewerbetreibenden oder des Gewerbetreibenden sowie jene Personen, die mit der oder dem Gewerbetreibenden in gerader Linie verwandt oder verschwägert oder mit ihr oder ihm in der Seitenlinie bis zum dritten Grad verwandt oder bis zum zweiten Grad verschwägert sind. Dies gilt sinngemäß für die für die Gewerbetreibende oder den Gewerbetreibenden durchzuführenden Tätigkeiten von höchstens einer geschäftsführenden Gesellschafterin oder einem geschäftsführenden Gesellschafter einer Personengesellschaft des Handelsrechtes oder einer eingetragenen Erwerbsgesellschaft sowie von höchstens einer Person, die dem Vertretungsorgan einer juristischen Person angehört, wenn diese Person nicht den arbeitsrechtlichen Vorschriften unterliegt und die Mehrheit der Gesellschaftsanteile hält, und von deren Familienangehörigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40003853","since":"2004-01-29"} -->
+<!-- {"label":"§ 5","id":"LBG40004048","since":"2004-06-29","amended_by":"LGBl. Nr. 43/2004"} -->
 
-§ 5
-Außerkrafttreten
-Diese Verordnung tritt mit Ablauf des 30. Juni 2004 außer Kraft.
+**§ 5**
+(Anm.: entfallen mit LGBl. Nr. 43/2004)
