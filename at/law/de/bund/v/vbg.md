@@ -32,6 +32,11 @@ Versetzung
 Nebenbeschäftigung
 § 8. Der Vertragsbedienstete hat jede erwerbsmäßige Nebenbeschäftigung, die voraussichtlich die Dauer von vier Wochen überschreitet, seiner vorgesetzten Dienststelle zu melden.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12094482","since":"1956-01-03","amended_by":"BGBl. Nr. 174/1959"} -->
+
+§ 12. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 174/1959)
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12092802","since":"1948-07-01"} -->
 
