@@ -78,6 +78,17 @@ Anfall und Einstellung des Entgeltes
 (4) Gebührt das Monatsentgelt nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe des Monatsentgeltes, so entfällt auf jeden Kalendertag ein Dreißigstel des entsprechenden Monatsentgeltes.
 (5) Die Bestimmungen der Abs. 1 bis 4 sind auf die Haushaltszulage sinngemäß anzuwenden.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR12096242","since":"1969-03-01","amended_by":"BGBl. Nr. 281/1971"} -->
+
+**Vorrückung in höhere Entlohnungsstufen**
+§ 19. (1) Der Vertragsbedienstete rückt nach jeweils zwei Jahren in die nächsthöhere für ihn vorgesehene Entlohnungsstufe vor. Für die Vorrückung ist, soweit im folgenden nichts anderes bestimmt ist, der Vorrückungsstichtag maßgebend.
+(2) Bei der Berechnung des zweijährigen Zeitraumes sind die in Teilbeschäftigung verbrachten Dienstzeiten bei einer Dienstleistung von mindestens der Hälfte der Dienstleistung eines entsprechenden vollbeschäftigten Vertragsbediensteten voll, sonst zur Hälfte in Anschlag zu bringen.
+(3) Steht der Vertragsbedienstete gleichzeitig in einem anderen Dienstverhältnis zu einer inländischen Gebietskörperschaft oder im Lehrberuf an einer inländischen öffentlichen Schule oder an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule, so ist bei der Anwendung des Abs. 2 vom Gesamtausmaß dieser Beschäftigungen auszugehen.
+(4) Wird ein vorher teilbeschäftigter Vertragsbediensteter voll beschäftigt, so sind alle dem Zeitpunkt des Beginnes der Vollbeschäftigung vorangegangenen Zeiten gemäß § 26 für die Bestimmung eines Vorrückungsstichtages heranzuziehen. Ist der auf diese Weise ermittelte Vorrückungsstichtag ungünstiger als der bisherige Vorrückungsstichtag, so bleibt für den Vertragsbediensteten der bisherige Vorrückungsstichtag gültig.
+(5) Wird ein vorher vollbeschäftigter Vertragsbediensteter teilbeschäftigt, so bleibt er in der erreichten Entlohnungsstufe. Der nächste Vorrückungstermin richtet sich nach den Abs. 1 bis 3 und 6.
+(6) Die Vorrückung findet an dem auf die Vollendung des zweijährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin). Die zweijährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März bzw. 30. September endet.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12095093","since":"1965-06-01","amended_by":"BGBl. Nr. 126/1965"} -->
 
@@ -216,6 +227,50 @@ ABSCHNITT III
 <!-- {"label":"§ 57","id":"NOR12092808","since":"1948-07-01"} -->
 
 § 57. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur ein Bundesministerium betreffen, dieses Bundesministerium betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161229","since":"1969-03-01"} -->
+
+Artikel II
+(Anm.: Zu § 26 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86)
+(1) Für Vertragsbedienstete in einem aufrechten Dienstverhältnis, die vor dem 1. März 1969 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen wurden, sind bei Anwendung der Bestimmungen des § 26 des Vertragsbedienstetengesetzes 1948 zusätzlich zu den im § 26 Abs. 2 des Vertragsbedienstetengesetzes 1948 angeführten Zeiten folgende, nach der Vollendung des 18. Lebensjahres liegende Zeiten gemäß § 26 Abs. 1 des Vertragsbedienstetengesetzes 1948 zur Gänze für die Stichtagsfestsetzung zu berücksichtigen:
+- 1. die in einem durch Dienstordnung geregelten Dienstverhältnis zu den Österreichischen Bundes(Staats)bahnen in einer Beschäftigung mit mehr als der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes zurückgelegte Zeit, soweit sich nicht bei Anwendung des § 26 Abs. 6 des Vertragsbedienstetengesetzes 1948 in der Fassung des Art. I eine Kürzung ergibt. Das gleiche gilt für die bei einer Landes- oder Privatbahn in einem durch eine gleichartige Dienstordnung geregelten Dienstverhältnis zurückgelegte Zeit, die aus Anlaß der Übernahme in ein durch Dienstordnung geregeltes Dienstverhältnis zu den Österreichischen Bundes(Staats)bahnen für die Vorrückung angerechnet oder berücksichtigt worden ist;
+- 2. die Zeit, in der der Vertragsbedienstete auf Grund des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, oder des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, Anspruch auf eine Beschädigtenrente oder Opferrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH oder auf Grund des Wehrmachtsfürsorge- und -versorgungsgesetzes vom 26. August 1938, deutsches RGBl. I S 1077, Anspruch auf Rente für Arbeitsverwendungsunfähige gehabt hat;
+- 3. die Zeit, die dem Vertragsbediensteten nach den Bestimmungen des Beamten-Überleitungsgesetzes, StGBl. Nr. 134/1945, für die Vorrückung angerechnet worden ist;
+- 4. die Zeit, während der der Vertragsbedienstete zur Erfüllung der allgemeinen Bundesdienstpflicht auf Grund des Bundesdienstpflichtgesetzes, BGBl. Nr. 102/1936, herangezogen war;
+- 5. die Zeit, während der der Vertragsbedienstete
+  - a) nach dem 13. März 1938 durch militärische Dienstleistung, durch Kriegsgefangenschaft oder einen anderen durch den Krieg gegebenen Grund oder
+  - b) vom 4. März 1933 bis 27. April 1945 aus den im § 4 Abs. 1 erster Satz des Beamten-Überleitungsgesetzes angeführten Gründen
+am Eintritt in den öffentlichen Dienst behindert war, sofern nicht die Voraussetzungen der Z 6 zutreffen; als Behinderung nach lit. a gilt jedenfalls eine militärische Dienstleistung ab 1. September 1939;
+- 6. die Zeit, um die der Vertragsbedienstete das für die Aufnahme auf einen seinem Dienstposten entsprechenden Dienstposten eines Beamten vorgeschriebene Studium nur aus den in Z 5 lit. a und b genannten Gründen später vollendet hat, als es nach den österreichischen Studienvorschriften frühestens möglich gewesen wäre;
+- 7. die Zeit des erfolgreichen Besuches eines Abiturientenlehrganges an einer Lehrerbildungsanstalt, wenn für den Vertragsbediensteten die Reifeprüfung für Volksschulen als Anstellungserfordernis vorgeschrieben war; die Bestimmungen des § 26 Abs. 2 Z 6 des Vertragsbedienstetengesetzes 1948 in der Fassung des Art. I der 17. Vertragsbedienstetengesetz-Novelle sind bei Berücksichtigung dieser Zeiten sinngemäß anzuwenden.
+(2) Bei Anwendung des Abs. 1 Z 5 und 6 ist für Vertragsbedienstete, denen Behinderungszeiten gemäß § 2 Abs. 4 und 5 der Vertragsbediensteten-Vordienstzeitenverordnung 1959, BGBl. Nr. 188, oder gemäß § 2 Abs. 4 der Vertragsbediensteten-Vordienstzeitenverordnung, BGBl. Nr. 113/1948, zur Gänze angerechnet wurden, der angerechnete Zeitraum als gemäß Abs. 1 Z 5 und 6 vorangesetzt anzusehen.
+(3) Auf Südtiroler und Kanaltaler im Sinne des § 1 des Bundesgesetzes BGBl. Nr. 97/1955 und auf Heimatvertriebene sind § 26 Abs. 2 Z 1 des Vertragsbedienstetengesetzes 1948 in der Fassung des Art. I und Abs. 1 Z 1 und 4 dieses Artikels auch dann anzuwenden, wenn die betreffenden Dienstzeiten oder Wehrdienstzeiten im Dienste des früheren Heimatstaates zurückgelegt wurden.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12161230","since":"1969-03-01"} -->
+
+Artikel III
+(Anm.: Zu § 26 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86)
+(1) (Anm.: Gegenstandslos)
+(2) Für die am 1. März 1969 in einem Bundesdienstverhältnis befindlichen Vertragsbediensteten gilt der Tag, der sich aus ihrer tatsächlichen Dienstzeit und den ihnen für die Vorrückung angerechneten Vordienstzeiten ergibt (fiktiver Dienstantrittstag), ab 1. März 1969 als Vorrückungsstichtag im Sinne des § 19 Abs. 1 des Vertragsbedienstetengesetzes 1948. Der fiktive Dienstantrittstag ist bei Vertragsbediensteten, die vor dem 1. Jänner 1961 in einer der Entlohnungsgruppen d oder c aufgenommen wurden und denen nach diesem Zeitpunkt keine Vordienstzeiten oder Vordienstzeiten im Gesamtausmaß von weniger als zwei Jahren angerechnet wurden, in der Weise zu ermitteln, daß die Zeit dem 1. Jänner 1961 vorangesetzt wird, die für das Erreichen der bezugsrechtlichen Stellung notwendig ist, die sie gemäß Art. II Abs. 1 der 2. Vertragsbedienstetengesetz-Novelle, BGBl. Nr. 282/1960, erhalten haben.
+(3) Vertragsbedienstete, die sich am 1. März 1969 in einem Bundesdienstverhältnis befinden und mit denen kein Sondervertrag gemäß § 36 des Vertragsbedienstetengesetzes 1948 abgeschlossen wurde, können beantragen, daß ihr gemäß Abs. 2 geltender Vorrückungsstichtag neu festgesetzt wird.
+(4) Für Vertragsbedienstete, die einen Antrag gemäß Abs. 3 stellen, ist der Vorrückungsstichtag nach den Bestimmungen des § 26 des Vertragsbedienstetengesetzes 1948 in der Fassung des Art. I und nach Art. II neu festzusetzen, wenn dieser Vorrückungsstichtag günstiger ist als der nach Abs. 2. In den Fällen des Abs. 2 zweiter Satz sind hiebei alle vor dem 1. Feber 1956 liegenden Zeiten nach § 26 des Vertragsbedienstetengesetzes 1948 in der Fassung des Art. I und des Art. I der 17. Vertragsbedienstetengesetz-Novelle und nach Art. II zu behandeln.
+(5) Bei der Ermittlung des Vorrückungsstichtages gemäß Abs. 4 ist eine gemäß § 2 Abs. 6 der Vertragsbediensteten-Vordienstzeitenverordnung 1959 in der Fassung der Verordnung BGBl. Nr. 276/1967 angerechnete Behinderungszeit sowie eine gemäß § 2 Abs. 2 im Zusammenhang mit § 4 Abs. 2 zweiter Satz der Vertragsbediensteten-Vordienstzeitenverordnung 1959 oder gemäß § 2 Abs. 2 im Zusammenhang mit § 4 Abs. 2 zweiter Satz der Vertragsbediensteten-Vordienstzeitenverordnung, BGBl. Nr. 113/1948, zur Gänze angerechnete Zeit zur Gänze zu berücksichtigen.
+(6) Die bezugsrechtliche Stellung der Vertragsbediensteten, deren Vorrückungsstichtag nach Abs. 4 festgesetzt wird, ist um den Zeitraum zu verbessern, um den der gemäß § 19 Abs. 6 des Vertragsbedienstetengesetzes 1948 auf den nächstliegenden Vorrückungstermin gerundete verbesserte Vorrückungsstichtag vor dem gemäß § 19 Abs. 6 des Vertragsbedienstetengesetzes 1948 auf den nächstliegenden Vorrückungstermin gerundeten bisherigen Vorrückungsstichtag liegt.
+(7) Die Verbesserung des Vorrückungsstichtages gemäß Abs. 4 und die Verbesserung der bezugsrechtlichen Stellung gemäß Abs. 6 sind,
+- 1. (Anm.: Gegenstandslos)
+- 2. wenn der Antrag gemäß Abs. 3 nach dem 31. Dezember 1971 gestellt wurde, mit Wirksamkeit von dem auf den Tag der Antragstellung nächstfolgenden Monatsersten
+durchzuführen.
+(8) (Anm.: Gegenstandslos)
+(9) Eine Anrechnung gemäß § 6 Z 6 des Opferfürsorgegesetzes wird durch Maßnahmen nach Abs. 6 bis 8 nicht berührt.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161202","since":"1969-03-01"} -->
+
+Artikel IV
+(Anm.: Zu § 26 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86)
+Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161132","since":"1961-07-01"} -->
