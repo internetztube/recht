@@ -39,7 +39,7 @@ zuerkannt werden.
 - 2. gleichgestellte Ausländer und Staatenlose (§ 4).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12126640","since":"1997-08-01","amended_by":"BGBl. I Nr. 98/1997"} -->
+<!-- {"label":"§ 3","id":"NOR12127649","since":"1998-03-01","amended_by":"BGBl. I Nr. 39/1998"} -->
 
 **Österreichische Staatsbürger**
 § 3. (1) Folgende österreichische Staatsbürger können Förderungen erhalten:
@@ -57,7 +57,7 @@ zuerkannt werden.
 - 2. denen im vorangegangenen Schuljahr das Öffentlichkeitsrecht verliehen (und nicht entzogen) worden ist, wenn sie für das laufende Schuljahr um die neuerliche Verleihung angesucht haben.
 (3) Unter Kunsthochschulen im Sinne dieses Bundesgesetzes ist auch die Akademie der bildenden Künste in Wien zu verstehen.
 (4) Unter Akademien werden im folgenden die im Abs. 1 Z 4, 5 und 6 genannten Einrichtungen verstanden.
-(5) Voraussetzung für den Anspruch auf Studienbeihilfe für die in Abs. 1 genannten Studierenden ist die Inskription, soweit eine solche in den Studien- und Ausbildungsvorschriften vorgesehen ist. Für Studien, die nach dem Universitäts-Studiengesetz – UniStG, BGBl. I Nr. 48/1997, eingerichtet sind, tritt an die Stelle der Inskription die Zulassung. Semester, für die eine Inskription oder Zulassung besteht, sind für die Anspruchsdauer (§ 18) des Studiums jedenfalls zu berücksichtigen.
+(5) Voraussetzung für den Anspruch auf Studienbeihilfe für die in Abs. 1 genannten Studierenden ist die Inskription, soweit eine solche in den Studien- und Ausbildungsvorschriften vorgesehen ist. Semester, für die eine Inskription oder grundsätzlich im vollen Umfang die Zulassung zum Studien- und Prüfungsbetrieb besteht, sind für die Anspruchsdauer (§ 18) des Studiums zu berücksichtigen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12123965","since":"1992-09-01"} -->
@@ -251,12 +251,12 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 (10) Gegen Bescheide des Leiters der Studienbeihilfenbehörde ist eine Berufung unter Anwendung des § 46 zulässig. Die §§ 42 bis 45 sind nicht anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12126648","since":"1997-08-01","amended_by":"BGBl. I Nr. 98/1997"} -->
+<!-- {"label":"§ 20","id":"NOR12127650","since":"1998-03-01","amended_by":"BGBl. I Nr. 39/1998"} -->
 
 Studienerfolg an Universitäten
-§ 20. (1) An Universitäten ist der Nachweis eines günstigen Studienerfolgs zu erbringen:
-- 1. in den ersten beiden Semestern, für die eine Zulassung besteht, durch die Zulassung als ordentlicher Hörer;
-- 2. nach den ersten beiden Semestern, für die eine Zulassung bestand, und nach den ersten beiden Semestern jeder Studienrichtung durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern in einem der Studienzeit entsprechenden Ausmaß; der Nachweis des günstigen Studienerfolges ist auch schon nach Abschluß des ersten Semesters einer Studienrichtung möglich;
+§ 20. (1) An Universitäten ist der Nachweis eines günstigen Studienerfolges zu erbringen
+- 1. in den ersten beiden Semestern durch die Zulassung als ordentlicher Studierender;
+- 2. nach den ersten beiden Semestern insgesamt und nach den ersten beiden Semestern jeder Studienrichtung durch Zeugnisse über erfolgreich absolvierte Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern in einem der Studienzeit entsprechenden Ausmaß; der Nachweis des günstigen Studienerfolges ist auch schon nach Abschluß des ersten Semesters einer Studienrichtung möglich;
 - 3. nach jedem Studienabschnitt durch die Ablegung der Diplomprüfung oder des Rigorosums;
 - 4. bei einem Studienwechsel nach dem ersten Semester einer Studienrichtung ist der günstige Studienerfolg im halben gemäß Z 2 erforderlichen Ausmaß nachzuweisen. Nach dem ersten Semester der neuen Studienrichtung kann der gemäß Z 2 erforderliche Studienerfolg auch je zur Hälfte aus den beiden Studienrichtungen nachgewiesen werden.
 (2) Ein günstiger Studienerfolg liegt nicht vor, wenn ein Studierender die erste Diplomprüfung (das erste Rigorosum) des Studiums, für das Studienbeihilfe beantragt wird, oder eines Vorstudiums nicht innerhalb der zweifachen vorgesehenen Studienzeit zuzüglich eines weiteren Semesters absolviert hat.
@@ -622,10 +622,10 @@ Nachweise
 (4) Bezieher von Studienbeihilfe haben der Studienbeihilfenbehörde binnen zwei Wochen nach Kenntnis jeden Sachverhalt zu melden, der ein Ruhen, eine Verminderung oder ein Erlöschen ihres Anspruches auf Studienbeihilfe zur Folge hat.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12127823","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 49","id":"NOR12127651","since":"1998-03-01","amended_by":"BGBl. I Nr. 39/1998"} -->
 
 Ruhen des Anspruches
-§ 49. (1) Der Anspruch auf Studienbeihilfe ruht während der Semester, in denen Studierende beurlaubt oder nicht zum geförderten Studium zugelassen sind, und während der vollen Monate, in denen sie am Studium überwiegend behindert sind oder den Präsenz- oder Ausbildungs- oder Zivildienstes leisten. Sofern die Studien- und Ausbildungsvorschriften eine Inskription vorsehen, ruht der Anspruch auch während der Semester, in denen Studierende nicht inskribiert sind.
+§ 49. (1) Der Anspruch auf Studienbeihilfe ruht während der Semester, in denen Studierende nicht grundsätzlich im vollen Umfang zum Studien- und Prüfungsbetrieb zugelassen sind (§ 3 Abs. 5), und während der vollen Monate, in denen sie am Studium überwiegend behindert sind oder den Präsenz- oder Zivildienst leisten.
 (2) Der Anspruch ruht nicht während eines Studiums an einer Universität oder Hochschule künstlerischer Richtung im Ausland in der Dauer von höchstens vier Semestern sowie während eines Studiums an einer Fachhochschule oder an einer der Akademie gleichwertigen Einrichtung im Ausland in der Dauer von höchstens zwei Semestern.
 (3) Der Anspruch ruht während der Monate, in denen Studierende einer Berufstätigkeit von mehr als zwei Wochen nachgehen, wenn diese mehr als eine Halbbeschäftigung darstellt. Ausgenommen hievon sind die in § 8 Abs. 4 genannten Tätigkeiten. Weiters ruht der Anspruch während der Monate, in denen Studierende durch mehr als zwei Wochen Leistungen nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, oder nach dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, beziehen.
 (4) Der Anspruch ruht während der Monate, in denen Studierende Einkünfte aus Berufstätigkeit beziehen, die den Betrag gemäß § 5 Abs. 2 lit. c ASVG übersteigen. Ausgenommen hievon sind Einkünfte aus den im § 8 Abs. 4 genannten Tätigkeiten.
@@ -939,7 +939,7 @@ Vollziehung
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12127824","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 78","id":"NOR12127652","since":"1998-03-01","amended_by":"BGBl. I Nr. 39/1998"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -952,3 +952,4 @@ Vollziehung
 (8) Der § 22a, der § 50 Abs. 5, der § 75 Abs. 8 und 11 und der § 78 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 377/1996 treten mit 1. September 1996 in Kraft.
 (9) Der § 3 Abs. 5, der § 8 Abs. 4, der § 12 Abs. 3, der § 13 Abs. 1, der § 15, der § 17 Abs. 2, der § 18 Abs. 3, der § 19 Abs. 6, der § 19 Abs. 10, der § 20 Abs. 1 und 3 bis 6, der § 21 Abs. 7, der § 31 Abs. 2, der § 38 Abs. 4, der § 39, der § 41 Abs. 5, der § 49, der § 50 Abs. 2, 4, 5 und 6, der § 51 Abs. 2, der § 54 Abs. 1, der § 55 Z 3, der § 56 Abs. 3, der § 61 Abs. 3, der § 67 Abs. 2, der § 70, der § 75 Abs. 12 und 13 und der § 78 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/1997 treten mit 1. August 1997 in Kraft.
 (9) Die §§ 27 Abs. 3 und 49 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
+(10) Der § 3 Abs. 5, der § 20 Abs. 1, der § 49 Abs. 1 und der § 78 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/1998 treten mit 1. März 1998 in Kraft.
