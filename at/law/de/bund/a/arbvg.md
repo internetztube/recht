@@ -192,7 +192,7 @@ Kollektivvertragsangehörigkeit
 (Anm.: Abs. 5 aufgehoben durch Art. I Z 6, BGBl. Nr. 563/1986)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12096989","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+<!-- {"label":"§ 21","id":"NOR12109778","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Kundmachung und Veröffentlichung der Satzung
 § 21. (1) Die Erklärung eines Kollektivvertrages zur Satzung ist durch Verlautbarung im „Amtsblatt zur Wiener Zeitung'', der volle Wortlaut der Satzung in den amtlichen Nachrichten des Bundesministeriums für soziale Verwaltung kundzumachen. In der Kundmachung der Satzungserklärung ist auf die Veröffentlichung des Wortlautes der Satzung in den amtlichen Nachrichten des Bundesministeriums für soziale Verwaltung hinzuweisen. Die Kosten der Kundmachung der Erklärung eines Kollektivvertrages zur Satzung und der Veröffentlichung ihres Inhaltes trägt der Bund. Die Satzung ist einem Kataster einzuverleiben.
@@ -580,7 +580,7 @@ Durchführung der Wahl
 § 60. Die Nichtigkeit der Wahl kann bei Vorliegen eines rechtlichen Interesses jederzeit auch durch Klage auf Feststellung beim Gericht geltend gemacht werden. Das Urteil des Gerichtes über die Nichtigkeit der Wahl hat bindende Wirkung.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12097029","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+<!-- {"label":"§ 61","id":"NOR12109779","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Tätigkeitsdauer des Betriebsrates
 § 61. (1) Die Tätigkeitsdauer des Betriebsrates beträgt vier Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Betriebsrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
@@ -962,6 +962,25 @@ Allgemeine Befugnisse
 § 92. (1) Der Betriebsinhaber ist verpflichtet, mit dem Betriebsrat mindestens vierteljährlich und auf Verlangen des Betriebsrates monatlich gemeinsame Beratungen über laufende Angelegenheiten, allgemeine Grundsätze der Betriebsführung in sozialer, personeller, wirtschaftlicher und technischer Hinsicht sowie über die Gestaltung der Arbeitsbeziehungen abzuhalten und ihn dabei über wichtige Angelegenheiten zu informieren. Dem Betriebsrat sind auf Verlangen die zur Beratung erforderlichen Unterlagen auszuhändigen.
 (2) Betriebsrat und Betriebsinhaber sind berechtigt, an ihre zuständigen kollektivvertragsfähigen Körperschaften das Ersuchen zu richten, einen Vertreter zur Teilnahme an diesen Beratungen zu entsenden, sofern über Betriebsänderungen oder ähnlich wichtige Angelegenheiten, die erhebliche Auswirkung auf die Arbeitnehmer des Betriebes haben, beraten werden soll. Betriebsinhaber und Betriebsrat haben einander gegenseitig rechtzeitig Mitteilung zu machen, um dem anderen Teil die Beiziehung seiner Interessenvertretung zu ermöglichen.
 
+## § 92a
+<!-- {"label":"§ 92a","id":"NOR12109774","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+Arbeitsschutz
+§ 92a. (1) Der Betriebsinhaber hat den Betriebsrat in allen Angelegenheiten der Sicherheit und des Gesundheitsschutzes rechtzeitig anzuhören und mit ihm darüber zu beraten. Der Betriebsinhaber ist insbesondere verpflichtet,
+- 1. den Betriebsrat bei der Planung und Einführung neuer Technologien zu den Auswirkungen zu hören, die die Auswahl der Arbeitsmittel oder Arbeitsstoffe, die Gestaltung der Arbeitsbedingungen und die Einwirkung der Umwelt auf den Arbeitsplatz für die Sicherheit und Gesundheit der Arbeitnehmer haben,
+- 2. den Betriebsrat bei der Auswahl der persönlichen Schutzausrüstung zu beteiligen,
+- 3. den Betriebsrat bei der Ermittlung und Beurteilung der Gefahren und der Festlegung der Maßnahmen sowie bei der Planung und Organisation der Unterweisung zu beteiligen.
+(2) Der Betriebsinhaber ist verpflichtet,
+- 1. dem Betriebsrat Zugang zu den Sicherheits- und Gesundheitsschutzdokumenten sowie zu den Aufzeichnungen und Berichten über Arbeitsunfälle zu gewähren,
+- 2. dem Betriebsrat die Unterlagen betreffend die Erkenntnisse auf dem Gebiet der Arbeitsgestaltung zur Verfügung zu stellen,
+- 3. dem Betriebsrat die Ergebnisse von Messungen und Untersuchungen betreffend gefährliche Arbeitsstoffe und Lärm sowie die Ergebnisse sonstiger Messungen und Untersuchungen, die mit dem Arbeitnehmerschutz in Zusammenhang stehen, zur Verfügung zu stellen,
+- 4. dem Betriebsrat die Aufzeichnungen betreffend Arbeitsstoffe und Lärm zur Verfügung zu stellen,
+- 5. den Betriebsrat über Grenzwertüberschreitungen sowie deren Ursachen und über die getroffenen Maßnahmen unverzüglich zu informieren, und
+- 6. den Betriebsrat über Auflagen, Vorschreibungen und Bewilligungen auf dem Gebiet des Arbeitnehmerschutzes zu informieren.
+(3) Der Betriebsinhaber hat mit dem Betriebsrat über die beabsichtigte Bestellung oder Abberufung von Sicherheitsfachkräften, Arbeitsmedizinern sowie von Personen zu beraten, die für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständig sind, außer wenn die beabsichtigte Maßnahme im Arbeitsschutzausschuß behandelt wird. Der Betriebsrat hat das Recht, das Arbeitsinspektorat zu den Beratungen beizuziehen. Eine ohne Beratung mit dem Betriebsrat oder Behandlung im Arbeitsschutzausschuß vorgenommene Bestellung von Sicherheitsfachkräften und Arbeitsmedizinern ist rechtsunwirksam.
+(4) Der Betriebsrat kann seine Befugnisse nach Abs. 1 Z 1 bis 3 an die im Betrieb bestellten Sicherheitsvertrauenspersonen delegieren. Für die Beschlußfassung gilt § 68. Der Beschluß ist den Sicherheitsvertrauenspersonen sowie dem Betriebsinhaber unverzüglich mitzuteilen und wird erst mit deren Verständigung rechtswirksam.
+(5) Für die Beschlußfassung über die Entsendung von Arbeitnehmervertretern in den Arbeitsschutzausschuß und in den zentralen Arbeitsschutzausschuß gilt § 68.
+
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12097065","since":"1974-07-01"} -->
 
@@ -1071,13 +1090,6 @@ Betriebsvereinbarungen
 (4) Jede erfolgte Einstellung eines Arbeitnehmers ist dem Betriebsrat unverzüglich mitzuteilen. Diese Mitteilung hat Angaben über die vorgesehene Verwendung und Einstufung des Arbeitnehmers, den Lohn oder Gehalt sowie eine allfällige vereinbarte Probezeit oder Befristung des Arbeitsverhältnisses zu enthalten.
 (5) Der Betriebsrat ist vor der beabsichtigten Aufnahme der Beschäftigung von überlassenen Arbeitskräften zu informieren; auf Verlangen ist eine Beratung durchzuführen. Von der Aufnahme einer solchen Beschäftigung ist der Betriebsrat unverzüglich in Kenntnis zu setzen. Auf Verlangen ist ihm mitzuteilen, welche Vereinbarungen hinsichtlich des zeitlichen Arbeitseinsatzes der überlassenen Arbeitskräfte und hinsichtlich der Vergütung für die Überlassung mit dem Überlasser getroffen wurden. Die §§ 89 bis 92 sind sinngemäß anzuwenden.
 
-## § 99a
-<!-- {"label":"§ 99a","id":"NOR12097073","since":"1981-07-01"} -->
-
-Mitwirkung an der Bestellung der betriebseigenen betriebsärztlichen
-Betreuung und des Leiters des sicherheitstechnischen Dienstes
-§ 99a. Der Betriebsinhaber hat vor der Bestellung des Leiters eines sicherheitstechnischen Dienstes und des Leiters einer eigenen betriebsärztlichen Betreuung den Betriebsrat schriftlich zu verständigen. Der Betriebsinhaber hat über die in Aussicht genommene Bestellung mit dem Betriebsrat zu beraten. Der Betriebsrat hat das Recht, das Arbeitsinspektorat zu den Beratungen zuzuziehen. Wird eine Einstellung ohne Verständigung oder Beratung mit dem Betriebsrat vorgenommen, so ist diese rechtsunwirksam.
-
 ## § 100
 <!-- {"label":"§ 100","id":"NOR12097074","since":"1974-07-01"} -->
 
@@ -1117,7 +1129,7 @@ Betreuung und des Leiters des sicherheitstechnischen Dienstes
 (2) Die Rechtsunwirksamkeit einer entgegen Abs. 1 getroffenen Vereinbarung ist innerhalb einer Woche nach Ablauf der Frist gemäß Abs. 1 schriftlich geltend zu machen. Eine gerichtliche Geltendmachung hat innerhalb von drei Monaten nach Ablauf der Frist gemäß Abs. 1 zu erfolgen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12097080","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"§ 105","id":"NOR12109775","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 Anfechtung von Kündigungen
 § 105. (1) Der Betriebsinhaber hat vor jeder Kündigung eines Arbeitnehmers den Betriebsrat zu verständigen, der innerhalb von fünf Arbeitstagen hiezu Stellung nehmen kann.
@@ -1130,7 +1142,7 @@ Anfechtung von Kündigungen
   - d) wegen seiner Tätigkeit als Mitglied des Wahlvorstandes, einer Wahlkommission oder als Wahlzeuge;
   - e) wegen seiner Bewerbung um eine Mitgliedschaft zum Betriebsrat oder wegen einer früheren Tätigkeit im Betriebsrat;
   - f) wegen seiner Tätigkeit als Mitglied der Schlichtungsstelle;
-  - g) wegen seiner Tätigkeit als Sicherheitsvertrauensperson (§ 20 Arbeitnehmerschutzgesetz, BGBl. Nr. 234/1972), als Leiter des sicherheitstechnischen Dienstes im Sinne des § 21 ASchG oder als Arzt im betriebseigenen betriebsärztlichen Dienst im Sinne des § 22 ASchG;
+  - g) wegen seiner Tätigkeit als Sicherheitsvertrauensperson, Sicherheitsfachkraft oder Arbeitsmediziner oder als Fach- oder Hilfspersonal von Sicherheitsfachkräften oder Arbeitsmedizinern;
   - h) wegen der bevorstehenden Einberufung des Arbeitnehmers zum Präsenzdienst (§ 11 Arbeitsplatzsicherungsgesetz, BGBl. Nr. 154/1956);
   - i) wegen der offenbar nicht unberechtigten Geltendmachung vom Arbeitgeber in Frage gestellter Ansprüche aus dem Arbeitsverhältnis durch den Arbeitnehmer
 erfolgt ist oder
@@ -1249,7 +1261,7 @@ Staatliche Wirtschaftskommission
 (4) Für die in der Anlage zu § 2 des Bundesministeriengesetzes 1973, BGBl. Nr. 389, Teil 2 A Z 11 genannten Betriebe und Unternehmungen ist beim Bundeskanzleramt unter dem Vorsitz des Bundeskanzlers oder eines von ihm bestellten Vertreters, für die nach der Anlage zu § 2 des Bundesministeriengesetzes 1973, Teil 2 M in die Kompetenz des Bundesministeriums für Verkehr fallenden Betriebe und Unternehmungen ist beim Bundesministerium für Verkehr, für die übrigen Betriebe und Unternehmungen ist beim Bundesministerium für Handel, Gewerbe und Industrie unter dem Vorsitz des zuständigen Bundesministers oder eines von ihm bestellten Vertreters eine Staatliche Wirtschaftskommission zu errichten. Die übrigen Mitglieder der beim Bundeskanzleramt, beim Bundesministerium für Verkehr und Bundesministerium für Handel, Gewerbe und Industrie errichteten Wirtschaftskommission werden in gleicher Anzahl von der Bundeskammer der gewerblichen Wirtschaft und vom Österreichischen Arbeiterkammertag entsendet.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR12097088","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 113","id":"NOR12109776","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 **Abschnitt 5**
 **Organzuständigkeit**
@@ -1264,8 +1276,8 @@ Staatliche Wirtschaftskommission
   - a) Überwachung der Einhaltung der die Arbeitnehmer betreffenden Vorschriften (§ 89);
   - b) Recht auf Intervention (§ 90);
   - c) allgemeines Informationsrecht (§ 91);
-  - d) Mitwirkung an betriebs- und unternehmenseigenen Schulungs-, Bildungs- und Wohlfahrtseinrichtungen (§§ 94 und 95).
-  - e) Mitwirkung an der Bestellung des Leiters eines sicherheitstechnischen Dienstes oder der Einrichtung einer betriebsärztlichen Betreuung (§ 99a).
+  - d) Mitwirkung in Arbeitsschutzangelegenheiten (§ 92a);
+  - e) Mitwirkung an betriebs- und unternehmenseigenen Schulungs-, Bildungs- und Wohlfahrtseinrichtungen (§§ 94 und 95).
 Befugnisse in Angelegenheiten, die ausschließlich die Interessen einer im Betriebsausschuß nicht vertretenen Arbeitnehmergruppe betreffen, können vom Betriebsausschuß nicht ausgeübt werden.
 (3) In Betrieben, in denen ein gemeinsamer Betriebsrat (§ 40 Abs. 3) errichtet ist, werden von diesem sowohl die Befugnisse gemäß Abs. 1 als auch jene gemäß Abs. 2 ausgeübt.
 (4) In Unternehmen, in denen ein Zentralbetriebsrat zu errichten ist, werden folgende Befugnisse von diesem ausgeübt:
@@ -1274,9 +1286,10 @@ Befugnisse in Angelegenheiten, die ausschließlich die Interessen einer im Betri
   - a) Recht auf Intervention (§ 90);
   - b) allgemeines Informationsrecht (§ 91);
   - c) Beratungsrecht (§ 92);
-  - d) Mitwirkung an betriebs- und unternehmenseigenen Schulungs-, Bildungs- und Wohlfahrtseinrichtungen (§§ 94 und 95);
-  - e) wirtschaftliche Informations- und Interventionsrechte (§ 108);
-  - f) Mitwirkung bei Betriebsänderungen gemäß § 109;
+  - d) Mitwirkung in Arbeitsschutzangelegenheiten (§ 92a);
+  - e) Mitwirkung an betriebs- und unternehmenseigenen Schulungs-, Bildungs- und Wohlfahrtseinrichtungen (§§ 94 und 95);
+  - f) wirtschaftliche Informations- und Interventionsrechte (§ 108);
+  - g) Mitwirkung bei Betriebsänderungen gemäß § 109.
 - 3. Wahrnehmung der Rechte gemäß § 89 Z 3 hinsichtlich geplanter und in Bau befindlicher Betriebsstätten des Unternehmens, für die noch kein Betriebsrat zuständig ist.
 (5) In Konzernen, in denen eine Konzernvertretung errichtet ist, werden folgende Befugnisse von dieser ausgeübt:
 - 1. Entsendung von Arbeitnehmervertretern in den Aufsichtsrat gemäß § 110 Abs. 6b;

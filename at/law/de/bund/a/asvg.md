@@ -206,6 +206,16 @@ Ab dem erstmaligen Beginn der Selbstversicherung (Abs. 5) gelten die Voraussetzu
 - b) Einrichtungen zur Feststellung des Gesundheitszustandes
 zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen; Gebietskrankenkassen, die am 30. Juni 1994 eine Krankenanstalt im Sinne des § 2 Abs. 1 Z 1 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, betreiben, sind ab diesem Zeitpunkt zu deren Betrieb verpflichtet. Die Neuerrichtung von Ambulatorien oder deren Erweiterung ist nur zulässig, wenn der Bedarf von der zur Genehmigung berufenen Behörde festgestellt ist.
 
+## § 24
+<!-- {"label":"§ 24","id":"NOR12093464","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**Träger der Unfallversicherung.**
+§ 24. (1) Träger der Unfallversicherung nach diesem Bundesgesetz sind für das ganze Bundesgebiet im Rahmen ihrer im § 28 bezeichneten sachlichen Zuständigkeit:
+- 1. die Allgemeine Unfallversicherungsanstalt mit dem Sitz in Wien;
+- 2. die Sozialversicherungsanstalt der Bauern (§ 13 des Bauern-Sozialversicherungsgesetzes) mit dem Sitz in Wien;
+- 3. die Versicherungsanstalt der österreichischen Eisenbahnen mit dem Sitz in Wien.
+(2) Die Träger der Unfallversicherung im Sinne des Abs. 1 führen die Unfallversicherung nach den Vorschriften dieses Bundesgesetzes durch. Insbesondere obliegt es ihnen, für die Unfallheilbehandlung der Versicherten ausreichend Vorsorge zu treffen. Sie sind nach Maßgabe der jeweils hiefür geltenden Vorschriften berechtigt, Unfallkrankenhäuser, Unfallstationen, Sonderkrankenanstalten zur Untersuchung und Behandlung von Berufskrankheiten, Krankenanstalten, die vorwiegend der Rehabilitation dienen, sowie Einrichtungen für berufliche Rehabilitation zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen. Der zuständige Unfallversicherungsträger ist überdies berechtigt, arbeitsmedizinische Untersuchungs-, Behandlungs- und Forschungsstellen sowie arbeitsmedizinische Zentren im Sinne des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. Nr. 450/1994, zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen bzw. solche Einrichtungen zu fördern.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12093465","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
@@ -1229,6 +1239,17 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 **Wochengeld beim Tod der Wöchnerin**
 § 167. Stirbt eine Wöchnerin bei der Entbindung oder während der Dauer des Bezuges des Wochengeldes, so ist dieses bis zum Ablauf der gesetzlichen Höchstdauer an denjenigen weiterzuzahlen, der für den Unterhalt des Kindes sorgt.
 
+## § 172
+<!-- {"label":"§ 172","id":"NOR12093659","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**DRITTER TEIL.**
+**Unfallversicherung.**
+**ABSCHNITT I.**
+**Gemeinsame Bestimmungen.**
+**Aufgaben**
+§ 172. (1) Die Unfallversicherung trifft Vorsorge für die Verhütung von Arbeitsunfällen und Berufskrankheiten, für die erste Hilfeleistung bei Arbeitsunfällen sowie für die Unfallheilbehandlung, die Rehabilitation von Versehrten und die Entschädigung nach Arbeitsunfällen und Berufskrankheiten. Die Vorsorge umfaßt auch die Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung dieser Aufgaben sowie der sonstigen Aufgaben im Bereich der arbeitsmedizinischen Betreuung der Versicherten, soweit deren Durchführung der Unfallversicherung übertragen ist. Darüber hinaus hat sie nach pflichtgemäßem Ermessen Kosten an der arbeitsmedizinischen Betreuung im Sinne des 7. Abschnittes des ArbeitnehmerInnenschutzgesetzes – ASchG zu übernehmen.
+(2) Die Rehabilitation umfaßt die im Rahmen der Unfallheilbehandlung vorgesehenen medizinischen Maßnahmen, berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, Versehrte bis zu einem solchen Grad ihrer Leistungsfähigkeit wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können.
+
 ## § 173
 <!-- {"label":"§ 173","id":"NOR12093660","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
@@ -1388,6 +1409,19 @@ für 2001: 131 420 S)
 **Unfallverhütung; Vorsorge für eine erste Hilfeleistung.**
 **Verpflichtung zur Unfallverhütung und Vorsorge für eine erste Hilfeleistung.**
 § 185. Die Träger der Unfallversicherung treffen nach Maßgabe der folgenden Bestimmungen Vorsorge für die Verhütung von Arbeitsunfällen und Berufskrankheiten (Unfallverhütung) sowie für eine wirksame erste Hilfe.
+
+## § 186
+<!-- {"label":"§ 186","id":"NOR12093676","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**Mittel der Unfallverhütung und der Vorsorge für eine erste Hilfeleistung**
+§ 186. (1) Mittel der Unfallverhütung und der Vorsorge für eine erste Hilfeleistung sind insbesondere:
+- 1. die Werbung für den Gedanken der Unfallverhütung;
+- 2. die Beratung und Schulung der Dienstgeber und Dienstnehmer sowie sonstiger an der Unfallverhütung interessierter Personen und Einrichtungen;
+- 3. die Zusammenarbeit mit den Betrieben (Anstalten, Einrichtungen, Hochschulen, Schulen und dergleichen) zum Zwecke der Einhaltung der der Unfallverhütung dienenden Vorschriften und Anordnungen;
+- 4. die Forschung über die Ursachen der Arbeitsunfälle und Berufskrankheiten und ihre Auswertung für Zwecke der Verhütung;
+- 5. die vorbeugende Betreuung der von Berufskrankheiten bedrohten Versicherten;
+- 6. die Zusammenarbeit mit Einrichtungen und Organisationen, zu deren Aufgaben der Transport von Verletzten (Erkrankten) gehört.
+(2) Die Verwendung personenbezogener Daten gemäß § 53 Abs. 9 des ArbeitnehmerInnenschutzgesetzes für Zwecke der Forschung und Auswertung nach Abs. 1 Z 4 darf nur mit Zustimmung der betroffenen Arbeitnehmer erfolgen.
 
 ## § 187
 <!-- {"label":"§ 187","id":"NOR12093677","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
@@ -2641,6 +2675,14 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 **Gesamtvertrag für die Durchführung der Untersuchungen nach den §§ 132a und 132b sowie der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit nach § 132c Abs. 1 Z 1**
 § 343a. (1) Zwischen dem Hauptverband und der Österreichischen Ärztekammer ist ein für die Vertragsparteien verbindlicher Gesamtvertrag abzuschließen, der die Durchführung der Untersuchungen nach den §§ 132a und 132b sowie der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit nach § 132c Abs. 1 Z 1 regelt und der die Vergütung der ärztlichen Leistungen vorsieht; dieser Gesamtvertrag bedarf der Zustimmung der beteiligten Träger der Krankenversicherung und der beteiligten Ärztekammern.
 (2) Jeder freiberuflich tätige Arzt hat Anspruch auf Abschluß eines Einzelvertrages im Sinne des Gesamtvertrages nach Abs. 1. Der Krankenversicherungsträger kann nach Maßgabe des § 343 Abs. 1 den Abschluß dieses Einzelvertrages davon abhängig machen, daß der Arzt auch einen Vertrag im Sinne des § 343 abschließt. Lehnt der Arzt einen solchen Vertragsabschluß ab, so erlischt sein Anspruch. Der Anspruch erlischt ferner, wenn der Einzelvertrag oder ein nach § 343 abgeschlossener Einzelvertrag wirksam gekündigt wurde, gemäß § 343 Abs. 2 ohne Kündigung erloschen oder gemäß § 343 Abs. 3 aufgelöst worden ist.
+(3) Im übrigen gelten die Bestimmungen der §§ 338 bis 351 sinngemäß, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist.
+
+## § 343b
+<!-- {"label":"§ 343b","id":"NOR12093883","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**Gesamtvertrag für die Durchführung der arbeitsmedizinischen Betreuung**
+§ 343b. (1) Zwischen dem Hauptverband und der Österreichischen Ärztekammer ist ein für die Vertragsparteien verbindlicher Gesamtvertrag abzuschließen, der für die arbeitsmedizinische Betreuung gemäß § 172 Abs. 1 die Tätigkeiten und die Vergütung der freiberuflich tätigen Ärzte regelt; dieser Gesamtvertrag bedarf der Zustimmung der Allgemeinen Unfallversicherungsanstalt sowie der Versicherungsanstalt der österreichischen Eisenbahnen.
+(2) Für den Abschluß eines Einzelvertrages im Sinne des Geamtvertrages nach Abs. 1 kommen nur Ärzte in Betracht, die die im § 79 Abs. 2 des ArbeitnehmerInnenschutzgesetzes – ASchG genannten Voraussetzungen erfüllen.
 (3) Im übrigen gelten die Bestimmungen der §§ 338 bis 351 sinngemäß, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist.
 
 ## § 344
