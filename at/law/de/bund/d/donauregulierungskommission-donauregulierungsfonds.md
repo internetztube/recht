@@ -82,6 +82,12 @@ X. Auf die Anfechtung des vorliegenden Übereinkommens wegen Verletzung über di
 XI. Dieses Übereinkommen wird unter dem Vorbehalt abgeschlossen, daß es durch ein Bundesgesetz und durch Landesgesetze der Landtage für Niederösterreich und für Wien und durch Beschluß des Gemeinderates der Stadt Wien bis längstens 31. Dezember 1927 genehmigt wird.
 Wien, am 22. November 1927.
 
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12129271","since":"1928-06-07","amended_by":"BGBl. Nr. 157/1928"} -->
+
+**Anlage 2.**
+(Anm.: Anlage nicht darstellbar es wird auf die gedruckte Form des BGBl. verwiesen)
+
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR12129273","since":"1927-12-31"} -->
 
