@@ -2533,6 +2533,7 @@ Falsche Beweisaussage vor einer Verwaltungsbehörde
 - 1. nicht wußte, daß dies der Fall war,
 - 2. den Befreiungsgrund nicht geoffenbart hat, um die schon aus der Offenbarung drohenden Folgen der bezeichneten Art abzuwenden, oder
 - 3. zur Ablegung der Aussage zu Unrecht verhalten worden ist.
+(1a) Der Täter ist nach § 288 Abs. 3 ferner nicht zu bestrafen, wenn sich die Untersuchung des Ausschusses gemäß Art. 53 B-VG gegen ihn gerichtet und er eine falsche Beweisaussage abgelegt hat, um die Gefahr strafgerichtlicher Verfolgung von sich abzuwenden.
 (2) Die durch eine Ehe begründete Eigenschaft einer Person als Angehöriger bleibt aufrecht, auch wenn die Ehe nicht mehr besteht.
 (3) Der Täter ist jedoch auch bei Vorliegen der Voraussetzungen des Abs. 1 zu bestrafen, wenn es ihm insbesondere im Hinblick auf den aus der falschen Aussage einem anderen drohenden Nachteil dennoch zuzumuten ist, wahrheitsgemäß auszusagen.
 
@@ -2707,7 +2708,7 @@ Verbotene Intervention
 
 Verletzung des Amtsgeheimnisses
 § 310. (1) Ein Beamter oder ehemaliger Beamter, der ein ihm ausschließlich kraft seines Amtes anvertrautes oder zugänglich gewordenes Geheimnis offenbart oder verwertet, dessen Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer als Mitglied eines nach Art. 52a des Bundes-Verfassungsgesetzes in der Fassung von 1929 eingesetzten ständigen Unterausschusses oder als zur Anwesenheit bei seinen Verhandlungen Berechtigter ein ihm zugänglich gewordenes Geheimnis offenbart oder verwertet, dessen Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen.
+(2) Ebenso ist zu bestrafen, wer als Mitglied eines Ausschusses gemäß Art. 53 B-VG bzw. eines nach Art. 52a B-VG eingesetzten ständigen Unterausschusses oder als zur Anwesenheit bei deren Verhandlungen Berechtigter ein ihm in vertraulicher Sitzung zugänglich gewordenes Geheimnis offenbart oder verwertet, dessen Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen.
 (3) Offenbart der Täter ein Amtsgeheimnis, das verfassungsgefährdende Tatsachen (§ 252 Abs. 3) betrifft, so ist er nur zu bestrafen, wenn er in der Absicht handelt, private Interessen zu verletzen oder der Republik Österreich einen Nachteil zuzufügen. Die irrtümliche Annahme verfassungsgefährdender Tatsachen befreit den Täter nicht von Strafe.
 
 ## § 311
