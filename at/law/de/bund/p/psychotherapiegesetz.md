@@ -249,10 +249,10 @@ language_status: "official"
 (3) Die Geschäftsführung des Psychotherapiebeirates obliegt einer als „Büro des Psychotherapiebeirates“ zu bezeichnenden Organisationseinheit des Bundeskanzleramtes. Diese ist von einem rechtskundigen Beamten zu leiten und hat einen Schriftführer beizustellen.
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR12135260","since":"1991-01-01"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR40021268","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Strafbestimmungen
-§ 23. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 S zu bestrafen, wer die in diesem Bundesgesetz geschützte Berufsbezeichnung entgegen den Bestimmungen des § 13 unbefugt führt, den Bestimmungen des § 13 Abs. 3, des § 14, des § 16, des § 17 Abs. 2 oder des § 18 Abs. 1 zuwiderhandelt oder die Verschwiegenheitspflicht des § 15 verletzt.
+**Strafbestimmungen**
+§ 23. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen, wer die in diesem Bundesgesetz geschützte Berufsbezeichnung entgegen den Bestimmungen des § 13 unbefugt führt, den Bestimmungen des § 13 Abs. 3, des § 14, des § 16, des § 17 Abs. 2 oder des § 18 Abs. 1 zuwiderhandelt oder die Verschwiegenheitspflicht des § 15 verletzt.
 
 ## Art. 1 § 24
 <!-- {"label":"Art. 1 § 24","id":"NOR12135261","since":"1991-01-01"} -->
