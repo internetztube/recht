@@ -13,69 +13,20 @@ language_status: "official"
 # Studienstandortverordnung Universität Linz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40028249","since":"2002-03-01","amended_by":"BGBl. II Nr. 60/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40040869","since":"2003-05-15","amended_by":"BGBl. II Nr. 252/2003"} -->
 
-§1. An der Universität Linz werden eingerichtet:
+§ 1. An der Universität Linz werden eingerichtet:
 (1) An der Sozial- und Wirtschaftswissenschaftlichen Fakultät:
-___________________________________________________________________
-Studienrichtung Art des Studiendauer akademischer
-Studiums in Semestern Grad
-____________________________________________________________________
-Statistik Bakkalaureats- 6 “Bakkalaurea der
-studium Sozial- und
-Wirtschafts-
-wissenschaften”
-bzw. “Bakkalaureus
-der Sozial- und
-Wirtschafts-
-wissenschaften”,
-abgekürzt “Bakk.
-rer. soc. oec.”
-__________________________________________________
-Magisterstudium 2 “Magistra der
-Statistik Sozial- und
-Wirtschafts-
-wissenschaften”
-bzw. “Magister der
-Sozial- und
-Wirtschafts-
-wissenschaften”,
-abgekürzt “Mag.
-rer. soc. oec.”
-____________________________________________________________________
-Wirtschafts- Diplomstudium “Magistra der
-wissenschaften Sozial- und
-Wirtschafts-
-wissenschaften”
-bzw. “Magister der
-Sozial- und
-Wirtschafts-
-wissenschaften”,
-abgekürzt “Mag.
-rer. soc. oec.”
-____________________________________________________________________
+| Studienrichtung | Art des Studiums | Studiendauer in Semestern | akademischer Grad |
+| Statistik | Bakkalaureatsstudium | 6 | „Bakkalaurea der Sozial- und Wirtschaftswissenschaften“ bzw. „Bakkalaureus der Sozial- und Wirtschaftswissenschaften“, abgekürzt „Bakk. rer. soc. oec.“ |
+| Magisterstudium Statistik | 2 | „Magistra der Sozial- und Wirtschaftswissenschaften“ bzw. „Magister der Sozial- und Wirtschaftswissenschaften“, abgekürzt „Mag. rer. soc. oec.“ |
+| Wirtschaftswissenschaften | Diplomstudium | „Magistra der Sozial- und Wirtschaftswissenschaften“ bzw. „Magister der Sozial- und Wirtschaftswissenschaften“, abgekürzt „Mag. rer. soc. oec.“ |
 (2) An der Technisch-Naturwissenschaftlichen Fakultät:
-___________________________________________________________________
-Studien- Studien-
-richtung Art des Studiums dauer in akademischer Grad
-Semestern
-___________________________________________________________________
-Informatik Bakkalaureatsstudium 6 “Bakkalaurea der
-Informatik technischen
-Wissenschaften” bzw.
-“Bakkalaureus der
-technischen
-Wissenschaften”,
-abgekürzt jeweils
-“Bakk. techn.”
-_______________________________________________________
-Magisterstudium 4 “Diplom-Ingenieurin”
-Informatik bzw.
-“Diplom-Ingenieur”,
-abgekürzt jeweils
-“Dipl.-Ing.” oder
-“DI”
-___________________________________________________________________
+| Studienrichtung | Art des Studiums | Studiendauer in Semestern | akademischer Grad |
+| Informatik | Bakkalaureatsstudium Informatik | 6 | „Bakkalaurea der technischen Wissenschaften“ bzw. „Bakkalaureus der technischen Wissenschaften“, abgekürzt jeweils „Bakk. techn.“ |
+| Magisterstudium Informatik | 4 | „Diplom-Ingenieurin“ bzw. „Diplom-Ingenieur“, abgekürzt jeweils „Dipl.-Ing.“ oder „DI“ |
+| Technische Mathematik | Bakkalaureatsstudium Technische Mathematik | 6 | „Bakkalaurea der technischen Wissenschaften“ bzw. „Bakkalaureus der technischen Wissenschaften“, abgekürzt jeweils „Bakk. techn.“ |
+| Magisterstudium Mathematik in den Naturwissenschaften; Magisterstudium Industriemathematik; Magisterstudium Computermathematik | 4 4 4 | für alle Magisterstudien: „Diplom- Ingenieurin“ bzw. „Diplom- Ingenieur“, abgekürzt jeweils „Dipl.-Ing.“ oder „DI“ |
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40013225","since":"2001-01-01"} -->
