@@ -115,6 +115,18 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12095368","since":"1994-01-01","amended_by":"BGBl. Nr. 531/1993"} -->
+
+§ 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
+(2) Die Familienbeihilfe beträgt für jedes Kind monatlich 1 400 S. Die Familienbeihilfe erhöht sich für jedes Kind ab Beginn des Kalenderjahres, in dem das Kind das 10. Lebensjahr vollendet, um monatlich 250 S; sie erhöht sich weiters ab 1. September 1992 ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 300 S.
+(3) Die Familienbeihilfe einer Vollwaise (§ 6) beträgt monatlich 1 400 S; sie erhöht sich ab Beginn des Kalenderjahres, in dem die Vollwaise das 10. Lebensjahr vollendet, um monatlich 250 S; sie erhöht sich weiters ab 1. September 1992 ab Beginn des Kalendermonats, in dem die Vollwaise das 19. Lebensjahr vollendet, um monatlich 300 S.
+(4) Für jedes Kind, das erheblich behindert ist, erhöht sich die Familienbeihilfe monatlich um 1 650 S.
+(5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind die Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152 in der jeweils geltenden Fassung, und die diesbezügliche Verordnung des Bundesministeriums für soziale Verwaltung vom 9. Juni 1965, BGBl. Nr. 150 in der jeweils geltenden Fassung, anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
+(6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung eines inländischen Amtsarztes, einer inländischen Universitätsklinik, einer Fachabteilung einer inländischen Krankenanstalt oder eines Mobilen Beratungsdienstes der Landesinvalidenämter nachzuweisen. Kann auf Grund dieser Bescheinigung die erhöhte Familienbeihilfe nicht gewährt werden, hat das Finanzamt einen Bescheid zu erlassen. Zur Entscheidung über eine Berufung gegen diesen Bescheid hat die Finanzlandesdirektion ein Gutachten des nach dem Wohnsitz des Berufungswerbers zuständigen Landesinvalidenamtes einzuholen. Benötigt das Landesinvalidenamt hiefür ein weiteres Sachverständigengutachten, sind die diesbezüglichen Kosten aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
+(7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
+(8) Die Familienbeihilfe beträgt für Kinder, die sich ständig im Ausland aufhalten und für die ein Anspruch auf Familienbeihilfe auf Grund von Staatsverträgen besteht (§ 5 Abs. 4), monatlich für jedes Kind die Hälfte des Betrages, der nach Abs. 2 als Familienbeihilfe für ein Kind vorgesehen ist, wenn die Höhe der Familienbeihilfe nach den Rechtsvorschriften des Landes, in dem sich die Kinder ständig aufhalten, geringer ist als die Hälfte der nach Abs. 2 vorgesehenen Familienbeihilfe und die Staatsverträge keine andere Regelung in bezug auf die Höhe der Familienbeihilfe vorsehen.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12095374","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
 
@@ -273,7 +285,7 @@ sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei beson
 (2) Die Gemeinden haben bei der Erfassung der Anspruchsberechtigten und bei der Ausstellung neuer Familienbeihilfenkarten nach Abs. 1 mitzuwirken.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12095396","since":"1991-09-01","amended_by":"BGBl. Nr. 367/1991"} -->
+<!-- {"label":"§ 30a","id":"NOR12109676","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 **ABSCHNITT Ia**
 **Schulfahrtbeihilfe und Schülerfreifahrten**
@@ -299,7 +311,7 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 (2) Kein Anspruch auf Schulfahrtbeihilfe besteht für den Besuch von Lehrveranstaltungen, die nur fallweise stattfinden.
 
 ## § 30c
-<!-- {"label":"§ 30c","id":"NOR12095398","since":"1984-01-01","amended_by":"BGBl. Nr. 479/1985"} -->
+<!-- {"label":"§ 30c","id":"NOR12109677","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 § 30c. (1) Die Schulfahrtbeihilfe beträgt, wenn der Schulweg nicht länger als 10 km ist und
 - a) an einem Schultag oder an zwei Schultagen in der Woche zurückgelegt wird, monatlich 60 S,
@@ -321,13 +333,13 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort und der Zweitunterkunft verkehrenden öffentlichen Verkehrsmittels zu messen. Sofern ein öffentliches Verkehrsmittel auf der Strecke nicht verkehrt, ist die Entfernung nach der kürzesten Straßenverbindung zu messen.
 
 ## § 30d
-<!-- {"label":"§ 30d","id":"NOR12095399","since":"1972-09-01","amended_by":"BGBl. Nr. 284/1972"} -->
+<!-- {"label":"§ 30d","id":"NOR12109678","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 § 30d. (1) Die Schulfahrtbeihilfe wird für ein Kind nur einmal gewährt. Wird die Familienbeihilfe für ein Kind gemäß § 12 einer anderen Person als dem Anspruchsberechtigten ausgezahlt, so ist die Schulfahrtbeihilfe für das Kind der Person zu gewähren, der die Familienbeihilfe ausgezahlt wird.
 (2) Die Schulfahrtbeihilfe wird für jeden Monat gewährt, in dem der Schüler die Schule besucht, in einem Schuljahr (Studienjahr) jedoch höchstens für 10 Monate. Liegen in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge vor, so ist die Schulfahrtbeihilfe in Höhe des höheren Pauschbetrages zu gewähren.
 
 ## § 30e
-<!-- {"label":"§ 30e","id":"NOR12095400","since":"1972-09-01","amended_by":"BGBl. Nr. 284/1972"} -->
+<!-- {"label":"§ 30e","id":"NOR12109679","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 § 30e. (1) Die Schulfahrtbeihilfe ist nur auf Antrag zu gewähren. Der Antrag ist bei dem nach Abs. 2 zuständigen Finanzamt bis 31. Dezember des Kalenderjahres einzubringen, in dem das Schuljahr (Studienjahr) endet, für welches die Schulfahrtbeihilfe begehrt wird. § 10 Abs. 5 ist sinngemäß anzuwenden.
 (2) Zur Entscheidung über einen Antrag auf Gewährung der Schulfahrtbeihilfe ist das Finanzamt zuständig, das für die Gewährung der Familienbeihilfe zuständig ist (§ 13). Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
@@ -353,7 +365,7 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (2) Die Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen, Sektion B, (§ 39) vom Bundesministerium für Familie, Jugend und Konsumentenschutz aufzulegen und den Schulen zur Verfügung zu stellen.
 
 ## § 30h
-<!-- {"label":"§ 30h","id":"NOR12095403","since":"1984-12-29","amended_by":"BGBl. Nr. 553/1984"} -->
+<!-- {"label":"§ 30h","id":"NOR12109680","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 § 30h. (1) Zu Unrecht bezogene Schulfahrtbeihilfe ist zurückzuzahlen.
 (2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet die nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Schülers zuständige Finanzlandesdirektion, gegen deren Entscheidung die Berufung an das Bundesministerium für Familie, Jugend und Konsumentenschutz zulässig ist. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
@@ -367,7 +379,7 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (2) Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Schriften sowie die Schulbestätigungen gemäß § 30e Abs. 3 sind von den Stempelgebühren befreit.
 
 ## § 30j
-<!-- {"label":"§ 30j","id":"NOR12095405","since":"1992-09-01","amended_by":"BGBl. Nr. 311/1992"} -->
+<!-- {"label":"§ 30j","id":"NOR12109681","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 **Abschnitt Ib**
 **Freifahrten für Lehrlinge**
@@ -607,7 +619,7 @@ bezieht.
 § 38c. Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12095433","since":"1992-06-27","amended_by":"BGBl. Nr. 311/1992"} -->
+<!-- {"label":"§ 39","id":"NOR12109689","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 **ABSCHNITT III**
 **Aufbringung der Mittel**
@@ -815,7 +827,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 50d. § 8 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. Nr. 531/1993 tritt mit 1. Jänner 1994 in Kraft.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12095457","since":"1993-07-31","amended_by":"BGBl. Nr. 531/1993"} -->
+<!-- {"label":"§ 51","id":"NOR12109692","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 § 51. (1) Der Bundesminister für Familie, Jugend und Konsumentenschutz ist in Angelegenheiten des Familienlastenausgleiches auch Abgabenbehörde im Sinne des § 49 Abs. 1 der Bundesabgabenordnung, BGBl. Nr. 194/1961. Bei der sich hieraus ergebenden Anwendung der Bundesabgabenordnung stehen dem Bundesminister für Familie, Jugend und Konsumentenschutz die dem Bundesminister für Finanzen nach der Bundesabgabenordnung obliegenden Befugnisse zu.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
