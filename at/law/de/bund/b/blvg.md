@@ -239,7 +239,7 @@ auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten.
 erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Erziehers im Vergleich zu den im § 9 angeführten Leistungen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12105353","since":"1991-02-01","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"§ 11","id":"NOR12114705","since":"1997-02-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Mitverwendung an einer Schule im Ausland
 § 11. (1) Wird der Lehrer mit einem Teil seiner Lehrverpflichtung an einer Schule im Ausland verwendet, sind die Unterrichtsstunden an der Schule im Ausland auf die Lehrverpflichtung anzurechnen.
@@ -251,7 +251,7 @@ Mitverwendung an einer Schule im Ausland
 - 1. im Ausland wohnen muß oder
 - 2. an der Erfüllung seiner dienstlichen Aufgaben an der inländischen Schule beeinträchtigt wird.
 (5) Eine solche Verwendung bedarf
-- 1. eines Auftrages des Bundesministers für Unterricht und Kunst und
+- 1. eines Auftrages des Bundesministers für Unterricht und kulturelle Angelegenheiten und
 - 2. der Zustimmung des ausländischen Schulerhalters und des Lehrers.
 (6) Erhält der Lehrer für oder im Zusammenhang mit seiner Verwendung nach Abs. 1 Zuwendungen von dritter Seite, hat er diese dem Bund abzuführen.
 
