@@ -79,8 +79,8 @@ language_status: "official"
 - 2. arbeitsuchend bei der regionalen Geschäftsstelle des Arbeitsmarktservice gemeldet war oder Sondernotstandshilfe (§ 39 AlVG) bezogen hat;
 - 3. eine Abfertigung aus einem Dienstverhältnis bezogen hat;
 - 4. sich einer Ausbildung oder beruflichen Maßnahme der Rehabilitation unterzogen hat, durch die sie (er) überwiegend in Anspruch genommen wurde;
-- 5. Präsenz- oder Zivildienst geleistet hat;
-- 6. einen Karenzurlaub im Sinne der gesetzlichen Vorschriften zurückgelegt oder Karenzgeld bezogen hat;
+- 5. Präsenz- oder Ausbildungs- oder Zivildienst geleistet hat;
+- 6. einen Karenzurlaub im Sinne der gesetzlichen Vorschriften zurückgelegt oder Karenzgeld oder Weiterbildungsgeld bezogen hat;
 - 7. ein außerordentliches Entgelt im Sinne des § 17 des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, bezogen hat;
 - 8. nach Erschöpfung des Anspruches auf Krankengeld aus der gesetzlichen Krankenversicherung nachweislich arbeitsunfähig gewesen ist;
 - 9. auf behördliche Anordnung angehalten worden ist;
@@ -90,7 +90,8 @@ language_status: "official"
 - 2. eine der in Abs. 1 angeführten vergleichbaren Leistungen wegen Arbeitslosigkeit oder Kindererziehung bezogen hat, soweit dies in zwischenstaatlichen Abkommen oder in internationalen Verträgen festgelegt ist.
 (3) Die Rahmenfrist verlängert sich weiters um Zeiträume, in denen die Antragstellerin (der Antragsteller) im Inland
 - 1. Krankengeld oder Wochengeld bezogen oder sich in Anstaltspflege befunden hat;
-- 2. wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit, die nach ihrem Ausmaß der Arbeitsunfähigkeit gemäß § 8 AlVG gleichkommt, eine Pension aus der gesetzlichen Pensionsversicherung bezogen hat.
+- 2. wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit, die nach ihrem Ausmaß der Arbeitsunfähigkeit gemäß § 8 AlVG gleichkommt, eine Pension aus der gesetzlichen Pensionsversicherung bezogen hat;
+- 3. einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 5, 6 oder 7 gemäß § 5 des Bundespflegegeldgesetzes (BPGG), BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze in häuslicher Umgebung gepflegt hat und gemäß § 77 Abs. 6 ASVG oder § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG in der Pensionsversicherung weiterversichert war.
 (4) Die Rahmenfrist verlängert sich weiters um Zeiträume, in denen die Antragstellerin (der Antragsteller) im Ausland eine der in Abs. 3 angeführten vergleichbaren Leistungen wegen Invalidität, Berufsunfähigkeit, Minderung der Erwerbsfähigkeit oder Krankheit bezogen hat, soweit dies in zwischenstaatlichen Abkommen oder in internationalen Verträgen festgelegt ist.
 (5) Der Bundesminister für Arbeit, Gesundheit und Soziales kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
 (6) Zeiten, die gemäß § 3 anwartschaftsbegründend wirken, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
@@ -200,7 +201,7 @@ ASVG;
 
 **Abschnitt 3**
 **Teilzeitbeihilfe für unselbständig erwerbstätige Mütter**
-§ 14. (1) Anspruch auf Teilzeitbeihilfe haben Mütter, die mangels Erfüllung der Anwartschaft keinen Anspruch auf Karenzgeld haben, wenn infolge der Entbindung auf Grund eines Dienst(Ausbildungs-, Lehr-)verhältnisses ein Anspruch auf Wochengeld entstanden ist.
+§ 14. (1) Anspruch auf Teilzeitbeihilfe haben Mütter, die mangels Erfüllung der Anwartschaft keinen Anspruch auf Karenzgeld haben, wenn infolge der Entbindung auf Grund eines Dienst(Ausbildungs-, Lehr-)verhältnisses ein Anspruch auf Wochengeld entstanden ist oder wegen Weiterzahlung der für Frauen im Ausbildungsdienst nach dem Heeresgebührengesetz 1992 (HGG 1992), BGBl. Nr. 422, vorgesehenen Bezüge kein solcher Anspruch entstanden ist.
 (2) Die Teilzeitbeihilfe gebührt in der halben Höhe des Karenzgeldes gemäß § 7. Die §§ 2 Abs. 2 Z 3, 10 Abs. 1 und 4 sowie 11 Abs. 1 gelten mit der Maßgabe, daß an die Stelle des Karenzgeldes die Teilzeitbeihilfe tritt.
 (3) Die Teilzeitbeihilfe ruht während des Aufenthaltes im Ausland unter den gemäß § 9 für das Karenzgeld geltenden Voraussetzungen.
 (4) Bei der Beurteilung des Anspruches des Vaters auf Karenzgeld gemäß § 5 steht die Teilzeitbeihilfe dem Anspruch der Mutter auf Karenzgeld gleich.
@@ -464,6 +465,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 **Deckung des Aufwandes**
 § 50. (1) Der Bund hat dem Hauptverband der österreichischen Sozialversicherungsträger aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994) die nach den Rechnungsvorschriften für die Sozialversicherungsträger nachgewiesenen Aufwendungen der Gebietskrankenkassen für die Leistungen, die Beiträge zur Krankenversicherung, die Verfahrenskosten, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe der festgesetzten Pauschalbeträge ersetzt werden. Der Bundesminister für Arbeit, Gesundheit und Soziales hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Die Pauschalbeträge sind neu festzusetzen, wenn die anteiligen Verwaltungsaufwendungen, insbesondere auf Grund von Gesetzesänderungen, um mehr als 5 vH zu- oder abnehmen. Mit Wirkung ab 1. Jänner jeden Jahres sind die Pauschalbeträge mit der Aufwertungszahl des jeweiligen Kalenderjahres (§ 108a ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
 (2) Der Bund hat dem Hauptverband der österreichischen Sozialversicherungsträger aus der Gebarung Arbeitsmarktpolitik den nachgewiesenen, für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes, auch im Falle von Gesetzesänderungen, unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit erforderlichen einmaligen Aufwand zu ersetzen. Die Höhe des zustehenden Ersatzes der einmaligen Aufwendungen und die Fälligkeit ist jeweils vom Bundesminister für Arbeit, Gesundheit und Soziales auf der Grundlage der vom Hauptverband der österreichischen Sozialversicherungsträger vorzulegenden Nachweise zu ermitteln und durch Verordnung festzusetzen.
+(3) Der Bund hat der Gebarung Arbeitsmarktpolitik für jede Frau im Ausbildungsdienst zur Abgeltung der Aufwendungen, die im Hinblick auf § 3 Abs. 4 Z 7 an Ansprüchen nach diesem Bundesgesetz entstehen, monatlich einen Betrag von 5 vH des Monatsgeldes, der Dienstgradzulage, der Prämie im Grundwehrdienst, der Monatsprämie, der Vergütung nach § 6 Abs. 4 HGG 1992 und der Anerkennungsprämie, die für Frauen im Ausbildungsdienst vorgesehen sind, zu leisten.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12113774","since":"1997-07-01"} -->
