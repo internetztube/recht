@@ -111,6 +111,18 @@ Festsetzung der Steuermeßbeträge.
 (3) Im Falle der Belastung des Grundbesitzes mit einem Erbpachtrecht ist, wenn gegenüber dem Eigentümer des Grund und Bodens und gegenüber dem Berechtigten je ein besonderer Einheitswert festgestellt worden ist, für die Festsetzung des Steuermeßbetrages die Summe der beiden Einheitswerte maßgebend.
 (4) Für Grundbesitz, der für Betriebszwecke der Österreichischen Bundesbahnen benutzt wird und nach §2 Z1 lit.b von der Hälfte der an sich zu entrichtenden Grundsteuer befreit ist, ist die Steuerbefreiung in der Weise durchzuführen, daß der Steuermeßbetrag nur zur Hälfte festgesetzt wird.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR12042552","since":"1963-01-01","amended_by":"BGBl. Nr. 182/1965"} -->
+
+§19. Steuermeßzahl.
+Die Steuermeßzahl beträgt:
+- 1. Bei land- und forstwirtschaftlichen Betrieben (§1 Abs.2 Z1) für die ersten angefangenen oder vollen 50.000 Schilling des Einheitswertes 1.6 vom Tausend, für den Rest des Einheitswertes 2 vom Tausend;
+- 2. bei Grundstücken (§1 Abs.2 Z2) allgemein 2 vom Tausend;
+diese Steuermeßzahl ermäßigt sich
+  - a) bei Einfamilienhäusern für die ersten angefangenen oder vollen 50.000 Schilling des Einheitswertes auf 0.5 vom Tausend, für die folgenden angefangenen oder vollen 100.000 Schilling des Einheitswertes auf 1 vom Tausend,
+  - b) bei Mietwohngrundstücken und bei gemischtgenutzten Grundstücken für die ersten angefangenen oder vollen 50.000 Schilling des Einheitswertes auf 1 vom Tausend, für die folgenden angefangenen oder vollen 50.000 Schilling des Einheitswertes auf 1.5 vom Tausend,
+  - c) bei den übrigen Grundstücken für die ersten angefangenen oder vollen 50.000 Schilling des Einheitswertes auf 1 vom Tausend.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12042555","since":"1956-01-01"} -->
 
