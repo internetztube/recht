@@ -470,6 +470,15 @@ Ein- und Ausschaltvorrichtungen
 (8) Einschaltvorrichtungen von Maschinen nach den Abs. 5 bis 7 müssen so ausgebildet sein, daß ein Einschalten erst nach Entriegeln der betätigten Notausschaltvorrichtung möglich ist. Das Einschalten und erforderlichenfalls auch das Ausschalten dieser Maschinen muß durch ein akustisches Warnsignal, gegebenenfalls verbunden mit einem optischen Warnsignal, angekündigt werden können.
 (9) Durch das Betätigen von Notausschaltvorrichtungen dürfen Schutzmaßnahmen nicht unwirksam werden und gefahrbringende Werkzeug- und Werkstückbewegungen nicht ausgelöst werden können.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR12100232","since":"1987-12-16"} -->
+
+Elektrische Anlagen und Betriebsmittel
+§ 38. (1) Auf elektrische Anlagen und Betriebsmittel sind die auf Grund des Elektrotechnikgesetzes durch Verordnung verbindlich erklärten elektrotechnischen Sicherheitsvorschriften und Vorschriften über Normalisierung und Typisierung (SNT-Vorschriften) anzuwenden, soweit Abs. 2 nicht anderes bestimmt.
+(2) Für Zwecke des Betriebes errichtete Freileitungen müssen als isolierte Leitungen ausgeführt oder in anderer Weise so geschützt sein, daß ein gefahrbringendes Annähern oder ein unbeabsichtigtes Berühren mit Betriebseinrichtungen, Betriebsmitteln oder sonstigen Gegenständen, die üblicherweise im Betrieb verwendet werden, nicht möglich ist.
+(3) Im Bereich von nicht für Zwecke des Betriebes errichteten, nicht isolierten Freileitungen dürfen nur Betriebseinrichtungen und Betriebsmittel verwendet werden, durch deren Höhe und Reichweite ein gefahrbringendes Annähern an diese Leitungen nicht möglich ist, soweit ein solches Annähern nicht durch andere Maßnahmen verhindert ist.
+(4) Die Abs. 2 und 3 gelten nicht für Betriebe von Elektrizitätsversorgungsunternehmungen und für Verkehrsmittel, deren Stromversorgung durch Oberleitungen erfolgt.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12100233","since":"1984-01-01"} -->
 
@@ -488,6 +497,21 @@ Feuerungsanlagen
 (3) In Abgasleitungen von Feuerungsanlagen nach Abs. 1 müssen, sofern keine druckfeste Abgasleitung vorhanden ist, Überdrucksicherungen, wie Explosionsklappen, eingebaut sein; diese Sicherungen müssen so gelegen sein oder es sind solche Schutzmaßnahmen zu treffen, daß beim Ansprechen der Sicherungen Arbeitnehmer nicht gefährdet werden. Überdrucksicherungen müssen ferner so ausgeführt und gelegen sein, daß sie durch Hitzeeinwirkung nicht unwirksam oder undicht werden können.
 (4) Für die Zufuhr der erforderlichen Verbrennungsluft während des Betriebes von Feuerungsanlagen nach Abs. 1 ist zu sorgen.
 (5) Feuerungsanlagen nach Abs. 1 sind mindestens einmal jährlich durch geeignete, fachkundige und hiezu berechtigte Personen auf ihren ordnungsgemäßen Zustand zu prüfen. Über die Prüfungen sind Vormerke zu führen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12100235","since":"1987-12-16","amended_by":"BGBl. Nr. 593/1987"} -->
+
+Behälter
+§ 41. (1) Behälter müssen gegen die zu erwartenden mechanischen, chemischen und physikalischen Einwirkungen genügend widerstandsfähig und dicht sein. Schadhafte Behälter sind von der Verwendung auszuschließen. Behälter müssen ausreichend große, erforderlichenfalls verschließbare Öffnungen zum Füllen und Entleeren haben; bei Bedarf müssen auch Öffnungen zum Belüften, Entlüften, Gasaustausch und Entwässern vorhanden sein, sodaß Arbeiten mit und an den Behältern gefahrlos vorgenommen werden können.
+(2) Behälter, die auf Grund von Rechtsvorschriften Prüfungen, wie Druck- oder Dichtheitsprüfungen, zu unterziehen sind, dürfen nur in Betrieb genommen werden, wenn diese Prüfungen durchgeführt und festgestellte Mängel behoben sind. Nicht prüfpflichtige Behälter sind vor Gebrauch auf sichtbare Herstellungsmängel und andere die Betriebssicherheit vermindernde Umstände zu untersuchen.
+(3) Behälter müssen, wenn es die Sicherheit erfordert, mit den notwendigen Einstiegs-, Befahr- oder Besichtigungsöffnungen sowie mit Öffnungen zur Probenentnahme ausgestattet sein; die Öffnungen müssen gut zugänglich sein. Die lichte Weite der Einstiegsöffnungen von Behältern, in denen sich Gase, Dämpfe oder Schwebstoffe gesundheitsgefährdender oder brandgefährlicher Arbeitsstoffe ansammeln können, darf nicht weniger als 0,60 m betragen, Befahröffnungen von Behältern, in denen sich die angeführten Gase, Dämpfe oder Schwebstoffe nicht ansammeln können, müssen eine lichte Weite von mindestens 0,45 m aufweisen; dies gilt nicht für Behälter, die unter den Geltungsbereich der Dampfkesselverordnung, BGBl. Nr. 510/1986, fallen. Vor senkrechten Einstiegs- und Befahröffnungen muß ein freier Raum mit einer Mindesttiefe von 1 m, oberhalb waagrechter Einstiegs- und Befahröffnungen muß ein freier Raum mit einer Mindesthöhe von 1 m vorhanden sein; der freie Raum muß das ungehinderte Einsteigen, Aussteigen und Bergen von Personen, erforderlichenfalls auch mit angelegtem Atemschutzgerät, rasch und sicher ermöglichen. Öffnungen zur Probenentnahme und Schaulöcher müssen von einem festen Standplatz aus erreichbar sein. Als Kopf-, Hand- oder Schaulöcher ausgebildete Besichtigungsöffnungen müssen so angeordnet sein, daß besonders beanspruchte oder gefährdete Stellen im Inneren des Behälters überprüft werden können. Einbauten dürfen Arbeiten im Behälter sowie ein rasches und sicheres Bergen von Personen nicht behindern.
+(4) Behälter müssen, soweit es die Sicherheit erfordert, mit Kontrolleinrichtungen, wie Manometer, Thermometer, Schaugläser oder Füllstandanzeiger, ausgerüstet sein oder Anschlußvorrichtungen für diese Einrichtungen besitzen. Bei Flüssigkeitsstandanzeigern müssen Vorkehrungen getroffen sein, die ein Ausfließen der Flüssigkeit verhindern.
+(5) Behälter, in denen ein gefährlicher Druck oder eine gefährliche Temperatur auftreten kann, müssen mit Sicherheitseinrichtungen ausgestattet sein, die das Auftreten gefährlicher Drücke oder Temperaturen verhindern. Sicherheitseinrichtungen, wie Sicherheitsventile, Berstsicherungen oder Standrohre, müssen so beschaffen und gelegen sein, daß sie nicht unwirksam werden können; aus Sicherheitseinrichtungen austretender Behälterinhalt muß gefahrlos abgeleitet werden, wenn durch ihn Arbeitnehmer gefährdet werden können.
+(6) Kontroll- und Sicherheitseinrichtungen nach den Abs. 4 und 5 müssen im Blickfeld des Arbeitnehmers, der sie zu beobachten hat, liegen und ausreichend belichtet oder beleuchtbar sein. Diese Einrichtungen müssen leicht zugänglich sein sowie allenfalls auf ihre richtige Funktionsweise geprüft und leicht gereinigt werden können.
+(7) An Behälter, die unter Druck stehen, müssen umlegbare Verschlußschrauben, in Schlitze eingelegte Schrauben und Klammerverschlüsse gegen Abgleiten gesichert sein. Eingelegte einseitige Hakenschrauben sind unzulässig. Jedes Dampfgefäß muß für sich von der Dampf- oder Heißwasserleitung absperrbar sein; das Öffnen solcher Gefäße ist nur zulässig, wenn sie drucklos sind.
+(8) Offene Behälter, wie Sammelbecken, Pfannen, Wannen, Kessel oder Bottiche, die eine Tiefe von mehr als 1 m haben oder zur Aufnahme von giftigen, ätzenden oder heißen Arbeitsstoffen bestimmt sind, müssen, sofern ihr Rand begehbar ist oder weniger als 1 m über dem Fuß- oder Erdboden oder dem Standplatz der an den Behältern Arbeitenden liegt, tragfähig zugedeckt oder dem § 18 Abs. 2 entsprechend umwehrt sein. Sofern in Ausnahmefällen während des Arbeitsvorganges eine solche Maßnahme nicht möglich ist, müssen andere Schutzmaßnahmen getroffen sein. Wenn sich die an offenen Behältern Arbeitenden bei Ausübung ihrer Tätigkeit über den Behälterrand beugen müssen, sind Schutzmaßnahmen gegen Hineinfallen, wie Anseilen oder Anbringen von Anhaltebügeln, zu treffen, auch wenn der Behälterrand mehr als 1 m über dem Fuß- oder Erdboden oder dem Standort der an den Behältern Arbeitenden liegt.
+(9) Bei ortsfesten Behältern, bei denen die Möglichkeit einer elektrostatischen Aufladung, die zu gefährlichen Entladungsvorgängen führen kann, besteht, müssen Maßnahmen zur gefahrlosen Ableitung dieser Aufladung getroffen sein.
+(10) Schutzumhüllungen von Behältern müssen aus einem Material bestehen, das mit dem Behälterinhalt nicht in gefährlicher Weise reagieren kann.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12100236","since":"1984-01-01"} -->
@@ -597,6 +621,14 @@ Sitze, Tische, Werkbänke
 (5) Nicht fest mit dem Fußboden verbundene Sitze müssen bei ordnungsgemäßem Gebrauch kippsicher, Sitze mit Rollen überdies gegen unbeabsichtigtes Wegrollen gesichert sein.
 (6) Arbeitssitze müssen so aufgestellt oder angeordnet sein, daß den Arbeitsvorgängen und Arbeitsverfahren entsprechend Betriebseinrichtungen und Betriebsmittel leicht zu bedienen sind und mit Arbeitsstoffen leicht umgegangen werden kann sowie die Arbeitsplätze im Gefahrenfall möglichst unbehindert verlassen werden können.
 (7) Arbeitstische und Werkbänke müssen eine nach Art der durchzuführenden Arbeit entsprechende Höhe, Form und Oberfläche aufweisen und nötigenfalls verstellbar sein; bei Arbeiten mit giftigen, ätzenden, infektiösen oder leicht zersetzlichen Arbeitsstoffen muß die Oberfläche glatt, dicht und leicht zu reinigen sein.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12100243","since":"1987-12-16"} -->
+
+Arbeiten an elektrischen Anlagen
+§ 50. (1) Für Arbeiten an elektrischen Anlagen und für das Bedienen solcher Anlagen sind die auf Grund des Elektrotechnikgesetzes durch Verordnung verbindlich erklärten elektrotechnischen Sicherheitsvorschriften und Vorschriften über Normalisierung und Typisierung (SNT-Vorschriften) anzuwenden.
+(2) Arbeiten an elektrischen Anlagen und das Bedienen solcher Anlagen dürfen nur von Personen durchgeführt werden, die nach den im Abs. 1 angeführten „SNT-Vorschriften'' hiezu berechtigt sind.
+(3) An unter Spannung stehenden Teilen von elektrischen Anlagen oder in der Nähe solcher Teile dürfen Arbeiten nur unter Beachtung der erforderlichen Schutzmaßnahmen und nur dann durchgeführt werden, wenn diese Arbeiten nach den im Abs. 1 angeführten „SNT-Vorschriften'' zulässig sind.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12100244","since":"1984-01-01"} -->
@@ -1098,6 +1130,17 @@ Besondere Unterweisung der Arbeitnehmer
 (5) Die Unterweisung der Arbeitnehmer hat in mündlicher und erforderlichenfalls in schriftlicher Form zu erfolgen. Arbeitnehmer, die der deutschen Sprache nicht hinreichend mächtig sind, müssen in einer Sprache unterwiesen werden, die eine für sie verständliche Unterweisung ermöglicht; die Unterweisung hat durch geeignete Personen und erforderlichenfalls in schriftlicher Form und bildlicher Darstellung zu erfolgen. Über die Durchführung der Unterweisungen sind Aufzeichnungen zu führen. Nach erfolgter Unterweisung ist in geeigneter Form zu prüfen, ob die Unterweisung verstanden wurde; für eine angemessene Aufsicht, insbesondere bei der erstmaligen Durchführung von Arbeiten, muß gesorgt sein.
 (6) Eine Unterweisung in fachlicher Hinsicht ist nicht erforderlich, wenn der Nachweis der Fachkenntnisse für das Führen von Kranen oder Staplern, für Arbeiten im Rahmen des Einsatzes von Gasrettungsdiensten sowie für die selbständige Durchführung von Sprengarbeiten durch ein Zeugnis nach der Verordnung über den Nachweis der Fachkenntnisse für bestimmte Arbeiten, BGBl. Nr. 441/1975, erbracht wurde. Dies gilt auch in bezug auf die Verkehrsvorschriften für Fahrer von motorisch angetriebenen Fahrzeugen, die einen Lenkerausweis im Sinne der kraftfahrrechtlichen Vorschriften besitzen.
 (7) Unterweisungen sind nach Erfordernis, zumindest aber einmal im Kalenderjahr, in dem jeweils gebotenen Umfang zu wiederholen. Ein solches Erfordernis ist jedenfalls bei Änderungen im Betrieb gegeben, durch die eine neue Gefährdung für Leben oder Gesundheit der Arbeitnehmer hervorgerufen werden kann. Unterweisungen sind ferner nach Unfällen zu wiederholen, soweit dies zur Verhütung weiterer Unfälle nützlich erscheint; dies gilt auch nach Ereignissen, die beinahe zu einem Unfall geführt hätten und von denen der Arbeitgeber oder die für die Unterweisung zuständige Person Kenntnis erhalten hat.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12100286","since":"1987-12-16"} -->
+
+XII. ABSCHNITT
+Anwendung anderer Rechtsvorschriften
+§ 93. (1) Dampfkessel, Dampfgefäße und Druckbehälter sind nach den Bestimmungen der Dampfkesselverordnung, BGBl. Nr. 510/1986, zu bauen, aufzustellen, zu überwachen und zu betreiben.
+(2) Anlagen für den Umgang mit radioaktiven Stoffen und Anlagen für Strahleneinrichtungen sind nach den Bestimmungen des Strahlenschutzgesetzes, BGBl. Nr. 227/1969, und der Strahlenschutzverordnung, BGBl. Nr. 47/1972, zu errichten und zu betreiben; beim sonstigen Umgang mit radioaktiven Stoffen und beim sonstigen Betrieb von Strahleneinrichtungen sind diese Rechtsvorschriften ebenfalls einzuhalten.
+(3) Bei der Aufbewahrung von Giften sind außer § 65 dieser Verordnung auch die §§ 22, 25 und 26 der Giftverordnung, BGBl. Nr. 362/1928, einzuhalten.
+(4) Schieß- und Sprengmittelanlagen sind nach den Bestimmungen der Schieß- und Sprengmittelmonopolsverordnung, BGBl. Nr. 204/1935, zu errichten, einzurichten und zu betreiben.
+(5) Soweit in anderen Rechtsvorschriften auf die Allgemeine Dienstnehmerschutzverordnung, BGBl. Nr. 265/1951, hingewiesen wird, bezieht sich dieser Hinweis nunmehr auf die Allgemeine Arbeitnehmerschutzverordnung und auf den nicht durch diese Verordnung außer Kraft gesetzten Teil der Allgemeinen Dienstnehmerschutzverordnung.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12100287","since":"1984-01-01"} -->
