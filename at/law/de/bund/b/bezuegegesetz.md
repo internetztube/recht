@@ -629,7 +629,7 @@ Artikel VIb
 - 2. Für die Zeit vom 1. Jänner 1995 bis zum 31. Dezember 1995 erhöht sich der für Ansprüche nach Z 1 zu leistende Pensionssicherungsbeitrag um 5,49% der Bemessungsgrundlage.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR12015345","since":"1995-01-06","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR12015423","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
 
 ABSCHNITT III
 **Artikel VII**
@@ -649,6 +649,14 @@ ABSCHNITT III
 - 3. hinsichtlich des Entfalls des Vizepräsidenten des Rechnungshofes: § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1995,
 - 4. hinsichtlich der Mitglieder des Europäischen Parlaments: § 10 Abs. 3, § 14 Abs. 1 bis 3 und 5 bis 10 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1995,
 - 5. § 27 Abs. 1 und 3, § 39 Abs. 1 und 3, § 44d Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 19/1995 mit 1. Jänner 1996.
+(7) Es treten in Kraft:
+- 1. § 7 Abs. 2, § 10 Abs. 1 und 4 bis 6, § 14 Abs. 1, 2, 6 bis 8 und 10 bis 12, § 16 Abs. 4 bis 6, § 23e Abs. 2, § 23h Abs. 3, § 25 Abs. 2 lit. a, § 35 Abs. 3, § 41 Abs. 3, § 44b Abs. 2 Z 1, § 44k und § 47c in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 mit 1. Jänner 1995,
+- 2. § 12 Abs. 2 und 3, § 23g Abs. 2 und 3 und § 45a in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 mit 1. Mai 1995.
+(8) Mit Ablauf des 30. April 1995 treten außer Kraft:
+- 1. § 31 zweiter Satz,
+- 2. § 44 Abs. 2 zweiter Satz und
+- 3. § 44j zweiter Satz.
+(9) § 15, § 25 Abs. 6, § 26 Abs. 2, § 37, § 44b Abs. 5 und §§ 44c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -680,7 +688,7 @@ Für die Begründung des Anspruches gelten die bisherigen Bestimmungen. Der für
 § 47a. Auf die Vizepräsidenten des Rechnungshofes, die vor dem 1. Jänner 1995 aus der Funktion geschieden sind, und deren Hinterbliebene sind die bis zum Ablauf des 31. Dezember 1994 für die Vizepräsidenten des Rechnungshofes und deren Hinterbliebene geltenden Vorschriften weiter anzuwenden.
 
 ## Art. 7 § 47b
-<!-- {"label":"Art. 7 § 47b","id":"NOR12015544","since":"1995-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"Art. 7 § 47b","id":"NOR12015545","since":"1995-05-05","amended_by":"BGBl. Nr. 820/1995"} -->
 
 § 47b. Für die Zeit bis zum Ablauf des 31. Dezember 1996 gebühren einem obersten Organ nach § 1 eine Fortzahlung der Bezüge nach § 14 Abs. 1 und eine einmalige Entschädigung nach § 14 Abs. 2 und 3 auch dann nicht, wenn es ab dem 9. Oktober 1994 aus dieser Funktion ausgeschieden ist und danach deshalb zum Mitglied des Nationalrates oder Bundesrates bestellt wird, weil ein Mitglied des Europäischen Parlaments, das gleichzeitig Mitglied des Nationalrates oder des Bundesrates ist, auf das Mandat als Mitglied des Nationalrates oder des Bundesrates verzichtet. Bereits ausbezahlte Beträge sind mit Bescheid zurückzufordern. Auf das neuerliche Ausscheiden ist § 14 Abs. 7 bis 12 anzuwenden.
 
