@@ -73,7 +73,7 @@ Stand der medizinischen Wissenschaft entsprechenden spezialisierten Einrichtunge
 (3) Die Landesgesetzgebung kann bestimmen, daß die Voraussetzungen des Abs. 1 lit. b und c auch erfüllt sind, wenn die dort vorgesehenen Abteilungen örtlich getrennt untergebracht sind, sofern diese Abteilungen funktionell-organisatorisch verbunden sind. Ferner kann die Landesgesetzgebung bestimmen, daß von der Errichtung einzelner im Abs. 1 lit. b vorgesehener Abteilungen abgesehen werden kann, wenn in jenem Einzugsbereich, für den die Krankenanstalt vorgesehen ist, die betreffenden Abteilungen in einer anderen Krankenanstalt bereits bestehen und ein zusätzlicher Bedarf nicht gegeben ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12130339","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 3","id":"NOR12130275","since":"2001-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 Hauptstück B.
 Allgemeine Bestimmungen für die Errichtung
@@ -105,7 +105,7 @@ und den Betrieb von Krankenanstalten.
 § 3a. Bei der Errichtung und beim Betrieb von Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer medizinischen Fakultät dienen, sind die Erfordernisse der medizinischen Forschung und Lehre zu berücksichtigen. Das Zusammenwirken beim Betrieb der Krankenanstalt kann in einer Vereinbarung zwischen dem Träger der Krankenanstalt und dem Träger der medizinischen Fakultät näher geregelt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12130341","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 4","id":"NOR12130276","since":"2001-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 § 4. (1) Jede geplante räumliche Veränderung ist der Landesregierung anzuzeigen. Wesentliche Veränderungen, auch der apparativen Ausstattung oder des Leistungsangebotes, bedürfen der Bewilligung der Landesregierung. Bei Krankenanstalten, deren Träger Mittel auf Grund der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 beziehen, ist die Bewilligung insbesondere nur dann zu erteilen, wenn die Vorgaben des jeweiligen Landeskrankenanstaltenplanes erfüllt sind.
 (2) Für die Erwerbung oder die Erweiterung von Ambulatorien eines Krankenversicherungsträgers sind die Bestimmungen des § 3 entsprechend anzuwenden.
@@ -252,7 +252,7 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (3) Durch die Landesgesetzgebung sind Vorschriften über die Ahndung von Zuwiderhandlungen gegen die Verschwiegenheitspflicht zu erlassen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40010396","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40010397","since":"2001-01-01","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 Führung von Krankengeschichten und sonstigen Vormerkungen
 § 10. (1) Durch die Landesgesetzgebung sind die Krankenanstalten zu verpflichten:
@@ -288,7 +288,7 @@ Führung von Krankengeschichten und sonstigen Vormerkungen
 - 8. Für jedes Land sind die Standortstrukturen und die maximalen Bettenzahlen je Fachrichtung festzulegen. Die Fächerstruktur sowie die maximalen Gesamtbettenzahlen sind für jede Krankenanstalt festzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12130357","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 11","id":"NOR12130278","since":"2001-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 Wirtschaftsführung und Wirtschaftsaufsicht.
 § 11. (1) Für jede Krankenanstalt sind eine hiefür geeignete Person als verantwortlicher Leiter der wirtschaftlichen, administrativen und technischen Angelegenheiten und das erforderliche Verwaltungspersonal zu bestellen. Für die Ausbildung und Weiterbildung der in der Krankenanstaltenverwaltung und -leitung tätigen Personen ist Vorsorge zu treffen.
@@ -361,7 +361,7 @@ Pflegedienst
 § 15. Das Öffentlichkeitsrecht kann einer Krankenanstalt verliehen werden, wenn sie den Vorgaben des jeweiligen Landeskrankenanstaltenplanes entspricht, sie gemeinnützig ist, die Erfüllung der ihr in diesem Bundesgesetz auferlegten Pflichten sowie ihr gesicherter Bestand und zweckmäßiger Betrieb gewährleistet sind und wenn sie vom Bund, einem Bundesland, einer Gemeinde, einer sonstigen Körperschaft öffentlichen Rechtes, einer Stiftung, einem öffentlichen Fonds, einer anderen juristischen Person oder einer Vereinigung von juristischen Personen verwaltet und betrieben wird. Wenn der Rechtsträger der Krankenanstalt keine Gebietskörperschaft ist, so ist ferner nachzuweisen, daß ihr Rechtsträger über die für den gesicherten Betrieb der Krankenanstalt nötigen Mittel verfügt. Ein Anspruch auf die Verleihung besteht nicht.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12130367","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 16","id":"NOR12130279","since":"2001-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 § 16. (1) Als gemeinnützig ist eine Krankenanstalt zu betrachten, wenn
 - a) ihr Betrieb nicht die Erzielung eines Gewinnes bezweckt;
@@ -467,7 +467,7 @@ notwendig ist.
 (2) Ferner steht den im Abs. 1 genannten Krankenanstalten das Recht zu, Vorsorgeuntersuchungen ambulant durchzuführen. Die Aufnahme dieser Tätigkeit ist der Landesregierung anzuzeigen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12130378","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 27","id":"NOR12130280","since":"2001-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 LKF-Gebühr; Pflege- und Sondergebühr
 § 27. (1) Mit den LKF-Gebühren oder den Pflegegebühren der allgemeinen Gebührenklasse sind, unbeschadet Abs. 2 und § 27a, alle Leistungen der Krankenanstalt abgegolten.
@@ -482,13 +482,13 @@ LKF-Gebühr; Pflege- und Sondergebühr
 (6) In den Fällen des § 23 Abs. 2 erster Satz werden die LKF-Gebühren oder die Pflegegebühren nur für eine Person in Rechnung gestellt. Im übrigen dürfen in der allgemeinen Gebührenklasse Begleitpersonen zur Entrichtung eines Entgelts bis zur Höhe der durch ihre Unterbringung in der Krankenanstalt entstehenden Kosten verpflichtet werden.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR12130379","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 27a","id":"NOR12130281","since":"2001-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 § 27a. (1) Von sozialversicherten Pfleglingen der allgemeinen Gebührenklasse, für deren Anstaltspflege als Sachleistung entweder LKF-Gebührenersätze durch den Landesfonds oder Gebührenersätze zur Gänze durch einen Träger der Sozialversicherung getragen werden, ist durch den Träger der Krankenanstalt ein Kostenbeitrag in der Höhe von 50 S pro Verpflegstag einzuheben. Dieser Beitrag darf pro Pflegling für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden. Von der Kostenbeitragspflicht sind jedenfalls Personen, für die bereits ein Kostenbeitrag nach anderen bundesgesetzlichen Regelungen geleistet wird, die Anstaltspflege im Fall der Mutterschaft, im Krankheitsfall im Zusammenhang mit der Mutterschaft oder als Folge der Niederkunft in Anspruch nehmen sowie jene Personen ausgenommen, für die eine besondere soziale Schutzbedürftigkeit gegeben ist, wobei die Familien-, Einkommens- und Vermögensverhältnisse sowie die Art und Dauer der Erkrankung zu berücksichtigen sind.
 (2) Der im Abs. 1 genannte Kostenbeitrag vermindert oder erhöht sich jährlich in dem Maß, das sich aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber dem Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. Nr. 282/1988 ergibt, wobei auf volle Schilling zu runden ist.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR12130455","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 27b","id":"NOR40015080","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 Landesfonds
 § 27b. (1) Die an sozialversicherten Pfleglingen in Fondskrankenanstalten erbrachten Leistungen sind mit Ausnahme allfälliger Sondergebühren gemäß § 27 Abs. 4 über Landesfonds abzurechnen. Die Landesgesetzgebung kann vorsehen, daß auch Leistungen, die für nicht sozialversicherte Pfleglinge in Fondskrankenanstalten erbracht werden, über den Landesfonds abgerechnet werden.
@@ -508,7 +508,7 @@ Landesfonds
 (5) Die Übereinstimmung mit den Zielen des Österreichischen Krankenanstaltenplanes einschließlich des Großgeräteplanes und die Übereinstimmung mit dem jeweiligen Landeskrankenanstaltenplan und die Erfüllung der Verpflichtung zur Dokumentation auf Grund des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, ist Voraussetzung dafür, daß der Träger der Krankenanstalt Mittel auf der Grundlage der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 erhält.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12130380","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 28","id":"NOR12130456","since":"2001-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 § 28. (1) Der Schillingwert je LKF-Punkt als Grundlage für die Ermittlung der LKF-Gebühren, die Pflegegebühren und allfälligen Sondergebühren (§ 27 Abs. 4) sind vom Rechtsträger der Krankenanstalt für die Voranschläge und für die Rechnungsabschlüsse unter Bedachtnahme auf § 27 Abs. 3 kostendeckend zu ermitteln. Die LKF-Gebühren ermitteln sich als Produkt der für den einzelnen Pflegling ermittelten LKF-Punkte mit dem von der Landesregierung festgelegten Schillingwert je LKF-Punkt. Gelangen LKF-Gebühren zur Verrechnung, ist das österreichweit einheitliche System der leistungsorientierten Diagnosenfallgruppen einschließlich des Bepunktungssystems in geeigneter Weise kundzumachen. Der für die LKF-Gebühren zur Verrechnung gelangende Schillingwert je LKF-Punkt, die Pflegegebühren und Sondergebühren sind von der Landesregierung unter Bedachtnahme auf die Ausstattung und Einrichtung, wie sie durch die Funktion der Krankenanstalt erforderlich sind, und die ordnungsgemäße und wirtschaftliche Gebarung festzusetzen und im Landesgesetzblatt kundzumachen. In diese Kundmachung sind auch der kostendeckend ermittelte Schillingwert, die kostendeckend ermittelten Pflegegebühren und Sondergebühren aufzunehmen.
 (2) Die Landesgesetzgebung hat für alle öffentlichen und gemäß § 16 gemeinnützig geführten privaten Krankenanstalten, die nicht Fondskrankenanstalten sind, sowie für jene Patientengruppen in Fondskrankenanstalten, die nicht über die Landesfonds abgerechnet werden, festzulegen, ob die Leistungen der allgemeinen Gebührenklasse durch LKF-Gebühren oder Pflegegebühren abgegolten werden.
@@ -517,7 +517,7 @@ Landesfonds
 (5) In den Fällen der Befundung oder Begutachtung gemäß § 22 Abs. 3 zweiter Halbsatz sind die LKF-Gebühren oder die Pflegegebühren von den Trägern der Sozialversicherung in voller Höhe zu entrichten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40010403","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
+<!-- {"label":"§ 29","id":"NOR40010404","since":"2001-01-01","amended_by":"BGBl. I Nr. 80/2000"} -->
 
 § 29. (1) Durch die Landesgesetzgebung kann die Aufnahme von Personen, die über keinen Wohnsitz im Bundesgebiet verfügen und die die voraussichtlichen LKF-Gebühren oder Pflege(Sonder)gebühren sowie Kostenbeiträge bzw. die voraussichtlichen tatsächlichen Behandlungskosten im Sinne des Abs. 2 nicht erlegen oder sicherstellen, auf die Fälle der Unabweisbarkeit (§ 22 Abs. 4) beschränkt werden.
 (2) Weiters kann die Landesgesetzgebung bestimmen, daß die Landesregierung bei der Aufnahme fremder Staatsangehöriger statt der LKF-Gebühren oder Pflege(Sonder)gebühren sowie Kostenbeiträge die Bezahlung der tatsächlich erwachsenden Behandlungskosten vorsehen kann. Dies gilt nicht für
@@ -528,7 +528,7 @@ Landesfonds
 - 5. Personen, die Staatsangehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind und die in Österreich einen Wohnsitz haben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12130384","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 30","id":"NOR12130283","since":"2001-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 Einbringung der LKF-Gebühren, Pflege(Sonder)gebühren und
 Kostenbeiträge
@@ -542,7 +542,7 @@ Kostenbeiträge
 § 31. Die Landesgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und auf welche Art die Träger der öffentlichen Fürsorge jene Pflegefälle überwachen dürfen, für deren Kosten sie aufzukommen haben.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12130386","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 32","id":"NOR12130284","since":"2001-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 § 32. Die LKF-Gebühren oder Pflege(Sonder)gebühren und Kostenbeiträge sind mit dem Tag der Vorschreibung fällig. Gesetzliche Verzugszinsen können nach Ablauf von sechs Wochen ab dem Fälligkeitstag verrechnet werden.
 
@@ -555,7 +555,7 @@ Kostenbeiträge
 (3) Die Landesgesetzgebung kann auch bestimmen, daß das Landesgebiet Beitragsbezirk und Krankenanstaltensprengel für alle öffentlichen Krankenanstalten ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12130388","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 34","id":"NOR12130285","since":"2001-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 Deckung des Betriebsganges.
 § 34. (1) Durch die Landesgesetzgebung ist anzuordnen, daß bei der Bildung von Beitragsbezirken und Krankenanstaltensprengeln gemäß § 33 der gesamte sich durch die Betriebs- und Erhaltungskosten gegenüber den Einnahmen ergebende Betriebsabgang in einem bestimmten Verhältnis vom Rechtsträger der Krankenanstalt, vom Beitragsbezirk, vom Krankenanstaltensprengel und vom Bundesland zu decken ist. Hiebei sind die Anteile des Beitragsbezirkes, des Krankenanstaltensprengels und des Bundeslandes so festzusetzen, daß sie zusammen mindestens die Hälfte des Betriebsabganges decken.
@@ -563,7 +563,7 @@ Deckung des Betriebsganges.
 (3) Die Landesgesetzgebung kann die Regelungen gemäß Abs. 1 und 2 für Fondskrankenanstalten durch Finanzierungsregelungen über den Landesfonds zur Gänze oder teilweise ersetzen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12130389","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 35","id":"NOR12130286","since":"2001-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 **Betriebsunterbrechung und Auflassung.**
 § 35. (1) Die Rechtsträger öffentlicher Krankenanstalten sind verpflichtet, den Betrieb der Krankenanstalt ohne Unterbrechung aufrecht zu erhalten.
@@ -659,7 +659,7 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 § 41. Für die Führung von Abteilungen für Psychiatrie in privaten Krankenanstalten und in privaten Sonderkrankenanstalten für Psychiatrie gelten die §§ 37 bis 40.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12130402","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 42","id":"NOR12130287","since":"2001-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
 Hauptstück E.
 Gemeinsame Bestimmungen.
@@ -696,7 +696,7 @@ und für Bundes-Hebammenakademien.
 (Anm.: § 47 aufgehoben durch BGBl. Nr. 282/1988)
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12130408","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 48","id":"NOR40015088","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 Übergang von Schadenersatzansprüchen an eine
 öffentliche Krankenanstalt.
@@ -714,7 +714,7 @@ und für Bundes-Hebammenakademien.
 § 50. Die Strafgerichte sind berechtigt, Personen, die sich in Untersuchungshaft befinden, zum Zwecke der Untersuchung und Beobachtung ihres Geisteszustandes in öffentliche Krankenanstalten für Psychiatrie höchstens für die Dauer der Untersuchungshaft, aber in keinem Falle für mehr als drei Monate einzuweisen. Die Rechtsträger dieser Krankenanstalten sind verpflichtet, die eingewiesenen Personen in die Krankenanstalt aufzunehmen, die erforderlichen Untersuchungen und Beobachtungen durchzuführen und dem Gerichte das Ergebnis unverzüglich zur Kenntnis zu bringen. Die von Strafgerichten eingewiesenen Personen müssen in jedem Falle wieder zum Strafgericht überstellt werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12130274","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 55","id":"NOR40015089","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 55. Der Bund ersetzt:
 - 1. die Mehrkosten, die sich bei der Errichtung, Ausgestaltung und Erweiterung der zugleich dem Unterricht an medizinischen Fakultäten oder an Bundes-Hebammenakademien dienenden öffentlichen Krankenanstalten aus den Bedürfnissen des Unterrichtes ergeben;
@@ -727,7 +727,7 @@ und für Bundes-Hebammenakademien.
 § 56. Die näheren Vorschriften über die im § 55 vorgesehenen Kostenersätze des Bundes werden bei Universitätskliniken vom Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der in Betracht kommenden Landesregierungen, bei Bundes-Hebammenakademien vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der in Betracht kommenden Landesregierungen durch Verordnung bestimmt.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12130417","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 57","id":"NOR40015091","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 Zweckzuschüsse des Bundes
 § 57. (1) Der Bund hat den Ländern (Landesfonds) insgesamt jährlich die folgenden Zweckzuschüsse für die Finanzierung von öffentlichen Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, zu gewähren:
@@ -737,7 +737,7 @@ Zweckzuschüsse des Bundes
 (2) Der Bund hat jährlich Mittel in der Höhe von 1 750 Millionen Schilling an den Strukturfonds (§ 59) zu leisten.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12130418","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 58","id":"NOR40015092","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 58. (1) Die Zweckzuschüsse gemäß § 57 Abs. 1 Z 1 und 2 sind auf die Länder (Landesfonds) nach folgendem Hundertsatzverhältnis aufzuteilen:
 Burgenland .............................. 2,572
@@ -765,13 +765,13 @@ Wien .................................... 31,465
 (6) Die Mittel gemäß § 57 Abs. 2 sind in vier gleich hohen Teilbeträgen jeweils am 15. April, 15. Juli, 15. Oktober und 15. Jänner des Folgejahres an den Strukturfonds zu überweisen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12130419","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 59","id":"NOR40015093","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Strukturfonds**
 § 59. Zur Wahrnehmung der Aufgaben im Sinne der nachfolgenden Bestimmungen ist beim Bundesministerium für Gesundheit und Konsumentenschutz der Strukturfonds mit eigener Rechtspersönlichkeit einzurichten.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR12130420","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 59a","id":"NOR40015094","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 59a. Aufgaben des Strukturfonds sind insbesondere
 - 1. Weiterentwicklung des Gesundheitssystems,
@@ -785,7 +785,7 @@ Wien .................................... 31,465
 - 9. Entscheidung über einen allfälligen Mehrbedarf an Mitteln zur Förderung des Transplantationswesens gemäß § 59c Abs. 1 Z 2.
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR12130457","since":"1997-01-01"} -->
+<!-- {"label":"§ 59b","id":"NOR40015095","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 59b. Organe des Bundes und Beauftragte der Strukturkommission können in die Krankengeschichten und in die die Betriebsführung der Krankenanstalten betreffenden Unterlagen Einsicht nehmen sowie Erhebungen über die Betriebsorganisation und den Betriebsablauf der Krankenanstalten durchführen, soweit dies zur Wahrnehmung der diesen obliegenden Aufgaben erforderlich ist und sofern es sich um
 - 1. öffentliche Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 oder
@@ -793,7 +793,7 @@ Wien .................................... 31,465
 handelt.
 
 ## § 59c
-<!-- {"label":"§ 59c","id":"NOR12130458","since":"1997-01-01"} -->
+<!-- {"label":"§ 59c","id":"NOR40015096","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 59c. (1) Die Mittel des Strukturfonds gemäß § 57 Abs. 2 sind gemäß der nachfolgenden Bestimmungen aufzuteilen:
 - 1. Zunächst sind von den 1 750 Millionen Schilling jährlich Vorweganteile abzuziehen und folgendermaßen zu verteilen:
@@ -806,12 +806,12 @@ handelt.
 (2) Die Mittel gemäß Abs. 1 Z 3 sind in vier gleich hohen Teilbeträgen jeweils am 20. April, 20. Juli, 20. Oktober und 20. Jänner, wobei die erste Rate am 20. April 1997 fällig ist, an die Länder (Landesfonds) zu überweisen, sofern die Voraussetzungen des § 59d erfüllt sind.
 
 ## § 59d
-<!-- {"label":"§ 59d","id":"NOR12130459","since":"1997-01-01"} -->
+<!-- {"label":"§ 59d","id":"NOR40015097","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 59d. Bei maßgeblichen Verstößen gegen den Krankenanstaltenplan einschließlich des Großgeräteplanes und Verstößen gegen die Dokumentationspflicht auf Grund des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, hat der Strukturfonds den entsprechenden Länderanteil aus den Mitteln gemäß § 57 Abs. 2 zurückzuhalten, bis der Landesfonds (das Land) Maßnahmen zur Herstellung des plan- bzw. gesetzeskonformen Zustandes gegenüber den Krankenanstalten eingeleitet hat.
 
 ## § 59e
-<!-- {"label":"§ 59e","id":"NOR12130460","since":"1997-01-01"} -->
+<!-- {"label":"§ 59e","id":"NOR40015098","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 59e. Der Strukturfonds hat die Mittel zur Förderung des Transplantationswesens (§ 59c Abs. 1 Z 2) überregional an die Leistungserbringer für die Organgewinnung einschließlich der Vorbereitung und Transporte sowie für die HLA-A,B-Typisierung der zu registrierenden potentiellen Knochenmarkspender gemäß der nachfolgenden Bestimmungen zu verteilen:
 - 1. Organgewinnung:
@@ -850,12 +850,12 @@ leisten.
 - 3. Die Abrechnung der Beitragsleistungen hat jeweils bis 30. April des Folgejahres zu erfolgen. Allenfalls nicht ausgeschöpfte Mittel sind entsprechend der Volkszahl an die einzelnen Länder (Landesfonds) zu überweisen.
 
 ## § 59f
-<!-- {"label":"§ 59f","id":"NOR12130461","since":"1997-01-01"} -->
+<!-- {"label":"§ 59f","id":"NOR40015099","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 59f. Über den Einsatz der für die Finanzierung von allgemeinen Planungskonzepten und Grundlagenarbeit gemäß § 59c Abs. 1 Z 2 einzubehaltenden Mittel entscheidet die Strukturkommission.
 
 ## § 59g
-<!-- {"label":"§ 59g","id":"NOR40010408","since":"2000-08-09"} -->
+<!-- {"label":"§ 59g","id":"NOR40015100","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 59g. (1) Organ des Strukturfonds ist die Strukturkommission. Die Strukturkommission ist beim Bundesministerium für Gesundheit und Konsumentenschutz einzurichten. Die Führung der Geschäfte der Strukturkommission obliegt dem Bundesministerium für Gesundheit und Konsumentenschutz.
 (2) Die Strukturkommission besteht aus 25 Mitgliedern, die nach Maßgabe der nachfolgenden Bestimmungen zu bestellen sind:
@@ -873,21 +873,14 @@ leisten.
 (8) Zur Erfüllung ihrer Aufgaben und zur Bearbeitung spezieller Themenbereiche ist bei der Strukturkommission ein Beirat einzurichten, dem neben den in der Strukturkommission vertretenen Institutionen insbesondere Vertretungen der Gesundheitsberufe und Interessensvertretungen der verschiedenen Bereiche des Gesundheitswesens anzugehören haben.
 
 ## § 59h
-<!-- {"label":"§ 59h","id":"NOR12130463","since":"1997-01-01"} -->
+<!-- {"label":"§ 59h","id":"NOR40015101","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 59h. Der Strukturfonds hat gegenüber jenen Stellen, die zur Bestellung von Mitgliedern der Strukturkommission berechtigt sind, jährlich Bericht über seine Tätigkeit zu erstatten.
 
 ## § 59i
-<!-- {"label":"§ 59i","id":"NOR12130464","since":"1997-01-01"} -->
+<!-- {"label":"§ 59i","id":"NOR40015102","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 59i. Die Gebarung des Strukturfonds unterliegt der Kontrolle durch den Rechnungshof.
-
-## § 59j
-<!-- {"label":"§ 59j","id":"NOR12130465","since":"1997-01-01"} -->
-
-§ 59j. (1) Der Strukturfonds ist von allen Abgaben befreit.
-(2) Die vom Strukturfonds in unmittelbarer Erfüllung seiner Aufgaben ausgestellten Schriften und die von ihm abgeschlossenen Rechtsgeschäfte sind von den Stempel- und Rechtsgebühren befreit.
-(3) Die finanziellen Leistungen des Strukturfonds an die Landesfonds und die Mittel für Transplantationen unterliegen weder der Umsatzsteuer noch den Steuern vom Einkommen und Vermögen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12130421","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
@@ -939,7 +932,7 @@ zum Zwecke der Transplantation
 (3) Durch die Bestimmungen dieses Bundesgesetzes werden die Vorschriften des Allgemeinen Sozialversicherungsgesetzes (ASVG.), insbesondere die §§ 23 bis einschließlich 25, 31, 144 bis einschließlich 149, 189, 301, 338, 339 und 534, soweit in diesen das Krankenanstaltenwesen regelnde Vorschriften enthalten sind, nicht berührt.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12130431","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 64","id":"NOR40015103","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 64. Die Rechtsträger öffentlicher Krankenanstalten sind hinsichtlich aller im Rahmen dieses Bundesgesetzes vorkommenden Eingaben, Beilagen, schriftlichen Ausfertigungen und Rechtsurkunden von den Stempel- und Rechtsgebühren befreit. Die von den Pfleglingen zu entrichtenden Kostenbeiträge (§ 27a) sind kein Entgelt im Sinne des Umsatzsteuergesetzes 1994. Die Landesfonds sind von allen bundesgesetzlich geregelten Abgaben befreit.
 
@@ -969,7 +962,7 @@ zum Zwecke der Transplantation
 - 8. Abschnitt C der Ersten Ausführungsanordnung zur XVII. Verordnung zur Einführung steuergesetzlicher Vorschriften in Österreich, RMBliV Nr. 34/1939, S. 1727.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12130434","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 67","id":"NOR40015104","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 § 67. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich der im Ersten Teil dieses Bundesgesetzes enthaltenen Angelegenheiten ist der Bundeskanzler betraut.
 (2) Mit der Vollziehung
