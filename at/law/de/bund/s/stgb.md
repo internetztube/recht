@@ -2435,11 +2435,11 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 2
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig, bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, alles, was ihm von der Verbindung und ihren Plänen bekannt ist, zu einer Zeit, da es noch geheim ist, einer solchen Behörde aufdeckt.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR12029829","since":"1975-01-01"} -->
+<!-- {"label":"§ 280","id":"NOR12039334","since":"1997-07-01","amended_by":"BGBl. I Nr. 12/1997"} -->
 
-Ansammeln von Kampfmitteln
-§ 280. (1) Wer einen Vorrat von Waffen, Schießbedarf oder anderen Kampfmitteln ansammelt, bereithält oder verteilt, der nach Art und Umfang geeignet ist, eine größere Zahl von Menschen zum Kampf auszurüsten, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig, bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, die angesammelten oder bereitgehaltenen Kampfmittel auf Dauer unbrauchbar macht, einer solchen Behörde übergibt oder es ihr ermöglicht, der verteilten Kampfmittel habhaft zu werden.
+**Ansammeln von Kampfmitteln**
+§ 280. (1) Wer Waffen, Munition oder andere Kampfmittel an sich bringt, besitzt oder einem anderen verschafft, um eine größere Zahl von Menschen zum Kampf auszurüsten, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig, bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, die Kampfmittel auf Dauer unbrauchbar macht, einer solchen Behörde übergibt oder es ihr ermöglicht, der Kampfmittel habhaft zu werden.
 
 ## § 281
 <!-- {"label":"§ 281","id":"NOR12029830","since":"1975-01-01"} -->

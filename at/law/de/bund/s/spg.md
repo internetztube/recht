@@ -474,7 +474,7 @@ In den Fällen der Z 1 und 2 ist dem Betroffenen eine Bestätigung über die Sic
 (3) In Anspruch genommene Sachen dürfen zur Abwehr des Angriffes oder zur Hilfeleistung (Abs. 1) gebraucht werden und sind danach einem Berechtigten zurückzustellen. Hiebei ist er über Schäden, die beim Gebrauch entstanden sind, zu informieren. Jedenfalls ist ihm über die Inanspruchnahme eine Bestätigung auszuhändigen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12063347","since":"1993-05-01"} -->
+<!-- {"label":"§ 45","id":"NOR12066020","since":"1997-07-01","amended_by":"BGBl. I Nr. 12/1997"} -->
 
 **Eingriffe in die persönliche Freiheit**
 § 45. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt,
@@ -485,15 +485,15 @@ zum Zwecke der sofortigen Feststellung des Sachverhaltes festzunehmen, wenn sie 
 - 1. gemäß Abs. 1 festgenommen werden oder
 - 2. in der Zeit zwischen 00.00 und 05.00 Uhr ohne Aufsicht an einem öffentlichen Ort angetroffen werden und gefährlichen Angriffen besonders ausgesetzt wären,
 sind unverzüglich – in den Fällen der Z 1 nach Feststellung des Sachverhaltes – einem Menschen zu übergeben, dem ihre Pflege und Erziehung zukommt; dies gilt in den Fällen der Z 1 nicht, wenn das vom Sachverhalt in Kenntnis gesetzte Vormundschafts- oder Pflegschaftsgericht (§ 2 Abs. 2 des Jugendgerichtsgesetzes 1988, BGBl. Nr. 599) eine andere Verfügung trifft. Ist die Übergabe – aus welchem Grunde immer – nicht möglich, so ist eine Entscheidung des Jugendwohlfahrtsträgers einzuholen und der Unmündige allenfalls diesem zu übergeben.
-(3) Menschen, die gemäß Abs. 1 Z 1 festgenommen wurden, sind, sofern weder gemäß § 9 des Unterbringungsgesetzes (UbG), BGBl. Nr. 155/1990, vorzugehen ist, noch ein richterlicher Beschluß gemäß § 438 StPO ergeht, nach Feststellung des Sachverhaltes zu entlassen.
+(3) Menschen, die gemäß Abs. 1 Z 1 festgenommen werden, sind, sofern weder gemäß § 9 des Unterbringungsgesetzes (UbG), BGBl. Nr. 155/1990, vorzugehen ist, noch ein richterlicher Beschluß gemäß § 429 StPO ergeht, nach Feststellung des Sachverhaltes zu entlassen. Andernfalls ist die Sicherheitsbehörde ermächtigt, einen Angehörigen, der mit dem Betroffenen wohnt, oder für ihn sorgt, sofern kein solcher bekannt ist, einen Angehörigen aus dem Kreis der Kinder, Ehegatten und Eltern von der Amtshandlung zu verständigen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12063348","since":"1993-05-01"} -->
+<!-- {"label":"§ 46","id":"NOR12066021","since":"1997-07-01"} -->
 
-Vorführung
+**Vorführung**
 § 46. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Menschen, von denen sie aus besonderen Gründen annehmen, daß sie an einer psychischen Krankheit leiden und im Zusammenhang damit ihr Leben oder ihre Gesundheit oder das Leben oder die Gesundheit anderer ernstlich und erheblich gefährden, einem im öffentlichen Sanitätsdienst stehenden Arzt oder einem Polizeiarzt vorzuführen, sofern dies notwendig ist, um eine Untersuchung des Betroffenen durch diesen Arzt zu ermöglichen. Weiters sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, solche Menschen einer Krankenanstalt (Abteilung) für Psychiatrie vorzuführen, sofern der Arzt die Voraussetzungen für eine Unterbringung bescheinigt.
 (2) Bei Gefahr im Verzug sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, den Betroffenen auch ohne Untersuchung und Bescheinigung einer Krankenanstalt (Abteilung) für Psychiatrie vorzuführen.
-(3) Im übrigen ist in diesen Fällen gemäß § 9 UbG vorzugehen.
+(3) Im übrigen ist in diesen Fällen gemäß § 9 UbG vorzugehen. Die Sicherheitsbehörde ist ermächtigt, von der Vorführung in die Krankenanstalt (Abteilung) für Psychiatrie einen Angehörigen, der mit dem Betroffenen wohnt oder für ihn sorgt, sofern kein solcher bekannt ist, einen Angehörigen aus dem Kreis der Kinder, Ehegatten und Eltern von der Amtshandlung zu verständigen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12066022","since":"1997-01-11","amended_by":"BGBl. I Nr. 12/1997"} -->
@@ -619,7 +619,7 @@ personenbezogene Daten verarbeiten, die sie in Vollziehung von Bundes- oder Land
 benötigt werden, abschließen. Hiebei ist die Übermittlung und das Überlassen von Daten nach Z 1 dem Bundesminister für Inneres vorzubehalten und vorzusehen, daß die Löschung übermittelter oder überlassener Daten unter denselben inhaltlichen Voraussetzungen wie im Inland erfolgt.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12063359","since":"1993-05-01"} -->
+<!-- {"label":"§ 57","id":"NOR12066023","since":"1997-07-01","amended_by":"BGBl. I Nr. 12/1997"} -->
 
 **Zentrale Informationssammlung; Zulässigkeit der Ermittlung, Verarbeitung und Übermittlung**
 § 57. (1) Die Sicherheitsbehörden dürfen Namen, Geschlecht, frühere Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern und Aliasdaten eines Menschen ermitteln und im Rahmen einer Zentralen Informationssammlung samt dem für die Speicherung maßgeblichen Grund, allenfalls vorhandenen erkennungsdienstlichen Daten und einem allenfalls erforderlichen Hinweis auf das gebotene Einschreiten für Auskünfte auch an andere Behörden verarbeiten, wenn
@@ -632,12 +632,13 @@ benötigt werden, abschließen. Hiebei ist die Übermittlung und das Überlassen
 - 7. auf Grund bestimmter Tatsachen zu befürchten ist, der Betroffene, dessen Aufenthalt unbekannt ist, habe Selbstmord begangen oder sei Opfer einer Gewalttat oder eines Unfalles geworden;
 - 8. der Betroffene unbekannten Aufenthaltes und auf Grund einer psychischen Behinderung hilflos ist;
 - 9. der Betroffene minderjährig und unbekannten Aufenthaltes ist, sofern ein Ersuchen gemäß § 146b ABGB vorliegt;
-- 10. der Betroffene Opfer einer gerichtlich strafbaren Handlung wurde und die Speicherung, der er ausdrücklich schriftlich zugestimmt haben muß, der Klärung der Tat oder der Verhinderung anderer Taten dient.
+- 10. der Betroffene Opfer einer gerichtlich strafbaren Handlung wurde und die Speicherung, der er ausdrücklich schriftlich zugestimmt haben muß, der Klärung der Tat oder der Verhinderung anderer Taten dient;
+- 11. der Betroffene einen gefährlichen Angriff begangen hat und zu befürchten ist, er werde im Falle einer gegen ihn geführten Amtshandlung einen gefährlichen Angriff gegen Leben, Gesundheit oder Freiheit begehen.
 (2) Wenn der Zweck einer Datenverarbeitung nicht in der Speicherung von Personendatensätzen gemäß Abs. 1 besteht, dürfen die Sicherheitsbehörden Namen, Geschlecht, Geburtsdatum sowie Geburtsort und Wohnanschrift von Menschen erfassen und zusammen mit Sachen oder rechtserheblichen Tatsachen im Rahmen der Zentralen Informationssammlung für Auskünfte auch an andere Behörden speichern, sofern dies für die Erreichung des Zweckes der Datenverarbeitung erforderlich ist. Hiebei darf die Auswählbarkeit dieser personenbezogenen Daten aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen sein.
 (3) Die Sicherheitsbehörden sind ermächtigt, die von ihnen in der Zentralen Informationssammlung gespeicherten personenbezogenen Daten zu benützen und daraus Auskünfte zu erteilen; letzteres ist an andere als Sicherheitsbehörden, staatsanwaltschaftliche Behörden und Finanzstrafbehörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an Sicherheitsbehörden und an österreichische Vertretungsbehörden im Ausland in Angelegenheiten der Sicherheitsverwaltung nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12063360","since":"1993-05-01"} -->
+<!-- {"label":"§ 58","id":"NOR12066024","since":"1997-07-01","amended_by":"BGBl. I Nr. 12/1997"} -->
 
 **Zentrale Informationssammlung; Sperren des Zugriffes und Löschen**
 § 58. (1) Personenbezogene Daten, die gemäß § 57 Abs. 1 evident gehalten werden, sind für Zugriffe der Sicherheitsbehörden als Auftraggeber zu sperren
@@ -650,9 +651,11 @@ benötigt werden, abschließen. Hiebei ist die Übermittlung und das Überlassen
   - a) sobald feststeht, daß eine Anzeige an die Staatsanwaltschaft unterbleibt;
   - b) fünf Jahre nach der Aufnahme in die Zentrale Informationssammlung, im Falle mehrerer Speicherungen gemäß Z 6 fünf Jahre nach der letzten;
 - 7. in den Fällen der Z 7, 8 und 9 fünf Jahre nach Auffinden des Gesuchten;
-- 8. in den Fällen der Z 10, wenn der Betroffene seine Zustimmung widerruft oder die Speicherung ihren Zweck erfüllt hat.
+- 8. in den Fällen der Z 10, wenn der Betroffene seine Zustimmung widerruft oder die Speicherung ihren Zweck erfüllt hat;
+- 9. in den Fällen der Z 11, wenn die für die Speicherung maßgebliche Gefahr nicht mehr besteht.
 Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. Während dieser Zeit kann die Sperre für Zwecke der Kontrolle der Richtigkeit einer beabsichtigten anderen Speicherung gemäß Abs. 1 aufgehoben werden.
-(2) Die Sicherheitsbehörden sind als Auftraggeber verpflichtet, Personendatensätze gemäß § 57 Abs. 1 Z 5 und Z 10, auf die der Zugriff nicht gesperrt ist, fünf Jahre nach Aufnahme in die Zentrale Informationssammlung daraufhin zu überprüfen, ob nicht die in Abs. 1 genannten Voraussetzungen für eine Sperre bereits vorliegen. Solche Personendatensätze sind nach Ablauf weiterer drei Monate gemäß Abs. 1 für Zugriffe zu sperren, es sei denn, der Auftraggeber hätte vorher bestätigt, daß der für die Speicherung maßgebliche Grund weiterhin besteht.
+(2) Die Sicherheitsbehörden sind als Auftraggeber verpflichtet,
+Personendatensätze gemäß § 57 Abs. 1 Z 10 und 11, die drei Jahre, und Personendatensätze gemäß § 57 Abs. 1 Z 5, die sechs Jahre unverändert geblieben sind, und auf die der Zugriff nicht gesperrt ist, in der Zentralen Informationssammlung daraufhin zu überprüfen, ob nicht die in Abs. 1 genannten Voraussetzungen für eine Sperre bereits vorliegen. Solche Personendatensätze sind nach Ablauf weiterer drei Monate gemäß Abs. 1 für Zugriffe zu sperren, es sei denn, der Auftraggeber hätte vorher bestätigt, daß der für die Speicherung maßgebliche Grund weiterhin besteht.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12063361","since":"1993-05-01"} -->
