@@ -13,52 +13,104 @@ language_status: "official"
 # Studienstandortverordnung Universität Salzburg
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40018199","since":"2001-06-01","amended_by":"BGBl. II Nr. 189/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40019276","since":"2001-09-01","amended_by":"BGBl. II Nr. 259/2001"} -->
 
 §1. An der Universität Salzburg werden eingerichtet:
-An der Naturwissenschaftlichen Fakultät:
+(1) An der Geisteswissenschaftlichen Fakultät:
+___________________________________________________________________
+Studienrichtung Art des Studiendauer akademischer
+Studiums in Semestern Grad
 ____________________________________________________________________
-Studien- Art des Studien- akademischer
-richtung Studiums dauer in Grad
-Semestern
+Publizistik Bakkalaureats- 6 “Bakkalaurea der
+und Kommu- studium Kommu- Kommunikations-
+nikations- nikations- wissenschaft”
+wissenschaft wissenschaft bzw. “Bakkalaureus
+der
+Kommunikations-
+wissenschaft”,
+abgekürzt jeweils
+“Bakk. Komm.”
+__________________________________________________
+Magisterstudium 3 “Magistra der
+Kommunikations- Kommunikations-
+wissenschaft wissenschaft” bzw.
+“Magister der
+Kommunikations-
+wissenschaft”,
+abgekürzt jeweils
+“Mag. Komm.”
 ____________________________________________________________________
-Biologie Bakkalaureatsstudium für alle
-Organismische Bakkalaureatsstudien:
-Biologie/Ökologie; 6 “Bakkalaurea der
-Bakkalaureatsstudium Biologie” bzw.
-Physiologie/Zellbiologie; 6 “Bakkalaureus
-Bakkalaureatsstudium der Biologie”,
-Genetik und abgekürzt jeweils
-Molekularbiologie. 6 “Bakk. Biol.”
+(2) An der Naturwissenschaftlichen Fakultät:
+___________________________________________________________________
+Studienrichtung Art des Studiendauer akademischer
+Studiums in Semestern Grad
 ____________________________________________________________________
+Biologie Bakkalaureats- für alle
+studium Bakkalaureats-
+Organismische studien:
+Biologie/ “Bakkalaurea der
+Ökologie; 6 Biologie” bzw.
+Bakkalaureats- “Bakkalaureus
+studium der Biologie”,
+Physiologie/ abgekürzt jeweils
+Zellbiologie; 6 “Bakk. Biol.”
+Bakkalaureats-
+studium
+Genetik und
+Molekularbiologie 6
+__________________________________________________
 Magisterstudium für alle
-Zoologie/Tierbiologie; 4 Magisterstudien:
+Zoologie/ Magister-
+Tierbiologie; 4 studien:
 Magisterstudium “Magistra der
-Botanik/Pflanzenbiologie; 4 Biologie” bzw.
-Magisterstudium “Magister der
-Ökologie/Umweltbiologie; 4 Biologie”,
-Magisterstudium abgekürzt
-Genetik/Biotechnologie. 4 jeweils “Mag. Biol.”
+Botanik/ Biologie” bzw.
+Pflanzenbiologie; 4 “Magister der
+Magisterstudium Biologie”,
+Ökologie/ abgekürzt
+Umweltbiologie; 4 jeweils “Mag.
+Magisterstudium Biol.”
+Genetik/
+Biotechnologie 4
 ____________________________________________________________________
-Mathematik Bakkalaureatsstudium 6 “Bakkalaurea der
-Mathematik. Naturwissenschaften”
+Informatik Bakkalaureats- 6 “Bakkalaurea der
+studium technischen
+Angewandte Wissenschaften”
+Informatik bzw.
+“Bakkalaureus der
+technischen
+Wissenschaften”,
+abgekürzt jeweils
+“Bakk. techn.”
+__________________________________________________
+Magisterstudium 4 “Diplom-Ingenieurin”
+Angewandte bzw.
+Informatik “Diplom-Ingenieur”
+abgekürzt jeweils
+“Dipl.-Ing.” oder
+“DI”
+____________________________________________________________________
+Mathematik Bakkalaureats- 6 “Bakkalaurea der
+studium Mathematik Naturwissenschaften”
 bzw. “Bakkalaureus
 der
-Naturwissenschaften”,
+Naturwissen-
+schaften”,
 lateinisch
 “Bakkalaurea rerum
 naturalium” bzw.
 “Bakkalaureus rerum
 naturalium”,
 abgekürzt jeweils
-“Mag. rer. nat.”
-____________________________________________________________________
-Magisterstudium Mathematik; 4 für beide
-Magisterstudium Angewandte 4 Magisterstudien:
-Mathematik. “Magistra der
-Naturwissenschaften”
-bzw. “Magister der
-Naturwissenschaften”,
+“Bakk. rer. nat.”
+__________________________________________________
+Magisterstudium für beide
+Mathematik; 4 Magisterstudien:
+Magisterstudium “Magistra der
+Angewandte Naturwissen-
+Mathematik 4 schaften” bzw.
+“Magister der
+Naturwissen-
+schaften”,
 lateinisch “Magistra
 rerum naturalium”
 bzw. “Magister rerum
