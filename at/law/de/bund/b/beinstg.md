@@ -472,12 +472,13 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR12108755","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR12111467","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
 **Inkrafttreten**
-§ 25. Die §§ 6 Abs. 1 und 5, 11 Abs. 5, 12 Abs. 2 lit. b, 15 Abs. 1 und 2, 16 Abs. 2 und 22 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
+§ 25. (1) Die §§ 6 Abs. 1 und 5, 11 Abs. 5, 12 Abs. 2 lit. b, 15 Abs. 1 und 2, 16 Abs. 2 und 22 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
+(2) § 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Jänner 1997 in Kraft.
 
 ## Art. 3 § 26
 <!-- {"label":"Art. 3 § 26","id":"NOR12096129","since":"1989-01-01","amended_by":"BGBl. Nr. 721/1988"} -->
