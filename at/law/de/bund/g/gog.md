@@ -1,0 +1,410 @@
+---
+title: "Gerichtsorganisationsgesetz"
+short: "GOG"
+type: "bundesgesetze"
+first_published: "RGBl. Nr. 217/1896"
+source_id: "10000009"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Gerichtsorganisationsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12000076","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**Erster Abschnitt.**
+Gerichtspersonen.
+Richterliche Beamte §. 1.
+Die bei den Gerichtshöfen und Bezirksgerichten zur Ausübung richterlicher Functionen angestellten Beamten sind entweder selbstständige richterliche Beamte (Richter im Sinne des Staatsgrundgesetzes über die richterliche Gewalt vom 21. December 1867, R. G. Bl. Nr. 144), oder richterliche Hilfsbeamte.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12000077","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 2.
+(1) Richter im Sinne des Staatsgrundgesetzes sind: die Präsidenten und Vizepräsidenten der Gerichtshöfe;
+die Räthe und anderen stimmführenden Mitglieder der Gerichtshöfe (§. 30);
+die Bezirksrichter (Vorsteher der Bezirksgerichte) und die bei den Bezirksgerichten angestellten Einzelrichter (§. 5 der Jurisdictionsnorm und §. 25 des gegenwärtigen Gesetzes).
+(2) Den Hilfsrichtern können alle richterlichen Geschäfte des streitigen oder außerstreitigen Verfahrens sowie des Strafverfahrens zur selbstständigen Erledigung übertragen werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12000078","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 3.
+Die richterlichen Hilfsbeamten sind theils auf bestimmte Dienstorte, theils lediglich für den Sprengel des Oberlandesgerichtes ernannt. Zu den ersteren gehören die Rathssecretäre und Gerichtsadjuncten, solange ihnen nicht das Stimmrecht ertheilt wurde oder sie nicht als Einzelrichter bestellt sind, zu den letzteren die Auscultanten und die für den ganzen Oberlandesgerichtssprengel in bestimmter Anzahl ernannten Gerichtsadjuncten. Diese Anzahl darf in keinem Oberlandesgerichtssprengel den sechsten Theil der auf einen bestimmten Dienstplatz ernannten Gerichtsadjuncten übersteigen; Adjunctenstellen, die aus besonderen Gründen nur vorübergehend zur Besetzung gelangen, sind in diese Zahl nicht einzurechnen.
+Den richterlichen Hilfsbeamten können alle jene Geschäfte des streitigen oder außerstreitigen Verfahrens, sowie des Strafverfahrens übertragen werden, welche nicht eine richterliche Entscheidung enthalten. Die Geschäfte des Untersuchungsrichters, des beauftragten oder ersuchten Richters dürfen Auscultanten nicht übertragen werden.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12000091","since":"1945-07-10"} -->
+
+Gerichtspraxis.
+§. 16.
+Die Aufnahme in die Gerichtspraxis (Rechtspraxis) steht dem Präsidenten des Oberlandesgerichtes zu. Gegen die Verweigerung ist binnen 14 Tagen die Beschwerde an das Justizministerium zulässig.
+Wer um Aufnahme in die Gerichtspraxis ansucht, hat zu erklären, ob er sich dem Richteramte oder einem anderen juridischen Berufe zu widmen gedenkt. Bei Eintritt in die Gerichtspraxis ist die Ausführung der übertragenen Geschäfte und die Verschwiegenheit in Sachen des Dienstes eidlich zu geloben.
+Der Gerichtshof, bei welchem von Advocaturscandidaten (§. 2, lit. a der Advocatenordnung) die einjährige Gerichtshofspraxis zu vollstrecken ist, wird vom Präsidenten des Oberlandesgerichtes bestimmt. Während derselben sind die Rechtspraktikanten nach Weisung des Vorstehers dieses Gerichtshofes so zu verwenden, daß sie Gelegenheit erhalten, sich die für die Ausübung des Advocatenberufes erforderlichen Kenntnisse anzueignen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12000093","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+Ernennung der richterlichen und staatsanwaltschaftlichen Beamten.
+§. 18.
+Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlichen Beamten werden durch das gegenwärtige Gesetz nicht berührt.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12000098","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+Ernennung des Kanzlei- und Dienerpersonales.
+§. 23.
+Die Vollstreckungsbeamten und die Vorsteher und leitenden Beamten der Gerichtskanzlei (Directoren von Grundbuchsämtern) werden vom Justizminister ernannt. Die Ernennung der übrigen Beamten der Gerichtskanzlei, einschließlich der Grundbuchsführer und der Gerichtsdiener sowohl bei den Oberlandesgerichten wie bei den Gerichtshöfen erster Instanz und bei den Bezirksgerichten steht den Oberlandesgerichten zu.
+Die Aufnahme von Kanzleigehilfen gegen festen Gehalt erfolgt durch das Oberlandesgericht, die Aufnahme aller übrigen Kanzleigehilfen durch den Vorsteher des Gerichtes, bei dem sie beschäftigt werden sollen.
+Wenn bei Ernennung eines Kanzleibeamten oder Gerichtsdieners Personen übergangen werden sollen, die nach den bestehenden Vorschriften bei Erlangung von Stellen dieser Art vorzugsweise zu berücksichtigen sind oder welchen die Stellen dieser Art vorbehalten sind, so ist der Beschluss vor Ausfertigung dem Justizminister zur Entscheidung vorzulegen.
+In Ansehung der Ernennung des Kanzlei- und Dienerpersonales des Obersten Gerichts- und Cassationshofes sowie in Ansehung der Ernennung der Beamten der gerichtlichen Rechnungsdepartments und Depositenämter und der Beamten und Aufseher der Gerichtshofsgefängnisse bleiben bis zur Erlassung neuer Vorschriften die bei Beginn der Wirksamkeit dieses Gesetzes darüber bestehenden Anordnungen in Geltung.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12000099","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**Zweiter Abschnitt.**
+Gerichte Bezirksgerichte.
+§. 24.
+Jedes Bezirksgericht ist mit einem Bezirksrichter (Vorsteher des Bezirksgerichtes) und der erforderlichen Anzahl von Einzelrichtern besetzt; außerdem sind nach Bedarf richterliche Hilfsbeamte zu bestellen.
+Als Vorsteher der Bezirksgerichte können aus dem Status der Bezirksrichter, und zwar auch für mehr als ein Drittheil der für jeden Oberlandesgerichtssprengel jeweilig systemisierten Bezirksrichterstellen (Gesetz vom 3. Juni 1894, R. G. Bl. Nr. 106, betreffend die Einreihung eines Theiles der Bezirksrichter in die VII. Rangsclasse), Landesgerichtsräthe bestellt werden.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12000104","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 29.
+Der Justizminister kann die Abhaltung regelmäßiger Gerichtstage (Amtstage) außerhalb des Gerichtssitzes anordnen. Bei besonderem Geschäftsandrang kann vom Präsidenten des Gerichtshofes erster Instanz die Abhaltung eines oder mehrerer außerordentlicher Gerichtstage gestattet werden.
+An welchen Orten und zu welcher Zeit regelmäßig Gerichtstage abgehalten werden, ist vor Ablauf jedes Jahres für das nächstfolgende Jahr durch Anschlag an der Gerichtstafel des Bezirksgerichtes zu verlautbaren und außerdem in allen Gemeinden des Bezirksgerichtssprengels in ortsüblicher Weise kundzumachen; die Abhaltung außerordentlicher Gerichtstage ist in den betreffenden Gemeinden, sowie in den Nachbargemeinden rechtzeitig in ortsüblicher Weise anzukündigen.
+Welche Geschäfts- und Amtshandlungen auf den Gerichtstagen vorgenommen werden dürfen, wird im Verordnungswege bestimmt. Urtheile können auch auf Gerichtstagen nur von einem der bei dem Bezirksgerichte bestellten Einzelrichter gefällt werden.
+Der Ort, an welchem der Gerichtstag abgehalten wird, gilt für die dort zu erledigenden Geschäfte als Amtssitz des betreffenden Bezirksgerichtes.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12000106","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 31.
+Der Präsident des Gerichtshofes erster Instanz führt die Aufsicht über sämmtliche bei diesem Gerichtshofe angestellte oder verwendete Personen und überwacht die ihnen zugewiesenen Amtsgeschäfte.
+Die Vicepräsidenten haben den Präsidenten in seinen Amtsverrichtungen zu vertreten und zu unterstützen. In Ermangelung oder Verhinderung des Vicepräsidenten wird der Präsident des Gerichtshofes erster Instanz, sofern nicht der Präsident des Oberlandesgerichtes eine andere Anordnung trifft, durch dasjenige Mitglied des Gerichtshofes vertreten, das dem Range nach das älteste ist.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12000109","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 34.
+Ist durch Veränderungen im Personalstande eines Gerichtshofes der Bestand einer oder mehrerer Senate unmöglich geworden, so kann der Präsident des Gerichtshofes erster Instanz die unerlässlichen Veränderungen in der Zusammensetzung der Senate für den Rest des Jahres vornehmen. Ebenso kann die Vertheilung der Geschäfte zwischen den Senaten im Laufe des Jahres geändert werden, wenn dies wegen Überlastung eines Senates oder infolge Wechsels oder dauernder Verhinderung einzelner Mitglieder des Gerichtshofes erforderlich ist.
+Der Präsident des Gerichtshofes erster Instanz kann bestimmen, dass in einzelnen Sachen, in welchen bereits eine Verhandlung stattgefunden hat, der Senat auch nach Ablauf des Jahres in seiner früheren Zusammensetzung zu verhandeln und entscheiden habe.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12000110","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 35.
+Innerhalb jedes Senates vertheilt der Vorsitzende die Geschäfte unter die Mitglieder. Er kann einzelne Mitglieder für bestimmte Rechtssachen zu Berichterstattern bestellen, und ihnen die Entwerfung der schriftlichen Ausfertigung von Urtheilen und Beschlüssen auftragen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12000111","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 36.
+In einem Senate von zehn stimmführenden Mitgliedern des Gerichtshofes unter dem Vorsitze des Präsidenten, wenn aber das Gericht aus weniger als zehn stimmführenden Mitgliedern besteht, in einer Versammlung aller stimmführenden Mitgliedern ist Beschluss zu lassen:
+- 1. über Gutachten in Angelegenheit der Gesetzgebung oder Justizverwaltung, die auf Verlangen des Justizministeriums oder eines übergeordneten Gerichtes abzugeben sind,
+- 2. über Anträge in Gesetzgebungssachen und über Vorschläge zu Änderungen in der Einrichtung und Besetzung des Gerichtshofes oder der ihm unterstehenden Gerichte oder in den für diese oder einzelne Organe derselben erlassenen Dienstesvorschriften;
+- 3. über Verfügungen, die zur Durchführung oder Anwendung von Gesetzen oder Anordnungen an die unterstehenden Gerichte erlassen werden sollen, und über Belehrungen, die von diesen Gerichten erbeten werden;
+- 4. (Anm.: Aufgehoben durch Art. VI Z 1 BG, BGBl. Nr. 222/1929)
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12000113","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 38.
+Für die Ausübung der den Gerichtshöfen zustehenden Gerichtsbarkeit außer Streitsachen kann aus den stimmführenden Mitgliedern des Gerichtshofes, die mit der Erledigung von Angelegenheiten der Gerichtsbarkeit außer Streitsachen betraut sind (Referenten für Gerichtsbarkeit außer Streitsachen), gemäß §. 32 ein ständiger Senat gebildet oder vom Präsidenten des Gerichtshofes von Fall zu Fall mit Zuziehung anderer stimmführender Mitglieder des Gerichtshofes ein besonderer Senat berufen werden.
+Den Referenten für Gerichtsbarkeit außer Streitsachen liegt in den ihnen zugewiesenen Angelegenheiten dieser Art die vorbereitende Bearbeitung der Geschäftsstücke, die der Beschlußfassung im Senate bedürfen, und die selbstständige Erlassung der Erledigungen und Verfügungen ob, für welche das Erfordernis der Senatsberathung nicht besteht.
+Tagsatzungen und sonstige mündliche Verhandlungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen finden vor dem Referenten statt, dem die betreffende Angelegenheit zugewiesen ist; das Protokoll kann durch den Richter selbst oder durch einen beeideten Schriftführer aufgenommen werden.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12000114","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 39.
+Die an den Gerichtshof gelangenden Angelegenheiten der Gerichtsbarkeit außer Streitsachen sind für jedes Jahr im voraus nach Geschäftsgattungen, Bezirken oder nach anderen Merkmalen unter die bestellten Referenten zu vertheilen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12000115","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**§. 40.**
+Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisirung im diplomatischen Wege erfolgt durch den Präsidenten des Gerichtshofes erster Instanz.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12000116","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+Oberlandesgerichte §. 41.
+Jedes Oberlandesgericht ist mit einem Präsidenten, einem Vicepräsidenten, sowie der erforderlichen Anzahl von Oberlandesgerichtsräthen und richterlichen Hilfsbeamten besetzt.
+Bei den Oberlandesgerichten bestehen besondere Civil- und Strafsenate. Die Bestimmungen über die Bildung ständiger Commissionen für Personalangelegenheiten, sowie für Disciplinarangelegenheiten bleiben unberührt.
+Die Civilsenate entscheiden über Berufungen und Recurse in bürgerlichen Rechtssachen, den Strafsenaten kommt die Ausübung der den Oberlandesgerichten durch die Strafprocessordnung übertragenen Gerichtsbarkeit in Strafsachen zu.
+Der Präsident des Oberlandesgerichtes führt die Aufsicht über sämtliche, bei diesem Gerichte angestellte oder verwendete Personen und überwacht die ihnen zugewiesenen Amtsgeschäfte. Er wird in allen seinen Dienstgeschäften durch den bei dem Oberlandesgerichte bestellten Vicepräsidenten, sonst aber, soferne nicht der Justizminister eine andere Anordnung trifft, durch das rangälteste Mitglied des Gerichtshofes vertreten.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12000117","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 42.
+Die Vorschriften der §§ 32 bis 36 finden für die Oberlandesgerichte mit der Maßgabe sinngemäße Anwendung, dass die Bestimmung der Senatsvorsitzenden und ihrer Ersatzmänner einer weiteren Genehmigung nicht bedarf.
+Bei jedem Oberlandesgerichte ist ein ständiger Senat als Disciplinarcommission für die nicht richterlichen Beamten und Diener des Oberlandesgerichtes und der übrigen Gerichte des Oberlandesgerichtssprengels zu bilden.
+Die im §. 37, Z 1 bis 8, bezeichneten Geschäftsacte und Erledigungen bedürfen auch bei Oberlandesgerichten keiner Beschlußfassung des Senates.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12000118","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+Zuständigkeitsbestimmungen und Revisionsentscheidung durch den Obersten Gerichtshof.
+§. 43.
+(Anm.: Aufgehoben durch § 5 BG, RGBl. 41/1907)
+Ebenso entscheidet er über Revisionen in bürgerlichen Rechtsstreitigkeiten in Senaten von sechs Räthen und einem Vorsitzenden, wenn auch die Revision gegen gleichlautende Urtheile gerichtet ist und auf deren Zulassung erkannt werden soll.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12000122","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 47.
+(Anm.: Gegenstandslos.)
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12000123","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**Organisirungsgesetze.**
+**§. 48.**
+Soweit im gegenwärtigen Gesetze oder in der Jurisdictionsnorm, der Civilprocessordnung, der Executionsordnung und in den dazu erlassenen Einführungsgesetzen nicht etwas anderen angeordnet ist, bleiben die Vorschriften der mit Ministerialverordnung vom 19. Jänner 1853, R. G. Bl. Nr. 10, kundgemachten Allerhöchsten Entschließung vom 14. September 1852, über die Einrichtung der Gerichtsbehörden, die Vorschriften des Gesetzes vom 26. April 1873, R. G. Bl. Nr. 62, betreffend den Vorgang bei Änderungen in den Sprengeln der Gerichtshöfe erster Instanz, und die Bestimmungen des §. 2 des Gesetzes vom 11. Juni 1868, R. G. Bl. Nr. 59, betreffend die Organisirung der Bezirksgerichte, in Wirksamkeit.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12000176","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 50.
+Zum Beamten der Gerichtskanzlei darf nur ernannt werden, wer den Besitz der für sämmtliche Zweige des Kanzleidienstes erforderlichen Kenntnisse und praktischen Gewandtheit durch eine mit gutem Erfolg abgelegte Prüfung nachgewiesen hat. Der Prüfung muss ein Vorbereitungsdienst vorangehen. Die Prüfung ist bei dem Oberlandesgerichte abzulegen. Den Vorsitz in der Prüfungscommission hat ein Rath des Oberlandesgerichtes zu führen; als Commissionsmitglieder sind Räthe des Gerichtshofes erster Instanz am Sitze des Oberlandesgerichtes und Vorsteher oder leitende Beamte der Gerichtskanzlei beizuziehen. Ist der Vorbereitungsdienst in einem Lande vollstreckt worden, in dem kein Oberlandesgericht besteht, so kann die Prüfung auch bei dem Landesgerichte dieses Landes oder, wenn ein solches nicht besteht, bei dem Kreisgerichte im Lande abgelegt werden. Die Prüfungskommission ist in diesem Falle aus Richtern und Kanzleibeamten des Gerichtshofes zu bilden.
+Wer seit mindestens einem Jahre als Auscultant oder Rechtspraktikant im richterlichen Vorbereitungsdienste steht, ist von der Ablegung der Prüfung befreit.
+Die nähere Bestimmung der Erfordernisse für die Anstellung als Beamter der Gerichtskanzlei, die Festsetzung der Gegenstände und die Einrichtung der in Absatz 1 erwähnten Prüfung, die Regelung des Vorbereitungsdienstes und seiner Dauer bleiben den im Verordnungswege zu erlassenden Dienstvorschriften und den zu deren Durchführung vom Justizminister zu erlassenden Anordnungen vorbehalten.
+Die Erfordernisse für die Ernennung zu Beamten der gerichtlichen Rechnungsdepartments und Depositenämter sind bis zu Erlassung neuer Anordnungen nach den bei Beginn der Wirksamkeit dieses Gesetzes darüber bestehenden Vorschriften zu beurtheilen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12000125","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 51.
+Zur Besorgung der Kanzleigeschäfte und zur Unterstützung der Beamten der Gerichtskanzlei bei Besorgung ihrer Amtsgeschäfte können Kanzleigehilfen aufgenommen werden. Die Aufnahme kann gegen festen Gehalt oder gegen Taggeld auf Kündigung erfolgen.
+Als Kanzleigehilfen gegen festen Gehalt dürfen nur Personen verwendet werden, welche die Prüfung als Beamte der Gerichtskanzlei oder eine besondere Prüfung bestanden haben.
+Die näheren Vorschriften über diese Prüfung und die sonstigen Bestimmungen über die Befähigung zur Verwendung als Kanzleigehilfe, sowie die Bezeichnung der zur Entlassung von Kanzleigehilfen berechtigten Organe bleiben den im Verordnungswege zu erlassenden Dienstvorschriften und den zu deren Durchführung vom Justizminister erlassenden Anordnungen vorbehalten.
+Die Kanzleigehilfen haben die genaue Erfüllung der ihnen ertheilten Dienstaufträge und die Verschwiegenheit in Sachen des gerichtlichen Dienstes eidlich zu geloben.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12000128","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**§. 53.**
+Die Ordnung des Dienstverhältnisses der in der Gerichtskanzlei beschäftigten Personen, einschließlich der Regelung des Ranges und der Bezüge, die Festsetzung der Dienstpflichten und Amtsverrichtungen dieser Personen, die Bestimmungen und Abgrenzung des Wirkungskreises der Vorsteher und leitenden Beamten der Gerichtskanzlei, die Bezeichnung der Geschäfte, die bei Vorhandensein von leitenden Beamten nur von diesen besorgt werden dürfen, die Ordnung der Vertretung von Kanzleibeamten in Verhinderungsfällen, die Feststellung, inwieweit Geschäfte der Gerichtskanzlei auch von anderen, nicht zu den Beamten gehörigen, in der Gerichtskanzlei verwendeten Personen wahrgenommen werden dürfen, und die Regelung der Aufsichtsführung über die Gerichtskanzlei bleiben, soweit nicht das gegenwärtige Gesetz Bestimmungen darüber enthält, den im Verordnungswege zu erlassenden Dienstvorschriften und den zu deren Durchführung vom Justizminister zu erlassenden Anordnungen vorbehalten.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12000129","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 54.
+Die Besorgung der Grundbuchsführung und aller damit zusammenhängenden Geschäfte, die nach den dafür geltenden Vorschriften vom Grundbuchsführer oder vom Grundbuchsamte zu verrichten sind, werden der Gerichtskanzlei zugewiesen. Wo besondere Grundbuchsämter bestehen, bilden diese eine selbständige Abtheilung der Gerichtskanzlei.
+Die Befähigung zur Grundbuchsführung wird durch die mit Erfolg bestandene Prüfung über die Grundbuchsführung erlangt; die Grundbuchsführerprüfung wird durch eine der praktischen Justizprüfungen ersetzt. Die Bestimmungen der Verordnung der Minister des Inneren und der Justiz vom 10. Juni 1855, R. G. Bl. Nr. 101 (betreffend die Prüfung der Grundbuchsbeamten und deren Beeidigung), bleiben bis zur Erlassung neuer, dem Verordnungswege vorbehaltener Anordnungen unberührt; die Grundbuchsführerprüfung ist jedoch in Hinkunft bei dem Oberlandesgerichte abzulegen. Den Vorsitz in der Prüfungscommission hat ein Rath des Oberlandesgerichtes zu führen; als Commissionsmitglieder sind Räthe des Gerichtshofes erster Instanz am Sitze des Oberlandesgerichtes beizuziehen. Wenn bei diesem Gerichtshofe ein besonderes Grundbuchsamt besteht,kann auch dessen Vorsteher in die Prüfungscommission berufen werden. Inwieweit die Grundbuchsführerprüfung mit der für Beamte der Gerichtskanzlei vorgeschriebenen Prüfung (§. 50) verbunden werden kann, ist im Verordnungswege festzustellen.
+Bei Gerichten für welche keine eigenen Grundbuchsbeamten bestellt oder bei welchen die ernannten Grundbuchsführer verhindert sind, kann die Besorgung der Grundbuchsführung, falls hiefür geprüfte Personen nicht vorhanden sind, ausnahmsweise und vorübergehend auch Beamten der Gerichtskanzlei übertragen werden, welche die Grundbuchsführerprüfung nicht abgelegt haben. In diesen Fällen hat der Bezirksrichter die Geschäftsführung des Grundbuches besonders zu überwachen.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12000177","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 55.
+Die Einzeichnung der Eintragungen ins Handels- und Genossenschaftsregister, die Führung der Beilagenbücher und Nachschlageregister, die Überwachung und Feststellung der gehörigen Veröffentlichung der Registereintragungen sowie die Besorgung aller anderen mit der Führung der Handels- und Genossenschaftsregister zusammenhängenden Kanzleigeschäfte (Ertheilung amtlicher Abschriften und Zeugnisse aus dem Register, Aufbewahrung der Registeracten) wird der Gerichtskanzlei zugewiesen.
+(Anm.: Aufgehoben durch Art. VI Z 5 BG, BGBl. Nr. 222/1929)
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12000130","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 56.
+Anträge, Gesuche und bei Gericht abgegebene Erklärungen, die mündlich vorgebracht werden dürfen und nicht nach gesetzlicher Vorschrift vom Richter selbst entgegenzunehmen sind, können in der Gerichtskanzlei zu Protokoll genommen werden. Vormünder und Kuratoren können die Angelobung in der Gerichtskanzlei leisten.
+Die Beamten der Gerichtskanzlei können folgende Geschäfte selbstständig besorgen: Die Beglaubigung von Unterschriften und Abschriften, die Aufnahme gerichtlicher Wechselproteste, Todfallsaufnahmen, die Anlegung von Sperren und Versiegelungen, ferner Inventierungen, freiwillige Feilbietungen beweglicher Sachen und die Kundmachung schriftlicher letztwilliger Anordnungen (selbständiger Wirkungskreis). Der Richter kann ihnen ferner die Benachrichtigung der Parteien von Zustellanständen und die Anordnungen zur Beseitigung bestimmter Formgebrechen übertragen.
+Der Gerichtskanzlei obliegt die Herstellung, Unterfertigung und Abfertigung der Zählblätter, Strafkarten, Gebührenberechnungsblätter und ähnlicher, Verwaltungszwecken dienender Behelfe sowie die Verfassung der Geschäftsausweise.
+Die Gerichtskanzlei erteilt den Parteien die nach Zulaß des Gesetzes begehrten Ausfertigungen, Auszüge und Abschriften aus den Gerichtsakten, sowie Auskünfte und Bestätigungen über den Stand der Rechtssachen, über die Einbringung von Rechtsmitteln u. s. w.
+Die in der Gerichtskanzlei verwendeten Personen haben, soweit es ihre Ausbildung und dienstliche Erfahrung gestattet, Schriftführerdienste zu leisten und für die richterliche Erledigung Entwürfe vorzubereiten. Näheres bestimmt die Geschäftsordnung.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12000132","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**§. 57.**
+Soweit nicht die Strafprocessordnung einzelne dieser Geschäfte dem Richter selbst überträgt, wird die Übernahme der in Strafsachen an das Gericht gelangenden Eingaben und Acten, die Ausfertigung strafgerichtlicher Erkenntnisse und Beschlüsse, die Bewirkung der Zustellungen und Ladungen im Strafverfahren und die Aufbewahrung der strafgerichtlichen Acten der Gerichtskanzlei zugewiesen.
+(Anm.: aufgehoben durch Art. VI Z 5 BG, BGBl. Nr. 222/1929)
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12000133","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**§. 58.**
+Die Geschäftseinrichtung der Gerichtskanzlei ist im Verordnungswege zu bestimmen. Hiebei ist auf thunlichste Vereinfachung der Geschäftsformen, Erleichterung der Kanzleimanipulation und Einschränkung der Schreibgeschäfte Bedacht zu nehmen und der Geschäftsbetrieb so zu gestalten, dass die Gerichtskanzlei in den Stand gesetzt wird, bei Erfüllung ihrer Obliegenheiten in Bezug auf die Schnelligkeit und Verlässlichkeit des gerichtlichen Hilfsdienstes allen Anforderungen des Rechtsverkehres zu genügen.
+(Anm.: aufgehoben durch Art. VI Z 5 BG, BGBl. Nr. 222/1929)
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12000134","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 59.
+Soweit nicht gesetzliche Vorschriften im einzelnen entgegenstehen, können der Gerichtskanzlei auch die in Strafsachen, sowie die in Sachen der streitigen und nicht streitigen Gerichtsbarkeit und namentlich im Concurs- und Executionsverfahren vorgeschriebenen Benachrichtigungen von Verwaltungs- und anderen Behörden und Organen, sowie andere nicht mit Rechtsanwendung verbundene Expeditionen und die bei Ausübung der Gerichtsbarkeit vorkommenden Acte und Verrichtungen des äußeren Geschäftsganges übertragen werden.
+(Anm.: Aufgehoben durch Art. VI Z 5 BG, BGBl. Nr. 222/1929)
+(Anm.: Aufgehoben durch Art. VI Z 5 BG, BGBl. Nr. 222/1929)
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12000135","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**§. 60.**
+Bei Bezirksgerichten, die mit mehreren Einzelrichtern besetzt sind, und bei Gerichtshöfen, bei welchen mehrere Senate bestehen oder Gerichtshofsgeschäfte von Mitgliedern des Gerichtshofes als Einzelrichter erledigt werden, können Abtheilungen der Gerichtskanzlei gebildet werden, deren jede nach Maßgabe des Bedarfes für einen bestimmten Einzelrichter oder Senat oder für eine bestimmte Gruppe von Richtern oder Senaten die gesammten Geschäfte der Gerichtskanzlei ausschließlich zu besorgen hat. Die Vollziehung von Zustellungen und Ladungen und die Vornahme von Executionshandlungen kann hiebei aus den Obliegenheiten dieser Abtheilungen ausgesondert und einer selbständigen Abtheilung der Gerichtskanzlei übertragen werden, welche alle derartigen, bei diesem Gerichte vorkommenden Amtshandlungen zu besorgen hat.
+(Anm.: aufgehoben durch Art. VI Z 5 BG, BGBl. Nr. 222/1929)
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12000136","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**§. 61.**
+Die einzelnen Abtheilungen der Gerichtskanzlei haben die dienstlichen Aufträge des Richters, dem sie zugewiesen sind, oder bei Gerichtshöfen des Senatsvorsitzenden zu erfüllen. Sie haben sich in Beschränkung auf die Angelegenheiten, deren Erledigung diesem Richter oder Senate übertragen ist, allen Verrichtungen zu unterziehen, die im Interesse des Geschäftsbetriebes nothwendig erscheinen und zu den amtlichen Obliegenheiten der Gerichtskanzlei gehören.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12000137","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 62 Gerichtsdiener.
+Die Zahl der einem Gerichte zugewiesenen Diener und Gefangenenaufseher wird vom Justizminister bestimmt. Reicht sie vorübergehend wegen Behinderung eines Dieners, wegen stärkeren Geschäftsandranges oder aus anderen Gründen nicht aus, so können, falls sich dem Bedürfnis nicht durch einstweilige Zuweisung aus dem Dienerpersonal anderer Gerichte desselben Sprengels abhelfen lässt, Aushilfsdiener aufgenommen werden.
+Die Aufnahme von Aushilfsdienern erfolgt mit Bewilligung des Oberlandesgerichtspräsidenten durch den Amtsvorstand.
+Die Dienstverhältnisse der Diener, Aushilfsdiener und Gefangenaufseher, sowie die Aufnahme, Verwendung und Entlohnung von Zustellungsboten zu regeln, bleibt den im Verordnungswege zu erlassenden Dienstvorschriften und den zu deren Durchführung vom Justizminister zu erlassenden Anordnungen vorbehalten.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12000138","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**Dritter Abschnitt.**
+Disciplinargewalt über die nicht richterlichen Beamten und Diener.
+§. 63.
+Die Aufsicht über die bei einem Bezirksgerichte angestellten oder verwendeten, nicht richterlichen Beamten, Kanzleigehilfen und Diener steht dem Bezirksrichter im Einvernehmen mit dem Richter zu, dem die betreffende Person zur Verwendung zugewiesen ist. Bei Gerichtshöfen wird sie durch den Präsidenten des Gerichtshofes unter Mitwirkung der von ihm damit beauftragten Richter oder richterlichen Hilfsbeamten ausgeübt.
+Das Recht der Aufsicht enthält die Befugnis, wegen Vernachlässigung des Dienstes, wegen ordnungswidriger Ausführung oder wegen Verzögerung übertragener Amtsgeschäfte, sowie wegen aller anderen Verletzungen der Dienstpflichten, welche sich mit Rücksicht auf Art und Grad als bloße Ordnungswidrigkeiten darstellen, Verwarnungen und Verweise zu ertheilen und die Erledigung eines Amtsgeschäftes durch Geldstrafen bis zum Gesammtbetrage von dreißig Gulden und bei Dienern bis zum Gesamtbetrage von fünfzehn Gulden zu betreiben. Der Festsetzung einer Geldstrafe muss deren Androhung vorausgehen. Die Verwendung der Geldstrafen hat der Justizminister im Verordnungswege festzusetzen. Vor Ertheilung eines Verweises oder Verhängung einer Geldstrafe ist dem Betheiligten Gelegenheit zur Rechtfertigung zu geben.
+Gegen einen Verweis oder gegen die Verhängung einer Geldstrafe kann von dem betheiligten Beamten oder Diener binnen acht Tagen die Beschwerde bei dem Präsidenten des übergeordneten Gerichtshofes, von Beamten und Dienern binnen acht Tagen die Beschwerde bei dem Präsidenten des übergeordneten Gerichtshofes, von Beamten und Dienern des Obersten Gerichts- und Cassationshofes bei dem Justizminister angebracht werden.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12000150","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 75.
+Die Gerichtshöfe erster und zweiter Instanz sowie deren Vorsteher haben die unmittelbare Dienstaufsicht nach Maßgabe der vom Justizminister zu erlassenden Weisungen zu führen. Insbesondere haben die Vorsteher der Gerichtshöfe die ihrer Aufsicht unterstehenden Gerichte periodisch eingehend zu untersuchen. Während der ersten fünf Jahre nach Inkrafttreten der Civilprocessordnung und der Executionsordnung hat diese Untersuchung nach Möglichkeit jährlich, später wenigstens alle zwei Jahre zu geschehen. Wo es besondere Vorfälle nöthig machen, können außerordentliche Untersuchungen stattfinden oder vom Präsidenten des Oberlandesgerichtes oder vom Justizminister angeordnet werden.
+Die zur Dienstaufsicht berufenen Gerichtsbehörden oder deren Präsidenten haben auf Grund der Untersuchungsergebnisse die in ihrem Wirkungskreise gelegenen Verfügungen sogleich zu treffen, die sonst erforderlichen Maßregeln aber unter Anschluss des Untersuchungsberichtes bei dem Justizminister in Antrag zu bringen.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12000151","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 76.
+Im Rechte der Aufsicht liegt die Befugnis, die ordnungsmäßige Ausführung der Geschäfte zu überwachen, die Gerichte und Staatsanwaltschaften zur Erfüllung ihrer Pflichten anzuhalten und wahrgenommene Gebrechen abzustellen oder bei dem zur Anordnung der erforderlichen Vorkehrungen berufenen übergeordneten Gerichte darüber Anzeige zu erstatten.
+Das Recht der Aufsicht erstreckt sich auf alle Personen, die bei den der Aufsicht unterworfenen Gerichten angestellt oder verwendet werden.
+Die Gerichte und deren Personal haben die Anordnungen der mit der Aufsicht betrauten Behörden und Organe genau zu befolgen und denselben auf Verlangen über alle Amtsgeschäfte Auskunft und Rechenschaft zu geben.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12000152","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**§. 77.**
+Der Oberste Gerichts- und Cassationshof ist befugt, anlässlich der Ausübung seines richterlichen Amtes wahrgenommene Gebrechen im Geschäftsgange der Gerichte erster und zweiter Instanz zu rügen und dem Justizminister von den wahrgenommenen Gebrechen und von den zu deren Abstellung dienlichen Anordnungen Mittheilung zu machen.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12000156","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+Register und Vormerkungen.
+§. 80.
+Welche Register, Vormerkungen und Verzeichnisse bei jedem Gerichte zu führen sind, um die für die Erledigung der einzelnen Rechtssache nöthige Übersicht zu erhalten und zugleich die unentbehrlichen Anhaltspunkte für die Überwachung des gesammten Geschäftsganges und der Vollziehung der einzelnen gerichtlichen Verfügungen und Aufträge zu sichern, wird durch Verordnung des Justizministers, oder wenn sich die Nothwendigkeit besonderer Aufschreibungen für einzelne Oberlandesgerichtssprengel ergeben sollte, von dem Oberlandesgerichtspräsidenten mit Zustimmung des Justizministers bestimmt.
+Diese Vorschriften haben auch die Gattung der Aufschreibungen zu bezeichnen, für welche die verschiedenen Register, Vormerkungen und Verzeichnisse bestimmt sind, die Form und Einrichtung der letzteren zu regeln, die Organe zu benennen, von welchen sie geführt werden sollen, und im einzelnen festzusetzen, wie bei deren Führung zu verfahren ist und in welcher Weise sowie für wie lange sie aufzubewahren sind.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12000157","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+Gerichtsacten.
+§. 81.
+Die Vorschriften darüber, wie mit den bei Gericht einlangenden Schriften zu verfahren ist, sind, soweit nicht das gegenwärtige Gesetz Besonderes anordnet oder sonst gesetzliche Bestimmungen dafür bestehen, im Verordnungswege zu erlassen. Hiebei hat der Justizminister zu bestimmen, inwieweit besondere Eingangsbücher zu führen sind, um einen Nachweis zu gewinnen, zu welchen Acten die eingelangten Schriftstücke genommen oder an welche Behörden sie abgegeben wurden; in Grundbuchssachen müssen jedoch alle einzelnen an das Gericht gelangenden Eingaben und Schriften verzeichnet werden.
+Alle Schriftstücke, welche dieselbe Rechtssache betreffen, sind in einem Actenhefte (Actenbund) zu sammeln und unter einer und derselben gemeinsamen Bezeichnung zu vereinigen (Acten).
+Wie die Akten in Grundbuchssachen zu bilden sind, wird durch Verordnung bestimmt.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12000158","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+Geschäftsausweise §. 82.
+Der Aufsichtsbehörde sind regelmäßig Geschäftsausweise zu erstatten. Der Zeitpunkt, in welchem die einzelnen Ausweise zu erstatten sind, sowie die Einrichtung derselben wird durch Verordnung des Justizministers bestimmt. Die Gerichtshöfe erster Instanz haben die Ausweise den Oberlandesgerichten, letztere aber diese Ausweise, sowie die von ihnen unmittelbar erstatteten Geschäftsausweise dem Justizministerium vorzulegen.
+Der Bericht, mit welchem die Ausweise dem Justizministerium vorgelegt werden, hat ein gründliches Gutachten über den Gang der Rechtspflege im allgemeinen zu enthalten und die Verfügungen anzugeben, welche infolge der Geschäftsausweise bereits getroffen wurden, oder welche nach den Geschäftsausweisen nöthig scheinen, aber den Wirkungskreis des Oberlandesgerichtes überschreiten.
+Ebensolche Berichte haben der Oberste Gerichts- und Cassationshof und der Generalprocurator sowie die Oberstaatsanwälte bei Vorlage ihrer regelmäßigen Geschäftsausweise an das Justizministerium zu erstatten.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12000159","since":"1945-07-10"} -->
+
+Geschäfte der freiwilligen Gerichtsbarkeit.
+§. 83.
+Die in Angelegenheiten der Gerichtsbarkeit außer Streitsachen von einem Gerichtshofe gefaßten Beschlüsse sind als nichtig aufzuheben, wenn der Senat bei der Beschlußfassung nicht vorschriftsmäßig besetzt war und dieser Mangel durch Recurs geltend gemacht oder von dem höheren Gerichte gelegentlich eines aus anderen Gründen erhobenen Recurses wahrgenommen wird. Zugleich ist eine neuerliche, bei gesetzmäßiger Besetzung des Gerichtes vorzunehmende Berathung anzuordnen.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12000160","since":"1945-07-10"} -->
+
+§. 84.
+Wenn in einer Angelegenheit der Gerichtsbarkeit außer Streitsachen von einem Senate ein Beschluß gefaßt wird, der nach Überzeugung des Vorsitzenden auf offenbarer Verletzung oder unrichtiger Anwendung des Gesetzes beruht und Minderjährigen oder Pflegebefohlenen Nachtheil bringen oder das Gericht einer Ersatzpflicht aussetzen würde, so kann der Vorsitzende des Senates die Ausfertigung des Beschlusses einstweilen einstellen und die Acten dem übergeordneten Gerichte zur Entscheidung vorlegen.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12000163","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+Ladungen außerhalb des Processes.
+§. 87.
+Personen, die einer gerichtlichen Ladung nicht Folge leisten, können unter Androhung einer Ordnungsstrafe neuerlich geladen und durch die Verhängung dieser Strafe zum Erscheinen genöthigt werden. Im Falle fortgesetzten Ausbleibens kann die Ordnungsstrafe innerhalb des gesetzlichen Ausmaßes verdoppelt und in dringenden Fällen die zwangsweise Vorführung durch den Gerichtsdiener angeordnet werden.
+Für die Verhängung und Verwendung der Ordnungsstrafen gelten die Bestimmungen der Civilprocessordnung über Strafen (§. 220).
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12000164","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+Zustellung.
+§. 88.
+Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im Concursverfahren sind in gleicher Weise wie die Zustellungen in bürgerlichen Rechtsstreitigkeiten, und zwar von amtswegen zu bewirken.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12000165","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+Postsendungen und telegraphische Depeschen.
+§. 89.
+Bei gesetzlichen oder richterlichen Fristen, die in bürgerlichen Rechtssachen einer Partei zur Abgabe von Erklärungen, Anbringung von Anträgen, Überreichung von Schriftsätzen oder zur Vornahme anderer, ein gerichtliches Verfahren betreffenden Handlungen offen stehen, werden die Tage des Postenlaufes in die Frist nicht eingerechnet.
+Schriftliche Eingaben an das Gericht können auch im telegraphischen Wege erfolgen; insbesondere kann die Erhebung der Berufung, Revision oder des Recurses telegraphisch geschehen. Die näheren Vorschriften über die geschäftliche Behandlung solcher Depeschen sind im Verordnungswege zu erlassen.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12000167","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**Sechster Abschnitt.**
+Übergangs- und Schlußbestimmungen.
+§. 91.
+(Anm.: Gegenstandslos.)
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12000168","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 92.
+(Anm.: Gegenstandslos.)
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12000169","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 93.
+(Anm.: Gegenstandslos.)
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12000170","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 94.
+(Anm.: Gegenstandslos.)
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12000171","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 95.
+(Anm.: Gegenstandslos.)
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12000172","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 96.
+(Anm.: Gegenstandslos.)
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12000173","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+**§. 97.**
+Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtigen Gesetzes sofern anzuwenden, als sie sich ihrer Beschaffenheit nach dazu eignen und durch Vorschriften über das strafgerichtliche Verfahren keine besonderen Anordnungen darüber getroffen werden.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12000174","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 98.
+Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
+Mit letzterem Tage verlieren, soweit das gegenwärtige Gesetz nicht eine Ausnahme enthält, alle in anderen gesetzlichen Vorschriften enthaltenen Bestimmungen über Gegenstände, welche im gegenwärtigen Gesetz geregelt sind, und insbesondere die Vorschriften des kaiserlichen Patentes vom 3. Mai 1853, R. G. Bl. Nr. 81 (betreffend die innere Einrichtung und die Geschäftsordnung aller Gerichtsbehörden), und die Vorschriften des Gesetzes vom 10. September 1885, R. G. Bl Nr. 136 (betreffend die Dauer und Anrechenbarkeit der Gerichtpraxis und die Disciplinarbehandlung der Rechtspraktikanten) ihre Wirksamkeit.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12000175","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+
+§. 99.
+Mit dem Vollzuge dieses Gesetzes ist Mein Justizminister beauftragt. Derselbe hat alle zu dessen Durchführung erforderlichen Verordnungen und Anordnungen zu erlassen.
