@@ -19,6 +19,17 @@ language_status: "official"
 **Allgemeine Bestimmungen**
 § 1. Eine Bestrafung wegen der den Gerichten zur Aburteilung zugewiesenen Handlungen kann nur nach vorgängigem Strafverfahren gemäß der Strafprozeßordnung und infolge eines vom zuständigen Richter gefällten Urteiles erfolgen.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12030297","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 2. (1) Die gerichtliche Verfolgung der strafbaren Handlungen tritt nur auf Antrag eines Anklägers ein.
+(2) Ist eine strafbare Handlung nur auf Verlangen des Verletzten oder eines anderen Beteiligten zu verfolgen, so kommt diesem die Erhebung der Privatanklage zu. In den Fällen des § 117 Abs. 2 StGB ist der Verletzte auch dann selbst zur Anklage berechtigt, wenn der öffentliche Ankläger die strafbare Handlung deshalb nicht verfolgen kann, weil entweder der Verletzte innerhalb der Frist des § 46 Abs. 1 ohne vorangehende Anfrage des öffentlichen Anklägers unwiderruflich erklärt, die erforderliche Ermächtigung nicht zu erteilen, oder eine der zur Ermächtigung erforderlichen Erklärungen des Verletzten und der diesem vorgesetzten Stelle auf Anfrage des öffentlichen Anklägers verweigert wird; im Falle einer solchen Verweigerung oder bei nachträglicher Zurücknahme einer der zur Ermächtigung des öffentlichen Anklägers erforderlichen Erklärungen bestimmt sich der Beginn der Frist zur Erhebung der Anklage für den Verletzten nach § 117 Abs. 4 letzter Satz StGB.
+(3) Alle nicht der Privatanklage unterliegenden strafbaren Handlungen einschließlich derer, bei denen es zur Verfolgung eines Antrages oder einer Ermächtigung bedarf, sind Gegenstand der öffentlichen Anklage. Die öffentliche Anklage steht der Staatsanwaltschaft zu, kann aber an deren Stelle nach Maßgabe des § 48 auch vom Privatbeteiligten übernommen werden.
+(4) Findet die Verfolgung nur auf Antrag statt, so kann sie nicht eingeleitet werden, bevor dem Gericht der Antrag nachgewiesen ist. Der Antrag kann bis zum Schluß der Verhandlung zurückgenommen werden.
+(5) Findet die Verfolgung nur mit Ermächtigung des Verletzten oder eines anderen Beteiligten statt, so hat der öffentliche Ankläger, wenn die Ermächtigung nicht schon vorliegt, unverzüglich anzufragen, ob sie erteilt werde. Die Erklärung, sich dem Strafverfahren als Privatbeteiligter anzuschließen, gilt als Ermächtigung. Die Ermächtigung gilt als verweigert, wenn sie nicht binnen vierzehn Tagen nach Zustellung der Anfrage erteilt wird; im Falle der öffentlichen Beleidigung eines verfassungsmäßigen Vertretungskörpers tritt an die Stelle der Frist von vierzehn Tagen eine Frist von sechs Wochen, in die die tagungsfreie Zeit nicht eingerechnet wird. Die Ermächtigung muß sich auf eine bestimmte Person beziehen und ist dem Gericht bis zum Beginn der Hauptverhandlung nachzuweisen. Die Ermächtigung kann bis zum Schluß der Verhandlung zurückgenommen werden.
+(6) Die öffentliche Anklage erlischt, sobald der Bundespräsident anordnet, daß wegen einer strafbaren Handlung kein strafgerichtliches Verfahren eingeleitet oder das eingeleitete wieder eingestellt werden soll.
+(BGBl. Nr. 423/1974, Art. I Z. 1)
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12030298","since":"1975-12-31"} -->
 
@@ -50,6 +61,20 @@ language_status: "official"
 (2) Auf den Vollzug dieser Ersatzfreiheitsstrafen sowie der in der Strafprozeßordnung angedrohten Freiheitsstrafen und der Beugehaft sind die Bestimmungen des Strafvollzugsgesetzes über den Vollzug von Freiheitsstrafen, deren Strafzeit drei Monate nicht übersteigt, dem Sinne nach anzuwenden.
 (3) Alle Geldstrafen fließen dem Bund zu.
 (BGBl. Nr. 423/1974, Art. I Z. 3)
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12030303","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**II. Hauptstück**
+**Von den Gerichten**
+§ 8. (1) Zur Gerichtsbarkeit in Strafsachen sind berufen:
+- 1. die Bezirksgerichte,
+- 2. die Gerichtshöfe erster Instanz,
+- 3. die Geschwornengerichte,
+- 4. die Gerichtshöfe zweiter Instanz,
+- 5. der Oberste Gerichtshof.
+(2) Die Gerichtsbarkeit eines jeden Strafgerichtes erstreckt sich auf dessen ganzen Bezirk und umfaßt alle darin befindlichen Personen, für die nicht in diesem Gesetz eine Ausnahme ausdrücklich angeordnet ist. Jedermann ist schuldig, auf die an ihn ergangene Vorladung vor dem Strafgerichte zu erscheinen, ihm Rede und Antwort zu geben und seinen Verfügungen zu gehorchen.
+(3) Soweit sich die Zuständigkeit der Strafgerichte nach den folgenden Bestimmungen nach der Höhe der angedrohten Freiheitsstrafe richtet, ist die Zulässigkeit einer Überschreitung der Obergrenze nach den §§ 39 oder 313 StGB nur zu berücksichtigen, wenn diese Obergrenze fünf Jahre beträgt. Im Falle der Begehung einer mit Strafe bedrohten Handlung im Zustand voller Berauschung ist in dieser Hinsicht die Beschränkung der Strafdrohung durch § 287 Abs. 1 letzter Satz StGB zu berücksichtigen. (BGBl. Nr. 423/1974, Art. I Z. 4)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12030304","since":"1975-12-31"} -->
@@ -84,6 +109,25 @@ language_status: "official"
 § 12. (1) Eine Abteilung des Gerichtshofes erster Instanz führt als Ratskammer die Aufsicht über alle nach Maßgabe des § 9 Abs. 1 Z. 2 und des § 11 in seinen Sprengel fallenden Voruntersuchungen und Vorerhebungen. (BGBl. Nr. 423/1974, Art. I Z. 6)
 (2) Die Ratskammer kann in einzelnen Fällen nach Anhörung des Anklägers die dem Untersuchungsrichter zukommende Vornahme von Vorerhebungen oder die Voruntersuchung wegen Verbrechen und Vergehen, und zwar ganz oder teilweise, an ein im Sprengel des Gerichtshofes gelegenes Bezirksgericht übertragen. Sie kann jedoch diese Geschäfte jederzeit wieder an sich ziehen und ist dazu verpflichtet, sobald es der Ankläger oder der Beschuldigte beantragt.
 (3) Die Ratskammer faßt ihre Beschlüsse in Versammlungen von drei Richtern.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12030308","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**III. Geschwornengerichte**
+§ 14. (1) Den nach den Bestimmungen des XIX. Hauptstückes beim Gerichtshof erster Instanz zusammenzusetzenden Geschwornengerichten obliegt die Hauptverhandlung und Urteilsfällung wegen folgender Verbrechen und Vergehen:
+- 1. Überlieferung an eine ausländische Macht (§ 103 StGB),
+- 2. Hochverrat (§ 242 StGB) und Vorbereitung eines Hochverrats (§ 244 StGB),
+- 3. Staatsfeindliche Verbindungen (§ 246 StGB),
+- 4. Herabwürdigung des Staates und seiner Symbole (§ 248 StGB),
+- 5. Angriffe auf oberste Staatsorgane (§§ 249 bis 251 StGB),
+- 6. Landesverrat (§§ 252 bis 258 StGB),
+- 7. Bewaffnete Verbindungen (§ 279 StGB),
+- 8. Ansammeln von Kampfmitteln (§ 280 StGB),
+- 9. Störung der Beziehungen zum Ausland (§§ 316 bis 320 StGB),
+- 10. Aufforderung zu mit Strafe bedrohten Handlungen und Gutheißung mit Strafe bedrohter Handlungen (§ 282 StGB) sowie Unterlassung der Verhinderung einer mit Strafe bedrohten Handlung (§ 286 StGB), wenn die Tat mit Beziehung auf eine der unter Z. 1 bis 9 angeführten strafbaren Handlungen begangen worden ist,
+- 11. alle anderen Verbrechen, die mit lebenslanger Freiheitsstrafe oder mit einer zeitlichen Freiheitsstrafe, deren Untergrenze nicht weniger als fünf Jahre und deren Obergrenze mehr als zehn Jahre beträgt, bedroht sind.
+(2) Die Bestimmungen des § 13 Abs. 3 und 4 sind auf die im geschwornengerichtlichen Verfahren außerhalb der Hauptverhandlung zu fassenden Beschlüsse und auf die Geschwornen sinngemäß anzuwenden, soweit das Gesetz nichts anderes bestimmt.
+(BGBl. Nr. 423/1974, Art. I Z. 7)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12030309","since":"1975-12-31"} -->
@@ -150,6 +194,13 @@ language_status: "official"
 <!-- {"label":"§ 25","id":"NOR12030319","since":"1975-12-31"} -->
 
 § 25. Es ist den Sicherheitsorganen sowie allen öffentlichen Beamten und Vertragsbediensteten bei strengster Ahndung untersagt, auf die Gewinnung von Verdachtsgründen oder auf die Überführung eines Verdächtigen dadurch hinzuwirken, daß er zur Unternehmung, Fortsetzung oder Vollendung einer strafbaren Handlung verleitet oder durch insgeheim bestellte Personen zu Geständnissen verlockt wird, die dem Gerichte hinterbracht werden sollen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12030320","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 26. (1) Die Strafgerichte sind berechtigt, zur Durchführung der Strafrechtspflege mit allen Dienststellen der Gebietskörperschaften, mit anderen Körperschaften des öffentlichen Rechtes sowie mit den von ihnen betriebenen Anstalten unmittelbares Einvernehmen durch Ersuchen zu pflegen. Solchen Ersuchen ist mit möglichster Beschleunigung zu entsprechen, oder es sind die entgegenstehenden Hindernisse unverzüglich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
+(2) Ersuchen gemäß Abs. 1, die sich auf Straftaten einer bestimmten Person beziehen, dürfen mit dem Hinweis auf bestehende gesetzliche Verpflichtungen zur Verschwiegenheit oder darauf, daß es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, nur dann abgelehnt werden, wenn entweder diese Verpflichtungen ausdrücklich auch gegenüber Strafgerichten auferlegt sind oder wenn der Beantwortung überwiegende öffentliche Interessen entgegenstehen, die im einzelnen anzuführen und zu begründen sind.
+(3) Die Strafgerichte können sich nach Maßgabe des Auslieferungs- und Rechtshilfegesetzes mit Ersuchen im Sinn der vorstehenden Bestimmungen auch an ausländische Behörden wenden, und zwar auf dem durch zwischenstaatliche Vereinbarungen oder allgemein anerkannte Regeln des Völkerrechtes vorgesehenen Weg.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12030321","since":"1975-12-31"} -->
@@ -231,6 +282,14 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 § 40. (1) Ausgeschlossen von der Verteidigung in der Hauptverhandlung ist, wer als Zeuge zur Hauptverhandlung vorgeladen wurde. Inwiefern im vorausgehenden Verfahren bestimmte Personen deshalb von der Verteidigung auszuschließen seien, weil sie als Zeugen vernommen wurden oder weil ihre Vorladung zur Hauptverhandlung beantragt ist, hat die Ratskammer zu beurteilen.
 (2) Dem Beschuldigten ist auch gestattet, mehrere Verteidiger beizuziehen; doch darf hiedurch keine Vermehrung der für den Angeklagten in der Hauptverhandlung gestatteten Vorträge herbeigeführt werden.
 
+## § 41
+<!-- {"label":"§ 41","id":"NOR12030335","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 41. (1) Bei der Mitteilung der Anklageschrift ist der Beschuldigte über sein Recht, sich eines Verteidigers zu bedienen, zu belehren.
+(2) Ist der Beschuldigte (Angeklagte) außerstande, ohne Beeinträchtigung des für ihn und seine Familie, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhaltes die Kosten der Verteidigung zu tragen, so hat das Gericht auf Antrag des Beschuldigten (Angeklagten) zu beschließen, daß diesem ein Verteidiger beigegeben wird, dessen Kosten der Beschuldigte (Angeklagte) nicht zu tragen hat, wenn und soweit dies im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist. In diesem Sinn ist besonders die Beigebung eines Verteidigers zur Ausführung angemeldeter Rechtsmittel, zur Erhebung des Einspruches gegen die Anklageschrift, für die Hauptverhandlung sowie für den Gerichtstag zur öffentlichen Verhandlung über ein Rechtsmittel erforderlich. Wird für die Hauptverhandlung oder zur Ausführung einer Nichtigkeitsbeschwerde oder Berufung ein solcher Verteidiger beigegeben, so gilt dessen Bestellung auch für das Rechtsmittelverfahren. (BGBl. Nr. 569/1973, Art. III Z. 1)
+(3) Wählt für die Hauptverhandlung vor dem Geschwornen- oder dem Schöffengericht weder der Angeklagte selbst noch sein gesetzlicher Vertreter für ihn einen Verteidiger und wird ihm auch kein Verteidiger nach Abs. 2 beigegeben, so ist ihm von Amts wegen ein Verteidiger beizugeben, dessen Kosten der Angeklagte zu tragen hat, es sei denn, daß die Voraussetzungen für die Beigebung eines Verteidigers nach Abs. 2 vorliegen. Abs. 2 letzter Satz gilt entsprechend. (BGBl. Nr. 423/1974, Art. I Z. 11)
+(4) Abs. 3 gilt für die Hauptverhandlung vor dem Einzelrichter entsprechend, wenn für die Tat, außer in den Fällen der §§ 129 Z. 1 bis 3 und 164 Abs. 3 StGB, eine drei Jahre übersteigende Freiheitsstrafe angedroht ist.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12030336","since":"1975-12-31"} -->
 
@@ -250,6 +309,23 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 § 43a. Beantragt der Beschuldigte (Angeklagte) innerhalb der für die Ausführung eines Rechtsmittels oder für eine sonstige Prozeßhandlung offenstehenden Frist die Beigebung eines Verteidigers (§ 41 Abs. 2), so beginnt diese Frist mit der Zustellung des Bescheides über die Verteidigerbestellung sowie des Aktenstückes an den Verteidiger, das die Frist sonst in Lauf setzt, oder mit der Zustellung des den Antrag abweisenden Beschlusses an den Beschuldigten von neuem zu laufen.
 (BGBl. Nr. 423/1974, Art. I Z. 12)
 
+## § 44
+<!-- {"label":"§ 44","id":"NOR12030339","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 44. (1) Die Bevollmächtigung des gewählten Verteidigers ist durch eine schriftliche Vollmacht darzutun. Erklärt ein in Abwesenheit des Beschuldigten einschreitender Verteidiger, bevollmächtigt zu sein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis. Der einmal bestellte Verteidiger bedarf zur Vornahme einzelner Prozeßhandlungen keiner besonderen Vollmacht, selbst nicht zur Stellung des Antrages auf Wiederaufnahme des Strafverfahrens.
+(2) Der Beschuldigte kann die Verteidigung von dem durch ihn selbst gewählten Verteidiger jederzeit auf einen anderen übertragen. Auch der Auftrag des von Amts wegen bestellten Verteidigers erlischt, sobald der Beschuldigte einen anderen Verteidiger bestellt. Doch darf in solchen Fällen durch den Wechsel in der Person des Verteidigers das Verfahren nicht aufgehalten werden.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12030340","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 45. (1) Auch während der Vorerhebungen und der Voruntersuchung kann sich der Beschuldigte eines Rechtsbeistandes aus der Zahl der Verteidiger zur Wahrnehmung seiner Rechte bei den gerichtlichen Akten, die unmittelbar die Feststellung des Tatbestandes betreffen und keine spätere Wiederholung zulassen, sowie zur Ausführung bestimmter, von ihm angemeldeter Rechtsmittel bedienen.
+(2) Der Untersuchungsrichter hat dem Verteidiger auf Verlangen zu gestatten, in den Amtsräumen des Gerichtes in die Strafakten, mit Ausnahme der Beratungsprotokolle, Einsicht zu nehmen und von ihnen Abschriften herzustellen; der Untersuchungsrichter kann dem Verteidiger statt dessen auch Ablichtungen ausfolgen. Ist der Beschuldigte nicht durch einen Verteidiger vertreten, so stehen diese Rechte des Verteidigers ihm selbst zu, wobei die Akteneinsicht einem in Haft befindlichen Beschuldigten auch in den Amtsräumen des Gefangenenhauses oder der Strafvollzugsanstalt gewährt werden kann. Bis zur Mitteilung der Anklageschrift kann der Untersuchungsrichter einzelne Aktenstücke von der Einsicht- und Abschriftnahme durch Verteidiger oder Beschuldigten ausnehmen, wenn besondere Umstände die Befürchtung rechtfertigen, daß durch eine sofortige Kenntnisnahme von diesen Aktenstücken die Untersuchung erschwert werden könnte. Dem Beschuldigten oder seinem Verteidiger sind auf Verlangen unentgeltliche Abschriften (Ablichtungen) der Augenscheinprotokolle, der Befunde und Gutachten von Sachverständigen, Behörden, Ämtern und Anstalten sowie der Originalurkunden, die Gegenstand der strafbaren Handlung sind, zu übergeben. Dem Verteidiger ist auf sein Verlangen auch eine Ausfertigung des Haftbefehles samt Gründen sowie aller gerichtlichen Entscheidungen auszufolgen, gegen die der Beschuldigte ein Rechtsmittel angemeldet hat.
+(3) Der verhaftete Beschuldigte darf sich mit seinem Verteidiger ohne Beisein einer Gerichtsperson besprechen. Ist der Beschuldigte aber auch oder ausschließlich wegen Verdunkelungsgefahr in Haft, so kann der Untersuchungsrichter selbst bis zur Mitteilung der Anklageschrift der Besprechung mit dem Verteidiger zum Zweck der Überwachung des Gesprächsinhaltes beiwohnen
+- 1. während der ersten vierzehn Tage der gerichtlichen Haft, es sei denn, daß anzunehmen ist, eine als Folge der Besprechung eintretende Beeinträchtigung von Beweismitteln sei auszuschließen, oder
+- 2. wenn auf Grund besonderer Umstände zu befürchten ist, die Besprechung mit dem Verteidiger werde sonst zu einer Beeinträchtigung von Beweismitteln führen, und die Überwachung mit Beschluß angeordnet worden ist.
+(4) Der Untersuchungsrichter darf den Briefverkehr des verhafteten Beschuldigten mit seinem Verteidiger nur unter den im Abs. 3 erwähnten Voraussetzungen überwachen.
+(BGBl. Nr. 273/1971, Art. II Z. 1)
+
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12030342","since":"1975-12-31"} -->
 
@@ -268,6 +344,12 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 - 1. Er kann dem Staatsanwalt und dem Untersuchungsrichter alles an die Hand geben, was zur Überweisung des Beschuldigten oder zur Begründung des Entschädigungsanspruches dienlich ist.
 - 2. Er kann in die Akten, und zwar, falls nicht besondere Gründe entgegenstehen, schon während der Vorerhebungen und der Voruntersuchung Einsicht nehmen.
 - 3. Zur Hauptverhandlung wird der Privatbeteiligte mit dem Beisatze geladen, daß im Falle seines Nichterscheinens die Verhandlung dennoch vor sich gehen werde und daß seine Anträge aus den Akten vorgelesen werden würden. Er kann an den Angeklagten, an Zeugen und Sachverständige Fragen stellen oder, um andere Bemerkungen zu machen, schon während der Verhandlung das Wort erhalten. Am Schlusse der Verhandlung erhält er unmittelbar, nachdem der Staatsanwalt seinen Schlußantrag gestellt und begründet hat, das Wort, um seine Ansprüche auszuführen und zu begründen und die Anträge zu stellen, über die er im Haupterkenntnisse mitentschieden haben will.
+
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR12030344","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 47a. (1) Alle im Strafverfahren tätigen Behörden sind verpflichtet, den Verletzten über seine Rechte im Strafverfahren zu belehren, soweit dies den Umständen nach erforderlich erscheint.
+(2) Alle im Strafverfahren tätigen Behörden haben bei ihren Amtshandlungen wie auch bei der Auskunftserteilung gegenüber Dritten die berechtigten Interessen der durch eine strafbare Handlung verletzten Personen an der Wahrung ihres höchstpersönlichen Lebensbereiches zu beachten. Dies gilt besonders für die Weitergabe von Lichtbildern und die Mitteilung von Angaben zur Person, die zu einem Bekanntwerden ihrer Identität in einem größeren Personenkreis führen können, ohne daß dies durch Zwecke der Strafrechtspflege geboten ist.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12030345","since":"1975-12-31"} -->
@@ -551,6 +633,12 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (2) Bezirksgerichte dagegen haben zwar ebenfalls die zu ihrer Kenntnis kommenden Verbrechen und nicht in ihre Zuständigkeit fallenden Vergehen, soweit sie von Amts wegen zu verfolgen sind, unverweilt dem Staatsanwalt anzuzeigen, zugleich aber, und ohne dessen Anträge abzuwarten, die Vorerhebungen (§ 88 Abs. 1 und 2) zu führen. Untersuchungshandlungen jedoch, durch die die Spuren der strafbaren Handlung verwischt und einer wiederholten Besichtigung entzogen werden könnten, haben sie nur dann vorzunehmen, wenn Gefahr im Verzug ist; außerdem haben sie nur in der zu erstattenden Anzeige auf die Notwendigkeit einer solchen Untersuchungshandlung aufmerksam zu machen und dafür zu sorgen, daß die Spuren der Tat erhalten werden, bis entweder der Untersuchungsrichter oder sein Verlangen um Vornahme der Untersuchungshandlungen eintrifft. (BGBl. Nr. 423/1974, Art. I Z. 27)
 (3) Die über die Vorerhebungen aufgenommenen Protokolle hat das Bezirksgericht mit größter Beschleunigung und, wenn eine Verhaftung vorgenommen worden ist, längstens binnen acht Tagen an den Staatsanwalt einzusenden. Im Fall einer Verhaftung hat der Staatsanwalt längstens binnen drei Tagen nach Einlangen der Akten den Verhafteten außer Verfolgung zu setzen oder seine Anträge wegen der Person und des Verfahrens beim Untersuchungsrichter anzubringen (§ 27 Abs. 2). (BGBl. Nr. 423/1974, Art. I Z. 27)
 
+## § 90
+<!-- {"label":"§ 90","id":"NOR12030389","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 90. (1) Findet der Staatsanwalt nach Prüfung der Anzeige oder der Akten der – nötigenfalls auf seine Veranlassung zu ergänzenden – Vorerhebungen genügende Gründe, wider eine bestimmte Person das Strafverfahren zu veranlassen, so bringt er entweder den Antrag auf Einleitung der Voruntersuchung (§ 91) oder die Anklageschrift ein. Im entgegengesetzten Falle legt er die an ihn gelangte Anzeige mit kurzer Aufzeichnung der ihn dazu bestimmenden Erwägungen zurück und übersendet dem Untersuchungsrichter die Akten der Vorerhebungen mit der Bemerkung, daß er keinen Grund zur weiteren Verfolgung finde. Der Untersuchungsrichter hat in diesem Falle die Vorerhebungen einzustellen und den etwa verhafteten Beschuldigten sofort auf freien Fuß zu setzen.
+(2) Legt der Staatsanwalt eine Anzeige zurück, so hat er Personen, die bereits als der strafbaren Handlung verdächtig vernommen worden sind (§ 38 Abs. 3) oder nach dem Inhalt der Akten sonst von dem gegen sie gerichteten Verdacht Kenntnis erlangt haben, hievon zu verständigen.
+
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12030390","since":"1975-12-31"} -->
 
@@ -657,6 +745,19 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 § 107. (1) Besteht das Protokoll aus mehreren Bogen, so müssen diese sämtlich mit einem Faden zusammengeheftet und die Enden des Fadens mit dem Gerichtssiegel befestigt werden.
 (2) Der Untersuchungsrichter hat ein Tagebuch zu führen, in dem alle Akten der Voruntersuchung genau zu verzeichnen sind.
 
+## § 108
+<!-- {"label":"§ 108","id":"NOR12030407","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 108. (1) Gegen Personen, die sich ungeachtet vorausgegangener Abmahnung bei einer Amtshandlung des Untersuchungsrichters ein ungebührliches oder beleidigendes Betragen zuschulden kommen lassen, kann der Untersuchungsrichter eine Ordnungsstrafe bis zu 10 000 S verhängen. Gegen Rechtsbeistände der Parteien kann eine Geldstrafe nur verhängt werden, wenn sie nicht der Disziplinargewalt einer Standesbehörde unterliegen. (BGBl. Nr. 423/1974, Art. I Z. 33)
+(2) Jede solche Verfügung ist in den Akten ersichtlich zu machen und der Ratskammer sogleich anzuzeigen; dieser kommt die Befugnis zu, die vom Untersuchungsrichter verhängten Strafen auch von Amts wegen aufzuheben oder zu mildern (§ 113).
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR12030408","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**III. Einstellung oder Schließung der Voruntersuchung**
+§ 109. (1) Die Voruntersuchung ist durch Verfügung des Untersuchungsrichters einzustellen, sobald der Ankläger das Begehren nach strafgerichtlicher Verfolgung zurückzieht oder erklärt, daß er keinen Grund zur weiteren gerichtlichen Verfolgung finde (§ 112). (BGBl. Nr. 423/1974, Art. I Z. 34)
+(2) Außerdem kann die Voruntersuchung nur durch Beschluß der Ratskammer oder des Gerichtshofes zweiter Instanz eingestellt werden.
+
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12030409","since":"1975-12-31"} -->
 
@@ -668,6 +769,13 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 <!-- {"label":"§ 111","id":"NOR12030410","since":"1975-12-31"} -->
 
 § 111. Die Voruntersuchung wird geschlossen, sobald die gepflogenen Erhebungen zureichen, um die Anordnung der Hauptverhandlung zu begründen, und zugleich die zur vollständigen Vorführung der Beweismittel in der Hauptverhandlung erforderliche Übersicht über diese Mittel erlangt ist.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR12030411","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 112. (1) Nach Schließung der Voruntersuchung hat der Untersuchungsrichter die Akten dem Staatsanwalt zu übermitteln. Der Staatsanwalt ist verpflichtet (§ 27), binnen vierzehn Tagen nach Empfang der Akten entweder die Anklageschrift beim Untersuchungsrichter einzubringen oder ihm die Akten mit der Erklärung zurückzustellen, daß er keinen Grund zur weiteren gerichtlichen Verfolgung finde.
+(2) Der Privatankläger ist vom Abschlusse der Voruntersuchung mit der Aufforderung zur Einbringung der Anklageschrift binnen vierzehn Tagen und mit der Belehrung in Kenntnis zu setzen, daß die Nichteinhaltung dieser Frist dem Rücktritte von der Anklage gleichkomme (§ 109).
+(3) Innerhalb der zur Einbringung der Anklageschrift bestimmten Frist kann auch der Antrag auf Ergänzung der Voruntersuchung gestellt werden. Wird dieser Antrag abgelehnt, so läuft die neue Frist zur Einbringung der Anklageschrift von der Bekanntmachung des ablehnenden Beschlusses der Ratskammer.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12030412","since":"1975-12-31"} -->
@@ -712,6 +820,12 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 
 § 118. (1) Dem Augenschein ist erforderlichenfalls ein Sachverständiger beizuziehen.
 (2) Zwei Sachverständige sind nur dann beizuziehen, wenn es wegen der Schwierigkeit der Beobachtung oder Begutachtung erforderlich ist.
+
+## § 119
+<!-- {"label":"§ 119","id":"NOR12030418","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 119. (1) Die Wahl der Sachverständigen steht dem Untersuchungsrichter zu. Sind solche für ein bestimmtes Fach beim Gerichte bleibend angestellt, so soll er andere nur dann zuziehen, wenn Gefahr im Verzug ist oder wenn jene durch besondere Verhältnisse abgehalten sind oder im einzelnen Fall als bedenklich erscheinen.
+(2) Wenn ein Sachverständiger der an ihn ergangenen Vorladung nicht Folge leistet oder seine Mitwirkung bei der Vornahme des Augenscheines verweigert, kann der Untersuchungsrichter eine Geldstrafe bis 10 000 S über ihn verhängen. (BGBl. Nr. 423/1974, Art. I Z. 37)
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR12030419","since":"1975-12-31"} -->
@@ -860,10 +974,25 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (3) Außerdem sind bei der Durchsuchung stets ein Protokollführer und zwei Gerichtszeugen beizuziehen.
 (4) Das über die Durchsuchung aufzunehmende Protokoll ist von allen Anwesenden zu unterfertigen. Ist nichts Verdächtiges ermittelt worden, so ist dem Beteiligten auf sein Verlangen eine Bestätigung hierüber zu erteilen.
 
+## § 143
+<!-- {"label":"§ 143","id":"NOR12030442","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**II. Beschlagnahme**
+§ 143. (1) Werden Gegenstände gefunden, die für die Untersuchung von Bedeutung sein können oder dem Verfall oder der Einziehung unterliegen, so sind sie in ein Verzeichnis zu bringen und in gerichtliche Verwahrung oder doch unter gerichtliche Obhut oder in Beschlag zu nehmen (§ 98). (BGBl. Nr. 423/1974, Art. I Z. 41)
+(2) Jedermann ist verpflichtet, solche Gegenstände, insbesondere auch Urkunden, auf Verlangen herauszugeben. Wird die Herausgabe eines Gegenstandes, dessen Innehabung zugestanden oder sonst erwiesen ist, verweigert und läßt sich die Abnahme nicht durch Hausdurchsuchung bewirken, so kann der Besitzer, falls er nicht selbst der strafbaren Handlung verdächtig erscheint oder von der Verbindlichkeit zur Ablegung eines Zeugnisses gesetzlich befreit ist, durch Verhängung einer Beugestrafe bis zu 10 000 S und bei weiterer Weigerung in wichtigen Fällen durch Verhängung einer Beugehaft bis zu sechs Wochen dazu angehalten werden. (BGBl. Nr. 423/1974, Art. I Z. 41)
+
 ## § 144
 <!-- {"label":"§ 144","id":"NOR12030443","since":"1975-12-31"} -->
 
 § 144. Werden bei einer Haus- oder Personsdurchsuchung Gegenstände gefunden, die auf die Begehung einer anderen als der strafbaren Handlung schließen lassen, derentwegen die Durchsuchung vorgenommen wird, so werden sie, wenn jene von Amts wegen zu verfolgen ist, zwar mit Beschlag belegt; es muß jedoch hierüber ein besonderes Protokoll aufgenommen und dieses sofort dem Staatsanwalte mitgeteilt werden. Beantragt dieser nicht die Einleitung des Strafverfahrens, so sind die in Beschlag genommenen Gegenstände unverzüglich zurückzugeben.
+
+## § 144a
+<!-- {"label":"§ 144a","id":"NOR12030444","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 144a. (1) Besteht der Verdacht, daß sich der Beschuldigte durch die Begehung einer strafbaren Handlung unrechtmäßig bereichert hat, und ist anzunehmen, daß diese Bereicherung nach § 20a StGB abgeschöpft werden wird, so hat die Ratskammer auf Antrag des Staatsanwaltes zur Sicherung dieser Abschöpfung eine einstweilige Verfügung zu erlassen, wenn zu befürchten ist, daß andernfalls die Einbringung des Betrages gefährdet oder wesentlich erschwert würde. Für diese einstweilige Verfügung gelten, sofern im folgenden nichts anderes bestimmt ist, die Bestimmungen der Exekutionsordnung über einstweilige Verfügungen sinngemäß.
+(2) Die einstweilige Verfügung kann auch erlassen werden, wenn die Höhe des nach Abs. 1 zu sichernden Betrages noch nicht genau feststeht.
+(3) Gegen den Beschluß, mit dem die einstweilige Verfügung bewilligt oder abgelehnt wird, steht dem Staatsanwalt und dem Beschuldigten die Beschwerde an den Gerichtshof zweiter Instanz zu (§ 114).
+(4) Die einstweilige Verfügung ist aufzuheben, sobald die Voraussetzungen ihrer Erlassung weggefallen sind.
 
 ## § 145
 <!-- {"label":"§ 145","id":"NOR12030445","since":"1975-12-31"} -->
@@ -930,6 +1059,24 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 - 2. Staatsbeamte, wenn sie durch ihr Zeugnis das ihnen obliegende Amtsgeheimnis verletzen würden, insofern sie dieser Verschwiegenheitspflicht nicht durch ihre Vorgesetzten entbunden sind;
 - 3. Personen, die zur Zeit, in der sie das Zeugnis ablegen sollen, wegen ihrer Leibes- oder Gemütsbeschaffenheit außerstande sind, die Wahrheit anzugeben.
 
+## § 152
+<!-- {"label":"§ 152","id":"NOR12030454","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 152. (1) Von der Verbindlichkeit zur Ablegung eines Zeugnisses sind befreit:
+- 1. Die Angehörigen des Beschuldigten (§ 72 StGB), wobei die durch eine Ehe begründete Eigenschaft einer Person als Angehöriger aufrecht bleibt, auch wenn die Ehe nicht mehr besteht; (BGBl. Nr. 423/1974, Art. I Z. 44)
+- 2. Verteidiger über das, was ihnen in dieser Eigenschaft vom Beschuldigten anvertraut worden ist, und Rechtsanwälte, Notare und Wirtschaftstreuhänder über das, was ihnen in dieser Eigenschaft von ihrem Vollmachtgeber anvertraut worden ist; (BGBl. Nr. 143/1972, Art. I Z. 1)
+- 3. jedermann darüber, wie er sein Wahl- oder Stimmrecht ausgeübt hat, wenn dessen Ausübung gesetzlich für geheim erklärt ist.
+(2) Steht eine als Zeuge vorgeladene Person nur zu einem von mehreren Beschuldigten in einem der vorstehend erwähnten Verhältnisse, so kann sie sich des Zeugnisses hinsichtlich der anderen nur dann entschlagen, wenn eine Sonderung der Aussagen, die die anderen betreffen, nicht möglich ist.
+(3) Der Untersuchungsrichter hat die unter Abs. 1 Z. 1 bezeichneten Personen, wenn sie als Zeugen vorgerufen werden, vor ihrer Vernehmung oder doch, sobald ihm ihr Verhältnis zum Beschuldigten bekannt wird, über ihr Recht, sich des Zeugnisses zu entschlagen, zu belehren und ihre darüber abgegebene Erklärung in das Protokoll aufzunehmen. Hat der Zeuge auf sein Recht, sich des Zeugnisses zu entschlagen, nicht ausdrücklich verzichtet, so ist seine Aussage nichtig.
+
+## § 153
+<!-- {"label":"§ 153","id":"NOR12030455","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 153. (1) Wenn die Ablegung des Zeugnisses oder die Beantwortung einer Frage für den Zeugen oder einen seiner Angehörigen (§ 152 Abs. 1 Z. 1) Schande oder die Gefahr strafgerichtlicher Verfolgung oder eines unmittelbaren und bedeutenden vermögensrechtlichen Nachteils mit sich brächte, und er deshalb das Zeugnis verweigert, so soll er nur zum Zeugnis verhalten werden, wenn dies wegen der besonderen Bedeutung seiner Aussage unerläßlich ist.
+(2) Eine durch eine strafbare Handlung in ihrer Geschlechtssphäre verletzte Person kann die Beantwortung von Fragen nach Umständen aus ihrem höchstpersönlichen Lebensbereich sowie nach Einzelheiten der strafbaren Handlung, deren Schilderung sie für unzumutbar hält, verweigern. In diesem Fall ist nach Abs. 1 vorzugehen.
+(3) Sobald sich Anhaltspunkte für die Möglichkeit einer Zeugnisverweigerung nach Abs. 1 oder 2 zeigen, hat der Untersuchungsrichter den Zeugen hierüber zu belehren.
+(BGBl. Nr. 423/1974, Art. I Z. 45)
+
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12030456","since":"1975-12-31"} -->
 
@@ -951,10 +1098,31 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 § 158. (1) Steht die zu vernehmende Person in einem öffentlichen Amt oder Dienst und muß zur Wahrung der öffentlichen Sicherheit oder anderer öffentlicher Interessen eine Stellvertretung während ihrer Verhinderung eintreten, so ist der unmittelbare Vorgesetzte von deren Vorladung gleichzeitig zu benachrichtigen.
 (2) Diese Vorschrift hat auch dann zu gelten, wenn Angestellte von Eisenbahnen und Dampfschiffen, Berg-, Hütten-, Hammer- und Walzwerksarbeiter, im Bundes-, Landes- oder Gemeindedienste stehende Sanitätspersonen, im öffentlichen oder Privatforstdienste stehende Personen vorzuladen sind.
 
+## § 159
+<!-- {"label":"§ 159","id":"NOR12030461","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 159. Wenn ein Zeuge der ihm zugestellten Vorladung nicht Folge leistet, so ist er neuerlich unter Androhung einer Geldstrafe bis zu 10 000 S für den Fall des Nichterscheinens und unter der weiteren Drohung vorzuladen, daß ein Vorführungsbefehl gegen ihn werde erlassen werden. Bleibt der Zeuge ohne gültige Entschuldigungsgründe dennoch aus, so hat der Untersuchungsrichter die Geldstrafe wider ihn zu verhängen und den Vorführungsbefehl auszufertigen. In dringenden Fällen kann der Untersuchungsrichter schon nach dem ersten nicht gerechtfertigten Ausbleiben gegen ihn einen Vorführungsbefehl erlassen. Die Kosten der Vorführung hat der Zeuge zu vergüten.
+(BGBl. Nr. 423/1974, Art. I Z. 46)
+
+## § 160
+<!-- {"label":"§ 160","id":"NOR12030462","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 160. Erscheint der Zeuge, verweigert er aber ohne gesetzlichen Grund, ein Zeugnis abzulegen oder den Zeugeneid zu leisten, so kann ihn der Untersuchungsrichter durch Verhängung einer Beugestrafe bis zu 10 000 S und bei weiterer Weigerung in wichtigen Fällen durch Verhängung einer Beugehaft bis zu sechs Wochen dazu anhalten, ohne daß deshalb die Fortsetzung oder Beendigung der Voruntersuchung aufgehalten werden muß.
+(BGBl. Nr. 423/1974, Art. I Z. 47)
+
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12030463","since":"1975-12-31"} -->
 
 § 161. Die Mitglieder der Gendarmerie und Sicherheitswache sind, wenn sie als Zeugen zu vernehmen sind, immer wie Personen aus dem Zivilstande zu behandeln. Die Vorladungen an sie sind jedoch nur den selbständigen Kommandanten unmittelbar, den übrigen Mitgliedern dieser Körper aber immer durch ihre Vorgesetzten zuzustellen; diesen obliegt es, das Erscheinen des Vorgeladenen vor dem Gericht anzuordnen.
+
+## § 162
+<!-- {"label":"§ 162","id":"NOR12030464","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 162. (1) Jeder Zeuge wird vom Untersuchungsrichter in der Regel ohne Beisein des Anklägers, des Privatbeteiligten, des Beschuldigten oder anderer Zeugen einzeln vernommen. Unmündige, psychisch Kranke oder geistig Behinderte werden, soweit es in ihrem Interesse zweckmäßig ist, im Beisein einer Person ihres Vertrauens vernommen.
+(2) Eine durch eine strafbare Handlung in ihrer Geschlechtssphäre verletzte Person hat das Recht auf Anwesenheit einer Person ihres Vertrauens bei der Vernehmung.
+(3) Besteht auf Grund bestimmter Tatsachen die Wahrscheinlichkeit, daß das Protokoll über die Vernehmung des Zeugen in der Hauptverhandlung gemäß § 252 Abs. 1 Z. 1 zu verlesen sein wird, so hat der Untersuchungsrichter dem Ankläger, dem Privatbeteiligten, dem Beschuldigten und seinem Verteidiger Gelegenheit zu geben, sich an der Vernehmung zu beteiligen und Fragen an den Zeugen zu stellen (§ 249).
+(4) Von der nach Abs. 2 einzuräumenden Gelegenheit zur Beteiligung an der Vernehmung kann im Interesse der Untersuchung, insbesondere wenn durch die Beteiligung eine erhebliche Verzögerung des Verfahrens oder eine Erschwerung der Wahrheitsfindung zu besorgen wäre, von vornherein oder zeitweise Abstand genommen werden. In diesem Fall ist den Parteien Gelegenheit zu geben, den wesentlichen Inhalt der in ihrer Abwesenheit abgelegten Aussage zu erfahren.
+(BGBl. Nr. 423/1974, Art. I Z. 48)
 
 ## § 163
 <!-- {"label":"§ 163","id":"NOR12030465","since":"1975-12-31"} -->
@@ -970,6 +1138,12 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 <!-- {"label":"§ 165","id":"NOR12030467","since":"1975-12-31"} -->
 
 § 165. Der Zeuge ist vor seiner Vernehmung zu ermahnen, daß er auf die an ihn zu richtenden Fragen nach seinem besten Wissen und Gewissen die reine Wahrheit anzugeben, nichts zu verschweigen und seine Aussage so abzulegen habe, daß er sie erforderlichenfalls eidlich bekräftigen könne.
+
+## § 166
+<!-- {"label":"§ 166","id":"NOR12030468","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 166. (1) Sodann ist der Zeuge um Vor- und Familiennamen, Geburtsdatum, Beruf, Wohnort und erforderlichenfalls über andere persönliche Verhältnisse, insbesondere über sein Verhältnis zum Beschuldigten oder zu anderen bei der Untersuchung Beteiligten zu befragen. (BGBl. Nr. 423/1974, Art. I Z. 49)
+(2) Fragen nach allfälligen strafgerichtlichen Verfahren gegen den Zeugen und nach deren Ausgang sowie Fragen nach Umständen aus dem höchstpersönlichen Lebensbereich des Zeugen dürfen nicht gestellt werden, es sei denn, daß dies nach den besonderen Umständen des Falles unumgänglich notwendig erscheint.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12030469","since":"1975-12-31"} -->
@@ -1064,6 +1238,40 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 § 179. (1) Jeder dem Gericht Eingelieferte oder auf Befehl des Untersuchungsrichters Vorgeführte ist durch den Untersuchungsrichter binnen vierundzwanzig Stunden zu vernehmen. Ist dies nicht möglich, so kann der Beschuldigte zwar einstweilen in Verwahrung behalten werden, es ist jedoch seine Vernehmung so bald als möglich, und zwar längstens innerhalb dreier Tage einzuleiten und der Grund, warum sie nicht früher stattfinden konnte, im Protokoll anzumerken.
 (2) Nach der Vernehmung hat der Untersuchungsrichter sofort zu beschließen, ob der Beschuldigte wieder auf freien Fuß gestellt oder ob über ihn die Untersuchungshaft verhängt wird. Beschwert sich der Beschuldigte gegen die Verhängung der Untersuchungshaft, so ist nach § 194 Abs. 2 vorzugehen. Der Beschluß, daß der Beschuldigte wieder auf freien Fuß gestellt wird, bedarf auch dann nicht einer Entscheidung der Ratskammer (§§ 94, 97 Abs. 1), wenn der Staatsanwalt die Verhängung der Untersuchungshaft beantragt hat. Der Beschluß des Untersuchungsrichters ist dem Staatsanwalt binnen 24 Stunden zuzustellen; über Beschwerden dagegen ist ohne Verzug nach § 113 zu entscheiden. Den Beschwerden gegen die in diesem Absatz bezeichneten Beschlüsse kommt aufschiebende Wirkung nicht zu.
 
+## § 180
+<!-- {"label":"§ 180","id":"NOR12030482","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 180. (1) Die Untersuchungshaft darf nur verhängt werden, wenn der Beschuldigte dringend verdächtig ist, ein bestimmtes Verbrechen oder Vergehen begangen zu haben, einer der in den Abs. 2 oder 7 angeführten Haftgründe vorliegt und der Beschuldigte durch den Untersuchungsrichter bereits zur Sache und zu den Voraussetzungen der Untersuchungshaft vernommen worden ist.
+(2) Die Verhängung der Untersuchungshaft setzt abgesehen von den Fällen des Abs. 7 voraus, daß auf Grund bestimmter Tatsachen die Gefahr besteht, der Beschuldigte werde auf freiem Fuße
+- 1. wegen der Größe der ihm mutmaßlich bevorstehenden Strafe oder aus anderen Gründen flüchten oder sich verborgen halten (Fluchtgefahr),
+- 2. Zeugen, Sachverständige oder Mitbeschuldigte zu beeinflussen, die Spuren der Tat zu beseitigen oder sonst die Ermittlung der Wahrheit zu erschweren versuchen (Verdunkelungsgefahr) oder
+- 3. ungeachtet des gegen ihn geführten Strafverfahrens
+  - a) eine strafbare Handlung mit schweren Folgen begehen, die gegen dasselbe Rechtsgut gerichtet ist wie die ihm angelastete strafbare Handlung mit schweren Folgen;
+  - b) eine strafbare Handlung mit nicht bloß leichten Folgen begehen, die gegen dasselbe Rechtsgut gerichtet ist wie die ihm angelastete strafbare Handlung, wenn er entweder wegen einer solchen strafbaren Handlung bereits verurteilt worden ist oder wenn ihm nunmehr wiederholte oder fortgesetzte Handlungen angelastet werden;
+  - c) eine strafbare Handlung begehen, die ebenso wie die ihm angelastete strafbare Handlung gegen dasselbe Rechtsgut gerichtet ist wie die strafbaren Handlungen, derentwegen er bereits zweimal verurteilt worden ist;
+  - d) die ihm angelastete versuchte oder angedrohte Tat (§ 74 Z 5 StGB) ausführen.
+(3) Fluchtgefahr ist jedenfalls nicht anzunehmen, wenn der Beschuldigte einer strafbaren Handlung verdächtig ist, die nicht strenger als mit fünfjähriger Freiheitsstrafe bedroht ist, er sich in geordneten Lebensverhältnissen befindet und einen festen Wohnsitz im Inland hat, es sei denn, daß er bereits Anstalten zur Flucht getroffen hat. Bei Beurteilung des Haftgrundes nach Abs. 2 Z 3 ist zu berücksichtigen, inwieweit eine Minderung der dort bezeichneten Gefahr dadurch eingetreten ist, daß sich die Verhältnisse, unter denen die dem Beschuldigten angelastete Tat begangen worden ist, geändert haben.
+(4) Die Untersuchungshaft darf nicht verhängt oder aufrechterhalten werden, wenn die Haftzwecke auch durch eine gleichzeitige Strafhaft oder Haft anderer Art erreicht werden können, eine Untersuchungshaft aus den Gründen des Abs. 2 auch dann nicht, wenn die Haftzwecke durch Anwendung eines oder mehrerer gelinderer Mittel (Abs. 5) erreicht werden können. Wird von der Verhängung oder Aufrechterhaltung der Untersuchungshaft wegen einer gleichzeitigen Strafhaft Abstand genommen, so hat der Untersuchungsrichter die Abweichungen vom Vollzug der Strafhaft zu verfügen, die für die Zwecke der Untersuchung unentbehrlich sind.
+(5) Als gelindere Mittel sind anwendbar:
+- 1. das Gelöbnis, bis zur rechtskräftigen Beendigung des Strafverfahrens weder zu flüchten noch sich verborgen zu halten noch sich ohne Genehmigung des Untersuchungsrichters von seinem Aufenthaltsort zu entfernen;
+- 2. das Gelöbnis, keinen Versuch zu unternehmen, die Untersuchung zu vereiteln;
+- 3. die Weisung, an einem bestimmten Ort, bei einer bestimmten Familie zu wohnen, eine bestimmte Wohnung, bestimmte Orte oder einen bestimmten Umgang zu meiden, sich alkoholischer Getränke oder anderer berauschender Mittel zu enthalten oder einer geregelten Arbeit nachzugehen;
+- 4. die Weisung, jeden Wechsel des Aufenthaltsortes anzuzeigen oder sich in bestimmten Zeitabständen bei Gericht oder einer anderen Stelle zu melden;
+- 5. die vorübergehende Abnahme der Reisepapiere;
+- 6. die vorübergehende Abnahme der zur Führung eines Fahrzeuges nötigen Papiere;
+- 7. die Leistung einer Sicherheit nach den §§ 190 bis 192;
+- 8. die vorläufige Bestellung eines Bewährungshelfers nach § 197a.
+(6) Können die Haftzwecke durch die gleichzeitige Strafhaft oder Haft anderer Art oder die Anwendung gelinderer Mittel nicht erreicht werden, oder würde die Untersuchung durch die Aufrechterhaltung der Strafhaft oder der Haft anderer Art wesentlich erschwert, so ist vom Untersuchungsrichter die Untersuchungshaft zu verhängen. Damit tritt im Falle der Strafhaft eine Unterbrechung des Strafvollzuges ein.
+(7) Wenn es sich um ein Verbrechen handelt, bei dem nach dem Gesetz auf mindestens zehnjährige Freiheitsstrafe zu erkennen ist, muß die Untersuchungshaft verhängt werden, es sei denn, daß auf Grund bestimmter Tatsachen anzunehmen ist, das Vorliegen aller im Abs. 2 angeführten Haftgründe sei auszuschließen. (BGBl. Nr. 423/1974, Art. I Z. 52)
+(8) Der Beschluß des Untersuchungsrichters auf Verhängung der Untersuchungshaft ist samt Begründung dem Beschuldigten sofort zu eröffnen; die Eröffnung ist im Protokoll zu vermerken. Der begründete Beschluß ist dem Beschuldigten binnen 24 Stunden auch schriftlich zuzustellen; ein Verzicht auf die Zustellung ist ohne Wirkung. In der Begründung sind insbesondere auch die bestimmten Tatsachen anzugeben, auf Grund derer das Gericht das Vorliegen eines oder mehrerer der im Abs. 2 angeführten Haftgründe angenommen hat. Eine weitere Abschrift des Beschlusses auf Verhängung der Untersuchungshaft ist unverzüglich dem Gefangenenhaus zu übermitteln.
+(BGBl. Nr. 273/1971, Art. II Z. 6)
+
+## § 181
+<!-- {"label":"§ 181","id":"NOR12030483","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 181. Begibt sich der Untersuchungsrichter gleich nach Verübung eines Verbrechens oder Vergehens an Ort und Stelle, um den Tatbestand zu erheben, so kann er jedem, bei dem er es notwendig findet, verbieten, während desselben oder auch noch während des folgenden Tages seinen Aufenthaltsort zu verlassen. Der Untersuchungsrichter kann über Personen, die diesem Befehle zuwiderhandeln, nach den Umständen des Falles eine Geldstrafe bis zu 10 000 S oder eine Freiheitsstrafe bis zu acht Tagen verhängen.
+(BGBl. Nr. 273/1971, Art. II Z. 7; BGBl. Nr. 423/1974, Art. I Z. 53)
+
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12030484","since":"1983-07-01","amended_by":"BGBl. Nr. 168/1983"} -->
 
@@ -1107,6 +1315,13 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (2) Der Briefverkehr unterliegt keinen Beschränkungen, es sei denn, daß durch den außerordentlichen Umfang des Briefverkehrs eines Untersuchungshäftlings die Überwachung beeinträchtigt wird. In diesem Fall sind diejenigen Beschränkungen anzuordnen, die für eine einwandfreie Überwachung notwendig sind. Schreiben, von denen eine Beeinträchtigung des Haftzweckes zu befürchten ist, sind zurückzuhalten, soweit sich nicht aus den Bestimmungen der §§ 88 und 90 Abs. 4 des Strafvollzugsgesetzes über den schriftlichen Verkehr mit Behörden und Rechtsbeiständen etwas anderes ergibt. Schreiben der Untersuchungshäftlinge, die den Verdacht erwecken, daß durch sie eine nicht bloß auf Begehren eines Beteiligten zu untersuchende strafbare Handlung begangen wird, sind stets zurückzuhalten, es sei denn, daß sie an einen inländischen allgemeinen Vertretungskörper, ein inländisches Gericht oder eine andere inländische Behörde oder an die Europäische Kommission für Menschenrechte gerichtet sind.
 (3) Die Untersuchungshäftlinge dürfen Besuche innerhalb der Amtszeit so oft und in dem zeitlichen Ausmaß empfangen, als die erforderliche Überwachung ohne Beeinträchtigung des Dienstes und der Ordnung in der Anstalt möglich ist. Es darf den Untersuchungshäftlingen jedoch in keinem Fall verwehrt werden, mindestens zweimal in jeder Woche einen Besuch in der Dauer von einer Viertelstunde zu empfangen.
 
+## § 188
+<!-- {"label":"§ 188","id":"NOR12030490","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 188. (1) Die Entscheidung darüber, mit welchen Personen die Untersuchungshäftlinge schriftlich verkehren und welche Besuche sie empfangen dürfen, die Überwachung des Briefverkehrs und der Besuche sowie alle übrigen Anordnungen und Entscheidungen, die sich auf den Verkehr der Untersuchungshäftlinge mit der Außenwelt (§§ 86 bis 100 des Strafvollzugsgesetzes) beziehen, stehen, mit Ausnahme der Überwachung der Paketsendungen, dem Untersuchungsrichter zu. Von der Überwachung des Briefverkehrs darf nur insoweit abgesehen werden, als davon keine Beeinträchtigung des Haftzweckes zu befürchten ist. (BGBl. Nr. 423/1974, Art. I Z. 57)
+(2) Die Entscheidungen nach § 16 Abs. 2 Z. 2, 4 und 5 des Strafvollzugsgesetzes stehen der Ratskammer zu. (BGBl. Nr. 423/1974, Art. I Z. 57)
+(3) Im übrigen stehen alle Anordnungen und Entscheidungen hinsichtlich der Anhaltung in Untersuchungshaft dem Anstaltsleiter oder den von diesem dazu bestellten Vollzugsbediensteten zu. Vor jeder Entscheidung nach § 186 Abs. 3 erster Satz, Abs. 4 und Abs. 5 erster Satz, ist eine Äußerung des Untersuchungsrichters einzuholen. Die von den Untersuchungshäftlingen begangenen Ordnungswidrigkeiten sind dem Untersuchungsrichter mitzuteilen. Das gleiche gilt von Vorfällen, von denen eine Beeinträchtigung der Haftzwecke zu befürchten ist.
+
 ## § 189
 <!-- {"label":"§ 189","id":"NOR12030491","since":"1975-12-31"} -->
 
@@ -1128,6 +1343,14 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (3) Dieses Erkenntnis ist, sobald es rechtskräftig geworden ist, gleich jedem Urteil exekutionsfähig. Die verfallenen Sicherheitsbeträge sind an die Bundeskasse abzuführen; doch hat der durch die strafbare Handlung Geschädigte das Recht, zu verlangen, daß vor allem seine Entschädigungsansprüche daraus befriedigt werden.
 (BGBl. Nr. 273/1971, Art. II Z. 9)
 
+## § 192
+<!-- {"label":"§ 192","id":"NOR12030494","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 192. (1) Wenn der Beschuldigte nach gestatteter Freilassung Anstalten zur Flucht trifft oder wenn neue Umstände vorkommen, die seine Verhaftung erfordern, so ist er ungeachtet der Sicherheitsleistung zu verhaften; ist er in diesen Fällen verhaftet worden, so wird die Kautions- oder Bürgschaftssumme frei.
+(2) Dasselbe ist der Fall, sobald das Strafverfahren durch Einstellung oder durch Endurteil rechtskräftig beendet ist, bei Verurteilung zu einer nicht bedingt nachgesehenen Freiheitsstrafe aber erst, sobald der Verurteilte die Strafe angetreten hat.
+(3) Über die Freigabe der Kautions- oder Bürgschaftssumme entscheidet der Untersuchungsrichter, nach rechtskräftiger Versetzung in den Anklagestand oder Anordnung der Hauptverhandlung vor dem Einzelrichter aber der Vorsitzende (Einzelrichter).
+(BGBl. Nr. 273/1971, Art. II Z. 9; BGBl. Nr. 423/1974, Art. I Z. 60)
+
 ## § 193
 <!-- {"label":"§ 193","id":"NOR12030495","since":"1983-07-01","amended_by":"BGBl. Nr. 168/1983"} -->
 
@@ -1138,6 +1361,15 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (5) Die zeitliche Beschränkung der auch oder ausschließlich aus einem anderen Grund als dem der Verdunkelungsgefahr verhängten Untersuchungshaft entfällt mit dem Beginn der Hauptverhandlung.
 (6) Muß ein in Vollziehung der vorstehenden Bestimmungen aus der Untersuchungshaft entlassener Beschuldigter zum Zwecke der Durchführung der Hauptverhandlung neuerlich in Haft genommen werden, so darf dies jeweils höchstens für die Dauer von weiteren sechs Wochen geschehen.
 (BGBl. Nr. 273/1971, Art. II Z. 11; BGBl. Nr. 423/1974, Art. I Z. 61)
+
+## § 194
+<!-- {"label":"§ 194","id":"NOR12030496","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 194. (1) Sind der Untersuchungsrichter und der Staatsanwalt übereinstimmend der Meinung, daß die Voraussetzungen der Untersuchungshaft nach § 180 Abs. 2 Z. 1 bis 3 oder Abs. 7 weggefallen sind oder daß mit gelinderen Mitteln nach § 180 Abs. 5 Z. 1 bis 6 oder 8 das Auslangen gefunden werden kann, so hat der Untersuchungsrichter sogleich die Enthaftung des Untersuchungsgefangenen zu verfügen. Sind der Untersuchungsrichter und der Staatsanwalt übereinstimmend der Meinung, daß das gelindere Mittel nach § 180 Abs. 5 Z. 7 angewendet werden soll, so hat der Untersuchungsrichter unverzüglich bei der Ratskammer eine Entscheidung über die Höhe der Sicherheitsleistung zu beantragen (§ 94) und nach Vorliegen dieser Entscheidung sogleich die Enthaftung gegen Sicherheitsleistung und Gelöbnis zu verfügen. Bestehen Meinungsverschiedenheiten zwischen Untersuchungsrichter und Staatsanwalt nur in Ansehung der Art oder des Umfanges der anzuwendenden gelinderen Mittel, so ist gleichfalls vor der Enthaftung die Entscheidung der Ratskammer einzuholen. Schließlich ist die Entscheidung der Ratskammer auch einzuholen, wenn der Untersuchungsrichter entgegen der Ansicht des Staatsanwaltes der Meinung ist, daß die Voraussetzungen der Untersuchungshaft nach § 180 Abs. 2 Z. 1 bis 3 oder Abs. 7 weggefallen sind oder daß mit gelinderen Mitteln nach § 180 Abs. 5 Z. 1 bis 8 das Auslangen gefunden werden kann. In allen vorstehend angeführten Fällen macht es keinen Unterschied, ob ein Antrag auf Aufhebung der Untersuchungshaft (Enthaftungsantrag) vorliegt oder nicht.
+(2) Über Enthaftungsanträge, über die nicht nach Abs. 1 entschieden werden kann, sowie über Beschwerden gegen die Verhängung der Untersuchungshaft durch den Untersuchungsrichter ist ohne Verzug bei einer Haftprüfungsverhandlung zu entscheiden.
+(3) Eine Haftprüfungsverhandlung ist von Amts wegen durchzuführen, wenn nicht ohnedies nach Abs. 2 eine solche Verhandlung stattfinden muß und die Untersuchungshaft schon zwei Monate gedauert hat, ohne daß eine solche Verhandlung durchgeführt worden ist. Auf die von Amts wegen durchzuführende Haftprüfungsverhandlung kann der Beschuldigte verzichten, sobald er einen Verteidiger hat.
+(4) Sobald der Beschuldigte rechtskräftig in den Anklagestand versetzt oder die Hauptverhandlung vor dem Einzelrichter angeordnet worden ist, sind Haftprüfungsverhandlungen nicht mehr durchzuführen. Über die Aufrechterhaltung der Haft entscheidet außerhalb einer Hauptverhandlung die Ratskammer in nichtöffentlicher Sitzung.
+(BGBl. Nr. 273/1971, Art. II Z. 11; BGBl. Nr. 423/1974, Art. I Z. 62)
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR12030497","since":"1975-12-31"} -->
@@ -1164,6 +1396,14 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 
 § 197. Über die Aufhebung der Anwendung gelinderer Mittel entscheidet der Untersuchungsrichter. Sind der Untersuchungsrichter und der Staatsanwalt hierüber aber verschiedener Meinung, so entscheidet die Ratskammer in nichtöffentlicher Sitzung.
 (BGBl. Nr. 273/1971, Art. II Z. 11)
+
+## § 197a
+<!-- {"label":"§ 197a","id":"NOR12030500","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**V. Vorläufige Bewährungshilfe**
+§ 197a. (1) Ist es dringend geboten, die Lebensführung eines Beschuldigten zu überwachen, Versuchungen von ihm fernzuhalten und ihm zu einer Lebensführung und zu einer Einstellung zu verhelfen, die Gewähr für sein Wohlverhalten bieten, so kann der Untersuchungsrichter dem Beschuldigten mit dessen Zustimmung einen Bewährungshelfer bestellen.
+(2) Hat der Beschuldigte einen gesetzlichen Vertreter, so ist der Beschluß über die vorläufige Bestellung eines Bewährungshelfers auch diesem zuzustellen (§ 113).
+(3) Die vorläufige Bewährungshilfe endet spätestens mit der rechtskräftigen Beendigung des Strafverfahrens. Im übrigen gelten die Bestimmungen über die Bewährungshilfe dem Sinne nach.
 
 ## § 198
 <!-- {"label":"§ 198","id":"NOR12030501","since":"1975-12-31"} -->
@@ -1266,6 +1506,18 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 
 § 212. Wenn der Gerichtshof zweiter Instanz dafür hält, daß zur Vornahme der Hauptverhandlung ein anderes Gericht seines Sprengels zuständig ist, so verweist er diese dahin und erkennt zugleich in der Sache selbst. Erachtet er dagegen die Zuständigkeit eines im Sprengel eines anderen Gerichtshofes zweiter Instanz liegenden Gerichtes als begründet, so spricht er seine eigene Nichtzuständigkeit aus und übersendet die Akten zur weiteren Entscheidung dem zuständigen Gerichtshofe zweiter Instanz.
 
+## § 213
+<!-- {"label":"§ 213","id":"NOR12030516","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 213. (1) Erachtet der Gerichtshof zweiter Instanz, daß der Anklage einer der folgenden Gründe entgegenstehe:
+- 1. daß die dem Beschuldigten zur Last gelegte Tat keine zur Zuständigkeit der Gerichte gehörige strafbare Handlung begründe;
+- 2. daß es an genügenden Gründen fehle, den Beschuldigten der Tat für verdächtig zu halten;
+- 3. daß Umstände vorliegen, durch die die Strafbarkeit der Tat aufgehoben oder die Verfolgung wegen der Tat ausgeschlossen ist;
+- 4. daß der nach dem Gesetz erforderliche Antrag eines hiezu Berechtigten fehle –
+so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge gegeben und das Verfahren eingestellt. (BGBl. Nr. 423/1974, Art. I Z. 65)
+(2) Betrifft dieser Ausspruch nicht alle Anklagepunkte, so verfügt der Gerichtshof zugleich, daß die Punkte, über die er ergangen ist, aus der Anklageschrift zu entfallen haben.
+(3) Kommt der Grund, dessentwegen der Anklage keine Folge gegeben wird, auch einem Mitangeklagten zustatten, der keinen Einspruch erhoben hat, so geht der Gerichtshof so vor, als ob ein solcher Einspruch vorläge.
+
 ## § 214
 <!-- {"label":"§ 214","id":"NOR12030517","since":"1975-12-31"} -->
 
@@ -1356,6 +1608,28 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 § 227. (1) Tritt der Ankläger vor Beginn der Hauptverhandlung von der Anklage zurück, so stellt der Vorsitzende das Verfahren ein und widerruft die Anordnung der Hauptverhandlung.
 (2) Haben nach der Versetzung in den Anklagestand noch gerichtliche Erhebungen stattgefunden, so hat der Ankläger das Recht, vor Beginn der Hauptverhandlung die von ihm eingebrachte Anklageschrift unter gleichzeitiger Einbringung einer neuen zurückzuziehen. Mit der neuen Anklageschrift ist sodann nach Vorschrift des XVI. Hauptstückes vorzugehen; wegen der Haft des Angeklagten ist aber von der Ratskammer sogleich die nötige Verfügung zu treffen.
 
+## § 228
+<!-- {"label":"§ 228","id":"NOR12030532","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**XVIII. Hauptstück**
+**Von der Hauptverhandlung vor den Gerichtshöfen erster Instanz und von den Rechtsmitteln gegen deren Urteile**
+**I. Hauptverhandlung und Urteil**
+**1. Öffentlichkeit der Hauptverhandlung**
+§ 228. (1) Die Hauptverhandlung ist öffentlich bei sonstiger Nichtigkeit. Es ist nur erwachsenen und unbewaffneten Personen gestattet, als Zuhörer bei der Hauptverhandlung zu erscheinen. Doch darf Personen, die wegen ihres öffentlichen Dienstes zum Tragen einer Waffe verpflichtet sind, der Zutritt nicht verweigert werden.
+(2) Das Gericht soll dahin wirken, daß die Öffentlichkeit der Hauptverhandlung möglichst nicht zu einem Bekanntwerden der Identität der durch eine strafbare Handlung in ihrer Geschlechtssphäre verletzten Person in einem größeren Personenkreis führt. Die Aufnahme von Lichtbildern solcher Personen während der Hauptverhandlung ist zu untersagen.
+
+## § 229
+<!-- {"label":"§ 229","id":"NOR12030533","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 229. (1) Die Öffentlichkeit einer Hauptverhandlung darf nur aus Gründen der Sittlichkeit oder der öffentlichen Ordnung ausgeschlossen werden. Der Gerichtshof verfügt diese Ausschließung von Amts wegen oder auf den Antrag des Anklägers oder des Angeklagten nach darüber gepflogener geheimer Verhandlung und Beratung mit Beschluß. Der Beschluß ist samt Gründen in öffentlicher Sitzung zu verkünden und im Verhandlungsprotokoll zu beurkunden. Gegen den Beschluß ist kein abgesondertes Rechtsmittel zulässig.
+(2) Vor der Erörterung von Umständen aus dem persönlichen Lebens- oder dem Geheimnisbereich, insbesondere des Angeklagten oder eines Zeugen, hat der Gerichtshof bei Überwiegen schutzwürdiger Interessen die Öffentlichkeit von Amts wegen oder auf Antrag auszuschließen. Für einen solchen Beschluß gilt im übrigen Abs. 1 entsprechend.
+
+## § 230
+<!-- {"label":"§ 230","id":"NOR12030534","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 230. (1) Nach der öffentlichen Verkündung dieses Beschlusses müssen sich alle Zuhörer entfernen.
+(2) Nur die durch die strafbare Handlung in ihren Rechten Verletzten, wirklich angestellte Richter, die Konzeptsbeamten der Staatsanwaltschaft und des Bundesministeriums für Justiz und die in der Verteidigerliste eingetragenen Personen dürfen niemals ausgeschlossen werden. Sowohl der Angeklagte als auch der Privatbeteiligte oder Privatankläger kann verlangen, daß der Zutritt drei Personen seines Vertrauens gestattet werde. § 162 Abs. 1 zweiter Satz und Abs. 2 sind dem Sinne nach anzuwenden.
+
 ## § 230a
 <!-- {"label":"§ 230a","id":"NOR12030535","since":"1975-12-31"} -->
 
@@ -1376,10 +1650,31 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (3) Er vernimmt den Angeklagten und die Zeugen und bestimmt die Reihenfolge, in der die Personen zu sprechen haben, die das Wort verlangen.
 (4) Wenn mehrere Anklagepunkte vorliegen, kann er verfügen, daß über jeden oder über einzelne davon abgesondert zu verhandeln sei.
 
+## § 233
+<!-- {"label":"§ 233","id":"NOR12030538","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 233. (1) Dem Vorsitzenden liegt die Erhaltung der Ruhe und Ordnung und des der Würde des Gerichtes entsprechenden Anstandes im Gerichtssaal ob.
+(2) Wer vor Gericht vernommen wird oder das Gericht anredet, hat stehend zu sprechen; doch kann ihm der Vorsitzende einen Sitz gestatten. (BGBl. Nr. 423/1974, Art. I Z. 71)
+(3) Zeichen des Beifalles oder der Mißbilligung sind untersagt. Der Vorsitzende ist berechtigt, Personen, die die Sitzung durch solche Zeichen oder auf eine andere Weise stören, zur Ordnung zu ermahnen und nötigenfalls einzelne oder alle Zuhörer aus dem Sitzungssaal entfernen zu lassen. Widersetzt sich jemand oder werden die Störungen wiederholt, so kann der Vorsitzende über die Widersetzlichen eine Ordnungsstrafe bis zu 10 000 S, wenn es aber zur Aufrechterhaltung der Ordnung unerläßlich ist, eine Freiheitsstrafe bis zu acht Tagen verhängen. (BGBl. Nr. 423/1974, Art. I Z. 71)
+
 ## § 234
 <!-- {"label":"§ 234","id":"NOR12030539","since":"1975-12-31"} -->
 
 § 234. Wenn der Angeklagte die Ordnung der Verhandlung durch ungeziemendes Benehmen stört und ungeachtet der Ermahnung des Vorsitzenden und der Androhung, daß er aus der Sitzung werde entfernt werden, nicht davon absteht, so kann er durch Beschluß des Gerichtshofes auf einige Zeit oder für die ganze Dauer der Verhandlung aus dieser entfernt, die Sitzung in seiner Abwesenheit fortgesetzt und ihm das Urteil durch ein Mitglied des Gerichtshofes in Gegenwart des Schriftführers verkündet werden.
+
+## § 235
+<!-- {"label":"§ 235","id":"NOR12030540","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 235. Der Vorsitzende hat darüber zu wachen, daß gegen niemand Beschimpfungen oder offenbar ungegründete oder zur Sache nicht gehörige Beschuldigungen vorgebracht werden. Hat sich der Angeklagte oder Privatankläger, der Privatbeteiligte, ein Zeuge oder ein Sachverständiger solche Äußerungen erlaubt, so kann der Gerichtshof gegen ihn auf Antrag des Beleidigten oder des Staatsanwaltes oder von Amts wegen eine Ordnungsstrafe bis zu 10 000 S, wenn es aber zur Aufrechterhaltung der Ordnung unerläßlich ist, eine Freiheitsstrafe bis zu acht Tagen verhängen.
+(BGBl. Nr. 423/1974, Art. I Z. 72)
+
+## § 236
+<!-- {"label":"§ 236","id":"NOR12030541","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 236. (1) Macht sich ein Parteienvertreter (Verteidiger, Vertreter des Privatanklägers oder Privatbeteiligten), der nicht der Disziplinargewalt einer Standesbehörde unterliegt, eines solchen Verhaltens schuldig oder verletzt er die dem Gerichte gebührende Achtung, so kann er vom Gerichtshof mit einem Verweis oder einer Geldstrafe bis zum Betrage von 10 000 S belegt werden. (BGBl. Nr. 423/1974, Art. I Z. 73)
+(2) Setzt ein solcher Parteienvertreter sein ungebührliches Benehmen fort, so kann ihm der Vorsitzende das Wort entziehen und die Partei zur Wahl eines anderen Vertreters auffordern. Kommt der Angeklagte einer solchen Aufforderung nicht nach, so kann ihm auch von Amts wegen ein Verteidiger beigegeben werden. (BGBl. Nr. 569/1973, Art. III Z. 5)
+(3) Bei erschwerenden Umständen kann der Gerichtshof zweiter Instanz auf Antrag des Gerichtes dem schuldigen Parteienvertreter auch die Befugnis, als Vertreter in Strafsachen vor Gericht zu erscheinen, für die Dauer von einem bis zu sechs Monaten entziehen.
+(BGBl. Nr. 273/1971, Art. II Z. 13)
 
 ## § 236a
 <!-- {"label":"§ 236a","id":"NOR12030542","since":"1975-12-31"} -->
@@ -1406,6 +1701,11 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 **3. Beginn der Hauptverhandlung**
 § 239. Die Hauptverhandlung beginnt mit dem Aufruf der Sache durch den Schriftführer. Der Angeklagte erscheint ungefesselt, jedoch, wenn er in Untersuchungshaft ist, in Begleitung einer Wache. Die zur Beweisführung etwa erforderlichen Gegenstände, die dem Angeklagten oder den Zeugen zur Anerkennung vorzulegen sind, müssen vor dem Beginn der Verhandlung in den Gerichtssaal gebracht werden.
 
+## § 240
+<!-- {"label":"§ 240","id":"NOR12030546","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 240. Der Vorsitzende befragt hierauf den Angeklagten um seinen Vor- und Familiennamen sowie alle früher geführten Namen, Tag und Ort seiner Geburt, seine Staatsangehörigkeit, die Vornamen seiner Eltern, seinen Beruf, seine Anschrift und erforderlichenfalls über andere persönliche Verhältnisse und ermahnt ihn zur Aufmerksamkeit auf die vorzutragende Anklage und auf den Gang der Verhandlung.
+
 ## § 240a
 <!-- {"label":"§ 240a","id":"NOR12030547","since":"1975-12-31"} -->
 
@@ -1413,6 +1713,19 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 „Sie schwören und geloben vor Gott, die Beweise, die gegen und für den Angeklagten werden vorgebracht werden, mit der gewissenhaftesten Aufmerksamkeit zu prüfen, nichts unerwogen zu lassen, was zum Vorteil oder zum Nachteil des Angeklagten gereichen kann, das Gesetz, dem Sie Geltung verschaffen sollen, treu zu beobachten, vor Ihrem Ausspruch über den Gegenstand der Verhandlung mit niemand, außer mit den Mitgliedern des Gerichtshofes, Rücksprache zu nehmen, der Stimme der Zu- oder Abneigung, der Furcht oder der Schadenfreude kein Gehör zu geben, sondern sich mit Unparteilichkeit und Festigkeit nur nach den für und wider den Angeklagten vorgeführten Beweismitteln und Ihrer darauf gegründeten Überzeugung so zu entscheiden, wie Sie es vor Gott und Ihrem Gewissen verantworten können.“
 (2) Sodann wird jeder Schöffe einzeln vom Vorsitzenden aufgerufen und antwortet: „Ich schwöre, so wahr mir Gott helfe.“ Das Religionsbekenntnis der Schöffen macht hiebei keinen Unterschied. Nur solche, die keinem Religionsbekenntnis angehören oder deren Bekenntnis die Eidesleistung untersagt, werden durch Handschlag verpflichtet.
 (3) Die Beeidigung gilt für die Dauer des Kalenderjahres; sie ist im Verhandlungsprotokoll und fortlaufend in einem besonderen Buche zu beurkunden.
+
+## § 241
+<!-- {"label":"§ 241","id":"NOR12030548","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 241. (1) Hierauf werden die Zeugen und Sachverständigen aufgerufen, soweit sie nicht erst für einen späteren Zeitpunkt vorgeladen worden sind; der Vorsitzende teilt ihnen mit, wo sie sich bis zu ihrer Vernehmung aufhalten können und zu welchem Zeitpunkt sie sich für die Vernehmung bereitzuhalten haben. Nach Umständen kann auch der Privatankläger oder Privatbeteiligte, wenn er als Zeuge zu vernehmen ist, unbeschadet seines Rechtes, sich durch einen anderen bei der Verhandlung vertreten zu lassen, zur Entfernung aus dem Sitzungssaal angewiesen werden. Der Vorsitzende ordnet auch nach Befinden Maßregeln an, um Verabredungen oder Besprechungen der Zeugen zu verhindern.
+(2) Bei den Sachverständigen kann der Vorsitzende in allen Fällen, in denen er es für die Erforschung der Wahrheit zweckdienlich findet, verfügen, daß sie sowohl während der Vernehmung des Angeklagten als auch der Zeugen im Sitzungssaale bleiben.
+
+## § 242
+<!-- {"label":"§ 242","id":"NOR12030549","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 242. (1) Wenn Zeugen oder Sachverständige, der an sie ergangenen Vorladung ungeachtet, bei der Hauptverhandlung nicht erscheinen, so kann der Gerichtshof deren ungesäumte Vorführung verfügen.
+(2) Ist diese nicht möglich, so entscheidet der Gerichtshof nach Anhörung des Anklägers und des Angeklagten oder seines Verteidigers, ob die Hauptverhandlung vertagt oder fortgesetzt werden und statt der mündlichen Abhörung jener Zeugen oder Sachverständigen die Verlesung ihrer in der Voruntersuchung abgelegten Aussagen vorgenommen werden soll.
+(3) Der Ausgebliebene ist zu einer Geldstrafe bis 10 000 S zu verurteilen. Ist die Hauptverhandlung vertagt worden, so hat er überdies die Kosten der durch sein Ausbleiben vereitelten Sitzung zu tragen. Auch kann, um sein Erscheinen bei der neu angeordneten Sitzung zu sichern, ein Vorführungsbefehl wider ihn erlassen werden. (BGBl. Nr. 423/1974, Art. I Z. 75)
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR12030550","since":"1975-12-31"} -->
@@ -1422,6 +1735,13 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (3) Eine Minderung der verhängten Strafe oder des ihm auferlegten Kostenbetrages kann ausgesprochen werden, wenn er darzutun imstande ist, daß diese Strafe oder Kostenverurteilung nicht im richtigen Verhältnisse zu seinem Verschulden oder zu den Folgen seines Ausbleibens steht.
 (4) Wird der Einspruch erst nach dem Schluß der Hauptverhandlung erhoben, so entscheidet hierüber der Vorsitzende. Gibt er dem Einspruch nicht zur Gänze Folge, so steht dem Zeugen oder Sachverständigen gegen die Entscheidung die binnen vierzehn Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu. (BGBl. Nr. 423/1974, Art. I Z. 76)
 (5) Im übrigen ist gegen die Entscheidung über den Einspruch kein Rechtsmittel zulässig. (BGBl. Nr. 423/1974, Art. I Z. 76)
+
+## § 244
+<!-- {"label":"§ 244","id":"NOR12030551","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 244. (1) Nachdem die Zeugen abgetreten sind, erteilt der Vorsitzende dem Ankläger das Wort zum Vortrag der Anklage. Im Vortrag sind alle Anklagepunkte anzuführen und so weit zu begründen, wie dies zum Verständnis der Anklage erforderlich erscheint. Bei mehreren Angeklagten ist hiebei auf jeden einzelnen von ihnen Bezug zu nehmen. Falls ein Erkenntnis des Gerichtshofes zweiter Instanz vorliegt, nach dem ein Anklagepunkt zu entfallen hat, ist auch dieses zu berücksichtigen.
+(2) Nach dem Vortrag der Anklage hat sich der Vorsitzende zu vergewissern, daß der Angeklagte von Gegenstand und Umfang der Anklage ausreichend in Kenntnis gesetzt ist.
+(3) Der Verteidiger hat das Recht, auf den Vortrag der Anklage mit einer Gegenäußerung zu erwidern.
 
 ## § 245
 <!-- {"label":"§ 245","id":"NOR12030552","since":"1975-12-31"} -->
@@ -1452,6 +1772,12 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (2) Zeugen, deren Aussagen voneinander abweichen, kann der Vorsitzende einander gegenüberstellen.
 (3) Zeugen und Sachverständige haben nach ihrer Vernehmung so lange in der Sitzung anwesend zu bleiben, als der Vorsitzende sie nicht entläßt oder ihr Abtreten anordnet. Die einzelnen Zeugen dürfen einander wegen ihrer Aussagen nicht zur Rede stellen.
 (4) Der Angeklagte muß nach der Abhörung eines jeden Zeugen, Sachverständigen oder Mitangeklagten befragt werden, ob er auf die eben vernommene Aussage etwas zu entgegnen habe.
+
+## § 249
+<!-- {"label":"§ 249","id":"NOR12030556","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 249. (1) Außer dem Vorsitzenden sind auch die übrigen Mitglieder des Gerichtshofes, der Ankläger, der Angeklagte und der Privatbeteiligte sowie deren Vertreter befugt, an jede zu vernehmende Person, nachdem sie das Wort hiezu vom Vorsitzenden erhalten haben, Fragen zu stellen.
+(2) Der Vorsitzende hat unzulässige Fragen zurückzuweisen; Fragen, die sonst unangemessen erscheinen, kann er untersagen.
 
 ## § 250
 <!-- {"label":"§ 250","id":"NOR12030557","since":"1975-12-31"} -->
@@ -1512,6 +1838,14 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 
 § 258. (1) Das Gericht hat bei der Urteilsfällung nur auf das Rücksicht zu nehmen, was in der Hauptverhandlung vorgekommen ist. Aktenstücke können nur insoweit als Beweismittel dienen, als sie bei der Hauptverhandlung vorgelesen worden sind.
 (2) Das Gericht hat die Beweismittel auf ihre Glaubwürdigkeit und Beweiskraft sowohl einzeln als auch in ihrem inneren Zusammenhange sorgfältig und gewissenhaft zu prüfen. Über die Frage, ob eine Tatsache als erwiesen anzunehmen sei, entscheiden die Richter nicht nach gesetzlichen Beweisregeln, sondern nur nach ihrer freien, aus der gewissenhaften Prüfung aller für und wider vorgebrachten Beweismittel gewonnenen Überzeugung.
+
+## § 259
+<!-- {"label":"§ 259","id":"NOR12030566","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 259. Der Angeklagte wird durch Urteil des Gerichtshofes von der Anklage freigesprochen:
+- 1. wenn sich zeigt, daß das Strafverfahren ohne den Antrag eines gesetzlich berechtigten Anklägers eingeleitet oder gegen dessen Willen fortgesetzt worden sei;
+- 2. wenn der Ankläger nach Eröffnung der Hauptverhandlung und ehe der Gerichtshof sich zur Schöpfung des Urteiles zurückzieht, von der Anklage zurücktritt;
+- 3. wenn der Gerichtshof erkennt, daß die der Anklage zugrunde liegende Tat vom Gesetze nicht mit Strafe bedroht oder der Tatbestand nicht hergestellt oder nicht erwiesen sei, daß der Angeklagte die ihm zur Last gelegte Tat begangen habe, oder daß Umstände vorliegen, durch die die Strafbarkeit aufgehoben oder die Verfolgung aus anderen als den unter Z. 1 und 2 angegebenen Gründen ausgeschlossen ist.
 
 ## § 260
 <!-- {"label":"§ 260","id":"NOR12030567","since":"1975-12-31"} -->
@@ -1584,10 +1918,42 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 
 § 267. An die Anträge des Anklägers ist der Gerichtshof nur insoweit gebunden, daß er den Angeklagten nicht einer Tat schuldig erklären kann, auf die die Anklage weder ursprünglich gerichtet noch während der Hauptverhandlung ausgedehnt wurde.
 
+## § 268
+<!-- {"label":"§ 268","id":"NOR12030578","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**8. Verkündung und Ausfertigung des Urteiles**
+§ 268. (1) Unmittelbar nach dem Beschlusse des Gerichtshofes ist der Angeklagte wieder vorzuführen oder vorzurufen und ist in öffentlicher Sitzung vom Vorsitzenden das Urteil samt dessen wesentlichen Gründen unter Verlesung der angewendeten Gesetzesbestimmungen zu verkünden. Zugleich belehrt der Vorsitzende den Angeklagten über die ihm zustehenden Rechtsmittel.
+(2) Ein Verzicht auf Rechtsmittel, der unmittelbar nach Verkündung des Urteils ohne Beisein eines Verteidigers abgegeben wurde, kann binnen drei Tagen schriftlich oder zu Protokoll widerrufen werden. Über diese Möglichkeit ist der Angeklagte zu belehren.
+
 ## § 269
 <!-- {"label":"§ 269","id":"NOR12030579","since":"1975-12-31"} -->
 
 § 269. Hat sich der Angeklagte zur Urteilsverkündung nicht eingefunden, so kann der Vorsitzende ihn zu diesem Zwecke vorführen lassen oder anordnen, daß ihm das Urteil entweder durch einen hiezu abgeordneten Richter mündlich eröffnet oder in Abschrift zugestellt werde.
+
+## § 270
+<!-- {"label":"§ 270","id":"NOR12030580","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 270. (1) Jedes Urteil muß binnen vierzehn Tagen vom Tage der Verkündung schriftlich ausgefertigt und vom Vorsitzenden sowie vom Schriftführer unterschrieben werden.
+(2) Die Urteilsausfertigung muß enthalten:
+- 1. die Bezeichnung des Gerichtes und die Namen der anwesenden Mitglieder des Gerichtshofes sowie den des Staatsanwaltes (Privatanklägers) und des Privatbeteiligten;
+- 2. den Vor- und den Familiennamen sowie alle früher geführten Namen, Tag und Ort der Geburt, die Staatsangehörigkeit und den Beruf des Angeklagten sowie den Namen des Verteidigers;
+- 3. den Tag der Hauptverhandlung und des ergehenden Urteiles;
+- 4. das Erkenntnis des Gerichtshofes über die Schuldfrage, und zwar im Fall eines Strafurteiles mit allen im § 260 aufgeführten Punkten; endlich
+- 5. die Entscheidungsgründe. In diesen muß in gedrängter Darstellung, aber mit voller Bestimmtheit angegeben sein, welche Tatsachen und aus welchen Gründen der Gerichtshof sie als erwiesen oder als nicht erwiesen angenommen hat, von welchen Erwägungen er bei der Entscheidung der Rechtsfragen und bei Beseitigung der vorgebrachten Einwendungen geleitet wurde und, im Fall einer Verurteilung, welche Erschwerungs- und Milderungsumstände er gefunden hat. Im Falle einer Verurteilung zu einer in Tagessätzen bemessenen Geldstrafe sind die für die Bemessung des Tagessatzes maßgebenden Umstände (§ 19 Abs. 2 StGB) anzugeben. Bei einem freisprechenden Urteile haben die Entscheidungsgründe insbesondere deutlich anzugeben, aus welchem der im § 259 angegebenen Gründe sich der Gerichtshof zur Freisprechung bestimmt gefunden hat.
+(3) Hat die Hauptverhandlung an mehr als fünf Tagen stattgefunden, so ist in die Urteilsausfertigung ein Hinweis darauf aufzunehmen, daß die im Fall der Ergreifung eines Rechtsmittels für die Ausführung der Beschwerdegründe offenstehende Frist vier Wochen beträgt.
+(4) Schreib- und Rechenfehler, ferner solche Formgebrechen und Auslassungen, die nicht die im § 260 Abs. 1 Z. 1 bis 3 und Abs. 2 erwähnten Punkte betreffen, hat der Vorsitzende jederzeit, allenfalls nach Anhörung der Parteien, zu berichtigen. Die Zurückweisung eines auf eine solche Berichtigung abzielenden Antrages sowie die vorgenommene Berichtigung können von jedem zur Ergreifung der Nichtigkeitsbeschwerde Berechtigten oder sonst Beteiligten mit der binnen vierzehn Tagen einzubringenden Beschwerde an den Gerichtshof zweiter Instanz angefochten werden. Ist außer über die Beschwerde noch über eine von wem immer ergriffene Nichtigkeitsbeschwerde zu entscheiden, so entscheidet der Oberste Gerichtshof auch über die Beschwerde. Die beschlossene Verbesserung ist am Rande des Urteils beizusetzen und muß allen Ausfertigungen beigefügt werden.
+(BGBl. Nr. 423/1974, Art. I Z. 83)
+
+## § 271
+<!-- {"label":"§ 271","id":"NOR12030581","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**9. Protokollführung**
+§ 271. (1) Über die Hauptverhandlung ist bei sonstiger Nichtigkeit ein vom Vorsitzenden und vom Schriftführer zu unterschreibendes Protokoll aufzunehmen. Es soll die Namen der anwesenden Mitglieder des Gerichtshofes, der Parteien und ihrer Vertreter enthalten, alle wesentlichen Förmlichkeiten des Verfahrens beurkunden, insbesondere anführen, welche Zeugen und Sachverständigen vernommen und welche Aktenstücke vorgelesen wurden, ob die Zeugen und Sachverständigen beeidigt wurden und aus welchen Gründen die Beeidigung erfolgte, endlich alle Anträge der Parteien und die vom Vorsitzenden oder vom Gerichte darüber getroffenen Entscheidungen vermerken. Den Parteien steht es frei, die Feststellung einzelner Punkte im Protokoll zur Wahrung ihrer Rechte zu verlangen. (BGBl. Nr. 423/1974, Art. I Z. 84)
+(2) Der Vorsitzende hat, wo es auf Feststellung der wörtlichen Fassung ankommt, auf Verlangen einer Partei sofort die Verlesung einzelner Stellen anzuordnen.
+(3) Der Antworten des Angeklagten und der Aussagen der Zeugen oder Sachverständigen geschieht nur dann eine Erwähnung, wenn sie Abweichungen, Veränderungen oder Zusätze der in den Akten niedergelegten Angaben enthalten oder wenn die Zeugen oder Sachverständigen in der öffentlichen Sitzung das erstemal vernommen werden.
+(4) Wenn der Vorsitzende oder der Gerichtshof es angemessen findet, kann er die stenographische Aufzeichnung aller Aussagen und Vorträge anordnen; auf rechtzeitiges Verlangen einer Partei und gegen vorläufigen Erlag der Kosten ist sie stets zu verfügen. Die stenographischen Aufzeichnungen sind jedoch binnen achtundvierzig Stunden in gewöhnliche Schrift zu übertragen, dem Vorsitzenden oder einem von ihm hiemit betrauten Richter zur Prüfung vorzulegen und dem Protokoll beizuschließen.
+(5) Wenn der Vorsitzende es für zweckmäßig erachtet, kann die Protokollführung nach Maßgabe der den Gerichten zur Verfügung stehenden technischen Einrichtungen auch durch die Verwendung eines Tonaufnahmegerätes unterstützt werden. In diesem Fall ist möglichst der gesamte Verlauf der Hauptverhandlung mit dem Gerät unmittelbar aufzuzeichnen. Dies ist allen Beteiligten vorher bekanntzumachen.
+(6) Die Parteien und, sofern sie ein besonderes rechtliches Interesse daran glaubhaft machen, andere Beteiligte sind berechtigt, in das abgeschlossene Protokoll und dessen Beilagen Einsicht zu nehmen und hievon Abschriften oder Ablichtungen herzustellen. Ist der Verlauf der Hauptverhandlung mit einem Tonaufnahmegerät aufgezeichnet worden, so steht ihnen das Recht zu, die Wiedergabe der Aufzeichnung zu verlangen. Zu übertragen ist eine solche Aufzeichnung nur, soweit der Vorsitzende es für zweckmäßig erachtet oder soweit eine Partei oder ein sonstiger Beteiligter ein besonderes rechtliches Interesse daran glaubhaft macht. Die Tonaufzeichnung einer Hauptverhandlung kann, wenn der Vorsitzende nicht aus besonderen Gründen etwas anderes verfügt, nach Ablauf von zwei Monaten ab Rechtskraft der Entscheidung gelöscht werden.
 
 ## § 272
 <!-- {"label":"§ 272","id":"NOR12030582","since":"1975-12-31"} -->
@@ -1644,6 +2010,30 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 **II. Rechtsmittel gegen das Urteil**
 § 280. Gegen die Urteile der Gerichtshöfe erster Instanz stehen nur die Rechtsmittel der Nichtigkeitsbeschwerde und der Berufung offen. Die Nichtigkeitsbeschwerde geht an den Obersten Gerichtshof, die Berufung an den Gerichtshof zweiter Instanz.
 
+## § 281
+<!-- {"label":"§ 281","id":"NOR12030592","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 281. (1) Die Nichtigkeitsbeschwerde kann gegen ein freisprechendes Urteil nur zum Nachteile, gegen ein verurteilendes sowohl zum Vorteile als auch zum Nachteile des Angeklagten ergriffen werden, jedoch, sofern sie nicht nach besonderen gesetzlichen Vorschriften auch in anderen Fällen zugelassen ist, nur wegen eines der folgenden Nichtigkeitsgründe:
+- 1. wenn der Gerichtshof nicht gehörig besetzt war, wenn nicht alle Richter der ganzen Verhandlung beiwohnten oder wenn sich ein ausgeschlossener Richter (§§ 67 und 68) an der Entscheidung beteiligte; es sei denn, daß der die Nichtigkeit begründende Tatumstand dem Beschwerdeführer noch vor oder während der Hauptverhandlung bekannt und von ihm nicht gleich beim Beginne der Hauptverhandlung oder sofort, nachdem er in dessen Kenntnis gelangt war, geltend gemacht wurde;
+- 1a. wenn der Angeklagte nicht während der ganzen Hauptverhandlung durch einen Verteidiger vertreten war, obwohl dies zwingend vorgeschrieben war; (BGBl. Nr. 423/1974, Art. I Z. 85)
+- 2. wenn trotz der Verwahrung des Beschwerdeführers ein Schriftstück über einen nach dem Gesetze nichtigen Vorerhebungs- oder Voruntersuchungsakt in der Hauptverhandlung verlesen wurde;
+- 3. wenn in der Hauptverhandlung eine Vorschrift verletzt oder vernachlässigt worden ist, deren Beobachtung das Gesetz ausdrücklich bei sonstiger Nichtigkeit vorschreibt (§§ 120, 151, 152, 170, 221, 228, 240a, 250, 260, 271, 427, 430 Abs. 3 und 4 sowie 439 Abs. 1 und 2); (BGBl. Nr. 423/1974, Art. I Z. 85)
+- 4. wenn während der Hauptverhandlung über einen Antrag des Beschwerdeführers nicht erkannt worden ist oder wenn durch ein gegen seinen Antrag oder Widerspruch gefälltes Zwischenerkenntnis Gesetze oder Grundsätze des Verfahrens hintangesetzt oder unrichtig angewendet worden sind, deren Beobachtung durch das Wesen eines die Strafverfolgung und die Verteidigung sichernden Verfahrens geboten ist;
+- 5. wenn der Ausspruch des Gerichtshofes über entscheidende Tatsachen (§ 270 Abs. 2 Z. 4 und 5) undeutlich, unvollständig oder mit sich selbst im Widerspruch ist; wenn für diesen Ausspruch keine oder nur offenbar unzureichende Gründe angegeben sind; oder wenn zwischen den Angaben der Entscheidungsgründe über den Inhalt einer bei den Akten befindlichen Urkunde oder über eine gerichtliche Aussage und der Urkunde oder dem Vernehmungs- oder Sitzungsprotokoll selbst ein erheblicher Widerspruch besteht;
+- 5a. wenn sich aus den Akten erhebliche Bedenken gegen die Richtigkeit der dem Ausspruch über die Schuld zugrunde gelegten entscheidenden Tatsachen ergeben;
+- 6. wenn der Gerichtshof mit Unrecht seine Nichtzuständigkeit (§ 261) ausgesprochen hat;
+- 7. wenn das ergangene Endurteil die Anklage nicht erledigt oder
+- 8. diese gegen die Vorschrift der §§ 262, 263 und 267 überschritten hat;
+- 9. wenn durch den Ausspruch über die Frage,
+  - a) ob die dem Angeklagten zur Last fallende Tat eine zur Zuständigkeit der Gerichte gehörige strafbare Handlung begründe,
+  - b) ob Umstände vorhanden seien, durch die die Strafbarkeit der Tat aufgehoben oder die Verfolgung wegen der Tat ausgeschlossen ist, endlich
+  - c) ob die nach dem Gesetz erforderliche Anklage fehle,
+ein Gesetz verletzt oder unrichtig angewendet wurde; (BGBl. Nr. 423/1974, Art. I Z. 85)
+- 10. wenn die der Entscheidung zugrunde liegende Tat durch unrichtige Gesetzesauslegung einem Strafgesetz unterzogen wurde, das darauf nicht anzuwenden ist;
+- 11. wenn der Gerichtshof seine Strafbefugnis überschritten oder bei dem Ausspruch über die Strafe für die Strafbemessung maßgebende entscheidende Tatsachen offenbar unrichtig beurteilt oder in unvertretbarer Weise gegen Bestimmungen über die Strafbemessung verstoßen hat.
+(2) Die im Abs. 1 Z. 1a und 5a erwähnten Nichtigkeitsgründe können zum Nachteil des Angeklagten nicht geltend gemacht werden.
+(3) Die unter Abs. 1 Z. 2, 3 und 4 erwähnten Nichtigkeitsgründe können zum Vorteile des Angeklagten nicht geltend gemacht werden, wenn unzweifelhaft erkennbar ist, daß die Formverletzung auf die Entscheidung keinen dem Angeklagten nachteiligen Einfluß üben konnte. Zum Nachteile des Angeklagten können sie nur geltend gemacht werden, wenn erkennbar ist, daß die Formverletzung einen die Anklage beeinträchtigenden Einfluß auf die Entscheidung zu üben vermochte, und wenn außerdem der Ankläger sich ihr widersetzt, die Entscheidung des Gerichtshofes begehrt und sich sofort nach der Verweigerung oder Verkündung dieser Entscheidung die Nichtigkeitsbeschwerde vorbehalten hat.
+
 ## § 281a
 <!-- {"label":"§ 281a","id":"NOR12030593","since":"1975-12-31"} -->
 
@@ -1664,6 +2054,13 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 (3) Die Anmeldung der Nichtigkeitsbeschwerde hat aufschiebende Wirkung. Die Entlassung eines freigesprochenen Angeklagten aus der Haft darf nur wegen einer Nichtigkeitsbeschwerde des Staatsanwaltes, und zwar bloß dann aufgeschoben werden, wenn diese sogleich bei Verkündung des Urteiles angemeldet wird und nach den Umständen die Annahme begründet ist, daß sich der Angeklagte dem Verfahren durch die Flucht entziehen werde. Gegen die Entlassung aus der Haft ist kein Rechtsmittel zulässig.
 (4) Dem Beschwerdeführer muß, sofern dies nicht schon geschehen ist, eine Urteilsabschrift zugestellt werden.
 
+## § 285
+<!-- {"label":"§ 285","id":"NOR12030597","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 285. (1) Der Beschwerdeführer hat das Recht, binnen vierzehn Tagen nach der Anmeldung der Nichtigkeitsbeschwerde, wenn ihm eine Urteilsabschrift aber erst nach der Anmeldung des Rechtsmittels zugestellt wurde, binnen vierzehn Tagen nach der Zustellung eine Ausführung seiner Beschwerdegründe beim Gericht in zweifacher Ausfertigung zu überreichen. Er muß entweder in dieser Schrift oder bei Anmeldung seiner Beschwerde die Nichtigkeitsgründe einzeln und bestimmt bezeichnen, widrigens auf seine Beschwerde vom Obersten Gerichtshofe keine Rücksicht zu nehmen ist. Hat er eine Beschwerdeschrift innerhalb der gesetzlichen Frist überreicht, so ist diese seinem Gegner mit dem Bedeuten mitzuteilen, daß er binnen vierzehn Tagen seine Gegenausführung überreichen könne.
+(2) Nach Überreichung dieser Gegenausführung oder nach Ablauf der hiezu bestimmten Frist sind alle Akten an den Obersten Gerichtshof zu senden, der darüber zu entscheiden hat.
+(3) Hat die Hauptverhandlung an mehr als fünf Tagen stattgefunden, so beträgt die nach Abs. 1 für die Ausführung der Beschwerdegründe offenstehende Frist vier Wochen.
+
 ## § 285a
 <!-- {"label":"§ 285a","id":"NOR12030598","since":"1975-12-31"} -->
 
@@ -1672,16 +2069,39 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 - 2. wenn nicht bei der Anmeldung der Nichtigkeitsbeschwerde oder in ihrer Ausführung einer der im § 281 Abs. 1 Z. 1 bis 11 angegebenen Nichtigkeitsgründe deutlich und bestimmt bezeichnet, insbesondere wenn der Tatumstand, der den Nichtigkeitsgrund bilden soll, nicht ausdrücklich oder doch durch deutliche Hinweisung angeführt ist;
 - 3. wenn die unter Z. 2 geforderte Angabe, soweit es sich nicht um eine von der Staatsanwaltschaft erhobene Nichtigkeitsbeschwerde handelt, nicht entweder zu Protokoll oder in einer Eingabe gemacht wird, die von einem Verteidiger (§ 39) unterschrieben ist. Besteht der Mangel lediglich im Fehlen der Unterschrift eines berechtigten Verteidigers, so ist die Eingabe vorerst zur Behebung dieses Mangels und Wiedervorlage binnen vierzehn Tagen zurückzustellen.
 
+## § 285b
+<!-- {"label":"§ 285b","id":"NOR12030599","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 285b. (1) Der im § 285a erwähnte Beschluß ist vom Vorsitzenden zu fassen, und zwar in den im § 285a unter Z. 2 und 3 erwähnten Fällen nicht früher, als die Ausführung der Nichtigkeitsbeschwerde überreicht oder die hiezu bestimmte Frist abgelaufen ist. (BGBl. Nr. 423/1974, Art. I Z. 87)
+(2) Gegen den Beschluß steht die Beschwerde an den Obersten Gerichtshof offen; sie ist binnen vierzehn Tagen nach Eröffnung des Beschlusses beim Gerichtshof erster Instanz einzubringen und von diesem binnen weiteren drei Tagen an den Obersten Gerichtshof einzusenden.
+(3) Diese Beschwerde hat keine aufschiebende Wirkung.
+(4) Der Oberste Gerichtshof entscheidet über die Beschwerde in nichtöffentlicher Sitzung nach Anhörung des Generalprokurators.
+(5) Gibt der Oberste Gerichtshof der Beschwerde Folge, so läuft im Falle des § 285a Z. 1 die Frist zur Ausführung der Nichtigkeitsbeschwerde, sofern diese nicht schon erstattet ist, vom Tage der Eröffnung der Entscheidung des Obersten Gerichtshofes; dem Beschwerdeführer ist gleichzeitig mit dieser Eröffnung, wenn es nicht bereits geschehen ist, eine Ausfertigung des Urteiles zuzustellen; im übrigen ist nach § 285 vorzugehen.
+(Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 605/1987)
+
 ## § 285c
 <!-- {"label":"§ 285c","id":"NOR12030600","since":"1975-12-31"} -->
 
 § 285c. (1) Der Oberste Gerichtshof hat über die nach § 285 Abs. 2 an ihn gelangte Nichtigkeitsbeschwerde nur dann zuerst in nichtöffentlicher Sitzung nach Anhörung des Generalprokurators zu beraten, wenn der Generalprokurator oder der Berichterstatter einen der in den §§ 285d, 285e und 285f bezeichneten Beschlüsse beantragt.
 (2) Außerdem wird der Gerichtstag zur öffentlichen Verhandlung der Sache unter Beobachtung der hiefür im § 286 erteilten Vorschrift angeordnet, ohne daß es hiezu eines Beschlusses des Obersten Gerichtshofes bedarf.
 
+## § 285d
+<!-- {"label":"§ 285d","id":"NOR12030601","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 285d. (1) Bei der nichtöffentlichen Beratung kann die Nichtigkeitsbeschwerde sofort zurückgewiesen werden:
+- 1. wenn sie schon vom Gerichtshof erster Instanz nach § 285a hätte zurückgewiesen werden sollen oder wenn der geltend gemachte Nichtigkeitsgrund bereits durch eine in derselben Sache ergangene Entscheidung des Obersten Gerichtshofes beseitigt ist;
+- 2. wenn die Nichtigkeitsbeschwerde sich auf die im § 281 Abs. 1 Z. 1 bis 8 und 11 angegebenen Nichtigkeitsgründe stützt und der Oberste Gerichtshof einstimmig erachtet, daß die Beschwerde, ohne daß es einer weiteren Erörterung bedarf, als offenbar unbegründet zu verwerfen sei.
+(2) Der vorstehende Beschluß kann bei der nichtöffentlichen Beratung auch dann ergehen, wenn wegen anderer Nichtigkeitsgründe oder weil der Oberste Gerichtshof sich die Ausübung der ihm nach § 290 Abs. 1 zustehenden Befugnis vorbehalten will, ein Gerichtstag zur öffentlichen Verhandlung anzuberaumen ist.
+
 ## § 285e
 <!-- {"label":"§ 285e","id":"NOR12030602","since":"1980-01-18","amended_by":"BGBl. Nr. 28/1980"} -->
 
 § 285e. Bei der nichtöffentlichen Beratung über eine zum Vorteile des Angeklagten ergriffene Nichtigkeitsbeschwerde kann dieser,, sofort Folge gegeben werden, wenn sich zeigt, daß die Anordnung einer neuen Hauptverhandlung nicht zu vermeiden ist, eine Entscheidung des Obersten Gerichtshofes in der Sache selbst aber noch nicht einzutreten hat.
+
+## § 285f
+<!-- {"label":"§ 285f","id":"NOR12030603","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 285f. Bei der nichtöffentlichen Beratung kann ferner die Einholung tatsächlicher Aufklärungen über behauptete Formverletzungen oder Verfahrensmängel angeordnet werden.
 
 ## § 285g
 <!-- {"label":"§ 285g","id":"NOR12030604","since":"1975-12-31"} -->
@@ -1692,6 +2112,11 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 <!-- {"label":"§ 285h","id":"NOR12030605","since":"1975-12-31"} -->
 
 § 285h. Die Bestimmungen der §§ 285c bis 285g sind auch auf Nichtigkeitsbeschwerden nach § 281a anzuwenden.
+
+## § 285i
+<!-- {"label":"§ 285i","id":"NOR12030606","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 285i. Weist der Oberste Gerichtshof in nichtöffentlicher Sitzung die Nichtigkeitsbeschwerde oder die Beschwerde gegen deren Zurückweisung durch den Gerichtshof erster Instanz zurück und war mit der Nichtigkeitsbeschwerde die Berufung verbunden, so entscheidet über diese der Gerichtshof zweiter Instanz. Dasselbe gilt, wenn der Nichtigkeitsbeschwerde eines Angeklagten sofort Folge gegeben wird (§ 285e) und der Oberste Gerichtshof nur noch über die Berufung in Ansehung eines anderen Angeklagten zu entscheiden hätte.
 
 ## § 286
 <!-- {"label":"§ 286","id":"NOR12030607","since":"1975-12-31"} -->
@@ -1708,6 +2133,15 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 (2) Zuerst trägt der Berichterstatter eine Darstellung des bisherigen Ganges des Strafverfahrens vor und bezeichnet die vom Beschwerdeführer aufgestellten Nichtigkeitsgründe und die sich daraus ergebenden Streitpunkte, ohne eine Ansicht über die zu fällende Entscheidung zu äußern.
 (3) Hierauf erhält der Beschwerdeführer das Wort zur Begründung seiner Beschwerde und sodann sein Gegner zur Erwiderung. Dem Angeklagten oder seinem Verteidiger gebührt jedenfalls das Recht der letzten Äußerung. Ist ein Teil nicht erschienen, so wird dessen Beschwerdeschrift oder Gegenausführung vorgelesen. Hierauf zieht sich der Gerichtshof in sein Beratungszimmer zurück.
 
+## § 288
+<!-- {"label":"§ 288","id":"NOR12030609","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 288. (1) Findet der Oberste Gerichtshof die Nichtigkeitsbeschwerde unbegründet, so hat er sie zu verwerfen.
+(2) Ist die Nichtigkeitsbeschwerde begründet, so ist das Urteil, soweit es angefochten und durch den Nichtigkeitsgrund berührt ist, aufzuheben und nach Verschiedenheit der Nichtigkeitsgründe gemäß den folgenden Vorschriften zu erkennen und weiter zu verfahren:
+- 1. Liegt einer der im § 281 Abs. 1 unter Z. 1 bis 5a angeführten Nichtigkeitsgründe vor, so ordnet der Oberste Gerichtshof eine neue Hauptverhandlung an und verweist die Sache nach seinem Ermessen entweder an denselben oder an einen anderen Gerichtshof erster Instanz.
+- 2. Hat der Gerichtshof mit Unrecht seine Nichtzuständigkeit ausgesprochen oder die Anklage nicht erledigt (§ 281 Abs. 1 Z. 6 und 7), so trägt ihm der Oberste Gerichtshof auf, sich der Verhandlung und Urteilsfällung zu unterziehen, die sich im Falle der Z. 7 auf die unerledigt gebliebenen Anklagepunkte zu beschränken hat.
+- 3. In allen anderen Fällen erkennt der Oberste Gerichtshof in der Sache selbst, indem er seiner Entscheidung die Tatsachen zugrunde legt, die der Gerichtshof erster Instanz ohne Überschreitung der Anklage (§ 281 Abs. 1 Z. 8) festgestellt hat. Findet der Oberste Gerichtshof jedoch im Urteil und dessen Entscheidungsgründen die Tatsachen nicht festgestellt, die bei richtiger Anwendung des Gesetzes dem Erkenntnisse zugrunde zu legen wären, so verweist er die Sache zu neuer Verhandlung und Entscheidung an denselben oder an einen anderen Gerichtshof erster Instanz, geeignetenfalls auch an das zuständige Bezirksgericht.
+
 ## § 288a
 <!-- {"label":"§ 288a","id":"NOR12030610","since":"1975-12-31"} -->
 
@@ -1717,6 +2151,12 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 <!-- {"label":"§ 289","id":"NOR12030611","since":"1975-12-31"} -->
 
 § 289. War die Nichtigkeitsbeschwerde nur gegen einzelne im Urteil enthaltene Verfügungen gerichtet und findet der Oberste Gerichtshof, daß diese vom Inhalte des ganzen Urteiles trennbar seien, so steht ihm auch frei, das angefochtene Urteil nur teilweise aufzuheben. Eben dies ist der Fall, wenn dem angefochtenen Urteile mehrere strafbare Handlungen zugrunde liegen und die Nichtigkeitsbeschwerde sich nur auf das Verfahren oder die Beurteilung hinsichtlich einzelner von ihnen beschränkt, zugleich aber die erforderliche teilweise Wiederholung des Verfahrens oder auch ohne diese ein neuer Ausspruch hinsichtlich dieser einzelnen strafbaren Handlung ausführbar erscheint.
+
+## § 290
+<!-- {"label":"§ 290","id":"NOR12030612","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 290. (1) Der Oberste Gerichtshof hat sich auf die vom Beschwerdeführer ausdrücklich oder doch durch deutliche Hinweisung geltend gemachten Nichtigkeitsgründe zu beschränken. Überzeugt er sich jedoch aus Anlaß einer von wem immer ergriffenen Nichtigkeitsbeschwerde, daß zum Nachteile des Angeklagten das Strafgesetz unrichtig angewendet worden sei (§ 281 Abs. 1 Z. 9 bis 11) oder daß dieselben Gründe, auf denen seine Verfügung zugunsten eines Angeklagten beruht, auch einem Mitangeklagten zustatten kommen, der die Nichtigkeitsbeschwerde nicht ergriffen hat, so hat er von Amts wegen so vorzugehen, als wäre der in Frage kommende Nichtigkeitsgrund geltend gemacht worden. Ist der im § 281 Abs. 1 Z. 11 angeführte Nichtigkeitsgrund geltend gemacht worden, so ist so vorzugehen, als wäre auch die Berufung ergriffen worden.
+(2) Ist die Nichtigkeitsbeschwerde lediglich zugunsten des Angeklagten ergriffen worden, so kann der Oberste Gerichtshof keine strengere Strafe über den Angeklagten verhängen, als das angefochtene Urteil ausgesprochen hatte.
 
 ## § 291
 <!-- {"label":"§ 291","id":"NOR12030613","since":"1975-12-31"} -->
@@ -1736,6 +2176,41 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 (2) Es ist an die Rechtsansicht gebunden, von der der Oberste Gerichtshof bei seiner Entscheidung ausgegangen ist.
 (3) Die Bestimmung des § 290 Abs. 2 ist auch für das auf Grund der neuen Hauptverhandlung ergehende Urteil maßgebend.
 (4) Gegen dieses Urteil kann die Nichtigkeitsbeschwerde aus allen im § 281 erwähnten Gründen ergriffen werden, soweit diese nicht bereits durch eine in derselben Sache ergangene Entscheidung des Obersten Gerichtshofes beseitigt sind.
+
+## § 294
+<!-- {"label":"§ 294","id":"NOR12030616","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**2. Verfahren bei Berufungen**
+§ 294. (1) Die Berufung ist innerhalb der im § 284 bezeichneten Frist beim Gerichtshof erster Instanz anzumelden. Sie hat aufschiebende Wirkung, es sei denn, daß der Angeklagte selbst erklärt, eine Freiheitsstrafe einstweilen antreten zu wollen.
+(2) Dem Beschwerdeführer muß, sofern dies nicht schon geschehen ist, eine Urteilsabschrift zugestellt werden. Der Beschwerdeführer hat das Recht, binnen vierzehn Tagen nach der Anmeldung der Berufung, wenn ihm eine Urteilsabschrift aber erst nach der Anmeldung des Rechtsmittels zugestellt wurde, binnen vierzehn Tagen nach der Zustellung eine Ausführung seiner Beschwerdegründe beim Gericht in zweifacher Ausfertigung zu überreichen. § 285 Abs. 3 gilt entsprechend. Er muß entweder in dieser Schrift oder bei der Anmeldung erklären, ob er sich durch den Ausspruch über die Strafe oder durch den Ausspruch über die privatrechtlichen Ansprüche beschwert erachtet, widrigenfalls der Gerichtshof zweiter Instanz darauf keine Rücksicht zu nehmen hat; ist mehr als eine Strafe oder sonstige Unrechtsfolge ausgesprochen worden, so muß der Beschwerdeführer auch erklären, gegen welche von ihnen sich die Berufung richtet. Die Anmeldung, die die Berufungsgründe enthält, oder die rechtzeitig eingebrachte Ausführung ist dem Gegner mit dem Bedeuten mitzuteilen, daß er binnen vierzehn Tagen seine Gegenausführung überreichen könne.
+(3) Nach Überreichung dieser Gegenausführung oder nach Ablauf der hiezu bestimmten Frist sind alle Akten dem Gerichtshofe zweiter Instanz vorzulegen, der über die Berufung nur dann in nichtöffentlicher Sitzung berät, wenn der Berichterstatter oder der Oberstaatsanwalt beantragt, die Berufung aus einem der im folgenden Absatz angeführten Gründe zurückzuweisen.
+(4) Der Gerichtshof zweiter Instanz kann die Berufung in nichtöffentlicher Sitzung zurückweisen, wenn sie zu spät angemeldet oder von einer Person ergriffen worden ist, der das Berufungsrecht überhaupt nicht oder nicht in der Richtung zusteht, in der es in Anspruch genommen wird, oder die darauf verzichtet hat; ferner, wenn der Berufungswerber weder bei der Anmeldung der Berufung noch in ihrer Ausführung die Punkte des Erkenntnisses, durch die er sich beschwert findet, deutlich und bestimmt bezeichnet hat, auf die Berufung daher keine Rücksicht zu nehmen ist.
+(5) Wird über die Berufung nicht schon in der nichtöffentlichen Sitzung entschieden, so hat der Vorsitzende einen Gerichtstag zur öffentlichen Verhandlung über die Berufung anzuordnen. Für die Anberaumung und Durchführung des Gerichtstages gelten die Bestimmungen der §§ 286 und 287 dem Sinne nach mit der Maßgabe, daß der nicht verhaftete Angeklagte stets vorzuladen und auch die Vorführung des verhafteten Angeklagten zu veranlassen ist, wenn er dies in seiner Berufung oder Gegenausführung beantragt hat oder die Vorführung sonst im Interesse der Rechtspflege geboten erscheint. Ist die Berufung gegen den Ausspruch über die privatrechtlichen Ansprüche gerichtet, so ist auch der Privatbeteiligte vorzuladen.
+(BGBl. Nr. 229/1962, Art. I Z. 3)
+
+## § 295
+<!-- {"label":"§ 295","id":"NOR12030617","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 295. (1) Der Gerichtshof zweiter Instanz hat sich bei seiner Entscheidung auf die der Berufung unterzogenen Punkte zu beschränken und dabei den Ausspruch des Gerichtes über die Schuld des Angeklagten und über das anzuwendende Strafgesetz zugrunde zu legen. Setzt er die Strafe zugunsten eines oder mehrerer Mitschuldiger aus Gründen herab, die auch anderen zustatten kommen, so hat er von Amts wegen so vorzugehen, als hätten auch diese Mitschuldigen die Berufung ergriffen.
+(2) Ist die Berufung lediglich zugunsten des Angeklagten ergriffen worden, so kann der Gerichtshof zweiter Instanz keine strengere Strafe über den Angeklagten verhängen, als das erste Urteil ausgesprochen hatte. Auf Antrag des Angeklagten oder mit seiner Zustimmung kann jedoch an Stelle einer bedingt nachgesehenen Freiheitsstrafe eine Geldstrafe verhängt werden, die nicht bedingt nachgesehen wird.
+(3) Gegen seine Entscheidung ist kein Rechtsmittel zulässig.
+
+## § 296
+<!-- {"label":"§ 296","id":"NOR12030618","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 296. (1) Ist außer über die Berufung auch über eine Nichtigkeitsbeschwerde zu entscheiden, die von der einen oder der anderen Seite ergriffen worden ist, so sind bei Vorlegung der Akten an den Obersten Gerichtshof auch die Aktenstücke beizulegen, die die Berufung betreffen. In diesem Fall entscheidet der Oberste Gerichtshof, sofern er nicht nach § 285i vorgeht, auch über die Berufung.
+(2) Der Oberste Gerichtshof berät über die Berufung nur dann in nichtöffentlicher Sitzung, wenn der Berichterstatter oder der Generalprokurator die Zurückweisung der Berufung aus einem der im § 294 Abs. 4 angeführten Gründe beantragt und nicht über die Nichtigkeitsbeschwerde bei einem Gerichtstag zur öffentlichen Verhandlung über die Nichtigkeitsbeschwerde entschieden werden muß.
+(3) Wird über die Berufung nicht schon in der nichtöffentlichen Sitzung entschieden, so entscheidet der Oberste Gerichtshof über die Berufung beim Gerichtstag zur öffentlichen Verhandlung über die Nichtigkeitsbeschwerde. In diesem Fall ist zum Gerichtstag der nicht verhaftete Angeklagte stets vorzuladen und auch die Vorführung des verhafteten Angeklagten zu veranlassen, wenn er dies in seiner Berufung oder Gegenausführung beantragt hat oder die Vorführung sonst im Interesse der Rechtspflege geboten erscheint. Ist die Berufung gegen den Ausspruch über die privatrechtlichen Ansprüche gerichtet, so ist auch der Privatbeteiligte vorzuladen.
+(BGBl. Nr. 229/1962, Art. I Z. 4)
+
+## § 296a
+<!-- {"label":"§ 296a","id":"NOR12030619","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**3. Gemeinsame Bestimmung**
+§ 296a. Ist nach der Entscheidung über eine Nichtigkeitsbeschwerde oder Berufung
+- 1. an dem in Untersuchungshaft angehaltenen Angeklagten eine Freiheitsstrafe oder eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme zu vollziehen oder
+- 2. der Angeklagte in Freiheit zu setzen,
+so hat der Oberste Gerichtshof oder der Gerichtshof zweiter Instanz den Vorsitzenden des Schöffengerichtes davon sogleich unter Anschluß der erforderlichen Angaben zu verständigen, es sei denn, daß im Falle der Z. 2 die Entscheidung bei einem Gerichtstag in Anwesenheit des Angeklagten ergeht (§ 396).
 
 ## § 297
 <!-- {"label":"§ 297","id":"NOR12030620","since":"1975-12-31"} -->
@@ -1802,6 +2277,11 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 **3. Beweisverfahren**
 § 306. Nach der Beeidigung der Geschwornen läßt der Vorsitzende durch den Schriftführer die Zeugen und Sachverständigen aufrufen und trifft die im § 241 angeführten Verfügungen. Das Verfahren gegen ungehorsame Zeugen oder Sachverständige richtet sich nach den Vorschriften der §§ 242 und 243.
 
+## § 307
+<!-- {"label":"§ 307","id":"NOR12030630","since":"1988-03-01"} -->
+
+§ 307. § 244 gilt dem Sinne nach.
+
 ## § 308
 <!-- {"label":"§ 308","id":"NOR12030631","since":"1975-12-31"} -->
 
@@ -1834,6 +2314,12 @@ und zwar diese drei Punkte bei sonstiger Nichtigkeit; außerdem ist noch beizuf�
 
 § 312. (1) Die Hauptfrage ist darauf gerichtet, ob der Angeklagte schuldig ist, die der Anklage zugrunde liegende strafbare Handlung begangen zu haben. Dabei sind alle gesetzlichen Merkmale der strafbaren Handlung in die Frage aufzunehmen und die besonderen Umstände der Tat nach Ort, Zeit, Gegenstand usw. soweit beizufügen, als es zur deutlichen Bezeichnung der Tat oder für die Entscheidung über die Entschädigungsansprüche notwendig ist.
 (2) Treffen in der dem Angeklagten in der Anklage zur Last gelegten Tat die Merkmale mehrerer strafbarer Handlungen zusammen, ohne daß eine in der anderen aufgeht, so ist für jede der zusammentreffenden strafbaren Handlungen eine besondere Hauptfrage zu stellen.
+
+## § 313
+<!-- {"label":"§ 313","id":"NOR12030636","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 313. Sind in der Hauptverhandlung Tatsachen vorgebracht worden, die – wenn sie als erwiesen angenommen werden – die Strafbarkeit ausschließen oder aufheben würden, so ist eine entsprechende Frage nach dem Strafausschließungs- oder Strafaufhebungsgrunde (Zusatzfrage) zu stellen.
+(BGBl. Nr. 423/1974, Art. I Z. 94)
 
 ## § 314
 <!-- {"label":"§ 314","id":"NOR12030845","since":"1975-12-31"} -->
@@ -1913,6 +2399,12 @@ Nach der durch diese Prüfung der Beweismittel gewonnenen Überzeugung allein ha
 Die Beratung und Abstimmung hat sich nur auf die den Geschwornen vorgelegten Fragen zu beschränken. Welche gesetzlichen Folgen den Angeklagten treffen, wenn er schuldig gesprochen wird, werden die Geschwornen gemeinsam mit dem Gerichtshof in einer späteren Beratung zu entscheiden haben.
 Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflicht vor Augen zu halten, das Gesetz treu zu beobachten und ihm Geltung zu verschaffen. Sie sind dazu berufen, Recht zu sprechen, aber nicht berechtigt, Gnade zu üben.“
 (2) Mehrere Abdrucke dieser Belehrung sowie der Bestimmungen der §§ 326, 329, 330, 331, 332 Abs. 1 bis 3 sowie des § 340 sollen im Beratungszimmer der Geschwornen angeschlagen sein.
+
+## § 326
+<!-- {"label":"§ 326","id":"NOR12030648","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 326. Die Geschwornen dürfen ihr Beratungszimmer nicht verlassen, bevor sie ihren Ausspruch über die an sie gerichteten Fragen gefällt haben. Niemand darf während der Beratung und Abstimmung ohne Bewilligung des Vorsitzenden in ihr Beratungszimmer eintreten; auch ist den Geschwornen jeder Verkehr mit dritten Personen untersagt. Gegen Geschworne und dritte Personen, die diesem Verbot zuwiderhandeln, ist vom Gerichtshof eine Ordnungsstrafe bis zu 10 000 S zu verhängen. Gegen eine solche Entscheidung steht dem Bestraften die binnen vierzehn Tagen einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu.
+(BGBl. Nr. 423/1974, Art. I Z. 96)
 
 ## § 327
 <!-- {"label":"§ 327","id":"NOR12030649","since":"1975-12-31"} -->
@@ -2023,6 +2515,37 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 § 343. (1) Für die Führung des Protokolls über die Hauptverhandlung sowie über die Beratungen und Abstimmungen des Gerichtshofes oder des Geschwornengerichtes während und am Schlusse der Hauptverhandlung gelten die Vorschriften der §§ 271, 272 und 305 Abs. 3.
 (2) Das Hauptverhandlungsprotokoll muß auch die Namen der Geschwornen einschließlich der Ersatzgeschwornen enthalten. Ist infolge Verhinderung eines Geschwornen ein Ersatzgeschworner an dessen Stelle getreten, so ist das im Hauptverhandlungsprotokoll zu beurkunden.
 
+## § 344
+<!-- {"label":"§ 344","id":"NOR12030666","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**III. Rechtsmittel gegen Urteile der Geschwornengerichte**
+§ 344. Gegen die Urteile der Geschwornengerichte stehen die Rechtsmittel der Nichtigkeitsbeschwerde und der Berufung offen. Die für Rechtsmittel gegen Urteile der Schöffengerichte und für das Verfahren über solche Rechtsmittel geltenden Vorschriften (§§ 280 bis 296) sind auf Rechtsmittel gegen Urteile der Geschwornengerichte dem Sinne nach anzuwenden, soweit im folgenden nichts anderes bestimmt ist. An die Stelle der in den §§ 285a und 285d bezeichneten Nichtigkeitsgründe treten die folgenden Nichtigkeitsgründe des § 345 Abs. 1, und zwar im § 285a die der Z. 1 bis 13 und im § 285d die der Z. 1 bis 5, 10a und 13.
+
+## § 345
+<!-- {"label":"§ 345","id":"NOR12030667","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 345. (1) Die Nichtigkeitsbeschwerde kann, sofern sie nicht nach besonderen gesetzlichen Vorschriften auch in anderen Fällen zugelassen ist, nur wegen eines der folgenden Nichtigkeitsgründe ergriffen werden:
+- 1. wenn der Schwurgerichtshof oder die Geschwornenbank nicht gehörig besetzt war, wenn nicht alle Richter und Geschwornen der ganzen Verhandlung beigewohnt haben oder wenn sich ein ausgeschlossener Richter oder Geschworner (§§ 67, 68) an der Verhandlung beteiligt hat; als nicht gehörig besetzt gilt die Geschwornenbank auch dann, wenn in einer Jugendstrafsache nicht Geschworne für Jugendstrafsachen oder nicht mindestens zwei im Lehrberufe tätige oder tätig gewesene Personen der Geschwornenbank angehört haben;
+- 2. wenn die Hauptverhandlung ohne Beiziehung eines Verteidigers geführt worden ist;
+- 3. wenn trotz der Verwahrung des Beschwerdeführers ein Schriftstück über einen nach dem Gesetze nichtigen Vorerhebungs- oder Voruntersuchungsakt in der Hauptverhandlung vorgelesen worden ist;
+- 4. wenn in der Hauptverhandlung eine Vorschrift verletzt oder vernachlässigt worden ist, deren Beobachtung das Gesetz ausdrücklich bei sonstiger Nichtigkeit vorschreibt (§§ 120, 151, 152, 170, 221, 228, 250, 260, 271, 305, 310, 329, 340, 427, 430 Abs. 3 und 4 sowie 439 Abs. 1 und 2); (BGBl. Nr. 423/1974, Art. I Z. 99)
+- 5. wenn in der Hauptverhandlung über einen Antrag des Beschwerdeführers nicht erkannt worden ist oder wenn durch ein gegen seinen Antrag oder Widerspruch gefälltes Zwischenerkenntnis Gesetze oder Grundsätze des Verfahrens hintangesetzt oder unrichtig angewendet worden sind, deren Beobachtung durch das Wesen eines die Strafverfolgung und die Verteidigung sichernden Verfahrens geboten ist;
+- 6. wenn eine der in den §§ 312 bis 317 enthaltenen Vorschriften verletzt worden ist;
+- 7. wenn an die Geschwornen eine Frage mit Verletzung der Vorschrift des § 267 gestellt und diese Frage bejaht worden ist;
+- 8. wenn der Vorsitzende den Geschwornen eine unrichtige Rechtsbelehrung erteilt hat (§§ 321, 323, 327);
+- 9. wenn die Antwort der Geschwornen auf die gestellten Fragen undeutlich, unvollständig oder in sich widersprechend ist;
+- 10. wenn der Schwurgerichtshof den Geschwornen die Verbesserung des Wahrspruches gegen den Widerspruch des Beschwerdeführers mit Unrecht aufgetragen oder, obgleich ein oder mehrere Geschworne ein bei der Abstimmung unterlaufenes Mißverständnis behauptet haben, mit Unrecht nicht aufgetragen hat (§ 332 Abs. 4);
+- 10a. wenn sich aus den Akten erhebliche Bedenken gegen die Richtigkeit der im Wahrspruch der Geschwornen festgestellten entscheidenden Tatsachen ergeben;
+- 11. wenn durch die Entscheidung über die Frage,
+  - a) ob die dem Angeklagten zur Last fallende Tat eine zur Zuständigkeit der Gerichte gehörige strafbare Handlung begründet oder
+  - b) ob die Verfolgung der Tat aus Gründen des Prozeßrechtes ausgeschlossen ist,
+ein Gesetz verletzt oder unrichtig angewendet worden ist;
+- 12. wenn die der Entscheidung zugrunde liegende Tat durch unrichtige Gesetzesauslegung einem Strafgesetz unterzogen worden ist, das darauf nicht anzuwenden ist;
+- 13. wenn das Geschwornengericht seine Strafbefugnis überschritten oder bei dem Ausspruch über die Strafe für die Strafbemessung maßgebende entscheidende Tatsachen offenbar unrichtig beurteilt oder in unvertretbarer Weise gegen Bestimmungen über die Strafbemessung verstoßen hat.
+(2) Die in der Z. 1 des Abs. 1 angeführten Nichtigkeitsgründe können nur dann geltend gemacht werden, wenn der Beschwerdeführer den die Nichtigkeit begründenden Umstand gleich bei Beginn der Verhandlung oder, wenn er ihm erst später bekanntgeworden ist, sogleich, nachdem er ihm zur Kenntnis gekommen war, geltend gemacht hat.
+(3) Die unter Abs. 1 Z. 3 bis 6 und 10 erwähnten Nichtigkeitsgründe können zum Vorteile des Angeklagten nicht geltend gemacht werden, wenn unzweifelhaft erkennbar ist, daß die Formverletzung auf die Entscheidung keinen dem Angeklagten nachteiligen Einfluß üben konnte.
+(4) Zum Nachteile des Angeklagten können die unter Abs. 1 Z. 2, 7 und 10a erwähnten Nichtigkeitsgründe niemals, die unter Abs. 1 Z. 3 bis 6 und 10 erwähnten aber nur dann geltend gemacht werden, wenn erkennbar ist, daß die Formverletzung einen die Anklage beeinträchtigenden Einfluß auf die Entscheidung üben konnte, wenn sich außerdem der Ankläger widersetzt, die Entscheidung des Schwurgerichtshofes begehrt und sich sofort nach der Verweigerung oder Verkündung dieser Entscheidung die Nichtigkeitsbeschwerde vorbehalten hat.
+
 ## § 346
 <!-- {"label":"§ 346","id":"NOR12030668","since":"1975-12-31"} -->
 
@@ -2039,6 +2562,12 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 
 § 348. Für den Gerichtstag beim Obersten Gerichtshof ist dem Angeklagten, wenn er keinen Verteidiger hat, ohne Rücksicht auf Art und Höhe der für die strafbare Handlung, die dem Angeklagten in der Anklageschrift oder im Urteil erster Instanz zur Last gelegt wird, angedrohten Strafe, ein Rechtsanwalt als Verteidiger beizugeben (§ 286 Abs. 4).
 (BGBl. Nr. 569/1973, Art. III Z. 7)
+
+## § 349
+<!-- {"label":"§ 349","id":"NOR12030671","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 349. (1) Liegt einer der im § 345 Abs. 1 Z. 1 bis 9 und 10a erwähnten Nichtigkeitsgründe vor, so hebt der Oberste Gerichtshof den Wahrspruch der Geschwornen und das darauf beruhende Urteil auf und verweist, sofern er nicht aus dem im § 345 Abs. 1 Z. 7 angeführten Grunde den Angeklagten freispricht, die Sache an das Geschwornengericht des von ihm zu bezeichnenden Gerichtshofes zur nochmaligen Verhandlung und Entscheidung.
+(2) Werden nicht alle Teile des Wahrspruches vom geltend gemachten Nichtigkeitsgrund getroffen und ist eine Sonderung möglich, so läßt der Oberste Gerichtshof die nicht betroffenen Teile des Wahrspruches und des Urteiles von dieser Verfügung unberührt und trägt dem Gericht, an das die Sache verwiesen wird, auf, die unberührt gebliebenen Teile des Wahrspruches der Entscheidung mit zugrunde zu legen.
 
 ## § 350
 <!-- {"label":"§ 350","id":"NOR12030672","since":"1975-12-31"} -->
@@ -2112,11 +2641,28 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 (4) Ist die Wiederaufnahme nur zugunsten des Angeklagten bewilligt worden, so kann das neue Urteil keine schwerere Strafe über ihn verhängen, als ihm das erste Erkenntnis auferlegte.
 (5) Gegen das neue Erkenntnis stehen dieselben Rechtsmittel offen wie gegen jedes andere Urteil.
 
+## § 360
+<!-- {"label":"§ 360","id":"NOR12030682","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 360. (1) Das Gericht, das die Wiederaufnahme des Strafverfahrens zugunsten des Beschuldigten für zulässig erklärt, kann sofort ein Urteil fällen, wodurch der Beschuldigte freigesprochen oder seinem Antrag auf Anwendung eines milderen Strafsatzes stattgegeben wird.
+(2) Der Freigesprochene kann die Veröffentlichung des Erkenntnisses verlangen.
+
 ## § 361
 <!-- {"label":"§ 361","id":"NOR12030683","since":"1975-12-31"} -->
 
 § 361. (1) Das Gesuch eines Verurteilten um Wiederaufnahme des Verfahrens hemmt den Vollzug der Strafe nicht; es sei denn, daß der über die Wiederaufnahme entscheidende Gerichtshof nach Anhörung des Anklägers die Hemmung des Strafvollzuges nach den Umständen des Falles für angemessen erachtet.
 (2) Wird die Statthaftigkeit der Wiederaufnahme rechtskräftig ausgesprochen, so ist der Vollzug der Strafe unverzüglich einzustellen (§ 358) und über die Haft des Beschuldigten nach den im XIV. Hauptstück enthaltenen Bestimmungen zu entscheiden.
+
+## § 362
+<!-- {"label":"§ 362","id":"NOR12030684","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 362. (1) Der Oberste Gerichtshof ist berechtigt, nach Anhörung des Generalprokurators im außerordentlichen Weg und ohne an die im § 353 vorgezeichneten Bedingungen gebunden zu sein, die Wiederaufnahme des Strafverfahrens zugunsten des wegen eines Verbrechens oder Vergehens Verurteilten zu verfügen, wenn sich ihm
+- 1. bei der vorläufigen Beratung über eine Nichtigkeitsbeschwerde oder nach der öffentlichen Verhandlung über die Beschwerde oder
+- 2. bei einer auf besonderen Antrag des Generalprokuraturs vorgenommenen Prüfung der Akten erhebliche Bedenken gegen die Richtigkeit der dem Urteil zugrunde gelegten Tatsachen ergeben, die auch nicht durch einzelne vom Obersten Gerichtshof etwa angeordnete Erhebungen beseitigt werden.
+(2) Der Oberste Gerichtshof kann in solchen Fällen auch sofort ein neues Urteil schöpfen, wodurch der Beschuldigte freigesprochen oder ein milderer Strafsatz auf ihn angewendet wird (§ 360 Abs. 3); hiezu ist jedoch Einstimmigkeit erforderlich.
+(3) Anträge von Privaten, die auf Herbeiführung eines der vorstehend erwähnten Beschlüsse des Obersten Gerichtshofes abzielen, sind von den Gerichten abzuweisen, bei denen sie einlaufen; auch dürfen sie niemals zum Gegenstande der Erörterung in der mündlichen Verhandlung gemacht werden.
+(4) Auf die vom Obersten Gerichtshofe verfügte Wiederaufnahme des Strafverfahrens sind die §§ 358 und 359 anzuwenden.
+(5) Die Entscheidung über die Hemmung des Strafvollzuges und über die Verweisung des weiteren Verfahrens an das Gericht eines anderen Sprengels steht nur dem Obersten Gerichtshofe zu.
 
 ## § 363
 <!-- {"label":"§ 363","id":"NOR12030685","since":"1975-12-31"} -->
@@ -2211,6 +2757,11 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 (9) Soweit der Bund einen Vorschuß geleistet hat, gehen die Ansprüche des Antragstellers von Gesetzes wegen auf den Bund über. Für die Wirksamkeit dieses Forderungsüberganges gegenüber dem Verurteilten gelten der letzte Satz des § 1395 und der erste Satz des § 1396 des Allgemeinen bürgerlichen Gesetzbuches dem Sinne nach. Sobald die Ansprüche auf den Bund übergegangen sind, hat der Verurteilte Zahlungen bis zur Höhe des gewährten Vorschusses an den Präsidenten des Gerichtshofes zweiter Instanz zu erbringen.
 (10) Soweit der Verurteilte keine Zahlungen (Abs. 9) leistet, hat der Präsident des Gerichtshofes zweiter Instanz die Forderung zwangsweise hereinzubringen. Soweit eine sofortige zwangsweise Hereinbringung mit Rücksicht auf den Vollzug der Strafe offenbar aussichtslos wäre, kann sie bis nach dessen Beendigung aufgeschoben werden.
 
+## § 373b
+<!-- {"label":"§ 373b","id":"NOR12030697","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 373b. Ist im Fall einer Abschöpfung der Bereicherung nach § 20a StGB dem durch die strafbare Handlung Geschädigten eine Entschädigung zwar rechtskräftig zuerkannt, aber noch nicht geleistet worden, so hat der Geschädigte unbeschadet des § 373a das Recht zu verlangen, daß seine Ansprüche aus dem vom Bund vereinnahmten Geldbetrag befriedigt werden.
+
 ## § 374
 <!-- {"label":"§ 374","id":"NOR12030698","since":"1975-12-31"} -->
 
@@ -2220,6 +2771,12 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 <!-- {"label":"§ 375","id":"NOR12030699","since":"1975-12-31"} -->
 
 § 375. Wenn bei einem Beschuldigten ein nach allem Anscheine fremdes Gut gefunden wird, dessen Eigentümer er nicht angeben kann oder will, und wenn sich binnen einer angemessenen Frist niemand mit einem Eigentumsanspruche gemeldet hat, ist vom Untersuchungsrichter die Beschreibung eines solchen Gutes so abzufassen, daß es zwar vom Eigentümer erkannt werden kann, daß jedoch einige wesentliche Unterscheidungszeichen verschwiegen werden, um ihre Bezeichnung dem Eigentümer als Beweis seines Rechtes vorzubehalten.
+
+## § 376
+<!-- {"label":"§ 376","id":"NOR12030700","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 376. (1) Eine solche Beschreibung ist durch Edikt an den Orten öffentlich bekanntzumachen, wo sich der Beschuldigte aufgehalten hat oder wo die ihm zur Last gelegten strafbaren Handlungen begangen wurden. In diesem Edikt ist der Eigentümer aufzufordern, daß er sich binnen Jahresfrist vom Tage der dritten Einschaltung des Ediktes melde und sein Eigentumsrecht nachweise.
+(2) Die Auffindung von Gegenständen, deren Wert 5 000 S nicht erreicht und derentwegen eine unverzügliche abgesonderte Bekanntmachung nicht aus anderen Gründen notwendig erscheint, kann von Zeit zu Zeit in gemeinsamen Edikten bekanntgemacht werden. (BGBl. Nr. 175/1963, Art. II Abs. 1 Z. 3)
 
 ## § 377
 <!-- {"label":"§ 377","id":"NOR12030701","since":"1975-12-31"} -->
@@ -2246,6 +2803,30 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 **Von den Kosten des Strafverfahrens**
 § 380. (1) Sofern die besonderen Vorschriften über die Gerichtsgebühren nichts anderes bestimmen, sind in Strafsachen keine Gebühren zu entrichten.
 (2) Werden Beschuldigte zu Wagen befördert, so haben die Gemeinden den nötigen Vorspann beizuschaffen und dafür die Vergütung nach den für den Vorspann bestehenden Vorschriften anzusprechen.
+
+## § 381
+<!-- {"label":"§ 381","id":"NOR12030705","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 381. (1) Die Kosten des Strafverfahrens, die von der zum Kostenersatze verpflichteten Partei zu ersetzen sind, umfassen:
+- 1. einen Pauschalbetrag als Anteil an den im folgenden nicht besonders angeführten Kosten der Strafrechtspflege einschließlich der Kosten von Amtshandlungen der Sicherheitsbehörden und ihrer Organe im Dienste der Strafjustiz (Pauschalkostenbeitrag);
+- 2. die Gebühren der Sachverständigen, sofern diese Gebühren insgesamt den Betrag von 1 000 S übersteigen;
+- 3. eine Vergütung für Auskünfte, Befunde und Gutachten von Behörden (Ämtern, Anstalten) in der Höhe, wie sie für solche Auskünfte, Befunde und Gutachten in Privatangelegenheiten zu entrichten wäre;
+- 4. die Kosten der Beförderung und Bewachung des Beschuldigten, einschließlich der durch eine Auslieferung des Beschuldigten aus einem fremden Staat verursachten Kosten, sowie die Kosten aus dem Ausland geladener Zeugen, sofern diese Kosten insgesamt den Betrag von 1 000 S übersteigen;
+- 5. die durch die Beschlagnahme von Sachen verursachten Kosten, sofern sie insgesamt den Betrag von 1 000 S übersteigen;
+- 6. die Kosten der Vollstreckung des Strafurteiles, ausgenommen die Kosten des Vollzuges einer Freiheitsstrafe;
+- 7. die im Strafverfahren zu entrichtenden Gerichtsgebühren;
+- 8. die Kosten der Verteidiger und anderer Parteienvertreter.
+(BGBl. Nr. 267/1968, Art. I; BGBl. Nr. 145/1969, Art. II Z. 2)
+(2) Diese Kosten werden, soweit sich aus besonderen gesetzlichen Vorschriften nichts anderes ergibt, mit Ausnahme der unter Abs. 1 Z. 3, 7 und 8 bezeichneten Kosten vom Bunde vorgeschossen, vorbehaltlich des Rückersatzes nach den Bestimmungen der §§ 389 bis 391. (BGBl. Nr. 267/1968, Art. I; BGBl. Nr. 145/1969, Art. II Z. 2)
+(3) Der Pauschalkostenbeitrag (Abs. 1 Z 1) darf folgende Beträge nicht übersteigen:
+- 1. im Verfahren vor den Geschwornengerichten 30 000 S,
+- 2. im Verfahren vor den Schöffengerichten 15 000 S,
+- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 6 000 S,
+- 4. im Verfahren vor den Bezirksgerichten 3 000 S.
+(4) Spricht ein Gerichtshof lediglich eine Verurteilung wegen einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung aus, so darf der Pauschalkostenbeitrag den für das Verfahren vor den Bezirksgerichten vorgesehenen Betrag nicht übersteigen. Im Verfahren vor den Bezirksgerichten auf Grund einer Privatanklage ist ein Pauschalkostenbeitrag nicht zu bestimmen, wenn keine Hauptverhandlung stattgefunden hat und auch keine Zeugen- oder Sachverständigengebühren aufgelaufen sind. (BGBl. Nr. 267/1968, Art. I; BGBl. Nr. 423/1974, Art. I Z. 109)
+(5) Bei Bemessung des Pauschalkostenbeitrages sind die Belastung der im Strafverfahren tätigen Behörden und Dienststellen und das Ausmaß der diesen erwachsenen, nicht besonders zu vergütenden Auslagen sowie das Vermögen, das Einkommen und die anderen für die wirtschaftliche Leistungsfähigkeit des Ersatzpflichtigen maßgebenden Umstände zu berücksichtigen. (BGBl. Nr. 267/1968, Art. I)
+(6) Die Kosten für die Beiziehung eines Dolmetschers sind bei Bemessung des Pauschalkostenbeitrages nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Angeklagte der Gerichtssprache nicht hinreichend kundig ist. Das gleiche gilt für Kosten, die daraus erwachsen, daß der Angeklagte wegen eines Gebrechens nicht fähig ist, sich mit dem Gericht zu verständigen, und eine Person zugezogen werden muß, die fähig ist, die Verständigung zwischen dem Gericht und dem Angeklagten zu vermitteln. Weitergehende Rechte, die sprachlichen Minderheiten bundesgesetzlich eingeräumt sind, bleiben unberührt. (BGBl. Nr. 267/1968, Art. I)
+(7) Die Kosten der Verwahrungs- und Untersuchungshaft sind bei Bemessung des Pauschalkostenbeitrages zu berücksichtigen, es sei denn, daß der Verhaftete für die Haft entschädigt worden ist. Bei der Berücksichtigung ist auf eine vom Verurteilten in der Verwahrungs- oder Untersuchungshaft etwa geleistete Arbeit angemessen Bedacht zu nehmen. (BGBl. Nr. 145/1969, Art. II Z. 2; BGBl. Nr. 423/1974, Art. I Z. 109)
 
 ## § 382
 <!-- {"label":"§ 382","id":"NOR12030706","since":"1975-12-31"} -->
@@ -2281,6 +2862,13 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 <!-- {"label":"§ 388","id":"NOR12030712","since":"1975-12-31"} -->
 
 § 388. (Aufgehoben; BGBl. Nr. 145/1969, Art. II Z. 3)
+
+## § 389
+<!-- {"label":"§ 389","id":"NOR12030713","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 389. (1) Wird der Angeklagte einer strafbaren Handlung schuldig erkannt, so ist in der Entscheidung zugleich auszudrücken, daß er auch die Kosten des Strafverfahrens zu ersetzen habe.
+(2) Doch hat der Gerichtshof in dem Falle, wenn sich das Verfahren auf mehrere strafbare Handlungen bezog, die Kosten hinsichtlich der Handlungen, deren der Angeklagte nicht für schuldig erkannt wird, soweit es tunlich ist, vom Ersatz auszuscheiden.
+(3) Die Verpflichtung zum Ersatz der Kosten trifft jedoch den rechtskräftig Verurteilten nur für seine Person; sie geht nicht auf die Erben über. Von mehreren Angeklagten ist jeder einzelne zur Tragung des Pauschalkostenbeitrages, der dem gegen ihn gefällten Erkenntnis entspricht, sowie der Kosten zu verurteilen, die durch seine Anhaltung in Verwahrungs- und Untersuchungshaft, seine Verteidigung, den Strafvollzug oder durch besondere, nur bei ihm eingetretene Ereignisse oder durch sein besonderes Verschulden entstanden sind. Zur Bezahlung aller anderen Kosten des Strafverfahrens sind sämtliche Angeklagten zur ungeteilten Hand zu verurteilen, sofern der Gerichtshof nicht besondere Gründe findet, eine Beschränkung dieser Haftung eintreten zu lassen.
 
 ## § 390
 <!-- {"label":"§ 390","id":"NOR12030714","since":"1975-12-31"} -->
@@ -2376,6 +2964,13 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 
 § 399. Ein Strafurteil gegen eine Person, die ein öffentliches Amt oder eine öffentliche Würde bekleidet, ist ihrem unmittelbaren Vorgesetzten bekanntzugeben, sobald es rechtskräftig wurde.
 
+## § 400
+<!-- {"label":"§ 400","id":"NOR12030727","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 400. (1) Über die Anrechnung einer vom Verurteilten nach der Fällung des Urteiles erster Instanz in Vorhaft zugebrachten Zeit (§ 38 StGB) hat der Vorsitzende des Gerichtes, das in erster Instanz erkannt hat, mit Beschluß zu entscheiden. Gegen diesen Beschluß steht dem Verurteilten und dem Ankläger die binnen vierzehn Tagen einzubringende Beschwerde an den übergeordneten Gerichtshof zu.
+(2) Einen Beschluß nach Abs. 1 hat der Vorsitzende auf Antrag oder von Amts wegen auch dann zu fassen, wenn im Urteil die Anrechnung einer Vorhaft oder einer im Ausland verbüßten Strafe (§ 66 StGB) unterblieben ist. Ist eine solche Anrechnung fehlerhaft erfolgt, so hat sie der Vorsitzende jederzeit zu berichtigen (§ 270 Abs. 4), zum Nachteil des Angeklagten jedoch nur, solange das Urteil nicht rechtskräftig ist. Die Abweisung eines darauf gerichteten Antrages sowie die vorgenommene Berichtigung können nach Maßgabe des § 270 Abs. 4 mit Beschwerde angefochten werden.
+(BGBl. Nr. 423/1974, Art. I Z. 113)
+
 ## § 401
 <!-- {"label":"§ 401","id":"NOR12030728","since":"1975-12-31"} -->
 
@@ -2419,6 +3014,12 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 § 407. Von der Verurteilung einer Person, die nicht die österreichische Staatsbürgerschaft besitzt, ist die für die Ausübung der Fremdenpolizei zuständige Behörde unverzüglich zu verständigen.
 (BGBl. Nr. 423/1974, Art. I Z. 114)
 
+## § 408
+<!-- {"label":"§ 408","id":"NOR12030736","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 408. (1) Ist der Verfall oder die Einziehung von Gegenständen ausgesprochen und befinden sich diese Gegenstände nicht bereits in gerichtlicher Verwahrung, so ist der Verurteilte oder ein anderer Inhaber der Gegenstände vom Strafgericht schriftlich aufzufordern, sie binnen vierzehn Tagen zu erlegen, widrigens sie ihm zwangsweise abgenommen werden. Kommt der Inhaber dieser Aufforderung nicht nach, so ist die Einbringungsstelle um die Einleitung der Exekution zu ersuchen. (BGBl. Nr. 145/1969, Art. II Z. 10; BGBl. Nr. 423/1974, Art. I Z. 115)
+(2) Ein verfallener oder eingezogener Gegenstand, dessen Wert 30 000 S übersteigt, ist der Finanzlandesdirektion zur Verfügung zu stellen, in deren Sprengel das Gericht seinen Sitz hat. Im übrigen sind verfallene oder eingezogene Gegenstände, die in wissenschaftlicher oder geschichtlicher Beziehung oder für eine Lehr-, Versuchs-, Forschungs- oder sonstige Fachtätigkeit von Interesse sind, den hiefür in Österreich bestehenden staatlichen Einrichtungen und Sammlungen zur Verfügung zu stellen, Gegenstände, die zur Deckung des Sachaufwandes der Justiz unmittelbar herangezogen werden können, hiezu zu verwenden, andere Gegenstände aber auf die im § 377 angeordnete Weise zu veräußern. Gegenstände, die danach weder verwendet noch verwertet werden können, sind zu vernichten. (BGBl. Nr. 423/1974, Art. I Z. 115)
+
 ## § 409
 <!-- {"label":"§ 409","id":"NOR12030737","since":"1975-12-31"} -->
 
@@ -2441,6 +3042,28 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 § 410. (1) Wenn nach eingetretener Rechtskraft eines Strafurteiles Milderungsgründe hervorkommen, die zur Zeit der Urteilsfällung noch nicht vorhanden oder doch nicht bekannt waren und die zwar nicht die Anwendung eines anderen Strafsatzes, aber doch offenbar eine mildere Bemessung der Strafe herbeigeführt haben würden, so hat der Gerichtshof erster Instanz, sobald er sich vom Vorhandensein dieser Milderungsgründe überzeugt, einen Antrag auf angemessene Milderung der Strafe an den Gerichtshof zweiter Instanz zu stellen, der über den Antrag nach Anhörung des Oberstaatsanwaltes entscheidet.
 (2) Gegen die Ablehnung eines auf Strafmilderung gerichteten Gesuches oder Antrages ist kein Rechtsmittel zulässig.
 (3) Tritt der Gerichtshof zweiter Instanz dem Antrag auf Milderung einer vom Obersten Gerichtshofe bemessenen Strafe bei, so hat er diesen Antrag dem Obersten Gerichtshofe vorzulegen, der darüber nach Anhörung des Generalprokurators endgültig entscheidet.
+
+## § 410a
+<!-- {"label":"§ 410a","id":"NOR12030740","since":"1988-03-01"} -->
+
+§ 410a. Über die Neubemessung des Tagessatzes nach § 19 Abs. 4 StGB und des Geldbetrages nach § 20a Abs. 4 StGB hat das Gericht, das in erster Instanz erkannt hat, auf Antrag mit Beschluß zu entscheiden. Der Vorsitzende hat die Erhebung der für die Entscheidung maßgebenden Umstände zu veranlassen. Gegen den Beschluß steht dem Verurteilten und dem Ankläger die binnen vierzehn Tagen einzubringende Beschwerde an den übergeordneten Gerichtshof zu.
+(BGBl. Nr. 423/1974, Art. I Z. 118)
+
+## § 410b
+<!-- {"label":"§ 410b","id":"NOR12030741","since":"1988-03-01"} -->
+
+§ 410b. (1) Mit dem Tod des Verurteilten erlischt die Verbindlichkeit zur Zahlung von Geldstrafen, soweit sie noch nicht vollzogen worden sind.
+(2) Abs. 1 gilt dem Sinne nach für den Verfalls- und Wertersatz und für die Abschöpfung der Bereicherung.
+
+## § 411
+<!-- {"label":"§ 411","id":"NOR12030742","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 411. (1) Eine im Gesetze nicht vorgesehene Nachsicht oder Milderung der Strafe steht nur dem Bundespräsidenten zu.
+(2) Gnadengesuche haben keine aufschiebende Wirkung. Der Bundesminister für Justiz kann jedoch in Übereinstimmung mit dem Bundespräsidenten aus Anlaß eines Gnadengesuches oder erwogenen Gnadenerweises eine vorläufige Hemmung des Strafvollzuges zur Durchführung der erforderlichen Erhebungen und zur Einholung von Stellungnahmen der Gerichte und staatsanwaltschaftlichen Behörden anordnen. Die vorläufige Hemmung darf nicht für mehr als sechs Monate angeordnet werden. Zeiten eines aus anderen Gründen erfolgten Strafaufschubes und die im § 3 StVG bestimmte Monatsfrist sind in die Frist von sechs Monaten nicht einzurechnen. Während der vorläufigen Hemmung ist die Wirksamkeit einer schon erlassenen Strafvollzugsanordnung aufgeschoben. Im übrigen sind Gnadengesuche, sofern nicht in einzelnen Fällen etwas anderes angeordnet wird, nach den folgenden Bestimmungen zu behandeln.
+(3) Bringt ein Verurteilter nach Antritt der Strafe beim Leiter der Anstalt zum Vollzug von Freiheitsstrafen oder bei dem mit einer Nachschau beauftragten Beamten ein Gnadengesuch an, so ist es mit der Äußerung des Anstaltsleiters über das Betragen und den Gesundheitszustand des Strafgefangenen dem Gerichte zu übermitteln, das in erster Instanz erkannt hat.
+(4) Dieses Gericht, an das auch alle anderen Gnadengesuche zu leiten sind, hat das Gesuch zu prüfen und zurückzuweisen, wenn es nicht findet, daß wichtige Gründe für die Milderung oder Nachsicht der Strafe sprechen. Im entgegengesetzten Falle legt es das Gesuch mit seinem Antrage dem Gerichtshof zweiter Instanz vor, der darüber nach Anhörung des Oberstaatsanwaltes Beschluß faßt und das Gesuch entweder zurückweist oder mit seinem Antrage dem Bundesministerium für Justiz vorlegt. Hat über das Urteil der Oberste Gerichtshof auf Grund des § 288 Abs. 2 Z. 3 oder des § 351 entschieden, so ist der das Gnadengesuch befürwortende Antrag des Gerichtshofes zweiter Instanz an den Obersten Gerichtshof zu richten; der Oberste Gerichtshof entscheidet nach Anhörung des Generalprokurators, ob das Gesuch zurückzuweisen oder beim Bundesministerium für Justiz zu befürworten sei.
+(5) Gegen die Zurückweisung eines Gnadengesuches durch eines der genannten Gerichte ist keine Beschwerde zulässig.
+(6) Die vorstehenden Bestimmungen gelten auch für Gesuche um gnadenweise Tilgung einer Verurteilung. Betrifft das Gesuch mehrere Verurteilungen, so kommt die Prüfung des Gesuches jenem Gericht zu, das zuletzt entschieden hat, unter Gerichten verschiedener Ordnung aber dem Gerichtshof erster Instanz, der zuletzt entschieden hat. Betrifft das Gesuch nur ausländische Verurteilungen, so kommt die Prüfung dem Gerichtshof erster Instanz zu, in dessen Sprengel der Verurteilte seinen Wohnsitz oder Aufenthalt hat, sonst dem Landesgericht für Strafsachen Wien. (BGBl. Nr. 423/1974, Art. I Z. 119)
 
 ## § 412
 <!-- {"label":"§ 412","id":"NOR12030743","since":"1975-12-31"} -->
@@ -2551,6 +3174,24 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 
 § 428. Durch das Nichterscheinen eines Angeklagten und das dadurch veranlaßte Ungehorsamverfahren darf das Verfahren gegen die anwesenden Mitangeklagten nicht verzögert werden. Werden in solchen Fällen Gegenstände, die zur Überweisung der Angeklagten dienen können, den Eigentümern zurückgestellt, so kann diesen die Verpflichtung auferlegt werden, die Beweisstücke auf Begehren wieder beizubringen. Zugleich ist eine genaue Beschreibung der zurückgestellten Gegenstände zu den Akten zu bringen.
 
+## § 429
+<!-- {"label":"§ 429","id":"NOR12030761","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**XXV. Hauptstück**
+**Vom Verfahren bei vorbeugenden Maßnahmen und beim Verfall (BGBl. Nr. 423/1974, Art. I Z. 124)**
+**I. Vom Verfahren zur Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 StGB**
+§ 429. (1) Liegen hinreichende Gründe für die Annahme vor, daß die Voraussetzungen des § 21 Abs. 1 StGB gegeben seien, so hat der Ankläger einen Antrag auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher zu stellen. Für diesen Antrag gelten die Bestimmungen über die Anklageschrift dem Sinne nach. Für das Verfahren auf Grund eines solchen Antrages gelten sinngemäß die Bestimmungen über das Strafverfahren, soweit im folgenden nichts anderes bestimmt wird.
+(2) Einem Antrag nach Abs. 1 muß eine Voruntersuchung gegen den Betroffenen vorangehen, für die folgende Besonderheiten gelten:
+- 1. Der Betroffene muß durch einen Verteidiger vertreten sein. Dieser ist zur Stellung von Anträgen zugunsten des Betroffenen auch gegen dessen Willen berechtigt.
+- 2. Der Betroffene ist mindestens durch einen Sachverständigen aus dem Gebiet der Psychiatrie zu untersuchen.
+- 3. Der Untersuchungsrichter kann zu jeder Vernehmung des Betroffenen ein oder zwei Sachverständige beiziehen.
+- 4. Ist anzunehmen, daß die Hauptverhandlung in Abwesenheit des Betroffenen wird durchgeführt werden müssen (§ 430 Abs. 5), so ist dem Ankläger, dem Verteidiger und dem gesetzlichen Vertreter des Betroffenen Gelegenheit zur Beteiligung an einer abschließenden Vernehmung des Betroffenen zu geben.
+- 5. Von Vernehmungen des Betroffenen ist abzusehen, soweit sie wegen seines Zustandes nicht oder nur unter erheblicher Gefährdung seiner Gesundheit möglich sind.
+(3) Das nach § 109 Jurisdiktionsnorm zuständige Gericht ist sogleich vom Verfahren zu verständigen.
+(4) Liegt einer der im § 180 Abs. 2 oder 7 angeführten Haftgründe vor, kann der Betroffene nicht ohne Gefahr für sich oder andere auf freiem Fuß bleiben oder ist seine ärztliche Beobachtung erforderlich, so ist seine vorläufige Anhaltung in einer Anstalt für geistig abnorme Rechtsbrecher oder seine Einweisung in eine öffentliche Krankenanstalt für Geisteskrankheiten anzuordnen. Diese Krankenanstalten sind verpflichtet, den Betroffenen aufzunehmen und für die erforderliche Sicherung seiner Person zu sorgen. Die Pflegegebühren trägt der Bund.
+(5) Über die Zulässigkeit der vorläufigen Anhaltung ist auf Antrag oder von Amts wegen in sinngemäßer Anwendung der §§ 113, 114 und 194 bis 196 zu entscheiden. Auf die vorläufige Anhaltung in einer Anstalt für geistig abnorme Rechtsbrecher sind die Bestimmungen über den Vollzug der Anhaltung in einer solchen Anstalt dem Sinne nach anzuwenden.
+(6) Im Falle eines Strafurteils (§ 434) ist die vorläufige Anhaltung auf Freiheits- und Geldstrafen anzurechnen (§ 38 StGB).
+
 ## § 430
 <!-- {"label":"§ 430","id":"NOR12030762","since":"1975-12-31"} -->
 
@@ -2560,6 +3201,14 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 (4) Der Hauptverhandlung ist bei sonstiger Nichtigkeit ein Sachverständiger (§ 429 Abs. 2 Z. 2) beizuziehen.
 (5) Soweit der Zustand des Betroffenen eine Beteiligung an der Hauptverhandlung innerhalb angemessener Frist nicht gestattet oder von einer solchen Beteiligung eine erhebliche Gefährdung seiner Gesundheit zu besorgen wäre, ist die Hauptverhandlung in Abwesenheit des Betroffenen durchzuführen. Hierüber entscheidet das Gericht nach Vernehmung der Sachverständigen und Durchführung der allenfalls sonst erforderlichen Erhebungen mit Beschluß. Der Beschluß kann auch schon vor der Hauptverhandlung vom Vorsitzenden gefaßt werden und ist in diesem Fall durch das binnen vierzehn Tagen einzubringende Rechtsmittel der Beschwerde gesondert anfechtbar. Ein Beschluß, die Hauptverhandlung zur Gänze in Abwesenheit des Betroffenen durchzuführen, darf nur gefaßt werden, nachdem sich der Vorsitzende vom Zustand des Betroffenen überzeugt und mit ihm gesprochen hat. Wird von der Vernehmung des Betroffenen ganz oder teilweise abgesehen, wurde er aber in der Voruntersuchung vernommen, so ist das hierüber aufgenommene Protokoll zu verlesen.
 (6) Ein Anschluß an das Verfahren wegen privatrechtlicher Ansprüche ist unzulässig.
+
+## § 431
+<!-- {"label":"§ 431","id":"NOR12030763","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 431. (1) Hat der Betroffene einen gesetzlichen Vertreter, so sind diesem der Antrag und sämtliche gerichtlichen Entscheidungen auf dieselbe Weise bekanntzumachen wie dem Betroffenen selbst. Der gesetzliche Vertreter ist auch von der Anordnung der Hauptverhandlung zu benachrichtigen.
+(2) Der gesetzliche Vertreter ist berechtigt, für den Betroffenen auch gegen dessen Willen Einspruch gegen den Antrag (§§ 208 bis 210) zu erheben und alle Rechtsmittel zu ergreifen, die das Gesetz dem Betroffenen gewährt. Die Frist zur Erhebung von Rechtsmitteln läuft für den gesetzlichen Vertreter von dem Tage, an dem ihm die Entscheidung eröffnet wird.
+(3) Hat der Betroffene keinen gesetzlichen Vertreter, ist dieser der Beteiligung an der mit Strafe bedrohten Handlung des Betroffenen verdächtig oder überwiesen, kann er dem Betroffenen aus anderen Gründen im Verfahren nicht beistehen oder ist er trotz ordnungsgemäßer Benachrichtigung zur Hauptverhandlung nicht erschienen, so stehen die Rechte des gesetzlichen Vertreters dem Verteidiger des Betroffenen zu.
+(4) Von der Anordnung der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 StGB ist das nach § 109 Jurisdiktionsnorm zuständige Gericht zu verständigen.
 
 ## § 432
 <!-- {"label":"§ 432","id":"NOR12030764","since":"1975-12-31"} -->
@@ -2578,6 +3227,13 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 § 434. (1) Erachtet das Gericht in einem Verfahren, das auf die Unterbringung einer Person in einer Anstalt für geistig abnorme Rechtsbrecher gerichtet ist, daß der Betroffene wegen der Tat bestraft werden könnte, so hat es die Parteien hierüber zu hören. In der Hauptverhandlung ist über einen allfälligen Vertagungsantrag zu entscheiden. Das gleiche gilt, wenn das Gericht in einem Strafverfahren zur Auffassung gelangt, daß eine Unterbringung nach § 21 Abs. 1 StGB in Betracht kommt. Wird das Verfahren vom Einzelrichter geführt, so hat dieser bei sonstiger Nichtigkeit (§ 468 Abs. 1 Z. 2) seine Nichtzuständigkeit auszusprechen (§ 261).
 (2) Der Antrag auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher steht einer Anklageschrift gleich. Der Ankläger hat jedoch das Recht, den Antrag bis zum Beginn der Hauptverhandlung gegen eine Anklageschrift auszutauschen.
 (3) Auf Grund der Anklageschrift kann eine Unterbringung nach § 21 Abs. 1 StGB nur angeordnet werden, wenn in der Hauptverhandlung die Vorschriften des § 430 Abs. 3 und 4 und des § 431 Abs. 1 letzter Satz beobachtet worden sind. Erforderlichenfalls ist die Hauptverhandlung zu vertagen (§ 276).
+
+## § 435
+<!-- {"label":"§ 435","id":"NOR12030767","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**II. Vom Verfahren zur Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 2 StGB, in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher nach § 22 StGB oder in einer Anstalt für gefährliche Rückfallstäter nach § 23 StGB**
+§ 435. (1) Über die Anwendung der in den §§ 21 Abs. 2, 22 und 23 StGB vorgesehenen vorbeugenden Maßnahmen ist in der Regel (§ 441) im Strafurteil zu entscheiden.
+(2) Die Anordnung der Unterbringung in einer der in diesen Bestimmungen genannten Anstalten oder ihr Unterbleiben bildet einen Teil des Ausspruches über die Strafe und kann zugunsten und zum Nachteil des Verurteilten mit Nichtigkeitsbeschwerde und mit Berufung angefochten werden.
 
 ## § 436
 <!-- {"label":"§ 436","id":"NOR12030768","since":"1975-12-31"} -->
@@ -2631,6 +3287,11 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 § 444. (1) Personen, die ein Recht auf die vom Verfall oder von der Einziehung bedrohten Sachen haben oder ein solches Recht geltend machen, sind zur Hauptverhandlung zu laden. Sie haben in der Hauptverhandlung und im nachfolgenden Verfahren, soweit es sich um den Verfall oder die Einziehung handelt, die Rechte des Beschuldigten. Durch ihr Nichterscheinen werden das Verfahren und die Urteilsfällung nicht gehemmt.
 (2) Machen die im Abs. 1 erwähnten Personen ihr Recht erst nach Rechtskraft der Entscheidung über den Verfall oder die Einziehung geltend, so steht es ihnen frei, ihre Ansprüche auf den Gegenstand oder dessen Kaufpreis (§ 408) binnen 30 Jahren nach der Entscheidung gegen den Bund im Zivilrechtsweg geltend zu machen.
 
+## § 444a
+<!-- {"label":"§ 444a","id":"NOR12030777","since":"1988-03-01"} -->
+
+§ 444a. Die Bestimmungen über den Verfall gelten, soweit nichts anderes bestimmt ist, dem Sinne nach für die Haftung für Geldstrafen, den Verfalls- und Wertersatz und die Abschöpfung der Bereicherung.
+
 ## § 445
 <!-- {"label":"§ 445","id":"NOR12030778","since":"1975-12-31"} -->
 
@@ -2671,6 +3332,14 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 § 450. Hält das Bezirksgericht dafür, daß der Gerichtshof erster Instanz oder das Geschwornengericht zuständig sei, so hat es dies dem Staatsanwalt am Gerichtshof erster Instanz oder dem Privatankläger (§§ 46, 449) bekanntzugeben. Verweist aber der Gerichtshof erster Instanz oder ein höheres Gericht die Sache wieder an das Bezirksgericht zurück, so kann dieses sie nicht weiter wegen Nichtzuständigkeit von sich abweisen.
 (BGBl. Nr. 423/1974, Art. I Z. 128)
 
+## § 451
+<!-- {"label":"§ 451","id":"NOR12030784","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 451. (1) Es findet weder eine förmliche Voruntersuchung noch eine abgesonderte Verhandlung über die Versetzung in den Anklagestand statt. Es genügt ein allgemeiner, schriftlich oder mündlich angebrachter Antrag auf gesetzliche Bestrafung.
+(2) Ist der Richter der Überzeugung, daß die dem Antrag zugrunde liegende Tat vom Gesetz nicht mit Strafe bedroht ist oder daß Umstände vorliegen, durch die die Strafbarkeit der Tat aufgehoben oder die Verfolgung wegen der Tat ausgeschlossen ist, so hat er das Verfahren mit Beschluß einzustellen.
+(3) Wird dem Richter zugleich der Beschuldigte vorgeführt und gesteht er die ihm zur Last gelegte Tat oder erscheinen der Ankläger und der Beschuldigte zugleich vor dem Richter, und sind alle Beweismittel für die Anklage und Verteidigung zur Hand, so kann der Richter mit Zustimmung des Beschuldigten sogleich die Verhandlung vornehmen (§ 456) und das Urteil fällen.
+(4) Außer diesem Fall aber ist nach Vornahme der etwa nötig befundenen Vorerhebungen ein Tag zur Hauptverhandlung festzusetzen.
+
 ## § 454
 <!-- {"label":"§ 454","id":"NOR12030787","since":"1975-12-31"} -->
 
@@ -2688,10 +3357,37 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 
 § 456. Die Hauptverhandlung vor dem Bezirksgerichte (§ 9) ist öffentlich bei sonstiger Nichtigkeit, jedoch unter den in den §§ 228 bis 231 enthaltenen Beschränkungen. Schreitet ein Privatankläger ein, so wird die Öffentlichkeit ausgeschlossen, wenn beide Teile übereinstimmend darauf antragen.
 
+## § 457
+<!-- {"label":"§ 457","id":"NOR12030790","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 457. Die Verhandlung beginnt mit dem Vortrag der Anklage und der allfälligen Gegenäußerung des Verteidigers oder, wenn der Beschuldigte keinen Verteidiger hat, des Beschuldigten (§ 244). Hierauf wird der Beschuldigte oder sein Machthaber darüber vernommen, und die Beweise werden vorgeführt. Sodann werden der Ankläger und der Privatbeteiligte mit ihren Anträgen und der Beschuldigte und sein Verteidiger mit ihrer Antwort gehört. Der Ankläger kann sich darauf beschränken, im allgemeinen den Antrag auf Anwendung des Gesetzes zu stellen.
+
+## § 458
+<!-- {"label":"§ 458","id":"NOR12030791","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 458. (1) Nach Schluß der Verhandlung wird das Urteil gefällt, samt den wesentlichen Gründen vom Richter verkündet und bei sonstiger Nichtigkeit dem Protokoll einverleibt oder beigelegt.
+(2) Wird jedoch der Beschuldigte freigesprochen oder nach einem umfassenden und durch die übrigen Ergebnisse der Verhandlung unterstützten Geständnis verurteilt oder wird die aus mehreren Punkten bestehende Anklage teils auf die eine, teils auf die andere Art erledigt und verzichten in allen diesen Fällen die Parteien auf alle Rechtsmittel oder melden sie innerhalb der hiefür offenstehenden Frist kein Rechtsmittel an, so kann das Protokoll über die Hauptverhandlung (§ 271) durch einen vom Richter und vom Schriftführer zu unterschreibenden Vermerk ersetzt werden, der lediglich die Namen der Parteien, ihrer Vertreter und der vernommenen Zeugen und Sachverständigen enthält. Der öffentliche Ankläger und, sofern sie ein rechtliches Interesse glaubhaft machen, der Privatankläger, der Privatbeteiligte und der Beschuldigte können binnen vierzehn Tagen nach Verkündung des Urteils die Herstellung des Protokolls und die Zustellung einer Abschrift verlangen.
+(3) Unter den im Abs. 2 erster Satz bezeichneten Voraussetzungen kann das Urteil in gekürzter Form ausgefertigt werden, es sei denn, daß die Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher angeordnet wird. Die gekürzte Urteilsausfertigung hat zu enthalten:
+- 1. die im § 270 Abs. 2 erwähnten Angaben mit Ausnahme der Entscheidungsgründe;
+- 2. im Falle einer Verurteilung die für die Strafbemessung maßgebenden Umstände in Schlagworten;
+- 3. im Falle einer Verurteilung zu einer in Tagessätzen bemessenen Geldstrafe die für die Bemessung des Tagessatzes maßgebenden Umstände (§ 19 Abs. 2 StGB) in Schlagworten;
+- 4. im Falle einer Verurteilung unter Verweisung eines Privatbeteiligten mit seinen Entschädigungsansprüchen auf den Zivilrechtsweg (§ 366 Abs. 2) die vom Gericht als erwiesen angenommenen Tatsachen in gedrängter Darstellung;
+- 5. im Falle eines Freispruches einen Hinweis darauf, daß die Tat nicht als erwiesen angenommen worden ist oder welche anderen Gründe für die Entscheidung maßgebend waren.
+(4) Der Richter ist befugt, nach Schluß der Verhandlung die Fällung des Urteiles bis auf den folgenden Tag auszusetzen.
+(5) Im übrigen haben die im XVIII. Hauptstücke für die Hauptverhandlung erteilten Vorschriften auch für die Verhandlung vor dem Bezirksgerichte zu gelten.
+(6) § 393a ist im Verfahren vor den Bezirksgerichten nicht anzuwenden.
+
 ## § 459
 <!-- {"label":"§ 459","id":"NOR12030792","since":"1975-12-31"} -->
 
 § 459. Wenn der Beschuldigte der gehörigen Vorladung ungeachtet zur bestimmten Stunde nicht erscheint, kann der Richter, wenn er die Vernehmung des Beschuldigten nötig findet, ihn zum persönlichen Erscheinen auffordern oder, wenn das bereits geschehen ist, vorführen lassen. Außerdem wird sofort das Verfahren begonnen, die Beweise werden aufgenommen, und es wird hierauf nach Anhörung des Anklägers das Urteil gefällt und verkündet. Dem ausgebliebenen Beschuldigten ist eine amtliche Abschrift des Urteiles zuzustellen.
+
+## § 460
+<!-- {"label":"§ 460","id":"NOR12030793","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**III. Mandatsverfahren**
+§ 460. (1) Wird von einer Behörde oder von einem Sicherheitsorgan ein auf freiem Fuß befindlicher Beschuldigter auf Grund eigener dienstlicher Wahrnehmung oder eines Geständnisses angezeigt, oder reichen die durchgeführten Erhebungen zur Beurteilung aller für die Entscheidung maßgebenden Umstände aus, so kann der Richter die Strafe ohne vorausgehendes Verfahren durch Strafverfügung festsetzen, falls er nur eine Geldstrafe von nicht mehr als 90 Tagessätzen zu verhängen findet. Daneben kann der Verfall oder die Einziehung von Sachen ausgesprochen werden, die sich in behördlicher Verwahrung befinden, es sei denn, daß auf sie eine an der strafbaren Handlung nicht beteiligte Person offenbar Rechtsansprüche hat oder solche geltend macht.
+(2) Die Strafverfügung ist vor der Zustellung an den Beschuldigten dem mit den staatsanwaltschaftlichen Verrichtungen betrauten Beamten zur Einsicht vorzulegen. Dieser kann dagegen binnen vierzehn Tagen Einspruch erheben. In diesem Fall ist das ordentliche Verfahren einzuleiten.
 
 ## § 461
 <!-- {"label":"§ 461","id":"NOR12030794","since":"1975-12-31"} -->
@@ -2739,6 +3435,15 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 (5) Die Entlassung eines freigesprochenen Angeklagten aus der Haft darf nur wegen einer Berufung des Staatsanwaltes, und zwar bloß dann aufgeschoben werden, wenn diese sogleich bei Verkündung des Urteiles angemeldet wird und nach den Umständen die Annahme begründet ist, daß sich der Angeklagte dem Verfahren durch die Flucht entziehen werde. Gegen die Entlassung aus der Haft ist kein Rechtsmittel zulässig.
 (6) Wenn der zu einer Freiheitsstrafe Verurteilte sich weder durch den Ausspruch über die Schuld noch durch den über die Strafart, sondern nur durch das Strafmaß beschwert erachtet, so kann er die Strafe einstweilen antreten. Eben dies gilt auch dann, wenn der Verurteilte keine Berufung ergriffen hat und der Ankläger seine Berufung nur gegen das Strafmaß richtet.
 (7) Dem Beschwerdeführer muß, sofern dies nicht schon geschehen ist, eine Urteilsabschrift zugestellt werden.
+
+## § 467
+<!-- {"label":"§ 467","id":"NOR12030800","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 467. (1) Der Beschwerdeführer hat das Recht, binnen vierzehn Tagen nach der Anmeldung der Berufung, wenn ihm eine Urteilsabschrift aber erst nach der Anmeldung des Rechtsmittels zugestellt wurde, binnen vierzehn Tagen nach der Zustellung eine Ausführung der Gründe seiner Berufung beim Bezirksgerichte zu überreichen und allenfalls neue Tatsachen oder Beweismittel unter genauer Angabe aller zur Beurteilung ihrer Erheblichkeit dienenden Umstände anzuzeigen. § 285 Abs. 3 gilt entsprechend.
+(2) Er hat entweder bei der Anmeldung der Berufung oder in der Berufungsschrift ausdrücklich zu erklären, durch welche Punkte des Erkenntnisses (§ 464) er sich beschwert finde und welche Nichtigkeitsgründe er geltend machen wolle, widrigens auf die Berufung oder auf Nichtigkeitsgründe vom Gerichtshof erster Instanz keine Rücksicht zu nehmen ist. Doch steht es der Berücksichtigung eines deutlich und bestimmt bezeichneten Beschwerdepunktes oder Nichtigkeitsgrundes nicht entgegen, daß sich der Beschwerdeführer in der gesetzlichen Benennung vergriffen hat.
+(3) Die zugunsten des Angeklagten ergriffene Berufung wegen Nichtigkeit ist auch als Berufung gegen die Aussprüche über die Schuld und die Strafe zu betrachten, die Berufung wegen des Ausspruches über die Schuld auch als Berufung gegen den Strafausspruch.
+(4) Geschieht die Anmeldung der Berufung mündlich, so hat der Richter, der das Protokoll hierüber aufnimmt, den Beschwerdeführer zur genauen Angabe der Beschwerdepunkte besonders aufzufordern und über die Rechtsfolgen der Unterlassung dieser Angabe zu belehren.
+(5) Die Berufung oder Berufungsausführung ist in zweifacher Ausfertigung vorzulegen oder aufzunehmen. Eine Ausfertigung ist dem Gegner mit dem Bedeuten mitzuteilen, daß er binnen vierzehn Tagen seine Gegenausführung überreichen könne. Nach Überreichung dieser Gegenausführung oder nach Ablauf der hiezu bestimmten Frist sind alle Akten dem Gerichtshofe erster Instanz vorzulegen. (BGBl. Nr. 229/1962, Art. I Z. 5)
 
 ## § 468
 <!-- {"label":"§ 468","id":"NOR12030801","since":"1975-12-31"} -->
@@ -2809,6 +3514,13 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 
 § 476. In den im § 475 Abs. 1 und 3 erwähnten Fällen steht es jedoch der Berufungsbehörde frei, sofort oder in einer späteren Sitzung, nötigenfalls unter Wiederholung oder Ergänzung der in erster Instanz gepflogenen Verhandlung und unter Verbesserung der mangelhaft befundenen Prozeßhandlung, in der Sache selbst zu erkennen.
 
+## § 477
+<!-- {"label":"§ 477","id":"NOR12030810","since":"1988-03-01"} -->
+
+§ 477. (1) Der Gerichtshof hat sich auf die in Beschwerde gezogenen Punkte zu beschränken und darf nur die Teile des erstrichterlichen Erkenntnisses ändern, gegen die die Berufung gerichtet ist. Überzeugt er sich jedoch aus Anlaß einer von wem immer ergriffenen Berufung, daß zum Nachteile des Angeklagten das Strafgesetz unrichtig angewendet wurde (§ 281 Abs. 1 Z. 9 bis 11) oder daß dieselben Gründe, auf denen seine Verfügung zugunsten eines Angeklagten beruht, auch einem Mitangeklagten zustatten kommen, der die Berufung nicht oder nicht in der in Frage kommenden Richtung ergriffen hat, so hat der Gerichtshof so vorzugehen, als wäre eine solche Berufung eingelegt.
+(2) Ist die Berufung lediglich zugunsten des Angeklagten ergriffen worden, so kann der Gerichtshof keine strengere Strafe gegen den Angeklagten verhängen, als das erste Urteil ausgesprochen hat. Auf Antrag des Angeklagten oder mit seiner Zustimmung kann jedoch an Stelle einer bedingt nachgesehenen Freiheitsstrafe eine Geldstrafe verhängt werden, die nicht bedingt nachgesehen wird.
+(3) § 296a gilt dem Sinne nach.
+
 ## § 478
 <!-- {"label":"§ 478","id":"NOR12030811","since":"1975-12-31"} -->
 
@@ -2832,6 +3544,14 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 
 § 481. Gegen Entscheidungen des Bezirksgerichtes, insofern sie der Berufung nicht unterliegen, steht den Beteiligten das Rechtsmittel der Beschwerde an den Gerichtshof erster Instanz binnen vierzehn Tagen zu.
 
+## § 482
+<!-- {"label":"§ 482","id":"NOR12030815","since":"1988-03-01"} -->
+
+**V. Milderung der Strafe**
+**(BGBl. Nr. 145/1969, Art. II Z. 11)**
+§ 482. Wenn ein Gesuch um Milderung der Strafe (§ 410) noch vor Antritt der Strafe eingebracht wurde und sich auf solche rücksichtswürdige Umstände stützt, die erst nach dem ergangenen Urteile hervorgetreten sind, kann mit der Vollstreckung der Strafe innegehalten werden, insofern sonst der Zweck des Gesuches ganz oder zum Teile vereitelt würde.
+(BGBl. Nr. 145/1969, Art. II Z. 11)
+
 ## § 483
 <!-- {"label":"§ 483","id":"NOR12030816","since":"1975-12-31"} -->
 
@@ -2848,6 +3568,20 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 (2) Der Antrag ist in so vielen Ausfertigungen zu überreichen, daß jedem der Beschuldigten eine Ausfertigung zugestellt und eine bei den Akten zurückbehalten werden kann.
 (3) Der Antrag ist an den Einzelrichter zu richten und, wenn keine Voruntersuchung stattgefunden hat, unmittelbar bei ihm, andernfalls aber beim Untersuchungsrichter einzubringen. Der Untersuchungsrichter übersendet die Akten, nachdem er die zur Beendigung des Vorverfahrens etwa noch erforderlichen Entscheidungen getroffen hat, dem Einzelrichter.
 
+## § 485
+<!-- {"label":"§ 485","id":"NOR12030818","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 485. (1) Der Einzelrichter hat die Entscheidung der Ratskammer einzuholen, wenn er der Ansicht ist,
+- 1. daß Bedenken gegen die Verhaftung des Beschuldigten bestehen,
+- 2. daß das Gericht oder daß er nicht zuständig sei,
+- 3. daß der Antrag an einem Formgebrechen leide,
+- 4. daß die dem Beschuldigten zur Last gelegte Tat keine zur Zuständigkeit der Gerichte gehörige strafbare Handlung begründe,
+- 5. daß es an genügenden Gründen fehle, den Beschuldigten der Tat für verdächtig zu halten,
+- 6. daß Umstände vorliegen, durch die die Strafbarkeit der Tat aufgehoben oder die Verfolgung wegen der Tat ausgeschlossen ist, oder
+- 7. daß der nach dem Gesetz zur Verfolgung erforderliche Antrag eines hiezu Berechtigten fehle.
+(2) Über Haftbeschwerden hat die Ratskammer in sinngemäßer Anwendung der Bestimmungen der §§ 194 und 195 zu entscheiden.
+(BGBl. Nr. 423/1974, Art. I Z. 141)
+
 ## § 486
 <!-- {"label":"§ 486","id":"NOR12030819","since":"1975-12-31"} -->
 
@@ -2862,6 +3596,33 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 
 § 487. Bestehen keine Bedenken gegen die Anträge des Anklägers oder sind die erhobenen Bedenken durch die Entscheidung der Ratskammer oder des Gerichtshofes zweiter Instanz beseitigt, so ist die Hauptverhandlung anzuordnen.
 (BGBl. Nr. 423/1974, Art. I Z. 143)
+
+## § 488
+<!-- {"label":"§ 488","id":"NOR12030821","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 488. Für die Vorbereitungen zur Hauptverhandlung, die Hauptverhandlung und das Urteil gelten dem Sinne nach die Bestimmungen des XVII. und XVIII. Hauptstückes (§§ 220 bis 279) mit folgenden Abweichungen und Ergänzungen:
+- 1. Der Vorladung des Beschuldigten zur Hauptverhandlung ist eine Ausfertigung des Strafantrages anzuschließen. Außer dem im § 221 vorgeschriebenen Inhalt hat die Vorladung des Beschuldigten auch die Aufforderung zu enthalten, die zu seiner Verteidigung dienenden Beweismittel mitzubringen oder dem Gericht so frühzeitig anzuzeigen, daß sie zur Hauptverhandlung noch herbeigeschafft werden können. Auch ist der Beschuldigte über sein Recht, sich eines Verteidigers zu bedienen (§ 41), und über die Voraussetzungen der Beigebung eines Verteidigers nach § 41 Abs. 2 zu belehren. Liegen die Voraussetzungen des § 41 Abs. 4 vor und hat der Beschuldigte noch keinen Verteidiger, so ist ihm von Amts wegen ein solcher beizugeben (§ 41 Abs. 3).
+- 2. Die Bestimmungen der §§ 224 und 276 über die Vornahme von Erhebungen oder Untersuchungshandlungen durch den Untersuchungsrichter sind nur anwendbar, wenn die Beweise nicht in der Hauptverhandlung aufgenommen werden können.
+- 3. Wenn weder eine Voruntersuchung noch gerichtliche Vorerhebungen stattgefunden haben, ist die Öffentlichkeit der Hauptverhandlung auf Verlangen des Beschuldigten auszuschließen.
+- 4. Der Einzelrichter hat die Befugnisse und Obliegenheiten des Vorsitzenden und des Gerichtshofes.
+- 5. Hat der Beschuldigte keinen Verteidiger, so steht ihm selbst das Recht zu, auf den Vortrag der Anklage mit einer Gegenäußerung zu erwidern.
+- 6. Erachtet sich der Einzelrichter für unzuständig, weil die dem Strafantrag zugrunde liegenden Tatsachen an sich oder in Verbindung mit den in der Hauptverhandlung hervorgetretenen Umständen eine Zuständigkeit des Geschwornen- oder Schöffengerichtes begründen, so spricht er mit Urteil seine Unzuständigkeit aus. Sobald dieses Urteil in Rechtskraft erwachsen ist, hat der Ankläger binnen vierzehn Tagen die zur Einleitung oder Fortsetzung des Verfahrens erforderlichen Anträge zu stellen (§§ 27 und 46).
+- 7. Der § 458 Abs. 2 ist anzuwenden. Das Urteil kann unter den im § 458 Abs. 2 erster Satz bezeichneten Voraussetzungen in gekürzter Form ausgefertigt werden (§ 458 Abs. 3), es sei denn, daß eine ein Jahr übersteigende Freiheitsstrafe verhängt oder eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme angeordnet worden ist.
+(BGBl. Nr. 423/1974, Art. I Z. 144)
+
+## § 489
+<!-- {"label":"§ 489","id":"NOR12030822","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 489. (1) Gegen die vom Einzelrichter gefällten Urteile ist außer dem Einspruch nach § 427 nur das Rechtsmittel der Berufung zulässig, über das der Gerichtshof zweiter Instanz entscheidet. Für das Verfahren gelten dem Sinne nach die Vorschriften der §§ 464 bis 477 und 479 mit Ausnahme des zweiten Satzes im § 468 Abs. 2. Als Nichtigkeitsgründe nach § 468 Abs. 1 Z. 3 sind die im § 281 Abs. 1 Z 1a bis 5 angeführten Umstände anzusehen. (BGBl. Nr. 423/1974, Art. I Z. 145)
+(2) Die Gerichtstage zur öffentlichen Verhandlung über Berufungen finden am Sitze des Gerichtshofes zweiter Instanz statt, doch kann der Präsident dieses Gerichtshofes mit Rücksicht auf die Verkehrsverhältnisse oder nach Anhörung des Anklägers und des Angeklagten auch aus anderen wichtigen Gründen anordnen, daß der Gerichtstag an einem anderen im Sprengel des Gerichtshofes zweiter Instanz gelegenen Ort abgehalten werde; der Anhörung bedarf es nicht, wenn sich der Angeklagte im Sprengel des Gerichtshofes erster Instanz in Haft befindet, in dessen Bezirke der Gerichtstag abgehalten werden soll.
+(3) Von der Verhandlung und Entscheidung über eine Berufung sind auch Mitglieder des Gerichtshofes zweiter Instanz ausgeschlossen, die im vorangegangenen Verfahren an der Entscheidung der Ratskammer über die Einstellung des Verfahrens oder an der Entscheidung über die Beschwerde gegen die von der Ratskammer beschlossene Einstellung (§ 486) beteiligt waren. (BGBl. Nr. 423/1974, Art. I Z. 145)
+
+## § 490
+<!-- {"label":"§ 490","id":"NOR12030823","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 490. (1) Für die Wiederaufnahme des Strafverfahrens und die Wiedereinsetzung gegen den Ablauf von Fristen gelten dem Sinne nach die Bestimmungen des XX. Hauptstückes; über die Zulassung der Wiederaufnahme entscheidet der Einzelrichter.
+(2) Auch alle anderen außerhalb der Hauptverhandlung zu treffenden Entscheidungen, zu denen sonst der Gerichtshof berufen ist, liegen dem Einzelrichter ob. (BGBl. Nr. 423/1974, Art. I Z. 146)
+(3) Der Rechtszug gegen seine Entscheidungen richtet sich, soweit in diesem Gesetz nicht anderes bestimmt ist, nach den allgemeinen für das Verfahren vor den Gerichtshöfen geltenden Vorschriften.
 
 ## § 491
 <!-- {"label":"§ 491","id":"NOR12030824","since":"1975-12-31"} -->
@@ -2901,6 +3662,18 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 **II. Erteilung von Weisungen und Bestellung eines Bewährungshelfers**
 § 494. Über die Erteilung von Weisungen und die Bestellung eines Bewährungshelfers entscheidet das Gericht mit Beschluß. Die Entscheidung obliegt in der Hauptverhandlung dem erkennenden Gericht, sonst dem Vorsitzenden.
 
+## § 495
+<!-- {"label":"§ 495","id":"NOR12030832","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 495. (1) Außer in den Fällen des § 494a entscheidet über den Widerruf der bedingten Nachsicht einer Strafe oder eines Strafteiles, der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder einer Rechtsfolge das Gericht in nichtöffentlicher Sitzung mit Beschluß, das in jenem Verfahren, in dem die bedingte Nachsicht ausgesprochen worden ist, in erster Instanz erkannt hat.
+(2) Die Beschlußfassung über einen Widerruf bei nachträglicher Verurteilung (§ 55 StGB) obliegt unter Gerichten gleicher Ordnung jenem, dessen Urteil eine bedingte Nachsicht enthält und zuletzt rechtskräftig wurde; unter Gerichten verschiedener Ordnung entscheidet jenes höherer Ordnung, dessen Urteil eine bedingte Nachsicht enthält und zuletzt rechtskräftig wurde.
+(3) Vor der Entscheidung hat das Gericht den Ankläger, den Verurteilten und den Bewährungshelfer zu hören und eine Strafregisterauskunft einzuholen. Von der Anhörung des Verurteilten kann abgesehen werden, wenn sich erweist, daß sie ohne unverhältnismäßigen Aufwand nicht durchführbar ist.
+
+## § 496
+<!-- {"label":"§ 496","id":"NOR12030833","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 496. Das Gericht und die Sicherheitsbehörden (§ 177 Abs. 2) können den Verurteilten in vorläufige Verwahrung nehmen, wenn dringender Verdacht besteht, daß Grund zum Widerruf der bedingten Nachsicht einer Strafe oder eines Strafteiles vorhanden sei, und die Flucht des Verurteilten zu befürchten ist (§ 180 Abs. 2 Z. 1 und Abs. 3).
+
 ## § 497
 <!-- {"label":"§ 497","id":"NOR12030834","since":"1975-12-31"} -->
 
@@ -2929,6 +3702,13 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 
 § 500. (1) Alle Soldaten unterstehen im Frieden der Strafgerichtsbarkeit der bürgerlichen Gerichte.
 (2) Soweit im folgenden nichts anderes bestimmt ist, sind die allgemeinen Vorschriften über das Verfahren in Strafsachen auch auf Soldaten anzuwenden.
+
+## § 501
+<!-- {"label":"§ 501","id":"NOR12030838","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 501. (1) Es hindert die gerichtliche Ahndung einer Tat nicht, daß sie auch als Verstoß gegen eine besondere militärische Dienst- oder Standespflicht disziplinär geahndet werden kann.
+(2) Das Gericht darf ein Strafverfahren wegen eines mit nicht mehr als sechsmonatiger Freiheitsstrafe bedrohten Vergehens nach dem Militärstrafgesetz aber nicht einleiten, ein eingeleitetes Verfahren vorläufig nicht fortsetzen, sobald ihm bekannt geworden ist, daß wegen der Tat ein militärisches Disziplinarverfahren durchgeführt wird. Handelt es sich um ein mit mehr als sechsmonatiger, aber nicht mehr als zweijähriger Freiheitsstrafe bedrohtes Vergehen nach dem Militärstrafgesetz, so kann das Gericht die Einleitung oder Fortsetzung des Verfahrens aufschieben, wenn dies im Hinblick auf ein wegen der Tat durchgeführtes militärisches Disziplinarverfahren zweckmäßig erscheint. Solange das gerichtliche Strafverfahren nicht eingeleitet oder fortgesetzt wird, ruht die Verjährung.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 605/1987)
 
 ## § 502
 <!-- {"label":"§ 502","id":"NOR12030839","since":"1975-12-31"} -->
@@ -2979,3 +3759,18 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 (8) (Anm.: Gegenstandslos.)
 (9) (Anm.: Gegenstandslos.)
 (10) (Anm.: Gegenstandslos.)
+
+## Art. 20
+<!-- {"label":"Art. 20","id":"NOR12160234","since":"1988-03-01"} -->
+
+**Artikel XX**
+**Übergangs- und Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 605/1987, zu den §§ 8 Abs. 3, 9 Abs. 1 Z 1, 10 Z 2, 13 Abs. 2 StPO, BGBl. Nr. 631/1975)**
+(1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(2) Entfallen bei Personen, deren Unterbringung in einer Anstalt für gefährliche Rückfallstäter angeordnet worden ist, die Voraussetzungen dieser Unterbringung auf Grund des § 23 StGB in der Fassung des Art. I Z 4 dieses Bundesgesetzes, so hat dies während der Unterbringung das Vollzugsgericht (§§ 16, 162 (Anm.: StVG)), sonst das erkennende Gericht von Amts wegen oder auf Antrag des öffentlichen Anklägers oder des Verurteilten festzustellen. Das Vollzugsgericht hat diese Feststellung so rechtzeitig zu treffen, daß sie mit 1. März 1988 wirksam werden kann, das erkennende Gericht spätestens anläßlich der im § 24 Abs. 2 zweiter Satz StGB vorgesehenen Prüfung. § 17 Abs. 3 bis 5 StVG ist anzuwenden.
+(3) Entscheidungen über die bedingte Entlassung nach § 46 StGB in der Fassung des Art. I Z 9 dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an getroffen werden, dürfen aber frühestens mit 1. März 1988 wirksam werden.
+(4) Änderungen der sachlichen Zuständigkeit der Gerichte durch Bestimmungen dieses Bundesgesetzes haben auf anhängige Strafverfahren keinen Einfluß. Ist jedoch im Zeitpunkt des Inkrafttretens dieser Bestimmungen eine Anklageschrift oder ein Strafantrag noch nicht eingebracht worden, so sind diese beim nunmehr zuständigen Gericht einzubringen. Dieses Gericht ist auch zuständig, wenn nach Inkrafttreten der erwähnten Bestimmungen ein Urteil infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens oder infolge eines Einspruches aufgehoben wird.
+(5) Artikel III des Strafvollzugsanpassungsgesetzes, BGBl. Nr. 424/1974, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 554/1986, ist bis zum Inkrafttreten dieses Bundesgesetzes mit der Maßgabe anzuwenden, daß im Abs. 1 an die Stelle des Ausdruckes „31. Dezember 1987“ der Ausdruck „29. Feber 1988“ tritt.
+(6) Eine nach früherem Recht bereits eingetretene Beschränkung der Auskunft aus dem Strafregister kann nur durch eine neue Verurteilung aufgehoben werden, die entweder selbst nicht der Beschränkung der Auskunft unterliegt oder im Zusammenhalt mit den früheren Verurteilungen Zahl und Ausmaß der Verurteilungen insgesamt so vermehrt, daß eine Beschränkung der Auskunft nicht mehr zulässig ist.
+(7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit 1. März 1988, soweit sie sich aber auf die im Art. XIX Abs. 2 und 3 bezogenen Bestimmungen gründen, frühestens mit 1. Jänner 1989 und, soweit sie sich auf die im Art. XIX Abs. 4 bezogenen Bestimmungen gründen, frühestens mit 1. Jänner 1990 in Kraft treten.
+(8) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.

@@ -142,6 +142,38 @@ Freiheitsstrafen
 § 18. (1) Freiheitsstrafen werden auf Lebensdauer oder auf bestimmte Zeit verhängt.
 (2) Die zeitliche Freiheitsstrafe beträgt mindestens einen Tag und höchstens zwanzig Jahre.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR12029560","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Geldstrafen
+§ 19. (1) Die Geldstrafe ist in Tagessätzen zu bemessen. Sie beträgt mindestens zwei Tagessätze.
+(2) Der Tagessatz ist nach den persönlichen Verhältnissen und der wirtschaftlichen Leistungsfähigkeit des Rechtsbrechers im Zeitpunkt des Urteils erster Instanz zu bemessen. Der Tagessatz ist jedoch mindestens mit 30 S und höchstens mit 4500 S festzusetzen.
+(3) Für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe festzusetzen. Ein Tag Ersatzfreiheitsstrafe entspricht dabei zwei Tagessätzen.
+(4) Erweist sich eine Geldstrafe ganz oder teilweise als uneinbringlich und hängt das damit zusammen, daß sich die für die Bemessung des Tagessatzes maßgebenden Umstände nicht bloß unerheblich geändert haben, so hat das Gericht für die noch aushaftende Geldstrafe die Höhe des Tagessatzes innerhalb der Grenzen des Abs. 2 neu zu bemessen, es sei denn, daß der Verurteilte die Uneinbringlichkeit vorsätzlich, und sei es auch nur durch Unterlassung einer zumutbaren Erwerbstätigkeit, herbeigeführt hat.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12029561","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Verfall
+§ 20. (1) Ein Geschenk oder eine andere Zuwendung von Geldeswert, die der Täter für die strafbare Handlung im voraus oder im nachhinein empfangen hat, ist für verfallen zu erklären, soweit nicht eine an der strafbaren Handlung nicht beteiligte Person darauf einen Rechtsanspruch hat.
+(2) Handelt es sich beim Geschenk oder der anderen Zuwendung nicht um eine körperliche Sache oder besitzt der Täter das Geschenk oder die Zuwendung nicht mehr, so ist der Täter zur Zahlung eines Geldbetrages zu verurteilen, der dem Wert des Geschenkes oder der Zuwendung entspricht.
+(3) Zur Zahlung des an die Stelle des Verfalles tretenden Geldbetrages ist auch die Person zu verurteilen, die sich durch die Zuwendung strafbar gemacht hat. Mehrere Personen sind zur Zahlung zur ungeteilten Hand zu verurteilen.
+(4) Vom Verfall und von der an seine Stelle tretenden Verurteilung zur Zahlung eines Geldbetrages kann abgesehen werden, wenn das Geschenk oder die Zuwendung geringfügig war. Von der Verurteilung zur Zahlung eines Geldbetrages kann ganz oder zum Teil auch dann abgesehen werden, wenn sie den Verurteilten unbillig hart träfe.
+(5) Haben die in den Abs. 2 und 3 genannten Personen die strafbaren Handlungen unter Mißbrauch ihrer Befugnisse als leitende Angestellte (§ 309) eines Unternehmens oder unter Ausnützung der ihnen durch diese Tätigkeit gebotenen Gelegenheit begangen, so haftet der Eigentümer des Unternehmens für die an die Stelle des Verfalles tretenden Geldbeträge zur ungeteilten Hand mit den in den Abs. 2 und 3 genannten Personen, wenn der Eigentümer nicht selbst der durch die strafbare Handlung Verletzte ist, sondern aus der strafbaren Handlung einen Vermögensvorteil erlangt hat oder erlangen sollte und zur Begehung der strafbaren Handlung zumindest durch auffallende Sorglosigkeit beigetragen hat. Steht das Unternehmen im Eigentum einer juristischen Person oder einer Personengesellschaft des Handelsrechtes, so tritt die Haftung ein, wenn der Vorwurf, zur Begehung der strafbaren Handlung zumindest durch auffallende Sorglosigkeit beigetragen zu haben, auch nur eine Person trifft, die mit der Geschäftsführung betraut war.
+
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR12029562","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Abschöpfung der Bereicherung**
+§ 20a. (1) Hat sich der Täter durch die Begehung einer oder mehrerer strafbarer Handlungen unrechtmäßig bereichert, so ist er zur Zahlung eines dem Ausmaß der Bereicherung entsprechenden Geldbetrages zu verurteilen, wenn dieses Ausmaß 1 Million Schilling übersteigt.
+(2) Eine Verurteilung zur Zahlung eines Geldbetrages nach Abs. 1 hat nicht zu erfolgen, soweit
+- 1. nach § 20 vorzugehen ist,
+- 2. nach besonderen Bestimmungen eine Geldstrafe zu verhängen ist, die dem vom Täter aus der strafbaren Handlung erzielten oder erstrebten Nutzen entsprechen oder diesen übersteigen soll,
+- 3. der Täter Schadensgutmachung geleistet oder sich dazu vertraglich verpflichtet (§ 167 Abs. 2 Z 2) hat, er dazu verurteilt worden ist oder zugleich verurteilt wird oder
+- 4. die Zahlung den Verurteilten nach seinen persönlichen Verhältnissen und seiner wirtschaftlichen Leistungsfähigkeit im Zeitpunkt des Urteils erster Instanz unter Berücksichtigung der ihm sonst aus der Verurteilung erwachsenden nachteiligen Folgen unbillig hart träfe.
+(3) Ist ein Unternehmen durch eine strafbare Handlung eines leitenden Angestellten in einem 1 Million Schilling übersteigenden Ausmaß unrechtmäßig bereichert worden und hat der Eigentümer des Unternehmens zur Begehung der strafbaren Handlung zumindest durch auffallende Sorglosigkeit beigetragen, so hat das Gericht auszusprechen, daß der Eigentümer einen der Bereicherung entsprechenden Geldbetrag zu zahlen hat. Steht das Unternehmen im Eigentum einer juristischen Person oder einer Personengesellschaft des Handelsrechtes, so genügt es, wenn der Vorwurf, zur Begehung der strafbaren Handlung zumindest durch auffallende Sorglosigkeit beigetragen zu haben, auch nur eine Person trifft, die mit der Geschäftsführung betraut war. Abs. 2 gilt dem Sinne nach.
+(4) Treten nachträglich Umstände ein, bei deren Vorliegen im Zeitpunkt des Urteils nicht auf Abschöpfung der Bereicherung oder nur auf Zahlung eines geringeren Betrages zu erkennen gewesen wäre, so hat das Gericht seine Entscheidung entsprechend zu ändern.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12029563","since":"1975-01-01"} -->
 
@@ -285,12 +317,58 @@ Außerordentliche Strafmilderung
 - 5. wenn die Tat mit geringerer Freiheitsstrafe bedroht ist, auf Freiheitsstrafe von mindestens einem Tag.
 (2) Unter den Voraussetzungen des Abs. 1 Z. 3 und 4 muß jedoch auf Freiheitsstrafe von mindestens sechs Monaten erkannt werden, wenn die Tat den Tod eines Menschen zur Folge gehabt hat (§ 7 Abs. 2), mag dieser Umstand auch schon die Strafdrohung bestimmen.
 
+## § 42
+<!-- {"label":"§ 42","id":"NOR12029584","since":"1988-03-01"} -->
+
+Mangelnde Strafwürdigkeit der Tat
+§ 42. Ist die von Amts wegen zu verfolgende Tat nur mit Geldstrafe, mit nicht mehr als drei Jahren Freiheitsstrafe oder mit einer solchen Freiheitsstrafe und Geldstrafe bedroht, so ist die Tat nicht strafbar, wenn
+- 1. die Schuld des Täters gering ist,
+- 2. die Tat keine oder nur unbedeutende Folgen nach sich gezogen hat oder, sofern sich der Täter zumindest ernstlich darum bemüht hat, die Folgen der Tat im wesentlichen beseitigt, gutgemacht oder sonst ausgeglichen worden sind und
+- 3. eine Bestrafung nicht geboten ist, um den Täter von strafbaren Handlungen abzuhalten oder der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12029585","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Fünfter Abschnitt
+Bedingte Strafnachsicht und bedingte Entlassung, Weisungen und
+Bewährungshilfe
+Bedingte Strafnachsicht
+§ 43. (1) Wird ein Rechtsbrecher zu einer zwei Jahre nicht übersteigenden Freiheitsstrafe oder zu einer Geldstrafe verurteilt, so hat ihm das Gericht die Strafe unter Bestimmung einer Probezeit von mindestens einem und höchstens drei Jahren bedingt nachzusehen, wenn anzunehmen ist, daß die bloße Androhung der Vollziehung allein oder in Verbindung mit anderen Maßnahmen genügen werde, um ihn von weiteren strafbaren Handlungen abzuhalten, und es nicht der Vollstreckung der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken. Dabei sind insbesondere die Art der Tat, die Person des Rechtsbrechers, der Grad seiner Schuld, sein Vorleben und sein Verhalten nach der Tat zu berücksichtigen. Die bedingte Strafnachsicht ist jedoch ausgeschlossen, wenn die strafbare Handlung mit lebenslanger Freiheitsstrafe oder mit Freiheitsstrafe von mindestens zehn Jahren bedroht ist.
+(2) Wird die Nachsicht nicht widerrufen, so ist die Strafe endgültig nachzusehen. Fristen, deren Lauf beginnt, sobald die Strafe vollstreckt ist, sind in einem solchen Fall ab Rechtskraft des Urteils zu berechnen.
+
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR12029586","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Bedingte Nachsicht eines Teiles der Strafe
+§ 43a. (1) Wird auf eine Geldstrafe erkannt und treffen die Voraussetzungen des § 43 auf einen Teil der Strafe zu, so hat das Gericht diesen Teil bedingt nachzusehen.
+(2) Wäre auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren zu erkennen und liegen nicht die Voraussetzungen für eine bedingte Nachsicht der ganzen Strafe vor, so ist an Stelle eines Teiles der Freiheitsstrafe auf eine Geldstrafe bis zu 360 Tagessätzen zu erkennen, wenn im Hinblick darauf der verbleibende Teil der Freiheitsstrafe nach § 43 bedingt nachgesehen werden kann.
+(3) Wird auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren erkannt und kann, insbesondere im Hinblick auf frühere Verurteilungen des Rechtsbrechers, weder die ganze Strafe bedingt nachgesehen noch nach Abs. 2 vorgegangen werden, so ist unter den Voraussetzungen des § 43 ein Teil der Strafe bedingt nachzusehen. Der nicht bedingt nachgesehene Teil der Strafe muß mindestens einen Monat und darf nicht mehr als ein Drittel der Strafe betragen.
+(4) Wird auf eine Freiheitsstrafe von mehr als zwei, aber nicht mehr als drei Jahren erkannt und besteht eine hohe Wahrscheinlichkeit, daß der Rechtsbrecher keine weiteren strafbaren Handlungen begehen werde, so ist unter den Voraussetzungen des § 43 ein Teil der Strafe bedingt nachzusehen. Abs. 3 letzter Satz ist anzuwenden.
+(5) Die bedingte Nachsicht eines Teiles der Strafe ist ausgeschlossen, wenn die strafbare Handlung mit lebenslanger Freiheitsstrafe oder mit Freiheitsstrafe von mindestens zehn Jahren bedroht ist.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12029587","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Bedingte Nachsicht bei Zusammentreffen mehrerer Strafen
+§ 44. (1) Werden eine Freiheitsstrafe und eine Geldstrafe nebeneinander verhängt, so sind, wenn die Voraussetzungen dafür zutreffen, beide Strafen bedingt nachzusehen. Ist anzunehmen, daß der Vollzug einer dieser Strafen oder eines Teiles einer Strafe genügen werde, so können die §§ 43 und 43a auf jede der beiden Strafen angewendet werden.
+(2) Der Verfall darf nicht bedingt nachgesehen werden. Wird eine andere Nebenstrafe ausgesprochen, so ist sie bedingt nachzusehen, wenn die Hauptstrafe bedingt nachgesehen wird und die selbständige Vollstreckung der Nebenstrafe entbehrlich scheint. Entsprechendes gilt für Rechtsfolgen der Verurteilung.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12029588","since":"1975-01-01"} -->
 
 Bedingte Nachsicht von vorbeugenden Maßnahmen
 § 45. (1) Die Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher darf nur zugleich mit der Strafe und nur dann bedingt nachgesehen werden, wenn anzunehmen ist, daß die bloße Androhung der Unterbringung in Verbindung mit einer oder mehreren der in den §§ 50 bis 52 vorgesehenen Maßnahmen genügen werde, um die Gewöhnung des Rechtsbrechers an berauschende Mittel oder Suchtmittel zu überwinden. Die für die bedingte Strafnachsicht bestimmte Probezeit gilt auch für die bedingte Nachsicht der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher. § 43 Abs. 3 gilt dem Sinne nach.
 (2) Die bedingte Nachsicht anderer vorbeugender Maßnahmen ist unzulässig.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12029589","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Bedingte Entlassung aus einer Freiheitsstrafe
+§ 46. (1) Hat ein Rechtsbrecher die Hälfte der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, wenn anzunehmen ist, daß es nicht der Vollstreckung des Strafrestes bedarf, um den Rechtsbrecher von weiteren strafbaren Handlungen abzuhalten.
+(2) Hat ein Rechtsbrecher zwei Drittel der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, es sei denn, daß besondere Gründe befürchten lassen, der Rechtsbrecher werde in Freiheit weitere strafbare Handlungen begehen.
+(3) Bei jeder Entscheidung über eine bedingte Entlassung sind die Person des Rechtsbrechers, sein Vorleben, seine Aussichten auf ein redliches Fortkommen und seine Aufführung während der Vollstreckung sowie der Umstand zu berücksichtigen, ob es aus besonderen Gründen der Vollstreckung des Strafrestes bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken. Gegebenenfalls ist die bedingte Entlassung nur in Verbindung mit anderen Maßnahmen auszusprechen.
+(4) Verbüßt ein Gefangener unmittelbar nacheinander mehrere Freiheitsstrafen, so ist ihre Gesamtdauer maßgebend. Nach § 43a Abs. 3 und 4 nicht bedingt nachgesehene Teile einer Strafe bleiben jedoch außer Betracht. Eine bedingte Entlassung aus einem solchen Strafteil ist ausgeschlossen.
+(5) Ein Rechtsbrecher, der zu einer lebenslangen Freiheitsstrafe verurteilt worden ist, darf nicht bedingt entlassen werden, bevor er fünfzehn Jahre verbüßt hat. Trifft diese Voraussetzung zu, so ist er gleichwohl nur dann bedingt zu entlassen, wenn nach seiner Person, seinem Vorleben, seinen Aussichten auf ein redliches Fortkommen und seiner Aufführung während der Vollstreckung anzunehmen ist, daß er in Freiheit keine weiteren strafbaren Handlungen begehen werde und es trotz der Schwere der Tat nicht der weiteren Vollstreckung bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12029590","since":"1975-01-01"} -->
@@ -300,6 +378,14 @@ Bedingte Nachsicht von vorbeugenden Maßnahmen
 (2) Die bedingte Entlassung aus einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme ist zu verfügen, wenn nach der Aufführung und der Entwicklung des Angehaltenen in der Anstalt, nach seiner Person, seinem Gesundheitszustand, seinem Vorleben und nach seinen Aussichten auf ein redliches Fortkommen anzunehmen ist, daß die Gefährlichkeit, gegen die sich die vorbeugende Maßnahme richtet, nicht mehr besteht.
 (3) Wird der Rechtsbrecher aus einer Anstalt für geistig abnorme Rechtsbrecher oder aus einer Anstalt für entwöhnungsbedürftige Rechtsbrecher vor Ablauf der Strafzeit bedingt oder unbedingt entlassen, so ist nach § 24 Abs. 1 letzter Satz vorzugehen.
 (4) Die Entscheidung, daß die Überstellung des Rechtsbrechers in die Anstalt für gefährliche Rückfallstäter nicht mehr notwendig ist (§ 24 Abs. 2), steht einer bedingten Entlassung aus der Anstalt für gefährliche Rückfallstäter gleich.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12029591","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Probezeiten
+§ 48. (1) Die Probezeit bei der bedingten Entlassung aus einer Freiheitsstrafe ist mit mindestens einem Jahr und höchstens drei Jahren zu bemessen. Übersteigt der bedingt erlassene Strafrest drei Jahre, so beträgt die Probezeit fünf Jahre. Bei der bedingten Entlassung aus einer lebenslangen Freiheitsstrafe beträgt die Probezeit zehn Jahre.
+(2) Die Probezeit bei der Entlassung aus einer Anstalt für geistig abnorme Rechtsbrecher und aus einer Anstalt für gefährliche Rückfallstäter beträgt zehn Jahre, ist die der Unterbringung zugrunde liegende strafbare Handlung aber mit keiner strengeren Strafe als einer Freiheitsstrafe von zehn Jahren bedroht, nur fünf Jahre. Bei der Entlassung aus einer Anstalt für entwöhnungsbedürftige Rechtsbrecher ist die Probezeit mindestens mit einem und höchstens mit fünf Jahren zu bestimmen.
+(3) Wird die bedingte Nachsicht des Strafrestes oder die bedingte Entlassung aus einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme nicht widerrufen, so ist sie für endgültig zu erklären. Fristen, deren Lauf beginnt, sobald die Strafe vollstreckt oder die vorbeugende Maßnahme vollzogen ist, sind in einem solchen Fall ab der bedingten Entlassung aus der Strafe oder aus der vorbeugenden Maßnahme zu berechnen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12029592","since":"1975-01-01"} -->
@@ -333,6 +419,15 @@ Bewährungshilfe
 (2) Der Bewährungshelfer hat dem Gericht in angemessenen Zeitabständen über seine Tätigkeit und seine Wahrnehmungen zu berichten.
 (3) Das Gericht hat während der Probezeit einen Bewährungshelfer auch nachträglich zu bestellen, einen anderen Bewährungshelfer zu bestellen oder die Bewährungshilfe aufzuheben, soweit dies nach § 50 geboten scheint.
 
+## § 53
+<!-- {"label":"§ 53","id":"NOR12029596","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Widerruf der bedingten Strafnachsicht und der bedingten Entlassung
+aus einer Freiheitsstrafe
+§ 53. (1) Wird der Rechtsbrecher wegen einer während der Probezeit begangenen strafbaren Handlung verurteilt, so hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung aus einer Freiheitsstrafe zu widerrufen und die Strafe, den Strafteil oder den Strafrest vollziehen zu lassen, wenn dies in Anbetracht der neuerlichen Verurteilung zusätzlich zu dieser geboten erscheint, um den Rechtsbrecher von weiteren strafbaren Handlungen abzuhalten. Eine strafbare Handlung, die der Rechtsbrecher in der Zeit zwischen der Entscheidung erster Instanz und der Rechtskraft der Entscheidung über die Gewährung der bedingten Strafnachsicht oder der bedingten Entlassung oder während einer behördlichen Anhaltung, die in die Probezeit nicht einzurechnen ist (§ 49), begangen hat, steht einer in der Probezeit verübten strafbaren Handlung gleich.
+(2) Wird im Falle des Abs. 1 die bedingte Strafnachsicht oder Entlassung nicht widerrufen, so kann das Gericht die Probezeit, falls sie kürzer bestimmt war, bis auf höchstens fünf Jahre verlängern. Zugleich hat es zu prüfen, ob und welche Weisungen neu zu erteilen sind und ob, falls das noch nicht geschehen sein sollte, ein Bewährungshelfer zu bestellen ist.
+(3) Wenn der Rechtsbrecher während der Probezeit eine Weisung des Gerichtes trotz förmlicher Mahnung aus bösem Willen nicht befolgt oder sich beharrlich dem Einfluß des Bewährungshelfers entzieht, hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung zu widerrufen und die Strafe oder den Strafrest vollziehen zu lassen.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12029597","since":"1975-01-01"} -->
 
@@ -340,6 +435,14 @@ Widerruf der bedingten Nachsicht und der bedingten Entlassung bei
 einer vorbeugenden Maßnahme
 § 54. (1) Die bedingte Nachsicht der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher und die bedingte Entlassung aus einer der in den §§ 21 bis 23 bezeichneten Anstalten sind unter den im § 53 genannten Voraussetzungen zu widerrufen, wenn sich aus den dort genannten Umständen ergibt, daß die Gefährlichkeit, gegen die sich die vorbeugende Maßnahme richtet, noch besteht. Wird jedoch im Fall einer bedingten Entlassung aus einer der in den §§ 21 bis 23 bezeichneten Anstalten wegen einer während der Probezeit (§ 53 Abs. 1) begangenen mit Strafe bedrohten Handlung die vorbeugende Maßnahme neuerlich angeordnet, so wird damit die frühere Anordnung dieser Maßnahme gegenstandslos.
 (2) Die bedingte Entlassung aus einer Anstalt für entwöhnungsbedürftige Rechtsbrecher ist nicht zu widerrufen, wenn die Fortsetzung der Behandlung von vornherein aussichtslos scheint.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12029598","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Widerruf bei nachträglicher Verurteilung**
+§ 55. (1) Die bedingte Nachsicht einer Strafe, eines Strafteiles und der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher ist zu widerrufen, wenn eine nachträgliche Verurteilung gemäß § 31 erfolgt und die bedingte Nachsicht bei gemeinsamer Aburteilung nicht gewährt worden wäre.
+(2) Wurde die Strafe, ein Strafteil oder die Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher bei der nachträglichen Verurteilung bedingt nachgesehen, so ist diese Nachsicht zu widerrufen, wenn sie bei gleichzeitiger Aburteilung nicht gewährt worden wäre und die Verurteilung, auf die gemäß § 31 Bedacht zu nehmen gewesen wäre, nicht aktenkundig war.
+(3) Wird die bedingte Nachsicht nicht widerrufen, so dauert jede der zusammentreffenden Probezeiten bis zum Ablauf der Probezeit, die zuletzt endet, jedoch nicht länger als fünf Jahre.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12029599","since":"1975-01-01"} -->
@@ -430,6 +533,44 @@ in allen übrigen Fällen.
 
 **Strafbare Handlungen an Bord österreichischer Schiffe oder Luftfahrzeuge**
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12029607","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze
+des Tatorts bestraft werden
+§ 64. (1) Nach den österreichischen Strafgesetzen werden unabhängig von den Strafgesetzen des Tatorts folgende im Ausland begangene Taten bestraft:
+- 1. Auskundschaftung eines Geschäfts- oder Betriebsgeheimnisses zugunsten des Auslands (§ 124), Hochverrat (§ 242), Vorbereitung eines Hochverrats (§ 244), staatsfeindliche Verbindungen (§ 246), Angriffe auf oberste Staatsorgane (§§ 249 bis 251), Landesverrat (§§ 252 bis 258) und strafbare Handlungen gegen das Bundesheer (§§ 259 und 260);
+- 2. strafbare Handlungen, die jemand gegen einen österreichischen Beamten (§ 74 Z. 4) während oder wegen der Vollziehung seiner Aufgaben und die jemand als österreichischer Beamter begeht;
+- 3. falsche Beweisaussage vor Gericht (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
+- 4. erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel § 217), Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237) und die nach § 12 des Suchtgiftgesetzes 1951 strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
+- 5. Luftpiraterie (§ 185), damit im Zusammenhang begangene strafbare Handlungen gegen Leib und Leben oder gegen die Freiheit und vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186), wenn
+  - a) die strafbare Handlung gegen ein österreichisches Luftfahrzeug gerichtet ist,
+  - b) das Luftfahrzeug in Österreich landet und der Täter sich noch an Bord befindet,
+  - c) das Luftfahrzeug ohne Besatzung an jemanden vermietet ist, der seinen Geschäftssitz oder in Ermangelung eines solchen Sitzes seinen ständigen Aufenthalt in Österreich hat, oder
+  - d) sich der Täter in Österreich aufhält und nicht ausgeliefert werden kann;
+- 6. sonstige strafbare Handlungen, zu deren Verfolgung Österreich,
+auch wenn sie im Ausland begangen worden sind, unabhängig von den Strafgesetzen des Tatorts verpflichtet ist;
+- 7. strafbare Handlungen, die ein Österreicher gegen einen Österreicher begeht, wenn beide ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland haben;
+- 8. Beteiligung (§ 12) an einer strafbaren Handlung, die der
+unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) in bezug auf eine im Inland begangene Tat.
+(2) Können die im Abs. 1 genannten Strafgesetze bloß deshalb nicht angewendet werden, weil sich die Tat als eine mit strengerer Strafe bedrohte Handlung darstellt, so ist die im Ausland begangene Tat gleichwohl unabhängig von den Strafgesetzen des Tatorts nach den österreichischen Strafgesetzen zu bestrafen.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12029608","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Strafbare Handlungen im Ausland, die nur bestraft werden, wenn sie nach den Gesetzen des Tatorts mit Strafe bedroht sind**
+§ 65. (1) Für andere als die in den §§ 63 und 64 bezeichneten Taten, die im Ausland begangen worden sind, gelten, sofern die Taten auch durch die Gesetze des Tatorts mit Strafe bedroht sind, die österreichischen Strafgesetze:
+- 1. wenn der Täter zur Zeit der Tat Österreicher war oder wenn er die österreichische Staatsbürgerschaft später erworben hat und zur Zeit der Einleitung des Strafverfahrens noch besitzt;
+- 2. wenn der Täter zur Zeit der Tat Ausländer war, im Inland betreten wird und aus einem anderen Grund als wegen der Art oder Eigenschaft seiner Tat nicht an das Ausland ausgeliefert werden kann.
+(2) Die Strafe ist so zu bestimmen, daß der Täter in der Gesamtauswirkung nicht ungünstiger gestellt ist als nach dem Gesetz des Tatorts.
+(3) Besteht am Ort der Tat keine Strafgewalt, so genügt es, wenn die Tat nach den österreichischen Gesetzen strafbar ist.
+(4) Die Strafbarkeit entfällt jedoch:
+- 1. wenn die Strafbarkeit der Tat nach den Gesetzen des Tatorts erloschen ist;
+- 2. wenn der Täter von einem Gericht des Staates, in dem die Tat begangen worden ist, rechtskräftig freigesprochen oder sonst außer Verfolgung gesetzt worden ist;
+- 3. wenn der Täter von einem ausländischen Gericht rechtskräftig verurteilt und die Strafe ganz vollstreckt oder, soweit sie nicht vollstreckt wurde, erlassen worden oder ihre Vollstreckbarkeit nach dem ausländischen Recht verjährt ist;
+- 4. solange die Vollstreckung der vom ausländischen Gericht verhängten Strafe ganz oder teilweise ausgesetzt ist.
+(5) Nach den österreichischen Gesetzen vorgesehene vorbeugende Maßnahmen sind, wenn die Voraussetzungen hiefür zutreffen, gegen einen Österreicher auch dann anzuordnen, wenn er aus einem der Gründe des vorhergehenden Absatzes im Inland nicht bestraft werden kann.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12029609","since":"1975-01-01"} -->
@@ -545,6 +686,18 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 Körperverletzung
 § 83. (1) Wer einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer einen anderen am Körper mißhandelt und dadurch fahrlässig verletzt oder an der Gesundheit schädigt.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12029627","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Schwere Körperverletzung**
+§ 84. (1) Hat die Tat eine länger als vierundzwanzig Tage dauernde Gesundheitsschädigung oder Berufsunfähigkeit zur Folge oder ist die Verletzung oder Gesundheitsschädigung an sich schwer, so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Ebenso ist der Täter zu bestrafen, wenn die Tat begangen worden ist
+- 1. mit einem solchen Mittel und auf solche Weise, womit in der Regel Lebensgefahr verbunden ist,
+- 2. von mindestens drei Personen in verabredeter Verbindung,
+- 3. unter Zufügung besonderer Qualen oder
+- 4. an einem Beamten, Zeugen oder Sachverständigen während oder wegen der Vollziehung seiner Aufgaben oder der Erfüllung seiner Pflichten.
+(3) Ebenso ist der Täter zu bestrafen, wenn er mindestens drei selbständige Taten ohne begreiflichen Anlaß und unter Anwendung erheblicher Gewalt begangen hat.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12029628","since":"1975-01-01"} -->
@@ -721,6 +874,14 @@ Gefährliche Drohung
 (3) In den im § 106 Abs. 2 genannten Fällen ist die dort vorgesehene Strafe zu verhängen.
 (4) Wer eine nach Abs. 1 oder Abs. 2 strafbare gefährliche Drohung gegen seinen Ehegatten, einen Verwandten in gerader Linie, seinen Bruder oder seine Schwester oder gegen einen anderen Angehörigen begeht, sofern er mit diesem in Hausgemeinschaft lebt, ist nur mit Ermächtigung des Bedrohten zu verfolgen.
 
+## § 108
+<!-- {"label":"§ 108","id":"NOR12029651","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Täuschung**
+§ 108. (1) Wer einem anderen in seinen Rechten dadurch absichtlich einen Schaden zufügt, daß er ihn oder einen Dritten durch Täuschung über Tatsachen zu einer Handlung, Duldung oder Unterlassung verleitet, die den Schaden herbeiführt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(2) Hoheitsrechte gelten nicht als Rechte im Sinn des Abs. 1.
+(3) Der Täter ist nur mit Ermächtigung des in seinen Rechten Verletzten zu verfolgen.
+
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12029652","since":"1975-01-01"} -->
 
@@ -782,6 +943,16 @@ Gefährliche Drohung
 
 **Öffentliche Beleidigung eines verfassungsmäßigen Vertretungskörpers, des Bundesheeres oder einer Behörde**
 § 116. Handlungen nach dem § 111 oder dem § 115 sind auch strafbar, wenn sie gegen den Nationalrat, den Bundesrat, die Bundesversammlung oder einen Landtag, gegen das Bundesheer, eine selbständige Abteilung des Bundesheeres oder gegen eine Behörde gerichtet sind und öffentlich begangen werden. Die Bestimmungen der §§ 111 Abs. 3, 112 und 114 gelten auch für solche strafbare Handlungen.
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR12029660","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Berechtigung zur Anklage
+§ 117. (1) Die strafbaren Handlungen gegen die Ehre sind nur auf Verlangen des in seiner Ehre Verletzten zu verfolgen. Sie sind jedoch von Amts wegen zu verfolgen, wenn sie gegen den Bundespräsidenten, gegen den Nationalrat, den Bundesrat, die Bundesversammlung oder einen Landtag, gegen das Bundesheer, eine selbständige Abteilung des Bundesheeres oder gegen eine Behörde gerichtet sind. Zur Verfolgung ist die Ermächtigung der beleidigten Person, des beleidigten Vertretungskörpers oder der beleidigten Behörde, zur Verfolgung wegen einer Beleidigung des Bundesheeres oder einer selbständigen Abteilung des Bundesheeres die Ermächtigung des Bundesministers für Landesverteidigung einzuholen.
+(2) Wird eine strafbare Handlung gegen die Ehre wider einen Beamten oder wider einen Seelsorger einer im Inland bestehenden Kirche oder Religionsgesellschaft während der Ausübung seines Amtes oder Dienstes begangen, so hat der öffentliche Ankläger den Täter mit Ermächtigung des Verletzten und der diesem vorgesetzten Stelle innerhalb der sonst dem Verletzten für das Verlangen nach Verfolgung offenstehenden Frist zu verfolgen. Das gleiche gilt, wenn eine solche Handlung gegen eine der genannten Personen in Beziehung auf eine ihrer Berufshandlungen in einem Druckwerk, im Rundfunk oder sonst auf eine Weise begangen wird, daß sie einer breiten Öffentlichkeit zugänglich wird.
+(3) Der Täter ist wegen einer im § 115 mit Strafe bedrohten Handlung mit Ermächtigung des Verletzten vom öffentlichen Ankläger zu verfolgen, wenn sich die Tat gegen den Verletzten wegen seiner Zugehörigkeit zu einer der im § 283 Abs. 1 bezeichneten Gruppen richtet und entweder in einer Mißhandlung oder Bedrohung mit einer Mißhandlung oder in einer die Menschenwürde verletzenden Beschimpfung oder Verspottung besteht.
+(4) In den Fällen der Abs. 2 und 3 ist der Verletzte jederzeit berechtigt, sich der Anklage anzuschließen. Verfolgt der öffentliche Ankläger eine solche strafbare Handlung nicht oder tritt er von der Verfolgung zurück, so ist der Verletzte selbst zur Anklage berechtigt. Die Frist zur Erhebung der Anklage beginnt in diesem Fall, sobald der Verletzte durch den öffentlichen Ankläger vom Unterbleiben der Verfolgung oder weiteren Verfolgung verständigt worden ist.
+(5) Richtet sich eine der in den §§ 111, 113 und 115 mit Strafe bedrohten Handlungen gegen die Ehre eines Verstorbenen oder Verschollenen, so sind sein Ehegatte, seine Verwandten in gerader Linie und seine Geschwister berechtigt, die Verfolgung zu verlangen.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12029661","since":"1975-01-01"} -->
@@ -855,6 +1026,45 @@ Mißbrauch von Tonaufnahme- oder Abhörgeräten
 **Sachbeschädigung**
 § 125. Wer eine fremde Sache zerstört, beschädigt, verunstaltet oder unbrauchbar macht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
+## § 126
+<!-- {"label":"§ 126","id":"NOR12029669","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Schwere Sachbeschädigung
+§ 126. (1) Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen ist zu bestrafen, wer eine Sachbeschädigung begeht
+- 1. an einer Sache, die dem Gottesdienst oder der Verehrung durch eine im Inland bestehende Kirche oder Religionsgesellschaft gewidmet ist,
+- 2. an einem Grab, einer anderen Beisetzungsstätte, einem Grabmal oder an einer Totengedenkstätte, die sich in einem Friedhof oder einem der Religionsübung dienenden Raum befindet,
+- 3. an einem öffentlichen Denkmal oder an einem Gegenstand, der unter Denkmalschutz steht,
+- 4. an einer Sache von allgemein anerkanntem wissenschaftlichem, volkskundlichem, künstlerischem oder geschichtlichem Wert, die sich in einer allgemein zugänglichen Sammlung oder sonst an einem solchen Ort oder in einem öffentlichen Gebäude befindet,
+- 5. an einer Einrichtung, Anlage oder anderen Sache, die der öffentlichen Sicherheit, der Verhütung oder Bekämpfung von Katastrophen, dem öffentlichen Gesundheitsdienst, der öffentlichen Versorgung mit Wasser, Licht, Wärme oder Kraft oder dem öffentlichen Verkehr dient, oder an einer für diesen Verkehr oder sonst für öffentliche Zwecke bestimmten Fernmeldeanlage,
+- 6. an einem Wehrmittel oder an einer Einrichtung oder Anlage, die ausschließlich oder vorwiegend der Landesverteidigung oder dem Schutz der Zivilbevölkerung gegen Kriegsgefahren dient, und dadurch die Landesverteidigung oder die Einsatzbereitschaft des Bundesheeres gefährdet, einen den Zweck eines Einsatzes gefährdenden Mangel an Menschen oder Material herbeiführt oder den Schutz der Zivilbevölkerung gefährdet, oder
+- 7. durch die der Täter an der Sache einen 25 000 S übersteigenden Schaden herbeiführt.
+(2) Wer durch die Tat an der Sache einen 500 000 S übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
+## § 126a
+<!-- {"label":"§ 126a","id":"NOR12029670","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Datenbeschädigung
+§ 126a. (1) Wer einen anderen dadurch schädigt, daß er automationsunterstützt verarbeitete, übermittelte oder überlassene Daten, über die er nicht oder nicht allein verfügen darf, verändert, löscht oder sonst unbrauchbar macht oder unterdrückt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Unter Daten im Sinn des Abs. 1 sind sowohl personenbezogene und nicht personenbezoge Daten als auch Programme zu verstehen.
+(3) Wer durch die Tat an den Daten einen 25 000 S übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen, wer einen 500 000 S übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR12029671","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Diebstahl**
+§ 127. Wer eine fremde bewegliche Sache einem anderen mit dem Vorsatz wegnimmt, sich oder einen Dritten durch deren Zueignung unrechtmäßig zu bereichern, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR12029672","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Schwerer Diebstahl
+§ 128. (1) Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer einen Diebstahl begeht
+- 1. während einer Feuersbrunst, einer Überschwemmung oder einer allgemeinen oder doch dem Bestohlenen zugestoßenen Bedrängnis oder unter Ausnützung eines Zustands des Bestohlenen, der ihn hilflos macht,
+- 2. in einem der Religionsübung dienenden Raum oder an einer Sache, die dem Gottesdienst oder der Verehrung durch eine im Inland bestehende Kirche oder Religionsgesellschaft gewidmet ist,
+- 3. an einer Sache von allgemein anerkanntem wissenschaftlichem, volkskundlichem, künstlerischem oder geschichtlichem Wert, die sich in einer allgemein zugänglichen Sammlung oder sonst an einem solchen Ort oder in einem öffentlichen Gebäude befindet, oder
+- 4. an einer Sache, deren Wert 25 000 S übersteigt.
+(2) Wer eine Sache stiehlt, deren Wert 500 000 S übersteigt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
 ## § 129
 <!-- {"label":"§ 129","id":"NOR12029673","since":"1975-01-01"} -->
 
@@ -877,11 +1087,60 @@ Gewerbsmäßiger Diebstahl und Bandendiebstahl
 **Räuberischer Diebstahl**
 § 131. Wer, bei einem Diebstahl auf frischer Tat betreten, Gewalt gegen eine Person anwendet oder sie mit einer gegenwärtigen Gefahr für Leib oder Leben (§ 89) bedroht, um sich oder einem Dritten die weggenommene Sache zu erhalten, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, wenn die Gewaltanwendung jedoch eine Körperverletzung mit schweren Dauerfolgen (§ 85) oder den Tod eines Menschen zur Folge hat, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
 
+## § 132
+<!-- {"label":"§ 132","id":"NOR12029676","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Entziehung von Energie
+§ 132. (1) Wer mit dem Vorsatz, sich oder einen Dritten unrechtmäßig zu bereichern, aus einer Anlage, die der Gewinnung, Umformung, Zuführung oder Speicherung von Energie dient, Energie entzieht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer Energie entzieht, deren Wert 25 000 S übersteigt, ist mit Freiheitsstrafe bis zu drei Jahren, wer Energie im Wert von mehr als 500 000 S entzieht, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
+## § 133
+<!-- {"label":"§ 133","id":"NOR12029677","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Veruntreuung
+§ 133. (1) Wer ein Gut, das ihm anvertraut worden ist, sich oder einem Dritten mit dem Vorsatz zueignet, sich oder den Dritten dadurch unrechtmäßig zu bereichern, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer ein Gut veruntreut, dessen Wert 25 000 S übersteigt, ist mit Freiheitsstrafe bis zu drei Jahren, wer ein Gut im Wert von mehr als 500 000 S veruntreut, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
+## § 134
+<!-- {"label":"§ 134","id":"NOR12029678","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Unterschlagung
+§ 134. (1) Wer ein fremdes Gut, das er gefunden hat oder das durch Irrtum oder sonst ohne sein Zutun in seinen Gewahrsam geraten ist, sich oder einem Dritten mit dem Vorsatz zueignet, sich oder den Dritten dadurch unrechtmäßig zu bereichern, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer ein fremdes Gut, das er ohne Zueignungsvorsatz in seinen Gewahrsam gebracht hat, unterschlägt.
+(3) Wer ein fremdes Gut unterschlägt, dessen Wert 25 000 S übersteigt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen, wer ein fremdes Gut im Wert von mehr als 500 000 S unterschlägt, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR12029679","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Dauernde Sachentziehung
+§ 135. (1) Wer einen anderen dadurch schädigt, daß er eine fremde bewegliche Sache aus dessen Gewahrsam dauernd entzieht, ohne die Sache sich oder einem Dritten zuzueignen, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer die Tat an einer der im § 126 Abs. 1 Z. 1 bis 6 genannten Sachen oder an einer Sache begeht, deren Wert 25 000 S übersteigt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen, wer die Tat an einer Sache begeht, deren Wert 500 000 S übersteigt, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR12029680","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Unbefugter Gebrauch von Fahrzeugen
+§ 136. (1) Wer ein Fahrzeug, das zum Antrieb mit Maschinenkraft eingerichtet ist, ohne Einwilligung des Berechtigten in Gebrauch nimmt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer die Tat begeht, indem er sich die Gewalt über das Fahrzeug durch eine der in den §§ 129 bis 131 geschilderten Handlungen verschafft, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(3) Mit Freiheitsstrafe bis zu zwei Jahren ist der Täter zu bestrafen, wenn der durch die Tat verursachte Schaden am Fahrzeug, an der Ladung oder durch den Verbrauch von Betriebsmitteln insgesamt 25 000 S übersteigt; wenn jedoch der Schaden 500 000 S übersteigt, ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(4) Der Täter ist nicht zu bestrafen, wenn die Berechtigung, über das Fahrzeug zu verfügen, seinem Ehegatten, einem Verwandten in gerader Linie, seinem Bruder oder seiner Schwester oder einem anderen Angehörigen zusteht, sofern er mit diesem in Hausgemeinschaft lebt, oder wenn ihm das Fahrzeug von seinem dazu berechtigten Dienstgeber anvertraut war. Eine bloß vorübergehende Berechtigung kommt nicht in Betracht. An einer solchen Tat Beteiligte (§ 12) sind ebenfalls nicht zu bestrafen.
+
 ## § 137
 <!-- {"label":"§ 137","id":"NOR12029681","since":"1975-01-01"} -->
 
 **Eingriff in fremdes Jagd- oder Fischereirecht**
 § 137. Wer unter Verletzung fremden Jagd- oder Fischereirechts dem Wild nachstellt, fischt, Wild oder Fische tötet, verletzt oder sich oder einem Dritten zueignet oder sonst eine Sache, die dem Jagd- oder Fischereirecht eines anderen unterliegt, zerstört, beschädigt oder sich oder einem Dritten zueignet, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 138
+<!-- {"label":"§ 138","id":"NOR12029682","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Schwerer Eingriff in fremdes Jagd- oder Fischereirecht
+§ 138. Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer die Tat
+- 1. an Wild, an Fischen oder an anderen dem fremden Jagd- oder Fischereirecht unterliegenden Sachen in einem 25 000 S übersteigenden Wert,
+- 2. in der Schonzeit oder unter Anwendung von Eisen, von Giftködern, einer elektrischen Fanganlage, eines Sprengstoffs, in einer den Wild- oder Fischbestand gefährdenden Weise oder an Wild unter Anwendung von Schlingen,
+- 3. in Begleitung eines Beteiligten (§ 12) begeht und dabei entweder selbst eine Schußwaffe bei sich führt oder weiß, daß der Beteiligte eine Schußwaffe bei sich führt oder
+- 4. gewerbsmäßig
+begeht.
 
 ## § 139
 <!-- {"label":"§ 139","id":"NOR12029683","since":"1975-01-01"} -->
@@ -911,6 +1170,12 @@ Gewerbsmäßiger Diebstahl und Bandendiebstahl
 § 142. (1) Wer mit Gewalt gegen eine Person oder durch Drohung mit gegenwärtiger Gefahr für Leib oder Leben (§ 89) einem anderen eine fremde bewegliche Sache mit dem Vorsatz wegnimmt oder abnötigt, durch deren Zueignung sich oder einen Dritten unrechtmäßig zu bereichern, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (2) Wer einen Raub ohne Anwendung erheblicher Gewalt an einer Sache geringen Wertes begeht, ist, wenn die Tat nur unbedeutende Folgen nach sich gezogen hat und es sich um keinen schweren Raub (§ 143) handelt, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
+## § 143
+<!-- {"label":"§ 143","id":"NOR12029687","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Schwerer Raub
+§ 143. Wer einen Raub als Mitglied einer Bande unter Mitwirkung (§ 12) eines anderen Bandenmitglieds begeht oder wer einen Raub unter Verwendung einer Waffe verübt, ist mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen. Ebenso ist der Täter zu bestrafen, wenn durch die ausgeübte Gewalt jemand schwer verletzt wird (§ 84 Abs. 1). Hat die Gewaltanwendung jedoch eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge, ist der Täter mit Freiheitsstrafe von zehn bis zu zwanzig Jahren, hat sie aber den Tod eines Menschen zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
+
 ## § 144
 <!-- {"label":"§ 144","id":"NOR12029688","since":"1975-01-01"} -->
 
@@ -937,11 +1202,30 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 **Betrug**
 § 146. Wer mit dem Vorsatz, durch das Verhalten des Getäuschten sich oder einen Dritten unrechtmäßig zu bereichern, jemanden durch Täuschung über Tatsachen zu einer Handlung, Duldung oder Unterlassung verleitet, die diesen oder einen anderen am Vermögen schädigt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
+## § 147
+<!-- {"label":"§ 147","id":"NOR12029691","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Schwerer Betrug
+§ 147. (1) Wer einen Betrug begeht, indem er zur Täuschung
+- 1. eine falsche oder verfälschte Urkunde, ein anderes solches Beweismittel oder ein unrichtiges Meßgerät benützt,
+- 2. ein zur Bezeichnung der Grenze oder des Wasserstands bestimmtes Zeichen unrichtig setzt, verrückt, beseitigt oder unkenntlich macht oder
+- 3. sich fälschlich für einen Beamten ausgibt,
+ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer einen Betrug mit einem 25 000 S übersteigenden Schaden begeht.
+(3) Wer durch die Tat einen 500 000 S übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
 ## § 148
 <!-- {"label":"§ 148","id":"NOR12029692","since":"1975-01-01"} -->
 
 **Gewerbsmäßiger Betrug**
 § 148. Wer einen Betrug gewerbsmäßig begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, wer jedoch einen schweren Betrug in der Absicht begeht, sich durch dessen wiederkehrende Begehung eine fortlaufende Einnahme zu verschaffen, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
+## § 148a
+<!-- {"label":"§ 148a","id":"NOR12029693","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Betrügerischer Datenverarbeitungsmißbrauch
+§ 148a. (1) Wer mit dem Vorsatz, sich oder einen Dritten unrechtmäßig zu bereichern, einen anderen dadurch am Vermögen schädigt, daß er das Ergebnis einer automationsunterstützten Datenverarbeitung durch Gestaltung des Programms, durch Eingabe, Veränderung oder Löschung von Daten (§ 126a Abs. 2) oder sonst durch Einwirkung auf den Ablauf des Verarbeitungsvorgangs beeinflußt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer die Tat gewerbsmäßig begeht oder durch die Tat einen 25 000 S übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu drei Jahren, wer durch die Tat einen 500 000 S übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 149
 <!-- {"label":"§ 149","id":"NOR12029694","since":"1975-01-01"} -->
@@ -977,6 +1261,19 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 § 152. (1) Wer unrichtige Tatsachen behauptet und dadurch den Kredit, den Erwerb oder das berufliche Fortkommen eines anderen schädigt oder gefährdet, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Die Freiheits- und die Geldstrafe können auch nebeneinander verhängt werden.
 (2) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen.
 
+## § 153
+<!-- {"label":"§ 153","id":"NOR12029698","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Untreue
+§ 153. (1) Wer die ihm durch Gesetz, behördlichen Auftrag oder Rechtsgeschäft eingeräumte Befugnis, über fremdes Vermögen zu verfügen oder einen anderen zu verpflichten, wissentlich mißbraucht und dadurch dem anderen einen Vermögensnachteil zufügt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer durch die Tat einen 25 000 S übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu drei Jahren, wer einen 500 000 S übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+
+## § 153a
+<!-- {"label":"§ 153a","id":"NOR12029699","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Geschenkannahme durch Machthaber**
+§ 153a. Wer für die Ausübung der ihm durch Gesetz, behördlichen Auftrag oder Rechtsgeschäft eingeräumten Befugnis, über fremdes Vermögen zu verfügen oder einen anderen zu verpflichten, einen nicht bloß geringfügigen Vermögensvorteil angenommen hat und pflichtwidrig nicht abführt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12029700","since":"1975-01-01"} -->
 
@@ -993,6 +1290,13 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 § 155. (1) Wer außer den Fällen des § 154 gewerbsmäßig die Zwangslage, den Leichtsinn, die Unerfahrenheit oder den Mangel an Urteilsvermögen eines anderen dadurch ausbeutet, daß er sich oder einem Dritten für eine Ware oder eine andere Leistung einen Vermögensvorteil versprechen oder gewähren läßt, der in auffallendem Mißverhältnis zum Wert der eigenen Leistung steht, ist mit Freiheitsstrafe bis zu drei Jahren, wenn er jedoch durch die Tat eine größere Zahl von Menschen schwer geschädigt hat, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer eine solche Forderung, die auf ihn übergegangen ist, gewerbsmäßig wucherisch verwertet.
 (3) Neben der Freiheitsstrafe kann in allen Fällen auf Geldstrafe bis zu 360 Tagessätzen erkannt werden.
+
+## § 156
+<!-- {"label":"§ 156","id":"NOR12029702","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Betrügerische Krida
+§ 156. (1) Wer einen Bestandteil seines Vermögens verheimlicht, beiseite schafft, veräußert oder beschädigt, eine nicht bestehende Verbindlichkeit vorschützt oder anerkennt oder sonst sein Vermögen wirklich oder zum Schein verringert und dadurch die Befriedigung seiner Gläubiger oder wenigstens eines von ihnen vereitelt oder schmälert, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Wer durch die Tat einen 500 000 S übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 157
 <!-- {"label":"§ 157","id":"NOR12029703","since":"1975-01-01"} -->
@@ -1038,11 +1342,31 @@ Angestellter
 § 161. (1) Nach den §§ 156, 158, 159 und 162 ist gleich einem Schuldner, nach § 160 gleich einem Gläubiger zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 309) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht. Ebenso ist nach den genannten Bestimmungen zu bestrafen, wer zwar ohne Einverständnis mit dem Schuldner oder Gläubiger, aber als dessen leitender Angestellter (§ 309) handelt.
 (2) Nach § 160 Abs. 2 ist auch zu bestrafen, wer eine der dort genannten Handlungen als leitender Angestellter (§ 309) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit begeht, der eine der dort bezeichneten Aufgaben übertragen worden ist.
 
+## § 162
+<!-- {"label":"§ 162","id":"NOR12029708","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Vollstreckungsvereitelung
+§ 162. (1) Ein Schuldner, der einen Bestandteil seines Vermögens verheimlicht, beiseite schafft, veräußert oder beschädigt, eine nicht bestehende Verbindlichkeit vorschützt oder anerkennt oder sonst sein Vermögen wirklich oder zum Schein verringert und dadurch die Befriedigung eines Gläubigers durch Zwangsvollstreckung oder in einem anhängigen Zwangsvollstreckungsverfahren vereitelt oder schmälert, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Wer durch die Tat einen 25 000 S übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+
 ## § 163
 <!-- {"label":"§ 163","id":"NOR12029709","since":"1975-01-01"} -->
 
 **Vollstreckungsvereitelung zugunsten eines anderen**
 § 163. Ebenso ist zu bestrafen, wer ohne Einverständnis mit dem Schuldner einen Bestandteil des Vermögens des Schuldners verheimlicht, beiseite schafft, veräußert oder beschädigt oder ein nicht bestehendes Recht gegen das Vermögen des Schuldners geltend macht und dadurch die Befriedigung eines Gläubigers durch Zwangsvollstreckung oder in einem anhängigen Zwangsvollstreckungsverfahren vereitelt oder schmälert.
+
+## § 164
+<!-- {"label":"§ 164","id":"NOR12029710","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Hehlerei
+§ 164. (1) Mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen ist zu bestrafen, wer
+- 1. den Täter eines Verbrechens, eines Vergehens gegen fremdes Vermögen oder eines Vergehens nach den §§ 304 bis 311 nach der Tat dabei unterstützt, eine Sache, die dieser durch sie erlangt oder für ihre Begehung empfangen hat, zu verheimlichen oder zu verhandeln;
+- 2. eine Sache, die ein anderer durch ein Verbrechen, ein Vergehen gegen fremdes Vermögen oder ein Vergehen nach den §§ 304 bis 311 erlangt hat, kauft, zum Pfand nimmt oder sonst an sich bringt, verheimlicht oder verhandelt;
+- 3. mit dem Vorsatz, sich oder einen Dritten unrechtmäßig zu bereichern, wissentlich den Erlös einer Sache, die ein anderer durch ein Verbrechen, ein Vergehen gegen fremdes Vermögen oder ein Vergehen nach den §§ 304 bis 311 erlangt oder für die Begehung einer solchen mit Strafe bedrohten Handlung empfangen hat, oder eine Sache an sich bringt, die aus dem Erlös einer solchen Sache angeschafft oder für eine solche Sache eingetauscht worden ist;
+- 4. die in Z 1 bis 3 genannte Handlung wissentlich in bezug auf einen Bestandteil des Vermögens eines solchen Täters begeht, in welchem Bestandteil sich der Wert eines durch die Begehung der mit Strafe bedrohten Handlungen erlangten oder für ihre Begehung empfangenen Geldbetrages oder einer solchen Geldforderung verkörpert.
+(2) Wer eine Sache, deren Wert 25 000 S übersteigt, einen diesen Betrag übersteigenden Erlös (Abs. 1 Z 3), oder einen Vermögensbestandteil, in dem sich ein diesen Betrag übersteigender Wert verkörpert (Abs. 1 Z 4), verhehlt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(3) Wer eine Sache, deren Wert 500 000 S übersteigt, einen diesen Betrag übersteigenden Erlös (Abs. 1 Z 3), oder einen Vermögensbestandteil, in dem sich ein diesen Betrag übersteigender Wert verkörpert (Abs. 1 Z 4), verhehlt oder wer die Hehlerei gewerbsmäßig betreibt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Ebenso ist der Hehler zu bestrafen, wenn die mit Strafe bedrohte Handlung, durch oder für die die Sache oder der Vermögensbestandteil (Abs. 1 Z 4) erlangt worden ist, aus einem anderen Grund als wegen gewerbsmäßiger Begehung mit einer Freiheitsstrafe bedroht ist, die fünf Jahre erreicht oder übersteigt, und dem Hehler die Umstände bekannt sind, die diese Strafdrohung begründen.
+(4) Die Strafe des Hehlers darf nach Art und Ausmaß nicht strenger sein, als sie das Gesetz für die Tat desjenigen androht, der die Sache oder den Vermögensbestandteil (Abs. 1 Z 4) durch eine mit Strafe bedrohte Handlung oder für eine solche Handlung erlangt hat.
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR12029711","since":"1975-01-01"} -->
@@ -1050,12 +1374,41 @@ Angestellter
 Fahrlässiges Ansichbringen, Verheimlichen oder Verhandeln von Sachen
 § 165. Wer eine der im § 164 Abs. 1 Z. 1 und 2 mit Strafe bedrohten Handlungen fahrlässig begeht, ist mit Geldstrafe bis zu 60 Tagessätzen zu bestrafen.
 
+## § 166
+<!-- {"label":"§ 166","id":"NOR12029712","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Begehung im Familienkreis
+§ 166. (1) Wer eine Sachbeschädigung, eine Datenbeschädigung, einen Diebstahl mit Ausnahme der in den §§ 129 Z. 4, 131 genannten Fälle, eine Entziehung von Energie, eine Veruntreuung, eine Unterschlagung, eine dauernde Sachentziehung, einen Eingriff in fremdes Jagd- oder Fischereirecht mit Ausnahme der in den §§ 138 Z. 2 und 3, 140 genannten Fälle, einen Betrug, einen betrügerischen Datenverarbeitungsmißbrauch, eine Untreue, eine Geschenkannahme durch Machthaber oder eine Hehlerei zum Nachteil seines Ehegatten, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen begeht, sofern er mit diesem in Hausgemeinschaft lebt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen, wenn die Tat jedoch sonst mit einer Freiheitsstrafe bedroht wäre, die drei Jahre erreicht oder übersteigt, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Ein Vormund, Kurator oder Sachwalter, der zum Nachteil desjenigen handelt, für den er bestellt worden ist, wird jedoch nicht begünstigt.
+(2) Ebenso ist zu bestrafen, wer sich an der Tat bloß zum Vorteil eines anderen beteiligt (§ 12), der zum Verletzten in einer der genannten Beziehungen steht.
+(3) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen.
+
+## § 167
+<!-- {"label":"§ 167","id":"NOR12029713","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Tätige Reue
+§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, fahrlässiger Krida, Vollstreckungsvereitelung, Hehlerei und fahrlässigen Ansichbringens, Verheimlichens oder Verhandelns von Sachen wird durch tätige Reue aufgehoben.
+(2) Dem Täter kommt tätige Reue zustatten, wenn er, bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, wenngleich auf Andringen des Verletzten, so doch ohne hiezu gezwungen zu sein,
+- 1. den ganzen aus seiner Tat entstandenen Schaden gutmacht oder
+- 2. sich vertraglich verpflichtet, dem Verletzten binnen einer bestimmten Zeit solche Schadensgutmachung zu leisten. In letzterem Fall lebt die Strafbarkeit wieder auf, wenn der Täter seine Verpflichtung nicht einhält.
+(3) Der Täter ist auch nicht zu bestrafen, wenn er den ganzen aus seiner Tat entstandenen Schaden im Zug einer Selbstanzeige, die der Behörde (§ 151 Abs. 3) sein Verschulden offenbart, durch Erlag bei dieser Behörde gutmacht.
+(4) Der Täter, der sich um die Schadensgutmachung ernstlich bemüht hat, ist auch dann nicht zu bestrafen, wenn ein Dritter in seinem Namen oder wenn ein anderer an der Tat Mitwirkender den ganzen aus der Tat entstandenen Schaden unter den im Abs. 2 genannten Voraussetzungen gutmacht.
+
 ## § 168
 <!-- {"label":"§ 168","id":"NOR12029714","since":"1975-01-01"} -->
 
 **Glücksspiel**
 § 168. (1) Wer ein Spiel, bei dem Gewinn und Verlust ausschließlich oder vorwiegend vom Zufall abhängen oder das ausdrücklich verboten ist, veranstaltet oder eine zur Abhaltung eines solchen Spieles veranstaltete Zusammenkunft fördert, um aus dieser Veranstaltung oder Zusammenkunft sich oder einem anderen einen Vermögensvorteil zuzuwenden, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, es sei denn, daß bloß zu gemeinnützigen Zwecken oder bloß zum Zeitvertreib und um geringe Beträge gespielt wird.
 (2) Wer sich gewerbsmäßig an einem solchen Spiel beteiligt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 169
+<!-- {"label":"§ 169","id":"NOR12029715","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Siebenter Abschnitt**
+**Gemeingefährliche strafbare Handlungen und strafbare Handlungen gegen die Umwelt**
+**Brandstiftung**
+§ 169. (1) Wer an einer fremden Sache ohne Einwilligung des Eigentümers eine Feuersbrunst verursacht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer an einer eigenen Sache oder an der Sache eines anderen mit dessen Einwilligung eine Feuersbrunst verursacht und dadurch eine Gefahr für Leib oder Leben (§ 89) des anderen oder eines Dritten oder für das Eigentum eines Dritten in großem Ausmaß herbeiführt.
+(3) Hat die Tat den Tod eines Menschen oder schwere Körperverletzungen (§ 84 Abs. 1) einer größeren Zahl von Menschen zur Folge oder sind durch die Tat viele Menschen in Not versetzt worden, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod einer größeren Zahl von Menschen nach sich gezogen, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR12029716","since":"1975-01-01"} -->
@@ -1444,6 +1797,26 @@ Geldfälschung
 § 232. (1) Wer Geld mit dem Vorsatz nachmacht oder verfälscht, daß es als echt und unverfälscht in Verkehr gebracht werde, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer solches nachgemachtes oder verfälschtes Geld im Einverständnis mit einem an der Fälschung Beteiligten (§ 12) oder einem Mittelsmann mit dem Vorsatz übernimmt, es als echt und unverfälscht in Verkehr zu bringen.
 
+## § 233
+<!-- {"label":"§ 233","id":"NOR12029782","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Weitergabe nachgemachten oder verfälschten Geldes
+§ 233. (1) Wer außer dem im § 232 Abs. 2 genannten Fall nachgemachtes oder verfälschtes Geld
+- 1. mit dem Vorsatz, daß es als echt und unverfälscht ausgegeben werde, von einem anderen übernimmt oder sich auf andere Weise verschafft oder
+- 2. als echt und unverfälscht ausgibt,
+ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Wer die Tat an nachgemachtem oder verfälschtem Geld im Nennwert von mehr als 500 000 S begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
+## § 234
+<!-- {"label":"§ 234","id":"NOR12029783","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Verringerung von Geldmünzen und Weitergabe verringerter Geldmünzen
+§ 234. (1) Wer eine Geldmünze mit dem Vorsatz verringert, daß sie als vollwertig ausgegeben werde, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Wer eine verringerte Geldmünze
+- 1. mit dem Vorsatz, daß sie als vollwertig ausgegeben werde, von einem anderen übernimmt oder sich auf andere Weise verschafft oder
+- 2. als vollwertig ausgibt,
+ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Wer die Tat an verringerten Geldmünzen begeht, deren Nennwert 500 000 S übersteigt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
 ## § 235
 <!-- {"label":"§ 235","id":"NOR12029784","since":"1975-01-01"} -->
 
@@ -1797,6 +2170,13 @@ Ansammeln von Kampfmitteln
 § 282. (1) Wer in einem Druckwerk, im Rundfunk oder sonst auf eine Weise, daß es einer breiten Öffentlichkeit zugänglich wird, zu einer mit Strafe bedrohten Handlung auffordert, ist, wenn er nicht als an dieser Handlung Beteiligter (§ 12) mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer auf die im Abs. 1 bezeichnete Weise eine vorsätzlich begangene, mit einer ein Jahr übersteigenden Freiheitsstrafe bedrohte Handlung in einer Art gutheißt, die geeignet ist, das allgemeine Rechtsempfinden zu empören oder zur Begehung einer solchen Handlung aufzureizen.
 
+## § 283
+<!-- {"label":"§ 283","id":"NOR12029832","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Verhetzung
+§ 283. (1) Wer öffentlich auf eine Weise, die geeignet ist, die öffentliche Ordnung zu gefährden, zu einer feindseligen Handlung gegen eine im Inland bestehende Kirche oder Religionsgesellschaft oder gegen eine durch ihre Zugehörigkeit zu einer solchen Kirche oder Religionsgesellschaft, zu einer Rasse, zu einem Volk, einem Volksstamm oder einem Staat bestimmte Gruppe auffordert oder aufreizt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer öffentlich gegen eine der im Abs. 1 bezeichneten Gruppen hetzt oder sie in einer die Menschenwürde verletzenden Weise beschimpft oder verächtlich zu machen sucht.
+
 ## § 284
 <!-- {"label":"§ 284","id":"NOR12029833","since":"1975-01-01"} -->
 
@@ -1934,11 +2314,59 @@ Verbotene Veröffentlichung
 § 301. (1) Wer einem gesetzlichen Verbot zuwider eine Mitteilung über den Inhalt einer Verhandlung vor einem Gericht oder einer Verwaltungsbehörde, in der die Öffentlichkeit ausgeschlossen war, in einem Druckwerk, im Rundfunk oder sonst auf eine Weise veröffentlicht, daß die Mitteilung einer breiten Öffentlichkeit zugänglich wird, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer auf eine im Abs. 1 bezeichnete Weise eine Mitteilung über die Beratung in einem Verfahren vor einem Gericht oder einer Verwaltungsbehörde, über eine solche Abstimmung oder deren Ergebnis veröffentlicht und wer die ihm in einem solchen Verfahren auf Grund einer gesetzlichen Bestimmung vom Gericht oder von der Verwaltungsbehörde auferlegte Pflicht zur Geheimhaltung verletzt.
 
+## § 302
+<!-- {"label":"§ 302","id":"NOR12029851","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Zweiundzwanzigster Abschnitt
+Strafbare Verletzungen der Amtspflicht und verwandte strafbare
+Handlungen
+Mißbrauch der Amtsgewalt
+§ 302. (1) Ein Beamter, der mit dem Vorsatz, dadurch einen anderen an seinen Rechten zu schädigen, seine Befugnis, im Namen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder einer anderen Person des öffentlichen Rechtes als deren Organ in Vollziehung der Gesetze Amtsgeschäfte vorzunehmen, wissentlich mißbraucht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Wer die Tat bei der Führung eines Amtsgeschäfts mit einer fremden Macht oder einer über- oder zwischenstaatlichen Einrichtung begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen. Ebenso ist zu bestrafen, wer durch die Tat einen 500 000 S übersteigenden Schaden herbeiführt.
+
 ## § 303
 <!-- {"label":"§ 303","id":"NOR12029852","since":"1975-01-01"} -->
 
 **Fahrlässige Verletzung der Freiheit der Person oder des Hausrechts**
 § 303. Ein Beamter, der fahrlässig durch eine gesetzwidrige Beeinträchtigung oder Entziehung der persönlichen Freiheit oder durch eine gesetzwidrige Hausdurchsuchung einen anderen an seinen Rechten schädigt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
+
+## § 304
+<!-- {"label":"§ 304","id":"NOR12029853","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Geschenkannahme durch Beamte
+§ 304. (1) Ein Beamter, der für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes von einem anderen für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Ein Beamter, der für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäftes von einem anderen für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(3) Übersteigt der Wert des Vermögensvorteils 25 000 S, so ist der Täter im Fall des Abs. 1 mit Freiheitsstrafe bis zu fünf Jahren und im Fall des Abs. 2 mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(4) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen läßt, ist nach Abs. 2 nicht zu bestrafen, es sei denn, daß die Tat gewerbsmäßig begangen wird.
+
+## § 305
+<!-- {"label":"§ 305","id":"NOR12029854","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Geschenkannahme durch leitende Angestellte eines öffentlichen
+Unternehmens
+§ 305. (1) Wer für die Vornahme oder Unterlassung einer Rechtshandlung, die er als leitender Angestellter eines öffentlichen Unternehmens vornehmen kann, von einem anderen einen Vermögensvorteil für sich oder einen Dritten fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu einem Jahr, ist jedoch sein Vorsatz auf eine pflichtwidrige Vornahme oder Unterlassung der Rechtshandlung gerichtet, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Erfolgt die Vornahme oder Unterlassung der Rechtshandlung pflichtgemäß, so ist der Täter nach Abs. 1 nicht zu bestrafen, wenn er lediglich einen geringfügigen Vermögensvorteil annimmt oder sich versprechen läßt und nicht gewerbsmäßig handelt.
+
+## § 306
+<!-- {"label":"§ 306","id":"NOR12029855","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Geschenkannahme durch Sachverständige
+§ 306. Ein von einem Gericht oder einer anderen Behörde für ein bestimmtes Verfahren bestellter Sachverständiger, der für die Erstattung eines unrichtigen Befundes oder Gutachtens von einem anderen für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+
+## § 308
+<!-- {"label":"§ 308","id":"NOR12029858","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Verbotene Intervention
+§ 308. (1) Wer wissentlich unmittelbar oder mittelbar darauf Einfluß nimmt, daß ein Beamter, ein leitender Angestellter eines öffentlichen Unternehmens oder ein Mitglied eines allgemeinen Vertretungskörpers eine in seinen Aufgabenbereich fallende Dienstverrichtung oder Rechtshandlung parteilich vornehme oder unterlasse, und für diese Einflußnahme für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Wer lediglich einen geringfügigen Vermögensvorteil annimmt oder sich versprechen läßt, ist nach Abs. 1 nicht zu bestrafen, es sei denn, daß die Tat gewerbsmäßig begangen wird. Eine Bestrafung nach Abs. 1 erfolgt unbeschadet einer Bestrafung nach den Bestimmungen über die Winkelschreiberei.
+(3) Nach Abs. 1 ist nicht zu bestrafen, wer im Rahmen seiner Befugnisse zu entgeltlicher Vertretung handelt.
+
+## § 309
+<!-- {"label":"§ 309","id":"NOR12029859","since":"1988-03-01"} -->
+
+Öffentliche Unternehmen; leitende Angestellte
+§ 309. (1) Als öffentliches Unternehmen im Sinne der §§ 305 bis 308 gilt jedes Unternehmen, das von einer oder mehreren Gebietskörperschaften selbst betrieben wird oder an dem eine oder mehrere Gebietskörperschaften unmittelbar oder mittelbar mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt sind, jedenfalls aber jedes Unternehmen, dessen Gebarung der Überprüfung durch den Rechnungshof unterliegt.
+(2) Unter leitenden Angestellten im Sinne der §§ 305 bis 308 sind Angestellte eines Unternehmens, auf dessen Geschäftsführung ihnen ein maßgeblicher Einfluß zusteht, zu verstehen. Ihnen stehen Geschäftsführer, Mitglieder des Vorstands oder Aufsichtsrats und Prokuristen ohne Angestelltenverhältnis gleich.
 
 ## § 310
 <!-- {"label":"§ 310","id":"NOR12029860","since":"1975-01-01"} -->
@@ -2044,3 +2472,18 @@ Voraussetzungen der Bestrafung
 
 **Vollzugsklausel**
 § 324. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 20
+<!-- {"label":"Art. 20","id":"NOR12160231","since":"1988-03-01"} -->
+
+**Artikel XX**
+**Übergangs- und Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 605/1987, zu den §§ 1, 23, 24, 46 und 61, BGBl. Nr. 60/1974)**
+(1) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(2) Entfallen bei Personen, deren Unterbringung in einer Anstalt für gefährliche Rückfallstäter angeordnet worden ist, die Voraussetzungen dieser Unterbringung auf Grund des § 23 StGB in der Fassung des Art. I Z 4 dieses Bundesgesetzes, so hat dies während der Unterbringung das Vollzugsgericht (§§ 16, 162 (Anm.: StVG)), sonst das erkennende Gericht von Amts wegen oder auf Antrag des öffentlichen Anklägers oder des Verurteilten festzustellen. Das Vollzugsgericht hat diese Feststellung so rechtzeitig zu treffen, daß sie mit 1. März 1988 wirksam werden kann, das erkennende Gericht spätestens anläßlich der im § 24 Abs. 2 zweiter Satz StGB vorgesehenen Prüfung. § 17 Abs. 3 bis 5 StVG ist anzuwenden.
+(3) Entscheidungen über die bedingte Entlassung nach § 46 StGB in der Fassung des Art. I Z 9 dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an getroffen werden, dürfen aber frühestens mit 1. März 1988 wirksam werden.
+(4) Änderungen der sachlichen Zuständigkeit der Gerichte durch Bestimmungen dieses Bundesgesetzes haben auf anhängige Strafverfahren keinen Einfluß. Ist jedoch im Zeitpunkt des Inkrafttretens dieser Bestimmungen eine Anklageschrift oder ein Strafantrag noch nicht eingebracht worden, so sind diese beim nunmehr zuständigen Gericht einzubringen. Dieses Gericht ist auch zuständig, wenn nach Inkrafttreten der erwähnten Bestimmungen ein Urteil infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens oder infolge eines Einspruches aufgehoben wird.
+(5) Artikel III des Strafvollzugsanpassungsgesetzes, BGBl. Nr. 424/1974, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 554/1986, ist bis zum Inkrafttreten dieses Bundesgesetzes mit der Maßgabe anzuwenden, daß im Abs. 1 an die Stelle des Ausdruckes „31. Dezember 1987“ der Ausdruck „29. Feber 1988“ tritt.
+(6) Eine nach früherem Recht bereits eingetretene Beschränkung der Auskunft aus dem Strafregister kann nur durch eine neue Verurteilung aufgehoben werden, die entweder selbst nicht der Beschränkung der Auskunft unterliegt oder im Zusammenhalt mit den früheren Verurteilungen Zahl und Ausmaß der Verurteilungen insgesamt so vermehrt, daß eine Beschränkung der Auskunft nicht mehr zulässig ist.
+(7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit 1. März 1988, soweit sie sich aber auf die im Art. XIX Abs. 2 und 3 bezogenen Bestimmungen gründen, frühestens mit 1. Jänner 1989 und, soweit sie sich auf die im Art. XIX Abs. 4 bezogenen Bestimmungen gründen, frühestens mit 1. Jänner 1990 in Kraft treten.
+(8) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
