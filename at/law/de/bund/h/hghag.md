@@ -144,9 +144,9 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (4) Die im § 10 angeführten Ansprüche erlöschen mit der Beendigung des Dienstverhältnisses, wenn es infolge Ablaufens der Zeit, für die es eingegangen wurde, oder infolge einer vor Eintritt der Dienstverhinderung ausgesprochenen Kündigung aufgelöst wird. Das gleiche gilt, wenn das Dienstverhältnis mit dem Dienstnehmer aus dessen Verschulden vorzeitig aufgelöst wird.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR12094865","since":"1974-09-01","amended_by":"BGBl. Nr. 399/1974"} -->
+<!-- {"label":"§ 11a","id":"NOR40009479","since":"2000-07-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-§ 11a. Die Bestimmungen des Artikels 1, Abschnitt 1, § 2 Abs. 3, 5 zweiter Satz und 7, der §§ 4, 6 und 7 sowie Abschnitt 2 Entgeltfortzahlungsgesetz (EFZG) sind anzuwenden.
+§ 11a. Die Bestimmungen des § 2 Abs. 3, 5 zweiter Satz und 7, der §§ 4, 6 und 7 sowie des Abschnittes 2 des Entgeltfortzahlungsgesetzes (EFZG), BGBl. Nr. 399/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 sind anzuwenden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12094866","since":"1962-09-01"} -->
