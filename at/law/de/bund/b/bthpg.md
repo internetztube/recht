@@ -13,7 +13,7 @@ language_status: "official"
 # Bundestheaterpensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12107153","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 1","id":"NOR12108716","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
 
 **ABSCHNITT I.**
 **Allgemeine Bestimmungen.**
@@ -92,7 +92,7 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 (5) Bei Bundestheaterbediensteten, die nicht unter Abs. 4 fallen, darf bei Wiederaufnahme des Dienstes der Bezug nicht weniger betragen als der bisherige Ruhebezug.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12094434","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
+<!-- {"label":"§ 3","id":"NOR12108717","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
 
 **Ruhegenuß.**
 § 3. (1) Den im § 1 Abs. 1 und 2 genannten Bundestheaterbediensteten gebührt, wenn sie in den Ruhestand treten oder in den Ruhestand versetzt werden, solange sie österreichische Staatsbürger sind, ein monatlicher Ruhegenuß unter der Voraussetzung, daß sie im Zeitpunkt der Versetzung in den Ruhestand
@@ -183,17 +183,17 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 (2) Bei Bundestheaterbediensteten, die ausschließlich gegen Auftrittshonorar verpflichtet sind, bildet ein Zwölftel der für das laufende Vertragsjahr vereinbarten Gesamtsumme der Auftrittshonorare die Bemessungsgrundlage für den Todesfallbeitrag. Das in Abs. 1 genannte Höchstausmaß darf jedoch nicht überschritten werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12103434","since":"1990-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
+<!-- {"label":"§ 10","id":"NOR12107232","since":"1994-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
 
 **Pensionsbeitrag**
-§ 10. (1) Bundestheaterbedienstete des Dienststandes, auf die dieses Bundesgesetz Anwendung findet, haben von ihren Dienstbezügen (§ 5 Abs. 2), von den Sonderzahlungen und vom Nebengebührendurchschnittssatz Pensionsbeiträge im Ausmaß der nachstehenden Hundertsätze zu entrichten.
-(2) Der Pensionsbeitrag beträgt für
-- a) Ballettmitglieder, Bläser und Solosänger 12,5 vH,
-- b) die sonstigen Bundestheaterbediensteten 10,0 vH
-des Dienstbezuges, der Sonderzahlungen und, sofern § 6a Anwendung findet, des Nebengebührendurchschnittssatzes.
+§ 10. (1) Bundestheaterbedienstete des Dienststandes, auf die dieses Bundesgesetz anzuwenden ist, haben von ihren Dienstbezügen (§ 5 Abs. 2 und 3), von den Sonderzahlungen und vom Nebengebührendurchschnittssatz Pensionsbeiträge im Ausmaß der nachstehenden Prozentsätze zu entrichten.
+(2) Der Pensionsbeitrag beträgt für:
+- 1. Ballettmitglieder, Bläser und Solosänger 12,81%,
+- 2. die sonstigen Bundestheaterbediensteten 10,25%
+des Dienstbezuges, der Sonderzahlungen und, sofern § 6a anzuwenden ist, des Nebengebührendurchschnittssatzes.
 (3) Der Pensionsbeitrag beträgt für Bundestheaterbedienstete mit Auftrittshonorar
-- a) in den Fällen des Abs. 2 lit. a 2,8 vH und
-- b) in den Fällen des Abs. 2 lit. b 2,2 vH
+- 1. in den Fällen des Abs. 2 Z 1 2,85%,
+- 2. in den Fällen des Abs. 2 Z 2 2,28%
 des sich nach § 5 Abs. 6 und 7 ergebenden Betrages für je 5,7 Tage der gemäß § 7 Abs. 4 bis 6 in einem Spieljahr für die Bemessung des Ruhegenusses angerechneten Dienstzeit.
 (4) Die Pensionsbeiträge sind monatlich fällig, bei gegen Auftrittshonorar verpflichteten Bundestheaterbediensteten bei Auszahlung ihres Auftrittshonorars. Die Pensionsbeiträge sind, sofern nicht Abs. 5 Anwendung findet, von den Dienstbezügen und Sonderzahlungen einzubehalten. Stand ein Bundestheaterbediensteter des künstlerischen Personals in einem Spieljahr den Bundestheatern auf Grund einer vertraglichen Verpflichtung nicht mindestens acht Monate oder bei Verpflichtung gegen Auftrittshonorar nicht mindestens für 42 Auftritte zur Dienstleistung zur Verfügung, so hat er Pensionsbeiträge nur für jene Monate oder Auftritte zu entrichten, die für die Ruhegenußbemessung anrechenbar sind.
 (5) Pensionsbeiträge, die gemäß § 7 Abs. 3 auf Zeiträume entfallen, in denen der Bundestheaterbedienstete den Bundestheatern zur Dienstleistung nicht zur Verfügung stand, sind spätestens bis zum Ende des folgenden Spieljahres zu entrichten. Wenn die Pensionsbeiträge nicht bis zu diesem Zeitpunkt entrichtet werden, so unterbleibt die Anwendung der Bestimmung des § 7 Abs. 3.
