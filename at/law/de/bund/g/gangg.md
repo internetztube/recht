@@ -170,12 +170,11 @@ language_status: "official"
 (2) Der Dienstgeber kann auch während der Dauer des Dienstverhältnisses jederzeit Rechnungslegung verlangen oder die dem Dienstnehmer anvertrauten Sachen prüfen oder prüfen lassen.
 (3) Zum Zwecke der Rechnungslegung ist dem Dienstnehmer, soweit erforderlich, die Einsicht in die seinen Wirkungskreis betreffenden Bücher und Belege zu gestatten.
 
-## § 36
-<!-- {"label":"§ 36","id":"NOR12092540","since":"1923-11-01"} -->
+## § 37
+<!-- {"label":"§ 37","id":"NOR12092541","since":"1937-07-11","amended_by":"BGBl. Nr. 229/1937"} -->
 
-**Kaution.**
-§ 36. (1) Insofern nicht eine andere Vereinbarung getroffen wurde, verwahrt eine vom Dienstnehmer bestellte Kaution der Dienstgeber. Er haftet für sie und hat die laufenden Zinsen dem Dienstnehmer auf Verlangen sofort nach deren Fälligkeit auszufolgen.
-(2) Ersatzansprüche aus dem Dienstverhältnisse sind zunächst aus der Kaution und erst wenn diese nicht ausreicht, aus dem sonstigen Vermögen des Dienstnehmers einzubringen.
+§ 37. (Anm.: Abs. 1 aufgehoben durch BGBl. Nr. 229/1937)
+(2) Eine Kaution, die für die sachgemäße Ausführung einer bestimmten Arbeit bestellt wurde, kann mangels anderer Vereinbarung erst nach Vollendung und Genehmigung der Arbeit zurückgefordert werden; die Genehmigung oder Bemängelung hat ohne unnötigen Aufschub zu erfolgen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12092542","since":"1923-11-01"} -->
