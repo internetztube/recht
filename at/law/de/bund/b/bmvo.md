@@ -260,12 +260,15 @@ language_status: "official"
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministeriums für Handel und Wiederaufbau über Bodenmarkierungen (Bodenmarkierungsverordnung), BGBl. Nr. 226/1963, in der Fassung BGBl. Nr. 16/1977 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12156359","since":"1996-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40036112","since":"2002-10-05","amended_by":"BGBl. II Nr. 370/2002"} -->
 
 **Anlage 1**
 **FARBWERTE FÜR BODENMARKIERUNGEN**
 Tabelle
-(Anm.: Anlage 1 (Tabelle) ist als PDF dokumentiert.)
+(Anm.: Anlage 1 (Tabelle) ist als PDF dokumentiert.
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 370/2002 konnte nicht eingearbeitet werden und lautet:
+„In der Anlage 1 hat in der Rubrik Aufsichtsfarbe orange die Farbkoordinate Y in Punkt A zu lauten:
+„0,410“ und die Farbkoordinate X in Punkt B „0,500“ sowie die Farbkoordinate Y in Punkt B „0,360“.“)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12156360","since":"1996-01-01"} -->
