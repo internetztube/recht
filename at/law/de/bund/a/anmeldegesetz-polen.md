@@ -53,9 +53,9 @@ language_status: "official"
 (4) Die Anmeldeberechtigung der in § 4 genannten Rechtsnachfolger richtet sich nach dem Verhältnis der übergegangenen Rechte, bei Rechtsnachfolgern von Todes wegen insbesondere nach dem Verhältnis ihrer Erbrechte.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40208663","since":"1971-07-08"} -->
+<!-- {"label":"§ 6","id":"NOR40208670","since":"1974-06-15","amended_by":"BGBl. Nr. 327/1974"} -->
 
-§ 6. (1) Anmeldungen nach diesem Bundesgesetz sind nachweislich bei der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland bis spätestens 31. Dezember 1972 einzubringen. Der Postlauf wird in die Frist nicht eingerechnet. Die Frist ist auch gewahrt, wenn die Anmeldung bei einer anderen Finanzlandesdirektion fristgerecht eingebracht wird. Diese hat die Anmeldung unverzüglich an die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland weiterzuleiten.
+§ 6. (1) Anmeldungen nach diesem Bundesgesetz sind nachweislich bei der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland bis zum 31. Dezember 1974 anzumelden. Die Tage des Postenlaufes werden in die Frist nicht eingerechnet. Die Frist ist auch gewahrt, wenn die Anmeldung bei einer anderen Finanzlandesdirektion oder beim Bundesministerium für Finanzen fristgerecht eingebracht wird.
 (2) Anmeldeberechtigte Personen, die innerhalb der in Abs. 1 genannten Frist keine Anmeldung vorgenommen haben, sind von Leistungen nach dem. in § 1 Abs. 2 genannten besonderen Bundesgesetz ausgeschlossen.
 
 ## § 7
