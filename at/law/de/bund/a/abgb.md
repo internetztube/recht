@@ -331,6 +331,14 @@ Veranlassung zur Bestellung.
 Wer den Vormund zunächst bestelle.
 § 190. Das Gericht muß, sobald es zur Kenntniß gelanget ist, von Amts wegen die Bestellung eines tauglichen Vormundes vornehmen.
 
+## § 191
+<!-- {"label":"§ 191","id":"NOR12017914","since":"1975-01-01"} -->
+
+Nothwendige Entschuldigung von einer Vormundschaft überhaupt;
+§ 191. Zur Übernahme einer Vormundschaft sind überhaupt unfähig
+- 1. Minderjährige und Personen, die aus einem anderen Grund als dem ihrer Minderjährigkeit alle oder einzelne ihrer Angelegeneheiten selbst gehörig zu besorgen nicht vermögen;
+- 2. Personen, von denen, besonders auch wegen der durch eine strafgerichtliche Verurteilung zutage getretenen Veranlangung oder Eigenschaften, eine anständige Erziehung des Mündels oder eine sorgfältige Verwaltung des Mündelvermögens nicht zu erwarten ist.
+
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12017915","since":"1914-10-13"} -->
 
@@ -513,6 +521,12 @@ an einem Geschäfte;
 <!-- {"label":"§ 278","id":"NOR12018004","since":"1939-07-15","amended_by":"dRGBl. I S 1186/1939"} -->
 
 § 278. Der Tag, an welchem eine Todeserklärung ihre Rechtskraft erlangt hat, wird für den rechtlichen Sterbetag eines Abwesenden gehalten, doch schließt eine Todeserklärung den Beweis nicht aus, daß der Abwesende früher oder später gestorben; oder, daß er noch am Leben sey. Kommt ein solcher Beweis zu Stande, so ist derjenige, welcher auf den Grund der gerichtlichen Todeserklärung ein Vermögen in Besitz genommen hat, wie ein anderer redlicher Besitzer zu behandeln.
+
+## § 279
+<!-- {"label":"§ 279","id":"NOR12018005","since":"1975-01-01"} -->
+
+g) für Straflinge.
+§ 279. (Anm.: Aufgehoben durch Art. I Z 3, BGBl. Nr. 496/1974.)
 
 ## § 285
 <!-- {"label":"§ 285","id":"NOR12018010","since":"1812-01-01"} -->
@@ -3002,6 +3016,16 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 <!-- {"label":"§ 766","id":"NOR12018491","since":"1812-01-01"} -->
 
 § 766. In der aufsteigenden Linie gebührt jedem Notherben als Pflichttheil ein Drittheil dessen, was er nach der gesetzlichen Erbfolge erhalten haben würde.
+
+## § 768
+<!-- {"label":"§ 768","id":"NOR12018493","since":"1975-01-01","amended_by":"BGBl. Nr. 496/1974"} -->
+
+**Erfordernisse einer rechtmäßigen Enterbung.**
+§ 768. Ein Kind kann enterbt werden:
+1) (Anm.: Aufgehoben durch Art. 7, RGBl. Nr. 49/1868)
+2) wenn es den Erblasser im Nothstande hülflos gelassen hat;
+3) wenn es wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer lebenslangen oder zwanzigjährigen Freiheitsstrafe verurteilt worden ist;
+4) wenn es eine gegen die öffentliche Sittlichkeit anstößige Lebensart beharrlich führet.
 
 ## § 770
 <!-- {"label":"§ 770","id":"NOR12018495","since":"1812-01-01"} -->
@@ -6149,6 +6173,11 @@ Insonderheit durch Verzögerung der Zahlung.
 **Rechtsmittel der Entschädigung.**
 § 1338. Das Recht zum Schadenersatze muß in der Regel, wie jedes andere Privat-Recht, bey dem ordentlichen Richter angebracht werden. Hat der Beschädiger zugleich ein Strafgesetz übertreten; so trifft ihn auch die verhängte Strafe. Die Verhandlung über den Schadensersatz aber gehöret auch in diesem Falle, in sofern sie nicht durch die Strafgesetze dem Strafgerichte oder der politischen Behörde aufgetragen ist, zu dem Civil-Gerichte.
 
+## § 1339
+<!-- {"label":"§ 1339","id":"NOR12019084","since":"1975-01-01"} -->
+
+§1339. (Anm.: Aufgehoben durch Art.I Z3, BGBl. Nr.496/1974.)
+
 ## § 1340
 <!-- {"label":"§ 1340","id":"NOR12019085","since":"1812-01-01"} -->
 
@@ -6958,6 +6987,11 @@ Insonderheit durch Verzögerung der Zahlung.
 <!-- {"label":"§ 1488","id":"NOR12019235","since":"1812-01-01"} -->
 
 § 1488. Das Recht der Dienstbarkeit wird durch den Nichtgebrauch verjährt, wenn sich der verpflichtete Theil der Ausübung der Servitut widersetzt, und der Berechtigte durch drey auf einander folgende Jahre sein Recht nicht geltend gemacht hat.
+
+## § 1489
+<!-- {"label":"§ 1489","id":"NOR12019236","since":"1975-01-01","amended_by":"BGBl. Nr. 496/1974"} -->
+
+§ 1489. Jede Entschädigungsklage ist in drei Jahren von der Zeit an verjährt, zu welcher der Schade und die Person des Beschädigers dem Beschädigten bekannt wurde, der Schade mag durch Übertretung einer Vertragspflicht oder ohne Beziehung auf einen Vertrag verursacht worden sein. Ist dem Beschädigten der Schade oder die Person des Beschädigers nicht bekannt geworden oder ist der Schade aus einer oder mehreren gerichtlich strafbaren Handlungen, die nur vorsätzlich begangen werden können und mit mehr als einjähriger Freiheitsstrafe bedroht sind, entstanden, so erlischt das Klagerecht nur nach dreißig Jahren.
 
 ## § 1490
 <!-- {"label":"§ 1490","id":"NOR12019237","since":"1916-04-01"} -->
