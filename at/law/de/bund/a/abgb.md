@@ -330,6 +330,12 @@ Vermutung der Ehelichkeit
 (2) Hat der Dritte einen Verwalter für das zugewendete Vermögen bestimmt, so ist dieser, wenn er geeignet ist, vom Gericht für dieses Vermögen unter Ausschließung anderer von der Verwaltung zum Sachwalter zu bestellen.
 (3) Hat ein Elternteil dem Kind ein Vermögen zugewendet und den anderen Elternteil von der Verwaltung ausgeschlossen oder einen Verwalter für das zugewendete Vermögen bestimmt, so gelten die Abs. 1 beziehungsweise 2 sinngemäß.
 
+## § 146
+<!-- {"label":"§ 146","id":"NOR12017839","since":"1979-04-28","amended_by":"BGBl. Nr. 168/1979"} -->
+
+§ 146. (1) Die Pflege des minderjährigen Kindes umfaßt besonders die Wahrnehmung des körperlichen Wohles und der Gesundheit sowie die unmittelbare Aufsicht, die Erziehung besonders die Entfaltung der körperlichen, geistigen, seelischen und sittlichen Kräfte, die Förderung der Anlagen, Fähigkeiten, Neigungen und Entwicklungsmöglichkeiten des Kindes sowie dessen Ausbildung in Schule und Beruf.
+(2) Das Ausmaß der Pflege und Erziehung richtet sich nach den Lebensverhältnissen der Eltern.
+
 ## § 146b
 <!-- {"label":"§ 146b","id":"NOR12017841","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
 
