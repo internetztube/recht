@@ -31,3 +31,10 @@ language_status: "official"
 
 **Bekanntmachung.**
 Die jeweils im vierten Teil der Anlagen wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes in der Fassung der Religionsunterrichtsgesetz-Novelle 1962, BGBl. Nr. 243, bekanntgemacht.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40226173","since":"1998-09-01"} -->
+
+**Anlage B**
+**Lehrplan der Hauptschule**
+(Anm.: Anlage B war zum Erfassungsstichtag 1.1.2020 bereits außer Kraft und ist daher nicht dokumentiert.)
