@@ -848,7 +848,7 @@ betraut.
 Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des vorliegenden Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 anderes vorsieht.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160763","since":"1988-12-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12160768","since":"1989-06-01","amended_by":"BGBl. Nr. 251/1989"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -858,7 +858,7 @@ Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des vorliegende
 - 1. hinsichtlich Art. II Z 9 (§ 8a) mit 1. Feber 1989;
 - 2. hinsichtlich Art. II Z 7 (§ 7 Abs. 2), Z 15 (§ 18a Abs. 1), Z 36 (§ 31 Abs. 8), Z 37 (§ 32 Abs. 1), Z 43 bis 46 (§§ 37b bis 37e) und Z 49 (§ 39 Abs. 1 Z 3) mit 1. Oktober 1989 sowie
 - 3. hinsichtlich aller übrigen Bestimmungen mit 1. Dezember 1988.
-(3) Art. II Z 52 a (§ 43 Abs. 3 Z 6) und Z 55a (§ 53e) *1) treten mit Ablauf des 31. Dezember 1990 außer Kraft.
+(3) Art. II Z 52 a (§ 43 Abs. 3 Z 6) und Z 55a (§ 53a) treten mit Ablauf des 31. Dezember 1990 außer Kraft.
 (4) Durchführungsverordnungen können bereits vor dem gemäß Abs. 1 und 2 in Betracht kommenden Zeitpunkten erlassen werden, treten jedoch frühestens mit den ihre Grundlage bildenden gesetzlichen Bestimmungen in Kraft.
 (5) Die im Zeitpunkt des Inkrafttretens des § 53a beim Landeshauptmann in den Fällen der §§ 60 bis 69 anhängigen Berufungsverfahren sind von diesem zu entscheiden.
 (6) Zivildienstpflichtigen, die zum Zeitpunkt des Inkrafttretens des § 26a Zivildienst leisten, ist die ihnen bis dahin gemäß § 26 Abs. 3 gebührende Überbrückungshilfe im letzten Monat des Zivildienstes auszuzahlen. § 32 Abs. 2 ist sinngemäß anzuwenden.
@@ -867,5 +867,3 @@ Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des vorliegende
 (9) Mit der Vollziehung dieses Bundesgesetzes ist betraut:
 - 1. hinsichtlich Art. I und III Abs. 1 die Bundesregierung und
 - 2. hinsichtlich Art. III Abs. 2 bis 7 der Bundesminister für Inneres.
----------------------------------------------------------------------
-*1) (Anm.: richtig: § 53a)
