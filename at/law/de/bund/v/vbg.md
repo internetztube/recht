@@ -171,12 +171,13 @@ Versetzung
 § 6. Der Vertragsbedienstete kann von Amts wegen an einen anderen Dienstort versetzt werden. Hiebei ist unter Wahrung der dienstlichen Interessen und mit Berücksichtigung der persönlichen Verhältnisse des Bediensteten eine angemessene Übersiedlungsfrist zu gewähren.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR12109551","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 6a","id":"NOR12114652","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 6a. (1) Die Zentralstelle kann den Vertragsbediensteten mit seiner Zustimmung
 - 1. zu Ausbildungszwecken oder als Nationalen Experten zu einer Einrichtung, die im Rahmen der europäischen Integration oder der OECD tätig ist, oder
 - 2. für eine im Bundesinteresse gelegene Tätigkeit zu einer sonstigen zwischenstaatlichen Einrichtung oder
-- 3. zu Aus- oder Fortbildungszwecken für seine dienstliche Verwendung zu einer Einrichtung eines anderen inländischen Rechtsträgers im Inland
+- 3. zu Aus- oder Fortbildungszwecken für seine dienstliche Verwendung zu einer Einrichtung eines anderen inländischen Rechtsträgers im Inland oder
+- 4. für eine Tätigkeit im Rahmen eines von einer zwischenstaatlichen Einrichtung, der Österreich angehört, getragenen Projekts zu einer außerhalb dieser gelegenen Einrichtung
 entsenden.
 (2) Auf diese dem Vertragsbediensteten außerhalb seines Pflichtenkreises zugewiesene Tätigkeit ist § 39a BDG 1979 anzuwenden.
 (3) Abs. 1 und 2 sind abweichend vom § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
@@ -441,10 +442,10 @@ Im Ausland verwendete Vertragsbedienstete
 § 22a. Für die Bezüge und Nebengebühren der im Ausland verwendeten Vertragsbediensteten gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß. Dabei entspricht dem Anspruch auf Gehalt (§ 21 Abs. 1 letzter Satz des Gehaltsgesetzes 1956) der Anspruch auf Monatsentgelt oder laufende Barleistungen des Sozialversicherungsträgers für die Zeit des Beschäftigungsverbotes nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12099093","since":"1980-01-01","amended_by":"BGBl. Nr. 562/1979"} -->
+<!-- {"label":"§ 23","id":"NOR12114654","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Sachleistungen
-§ 23. Für die Gewährung von Sachleistungen gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß.
+§ 23. Für die Gewährung von Sachleistungen gelten die einschlägigen Bestimmungen für die Bundesbeamten mit der Maßgabe, daß dem Ausscheiden des Beamten aus dem Dienststand ohne gleichzeitige Auflösung des Dienstverhältnisses (§ 80 Abs. 5 Z 1 BDG 1979) das Enden des Dienstverhältnisses des Vertragsbediensteten, wenn aus diesem Anlaß eine Pensionsleistung nach dem ASVG gebührt, gleichzuhalten ist.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12110779","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
@@ -1725,10 +1726,10 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 § 58b. Die §§ 53 und 53a des Gehaltsgesetzes 1956 sind auf einen Vertragsprofessor, der eine der aufgezählten akademischen Funktionen ausübt, anzuwenden.
 
 ## § 58c
-<!-- {"label":"§ 58c","id":"NOR12113273","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 58c","id":"NOR12114669","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Abfertigung
-§ 58c. (1) Abweichend von § 35 Abs. 2 Z 1 gebührt dem Vertragsprofessor eine Abfertigung nach einer ununterbrochenen fünfjährigen tatsächlichen Verwendung in dieser Funktion. Zeiten, in denen der Vertragsprofessor gemäß § 160 BDG 1979 freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG sind in die tatsächliche Verwendungsdauer einzurechnen.
+§ 58c. (1) Abweichend von § 35 Abs. 2 Z 1 gebührt dem Vertragsprofessor eine Abfertigung nach einer ununterbrochenen fünfjährigen tatsächlichen Verwendung in dieser Funktion. Zeiten, in denen der Vertragsprofessor gemäß § 160 BDG 1979 freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG sind in die tatsächliche Verwendungsdauer einzurechnen.
 (2) Keine Abfertigung gebührt, wenn der Vertragsprofessor gleichzeitig in einem anderen Dienstverhältnis mit mindestens halbem Beschäftigungsausmaß zu einer inländischen Gebietskörperschaft steht.
 (3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 35 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
 
@@ -1922,18 +1923,17 @@ Karenzurlaub
 (3) § 219 Abs. 5b BDG 1979 ist auf Vertragslehrer anzuwenden.
 
 ## § 72b
-<!-- {"label":"§ 72b","id":"NOR12117656","since":"1998-06-17","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 72b","id":"NOR12117657","since":"1998-07-01"} -->
 
 Übergangsbestimmungen zu § 26
 § 72b. (1) Für Vertragslehrer, die sich am 1. September 1992 in einem Bundesdienstverhältnis befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 26 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung in Verbindung mit § 40 Abs. 2 günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
 (2) Diese Maßnahme wird wirksam:
 - 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
 - 2. mit dem auf die Antragstellung folgenden Monatsersten, wenn der Antrag später gestellt wird.
-(3) Wurde ein früheres Bundesdienstverhältnis des Vertragsbediensteten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Vertragsbedienstete im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
+(3) Wurde ein früheres Bundesdienstverhältnis des Vertragsbediensteten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Vertragsbedienstete im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
 (4) Eine Berücksichtigung nach Abs. 3 ist ausgeschlossen, wenn
 - 1. dem Vertragsbediensteten aus Anlaß der Ausgliederung die Möglichkeit eingeräumt worden ist, seinen Dienst an der ausgegliederten Einrichtung weiterhin im Rahmen eines Bundesdienstverhältnisses auszuüben, und er sich für die Beendigung des Bundesdienstverhältnisses entschieden hat oder
-- 2. der Vertragsbedienstete nicht innerhalb von drei Jahren nach Beendigung dieses Bundesdienstverhältnisses ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingegangen ist oder
-- 3. der Vertragsbedienstete beim Ausscheiden aus dem Bundesdienst eine Abfertigung erhalten und diese dem Bund nicht zurückgezahlt hat.
+- 2. der Vertragsbedienstete beim Ausscheiden aus dem Bundesdienst eine Abfertigung erhalten und diese dem Bund nicht zurückgezahlt hat.
 (5) Auf Vertragsbedienstete, die
 - 1. vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten und
 - 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu inländischen Gebietskörperschaften gestanden
