@@ -45,12 +45,12 @@ language_status: "official"
 § 5. Der Oberste Gerichtshof wird, soweit sich nicht aus diesem Bundesgesetz etwas anderes ergibt, in Senaten tätig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40255646","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 6","id":"NOR12011094","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
 
 **Einfache Senate**
 § 6. (1) Soweit im folgenden nichts anderes bestimmt ist, bestehen die Senate aus fünf Mitgliedern des Obersten Gerichtshofes (einfache Senate).
 (2) In den einfachen Senaten hat ein Mitglied des Obersten Gerichtshofes den Vorsitz zu führen und ein anderes Mitglied den Bericht zu erstatten.
-(3) Bei der Entscheidung über Rechtsmittel in arbeitsgerichtlichen Rechtsstreitigkeiten ist der § 26 des Arbeitsgerichtsgesetzes anzuwenden.
+(Anm.: Abs. 3 aufgehoben durch § 99 Z 2 lit. c ASGG, BGBl. Nr. 104/1985)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12010616","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
