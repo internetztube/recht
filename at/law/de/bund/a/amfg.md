@@ -195,7 +195,7 @@ gewährt werden.
 (8) Als Haftungsübernahme kann die Beihilfe in Form der Ausfallsbürgschaft oder in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses in Form der Haftung als Bürge und Zahler für Kredite und Darlehen mit einer Laufzeit bis zu 20 Jahren zu Lasten der Haftungsrücklage gemäß § 50 Abs. 2 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, gewährt werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12109043","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 29","id":"NOR12116498","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 § 29. (1) Beihilfen gemäß § 27 Abs. 1 lit. b können bei empfindlichen Störungen der Wirtschaft den Dienstgebern für die als Kurzarbeitsunterstützung geleistete Entschädigung im Sinne des Abs. 2 gewährt werden, wenn
 - a) diese Störungen voraussichtlich längere Zeit andauern werden,
@@ -204,10 +204,11 @@ gewährt werden.
 Das Arbeitsmarktservice hat die gemäß lit. c in Betracht kommenden kollektivvertragsfähigen Körperschaften der Dienstgeber und der Dienstnehmer von einer Beratung gemäß lit. b zu verständigen; diese sind berechtigt, an der Beratung teilzunehmen.
 (2) Durch die Vereinbarung muß hinsichtlich des Beschäftigtenstandes, der Arbeitszeit und der Entschädigung sichergestellt sein:
 - a) während der Kurzarbeit und in einem allenfalls darüber hinaus zusätzlich vereinbarten Zeitraum nach deren Beendigung wird der Beschäftigtenstand aufrechterhalten, es sei denn, daß die regionale Organisation des Arbeitsmarktservice in besonderen Fällen eine Ausnahme bewilligt,
-- b) in vier aufeinanderfolgenden Wochen wird im Betrieb insgesamt mindestens vier Fünftel, von Arbeitnehmern über 50 Jahren im Kurzarbeitszeitraum von längstens einem Jahr insgesamt mindestens 15 vH, der jeweils durch Gesetz oder Kollektivvertrag vorgesehenen wöchentlichen Normalarbeitszeit gearbeitet und
+- b) in vier aufeinanderfolgenden Wochen wird im Betrieb insgesamt mindestens vier Fünftel der jeweils durch Gesetz oder Kollektivvertrag vorgesehenen wöchentlichen Normalarbeitszeit gearbeitet und
 - c) nicht voll beschäftigten Dienstnehmern wird durch den Dienstgeber, wenn die ausfallende Arbeitszeit innerhalb von vier aufeinanderfolgenden Wochen insgesamt mindestens zwei Fünftel der jeweils durch Gesetz oder Kollektivvertrag vorgesehenen wöchentlichen Normalarbeitszeit beträgt, für den Arbeitsausfall als Kurzarbeitsunterstützung eine Entschädigung geleistet. Die Kurzarbeitsunterstützung beträgt für jede ausgefallene Arbeitsstunde mindestens ein Achtel des Tagessatzes des Arbeitslosengeldes.
 (3) Als Tagessatz des Arbeitslosengeldes im Sinne des Abs. 2 lit. c gilt der tägliche Grundbetrag des Arbeitslosengeldes (§ 21 Abs. 3 des Arbeitslosenversicherungsgesetzes 1977), den der betreffende Dienstnehmer im Falle der Arbeitslosigkeit unter Zugrundelegung seines Arbeitsverdienstes bei Vollarbeit beziehen würde, zuzüglich der Aufwendungen, die bei Arbeitslosengeldbezug für die Pensions- und die Krankenversicherung zu erbringen wären. An Stelle der Tagessätze können Pauschalsätze treten, die vom Bundesminister für Arbeit und Soziales unter Bedachtnahme auf den Wochen- beziehungsweise Monatsverdienst, einen allfälligen Alleinverdienerabsetzbetrag und die Anzahl der Kinder laut Familienbeihilfenkarte des von Kurzarbeit betroffenen Dienstnehmers festgesetzt werden.
 (4) Die Vereinbarungen müssen auf bestimmte Zeit abgeschlossen werden.
+(5) Sind von der Kurzarbeit zu einem wesentlichen Teil Arbeitnehmer, die das 45. Lebensjahr vollendet haben, betroffen, so kann bei Erfüllung der Voraussetzungen des Abs. 2 lit. a und c der Abschluß einer Vereinbarung gemäß Abs. 1 lit. c entfallen und der gemäß Abs. 2 lit. b maßgebliche Durchrechnungszeitraum verlängert werden. Im Durchrechnungszeitraum muß insgesamt mindestens ein Fünftel der wöchentlichen Normalarbeitszeit gearbeitet werden. Der Kurzarbeitszeitraum darf jedoch nicht länger als ein Jahr betragen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12109044","since":"1994-07-01"} -->
@@ -265,7 +266,7 @@ Arbeitsmarktpolitische Maßnahmen für Unternehmen in Problemregionen
 (2) Anläßlich der Gewährung einer Beihilfe ist zu vereinbaren, daß der Empfänger einer Beihilfe, der ihren Bezug vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgeblicher Tatsachen herbeigeführt hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
 
 ## § 45a
-<!-- {"label":"§ 45a","id":"NOR12109048","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 45a","id":"NOR12116499","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 **Mitwirkung der Dienstgeber**
 § 45a. (1) Die Arbeitgeber haben die nach dem Standort des Betriebes zuständige regionale Geschäftsstelle des Arbeitsmarktservice durch schriftliche Anzeige zu verständigen, wenn sie beabsichtigen, Arbeitsverhältnisse
@@ -274,7 +275,7 @@ Arbeitsmarktpolitische Maßnahmen für Unternehmen in Problemregionen
 - 3. von mindestens 30 Arbeitnehmern in Betrieben mit in der Regel mehr als 600 Beschäftigten oder
 - 4. von mindestens fünf Arbeitnehmern, die das 50. Lebensjahr vollendet haben,
 innerhalb eines Zeitraumes von 30 Tagen aufzulösen.
-(2) Die Anzeige gemäß Abs. 1 ist mindestens 30 Tage vor der ersten Erklärung der Auflösung eines Arbeitsverhältnisses zu erstatten. Die Verpflichtung zur Anzeige gemäß Abs. 1 besteht auch bei Insolvenz und ist im Falle des Konkurses vom Masseverwalter zu erfüllen, wenn die Anzeige nicht bereits vor Konkurseröffnung erstattet wurde. Abs. 1 Z 4 ist nicht anzuwenden, wenn die Auflösung der Arbeitsverhältnisse ausschließlich auf die Beendigung der Saison bei Saisonbetrieben zurückzuführen ist.
+(2) Die Anzeige gemäß Abs. 1 ist mindestens 30 Tage vor der ersten Erklärung der Auflösung eines Arbeitsverhältnisses zu erstatten. Diese Frist kann durch Kollektivvertrag verlängert werden. Die Verpflichtung zur Anzeige gemäß Abs. 1 besteht auch bei Insolvenz und ist im Falle des Konkurses vom Masseverwalter zu erfüllen, wenn die Anzeige nicht bereits vor Konkurseröffnung erstattet wurde. Abs. 1 Z 4 ist nicht anzuwenden, wenn die Auflösung der Arbeitsverhältnisse ausschließlich auf die Beendigung der Saison bei Saisonbetrieben zurückzuführen ist.
 (3) Die Anzeige nach Abs. 1 hat Angaben über die Gründe für die beabsichtigte Auflösung der Arbeitsverhältnisse und den Zeitraum, in dem diese vorgenommen werden soll, die Zahl und die Verwendung der regelmäßig beschäftigten Arbeitnehmer, die Zahl und die Verwendung der von der beabsichtigten Auflösung der Arbeitsverhältnisse voraussichtlich betroffenen Arbeitnehmer, das Alter, das Geschlecht, die Qualifikationen und die Beschäftigungsdauer der voraussichtlich betroffenen Arbeitnehmer, weitere für die Auswahl der betroffenen Arbeitnehmer maßgebliche Kriterien sowie die flankierenden sozialen Maßnahmen zu enthalten. Gleichzeitig ist die Konsultation des Betriebsrates gemäß § 109 Abs. 1 Z 1a und Abs. 1a des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, in der jeweils geltenden Fassung, nachzuweisen.
 (4) Eine Durchschrift der Anzeige ist vom Arbeitgeber gleichzeitig dem Betriebsrat zu übermitteln. Die Verpflichtungen des Arbeitgebers gemäß § 105 des Arbeitsverfassungsgesetzes und vergleichbaren anderen österreichischen Rechtsvorschriften bleiben unberührt. Besteht kein Betriebsrat, ist die Durchschrift der Anzeige gleichzeitig den voraussichtlich betroffenen Arbeitnehmern zu übermitteln.
 (5) Kündigungen, die eine Auflösung von Arbeitsverhältnissen im Sinne des Abs. 1 bezwecken, sind rechtsunwirksam, wenn sie
