@@ -402,13 +402,14 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (7) Wenn der Leistungsbezieher oder dessen Angehöriger (Lebensgefährte) keine Nachweise nach § 40 Abs. 5 und § 41 Abs. 2 vorlegt bzw. keine Erklärung nach § 40 Abs. 6 und § 41 Abs. 2 abgibt, so ist für den Leistungsbezieher kein geringfügiges Einkommen anzunehmen bzw. kein Anspruch des Leistungsbeziehers auf Zuschlag gegeben.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12115823","since":"1998-01-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"§ 43","id":"NOR12116475","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
 
 **Abschnitt 9**
 **Krankenversicherung**
 **Krankenversicherung der Leistungsbezieher**
 § 43. (1) Die Bezieher von Karenzgeld und Teilzeitbeihilfe nach diesem Bundesgesetz sind in der Krankenversicherung nach dem ASVG teilversichert, wobei die Bestimmungen des ASVG über die Krankenversicherung Pflichtversicherter anzuwenden sind, soweit sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (2) Bezieher, die Karenzgeld oder Teilzeitbeihilfe bis zur Vollendung des 18. Lebensmonates des Kindes bezogen haben, sind darüber hinaus für jene Zeiträume bis zur Vollendung des zweiten Lebensjahres des Kindes, in denen keine Pflichtversicherung in der gesetzlichen Krankenversicherung vorliegt, gemäß Abs. 1 teilversichert, wenn sie dies binnen neun Monaten nach Ende des Bezuges bei der zuständigen Gebietskrankenkasse (§ 34 Abs. 1) beantragen.
+(3) Für Bedienstete des Bundes gemäß § 1 Abs. 1 Z 17 B-KUVG gilt abweichend von Abs. 1, daß diese in der Krankenversicherung nach dem B-KUVG teilversichert sind; auf diese Teilversicherung sind die Bestimmungen des B-KUVG anzuwenden, soweit sich aus den folgenden Bestimmungen nicht anderes ergibt. Abs. 2 ist für diesen Personenkreis mit der Maßgabe anzuwenden, daß der Antrag bei der Versicherungsanstalt öffentlich Bediensteter zu stellen ist. Die Gebietskrankenkassen haben die für die Teilversicherten nach dem B-KUVG einbehaltenen Krankenversicherungsbeiträge an die Versicherungsanstalt öffentlich Bediensteter abzuführen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12113767","since":"1997-07-01"} -->
