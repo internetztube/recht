@@ -63,18 +63,18 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (3) Die vom Vorsitzenden des Dienststellenwahlausschusses zu unterfertigende Wahlkundmachung ist an der Amtstafel, in Ermangelung einer solchen an einer anderen Stelle der Dienststelle anzuschlagen, so daß alle Wahlberechtigten leicht von ihrem Inhalt Kenntnis nehmen können. In größeren Dienststellen ist sie an mehreren Stellen anzuschlagen. Die Kundmachung ist bis zur Beendigung der Wahlhandlung zu belassen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12117167","since":"1999-04-16","amended_by":"BGBl. II Nr. 119/1999"} -->
+<!-- {"label":"§ 6","id":"NOR12116376","since":"1999-09-01","amended_by":"BGBl. II Nr. 294/1999"} -->
 
 § 6. (1) Der Dienststellenleiter ist verpflichtet, dem Dienststellenwahlausschuß das zur Durchführung der Wahl erforderliche Verzeichnis der Bediensteten der Dienststelle spätestens fünf Wochen vor dem (ersten) Wahltag zur Verfügung zu stellen. In das Verzeichnis sind alle Bediensteten aufzunehmen, die am Stichtag (§ 15 Abs. 2 des Bundes-Personalvertretungsgesetzes) der Dienststelle angehören (§ 8 Abs. 4 des Bundes-Personalvertretungsgesetzes), und zwar auch dann, wenn sie am Stichtag einer anderen Dienststelle dienstzugeteilt sind. In das Verzeichnis sind weiters solche Bedienstete aufzunehmen, die am Stichtag zwar der Dienststelle nicht angehören, wohl aber berechtigt sind, bei dieser Dienststelle ihr Wahlrecht zum Fach- oder Zentralausschuß oder nur zum Zentralausschuß auszuüben (§§ 34 Abs. 5 und 43 Abs. 5 und 6). Bedienstete, die von einer anderen Dienststelle dienstzugeteilt sind, sind ohne Rücksicht auf die Dauer dieser Dienstzuteilung nicht in das Verzeichnis aufzunehmen.
-(2) Das Verzeichnis hat die Familien- und Vornamen, die Geburtsdaten, die Staatsbürgerschaft und die Amtstitel der Bediensteten sowie den Tag des Beginnes ihres Dienstverhältnisses zum Bund zu enthalten. Das Verzeichnis hat weiters Angaben über Tatsachen zu enthalten, die für die Beurteilung der Wahlberechtigung der Bediensteten gemäß § 15 des Bundes-Personalvertretungsgesetzes von Bedeutung sind. Insbesondere ist anzumerken, welche Bediensteten im Sinne der §§ 11 Abs. 4, 13 Abs. 5 und 15 Abs. 4 des Bundes-Personalvertretungsgesetzes bei dieser Dienststelle nur zum Dienststellenausschuß oder nur zum Fach- und Zentralausschuß oder nur zum Zentralausschuß wahlberechtigt sind.
+(2) Das Verzeichnis hat die Familien- und Vornamen, die Geburtsdaten, die Staatsbürgerschaft und die Amtstitel der Bediensteten sowie den Tag des Beginnes ihres Dienst- oder Lehrverhältnisses zum Bund zu enthalten. Das Verzeichnis hat weiters Angaben über Tatsachen zu enthalten, die für die Beurteilung der Wahlberechtigung der Bediensteten gemäß § 15 des Bundes-Personalvertretungsgesetzes von Bedeutung sind. Insbesondere ist anzumerken, welche Bediensteten im Sinne der §§ 11 Abs. 4, 13 Abs. 5 und 15 Abs. 4 des Bundes-Personalvertretungsgesetzes bei dieser Dienststelle nur zum Dienststellenausschuß oder nur zum Fach- und Zentralausschuß oder nur zum Zentralausschuß wahlberechtigt sind.
 (3) Werden für eine Dienststelle gemäß § 4 des Bundes-Personalvertretungsgesetzes mehrere Personalvertretungen gebildet, so sind vom Dienststellenleiter gesonderte, den für die Zwecke der Personalvertretung getrennten Dienststellenteilen entsprechende Verzeichnisse zu erstellen. Wird für zwei oder mehrere Dienststellen (Dienststellenteile) gemäß § 4 des Bundes-Personalvertretungsgesetzes eine gemeinsame Personalvertretung gebildet, so hat der gemäß § 4 Abs. 3 des Bundes-Personalvertretungsgesetzes bestimmte Leiter der zusammengefaßten Dienststellen (Dienststellenteile) ein Verzeichnis sämtlicher Bediensteter, die den zusammengefaßten Dienststellen (Dienststellenteilen) angehören, zur Verfügung zu stellen. Die Leiter der einzelnen Dienststellen (Dienststellenteile) haben in diesem Falle dem Leiter der zusammengefaßten Dienststellen (Dienststellenteile) die erforderlichen Unterlagen zu liefern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12117168","since":"1999-04-16","amended_by":"BGBl. II Nr. 119/1999"} -->
+<!-- {"label":"§ 7","id":"NOR12116377","since":"1999-09-01","amended_by":"BGBl. II Nr. 294/1999"} -->
 
 **Wählerliste**
 § 7. (1) Der Dienststellenwahlausschuß hat an Hand der Verzeichnisse (§ 6) die Wahlberechtigten festzustellen, indem er jene Bediensteten ausscheidet, die
-- a) am Stichtag noch nicht einen Monat Bundesbedienstete des Dienststandes sind;
+- a) am Stichtag noch nicht einen Monat dem Bundesdienst angehören oder noch nicht ein Monat Lehrlinge des Bundes sind;
 - b) gemäß § 15 Abs. 3 des Bundes-Personalvertretungsgesetzes vom Wahlrecht ausgeschlossen sind.
 (2) Auf Grund der Feststellungen nach Abs. 1 und allfällig notwendiger Ergänzungen hat der Dienststellenwahlausschuß die Wählerliste zu verfassen.
 
@@ -394,7 +394,7 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (2) Wurde für die Wahl der Vertrauenspersonen keine eigene Wahlurne verwendet, so sind nach der Entleerung der Wahlurne im Sinne des § 20 Abs. 2 vorerst die Wahlkuverts, entsprechend ihrer Bestimmung für die Wahl des Dienststellenausschusses und für die Wahl der Vertrauenspersonen, zu sortieren und hierauf erst zu zählen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12095331","since":"1967-07-12"} -->
+<!-- {"label":"§ 53","id":"NOR12116378","since":"1999-09-01","amended_by":"BGBl. II Nr. 294/1999"} -->
 
 **ABSCHNITT V**
 **GEMEINSAME BESTIMMUNGEN**
@@ -404,3 +404,7 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (4) Fällt das Ende einer Frist auf einen Sonn- oder Feiertag, auf einen Samstag oder den Karfreitag, so endet die Frist am nächstfolgenden Werktage. Ist der betreffende Werktag der Karfreitag oder ein Samstag, so endet die Frist am nächstfolgenden Werktag.
 (5) Die Tage des Postenlaufes werden in die Frist nicht eingerechnet.
 (6) Arbeitstage im Sinne dieser Verordnung sind die Werktage ohne die Samstage und den Karfreitag.
+(7) Bedienstete im Sinne dieser Verordnung sind
+- 1. Bundesbeamte des Dienststandes,
+- 2. Personen, die in einem privatrechtlichen Dienstverhältnis zum Bund stehen,
+- 3. Lehrlinge des Bundes.
