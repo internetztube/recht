@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12113689","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 1","id":"NOR40008472","since":"2000-07-01","amended_by":"BGBl. I Nr. 37/2000"} -->
 
 Abschnitt 1
 Geltungsbereich
@@ -23,7 +23,9 @@ Geltungsbereich
 - 2. Arbeitnehmer im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
 - 3. Arbeitnehmer, für die die Vorschriften des Bäckereiarbeiter/innengesetzes 1996, BGBl. Nr. 410, gelten;
 - 4. Arbeitnehmer, für die die Vorschriften des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, gelten;
-- 5. Arbeitnehmer, für die die Vorschriften des Hausbesorgergesetzes, BGBl. Nr. 16/1970, gelten;
+- 5. Arbeitnehmer,
+  - a) für die die Vorschriften des Hausbesorgergesetzes, BGBl. Nr. 16/1970, gelten;
+  - b) Arbeitnehmer, die in einem Arbeitsverhältnis zu einem Liegenschaftseigentümer stehen und denen die Hausbetreuung im Sinne des § 23 Abs. 1 des Mietrechtsgesetzes, idF der Wohnrechtsnovelle 2000, BGBl. I Nr. 36/2000, obliegt. Für diese Arbeitnehmer ist jedoch § 19 anzuwenden;
 - 6. Lehr- und Erziehungskräfte an Unterrichts- und Erziehungsanstalten, soweit sie nicht unter Z 1 fallen;
 - 7. Arbeitnehmer, die im Rahmen des Bordpersonals von Luftverkehrsunternehmungen tätig sind;
 - 8. leitende Angestellte, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind;
@@ -346,11 +348,12 @@ Sonderbestimmungen für Arbeitnehmer in Betrieben des
 (4) Durch Kollektivvertrag kann eine von den §§ 11 und 12 abweichende Regelung zugelassen werden, wenn es im Interesse der Arbeitnehmer des Betriebes gelegen oder aus betrieblichen Gründen notwendig ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40179464","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
+<!-- {"label":"§ 19","id":"NOR40008474","since":"2000-07-01","amended_by":"BGBl. I Nr. 37/2000"} -->
 
 **ABSCHNITT 6**
 **Sonderbestimmungen für bestimmte Arbeitnehmer in Heil- und Pflegeanstalten (Krankenanstalten) und Kuranstalten**
-(Anm.: § 19 aufgehoben durch BGBl. I Nr. 8/1997)
+**Arbeitszeit bei Arbeitsverhältnissen zur Reinhaltung, Wartung und Beaufsichtigung von Häusern**
+§ 19. Für Arbeitnehmer gemäß § 1 Abs. 2 Z 5 lit. b darf die Arbeitsverpflichtung jenes Ausmaß nicht übersteigen, das von einer vollwertigen Arbeitskraft unter Einhaltung der wöchentlichen Arbeitszeit gemäß § 9 Abs. 1 bewältigt werden kann.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR12117222","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
@@ -654,7 +657,7 @@ S. 415/1944.
 - 3. Die durch Bescheid des Bundesministers für Arbeit, Gesundheit und Soziales gemäß § 17 Abs. 4 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 zugelassenen Nachweise gelten als geeigneter Nachweis im Sinne des § 17 Abs. 4. Eine Übermittlung an das Arbeitsinspektorat gemäß § 17 Abs. 4 vierter Satz kann entfallen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12117226","since":"1999-06-25","amended_by":"BGBl. I Nr. 88/1999"} -->
+<!-- {"label":"§ 33","id":"NOR40008475","since":"2000-07-01","amended_by":"BGBl. I Nr. 37/2000"} -->
 
 Inkrafttreten und Vollziehung
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
@@ -668,6 +671,7 @@ Inkrafttreten und Vollziehung
 (1h) § 1 Abs. 2 Z 2, 3 und 5, § 4, § 4a, § 5, § 5a Abs. 4, § 6 Abs. 1 und 1a, § 7 Abs. 2 bis 6, § 8 Abs. 2 und 4, § 9 Abs. 1 bis 3, § 10, § 11 Abs. 1 und 5, § 12 Abs. 1, 2 und 2b, § 14, § 14a, § 15, § 16, § 17 Abs. 4, § 18 Abs. 1, § 19b Abs. 3 und 4, §§ 19c bis 19g, § 20 Abs. 1, § 20a, § 20b, § 26 Abs. 1 und 7, § 27, § 28 Abs. 1, Abs. 1a Z 3 und 10, Abs. 1b Z 1, § 32a, § 32b und § 32c, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/1997, treten mit 1. Mai 1997 in Kraft. Mit diesem Zeitpunkt treten § 28 Abs. 1a Z 11 und § 32 außer Kraft.
 (1i) § 9 Abs. 4 und 5, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/1997, treten mit 1. Jänner 1998 in Kraft.
 (1j) § 9 Abs. 2, 3 und 5, § 19a, § 20 Abs. 1, § 27 Abs. 4 und § 28 Abs. 1 Z 1 bis 8, in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1999 treten mit 1. Jänner 2000 in Kraft.
+(1k) § 1 Abs. 2 Z 5 und § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2000 treten mit 1. Juli 2000 in Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 46/1997)
 (4) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
