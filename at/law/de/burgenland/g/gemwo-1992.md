@@ -171,17 +171,17 @@ Die Zusammensetzung der Landeswahlbehörde und Bezirkswahlbehörden ist vom Land
 Wenn ungeachtet der ordnungsgemäßen Einberufung eine Wahlbehörde, insbesondere am Wahltag, nicht in beschlußfähiger Anzahl zusammentritt oder während einer Amtshandlung beschlußunfähig wird und deren Dringlichkeit einen Aufschub nicht zuläßt, hat der Wahlleiter die Amtshandlung selbständig durchzuführen. In diesem Falle hat er nach Möglichkeit und unter Berücksichtigung der Stärkeverhältnisse der Parteien Vertrauenspersonen heranzuziehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12006312","since":"1997-06-09","amended_by":"LGBl. Nr. 26/1997"} -->
+<!-- {"label":"§ 16","id":"LBG40000284","since":"2000-01-14","amended_by":"LGBl. Nr. 1/2000"} -->
 
 **3. Abschnitt**
 **Wahlrecht und Wählbarkeit**
 **§ 16**
 **Wahlberechtigung**
 (1) Zur Wahl des Gemeinderates und zur Wahl des Bürgermeisters sind alle Männer und Frauen wahlberechtigt, die die österreichische Staatsbürgerschaft besitzen oder Angehörige eines anderen Mitgliedsstaates der Europäischen Union sind (sofern die letzteren nach den Bestimmungen des Burgenländischen Wählerevidenz-Gesetzes, LGBl. Nr. 5/1996, in der jeweils geltenden Fassung, in die Gemeinde-Wählerevidenz der Gemeinde eingetragen sind), am Stichtag oder zwischen Stichtag und dem 1. Jänner des Jahres der Wahl das 18. Lebensjahr vollendet haben, vom Wahlrecht nicht ausgeschlossen sind und in der Gemeinde ihren Wohnsitz (§ 17) haben.
-(2) Ob die Voraussetzungen der österreichischen Staatsbürgerschaft, der Eintragung von Angehörigen eines anderen Mitgliedsstaates der Europäischen Union in die Gemeinde-Wählerevidenz, des Nichtausschlusses vom Wahlrecht und des Wohnsitzes vorliegen, ist nach dem Stichtag (§ 3) zu beurteilen.
+(2) Ob die Voraussetzungen der österreichischen Staatsbürgerschaft, der Eintragung von Angehörigen eines anderen Mitgliedsstaates der Europäischen Union in die Gemeinde-Wählerevidenz, des Nichtausschlusses vom Wahlrecht und des Wohnsitzes vorliegen, ist nach dem Stichtag (§ 3) zu beurteilen. Für die Eintragung von Angehörigen eines anderen Mitgliedsstaates der Europäischen Union in die Gemeinde-Wählerevidenz ist die im vorangegangenen Satz genannte Voraussetzung für den Stichtag dann erfüllt, wenn sie spätestens am Stichtag einen Antrag gemäß § 3 Abs. 1 zweiter Satz des Burgenländischen Wählerevidenz-Gesetzes eingebracht haben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40012282","since":"1997-07-10","amended_by":"LGBl. Nr. 26/1997"} -->
+<!-- {"label":"§ 17","id":"LBG12006552","since":"1997-07-30","amended_by":"LGBl. Nr. 49/1997"} -->
 
 **§ 17**
 **Wohnsitz**
@@ -1213,11 +1213,11 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 (3) Sofern Wahlverfahren, die vor dem Inkrafttreten dieses Gesetzes stattgefunden haben, aufgrund eines Einspruches von der Landeswahlbehörde oder aufgrund einer Wahlanfechtung vom Verfassungsgerichtshof aufgehoben werden, finden auf die Wiederholung dieser Wahlverfahren die bisher geltenden Bestimmungen weiterhin Anwendung.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG12006321","since":"1997-06-09","amended_by":"LGBl. Nr. 26/1997"} -->
+<!-- {"label":"Art. 2","id":"LBG40012284","since":"2000-01-14","amended_by":"LGBl. Nr. 1/2000"} -->
 
 **Artikel II**
-**(LGBl. Nr. 26/1997)**
-Artikel I Z 1 ergeht in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, ABl. 1996 Nr. L 122/14.
+**(LGBl. Nr. 1/2000)**
+Artikel I ergeht in Umsetzung des Artikels 10 Abs. 2 der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechts bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368, S 38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, ABl. 1996 Nr. L 122, S 14.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"LBG40007965","since":"1996-09-01","amended_by":"LGBl. Nr. 9/1996"} -->
