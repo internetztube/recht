@@ -564,6 +564,21 @@ Schlußbestimmungen
 (2) (Anm.: Zu den §§42 und 44 PVG BGBl. Nr.133/1967)
 Mit der Vollziehung des Artikels I Z44 (Anm.: das ist §42 PVG) sind, soweit sie nicht den Ländern obliegt, der Bundesminister für Unterricht und Kunst, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, der Bundesminister für Land- und Forstwirtschaft betraut.
 
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR12161454","since":"1988-10-01"} -->
+
+Artikel XI
+Übergangsbestimmungen
+zum Bundes-Personalvertretungsgesetz
+(zu § 9 PVG)
+Dem Dienststellenausschuß ist schriftlich mitzuteilen, wenn beabsichtigt ist,
+- 1. einem Antrag eines Universitäts(Hochschul)assistenten gemäß Art. VI auf
+  - a) Überleitung,
+  - b) Verlängerung des Dienstverhältnisses oder
+  - c) Weiterbestellung
+nicht stattzugeben oder
+- 2. im Falle des Art. VI Abs. 12 die dort vorgesehene Feststellung nicht zu treffen.
+
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12161453","since":"1988-03-19"} -->
 
