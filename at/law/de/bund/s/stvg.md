@@ -186,6 +186,13 @@ In den Fällen der Z. 1 lit. b sowie in den Fällen der Z. 2 darf diese Haft jed
 § 27. (1) Die Strafgefangenen dürfen sich nicht am Körper verletzen oder an der Gesundheit schädigen, um sich zur Erfüllung ihrer Pflichten untauglich zu machen; sie dürfen sich auch nicht zu diesem Zweck durch einen anderen verletzen oder schädigen lassen.
 (2) Das Tätowieren ist verboten.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12028187","since":"1975-01-01"} -->
+
+**Sprechen**
+§ 28. (1) Durch das Sprechen der Strafgefangenen mit Personen, die im Strafvollzug tätig sind, und mit anderen Strafgefangenen dürfen die Sicherheit und Ordnung, besonders auch im Arbeitsablauf, nicht gestört werden. Ungehörig laute oder unanständige Reden sowie Äußerungen, in denen zu unsittlichen oder strafbaren Handlungen aufgefordert wird oder in denen solche Handlungen gutgeheißen werden, sind verboten. Während der Ruhezeit hat Stillschweigen zu herrschen.
+(2) Die Strafgefangenen dürfen mit Personen, die nicht im Strafvollzug tätig sind und mit anderen Strafgefangenen, von denen sie getrennt angehalten werden, unbeschadet der Bestimmungen der §§ 21 Abs. 2 und 86 bis 100 sowie unbeschadet der Rechte der vorgesetzten Vollzugsbehörden, des Vollzugsgerichtes und der Vollzugskommission nur sprechen, soweit dies im Zusammenhang mit der Verrichtung von Arbeiten erforderlich ist oder der Anstaltsleiter hiezu seine Zustimmung erteilt. Die Zustimmung darf nur erteilt werden, wenn dies mit den Zwecken des Strafvollzuges vereinbar ist.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12028188","since":"1970-01-01"} -->
 
@@ -975,6 +982,16 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (2) Jeder Strafgefangene hat zur Vorbereitung des Vollzugsplanes eigenhändig einen Lebenslauf zu schreiben; zu dem gleichen Zweck ist er zu hören. Wenn es zweckmäßig ist, können auch der Anstaltsarzt, der Anstaltspsychiater oder Anstaltspsychologe und andere mit der Wesensart des Strafgefangenen oder mit dem in Aussicht genommenen Vollzug vertraute Strafvollzugsbedienstete gehört werden. Hält der Anstaltsleiter eine Strafvollzugsortsänderung für zweckmäßig oder kann den im Ergebnis der Klassifizierung zum Ausdruck gebrachten Vorschlägen nicht Rechnung getragen werden, so bedarf der Vollzugsplan der Genehmigung des Bundesministeriums für Justiz.
 (3) Im übrigen gilt § 134 dem Sinne nach.
 
+## § 136
+<!-- {"label":"§ 136","id":"NOR12028298","since":"1975-01-01"} -->
+
+**Dritter Unterabschnitt**
+**Strafvollzug in Stufen**
+**Allgemeine Bestimmung**
+§ 136. (1) Freiheitsstrafen, deren Strafzeit ein Jahr übersteigt, sind in Stufen zu vollziehen.
+(2) Der Strafvollzug in Stufen soll für den Strafgefangenen ein Ansporn sein, die auf die Vermittlung einer rechtschaffenen Lebenseinstellung und auf seine Wiedereingliederung in das Gemeinschaftsleben gerichteten Bemühungen zu unterstützen.
+(3) Strafgefangene, die in einer der im § 8 Abs. 3 Z. 1, 3 und 4 genannten Sonderanstalten angehalten werden, sind für die Dauer der Anhaltung in diesen Anstalten vom Strafvollzug in Stufen ausgenommen und im allgemeinen in der ersten Hälfte ihrer Strafzeit so wie Strafgefangene in der Mittelstufe, in der zweiten Hälfte aber so wie Strafgefangene in der Oberstufe zu behandeln.
+
 ## § 137
 <!-- {"label":"§ 137","id":"NOR12028299","since":"1970-01-01"} -->
 
@@ -1088,6 +1105,12 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 § 154. (1) Eine ärztliche Untersuchung der Strafgefangenen bei der Aufnahme oder alsbald danach hat unbeschadet des § 68 zu unterbleiben, wenn die Strafzeit zwei Wochen nicht übersteigt.
 (2) Die Frist für den ordentlichen Besuchsempfang (§ 93 Abs. 2) beträgt eine Woche. Im übrigen sind die Strafgefangenen wie Strafgefangene in der Oberstufe des Vollzuges von Freiheitsstrafen zu behandeln, deren Strafzeit ein Jahr übersteigt.
 
+## § 155
+<!-- {"label":"§ 155","id":"NOR12028318","since":"1975-01-01"} -->
+
+**Vorbereitung der Entlassung**
+§ 155. Strafgefangene, an denen Freiheitsstrafen vollzogen werden, deren Strafzeit mehr als drei Monate beträgt, sind auf ihre Entlassung im Sinne des § 146 vorzubereiten. Strafgefangenen, an denen Freiheitsstrafen vollzogen werden, deren Strafzeit nicht mehr als drei Monate beträgt, kann ein Ausgang (§ 147) nicht gestattet werden.
+
 ## § 156
 <!-- {"label":"§ 156","id":"NOR12028319","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
 
@@ -1158,6 +1181,38 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 **UNTERBRINGUNG IN EINER ANSTALT FÜR GEFÄHRLICHE RÜCKFALLSTÄTER**
 **Zwecke der Unterbringung**
 § 171. Die Unterbringung in einer Anstalt für gefährliche Rückfallstäter soll die Untergebrachten davon abhalten, schädlichen Neigungen nachzugehen, und ihnen zu einer rechtschaffenen und den Erfordernissen des Gemeinschaftslebens angepaßten Lebenseinstellung verhelfen.
+
+## § 172
+<!-- {"label":"§ 172","id":"NOR12028336","since":"1975-01-01"} -->
+
+**Besitz von Gegenständen**
+§ 172. Den Untergebrachten ist auf ihr Ansuchen zu gestatten, daß ihnen auch andere als die im § 33 Abs. 2 genannten eigenen Gegenstände in ihren Gewahrsam überlassen werden, soweit kein Mißbrauch zu befürchten und die erforderliche Überwachung möglich ist. Die Überlassung von Nahrungs- und Genußmitteln ist jedoch nur in den in den §§ 30, 34, 38 und 91 bestimmten Fällen gestattet.
+
+## § 173
+<!-- {"label":"§ 173","id":"NOR12028337","since":"1975-01-01"} -->
+
+**Bezug von Bedarfsgegenständen**
+§ 173. Der Bezug von Bedarfsgegenständen (§ 34) ist den Untergebrachten unbeschadet der §§ 112 Abs. 2 und 114 Abs. 1 allwöchentlich gestattet.
+
+## § 174
+<!-- {"label":"§ 174","id":"NOR12028338","since":"1975-01-01"} -->
+
+**Zulage zur Arbeitsvergütung**
+§ 174. Ein Untergebrachter, der sich gut führt, hat nach Ablauf einer Vollzugszeit von zwei Jahren mit Beginn des nächsten auf diesen Zeitpunkt folgenden Kalendermonates für jeden Arbeitstag eine Zulage in der Höhe von einem Viertel, nach Ablauf von zwei weiteren Jahren aber in der Höhe der Hälfte der ihm sonst gebührenden Arbeitsvergütung zu erhalten.
+
+## § 175
+<!-- {"label":"§ 175","id":"NOR12028339","since":"1975-01-01"} -->
+
+**Besuchsempfang**
+§ 175. Die Frist für den ordentlichen Besuchsempfang (§ 93 Abs. 2) beträgt eine Woche.
+
+## § 176
+<!-- {"label":"§ 176","id":"NOR12028340","since":"1975-01-01"} -->
+
+**Entziehung oder Beschränkung der Zulage zur Arbeitsvergütung**
+§ 176. (1) Als Strafe für eine Ordnungswidrigkeit ist auch die Entziehung oder Beschränkung des Rechtes auf Erhalt einer Zulage zur Arbeitsvergütung (§ 174) zulässig.
+(2) Das Recht auf Erhalt einer Zulage zur Arbeitsvergütung darf höchstens für die Dauer von acht Wochen entzogen oder in der Weise beschränkt werden, daß der Untergebrachte an Stelle der Zulage in der Höhe der Hälfte der ihm sonst gebührenden Arbeitsvergütung nur eine Zulage in der Höhe eines Viertels der Arbeitsvergütung erhält.
+(3) § 116 Abs. 5 gilt auch für diese Ordnungsstrafe.
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR12028341","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
