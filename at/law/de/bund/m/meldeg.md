@@ -42,26 +42,34 @@ Meldepflicht und Ausnahmen von der Meldepflicht
 - 4. die als Angehörige des Bundesheeres, der Bundespolizei, der Bundesgendarmerie, der Zoll- oder Justizwache oder die im Rahmen eines Katastrophenhilfsdienstes in einer Gemeinschaftsunterkunft untergebracht sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12064740","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 3","id":"NOR12065235","since":"1995-06-01","amended_by":"BGBl. Nr. 352/1995"} -->
 
 Unterkunft in Wohnungen; Anmeldung
 § 3. (1) Wer in einer Wohnung Unterkunft nimmt, ist innerhalb von drei Tagen danach bei der Meldebehörde anzumelden.
-(2) Die Anmeldung erfolgt durch Übergabe ausgefüllter Meldezettel unter gleichzeitiger Vorlage amtlicher Urkunden, aus denen die Identitätsdaten (§ 1 Abs. 5) des Unterkunftnehmers hervorgehen. War der zu Meldende bereits bisher bei einer Meldebehörde im Bundesgebiet angemeldet, so hat der Meldepflichtige
+(2) Für jeden anzumeldenden Menschen ist die jeweils vorgeschriebene Anzahl von Meldezetteln (§ 9 Abs. 2) vollständig auszufüllen.
+(3) Für die Anmeldung sind die ausgefüllten Meldezettel (Abs. 2) und öffentliche Urkunden erforderlich, aus denen die Identitätsdaten (§ 1 Abs. 5) des Unterkunftnehmers hervorgehen; dieser ist verpflichtet, an der Feststellung seiner Identität mitzuwirken. War der zu Meldende bereits bisher bei einer Meldebehörde im Bundesgebiet angemeldet, so ist
 - 1. gleichzeitig die Abmeldung vorzunehmen oder
 - 2. die erfolgte Abmeldung oder
 - 3. die weiterhin aufrechte Anmeldung samt der allenfalls erforderlichen Ummeldung nachzuweisen.
-(3) Für jeden anzumeldenden Menschen ist die jeweils vorgeschriebene Anzahl von Meldezetteln (§ 9 Abs. 2) vollständig auszufüllen.
-(4) Die Meldebehörde hat die erfolgte Anmeldung durch Anbringung von Datum, Amtsstampiglie und Unterschrift eines Amtsorgans auf den Meldezetteln zu vermerken (Anmeldevermerk). Zwei dieser Meldezettel sind dem Meldepflichtigen unverzüglich wieder auszufolgen.
-(5) Die Meldebehörde kann, sofern dies aus verwaltungstechnischen Gründen im Rahmen automationsunterstützter Verarbeitung der Meldedaten tunlich ist, durch Verordnung bestimmen, daß die Anmeldung durch Übergabe nur eines Meldezettels zu erfolgen hat; diesfalls sind dem Meldepflichtigen zwei von der Meldebehörde ausgefertigte Meldezettel auszufolgen, die die Meldedaten enthalten und mit dem Anmeldevermerk versehen sind.
+(4) Die Meldebehörde hat die erfolgte Anmeldung durch Anbringung des Anmeldevermerkes auf sämtlichen Meldezetteln zu bestätigen. Zwei dieser Meldezettel sind für den Meldepflichtigen als Nachweis der Anmeldung bestimmt.
+(5) Die Meldebehörde kann, sofern dies aus verwaltungstechnischen Gründen im Rahmen automationsunterstützter Verarbeitung der Meldedaten tunlich ist, durch Verordnung bestimmen, daß für die Anmeldung nur ein Meldezettel erforderlich ist. Diesfalls sind die für den Meldepflichtigen bestimmten beiden Meldezettel von der Meldebehörde auszufertigen; sie haben die Meldedaten zu enthalten und den Anmeldevermerk aufzuweisen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12063630","since":"1992-03-01"} -->
+<!-- {"label":"§ 4","id":"NOR12065236","since":"1995-06-01","amended_by":"BGBl. Nr. 352/1995"} -->
 
 Unterkunft in Wohnungen; Abmeldung
 § 4. (1) Wer seine Unterkunft in einer Wohnung aufgibt, ist innerhalb von drei Tagen davor oder danach bei der Meldebehörde abzumelden.
 (2) Die Abmeldung kann auch bei der für die nächste meldepflichtige Unterkunft zuständigen Meldebehörde erfolgen, sofern gleichzeitig die Anmeldung vorgenommen wird.
-(3) Die Abmeldung erfolgt durch Übergabe der beiden dem Meldepflichtigen bei der Anmeldung ausgefolgten Meldezettel, auf denen die Ortsgemeinde der nächsten meldepflichtigen Unterkunft anzugeben ist.
-(4) Die Meldebehörde hat die erfolgte Abmeldung durch Anbringung von Datum, Amtsstampiglie und Unterschrift eines Amtsorgans auf den Meldezetteln zu vermerken (Abmeldevermerk) und dem Meldepflichtigen einen Meldezettel sogleich wieder auszufolgen. Erfolgte die Abmeldung bei der für die nächste meldepflichtige Unterkunft zuständigen Meldebehörde, so hat diese den ihr verbliebenen Meldezettel unverzüglich an die Meldebehörde (Abs. 1) weiterzuleiten oder ihr die Abmeldedaten im Wege der Datenfernübertragung zu übermitteln.
+(3) Für die Abmeldung sind die beiden dem Meldepflichtigen als Nachweis der Anmeldung dienenden Meldezettel erforderlich, auf denen die Ortsgemeinde der nächsten meldepflichtigen Unterkunft angegeben ist.
+(4) Die Meldebehörde hat die erfolgte Abmeldung durch Anbringung des Abmeldevermerkes auf den beiden Meldezetteln zu bestätigen. Einer dieser Meldezettel ist für den Meldepflichtigen als Nachweis der Abmeldung bestimmt. Erfolgte die Abmeldung bei der für die nächste meldepflichtige Unterkunft zuständigen Meldebehörde, so hat diese den ihr verbliebenen Meldezettel unverzüglich an die Meldebehörde (Abs. 1) weiterzuleiten oder ihr die Abmeldedaten im Wege der Datenfernübertragung zu übermitteln.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR12065237","since":"1995-06-01","amended_by":"BGBl. Nr. 352/1995"} -->
+
+Vornahme der An- und der Abmeldung
+§ 4a. (1) Die An- und die Abmeldung sind erfolgt, sobald der Meldebehörde die erforderlichen, vollständig ausgefüllten Meldezettel vorliegen.
+(2) Der An- und der Abmeldevermerk bestehen aus der Amtsstampiglie, dem Datum der Anbringung des Vermerks und der Unterschrift des Amtsorgans.
+(3) Die für den Meldepflichtigen bestimmten Meldezettel (§ 3 Abs. 4 und 5 sowie § 4 Abs. 4) sind diesem unverzüglich auszufolgen oder zuzuleiten; sie verbleiben im Falle der Anmeldung bei der Behörde, solange die Identität des zu Meldenden nicht mit der jeweils gebotenen Verläßlichkeit festgestellt ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12063631","since":"1992-03-01"} -->
@@ -123,10 +131,10 @@ Gästeblattsammlung
 (3) Die Änderung sonstiger Meldedaten kann von der Meldebehörde auf den Meldezetteln formlos ersichtlich gemacht werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12063638","since":"1992-03-01"} -->
+<!-- {"label":"§ 12","id":"NOR12065238","since":"1995-06-01","amended_by":"BGBl. Nr. 352/1995"} -->
 
-Identitätsnachweis und Auskunftspflicht
-§ 12. (1) Zur Überprüfung der Einhaltung der Vorschriften dieses Bundesgesetzes hat der Meldepflichtige auf Verlangen der Meldebehörde oder eines Organes des öffentlichen Sicherheitsdienstes unverzüglich amtliche Urkunden vorzulegen, die geeignet sind, die Identität des Unterkunftnehmers nachzuweisen.
+**Identitätsnachweis und Auskunftspflicht**
+§ 12. (1) Zur Überprüfung der Einhaltung der Vorschriften dieses Bundesgesetzes hat der Meldepflichtige auf Verlangen der Meldebehörde oder eines Organs des öffentlichen Sicherheitsdienstes unverzüglich öffentliche Urkunden vorzulegen, die zur Feststellung der Identität des Unterkunftnehmers geeignet sind.
 (2) Der Unterkunftgeber hat auf Verlangen der Meldebehörde oder eines Organes des öffentlichen Sicherheitsdienstes unverzüglich darüber Auskunft zu erteilen,
 - 1. wem er in den letzten sechs Monaten Unterkunft gewährt hat oder derzeit gewährt;
 - 2. ob er einem bestimmten Menschen in den letzten sechs Monaten Unterkunft gewährt hat oder derzeit gewährt.
@@ -164,12 +172,12 @@ Melderegister
 (7) Ist ein Mensch mehr als einmal mit Hauptwohnsitz gemeldet, so hat er seinen Hauptwohnsitz an jener Unterkunft, an der er sich zuletzt mit Hauptwohnsitz angemeldet hat. An den anderen Unterkünften ist er durch den Sicherheitsdirektor, sofern die betroffenen Gemeinden nicht im selben Bundesland liegen, durch den Bundesminister für Inneres von Amts wegen umzumelden; Abs. 2 gilt mit der Maßgabe, daß die Weisung an die betroffene Meldebehörde, ihr Melderegister zu berichtigen, zugleich mit der Verständigung des Betroffenen zu ergehen hat. Gegen den Bescheid des Sicherheitsdirektors ist eine Berufung nicht zulässig.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR12064748","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 16a","id":"NOR12065239","since":"1995-06-01","amended_by":"BGBl. Nr. 352/1995"} -->
 
 Wanderungsstatistik
 § 16a. (1) Die Meldebehörden haben dem Österreichischen Statistischen Zentralamt laufend die für die Wanderungsstatistik benötigten Meldedaten der bei ihnen vorgenommenen Anmeldungen einschließlich der zugehörigen Abmeldungen zu übermitteln.
 (2) Die Art der gemäß Abs. 1 zu übermittelnden Meldedaten ist vom Bundesminister für Inneres im Einvernehmen mit dem Bundeskanzler durch Verordnung festzulegen.
-(3) Meldebehörden, die das Melderegister automationsunterstützt führen oder bei Dienstleistungen im Datenverkehr andere Rechtsträger in Anspruch nehmen, haben die Meldedaten gemäß Abs. 1 dem Österreichischen Statistischen Zentralamt durch Austausch maschinell lesbarer Datenträger oder im Wege der Datenfernübertragung zu übermitteln. Dieser Verpflichtung kann die Meldebehörde auch dadurch entsprechen, daß sie sämtliche Meldedaten übermittelt.
+(3) Meldebehörden, die das Melderegister automationsunterstützt führen oder bei Dienstleistungen im Datenverkehr andere Rechtsträger in Anspruch nehmen, haben die Meldedaten gemäß Abs. 1 dem Österreichischen Statistischen Zentralamt durch Austausch maschinell lesbarer Datenträger oder im Wege der Datenfernübertragung zu übermitteln. Dieser Verpflichtung kann die Meldebehörde auch dadurch entsprechen, daß sie sämtliche Meldedaten mit Ausnahme der Angaben zum Religionsbekenntnis übermittelt.
 (4) Meldebehörden, die das Melderegister nicht automationsunterstützt führen, können die Meldedaten gemäß Abs. 1 mittels eines vom Meldepflichtigen zusätzlich ausgefüllten Meldezettels übermitteln. Die Vorlage dieses Meldezettels ist mit Verordnung gemäß § 9 Abs. 2 vorzuschreiben.
 (5) Das Österreichische Statistische Zentralamt ist verpflichtet,
 - 1. die ihm übermittelten personenbezogenen Daten zu anonymisieren und
@@ -230,7 +238,7 @@ Die Auskunft ist mit dem Satz: „Die Auskunftspflicht bezieht sich auf folgende
 § 21. Die Meldebehörden oder die sachlich in Betracht kommenden Oberbehörden können mit Verordnung innerhalb ihres Wirkungsbereiches eine allgemeine oder teilweise Neumeldung anordnen, wenn das Melderegister einer oder mehrerer Meldebehörden zur Gänze oder zum Teil vernichtet worden oder die Neumeldung aus Gründen der Neuordnung des Melderegisters unerläßlich ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12064753","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 22","id":"NOR12065240","since":"1995-06-01","amended_by":"BGBl. Nr. 352/1995"} -->
 
 3. ABSCHNITT:
 Straf-, Übergangs- und
@@ -245,7 +253,7 @@ Strafbestimmungen
 - 6. als Meldepflichtiger gegen seine Verpflichtung nach § 12 Abs. 1 verstößt oder
 - 7. als Unterkunftgeber gegen seine Verpflichtung nach § 12 Abs. 2 verstößt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 S, im Wiederholungsfall mit Geldstrafe bis zu 30 000 S, zu bestrafen.
 (2) Wer
-- 1. amtliche Urkunden, die er gemäß § 3 Abs. 2 vorzulegen gehabt hätte, nicht innerhalb einer ihm gesetzten, angemessenen Frist nachbringt oder
+- 1. öffentliche Urkunden, die er gemäß § 3 Abs. 3 vorzulegen gehabt hätte, nicht innerhalb einer ihm gesetzten, angemessenen Frist nachbringt oder
 - 2. die ihn treffende Meldepflicht nach den §§ 11 Abs. 1 oder 17 Abs. 4 nicht erfüllt oder
 - 3. sich als Unterkunftgeber weigert, die ausgefüllten Meldezettel zu unterschreiben oder
 - 4. einen Meldezettel als Unterkunftgeber unterschreibt, obwohl er Grund zur Annahme hat, daß der Betroffene die Unterkunft tatsächlich nicht bezogen hat oder nicht innerhalb einer Woche beziehen wird oder
