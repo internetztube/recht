@@ -35,11 +35,12 @@ language_status: "official"
 (2) Verschmelzungsbeschlüsse der Hauptversammlungen der sich vereinigenden Gesellschaften sind nicht erforderlich; ebenso entfällt ein Verschmelzungsvertrag. Ein Treuhänder gemäß § 226 Abs. 2 des Aktiengesetzes 1965 ist nicht zu bestellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40028925","since":"2002-03-30","amended_by":"BGBl. I Nr. 50/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40061709","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
 
 § 4. (1) Die nach § 3 geschaffene neue Gesellschaft führt den Namen Alpen Straßen Aktiengesellschaft und hat ihren Sitz in Innsbruck. Ihr Grundkapital beträgt 600 Millionen Schilling.
 (2) Aktien an der Alpen Straßen Aktiengesellschaft sind der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und den Ländern Tirol und Vorarlberg, in einem Verhältnis vorbehalten, der ihrem Anteil am zusammengelegten Grundkapital der in § 3 genannten Gesellschaften entspricht. § 2 Abs. 3 gilt sinngemäß.
 (3) Mit der Eintragung der neuen Gesellschaft gehen die Dienstverhältnisse der Arbeitnehmer der verschmolzenen Gesellschaften mit allen Rechten und Pflichten auf die neue Gesellschaft über.
+(4) Die Gesellschaft und die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft können unter Ausschluss der Abwicklung verschmolzen werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12157538","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
@@ -130,6 +131,7 @@ abgeändert.
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des § 9 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des § 2 Abs. 3, des § 4 Abs. 2 letzter Satz und des § 12 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten und hinsichtlich des § 13 der Bundesminister für Finanzen betraut.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12157541","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+<!-- {"label":"§ 17","id":"NOR40061710","since":"2005-01-01","amended_by":"BGBl. I Nr. 174/2004"} -->
 
-§ 17. Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
+§ 17. (1) Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
+(2) Dieses Bundesgesetz in der Fassung BGBl. I Nr. 174/2004 tritt am 1. Jänner 2005 in Kraft.
