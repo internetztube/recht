@@ -1040,10 +1040,10 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages des Richters gemäß § 22 GehG ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß.
 
 ## § 75e
-<!-- {"label":"§ 75e","id":"NOR40048394","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 75e","id":"NOR40060472","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Familienhospizfreistellung
-§ 75e. (1) Dem Richter ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 76b Abs. 2 für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
+§ 75e. (1) Dem Richter ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 76b Abs. 2 sowie eines Schwiegerkindes für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
 - 1. Ermäßigung des regelmäßigen Dienstes auf die Hälfte (Herabsetzung der Auslastung) unter anteiliger Kürzung seiner Bezüge oder
 - 2. gänzliche Dienstfreistellung gegen Entfall der Bezüge
 zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1 bis 3 anzuwenden. Dem Richter ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
@@ -2106,7 +2106,7 @@ in der Gehaltsstufe 16 ............................... 47,6 €.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40060089","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 173","id":"NOR40060479","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2197,6 +2197,9 @@ mit 1. Jänner 2002.
 - 1. Art. VI Abs. 2 bis 4 mit 1. Mai 2003,
 - 2. § 66 Abs. 1, § 67, § 68, § 72 Abs. 1, 5, 6 und 7, § 72a Abs. 2, § 72b Abs. 1, § 75a Abs. 2 Z 2, § 100 Abs. 4 Z 2, § 166d Abs. 9, § 166e Abs. 1, § 166f, § 168 Abs. 2, § 168a Abs. 2, § 169 und § 170 Abs. 1 mit 1. Jänner 2004.
 (36) § 75b, § 87a samt Überschrift und § 166d Abs. 1 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Jänner 2005 in Kraft.
+(36) In der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten in Kraft:
+- 1. § 2 Abs. 1 Z 4 und § 69 Abs. 2 Z 6 mit 1. Jänner 2004,
+- 2. § 66 Abs. 1, § 67, § 68, § 75a Abs. 2 Z 2, § 166f, § 166g samt Überschrift, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 mit 1. Jänner 2005.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
