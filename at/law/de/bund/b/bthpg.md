@@ -13,7 +13,7 @@ language_status: "official"
 # Bundestheaterpensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12094433","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 1","id":"NOR12105692","since":"1990-06-20","amended_by":"BGBl. Nr. 466/1991"} -->
 
 **ABSCHNITT I.**
 **Allgemeine Bestimmungen.**
@@ -46,7 +46,7 @@ language_status: "official"
   - bb) Orchester- oder Chormitglied das 35. Lebensjahr,
   - cc) mit einem sonstigen Bühnendienstvertrag verpflichtetes Mitglied das 50. Lebensjahr oder als
   - dd) Angehöriger des technischen Personals das 38. Lebensjahr vollendet oder überschritten haben;
-- o) Bedienstete, die zur Vertretung von Bundestheaterbediensteten aufgenommen wurden, wenn diese wegen Karenzurlaubes, Krankheit, Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder auf Grund des Wehrgesetzes 1978, BGBl. Nr. 150, oder des Zivildienstgesetzes 1986, BGBl. Nr. 679, an der Diensterfüllung verhindert sind.
+- o) Bedienstete, die zur Vertretung von Bundestheaterbediensteten aufgenommen wurden, wenn diese wegen Karenzurlaubes, Krankheit, Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder auf Grund des Wehrgesetzes 1990, BGBl. Nr. 305, oder des Zivildienstgesetzes 1986, BGBl. Nr. 679, an der Diensterfüllung verhindert sind.
 (4) Bundestheaterbedienstete, die die österreichische Staatsbürgerschaft nicht besitzen, sowie die unter Abs. 3 lit. n aufgezählten Bediensteten können auf Antrag der Bundestheater mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen dem Anwendungsbereich dieses Bundesgesetzes unterstellt werden, wenn dies im Interesse der Bundestheater gelegen ist.
 
 ## § 2
