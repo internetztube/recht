@@ -1355,6 +1355,13 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (2) Vor jeder Entscheidung über eine bedingte Entlassung hat das Gericht in die Akten über das Strafverfahren und in den Personalakt des Strafgefangenen Einsicht zu nehmen. Wenn eine bedingte Entlassung nicht schon mangels Erfüllung der zeitlichen Voraussetzungen ausgeschlossen ist, hat das Gericht ferner eine Äußerung des Strafgefangenen, des Anstaltsleiters und des Staatsanwaltes einzuholen. Der Anstaltsleiter hat in seiner Äußerung insbesondere dazu Stellung zu nehmen, welche Anhaltspunkte sich aus der Person des Strafgefangenen, seiner Aufführung im Vollzug und aus den zu erwartenden äußeren Umständen im Zeitpunkt einer allfälligen Entlassung für die Lebensführung des Verurteilten in Freiheit ergeben. Der Einholung von Äußerungen bedarf es insoweit nicht, als der Strafgefangene, der Anstaltsleiter oder der Staatsanwalt selbst den Entlassungsantrag gestellt und entsprechend begründet haben.
 (3) Ist die Unterbringung des Strafgefangenen in einer Anstalt für gefährliche Rückfallstäter angeordnet, so ist vor der Entscheidung über eine bedingte Entlassung auch den Sicherheitsbehörden, in deren Sprengel sich der Entlassene zuletzt aufgehalten hat und voraussichtlich aufhalten wird, Gelegenheit zur Stellungnahme zu geben.
 
+## § 152a
+<!-- {"label":"§ 152a","id":"NOR12028315","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+§ 152a. (1) Vor der Entscheidung hat das Gericht den Strafgefangenen zu hören, es sei denn, daß eine solche Anhörung nach den Umständen des Falles nicht erforderlich erscheint. Beantragt der Strafgefangene zum Zwecke einer bedingten Entlassung unter den zeitlichen Voraussetzungen des § 46 Abs. 2 oder 5 des Strafgesetzbuches zum ersten Mal selbst seine Anhörung, so darf diese nur unterbleiben, wenn das Gericht die Entlassung bewilligt. Im Fall seiner Anhörung ist dem Strafgefangenen womöglich auch die Entscheidung durch das Gericht mündlich zu verkünden.
+(2) Soweit es zur Vorhersage über das künftige Verhalten des Verurteilten zweckmäßig erscheint, hat das Gericht hiezu geeignete Auskunftspersonen wie den Anstaltsleiter oder einen von diesem dazu besonders bestellten Strafvollzugsbediensteten und andere im Strafvollzug oder in der Bewährungshilfe tätige Personen sowie erforderlichenfalls auch einen ärztlichen oder psychologischen Sachverständigen zu hören.
+(3) Verzichten der Staatsanwalt und der Verurteilte auf Rechtsmittel gegen den Beschluß oder melden sie innerhalb der hiefür offenstehenden Frist kein Rechtsmittel an, so kann das Protokoll über die Vernehmungen nach Abs. 1 und 2 und die Ausfertigung des Beschlusses durch einen vom Vorsitzenden und vom Schriftführer zu unterschreibenden Vermerk ersetzt werden, der die Namen der vernommenen und bei der Vernehmung anwesenden Personen sowie in Schlagworten die für die Entscheidung maßgebenden Umstände zu enthalten hat.
+
 ## § 153
 <!-- {"label":"§ 153","id":"NOR12028316","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
 
@@ -1478,6 +1485,13 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
   - d) Der Anstaltsleiter kann dem Untergebrachten zu einem der in der lit. b bezeichneten Zwecke ein Verlassen der Anstalt bis zum Ausmaß von höchstens 12 Stunden am Tage auch öfter als einmal im Vierteljahr gestatten. Soweit es erforderlich erscheint, ist das Verlassen der Anstalt nur in Begleitung einer erwachsenen verläßlichen Person zu gestatten. Eine Verständigung des Vollzugsgerichtes ist nicht erforderlich.
 (2) Die Untergebrachten sind zur Erreichung der Vollzugszwecke (§ 164) entsprechend ihrem Zustand ärztlich, insbesondere psychotherapeutisch, psychohygienisch und erzieherisch zu betreuen. Soweit danach Abweichungen von den Bestimmungen über den Vollzug der Unterbringung (§ 167) erforderlich sind, hat der Anstaltsleiter diese Abweichungen im Rahmen des § 165 Abs. 1 Z. 1 und 2 anzuordnen.
 
+## § 167
+<!-- {"label":"§ 167","id":"NOR12028330","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Ergänzende Bestimmungen**
+§ 167. (1) Soweit die §§ 164 bis 166 nichts anderes bestimmen, gelten die §§ 20 bis 129, 131 bis 135, 146 bis 150 und 152 dem Sinne nach. Eine Anhörung des Untergebrachten durch das Gericht vor der Entscheidung über die bedingte Entlassung (§ 152a) hat mindestens einmal innerhalb von zwei Jahren stattzufinden.
+(2) Vor der Entscheidung über eine bedingte Entlassung ist auch den Sicherheitsbehörden, in deren Sprengel sich der Entlassene zuletzt aufgehalten hat und voraussichtlich aufhalten wird, Gelegenheit zur Stellungnahme zu geben.
+
 ## § 167a
 <!-- {"label":"§ 167a","id":"NOR12028331","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
 
@@ -1505,6 +1519,14 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 - 3. Die Untergebrachten sind zur Erreichung der Vollzugszwecke (§ 168) einer Entwöhnungsbehandlung zu unterziehen und entsprechend ihrem Zustand ärztlich, insbesondere psychotherapeutisch, psychohygienisch und erzieherisch zu betreuen.
 - 4. Die Frist für den ordentlichen Besuchsempfang (§ 93 Abs. 2) beträgt eine Woche.
 - 5. Wird ein Untergebrachter nicht voraussichtlich bedingt entlassen, so hat der Entlassungsvollzug drei Monate vor dem Ablauf der Anhaltezeit (§ 25 Abs. 1 des Strafgesetzbuches) zu beginnen.
+
+## § 170
+<!-- {"label":"§ 170","id":"NOR12028334","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Ergänzende Bestimmungen**
+§ 170. Soweit die §§ 168 und 169 nichts anderes bestimmen, gelten die §§ 20 bis 129, 131 bis 135, 144 bis 150 und 152 dem Sinne nach. Eine Anhörung des Untergebrachten durch das Gericht vor der Entscheidung über die bedingte Entlassung (§ 152a) hat mindestens einmal innerhalb von zwei Jahren stattzufinden. (Anm. 1)
+(_________
+Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: „In den §§ 167 Abs. 1 und § 170 wird jeweils die Wendung „§§ 20 bis 129, 131 bis 135, 146 bis 150 und 152“ durch die Wendung „§§ 20 bis 126, 127 mit Ausnahme des Abs. 2a, 128, 129, 131 bis 133, 134, 135, 146 bis 150, 152 und 152b“ ersetzt.“. Diese Novellierungsanordnung konnte nicht durchgeführt werden.)
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR12028335","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
@@ -1552,6 +1574,12 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 **Beginn des Entlassungsvollzuges**
 § 177. Wird ein Untergebrachter nicht voraussichtlich bedingt entlassen, so hat der Entlassungsvollzug sechs Monate vor dem Ablauf der Anhaltezeit (§ 25 Abs. 1 des Strafgesetzbuches) zu beginnen.
 
+## § 178
+<!-- {"label":"§ 178","id":"NOR12028342","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Ergänzende Bestimmungen**
+§ 178. Soweit die §§ 171 bis 177 nichts anderes bestimmen, gelten die §§ 20 bis 98, 100 bis 129, 131 bis 135, 144 bis 150 und 152 dem Sinne nach. Eine Anhörung des Untergebrachten durch das Gericht vor der Entscheidung über die bedingte Entlassung (§ 152a) hat mindestens einmal innerhalb von zwei Jahren stattzufinden.
+
 ## § 178a
 <!-- {"label":"§ 178a","id":"NOR12028343","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
 
@@ -1569,6 +1597,13 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 **Zuständiges Gericht**
 § 179. (1) Werden einem Verurteilten im Zusammenhang mit einer bedingten Entlassung Weisungen erteilt oder ein Bewährungshelfer bestellt und nimmt der Verurteilte seinen Wohnsitz oder gewöhnlichen Aufenthalt im Sprengel eines Gerichtshofes erster Instanz, der nicht im selben Bundesland liegt wie das Vollzugsgericht, so geht mit dem Eintritt der Rechtskraft der Entscheidung über die bedingte Entlassung und die damit zusammenhängenden Anordnungen die weitere Zuständigkeit auf diesen Gerichtshof über.
 (2) Über den Widerruf einer bedingten Entlassung aus Anlaß einer neuen Verurteilung entscheidet das nach Maßgabe des § 494a der Strafprozeßordnung 1975 zuständige Gericht.
+
+## § 179a
+<!-- {"label":"§ 179a","id":"NOR12028345","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Ärztliche Nachbetreuung**
+§ 179a. (1) Einem Rechtsbrecher, der bedingt entlassen wird, kann die Weisung, sich weiterhin einer Entwöhnungsbehandlung, einer psychotherapeutischen oder sonst einer medizinischen Behandlung zu unterziehen (§ 51 Abs. 3 des Strafgesetzbuches), auch mit der Maßgabe erteilt werden, daß die Behandlung für den Verurteilten unentgeltlich durch einen Arzt durchgeführt wird, der sich zur Durchführung solcher Behandlungen dem Bundesministerium für Justiz gegenüber verpflichtet hat. Die Durchführung einer solchen Betreuung schließt erforderlichenfalls unbeschadet des § 2 des Ärztegesetzes 1984, BGBl. Nr. 373, ihre Unterstützung durch andere hiefür geeignete Personen ein, die sich hiezu in gleicher Weise verpflichtet haben.
+(2) Ist einem bedingt Entlassenen sonst die Weisung erteilt worden, sich einer Entwöhnungsbehandlung, einer psychotherapeutischen oder einer anderen medizinischen Behandlung zu unterziehen, hat der Verurteilte nicht Anspruch auf entsprechende Leistungen aus einer Krankenversicherung und würde durch die Verpflichtung zur Zahlung der Behandlungskosten sein Fortkommen erschwert, so hat die Kosten der Behandlung ganz oder teilweise der Bund zu übernehmen, jedoch nur bis zu dem Ausmaß, in dem die Versicherungsanstalt öffentlich Bediensteter für die Kosten aufkommen könnte, wenn der Entlassene in der Krankenversicherung öffentlich Bediensteter versichert wäre; einen Behandlungsbeitrag (§ 63 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967) hat der Entlassene nicht zu erbringen. Die Entscheidung über die Übernahme der Kosten steht dem für die Erteilung der Weisung zuständigen Gericht zu.
 
 ## § 180
 <!-- {"label":"§ 180","id":"NOR12028346","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
