@@ -482,6 +482,12 @@ des sich gemäß § 5 Abs. 1 und 2 ergebenden ruhegenussfähigen Monatsbezuges d
 (2) Die monatlich wiederkehrenden Geldleistungen sind unteilbar und jeweils am Monatsersten im Voraus fällig.
 (3) Ist der Fälligkeitstag ein Samstag, ein Sonntag oder ein gesetzlicher Feiertag, so ist am vorhergehenden Werktag auszuzahlen. Darüber hinaus ist eine vorzeitige Auszahlung nur zulässig, um verspätete Auszahlungen zu vermeiden.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR40020602","since":"2000-10-01"} -->
+
+**Auf- und Abrundung des Auszahlungsbetrages**
+§ 31. Der Auszahlungsbetrag kann auf zehn Groschen in der Weise gerundet werden, dass Beträge unter fünf Groschen unberücksichtigt bleiben und Beträge von fünf und mehr Groschen auf zehn Groschen ergänzt werden.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40020603","since":"2000-10-01"} -->
 
@@ -534,6 +540,12 @@ des Gehaltes und der ruhegenussfähigen Zulagen
 - 1. vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat oder
 - 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat.
 (3) Der Anpassungsfaktor entspricht dem für das jeweilige Kalenderjahr gemäß § 108 Abs. 5 und § 108f ASVG festgesetzten Anpassungsfaktor.
+
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR40020630","since":"2000-10-01"} -->
+
+**Wertausgleich**
+§ 37a. Wird Beziehern einer Pension nach dem ASVG ein Wertausgleich nach § 299a ASVG gewährt, so gebührt Beziehern einer wiederkehrenden Leistung nach diesem Bundesgesetz unter denselben Voraussetzungen zu denselben Terminen ein Wertausgleich in derselben Höhe.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40020631","since":"2000-10-01"} -->
