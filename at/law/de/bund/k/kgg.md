@@ -24,21 +24,21 @@ language_status: "official"
 - 4. die Wiedereinstellungsbeihilfe.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12115814","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"§ 2","id":"NOR12117731","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Abschnitt 2**
 **Karenzgeld**
 **Anspruch der Mutter**
 § 2. (1) Anspruch auf Karenzgeld hat eine Frau, deren Kind (Adoptivkind, Pflegekind), abgesehen von einer allfälligen Pflege in einer Krankenanstalt, mit ihr im gemeinsamen Haushalt lebt und von ihr überwiegend selbst betreut wird, wenn sie
-- 1. die Anwartschaft (§ 3) erfüllt und sich aus Anlaß der Mutterschaft in einem Karenzurlaub befindet;
-- 2. die Anwartschaft erfüllt und ihr Dienst-(Ausbildungs-, Lehr-)verhältnis von ihr wegen der bevorstehenden oder erfolgten Entbindung oder vom Dienstgeber gelöst oder durch Zeitablauf beendet wurde und
-  - a) infolge der Entbindung auf Grund des Dienst-(Ausbildungs-, Lehr-)verhältnisses ein Anspruch auf Wochengeld entstanden ist oder
-  - b) während der Schutzfrist gemäß den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, kein Anspruch auf Wochengeld besteht, weil die diesbezüglichen krankenversicherungsrechtlichen Vorschriften einen solchen Anspruch nicht vorsehen;
-- 3. Wochengeld aus der Krankenversicherung nach diesem Bundesgesetz oder dem Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609, bezieht;
-- 4. binnen zwölf Wochen nach dem Ende des Bezuges von Karenzgeld oder der Krankenversicherung nach diesem Bundesgesetz einen Anspruch auf Wochengeld erwirbt;
-- 5. ein weiteres Kind während des Bezuges von Karenzgeld oder binnen zwölf Wochen nach dem Ende eines Bezuges von Karenzgeld an Kindes Statt angenommen oder in Pflege genommen hat.
+- 1. die Anwartschaft (§ 3) erfüllt und
+  - a) sich aus Anlaß der Mutterschaft in einem Karenzurlaub befindet oder
+  - b) auf Grund eines Dienst-, freien Dienst-, Ausbildungs- oder Lehrverhältnisses einen Anspruch auf Wochengeld erworben hat oder
+  - c) während der Schutzfrist gemäß den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, keinen Anspruch auf Wochengeld hatte, weil die diesbezüglichen krankenversicherungsrechtlichen Vorschriften einen solchen Anspruch nicht vorsehen oder
+- 2. Wochengeld aus der Krankenversicherung nach diesem Bundesgesetz oder dem Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609, bezogen hat oder
+- 3. binnen zwölf Wochen nach dem Ende des Bezuges von Leistungen nach dem AlVG oder Karenzgeld oder der Krankenversicherung nach diesem Bundesgesetz einen Anspruch auf Wochengeld erworben hat oder
+- 4. während des Bezuges von Leistungen nach dem AlVG oder Karenzgeld oder binnen zwölf Wochen nach dem Ende des Bezuges von Leistungen nach dem AlVG oder Karenzgeld oder der Krankenversicherung nach diesem Bundesgesetz ein Kind an Kindes Statt angenommen oder in Pflege genommen hat.
 (2) Vom Anspruch auf Karenzgeld ausgeschlossen ist, wer
-- 1. in einem oder mehreren Dienstverhältnissen steht und hieraus ein Entgelt erzielt, das die Geringfügigkeitsgrenzen gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, übersteigt, wobei bei einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, der Entgeltwert für die Dienstwohnung und der pauschalierte Ersatz für Materialkosten unberücksichtigt bleiben;
+- 1. in einem oder mehreren Dienstverhältnissen steht und hieraus ein Entgelt erzielt, das die Geringfügigkeitsgrenzen gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, übersteigt, außer wenn die Überschreitung der monatlichen Geringfügigkeitsgrenze auf ein nach Beendigung (Unterbrechung) des Karenzgeldbezuges erzieltes Entgelt oder bei einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, auf den Entgeltwert für die Dienstwohnung und den pauschalierten Ersatz für Materialkosten zurückzuführen ist;
 - 2. selbständig erwerbstätig ist bzw. selbständig arbeitet, wenn
   - a) der Einheitswert des auf eigene Rechnung und Gefahr geführten land(forst)wirtschaftlichen Betriebes 60 000 S übersteigt oder
   - b) das Einkommen gemäß § 40 zuzüglich Sozialversicherungsbeiträgen, die als Werbungskosten geltend gemacht wurden, die Geringfügigkeitsgrenzen übersteigt oder
@@ -47,7 +47,11 @@ language_status: "official"
 - 4. ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Eltern oder Kinder tätig ist, wenn das Entgelt aus dieser Tätigkeit, würde sie von einem Dienstnehmer ausgeübt, die Geringfügigkeitsgrenzen überstiege;
 - 5. als geschäftsführender Gesellschafter tätig ist, wenn
   - a) das aus dieser Tätigkeit erzielte Einkommen gemäß § 40 zuzüglich Sozialversicherungsbeiträgen, die als Werbungskosten geltend gemacht wurden, oder
-  - b) 11,1 vH des aus dieser Tätigkeit erzielten, auf Grund ihrer Anteile aliquotierten Umsatzes der Gesellschaft gemäß § 41 die Geringfügigkeitsgrenzen übersteigt.
+  - b) 11,1 vH des aus dieser Tätigkeit erzielten, auf Grund ihrer Anteile aliquotierten Umsatzes der Gesellschaft gemäß § 41 die Geringfügigkeitsgrenzen übersteigt;
+- 6. einen Karenzgeldbezug nicht länger als 30 Tage unterbricht und
+  - a) aus einer oder mehreren vorübergehenden unselbständigen Beschäftigungen innerhalb eines Kalendermonats einen Bruttolohn erzielt oder
+  - b) aus selbständiger Erwerbstätigkeit (Arbeit), die an einem oder mehreren Tagen im Monat ausgeübt wird, ein Einkommen gemäß § 40 zuzüglich Sozialversicherungsbeiträgen, die als Werbungskosten geltend gemacht wurden, erzielt oder 11,1 vH des erzielten Umsatzes gemäß § 41 einen Betrag ergeben,
+der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermonat übersteigt, für diesen Kalendermonat.
 (3) Das aus vorübergehender Erwerbstätigkeit erzielte Nettoeinkommen in einem Kalendermonat ist auf das Karenzgeld in diesem Kalendermonat anzurechnen.
 (4) Als Nettoeinkommen im Sinne des Abs. 3 gilt das auf der Lohnbestätigung bzw. auf der Honorarnote ausgewiesene Einkommen abzüglich der abgeführten Steuern und Sozialversicherungsbeiträge.
 (5) Bei der Anwendung des Abs. 3 ist der tägliche Anrechnungsbetrag in der Weise zu ermitteln, daß das Nettoeinkommen um den der Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG entsprechenden Betrag zu vermindern und 50 vH des verbleibenden Betrages durch die Zahl der Tage im Kalendermonat zu teilen ist.
@@ -99,21 +103,24 @@ language_status: "official"
 (7) Zeiten, die gemäß § 3 anwartschaftsbegründend wirken, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12112655","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 5","id":"NOR12117732","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Anspruch des Vaters**
 § 5. (1) Anspruch auf Karenzgeld hat ein Mann, dessen Kind (Adoptivkind, Pflegekind), abgesehen von einer allfälligen Pflege in einer Krankenanstalt, mit ihm im gemeinsamen Haushalt lebt und von ihm überwiegend selbst betreut wird, wenn er
 - 1. die Anwartschaft (§ 3) erfüllt und
-  - a) sich in einem Karenzurlaub nach dem Eltern-Karenzurlaubsgesetz (EKUG), BGBl. Nr. 651/1989, oder nach gleichartigen österreichischen Rechtsvorschriften befindet oder
-  - b) das Dienst-(Ausbildungs-, Lehr-)verhältnis aus Anlaß der Geburt des Kindes gelöst hat oder
-- 2. Arbeitslosengeld, Notstandshilfe oder Karenzgeld bezieht.
-(2) In allen Fällen ist weiters Voraussetzung, daß die Mutter (§ 2 Abs. 1), wenn auch sie Anspruch auf Karenzgeld nach österreichischen Vorschriften oder auf Teilzeitbeihilfe nach dem Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, oder nach dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, hat, auf die Inanspruchnahme zur Gänze oder für einen bestimmten Zeitraum unwiderruflich verzichtet hat.
+  - a) sich aus Anlaß der Elternschaft in einem Karenzurlaub befindet oder
+  - b) als Mutter auf Grund eines Dienst-, freien Dienst-, Ausbildungs- oder Lehrverhältnisses einen Anspruch auf Wochengeld erworben hätte oder
+  - c) als Mutter während der Schutzfrist gemäß den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, keinen Anspruch auf Wochengeld erworben hätte, weil die diesbezüglichen krankenversicherungsrechtlichen Vorschriften einen solchen Anspruch nicht vorsehen oder
+- 2. Leistungen nach dem AlVG oder Karenzgeld bezieht oder
+- 3. binnen zwölf Wochen nach dem Ende des Bezuges von Leistungen nach dem AlVG oder Karenzgeld oder der Krankenversicherung nach diesem Bundesgesetz als Mutter einen Anspruch auf Wochengeld erworben hätte oder
+- 4. während des Bezuges von Leistungen nach dem AlVG oder Karenzgeld oder binnen zwölf Wochen nach dem Ende des Bezuges von Leistungen nach dem AlVG oder Karenzgeld oder der Krankenversicherung nach diesem Bundesgesetz ein Kind an Kindes Statt angenommen oder in Pflege genommen hat.
+(2) In allen Fällen ist weiters Voraussetzung, daß die Mutter (§ 2 Abs. 1), wenn auch sie Anspruch auf Karenz(urlaubs)geld nach bundes- oder landesgesetzlichen Vorschriften oder auf Teilzeitbeihilfe nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach dem Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, hat, auf die vorrangige (alleinige) Inanspruchnahme zur Gänze oder für einen bestimmten Zeitraum verzichtet hat und daß keine Ausschließungsgründe gemäß § 2 Abs. 2 vorliegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12113729","since":"1997-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR12117733","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Wechsel in der Anspruchsberechtigung**
-§ 6. Ein Wechsel in der Anspruchsberechtigung kann nur einmal erfolgen, nachdem ein Elternteil mindestens drei Monate lang Karenzgeld bezogen hat, es sei denn, daß der im Bezug stehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert ist, das Kind zu betreuen. In diesem Fall tritt bei Verhinderung des Vaters der Verzicht der Mutter auf Karenzgeld außer Kraft. Er tritt weiters auf Grund der Meldung der Mutter, daß der Anspruch des Vaters wegen Wegfalls der Voraussetzungen des gemeinsamen Haushaltes und der überwiegenden Kindesbetreuung nicht mehr besteht, außer Kraft.
+§ 6. Ein Wechsel in der Anspruchsberechtigung kann jeweils nur unter Berücksichtigung der Mindestdauer jeder einzelnen Inanspruchnahme gemäß § 11 Abs. 5 erfolgen, es sei denn, daß der im Bezug stehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert ist, das Kind zu betreuen. Bei Wechsel der Betreuung kann das Karenzgeld längstens 31 Tage von beiden Elternteilen gleichzeitig bezogen werden, wenn beide Elternteile das Kind betreuen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12113730","since":"1997-07-01"} -->
@@ -123,14 +130,14 @@ language_status: "official"
 (2) Mit Wirkung ab 1. Jänner eines jeden Jahres ist das Karenzgeld mit dem Anpassungsfaktor des jeweiligen Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12115473","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"§ 8","id":"NOR12117734","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Zuschläge**
 § 8. (1) Zum Karenzgeld gebühren Zuschläge für die in den Abs. 2 und 3 angeführten Personen, ausgenommen für das neugeborene Kind, sofern der anspruchsberechtigte Elternteil zum Unterhalt dieser Personen wesentlich beiträgt und diesen Personen nicht zugemutet werden kann, den Aufwand für ihren Lebensunterhalt aus eigenen Kräften, insbesondere durch eigene Arbeit, zu bestreiten. Bei Mehrlingsgeburten gebührt für das zweite und jedes weitere Kind je ein Zuschlag; Abs. 7 und 8 sind bei Mehrlingsgeburten nicht anzuwenden.
 (2) Zuschläge gebühren für Kinder und Enkel, Stiefkinder, Wahlkinder und Pflegekinder, wenn sie kein Arbeitseinkommen, ausgenommen die Lehrlingsentschädigung, erzielen, das die Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG für den Kalendermonat übersteigt.
 (3) Zuschläge gebühren überdies für Ehegatten (Lebensgefährten), die kein Einkommen erzielen, das die Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG für den Kalendermonat übersteigt, wenn Zuschläge für Kinder, Enkel, Stiefkinder, Wahl- oder Pflegekinder gebühren und diese minderjährig sind oder für sie eine Familienbeihilfe wegen Behinderung gebührt.
 (4) Zuschläge gebühren nur für Angehörige, deren Hauptwohnsitz (§ 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung des Hauptwohnsitzgesetzes, BGBl. Nr. 505/1994) in Österreich liegt, soweit nicht zwischenstaatliche Abkommen oder internationale Verträge anderes bestimmen.
-(5) Für eine Person ist ein Zuschlag nur einmal zu gewähren. Beziehen beide Elternteile Karenzgeld bei Teilzeitbeschäftigung und tragen beide zum Unterhalt dieser Person wesentlich bei, so gebührt der Zuschlag jenem Elternteil, in dessen Haushalt diese Person wohnt bzw. jenem Elternteil, der sie überwiegend betreut.
+(5) Für eine Person ist ein Zuschlag nur einmal zu gewähren. Beziehen beide Elternteile Karenzgeld und tragen beide zum Unterhalt dieser Person wesentlich bei, so gebührt der Zuschlag jenem Elternteil, der die Familienbeihilfe bezieht.
 (6) Der Zuschlag beträgt 21,40 S täglich. Dieser Betrag ist mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
 (7) Wenn der Ehegatte bzw. Lebensgefährte als unselbständig Erwerbstätiger ein monatliches Nettoeinkommen von mehr als 14 000 S oder als selbständig Erwerbstätiger ein Nettoeinkommen von mehr als 168 000 S im Jahr oder, wenn die selbständige Erwerbstätigkeit während des Jahres begonnen hat, von mehr als 14 000 S im Monat erzielt, ist der Teil des Nettoeinkommens, der diesen Betrag übersteigt, auf die gebührenden Zuschläge im Folgemonat anzurechnen. Unter Nettoeinkommen ist das nach Abzug der Steuern und sozialen Abgaben sowie des zur Erwerbung dieses Einkommens notwendigen Aufwandes verbleibende Einkommen zu verstehen.
 (8) Schwankt das Einkommen des Ehegatten bzw. Lebensgefährten (zB Akkordverdienst; regelmäßige, aber ungleiche Überstundenleistungen), so ist der Anrechnung für die folgenden 52 Wochen jeweils das durchschnittliche Erwerbseinkommen der letzten drei vollen Monate zugrunde zu legen. Zwischenzeitliche Erhöhungen oder Verminderungen des schwankenden Einkommens bewirken keine Änderung der Anrechnung. Fällt das schwankende Einkommen zur Gänze weg, so sind die Zuschläge neu zu bemessen. Die Zuschläge sind auf Antrag des Leistungsbeziehers auch dann neu zu bemessen, wenn die Methoden der Entgeltfindung geändert werden, zB bei Übergang von Akkord- zu Prämienentlohnung, oder wenn durch Neubewertung der Entgeltfindung der mittlere Verdienst im Beurteilungszeitraum nach unten absinkt.
@@ -152,7 +159,7 @@ ASVG;
 - 2. soweit die Gebietskrankenkasse auf Antrag des Leistungsbeziehers das Ruhen aus berücksichtigungswürdigen Gründen, wie insbesondere aus gesundheitlichen, familiären oder partnerschaftlichen Gründen, nachsieht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12117735","since":"1999-07-31","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 10","id":"NOR12117736","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Beginn des Anspruches**
 § 10. (1) Das Karenzgeld gebührt der Mutter auf vorherigen Antrag
@@ -167,44 +174,35 @@ ASVG;
 (4) Wird der Antrag erst später gestellt, so gebührt das Karenzgeld rückwirkend bis zum Höchstausmaß von drei Monaten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12113734","since":"1997-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR12117737","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Dauer des Anspruches**
-§ 11. (1) Das Karenzgeld wird, soweit im folgenden nicht anderes bestimmt ist, bis zur Vollendung des 18. Lebensmonates des Kindes gewährt.
-(2) Die Anspruchsdauer gemäß Abs. 1 verlängert sich längstens bis zur Vollendung des zweiten Lebensjahres des Kindes, wenn
-- 1. der zweite Elternteil mindestens drei Monate lang das Karenzgeld in Anspruch nimmt oder genommen hat, um die Dauer dieses Bezuges;
+§ 11. (1) Das Karenzgeld wird, soweit im folgenden nicht anderes bestimmt ist, im Höchstausmaß von 549 Tagen gewährt.
+(2) Die Anspruchsdauer gemäß Abs. 1 verlängert sich bis zu einem Höchstausmaß von 731 Tagen, wenn
+- 1. der zweite Elternteil mindestens drei Monate lang Karenzgeld in Anspruch nimmt oder genommen hat, um die Dauer dieses Bezuges;
 - 2. der zweite Elternteil durch Unterbringung in Anstaltspflege, schwere Erkrankung oder Tod verhindert ist, das Kind zu betreuen;
 - 3. der zweite Elternteil auf Grund einer schweren körperlichen, geistigen, psychischen oder Sinnesbehinderung außerstande ist, das Kind ohne fremde Hilfe zu betreuen.
+(3) Vom Höchstausmaß nach den Abs. 1 und 2 sind die Tage vom Tag der Geburt des Kindes bis zum Tag vor Beginn des Anspruches gemäß § 10 Abs. 1 Z 1 bis 3 oder Abs. 2 Z 1 bis 3 und Abs. 4 abzuziehen. Dadurch ergibt sich die höchstmögliche Bezugsdauer für einen bestimmten Elternteil und für beide Elternteile (Karenzgeldkonto).
+(4) Von der höchstmöglichen Bezugsdauer gemäß Abs. 3 können bis zu 183 Tage für den Verbrauch nach Vollendung des 18. Lebensmonates des Kindes aufgespart und unter der Voraussetzung eines Karenzurlaubes oder eines Anspruches auf Leistungen nach dem AlVG im Zeitraum bis zum Ablauf des siebenten Lebensjahres des Kindes und darüber hinaus bis drei Monate nach Schuleintritt des Kindes in Anspruch genommen werden. Bezieht ein Elternteil zumindest zeitweise Karenzgeld bei Teilzeitbeschäftigung oder wird ein Kind nach Ablauf des achtzehnten Lebensmonates, jedoch vor Vollendung des zweiten Lebensjahres an Kindes Statt angenommen oder in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen, so gilt dies für den Verbrauch nach Vollendung des zweiten Lebensjahres des Kindes. Wird ein Kind nach Ablauf des zweiten Lebensjahres, jedoch vor Ablauf des siebenten Lebensjahres des Kindes an Kindes Statt angenommen oder in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen, endet der Anspruch auf Karenzgeld sechs Monate nach der Adoption oder Übernahme in unentgeltliche Pflege.
+(5) Das Karenzgeld kann jeweils nur in Blöcken von mindestens drei Monaten, nach Vollendung des 18. Lebensmonates des Kindes von mindestens einem Monat, beansprucht werden. Die Anspruchsberechtigung für die Dauer der Verhinderung des anderen Elternteils gemäß § 6 und der Verbrauch eines kürzeren Restanspruches werden dadurch nicht berührt.
+(6) Für jeden Tag des vollen Karenzgeldbezuges durch einen Elternteil ist vom Karenzgeldkonto (Abs. 3) ein voller Tag, für jeden Tag des Karenzgeldbezuges bei Teilzeitbeschäftigung durch einen Elternteil ein halber Tag abzubuchen. Bei gleichzeitiger Inanspruchnahme des Karenzgeldes ist jeweils für jeden Elternteil der entsprechende Anteil an Tagen abzubuchen. Für jeden Tag des Ruhens des Karenzgeldes gemäß § 9 ist bei vollem Karenzgeldbezug ein voller und bei Karenzgeldbezug bei Teilzeitbeschäftigung ein halber Tag abzubuchen; dies gilt jedoch nicht, wenn ein Elternteil wegen der Verhinderung des anderen Elternteils Karenzgeld bezieht.
+(7) Bei einem neuen Anspruch auf Karenzgeld für ein weiteres Kind erhöht sich die höchstmögliche Bezugsdauer für einen Elternteil gemäß Abs. 3 um Restansprüche auf Karenzgeld für ältere Kinder im Ausmaß von jeweils höchstens 183 Tagen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12115474","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"§ 12","id":"NOR12117738","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Karenzgeld bei Teilzeitbeschäftigung**
-§ 12. (1) Für den Anspruch auf Karenzgeld bei Teilzeitbeschäftigung muß der betreffende Elternteil, wenn er nicht bereits Karenzgeld aus Anlaß der Geburt des Kindes, wegen der die Teilzeitbeschäftigung aufgenommen wird, bezogen hat, die Voraussetzungen gemäß § 2 oder § 5 erfüllen. Der Bezug von Karenzgeld bei Teilzeitbeschäftigung ist ausgeschlossen, wenn ein Elternteil das volle Karenzgeld gemäß § 7 oder nach dem KUG oder nach gleichartigen österreichischen Rechtsvorschriften bezieht.
-(2) Als Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen gelten eine Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG oder gleichartigen österreichischen Rechtsvorschriften sowie eine Teilzeitbeschäftigung (mehrere Teilzeitbeschäftigungen), deren Arbeitszeit insgesamt drei Fünftel der für die Beschäftigung maßgeblichen gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit nicht übersteigt, wenn das Entgelt aus der Teilzeitbeschäftigung (den Teilzeitbeschäftigungen) die Geringfügigkeitsgrenzen (§ 5 Abs. 2 ASVG) übersteigt. § 2 Abs. 2 Z 1 ist auf diese Teilzeitbeschäftigungen nicht anzuwenden.
-(3) Das Karenzgeld gemäß § 7 vermindert sich, gegebenenfalls für jeden Elternteil, um den Prozentsatz seiner Teilzeitbeschäftigung (der Summe seiner Teilzeitbeschäftigungen), gemessen an der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit. Jedem Elternteil gebühren höchstens 50 vH des Karenzgeldes gemäß § 7.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR12113736","since":"1997-07-01"} -->
-
-**Dauer des Karenzgeldanspruches bei Teilzeitbeschäftigung**
-§ 13. (1) Nimmt nur ein Elternteil im Anschluß an die Frist gemäß § 5 Abs. 1 MSchG eine Teilzeitbeschäftigung auf, so gebührt diesem das Karenzgeld für die Dauer der Teilzeitbeschäftigung, längstens jedoch bis zur Vollendung des dritten Lebensjahres des Kindes.
-(2) Nimmt nur ein Elternteil nach dem Ablauf des ersten Lebensjahres des Kindes eine Teilzeitbeschäftigung auf, so gebührt diesem das Karenzgeld für die Dauer der Teilzeitbeschäftigung, längstens jedoch bis zur Vollendung des zweiten Lebensjahres des Kindes.
-(3) Die Anspruchsdauer verlängert sich gemäß Abs. 1 längstens bis zur Vollendung des vierten und gemäß Abs. 2 längstens bis zur Vollendung des dritten Lebensjahres des Kindes, wenn der zweite Elternteil
-- 1. mindestens drei Monate lang das Karenzgeld in Anspruch nimmt oder genommen hat, um die Dauer dieses Bezuges;
-- 2. durch Anstaltspflege, schwere Erkrankung oder Tod verhindert ist, das Kind zu betreuen;
-- 3. auf Grund einer schweren körperlichen, geistigen, psychischen oder Sinnesbehinderung außerstande ist, das Kind ohne fremde Hilfe zu betreuen.
-(4) Nimmt nur ein Elternteil oder nehmen beide Elternteile nacheinander zu einem späteren Zeitpunkt im Laufe des ersten Lebensjahres (Abs. 1) oder des zweiten Lebensjahres (Abs. 2) des Kindes eine Teilzeitbeschäftigung auf, so vermindert sich das Höchstausmaß gemäß den Abs. 1 bis 3 um die Tage, an denen das volle Karenzgeld im ersten Lebensjahr (Abs. 1) bzw. im zweiten Lebensjahr (Abs. 2) gemäß § 7 bezogen wurde oder der Anspruch darauf gemäß § 9 geruht hat.
-(5) Nehmen beide Elternteile nebeneinander eine Teilzeitbeschäftigung auf, so gebührt beiden Elternteilen das Karenzgeld für die Dauer der Teilzeitbeschäftigung, längstens jedoch bis zur Vollendung des zweiten Lebensjahres des Kindes.
-(6) Hat ein Elternteil ein vermindertes Karenzgeld wegen Teilzeitbeschäftigung erhalten, ist aber die Teilzeitbeschäftigung ohne sein Verschulden beendet worden und hat er anschließend das volle Karenzgeld gemäß § 7 bezogen, so gebühren ihm danach, sofern kein Anspruch auf Arbeitslosengeld besteht, 50 vH des Karenzgeldes gemäß § 7 für die Dauer, die dem Bezugszeitraum des verminderten Karenzgeldes entspricht.
+§ 12. (1) Für den Anspruch auf Karenzgeld bei Teilzeitbeschäftigung muß der betreffende Elternteil, wenn er nicht bereits Karenzgeld aus Anlaß der Geburt des Kindes, wegen der die Teilzeitbeschäftigung aufgenommen wird, bezogen hat, die Voraussetzungen gemäß § 2 oder § 5 erfüllen. Der Bezug von Karenzgeld bei Teilzeitbeschäftigung ist ausgeschlossen, wenn ein Elternteil, außer bei Wechsel der Betreuung für längstens 31 Tage, Karenzgeld, Karenzurlaubsgeld nach dem KUG oder eine entsprechende Leistung nach gleichartigen österreichischen Rechtsvorschriften in voller Höhe bezieht.
+(2) Als Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen gelten eine Teilzeitbeschäftigung gemäß den §§ 15g und 15h MSchG oder den §§ 8 und 8a EKUG oder gleichartigen österreichischen Rechtsvorschriften sowie eine Teilzeitbeschäftigung (mehrere Teilzeitbeschäftigungen), deren Arbeitszeit insgesamt drei Fünftel der für die Beschäftigung maßgeblichen gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit nicht übersteigt, wenn das Entgelt aus der Teilzeitbeschäftigung (den Teilzeitbeschäftigungen) die Geringfügigkeitsgrenzen (§ 5 Abs. 2 ASVG) übersteigt. § 2 Abs. 2 Z 1 ist auf diese Teilzeitbeschäftigungen nicht anzuwenden.
+(3) Bei Karenzgeldbezug bei Teilzeitbeschäftigung gebühren, gegebenenfalls für jeden Elternteil, 50 vH des Karenzgeldes gemäß § 7.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12115538","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 14","id":"NOR12117739","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Abschnitt 3**
 **Teilzeitbeihilfe für unselbständig erwerbstätige Mütter**
-§ 14. (1) Anspruch auf Teilzeitbeihilfe haben Mütter, die mangels Erfüllung der Anwartschaft keinen Anspruch auf Karenzgeld haben, wenn infolge der Entbindung auf Grund eines Dienst(Ausbildungs-, Lehr-)verhältnisses ein Anspruch auf Wochengeld entstanden ist oder wegen Weiterzahlung der für Frauen im Ausbildungsdienst nach dem Heeresgebührengesetz 1992 (HGG 1992), BGBl. Nr. 422, vorgesehenen Bezüge kein solcher Anspruch entstanden ist.
-(2) Die Teilzeitbeihilfe gebührt in der halben Höhe des Karenzgeldes gemäß § 7. Die §§ 2 Abs. 2 Z 3, 10 Abs. 1 und 4 sowie 11 Abs. 1 gelten mit der Maßgabe, daß an die Stelle des Karenzgeldes die Teilzeitbeihilfe tritt.
+§ 14. (1) Anspruch auf Teilzeitbeihilfe hat eine Frau, die mangels Erfüllung der Anwartschaft keinen Anspruch auf Karenzgeld hat, wenn infolge der Entbindung auf Grund eines Dienst-, freien Dienst-, Ausbildungs- oder Lehrverhältnisses ein Anspruch auf Wochengeld entstanden ist oder wegen Weiterzahlung der für Frauen im Ausbildungsdienst nach dem Heeresgebührengesetz 1992 (HGG 1992), BGBl. Nr. 422, vorgesehenen Bezüge kein solcher Anspruch entstanden ist.
+(2) Die Teilzeitbeihilfe gebührt in der halben Höhe des Karenzgeldes gemäß § 7. Die §§ 2 Abs. 2 Z 3, 6, 10 Abs. 1 und 4 sowie 11 gelten mit der Maßgabe, daß an die Stelle des Karenzgeldes die Teilzeitbeihilfe und an die Stelle des vollen Karenzgeldbezuges der Teilzeitbeihilfebezug tritt.
 (3) Die Teilzeitbeihilfe ruht während des Aufenthaltes im Ausland unter den gemäß § 9 für das Karenzgeld geltenden Voraussetzungen.
 (4) Bei der Beurteilung des Anspruches des Vaters auf Karenzgeld gemäß § 5 steht die Teilzeitbeihilfe dem Anspruch der Mutter auf Karenzgeld gleich.
 
@@ -221,11 +219,12 @@ ASVG;
 (2) Voraussetzung für die Gewährung des Zuschusses ist, daß Karenzgeld oder Teilzeitbeihilfe für unselbständig erwerbstätige Mütter nach diesem Bundesgesetz oder Teilzeitbeihilfe nach dem BSVG oder nach dem GSVG zuerkannt worden ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12113739","since":"1997-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR12117740","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Alleinstehende**
 § 16. (1) Alleinstehende Elternteile sind Mütter oder Väter, die ledig, geschieden oder verwitwet sind und nicht unter § 18 fallen. Ferner gelten Mütter und Väter als alleinstehend, wenn der Ehepartner erwiesenermaßen für den Unterhalt des Kindes nicht sorgt.
 (2) Alleinstehende Elternteile haben nur Anspruch auf Zuschuß zum Karenzgeld oder zur Teilzeitbeihilfe, wenn sie eine Urkunde vorlegen, aus der der andere Elternteil des Kindes hervorgeht. In Ermangelung einer derartigen Urkunde haben sie eine entsprechende Erklärung abzugeben.
+(3) Alleinstehende Elternteile, die die Voraussetzungen gemäß Abs. 2 nicht erfüllen, haben dann Anspruch auf Zuschuß zum Karenzgeld oder zur Teilzeitbeihilfe, wenn sie sich selbst zur Rückzahlung des Zuschusses verpflichten.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12113740","since":"1997-07-01"} -->
@@ -254,10 +253,10 @@ ASVG;
 § 20. Der Zuschuß beträgt 82,20 S täglich, soweit im folgenden nicht anderes bestimmt ist.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12113744","since":"1997-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR12117741","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Teilzeitbeschäftigung**
-§ 21. Der Zuschuß bei Anspruch auf Karenzgeld bei Teilzeitbeschäftigung vermindert sich um den Prozentsatz der Teilzeitbeschäftigung (§ 12 Abs. 3).
+§ 21. Der Zuschuß bei Anspruch auf Karenzgeld bei Teilzeitbeschäftigung beträgt 50 vH des Zuschusses gemäß § 20.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12113745","since":"1997-07-01"} -->
@@ -402,7 +401,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (7) Wenn der Leistungsbezieher oder dessen Angehöriger (Lebensgefährte) keine Nachweise nach § 40 Abs. 5 und § 41 Abs. 2 vorlegt bzw. keine Erklärung nach § 40 Abs. 6 und § 41 Abs. 2 abgibt, so ist für den Leistungsbezieher kein geringfügiges Einkommen anzunehmen bzw. kein Anspruch des Leistungsbeziehers auf Zuschlag gegeben.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12116475","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 43","id":"NOR12116476","since":"2000-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
 
 **Abschnitt 9**
 **Krankenversicherung**
