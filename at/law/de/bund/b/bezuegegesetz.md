@@ -258,7 +258,7 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 
 ## Art. 4 § 28
-<!-- {"label":"Art. 4 § 28","id":"NOR12015081","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"Art. 4 § 28","id":"NOR12015082","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 28. (1) Den Hinterbliebenen eines Mitgliedes des Nationalrates oder des Bundesrates gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied des Nationalrates oder des Bundesrates am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
 (2) Auf die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge sind die §§ 14 Abs. 2 bis 4, 17 Abs. 1 bis 7, 18 Abs. 2 bis 4 und 19 des Pensionsgesetzes 1965 anzuwenden.
@@ -283,7 +283,7 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 § 30a. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
 
 ## Art. 4 § 31
-<!-- {"label":"Art. 4 § 31","id":"NOR12015083","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"Art. 4 § 31","id":"NOR12015084","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 31. Die §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2 und 5 bis 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 sind anzuwenden. § 43 Abs. 2 des Pensionsgesetzes 1965 ist mit der Maßgabe anzuwenden, daß der nach § 32 auszuzahlende Ruhebezug die Bemessungsgrundlage des Todesfallbeitrages bildet.
 
@@ -299,13 +299,13 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 5 § 34
-<!-- {"label":"Art. 5 § 34","id":"NOR12014372","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"Art. 5 § 34","id":"NOR12015085","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Artikel V
 § 34. (1) Dem Bundespräsidenten gebührt nach Beendigung seiner Amtstätigkeit, solange er weder eine öffentliche Amtstätigkeit ausübt noch einer Erwerbstätigkeit nachgeht, ein Ruhebezug im Ausmaß von 80 v. H. seines Bezuges.
 (2) Die Hinterbliebenen des Bundespräsidenten haben nach Maßgabe der Bestimmungen des § 28 Abs. 2 Anspruch auf Versorgungsbezüge.
 (3) Der Witwenversorgungsbezug beträgt 60 v. H., der Waisenversorgungsbezug für eine Halbwaise 12 v. H. und der Waisenversorgungsbezug für eine Vollwaise 30 v. H. des Ruhebezuges.
-(4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
+(4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
 (5) Auf die nach Abs. 1 bis 4 zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß anzuwenden.
 
 ## Art. 6
@@ -388,7 +388,7 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (2) Auf die Versorgungsbezüge der Witwe und der Waisen sind die Bestimmungen des § 38 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung bei der Witwe 60 v. H., bei einer Vollwaise 30 v. H. und bei einer Halbwaise 12 v. H. des Bezuges nach § 35 Abs. 2 zugrunde zu legen sind.
 
 ## Art. 6 § 44
-<!-- {"label":"Art. 6 § 44","id":"NOR12015087","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"Art. 6 § 44","id":"NOR12015088","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 44. (1) Auf die in diesem Artikel geregelte Versorgung sind die §§ 11, 13, 16 Abs. 1, 20 Abs. 2 und 5 bis 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 anzuwenden.
 (2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 38 auszuzahlende Ruhebezug zu bilden hat.
