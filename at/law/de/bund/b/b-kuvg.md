@@ -2441,6 +2441,16 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) § 159 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 in Verbindung mit § 460 Abs. 3a ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen.
 (3) § 159 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 in Verbindung mit § 460 Abs. 4a ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen; eine solche Neubestellung darf erst dann vorgenommen werden, wenn die bereits vor dem 1. Jänner 2004 bestellten ständigen StellvertreterInnen des (der) leitenden Angestellten und des leitenden Arztes (der leitenden Ärztin) aus ihrer Funktion ausgeschieden sind.
 
+## § 210
+<!-- {"label":"§ 210","id":"NOR40062258","since":"2004-12-31","amended_by":"BGBl. I Nr. 171/2004"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 171/2004 (32. Novelle)**
+§ 210. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2005 die §§ 1 Abs. 1 Z 17 lit. b sublit. cc, 2 Abs. 1 erster Satz und Abs. 2, 19 Abs. 1 Z 3, 26 Abs. 1 Z 3, 57 samt Überschrift, 86 samt Überschrift, 194 Abs. 2 und 203 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004;
+- 2. mit 1. Jänner 2008 § 60a in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004;
+- 3. rückwirkend mit 1. Oktober 2004 § 2 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004.
+(2) Die §§ 63 Abs. 3 und 69 Abs. 4 treten mit Ablauf des 31. Dezember 2005 außer Kraft.
+
 ## § 211
 <!-- {"label":"§ 211","id":"NOR40062240","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
 
