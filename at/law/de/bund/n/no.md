@@ -118,6 +118,11 @@ Papieren.
 
 § 100. Eine Ausfertigung, die den Vorschriften des § 99 nicht entspricht, hat nicht die Kraft einer öffentlichen Urkunde.
 
+## § 115
+<!-- {"label":"§ 115","id":"NOR40015771","since":"1969-03-01","amended_by":"BGBl. Nr. 65/1969"} -->
+
+§ 115. Der Notar hat das Geschäftsregister, wenn es vollgeschrieben ist, dem Präsidenten der Notariatskammer zu übergeben. Dieser hat es zu prüfen, die Behebung wahrgenommener Mängel nach Tunlichkeit selbst zu veranlassen oder an die Notariatskammer die geeigneten Anträge zu stellen. Er hat das Geschäftsregister am Schluß zu unterzeichnen und dem Notar auszufolgen.
+
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40015792","since":"1921-07-17","amended_by":"BGBl. Nr. 375/1921"} -->
 
