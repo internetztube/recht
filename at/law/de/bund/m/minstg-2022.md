@@ -23,6 +23,31 @@ language_status: "official"
 (4) Mitgliedstaat im Sinne dieses Bundesgesetzes ist ein anderer Mitgliedstaat der Europäischen Union.
 (5) Drittland im Sinne dieses Bundesgesetzes ist ein Gebiet außerhalb des Gebietes der Europäischen Gemeinschaft.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12054475","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+
+§ 2. (1) Mineralöl im Sinne dieses Bundesgesetzes sind:
+- 1. die Waren der Position 2706 der Kombinierten Nomenklatur;
+- 2. die Waren der Unterpositionen 2707 10 bis 2707 30, 2707 50, 2707 91 00, 2707 99 11 und 2707 99 19 der Kombinierten Nomenklatur;
+- 3. die Waren der Position 2709 der Kombinierten Nomenklatur;
+- 4. die Waren der Position 2710 der Kombinierten Nomenklatur;
+- 5. die Waren der Positionen 2711 und 2901 der Kombinierten Nomenklatur, einschließlich chemisch reines Methan und Propan, ausgenommen Erdgas;
+- 6. die Waren der Unterpositionen 2712 10, 2712 20 00 und 2712 90 31 bis 2712 90 90 der Kombinierten Nomenklatur;
+- 7. die Waren der Position 2715 der Kombinierten Nomenklatur;
+- 8. die Waren der Unterpositionen 2902 11 00, 2902 19 90, 2902 20 bis 2902 44 der Kombinierten Nomenklatur;
+- 9. die Waren der Unterpositionen 3403 11 00 und 3403 19 der Kombinierten Nomenklatur;
+- 10. die Waren der Position 3811 der Kombinierten Nomenklatur;
+- 11. die Waren der Position 3817 der Kombinierten Nomenklatur.
+(2) Kraftstoffe im Sinne dieses Bundesgesetzes sind alle im Abs. 1 nicht angeführten Waren, ausgenommen Erdgas, die als Treibstoff oder als Zusatz oder Verlängerungsmittel von Treibstoffen dienen.
+(3) Heizstoffe im Sinne dieses Bundesgesetzes sind alle im Abs. 1 nicht angeführten sonstigen Kohlenwasserstoffe, ausgenommen Kohle, Petrolkoks der Position 2713 der Kombinierten Nomenklatur, Torf oder andere vergleichbare feste Kohlenwasserstoffe oder Erdgas, die zum Verheizen dienen.
+(4) Biogene Stoffe im Sinne dieses Bundesgesetzes sind:
+- 1. pflanzliche Fette und Öle, auch chemisch modifiziert, des Kapitels 15 der Kombinierten Nomenklatur;
+- 2. aus den unter Z 1 bezeichneten Waren hergestellte Methylester der Position 3823 der Kombinierten Nomenklatur;
+- 3. durch alkoholische Gärung hergestellter Ethylalkohol der Position 2207 der Kombinierten Nomenklatur.
+(5) Flüssiggas im Sinne dieses Bundesgesetzes sind Waren der Unterposition 2711 10 der Kombinierten Nomenklatur.
+(6) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 (ABl. EG Nr. L 256 S. 1) in der Fassung des Anhangs der Verordnung (EWG) Nr. 2551/93 der Kommission vom 10. August 1993 (ABl. EG Nr. L 241 S. 1) und die zu ihrer Durchführung erlassenen Rechtsvorschriften.
+(7) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12053685","since":"1995-01-01"} -->
 
@@ -41,6 +66,32 @@ language_status: "official"
 (3) Die Mineralölsteuer für Heizstoffe beträgt 650 S für 1 000 l.
 (4) Die Mineralölsteuer für biogene Stoffe beträgt 180 S für 1 000 l.
 (5) Liter (1) im Sinne dieses Bundesgesetzes ist das Liter bei +15 ºC. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12054478","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+
+**Steuerbefreiungen**
+§ 4. (1) Von der Mineralölsteuer sind befreit:
+- 1. Mineralöl, das als Luftfahrtbetriebsstoff an Luftfahrtunternehmen für die gewerbsmäßige Beförderung von Personen oder Sachen aus Steuerlagern oder Zollagern abgegeben wird;
+- 2. Mineralöl, das als Schiffsbetriebsstoff an Schiffahrtunternehmen für die gewerbsmäßige Beförderung von Personen oder Sachen auf der Donau oder auf dem Bodensee aus Steuerlagern oder Zollagern abgegeben wird;
+- 3. Mineralöl, das für Zwecke der amtlichen Aufsicht oder sonstigen behördlichen Aufsicht entnommen wird;
+- 4. Mineralöl, das für Zwecke des Steuerlagers (§ 25 Abs. 2) untersucht und dabei verbraucht wird;
+- 5. Mineralöl, Kraftstoffe oder Heizstoffe,
+  - a) die zu Heizzwecken für Amtsräume oder zum Betrieb von Dienstfahrzeugen an im Steuergebiet befindliche diplomatische oder konsularische Vertretungen fremder Staaten gegenüber der Republik Österreich oder
+  - b) die an ausländische Diplomaten oder Berufskonsuln, die den in lit. a angeführten Vertretungen angehören, zum Betrieb ihrer Kraftfahrzeuge abgegeben werden, soweit Gegenseitigkeit gewährleistet ist;
+- 6. Flüssiggas und Methan, die zum Verheizen bestimmt sind, oder Flüssiggas, das als Treibstoff für im Ortslinienverkehr eingesetzte Kraftfahrzeuge verwendet wird. Ortslinienverkehr ist der zugelassene Verkehr auf Linien, deren Anfangs- und Endpunkte innerhalb desselben Gemeindegebietes oder innerhalb aneinandergrenzender Gemeindegebiete liegen und Haltestellen zum Ein- und Aussteigen nur innerhalb dieser Gemeindegebiete bestehen. Als Ortslinienverkehr gilt ferner der Verkehr auf Linien, die sich auch auf nicht unmittelbar aneinandergrenzende Gemeinden erstrecken, wenn diese zueinander im Verhältnis von Wohngemeinden zu Betriebsgemeinden stehen und die Gesamtstrecke der Kraftfahrlinie 25 km nicht übersteigt;
+- 7. Kraftstoffe, die aus biogenen Stoffen in Anlagen hergestellt werden, welche überwiegend der Selbstversorgung landwirtschaftlicher Betriebe dienen, soweit die Kraftstoffe ausschließlich in landwirtschaftlichen Betrieben verwendet werden;
+- 8. Mineralöl, das von Inhabern eines Herstellungsbetriebes (§ 26 Abs. 1) zur Aufrechterhaltung dieses Betriebes, jedoch nicht als Treibstoff in Beförderungsmitteln verwendet wird;
+- 9. Mineralöl der im § 3 Abs. 1 Z 1 bis 4 und Z 6 bezeichneten Art, das zu anderen Zwecken als zur Verwendung als Treibstoff oder zur Herstellung von Treibstoffen oder zum Verheizen oder zur Herstellung eines Mineralöls zum Verheizen verwendet werden soll, wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder in einem Steuerlager zu einem solchen Zweck verwendet wird;
+- 10. andere als die im § 3 Abs. 1 Z 1 bis 8 angeführten Mineralöle, die nicht als Treibstoff oder zur Herstellung von Treibstoffen oder zum Verheizen verwendet werden sollen;
+- 11. gasförmige Kohlenwasserstoffe, die bei der Verwertung von Abfällen aus der Verarbeitung landwirtschaftlicher Rohstoffe oder bei der Tierhaltung, bei der Lagerung von Abfällen oder bei der Abwasserreinigung anfallen und als Treibstoffe oder zum Verheizen verwendet werden;
+- 12. gebrauchte Mineralöle (Altöle), die entweder unmittelbar nach der Rückgewinnung oder nach einer Aufbereitung zum Verheizen verwendet werden.
+(2) Der Bundesminister für Finanzen wird ermächtigt, durch
+Verordnung
+- 1. im Falle der Einfuhr von Mineralöl, Kraftstoffen oder Heizstoffen deren Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen sie nach der Verordnung (EWG) Nr. 918/83 des Rates vom 28. März 1983 über das gemeinschaftliche System der Zollbefreiungen (ABl. EG Nr. L 105 S. 1) und anderen von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden können,
+- 2. die steuerfreie Verbringung von Mineralöl, Kraftstoffen oder Heizstoffen aus anderen Mitgliedstaaten in das Steuergebiet unter den Voraussetzungen zu regeln, unter denen eine steuerfreie Einfuhr nach Z 1 erlaubt ist,
+- 3. den steuerfreien Bezug von Mineralöl, Kraftstoffen oder Heizstoffen zur Durchführung zwischenstaatlicher Verträge zu regeln,
+- 4. die Mineralölsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12053687","since":"1995-01-01"} -->
@@ -267,6 +318,22 @@ Begriff
 - 1. sich in einem Steuerlager (Abs. 2) befindet oder
 - 2. nach §§ 30, 31 und 37 befördert wird.
 (2) Steuerlager im Sinne dieses Bundesgesetzes sind Herstellungsbetriebe oder Mineralöllager, soweit diesen eine Bewilligung nach § 27 oder § 29 erteilt worden ist, sowie in anderen Mitgliedstaaten gelegene Betriebe, die nach den Bestimmungen dieser Mitgliedstaaten als Steuerlager zugelassen sind.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12054489","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+
+**Herstellungsbetriebe, Begriff**
+§ 26. (1) Herstellungsbetriebe im Sinne dieses Bundesgesetzes sind im Steuergebiet gelegene Betriebe, in welchen Mineralöl gewonnen oder bearbeitet (hergestellt) wird. Ein Bearbeiten ist auch das Mischen von Mineralölen miteinander oder mit anderen Stoffen, wenn das Gemisch ein Mineralöl ist, es sei denn, das Mischen erfolgt in einem Mineralöllager oder bei der Verwendung von steuerfreiem Mineralöl in einem Verwendungsbetrieb.
+(2) Nicht als Mineralölgewinnung gilt das Gewinnen von Mineralöl
+- 1. in Vorrichtungen zur Reinigung oder Reinhaltung von Gewässern und in Wasseraufbereitungsanlagen,
+- 2. in Vorrichtungen zur Reinhaltung der Luft bei der Verladung von Mineralöl oder der Entgasung von Transportmitteln oder
+- 3. beim Reinigen von Putzstoffen, Arbeitskleidung oder Altpapier,
+wenn das Mineralöl nicht weiter bearbeitet und nicht zum Antrieb von Motoren oder zum Verheizen verwendet, aus dem Steuergebiet verbracht oder vernichtet wird.
+(3) Nicht als Mineralölherstellung gilt, sofern ein Betrieb nicht schon aus einem anderen Grund ein Mineralölherstellungsbetrieb ist,
+- 1. das Mischen von Mineralölen miteinander oder mit Kraftstoffen oder Heizstoffen, denn das Gemisch keinem höheren Steuersatz unterliegt als ein der Mineralölsteuer unterliegender Bestandteil oder das Gemisch vom Verbraucher oder bei der Abgabe an den Verbraucher hergestellt wird;
+- 2. das Beimischen von Schmierstoffen zu Mineralölen zur Herstellung von Zweitaktergemischen;
+- 3. das Beimischen von Kleinstmengen anderer Stoffe zum Verbessern oder zum Kennzeichnen von Mineralölen;
+- 4. ein Vorgang, bei dem gasförmige Kohlenwasserstoffe in einem nach § 4 Abs. 1 Z 11 befreiten Verfahren gewonnen werden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12053709","since":"1995-01-01"} -->
