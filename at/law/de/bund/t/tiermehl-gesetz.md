@@ -72,7 +72,7 @@ enthalten und für Tiere bestimmt sind, die nicht zur Nahrungsmittelproduktion g
 Ergänzungen zu und Abweichungen von Bestimmungen dieses Bundesgesetzes sowie andere Begleitmaßnahmen festzusetzen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40016922","since":"2001-03-07","amended_by":"BGBl. I Nr. 22/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40019343","since":"2002-01-01","amended_by":"BGBl. I Nr. 74/2001"} -->
 
 **Strafbestimmungen**
 § 8. Wer verarbeitete tierische Proteine
@@ -80,7 +80,7 @@ Ergänzungen zu und Abweichungen von Bestimmungen dieses Bundesgesetzes sowie an
 - 2. entgegen § 4 Abs. 1, 2 oder 4 in Verkehr bringt, handelt, aus Drittländern einführt oder in Drittländer ausführt,
 - 3. entgegen § 4 Abs. 3 herstellt,
 - 4. entgegen einer auf diesem Bundesgesetz beruhenden Verordnung in Verkehr bringt, handelt, aus Drittländern einführt, in Drittländer ausführt, herstellt, verfüttert oder verwendet,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde im Falle der Z 1 mit einer Geldstrafe bis zu 60 000 S und im Falle der Z 2, 3 und 4 mit einer Geldstrafe bis zu 100 000 S zu bestrafen. Der Versuch ist strafbar.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde im Falle der Z 1 mit einer Geldstrafe bis zu 4 360 € und im Falle der Z 2, 3 und 4 mit einer Geldstrafe bis zu 7 270 € zu bestrafen. Der Versuch ist strafbar.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40019344","since":"2001-07-11","amended_by":"BGBl. I Nr. 74/2001"} -->
