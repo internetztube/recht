@@ -1,0 +1,106 @@
+---
+title: "Familienlastenausgleichsgesetz 1967"
+short: "FLAG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 376/1967"
+source_id: "10008220"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Familienlastenausgleichsgesetz 1967
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12095367","since":"1968-01-01"} -->
+
+§ 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12095383","since":"1968-01-01"} -->
+
+§ 18. (1) Dienstgeber sind auf Antrag von der Auszahlungsverpflichtung zu befreien, wenn sie keine Möglichkeit haben, die ausgezahlten Beihilfen mit Abgabenschuldigkeiten zu verrechnen oder wenn die Auszahlung der Familienbeihilfe für sie mit erheblichen Härten verbunden wäre.
+(2) Über Anträge gemäß Abs. 1 entscheidet das nach § 43 zuständige Finanzamt.
+(3) Ist der Dienstgeber von der Auszahlungsverpflichtung befreit, ist die Familienbeihilfenkarte dem nach § 43 zuständigen Finanzamt zu übergeben.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12095384","since":"1968-01-01"} -->
+
+§ 19. Kommt der Dienstgeber seiner Auszahlungsverpflichtung nicht nach, ohne hievon befreit zu sein, ist die Familienbeihilfenkarte zur Auszahlung der rückständigen Familienbeihilfe dem nach § 43 zuständigen Finanzamt zur Auszahlung des Rückstandes zu übergeben.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12095387","since":"1968-01-01"} -->
+
+§ 22. (1) Den Dienstgebern und den auszahlenden Stellen sind die von ihnen ausgezahlten Familienbeihilfen aus Mitteln des Ausgleichsfonds für Familienbeihilfen (§ 39) zu ersetzen, sofern sie die ausgezahlten Familienbeihilfen nicht gemäß § 46 aus eigenen Mitteln zu tragen haben. Die Ersatzansprüche sind von den Dienstgebern und den auszahlenden Stellen ohne abgabenbehördliche Festsetzung selbst zu berechnen und bei dem nach § 43 zuständigen Finanzamt geltend zu machen. Die Ersatzansprüche sind so zu behandeln, als ob sie Abgaben wären.
+(2) Der Ersatzanspruch nach Abs. 1 verjährt in fünf Jahren, gerechnet vom Ende des Kalenderjahres, in dem die Familienbeihilfe ausgezahlt wurde.
+(3) Wer gemäß Abs. 1 Ersatz erhalten hat, ohne im entsprechenden Ausmaß Familienbeihilfe ausgezahlt zu haben, hat die zu Unrecht erhaltenen Beträge zurückzuzahlen. Wer Familienbeihilfe ohne Vorliegen einer Familienbeihilfenkarte oder über das nach den Eintragungen auf der Familienbeihilfenkarte gebührende Ausmaß oder ohne Vorliegen einer Auszahlungsverpflichtung ausgezahlt und ersetzt erhalten hat, hat die entsprechenden Beträge zurückzuzahlen.
+(4) Sofern in den vorstehenden Absätzen nicht anderes bestimmt ist, finden auf die Ersatzansprüche der Dienstgeber und auszahlenden Stellen sowie auf die Rückforderungsansprüche (Abs. 3) die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sinngemäß Anwendung.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12095388","since":"1968-01-01"} -->
+
+§ 23. Wer eine Familienbeihilfenkarte in Gewahrsam hat, hat die Familienbeihilfenkarte über Aufforderung eines Finanzamtes diesem vorzulegen. Sofern einer solchen Aufforderung nicht nachgekommen wird, hat das Finanzamt die Übergabe der Familienbeihilfenkarte mit Bescheid anzuordnen; gegen diesen Bescheid ist ein Rechtsmittel nicht zulässig.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12095393","since":"1968-01-01"} -->
+
+§ 28. Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Eingaben und Amtshandlungen sowie die Entscheidungen in diesen Verfahren sind von den Stempelgebühren sowie von den Gerichts- und Justizverwaltungsgebühren befreit.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12095394","since":"1968-01-01"} -->
+
+§ 29. (1) Eine Verwaltungsübertretung begeht und wird mit einer Geldstrafe bis zu 5000 S oder mit Arrest bis zu zwei Wochen bestraft:
+- a) wer vorsätzlich oder grob fahrlässig die gemäß § 25 vorgesehene Meldung nicht rechtzeitig erstattet und dadurch einen unrechtmäßigen Bezug von Familienbeihilfe bewirkt,
+- b) wer Familienbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht,
+- c) wer vorsätzlich oder grob fahrlässig Familienbeihilfe entgegen den Vorschriften dieses Bundesgesetzes auszahlt und hiefür Ersatzansprüche (§ 22) geltend macht,
+- d) wer als Dienstgeber zur Auszahlung der Familienbeihilfe verpflichtet ist und dieser Verpflichtung vorsätzlich oder grob fahrlässig nicht nachkommt,
+- e) wer vorsätzlich oder grob fahrlässig Ersatzansprüche (§ 22) geltend macht, ohne Familienbeihilfe im entsprechenden Ausmaß ausgezahlt zu haben,
+sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei besonders erschwerenden Umständen können beide Strafen nebeneinander verhängt werden.
+(2) Die Verjährungsfrist (§ 31 Verwaltungsstrafgesetz 1950) beträgt bei den im Abs. 1 angeführten Verwaltungsübertretungen drei Jahre.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12095444","since":"1968-01-01"} -->
+
+§ 44. (1) Der Beitrag von land- und forstwirtschaftlichen Betrieben ist
+- a) von allen land- und forstwirtschaftlichen Betrieben im Sinne des § 1 Abs. 2 Z. 1 des Grundsteuergesetzes 1955, BGBl. Nr. 149,
+- b) von Grundstücken im Sinne des § 1 Abs. 2 Z. 2 des Grundsteuergesetzes 1955, soweit es sich um unbebaute Grundstücke handelt, die nachhaltig land- und forstwirtschaftlich genutzt werden,
+im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundlage hinsichtlich der in lit. a angeführten Betriebe ist der für Zwecke der Grundsteuer ermittelte Meßbetrag. Hinsichtlich der in lit. b angeführten Grundstücke bildet die Beitragsgrundlage ein besonderer Meßbetrag, der sich nach den Vorschriften des Grundsteuergesetzes 1955 ergeben würde, wenn das Grundstück als land- und forstwirtschaftliches Vermögen im Sinne des Bewertungsgesetzes bewertet worden wäre.
+(2) Für die Erhebung des Beitrages gemäß Abs. 1 ist das Finanzamt zuständig, das für Zwecke der Grundsteuer den Meßbetrag festzusetzen hat; die Bestimmungen des Grundsteuergesetzes 1955 finden sinngemäß Anwendung. Die Beiträge sind von dem Grundstückeigentümer zu entrichten.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12095449","since":"1968-01-01"} -->
+
+**ABSCHNITT IV**
+**Übergangs- und Schlußbestimmungen**
+§ 47. (1) Ansprüche auf Kinderbeihilfe nach den Bestimmungen des Kinderbeihilfengesetzes, BGBl. Nr. 31/1950, auf Ergänzungsbeträge zur Kinderbeihilfe, Mütterbeihilfe und auf Familienbeihilfe nach den Bestimmungen des Bundesgesetzes vom 15. Dezember 1954, BGBl. Nr. 18/1955, für die Zeit vor Inkrafttreten dieses Bundesgesetzes sind – sofern sie bei Inkrafttreten dieses Bundesgesetzes noch nicht befriedigt worden sind – nach den Bestimmungen dieses Bundesgesetzes zu liquidieren. Beihilfenkarten, die nach den Bestimmungen des Bundesgesetzes vom 15. Dezember 1954, BGBl. Nr. 18/1955, ausgestellt wurden, gelten als Familienbeihilfenkarten nach diesem Bundesgesetz.
+(2) Anspruch auf Geburtenbeihilfe nach den Bestimmungen dieses Bundesgesetzes besteht auch für Geburten, die vor Inkrafttreten dieses Bundesgesetzes erfolgt sind, sofern die Antragsfrist gemäß § 34 Abs. 1 noch nicht abgelaufen ist. Ist nach den Bestimmungen des Bundesgesetzes vom 15. Dezember 1954, BGBl. Nr. 18/1955, Geburtenbeihilfe oder Säuglingsbeihilfe ausgezahlt worden, sind die ausgezahlten Beträge auf die nach den Bestimmungen dieses Bundesgesetzes zu gewährende Geburtenbeihilfe für dieselbe Geburt (für dasselbe Kind) anzurechnen.
+(3) Der Dienstgeberbeitrag (§ 41) nach diesem Bundesgesetz ist erstmals für die nach dem 31. Dezember 1967 ausgezahlten Löhne und Gehälter zu entrichten. Auf Zeiträume, die vor dem 1. Jänner 1968 gelegen sind, finden in bezug auf die Verpflichtung zur Entrichtung des Dienstgeberbeitrages die Bestimmungen des Kinderbeihilfengesetzes, BGBl. Nr. 31/1950, Anwendung.
+(4) Die Bestimmungen dieses Bundesgesetzes über die Ansprüche auf Ersatz ausgezahlter Familienbeihilfe gelten auch für die nach dem 31. Dezember 1967 nach den Bestimmungen des Kinderbeihilfengesetzes, BGBl. Nr. 31/1950, und des Bundesgesetzes vom 15. Dezember 1954, BGBl. Nr. 18/1955, ausgezahlten Kinderbeihilfen, Ergänzungsbeträge und Mütterbeihilfen; sie gelten ferner für die vor dem 1. Jänner 1968 ausgezahlten Kinderbeihilfen, Ergänzungsbeträge und Mütterbeihilfen insoweit, als nach den Bestimmungen des Bundesgesetzes vom 15. Dezember 1954, BGBl. Nr. 18/1955, ein Ersatzanspruch bestand und dieser noch nicht erfüllt worden ist.
+(5) § 22 Abs. 3 und 4 gilt sinngemäß auch für die vor dem 1. Jänner 1968 ersetzten (verrechneten) Kinderbeihilfen, Ergänzungsbeträge zur Kinderbeihilfe und Mütterbeihilfen.
+(6) § 26 gilt sinngemäß auch für die vor dem 1. Jänner 1968 zu Unrecht bezogenen Kinderbeihilfen, Ergänzungsbeträge zur Kinderbeihilfe, Familienbeihilfen und Mütterbeihilfen.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12095450","since":"1968-01-01"} -->
+
+§ 48. (1) Personen, die durch das Inkrafttreten dieses Bundesgesetzes den Anspruch auf Ernährungsbeihilfe (§ 14 Abs. 2 des Kinderbeihilfengesetzes, BGBl. Nr. 31/1950) verlieren, erhalten eine Abfertigung, deren Höhe sich nach dem Alter des Angehörigen bestimmt, für den die Beihilfe gewährt wurde. Die Abfertigung beträgt für Angehörige
+  - der Geburtsjahrgänge 1892 und früher 3.600 S,
+  - der Geburtsjahrgänge 1893 bis einschließlich 1902 5.400 S,
+  - der Geburtsjahrgänge 1903 bis einschließlich 1912 7.920 S,
+  - der Geburtsjahrgänge 1913 und später 10.800 S.
+(2) Der Aufwand an den nach Abs. 1 zu gewährenden Abfertigungen wird aus allgemeinen Bundesmitteln getragen.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12095451","since":"1968-01-01"} -->
+
+§ 49. (1) Es treten außer Kraft:
+- a) das Bundesgesetz vom 15. Dezember 1954, BGBl. Nr. 18/1955, in der Fassung der Bundesgesetze BGBl. Nr. 52/1956, BGBl. Nr. 265/1956, BGBl. Nr. 284/1957, BGBl. Nr. 97/1959, BGBl. Nr. 175/1959, BGBl. Nr. 239/1960, BGBl. Nr. 171/1961, BGBl. Nr. 171/1962, BGBl. Nr. 83/1963, BGBl. Nr. 251/1963, BGBl. Nr. 88/1965 und BGBl. Nr. 3/1967,
+- b) das Bundesgesetz vom 16. Dezember 1949, BGBl. Nr. 31/1950, in der Fassung der Bundesgesetze BGBl. Nr. 135/1950, BGBl. Nr. 215/1950, BGBl. Nr. 161/1951, BGBl. Nr. 104/1953, BGBl. Nr. 18/1955, BGBl. Nr. 265/1956, BGBl. Nr. 239/1960, BGBl. Nr. 251/1963, BGBl. Nr. 190/1964 und BGBl. Nr. 88/1965,
+- c) § 27 des Heeresgebührengesetzes, BGBl. Nr. 152/1956,
+- d) § 13 des Bundesgesetzes vom 15. Dezember 1960, BGBl. Nr. 311/1960.
+(2) Das Ernährungsbeihilfengesetz, BGBl. Nr. 217/1948, tritt nicht wieder in Kraft.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12095452","since":"1968-01-01"} -->
+
+§ 50. Dieses Bundesgesetz tritt am 1. Jänner 1968 in Kraft.
