@@ -175,11 +175,11 @@ Hiebei genügt es, wenn der Vorwurf zwar nicht den Eigentümer des Gegenstands, 
 (7) Der Wertersatz fließt dem Bund zu.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR12043051","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR12050700","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
 
 Ersatzfreiheitsstrafen.
 § 20. (1) Wird auf eine Geldstrafe oder auf Wertersatz erkannt, so ist zugleich die für den Fall der Uneinbringlichkeit an deren Stelle tretende Ersatzfreiheitsstrafe festzusetzen.
-(2) Die gemäß Abs. 1 an Stelle einer Geldstrafe und eines Wertersatzes festzusetzenden Ersatzfreiheitsstrafen dürfen das Höchstmaß von je einem Jahr nicht übersteigen. Bei Finanzvergehen, deren Ahndung nicht dem Gericht vorbehalten ist, dürfen die Ersatzfreiheitsstrafen das Höchstmaß von je drei Monaten nicht übersteigen.
+(2) Die gemäß Abs. 1 anstelle einer Geldstrafe und eines Wertersatzes festzusetzenden Ersatzfreiheitsstrafen dürfen bei Finanzvergehen, deren Ahndung dem Gericht vorbehalten ist, das Höchstmaß von je einem Jahr, bei Finanzvergehen, deren Ahndung in den Fällen des § 58 Abs. 2 lit. a dem Spruchsenat vorbehalten ist, das Höchstmaß von je drei Monaten und bei den übrigen Finanzvergehen das Höchstmaß von je sechs Wochen nicht übersteigen.
 
 ## Art. 1 § 21
 <!-- {"label":"Art. 1 § 21","id":"NOR12043052","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -608,12 +608,13 @@ A. Zuständigkeit.
 (2) Von einer Verbindung nach Abs. 1 kann abgesehen werden, wenn dies zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft eines Beschuldigten dienlich scheint.
 
 ## Art. 1 § 62
-<!-- {"label":"Art. 1 § 62","id":"NOR12050398","since":"1989-10-01","amended_by":"BGBl. Nr. 375/1989"} -->
+<!-- {"label":"Art. 1 § 62","id":"NOR12050701","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
 
 § 62. (1) Über Rechtsmittel entscheidet die Finanzlandesdirektion als Finanzstrafbehörde zweiter Instanz.
 (2) Die Durchführung der mündlichen Verhandlung und die Entscheidung über das Rechtsmittel obliegt einem Berufungssenat als Organ der Finanzstrafbehörde zweiter Instanz,
 - a) wenn das Rechtsmittel sich gegen ein Erkenntnis oder einen sonstigen Bescheid eines Spruchsenates richtet,
 - b) wenn der Beschuldigte oder ein Nebenbeteiligter dies in der Berufung oder in der Beschwerde gegen einen Bescheid gemäß § 149 Abs. 4 begehrt.
+(3) Die Entscheidung über die Beschwerde gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt obliegt dem Vorsitzenden des Berufungssenates, der über Rechtsmittel gegen Erkenntnisse oder sonstige Bescheide des Spruchsenates zu entscheiden hätte, dem gemäß § 58 Abs. 2 unter den dort genannten Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde.
 
 ## Art. 1 § 63
 <!-- {"label":"Art. 1 § 63","id":"NOR12043094","since":"1959-01-01"} -->
@@ -1329,16 +1330,15 @@ C. Inhalt des Erkenntnisses.
 (5) Nach Ablauf von drei Jahren, von der Rechtskraft der Entscheidung im vorangegangenen Verfahren an gerechnet, ist ein Antrag auf Durchführung des abgesonderten Verfahrens nicht mehr zulässig.
 
 ## Art. 1 § 150
-<!-- {"label":"Art. 1 § 150","id":"NOR12043180","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 150","id":"NOR12050702","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
 
-VII. Hauptstück.
-Ordentliche Rechtsmittel; Wiederaufnahme des Verfahrens,
-Wiedereinsetzung in den vorigen Stand.
+**VII. Hauptstück.**
+Ordentliche Rechtsmittel; Wiederaufnahme des Verfahrens, Wiedereinsetzung in den vorigen Stand.
 A. Ordentliche Rechtsmittel.
-1. Allgemeines.
-§ 150. (1) Rechtsmittel im Finanzstrafverfahren sind die Berufung und die Beschwerde.
-(2) Die Rechtsmittelfrist beträgt einen Monat. Sie beginnt mit der Zustellung des angefochtenen Erkenntnisses oder sonstigen Bescheides.
-(3) Das Rechtsmittel ist bei der Behörde einzubringen, die das angefochtene Erkenntnis (den Bescheid) erlassen hat. Das Rechtsmittel kann jedoch auch bei der zur Entscheidung über das Rechtsmittel zuständigen Finanzstrafbehörde zweiter Instanz eingebracht werden. Die Einbringung bei einer anderen Stelle gilt, sofern nicht § 140 Abs. 4 anzuwenden ist, nur dann als rechtzeitig, wenn das Rechtsmittel noch vor Ablauf der Rechtsmittelfrist einer der zuständigen Behörden zukommt.
+**1. Allgemeines.**
+§150. (1) Rechtsmittel im Finanzstrafverfahren sind die Berufung und die Beschwerde.
+(2) Die Rechtsmittelfrist beträgt einen Monat. Sie beginnt mit der Zustellung des angefochtenen Erkenntnisses oder sonstigen Bescheides, bei Beschwerden gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt mit deren Kenntnis, sofern der Beschwerdeführer aber durch den Verwaltungsakt behindert war, von seinem Beschwerderecht Gebrauch zu machen, ab dem Wegfall dieser Behinderung.
+(3) Das Rechtsmittel ist entweder bei der Behörde einzubringen, die das angefochtene Erkenntnis (den Bescheid) erlassen hat oder bei der zur Entscheidung über das Rechtsmittel zuständigen Finanzstrafbehörde zweiter Instanz. Dies gilt für Beschwerden gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt sinngemäß; solche Beschwerden können auch bei den Finanzstrafbehörden erster und zweiter Instanz eingebracht werden, in deren Bereich der angefochtene Verwaltungsakt gesetzt worden ist. Die Einbringung bei einer anderen Stelle gilt, sofern nicht §140 Abs.4 anzuwenden ist, nur dann als rechtzeitig, wenn das Rechtsmittel noch vor Ablauf der Rechtsmittelfrist einer der zuständigen Behörden zukommt.
 
 ## Art. 1 § 151
 <!-- {"label":"Art. 1 § 151","id":"NOR12043181","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -1350,21 +1350,28 @@ A. Ordentliche Rechtsmittel.
 (2) Die rechtzeitig eingebrachte Berufung hat aufschiebende Wirkung, ausgenommen in den Fällen der gemäß § 142 Abs. 1 wegen Fluchtgefahr verhängten Haft.
 
 ## Art. 1 § 152
-<!-- {"label":"Art. 1 § 152","id":"NOR12043182","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 152","id":"NOR12050703","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
 
-§ 152. (1) Gegen alle sonstigen im Finanzstrafverfahren ergehenden Bescheide ist, soweit nicht ein Rechtsmittel für unzulässig erklärt ist, als Rechtsmittel die Beschwerde zulässig. Gegen verfahrensregelnde Anordnungen ist ein abgesondertes Rechtsmittel versagt; sie können erst mit einem Rechtsmittel gegen das das Verfahren abschließende Erkenntnis (Bescheid) angefochten werden. Zur Erhebung der Beschwerde ist derjenige berechtigt, an den der angefochtene Bescheid ergangen ist.
+§ 152. (1) Gegen alle sonstigen im Finanzstrafverfahren ergehenden Bescheide sowie gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt ist, soweit nicht ein Rechtsmittel für unzulässig erklärt ist, als Rechtsmittel die Beschwerde zulässig. Gegen das Verfahren betreffende Anordnungen ist, soweit nicht ein Rechtsmittel für zulässig erklärt ist, ein abgesondertes Rechtsmittel nicht zulässig; sie können erst mit einem Rechtsmittel gegen das das Verfahren abschließende Erkenntnis (Bescheid) angefochten werden. Zur Erhebung der Beschwerde ist derjenige berechtigt, an den der angefochtene Bescheid ergangen ist oder der behauptet, durch die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt in seinen Rechten verletzt worden zu sein.
 (2) Der Beschwerde kommt eine aufschiebende Wirkung kraft Gesetzes nicht zu. Die Behörde, deren Bescheid angefochten wird, hat jedoch auf Antrag des Beschwerdeführers die aufschiebende Wirkung zuzuerkennen, wenn durch die Vollziehung des Bescheides ein nicht wieder gutzumachender Schaden eintreten würde und nicht öffentliche Rücksichten die sofortige Vollziehung gebieten. Gegen die Verweigerung der aufschiebenden Wirkung ist ein abgesondertes Rechtsmittel nicht zulässig; bei Bescheiden eines Spruchsenatsvorsitzenden entscheidet dieser über den Antrag.
 
 ## Art. 1 § 153
-<!-- {"label":"Art. 1 § 153","id":"NOR12043183","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 153","id":"NOR12050704","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
 
-§ 153. (1) Das Rechtsmittel muß enthalten:
+§ 153. (1) Das Rechtsmittel gegen Erkenntnisse (Bescheide) hat zu enthalten:
 - a) die Bezeichnung des Erkenntnisses (Bescheides), gegen das es sich richtet;
 - b) die Erklärung, in welchen Punkten das Erkenntnis (der Bescheid) angefochten wird;
 - c) die Erklärung, welche Änderungen beantragt werden;
 - d) eine Begründung;
 - e) wenn neue Tatsachen oder neue Beweismittel vorgebracht werden, deren Bezeichnung.
 (2) Berufungen des Amtsbeauftragten sind in so vielen Ausfertigungen einzubringen, daß auch jedem Beschuldigten und Nebenbeteiligten des Verfahrens eine Ausfertigung zugestellt werden kann.
+(3) Die Beschwerde gegen die Ausübung unmittelbarer finanzstrafbehördlicher Befehls- und Zwangsgewalt hat zu enthalten:
+- a) die Bezeichnung des angefochtenen Verwaltungsaktes;
+- b) soweit dies zumutbar ist, eine Angabe darüber, welches Organ den angefochtenen Verwaltungsakt gesetzt hat;
+- c) den Sachverhalt;
+- d) die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt;
+- e) das Begehren, den angefochtenen Verwaltungsakt für rechtswidrig zu erklären;
+- f) die Angaben, die zur Beurteilung der fristgerechten Einbringung der Beschwerde erforderlich sind.
 
 ## Art. 1 § 154
 <!-- {"label":"Art. 1 § 154","id":"NOR12043184","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -1410,21 +1417,21 @@ A. Ordentliche Rechtsmittel.
 (2) Über Beschwerden ist ohne mündliche Verhandlung zu entscheiden.
 
 ## Art. 1 § 161
-<!-- {"label":"Art. 1 § 161","id":"NOR12043191","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 161","id":"NOR12050705","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
 
-3. Rechtsmittelentscheidung.
-§ 161. (1) Die Finanzstrafbehörde zweiter Instanz hat, sofern das Rechtsmittel nicht gemäß § 156 zurückzuweisen oder das angefochtene Erkenntnis wegen Unzuständigkeit der Finanzstrafbehörde erster Instanz aufzuheben ist, grundsätzlich in der Sache selbst zu entscheiden. Sie ist berechtigt, sowohl im Spruch als auch hinsichtlich der Begründung der Rechtsmittelentscheidung ihre Anschauung an die Stelle jener der Finanzstrafbehörde erster Instanz zu setzen und demgemäß das angefochtene Erkenntnis (den Bescheid) abzuändern oder das Rechtsmittel als unbegründet abzuweisen.
+**3. Rechtsmittelentscheidung.**
+§ 161. (1) Die Finanzstrafbehörde zweiter Instanz hat, sofern das Rechtsmittel nicht gemäß § 156 zurückzuweisen ist, grundsätzlich in der Sache selbst zu entscheiden. Sie ist berechtigt, sowohl im Spruch als auch hinsichtlich der Begründung der Rechtsmittelentscheidung ihre Anschauung an die Stelle jener der Finanzstrafbehörde erster Instanz zu setzen und das angefochtene Erkenntnis (den Bescheid) abzuändern oder aufzuheben, den angefochtenen Verwaltungsakt für rechtswidrig zu erklären oder das Rechtsmittel als unbegründet abzuweisen.
 (2) Anerkennt die Finanzstrafbehörde zweiter Instanz das Eigentumsrecht eines Verfallsbeteiligten, so ist der Verfall aufzuheben und auf den vom Täter, von den anderen an der Tat Beteiligten und vom Hehler zu leistenden Wertersatz zu erkennen, wobei diesen Personen die Stellung eines Beschuldigten zukommt, auch wenn sie selbst kein Rechtsmittel erhoben haben; werden Pfand- oder Zurückbehaltungsrechte anerkannt, so ist gleichfalls auf Wertersatz zu erkennen.
 (3) Eine Änderung des Erkenntnisses zum Nachteil des Beschuldigten oder der Nebenbeteiligten ist nur bei Anfechtung durch den Amtsbeauftragten zulässig. Überzeugt sich die Finanzstrafbehörde zweiter Instanz aus Anlaß des Rechtsmittels, daß zum Nachteil eines anderen Beschuldigten oder Nebenbeteiligten, welcher kein Rechtsmittel eingebracht hat, das Gesetz unrichtig angewendet wurde, so hat sie so vorzugehen, als wäre auch von diesen Personen ein Rechtsmittel eingebracht worden.
 (4) Die Finanzstrafbehörde zweiter Instanz kann auch die Aufhebung des angefochtenen Erkenntnisses (Bescheides) unter Zurückverweisung der Sache an die Finanzstrafbehörde erster Instanz verfügen, wenn sie umfangreiche Ergänzungen des Untersuchungsverfahrens für erforderlich hält; die Finanzstrafbehörde erster Instanz ist im weiteren Verfahren an die im Aufhebungsbescheid niedergelegte Rechtsanschauung gebunden. Für das neue erstinstanzliche Erkenntnis gelten die Abs. 2 und 3 sinngemäß.
 
 ## Art. 1 § 162
-<!-- {"label":"Art. 1 § 162","id":"NOR12043192","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 162","id":"NOR12050706","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
 
 § 162. (1) Die Rechtsmittelentscheidung hat zu enthalten:
 - a) die Bezeichnung der Finanzstrafbehörde zweiter Instanz; wenn eine mündliche Verhandlung stattgefunden hat, die Namen des Verhandlungsleiters und des Schriftführers; bei Entscheidungen eines Berufungssenates auch die Namen der Senatsmitglieder und des Amtsbeauftragten;
 - b) Vor- und Zunamen des Rechtsmittelwerbers; den Namen seines Verteidigers (Bevollmächtigten);
-- c) die Bezeichnung der angefochtenen Entscheidung;
+- c) die Bezeichnung der angefochtenen Entscheidung oder des sonstigen angefochtenen Verwaltungsaktes,
 - d) den Spruch;
 - e) die Begründung;
 - f) die Rechtsmittelbelehrung und die Zahlungsaufforderung;
@@ -1530,15 +1537,16 @@ C. Besondere Bestimmungen.
 (2) Im Zollgrenzbezirk für verfallen erklärte Sachen, die raschem Verderben unterliegen, sind von Organen der Zollgrenzdienststellen auf kurzem Weg bestmöglich zu verwerten.
 
 ## Art. 1 § 175
-<!-- {"label":"Art. 1 § 175","id":"NOR12043205","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 175","id":"NOR12050707","since":"1991-01-01","amended_by":"BGBl. Nr. 465/1990"} -->
 
 IX. Hauptstück.
 Vollzug der Freiheitsstrafen (Ersatzfreiheitsstrafen).
-§ 175. (1) Die Freiheitsstrafen sind in den gerichtlichen Gefangenenhäusern zu vollziehen. Soweit dieses Bundesgesetz nicht besondere Bestimmungen enthält, sind für den Vollzug die Bestimmungen des Strafvollzugsgesetzes über den Vollzug von Freiheitsstrafen, deren Strafzeit ein Jahr nicht übersteigt, mit folgender Maßgabe sinngemäß anzuwenden:
-- a) § 31 Abs. 2, § 45 Abs. 1, § 115, § 132 Abs. 4 und § 149 Abs. 1 und 4 des Strafvollzugsgesetzes sind nicht anzuwenden;
-- b) soweit Häftlinge eine Arbeitsvergütung zu erhalten haben, ist sie ihnen zur Gänze als Hausgeld (§ 54 Abs. 2 des Strafvollzugsgesetzes) gutzuschreiben.
-(2) Ist eine Freiheitsstrafe zu vollziehen, so hat die Finanzstrafbehörde erster Instanz den rechtskräftig Bestraften schriftlich aufzufordern, die Strafe binnen einem Monat nach der Zustellung der Aufforderung anzutreten. Die Aufforderung hat die Bezeichnung des zuständigen gerichtlichen Gefangenenhauses (§ 9 des Strafvollzugsgesetzes) und die Androhung zu enthalten, daß der Bestrafte im Falle seines Ausbleibens vorgeführt wird. Kommt der Bestrafte dieser Aufforderung nicht nach, so hat ihn die Finanzstrafbehörde durch Anwendung unmittelbaren Zwanges zum Strafantritt vorführen zu lassen; sie ist berechtigt, hiebei die Unterstützung der Organe des öffentlichen Sicherheitsdienstes in Anspruch zu nehmen. An Stelle der Aufforderung zum Strafantritt ist die sofortige Vorführung zu veranlassen, wenn Fluchtgefahr (§ 86 Abs. 1 lit. a und Abs. 2) besteht.
-(3) Die Finanzstrafbehörde hat zugleich das Gericht, bei dem das für den Strafvollzug zuständige Gefangenenhaus eingerichtet ist, um den Vollzug der Freiheitsstrafe zu ersuchen. Das Gericht hat den Vollzug anzuordnen und das Gefangenenhaus hievon zu verständigen. Die Anordnung des Strafvollzuges steht einem Einzelrichter zu.
+§ 175. (1) Die Freiheitsstrafen sind in den gerichtlichen Gefangenenhäusern und in den Strafvollzugsanstalten zu vollziehen. Der Vollzug in einer Strafvollzugsanstalt ist jedoch nur in unmittelbarem Anschluß an eine gerichtliche Freiheitsstrafe und mit Zustimmung des Bestraften zulässig. Soweit dieses Bundesgesetz nicht besondere Bestimmungen enthält, sind für den Vollzug die Bestimmungen des Strafvollzugsgesetzes über den Vollzug von Freiheitsstrafen, deren Strafzeit ein Jahr nicht übersteigt, mit folgender Maßgabe sinngemäß anzuwenden, soweit dies nicht zu Anlaß und Dauer der Freiheitsstrafe außer Verhältnis steht:
+- a) §§ 31 Abs. 2, 32 Abs. 5, 6 und 7, 45 Abs. 1, 54 Abs. 4, 115, 127, 128, 132 Abs.4 und 149 Abs. 1 und 4 des Strafvollzugsgesetzes sind nicht anzuwenden;
+- b) soweit Häftlinge eine Arbeitsvergütung zu erhalten haben, ist sie ihnen zur Gänze als Hausgeld (§ 54 Abs. 2 des Strafvollzugsgesetzes) gutzuschreiben;
+- c) wird eine Freiheitsstrafe in einer Strafvollzugsanstalt vollzogen, so bleiben die im Strafvollzug gewährten Vergünstigungen und Lockerungen auch für den Vollzug der Freiheitsstrafe aufrecht.
+(2) Ist eine Freiheitsstrafe zu vollziehen, so hat die Finanzstrafbehörde erster Instanz den auf freiem Fuß befindlichen rechtskräftig Bestraften schriftlich aufzufordern, die Strafe binnen einem Monat nach der Zustellung der Aufforderung anzutreten. Die Aufforderung hat die Bezeichnung des zuständigen gerichtlichen Gefangenenhauses (§ 9 des Strafvollzugsgesetzes) und die Androhung zu enthalten, daß der Bestrafte im Falle seines Ausbleibens vorgeführt wird. Kommt der Bestrafte dieser Aufforderung nicht nach, so hat ihn die Finanzstrafbehörde durch Anwendung unmittelbaren Zwanges zum Strafantritt vorführen zu lassen; sie ist berechtigt, hiebei die Unterstützung der Organe des öffentlichen Sicherheitsdienstes in Anspruch zu nehmen. An Stelle der Aufforderung zum Strafantritt ist die sofortige Vorführung zu veranlassen, wenn Fluchtgefahr (§ 86 Abs. 1 lit. a und Abs. 2) besteht.
+(3) Die Finanzstrafbehörde hat zugleich den Leiter des zuständigen gerichtlichen Gefangenenhauses oder der Strafvollzugsanstalt um den Vollzug der Freiheitsstrafe zu ersuchen.
 (4) Eine gemäß § 142 Abs. 1 verhängte Haft ist beim Strafvollzug zu berücksichtigen.
 (5) Personen, die eine Freiheitsstrafe verbüßen, dürfen sich angemessen beschäftigen. Mit ihrer Zustimmung dürfen sie zu einer ihren Fähigkeiten und Kenntnissen entsprechenden Tätigkeit herangezogen werden.
 (6) Wird gegen die Verhängung einer Freiheitsstrafe Beschwerde an den Verfassungsgerichtshof oder an den Verwaltungsgerichtshof eingebracht, so ist mit dem Vollzug dieser Strafe bis zur Entscheidung des Gerichtshofes zuzuwarten, es sei denn, daß Fluchtgefahr (§ 86 Abs. 1 lit. a und Abs. 2) besteht.
