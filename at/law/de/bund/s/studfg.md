@@ -324,6 +324,16 @@ Studienerfolg an Konservatorien
 - 3. nach dem dritten Ausbildungsjahr durch die Vorlage einer Bestätigung der Direktion, aus der hervorgeht, daß die Leistungen des Studierenden nicht unter dem Durchschnitt liegen.
 (2) Ein günstiger Studienerfolg liegt auch nicht vor, wenn ein Studierender ein Ausbildungsjahr wiederholt oder wegen Nichterreichens des Ausbildungszieles gemäß § 17 Abs. 3 MTD-Gesetz vom weiteren Besuch der Einrichtung ausgeschlossen wurde.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR12125514","since":"1994-09-01"} -->
+
+**Studienerfolg an Hebammenakademien**
+§ 25a. (1) An Hebammenakademien ist der Nachweis des günstigen Studienerfolges zu erbringen:
+- 1. im ersten Ausbildungsjahr durch den Nachweis der Aufnahme als Studierender gemäß § 29 des Bundesgesetzes über den Hebammenberuf (Hebammengesetz – HebG), BGBl. Nr. 310/1994;
+- 2. im zweiten und dritten Ausbildungsjahr durch die Vorlage einer Bestätigung der Direktion über die Ablegung der Einzelprüfungen, deren Notendurchschnitt nicht schlechter als 2,5 sein darf;
+- 3. nach dem dritten Ausbildungsjahr durch die Vorlage einer Bestätigung der Direktion, aus der hervorgeht, daß die Leistungen des Studierenden nicht unter dem Durchschnitt liegen.
+(2) Ein günstiger Studienerfolg liegt auch nicht vor, wenn ein Studierender ein Ausbildungsjahr wiederholt oder wegen Nichterreichung des Ausbildungszieles gemäß § 31 Abs. 1 HebG vom weiteren Besuch der Einrichtung ausgeschlossen wurde.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12125515","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
 
