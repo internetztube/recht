@@ -1,0 +1,334 @@
+---
+title: "Burgenländisches Bezügegesetz"
+short: "BEZUEGEGESETZ"
+type: "landesrecht"
+first_published: "LGBl. Nr. 14/1973"
+source_id: "10000099"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Burgenländisches Bezügegesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG40012380","since":"1972-07-01"} -->
+
+**Abschnitt I**
+**Artikel I**
+**§ 1**
+Den Mitgliedern des Landtages und der Landesregierung - mit Ausnahme des Landeshauptmannes - gebühren Bezüge und Sonderzahlungen.
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG40012381","since":"1972-07-01"} -->
+
+**§ 2**
+(1) Die Bezüge sind im voraus am Anfang eines jeden Monates, und zwar beginnend mit dem Monat, in dem die Angelobung geleistet wird, auszuzahlen.
+(2) Mit dem Ausscheiden aus der Funktion erlischt der Bezugsanspruch.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG40012382","since":"1972-07-01"} -->
+
+**Artikel II**
+**§ 3**
+Der Bezug eines Mitgliedes des Landtages entspricht 50 v.H. des jeweiligen Gehaltes eines Landesbeamten des Dienststandes der Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen.
+
+## § 4
+<!-- {"label":"§ 4","id":"LBG40012383","since":"1972-07-01"} -->
+
+**§ 4**
+Der Bezug des Landeshauptmannstellvertreters beträgt 180 v.H., der eines Landesrates 162 v.H. des Bezuges eines Landesbeamten des Dienststandes der Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen.
+
+## § 5
+<!-- {"label":"§ 5","id":"LBG40012384","since":"1972-07-01"} -->
+
+**§ 5**
+(1) Der Bezug der Präsidenten des Landtages erhöht sich für die Dauer ihrer Amtstätigkeit um eine Amtszulage, die für den Präsidenten 90 v.H., für den 2. Präsidenten 54 v.H. und für den 3. Präsidenten 45 v.H. des ihnen gebührenden Bezuges (§ 3) beträgt; der Bezug der Obmänner der Klubs (im Falle der Bestellung eines geschäftsführenden Klubobmannes nur dessen Bezug) erhöht sich für die Dauer ihrer Amtstätigkeit um eine Amtszulage, die 45 v.H. des ihnen gebührenden Bezuges (§ 3) beträgt.
+(2) Die Amtszulage gebührt den Präsidenten des Landtages von dem Monat an, in dem sie gewählt werden, den Obmännern der Klubs von dem Monat ihrer Bestellung an.
+
+## § 6
+<!-- {"label":"§ 6","id":"LBG40012385","since":"1972-07-01"} -->
+
+**§ 6**
+(1) Dem Landeshauptmann und den übrigen Mitgliedern der Landesregierung gebührt für außerordentliche Auslagen eine Vergütung im Ausmaß von 25 v.H. des jeweiligen Gehaltes eines Landesbeamten des Dienststandes der Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen.
+(2) Den Präsidenten des Landtages gebührt für außerordentliche Auslagen gleichfalls eine Vergütung. Diese beträgt für den Präsidenten 15 v.H., für den 2. und 3. Präsidenten 7,5 v.H. des jeweiligen Gehaltes eines Landesbeamten des Dienststandes der Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen.
+(3) Die Vergütungen gem. Abs. 1 und 2 gebühren zwölfmal jährlich.
+
+## § 7
+<!-- {"label":"§ 7","id":"LBG40012386","since":"1972-07-01"} -->
+
+**§ 7**
+(1) Der Landeshauptmannstellvertreter und die Landesräte erleiden, wenn sie Bedienstete einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds sind, deren Dienstrecht hinsichtlich Gesetzgebung in die Kompetenz des Landes fällt, als solche in ihrer dienst- und besoldungsrechtlichen Stellung keine Einbuße. Ihr Diensteinkommen, ihre Ruhe- oder Versorgungsgenüsse werden jedoch, solange sie einen im § 4 bezeichneten Bezug erhalten, so weit stillgelegt, als sie nicht einen Bezug auf Grund dieses Gesetzes übersteigen. Die Zeit der Stillegung ist für die Bemessung des Ruhe- oder Versorgungsgenusses ohne Leistung eines Pensionsbeitrages anrechenbar. Eine bestehende Sozialversicherung wird durch die Stillegung nicht berührt.
+(2) Beim Landeshauptmannstellvertreter und bei Landesräten, die Bedienstete (Empfänger eines Ruhe- oder Versorgungsgenusses) einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds sind, deren Dienstrecht hinsichtlich Gesetzgebung nicht in die Kompetenz des Landes fällt, verringert sich der im § 4 genannte Bezug um ihr Nettodiensteinkommen (um ihren Nettoruhe- oder Nettoversorgungsgenuß), soweit nicht in den für sie geltenden Dienstrechtsvorschriften die Stillegung des Diensteinkommens (Ruhe- bzw. Versorgungsgenusses) für den Fall vorgesehen ist, daß sie einen im § 4 genannten Bezug erhalten. Unter dem Nettodiensteinkommen (Nettoruhe-, Nettoversorgungsgenuß) sind die steuerpflichtigen Einkünfte aus Dienstverhältnissen im Sinne des ersten Satzes (der steuerpflichtige Ruhe-, Versorgungsgenuß), vermindert um die darauf entfallende Lohnsteuer, einschließlich der Beiträge und der Sonderabgabe vom Einkommen, zu verstehen.
+(3) Die Bestimmungen der Abs. 1 und 2 sowie des § 4 gelten sinngemäß auch für die im Art. 38 des Landesverfassungsgesetzes vom 15. Jänner 1926, LGBl. Nr. 3, über die Verfassung des Burgenlandes (L.-VG.) genannten Personen.
+(4) Auf einen Bediensteten einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds, dessen Dienstrecht hinsichtlich Gesetzgebung in die Kompetenz des Landes fällt, sind die Bestimmungen des Abs. 1 auch dann anzuwenden, wenn er Landeshauptmann, Mitglied der Bundesregierung, Staatssekretär, Präsident oder Vizepräsident des Rechnungshofes oder Mitglied einer anderen Landesregierung ist.
+
+## § 8
+<!-- {"label":"§ 8","id":"LBG40012387","since":"1972-07-01"} -->
+
+**§ 8**
+Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der für die landesbeamten jeweils geltenden Fassung sinngemäß.
+
+## § 9
+<!-- {"label":"§ 9","id":"LBG40012388","since":"1972-07-01"} -->
+
+**§ 9**
+(1) Die Mitglieder der Landesregierung haben einen monatlichen Pensionsbeitrag in der Höhe von 5 v.H., der Landeshauptmannstellvertreter und die Landesräte einen solchen in der Höhe von 7 v.H. des Bezuges und der Sonderzahlungen zu entrichten.
+(2) Werden als Mitglied des Nationalrates oder Bundesrates oder eines anderen Landtages verbrachte Zeiten gemäß § 19 Abs. 2 lit. b eingerechnet, so sind nachträglich 5 v.H. der erhaltenen Entschädigung samt Sonderzahlungen als Beitrag zu leisten.
+
+## § 10
+<!-- {"label":"§ 10","id":"LBG40012389","since":"1972-07-01"} -->
+
+**§ 10**
+(1) Der Landeshauptmannstellvertreter und die Landesräte erhalten, wenn sie ununterbrochen mindestens sechs Monate im Amt waren, für die Dauer von drei Monaten, wenn sie ununterbrochen mindestens ein Jahr im Amt waren, für die Dauer von sechs Monaten, wenn sie aber ununterbrochen mindestens drei Jahre im Amt waren, für die Dauer eines Jahres nach Beendigung ihrer Amtstätigkeit den ihnen im Monat des Ausscheidens gebührenden Bezug. Sie erhalten diesen Bezug für die Dauer von sechs statt drei Monaten bzw. von einem Jahr statt sechs Monaten, wenn nicht mindestens ein Jahr nach Beendigung ihrer Amtstätigkeit ein Ruhebezug anfällt (§ 32 Abs. 1). Ein Ausscheiden aus dem Amt unter Betrauung mit der Fortführung der Verwaltung (Art. 38 L.-VG., LGBl. Nr. 3/1936,) gilt nicht als Unterbrechung der Amtstätigkeit. § 7 Abs. 1 und 2 findet sinngemäß Anwendung.
+(2) Die Mitglieder des Landtages erhalten nach Beendigung der Funktionsausübung eine einmalige Entschädigung. Diese Entschädigung beträgt, wenn sie während einer Gesetzgebungsperiode die Funktion ausübten, das Dreifache, wenn sie während zweier aufeinanderfolgender Gesetzgebungsperioden die Funktion ausübten, das Sechsfache, wenn sie aber während dreier aufeinanderfolgender Gesetzgebungsperioden die Funktion ausübten, das Zwölffache des Ihnen im Monat des Ausscheidens gebührenden Bezuges. Die Entschädigung beträgt statt des Dreifachen bzw. Sechsfachen das Sechsfache bzw. Zwölffache, wenn das Mitglied ausscheidet, ohne daß mindestens ein Jahr nach dem Ausscheiden ein Ruhebezug anfällt (§ 21 Abs. 1).
+(3) Der Bemessung der Entschädigung nach Abs. 2 ist eine Gesetzgebungsperiode nur dann zugrundezulegen, wenn das Mitglied des Landtages während dieser Gesetzgebungsperiode mindestens sechs Monate dem Landtag angehört hat.
+(4) Scheidet ein Mitglied des Landtages durch Tod aus seiner Funktion aus, so sind die nach Abs. 2 zustehenden Bezüge im Ausmaß von 50 v.H. an die Verlassenschaft anzuweisen.
+
+## § 11
+<!-- {"label":"§ 11","id":"LBG40012390","since":"1972-07-01"} -->
+
+**Artikel III**
+**§ 11**
+Für die in diesem Gesetz geregelten Bezüge gilt - unbeschadet der Bestimmung des § 2 - auch der Monat als ganzer, in den der Beginn oder das Ende der Amtswirksamkeit fällt.
+
+## § 12
+<!-- {"label":"§ 12","id":"LBG40012391","since":"1972-07-01"} -->
+
+**§ 12**
+(1) Gebühren nach diesem Gesetz für denselben kalendermäßigen Zeitraum mehrere Bezüge, so wird nur einer, und zwar der jeweils höhere Bezug, ausgezahlt.
+(2) Bestünden nach diesem Gesetz nebeneinander Ansprüche auf Fortzahlung des Bezuges nach § 10 Abs. 1 und auf eine einmalige Entschädigung nach § 10 Abs. 2, so gebührt lediglich der sich aus dem höheren Anspruch ergebende Betrag.
+
+## § 13
+<!-- {"label":"§ 13","id":"LBG40012392","since":"1972-07-01"} -->
+
+**§ 13**
+Dem Landeshauptmannstellvertreter und den Landesräten gebührt ein Dienstwagen. Wird ihnen ein Dienstwagen nicht zur Verfügung gestellt, so ist ihnen eine Entschädigung zu gewähren. Diese Entschädigung richtet sich nach den mit der Beistellung verbundenen Betriebskosten. Die Entschädigung gebührt zwölfmal jährlich.
+
+## § 14
+<!-- {"label":"§ 14","id":"LBG40012393","since":"1972-07-01"} -->
+
+**§ 14**
+Den Mitgliedern des Landtages gebührt als Ersatz der Reiseauslagen, die ihnen bei Ausübung ihres Mandates erwachsen, eine für die Bemessung des Ruhebezuges nicht anrechenbare Reisezulage. Diese beträgt bei einem Wohnsitz in den Freistädten Eisenstadt und Rust und in den politischen Bezirken Eisenstadt-Umgebung und Mattersburg 15 v.H., in den politischen Bezirken Neusiedl am See und Oberpullendorf 17,5 v.H., und in den politischen Bezirken Oberwart, Güssing und Jennersdorf 20 v.H. des Bezuges eines Landesbeamten der Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen. Die Reisezulage gebührt zwölfmal jährlich.
+
+## § 15
+<!-- {"label":"§ 15","id":"LBG40012394","since":"1972-07-01"} -->
+
+**§ 15**
+(1) Das Ausmaß der Vergütungen für Dienstreisen des Landeshauptmannes und der übrigen Mitglieder der Landesregierung richtet sich nach den Vorschriften für die Landesbeamten. Sie sind dabei den Landesbeamten der Dienstklasse IX gleichzuhalten.
+(2) Abs. 1 findet auf Dienstreisen insoweit keine Anwendung, als ihre Kosten, vom Land unmittelbar getragen werden.
+(3) Auf Dienstreisen des Landeshauptmannes, für die ein Vergütungsanspruch gegenüber dem Bund besteht, findet abs. 1 keine Anwendung.
+
+## § 16
+<!-- {"label":"§ 16","id":"LBG40012395","since":"1972-07-01"} -->
+
+**§ 16**
+Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Gesetzes zukommenden Bezüge und sonstigen Gebühren nicht verzichten.
+
+## § 17
+<!-- {"label":"§ 17","id":"LBG40012396","since":"1972-07-01"} -->
+
+**§ 17**
+§ 6 Abs. 3 und § 7 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der für die Landesbeamten jeweils geltenden Fassung finden sinngemäß Anwendung.
+
+## § 18
+<!-- {"label":"§ 18","id":"LBG40012397","since":"1972-07-01"} -->
+
+**Abschnitt II**
+**Artikel IV**
+**§ 18**
+(1) Einem Mitglied des Landtages gebührt nach Maßgabe der folgenden Bestimmungen auf Antrag ein monatlicher Ruhebezug, wenn die ruhebezugsfähige Gesamtzeit (§ 19 Abs. 2) mindestens 10 Jahre beträgt.
+(2) § 8 des Pensionsgesetzes 1965, BGBl. Nr. 340, in der für die Landesbeamten jeweils geltenden Fassung ist mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der Dienstunfähigkeit die Unfähigkeit zur weiteren Funktionsübung und an die Stelle der ruhegenußfähigen Gesamtdienstzeit die ruhebezugsfähige Gesamtzeit zu treten hat.
+
+## § 19
+<!-- {"label":"§ 19","id":"LBG40012417","since":"1972-07-01"} -->
+
+**§ 19**
+(1) Der Ruhebezug wird auf der Grundlage des gemäß § 3 festgelegten Bezuges sowie einer allfälligen amtszulage für die vor dem Ausscheiden innegehabte letzte Funktion (§ 5 Abs. 1) und der ruhebezugsfähigen Gesamtzeit ermittelt.
+(2) Die ruhebezugsfähige Gesamtzeit setzt sich zusammen aus
+- a) der Zeit der Funktionsausübung als Mitglied des Landtages,
+- b) der Zeit der Funktionsausübung als Mitglied des Nationalrates, Bundesrates oder eines anderen landtages, wenn für diese Zeit ein Beitrag von 5 v.H. der für diese Zeit erhaltenen Entschädigungen geleistet wird,
+- c) der nach Abs. 3 angerechneten Zeit,
+- d) den nach Abs. 4 angerechneten Zeiten,
+- e) den nach Abs. 5 zugerechneten Zeiträumen.
+Eine mehrfache Berücksichtigung ein und denselben Zeitraumes ist unzulässig.
+(3) Die Zeit von 1934 bis 1945 ist zur Gänze anzurechnen, wenn das Mitglied des Landtages im Jahre 1934 Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den Wahlen im Jahre 1945 neuerlich als Mitglied des Nationalrates oder des Landtages gewählt bzw. von einem neugewählten Landtag in den Bundesrat entsendet wurde.
+(4) Zeiten, die ein Mitglied des Landtages vor der Funktionsausübung als Landeshauptmann und als sonstiges Mitglied der Landesregierung zurückgelegt hat, sind, wenn sie keinen Anspruch auf Ruhebezug nach den Bestimmungen des Artikels VI des Bundesgesetzes vom 9. Juli 1972, BGBl. Nr. 273, bzw. des Artikels V begründen, auf antrag für die Bemessung des Ruhebezuges nach diesem Artikel anzurechnen.
+(5) Die Bestimmungen des § 9 Abs. 1, 2 und 4 bis 6 des Pensionsgesetzes 1965 in der für die landesbeamten jeweils geltenden Fassung sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der ruhegenußfähigen Gesamtdienstzeit die Zeit der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
+(6) Die ruhebezugsfähige Gesamtzeit nach Abs. 2 ist unter Anwendung der Bestimmungen des § 6 Abs. 3 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung in vollen Jahren auszudrücken.
+
+## § 20
+<!-- {"label":"§ 20","id":"LBG40012418","since":"1972-07-01"} -->
+
+**§ 20**
+(1) Der Ruhebezug beträgt bei einer ruhebezugsfähigen Gesamtzeit von zehn Jahren 50 v.H. des Bezuges nach § 19 Abs. 1. Er erhöht sich für jedes weitere Jahr um 3 v.H. dieses Bezuges
+(2) Der Ruhebezug darf 80 v.H. des Bezuges nicht übersteigen.
+
+## § 21
+<!-- {"label":"§ 21","id":"LBG40012419","since":"1972-07-01"} -->
+
+**§ 21**
+(1) Der Ruhebezug gebührt dem Mitglied des Landtages von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 55. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
+(2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebühr der Ruhebzug von dem der Einbringung des Antrages folgenden Monatsersten an.
+
+## § 22
+<!-- {"label":"§ 22","id":"LBG40012420","since":"1972-07-01"} -->
+
+**§ 22**
+(1) Den Hinterbliebenen eines Mitgliedes des Landtages gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied des Landtages am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
+(2) Für die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge gelten im übrigen die Bestimmungen der §§ 14 Abs. 2 bis 4, 17 Abs. 1 bis 7, 18 Abs. 2 bis 4 und 19 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sinngemäß.
+(3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes des Landtages folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antrages folgenden Monatsersten an.
+
+## § 23
+<!-- {"label":"§ 23","id":"LBG40012421","since":"1972-07-01"} -->
+
+**§ 23**
+(1) Der Witwenversorgungsbezug beträgt 60 v.H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht, mindestens aber 42 v.H. des vollen Ruhebezuges nach § 20 Abs. 2.
+(2) Der Waisenversorgungsbezug beträgt
+- a) für jede Halbwaise 12 v.H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtheit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht, mindesten aber 8,4 v.H. des vollen Ruhebezuges nach § 20 Abs. 2,
+- b) für jede Vollwaise 30 v.H. des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht, mindestens aber 21 v.H. des vollen Ruhebezuges nach § 20 Abs. 2.
+
+## § 24
+<!-- {"label":"§ 24","id":"LBG40012422","since":"1972-07-01"} -->
+
+**§ 24**
+Hat ein Mitglied des Landtages, das im Jahre 1934 dieser Körperschaft angehört hat, infolge politischer oder rassischer Verfolgung (§ 1 des Opferfürsorgegesetzes) den Tod gefunden, so gebühren seinen Hinterbliebenen Versorgungsbezüge unter voller Anrechnung der Zeit vom Ausscheiden aus der Körperschaft im Jahre 1934 bis zum 26. April 1945.
+
+## § 25
+<!-- {"label":"§ 25","id":"LBG40012423","since":"1972-07-01"} -->
+
+**§ 25**
+Die Bestimmungen der §§ 11, 13, 16 Abs1, 20 Abs. 1, 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sind sinngemäß anzuwenden.
+
+## § 26
+<!-- {"label":"§ 26","id":"LBG40012424","since":"1972-07-01"} -->
+
+**§ 26**
+Auf den Ruhe-(Versorgungs-)bezug nach diesem Artikel sind gleichartige Leistungen des Bundes oder eines Landes, die auf die gleichen Zeiten entfallen, die bei der Ermittlung des Ruhe-(Versorgungs-)bezuges berücksichtigt worden sind, anzurechnen.
+
+## § 27
+<!-- {"label":"§ 27","id":"LBG40012425","since":"1972-07-01"} -->
+
+**§ 27**
+(1) Wird ein ehemaliges Mitglied des Landtages, das keinen Anspruch auf einen Ruhebezug erlangt hat, in den Nationalrat oder in einen anderen Landtag gewählt oder in den Bundesrat entsendet, so hat das Land Burgenland auf Antrag des Mitgliedes die nach § 9 geleisteten Beiträge dem Bund oder dem anderen Land zu überweisen. Diese Überwiesung hat jedoch nur dann zu erfolgen, wenn auf Grund der in Betracht kommenden bundes- oder landesgesetzlichen Bestimmungen Mitglieder des Nationalrates, des Bundesrates oder des anderen Landtages Beiträge von mindestens 5 v.H. zu leisten haben.
+(2) Zeiträume der früheren Funktionsausübung als Mitglied des Bgld. Landtages, für die Beiträge dem Bund oder einem anderen Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied es Bgld. Landtages nur dann bei der Ermittlung des Ruhe-(-Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Land Burgenland vom Bund oder dem anderen Land rückerstattet werden.
+
+## § 28
+<!-- {"label":"§ 28","id":"LBG40012398","since":"1972-07-01"} -->
+
+**Artikel V**
+**§ 28**
+(1) Den Mitgliedern der Landesregierung - mit Ausnahme des Landeshauptmannes - gebühren nach Maßgabe der folgenden Bestimmungen auf Antrag monatliche Ruhebezüge, wenn ihre Funktionsdauer in einer oder in mehreren Funktionen unter Berücksichtigung des Abs. 3 zusammen wenigstens sieben Jahre betragen hat.
+(2) Der Ruhebezug wird auf der Grundlage des gemäß § 4 festgelegten Bezuges und der Funktionsdauer unter Berücksichtigung der Absätze 3 bis 5 und des § 29 ermittelt. Hat das Mitglied der Landesregierung mehrere Funktionen ausgeübt, so ist die mit dem höchsten Bezuge verbundene Funktion maßgebend.
+(3) Zeiten, die ein Mitglied der Landesregierung als Mitglied des Bgld. Landtages zurückgelegt hat, sind sowohl für die Begründung des Anspruches auf Ruhebezug als auch für die Bemessung des Ruhebezuges den Zeiten der Funktionsausübung als Mitglied der Landesregierung im Sinne des Abs. 1 zuzurechnen; hiebei ist jedes Jahr der Funktionsausübung als einer der Präsidenten des Landtages sechs Monaten und jedes Jahr der Funktionsausübung als sonstiges Mitglied des Landtages vier Monaten der Ausübung der im Abs. 1 genannten Funktionen gleichzuhalten. Für die Begründung des Anspruches auf Ruhebezug sind solche Zeiten nur bis zu einem Ausmaß von zwei Jahren anrechenbar.
+(4) Eine Zurechnung nach Abs. 3 hat nur zu erfolgen, soweit sie zur Erreichung des vollen Ruhebezuges erforderlich ist.
+(5) Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
+
+## § 29
+<!-- {"label":"§ 29","id":"LBG40012399","since":"1972-07-01"} -->
+
+**§ 29**
+(1) Wird ein Mitglied der Landesregierung (§ 28 Abs. 1) während der Ausübung seiner Funktion durch Krankheit oder Unfall zur weiteren Funktionsausübung unfähig und beträgt die Funktionsdauer unter Berücksichtigung der Bestimmungen des § 28 Abs. 3 bis 5 noch nicht sieben Jahre, dann ist es so zu behandeln, als ob es eine Funktionsdauer von sieben Jahren aufzuweisen hätte.
+(2) Die Bestimmungen des § 9 Abs. 1, 2 und 4 bis 6 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der ruhegenußfähigen Landesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
+
+## § 30
+<!-- {"label":"§ 30","id":"LBG40012400","since":"1972-07-01"} -->
+
+**§ 30**
+Der Ruhebezug beträgt nach Vollendung des siebenten Jahres der Funktionsdauer 50 v.H. des Bezuges nach § 28 Abs. 2 und erhöht sich für jedes weitere Jahr der Funktionsdauer um 5 v.H. dieses Bezuges. Der Ruhebezug darf 80 v.H. des Bezuges nach § 28 Abs. 2 nicht übersteigen.
+
+## § 31
+<!-- {"label":"§ 31","id":"LBG40012401","since":"1972-07-01"} -->
+
+**§ 31**
+Besteht neben dem Anspruch auf Ruhebezug nach § 28 ein Anspruch auf
+- a) einen Bezug nach § 3 in Verbindung mit § 5 Abs. 1,
+- b) einen Ruhebezug nach § 18,
+- c) Zuwendungen, die für die Tätigkeit als Mitglied der Bundesregierung, als Landeshauptmann oder als Mitglied einer anderen Landesregierung, aus Bundes- oder Landesmitteln gewährt werden,
+- d) ein Diensteinkommen oder einen Ruhe-(Versorgungs-)bezug (ausgenommen eine Hilflosenzulage) aus einem Dienstverhältnis zu einer Gebietskörperschaft, zu einem Fonds, zu einer Stiftung oder zu einer Anstalt, die von Organen einer Gebietskörperschaft oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaft bestellt sind,
+- e) ein Einkommen oder einen Ruhegenuß aus der Tätigkeit als Mitglied des Vorstandes oder als Geschäftsführer von Unternehmungen, die Gesellschaften, Unternehmungen oder Betriebe zum Gegenstand haben, die vom Verstaatlichungsgesetz, BGBl. Nr. 168/1946, oder vom zweiten Verstaatlichungsgesetz, BGBl. Nr. 81/1947, erfaßt sind, oder von sonstigen Unternehmungen, bei denen oberste Organe der Vollziehung des Bundes einschließlich der Bundesregierung bzw. oberste Organe der Vollziehung des Landes einschließlich der Landesregierung hinsichtlich von Gesellschaftsorganen ein Bestellungs- oder Bestätigungsrecht ausüben oder an denen der Bund oder das Land Burgenland mit wenigstens 50 v.H. beteiligt ist, sowie aus der Tätigkeit als Mitglied des Generalrates der Österreichischen Nationalbank,
+- f) Vergütungen aus der Tätigkeit als Mitglied des Aufsichtsrates von Unternehmungen der in lit. e) genannten Art, wobei jedoch die Mitgliedschaft zu zwei Aufsichtsräten außer Betracht bleibt,
+- g) wiederkehrende Geldleistungen aus der gesetzlichen Pensions- und Unfallversicherung (ausgenommen ein Hilflosenzuschuß und Pensionsleistungen auf Grund einer freiwilligen Höherversicherung),
+- h) einen außerordentlichen Versorgungsgenuß, der im Hinblick auf die Ausübung einer der im § 28 Abs. 1 und 3 genannten Funktionen gewährt wurde,
+so ist der Ruhegenuß nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a) bis h) genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
+
+## § 32
+<!-- {"label":"§ 32","id":"LBG40012402","since":"1972-07-01"} -->
+
+**§ 32**
+(1) Der Ruhebezug gebührt dem Mitglied der Landesregierung von dem dem Ausscheiden aus der Funktion oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
+(2) Für die Monate, für die die Weiterzahlung des Bezuges nach § 10 Abs. 1 vorgesehen ist, gebühren keine Ruhebezüge, es sei denn, daß das Mitglied der Landesregierung die Erklärung abgibt, den Ruhebezug an Stelle des Bezuges beziehen zu wollen.
+(3) Wird der Antrag später als drei Monate nach dem sich aus den Absätzen 1 und 2 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
+
+## § 33
+<!-- {"label":"§ 33","id":"LBG40012403","since":"1972-07-01"} -->
+
+**§ 33**
+Zeiten, während welcher eine im Artikel 38 L.-VG., LGBl. Nr. 3/1926, genannte Person mit der Fortführung der Verwaltung betraut war, sind wie Zeiten der Ausübung der entsprechenden Funktion zu behandeln.
+
+## § 34
+<!-- {"label":"§ 34","id":"LBG40012404","since":"1972-07-01"} -->
+
+**§ 34**
+(1) Wird der Empfänger eines Ruhebezuges neuerlich zum Mitglied der Landesregierung gewählt, so erlischt der Ruhebezug mit Ablauf des Monates, der dem Beginn des Anspruches auf den Bezug vorangeht.
+(2) Scheidet ein Mitglied der Landesregierung aus seiner Funktion aus, so ist der Ruhebezug im Sinne des § 30 neu zu bemessen.
+(3) Wird der Empfänger eines Ruhebezuges zu einem der Präsidenten des Landtages gewählt oder ist er Mitglied des Landtages, so ist der Ruhebezug nach dem Ausscheiden aus der Funktion unter Berücksichtigung der Funktionsdauer im Sinne des § 28 Abs. 3 und 4 neu zu bemessen.
+
+## § 35
+<!-- {"label":"§ 35","id":"LBG40012405","since":"1972-07-01"} -->
+
+**§ 35**
+(1) Den Hinterbliebenen eines Mitgliedes der Landesregierung (§ 28 Abs. 1) gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied der Landesregierung am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
+(2) Die Bestimmungen des § 22 Abs. 2 und 3 gelten entsprechend.
+
+## § 36
+<!-- {"label":"§ 36","id":"LBG40012406","since":"1972-07-01"} -->
+
+**§ 36**
+(1) Der Witwenversorgungsbezug beträgt 60 v.H., der Waisenversorgungsbezug für Halbwaise 12 v.H. und der Waisenversorgungsbezug für eine Vollwaise 30 v.H. des Ruhebezuges des Mitgliedes der Landesregierung.
+(2) Auf die Versorgungsbezüge der Witwe und der Waisen sind die Bestimmungen des § 31 sinngemäß mit der Maßgabe anzuwenden, daß der im § 31 vorgesehenen Vergleichsberechnung bei der Witwe 60 v.H., bei einer Vollwaise 30 v.H. und bei einer Halbwaise 12 v.H. des Bezuges nach § 28 Abs. 2 zugrunde zu legen sind.
+
+## § 37
+<!-- {"label":"§ 37","id":"LBG40012407","since":"1972-07-01"} -->
+
+**§ 37**
+(1) Bei der in diesem Artikel geregelten Versorgung sind die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sinngemäß anzuwenden.
+(2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat.
+
+## § 38
+<!-- {"label":"§ 38","id":"LBG40012408","since":"1972-07-01"} -->
+
+**Abschnitt III**
+**Artikel VI**
+**Übergangsbestimmungen**
+**§ 38**
+(1) Dieses Gesetz tritt am 1. Juli 1972 in Kraft. In diesem Zeitpunkt tritt das Gesetz vom 25. November 1960, LGBl. Nr. 3/1961, über die Bezüge der Mitglieder des Landtages in der Fassung des Gesetzes LGBl. Nr. 29/1965 mit Ausnahme des § 10 und des § 11 Abs. 2, das Gesetz vom 13. Juli 1956, LGBl. Nr. 9, über die Bezüge bestimmter oberster Organe der Vollziehung des Landes in der Fassung der Gesetze LGBl. Nr. 6/1961, LGBl. Nr. 28/1965 und LGBl. Nr. 27/1970, unbeschadet der Bestimmungen des Abs. 2, und das Gesetz vom 23. Juli 1965, LGBl. Nr. 30, betreffend die Ruhebezüge der Mitglieder der Landesregierung, außer Kraft.
+(2) Die Bestimmungen der §§ 1, 3 Abs. 1, 7 und 8 des Gesetzes vom 13. Juli 1956, LGBl. Nr. 9, in der Fassung des Gesetzes LGBl. Nr. 27/1970, finden hinsichtlich der im § 28 Abs. 1 dieses Gesetzes genannten Personen weiterhin Anwendung.
+
+## § 39
+<!-- {"label":"§ 39","id":"LBG40012409","since":"1972-07-01"} -->
+
+**§ 39**
+Für die im § 1 genannten obersten Organe sind die ab dem Inkrafttreten dieses Gesetzes gebührenden Bezüge auf Grund der Bestimmungen der §§ 3 bis 5 neu festzusetzen.
+
+## § 40
+<!-- {"label":"§ 40","id":"LBG40012410","since":"1972-07-01"} -->
+
+**§ 40**
+(1) Den in den §§ 18 Abs. 1 und 28 Abs. 1 genannten Personen und deren Hinterbliebenen, die im Zeitpunkt des Inkrafttretens dieses Gesetzes Anspruch auf laufende Zuwendungen oder Ruhe-(Versorgungs-)bezüge nach den bisherigen Bestimmungen gehabt haben, gebühren Ruhe-(Versorgungs-)bezüge nach den Bestimmungen des Abschnittes II dieses Gesetzes. Für diese Personen gelten folgende besonderen Bestimmungen:
+Die Ruhebezüge gebühren auch vor Vollendung des 55. Lebensjahres. Der für die Bemessung des Ruhebezuges maßgebende Hundertsatz ist unter Zugrundelegung der der bisherigen Ermittlung zugrunde gelegten Funktionsdauer (Dauer der Amtswirksamkeit) unter Berücksichtigung der Bestimmungen des § 19 Abs. 2 bis 6 bzw. des § 28 Abs. 3 bis 5 nach § 20 bzw. § 30 neu zu berechnen. Auf Ruhebezüge der im § 28 Abs. 1 genannten Personen und auf Versorgungsbezüge deren Hinterbliebener finden die Bestimmungen des § 31 lit. d, e und g keine Anwendung.
+(2) Auf Ruhebezüge der im § 28 Abs. 1 genannten Personen, die am 31. Dezember 1972 ihre Funktion ausüben und zu diesem Zeitpunkt im Falle ihres Ausscheidens aus der Funktion Anspruch auf Ruhebezüge nach den bisherigen Bestimmungen hätten und auf Versorgungsbezüge deren Hinterbliebener finden die Bestimmungen des § 31 lit. d, e und g ebenfalls keine Anwendung.
+
+## § 41
+<!-- {"label":"§ 41","id":"LBG40012411","since":"1972-07-01"} -->
+
+**§ 41**
+(1) Personen, die vor Inkrafttreten dieses Gesetzes aus der Funktion ausgeschieden sind und nach den bisherigen Bestimmungen keinen Anspruch auf laufende Zuwendung oder Ruhebezug gehabt haben, erwerben durch das Inkrafttreten dieses Gesetzes keinen Anspruch auf Ruhebezug. Entsprechendes gilt für Versorgungsbezüge. Die Bestimmungen des § 10 und der Artikel IV und V sind nur anzuwenden, wenn das Organ nach Inkrafttreten dieses Gesetzes ausscheidet.
+(2) Mitglieder des Landtages, die vor Inkrafttreten dieses Gesetzes aus der Funktion ausgeschieden sind und nach den bisherigen Bestimmungen nur deshalb keinen Anspruch auf laufende Zuwendung gehabt haben, weil sie das 60. Lebensjahr noch nicht vollendet haben, gebühren auf Antrag Ruhebezüge nach den Bestimmungen des Artikels IV dieses Gesetzes. Hat das ehemalige Mitglied des Landtages im Zeitpunkt des Inkrafttretens dieses Gesetzes das 55. Lebensjahr bereits vollendet, so gebühren die Ruhebezüge ab dem Zeitpunkt des Inkrafttretens dieses Gesetzes, wenn der Antrag bis 30. Juni 1973 gestellt wird. Ansonsten gebühren die Ruhebezüge von dem auf die Antragstellung folgenden Monatsersten an, frühestens jedoch von dem auf die Vollendung des 55. Lebensjahres folgenden Monatsersten an.
+
+## § 42
+<!-- {"label":"§ 42","id":"LBG40012412","since":"1972-07-01"} -->
+
+**§ 42**
+Personen, denen auf Grund dieses Gesetzes keine Ruhe-(Versorgungs-)bezüge gebühren, weil sie einen Anspruch auf Ruhe-(Versorgungs-)bezüge nach dem Bundesgesetz vom 9. Juli 1972, BGBl. Nr. 273, erworben haben, haben die seit 1. Juli 1972 auf Grund des Gesetzes vom 23. Juli 1965, LGBl. Nr. 30, ihnen ausbezahlten Ruhe-(Versorgungs-)bezüge dem Land zurückzuzahlen. Die Zurückzahlungsverpflichtung entfällt, wenn die Person vor dem Zeitpunkt der Beschlußfassung dieses Gesetzes verstorben ist.
