@@ -36,8 +36,9 @@ language_status: "official"
 § 4. (1) Der Ersatz jener Aufwendungen des Bundes, die durch eine technische Alarmanlage zur Sicherung von Eigentum oder Vermögen verursacht wurden, ohne daß eine Gefahr bestanden hat, beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizei- oder Gendarmeriedienststelle ausgestattet sind, sowie bei Telefonwählgeräten 2 500 S, bei sonstigen Anlagen 1 000 S.
 (2) Der Aufwandsersatz beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizei- oder Gendarmeriedienststelle ausgestattet sind, sowie bei Telefonwählgeräten 1 500 S, sofern die Alarmanlage der nächsten Polizei- oder Gendarmeriedienststelle gemeldet wurde und, sofern die Behörde eine automationsunterstützte Verarbeitung personenbezogener Daten für Verständigungen im Alarmfall beabsichtigt, der zu Verständigende und derjenige, dessen Eigentum oder Vermögen geschützt wird, einer solchen Verarbeitung zustimmen.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12067138","since":"1998-07-17","amended_by":"BGBl. II Nr. 230/1998"} -->
+## § 6
+<!-- {"label":"§ 6","id":"NOR40006873","since":"2000-04-21","amended_by":"BGBl. II Nr. 114/2000"} -->
 
-§ 5. (1) Diese Verordnung tritt mit 1. August 1996 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Inneres über die Festsetzung von Pauschalbeträgen als Kostenersatz bei Fehlalarmen (Fehlalarmkostenersatz-Verordnung), BGBl. Nr. 295/1996, außer Kraft.
+§ 6. (1) Diese Verordnung tritt mit 1. August 1996 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Inneres über die Festsetzung von Pauschalbeträgen als Kostenersatz bei Fehlalarmen (Fehlalarmkostenersatz-Verordnung), BGBl. Nr. 295/1996, außer Kraft.
 (2) § 2 in der Fassung der Verordnung BGBl. II Nr. 230/1998 tritt mit 20. Juli 1998 in Kraft.
+(3) Der Titel der Verordnung und § 5 in der Fassung der Verordnung BGBl. II Nr. 114/2000, treten mit 1. Mai 2000 in Kraft.
