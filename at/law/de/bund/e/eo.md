@@ -416,13 +416,13 @@ der Execution.
 (2) Außerdem ist die Execution einzuschränken, wenn sie in größerem Umfange vollzogen wurde, als zur Erzielung vollständiger Befriedigung des Gläubigers nothwendig ist. Der Entscheidung über einen darauf gerichteten Antrag hat eine Einvernehmung des betreibenden Gläubigers voranzugehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40041558","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 42","id":"NOR40058038","since":"2004-11-19","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 §. 42.
 (1) Die Aufschiebung (Hemmung) der Execution kann auf Antrag angeordnet werden:
 - 1. wenn eine Klage auf Ungiltig- oder Unwirksamerklärung oder auf Aufhebung eines der im §. 1 angeführten, einer bewilligten Execution zugrunde liegenden Executionstitels erhoben wird;
 - 2. wenn in Bezug auf einen der im §. 1 angeführten Executionstitel die Wiederaufnahme des Verfahrens oder die Wiedereinsetzung in den vorigen Stand begehrt oder wenn die Aufhebung eines Schiedsspruches (§. 1 Z 16) im Klagewege beantragt wird;
-- 2a. wenn gegen das der Exekution zu Grunde liegende Berufungsurteil außerordentliche Revision (§ 505 Abs. 3 ZPO) erhoben worden ist;
+- 2a. wenn gegen das der Exekution zu Grunde liegende Berufungsurteil außerordentliche Revision (§ 505 Abs. 4 ZPO) erhoben worden ist;
 - 3. wenn gemäß § 39 Abs. 1 Z 2 bis 4, 6, 8 und 10 oder § 40 die Einstellung der Exekution beantragt wird;
 - 4. wenn die Execution wegen eines Anspruches stattfindet, der von einer Zug um Zug zu bewirkenden Gegenleistung des betreibenden Gläubigers abhängig ist, und der Gläubiger weder die ihm obliegende Gegenleistung bewirkt hat, noch dieselbe zu bewirken oder sicherzustellen bereit ist;
 - 5. wenn eine der in den §§. 35, 36 und 37 erwähnten Klagen erhoben wird, wenn aus anderen Gründen auf Unzulässigerklärung der Execution geklagt wird (§. 39 Z 5) oder wenn gemäß §. 35 Absatz 2, Einwendungen gegen den Anspruch bei der Behörde erhoben werden, von welcher einer der im §. 1 Z 10 und 12 bis 14 angeführten Executionstitel ausgegangen ist;
@@ -786,11 +786,11 @@ Exekutionsverfahrens
 (4) (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40041566","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 74","id":"NOR40058039","since":"2004-11-19","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-Kosten der Execution.
-§. 74.
-(1) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, hat der Verpflichtete dem betreibenden Gläubiger auf dessen Verlangen alle ihm verursachten, zur Rechtsverwirklichung nothwendigen Kosten des Executionsverfahrens zu erstatten; welche Kosten nothwendig sind, hat das Gericht nach sorgfältiger Erwägung aller Umstände zu bestimmen. Der § 54a ZPO ist auf die Kosten des Exekutionsverfahrens nicht anzuwenden. Übersteigt bei einer Exekution auf bewegliche körperliche Sachen die hereinzubringende Forderung an Kapital 4 000 Euro - Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind -, so sind die Kosten der Beteiligung am Exekutionsvollzug bis zur Pfändung zur Rechtsverwirklichung notwendig, bei geringeren Forderungen jedoch nicht.
+**Kosten der Execution.**
+**§. 74.**
+(1) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, hat der Verpflichtete dem betreibenden Gläubiger auf dessen Verlangen alle ihm verursachten, zur Rechtsverwirklichung nothwendigen Kosten des Executionsverfahrens zu erstatten; welche Kosten nothwendig sind, hat das Gericht nach sorgfältiger Erwägung aller Umstände zu bestimmen. Der § 54a ZPO ist auf die Kosten des Exekutionsverfahrens nicht anzuwenden.
 (2) Der Anspruch auf Ersatz der nicht schon rechtskräftig zuerkannten Exekutionskosten erlischt, wenn deren Bestimmung nicht binnen vier Wochen begehrt wird. Die Frist beginnt mit der Beendigung oder Einstellung der Exekution zu laufen. Entstehen jedoch Kosten erst danach, so gilt § 54 Abs. 2 ZPO.
 (3) Bei der Exekution auf bewegliche körperliche Sachen sind die nach Bewilligung der Exekution entstandenen Kosten erst nach Bericht des Vollstreckungsorgans zu bestimmen.
 (4) Beschlüsse, mit denen die Exekutionskosten bestimmt werden, sind ab deren Erlassung vollstreckbar.
@@ -2689,10 +2689,10 @@ Erteilung des Zuschlags
 (Anm.: Abs. 3 aufgehoben durch Art. VIII Z 36, RGBl. Nr. 118/1914)
 
 ## § 279a
-<!-- {"label":"§ 279a","id":"NOR40041583","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 279a","id":"NOR40058040","since":"2004-11-19","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Unauffindbarkeit der Pfandsachen
-§ 279a. Werden die gepfändeten Gegenstände bei der Überstellung oder der Versteigerung an Ort und Stelle nicht vorgefunden, so hat der Verpflichtete vor Gericht oder vor dem Vollstreckungsorgan anzugeben, wo sich diese Sachen befinden. Das Vollstreckungsorgan hat den Verpflichteten hiezu aufzufordern. §§ 47 und 48 sowie § 49 Abs. 2 sind anzuwenden. Kann dadurch nicht festgestellt werden, wo sich die Sachen befinden, oder ist der Verpflichtete unter Mitnahme der Sachen verzogen und kann das Vollstreckungsorgan durch zumutbare Erhebungen nicht in Erfahrung bringen, wo sich der Verpflichtete aufhält, so wird die Exekution hinsichtlich der nicht vorgefundenen Sachen erst fortgesetzt, sobald der Gläubiger bekannt gibt, wo sich diese Gegenstände befinden. Dies hat das Vollstreckungsorgan dem betreibenden Gläubiger mitzuteilen. § 200 Z 3 ist anzuwenden.
+§ 279a. Werden die gepfändeten Gegenstände bei der Überstellung oder der Versteigerung an Ort und Stelle nicht vorgefunden, so hat der Verpflichtete vor Gericht oder vor dem Vollstreckungsorgan anzugeben, wo sich diese Sachen befinden. Das Vollstreckungsorgan hat den Verpflichteten hiezu aufzufordern. §§ 47 und 48 sowie § 49 Abs. 2 sind anzuwenden. Kann dadurch nicht festgestellt werden, wo sich die Sachen befinden, oder ist der Verpflichtete unter Mitnahme der Sachen verzogen und kann das Vollstreckungsorgan durch zumutbare Erhebungen nicht in Erfahrung bringen, wo sich der Verpflichtete aufhält, so wird die Exekution hinsichtlich der nicht vorgefundenen Sachen erst fortgesetzt, sobald der Gläubiger bekannt gibt, wo sich diese Gegenstände befinden. Dies hat das Vollstreckungsorgan dem betreibenden Gläubiger mitzuteilen.
 
 ## § 280
 <!-- {"label":"§ 280","id":"NOR40041584","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
@@ -4186,6 +4186,12 @@ In-Kraft-Treten und Übergangsbestimmungen zur EO-Novelle 2003
 (12) In den Auktionshallen nach § 23 EO können auch Sachen, die nicht Gegenstand eines Exekutionsverfahrens sind, verwertet werden. Die Bestimmungen der Exekutionsordnung sind hiebei sinngemäß anzuwenden.
 (13) Auf Vollzugsaufträge außerhalb eines Exekutionsverfahrens sind §§ 25 ff EO sinngemäß anzuwenden.
 (14) Erfordert eine große Zahl von Überstellungen, Aufsperren verschlossener Schlösser und Verwahrungen die Heranziehung eines ständigen Frachtführers, Schlossers bzw. Verwahrers, so hat der Präsident des Oberlandesgerichts die nötigen Vorkehrungen zu treffen.
+
+## § 407
+<!-- {"label":"§ 407","id":"NOR40058045","since":"2004-11-19","amended_by":"BGBl. I Nr. 128/2004"} -->
+
+**In-Kraft-Treten und Übergangsbestimmung zur ZVN 2004**
+§ 407. § 403 tritt am 1. Jänner 2005 in Kraft; er ist auf Verstöße anzuwenden, die nach dem 31. Dezember 2004 vorgenommen wurden.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
