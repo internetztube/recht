@@ -435,10 +435,10 @@ gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €)
 (2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die von der Versicherungsanstalt errichtet (gegründet) wurden, zulässig.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40027195","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 27a","id":"NOR40043420","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Informations- und Aufklärungspflicht**
-§ 27a. Die Versicherungsanstalt und das Bundesministerium für soziale Sicherheit und Generationen haben die Versicherten (Dienstgeber, LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Die Versicherungsanstalt hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für soziale Sicherheit und Generationen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für soziale Sicherheit und Generationen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend.
+§ 27a. Die Versicherungsanstalt, das Bundesministerium für Gesundheit und Frauen bzw. und das Bundesministerium für soziale Sicherheit und Generationen haben die Versicherten (Dienstgeber, LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Die Versicherungsanstalt hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für Gesundheit und Frauen bzw. des Bundesministeriums für soziale Sicherheit und Generationen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend.
 
 ## § 27b
 <!-- {"label":"§ 27b","id":"NOR40027196","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
@@ -1579,7 +1579,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (4) Auftraggeber im Sinne des § 4 Z 4 des Datenschutzgesetzes 2000 ist bei der Durchführung hinsichtlich der den Landesstellenausschüssen gemäß § 146 Abs. 1 und 2 obliegenden Aufgaben stets die Hauptstelle.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40034092","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
+<!-- {"label":"§ 132","id":"NOR40043423","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Versicherungsvertreter**
 § 132. (1) Die Verwaltungskörper bestehen aus Vertretern der Dienstnehmer und der Dienstgeber (Versicherungsvertreter).
@@ -1588,8 +1588,8 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (4) Kein Mitglied eines Verwaltungskörpers darf in diesem mehr als eine Stimme führen.
 (5) Die Tätigkeit als Mitglied eines Verwaltungskörpers erfolgt auf Grund einer öffentlichen Verpflichtung und begründet kein Dienstverhältnis zur Versicherungsanstalt. Hiefür gebühren Entschädigungen nach folgenden Grundsätzen:
 - 1. Die Mitglieder der Verwaltungskörper haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten nach Maßgabe von Richtlinien gemäß § 31 Abs. 5 Z 31 des Allgemeinen Sozialversicherungsgesetzes.
-- 2. Der Obmann und die Obmann-Stellvertreter, die Vorsitzenden und die Vorsitzenden-Stellvertreter der Kontrollversammlung und der Landesstellenausschüsse haben Anspruch auf Funktionsgebühren. Das Nähere hat der Bundesminister für Arbeit, Gesundheit und Soziales nach Anhörung des Hauptverbandes durch Verordnung unter Bedachtnahme auf den örtlichen Wirkungsbereich und die Zahl der Versicherten der Versicherungsanstalt zu bestimmen; dabei darf die für ein Jahr zustehende Funktionsgebühr 40 vH des einem Mitglied des Nationalrates jährlich gebührenden Bezuges nicht übersteigen.
-- 3. Die Mitglieder der Verwaltungskörper, soweit sie nicht unter Z 2 fallen, haben Anspruch auf Sitzungsgeld, dessen Höhe durch Verordnung des Bundesministers für Arbeit und Soziales nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger festzusetzen ist.
+- 2. Der Obmann und die Obmann-Stellvertreter, die Vorsitzenden und die Vorsitzenden-Stellvertreter der Kontrollversammlung und der Landesstellenausschüsse haben Anspruch auf Funktionsgebühren. Das Nähere hat der Bundesminister für Arbeit, Gesundheit und Soziales nach Anhörung des Hauptverbandes im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen durch Verordnung unter Bedachtnahme auf den örtlichen Wirkungsbereich und die Zahl der Versicherten der Versicherungsanstalt zu bestimmen; dabei darf die für ein Jahr zustehende Funktionsgebühr 40 vH des einem Mitglied des Nationalrates jährlich gebührenden Bezuges nicht übersteigen.
+- 3. Die Mitglieder der Verwaltungskörper, soweit sie nicht unter Z 2 fallen, haben Anspruch auf Sitzungsgeld, dessen Höhe durch Verordnung des Bundesministers für Arbeit und Soziales nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen festzusetzen ist.
 § 49 Abs. 4 ist anzuwenden.
 (6) Bedienstete eines Sozialversicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
@@ -1861,54 +1861,54 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (2) Geschäftsjahr ist das Kalenderjahr. Der der Gebarungsvorschau zu Grunde zu legende Planungszeitraum sind die dem jeweiligen Geschäftsjahr nächstfolgenden zwei Geschäftsjahre.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR40027230","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 151","id":"NOR40043424","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Rechnungsabschluß und Nachweisungen**
 § 151. (1) Die Versicherungsanstalt hat für jedes Geschäftsjahr einen Rechnungsabschluß, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß, sowie einen Geschäftsbericht zu verfassen und dem Bundesministerium für soziale Verwaltung vorzulegen.
 (2) Die Versicherungsanstalt hat statistische Nachweisungen zu verfassen.
-(3) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes Weisungen für die Rechnungsführung, Rechnungslegung, die Erstellung des Jahresvoranschlages sowie des Jahresberichtes (Abs. 1) und für die statistischen Nachweisungen (Abs. 2) zu erlassen.
+(3) Die Bundesministerin für Gesundheit und Frauen hat nach Anhörung des Hauptverbandes im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz Weisungen für die Rechnungsführung, Rechnungslegung, die Erstellung des Jahresvoranschlages sowie des Jahresberichtes (Abs. 1) zu erlassen. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat nach Anhörung des Hauptverbandes im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen Weisungen für die statistischen Nachweisungen (Abs. 2) zu erlassen.
 (4) Soweit die Einnahmen nach § 22 Abs. 3 die Aufwendungen eines Geschäftsjahres für die erweiterte Heilbehandlung sowie die medizinischen Maßnahmen der Rehabilitation übersteigen, sind sie einer gesonderten Rücklage zuzuführen. Diese Rücklage darf nur zur Anschaffung oder Herstellung abnutzbarer Wirtschaftsgüter für die Zwecke der erweiterten Heilbehandlung verwendet werden.
 (5) Die Versicherungsanstalt hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40034094","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
+<!-- {"label":"§ 152","id":"NOR40043425","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Vermögensanlage**
-§ 152. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind zinsenbringend anzulegen. Sie dürfen unbeschadet des Abs. 3 und des § 153 nur angelegt werden:
-- 1. in verzinslichen Wertpapieren, die in Euro von Mitgliedstaaten des EWR begeben wurden, oder
-- 2. in verzinslichen Wertpapieren, die in Euro von Kreditinstituten begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
-- 3. in auf Euro lautenden Einlagen bei Kreditinstituten, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
-- 4. in Fonds, ausgenommen Immobilienfonds, unter den Beschränkungen nach den Z 1 bis 3 und nach Abs. 2 oder
+§152. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind zinsenbringend anzulegen. Sie dürfen unbeschadet des Abs.3 und des §153 nur angelegt werden:
+- 1. in verzinslichen Wertpapieren, die inEuro von Mitgliedstaaten des EWR begeben wurden, oder
+- 2. in verzinslichen Wertpapieren, die inEuro von Kreditinstituten begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
+- 3. in aufEuro lautenden Einlagen bei Kreditinstituten, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
+- 4. in Fonds, ausgenommen Immobilienfonds, unter den Beschränkungen nach den Z1 bis 3 und nach Abs.2 oder
 - 5. in Immobilienfonds.
 Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings der vom Markt anerkannten Rating-Agenturen herangezogen werden.
-(2) Der Einsatz derivativer Instrumente im Sinne der besonderen außerbilanzmäßigen Geschäfte nach Z 1 der Anlage 2 zu § 22 des Bankwesengesetzes ist zulässig, wenn er nachweislich zur Absicherung bestehender Positionen nach Abs. 1 dient.
-(3) Beschlüsse der Verwaltungskörper über von den Vorschriften der Abs. 1 und 2 abweichende Vermögensanlagen bedürfen zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlußwortlaut festzulegen.
+(2) Der Einsatz derivativer Instrumente im Sinne der besonderen außerbilanzmäßigen Geschäfte nach Z1 der Anlage 2 zu §22 des Bankwesengesetzes ist zulässig, wenn er nachweislich zur Absicherung bestehender Positionen nach Abs.1 dient.
+(3) Beschlüsse der Verwaltungskörper über Vermögensanlagen, die von den Vorschriften der Abs.1 und 2 abweichen, bedürfen zu ihrer Wirksamkeit der Genehmigung der Bundesministerin für Gesundheit und Frauen; handelt es sich um Angelegenheiten, die auch in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, so bedürfen solche Beschlüsse der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz. Dabei ist jeweils das Einvernehmen mit dem Bundesminister für Finanzen herzustellen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlußwortlaut festzulegen.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12116112","since":"1998-08-01","amended_by":"BGBl. I Nr. 142/1998"} -->
+<!-- {"label":"§ 153","id":"NOR40043426","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Genehmigung zu Veränderungen von Vermögensbeständen**
-§ 153. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
+§ 153. (1) Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über deren Erwerbung, Belastung oder Veräußerung, oder über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 ASVG – zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Das gleiche gilt für den Umbau von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist.
 (2) Die Genehmigung gemäß Abs. 1 ist nicht erforderlich,
 - 1. wenn dem Beschluß ein Betrag zugrunde liegt, der das Dreitausendfache der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 ASVG nicht übersteigt, oder
 - 2. wenn Erhaltungs- oder Instandsetzungsarbeiten mit genehmigungspflichtigen Vorhaben in keinem ursächlichen Zusammenhang stehen.
 (3) Beschlüsse der Verwaltungskörper über Angelegenheiten gemäß Abs. 2 sind binnen einem Monat nach Beschlußfassung dem Bundesminister für Arbeit, Gesundheit und Soziales anzuzeigen.
 
 ## § 153a
-<!-- {"label":"§ 153a","id":"NOR40021535","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 153a","id":"NOR40043428","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Genehmigung der Beteiligung an fremden Einrichtungen**
-§ 153a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 9 Abs. 3 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 27 Abs. 2.
+§ 153a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 9 Abs. 3 bedürfen zu ihrer Wirksamkeit der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 27 Abs. 2.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR12095651","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 154","id":"NOR40043429","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **ABSCHNITT IV**
 **Aufsicht des Bundes**
 **Aufsichtsbehörde**
-§ 154. (1) Die Versicherungsanstalt öffentlich Bediensteter samt ihren Anstalten und Einrichtungen unterliegt der Aufsicht des Bundes. Die Aufsicht ist vom Bundesminister für soziale Verwaltung auszuüben.
+§ 154. (1) Die Versicherungsanstalt öffentlich Bediensteter samt ihren Anstalten und Einrichtungen unterliegt der Aufsicht des Bundes. Die Aufsicht ist vom Bundesminister für soziale Verwaltung auszuüben. In Angelegenheiten, die auch in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, ist von der Bundesministerin für Gesundheit und Frauen das Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz herzustellen.
 (2) Der Bundesminister für Arbeit und Soziales kann bestimmte Bedienstete des Bundesministeriums für Arbeit und Soziales oder des nach dem Sitz des jeweiligen Landesstellenausschusses in Betracht kommenden Amtes der Landesregierung mit der Aufsicht über die Versicherungsanstalt betrauen. Der Bundesminister für Finanzen kann zu den Sitzungen der Verwaltungskörper der Versicherungsanstalt einen Vertreter zur Wahrung der finanziellen Interessen des Bundes entsenden. Den mit der Ausübung der Aufsicht bzw. mit der Wahrung der finanziellen Interessen des Bundes betrauten Bediensteten (deren Stellvertreter) sind Aufwandsentschädigungen zu gewähren, deren Höhe 60 vH der niedrigsten Funktionsgebühr (§ 132 Abs. 5) des Vorsitzenden (des Stellvertreters des Vorsitzenden) der Kontrollversammlung der Versicherungsanstalt entspricht. Bei mehrfacher Aufsichtstätigkeit gebührt nur eine, und zwar die jeweils höhere Aufwandsentschädigung.
-(3) Der Vertreter der Aufsichtsbehörde kann gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift verstoßen, der Vertreter des Bundesministers für Finanzen gegen Beschlüsse, die die finanziellen Interessen des Bundes berühren, Einspruch mit aufschiebender Wirkung erheben. Der Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben wurde, vorläufig aufzuschieben und die Entscheidung des Bundesministers für Arbeit und Soziales als Aufsichtsbehörde, bei einem Einspruch des Vertreters des Bundesministers für Finanzen die Entscheidung des Bundesministers für Arbeit und Soziales, die dieser im Einvernehmen mit dem Bundesminister für Finanzen zu treffen hat, einzuholen.
+(3) Der Vertreter der Aufsichtsbehörde kann gegen Beschlüsse eines Verwaltungskörpers, die gegen eine Rechtsvorschrift verstoßen, der Vertreter des Bundesministers für Finanzen gegen Beschlüsse, die die finanziellen Interessen des Bundes berühren, Einspruch mit aufschiebender Wirkung erheben. Der Vorsitzende hat die Durchführung des Beschlusses, gegen den Einspruch erhoben wurde, vorläufig aufzuschieben und die Entscheidung der Aufsichtsbehörde einzuholen. Diese hat die Entscheidung bei einem Einspruch in Angelegenheiten, die auch in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, im Einvernehmen mit diesem zu treffen. Bei einem Einspruch des Vertreters des Bundesministers für Finanzen hat die Aufsichtsbehörde die Entscheidung im Einvernehmen mit dem Bundesminister für Finanzen sowie in Angelegenheiten, die auch in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, im Einvernehmen mit diesem zu treffen.
 
 ## § 155
 <!-- {"label":"§ 155","id":"NOR12095652","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
@@ -1929,24 +1929,24 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 (3) Die Verfügungen des vorläufigen Verwalters, die über den Rahmen laufender Geschäftsführung hinausgehen, wie insbesondere derartige Verfügungen über die dauernde Anlage von Vermögensbeständen im Werte von mehr als 14 534,57 €, über den Abschluß von Verträgen, die die Versicherungsanstalt für länger als sechs Monate verpflichten, und über den Abschluß, die Änderung oder Auflösung von Dienstverträgen mit einer Kündigungsfrist von mehr als drei Monaten oder von unkündbaren Dienstverträgen bedürfen der Genehmigung durch den Bundesminister für soziale Verwaltung als Aufsichtsbehörde.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR12095654","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
+<!-- {"label":"§ 157","id":"NOR40043430","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Kosten der Aufsicht**
-§ 157. Die Kosten der vom Bundesminister für soziale Verwaltung als Aufsichtsbehörde angeordneten Maßnahmen belasten die Versicherungsanstalt. Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten hat die Versicherungsanstalt durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für soziale Verwaltung unter Bedachtnahme auf den Versichertenstand nach Anhörung der Versicherungsanstalt zu bestimmen.
+§ 157. Die Kosten der vom Bundesminister für soziale Verwaltung als Aufsichtsbehörde angeordneten Maßnahmen belasten die Versicherungsanstalt. Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten hat die Versicherungsanstalt durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen unter Bedachtnahme auf den Versichertenstand nach Anhörung der Versicherungsanstalt zu bestimmen.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12095655","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 158","id":"NOR40043431","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **ABSCHNITT V**
 **Satzung, Krankenordnung und Geschäftsordnungen**
-§ 158. Hinsichtlich der Satzung, Krankenordnung und Geschäftsordnungen der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes VII des Achten Teiles des Allgemeinen Sozialversicherungsgesetzes.
+§ 158. Hinsichtlich der Satzung, Krankenordnung und Geschäftsordnungen der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes VII des Achten Teiles des ASVG mit der Maßgabe, dass für die Genehmigung der Satzung und jede ihrer Änderungen die Bundesministerin für Gesundheit und Frauen zuständig ist, die das Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz herzustellen hat.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12095656","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 159","id":"NOR40043432","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **ABSCHNITT VI**
 **Bedienstete**
-§ 159. Hinsichtlich der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes IX des Achten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß § 460 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes auch auf den leitenden Angestellten und den leitenden Arzt der Versicherungsanstalt anzuwenden ist.
+§ 159. Hinsichtlich der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes IX des Achten Teiles des ASVG mit der Maßgabe, dass der leitende Angestellte und der leitende Arzt der Versicherungsanstalt erst nach vorher eingeholter Zustimmung der Aufsichtsbehörde bestellt und entlassen werden dürfen.
 
 ## § 159a
 <!-- {"label":"§ 159a","id":"NOR40120577","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
