@@ -294,9 +294,9 @@ Für die Teilfläche g): 50 v. H.
 (4) Lehnt ein Entschädigungswerber ein ihm vom Bundesministerium für Finanzen gemäß § 10 gestelltes Anbot (Teilanbot) ab und übersteigt die gemäß § 11 vom Gericht festgesetzte unverzinste Entschädigung nicht die vom Bundesministerium für Finanzen angebotene unverzinste Entschädigung, so endet der Zinsenlauf gemäß Abs. 1 mit dem Tage der Ablehnung des Anbotes (Teilanbotes) durch den Entschädigungswerber.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40268469","since":"1962-09-01"} -->
+<!-- {"label":"§ 35","id":"NOR12006371","since":"1964-12-31","amended_by":"BGBl. Nr. 292/1964"} -->
 
-§ 35. (1) Entschädigungen, die auf Grund der Bestimmungen dieses Bundesgesetzes gewährt werden, bilden keine steuerpflichtigen Einnahmen.
+§ 35. (1) Entschädigungen und Zinsen (§ 34 Abs. 1), die auf Grund der Bestimmungen dieses Bundesgesetzes gewährt werden, bilden keine steuerpflichtigen Einnahmen.
 (2) Im Falle der Gewährung einer Entschädigung an die im § 2 Abs. 1 Z. 1 dieses Bundesgesetzes genannten Erben, Legatare und Noterben bleibt die Verpflichtung zur Entrichtung der im Zusammenhang mit dem Erwerb von Todes wegen und mit der Durchführung des Verlassenschaftsverfahrens entstehenden Abgaben mit der Maßgabe unberührt, daß alle für die Verjährung der Erbschaftssteuer jeweils maßgeblichen Fristen mit dem Inkrafttreten dieses Bundesgesetzes zu laufen beginnen.
 (3) Die durch die Bestimmungen dieses Bundesgesetzes unmittelbar veranlaßten Schriften, Amtshandlungen und Rechtsgeschäfte sind von Gerichts-, Stempel- und Rechtsgebühren sowie von den Bundesverwaltungsabgaben befreit.
 (4) Kosten für Übersetzungen, die dem Bund im einzelnen Falle erwachsen, sind, soweit sie im Interesse des Entschädigungswerbers liegen, von der Entschädigung jeweils in Abzug zu bringen. Dieser Abzug darf im Einzelfall 3 vom Hundert der Entschädigung nicht übersteigen.
@@ -308,6 +308,13 @@ Für die Teilfläche g): 50 v. H.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in den folgenden Absätzen nichts anderes bestimmt ist, das Bundesministerium für Finanzen, soweit die Bestimmungen dieses Bundesgesetzes von den Gerichten anzuwenden sind, das Bundesministerium für Justiz betraut.
 (3) Mit der Vollziehung des § 9 Abs. 1 ist das Bundesministerium für Finanzen im Einvernehmen mit dem jeweils sachlich zuständigen Bundesministerium betraut.
 (4) Mit der Vollziehung des § 35 Abs. 4 ist das Bundesministerium für Finanzen, soweit es sich um die Befreiung von Bundesverwaltungsabgaben handelt, das Bundeskanzleramt, und soweit es sich um die Befreiung von Gerichtsgebühren handelt, das Bundesministerium für Justiz betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160002","since":"1964-12-31"} -->
+
+**Artikel II.**
+**(Anm.: aus BGBl. Nr. 292/1964, zu § 35 Abs. 1, BGBl. Nr. 195/1962)**
+Verfahren, die durch rechtskräftige, dem Artikel I entgegenstehende Abgabenbescheide abgeschlossen wurden, sind über Antrag wiederaufzunehmen. Der Antrag ist bis zum 31. Dezember 1965 beim zuständigen Finanzamt einzubringen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12006224","since":"1962-09-01"} -->
