@@ -46,6 +46,7 @@ ____________________________________________________________________
 § 2. Die Bestimmungen der Verordnung über die befristete Einrichtung von Diplom- und Doktoratsstudien an den Universitäten, BGBl. II Nr. 212/1997, bleiben unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40018193","since":"2001-06-01"} -->
+<!-- {"label":"§ 3","id":"NOR40019279","since":"2001-07-28","amended_by":"BGBl. II Nr. 260/2001"} -->
 
-§3. Diese Verordnung tritt mit 1.Juni 2001 in Kraft.
+§3. (1) Diese Verordnung tritt mit 1.Juni 2001 in Kraft.
+(2) §1 in der Fassung der Verordnung BGBl.II Nr.260/2001 tritt mit 1.September 2001 in Kraft.
