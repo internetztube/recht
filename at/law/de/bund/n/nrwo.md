@@ -280,13 +280,13 @@ Wahlrecht
 (4) Ist ein Wahlberechtigter im Wählerverzeichnis mehrerer Orte (Gemeinden, Wahlsprengel) eingetragen, so ist er unverzüglich aus dem Wählerverzeichnis, in das er zu Unrecht eingetragen wurde, zu streichen. Hiervon sind der Wahlberechtigte und die Gemeinde, in deren Wählerverzeichnis er zu verbleiben hat, unverzüglich zu verständigen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12017101","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
+<!-- {"label":"§ 25","id":"NOR12017549","since":"1999-06-25","amended_by":"BGBl. I Nr. 90/1999"} -->
 
 Auflegung des Wählerverzeichnisses
 § 25. (1) Am einundzwanzigsten Tag nach dem Stichtag ist das Wählerverzeichnis in einem allgemein zugänglichen Amtsraum durch zehn Tage zur öffentlichen Einsicht aufzulegen. In Gemeinden, in denen Kundmachungen gemäß § 26 angeschlagen werden, kann der Einsichtszeitraum auf eine Woche verkürzt werden. In diesen Fällen beginnt der Einsichtszeitraum am vierundzwanzigsten Tag nach dem Stichtag. In Wien ist in jedem Gemeindebezirk mindestens eine Auflegungsstelle einzurichten.
 (2) Die Auflegung des Wählerverzeichnisses hat der Bürgermeister vor Beginn des Einsichtszeitraums ortsüblich kundzumachen. Die Kundmachung hat auch den Einsichtszeitraum, die für die Einsichtnahme bestimmten Tagesstunden, die nicht unter vier Stunden bemessen sein dürfen, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt, die Amtsstelle, bei der Einsprüche gegen das Wählerverzeichnis eingebracht werden können, sowie die Bestimmungen des Abs. 3 und der §§ 28 und 33 zu enthalten. Bei der Festsetzung der für die Einsichtnahme bestimmten Tagesstunden ist darauf Bedacht zu nehmen, daß die Einsichtnahme auch außerhalb der normalen Arbeitszeit ermöglicht wird.
 (3) Innerhalb des Einsichtszeitraums kann jedermann in das Wählerverzeichnis Einsicht nehmen oder Vervielfältigungen herstellen.
-(4) Vom ersten Tag der Auflegung an dürfen Änderungen in den Wählerverzeichnissen nur mehr auf Grund des Einspruchs- und Berufungsverfahrens vorgenommen werden. Ausgenommen hiervon sind Streichungen nach § 24 Abs. 6, die Beseitigung von offenbaren Unrichtigkeiten in den Eintragungen von Wahlberechtigten sowie die Behebung von Formgebrechen, insbesondere die Berichtigung von Schreibfehlern.
+(4) Vom ersten Tag der Auflegung an dürfen Änderungen in den Wählerverzeichnissen nur mehr auf Grund des Einspruchs- und Berufungsverfahrens vorgenommen werden. Ausgenommen hiervon sind Streichungen nach § 24 Abs. 4, die Beseitigung von offenbaren Unrichtigkeiten in den Eintragungen von Wahlberechtigten sowie die Behebung von Formgebrechen, insbesondere die Berichtigung von Schreibfehlern.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12017102","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
@@ -413,12 +413,12 @@ Wählbarkeit
 § 41. Wählbar sind alle Männer und Frauen, die am Stichtag die österreichische Staatsbürgerschaft besitzen, vor dem 1. Jänner des Jahres der Wahl das 19. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12013939","since":"1993-05-01"} -->
+<!-- {"label":"§ 42","id":"NOR12017550","since":"1999-06-25","amended_by":"BGBl. I Nr. 90/1999"} -->
 
 **2. Abschnitt**
 **Wahlbewerbung**
 **Einbringung, erste Überprüfung und Unterstützung der Landeswahlvorschläge**
-§ 42. (1) Eine wahlwerbende Partei hat ihren Wahlvorschlag für das erste und zweite Ermittlungsverfahren (Landeswahlvorschlag) spätestens am dreißigsten Tag vor dem Wahltag bis 17 Uhr der Landeswahlbehörde vorzulegen; § 122 ist nicht anzuwenden. Der Landeswahlleiter hat nach sofortiger Überprüfung des Landeswahlvorschlages auf offensichtliche Mängel auf diesem den Tag und die Uhrzeit seines Einlangens zu vermerken. Fallen dem Landeswahlleiter an einem rechtzeitig vorgelegten Landeswahlvorschlag offensichtliche Mängel auf, so hat der Landeswahlleiter der wahlwerbenden Partei über ihr Verlangen die Möglichkeit zur Verbesserung einzuräumen, wobei die Wiedervorlage des verbesserten Landeswahlvorschlages gleichfalls innerhalb der für die Einbringung von Landeswahlvorschlägen vorgeschriebenen Frist erfolgen muß, und erst danach den Eingangsvermerk anzubringen.
+§ 42. (1) Eine wahlwerbende Partei hat ihren Wahlvorschlag für das erste und zweite Ermittlungsverfahren (Landeswahlvorschlag) spätestens am siebenunddreißigsten Tag vor dem Wahltag bis 17 Uhr der Landeswahlbehörde vorzulegen; § 122 ist nicht anzuwenden. Der Landeswahlleiter hat nach sofortiger Überprüfung des Landeswahlvorschlages auf offensichtliche Mängel auf diesem den Tag und die Uhrzeit seines Einlangens zu vermerken. Fallen dem Landeswahlleiter an einem rechtzeitig vorgelegten Landeswahlvorschlag offensichtliche Mängel auf, so hat der Landeswahlleiter der wahlwerbenden Partei über ihr Verlangen die Möglichkeit zur Verbesserung einzuräumen, wobei die Wiedervorlage des verbesserten Landeswahlvorschlages gleichfalls innerhalb der für die Einbringung von Landeswahlvorschlägen vorgeschriebenen Frist erfolgen muß, und erst danach den Eingangsvermerk anzubringen.
 (2) Der Landeswahlvorschlag muß von wenigstens drei Mitgliedern des Nationalrates unterschrieben oder von Personen, die am Stichtag in einer Gemeinde des Landeswahlkreises als wahlberechtigt in der Wählerevidenz eingetragen waren, unterstützt sein, und zwar in den Landeswahlkreisen Burgenland und Vorarlberg von je 100, in den Landeswahlkreisen Kärnten, Salzburg und Tirol von je 200, in den Landeswahlkreisen Oberösterreich und Steiermark von je 400 und in den Landeswahlkreisen Niederösterreich und Wien von je 500 Personen. Hierbei sind dem Landeswahlvorschlag die nach Muster Anlage 4 ausgefüllten und gemäß Abs. 3 eigenhändig unterfertigten Unterstützungserklärungen anzuschließen.
 (3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, daß die in der Erklärung genannte Person am Stichtag in der Wählerevidenz als wahlberechtigt eingetragen war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Reisepaß, Personalausweis, Führerschein, Postausweis) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vor- und Familiennamen, Geburtsdatum und Wohnadresse sowie den Namen der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist.
 (4) Die Gemeinden sind verpflichtet, eine Bestätigung gemäß Abs. 3 unverzüglich und ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben oder Gebühren auszufertigen. Eine solche Bestätigung darf für eine Person nur einmal ausgestellt werden.
@@ -452,31 +452,31 @@ Inhalt der Landeswahlvorschläge
 (2) Die Partei kann den zustellungsbevollmächtigten Vertreter jederzeit durch einen anderen Vertreter ersetzen. Solche an die Landeswahlbehörde zu richtende Erklärungen bedürfen nur der Unterschrift des letzten zustellungsbevollmächtigten Vertreters. Stimmt dieser nicht zu oder ist er nach Ansicht der Landeswahlbehörde nicht mehr in der Lage, die Partei zu vertreten, so muß die Erklärung von mindestens der Hälfte der auf dem Landeswahlvorschlag angeführten Bewerber unterschrieben sein, die im Zeitpunkt der Erklärung die Partei nach Ansicht der Landeswahlbehörde noch vertreten können. Können diese Unterschriften nicht beigebracht werden, so genügt die Unterschrift auch eines Bewerbers des Landeswahlvorschlages, der die Partei nach Ansicht der Landeswahlbehörde vertreten kann.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12013943","since":"1993-05-01"} -->
+<!-- {"label":"§ 46","id":"NOR12017551","since":"1999-06-25","amended_by":"BGBl. I Nr. 90/1999"} -->
 
 Überprüfung der Landeswahlvorschläge
 § 46. (1) Die Landeswahlbehörde hat unverzüglich zu überprüfen, ob die eingelangten Landeswahlvorschläge von wenigstens drei Mitgliedern des Nationalrates unterschrieben oder von der gemäß § 42 Abs. 2 erforderlichen Zahl der Wahlberechtigten des Landeswahlkreises unterstützt und die in den Landesparteilisten sowie Regionalparteilisten vorgeschlagenen Wahlwerber wählbar sind. Die Landeswahlbehörde hat, wenn ein Wahlberechtigter mehrere Landeswahlvorschläge unterstützt hat, dessen Unterstützung für den als ersten eingelangten Wahlvorschlag als gültig anzuerkennen. Die Unterstützungen für die anderen Landeswahlvorschläge gelten als nicht eingebracht.
-(2) Eine Zurückziehung einzelner Unterstützungserklärungen nach Einlangen des Landeswahlvorschlages ist von der Landeswahlbehörde nicht zur Kenntnis zu nehmen, es sei denn, daß der Unterstützer der Landeswahlbehörde glaubhaft macht, daß er durch einen wesentlichen Irrtum oder durch arglistige Täuschung oder Drohung zur Unterstützung des Wahlvorschlages bestimmt worden ist, und die Zurückziehung der Unterstützungserklärung spätestens am siebenundzwanzigsten Tag vor dem Wahltag erfolgt ist.
+(2) Eine Zurückziehung einzelner Unterstützungserklärungen nach Einlangen des Landeswahlvorschlages ist von der Landeswahlbehörde nicht zur Kenntnis zu nehmen, es sei denn, daß der Unterstützer der Landeswahlbehörde glaubhaft macht, daß er durch einen wesentlichen Irrtum oder durch arglistige Täuschung oder Drohung zur Unterstützung des Wahlvorschlages bestimmt worden ist, und die Zurückziehung der Unterstützungserklärung spätestens am vierunddreißigsten Tag vor dem Wahltag erfolgt ist.
 (3) Weist ein Landeswahlvorschlag nicht die erforderliche Zahl von Unterstützungen (§ 42 Abs. 2) auf oder entspricht er mit Ausnahme der Regionalparteilisten nicht den im § 43 Abs. 1 geforderten Voraussetzungen, so ist er spätestens am vierundzwanzigsten Tag vor dem Wahltag von der Landeswahlbehörde zurückzuweisen. Regionalparteilisten, die diesen Voraussetzungen nicht entsprechen, gelten als nicht eingebracht und sind von der Veröffentlichung gemäß § 49 Abs. 1 auszunehmen. Bewerber, die nicht wählbar sind oder deren schriftliche Erklärungen (§ 43 Abs. 2) nicht vorliegen, werden im Wahlvorschlag gestrichen. Hiervon ist der zustellungsbevollmächtigte Vertreter der Partei zu verständigen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12013944","since":"1993-05-01"} -->
+<!-- {"label":"§ 47","id":"NOR12017552","since":"1999-06-25","amended_by":"BGBl. I Nr. 90/1999"} -->
 
-Ergänzungsvorschläge
-§ 47. Wenn ein Bewerber verzichtet, stirbt, die Wählbarkeit verliert, wegen Mangels der Wählbarkeit oder der schriftlichen Erklärung (§ 43 Abs. 2) gestrichen wird, so kann die Partei ihre jeweilige Landesparteiliste oder Regionalparteiliste durch Nennung eines anderen Bewerbers ergänzen oder die fehlende Erklärung nachbringen. Ergänzungsvorschläge für Parteilisten, die nur der Unterschrift des zustellungsbevollmächtigten Vertreters der Partei bedürfen, sowie die Erklärung müssen jedoch spätestens am siebenundzwanzigsten Tag vor dem Wahltag bis 17 Uhr bei der Landeswahlbehörde einlangen.
+**Ergänzungsvorschläge**
+§ 47. Wenn ein Bewerber verzichtet, stirbt, die Wählbarkeit verliert, wegen Mangels der Wählbarkeit oder der schriftlichen Erklärung (§ 43 Abs. 2) gestrichen wird, so kann die Partei ihre jeweilige Landesparteiliste oder Regionalparteiliste durch Nennung eines anderen Bewerbers ergänzen oder die fehlende Erklärung nachbringen. Ergänzungsvorschläge für Parteilisten, die nur der Unterschrift des zustellungsbevollmächtigten Vertreters der Partei bedürfen, sowie die Erklärung müssen jedoch spätestens am vierunddreißigsten Tag vor dem Wahltag bis 17 Uhr bei der Landeswahlbehörde einlangen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12013945","since":"1993-05-01"} -->
+<!-- {"label":"§ 48","id":"NOR12017553","since":"1999-06-25","amended_by":"BGBl. I Nr. 90/1999"} -->
 
-Landeswahlvorschläge mit gleichen Wahlwerbern
-§ 48. (1) Weisen mehrere Landeswahlvorschläge im gleichen Landeswahlkreis den Namen desselben Wahlwerbers auf, so ist dieser von der Landeswahlbehörde aufzufordern, binnen acht Tagen, spätestens jedoch am siebenundzwanzigsten Tag vor dem Wahltag, zu erklären, für welchen der Wahlvorschläge er sich entscheidet. Auf allen anderen Landeswahlvorschlägen wird er gestrichen. Wenn er sich in der vorhergesehenen Frist nicht erklärt, ist er auf dem als ersten eingelangten Landeswahlvorschlag, der seinen Namen trug, zu belassen.
-(2) Weisen Landeswahlvorschläge in zwei oder mehreren Landeswahlkreisen den Namen desselben Bewerbers auf, so ist das Einvernehmen zwischen den betroffenen Landeswahlbehörden herzustellen und sinngemäß nach Abs. 1 vorzugehen. Gelingt ein Einvernehmen nicht, so entscheidet die Bundeswahlbehörde. Die gefällte Entscheidung ist von der Bundeswahlbehörde den betroffenen Landeswahlbehörden bis spätestens am vierundzwanzigsten Tag vor dem Wahltag bekanntzugeben und ist für die Landeswahlbehörden verbindlich.
+**Landeswahlvorschläge mit gleichen Wahlwerbern**
+§ 48. (1) Weisen mehrere Landeswahlvorschläge im gleichen Landeswahlkreis den Namen desselben Wahlwerbers auf, so ist dieser von der Landeswahlbehörde aufzufordern, binnen acht Tagen, spätestens jedoch am vierunddreißigsten Tag vor dem Wahltag, zu erklären, für welchen der Wahlvorschläge er sich entscheidet. Auf allen anderen Landeswahlvorschlägen wird er gestrichen. Wenn er sich in der vorhergesehenen Frist nicht erklärt, ist er auf dem als ersten eingelangten Landeswahlvorschlag, der seinen Namen trug, zu belassen.
+(2) Weisen Landeswahlvorschläge in zwei oder mehreren Landeswahlkreisen den Namen desselben Bewerbers auf, so ist das Einvernehmen zwischen den betroffenen Landeswahlbehörden herzustellen und sinngemäß nach Abs. 1 vorzugehen. Gelingt ein Einvernehmen nicht, so entscheidet die Bundeswahlbehörde. Die gefällte Entscheidung ist von der Bundeswahlbehörde den betroffenen Landeswahlbehörden bis spätestens am einunddreißigsten Tag vor dem Wahltag bekanntzugeben und ist für die Landeswahlbehörden verbindlich.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12013946","since":"1993-05-01"} -->
+<!-- {"label":"§ 49","id":"NOR12017554","since":"1999-06-25","amended_by":"BGBl. I Nr. 90/1999"} -->
 
 **Abschließung und Veröffentlichung der Landeswahlvorschläge**
-§ 49. (1) Spätestens am vierundzwanzigsten Tag vor dem Wahltag hat die Landeswahlbehörde die Wahlvorschläge abzuschließen. Falls eine Landesparteiliste oder Regionalparteiliste überzählige Bewerber enthält, sind diese zu streichen. Anschließend sind die Wahlvorschläge zu veröffentlichen.
+§ 49. (1) Spätestens am einunddreißigsten Tag vor dem Wahltag hat die Landeswahlbehörde die Wahlvorschläge abzuschließen. Falls eine Landesparteiliste oder Regionalparteiliste überzählige Bewerber enthält, sind diese zu streichen. Anschließend sind die Wahlvorschläge zu veröffentlichen.
 (2) Nach der Veröffentlichung an Wahlvorschlägen festgestellte Mängel berühren die Gültigkeit dieser Wahlvorschläge nicht.
 (3) In der Veröffentlichung nach Abs. 1 hat sich die Reihenfolge der Parteien, die im zuletzt gewählten Nationalrat vertreten waren, nach der Zahl der Mandate, die die Parteien bei der letzten Nationalratswahl im ganzen Bundesgebiet erreicht haben, zu richten. Ist die Zahl der Mandate gleich, so bestimmt sich die Reihenfolge nach der bei der letzten Nationalratswahl ermittelten Gesamtsumme der Parteistimmen; sind auch diese gleich, so hat die Bundeswahlbehörde durch das Los, das von dem an Jahren jüngsten Mitglied zu ziehen ist, zu entscheiden. Die so ermittelte Reihenfolge ist von der Bundeswahlbehörde den Landeswahlbehörden bis spätestens am dreißigsten Tag vor dem Wahltag bekanntzugeben und ist für die Landeswahlbehörden verbindlich.
 (4) Im Anschluß an die nach Abs. 3 gereihten Parteien sind die übrigen wahlwerbenden Parteien anzuführen, wobei sich ihre Reihenfolge nach dem Zeitpunkt der Einbringung des Wahlvorschlages zu richten hat. Bei gleichzeitig eingebrachten Wahlvorschlägen entscheidet über die Reihenfolge die Landeswahlbehörde durch das Los, das von dem an Jahren jüngsten Mitglied zu ziehen ist.
@@ -485,11 +485,11 @@ Landeswahlvorschläge mit gleichen Wahlwerbern
 (7) Bei allen wahlwerbenden Parteien sind die Parteibezeichnungen einschließlich allfälliger Kurzbezeichnungen mit gleich großen Druckbuchstaben in für jede wahlwerbende Partei gleich große Rechtecke mit schwarzer Druckfarbe einzutragen. Für die Kurzbezeichnung sind hierbei einheitlich große schwarze Druckbuchstaben zu verwenden. Vor jeder Parteibezeichnung ist in schwarzem Druck das Wort „Liste“ und darunter größer die jeweilige fortlaufende Ziffer anzuführen. Bei mehr als dreizeiligen Parteibezeichnungen kann die Größe der Druckbuchstaben dem zur Verfügung stehenden Raum entsprechend angepaßt werden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12013947","since":"1993-05-01"} -->
+<!-- {"label":"§ 50","id":"NOR12017555","since":"1999-06-25","amended_by":"BGBl. I Nr. 90/1999"} -->
 
 **Zurückziehung von Landeswahlvorschlägen und Regionalparteilisten**
-§ 50. (1) Eine wahlwerbende Partei kann ihren Landeswahlvorschlag durch eine schriftliche Erklärung zurückziehen. Diese Erklärung muß jedoch spätestens am siebenundzwanzigsten Tag vor dem Wahltag bis 17 Uhr bei der Landeswahlbehörde einlangen und von den drei Mitgliedern des Nationalrates oder der Hälfte der Wahlberechtigten, die seinerzeit den Wahlvorschlag unterstützt haben, gefertigt sein.
-(2) Ein Landeswahlvorschlag gilt weiters als zurückgezogen, wenn sämtliche Wahlwerber der Landesparteiliste im eigenen Namen schriftlich bis zum siebenundzwanzigsten Tag vor dem Wahltag gegenüber der Landeswahlbehörde auf ihre Wahlwerbung verzichtet haben.
+§ 50. (1) Eine wahlwerbende Partei kann ihren Landeswahlvorschlag durch eine schriftliche Erklärung zurückziehen. Diese Erklärung muß jedoch spätestens am vierunddreißigsten Tag vor dem Wahltag bis 17 Uhr bei der Landeswahlbehörde einlangen und von den drei Mitgliedern des Nationalrates oder der Hälfte der Wahlberechtigten, die seinerzeit den Wahlvorschlag unterstützt haben, gefertigt sein.
+(2) Ein Landeswahlvorschlag gilt weiters als zurückgezogen, wenn sämtliche Wahlwerber der Landesparteiliste im eigenen Namen schriftlich bis zum vierunddreißigsten Tag vor dem Wahltag gegenüber der Landeswahlbehörde auf ihre Wahlwerbung verzichtet haben.
 (3) Haben solcherart alle Wahlwerber auf einer Regionalparteiliste auf ihre Wahlwerbung verzichtet, so gilt lediglich diese Regionalparteiliste als zurückgezogen.
 
 ## § 51
@@ -616,10 +616,10 @@ Betreten des Wahllokals
 (2) Sofern es zur ungestörten Durchführung der Wahl erforderlich erscheint, kann der Wahlleiter verfügen, daß die Wähler nur einzeln in das Wahllokal eingelassen werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12017108","since":"1999-01-01","amended_by":"BGBl. I Nr. 161/1998"} -->
+<!-- {"label":"§ 66","id":"NOR12017556","since":"1999-06-25","amended_by":"BGBl. I Nr. 90/1999"} -->
 
 Persönliche Ausübung des Wahlrechts
-§ 66. (1) Das Wahlrecht ist persönlich auszuüben; körper- oder sinnesbehinderte Wähler dürfen sich von einer Person, die sie selbst auswählen können und gegenüber dem Wahlleiter bestätigen müssen, führen und sich bei der Wahlhandlung helfen lassen. Von diesen Fällen abgesehen, darf eine Wahlzelle jeweils nur von einer Person betreten werden.
+§ 66. (1) Das Wahlrecht ist persönlich auszuüben; blinden oder schwer sehbehinderten Wählern sind seitens der Wahlbehörde als Hilfsmittel zur Ermöglichung der selbständigen Wahlausübung Stimmzettel-Schablonen zur Verfügung zu stellen. Körper- oder sinnesbehinderte Wähler dürfen sich von einer Person, die sie selbst auswählen können und gegenüber dem Wahlleiter bestätigen müssen, führen und sich bei der Wahlhandlung helfen lassen. Von diesen Fällen abgesehen, darf eine Wahlzelle jeweils nur von einer Person betreten werden.
 (2) Als körper- oder sinnesbehindert gelten Personen, denen die Ausfüllung des amtlichen Stimmzettels ohne fremde Hilfe nicht zugemutet werden kann.
 (3) Über die Zulässigkeit der Inanspruchnahme einer Geleitperson entscheidet im Zweifelsfall die Wahlbehörde. Jede Stimmenabgabe mit Hilfe einer Geleitperson ist in der Niederschrift festzuhalten.
 (4) Wer sich fälschlich als blind, schwer sehbehindert oder gebrechlich ausgibt, begeht eine Verwaltungsübertretung und wird von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen bestraft.
@@ -675,11 +675,11 @@ Stimmenabgabe
 (4) Im übrigen sind auch bei der Ausübung des Wahlrechts nach den Abs. 2 und 3 die Bestimmungen dieses Bundesgesetzes, insbesondere die der §§ 39 und 40 sowie 68 und 70 über die Teilnahme an der Wahl und die Ausübung des Wahlrechts mittels Wahlkarten zu beachten.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12013970","since":"1993-05-01"} -->
+<!-- {"label":"§ 73","id":"NOR12017557","since":"1999-06-25","amended_by":"BGBl. I Nr. 90/1999"} -->
 
 **Ausübung der Wahl durch bettlägerige oder in ihrer Freiheit beschränkte Wahlkartenwähler**
 § 73. (1) Um Wahlberechtigten, die auf Grund eines Antrages gemäß § 38 Abs. 2 eine Wahlkarte besitzen, die Ausübung des Wahlrechts zu erleichtern, haben die Gemeindewahlbehörden, in Wien der Magistrat, spätestens am zweiten Tag vor dem Wahltag besondere Wahlbehörden einzurichten, die diese Personen während der festgesetzten Wahlzeit aufsuchen. Die Bestimmungen der §§ 52 und 54 sind sinngemäß zu beachten.
-(2) Bei Ausübung des Wahlrechts vor den besonderen Wahlbehörden sind die Vorschriften des § 72 Abs. 3 und 5 sinngemäß anzuwenden.
+(2) Bei Ausübung des Wahlrechts vor den besonderen Wahlbehörden sind die Vorschriften des § 72 Abs. 3 und 4 sinngemäß anzuwenden.
 (3) Die Stimmzettelprüfung durch die besonderen Wahlbehörden umfaßt nur die im § 84 Abs. 2 bestimmte Feststellung. Die Wahlkuverts von Wahlkartenwählern gemäß § 38 Abs. 2 aus anderen Regionalwahlkreisen sind gesondert zu zählen und den gemäß Abs. 4 tätig werdenden Wahlbehörden gesondert zu übergeben. Hinsichtlich der Niederschrift der besonderen Wahlbehörden ist § 85 Abs. 2 lit. a bis h, Abs. 3 lit. a bis d und g sowie Abs. 4 sinngemäß anzuwenden.
 (4) Die Gemeindewahlbehörden, in Wien der Magistrat, haben unter Bedachtnahme auf die Wahrung des Wahlgeheimnisses jene Wahlbehörde zu bestimmen, welche das Wahlergebnis der besonderen Wahlbehörden festzustellen hat. Diese Wahlbehörde hat sodann die ungeöffnet übernommenen Wahlkuverts der bettlägerigen oder in ihrer Freiheit beschränkten Wähler des Regionalwahlkreises in die Feststellung ihres eigenen Wahlergebnisses ununterscheidbar einzubeziehen; die Wahlkuverts von bettlägerigen oder in ihrer Freiheit beschränkten Wählern aus anderen Regionalwahlkreisen sind nach den §§ 84 Abs. 3 und 85 Abs. 3 lit. h zu behandeln. Die Wahlakten einschließlich der Niederschriften der besonderen Wahlbehörden sind von diesen der feststellenden Wahlbehörde unverzüglich zu überbringen und bilden einen Teil deren Wahlaktes.
 
@@ -690,15 +690,15 @@ Stimmenabgabe
 § 74. Um den in gerichtlichen Gefangenenhäusern, Strafvollzugsanstalten, im Maßnahmenvollzug oder in Hafträumen Untergebrachten die Ausübung des Wahlrechts zu erleichtern, kann die Gemeindewahlbehörde, in Wien der Magistrat, für den örtlichen Unterbringungsbereich einen oder mehrere besondere Wahlsprengel errichten. Im übrigen sind die Bestimmungen für die Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten (§ 72) sinngemäß zu beachten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12013972","since":"1993-05-01"} -->
+<!-- {"label":"§ 75","id":"NOR12017558","since":"1999-06-25","amended_by":"BGBl. I Nr. 90/1999"} -->
 
 **5. Abschnitt**
 **Amtlicher Stimmzettel**
 **Amtliche Stimmzettel des Landeswahlkreises**
-§ 75. (1) Die amtlichen Stimmzettel für die Regionalwahlkreise des Landeswahlkreises haben für jede wahlwerbende Partei eine gleichgroße Spalte vorzusehen. Sie hat die Listennummer, einen Kreis, die Parteibezeichnung einschließlich der allfälligen Kurzbezeichnung, jeweils darunter einen freien Raum zur Eintragung eines Bewerbers auf der Landesparteiliste der gewählten Partei sowie Bewerberrubriken in der Reihenfolge der Regionalparteiliste mit Kreisen und arabischen Ziffern unter Angabe von Familien- und Vornamen und Geburtsjahr, im übrigen aber unter Berücksichtigung der gemäß § 49 erfolgten Veröffentlichung die aus dem Muster Anlage 6 ersichtlichen Angaben zu enthalten. Die amtlichen Stimmzettel dürfen nur auf Anordnung der Landeswahlbehörde hergestellt werden.
+§ 75. (1) Die amtlichen Stimmzettel für die Regionalwahlkreise des Landeswahlkreises haben für jede wahlwerbende Partei eine gleichgroße Spalte vorzusehen. Sie hat die Listennummer, einen Kreis, die Parteibezeichnung einschließlich der allfälligen Kurzbezeichnung, jeweils darunter einen freien Raum zur Eintragung eines Bewerbers auf der Landesparteiliste der gewählten Partei sowie Bewerberrubriken in der Reihenfolge der Regionalparteiliste mit Kreisen und arabischen Ziffern unter Angabe von Familien- und Vornamen und Geburtsjahr, im übrigen aber unter Berücksichtigung der gemäß § 49 erfolgten Veröffentlichung die aus dem Muster Anlage 6 ersichtlichen Angaben zu enthalten. In gleicher Weise sind Stimmzettel-Schablonen (§ 66 Abs. 1) herzustellen. Die amtlichen Stimmzettel und die Stimmzettel-Schablonen dürfen nur auf Anordnung der Landeswahlbehörde hergestellt werden.
 (2) Die Größe der amtlichen Stimmzettel des Landeswahlkreises hat sich nach der Anzahl der im Landeswahlkreis zu berücksichtigenden Listennummern und nach der Anzahl der Regionalbewerber der Parteien zu richten. Das Ausmaß hat zumindest dem Format DIN A3 zu entsprechen. Es sind für alle Parteibezeichnungen die gleiche Größe der Rechtecke und der Druckbuchstaben, für die allfälligen Kurzbezeichnungen einheitlich größtmögliche Druckbuchstaben zu verwenden. Bei mehr als dreizeiligen Parteibezeichnungen kann die Größe der Druckbuchstaben dem zur Verfügung stehenden Raum entsprechend angepaßt werden. Das Wort „Liste“ ist klein zu drucken, für die Listennummern können einheitlich größere Ziffern verwendet werden. Die Farbe aller Aufdrucke hat ausschließlich schwarz zu sein. Die Trennungslinien der Rechtecke und die Kreise haben in gleicher Stärke ausgeführt zu werden.
 (3) Die amtlichen Stimmzettel des Landeswahlkreises sind durch die Landeswahlbehörde den Sprengelwahlbehörden in Wien unmittelbar, den Gemeinde- und Sprengelwahlbehörden außerhalb Wiens über die Bezirkshauptmannschaft und Gemeinden, bei Städten mit eigenem Statut über diese, entsprechend der endgültigen Zahl der Wahlberechtigten im Bereich der Wahlbehörde, zuzüglich einer Reserve von 15% zu übermitteln. Eine weitere Reserve von 5% ist den Bezirksverwaltungsbehörden für einen allfälligen zusätzlichen Bedarf der Wahlbehörden am Wahltag zur Verfügung zu stellen. Die amtlichen Stimmzettel des Landeswahlkreises sind jeweils gegen eine Empfangsbestätigung in zweifacher Ausfertigung auszufolgen; hierbei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt.
-(4) Die Kosten der Herstellung des amtlichen Stimmzettels sind vom Bund zu tragen.
+(4) Die Kosten der Herstellung des amtlichen Stimmzettels und der Stimmzettel-Schablone (§ 66 Abs. 1) sind vom Bund zu tragen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12013973","since":"1993-05-01"} -->
@@ -1010,20 +1010,20 @@ Bericht an die Bundeswahlbehörde
 (2) Die Wahlakten der Landeswahlbehörde sind hierauf unverzüglich der Bundeswahlbehörde unter Verschluß einzusenden oder mit Boten zu übermitteln.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12014003","since":"1993-05-01"} -->
+<!-- {"label":"§ 106","id":"NOR12017559","since":"1999-06-25","amended_by":"BGBl. I Nr. 90/1999"} -->
 
 **3. Abschnitt**
 **Aufgaben der Bundeswahlbehörde**
 **Drittes Ermittlungsverfahren**
 **Einbringung der Bundeswahlvorschläge**
-§ 106. (1) Wahlwerbenden Parteien, die Landeswahlvorschläge eingebracht haben, steht nur dann ein Anspruch auf Zuweisung von Mandaten im dritten Ermittlungsverfahren zu, wenn sie einen Bundeswahlvorschlag eingebracht haben und gemäß § 107 Abs. 2 nicht von der Zuweisung von Mandaten ausgeschlossen sind.
-(2) Der Bundeswahlvorschlag ist spätestens am sechzehnten Tag vor dem Wahltag bei der Bundeswahlbehörde einzubringen; er muß von wenigstens einer Person mitunterschrieben sein, die in einem Landeswahlvorschlag eines Landeswahlkreises als zustellungsbevollmächtigter Vertreter einer Partei derselben Parteibezeichnung aufgenommen ist. In den Bundeswahlvorschlag können auch Personen aufgenommen werden, die als Bewerber dieser Partei in einem der Landeswahlkreise in einem Landeswahlvorschlag angeführt sind.
+§106. (1) Wahlwerbenden Parteien, die Landeswahlvorschläge eingebracht haben, steht nur dann ein Anspruch auf Zuweisung von Mandaten im dritten Ermittlungsverfahren zu, wenn sie einen Bundeswahlvorschlag eingebracht haben und gemäß §107 Abs.2 nicht von der Zuweisung von Mandaten ausgeschlossen sind.
+(2) Der Bundeswahlvorschlag ist spätestens am zwanzigsten Tag vor dem Wahltag bei der Bundeswahlbehörde einzubringen; er muß von wenigstens einer Person mitunterschrieben sein, die in einem Landeswahlvorschlag eines Landeswahlkreises als zustellungsbevollmächtigter Vertreter einer Partei derselben Parteibezeichnung aufgenommen ist. In den Bundeswahlvorschlag können auch Personen aufgenommen werden, die als Bewerber dieser Partei in einem der Landeswahlkreise in einem Landeswahlvorschlag angeführt sind.
 (3) Der Bundeswahlvorschlag hat zu enthalten:
 - 1. die unterscheidende Parteibezeichnung in Worten und eine allfällige Kurzbezeichnung in Buchstaben;
 - 2. die Bundesparteiliste, das ist ein Verzeichnis der Bewerber für die Zuweisung von Mandaten im dritten Ermittlungsverfahren. In der Bundesparteiliste sind die Bewerber in der beantragten Reihenfolge mit arabischen Ziffern unter Angabe des Familien- und Vornamens, Geburtsjahres, Berufes und der Adresse jedes Bewerbers zu verzeichnen. Bei einem Bewerber, der bereits in einem der Landeswahlkreise in einem Landeswahlvorschlag der den Bundeswahlvorschlag einbringenden Partei aufscheint, ist auch anzugeben, auf welchen Parteilisten (Landesparteiliste, Regionalparteiliste) er als Bewerber eines Landeswahlvorschlages angeführt ist;
 - 3. die Bezeichnung des zustellungsbevollmächtigten Vertreters (Vor- und Familienname, Beruf, Adresse).
-(4) Die Bundeswahlbehörde hat die Bundeswahlvorschläge unverzüglich nach ihrem Einlangen zu überprüfen, ob sie den Vorschriften der Abs. 2 und 3 entsprechen. Der Bundeswahlleiter hat hierbei in sinngemäßer Anwendung des § 42 Abs. 1 vorzugehen. Bundeswahlvorschläge, die diesen Vorschriften nicht entsprechen, gelten als nicht eingebracht.
-(5) Spätestens am vierzehnten Tag vor dem Wahltag hat die Bundeswahlbehörde die Bundeswahlvorschläge abzuschließen und im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren.
+(4) Die Bundeswahlbehörde hat die Bundeswahlvorschläge unverzüglich nach ihrem Einlangen zu überprüfen, ob sie den Vorschriften der Abs.2 und 3 entsprechen. Der Bundeswahlleiter hat hierbei in sinngemäßer Anwendung des §42 Abs.1 vorzugehen. Bundeswahlvorschläge, die diesen Vorschriften nicht entsprechen, gelten als nicht eingebracht.
+(5) Spätestens am sechzehnten Tag vor dem Wahltag hat die Bundeswahlbehörde die Bundeswahlvorschläge abzuschließen und im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR12014004","since":"1993-05-01"} -->
