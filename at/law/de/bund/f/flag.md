@@ -120,16 +120,42 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12113196","since":"1997-01-01","amended_by":"BGBl. I Nr. 14/1997"} -->
+<!-- {"label":"§ 8","id":"NOR12114288","since":"1999-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
-(2) Die Familienbeihilfe beträgt für jedes Kind monatlich 1 300 S. Die Familienbeihilfe erhöht sich für jedes Kind ab Beginn des Kalendermonats, in dem das Kind das 10. Lebensjahr vollendet, um monatlich 250 S; sie erhöht sich weiters ab 1. September 1992 ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 300 S.
+(2) Ab 1. Jänner 1999 beträgt die Familienbeihilfe für jedes Kind 1 425 S. Die Familienbeihilfe erhöht sich für jedes Kind ab Beginn des Kalendermonats, in dem das Kind das 10. Lebensjahr vollendet, um monatlich 250 S; sie erhöht sich weiters ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 300 S. Diese Beträge gelten für eine Vollwaise (§ 6) entsprechend.
 (3) Die Familienbeihilfe einer Vollwaise (§ 6) beträgt monatlich 1 300 S; sie erhöht sich ab Beginn des Kalendermonats, in dem die Vollwaise das 10. Lebensjahr vollendet, um monatlich 250 S; sie erhöht sich weiters ab 1. September 1992 ab Beginn des Kalendermonats, in dem die Vollwaise das 19. Lebensjahr vollendet, um monatlich 300 S.
-(4) Für jedes Kind, das erheblich behindert ist, erhöht sich die Familienbeihilfe monatlich um 1 650 S.
+(4) Ab 1. Jänner 1999 erhöht sich die Familienbeihilfe für jedes Kind, das erheblich behindert ist, monatlich um 1 775 S.
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind die Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152 in der jeweils geltenden Fassung, und die diesbezügliche Verordnung des Bundesministeriums für soziale Verwaltung vom 9. Juni 1965, BGBl. Nr. 150 in der jeweils geltenden Fassung, anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung eines inländischen Amtsarztes, einer inländischen Universitätsklinik, einer Fachabteilung einer inländischen Krankenanstalt oder eines Mobilen Beratungsdienstes der Bundesämter für Soziales und Behindertenwesen nachzuweisen. Kann auf Grund dieser Bescheinigung die erhöhte Familienbeihilfe nicht gewährt werden, hat das Finanzamt einen Bescheid zu erlassen. Zur Entscheidung über eine Berufung gegen diesen Bescheid hat die Finanzlandesdirektion ein Gutachten des nach dem Wohnsitz des Berufungswerbers zuständigen Bundesamtes für Soziales und Behindertenwesen einzuholen. Benötigt das Bundesamt für Soziales und Behindertenwesen hiefür ein weiteres Sachverständigengutachten, sind die diesbezüglichen Kosten aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
 (Anm.: Abs. 8 aufgehoben durch BGBl. Nr. 201/1996)
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12114290","since":"1999-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
+
+§ 9. Zusätzlich zur Familienbeihilfe haben Personen unter folgenden Voraussetzungen (§§ 9a bis 9d) Anspruch auf einen Mehrkindzuschlag. Der Mehrkindzuschlag steht für jedes ständig im Bundesgebiet lebende dritte und weitere Kind zu, für das Familienbeihilfe gewährt wird. Ab 1. Jänner 1999 beträgt der Mehrkindzuschlag monatlich 200 S für das dritte und jedes weitere Kind.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR12114292","since":"1999-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
+
+§ 9a. (1) Der Anspruch auf Mehrkindzuschlag ist abhängig vom Anspruch auf Familienbeihilfe und vom Einkommen des Kalenderjahres, das vor dem Kalenderjahr liegt, für das der Antrag auf Gewährung des Mehrkindzuschlages gestellt wird. Der Mehrkindzuschlag steht nur zu, wenn das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) des anspruchsberechtigten Elternteils und seines im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten insgesamt das Zwölffache der Höchstbeitragsgrundlage zur Sozialversicherung (§ 45 ASVG) für einen Kalendermonat nicht übersteigt. Das Einkommen des Ehegatten oder Lebensgefährten ist nur dann zu berücksichtigen, wenn dieser im Kalenderjahr, das vor dem Kalenderjahr liegt, für das der Mehrkindzuschlag beantragt wird, mehr als sechs Monate im gemeinsamen Haushalt gelebt hat.
+(2) Ein Verlustausgleich zwischen den Einkünften der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten ist nicht zulässig.
+
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR12114293","since":"1999-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
+
+§ 9b. Der Mehrkindzuschlag ist für jedes Kalenderjahr gesondert bei dem für die Erhebung der Abgaben vom Einkommen zuständigen Finanzamt zu beantragen; er wird höchstens für fünf Jahre rückwirkend vom Beginn des Monats der Antragstellung gewährt. Die Auszahlung erfolgt im Wege der Veranlagung. Unterbleibt eine Veranlagung, ist in bezug auf die Auszahlung des Mehrkindzuschlages § 40 des Einkommensteuergesetzes 1988 sinngemäß anzuwenden. In diesem Fall kann zugunsten des im gemeinsamen Haushalt lebenden Elternteils oder Lebensgefährten, der veranlagt wird, auf den Anspruch auf den Mehrkindzuschlag verzichtet werden.
+
+## § 9c
+<!-- {"label":"§ 9c","id":"NOR12114294","since":"1999-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
+
+§ 9c. Auf den Mehrkindzuschlag sind die Bestimmungen der Abschnitte I und III des Bundesgesetzes betreffend die Familienbeihilfe sinngemäß anzuwenden, soweit in den §§ 9 bis 9d nichts anderes bestimmt ist.
+
+## § 9d
+<!-- {"label":"§ 9d","id":"NOR12114295","since":"1999-01-01"} -->
+
+§ 9d. Für Zeiträume, für die eine in § 46 des Familienlastenausgleichsgesetzes 1967 genannte Gebietskörperschaft oder gemeinnützige Krankenanstalt verpflichtet ist, die Familienbeihilfe auszuzahlen, ist der Aufwand für den Mehrkindzuschlag dem Ausgleichsfonds für Familienbeihilfen zu ersetzen. In diesen Fällen ist ein Bescheid zu erlassen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12111643","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -139,14 +165,6 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (3) Die Familienbeihilfe und die erhöhte Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 4) werden höchstens für fünf Jahre rückwirkend vom Beginn des Monats der Antragstellung gewährt. In bezug auf geltend gemachte Ansprüche ist § 209 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, anzuwenden.
 (4) Für einen Monat gebührt Familienbeihilfe nur einmal.
 (5) Minderjährige, die das 16. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Familienbeihilfe und zur Empfangnahme der Familienbeihilfe nicht der Einwilligung des gesetzlichen Vertreters.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR12111644","since":"1996-05-01"} -->
-
-§ 12. (1) Das Vormundschafts- oder Pflegschaftsgericht hat eine geeignete Person zu ermächtigen, die Familienbeihilfe an Stelle des Anspruchsberechtigten in Empfang zu nehmen, wenn dieser zum Unterhalt oder zur Pflege des minderjährigen Kindes, für welches ihm die Familienbeihilfe gewährt wird, nicht angemessen beiträgt. Das Gericht hat von Amts wegen zu entscheiden, wenn es Kenntnis dieser Voraussetzungen erlangt.
-(2) Das Gericht hat den Beschluß nach Abs. 1 nach Eintritt der Rechtskraft dem Wohnsitzfinanzamt des Anspruchsberechtigten (§ 13) zuzuleiten. Das Finanzamt hat sodann die Auszahlung der Familienbeihilfe an die durch das Gericht ermächtigte Person zu verfügen.
-(3) Erstreckt sich die Auszahlungsverfügung gemäß Abs. 2 nicht auf die gesamte, dem Anspruchsberechtigten zustehende Familienbeihilfe, sondern nur auf die Familienbeihilfe für einzelne Kinder, so sind die aus Gründen des Alters oder einer erheblichen Behinderung vorgesehenen Erhöhungen den Kindern zuzurechnen, für welche die Erhöhungen gewährt werden.
-(4) Das Gericht hat die Ermächtigung gemäß Abs. 1 zu widerrufen oder abzuändern, wenn sich die Voraussetzungen geändert haben; sind die Voraussetzungen für die Gewährung der Familienbeihilfe überhaupt weggefallen, verliert der Beschluß seine Wirksamkeit.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR12095377","since":"1978-01-01","amended_by":"BGBl. Nr. 646/1977"} -->
@@ -518,9 +536,9 @@ bezieht.
 Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichische Staatsbürgerschaft eines der beiden Elternteile oder durch einen dreijährigen ständigen Aufenthalt eines der beiden Elternteile im Bundesgebiet unmittelbar vor dem maßgebenden Stichtag (Abs. 1) ersetzt.
 
 ## § 38f
-<!-- {"label":"§ 38f","id":"NOR12113199","since":"1997-01-01","amended_by":"BGBl. I Nr. 14/1997"} -->
+<!-- {"label":"§ 38f","id":"NOR12114296","since":"1999-01-01"} -->
 
-§ 38f. (1) Der Mutter-Kind-Paß-Bonus steht nur zu, wenn das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) des anspruchsberechtigten Elternteils und seines im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten insgesamt im Jahr der Geburt des Kindes das Elffache der Höchstbeitragsgrundlage zur Sozialversicherung (§ 45 ASVG) für einen vollen Kalendermonat nicht übersteigt.
+§ 38f. (1) Der Mutter-Kind-Paß-Bonus steht nur zu, wenn das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) des anspruchsberechtigten Elternteils und seines im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten insgesamt im Jahr der Geburt des Kindes das zwölffache der Höchstbeitragsgrundlage zur Sozialversicherung (§ 45 ASVG) für einen vollen Kalendermonat nicht übersteigt.
 (2) Ein Verlustausgleich zwischen den Einkommen der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten ist nicht zulässig.
 (3) Liegt ein Einkommensteuerbescheid noch nicht vor, hat der Antragsteller die Höhe des Einkommens glaubhaft zu machen.
 
