@@ -45,6 +45,15 @@ Besoldung der im Ausland verwendeten Beamten
 (5) Die Kaufkraft-Ausgleichszulage und die Auslandsverwendungszulage gelten als Aufwandsentschädigung.
 (6) Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können die Bezüge, die Kaufkraft-Ausgleichszulage und die Auslandsverwendungszulage mit Zustimmung des Bundesministeriums für Finanzen ganz oder teilweise in einer ausländischen Währung ausgezahlt werden. Aus denselben Gründen können die Bezüge, die Kaufkraft-Ausgleichszulage und die Auslandsverwendungszulage mit Zustimmung des Bundesministeriums für Finanzen bis zu drei Monaten im voraus ausgezahlt werden.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12096053","since":"1970-08-08","amended_by":"BGBl. Nr. 245/1970"} -->
+
+Vorschuß und Geldaushilfe
+§ 23. (1) Ist der Beamte unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auf Antrag ein Vorschuß bis zur Höhe des dreifachen Monatsbezuges gewährt werden. Ist das Dienstverhältnis noch provisorisch, so ist die Höhe des Vorschusses mit dem Betrag begrenzt, der dem Beamten im Falle des Ausscheidens aus dem Dienstverhältnis als Abfertigung gebühren würde (§ 27 Abs. 1). Die Gewährung des Vorschusses kann von Sicherstellungen abhängig gemacht werden.
+(2) Der Vorschuß ist durch Abzug von den gebührenden Bezügen längstens binnen vier Jahren hereinzubringen; bei der Festsetzung der Abzugsraten ist auf die wirtschaftlichen Verhältnisse des Beamten billige Rücksicht zu nehmen. Der Beamte kann den Vorschuß auch vorzeitig zurückzahlen. Scheidet der Beamte aus dem Dienststand aus, so können zur Deckung eines noch nicht zur Gänze zurückgezahlten Vorschusses die dem ausscheidenden Beamten zustehenden Geldleistungen sowie die den Angehörigen und Hinterbliebenen zustehenden Geldleistungen - ausgenommen der Todesfallbeitrag, der Bestattungskostenbeitrag und der Pflegekostenbeitrag - herangezogen werden.
+(3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des dreifachen Monatsbezuges übersteigt oder der binnen einem Zeitraum von mehr als vier Jahren zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für Finanzen erforderlich.
+(4) Ist der Beamte unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
+
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12094258","since":"1956-02-01"} -->
 
@@ -166,24 +175,18 @@ am Eintritt in den öffentlichen Dienst behindert war, sofern nicht die Vorausse
 (3) Auf Südtiroler und Kanaltaler im Sinne des § 1 des Bundesgesetzes BGBl. Nr. 97/1955 und auf Heimatvertriebene sind § 12 Abs. 2 Z 1 des Gehaltsgesetzes 1956 in der Fassung des Art. I und Abs. 1 Z 1 und 4 dieses Artikels auch dann anzuwenden, wenn die betreffenden Dienstzeiten oder Wehrdienstzeiten in ihrem früheren Heimatstaat zurückgelegt wurden.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161227","since":"1969-03-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161222","since":"1970-08-08"} -->
 
 **Artikel III**
-**(Anm.: Zu § 12 des Gehaltsgesetzes 1956, BGBl. Nr. 54)**
-(1) (Anm.: Gegenstandslos)
-(2) Für die am 1. März 1969 im Dienststand befindlichen Beamten gilt der Tag, der sich aus ihrer tatsächlichen Dienstzeit und den ihnen für die Vorrückung angerechneten Vordienstzeiten ergibt (fiktiver Dienstantrittstag), ab 1. März 1969 als Vorrückungsstichtag im Sinne des § 8 Abs. 1 des Gehaltsgesetzes 1956. Der fiktive Dienstantrittstag ist bei Beamten, die vor dem 1. Feber 1956 in einer der Verwendungsgruppen E, D, C, W 3 oder W 2 angestellt wurden und denen nach diesem Zeitpunkt keine Vordienstzeiten oder Vordienstzeiten im Gesamtausmaß von weniger als zwei Jahren angerechnet wurden, in der Weise zu ermitteln, daß die Zeit dem 1. Feber 1956 vorangesetzt wird, die im Wege der Zeitvorrückung für das Erreichen der bezugsrechtlichen Stellung notwendig ist, die sie gemäß § 83 Abs. 1 oder 2 des Gehaltsgesetzes 1956 oder gemäß Art. VII Abs. 1 der Gehaltsüberleitungsgesetz-Novelle 1956, BGBl. Nr. 55, erhalten haben.
-(3) Beamte, die sich am 1. März 1969 im Dienststand befinden und - abgesehen von Maßnahmen gemäß § 7 des Beamten-Überleitungsgesetzes und gemäß § 49 des Wehrgesetzes (Anm.: BGBl. Nr. 181/1955) - nicht unmittelbar in eine höhere Gehaltsstufe, Dienstklasse oder Standesgruppe aufgenommen wurden, können beantragen, daß ihr gemäß Abs. 2 geltender Vorrückungsstichtag neu festgesetzt wird.
-(4) Für Beamte, die einen Antrag gemäß Abs. 3 stellen, ist der Vorrückungsstichtag nach den Bestimmungen des § 12 des Gehaltsgesetzes 1956 in der Fassung des Art. I und nach Art. II neu festzusetzen, wenn dieser Vorrückungsstichtag günstiger ist als der nach Abs. 2. In den Fällen des Abs. 2 zweiter Satz sind hiebei alle vor dem 1. Feber 1956 liegenden Zeiten nach § 12 des Gehaltsgesetzes 1956 in der Fassung des Art. I und des Art. I der 20. Gehaltsgesetz-Novelle und nach Art. II zu behandeln.
-(5) Bei der Ermittlung des Vorrückungsstichtages gemäß Abs. 4 ist eine gemäß § 2 Abs. 6 der Vordienstzeitenverordnung 1957 in der bis zum 28. Feber 1969 geltenden Fassung angerechnete Behinderungszeit sowie eine gemäß § 2 Abs. 2 im Zusammenhang mit § 4 Abs. 2 zweiter Satz der Vordienstzeitenverordnung 1957 oder gemäß § 2 Abs. 2 im Zusammenhang mit § 4 Abs. 2 zweiter Satz der Vordienstzeitenverordnung, BGBl. Nr. 73/1948, zur Gänze angerechnete Zeit zur Gänze zu berücksichtigen.
-(6) Wird der Vorrückungsstichtag nach Abs. 4 festgesetzt, so ist bei Beamten der Verwendungsgruppen A und H 1, die sich am Tag des Wirksamwerdens der Verbesserung des Vorrückungsstichtages (Abs. 8), in den Dienstklassen VII, VIII oder IX befinden, und bei Beamten der Verwendungsgruppen B, W 1 und H 2, die sich an diesem Tag in den Dienstklassen VI, VII oder VIII befinden, zu prüfen, ob sich unter der Annahme, die günstigeren, für die Berechnung des Vorrückungsstichtages maßgebenden Bestimmungen hätten bereits zum Zeitpunkt ihres Eintrittes in das öffentlich-rechtliche Bundesdienstverhältnis gegolten, eine Verbesserung ihrer besoldungsrechtlichen Stellung ergeben hätte. Trifft dies zu, so ist ihre besoldungsrechtliche Stellung in der Dienstklasse dementsprechend neu festzusetzen. ... (Anm.: Der letzte Satz ist gegenstandslos)
-(7) Die besoldungsrechtliche Stellung der übrigen Beamten, deren Vorrückungsstichtag nach Abs. 4 festgesetzt wird, ist um den Zeitraum zu verbessern, um den der gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 auf den nächstliegenden Vorrückungstermin gerundete verbesserte Vorrückungsstichtag vor dem gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 auf den nächstliegenden Vorrückungstermin gerundeten Vorrückungsstichtag nach Abs. 2 liegt. ... (Anm.: Der letzte Satz ist gegenstandslos)
-(8) Die Verbesserung des Vorrückungsstichtages gemäß Abs. 4 und die Verbesserung der besoldungsrechtlichen Stellung gemäß Abs. 6 und 7 sind,
-- 1. (Anm.: Gegenstandslos)
-- 2. wenn der Antrag gemäß Abs. 3 nach dem 31. Dezember 1971 gestellt wurde, mit Wirksamkeit von dem auf den Tag der Antragstellung nächstfolgenden Monatsersten
-durchzuführen.
-(9) (Anm.: Gegenstandslos)
-(10) Bei Beamten, auf die Abs. 6 oder 7 angewendet wurde und die innerhalb von drei Jahren ab dem Wirksamwerden dieser Maßnahme in die nächsthöhere Dienstklasse befördert werden, kann aus Anlaß dieser Beförderung und mit deren Wirksamkeit im Einvernehmen mit dem Bundeskanzleramt die besoldungsrechtliche Stellung unter Bedachtnahme auf Abs. 6 günstiger festgesetzt werden, als sie sich aus § 33 des Gehaltsgesetzes 1956 ergibt.
-(11) Eine Anrechnung gemäß § 86 Abs. 1 des Gehaltsgesetzes 1956 wird durch Maßnahmen nach Abs. 6 bis 10 nicht berührt.
+**(Anm.: aus BGBl. Nr. 245/1970, zu § 20c, BGBl. Nr. 54/1956)**
+(1) Bei Beamten des Dienststandes, die vor dem 1. März 1969 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen wurden, sind für die Ermittlung einer Jubiläumsbelohnung gemäß § 20 Abs. 2 bis 5 (Anm.: jetzt § 20c) des Gehaltsgesetzes 1956 in der Fassung des Art. I auch folgende Zeiten zu berücksichtigen:
+- 1. die im Art. II der 19. Gehaltsgesetz-Novelle in der Fassung des Art. X dieses Bundesgesetzes angeführten Zeiten;
+- 2. die gemäß § 2 Abs. 6 der Vordienstzeitenverordnung 1957, BGBl. Nr. 228, in der bis zum 28. Feber 1969 geltenden Fassung, angerechnete Behinderungszeit;
+- 3. die von Südtirolern und Kanaltalern im italienischen öffentlichen (§ 2 des Bundesgesetzes BGBl. Nr. 97/1955) Dienst und die von Heimatvertriebenen im öffentlichen Dienst ihres Heimatstaates verbrachten Dienstzeiten, soweit sie im nunmehrigen österreichischen öffentlich-rechtlichen Dienstverhältnis für die Festsetzung des Vorrückungsstichtages berücksichtigt (für die Vorrückung angerechnet) wurden.
+(2) Bei der Anwendung des Abs. 1 sind einer nach § 11 des Beamten-Überleitungsgesetzes, StGBl. Nr. 134/1945, angerechneten Zeit öffentliche Dienstzeiten zwischen dem 13. März 1938 und der Wiedereinstellung gleichzuhalten, wenn sie gemäß § 2 Abs. 2 lit. d in Verbindung mit § 4 Abs. 2 zweiter Satz der Vordienstzeitenverordnung, BGBl. Nr. 73/1948, oder gemäß § 2 Abs. 2 lit. a in Verbindung mit § 4 Abs. 2 zweiter Satz der Vordienstzeitenverordnung 1957 angerechnet wurden.
+(3) Hat der Beamte die Dienstzeit, die für die Gewährung einer Jubiläumsbelohnung erforderlich ist, schon vor dem 1. Feber 1956 zurückgelegt, so kann ihm die Jubiläumsbelohnung beim Ausscheiden aus dem Dienststand gewährt werden. In diesem Fall ist der Jubiläumsbelohnung der Monatsbezug im Zeitpunkt des Ausscheidens aus dem Dienststand zugrunde zu legen. Die Bestimmung des § 20 Abs. 5 (Anm.: jetzt § 20c Abs. 4) des Gehaltsgesetzes 1956 gilt sinngemäß.
+(4) Die für die Jubiläumsbelohnung maßgebende Dienstzeit von Beamten, bei denen für die Festsetzung des Vorrückungsstichtages die Bestimmungen des § 12 Abs. 2 des Gehaltsgesetzes 1956 und des Art. II der 19. Gehaltsgesetz-Novelle nicht angewendet wurden, ist unter sinngemäßer Anwendung dieser Bestimmungen zu ermitteln.
+(5) (Anm.: Gegenstandslos)
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161223","since":"1969-10-01"} -->
@@ -198,3 +201,12 @@ Artikel IV
 Artikel V
 (Anm.: Zu § 12 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
 Werden eine Verbesserung der besoldungsrechtlichen Stellung auf Grund des Art. III Abs. 1 bis 9 und 11 der 19. Gehaltsgesetz-Novelle bzw. des Art. X der 20. Gehaltsgesetz-Novelle und eine Beförderung oder Ernennung auf einen anderen Dienstposten mit demselben Tag wirksam, so ist der Beamte so zu behandeln, als ob die angeführte Verbesserung der besoldungsrechtlichen Stellung zuerst wirksam geworden wäre. Art. III Abs. 10 der 19. Gehaltsgesetz-Novelle ist anzuwenden.
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR12161220","since":"1970-08-08"} -->
+
+Artikel XII
+(Anm.: Zu den §§ 26 und 27 des Gehaltsgesetzes 1956, BGBl. Nr.54)
+(1) Hat ein Beamter aus dem Anlaß der Anrechnung von Vordienstzeiten für die Vorrückung oder für die Bemessung des Ruhegenusses dem Bund eine Abfertigung erstattet, die er seinerzeit aus öffentlichen Mitteln erhalten hat, so ist ihm der Erstattungsbetrag auf Antrag zurückzugeben.
+(2) In den Fällen, in denen Zeiträume, die der seinerzeitigen Abfertigung zugrunde gelegt wurden, nach dem 27. April 1945 zur Berechnung einer nicht erstatteten Abfertigung herangezogen wurden, ist nur der Unterschied zwischen dem Betrag zurückzugeben, den der Beamte auf Grund der Auflösung des seinerzeitigen Dienstverhältnisses als Abfertigung erhalten hat, und dem Betrag, den der Beamte aus Anlaß der Anrechnung von Vordienstzeiten dem Bunde tatsächlich erstattet hat.
+(3) Dem Beamten sind ferner auf Antrag jene Abfertigungsbeträge auszuzahlen, auf die er nach dem 27. April 1945 anläßlich der Beendigung eines Bundesdienstverhältnisses verzichtet hat, wenn er binnen drei Monaten nach Beendigung dieses Dienstverhältnisses ein anderes Bundesdienstverhältnis eingegangen ist und die erstgenannte Bundesdienstzeit nicht der Bemessung einer später ausgezahlten Abfertigung zugrundegelegt wurde.
