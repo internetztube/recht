@@ -1,0 +1,94 @@
+---
+title: "Versammlungsgesetz 1953"
+short: "Versammlungsgesetz 1953"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 98/1953"
+source_id: "10000249"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Versammlungsgesetz 1953
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12004654","since":"1953-08-08"} -->
+
+§ 1. Versammlungen sind nach Maßgabe der Bestimmungen dieses Gesetzes gestattet.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12004655","since":"1953-08-08"} -->
+
+§ 4. Versammlungen der Wähler zu Wahlbesprechungen, dann zu Besprechungen mit den gewählten Abgeordneten sind von den Bestimmungen dieses Gesetzes ausgenommen, wenn sie zur Zeit der ausgeschriebenen Wahlen und nicht unter freiem Himmel abgehalten werden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12004656","since":"1953-08-08"} -->
+
+§ 5. Ferner sind öffentliche Belustigungen, Hochzeitszüge, volksgebräuchliche Feste oder Aufzüge, Leichenbegängnisse, Prozessionen, Wallfahrten und sonstige Versammlungen oder Aufzüge zur Ausübung eines gesetzlich gestatteten Kultus, wenn sie in der hergebrachten Art stattfinden, von den Bestimmungen dieses Gesetzes ausgenommen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12004657","since":"1953-08-08"} -->
+
+§ 6. Versammlungen, deren Zweck den Strafgesetzen zuwiderläuft oder deren Abhaltung die öffentliche Sicherheit oder das öffentliche Wohl gefährdet, sind von der Behörde zu untersagen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12004658","since":"1953-08-08"} -->
+
+§ 8. Ausländer dürfen weder als Veranstalter noch als Ordner oder Leiter einer Versammlung zur Verhandlung öffentlicher Angelegenheiten auftreten.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12004659","since":"1953-08-08"} -->
+
+§ 10. Adressen oder Petitionen, die von Versammlungen ausgehen, dürfen nicht von mehr als zehn Personen überbracht werden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12004660","since":"1953-08-08"} -->
+
+§ 11. (1) Für die Wahrung des Gesetzes und für die Aufrechterhaltung der Ordnung in einer Versammlung haben zunächst deren Leiter und Ordner Sorge zu tragen.
+(2) Sie haben gesetzwidrigen Äußerungen oder Handlungen sofort entgegenzutreten. Wenn ihren Anordnungen keine Folge geleistet wird, ist die Versammlung durch deren Leiter aufzulösen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12004661","since":"1953-08-08"} -->
+
+§ 13. (1) Wenn eine Versammlung gegen die Vorschriften dieses Gesetzes veranstaltet wird, so ist sie von der Behörde (§§ 16 und 17) zu untersagen und nach Umständen aufzulösen.
+(2) Desgleichen ist die Auflösung einer, wenngleich gesetzmäßig veranstalteten Versammlung vom Abgeordneten der Behörde oder, falls kein solcher entsendet wurde, von der Behörde zu verfügen, wenn sich in der Versammlung gesetzwidrige Vorgänge ereignen oder wenn sie einen die öffentliche Ordnung bedrohenden Charakter annimmt.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12004662","since":"1953-08-08"} -->
+
+§ 14. (1) Sobald eine Versammlung für aufgelöst erklärt ist, sind alle Anwesenden verpflichtet, den Versammlungsort sogleich zu verlassen und auseinanderzugehen.
+(2) Im Falle des Ungehorsams kann die Auflösung durch Anwendung von Zwangsmitteln in Vollzug gesetzt werden.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12004663","since":"1953-08-08"} -->
+
+§ 15. Die Anordnungen der §§ 13 und 14 gelten auch für öffentliche Aufzüge.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12004664","since":"1953-08-08"} -->
+
+§ 16. Unter der in diesem Gesetz erwähnten Behörde ist in der Regel zu verstehen:
+- a) an Orten, die zum Wirkungsbereich einer Bundespolizeibehörde gehören, diese Behörde;
+- b) am Sitze des Landeshauptmannes, wenn sich dort keine Bundespolizeibehörde befindet, der Landeshauptmann;
+- c) an allen anderen Orten die Bezirksverwaltungsbehörde.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12004665","since":"1953-08-08"} -->
+
+§ 17. Bei dringender Gefahr für die öffentliche Ordnung und Sicherheit ist jedoch auch jede andere Behörde, die für deren Aufrechterhaltung zu sorgen hat, berechtigt, eine Versammlung, die gegen die Vorschriften dieses Gesetzes veranstaltet oder abgehalten wird, zu untersagen oder aufzulösen, wovon die nach § 16 zuständige Behörde immer sogleich zu verständigen ist.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12004666","since":"1953-08-08"} -->
+
+§ 18. Gegen alle Verfügungen der Unterbehörden kann an den Landeshauptmann und gegen jede Verfügung des letzteren an das Bundesministerium für Inneres die Berufung binnen zwei Wochen ergriffen werden. (AVG. 1950, § 63 Abs. 5.)
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12004667","since":"1953-08-08"} -->
+
+§ 19. Übertretungen dieses Gesetzes sind, insofern darauf das allgemeine Strafgesetz keine Anwendung findet, von der Bezirksverwaltungsbehörde, im Amtsgebiet einer Bundespolizeibehörde aber von dieser Behörde, mit Arrest bis zu sechs Wochen oder mit Geldstrafe bis zu 5000 S zu ahnden. (BGBl. Nr. 241/1932, Art. V; BGBl. Nr. 50/1948, § 1 Abs. 1 lit. b.)
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12004668","since":"1953-08-08"} -->
+
+§ 20. Das Bundesministerium für Inneres ist mit dem Vollzug dieses Gesetzes betraut.
