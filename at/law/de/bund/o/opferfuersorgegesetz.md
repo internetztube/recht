@@ -221,6 +221,14 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (2) Auf Anspruchswerber nach den §§ 14, 14a bis c sind die Bestimmungen des § 15 Abs. 2 sinngemäß anzuwenden.
 (3) Auf Verfahren, betreffend Ansprüche nach den §§ 14, 14a bis c sind die Bestimmungen des § 13d sinngemäß anzuwenden.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12092793","since":"1984-06-01","amended_by":"BGBl. Nr. 212/1984"} -->
+
+**Härteausgleich**
+§ 15a. (1) Sofern sich aus den Vorschriften dieses Bundesgesetzes besondere Härten ergeben, kann der Bundesminister für soziale Verwaltung nach Anhören der Opferfürsorgekommission (§ 17) einen Ausgleich gewähren.
+(2) Wird der Ausgleich in monatlich wiederkehrenden Geldleistungen gewährt, hat die Bemessung und die erforderlichen Änderungen der zuständige Landeshauptmann nach den Vorschriften dieses Bundesgesetzes im Rahmen der vom Bundesminister für soziale Verwaltung erteilten Bewilligung nach Anhören der Rentenkommission (§ 11c) durchzuführen.
+(3) Gegen die gemäß Abs. 2 erlassenen Bescheide des Landeshauptmannes steht das Recht der Berufung an den Bundesminister für soziale Verwaltung zu.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12092794","since":"1957-04-01","amended_by":"BGBl. Nr. 77/1957"} -->
 
@@ -266,3 +274,12 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 **Artikel II**
 **(Anm.: aus BGBl. Nr. 595/1981, zu §§ 1, 6, 11, 11a, 11b und 15, BGBl. Nr. 183/1947)**
 Wurde eine Hinterbliebenenrente auf Grund der bis zum 31. Dezember 1981 geltenden Fassung des § 38 Abs. 1 KOVG 1957 abgefertigt, so lebt der Anspruch auf Hinterbliebenenversorgung frühestens nach Ablauf des der Berechnung des Abfertigungsbetrages zugrunde liegenden Zeitraumes wieder auf.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160965","since":"1984-06-01"} -->
+
+**Artikel III**
+**(Anm.: aus BGBl. Nr. 212/1984, zu § 15a, BGBl. Nr. 183/1947)**
+(Anm.: Abs. 1 und Abs. 2 betrifft das Kriegsopferversorgungsgesetz)
+(3) Die bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes gemäß § 76 des Kriegsopferversorgungsgesetzes 1957 und § 15a des Opferfürsorgegesetzes bewilligten Härteausgleiche gelten als gemäß Art. I Z 18 und Art. II Z 4 zuerkannte Ausgleiche.
+(Anm.: Abs. 4 betrifft das Kriegsopferversorgungsgesetz)
