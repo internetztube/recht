@@ -617,7 +617,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40036074","since":"2003-01-01","amended_by":"BGBl. I Nr. 155/2002"} -->
+<!-- {"label":"§ 31","id":"NOR40043138","since":"2003-04-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -1208,15 +1208,12 @@ der allgemeinen Beitragsgrundlage.
 (4) Im Falle des § 47 lit. c hat der Dienstgeber den Beitrag zur Gänze zu entrichten. Er ist berechtigt, unbeschadet der Bestimmungen des § 60 Abs. 1 auch den Unterschiedsbetrag zwischen dem Beitrag, der sich auf Grund der Beitragsgrundlage nach § 47 lit. c und der allgemeinen Beitragsgrundlage nach § 44 ergibt, vom Entgelt in barem abzuziehen.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40027861","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 53a","id":"NOR40030029","since":"2003-04-01","amended_by":"BGBl. I Nr. 74/2002"} -->
 
 **Beiträge für Versicherte, die in geringfügigen Beschäftigungsverhältnissen stehen**
 § 53a. (1) Der Dienstgeber hat für alle bei ihm gemäß § 5 Abs. 2 beschäftigten Personen zu leisten:
-- 1. einen Beitrag zur Unfallversicherung in der Höhe von 1,4% der allgemeinen Beitragsgrundlage und,
-- 2. sofern die Summe der monatlichen allgemeinen Beitragsgrundlagen (Entgelt ohne Sonderzahlungen) dieser Personen das Eineinhalbfache des Betrages gemäß § 5 Abs. 2 übersteigt, einen Pauschalbeitrag in der Höhe von 16,4% der Beitragsgrundlage gemäß Abs. 2; davon entfallen
-  - a) auf die Krankenversicherung als allgemeiner Beitrag 3,6% und als Zusatzbeitrag 0,25%,
-  - b) auf die Pensionsversicherung als allgemeiner Beitrag 9,25% und als Zusatzbeitrag 3,3%.
-(2) Grundlage für die Bemessung des Pauschalbeitrages gemäß Abs. 1 Z 2 ist die Summe der Entgelte (einschließlich der Sonderzahlungen), die der Dienstgeber jeweils in einem Kalendermonat an die im Abs. 1 genannten Personen zu zahlen hat.
+einen Beitrag zur Unfallversicherung in der Höhe von 1,4% der allgemeinen Beitragsgrundlage.
+(Anm.: Abs. 2 aufgehoben durch VfGH, BGBl. I Nr. 74/2002)
 (3) Vollversicherte, die in einem oder mehreren geringfügigen Beschäftigungsverhältnissen stehen, haben hinsichtlich dieser geringfügigen Beschäftigungsverhältnisse einen Pauschalbeitrag zu leisten. Für jeden Kalendermonat beträgt dieser Pauschalbeitrag für die im § 51 Abs. 1 Z 1 lit. a genannten Personen 13,65%, für alle anderen Personen 14,2% der allgemeinen Beitragsgrundlage. Davon entfallen
 - a) auf die Krankenversicherung als allgemeiner Beitrag
   - – für die im § 51 Abs. 1 Z 1 lit. a genannten Personen 3,15%,
@@ -1224,7 +1221,7 @@ der allgemeinen Beitragsgrundlage.
 und als Zusatzbeitrag 0,25%,
 - b) auf die Pensionsversicherung als allgemeiner Beitrag 9,25% und als Zusatzbeitrag 1%.
 (4) Beiträge zur Krankenversicherung und zur Pensionsversicherung für Vollversicherte gemäß Abs. 3 sind nur so weit vorzuschreiben, als die Summe der allgemeinen Beitragsgrundlagen aus allen Beschäftigungsverhältnissen im Kalendermonat das Dreißigfache der Höchstbeitragsgrundlage (§ 45 Abs. 1) nicht überschreitet.
-(5) Die gemäß Abs. 1 Z 2 und gemäß Abs. 3 auf die Pensionsversicherung entfallenden Beiträge sind an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) zu überweisen.
+(5) Die gemäß Abs. 3 auf die Pensionsversicherung entfallenden Beiträge sind an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) zu überweisen.
 
 ## § 53b
 <!-- {"label":"§ 53b","id":"NOR40049371","since":"2002-10-01","amended_by":"BGBl. I Nr. 145/2003"} -->
@@ -2455,7 +2452,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Für Versicherungsfälle, die nach dem Ende der Versicherung eintreten, sind die Leistungen der Krankenbehandlung an die im § 122 Abs. 2 Z 2 bis 4 bezeichneten Personen, auch für deren Familienangehörige, längstens durch 26 Wochen zu gewähren.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40023658","since":"2002-01-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 135","id":"NOR40037406","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 **Ärztliche Hilfe.**
 § 135. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 131 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen (oder Vertragseinrichtungen) der Versicherungsträger gewährt. Im Rahmen der Krankenbehandlung (§ 133 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -2485,7 +2482,7 @@ Bei der Erstattung der Kosten der Krankenbehandlung gemäß § 131 Abs. 1 bis 3 
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
 ## § 135a
-<!-- {"label":"§ 135a","id":"NOR40036080","since":"2002-10-01"} -->
+<!-- {"label":"§ 135a","id":"NOR40011885","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Behandlungsbeitrag – Ambulanz**
 § 135a. (1) Für jede Inanspruchnahme einer ambulanten Behandlung nach diesem Abschnitt
@@ -2637,7 +2634,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (2) In Fällen, in denen mit der Aufnahme in die Anstaltspflege bis zur Einweisung durch den Versicherungsträger ohne Gefahr für den Erkrankten nicht zugewartet werden konnte, ist die Aufnahme in eine landesfondsfinanzierte Krankenanstalt der Einweisung durch den Versicherungsträger gleichzuhalten, sofern die übrigen Voraussetzungen für den Anspruch auf Anstaltspflege gegeben sind. Die Krankenanstalt zeigt dem Versicherungsträger die Aufnahme binnen acht Tagen an.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40016444","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 148","id":"NOR40043179","since":"2003-04-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Beziehungen zu den Krankenanstalten, die über Landesfonds finanziert werden**
 § 148. (Grundsatzbestimmung) Die Beziehungen der Versicherungsträger zu den Rechtsträgern von Krankenanstalten, die über Landesfonds nach Art. 2 der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung finanziert werden, sind gemäß Art. 12 Abs. 1 Z 1 B-VG nach folgenden Grundsätzen zu regeln:
@@ -2663,7 +2660,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Paß-Untersuchungen,
 - 10. Die Beziehungen der Versicherungsträger zu den Krankenanstalten werden durch privatrechtliche Verträge geregelt. Ansprüche auf Zahlungen können durch diese Verträge nicht rechtsgültig begründet werden, sofern es sich nicht um Leistungen nach Z 3 zweiter Satz handelt. Die Verträge sind zwischen dem Hauptverband im Einvernehmen mit den in Betracht kommenden Versicherungsträgern einerseits und dem Rechtsträger der Krankenanstalt andererseits im Einvernehmen mit dem zuständigen Landesfonds abzuschließen. Diese Verträge sind nur dann gültig, wenn sie schriftlich abgeschlossen wurden.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40021962","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 149","id":"NOR40043180","since":"2003-04-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Beziehungen zu anderen als in § 148 genannten Krankenanstalten**
 § 149. (1) Der Erkrankte kann auch in eine eigene Krankenanstalt des Versicherungsträgers oder in eine andere als in § 148 genannte Krankenanstalt eingewiesen werden, mit der der leistungszuständige Versicherungsträger in einem Vertragsverhältnis steht, wenn im Sprengel des Versicherungsträgers keine Krankenanstalt im Sinne des § 148 besteht oder der Erkrankte zustimmt. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 148 bei der Anwendung der Bestimmungen des § 145 Abs. 2 gleichzuhalten. § 144 Abs. 3 gilt entsprechend.
@@ -5176,7 +5173,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Im übrigen gelten für die Verjährung der Ersatzansprüche die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 338
-<!-- {"label":"§ 338","id":"NOR40023709","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 338","id":"NOR40037408","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 **SECHSTER TEIL.**
 **Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den Ärzten, Dentisten, Hebammen, Apothekern, Krankenanstalten und anderen Vertragspartnern.**
