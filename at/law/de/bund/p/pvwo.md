@@ -1,0 +1,302 @@
+---
+title: "Bundes-Personalvertretungs-Wahlordnung"
+short: "PVWO"
+type: "verordnungen"
+first_published: "BGBl. Nr. 215/1967"
+source_id: "10008219"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundes-Personalvertretungs-Wahlordnung
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12095293","since":"1967-07-12"} -->
+
+§ 4. Beabsichtigt eine Wählergruppe, einen Bediensteten als Wahlzeugen (§ 16 Abs. 5 des Bundes-Personalvertretungsgesetzes) in den Dienststellenwahlausschuß zu entsenden, so hat sie dies dem Vorsitzenden des Dienststellenwahlausschusses unter Angabe des Namens, der Geburtsdaten, der Anschrift, des Diensttitels und der Dienststelle des Wahlzeugen schriftlich mitzuteilen. Erfüllt der Bedienstete die Voraussetzungen für die Bestellung als Wahlzeuge, so hat ihm der Vorsitzende des Dienststellenwahlausschusses schriftlich zu bescheinigen, daß er berechtigt ist, an den Sitzungen des Dienststellenwahlausschusses ohne Stimmrecht teilzunehmen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12095294","since":"1967-07-12"} -->
+
+**Ausschreibung der Wahl; Wahlkundmachung**
+§ 5. (1) Der Zentralwahlausschuß hat den Beschluß, betreffend die Ausschreibung der Wahl des Dienststellenausschusses dem Dienststellenwahlausschuß und dem zuständigen Dienststellenleiter so zeitgerecht schriftlich mitzuteilen, daß die Kundmachung unter Berücksichtigung der sechswöchigen Frist des § 20 Abs. 1 des Bundes-Personalvertretungsgesetzes erfolgen kann. Der Dienststellenleiter hat diese Ausschreibung der Wahl unverzüglich nach der Zustellung kundzumachen.
+(2) Der Dienststellenwahlausschuß hat spätestens fünf Wochen vor dem (ersten) Wahltage eine Wahlkundmachung zu veröffentlichen, die zu enthalten hat:
+- a) den Hinweis, daß die für die Stimmabgabe bestimmten Tagesstunden und der Ort, an dem die Stimmabgabe zu erfolgen hat, spätestens am siebenten Tage vor dem (ersten) Wahltage an dieser Stelle verlautbart werden;
+- b) die Zahl der zu wählenden Mitglieder des Dienststellenausschusses;
+- c) den Ort in der Dienststelle, an dem die Wählerliste (§ 6) und ein Abdruck dieser Verordnung eingesehen werden können;
+- d) die Frist (§ 20 Abs. 2 des Bundes-Personalvertretungsgesetzes), während der die Wählerliste zur Einsicht aller der Dienststelle angehörenden Bediensteten aufliegt;
+- e) den Hinweis, daß Einwendungen gegen die Wählerliste (§ 7 Abs. 1) während der Auflagefrist beim Vorsitzenden des Dienststellenwahlausschusses einzubringen sind und daß verspätet eingebrachte Einwendungen unberücksichtigt bleiben;
+- f) den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Dienststellenwahlausschusses spätestens drei Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden; ferner den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürfen als die doppelte Zahl der zu wählenden Mitglieder des Dienststellenausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten;
+schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Dienststelle, die jeder Wahlvorschlag aufweisen muß;
+- g) den Hinweis, daß die zugelassenen Wahlvorschläge ab dem siebenten Tage vor dem (ersten) Wahltage am gleichen Orte, an dem die Wählerliste aufliegt, zur Einsicht der Wahlberechtigten aufliegen und darüber hinaus im Anschlusse an diese Kundmachung angeschlagen werden;
+- h) den Hinweis, daß Stimmen gültig nur mit einem amtlichen Stimmzettel abgegeben werden können;
+- i) den Hinweis, daß das Wahlrecht grundsätzlich persönlich auszuüben ist, daß aber Wahlberechtigte, die am Tage der Wahl (an den Wahltagen) nicht in der Dienststelle anwesend sein können, beim Vorsitzenden des Dienststellenwahlausschusses die Zulassung zur Stimmabgabe auf dem Wege durch die Post beantragen können.
+(3) Die vom Vorsitzenden des Dienststellenwahlausschusses zu unterfertigende Wahlkundmachung ist an der Amtstafel, in Ermangelung einer solchen an einer anderen Stelle der Dienststelle anzuschlagen, so daß alle Wahlberechtigten leicht von ihrem Inhalt Kenntnis nehmen können. In größeren Dienststellen ist sie an mehreren Stellen anzuschlagen. Die Kundmachung ist bis zur Beendigung der Wahlhandlung zu belassen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12095295","since":"1967-07-12"} -->
+
+§ 8. (1) Die Wählerliste ist spätestens vier Wochen vor dem (ersten) Wahltage aufzulegen (§ 20 Abs. 2 zweiter Satz des Bundes-Personalvertretungsgesetzes). Einwendungen gegen die Wählerliste sind beim Vorsitzenden des Dienststellenwahlausschusses einzubringen. Verspätet eingebrachte Einwendungen haben unberücksichtigt zu bleiben.
+(2) Der Dienststellenwahlausschuß hat seine Entscheidung über Einwendungen dem Bediensteten, der die Einwendungen erhoben hat, und dem Bediensteten, auf den sich die Einwendung bezieht, schriftlich zuzustellen. Erachtet der Dienststellenwahlausschuß die Einwendung als begründet, so hat er die Wählerliste unter Beisetzung des Datums der Entscheidung unverzüglich richtigzustellen.
+(3) Das Recht der Berufung gegen die Entscheidung des Dienststellenwahlausschusses steht dem Bediensteten, der die Einwendung erhoben hat, und dem Bediensteten, der durch die Entscheidung betroffen ist, innerhalb von drei Arbeitstagen ab der Zustellung der Entscheidung zu. Das Rechtsmittel ist schriftlich oder telegraphisch einzubringen, zu begründen und an den Dienststellenwahlausschuß zu richten. Der Dienststellenwahlausschuß hat die Berufung unverzüglich dem Zentralwahlausschuß, in dessen Wirkungsbereich die Dienststelle fällt, vorzulegen, welcher über die Berufung so rechtzeitig vor dem (ersten) Wahltage zu entscheiden hat, daß die Entscheidung vom Dienststellenwahlausschuß noch beachtet werden kann.
+(4) Der Dienststellenwahlausschuß ist berechtigt, offensichtliche Irrtümer in der Wählerliste bis zum Wahltage auch ohne Antrag zu berichtigen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12095296","since":"1967-07-12"} -->
+
+**Wahlvorschläge**
+§ 9. (1) Das Einlangen des Wahlvorschlages (§ 20 Abs. 3 des Bundes-Personalvertretungsgesetzes) ist vom Vorsitzenden des Dienststellenwahlausschusses unter Angabe der Zeit der Empfangnahme zu bestätigen.
+(2) Der Wahlvorschlag hat neben den nach § 20 Abs. 3 des Bundes-Personalvertretungsgesetzes erforderlichen Unterschriften ein Verzeichnis und die Unterschriften der Bediensteten, die sich als Personalvertreter bewerben (Wahlwerber), zu enthalten, und zwar in der beantragten Reihenfolge und unter Angabe des Familien- und Vornamens sowie des Geburtsdatums. Er hat außerdem die Bezeichnung eines zustellungsbevollmächtigten Vertreters des Wahlvorschlages zu enthalten, anderenfalls der Erstunterzeichnete als Vertreter gilt.
+(3) Der Wahlvorschlag hat die eindeutig unterscheidbare Bezeichnung der Wählergruppe und allenfalls eine Kurzbezeichnung in Buchstaben zu enthalten. Ein Wahlvorschlag ohne eine solche Bezeichnung ist nach dem erstvorgeschlagenen Wahlwerber zu benennen.
+(4) Die Verbindung (Koppelung) von Wahlvorschlägen ist unzulässig.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12095297","since":"1967-07-12"} -->
+
+§ 11. (1) Die Zulassung zur Stimmabgabe auf dem Wege durch die Post gemäß § 20 Abs. 7 des Bundes-Personalvertretungsgesetzes (im folgenden “Briefwahl” genannt) muß beim Dienststellenwahlausschuß so rechtzeitig beantragt werden, daß die Zustellung oder Aushändigung der im Abs. 3 genannten Wahlbehelfe so lange vor dem (ersten) Wahltage möglich ist, daß sie der Wahlberechtigte zur Ausübung des Wahlrechtes benützen kann. Ist das Vorliegen der Voraussetzungen für die Briefwahl offenkundig, so hat der Dienststellenwahlausschuß die Zulässigkeit der Briefwahl auch ohne Antrag auszusprechen.
+(2) Über die Zulässigkeit der Briefwahl hat der Dienststellenwahlausschuß innerhalb von zwei Arbeitstagen nach Einlangen des Antrages, jedenfalls aber so rechtzeitig zu entscheiden, daß die Ausübung des Wahlrechtes durch den Wahlberechtigten gesichert ist.
+(3) Stellt der Dienststellenwahlausschuß fest, daß der Wahlberechtigte zur Briefwahl berechtigt ist, so hat er ihm mittels eingeschriebenen Briefes zu übermitteln oder persönlich auszuhändigen:
+- a) einen gleichen wie für die übrigen Wähler aufliegenden leeren Umschlag (Wahlkuvert, § 14),
+- b) einen amtlichen Stimmzettel (§ 15) und
+- c) einen bereits freigemachten (frankierten) und mit der Adresse des Dienststellenwahlausschusses sowie mit dem Vor- und dem Zunamen des Wahlberechtigten versehenen und besonders gekennzeichneten zweiten Umschlag (Briefumschlag).
+(4) Die zur Briefwahl Berechtigten sind in der Wählerliste gesondert zu kennzeichnen.
+(5) Stellt der Dienststellenwahlausschuß fest, daß der Wahlberechtigte zur Briefwahl nicht berechtigt ist, so hat er diese Entscheidung dem Bediensteten mündlich zu verkünden oder schriftlich zuzustellen. Die mündliche Verkündung ist vom Dienststellenwahlausschuß schriftlich zu vermerken und vom Bediensteten durch seine Unterschrift zu bestätigen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12095298","since":"1967-07-12"} -->
+
+**Wahlvorbereitung**
+§ 12. (1) Die Wahlvorbereitungen und die Wahlen sind möglichst ohne Beeinträchtigung des Dienstbetriebes vorzunehmen.
+(2) Die für die Stimmabgabe bestimmten Tagesstunden und der Ort, an dem die Stimmabgabe zu erfolgen hat, ist in gleicher Art wie die Wahlkundmachung (§ 5 Abs. 3) zu verlautbaren.
+(3) Die Wahlhandlung hat zu der gemäß § 20 Abs. 4 des Bundes-Personalvertretungsgesetzes bestimmten Zeit an dem gemäß § 20 Abs. 4 des Bundes-Personalvertretungsgesetzes bestimmten Orte stattzufinden. Der Wahlort muß für die Durchführung der Wahl geeignet sein und soll möglichst in der Dienststelle liegen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12095299","since":"1967-07-12"} -->
+
+§ 14. Für die Wahlberechtigten sind undurchsichtige Wahlkuverts vorzubereiten. Die Anbringung von Worten, Bemerkungen oder Zeichen auf den Wahlkuverts ist verboten.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12095300","since":"1967-07-12"} -->
+
+**Stimmzettel**
+§ 15. (1) Die Wahl der Mitglieder des Dienststellenausschusses hat mittels amtlich aufzulegender Stimmzettel zu erfolgen.
+(2) Der amtliche Stimmzettel ist aus weißem Papier herzustellen und hat auf einer Seite sämtliche Wählergruppen einschließlich allfälliger Kurzbezeichnungen und vor jeder Wählergruppe einen Kreis zu enthalten. Der amtliche Stimmzettel darf nur auf Anordnung des Zentralwahlausschusses hergestellt werden.
+(3) Die amtlichen Stimmzettel sind vom Zentralwahlausschuß entsprechend der Zahl der Wahlberechtigten zusätzlich einer Reserve von höchstens 50 vH dem Dienststellenwahlausschuß zu übermitteln. Die Stimmzettel sind gegen eine Empfangsbestätigung auszufolgen. Die Empfangsbestätigung ist zweifach auszufertigen; eine Ausfertigung ist dem Übernehmer auszufolgen, die zweite Ausfertigung verbleibt beim Zentralwahlausschuß.
+(4) Der Zentralwahlausschuß kann die Eintragung der Wählergruppen einschließlich allfälliger Kurzbezeichnungen auf den Stimmzetteln dem Dienststellenwahlausschuß überlassen. In diesem Falle hat der Dienststellenwahlausschuß vorzusorgen, daß aus der Eintragung der Wählergruppen (deren Kurzbezeichnung) keine Kennzeichnung des Stimmzettels entsteht.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12095301","since":"1967-07-12"} -->
+
+§ 16. Der Stimmzettel ist gültig ausgefüllt, wenn aus ihm eindeutig zu erkennen ist, welche Wählergruppe der Wähler wählen wollte. Dies ist der Fall, wenn der Wähler in dem vor der Wählergruppe abgedruckten Kreis ein liegendes Kreuz oder ein anderes Zeichen anbringt, aus dem eindeutig hervorgeht, daß er die in derselben Zeile angeführte Wählergruppe wählen wollte.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12095302","since":"1967-07-12"} -->
+
+§ 17. (1) Der Stimmzettel ist ungültig, wenn
+- a) ein anderer als der amtliche Stimmzettel zur Abgabe der Stimme verwendet wurde oder
+- b) der Stimmzettel durch Abreißen eines Teiles derart beeinträchtigt wurde, daß nicht mehr eindeutig hervorgeht, welche Wählergruppe der Wähler wählen wollte, oder
+- c) überhaupt keine Wählergruppe angezeichnet wurde oder
+- d) zwei oder mehrere Wählergruppen angezeichnet wurden oder
+- e) aus dem vom Wähler angebrachten Zeichen oder der sonstigen Kennzeichnung nicht eindeutig hervorgeht, welche Wählergruppe er wählen wollte.
+(2) Leere Wahlkuverts zählen als ungültige Stimmzettel. Enthält ein Wahlkuvert mehrere Stimmzettel für denselben Ausschuß, die auf verschiedene Wählergruppen lauten, so zählen sie, wenn sich ihre Ungültigkeit nicht schon aus anderen Gründen ergibt, als ungültige Stimmzettel.
+(3) Worte, Bemerkungen oder Zeichen, die auf den amtlichen Stimmzetteln außer zur Kennzeichnung der Wählergruppe angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hiedurch nicht einer der in den Abs. 1 und 2 angeführten Ungültigkeitsgründe ergibt. Im Wahlkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit nicht.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12095303","since":"1967-07-12"} -->
+
+**Wahlhandlung**
+§ 18. Der Vorsitzende des Dienststellenwahlausschusses hat für die Aufrechterhaltung der Ruhe und Ordnung bei der Wahlhandlung und für die Beobachtung der Bestimmungen des Bundes-Personalvertretungsgesetzes und dieser Verordnung Sorge zu tragen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12095304","since":"1967-07-12"} -->
+
+§ 19. (1) Zu Beginn der Wahlhandlung hat der Vorsitzende des Dienststellenwahlausschusses die Anzahl der gemäß § 15 Abs. 3 übernommenen amtlichen Stimmzettel bekanntzugeben, vor dem Dienststellenwahlausschuß diese Anzahl zu überprüfen, im Falle des § 15 Abs. 4 zu prüfen, ob sämtliche Stimmzettel ordnungsgemäß ergänzt wurden, und das Ergebnis in einer Niederschrift festzuhalten.
+(2) Unmittelbar vor Beginn der Abstimmung hat sich der Dienststellenwahlausschuß davon zu überzeugen, daß die zum Hineinlegen der Stimmzettel bestimmte Wahlurne leer ist.
+(3) Die Stimmabgabe beginnt damit, daß den Mitgliedern des Dienststellenwahlausschusses und den Wahlzeugen Gelegenheit zur Abgabe ihrer Stimmen gegeben wird.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12095305","since":"1967-07-12"} -->
+
+§ 21. (1) Der Wähler hat vor den Dienststellenwahlausschuß zu treten und seinen Namen zu nennen. Hierauf hat der Vorsitzende des Dienststellenwahlausschusses dem Wähler ein leeres Wahlkuvert (§ 14) und einen amtlichen Stimmzettel (§ 15) mit der Aufforderung zu übergeben, sich in die Wahlzelle zu begeben. Dort hat der Wähler den Stimmzettel auszufüllen und in das Wahlkuvert zu legen. Nach dem Verlassen der Wahlzelle hat der Wähler das Wahlkuvert dem Vorsitzenden des Dienststellenwahlausschusses zu übergeben, der es uneröffnet in die Wahlurne zu legen hat.
+(2) Ist dem Wähler bei der Ausfüllung des amtlichen Stimmzettels ein Fehler unterlaufen und begehrt der Wähler die Aushändigung eines weiteren amtlichen Stimmzettels, so ist dies im Abstimmungsverzeichnis (Abs. 3) festzuhalten und dem Wähler ein weiterer Stimmzettel auszufolgen. Der Wähler hat den ihm zuerst ausgehändigten amtlichen Stimmzettel vor dem Dienststellenwahlausschuß durch Zerreißen unbrauchbar zu machen und zwecks Wahrung des Wahlgeheimnisses mit sich zu nehmen.
+(3) Die Abgabe der Stimme ist in der Wählerliste durch Abstreichen des Namens des Wählers kenntlich zu machen und in ein Abstimmungsverzeichnis unter Beisetzung der fortlaufenden Zahl der Wählerliste einzutragen.
+(4) Ein Bediensteter, der zur Briefwahl berechtigt ist (§ 11), kann seine Stimme auch vor dem Dienststellenwahlausschuß abgeben. Benützt er zur Stimmabgabe nicht das ihm zugestellte Wahlkuvert und den ihm zugestellten Stimmzettel, so hat ihm der Vorsitzende des Dienststellenwahlausschusses ein Wahlkuvert und einen Stimmzettel zu übergeben und dies in der Niederschrift (§ 19 Abs. 1) besonders zu vermerken. Die Abgabe der Stimme ist im Abstimmungsverzeichnis mit dem Hinweis „Briefwähler“ einzutragen.
+(5) Im Zweifel hat der Wähler seine Identität durch Urkunde, Zeugen oder dergleichen nachzuweisen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12095306","since":"1967-07-12"} -->
+
+**Ermittlung des Wahlergebnisses**
+§ 23. (1) Die Stimmabgabe ist vom Vorsitzenden des Dienststellenwahlausschusses mit dem Ablaufe der gemäß § 20 Abs. 4 des Bundes-Personalvertretungsgesetzes festgesetzten Zeit für beendet zu erklären. Hierauf haben alle Personen mit Ausnahme der Mitglieder des Dienststellenwahlausschusses und der Wahlzeugen das Wahllokal zu verlassen.
+(2) Unmittelbar nach Beendigung der Stimmabgabe hat der Vorsitzende des Dienststellenwahlausschusses die in der Wahlurne befindlichen Umschläge zu mischen, sodann die Wahlurne zu entleeren, die Anzahl der Umschläge zu zählen und die Übereinstimmung der Anzahl der Umschläge mit der Zahl der im Abstimmungsverzeichnis vermerkten Wähler festzustellen. Sodann hat der Vorsitzende des Dienststellenwahlausschusses die Umschläge zu öffnen und gemeinsam mit den übrigen Mitgliedern des Dienststellenwahlausschusses die Gültigkeit der Stimmzettel zu prüfen sowie die Zahl der ungültigen Stimmen festzustellen. Der Vorsitzende des Dienststellenwahlausschusses hat hierauf die ungültigen Stimmzettel mit fortlaufenden Zahlen zu versehen, die gültigen Stimmzettel nach Wählergruppen zu ordnen und schließlich gemeinsam mit den übrigen Mitgliedern des Dienststellenwahlausschusses die Zahl der für die einzelnen Wählergruppen gültig abgegebenen Stimmen festzustellen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12095307","since":"1967-07-12"} -->
+
+§ 25. (1) Die auf die Wählergruppe entfallenden Mandate sind den im Wahlvorschlag angegebenen Bewerbern nach der Reihe ihrer Nennung zuzuteilen.
+(2) Erscheint ein Wahlwerber, der in mehreren Wahlvorschlägen genannt ist, als mehrfach gewählt, so hat er über Aufforderung des Dienststellenwahlausschusses binnen einer Woche zu erklären, für welchen Wahlvorschlag er sich entscheidet; auf den anderen Listen ist er nach Abgabe seiner Erklärung zu streichen. Unterläßt der Wahlwerber die fristgerechte Erklärung, so ist er auf sämtlichen Listen zu streichen.
+(3) Die auf einem Wahlvorschlag den gewählten Mitgliedern des Dienststellenausschusses folgenden Wahlwerber gelten als Ersatzmänner dieser Mitglieder (§ 21 Abs. 4 des Bundes-Personalvertretungsgesetzes). Scheidet der Ersatzmann aus dem Dienststellenausschuß aus, weil der Grund des Ruhens der Mitgliedschaft jenes Mitgliedes des Dienststellenausschusses, an dessen Stelle er getreten ist, in Wegfall kommt, so tritt er wieder an seine ursprüngliche Stelle auf der Liste der Ersatzmänner.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12095308","since":"1967-07-12"} -->
+
+**Wahlakten**
+§ 26. (1) Die Niederschrift (§ 19 Abs. 1) ist von den Mitgliedern des Dienststellenwahlausschusses zu unterfertigen. Wird die Niederschrift nicht von allen Mitgliedern des Dienststellenwahlausschusses unterfertigt, so ist der Grund hiefür anzugeben.
+(2) Die Wahlakten (Wahlvorschläge, Wahlkundmachung, Wählerliste, Abstimmungsverzeichnis, Stimmzettel, Briefumschläge und Niederschrift) sind in einem Umschlag zu verwahren, der in Gegenwart des Dienststellenwahlausschusses zu versiegeln ist.
+(3) Sobald das Wahlergebnis rechtskräftig geworden ist, sind die Wahlakten vom Vorsitzenden des Dienststellenwahlausschusses in Verwahrung zu nehmen und bis zur Neuwahl des Dienststellenausschusses aufzubewahren. Sie sind sodann vom neubestellten Dienststellenwahlausschuß zu vernichten.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12095309","since":"1967-07-12"} -->
+
+**Verkündung des Wahlergebnisses**
+§ 27. Die Gewählten sind vom Dienststellenwahlausschuß unmittelbar nach der Feststellung des Wahlergebnisses von ihrer Wahl zu verständigen. Mit der Zustellung der Verständigung gilt der Gewählte als Mitglied des Dienststellenausschusses.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12095310","since":"1967-07-12"} -->
+
+**ABSCHNITT II**
+**ERRICHTUNG VON FACHAUSSCHÜSSEN**
+§ 29. Auf die Wahl der Mitglieder der Fachausschüsse (§ 11 des Bundes-Personalvertretungsgesetzes) finden, soweit in den folgenden Vorschriften dieses Abschnittes nichts anderes bestimmt wird, die Bestimmungen des Abschnittes I sinngemäße Anwendung.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12095311","since":"1967-07-12"} -->
+
+§ 30. Der Fachausschuß ist, soweit § 24 des Bundes-Personalvertretungsgesetzes nichts anderes bestimmt, jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen des Fachausschußbereiches zu wählen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12095312","since":"1967-07-12"} -->
+
+32. (1) Die Ausschreibung der Wahl des Fachausschusses ist von den Dienststellenwahlausschüssen des Fachausschußbereiches zugleich mit der Ausschreibung der Wahl des Dienststellenausschusses in der gleichen Art wie die Ausschreibung dieser Wahl kundzumachen.
+(2) Die Wahlkundmachung im Sinne des § 5 Abs. 2 hat auch die Zahl der zu wählenden Mitglieder des Fachausschusses, den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Fachwahlausschusses spätestens drei Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden, den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürfen, als die doppelte Zahl der zu wählenden Mitglieder des Fachausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten und die Mindestzahl der Unterschriften von zum Fachausschuß Wahlberechtigten, die jeder Vorschlag aufweisen muß, zu enthalten.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12095313","since":"1967-07-12"} -->
+
+§ 33. Der Fachwahlausschuß hat die zugelassenen Wahlvorschläge den Dienststellenwahlausschüssen seines Bereiches spätestens acht Tage vor dem (ersten) Wahltage mitzuteilen. Die Bekanntmachung dieser Wahlvorschläge obliegt den Dienststellenwahlausschüssen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12095314","since":"1967-07-12"} -->
+
+§ 34. (1) Für die Wahl des Fachausschusses sind amtliche Stimmzettel aus gelbem Papier vorzusehen. Auf diese Stimmzettel findet § 15 Abs. 4 keine Anwendung.
+(2) Die Stimmabgabe hat bei dem Dienststellenwahlausschuß zu erfolgen, der bei jener Dienststelle im Sinne des § 4 Abs. 3 des Bundes-Personalvertretungsgesetzes gebildet ist, der der Wahlberechtigte angehört.
+(3) Dem zur Briefwahl Berechtigten ist über die Bestimmung des § 11 Abs. 3 hinaus auch ein amtlicher Stimmzettel für die Wahl des Fachausschusses zu übermitteln (auszuhändigen).
+(4) Der Vorsitzende des Dienststellenwahlausschusses hat dem Wähler, über die Vorschrift des § 21 Abs. 1 hinaus, auch einen amtlichen Stimmzettel für die Wahl des Fachausschusses zu übergeben und der Wähler hat auch diesen Stimmzettel auszufüllen und gemeinsam mit jenem für die Wahl des Dienststellenausschusses in das Wahlkuvert zu legen.
+(5) Ist ein Bediensteter nur für die Wahl des Fachausschusses und nicht auch für die Wahl eines Dienststellenausschusses oder von Vertrauenspersonen (§§ 30 und 31 des Bundes-Personalvertretungsgesetzes) wahlberechtigt, so hat er sein Wahlrecht bei dem Dienststellenwahlausschuß auszuüben, der bei jener Dienststelle gebildet ist, an deren Sitz der Fachausschuß errichtet ist. Diesem Bediensteten ist außer dem amtlichen Stimmzettel für die Wahl des Fachausschusses kein sonstiger Stimmzettel zu übermitteln oder zu übergeben.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12095315","since":"1967-07-12"} -->
+
+§ 35. (1) Der Vorsitzende des Dienststellenwahlausschusses hat die für die Wahl zum Fachausschuß abgegebenen Stimmzettel im Sinne des § 23 Abs. 2 gesondert zu ordnen und die für die einzelnen Wählergruppen gültig abgegebenen Stimmen festzustellen.
+(2) Das in der Dienststelle erzielte Ergebnis der Wahl zum Fachausschuß ist vom Vorsitzenden des Dienststellenwahlausschusses dem Fachwahlausschuß ohne Verzug sowohl telephonisch oder, wenn dies nicht möglich ist, telegraphisch als auch schriftlich mitzuteilen. Eine Verlautbarung dieses Teilwahlergebnisses ist unstatthaft.
+(3) Die gemäß § 25 Abs. 2 dem Dienststellenwahlausschuß obliegenden Aufgaben hat der Fachwahlausschuß zu erfüllen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12095316","since":"1967-07-12"} -->
+
+§ 36. Den Wahlakten des Fachwahlausschusses im Sinne des § 26 Abs. 2 sind die gemäß § 35 Abs. 2 erfolgten Mitteilungen der Vorsitzenden der Dienststellenwahlausschüsse anzuschließen. Die Aufbewahrung der Wahlakten obliegt dem Vorsitzenden des Fachwahlausschusses.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12095317","since":"1967-07-12"} -->
+
+§ 37. (1) Die Verständigung der in den Fachausschuß Gewählten im Sinne des § 27 obliegt dem Fachwahlausschuß.
+(2) Der Fachwahlausschuß hat das Ergebnis der Wahl den Dienststellenwahlausschüssen des Fachausschußbereiches zur Verlautbarung mitzuteilen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12095318","since":"1967-07-12"} -->
+
+**ABSCHNITT III**
+**ERRICHTUNG VON ZENTRALAUSSCHÜSSEN**
+§ 38. Auf die Wahl der Mitglieder der Zentralausschüsse (§ 13 des Bundes-Personalvertretungsgesetzes) finden, soweit in den folgenden Vorschriften dieses Abschnittes nichts anderes bestimmt wird, die Bestimmungen des Abschnittes I sinngemäße Anwendung.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12095319","since":"1967-07-12"} -->
+
+§ 39. Der Zentralausschuß ist, soweit § 24 des Bundes-Personalvertretungsgesetzes nichts anderes bestimmt, jeweils gemeinsam mit den Vertrauenspersonen, den Dienststellenausschüssen und den Fachausschüssen des Zentralausschußbereiches zu wählen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12095320","since":"1967-07-12"} -->
+
+§ 41. (1) Die Ausschreibung der Wahl des Zentralausschusses ist von den Dienststellenwahlausschüssen des Zentralausschußbereiches zugleich mit der Ausschreibung der Wahl des Dienststellenausschusses in der gleichen Art wie die Ausschreibung dieser Wahl kundzumachen.
+(2) Die Wahlkundmachung im Sinne des § 5 Abs. 2 hat auch die Zahl der zu wählenden Mitglieder des Zentralausschusses, den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Zentralwahlausschusses spätestens drei Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden, den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürften, als die doppelte Zahl der zu wählenden Mitglieder des Zentralausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten, und die Mindestzahl der Unterschriften von zum Zentralausschuß Wahlberechtigten, die jeder Wahlvorschlag aufweisen muß, zu enthalten.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12095321","since":"1967-07-12"} -->
+
+§ 42. Der Zentralwahlausschuß hat die zugelassenen Wahlvorschläge den Dienststellenwahlausschüssen seines Bereiches spätestens acht Tage vor dem (ersten) Wahltage mitzuteilen. Die Bekanntmachung dieser Wahlvorschläge obliegt den Dienststellenwahlausschüssen.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12095322","since":"1967-07-12"} -->
+
+§ 43. (1) Für die Wahl des Zentralausschusses sind amtliche Stimmzettel aus grünem Papier vorzusehen. Auf diese Stimmzettel findet § 15 Abs. 4 keine Anwendung.
+(2) Die Stimmabgabe hat bei dem Dienststellenwahlausschuß zu erfolgen, der bei jener Dienststelle im Sinne des § 4 Abs. 3 des Bundes-Personalvertretungsgesetzes gebildet ist, der der Wahlberechtigte angehört.
+(3) Dem zur Briefwahl Berechtigten ist über die Bestimmung des § 11 Abs. 3 hinaus auch ein amtlicher Stimmzettel für die Wahl des Zentralausschusses zu übermitteln (auszuhändigen).
+(4) Der Vorsitzende des Dienststellenwahlausschusses hat dem Wähler über die Vorschrift des § 21 Abs. 1 hinaus auch einen amtlichen Stimmzettel für die Wahl des Zentralausschusses zu übergeben und der Wähler hat auch diesen Stimmzettel auszufüllen und gemeinsam mit jenem für die Wahl des Dienststellenausschusses in das Wahlkuvert zu legen.
+(5) Ist ein Bediensteter nur für die Wahl des Zentralausschusses und nicht auch für die Wahl eines Fachausschusses, eines Dienststellenausschusses oder von Vertrauenspersonen (§§ 30 und 31 des Bundes-Personalvertretungsgesetzes) wahlberechtigt, so hat er sein Wahlrecht bei dem Dienststellenwahlausschuß auszuüben, der bei jener Dienststelle gebildet ist, an deren Sitz der Zentralausschuß errichtet ist. Diesen Bediensteten ist außer dem amtlichen Stimmzettel für die Wahl des Zentralausschusses kein sonstiger Stimmzettel zu übermitteln oder zu übergeben.
+(6) Ist ein Bediensteter für die Wahl des Fach- und des Zentralausschusses und nicht auch für die Wahl eines Dienststellenausschusses oder von Vertrauenspersonen (§§ 30 und 31 des Bundes-Personalvertretungsgesetzes) wahlberechtigt, so hat er sein Wahlrecht bei dem Dienststellenwahlausschuß auszuüben, der bei jener Dienststelle gebildet ist, an deren Sitz der Fachausschuß errichtet ist. Diesem Bediensteten sind amtliche Stimmzettel für die Wahl des Zentral- und des Fachausschusses, nicht jedoch für die Wahl des Dienststellenausschusses (der Vertrauenspersonen) zu übermitteln (auszuhändigen).
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12095323","since":"1967-07-12"} -->
+
+§ 44. (1) Der Vorsitzende des Dienststellenwahlausschusses hat die für die Wahl des Zentralausschusses abgegebenen Stimmzettel im Sinne des § 23 Abs. 2 gesondert zu ordnen und die für die einzelnen Wählergruppen gültig abgegebenen Stimmen festzustellen.
+(2) Das in der Dienststelle erzielte Ergebnis der Wahl zum Zentralausschuß ist dem Zentralwahlausschuß vom Vorsitzenden des Dienststellenwahlausschusses ohne Verzug sowohl telephonisch oder, wenn dies nicht möglich ist, telegraphisch als auch schriftlich mitzuteilen. Eine Verlautbarung dieses Teilwahlergebnisses ist unstatthaft.
+(3) Die gemäß § 25 Abs. 2 dem Dienststellenwahlausschuß obliegenden Aufgaben hat der Zentralwahlausschuß zu erfüllen.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12095324","since":"1967-07-12"} -->
+
+§ 45. Den Wahlakten des Zentralwahlausschusses im Sinne des § 26 Abs. 2 sind die gemäß § 44 Abs. 2 erfolgten Mitteilungen der Vorsitzenden der Dienststellenwahlausschüsse anzuschließen. Die Aufbewahrung der Wahlakten obliegt dem Vorsitzenden des Zentralwahlausschusses.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12095325","since":"1967-07-12"} -->
+
+§ 46. (1) Die Verständigung der in den Zentralausschuß Gewählten im Sinne des § 27 obliegt dem Zentralwahlausschuß.
+(2) Der Zentralwahlausschuß hat das Ergebnis der Wahl den Dienststellenwahlausschüssen des Zentralausschußbereiches zur Verlautbarung mitzuteilen.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12095326","since":"1967-07-12"} -->
+
+**ABSCHNITT IV**
+**WAHL DER VERTRAUENSPERSONEN**
+§ 47. Auf die Wahl der Vertrauenspersonen (§§ 30 und 31 des Bundes-Personalvertretungsgesetzes) finden, soweit in den folgenden Vorschriften dieses Abschnittes nichts anderes bestimmt wird, die Bestimmungen des Abschnittes I sinngemäße Anwendung.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12095327","since":"1967-07-12"} -->
+
+§ 49. Die Wahlkundmachung hat auch die Zahl der zu wählenden Vertrauenspersonen und den Hinweis zu enthalten, daß die Aufgaben des Dienststellenwahlausschusses vom Dienststellenwahlausschuß bei der Übergeordneten Dienststelle wahrgenommen werden.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12095328","since":"1967-07-12"} -->
+
+§ 50. Der Dienststellenwahlausschuß hat die Wählerliste in der Dienststelle aufzulegen, in der Vertrauenspersonen zu wählen sind. Das Recht, gegen die Wählerlisten Einwendungen zu erheben, beschränkt sich auf die Bediensteten dieser Dienststelle.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12095329","since":"1967-07-12"} -->
+
+§ 51. Für die Wahl der Vertrauenspersonen sind amtliche Stimmzettel aus blauem Papier vorzusehen.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12095330","since":"1967-07-12"} -->
+
+§ 52. (1) Auf den Wahlkuverts zur Durchführung der Wahl der Vertrauenspersonen ist die Dienststelle, deren Vertrauenspersonen zu wählen sind, anzugeben. Der Dienststellenwahlausschuß hat hiebei vorzusorgen, daß durch die Beschriftung der Wahlkuverts keine weitere Kennzeichnung der Wahlkuverts entsteht.
+(2) Wurde für die Wahl der Vertrauenspersonen keine eigene Wahlurne verwendet, so sind nach der Entleerung der Wahlurne im Sinne des § 20 Abs. 2 vorerst die Wahlkuverts, entsprechend ihrer Bestimmung für die Wahl des Dienststellenausschusses und für die Wahl der Vertrauenspersonen, zu sortieren und hierauf erst zu zählen.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12095331","since":"1967-07-12"} -->
+
+**ABSCHNITT V**
+**GEMEINSAME BESTIMMUNGEN**
+§ 53. (1) Bei der Berechnung der in dieser Verordnung festgesetzten Fristen, die nach Tagen bestimmt sind, wird der Tag nicht mitgerechnet, in den der Zeitpunkt oder die Ereignung fällt, wonach sich der Anfang der Frist richten soll.
+(2) Nach Wochen bestimmte Fristen beginnen mit dem Tage, in den der Zeitpunkt oder die Ereignung fällt, wonach sich der Anfang der Frist richten soll, und enden mit dem Ablaufe desjenigen Tages der nach der betreffenden Fristbestimmung in Betracht kommenden Woche, der durch seine Benennung dem Tage entspricht, an dem die Frist begonnen hat.
+(3) Der Beginn und der Lauf einer Frist wird durch Sonn- und Feiertag, einen Samstag oder den Karfreitag nicht behindert.
+(4) Fällt das Ende einer Frist auf einen Sonn- oder Feiertag, auf einen Samstag oder den Karfreitag, so endet die Frist am nächstfolgenden Werktage. Ist der betreffende Werktag der Karfreitag oder ein Samstag, so endet die Frist am nächstfolgenden Werktag.
+(5) Die Tage des Postenlaufes werden in die Frist nicht eingerechnet.
+(6) Arbeitstage im Sinne dieser Verordnung sind die Werktage ohne die Samstage und den Karfreitag.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12095332","since":"1967-07-12"} -->
+
+**ABSCHNITT VI**
+**ÜBERGANGSBESTIMMUNGEN**
+§ 54. (Anm.: Gegenstandslos)
