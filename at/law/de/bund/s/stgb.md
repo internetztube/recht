@@ -1775,6 +1775,12 @@ Unzucht mit Unmündigen
 Sittliche Gefährdung von Personen unter sechzehn Jahren
 § 208. Wer eine Handlung, die geeignet ist, die sittliche, seelische oder gesundheitliche Entwicklung von Personen unter sechzehn Jahren zu gefährden, vor einer unmündigen Person oder einer seiner Erziehung, Ausbildung oder Aufsicht unterstehenden Person unter sechzehn Jahren vornimmt, um dadurch sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen, es sei denn, daß nach den Umständen des Falles eine Gefährdung der unmündigen oder Person unter sechzehn Jahren ausgeschlossen ist.
 
+## § 209
+<!-- {"label":"§ 209","id":"NOR12029758","since":"1989-01-01"} -->
+
+Gleichgeschlechtliche Unzucht mit Personen unter achtzehn Jahren
+§ 209. Eine Person männlichen Geschlechtes, die nach Vollendung des neunzehnten Lebensjahres mit einer Person, die das vierzehnte, aber noch nicht das achtzehnte Lebensjahr vollendet hat, gleichgeschlechtliche Unzucht treibt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12029760","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
