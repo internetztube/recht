@@ -60,7 +60,7 @@ wobei je Lehrbesuch, Lehrübung oder Lehrbesprechung die Einrechnung nur einem L
 (11) Die Bildung der Supplierreserve an Übungsschulen hat in der Weise zu erfolgen, daß jeweils ein Prozentsatz der Lehrverpflichtung eines Lehrers oder mehrerer Lehrer der Supplierreserve zugewiesen wird. Werteinheiten gemäß Abs. 10 Z 1 sind, sofern nicht § 3 Abs. 7 zweiter Satz anzuwenden ist, vorrangig für Supplierungen an der Übungsschule zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12108336","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 3","id":"NOR12109581","since":"1994-09-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 § 3. (1) Das Ausmaß der Lehrverpflichtung der Leiter der unter § 1 Abs. 1 fallenden Schulen und der Leiter der Bundeskonvikte vermindert sich je nach der Zuweisung dieser Schulen und Bundeskonvikte zu den Dienstzulagengruppen im Sinne des § 57 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Das Ausmaß der Verminderung der Lehrverpflichtung des Leiters beträgt bei Zuweisung der Schule zur
 - a) Dienstzulagengruppe V 8 Wochenstunden,
@@ -244,6 +244,19 @@ Mitverwendung an einer Schule im Ausland
 - 2. der Zustimmung des ausländischen Schulerhalters und des Lehrers.
 (6) Erhält der Lehrer für oder im Zusammenhang mit seiner Verwendung nach Abs. 1 Zuwendungen von dritter Seite, hat er diese dem Bund abzuführen.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12108340","since":"1994-09-01","amended_by":"BGBl. Nr. 16/1994"} -->
+
+**Einrechnung von Tätigkeiten in ganztägigen Schulformen in die Lehrverpflichtung**
+§12. (1) Die Tätigkeit der Lehrer und Erzieher im Betreuungsteil ganztägiger Schulformen ist gemäß den Abs.2 bis 4 abzugelten. §60a des Gehaltsgesetzes1956 und §10 sind nicht anzuwenden.
+(2) Eine Wochenstunde der gegenstandsbezogenen Lernzeit gilt als eine Wochenstunde der Lehrverpflichtungsgruppe des entsprechenden Gegenstandes.
+(3) Die Betreuung der individuellen Lernzeit und der Freizeit ist je Betreuungsstunde in der Woche mit einer halben Wochenstunde der Lehrverpflichtungsgruppe III auf die Lehrverpflichtung anzurechnen.
+(4) Wird die Leitung des Betreuungsteiles an einer ganztägigen Schulform
+- 1. dem mit der verwaltungsmäßigen Unterstützung des Direktors betrauten Lehrer (§9 Abs.2 lit.d) oder
+- 2. einem anderen Lehrer oder einem Erzieher
+übertragen, sind für die mit der Leitung des Betreuungsteiles verbundenen Aufgaben 0,5 Werteinheiten je Gruppe in die Lehrverpflichtung einzurechnen. Die Bestellung mehrerer Leiter des Betreuungsteiles an einer ganztägigen Schulform ist unzulässig.
+(5) Die Beschäftigung von Lehrern in der Betreuung der individuellen Lernzeit und in der Betreuung der Freizeit im Betreuungsteil ganztägiger Schulformen ist - ausgenommen die vertretungsweise Betreuung - nur mit Zustimmung des Lehrers zulässig.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12108341","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
@@ -300,7 +313,7 @@ Mitverwendung an einer Schule im Ausland
 Artikel II des Bundesgesetzes BGBl. Nr. 399/1975 tritt mit Ablauf des 31. Jänner 1982 außer Kraft. Durch dieses Außerkrafttreten werden die auf Grund dieser Bestimmungen festgesetzten Einreihungen von Unterrichtsgegenständen in Lehrverpflichtungsgruppen in ihrer Rechtswirksamkeit nicht berührt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12095184","since":"1971-09-01","amended_by":"BGBl. Nr. 228/1972"} -->
+<!-- {"label":"Anl. 1","id":"NOR12109583","since":"1994-09-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Anlage 1
 ------------
@@ -550,7 +563,7 @@ Lehrverpflichtungsgruppe I
 - 243. Werkzeug- und Maschinenkunde an höheren Lehranstalten für Möbelbau (Möbelbau und Innenausbau).
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12095185","since":"1982-02-01","amended_by":"BGBl. Nr. 567/1981"} -->
+<!-- {"label":"Anl. 2","id":"NOR12109584","since":"1994-09-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Anlage 2
 ------------
@@ -589,7 +602,7 @@ Lehrverpflichtungsgruppe II
 - 32. Wirtschaftsmathematik an Abiturientenlehrgängen an Handelsakademien und Abiturientenlehrgängen für Berufstätige an Handelsakademien.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12105358","since":"1990-09-01","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"Anl. 3","id":"NOR12109585","since":"1994-09-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 **Anlage 3**
 Lehrverpflichtungsgruppe III
@@ -891,7 +904,7 @@ Lehrverpflichtungsgruppe III
 - 26. Werkerziehung an allgemeinbildenden höheren Schulen und an Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher.
 
 ## Anl. 4a
-<!-- {"label":"Anl. 4a","id":"NOR12105361","since":"1991-09-01","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"Anl. 4a","id":"NOR12109586","since":"1994-09-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Anlage 4a
 -------------
@@ -912,7 +925,7 @@ Lehrverpflichtungsgruppe IVa
 - 3. Stenotypie und Textverarbeitung an Handelsschulen, Handelsakademien und deren Sonderformen, an mittleren und höheren Lehranstalten für Fremdenverkehrsberufe sowie an Höheren Lehranstalten für wirtschaftliche Frauenberufe.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12105362","since":"1991-09-01","amended_by":"BGBl. Nr. 362/1991"} -->
+<!-- {"label":"Anl. 5","id":"NOR12109587","since":"1994-09-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Anlage 5
 ------------
