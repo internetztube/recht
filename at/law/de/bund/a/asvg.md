@@ -68,6 +68,27 @@ language_status: "official"
 (4) Der Träger der Pensionsversicherung, bei dem nach Abs. 3 der Antrag auf Selbstversicherung in der Pensionsversicherung einzubringen ist, ist zur Durchführung dieser Versicherung zuständig.
 (5) Die Selbstversicherung endet, außer mit dem Wegfall der Voraussetzungen, mit dem Ende des Kalendermonates, in dem der (die) Versicherte seinen (ihren) Austritt erklärt hat.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR12093456","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes**
+§ 18a. (1) Personen, die sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, widmen und deren Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 3), können sich, solange sie während dieses Zeitraumes ihren Wohnsitz im Inland haben, längstens jedoch bis zur Vollendung des 30. Lebensjahres des Kindes, in der Pensionsversicherung selbstversichern. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Eine Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes kann jeweils nur für eine Person bestehen.
+(2) Die Selbstversicherung ist für eine Zeit ausgeschlossen, während der
+- 1. eine Pflichtversicherung oder Weiterversicherung in einer gesetzlichen Pensionsversicherung oder ein bescheidmäßig zuerkannter Anspruch auf eine laufende Leistung aus einer eigenen gesetzlichen Pensionsversicherung besteht oder
+- 2. eine Ausnahme von der Vollversicherung gemäß § 5 Abs. 1 Z 3 besteht oder auf Grund eines der dort genannten Dienstverhältnisse ein Ruhegenuß bezogen wird oder
+- 3. eine Ersatzzeit gemäß § 227 Abs. 1 Z 3 bis 6 oder § 227a vorliegt.
+(3) Eine gänzliche Beanspruchung der Arbeitskraft im Sinne des Abs. 1 liegt vor, solange das behinderte Kind
+- 1. das Alter für den Beginn der allgemeinen Schulpflicht (§ 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985) noch nicht erreicht hat und ständiger persönlicher Hilfe und Wartung bedarf,
+- 2. während der Dauer der allgemeinen Schulpflicht wegen Schulunfähigkeit (§ 15 des Schulpflichtgesetzes 1985) entweder von der allgemeinen Schulpflicht befreit ist oder ständiger persönlicher Hilfe und Wartung bedarf,
+- 3. nach Vollendung der allgemeinen Schulpflicht und vor Vollendung des 30. Lebensjahres dauernd bettlägrig ist oder ständiger persönlicher Hilfe und Wartung bedarf.
+(4) Die Selbstversicherung ist in dem Zweig der Pensionsversicherung nach diesem Bundesgesetz zulässig, in dem der (die) Versicherungsberechtigte zuletzt Versicherungszeiten erworben hat. Werden keine Versicherungszeiten in der Pensionsversicherung nach diesem Bundesgesetz nachgewiesen oder richtet sich deren Zuordnung nach der ersten nachfolgenden Versicherungszeit, so ist die Selbstversicherung in der Pensionsversicherung der Angestellten zulässig.
+(5) Die Selbstversicherung beginnt mit dem Zeitpunkt, den der (die) Versicherte wählt, frühestens mit dem Monatsersten, ab dem die erhöhte Familienbeihilfe (Abs. 1) gewährt wird, spätestens jedoch mit dem Monatsersten, der auf die Antragstellung folgt.
+(6) Die Selbstversicherung endet mit dem Ende des Kalendermonates,
+- 1. in dem die erhöhte Familienbeihilfe oder eine sonstige Voraussetzung (Abs. 1) weggefallen ist,
+- 2. in dem der (die) Versicherte seinen (ihren) Austritt erklärt hat.
+Ab dem erstmaligen Beginn der Selbstversicherung (Abs. 5) gelten die Voraussetzungen bis zum Ablauf des nächstfolgenden Kalenderjahres als erfüllt; in weiterer Folge hat der Versicherungsträger jeweils jährlich einmal festzustellen, ob die Voraussetzungen für die Selbstversicherung nach Abs. 1 gegeben sind. Der Versicherte ist verpflichtet, den Wegfall der erhöhten Familienbeihilfe dem Träger der Pensionsversicherung binnen zwei Wochen anzuzeigen.
+(7) Das Ende der Selbstversicherung steht hinsichtlich der Berechtigung zur Weiterversicherung in der Pensionsversicherung dem Ausscheiden aus der Pflichtversicherung im Sinne des § 17 Abs. 1 Z 1 lit. a gleich.
+
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR12093458","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
 
@@ -304,6 +325,14 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 § 68. (1) Das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen verjährt bei Beitragsschuldnern und Beitragsmithaftenden binnen drei Jahren vom Tag der Fälligkeit der Beiträge. Hat der Dienstgeber Angaben über Versicherte bzw. über deren Entgelt nicht innerhalb der in Betracht kommenden Meldefristen gemacht, so beginnt die Verjährungsfrist erst mit dem Tage der Meldung zu laufen. Diese Verjährungsfrist der Feststellung verlängert sich jedoch auf fünf Jahre, wenn der Dienstgeber oder eine sonstige meldepflichtige Person (§ 36) keine oder unrichtige Angaben bzw. Änderungsmeldungen über die bei ihm beschäftigten Personen bzw. über deren jeweiliges Entgelt (auch Sonderzahlungen im Sinne des § 49 Abs. 2) gemacht hat, die er bei gehöriger Sorgfalt als notwendig oder unrichtig hätte erkennen müssen. Die Verjährung des Feststellungsrechtes wird durch jede zum Zwecke der Feststellung getroffene Maßnahme in dem Zeitpunkt unterbrochen, in dem der Zahlungspflichtige hievon in Kenntnis gesetzt wird. Die Verjährung ist gehemmt, solange ein Verfahren in Verwaltungssachen bzw. vor den Gerichtshöfen des öffentlichen Rechtes über das Bestehen der Pflichtversicherung oder die Feststellung der Verpflichtung zur Zahlung von Beiträgen anhängig ist.
 (2) Das Recht auf Einforderung festgestellter Beitragsschulden verjährt binnen zwei Jahren nach Verständigung des Zahlungspflichtigen vom Ergebnis der Feststellung. Die Verjährung wird durch jede zum Zwecke der Hereinbringung getroffene Maßnahme, wie zum Beispiel durch Zustellung einer an den Zahlungspflichtigen gerichteten Zahlungsaufforderung (Mahnung) unterbrochen; sie wird durch Bewilligung einer Zahlungserleichterung gehemmt. Bezüglich der Unterbrechung oder Hemmung der Verjährung im Falle des Konkurses oder Ausgleiches des Beitragsschuldners gelten die einschlägigen Vorschriften der Konkursordnung und der Ausgleichsordnung.
 (3) Sind fällige Beiträge durch eine grundbücherliche Eintragung gesichert, so kann innerhalb von 30 Jahren nach erfolgter Eintragung gegen die Geltendmachung des dadurch erworbenen Pfandrechtes die seither eingetretene Verjährung des Rechtes auf Einforderung der Beiträge nicht geltend gemacht werden.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12093524","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Anrechnung für die Höherversicherung bzw. Erstattung von Beiträgen in der Pensionsversicherung**
+§ 70. (1) Überschreitet in einem Beitragsjahr (§ 242 Abs. 6) bei einer versicherungspflichtigen Beschäftigung oder bei gleichzeitig ausgeübten versicherungspflichtigen Beschäftigungen oder bei versicherungspflichtigen Beschäftigungen und selbständigen Erwerbstätigkeiten in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen die Summe der Beträge des 35fachen der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung, wobei sich deckende Beitragsmonate nur einmal zu zählen sind, so gilt der Beitrag zur Pensionsversicherung, der auf den Überschreitungsbetrag entfällt, wenn nicht nach Abs. 2 Beiträge erstattet wurden, im Rahmen der Bestimmungen des § 77 Abs. 2 als Beitrag zur Höherversicherung; hiebei ist als Beitragssatz jeweils der aus der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 3 lit. a und § 51a sich ergebende Beitragssatz zur Zeit der Entrichtung heranzuziehen. Beitragsteile, die im Rahmen der Bestimmungen des § 77 Abs. 2 nicht als Beitrag zur Höherversicherung gelten, sind bei Anfall einer Leistung aus den Versicherungsfällen des Alters oder der geminderten Arbeitsfähigkeit aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 108 Abs. 4) in halber Höhe zu erstatten.
+(2) Der (die) Versicherte kann bei sonstigem Ausschluß bis 31. Jänner eines jeden Kalenderjahres für im Vorjahr fällig gewordene Beiträge bei einem der beteiligten Versicherungsträger den Antrag stellen, ihm (ihr) den auf den Überschreitungsbetrag (Abs. 1) entfallenden Beitrag oder den gemäß § 77 Abs. 2 zur Höherversicherung nicht anrechenbaren Beitrag zu erstatten, wobei der halbe Beitragssatz nach Abs. 1 anzuwenden ist. Wird eine Pflichtversicherung, die in dem betreffenden Kalenderjahr eine Mehrfachversicherung bewirkt, erst nach Ablauf des betreffenden Kalenderjahres festgestellt, dann verlängert sich die Antragsfrist bis zum Ende des auf die Feststellung der Mehrfachversicherung folgenden Kalendermonates.
+(3) Der nach Abs. 1 oder Abs. 2 zu erstattende Betrag ist dem auszahlenden Versicherungsträger aus dem Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) zu ersetzen.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12093526","since":"1956-01-01"} -->
@@ -1523,6 +1552,62 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 **Versicherungszeiten.**
 § 224. Unter Versicherungszeiten sind die in den §§ 225 und 226 angeführten Beitragszeiten und die in den §§ 227, 228 und 229 angeführten Ersatzzeiten zu verstehen.
 
+## § 227a
+<!-- {"label":"§ 227a","id":"NOR12093725","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Ersatzzeiten für Zeiten der Kindererziehung nach dem 31. Dezember 1955**
+§ 227a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 gelten überdies in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitragszeit bzw. beim Fehlen einer solchen, in dem die erste nachfolgende Beitragszeit vorliegt, bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes.
+(2) Als Kind im Sinne des Abs. 1 gelten:
+- 1. die ehelichen und die legitimierten Kinder des (der) Versicherten;
+- 2. die unehelichen Kinder einer weiblichen Versicherten;
+- 3. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
+- 4. die Stiefkinder;
+- 5. die Wahlkinder;
+- 6. die Pflegekinder, sofern die Übernahme der unentgeltlichen Pflege nach dem 31. Dezember 1987 erfolgte.
+(3) Liegt die Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes) eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist, so erstreckt sich diese nur bis zu dieser neuerlichen Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes); endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist, sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen. Der Erziehung des Kindes im Inland steht eine solche in einem Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR) gleich, wenn für dieses Kind Anspruch auf eine Geldleistung aus dem Versicherungsfall der Mutterschaft nach diesem oder einem anderen Bundesgesetz bzw. auf Betriebshilfe nach dem Betriebshilfegesetz besteht bzw. bestanden hat und die Zeit der Kindererziehung nach dem Inkrafttreten dieses Abkommens liegt.
+(4) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für die Person, die das Kind tatsächlich und überwiegend erzogen hat. Für die Zuordnung zum jeweiligen Elternteil gelten die Abs. 5, 6 und 7.
+(5) Für den Elternteil,
+- 1. der im maßgeblichen Zeitraum Karenzurlaubsgeld, Sondernotstandshilfe oder eine Leistung nach dem Betriebshilfegesetz bezogen hat, oder
+- 2. der im maßgeblichen Zeitraum nicht der Pflichtversicherung in der Pensionsversicherung unterlag, während der andere Elternteil in der Pensionsversicherung pflichtversichert war,
+besteht die Vermutung, daß er das Kind tatsächlich und überwiegend erzogen hat.
+Hinsichtlich der in Z 2 genannten Personen kann der Elternteil, der im maßgeblichen Zeitraum der Pflichtversicherung in der Pensionsversicherung unterlegen ist, diese Vermutung widerlegen.
+(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Karenzurlaubsgeldbezug vor oder bezogen beide Elternteile Karenzurlaubsgeld (Karenzurlaubsgeld bei Teilzeitbeschäftigung), besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
+(7) Im Falle der Abs. 5 und 6 ist die Widerlegung der Vermutung bis spätestens zu dem Zeitpunkt zulässig, zu dem der Pensionsantrag eines der beiden Elternteile bescheidmäßig erledigt ist.
+(8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8 vH zu entrichten. Als Beitragsgrundlage für den Kalendertag gilt der Tageswert der Lohnstufe, in die das 1,5fache des für die im § 44 Abs. 6 lit. b genannten Personen als täglicher Arbeitsverdienst in Betracht kommenden Betrages fällt.
+
+## § 228
+<!-- {"label":"§ 228","id":"NOR12093726","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Ersatzzeiten allgemeiner Art aus der Zeit vor dem 1. Jänner 1956.**
+§ 228. (1) Als Ersatzzeiten aus der Zeit vor dem 1. Jänner 1956 gelten
+- 1. Zeiten, in denen ein Versicherter, der am Stichtag (§ 223 Abs. 2) die österreichische Staatsbürgerschaft besitzt,
+  - a) während des ersten oder zweiten Weltkrieges Kriegsdienst oder einen nach den jeweils in Geltung gestandenen Vorschriften dem Kriegsdienst für die Berücksichtigung in der Rentenversicherung gleichgehaltenen Not- oder Luftschutzdienst geleistet oder sich in Kriegsgefangenschaft befunden hat,
+  - b) sich in Anstaltspflege befunden hat, die unmittelbar an eine Zeit im Sinne der lit. a anschließt und die im ursächlichen Zusammenhang mit dem Kriegsdienst oder der Kriegsgefangenschaft steht, wenn der Versicherte einen bescheidmäßig zuerkannten Anspruch auf eine Beschädigtenrente nach dem Kriegsopferversorgungsgesetz 1957 auf Grund einer Minderung der Erwerbsfähigkeit von mindestens 70 v. H. hat.
+  - c) eine Wehr- oder Arbeitsdienstpflicht nach den jeweils in Geltung gestandenen Vorschriften erfüllt hat;
+diese Zeiten gelten jedoch nur dann als Ersatzzeiten, wenn ihnen eine Beitrags- oder Ersatzzeit vorangeht oder nachfolgt; soweit die Zeiten der Dienstleistung (Kriegsgefangenschaft, Dienstpflicht) vor dem 1. Juli 1927 liegen und vorher oder nachher nur eine zu einem Sechstel für die Wartezeit zählende Ersatzzeit liegt, zählen auch sie für die Wartezeit nur mit einem Sechstel ihres Ausmaßes; sie gelten als Ersatzzeiten in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitrags- oder Ersatzzeit vorliegt, bzw. beim Fehlen einer solchen in dem Zweig der Pensionsversicherung, in dem die erste nachfolgende Beitrags- oder Ersatzzeit vorliegt;
+- 2. in dem Zweig der Pensionsversicherung, zu dem nach § 31 des 1. Sozialversicherungs-Neuregelungsgesetzes, BGBl. Nr. 86/1952, in der Fassung des Bundesgesetzes BGBl. Nr. 166/1954, Beiträge nachentrichtet worden sind, die durch diese Beiträge gedeckten Zeiten;
+- 3. in dem Zweig der Pensionsversicherung, in dem die erste nachfolgende Beitragszeit vorliegt, Zeiten der im § 227 Abs. 1 Z 1 angegebenen Art nach Maßgabe der entsprechend anzuwendenden Vorschriften des § 227 Abs. 1 Z 1, Abs. 2 und 3; hiebei ist für die Zeit vor dem 16. Oktober 1918 dem Besuch einer inländischen Schule der Besuch einer gleichartigen, im Gebiet der ehemaligen österreichisch-ungarischen Monarchie gelegenen Schule gleichzuhalten.
+- 4. in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitrags- oder Ersatzzeit vorliegt, Zeiten, während derer der Versicherte infolge einer Freiheitsbeschränkung – sofern es sich nicht um Zeiten einer Freiheitsbeschränkung auf Grund einer Tat handelt, die nach den österreichischen Gesetzen im Zeitpunkt der Begehung strafbar war oder strafbar gewesen wäre, wenn sie im Inland gesetzt worden wäre – an der Verfügung über seine Arbeitskraft gehindert gewesen ist. Diese Zeiten gelten nur dann als Ersatzzeiten, wenn ihnen eine Beitrags- oder Ersatzzeit vorangeht;
+- 5. in dem Zweige der Pensionsversicherung, in dem die letzte vorangegangene Beitrags- oder Ersatzzeit vorliegt, nach dem 31. Dezember 1938 gelegene Zeiten, während derer eine Versicherte Wochengeld bezog oder während derer dieser Anspruch ruhte;
+- 6. in dem Zweig der Pensionsversicherung, in dem die erste nachfolgende Beitragszeit vorliegt, die Zeiten, in denen ein Angehöriger eines Ordens oder einer Kongregation der Katholischen Kirche oder einer Anstalt der Evangelischen Diakonie nach Vollendung des 15. Lebensjahres im Gebiete der Republik Österreich in einem Dienstverhältnis zu einer anderen Körperschaft (Person) als seiner Kirche bzw. deren Einrichtungen (Orden, Kongregation, Anstalt der Evangelischen Diakonie) gestanden ist, sofern es sich nicht um ein nach den jeweils in Geltung gestandenen Vorschriften rentenversicherungsfreies Dienstverhältnis gehandelt hat;
+- 7. in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitrags- oder Ersatzzeit vorliegt, bzw. beim Fehlen einer solchen in dem Zweig der Pensionsversicherung, in dem die erste nachfolgende Beitrags- oder Ersatzzeit vorliegt, Zeiten der Anstaltspflege, die unmittelbar an den 9. Mai 1945 anschließen und die im ursächlichen Zusammenhang mit einer Gesundheitsschädigung infolge eines der in § 1 Abs. 1 lit. c oder Abs. 2 des Opferfürsorgegesetzes angeführten Gründe stehen, wenn der Versicherte einen bescheidmäßig zuerkannten Anspruch auf eine Beschädigtenrente nach dem Opferfürsorgegesetz auf Grund einer Minderung der Erwerbsfähigkeit von mindestens 70 v. H. hat. Unmittelbarkeit ist auch gegeben, wenn die Heimkehr aus einem Einsatz im Sinne des § 1 Abs. 1 des Opferfürsorgegesetzes oder aus Haft oder Anhaltung im Sinne des § 1 Abs. 2 erster Satz des Opferfürsorgegesetzes zwar später, jedoch innerhalb des im Abs. 2 bezeichneten Zeitraumes gelegen ist;
+- 8. in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitrags- oder Ersatzzeit vorliegt, bzw. beim Fehlen einer solchen in dem Zweig der Pensionsversicherung, in dem die erste nachfolgende Beitrags- oder Ersatzzeit vorliegt, die vor dem 1. Jänner 1956 gelegenen Zeiten der im § 227 Abs. 1 Z 11 angegebenen Art nach Maßgabe der jeweils in Geltung gestandenen Vorschriften über die Versorgung der Kriegsopfer;
+- 9. in dem Zweig der Pensionsversicherung, in dem die erste nachfolgende Beitrags- oder Ersatzzeit vorliegt, nach dem 31. Dezember 1938 gelegene, nicht schon als Versicherungszeiten geltende Zeiten eines Lehrverhältnisses;
+(Anm.: Z 10 aufgehoben durch BGBl. Nr. 20/1994)
+(2) Zur Kriegsgefangenschaft im Sinne des Abs. 1 Z. 1 lit. a zählt auch die Heimkehr aus ihr, soweit die Zeit nicht überschritten ist, die der Einberufene bei Berücksichtigung aller Zwischenfälle benötigte, um an seinen letzten Wohnort vor der Einberufung zurückzukehren. Eine Zivilinternierung im Zusammenhang mit dem ersten oder zweiten Weltkrieg ist der Kriegsgefangenschaft gleichzuhalten. Für Personen, die am 13. März 1938 die österreichische Staatsbürgerschaft besessen haben, ist Abs. 1 Z 1 mit der Maßgabe anzuwenden, daß das Erfordernis der österreichischen Staatsbürgerschaft entfällt.
+
+## § 228a
+<!-- {"label":"§ 228a","id":"NOR12093727","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Ersatzzeiten für Zeiten der Kindererziehung vor dem 1. Jänner 1956**
+§ 228a. (1) Als Ersatzzeiten aus der Zeit vor dem 1. Jänner 1956 gelten überdies in dem Zweig der Pensionsversicherung, in dem die letzte vorangegangene Beitragszeit bzw. beim Fehlen einer solchen, in dem die erste nachfolgende Beitragszeit vorliegt, bei einer (einem) Versicherten,
+- 1. die (der) im Zeitpunkt der Geburt ihren (seinen) Wohnsitz im Inland hatte, und
+- 2. die (der) ihr (sein) Kind (§ 227a Abs. 2 Z 1 bis 3) tatsächlich und überwiegend erzogen hat,
+die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes.
+(2) Liegt die Geburt eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist, so erstreckt sich diese nur bis zu dieser neuerlichen Geburt; endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist, sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen.
+(3) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für den Elternteil, der das Kind tatsächlich und überwiegend erzogen hat. Dabei besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
+(4) Im Falle des Abs. 3 ist die Widerlegung der Vermutung bis spätestens zu dem Zeitpunkt zulässig, zu dem der Pensionsantrag eines der beiden Elternteile bescheidmäßig erledigt ist.
+
 ## § 229
 <!-- {"label":"§ 229","id":"NOR12093728","since":"1987-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
 
@@ -1563,6 +1648,29 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 (2) Sind unter den im Abs. 1 genannten Versicherungszeiten, auf Grund deren § 229 Abs. 3, 4 oder 5 anzuwenden ist, auch Versicherungszeiten, die nicht in einem Ruhe(Versorgungs)genuß auf Grund eines öffentlich-rechtlichen oder diesem gleichgestellten Dienstverhältnisses (Anlage 11) zu berücksichtigen sind oder berücksichtigt wurden, so vermindert sich die sich nach § 229 Abs. 3 ergebende Versicherungszeit um acht bzw. sieben bzw. sechs Zwölftel der im Ruhe(Versorgungs)genuß für den Zeitraum bis zum 31. Dezember 1938 zu berücksichtigenden oder berücksichtigten Zeiten.
 (3) Abs. 1 gilt nicht bei Anwendung der §§ 308 und 529.
 
+## § 231
+<!-- {"label":"§ 231","id":"NOR12093731","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Versicherungsmonate, Begriff**
+§ 231. Zur Feststellung der Leistungen aus der Pensionsversicherung und der Überweisungsbeträge nach den §§ 308 und 311 sind Versicherungszeiten in Versicherungsmonate zusammenzufassen, wobei in folgender Weise vorzugehen ist:
+- 1. Für alle Versicherungszeiten mit Ausnahme von Zeiten der Kindererziehung gemäß den §§ 227a und 228a:
+  - a) Jeder Kalendermonat, in dem mindestens Versicherungszeiten in der Dauer von 15 Tagen oder zwei ganze Beitragswochen, für die der Beitrag nach Beitragsklassen berechnet worden ist, oder eine solche Beitragswoche und acht Tage an sonstigen Versicherungszeiten liegen, ist ein Versicherungsmonat.
+  - b) Liegen in einem Kalendermonat nicht Versicherungszeiten in dem in lit. a angegebenen Mindestausmaß vor, so sind diese Versicherungszeiten solchen in den nachfolgenden Kalendermonaten desselben Kalenderjahres, die nicht schon nach lit. a Versicherungsmonate sind, so lange zuzuschlagen, bis in einem Kalendermonat Versicherungszeiten in dem in lit. a angegebenen Mindestausmaß vorliegen; dieser Kalendermonat ist sodann ein Versicherungsmonat. Der letzte im Kalenderjahr liegende Kalendermonat, in dem – auch nach dem Zuzählen von Versicherungszeiten aus vorangegangenen Kalendermonaten – Zeiten vorliegen, die das Mindestausmaß nach lit. a nicht erreichen, gilt jedenfalls als Versicherungsmonat.
+Bei Anwendung der lit. a und b sind Versicherungszeiten, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+Beitragszeit der Pflichtversicherung,
+Ersatzzeit,
+Beitragszeit der freiwilligen Versicherung.
+Bei Versicherungszeiten gleicher Art gilt nachstehende Reihenfolge:
+knappschaftliche Pensionsversicherung,
+Pensionsversicherung der Angestellten,
+Pensionsversicherung der Arbeiter,
+innerhalb der Pensionsversicherung der Arbeiter:
+Pensionsversicherungsanstalt der Arbeiter,
+Versicherungsanstalt der österreichischen Eisenbahnen.
+Die Bestimmungen des § 244 Abs. 2 und des § 249 Abs. 1 bleiben hievon unberührt.
+- 2. Für Versicherungszeiten gemäß den §§ 227a und 228a (Zeiten der Kindererziehung): Der erste volle Kalendermonat nach der Erfüllung der Voraussetzungen gemäß den §§ 227a oder 228a und die folgenden Kalendermonate sind Versicherungsmonate. Letzter Versicherungsmonat ist der Kalendermonat, in dem die Voraussetzungen gemäß den §§ 227a oder 228a wegfallen.
+- 3. Ist für ein und denselben Kalendermonat Z 1 und 2 anzuwenden, ist dieser Monat sowohl als Versicherungsmonat gemäß Z 1 als auch 2 zu zählen.
+
 ## § 232
 <!-- {"label":"§ 232","id":"NOR12093732","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -1575,6 +1683,18 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 - c) Ersatzzeiten nach § 228 Abs. 1 Z. 1 bei dem Träger der Pensionsversicherung der Arbeiter, bei dem die letzte vorangegangene beziehungsweise die erste nachfolgende Versicherungszeit erworben worden ist,
 - d) Ersatzzeiten nach § 228 Abs. 1 Z. 3 bei dem Träger der Pensionsversicherung der Arbeiter, bei dem die erste nachfolgende Beitragszeit erworben worden ist oder als erworben gilt.
 Haben die bei keinem der beteiligten Träger der Pensionsversicherung der Arbeiter erworbenen Versicherungszeiten das zeitliche Übergewicht, so ist der Monat in folgender Reihenfolge zuzuweisen: Pensionsversicherungsanstalt der Arbeiter, Versicherungsanstalt der österreichischen Eisenbahnen.
+
+## § 233
+<!-- {"label":"§ 233","id":"NOR12093734","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Berücksichtigung von Versicherungsmonaten**
+§ 233. (1) Für die Feststellung und Erfüllung der Wartezeit (§§ 235 und 236), die Feststellung der Leistungszugehörigkeit (§ 245), für die Erfüllung der Anspruchsvoraussetzung gemäß § 253b Abs. 1 Z 2 und für die Bemessung des Steigerungsbetrages (§ 261) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+Beitragsmonat der Pflichtversicherung,
+leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten gemäß den §§ 227a und 228a,
+Beitragsmonat der freiwilligen Versicherung,
+Ersatzmonat gemäß den §§ 227a und 228a,
+leistungsunwirksamer Ersatzmonat.
+(2) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 261) als leistungswirksamer Ersatzmonat zu zählen.
 
 ## § 235
 <!-- {"label":"§ 235","id":"NOR12093736","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -1656,6 +1776,12 @@ Die Beträge der Anlagen 3 und 4 sind, soweit sie die Zeiten vor dem 1. Jänner 
 (3) Für die Bemessung des besonderen Steigerungsbetrages sind Beiträge zur Höherversicherung, die für nach dem 31. Dezember 1955, aber vor dem 1. Jänner 1986 gelegene Versicherungszeiten geleistet wurden oder als geleistet gelten, mit den ihrer zeitlichen Lagerung entsprechenden Aufwertungsfaktoren (§ 108c) aufzuwerten. Der besondere Steigerungsbetrag beträgt für Beiträge zur Höherversicherung für Versicherungszeiten aus der Zeit nach dem 31. Dezember 1955 aber vor dem 1. Jänner 1986 monatlich 1 vH der Beiträge zur Höherversicherung.
 (4) Für die Bemessung des besonderen Steigerungsbetrages sind Beiträge zur Höherversicherung, die für nach dem 31. Dezember 1985 gelegene Versicherungszeiten geleistet wurden oder als geleistet gelten, mit dem ihrer zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 108c) aufzuwerten und mit einem Faktor zu vervielfachen. Dieser Faktor ist durch Verordnung des Bundesministers für soziale Verwaltung nach versicherungsmathematischen Grundsätzen festzusetzen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 (5) Der monatlich gebührende besondere Steigerungsbetrag für nach dem 31. Dezember 1985 gelegene Versicherungszeiten ist die Summe der nach Maßgabe des Abs. 4 berechneten Beträge für die jeweiligen Kalenderjahre, in denen Beiträge zur Höherversicherung geleistet wurden oder als geleistet gelten.
+
+## § 248a
+<!-- {"label":"§ 248a","id":"NOR12093754","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
+
+**Anrechnung von Beiträgen zur freiwilligen Versicherung in der Pensionsversicherung für die Höherversicherung**
+§ 248a. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für nach dem 31. Dezember 1938 gelegene Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 227a oder § 228a handelt.
 
 ## § 248b
 <!-- {"label":"§ 248b","id":"NOR12093755","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
