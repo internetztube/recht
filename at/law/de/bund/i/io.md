@@ -810,17 +810,18 @@ Bekanntmachung der Eröffnung des Konkurses.
 Das Konkursgericht hat zu veranlassen, daß die Konkurseröffnung im öffentlichen Buche bei den Liegenschaften und Forderungen des Gemeinschuldners und erforderlichenfalls auch in den Schiffs- und Patentregistern sowie in den gegen den Gemeinschuldner aufgenommenen Pfändungsprotokollen unter Ersichtlichmachung des Tages der Konkurseröffnung angemerkt wird.
 
 ## § 77a
-<!-- {"label":"§ 77a","id":"NOR12040943","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 77a","id":"NOR40059871","since":"2005-01-01","amended_by":"BGBl. I Nr. 152/2004"} -->
 
 **Eintragungen und Löschungen im Firmenbuch**
-§77a. (1) Ist die Firma des Gemeinschuldners im Firmenbuch eingetragen, so hat das Konkursgericht folgende Eintragungen im Firmenbuch zu veranlassen:
+§ 77a. (1) Ist die Firma des Gemeinschuldners im Firmenbuch eingetragen, so hat das Konkursgericht folgende Eintragungen im Firmenbuch zu veranlassen:
 - 1. die Konkurseröffnung unter Angabe ihres Tages;
-- 2. die Aufhebung des Konkurses, sofern es sich nicht um den Fall des §79 handelt;
+- 2. die Aufhebung des Konkurses, sofern es sich nicht um den Fall des § 79 handelt;
 - 3. die Art der Überwachung der Ausgleichserfüllung;
-- 4. einstweilige Vorkehrungen nach §73;
-- 5. den Namen des Masseverwalters, des besonderen Verwalters nach §86 und des vertretungsbefugten oder ermächtigten Sachwalters nach §157;
-- 6. die Ablehnung der Konkurseröffnung mangels hinreichenden Vermögens.
-(2) Ändern sich die in Abs.1 Z3 bis 5 angeführten Tatsachen oder wird der Konkurs nach §79 aufgehoben, so hat das Konkursgericht die Löschung dieser Eintragungen im Firmenbuch zu veranlassen. Nach Ablauf von fünf Jahren nach Aufhebung des Konkurses hat das Firmenbuchgericht sämtliche Eintragungen nach Abs.1 Z1 bis 5 auf Antrag des Schuldners zu löschen.
+- 4. einstweilige Vorkehrungen nach § 73;
+- 5. den Namen des Masseverwalters, des besonderen Verwalters nach § 86 und des vertretungsbefugten oder ermächtigten Sachwalters nach § 157;
+- 6. die Ablehnung der Konkurseröffnung mangels hinreichenden Vermögens;
+- 7. die Zurückweisung des Antrags auf Eröffnung des Konkurses gemäß § 63.
+(2) Ändern sich die in Abs. 1 Z 3 bis 5 angeführten Tatsachen oder wird der Konkurs nach § 79 aufgehoben, so hat das Konkursgericht die Löschung dieser Eintragungen im Firmenbuch zu veranlassen. Nach Ablauf von fünf Jahren nach Aufhebung des Konkurses hat das Firmenbuchgericht sämtliche Eintragungen nach Abs. 1 Z 1 bis 5 auf Antrag des Schuldners zu löschen.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12036404","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
@@ -1989,6 +1990,14 @@ Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschrifte
 (1) Die Verständigung einzelner Personen kann auch durch Umtaufschreiben stattfinden.
 (2) Ist neben der öffentlichen Bekanntmachung eine besondere Zustellung vorgeschrieben, so treten, auch wenn die Zustellung unterblieben ist, die Folgen der Zustellung schon durch die öffentliche Bekanntmachung ein.
 (3) Im Konkurs von Unternehmen mit einer ungewöhnlich großen Anzahl von Gläubigern kann nach Ermessen des Gerichts die besondere Zustellung an die Gläubiger unterbleiben, wenn der wesentliche Inhalt des zuzustellenden Schriftstücks öffentlich bekanntgemacht wird; doch ist auch in diesem Fall, wenn es sich um Entscheidungen handelt, den Gläubigern, die es verlangen, eine Ausfertigung zuzustellen.
+
+## § 174a
+<!-- {"label":"§ 174a","id":"NOR40059872","since":"2005-01-01"} -->
+
+**Zustellung bei unbekanntem Aufenthalt**
+§ 174a. (1) Ist die Feststellung einer Abgabestelle nicht möglich, so kann die Zustellung an einen im Firmenbuch eingetragenen Rechtsträger und dessen Organe ohne Bestellung eines Kurators durch Aufnahme in die Ediktsdatei erfolgen (§ 115 ZPO). Auch alle weiteren Zustellungen können durch Aufnahme in die Ediktsdatei erfolgen. Hierauf ist in der Bekanntmachung hinzuweisen.
+(2) Ist der Beschluss in der Insolvenzdatei öffentlich bekannt zu machen (§ 173a), so kann die zusätzliche Aufnahme in die Ediktsdatei entfallen. In der Ediktsdatei ist auf die Bekanntmachung in der Insolvenzdatei hinzuweisen.
+(3) Werden Daten eines Verfahrens in die Insolvenzdatei aufgenommen, so sind die nach Abs. 1 in die Ediktsdatei aufgenommenen Daten zu löschen, sobald die Einsicht in die Insolvenzdatei nicht mehr zu gewähren ist (§ 14 IEG); sonst nach einem Jahr nach deren Eintragung.
 
 ## § 175
 <!-- {"label":"§ 175","id":"NOR12023428","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
