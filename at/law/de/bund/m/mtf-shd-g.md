@@ -390,13 +390,13 @@ zu erfolgen.
 "Pflegehelfer" - "Pflegehelferin".
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12130909","since":"1990-07-27","amended_by":"BGBl. Nr. 449/1990"} -->
+<!-- {"label":"§ 44","id":"NOR12130873","since":"1996-01-01","amended_by":"BGBl. Nr. 449/1990"} -->
 
-2. HAUPTSTÜCK
-Sonstige Sanitätshilfsdienste.
+**2. HAUPTSTÜCK**
+**Sonstige Sanitätshilfsdienste.**
 § 44. In das Gebiet der Sanitätshilfsdienste fallen ferner:
 - a) Tätigkeiten, die der Leistung Erster Hilfe dienen;
-- b) einfache Hilfsdienste in Krankenabteilungen der Krankenanstalten, in Ambulatorien sowie in Pflegeanstalten;
+- b) (Anm.: Aufgehoben durch Art I Z 11, BGBl. Nr. 449/1990.)
 - c) einfache Hilfsdienste und Handreichungen bei der Durchführung ärztlicher Eingriffe;
 - d) einfache Hilfsdienste in medizinischen Laboratorien;
 - e) Hilfsdienste bei der Durchführung von Leichenöffnungen;
