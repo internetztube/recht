@@ -183,11 +183,11 @@ Hiebei genügt es, wenn der Vorwurf zwar nicht den Eigentümer des Gegenstands, 
 (7) Der Wertersatz fließt dem Bund zu.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR12057361","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR12057453","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 Ersatzfreiheitsstrafen.
 § 20. (1) Wird auf eine Geldstrafe oder auf Wertersatz erkannt, so ist zugleich die für den Fall der Uneinbringlichkeit an deren Stelle tretende Ersatzfreiheitsstrafe festzusetzen.
-(2) Die gemäß Abs. 1 anstelle einer Geldstrafe und eines Wertersatzes festzusetzenden Ersatzfreiheitsstrafen dürfen bei Finanzvergehen, deren Ahndung dem Gericht vorbehalten ist, das Höchstmaß von je einem Jahr, wenn jedoch die Geldstrafdrohung das Zweifache des Betrages, nach dem sich sonst die Strafdrohung richtet, übersteigt, das Höchstmaß von je eineinhalb Jahren, bei Finanzvergehen, deren Ahndung in den Fällen des § 58 Abs. 2 lit. a dem Spruchsenat vorbehalten ist, das Höchstmaß von je drei Monaten und bei den übrigen Finanzvergehen das Höchstmaß von sechs Wochen nicht übersteigen.
+(2) Die gemäß Abs. 1 anstelle einer Geldstrafe und eines Wertersatzes festzusetzenden Ersatzfreiheitsstrafen dürfen bei Finanzvergehen, deren Ahndung dem Gericht vorbehalten ist, das Höchstmaß von je einem Jahr, wenn jedoch die Geldstrafdrohung das Zweifache des Betrages, nach dem sich sonst die Strafdrohung richtet, übersteigt, das Höchstmaß von je eineinhalb Jahren, bei Finanzvergehen, deren Ahndung in den Fällen des § 58 Abs. 2 lit. a dem Spruchsenat vorbehalten ist, das Höchstmaß von je drei Monaten und bei den übrigen Finanzvergehen das Höchstmaß von je sechs Wochen nicht übersteigen.
 
 ## Art. 1 § 21
 <!-- {"label":"Art. 1 § 21","id":"NOR12043052","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -219,10 +219,10 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (6) Hat der Täter für die Tat, derentwegen er im Inland bestraft wird, schon im Ausland eine Strafe verbüßt, so ist sie auf die im Inland verhängte Strafe anzurechnen.
 
 ## Art. 1 § 24
-<!-- {"label":"Art. 1 § 24","id":"NOR12049661","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"Art. 1 § 24","id":"NOR12057454","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 Sonderbestimmungen für Jugendstraftaten
-§ 24. (1) Für Jugendstraftaten (§ 1 Z 3 des Jugendgerichtsgesetzes 1988), die vom Gericht zu ahnden sind, gelten neben den Bestimmungen dieses Hauptstückes die §§ 2, 3, 5 Z 6, 9 bis 16 und 19 bis 22 des Jugendgerichtsgesetzes 1988.
+§ 24. (1) Für Jugendstraftaten (§ 1 Z 3 des Jugendgerichtsgesetzes 1988), die vom Gericht zu ahnden sind, gelten neben den Bestimmungen dieses Hauptstückes die §§ 2, 3, 5 Z 6, 7, 12 bis 16 und 22 des Jugendgerichtsgesetzes 1988 mit der Maßgabe, daß § 90g StPO nicht anzuwenden ist.
 (2) Für Jugendstraftaten, die von der Finanzstrafbehörde zu ahnden sind, gelten die §§ 5 Z 6 und 13 bis 15 des Jugendgerichtsgesetzes 1988 sinngemäß.
 
 ## Art. 1 § 25
@@ -284,7 +284,7 @@ Haftung.
 (3) Wird die im § 15 BAO vorgeschriebene Anzeige innerhalb der dort vorgeschriebenen Frist ordnungsgemäß erstattet, so ist sie einer Selbstanzeige derjenigen, welche die im § 15 BAO bezeichnete Erklärung abzugeben unterlassen oder unrichtig oder unvollständig abgegeben haben, gleichzuhalten; die Bestimmungen des § 29 gelten sinngemäß.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR12057363","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR12057455","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 Verjährung der Strafbarkeit.
 § 31. (1) Die Strafbarkeit eines Finanzvergehens erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört. Gehört zum Tatbestand ein Erfolg, so beginnt die Verjährungsfrist erst mit dessen Eintritt zu laufen. Sie beginnt aber nie früher zu laufen als die Verjährungsfrist für die Festsetzung der Abgabe, gegen die sich die Straftat richtet.
@@ -293,7 +293,8 @@ Verjährung der Strafbarkeit.
 (4) In die Verjährungsfrist werden nicht eingerechnet:
 - a) die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann;
 - b) die Zeit, während der wegen der Tat gegen den Täter ein Strafverfahren bei Gericht oder bei einer Finanzstrafbehörde anhängig ist;
-- c) die Zeit, während der bezüglich des Finanzstrafverfahrens oder der mit diesem im Zusammenhang stehenden Abgaben- oder Monopolverfahren ein Verfahren beim Verfassungsgerichtshof oder beim Verwaltungsgerichtshof anhängig ist.
+- c) die Zeit, während der bezüglich des Finanzstrafverfahrens oder der mit diesem im Zusammenhang stehenden Abgaben- oder Monopolverfahren ein Verfahren beim Verfassungsgerichtshof oder beim Verwaltungsgerichtshof anhängig ist;
+- d) die Probezeit nach § 90f Abs. 1 StPO sowie die Fristen zur Zahlung eines Geldbetrages samt allfälliger Schadensgutmachung und zur Erbringung gemeinnütziger Leistungen samt allfälligem Tatfolgenausgleich (§§ 90c Abs. 2 und 3, 90d Abs. 1 und 3 StPO).
 (5) Bei Finanzvergehen, für deren Verfolgung die Finanzstrafbehörde zuständig ist, erlischt die Strafbarkeit jedenfalls, wenn seit dem Beginn der Verjährungsfrist zehn Jahre verstrichen sind.
 (6) Die Bestimmungen der Abs. 1 bis 5 gelten dem Sinne nach auch für die Nebenbeteiligten (§ 76) und für das selbständige Verfahren (§§ 148 und 243).
 
@@ -1803,6 +1804,12 @@ Zu § 90.
 (4) Der Beschluß der Ratskammer kann vom Staatsanwalt, der Finanzstrafbehörde und dem Verdächtigen mit Beschwerde an den Gerichtshof zweiter Instanz angefochten werden; für die Beschwerde steht eine Frist von vierzehn Tagen seit der Zustellung des Beschlusses offen.
 (5) Ein Beschluß der Ratskammer oder des Gerichtshofes zweiter Instanz, der die gerichtliche Zuständigkeit ausspricht, bindet das Gericht im weiteren Verfahren nicht.
 (6) Nach rechtskräftiger Ablehnung der Zuständigkeit können gerichtliche Vorerhebungen wegen des Finanzvergehens nur geführt oder ein Strafverfahren nur eingeleitet werden, wenn die Wiederaufnahme nach § 220 bewilligt worden ist.
+
+## Art. 1 § 202a
+<!-- {"label":"Art. 1 § 202a","id":"NOR12057456","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
+
+Zu den §§ 90c, 90d und 90f
+§ 202a. Vor einer Mitteilung nach den §§ 90c Abs. 4, 90d Abs. 4 oder 90f Abs. 3 StPO hat der Staatsanwalt oder das Gericht die Finanzstrafbehörde zu hören.
 
 ## Art. 1 § 203
 <!-- {"label":"Art. 1 § 203","id":"NOR12043234","since":"1976-01-01"} -->
