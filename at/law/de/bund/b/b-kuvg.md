@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40021429","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40027187","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -93,7 +93,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (2) Die Versicherung der Lehrer des Bundeslandes Wien und der Bezieher einer im Zusammenhang mit einem solchen Dienstverhältnis gewährten Pensionsleistung der in § 1 Abs. 1 Z. 7 bezeichneten Art wird durch die Bestimmung des Abs. 1 Z. 2 nicht berührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40021431","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40027189","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Ausnahmen von der Unfallversicherung**
 § 3. Von der Unfallversicherung sind ausgenommen:
@@ -109,7 +109,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 4. Die Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien, auf die die in § 1 Abs. 1 Z. 2 lit. a und b genannten Voraussetzungen zutreffen und bei denen nicht ein Ausnahmegrund nach § 2 Abs. 1 Z. 2 bzw. § 3 Z. 2 gegeben ist, sind auf Antrag des Dienstgebers durch Verordnung des Bundesministers für soziale Verwaltung in die Kranken- bzw. Unfallversicherung nach diesem Bundesgesetz einzubeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Im Falle der Einbeziehung der Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien in die Krankenversicherung sind auch diejenigen Personen versichert, die auf Grund eines früheren Dienstverhältnisses von dieser gesetzlichen beruflichen Vertretung (der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Wiener Börsekammer bzw. der Kammer der Börse für landwirtschaftliche Produkte in Wien) Ruhe(Versorgungs)bezüge erhalten, sofern sie ihren Wohnsitz im Inland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40021432","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40027190","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Beginn der Versicherung**
 § 5. (1) Die Versicherung beginnt, unabhängig von der Erstattung der Anmeldung,
@@ -122,7 +122,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40021433","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40027191","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
@@ -247,7 +247,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40021438","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40027192","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -327,7 +327,7 @@ der Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40021439","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 20b","id":"NOR40027193","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 20b. (1) Für Angehörige (§ 56) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (des Ruhegenusses) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
@@ -347,7 +347,7 @@ der Beitragsgrundlage.
 (2) Der Zusatzbeitrag nach § 20a ist unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12117797","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 22","id":"NOR40021334","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
 **Aufteilung der Beitragslast**
 § 22. (1) Von den nach den §§ 20 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,7 vH der Beitragsgrundlage und auf den Dienstgeber 2,9 vH der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
@@ -403,7 +403,7 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
 § 25. Die Mittel zur Bestreitung der Aufwendungen in der Unfallversicherung werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber aufgebracht.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40021440","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40027194","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Beitragsgrundlage**
 § 26. (1) Grundlage für die Bemessung der Beiträge ist (sind)
@@ -421,7 +421,7 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
 (3) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten die Bestimmungen des Abs. 1 Z. 1 und des Abs. 2 entsprechend.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40021441","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 26a","id":"NOR40021442","since":"2002-01-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **Beiträge**
 § 26a. (1) Für jeden in § 26 genannten Versicherten ist ein Beitrag zu entrichten, dessen Höhe mit einem Hundertsatz der Beitragsgrundlage (§ 26), höchstens mit 0,5 v. H. dieser Grundlage, durch die Satzung der Versicherungsanstalt öffentlich Bediensteter festzusetzen ist. Der Hundertsatz darf durch die Satzung nicht höher festgesetzt werden, als dies zur Erfüllung der Aufgaben der Unfallversicherung notwendig ist.
@@ -458,7 +458,7 @@ Anm. 1: gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
 (2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die von der Versicherungsanstalt errichtet (gegründet) wurden, zulässig.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR12095497","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+<!-- {"label":"§ 27a","id":"NOR40027195","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Vergütung für die Mitwirkung an fremden Aufgaben**
 § 27a. Soweit die Versicherungsanstalt zur Mitwirkung an der Durchführung der den Arbeiterkammern und der Bundesarbeitskammer übertragenen Aufgaben durch Erhebung, Speicherung und Weitergabe von Daten gemäß § 45a des Arbeiterkammergesetzes 1992 verpflichtet ist, gebührt ihr zur Abgeltung der Kosten eine Vergütung, deren Höhe der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der beteiligten Stellen festsetzt.
@@ -488,7 +488,7 @@ Anm. 1: gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
 § 30. Für die Befreiung von Abgaben gelten die Bestimmungen der §§ 109 und 110 des Allgemeinen Sozialversicherungsgesetzes entsprechend.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40021446","since":"2001-10-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 30a","id":"NOR40027197","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Abschnitt VI**
 **Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18 (Anm.: richtig: Z 17 bis 19)**
@@ -630,7 +630,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12095515","since":"1997-01-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 45","id":"NOR40027198","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Auszahlung von Leistungen**
 § 45. (1) Die Renten aus der Unfallversicherung werden monatlich im nachhinein am Ersten des Folgemonats ausgezahlt. Fällt der Auszahlungstermin der genannten Leistungen auf einen Samstag, Sonntag oder einen gesetzlichen Feiertag, so sind diese Leistungen so zeitgerecht anzuweisen, daß sie an dem diesen Tagen vorhergehenden Werktag dem Rentenbezieher zur Verfügung stehen. Die Versicherungsanstalt kann bei der baren Überweisung die Auszahlung auf einen anderen Tag als den Monatsersten vorverlegen. Das Versehrtengeld ist wöchentlich im nachhinein auszuzahlen. Die Satzung kann bestimmen, daß die Auszahlung auch für längere, längstens zwei Wochen betragende Zeiträume im nachhinein vorgenommen wird.
@@ -678,7 +678,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (2) Der Anspruch auf Kostenersatz gemäß § 59 Abs. 1 und 3 sowie gemäß § 69 Abs. 6 und auf Pflegekostenzuschüsse gemäß § 68a steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40021447","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 51","id":"NOR40021448","since":"2002-01-01","amended_by":"BGBl. I Nr. 102/2001"} -->
 
 **ABSCHNITT II**
 **Leistungen der Krankenversicherung**
@@ -753,7 +753,7 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (4) Tritt im Falle des – gemäß § 84 anzuwendenden – § 134 Abs. 2 und 3 ASVG während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit eine Änderung in der Versicherungszuständigkeit ein, so geht die Leistungszuständigkeit auf den versicherungszuständig gewordenen Träger der Krankenversicherung über. Dies gilt auch, wenn die Versicherungszuständigkeit auf den Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung übergeht, mit der Maßgabe, daß die Leistungen vom versicherungszuständig gewordenen Träger der Krankenversicherung nach den für ihn geltenden Vorschriften weiter zu gewähren sind.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40021449","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 56","id":"NOR40027222","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Anspruchsberechtigung der Angehörigen**
 § 56. (1) Angehörige haben Anspruch auf die Leistungen, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und weder nach den Vorschriften dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und für sie auch seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist. Der gewöhnliche Aufenthalt im Inland ist auch dann anzunehmen, wenn sich der (die) Angehörige
@@ -797,7 +797,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 57. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12095530","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 58","id":"NOR40027223","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Erkrankung im Ausland**
 § 58. (1) Hält sich ein Versicherter im dienstlichen Auftrag im Ausland auf, so erhält er für die Dauer des Auslandsaufenthaltes die ihm nach diesem Bundesgesetz zustehenden Sachleistungen vom Dienstgeber. Dies gilt auch für Angehörige (§ 56), wenn und solange sie sich aus einem der in § 56 Abs. 1 Z. 1 und 2 angeführten Gründe im Ausland aufhalten.
@@ -878,7 +878,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (4) In den durch die Satzung unter Bedachtnahme auf eine ökonomische Beistellung der ärztlichen Hilfe und auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt festzusetzenden Fällen der Inanspruchnahme der ärztlichen Hilfe hat der Versicherte einen Behandlungsbeitrag in der Höhe von 20 v. H. des jeweiligen Vertragshonorares zu entrichten. § 22 Abs. 6 erster Satz gilt entsprechend. Für jene Leistungen, die durch Zahlungen der Landesfonds abgegolten werden oder die die Versicherungsanstalt mit einem Pauschale abgilt, kann die Höhe des Behandlungsbeitrages in der Satzung bestimmt werden. Diese Behandlungsbeiträge haben sich an jenen Beträgen zu orientieren, die bei Inanspruchnahme eines Vertragspartners mit Einzelleistungshonorierung vorgeschrieben werden. Der Behandlungsbeitrag ist in der Regel nachträglich vorzuschreiben. Er ist längstens innerhalb eines Monates nach erfolgter Vorschreibung einzuzahlen. Erfolgt die Einzahlung nicht innerhalb dieser Zeit, erhöht sich der Behandlungsbeitrag um 10 v. H. Zur Eintreibung des Behandlungsbeitrages wird der Versicherungsanstalt die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950). Die Versicherungsanstalt kann bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten von der Einhebung des Behandlungsbeitrages absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40017985","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 64","id":"NOR40025720","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
 
 **Heilmittel**
 § 64. (1) Die Heilmittel umfassen
@@ -892,7 +892,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 56 S)
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12095540","since":"1993-07-01","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 65","id":"NOR40021339","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
 **Heilbehelfe und Hilfsmittel**
 § 65. (1) Notwendige Heilbehelfe und Hilfsmittel sind in einfacher und zweckentsprechender Ausführung zu gewähren. Als Hilfsmittel sind hiebei solche Gegenstände oder Vorrichtungen anzusehen, die geeignet sind,
@@ -910,7 +910,7 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 56 S)
 (9) Die Satzung kann unter Bedachtnahme auf die Abnutzung bei ordnungsmäßigem Gebrauch eine Gebrauchsdauer für Heilbehelfe und Hilfsmittel festsetzen. § 100 Abs. 3 ist entsprechend anzuwenden.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12095541","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 65a","id":"NOR40025722","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 65a. (1) Die Versicherungsanstalt gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 62 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -938,7 +938,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 (3) Die Versicherungsanstalt kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß sie sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12095543","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 66","id":"NOR40027225","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Gewährung der Anstaltspflege oder der medizinischen Hauskrankenpflege**
 § 66. (1) Wenn und solange es die Art der Krankheit erfordert, ist Pflege in einer Krankenanstalt zu gewähren. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren. Die Anstaltspflege ist auch zu gewähren, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
@@ -957,7 +957,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 § 67. Wird der Erkrankte bei der Gewährung der Anstaltspflege gemäß § 66 in einer Krankenanstalt, mit der die Versicherungsanstalt in einem Vertragsverhältnis steht, aufgenommen, so hat die Krankenanstalt die Aufnahme binnen acht Tagen der Versicherungsanstalt anzuzeigen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40016210","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 68","id":"NOR40016211","since":"2002-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Beziehungen zu den Krankenanstalten**
 § 68. (1) (Grundsatzbestimmung) Für die Regelung der Beziehungen der Versicherungsanstalt zu den landesfondsfinanzierten Krankenanstalten sind die Bestimmungen des § 148 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Krankenanstalten verpflichtet sind, die gemäß § 66 anspruchsberechtigten Erkrankten in die allgemeine Gebührenklasse aufzunehmen und die Versicherungsanstalt abweichend von § 148 Z 10 dritter Satz des Allgemeinen Sozialversicherungsgesetzes berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen.
@@ -965,10 +965,10 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 (3) Für Verträge gemäß Abs. 2 ist § 149 Abs. 3, 4 und 6 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Versicherungsanstalt berechtigt ist, vertragliche Vereinbarungen über Leistungen im Sinne des § 59 Abs. 1 zweiter Satz zu treffen und die Höhe der Zahlungen und die Zahlungsbedingungen hiefür festzulegen.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12095546","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 68a","id":"NOR40016212","since":"2002-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Pflegekostenzuschuß der Versicherungsanstalt bei Anstaltspflege**
-§ 68a. Zu den Kosten einer anderweitigen Inanspruchnahme der Anstaltspflege ist in der Satzung ein Pflegekostenzuschuß in einem Ausmaß festzusetzen, das der Regelung in den Verträgen gemäß § 149 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes entspricht. Kommen keine Verträge zustande, so ist das Ausmaß des Pflegekostenzuschusses unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt als Krankenversicherungsträger sowie das wirtschaftliche Bedürfnis des Versicherten festzusetzen.
+§ 68a. Zu den Kosten einer anderweitigen Inanspruchnahme der Anstaltspflege gebührt ein Pflegekostenzuschuss. Dieser ist für Versicherte, die in einer Krankenanstalt nach § 149 Abs. 3 erster Satz ASVG, mit der kein Vertrag besteht, aufgenommen wurden, vom Fonds nach § 149 Abs. 3 zweiter Satz ASVG im Namen der Sozialversicherung in der Höhe zu leisten, die sich aus der Anwendung des § 149 Abs. 3 vorletzter Satz ASVG ergibt. In allen übrigen Fällen ist der Pflegekostenzuschuss in der Satzung der Versicherungsanstalt in dem Ausmaß festzusetzen, der dem Durchschnitt der vom Fonds pro Verpflegstag aufzuwendenden Mittel entspricht.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40021529","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
@@ -989,7 +989,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 § 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und die ihr im Rahmen der erweiterten Heilbehandlung zur Verfügung stehenden Mittel gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR12095549","since":"1996-07-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 70a","id":"NOR40025723","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 70a. (1) Die Versicherungsanstalt kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie nach Maßgabe des § 70 Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1199,7 +1199,7 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 (3) Eine Krankheit, die ihrer Art nach nicht in Anlage 1 zum Allgemeinen Sozialversicherungsgesetz im Sinne des Abs. 1 oder 2 enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn die Versicherungsanstalt auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Beschäftigung oder bei einem Auslandseinsatz (§ 91 Abs. 2) entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministeriums für soziale Verwaltung.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12117811","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 93","id":"NOR40027226","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Bemessungsgrundlage**
 § 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3 und 3a das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, allfällige Teuerungszulagen und leistungsorientierte Zuschläge, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
@@ -1348,7 +1348,7 @@ ihrer Versehrtenrente oder der Summe ihrer Versehrtenrenten.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Versehrtenrenten nach diesem Bundesgesetz entsprechend anzuwenden.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12095591","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"§ 105","id":"NOR40021343","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
 **Kinderzuschuß**
 § 105. (1) Schwerversehrten wird für jedes Kind bis zum vollendeten 18. Lebensjahr ein Kinderzuschuß im Ausmaß von 10 v. H. der Versehrtenrente gewährt. Für die Dauer eines Anspruches auf Kinderzuschuß für ein im Abs. 2 zweiter Satz bezeichnetes Kind gebührt für dieses Kind, wenn es gleichzeitig als Kind im Sinne des Abs. 2 erster Satz gilt, aus diesen Gründen kein weiterer Kinderzuschuß. Der sich aus der Summe von Versehrtenrente und Zusatzrente (§ 104) ergebende Betrag des Kinderzuschusses darf den Betrag von 1 050 S nicht übersteigen. Die Rente und die Kinderzuschüsse dürfen zusammen die Bemessungsgrundlage nicht übersteigen.
@@ -1497,7 +1497,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 118a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR12095606","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 119","id":"NOR40027227","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Gegenseitige Verwaltungshilfe**
 § 119. Die Versicherungsanstalt und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978, im automationsunterstützten Datenverkehr zwischen der Versicherungsanstalt und den übrigen Trägern der Sozialversicherung (Hauptverband der österreichischen Sozialversicherungsträger), die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
@@ -1600,7 +1600,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 4. die Landesstellenausschüsse am Sitz der Landesstellen.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12095618","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
+<!-- {"label":"§ 131","id":"NOR40027228","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Hauptstelle und Landesstellen**
 § 131. (1) Die Verwaltungskörper haben sich zur Durchführung ihrer Aufgaben der Hauptstelle und der Landesstellen zu bedienen.
@@ -1882,7 +1882,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (4) Der Obmann oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12095646","since":"1967-07-01"} -->
+<!-- {"label":"§ 150","id":"NOR40027229","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **ABSCHNITT III**
 **Vermögensverwaltung**
@@ -1891,7 +1891,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (2) Geschäftsjahr ist das Kalenderjahr.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR12095647","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
+<!-- {"label":"§ 151","id":"NOR40027230","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Rechnungsabschluß und Nachweisungen**
 § 151. (1) Die Versicherungsanstalt hat für jedes Geschäftsjahr einen Rechnungsabschluß, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß, sowie einen Geschäftsbericht zu verfassen und dem Bundesministerium für soziale Verwaltung vorzulegen.
@@ -1949,7 +1949,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (5) Der Bundesminister für Arbeit und Soziales als Aufsichtsbehörde hat unbeschadet der gesetzlichen Bestimmungen über die Zuständigkeit anderer Stellen und unbeschadet der Rechte Dritter bei Streit über Rechte und Pflichten der Verwaltungskörper und deren Mitglieder sowie über die Auslegung der Satzung zu entscheiden.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR12095653","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
+<!-- {"label":"§ 156","id":"NOR40021344","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
 **Vorläufiger Verwalter**
 § 156. (1) Der Bundesminister für soziale Verwaltung als Aufsichtsbehörde ist berechtigt, die Verwaltungskörper, wenn sie ungeachtet zweimaliger schriftlicher Verwarnung gesetzliche oder satzungsmäßige Bestimmungen außer acht lassen, aufzulösen und die vorläufige Geschäftsführung und Vertretung vorübergehend einem vorläufigen Verwalter zu übertragen. Diesem ist ein Beirat zur Seite zu stellen, der im gleichen Verhältnis wie der aufgelöste Verwaltungskörper aus Vertretern der Dienstnehmer und der Dienstgeber bestehen soll; die Vorschriften der §§ 132 Abs. 2 bis 7 und 143 sind auf die Mitglieder des Beirates entsprechend anzuwenden. Der vorläufige Verwalter hat binnen acht Wochen vom Zeitpunkt seiner Bestellung an die nötigen Verfügungen wegen Neubestellung des Verwaltungskörpers nach den Vorschriften des § 133 zu treffen. Ihm obliegt die erstmalige Einberufung der Verwaltungskörper.
@@ -1977,14 +1977,14 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 § 159. Hinsichtlich der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes IX des Achten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß § 460 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes auch auf den leitenden Angestellten und den leitenden Arzt der Versicherungsanstalt anzuwenden ist.
 
 ## § 159a
-<!-- {"label":"§ 159a","id":"NOR12095657","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
+<!-- {"label":"§ 159a","id":"NOR40027231","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Abschnitt VII**
 **Datenverarbeitung**
 § 159a. Die Versicherungsanstalt ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, ermächtigt, als dies zur Erfüllung der ihr gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihr gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Krankenanstaltengesetzes vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
 
 ## § 159b
-<!-- {"label":"§ 159b","id":"NOR12095658","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 159b","id":"NOR40027232","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 § 159b. Die Versicherungsnummer nach § 31 Abs. 3 Z 14 des Allgemeinen Sozialversicherungsgesetzes sowie die bei den Sozialversicherungsträgern (beim Hauptverband der österreichischen Sozialversicherungsträger) verwendeten personenbezogenen Ordnungsbegriffe (wie beispielsweise Dienstgeberkontonummer und Vertragspartnernummer) können in der elektronischen Datenverarbeitung für Zwecke der Sozialversicherung und des Arbeitsmarktservice verwendet werden.
 
@@ -1996,7 +1996,7 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 § 159c. Zur Durchführung der Sozialversicherung in Zollausschlußgebieten kann der Bundesminister für soziale Verwaltung das Nähere, wie insbesondere die Festsetzung von Schillingbeträgen in Beträgen in der jeweils im Zollausschlußgebiet geltenden Fremdwährung unter Berücksichtigung des Kursverhältnisses und des Verhältnisses der Kaufkraft der Fremdwährung zur inländischen Währung, durch Verordnung regeln.
 
 ## § 159d
-<!-- {"label":"§ 159d","id":"NOR12095660","since":"1992-09-01","amended_by":"BGBl. Nr. 474/1992"} -->
+<!-- {"label":"§ 159d","id":"NOR40027233","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **ABSCHNITT IX**
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges einer Familienbeihilfe**
@@ -2119,7 +2119,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 170a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12095674","since":"1992-09-01","amended_by":"BGBl. Nr. 474/1992"} -->
+<!-- {"label":"§ 171","id":"NOR40023308","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Vollziehung**
 § 171. (1) Mit der Vollziehung ist hinsichtlich der Bestimmung des § 30, soweit sie sich auf die Befreiung von den Gerichts- und Justizverwaltungsgebühren bezieht, das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung und dem Bundesministerium für Finanzen, soweit sie sich auf die Befreiung von den Bundesverwaltungsabgaben bezieht, die Bundesregierung, hinsichtlich der Bestimmung des § 129, soweit sie sich auf das Leistungsstreitverfahren erster und zweiter Instanz bezieht, das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung, hinsichtlich aller übrigen Bestimmungen das Bundesministerium für soziale Verwaltung betraut.
@@ -2266,7 +2266,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 § 186. § 1 Abs. 1 Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit dem Zeitpunkt in Kraft, in dem für das betreffende Land des Amtsführenden Präsidenten und des Vizepräsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, gemäß Art. 5 des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997, außer Kraft tritt.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR40021536","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 187","id":"NOR40027234","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Schlußbestimmungen zu Art. 12 des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (25. Novelle)**
 § 187. (1) § 56 Abs. 9 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
@@ -2302,14 +2302,14 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 § 191. Die §§ 1 Abs. 1 Z 16 bis 18 sowie Abs. 2 und Abs. 3, 3 Z 3, 5 Abs. 1 Z 1 und 3, 6 Abs. 1 Z 1 und 2, 7 Abs. 2 Z 2, 13 Abs. 1 Z 1, 5 und 6, 14, 19 Abs. 1 Z 4 und 5, 26 Abs. 1 Z 3 und 4, 30a samt Überschrift, 30b samt Überschrift, 52 Z 3 lit. d, 79 Überschrift, 79 Abs. 1 und 2, 81 samt Überschrift, 84 samt Überschrift, 85 samt Überschrift, 151a samt Überschrift und 189 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 10/1999 treten mit 1. Jänner 1999 in Kraft.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR12117792","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 192","id":"NOR40023309","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Schlußbestimmungen zu Art. XXI des Bundesgesetzes BGBl. I Nr. 106/1999**
 § 192. (1) Die §§ 23 und 44 Abs. 1 Z 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 treten mit 1. Oktober 1999 in Kraft.
 (2) § 110 Abs. 1 und 2 ASVG in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR40021537","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 193","id":"NOR40027235","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 174/1999 (27. Novelle)**
 § 193. (1) Es treten in Kraft:
@@ -2319,7 +2319,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) § 75 samt Überschrift tritt mit Ablauf des 31. Juli 1999 außer Kraft.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40021538","since":"2001-08-01","amended_by":"BGBl. I Nr. 102/2001"} -->
+<!-- {"label":"§ 194","id":"NOR40027236","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 **Schlussbestimmungen zu Art. 4 des Sozialversicherungs-Änderungsgesetzes 1999, BGBl. I Nr. 2/2000**
 § 194. (1) § 19 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2000 tritt mit 1. Jänner 2000 in Kraft.
@@ -2390,7 +2390,7 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (2) § 151a tritt mit Ablauf des 31. Juli 2001 außer Kraft.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40021562","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 201","id":"NOR40027237","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
 
 Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 103/2001
 § 201. Die §§ 1 Abs. 1 Z 18 und 19, 3 Z 3 und 4, 5 Abs. 1 Z 5 und 6 sowie 6 Abs. 1 Z 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
