@@ -845,12 +845,12 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 - 3. der Präsident der Bundesarbeitskammer.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12115791","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
+<!-- {"label":"§ 81","id":"NOR12115094","since":"1998-12-01","amended_by":"BGBl. I Nr. 166/1998"} -->
 
 **Hauptversammlung**
 § 81. (1) Die Hauptversammlung besteht aus den Präsidenten der Arbeiterkammern und weiteren 58 Kammerräten.
 (2) Der Vorstand der Bundesarbeitskammer hat auf Grund der Wählerliste (§§ 35 und 36) nach Kundmachung des Wahlergebnisses in allen Arbeiterkammern jeweils für die kommende Funktionsperiode die Sitze der weiteren 58 Kammerräte auf die Arbeiterkammern nach dem Verhältnis der Zahl der zur letzten Wahl der einzelnen Vollversammlungen Wahlberechtigten zur Gesamtzahl der bei den letzten Arbeiterkammerwahlen Wahlberechtigten aufzuteilen.
-(3) Die gemäß der Aufteilung nach Abs. 2 von einer Arbeiterkammer zu entsendenden Kammerräte werden für die Dauer der Funktionsperiode vom Vorstand der jeweiligen Arbeiterkammer in dessen erster Sitzung bestellt. Zugleich sind doppelt so viele Ersatzmitglieder zu bestellen. Die Bestellung hat nach dem Verhältnis, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind, und auf deren Vorschlag zu erfolgen.
+(3) Die gemäß der Aufteilung nach Abs. 2 von einer Arbeiterkammer zu entsendenden Kammerräte werden für die Dauer der Funktionsperiode vom Vorstand der jeweiligen Arbeiterkammer in dessen erster Sitzung bestellt. Zugleich sind doppelt so viele Ersatzmitglieder zu bestellen. Die Bestellung hat nach dem Verhältnis, in dem die wahlwerbenden Gruppen in der Vollversammlung vertreten sind, und auf deren Vorschlag zu erfolgen. Wird die Vollversammlung während der Funktionsperiode der Hauptversammlung neu gewählt, so hat der Vorstand in seiner ersten Sitzung nach der Konstituierung der Vollversammlung die von der Arbeiterkammer in die Hauptversammlung zu entsendenden Kammerräte neu zu bestellen. Eine Wiederbestellung ist zulässig.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12115792","since":"1998-08-01","amended_by":"BGBl. I Nr. 104/1998"} -->
@@ -929,10 +929,10 @@ Der Rechnungsabschluß ist mit den erforderlichen Erläuterungen zu versehen.
 (5) Für den Fall seiner Verhinderung hat der Präsident schriftlich einen Vizepräsidenten mit der Geschäftsführung zu betrauen. Die Betrauung ist den übrigen Vorstandsmitgliedern und dem Büro der Bundesarbeitskammer zur Kenntnis zu bringen. Ist dies infolge einer plötzlichen Verhinderung des Präsidenten nicht möglich, so hat das älteste Vorstandsmitglied den Vorstand einzuberufen. Dieser hat einem Vizepräsidenten die Geschäftsführung zu übertragen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12105861","since":"1992-01-01"} -->
+<!-- {"label":"§ 89","id":"NOR12115095","since":"1998-12-01","amended_by":"BGBl. I Nr. 166/1998"} -->
 
 **Funktionsperiode, Abberufung und Neuwahl**
-§ 89. (1) Die Funktionsperiode der Hauptversammlung beginnt mit ihrer Konstituierung, die spätestens acht Wochen nach der Konstituierung aller Vollversammlungen nach einer allgemeinen Neuwahl (§ 48 Abs. 1) zu erfolgen hat, und dauert bis zur Konstituierung nach der nächsten Neuwahl, längstens aber fünf Jahre und sechs Monate. Die frühere Beendigung der Funktionsperiode einer Vollversammlung hat weder einen Einfluß auf die Funktionsperiode der Hauptversammlung noch auf die Mitgliedschaft der in dieser Vollversammlung vertretenen Kammerräte. Diese Mitgliedschaft erlischt wegen Beendigung der Funktionsperiode der jeweiligen Vollversammlung erst dann, wenn der Kammerrat in der neu konstituierten Vollversammlung nicht mehr vertreten ist.
+§ 89. (1) Die Funktionsperiode der Hauptversammlung beginnt mit ihrer Konstituierung, die spätestens acht Wochen nach der Konstituierung aller Vollversammlungen nach einer allgemeinen Neuwahl (§ 48 Abs. 1) zu erfolgen hat, und dauert bis zur Konstituierung nach der nächsten Neuwahl. Die frühere Beendigung der Funktionsperiode einer Vollversammlung hat keinen Einfluß auf die Funktionsperiode der Hauptversammlung. Die Mitgliedschaft in der Hauptversammlung endet mit der Beendigung des Mandates als Kammerrat, jedenfalls aber mit der Neubestellung der in die Hauptversammlung zu entsendenden Kammerräte (§ 81 Abs. 3).
 (2) Die Wahl der übrigen Organe der Bundesarbeitskammer erfolgt grundsätzlich für die Dauer der Funktionsperiode der Hauptversammlung. Eine Wiederwahl ist zulässig.
 (3) Eine Neuwahl ist vorzunehmen, wenn der Präsident oder ein Vizepräsident oder eines der weiteren Vorstandsmitglieder
 - 1. seine Wählbarkeit für diese Funktion verliert oder aus dieser Funktion ausscheidet oder
