@@ -27,6 +27,59 @@ language_status: "official"
 **Sprachliche Gleichbehandlung**
 § 2. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12107351","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
+
+**2. ABSCHNITT**
+**Anspruchsberechtigte Personen**
+**Personenkreis**
+§ 3. (1) Anspruch auf Pflegegeld nach Maßgabe der Bestimmungen dieses Bundesgesetzes besteht für nachstehende Personen, sofern sie ihren gewöhnlichen Aufenthalt im Inland haben:
+- 1. Bezieher einer Vollrente, deren Pflegebedarf durch den Arbeits(Dienst)unfall oder die Berufskrankheit verursacht wurde, oder einer Pension (ausgenommen die Knappschaftspension) nach dem
+  - a) Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955;
+  - b) Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978;
+  - c) Freiberuflichen Sozialversicherungsgesetz (FSVG), BGBl. Nr. 624/1978;
+  - d) Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978;
+  - e) Notarversicherungsgesetz 1972 (NVG 1972), BGBl. Nr. 66;
+  - f) Beamten-Kranken- und Unfallversicherungsgesetz (B-KUVG), BGBl. Nr. 200/1967;
+  - g) § 80 des Strafvollzugsgesetzes (StVG), BGBl. Nr. 144/1969;
+- 2. die nach § 8 Abs. 1 Z 3 lit. h und i ASVG teilversicherten Schüler und Studenten, deren Pflegebedarf durch den Arbeitsunfall oder die Berufskrankheit verursacht wurde, in der Zeit vom Tag nach Abschluß der Heilbehandlung bis zu dem Zeitpunkt, in dem der Schulbesuch voraussichtlich abgeschlossen gewesen und der Eintritt in das Erwerbsleben erfolgt wäre;
+- 3. Personen, deren Rente nach den sozialversicherungsrechtlichen Vorschriften abgefunden worden ist, wenn deren Pflegebedarf durch den Arbeits(Dienst)unfall oder die Berufskrankheit verursacht wurde;
+- 4. Bezieher eines Ruhe- oder Versorgungsgenusses, Übergangsbeitrages, Versorgungsgeldes oder Unterhaltsbeitrages nach
+  - a) dem Pensionsgesetz 1965 (PG 1965), BGBl. Nr. 340;
+  - b) dem Landeslehrer-Dienstrechtsgesetz (LDG 1984), BGBl. Nr. 302;
+  - c) dem Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz (LLDG 1985), BGBl. Nr. 296;
+  - d) dem Bezügegesetz, BGBl. Nr. 273/1972;
+  - e) der Salinenarbeiter-Pensionsordnung 1967, BGBl. Nr. 5/1968;
+  - f) dem Post- und Telegraphen-Pensionsgesetz 1967, BGBl. Nr. 231;
+  - g) dem Bundesgesetz vom 1. Juli 1967 über die Pensionsansprüche der Zivilbediensteten der ehemaligen k. u. k. Heeresverwaltung und ihrer Hinterbliebenen, BGBl. Nr. 255;
+  - h) dem Verfassungsgerichtshofgesetz (VerfGG 1953), BGBl. Nr. 85;
+  - i) dem Dorotheumsgesetz, BGBl. Nr. 66/1979;
+  - j) dem Bundestheaterpensionsgesetz (BThPG), BGBl. Nr. 159/1958;
+  - k) dem § 163 Abs. 8 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333;
+  - l) dem Epidemiegesetz 1950, BGBl. Nr. 186;
+  - m) Entschließungen des Bundespräsidenten, mit denen außerordentliche Versorgungsgenüsse gewährt wurden;
+  - n) der Bundesbahn-Pensionsordnung 1966, BGBl. Nr. 313;
+- 5. Bezieher von Renten, Beihilfen oder Ausgleichen nach dem
+  - a) Kriegsopferversorgungsgesetz 1957 (KOVG 1957), BGBl. Nr. 152;
+  - b) Heeresversorgungsgesetz (HVG), BGBl. Nr. 27/1964;
+  - c) Opferfürsorgegesetz (OFG), BGBl. Nr. 183/1947;
+  - d) Impfschadengesetz, BGBl. Nr. 371/1973;
+- 6. Personen, deren Rente gemäß
+  - a) § 56 KOVG 1957;
+  - b) § 61 HVG;
+  - c) § 2 OFG umgewandelt wurde;
+- 7. Bezieher eines Sonderruhegeldes nach Art. X des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981.
+(2) Der Bundesminister für Arbeit und Soziales ist ermächtigt, mit Zustimmung des Bundesministers für Finanzen nach Anhörung der für das Bundesgebiet jeweils in Betracht kommenden gesetzlichen beruflichen Vertretung mit Verordnung folgende Personengruppen – soweit sie nicht in der gesetzlichen Pensionsversicherung versichert sind – in den anspruchsberechtigten Personenkreis nach Abs. 1 einzubeziehen:
+- 1. die ordentlichen Kammerangehörigen einer Ärztekammer, sofern sie freiberuflich tätig sind;
+- 2. die Mitglieder der Rechtsanwaltskammern;
+- 3. die Mitglieder der österreichischen Apothekerkammer in der Abteilung für selbständige Apotheker;
+- 4. die Mitglieder der Ingenieurkammern;
+- 5. die Mitglieder der österreichischen Patentanwaltskammer;
+- 6. die Mitglieder der Kammer der Wirtschaftstreuhänder.
+(3) Der Bundesminister für Arbeit und Soziales ist ermächtigt, mit Zustimmung des Bundesministers für Finanzen nach Anhörung der in Betracht kommenden Interessenvertretungen mit Verordnung weitere Personengruppen, die nicht der gesetzlichen Pensionsversicherung unterliegen, in den anspruchsberechtigten Personenkreis nach Abs. 1 einzubeziehen, sofern der Anspruch auf eine Pension, einen Ruhe(Versorgungs)genuß oder eine gleichartige Leistung auf einer privatrechtlichen Vereinbarung beruht.
+(4) Voraussetzung für die Erlassung einer Verordnung gemäß Abs. 2 oder 3 ist das Vorliegen eines der Gesamtfinanzierung dieses Bundesgesetzes vergleichbaren Beitrages der einzubeziehenden Personengruppen zu dem durch die Einbeziehung entstehenden Mehraufwand.
+(5) In der gemäß Abs. 2 oder 3 erlassenen Verordnung ist der Entscheidungsträger (§ 22) zu bezeichnen, dem die Durchführung des Bundespflegegeldgesetzes hinsichtlich der einbezogenen Personengruppen obliegt.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12106999","since":"1993-07-01"} -->
 
@@ -70,6 +123,23 @@ Stufe 6 15 000 S und in Stufe 7 20 000 S.
 (2) An die Stelle dieser Beträge treten mit Wirkung vom 1. Jänner 1994 und in der Folge mit Wirkung vom 1. Jänner 1995 die mit dem Anpassungsfaktor des § 108f ASVG vervielfachten und gemäß § 18 Abs. 3 auf volle Schillingbeträge gerundeten Beträge. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen.
 (3) Der Bundesminister für Arbeit und Soziales hat die sich gemäß Abs. 2 ergebenden Beträge für jedes Jahr durch Verordnung festzustellen.
 (4) Die Anpassung des Pflegegeldes ist von Amts wegen vorzunehmen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12107352","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
+
+**Zusammentreffen gleichartiger Ansprüche**
+§ 6. (1) Bei Zusammentreffen mehrerer Ansprüche auf Pflegegeld nach diesem Bundesgesetz wird das Pflegegeld nur einmal geleistet.
+(2) In den Fällen des Abs. 1 richtet sich die Zuständigkeit zur Entscheidung und Leistung nach folgender Rangordnung:
+- 1. Träger der Unfallversicherung;
+- 2. Träger der Pensionsversicherung;
+- 3. Entscheidungsträger gemäß § 22 Abs. 1 Z 3 bis 6 und 7a;
+- 4. Landesinvalidenamt;
+- 5. Landeshauptmann.
+(3) Bei gleichrangigen Ansprüchen gemäß Abs. 2 Z 1, 2 oder 3 ist zuständig:
+- 1. der Träger, gegenüber dem ein Eigenanspruch besteht, vor dem, gegenüber dem ein Hinterbliebenenanspruch besteht;
+- 2. subsidiär der Träger, gegenüber dem der höchste Leistungsanspruch besteht.
+(4) Die Zuständigkeit zur Gewährung des Pflegegeldes gemäß Abs. 2 und 3 wird durch eine später erworbene zusätzliche Anspruchsberechtigung gemäß § 3 nicht berührt.
+(5) Bestehen über die Zuständigkeit zur Entscheidung und Leistung Zweifel, bestimmt der Bundesminister für Arbeit und Soziales, welcher Entscheidungsträger zuständig ist; § 413 Abs. 1 Z 2 und Abs. 3 bis 5 ASVG sind sinngemäß anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12107002","since":"1993-07-01"} -->
@@ -197,6 +267,39 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (2) Die zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben und Vollmachten sind von den Stempelgebühren, Verwaltungsabgaben sowie Gerichts- und Justizverwaltungsgebühren befreit.
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Pflegegelder im Inland trägt der Bund bzw. der zuständige Unfallversicherungsträger.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR12107353","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
+
+**4. ABSCHNITT**
+**Entscheidungsträger**
+§ 22. (1) Zur Entscheidung in Angelegenheiten nach diesem Bundesgesetz sind zuständig:
+Für Personen nach
+- 1. § 3 Abs. 1 Z 1 lit. a bis f und Z 7 der für die Gewährung der Vollrente, Pension oder des Sonderruhegeldes zuständige Sozialversicherungsträger;
+- 2. § 3 Abs. 1 Z 2 und 3 der zuständige Unfallversicherungsträger;
+- 3. § 3 Abs. 1 Z 4 lit. a und m, ausgenommen im Bereich der Post- und Telegraphenverwaltung, sowie lit. e, g, i, j, k und l das Bundesrechenamt;
+- 4. § 3 Abs. 1 Z 4 lit. d gemäß
+  - a) (Verfassungsbestimmung) Art. IV des Bezügegesetzes der Präsident des Nationalrates,
+  - b) Art. V des Bezügegesetzes die Bundesregierung,
+  - c) (Verfassungsbestimmung) Art. VI des Bezügegesetzes der Präsident des Nationalrates, sofern die Ansprüche auf ein Mitglied der Volksanwaltschaft, den Präsidenten oder Vizepräsidenten des Rechnungshofes zurückgehen,
+  - d) Art. VI des Bezügegesetzes die Bundesregierung, sofern die Ansprüche auf ein Mitglied der Bundesregierung, einen Staatssekretär oder einen Landeshauptmann zurückgehen;
+- 5. § 3 Abs. 1 Z 4 lit. a und m im Bereich der Post- und Telegraphenverwaltung sowie lit. f die Post- und Telegraphendirektion;
+- 6. § 3 Abs. 1 Z 4 lit. h der Bundeskanzler;
+- 7. § 3 Abs. 1 Z 1 lit. g, Z 5 lit. a, b und d sowie Z 6 lit. a und b das Landesinvalidenamt;
+- 7a. § 3 Abs. 1 Z 4 lit. n die Österreichischen Bundesbahnen;
+- 8. § 3 Abs. 1 Z 4 lit. b und c, Z 5 lit. c sowie Z 6 lit. c der Landeshauptmann.
+(2) Bezüglich der örtlichen Zuständigkeit gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
+(3) Der Bundesminister für Arbeit und Soziales ist ermächtigt, durch Verordnung die Durchführung des Bundespflegegeldgesetzes einem Entscheidungsträger zu entziehen und einem anderen Entscheidungsträger zu übertragen, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12107354","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
+
+**5. ABSCHNITT**
+**Kostenersatz**
+§ 23. (1) Der Bund hat den Trägern der gesetzlichen Pensionsversicherung die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nach diesem Bundesgesetz nachgewiesenen Aufwendungen für das Pflegegeld, die Sachleistungen, die Reisekosten, den vertrauensärztlichen Dienst und die sonstige Betreuung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Der Bundesminister für Arbeit und Soziales hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
+(2) Der Bund hat den Trägern der gesetzlichen Unfallversicherung den Aufwand für das auf Grund akausaler Behinderungen geleistete Pflegegeld und den entsprechenden Anteil an den Verwaltungsaufwendungen hiefür zu ersetzen; im übrigen ist Abs. 1 zweiter und dritter Satz anzuwenden.
+(3) Der Bund hat den Österreichischen Bundesbahnen die in der Erfolgsrechnung analog den für die Sozialversicherungsträger geltenden Bestimmungen nachgewiesenen Aufwendungen für das Pflegegeld sowie die den in Abs. 1 erster Satz angeführten weiteren Aufwendungen entsprechenden Aufwendungen zu ersetzen, soweit diese den Anteil des Beitragsaufkommens für Versicherte gemäß § 472a ASVG, der einem Beitragssatz von 0,8 vH entspricht, übersteigen.
+(4) Der Bund hat den Trägern der gesetzlichen Pensions- und Unfallversicherung und den Österreichischen Bundesbahnen den nach Abs. 1 bis 3 gebührenden Kostenersatz monatlich im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12107019","since":"1993-07-01"} -->
 
@@ -263,6 +366,14 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (2) Die Gemeinden, die Abgabenbehörden des Bundes, die öffentlichen und privaten Krankenanstalten sowie die Krankenfürsorgeanstalten sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfaßt auch die Übermittlung von Daten im Sinne des Abs. 1.
 (3) Sind in Angelegenheiten nach diesem Bundesgesetz die im § 22 Abs. 1 Z 4, 6, 7 und 8 genannten Entscheidungsträger zuständig, so obliegen die Mitwirkung an der Berechnung und Zahlbarstellung des Pflegegeldes sowie die Mitwirkung an der Durchführung von Verfahren nach diesem Bundesgesetz dem Bundesrechenamt.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR12107355","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
+
+**7. ABSCHNITT**
+**Aufsicht des Bundes**
+§ 34. (1) Die Bestimmungen der im § 3 dieses Bundesgesetzes genannten Sozialversicherungsgesetze betreffend die Aufsicht des Bundes über die Versicherungsträger und den Hauptverband samt ihren Anstalten und Einrichtungen sind anzuwenden.
+(2) In Angelegenheiten nach diesem Bundesgesetz obliegt die Aufsicht über die Österreichischen Bundesbahnen dem Bundesminister für Finanzen. Dabei sind die in den Sozialversicherungsgesetzen festgelegten Grundsätze für die Aufsicht des Bundes zu beachten.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12107030","since":"1993-07-01"} -->
 
@@ -316,6 +427,18 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 
 § 43. (1) Die am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren betreffend bisherige pflegebezogene Leistungen sind nach den bisherigen Verfahrensvorschriften zu Ende zu führen, wenn das Datum der ersten erstinstanzlichen Entscheidung einer Verwaltungsbehörde vor dem 1. Juli 1993 liegt. Wird die erste derartige Entscheidung nach dem 30. Juni 1993 gefällt, gelten die Verfahrensvorschriften dieses Bundesgesetzes.
 (2) Allen am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren sind für die Zeit bis zum 30. Juni 1993 die bis zu diesem Zeitpunkt jeweils für die Beurteilung des Anspruches geltenden Bestimmungen der im § 3 genannten Normen zugrunde zu legen; § 38 Abs. 1 erster Satz und Abs. 2 gelten sinngemäß. Dies gilt auch für gerichtliche Verfahren. Die Leistung eines Pflegegeldes einer höheren Stufe richtet sich nach § 4 Abs. 4.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12107356","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
+
+§ 44. (1) Ab 1. Juli 1993 ist ein Ausgleich zu leisten, wenn
+- 1. das Pflegegeld gemäß § 38 oder § 40 betragsmäßig geringer ist als die bisherige pflegebezogene Geldleistung (einschließlich allfälliger Sonderzahlungsanteile),
+- 2. sich auf Grund der Anrechnung gemäß § 7 ein Betrag ergibt, der unter dem Betrag der bisherigen pflegebezogenen Leistungen liegt oder
+- 3. auf Grund der Anrechnung gemäß § 7 kein Pflegegeld ausgezahlt wird.
+Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem gebührenden Pflegegeld und den bisherigen pflegebezogenen Geldleistungen und der Ausgleich nach Z 3 in Höhe jener Leistung zu erbringen, die auf Grund des Inkrafttretens dieses Bundesgesetzes mit 1. Juli 1993 entfallen ist.
+(2) Auf die gemäß Abs. 1 gewährten Ausgleiche sind Erhöhungen des Pflegegeldes auf Grund einer Einordnung in eine höhere Stufe entsprechend anzurechnen. Gleiches gilt für die gemäß Abs. 1 Z 3 gewährten Ausgleiche bei Erhöhungen der gemäß § 7 anrechenbaren pflegebezogenen Leistungen, die sich auf Grund einer höheren Einreihung ergeben. Ausgleiche gebühren nicht, wenn die Höhe des Ausgleiches 20 S monatlich nicht erreicht.
+(3) Tritt eine Änderung in der Sachlage ein, die nach den bis zum 30. Juni 1993 geltenden gesetzlichen Regelungen die Minderung oder Entziehung jener pflegebezogenen Leistung, an deren Stelle der Ausgleich gewährt wird, zur Folge hätte, ist der Ausgleich entsprechend zu mindern oder zu entziehen.
+(4) Soweit in den Abs. 1 bis 3 nichts anderes bestimmt ist, sind auf Ausgleiche die für das Pflegegeld geltenden Regelungen sinngemäß anzuwenden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12107040","since":"1993-07-01"} -->
