@@ -1182,7 +1182,7 @@ für 1999: 51 S)
 entfällt, aus Mitteln der Krankenversicherung zu zahlen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12115856","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 58","id":"NOR12117662","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Beitragsvorauszahlung**
 § 58. (1) Die allgemeinen Beiträge sind am letzten Tag des Kalendermonates fällig, in den das Ende des Beitragszeitraumes fällt, sofern die Beiträge nicht gemäß Abs. 4 vom Träger der Krankenversicherung dem Beitragsschuldner vorgeschrieben werden. Die gemäß Abs. 4 vorgeschriebenen Beiträge sind mit Ablauf des zweiten Werktages nach der Aufgabe der Beitragsvorschreibung zur Post bzw. mit dem Zeitpunkt der Zustellung durch Organe des Trägers der Krankenversicherung fällig. Die Satzung kann, sofern sie einen anderen als den im § 44 Abs. 2 erster Satz bezeichneten Beitragszeitraum bestimmt und für den Fall, daß durch Vereinbarung mit dem Dienstgeber ein abweichender Beitragszeitraum festgelegt wird, vorsehen, daß die Beiträge am letzten Tag des Beitragszeitraumes fällig werden. Die Fälligkeit der Sonderbeiträge wird durch die Satzung des Versicherungsträgers geregelt.
@@ -1193,7 +1193,7 @@ entfällt, aus Mitteln der Krankenversicherung zu zahlen.
 gemäß § 4 Abs. 4 für Beitragsnachzahlungen, die auf Grund unwahrer oder mangelnder Auskunft gemäß § 43 Abs. 2 zu entrichten sind, die jeweils auf sie entfallenden Beitragsteile. Sie haben die jeweiligen Beitragsteile auf eigene Gefahr und Kosten einzuzahlen.
 (4) Der Beitragsschuldner hat die Beiträge an den zuständigen Träger der Krankenversicherung unaufgefordert einzuzahlen, sofern die Beiträge nicht von diesem dem Beitragsschuldner vorgeschrieben werden. Der Träger der Krankenversicherung kann die Beiträge in den Fällen vorschreiben, in denen dies zur Erleichterung der Beitragseinzahlung zweckmäßig erscheint. Für die in der Unfall- und Pensionsversicherung Teilversicherten, für die nur in der Pensionsversicherung Teilversicherten und für die nur in der Unfallversicherung gemäß § 7 Z 3 lit. a Teilversicherten sind die Beiträge an den Träger der Krankenversicherung bzw. an den Träger der Pensionsversicherung einzuzahlen, bei dem die Meldungen gemäß § 33 Abs. 2 bzw. § 37a zu erstatten sind.
 (5) Bei der Berechnung der auf die Versicherten und deren Dienstgeber entfallenden Beiträge kann der Versicherungsträger aus Gründen der Verwaltungsvereinfachung allgemein Beträge unter fünf Groschen unberücksichtigt lassen; Beträge von fünf oder mehr Groschen können als zehn Groschen gerechnet werden.
-(6) Der Träger der Krankenversicherung, bei dem nach Abs. 4 die Beiträge einzuzahlen sind, ist ausschließlich berufen, die Beitragsforderung rechtlich geltend zu machen. Soweit ein Versicherungsträger Beiträge für andere Rechtsträger (Bund, Fonds, Interessenvertretungen, andere Versicherungsträger ua.) einhebt, wird er auch dann als deren Vertreter tätig, wenn er alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Zuschlägen, Nebengebühren usw. sowie im Verfahren vor Gerichten und Verwaltungsbehörden. Forderungen aus der Einhebung von Krankenscheingebühren (§§ 135 Abs. 3, 153 Abs. 4) gelten in diesem Zusammenhang als Beitragsforderungen.
+(6) Der Träger der Krankenversicherung, bei dem nach Abs. 4 die Beiträge einzuzahlen sind, ist ausschließlich berufen, die Beitragsforderung rechtlich geltend zu machen. Soweit ein Versicherungsträger Beiträge für andere Rechtsträger (Bund, Fonds, Interessenvertretungen, andere Versicherungsträger ua.) einhebt, wird er auch dann als deren Vertreter tätig, wenn er alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Zuschlägen, Nebengebühren, Gerichts- und Justizverwaltungsgebühren usw. sowie im Verfahren vor Gerichten und Verwaltungsbehörden. Forderungen aus der Einhebung von Krankenscheingebühren (§§ 135 Abs. 3, 153 Abs. 4) sowie von Gerichts- und Justizverwaltungsgebühren gelten in diesem Zusammenhang als Beitragsforderungen.
 (7) Die Fälligkeit und die Einzahlung der Beiträge für die nur in der Unfallversicherung Teilversicherten mit Ausnahme der gemäß § 7 Z 3 lit. a Teilversicherten werden unter Bedachtnahme auf die besonderen Verhältnisse der in Betracht kommenden Versichertengruppen in der Satzung des Versicherungsträgers geregelt.
 (8) In Fällen geringfügiger Beschäftigungsverhältnisse gemäß § 5 Abs. 2, für die Beitragszeitraum das Kalenderjahr ist, können monatlich Beitragsvorauszahlungen geleistet werden. Die Höhe dieser Beitragsvorauszahlungen ist vom Versicherten bzw. dessen Dienstgeber mit dem Versicherungsträger zu vereinbaren.
 
@@ -1773,11 +1773,11 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (3) Der Anspruch auf bereits fällig gewordene Raten zuerkannter Renten (Pensionen) aus der Unfall- und Pensionsversicherung verfällt nach Ablauf eines Jahres seit der Fälligkeit. Diese Frist wird gehemmt, solange dem Anspruchsberechtigten die Inanspruchnahme der Leistungen durch ein unabwendbares Hindernis nicht möglich ist.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12113471","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 103","id":"NOR12117663","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Aufrechnung.**
 § 103. (1) Die Versicherungsträger dürfen auf die von ihnen zu erbringenden Geldleistungen aufrechnen:
-- 1. vom Anspruchsberechtigten dem leistungspflichtigen Versicherungsträger geschuldete fällige Beiträge, soweit das Recht auf Einforderung nicht verjährt ist;
+- 1. vom Anspruchsberechtigten einem Versicherungsträger nach diesem oder einem anderen Bundesgesetz geschuldete fällige Beiträge (§ 58 Abs. 6), soweit das Recht auf Einforderung nicht verjährt ist;
 - 2. von Versicherungsträgern zu Unrecht erbrachte, vom Anspruchsberechtigten rückzuerstattende Leistungen, soweit das Recht auf Rückforderung nicht verjährt ist;
 - 3. von Versicherungsträgern gewährte Vorschüsse (§§ 104 Abs. 1 letzter Satz, 368 Abs. 2);
 - 4. die sich aus der Anwendung des § 92 ergebenden Unterschiedsbeträge.
@@ -2005,17 +2005,17 @@ mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der
 § 109. Die Versicherungsträger und der Hauptverband genießen die persönliche Gebührenfreiheit von den Stempel- und Rechtsgebühren. Inwieweit die Versicherungsträger (der Hauptverband) körperschaftsteuerpflichtig sind, wird durch das Körperschaftsteuergesetz 1988, BGBl. Nr. 401, bestimmt.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12093588","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+<!-- {"label":"§ 110","id":"NOR12117664","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Sachliche Abgabenfreiheit.**
-§ 110. (1) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben, der Bundesverwaltungsabgaben sowie der Gerichts- und Justizverwaltungsgebühren sind – unbeschadet des § 6 des Umsatzsteuergesetzes 1972 und der Bestimmungen des Abs. 2 – befreit:
+§ 110. (1) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben, der Bundesverwaltungsabgaben sowie der Gerichts- und Justizverwaltungsgebühren, mit Ausnahme solcher in zivilgerichtlichen Verfahren und Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984), sind – unbeschadet des § 6 des Umsatzsteuergesetzes 1994 – befreit:
 - 1. Rechtsgeschäfte, Rechtsurkunden und sonstige Schriften sowie die im Verfahren vor den Gerichten und Verwaltungsbehörden durchgeführten Amtshandlungen, wenn sie die Übertragung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften betreffen, die zwischen den Versicherungsträgern (dem Hauptverband) untereinander vorgenommen wird, auch wenn diese Gegenstände nicht ganz oder überwiegend der Erfüllung der Aufgaben der Versicherungsträger dienen oder wenn sie die Durchsetzung von Ersatzansprüchen gegen den Dienstgeber (§ 334) oder dritte Personen (§ 335) betreffen;
 - 2. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften und die im Verfahren vor den Gerichten, Verwaltungsbehörden, Einigungskommissionen, nach sozialversicherungsrechtlichen Vorschriften errichteten Kommissionen, Ausschüssen und Schiedsgerichten durchgeführten Amtshandlungen, wenn sie Rechtsverhältnisse betreffen, die begründet oder abgewickelt werden,
   - a) in Durchführung der in diesem Bundesgesetz geregelten Versicherungen zwischen den Versicherungsträgern und dem Hauptverband einerseits und den Versicherten, deren Dienstgebern, den Anspruchswerbern und Anspruchsberechtigten auf Leistungen der Versicherung, den Vertragspartnern der Versicherung sowie den Trägern der Sozialhilfe anderseits,
   - b) von den Versicherungsträgern und dem Hauptverband zur Beschaffung, Sicherung, Instandhaltung oder Erneuerung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften, die der Erfüllung der Aufgaben der Versicherung dienen, soweit sie nicht ausschließlich oder überwiegend für die Anlage von Vermögensbeständen bestimmt sind;
 - 3. alle Amtshandlungen, Urkunden und sonstigen Schriften, die zur Bildung der Verwaltungskörper der Versicherungsträger und des Hauptverbandes notwendig sind;
 - 4. Kostenbeteiligungen (Zuzahlungen), die von den Versicherten bei der Inanspruchnahme der nach diesem Bundesgesetz gebührenden Leistungen zu tragen sind.
-(2) In einem Exekutionsverfahren, das vom Versicherungsträger zur Eintreibung nicht rechtzeitig entrichteter Beiträge eingeleitet wird, ist der Verpflichtete von den Gerichts- und Justizverwaltungsgebühren nicht befreit.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 106/1999)
 (3) Die Befreiung nach Abs. 1 besteht für Rechtsurkunden und sonstige Schriften nur so lange, als diese zur Begründung und Abwicklung der dort bezeichneten Rechtsverhältnisse verwendet werden. Wird davon ein anderer Gebrauch gemacht, so sind die in Betracht kommenden Abgaben nachträglich zu entrichten.
 (4) Das Disziplinarverfahren gegen Bedienstete der Versicherungsträger und des Hauptverbandes ist von den Stempel- und Rechtsgebühren befreit.
 
