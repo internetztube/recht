@@ -54,3 +54,45 @@ language_status: "official"
 **Ausschuss für Mediation**
 § 7. (1) Der Beirat hat aus seinen stimmberechtigten Mitgliedern für die Dauer von fünf Jahren einen Ausschuss, bestehend aus fünf Mitgliedern samt Ersatzmitgliedern, zu wählen sowie einen Vorsitzenden und dessen Vertreter zu bezeichnen. Die Funktionsperiode endet mit der Bestellung eines neuen Ausschusses. Sind ein Mitglied oder dessen Ersatzmitglied ausgeschieden, so hat der Beirat für den Rest der Funktionsperiode einen Ersatz zu wählen.
 (2) Der Vorsitzende hat die Mitglieder des Ausschusses auf Ersuchen des Bundesministers für Justiz zu Sitzungen einzuberufen.§ 6 Abs. 2 erster und zweiter Satz sowie Abs. 3 gelten entsprechend. Die Mitglieder haben Anspruch auf eine dem Aufwand angemessene Vergütung für ihre Tätigkeiten (§ 30).
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40041428","since":"2004-01-01"} -->
+
+**VI. Abschnitt**
+**Ausbildungseinrichtungen und Lehrgänge**
+**Führung der Liste der Ausbildungseinrichtungen und Lehrgänge**
+§ 23. Der Bundesminister für Justiz hat eine Liste der Ausbildungseinrichtungen und Lehrgänge auf dem Gebiet der Mediation in Zivilrechtssachen zu führen. Die Liste ist in geeigneter Weise elektronisch kundzumachen. Von der elektronischen Kundmachung dürfen wegen Zeitablaufs unaktuell gewordene Eintragungen ausgenommen werden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40041429","since":"2004-01-01"} -->
+
+**Eintragung in die Liste**
+§ 24. (1) Das Verfahren zur Eintragung einer Ausbildungseinrichtung oder eines Lehrgangs für Mediation in Zivilrechtssachen wird auf Grund eines schriftlichen Antrags des Bewerbers an den Bundesminister für Justiz eingeleitet. Der Antrag kann sich auch auf Teilabschnitte oder einzelne Gebiete der Ausbildung beziehen.
+(2) Der Bewerber hat den Inhalt der Ausbildung, Anzahl und Qualifikation des Lehrpersonals und die Finanzierung der Einrichtung oder des Lehrgangs darzutun. Bei einer Ausbildungseinrichtung ist nachzuweisen, dass die Nachhaltigkeit der Ausbildungstätigkeit gewährleistet ist.
+(3) Ist auf Grund des Nachweises des Bewerbers das Erreichen der Ausbildungsziele sowie im Fall einer Ausbildungseinrichtung die Nachhaltigkeit ihrer Tätigkeit gewährleistet, so hat der Bundesminister für Justiz, erforderlichenfalls nach Befassung des Beirats, die Ausbildungseinrichtung oder den Lehrgang für die Dauer von längstens fünf Jahren in die Liste einzutragen. Bewerbern, die diese Voraussetzungen nicht erfüllen, ist die Eintragung mit Bescheid zu versagen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40041430","since":"2004-01-01"} -->
+
+§ 25. (1) Eine Ausbildungseinrichtung kann frühestens ein Jahr und spätestens drei Monate vor Ablauf der Eintragungsdauer schriftlich die Aufrechterhaltung der Eintragung für weitere zehn Jahre begehren. Sie bleibt bis zur Entscheidung über den fristgerecht gestellten Antrag in die Liste eingetragen. Erneute Anträge, die Eintragung für jeweils weitere zehn Jahre aufrechtzuerhalten, sind zulässig.
+(2) Die Eintragung ist aufrechtzuerhalten, wenn sich aus den Berichten (§ 27) der Ausbildungseinrichtung ergibt, dass die Eignung weiter gewährleistet ist, und keine der Voraussetzungen nach § 28 vorliegt. Zur Prüfung der Voraussetzungen der Aufrechterhaltung der Eintragung kann der Bundesminister für Justiz den Beirat befassen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40041431","since":"2004-01-01"} -->
+
+**Zeugnisse**
+§ 26. Die eingetragenen Ausbildungseinrichtungen und die Veranstalter von eingetragenen Lehrgängen haben den Teilnehmern über die Erreichung der Ausbildungsziele Zeugnisse auszustellen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40041432","since":"2004-01-01"} -->
+
+**Berichtspflicht**
+§ 27. Zum Nachweis der Nachhaltigkeit der Tätigkeit haben die eingetragenen Ausbildungseinrichtungen dem Bundesminister für Justiz bis längstens 1. Juli eines jeden Jahres schriftlich über Umfang, Inhalt und Erfolg der Ausbildungstätigkeit des vergangenen Jahres zu berichten.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40041433","since":"2004-01-01"} -->
+
+**Streichung von der Liste der Ausbildungseinrichtungen und Lehrgänge**
+§ 28. (1) Der Bundesminister für Justiz hat, erforderlichenfalls nach Einholung eines Gutachtens des Beirats, mit Bescheid eine Ausbildungseinrichtung oder einen Lehrgang von der Liste zu streichen, wenn ihm zur Kenntnis gelangt, dass eine der Voraussetzungen der Eintragung weggefallen ist oder nicht bestanden hat, die Ausbildungsziele im Wesentlichen nicht erreicht werden, ausgestellte Zeugnisse wiederholt grobe Unrichtigkeiten enthalten, eine Ausbildungseinrichtung trotz Mahnung gegen ihre Berichtspflicht verstößt oder die Nachhaltigkeit ihrer Tätigkeit nicht gewährleistet ist.
+(2) Darüber hinaus ist eine Ausbildungseinrichtung oder ein Lehrgang im Fall eines Verzichts oder wegen Ablaufs der Frist (§ 25 Abs. 1) von der Liste zu streichen.
+(3) Im Fall der Streichung ist der bisherige Eintrag in Evidenz zu halten.
