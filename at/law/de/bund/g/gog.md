@@ -264,6 +264,15 @@ Die Aufsicht über die bei einem Bezirksgerichte angestellten oder verwendeten, 
 Das Recht der Aufsicht enthält die Befugnis, wegen Vernachlässigung des Dienstes, wegen ordnungswidriger Ausführung oder wegen Verzögerung übertragener Amtsgeschäfte, sowie wegen aller anderen Verletzungen der Dienstpflichten, welche sich mit Rücksicht auf Art und Grad als bloße Ordnungswidrigkeiten darstellen, Verwarnungen und Verweise zu ertheilen und die Erledigung eines Amtsgeschäftes durch Geldstrafen bis zum Gesammtbetrage von dreißig Gulden und bei Dienern bis zum Gesamtbetrage von fünfzehn Gulden zu betreiben. Der Festsetzung einer Geldstrafe muss deren Androhung vorausgehen. Die Verwendung der Geldstrafen hat der Justizminister im Verordnungswege festzusetzen. Vor Ertheilung eines Verweises oder Verhängung einer Geldstrafe ist dem Betheiligten Gelegenheit zur Rechtfertigung zu geben.
 Gegen einen Verweis oder gegen die Verhängung einer Geldstrafe kann von dem betheiligten Beamten oder Diener binnen acht Tagen die Beschwerde bei dem Präsidenten des übergeordneten Gerichtshofes, von Beamten und Dienern binnen acht Tagen die Beschwerde bei dem Präsidenten des übergeordneten Gerichtshofes, von Beamten und Dienern des Obersten Gerichts- und Cassationshofes bei dem Justizminister angebracht werden.
 
+## § 73
+<!-- {"label":"§ 73","id":"NOR12000148","since":"1956-03-01","amended_by":"BGBl. Nr. 282/1955"} -->
+
+Vierter Abschnitt.
+Justizverwaltung und Aufsichtsrecht.
+§. 73.
+Die Gerichte und Staatsanwaltschaften sind hinsichtlich der Geschäfte der Justizverwaltung dem Justizminister untergeordnet. Sie können bei Erledigung dieser Geschäfte die Mitwirkung der ihrer Aufsicht unterstellten Beamten in Anspruch nehmen.
+Soweit nichts anderes bestimmt ist, entscheiden die Gerichtshöfe erster Instanz und die Oberlandesgerichte über Angelegenheiten der Justizverwaltung in Senaten, die aus dem Präsidenten des Gerichtshofes oder seinem Stellvertreter als Vorsitzenden und zwei Richtern bestehen.
+
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12000150","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
