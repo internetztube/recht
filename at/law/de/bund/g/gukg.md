@@ -668,7 +668,7 @@ sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheits- und 
 
 **Verkürzte Ausbildung für Hebammen**
 § 47. (1) Personen, die eine Ausbildung zur Hebamme
-- 1. in Österreich oder einem anderen EWR-Vertragsstaat erfolgreich abgeschlossen oder
+- 1. in Österreich, einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft erfolgreich abgeschlossen oder
 - 2. in Österreich nostrifiziert
 haben, sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheits- und Krankenpflege und in der Kinder- und Jugendlichenpflege zu absolvieren.
 (2) Die Ausbildung gemäß Abs. 1 dauert zwei Jahre.
@@ -679,7 +679,7 @@ haben, sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheit
 
 **Verkürzte Ausbildung für Mediziner**
 § 48. (1) Personen, die ein Studium der Medizin
-- 1. in Österreich oder einem anderen EWR-Vertragsstaat erfolgreich abgeschlossen oder
+- 1. in Österreich, einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft erfolgreich abgeschlossen oder
 - 2. in Österreich nostrifiziert
 haben, sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheits- und Krankenpflege zu absolvieren.
 (2) Die Ausbildung gemäß Abs. 1 dauert ein Jahr und sechs Monate.
