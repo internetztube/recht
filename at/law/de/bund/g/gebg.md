@@ -86,6 +86,21 @@ language_status: "official"
 
 § 27. Die Hundertsatzgebühren steigen in Abstufungen von 1 S. Beträge über 50 g werden dabei nach oben, Beträge bis 50 g nach unten auf volle Schillinge auf- oder abgerundet.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12042973","since":"1963-06-02","amended_by":"BGBl. Nr. 115/1963"} -->
+
+§ 28. (1) Zur Entrichtung der Gebühren sind verpflichtet:
+- 1. Bei zweiseitig verbindlichen Rechtsgeschäften,
+  - a) wenn die Urkunde von beiden Vertragsteilen unterfertigt ist, die Unterzeichner der Urkunde;
+  - b) wenn die Urkunde nur von einem Vertragsteil unterfertigt ist und dem anderen Vertragsteil oder einem Dritten ausgehändigt wird, beide Vertragsteile und der Dritte;
+- 2. bei einseitig verbindlichen Rechtsgeschäften derjenige, in dessen Interesse die Urkunde ausgestellt ist;
+- 3. bei Gedenkprotokollen jene Personen, von denen in dem Protokolle bekundet wird, daß sie das Rechtsgeschäft abgeschlossen oder von dem Abschlusse des Rechtsgeschäftes Mitteilung gemacht haben.
+(2) Zur Entrichtung der Gebühr bei Wechseln sind der Aussteller, der Akzeptant und jeder Inhaber eines Wechsels zur ungeteilten Hand verpflichtet.
+(3) Zur Entrichtung der Gebühr bei Wetten anläßlich sportlicher Veranstaltungen sowie bei Ausspielungen und ihnen gleichgehaltenen Veranstaltungen sind die Vertragsteile zur ungeteilten Hand verpflichtet. Die vom Gewinste zu entrichtende Gebühr ist vom Gewinst abzuziehen.
+(4) Das Finanzamt kann Personen, die gewerbsmäßig Wetten abschließen oder vermitteln, die Führung besonderer Aufzeichnungen auftragen.
+(5) Bei Geschäften, die von zwei Teilen geschlossen werden, von denen der eine Teil von der Gebührenentrichtung befreit ist, dem anderen Teil aber diese Befreiung nicht zukommt, sind die Gebühren von dem nicht befreiten Teile zur Gänze zu entrichten.
+(6) Trifft die Verpflichtung zur Gebührenentrichtung zwei oder mehrere Personen, so sind sie zur ungeteilten Hand verpflichtet.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12042974","since":"1957-12-20"} -->
 
@@ -97,7 +112,26 @@ so ist derjenige, für den diese Handlungen vorgenommen worden sind, zur Entrich
   - b) durch sie einen Vorteil erlangt hat.
 Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschäftsführer zur Entrichtung der Gebühr verpflichtet.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR12042979","since":"1963-06-02","amended_by":"BGBl. Nr. 115/1963"} -->
+
+**IV. Abschnitt.**
+**Schlußbestimmungen.**
+§ 34. (1) Die Organe der Gebietskörperschaften sind verpflichtet, die bei ihnen anfallenden Schriften und Amtshandlungen auf die Einhaltung der Vorschriften dieses Bundesgesetzes zu überprüfen. Stellen sie hiebei eine Verletzung der Gebührenvorschriften fest, so haben sie hierüber einen Befund aufzunehmen und diesen dem zuständigen Finanzamt zu übersenden. Die näheren Bestimmungen über die Befundaufnahme werden durch Verordnung getroffen.
+(2) Die Finanzämter sind berechtigt, bei Behörden, Ämtern und öffentlich-rechtlichen Körperschaften die Einhaltung der Vorschriften dieses Bundesgesetzes von Zeit zu Zeit durch eine Nachschau zu überprüfen.
+(3) (Anm.: Aufgehoben durch § 264 Z 6 BG, BGBl. Nr. 129/1958)
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
 
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160457","since":"1963-06-02"} -->
+
+**Artikel III.**
+**(Anm.: aus BGBl. Nr. 115/1963, zu den §§ 16, 28 und 34, BGBl. Nr. 267/1957)**
+(1) Die Bestimmungen des Artikels I Z 2 und 3 sind erstmals anzuwenden
+- a) auf Wechsel, die zwei Monate nach Inkrafttreten dieses Bundesgesetzes im Inland dem Wechselnehmer übergeben oder mit einem Indossament oder mit einem Akzept versehen werden;
+- b) auf unvollständige Wechsel, die zwei Monate nach Inkrafttreten dieses Bundesgesetzes im Inland vervollständigt werden.
+(Anm.: Abs. 2 gegenstandslos)
