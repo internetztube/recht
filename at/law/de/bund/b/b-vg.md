@@ -20,14 +20,6 @@ language_status: "official"
 **A. Allgemeine Bestimmungen**
 Artikel 1. Österreich ist eine demokratische Republik. Ihr Recht geht vom Volk aus.
 
-## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161804","since":"1986-04-25"} -->
-
-Artikel II
-(Anm.: Zu Art. 13, 42, 51, 51a-51c, 55, 121, 71, 73, 122, 123a,
-126d, 148d)
-Die Amtszeit eines bei Inkrafttreten dieses Bundesverfassungsgesetzes im Amte befindlichen Präsidenten oder Vizepräsidenten des Rechnungshofes vor dem 1. Juli 1986 ist in seine Funktionsperiode gemäß Art. 122 Abs. 4 B-VG einzurechnen.
-
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12002677","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
