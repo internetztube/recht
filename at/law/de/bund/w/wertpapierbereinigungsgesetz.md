@@ -276,11 +276,11 @@ Ist die Teilnahme an einer Hauptversammlung oder die Ausübung des Stimmrechtes 
 Rückstellungsansprüche und sonstige Rechte Dritter richten sich nach der Bereinigung auf das bereinigte Wertpapier.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40261064","since":"1954-08-27"} -->
+<!-- {"label":"§ 27","id":"NOR12025432","since":"1975-01-01","amended_by":"BGBl. Nr. 500/1974"} -->
 
 **§ 27. Vereidigung, Verschwiegenheitspflicht.**
 (1) Die Bediensteten der Anmeldestelle, welche die Wertpapiere kennzeichnen, sowie die Bediensteten, welche die Prüfstelle zur Erfüllung der ihr nach diesem Bundesgesetz zugewiesenen Aufgaben verwendet, sind vom Bundesminister für Finanzen oder dem von ihm bestellten Vertreter zu vereidigen. Die Eidesformel lautet: „Ich schwöre bei Gott dem Allmächtigen und Allwissenden einen Eid, daß ich im Wertpapierbereinigungsverfahren nach bestem Wissen und Gewissen gemäß dem Gesetze handeln werde. So wahr mir Gott helfe.“
-(2) Die Bediensteten der Anmeldestellen und der Prüfstelle sowie alle Personen, deren sich diese Stellen zur Erfüllung der ihnen nach diesem Bundesgesetz obliegenden Aufgaben bedienen, sind verpflichtet, über alle ihnen bei Besorgung dieser Angelegenheit bekanntgewordenen und als solche bezeichneten Geschäfts- oder Betriebsgeheimnisse strengste Verschwiegenheit zu bewahren. Wer diese Pflicht verletzt oder ein solches Geheimnis zu seinem oder eines anderen Vorteil verwertet, wird, wenn die Handlung nicht nach anderen Bestimmungen einer strengeren Strafe unterliegt, vom Gericht wegen Vergehens mit strengem Arrest von drei Monaten bis zu zwei Jahren bestraft. Neben der Freiheitsstrafe kann auch eine Geldstrafe bis zu 300.000 S verhängt werden.
+(2) Die Bediensteten der Anmeldestellen und der Prüfstelle sowie alle Personen, deren sich diese Stellen zur Erfüllung der ihnen nach diesem Bundesgesetz obliegenden Aufgaben bedienen, dürfen ein Geschäfts- oder Betriebsgeheimnis, das ihnen in dieser Eigenschaft anvertraut worden oder zugänglich geworden ist, während der Dauer ihrer Bestellung und auch nach Erlöschen ihrer Funktion nicht offenbaren oder verwerten.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12025433","since":"1954-08-27"} -->
