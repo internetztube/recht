@@ -776,7 +776,7 @@ Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung ni
 
 **§ 63. Fachschulen für Sozialberufe**
 (1) Die Fachschulen für Sozialberufe umfassen einen ein- bis dreijährigen Bildungsgang und dienen unter praktischer Einführung in die Berufstätigkeit der Erwerbung der Fachkenntnisse für die Ausübung eines Berufes auf sozialen Gebieten.
-(2) Die Aufnahme in eine ein- oder zweijährige Fachschule für Sozialberufe setzt die Erfüllung der allgemeinen Schulpflicht, die Aufnahme in eine dreijährige Fachschule für Sozialberufe setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht voraus.
+(2) Die Aufnahme in eine ein- oder zweijährige Fachschule für Sozialberufe setzt die Erfüllung der allgemeinen Schulpflicht, die Aufnahme in eine dreijährige Fachschule für Sozialberufe setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht voraus. Für die Aufnahme in eine ein- oder zweijährige Fachschule für Sozialberufe ist die Ablegung einer Aufnahmsprüfung nicht erforderlich.
 (3) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung die Vollendung eines höheren Aufnahmealters zu bestimmen, sofern dies wegen der für die betreffende Fachschule für Sozialberufe notwendige körperliche oder geistige Reife erforderlich ist. Ferner kann der Bundesminister für Unterricht und kulturelle Angelegenheiten als Aufnahmevoraussetzung den erfolgreichen Besuch einer oder mehrerer Klassen einer anderen Schulart oder eine Praxis vorsehen, sofern der Lehrplan auf ein derartiges Wissen oder Können aufbaut.
 (4) Im Lehrplan (§ 6) der Fachschulen für Sozialberufe sind als Pflichtgegenstände vorzusehen:
 - a) Religion, Deutsch, eine lebende Fremdsprache, Geschichte, Geographie, Politische Bildung, Leibesübungen;
@@ -1056,11 +1056,12 @@ Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für S
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12126539","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
-**Reife- und Befähigungsprüfung**
-§ 98. (1) Die Ausbildung an der Bildungsanstalt für Kindergartenpädagogik schließt mit der Reifeprüfung, die zugleich Befähigungsprüfung für Kindergärten, im Falle des § 94 Abs. 2 Befähigungsprüfung für Kindergärten und Horte ist, ab.
-(1a) Die Kollegs (§ 95 Abs. 3a) schließen mit einer Reife- und Befähigungsprüfung ab, die auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind. Wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, kann der Ausbildungsgang statt durch eine Reife- und Befähigungsprüfung durch eine Befähigungsprüfung abgeschlossen werden, deren Inhalt auf den berufsbildenden Ausbildungsbereich des Kollegs zu beschränken ist.
-(2) Die Lehrgänge zur Ausbildung in Sonderkindergartenpädagogik (§ 95 Abs. 3) schließen mit der Befähigungsprüfung für Sonderkindergärten und Frühförderung ab.
-(3) Die erfolgreiche Ablegung der Reifeprüfung berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+**Reife- und Diplomprüfung**
+§ 98. (1) Die Ausbildung an der Bildungsanstalt für Kindergartenpädagogik wird durch die Reife- und Diplomprüfung, im Falle des § 94 Abs. 2 durch die Diplomprüfung für Kindergärten und Horte, abgeschlossen.
+(2) Die Kollegs (§ 95 Abs. 3a) schließen mit einer Diplomprüfung ab, die auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind. Wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen.
+(3) Die Lehrgänge zur Ausbildung in Sonderkindergartenpädagogik (§ 95 Abs. 3) schließen mit der Diplomprüfung für Sonderkindergärten und Frühförderung ab.
+(4) Die erfolgreiche Ablegung der Reife- und Diplomprüfung berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+(5) Sofern in anderen Rechtsvorschriften auf die „Reife- und Befähigungsprüfung“ oder die „Befähigungsprüfung“ abgestellt wird, sind diesen Prüfungen die „Reife- und Diplomprüfung“ bzw. die „Diplomprüfung“ gemäß Abs. 1 bis 3 gleichgestellt.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12118510","since":"1985-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
@@ -1123,11 +1124,12 @@ Aufnahmsvoraussetzungen
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12126543","since":"1997-04-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
-Reife- und Befähigungsprüfung
-§ 106. (1) Die Ausbildung an der Bildungsanstalt für Sozialpädagogik schließt mit der Reifeprüfung, die zugleich Befähigungsprüfung für Erzieher ist, ab.
-(2) Die Kollegs (§ 103 Abs. 3) schließen mit einer Reife- und Befähigungsprüfung ab, die auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind. Wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, kann der Ausbildungsgang statt durch eine Reife- und Befähigungsprüfung durch eine Befähigungsprüfung abgeschlossen werden, deren Inhalt auf den berufsbildenden Ausbildungsbereich des Kollegs zu beschränken ist.
-(3) Die Lehrgänge (§ 103 Abs. 3) schließen mit der Befähigungsprüfung für Sondererzieher, Facherzieher bzw. Heimleiter ab.
-(4) Die erfolgreiche Ablegung der Reifeprüfung berechtigt zum Besuch der Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+Reife- und Diplomprüfung
+§ 106. (1) Die Ausbildung an der Bildungsanstalt für Sozialpädagogik wird durch die Reife- und Diplomprüfung abgeschlossen.
+(2) Die Kollegs (§ 103 Abs. 3) schließen mit einer Diplomprüfung ab, die auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind. Wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen.
+(3) Die Lehrgänge (§ 103 Abs. 3) schließen mit der Diplomprüfung für Sondererzieher, Facherzieher bzw. Heimleiter ab.
+(4) Die erfolgreiche Ablegung der Reife- und Diplomprüfung berechtigt zum Besuch der Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+(5) Sofern in anderen Rechtsvorschriften auf die „Reife- und Befähigungsprüfung'' oder die „Befähigungsprüfung'' abgestellt wird, sind diesen Prüfungen die „Reife- und Diplomprüfung'' bzw. die „Diplomprüfung'' gemäß Abs. 1 bis 3 gleichgestellt.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR12118518","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
