@@ -315,13 +315,17 @@ Strafbestimmungen
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12124061","since":"1992-08-01","amended_by":"BGBl. Nr. 456/1992"} -->
+<!-- {"label":"§ 30","id":"NOR12124404","since":"1993-07-31","amended_by":"BGBl. Nr. 513/1993"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
 (3) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 456/1992 treten wie folgt in Kraft
 - 1. § 12 Abs. 1, § 23 Abs. 1 und 3 und § 31 Abs. 1 und 2 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt;
 - 2. § 5 Abs. 4 mit 1. September 1992.
+(3) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 513/1993 treten wie folgt in Kraft:
+- 1. § 8, § 8b, § 14 Abs. 1 und 9a, § 15 und § 28a mit 1. August 1993,
+- 2. § 8a für Kinder im ersten Jahr der allgemeinen Schulpflicht mit 1. August 1993, im zweiten Jahr der allgemeinen Schulpflicht mit 1. August 1994, im dritten Jahr der allgemeinen Schulpflicht mit 1. August 1995 und in den weiteren Jahren der allgemeinen Schulpflicht mit 1. August 1996, für Kinder, die im Schuljahr 1992/93 im ersten Jahr der allgemeinen Schulpflicht die Vorschulstufe besucht haben, jedoch jeweils ein Jahr früher, frühestens jedoch mit 1. August 1993.
+§ 15 Abs. 5 und 6 tritt mit Ablauf des 31. Juli 1993 außer Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12124060","since":"1992-08-01","amended_by":"BGBl. Nr. 456/1992"} -->
