@@ -1141,11 +1141,11 @@ gehabt haben, verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen u
 § 159. § 158 Abs. 1 gilt auch für Ersuchschreiben an Notare, soweit sich das Ersuchen auf die Tätigkeit der Notare im Rahmen ihres gesetzlichen Wirkungskreises als Gerichtskommissäre oder auf Notariatsakte mit Ausnahme der noch nicht kundgemachten letztwilligen Anordnungen bezieht. Die Beantwortung solcher Ersuchschreiben darf nicht mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit abgelehnt werden.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12051020","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 160","id":"NOR12052630","since":"1993-09-01","amended_by":"BGBl. Nr. 694/1993"} -->
 
 §160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß §13 und §18 Abs.1 und 3 Liegenschaftsteilungsgesetz, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, daß der Eintragung hinsichtlich der Grunderwerbsteuer und der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen.
 (2) Eintragungen in das Firmenbuch, denen kapitalverkehrsteuerpflichtige Vorgänge zugrunde liegen, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorgelegt wird, daß der Eintragung hinsichtlich der Kapitalverkehrssteuern Bedenken nicht entgegenstehen.
-(3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Erwerbs- und Wirtschaftsgenossenschaften dürfen im Firmenbuch vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Abgaben vom Einkommen und Vermögen juristischer Personen zuständigen Finanzamtes (§58) vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
+(3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Erwerbs-und Wirtschaftsgenossenschaften und Privatstiftungen dürfen im Firmenbuch erst vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Abgaben vom Einkommen und Vermögen juristischer Personen zuständigen Finanzamtes (§58) vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
 (4) Das Finanzamt hat die Bescheinigung gemäß Abs.1 bis 3 zu erteilen, wenn die maßgebenden Abgaben entrichtet worden sind, wenn Sicherheit geleistet oder wenn Abgabenfreiheit gegeben ist. Es kann die Bescheinigung auch in anderen Fällen erteilen, wenn die Abgabenforderung nicht gefährdet ist.
 
 ## § 161
