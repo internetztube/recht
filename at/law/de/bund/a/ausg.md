@@ -221,6 +221,44 @@ Rechtsstellung der Bewerber und Bewerberinnen
 (2) Wird ein Bewerber mit der ausgeschriebenen Funktion betraut, der nach dem Gutachten der Kommission eine geringere Eignung aufweist als wenigstens ein anderer Mitbewerber, so sind dem zuständigen Zentralausschuß der Personalvertretung auf dessen Verlangen die Gründe, die für die Betrauung maßgebend waren, mitzuteilen.
 (3) Nach der Vergabe der Funktion (des Arbeitsplatzes) hat die ausschreibende Stelle alle Bewerber, die nicht berücksichtigt worden sind, hievon formlos zu verständigen.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12114748","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+**Abschnitt Va**
+**Ausschreibung der stellvertretenden Leitung bestimmter Sektionen**
+**Anwendungsbereich**
+§ 15a. Vor der Betrauung einer Person mit der Stellvertretung des Leiters einer Sektion in einer Zentralstelle, die keine Gruppengliederung aufweist, ist diese Funktion auszuschreiben, wenn mit ihrer Betrauung die Einstufung in die Funktionsgruppe 7 der Verwendungsgruppe A1 oder M BO 1 bewirkt wird.
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR12114749","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+**Ausschreibung**
+§ 15b. (1) Die Ausschreibung nach § 15a hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit der stellvertretenden Leitung einer Sektion wirksam werden soll.
+(2) Auf den Inhalt der Ausschreibung ist § 5 Abs. 2 anzuwenden. Darüber hinaus hat die Ausschreibung den ausdrücklichen Hinweis zu enthalten, daß nur Bewerbungen von Personen zulässig sind, die mit der Leitung einer der Funktionsgruppe 5 oder 6 der Verwendungsgruppe A 1 oder M BO 1 zugeordneten Abteilung innerhalb der betreffenden Sektion dauernd betraut sind.
+(3) Die Ausschreibung hat innerhalb eines Monats nach Freiwerden der Stellvertreterfunktion sektionsintern auf geeignete Weise zu erfolgen.
+(4) Für die Überreichung der Bewerbungsgesuche ist eine Frist zu setzen, die nicht weniger als einen Monat betragen darf.
+
+## § 15c
+<!-- {"label":"§ 15c","id":"NOR12114750","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+**Bewerbung**
+§ 15c. (1) Bewerber um die in § 15a angeführte Funktion haben in ihrem Bewerbungsgesuch die Gründe anzuführen, die sie für die Ausübung dieser Funktion als geeignet erscheinen lassen.
+(2) Die Bewerbungsgesuche sind unmittelbar bei der auszuschreibenden Stelle einzubringen.
+
+## § 15d
+<!-- {"label":"§ 15d","id":"NOR12114751","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+**Verfahren**
+§ 15d. Dem Verfahren vor der Begutachtungskommission sind nur Personen zu unterziehen, die
+- 1. die im § 15b Abs. 2 angeführten Erfordernisse erfüllen und
+- 2. sich spätestens am letzten Tag der in der Ausschreibung angeführten Bewerbungsfrist beworben haben.
+
+## § 15e
+<!-- {"label":"§ 15e","id":"NOR12114752","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+**Begutachtungskommission**
+§ 15e. Auf die Art, Zusammensetzung und Tätigkeit der Begutachtungskommission sind § 7 Abs. 1 Z 1 und Abs. 2 bis 6 und die §§ 9 bis 15 anzuwenden.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12113971","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
