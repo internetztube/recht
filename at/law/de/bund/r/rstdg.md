@@ -696,6 +696,13 @@ Außerdienststellung
 § 79. (1) § 17 Abs. 1 bis 3 und 5 und die §§ 18 und 19 BDG 1979 sind auf Richteramtsanwärter zur Gänze und auf Richter mit der Maßnahme anzuwenden, daß anstelle einer Verfügung im Sinne des § 17 Abs. 2 oder 3 BDG 1979 § 82 anzuwenden ist.
 (2) Dem § 17 Abs. 1 BDG 1979 ist bei der Geschäftsverteilung Rechnung zu tragen.
 
+## § 80
+<!-- {"label":"§ 80","id":"NOR12094641","since":"1984-01-01"} -->
+
+Bezüge und Anrechnung bei Außerdienststellung. Aufforderung zum
+Dienstantritt.
+§ 80. (Anm.: Aufgehoben durch Art. II Z 2 BG, BGBl. Nr. 612/1983)
+
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12094643","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
 
