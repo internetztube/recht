@@ -4575,11 +4575,11 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (3) § 164 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2002 gilt auch für Personen, die vor dem 1. Jänner 2002 in ein pensionsversicherungsfreies Dienstverhältnis aufgenommen wurden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (4) Durch die Erstellung eines Psychotherapiekonzeptes nach § 597 Abs. 5 ASVG wird die Gültigkeit bereits bestehender Verträge über die Erbringung psychotherapeutischer Leistungen nicht berührt.
 
-## § 285
-<!-- {"label":"§ 285","id":"NOR40034990","since":"2002-08-21","amended_by":"BGBl. I Nr. 142/2002"} -->
+## § 284
+<!-- {"label":"§ 284","id":"NOR40038777","since":"2003-02-15","amended_by":"BGBl. I Nr. 8/2003"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 142/2002 (26. Novelle)**
-§ 285. (1) Es treten in Kraft:
+§ 284. (1) Es treten in Kraft:
 - 1. mit 1. September 2002 die §§ 20b Abs. 1, 28 Abs. 6, 78 Abs. 4 Z 1, 81 Abs. 2, 110a Abs. 2, 118 Abs. 3, 119 Abs. 2 Z 1, 120 Abs. 7 und 8, 185, 186 Abs. 4, 206 Abs. 1 und 2, 276 Abs. 5 und 5a sowie 280 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002;
 - 2. mit 1. Jänner 2003 die §§ 20 Abs. 2 Z 2, 23 Abs. 1 Z 3, Abs. 1b, 4, 4a Z 2, Abs. 4b bis 4e und 10a, 33 Abs. 1, 148f Abs. 2 und 217 Abs. 2a sowie Punkt 3.1 der Anlage 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002;
 - 3. mit 1. Jänner 2004 die §§ 85 Abs. 3, 95 Abs. 5, 165 und 168 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002;
@@ -4594,6 +4594,12 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (3a) Die Neuregelung des Beitragsrechts für Nebentätigkeiten durch die §§ 20 Abs. 2 Z 2, 23 Abs. 1 Z 3, Abs. 1b, 4, 4a Z 2, Abs. 4c bis 4e und 10a, 33 Abs. 1 und 217 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002 ist erstmals für das Beitragsjahr 2002 anzuwenden.
 (4) § 99a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001 ist für Geburten ab dem 1. Juli 2000 bis einschließlich 31. Dezember 2001, mit der Maßgabe anzuwenden, dass der Bezug von Kinderbetreuungsgeld eines Elternteils nach dem KBGG, BGBl. I Nr. 103/2001, ab dem 1. Jänner 2002 das Ruhen der Teilzeitbeihilfe dieses Elternteils zur Folge hat.
 (5) Der Versicherungsträger ist ermächtigt, die aus dem Verkauf von Liegenschaften bis zum 31. Dezember 2007 erzielten Verkaufserlöse zur Gänze der Krankenversicherung zur Abdeckung der nicht gedeckten Allgemeinen Rücklage zuzuordnen.
+
+## § 285
+<!-- {"label":"§ 285","id":"NOR40038778","since":"2003-02-15","amended_by":"BGBl. I Nr. 8/2003"} -->
+
+**Schlussbestimmung zu Art. 3 des Sozialversicherungs-Änderungsgesetzes 2003, BGBl. I Nr. 8/2003**
+§ 285. § 141 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2003 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 286
 <!-- {"label":"§ 286","id":"NOR40037373","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
