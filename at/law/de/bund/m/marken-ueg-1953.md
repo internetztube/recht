@@ -184,12 +184,13 @@ in der Fassung vom 13. März 1938 mit nachfolgenden Abänderungen sinngemäß An
 (BGBl. Nr. 210/1951, Artikel V Z. 5.)
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40208224","since":"1953-04-19"} -->
+<!-- {"label":"§ 18","id":"NOR40208230","since":"1958-02-22","amended_by":"BGBl. Nr. 30/1958"} -->
 
 **VI. ABSCHNITT.**
 **Verfahrensvorschriften.**
 **(BGBl. Nr. 210/1951, Artikel V Z. 6.)**
-§ 18. Die Entscheidungen über Anträge nach § 6 Abs. 1 und den §§ 7, 10 und 15 obliegen dem Patentamt unter sinngemäßer Anwendung der im Markenschutzgesetz vorgesehenen Verfahrensvorschriften.
+§ 18. (1) Die Entscheidungen über Anträge nach § 6 Abs. 1 und den §§ 7, 10 und 15 obliegen dem Patentamt unter sinngemäßer Anwendung der im Markenschutzgesetz 1953 vorgesehenen Verfahrensvorschriften.
+(2) Das Patentamt hat in Streitfällen, die zivilrechtliche Vorfragen betreffen, die Beteiligten unter Festsetzung der Parteienrolle auf den Rechtsweg zu verweisen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40208225","since":"1953-04-19"} -->
