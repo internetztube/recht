@@ -335,6 +335,22 @@ Ausmaß des Erholungsurlaubes
 (5) Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1. Juli. Das für das höhere Urlaubsausmaß maßgebende Dienstalter gilt auch dann als am 1. Juli erreicht, wenn es vor Ablauf des dem Stichtag folgenden 30. September vollendet wird.
 (6) Unter Dienstalter im Sinne der Abs. 1 bis 5 ist die Zeit zu verstehen, die für die Vorrückung in höhere Bezüge maßgebend ist; zum Dienstalter zählt für die Ermittlung des Urlaubsausmaßes auch eine vor dem 18. Lebensjahr in einem Dienstverhältnis zum Bund zurückgelegte Zeit. Zeiten, die dem Vertragsbediensteten wegen der Überstellung in eine höhere Entlohnungsgruppe nicht angerechnet wurden, sind für den Urlaub in dem Ausmaß anzurechnen, in dem sie in einer niedrigeren Entlohnungsgruppe anrechenbar wären. Dem Vertragsbediensteten, der ein abgeschlossenes Hochschulstudium aufweist und einer Entlohnungsgruppe angehört, für die die volle Hochschulbildung vorgeschrieben ist, ist die Zeit dieses Studiums für die Bemessung des Urlaubsausmaßes bis zu einem Höchstausmaß von fünf Jahren anzurechnen. Der für das Studium angerechnete Zeitraum vermindert sich insoweit, als dem Vertragsbediensteten die Zeit des Studiums bei der Feststellung des Dienstalters bereits berücksichtigt wurde.
 
+## § 27b
+<!-- {"label":"§ 27b","id":"NOR12100056","since":"1983-01-01","amended_by":"BGBl. Nr. 137/1983"} -->
+
+Erhöhung des Urlaubsausmaßes für Invalide
+§ 27b. (1) Der Vertragsbedienstete hat Anspruch auf Erhöhung des ihm gemäß § 27a gebührenden Urlaubsausmaßes um zwei Werktage, wenn am Stichtag (§ 27a Abs. 5) eine der folgenden Voraussetzungen gegeben ist:
+- 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, oder des Heeresversorgungsgesetzes, BGBl. Nr. 27/ 1964, wegen Minderung der Erwerbsfähigkeit;
+- 2. Bezug einer Rente als Folge eines Dienstunfalles oder einer Berufskrankheit im Dienste einer Gebietskörperschaft;
+- 3. Besitz eines Bescheides gemäß § 14 Abs. 1 oder 2 des Invalideneinstellungsgesetzes 1969, BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. Nr. 329/1973;
+- 4. Besitz einer Gleichstellungsbescheinigung gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1953, BGBl. Nr. 21, in der Fassung des Bundesgesetzes BGBl. Nr. 55/1958 oder gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1969 in der Fassung vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 329/1973.
+(2) Das im Abs. 1 genannte Ausmaß von zwei Werktagen erhöht
+sich bei einer Minderung der Erwerbsfähigkeit von mindestens
+40 vH auf ................................... 4 Werktage,
+50 vH auf ................................... 5 Werktage,
+60 vH auf ................................... 6 Werktage.
+(3) Der blinde Vertragsbedienstete hat jedenfalls Anspruch auf Erhöhung des Urlaubsausmaßes um sechs Werktage.
+
 ## § 27c
 <!-- {"label":"§ 27c","id":"NOR12098099","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
 
@@ -731,6 +747,15 @@ Die §§ 186 bis 188, 193 Abs. 2 und 198 des Beamten-Dienstrechtsgesetzes 1979, 
 - 2. wenn die Verwendung nach § 40 des Vertragsbedienstetengesetzes 1948 für die Entlohnungsgruppe l 2a 1 oder eine höhere Entlohnungsgruppe nicht jedoch für eine niedrigere Entlohnungsgruppe als Einreihungsvoraussetzung vorgeschrieben ist und der Vertragslehrer außerdem die Reifeprüfung einer höheren Schule erfolgreich abgelegt hat, in die Entlohnungsgruppe l 2b 1;
 - 3. in den übrigen Fällen in die Entlohnungsgruppe l 3.
 (3) Auf das Dienstverhältnis der gemäß Abs. 1 und 2 aufgenommenen Vertragslehrer findet § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 keine Anwendung. Die Vertragslehrer des Entlohnungsschemas I L, auf die Abs. 2 anzuwenden ist und die im Zeitpunkt des Inkrafttretens dieses Art. das 40. Lebensjahr vollendet und eine Dienstzeit von mindestens zehn Jahren zurückgelegt haben, sind in ein Dienstverhältnis auf unbestimmte Zeit überzuleiten; auf diese Dienstverhältnisse ist § 32 Abs. 2 lit. g des Vertragsbedienstetengesetzes 1948 nicht anzuwenden.
+
+## Art. 13
+<!-- {"label":"Art. 13","id":"NOR12161369","since":"1983-01-01"} -->
+
+Artikel XIII
+(1) (Anm.: Inkrafttreten)
+(2) (Anm.: Außerkrafttreten)
+(3) (Anm.: Zu § 38 Abs. 1 und § 41 Abs. 2 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Für eine gemeinsame Unterrichtserteilung in der (un)verbindlichen Übung "Lebende Fremdsprache" für die 3. und 4. Schulstufe innerhalb derselben Volksschulklasse ist Art. VII ab 1. September 1984 anzuwenden. Diese gemeinsame Unterrichtserteilung ist im Schuljahr 1983/84 letztmalig nach den für den Schulversuch "Lebende Fremdsprache" an Volksschulen maßgebenden Bestimmungen abzugelten.
+(4) (Anm.: Vollziehungsklausel)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12098121","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
