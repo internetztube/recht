@@ -525,6 +525,13 @@ Abgabenrechtliche Vorschriften
 
 § 47a. Beihilfen, die von der Arbeitsmarktverwaltung auf Grund der §§ 18a, 21, 26, 26a, 26b, 27, 28c Abs. 1 und 2, 35, 38a Abs. 1 und 2 und 39a zum Zwecke der Arbeitsmarktförderung unmittelbar an Unternehmer (§ 2 des Umsatzsteuergesetzes 1972, BGBl. Nr. 223), die Maßnahmen nach dem Arbeitsmarktförderungsgesetz durchführen, gewährt werden, sowie Beträge, die aus Mitteln der Arbeitslosenversicherung für die berufliche Ausbildung oder Schulung von Personen im Rahmen der Arbeitsmarktförderung an Unternehmer, die Maßnahmen gemäß § 19 Abs. 1 lit. a und b durchführen, geleistet werden, stellen kein Entgelt im Sinne des Umsatzsteuergesetzes 1972 dar.
 
+## § 48
+<!-- {"label":"§ 48","id":"NOR12095908","since":"1988-07-01","amended_by":"BGBl. Nr. 196/1988"} -->
+
+Strafbestimmungen
+§ 48. (1) Wer eine auf Arbeitsmarktvermittlung gerichtete Tätigkeit ausübt, die gegen dieses Bundesgesetz (§ 9) oder andere gesetzliche Bestimmungen verstößt, begeht, sofern die Tat weder eine in die Zuständigkeit der Gerichte fallende noch eine nach dem Arbeitskräfteüberlassungsgesetz, BGBl. Nr. 196/1988, strafbare Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 10 000 S bis 50 000 S, im Wiederholungsfall von 20 000 S bis 100 000 S zu bestrafen.
+(2) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Fonds der Arbeitsmarktverwaltung gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, zu.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12095909","since":"1969-01-01"} -->
 
