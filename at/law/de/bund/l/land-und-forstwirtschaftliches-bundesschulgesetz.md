@@ -178,16 +178,17 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (3) Die Bestimmung des Abs. 1 gilt nicht für die Sonderformen (§ 18) der höheren land- und forstwirtschaftlichen Lehranstalten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12118762","since":"1995-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 11","id":"NOR40055269","since":"2004-09-01","amended_by":"BGBl. I Nr. 112/2004"} -->
 
-Organisationsformen
+**Organisationsformen**
 § 11. (1) Die höheren land- und forstwirtschaftlichen Lehranstalten sind berufsbildende höhere Lehranstalten. Sie gliedern sich in
-- 1. Höhere Lehranstalten für allgemeine Landwirtschaft,
-- 2. Höhere Lehranstalten für alpenländische Landwirtschaft,
+- 1. Höhere Lehranstalten für Landwirtschaft,
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 112/2004)
 - 3. Höhere Lehranstalten für Wein- und Obstbau,
-- 4. Höhere Lehranstalten für Gartenbau (Erwerbsgartenbau, Garten- und Landschaftsgestaltung),
+- 4. Höhere Lehranstalten für Garten- und Landschaftsgestaltung,
+- 4a. Höhere Lehranstalten für Gartenbau,
 - 5. Höhere Lehranstalten für Landtechnik,
-- 6. Höhere Lehranstalten für Milchwirtschaft und Lebensmitteltechnologie,
+- 6. Höhere Lehranstalten für Lebensmittel- und Biotechnologie,
 - 7. Höhere Lehranstalten für Forstwirtschaft (Försterschulen),
 - 8. Höhere Lehranstalten für Land- und Ernährungswirtschaft,
 - 9. Sonderformen der unter Z 1 bis 8 genannten Arten.
@@ -234,11 +235,11 @@ Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalte
 (2) Der gesetzliche Schulerhalter hat Vorsorge zu treffen, daß der praktische Unterricht in Lehreinrichtungen (wie Lehrbetrieb, Lehrhaushalt, Lehrwerkstätte) durchgeführt werden kann.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12118768","since":"1995-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 17","id":"NOR40055270","since":"2004-09-01","amended_by":"BGBl. I Nr. 112/2004"} -->
 
 § 17. Lehrpläne
 (1) In den Lehrplänen der höheren land- und forstwirtschaftlichen Lehranstalten sind als Pflichtgegenstände vorzusehen:
-- a) Religion, Deutsch, eine lebende Fremdsprache, Geschichte und Sozialkunde, Geographie und Wirtschaftskunde, Politische Bildung, Leibesübungen;
+- a) Religion, Deutsch, Lebende Fremdsprache(n), Geschichte, Geographie, Politische Bildung, Leibesübungen;
 - b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen, berufskundlichen, lebenskundlichen und musischen Unterrichtsgegenstände.
 (2) Zur Ergänzung des praktischen Unterrichtes kann in den Lehrplänen zwischen den einzelnen Schulstufen eine Pflichtpraxis bis zum Ausmaß von viereinhalb Monaten vorgesehen werden.
 
