@@ -20,6 +20,13 @@ language_status: "official"
 (2) Jeder Schulstufe hat ein Jahrgang zu entsprechen.
 (3) Die Bestimmung des Abs. 1 gilt nicht für die Sonderformen (§ 18) der höheren land- und forstwirtschaftlichen Lehranstalten.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12118763","since":"1977-09-01","amended_by":"BGBl. Nr. 231/1977"} -->
+
+§ 12. Aufnahmsvoraussetzungen
+(1) Voraussetzung für die Aufnahme in eine höhere land- und forstwirtschaftliche Lehranstalt ist - soweit für Sonderformen nicht anderes bestimmt ist - die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht sowie die erfolgreiche Ablegung einer Aufnahmsprüfung, durch welche die geistige und körperliche Eignung des Schülers für die betreffende Fachrichtung festzustellen ist.
+(2) (Anm: aufgehoben durch Art. II, BGBl. Nr. 231/1977)
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12118767","since":"1967-09-01"} -->
 
