@@ -1017,6 +1017,12 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 52 S)
 (6) Zur Eintreibung des Kostenanteiles ist dem Versicherungsträger die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
 (7) Zahlungen, die auf Grund anderer gesetzlicher Bestimmungen für den Versicherten geleistet werden, sind auf den vom Versicherten zu entrichtenden Kostenanteil anzurechnen.
 
+## § 80a
+<!-- {"label":"§ 80a","id":"NOR40006103","since":"2000-01-01","amended_by":"BGBl. I Nr. 2/2000"} -->
+
+**Leistungen bei mehrfacher Krankenversicherung**
+§ 80a. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den der (die) Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40006105","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
