@@ -231,20 +231,6 @@ ABSCHNITT III.
 **Strafbestimmungen.**
 § 23. Dienstgeber, die den Vorschriften des § 2 Abs. 1, des § 4, des § 5 Abs. 1, 3 und 4, des § 6 Abs. 1 und 2, des § 7 Abs. 1 sowie der §§ 8 und 22 zuwiderhandeln, werden, sofern die Tat nach anderen Vorschriften nicht einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Falle einer Zuwiderhandlung gegen die Vorschrift des § 22 mit einer Geldstrafe bis zu 4000 S oder mit Arrest bis zu 2 Monaten, wobei auch der Versuch strafbar ist und beide Strafen auch nebeneinander verhängt werden können, in allen übrigen Fällen mit einer Geldstrafe bis zu 3000 S oder mit Arrest bis zu 3 Wochen bestraft.
 
-## § 24
-<!-- {"label":"§ 24","id":"NOR12094878","since":"1962-09-01"} -->
-
-**Aufsicht über die Einhaltung der Dienstnehmerschutzvorschriften des Gesetzes.**
-§ 24. (1) Zur Aufsicht über die Einhaltung der durch dieses Bundesgesetz zum Schutze der Dienstnehmer erlassenen Bestimmungen, soweit es sich um in die Hausgemeinschaft aufgenommene Dienstnehmer handelt, ist bei jedem Einigungsamt eine Kommission zu errichten, die aus je einem Vertreter aus dem Kreise der Hausgehilfen (Dienstnehmervertreter) und einem Vertreter aus dem Kreise der Hausfrauen (Dienstgebervertreter) und der erforderlichen Anzahl von Ersatzmitgliedern besteht. Die Mitglieder und die Ersatzmitglieder der Kommission können auch aus dem Kreise der Funktionäre und Angestellten der vorschlagsberechtigten Interessenvertretungen entnommen werden (Abs. 2).
-(2) Die Mitglieder und die Ersatzmitglieder der Kommission werden, soweit es sich um die Dienstnehmervertreter handelt, auf Vorschlag des Österreichischen Arbeiterkammertages im Einvernehmen mit dem Österreichischen Gewerkschaftsbund, soweit es sich um die Dienstgebervertreter handelt, auf Vorschlag der Bundeskammer der gewerblichen Wirtschaft vom Bundesministerium für soziale Verwaltung auf die Dauer von jeweils 5 Jahren bestellt. Wird das Vorschlagsrecht nicht binnen 2 Monaten nach Aufforderung ausgeübt, so ist das Bundesministerium für soziale Verwaltung bei der Bestellung an Vorschläge nicht gebunden.
-(3) Hinsichtlich der Voraussetzungen für die Bestellung als Mitglied oder Ersatzmitglied der Kommission, der Ablehnung der Übernahme oder der Niederlegung des Amtes, der Enthebung vom Amt und der Angelobung sowie der Entschädigung gelten die Bestimmungen der §§ 29 Abs. 4 und 5, 30 und 38a Abs. 1, 2 und 4 des Kollektivvertragsgesetzes, BGBl. Nr. 76/1947, sinngemäß.
-(4) Die Kommission ist vom Vorsitzenden des Einigungsamtes auf Antrag eines Dienstnehmers, der unter die Vorschriften des Abs. 1 fällt, eines Dienstgebers oder einer vorschlagsberechtigten Interessenvertretung (Abs. 2) einzuberufen. Die Kommission ist verhandlungsfähig, wenn je ein Dienstnehmer- und ein Dienstgebervertreter anwesend sind.
-(5) Die Kommission hat zu prüfen, ob eine Verletzung der Dienstnehmerschutzvorschriften dieses Bundesgesetzes vorliegt; ist dies der Fall, so hat sie darauf hinzuwirken, daß der dem Gesetz entsprechende Zustand ehestens hergestellt wird.
-(6) Die Kommission ist befugt, die in Betracht kommenden Dienstgeber und Dienstnehmer über alle Umstände einzuvernehmen, die ihren Wirkungsbereich berühren. Sie kann von den Dienstgebern und von den Dienstnehmern schriftliche Auskünfte verlangen und erforderlichenfalls diese Personen zur Einvernahme vorladen. Die Dienstgeber und die Dienstnehmer sind verpflichtet, der Kommission die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
-(7) Die Mitglieder und Ersatzmitglieder der Kommission sind verpflichtet, über alle ihnen bei der Ausübung ihres Amtes bekanntgewordenen Wahrnehmungen über das Familienleben des Dienstgebers und der Angehörigen seines Hausstandes Verschwiegenheit zu bewahren.
-(8) Die Kanzleigeschäfte der Kommission werden von der Stelle besorgt, der die Erledigung der Kanzleigeschäfte des Einigungsamtes obliegt.
-(9) Die näheren Bestimmungen über die Geschäftsführung der Kommission können durch Verordnung erlassen werden.
-
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12094879","since":"1962-09-01"} -->
 
