@@ -144,10 +144,11 @@ language_status: "official"
 § 12. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40014170","since":"2001-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40023961","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Inkrafttreten**
-§ 13. Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
+§ 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
+(2) § 6 Z 4 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40014171","since":"2001-01-01"} -->
