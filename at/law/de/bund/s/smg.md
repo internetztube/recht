@@ -121,6 +121,17 @@ durch qualifizierte und mit Fragen des Suchtgiftmißbrauchs hinreichend vertraut
 § 12. (1) Ist auf Grund bestimmter Tatsachen anzunehmen, daß eine Person Suchtgift mißbraucht, so hat sie die Bezirksverwaltungsbehörde als Gesundheitsbehörde der Begutachtung durch einen mit Fragen des Suchtgiftmißbrauchs hinreichend vertrauten Arzt, der erforderlichenfalls mit zur selbständigen Berufsausübung berechtigten Angehörigen des klinisch-psychologischen oder psychotherapeutischen Berufes zusammenzuarbeiten hat, zuzuführen. Die Person hat sich den hiefür notwendigen Untersuchungen zu unterziehen.
 (2) Ergibt die Begutachtung, daß eine gesundheitsbezogene Maßnahme gemäß § 11 Abs. 2 notwendig ist, so hat die Bezirksverwaltungsbehörde als Gesundheitsbehörde darauf hinzuwirken, daß sich die Person einer solchen zweckmäßigen, ihr nach den Umständen möglichen und zumutbaren und nicht offenbar aussichtslosen Maßnahme unterzieht. Bei der Wahl der gesundheitsbezogenen Maßnahme ist das Wohl der Person, insbesondere der therapeutische Nutzen der Maßnahme, zu beachten. Dabei sind die Kosten im Verhältnis zum Erfolg bei Wahrung der Qualität der Therapie möglichst gering zu halten. Bei mehreren gleichwertig geeigneten Alternativen ist die ökonomisch günstigste zu wählen.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12142285","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+§ 13. (1) Ist auf Grund bestimmter Tatsachen anzunehmen, daß ein Schüler Suchtgift mißbraucht, so hat ihn der Leiter der Schule einer schulärztlichen Untersuchung zuzuführen. Der schulpsychologische Dienst ist erforderlichenfalls beizuziehen. Ergibt die Untersuchung, daß eine gesundheitsbezogene Maßnahme gemäß § 11 Abs. 2 notwendig ist und ist diese nicht sichergestellt, oder wird vom Schüler, den Eltern oder anderen Erziehungsberechtigten die schulärztliche Untersuchung oder die Konsultierung des schulpsychologischen Dienstes verweigert, so hat der Leiter der Schule anstelle einer Strafanzeige davon die Bezirksverwaltungsbehörde als Gesundheitsbehörde zu verständigen. Schulen im Sinne dieser Bestimmungen sind die öffentlichen und privaten Schulen gemäß Schulorganisationsgesetz, BGBl. Nr. 242/1962, die öffentlichen land- und forstwirtschaftlichen Schulen sowie alle anderen Privatschulen.
+(2) Ergibt
+- 1. die Stellungsuntersuchung bei Wehrpflichtigen oder
+- 2. eine allfällige ärztliche Untersuchung von Frauen bei der Annahme einer freiwilligen Meldung zum Ausbildungsdienst oder
+- 3. eine militärärztliche Untersuchung bei Soldaten, die Präsenz- oder Ausbildungsdienst leisten,
+Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion oder das Heeresgebührenamt oder der Kommandant der militärischen Dienststelle, bei der der Soldat Wehrdienst leistet, an Stelle einer Strafanzeige diesen Umstand der Bezirksverwaltungsbehörde als Gesundheitsbehörde mitzuteilen.
+(3) Die Bezirksverwaltungsbehörde als Gesundheitsbehörde hat in den vorstehend bezeichneten Fällen nach § 12 vorzugehen.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12141023","since":"1998-01-01"} -->
 
@@ -233,6 +244,21 @@ im Hinblick auf Suchtgiftmißbrauch
 - 7. von den ärztlichen Leitern der Krankenanstalten die im Hinblick auf Suchtgiftmißbrauch Suchtkranken mit Ausnahme jener, die sich freiwillig in Anstaltsbehandlung begeben, mit dem vom Bundesministerium für Arbeit, Gesundheit und Soziales herausgegebenen Meldeblatt,
 - 8. von dem eine gerichtliche oder sanitätspolizeiliche Leichenbeschau oder Leichenöffnung vornehmenden Arzt unverzüglich eine Gleichschrift des Totenbeschauscheins sowie des Obduktionsprotokolls oder im Falle einer gerichtlichen Obduktionsanordnung des Gutachtens (§ 129 StPO) samt den Ergebnissen einer chemisch-toxikologischen Untersuchung, wenn der Todesfall in einem unmittelbaren oder mittelbaren kausalen Zusammenhang mit dem Konsum von Suchtmitteln steht.
 (2) Das Bundesministerium für Inneres und das Bundesministerium für Finanzen haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis zum 1. März für das vorausgegangene Kalenderjahr die ihnen im Inland bekanntgewordenen Sicherstellungen von Vorläuferstoffen nach Art und Menge sowie die Methoden der Abzweigung und der unerlaubten Herstellung von Vorläuferstoffen zu melden.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12142286","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+§ 25. (1) Das Bundesministerium für Arbeit, Gesundheit und Soziales darf die ihm gemäß § 24 erstatteten Meldungen und Mitteilungen sowie die sonstigen ihm in Durchführung dieses Bundesgesetzes oder der unmittelbar anzuwendenden Rechtsakte der Europäischen Gemeinschaft über Vorläuferstoffe bekanntgewordenen Daten einschließlich personenbezogener Daten auch im oder für den automationsunterstützten Datenverkehr nur übermitteln an
+- 1. die zur Vollziehung dieses Bundesgesetzes berufenen Behörden und Dienststellen, soweit für diese die Daten im Einzelfall zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden,
+- 2. das Bundesministerium für Landesverteidigung, die zuständigen Militärkommanden und das Heeresgebührenamt, soweit für diese die Daten im Einzelfall zur Feststellung der Eignung eines Wehrpflichtigen oder einer Frau zum Wehrdienst und ihrer Dienstfähigkeit während des Präsenz- oder Ausbildungsdienstes erforderlich sind,
+- 3. das Bundesministerium für Inneres, soweit für dieses die Daten im Einzelfall zur Feststellung der Eignung eines Zivildienstpflichtigen zur Leistung des Zivildienstes und seiner Dienstfähigkeit erforderlich sind,
+- 4. das Bundesministerium für Unterricht und kulturelle Angelegenheiten und die sonst zuständigen Schulbehörden, soweit für diese die Daten im Einzelfall zur Feststellung der gesundheitlichen Eignung zum Schulbesuch erforderlich sind,
+- 5. den Landeshauptmann und das Bundesministerium für wirtschaftliche Angelegenheiten, soweit für diese die Daten im Einzelfall zur Vollziehung der gewerberechtlichen Vorschriften erforderlich sind.
+(2) Das Bundesministerium für Arbeit, Gesundheit und Soziales darf die ihm gemäß § 24 erstatteten Meldungen und Mitteilungen sowie die sonstigen ihm in Durchführung dieses Bundesgesetzes oder der unmittelbar anzuwendenden Rechtsakte der Europäischen Gemeinschaft über Vorläuferstoffe bekanntgewordenen Daten auch im oder für den automationsunterstützten Datenverkehr, jedoch nur
+anonymisiert, übermitteln an
+- 1. den Generalsekretär, den Suchtgiftkontrollrat und die Suchtgiftkommission der Vereinten Nationen sowie die Kommission der Europäischen Gemeinschaft, soweit es nach den in internationalen Übereinkommen oder Rechtsakten der Europäischen Gemeinschaft ausdrücklich festgelegten Verpflichtungen geboten ist,
+- 2. die Europäische Beobachtungsstelle für Drogen und Drogensucht.
+(3) Eine Übermittlung von gemäß Abs. 1 erhaltenen Daten durch die im Abs. 1 Z 1 bis 5 genannten Stellen an Dritte ist unzulässig, soweit sich aus bundesgesetzlichen Vorschriften nicht anderes ergibt.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12141035","since":"1998-01-01"} -->
