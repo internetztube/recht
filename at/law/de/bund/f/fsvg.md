@@ -95,7 +95,7 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 <!-- {"label":"§ 8","id":"NOR12116139","since":"1998-01-01","amended_by":"BGBl. I Nr. 141/1998"} -->
 
 **Beiträge in der Pensionsversicherung**
-§ 8. Als Beitrag zur Pensionsversicherung haben für die Dauer der Versicherung die Pflichtversicherten und die Weiterversicherten 20 vH der Beitragsgrundlage zu leisten.
+§ 8. Als Beitrag zur Pensionsversicherung haben für die Dauer der Versicherung die Pflichtversicherten und die Weiterversicherten 20 vH der Beitragsgrundlage zu leisten. § 33 Abs. 9 GSVG ist mit der Maßgabe anzuwenden, daß der vom Weiterversicherten selbst zu tragende Beitragsteil 10,25% der Beitragsgrundlage beträgt und der aus Mitteln des Bundes zu tragende Beitragsteil 9,75% der Beitragsgrundlage.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12098445","since":"1979-01-01"} -->
@@ -123,17 +123,6 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 
 **Gebarungsaufzeichnungen**
 § 15. Unbeschadet der Bestimmungen des § 216 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft getrennte Aufzeichnungen über die Gebarung der in der Krankenversicherung und Pensionsversicherung nach diesem Bundesgesetz pflichtversicherten Personen für jede der im § 2 bezeichneten Gruppen zu führen.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR12098452","since":"1986-01-01"} -->
-
-**Abschnitt III**
-**ÜBERGANGSBESTIMMUNGEN**
-**Befreiung von der Pflichtversicherung in der Pensionsversicherung**
-§ 16. Personen, die im Zeitpunkt des Inkrafttretens einer Verordnung nach § 2 Abs. 2 die Voraussetzungen für die Pflichtversicherung in der Pensionsversicherung erfüllen und die in diesem Zeitpunkt
-1. das 50. Lebensjahr vollendet haben oder
-2. nach dem Allgemeinen Sozialversicherungsgesetz in der Pensionsversicherung weiterversichert sind bzw. als weiterversichert gelten,
-sind von der Pflichtversicherung in der Pensionsversicherung nach § 2 auf Antrag zu befreien, in den Fällen der Z. 2 für die Dauer der bestehenden Weiterversicherung, wenn dieser Antrag innerhalb eines Jahres nach dem Zeitpunkt der Einbeziehung bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft gestellt wird. Die Befreiung gilt rückwirkend ab dem Zeitpunkt der Einbeziehung. Die Entscheidung über den Befreiungsantrag obliegt der Sozialversicherungsanstalt der gewerblichen Wirtschaft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12098453","since":"1998-01-01"} -->
