@@ -341,13 +341,6 @@ language_status: "official"
 
 § 58. Ist die Verfügung getroffen, daß eine der zusammengehörigen Strafsachen abgesondert zur Hauptverhandlung gebracht oder daß gegen einen der Beschuldigten die Voruntersuchung abgesondert geführt werde, so kann die ausgeschiedene Strafsache an das Gericht abgegeben werden, das für sie, abgesehen vom Zusammentreffen mit anderen Strafsachen, zuständig wäre.
 
-## § 59
-<!-- {"label":"§ 59","id":"NOR12030357","since":"1975-12-31"} -->
-
-§ 59. (1) Wenn ein Beschuldigter an eine ausländische Behörde auszuliefern ist, steht die Beurteilung und die Verhandlung mit dieser Behörde dem Gerichtshof erster Instanz zu, in dessen Bezirke der Auszuliefernde seinen Wohnsitz oder Aufenthaltsort hat, und in Ermangelung eines solchen dem Gerichtshof, in dessen Bezirk er betreten wird. Auf ein solches Verlangen der Auslieferung oder auf erlassene Steckbriefe ist zwar gegen das Entweichen des Beschuldigten die nötige Vorkehrung zu treffen; auf seine Auslieferung aber hat die Ratskammer nach Vernehmung des Staatsanwaltes nur dann beim Gerichtshofe zweiter Instanz anzutragen, wenn von der die Auslieferung verlangenden Behörde sogleich oder in einem angemessenen Zeitraume solche Beweise oder Verdachtsgründe beigebracht werden, über die sich der Beschuldigte bei seiner Vernehmung nicht auf der Stelle auszuweisen vermag Der Gerichtshof zweiter Instanz hat seinen nach Anhörung des Oberstaatsanwaltes gefaßten Beschluß jederzeit vorläufig dem Bundesministerium für Justiz zur Genehmigung vorzulegen.
-(2) Keinesfalls darf ein österreichischer Staatsbürger an eine ausländische Behörde ausgeliefert werden. (BGBl. Nr. 423/1974, Art. I Z. 19)
-(3) Liegen hinreichende Gründe für die Annahme vor, daß jemand im Ausland eine der Auslieferung unterliegende strafbare Handlung begangen hat, so ist vorläufig die nötige Vorkehrung gegen sein Entweichen zu treffen und dem Bundesministerium für Justiz zu berichten. Der Auslieferung unterliegt eine strafbare Handlung, soweit sich aus zwischenstaatlichen Vereinbarungen nichts anderes ergibt, insbesondere nur dann, wenn sie vorsätzlich begangen und mit mehr als einjähriger Freiheitsstrafe bedroht ist. (BGBl. Nr. 423/1974, Art. I Z. 19)
-
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12030358","since":"1975-12-31"} -->
 
@@ -931,11 +924,6 @@ language_status: "official"
 <!-- {"label":"§ 156","id":"NOR12030458","since":"1975-12-31"} -->
 
 § 156. Ist der Aufenthaltsort eines Zeugen außerhalb des Sprengels des am Sitze des Untersuchungsrichters befindlichen Bezirksgerichtes gelegen, so ist die Vernehmung in der Regel durch das Bezirksgericht zu veranlassen, in dessen Bezirk sich der Zeuge befindet. Hält jedoch der Untersuchungsrichter es zur Erlangung einer erschöpfenden Aussage oder zur Beschleunigung der Sache für notwendig, den Zeugen selbst zu vernehmen, so kann er ihn unmittelbar oder durch das Bezirksgericht, dem der Zeuge untersteht, zum persönlichen Erscheinen vorladen. Ist die Stellung des Zeugen vor den Untersuchungsrichter mit zu großen Schwierigkeiten oder mit zu großen Kosten verbunden, so kann er ihn an dessen Aufenthaltsort auch selbst vernehmen, hat jedoch, wenn dieser nicht im Sprengel des Gerichtshofes liegt, dem er angehört, den zuständigen Gerichtshof davon gleichzeitig zu benachrichtigen.
-
-## § 157
-<!-- {"label":"§ 157","id":"NOR12030459","since":"1975-12-31"} -->
-
-§ 157. Sind Zeugen zu vernehmen, die sich außerhalb des Gebietes der Republik Österreich befinden, so ist in der Regel um deren Vernehmung der zuständige fremde Richter zu ersuchen. Diesem sind die Gegenstände und Fragen mitzuteilen, worüber die Vernehmung stattzufinden hat; zugleich ist das Ersuchen zu stellen, nach Beschaffenheit der Umstände die Vernehmung auch auf solche Fragepunkte auszudehnen, die sich aus dem Inhalte der vom Zeugen abgelegten Aussage ergeben werden. Stellt sich aber das persönliche Erscheinen eines solchen Zeugen vor dem Strafgericht als notwendig dar, so ist, wenn der Zeuge sich nicht freiwillig einfindet, darüber dem Bundesministerium für Justiz Bericht zu erstatten.
 
 ## § 158
 <!-- {"label":"§ 158","id":"NOR12030460","since":"1975-12-31"} -->
@@ -2436,6 +2424,15 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 <!-- {"label":"§ 420","id":"NOR12030752","since":"1975-12-31"} -->
 
 § 420. Das sichere Geleit äußert seine Wirkung nur in Beziehung auf das Verbrechen oder Vergehen, für das es erteilt ist. Es verliert seine Wirkung, wenn der Beschuldigte auf eine an ihn ergangene Vorladung ohne genügende Rechtfertigung ausbleibt, wenn er Anstalten zur Flucht macht, wenn er sich der Fortsetzung der Untersuchung durch die Flucht oder durch Verbergen seines Aufenthaltes entzieht oder wenn er eine der Bedingungen nicht erfüllt, unter denen ihm das sichere Geleit erteilt worden ist.
+
+## § 421
+<!-- {"label":"§ 421","id":"NOR12030753","since":"1980-07-01"} -->
+
+**II. Verfahren gegen Abwesende und Flüchtige nach dem Schlusse der Voruntersuchung**
+§ 421. (1) Erhebt am Schlusse der Voruntersuchung der Ankläger die Anklage wegen eines Verbrechens oder Vergehens gegen einen Beschuldigten, dessen Aufenthaltsort unbekannt ist oder nicht in der Republik Österreich liegt, so ist die Anklageschrift dem hiefür zu bestellenden Verteidiger zuzustellen; dieser ist berechtigt, binnen vierzehn Tagen nach dieser Zustellung den Einspruch zu erheben. Im übrigen sind die Bestimmungen des XVI. Hauptstückes auch in diesem Fall anzuwenden.
+(2) Die rechtskräftig gewordene Versetzung in den Anklagestand ist zu veröffentlichen, und zwar, wenn es sich um ein Verbrechen handelt, in Form eines Steckbriefes.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 529/1979)
+(4) Wenn der Angeklagte später sich stellt oder ergriffen wird, ist ihm die Anklageschrift und das über den Einspruch ergangene Erkenntnis mitzuteilen. Ist die Versetzung in den Anklagestand bereits rechtskräftig geworden und gibt der Angeklagte zu seiner Verteidigung Umstände an, deren Erhebung er verlangt, so ist nach Vorschrift des § 224 vorzugehen.
 
 ## § 422
 <!-- {"label":"§ 422","id":"NOR12030754","since":"1975-12-31"} -->
