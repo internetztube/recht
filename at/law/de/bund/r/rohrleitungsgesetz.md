@@ -37,11 +37,11 @@ befinden.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 121/2000)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12070983","since":"1976-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40025749","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Erforderliche Bewilligungen**
 § 3. (1) Für die Ausübung der in § 1 genannten Tätigkeit ist, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, eine Konzession erforderlich.
-(2) Für die Errichtung und die Inbetriebnahme der Rohrleitungsanlage ist eine Genehmigung zur Errichtung und eine Betriebsaufnahmebewilligung erforderlich. Das gleiche gilt für Änderungen und Erweiterungen der Rohrleitungsanlage, soweit diese über den Rahmen der hiefür erteilten Genehmigung oder Betriebsaufnahmebewilligung hinausgehen.
+(2) Für die Errichtung und die Inbetriebnahme der Rohrleitungsanlage ist eine Genehmigung zur Errichtung und Inbetriebnahme erforderlich. Das gleiche gilt für Änderungen und Erweiterungen der Rohrleitungsanlage, soweit diese über den Rahmen der hiefür erteilten Genehmigung zur Errichtung und Inbetriebnahme hinausgehen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12070984","since":"1976-01-01"} -->
@@ -84,23 +84,18 @@ befinden.
 (7) Über sonstige Streitigkeiten aus der erweiterten Nutzung ist im streitigen Verfahren zu entscheiden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12070988","since":"1976-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40025750","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Vorarbeiten**
-§ 7. (1) Vorarbeiten zur Ausarbeitung des Projektes einer Rohrleitungsanlage, durch welche die Rechte Dritter berührt werden, bedürfen einer Bewilligung der Behörde, sofern eine Einigung nicht zustande kommt. Dem Antrag auf Erteilung der Bewilligung ist ein Plan des Vorhabens anzuschließen.
-(2) Die Bewilligung ist zu erteilen, wenn
-- 1. das Projekt der Rohrleitungsanlage voraussichtlich im öffentlichen Interesse gelegen ist und
-- 2. der Antragsteller die plan- und vorschriftsgemäße Durchführung der Vorarbeiten glaubhaft macht.
-(3) Die Bewilligung darf nur befristet und für ein bestimmtes Gebiet erteilt werden; die Frist kann verlängert werden, wenn nicht vom Einschreiter verschuldete Hindernisse der Durchführung der Vorarbeiten innerhalb des von der Behörde bestimmten Zeitraumes entgegenstehen.
-(4) Durch die Bewilligung erhält der Antragsteller das Recht, fremde Grundstücke zu betreten und auf ihnen die zur Vorbereitung des Projektes der Anlage erforderlichen Untersuchungen und Arbeiten unter möglichster Schonung fremder Rechte vorzunehmen. Der Bewilligungsinhaber hat die Eigentümer der Grundstücke nachweislich mindestens zwei Wochen vor der beabsichtigten Ausübung des durch die Bewilligung erworbenen Rechtes durch Anschlag an der Amtstafel der Ortsgemeinde oder in sonst ortsüblicher Weise zu verständigen. Die Ortsgemeinde ist verpflichtet, diesen Anschlag zu gestatten.
-(5) Der Bewilligungsinhaber hat für alle verursachten Vermögensnachteile Entschädigung zu leisten. Ansprüche können bis drei Monate nach dem Tag geltend gemacht werden, an dem der Bewilligungsinhaber den Betroffenen die Beendigung der Vorarbeiten nachweislich bekanntgegeben hat.
-(6) Durch die Bewilligung zur Durchführung von Vorarbeiten vor Konzessionserteilung erhält der Bewilligungsinhaber keinen Anspruch auf die Erteilung der Konzession.
+§ 7. (1) Zur Durchführung von Vorarbeiten zur Ausarbeitung des Projektes einer Rohrleitungsanlage ist der Projektersteller berechtigt, fremde Grundstücke zu betreten und auf ihnen die zur Vorbereitung des Projektes der Anlage erforderlichen Untersuchungen und Arbeiten unter möglichster Schonung fremder Rechte vorzunehmen.
+(2) Der Projektersteller hat die Eigentümer oder die Nutzungsberechtigten der betroffenen Grundstücke mindestens vier Wochen vorher vom beabsichtigten Beginn der Vorarbeiten nachweislich zu verständigen.
+(3) Der Projektersteller hat für alle verursachten Vermögensnachteile Entschädigung zu leisten. Ansprüche können bis drei Monate nach dem Tag geltend gemacht werden, an dem der Projektersteller den Betroffenen die Beendigung der Vorarbeiten nachweislich bekannt gegeben hat.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12070989","since":"1976-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40025751","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Konzessionserteilungsverfahren**
-§ 8. (1) Um die Erteilung der Konzession ist bei der Behörde unter Hinweis auf eine allfällige Bewilligung von Vorarbeiten (§ 7) anzusuchen. Dem Ansuchen sind eine allgemeine Darstellung des Vorhabens unter Angabe der beabsichtigten grundsätzlichen Trassenführung und allfälliger Anschlußstellen sowie der beabsichtigten Durchsatzkapazität, ferner ein Bau- und Betriebsprogramm sowie eine Wirtschaftlichkeitsberechnung anzuschließen. Im Ansuchen ist glaubhaft zu machen, daß der Konzessionswerber wirtschaftlich in der Lage ist, die Rohrleitungsanlage zu errichten, zu betreiben und zu erhalten.
+§ 8. (1) Um die Erteilung der Konzession ist bei der Behörde anzusuchen. Dem Ansuchen sind eine allgemeine Darstellung des Vorhabens unter Angabe der beabsichtigten grundsätzlichen Trassenführung und allfälliger Anschlußstellen sowie der beabsichtigten Durchsatzkapazität, ferner ein Bau- und Betriebsprogramm sowie eine Wirtschaftlichkeitsberechnung anzuschließen. Im Ansuchen ist glaubhaft zu machen, daß der Konzessionswerber wirtschaftlich in der Lage ist, die Rohrleitungsanlage zu errichten, zu betreiben und zu erhalten.
 (2) Vor Erteilung der Konzession sind jedenfalls binnen einer von der Behörde festzusetzenden angemessenen Frist anzuhören:
 - 1. der Bundeskanzler,
 - 2. der Bundesminister für Land- und Forstwirtschaft,
@@ -152,10 +147,10 @@ befinden.
 - 3. der schädigende Vorgang durch Krieg, ein kriegerisches Unternehmen, Bürgerkrieg, Aufruhr, Aufstand oder Terroranschlag verursacht worden ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12089323","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 13","id":"NOR40025752","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Haftpflichtversicherung**
-§ 13. (1) Die Erteilung einer Betriebsaufnahmebewilligung ist vom Abschluß einer Haftpflichtversicherung abhängig, mit der die im § 10 bestimmte Haftpflicht nach Maßgabe des Betriebsumfanges und der Betriebsgefahr bis zu den im § 11 festgesetzten Haftungshöchstgrenzen voll gedeckt ist. Die Versicherung muß jedoch einen Schaden durch höhere Gewalt (§ 9 EKHG) nicht decken.
+§ 13. (1) Der Inhaber einer Konzession gemäß § 3 und der Inhaber eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, sind spätestens bis zur Inbetriebnahme der Rohrleitungsanlage zum Abschluss einer Haftpflichtversicherung verpflichtet, mit der die im § 10 bestimmte Haftpflicht nach Maßgabe des Betriebsumfanges und der Betriebsgefahr bis zu den im § 11 festgesetzten Haftungshöchstgrenzen voll gedeckt ist. Die Versicherung muss jedoch einen Schaden durch höhere Gewalt (§ 9 EKHG) nicht decken.
 (2) Die Versicherung ist bei einem zum Betrieb dieses Versicherungszweigs in Österreich berechtigten Versicherer abzuschließen; darauf muß österreichisches Recht anzuwenden sein. Der Versicherer hat die Versicherungsbedingungen der Versicherungsaufsichtsbehörde vor ihrer Verwendung mitzuteilen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 140/1997)
 (4) Das Versicherungsunternehmen hat der Behörde den Abschluß der Versicherung sowie jeden Umstand, der das Nichtbestehen oder die Beendigung der vorgeschriebenen Haftpflichtversicherung zur Folge hat, anzuzeigen.
@@ -168,6 +163,14 @@ befinden.
 **Verpflichtungen des Inhabers einer Konzession gemäß § 3 und des Inhabers eines Unternehmens, welches unter die Ausnahmebestimmungen des § 4 fällt**
 § 14. Der Inhaber einer Konzession gemäß § 3 und der Inhaber eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, sind verpflichtet, die Rohrleitungsanlagen nach den von der Wissenschaft und der Praxis jeweils anerkannten Regeln der Technik zu errichten, zu erhalten und entsprechend zu betreiben.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40025753","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
+
+**Eigenüberwachung**
+§ 14a. (1) Der Inhaber einer Konzession gemäß § 3 und der Inhaber eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, sind verpflichtet, regelmäßig wiederkehrend in einem Zeitraum von jeweils zehn Jahren, gerechnet ab ihrer Inbetriebnahme, durch eine akkreditierte Stelle im Rahmen ihres fachlichen Umfanges ein Gutachten über den Zustand der gesamten Rohrleitungsanlage, insbesondere darüber, ob sie den Bestimmungen dieses Bundesgesetzes, den auf Grund dieses Bundesgesetzes ergangenen Verordnungen, den nach diesem Bundesgesetz ergangenen Bescheiden und den im § 43 Abs. 2 genannten Genehmigungen oder Bewilligungen noch entspricht, erstellen zu lassen.
+(2) Der Inhaber einer Konzession gemäß § 3 und der Inhaber eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, haben das erstellte Gutachten bis zur nächsten Gutachtenserstellung aufzubewahren. Der Behörde ist eine Zweitschrift oder Ablichtung des Gutachtens vorzulegen.
+(3) Sind in dem Gutachten Mängel festgehalten, die die akkreditierte Stelle bei der Begutachtung festgestellt hat, so hat der Inhaber einer Konzession gemäß § 3 und der Inhaber eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, innerhalb angemessener Frist eine Darstellung der zur Mängelbehebung getroffenen Maßnahmen der Behörde zu übermitteln.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12070996","since":"1976-01-01"} -->
 
@@ -177,10 +180,11 @@ befinden.
 (3) Die Bestellung des verantwortlichen Betriebsleiters und seines Stellvertreters bedarf der Genehmigung der Behörde, die zu erteilen ist, wenn weder hinsichtlich der Zuverlässigkeit noch der fachlichen Befähigung Bedenken bestehen. Wenn sich solche in der Folgezeit ergeben, ist sie zu widerrufen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12070997","since":"1976-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40025754","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Verordnungsermächtigung**
-§ 16. Der Bundesminister für Verkehr kann verordnen, wie den im § 14 und § 15 aufgestellten Verpflichtungen entsprochen wird. Er kann hiebei auch ÖNormen für verbindlich erklären. Eine solche Verordnung entbindet die Behörde nicht von der Verpflichtung, bei Durchführung der in den §§ 8, 17 bis 21 geregelten Verfahren, allenfalls im Hinblick auf § 22 erforderliche weitere Bedingungen und Auflagen vorzuschreiben. Die Verordnung kann zum Gegenstand haben:
+§ 16. Der Bundesminister für Verkehr, Innovation und Technologie kann verordnen, wie den im § 14, § 14a, und § 15 aufgestellten Verpflichtungen entsprochen wird. Er kann hiebei auch Önormen, falls solche nicht existieren auch gleichartige Normen anderer Staaten, für verbindlich erklären. Eine solche Verordnung entbindet die Behörde nicht von der Verpflichtung, bei Durchführung der in den §§ 8, 17 bis 20 geregelten Verfahren, allenfalls im Hinblick auf § 22 erforderliche weitere Bedingungen und Auflagen vorzuschreiben.
+Die Verordnung kann zum Gegenstand haben:
 - 1. Regelungen über die technischen Voraussetzungen und Anforderungen an die Errichtung der Rohrleitungen, der sonstigen Anlagen und Betriebsmittel.
 - 2. Regelungen zur technischen Abwicklung eines geordneten und sicheren Betriebes der Rohrleitungen, der sonstigen Anlagen und der Betriebsmittel.
 - 3. Regelungen über die zur ordnungsgemäßen Erhaltung der Rohrleitung, sonstigen Anlagen und Betriebsmittel notwendigen technischen Maßnahmen.
@@ -188,18 +192,18 @@ befinden.
 - 5. Regelungen zur Gewährleistung des ungestörten Betriebes anderer Unternehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12070998","since":"1976-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40025755","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
-**Genehmigung zur Errichtung der Rohrleitungsanlage und Betriebsaufnahmebewilligung**
-§ 17. (1) Für die Errichtung und die Inbetriebnahme der Rohrleitungsanlage ist eine Genehmigung zur Errichtung und eine Betriebsaufnahmebewilligung erforderlich. Das gleiche gilt für Änderungen und Erweiterungen im Sinne des § 2 Abs. 2 und 3, soweit diese über den Rahmen der erteilten Genehmigung zur Errichtung oder Betriebsaufnahmebewilligung hinausgehen.
-(2) Können solche Änderungen und Erweiterungen Nachteile, Gefährdungen oder Belästigungen, wie sie im § 20 Abs. 2 genannt sind, hervorrufen, so bedarf es jedenfalls einer Genehmigung zur Errichtung der Rohrleitungsanlage und einer Betriebsaufnahmebewilligung.
-(3) Um die Genehmigung zur Errichtung der Rohrleitungsanlage und um die Betriebsaufnahmebewilligung ist bei der Behörde anzusuchen.
+**Genehmigung zur Errichtung und Inbetriebnahme**
+§ 17. (1) Für die Errichtung und die Inbetriebnahme der Rohrleitungsanlage ist eine Genehmigung zur Errichtung und Inbetriebnahme erforderlich. Das Gleiche gilt für Änderungen und Erweiterungen im Sinne des § 2 Abs. 2 und 3, soweit diese über den Rahmen der erteilten Genehmigung zur Errichtung und Inbetriebnahme hinausgehen.
+(2) Können solche Änderungen und Erweiterungen Nachteile, Gefährdungen oder Belästigungen, wie sie im § 20 Abs. 2 genannt sind, hervorrufen, so bedarf es jedenfalls einer Genehmigung zur Errichtung und Inbetriebnahme der Rohrleitungsanlage.
+(3) Um die Genehmigung zur Errichtung und Inbetriebnahme der Rohrleitungsanlage ist bei der Behörde anzusuchen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12070999","since":"1976-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40025756","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Technischer Bauentwurf**
-§ 18. (1) Der Genehmigungswerber hat der Behörde gleichzeitig mit dem Ansuchen um Genehmigung zur Errichtung der Rohrleitungsanlage einen technischen Bauentwurf vorzulegen.
+§ 18. (1) Der Genehmigungswerber hat der Behörde gleichzeitig mit dem Ansuchen um Genehmigung zur Errichtung und Inbetriebnahme der Rohrleitungsanlage einen technischen Bauentwurf vorzulegen.
 (2) Der technische Bauentwurf hat zu enthalten:
 - 1. einen technischen Bericht mit genauen Angaben über die Trassenführung und die allfälligen Anschlußstellen;
 - 2. ein Bauprogramm über die vorgesehenen Bauweisen; ein Betriebsprogramm mit Angaben über die Natur der zu befördernden Güter; die vorgesehenen Betriebssicherheitsgrenzen und die sich daraus ergebende maximale Durchsatzkapazität sowie die beabsichtigten Sicherheitsmaßnahmen;
@@ -208,50 +212,49 @@ befinden.
 - 5. ein Verzeichnis der Wasserberechtigten mit Namen und Anschriften;
 - 6. ein Verzeichnis der Bergbauberechtigungen, die im Bereich der Rohrleitungstrasse bestehen;
 - 7. ein Verzeichnis der betroffenen Leitungsrechte nach den Starkstromwegegesetzen und dem Telegraphenwegegesetz, BGBl. Nr. 435/1929.
-(3) Ist der der Behörde vorgelegte technische Bauentwurf wegen Planungsmängel oder Unvollständigkeit der Unterlagen zur Ausführung nicht geeignet, so hat die Behörde mit Bescheid die Verbesserung des Entwurfes binnen einer gleichzeitig zu bestimmenden Frist mit der Wirkung aufzutragen, daß nach fruchtlosem Ablauf dieser Frist das Ansuchen um Genehmigung als zurückgezogen gilt. § 13 Abs. 3 AVG bleibt unberührt.
-(4) Die Behörde kann bei genehmigungspflichtigen Erweiterungen und Änderungen der Rohrleitungsanlage von der Beibringung einzelner im Abs. 2 angeführten Angaben und Unterlagen absehen, sofern diese für das Bewilligungsverfahren nicht erforderlich sind.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 151/2001)
+(4) Die Behörde kann bei genehmigungspflichtigen Erweiterungen und Änderungen der Rohrleitungsanlage, bei genehmigungspflichtiger Wiederaufnahme eines unterbrochenen Betriebes einer Rohrleitungsanlage (§ 32) und genehmigungspflichtiger Wiederaufnahme eines eingestellten Betriebes einer Rohrleitungsanlage (§ 33 Abs. 3) von der Beibringung einzelner im Abs. 2 angeführten Angaben und Unterlagen absehen, sofern diese für das Genehmigungsverfahren nicht erforderlich sind.
 (5) Der Genehmigungswerber haftet für die Beeinträchtigung von Sachen und Privatrechten solcher Parteien, die von der mündlichen Verhandlung nicht persönlich verständigt wurden, weil sie der Behörde entgegen der Vorschrift des Abs. 2 Z. 3 bis 7 nicht bekanntgegeben worden sind und ohne ihr Verschulden außerstande waren, ihre Einwendungen rechtzeitig geltend zu machen.
 (6) Der Bundesminister für Verkehr kann verordnen, in welchem Umfang und wie die im Abs. 2 angeführten Unterlagen beigebracht werden müssen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12071000","since":"1976-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40025757","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Mündliche Verhandlung**
-§ 19. (1) Ist der technische Bauentwurf als Grundlage des Genehmigungsverfahrens geeignet, so hat die Behörde eine mündliche Verhandlung anzuordnen. Zeit und Ort der mündlichen Verhandlung sind durch Anschlag in den Gemeinden, deren Gebiet durch die geplante Rohrleitung berührt wird, und – sofern es zur Verständigung der Beteiligten erforderlich ist – auch durch einmalige Einschaltung in für amtliche Kundmachungen bestimmte Zeitungen zu verlautbaren. Die in den Verzeichnissen gemäß § 18 Abs. 2 Z. 3 bis 7 der Behörde bekanntzugebenden Betroffenen sind persönlich von der mündlichen Verhandlung zu verständigen. Der das einzelne Gemeindegebiet betreffende Teil des technischen Bauentwurfes, den der Genehmigungswerber der Behörde zur Verfügung zu stellen hat, ist durch mindestens zwei Wochen vor der mündlichen Verhandlung in der jeweiligen Gemeinde zur allgemeinen Einsicht aufzulegen.
-(2) Die Gemeinden, in deren Bereich eine Rohrleitungsanlage errichtet werden soll, sind anzuhören. Die Ausübung dieses Anhörungsrechtes ist eine Angelegenheit des eigenen Wirkungsbereiches der Gemeinden.
-(3) Soweit öffentliche Interessen berührt werden, sind die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören.
-(4) Im übrigen hat die Behörde dahin zu wirken, daß die nach anderen bundes- und landesrechtlichen Vorschriften erforderlichen Amtshandlungen möglichst gleichzeitig mit den Amtshandlungen nach den Bestimmungen dieses Bundesgesetzes vorgenommen werden.
+§ 19. Beraumt die Behörde eine mündliche Verhandlung an, so sind Zeit und Ort der mündlichen Verhandlung durch Anschlag in den Gemeinden, deren Gebiet durch die geplante Rohrleitung berührt wird, und auch durch einmalige Einschaltung in für amtliche Kundmachungen bestimmte Zeitungen zu verlautbaren. Die in den Verzeichnissen gemäß § 18 Abs. 2 Z 3 bis 7 der Behörde bekannt zu gebenden Betroffenen sind persönlich von der mündlichen Verhandlung zu verständigen. Der das einzelne Gemeindegebiet betreffende Teil des technischen Bauentwurfes, den der Genehmigungswerber der Behörde zur Verfügung zu stellen hat, ist durch mindestens zwei Wochen vor der mündlichen Verhandlung in der jeweiligen Gemeinde zur allgemeinen Einsicht aufzulegen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12071001","since":"1976-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40025758","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
-**Bescheid, mit dem die Genehmigung zur Errichtung der Anlage erteilt wird**
-§ 20. (1) Ist der technische Bauentwurf (§ 18) vom technischen Standpunkt unter Bedachtnahme auf die in den §§ 14 und 25 aufgestellten Verpflichtungen des Betriebsinhabers und die allenfalls auf Grund des § 16 erlassenen Verordnungen zur Ausführung geeignet, so hat die Behörde die Genehmigung zur Errichtung der Rohrleitungsanlage zu erteilen.
-(2) Die Behörde hat die Errichtung der Rohrleitungsanlage mit Auflagen zu genehmigen, die zur Vermeidung von Gefährdungen des Lebens oder der Gesundheit von Menschen überhaupt, von Gefährdungen oder Belästigungen der Nachbarschaft durch gesundheitsschädliche Einflüsse, durch die Sicherheit bedrohende Betriebsarten, durch üblen Geruch oder durch Lärm, Staub oder Erschütterung zur Vermeidung von Gefährdungen des Verkehrs oder von Sachbeschädigungen und zur Wahrung der elektrotechnischen Sicherheit sowie zur Vermeidung von Gefährdungen der öffentlichen Energieversorgung geboten sind. Des weiteren können auch solche Auflagen vorgeschrieben werden, die gewährleisten, daß die Errichtung und der Betrieb der Rohrleitungsanlage keine Verunreinigung der ober- und unterirdischen Gewässer und der Luft, keine Beeinträchtigung der Wasseranlagen sowie keine vermeidbare Verschlechterung der physikalischen und biologischen Beschaffenheit der Grundstücke sowie keine Beeinträchtigung der militärischen Interessen der Landesverteidigung zur Folge haben.
+**Bescheid, mit dem die Genehmigung zur Errichtung und Inbetriebnahme der Anlage erteilt wird**
+§ 20. (1) Ist der technische Bauentwurf (§ 18) vom technischen Standpunkt unter Bedachtnahme auf die in den §§ 14 und 25 aufgestellten Verpflichtungen des Betriebsinhabers und die allenfalls auf Grund des § 16 erlassenen Verordnungen zur Ausführung geeignet, so hat die Behörde die Genehmigung zur Errichtung und Inbetriebnahme der Rohrleitungsanlage zu erteilen.
+(2) Die Behörde hat die Errichtung und die Inbetriebnahme der Rohrleitungsanlage mit Auflagen zu genehmigen, die geboten sind:
+- 1. zur Vermeidung von Gefährdungen des Lebens oder der Gesundheit von Menschen überhaupt;
+- 2. zur Vermeidung von Gefährdungen oder Belästigungen der Nachbarschaft durch gesundheitsschädliche Einflüsse, durch die Sicherheit bedrohende Betriebsarten, durch üblen Geruch oder durch Lärm, Staub oder Erschütterungen;
+- 3. zur Vermeidung von Sachbeschädigungen.
+Des weiteren können auch solche Auflagen vorgeschrieben werden, die gewährleisten, daß die Errichtung und der Betrieb der Rohrleitungsanlage keine Verunreinigung der ober- und unterirdischen Gewässer und der Luft, keine Beeinträchtigung der Wasseranlagen sowie keine vermeidbare Verschlechterung der physikalischen und biologischen Beschaffenheit der Grundstücke sowie keine Beeinträchtigung der militärischen Interessen der Landesverteidigung zur Folge haben.
 (3) Ob Belästigungen des Nachbarn im Sinne des Abs. 2 zumutbar sind, ist nach den Maßstäben eines gesunden, normal empfindenden Menschen und auf Grund der örtlichen Verhältnisse zu beurteilen. Hiebei sind auch die für die Widmung der Liegenschaften maßgebenden Vorschriften zu berücksichtigen.
 (4) Einwendungen zivilrechtlicher Natur sind auf den Zivilrechtsweg zu verweisen.
-(5) Einwendungen, die eine Verletzung subjektiver öffentlicher Rechte zum Inhalt haben, sind abzuweisen, wenn der durch die Genehmigung zur Errichtung der Rohrleitungsanlage entstehende Vorteil für die Öffentlichkeit größer ist als der Nachteil, welcher der Partei durch die Bewilligung des Vorhabens erwächst.
+(5) Einwendungen, die eine Verletzung subjektiver öffentlicher Rechte zum Inhalt haben, sind abzuweisen, wenn der durch die Genehmigung zur Errichtung und Inbetriebnahme der Rohrleitungsanlage entstehende Vorteil für die Öffentlichkeit größer ist als der Nachteil, welcher der Partei durch die Bewilligung des Vorhabens erwächst.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12071002","since":"1976-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40025759","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
-**Betriebsaufnahmebewilligung**
-§ 21. Rohrleitungsanlagen dürfen nur betrieben werden, wenn die Behörde nach Überprüfung, nötigenfalls nach Erprobung der Anlagen, die Betriebsaufnahmebewilligung erteilt hat. Die Betriebsaufnahmebewilligung ist zu erteilen, wenn
-- 1. die Rohrleitungsanlage den in der Genehmigung zur Errichtung gemäß § 20 vorgeschriebenen Auflagen sowie allenfalls den auf Grund des § 16 erlassenen Verordnungen sowie den sonstigen in Betracht kommenden gesetzlichen Vorschriften entspricht,
-- 2. der Inhaber einer Konzession gemäß § 3 oder der Inhaber eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, über einen Betriebsleiter, einen Stellvertreter des Betriebsleiters sowie über das erforderliche Fachpersonal zur sicheren Bedienung der Rohrleitungsanlage verfügt und sichergestellt ist, daß Schäden unverzüglich behoben werden,
-- 3. der Abschluß einer Haftpflichtversicherung gemäß § 13 nachgewiesen wird.
+**Inbetriebnahme, Überprüfung**
+§ 21. (1) Die Inbetriebnahme einer errichteten, geänderten oder erweiterten Rohrleitungsanlage ist der Behörde unter Anschluss der Vorlage eines Nachweises über den Abschluss einer Haftpflichtversicherung (§ 13) anzuzeigen und darf nur dann erfolgen, wenn die errichtete, geänderte oder erweiterte Rohrleitungsanlage dem Bescheid, mit dem die Genehmigung zur Errichtung und Inbetriebnahme erteilt wurde, entsprechend ausgeführt wurde.
+(2) Die Behörde hat, gerechnet ab dem Zeitpunkt der Anzeige der Inbetriebnahme, binnen angemessener, ein Jahr nicht übersteigender Frist zu überprüfen, ob die in Betrieb genommene Rohrleitungsanlage dem Bescheid, mit dem die Genehmigung zur Errichtung und Inbetriebnahme erteilt wurde, entsprechend ausgeführt wurde.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12071003","since":"1976-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40025760","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Sonstige Auflagen**
-§ 22. Ergibt sich nach Genehmigung zur Errichtung der Rohrleitungsanlage und nach Inbetriebnahme derselben, daß die Inhaber einer Konzession gemäß § 3 oder eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, den ihnen gemäß § 20 auferlegten Verpflichtungen nicht nachkommen können und die im § 20 Abs. 2 angeführten Interessen nicht hinreichend geschützt sind, so hat die Behörde andere oder zusätzliche Auflagen vorzuschreiben. Diese Auflagen müssen den Inhabern einer Konzession gemäß § 3 und eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, wirtschaftlich zumutbar sein, es sei denn, solche Auflagen dienen zur Vermeidung von Gefährdungen des Lebens oder der Gesundheit von Menschen, einer erheblichen Verunreinigung der ober- und unterirdischen Gewässer und der Luft.
+§ 22. Ergibt sich nach Genehmigung zur Errichtung und Inbetriebnahme der Rohrleitungsanlage und nach Inbetriebnahme derselben, daß die Inhaber einer Konzession gemäß § 3 oder eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, den ihnen gemäß § 20 auferlegten Verpflichtungen nicht nachkommen können und die im § 20 Abs. 2 angeführten Interessen nicht hinreichend geschützt sind, so hat die Behörde andere oder zusätzliche Auflagen vorzuschreiben. Diese Auflagen müssen den Inhabern einer Konzession gemäß § 3 und eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, wirtschaftlich zumutbar sein, es sei denn, solche Auflagen dienen zur Vermeidung von Gefährdungen des Lebens oder der Gesundheit von Menschen, einer erheblichen Verunreinigung der ober- und unterirdischen Gewässer und der Luft.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12071004","since":"1976-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40025761","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Parteien**
-§ 23. Im Verfahren zur Erteilung der Genehmigung zur Errichtung der Rohrleitungsanlage und der Betriebsaufnahmebewilligung kommt dem Antragsteller Parteistellung zu. Den in den Verzeichnissen gemäß § 18 Abs. 2 Z. 3 bis 7 der Behörde bekanntzugebenden Betroffenen und den Nachbarn kommt eine solche nur dann zu, wenn sie spätestens bei der mündlichen Verhandlung Einwendungen gegen die Rohrleitungsanlagen erhoben haben. Diese Verfahrensstellung kommt ihnen vom Zeitpunkt der Einwendung an zu.
+§ 23. Im Verfahren zur Erteilung der Genehmigung zur Errichtung und Inbetriebnahme der Rohrleitungsanlage kommt dem Antragsteller, den in den Verzeichnissen gemäß § 18 Abs. 2 Z 3 bis 7 der Behörde bekannt zu gebenden Betroffenen und den Nachbarn Parteistellung zu.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12071005","since":"1976-01-01"} -->
@@ -323,28 +326,27 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 (3) Von der Genehmigung nach Abs. 1 sind Vorhaben im Rahmen von Einsätzen des Bundesheeres gemäß § 2 Abs. 1 des Wehrgesetzes, BGBl. Nr. 181/1955, oder der Vorbereitung dieser Einsätze sowie die Errichtung und Erhaltung von Landesbefestigungsanlagen und militärischen Sperrvorsorgen ausgenommen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12071012","since":"1976-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40025762","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Wechsel in der Person des Inhabers einer Rohrleitungsanlage**
-§ 31. Durch einen Wechsel in der Person des Inhabers einer Rohrleitungsanlage wird die Wirksamkeit der Genehmigung zur Errichtung der Rohrleitungsanlage und der Betriebsaufnahmebewilligung nicht berührt.
+§ 31. Durch einen Wechsel in der Person des Inhabers einer Rohrleitungsanlage wird die Wirksamkeit der Genehmigung zur Errichtung und Inbetriebnahme der Rohrleitungsanlage nicht berührt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12071013","since":"1976-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40025763","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
-**Neuerliche Genehmigung zur Errichtung der Rohrleitungsanlage, neuerliche Betriebsaufnahmebewilligung**
-§ 32. (1) Wird der Betrieb der Rohrleitungsanlage durch mehr als fünf Jahre unterbrochen, so ist zu seiner Wiederaufnahme eine neuerliche Betriebsaufnahmebewilligung gemäß § 17 erforderlich.
-(2) Hat die Betriebsunterbrechung mehr als zehn Jahre gedauert, so sind eine neuerliche Genehmigung zur Errichtung der Rohrleitungsanlage und eine neuerliche Betriebsaufnahmebewilligung gemäß § 17 erforderlich.
+**Neuerliche Genehmigung zur Errichtung und Inbetriebnahme**
+§ 32. Wird der Betrieb der Rohrleitungsanlage durch mehr als fünf Jahre unterbrochen, so ist zu seiner Wiederaufnahme eine neuerliche Genehmigung zur Errichtung und Inbetriebnahme gemäß § 17 erforderlich.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12071014","since":"1976-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40025764","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Einstellung des Betriebes**
 § 33. (1) Die gänzliche oder teilweise Einstellung des Betriebes der Rohrleitungsanlage ist zu verfügen, wenn
-- 1. eine wesentliche Voraussetzung der Betriebsaufnahmebewilligung nicht mehr vorliegt,
+- 1. eine wesentliche Voraussetzung der Genehmigung zur Errichtung und Inbetriebnahme nicht mehr vorliegt,
 - 2. der Konzessionsinhaber nicht innerhalb der von der Behörde festgesetzten Frist den Bestand einer Haftpflichtversicherung nachweist (§ 13 Abs. 5),
 - 3. durch den Betrieb einer Rohrleitung die Sicherheit oder die immerwährende Neutralität der Republik Österreich gefährdet wird.
 (2) Die Behörde hat, sofern die Sicherheit des Betriebes der Rohrleitungsanlage nicht beeinträchtigt wird und keine Gefährdung des Lebens oder der Gesundheit von Menschen oder keine Verunreinigung der ober- und unterirdischen Gewässer vorliegt, im Falle des Abs. 1 Z. 1 vor der Einstellung des Betriebes eine angemessene Frist zur Behebung der Mängel einzuräumen. Diese Frist darf nicht länger als sechs Monate betragen. Bei fruchtlosem Ablauf dieser Frist ist der Betrieb einzustellen. Im Bescheid, mit dem die Einstellung des Betriebes gemäß Abs. 1 Z. 1 verfügt wird, ist auf Begehren der Partei eine Frist zu setzen, innerhalb welcher die festgestellten, die Betriebseinstellung begründenden Mängel behoben werden können.
-(3) Ein auf Grund des Abs. 1 Z. 1 eingestellter Betrieb darf erst nach Erteilung einer neuerlichen Betriebsaufnahmebewilligung gemäß § 17 wiederaufgenommen werden.
+(3) Ein auf Grund des Abs. 1 Z. 1 eingestellter Betrieb darf erst nach Erteilung einer neuerlichen Genehmigung zur Errichtung und Inbetriebnahme gemäß § 17 wiederaufgenommen werden.
 (4) Ein auf Grund des Abs. 1 Z. 3 eingestellter Betrieb darf erst dann wiederaufgenommen werden, wenn die Behörde den Wegfall der Einstellungsgründe feststellt.
 (5) In den Fällen des Abs. 1 Z. 2 und 3 gelten die Regelungen des § 32.
 
@@ -405,47 +407,45 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 § 40. Verordnungen gemäß § 16 gelten auch für schon genehmigte Rohrleitungsanlagen, Regelungen gemäß § 16 Z. 1 bis 3 jedoch nur dann, wenn die hiedurch erforderlichen Änderungen der Rohrleitungsanlage ohne wesentliche Beeinträchtigung der erworbenen Rechte durchführbar sind, es sei denn, daß diese Regelungen zur Abwehr von Gefahren für das Leben oder die Gesundheit von Menschen erforderlich sind, oder daß die gestellten Anforderungen ohne unverhältnismäßigen Kostenaufwand und ohne größere Betriebsstörung durchführbar sind. Die Behörde hat im Einzelfall auf Antrag des Konzessionsinhabers durch Bescheid festzustellen, ob und inwieweit Regelungen gemäß § 16 Z. 1 bis 3 auf schon bestehende Betriebe anzuwenden sind.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40022139","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 41","id":"NOR40025765","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Strafbestimmungen**
 § 41. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe von bis 7 000 Euro, im Nichteinbringungsfall mit einer Ersatzfreiheitsstrafe von einer Woche bis zu drei Monaten zu bestrafen:
-- 1. wer Güter, ausgenommen brennbare Gase mit einem Betriebsdruck von unter 0,5 bar Überdruck und Wasser, in Rohrleitungen gewerbsmäßig befördert, ohne die hiefür erforderliche Konzession oder die Genehmigung zur Errichtung der Rohrleitungsanlage oder die Betriebsaufnahmebewilligung erwirkt zu haben,
+- 1. wer Güter, ausgenommen Erdgas und Wasser, in Rohrleitungen gewerbsmäßig befördert, ohne die hiefür erforderliche Konzession oder die Genehmigung zur Errichtung und Inbetriebnahme der Rohrleitungsanlage erwirkt zu haben;
 - 2. wer trotz behördlich verfügter Einstellung des Betriebes gemäß § 33 diesen fortführt.
-(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu bis 4 500 Euro, im Nichteinbringungsfall mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen:
-- 1. wer Vorarbeiten im Sinne des § 7 Abs. 1 durchführt, ohne die hiefür erforderliche Bewilligung erhalten zu haben,
-- 2. wer ohne die erforderliche Genehmigung (§ 17) eine Rohrleitungsanlage errichtet,
-- 3. wer bei Ausübung seiner Tätigkeit gemäß § 1 Abs. 1 sich nicht an die Betriebsaufnahmebewilligung hält (§ 17),
-- 4. wer trotz der Verpflichtung des § 15 ohne die Genehmigung der Bestellung eines Betriebsleiters eine Tätigkeit gemäß § 1 Abs. 1 ausübt,
-- 5. wer der Entscheidung der Behörde gemäß § 6 Abs. 4 nicht Folge leistet,
-- 6. wer keine Beschreibung des Vorhabens im Sinne des § 6 Abs. 3 veröffentlicht,
-(Anm.: Z 6a aufgehoben durch BGBl. I Nr. 121/2000)
-- 7. wer in den Fällen unmittelbar drohender Gefahr nicht die Behörde im Sinne des § 24 Abs. 1 verständigt,
-- 8. wer der im § 26 aufgestellten Verpflichtung zur Bestellung eines Geschäftsführers nicht nachkommt und keine Genehmigung der Behörde einholt,
-- 9. wer ein Vorhaben ausführt, das die Sicherheit einer Rohrleitungsanlage beeinträchtigt, ohne die gemäß § 30 erforderliche Bewilligung der Behörde einzuholen,
-- 10. wer seinen Verpflichtungen, der Behörde über sicherheitsgefährdende Vorkommnisse unverzüglich zu berichten (§ 38 Abs. 4), nicht nachkommt,
-- 11. wer als verantwortlicher Betriebsleiter es versäumt, der Behörde jährlich einen Bericht über den Zustand der Rohrleitungsanlage vorzulegen (§ 38 Abs. 3),
-- 12. wer der Aufzeichnungspflicht gemäß § 38 Abs. 5 nicht nachkommt,
-- 13. wer der Anzeigepflicht gemäß § 43 Abs. 3 nicht nachkommt.
+(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 4 500 Euro, im Nichtein-bringungsfall mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen:
+- 1. wer gegen § 7 Abs. 2 verstößt;
+- 2. wer ohne die erforderliche Genehmigung zur Errichtung und Inbetriebnahme eine Rohrleitungsanlage errichtet und in Betrieb nimmt;
+- 3. wer eine Rohrleitungsanlage entgegen der Bestimmungen des § 21 Abs. 1 in Betrieb nimmt;
+- 4. wer bei Ausübung seiner Tätigkeit gemäß § 1 Abs. 1 sich nicht an die Genehmigung zur Errichtung und Inbetriebnahme hält;
+- 5. wer trotz der Verpflichtung des § 15 ohne die Genehmigung der Bestellung eines Betriebsleiters eine Tätigkeit gemäß § 1 Abs. 1 ausübt;
+- 6. wer der Entscheidung der Behörde gemäß § 6 Abs. 4 nicht Folge leistet;
+- 7. wer keine Beschreibung des Vorhabens im Sinne des § 6 Abs. 3 veröffentlicht;
+- 8. wer in den Fällen unmittelbar drohender Gefahr nicht die Behörde im Sinne des § 24 Abs. 1 verständigt;
+- 9. wer der im § 26 aufgestellten Verpflichtung zur Bestellung eines Geschäftsführers nicht nachkommt und keine Genehmigung der Behörde einholt;
+- 10. wer ein Vorhaben ausführt, das die Sicherheit einer Rohrleitungsanlage beeinträchtigt, ohne die gemäß § 30 erforderliche Bewilligung der Behörde einzuholen;
+- 11. wer gegen § 14a verstößt;
+- 12. wer seinen Verpflichtungen, der Behörde über sicherheitsgefährdende Vorkommnisse unverzüglich zu berichten (§ 38 Abs. 4), nicht nachkommt;
+- 13. wer als verantwortlicher Betriebsleiter es versäumt, der Behörde jährlich einen Bericht über den Zustand der Rohrleitungsanlage vorzulegen (§ 38 Abs. 3);
+- 14. wer der Aufzeichnungspflicht gemäß § 38 Abs. 5 nicht nachkommt.
 (3) Der Versuch ist strafbar.
 (4) Wenn die mit einer Konzession gemäß § 3 erteilte Berechtigung durch einen Geschäftsführer ausgeübt wird, so sind die Geld- oder Arreststrafen gegen den Geschäftsführer zu verhängen.
 (5) Diese Bestimmungen finden auf ein strafbares Verhalten nur insofern Anwendung, als dieses nicht in die gerichtliche Zuständigkeit fällt.
 
-## § 42
-<!-- {"label":"§ 42","id":"NOR40013103","since":"2000-12-02"} -->
-
-**Strafe der Entziehung der Konzession**
-§ 42. Mit der Entziehung der Konzession ist zu bestrafen, wer ungeachtet vorangegangener wiederholter Bestrafungen nach ausdrücklicher Androhung des Konzessionsentzuges eine neuerliche Verwaltungsübertretung gemäß den Bestimmungen des § 41 Abs. 1 Z 2 und Abs. 2 Z 3, 4, 5, 7, 9, 10 und 12 begeht.
-
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40013104","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
+<!-- {"label":"§ 43","id":"NOR40025766","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
 
 **Übergangs- und Schlußbestimmungen**
 § 43. (1) Bestehende Berechtigungen für die Ausübung von Tätigkeiten, für die gemäß § 3 eine Konzession erforderlich ist, gelten als Konzessionen im Sinne dieses Bundesgesetzes; sofern solche Berechtigungen nicht auf bestimmte Leitungswege, auf bestimmte Durchsatzkapazitäten und auf bestimmte Anschlußstellen eingeschränkt sind, gelten sie jedoch nur für jene Leitungswege, Durchsatzkapazitäten und Anschlußstellen von Rohrleitungsanlagen, für die am Tage der Kundmachung dieses Bundesgesetzes Errichtungsbewilligungen vorliegen.
 (2) Bestehende Genehmigungen oder Bewilligungen, die sich ihrem Wesen nach als Genehmigungen zur Errichtung von Rohrleitungsanlagen oder als Betriebsaufnahmebewilligungen im Sinne des § 17 darstellen, gelten als Genehmigungen zur Errichtung oder als Betriebsaufnahmebewilligungen im Sinne dieses Gesetzes.
-(3) Der Inhaber von Berechtigungen gemäß Abs. 1 und 2 ist verpflichtet, seine Berechtigung binnen drei Monaten nach Inkrafttreten dieses Bundesgesetzes dem Landeshauptmann, wenn sich die Rohrleitungen über mehrere Bundesländer erstrecken oder die Grenzen des Bundesgebietes überschreiten, dem Bundesminister für Verkehr anzuzeigen.
-(4) Bereits bestehende Haftpflichtversicherungen für den Betrieb von Rohrleitungsanlagen gelten als Versicherungen im Sinne des § 13 dieses Bundesgesetzes, sofern volle Deckung für die im § 11 normierten Haftungsgrenzen vorliegt.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 151/2001)
 (5) Die Bestimmungen des § 15 finden auf vor Inkrafttreten dieses Bundesgesetzes bestellte Betriebsleiter keine Anwendung.
-(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 121/2000)
+(6) Für die Änderung und Erweiterung solcher Rohrleitungsanlagen, für die eine Genehmigung zur Errichtung und eine Betriebsaufnahmebewilligung vorliegt, ist eine Genehmigung zur Errichtung und Inbetriebnahme erforderlich, soweit die Änderung und Erweiterung über den Rahmen der für die Rohrleitungsanlage oder deren Änderung oder Erweiterung erteilten Genehmigung zur Errichtung und Betriebsaufnahmebewilligung oder einer erteilten Genehmigung zur Errichtung und Inbetriebnahme hinausgehen.
+(7) Für Rohrleitungsanlagen, für die eine Genehmigung zur Errichtung und eine Betriebsaufnahmebewilligung vorliegt, ist
+- 1. § 33 Abs. 1 Z 1 mit der Maßgabe anzuwenden, dass die gänzliche oder teilweise Einstellung des Betriebes der Rohrleitungsanlage zu verfügen ist, wenn eine wesentliche Voraussetzung der Betriebsaufnahmebewilligung nicht mehr vorliegt, und
+- 2. § 41 Abs. 2 Z 4 mit der Maßgabe anzuwenden, dass eine Verwaltungsübertretung begeht, wer bei Ausübung seiner Tätigkeit gemäß § 1 Abs. 1 sich nicht an die Betriebsaufnahmebewilligung hält.
+(8) Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 151/2001 anhängige Verwaltungsverfahren sind nach den bisherigen Bestimmungen weiter zu führen. Ist für die Errichtung, die Änderung oder die Erweiterung einer Rohrleitungsanlage zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 151/2001 nur eine Genehmigung zur Errichtung erteilt worden, bedarf die Inbetriebnahme der errichteten, geänderten oder erweiterten Rohrleitungsanlage einer Betriebsaufnahmebewilligung nach § 21 in der bisherigen Fassung.
+(9) Der Inhaber einer Konzession gemäß § 3 und der Inhaber eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, haben für eine Rohrleitungsanlage, für deren Inbetriebnahme zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 151/2001 bereits eine Betriebsaufnahmebewilligung erteilt wurde, den Bestimmungen des § 14a spätestens fünf Jahre nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 151/2001 erstmals nachzukommen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40025767","since":"2001-12-22","amended_by":"BGBl. I Nr. 151/2001"} -->
