@@ -413,7 +413,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 - b) wenn und insoweit ein Erwerb von Todes wegen herausgegeben werden mußte, eine Änderung der Steuer nicht mehr möglich ist und das herausgegebene Vermögen beim Empfänger einen Erwerb von Todes wegen darstellt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40024936","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 34","id":"NOR40034573","since":"2002-08-14","amended_by":"BGBl. I Nr. 133/2002"} -->
 
 **IV. TEIL.**
 **Übergangs- und Schlußbestimmungen.**
@@ -426,6 +426,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 - 6. § 15 Abs. 1 Z 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2001 ist auf Rechtsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2000 entsteht.
 - 7. § 8 Abs. 1, § 8 Abs. 6, § 13 Abs. 5, § 14 Abs. 1 Z 1, § 14 Abs. 1 Z 2, § 14 Abs. 1 Z 3, § 14 Abs. 2, § 14 Abs. 3, § 15 Abs. 1 Z 1 lit. a, § 15 Abs. 1 Z 1 lit. b, § 15 Abs. 1 Z 5, § 15a Abs. 1 und § 28, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001, ist auf Rechtsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2001 entsteht.
 - 8. §§ 8 Abs. 3 lit. b, 15 Abs. 1 Z 1 lit. c, 23a Abs. 1 bis 4 und 24 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2001, sind auf Vorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2001 entsteht. §§ 8 Abs. 3 lit. b, 15 Abs. 1 Z 1 lit. c, 23a Abs. 1 bis 4 und 24, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 144/2001, sind auf Vorgänge anzuwenden, für die die Steuerschuld vor dem 1. Jänner 2002 entsteht.
+- 9. § 15 Abs. 1 Z 19 in der Fassung des BGBl. I Nr. 133/2002 tritt mit 1. Juli 2002 in Kraft.
 (2) Artikel I des Bundesgesetzes vom 27. Mai 1952, BGBl. Nr. 108, bleibt unberührt.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
