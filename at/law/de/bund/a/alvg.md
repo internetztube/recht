@@ -319,7 +319,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (5) Wenn der Ehegatte (Lebensgefährte) als unselbständig Erwerbstätiger ein monatliches Nettoeinkommen von mehr als 14 000 Schilling oder als selbständig Erwerbstätiger ein Einkommen gemäß § 36a von mehr als 168 000 Schilling im Jahr oder, wenn die selbständige Erwerbstätigkeit während des Jahres begonnen hat, von mehr als 14 000 Schilling im Monat erzielt, ist der Teil des Einkommens, der diesen Betrag übersteigt, auf die für Kinder und Enkel, Stiefkinder, Wahl- und Pflegekinder gebührenden Familienzuschläge im Folgemonat anzurechnen. Bei schwankendem Einkommen ist § 6 Abs. 8 der Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der jeweils geltenden Fassung, anzuwenden. Familienzuschläge für Ehegatten (Lebensgefährten) gebühren jedenfalls nur dann, wenn auch Familienzuschläge für minderjährige Kinder, Enkel, Stiefkinder, Wahl- oder Pflegekinder gebühren.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR12110575","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR12111397","since":"1996-01-01","amended_by":"BGBl. Nr. 153/1996"} -->
 
 § 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist das Entgelt im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) der letzten 26 Kalenderwochen (182 Kalendertage) bzw. bei monatlicher Auszahlung das Entgelt der letzten 6 Kalendermonate vor dem ersten Tag der zuletzt eingetretenen Arbeitslosigkeit bzw. vor dem Ende der Versicherungspflicht maßgebend. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Zeiten, in denen der Arbeitslose infolge Kurzarbeit oder Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten einer Lehrlingsentschädigung, wenn das Lehrverhältnis während des Berechnungszeitraumes geendet hat und es für den Arbeitslosen günstiger ist, bleiben bei der Berechnung des für die Festsetzung der Lohnklasse maßgebenden Entgeltes außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu multiplizieren. Dies stellt das Monatsentgelt dar.
 (2) Werden bei der Ermittlung des maßgeblichen Entgeltes im Sinne des Abs. 1 bzw. 8 Verdienste herangezogen, die weiter als drei Jahre vor dem Tag der Geltendmachung zurückliegen, so ist das Entgelt mit dem seiner zeitlichen Lagerung entsprechenden, am Tag der Geltendmachung in Geltung stehenden Aufwertungsfaktor gemäß § 108c ASVG zu vervielfachen.
@@ -619,7 +619,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (7) Abs. 4 gilt auch für Forderungen auf Ersatz unberechtigt bezogener Beihilfen des Arbeitsmarktservice.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR12110577","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR12111691","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Abschnitt 2**
 **Karenzurlaubsgeld**
@@ -662,14 +662,9 @@ In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemut
 (3) § 12 Abs. 7, § 26 Abs. 2 bis 5, die §§ 27, 28 und 29 zuzüglich § 16 Abs. 1 lit. h und die §§ 31 und 32 gelten für Väter (Adoptiv-, Pflegeväter) sinngemäß.
 
 ## Art. 2 § 27
-<!-- {"label":"Art. 2 § 27","id":"NOR12107772","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
+<!-- {"label":"Art. 2 § 27","id":"NOR12110579","since":"1996-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-§ 27. (1) Verheiratete Mütter und nicht alleinstehende Mütter erhalten ein Karenzurlaubsgeld von 180,80 S täglich.
-(2) Alleinstehende Mütter erhalten Karenzurlaubsgeld von 268,30 S täglich.
-(3) Verheiratete Mütter, deren Ehegatte jedoch kein oder nur ein Einkommen erzielt, das bei Anwendung des § 6 Abs. 3 erster Satz der Verordnung des Bundesministers für soziale Verwaltung vom 10. Juli 1973, BGBl. Nr. 352, betreffend Richtlinien für die Gewährung der Notstandshilfe (Notstandshilfeverordnung) unberücksichtigt zu bleiben hätte (Freibetrag), oder deren Ehegatte erwiesenermaßen für den Unterhalt des Kindes nicht sorgt, erhalten ein Karenzurlaubsgeld von 268,30 S täglich. Übersteigt das Einkommen des Ehegatten die vorgenannte Freigrenze, so ist das Tageseinkommen auf den Unterschiedsbetrag zwischen 180,80 S und 268,30 S täglich anzurechnen.
-(4) Als nicht alleinstehend gilt eine Mutter, die ledig, geschieden oder verwitwet ist und mit dem Vater des Kindes nach den Vorschriften des Meldegesetzes 1972, BGBl. Nr. 30/1973, an der gleichen Adresse angemeldet ist oder anzumelden wäre oder vom Vater des unehelichen Kindes für sich Unterhalt in einem Ausmaß erhält, das den Freibetrag nach § 6 Abs. 3 erster Satz der Notstandshilfeverordnung zuzüglich des Unterschiedsbetrages zwischen § 27 Abs. 1 und 2 übersteigt.
-(5) Die Bestimmungen des Abs. 3 finden auf nicht alleinstehende Mütter im Sinne des Abs. 4 sinngemäß Anwendung.
-(6) Bei Anwendung der Abs. 3 bis 5 ist das Einkommen nach Maßgabe der für die Notstandshilfe geltenden Vorschriften zu ermitteln.
+§ 27. Das Karenzurlaubsgeld gebührt in der Höhe von 181,30 S täglich.
 
 ## Art. 2 § 28
 <!-- {"label":"Art. 2 § 28","id":"NOR12098191","since":"1977-12-22"} -->
@@ -701,16 +696,16 @@ In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemut
 § 31. Das Karenzurlaubsgeld wird im Falle der Gewährung eines Karenzurlaubes für die Dauer dieses Urlaubes gewährt, in diesem und in allen anderen Fällen jedoch nur bis zum Höchstausmaß von zwei Jahren vom Tag der Geburt des Kindes an gerechnet.
 
 ## Art. 2 § 31a
-<!-- {"label":"Art. 2 § 31a","id":"NOR12098196","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"Art. 2 § 31a","id":"NOR12110580","since":"1996-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 **Karenzurlaubsgeld bei Teilzeitbeschäftigung**
 § 31a. (1) Für den Anspruch auf Karenzurlaubsgeld bei Teilzeitbeschäftigung muß jener Elternteil, der bisher kein Karenzurlaubsgeld aus Anlaß der Geburt des Kindes, wegen der die Teilzeitbeschäftigung aufgenommen wird, bezogen hat, die Anwartschaft gemäß §§ 26 bzw. 26a erfüllen. Der Bezug von Karenzurlaubsgeld bei Teilzeitbeschäftigung ist ausgeschlossen, wenn ein Elternteil das volle Karenzurlaubsgeld gemäß § 27 oder nach dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, in der jeweils geltenden Fassung, oder nach gleichartigen österreichischen Rechtsvorschriften bezieht. § 26 Abs. 3 lit. a ist bei einer Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen nicht anzuwenden.
 (2) Eine Beschäftigung mit einem Entgelt, das die in § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes angeführten Beträge nicht übersteigt, gilt nicht als Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen.
-(3) Nimmt jeweils nur ein Elternteil nach dem Ablauf des ersten Lebensjahres des Kindes eine Teilzeitbeschäftigung gemäß § 15c des Mutterschutzgesetzes oder § 8 des Eltern-Karenzurlaubsgesetzes oder nach gleichartigen österreichischen Rechtsvorschriften auf, so gebührt diesem das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung höchstens bis zur Vollendung des dritten Lebensjahres des Kindes. Das Karenzurlaubsgeld gemäß § 27 Abs. 1 oder 2 vermindert sich um den Prozentsatz der Teilzeitbeschäftigung gemessen an der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit. Höchstens gebührt 50 vH des Karenzurlaubsgeldes gemäß § 27 Abs. 1 bis 3. Unbeschadet § 26a Abs. 2 kann ein Wechsel in der Anspruchsberechtigung einmal erfolgen, nachdem ein Elternteil mindestens drei Monate lang Karenzurlaubsgeld bei Teilzeitbeschäftigung bezogen hat.
-(4) Nehmen beide Elternteile nebeneinander eine Teilzeitbeschäftigung im Sinne des Abs. 3 auf, so gebührt beiden Elternteilen das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung, höchstens bis zur Vollendung des zweiten Lebensjahres des Kindes. Das Karenzurlaubsgeld gemäß § 27 Abs. 1 oder 2 vermindert sich für jeden Elternteil um den Prozentsatz seiner Teilzeitbeschäftigung gemessen an der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit. Höchstens gebühren jedem Elternteil 50 vH des Karenzurlaubsgeldes gemäß § 27 Abs. 1 bis 3.
+(3) Nimmt jeweils nur ein Elternteil nach dem Ablauf des ersten Lebensjahres des Kindes eine Teilzeitbeschäftigung gemäß § 15c des Mutterschutzgesetzes oder § 8 des Eltern-Karenzurlaubsgesetzes oder nach gleichartigen österreichischen Rechtsvorschriften auf, so gebührt diesem das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung höchstens bis zur Vollendung des dritten Lebensjahres des Kindes. Das Karenzurlaubsgeld gemäß § 27 vermindert sich um den Prozentsatz der Teilzeitbeschäftigung gemessen an der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit. Höchstens gebührt 50 vH des Karenzurlaubsgeldes gemäß § 27. Unbeschadet § 26a Abs. 2 kann ein Wechsel in der Anspruchsberechtigung einmal erfolgen, nachdem ein Elternteil mindestens drei Monate lang Karenzurlaubsgeld bei Teilzeitbeschäftigung bezogen hat.
+(4) Nehmen beide Elternteile nebeneinander eine Teilzeitbeschäftigung im Sinne des Abs. 3 auf, so gebührt beiden Elternteilen das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung, höchstens bis zur Vollendung des zweiten Lebensjahres des Kindes. Das Karenzurlaubsgeld gemäß § 27 vermindert sich für jeden Elternteil um den Prozentsatz seiner Teilzeitbeschäftigung gemessen an der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit. Höchstens gebühren jedem Elternteil 50 vH des Karenzurlaubsgeldes gemäß § 27.
 (5) Ist ein Elternteil verhindert, das Kind selbst zu betreuen und nimmt der andere Elternteil gemäß § 15c des Mutterschutzgesetzes oder § 8 des Eltern-Karenzurlaubsgesetzes oder nach gleichartigen österreichischen Rechtsvorschriften eine Teilzeitbeschäftigung auf oder verlängert er diese längstens bis zur Vollendung des dritten Lebensjahres des Kindes, so gilt Abs. 3 sinngemäß.
 (6) Wird im Falle des Abs. 4 die Teilzeitbeschäftigung eines Elternteiles beendet und nimmt dieser Elternteil den Bezug oder Fortbezug des vollen Karenzurlaubsgeldes gemäß § 27 oder nach gleichartigen österreichischen Rechtsvorschriften in Anspruch, so gebührt dem anderen Elternteil ab diesem Zeitpunkt kein Karenzurlaubsgeld wegen Teilzeitbeschäftigung.
-(7) Hat ein Elternteil ein vermindertes Karenzurlaubsgeld wegen Teilzeitbeschäftigung erhalten, ist aber die Teilzeitbeschäftigung während des zweiten Lebensjahres des Kindes ohne sein Verschulden beendet worden und hat er anschließend das volle Karenzurlaubsgeld gemäß § 27 bezogen, so gebührt ihm danach, sofern kein Anspruch auf Arbeitslosengeld besteht, 50 vH des Karenzurlaubsgeldes gemäß § 27 Abs. 1 bis 3 für die Dauer, die dem Bezugszeitraum des verminderten Karenzurlaubsgeldes entspricht.
+(7) Hat ein Elternteil ein vermindertes Karenzurlaubsgeld wegen Teilzeitbeschäftigung erhalten, ist aber die Teilzeitbeschäftigung während des zweiten Lebensjahres des Kindes ohne sein Verschulden beendet worden und hat er anschließend das volle Karenzurlaubsgeld gemäß § 27 bezogen, so gebührt ihm danach, sofern kein Anspruch auf Arbeitslosengeld besteht, 50 vH des Karenzurlaubsgeldes gemäß § 27 für die Dauer, die dem Bezugszeitraum des verminderten Karenzurlaubsgeldes entspricht.
 (8) Hat ein Elternteil eine Teilzeitbeschäftigung gemäß dem Mutterschutzgesetz oder dem Eltern-Karenzurlaubsgesetz oder nach gleichartigen österreichischen Rechtsvorschriften beantragt oder in Anspruch genommen, aber an Stelle dieser eine gleichwertige Teilzeitbeschäftigung bei einem anderen Arbeitgeber angetreten, so sind die Abs. 1 bis 7 sinngemäß anzuwenden.
 (9) Nimmt ein Elternteil im zweiten Lebensjahr des Kindes keinen Karenzurlaub, aber eine Teilzeitbeschäftigung in Anspruch, die nicht gemäß § 15c des Mutterschutzgesetzes oder § 8 des Eltern-Karenzurlaubsgesetzes oder gleichartigen österreichischen Vorschriften vereinbart wurde, so sind die Abs. 1 bis 7 mit der Maßgabe sinngemäß anzuwenden, daß die Arbeitszeit der Teilzeitbeschäftigung drei Fünftel der für die Beschäftigung maßgeblichen gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit nicht übersteigen darf.
 (10) Nimmt jeweils nur ein Elternteil im Anschluß an die Frist gemäß § 5 Abs. 1 des Mutterschutzgesetzes 1979 eine Teilzeitbeschäftigung gemäß § 15c des Mutterschutzgesetzes 1979 oder § 8 des Eltern-Karenzurlaubsgesetzes oder nach gleichartigen österreichischen Rechtsvorschriften auf, so gebührt diesem das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung, höchstens bis zur Vollendung des vierten Lebensjahres des Kindes.
@@ -718,18 +713,18 @@ In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemut
 (12) Bei Anwendung der Abs. 10 und 11 gelten die Bestimmungen der Abs. 1 bis 9 sinngemäß.
 
 ## Art. 2 § 31b
-<!-- {"label":"Art. 2 § 31b","id":"NOR12098197","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"Art. 2 § 31b","id":"NOR12110581","since":"1996-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 **Teilzeitbeihilfe für unselbständig erwerbstätige Mütter**
 § 31b. (1) Anspruch auf Teilzeitbeihilfe haben Mütter, die die Anwartschaft auf Karenzurlaubsgeld gemäß § 26 Abs. 1 Z 1 lit. a und Abs. 2 nicht erfüllen und auch keinen Anspruch auf Karenzurlaubsgeld gemäß § 26 Abs. 1 Z 2 lit. a, b oder d haben, wenn
 - 1. infolge der Entbindung auf Grund eines Dienst- (Ausbildungs-, Lehr)Verhältnisses oder
 - 2. auf Grund des Bezuges von Sonderunterstützung gemäß §§ 29 und 30 des Mutterschutzgesetzes
 ein Anspruch auf Wochengeld entstanden ist.
-(2) Die Teilzeitbeihilfe gebührt in der halben Höhe des Karenzurlaubsgeldes gemäß § 27 Abs. 1 bis 3.
-(3) Die Teilzeitbeihilfe ruht während des Aufenthaltes im Ausland nach Maßgabe des § 29 Abs. 2 und 3 und während des Bezuges von Karenzurlaubsgeld. Im übrigen gelten die §§ 24, 25, 26 Abs. 3 lit. c, 27 Abs. 4 bis 6, 30, 31 und 32 sinngemäß. Bei der Beurteilung des Anspruches des Vaters auf Karenzurlaubsgeld gemäß § 26a steht die Teilzeitbeihilfe dem Anspruch auf Karenzurlaubsgeld für die Mutter gleich.
+(2) Die Teilzeitbeihilfe gebührt in der halben Höhe des Karenzurlaubsgeldes gemäß § 27.
+(3) Die Teilzeitbeihilfe ruht während des Aufenthaltes im Ausland nach Maßgabe des § 29 Abs. 2 und 3 und während des Bezuges von Karenzurlaubsgeld. Im übrigen gelten die §§ 24, 25, 26 Abs. 3 lit. c, 30, 31 und 32 sinngemäß. Bei der Beurteilung des Anspruches des Vaters auf Karenzurlaubsgeld gemäß § 26a steht die Teilzeitbeihilfe dem Anspruch auf Karenzurlaubsgeld für die Mutter gleich.
 
 ## Art. 2 § 32
-<!-- {"label":"Art. 2 § 32","id":"NOR12107773","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
+<!-- {"label":"Art. 2 § 32","id":"NOR12110582","since":"1996-01-01"} -->
 
 § 32. (1) Mit 1. Jänner 1995 sind die Karenzurlaubsgeldwerte im Sinne des § 27 Abs. 1 bis 3 um jenen Betrag zu erhöhen, der der Erhöhung des Karenzurlaubsgeldwertes im Sinne des § 27 Abs. 1 um den Anpassungsfaktor (§ 108f ASVG) für das Kalenderjahr 1995 entspricht. Basis für diese Erhöhung sind die Karenzurlaubsgeldwerte des Jahres 1993.
 (2) Mit 1. Jänner 1996 sind die Karenzurlaubsgeldwerte im Sinne des § 27 Abs. 1 bis 3 um jenen Betrag zu erhöhen, der der Erhöhung des Karenzurlaubsgeldwertes im Sinne des § 27 Abs. 1 um den Anpassungsfaktor (§ 108f ASVG) für das Kalenderjahr 1996 entspricht. Basis für diese Erhöhung sind die Karenzurlaubsgeldwerte des Jahres 1995.
