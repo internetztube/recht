@@ -46,10 +46,10 @@ language_status: "official"
 - 3. Sorten, deren Erzeugung die fortlaufende Verwendung der geschützten Sorte erfordert.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40023022","since":"2001-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40033394","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Schutzvoraussetzungen**
-§ 3. (1) Sortenschutz ist vom Sortenschutzamt für Sorten zu erteilen, die unterscheidbar, homogen, beständig und neu sind.
+§ 3. (1) Sortenschutz ist vom Bundesamt für Ernährungssicherheit für Sorten zu erteilen, die unterscheidbar, homogen, beständig und neu sind.
 (2) Eine Sorte ist unterscheidbar, wenn sie sich von jeder anderen Sorte deutlich unterscheiden lässt, deren Vorhandensein am Tag der Anmeldung allgemein bekannt ist. Das Vorhandensein einer anderen Sorte ist insbesondere dann allgemein bekannt, wenn am Tag der Anmeldung
 - 1. die Sorte in einem öffentlichen Verzeichnis von Sorten eingetragen war,
 - 2. ihre Eintragung in ein öffentliches Verzeichnis von Sorten beantragt worden war, sofern dem Antrag inzwischen stattgegeben wird, oder
@@ -83,12 +83,12 @@ language_status: "official"
 - 2. dass dieses in ein Land ausgeführt wurde, das keinen gleichwertigen Sortenschutz für die betroffene Sorte anbietet und dieses für eine Vermehrung verwendet wurde, außer die betroffene Sorte war dort für den Endverbrauch bestimmt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40023024","since":"2001-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40033395","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Dauer und Ende des Sortenschutzes**
 § 5. (1) Die Schutzdauer beträgt für Bäume und Reben sowie für Hopfen und Kartoffeln 30 Jahre, bei allen übrigen Arten 25 Jahre ab Erteilung des Sortenschutzes.
 (2) Der Sortenschutz erlischt
-- 1. mit Beginn des auf die Bekanntgabe des Verzichtes durch den Sortenschutzinhaber auf den Sortenschutz an das Sortenschutzamt folgenden Tages,
+- 1. mit Beginn des auf die Bekanntgabe des Verzichtes durch den Sortenschutzinhaber auf den Sortenschutz an das Bundesamt für Ernährungssicherheit folgenden Tages,
 - 2. mit Ablauf der Schutzdauer,
 - 3. mit der Rechtskraft der Entziehung,
 - 4. mit der Rechtskraft der Nichtigerklärung, wenn keine behördliche Übertragung erfolgte.
@@ -108,15 +108,15 @@ ist auf Antrag von der Nichtigkeitsabteilung des Patentamtes die Bewilligung zu 
 (5) Der Sortenschutzinhaber ist berechtigt, die Benützung der geschützten Sorte anderen Personen zu gestatten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40023026","since":"2001-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR40033396","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **2. Teil**
 **Sortenschutzerteilung**
 **Anmeldung der Sorte**
-§ 7. (1) Eine Sorte kann vom Züchter beim Sortenschutzamt zum Sortenschutz angemeldet werden, wenn
+§ 7. (1) Eine Sorte kann vom Züchter beim Bundesamt für Ernährungssicherheit zum Sortenschutz angemeldet werden, wenn
 - 1. der Züchter einen Sitz oder Wohnsitz in einem EWR-, Mitglied- oder Verbandsstaat hat oder
 - 2. in einem Staat, in dem der Züchter einen Sitz oder Wohnsitz hat, österreichische Staatsbürger für Sorten gleicher Art einen Sortenschutz oder ein gleichwertiges Schutzrecht erlangen können.
-(2) Wer in keinem EWR- oder Mitgliedstaat Wohnsitz oder Sitz hat, kann Rechte aus diesem Bundesgesetz vor dem Sortenschutzamt und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nur durch einen bevollmächtigten Vertreter im Inland, vor der Nichtigkeitsabteilung des Patentamtes und dem Obersten Patent- und Markensenat nur durch einen Rechtsanwalt oder Patentanwalt geltend machen.
+(2) Wer in keinem EWR- oder Mitgliedstaat Wohnsitz oder Sitz hat, kann Rechte aus diesem Bundesgesetz vor dem Bundesamt für Ernährungssicherheit und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nur durch einen bevollmächtigten Vertreter im Inland, vor der Nichtigkeitsabteilung des Patentamtes und dem Obersten Patent- und Markensenat nur durch einen Rechtsanwalt oder Patentanwalt geltend machen.
 (3) Die Anmeldung auf Sortenschutzerteilung hat zumindest zu enthalten:
 - 1. Namen, Staatsangehörigkeit und Adresse des Anmelders und dessen Vertreters,
 - 2. die Art sowie gegebenenfalls
@@ -128,40 +128,39 @@ ist auf Antrag von der Nichtigkeitsabteilung des Patentamtes die Bewilligung zu 
 - 5. Name und Adresse jedes weiteren Züchters,
 - 6. Angaben, ob für diese Sorte bereits in einem anderen EWR-, Mitglied- oder Verbandsstaat eine Anmeldung auf Sortenschutzerteilung gestellt wurde und wie darüber entschieden wurde,
 - 7. im Falle von gentechnisch veränderten Pflanzen alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und die bereits erfolgte Zulassung nach der Richtlinie 90/220/EWG des Rates vom 23. April 1990 über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt (ABl. Nr. L 117 vom 8. 5. 1990, S 15) und, sofern diese Sorte für ein neuartiges Lebensmittel oder für eine neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der Verordnung (EG) Nr. 258/97 des Europäischen Parlamentes und des Rates vom 27. 1. 1997 über neuartige Lebensmittel und neuartige Lebensmittelzutaten (ABl. Nr. L 43 vom 14. 2. 1997, S 1) und
-- 8. eine für das Sortenschutzamt ausreichende Menge an Vermehrungsmaterial, das entweder dem Antrag anzuschließen ist oder über Aufforderung dem Sortenschutzamt zu übermitteln ist.
+- 8. eine für das Bundesamt für Ernährungssicherheit ausreichende Menge an Vermehrungsmaterial, das entweder dem Antrag anzuschließen ist oder über Aufforderung dem Bundesamt für Ernährungssicherheit zu übermitteln ist.
 (4) Auf Entdeckungen und Züchtungen durch Dienstnehmer finden die §§ 6 bis 19 des Patentgesetzes 1970, BGBl. Nr. 259, entsprechende Anwendung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40023027","since":"2001-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40033397","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Prioritätsrechte**
-§ 8. (1) Wird eine Sorte oder eine Sortenbezeichnung von mehreren Personen unabhängig voneinander beim Sortenschutzamt angemeldet, so geht die frühere Anmeldung der späteren im Rang vor. Entscheidend ist der Tag des Einlangens der Anmeldung beim Sortenschutzamt. Mehrere am selben Tag eingelangte Anmeldungen einer Sorte haben den gleichen Rang. Bei gleichrangigen Bekanntgaben von Sortenbezeichnungen für Sorten verwandter Arten ist vom Sortenschutzamt durch Los zu ermitteln, für wen die bekannt gegebene Sortenbezeichnung zu registrieren ist, falls eine Einigung nicht zustande kommt.
-(2) Abweichend davon ist dem Anmelder für eine Sorte, die er bereits in einem anderen EWR-, Mitglied- oder Verbandsstaat zum Sortenschutz angemeldet hat, vom Sortenschutzamt der dem Tag dieser Anmeldung entsprechende Rang einzuräumen. Das Prioritätsrecht wird jedoch nur erworben, wenn
-- 1. es in der Anmeldung beim Sortenschutzamt ausdrücklich geltend gemacht wird,
+§ 8. (1) Wird eine Sorte oder eine Sortenbezeichnung von mehreren Personen unabhängig voneinander beim Bundesamt für Ernährungssicherheit angemeldet, so geht die frühere Anmeldung der späteren im Rang vor. Entscheidend ist der Tag des Einlangens der Anmeldung beim Bundesamt für Ernährungssicherheit. Mehrere am selben Tag eingelangte Anmeldungen einer Sorte haben den gleichen Rang. Bei gleichrangigen Bekanntgaben von Sortenbezeichnungen für Sorten verwandter Arten ist vom Sortenschutzamt (Anm.: richtig: Bundesamt für Ernährungssicherheit) durch Los zu ermitteln, für wen die bekannt gegebene Sortenbezeichnung zu registrieren ist, falls eine Einigung nicht zustande kommt.
+(2) Abweichend davon ist dem Anmelder für eine Sorte, die er bereits in einem anderen EWR-, Mitglied- oder Verbandsstaat zum Sortenschutz angemeldet hat, vom Bundesamt für Ernährungssicherheit der dem Tag dieser Anmeldung entsprechende Rang einzuräumen. Das Prioritätsrecht wird jedoch nur erworben, wenn
+- 1. es in der Anmeldung beim Bundesamt für Ernährungssicherheit ausdrücklich geltend gemacht wird,
 - 2. zum Zeitpunkt der Geltendmachung nicht mehr als ein Jahr seit der früheren Anmeldung verstrichen ist und
 - 3. spätestens drei Monate nach der Geltendmachung die frühere Anmeldung durch Vorlage von Kopien der Anmeldeunterlagen nachgewiesen wird; die Kopien müssen von der ausländischen Anmeldebehörde beglaubigt sein.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40023028","since":"2001-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40033398","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Bekanntmachung von Anmeldungen**
-§ 9. (1) Das Sortenschutzamt hat Anmeldungen der Sorte, die nicht von vornherein zurückzuweisen oder abzuweisen sind, auf Grund der Angaben des Anmelders im Sorten- und Saatgutblatt bekannt zu machen.
-Die Bekanntmachung hat zumindest zu enthalten:
+§ 9. (1) Das Bundesamt für Ernährungssicherheit hat Anmeldungen der Sorte, die nicht von vornherein zurückzuweisen oder abzuweisen sind, auf Grund der Angaben des Anmelders im Sorten- und Saatgutblatt bekannt zu machen. Die Bekanntmachung hat zumindest zu enthalten:
 - 1. die Art,
 - 2. die Anmelde- oder die Sortenbezeichnung,
 - 3. den Anmeldetag,
 - 4. ein allfällig geltend gemachtes Prioritätsrecht,
 - 5. Namen, Staatsangehörigkeit und Adresse des Anmelders und
 - 6. das Aktenzeichen der Anmeldung.
-(2) Das Sortenschutzamt hat auf Verlangen jedermann Einsicht in die Anmeldungsunterlagen und in die Prüfungsergebnisse zu gewähren und die Besichtigung der Anbauversuche zu gestatten. Von der Einsicht sind auszuschließen:
+(2) Das Bundesamt für Ernährungssicherheit hat auf Verlangen jedermann Einsicht in die Anmeldungsunterlagen und in die Prüfungsergebnisse zu gewähren und die Besichtigung der Anbauversuche zu gestatten. Von der Einsicht sind auszuschließen:
 - 1. bei Sorten, deren Pflanzen durch Kreuzung bestimmter Erbkomponenten erzeugt werden, die Angaben über die Erbkomponenten sowie
 - 2. Geschäfts- und Betriebsgeheimnisse.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40023029","since":"2001-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR40033399","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Einwendungen gegen die Anmeldung der Sorte**
-§ 10. (1) Beim Sortenschutzamt kann jedermann schriftlich begründete Einwendungen erheben, dass
+§ 10. (1) Beim Bundesamt für Ernährungssicherheit kann jedermann schriftlich begründete Einwendungen erheben, dass
 - 1. die Sorte den Schutzvoraussetzungen nicht entspreche oder
 - 2. die Sortenbezeichnung nicht zulässig sei oder
 - 3. der Anmelder nicht Berechtigter sei.
@@ -169,54 +168,54 @@ Die Bekanntmachung hat zumindest zu enthalten:
 - 1. gemäß Abs. 1 Z 1 bis zum Abschluss des Verfahrens,
 - 2. gemäß Abs. 1 Z 2 bis zum Ablauf von drei Monaten nach Bekanntmachung der Sortenbezeichnung im Sorten- und Saatgutblatt und
 - 3. gemäß Abs. 1 Z 3 bis zum Ablauf von drei Monaten nach Bekanntmachung der Anmeldung der Sorte im Sorten- und Saatgutblatt.
-(3) Dem Einwender ist auf sein schriftliches Verlangen über das Ergebnis der Prüfung vom Sortenschutzamt Auskunft zu geben. Führt eine Einwendung gemäß Abs. 1 Z 3 zur rechtskräftigen Zurückweisung oder Abweisung oder Zurückziehung der Anmeldung der Sorte, so ist dies dem Einwender unverzüglich schriftlich vom Sortenschutzamt mitzuteilen. Meldet der Einwender innerhalb eines Monats nach Zustellung der schriftlichen Mitteilung die Sorte an und weist er nach, dass er Berechtigter ist, kann er verlangen, dass als Anmeldetag der Tag der früheren Anmeldung gilt.
+(3) Dem Einwender ist auf sein schriftliches Verlangen über das Ergebnis der Prüfung vom Bundesamt für Ernährungssicherheit Auskunft zu geben. Führt eine Einwendung gemäß Abs. 1 Z 3 zur rechtskräftigen Zurückweisung oder Abweisung oder Zurückziehung der Anmeldung der Sorte, so ist dies dem Einwender unverzüglich schriftlich vom Bundesamt für Ernährungssicherheit mitzuteilen. Meldet der Einwender innerhalb eines Monats nach Zustellung der schriftlichen Mitteilung die Sorte an und weist er nach, dass er Berechtigter ist, kann er verlangen, dass als Anmeldetag der Tag der früheren Anmeldung gilt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40023030","since":"2001-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40033400","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Sortenprüfungen**
-§ 11. (1) Das Sortenschutzamt hat auf Grund eigener Anbauversuche oder anderer geeigneter Untersuchungen zu prüfen, ob die Sorte den Schutzvoraussetzungen entspricht (Registerprüfung). Die Prüfung ist so lange durchzuführen, wie es eine verlässliche Beurteilung erfordert.
-(2) Das Sortenschutzamt kann seiner Beurteilung anstelle eigener Prüfungen die Ergebnisse anderer Prüfstellen von EWR-, Mitglied- oder Verbandsstaaten zugrunde legen, wenn diese Prüfstellen auf Grund ihrer technischen Ausstattung, ihrer Prüfmethoden und ihrer örtlichen Anbauverhältnisse für eine Registerprüfung in Betracht kommen und die Ergebnisse dem Sortenschutzamt vorliegen.
+§ 11. (1) Das Bundesamt für Ernährungssicherheit hat auf Grund eigener Anbauversuche oder anderer geeigneter Untersuchungen zu prüfen, ob die Sorte den Schutzvoraussetzungen entspricht (Registerprüfung). Die Prüfung ist so lange durchzuführen, wie es eine verlässliche Beurteilung erfordert.
+(2) Das Bundesamt für Ernährungssicherheit kann seiner Beurteilung anstelle eigener Prüfungen die Ergebnisse anderer Prüfstellen von EWR-, Mitglied- oder Verbandsstaaten zugrunde legen, wenn diese Prüfstellen auf Grund ihrer technischen Ausstattung, ihrer Prüfmethoden und ihrer örtlichen Anbauverhältnisse für eine Registerprüfung in Betracht kommen und die Ergebnisse dem Bundesamt für Ernährungssicherheit vorliegen.
 (3) Der Anmelder hat
-- 1. dem Sortenschutzamt
+- 1. dem Bundesamt für Ernährungssicherheit
   - a) das für die Prüfung erforderliche Vermehrungsmaterial der Sorte sowie von Erbkomponenten, die bei der Erzeugung der Sorte verwendet werden, unentgeltlich zur Verfügung zu stellen,
   - b) alle Auskünfte über die Erhaltung der Sorte zu erteilen und deren Überprüfung zu gestatten,
   - c) Betriebsbesichtigungen zuzulassen,
-- 2. dem Sortenschutzamt zu gestatten,
+- 2. dem Bundesamt für Ernährungssicherheit zu gestatten,
   - a) unentgeltlich Proben der Sorte im erforderlichen Ausmaß zu entnehmen und
   - b) in die Aufzeichnungen über die Erhaltung der Sorte Einsicht zu nehmen.
-Kommt der Anmelder trotz schriftlicher Mahnung und Einräumung einer angemessenen Nachfrist diesen Verpflichtungen nicht nach, so ist die Anmeldung vom Sortenschutzamt mit Bescheid zurückzuweisen.
-(4) Kann sich der Anmelder auf ein Prioritätsrecht berufen, so ist über seinen Antrag vom Sortenschutzamt die Prüfung bis längstens fünf Jahre nach Anmeldung in einem anderen EWR-, Mitglied- oder Verbandsstaat auszusetzen. Die Zurückziehung oder Ablehnung einer Anmeldung hat zur Folge, dass die Prüfung vom Sortenschutzamt nach einer angemessenen Frist umgehend einzuleiten ist.
-(5) Nach Erteilung des Sortenschutzes hat das Sortenschutzamt zu prüfen, ob das Fortbestehen der geschützten Sorte gesichert ist, wenn sich der Verdacht ergibt, dass der Sortenschutzinhaber keine ausreichenden Maßnahmen zur Sicherung des Fortbestehens der Sorte setzt. Zum Zweck der Prüfung ist das Sortenschutzamt ermächtigt, beim Sortenschutzinhaber
+Kommt der Anmelder trotz schriftlicher Mahnung und Einräumung einer angemessenen Nachfrist diesen Verpflichtungen nicht nach, so ist die Anmeldung vom Bundesamt für Ernährungssicherheit mit Bescheid zurückzuweisen.
+(4) Kann sich der Anmelder auf ein Prioritätsrecht berufen, so ist über seinen Antrag vom Bundesamt für Ernährungssicherheit die Prüfung bis längstens fünf Jahre nach Anmeldung in einem anderen EWR-, Mitglied- oder Verbandsstaat auszusetzen. Die Zurückziehung oder Ablehnung einer Anmeldung hat zur Folge, dass die Prüfung vom Bundesamt für Ernährungssicherheit nach einer angemessenen Frist umgehend einzuleiten ist.
+(5) Nach Erteilung des Sortenschutzes hat das Bundesamt für Ernährungssicherheit zu prüfen, ob das Fortbestehen der geschützten Sorte gesichert ist, wenn sich der Verdacht ergibt, dass der Sortenschutzinhaber keine ausreichenden Maßnahmen zur Sicherung des Fortbestehens der Sorte setzt. Zum Zweck der Prüfung ist das Bundesamt für Ernährungssicherheit ermächtigt, beim Sortenschutzinhaber
 - 1. Betriebsbesichtigungen vorzunehmen,
 - 2. unentgeltlich Proben der Sorte im erforderlichen Ausmaß zu entnehmen und
 - 3. in die Aufzeichnungen über die Erhaltung der Sorte Einsicht zu nehmen.
-(6) Das Sortenschutzamt ist ermächtigt, Ergebnisse sowohl der eigenen als auch der von anderen inländischen Prüfstellen vorgenommenen Sortenprüfungen Prüfstellen eines EWR-, Mitglied- oder Verbandsstaates, die für die Erteilung des Sortenschutzes oder eines gleichwertigen Schutzrechtes zuständig sind, bekannt zu geben.
+(6) Das Bundesamt für Ernährungssicherheit ist ermächtigt, Ergebnisse sowohl der eigenen als auch der von anderen inländischen Prüfstellen vorgenommenen Sortenprüfungen Prüfstellen eines EWR-, Mitglied- oder Verbandsstaates, die für die Erteilung des Sortenschutzes oder eines gleichwertigen Schutzrechtes zuständig sind, bekannt zu geben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40023031","since":"2001-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40033401","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Erteilung des Sortenschutzes**
-§ 12. (1) Die angemeldete Sorte ist vom Sortenschutzamt ins Sortenschutzregister einzutragen, wenn
+§ 12. (1) Die angemeldete Sorte ist vom Bundesamt für Ernährungssicherheit ins Sortenschutzregister einzutragen, wenn
 - 1. sämtliche Voraussetzungen für die Erteilung des Sortenschutzes vorliegen und
 - 2. eine zulässige Sortenbezeichnung bekannt gegeben wurde.
-(2) Dem Sortenschutzinhaber ist über die Eintragung des Sortenschutzrechts ins Sortenschutzregister eine Urkunde auszustellen. Erfolgt keine Eintragung in das Sortenschutzregister, ist vom Sortenschutzamt ein abweisender Bescheid zu erlassen.
+(2) Dem Sortenschutzinhaber ist über die Eintragung des Sortenschutzrechts ins Sortenschutzregister eine Urkunde auszustellen. Erfolgt keine Eintragung in das Sortenschutzregister, ist vom Bundesamt für Ernährungssicherheit ein abweisender Bescheid zu erlassen.
 (3) Der Anmelder auf Sortenschutz hat vom Tag der Bekanntmachung der Anmeldung im Sorten- und Saatgutblatt bis zur Erteilung des Sortenschutzes Anspruch auf eine angemessene Vergütung gegen jeden, der Handlungen setzt, die der Zustimmung des Sortenschutzinhabers gemäß § 4 bedürfen. Dieser Anspruch kann jedoch erst ab der Sortenschutzerteilung geltend gemacht werden und verjährt ein Jahr nach der Bekanntmachung der Sortenschutzerteilung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40023032","since":"2001-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40033402","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Übertragung des Sortenschutzes**
 § 13. (1) Die rechtsgeschäftliche Übertragung des Sortenschutzes wird auf schriftlichen Antrag eines der Beteiligten mit der Eintragung in das Sortenschutzregister wirksam. Dem Antrag auf Eintragung ist die Urkunde, auf Grund der die Eintragung geschehen soll, anzuschließen.
-(2) Die Rangordnung wird durch die Reihenfolge der an das Sortenschutzamt gelangten Anträge auf Eintragung bestimmt, vorausgesetzt, dass der Antrag zur Eintragung führt. Gleichzeitig eingelangte Anträge genießen die gleiche Rangordnung.
+(2) Die Rangordnung wird durch die Reihenfolge der an das Bundesamt für Ernährungssicherheit gelangten Anträge auf Eintragung bestimmt, vorausgesetzt, dass der Antrag zur Eintragung führt. Gleichzeitig eingelangte Anträge genießen die gleiche Rangordnung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40023033","since":"2001-09-01"} -->
+<!-- {"label":"§ 14","id":"NOR40033403","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Aufhebung des Sortenschutzes**
-§ 14. (1) Der Sortenschutz ist vom Sortenschutzamt aufzuheben, wenn die Sorte nicht oder nicht mehr homogen oder beständig ist.
-(2) Der Sortenschutz ist vom Sortenschutzamt aufzuheben, wenn der Sortenschutzinhaber trotz schriftlicher Mahnung und Einräumung einer angemessenen Frist
-- 1. dem Sortenschutzamt die notwendigen Auskünfte nicht erteilt oder die Unterlagen oder das Vermehrungsmaterial nicht vorlegt, das für die Überwachung der Erhaltung der Sorte notwendig ist,
+§ 14. (1) Der Sortenschutz ist vom Bundesamt für Ernährungssicherheit aufzuheben, wenn die Sorte nicht oder nicht mehr homogen oder beständig ist.
+(2) Der Sortenschutz ist vom Bundesamt für Ernährungssicherheit aufzuheben, wenn der Sortenschutzinhaber trotz schriftlicher Mahnung und Einräumung einer angemessenen Frist
+- 1. dem Bundesamt für Ernährungssicherheit die notwendigen Auskünfte nicht erteilt oder die Unterlagen oder das Vermehrungsmaterial nicht vorlegt, das für die Überwachung der Erhaltung der Sorte notwendig ist,
 - 2. die fälligen Jahresgebühren nicht entrichtet oder,
 - 3. falls die Sortenbezeichnung nach Erteilung des Sortenschutzes gelöscht wird, keine andere geeignete Sortenbezeichnung vorlegt.
 
@@ -233,11 +232,11 @@ Kommt der Anmelder trotz schriftlicher Mahnung und Einräumung einer angemessene
 (5) Die aus der Nichtigerklärung und der behördlichen Übertragung entspringenden wechselseitigen Ersatz- und Rückforderungsansprüche sind nach bürgerlichem Recht zu beurteilen und im Zivilrechtsweg geltend zu machen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40023035","since":"2001-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR40033404","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Pflichten des Sortenschutzinhabers**
 § 16. (1) Der Sortenschutzinhaber ist verpflichtet, ausreichende Maßnahmen zur Sicherung des Fortbestehens der Sorte zu setzen.
-(2) Der Sortenschutzinhaber hat dem Sortenschutzamt
+(2) Der Sortenschutzinhaber hat dem Bundesamt für Ernährungssicherheit
 - 1. die Prüfung der Sicherung des Fortbestandes der Sorte zu ermöglichen,
 - 2. das zur Prüfung der geschützten Sorte erforderliche Vermehrungsmaterial sowie Vermehrungsmaterial von Erbkomponenten, die bei der Erzeugung der Sorte verwendet werden, unentgeltlich zur Verfügung zu stellen,
 - 3. die erforderlichen Auskünfte zu erteilen,
@@ -246,32 +245,32 @@ Kommt der Anmelder trotz schriftlicher Mahnung und Einräumung einer angemessene
 - 6. alle Orte und Beförderungsmittel, die zur Erzeugung oder zum Vertrieb der geschützten Sorte dienen, bekannt zu geben und den Zutritt zu gestatten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40023036","since":"2001-09-01"} -->
+<!-- {"label":"§ 17","id":"NOR40033405","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **3. Teil**
 **Sortenbezeichnung**
 **Anmelde- und Sortenbezeichnung**
-§ 17. (1) Vermehrungsmaterial einer geschützten Sorte darf während der Dauer des Sortenschutzes und auch nach dem Ende des Sortenschutzes nur unter der vom Sortenschutzamt registrierten Sortenbezeichnung vertrieben werden. Im Verfahren auf Sortenschutzerteilung kann eine Anmeldebezeichnung verwendet werden.
+§ 17. (1) Vermehrungsmaterial einer geschützten Sorte darf während der Dauer des Sortenschutzes und auch nach dem Ende des Sortenschutzes nur unter der vom Bundesamt für Ernährungssicherheit registrierten Sortenbezeichnung vertrieben werden. Im Verfahren auf Sortenschutzerteilung kann eine Anmeldebezeichnung verwendet werden.
 (2) Eine Anmelde- oder Sortenbezeichnung ist zulässig, wenn sie der Verordnung (EG) Nr. 2100/1994 und der Verordnung (EG) Nr. 930/2000 der Kommission vom 4. Mai 2000 mit Durchführungsbestimmungen über die Eignung von Sortenbezeichnungen für landwirtschaftliche Pflanzenarten und für Gemüsearten (ABl. Nr. L 108 vom 5. Mai 2000, S 3) entspricht und kein Ausschließungsgrund vorliegt.
 (3) Von der Registrierung sind Bezeichnungen ausgeschlossen, die
 - 1. einer Bezeichnung ähnlich sind, die im Inland oder in einem EWR-, Mitglied- oder Verbandsstaat für eine Sorte verwendet wird oder wurde, die derselben Art wie die angemeldete Sorte oder einer verwandten Art angehört, es sei denn, dass die ältere Sorte nicht mehr geschützt ist und nicht mehr verwendet wird und ihre Bezeichnung keine besondere Bedeutung erlangt hat,
 - 2. Ärgernis erregen können,
 - 3. zur Täuschung, insbesondere über Identität, Herkunft, Eigenschaften oder Wert der Sorte, geeignet sind,
 - 4. ausschließlich aus Angaben über die Beschaffenheit oder aus Pflanzennamen bestehen,
-- 5. die Worte “Sorte” oder “Hybrid” enthalten.
-(4) Nach Abschluss der Sortenprüfung hat das Sortenschutzamt bei einer Sorte, für die nur eine Anmeldebezeichnung vorliegt, den Anmelder unter Einräumung einer angemessenen Frist zur Bekanntgabe einer Sortenbezeichnung aufzufordern. Kommt der Anmelder dieser Aufforderung nicht nach, so ist die Anmeldung der Sorte vom Sortenschutzamt mit Bescheid zurückzuweisen.
-(5) Ist eine Anmelde- oder Sortenbezeichnung nicht zulässig, so ist der Anmelder vom Sortenschutzamt aufzufordern, binnen angemessener Frist eine zulässige Bezeichnung bekannt zu geben. Bei ungenütztem Verstreichen der Frist ist die Anmeldung der Sorte vom Sortenschutzamt mit Bescheid zurückzuweisen.
-(6) Wurde die Sorte bereits in einem anderen EWR-, Mitglied- oder Verbandsstaat angemeldet oder geschützt, so darf nur die dort verwendete Sortenbezeichnung vom Sortenschutzamt registriert werden, sofern nicht die Abs. 2 und 3 entgegenstehen.
+- 5. die Worte „Sorte“ oder „Hybrid“ enthalten.
+(4) Nach Abschluss der Sortenprüfung hat das Bundesamt für Ernährungssicherheit bei einer Sorte, für die nur eine Anmeldebezeichnung vorliegt, den Anmelder unter Einräumung einer angemessenen Frist zur Bekanntgabe einer Sortenbezeichnung aufzufordern. Kommt der Anmelder dieser Aufforderung nicht nach, so ist die Anmeldung der Sorte vom Bundesamt für Ernährungssicherheit mit Bescheid zurückzuweisen.
+(5) Ist eine Anmelde- oder Sortenbezeichnung nicht zulässig, so ist der Anmelder vom Bundesamt für Ernährungssicherheit aufzufordern, binnen angemessener Frist eine zulässige Bezeichnung bekannt zu geben. Bei ungenütztem Verstreichen der Frist ist die Anmeldung der Sorte vom Bundesamt für Ernährungssicherheit mit Bescheid zurückzuweisen.
+(6) Wurde die Sorte bereits in einem anderen EWR-, Mitglied- oder Verbandsstaat angemeldet oder geschützt, so darf nur die dort verwendete Sortenbezeichnung vom Bundesamt für Ernährungssicherheit registriert werden, sofern nicht die Abs. 2 und 3 entgegenstehen.
 (7) Ab der Eintragung der Sorte in das Sortenschutzregister kann der Sortenschutzinhaber das Recht aus einem ihm zustehenden Kennzeichenrecht, das der Sortenbezeichnung ähnlich ist, für die betreffende Sorte nicht geltend machen.
-(8) Die Sortenbezeichnung ist vom Sortenschutzamt von Amts wegen zu löschen, wenn
+(8) Die Sortenbezeichnung ist vom Bundesamt für Ernährungssicherheit von Amts wegen zu löschen, wenn
 - 1. sich herausstellt, dass
   - a) die Sortenbezeichnung dem Abs. 2 nicht oder nicht mehr entspricht,
   - b) ein Ausschließungsgrund gemäß Abs. 3 vorliegt,
   - c) dem Abs. 6 nicht oder nicht mehr entspricht,
 - 2. der Sortenschutzinhaber unter Glaubhaftmachung eines berechtigten Interesses die Löschung beantragt oder
 - 3. einem Löschungsantrag rechtskräftig stattgegeben wurde.
-Der Sortenschutzinhaber ist in diesen Fällen vom Sortenschutzamt aufzufordern, eine neue Sortenbezeichnung zur Registrierung bekannt zu geben, wobei Abs. 6 nicht anzuwenden ist.
-(9) Die registrierte Sortenbezeichnung und die Art, der die geschützte Sorte angehört, sind dem Patentamt vom Sortenschutzamt schriftlich mitzuteilen.
+Der Sortenschutzinhaber ist in diesen Fällen vom Bundesamt für Ernährungssicherheit aufzufordern, eine neue Sortenbezeichnung zur Registrierung bekannt zu geben, wobei Abs. 6 nicht anzuwenden ist.
+(9) Die registrierte Sortenbezeichnung und die Art, der die geschützte Sorte angehört, sind dem Patentamt vom Bundesamt für Ernährungssicherheit schriftlich mitzuteilen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40023037","since":"2001-09-01"} -->
@@ -288,14 +287,14 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Sortenschutzamt aufzufordern, 
 (4) Der Lauf der im Abs. 2 genannten Fünfjahresfrist beginnt hinsichtlich der im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Ansprüche gegen den Inhaber einer zu diesem Zeitpunkt eingetragenen Sortenbezeichnung mit dem In-Kraft-Treten dieses Bundesgesetzes. Ein Antrag auf Löschung gemäß Abs. 1 Z 4 ist abzuweisen, wenn zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes die im § 16 Abs. 2 des Sortenschutzgesetzes, BGBl. Nr. 108/1993, vorgesehene Frist bereits verstrichen ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40023038","since":"2001-09-01"} -->
+<!-- {"label":"§ 19","id":"NOR40033406","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **4. Teil**
 **Behörden**
 **Zuständigkeit und Verfahrensrecht**
-§ 19. (1) Sortenschutzamt ist das Bundesamt und Forschungszentrum für Landwirtschaft.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat über Berufungen gegen Entscheidungen des Sortenschutzamtes zu entscheiden.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist gegenüber dem Sortenschutzamt die sachlich in Betracht kommende Oberbehörde im Sinne des AVG.
+§ 19. (1) Sortenschutzamt ist das Bundesamt für Ernährungssicherheit.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat über Berufungen gegen Entscheidungen des Bundesamtes für Ernährungssicherheit zu entscheiden.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist gegenüber dem Bundesamt für Ernährungssicherheit die sachlich in Betracht kommende Oberbehörde im Sinne des AVG.
 (4) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, haben die Behörden das AVG anzuwenden.
 (5) Soweit in diesem Bundesgesetz auf andere Rechtsvorschriften verwiesen wird, ist dies in der jeweils geltenden Fassung zu verstehen.
 
@@ -312,10 +311,10 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Sortenschutzamt aufzufordern, 
 (4) Auf die Senatszusammensetzung im Verfahren gemäß Abs. 1 Z 1 und 2 ist das Patentgesetz 1970 mit der Maßgabe anzuwenden, dass jedem Senat der Nichtigkeitsabteilung des Patentamtes ein fachtechnisches und jedem Senat des Obersten Patent- und Markensenates ein rechtskundiges und ein fachtechnisches Mitglied anzugehören haben, die auf Vorschlag des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie ernannt worden sind. Auf die Zusammensetzung im Verfahren gemäß Abs. 1 Z 3 ist das Markenschutzgesetz 1970 anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40023040","since":"2001-09-01"} -->
+<!-- {"label":"§ 21","id":"NOR40033407","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Sorten- und Saatgutblatt**
-§ 21. (1) Das Sortenschutzamt hat ein mindestens vierteljährlich erscheinendes Sorten- und Saatgutblatt herauszugeben.
+§ 21. (1) Das Bundesamt für Ernährungssicherheit hat ein mindestens vierteljährlich erscheinendes Sorten- und Saatgutblatt herauszugeben.
 (2) Im Sorten- und Saatgutblatt sind zu veröffentlichen:
 - 1. die Anmeldung auf Erteilung des Sortenschutzes,
 - 2. die Zurückziehung, die Abweisung und die Zurückweisung einer bekannt gemachten Anmeldung,
@@ -332,10 +331,10 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Sortenschutzamt aufzufordern, 
   - e) sonstige Angelegenheiten von allgemeinem Interesse, die das Sorten- und Saatgutwesen betreffen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40023041","since":"2001-09-01"} -->
+<!-- {"label":"§ 22","id":"NOR40033408","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Sortenschutzregister**
-§ 22. (1) Das Sortenschutzamt hat ein öffentliches Sortenschutzregister zu führen.
+§ 22. (1) Das Bundesamt für Ernährungssicherheit hat ein öffentliches Sortenschutzregister zu führen.
 (2) In das Sortenschutzregister sind unter Angabe des Tages der Eintragung einzutragen:
 - 1. die Registernummer,
 - 2. der Tag der Anmeldung und allenfalls der Prioritätstag,
@@ -353,18 +352,18 @@ Der Sortenschutzinhaber ist in diesen Fällen vom Sortenschutzamt aufzufordern, 
 - 10. der Tag und der Grund des Endes des Sortenschutzes,
 - 11. die Nichtigerklärung sowie
 - 12. die rechtsgeschäftlichen und behördlichen Übertragungen.
-(3) Während der Amtsstunden kann jedermann beim Sortenschutzamt in das Sortenschutzregister Einsicht nehmen und an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen Möglichkeiten auf eigene Kosten Auszüge anfertigen lassen. Von der Einsicht sind auszuschließen:
+(3) Während der Amtsstunden kann jedermann beim Bundesamt für Ernährungssicherheit in das Sortenschutzregister Einsicht nehmen und an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen Möglichkeiten auf eigene Kosten Auszüge anfertigen lassen. Von der Einsicht sind auszuschließen:
 - 1. bei Sorten, deren Pflanzen durch Kreuzung bestimmter Erbkomponenten erzeugt werden, die Angaben über die Erbkomponenten sowie
 - 2. Geschäfts- und Betriebsgeheimnisse.
 (4) Die Verarbeitung von Daten im Sinne des Datenschutzgesetzes 2000 zum Zweck der automationsunterstützten Führung des Sortenschutzregisters ist zulässig.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40023042","since":"2001-09-01"} -->
+<!-- {"label":"§ 23","id":"NOR40033409","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **5. Teil**
 **Sonstige Bestimmungen**
 **Gebühren**
-§ 23. (1) Für die Tätigkeiten des Sortenschutzamtes nach diesem Bundesgesetz sind Gebühren zu entrichten.
+§ 23. (1) Für die Tätigkeiten des Bundesamtes für Ernährungssicherheit nach diesem Bundesgesetz sind Gebühren zu entrichten.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen entsprechend den durchschnittlich auflaufenden Kosten die Gebühren, deren Fälligkeit und die Art der Einhebung in einem Tarif festzusetzen.
 
 ## § 24
