@@ -1,0 +1,295 @@
+---
+title: "Allgemeines Pensionsgesetz"
+short: "APG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 142/2004"
+source_id: "20003831"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Allgemeines Pensionsgesetz
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40060226","since":"2005-01-01"} -->
+
+**Zitierungen**
+§ 2. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes bestimmt wird, in der jeweils geltenden Fassung anzuwenden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40060227","since":"2005-01-01"} -->
+
+**Versicherungszeiten**
+§ 3. (1) Versicherungszeiten nach diesem Bundesgesetz sind nach dem 31. Dezember 2004 erworbene
+- 1. Zeiten einer Pflichtversicherung in der Pensionsversicherung nach dem ASVG, GSVG, FSVG und BSVG auf Grund einer Erwerbstätigkeit,
+- 2. Zeiten einer Pflichtversicherung in der Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. a bis g ASVG, nach § 3 Abs. 3 GSVG, nach § 4a BSVG und nach Art. II Abschnitt 2a AlVG, für die der Bund, das Bundesministerium für Landesverteidigung, das Arbeitsmarktservice oder ein öffentlicher Fonds Beiträge zu zahlen hat,
+- 3. Zeiten einer freiwilligen Versicherung in der Pensionsversicherung nach dem ASVG, GSVG, FSVG und BSVG.
+(2) Als Zeiten einer Pflichtversicherung nach Abs. 1 Z 1 gelten auch Zeiten einer Pflichtversicherung nach § 225 Abs. 1 Z 4 bis 7 ASVG, für die ein Überweisungs- oder Anrechnungsbetrag geleistet wurde, sowie Zeiten einer Anhaltung nach § 506a ASVG.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40060228","since":"2005-01-01"} -->
+
+**ABSCHNITT 2**
+**Leistungen**
+**Alterspension, Anspruch**
+§ 4. (1) Anspruch auf Alterspension hat die versicherte Person nach Vollendung des 65. Lebensjahres (Regelpensionsalter), wenn bis zum Stichtag (§ 223 Abs. 2 ASVG) mindestens 180 Versicherungsmonate nach diesem Bundesgesetz (§ 3) vorliegen, von denen mindestens 84 auf Grund einer Erwerbstätigkeit erworben wurden (Mindestversicherungszeit).
+(2) Abweichend von Abs. 1 kann die Alterspension bereits nach Vollendung des 62. Lebensjahres beansprucht werden (Korridorpension), wenn die versicherte Person
+- 1. mindestens 450 für die Leistung zu berücksichtigende Versicherungsmonate nach diesem oder einem anderen Bundesgesetz erworben hat und
+- 2. am Stichtag (§ 223 Abs. 2 ASVG) weder einer Pflichtversicherung in der Pensionsversicherung auf Grund einer Erwerbstätigkeit unterliegt noch ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt.
+(3) (Anm.: Tritt mit 1.1.2007 in Kraft)
+(4) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat mit Verordnung festzulegen, unter welchen psychisch oder physisch besonders belastenden Arbeitsbedingungen Schwerarbeit in einem Kalendermonat im Sinne dieses Bundesgesetzes vorliegt. Er hat dabei auf einen gemeinsamen Vorschlag der gesetzlichen beruflichen Interessenvertretungen der nach dem ASVG, GSVG, FSVG und BSVG pensionsversicherten Erwerbstätigen Bedacht zu nehmen. Die Verordnung hat auch Bestimmungen über die Meldung der Schwerarbeitszeiten zu enthalten. Sie bedarf der Zustimmung der Bundesregierung.
+(5) Für die Erfüllung der Mindestversicherungszeit nach Abs. 1 gelten als Versicherungsmonate, die auf Grund einer Erwerbstätigkeit erworben wurden, auch folgende Zeiten:
+- 1. Zeiten einer Selbstversicherung nach § 18a ASVG;
+- 2. Zeiten einer Weiterversicherung nach § 17 ASVG für den in § 77 Abs. 6 ASVG genannten Personenkreis, Zeiten einer Weiterversicherung nach § 12 GSVG für den in § 33 Abs. 9 GSVG genannten Personenkreis und Zeiten einer Weiterversicherung nach § 9 BSVG für den in § 28 Abs. 6 BSVG genannten Personenkreis;
+- 3. Zeiten einer Familienhospizkarenz nach den §§ 14a und 14b des Arbeitsvertragsrechts-Anpassungsgesetzes, BGBl. Nr. 459/1993, nach § 78d des Beamten-Dienstrechtsgesetzes 1979 und nach § 32 AlVG.
+(6) Bei der Anwendung von Abs. 2 Z 2 und Abs. 3 Z 2 bleiben außer Betracht:
+- 1. eine Pflichtversicherung auf Grund einer Beschäftigung als HausbesorgerIn im Sinne des Hausbesorgergesetzes, wenn das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen nicht übersteigt;
+- 2. eine Pflichtversicherung in der Pensionsversicherung nach dem BSVG, wenn der Einheitswert des bäuerlichen Betriebes 2 400 €
+nicht übersteigt;
+- 3. eine Pflichtversicherung in der Pensionsversicherung nach § 471g ASVG trotz Nichtüberschreitung der Geringfügigkeitsgrenze (§ 5 Abs. 2 ASVG);
+- 4. eine Pflichtversicherung in der Pensionsversicherung nach § 2 Abs. 1 Z 4 GSVG trotz Nichtüberschreitung des zwölffachen Betrages nach § 5 Abs. 2 Z 2 ASVG bei Einkünften nach § 25 Abs. 1 GSVG aus dieser Erwerbstätigkeit, und zwar unter der Voraussetzung, dass sowohl die Aufnahme der Ausübung der Erwerbstätigkeit als auch deren Unterbrechung oder Beendigung rechtzeitig (§ 18 GSVG) gemeldet wird;
+- 5. eine Pflichtversicherung für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt nach § 11 Abs. 2 zweiter Satz ASVG.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40060230","since":"2005-01-01"} -->
+
+**Invaliditäts-, Berufsunfähigkeits- und Erwerbsunfähigkeitspension, Ausmaß**
+§ 6. (1) Wird die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach Vollendung des 60. Lebensjahres in Anspruch genommen, so bestimmt sich das Ausmaß der Leistung nach § 5.
+(2) Wird die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension vor Vollendung des 60. Lebensjahres in Anspruch genommen, so sind zu ermitteln:
+- 1. die Leistung nach § 5;
+- 2. die Zahl der Monate ab dem Stichtag (§ 223 Abs. 2 ASVG) bis zum Monatsersten nach Vollendung des 60. Lebensjahres (Zurechnungsmonate); fällt der Zeitpunkt der Vollendung des 60. Lebensjahres selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Halbsatzes.
+Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl der Versicherungsmonate den Wert von 476 Monaten übersteigt, sonst aus der Vervielfachung der Leistung nach Z 1 mit der Summe aus den Versicherungsmonaten und Zurechnungsmonaten, die den Wert von 476 Monaten nicht übersteigen darf, geteilt durch die Zahl der Versicherungsmonate.
+(3) Bei der Anwendung des Abs. 2 sind Teilgutschriften, die bis zum Ablauf des Kalenderjahres der Vollendung des 18. Lebensjahres erworben wurden, sowie die darauf entfallenden Versicherungszeiten nur dann zu berücksichtigen, wenn dies für die versicherte Person günstiger ist.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40060231","since":"2005-01-01"} -->
+
+**Hinterbliebenenpensionen (Abfindung), Ausmaß**
+§ 7. Die §§ 264, 266 und 269 ASVG, die §§ 145, 147 und 148a GSVG sowie die §§ 136, 138 und 139a BSVG sind so anzuwenden, dass
+- 1. dann, wenn die versicherte Person im Zeitpunkt des Todes noch keinen Anspruch auf Pension hatte, für die Ermittlung der Leistung die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach § 6 und die Alterspension nach § 5 zu berechnen ist;
+- 2. dann, wenn die versicherte Person im Zeitpunkt des Todes Anspruch auf Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension hatte und nach deren Anfall weitere Versicherungsmonate der Pflichtversicherung erworben hat, die Leistung für jeden dieser Monate unter Anrechnung auf die nach § 6 Abs. 2 zweiter Satz begrenzten Zurechnungsmonate um 0,25% zu erhöhen ist;
+- 3. dann, wenn die versicherte Person im Zeitpunkt des Todes Anspruch auf Korridorpension (§ 4 Abs. 2) oder Schwerarbeitspension (§ 4 Abs. 3) hatte und nach deren Anfall weitere Versicherungsmonate der Pflichtversicherung erworben hat, die Leistung unter sinngemäßer Anwendung des § 9 Abs. 2 von Amts wegen neu festzustellen ist;
+- 4. die Abfindung anstelle des Sechsfachen der Bemessungsgrundlage sechs Vierzehntel und anstelle des Dreifachen der Bemessungsgrundlage drei Vierzehntel jener Bemessungsgrundlage, die bei einem Arbeitsunfall zum Stichtag (§ 223 Abs. 2 ASVG) gegolten hätte, beträgt.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40060232","since":"2005-01-01"} -->
+
+**Anpassung**
+§ 8. Für die Anpassung der Leistungen nach diesem Bundesgesetz gelten die entsprechenden Bestimmungen des ASVG.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40060233","since":"2005-01-01"} -->
+
+**Wegfall der Alterspension**
+§ 9. (1) Die Korridorpension (§ 4 Abs. 2) und die Schwerarbeitspension (§ 4 Abs. 3) fallen in dem Zeitraum weg, in dem die leistungsbeziehende Person vor Erreichung des Regelpensionsalters eine Erwerbstätigkeit ausübt, die eine Pflichtversicherung in der Pensionsversicherung begründet oder aus der sie ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt. Dies gilt nicht für Zeiträume, in denen eine Pflichtversicherung nach § 4 Abs. 6 Z 1 bis 4 besteht. Als Zeiten einer Erwerbstätigkeit im Sinne des ersten Satzes gelten auch Zeiten des Bezuges einer Ersatzleistung für Urlaubsentgelt.
+(2) Bei Erreichung des Regelpensionsalters ist die Leistung von Amts wegen neu festzustellen und dabei für jeden Monat, in dem die Korridorpension (§ 4 Abs. 2) weggefallen ist, um 0,55% und für jeden Monat, in dem die Schwerarbeitspension (§ 4 Abs. 3) weggefallen ist, um den Prozentsatz laut Anlage 1 zu diesem Bundesgesetz zu erhöhen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40060234","since":"2005-01-01"} -->
+
+**ABSCHNITT 3**
+**Pensionskonto**
+**Kontoführung**
+§ 10. (1) Der Hauptverband der österreichischen Sozialversicherungsträger (§ 31 ASVG) hat für jede Person, die in den Geltungsbereich dieses Bundesgesetzes fällt, ein Pensionskonto einzurichten.
+(2) Die Kontoführung beginnt mit jenem Kalenderjahr, in dem erstmals ein Versicherungsverhältnis in der Pensionsversicherung begründet wird, und endet mit Ablauf jenes Kalenderjahres, in das der Stichtag für die (vorzeitige) Alterspension oder der Tod der versicherten Person fällt. Im letzten Jahr der Kontoführung sind nur Versicherungsdaten bis zum Stichtag oder Todeszeitpunkt zu berücksichtigen. Das Pensionskonto ist jährlich nach den §§ 11 und 12 zu aktualisieren.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40060236","since":"2005-01-01"} -->
+
+**Ermittlung der Teil- und der Gesamtgutschrift**
+§ 12. (1) Die Teilgutschrift eines Kalenderjahres ermittelt sich aus der Vervielfachung der Summe der Beitragsgrundlagen nach § 11 Z 1 bis 3 mit dem für das betreffende Kalenderjahr jeweils gültigen Kontoprozentsatz. Übersteigt die Summe der Beitragsgrundlagen nach § 11 Z 1 bis 3 das 420fache der täglichen Höchstbeitragsgrundlage (Jahreshöchstbeitragsgrundlage) des betreffenden Kalenderjahres, so ist die Teilgutschrift durch Vervielfachung der Jahreshöchstbeitragsgrundlage mit dem jeweils gültigen Kontoprozentsatz zu ermitteln. Beitragserstattungen nach § 70 ASVG, nach § 127b GSVG und nach § 118b BSVG sind zu berücksichtigen. § 15 Abs. 2 ist anzuwenden.
+(2) Der Kontoprozentsatz beträgt ab dem Jahr 2005 1,78%. Die Kontoprozentsätze für Kalenderjahre vor dem Jahr 2005 sind in der Anlage 2 zu diesem Bundesgesetz festgelegt.
+(3) Die Gesamtgutschrift eines Kalenderjahres ergibt sich aus der Summe folgender Gutschriften:
+- 1. der Teilgutschrift des betreffenden Kalenderjahres;
+- 2. der Gesamtgutschrift des dem betreffenden Kalenderjahr vorangegangenen Kalenderjahres, die mit der Aufwertungszahl (§ 108a ASVG) des dem betreffenden Kalenderjahr nachfolgenden Kalenderjahres zu vervielfachen ist; die Aufwertungszahlen für Kalenderjahre vor dem Jahr 2005 sind in der Anlage 2 zu diesem Bundesgesetz festgelegt. In dem Kalenderjahr, in das der Stichtag fällt, hat keine Aufwertung der Gesamtgutschrift des vorangegangenen Kalenderjahres zu erfolgen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40060237","since":"2005-01-01"} -->
+
+**Kontomitteilung**
+§ 13. (1) Auf Verlangen der versicherten Person hat der zuständige Pensionsversicherungsträger erstmals im Jahr 2007 aus den jeweils für ein Kalenderjahr (vorläufig) kontenmäßig erfassten Daten rechtsunverbindlich Folgendes mitzuteilen:
+- 1. die Beitragsgrundlagen des betreffenden Kalenderjahres;
+- 2. die von und für die versicherte Person für das betreffende Kalenderjahr entrichteten Beiträge;
+- 3. die im betreffenden Kalenderjahr erworbene Teilgutschrift;
+- 4. die bis zum Ende des betreffenden Kalenderjahres erworbene Gesamtgutschrift.
+(2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass die Kontomitteilung auch automationsunterstützt eingesehen werden kann.
+(3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und die versicherte Person darüber zu informieren.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40060238","since":"2005-01-01"} -->
+
+**Übertragung von Gutschriften bei Kindererziehung**
+§ 14. (1) Der nicht nach § 8 Abs. 1 Z 2 lit. g ASVG oder nach § 3 Abs. 3 Z 4 GSVG oder nach § 4a Z 4 BSVG versicherte Elternteil kann auf Antrag bis zu 50% seiner Teilgutschrift nach § 11 Z 4, soweit sich diese auf eine Erwerbstätigkeit gründet, auf das Pensionskonto des nach § 8 Abs. 1 Z 2 lit. g ASVG oder nach § 3 Abs. 3 Z 4 GSVG oder nach § 4a Z 4 BSVG versicherten Elternteiles übertragen lassen. Die Übertragung ist nur dann zulässig, wenn noch keiner der Elternteile Anspruch auf eine Pension aus eigener Pensionsversicherung hat.
+(2) Es können nur Teilgutschriften für jene Kalenderjahre übertragen werden, in denen eine Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. g ASVG oder nach § 3 Abs. 3 Z 4 GSVG oder nach § 4a Z 4 BSVG bestanden hat. Die Jahreshöchstbeitragsgrundlage darf dabei nicht überschritten werden.
+(3) Die Übertragung der Teilgutschrift ist längstens bis zur Vollendung des 7. Lebensjahres des Kindes bei jenem Pensionsversicherungsträger zu beantragen, dem die antragstellende Person leistungszugehörig ist. Dem Antrag muss eine Vereinbarung der Eltern (Stiefeltern, Wahleltern, Pflegeeltern) über die Übertragung zugrunde liegen. Ein Widerruf der Übertragung ist unzulässig.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40060242","since":"2005-01-01"} -->
+
+Anlage 2
+Jahr Aufwertungs- Bewertung der Konto- Bewertung der
+zahl Zeiten für prozent- Studien- und
+Kindererziehung satz Schulzeiten
+sowie Präsenz-
+bzw. Zivildienst Studien - Schul-
+monatlich täglich zeiten zeiten
+1964 1,067 112,93 € 3,76 € 1,78 202,43 € 101,22 €
+1965 1,057 119,36 € 3,98 € 1,78 213,97 € 106,98 €
+1966 1,087 129,75 € 4,32 € 1,78 232,58 € 116,29 €
+1967 1,137 147,52 € 4,92 € 1,78 264,45 € 132,22 €
+1968 1,097 161,83 € 5,39 € 1,78 290,10 € 145,05 €
+1969 1,088 176,07 € 5,87 € 1,78 315,63 € 157,81 €
+1970 1,065 187,52 € 6,25 € 1,78 336,14 € 168,07 €
+1971 1,059 198,58 € 6,62 € 1,78 355,98 € 177,99 €
+1972 1,086 215,66 € 7,19 € 1,78 386,59 € 193,30 €
+1973 1,121 241,75 € 8,06 € 1,78 433,37 € 216,68 €
+1974 1,121 271,01 € 9,03 € 1,78 485,81 € 242,90 €
+1975 1,120 303,53 € 10,12 € 1,78 544,10 € 272,05 €
+1976 1,131 343,29 € 11,44 € 1,78 615,38 € 307,69 €
+1977 1,112 381,74 € 12,72 € 1,78 684,30 € 342,15 €
+1978 1,097 418,77 € 13,96 € 1,78 750,68 € 375,34 €
+1979 1,097 459,39 € 15,31 € 1,78 823,49 € 411,75 €
+1980 1,082 497,06 € 16,57 € 1,78 891,02 € 445,51 €
+1981 1,069 531,35 € 17,71 € 1,78 952,50 € 476,25 €
+1982 1,063 564,83 € 18,83 € 1,78 1012,51 € 506,25 €
+1983 1,057 597,02 € 19,90 € 1,78 1070,22 € 535,11 €
+1984 1,056 630,46 € 21,02 € 1,78 1130,15 € 565,08 €
+1985 1,047 660,09 € 22,00 € 1,78 1183,27 € 591,64 €
+1986 1,045 689,79 € 22,99 € 1,78 1236,52 € 618,26 €
+1987 1,048 722,90 € 24,10 € 1,78 1295,87 € 647,94 €
+1988 1,049 758,33 € 25,28 € 1,78 1359,37 € 679,68 €
+1989 1,034 784,11 € 26,14 € 1,78 1405,59 € 702,79 €
+1990 1,033 809,98 € 27,00 € 1,78 1451,97 € 725,99 €
+1991 1,043 844,81 € 28,16 € 1,78 1514,41 € 757,20 €
+1992 1,052 888,74 € 29,62 € 1,78 1593,16 € 796,58 €
+1993 1,060 942,07 € 31,40 € 1,78 1688,75 € 844,37 €
+1994 1,056 994,82 € 33,16 € 1,78 1783,32 € 891,66 €
+1995 1,043 1037,60 € 34,59 € 1,78 1860,00 € 930,00 €
+1996 1,045 1084,29 € 36,14 € 1,78 1943,70 € 971,85 €
+1997 1,036 1123,33 € 37,44 € 1,78 2013,67 € 1006,84 €
+1998 1,027 1153,66 € 38,46 € 1,78 2068,04 € 1034,02 €
+1999 1,025 1182,50 € 39,42 € 1,78 2119,74 € 1059,87 €
+2000 1,022 1208,52 € 40,28 € 1,78 2166,38 € 1083,19 €
+2001 1,024 1237,52 € 41,25 € 1,78 2218,37 € 1109,18 €
+2002 1,018 1259,80 € 41,99 € 1,78 2258,30 € 1129,15 €
+2003 1,030 1297,59 € 43,25 € 1,78 2326,05 € 1163,02 €
+2004 1,017 1319,65 € 43,99 € 1,78 2365,59 € 1182,80 €
+2005 1,023 1350,00 € 45,00 € 1,78 2420,00 € 1210,00 €
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40060243","since":"2005-01-01"} -->
+
+**Anlage 3**
+**Monatliche Beitragsgrundlagen für 1972 (ohne Sonderzahlung)**
+| Alter | ASVG-Arbeiter | ASVG-Angestellte |
+| Männer | Frauen | Männer | Frauen |
+| bis 15 | 115,30 € | 164,00 € | 106,00 € | 100,90 € |
+| 16 | 123,90 € | 174,40 € | 121,40 € | 118,20 € |
+| 17 | 157,20 € | 194,10 € | 157,40 € | 156,30 € |
+| 18 | 209,00 € | 218,60 € | 207,40 € | 200,50 € |
+| 19 | 288,30 € | 246,30 € | 266,10 € | 247,10 € |
+| 20 | 354,70 € | 259,20 € | 316,80 € | 275,90 € |
+| 21 | 376,40 € | 263,30 € | 346,50 € | 299,90 € |
+| 22 | 386,40 € | 265,00 € | 369,50 € | 313,10 € |
+| 23 | 394,10 € | 264,70 € | 390,10 € | 321,30 € |
+| 24 | 400,00 € | 262,60 € | 410,20 € | 328,60 € |
+| 25 | 406,40 € | 259,20 € | 429,70 € | 335,90 € |
+| 26 | 410,70 € | 256,80 € | 449,20 € | 342,50 € |
+| 27 | 414,20 € | 254,90 € | 465,90 € | 347,60 € |
+| 28 | 418,10 € | 252,50 € | 480,90 € | 349,60 € |
+| 29 | 421,80 € | 251,50 € | 495,10 € | 352,40 € |
+| 30 | 425,60 € | 250,20 € | 504,30 € | 353,30 € |
+**Monatliche Beitragsgrundlagen für 1972**
+| Alter | BSVG | GSVG |
+| Männer | Frauen | Männer | Frauen |
+| bis 15 | 106,30 € | 100,20 € | 143,00 € | 121,10 € |
+| 16 | 107,00 € | 102,10 € | 125,90 € | 121,30 € |
+| 17 | 109,90 € | 104,70 € | 163,30 € | 150,70 € |
+| 18 | 113,30 € | 108,00 € | 195,90 € | 178,60 € |
+| 19 | 116,40 € | 110,30 € | 153,70 € | 150,90 € |
+| 20 | 119,80 € | 115,10 € | 141,00 € | 133,10 € |
+| 21 | 124,20 € | 120,70 € | 144,10 € | 127,50 € |
+| 22 | 133,30 € | 127,00 € | 140,70 € | 130,40 € |
+| 23 | 140,90 € | 131,10 € | 131,70 € | 134,10 € |
+| 24 | 149,60 € | 134,50 € | 140,50 € | 136,50 € |
+| 25 | 163,20 € | 139,30 € | 154,40 € | 147,80 € |
+| 26 | 176,90 € | 143,70 € | 167,00 € | 160,70 € |
+| 27 | 192,40 € | 149,00 € | 189,60 € | 170,30 € |
+| 28 | 202,10 € | 150,00 € | 217,40 € | 184,00 € |
+| 29 | 215,00 € | 153,70 € | 242,50 € | 186,50 € |
+| 30 | 225,40 € | 151,80 € | 272,50 € | 201,60 € |
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40060244","since":"2005-01-01"} -->
+
+**Anlage 4**
+| Jahr | Nachträglicher Einkauf von Versicherungszeiten nach Art. VII der 32. Novelle zum ASVG | Jahr | Nachträglicher Einkauf von Versicherungszeiten für Zeiten der Kindererziehung |
+| Männer | Frauen | Frauen |
+| in € | in € | in € |
+| 1960 | 92,61 | 64,83 | 1960 | 64,83 |
+| 1961 | 96,50 | 67,55 | 1961 | 67,55 |
+| 1962 | 103,35 | 72,34 | 1962 | 72,34 |
+| 1963 | 115,13 | 80,59 | 1963 | 80,59 |
+| 1964 | 122,84 | 85,99 | 1964 | 85,99 |
+| 1965 | 129,84 | 90,89 | 1965 | 90,89 |
+| 1966 | 141,14 | 98,80 | 1966 | 98,80 |
+| 1967 | 160,48 | 112,34 | 1967 | 112,34 |
+| 1968 | 176,04 | 123,23 | 1968 | 123,23 |
+| 1969 | 191,53 | 134,08 | 1969 | 134,08 |
+| 1970 | 203,98 | 142,79 | 1970 | 142,79 |
+| 1971 | 216,02 | 151,22 | 1971 | 151,22 |
+| 1972 | 234,60 | 164,22 | 1972 | 164,22 |
+| 1973 | 262,98 | 184,09 | 1973 | 184,09 |
+| 1974 | 294,80 | 206,37 | 1974 | 206,37 |
+| 1975 | 330,18 | 231,13 | 1975 | 231,13 |
+| 1976 | 373,44 | 261,41 | 1976 | 261,41 |
+| Nominalwert | 1977 | 290,69 |
+| 1977: | 415,26 | 290,69 | 1978 | 318,89 |
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR40060245","since":"2005-01-01"} -->
+
+**Anlage 5**
+**Zu § 16 Abs. 7 APG**
+| Verminderung | Versicherungsmonate | Verminderung | Versicherungsmonate |
+| in % | in % |
+| 0,00 | 404 | 13,30 | 467 |
+| 0,35 | 406 | 13,65 | 468 |
+| 0,70 | 407 | 14,00 | 470 |
+| 1,05 | 409 | 14,35 | 472 |
+| 1,40 | 410 | 14,70 | 474 |
+| 1,75 | 412 | 15,00 | 476 |
+| 2,10 | 413 |
+| 2,45 | 415 |
+| 2,80 | 416 |
+| 3,15 | 418 |
+| 3,50 | 419 |
+| 3,85 | 421 |
+| 4,20 | 422 |
+| 4,55 | 424 |
+| 4,90 | 425 |
+| 5,25 | 427 |
+| 5,60 | 428 |
+| 5,95 | 430 |
+| 6,30 | 432 |
+| 6,65 | 433 |
+| 7,00 | 435 |
+| 7,35 | 437 |
+| 7,70 | 438 |
+| 8,05 | 440 |
+| 8,40 | 442 |
+| 8,75 | 443 |
+| 9,10 | 445 |
+| 9,45 | 447 |
+| 9,80 | 448 |
+| 10,15 | 450 |
+| 10,50 | 452 |
+| 10,85 | 454 |
+| 11,20 | 456 |
+| 11,55 | 457 |
+| 11,90 | 459 |
+| 12,25 | 461 |
+| 12,60 | 463 |
+| 12,95 | 465 |
