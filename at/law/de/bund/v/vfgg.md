@@ -77,9 +77,10 @@ des Bezuges, auf den jeweils ein Mitglied des Nationalrates Anspruch hätte, wen
 § 5d. Besitzt ein ehemaliger Präsident, Vizepräsident oder ständiger Referent neben einem Anspruch auf Ruhebezug (Zulage) nach §§ 5b und 5c einen Anspruch auf Dienstbezüge oder Ruhegenüsse aus einem Dienstverhältnis gegenüber dem Bund, einem Bundesland, einem Gemeindeverband, einer Gemeinde, einer sonstigen Körperschaft des öffentlichen Rechts, einem Fonds, einer Stiftung oder Anstalt, die von Organen dieser Rechtsträger verwaltet werden, oder Unternehmungen, die solche Rechtsträger allein betreiben, oder an denen solche Rechtsträger beteiligt sind, so ist die Zulage nur in dem Maße flüssigzumachen, als die Summe der Dienstbezüge und Ruhegenüsse einschließlich des Ruhebezuges nach § 5b und der Zulage nach § 5c beim Präsidenten 150 vH, beim Vizepräsidenten und den Referenten 165 vH der Geldentschädigung nach § 4 Abs. 1 Z 1 bis 3 nicht übersteigt.
 
 ## § 5e
-<!-- {"label":"§ 5e","id":"NOR12004556","since":"1983-02-01","amended_by":"BGBl. Nr. 51/1983"} -->
+<!-- {"label":"§ 5e","id":"NOR12015297","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
-§ 5e. Das Mitglied kann auf die Anwartschaft auf Ruhebezug (Zulage) nach den §§ 5b und 5c oder auf einen von beiden verzichten. Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das Mitglied 13 vH der jeweils gebührenden Geldentschädigung, oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichtes ist unzulässig.
+§ 5e. (1) Das Mitglied kann auf die Anwartschaft auf Ruhebezug (Zulage) nach den §§ 5b und 5c oder auf einen von beiden verzichten. Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das Mitglied 13 vH der jeweils gebührenden Geldentschädigung, oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichtes ist unzulässig.
+(2) Für die Zeit vom 1. Jänner 1995 bis 31. Dezember 1995 tritt im Abs. 1 an die Stelle des Ausdrucks „13 vH“ der Ausdruck „18,49 vH.“
 
 ## § 5f
 <!-- {"label":"§ 5f","id":"NOR12004557","since":"1965-01-01","amended_by":"BGBl. Nr. 297/1964"} -->
@@ -92,9 +93,10 @@ des Bezuges, auf den jeweils ein Mitglied des Nationalrates Anspruch hätte, wen
 § 5g. Die Bestimmungen der §§ 5b bis 5f finden auch auf ehemalige Mitglieder des Verfassungsgerichtshofes und auf deren Hinterbliebene Anwendung.
 
 ## § 5h
-<!-- {"label":"§ 5h","id":"NOR12014555","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
+<!-- {"label":"§ 5h","id":"NOR12015298","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
-§ 5h. Auf die Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g sind die Bestimmungen des Pensionsgesetzes 1965, BGBl. Nr. 340, über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages in der jeweils geltenden Fassung anzuwenden.
+§ 5h. (1) Auf die Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g sind die Bestimmungen des Pensionsgesetzes 1965, BGBl. Nr. 340, über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages in der jeweils geltenden Fassung anzuwenden.
+(2) Für die Zeit vom 1. Jänner 1995 bis 31. Dezember 1995 erhöht sich der für Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g zu leistende Pensionssicherungsbeitrag um 5,49% der Bemessungsgrundlage.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12004560","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
