@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12115439","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 1","id":"NOR12115810","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 Gebarung Arbeitsmarktpolitik
 § 1. (1) Durch die Einnahmen aus
@@ -23,10 +23,11 @@ Gebarung Arbeitsmarktpolitik
 - 4. einem Beitrag des Arbeitsmarktservice an den Bund gemäß § 6 Abs. 3,
 - 5. einem Beitrag aus Rückflüssen nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, gemäß § 6 Abs. 5,
 - 6. einem Beitrag der Gemeinden zur Sondernotstandshilfe (§ 39 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609) gemäß § 6 Abs. 6,
-- 7. vom Bundesminister für Arbeit und Soziales bereitgestellten Mitteln des Europäischen Sozialfonds für Maßnahmen gemäß der Verordnung (EWG) Nr. 4255/88 des Rates,
+- 7. vom Bundesminister für Arbeit und Soziales bereitgestellten Mitteln des Europäischen Sozialfonds für Gemeinschaftsinitiativen,
 - 8. den Beiträgen der Dienstgeber gemäß den §§ 5b und 5c,
-- 9. einem Beitrag der Bauarbeiter-Urlaubs- und Abfertigungskasse gemäß § 13j Abs. 3 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes, BGBl. Nr. 414/1972 und
-- 10. einem jährlich zu überweisenden Beitrag des Bundes zur Abgeltung der Aufwendungen für Frauen im Ausbildungsdienst gemäß § 50 Abs. 3 des Karenzgeldgesetzes
+- 9. einem Beitrag der Bauarbeiter-Urlaubs- und Abfertigungskasse gemäß § 13j Abs. 3 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes, BGBl. Nr. 414/1972,
+- 10. einem jährlich zu überweisenden Beitrag des Bundes zur Abgeltung der Aufwendungen für Frauen im Ausbildungsdienst gemäß § 50 Abs. 3 des Karenzgeldgesetzes und
+- 11. den Sicherungsbeiträgen gemäß § 5d
 sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 (2) Die Einnahmen gemäß Abs. 1 sind für folgende Ausgaben zu verwenden:
 - 1. für die Abgeltung der Personal- und Sachausgaben des Arbeitsmarktservice (§ 41 Abs. 1 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994),
@@ -94,7 +95,7 @@ Arbeitslosenversicherungsbeitrag bei Einstellung Älterer
 - 3. das Dienstverhältnis nicht für die Dauer von mindestens einem Monat vereinbart wird oder der Dienstnehmer nicht mindestens einen Monat lang durchlaufend arbeitslosenversicherungspflichtig beschäftigt war.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR12112109","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 5b","id":"NOR12115811","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
 § 5b. (1) Dienstgeber, die das Dienstverhältnis eines Dienstnehmers, der zum Beendigungszeitpunkt das 50. Lebensjahr vollendet oder überschritten hat, auflösen, haben einen Beitrag zu entrichten.
@@ -103,6 +104,7 @@ Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
 - 2. Ab Vollendung des 50. Lebensjahres beträgt der Grundbetrag 0,1 vH der Beitragsgrundlage. Dieser Grundbetrag erhöht sich für je drei weitere vollendete Lebensmonate über dem 50. Lebensjahr des ehemaligen Dienstnehmers um 0,1 vH maximal bis zur Höhe des jeweils geltenden Arbeitgeberbeitrages zur Arbeitslosenversicherung.
 - 3. Der Grundbetrag ist mit der Anzahl der vollen Monate, die vom Zeitpunkt der Beendigung des Dienstverhältnisses bis zum Erreichen der gesetzlichen Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer liegen, zu vervielfachen.
 (3) Die Beitragspflicht besteht in jedem Auflösungsfall, außer der Dienstnehmer hat gekündigt, er ist ohne wichtigen Grund vorzeitig ausgetreten, oder es hat ihn ein Verschulden an der Entlassung getroffen. Weiters ist Voraussetzung, daß der Dienstnehmer mindestens zehn Jahre im Unternehmen beschäftigt war, wobei Unterbrechungen der Beschäftigung bis zu einem Jahr eingerechnet werden. Die Beitragspflicht entfällt bei Betriebsstillegung bzw. Teilstillegung. Sie entfällt weiters dann, wenn der Arbeitnehmer im Zeitpunkt der Auflösung des Dienstverhältnisses die gesetzliche Altersgrenze für die vorzeitige Alterspension bei langer Versicherungsdauer erreicht hat oder der Dienstnehmer in diesem Zeitpunkt bereits einen Anspruch auf eine Invaliditäts- oder Berufsunfähigkeitspension hat. Ferner entfällt sie, wenn der Arbeitnehmer aus gesundheitlichen Gründen vorzeitig ausgetreten ist. Sie entfällt auch, wenn im Zusammenhang mit der Auflösung ein Wiedereinstellungsvertrag oder eine Wiedereinstellungszusage (§ 9 Abs. 7 AlVG) vorliegt. Die Beitragspflicht entfällt weiters, wenn innerhalb eines Konzernes (§ 15 des Aktiengesetzes 1965, § 115 des GmbH-Gesetzes) das Dienstverhältnis eines Dienstnehmers beendet wird und im unmittelbaren Anschluß ein neues Dienstverhältnis innerhalb des Konzernes begründet wird. Löst jedoch der neue Dienstgeber dieses Dienstverhältnis auf, so ist die Zeit der Beschäftigung beim anderen Konzernunternehmen in die Mindestbeschäftigungszeit von zehn Jahren (zweiter Satz) einzurechnen.
+(4) Die Beitragspflicht entfällt überdies für Zeiträume, für die der Dienstnehmer im Zeitpunkt der Auflösung des Dienstverhältnisses, allenfalls mit Ausnahme des Antrittsalters, die Voraussetzungen für die Inanspruchnahme eines Sonderruhegeldes nach Art. X des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, erfüllt.
 
 ## § 5c
 <!-- {"label":"§ 5c","id":"NOR12112110","since":"1996-07-01"} -->
@@ -110,6 +112,17 @@ Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
 **Zuständigkeit, Verfahren**
 § 5c. (1) Die Vorschreibung, Einhebung der Beiträge und Feststellung der Beitragspflicht gemäß § 5b obliegt dem örtlich zuständigen Krankenversicherungsträger nach dem für die Feststellung der Versicherungspflicht und für die Abfuhr der Dienstgeberbeiträge zur Krankenversicherung maßgebenden Verfahren. Im Einspruchsverfahren entscheidet der Landeshauptmann endgültig. § 5 Abs. 3 (Einhebungsvergütung) ist anzuwenden.
 (2) Die Beiträge gemäß § 5b sind vom Dienstgeber binnen vier Wochen nach Beendigung des Dienstverhältnisses zu entrichten. Im Falle der Einbringung einer Klage über die Berechtigung der Beendigung des Dienstverhältnisses ist die Verjährung der Beiträge ab der Klagseinbringung bis zur Zustellung der Ausfertigung der Entscheidung des Gerichtes an den zuständigen Krankenversicherungsträger gemäß § 68 ASVG gehemmt.
+
+## § 5d
+<!-- {"label":"§ 5d","id":"NOR12115812","since":"1998-10-01"} -->
+
+**Sicherungsbeitrag**
+§ 5d. (1) Personen, die krankenversicherungspflichtig erwerbstätig sind und nicht der Versicherungspflicht nach dem Arbeitslosenversicherungsgesetz 1977 unterliegen sowie unselbständig Beschäftigte im Ausland können sich zur Zahlung eines Sicherungsbeitrages verpflichten, wenn sie in den letzten fünf Jahren vor dem Ende der letzten Pflichtversicherung in der Arbeitslosenversicherung insgesamt 156 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt waren. Der Zeitraum von fünf Jahren verlängert sich um Zeiten des Karenz(urlaubs)geldbezuges. Die Verpflichtung zur Zahlung eines Sicherungsbeitrages ist bei dem gemäß Abs. 4 zuständigen Sozialversicherungsträger binnen einem Jahr nach dem Ende der letzten Pflichtversicherung in der Arbeitslosenversicherung oder des letzten Leistungsbezuges aus der Arbeitslosenversicherung schriftlich zu erklären. Liegt das Ende dieser Frist vor dem 1. Jänner 1999, so ist die Verpflichtung zur Zahlung eines Sicherungsbeitrages spätestens bis 31. Dezember 1998 schriftlich zu erklären.
+(2) Der Sicherungsbeitrag ist regelmäßig in der monatlichen Höhe von 500 S zu entrichten. Auch für Bruchteile eines Kalendermonates ist jeweils der volle Monatsbetrag zu entrichten. Der Sicherungsbeitrag ist jährlich mit dem Aufwertungsfaktor gemäß § 108 Abs. 4 ASVG anzupassen. Für die ersten drei Jahre nach dem Ende der letzten Pflichtversicherung in der Arbeitslosenversicherung ist kein Sicherungsbeitrag zu entrichten. Dasselbe gilt für die ersten drei Jahre nach dem Ende des letzten Leistungsbezuges, wenn dieses nach dem Ende der letzten Pflichtversicherung lag. Für vor dem 1. Mai 1996 liegende Zeiträume ist kein Sicherungsbeitrag zu entrichten. Für sonstige vor dem 1. Oktober 1998 liegende Zeiträume sind die zu entrichtenden Sicherungsbeiträge spätestens bis 31. Dezember 1998 nachzuzahlen. Nach vollständiger Bezahlung der zu entrichtenden Sicherungsbeiträge gilt der Sicherungsbeitrag auch für die davor liegenden Zeiträume der Erwerbstätigkeit als entrichtet.
+(3) Die Verpflichtung zur Zahlung eines Sicherungsbeitrages kann jederzeit mit Wirksamkeit zum übernächsten Kalendermonat widerrufen werden. Ein Beitragsrückstand von mehr als vier Monaten gilt als Widerruf mit Beginn des ersten säumigen Monates.
+(4) Für Angelegenheiten des Sicherungsbeitrages ist der für die Angelegenheiten der Krankenversicherung zuständige Sozialversicherungsträger zuständig. Bei einer Erwerbstätigkeit im Ausland ist der auf Grund der letzten krankenversicherungspflichtigen Erwerbstätigkeit im Inland zuständige Sozialversicherungsträger zuständig. § 5 gilt mit der Maßgabe, daß an die Stelle der Beiträge gemäß § 2 (Arbeitslosenversicherungsbeiträge) die Sicherungsbeiträge, an die Stelle der Arbeitslosenversicherten die Sicherungsbeitragszahler und an die Stelle der bisher geleisteten Einhebungsvergütung die Anzahl der Sicherungsbeitragszahler treten.
+(5) Der Bundesminister für Arbeit, Gesundheit und Soziales hat die Entwicklung des Verhältnisses zwischen dem Aufkommen an Sicherungsbeiträgen und dem entsprechenden Aufwand (Leistungsaufwand samt Sozialversicherungsbeiträgen und der Einhebungsvergütung) zu beobachten und dafür zu sorgen, daß diese in zweckmäßiger Weise dokumentiert wird. Die gemäß Abs. 4 zuständigen Sozialversicherungsträger haben dem Hauptverband der österreichischen Sozialversicherungsträger die Personen, die einen Sicherungsbeitrag entrichten, und die Zeiträume, für die sie einen Sicherungsbeitrag entrichtet haben, zu melden. Der Hauptverband der österreichischen Sozialversicherungsträger hat diese Daten gesondert abrufbar in seine Datei aufzunehmen.
+(6) Der Bundesminister für Arbeit, Gesundheit und Soziales hat den Sicherungsbeitrag frühestens ab dem Jahr 2001 durch Verordnung so anzupassen, daß absehbar ein ausgeglichenes Verhältnis zwischen dem Aufkommen an Sicherungsbeiträgen und dem entsprechenden Aufwand hergestellt wird. Die Anpassung kann sich über einen mehrjährigen Zeitraum erstrecken.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12112690","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
