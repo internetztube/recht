@@ -2442,6 +2442,25 @@ Bei der Erstattung der Kosten der Krankenbehandlung gemäß § 131 Abs. 1 bis 3 
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
+## § 135a
+<!-- {"label":"§ 135a","id":"NOR40011885","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+
+**Behandlungsbeitrag-Ambulanz**
+§ 135a. (1) Für jede Inanspruchnahme einer ambulanten Behandlung nach diesem Abschnitt
+- 1. in Krankenanstalten, die über Landesfonds finanziert werden,
+- 2. in bettenführenden Vertragskrankenanstalten,
+- 3. in eigenen Einrichtungen der Versicherungsträger (mit Ausnahme der Sonderkrankenanstalten für Rehabilitation und der Ambulatorien für physikalische Medizin), soweit es sich nicht um eine Rehabilitationsmaßnahme oder Jugendlichen- oder Vorsorge-(Gesunden-)Untersuchung handelt,
+ist pro Ambulanzbesuch ein Behandlungsbeitrag zu zahlen. Liegt ein entsprechender Überweisungsschein vor, so beträgt der Behandlungsbeitrag 150 S, sonst 250 S. Der Behandlungsbeitrag darf pro Versicherten (Angehörigen) 1 000 S im Kalenderjahr nicht übersteigen. Er ist einmal im Kalenderjahr einzuheben.
+(2) Der Behandlungsbeitrag darf nicht eingehoben werden
+- 1. in medizinischen Notfällen (Abs. 3),
+- 2. in Fällen der Befundung und Begutachtung nach § 22 Abs. 3 zweiter Halbsatz KAG,
+- 3. für Personen, die auf Grund der Richtlinien nach § 31 Abs. 5 Z 16 von der Rezeptgebühr befreit sind,
+- 4. für Personen, die Leistungen aus dem Versicherungsfall der Mutterschaft in Anspruch nehmen,
+- 5. für Personen, die Teile des Körpers nach § 120 Abs. 2 oder Blut(plasma) spenden,
+- 6. wenn Untersuchungs- oder Behandlungsmethoden erforderlich sind, die außerhalb der Krankenanstalt (eigenen Einrichtung) in angemessener Entfernung vom Wohnort des (der) Versicherten nicht in geeigneter Weise oder nur unzureichend zur Verfügung stehen.
+Dies gilt nicht, wenn der Ambulanzbesuch durch schuldhafte Beteiligung an einem Raufhandel bedingt ist oder sich als unmittelbare Folge von Trunkenheit oder Missbrauch von Suchtgiften erweist.
+(3) Ein medizinischer Notfall liegt vor, wenn Lebensgefahr besteht oder wenn die ambulante Behandlung unmittelbar eine stationäre Behandlung nach sich zieht.
+
 ## § 136
 <!-- {"label":"§ 136","id":"NOR40011886","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
@@ -6204,6 +6223,7 @@ anzugehören haben.
 (7) Die sich aus der Anwendung der Abs. 4 und 5 für ein Geschäftsjahr ergebenden Zuschüsse dürfen zusammen 20 vH der am Ende dieses Geschäftsjahres frei verfügbaren Mittel des Ausgleichsfonds der Krankenversicherungsträger nicht überschreiten und sind innerhalb dieses Höchstausmaßes verhältnismäßig zu kürzen.
 (8) Darüber hinaus gebührt Gebietskrankenkassen, die gemäß § 23 Abs. 6 zum Betrieb einer Krankenanstalt im Sinne des § 2 Abs. 1 Z 1 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, verpflichtet sind, ein Zuschuß, um diese erhöhte Belastung ganz oder teilweise zu decken.
 (9) Der Hauptverband hat die gemäß Abs. 1 bzw. Abs. 8 gebührenden Zuschüsse nach Vorliegen der zu ihrer Ermittlung notwendigen Unterlagen den in Betracht kommenden Krankenversicherungsträgern zu überweisen.
+(10) Erreichen die liquiden Mittel nach Abs. 6 bei einem der beitragspflichtigen Krankenversicherungsträger am Ende eines Geschäftsjahres nicht ein Zwölftel der Jahresaufwendungen, so hat dieser Krankenversicherungsträger Anspruch auf einen Zuschuss in der Höhe von 30% der Beiträge nach § 447a Abs. 3.
 
 ## § 447c
 <!-- {"label":"§ 447c","id":"NOR12094013","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
