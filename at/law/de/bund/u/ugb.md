@@ -609,6 +609,11 @@ Handelsgeschäfte.
 
 § 351. Die Vorschriften der §§ 348 bis 350 finden auf die im § 4 bezeichneten Gewerbetreibenden keine Anwendung.
 
+## § 351a
+<!-- {"label":"§ 351a","id":"NOR12021781","since":"1979-10-01"} -->
+
+§ 351a. Derjenige, für den der Vertrag ein Handelsgeschäft ist, kann ihn nicht nach § 934 ABGB wegen Verkürzung über die Hälfte anfechten.
+
 ## § 352
 <!-- {"label":"§ 352","id":"NOR12021782","since":"1939-03-01"} -->
 
