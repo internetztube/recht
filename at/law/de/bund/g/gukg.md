@@ -193,13 +193,13 @@ Tätigkeiten.
 - 12. Mitwirkung an der Pflegeforschung.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12140586","since":"1997-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR12142396","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
 
 **Mitverantwortlicher Tätigkeitsbereich**
 § 15. (1) Der mitverantwortliche Tätigkeitsbereich umfaßt die Durchführung diagnostischer und therapeutischer Maßnahmen nach ärztlicher Anordnung.
 (2) Der anordnende Arzt trägt die Verantwortung für die Anordnung (Anordnungsverantwortung), der Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege trägt die Verantwortung für die Durchführung der angeordneten Tätigkeit (Durchführungsverantwortung).
 (3) Im mitverantwortlichen Tätigkeitsbereich hat jede ärztliche Anordnung vor Durchführung der betreffenden Maßnahme schriftlich zu erfolgen. Die erfolgte Durchführung ist durch den Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege durch deren Unterschrift zu bestätigen.
-(4) Im extramuralen Bereich kann die ärztliche Anordnung in medizinisch begründeten Ausnahmefällen mündlich erfolgen. Die schriftliche Dokumentation der Anordnung hat in diesen Fällen nachträglich innerhalb von 24 Stunden zu erfolgen.
+(4) Die ärztliche Anordnung kann in medizinisch begründeten Ausnahmefällen mündlich erfolgen, sofern auch dabei die Eindeutigkeit und Zweifelsfreiheit sichergestellt sind. Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist zulässig, sofern die Dokumentation gewährleistet ist. Die schriftliche Dokumentation der ärztlichen Anordnung hat unverzüglich, längstens aber innerhalb von 24 Stunden zu erfolgen.
 (5) Der mitverantwortliche Tätigkeitsbereich umfaßt insbesondere:
 - 1. Verabreichung von Arzneimitteln,
 - 2. Vorbereitung und Verabreichung von subkutanen, intramuskulären und intravenösen Injektionen,
@@ -499,13 +499,13 @@ zu beschränken.
 (7) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 und 6 ist eine Berufung nicht zulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12140606","since":"1997-09-01"} -->
+<!-- {"label":"§ 35","id":"NOR12142397","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
 
 **Berufsausübung**
 § 35. (1) Eine Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege kann
 - 1. freiberuflich,
 - 2. im Dienstverhältnis zu einer Krankenanstalt,
-- 3. im Dienstverhältnis zu sonstigen unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehenden Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Menschen dienen,
+- 3. im Dienstverhältnis zum Träger sonstiger unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehender Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Nachsorge, der Behindertenbetreuung, der Betreuung pflegebedürftiger Menschen oder der Gewinnung von Blut oder Blutbestandteilen dienen oder die andere Gesundheitsdienste und soziale Dienste anbieten,
 - 4. im Dienstverhältnis zu freiberuflich tätigen Ärzten,
 - 5. im Dienstverhältnis zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten und
 - 6. im Dienstverhältnis zu einer physischen Person
@@ -631,14 +631,14 @@ an Patienten durchzuführen.
 (5) Die Ausbildungszeit darf die jeweils gültige gesetzliche Arbeitszeit (Tages- und Wochenarbeitszeit) nicht überschreiten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12140615","since":"1997-09-01"} -->
+<!-- {"label":"§ 44","id":"NOR12142398","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
 
 **Verkürzte Ausbildung für Pflegehelfer**
 § 44. (1) Personen, die eine Berufsberechtigung als Pflegehelfer gemäß diesem Bundesgesetz besitzen, sind berechtigt, eine verkürzte Ausbildung in einem gehobenen Dienst für Gesundheits- und Krankenpflege zu absolvieren, sofern sie folgende Voraussetzungen erfüllen:
 - 1. eine Tätigkeit in einem Dienstverhältnis als Pflegehelfer durch zwei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung,
 - 2. die zur Erfüllung der Berufspflichten im gehobenen Dienst für Gesundheits- und Krankenpflege erforderliche körperliche und geistige Eignung und
 - 3. die zur Erfüllung der Berufspflichten im gehobenen Dienst für Gesundheits- und Krankenpflege erforderliche Vertrauenswürdigkeit.
-(2) Die Ausbildung gemäß Abs. 1 dauert zwei Jahre und kann im Rahmen eines Dienstverhältnisses absolviert werden.
+(2) Die Ausbildung gemäß Abs. 1 dauert zwei Jahre und kann im Rahmen eines Dienstverhältnisses absolviert werden. Die Ausbildung kann auch berufsbegleitend erfolgen. In diesem Fall ist sie innerhalb von höchstens vier Jahren abzuschließen.
 (3) Die Ausbildung beinhaltet insbesondere die in § 42 angeführten Sachgebiete unter Berücksichtigung der in der Pflegehilfeausbildung erworbenen theoretischen und praktischen Kenntnisse.
 
 ## § 45
@@ -656,11 +656,11 @@ sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheits- und 
 (3) Die Ausbildung beinhaltet insbesondere die im § 42 angeführten Sachgebiete unter Berücksichtigung der im Österreichischen Bundesheer erworbenen Sanitätsausbildung.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12140617","since":"1997-09-01"} -->
+<!-- {"label":"§ 46","id":"NOR12142399","since":"1998-07-01"} -->
 
 **Verkürzte Ausbildung nach einer speziellen Grundausbildung**
 § 46. (1) Personen, die ein Diplom über eine spezielle Grundausbildung in der Kinder- und Jugendlichenpflege (§ 77) oder in der psychiatrischen Gesundheits- und Krankenpflege (§ 80) erworben haben, sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheits- und Krankenpflege zu absolvieren.
-(2) Die Ausbildung gemäß Abs. 1 dauert ein Jahr und kann im Rahmen eines Dienstverhältnisses erfolgen.
+(2) Die Ausbildung gemäß Abs. 1 dauert ein Jahr und kann im Rahmen eines Dienstverhältnisses absolviert werden. Die Ausbildung kann auch berufsbegleitend erfolgen. In diesem Fall ist sie innerhalb von höchstens zwei Jahren abzuschließen.
 (3) Die Ausbildung beinhaltet die für die Ausübung der allgemeinen Gesundheits- und Krankenpflege erforderlichen Sachgebiete unter Berücksichtigung der in der absolvierten Ausbildung erworbenen theoretischen und praktischen Kenntnisse.
 
 ## § 47
@@ -902,7 +902,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 40 
 (6) Die erfolgreiche Absolvierung einer Weiterbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 12 Abs. 2.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12140636","since":"1997-09-01"} -->
+<!-- {"label":"§ 65","id":"NOR12142400","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
 
 **Sonderausbildungen**
 § 65. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind verpflichtet, eine Sonderausbildung zu absolvieren, sofern sie in einem erweiterten Tätigkeitsbereich gemäß § 17 Abs. 1 tätig werden. Sonderausbildungen haben die zur Ausübung von
@@ -926,8 +926,10 @@ erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Prakti
 (7) Nach Abschluß einer Sonderausbildung gemäß Abs. 1 ist eine kommissionelle Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Diplom auszustellen.
 (8) Die erfolgreiche Absolvierung einer Sonderausbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 12 Abs. 2.
 (9) Der Bundesminister für Arbeit, Gesundheit und Soziales hat durch Verordnung festzustellen, daß
-- 1. Hochschullehrgänge gemäß § 18 Allgemeines Hochschul-Studiengesetz, BGBl. Nr. 177/1966, oder
-- 2. Lehrgänge gemäß § 40a leg. cit. den gemäß Abs. 1 eingerichteten Sonderausbildungen für Lehr- und Führungsaufgaben gleichgehalten sind, sofern sie die Vermittlung einer die Erfordernisse des gehobenen Dienstes für Gesundheits- und Krankenpflege berücksichtigenden ausreichenden Ausbildung gewährleisten.
+- 1. Hochschullehrgänge gemäß § 18 Allgemeines Hochschul-Studiengesetz, BGBl. Nr. 177/1966,
+- 2. Lehrgänge gemäß § 40a leg. cit. oder
+- 3. Universitätslehrgänge gemäß § 23 Universitäts-Studiengesetz, BGBl. I Nr. 48/1997, oder Lehrgänge gemäß § 27 leg. cit.,
+den gemäß Abs. 1 eingerichteten Sonderausbildungen für Lehr- und Führungsaufgaben gleichgehalten sind, sofern sie die Vermittlung einer die Erfordernisse des gehobenen Dienstes für Gesundheits- und Krankenpflege berücksichtigenden ausreichenden Ausbildung gewährleisten.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12140637","since":"1997-09-01"} -->
@@ -1144,12 +1146,14 @@ erfolgreich absolviert haben, sind berechtigt, die Berufsbezeichnung „Pflegehe
 ist verboten.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12140655","since":"1997-09-01"} -->
+<!-- {"label":"§ 84","id":"NOR12142401","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
 
 **Tätigkeitsbereich**
 § 84. (1) Der Tätigkeitsbereich der Pflegehilfe umfaßt
-1. die Durchführung von pflegerischen Maßnahmen gemäß Abs. 2 und 3 und 2. die Mitarbeit bei therapeutischen Verrichtungen gemäß Abs. 4 einschließlich der sozialen Betreuung der Patienten oder Klienten und der Durchführung hauswirtschaftlicher Tätigkeiten.
-(2) Die Durchführung von pflegerischen Maßnahmen darf nur nach Anordnung und unter Aufsicht von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen. Im extramuralen Bereich haben Anordnungen schriftlich zu erfolgen.
+1. die Durchführung von pflegerischen Maßnahmen gemäß Abs. 2 und 3 und 2. Mitarbeit bei therapeutischen und diagnostischen
+Verrichtungen gemäß Abs. 4
+einschließlich der sozialen Betreuung der Patienten oder Klienten und der Durchführung hauswirtschaftlicher Tätigkeiten.
+(2) Die Durchführung von pflegerischen Maßnahmen darf nur nach Anordnung und unter Aufsicht von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen. Im extramuralen Bereich haben Anordnungen schriftlich zu erfolgen. Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist zulässig, sofern die Dokumentation gewährleistet ist.
 (3) Die Durchführung von pflegerischen Maßnahmen umfaßt insbesondere:
 - 1. Durchführung von Grundtechniken der Pflege,
 - 2. Durchführung von Grundtechniken der Mobilisation,
@@ -1158,10 +1162,18 @@ ist verboten.
 - 5. prophylaktische Pflegemaßnahmen,
 - 6. Dokumentation der durchgeführten Pflegemaßnahmen und
 - 7. Pflege, Reinigung und Desinfektion von Behelfen.
-(4) Die Mitarbeit bei therapeutischen Verrichtungen darf nur nach schriftlicher ärztlicher Anordnung im Einzelfall und unter Aufsicht von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege oder von Ärzten erfolgen. Sie umfaßt folgende Tätigkeiten:
+(4) Im Rahmen der Mitarbeit bei therapeutischen und diagnostischen Verrichtungen dürfen im Einzelfall nach schriftlicher ärztlicher Anordnung und unter Aufsicht von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege oder von Ärzten folgende Tätigkeiten durchgeführt werden:
 - 1. Verabreichung von Arzneimitteln,
-- 2. Verabreichung von subkutanen Insulininjektionen und
-- 3. Durchführung von Sondenernährung bei liegenden Magensonden (PEG-Sonden), ausgenommen im extramuralen Bereich.
+- 2. Anlegen von Bandagen und Verbänden,
+- 3. Verabreichung von subkutanen Insulininjektionen einschließlich Blutentnahme aus der Kapillare zur Bestimmung des Blutzuckerspiegels mittels Teststreifens,
+- 4. Durchführung von Sondenernährung bei liegenden Magensonden,
+- 5. Maßnahmen der Krankenbeobachtung aus medizinischer Indikation, wie Messen von Blutdruck, Puls, Temperatur, Gewicht und Ausscheidungen sowie Beobachtung der Bewußtseinslage und der Atmung und
+- 6. einfache Wärme- und Lichtanwendungen.
+Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist zulässig, sofern die Dokumentation gewährleistet ist.
+(5) Tätigkeiten gemäß Abs. 1 dürfen in einzelnen Ausnahmefällen und zeitlich begrenzt auch ohne Aufsicht durchgeführt werden, sofern
+- 1. der Gesundheitszustand des pflegebedürftigen Menschen diese Tätigkeiten zuläßt und
+- 2. die Anordnung schriftlich erfolgt ist.
+In diesen Fällen hat die anordnende Person nachträglich die Durchführung zu kontrollieren.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12140656","since":"1997-09-01"} -->
@@ -1230,12 +1242,12 @@ gelten die Regelungen über die Ausbildung in der Pflegehilfe.
 (5) Die Erfüllung der auferlegten Bedingungen ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung der Pflegehilfe entsteht erst mit Eintragung.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12140661","since":"1997-09-01"} -->
+<!-- {"label":"§ 90","id":"NOR12142402","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
 
 **Berufsausübung**
 § 90. Eine Berufsausübung in der Pflegehilfe kann im Dienstverhältnis
 - 1. zu einer Krankenanstalt,
-- 2. zu sonstigen unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehenden Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Menschen dienen, oder
+- 2. im Dienstverhältnis zum Träger sonstiger unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehender Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Nachsorge, der Behindertenbetreuung, der Betreuung pflegebedürftiger Menschen oder der Gewinnung von Blut oder Blutbestandteilen dienen oder die andere Gesundheitsdienste und soziale Dienste anbieten,
 - 3. zu freiberuflich tätigen Ärzten,
 - 4. zu freiberuflich tätigen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege und
 - 5. zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten,
@@ -1305,7 +1317,7 @@ erfolgreich abgeschlossen haben, sind berechtigt, eine verkürzte Ausbildung in 
 - 2. Personen gemäß Abs. 1 Z 2 160 Stunden theoretische Ausbildung.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12140666","since":"1997-09-01"} -->
+<!-- {"label":"§ 95","id":"NOR12142403","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
 
 **Pflegehilfelehrgänge**
 § 95. (1) Die Ausbildung in der Pflegehilfe hat in Lehrgängen (Pflegehilfelehrgänge) zu erfolgen, die an oder in Verbindung mit
@@ -1313,11 +1325,11 @@ erfolgreich abgeschlossen haben, sind berechtigt, eine verkürzte Ausbildung in 
 - 2. Krankenanstalten für chronisch Kranke oder Pflegeheimen oder
 - 3. Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten,
 einzurichten sind, welche die zur praktischen Unterweisung notwendigen Voraussetzungen erfüllen, mit den für die Erreichung des Ausbildungszieles erforderlichen Lehr- und Fachkräften sowie Lehrmitteln ausgestattet sind und entsprechende Räumlichkeiten für die auszubildenden Personen aufweisen.
-(2) Die praktische Ausbildung hat
-- 1. im stationären Akutbereich in Krankenanstalten,
-- 2. im stationären Langzeitbereich in Krankenanstalten oder in Pflegeheimen und
-- 3. im Rahmen von Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten,
-zu erfolgen.
+(2) Die praktische Ausbildung ist an
+- 1. einschlägigen Fachabteilungen oder sonstigen Organisationseinheiten einer Krankenanstalt,
+- 2. Einrichtungen, die der stationären Betreuung pflegebedürftiger Menschen dienen, und
+- 3. Einrichtungen, die Hauskrankenpflege, andere Gesundheitsdienste oder soziale Dienste anbieten,
+durchzuführen, welche die zur praktischen Unterweisung notwendigen Voraussetzungen erfüllen, mit den für die Erreichung des Ausbildungszieles erforderlichen Lehr- und Fachkräften sowie Lehrmitteln ausgestattet sind und entsprechende Räumlichkeiten für die auszubildenden Personen aufweisen.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12140667","since":"1997-09-01"} -->
@@ -1462,21 +1474,31 @@ sind zur Ausübung der allgemeinen Gesundheits- und Krankenpflege im Rahmen von 
 festzulegen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12140679","since":"1997-09-01"} -->
+<!-- {"label":"§ 108","id":"NOR12142404","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
 
 § 108. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die auf Grund § 57b Krankenpflegegesetz eine Sonderausbildung für Spezialaufgaben erfolgreich absolviert haben, sind berechtigt, die entsprechenden Spezialaufgaben auszuüben.
 (2) Der Landeshauptmann hat Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege, die in den letzten acht Jahren vor Inkrafttreten dieses Bundesgesetzes mindestens fünf Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne eine entsprechende Sonderausbildung absolviert zu haben, auf Antrag eine Bestätigung über die absolvierte Berufspraxis auszustellen. Diese Bestätigung berechtigt zur Ausübung der entsprechenden Spezialaufgaben.
 (3) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die in den letzten fünf Jahren vor Inkrafttreten dieses Bundesgesetzes mindestens drei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne eine entsprechende Sonderausbildung absolviert zu haben, sind berechtigt, diese Aufgaben bis 31. Dezember 2006 auszuüben. Ab 1. Jänner 2007 dürfen diese Personen Spezialaufgaben nur nach erfolgreicher Absolvierung der entsprechenden kommissionellen Prüfung gemäß § 65 Abs. 7 ausüben.
 (4) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die Spezialaufgaben nach dem Krankenpflegegesetz ausgeübt haben, ohne die Voraussetzungen der Abs. 1 bis 3 zu erfüllen, sind berechtigt, diese Aufgaben bis 31. Dezember 2001 auszuüben. Ab 1. Jänner 2002 dürfen diese Personen Spezialaufgaben nur nach erfolgreicher Absolvierung der entsprechenden Sonderausbildung ausüben.
+(5) Zeiten
+- 1. der Beschäftigungsverbote nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221,
+- 2. eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 oder dem Eltern-Karenzurlaubsgesetz, BGBl. Nr. 651/1989,
+- 3. des Präsenzdienstes gemäß dem Wehrgesetz 1990 oder
+- 4. des Zivildienstes gemäß dem Zivildienstgesetz 1986, BGBl. Nr. 679,
+die in die achtjährige beziehungsweise fünfjährige Frist der Abs. 2 und 3 fallen, verlängern diese entsprechend.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12140680","since":"1997-09-01"} -->
+<!-- {"label":"§ 109","id":"NOR12142405","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
 
 § 109. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die
 - 1. auf Grund § 57b Krankenpflegegesetz eine Sonderausbildung für Lehr- oder Führungsaufgaben erfolgreich absolviert haben oder
 - 2. im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes Lehr- oder Führungsaufgaben tatsächlich ausüben,
 sind berechtigt, Lehr- oder Führungsaufgaben auszuüben.
 (2) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die die Voraussetzungen des Abs. 1 nicht erfüllen, dürfen bis 31. Dezember 2006 Lehr- und Führungsaufgaben berufsmäßig bereits vor Absolvierung der entsprechenden Sonderausbildung ausüben. Die erfolgreiche Absolvierung der Sonderausbildung ist innerhalb von drei Jahren nach Aufnahme der Tätigkeiten nachzuweisen.
+(3) Sonderausbildungen können bis 31. Dezember 2007 durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege geleitet werden, die jedenfalls
+- 1. zur Ausübung von Lehraufgaben,
+- 2. zur Ausübung von Führungsaufgaben oder
+- 3. zur Ausübung der entsprechenden Spezialaufgaben berechtigt sind.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12140681","since":"1997-09-01"} -->
@@ -1484,10 +1506,11 @@ sind berechtigt, Lehr- oder Führungsaufgaben auszuüben.
 § 110. Bewilligungen zur freiberuflichen Ausübung des Krankenpflegefachdienstes, die auf Grund des Krankenpflegegesetzes erteilt wurden, gelten mit Inkrafttreten dieses Bundesgesetzes als Bewilligungen zur freiberuflichen Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12140682","since":"1997-09-01"} -->
+<!-- {"label":"§ 111","id":"NOR12142406","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
 
-§ 111. (1) Kinderkranken- und Säuglingspfleger, psychiatrische Krankenpfleger und Hebammen, die bei Inkrafttreten dieses Bundesgesetzes eine Tätigkeit in der allgemeinen Krankenpflege auf Grund einer Bewilligung gemäß § 53 Abs. 2 Krankenpflegegesetz ausüben, sind berechtigt, diese Tätigkeit weiterhin auszuüben.
-(2) Bewilligungen gemäß § 53 Abs. 2 Krankenpflegegesetz können bis zum Ablauf des 31. Dezember 1997 erteilt werden.
+§ 111. (1) Kinderkrankenpfleger, psychiatrische Gesundheits- und Krankenpfleger sowie Hebammen, die vor Inkrafttreten der Novelle des Gesundheits- und Krankenpflegegesetzes, BGBl. I Nr. 95/1998, eine Tätigkeit in der allgemeinen Gesundheits- und Krankenpflege durch mindestens sechs Monate hindurch vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung ausgeübt haben, sind berechtigt, die Tätigkeit im Geltungsbereich dieses Bundesgesetzes weiterhin auszuüben.
+(2) Diplomierte Gesundheits- und Krankenpfleger, die eine Tätigkeit ausschließlich in der Kinder- und Jugendlichenpflege oder in der psychiatrischen Gesundheits- und Krankenpflege vor Inkrafttreten der Novelle des Gesundheits- und Krankenpflegegesetzes, BGBl. I Nr. 95/1998, durch mindestens sechs Monate hindurch vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung ausgeübt haben, sind berechtigt, die Tätigkeit im Geltungsbereich dieses Bundesgesetzes weiterhin auszuüben.
+(3) Der Landeshauptmann hat auf Grund der nachgewiesenen Berufstätigkeit über Antrag eine Bestätigung auszustellen. Diese Bestätigung berechtigt zur Berufsausübung im jeweiligen Zweig des gehobenen Dienstes für Gesundheits- und Krankenpflege.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12140683","since":"1997-09-01"} -->
