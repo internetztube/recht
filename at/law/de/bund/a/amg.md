@@ -1380,23 +1380,37 @@ zu umfassen hat, und
 § 74. Pharmareferenten dürfen bei Ausübung ihrer Tätigkeit keine Bestellungen von Arzneimitteln entgegennehmen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12137155","since":"1994-02-17","amended_by":"BGBl. Nr. 107/1994"} -->
+<!-- {"label":"§ 75","id":"NOR12139714","since":"2003-01-01","amended_by":"BGBl. I Nr. 33/2002"} -->
 
 **IX. ABSCHNITT**
-**Kontrolle von Arzneimitteln**
-**Meldepflicht**
-§ 75. (1) Ärzte, Tierärzte, Apotheker, Dentisten und Gewerbetreibende, die gemäß der Gewerbeordnung 1973 zur Herstellung von Arzneimitteln, zur Sterilisierung oder Imprägnierung von Verbandmaterial, zum Großhandel mit Arzneimitteln oder zur Ausübung des Drogistengewerbes berechtigt sind, haben Informationen über Arzneimittel hinsichtlich
-- 1. Arzneimittelzwischenfällen,
-- 2. Arzneimittelmißbrauch,
-- 3. bisher unbekannter Nebenwirkungen,
-- 4. des vermehrten Auftretens bekannter Nebenwirkungen,
-- 5. bisher unbekannter Gegenanzeigen,
-- 6. bisher unbekannter Gewöhnung,
-- 7. bisher unbekannter Unverträglichkeiten oder Wechselwirkungen mit anderen Arzneimitteln, Lebensmitteln, Verzehrprodukten oder kosmetischen Mitteln oder
-- 8. Qualitätsmängeln,
-die ihnen auf Grund ihrer beruflichen Tätigkeit bekanntgeworden sind, unverzüglich dem Bundesministerium für Gesundheit, Sport und Konsumentenschutz zu melden sowie alle Beobachtungen und Daten mitzuteilen, die für die Arzneimittelsicherheit von Bedeutung sein können.
-(2) Betrifft die Meldung eine zugelassene Arzneispezialität, so hat das Bundesministerium für Gesundheit und Umweltschutz den Zulassungsinhaber darüber zu informieren.
-(3) Soweit dies zur Gewährleistung der Einheitlichkeit der Meldungen geboten ist, hat der Bundesminister für Gesundheit und Umweltschutz unter Bedachtnahme auf die Erfordernisse einer eingehenden und raschen Information durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form der Meldungen sowie der zu verwendenden Vordrucke zu erlassen.
+**Arzneimittelüberwachung (Pharmakovigilanz)**
+§ 75. (1) Ärzte, Tierärzte, Dentisten und, soweit sie nicht der Meldepflicht gemäß § 75a unterliegen, Apotheker und Gewerbetreibende, die gemäß der Gewerbeordnung 1994 zur Herstellung von Arzneimitteln, zum Großhandel mit Arzneimitteln berechtigt sind, und Drogisten haben
+- 1. unerwünschte Arzneimittelwirkungen (UAW),
+- 2. häufig beobachteten unsachgemäßen Gebrauch und schwerwiegenden Mißbrauch von Arzneimitteln sowie
+- 3. Qualitätsmängel,
+die im Inland aufgetreten sind und ihnen auf Grund ihrer beruflichen Tätigkeit bekanntgeworden sind, nach Maßgabe einer Verordnung gemäß Abs. 4 unverzüglich dem Bundesministerium für Gesundheit und Konsumentenschutz zu melden.
+(2) Die gemäß Abs. 1 Meldepflichtigen haben dem Bundesministerium für Gesundheit und Konsumentenschutz alle Beobachtungen und Daten mitzuteilen, die für die Arzneimittelsicherheit von Bedeutung sein können.
+(3) Betrifft die Meldung eine zugelassene Arzneispezialität, so hat das Bundesministerium für soziale Sicherheit und Generationen den Zulassungsinhaber darüber zu informieren. Handelt es sich dabei um eine Arzneispezialität, die auf Grund einer Genehmigung für den Vertrieb im Parallelimport nach Österreich verbracht wurde, so ist auch der Inhaber der Genehmigung für den Vertrieb im Parallelimport zu informieren. Diese Informationen haben in anonymisierter Form zu erfolgen.
+(4) Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die im Hinblick auf die Häufigkeit, Schwere und wissenschaftliche Relevanz zu meldenden Kategorien von unerwünschten Arzneimittelwirkungen festzulegen und soweit dies im Hinblick auf die Einheitlichkeit und zur Sicherung des Informationsgehalts der Meldung geboten ist, unter Bedachtnahme auf die Erfordernisse eingehender und rascher Information nähere Bestimmungen über Inhalt, Umfang und Form der Meldung sowie der zu verwendenden Vordrucke zu erlassen. Sofern dies im Hinblick auf die Arzneimittelsicherheit erforderlich ist, kann der Bundesminister für Gesundheit und Konsumentenschutz durch Verordnung Angehörigen der Gesundheitsberufe, die nicht in Abs. 1 genannt sind, die Wahrnehmung bestimmter Aufgaben im Zusammenhang mit der Meldepflicht auferlegen.
+
+## § 75a
+<!-- {"label":"§ 75a","id":"NOR12139715","since":"2003-01-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+
+§ 75a. (1) Der Zulassungsinhaber einer Arzneispezialität hat
+- 1. unerwünschte Arzneimittelwirkungen (UAW),
+- 2. häufig beobachteten unsachgemäßen Gebrauch und schwerwiegenden Mißbrauch von Arzneimitteln sowie
+- 3. Qualitätsmängel,
+die ihm auf Grund einer Meldung durch Angehörige der Gesundheitsberufe zur Kenntnis gebracht worden sind, nach Maßgabe einer Verordnung gemäß Abs. 6 zu erfassen und dem Bundesministerium für Gesundheit und Konsumentenschutz und der Europäischen Agentur zur Bewertung von Arzneimitteln zu melden.
+(2) Der Zulassungsinhaber einer Arzneispezialität hat dem Bundesministerium für Gesundheit und Konsumentenschutz alle Beobachtungen und Daten mitzuteilen, die für die Arzneimittelsicherheit von Bedeutung sein können.
+(3) Der Zulassungsinhaber einer Arzneispezialität hat alle an das Bundesministerium für Gesundheit und Konsumentenschutz gemeldeten Sachverhalte kommentierend zu bewerten. Die Bewertung hat jedenfalls Aussagen über
+- 1. die Nutzen-/Risikobewertung des Arzneimittels gemäß § 3 und
+- 2. die erforderlichen Maßnahmen
+auf Grund des gemeldeten Sachverhaltes zu enthalten und muß dem zum Zeitpunkt der Meldung vorliegenden Datenmaterial und dem jeweiligen wissenschaftlichen Erkenntnisstand entsprechen. Daten und Erkenntnisse, die erst nach dem Zeitpunkt der Meldung verfügbar sind, sind dem Bundesministerium für Gesundheit und Konsumentenschutz unverzüglich nachzumelden.
+(4) Der Zulassungsinhaber einer Arzneispezialität hat hinsichtlich dieser ausführliche Aufzeichungen (richtig: ausführlichen Aufzeichnungen) über unerwünschte Arzneimittelwirkungen zu führen. Diese Aufzeichnungen sind dem Bundesministerium für Gesundheit und Konsumentenschutz unmittelbar nach Aufforderung oder mindestens alle sechs Monate während der ersten beiden Jahre nach der Zulassung und einmal jährlich in den folgenden drei Jahren vorzulegen. Danach sind die Aufzeichnungen in Abständen von fünf Jahren zusammen mit der Vorlage gemäß § 19a oder unmittelbar nach Aufforderung vorzulegen. Diesen Aufzeichnungen ist eine wissenschaftliche Beurteilung beizufügen.
+(5) Erfolgen auf Grund von unerwünschten Arzneimittelwirkungen wesentliche Änderungen im Hinblick auf die für die Sicherheit der Arzneispezialität bedeutenden Angaben in Kennzeichnung, Fach- oder Gebrauchsinformation, so hat der Zulassungsinhaber die Anwender und Apotheker unverzüglich davon in Kenntnis zu setzen.
+(6) Der Bundesminister für Gesundheit und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die im Hinblick auf die Häufigkeit, Schwere und wissenschaftliche Relevanz zu erfassenden und zu meldenden Kategorien von unerwünschten Arzneimittelwirkungen sowie die einzuhaltenden Meldefristen festzulegen und soweit dies im Hinblick auf die Einheitlichkeit und zur Sicherung des Informationsgehalts der Meldung geboten ist, unter Bedachtnahme auf die Erfordernisse eingehender und rascher Information nähere Bestimmungen über Inhalt, Umfang und Form der Meldung sowie der zu verwendenden Vordrucke zu erlassen.
+(7) Der Bundesminister für Gesundheit und Konsumentenschutz hat in einer Verordnung gemäß Abs. 6 nähere Bestimmungen über das Erfordernis einer für die Arzneimittelüberwachung verantwortlichen und qualifizierten Person, insbesondere im Hinblick auf ihre Aufgaben und ihre Qualifikationen und Erreichbarkeit, über die Erfordernisse im Zusammenhang mit Inhalt sowie Art und Weise der Durchführung von Anwendungsbeobachtungen, und soweit dies unter Bedachtnahme auf die Arzneimittelsicherheit oder zur Gewährleistung des Informationsgehalts der vorgelegten Aufzeichnungen geboten erscheint, über die Berichtspflicht gemäß Abs. 4, insbesondere im Hinblick auf die Abfassung der Unterlagen und die Anforderungen an die ihnen beizufügende wissenschaftliche Beurteilung sowie über die Art und Weise der Informationsübermittlung bei Vorliegen von Änderungen im Sinne des Abs. 5 zu treffen.
+(8) Die Abs. 1 und 2 gelten sinngemäß auch für den Inhaber einer Genehmigung für den Vertrieb im Parallelimport gemäß § 20a. Dieser hat darüber hinaus ausführliche Aufzeichnungen über die ihm zur Kenntnis gelangten unerwünschten Arzneimittelwirkungen zu führen. Diese Aufzeichnungen sind dem Bundesministerium für soziale Sicherheit und Generationen unmittelbar nach Aufforderung vorzulegen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12133249","since":"1989-01-01","amended_by":"BGBl. Nr. 748/1988"} -->
