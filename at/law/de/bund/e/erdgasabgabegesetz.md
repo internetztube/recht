@@ -51,13 +51,13 @@ Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsg
 (2) Wird bei der Lieferung von Erdgas im Steuergebiet (§ 1 Abs. 1 Z 1) oder der Verbringung von Erdgas in das Steuergebiet (§ 1 Abs. 1 Z 2) das Leitungsnetz eines oder mehrerer Netzbetreiber im Sinne des § 6 Z 18 des Gaswirtschaftsgesetzes (GWG) gegen Entgelt verwendet, so hat jener Netzbetreiber, aus dessen Leitungsnetz das Erdgas vom Empfänger der Lieferung oder vom Verbraucher entnommen wird, die auf diese Lieferung bzw. den Verbrauch entfallende Erdgasabgabe als Haftender für Rechnung des Abgabenschuldners zu entrichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12055002","since":"1996-06-01"} -->
+<!-- {"label":"§ 5","id":"NOR40018883","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **Bemessungsgrundlage und Höhe der Abgabe**
 § 5. (1) Bemessungsgrundlage der Erdgasabgabe ist
 - 1. im Falle des § 1 Abs. 1 Z 1 die gelieferte Menge Erdgas in m3,
 - 2. im Falle des § 1 Abs. 1 Z 2 die verbrauchte Menge Erdgas in m3.
-(2) Die Abgabe beträgt 60 Groschen je m3.
+(2) Die Abgabe beträgt 0,0436 Euro je m3.
 (3) Kubikmeter (m3) im Sinne dieses Bundesgesetzes ist der Kubikmeter (m3) bei einer Temperatur von 0 ºC und einem Druck von 1,01325 bar.
 
 ## § 6
@@ -80,11 +80,12 @@ Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsg
 (4) Völkerrechtlich privilegierte Personen und Einrichtungen sind von der Erdgasabgabe befreit.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12055727","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 8","id":"NOR40018884","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **Inkrafttreten**
 § 8. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
 (2) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist auf Fälligkeiten nach dem 31. Dezember 1996 anzuwenden.
+(3) § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 ist auf Vorgänge nach dem 31. Dezember 2001 anzuwenden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12055006","since":"1996-06-01"} -->
