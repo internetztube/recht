@@ -1882,7 +1882,7 @@ Pensionsgesetzes 1965 ....................... 3 736,6 Euro.
 (9) Im Bescheid über die Versetzung in den Ruhestand nach § 83 Abs. 1 ist auf das Ausmaß der zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand vorliegenden beitragsgedeckten Gesamtdienstzeit hinzuweisen.
 
 ## § 166e
-<!-- {"label":"§ 166e","id":"NOR40048471","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 166e","id":"NOR40159754","since":"2004-08-02"} -->
 
 § 166e. (1) Für Richter, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in § 87 angeführten 738. Lebensmonats der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
 | bis einschließlich 1. Oktober 1940 | 720. |
@@ -1935,6 +1935,7 @@ Pensionsgesetzes 1965 ....................... 3 736,6 Euro.
 | 2. April 1952 bis 1. Juli 1952 | 778. |
 | 2. Juli 1952 bis 1. Oktober 1952 | 779. |
 | ab 2. Oktober 1952 | 780. |
+Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter der Richterinnen und Richter sowie der Staatsanwältinnen und Staatsanwälte.
 (2) Auf Richter, die bis spätestens 30. Juni 2000 einen Antrag nach § 87 gestellt haben und zu diesem Zeitpunkt bereits ihr 59. Lebensjahr vollendet haben, ist § 87 in der am 30. September 2000 geltenden Fassung weiterhin anzuwenden.
 
 ## § 166f
