@@ -203,18 +203,18 @@ language_status: "official"
 - 2. die Anordnung von Zwangsmaßnahmen nach § 19 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12039874","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 19","id":"NOR40013307","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
 
 **Wirkungskreis in Pflegschaftssachen**
 § 19. (1) Der Wirkungskreis in Pflegschaftssachen umfaßt:
-- 1. die Geschäfte in Pflegschaftssachen (einschließlich der Vormundschafts- und Sachwalterschaftssachen);
+- 1. die Geschäfte in Pflegschaftssachen (einschließlich der Sachwalterschaftssachen);
 - 2. die Entscheidung über Anträge auf Bewilligung einer im § 17 Abs. 2 Z 1 genannten Exekution sowie der Exekution zur Sicherstellung nach § 372 EO durch die im § 374 Abs. 1 EO angeführten Exekutionsmittel, ausgenommen die Zwangsverwaltung, auf Grund eines vom Pflegschaftsgericht
 geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 - 3. die Entscheidung über die Bewilligung, Aufhebung oder Einschränkung einer einstweiligen Verfügung nach § 382a EO.
 (2) Dem Richter bleiben vorbehalten:
-- 1. Verfahren zur Feststellung der Rechtsunwirksamkeit eines Vaterschaftsanerkenntnisses, zur Ehelicherklärung, zur Erklärung der Ehemündigkeit, zur Verlängerung oder Verkürzung der Minderjährigkeit, zur Genehmigung eines Pflegevertrages oder einer späteren Namensgebung, zur Bewilligung der Annahme an Kindesstatt sowie zum Widerruf der Bewilligung oder zur Aufhebung der Wahlkindschaft;
+- 1. Verfahren zur Feststellung der Rechtsunwirksamkeit eines Vaterschaftsanerkenntnisses, zur Ehelicherklärung, zur Erklärung der Ehemündigkeit, zur Entscheidung über das Vorliegen der notwendigen Einsichts- und Urteilsfähigkeit oder Geschäftsfähigkeit, zur Genehmigung eines Pflegevertrages oder einer späteren Namensgebung, zur Bewilligung der Annahme an Kindesstatt sowie zum Widerruf der Bewilligung oder zur Aufhebung der Wahlkindschaft;
 - 2. Verfahren zur Regelung und zur Entziehung einzelner oder aller aus den familienrechtlichen Beziehungen erfließenden rein persönlichen Rechte und Pflichten - ausgenommen die Aufnahme von und die Entscheidung über Vereinbarungen über den persönlichen Verkehr eines Elternteiles (von Großeltern) mit seinem Kind (ihrem Enkelkind) und von Vereinbarungen der Eltern gemäß § 177 Abs. 1 ABGB - sowie die Verfahren zur Ersetzung von Einwilligungen und Zustimmungen;
-- 3. die Genehmigung von Vertretungshandlungen und Einwilligungen von gesetzlichen Vertretern, Vormündern, Sachwaltern und Kuratoren, ausgenommen die Ermächtigung zur Erhebung von Klagen auf Feststellung der Vaterschaft und von Klagen auf Leistung des Unterhalts sowie die Genehmigung von Unterhaltsvereinbarungen;
+- 3. die Genehmigung von Vertretungshandlungen und Einwilligungen von gesetzlichen Vertretern, Sachwaltern und Kuratoren, ausgenommen die Ermächtigung zur Erhebung von Klagen auf Feststellung der Vaterschaft und von Klagen auf Leistung des Unterhalts sowie die Genehmigung von Unterhaltsvereinbarungen;
 - 4. die Überwachung der Anlegung, der Verwaltung und der Veränderung am Stand des Vermögens eines Minderjährigen oder sonstigen Pflegebefohlenen, wenn der Wert des Vermögens 500 000 S übersteigt;
 - 5. die Entscheidungen über den Ersatz zu Unrecht geleisteten vorläufigen Unterhalts gemäß § 399b EO sowie über den Ersatz zu Unrecht gewährter Unterhaltsvorschüsse auf Antrag des Präsidenten des Oberlandesgerichtes und über die unmittelbare Rückzahlungspflicht an den Bund;
 - 6. die Anordnung von Zwangsmaßnahmen nach § 19 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen;
