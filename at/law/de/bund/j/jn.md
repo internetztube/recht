@@ -343,6 +343,25 @@ Vor die Gerichtshöfe erster Instanz gehören alle bürgerlichen Rechtsstreitigk
 (1) Für die Berechnung des für die Zuständigkeit maßgebenden Wertes des Streitgegenstandes ist der Zeitpunkt der Anbringung der Klage entscheidend.
 (2) Zuwachs, Früchte, Zinsen, Schäden und Kosten, die als Nebenforderungen geltend gemacht werden, bleiben bei der Wertberechnung unberücksichtigt.
 
+## § 55
+<!-- {"label":"§ 55","id":"NOR12020834","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§ 55. (1) Mehrere in einer Klage geltend gemachte Ansprüche sind zusammenzurechnen, wenn
+- 1. sie von einer einzelnen Partei gegen eine einzelne Partei erhoben werden und in einem tatsächlichen oder rechtlichen Zusammenhang stehen oder
+- 2. sie von mehreren Parteien oder gegen mehrere Parteien erhoben werden, die Streitgenossen nach § 11 Z 1 ZPO sind.
+(2) Wird der gleiche Anspruch durch oder gegen mehrere Personen geltend gemacht, denen der Anspruch solidarisch zusteht oder für den sie solidarisch haften, so richtet sich der Wert nach der Höhe des einfachen Anspruchs.
+(3) Wird nur ein Teil einer Kapitalsforderung begehrt, so ist der Gesamtbetrag der noch unberichtigten Kapitalsforderung maßgebend.
+(4) In Rechtsstreitigkeiten, in denen ein im § 29 KSchG genannter Verband einen ihm zur Geltendmachung abgetretenen, in Geld bestehenden Anspruch gegen eine Partei klagsweise geltend macht, gilt, wenn der begehrte Geldbetrag niedriger ist, der Betrag von 60 000 S als Streitwert.
+(5) Die Abs. 1 bis 4 sind auch für die Besetzung des Gerichts (§ 7a), die Zulässigkeit von Rechtsmitteln und die Berufungsgründe (§ 501 ZPO) maßgebend.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12020835","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 56.
+(1) Erbietet sich der Kläger an Stelle der angesprochenen Sache eine bestimmte Geldsumme anzunehmen oder stellt er ein alternatives Begehren auf Zuerkennung einer Geldsumme, so ist die in der Klage angegebene Geldsumme für die Beurtheilung der Zuständigkeit und für die Besetzung des Gerichtes (§ 7a) maßgebend.
+(2) In allen anderen Fällen hat der Kläger den Wert eines nicht in einem Geldbetrag bestehenden vermögensrechtlichen Streitgegenstandes in der Klage anzugeben. Dies gilt insbesondere auch in Ansehung von Feststellungsklagen. Unterläßt der Kläger eine Bewertung in einer Klage, so gilt der Betrag von 30 000 S als Streitwert.
+(3) Bei der Bewertung des Streitgegenstandes sind die dem Kläger etwa obliegenden Gegenleistungen nicht in Abzug zu bringen.
+
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12020836","since":"1898-01-01"} -->
 
@@ -502,6 +521,13 @@ Verlassenschaftsangelegenheiten.
 **Wasserrechts-Besitzstörungsstreitigkeiten.**
 **§. 82.**
 Streitigkeiten wegen Störung des Besitzes (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) an Wasserrechten gehören vor das Gericht, in dessen Sprengel die Störung erfolgte.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12020865","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Bestandstreitigkeiten.**
+§ 83. (1) Die im § 49 Abs. 2 Z 5 bezeichneten Streitigkeiten gehören vor das Gericht, in dessen Sprengel die Sache liegt.
+(2) Dieses Gericht ist auch zur Erlassung der im § 49 Abs. 4 angeführten Verfügungen und Aufträge in Bestandsachen zuständig.
 
 ## § 83a
 <!-- {"label":"§ 83a","id":"NOR12020866","since":"1914-08-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -675,6 +701,15 @@ Unter mehreren zuständigen Gerichten hat der Kläger die Wahl; dieselbe ist mit
 **§. 103.**
 (1) Ist jemand bei dem Bezirksgericht an einem Ort zu klagen, wo mehrere Bezirksgerichte eingerichtet sind, so ist die Klage bei demjenigen Bezirksgericht anzubringen, in dessen Sprengel der Beklagte seinen Wohnsitz, seinen gewöhnlichen Aufenthalt oder – ist keines der Fall – seinen Aufenthalt hat. Wenn hingegen der Beklagte an diesem Orte sich nicht wirklich aufhält, so hat der Kläger zwischen den mehreren Bezirksgerichten die Wahl (§. 102).
 (2) Bestehen am Sitz einer zur Vertretung eines Minderjährigen berufenen Bezirksverwaltungsbehörde oder einer zur Anstalts- oder Vereinsvormundschaft berufenen Stelle mehrere Bezirksgerichte, so ist für Klagen, die von der betreffenden Stelle in Vertretung des Minderjährigen bei einem Bezirksgericht erhoben werden, auch das Bezirksgericht zuständig, in dessen Sprengel die die Vertretung besorgende Stelle ihren Sitz hat.
+
+## § 104
+<!-- {"label":"§ 104","id":"NOR12020893","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+Vereinbarung über die Zuständigkeit der Gerichte.
+§. 104.
+(1) Die Parteien können sich einem oder mehreren Gerichten erster Instanz namentlich angeführter Orte durch ausdrückliche Vereinbarung unterwerfen. Die Vereinbarung muß urkundlich nachgewiesen werden.
+(2) Die Vereinbarung hat nur dann rechtliche Wirkung, wenn sie sich auf einen bestimmten Rechtsstreit oder auf die aus einem bestimmten Rechtsverhältnisse entspringenden Rechtsstreitigkeiten bezieht. Jedoch können Angelegenheiten, welche dem Wirkungskreise der ordentlichen Gerichte überhaupt entzogen sind, durch solche Vereinbarungen nicht vor diese Gerichte, Rechtssachen, welche vor ein Bezirksgericht gehören, nicht vor einen Gerichtshof erster Instanz und ausschließlich den Gerichtshöfen erster Instanz zugewiesene Streitigkeiten nicht vor ein Bezirksgericht gebracht werden.
+(3) Ein an sich sachlich oder örtlich unzuständiges Gericht wird auch dadurch zuständig, daß der Beklagte zur Sache vorbringt (§ 74 ZPO) oder mündlich verhandelt, ohne die Einrede der Unzuständigkeit zu erheben, sofern er dabei durch einen Rechtsanwalt oder einen Notar vertreten ist oder sofern er vorher durch den Richter über die Möglichkeit der Einrede der Unzuständigkeit und deren Wirkung belehrt und diese Belehrung im Verhandlungsprotokoll beurkundet worden ist.
 
 ## § 104a
 <!-- {"label":"§ 104a","id":"NOR12020894","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->

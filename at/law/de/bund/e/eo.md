@@ -49,6 +49,14 @@ Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im G
 §. 2.
 Den im § 1 Z. 1 bis 10 und 12 bis 15 bezeichneten, im Geltungsgebiete dieses Gesetzes errichteten Acten und Urkunden stehen in Ansehung der Execution die gleichartigen Acte und Urkunden jener Behörden oder öffentlichen Organe gleich, welche sich zwar außerhalb des Geltungsgebietes dieses Gesetzes befinden, aber einer Behörde unterstehen, welche in diesem Geltungsgebiete ihren Sitz hat.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12020924","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Bewilligung der Execution.**
+**§. 3.**
+(1) Zur Bewilligung der Execution auf Grund der in §§. 1 und 2 angeführten Executionstitel sind die Civilgerichte berufen.
+(2) Die Bewilligung erfolgt auf Antrag der anspruchsberechtigten Partei (betreibender Gläubiger). Über den Antrag auf Bewilligung der Execution ist, sofern im gegenwärtigen Gesetze nicht etwas anderes angeordnet ist, ohne vorhergehende mündliche Verhandlung und ohne Einvernehmung des Gegners Beschluss zu fassen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12020925","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -91,6 +99,13 @@ Wenn zur Exekutionsbewilligung das Exekutionsgericht berufen ist und im Falle de
 **§. 9.**
 Zu Gunsten einer anderen als der im Executionstitel als berechtigt bezeichneten Person oder wider einen anderen als den im Executionstitel benannten Verpflichteten kann die Execution nur soweit stattfinden, als durch öffentliche oder öffentlich beglaubigte Urkunden bewiesen wird, dass der im Executionstitel anerkannte Anspruch oder die darin festgestellte Verpflichtung von den daselbst benannten Personen auf diejenigen Personen übergegangen ist, von welchen oder wider welche die Execution beantragt wird.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12020934","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 12.**
+(1) Wenn dem Verpflichteten die Wahl zwischen mehreren Leistungen zusteht, kann der Gläubiger nach fruchtlosem Ablauf der für die Leistung bestimmten Frist die Execution behufs Bewirkung einer dieser Leistungen beantragen. Die von dem Gläubiger gewünschte Leistung ist im Executionsantrage anzugeben.
+(2) Der Verpflichtete kann dessen ungeachtet sein Wahlrecht insolange ausüben, als der Gläubiger die seinerseits gewählte Leistung weder ganz noch zum Theile empfangen hat.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12020935","since":"1898-01-01"} -->
 
@@ -102,6 +117,22 @@ Auf Grund einer Entscheidung, in der mehrere von einander unabhängige Ansprüch
 
 **§. 15.**
 Gegen eine Gemeinde oder gegen eine durch Ausspruch einer Verwaltungsbehörde als öffentlich und gemeinnützig erklärte Anstalt kann die Execution zum Zwecke der Hereinbringung von Geldforderungen, falls es sich nicht um die Verwirklichung eines vertragsmäßigen Pfandrechtes handelt, nur in Ansehung solcher Vermögensbestandtheile bewilligt werden, welche ohne Beeinträchtigung der durch die Gemeinde oder jene Anstalt zu wahrenden öffentlichen Interessen zur Befriedigung des Gläubigers verwendet werden können. Zur Abgabe der Erklärung, inwieweit letzteres hinsichtlich bestimmter Vermögensbestandtheile zutrifft, sind die staatlichen Verwaltungsbehörden berufen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12020938","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Executionsvollzug.**
+**§. 16.**
+(1) Der Vollzug einer bewilligten Execution erfolgt, sofern in diesem Gesetze nichts anderes bestimmt ist, vom amtswegen.
+(2) Der Vollzug der Execution wird entweder unmittelbar durch die Civilgerichte oder durch Vollstreckungsorgane bewirkt; welche dabei im Auftrage und unter Leitung des Gerichtes handeln.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12020939","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Executionsgericht.**
+**§. 17.**
+(1) Die den Civilgerichten durch das gegenwärtige Gesetz übertragene Betheiligung am Executionsvollzuge obliegt, soweit das Gesetz nichts anderes bestimmt, den Bezirksgerichten (Executionsgericht).
+(2) Dem Executionsgerichte steht auch die Verhandlung und Entscheidung über alle im Laufe eines Executionsverfahrens und aus Anlass desselben sich ergebenden Streitigkeiten zu, sofern nicht im gegenwärtigen Gesetze ein anderes Gericht dafür zuständig erklärt wird.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12020940","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
@@ -125,11 +156,36 @@ Wenn die Execution auf ein unbewegliches, in einer Landtafel, in einem Berg- ode
 §. 20.
 Wenn es mit Rücksicht auf die Grenzen verschiedener Bezirksgerichtssprengel ungewiss ist, welches Bezirksgericht nach §. 18 als Executionsgericht einzuschreiten berufen ist, hat das die Execution bewilligende Gericht von amtswegen oder auf Antrag eines der hienach in Frage kommenden Bezirksgerichte zum Executionsgericht zu bestellen. Gegen diesen Beschluss findet ein Recurs nicht statt.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12020943","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 21.**
+(1) Wenn von einem Gläubiger wider denselben Verpflichteten gleichzeitig bei mehreren Gerichten desselben Oberlandesgerichtssprengels Execution geführt wird, so kann das Oberlandesgericht auf Anzeige des die Execution bewilligenden Gerichtes oder eines der zum Executionsvollzuge berufenen Gerichte sowie auf Antrag einzelne Acte des Executionsvollzuges einem dieser Gerichte ausschließlich übertragen. Zur Antragstellung ist sowohl der betreibende Gläubiger wie der Verpflichtete befugt.
+(2) Diese Anordnung ist zu treffen, falls sich eine solche Maßregel zur Vereinfachung des Executionsverfahrens, zur vortheilhafteren Verwertung der Executionsobjecte oder zur Verminderung der Executionskosten geeignet darstellt.
+(3) Bei Bestimmung des Executionsgerichtes ist auf den Wert und die Beschaffenheit der einzelnen Executionsobjecte, auf die besonderen Anforderungen der bewilligten Executionsmittel und auch auf den Umfang Rücksicht zu nehmen, in welchem jedes der mehreren in Frage kommenden Gerichte nach den Vorschriften dieses Gesetzes am Executionsvollzuge mitzuwirken hätte.
+(4) Durch eine Antragstellung im Sinne des ersten Absatzes wird der Fortgang des Executionsverfahrens nicht aufgehalten. Gegen die Entscheidung über einen solchen Antrag sowie gegen eine von amtswegen angeordnete Übertragung des Executionsvollzuges findet ein Recurs nicht statt. Das Oberlandesgericht kann vor der Entscheidung den in Frage kommenden Executionsgerichten oder einzelnen derselben eine Äußerung abfordern.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12020944","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 22.**
+(1) Wenn ein Gläubiger wider denselben Verpflichteten auf mehrere Liegenschaften abgesonderte Executionen führt, deren Vollzug dem nämlichen Gerichte oder benachbarten Gerichten desselben Oberlandesgerichtssprengels obliegt, und die bewilligten Executionsmittel gleichartig sind oder doch eine Zusammenfassung des Executionsvollzuges ermöglichen, so kann eine Verbindung des Vollzuges dieser Executionen angeordnet werden, falls sich eine solche Maßregel zur Vereinfachung des Executionsverfahrens, zur vortheilhafteren Verwertung der Executionsobjecte oder zur Verminderung der Executionskosten geeignet darstellt.
+(2) Diese Anordnung kann das zum Vollzuge sämmtlicher Executionen berufene Gericht von amtswegen oder auf Antrag treffen. Bei Betheiligung mehrerer Executionsgerichte kann die Verbindung nur von dem Oberlandesgerichte, und zwar auf Anzeige eines der Executionsgerichte oder auf Antrag angeordnet werden; das Oberlandesgericht kann zugleich den gemeinsamen Executionsvollzug einem der Executionsgerichte ausschließlich übertragen (§. 21 Absatz 3).
+(3) Zur Antragstellung ist sowohl der betreibende Gläubiger wie der Verpflichtete befugt. Durch die Antragstellung wird der Fortgang des Executionsverfahrens nicht aufgehalten. Gegen die Anordnung des Oberlandesgerichtes findet ein Recurs nicht statt. Das Oberlandesgericht kann vor seiner Entscheidung den in Frage kommenden Executionsgerichten oder einzelnen derselben eine Äußerung abfordern.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12020945","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
 
 §. 23.
 Befinden sich an einem Orte mehrere Gerichte, so kann durch Verordnung einem oder einzelnen dieser Gerichte die Ausübung der durch das gegenwärtige Gesetz den Exekutionsgerichten zugewiesenen gerichtlichen Geschäfte für den Ort oder für den Sprengel einzelner, der am Orte befindlichen Gerichte ganz oder zum Teil übertragen werden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12020946","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+Vollstreckungsorgane.
+§. 24.
+(1) Als Vollstreckungsorgane schreiten die bei einzelnen Gerichten bestellten Vollstreckungsbeamten, Beamte der Gerichtskanzlei und Gerichtsdiener ein.
+(2) Wo besondere Vollstreckungsbeamte nicht bestellt sind, kann der Vollzug einzelner wichtiger oder schwieriger Vollstreckungshandlungen Notaren übertragen werden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12020948","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -138,6 +194,13 @@ Befinden sich an einem Orte mehrere Gerichte, so kann durch Verordnung einem ode
 (1) Die Vollstreckungsorgane sind befugt, soweit es der Zweck der Execution erheischt, die Wohnung des Verpflichteten, dessen Behältnisse, und wenn nöthig, mit entsprechender Schonung der Person, selbst die vom Verpflichteten getragenen Kleider zu durchsuchen. Verschlossene Haus- und Zimmerthüren und verschlossene Behältnisse dürfen sie zum Zwecke der Execution eröffnen lassen. Falls jedoch weder der Verpflichtete noch eine zu seiner Familie gehörige oder eine von ihm zur Obsorge bestellte erwachsene Person anwesend wäre, sind den vorerwähnten Executionshandlungen zwei vertrauenswürdige, großjährige Personen als Zeugen beizuziehen.
 (2) Die Vollstreckungsorgane können behufs Beseitigung eines ihnen entgegengestellten Widerstandes die Unterstützung der Sicherheitsorgane und erforderlichenfalls auch der Gendarmerie unmittelbar nachsuchen. Wegen Erwirkung militärischer Hilfe haben sie sich an den Vorsteher des Executionsgerichtes zu wenden.
 (3) Bei Executionen gegen activ dienende Personen der bewaffneten Macht oder der Gendarmerie ist, wenn nicht Gefahr am Verzuge ist, behufs Beseitigung eines Widerstandes die Unterstützung des militärischen Vorgesetzten des Verpflichteten anzusuchen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12020949","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 27.**
+(1) Die Execution darf nicht im weiteren Umfange vollzogen werden, als es zur Verwirklichung des in der Executionsbewilligung bezeichneten Anspruches nothwendig ist.
+(2) Bei der Execution zur Hereinbringung von Geldforderungen ist stets auch auf die bis zur Befriedigung des Gläubigers voraussichtlich noch erwachsenden Kosten Bedacht zu nehmen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12020950","since":"1898-01-01"} -->
@@ -159,6 +222,13 @@ Gegen eine in Ausübung des Dienstes befindliche Person der bewaffneten Macht od
 (2) Der Beschluss, durch welchen die Erlaubnis ertheilt wird, ist dem Verpflichteten auf Verlangen bei der Executionshandlung in schriftlicher Fassung vorzuweisen.
 (3) Die Ertheilung oder Versagung dieser Erlaubnis kann durch ein Rechtsmittel nicht angefochten werden.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR12020953","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 31.
+(1) In den kaiserlichen Hofgebäuden, in der Wohnung eines Mitgliedes des kaiserlichen Hauses, sowie in der Wohnung einer die Exterritorialität in Österreich genießenden Person können Executionshandlungen nur durch das Obersthofmarschallamt vorgenommen werden.
+(2) In militärischen oder von Militär besetzten Gebäuden kann die Vornahme von Executionshandlungen erst nach vorgängiger Anzeige an den Commandanten des Gebäudes und unter Zuziehung einer von diesem beigegebenen Militärperson erfolgen.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12020954","since":"1898-01-01"} -->
 
@@ -172,6 +242,34 @@ Alle an einer Executionshandlung Betheiligten können bei deren Vornahme anwesen
 **§. 33.**
 Der Vollzug der Execution ist als begonnen anzusehen, sobald das Ersuchen um den Executionsvollzug beim Executionsgerichte eingelangt ist, falls aber das zur Bewilligung der Execution zuständige Gericht zugleich Executionsgericht ist, sobald der Auftrag zur Vornahme der ersten Executionshandlung an das zu dessen Ausführung bestimmte Organ gelangt ist.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR12020956","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Tod des Verpflichteten.**
+**§. 34.**
+(1) Stirbt der Verpflichtete nach Bewilligung der Execution, so kann diese, sobald eine Erbserklärung angebracht oder ein Nachlasscurator ernannt ist, in Ansehung des hinterlassenen Vermögens ohne neuerliche Bewilligung in Vollzug gesetzt oder fortgeführt werden. Sonst muss der betreibende Gläubiger zu diesem Behufe die Bestellung eines einstweiligen Vertreters des Nachlasses beantragen. Der Antrag kann bei dem zur Abhandlung des Nachlasses oder bei dem zur Bewilligung der Execution zuständigen Gerichte gestellt werden.
+(2) Eine bei Lebzeiten des Verpflichteten begonnene Execution auf Liegenschaften kann ohne vorherige Bestellung eines einstweiligen Nachlassvertreters fortgeführt werden, wenn die zur Einleitung der Zwangsverwaltung oder Zwangsversteigerung nothwendige bücherliche Anmerkung noch vor dem Tode des Verpflichteten erfolgt ist.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12020957","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+Einwendungen gegen den Anspruch.
+§. 35.
+(1) Gegen den Anspruch, zu dessen Gunsten Execution bewilligt wurde, können im Zuge des Executionsverfahrens nur insofern Einwendungen erhoben werden, als diese auf den Anspruch aufhebenden oder hemmenden Thatsachen beruhen, die erst nach Entstehung des diesem Verfahren zugrunde liegenden Executionstitels eingetreten sind. Falls jedoch dieser Executionstitel in einer gerichtlichen Entscheidung besteht, ist der Zeitpunkt maßgebend, bis zu welchem der Verpflichtete von den bezüglichen Thatsachen im vorausgegangenen gerichtlichen Verfahren wirksam Gebrauch machen konnte.
+(2) Diese Einwendungen sind, unbeschadet eines allfälligen Recurses gegen die Executionsbewilligung, im Wege der Klage bei dem Gerichte geltend zu machen, bei dem die Bewilligung der Execution in erster Instanz beantragt wurde. Einwendungen gegen einen Anspruch, der sich auf einen der im §. 1 Z 10 und 12 bis 14 angeführten Executionstitel stützt, sind bei jener Behörde anzubringen, von welcher der Executionstitel ausgegangen ist.
+(3) Alle Einwendungen, die der Verpflichtete zur Zeit der Erhebung der Klage oder zur Zeit des Einschreitens bei einer der im vorigen Absatze bezeichneten Behörden vorzubringen imstande war, müssen bei sonstigem Ausschlusse gleichzeitig geltend gemacht werden.
+(4) Wenn den Einwendungen rechtskräftig stattgegeben wird, ist die Execution einzustellen.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12020959","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Widerspruch Dritter.**
+**§. 37.**
+(1) Gegen die Execution kann auch von einer dritten Person Widerspruch erhoben werden, wenn dieselbe an einem durch die Execution betroffenen Gegenstande, an einem Theile eines solchen oder an einzelnen Gegenständen des Zubehöres einer in Execution gezogenen Liegenschaft ein Recht behauptet, welches die Vornahme der Execution unzulässig machen würde.
+(2) Ein solcher Widerspruch ist mittels Klage geltend zu machen; die Klage kann zugleich gegen den betreibenden Gläubiger und gegen den Verpflichteten gerichtet werden, welche in diesem Falle als Streitgenossen zu behandeln sind.
+(3) Für diese Klage ist, je nachdem sie vor oder nach Beginn des Executionsvollzuges angebracht wird, das Gericht, bei dem die Bewilligung der Execution in erster Instanz beantragt wurde, oder das Executionsgericht zuständig.
+(4) Wenn der Klage rechtskräftig stattgegeben wird, ist die Execution einzustellen.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12020960","since":"1898-01-01"} -->
 
@@ -184,6 +282,13 @@ Muss eine der in den §§. 35, 36 und 37 bezeichneten Klagen im Sinne der vorste
 **§. 40.**
 (1) Wenn der betreibende Gläubiger nach Entstehung des Executionstitels oder bei gerichtlichen Entscheidungen nach dem im §. 35 Absatz 1, angegebenen Zeitpunkte befriedigt wurde, Stundung bewilligt oder auf die Einleitung der Execution überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat, so kann der Verpflichtete, ohne vorläufig gemäß §§. 35 oder 36 Klage zu erheben, die Einstellung der Execution in Antrag bringen. Der Entscheidung über den Antrag hat eine Einvernehmung des betreibenden Gläubigers voranzugehen. Wird die Befriedigung oder Erklärung des betreibenden Gläubigers durch unbedenkliche Urkunden dargetan, so kann von seiner Einvernehmung abgesehen werden.
 (2) Erscheint die Entscheidung nach den Ergebnissen dieser Einvernehmung von der Ermittlung und Feststellung streitiger Thatumstände abhängig, so ist der Verpflichtete mit seinen Einwendungen auf den Rechtsweg zu verweisen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12020963","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 41.**
+(1) Treten die in den §§. 35 bis 37, 39 und 40 bezeichneten Einstellungsgründe nur hinsichtlich einzelner der in Execution gezogenen Gegenstände oder eines Theiles des vollstreckbaren Anspruches ein, so hat statt der Einstellung eine verhältnismäßige Einschränkung der Execution stattzufinden.
+(2) Außerdem ist die Execution einzuschränken, wenn sie in größerem Umfange vollzogen wurde, als zur Erzielung vollständiger Befriedigung des Gläubigers nothwendig ist. Der Entscheidung über einen darauf gerichteten Antrag hat eine Einvernehmung des betreibenden Gläubigers voranzugehen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12020964","since":"1989-08-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -201,6 +306,14 @@ Muss eine der in den §§. 35, 36 und 37 bezeichneten Klagen im Sinne der vorste
 - 8. wenn gegen einen Vorgang des Executionsvollzuges Beschwerde geführt wird und die für die Entscheidung darüber erforderliche Einvernehmung der Parteien oder sonstigen Betheiligten nicht unverzüglich stattfinden kann (§. 68).
 (2) Die Aufschiebung der Exekution kann ferner in den Fällen des § 7 Absatz 3 und 4, auf Begehren der Stelle, der die Aufhebung obliegt, oder auf Antrag eines Beteiligten angeordnet werden.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR12020965","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 43.**
+(1) Bei Aufschiebung der Execution bleiben, sofern das Gericht nicht etwas anderes anordnet, alle Executionsacte einstweilen bestehen, welche zur Zeit des Ansuchens um Aufschiebung bereits in Vollzug gesetzt waren.
+(2) Die Aufhebung bereits vollzogener Executionsacte kann das Gericht bei Aufschiebung der Execution nur dann anordnen, wenn die Aufrechterhaltung dieser Acte demjenigen, der die Aufschiebung verlangt, einen schwer zu ersetzenden Nachtheil verursachen würde und er überdies für die volle Befriedigung des zu vollstreckenden Anspruches Sicherheit leistet.
+(3) Wenn nur in Ansehung einzelner der in Execution gezogenen Gegenstände oder eines Theiles des Anspruches Gründe für die Aufschiebung der Execution eintreten, ist die Execution in dem einen Falle einstweilen nur hinsichtlich der übrigen Gegenstände, in dem anderen Falle aber nur wegen des durch den Aufschiebungsgrund nicht betroffenen Theiles des Anspruches fortzuführen.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12020966","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -213,6 +326,21 @@ Muss eine der in den §§. 35, 36 und 37 bezeichneten Klagen im Sinne der vorste
 (3) Bei der Entscheidung über einen Aufschiebungsantrag nach §42 Abs.1 Z2a sind die Erfolgsaussichten der außerordentlichen Revision nicht zu prüfen.
 (4) Bei Bewilligung der Aufschiebung hat das Gericht anzugeben, für wie lange die Execution aufgeschoben sein soll.
 (5) Ein aufgeschobenes Executionsverfahren wird, sofern nicht für einzelne Fälle etwas anderes angeordnet ist, nur auf Antrag wieder aufgenommen.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12020967","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 45.
+(1) Durch die Bestimmungen der §§. 39 bis 44 wird die Anwendung der besonderen Vorschriften nicht ausgeschlossen, welche das gegenwärtige Gesetz in Ansehung einzelner Vollstreckungsarten über die Einstellung, Einschränkung oder Aufschiebung der Execution oder gewisser Acte derselben enthält.
+(2) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, sind Anträge auf Einstellung, Einschränkung oder Aufschiebung der Execution, sowie Anträge auf Wiederaufnahme einer aufgeschobenen Execution bei dem Gerichte, bei dem die Bewilligung der Execution in erster Instanz beantragt wurde, oder beim Executionsgerichte anzubringen, je nachdem der Antrag vor oder nach Beginn des Executionsvollzuges gestellt wird.
+(3) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist oder schon eine rechtskräftige Entscheidung über die Einstellung oder Einschränkung der Execution vorliegt, hat über Anträge auf Einstellung oder Einschränkung der Execution, die nicht vom betreibenden Gläubiger selbst gestellt werden, eine mündliche Verhandlung der Parteien stattzufinden.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12020968","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 46.
+(1) Das Vollstreckungsorgan darf ohne vorgängige richterliche Weisung mit der Vollziehung der ihm aufgetragenen Executionshandlung nur dann innehalten, wenn ihm dargethan wird, dass der betreibende Gläubiger nach Erlassung des vom Vollstreckungsorgan auszuführenden Auftrages des Executionsgerichtes befriedigt worden ist, Stundung bewilligt hat oder von der Fortsetzung des Executionsverfahrens abgestanden ist.
+(2) Ist vom Verpflichteten eine bestimmte Summe Geld zu leisten, so genügt es, wenn er einen Postaufgabeschein vorlegt, aus dem sich ergibt, dass diese Summe nach dem im ersten Absatze angegebenen Zeitpunkte zur Auszahlung an den Gläubiger bei der Post eingezahlt wurde. In allen übrigen Fällen muss der Nachweis der im ersten Absatze bezeichneten Umstände durch in Urschrift vorgelegte öffentliche oder öffentlich beglaubigte Urkunden erbracht werden.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12020972","since":"1898-01-01"} -->
@@ -232,6 +360,60 @@ Die im gegenwärtigen Gesetze angeordneten Gerichtsstände sind ausschließliche
 
 **§. 52.**
 Im Executionsverfahren können die Parteien und sonstigen Betheiligten sowohl in Person, als durch Bevollmächtigte handeln. Die Vertretung durch Rechtsanwälte ist im Executionsverfahren weder vor den Bezirksgerichten noch vor den Gerichtshöfen erster Instanz geboten.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12020975","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 53.**
+(1) Die im Executionsverfahren vorkommenden Anträge können, falls in diesem Gesetze nichts anderes bestimmt ist, mittels Schriftsatzes angebracht oder mündlich zu gerichtlichem Protokoll erklärt werden. Wird ein Antrag mündlich vorgebracht, so hat das Gericht die zur Stellung eines dem Gesetze entsprechenden Antrages nöthige Anleitung zu geben.
+(2) Falls ein Antrag mittels Schriftsatz angebracht wird, sind so viele gleichlautende Ausfertigungen des Schriftsatzes zu überreichen, dass jedem der Gegner eine Ausfertigung zugestellt und überdies eine für die Gerichtsacten zurückbehalten werden kann; Abschriften der Beilagen des Schriftsatzes sind dem Gegner nicht zuzustellen. Sofern nach Vorschrift des Gesetzes von der Beschlussfassung über den Antrag außer dem Gegner noch andere Personen zu verständigen sind, hat der Antragsteller dem Schriftsatze die hiezu erforderlichen Rubriken beizulegen.
+(3) Eine Abschrift des Protokolles über einen mündlich vorgebrachten Antrag ist dem Gegner bei der Mittheilung des Beschlusses nur dann zuzustellen, wenn das Protokoll für die Beurtheilung der Gesetzmäßigkeit des gefaßten Beschlusses wesentliche aus dem Beschlusse selbst nicht ersichtliche Angaben enthält.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12020978","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 55.
+(1) Die gerichtlichen Entscheidungen und Verfügungen im Executionsverfahren ergehen, soweit in diesem Gesetze nicht etwas anderes geboten ist, ohne vorherige mündliche Verhandlung. Eine vom Gesetze angeordnete Einvernehmung der Parteien oder sonstigen Betheiligten ist an die für mündliche Verhandlungen geltenden Vorschriften nicht gebunden. Sie kann mündlich oder durch das Abfordern schriftlicher Äußerungen und ersterenfalls ohne gleichzeitige Anwesenheit der übrigen einzuvernehmenden Personen und ohne Aufnahme eines Protokolles geschehen; es genügt ein kurzer schriftlicher Actenvermerk über das Ergebnis der Einvernehmung. Ebensowenig erfordert die Einvernehmung, dass jeder der zu befragenden Personen Gelegenheit gegeben wird, sich über die von den übrigen Personen abgegebenen Erklärungen zu äußern.
+(2) Alle für eine beantragte richterliche Entscheidung oder Verfügung wesentlichen Umstände sind von dem Antragsteller zu beweisen. Ausgenommen den Antrag auf Bewilligung der Execution, kann das Gericht auch vor Beschlussfassungen, für die es das Gesetz nicht verlangt, behufs Feststellung der erheblichen Thatsachen die mündliche oder schriftliche Einvernehmung einer oder beider Parteien oder sonstiger Betheiligter anordnen und diese zur Beibringung der nöthigen Urkunden und anderen Beweise auffordern.
+(3) Das Gericht kann jedoch die ihm nöthig scheinenden Aufklärungen auch ohne Vermittlung der Parteien oder sonstigen Betheiligten einholen und zu diesem Zwecke von amtswegen alle hiezu geeigneten Erhebungen pflegen und nach Maßgabe der Vorschriften der Civilprocessordnung die erforderlichen Bescheinigungen oder Beweisaufnahmen anordnen.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12020979","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 56.
+(1) Wird nach den Vorschriften dieses Gesetzes eine mündliche Verhandlung anberaumt oder vom Gerichte die Einvernehmung von Parteien oder sonstigen Betheiligten angeordnet, so steht das Nichterscheinen der zur Verhandlung oder zur Einvernehmung gehörig geladenen Personen der Aufnahme und Fortsetzung der Verhandlung und der gerichtlichen Beschlussfassung nicht entgegen.
+(2) Wenn der Verhandlung oder Einvernehmung ein Antrag zugrunde liegt, so sind, falls das Gesetz nichts anderes bestimmt, diejenigen Personen, welche trotz gehöriger Ladung nicht erscheinen, als diesem Antrage zustimmend zu behandeln. Der wesentliche Inhalt des Antrages und die mit dem Nichterscheinen verbundenen Rechtsfolgen sind in der Ladung anzugeben.
+(3) Die vorstehenden Bestimmungen gelten auch für die Versäumung von Fristen, die für schriftliche Erklärungen oder Äußerungen der Parteien oder sonstigen Betheiligten gegeben werden.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12020980","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 57.**
+(1) Anträge, Erinnerungen und Einwendungen, zu deren Anbringung eine Tagsatzung bestimmt ist, können von den zur selben nicht erschienenen, gehörig geladenen Personen nachträglich nicht mehr vorgebracht werden. Das Gleiche gilt von der Versäumung einer Tagsatzung, bei welcher ein Widerspruch erhoben werden konnte.
+(2) Von der Erstreckung einer zur mündlichen Verhandlung, zur Einvernehmung von Parteien oder sonstigen Betheiligten, zur Anbringung von Anträgen, Erinnerungen und Einwendungen oder zur Erhebung eines Widerspruches bestimmten Tagsatzung sind die trotz gehöriger Ladung zur ersten Tagsatzung nicht erschienenen Personen nicht zu verständigen.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12020981","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 58.
+(1) Die im gegenwärtigen Gesetze bestimmten Fristen sind, wenn nicht bezüglich einzelner derselben etwas anderes angeordnet ist, unerstreckbar.
+(2) Eine Wiedereinsetzung in den vorigen Stand findet wegen Versäumens einer Frist oder einer Tagsatzung nicht statt; dies gilt jedoch nicht für die im Laufe eines Executionsverfahrens und aus Anlass desselben sich ergebenden Processe, die nach den Bestimmungen der Civilprocessordnung zu verhandeln und zu entscheiden sind.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12020982","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 59.**
+(1) Die mündliche Verhandlung im Executionsverfahren ist nicht öffentlich.
+(2) Bei jeder solchen mündlichen Verhandlung ist durch den Richter oder einen beeideten Schriftführer ein Protokoll aufzunehmen.
+(3) Dasselbe hat die Namen der bei der Tagsatzung anwesenden Parteien und sonstigen Betheiligten, ferner eine kurze Angabe über den Gang und Inhalt der Verhandlung, über die während der Tagsatzung gestellten, nicht vor Beschlussfassung wieder zurückgezogenen Anträge und endlich die vom Gerichte verkündeten Entscheidungen und Verfügungen zu enthalten. Den Anwesenden steht es frei, zur Wahrung ihrer Rechte die protokollarische Feststellung einzelner Punkte oder einzelner bei der Tagsatzung von ihnen selbst oder von anderen abgegebenen Erklärungen zu verlangen.
+(4) Das Protokoll ist, sofern nichts anderes im gegenwärtigen Gesetze angeordnet ist, nur vom Richter und dem der Tagsatzung beigezogenen Schriftführer zu unterschreiben.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12020983","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 60.
+(1) Über die durch ein Vollstreckungsorgan vorgenommenen Executionshandlungen ist von demselben ein kurzes Protokoll aufzunehmen.
+(2) Das Protokoll hat Ort und Zeit der Aufnahme, die Namen der bei der Executionshandlung anwesenden betheiligten Personen, den Gegenstand der Executionshandlung und eine Angabe der wesentlichen Vorgänge zu enthalten. Insbesondere ist jede bei Vornahme einer Executionshandlung vom Verpflichteten oder für denselben geleistete Zahlung im Protokolle zu beurkunden. Das Protokoll ist vom Vollstreckungsorgane zu unterschreiben.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12020984","since":"1898-01-01"} -->
@@ -257,6 +439,14 @@ Der Beschluss, durch welchen die Execution bewilligt wird, hat insbesondere zu e
 - 4. bei einer Execution in das Vermögen des Verpflichteten die Bezeichnung der zum Zwecke der Befriedigung des betreibenden Gläubigers heranzuziehenden Vermögenstheile;
 - 5. die Bezeichnung des Executionsgerichtes.
 
+## § 64
+<!-- {"label":"§ 64","id":"NOR12020987","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 64.**
+(1) Außerhalb einer Tagsatzung gefasste Beschlüsse sind den Parteien und allen sonst nach Vorschrift des Gesetzes von der Beschlussfassung zu verständigenden Personen, sofern nicht im einzelnen Falle eine andere Form der Mittheilung angeordnet ist, durch Zustellung einer schriftlichen Ausfertigung (Bescheid) bekanntzugeben. Ein Bescheid, durch welchen ein Antrag ohne Verhandlung oder Einvernehmung des Gegners abgewiesen wird, ist letzterem nur auf Ansuchen des Antragstellers zuzustellen.
+(2) Alle während einer Tagsatzung oder bei einer Executionshandlung gefassten Beschlüsse sind zu verkünden. Diese Beschlüsse sind den bei der Verkündung anwesenden Parteien und sonstigen Betheiligten in schriftlicher Ausfertigung zuzustellen, insoweit diesen Personen ein abgesondertes Rechtsmittel gegen den Beschluss oder das Recht zur sofortigen Executionsführung auf Grund des Beschlusses zusteht. An Parteien und sonstige Betheiligte, welche bei der Verkündung nicht anwesend waren, ist in diesen Fällen und nebstdem in allen Fällen, in welchen die Leitung des Verfahrens es erfordert, die Zustellung einer schriftlichen Ausfertigung zu bewirken.
+(3) Wenn hienach die Zustellung einer schriftlichen Ausfertigung nicht zu erfolgen hat, begründet die mündliche Verkündung die Wirkung der Zustellung.
+
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12020988","since":"1986-03-01","amended_by":"BGBl. Nr. 71/1986"} -->
 
@@ -271,12 +461,46 @@ Recurs.
 §. 66.
 Gegen Beschlüsse, durch welche Tagsatzungen anberaumt oder erstreckt werden oder eine Einvernehmung der Parteien oder der sonst am Executionsverfahren betheiligten Personen angeordnet wird, sowie gegen die zur Durchführung einzelner Executionsacte an die Vollstreckungsorgane erlassenen Aufträge ist ein abgesondertes Rechtsmittel nicht gestattet.
 
+## § 67
+<!-- {"label":"§ 67","id":"NOR12020990","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 67.**
+(1) Die gerichtlichen Beschlüsse im Executionsverfahren können, sofern das gegenwärtige Gesetz nichts anderes bestimmt, schon vor Ablauf der Recursfrist in Vollzug gesetzt werden.
+(2) Dem Recurse kommt eine die Ausführung des angefochtenen Beschlusses hemmende Wirkung nur in den im Gesetze besonders bezeichneten Fällen zu.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12020991","since":"1898-01-01"} -->
 
 Beschwerden über die Art des Executionsvollzuges.
 §. 68.
 Wer sich durch einen Vorgang des Executionsvollzuges, insbesondere durch das vom Vollstreckungsorgane bei einer Amtshandlung beobachtete Verfahren oder durch die Verweigerung oder Verzögerung einer Executionshandlung für beschwert erachtet, kann von dem mit der Aufsicht über die Gerichtskanzlei betrauten richterlichen Beamten, von dem Executionscommissär oder von dem Vorsteher des Executionsgerichtes, wenn aber das Vollstreckungsorgan, dessen Verhalten zur Beschwerdeführung Anlass gibt, von einem anderen Gerichte beauftragt wurde, auch von letzterem dawider Abhilfe verlangen.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12020993","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 70.
+(1) Von der Erhebung des Recurses gegen die Executionsbewilligung ist das Executionsgericht durch das ersuchende Gericht nur dann zu benachrichtigen, wenn letzteres infolge des Recurses die Vollziehung des angefochtenen Beschlusses aufgeschoben hat. Die rechtskräftige Erledigung des Recurses ist dem Executionsgerichte nicht nur in diesem Falle, sondern jedesmal zur Kenntnis zu bringen, wenn der die Execution bewilligende Beschluss infolge des Recurses aufgehoben oder abgeändert worden ist.
+(2) Das Executionsgericht hat sodann je nach dem Inhalte der ihm zukommenden Mittheilungen alle zur Fortsetzung oder zur Einstellung, Einschränkung oder Aufschiebung des Executionsvollzuges erforderlichen Anordnungen zu erlassen.
+(3) Ein gemäß §. 69 Absatz 1, dem betreibenden Gläubiger zur Bestellung übergebenes Ersuchen ist diesem abzufordern, wenn die Aufhebung oder Abänderung des Beschlusses, durch den die Execution bewilligt wurde, erfolgt, bevor das Ersuchschreiben dem Executionsgerichte ausgehändigt wurde.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12020994","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+Bekanntmachung durch Edict.
+§. 71.
+(1) In allen Fällen, in welchen die Verständigung durch Edict zu geschehen hat, ist das vom Gerichte auszufertigende Edict an der Gerichtstafel anzuschlagen und durch ein- oder mehrmalige Einschaltung in die zu amtlichen Kundmachungen im Lande bestimmte Zeitung zu veröffentlichen.
+(2) Nach Ermessen des Gerichtes kann jedoch von amtswegen oder auf Antrag verfügt werden, dass:
+- 1. das Edict auch noch in anderen inländischen oder in ausländischen Zeitungen veröffentlicht werde,
+- 2. oder namentlich bei geringerem Werte der Executionsobjecte, die Verlautbarung durch die Zeitung ganz unterbleibe und an deren statt die Verlautbarung durch das Amtsblatt des Bezirkes oder durch Anheftung an die für öffentliche Kundmachungen bestimmte Stelle derjenigen Ortsgemeinde zu erfolgen habe, in deren Gebiete die in Execution gezogenen Gegenstände sich befinden oder die Execution geführt wird, oder dass die Verlautbarung in dieser Gemeinde in sonst ortsüblicher Weise geschehe.
+(3) Die Parteien und sonstige Betheiligte können verlangen, dass mit der vom Gerichte angeordneten Bekanntmachung auf ihre Kosten auch andere der im ersten und zweiten Absatze angegebenen Verlautbarungsarten verbunden werden.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12020995","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Aufforderungen und Mittheilungen bei einer Executionshandlung.**
+**§. 72.**
+(1) Die bei einer Executionshandlung vorkommenden Aufforderungen und sonstigen Mittheilungen erfolgen, falls nicht im gegenwärtigen Gesetze etwas anderes bestimmt ist, mündlich.
+(2) Aufforderungen und Mittheilungen, welche wegen Abwesenheit der Person, an welche sie zu richten sind, nicht mündlich geschehen können, sind derselben schriftlich zuzustellen. Die Befolgung dieser Vorschrift ist im Protokolle zu bemerken.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12020996","since":"1898-01-01"} -->
@@ -347,6 +571,14 @@ Die Bewilligung der Execution oder der begehrten Executionshandlung ist ungeacht
 (2) Der Antrag kann vom betreibenden Gläubiger, von dem ausländischen Gerichte oder von einem anderen hiezu berufenen ausländischen öffentlichen Organe gestellt werden.
 (3) Das Gericht kann im Bedarfsfalle vor der Entscheidung über den Antrag die auswärtige Behörde, von welcher der Executionstitel herrührt oder welche die Bewilligung der Execution beantragt hat, um Aufklärung ersuchen.
 
+## § 83
+<!-- {"label":"§ 83","id":"NOR12021006","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 83.
+(1) Wenn dem Antrage stattgegeben wird, ohne dass die in den §§. 79 bis 81 angeführten gesetzlichen Bedingungen der Executionsbewilligung vorhanden sind, kann derjenige, wider den die Execution bewilligt wurde, unbeschadet eines allfälligen Recurses, gegen die Executionsbewilligung Widerspruch erheben.
+(2) Der Widerspruch ist bei dem nach §. 82 in erster Instanz zur Bewilligung der Execution berufenen Gerichte, und zwar, sofern er sich nicht auf den Mangel der Gegenseitigkeit oder auf einen der im §. 81 Z. 2 bis 4 angeführten Gründe stützt, bei sonstigem Ausschlusse binnen vierzehn Tagen nach Zustellung der Executionsbewilligung zu erheben. Über den Widerspruch ist nach mündlicher Verhandlung durch Urtheil (§§. 461 ff. der Civilprocessordnung) zu entscheiden. Nach Erhebung des Widerspruches kann das Gericht auf Antrag die Aufschiebung der Execution anordnen.
+(3) Gegen die Entscheidung über einen wegen Bewilligung oder Verweigerung der Exekution erhobenen Rekurs ist ein weiterer Rekurs nicht deshalb unzulässig, weil das Gericht zweiter Instanz den angefochtenen erstgerichtlichen Beschluß zur Gänze bestätigt hat.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12021007","since":"1898-01-01"} -->
 
@@ -358,6 +590,15 @@ Die vorstehenden Bestimmungen kommen nicht zur Anwendung, sofern in Staatsvertr�
 
 §. 85.
 Für die Vornahme und Durchführung einer auf Grund ausländischer executionsfähiger Acte und Urkunden bewilligten Executionshandlung oder Execution haben die Bestimmungen dieses Gesetzes zu gelten.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12021009","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 86.
+(1) Die Vorschriften dieses Titels haben auch für die Execution auf Grund von executionsfähigen Acten und Urkunden zu gelten, die in den Ländern der ungarischen Krone errichtet wurden.
+(2) Im Bestande der verbürgten Gegenseitigkeit (§. 79) muss auf Grund gerichtlicher Erkenntnisse, die in den Ländern der ungarischen Krone gefällt wurden, und auf Grund von gerichtlichen Vergleichen, die daselbst abgeschlossen wurden, die Execution angeordnet werden, sofern nur:
+- 1. ein gerichtliches Zeugnis darüber beigebracht wird, dass das Erkenntnis einem die Vollstreckbarkeit hemmenden Rechtszuge nicht mehr unterliegt, und
+- 2. keiner der im §. 81 Z 2 bis 4 angeführten Versagungsgründe vorliegt.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12021010","since":"1898-01-01"} -->
@@ -390,11 +631,37 @@ Zu Gunsten einer vollstreckbaren Geldforderung kann auf Antrag des betreibenden 
 (1) Ist eine Forderung vollstreckbar geworden, für die schon auf Grund einer dem Eintritte der Vollstreckbarkeit vorausgehenden Bestellung ein Pfandrecht einverleibt war, so ist auf Antrag des betreibenden Gläubigers die bücherliche Anmerkung der Vollstreckbarkeit zu bewilligen.
 (2) In Ansehung der Bewilligung und des Vollzuges der Anmerkung haben die Bestimmungen des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39, mit den in §. 88 angeführten Abweichungen zu gelten. Durch diese Anmerkung erlangt die Forderung unmittelbare Vollstreckbarkeit gegen jeden späteren Erwerber der Liegenschaft oder des Liegenschaftsantheiles.
 
+## § 90
+<!-- {"label":"§ 90","id":"NOR12021013","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**2. Bücherlich nicht eingetragene Liegenschaften.**
+**§. 90.**
+(1) Wenn die Liegenschaft, an der oder an deren Antheil für die vollstreckbare Forderung ein Pfandrecht begründet werden soll, in ein öffentliches Buch nicht aufgenommen ist, so ist zum Erwerbe des Pfandrechtes die vom Executionsgerichte auf Grund der Executionsbewilligung vorzunehmende pfandweise Beschreibung der zu pfändenden Liegenschaft erforderlich.
+(2) Dem Antrage auf Executionsbewilligung ist in diesem Falle ein die Liegenschaft betreffender Auszug aus dem Cataster beizulegen.
+(3) Die Pfändung kann nur für eine ziffermäßig bestimmte Geldsumme stattfinden; die ziffermäßige Angabe der vom Verpflichteten zu leistenden Nebengebüren ist nicht nothwendig.
+
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12021014","since":"1898-01-01"} -->
 
 **§. 91.**
 Die pfandweise Beschreibung ist nur dann vorzunehmen, wenn und soweit die zu pfändende Liegenschaft im Besitze oder Mitbesitze des Verpflichteten steht. Sofern dieser Besitz weder dem Executionsgerichte bekannt ist, noch durch Vorlage urkundlicher Bescheinigung glaubhaft gemacht wird, hat der Anordnung der pfandweisen Beschreibung eine Einvernehmung des Verpflichteten über die Frage des Liegenschaftsbesitzes vorauszugehen.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12021015","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 92.**
+(1) Von der angeordneten pfandweisen Beschreibung ist der Verpflichtete unter Bekanntgabe von Ort und Zeit zu benachrichtigen.
+(2) Die pfandweise Beschreibung hat in der Art zu geschehen, dass die Bestandtheile der Liegenschaft nach Culturgattung, Ausmaß und Grenzen unter gleichzeitiger Bezeichnung der Person des Besitzers und, falls die Liegenschaft mehreren Personen gehört, der Mitbesitzer, sowie unter Anführung der Nummern der Catastralparcellen, aus welchen sich die zu pfändende Liegenschaft zusammensetzt, in einem Protokolle verzeichnet werden, und in das Protokoll die Erklärung aufgenommen wird, dass diese Liegenschaft oder der dem Verpflichteten gehörige Antheil derselben zu Gunsten der vollstreckbaren Forderung des zu benennenden Gläubigers in Pfändung genommen sei; auch ist der Wohnort des Gläubigers und seines Vertreters anzugeben.
+(3) Die Forderung ist im Protokolle nach Capital und Nebengebüren unter Bezugnahme auf den Executionstitel anzugeben und als vollstreckbare zu bezeichnen.
+(4) Das Protokoll über die Vornahme der pfandweisen Beschreibung ist dem Executionsgerichte vorzulegen.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12021016","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 93.**
+(1) Die zur genauen Ermittlung des Pfandgegenstandes erforderlichen Erhebungen sind nöthigenfalls an Ort und Stelle zu pflegen.
+(2) Wird hiebei eine das Eigenthumsrecht des Verpflichteten begründende oder beweisende Urkunde vorgefunden, so ist die geschehene Pfändung auf dieser Urkunde anzumerken.
+(3) Vom Vollzuge der pfandweisen Beschreibung hat das Executionsgericht den betreibenden Gläubiger wie den Verpflichteten zu verständigen.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12021017","since":"1898-01-01"} -->
@@ -408,6 +675,15 @@ Eine später zu Gunsten anderer vollstreckbarer Forderungen bewilligte Pfändung
 **§. 95.**
 Jede durch pfandweise Beschreibung oder durch Anmerkung am Pfändungsprotokolle vollzogene Liegenschaftspfändung ist in der Gemeinde, in welcher sich die Liegenschaft befindet, durch die Gemeindeorgane in ortsüblicher Weise zu verlautbaren und überdies durch Anschlag an der Gerichtstafel des Executionsgerichtes bekannt zu machen.
 
+## § 96
+<!-- {"label":"§ 96","id":"NOR12021019","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Einschränkung der Execution.**
+**§. 96.**
+(1) Hat der betreibende Gläubiger durch die zwangsweise Pfandrechtsbegründung allein oder in Verbindung mit anderen, von ihm schon früher für die vollstreckbare Forderung erworbenen Pfandrechten an Liegenschaften (§. 89) eine größere Sicherheit erlangt, als das Gesetz für die Anlegung von Pupillengeldern erfordert, so kann auf Antrag des Verpflichteten vom Executionsgerichte die Aufhebung des zwangsweise begründeten Pfandrechtes oder dessen Einschränkung, insbesondere auch die Einschränkung des für die vollstreckbare Forderung auf mehreren Liegenschaften oder Liegenschaftsantheilen haftenden Pfandrechtes auf eine oder einzelne dieser Liegenschaften angeordnet werden, sofern die übrigbleibende Sicherheit den Vorschriften über die Anlegung von Pupillengeldern noch entspricht. Bei dieser Einschränkung bleiben unter allen Umständen ursprünglich vertragsmäßige Pfandrechte aufrecht.
+(2) Der Verpflichtete hat die seinen Antrag begründenden Umstände zu beweisen.
+(3) Der Beschluss darf erst nach Eintritt der Rechtskraft in Vollzug gesetzt werden.
+
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12021020","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
 
@@ -419,6 +695,16 @@ Anwendbarkeit der Zwangsverwaltung.
 (2) Die Zwangsverwaltung findet insbesondere auch hinsichtlich der Nutzungen und Einkünfte von Fideicommiss- und Lehengütern statt, insofern diese Erträgnisse nach den bestehenden Gesetzen über Familien-Fideicommisse und Lehen der Execution überhaupt unterworfen sind.
 (3) Wenn die Zwangsverwaltung innerhalb des letzten Jahres aus dem Grunde eingestellt wurde, weil nach den Verhältnissen die Erzielung von Erträgnissen, die zur Befriedigung der betreibenden Gläubiger verwendet werden könnten, überhaupt nicht oder doch für längere Zeit nicht zu erwarten ist, kann das Gericht, wenn es gleichzeitig als Exekutionsgericht einzuschreiten hätte, die Einleitung der Zwangsverwaltung verweigern.
 
+## § 98
+<!-- {"label":"§ 98","id":"NOR12021021","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+Einleitung.
+1. In einem öffentlichen Buche eingetragene Liegenschaften.
+**§. 98.**
+(1) Bei Liegenschaften, die in einem öffentlichen Buche eingetragen sind, hat das Gericht, das die Zwangsverwaltung bewilligt, das Gericht, bei welchem sich die Einlage über die Liegenschaft befindet, von amtswegen zu ersuchen, die Zwangsverwaltung bei der betreffenden Liegenschaft im Lastenblatte bücherlich anzumerken, wenn es aber selbst Buchbehörde ist, diese Anmerkung von amtswegen anzuordnen. In der Anmerkung ist der Name des betreibenden Gläubigers und die vollstreckbare Forderung anzugeben.
+(2) Diese Anmerkung hat die Folge, dass die bewilligte Zwangsverwaltung gegen jeden späteren Erwerber der Liegenschaft durchgeführt werden kann.
+(3) Zugleich mit der Veranlassung der bücherlichen Anmerkung ist das Executionsgericht um den Vollzug der Zwangsverwaltung zu ersuchen.
+
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12021022","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
 
@@ -427,11 +713,35 @@ Anwendbarkeit der Zwangsverwaltung.
 (2) Dieser Beschluss ist dem betreibenden Gläubiger, dem Verpflichteten, dem ernannten Verwalter und den öffentlichen Organen, welche zur Eintreibung der von der Liegenschaft zu entrichtenden Steuern samt Zuschlägen, Vermögensübertragungsgebühren und sonstigen öffentlichen Abgaben berufen sind, zuzustellen. Zugleich hat das Executionsgericht anzuordnen, dass die Liegenschaft dem Verwalter durch das Vollstreckungsorgan zur Verwaltung und Einziehung der Erträgnisse übergeben werde.
 (3) Wird gegen den Miteigenthümer einer Liegenschaft die Zwangsverwaltung des ihm zustehenden Liegenschaftsantheiles bewilligt, so sind nebst den in Absatz 2 bezeichneten Personen und Behörden auch die übrigen Miteigenthümer von dem Beschlusse des Executionsgerichtes zu verständigen. Die Übergabe der Liegenschaft an den Verwalter findet in diesem Falle nur nach Maßgabe der dem Verpflichteten zustehenden Besitzrechte statt.
 
+## § 100
+<!-- {"label":"§ 100","id":"NOR12021023","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 100.
+(1) Wenn das Executionsgericht, bevor ein Verwalter ernannt ist, davon verständigt wird (§. 99 Absatz 1), dass die Zwangsverwaltung noch einem anderen Gläubiger bewilligt wurde, so ist dem zu ernennenden Verwalter aufzutragen, die Verwaltung auch zu Gunsten dieses letzteren Gläubigers zu führen.
+(2) Wird einem Gläubiger die Zwangsverwaltung einer Liegenschaft bewilligt, für welche bereits auf Antrag eines anderen Gläubigers ein Verwalter ernannt ist, so hat das Executionsgericht keinen neuen Verwalter zu bestellen, sondern dem bereits ernannten Verwalter aufzutragen, die Verwaltung auch zu Gunsten des neu hinzugekommenen Gläubigers zu führen. Von diesem Beschlusse ist nebst dem neuen Gläubiger und den in §. 99 Absatz 2 bezeichneten Personen und Behörden auch jeder Gläubiger zu verständigen, der bis dahin die Zwangsverwaltung dieser Liegenschaft erwirkt hat.
+
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12021024","since":"1898-01-01"} -->
 
 §. 101.
 Ist die Zwangsverwaltung nach dem Stande des öffentlichen Buches undurchführbar, so hat das Executionsgericht von amtswegen oder auf Anzeige der Buchbehörde nach Beschaffenheit des Falles entweder das Verfahren einzustellen oder dem betreibenden Gläubiger aufzutragen, innerhalb einer nach Ermessen zu bestimmenden Frist die Beseitigung des wahrgenommenen Hindernisses darzuthun. Nach fruchtlosem Ablaufe dieser Frist ist das Verfahren von amtswegen einzustellen.
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR12021025","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**2. Bücherlich nicht eingetragene Liegenschaften.**
+**§. 102.**
+(1) Bei Liegenschaften, die in ein öffentliches Buch nicht eingetragen sind, hat das Gericht, welches die Zwangsverwaltung bewilligt, wenn es nicht selbst Executionsgericht ist, das Executionsgericht von der Bewilligung der Zwangsverwaltung zu verständigen und um den Vollzug zu ersuchen.
+(2) Das Executionsgericht hat, sobald es eine Zwangsverwaltung bewilligt oder um den Vollzug einer bewilligten Zwangsverwaltung ersucht wird, in Gemäßheit der §§. 99 und 100 vorzugehen. Die bewilligte Zwangsverwaltung ist in dem Protokolle über eine vorausgegangene pfandweise Beschreibung der Liegenschaft (§§. 90 ff.) anzumerken.
+(3) Nach Übergabe der Liegenschaft an den Verwalter kann die bewilligte Zwangsverwaltung gegen jeden späteren Erwerber der Liegenschaft durchgeführt werden.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR12021026","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Wirkung der Einleitung.**
+**§. 103.**
+(1) Nach bücherlicher Anmerkung der Zwangsverwaltung oder nach Übergabe der in ein öffentliches Buch nicht eingetragenen Liegenschaft an den Verwalter kann, solange die Zwangsverwaltung nicht rechtskräftig eingestellt ist, auf die Erträgnisse der Liegenschaft, unbeschadet schon früher daran erworbener Rechte, nur im Wege der Zwangsverwaltung Execution geführt werden.
+(2) Sobald im Sinne des ersten Absatzes die Zwangsverwaltung einer Liegenschaft eingeleitet wurde, kann, solange sie nicht rechtskräftig eingestellt ist, zu Gunsten weiterer vollstreckbarer Forderungen eine besondere Zwangsverwaltung derselben Liegenschaft nicht mehr eingeleitet werden. Alle Gläubiger, welchen während dieser Zeit die Zwangsverwaltung der Liegenschaft bewilligt wird, treten damit der bereits eingeleiteten Zwangsverwaltung bei; sie müssen diese in der Lage annehmen, in der sie sich zur Zeit ihres Beitrittes befindet. Von da an haben die beitretenden Gläubiger dieselben Rechte, als wenn die Zwangsverwaltung auf ihren Antrag eingeleitet worden wäre.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12021027","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
@@ -439,6 +749,23 @@ Ist die Zwangsverwaltung nach dem Stande des öffentlichen Buches undurchführba
 §. 104.
 (1) Für die Priorität des Befriedigungsrechtes des betreibenden Gläubigers ist bei bücherlich eingetragenen Liegenschaften der Zeitpunkt maßgebend, in welchem das Ersuchen um den Vollzug der Anmerkung bei der Buchbehörde eingelangt ist, oder wenn die Buchbehörde selbst zur Bewilligung der Zwangsverwaltung berufen war, der Zeitpunkt der Anbringung des Antrages auf Zwangsverwaltung (§ 29 Allgemeines Grundbuchsgesetz 1955). Der betreibende Gläubiger, zu dessen Gunsten die Anmerkung erfolgt, geht in Bezug auf die Befriedigung seiner vollstreckbaren Forderung sammt Nebengebüren aus den Erträgnissen allen Personen vor, die erst nach diesem Zeitpunkte bücherliche Rechte an der Liegenschaft erwerben oder die Zwangsverwaltung erwirken.
 (2) Bei Liegenschaften, die in einem öffentlichen Buche nicht eingetragen sind, bestimmt sich diese Priorität nach dem Zeitpunkte, in dem das Ersuchen um den Vollzug der Zwangsverwaltung beim Executionsgerichte eingelangt ist, oder, wenn das Executionsgericht selbst zur Bewilligung der Zwangsverwaltung berufen war, nach dem Zeitpunkte, in dem der Antrag auf Zwangsverwaltung gestellt wurde. Wird das Executionsgericht am nämlichen Tage um den Vollzug der Zwangsverwaltung derselben Liegenschaft zu Gunsten verschiedener Gläubiger ersucht oder wird von verschiedenen Gläubigern am nämlichen Tage der Antrag auf Bewilligung der Zwangsverwaltung bei dem zu dieser Bewilligung berufenen Executionsgerichte gestellt, so stehen die Befriedigungsrechte dieser Gläubiger in gleicher Rangordnung.
+
+## § 105
+<!-- {"label":"§ 105","id":"NOR12021028","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Wohnungsräume des Verpflichteten.**
+**§. 105.**
+(1) Wohnt der Verpflichtete zur Zeit der Bewilligung der Zwangsverwaltung auf dem derselben unterworfenen Grundstücke oder in dem zu verwaltenden Hause, so sind ihm während der Dauer der Zwangsverwaltung die für ihn und für seine im gemeinsamen Haushalte mit ihm lebenden Familienglieder unentbehrlichen Wohnungsräume zu überlassen. Über den Umfang dieser Räume entscheidet das Executionsgericht. Wenn der Verpflichtete die Verwaltung der Liegenschaft gefährdet, können ihm die überlassenen Wohnungsräume vom Executionsgerichte auf Antrag entzogen werden.
+(2) Kranke und Wöchnerinnen können zur Räumung der Wohnung nicht angehalten werden, solange sie dieselbe ohne Gefährdung ihrer Gesundheit nicht verlassen können.
+
+## § 106
+<!-- {"label":"§ 106","id":"NOR12021029","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Ernennung des Verwalters.**
+**§. 106.**
+(1) Die Gerichtshöfe erster Instanz haben nach Einvernehmung der Verwaltungs-(Berg)Behörden und der Gemeindebehörden des Gerichtshofsprengels, sowie der landwirtschaftlichen und montanistischen Körperschaften und Vereine, deren Wirksamkeit sich auf diesen Sprengel bezieht, ein Verzeichnis jener Personen zu verfassen, welche vermöge ihrer Geschäftskenntnis und Verlässlichkeit zum Amte eines Verwalters besonders tauglich sind und zur Übernahme solcher Verwaltungen sich bereit erklären.
+(2) Dieses Verzeichnis ist sämmtlichen Gerichten des Gerichtshofsprengels mitzutheilen, sodann im Laufe eines jeden Jahres zu überprüfen und nach den gegebenen Verhältnissen richtigzustellen oder durch Aufnahme neuer Personen zu ergänzen. Alle derlei Änderungen sind den Gerichten des Sprengels bekannt zu geben.
+(3) Aus der Zahl der in dieses Verzeichnis aufgenommenen Personen hat das Executionsgericht die ihm mit Rücksicht auf die Lage und Beschaffenheit der zu verwaltenden Liegenschaft und die sonstigen Umstände des einzelnen Falles am geeignetsten erscheinende Persönlichkeit auszuwählen und zum Verwalter zu ernennen.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR12021030","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
@@ -449,6 +776,122 @@ Ist die Zwangsverwaltung nach dem Stande des öffentlichen Buches undurchführba
 - 2. wenn der gemäß §. 106 ernannte Verwalter die Übernahme der Verwaltung ablehnt und keine der übrigen in das amtliche Verzeichnis aufgenommenen Personen im einzelnen Falle zur Führung der Verwaltung geeignet scheint;
 - 3. wenn es im einzelnen Falle mit Rücksicht auf die hiefür namhaft gemachte Person oder aus anderen wichtigen Gründen im Interesse einer vortheilhaften Verwaltung und einer Verminderung der Verwaltungskosten gelegen ist, eine bestimmte vorgeschlagene Person, die nicht in das amtliche Verzeichnis aufgenommen ist, zum Verwalter zu ernennen.
 (2) Die Erhebungen, die zur Beurteilung der Eignung einer vorgeschlagenen Person oder überhaupt zum Zwecke der richtigen Auswahl des Verwalters nötig erscheinen, hat das Gericht von Amts wegen vorzunehmen.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR12021031","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 108.**
+(1) Der ernannte Verwalter ist an Eidesstatt zu verpflichten.
+(2) Der betreibende Gläubiger, sowie der Verpflichtete können innerhalb vierzehn Tagen nach Bekanntgabe des ohne ihre Einvernehmung ernannten Verwalters unter Darlegung ihrer Gründe beim Executionsgerichte die Ernennung eines anderen Verwalters beantragen. Sofern nicht Gefahr im Verzuge ist, hat der Entscheidung über den Antrag die Einvernehmung des Verwalters und, je nach der Person des Antragstellers, des Verpflichteten oder des betreibenden Gläubigers vorauszugehen.
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR12021032","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Geschäftskreis des Verwalters.**
+**§. 109.**
+(1) Die dem Verwalter nach Maßgabe des Gesetzes zustehenden geschäftlichen Befugnisse und Berechtigungen treten mit der Übergabe der Liegenschaft an den Verwalter in Kraft.
+(2) Der Verwalter hat, unbeschadet der im Fideicommiss- und Lehensverhältnisse begründeten besonderen Verpflichtungen und Beschränkungen, alle zur ordnungsmäßigen und vortheilhaften wirtschaftlichen Benützung der ihm übergebenen Liegenschaft dienenden Veranstaltungen zu treffen.
+(3) Er ist kraft seiner Bestellung befugt, alle Nutzungen und Einkünfte aus der verwalteten Liegenschaft an Stelle des Verpflichteten einzuziehen und darüber zu quittiren, und überhaupt alle Rechtsgeschäfte und Rechtshandlungen vorzunehmen und alle Klagen anzustrengen, welche zur Durchführung der Zwangsverwaltung erforderlich sind.
+(4) Auf Antrag sind dem Verwalter vom Executionsgerichte für seine Geschäftsführung und über die Art und Weise der Zwangsverwaltung Anweisungen zu ertheilen. Der Verwalter selbst sowie jeder betheiligte Gläubiger kann insbesondere auch beantragen, dass das Executionsgericht diejenigen zur Zahlung vorgeschriebenen Steuern und Lasten, sowie diejenigen laufenden Abgaben, Auslagen und sonstigen Zahlungen nach Betrag und Fälligkeit bezeichne, die der Verwalter unmittelbar aus den Verwaltungserträgnissen bezahlen darf.
+
+## § 110
+<!-- {"label":"§ 110","id":"NOR12021033","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 110.**
+(1) Dritte Personen, welchen Leistungen an den Verpflichteten obliegen, die sich als Einkünfte der verwalteten Liegenschaft darstellen, sind auf Antrag des Verwalters oder des betreibenden Gläubigers vom Executionsgerichte aufzufordern, die rückständigen sowie die bis zur Einstellung der Zwangsverwaltung fällig werdenden Leistungen an den Verwalter zu entrichten.
+(2) Nach dieser Aufforderung können sie an den Verpflichteten nicht mehr giltig leisten. Früher erfolgte Zahlungen an den Verpflichteten sind ungiltig, wenn bewiesen wird, dass den Dritten zur Zeit der Zahlung die Bewilligung der Zwangsverwaltung oder die Übergabe der Liegenschaft an den Verwalter bekannt war.
+
+## § 111
+<!-- {"label":"§ 111","id":"NOR12021034","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 111.**
+(1) Die Bewilligung der Zwangsverwaltung ist auf die in Ansehung der verwalteten Liegenschaft bestehenden Miet- und Pachtverträge ohne Einfluss. Der Verwalter kann jedoch solche Verträge unter den sonst hiefür maßgebenden Bedingungen kündigen, Klage wegen Räumung erheben und neue Mietverträge für die ortsübliche Dauer abschließen. Zur Verpachtung der Liegenschaft oder einzelner Theile derselben bedarf der Verwalter der Genehmigung des Executionsgerichtes.
+(2) Dem Verwalter kann auf Antrag gestattet werden, einzelne oder die gesammten Erträgnisse der Liegenschaft im Wege öffentlicher Versteigerung an den Meistbietenden zu verpachten.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR12021035","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 112.**
+(1) Zu Verfügungen, welche nicht im gewöhnlichen Wirtschaftsbetriebe inbegriffen sind, sowie zu allen sonstigen Maßregeln von besonderer Wichtigkeit bedarf der Verwalter der Zustimmung des Executionsgerichtes.
+(2) Sofern nicht Gefahr im Verzuge ist, hat der Ertheilung dieser Zustimmung, der Ertheilung der Genehmigung eines Pachtvertrages, sowie der Entscheidung über die im §. 109 Absatz 4 und §. 111 Absatz 2 erwähnten Anträge die Einvernehmung des betreibenden Gläubigers, des Verpflichteten und des Verwalters vorauszugehen.
+(3) Wenn dem für einen Liegenschaftsantheil bestellten Verwalter auch von den übrigen Miteigenthümern die Verwaltung übertragen ist, so müssen vor der gerichtlichen Genehmigung von Verfügungen, die nicht innerhalb des gewöhnlichen Wirtschaftsbetriebes gelegen sind, oder anderer Maßregeln von besonderer Wichtigkeit immer auch die von der Zwangsverwaltung nicht betroffenen Miteigenthümer über den Antrag des Verwalters einvernommen werden.
+
+## § 113
+<!-- {"label":"§ 113","id":"NOR12021036","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Belohnung des Verwalters.**
+**§. 113.**
+(1) Der Verwalter hat Anspruch auf eine nach dem Umfange, der Schwierigkeit und der Sorgfalt seiner Geschäftsführung zu bemessende Belohnung und auf Ersatz der von ihm bestrittenen Verwaltungsauslagen. Die Höhe der Belohnung wie des zu erstattenden Aufwandes setzt das Executionsgericht auf Antrag des Verwalters nach Ablauf der einzelnen Rechnungsperioden bei Entscheidung über die Verwaltungsrechnung fest.
+(2) Das Executionsgericht kann den Verwalter auf seinen Antrag jederzeit ermächtigen, aus den Erträgnissen angemessene Vorschüsse zu entnehmen.
+
+## § 114
+<!-- {"label":"§ 114","id":"NOR12021037","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Überwachung der Geschäftsführung des Verwalters.**
+**§. 114.**
+(1) Das Executionsgericht hat die Geschäftsführung des Verwalters zu überwachen und auf die Abstellung wahrgenommener Mängel und Unregelmäßigkeiten der Geschäftsführung von amtswegen zu dringen.
+(2) Es entscheidet, erforderlichenfalls nach Einvernehmung des Verwalters und derjenigen Personen, für welche diese Entscheidung von Belang ist, über die vom Verpflichteten, von Miteigenthümern der verwalteten Liegenschaft oder von betheiligten Gläubigern wider die Zulässigkeit oder Angemessenheit einzelner Verwaltungsmaßregeln erhobenen Einwendungen und über die wider das Verhalten des Verwalters vorgebrachten Erinnerungen. Den hierüber ergehenden gerichtlichen Verfügungen hat der Verwalter zu entsprechen.
+(3) Das Executionsgericht kann von amtswegen oder auf Antrag die Entlassung des Verwalters anordnen und einen neuen Verwalter ernennen. Die in Ansehung der ersten Ernennung des Verwalters gegebenen Bestimmungen haben auch in diesem Falle Anwendung zu finden (§§. 106 bis 108).
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR12021038","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Rechnungslegung.**
+**§. 115.**
+(1) Falls das Executionsgericht nichts anderes anordnet, hat der Verwalter alljährlich zu der ihm bei seiner Ernennung vom Executionsgerichte im voraus zu bezeichnenden Zeit und überdies nach Beendigung der Verwaltung Rechnung zu legen. Bei Verwaltungen von kürzerer als Jahresdauer ist lediglich nach Schluss der Verwaltung Rechnung zu legen. In welchen Perioden die sich als Ertragsüberschüsse ergebenden Gelder an das Gericht abzugeben sind, hat das Executionsgericht bei Ernennung des Verwalters oder nach Beginn der Verwaltung unter Berücksichtigung der Art der Bewirtschaftung und der hinsichtlich der Liegenschaftseinkünfte üblichen Fälligkeitstermine zu bestimmen.
+(2) Die Rechnungslegung kann mittels Überreichung einer mit den nöthigen Belegen versehenen Rechnung, bei Verwaltungen von geringerem Umfange aber auch unmittelbar durch gerichtliche Vorweisung der Ausschreibe- und Rechnungsbücher des Verwalters und seiner Ausgabenbelege und durch Protokollirung der vom Verwalter hierzu mündlich gegebenen Aufklärungen geschehen. Die protokollarische Aufnahme solcher Verwaltungsrechnungen kann der Gerichtskanzlei übertragen werden.
+(3) Der mit der Rechnungslegung säumige Verwalter ist durch Ordnungsstrafen oder durch Abzüge an der Belohnung für die Verwaltung zur Erfüllung seiner Pflichten zu verhalten. Das Gericht kann ferner, falls dies nach Lage der Sache Erfolg verspricht, einen Gerichtsabgeordneten oder sonstigen Rechnungsverständigen beauftragen, die Rechnung auf Kosten und Gefahr des säumigen Verwalters abzufassen.
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR12021039","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 116.**
+(1) Zur Erledigung der gelegten Rechnung, sowie zur Verhandlung über die Ansprüche des Verwalters auf Belohnung und Ersatz seines Aufwandes ist vom Executionsgerichte eine Tagsatzung anzuberaumen. Nebst dem Verwalter sind zu dieser nicht über einen Monat hinaus anzuordnenden Tagsatzung der Verpflichtete und der betreibende Gläubiger zu laden.
+(2) Diese Personen können in der Zwischenzeit die Rechnung beim Executionsgerichte einsehen und dagegen oder gegen einzelne Posten mündlich zu Protokoll oder schriftlich Erinnerungen anbringen. Von den geladenen Personen, die weder bei der Tagsatzung erscheinen, noch vor derselben Erinnerungen angebracht haben, wird angenommen, dass sie die gelegte Rechnung als richtig anerkennen. Die Erinnerungen von Personen, die nicht bei der Tagsatzung erscheinen, werden nur insoweit berücksichtigt, als das Executionsgericht es für nothwendig findet, die darin geltend gemachten Rechnungsmängel von amtswegen zum Gegenstande einer Aufklärung oder Berichtigung zu machen. Diese Rechtsfolgen sind in der Ladung bekannt zu geben.
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR12021040","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 117.**
+(1) Auf Grund der gemäß §. 116 zu beachtenden Erinnerungen und der vom Verwalter darüber gegebenen Erläuterungen hat das Gericht über die Genehmigung der Verwaltungsrechnung zu entscheiden. Gleichzeitig ist die dem Verwalter zu gewährende Belohnung und die Höhe des ihm zu ersetzenden Aufwandes zu bestimmen.
+(2) Den zu Tagsatzungen geladenen, jedoch bei derselben nicht erschienenen Personen steht der Recurs gegen die Entscheidung über die Verwaltungsrechnung nicht zu.
+
+## § 118
+<!-- {"label":"§ 118","id":"NOR12021041","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 118.**
+(1) Auf die Erfüllung der dem Verwalter in der Rechnungserledigung vom Executionsgerichte ertheilten Aufträge hat das Executionsgericht im Wege von Ordnungsstrafen, durch Abzüge an der zugesprochenen Belohnung oder durch Zurückhaltung derselben zu dringen.
+(2) Dem Verwalter rechtskräftig auferlegte Ersätze sind durch Einrechnung auf die ihm zugesprochene Belohnung oder auf die ihm als Ersatz seines Aufwandes gebürende Summe, falls dies aber unausführbar wäre oder nicht vollen Erfolg hätte, durch Execution auf das Vermögen des Verwalters hereinzubringen. Die Execution hat das Executionsgericht von amtswegen einzuleiten.
+
+## § 119
+<!-- {"label":"§ 119","id":"NOR12021042","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Verwaltungserträgnisse.**
+**§. 119.**
+(1) Die Erträgnisse der verwalteten Liegenschaft sind in Gemäßheit der nachfolgenden Bestimmungen zur Berichtigung der Verwaltungsauslagen sowie zur Befriedigung des betreibenden Gläubigers und der sonst Berechtigten zu verwenden.
+(2) Zu diesen Erträgnissen gehören alle dem Verpflichteten gebürenden, der Execution nicht entzogenen Nutzungen und Einkünfte der Liegenschaft, und zwar die nach Übergabe der Liegenschaft an den Verwalter gewonnenen Früchte, wie die zur Zeit dieser Übergabe schon abgesonderten und auf der Liegenschaft befindlichen Früchte, ferner die in diesem Zeitpunkte schon fälligen, jedoch noch nicht eingehobenen Einkünfte, wie die erst nach Übergabe der Liegenschaft an den Verwalter fällig werdenden Einkünfte.
+(3) Wenn abgesonderte Früchte schon vor Übergabe der Liegenschaft an den Verwalter von Gläubigern des Verpflichteten gepfändet wurden, so gehört nur der nach Berichtigung der Pfandforderung sammt Nebengebüren erübrigende Theil des für diese Früchte erzielten Erlöses zu den Verwaltungserträgnissen; falls nicht vom Gläubiger selbst Execution geführt wird, obliegt die Veräußerung dem Verwalter. Dasselbe gilt in Ansehung der bei Übergabe der Liegenschaft an den Verwalter bereits fälligen Einkünfte, die noch nicht eingehoben, aber schon gepfändet waren.
+
+## § 120
+<!-- {"label":"§ 120","id":"NOR12021043","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Unmittelbare Berichtigung aus den Verwaltungserträgnissen.**
+**§. 120.**
+(1) Die mit der Verwaltung und gewöhnlichen wirtschaftlichen Benützung der Liegenschaft verbundenen Auslagen sind vom Verwalter ohne weiteres Verfahren aus den Erträgnissen zu berichtigen.
+(2) Zu diesen Auslagen gehören insbesondere:
+- 1. die zur Zeit der Bewilligung der Zwangsverwaltung nicht länger als drei Jahre rückständigen, sowie die während der Zwangsverwaltung fällig werdenden, von der Liegenschaft zu entrichtenden Steuern sammt Zuschlägen, die sonstigen von der Liegenschaft zu entrichtenden öffentlichen Abgaben, sowie die nicht länger als drei Jahre rückständigen Verzugszinsen dieser Steuern und Abgaben;
+- 2. die dem Verpflichteten aus Versicherungsverträgen obliegenden Leistungen, sofern diese Verträge in Ansehung der verwalteten Liegenschaft, einzelner Theile derselben, des Zubehörs oder der in die Verwaltung einbezogenen Vorräthe geschlossen sind;
+- 3. die während der Zwangsverwaltung fällig werdenden und die aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung rückständigen Beträge an Lohn, Kostgeld und anderen Dienstbezügen der bei Bewirtschaftung eines zur Forst- oder Landwirtschaft bestimmten Grundstückes oder zur Überwachung und Instandhaltung von Wohnhäusern verwendeten Personen; erstreckt sich die Zwangsverwaltung auf gewerbliche Unternehmungen, die mit dem forst- oder landwirtschaftlichen Betriebe verbunden sind, so sind auch die Dienstbezüge der in diesen Unternehmungen verwendeten Personen im gleichen Umfange unmittelbar aus den Erträgnissen zu berichtigen;
+- 4. die Kosten der Zwangsverwaltung, die Kosten der Erhaltung und nothwendigen Verbesserung der Liegenschaft und die zur einstweiligen Bestreitung dieser Kosten geleisteten Vorschüsse;
+- 5. die während der Zwangsverwaltung fällig werdenden und die aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung rückständigen Zinsen, Renten, Unterhaltsgelder und sonstigen wiederkehrenden Leistungen, die aus unangefochtenen, auf der Liegenschaft sichergestellten Forderungen und Rechten gebüren, einschließlich der aus Ausgedingen gebürenden Leistungen, sowie die auf eine Capitalstilgung berechneten Abschlagszahlungen, welche kraft einer bereits vor Bewilligung der Zwangsverwaltung getroffenen, unanfechtbaren Vereinbarung durch Annuitäten oder durch gleichmäßige, in Zeitabschnitten von höchstens einem Jahre fällige Raten zu bewirken sind.
+(3) Die unmittelbare Berichtigung der unter Abs. 2 Z 5 angeführten Ausgaben ist nur insoweit statthaft, als die fraglichen Bezugsrechte unbestritten den Vorrang vor dem Befriedigungsrechte des betreibenden Gläubigers genießen.
+
+## § 121
+<!-- {"label":"§ 121","id":"NOR12021044","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 121.**
+(1) Die zur Erhaltung und Bewirtschaftung der Liegenschaft nothwendigen Auslagen, einschließlich der im §. 120 Abs. 2 Z 2 und 3, bezeichneten Leistungen, sind aus den Erträgnissen vor den rückständigen oder während der Zwangsverwaltung fällig werdenden Steuern und öffentlichen Abgaben (§. 120 Abs. 2 Z 1) zu berichtigen.
+(2) Für die im §. 120b Abs. 2 Z 5 bezeichneten Zahlungen ist die nach dem Stande des öffentlichen Buches oder nach Inhalt des Protokolles über die pfandweise Beschreibung den Bezugsrechten selbst zukommende Rangordnung maßgebend.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12021045","since":"1898-01-01"} -->
@@ -464,11 +907,54 @@ Die Vertheilung der nach Abzug der unmittelbar berichtigten Auslagen (§. 120) e
 (1) Zur Verhandlung über die Vertheilung hat das Gericht eine Tagsatzung anzuberaumen. Zu dieser sind außer dem Verpflichteten und der in § 99 Absatz 2, genannten öffentlichen Organe der betreibende Gläubiger und alle Personen zu laden, für welche nach den dem Gerichte vorliegenden Ausweisen auf der Liegenschaft oder auf den an der Liegenschaft haftenden Rechten zu Geldleistungen verpflichtende Forderungen und Rechte begründet sind. Von der Ladung dieser letzteren Personen ist abzusehen, sofern ihre Ansprüche aus den Erträgnissen unmittelbar berichtigt wurden.
 (2) Die für die Anberaumung der Vertheilungstagsatzung sowie für die Vertheilung und die Verhandlung darüber nothwendigen Auszüge aus dem öffentlichen Buche oder aus den Protokollen über die pfandweise Beschreibung der Liegenschaft hat das Gericht von amtswegen zu beschaffen.
 
+## § 124
+<!-- {"label":"§ 124","id":"NOR12021047","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 124.
+Aus den zur Vertheilung gelangenden Ertragsüberschüssen sind in der nachstehend angegebenen Reihenfolge zu berichtigen:
+- 1. die Ansprüche des Verwalters auf Belohnung und Ersatz der von ihm bestrittenen Verwaltungsauslagen, soweit sie nicht schon durch die gewährten Vorschüsse (§. 113) gedeckt sind;
+- 2. die nicht länger als drei Jahre vor Bewilligung der Zwangsverwaltung rückständigen, von der Liegenschaft zu entrichtenden Vermögensübertragungsgebüren und, soweit sie nicht schon im Sinne des §. 120 unmittelbar aus den Erträgnissen berichtigt wurden, die im §. 120 Abs. 2 Z 1 bezeichneten Steuern und öffentlichen Abgaben sammt Verzugszinsen;
+- 3. soweit nicht gleichfalls schon deren Berichtigung gemäß §. 120 Abs. 2 Z 5 erfolgt ist, die während der Zwangsverwaltung fällig werdenden oder aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung rückständigen Zinsen, Renten, Unterhaltsgelder und sonstigen wiederkehrenden Leistungen aus Forderungen und Rechten, die auf der Liegenschaft sichergestellt sind, einschließlich der im §. 120 Abs. 2 Z 5 bezeichneten Capitalsabschlagszahlungen, in der den Bezugsrechten selbst zukommenden Rangordnung, vorausgesetzt, dass diesen Bezugsrechten der Vorrang vor dem betreibenden Gläubiger gebürt.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR12021048","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 125.
+(1) Die nach Berichtigung dieser Zahlungen verbleibenden Summen sind zur Tilgung der Forderung zu verwenden, zu deren Hereinbringung die Zwangsverwaltung bewilligt worden ist. Beim Vorhandensein mehrerer durch Zwangsverwaltung Execution führender Gläubiger entscheidet der im §. 104 angegebene Zeitpunkt über die Reihenfolge der Tilgung ihrer Forderungen, sofern nicht einzelnen derselben auf Grund eines vorher erworbenen Pfandrechtes der Vorrang gebürt. Der hiernach zurückstehende Gläubiger gelangt zum Zuge, wenn sämmtliche vorausgehende Forderungen der übrigen betreibenden Gläubiger mit den dreijährigen Zinsen und sonstigen Rückständen, Process- und Executionskosten getilgt sind.
+(2) Forderungen, die untereinander in gleicher Rangordnung stehen, sind nach Verhältnis ihrer Gesammtbeträge zu tilgen. Die Forderungen der betreibenden Gläubiger gehen in Bezug auf die Befriedigung aus den Ertragsüberschüssen den länger als drei Jahre rückständigen pfandrechtlich nicht sichergestellten Steuern, Gebüren und öffentlichen Abgaben voraus.
+
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12021049","since":"1898-01-01"} -->
 
 §. 126.
 Der gemäß §§. 124 und 125 nicht zur Verwendung gelangende Theil der Ertragsüberschüsse ist zur Berichtigung derjenigen im §. 124 Z. 3 bezeichneten, während der Zwangsverwaltung fällig werdenden oder aus dem letzten Jahre vor deren Bewilligung rückständigen Leistungen zu verwenden, die dem Befriedigungsrechte des betreibenden Gläubigers im Range nachstehen. Ein nach Berichtigung aller dieser Ansprüche erübrigender Rest ist dem Verpflichteten zuzuweisen.
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR12021050","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 127.**
+(1) Die im §. 124 Z 1 bis 3 angeführten Ansprüche werden bei der Vertheilung nur infolge Anmeldens der Gläubiger berücksichtigt, die Forderungen, zu deren Gunsten die Zwangsverwaltung bewilligt wurde, sind jedoch von amtswegen in die Vertheilung einzubeziehen.
+(2) Die Anmeldung hat bei Vermeidung des Ausschlusses von der jeweils in Frage stehenden Vertheilung spätestens bei der anberaumten Tagsatzung zu geschehen; sie kann auch schriftlich erfolgen. In der Anmeldung ist der beanspruchte, aus den Ertragsüberschüssen zuzuweisende Betrag anzugeben.
+(3) Den Gläubigern, deren Ansprüche der Anmeldung unterliegen, sind bei der Ladung die auf die Unterlassung oder Versäumung der Anmeldung gesetzten Rechtsfolgen bekannt zu geben.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR12021051","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 128.**
+(1) Bei der Tagsatzung ist über die erfolgten Anmeldungen und die von amtswegen zu beachtenden Ansprüche, sowie über die Reihenfolge und Art ihrer Befriedigung zu verhandeln.
+(2) Widersprüche, die hiebei gegen die Bezahlung einzelner angemeldeter oder von amtswegen zu berücksichtigender Forderungen oder ihrer Zinsen aus den Ertragsüberschüssen, gegen die beantragte Reihenfolge der Bezahlung, gegen die Höhe der auszufolgenden Beträge oder gegen die Berechtigung zur Empfangnahme der Zahlungen erhoben werden, sind nur dann auf den Rechtsweg zu verweisen, wenn die Entscheidung über den Widerspruch von der Ermittlung und Feststellung streitiger Thatumstände abhängt.
+(3) Zur Erhebung von Widersprüchen sind alle Gläubiger befugt, deren Ansprüche beim Ausfallen des bestrittenen Rechtes aus den Ertragsüberschüssen zum Zuge kommen könnten; die Befugnis zum Widerspruche steht unter dieser Voraussetzung insbesondere auch den Afterpfandgläubigern zu. Der Verpflichtete kann nur gegen die Berücksichtigung solcher Ansprüche Widerspruch erheben, für welche ein Executionstitel nicht vorliegt.
+(4) Das weitere Verfahren bei Erhebung von Widersprüchen, die Rechtsfolgen der versäumten Klagsanbringung, die Erlassung des Vertheilungsbeschlusses, die Ausfolgung der zugewiesenen Beträge an die Berechtigten und der Einfluss anhängiger Widerspruchsprocesse auf die Ausführung des Vertheilungsbeschlusses bestimmen sich nach den für die Meistbotsvertheilung aufgestellten Vorschriften.
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR12021052","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Einstellung der Zwangsverwaltung.**
+**§. 129.**
+(1) Die Zwangsverwaltung ist von amtswegen einzustellen, wenn sämmtliche Forderungen sammt Nebengebüren getilgt sind, zu deren Hereinbringung die Zwangsverwaltung bewilligt wurde.
+(2) Das Executionsgericht kann die Einstellung der Zwangsverwaltung von amtswegen oder auf Antrag anordnen, wenn die Fortdauer der Zwangsverwaltung besondere, aus den Liegenschaftseinkünften nicht bestreitbare Kosten erfordern würde und der betreibende Gläubiger den nöthigen Geldbetrag nicht vorschießt, oder wenn nach den Verhältnissen die Erzielung von Erträgnissen, welche zur Befriedigung des betreibenden Gläubigers verwendet werden könnten, überhaupt nicht oder doch für längere Zeit nicht zu erwarten ist.
+(3) Der Einstellung von amtswegen hat eine Einvernehmung der Parteien vorauszugehen.
+(4) Die Zwangsverwaltung ist ferner jederzeit auf Antrag des betreibenden Gläubigers einzustellen. Findet gleichzeitig zu Gunsten mehrerer Gläubiger Zwangsverwaltung statt, so hat der nur von einem derselben gestellte Antrag auf Einstellung der Zwangsverwaltung bloß die Wirkung, dass dieser Gläubiger die Rechte und Pflichten eines betreibenden Gläubigers verliert, die zu seinen Gunsten vollzogene Anmerkung der Zwangsverwaltung gelöscht wird und die Forderung dieses Gläubigers künftighin lediglich nach Maßgabe ihrer sonstigen Sicherstellung (§§. 120 Abs. 2 Z 5, 124 Z 3 und 126) bei den Vertheilungen der Erträgnisse berücksichtigt wird.
 
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12021053","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -498,11 +984,42 @@ Gegen die in den §§. 99 und 100 bezeichneten Beschlüsse, sowie gegen die Besc
 - 6. der Zeitpunkt der Vertheilung der Ertragsüberschüsse bestimmt wird (§. 122),
 findet ein Recurs nicht statt.
 
+## § 133
+<!-- {"label":"§ 133","id":"NOR12021056","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Dritte Abtheilung.**
+**Zwangsversteigerung.**
+**Einleitung.**
+**§. 133.**
+(1) Dem Antrage auf Bewilligung der Zwangsversteigerung müssen beiliegen:
+- 1. eine urkundliche Bescheinigung, dass die Liegenschaft, deren Versteigerung begehrt wird, im Eigenthume des Verpflichteten oder, falls die Liegenschaft in ein öffentliches Buch nicht eingetragen ist, im Besitze oder Mitbesitze des Verpflichteten steht;
+- 2. eine urkundliche Bescheinigung über die an der Liegenschaft bestehenden dinglichen Rechte und Lasten und die bücherlich eingetragenen Bestand-, Wiederkaufs- und Vorkaufsrechte.
+(2) Bei Liegenschaften, welche in einem öffentlichen Buche eingetragen sind, werden diese Bescheinigungen durch Vorlage eines mit dem Ausfertigungsdatum versehenen amtlichen Auszuges des öffentlichen Buches erbracht, aus dem der letzte Buchstand zu ersehen ist. Bei anderen Liegenschaften kann der Anforderung des Abs. 1 Z 2 durch Vorlage amtlich beglaubigter Abschriften aller pfandweisen Beschreibungen der fraglichen Liegenschaft und, wo ein Verfachbuch geführt wird, durch Vorlage eines mit dem Ausfertigungsdatum versehenen und den letzten Stand der Belastungen ergebenden Hypothekencertificates genügt werden.
+(3) Wenn der betreibende Gläubiger bei Liegenschaften, die in einem öffentlichen Buche nicht eingetragen sind, eine urkundliche Bescheinigung über den Besitz des Verpflichteten sich nicht zu verschaffen vermochte, hat der Entscheidung über den Versteigerungsantrag auf Begehren des Gläubigers eine Einvernehmung des Verpflichteten über die Frage des Liegenschaftsbesitzes vorauszugehen.
+(4) Von der Bewilligung der Versteigerung sind nebst dem betreibenden Gläubiger und dem Verpflichteten alle Personen zu verständigen, für welche nach den dem Gerichte vorgelegten Ausweisen auf der Liegenschaft ein Wiederkaufsrecht einverleibt ist oder pfandrechtlich sichergestellte Forderungen haften. Den Wiederkaufsberechtigten ist hiebei mitzutheilen, dass sie ihr Recht bei sonstigem Ausschlusse innerhalb eines Monates nach Zustellung dieser Verständigung auszuüben haben.
+
+## § 134
+<!-- {"label":"§ 134","id":"NOR12021057","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 134.**
+(1) Bei Liegenschaften, die in einem öffentlichen Buche nicht eingetragen sind, hat das Executionsgericht, sobald es die Versteigerung bewilligt oder um den Vollzug einer bewilligten Versteigerung ersucht wird, die pfandweise Beschreibung der Liegenschaft (§§. 90 ff.) zu Gunsten der vollstreckbaren Forderung des betreibenden Gläubigers von amtswegen anzuordnen. Die bewilligte Versteigerung ist in dem Protokolle über die Vornahme der pfandweisen Beschreibung anzumerken.
+(2) Bei den in einem öffentlichen Buche eingetragenen Liegenschaften hat das Gericht, das die Versteigerung bewilligt, das Gericht, bei welchem sich die Einlage über die Liegenschaft befindet, von amtswegen zu ersuchen, die Bewilligung der Versteigerung bei der betreffenden Liegenschaft bücherlich anzumerken (Anmerkung der Einleitung des Versteigerungsverfahrens), wenn es aber selbst Buchbehörde ist, diese Anmerkung von amtswegen anzuordnen. In der Anmerkung ist der Name des betreibenden Gläubigers und die vollstreckbare Forderung anzugeben.
+(3) Wenn das Versteigerungsverfahren nach dem Stande des öffentlichen Buches undurchführbar ist, hat das Executionsgericht nach den Vorschriften des §. 101 vorzugehen.
+
 ## § 135
 <!-- {"label":"§ 135","id":"NOR12021058","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
 
 §. 135.
 Die Anmerkung der Einleitung des Versteigerungsverfahrens hat die Folge, dass die bewilligte Versteigerung gegen jeden späteren Erwerber der Liegenschaft durchgeführt werden kann, und dass der Gläubiger zu dessen Gunsten die Anmerkung erfolgt, in Bezug auf die Befriedigung seiner vollstreckbaren Forderung sammt Nebengebüren aus dem Versteigerungserlöse allen Personen vorgeht, welche erst später bücherliche Rechte an der Liegenschaft erwerben oder die Versteigerung dieser Liegenschaft erwirken. Für die Priorität des Befriedigungsrechtes des betreibenden Gläubigers ist der Zeitpunkt maßgebend, in welchem das Ersuchen um den Vollzug der Anmerkung bei der Buchbehörde eingelangt ist, oder wenn die Buchbehörde selbst zur Bewilligung der Versteigerung berufen war, der Zeitpunkt der Anbringung des Versteigerungsantrages (§ 29 Allgemeines Grundbuchsgesetz 1955).
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR12021059","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 136.**
+(1) Sofern der Vollzug des Versteigerungsverfahrens in Ansehung mehrerer, in den Büchern verschiedener Gerichte eingetragenen Liegenschaften gemäß §§. 21 oder 22 einem dieser Gerichte ausschließlich übertragen wird, hat das zum Vollzuge des Versteigerungsverfahrens berufene Gericht den übrigen Gerichten, bei welchen das öffentliche Buch über einzelne der zu versteigernden Liegenschaften geführt wird, das Datum des bezüglichen ihm vorliegenden Buchauszuges bekannt zu geben.
+(2) Jedes dieser Gerichte hat sodann dem zum Vollzuge des Versteigerungsverfahrens berufenen Gerichte über die seit Ausfertigung des Buchauszuges neu eingetragenen Rechte und Lasten Mittheilung zu machen. Hiebei ist anzuzeigen, was aus den Acten über Wohnort und Wohnung der neu eingetragenen Berechtigten und über die Person ihrer Vertreter bekannt ist.
+(3) In gleicher Weise ist das zum Vollzuge des Versteigerungsverfahrens berufene Gericht von jeder weiteren Neueintragung zu benachrichtigen, bis von ihm entweder um Löschung der Anmerkung der Einleitung des Versteigerungsverfahrens oder um Anmerkung der vollzogenen Versteigerung ersucht wird.
+(4) Wenn das Versteigerungsverfahren nach dem Stande des öffentlichen Buches in Ansehung einzelner Liegenschaften undurchführbar ist, so ist dies dem zum Vollzuge des Versteigerungsverfahrens berufenen Gerichte mitzutheilen. Die Bestimmungen des §. 101 haben in diesem Falle mit Einschränkung auf die fraglichen Liegenschaften sinngemäße Anwendung zu finden.
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR12021060","since":"1898-01-01"} -->
@@ -519,6 +1036,25 @@ durch das Executionsgericht.
 (1) Gläubiger, für deren vollstreckbare Forderung schon ein Pfandrecht an einer Liegenschaft rechtskräftig begründet ist, können den Antrag auf Bewilligung der Zwangsversteigerung unmittelbar bei dem Executionsgerichte stellen. Der Vorlage einer Ausfertigung des Executionstitels bedarf es nicht.
 (2) Bei Liegenschaften, die in einem öffentlichen Buche nicht eingetragen sind, ist die bewilligte Versteigerung in dem Protokolle über die vorausgegangene pfandweise Beschreibung der Liegenschaft (§§. 90 ff.) anzumerken.
 
+## § 139
+<!-- {"label":"§ 139","id":"NOR12021062","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Beitritt.**
+**§. 139.**
+(1) Nach bücherlicher Anmerkung der Einleitung des Versteigerungsverfahrens kann, solange letzteres im Gange ist, zu Gunsten weiterer vollstreckbarer Forderungen ein besonderes Versteigerungsverfahren hinsichtlich derselben Liegenschaft nicht mehr eingeleitet werden. Bei Liegenschaften, die in einem öffentlichen Buche nicht eingetragen sind, entscheidet der Zeitpunkt der pfandweisen Beschreibung oder der Anmerkung der Versteigerungsbewilligung auf dem Protokolle über die vorausgegangene pfandweise Beschreibung (§. 138 Absatz 2).
+(2) Alle Gläubiger, welchen während der Anhängigkeit eines Versteigerungsverfahrens die Zwangsversteigerung derselben Liegenschaft bewilligt wird, treten damit dem bereits eingeleiteten Versteigerungsverfahren bei; sie müssen dieses in der Lage annehmen, in der es sich zur Zeit ihres Beitrittes befindet.
+(3) Von da an haben die beitretenden Gläubiger dieselben Rechte, als wenn das Verfahren auf ihren Antrag eingeleitet worden wäre.
+(4) Das Executionsgericht, das nach den im Absatz 1 bezeichneten Acten die Versteigerung der nämlichen Liegenschaft bewilligt oder um den Vollzug einer bewilligten Versteigerung ersucht wird, hat den Gläubiger, der den Versteigerungsantrag gestellt hat, zu verständigen, dass und welchen anhängigen Versteigerungsverfahren er beigetreten sei. Von jedem Beitritte hat das Executionsgericht außerdem den Verpflichteten, sowie diejenigen Gläubiger zu verständigen, auf deren Antrag das Versteigerungsverfahren eingeleitet wurde oder die schon früher beigetreten sind.
+
+## § 145
+<!-- {"label":"§ 145","id":"NOR12021068","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Vorlegung der Versteigerungsbedingungen.**
+**§. 145.**
+(1) Wenn nicht dem Versteigerungsantrage ein Entwurf der Versteigerungsbedingungen beigelegt wurde, ist dem betreibenden Gläubiger sogleich nach Einlangen der Protokolle über die Beschreibung und Schätzung der Liegenschaft aufzutragen, innerhalb einer bestimmten Frist dem Executionsgerichte einen solchen Entwurf vorzulegen oder sich über die Versteigerungsbedingungen zu Protokoll zu erklären, widrigens das Versteigerungsverfahren eingestellt würde.
+(2) Zu gleicher Zeit hat das Executionsgericht alle nöthigen Ergänzungen, Richtigstellungen und Verbesserungen der Beschreibungs- und Schätzungsprotokolle von amtswegen oder auf Antrag zu veranlassen.
+(3) Bei Liegenschaften, die in ein öffentliches Buch nicht eingetragen sind, hat das Executionsgericht außerdem alle Personen, welche dingliche Rechte an der zu versteigernden Liegenschaft in Anspruch nehmen, durch Edict aufzufordern, ihre Rechte und Ansprüche innerhalb einer bestimmten Frist bei Gericht anzumelden, widrigens auf dieselben im Versteigerungsverfahren nur insoweit Rücksicht genommen würde, als sie sich aus den Executionsacten ergeben.
+
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12021069","since":"1898-01-01"} -->
 
@@ -533,17 +1069,186 @@ Die Versteigerungsbedingungen haben zu enthalten:
 - 6. die Angabe des Zeitpunktes für den Übergang der Gefahr, der Nutzungen und der Lasten;
 - 7. Bestimmungen über den Zeitpunkt und die Voraussetzungen der Übergabe der Liegenschaft an den Ersteher und der bücherlichen Einverleibung seines Eigenthumsrechtes.
 
+## § 147
+<!-- {"label":"§ 147","id":"NOR12021070","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+Vadium.
+§. 147.
+(1) Wenn nicht auf Antrag vom Richter etwas anderes festgestellt wird, muss die zu leistende Sicherheit zum mindesten den zehnten Theil des Schätzungswertes der Liegenschaft und des Zubehörs erreichen.
+(2) Von den Personen, welche sich namens des Staates, eines Landes oder einer unter staatlicher oder Landesverwaltung stehenden Anstalt als Bieter an der Versteigerung betheiligen, ist keine Sicherheitsleistung zu fordern.
+(3) In den Versteigerungsbedingungen kann dem Richter, der den Versteigerungstermin leitet, die Ermächtigung ertheilt werden, dem betreibenden Gläubiger, falls er sich an der Versteigerung betheiligt, oder Bietern, für die auf der Liegenschaft bücherlich sichergestellte Forderungen haften, eine besondere Sicherheitsleistung ganz oder theilweise zu erlassen.
+
+## § 148
+<!-- {"label":"§ 148","id":"NOR12021071","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 148.
+(1) Das vom Meistbietenden erlegte Vadium ist bis zur vollständigen Erfüllung der dem Ersteher nach den Versteigerungsbedingungen obliegenden Verpflichtungen oder bis zur rechtskräftigen Versagung des Zuschlages in gerichtlicher Verwahrung zu halten.
+(2) Insofern dem Meistbietenden gemäß §. 147 Absatz 3, die Sicherheitsleistung erlassen wurde, ist ihm sogleich nach Schluss der Versteigerung die Veräußerung, Belastung oder Verpfändung der bücherlich sichergestellten Forderung zu untersagen und dieses Verbot von amtswegen im öffentlichen Buche bei der betreffenden Forderung anzumerken. Eintragungen, die gegen ihn nach dieser Anmerkung erwirkt werden, können die Verwendung der Forderung zur Befriedigung aller aus der Versteigerung wider den Meistbietenden sich ergebenden Ansprüche nicht hindern.
+
+## § 149
+<!-- {"label":"§ 149","id":"NOR12021072","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 149.**
+(1) Den übrigen Bietern ist die geleistete Sicherheit am Schlusse des Versteigerungstermines zurückzustellen und die geschehene Ausfolgung in dem über die Versteigerung aufgenommenen Protokolle unter Mitfertigung des betreffenden Bieters zu erwähnen.
+(2) Der Meistbietende kann die geleistete Sicherheit jederzeit durch eine andere zulässige Sicherstellung gleicher Höhe ersetzen und insbesondere gegen nachträglichen gerichtlichen Erlag des Vadiums in Barem oder in Wertpapieren die Aufhebung des zufolge §. 148 erlassenen Verbotes und die bücherliche Löschung der Anmerkung erwirken.
+(3) Jede als Sicherheitsleistung des Meistbietenden bei Gericht verwahrte Sache haftet von der Zeit ihrer Übergabe als Pfand für alle aus der Versteigerung wider den Meistbietenden sich ergebenden Ansprüche.
+
+## § 150
+<!-- {"label":"§ 150","id":"NOR12021073","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Übernahme von Lasten.**
+**§. 150.**
+(1) Wenn nicht auf Antrag vom Richter mit Zustimmung des Berechtigten etwas anderes festgestellt wird, müssen Dienstbarkeiten, Ausgedinge und andere Reallasten, denen der Vorrang vor dem Befriedigungsrechte oder vor dem Pfandrechte des betreibenden Gläubigers zukommt, vom Ersteher ohne Anrechnung auf das Meistbot, die dem betreibenden Gläubiger nachfolgenden derlei Lasten aber nur insofern übernommen werden, als sie nach der ihnen zukommenden Rangordnung in der Vertheilungsmasse Deckung finden. Beim Vorhandensein mehrerer betreibender Gläubiger sind nur diejenigen Lasten ohne Anrechnung auf das Meistbot zu übernehmen, die dem in bester Priorität stehenden betreibenden Gläubiger vorangehen.
+(2) Nicht rechtzeitig ausgeübte Wiederkaufsrechte (§. 133 Abs. 4 letzter Satz) sind nach Durchführung des Versteigerungsverfahrens ohne Anspruch auf Entschädigung aus dem Meistbote zu löschen.
+(3) Für bücherlich eingetragene Bestandrechte bleiben die Vorschriften des §. 1121 des a. b. G. B. maßgebend.
+
+## § 151
+<!-- {"label":"§ 151","id":"NOR12021074","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Geringstes Gebot.**
+**§. 151.**
+(1) Gebote, die bei Häusern nicht die Hälfte, bei Landgütern und Grundstücken nicht zwei Drittel des Schätzungswertes der Liegenschaft und ihres Zubehöres erreichen, dürfen bei der Versteigerung nicht berücksichtigt werden; auf Antrag kann vom Richter mit Zustimmung des betreibenden Gläubigers auch ein höherer Betrag als geringstes Gebot festgestellt werden.
+(2) In den Versteigerungsbedingungen ist das geringste Gebot ziffernmäßig anzugeben.
+(3) Wird im Versteigerungstermine weniger geboten, als das geringste Gebot beträgt, so darf der Verkauf der Liegenschaft nicht stattfinden. Bei Landgütern und Grundstücken kann vor Ablauf eines halben Jahres vom Versteigerungstermine die neuerliche Einleitung eines Versteigerungsverfahrens nicht beantragt werden.
+
+## § 152
+<!-- {"label":"§ 152","id":"NOR12021075","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Berichtigung des Meistbotes.**
+**§. 152.**
+(1) Das Meistbot ist zu einem Viertel innerhalb vierzehn Tagen nach Rechtskraft des Zuschlages bar bei Gericht zu erlegen. Von weiteren Barerlägen ist der Ersteher in dem Maße befreit, als die Pfandgläubiger, deren Forderungen aus dem Meistbote voraussichtlich zum Zuge gelangen, mit der Übernahme der Schuld durch den Ersteher einverstanden sind oder pfandrechtlich sichergestellte Forderungen, Dienstbarkeiten, Ausgedinge und andere Reallasten vom Ersteher in Gemäßheit der Vorschriften dieses Gesetzes oder der Versteigerungsbedingungen in Anrechnung auf das Meistbot übernommen werden müssen; rückständige Renten, Unterhaltsgelder und andere wiederkehrende Leistungen, rückständige Zinsen der zur Übernahme bestimmten Forderungen sowie Process- und Executionskosten dürfen bei dieser Berechnung nicht in Anschlag gebracht werden.
+(2) Der hiernach erübrigende Theil des restlichen Meistbotes muss in zwei gleichen Raten binnen zwei Monaten nach Rechtskraft des Zuschlages bar bei Gericht erlegt werden; das als Vadium bei Gericht erlegte Bargeld kann zur Ergänzung der letzten Meistbotsrate verwendet werden, wenn der Ersteher allen sonstigen Bestimmungen der Versteigerungsbedingungen entsprochen hat.
+(3) Der Ersteher hat das Meistbot, soweit dasselbe nicht auf Forderungen und Lasten aufzurechnen ist, vom Tage der Ertheilung des Zuschlages bis zum Erlage zu verzinsen. Diese Zinsen, sowie die Zinsen der bar erlegten Meistbotsraten fallen in die Vertheilungsmasse.
+(4) Die für die Erwerbung der Liegenschaft zu entrichtenden Übertragungsgebüren dürfen nicht in das Meistbot eingerechnet werden.
+(5) Mit Zustimmung des betreibenden Gläubigers und der auf der Liegenschaft pfandrechtlich sichergestellten Gläubiger können auf Antrag vom Richter andere Bestimmungen über die Berichtigung des Meistbotes festgestellt werden.
+
+## § 153
+<!-- {"label":"§ 153","id":"NOR12021076","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 153.**
+(1) Der Ersteher kann von ihm in Anrechnung auf das Meistbot übernommene pfandrechtlich sichergestellte Forderungen halbjährig kündigen und ohne Rücksicht auf die vertragsmäßig für die Rückzahlung geltenden Bestimmungen zurückzahlen, wenn die vertragsmäßig von der Forderung außer den Capitalsabschlagszahlungen dem Gläubiger zu entrichtenden wiederkehrenden Leistungen in ihrem jährlichen Gesammtbetrage vier von Hundert übersteigen.
+(2) Sofern vertragsmäßig kürzere Kündigungsfristen gelten, kommen diese dem Ersteher zu statten.
+
+## § 154
+<!-- {"label":"§ 154","id":"NOR12021077","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Wiederversteigerung.**
+**§. 154.**
+(1) Wenn das Meistbot vom Ersteher nicht rechtzeitig und ordnungsmäßig berichtigt wird, findet auf Antrag die Wiederversteigerung der Liegenschaft auf Kosten und Gefahr des säumigen Erstehers statt. Der Antrag kann vom betreibenden Gläubiger, von jedem mit seiner Forderung auf der Liegenschaft pfandrechtlich sichergestellten Gläubiger, von den im §. 172 Abs. 1 Z 1 genannten öffentlichen Organen und vom Verpflichteten gestellt werden.
+(2) Die Wiederversteigerung unterbleibt, wenn der säumige Ersteher vor Ablauf der Frist zum Recurse gegen die Bewilligung der Wiederversteigerung die rückständigen, durch Barerlag zu berichtigenden Meistbotsraten sammt Zinsen bei Gericht erlegt. Mit Rechtskraft der Bewilligung der Wiederversteigerung verliert die erste Versteigerung ihre Wirksamkeit.
+(3) Die Wiederversteigerung ist unter entsprechender Anwendung der für die erste Versteigerung geltenden Vorschriften durchzuführen. Der neuerlichen Versteigerung sind die für die erste Versteigerung festgestellten Versteigerungsbedingungen mit der Abweichung zugrunde zu legen, dass das geringste Gebot (§. 151) bei der Wiederversteigerung stets die Hälfte des Schätzungswertes der Liegenschaft und ihres Zubehörs beträgt.
+(4) Von dem neuerlichen Versteigerungstermine sind auch jene Personen in Kenntnis zu setzen, für welche erst nach Anberaumung der ersten Versteigerung dingliche Rechte und Lasten begründet, oder Wiederkaufs- und Vorkaufsrechte eingetragen wurden.
+
+## § 155
+<!-- {"label":"§ 155","id":"NOR12021078","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 155.**
+(1) Der säumige Ersteher haftet für den Ausfall am Meistbot, der sich bei der Wiederversteigerung ergibt, für die Kosten der Wiederversteigerung und für alle sonst durch seine Saumsal verursachten Schäden sowohl mit dem Vadium und den erlegten Meistbotsraten wie mit seinem übrigen Vermögen.
+(2) Der Ausfall am Meistbot und die Kosten der Wiederversteigerung sind von amtswegen durch Beschluss des Executionsgerichtes festzustellen; soweit diese Beträge nicht aus dem Vadium und den erlegten Meistbotsraten berichtigt werden können, findet zu ihrer Hereinbringung nach Rechtskraft des Beschlusses Execution statt. Diese kann vom betreibenden Gläubiger sowie von jeder der übrigen auf das Meistbot gewiesenen Personen beim Executionsgerichte beantragt und zu Gunsten der Vertheilungsmasse durchgeführt werden.
+(3) Auf den Betrag, um welchen das bei der Wiederversteigerung erzielte Meistbot das Meistbot der ersten Versteigerung überschreitet, hat der säumige Ersteher keinen Anspruch.
+
+## § 156
+<!-- {"label":"§ 156","id":"NOR12021079","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Übergang der Gefahr, der Nutzungen und Lasten und Übergabe der Liegenschaft.**
+**§. 156.**
+(1) Die Gefahr der zur Versteigerung gelangten Liegenschaft geht mit dem Tage der Ertheilung des Zuschlages auf den Ersteher über. Von diesem Tage an gebüren ihm alle Früchte und Einkünfte der Liegenschaft. Dagegen hat er von da an die mit dem Eigenthume der Liegenschaft verbundenen Lasten, soweit sie nicht durch das Versteigerungsverfahren erlöschen, sowie die Steuern und öffentlichen Abgaben zu tragen, welche von der Liegenschaft zu entrichten sind, und die in Anrechnung auf das Meistbot übernommenen Schuldbeträge zu verzinsen.
+(2) Die Übergabe der Liegenschaft sowie des veräußerten Zubehörs an den Ersteher und die bücherliche Eintragung seines Eigenthumsrechtes hat erst nach Erfüllung aller Versteigerungsbedingungen zu erfolgen. Die Übergabe der Liegenschaft ist nach den Bestimmungen des §. 349 zu vollziehen.
+
+## § 157
+<!-- {"label":"§ 157","id":"NOR12021080","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 157.**
+(1) Wenn der Zuschlag rechtskräftig aufgehoben wird, oder wenn er infolge der Bewilligung der Wiederversteigerung oder der gerichtlichen Annahme eines Überbotes seine Wirksamkeit verliert, hat der Ersteher die bezogenen Früchte und Einkünfte zurückzuerstatten. Er darf jedoch, falls nicht wegen seiner Saumsal Wiederversteigerung stattfindet, die von ihm in der Zwischenzeit entrichteten Steuern und öffentlichen Abgaben, die auf Erzielung der Früchte und Einkünfte verwendeten Kosten und die Zinsen der gerichtlich erlegten Meistbotsraten vom jeweiligen Erlagstage an in Abrechnung bringen.
+(2) Die Rückerstattung der bezogenen Früchte und Einkünfte ist vom Executionsgerichte auf Antrag einer der im §. 154 Absatz 1, genannten Personen durch Beschluss aufzutragen; hiebei sind die wegen Verwertung der Früchte nöthigen Anordnungen zu treffen. Vor Erlassung des Beschlusses ist der frühere Ersteher einzuvernehmen. Nach Rechtskraft des Beschlusses kann vom betreibenden Gläubiger sowie von jeder der übrigen auf das Meistbot gewiesenen Personen beim Executionsgerichte die Execution auf das Vermögen des früheren Erstehers beantragt und zu Gunsten der Vertheilungsmasse durchgeführt werden.
+(3) Die erstatteten Beträge oder der für erstattete Früchte erzielte Erlös sind in gerichtliche Verwahrung zu nehmen.
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR12021081","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Einstweilige Verwaltung.**
+**§. 158.**
+(1) So lange die zur Versteigerung gelangte Liegenschaft dem Ersteher noch nicht übergeben ist, kann der betreibende Gläubiger und jeder auf der Liegenschaft pfandrechtlich sichergestellte Gläubiger beim Executionsgerichte den Antrag auf Anordnung einer einstweiligen Verwaltung der versteigerten Liegenschaft stellen.
+(2) Die Einleitung einer solchen Verwaltung kann auch vom Ersteher im Versteigerungstermine oder später beantragt werden, sofern er nicht mit der Erfüllung der Versteigerungsbedingungen säumig ist.
+
+## § 159
+<!-- {"label":"§ 159","id":"NOR12021082","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 159.
+Auf diese einstweilige Verwaltung sind die Vorschriften über die Zwangsverwaltung mit folgenden Abweichungen sinngemäß anzuwenden:
+- 1. Sofern nicht im einzelnen Falle mit Rücksicht auf die Person des Erstehers oder aus anderen wichtigen Gründen dagegen Bedenken obwalten, kann der Ersteher zum Verwalter ernannt werden;
+- 2. die dem betreibenden Gläubiger eingeräumte Einflussnahme auf die Verwaltung gebürt in gleichem Maße dem Gläubiger, welcher die Verwaltung nach der Versteigerung beantragt hat, sowie, falls er nicht selbst Verwalter ist, dem Ersteher, insolange er mit der Erfüllung der Versteigerungsbedingungen nicht säumig ist;
+- 3. die Verwaltung endet mit rechtskräftiger Einstellung des Versteigerungsverfahrens oder mit Übergabe der Liegenschaft an den Ersteher (§. 156 Absatz 2); bei Anordnung der Übergabe der Liegenschaft an den Ersteher hat das Executionsgericht die nach §. 130 erforderlichen Aufträge zu erlassen;
+- 4. aus den Erträgnissen sind nur die Kosten der Verwaltung und die im §. 120 Abs. 2 Z 1 bis 3 bezeichneten Auslagen, soweit sie während der Verwaltung fällig werden, zu berichtigen; die darnach erübrigenden Erträgnisse sind gerichtlich zu erlegen und werden dem Ersteher erst nach Erfüllung aller Versteigerungsbedingungen ausgefolgt; wenn der Zuschlag früher rechtskräftig aufgehoben wird, oder wenn er infolge der Bewilligung der Wiederversteigerung oder der gerichtlichen Annahme eines Überbotes seine Wirksamkeit verliert, fallen die gerichtlich erlegten Erträgnisse in die Vertheilungsmasse;
+- 5. an Stelle des Erstehers kann von amtswegen oder auf Antrag ein anderer Verwalter ernannt werden, wenn der Ersteher mit der Erfüllung der Versteigerungsbedingungen säumig wird oder wenn die Abnahme der Verwaltung aus anderen erheblichen Gründen nothwendig oder zweckmäßig erscheint.
+
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12021083","since":"1898-01-01"} -->
 
 §. 160.
 Eine gemäß §. 158 angeordnete Verwaltung hat, wenn der Zuschlag rechtskräftig aufgehoben wird oder wenn er infolge der Bewilligung der Wiederversteigerung oder der gerichtlichen Annahme eines Überbotes seine Wirksamkeit verliert, bis zur Übergabe der Liegenschaft an den neuen Ersteher fortzudauern. Dem früheren Ersteher ist die Verwaltung abzunehmen. An Stelle des früheren Verwalters kann unter den im §. 159 Z. 1 angegebenen Voraussetzungen der neue Ersteher auf seinen Antrag zum Verwalter ernannt werden.
 
+## § 161
+<!-- {"label":"§ 161","id":"NOR12021084","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 161.**
+(1) Eine vor dem Versteigerungstermine zu Gunsten eines Gläubigers eingeleitete Zwangsverwaltung geht mit dem Tage des Zuschlages ohne Unterbrechung in eine Verwaltung zu Gunsten des Erstehers über (§§. 158 bis 160). Der Verwalter ist von der Ertheilung des Zuschlages von amtswegen zu verständigen. An seinerstatt kann unter den im §. 159 Z 1 angegebenen Voraussetzungen auf Antrag der Ersteher zum Verwalter ernannt werden.
+(2) Die Vertheilung der Erträgnisse, die auf die Zeit vor dem Tage des Zuschlages entfallen, hat nach den Vorschriften der §§. 122 bis 128 zu geschehen; wenn das Versteigerungsverfahren vor seinem Abschlusse eingestellt wird, erfolgt die Vertheilung der Erträgnisse ohne Rücksicht auf eine dazwischenliegende Verwaltung zu Gunsten des Erstehers.
+
+## § 162
+<!-- {"label":"§ 162","id":"NOR12021085","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Feststellung der Versteigerungsbedingungen.**
+**§. 162.**
+(1) Wenn die vom betreibenden Gläubiger vorgeschlagenen Versteigerungsbedingungen den gesetzlichen Vorschriften entsprechen, hat das Executionsgericht dieselben ohne vorhergehende mündliche Verhandlung zu genehmigen. Wenn jedoch der betreibende Gläubiger einen nach dem Gesetze zulässigen Antrag auf Festsetzung abweichender Bedingungen stellt (§§. 147, 150, 151, 152), ist vom Executionsgerichte eine Tagsatzung zur Feststellung der Versteigerungsbedingungen anzuordnen. Zu dieser sind der Verpflichtete, der betreibende Gläubiger, sowie alle Personen zu laden, für welche nach Inhalt der dem Gerichte darüber vorliegenden Ausweise auf der Liegenschaft dingliche Rechte und Lasten begründet sind.
+(2) Für Personen, deren Ladung voraussichtlich nicht rechtzeitig bewirkt werden kann oder vergeblich versucht wurde, hat das Gericht einen Curator zu bestellen, welchem die Ladung zu behändigen ist. Soweit ein Widerstreit der Interessen nicht zu besorgen ist, kann die nämliche Person für mehrere Betheiligte zum Curator bestellt werden. Die Bekanntmachung der Bestellung des Curators durch Edict kann unterbleiben.
+(3) Der Curator vertritt die Person, für welche er bestellt ist, bis diese selbst erscheint oder dem Gerichte einen anderen Vertreter namhaft macht, oder ihre Interessen eine weitere Vertretung nicht mehr fordern.
+
+## § 163
+<!-- {"label":"§ 163","id":"NOR12021086","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 163.**
+(1) Die Verhandlung über die Versteigerungsbedingungen ist nach Möglichkeit ohne Erstreckung der Tagsatzung zu Ende zu führen; bei dieser Verhandlung können von sämmtlichen geladenen Personen Anträge auf Abänderung der vorgeschlagenen Versteigerungsbedingungen gestellt werden. Auf Grund der Ergebnisse der Verhandlung sind die Versteigerungsbedingungen unter Bedachtnahme auf die Vorschriften der §§. 147 bis 157 vom Gerichte festzustellen.
+(2) Wird bei einer zur Verhandlung über die Versteigerungsbedingungen anberaumten Tagsatzung die Einstellung oder Aufschiebung des Versteigerungsverfahrens beantragt, so darf erst nach Abweisung dieses Antrages in die Verhandlung über die Versteigerungsbedingungen eingegangen werden. Das Gericht hat unter Würdigung aller Umstände zu bestimmen, ob mit der Beschlussfassung über die Versteigerungsbedingungen bis zum Eintritte der Rechtskraft des Abweisungsbeschusses (Anm.: Richtig: Abweisungsbeschlusses) zu warten ist.
+
+## § 164
+<!-- {"label":"§ 164","id":"NOR12021087","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Vorläufige Feststellung des Lastenstandes.**
+**§. 164.**
+(1) Innerhalb acht Tagen nach der Verständigung von der Versteigerungsbewilligung kann jeder Gläubiger, dessen pfandrechtlich sichergestellter Forderung der Vorrang vor dem Befriedigungsrechte oder vor dem Pfandrechte des betreibenden Gläubigers zusteht, beim Executionsgerichte die vorläufige Feststellung der dem betreibenden Gläubiger vorangehenden Forderungen und Lasten (vorläufige Feststellung des Lastenstandes) beantragen.
+(2) Zum Zwecke dieser Feststellung hat das Gericht nach Vornahme der Schätzung eine Tagsatzung auf thunlichst kurze Zeit anzuberaumen und zu derselben die im §. 162 bezeichneten Personen zu laden. Die Tagsatzung darf nicht erstreckt werden.
+
 ## § 165
 <!-- {"label":"§ 165","id":"NOR12021088","since":"1898-01-01"} -->
 
 §. 165.
 Die vorläufige Feststellung des Lastenstandes erfolgt nach dem letzten Grundbuchsstande und nach den amtlichen Mittheilungen und Ausweisen, die dem Gerichte über die Belastung der Liegenschaft und über die bei der Meistbotsvertheilung voraussichtlich zu berücksichtigenden Ansprüche und Rechte vorliegen. Wer bei der mündlichen Verhandlung die Unrichtigkeit solcher für die Feststellung des Lastenstandes wesentlicher Angaben behauptet, insbesondere wer Angaben über die Höhe oder Rangordnung von Ansprüchen und Lasten bestreitet, die hiebei in Anschlag zu bringen wären, oder wer geltend macht, dass dieselben schon ganz oder theilweise erloschen sind, muss seine Behauptung spätestens innerhalb fünf Tagen nach der Tagsatzung dem Gerichte glaubhaft machen, widrigens der Lastenstand nach Inhalt der obbezeichneten Acten und unter Beobachtung der im §. 166 angegebenen Grundsätze festgestellt wird.
+
+## § 167
+<!-- {"label":"§ 167","id":"NOR12021090","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 167.**
+(1) Der Beschluss, durch welchen der Lastenstand vorläufig festgestellt wird, ist innerhalb acht Tagen nach der Tagsatzung dem Antragsteller, sowie den übrigen zur Tagsatzung geladenen Personen in schriftlicher Ausfertigung zuzustellen. Die Feststellung hat die Grundlage für die Beurtheilung der Zulässigkeit eines Widerspruches wegen mangelnder Deckung pfandrechtlich sichergestellter Ansprüche zu bilden (§§. 190 ff.); sie ist für die spätere Vertheilung des Meistbotes nicht bindend.
+(2) Gegen die Feststellung kann von jeder der zur Tagsatzung geladenen Personen Recurs erhoben werden.
+(3) Bei der Vorlage des Recurses hat das Executionsgericht dem Recursgerichte mitzutheilen, für welchen Tag der Versteigerungstermin anberaumt ist. Die Entscheidung über den Recurs muss dem Executionsgerichte spätestens am dritten Tage vor dem anberaumten Versteigerungstermine zugehen; gegen diese Entscheidung ist jeder weitere Recurs unzulässig.
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR12021091","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 168.**
+(1) Der Verpflichtete, sowie die übrigen zur Tagsatzung erschienenen Personen, die bei der Verhandlung wissentlich Unrichtiges vorbringen, haften dem betreibenden Gläubiger für den ihm dadurch verursachten Schaden; überdies kann das Gericht gegen diese Personen Muthwillensstrafen verhängen.
+(2) Der Antrag auf Schadenersatz kann vom betreibenden Gläubiger nach Durchführung des Versteigerungsverfahrens beim Executionsgerichte gestellt werden; das Gericht hat den Schaden nach freier Überzeugung festzustellen (§. 273 der Civilprocessordnung). Nach Rechtskraft des Beschlusses kann vom betreibenden Gläubiger beim Executionsgerichte wider den Schadenersatzpflichtigen die Execution beantragt werden.
+
+## § 169
+<!-- {"label":"§ 169","id":"NOR12021092","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Versteigerungstermin.**
+**§. 169.**
+(1) Nach Feststellung der Versteigerungsbedingungen bestimmt das Gericht mittels öffentlicher Bekanntmachung (Edict) den Versteigerungstermin.
+(2) Dieser ist nach Ermessen des Gerichtes auf ein bis zwei Monate hinaus anzuberaumen. Zwischen der Bewilligung der Versteigerung und dem Versteigerungstermine muss ein Zeitraum von mindestens drei Monaten liegen; auf Wiederversteigerungen und auf neuerliche Versteigerungen infolge Versagung des Zuschlages (§. 188) findet letztere Bestimmung keine Anwendung.
+(3) Vor Eintritt der Rechtskraft der Versteigerungsbewilligung und vor rechtskräftiger Feststellung der Versteigerungsbedingungen darf die Versteigerung nicht vorgenommen werden.
+(4) Ist zur Zeit der Anberaumung des Versteigerungstermines die Frist zur Anfechtung des die Versteigerungsbedingungen feststellenden Beschlusses noch nicht verstrichen oder ein gegen diesen Beschluss angebrachter Recurs noch anhängig, so hat das Executionsgericht behufs Hintanhaltung einer Vereitlung des Versteigerungstermines bei der Terminsanberaumung hierauf entsprechend Rücksicht zu nehmen.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR12021093","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -555,6 +1260,35 @@ Das Versteigerungsedict muss enthalten:
 - 3. die Mittheilung, dass die Versteigerungsbedingungen und die auf die Liegenschaft sich beziehenden Urkunden, Schätzungsprotokolle u. s. w. bei dem zu benennenden Executionsgerichte eingesehen werden können;
 - 4. die Bekanntmachung, dass von den Personen, für welche zur Zeit an der Liegenschaft Rechte oder Lasten begründet sind oder im Laufe des Versteigerungsverfahrens begründet werden, nur diejenigen von den weiteren Vorkommnissen des Versteigerungsverfahrens durch besondere Zustellung verständigt werden, welche im Sprengel des Executionsgerichtes wohnen oder dem Gerichte einen am Gerichtsorte wohnhaften Zustellungsbevollmächtigten namhaft machen, während alle übrigen durch Anschlag bei Gericht von den Vorkommnissen des weiteren Verfahrens in Kenntnis gesetzt werden würden. In Ansehung der im §. 172 Z. 1 bezeichneten öffentlichen Organe findet letztere Bestimmung keine Anwendung;
 - 5. die Aufforderung, Rechte an der Liegenschaft, welche die Versteigerung unzulässig machen würden, spätestens im Versteigerungstermine vor Beginn der Versteigerung bei Gericht anzumelden, widrigens sie zum Nachteile eines gutgläubigen Erstehers in Ansehung der Liegenschaft selbst nicht mehr geltend gemacht werden könnten.
+
+## § 171
+<!-- {"label":"§ 171","id":"NOR12021094","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 171.**
+(1) Ausfertigungen des Versteigerungsedictes sind dem Verpflichteten, dem betreibenden Gläubiger und allen Personen zuzustellen, für welche nach den dem Gerichte darüber vorliegenden Ausweisen auf der Liegenschaft oder an den auf dieser Liegenschaft haftenden Rechten dingliche Rechte und Lasten bestehen oder Vorkaufsrechte einverleibt sind. Wenn für auf Inhaber lautende oder durch Indossament übertragbare Theilschuldverschreibungen Pfandrechte haften und diese Theilschuldverschreibungen von einer Unternehmung ausgegeben wurden, die unter besonderer staatlicher Aufsicht steht, so ist die für die Unternehmung bestimmte Ausfertigung des Versteigerungsedictes dem zur Aufsichtsübung berufenen Organe (Regierungscommissär) zuzustellen.
+(2) Gläubiger, für welche auf der Liegenschaft pfandrechtlich sichergestellte Forderungen haften, mit Ausnahme der Simultanpfandgläubiger und der Gläubiger mit bedingten Forderungen, sind gleichzeitig aufzufordern, spätestens acht Tage vor dem Versteigerungstermine die Erklärung abzugeben, ob sie die Berichtigung ihrer Forderungen durch Barzahlung verlangen oder mit der Übernahme der Schuld durch den Ersteher unter gleichzeitiger Befreiung des bisherigen Schuldners einverstanden sind. Dabei ist ihnen mitzutheilen, dass, wer nicht spätestens acht Tage vor dem Versteigerungstermine die Berichtigung durch Barzahlung fordert, mit der Übernahme der Schuld durch den Ersteher und der Entlassung seines früheren Schuldners einverstanden gilt; ein nachträgliches Verlangen der Barberichtigung kann nur mit Zustimmung des Erstehers berücksichtigt werden.
+(3) Wenn das Pfandrecht für Forderungen eingetragen ist, die aus einem gegebenen Credite, aus einer übernommenen Geschäftsführung oder aus dem Titel der Gewährleistung oder des Schadenersatzes entstehen können, ist an den Gläubiger außerdem die Aufforderung zu richten, spätestens im Versteigerungstermine vor Beginn der Versteigerung anzumelden, bis zu welchem Betrage ihm wider den Verpflichteten auf Grund des fraglichen Rechtsverhältnisses bestimmte Forderungen entstanden sind.
+(4) Diese Anmeldungen und Erklärungen sind beim Executionsgerichte schriftlich oder mündlich zu Protokoll anzubringen.
+(5) Die Zustellung des Versteigerungsedictes erfolgt nach den für die Zustellung von Klagen maßgebenden Vorschriften. Sofern das Executionsgericht mit der Anberaumung des Versteigerungstermines nicht bis nach Rechtskraft des die Versteigerungsbedingungen feststellenden Beschlusses zu warten für angemessen hält, ist die Verständigung vom Versteigerungstermine mit der Verständigung über die Versteigerungsbedingungen zu verbinden.
+(6) Der Versteigerungstermin ist außerdem in der Gemeinde, in welcher sich die zu versteigernde Liegenschaft befindet, in ortsüblicher Weise zu verlautbaren.
+
+## § 172
+<!-- {"label":"§ 172","id":"NOR12021095","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 172.**
+(1) Ausfertigungen des Versteigerungsedictes sind ferner zuzustellen:
+- 1. den öffentlichen Organen, welche zur Vorschreibung und Eintreibung der von der Liegenschaft zu entrichtenden Steuern, Zuschläge und sonstigen öffentlichen Abgaben berufen sind;
+- 2. wenn die Liegenschaft Eigenthum eines unter staatlicher Aufsicht stehenden Vereines oder einer solchen Gesellschaft oder Genossenschaft ist oder wenn zu Gunsten derartiger Vereine, Gesellschaften oder Genossenschaften auf der zu versteigernden Liegenschaft Forderungen oder Rechte haften, dem zur Ausübung der staatlichen Aufsicht bestellten Regierungscommissär;
+- 3. wenn die Liegenschaft Eigenthum einer öffentlichen, unter staatlicher Aufsicht stehenden Anstalt ist, der Aufsichtsbehörde, oder wenn die Liegenschaft zum Stammvermögen einer Gemeinde oder eines Bezirkes gehört, dem Landesausschusse;
+- 4. wenn die Liegenschaft Eigenthum einer durch Ausspruch einer Verwaltungsbehörde als öffentlich und gemeinnützig erklärten Anstalt ist, der staatlichen Verwaltungsbehörde erster Instanz, in deren Amtsbereiche sich die Liegenschaft befindet, oder wenn diese in einer Stadt mit eigenem Statut gelegen ist, der politischen Landesstelle.
+(2) Die in Abs. 1 Z 1 bezeichneten öffentlichen Organe sind bei Zustellung des Versteigerungsedictes aufzufordern, in Ansehung der bereits pfandrechtlich sichergestellten Steuern, Zuschläge, Gebüren und sonstigen öffentlichen Abgaben sich gemäß §. 171 Absatz 2, über die Art der Berichtigung dieser Ansprüche zu erklären und überdies spätestens im Versteigerungstermine vor Beginn der Versteigerung die bis dahin rückständigen, von der Liegenschaft zu entrichtenden, durch bücherliche Eintragung oder pfandweise Beschreibung noch nicht sichergestellten Steuern, Zuschläge, Gebüren und sonstigen öffentlichen Abgaben sammt Zinsen und anderen Nebengebüren anzumelden widrigens diese letzteren Ansprüche, ohne Rücksicht auf das ihnen sonst zustehende Vorrecht, erst nach voller Befriedigung des betreibenden Gläubigers aus der Vertheilungsmasse berichtigt werden würden.
+
+## § 173
+<!-- {"label":"§ 173","id":"NOR12021096","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 173.**
+(1) Das Executionsgericht hat von amtswegen zu verfügen, dass die Anberaumung des Versteigerungstermines im öffentlichen Buche bei der zu versteigernden Liegenschaft angemerkt werde.
+(2) Den Personen, zu Gunsten deren vor Vollzug dieser Anmerkung um Einverleibung dinglicher Rechte und Lasten oder eines Vorkaufsrechtes angesucht wurde, ist, falls sie von der Versteigerung noch nicht verständigt sind, eine Ausfertigung des Versteigerungsedictes (§. 171 Absatz 2 und 3) zuzustellen.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12021097","since":"1898-01-01"} -->
@@ -568,6 +1302,38 @@ Für Personen, an welche die Zustellung der Edictsausfertigung voraussichtlich n
 §. 175.
 Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine durch Prüfung der Urkunden, welche zum Beweise der Kundmachung und der Zustellung zu dienen haben, die Gewissheit zu verschaffen, dass die in Beziehung auf die Bekanntmachung und Zustellung des Versteigerungsedictes ertheilten Anordnungen befolgt wurden. Bei wahrgenommenen Mängeln sind die erforderlichen Berichtigungen, Ergänzungen und Curatorsbestellungen in der Art zu verfügen, dass die Versteigerung in dem für sie bestimmten Termine ungehindert vorgenommen werden kann.
 
+## § 176
+<!-- {"label":"§ 176","id":"NOR12021099","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 176.**
+(1) Der Verpflichtete hat in der Zeit zwischen der Bekanntmachung und der Vornahme der Versteigerung Kauflustigen die Besichtigung der Liegenschaft und ihres Zubehörs zu gestatten.
+(2) Für die Besichtigung sind vom Gerichte auf Antrag unter thunlichster Berücksichtigung der Verhältnisse des Verpflichteten und der Anforderungen des ungestörten Wirtschaftsbetriebes bestimmte Tage und Stunden festzusetzen. Die Besichtigungszeit ist den Personen, welche in die Versteigerungsbedingungen und sonstigen Urkunden (§. 170 Z 3) Einsicht nehmen, bekanntzugeben.
+
+## § 177
+<!-- {"label":"§ 177","id":"NOR12021100","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 177.**
+(1) Der Versteigerungstermin ist öffentlich; er ist in der Regel an der Gerichtsstelle abzuhalten. Aus wichtigen Gründen kann die Versteigerung auf Antrag an dem Orte vorgenommen werden, an dem sich die Liegenschaft befindet.
+(2) Bei dem Termine sind nebst den Versteigerungsbedingungen alle das Versteigerungsverfahren betreffenden Urkunden, insbesondere der Catasterauszug, die Bestätigungen über die Steuerleistung, die Protokolle über die vorgenommenen Beschreibungen und Schätzungen, sowie die zum Nachweise der geschehenen Bekanntmachungen und Zustellungen dienenden Urkunden zur Einsicht aufzulegen.
+(3) Die Leitung des Termins und der Versteigerung obliegt dem Richter. Er ist befugt, alle zur Wahrung der Ruhe und Ordnung, sowie zur Hintanhaltung unerlaubter Verabredungen, Einschüchterungen und sonstiger Verhinderungen von Anboten nöthigen Verfügungen zu treffen und sie zwangsweise, erforderlichenfalls mit Unterstützung der Sicherheitsorgane, durchzuführen. Er hat über alle während der Versteigerung von einzelnen Betheiligten vorgebrachten Einwendungen und Anträge zu entscheiden, unbeschadet der Befugnis dieser Personen, gegen die Ertheilung des Zuschlages später Widerspruch zu erheben.
+
+## § 178
+<!-- {"label":"§ 178","id":"NOR12021101","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 178.**
+(1) Nach Aufruf der Sache sind im Versteigerungstermine auf Verlangen die Versteigerungsbedingungen zu verlesen. Sodann hat der Richter bekannt zu geben:
+- 1. die Höhe der Steuern, Zuschläge, Gebüren und sonstigen öffentlichen Abgaben sammt Nebengebüren, deren Barzahlung verlangt wird (§. 172 Abs. 2);
+- 2. die von den Gläubigern in Bezug auf die Berichtigung ihrer Ansprüche oder die Übernahme der Schuld durch den Ersteher abgegebenen Erklärungen (§. 171 Absatz 2);
+- 3. die Höhe der auf Grund eines Credit- oder Cautionsverhältnisses vom Gläubiger angemeldeten Forderungen (§. 171 Absatz 3).
+(2) Hierauf hat der Richter auf Befragen über die Versteigerungsbedingungen, über die Beträge der auf der Liegenschaft sichergestellten Forderungen, über die vom Ersteher zu übernehmenden Lasten, sowie über alle sonstigen die zu versteigernde Liegenschaft betreffenden Verhältnisse, sofern diese aus den Acten zu entnehmen sind, die erbetenen näheren Aufklärungen zu geben. Endlich ist die Reihenfolge zu verkünden, in welcher mehrere im selben Termine zur Versteigerung gelangende Liegenschaften desselben Verpflichteten, oder Antheile an Liegenschaften ausgeboten werden.
+
+## § 179
+<!-- {"label":"§ 179","id":"NOR12021102","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 179.**
+(1) Hierauf wird zum Bieten aufgefordert.
+(2) Die Aufforderung zum Bieten darf erst nach Ablauf einer halben Stunde seit der als Beginn des Termines festgesetzten Zeit erfolgen.
+
 ## § 180
 <!-- {"label":"§ 180","id":"NOR12021103","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
 
@@ -577,6 +1343,21 @@ Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine dur
 (3) Vertreter des Verpflichteten sind zum Bieten nicht zuzulassen.
 (4) Anbote, welche den festgestellten Versteigerungsbedingungen nicht entsprechen, insbesondere die Anbote von Personen, welche, ohne vom Erlage eines Vadiums befreit zu sein, das in den Versteigerungsbedingungen geforderte Vadium nicht erlegt haben, sind nicht zuzulassen.
 (5) Jeder Bieter, dessen Anbot von dem den Termin leitenden Richter zugelassen wurde, bleibt an dasselbe gebunden, bis ein höheres Anbot abgegeben wird. Durch Einstellung des Verfahrens wird der Bieter von seiner Verpflichtung frei.
+
+## § 181
+<!-- {"label":"§ 181","id":"NOR12021104","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 181.**
+(1) Die Versteigerung ist fortzusetzen, solange höhere Anbote abgegeben werden. Auf Verlangen eines oder mehrerer Bieter kann eine kurze Überlegungsfrist bewilligt werden.
+(2) Die Versteigerung ist zu schließen, wenn ungeachtet einer zweimaligen Aufforderung innerhalb fünf Minuten nach der zweiten Aufforderung ein höheres Anbot nicht mehr abgegeben wird. Hierauf sind die Anwesenden vom Richter aufmerksam zu machen.
+(3) Vor dem Schlusse der Versteigerung hat der den Termin leitende Richter das letzte Anbot noch einmal vernehmlich bekannt zu machen. Der Schluss der Versteigerung ist zu verkünden.
+
+## § 182
+<!-- {"label":"§ 182","id":"NOR12021105","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 182.**
+(1) Nach Schluss der Versteigerung sind die Personen, die mitgeboten haben, sowie alle Anwesenden, die gemäß §§. 171 bis 173 vom Versteigerungstermine zu verständigen waren, vom Richter über die Gründe, aus welchen gegen die Ertheilung des Zuschlages Widerspruch erhoben werden kann, zu belehren und sodann zu befragen, ob und aus welchen Gründen sie Widerspruch erheben. Ein Widerspruch gegen die Ertheilung des Zuschlages wird nur berücksichtigt, wenn er im Versteigerungstermine selbst erhoben wird. Dasselbe gilt für das Vorbringen von Thatsachen, durch welche ein erhobener Widerspruch entkräftet werden soll.
+(2) Auf Erklärungen, welche nach Schluss des Versteigerungsprotokolles erfolgen, auf Vorbehalte und unbestimmte Erklärungen, sowie auf einen Widerspruch, der sich auf Umstände stützt, durch welche das Recht des Widersprechenden nicht berührt wird, ist bei der Entscheidung über die Ertheilung des Zuschlages kein Bedacht zu nehmen.
 
 ## § 183
 <!-- {"label":"§ 183","id":"NOR12021106","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
@@ -588,6 +1369,29 @@ Ertheilung des Zuschlages.
 (3) Die Ertheilung des Zuschlages ist innerhalb acht Tagen nach dem Versteigerungstermine durch Anschlag an der Gerichtstafel zu verlautbaren und im öffentlichen Buche anzumerken (§ 72 Allgemeines Grundbuchsgesetz 1955). In der Verlautbarung der Zuschlagsertheilung ist die Höhe des erzielten Meistbotes, die für die Überreichung von Überboten offenstehende Frist und der Mindestbetrag des zulässigen Überbotes bekanntzumachen.
 (4) Wer vom Versteigerungstermine zu verständigen war, kann beantragen, dass diese Verlautbarung auf seine Kosten in die für amtliche Kundmachungen im Lande bestimmte Zeitung eingeschaltet werde.
 (5) Die Bestimmungen der Absätze 3 und 4 kommen auch dann zur Anwendung, wenn der Zuschlag unter Abweisung eines erhobenen Widerspruches ertheilt wird.
+
+## § 184
+<!-- {"label":"§ 184","id":"NOR12021107","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 184.**
+(1) Ein Widerspruch gegen die Ertheilung des Zuschlages an den Meistbietenden kann nur darauf gestützt werden, dass:
+- 1. die Frist zwischen dem Tage, an welchem der Versteigerungstermin anberaumt wurde, und dem Versteigerungstermine nicht einmal einen Monat betragen hat;
+- 2. die Bekanntmachung des Versteigerungstermines nicht den vorgeschriebenen Inhalt hatte oder nicht in der gesetzlich bestimmten Art veröffentlicht wurde;
+- 3. nicht alle vom Versteigerungstermin zu verständigenden Personen verständigt wurden;
+- 4. das Versteigerungsverfahren ohne Rücksicht auf einen etwa gefassten Einstellungsbeschluss fortgesetzt wurde;
+- 5. bei der Versteigerung die Bestimmungen der §§. 180 und 181 nicht beachtet oder ein Bieter mit Unrecht zurückgewiesen wurde;
+- 6. die Bedingungen, unter welchen das höchste Anbot abgegeben wurde, von den festgestellten Versteigerungsbedingungen abweichen, oder das Anbot, für welches der Zuschlag verlangt wird, nach diesen Versteigerungsbedingungen nicht zugelassen werden durfte;
+- 7. dem Meistbietenden die Fähigkeit zum Vertragsabschlusse oder zum Erwerbe der zu versteigernden Liegenschaft fehlt oder das höchste Anbot durch einen nicht gehörig ausgewiesenen Vertreter abgegeben wurde;
+- 8. das höchste Anbot nicht ausreicht, um die pfandrechtlich sichergestellte, dem betreibenden Gläubiger vorausgehende Forderung des Widerspruch erhebenden Gläubigers sammt ihren Nebengebüren voll zu berichtigen.
+(2) Die für den Widerspruch angeführten Gründe sind von amtswegen festzustellen.
+
+## § 185
+<!-- {"label":"§ 185","id":"NOR12021108","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 185.**
+(1) Über einen erhobenen Widerspruch ist in der Regel gleich im Versteigerungstermine mittels Beschlusses zu entscheiden.
+(2) Versagt der Richter infolge des Widerspruches den Zuschlag, so ist nach Anhörung derjenigen Anwesenden, die vom Versteigerungstermine zu verständigen waren, mit Rücksicht auf die Beschaffenheit des geltend gemachten Mangels darüber zu entscheiden, ob die Versteigerung, nöthigenfalls nach vorheriger Behebung des Mangels, sogleich wieder aufgenommen und fortgesetzt werde, oder ob zur Durchführung der Versteigerung ein neuer Termin anzuordnen sei. Ersterenfalls sind, soweit nicht die Gründe des für berechtigt erkannten Widerspruches entgegenstehen, die Bieter, die bei der geschlossenen Versteigerung mitgewirkt haben, an ihre früher abgegebenen, nicht durch ein höheres Anbot entkräfteten Anbote gebunden.
+(3) Wenn über einen erhobenen Widerspruch nicht gleich im Versteigerungstermine entschieden werden kann, so ist der Beschluss, mittels dessen über den Widerspruch entschieden wird, innerhalb acht Tagen nach dem Versteigerungstermine dem Meistbietenden, dem betreibenden Gläubiger, dem Verpflichteten sowie allen sonst jeweils zum Recurse berechtigten Personen in schriftlicher Ausfertigung (§. 183 Absatz 2) zuzustellen.
 
 ## § 186
 <!-- {"label":"§ 186","id":"NOR12021109","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
@@ -607,6 +1411,39 @@ Ertheilung des Zuschlages.
 (4) Von der Erledigung des Recurses sind der Meistbietende, der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, wenngleich sie nicht Beschwerdeführer sind.
 (5) Die nach der Recursentscheidung erforderlichen weiteren Verfügungen hat das Gericht erster Instanz von amtswegen zu treffen.
 
+## § 188
+<!-- {"label":"§ 188","id":"NOR12021111","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 188.**
+(1) Nach Rechtskraft des den Zuschlag versagenden Beschlusses ist die vom Meistbietenden geleistete Sicherheit auf dessen Anlangen zurückzugeben, oder in dem Falle des §. 148 Absatz 2, das gegen den Meistbietenden erlassene Verbot aufzuheben und die bücherliche Anmerkung zu löschen.
+(2) Ist eine erneuerte Versteigerung zulässig, so wird hiezu auf Antrag des betreibenden Gläubigers neuerlich ein Versteigerungstermin anberaumt. Dieser Antrag muss jedoch innerhalb eines Monates nach Eintritt der Rechtskraft der Zuschlagsversagung beim Executionsgerichte angebracht werden, widrigens das Versteigerungsverfahren auf Antrag des Verpflichteten mit der Wirkung einzustellen ist, dass wegen derselben vollstreckbaren Forderung vom betreibenden Gläubiger vor Ablauf eines halben Jahres eine neuerliche Versteigerung der in Execution gezogenen Liegenschaft nicht beantragt werden kann. Diese Rechtsfolgen sind dem betreibenden Gläubiger bei der Verständigung von der Versagung des Zuschlages bekanntzugeben.
+(3) Der neue Versteigerungstermin ist unter Beobachtung der Vorschriften über die Bestimmung und Bekanntmachung des ersten Versteigerungstermines anzuberaumen, und es ist bei demselben die Versteigerung auf Grund der für den früheren Termin festgestellten Versteigerungsbedingungen vorzunehmen. Die Bestimmung des §. 170 Z 4 gilt auch in Bezug auf die Bekanntmachung des neuen Versteigerungstermines.
+(4) Kann die Versteigerung nach rechtskräftiger Versagung des Zuschlages nicht erneuert werden, so hat das Gericht das Versteigerungsverfahren einzustellen.
+
+## § 189
+<!-- {"label":"§ 189","id":"NOR12021112","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 189.**
+(1) Die durch rechtskräftige Ertheilung des Zuschlages erworbenen Rechte des Erstehers können nicht deshalb angefochten werden, weil der Executionstitel, auf welchem die Bewilligung der Zwangsversteigerung beruht, aufgehoben worden ist oder nachträglich aufgehoben wird.
+(2) Der Ersteher kann wegen Unrichtigkeit der Angaben, die in den Versteigerungsbedingungen oder in den vor der Versteigerung mitgetheilten Acten über die versteigerte Liegenschaft oder über deren Zubehör enthalten waren, keinen Anspruch auf Gewährleistung erheben.
+
+## § 190
+<!-- {"label":"§ 190","id":"NOR12021113","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Besondere Bestimmungen über den Widerspruch wegen mangelnder Deckung pfandrechtlich sichergestellter Ansprüche.**
+**§. 190.**
+(1) Aus dem im §. 184 Abs. 1 Z 8 angeführten Grunde kann jeder Gläubiger Widerspruch erheben, dessen pfandrechtlich sichergestellter Forderung der Vorrang vor dem Befriedigungsrechte oder vor dem Pfandrechte des betreibenden Gläubigers zusteht, sofern auf Grund eines gemäß §. 164 angebrachten Antrages die vorläufige Feststellung des Lastenstandes stattgefunden hat.
+(2) Wenn mehrere Gläubiger das Versteigerungsverfahren betreiben, können nur diejenigen Gläubiger Widerspruch erheben, deren pfandrechtlich sichergestellte Forderungen dem in bester Priorität stehenden betreibenden Gläubiger vorangehen.
+(3) Bei der Wiederversteigerung ist ein Widerspruch wegen mangelnder Deckung pfandrechtlich sichergestellter Ansprüche (§. 184 Abs. 1 Z 8) unzulässig.
+
+## § 191
+<!-- {"label":"§ 191","id":"NOR12021114","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 191.**
+(1) Der Berechnung, ob die Forderung des dem Zuschlage widersprechenden Gläubigers im höchsten Anbote volle Deckung findet, ist die vorläufige Feststellung des Lastenstandes (§§. 167 und 206) unter Berücksichtigung der zum Versteigerungstermine angemeldeten Steuern, Zuschläge, Gebüren und sonstigen öffentlichen Abgaben sammt Nebengebüren, sowie der nachträglich etwa noch vorgekommenen, in das Grundbuch eingetragenen Änderungen zugrunde zu legen.
+(2) Über einen gemäß §. 184 Abs. 1 Z 8 erhobenen Widerspruch ist immer gleich im Versteigerungstermine zu entscheiden.
+(3) Wegen Berücksichtigung oder Abweisung eines solchen Widerspruches kann die Entscheidung über den Zuschlag nicht angefochten werden.
+
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12021115","since":"1898-01-01"} -->
 
@@ -619,11 +1456,49 @@ Der Widerspruch kann dadurch entkräftet werden, dass der Meistbietende oder der
 §. 193.
 Wird infolge des Widerspruches der Zuschlag versagt, so ist nach Rechtskraft des Beschlusses das Versteigerungsverfahren von amtswegen einzustellen. Der betreibende Gläubiger hat in diesem Falle auf den Ersatz der Kosten des Versteigerungsverfahrens keinen Anspruch; mehrere betreibende Gläubiger haben die Kosten nach Verhältnis ihrer Forderungen zu tragen.
 
+## § 194
+<!-- {"label":"§ 194","id":"NOR12021117","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Protokoll über den Versteigerungstermin.**
+**§. 194.**
+(1) Das über den Versteigerungstermin aufzunehmende Protokoll hat insbesondere anzugeben:
+- 1. die Namen des Richters, des Schriftführers und derjenigen anwesenden Personen, die vom Versteigerungstermine zu verständigen waren;
+- 2. die Zeit des Beginnes des Termins, der Aufforderung zur Abgabe von Anboten und des Schlusses der Versteigerung;
+- 3. die Namen der Bieter und die von jedem derselben geleistete Sicherheit;
+- 4. alle bei der Versteigerung vorgekommenen, zugelassenen oder vom Richter zurückgewiesenen Anbote;
+- 5. die im Termine verkündete Entscheidung über den Zuschlag;
+- 6. bei Erhebung von Widersprüchen gegen die Ertheilung des Zuschlages den Namen der Widerspruch erhebenden Personen, die für den Widerspruch angeführten Gründe, die vorgebrachten Beweise und das aus den Erklärungen der Betheiligten sich ergebende Sachverhältnis;
+- 7. die Rückstellung des Vadiums an die Bieter.
+(2) Das Protokoll ist von den Personen zu unterschreiben, die beim Versteigerungsacte als Bieter mitgewirkt oder gegen den Zuschlag Widerspruch erhoben haben. Wird die Unterschrift verweigert, so ist dies unter Angabe des hiefür geltend gemachten Grundes in einem Anhange zum Protokolle zu beurkunden.
+(3) Der Meistbietende hat auch die vorliegenden Versteigerungsbedingungen zu unterfertigen.
+
+## § 195
+<!-- {"label":"§ 195","id":"NOR12021118","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Überbot.**
+**§. 195.**
+(1) Wenn das Meistbot, für das der Zuschlag ertheilt wurde, drei Viertel des Schätzungswertes der Liegenschaft und des Zubehörs nicht erreicht, kann die Versteigerung durch ein Überbot unwirksam gemacht werden.
+(2) Ein solches Überbot ist zu berücksichtigen, wenn dem Überbieter kein ihn vom Bieten im Versteigerungstermine ausschließendes Hindernis entgegensteht und wenn er sich bereit erklärt, einen, das frühere Meistbot mindestens um den vierten Theil übersteigenden Preis zu entrichten und die für die frühere Versteigerung festgestellten Versteigerungsbedingungen zu erfüllen.
+
+## § 196
+<!-- {"label":"§ 196","id":"NOR12021119","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 196.**
+(1) Das Überbot ist innerhalb vierzehn Tagen nach Verlautbarung der Zuschlagsertheilung (§. 183 Absatz 3 und 5) beim Executionsgerichte anzubringen. Gleichzeitig ist dem Gerichte nachzuweisen, dass der Überbieter den vierten Theil des von ihm angebotenen Kaufpreises durch gerichtlichen oder notariellen Erlag von Bargeld oder von inländischen Wertpapieren sichergestellt hat, die sich zur gerichtlichen Sicherheitsleistung eignen.
+(2) Ein Zurückziehen des Überbots ist unzulässig.
+
 ## § 197
 <!-- {"label":"§ 197","id":"NOR12021120","since":"1898-01-01"} -->
 
 §. 197.
 Von jedem Überbote ist der Ersteher zu verständigen. Er kann die angebrachten Überbote dadurch entkräften, dass er innerhalb dreier Tage, nachdem ihm das letzte rechtzeitig eingelangte Überbot mitgetheilt wurde, sein Meistbot auf den Betrag des höchsten Überbots erhöht. Die Erklärung darüber ist beim Executionsgerichte mittels Schriftsatz oder zu Protokoll abzugeben; sobald der Schriftsatz beim Executionsgerichte eingelangt oder das Protokoll geschlossen ist, kann die Erklärung nicht mehr zurückgezogen werden.
+
+## § 198
+<!-- {"label":"§ 198","id":"NOR12021121","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 198.**
+(1) Nach Ablauf der für die Erklärung des Erstehers bestimmten Frist hat das Executionsgericht über die Annahme der eingelangten Überbote Beschluss zu fassen. Wenn der Ersteher das Meistbot gemäß §. 197 erhöht, sind sämmtliche Überbote zurückzuweisen. Sonst ist unter mehreren Überbietern derjenige zuzulassen, welcher den höchsten Preis angeboten hat; bei Gleichheit der Überbote gibt das Zuvorkommen den Ausschlag.
+(2) Der Ersteher, die Überbieter, der betreibende Gläubiger, der Verpflichtete, sowie alle Personen, welche gegen die dem Überbote vorausgegangene Zuschlagsertheilung Recurs erhoben haben, sind von der Entscheidung zu verständigen und können sie mittels Recurs anfechten. Das Unterlassen der Anfechtung der gerichtlichen Überbotsannahme seitens derjenigen, welche gegen die Zuschlagsertheilung Recurs erhoben haben, gilt als Zurücknahme dieses Recurses.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR12021122","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
@@ -644,6 +1519,41 @@ Außer den sonst in diesem Gesetze bezeichneten Fällen ist das Versteigerungsve
 - 2. wenn ein Pfandgläubiger die vollstreckbare Forderung, wegen deren Versteigerung bewilligt wurde, unter gleichzeitigem Ersatz aller dem Verpflichteten zur Last fallenden Kosten einlöst und Einstellung der Versteigerung beantragt; einen solchen Antrag kann auch der betreibende Gläubiger stellen, der die Forderungen aller übrigen betreibenden Gläubiger unter Ersatz der dem Verpflichteten zur Last fallenden Kosten einlöst;
 - 3. wenn der betreibende Gläubiger vor Beginn der Versteigerung von der Fortsetzung der Execution absteht; wegen der vollstreckbaren Forderung des betreibenden Gläubigers kann vor Ablauf eines halben Jahres seit der Einstellung eine neue Versteigerung nicht beantragt werden;
 - 4. wenn der Verpflichtete vor Beginn der Versteigerung allen betreibenden Gläubigern die volle Befriedigung ihrer vollstreckbaren Forderungen samt Nebengebühren und die Bezahlung der bis dahin aufgelaufenen Kosten des Versteigerungsverfahrens anbietet, die dazu erforderlichen Geldbeträge dem Richter, der den Versteigerungstermin leitet, übergibt oder gerichtlich erlegt und die Einstellung beantragt; soweit die Kosten des Versteigerungsverfahrens noch nicht bestimmt sind, ist zu deren Deckung ein vom Richter festzusetzender Betrag als Sicherstellung zu übergeben.
+
+## § 201
+<!-- {"label":"§ 201","id":"NOR12021124","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 201.**
+(1) Auf Antrag des Verpflichteten kann statt des Versteigerungsverfahrens die Zwangsverwaltung der Liegenschaft zu Gunsten der vollstreckbaren Forderung des betreibenden Gläubigers durch Beschluss angeordnet und das Versteigerungsverfahren aufgeschoben werden, wenn der durchschnittliche jährliche Ertragsüberschuss aus der Bewirtschaftung der zu versteigernden Liegenschaft hinreicht, um die bei Begründung des Schuldverhältnisses oder nachträglich zwischen dem Gläubiger und Schuldner vereinbarten Annuitäten oder sonstigen Capitalsabschlagszahlungen sammt den laufenden Zinsen zu decken.
+(2) Dasselbe kann auf Antrag des Verpflichteten geschehen, wenn zwar eine terminweise Tilgung der vollstreckbaren Forderung nicht vereinbart war, diese Forderung aber sammt Nebengebüren aus den voraussichtlichen Ertragsüberschüssen im Laufe eines Jahres getilgt werden kann.
+
+## § 202
+<!-- {"label":"§ 202","id":"NOR12021125","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 202.**
+(1) Anträge auf Aufschiebung des Versteigerungsverfahrens, die sich auf §. 201 gründen, müssen bei sonstigem Ausschluss innerhalb vierzehn Tagen nach Verständigung des Verpflichteten von der Bewilligung der Versteigerung angebracht werden. Einstellungsanträge nach §. 200 Z 1 die nicht spätestens acht Tage vor dem anberaumten Versteigerungstermin angebracht werden, sind ohne weiteres Verfahren zurückzuweisen.
+(2) Wenn zur Zeit, da der Einstellungs- oder Aufschiebungsantrag angebracht wird, die Schätzung noch nicht stattgefunden hat, kann das Executionsgericht behufs Hintanhaltung einer voraussichtlich vergeblichen Aufwendung von Kosten auf Antrag oder von amtswegen verfügen, dass die Schätzung bis zur Entscheidung über den Antrag zu unterbleiben hat.
+
+## § 203
+<!-- {"label":"§ 203","id":"NOR12021126","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 203.**
+(1) Zur mündlichen Verhandlung über einen gemäß §. 200 Z 1 und 2 angebrachten Einstellungs- oder über einen Aufschiebungsantrag nach §. 201, sind der Antragsteller, der Verpflichtete, der betreibende Gläubiger sowie diejenigen auf das Meistbot gewiesenen Personen zu laden, deren Rechte oder Ansprüche nach Lage der Sache durch die Entscheidung über den Antrag berührt werden. Falls der Antrag zurückgewiesen wird, hat der Antragsteller die Kosten der Verhandlung und der Erhebungen zu tragen, die infolge seines Antrages nothwendig werden.
+(2) Über Einstellungsanträge nach §. 200 Z 3 und 4 ist ohne mündliche Verhandlung zu entscheiden.
+
+## § 204
+<!-- {"label":"§ 204","id":"NOR12021127","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 204.**
+(1) Wenn ein Antrag auf Übernahme der Liegenschaft (§. 200 Z 1) gestellt wird, ist das Versteigerungsverfahren, sobald die vom Antragsteller geleistete Sicherheit vom Gerichte für genügend befunden wurde, hinsichtlich der zu übernehmenden Liegenschaft aufzuschieben. Die geleistete Sicherheit verfällt, unbeschadet aller aus der genehmigten Übernahme wider den Antragsteller sich ergebenden Ansprüche, zu Gunsten der Vertheilungsmasse, wenn der Antragsteller nach Genehmigung seines Antrages mit der Zahlung des Übernahmspreises und der Kosten säumig wird. In Bezug auf die Hereinbringung des Übernahmspreises sammt Zinsen gelten die Bestimmungen des §. 155 Absatz 2.
+(2) Nach Genehmigung der Übernahme und Bezahlung des Übernahmspreises sammt Nebengebüren hat das Gericht das Versteigerungsverfahren einzustellen. Bei Saumsal in der Bezahlung des Übernahmspreises ist das aufgeschobene Versteigerungsverfahren auf Antrag oder von amtswegen wieder aufzunehmen.
+
+## § 205
+<!-- {"label":"§ 205","id":"NOR12021128","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 205.**
+(1) Von jeder Einstellung oder Aufschiebung eines Versteigerungsverfahrens sind nebst dem Verpflichteten der betreibende Gläubiger, die im §. 172 Abs. 1 Z 1 bezeichneten öffentlichen Organe, sowie alle übrigen Personen besonders zu verständigen, welche nach den Vorschriften dieses Gesetzes von den Vorfällen des Versteigerungsverfahrens jeweils durch Zustellung schriftlicher Beschlussausfertigungen zu benachrichtigen sind. Der betreibende Gläubiger, zu dessen Gunsten die Einleitung des Versteigerungsverfahrens im öffentlichen Buche angemerkt wurde (§. 134), ist gleichzeitig von den ihm nach §. 208 zustehenden Befugnissen und von der Frist zu verständigen, binnen deren diese Befugnisse auszuüben sind.
+(2) Nach Bekanntmachung des Versteigerungstermines muss die Einstellung oder Aufschiebung überdies in derselben Weise öffentlich verlautbart werden, wie die Anberaumung des Versteigerungstermines.
 
 ## § 206
 <!-- {"label":"§ 206","id":"NOR12021129","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -668,11 +1578,53 @@ Außer den sonst in diesem Gesetze bezeichneten Fällen ist das Versteigerungsve
 (2) Für die Bewilligung und den Vollzug dieser Einverleibung gelten die Bestimmungen des Allgemeinen Grundbuchsgesetzes 1955. BGBl. Nr. 39, mit der im §. 88 Abs. 2 Z. 2 des gegenwärtigen Gesetzes vorgeschriebenen Abweichung. Einer solchen Einverleibung des Pfandrechtes steht nicht entgegen, dass die Liegenschaft inzwischen vom Verpflichteten veräußert oder belastet wurde.
 (3) Dagegen kann einem nach Absatz 1 gestellten Antrage nicht Folge gegeben werden, wenn das Versteigerungsverfahren deshalb eingestellt wurde, weil ein Executionsverfahren zu Gunsten der bestimmten Forderung überhaupt unzulässig ist, weil der Executionstitel rechtskräftig aufgehoben oder unwirksam erklärt wurde oder weil der zu vollstreckende Anspruch berichtigt oder dem Gläubiger rechtskräftig aberkannt wurde.
 
+## § 209
+<!-- {"label":"§ 209","id":"NOR12021132","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Meistbotsvertheilung.**
+**§. 209.**
+(1) Spätestens nach vollständiger Berichtigung des Meistbotes hat das Gericht zur Verhandlung über die Vertheilung des Meistbotes von amtswegen oder auf Antrag eine Tagsatzung anzuberaumen. Zur Antragstellung sind nebst dem Ersteher alle diejenigen Personen berechtigt, welche die Wiederversteigerung der Liegenschaft nach §. 154 begehren können.
+(2) Zur Tagsatzung sind außer dem Verpflichteten und den im §. 172 Abs. 1 Z 1 bezeichneten öffentlichen Organen der betreibende Gläubiger und alle Personen zu laden, für welche nach den dem Gerichte darüber vorliegenden Ausweisen an der versteigerten Liegenschaft oder an den auf dieser Liegenschaft haftenden Rechten dingliche Rechte und Lasten bestehen.
+(3) Dem Ersteher ist die Anberaumung der Tagsatzung mit dem Beifügen mitzutheilen, dass es ihm freistehe, an derselben theilzunehmen.
+(4) Die Anberaumung der Tagsatzung ist überdies durch Anschlag an der Gerichtstafel bekannt zu machen. Zwischen dem Anschlag bei Gericht und der Tagsatzung soll eine Frist von mindestens vierzehn Tagen liegen.
+
 ## § 210
 <!-- {"label":"§ 210","id":"NOR12021133","since":"1898-01-01"} -->
 
 §. 210.
 Die mit ihren Ansprüchen auf das Meistbot gewiesenen Personen sind bei der Ladung aufzufordern, ihre Ansprüche an Capital, Zinsen, wiederkehrenden Leistungen, Kosten und sonstigen Nebenforderungen vor oder bei der Tagsatzung anzumelden und die zum Nachweise ihrer Ansprüche dienenden Urkunden, falls sich dieselben nicht schon bei Gericht befinden, spätestens bei der Tagsatzung in Urschrift oder beglaubigter Abschrift vorzulegen, widrigens ihre Ansprüche bei der Vertheilung nur insoweit berücksichtigt würden, als sie aus dem öffentlichen Buche, den Pfändungs- und sonstigen Executionsacten als rechtsbeständig und zur Befriedigung geeignet erhellen.
+
+## § 211
+<!-- {"label":"§ 211","id":"NOR12021134","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 211.**
+(1) Bei Dienstbarkeiten, Ausgedingen und anderen Reallasten, bei einverleibten Bestandrechten sowie bei anderen nach den Versteigerungsbedingungen und nach dem Ergebnisse der Versteigerung vom Ersteher nicht zu übernehmenden Rechten und Lasten muss der Betrag der wegen Nichtüberweisung beanspruchten Entschädigung angegeben werden, bei pfandrechtlicher Sicherstellung von Forderungen aber, welche aus einem gegebenen Credit, aus einer übernommenen Geschäftsführung oder aus dem Titel der Gewährleistung oder des Schadenersatzes entstehen können, falls er nicht schon zum Versteigerungstermine angemeldet wurde, der Betrag, mit welchem Befriedigung beansprucht wird.
+(2) Wer bereit ist, seinen sichergestellten Anspruch auf Entrichtung von Renten und anderen wiederkehrenden Leistungen und Zahlungen gegen einen bestimmten Capitalsbetrag aufzugeben, hat diesen Betrag zu bezeichnen.
+(3) Wenn die versteigerte Liegenschaft in ein öffentliches Buch nicht aufgenommen ist, und insbesondere dort, wo Verfachbücher geführt werden, ist von den Pfandgläubigern die Rangordnung des von ihnen behaupteten Pfandrechtes unter Bezeichnung der Zeit, von welcher an das Pfandrecht in Anspruch genommen wird, anzugeben.
+(4) Nach Beendigung der Vertheilungstagsatzung ist eine Ergänzung der Anmeldung unstatthaft.
+
+## § 212
+<!-- {"label":"§ 212","id":"NOR12021135","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 212.**
+(1) Bei der Tagsatzung haben die erschienenen Personen über die bei der Vertheilung des Meistbotes zu berücksichtigenden Ansprüche und die Reihenfolge ihrer Befriedigung zu verhandeln. Der zur Tagsatzung erschienene Verpflichtete hat alle vom Gerichte oder von einem der Anwesenden geforderten Aufklärungen zu geben, welche für die Prüfung der Richtigkeit und Rangordnung der aus dem Meistbote zu berichtigenden Ansprüche nöthig sind.
+(2) Ansprüche, welche selbst beim Ausfallen vorausgehender bestrittener Ansprüche aus dem Versteigerungserlöse nicht zum Zuge kommen würden, sind in die Verhandlung nicht einzubeziehen.
+(3) Kann die Verhandlung an einem Tage nicht beendet werden, so ist die Fortsetzung derselben für einen der nächsten Tage anzuordnen und dies den anwesenden Personen bei Unterbrechung der Verhandlung zu verkünden. Einer neuerlichen Ladung der im §. 209 bezeichneten Personen bedarf es nicht.
+
+## § 213
+<!-- {"label":"§ 213","id":"NOR12021136","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 213.**
+(1) Gegen die Berücksichtigung angemeldeter oder aus den öffentlichen Büchern, den Pfändungs- und sonstigen Executionsacten zu entnehmender Ansprüche bei der Vertheilung, gegen die Höhe der an Capital und Nebengebüren angesprochenen Beträge und gegen die für einzelne Forderungen begehrte Rangordnung kann von allen zur Tagsatzung erschienenen Berechtigten Widerspruch erhoben werden, deren Ansprüche beim Ausfallen des bestrittenen Rechtes aus dem Versteigerungserlöse zum Zuge kommen könnten; die Befugnis zum Widerspruche steht unter dieser Voraussetzung insbesondere auch den Afterpfandgläubigern zu. Der Verpflichtete kann nur gegen die Berücksichtigung solcher Ansprüche Widerspruch erheben, für welche ein Executionstitel nicht vorliegt.
+(2) Im Falle der Erhebung eines Widerspruches hat der die Verhandlung leitende Richter die Erzielung eines Einverständnisses nach Möglichkeit zu fördern. Kommt ein solches Einverständnis nicht zustande, so sind alle für die Entscheidung des Gerichtes maßgebenden Umstände im Wege der Vernehmung der durch den fraglichen Widerspruch betroffenen anwesenden Personen ins Klare zu setzen.
+(3) Das über die Tagsatzung aufzunehmende Protokoll hat den wesentlichen Inhalt der von den Betheiligten abgegebenen, für die Vertheilung erheblichen Erklärungen zu enthalten.
+
+## § 214
+<!-- {"label":"§ 214","id":"NOR12021137","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 214.**
+(1) Nach den Ergebnissen dieser Verhandlung ist auf Grund der erfolgten Anmeldungen, der Acten des Versteigerungsverfahrens und der bis zum Tage der Anmerkung der Zuschlagsertheilung ergänzten Buchauszüge über die Vertheilung Beschluss zu fassen.
+(2) Soweit die im einzelnen Falle davon betroffenen berechtigten Personen einig sind, erfolgt die Vertheilung nach Maßgabe dieses Einverständnisses; andernfalls sind dabei die nachfolgenden Vorschriften zu beobachten.
 
 ## § 215
 <!-- {"label":"§ 215","id":"NOR12021138","since":"1898-01-01"} -->
@@ -685,6 +1637,27 @@ Die Vertheilungsmasse bilden:
 - 3. das Vadium des säumigen Erstehers und die von diesem erlegten Meistbotsraten, soweit sie nach den Vorschriften dieses Gesetzes oder nach den Versteigerungsbedingungen in die Vertheilungsmasse fallen, sowie die vom Ersteher geleisteten sonstigen Ersätze sammt Zinsen (§. 155);
 - 4. die vom Ersteher gemäß §. 157 geleisteten Rückerstattungen und alle übrigen nach den Vorschriften dieses Gesetzes in die Vertheilungsmasse fließenden Beträge.
 
+## § 216
+<!-- {"label":"§ 216","id":"NOR12021139","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Allgemeine Vertheilungsgrundsätze.**
+**§. 216.**
+(1) Aus der Vertheilungsmasse sind in nachfolgender Rangordnung zu berichtigen:
+- 1. falls während des Versteigerungsverfahrens zu Gunsten der auf das Meistbot gewiesenen Personen eine Verwaltung stattgefunden hat, die im §. 120 Abs. 2 Z 4 bezeichneten Auslagen und Vorschüsse;
+- 2. soweit nicht infolge verspäteter Anmeldung die Bestimmung des §. 172 letzter Absatz, zur Anwendung kommt, die aus den letzten drei Jahren vor dem Tage der Ertheilung des Zuschlages rückständigen, von der Liegenschaft zu entrichtenden Steuern sammt Zuschlägen, Vermögensübertragungsgebüren und sonstige von der Liegenschaft zu entrichtende öffentliche Abgaben, die nach den bestehenden Vorschriften ein gesetzliches Pfand- oder Vorzugsrecht genießen, sowie die nicht länger als drei Jahre rückständigen Verzugszinsen dieser Steuern und Abgaben, und zwar die Zuschläge in gleicher Rangordnung mit den Steuern und Abgaben, welche die Grundlage ihrer Bemessung bilden;
+- 3. die aus dem letzten Halbjahre vor dem Tage der Ertheilung des Zuschlages rückständigen Beträge an Lohn der bei Bewirtschaftung eines zur Forst- oder Landwirtschaft bestimmten Grundstückes verwendeten Dienstboten und Taglöhner;
+- 4. die auf der Liegenschaft pfandrechtlich sichergestellten Forderungen, einschließlich der pfandrechtlich sichergestellten Steuer- und Gebürenforderungen, die nicht pfandrechtlich sichergestellte Forderung des betreibenden Gläubigers, die Deckung für die vom Ersteher in Anrechnung auf das Meistbot zu übernehmenden Dienstbarkeiten, Ausgedinge und andere Reallasten und die Entschädigungsansprüche für einverleibte Bestandrechte sowie für andere vom Ersteher nach den Versteigerungsbedingungen und dem Ergebnisse der Versteigerung nicht zu übernehmende Rechte und Lasten, sämmtliche nach der Rangordnung der bezüglichen bücherlichen Eintragungen oder nach der Zeitfolge der pfandweisen Beschreibungen und der sonst nachgewiesenen Rechtsbegründungsacte.
+(2) Die gerichtlich bestimmten Process- und Executionskosten, die durch die Geltendmachung eines der in Abs. 1 Z 2 bis 4 angeführten Ansprüche entstanden sind, und die nicht länger als drei Jahre vor dem Tage der Ertheilung des Zuschlages rückständigen, aus einem Vertrage oder aus dem Gesetze gebürenden Zinsen, Renten, Unterhaltsgelder und sonstigen wiederkehrenden Leistungen genießen gleiche Priorität mit dem Capitale oder Bezugsrechte. Eine gleiche Priorität wie dem Capitale kommt auch den Ansprüchen aus einem für den Fall der vorzeitigen Rückzahlung einer bücherlich sichergestellten Forderung geschlossenen Vertrage zu. Bei Unzulänglichkeit der Vertheilungsmasse sind diese Nebengebüren vor dem Capitale zu berichtigen.
+
+## § 217
+<!-- {"label":"§ 217","id":"NOR12021140","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 217.**
+(1) Sofern die Vertheilungsmasse durch die bisher angeführten Leistungen nicht erschöpft ist, sind aus ihr zu berichtigen:
+- 1. die länger als drei Jahre rückständigen, von der Liegenschaft zu entrichtenden Steuern sammt Zuschlägen, Vermögensübertragungsgebüren, und sonstige von der Liegenschaft zu entrichtende öffentliche Abgaben, die nach den bestehenden Vorschriften ein gesetzliches Pfandrecht genießen;
+- 2. nach diesen die länger als drei Jahre rückständigen, aus einem Vertrage oder aus dem Gesetze gebürenden Zinsen, Renten, Unterhaltsgelder und sonstigen wiederkehrenden Leistungen, insoweit denselben ein Pfandrecht zukommt, nach der Priorität der Capitalien oder Bezugsrechte.
+(2) Ein nach Berichtigung aller dieser Ansprüche erübrigender Rest der Vertheilungsmasse ist dem Verpflichteten zuzuweisen.
+
 ## § 218
 <!-- {"label":"§ 218","id":"NOR12021141","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
 
@@ -693,11 +1666,119 @@ Besondere Bestimmungen.
 (1) Bei Unzulänglichkeit der Vertheilungsmasse sind die eine gleiche Rangordnung genießenden Ansprüche sammt Nebengebüren nach Verhältnis ihrer Gesammtbeträge zu berichtigen.
 (2) Forderungen, zu deren Hereinbringung vor Einleitung des Versteigerungsverfahrens die Zwangsverwaltung der Liegenschaft angeordnet wurde, gelangen in der gemäß §. 104 dem Befriedigungsrechte des Gläubigers zukommenden Rangordnung aus der Vertheilungsmasse zum Zuge, wenngleich dieser Gläubiger auf der Liegenschaft weder pfandrechtlich sichergestellt, noch dem Versteigerungsverfahren beigetreten ist.
 
+## § 219
+<!-- {"label":"§ 219","id":"NOR12021142","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 219.**
+(1) Pfandrechtlich sichergestellte Ansprüche auf jährliche Renten, Unterhaltsgelder und andere wiederkehrende Zahlungen werden aus der Vertheilungsmasse in der Art berichtigt, dass zunächst die bis zum Tage der Ertheilung des Zuschlages rückständigen Leistungen (§§. 216 und 217) bezahlt und sodann das Capital, das erforderlich ist, um die vom Tage der Ertheilung des Zuschlages an verfallenden Leistungen aus seinen Zinsen zu berichtigen, zinstragend angelegt wird.
+(2) Das durch Erlöschen des Bezugsrechtes frei werdende Capital ist, soweit thunlich, schon im voraus nach Maßgabe der Priorität ihrer Ansprüche den Berechtigten, deren Ansprüche aus der Vertheilungsmasse nicht mehr voll zum Zuge gelangen, und in Ermanglung solcher dem Verpflichteten zu überweisen.
+
+## § 220
+<!-- {"label":"§ 220","id":"NOR12021143","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 220.**
+(1) Pfandrechtlich sichergestellte Forderungen unter auflösender Bedingung sind durch Zuweisung des nach §§. 216 und 217 auf die Forderung entfallenden Barbetrages zu berichtigen; der Gläubiger hat die Rückleistung des Empfangenen für den Fall des Eintrittes der Bedingung sicherzustellen.
+(2) Wird die Sicherstellung verweigert, so ist der zur Berichtigung erforderliche Betrag für die Zeit, bis der Nichteintritt der Bedingung gewiss ist, zinstragend anzulegen. Die bis dahin laufenden Zinsen sind dem bedingt berechtigten Gläubiger als Ersatz der ihm vertragsmäßig gebürenden Zinsen, wenn aber die Forderung eine unverzinsliche ist, den aus der Vertheilungsmasse nicht mehr voll zum Zuge gelangenden Berechtigten nach der Rangordnung ihrer Ansprüche oder mangels solcher dem Verpflichteten zuzuweisen. Die Sicherstellung gilt als verweigert, wenn sich der Gläubiger nicht spätestens bei der letzten Vertheilungstagsatzung zu deren Leistung bereit erklärt oder wenn er die rechtzeitig angebotene Sicherheit vor Rechtskraft des Vertheilungsbeschlusses nicht leistet.
+(3) In beiden Fällen ist bei der Vertheilung auf das Eintreten der Bedingung im Sinne des §. 219 Absatz 2, entsprechend Bedacht zu nehmen.
+(4) Forderungen, hinsichtlich deren im öffentlichen Buche eine Streitanmerkung oder die Anmerkung der Löschungsklage eingetragen ist, sind wie Forderungen unter auflösender Bedingung zu behandeln.
+
+## § 221
+<!-- {"label":"§ 221","id":"NOR12021144","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 221.**
+(1) Die Beträge, welche aus der Vertheilungsmasse nach barer Berichtigung der dem Gläubiger nach §§. 216 und 217 zukommenden Nebengebüren auf pfandrechtlich sichergestellte Forderungen unter aufschiebender Bedingung entfallen, sind für die Zeit bis zum Eintritte der Bedingung zinstragend anzulegen.
+(2) Die Zinsen sind dem bedingt berechtigten Gläubiger, wenn diesem aber der Zinsenbezug nicht gebürt, den im §. 220 Absatz 2, genannten Personen zuzuweisen. Für die Verwendung des frei werdenden Capitales gelten die Vorschriften des §. 219 Absatz 2.
+
+## § 223
+<!-- {"label":"§ 223","id":"NOR12021146","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 223.**
+(1) Alle anderen pfandrechtlich sichergestellten Forderungen, einschließlich der pfandrechtlich sichergestellten Steuern- und Gebürenforderungen sind, wenn nicht ihre Barzahlung spätestens acht Tage vor dem Versteigerungstermine begehrt wurde, durch Übernahme der Schuld in Anrechnung auf das Meistbot zu berichtigen. Gläubiger, die rechtzeitig die Barzahlung begehrten, können von diesem Begehren während der Vertheilungstagsatzung zurücktreten und sich mit der Übernahme der Schuld durch den Ersteher und der Befreiung ihres früheren Schuldners einverstanden erklären.
+(2) Bei Berichtigung von pfandrechtlich sichergestellten Forderungen durch Übernahme sind lediglich die bis zum Tage der Ertheilung des Zuschlages rückständigen Zinsen, sowie die sonstigen Nebengebüren (§§. 216 und 217) durch Barzahlung aus der Vertheilungsmasse zu berichtigen.
+(3) Wenn die bare Berichtigung von unverzinslichen betagten Forderungen begehrt wird, ist der aus der Vertheilungsmasse auf die Forderung entfallende Betrag für die Zeit bis zum Eintritte der Fälligkeit zinstragend anzulegen. Die bis zum Fälligkeitstage laufenden Zinsen sind den aus der Vertheilungsmasse nicht mehr voll zum Zuge gelangenden Berechtigten nach der Rangordnung ihrer Ansprüche, mangels solcher Berechtigter aber dem Verpflichteten zuzuweisen.
+(4) Für unverzinsliche betagte Forderungen, die in Anrechnung auf das Meistbot übernommen werden, hat der Ersteher vom Tage der Ertheilung des Zuschlages bis zum Eintritte der Fälligkeit Zinsen in der Höhe der gesetzlichen Zinsen zu entrichten. Diese Zinsen sind nach den Bestimmungen des vorhergehenden Absatzes zu verwenden.
+
+## § 224
+<!-- {"label":"§ 224","id":"NOR12021147","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 224.**
+(1) Wenn auf der Liegenschaft das Pfandrecht für Forderungen begründet ist, die aus einem gegebenen Credite, aus einer übernommenen Geschäftsführung oder aus dem Titel der Gewährleistung oder des Schadenersatzes entstehen können (Credit-, Cautionshypothek), so sind die bis zur letzten Vertheilungstagsatzung bereits entstandenen Forderungen des Gläubigers an Capital und Nebengebüren in Gemäßheit der sonst für pfandrechtlich sichergestellte Forderungen der gleichen Art geltenden Vorschriften durch Barzahlung (zinstragende Anlegung) oder Übernahme zu berichtigen.
+(2) Der hiedurch nicht aufgezehrte Theil des angegebenen Höchstbetrages wird durch Zuweisung eines entsprechenden Barbetrages aus der Vertheilungsmasse berichtigt. Dieser Betrag ist zinstragend anzulegen. Die Zinsen sind, unbeschadet der Verwendung des erlegten Betrages für die dem Gläubiger neu entstehenden Ansprüche, den aus der Vertheilungsmasse nicht mehr voll zum Zuge gelangenden Berechtigten nach der Rangordnung ihrer Ansprüche oder in Ermanglung solcher dem Verpflichteten zuzuweisen. Diesen Personen fällt auch nach Maßgabe der Priorität ihrer Ansprüche zu, was nach Beendigung des Credits- oder Cautionsverhältnisses von dem erlegten Capitale erübrigt (§. 219 Absatz 2).
+
+## § 225
+<!-- {"label":"§ 225","id":"NOR12021148","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 225.**
+(1) Mit welchem Betrage Dienstbarkeiten und Reallasten von unbeschränkter Dauer zu bewerten sind, die der Ersteher nach den Versteigerungsbedingungen und dem Ergebnisse der Versteigerung in Anrechnung auf das Meistbot zu übernehmen hat, ist vom Richter unter Berücksichtigung der Ergebnisse der Schätzung (§. 144) zu bestimmen. Bei Dienstbarkeiten und Reallasten, die zum Bezuge wiederkehrender Leistungen berechtigen, ist dieser Betrag dem Capitale gleich, das erforderlich ist, um die vom Tage der Ertheilung des Zuschlages an verfallenden Leistungen oder deren Geldwert aus den Zinsen zu berichtigen. Der Betrag, der auf eine vom Ersteher übernommene Last entfällt, wird diesem ausgefolgt.
+(2) Bei Dienstbarkeiten und Reallasten von beschränkter Dauer, die der Ersteher in Anrechnung auf das Meistbot übernimmt, ist das Deckungscapital zinstragend anzulegen. Die Zinsen gebüren für die Dauer der fraglichen Last dem Ersteher. In Bezug auf das frei werdende Deckungscapital ist im Sinne des §. 219 Absatz 2, zu verfahren.
+
+## § 226
+<!-- {"label":"§ 226","id":"NOR12021149","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 226.**
+(1) Einverleibte Ausgedinge sind wie Reallasten von beschränkter Dauer, die zu wiederkehrenden Leistungen verpflichten, nach den Vorschriften des §. 225 zu behandeln.
+(2) Der Ersteher hat dem Berechtigten die ihm kraft des übernommenen Ausgedinges gebürenden Natural- und Geldleistungen zu gewähren. Ist die aus der Vertheilungsmasse auf das Ausgedinge entfallende Deckung zu gering, um aus ihren Zinsen diese Leistung oder ihren Geldwert voll zu berichtigen, so darf der Ersteher die zur unverkürzten Aufrechthaltung der Ausgedingsleistungen erforderlichen Ergänzungsbeträge aus dem Deckungscapitale entnehmen.
+(3) Mit Zustimmung des Ausgedingsberechtigten und der auf das Deckungscapital gewiesenen Personen kann das Gericht verfügen, dass, wo Altersversorgungscassen bestehen, das Deckungscapital in eine solche Casse zu Gunsten des Ausgedingsberechtigten eingezahlt werde.
+
+## § 227
+<!-- {"label":"§ 227","id":"NOR12021150","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 227.**
+(1) Dienstbarkeiten und Reallasten, mit Ausnahme der Ausgedinge, für welche aus der Vertheilungsmasse nicht mehr die volle Deckung erübrigt, sind aufzuheben; an ihre Stelle tritt der Entschädigungsanspruch für die nicht überwiesene Last. Die Entschädigung ist vom Richter zu bestimmen und nach Zulänglichkeit der Vertheilungsmasse in der Rangordnung, die dem aufgehobenen Rechte zukam, durch Barzahlung zu berichtigen.
+(2) Das Gleiche gilt betreffs der Entschädigungsansprüche für ein nicht auf den Ersteher überwiesenes einverleibtes Bestandrecht.
+
 ## § 228
 <!-- {"label":"§ 228","id":"NOR12021151","since":"1898-01-01"} -->
 
 §. 228.
 Bücherliche Vormerkungen sind nur dann zu berücksichtigen, wenn spätestens bei der letzten Vertheilungstagsatzung nachgewiesen wird, dass das Verfahren zur Rechtfertigung der Vormerkung sich im Zuge befindet, oder wenn zu dieser Zeit die Frist für die Einleitung dieses Verfahrens noch nicht abgelaufen ist.
+
+## § 229
+<!-- {"label":"§ 229","id":"NOR12021152","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Vertheilungsbeschluss.**
+**§. 229.**
+(1) Im Vertheilungsbeschlusse ist zunächst der gesammte Betrag der Vertheilungsmasse auszuweisen. Sodann sind die an die einzelnen Berechtigten abzuführenden oder für sie zu erlegenden Barbeträge, die vom Ersteher in Anrechnung auf das Meistbot übernommenen Lasten und Schulden sammt Nebengebüren und die den übernommenen Lasten und Schulden entsprechenden Deckungsbeträge ziffermäßig, nach der Rangordnung der hiedurch zu befriedigenden oder sicherzustellenden Rechte und Ansprüche mit der Bemerkung aufzuführen, inwieweit die Ansprüche der Berechtigten an Capital und Nebengebüren getilgt sind.
+(2) Im Vertheilungsbeschlusse ist ferner anzugeben, wie die Zinsen fruchtbringend angelegter Beträge zu verwenden sind, wie mit frei werdenden Beträgen zu verfahren ist, welche Sicherheit bei barer Berichtigung von Forderungen unter auflösender Bedingung zu leisten ist, welche Berechtigte, mit welchem Betrage und in welcher Reihenfolge sie auf Ersatz im Sinne des §. 222 Anspruch haben, und welcher Betrag der Masse zu Gunsten des Verpflichteten erübrigt.
+(3) Der Vertheilungsbeschluss ist allen zur Tagsatzung geladenen Personen zuzustellen.
+
+## § 231
+<!-- {"label":"§ 231","id":"NOR12021154","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 231.**
+(1) Wenn die Entscheidung über einen bei der Vertheilungstagsatzung erhobenen Widerspruch von der Ermittlung und Feststellung streitiger Thatumstände abhängt, so ist die Erledigung des Widerspruches im Vertheilungsbeschlusse auf den Rechtsweg zu verweisen; sonst ist über den Widerspruch sogleich im Vertheilungsbeschlusse zu entscheiden. Ansprüche, gegen welche sich ein auf den Rechtsweg verwiesener Widerspruch richtet, sind im Vertheilungsbeschlusse vorläufig so zu behandeln, als ob sie hinsichtlich des geforderten Betrages und der behaupteten Rangordnung unbestritten wären.
+(2) Wer infolge Widerspruches auf den Rechtsweg verwiesen ist, muss sich binnen einem Monate nach Zustellung des Vertheilungsbeschlusses darüber ausweisen, dass er das zur Erledigung des Widerspruches nothwendige Streitverfahren bereits anhängig gemacht habe, widrigens der Vertheilungsbeschluss auf Antrag eines jeden durch den Widerspruch betroffenen Berechtigten ohne Rücksicht auf den Widerspruch ausgeführt wird. Dies ist im Vertheilungsbeschlusse bekanntzugeben.
+(3) Die vorstehenden Bestimmungen sind sinngemäß anzuwenden, wenn die Erledigung des Widerspruches die Einleitung des Verfahrens bei der zuständigen Verwaltungsbehörde erheischt.
+(4) Die Befugnis desjenigen, der Widerspruch erhoben hat, gegen Personen, die auf Grund des Vertheilungsbeschlusses Befriedigung erlangt haben, sein besseres Recht im Wege der Klage geltend zu machen, wird weder durch die Versäumung der für die Erhebung der Klage bestimmten Frist, noch durch die Ausführung des Vertheilungsbeschlusses verwirkt.
+
+## § 232
+<!-- {"label":"§ 232","id":"NOR12021155","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 232.**
+(1) Zur Entscheidung über die auf den Rechtsweg verwiesenen Widersprüche ist das Executionsgericht zuständig. Die in Ansehung desselben Anspruches von mehreren Personen erhobenen Widersprüche können von diesen als Streitgenossen in einer gemeinschaftlichen Klage geltend gemacht werden.
+(2) Das Urtheil, welches in dem Processe über einen bei der Vertheilungstagsatzung erhobenen Widerspruch erfließt, ist für und gegen sämmtliche betheiligte Gläubiger und Berechtigte, sowie für und gegen den Verpflichteten (§. 14 der Civilprocessordnung) wirksam.
+
+## § 233
+<!-- {"label":"§ 233","id":"NOR12021156","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 233.**
+(1) In dem Urtheile, durch welches einem erhobenen Widerspruche stattgegeben wird, ist, auch ohne ein darauf gerichtetes Begehren, auf Grund des Vertheilungsbeschlusses und der Acten des Vertheilungsverfahrens zu bestimmen, welchem Gläubiger und in welchem Betrage der streitige Theil der Masse auszuzahlen sei.
+(2) Stehen solcher Bestimmung nach Ermessen des Gerichtes erhebliche Schwierigkeiten entgegen, so ist im Urtheile ein neuerliches Vertheilungsverfahren anzuordnen und nach Rechtskraft des Urtheils von amtswegen einzuleiten. Diese neuerliche Vertheilung hat sich auf den durch den Widerspruch betroffenen Theil der Masse zu beschränken. Die durch Barzahlung, Schuldübernahme oder Deckungserlag aus dem Versteigerungserlöse bereits befriedigten Betheiligten sind diesem neuen Verfahren nicht beizuziehen.
+
+## § 234
+<!-- {"label":"§ 234","id":"NOR12021157","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 234.**
+(1) Zur Anfechtung des Vertheilungsbeschlusses mittels Recurs sind der Verpflichtete und die zur Vertheilungstagsatzung erschienenen Berechtigten nur im Umfange des ihnen gemäß §. 213 zustehenden Widerspruchsrechtes befugt. Auf Anfechtungsgründe, die zwar mittels Widerspruches hätten geltend gemacht werden können, aber bei der Vertheilungstagsatzung nicht vorgebracht wurden, ist keine Rücksicht zu nehmen.
+(2) Die Bestimmungen des §. 233 sind auch auf die Entscheidung über den Recurs anzuwenden.
+
+## § 235
+<!-- {"label":"§ 235","id":"NOR12021158","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 235.**
+(1) Wenn dem Widerspruche gegen die Anrechnung einer pfandrechtlich sichergestellten Forderung auf das Meistbot in dem Vertheilungsbeschlusse, in der Entscheidung über einen dagegen erhobenen Recurs oder in dem über den Widerspruch ergangenen Urtheile Folge gegeben wird, so ist sofort nach Eintritt der Rechtskraft dem Ersteher vom Executionsgerichte der Auftrag zu ertheilen, den Meistbotsrest, welcher dem nicht anrechenbaren Betrage der pfandrechtlich sichergestellten Forderung sammt Nebengebüren gleichkommt, sowie dessen gesetzliche Zinsen vom Tage der Ertheilung des Zuschlages an binnen der nächsten vierzehn Tage bei Gericht zu erlegen.
+(2) Auf Grund dieses Auftrages findet nach Ablauf der Frist auf Antrag zur Hereinbringung des restlichen Meistbotes sammt Zinsen Execution auf das Vermögen des Erstehers statt. Zur Antragstellung ist jede der zur Vertheilungstagsatzung geladenen Personen berechtigt; der Antrag ist beim Executionsgerichte zu stellen.
+(3) Mit dem eingezahlten Meistbotreste ist nach §. 233 Absatz 2, zu verfahren.
 
 ## § 236
 <!-- {"label":"§ 236","id":"NOR12021159","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
@@ -708,12 +1789,38 @@ Ausführung des Vertheilungsbeschlusses.
 (2) Wegen Bewirkung der angeordneten zinstragenden Anlegung ist in Ermanglung einer anderweitigen Einigung unter den Personen, welchen diese Beträge oder deren Zinsen bestimmt sind, vom Executionsgerichte das Geeignete zu veranlassen (§. 77).
 (3) Soweit der Vertheilungsbeschluss wegen eines anhängigen Rechtsstreites nicht ausgeführt werden kann, bleiben die entsprechenden Beträge bis zur rechtskräftigen Entscheidung in gerichtlicher Verwahrung.
 
+## § 237
+<!-- {"label":"§ 237","id":"NOR12021160","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Bücherliche Einverleibungen und Löschungen.**
+**§. 237.**
+(1) Die bücherliche Einverleibung seines mit dem Zuschlage erworbenen Eigenthumsrechtes an der versteigerten Liegenschaft, die Übertragung der mit dem Eigenthum an der Liegenschaft verbundenen bücherlichen Rechte, die Löschung der Anmerkung der Versteigerung, der Zuschlagsertheilung und aller übrigen auf das Versteigerungsverfahren bezüglichen bücherlichen Anmerkungen kann vom Ersteher unter Nachweis der rechtzeitigen und ordnungsmäßigen Erfüllung aller Versteigerungsbedingungen schon vor Erledigung der Meistbotsvertheilung beim Executionsgerichte angesucht werden.
+(2) Das Gericht kann, falls es ihm zur Klarstellung und insbesondere zur Ergänzung der vorgelegten Beweise nothwendig erscheint, vor Bewilligung des Ansuchens den betreibenden Gläubiger und die an der Liegenschaft dinglich Berechtigten oder einzelne dieser Personen einvernehmen; diese Einvernehmung geschieht auf Kosten des Erstehers. Wenn dies zur Wahrung der Rechte der genannten Personen zweckmäßiger ist, kann das Gericht statt deren Einvernehmung anordnen, dass sie von der Bewilligung des Ansuchens verständigt werden. Bei Bewilligung des Ansuchens hat das Gericht zugleich das Erforderliche wegen Vollzuges der bücherlichen Eintragungen zu verfügen.
+(3) Die Löschung der auf der versteigerten Liegenschaft eingetragenen, vom Ersteher nicht übernommenen Lasten und Rechte kann erst nach Rechtskraft des Vertheilungsbeschlusses vom Executionsgerichte auf Antrag des Erstehers bewilligt werden; mit diesem Antrage kann das im ersten Absatze bezeichnete Begehren verbunden werden.
+
 ## § 238
 <!-- {"label":"§ 238","id":"NOR12021161","since":"1898-01-01"} -->
 
 Versteigerung von Liegenschaftsantheilen.
 §. 238.
 Soweit das Gesetz nicht unterscheidet, sind dessen Bestimmungen über die Versteigerung von Liegenschaften auch auf die Versteigerung von einzelnen Liegenschaftsantheilen zu beziehen, auf welche Execution geführt wird.
+
+## § 239
+<!-- {"label":"§ 239","id":"NOR12021162","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+Recurs.
+§. 239.
+(1) Ein Recurs findet nicht statt gegen Beschlüsse, durch welche:
+- 1. Wiederkaufsberechtigte und Pfandgläubiger von der Bewilligung der Versteigerung verständigt werden (§. 133 Abs. 4 letzter Satz) oder die bücherliche Anmerkung der Einleitung des Versteigerungsverfahrens angeordnet wird;
+- 2. gemäß §§. 134 und 140 die Beschreibung und Schätzung der zu versteigernden Liegenschaft und des Liegenschaftszubehörs angeordnet wird;
+- 3. zufolge §. 142 bestimmt wird, dass eine neuerliche Beschreibung oder Schätzung nicht stattzufinden habe;
+- 4. dem betreibenden Gläubiger die Vorlage eines Entwurfes der Versteigerungsbedingungen oder eine bezügliche Erklärung zu Protokoll aufgetragen wird;
+- 5. nach §. 158 die Verwaltung der versteigerten Liegenschaft angeordnet wird;
+- 6. die Aufschiebung der Schätzungsvornahme im Sinne des §. 202 verfügt wird;
+- 7. zu den Bewertungen im Meistbotsvertheilungsverfahren Sachverständige beigezogen werden;
+- 8. wegen rechtskräftiger Einstellung oder wegen Durchführung des Versteigerungsverfahrens die Löschung der dieses Verfahren betreffenden bücherlichen Anmerkungen verfügt wird.
+(2) Gegen den Beschluss, durch welchen die Zahl der zur Schätzung beizuziehenden Sachverständigen bestimmt und die Sachverständigen ernannt werden, sowie gegen die während des Versteigerungstermines und während der Vertheilungstagsatzung gefassten und verkündeten Beschlüsse ist ein abgesonderter Recurs nicht zulässig.
+(3) Gegen die Entscheidung über Rekurse, die wider den Verteilungsbeschluß erhoben werden, ist ein weiterer Rekurs nicht deshalb unzulässig, weil das Gericht zweiter Instanz den angefochtenen erstgerichtlichen Beschluß zur Gänze bestätigt hat.
 
 ## § 240
 <!-- {"label":"§ 240","id":"NOR12021163","since":"1975-10-01"} -->
@@ -735,6 +1842,14 @@ Zu den nach §. 120 vom Verwalter aus den Erträgnissen unmittelbar zu berichtig
 - 2. die während der Zwangsverwaltung fällig werdenden und die aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung rückständigen von den Werksbesitzern an die Bruderladen zu leistenden Beiträge;
 - 3. die während der Zwangsverwaltung fällig werdenden und die aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung rückständigen Beträge an Lohn und sonstigen Dienstbezügen der beim Betriebe des Bergbaues verwendeten Personen.
 
+## § 242
+<!-- {"label":"§ 242","id":"NOR12021165","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Zwangsversteigerung.**
+**§. 242.**
+(1) Dem Antrage auf Bewilligung der Zwangsversteigerung sind außer den im §. 133 Abs. 1 Z 1 und 2 bezeichneten urkundlichen Bescheinigungen bergbehördlich oder sonst öffentlich beglaubigte Abschriften der Verleihungsurkunde, der Concession von Hilfsbauen oder der Revierstollenconcession oder beglaubigte Auszüge aus dem Verleihungs- oder Concessionsbuche beizulegen.
+(2) In der Bekanntmachung des Versteigerungstermines ist der Name des Bergwerkes oder Feldes, die Größe des Feldes, die Mineralien, auf deren Aufschluss die Verleihung erfolgt ist, und die dem Werke zunächst gelegene Eisenbahn- oder Schiffahrtsstation anzugeben.
+
 ## § 243
 <!-- {"label":"§ 243","id":"NOR12021166","since":"1898-01-01"} -->
 
@@ -746,6 +1861,23 @@ Die durch bergbehördlich bestätigten Vertrag oder durch Entscheidung der Bergb
 
 **§. 244.**
 Bei Versteigerung von Gegenständen des Bergwerkseigenthums beträgt das geringste zulässige Gebot ein Drittel des der Versteigerung zugrunde gelegten Wertes.
+
+## § 245
+<!-- {"label":"§ 245","id":"NOR12021168","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 245.**
+(1) Wird die Zwangsversteigerung eines außer Betrieb befindlichen und unfahrbaren Bergbaues beantragt, so ist der Betrag der Forderung, zu Gunsten deren Execution geführt wird, der Versteigerung als Ausrufspreis zugrunde zu legen. Die Bestimmungen über die vorläufige Feststellung des Lastenstandes, über das geringste Gebot und über den Widerspruch wegen mangelnder Deckung pfandrechtlich sichergestellter Ansprüche haben in diesem Falle keine Anwendung zu finden.
+(2) Die Bekanntmachung der Versteigerung hat die Mittheilung zu enthalten, dass das zur Versteigerung gelangende Object auch unter dem gleichzeitig bekanntzugebenden Schätzungs- oder Ausrufspreise hintangegeben wird.
+
+## § 246
+<!-- {"label":"§ 246","id":"NOR12021169","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 246.**
+Bei Vertheilung des durch die Versteigerung eines Bergwerkes oder eines anderen Gegenstandes des Bergwerkseigenthums erzielten Erlöses sind vor den im §. 216 Abs. 1 Z 4 bezeichneten Forderungen aus der Masse in der hier bezeichneten Ordnung zu bezahlen:
+- 1. die aus dem letzten Jahre vor dem Tage der Ertheilung des Zuschlages rückständigen Beträge an Lohn und sonstigen Dienstbezügen der beim Betriebe des versteigerten Bergbauobjectes verwendeten Personen;
+- 2. die vom Werksbesitzer auf Grund der bergbehördlich genehmigten Dienstordnung zur Sicherung seiner etwaigen Ansprüche gegen Aufseher und Arbeiter zurückbehaltenen Lohnbeträge;
+- 3. die Forderungen der Bruderladen hinsichtlich der von den Werksbesitzern zu leistenden und der von den Arbeitern zwar entrichteten oder denselben am Lohne abgezogenen, aber nicht in die Casse erlegten oder in derselben abgängigen Beträge;
+- 4. die aus dem letzten Jahre vor dem Tage der Ertheilung des Zuschlages rückständigen Beträge an Erb- und Revierstollengebüren und anderen Beiträgen zu Revieranstalten, an Wasser-, Schacht- und Gestänggebüren und anderen jährlichen Leistungen für eingeräumte Bergbaudienstbarkeiten, sowie an jährlichen Leistungen an den Besitzer der Oberfläche. Sind diese Forderungen, Abgaben und Gebüren länger als ein Jahr rückständig, so sind sie nach den im §. 217 Abs. 1 Z 2 bezeichneten Ansprüchen aus der Vertheilungsmasse zu tilgen.
 
 ## § 247
 <!-- {"label":"§ 247","id":"NOR12021170","since":"1898-01-01"} -->
@@ -779,6 +1911,33 @@ Unpfändbare Sachen.
 §. 250.
 Auf Gegenstände, welche zur Ausübung des Gottesdienstes einer gesetzlich anerkannten Kirche oder Religionsgenossenschaft verwendet werden, sowie auf Kreuzpartikeln und Reliquien, mit Ausnahme ihrer Fassung, kann Execution nicht geführt werden. Bei einer Execution auf die Fassung von Kreuzpartikeln und Reliquien darf die Authentika nicht verletzt werden.
 
+## § 251
+<!-- {"label":"§ 251","id":"NOR12021174","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 251.
+Der Execution sind ferner entzogen:
+- 1. die Kleidungsstücke, die Betten, die Wäsche, das Haus- und Küchengeräthe, insbesondere die Heiz- und Kochöfen, soweit diese Gegenstände für den Verpflichteten und für dessen im gemeinsamen Haushalte mit ihm lebende Familienglieder und Dienstleute unentbehrlich sind sowie Gegenstände, die zum gewöhnlichen Hausrat gehören und im Haushalte des Verpflichteten gebraucht werden, wenn ohneweiters ersichtlich ist, daß durch deren Verwertung nur ein Erlös erzielt werden würde, der zum Werte außer allem Verhältnis steht;
+- 2. die für den Verpflichteten und dessen im gemeinsamen Haushalte mit ihm lebende Familienglieder und Dienstleute auf vierzehn Tage erforderlichen Nahrungs- und Feuerungsmittel;
+- 3. eine Milchkuh oder nach der Wahl des Verpflichteten zwei Ziegen oder drei Schafe nebst den zum Unterhalte und zur Streu bis zur Zeit der nächsten Ernte erforderlichen Futter- und Streuvorräthen, sofern die bezeichneten Thiere für die Ernährung des Verpflichteten und seiner im gemeinsamen Haushalte mit ihm lebenden Familienglieder und Dienstleute unentbehrlich sind;
+- 4. die Unterstützungen an Naturalien, welche dem Verpflichteten im Falle eines Notstandes aus öffentlichen oder privaten Mitteln gewährt wurden;
+- 5. bei Beamten, Geistlichen, Lehrern, Rechtsanwälten, Notaren, Ärzten und Künstlern sowie bei anderen Personen, welche einen geistigen Beruf persönlich ausüben oder sich auf einen solchen vorbereiten, die zur Verwaltung des Dienstes oder Vorbereitung und Ausübung des Berufes erforderlichen Gegenstände sowie die anständige Kleidung, desgleichen bei Personen der bewaffneten Macht und der Gendarmerie alle zur Versehung des Dienstes erforderlichen Gegenstände;
+- 6. bei Handwerkern und Kleingewerbetreibenden, weiters bei Hand- und Fabriksarbeitern und anderen Personen, die aus Handleistungen ihren Erwerb ziehen, sowie bei Hebammen die zur persönlichen Fortsetzung der Erwerbstätigkeit erforderlichen Gegenstände, desgleichen die zur Aufarbeitung bestimmten Rohmaterialien nach Wahl des Verpflichteten bis zum Höchstwerte von 8000 S.
+- 7. bei Personen, deren Geldbezüge durch Gesetz oder Privileg der Execution ganz oder theilweise entzogen sind, derjenige Theilbetrag des vorgefundenen Bargeldes, welcher dem der Execution nicht unterworfenen, auf die Zeit von der Vornahme der Pfändung bis zum nächsten Zahlungstermine des Bezuges entfallenden Einkommen entspricht;
+- 8. bares Geld, welches offenbar aus einer dem Verpflichteten anlässlich eines Nothstandes (Z. 4) aus öffentlichen Mitteln verabfolgten Unterstützung oder aus einem unter gleicher Voraussetzung aus öffentlichen Fonden gewährten rückzahlbaren Vorschusse herrührt;
+- 9. die zum Betriebe einer Apotheke unentbehrlichen Geräthe, Gefäße und Warenvorräthe, unbeschadet der Zulässigkeit der Zwangsverwaltung dieses Betriebes;
+- 10. die Bücher, welche zum Gebrauche des Verpflichteten und seiner im gemeinsamen Haushalte mit ihm lebenden Familienglieder in der Kirche oder Schule bestimmt sind;
+- 11. der Ehering des Verpflichteten, Briefe und andere Schriften des Verpflichteten und die Familienbilder mit Ausnahme der Rahmen;
+- 12. Orden und Ehrenzeichen;
+- 13. künstliche Gliedmaßen, Brillen und andere wegen körperlicher Gebrechen notwendige Hilfsmittel, soweit diese Gegenstände zum Gebrauche des Schuldners und seiner Familie bestimmt sind;
+- 14. die zur Bekämpfung einer Krankheit aus öffentlichen oder privaten Mitteln gewährten Arzneien, Apparate, Nahrungsmittel und sonstigen Gegenstände.
+
+## § 252
+<!-- {"label":"§ 252","id":"NOR12021175","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 252.
+(1) Das auf einer Liegenschaft befindliche Zubehör derselben (§§. 294 bis 297 a. b. G. B.) darf nur mit dieser Liegenschaft selbst in Execution gezogen werden.
+(2) Auf das Bergwerkszubehör und das Zubehör von Schiffen und Flößen findet eine abgesonderte Execution nicht statt.
+
 ## § 253
 <!-- {"label":"§ 253","id":"NOR12021176","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
 
@@ -802,6 +1961,30 @@ Pfändung.
 
 §. 255.
 Auskünfte aus dem Pfändungsregister sind allen Personen zu ertheilen, welche glaubhaft machen, dass sie diese Auskünfte behufs Einleitung eines Rechtsstreites oder einer Execution, zur Geltendmachung von Einwendungen gegen eine bereits eingeleitete Execution oder aus anderen wichtigen Gründen bedürfen.
+
+## § 256
+<!-- {"label":"§ 256","id":"NOR12021180","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 256.**
+(1) Durch die Pfändung erwirbt der betreibende Gläubiger für seine vollstreckbare Forderung ein Pfandrecht an den im Pfändungsprotokolle verzeichneten und beschriebenen körperlichen Sachen.
+(2) Dieses Pfandrecht erlischt, wenn der Antrag auf Bewilligung des Verkaufes (§. 264) nicht innerhalb eines Jahres seit dem Tage der Pfändungsvornahme gestellt und das Verkaufsverfahren gehörig fortgesetzt wird.
+(3) Erfolgt die Pfändung gleichzeitig zu Gunsten mehrerer Gläubiger, so stehen die hiedurch begründeten Pfandrechte im Range einander gleich. Jedem dieser Gläubiger kommt die Stellung eines betreibenden Gläubigers zu.
+
+## § 257
+<!-- {"label":"§ 257","id":"NOR12021181","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 257.**
+(1) Die Pfändung von körperlichen Sachen, welche bereits zu Gunsten einer anderen vollstreckbaren Forderung pfandweise verzeichnet und beschrieben sind, geschieht durch Anmerkung auf dem vorhandenen Pfändungsprotokolle. In der Anmerkung ist der Name des betreibenden Gläubigers, auf dessen Antrag diese weitere Pfändung stattfindet, dessen und seines Vertreters Wohnort und die vollstreckbare Forderung (§. 253 Absatz 2) zu bezeichnen.
+(2) Wird ausschließlich die Pfändung körperlicher Sachen begehrt, die bereits zu Gunsten anderer Gläubiger gepfändet sind, so kann die Anmerkung ohne neuerliche Erhebungen vollzogen werden. Der Beschluss, durch welchen die Pfändung bewilligt wird, ist solchenfalls gleichzeitig mit der im §. 253 letzter Absatz, erwähnten Mittheilung dem Verpflichteten zuzustellen.
+(3) Jedem Gläubiger, zu dessen Gunsten Pfändung stattfindet, kommt die Stellung eines betreibenden Gläubigers zu.
+
+## § 258
+<!-- {"label":"§ 258","id":"NOR12021182","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Geltendmachung von Pfand- und Vorzugsrechten Dritter.**
+**§. 258.**
+(1) Der Pfändung kann ein Dritter, der sich nicht im Besitze der Sache befindet, wegen eines ihm zustehenden Pfand- oder Vorzugsrechtes nicht widersprechen. Er kann jedoch schon vor Fälligkeit der Forderung, für die das Pfand- oder Vorzugsrecht besteht, seinen Anspruch auf vorzugsweise Befriedigung aus dem Erlöse der fraglichen Sache mittels Klage geltend machen. Zur Entscheidung über diese Klage ist vom Beginne des Executionsvollzuges an das Executionsgericht zuständig. Im Falle der Erhebung der Klage wider den betreibenden Gläubiger und den Verpflichteten sind diese als Streitgenossen zu behandeln.
+(2) Wenn die Sache vor rechtskräftiger Entscheidung über die Klage im Executionszuge verkauft wird und der klägerische Anspruch genügend bescheinigt ist, kann auf Antrag vom Gerichte die einstweilige Hinterlegung des Erlöses angeordnet werden.
 
 ## § 259
 <!-- {"label":"§ 259","id":"NOR12021183","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -859,6 +2042,20 @@ Verkauf.
 
 § 264a. Der Verkauf ist, vorbehaltlich der Anwendung der §§ 14, 27 Abs. 1 und 41 Abs. 2, aufzuschieben, wenn zur Hereinbringung derselben Forderung Exekution auf wiederkehrende Geldforderungen geführt wird und deren Erlös voraussichtlich ausreichen wird, die vollstreckbare Forderung samt Nebengebühren im Lauf eines Jahres zu tilgen. Das gilt nicht, wenn Gegenstand des Verkaufs eine der im § 296 genannten Forderungen ist (§§ 317 bis 319).
 
+## § 265
+<!-- {"label":"§ 265","id":"NOR12021190","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 265.**
+(1) Der Verkauf von Wertpapieren, die zu Gunsten des Ärars oder eines Landesfonds als Caution vinculirt oder in Verwahrung erlegt sind, darf erst bewilligt werden, wenn das betreffende Verpflichtungsverhältnis beendet ist und die etwaigen Ersatzansprüche im administrativen Wege festgestellt worden sind.
+(2) Von dieser Feststellung sind alle Personen zu verständigen, die an dem Wertpapiere ein Pfandrecht erworben haben.
+
+## § 266
+<!-- {"label":"§ 266","id":"NOR12021191","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 266.**
+(1) Vor Eintritt der Rechtskraft der Pfändungsbewilligung darf nur dann zum Verkaufe geschritten werden, wenn Sachen gepfändet wurden, die ihrer Beschaffenheit nach bei längerer Aufbewahrung dem Verderben unterliegen, oder wenn die gepfändeten Sachen bei Aufschub des Verkaufes beträchtlich an Wert verlieren würden und der betreibende Gläubiger für alle dem Verpflichteten aus dem früheren Verkaufe entspringenden Nachtheile Sicherheit leistet.
+(2) Vor Leistung der vom Executionsgerichte zu bestimmenden Sicherheit darf der Verkauf nicht stattfinden.
+
 ## § 267
 <!-- {"label":"§ 267","id":"NOR12021192","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
 
@@ -867,11 +2064,29 @@ Verkauf.
 (2) Alle Gläubiger, welchen während der Anhängigkeit eines Verkaufsverfahrens der Verkauf derselben, auch zu ihren Gunsten gepfändeten Sachen bewilligt wird, treten damit dem bereits eingeleiteten Verkaufsverfahren bei und müssen dasselbe in der Lage annehmen, in welcher es sich zur Zeit ihres Beitrittes befindet.
 (3) Die beitretenden Gläubiger haben vom Zeitpunkte ihres Beitrittes an dieselben Rechte, als wenn das Verfahren auf ihren Antrag eingeleitet worden wäre.
 
+## § 268
+<!-- {"label":"§ 268","id":"NOR12021193","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 268.**
+(1) Gepfändete Wertpapiere, welche einen Börsenpreis haben, sind durch Vermittlung eines Handelsmäklers mit möglichster Bedachtnahme auf den jeweiligen Börsenpreis aus freier Hand zu verkaufen.
+(2) Andere Gegenstände, die an dem Orte, wo sie sich befinden, einen Börsen- oder Marktpreis haben, sind mit möglichster Bedachtnahme auf den jeweiligen Börsen- oder Marktpreis durch die Vermittlung eines Handelsmäklers oder in Ermanglung eines solchen durch einen zu Versteigerungen befugten Beamten oder durch das Vollstreckungsorgan aus freier Hand zu verkaufen.
+(3) Besteht für Gegenstände von der Art der gepfändeten Sachen an dem Orte, wo sie sich befinden, kein Börsen- oder Marktpreis, so kann das Executionsgericht auf Antrag nach Einvernehmung des Verpflichteten verfügen, dass die Gegenstände zum Zwecke des Verkaufes aus freier Hand und mit möglichster Bedachtnahme auf den jeweiligen Börsen- oder Marktpreis an einen anderen Ort gesendet werden, an welchem sich eine Börse oder ein Markt für Gegenstände dieser Art befindet, oder dass sie daselbst ohne Übersendung durch Vermittlung eines Handelsmäklers oder eines zu Versteigerungen befugten Beamten mit möglichster Bedachtnahme auf den jeweiligen Börsen- oder Marktpreis aus freier Hand verkauft werden. Die Übersendung geschieht auf Kosten und Gefahr des Verpflichteten.
+(4) Die Übersendung oder die Veräußerung mittels Auftrag an einen Handelsmäkler kann vom Executionsgerichte auf Antrag nach Einvernehmung des Verpflichteten auch dann verfügt werden, wenn sich für Sachen der bezeichneten Art an einem bestimmten anderen Orte bessere Gelegenheit zu einem vortheilhaften Verkaufe aus freier Hand darbietet.
+(5) Bei Bewilligung eines Verkaufes aus freier Hand hat das Executionsgericht auf Antrag den Preis, unter welchem bei der Veräußerung nicht herabgegangen werden darf, und die Zeit zu bestimmen, innerhalb welcher der Verkauf zu bewirken ist. Mangels solcher Preisbestimmung ist in dem Falle, als der Verkauf zum Börsen- oder Marktpreise bewilligt wurde, dem Berichte über den Verkauf ein amtlicher Nachweis über den Börsen- oder Marktpreis des Verkaufstages und über die etwa bezahlte Mäklergebür und sonstigen Auslagen beizuschließen.
+(6) Lautet ein Wertpapier auf Namen, so ist das Vollstreckungsorgan gleichzeitig mit der Verkaufsbewilligung durch das Executionsgericht zu ermächtigen, die Umschreibung auf den Namen des Käufers zu erwirken und alle zum Zwecke der Veräußerung erforderlichen urkundlichen Erklärungen mit Rechtswirksamkeit an Stelle des Verpflichteten abzugeben. Das Executionsgericht kann die Abgabe dieser Erklärungen sich selbst oder dem um die Mitwirkung beim Verkaufe ersuchten Gerichte vorbehalten. Welche besonderen Verfügungen beim Verkaufe von öffentlichen, auf Namen ausgestellten Obligationen zu treffen sind, wird im Verordnungswege bestimmt.
+
 ## § 269
 <!-- {"label":"§ 269","id":"NOR12021194","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
 
 §. 269.
 Die Bestimmung des §. 367 a. b. G. B. über den Eigenthumserwerb an Sachen, die in einer öffentlichen Versteigerung zur Veräußerung gebracht wurden, gilt auch in Ansehung des gemäß §. 268 durch einen Handelsmäkler, durch einen zu Versteigerungen befugten Beamten oder durch das Vollstreckungsorgan aus freier Hand vorgenommenen Verkaufes sowie in Ansehung der Übertragung des Eigentums an den betreibenden Gläubiger (§ 280).
+
+## § 270
+<!-- {"label":"§ 270","id":"NOR12021195","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 270.**
+(1) Alle übrigen gepfändeten Gegenstände sind, sofern sie dem Verkaufe überhaupt unterliegen, öffentlich zu versteigern.
+(2) Auch Gegenstände, deren Verkauf aus freier Hand gemäß §. 268 angeordnet wurde, sind auf Antrag des betreibenden Gläubigers im Wege öffentlicher Versteigerung zu verkaufen, wenn sie innerhalb drei Wochen nach Ertheilung des gerichtlichen Verkaufsauftrages aus freier Hand nicht verkauft werden.
 
 ## § 271
 <!-- {"label":"§ 271","id":"NOR12021196","since":"1925-07-03","amended_by":"BGBl. Nr. 183/1925"} -->
@@ -887,6 +2102,13 @@ Die Bestimmung des §. 367 a. b. G. B. über den Eigenthumserwerb an Sachen, die
 (1) Den Versteigerungstermin bestimmt, sofern nicht das Executionsgericht etwas anderes verfügt, das mit dem Vollzuge des Verkaufes betraute Vollstreckungsorgan. Die Bekanntmachung der Versteigerung hat mittels Edictes zu geschehen. Im Edicte sind nebst der Angabe des Ortes und der Zeit der Versteigerung die zu versteigernden Sachen ihrer Gattung nach zu bezeichnen und zu bemerken, ob und wo dieselben vor der Versteigerung besichtigt werden können.
 (2) Von der Anberaumung des Versteigerungstermines sind der Verpflichtete und die betreibenden Gläubiger durch Zustellung einer Ausfertigung des Edictes zu verständigen. Die Verständigung kann unterbleiben, soweit dem Verpflichteten und den betreibenden Gläubigern der Versteigerungstermin bereits bei der Vornahme der Pfändung bekanntgegeben wurde; die Kenntnisnahme ist zu bestätigen.
 
+## § 273
+<!-- {"label":"§ 273","id":"NOR12021198","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 273.**
+(1) Zwischen der Pfändung und Versteigerung muss eine Frist von mindestens drei Wochen liegen. Eine Abkürzung dieser Frist ist zulässig, wenn Umstände vorliegen, wegen welcher nach §. 266 der Verkauf des Pfandes vor Rechtskraft der Pfändungsbewilligung gestattet werden kann, oder wenn die längere Aufbewahrung des Pfandstückes unverhältnismäßige Kosten verursachen würde.
+(2) Das zur Vornahme der Versteigerung berufene Vollstreckungsorgan hat sich rechtzeitig vor dem Termine von der Zustellung der Versteigerungsbewilligung an die Betheiligten und von der ordnungsmäßigen Bekanntmachung des Versteigerungstermines zu überzeugen und bei wahrgenommenen Mängeln dem Executionsgerichte Anzeige zu erstatten. Das Executionsgericht hat infolge einer solchen Anzeige im Sinne des §. 175 vorzugehen.
+
 ## § 274
 <!-- {"label":"§ 274","id":"NOR12021199","since":"1983-01-01","amended_by":"BGBl. Nr. 652/1982"} -->
 
@@ -895,6 +2117,23 @@ Die Bestimmung des §. 367 a. b. G. B. über den Eigenthumserwerb an Sachen, die
 (2) Für die Kosten einer solchen Versendung gelten die §§ 8 Abs. 1 bis 3 und 16 Abs. 1 und 2 des Auktionshallengesetzes, BGBl. Nr. 181/1962, sinngemäß.
 (3) Im Verordnungswege können besondere Einrichtungen behufs Vornahme der Versteigerungen in öffentlichen Versteigerungslocalen getroffen werden.
 
+## § 275
+<!-- {"label":"§ 275","id":"NOR12021200","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 275.**
+(1) Die Versteigerung wird durch das Vollstreckungsorgan vollzogen. Der Versteigerung ist ein Sachverständiger beizuziehen, welcher die einzelnen zur Versteigerung gelangenden Gegenstände bewertet. Fehlt es an Sachverständigen, die alle zum Verkaufe bestimmten Gegenstände zu bewerten verstehen, so können, falls es sich um größere Mengen oder um Gegenstände größeren Wertes handelt, für die einzelnen Gruppen von Gegenständen verschiedene Sachverständige beigezogen werden. Bei Bewertung von Gold- und Silbersachen ist auch der Metallwert anzugeben.
+(2) Kostbarkeiten, Warenlager und andere Gegenstände, deren Schätzung bei der Versteigerung selbst unthunlich ist, hat das Vollstreckungsorgan schon vor der Versteigerung durch einen Sachverständigen abschätzen zu lassen. In allen anderen Fällen findet eine vorgängige Schätzung nur auf Begehren und Kosten eines Gläubigers statt; den Ersatz dieser Kosten kann der Gläubiger nur insoweit beanspruchen, als durch die vorgängige Schätzung die Aufwendung der Kosten für die Beiziehung eines Sachverständigen zur nachträglich erfolgenden Versteigerung entbehrlich wurde.
+(3) Gelangen lediglich Gegenstände zur Versteigerung, welche bereits im Sinne des vorstehenden Absatzes abgeschätzt sind, so ist die Versteigerung ohne Beiziehung eines Sachverständigen abzuhalten.
+(4) Die Person des Sachverständigen wird vom Executionsgerichte bestimmt.
+
+## § 276
+<!-- {"label":"§ 276","id":"NOR12021201","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 276.**
+(1) Bei der Versteigerung sind die Pfandstücke einzeln oder, wenn größere Mengen gleichartiger Gegenstände zum Verkaufe gelangen, auch partienweise unter Angabe des Schätzungswertes (Ausrufspreis) auszubieten.
+(2) Die Zuziehung eines Ausrufers kann unterbleiben.
+(3) Ein Vadium haben die Bieter nicht zu erlegen.
+
 ## § 277
 <!-- {"label":"§ 277","id":"NOR12021202","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
 
@@ -902,6 +2141,14 @@ Die Bestimmung des §. 367 a. b. G. B. über den Eigenthumserwerb an Sachen, die
 (1) Anbote, die nicht wenigstens die Hälfte des Ausrufspreises erreichen, dürfen bei der Versteigerung nicht berücksichtigt werden. Auf Antrag des betreibenden Gläubigers kann mit Zustimmung der übrigen vom Versteigerungstermin zu verständigenden Gläubiger (§ 56) vom Exekutionsgerichte vor dem Versteigerungstermin auch ein die Hälfte des Ausrufspreises übersteigender Betrag als geringstes Gebot festgestellt werden.
 (2) Gold- und Silbersachen dürfen nicht unter ihrem Metallwerte zugeschlagen werden.
 (3) Das Vollstreckungsorgan, das die Versteigerung leitet, hat den Ausrufspreis und bei Gold- und Silbersachen überdies den Metallwert bekanntzugeben.
+
+## § 278
+<!-- {"label":"§ 278","id":"NOR12021203","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 278.**
+(1) Der Zuschlag an den Meistbietenden erfolgt, wenn ungeachtet einer zweimaligen an die Bieter gerichteten Aufforderung ein höheres Anbot nicht mehr abgegeben wird. Im übrigen haben die Vorschriften der §§. 179, 180 Absatz 1, 3 und 5, und §. 181 Absatz 1 und 3, auch auf die Versteigerung beweglicher Sachen Anwendung zu finden.
+(2) Die zu versteigernden Gegenstände werden nur gegen Barzahlung verkauft und müssen vom Meistbietenden sofort übernommen werden. Der Ersteher hat wegen eines Mangels der veräußerten Sachen keinen Anspruch auf Gewährleistung.
+(3) Hat der Ersteher den Kaufpreis nicht bis zum Schlusse der Versteigerung erlegt, so ist die ihm zugeschlagene Sache im selben Termine neuerlich auszubieten. Der Meistbietende wird bei dieser neuerlichen Versteigerung zu einem Anbote nicht zugelassen; er haftet für einen etwaigen Ausfall, ohne den Mehrerlös beanspruchen zu können. In Bezug auf die Hereinbringung des Ausfalles am Kaufpreise gilt die Bestimmung des §. 155 Absatz 2.
 
 ## § 279
 <!-- {"label":"§ 279","id":"NOR12021204","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -949,6 +2196,15 @@ Verwendung des Verkaufserlöses.
 (3) Die Ausfolgung dieser Beträge an den betreibenden Gläubiger gilt als Zahlung des Verpflichteten.
 (4) Ein etwa verbleibender Rest ist, sofern nicht ein nachfolgender Pfandgläubiger inzwischen darauf gegriffen hat, dem Verpflichteten auszufolgen.
 
+## § 284
+<!-- {"label":"§ 284","id":"NOR12021210","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 284.**
+(1) Begehrt der betreibende Gläubiger den Ersatz von noch nicht gerichtlich festgestellten Executionskosten, so hat er gleichzeitig dem Vollstreckungsorgane das Verzeichnis dieser Kosten vorzulegen. Die bezüglichen Kosten sind in diesem Falle auf Anzeige des Vollstreckungsorganes durch das Executionsgericht zu bestimmen.
+(2) Den nach Angabe des Gläubigers zur Deckung der angesprochenen Kosten erforderlichen Betrag hat das Vollstreckungsorgan zurückzubehalten und in der Gerichtskanzlei zu erlegen. In gleicher Weise ist mit dem Betrage zu verfahren, der vom Vollstreckungsorgan zur Deckung der Versteigerungskosten, einschließlich der für die Abschätzung der versteigerten Gegenstände zu entrichtenden Sachverständigengebüren, zurückbehalten wird.
+(3) Werden die erlegten Summen durch die dem betreibenden Gläubiger gerichtlich zuerkannten Kosten oder durch die gerichtlich bestimmten Versteigerungs- und Schätzungskosten nicht erschöpft, so ist der Restbetrag zur ferneren Befriedigung des betreibenden Gläubigers oder nach voller Tilgung seiner Ansprüche im Sinne des §. 283 Abs. 4 zu verwenden.
+(4) Das Begehren um Kostenersatz muss vom betreibenden Gläubiger bei sonstigem Ausschlusse vor Beendigung des Versteigerungstermines gestellt werden.
+
 ## § 285
 <!-- {"label":"§ 285","id":"NOR12021211","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
 
@@ -966,6 +2222,13 @@ Verwendung des Verkaufserlöses.
 (3) Unbeschadet des Vorranges, den Zölle, Verbrauchs- und andere öffentliche Abgaben und Vermögensstrafen genießen oder der für einzelne Forderungen durch den Bestand eines gesetzlichen oder vertragsmäßigen Pfandrechtes begründet wird, ist für die Bezahlung der oben bezeichneten Forderungen die nach der gerichtlichen Pfändung zu beurtheilende Rangordnung entscheidend.
 (4) In Ansehung der Berichtigung von Zinsen, wiederkehrenden Zahlungen, Process- und Executionskosten sind die in den §§. 216, 217, 218 Absatz 1, und 219 aufgestellten Grundsätze anzuwenden.
 
+## § 287
+<!-- {"label":"§ 287","id":"NOR12021213","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 287.**
+(1) Nach Rechtskraft des Vertheilungsbeschlusses hat das Executionsgericht, soweit nicht betreffs einzelner Posten die Erledigung im Rechtswege abgewartet werden muss, von amtswegen dem Depositen- oder Steueramte die Namen der in Ansehung des Erlöses bezugsberechtigten Personen und die denselben auszufolgenden Beträge anzugeben und die bezugsberechtigten Personen unter Bekanntgabe der ihnen zukommenden Beträge zur Behebung derselben anzuweisen.
+(2) Wenn es zur Vereinfachung dienlich scheint und insbesondere, wenn bei der Vertheilungssatzung von keiner Seite ein Widerspruch erhoben wurde, können diese Verfügungen, vorbehaltlich des Eintrittes der Rechtskraft, schon in dem Vertheilungsbeschlusse getroffen werden.
+
 ## § 288
 <!-- {"label":"§ 288","id":"NOR12021214","since":"1898-01-01"} -->
 
@@ -979,12 +2242,40 @@ Recurs.
 §. 289.
 Gegen Beschlüsse, durch welche die Verwahrung gepfändeter Gegenstände, deren Schätzung vor dem Versteigerungstermine, die Übersendung an einen anderen Ort zum Zwecke des Verkaufes oder die Einbeziehung der gepfändeten Gegenstände in die in Ansehung anderer Pfandstücke bewilligte Versteigerung angeordnet oder ein Verwahrer ernannt wird, ferner gegen den Beschluss, welcher den Versteigerungstermin bestimmt, findet ein Recurs nicht statt.
 
+## § 308
+<!-- {"label":"§ 308","id":"NOR12021257","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Überweisung zur Einziehung.**
+**§. 308.**
+(1) Die Überweisung zur Einziehung ermächtigt den betreibenden Gläubiger, namens des Verpflichteten vom Drittschuldner die Entrichtung des im Überweisungsbeschlusse bezeichneten Betrages nach Maßgabe des Rechtsbestandes der gepfändeten Forderung und des Eintrittes ihrer Fälligkeit zu begehren, den Eintritt der Fälligkeit durch Einmahnung oder Kündigung herbeizuführen, alle zur Erhaltung und Ausübung des Forderungsrechtes nothwendigen Präsentationen, Protesterhebungen, Notificationen und sonstigen Handlungen vorzunehmen, Zahlung zur Befriedigung seines Anspruches und in Anrechnung auf denselben in Empfang zu nehmen, die nicht rechtzeitig und ordnungsmäßig bezahlte Forderung gegen den Drittschuldner in Vertretung des Verpflichteten einzuklagen und das für die überwiesene Forderung begründete Pfandrecht geltend zu machen. Der Überweisungsbeschluss ermächtigt jedoch den betreibenden Gläubiger nicht, auf Rechnung des Verpflichteten über die zur Einziehung überwiesene Forderung Vergleiche zu schließen, dem Drittschuldner seine Schuld zu erlassen oder die Entscheidung über den Rechtsbestand der Forderung Schiedsrichtern zu übertragen.
+(2) Einwendungen, welche aus den zwischen dem betreibenden Gläubiger und dem Drittschuldner bestehenden rechtlichen Beziehungen entspringen, können der vom Gläubiger infolge der Überweisung angestrengten Klage nicht entgegengestellt werden.
+(3) Eine vom Verpflichteten vorgenommene Abtretung der überwiesenen Forderung ist auf die durch die Überweisung begründeten Befugnisse des Gläubigers und insbesondere auf dessen Recht, die Leistung des Forderungsgegenstandes zu begehren, ohne Einfluss.
+
+## § 314
+<!-- {"label":"§ 314","id":"NOR12021263","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Einziehung durch einen Curator.**
+**§. 314.**
+(1) Wenn die Überweisung zur Einziehung nicht stattfinden kann, weil keiner der betreibenden Gläubiger die nach §. 304 geforderte Sicherheit leistet, oder wenn die Überweisung wegen Verweigerung der im §. 306 bestimmten Sicherheit wieder aufgehoben werden muss, ist vom Executionsgerichte auf Antrag zur Einziehung der gepfändeten Forderung ein Curator zu bestellen.
+(2) Von amtswegen oder auf Antrag kann ferner zur Einziehung der Forderung ein Curator bestellt werden, wenn dieselbe Forderung nach Theilbeträgen verschiedenen Gläubigern zur Einziehung überwiesen wird und sich diese über die Bestellung eines gemeinsamen Bevollmächtigten nicht einigen.
+
 ## § 316
 <!-- {"label":"§ 316","id":"NOR12021265","since":"1898-01-01"} -->
 
 **Überweisung an Zahlungsstatt.**
 **§. 316.**
 Durch die Überweisung der gepfändeten Forderung an Zahlungsstatt geht die Forderung im Umfange dieser Überweisung auf den betreibenden Gläubiger mit der Wirkung einer vom Verpflichteten vorgenommenen entgeltlichen Abtretung über. Vorbehaltlich der dem Verpflichteten nach den Vorschriften des bürgerlichen Rechtes obliegenden Haftung (§. 1397 ff. a. b. G. B.) ist der Gläubiger mit der Überweisung in Betreff seiner Forderung als befriedigt anzusehen.
+
+## § 317
+<!-- {"label":"§ 317","id":"NOR12021266","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Anderweitige Verwertung.**
+**§. 317**
+(1) An Stelle der Überweisung kann das Executionsgericht auf Antrag eines Gläubigers, zu dessen Gunsten die Forderung gepfändet wurde, eine andere Art der Verwertung anordnen:
+- 1. wenn die Einziehung der gepfändeten Forderung wegen ihrer Abhängigkeit von einer, im Wege der Executionsführung nach §. 309 nicht zu beschaffenden Gegenleistung des Verpflichteten mit Schwierigkeiten verbunden ist;
+- 2. wenn die Fälligkeit der gepfändeten Forderung durch eine dem Drittschuldner zustehende Kündigung bedingt oder für die dem Verpflichteten vorbehaltene Kündigung eine mehr als halbjährige Kündigungsfrist vereinbart ist oder überhaupt die Forderung erst nach Ablauf eines halben Jahres von der Pfändung an fällig wird;
+- 3. wenn nach erfolgter Überweisung zur Einziehung der Versuch der Einziehung der Forderung aus anderen Gründen als wegen Zahlungsunfähigkeit des Drittschuldners, wegen rechtskräftiger gerichtlicher Aberkennung der Forderung oder wegen Verzichtleistung des zur Einziehung ermächtigten Gläubigers (§. 311) nicht zum Ziele geführt hat, oder wenn sich einer der in Z 1 und 2 angeführten Umstände erst nach erfolgter Überweisung ergibt.
+(2) Vor Beschlussfassung über den Antrag sind die übrigen Gläubiger, welche an der Forderung ein Pfandrecht erworben haben, und, wenn es ohne erhebliche Verzögerung geschehen kann, der Verpflichtete einzuvernehmen. Wird dem Antrage Folge gegeben, so ist ein früher ergangener Überweisungsbeschluss unter Verständigung des Drittschuldners und sämmtlicher übrigen Betheiligten aufzuheben.
 
 ## § 320
 <!-- {"label":"§ 320","id":"NOR12021270","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
@@ -1003,6 +2294,23 @@ Durch die Überweisung der gepfändeten Forderung an Zahlungsstatt geht die Ford
 **§. 326.**
 Eine Überweisung des gepfändeten Anspruches an Zahlungsstatt ist nicht zulässig.
 
+## § 327
+<!-- {"label":"§ 327","id":"NOR12021277","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 327.**
+(1) Wurde ein Anspruch auf Herausgabe oder Leistung von beweglichen körperlichen Sachen zur Einziehung überwiesen, so hat der Drittschuldner nach Fälligkeit des Anspruches die Sache dem ihm vom Gerichte bezeichneten Vollstreckungsorgane herauszugeben. Soll die Sache nicht im Sprengel des Executionsgerichtes geleistet werden, so ist das Vollstreckungsorgan auf Ersuchen des Executionsgerichtes von dem Bezirksgerichte zu bestimmen, in dessen Sprengel die Sache herausgegeben oder geleistet werden muss.
+(2) Auf die Verwertung der geleisteten Sache finden die Bestimmungen über den Verkauf gepfändeter beweglicher Sachen Anwendung.
+(3) Wenn die Sache vom Drittschuldner nicht im Sprengel des Executionsgerichtes herausgegeben oder geleistet wurde, so ist sie zur Durchführung des Verkaufs- und Vertheilungsverfahrens an das Executionsgericht zu übersenden. Würde eine solche Übersendung erhebliche Kosten oder Schwierigkeiten verursachen, ohne besondere Vortheile zu versprechen, oder würde die Übersendung aus anderen Gründen unausführbar oder unzweckmäßig erscheinen, so hat das Bezirksgericht, in dessen Sprengel die Sache geleistet wurde, auf Antrag oder von amtswegen das Verkaufs- und Vertheilungsverfahren durchzuführen. Hievon ist das Executionsgericht sogleich zu verständigen.
+(4) Die vollstreckbare Geldforderung des betreibenden Gläubigers und die Geldforderungen der übrigen Gläubiger, die an demselben Anspruche ein Pfandrecht erworben haben, sind aus dem Verkaufserlöse nach Vorschrift der §§. 283 bis 287 zu befriedigen.
+
+## § 328
+<!-- {"label":"§ 328","id":"NOR12021278","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 328.**
+(1) Bei Überweisung eines Anspruches des Verpflichteten, der auf Leistung einer unbeweglichen Sache gerichtet ist, muss diese nach Eintritt der Fälligkeit des Anspruches vom Drittschuldner einem auf Antrag des betreibenden Gläubigers vom Gerichte zu bestellenden Verwalter übergeben werden. Ist die Sache nicht im Sprengel des Executionsgerichtes gelegen, so ist der Verwalter auf Ersuchen des Executionsgerichtes vom Bezirksgerichte zu ernennen, in dessen Sprengel sich die Sache befindet.
+(2) Behufs Befriedigung seiner vollstreckbaren Geldforderung hat der betreibende Gläubiger auf die dem Verwalter übergebene Sache nach den für die Execution auf unbewegliches Vermögen erlassenen Vorschriften durch Zwangsverwaltung oder Zwangsversteigerung Execution zu führen, ohne dass es bei der Zwangsversteigerung einer bücherlichen Eintragung des Verpflichteten bedarf; wenn der betreibende Gläubiger die Zwangsverwaltung erwirkt, kann sowohl er, wie der Verwalter die bücherliche Eintragung des Eigenthumsrechtes des Verpflichteten ansuchen. Für die Bewilligung und Durchführung dieser Execution ist das Bezirksgericht zuständig, in dessen Sprengel sich die Sache befindet.
+(3) Unterlässt es der betreibende Gläubiger, innerhalb eines Monates nach Übergabe der Sache an den Verwalter die zur Einleitung der Zwangsverwaltung oder Zwangsversteigerung erforderlichen Anträge zu stellen, so ist die Execution von amtswegen einzustellen.
+
 ## § 329
 <!-- {"label":"§ 329","id":"NOR12021279","since":"1898-01-01"} -->
 
@@ -1016,6 +2324,44 @@ Die Bestimmung des §. 307 gilt auch in Bezug auf Ansprüche auf Herausgabe und 
 **Execution auf andere Vermögensrechte.**
 **Der Execution entzogene Rechte.**
 § 330. Der Anspruch auf Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse (§§ 81 bis 96 Ehegesetz) ist, soweit er nicht durch Vertrag oder Vergleich anerkannt oder gerichtlich geltend gemacht worden ist, der Pfändung nicht unterworfen.
+
+## § 331
+<!-- {"label":"§ 331","id":"NOR12021281","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Pfändung.**
+**§. 331.**
+(1) Zum Zwecke der Execution auf Vermögensrechte des Verpflichteten, welche nicht zu den Forderungen gehören, hat das die Execution bewilligende Gericht, falls auch nicht die Vorschriften über die Execution auf unbewegliches Vermögen zur Anwendung zu kommen haben (§§. 240 ff., 248), auf Antrag des betreibenden Gläubigers an den Verpflichteten das Gebot zu erlassen, sich jeder Verfügung über das Recht zu enthalten (Pfändung). Ist kraft dieses Rechtes eine bestimmte Person zu Leistungen verpflichtet, so ist die Pfändung erst dann als bewirkt anzusehen, wenn auch dieser dritten Person das gerichtliche Verbot, an den Verpflichteten zu leisten, zugestellt wurde. Insoweit es nach der Natur der Sache thunlich ist, kann auch die pfandweise Beschreibung des in Execution gezogenen Rechtes (§. 253) vorgenommen werden.
+(2) Die Art der Verwertung des Rechtes hat das Executionsgericht auf Antrag des betreibenden Gläubigers nach Einvernehmung des Verpflichteten und aller Gläubiger, zu deren Gunsten Pfändung erfolgte, zu bestimmen.
+
+## § 332
+<!-- {"label":"§ 332","id":"NOR12021282","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Verwertung.**
+**§. 332.**
+(1) Der Verkauf eines veräußerlichen Rechtes im Wege der öffentlichen Versteigerung darf vom Gerichte nur dann bewilligt werden, wenn eine andere Verwertung überhaupt nicht oder nur mit unverhältnismäßig großem Kostenaufwande ausführbar ist.
+(2) Der Verkauf hat nach den Bestimmungen über den Verkauf gepfändeter beweglicher Sachen, die Vertheilung des Erlöses unter sinngemäßer Anwendung der Vorschriften der §§. 283 bis 287 zu geschehen.
+
+## § 333
+<!-- {"label":"§ 333","id":"NOR12021283","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 333.**
+(1) Hat der Verpflichtete kraft des gepfändeten Rechtes die Ausfolgung einer Vermögensmasse oder die Theilung derselben und die Ausscheidung des ihm gebürenden Antheiles zu beanspruchen, so kann das Executionsgericht den betreibenden Gläubiger auf Antrag ermächtigen, dieses Recht des Verpflichteten in dessen Namen geltend zu machen und zu diesem Zwecke nach Maßgabe der Vorschriften des bürgerlichen Rechtes die Theilung oder die Einleitung des Auseinandersetzungsverfahrens zu begehren, Kündigungen vorzunehmen und die sonst zur Ausübung und Nutzbarmachung des gepfändeten Rechtes erforderlichen Erklärungen wirksam für den Verpflichteten abzugeben. Diese Ermächtigung gewährt dem Gläubiger auch die Befugnis zur Einklagung des gepfändeten Rechtes, sowie einzelner aus demselben hervorgehender Ansprüche (§. 308).
+(2) Das auf diese Weise herangezogene Vermögen ist nach Beschaffenheit seiner verschiedenen Bestandtheile im Wege einer der in diesem Gesetze zugelassenen Executionsarten zur Befriedigung des betreibenden Gläubigers zu verwenden. Für die Bewilligung dieser Executionen ist das Gericht zuständig, bei welchem der betreibende Gläubiger in erster Instanz den Antrag zu stellen hatte, ihn zur Geltendmachung des gepfändeten Rechtes zu ermächtigen.
+
+## § 334
+<!-- {"label":"§ 334","id":"NOR12021284","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 334.**
+(1) Bei Rechten, welche den wiederholten Bezug von Früchten oder eine andere zu Gunsten des betreibenden Gläubigers verwertbare Benützung beweglicher oder unbeweglicher Sachen gewähren, bei Gewerbeberechtigungen, Industrieprivilegien, bei Jagd- und Fischereirechten, Freischurfberechtigungen u. ä. kann vom Executionsgerichte auf Antrag des betreibenden Gläubigers Zwangsverwaltung bewilligt und angeordnet werden.
+(2) Auf deren Einleitung, Vollziehung und Einstellung sind die Bestimmungen über die Zwangsverwaltung von Liegenschaften mit den in den §§. 335 bis 339 angegebenen Abweichungen sinngemäß anzuwenden.
+(3) Von der Bewilligung der Zwangsverwaltung von Freischurfberechtigungen ist das zuständige Revierbergamt zu verständigen.
+
+## § 335
+<!-- {"label":"§ 335","id":"NOR12021285","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 335.**
+(1) Wenn zur Ausübung des gepfändeten Rechtes der Gebrauch oder die Benützung bestimmter beweglicher oder unbeweglicher Sachen gehört, stehen die in den §§. 99 bis 130 dem Executionsgerichte zugetheilten Befugnisse und Obliegenheiten demjenigen Bezirksgerichte zu, in dessen Sprengel die betreffende Sache, und zwar bei beweglichen Sachen zur Zeit der Bewilligung der Zwangsverwaltung gelegen ist.
+(2) In allen übrigen Fällen tritt an Stelle der gerichtlichen Übergabe der Sache die gerichtliche Ermächtigung des Verwalters zur Ausübung des gepfändeten Rechtes.
 
 ## § 336
 <!-- {"label":"§ 336","id":"NOR12021286","since":"1898-01-01"} -->
@@ -1041,11 +2387,73 @@ Bei Freischurfberechtigungen hat der Zwangsverwalter alles zur Erhaltung des Fre
 **§. 339.**
 Die Zwangsverwaltung endet mit Ablauf der Zeit, auf welche das gepfändete Recht des Verpflichteten eingeschränkt ist.
 
+## § 340
+<!-- {"label":"§ 340","id":"NOR12021290","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 340.**
+(1) Sofern dies zur Vermeidung bedeutender Verwaltungskosten oder aus anderen Gründen vortheilhafter erscheint, kann auf Antrag anstatt der Zwangsverwaltung die Verwertung durch Verpachtung angeordnet werden.
+(2) Die Verpachtung kann im Wege der öffentlichen Versteigerung an den Meistbietenden erfolgen. In Bezug auf die Versteigerung sind die Bestimmungen über die Versteigerung gepfändeter beweglicher Sachen sinngemäß anzuwenden; die Vertheilung der zu Gericht zu erlegenden Pachtzinsraten hat nach den Vorschriften über die Vertheilung der bei einer Zwangsverwaltung sich ergebenden Ertragsüberschüsse zu geschehen.
+
+## § 341
+<!-- {"label":"§ 341","id":"NOR12021291","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Besondere Bestimmungen über die Execution auf gewerbliche Unternehmungen, Fabriksetablissements u. s. w.**
+**§. 341.**
+(1) Auf gewerbliche Unternehmungen, Fabriksetablissements, Handelsbetriebe und ähnliche wirtschaftliche Unternehmungen kann die Execution auf Antrag durch Zwangsverwaltung (§. 334) oder durch Verpachtung (§. 340) geführt werden. Bei handwerksmäßigen und bei solchen concessionirten Gewerben, zu deren Antritt eine besondere Befähigung erforderlich ist, findet die Execution durch Zwangsverwaltung oder Verpachtung nicht statt, wenn das Gewerbe vom Gewerbeinhaber allein oder mit höchstens vier Hilfsarbeitern ausgeübt wird.
+(2) Bedarf die Ausübung des Gewerbes oder der Betrieb eines anderen Unternehmens durch einen Stellvertreter nach den darüber bestehenden Vorschriften der Genehmigung der Verwaltungsbehörden und soll infolge der Bewilligung der Zwangsverwaltung die Geschäftsführung auf den Verwalter selbst übergehen, so ist der Beschluss des Executionsgerichtes, durch welchen der Verwalter ernannt wird, vor Zustellung an die Betheiligten der zuständigen Verwaltungsbehörde zur Genehmigung vorzulegen.
+(3) Gleiches gilt hinsichtlich des über die Verpachtung eines Gewerbes ergehenden Beschlusses, insoferne für die Verpachtung die Einholung der Genehmigung der Verwaltungsbehörde vorgeschrieben ist.
+
+## § 343
+<!-- {"label":"§ 343","id":"NOR12021293","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 343.**
+(1) Der Verwalter, der durch das Vollstreckungsorgan in das zu verwaltende Unternehmen einzuführen ist, gilt kraft seiner Bestellung zu allen Geschäften und Rechtshandlungen ermächtigt, welche der Betrieb eines Unternehmens von der Art des zu verwaltenden gewöhnlich mit sich bringt.
+(2) Der Verwalter ist insbesondere zum Widerrufe einer vom Verpflichteten für den Betrieb des in Verwaltung gezogenen Unternehmens ertheilten Procura oder Handelsvollmacht berechtigt. Ferner ist er zur Empfangnahme der als Wertsendungen bezeichneten Postsendungen befugt, welche an die verwaltete Unternehmung (Fabriksetablissement, Handelsbetrieb) gerichtet sind.
+(3) Inwieweit die dem Inhaber des Unternehmens in gewerberechtlicher Beziehung zukommenden Befugnisse und Obliegenheiten auf den Verwalter übergehen, bestimmt sich nach den Vorschriften der Gewerbeordnung.
+
 ## § 344
 <!-- {"label":"§ 344","id":"NOR12021294","since":"1898-01-01"} -->
 
 **§. 344.**
 Bei Zwangsverwaltung von gewerblichen Unternehmungen, Fabriksetablissements, Handelsbetrieben und ähnlichen wirtschaftlichen Unternehmungen hat der Verwalter die während der Zwangsverwaltung fällig werdenden und die aus dem letzten Jahre vor deren Bewilligung rückständigen Beträge an Lohn, Kostgeld und anderen Dienstbezügen der beim Betriebe des verwalteten Unternehmens verwendeten Personen aus den Erträgnissen ohne weiteres Verfahren zu berichtigen.
+
+## § 345
+<!-- {"label":"§ 345","id":"NOR12021295","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Recurs.**
+**§. 345.**
+(1) Ein Recurs ist unstatthaft gegen Beschlüsse, welche:
+- 1. dem Verpflichteten nach bewilligter Pfändung die Verfügung über das gepfändete Recht und das für die gepfändete Forderung bestellte Pfand untersagen (§§. 294, 331);
+- 2. dem Drittschuldner die Abgabe einer Erklärung nach §. 301 auftragen;
+- 3. dem betreibenden Gläubiger gemäß §§. 304 und 306 die Leistung einer Sicherheit auftragen;
+- 4. behufs Einziehung einer überwiesenen Forderung gemäß §§. 297, 310 und 314 einen Curator bestellen;
+- 5. im Falle des §. 327 die Durchführung des Verkaufs- und Vertheilungsverfahrens vor dem Bezirksgerichte des Leistungsortes anordnen;
+- 6. die Anmerkung und Verlautbarung einer bewilligten Zwangsverwaltung verfügen.
+(2) In Betreff der Beschlüsse, durch welche die Verwahrung von Gegenständen angeordnet oder ein Verwahrer ernannt wird, gelten die Bestimmungen des §. 289.
+
+## § 346
+<!-- {"label":"§ 346","id":"NOR12021296","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Dritter Abschnitt.**
+**Execution zur Erwirkung von Handlungen oder Unterlassungen.**
+**Herausgabe oder Leistung von beweglichen Sachen.**
+**§. 346.**
+(1) Hat der Verpflichtete bestimmte bewegliche Sachen oder bewegliche Sachen bestimmter Gattung zu übergeben und befinden sich diese in seiner Gewahrsame, so sind sie infolge Auftrages des Executionsgerichtes vom Vollstreckungsorgane dem Verpflichteten wegzunehmen und dem betreibenden Gläubiger gegen Empfangsbestätigung einzuhändigen.
+(2) Diese Vorschrift findet auch Anwendung, wenn der Verpflichtete Wertpapiere oder eine bestimmte Quantität von vertretbaren Sachen zu leisten hat.
+
+## § 347
+<!-- {"label":"§ 347","id":"NOR12021297","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 347.**
+(1) In derselben Weise kann die Execution zu Gunsten eines auf Übergabe beweglicher Sachen gerichteten Anspruches geführt werden, wenn sich die herauszugebenden Sachen in der Gewahrsame eines zu ihrer Ausfolgung bereiten Dritten befinden.
+(2) Wird von dem Dritten die Herausgabe der Sachen verweigert, so kann der betreibende Gläubiger beim Executionsgerichte beantragen, dass ihm der wider den Inhaber der Sachen bestehende Anspruch des Verpflichteten auf Herausgabe der Sachen überwiesen werde. Auf diese Überweisung haben die für die Überweisung von Geldforderungen zur Einziehung erlassenen Vorschriften entsprechend Anwendung zu finden.
+
+## § 348
+<!-- {"label":"§ 348","id":"NOR12021298","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 348.**
+(1) Betreffs solcher Sachen, welche ihrer Beschaffenheit nach eine körperliche Übergabe nicht zulassen, hat das Vollstreckungsorgan nach Maßgabe der Bestimmungen des §. 427 a. b. G. B. vorzugehen. Die hiernach dem betreibenden Gläubiger einzuhändigenden Urkunden und Werkzeuge hat das Vollstreckungsorgan dem Verpflichteten wegzunehmen.
+(2) Auf den im Sinne des §. 427 a. b. G. B. dem betreibenden Gläubiger vom Vollstreckungsorgane zu übergebenden Urkunden hat letzteres anzumerken, dass die Übergabe behufs Vollstreckung des bestimmt zu bezeichnenden Anspruches erfolgt sei. Die nach Vorschrift des bürgerlichen Rechtes zum Zwecke der Übertragung sonst noch erforderlichen urkundlichen Erklärungen sind vom Executionsgerichte oder auf Grund der Ermächtigung des Executionsgerichtes vom Vollstreckungsorgane abzugeben.
 
 ## § 349
 <!-- {"label":"§ 349","id":"NOR12021299","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -1069,10 +2477,26 @@ Bei Zwangsverwaltung von gewerblichen Unternehmungen, Fabriksetablissements, Han
 (6) Soll nebst der bücherlichen Begründung des Rechtes die Übergabe der Liegenschaft an den betreibenden Gläubiger oder dessen Einführung in den Besitz des Rechtes stattfinden, so ist zugleich gemäß §. 349 vorzugehen.
 (Anm.: Abs. 7 gegenstandslos)
 
+## § 351
+<!-- {"label":"§ 351","id":"NOR12021301","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Aufhebung einer Gemeinschaft und Grenzberichtigung.**
+**§. 351.**
+(1) Die durch einen vollstreckbaren Titel angeordnete körperliche Theilung einer gemeinschaftlichen unbeweglichen Sache, die in gleicher Weise angeordnete Erbtheilung oder Theilung einer anderen Vermögensmasse und die durch einen vollstreckbaren Titel angeordnete Berichtigung einer streitigen Grenze sind durch einen richterlichen Beamten des Executionsgerichtes, mit entsprechender Bedachtnahme auf die Vorschriften der §§. 841 bis 853 a. b. G. B. unter Zuziehung der Betheiligten auszuführen.
+(2) Die im Theilungs- und Grenzberichtigungsverfahren ergehenden Beschlüsse des Richters können mit Ausnahme des Beschlusses, wodurch die Theilung oder der Grenzlauf endgiltig bestimmt werden, mittels Recurs nicht angefochten werden.
+
 ## § 352a
 <!-- {"label":"§ 352a","id":"NOR12021303","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
 § 352a. Im Teilungsverfahren nach den §§ 351 oder 352 ist der § 74 nicht anzuwenden. Die entstandenen Barauslagen sind auf die Parteien im Verhältnis ihrer Miteigentumsanteile aufzuteilen; Barauslagen, die eine Partei in einem darüberhinausgehenden Ausmaß vorläufig bestritten hat, sind ihr, soweit sie zur Rechtsverwirklichung notwendig waren, auf ihr Verlangen zu erstatten.
+
+## § 353
+<!-- {"label":"§ 353","id":"NOR12021304","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Erwirkung von anderen Handlungen.**
+**§. 353.**
+(1) Wenn der Verpflichtete eine Handlung vorzunehmen hat, deren Vornahme durch einen Dritten erfolgen kann, ist der betreibende Gläubiger auf Antrag von dem die Execution bewilligenden Gerichte zu ermächtigen, die Handlung auf Kosten des Verpflichteten vornehmen zu lassen.
+(2) Der betreibende Gläubiger kann zugleich beantragen, dem Verpflichteten die Vorauszahlung der Kosten aufzutragen, welche durch die Vornahme der Handlung entstehen werden. Der diesem Antrage stattgebende Beschluss ist in das Vermögen des Verpflichteten vollstreckbar.
 
 ## § 354
 <!-- {"label":"§ 354","id":"NOR12021305","since":"1980-04-01","amended_by":"BGBl. Nr. 120/1980"} -->
@@ -1090,6 +2514,13 @@ Erwirkung von Duldungen und Unterlassungen.
 (2) Auf Antrag des betreibenden Gläubigers kann dem Verpflichteten vom Executionsgerichte die Bestellung einer Sicherheit für den durch ferneres Zuwiderhandeln entstehenden Schaden aufgetragen werden. Hiebei ist die Höhe und Art der zu leistenden Sicherheit, sowie die Zeit zu bestimmen, für welche sie zu haften hat. In Ansehung der Vollstreckung dieses Beschlusses gelten die Bestimmungen des §. 353 Absatz 2.
 (3) (Anm.: Aufgehoben durch Art. II Z 4, BGBl. Nr. 120/1980)
 
+## § 356
+<!-- {"label":"§ 356","id":"NOR12021307","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 356.**
+(1) Wurde im Falle des §. 355 durch das Verhalten des Verpflichteten eine dem Rechte des betreibenden Gläubigers widerstreitende Veränderung herbeigeführt, so hat das Executionsgericht den betreibenden Gläubiger auf Antrag zu ermächtigen, den früheren Zustand auf Gefahr und Kosten des Verpflichteten wieder herstellen zu lassen.
+(2) Der Beschluß, durch den die Kosten dieser Wiederherstellung bestimmt werden, ist in das Vermögen des Verpflichteten vollstreckbar.
+
 ## § 357
 <!-- {"label":"§ 357","id":"NOR12021308","since":"1898-01-01"} -->
 
@@ -1102,17 +2533,64 @@ Leistet der Verpflichtete gegen die Vornahme einer Handlung, die er nach Inhalt 
 §. 358.
 Vor Erlassung der in den §§ 353 bis 357 angeführten gerichtlichen Entscheidungen und Verfügungen kann, sofern nicht Gefahr am Verzuge ist, der Verpflichtete einvernommen werden.
 
+## § 359
+<!-- {"label":"§ 359","id":"NOR12021310","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+Geldstrafen.
+§ 359. (1) Die Geldstrafe darf je Antrag 80 000 S nicht übersteigen.
+(2) Ist die Geldstrafe zu Unrecht verhängt worden oder fällt die Pflicht zu ihrer Zahlung nachträglich weg, so ist der erhaltene Betrag dem Verpflichteten zurückzuzahlen. Über die Rückzahlungspflicht hat auf Antrag des Verpflichteten das Exekutionsgericht durch Beschluß zu entscheiden.
+(3) Die zur Erwirkung von Handlungen, Duldungen oder Unterlassungen verhängten Geldstrafen sind unter Vorbehalt einer Rückzahlungspflicht nach Abs. 2 vom Exekutionsgericht dem Träger der Sozialhilfe zu überweisen, der für den Ort zuständig ist, in dem der Verpflichtete seinen gewöhnlichen Aufenthalt hat; falls aber der Verpflichtete im Inland keinen gewöhnlichen Aufenthalt hat, ist der Ort maßgebend, an dem das Exekutionsgericht seinen Sitz hat. Bekämpft der Verpflichtete die Exekution durch einen Rechtsbehelf, bevor die Geldstrafe dem Träger der Sozialhilfe überwiesen worden ist, so ist sie erst nach rechtskräftiger Entscheidung über diesen Rechtsbehelf zu überweisen.
+
+## § 360
+<!-- {"label":"§ 360","id":"NOR12021311","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Haft.**
+**§. 360.**
+(1) Die Haft wird durch Anhaltung in einem hiezu bestimmten (öffentlichen) Haftlocale vollzogen. Dieses muss von den Räumen gesondert sein, die zum Strafvollzuge, sowie zur Anhaltung der Personen verwendet werden, wider welche die Untersuchungshaft verhängt ist.
+(2) Die Verhaftung wird auf Grund eines vom Executionsgerichte ertheilten Haftbefehles, in welchem insbesondere der Grund der Verhaftung zu bezeichnen ist, durch das Vollstreckungsorgan vorgenommen. Der Haftbefehl muss dem Verpflichteten bei der Verhaftung zugestellt werden.
+
 ## § 361
 <!-- {"label":"§ 361","id":"NOR12021312","since":"1980-04-01","amended_by":"BGBl. Nr. 120/1980"} -->
 
 **§. 361.**
 Die Haft darf nur verhängt werden, wenn der maßgebliche Sachverhalt bewiesen ist (§ 55 Abs. 2); sie darf in jeder einzelnen Strafverfügung nicht für länger als für die Dauer von zwei Monaten verhängt werden. Nach Ablauf der in der Strafverfügung angegebenen Haftzeit ist der Verpflichtete von amtswegen aus der Haft zu entlassen.
 
+## § 362
+<!-- {"label":"§ 362","id":"NOR12021313","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 362.**
+(1) Von der Verhängung der Haft gegen eine in einem öffentlichen Amte oder Dienste stehende Person oder gegen den Bediensteten einer dem öffentlichen Verkehre dienenden Unternehmung ist dem unmittelbar Vorgesetzten dieser Person oder der vorgesetzten Dienstbehörde gleichzeitig mit der Verhaftung Anzeige zu machen.
+(2) Muss zur Wahrung der öffentlichen Sicherheit oder anderer öffentlicher Interessen eine Stellvertretung während der Anhaltung eintreten, so darf die Verhaftung erst dann erfolgen, wenn für die Stellvertretung Vorsorge getroffen ist. Das hiezu Erforderliche ist von dem Vorgesetzten des Verpflichteten ohne Verzug nach empfangener Verständigung von dem Haftbeschlusse zu verfügen.
+
 ## § 365
 <!-- {"label":"§ 365","id":"NOR12021316","since":"1898-01-01"} -->
 
 **§. 365.**
 Die Haft kann nicht vollzogen werden, so lange durch sie die Gesundheit des Verpflichteten einer nahen und erheblichen Gefahr ausgesetzt würde. Sie ist von amtswegen aufzuheben, wenn sich nach ihrem Beginne solche Gefahren einstellen.
+
+## § 367
+<!-- {"label":"§ 367","id":"NOR12021318","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Abgabe einer Willenserklärung.**
+**§. 367.**
+(1) Wenn der Verpflichtete nach Inhalt des Executionstitels eine Willenserklärung abzugeben hat, gilt diese Erklärung als abgegeben, sobald das Urtheil die Rechtskraft erlangt hat oder ein anderer Executionstitel gleichen Inhaltes zum Antrage auf Executionsbewilligung berechtigt.
+(2) Insoferne die Verpflichtung zur Abgabe der Willenserklärung von einer Gegenleistung abhängig ist, tritt die im Absatze 1 bezeichnete Rechtsfolge erst mit Bewirkung der Gegenleistung seitens des betreibenden Gläubigers ein.
+
+## § 368
+<!-- {"label":"§ 368","id":"NOR12021319","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Interesse.**
+**§. 368.**
+(1) Durch die Bestimmungen dieses Abschnittes wird der Anspruch des betreibenden Gläubigers auf Leistung des Interesses wegen Nichterfüllung der dem Verpflichteten obliegenden Verbindlichkeit oder auf Ersatz des dadurch verursachten Schadens nicht berührt.
+(2) Diese Ansprüche können jederzeit unter Verzicht auf die Fortsetzung des eingeleiteten Executionsverfahrens oder nach fruchtloser Durchführung desselben, nach Wahl des betreibenden Gläubigers bei dem sonst hiefür zuständigen Gerichte oder bei dem Executionsgerichte mittels Klage geltend gemacht werden.
+
+## § 369
+<!-- {"label":"§ 369","id":"NOR12021320","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Kosten der Execution.**
+**§. 369.**
+(1) Die Bewilligung der Execution zum Zwecke der Verwirklichung von Ansprüchen auf Herausgabe oder Überlassung von Sachen, auf Handlungen oder Unterlassungen, schließt die Bewilligung der Execution zu Gunsten der dem betreibenden Gläubiger durch das Executionsverfahren erwachsenden Kosten in sich.
+(2) Der betreibende Gläubiger hat das zur Deckung der Kosten zu verwendende Vermögen des Verpflichteten sowie die deshalb anzuwendenden Executionsmittel im Sinne des §. 54 schon in dem ersten Antrage auf Executionsbewilligung zu bezeichnen.
 
 ## § 370
 <!-- {"label":"§ 370","id":"NOR12021321","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -1145,6 +2623,14 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 
 § 373. Exekutionshandlungen zur Sicherung von Geldforderungen sind auf Grund eines Versäumungsurteils, gegen das Widerspruch nach den §§ 397a, 398, 442a ZPO erhoben worden ist, auch dann zu bewilligen, wenn das Versäumungsurteil zwar infolge des Widerspruchs aufgehoben, aber die Geldforderung dem Gläubiger noch nicht aberkannt oder deren Erlöschung noch nicht festgestellt worden ist.
 
+## § 374
+<!-- {"label":"§ 374","id":"NOR12021326","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 374.**
+(1) Zur Sicherung von Geldforderungen kann nur die Pfändung von Gegenständen des beweglichen Vermögens, die bücherliche Vormerkung des Pfandrechtes auf Liegenschaften oder daran haftenden Rechten, die Zwangsverwaltung oder, wenn eine Forderung des Verpflichteten gepfändet wurde und mit der Verzögerung ihrer Geltendmachung eine Gefährdung ihrer Einbringlichkeit oder der Verlust von Regressrechten gegen dritte Personen verbunden wäre, die Überweisung der gepfändeten Forderung zur Einziehung bewilligt werden.
+(2) Sofern es zur Beschaffung hinreichender Sicherung nothwendig erscheint, können gleichzeitig mehrere dieser Executionshandlungen bewilligt werden.
+(3) Die Beträge, welche bei der Zwangsverwaltung auf die zu sichernde Forderung entfallen oder im Wege der Einziehung der gepfändeten Forderung eingehen, sind insolange in gerichtlicher Verwahrung zu behalten, als nicht die Vollstreckbarkeit der Forderung oder der einzelnen Unterhaltsraten eingetreten ist oder die behufs Sicherung bewilligten Executionshandlungen aufgehoben worden sind.
+
 ## § 375
 <!-- {"label":"§ 375","id":"NOR12021327","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
@@ -1172,6 +2658,16 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 (3) Der Antrag auf Unterlassung des Vollzuges bewilligter Executionshandlungen oder auf Aufhebung oder Einschränkung derselben ist bei dem Gerichte, das gemäß §. 375 zur Bewilligung berufen war, oder bei dem Executionsgerichte anzubringen, je nachdem der Antrag vor oder nach Beginn des Vollzuges der Executionshandlungen (§. 33) gestellt wird. Der Entscheidung über diese Anträge hat eine Einvernehmung des betreibenden Gläubigers vorauszugehen.
 (4) Eine zur Deckung der Schadenersatzansprüche des Verpflichteten von dem betreibenden Gläubiger erlegte Sicherheit (§ 371a) darf diesem erst nach Ablauf von 14 Tagen seit Eintritt der Rechtskraft des Beschlusses ausgefolgt werden, womit dem Antrage auf Unterlassung des Vollzuges bewilligter Exekutionshandlungen oder auf deren Aufhebung aus den im § 376 Abs. 1 Z 1 bis 3, bezeichneten Gründen stattgegeben wurde.
 
+## § 378
+<!-- {"label":"§ 378","id":"NOR12021330","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Zweiter Abschnitt.**
+**Einstweilige Verfügungen.**
+**Zulässigkeit.**
+**§. 378.**
+(1) Sowohl vor Einleitung eines Rechtsstreites als während desselben und während des Executionsverfahrens kann das Gericht zur Sicherung des Rechtes einer Partei auf Antrag einstweilige Verfügungen treffen.
+(2) Die Zulässigkeit einstweiliger Verfügungen wird dadurch nicht ausgeschlossen, dass der Anspruch der antragstellenden Partei (gefährdete Partei) ein betagter oder bedingter ist.
+
 ## § 379
 <!-- {"label":"§ 379","id":"NOR12021331","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
 
@@ -1196,12 +2692,58 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 - 1. wenn zu besorgen ist, dass sonst die gerichtliche Verfolgung oder Verwirklichung des fraglichen Anspruches, insbesondere durch eine Veränderung des bestehenden Zustandes, vereitelt oder erheblich erschwert werden würde; als solche Erschwerung ist es anzusehen, wenn das Urtheil im Auslande vollstreckt werden müsste;
 - 2. wenn derartige Verfügungen zur Verhütung drohender Gewalt oder zur Abwendung eines drohenden unwiederbringlichen Schadens nöthig erscheinen.
 
+## § 384
+<!-- {"label":"§ 384","id":"NOR12021337","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 384.**
+(1) Wenn dem Gegner der gefährdeten Partei die Vornahme oder die Unterlassung bestimmter Handlungen und Veränderungen zur Pflicht gemacht wurde, haben behufs Durchführung dieser gerichtlichen Verfügungen die Vorschriften der §§. 353 bis 358 entsprechend Anwendung zu finden.
+(2) Die Untersagung der Veräußerung, Belastung oder Verpfändung von Liegenschaften und bücherlichen Rechten ist von amtswegen in dem öffentlichen Buche, in welchem die Liegenschaft oder das fragliche Recht eingetragen ist, anzumerken.
+(3) Durch Eintragungen, welche nach Vollzug dieser Anmerkung auf Grund einer vom Gegner der gefährdeten Partei dem Verbote zuwider vorgenommenen freiwilligen Verfügung erfolgen, wird der gefährdeten Partei gegenüber nur für den Fall ein Recht bewirkt, als der von ihr auf die Liegenschaft oder das bücherliche Recht erhobene Anspruch rechtskräftig abgewiesen wird.
+
+## § 386
+<!-- {"label":"§ 386","id":"NOR12021339","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 386.**
+(1) Zum Zwecke der Sicherung der Person des Gegners der gefährdeten Partei darf nur die Verhaftung und Anhaltung stattfinden. Die Verhaftung darf nur angeordnet werden, wenn der Gegner der gefährdeten Partei flüchtig oder der Flucht verdächtig und zugleich die Besorgnis begründet ist, dass durch seine Flucht die Verwirklichung des Rechtes der gefährdeten Partei vereitelt würde.
+(2) In Bezug auf die Zulässigkeit der Anhaltung in Haft und die Vollziehung dieser Haft gelten die Vorschriften der §§. 360 bis 366 mit der Abweichung:
+- 1. dass gegen eine in activer Dienstleistung begriffene Person der bewaffneten Macht oder der Gendarmerie als einstweilige Vorkehrung weder Haft angeordnet, noch vollzogen werden darf,
+- 2. dass die Haft wegen Fluchtverdachts auf Ansuchen des Verhafteten, sofern der Zweck der einstweiligen Verfügung hiedurch nicht vereitelt oder gefährdet wird, durch Anhaltung des Verhafteten in seiner Wohnung oder an einem anderen nicht öffentlichen Orte vollzogen werden kann.
+(3) Die Kosten einer solchen, nicht im öffentlichen Haftlocale zu vollziehenden Haft und insbesondere die mit der entsprechenden Überwachung des Verhafteten verbundenen Kosten hat dieser selbst zu tragen. Die Bestimmungen des §. 366 finden auf diese Kosten in der Art Anwendung, dass bei nicht rechtzeitigem Vorauserlag der Kosten der Verhaftete in das öffentliche Haftlocal zu bringen ist.
+
 ## § 388
 <!-- {"label":"§ 388","id":"NOR12021341","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
 § 388. (1) Ist nach § 387 für die Bewilligung der einstweiligen Verfügung und für das sich daran anschließende Verfahren ein Gerichtshof zuständig, so entscheidet, vorbehaltlich des Abs. 2, der Vorsitzende des Senats, dem die Angelegenheit zugewiesen ist, über die sich auf einstweilige Verfügungen beziehenden Anträge.
 (2) Bei den im § 387 Abs. 3 erwähnten einstweiligen Verfügungen entscheidet der Senat in der für die Hauptsache vorgesehenen Zusammensetzung. In dringenden Fällen kann jedoch auch in solchen Angelegenheiten der Vorsitzende des Senats allein entscheiden.
 (3) Der erste Satz des Abs. 2 gilt auch für das Rekursverfahren.
+
+## § 391
+<!-- {"label":"§ 391","id":"NOR12021344","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 391.**
+(1) Der Beschluss, durch welchen eine einstweilige Verfügung bewilligt wird, hat die Zeit, für welche diese Verfügung getroffen wird, und im Falle der Anordnung einer gerichtlichen Hinterlegung der Sachen oder der Vornahme von Handlungen die Frist zu bestimmen, innerhalb welcher der Gegner der gefährdeten Partei diesem Auftrage nachzukommen hat. Ferner ist in dem Beschlusse, sofern dies nach Beschaffenheit des Falles zur Sicherung des Antragstellers genügt, ein Geldbetrag festzustellen, durch dessen gerichtliche Hinterlegung die Vollziehung der bewilligten Verfügung gehemmt und der Gegner der gefährdeten Partei zu dem Antrage auf Aufhebung der bereits vollzogenen Verfügung berechtigt wird.
+(2) Wenn eine einstweilige Verfügung vor Eintritt der Fälligkeit des von der antragstellenden Partei behaupteten Rechtes oder sonst vor Einleitung des Processes oder der Execution bewilligt wird, ist im Beschlusse eine angemessene Frist für die Einbringung der Klage oder für den Antrag auf Bewilligung der Execution zu bestimmen. Nach vergeblichem Ablaufe der Frist ist die getroffene Verfügung auf Antrag oder von amtswegen aufzuheben.
+
+## § 392
+<!-- {"label":"§ 392","id":"NOR12021345","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 392.**
+(1) Zu Gunsten desselben Anspruches können auf Antrag zugleich mehrere Verfügungen bewilligt werden, wenn dies dem Gerichte nach Beschaffenheit des Falles zur vollen Erreichung des Sicherungszweckes nothwendig erscheint.
+(2) Unter mehreren im einzelnen Falle gleich anwendbaren Verfügungen ist diejenige zu bewilligen, die zur Hintanhaltung der nach den besonderen Verhältnissen zu besorgenden Gefährdung am geeignetsten ist, bei gleicher Eignung aber die den Gegner der gefährdeten Partei am wenigsten beschwerende Verfügung.
+
+## § 394
+<!-- {"label":"§ 394","id":"NOR12021347","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 394.**
+(1) Wenn der gefährdeten Partei der behauptete Anspruch, für welchen die einstweilige Verfügung bewilligt wurde, rechtskräftig aberkannt wird, wenn ihr Ansuchen sich sonst als ungerechtfertigt erweist, oder wenn sie die zur Erhebung der Klage oder Einleitung der Execution bestimmte Frist versäumt, so hat die Partei, auf deren Antrag die einstweilige Verfügung bewilligt wurde, ihrem Gegner für alle ihm durch die einstweilige Verfügung verursachten Vermögensnachtheile Ersatz zu leisten. Die Höhe des Ersatzes hat das Gericht auf Antrag nach freier Überzeugung (§. 273 der Civilprocessordnung) durch Beschluss festzusetzen. Nach Eintritt der Rechtskraft findet auf Grund dieses Beschlusses Execution auf das Vermögen der Partei statt, welche die einstweilige Verfügung beantragt hat.
+(2) Wurde die einstweilige Verfügung offenbar muthwillig erwirkt, so ist der Partei überdies auf Antrag ihres Gegners eine vom Gericht mit Rücksicht auf die besonderen Umstände des einzelnen Falles zu bemessende Muthwillensstrafe aufzuerlegen.
+
+## § 395
+<!-- {"label":"§ 395","id":"NOR12021348","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 395.**
+(1) Für die Zustellung des eine einstweilige Verfügung bewilligenden Beschlusses an den Gegner der gefährdeten Partei, an den Drittschuldner und an den Inhaber der mit Verbot belegten Sachen sind die für die Zustellung von Klagen geltenden Bestimmungen maßgebend.
+(2) Im Falle der Anordnung einer Haft hat die Zustellung des Beschlusses an die anzuhaltende Person bei Verhaftung derselben zu geschehen.
 
 ## § 396
 <!-- {"label":"§ 396","id":"NOR12021349","since":"1898-01-01"} -->
@@ -1218,6 +2760,25 @@ Die Vollziehung einer bewilligten Verfügung ist, soferne sie nicht wegen eines 
 (1) Gegen die Bewilligung einer einstweiligen Verfügung kann der Gegner der gefährdeten Partei, falls er nicht bereits vor der Beschlussfassung einvernommen wurde, Widerspruch erheben. Gegen eine einstweilige Verfügung nach § 382a ist ein Widerspruch unzulässig.
 (2) Der Widerspruch muss innerhalb vierzehn Tagen nach Zustellung des Beschlusses bei dem Gerichte erhoben werden, bei welchem der Antrag auf Bewilligung der einstweiligen Verfügung angebracht wurde.
 (3) Durch die Erhebung des Widerspruches wird die Vollziehung der getroffenen Verfügung nicht gehemmt.
+
+## § 398
+<!-- {"label":"§ 398","id":"NOR12021351","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**§. 398.**
+(1) Zufolge erhobenen Widerspruches ist über die Statthaftigkeit und Angemessenheit der bewilligten Verfügung mündlich zu verhandeln und durch Beschluss zu entscheiden.
+(2) Das Gericht kann die Bestätigung, Abänderung oder Aufhebung der getroffenen Verfügung von der Leistung einer von ihm nach freiem Ermessen zu bestimmenden Sicherheit abhängig machen.
+
+## § 399
+<!-- {"label":"§ 399","id":"NOR12021352","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Aufhebung oder Einschränkung der getroffenen Verfügung.**
+**§. 399.**
+(1) Außer den in den §§. 386 und 391 angeführten Fällen der Aufhebung einer getroffenen Verfügung kann die Aufhebung oder Einschränkung, und zwar selbst nach Zurückweisung eines gemäß §. 397 erhobenen Widerspruches, beantragt werden:
+- 1. wenn die angeordnete Verfügung in weiterem Umfange ausgeführt wurde, als es zur Sicherung der gefährdeten Partei nothwendig ist;
+- 2. wenn sich inzwischen die Verhältnisse, in Anbetracht deren die einstweilige Verfügung bewilligt wurde, derart geändert haben, dass es des Fortbestandes dieser Verfügung zur Sicherung der Partei, auf deren Antrag sie bewilligt wurde, nicht mehr bedarf;
+- 3. wenn der Gegner der gefährdeten Partei die ihm vorbehaltene oder eine anderweitige, dem Gerichte genügend erscheinende Sicherheit geleistet hat und sich darüber ausweist;
+- 4. wenn der Anspruch der gefährdeten Partei, für welchen die einstweilige Verfügung bewilligt wurde, berichtigt oder rechtskräftig aberkannt oder dessen Erlöschen rechtskräftig festgestellt wurde.
+(2) Über solche Anträge hat, wenn sie zu einer Zeit gestellt werden, da der Process in der Hauptsache noch anhängig ist, das Processgericht erster Instanz, in allen anderen Fällen das Gericht, bei welchem der Antrag auf Bewilligung der einstweiligen Verfügung angebracht wurde, durch Beschluss zu entscheiden. Der Entscheidung hat eine mündliche Verhandlung vorauszugehen.
 
 ## § 399a
 <!-- {"label":"§ 399a","id":"NOR12021353","since":"1988-01-01","amended_by":"BGBl. Nr. 645/1987"} -->
@@ -1241,6 +2802,14 @@ Die Vollziehung einer bewilligten Verfügung ist, soferne sie nicht wegen eines 
 
 **§. 400.**
 Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdeten Partei erlegte Sicherheit (§§. 390 und 398) darf ihr erst nach Ablauf von vierzehn Tagen seit Eintritt der Rechtskraft des Beschlusses ausgefolgt werden, durch welchen die einstweilige Verfügung aufgehoben wird.
+
+## § 401
+<!-- {"label":"§ 401","id":"NOR12021356","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**Anordnungen in Betreff verwahrter Sachen.**
+**§. 401.**
+(1) Sind zur Abwendung einer beträchtlichen Wertverringerung, unverhältnismäßiger Kosten oder anderer Nachtheile oder zur Erzielung eines Vortheiles bei in Verwahrung genommenen Sachen irgendwelche Verfügungen nothwendig oder nützlich, so können diese von dem im §. 399 letzter Absatz, bezeichneten Gerichte auf Antrag bewilligt werden. Falls nicht beide Parteien über die zu treffende Verfügung einig sind, hat das Gericht mit thunlichster Berücksichtigung der Rechte des Eigenthümers das nach Beschaffenheit des Falles Erforderliche anzuordnen.
+(2) In besonders dringenden Fällen kann eine solche Anordnung ohne vorgängige Vernehmung des Gegners erlassen werden. Dies gilt insbesondere für die Handlungen, die zur Erhaltung oder Ausübung der Rechte aus den im §. 296 bezeichneten Papieren erforderlich sind.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160153","since":"1922-09-01"} -->

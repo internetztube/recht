@@ -1931,6 +1931,21 @@ Vorschriften über das Finden:
 **a) verlorner Sachen;**
 §388. Es ist im Zweifel nicht zu vermuthen, daß jemand sein Eigenthum wolle fahren lassen; daher darf kein Finder eine gefundene Sache für verlassen ansehen und sich dieselbe zueignen. Noch weniger darf sich jemand des Strandrechtes anmaßen.
 
+## § 389
+<!-- {"label":"§ 389","id":"NOR12018117","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§389. Der Finder ist also verbunden, dem vorigen Besitzer, wenn er aus den Merkmahlen der Sache, oder aus andern Umständen deutlich erkannt wird, die Sache zurück zu geben. Ist ihm der vorige Besitzer nicht bekannt, so muß er, wenn das Gefundene 100S am Werthe übersteigt, den Fund innerhalb acht Tagen auf die an jedem Orte gewöhnliche Art bekannt machen lassen, und wenn die gefundene Sache mehr als 400S werth ist, den Vorfall der Ortsobrigkeit anzeigen.
+
+## § 390
+<!-- {"label":"§ 390","id":"NOR12018118","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§390. Die Obrigkeit hat die gemachte Anzeige, ohne die besondern Merkmahle der gefundenen Sachen zu berühren, ungesäumt auf die an jedem Orte gewöhnliche Art; wenn aber der Eigenthümer in einer den Umständen angemessenen Zeitfrist sich nicht entdecket, und der Werth der gefundenen Sache 4000S übersteigt, drey Mahl durch die öffentlichen Zeitungsblätter bekannt zu machen. Kann die gefundene Sache nicht ohne Gefahr in den Händen des Finders gelassen werden; so muß die Sache, oder, wenn diese nicht ohne merklichen Schaden aufbewahrt werden könnte, der durch die öffentliche Feilbiethung daraus gelöste Werth gerichtlich hinterlegt, oder einem Dritten zur Verwahrung übergeben werden.
+
+## § 391
+<!-- {"label":"§ 391","id":"NOR12018119","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§391. Wenn sich der vorige Inhaber oder Eigenthümer der gefundenen Sache in einer Jahresfrist, von der Zeit der vollendeten Kundmachung, meldet, und sein Recht gehörig darthut, wird ihm die Sache oder das daraus gelöste Geld verabfolget. Er ist jedoch verbunden, die Auslagen zu vergüten, und dem Finder auf Verlangen Zehn von Hundert des gemeinen Werthes als Finderlohn zu entrichten. Wenn aber nach dieser Berechnung die Belohnung eine Summe von 2000S erreicht hat; so soll sie in Rücksicht des Uebermaßes nur zu Fünf von Hundert ausgemessen werden.
+
 ## § 392
 <!-- {"label":"§ 392","id":"NOR12018120","since":"1812-01-01"} -->
 
@@ -4971,6 +4986,11 @@ Erlöschung des Rechtes der Gewährleistung.
 § 970. (1) Gastwirte, die Fremde beherbergen, haften als Verwahrer für die von den aufgenommenen Gästen eingebrachten Sachen, sofern sie nicht beweisen, daß der Schaden weder durch sie oder einen ihrer Leute verschuldet noch durch fremde, in dem Hause aus- und eingehende Personen verursacht ist. Hat bei der Entstehung des Schadens ein Verschulden des Beschädigten mitgewirkt, so hat der Richter nach den Umständen zu entscheiden, ob und in welcher Höhe ein Ersatz gebührt.
 (2) Als eingebracht gelten die Sachen, die dem Wirte oder einem seiner Leute übergeben oder an einen von diesen angewiesenen oder hierzu bestimmten Orte gebracht sind. Ebenso haften Unternehmer, die Stallungen und Aufbewahrungsräume halten, für die bei ihnen eingestellten Tiere und Fahrzeuge und die auf diesen befindlichen Sachen.
 (3) Den Wirten werden gleichgehalten die Besitzer von Badeanstalten in Rücksicht auf die üblicherweise eingebrachten Sachen der Badegäste.
+
+## § 970a
+<!-- {"label":"§ 970a","id":"NOR12018697","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§ 970a. Ablehnung der Haftung durch Anschlag ist ohne rechtliche Wirkung. Für Kostbarkeiten, Geld oder Wertpapiere haftet der Gastwirt nur bis zum Betrage von 6000 S, es sei denn, daß er diese Sachen in Kenntnis ihrer Beschaffenheit zur Aufbewahrung übernommen hat oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
 
 ## § 970b
 <!-- {"label":"§ 970b","id":"NOR12018698","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -8055,3 +8075,14 @@ Insonderheit durch Verzögerung der Zahlung.
 5. Soweit in anderen Bundesgesetzen auf Bestimmungen, besonders auf den Begriff der „Entmündigung“, verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Sinn aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 6. (1) Mit der Vollziehung dieses Bundesgesetzes ist, ausgenommen die Art. VII und VIII, der Bundesminister für Justiz betraut; er hat hinsichtlich des Art. IX Z 6 das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
 (2) Mit der Vollziehung des Art. VII ist die Bundesregierung, mit der Vollziehung des Art. VIII der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz betraut.
+
+## Art. 41
+<!-- {"label":"Art. 41","id":"NOR12160116","since":"1989-08-01"} -->
+
+**Artikel XLI**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 343/1989, zu den §§ 389, 390, 391 und 970a ABGB, JGS. Nr. 946/1811)**
+- 1. Dieses Bundesgesetz tritt mit dem 1. August 1989 in Kraft; dies soweit im folgenden nichts anderes bestimmt wird.
+- 2. Der Art. I Z 1 bis 3 (§§ 389, 390 und 391 ABGB) gilt für Sachen, die nach dem 31. Juli 1989 gefunden worden sind.
+- 3. Die Art. I Z 4 (§ 970a ABGB), IV (ReichshaftpflichtG), XVII (Gastwirtehaftung), XIX (LuftverkehrsG), XXVI (EKHG) und XXXIII (RohrleitungsG) sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Juli 1989 ereignet haben.
+aufgehoben.
