@@ -12,6 +12,14 @@ language_status: "official"
 
 # Anmeldegesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12007106","since":"1970-12-17","amended_by":"BGBl. Nr. 375/1970"} -->
+
+§ 1. (1) Die Bestimmungen dieses Bundesgesetzes regeln die Anmeldung der im § 2 genannten Sachschäden, die Umsiedlern (§ 3) oder Vertriebenen (§ 4) entstanden sind, durch
+- 1. Geschädigte (§ 5) oder
+- 2. Berechtigte auf Grund einer Rechtsnachfolge von Todes wegen (§§ 7 und 8).
+(2) Die Anmeldung dient der Geltendmachung von Ansprüchen auf Leistungen nach dem in Durchführung des Finanz- und Ausgleichsvertrages zwischen der Republik Österreich und der Bundesrepublik Deutschland vom 27. November 1961 erlassenen Bundesgesetz vom 13. Juni 1962 über die Entschädigung von Umsiedlern und Vertriebenen (Umsiedler- und Vertriebenen-Entschädigungsgesetz UVEG) in der jeweils geltenden Fassung.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12006170","since":"1962-04-01"} -->
 
@@ -69,6 +77,14 @@ verloren hat, weil sie in ihrer Heimat nach bestimmten Merkmalen, wie Abstammung
 § 9. (1) Für die Feststellung, ob eine Person nach diesem Bundesgesetz als österreichischer Staatsbürger, als deutscher Staatsangehöriger, als Staatenloser oder als Person mit ungeklärter Staatsbürgerschaft (Staatsangehörigkeit) zu gelten hat, sind die Verhältnisse am 27. November 1961 maßgeblich.
 (2) Ist der Geschädigte vor dem 27. November 1961 verstorben, so ist sein Todestag der für die Feststellung nach Absatz 1 maßgebende Zeitpunkt.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12006178","since":"1970-12-17","amended_by":"BGBl. Nr. 375/1970"} -->
+
+§ 10. Eine Familienzusammenführung im Sinne dieses Bundesgesetzes liegt vor, wenn Geschädigte (§ 5) oder Berechtigte (§§ 7 und 8)
+1. zu ihren Ehegatten oder
+2. als Minderjährige zu ihren Eltern (einem Elternteil) oder
+3. als Hilfsbedürftige zu ihren Kindern oder, falls das einzige oder letzte Kind des Geschädigten verstorben oder verschollen ist, zu ihren Schwiegerkindern nach dem 1. Jänner 1960 in die Republik Österreich zugezogen sind oder unter diesen Voraussetzungen vor dem 1. Jänner 1972 zuziehen und die Person, zu der zugezogen wurde oder wird, spätestens am 31. Dezember 1952 in der Republik Österreich ihren ständigen Aufenthalt hatte. Eine Familienzusammenführung liegt auch dann vor, wenn die Person, zu der zugezogen wurde oder wird, nach dem 31. Dezember 1952 aus den im § 4 Abs. 1 genannten Gebieten innerhalb von sechs Monaten nach Aussiedlung oder als Heimkehrer innerhalb von sechs Monaten nach Entlassung in die Republik Österreich gekommen ist oder unter diesen Voraussetzungen vor dem 1. Jänner 1972 kommt.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12006179","since":"1962-04-01"} -->
 
@@ -96,6 +112,20 @@ verloren hat, weil sie in ihrer Heimat nach bestimmten Merkmalen, wie Abstammung
 <!-- {"label":"§ 15","id":"NOR12006183","since":"1962-04-01"} -->
 
 § 15. Befindet sich ein Geschädigter durch die Wegnahme, den Verlust oder die Zerstörung von den im § 14 genannten Sachen oder von Vorräten, Fertigwaren, Halbfabrikaten, Rohstoffen, Vieh, Futtermitteln, Brennstoffen oder im vorstehenden nicht näher bezeichneten verbrauchbaren oder vertretbaren körperlichen Sachen, die für ihn zu seiner Berufsausübung erforderlich waren, in wirtschaftlicher Not, so hat er dies in der Anmeldung darzutun.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12007107","since":"1970-12-17","amended_by":"BGBl. Nr. 375/1970"} -->
+
+§ 16. (1) Eine Anmeldung nach diesem Bundesgesetz ist fristgerecht eingebracht, wenn sie nachweislich spätestens am letzten Tage der in Abs. 2 genannten Frist bei der nach § 18 zuständigen Finanzlandesdirektion eingelangt ist. Die Frist ist jedoch auch gewährt, wenn die Anmeldung fristgerecht bei einer anderen Finanzlandesdirektion einlangt. Diese Finanzlandesdirektion hat die Anmeldung unverzüglich an die nach § 18 zuständige Finanzlandesdirektion weiterzuleiten. Der Bundesminister für Finanzen kann in Abweichung dieser Regelung auch eine andere Finanzlandesdirektion mit der Durchführung beauftragen.
+(2) Die Anmeldefrist endet am 31. Dezember 1972.
+(3) Die Anmeldung ist an keine bestimmte Form gebunden.
+(4) Geschädigte oder Berechtigte, die nach dem 31. März 1964 eine Anmeldung unter Verwendung der seinerzeit vorgeschriebenen Formblätter vorgenommen haben, können bis 31. Dezember 1972 auf diese Anmeldung schriftlich hinweisen. Ein solcher Hinweis gilt als fristgerechte Anmeldung.
+(5) Geschädigte oder Berechtigte, die innerhalb der in Absatz 2 genannten Frist keine Anmeldung vorgenommen haben, sind von Leistungen nach dem im § 1 Abs. 2 genannten Bundesgesetz ausgeschlossen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12007108","since":"1970-12-17","amended_by":"BGBl. Nr. 375/1970"} -->
+
+§ 17. (Anm.: Aufgehoben durch BG BGBl. Nr. 375/1970)
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12006184","since":"1962-04-01"} -->
@@ -144,3 +174,14 @@ Bei einer nach einer Umsiedlung erfolgten Vertreibung richtet sich die Zuständi
 <!-- {"label":"§ 24","id":"NOR12006189","since":"1962-04-01"} -->
 
 § 24. Dieses Bundesgesetz tritt am 1. April 1962 in Kraft.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160005","since":"1970-12-17"} -->
+
+**Artikel III**
+**Übergangsbestimmungen und Vollzugsklausel**
+**(Anm.: aus BGBl. Nr. 375/1970, zu BGBl. Nr. 12/1962)**
+1. § 16 Abs. 4 Anmeldegesetz in der Fassung BGBl. Nr. 12/1962 wird mit Wirkung vom 31. März 1964 aufgehoben.
+2. Fristgerechte Anmeldungen nach den Vorschriften des Anmeldegesetzes, BGBl. Nr. 12/1962, in der Fassung BGBl. Nr. 64/1963, können auch bei Berufung auf dieses Bundesgesetz dem Schadensumfang nach nicht erweitert werden.
+3. Die ablehnenden Erklärungen der Finanzlandesdirektion oder die Rechtskraft von Entscheidungen der Bundesentschädigungskommission, die sich auf Ansprüche beziehen, welche nach diesem Bundesgesetz angemeldet werden können, stehen der Berücksichtigung solcher Ansprüche nicht entgegen.
+4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
