@@ -460,9 +460,9 @@ A. Abgabenbehörden.
 §58. Für die Erhebung der Abgaben vom Einkommen und Vermögen juristischer Personen sowie der nach den Abgabenvorschriften selbständig abgabepflichtigen Personenvereinigungen ohne eigene Rechtspersönlichkeit und Vermögensmassen, die ihre Geschäftsleitung oder ihren Sitz im Inland haben (unbeschränkt Steuerpflichtige), ist das Finanzamt örtlich zuständig, in dessen Bereich sich der Ort der Geschäftsleitung befindet; ist dieser nicht im Inland gelegen, so richtet sich die örtliche Zuständigkeit nach dem Sitz. Befinden sich weder Geschäftsleitung noch Sitz im Inland (beschränkt Steuerpflichtige), so ist das Finanzamt örtlich zuständig, in dessen Bereich sich die wertvollste Steuerquelle befindet.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12043832","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 59","id":"NOR40047396","since":"2004-03-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-§59. Für die Erhebung der nicht durch §57 geregelten Fälle der Abzugssteuern ist das Finanzamt, in dessen Bereich sich die Geschäftsleitung des Schuldners der dem Steuerabzug unterliegenden Beträge (des Abfuhrpflichtigen) befindet, oder, wenn die Geschäftsleitung nicht im Inland gelegen ist, das Finanzamt, in dessen Bereich sich die wirtschaftlich bedeutendste inländische Betriebsstätte des Abfuhrpflichtigen befindet, örtlich zuständig.
+§59. Für die Erhebung der nicht durch §57 geregelten Fälle der Abzugsteuern ist das Finanzamt örtlich zuständig, dem die Erhebung der Abgaben vom Einkommen des Abfuhrpflichtigen oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, dem die einheitliche und gesonderte Feststellung der Einkünfte (§188) obliegt.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12043833","since":"1962-01-01"} -->
@@ -471,10 +471,9 @@ A. Abgabenbehörden.
 (2) Bei der Gewerbesteuer nach dem Gewerbeertrag und dem Gewerbekapital sind für die weiteren Schritte der Erhebung die Finanzämter örtlich zuständig, in deren Amtsbereich sich die hebeberechtigten Gemeinden befinden. Erstreckt sich eine hebeberechtigte Gemeinde über die Amtsbereiche mehrerer Finanzämter, so ist, wenn eines derselben das Betriebsfinanzamt ist, dieses Finanzamt, sonst das Finanzamt örtlich zuständig, in dessen Amtsbereich die wirtschaftlich bedeutendste Betriebsstätte gelegen ist.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12054961","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 61","id":"NOR40047398","since":"2004-03-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-§61. (1) Unbeschadet der Bestimmung des Abs.2 ist für die Erhebung der Umsatzsteuer das Finanzamt örtlich zuständig, von dessen Bereich aus der Unternehmer sein Unternehmen betreibt. Geschieht dies vom Ausland aus, so ist das Finanzamt zuständig, in dessen Bereich der Unternehmer sein Unternehmen im Inland betreibt und, wenn dies in den Bereichen mehrerer Finanzämter geschieht, das Finanzamt, in dessen Bereich der Unternehmer sein Unternehmen im Inland vorwiegend betreibt.
-(2) Ist der Unternehmer eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, so ist für die Erhebung der Umsatzsteuer jenes Finanzamt örtlich zuständig, dem die einheitliche und gesonderte Feststellung der Einkünfte oder die Erlassung von Bescheiden, mit denen aus einem anderen Grund als §188 Abs.4 ausgesprochen wird, daß solche Feststellungen zu unterbleiben haben, obliegt. Trifft dies auf mehrere Finanzämter zu, so gilt Abs.1.
+§61. Für die Erhebung der Umsatzsteuer ist das Finanzamt örtlich zuständig, dem die Erhebung der Abgaben vom Einkommen des Abgabepflichtigen oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, dem die einheitliche und gesonderte Feststellung der Einkünfte (§188) obliegt.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12043835","since":"1980-04-19"} -->
@@ -1067,35 +1066,32 @@ Für alle auf Grund von Abgabenvorschriften zu führenden Bücher und Aufzeichnu
 (2) Auf Prüfungen, die nur den Zweck verfolgen, die Zahlungsfähigkeit eines Abgabepflichtigen und deren voraussichtliche Entwicklung festzustellen, finden die Bestimmungen des § 148 Abs. 3 und die §§ 149 und 150 keine Anwendung.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40032001","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 148","id":"NOR40047412","since":"2004-03-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-§148. (1) Die von der Abgabenbehörde mit der Vornahme von Buch- und Betriebsprüfungen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person auszuweisen und den Auftrag der Abgabenbehörde auf Vornahme der Prüfung (Prüfungsauftrag) vorzuweisen.
-(2) Der Prüfungsauftrag hat den Gegenstand der vorzunehmenden Prüfung zu umschreiben. Soweit es sich nicht um eine unter §147 Abs.2 fallende Prüfung handelt, hat der Prüfungsauftrag die den Gegenstand der Prüfung bildenden Abgabenarten und Zeiträume zu bezeichnen.
-(3) Für einen Zeitraum, für den eine Buch- und Betriebsprüfung bereits vorgenommen worden ist, darf ein neuerlicher Prüfungsauftrag ohne Zustimmung des Abgabepflichtigen nur erteilt werden
+§ 148. (1) Die von der Abgabenbehörde mit der Vornahme von Außenprüfungen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person auszuweisen und den Auftrag der Abgabenbehörde auf Vornahme der Prüfung (Prüfungsauftrag) vorzuweisen.
+(2) Der Prüfungsauftrag hat den Gegenstand der vorzunehmenden Prüfung zu umschreiben. Soweit es sich nicht um eine unter § 147 Abs. 2 fallende Prüfung handelt, hat der Prüfungsauftrag die den Gegenstand der Prüfung bildenden Abgabenarten und Zeiträume zu bezeichnen.
+(3) Für einen Zeitraum, für den eine Außenprüfung bereits vorgenommen worden ist, darf ein neuerlicher Prüfungsauftrag ohne Zustimmung des Abgabepflichtigen nur erteilt werden
 - a) zur Prüfung von Abgabenarten, die in einem früheren Prüfungsauftrag nicht enthalten waren;
-- b) zur Prüfung, ob die Voraussetzungen für eine Wiederaufnahme des Verfahrens (§303) gegeben sind;
-- c) im Rechtsmittelverfahren im Auftrag (§279 Abs.2) der Abgabenbehörde zweiter Instanz, jedoch nur zur Prüfung der Begründung des Rechtsmittels (§250 Abs.1 lit.d) oder neuer Tatsachen und Beweise (§280).
+- b) zur Prüfung, ob die Voraussetzungen für eine Wiederaufnahme des Verfahrens (§ 303) gegeben sind;
+- c) im Rechtsmittelverfahren im Auftrag (§ 279 Abs. 2) der Abgabenbehörde zweiter Instanz, jedoch nur zur Prüfung der Begründung des Rechtsmittels (§ 250 Abs. 1 lit. d) oder neuer Tatsachen und Beweise (§ 280).
 (4) Gegen den Prüfungsauftrag ist ein abgesondertes Rechtsmittel nicht zulässig.
-(5) Buch- und Betriebsprüfungen sind dem Abgabepflichtigen oder seinem Bevollmächtigten tunlichst eine Woche vorher anzukündigen, sofern hiedurch der Prüfungszweck nicht vereitelt wird.
+(5) Außenprüfungen sind dem Abgabepflichtigen oder seinem Bevollmächtigten tunlichst eine Woche vorher anzukündigen, sofern hiedurch der Prüfungszweck nicht vereitelt wird.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR12043923","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 149","id":"NOR40047413","since":"2004-03-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-§149. (1) Nach Beendigung der Buch- und Betriebsprüfung ist über deren Ergebnis eine Besprechung abzuhalten (Schlußbesprechung). Zu dieser sind der Abgabepflichtige und, wenn bei der Abgabenbehörde ein bevollmächtigter Vertreter ausgewiesen ist, auch dieser unter Setzung einer angemessenen Frist vorzuladen. Über die Schlußbesprechung ist eine Niederschrift aufzunehmen.
+§ 149. (1) Nach Beendigung der Außenprüfung ist über deren Ergebnis eine Besprechung abzuhalten (Schlußbesprechung). Zu dieser sind der Abgabepflichtige und, wenn bei der Abgabenbehörde ein bevollmächtigter Vertreter ausgewiesen ist, auch dieser unter Setzung einer angemessenen Frist vorzuladen. Über die Schlußbesprechung ist eine Niederschrift aufzunehmen.
 (2) Die Schlußbesprechung kann entfallen, wenn sich nach dem Prüfungsergebnis entweder keine Änderung der ergangenen Bescheide oder keine Abweichung gegenüber den eingereichten Erklärungen ergibt oder wenn der Abgabepflichtige oder sein Vertreter in einer eigenhändig unterfertigten Erklärung auf die Schlußbesprechung verzichtet oder wenn trotz Vorladung weder der Abgabepflichtige noch dessen Vertreter zur Schlußbesprechung erscheint.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12043924","since":"1962-01-01"} -->
+<!-- {"label":"§ 150","id":"NOR40047414","since":"2004-03-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-§150. Über das Ergebnis der Buch- und Betriebsprüfung ist ein schriftlicher Bericht zu erstatten. Die Abgabenbehörde hat dem Abgabepflichtigen eine Abschrift des Prüfungsberichtes zu übermitteln.
+§ 150. Über das Ergebnis der Außenprüfung ist ein schriftlicher Bericht zu erstatten. Die Abgabenbehörde hat dem Abgabepflichtigen eine Abschrift des Prüfungsberichtes zu übermitteln.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR12043925","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 151","id":"NOR40047415","since":"2004-03-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-§151. (1) Die Abgabenbehörde kann ferner bei jedem, der zur Führung von Aufzeichnungen (§§126 bis 130) oder zur Zahlung gegen Verrechnung mit der Abgabenbehörde verpflichtet ist, jederzeit die Vollständigkeit und Richtigkeit der Aufzeichnungen oder der Zahlungen prüfen sowie hiebei alle Umstände feststellen, die für die Erhebung von Abgaben von Bedeutung sind.
-(2) Für Prüfungen nach Abs.1 gilt §148 sinngemäß.
-(3) Das Prüfungsergebnis ist, soweit nicht der Umfang der Prüfung die Abfassung eines Berichtes erforderlich macht, in einer Niederschrift festzuhalten. Eine Abschrift des Berichtes oder der Niederschrift ist demjenigen auszufolgen, bei dem die Prüfung vorgenommen wurde.
-(4) Die Bestimmungen der Abs.2 und 3 gelten nicht für Prüfungen der nach den Verbrauchsteuervorschriften zu führenden Aufzeichnungen.
+§ 151. Die §§ 148 bis 150 gelten nicht für Prüfungen der nach den Verbrauchsteuervorschriften zu führenden Aufzeichnungen.
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR12043927","since":"1962-01-01"} -->
@@ -1809,7 +1805,7 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 (2) Die Abgabenbehörde kann den Rückzahlungsbetrag auf jenen Teil des Guthabens beschränken, der die der Höhe nach festgesetzten Abgabenschuldigkeiten übersteigt, die der Abgabepflichtige nicht später als drei Monate nach der Stellung des Rückzahlungsantrages zu entrichten haben wird.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR40013982","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 240","id":"NOR40047428","since":"2004-03-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 §240. (1) Bei Abgaben, die für Rechnung eines Abgabepflichtigen ohne dessen Mitwirkung einzubehalten und abzuführen sind, ist der Abfuhrpflichtige berechtigt, während eines Kalenderjahres zu Unrecht einbehaltene Beträge bis zum Ablauf dieses Kalenderjahres auszugleichen oder auf Verlangen des Abgabepflichtigen zurückzuzahlen.
 (2) (Anm.: aufgehoben durch BGBl.I Nr.142/2000)
@@ -1817,7 +1813,7 @@ D. Allgemeine Bestimmungen über die Einbringung und Sicherstellung.
 - a) eine Rückzahlung oder ein Ausgleich gemäß Abs.1 erfolgt ist,
 - b) ein Ausgleich im Wege der Veranlagung erfolgt ist,
 - c) ein Ausgleich im Wege der Veranlagung zu erfolgen hat oder im Fall eines Antrages auf Veranlagung zu erfolgen hätte.
-Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, gestellt werden.
+Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, gestellt werden. Für das Verfahren über die Rückzahlung ist das Finanzamt örtlich zuständig, dem die Erhebung der Abgaben vom Einkommen des Antragstellers obliegt.
 (4) (Anm.: aufgehoben durch BGBl.I Nr.142/2000)
 (5) (Anm.: aufgehoben durch BGBl.I Nr.142/2000)
 (6) (Anm.: aufgehoben durch BGBl.I Nr.142/2000)
