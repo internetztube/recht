@@ -130,12 +130,12 @@ Geldstrafen.
 § 16. Die Mindestgeldstrafe beträgt 100 S. Die Geldstrafen fließen dem Bund zu.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12043048","since":"1984-12-01","amended_by":"BGBl. Nr. 532/1984"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR12049686","since":"1988-08-01","amended_by":"BGBl. Nr. 414/1988"} -->
 
 Strafe des Verfalls.
 § 17. (1) Auf die Strafe des Verfalls darf nur in den im II. Hauptstück dieses Abschnittes vorgesehenen Fällen erkannt werden.
 (2) Dem Verfall unterliegen:
-- a) die Sachen, hinsichtlich derer das Finanzvergehen begangen wurde, samt Umschließungen, es sei denn, der auf die Sache entfallende strafbestimmende Wertbetrag (§ 53 Abs. 1 lit. b) beträgt weniger als ein Zehntel der für seine Ermittlung maßgebenden Bemessungsgrundlage (§ 5 des Umsatzsteuergesetzes 1972) oder in Ermangelung einer solchen des gemeinen Wertes der Sache; ist demnach nicht auf Verfall zu erkennen, so kann das Höchstmaß der für das Finanzvergehen angedrohten Geldstrafe um die Hälfte überschritten werden;
+- a) die Sachen, hinsichtlich derer das Finanzvergehen begangen wurde, samt Umschließungen;
 - b) die zur Begehung des Finanzvergehens benützten Beförderungsmittel und Behältnisse, wie Koffer, Taschen u. dgl., wenn diese Gegenstände mit besonderen Vorrichtungen versehen waren, welche die Begehung des Finanzvergehens erleichtert haben;
 - c) soweit dies im II. Hauptstück dieses Abschnittes besonders vorgesehen ist,
   - 1. die Geräte und Vorrichtungen, die zur Erzeugung der in lit. a erwähnten Sachen bestimmt gewesen oder benützt worden sind,
@@ -149,7 +149,8 @@ Beförderungsmittel, die dem allgemeinen Verkehr dienen und unabhängig von den 
 Hiebei genügt es, wenn der Vorwurf zwar nicht den Eigentümer des Gegenstands, aber eine Person trifft, die für den Eigentümer über den Gegenstand verfügen kann.
 (4) Monopolgegenstände (Branntwein, Salz, Gegenstände des Tabakmonopols) und die zur Wiederverwendung bestimmten Wertzeichen (§ 39 Abs. 2) unterliegen dem Verfall ohne Rücksicht darauf, wem sie gehören. Dies gilt auch für Behältnisse und Beförderungsmittel der im Abs. 2 lit. b bezeichneten Art, es sei denn, daß deren Eigentümer nicht an der Tat beteiligt war, ihn auch sonst kein Vorwurf im Sinne des Abs. 3 trifft und die besonderen Vorrichtungen vor der Entscheidung entfernt werden können; die Kosten haben der Täter und die anderen an der Tat Beteiligten zu ersetzen.
 (5) Wird auf Verfall erkannt, so sind nachgewiesene Pfandrechte oder Zurückbehaltungsrechte dritter Personen an den für verfallen erklärten Gegenständen anzuerkennen, wenn diese Personen kein Vorwurf im Sinne des Abs. 3 trifft.
-(6) Das Eigentum an den für verfallen erklärten Gegenständen geht mit der Rechtskraft der Entscheidung auf den Bund über; Rechte dritter Personen erlöschen, sofern sie nicht gemäß Abs. 5 anerkannt wurden.
+(6) Stünde der Verfall zur Bedeutung der Tat oder zu dem den Täter treffenden Vorwurf außer Verhältnis, so tritt an die Stelle des Verfalls nach Maßgabe des § 19 die Strafe des Wertersatzes. Dies gilt nicht für zur Wiederverwendung bestimmte Wertzeichen (§ 39 Abs. 2), für Beförderungsmittel und Behältnisse der im Abs. 2 lit. b bezeichneten Art, deren besondere Vorrichtungen nicht entfernt werden können, und für Monopolgegenstände (Branntwein, Salz, Gegenstände des Tabakmonopols), bei welchen auf Grund ihrer Beschaffenheit oder sonst auf Grund bestimmter Tatsachen zu besorgen ist, daß mit ihnen gegen Monopolvorschriften verstoßen wird.
+(7) Das Eigentum an den für verfallen erklärten Gegenständen geht mit der Rechtskraft der Entscheidung auf den Bund über; Rechte dritter Personen erlöschen, sofern sie nicht gemäß Abs. 5 anerkannt wurden.
 
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR12043049","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -159,16 +160,19 @@ Hiebei genügt es, wenn der Vorwurf zwar nicht den Eigentümer des Gegenstands, 
 - b) wenn der Täter oder andere an der Tat Beteiligte zwar bekannt, aber unbekannten Aufenthalts sind und im übrigen die Voraussetzungen des § 147 für die Durchführung einer mündlichen Verhandlung oder des § 427 StPO für die Durchführung einer Hauptverhandlung nicht gegeben sind.
 
 ## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR12043050","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 19","id":"NOR12049688","since":"1988-08-01","amended_by":"BGBl. Nr. 414/1988"} -->
 
-Strafe des Wertersatzes.
-§ 19. (1) Statt auf Verfall ist auf die Strafe des Wertersatzes zu erkennen, wenn
-- a) im Zeitpunkt der Entscheidung feststeht, daß der Verfall unvollziehbar wäre,
-- b) auf Verfall nur deshalb nicht erkannt wird, weil das Eigentumsrecht einer anderen Person berücksichtigt wird.
+**Strafe des Wertersatzes.**
+§ 19. (1) Statt auf Verfall ist auf die Strafe des Wertersatzes zu erkennen,
+- a) wenn im Zeitpunkt der Entscheidung feststeht, daß der Verfall unvollziehbar wäre,
+- b) wenn auf Verfall nur deshalb nicht erkannt wird, weil das Eigentumsrecht einer anderen Person berücksichtigt wird,
+- c) in den Fällen des § 17 Abs. 6 erster Satz.
 (2) Neben dem Verfall ist auf Wertersatz zu erkennen, wenn im Zeitpunkt der Entscheidung noch nicht feststeht, ob der Verfall vollziehbar sein wird, oder wenn Rechte dritter Personen (§ 17 Abs. 5) anerkannt werden.
 (3) Die Höhe des Wertersatzes entspricht dem gemeinen Wert, den die dem Verfall unterliegenden Gegenstände im Zeitpunkt der Begehung des Finanzvergehens hatten; ist dieser Zeitpunkt nicht feststellbar, so ist der Zeitpunkt der Aufdeckung des Finanzvergehens maßgebend. Soweit der Wert nicht ermittelt werden kann, ist auf Zahlung eines dem vermutlichen Wert entsprechenden Wertersatzes zu erkennen. Werden Rechte dritter Personen im Sinne des § 17 Abs. 5 anerkannt, so ist der Wertersatz in der Höhe der anerkannten Forderung auszusprechen; er darf aber nur mit dem Betrag eingefordert werden, der zur Befriedigung der anerkannten Forderung aus dem Verwertungserlös aufgewendet wird.
-(4) Der Wertersatz ist allen Personen, die als Täter, andere an der Tat Beteiligte oder Hehler (§ 37 Abs. 1 und § 46 Abs. 1) Finanzvergehen hinsichtlich der dem Verfall unterliegenden Gegenstände begangen haben, unter Bedachtnahme auf die Grundsätze der Strafbemessung (§ 23) anteilsmäßig aufzuerlegen.
-(5) Der Wertersatz fließt dem Bund zu.
+(4) Der Wertersatz ist allen Personen, die als Täter, andere an der Tat Beteiligte oder Hehler vorsätzlich Finanzvergehen hinsichtlich der dem Verfall unterliegenden Gegenstände begangen haben, anteilsmäßig aufzuerlegen.
+(5) Stünde der Wertersatz (Abs. 3) oder der Wertersatzanteil (Abs. 4) zur Bedeutung der Tat oder zu dem den Täter treffenden Vorwurf außer Verhältnis, so ist von seiner Auferlegung ganz oder teilweise abzusehen.
+(6) Ist der Wertersatz aufzuteilen (Abs. 4) oder ist vom Wertersatz ganz oder teilweise abzusehen (Abs. 5), so sind hiefür die Grundsätze der Strafbemessung (§ 23) anzuwenden.
+(7) Der Wertersatz fließt dem Bund zu.
 
 ## Art. 1 § 20
 <!-- {"label":"Art. 1 § 20","id":"NOR12043051","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
