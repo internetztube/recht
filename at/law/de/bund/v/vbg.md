@@ -93,7 +93,7 @@ ist der auf die tatsächliche Teilnahme an der Eignungsausbildung entfallende ve
 (3) Teilnehmerinnen gebührt für die Zeit, während der sie in sinngemäßer Anwendung des § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979 an der Eignungsausbildung nicht teilnehmen können, kein Ausbildungsbeitrag, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe des vollen Ausbildungsbeitrages erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf den vollen Ausbildungsbeitrag.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12098119","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
+<!-- {"label":"§ 3","id":"NOR12103016","since":"1987-06-20","amended_by":"BGBl. Nr. 238/1987"} -->
 
 Aufnahme
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -102,11 +102,13 @@ Aufnahme
 - 3. die persönliche und fachliche Eignung für die Erfüllung der Aufgaben, die mit der vorgesehenen Verwendung verbunden sind, sowie die Erfüllung der in besonderen Vorschriften festgesetzten Bedingungen, und
 - 4. ein Lebensalter von mindestens 18 Jahren.
 (2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann
-- 1. von der Voraussetzung des Abs. 1 Z 1 vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler,
-- 2. von der Voraussetzung des Abs. 1 Z 4 vom zuständigen Bundesminister,
-- 3. von den Voraussetzungen des Abs. 1 Z 3 von der Bundesregierung
-in begründeten Ausnahmefällen abgesehen werden. Bei der Aufnahme von Personen, die die Voraussetzung des Abs. 1 Z 1 nicht erbringen, in die Entlohnungsgruppe e des Entlohnungsschemas I und in die Entlohnungsgruppen p 4 und p 5 des Entlohnungsschemas II ist die Herstellung des Einvernehmens mit dem Bundeskanzler nicht erforderlich. Bei einer Überstellung dieser Personen in eine in diesem Absatz nicht angeführte Entlohnungsgruppe ist jedoch Z 1 anzuwenden.
-(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 24, 27a, 28a und 28b zu berücksichtigen.
+- 1. der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler vom Erfordernis der österreichischen Staatsbürgerschaft,
+- 2. der zuständige Bundesminister vom Erfordernis des Mindestalters von 18 Jahren,
+- 3. die Bundesregierung von den Voraussetzungen des Abs. 1 Z 3
+in begründeten Ausnahmefällen absehen.
+(3) Ein Absehen von der Erfüllung des Erfordernisses der österreichischen Staatsbürgerschaft wird nur für die Einstufung und Verwendung sowie - bei Teilbeschäftigung - für das Beschäftigungsausmaß wirksam, die für den Vertragsbediensteten vorgesehen sind. Eine Änderung der Entlohnungsgruppe, der Beschäftigungsart oder eine Anhebung des Beschäftigungsausmaßes auf Vollbeschäftigung sind nur nach neuerlicher Maßnahme gemäß Abs. 2 Z 1 zulässig.
+(4) Abweichend vom Abs. 2 Z 1 bedarf das Absehen vom Erfordernis der österreichischen Staatsbürgerschaft bei Personen, die in die Entlohnungsgruppen e des Entlohnungsschemas I oder in die Entlohnungsgruppe p 4 und p 5 des Entlohnungsschemas II eingestuft werden oder einer dieser Entlohnungsgruppen weiterhin angehören, nicht der Herstellung des Einvernehmens mit dem Bundeskanzler. Ein Absehen ist dann nicht erforderlich, wenn der Vertragsbedienstete lediglich von einer der in diesem Absatz angeführten Entlohnungsgruppen in eine andere der in diesem Absatz angeführten Entlohnungsgruppen überstellt wird.
+(5) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 24, 27a, 28a und 28b zu berücksichtigen.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR12100161","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
@@ -130,12 +132,13 @@ Dienstvertrag
 (4) Ein Dienstverhältnis, das auf bestimmte Zeit eingegangen worden ist, kann auf bestimmte Zeit einmal verlängert werden; diese Verlängerung darf drei Monate nicht überschreiten. Wird das Dienstverhältnis darüber hinaus fortgesetzt, so wird es von da ab so angesehen, wie wenn es von Anfang an auf unbestimmte Zeit eingegangen worden wäre.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12099606","since":"1981-07-01","amended_by":"BGBl. Nr. 37/1981"} -->
+<!-- {"label":"§ 5","id":"NOR12103017","since":"1987-06-20","amended_by":"BGBl. Nr. 238/1987"} -->
 
 Allgemeine Dienstpflichten und Pflichtenangelobung
 § 5. (1) Der Vertragsbedienstete ist verpflichtet, die ihm übertragenen Arbeiten und Verrichtungen fleißig und gewissenhaft nach bestem Wissen und Können zu vollziehen. Er hat seinen Vorgesetzten und Mitbediensteten mit Achtung zu begegnen, die dienstlichen Anordnungen der Vorgesetzten zu befolgen, sich sowohl im Dienste wie außerhalb des Dienstes seiner Stellung angemessen und ehrenhaft zu betragen. Er hat das Dienstgeheimnis, auch nach Ende des Dienstverhältnisses, treu zu bewahren, die Dienststunden genau einzuhalten, nötigenfalls seine Tätigkeit auch über die Dienststunden auszudehnen und vorübergehend außerhalb des ihm zugewiesenen Pflichtenkreises andere dienstliche Arbeiten auszuführen. § 44 Abs. 3 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, ist sinngemäß anzuwenden.
-(2) Die für bestimmte Verwaltungszweige erlassenen Sondervorschriften binden auch die dort verwendeten Vertragsbediensteten.
-(3) Der Vertragsbedienstete hat beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich zu befolgen und alle mit seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
+(2) Der Vertragsbedienstete hat dem Dienstgeber den Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Invalideneinstellungsgesetzes 1969, BGBl. Nr. 22/1970, zu melden.
+(3) Die für bestimmte Verwaltungszweige erlassenen Sondervorschriften binden auch die dort verwendeten Vertragsbediensteten.
+(4) Der Vertragsbedienstete hat beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich zu befolgen und alle mit seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12092799","since":"1948-07-01"} -->
@@ -703,7 +706,7 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 (2) Während der Kündigungsfrist sind dem Vertragsbediensteten auf sein Verlangen wöchentlich mindestens acht Arbeitsstunden zum Aufsuchen eines neuen Dienstpostens ohne Schmälerung des Entgeltes freizugeben.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12098122","since":"1978-01-01","amended_by":"BGBl. Nr. 663/1977"} -->
+<!-- {"label":"§ 34","id":"NOR12103024","since":"1987-06-20","amended_by":"BGBl. Nr. 238/1987"} -->
 
 Vorzeitige Auflösung des Dienstverhältnisses
 § 34. (1) Das Dienstverhältnis kann, wenn es für bestimmte Zeit eingegangen wurde (§ 4 Abs. 3), vor Ablauf dieser Zeit, sonst aber ohne Einhaltung einer Kündigungsfrist von jedem Teil aus wichtigen Gründen gelöst werden.
@@ -715,7 +718,7 @@ Vorzeitige Auflösung des Dienstverhältnisses
 - e) wenn der Vertragsbedienstete eine Nebenbeschäftigung betreibt, die dem Anstand widerstreitet oder die ihn an der vollständigen oder genauen Erfüllung seiner Dienstpflichten hindert und er diese Beschäftigung trotz Aufforderung nicht aufgibt;
 - f) wenn der Vertragsbedienstete sich eine im § 27g Abs. 2 angeführte Bescheinigung arglistig beschafft oder mißbräuchlich verwendet.
 (3) Ist ein strafgerichtliches Urteil gegen einen Vertragsbediensteten ergangen, das nach den bestehenden gesetzlichen Vorschriften den Verlust jedes öffentlichen Amtes unmittelbar zur Folge hat, so gilt das Dienstverhältnis mit dem Zeitpunkt der Rechtskraft des Urteiles als aufgelöst und jeder Anspruch des Vertragsbediensteten aus dem Dienstvertrag als erloschen.
-(4) Das gleiche gilt für den Fall des Verlustes der Staatsbürgerschaft, wenn nicht vor dem Verlust die Nachsicht nach § 3 Abs. 2 erteilt wurde.
+(4) Das gleiche gilt für den Fall des Verlustes der österreichischen Staatsbürgerschaft, wenn nicht vor dem Verlust die Nachsicht nach § 3 Abs. 2, 3 oder 4 erteilt worden ist.
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
@@ -803,7 +806,7 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 (4) § 4 Abs. 4 und 5 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12102472","since":"1986-07-01","amended_by":"BGBl. Nr. 388/1986"} -->
+<!-- {"label":"§ 41","id":"NOR12103025","since":"1987-06-20","amended_by":"BGBl. Nr. 238/1987"} -->
 
 Monatsentgelt, Dienstzulagen und Erzieherzulage des
 Entlohnungsschemas I L
@@ -815,40 +818,27 @@ Entloh- l pa l 1 l 2a 2 l 2a 1 l 2b 3 l 2b 2 l 2b 1 l 3
 nungs- -------------------------------------------------------------
 stufe Schilling
 ---------------------------------------------------------------------
-1 17 958 16 090 14 335 13 305 13 450 12 940 12 005 10 670
-2 17 958 16 660 14 809 13 747 13 671 13 159 12 261 10 893
-3 17 958 17 230 15 281 14 188 13 892 13 380 12 528 11 117
-4 19 601 17 870 15 754 14 629 14 112 13 601 12 795 11 341
----------------------------------------------------------------------
-in der Entlohnungsgruppe
-in der -------------------------------------------------------------
-Entloh- l pa l 1 l 2a 2 l 2a 1 l 2b 3 l 2b 2 l 2b 1 l 3
-nungs- -------------------------------------------------------------
-stufe Schilling
----------------------------------------------------------------------
-5 21 249 19 250 16 228 15 069 14 333 13 823 13 075 11 564
-6 22 894 20 700 17 198 15 970 15 214 14 708 13 797 11 910
-7 24 538 22 150 18 364 16 899 16 098 15 591 14 523 12 433
-8 26 181 23 550 19 527 17 830 16 983 16 473 15 248 12 983
-9 27 834 24 999 20 865 18 897 17 866 17 357 15 965 13 544
-10 29 491 26 486 22 206 19 970 18 749 18 240 16 690 14 111
-11 31 150 27 805 23 563 21 055 19 631 19 123 17 410 14 678
-12 32 815 29 244 24 916 22 133 20 688 20 180 18 407 15 236
-13 34 474 30 684 26 268 23 220 21 742 21 235 19 404 15 806
-14 36 132 32 125 27 621 24 304 22 804 22 293 20 400 16 377
-15 37 798 33 564 28 974 25 387 23 857 23 349 21 397 17 155
-16 40 110 34 960 30 333 26 469 24 915 24 406 22 394 17 935
-17 42 312 36 780 31 693 27 555 25 970 25 460 23 387 18 713
----------------------------------------------------------------------
-in der Entlohnungsgruppe
-in der -------------------------------------------------------------
-Entloh- l pa l 1 l 2a 2 l 2a 1 l 2b 3 l 2b 2 l 2b 1 l 3
-nungs- -------------------------------------------------------------
-stufe Schilling
----------------------------------------------------------------------
-18 44 514 36 780 33 054 28 639 27 026 26 518 24 381 19 492
-19 46 710 39 507 34 417 29 725 28 083 27 574 25 377 20 268
-(2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß. Die §§ 17 und 21 bleiben unberührt.
+1 18 479 16 557 14 751 13 691 13 840 13 315 12 353 10 979
+2 18 479 17 143 15 238 14 146 14 067 13 541 12 617 11 209
+3 18 479 17 730 15 724 14 599 14 295 13 768 12 891 11 439
+4 20 169 18 388 16 211 15 053 14 521 13 995 13 166 11 670
+5 21 865 19 808 16 699 15 506 14 749 14 224 13 454 11 899
+6 23 558 21 300 17 697 16 433 15 655 15 135 14 197 12 255
+7 25 250 22 792 18 897 17 389 16 565 16 043 14 944 12 794
+8 26 940 24 233 20 093 18 347 17 476 16 951 15 690 13 360
+9 28 641 25 724 21 470 19 445 18 384 17 860 16 428 13 937
+10 30 346 27 254 22 850 20 549 19 293 18 769 17 174 14 520
+11 32 053 28 611 24 246 21 666 20 200 19 678 17 915 15 104
+12 33 767 30 092 25 639 22 775 21 288 20 765 18 941 15 678
+13 35 474 31 574 27 030 23 893 22 373 21 851 19 967 16 264
+14 37 180 33 057 28 422 25 009 23 465 22 939 20 992 16 852
+15 38 894 34 537 29 814 26 123 24 549 24 026 22 018 17 652
+16 41 273 35 974 31 213 27 237 25 638 25 114 23 043 18 455
+17 43 539 37 847 32 612 28 354 26 723 26 198 24 065 19 256
+18 45 805 37 847 34 013 29 470 27 810 27 287 25 088 20 057
+19 48 065 40 653 35 415 30 587 28 897 28 374 26 113 20 856
+(2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß.
+§ 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 Z 2, § 59b oder § 60 Abs. 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Haushaltszulage.
 
 ## § 42
