@@ -1931,7 +1931,7 @@ BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
   - d) andere vergleichbare warenbezogene Verträge.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40050311","since":"1994-09-07","amended_by":"BGBl. Nr. 730/1994"} -->
+<!-- {"label":"Anl. 3","id":"NOR40050312","since":"1996-06-12","amended_by":"BGBl. Nr. 255/1996"} -->
 
 Anlage 3
 ---------------
@@ -1946,7 +1946,8 @@ MULTILATERALE ENTWICKLUNGSBANKEN
 - 7. Nordic Investment Bank;
 - 8. Karibische Entwicklungsbank;
 - 9. Europäische Bank für Wiederaufbau und Entwicklung;
-- 10. der Europäische Investitionsfonds.
+- 10. der Europäische Investitionsfonds;
+- 11. Interamerikanische Investitionsgesellschaft.
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR12052501","since":"1994-01-01"} -->
