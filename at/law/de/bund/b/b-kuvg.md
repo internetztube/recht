@@ -119,6 +119,12 @@ language_status: "official"
 **Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten)**
 § 60. Stehen Vertragsärzte (Vertragsdentisten) infolge des Fehlens einer Regelung durch Verträge nicht zur Verfügung, so hat die Versicherungsanstalt dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) zu leisten gewesen wäre. Die Kostenerstattung ist um den Betrag zu vermindern, der vom Versicherten als Behandlungsbeitrag (§ 63 Abs. 4) bei Inanspruchnahme der ärztlichen Hilfe als Sachleistung zu leisten gewesen wäre. Die Versicherungsanstalt kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit erhöhen.
 
+## § 61
+<!-- {"label":"§ 61","id":"NOR12095534","since":"1974-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
+
+**Bare Leistungen an Stelle von Sachleistungen**
+§ 61. Die Versicherungsanstalt kann in der Satzung bestimmen, daß für Versicherte, deren Gehalt oder sonstige monatliche Bezüge einen in der Satzung festzusetzenden Betrag überschreiten, an Stelle der Sachleistungen bare Leistungen gewährt werden. Die Höhe der baren Leistungen darf 80 v. H. der dem Versicherten tatsächlich erwachsenen Kosten nicht überschreiten.
+
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12095547","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
 
