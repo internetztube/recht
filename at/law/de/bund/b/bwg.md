@@ -2871,6 +2871,12 @@ Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Unternehmen, d
 § 103b. (zu § 31 Abs. 1 und 3 und § 32 Abs. 4):
 Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 gelten für neu abgeschlossene Spareinlagenverträge ab dem 1. November 2000. Bei zu diesem Zeitpunkt bestehenden Sparbüchern, die nicht auf Namen des Kunden lauten, insbesondere Überbringersparbücher, dürfen unbeschadet § 40 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 Ein- und Auszahlungen nach dem 30. Juni 2002 nur erfolgen, wenn zuvor die in § 31 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 genannten Voraussetzungen erfüllt wurden.
 
+## § 103d
+<!-- {"label":"§ 103d","id":"NOR40020702","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
+
+§ 103d. (1) § 24 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 ist auf hybrides Kapital anzuwenden, das bis zum 1. Mai 2001 ausgegeben wurde, dessen Bedingungen dem zu diesem Zeitpunkt geltenden internationalen Standard entsprochen haben und dessen Ausgabe und Bedingungen dem Bundesminister für Finanzen bis zu diesem Zeitpunkt mitgeteilt wurden; die Anrechenbarkeit gemäß § 24 Abs. 2 Z 1 ist unter diesen Voraussetzungen nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 97/2001 auch dann gegeben, wenn die in § 24 Abs. 2 Z 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 genannten Bedingungen nicht vollständig erfüllt werden.
+(2) Eine Einbeziehung von Aktivposten gemäß § 25 Abs. 11 Z 4 in die flüssigen Mittel zweiten Grades eines Kreditinstitutes darf vom 31. August bis zum 31. Dezember 2001 insoweit erfolgen, als das Kreditinstitut in diesem Zeitraum Wertpapiere zur Besicherung des Euro-Bargeldbestandes bei der Oesterreichischen Nationalbank hinterlegt hat.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
@@ -2915,7 +2921,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40014765","since":"2001-01-06","amended_by":"BGBl. I Nr. 2/2001"} -->
+<!-- {"label":"§ 107","id":"NOR40020704","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -2946,6 +2952,10 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (21) § 25 Abs. 10 Z 9 lit. a und § 103 Z 9 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2001 treten mit 1. Jänner 2001 in Kraft.
 (22) § 3 Abs. 2 Z 5, § 22 Abs. 3 Z 1 lit. a, § 25 Abs. 10 Z 4, § 27 Abs. 2 und 8, § 28 Abs. 2 Z 2, § 31 Abs. 3, § 32 Abs. 4 Z 1 bis 3, § 35 Abs. 1 Z 1 lit. d, § 36 Z 2, § 40 Abs. 1 Z 2 und 4, § 42 Abs. 6, § 59 Abs. 5, § 62 Z 3, § 75 Abs. 1 Z 1, § 76 Abs. 1, § 92 Abs. 1, § 96, § 98 Abs. 1 bis 4 und § 99 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2001 treten am 1. Jänner 2002 in Kraft.
 (23) § 41 Abs. 1a Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2001 tritt am 1. Juli 2002 in Kraft.
+(24) § 36 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2000, § 25 Abs. 10 Z 4, § 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. Juli 2001 in Kraft.
+(25) § 24 Abs. 2 Z 1, 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 tritt mit 1. August 2001 in Kraft.
+(26) Das Inhaltsverzeichnis hinsichtlich der folgenden Bestimmungen, § 62 Z 1a, 1b, 2, 4, 6a, 9, 10, 14 und 15, § 62a, § 63 Abs. 1 bis 1c, Abs. 3, 6a, 7 und 8, § 103c Z 13 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. Jänner 2002 in Kraft.
+(27) Das Inhaltsverzeichnis hinsichtlich der folgenden Bestimmungen, § 2 Z 57, § 4 Abs. 1, 3 und 5 bis 7, § 5, § 6, § 7 Abs. 1 und 2, § 8 Abs. 1, 2, 3 und 5, § 9 Abs. 2, 3 und 5 bis 8, § 9a Abs. 3 und 4, § 10 Abs. 2 bis 8, § 11 Abs. 1, 3 und 4, § 13 Abs. 2 und 3, § 15, § 16, § 17, § 20 Abs. 1 bis 3 und 5 bis 8, § 21 Abs. 1 und 3, § 22 Abs. 3, 6b, 6c, 7, 9 und 10, § 22b Abs. 4, § 22e Abs. 3 bis 5, § 25 Abs. 1 Z 5, Abs. 7 Z 1 und 2, Abs. 10 Z 9, Abs. 12 und 14, § 26 Abs. 3 Z 1 und 5, § 26a Abs. 4 und 6, § 26b Abs. 2 Z 2 und Abs. 3 bis 7, § 27 Abs. 3 Z 1, Abs. 10 und 11, § 30 Abs. 8 und 8a, § 41 Abs. 5 und 8, § 42 Abs. 3 und 4 Z 1, § 43 Abs. 2, § 44, § 59a Abs. 2, § 60 Abs. 3, § 61 Abs. 2, § 63a, § 65 Abs. 4, § 69, § 69a, § 70, § 70a, § 71 Abs. 1 und 2, § 73, § 74 Abs. 1 bis 3 und 5 bis 8, § 75 Abs. 1 und 3 bis 6, § 76, § 77 Abs. 1, 2, 4 bis 6 und der Entfall von Abs. 8, § 77a Abs. 1, 2 und Abs. 3 Z 1, § 78 Abs. 4, § 79, § 80, der Entfall von § 81, § 82 Abs. 2, 3, 5 und 6, § 83 Abs. 1, § 90 Abs. 2 Z 2 und Abs. 5, § 91, § 92 Abs. 10, § 93 Abs. 3, 9 und 10, § 93a Abs. 8, § 93b Abs. 5, § 93c, § 94 Abs. 1 und 2, § 97 Abs. 1, § 98, § 99, § 99a Abs. 1 und 2 und § 103c Z 1 bis 12, Anlage 2 zu § 43 Teil 1 Z 7 unter dem Strich passivseitig sowie die Anlage zu § 73 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. April 2002 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
