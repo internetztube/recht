@@ -464,12 +464,12 @@ ausgeglichen werden, eine Überstundenvergütung.
 ## § 16a
 <!-- {"label":"§ 16a","id":"NOR40047520","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Pauschalvergütung für verlängerten Dienstplan
-§ 16a. (1) Beamten, für die ein Dienstplan gemäß § 48 Abs. 6 des Beamten-Dienstrechtsgesetz 1979 gilt, gebührt für die über die im § 48 Abs. 2 des Beamten-Dienstrechtsgesetzes 1979 angeführte Wochendienstzeit hinausgehende, in den Dienstplan fallende Zeit, eine monatliche Pauschalvergütung.
+**Pauschalvergütung für verlängerten Dienstplan**
+§16a. (1) Beamten, für die ein Dienstplan gemäß §48 Abs.6 des Beamten-Dienstrechtsgesetz1979 gilt, gebührt für die über die im §48 Abs.2 des Beamten-Dienstrechtsgesetzes1979 angeführte Wochendienstzeit hinausgehende, in den Dienstplan fallende Zeit, eine monatliche Pauschalvergütung.
 (2) Bei der Festsetzung der Pauschalvergütung ist auf das Ausmaß und die Intensität der Inanspruchnahme Bedacht zu nehmen. Eine einheitliche Festsetzung der Höhe der Pauschalvergütung für Beamte gleicher Verwendungsgruppen ist zulässig.
 (3) Die Festsetzung der Pauschalvergütung bedarf der Zustimmung des Bundeskanzlers.
-(4) Auf die Pauschalvergütung ist § 15 Abs. 2 letzter Satz und Abs. 3 bis 6 anzuwenden.
-(5) Erfüllt ein Beamter im Bereich des Bundesministeriums für Landesverteidigung innerhalb desselben Monats die Voraussetzung für die Pauschalvergütung einer bestimmten Höhe nicht für den gesamten Kalendermonat, so entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Pauschalvergütung. In diesem Fall gilt § 15 Abs. 6 zweiter Satz nicht.
+(4) Auf die Pauschalvergütung ist §15 Abs.2 letzter Satz und Abs.3 bis 6 anzuwenden.
+(5) Erfüllt ein Beamter im Bereich des Bundesministeriums für Landesverteidigung innerhalb desselben Monats die Voraussetzung für die Pauschalvergütung einer bestimmten Höhe nicht für den gesamten Kalendermonat, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Pauschalvergütung. In diesem Fall gilt §15 Abs.6 zweiter Satz nicht.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40013832","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -1327,15 +1327,15 @@ Gehalts- St 1 St 2 St 3
 stufe __________________________________________
 Euro
 _____________________________________________________
-1 3132,4 - -
-2 3568,3 - -
-3 3964,5 - -
-4 4360,8 4654,0 -
-5 4757,1 5129,5 6238,9
-6 5113,6 5605,0 6793,7
-7 5391,0 6080,5 7348,6
-8 5628,8 6516,4 8241,6
-Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 9 272,8€.
+1 3204,4 -- --
+2 3650,4 -- --
+3 4055,7 -- --
+4 4461,1 4761,0 --
+5 4866,5 5247,5 6382,4
+6 5231,2 5733,9 6950,0
+7 5515,0 6220,4 7517,6
+8 5758,3 6666,3 8431,2
+Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 9 486,1 Euro.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe St 1:
   - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
@@ -1680,11 +1680,15 @@ zulagen- 1 bis 8 9 bis 12 13
 gruppe ____________________________________________
 Euro
 _______________________________________________________
-I 701,4 749,5 795,8
-II 631,0 675,1 716,1
-III 560,7 599,6 636,6
-IV 490,5 524,5 557,8
-V 420,7 449,3 476,9
+I 717,5 766,7 814,1
+_______________________________________________________
+II 645,5 690,6 732,6
+_______________________________________________________
+III 573,6 613,4 651,2
+_______________________________________________________
+IV 501,8 536,6 570,6
+_______________________________________________________
+V 430,4 459,6 487,9
 b) für Leiter der Verwendungsgruppe L 1
 _______________________________________________________
 in der in den Gehaltsstufen ab der
@@ -1693,11 +1697,15 @@ zulagen- 2 bis 9 10 bis 13 14
 gruppe ____________________________________________
 Euro
 _______________________________________________________
-I 625,4 668,5 709,7
-II 562,9 602,2 638,8
-III 500,1 535,3 567,7
-IV 437,3 468,0 497,2
-V 375,3 400,8 425,6
+I 639,8 683,9 726,0
+_______________________________________________________
+II 575,8 616,1 653,5
+_______________________________________________________
+III 511,6 547,6 580,8
+_______________________________________________________
+IV 447,4 478,8 508,6
+_______________________________________________________
+V 383,9 410,0 435,4
 c) für Leiter der Verwendungsgruppen L 2a 2
 _______________________________________________________
 in der in den Gehaltsstufen ab der
@@ -1706,11 +1714,15 @@ zulagen- 1 bis 8 9 bis 12 13
 gruppe ____________________________________________
 Euro
 _______________________________________________________
-I 285,9 309,2 332,9
-II 234,5 253,1 272,3
-III 188,4 202,7 216,8
-IV 157,6 169,0 180,6
-V 131,3 140,9 150,5
+I 292,5 316,3 340,6
+_______________________________________________________
+II 239,9 258,9 278,6
+_______________________________________________________
+III 192,7 207,4 221,8
+_______________________________________________________
+IV 161,2 172,9 184,8
+_______________________________________________________
+V 134,3 144,1 154,0
 d) für Leiter der Verwendungsgruppen L 2a 1 und L 2b 1
 _______________________________________________________
 in der in den Gehaltsstufen ab der
@@ -1719,11 +1731,15 @@ zulagen- 1 bis 8 9 bis 12 13
 gruppe ____________________________________________
 Euro
 _______________________________________________________
-I 222,5 243,0 261,8
-II 187,7 203,7 217,4
-III 156,7 169,4 180,9
-IV 130,7 142,1 150,5
-V 94,2 101,6 108,4
+I 227,5 248,6 267,8
+_______________________________________________________
+II 192,0 208,4 222,4
+_______________________________________________________
+III 160,3 173,3 185,1
+_______________________________________________________
+IV 133,7 145,4 154,0
+_______________________________________________________
+V 96,4 103,9 110,9
 e) für Leiter der Verwendungsgruppe L 3
 _______________________________________________________
 in der in den Gehaltsstufen ab der
@@ -1732,12 +1748,17 @@ zulagen- 1 bis 10 11 bis 15 16
 gruppe ____________________________________________
 Euro
 _______________________________________________________
-I 176,4 180,0 191,8
-II 130,7 135,4 145,1
-III 122,5 125,4 133,0
-IV 88,1 90,6 96,0
-V 61,5 62,8 66,0
-VI 42,7 45,0 48,8
+I 180,5 184,1 196,2
+_______________________________________________________
+II 133,7 138,5 148,4
+_______________________________________________________
+III 125,3 128,3 136,1
+_______________________________________________________
+IV 90,1 92,7 98,2
+_______________________________________________________
+V 62,9 64,2 67,5
+_______________________________________________________
+VI 43,7 46,0 49,9
 (3) Die Dienstzulage der Leiter der Verwendungsgruppe L 1 erhöht sich nach sechsjähriger Ausübung der Funktion um 15 vH, nach zehnjähriger Ausübung der Funktion um 25 vH und nach vierzehnjähriger Ausübung der Funktion um 40 vH. In die Zeit der Ausübung der Funktion sind Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder der pädagogischen Leitung einer Expositur oder der Ausübung einer Inspektionsfunktion im vollen Beschäftigungsausmaß zur Gänze und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 oder gemäß § 71 Abs. 4 oder gemäß § 169 Abs. 2 gebührt, zu zwei Dritteln einzurechnen.
 (4) Die Dienstzulage der Leiter der Verwendungsgruppe L 2 erhöht sich nach achtjähriger Ausübung der Funktion um 15 vH, nach zwölfjähriger Ausübung der Funktion um 25 vH und nach sechzehnjähriger Ausübung der Funktion um 40 vH. Zeiträume der Ausübung der Leiterfunktion, für die eine Dienstzulage gemäß Abs. 2 lit. d gebührt, und Zeiträume der Ausübung einer Funktion, für die eine Dienstzulage gemäß § 58 Abs. 1 gebührt, sind in die Zeiträume der Ausübung einer Leiterfunktion, für die die Dienstzulage gemäß Abs. 2 lit. c gebührt, zu zwei Dritteln einzurechnen. Zeiträume einer Betrauung mit der Leitung von Unterrichtsanstalten oder mit der pädagogischen Leitung einer Expositur (§ 59 Abs. 1) oder der Ausübung einer Inspektionsfunktion sind der Zeit der Innehabung der Funktion gleichzuhalten.
 (5) Leitern der Verwendungsgruppe L 2a 2 an höheren Lehranstalten gebührt die Dienstzulage, die ihnen gemäß Abs. 2 lit. b gebühren würde, wenn sie in die Verwendungsgruppe L 1 überstellt worden wären.
@@ -1811,7 +1832,7 @@ In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z
 <!-- {"label":"§ 59","id":"NOR40060343","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
-(2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter gemäß § 23 KH-OG sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 207,9 €.
+(2) Lehrern der Verwendungsgruppe L 1, die Abteilungsleiter gemäß § 23 KH-OG sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage in der Höhe von 212,7 Euro.
 (3) Lehrern der Verwendungsgruppe L 1, die an Akademien in Lehrveranstaltungen unterrichten, für die Arbeitsplätze der Verwendungsgruppe L PA (Anlage 1 Z 22 zum Beamten-Dienstrechtsgesetz) vorgesehen sind und die die Ernennungserfordernisse für die entsprechenden Verwendungen in der Verwendungsgruppe L PA erfüllen, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt und dem Gehalt der Verwendungsgruppe L PA in der Gehaltsstufe, die sich im Falle einer Überstellung in diese Verwendungsgruppe ergeben würde, sofern dieses Gehalt das Gehalt der Verwendungsgruppe L 1 übersteigt. § 58 Abs. 7 gilt sinngemäß.
 (4) Lehrern der Verwendungsgruppe L 2a 2, die
 - 1. an Pädagogischen Akademien, Religionspädagogischen Akademien oder Berufspädagogischen Akademien in den Fachdidaktischen Studienveranstaltungen und Schulpraktische Studien sowie in ergänzenden Studienveranstaltungen,
@@ -2059,8 +2080,9 @@ der Z 1 bis 9 10
 _________________________________
 Euro
 ___________________________________________________
-1 und 2 62,9 72,6
-3 115,2 115,2
+1 und 2 64,3 74,3
+___________________________________________________
+3 117,8 117,8
 § 58 Abs. 7 gilt sinngemäß.
 (2) Die Dienstzulage nach Abs. 1 beträgt jedoch höchstens den Unterschied zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und
 - 1. im Fall des Abs. 1 Z 1 dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 in der gleichen Gehaltsstufe,
@@ -2069,7 +2091,7 @@ Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (3) Für die Dauer der betreffenden Verwendung gebührt
 - 1. Lehrern der Verwendungsgruppe L 3, die - ohne die im § 58 Abs. 5 Z 3 oder 4 angeführten Befähigungen aufzuweisen - in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden und
 - 2. Religionslehrern der Verwendungsgruppe L 3, die an Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen verwendet werden,
-eine Dienstzulage von 41,2 €. Sie erhöht sich bei den an Polytechnischen Schulen verwendeten Lehrern um 34,4 €. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
+eine Dienstzulage von 42,1 Euro. Sie erhöht sich bei den an Polytechnischen Schulen verwendeten Lehrern um 35,2 Euro. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (4) Abs. 3 ist auf Lehrer der Verwendungsgruppe L 2b 1, die das Ernennungserfordernis für diese Verwendungsgruppe ausschließlich nach Z 26.2 lit. b oder Z 26.8 der Anlage 1 zum BDG 1979 in der gemäß § 248a BDG 1979 anzuwendenden Fassung erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 12,6 Euro und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 10,5 Euro beträgt; Abs. 1 ist auf diese Lehrer nicht anzuwenden.
 (5) Erziehern der Verwendungsgruppe L 2b 1 mit der Befähigung und Verwendung als Sondererzieher, die nicht die Voraussetzungen des § 59a Abs. 3 erfüllen, gebührt eine Dienstzulage in halber Höhe der Dienstzulage nach § 59a Abs. 3.
 (6) Lehrern, auf die § 59a Abs. 4 nur deswegen nicht anzuwenden ist, weil sie mit der Erteilung des in dieser Bestimmung angeführten Unterrichtes nicht ganzjährig, sondern nur während eines Semesters betraut sind, gebührt für die Dauer der Erteilung dieses Unterrichtes eine Dienstzulage nach der entsprechenden Bestimmung des § 59a Abs. 5 und Abs. 5a Z 1 und 2.
@@ -2190,27 +2212,27 @@ Vergütung für Kustodiate und Nebenleistungen
 § 61b. (1) Einem Lehrer, der für ein Schuljahr eine der angeführten organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlungen (Kustodiate) verwaltet oder eine der angeführten Nebenleistungen erbringt, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
 1. für die in der Anlage 2 angeführten Tätigkeiten jeweils im
 Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe II
-a) für Lehrer der Verwendungsgruppe L 1 und L PA ... 121,9 €,
-b) für Lehrer der übrigen Verwendungsgruppen ....... 102,9 €,
+a) für Lehrer der Verwendungsgruppe L 1 und L PA ... 124,7 Euro,
+b) für Lehrer der übrigen Verwendungsgruppen ....... 105,3 Euro,
 2. für die in der Anlage 3 angeführten Tätigkeiten
 jeweils im Ausmaß einer Wochenstunde der
 Lehrverpflichtungsgruppe V
-a) für Lehrer der Verwendungsgruppe L 1 und L PA ... 95,2 €,
-b) für Lehrer der übrigen Verwendungsgruppen ....... 83,8 €,
+a) für Lehrer der Verwendungsgruppe L 1 und L PA ... 97,4 Euro,
+b) für Lehrer der übrigen Verwendungsgruppen ....... 85,7 Euro,
 3. für die in der Anlage 4 Abschnitt A und B angeführten
 Tätigkeiten an allgemein bildenen Übungsschulen sowie
 die in der Anlage 4 Abschnitt C Z 1 angeführten
 Tätigkeiten an mittleren und höheren Schulen jeweils
 im Ausmaß einer Wochenstunde der
 Lehrverpflichtungsgruppe VI
-a) für Lehrer der Verwendungsgruppe L 1 und L PA ... 83,8 €,
-b) für Lehrer der übrigen Verwendungsgruppen ....... 68,5 €,
+a) für Lehrer der Verwendungsgruppe L 1 und L PA ... 85,7 Euro,
+b) für Lehrer der übrigen Verwendungsgruppen ....... 70,1 Euro,
 4. für die in der Anlage 4 Abschnitt C Z 2 angeführten
 Tätigkeiten an mittleren und höheren Schulen im Ausmaß
 einer halben Wochenstunde der
 Lehrverpflichtungsgruppe VI
-a) für Lehrer der Verwendungsgruppe L 1 ............ 41,9 €,
-b) für Lehrer der übrigen Verwendungsgruppen ....... 34,3 €.
+a) für Lehrer der Verwendungsgruppe L 1 ............ 42,9 Euro,
+b) für Lehrer der übrigen Verwendungsgruppen ....... 35,1 Euro.
 (2) Zusätzlich zu den gemäß Abs. 1 sowie auf Grund einer Verordnung gemäß Abs. 3 an einer Schule zustehenden Vergütungen kann der Schulleiter für besondere Nebenleistungen an mittleren und höheren Schulen
 - 1. mit mindestens 11 Klassen Tätigkeiten im Ausmaß von einer Wochenstunde
 - 2. mit mindestens 20 Klassen Tätigkeiten im Ausmaß von zwei Wochenstunden
@@ -2231,9 +2253,9 @@ Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätz
 
 Vergütung für die Klassenführung bei den Landeslehrern
 § 61c. (1) Einem Lehrer
-- 1. an Volksschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 57,1 €,
-- 2. an Hauptschulen, Polytechnischen Schulen oder an Sonderschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 114,3 €,
-- 3. an Berufsschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 114,3 €, bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der doppelten Höhe.
+- 1. an Volksschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 58,4 Euro,
+- 2. an Hauptschulen, Polytechnischen Schulen oder an Sonderschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 116,9 Euro,
+- 3. an Berufsschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 116,9 €, bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der doppelten Höhe.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (3) Wird während eines Monats ein anderer Lehrer mit der Führung der Klassenvorstandsgeschäfte betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
 (4) Auf Lehrer an Berufsschulen, die aus Gründen der Schulorganisation die Klassenvorstandsgeschäfte während des Unterrichtsjahres in unterschiedlichem Ausmaß zu führen haben, sind Abs. 1 und 3 mit der Maßgabe anzuwenden, dass die Gesamthöhe der Vergütung in einem Schuljahr jener eines Lehrers entspricht, der die Führung von Klassenvorstandsgeschäften gleichmäßig während des gesamten Unterrichtsjahres zu führen hat.
@@ -5250,29 +5272,29 @@ Erster Stellvertreter des Leiters der
 Generalprokuratur
 (2) Das Gehalt der Staatsanwälte der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt.
 Es beträgt:
-_________________________________________________
+_____________________________________________________
 in der Gehaltsgruppe
-in der ____________________________________
+in der __________________________________________
 Gehalts- I II III
-stufe ____________________________________
+stufe __________________________________________
 Euro
-_________________________________________________
-1 2027,9 - -
-2 2240,4 - -
-3 2453,3 - -
-4 2665,8 - -
-5 2878,5 - -
-6 3091,4 - -
-7 3304,3 - -
-8 3443,9 3622,3 -
-9 3645,9 3835,0 3884,7
-10 3848,3 4047,7 4097,3
-11 4050,9 4260,4 4523,1
-12 4253,1 4473,3 5161,2
-13 4455,2 4685,7 5373,9
-14 4668,0 5111,1 5586,8
-15 4880,8 5536,6 5799,3
-16 5093,6 5749,5 6012,1
+_____________________________________________________
+1 2074,5 -- --
+2 2291,9 -- --
+3 2509,7 -- --
+4 2727,1 -- --
+5 2944,7 -- --
+6 3162,5 -- --
+7 3380,3 -- --
+8 3523,1 3705,6 --
+9 3729,8 3923,2 3974,0
+10 3936,8 4140,8 4191,5
+11 4144,1 4358,4 4627,1
+12 4350,9 4576,2 5279,9
+13 4557,7 4793,5 5497,5
+14 4775,4 5228,7 5715,3
+15 4993,1 5663,9 5932,7
+16 5210,8 5881,7 6150,4
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 anzuwenden.
 (4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
 (5) Abweichend vom Abs.4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs.3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des §8 Abs.2 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
