@@ -376,12 +376,6 @@ c) Übergabe des Vermögens.
 Haftung des Vormundes aus fremdem Verschulden.
 § 264. Insgemein hat ein Vormund nur für sein Verschulden und nicht auch für das Verschulden der ihm Untergeordneten zu haften. Hat er aber wissentlich unfähige Personen angestellet, hat er solche beybehalten, oder nicht auf den Ersatz des von ihnen verursachten Schadens gedrungen; so ist er auch dieser Nachlässigkeit wegen verantwortlich.
 
-## § 265
-<!-- {"label":"§ 265","id":"NOR12017991","since":"1812-01-01"} -->
-
-Subsidiarische Haftung des vormundschaftlichen Gerichtes.
-§ 265. Selbst das vormundschaftliche Gericht, welches sein Amt zum Nachtheile eines Minderjährigen veranlässiget hat, ist dafür verantwortlich, und wenn andere Mittel zum Ersatze mangeln, den Schaden zu ersetzen verbunden.
-
 ## § 267
 <!-- {"label":"§ 267","id":"NOR12017993","since":"1812-01-01"} -->
 

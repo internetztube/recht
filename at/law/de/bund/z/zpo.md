@@ -2854,3 +2854,25 @@ Wenn mehr als zwei Schiedsrichter zur Entscheidung berufen sind, ist der Schieds
 §. 599.
 (1) Die Vorschriften dieses Abschnittes finden auf Schiedsgerichte sinngemäße Anwendung, die in gesetzlich zulässiger Weise durch letztwillige oder andere nicht auf Vereinbarung der streitenden Theile beruhende Verfügungen oder durch Statuten angeordnet werden. Die Anwendung der §§. 586, 592 und 595 kann auch nicht durch einseitige Verfügungen oder durch Statutenbestimmungen wirksam ausgeschlossen werden.
 (2) Die in Gemäßheit des Gesetzes vom 15. November 1867, R. G. Bl. Nr. 134, zur Schlichtung von Streitigkeiten aus dem Vereinsverhältnisse errichteten Schiedsgerichte sind den Bestimmungen dieses Abschnittes nicht unterworfen.
+
+## § 600
+<!-- {"label":"§ 600","id":"NOR12020746","since":"1949-02-01"} -->
+
+Fünfter Abschnitt.
+Verfahren in Streitigkeiten wegen der
+von richterlichen Beamten zugefügten
+Rechtsverletzungen.
+§. 600.
+(Anm.: Aufgehoben durch § 15, BGBl. Nr. 20/1949)
+
+## § 601
+<!-- {"label":"§ 601","id":"NOR12020747","since":"1949-02-01"} -->
+
+§. 601.
+(Anm.: Aufgehoben durch § 15, BGBl. Nr. 20/1949)
+
+## § 602
+<!-- {"label":"§ 602","id":"NOR12020748","since":"1949-02-01"} -->
+
+§. 602.
+(Anm.: Aufgehoben durch § 15, BGBl. Nr. 20/1949)
