@@ -352,3 +352,15 @@ sofern es sich hiebei um leichte und vereinzelte Arbeiten handelt und die unter 
 **ARTIKEL II**
 **Änderung**
 §33. (entfällt samt Überschrift, Art.IV Z2 der Kundmachung)
+
+## Art. 2 § 34
+<!-- {"label":"Art. 2 § 34","id":"NOR12103127","since":"1992-04-01","amended_by":"BGBl. Nr. 175/1992"} -->
+
+**Vollziehung**
+§34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich der §§11 Abs.6 und 11a der Bundesminister für Unterricht, Kunst und Sport im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, auch im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten;
+- 2. hinsichtlich des §17 Abs.6 und 7 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundeskanzler;
+- 3. hinsichtlich der Betriebe, die der bergbehördlichen Aufsicht unterstehen, der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
+- 4. hinsichtlich der Betriebe, die in den Wirkungsbereich der Verkehrs-Arbeitsinspektion fallen, der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit und Soziales;
+- 5. hinsichtlich aller anderen Bestimmungen der Bundesminister für Arbeit und Soziales.
+(2) Die §§18 Abs.3a, 19 Abs.2 und 3 sowie §27a, in der Fassung des Bundesgesetzes BGBl. Nr.175/1992, treten mit 1.Mai 1992 in Kraft.
