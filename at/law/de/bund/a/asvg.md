@@ -1257,12 +1257,13 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (6) Die Rückforderung ungebührlich entrichteter Beiträge steht dem Versicherten zu, soweit er die Beiträge selbst getragen hat, im übrigen dem Dienstgeber.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12093524","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
+<!-- {"label":"§ 70","id":"NOR12113112","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **Anrechnung für die Höherversicherung bzw. Erstattung von Beiträgen in der Pensionsversicherung**
 § 70. (1) Überschreitet in einem Beitragsjahr (§ 242 Abs. 6) bei einer versicherungspflichtigen Beschäftigung oder bei gleichzeitig ausgeübten versicherungspflichtigen Beschäftigungen oder bei versicherungspflichtigen Beschäftigungen und selbständigen Erwerbstätigkeiten in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen die Summe der Beträge des 35fachen der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung, wobei sich deckende Beitragsmonate nur einmal zu zählen sind, so gilt der Beitrag zur Pensionsversicherung, der auf den Überschreitungsbetrag entfällt, wenn nicht nach Abs. 2 Beiträge erstattet wurden, im Rahmen der Bestimmungen des § 77 Abs. 2 als Beitrag zur Höherversicherung; hiebei ist als Beitragssatz jeweils der aus der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 3 lit. a und § 51a sich ergebende Beitragssatz zur Zeit der Entrichtung heranzuziehen. Beitragsteile, die im Rahmen der Bestimmungen des § 77 Abs. 2 nicht als Beitrag zur Höherversicherung gelten, sind bei Anfall einer Leistung aus den Versicherungsfällen des Alters oder der geminderten Arbeitsfähigkeit aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 108 Abs. 4) in halber Höhe zu erstatten.
 (2) Der (die) Versicherte kann bei sonstigem Ausschluß bis 31. Jänner eines jeden Kalenderjahres für im Vorjahr fällig gewordene Beiträge bei einem der beteiligten Versicherungsträger den Antrag stellen, ihm (ihr) den auf den Überschreitungsbetrag (Abs. 1) entfallenden Beitrag oder den gemäß § 77 Abs. 2 zur Höherversicherung nicht anrechenbaren Beitrag zu erstatten, wobei der halbe Beitragssatz nach Abs. 1 anzuwenden ist. Wird eine Pflichtversicherung, die in dem betreffenden Kalenderjahr eine Mehrfachversicherung bewirkt, erst nach Ablauf des betreffenden Kalenderjahres festgestellt, dann verlängert sich die Antragsfrist bis zum Ende des auf die Feststellung der Mehrfachversicherung folgenden Kalendermonates.
 (3) Der nach Abs. 1 oder Abs. 2 zu erstattende Betrag ist dem auszahlenden Versicherungsträger aus dem Ausgleichsfonds der Pensionsversicherungsträger (§ 447g) zu ersetzen.
+(4) Die Abs. 1 bis 3 sind auf die Fälle eines Anrechnungsbetrages gemäß § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, mit der Maßgabe anzuwenden, daß der Antrag gemäß Abs. 2 binnen sechs Monaten nach dem Ende des Anspruches auf Bezüge oder auf Bezugsfortzahlung nach dem Bundesbezügegesetz für den gesamten Zeitraum der Funktionsausübung gemäß § 12 des Bundesbezügegesetzes gestellt werden kann.
 
 ## § 70a
 <!-- {"label":"§ 70a","id":"NOR12093525","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
@@ -3377,7 +3378,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 224. Unter Versicherungszeiten sind die in den §§ 225 und 226 angeführten Beitragszeiten und die in den §§ 227, 228 und 229 angeführten Ersatzzeiten zu verstehen.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR12115890","since":"1996-07-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 225","id":"NOR12115891","since":"1997-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Beitragszeiten nach dem 31. Dezember 1955.**
 § 225. (1) Als Beitragszeiten aus der Zeit nach dem 31. Dezember 1955 sind anzusehen:
@@ -3548,7 +3549,7 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 (3) Abs. 1 gilt nicht bei Anwendung der §§ 308 und 529.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR12093730","since":"1993-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 230","id":"NOR12113114","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **Unwirksame Beiträge.**
 § 230. (1) Beiträge, die nach dem Stichtage (§ 223 Abs. 2) für einen anderen Beitragszeitraum als den letzten dem Stichtag zeitlich unmittelbar vorangehenden entrichtet werden, sind für die Leistung aus dem eingetretenen Versicherungsfall unwirksam.
@@ -3556,7 +3557,7 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 - a) auf Beiträge für Zeiträume, für welche die Versicherungspflicht oder die Berechtigung zur freiwilligen Versicherung erst nach dem Stichtag (§ 223 Abs. 2) in einem schon vorher eingeleiteten Verfahren festgestellt wurde;
 - b) auf Beiträge, die auf Grund nachträglicher gerichtlicher Entscheidungen oder gerichtlicher Vergleiche über Entgeltansprüche nachzuentrichten sind.
 - c) auf Beiträge, die nach den Vorschriften der §§ 225 Abs. 3 und 226 Abs. 3 als wirksam entrichtet anerkannt wurden;
-- d) in den Fällen der §§ 311, 314, 314a und 531 dieses Bundesgesetzes, des § 175 des Gewerblichen Sozialversicherungsgesetzes bzw. des § 167 des Bauern-Sozialversicherungsgesetzes;
+- d) in den Fällen der §§ 311, 314, 314a und 531 dieses Bundesgesetzes, des § 175 des Gewerblichen Sozialversicherungsgesetzes bzw. des § 167 des Bauern-Sozialversicherungsgesetzes sowie des § 13 Abs. 3 des Bundesbezügegesetzes und des § 49h Abs. 3 des Bezügegesetzes;
 - e) auf Beiträge, die wegen Verletzung der Meldepflicht nachzuzahlen waren, soweit auf sie nicht § 56 Anwendung findet und soweit die Meldepflicht anderen Personen als dem Versicherten selbst obliegt;
 - f) auf Beiträge, die gemäß § 77 Abs. 5 zweiter Satz aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen sind,
 - g) auf Beiträge, die zur Erhöhung von Leistungen gemäß § 261b führen.
@@ -3759,11 +3760,11 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 844,75 €)
 (7) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR12093746","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 243","id":"NOR12113115","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **Beitragsgrundlage in normalen Fällen**
 § 243. (1) Beitragsgrundlage ist
-- 1. für Beitragszeiten nach § 225 Abs. 1 Z. 1 und 2 die allgemeine Beitragsgrundlage nach den §§ 44 bis 47, für Beitragszeiten nach § 225 Abs. 1 Z 3 die Beitragsgrundlage nach § 76a oder § 76b, für die Beitragszeiten nach § 225 Abs. 1 Z. 4 das Entgelt, auf das der Dienstnehmer im pensionsversicherungsfreien Dienstverhältnis jeweils Anspruch hatte, für die Beitragszeiten nach § 225 Abs. 1 Z 6 in den Fällen des § 314 Abs. 4 ein Betrag in der Höhe des in der betreffenden Zeit üblichen Arbeitsverdienstes eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten, in den Fällen des § 314a Abs. 5 der danach als Entgelt geltende Betrag, für Beitragszeiten in der Versicherung der unständig beschäftigten Arbeiter in der Land- und Forstwirtschaft die Beitragsgrundlage nach § 470 Abs. 3, für gemäß § 96 des Notarversicherungsgesetzes 1972 als Beitragszeiten nach § 225 geltende Zeiten die für die Ermittlung des Überweisungsbetrages nach dem Notarversicherungsgesetz 1972 maßgebende Beitragsgrundlage;
+- 1. für Beitragszeiten nach § 225 Abs. 1 Z. 1 und 2 die allgemeine Beitragsgrundlage nach den §§ 44 bis 47, für Beitragszeiten nach § 225 Abs. 1 Z 3 die Beitragsgrundlage nach § 76a oder § 76b, für die Beitragszeiten nach § 225 Abs. 1 Z. 4 das Entgelt, auf das der Dienstnehmer im pensionsversicherungsfreien Dienstverhältnis jeweils Anspruch hatte, für die Beitragszeiten nach § 225 Abs. 1 Z 6 in den Fällen des § 314 Abs. 4 ein Betrag in der Höhe des in der betreffenden Zeit üblichen Arbeitsverdienstes eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten, in den Fällen des § 314a Abs. 5 der danach als Entgelt geltende Betrag, für Beitragszeiten nach § 225 Abs. 1 Z 7 die Beitragsgrundlage gemäß § 12 Abs. 1 des Bundesbezügegesetzes bzw. die der Bemessung der Pensionsbeiträge gemäß den §§ 12, 19a oder 23g des Bezügegesetzes zugrundeliegenden Bezüge, soweit hiefür gemäß § 49h Abs. 3 des Bezügegesetzes ein Überweisungsbetrag geleistet worden ist, für Beitragszeiten in der Versicherung der unständig beschäftigten Arbeiter in der Land- und Forstwirtschaft die Beitragsgrundlage nach § 470 Abs. 3, für gemäß § 96 des Notarversicherungsgesetzes 1972 als Beitragszeiten nach § 225 geltende Zeiten die für die Ermittlung des Überweisungsbetrages nach dem Notarversicherungsgesetz 1972 maßgebende Beitragsgrundlage;
 - 2. für vor dem 1. Jänner 1956 gelegene Beitragszeiten
   - a) wenn in den Unterlagen für die Bemessung der Steigerungsbeträge nach den vor dem 1. Jänner 1956 in Geltung gestandenen Rechtsvorschriften ein Arbeitsverdienst vorgemerkt ist, dieser Arbeitsverdienst;
   - b) wenn in den Unterlagen für die Bemessung der Steigerungsbeträge nach den vor dem 1. Jänner 1956 in Geltung gestandenen Rechtsvorschriften eine Beitrags(Gehalts)klasse vorgemerkt ist, der in der Anlage 2 angegebene Betrag;
@@ -5711,7 +5712,7 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 (2) Überdies sind Verwaltungskörper bei der Allgemeinen Unfallversicherungsanstalt und der Pensionsversicherungsanstalt der Arbeiter am Sitz der Landesstellen die Landesstellenausschüsse.
 
 ## § 420
-<!-- {"label":"§ 420","id":"NOR12093970","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 420","id":"NOR12113116","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **Versicherungsvertreter**
 § 420. (1) Die Verwaltungskörper bestehen aus Vertretern der Dienstnehmer und Vertretern der Dienstgeber (Versicherungsvertreter). Bei der Allgemeinen Unfallversicherungsanstalt sind die gemäß § 8 Abs. 1 Z 3 lit. a pflichtversicherten selbständig Erwerbstätigen, auch wenn sie pflichtversicherte Dienstnehmer nicht beschäftigen, bei der Entsendung der Versicherungsvertreter den Dienstgebern gleichgestellt.
@@ -5724,7 +5725,7 @@ sein.
 (4) Kein Mitglied eines Verwaltungskörpers darf in diesem mehr als eine Stimme führen.
 (5) Die Tätigkeit als Mitglied eines Verwaltungskörpers erfolgt auf Grund einer öffentlichen Verpflichtung und begründet kein Dienstverhältnis zum Versicherungsträger. Hiefür gebühren Entschädigungen nach folgenden Grundsätzen:
 - 1. Die Mitglieder der Verwaltungskörper haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten nach Maßgabe von Richtlinien gemäß § 31 Abs. 5 Z 31.
-- 2. Der Präsident und die Vizepräsidenten des Hauptverbandes, die Obmänner und Obmann-Stellvertreter, die Vorsitzenden und die Vorsitzenden-Stellvertreter der Kontrollversammlungen und der Landesstellenausschüsse haben Anspruch auf Funktionsgebühren. Das Nähere hat der Bundesminister für Arbeit und Soziales nach Anhörung des Hauptverbandes durch Verordnung unter Bedachtnahme auf den örtlichen Wirkungsbereich, die Zahl der Versicherten des jeweiligen Versicherungsträgers und eine Mindestdauer der Funktion zu bestimmen; dabei darf die für einen Monat zustehende Funktionsgebühr 90 vH des Betrages nicht übersteigen, der dem Anfangsbezug eines Mitgliedes des Nationalrates entspricht.
+- 2. Der Präsident und die Vizepräsidenten des Hauptverbandes, die Obmänner und Obmann-Stellvertreter, die Vorsitzenden und die Vorsitzenden-Stellvertreter der Kontrollversammlungen und der Landesstellenausschüsse haben Anspruch auf Funktionsgebühren. Das Nähere hat der Bundesminister für Arbeit, Gesundheit und Soziales nach Anhörung des Hauptverbandes durch Verordnung unter Bedachtnahme auf den örtlichen Wirkungsbereich und die Zahl der Versicherten des jeweiligen Versicherungsträgers zu bestimmen; dabei darf die für ein Jahr zustehende Funktionsgebühr 40 vH des einem Mitglied des Nationalrates jährlich gebührenden Bezuges nicht übersteigen.
 - 3. Die Mitglieder der Verwaltungskörper, soweit sie nicht unter Z 2 fallen, haben Anspruch auf Sitzungsgeld, dessen Höhe durch Verordnung des Bundesministers für Arbeit und Soziales nach Anhörung des Hauptverbandes festzusetzen ist.
 § 107 Abs. 4 ist anzuwenden.
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
@@ -7674,7 +7675,7 @@ nicht anzuwenden.
 (3) Für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 sind die §§ 2 Abs. 2 Z 11, 5 Abs. 2, 122 Abs. 2 Z 3 und 4 und Abs. 3, 176 Abs. 1 Z 8, 227a Abs. 5 Z 1 und Abs. 6, 238 Abs. 2 Z 2 und 447g Abs. 3 Z 1 lit. b weiterhin in der am 30. Juni 1997 geltenden Fassung anzuwenden.
 
 ## § 569
-<!-- {"label":"§ 569","id":"NOR12113117","since":"1997-07-04","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 569","id":"NOR12115986","since":"1997-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 § 569. Die §§ 70 Abs. 4, 225 Abs. 1 Z 6 und 7, 230 Abs. 2 lit. d, 243 Abs. 1 Z 1 und 420 Abs. 5 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft.
 

@@ -35,24 +35,17 @@ language_status: "official"
 (5) Der Präsident kann dem Vizepräsidenten auch, abgesehen vom Falle des Abs. 2, den Vorsitz bei Verhandlungen und Beratungen übertragen. Der Vizepräsident ist berechtigt, an den Verhandlungen, in denen er nicht den Vorsitz führt, als Stimmführer teilzunehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12004550","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
+<!-- {"label":"§ 4","id":"NOR12016250","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
-§ 4. (1) die Mitglieder des Verfassungsgerichtshofes erhalten vom Ersten des ihrer Bestellung nachfolgenden Monats an eine Geldentschädigung in folgender Höhe:
-- 1. Der Präsident im Ausmaß von 166 vH,
-- 2. der Vizepräsident im Ausmaß von 138 vH,
-- 3. die ständigen Referenten im Ausmaß von 138 vH,
-- 4. die übrigen Mitglieder im Ausmaß von 83 vH
-des Bezuges, auf den jeweils ein Mitglied des Nationalrates Anspruch hätte, wenn es seit der Ernennung zum Mitglied des Verfassungsgerichtshofes dem Nationalrat als Abgeordneter angehören würde. Die Mitglieder des Verfassungsgerichtshofes erhalten ferner für jeden Monat einen Auslagenersatz in der Höhe von 25 vH ihrer monatlichen Geldentschädigung.
+§ 4. (1) Die Mitglieder des Verfassungsgerichtshofes erhalten ab dem ersten Tag des ihrer Bestellung nachfolgenden Monats eine Geldentschädigung, in einem Prozentsatz bezogen auf den Ausgangsbetrag des § 1 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in folgender Höhe:
+- 1. der Präsident im Ausmaß von 180 vH,
+- 2. der Vizepräsident und die ständigen Referenten im Ausmaß von 160 vH,
+- 3. die übrigen Mitglieder im Ausmaß von 90 vH.
 (2) Bekleidet der Vizepräsident auch die Funktion eines ständigen Referenten, so erhält er für diese Funktion keine Entschädigung.
-(3) Ersatzmitglieder des Verfassungsgerichtshofes erhalten für jede Sitzung, an der sie teilgenommen haben, eine Entschädigung, die für jeden Sitzungstag ein Zehntel der für einen Monat entfallenden Entschädigung der im Abs. 1 Z 4 genannten Mitglieder - bemessen nach dem Anfangsbezug - beträgt; ferner erhalten sie für jeden Sitzungstag einen Auslagenersatz in der Höhe von 25 vH ihrer Entschädigung.
+(3) Ersatzmitglieder des Verfassungsgerichtshofes erhalten für jede Sitzung, an der sie teilgenommen haben, eine Entschädigung, die für jeden Sitzungstag ein Zehntel der für einen Monat entfallenden Entschädigung der in Abs. 1 Z 3 genannten Mitglieder beträgt.
 (4) Außer den Entschädigungen erhalten die Mitglieder des Verfassungsgerichtshofes Sonderzahlungen in sinngemäßer Anwendung der Bestimmungen der §§ 3 Abs. 3 und 7 Abs. 2 des Gehaltsgesetzes 1956, BGBl. Nr. 54.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR12004551","since":"1967-07-01"} -->
-
-§ 5. (1) Der Präsident, der Vizepräsident und die übrigen Mitglieder des Verfassungsgerichtshofes erhalten, wenn sie mindestens sechs Monate im Amt waren, für die Dauer von drei Monaten, wenn sie mindestens ein Jahr im Amt waren, für die Dauer von sechs Monaten, wenn sie aber mindestens drei Jahre im Amt waren, für die Dauer eines Jahres nach Beendigung ihrer Amtstätigkeit die ihnen im Monat des Ausscheidens gebührende Geldentschädigung.
-(2) Die Geldentschädigung nach Abs. 1 gebührt nicht, wenn die Amtstätigkeit infolge eines der in § 10 Abs. 1 lit. b oder c genannten Gründe endet.
-(3) (Anm.: Aufgehoben durch BG BGBl. Nr. 200/1967.)
+(5) Dem Präsidenten des Verfassungsgerichtshofes gebührt ein Dienstwagen, der mit seinem Einverständnis auch dem Vizepräsidenten und den übrigen Mitgliedern des Verfassungsgerichtshofes für Dienstfahrten zur Verfügung zu stellen ist. § 9 Abs. 2 Bundesbezügegesetz, BGBl. I Nr. 64/1997 gilt.
+(6) Außer den Bezügen ist der Präsident des Verfassungsgerichtshofes einem Bundesminister, der Vizepräsident einem Staatssekretär, der mit der Besorgung bestimmter Aufgaben betraut ist, gleichgestellt.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR12004552","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
@@ -61,36 +54,30 @@ des Bezuges, auf den jeweils ein Mitglied des Nationalrates Anspruch hätte, wen
 (2) Die Geldentschädigungen gemäß den §§ 4 und 5 und des Abs. 1 des vorliegenden Paragraphen sind exekutionsfrei.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR12015831","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 5b","id":"NOR12016251","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 § 5b. (1) Den Mitgliedern des Verfassungsgerichtshofes ist auf ihren Antrag nach Beendigung ihrer Amtstätigkeit ein monatlicher Ruhebezug zuzuerkennen. Der Ruhebezug gebührt von dem auf den Antrag folgenden Monatsersten an, frühestens jedoch nach Ablauf der Zeit, für die nach § 5 Abs. 1 die Geldentschädigung weiterbezogen wird.
-(2) Für den Ruhebezug gelten die pensionsrechtlichen Bestimmungen für öffentlich-rechtliche Bundesbedienstete mit der Maßgabe sinngemäß, daß kein Anspruch auf Ruhebezug besteht, wenn die Amtstätigkeit infolge eines der im § 10 Abs. 1 lit. b und c genannten Gründe endet, daß die Ruhegenußbemessungsgrundlage 80 vH der im § 4 Abs. 1 Z 4 festgesetzten Geldentschädigung beträgt, daß nach Vollendung von acht Jahren der Amtstätigkeit 50 vH der Ruhegenußbemessungsgrundlage gebühren und daß sich der Ruhebezug für jedes weitere volle Jahr der Amtstätigkeit um 6 vH der Ruhegenußbemessungsgrundlage erhöht. § 4 Abs. 3 bis 5 des Pensionsgesetzes 1965 ist mit den Maßgaben anzuwenden, daß
+(2) Für den Ruhebezug gelten die pensionsrechtlichen Bestimmungen für öffentlich-rechtliche Bundesbedienstete mit der Maßgabe sinngemäß, daß kein Anspruch auf Ruhebezug besteht, wenn die Amtstätigkeit infolge eines der im § 10 Abs. 1 lit. b und c genannten Gründe endet, daß die Ruhegenußbemessungsgrundlage 80 v.H. der im § 4 Abs. 1 Z 3 festgesetzten Geldentschädigung beträgt, daß nach Vollendung von acht Jahren der Amtstätigkeit 50 v.H. der Ruhegenußbemessungsgrundlage gebühren und daß sich der Ruhebezug für jedes weitere volle Jahr der Amtstätigkeit um 6 v.H. der Ruhegenußbemessungsgrundlage erhöht. § 4 Abs. 3 bis 5 des Pensionsgesetzes 1965 ist mit den Maßgaben anzuwenden, daß
 - 1. anstelle der Versetzung in den Ruhestand die Amtsenthebung vor dem vollendeten 60. Lebensjahr nach § 10 Abs. 1 lit. a oder d dieses Bundesgesetzes zu treten hat und
 - 2. die Ruhegenußbemessungsgrundlage für jeden Monat, der zwischen dem Zeitpunkt der Amtsenthebung und dem Ablauf des Monates liegt, in dem das Mitglied sein 60. Lebensjahr vollendet haben wird, um 0,1667 Prozentpunkte zu kürzen ist.
 Der Ruhebezug darf 50% der Ruhegenußbemessungsgrundlage nicht unterschreiten.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR12015832","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 5c","id":"NOR12016252","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
-§ 5c. (1) Jenen Mitgliedern, die die Funktion des Präsidenten, des Vizepräsidenten oder eines ständigen Referenten ausgeübt haben, gebühren zu dem Ruhebezug Zulagen. Die Zulage beträgt für jedes volle Jahr, in dem eine dieser Funktionen ausgeübt wurde, 8 v. H. des Differenzbetrages zwischen der Geldentschädigung nach § 4 Abs. 1 Z 1 bis 3 und der Geldentschädigung nach § 4 Abs. 1 Z 4, höchstens jedoch 80 v. H. des der höchsten innegehabten Funktion entsprechenden Differenzbetrages. Für die höhere Funktion nicht zur Auswirkung gelangende Zeiten sind dabei der Dauer der nächst niedrigeren innegehabten Funktion zuzurechnen. Im Falle einer Kürzung der Ruhegenußbemessungsgrundlage nach § 5b Abs. 2 letzter Satz ist das im
+§ 5c. (1) Jenen Mitgliedern, die die Funktion des Präsidenten, des Vizepräsidenten oder eines ständigen Referenten ausgeübt haben, gebühren zu dem Ruhebezug Zulagen. Die Zulage beträgt für jedes volle Jahr, in dem eine dieser Funktionen ausgeübt wurde, 8 v. H. des Differenzbetrages zwischen der Geldentschädigung nach § 4 Abs. 1 Z 1 und 2 und der Geldentschädigung nach § 4 Abs. 1 Z 3, höchstens jedoch 80 v. H. des der höchsten innegehabten Funktion entsprechenden Differenzbetrages. Für die höhere Funktion nicht zur Auswirkung gelangende Zeiten sind dabei der Dauer der nächst niedrigeren innegehabten Funktion zuzurechnen. Im Falle einer Kürzung der Ruhegenußbemessungsgrundlage nach § 5b Abs. 2 letzter Satz ist das im
 2. Satz festgelegte Höchstausmaß der Zulage entsprechend zu kürzen.
 (2) Hat das Mitglied noch keinen Anspruch auf Ruhebezug im Sinne des § 5b erworben, jedoch zumindest drei Jahre Funktionen nach Abs. 1 innegehabt, so ist ihm auf Antrag ein monatlicher Ruhebezug in Höhe der Zulage zuzuerkennen.
 
 ## § 5d
-<!-- {"label":"§ 5d","id":"NOR12004555","since":"1965-01-01","amended_by":"BGBl. Nr. 297/1964"} -->
+<!-- {"label":"§ 5d","id":"NOR12016253","since":"1997-08-01"} -->
 
 § 5d. Besitzt ein ehemaliger Präsident, Vizepräsident oder ständiger Referent neben einem Anspruch auf Ruhebezug (Zulage) nach §§ 5b und 5c einen Anspruch auf Dienstbezüge oder Ruhegenüsse aus einem Dienstverhältnis gegenüber dem Bund, einem Bundesland, einem Gemeindeverband, einer Gemeinde, einer sonstigen Körperschaft des öffentlichen Rechts, einem Fonds, einer Stiftung oder Anstalt, die von Organen dieser Rechtsträger verwaltet werden, oder Unternehmungen, die solche Rechtsträger allein betreiben, oder an denen solche Rechtsträger beteiligt sind, so ist die Zulage nur in dem Maße flüssigzumachen, als die Summe der Dienstbezüge und Ruhegenüsse einschließlich des Ruhebezuges nach § 5b und der Zulage nach § 5c beim Präsidenten 150 vH, beim Vizepräsidenten und den Referenten 165 vH der Geldentschädigung nach § 4 Abs. 1 Z 1 bis 3 nicht übersteigt.
 
 ## § 5e
-<!-- {"label":"§ 5e","id":"NOR12016266","since":"1997-01-01","amended_by":"BGBl. I Nr. 3/1997"} -->
+<!-- {"label":"§ 5e","id":"NOR12016254","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
-§ 5e. (1) Das Mitglied kann auf die Anwartschaft auf Ruhebezug (Zulage) nach den §§ 5b und 5c oder auf einen von beiden verzichten.
-Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das
-Mitglied
-1. für Zeiten bis zum Ablauf des 31. Dezember 1995 ......... 13 %,
-2. für Zeiten ab dem 1. Jänner 1996 ........................ 14,5%,
-der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichtes ist unzulässig.
-(2) Für die Zeit vom 1. Jänner 1996 bis zum Inkrafttreten der nächsten Novelle des Verfassungsgesrichtshofgesetzes 1953 tritt im Abs. 1 Z 2 an die Stelle des Ausdrucks „14,5%“ der Ausdruck „18,49%“.
+§ 5e. Das Mitglied kann auf die Anwartschaft auf Ruhebezug (Zulage) nach den §§ 5b und 5c oder auf einen von beiden verzichten. Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das Mitglied 18,49% der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichts ist unzulässig.
 
 ## § 5f
 <!-- {"label":"§ 5f","id":"NOR12004557","since":"1965-01-01","amended_by":"BGBl. Nr. 297/1964"} -->
@@ -103,20 +90,20 @@ der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von
 § 5g. Die Bestimmungen der §§ 5b bis 5f finden auch auf ehemalige Mitglieder des Verfassungsgerichtshofes und auf deren Hinterbliebene Anwendung.
 
 ## § 5h
-<!-- {"label":"§ 5h","id":"NOR12016267","since":"1997-01-01","amended_by":"BGBl. I Nr. 3/1997"} -->
+<!-- {"label":"§ 5h","id":"NOR12016255","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 § 5h. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
-- 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz“ tritt der Ausdruck „Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes“.
-- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich für die Zeit vom 1. Jänner 1996 bis zum Inkrafttreten der nächsten Novelle des Verfassungsgerichtshofgesetzes 1953 um 3,99% der Bemessungsgrundlage.
+An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz“ tritt der Ausdruck „Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes“.
 
 ## § 5i
-<!-- {"label":"§ 5i","id":"NOR12015881","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"§ 5i","id":"NOR12016256","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
-§ 5i. (Verfassungsbestimmung) (1) Die Summe von Geldentschädigungen nach § 4, Ansprüchen im Sinne des § 16a Bezügegesetz, BGBl. Nr. 273/1972, in der jeweils geltenden Fassung, und sonstigen Bezügen, Ruhebezügen und Entgelten, die ein Mitglied des Verfassungsgerichtshofes von einer Gebietskörperschaft erhält, darf insgesamt den Höchstbezug eines Bundesministers zuzüglich des Auslagenersatzes nicht übersteigen.
-(2) Für ehemalige Mitglieder des Verfassungsgerichtshofes ist Abs. 1 mit der Maßgabe anzuwenden, daß an die Stelle der Geldentschädigungen nach § 4 der Ruhebezug (Zulage) nach den §§ 5b und 5c und an die Stelle des Höchstbezuges eines Bundesministers zuzüglich des Auslagenersatzes nur der Höchstbezug eines Bundesministers zu treten hat.
-(3) Übersteigt die Summe der Ansprüche nach Abs. 1 oder 2 die dort genannten Grenzen, so sind sämtliche dieser Ansprüche in Anwendung der Kürzungsbestimmung des § 16a Abs. 6 Bezügegesetz zu kürzen.
+§ 5i. (Verfassungsbestimmung) (1) Die Geldentschädigung nach § 4 und die sonstigen Bezüge, Ruhebezüge und Entgelte, die ein Mitglied des Verfassungsgerichtshofes von einem Rechtsträger, der der Kontrolle des Rechnungshofes unterliegt, erhält, darf insgesamt den Bezug eines Bundesministers nicht übersteigen.
+(2) Für ehemalige Mitglieder des Verfassungsgerichtshofes ist Abs. 1 mit der Maßgabe anzuwenden, daß an die Stelle der Geldentschädigung nach § 4 der Ruhebezug (Zulage) nach den §§ 5b und 5c zu treten hat.
+(3) Übersteigt die Summe der Ansprüche nach Abs. 1 oder 2 die dort genannten Grenzen, so ist der Bezug nach § 4 entsprechend zu kürzen.
 (4) Hat ein Mitglied oder ehemaliges Mitglied des Verfassungsgerichtshofes einen Anspruch auf Geldleistungen auf Grund einer Tätigkeit oder früheren Tätigkeit in einem Organ der Europäischen Gemeinschaften (Art. 23c Abs. 1 B-VG), sind abweichend von Abs. 3 die Ansprüche nach den Abs. 1 oder 2 nur in dem Ausmaß auszuzahlen, um das die Summe der Ansprüche auf Geldleistungen (ausgenommen jene, die ausdrücklich als Abgeltung für durch den Wohnsitz am Dienstort entstehende Aufwendungen gewährt werden) von diesen Organen der Europäischen Gemeinschaft hinter der in den Abs. 1 oder 2 angeführten Höchstgrenze zurückbleibt.
 (5) Das Mitglied oder ehemalige Mitglied des Verfassungsgerichtshofes hat sämtliche der in den Abs. 1 bis 4 angeführten Ansprüche auf Geldleistungen sowie Änderungen derselben allen auszahlenden Stellen unverzüglich zu melden.
+(6) Die Abs. 1 bis 5 sind auch auf die Versorgungsbezüge der Hinterbliebenen von ehemaligen Mitgliedern des Verfassungsgerichtshofes anzuwenden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12004560","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
@@ -785,7 +772,7 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 (10) (Verfassungsbestimmung) § 5i in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 tritt mit 1. August 1997 in Kraft.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12014163","since":"1993-07-31","amended_by":"BGBl. Nr. 510/1993"} -->
+<!-- {"label":"§ 90","id":"NOR12016155","since":"1997-08-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
 § 90. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 
