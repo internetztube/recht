@@ -129,20 +129,20 @@ für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stun
 (7) Liegen zusätzliche Behinderungen vor, so ist der Pflegebedarf gemäß § 4 festzustellen. Ergibt diese Beurteilung eine höhere Einstufung, so gebührt das entsprechende Pflegegeld.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12111480","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 5","id":"NOR40019286","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 **3. ABSCHNITT**
 **Pflegegeld**
 Höhe des Pflegegeldes
 § 5. Das Pflegegeld gebührt zwölfmal jährlich und beträgt
 monatlich in
-Stufe 1 ....................................... 2 000 S,
-Stufe 2 ....................................... 3 688 S,
-Stufe 3 ....................................... 5 690 S,
-Stufe 4 ....................................... 8 535 S,
-Stufe 5 ....................................... 11 591 S,
-Stufe 6 ....................................... 15 806 S und in
-Stufe 7 ....................................... 21 074 S.
+Stufe 1 145,40 Euro,
+Stufe 2 268,00 Euro,
+Stufe 3 413,50 Euro,
+Stufe 4 620,30 Euro,
+Stufe 5 842,40 Euro,
+Stufe 6 1 148,70 Euro und in
+Stufe 7 1 531,50 Euro.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12114976","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
@@ -162,10 +162,10 @@ Stufe 7 ....................................... 21 074 S.
 (5) Bestehen über die Zuständigkeit zur Entscheidung und Leistung Zweifel, bestimmt der Bundesminister für Arbeit und Soziales, welcher Entscheidungsträger zuständig ist; § 413 Abs. 1 Z 2 und Abs. 3 bis 5 ASVG sind sinngemäß anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12114977","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
+<!-- {"label":"§ 7","id":"NOR40019287","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 **Anrechnung**
-§ 7. Geldleistungen, die wegen Pflegebedürftigkeit nach anderen bundesgesetzlichen oder ausländischen Vorschriften gewährt werden, sind auf das Pflegegeld nach diesem Bundesgesetz anzurechnen. Von der Erhöhung der Familienbeihilfe für erheblich behinderte Kinder gemäß § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, ist ein Betrag von 825 S monatlich anzurechnen.
+§ 7. Geldleistungen, die wegen Pflegebedürftigkeit nach anderen bundesgesetzlichen oder ausländischen Vorschriften gewährt werden, sind auf das Pflegegeld nach diesem Bundesgesetz anzurechnen. Von der Erhöhung der Familienbeihilfe für erheblich behinderte Kinder gemäß § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, ist ein Betrag von 60,00 Euro monatlich anzurechnen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12107003","since":"1993-07-01"} -->
@@ -276,12 +276,12 @@ stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflege
 § 17. Bezüglich der Auszahlung des Pflegegeldes gelten, soweit dieses Bundesgesetz nichts anderes bestimmt, die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12114997","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
+<!-- {"label":"§ 18","id":"NOR40019291","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 § 18. (1) Das Pflegegeld wird an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte geschäftsunfähig oder beschränkt geschäftsfähig, so ist das Pflegegeld dem gesetzlichen Vertreter auszuzahlen. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem das Pflegegeld auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme dieser Leistung umfassen.
 (2) Erhält eine pflegebedürftige Person auf Kosten oder unter Kostenbeteiligung eines Landes, einer Gemeinde oder eines Sozialhilfeträgers ambulante oder teilstationäre Pflegeleistungen, für die sie zum gänzlichen oder teilweisen Kostenersatz verpflichtet ist, so kann das Pflegegeld bis zur Höhe der Kostenersatzforderung von Amts wegen dem Empfänger des Kostenersatzes mit schuldbefreiender Wirkung gegenüber der pflegebedürftigen Person ausgezahlt werden, sofern die pflegebedürftige Person mit der Zahlung des Kostenersatzes mindestens zwei Monate ab Rechnungslegung im Verzug ist. Bescheide sind nur dann zu erlassen, wenn dies die pflegebedürftige Person innerhalb einer Frist von drei Monaten ab Änderung der Auszahlung beantragt. Nach Ablauf eines Jahres ab Änderung der Auszahlung oder wenn die Pflegeleistungen vom Erbringer zur Gänze eingestellt werden, ist das Pflegegeld auf Antrag oder von Amts wegen wieder an den Anspruchsberechtigten auszuzahlen.
 (3) Die Entscheidungsträger haben die Auszahlung in der Weise zu veranlassen, daß das Pflegegeld von einer allfälligen anderen Geldleistung getrennt ausgewiesen wird.
-(4) Das Pflegegeld ist auf volle Schillingbeträge zu runden; dabei sind Beträge unter 50 Groschen zu vernachlässigen und Beträge von 50 Groschen an auf einen Schilling zu ergänzen.
+(4) Die nach diesem Bundesgesetz gebührenden Geldleistungen sind auf Beträge von vollen 10 Cent zu runden; dabei sind Beträge unter 5 Cent zu vernachlässigen und Beträge von 5 Cent an auf 10 Cent zu ergänzen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12107014","since":"1993-07-01"} -->
@@ -530,14 +530,14 @@ Solche Projekte sind insbesondere:
 (2) Allen am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren sind für die Zeit bis zum 30. Juni 1993 die bis zu diesem Zeitpunkt jeweils für die Beurteilung des Anspruches geltenden Bestimmungen der im § 3 genannten Normen zugrunde zu legen; § 38 Abs. 1 erster Satz und Abs. 2 gelten sinngemäß. Dies gilt auch für gerichtliche Verfahren.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12107356","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
+<!-- {"label":"§ 44","id":"NOR40019297","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 § 44. (1) Ab 1. Juli 1993 ist ein Ausgleich zu leisten, wenn
 - 1. das Pflegegeld gemäß § 38 oder § 40 betragsmäßig geringer ist als die bisherige pflegebezogene Geldleistung (einschließlich allfälliger Sonderzahlungsanteile),
 - 2. sich auf Grund der Anrechnung gemäß § 7 ein Betrag ergibt, der unter dem Betrag der bisherigen pflegebezogenen Leistungen liegt oder
 - 3. auf Grund der Anrechnung gemäß § 7 kein Pflegegeld ausgezahlt wird.
 Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem gebührenden Pflegegeld und den bisherigen pflegebezogenen Geldleistungen und der Ausgleich nach Z 3 in Höhe jener Leistung zu erbringen, die auf Grund des Inkrafttretens dieses Bundesgesetzes mit 1. Juli 1993 entfallen ist.
-(2) Auf die gemäß Abs. 1 gewährten Ausgleiche sind Erhöhungen des Pflegegeldes auf Grund einer Einordnung in eine höhere Stufe entsprechend anzurechnen. Gleiches gilt für die gemäß Abs. 1 Z 3 gewährten Ausgleiche bei Erhöhungen der gemäß § 7 anrechenbaren pflegebezogenen Leistungen, die sich auf Grund einer höheren Einreihung ergeben. Ausgleiche gebühren nicht, wenn die Höhe des Ausgleiches 20 S monatlich nicht erreicht.
+(2) Auf die gemäß Abs. 1 gewährten Ausgleiche sind Erhöhungen des Pflegegeldes auf Grund einer Einordnung in eine höhere Stufe entsprechend anzurechnen. Gleiches gilt für die gemäß Abs. 1 Z 3 gewährten Ausgleiche bei Erhöhungen der gemäß § 7 anrechenbaren pflegebezogenen Leistungen, die sich auf Grund einer höheren Einreihung ergeben. Ausgleiche gebühren nicht, wenn die Höhe des Ausgleiches 1,50 Euro monatlich nicht erreicht.
 (3) Tritt eine Änderung in der Sachlage ein, die nach den bis zum 30. Juni 1993 geltenden gesetzlichen Regelungen die Minderung oder Entziehung jener pflegebezogenen Leistung, an deren Stelle der Ausgleich gewährt wird, zur Folge hätte, ist der Ausgleich entsprechend zu mindern oder zu entziehen.
 (4) Soweit in den Abs. 1 bis 3 nichts anderes bestimmt ist, sind auf Ausgleiche die für das Pflegegeld geltenden Regelungen sinngemäß anzuwenden.
 
@@ -547,18 +547,23 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 § 45. Zum Zwecke der Anrechnung gemäß § 7 dürfen die Daten von Anspruchsberechtigten nach den Versorgungsgesetzen von den Bundesämtern für Soziales und Behindertenwesen bzw. Ämtern der Landesregierungen an die Entscheidungsträger nach diesem Bundesgesetz übermittelt werden. Diejenigen Daten, die von den Entscheidungsträgern nicht zur Feststellung der Anrechnung nach § 7 benötigt werden, sind nach Durchführung des Abgleichs zu löschen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12107041","since":"1993-07-01"} -->
+<!-- {"label":"§ 46","id":"NOR40019298","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
-§ 46. (1) Personen, denen zum 30. Juni 1993 eine bisherige pflegebezogene Leistung rechtskräftig zuerkannt ist und die am 1. Juli 1993 ihren gewöhnlichen Aufenthalt im Ausland haben, sind diese Leistungen für die Dauer dieses Aufenthaltes im bisherigen Ausmaß weiterhin zu erbringen; diese Leistungen gelten als rechtskräftig zuerkannt. Die Beträge sind mit Wirkung vom 1. Jänner 1994 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen und gemäß § 18 Abs. 3 auf volle Schillingbeträge zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Im übrigen gelten die jeweiligen Bestimmungen der im § 3 genannten Normen in der bis zum 30. Juni 1993 geltenden Fassung.
+§ 46. (1) Personen, denen zum 30. Juni 1993 eine bisherige pflegebezogene Leistung rechtskräftig zuerkannt ist und die am 1. Juli 1993 ihren gewöhnlichen Aufenthalt im Ausland haben, sind diese Leistungen für die Dauer dieses Aufenthaltes im bisherigen Ausmaß weiterhin zu erbringen; diese Leistungen gelten als rechtskräftig zuerkannt. Die Beträge sind mit Wirkung vom 1. Jänner 2002 und in weiterer Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen und gemäß § 18 Abs. 4 auf Beträge von vollen 10 Cent zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Im übrigen gelten die jeweiligen Bestimmungen der im § 3 genannten Normen in der bis zum 30. Juni 1993 geltenden Fassung.
 (2) Allen am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren auf bisherige pflegebezogene Leistungen jener Personen, die am 1. Juli 1993 ihren gewöhnlichen Aufenthalt im Ausland haben, sind für die Zeit bis zum 30. Juni 1993 die bis zu diesem Zeitpunkt jeweils geltenden Bestimmungen der im § 3 genannten Normen zugrunde zu legen. Wird festgestellt, daß zum 30. Juni 1993 eine bisherige pflegebezogene Leistung gebührt, gilt Abs. 1 sinngemäß.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12111488","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 47","id":"NOR40019299","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
-§ 47. (1) § 5 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist nicht anzuwenden, wenn die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Mai 1996 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Dies gilt auch für gerichtliche Verfahren. Personen, denen vor dem 1. Mai 1996 ein Pflegegeld in Höhe der Stufe 1 bereits rechtskräftig zuerkannt wurde, ist dieses weiterhin im Betrag von monatlich 2 635 S zu erbringen.
+§ 47. (1) § 5 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist nicht anzuwenden, wenn die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Mai 1996 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Dies gilt auch für gerichtliche Verfahren. Personen, denen vor dem 1. Mai 1996 ein Pflegegeld in Höhe der Stufe 1 bereits rechtskräftig zuerkannt wurde, ist dieses weiterhin im Betrag von monatlich 191,50 Euro zu erbringen.
 (2) § 9 Abs. 1 erster Satz und Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind nicht anzuwenden, wenn die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Mai 1996 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Dies gilt auch für gerichtliche Verfahren.
 (3) § 12 Abs. 6 und § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind nicht anzuwenden, wenn die Rentenumwandlung, die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder der Anspruchsübergang bereits vor dem 1. Mai 1996 erfolgt sind.
 (4) Ist in den in Vollziehung der im § 3 genannten Normen eine Vorschußzahlung zur Pension (Rente) gesetzlich angeordnet, so ist Personen, die im Dezember 1996 ein Pflegegeld beziehen und bei denen der Leistungsanspruch am 31. Dezember 1996 aufrecht ist, auch ein Vorschuß an Pflegegeld zu leisten. Dieser Vorschuß gebührt anstelle des verhältnismäßigen Teiles des Pflegegeldes gemäß § 9 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 für den Kalendermonat, in dem der Anspruch auf Pflegegeld erlischt. Die Vorschußzahlung ist in der Höhe des für Dezember 1996 ausgezahlten Pflegegeldes spätestens am 1. Jänner 1997 flüssig zu machen. Alle auf das Pflegegeld anzuwendenden Bestimmungen gelten auch für die Vorschußzahlung.
+
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR40019300","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+
+§ 47a. Bezüglich der Umrechnung auf Euro-Beträge für vor dem 1. Jänner 2002 gebührende Geldleistungen gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12114993","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
