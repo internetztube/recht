@@ -861,6 +861,18 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 **Sonderbestimmung für Zollausschlußgebiete**
 § 159c. Zur Durchführung der Sozialversicherung in Zollausschlußgebieten kann der Bundesminister für soziale Verwaltung das Nähere, wie insbesondere die Festsetzung von Schillingbeträgen in Beträgen in der jeweils im Zollausschlußgebiet geltenden Fremdwährung unter Berücksichtigung des Kursverhältnisses und des Verhältnisses der Kaufkraft der Fremdwährung zur inländischen Währung, durch Verordnung regeln.
 
+## § 159d
+<!-- {"label":"§ 159d","id":"NOR12095660","since":"1992-09-01","amended_by":"BGBl. Nr. 474/1992"} -->
+
+**ABSCHNITT IX**
+**Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges einer Familienbeihilfe**
+§ 159d. (1) Die Abgabenbehörden des Bundes haben der Versicherungsanstalt nach Maßgabe des Abs. 3 folgende Daten zu übermitteln:
+Name (Familienname und Vorname), Versicherungsnummer und Anschrift
+- 1. der Person, für die Anspruch auf Familienbeihilfe gemäß § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 besteht, und
+- 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
+(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
+(3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
+
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12095663","since":"1967-07-01"} -->
 
@@ -951,6 +963,15 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 <!-- {"label":"§ 170a","id":"NOR12095673","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
 
 § 170a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 171
+<!-- {"label":"§ 171","id":"NOR12095674","since":"1992-09-01","amended_by":"BGBl. Nr. 474/1992"} -->
+
+**Vollziehung**
+§ 171. (1) Mit der Vollziehung ist hinsichtlich der Bestimmung des § 30, soweit sie sich auf die Befreiung von den Gerichts- und Justizverwaltungsgebühren bezieht, das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung und dem Bundesministerium für Finanzen, soweit sie sich auf die Befreiung von den Bundesverwaltungsabgaben bezieht, die Bundesregierung, hinsichtlich der Bestimmung des § 129, soweit sie sich auf das Leistungsstreitverfahren erster und zweiter Instanz bezieht, das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung, hinsichtlich aller übrigen Bestimmungen das Bundesministerium für soziale Verwaltung betraut.
+(2) Mit der Vollziehung der §§68 und 96 Abs. 4, die gemäß Art. 12 Abs. 1 Z. 2 des Bundes-Verfassungesgesetzes in die Kompetenz der Länder fällt, ist die zuständige Landesregierung, mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes das Bundesministerium für soziale Verwaltung betraut.
+(3) Mit der Vollziehung des § 153a in der Fassung des Bundesgesetzes BGBl. Nr. 679/1991 ist der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+(4) Mit der Vollziehung des § 159d in der Fassung des Bundesgesetzes BGBl. Nr. 474/1992 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales betraut.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12095675","since":"1991-12-28","amended_by":"BGBl. Nr. 679/1991"} -->
