@@ -177,7 +177,7 @@ zu eröffnen. Der Bundesminister für Finanzen ist ermächtigt, die bei den Ans�
 (11) Art. XI Abs. 5 ist in den Kalenderjahren 1997, 1998, 1999, 2000 und 2001 nicht anzuwenden.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"NOR12116510","since":"1999-08-20","amended_by":"BGBl. I Nr. 181/1999"} -->
+<!-- {"label":"Art. 14","id":"NOR40014736","since":"2001-01-10","amended_by":"BGBl. I Nr. 7/2001"} -->
 
 **ARTIKEL XIV**
 **Inkrafttreten**
@@ -186,6 +186,7 @@ zu eröffnen. Der Bundesminister für Finanzen ist ermächtigt, die bei den Ans�
 (2) Art. XI Abs. 3 und 4 treten mit Beginn des Beitragszeitraumes Juli 1981 in Kraft.
 (3) Anträge auf Gewährung des Sonderruhegeldes gemäß Art. X, die vor dem 1. Juli 1981 oder nach dem 1. Juli 1981, aber vor dem 1. Oktober 1981 gestellt werden, gelten als am 1. Juli 1981 gestellt.
 (4) Die Art. XI Abs. 6 und XIII Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 181/1999 treten mit 1. Jänner 1999 in Kraft.
+(5) Art. XIII Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2001 tritt mit 1. Jänner 2000 in Kraft.
 
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR12099785","since":"1981-07-01"} -->
