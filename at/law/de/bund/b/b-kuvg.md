@@ -25,6 +25,13 @@ language_status: "official"
 - b) Einrichtungen zur Feststellung des Gesundheitszustandes
 zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen. Die Neuerrichtung von Ambulatorien oder deren Erweiterung ist nur zulässig, wenn der Bedarf von der zur Genehmigung berufenen Behörde festgestellt ist.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12095350","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
+
+**Rechtliche Stellung der Versicherungsanstalt**
+§ 10. (1) Die Versicherungsanstalt öffentlich Bediensteter ist eine Körperschaft des öffentlichen Rechtes und hat Rechtspersönlichkeit. Sie ist berechtigt, das Wappen der Republik Österreich in Siegeln, Drucksorten und Aufschriften zu führen.
+(2) Der allgemeine Gerichtsstand der Versicherungsanstalt ist das sachlich und örtlich zuständige Gericht ihres Sitzes.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12095472","since":"1967-07-01"} -->
 
@@ -111,6 +118,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Als Todestag ist der Tag anzunehmen, den der Verschollene nach den Umständen wahrscheinlich nicht überlebt hat, spätestens der erste Tag nach Ablauf des Jahres, während dessen keine Nachricht im Sinne des Abs. 1 mehr eingelangt ist.
 (3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der nach Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR12095504","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
+
+**Verwirkung des Leistungsanspruches aus der Unfallversicherung**
+§ 34. (1) Personen, die den Versicherungsfall durch die Verübung einer mit Vorsatz begangenen gerichtlich strafbaren Handlung veranlaßt haben, derentwegen sie zu einer mehr als einjährigen Freiheitsstrafe rechtskräftig verurteilt worden sind, steht kein Anspruch auf Geldleistungen aus dem betreffenden Versicherungsfall zu.
+(2) Im Falle des Abs. 1 gebühren den im Inland wohnenden bedürftigen Angehörigen des Versicherten, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend von diesem bestritten wurde und nicht ihre Beteiligung an der in Abs. 1 bezeichneten gerichtlich strafbaren Handlung durch rechtskräftiges Strafurteil festgestellt ist, bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenrenten; es ist hiebei anzunehmen, daß der Tod des Versehrten als Folge eines Dienstunfalles eingetreten sei, doch dürfen diese Hinterbliebenenrenten bei Lebzeiten des Versehrten zeitlich und der Höhe nach das Ausmaß der verwirkten Leistungen nicht übersteigen. Die Leistungsansprüche der Hinterbliebenen nach dem Ableben des Versehrten werden hiedurch nicht berührt.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12095510","since":"1967-07-01"} -->
 
@@ -178,6 +192,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Umfang des Versicherungsschutzes im Versicherungsfall der Mutterschaft**
 § 73. Der Versicherungsfall der Mutterschaft umfaßt die Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
 
+## § 75
+<!-- {"label":"§ 75","id":"NOR12095555","since":"1979-01-01"} -->
+
+**Leistungen aus dem Versicherungsfall der Mutterschaft bei Wechsel der Versicherungszuständigkeit**
+§ 75. Tritt innerhalb des Zeitraumes zwischen dem Beginn der letzten acht Wochen vor der voraussichtlichen Entbindung und der tatsächlichen Entbindung ein Wechsel in der Versicherungszuständigkeit zwischen der Versicherungsanstalt öffentlicher Bediensteter oder der Versicherungsanstalt der österreichischen Eisenbahnen, soweit diese Träger der Krankenversicherung im Sinne des § 473 des Allgemeinen Sozialversicherungsgesetzes ist, und einem anderen Träger der gesetzlichen Krankenversicherung ein, so hat ab diesem Zeitpunkt der zuständig gewordene Versicherungsträger die Leistungen aus dem Versicherungsfall der Mutterschaft zu erbringen. Dies gilt auch dann, wenn bei diesem Versicherungsträger der Versicherungsfall der Mutterschaft im Sinne des § 120 Abs. 1 Z. 3 des Allgemeinen Sozialversicherungsgesetzes nicht eingetreten ist.
+
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12095557","since":"1967-07-01"} -->
 
@@ -231,6 +251,15 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 1. bei Dienstunfällen mit dem Unfallereignis;
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 53 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 101).
 
+## § 93
+<!-- {"label":"§ 93","id":"NOR12095573","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
+
+**Bemessungsgrundlage**
+§ 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2 und 3 das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, und allfällige Teuerungszulagen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
+(2) Bemessungsgrundlage für die im § 1 Abs. 1 Z. 3 genannten Versicherten ist ihr Dienstbezug im Zeitpunkt des Eintrittes des Versicherungsfalles, soweit dieser nach den Bestimmungen des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958, als Ruhegenußermittlungsgrundlage gilt.
+(3) Bemessungsgrundlage für die in § 1 Abs. 1 Z. 10 lit. b, 13 und 15 genannten Versicherten ist der Betrag von 2600 S.
+(4) Die Bemessungsgrundlage nach Abs. 1 bis 3 ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. Die Renten sind unter Berücksichtigung der neuen Bemessungsgrundlage von Amts wegen festzustellen.
+
 ## § 95a
 <!-- {"label":"§ 95a","id":"NOR12095576","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
 
@@ -250,6 +279,15 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 
 **Versagung der Versehrtenrente bei Zuwiderhandlung**
 § 99. Befolgt der Versehrte eine die Unfallheilbehandlung betreffende Anordnung nicht und wird dadurch seine Erwerbsfähigkeit ungünstig beeinflußt, so kann ihm die Versehrtenrente auf Zeit ganz oder teilweise versagt werden, wenn er vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist. Bei der Festsetzung des zeitlichen Ausmaßes sowie des Umfanges der Versagung ist auf die Familien-, Einkommens- und Vermögensverhältnisse des Versehrten und auf den Aufwand, der der Versicherungsanstalt aus der Nichtbefolgung der Anordnung erwächst, Bedacht zu nehmen.
+
+## § 99a
+<!-- {"label":"§ 99a","id":"NOR12095581","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
+
+**Berufliche Maßnahmen der Rehabilitation**
+§ 99a. (1) Durch die beruflichen Maßnahmen der Rehabilitation soll der Versehrte in die Lage versetzt werden, in seiner früheren oder, wenn dies nicht möglich ist, in einer anderen zumindest gleichwertigen Verwendung Dienst zu versehen.
+(2) Die beruflichen Maßnahmen der Rehabilitation umfassen Maßnahmen zur Wiedergewinnung oder Erhaltung der Erwerbsfähigkeit und, wenn der Versehrte durch Dienstunfall oder Berufskrankheit in der Versehung seines Dienstpostens wesentlich beeinträchtigt ist, die Vermittlung von Kenntnissen und Fertigkeiten, die eine andere zumindest gleichwertige Verwendung beim selben Dienstgeber ermöglichen.
+(3) Bei den im § 1 Abs. 1 Z. 6, 8 bis 11, 13 und 15 genannten Personen beziehen sich die beruflichen Maßnahmen der Rehabilitation auf jenen Beruf, den diese Personen vor Erlangung der Funktion ausgeübt haben, auf Grund der sie unter die Bestimmungen dieses Bundesgesetzes fallen.
+(4) Während der Dauer einer beruflichen Ausbildung kann die Versicherungsanstalt dem Versehrten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 56) leisten, soweit billigerweise anzunehmen ist, daß der Versehrte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
 
 ## § 99d
 <!-- {"label":"§ 99d","id":"NOR12095584","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
@@ -334,6 +372,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Ersatzleistung des Bundes**
 § 117. Der Bund ersetzt der Versicherungsanstalt die Aufwendungen für Leistungen, die auf Grund von Dienstunfällen im Sinne des § 91 Abs. 2 und von Berufskrankheiten im Sinne des § 92 Abs. 2 gewährt werden. Fließen der Versicherungsanstalt als Folge dieser Versicherungsfälle Zahlungen auf Grund des § 125 zu, so sind sie auf die Ersatzleistung des Bundes anzurechnen.
 
+## § 118a
+<!-- {"label":"§ 118a","id":"NOR12095605","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
+
+**Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
+§ 118a. Für den Ausgleich der sich aus der Durchführung der Bestimmungen des § 28 des Krankenanstaltengesetzes ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
+
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12095613","since":"1967-07-01"} -->
 
@@ -354,6 +398,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Jahresvoranschlag**
 § 150. (1) Die Versicherungsanstalt hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
+
+## § 157
+<!-- {"label":"§ 157","id":"NOR12095654","since":"1979-01-01","amended_by":"BGBl. Nr. 685/1978"} -->
+
+**Kosten der Aufsicht**
+§ 157. Die Kosten der vom Bundesminister für soziale Verwaltung als Aufsichtsbehörde angeordneten Maßnahmen belasten die Versicherungsanstalt. Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten hat die Versicherungsanstalt durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für soziale Verwaltung unter Bedachtnahme auf den Versichertenstand nach Anhörung der Versicherungsanstalt zu bestimmen.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12095663","since":"1967-07-01"} -->
@@ -442,17 +492,27 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161175","since":"1977-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161177","since":"1979-01-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 707/1976, zu BGBl. Nr. 200/1967)**
-(1) Die Bestimmungen des § 56 Abs. 3 Z. 2 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 17 lit. a gelten ab 1. Jänner 1977 auch für Versicherungsfälle, die vor dem 1. Jänner 1977 eingetreten sind.
-(2) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Bestimmungen des § 92 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 30 im Einzelfall wie eine Berufskrankheit entschädigt werden könnte, sind, wenn die Voraussetzungen des § 92 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes erfüllt werden, die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1977 eingetreten ist und der Antrag bis 31. Dezember 1977 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1977 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(3) Leidet ein Versicherter am 1. Jänner 1977 an einer Krankheit, die erst auf Grund des § 92 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 30 wie eine Berufskrankheit entschädigt werden könnte, so sind ihm, wenn die Voraussetzungen des § 92 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes erfüllt werden, die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1977 eingetreten ist und der Antrag bis 31. Dezember 1977 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1977 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(4) Die Bestimmungen der §§ 99a bis 99d des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 32 gelten ab 1. Jänner 1977 auch für Versicherungsfälle, die vor dem 1. Jänner 1977 eingetreten sind.
-(5) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Bestimmungen des Art. V Z. 50 der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 704/1976, in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1977 eingetreten ist und der Antrag bis 31. Dezember 1977 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1977 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(6) Leidet ein Versicherter am 1. Jänner 1977 an einer Krankheit, die erst auf Grund der Bestimmungen des Art. V Z. 50 der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 704/1976, in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1977 eingetreten ist und der Antrag bis 31. Dezember 1977 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1977 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+**(Anm.: aus BGBl. Nr. 685/1978, zu BGBl. Nr. 200/1967)**
+(1) Die Bestimmungen des § 105 Abs. 2 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. I Z. 28 lit. b sind auf Antrag ab 1. Jänner 1979 auch auf Versicherungsfälle anzuwenden, die vor dem 1. Jänner 1979 eingetreten sind. Die Leistung gebührt ab 1. Jänner 1979, wenn der Antrag bis 31. Dezember 1979 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+(2) Leidet ein Versicherter am 1. Jänner 1979 an einer Krankheit, die erst auf Grund der Bestimmungen des Art. V Z. 27 des Sozialrechts-Änderungsgesetzes 1978, BGBl. Nr. 684, in Verbindung mit § 92 Abs. 1 und 2 des Beamten-Kranken- und Unfallversicherungsgesetzes als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall vor dem 1. Jänner 1979 eingetreten ist und der Antrag bis 31. Dezember 1979 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1979 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(3) Mitglieder der Volksanwaltschaft und Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes, die nach den Bestimmungen dieses Bundesgesetzes in die Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz einbezogen werden und die bei einem Versicherungsunternehmen am 1. Jänner 1979 vertragsmäßig unter Einschluß von Dienstunfällen unfallversichert sind, können den Versicherungsvertrag bis zum 31. Dezember 1979 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten. Über Verlangen des Versicherungsunternehmens ist der Bestand der Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz nachzuweisen.
+(4) Die am 31. Dezember 1977 bestehenden Ansprüche auf Leistungen aus der Unfallversicherung jener Personen, denen auf Grund des Gesetzes über die O.ö. Lehrer-, Kranken- und Unfallfürsorge, LGBl. für Oberösterreich Nr. 48/1977, Leistungen aus vor dem 1. Jänner 1978 eingetretenen Dienstunfällen oder Berufskrankheiten gebühren, erlöschen mit dem 1. Jänner 1978.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12161178","since":"1979-01-01"} -->
+
+**Artikel III**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 685/1978, zu BGBl. Nr. 200/1967)**
+(1) Art. III des Bundesgesetzes vom 1. Feber 1978, BGBl. Nr. 124, über das Salzmonopol und über Änderungen des Berggesetzes 1975 und des B-KUVG wird aufgehoben.
+(2) Abweichend von den Bestimmungen des § 22 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes beträgt für das Geschäftsjahr 1979 der vom Dienstgeber zur Bestreitung von Auslagen der erweiterten Heilbehandlung (§ 70 des Beamten-Kranken- und Unfallversicherungsgesetzes) zu entrichtende Zuschlag zu den Beiträgen 0,28 v. H. der Beitragsgrundlage (§ 19 des Beamten-Kranken- und Unfallversicherungsgesetzes) bzw. der beitragspflichtigen Sonderzahlungen.
+(3) Die Versicherungsanstalt hat abweichend von den Bestimmungen des § 151 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes für das Geschäftsjahr 1979
+- a) 2 v. H. der Erträge an Versicherungsbeiträgen der im § 151 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes bezeichneten gesonderten Rücklage zuzuführen,
+- b) die Aufwendungen der Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen aus der im § 151 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes bezeichneten gesonderten Rücklage zu bestreiten.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161167","since":"1968-07-01"} -->
