@@ -13,14 +13,12 @@ language_status: "official"
 # Fischereigesetz 1949
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12000251","since":"1935-07-01"} -->
+<!-- {"label":"§ 1","id":"LBG40003115","since":"2002-09-14","amended_by":"LGBl. Nr. 94/2002"} -->
 
-**Anlage**
-**I. Fischereirechte**
+**I. Fischereirechte.**
 **§ 1.**
 (1) Das Fischereirecht im Sinne dieses Gesetzes ist die ausschließliche Berechtigung, in jenem Wasser, auf welches sich das Recht räumlich erstreckt (Fischwasser), Fische, Krustentiere und Muscheln zu hegen, zu fangen und sich anzueignen.
-(2) Wasserfrösche dürfen in Fischwässern nur vom Fischereiberechtigten oder mit seiner Erlaubnis gefangen werden.
-(3) Die für die Fische im allgemeinen geltenden Bestimmungen dieses Gesetzes sind sinngemäß auch für die anderen vorgenannten Wassertiere anzuwenden.
+(2) Die für die Fische im allgemeinen geltenden Bestimmungen dieses Gesetzes sind sinngemäß auch für die anderen vorgenannten Wassertiere anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG12000252","since":"1935-07-01"} -->
