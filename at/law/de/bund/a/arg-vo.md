@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40007481","since":"2000-05-04","amended_by":"BGBl. II Nr. 125/2000"} -->
+<!-- {"label":"Anl. 1","id":"NOR40010425","since":"2000-08-03","amended_by":"BGBl. II Nr. 245/2000"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -94,6 +94,8 @@ Vortrocknen und Zerkleinern des Rohmaterials, Aufbereiten einschließlich des Br
 - 12. Glashütten, Erzeugung von Steinwolle
 Wannenöfen, Hafenöfen, Tageswannen, kontinuierlich betriebene Gesteinsschmelzöfen, Maschinen für die vollautomatische Glasverarbeitung und synchrongeschaltete Bearbeitungsmaschinen, Kühlöfen
 Bedienung der Gasgeneratoren und Heizungseinrichtungen, Aufbereiten, Befördern und Einlegen des Gemenges und der Scherben, Führung des Schmelzprozesses und Warmhalten der Öfen, Qualitätskontrolle, die im kontinuierlichen Anschluß erforderliche Verpackung und der Abtransport ins Lager.
+- 13. Doppelwände und Elementdecken aus Beton im durchgehend vernetzten CAD/CIM-Verfahren auf Basis individuellen Plottens, Bewehrens und Betonierens
+Magazinieren und Reinigen auf der Palettenstation; Transport und Reinigung der Paletten und Schalungen; Aufplotten der Bauteilkonturlinien und Einbauteilpositionen im Maßstab 1:1; Absetzen von Schalungen und Abstellern aus Stahl, Holz, Kunststoff; Befestigen der Schalung; Herstellen von Sonderschalungsteilen; Schneiden, Biegen und Schweißen der Bewehrung; plangemäßes Einbringen der Bewehrung; Absetzen von Einbauteilen und der Bewehrung; Einbringen und Verdichten des Betons; Einstapeln in die Härtekammer; Beaufsichtigung und Regelung des Härteprozesses; Entschalen und anschließendes Einstapeln der Fertigteile auf den Lagerplatz.
 III. Hüttenwerke und Metallverarbeitung
 - 1. Eisenhüttenwerke
   - a) Kokereien (einschließlich ihrer Nebengewinnungsanlagen) Zulieferung, Aufbereitung und Mischung der Kohle, Transport des Kokses zum Hochofen, zu den Versandstellen oder Lagern;
