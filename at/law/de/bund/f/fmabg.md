@@ -13,15 +13,23 @@ language_status: "official"
 # Finanzmarktaufsichtsbehördengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40020486","since":"2001-08-08"} -->
+<!-- {"label":"§ 1","id":"NOR40028735","since":"2002-04-01","amended_by":"BGBl. I Nr. 45/2002"} -->
 
 **Finanzmarktaufsichtsbehörde**
 § 1. (1) Zur Durchführung der Bankenaufsicht, der Versicherungsaufsicht, der Wertpapieraufsicht und der Pensionskassenaufsicht wird unter der Bezeichnung “Finanzmarktaufsichtsbehörde” (FMA) eine Anstalt des öffentlichen Rechts mit eigener Rechtspersönlichkeit eingerichtet.
 (2) Der Sitz der FMA ist Wien. Ihr Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet. Sie ist berechtigt, das Bundeswappen zu führen.
 (3) Die Bestimmungen der Gewerbeordnung 1994 - GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40020487","since":"2002-04-01"} -->
+
+§ 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Bankwesengesetz - BWG, BGBl. Nr. 532/1993 Art. I, im Sparkassengesetz - SpG, BGBl. Nr. 64/1979, im Bausparkassengesetz - BSpG, BGBl. Nr. 532/1993 Art. III, in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574, im Hypothekenbankgesetz, dRGBL 1899 S 375, im Pfandbriefgesetz, dRGBl. 1927 I S 492, im Gesetz betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, RGBl. Nr. 48/1874, im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905, im Investmentfondsgesetz, BGBl. Nr. 532/1993 Art. II, im Depotgesetz, BGBl. Nr. 424/1969, und im Beteiligungsfondsgesetz, BGBl. Nr. 111/1982, geregelt und der FMA zugewiesen sind.
+(2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Versicherungsaufsichtsgesetz - VAG, BGBl. Nr. 569/1978, und im Kraftfahrzeug-Haftpflichtversicherungsgesetz 1994, BGBl. Nr. 651/1994, geregelt und der FMA zugewiesen sind.
+(3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Wertpapieraufsichtsgesetz - WAG, BGBl. Nr. 753/1996, und im Börsegesetz 1989 - BörseG, BGBl. Nr. 555/1989, geregelt und der FMA zugewiesen sind.
+(4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Pensionskassengesetz - PKG, BGBl. Nr. 281/1990, und im Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, geregelt und der FMA zugewiesen sind.
+
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40020488","since":"2001-08-08"} -->
+<!-- {"label":"§ 3","id":"NOR40064533","since":"2005-07-01","amended_by":"BGBl. I Nr. 33/2005"} -->
 
 § 3. (1) Weisungen des Bundesministers für Finanzen an die FMA haben, sofern nicht Gefahr in Verzug ist, schriftlich zu erfolgen.
 (2) Der Bundesminister für Finanzen hat nach Ablauf eines jeden FMA-Geschäftsjahres die der FMA im betreffenden Geschäftsjahr gemäß Abs. 1 erteilten Weisungen in anonymisierter Form in einem Anhang zum Jahresabschluss der FMA gemäß § 18 Abs. 6 zu veröffentlichen. Diese Veröffentlichung hat jedoch zu unterbleiben, wenn dadurch das Bankgeheimnis (§ 38 BWG) verletzt würde oder wenn die Geheimhaltung aus einem der in Art. 20 Abs. 3 Bundes-Verfassungsgesetz - B-VG, BGBl. Nr. 1/1930, genannten Gründe geboten ist.
@@ -35,7 +43,7 @@ language_status: "official"
 - 2. der Aufsichtsrat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40020490","since":"2001-08-08"} -->
+<!-- {"label":"§ 5","id":"NOR40028737","since":"2002-04-01","amended_by":"BGBl. I Nr. 45/2002"} -->
 
 **Vorstand**
 § 5. (1) Der Vorstand der FMA besteht aus zwei Mitgliedern.
@@ -121,6 +129,20 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 § 11. (1) Der Aufsichtsrat hat, wenn er Kenntnis vom Eintritt eines Abberufungsgrundes bei einem Mitglied des Vorstandes gemäß § 7 Abs. 3 erlangt, dies dem Bundesminister für Finanzen unverzüglich mitzuteilen, sofern nicht nach Abs. 2 vorzugehen ist.
 (2) Verletzt ein Mitglied des Vorstandes Bestimmungen dieses Bundesgesetzes, der der FMA zur Vollziehung übertragenen Bundesgesetze gemäß § 2 oder der Geschäftsordnung, ohne dass bereits eine grobe Pflichtverletzung gemäß § 7 Abs. 3 Z 3 vorliegt, so hat der Aufsichtsrat das betreffende Mitglied schriftlich aufzufordern, unverzüglich den rechtmäßigen Zustand wieder herzustellen und künftig Pflichtverletzungen zu unterlassen. Im Wiederholungs- oder Fortsetzungsfall hat der Aufsichtsrat den Bundesminister für Finanzen im Hinblick auf § 7 Abs. 3 zu verständigen, es sei denn, dass dies nach Art und Schwere des Vergehens unangemessen wäre.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR40020497","since":"2002-04-01"} -->
+
+§ 12. Der Aufsichtsrat hat sich eine Geschäftsordnung zu geben, die der Genehmigung des Bundesministers für Finanzen bedarf. Der Aufsichtsrat hat die Dienstverträge mit den Vorstandsmitgliedern abzuschließen und den Abschlussprüfer zu bestellen. Der Aufsichtsrat ist weiters für die Entlastung der Mitglieder des Vorstandes im Zusammenhang mit der Genehmigung des Jahresabschlusses (§ 10 Abs. 2 Z 4) zuständig.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40020498","since":"2002-04-01"} -->
+
+**Finanzmarktkomitee**
+§ 13. (1) Zur Förderung der Zusammenarbeit und des Meinungsaustausches ist beim Bundesminister für Finanzen ein Finanzmarktkomitee als Plattform der für die Finanzmarktstabilität mitverantwortlichen Institutionen einzurichten. Dieses Komitee besteht aus je einem Vertreter der FMA, der Oesterreichischen Nationalbank sowie einem Vertreter des Bundesministers für Finanzen aus dem Bereich der Finanzmarktaufsichtslegistik des Bundesministeriums für Finanzen. Für jeden Vertreter ist von den genannten Institutionen auch ein Stellvertreter zu bestellen.
+(2) Empfehlungen zu Finanzmarktfragen können vom Finanzmarktkomitee mit Stimmenmehrheit beschlossen werden. Das Finanzmarktkomitee hat sich nach seiner Konstituierung einstimmig eine Geschäftsordnung zu geben. Der Bundesminister für Finanzen hat aus dem Kreis der Mitglieder einen Vorsitzenden (Stellvertreter) für die Dauer von drei Jahren zu bestellen; die Wiederbestellung ist zulässig.
+(3) Das Finanzmarktkomitee ist vom Vorsitzenden, bis zu dessen Bestellung vom Bundesminister für Finanzen, mindestens viermal im Kalenderjahr einzuberufen. Es hat auf Vorschlag von zwei Mitgliedern auch kurzfristig zusammenzutreten. Das Finanzmarktkomitee ist berechtigt, zu den Sitzungen auch externe Sachverständige als Berater beizuziehen.
+(4) Die Mitglieder des Finanzmarktkomitees sind über alle ihnen ausschließlich aus ihrer Tätigkeit im Finanzmarktkomitee bekannt gewordenen Tatsachen, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist, gegenüber jedermann zur Verschwiegenheit verpflichtet.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40020499","since":"2001-08-08"} -->
 
@@ -130,7 +152,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 (3) Die FMA hat für einen angemessenen Rechtsschutz für ihre mit Aufsichtstätigkeiten betrauten Bediensteten für den Fall von deren schadenersatzrechtlicher Inanspruchnahme aus der Aufsichtstätigkeit vorzusorgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40020500","since":"2001-08-08"} -->
+<!-- {"label":"§ 15","id":"NOR40020501","since":"2002-04-01"} -->
 
 Überleitung von Bediensteten des Bundesministeriums für Finanzen
 § 15. (1) Für die Bediensteten des Bundes, die am 1. März 2002 der Gruppe V/D sowie den Abteilungen V/4, V/5, V/6, V/10, V/12 und V/13 und den jeweils zugehörigen Kanzleistellen des Bundesministeriums für Finanzen zur Dienstverrichtung zugewiesen sind, gilt ab 1. April 2002 folgende Regelung:
@@ -147,7 +169,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 (10) Die FMA ist als Dienstgeber für ihre Arbeitnehmer kollektivvertragsfähig.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40020502","since":"2001-08-08"} -->
+<!-- {"label":"§ 16","id":"NOR40028738","since":"2002-04-01","amended_by":"BGBl. I Nr. 45/2002"} -->
 
 **Aufsicht des Bundesministers für Finanzen über die FMA**
 § 16. (1) Der Bundesminister für Finanzen hat die Aufsicht über die FMA insbesondere dahin auszuüben, dass die FMA die ihr gesetzlich obliegenden Aufgaben erfüllt, bei Besorgung ihrer Aufgaben die hiefür maßgeblichen Rechtsvorschriften nicht verletzt und ihren Aufgabenbereich nicht überschreitet.
@@ -165,6 +187,77 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 (5) Der Vorstand hat dem Aufsichtsrat vierteljährlich über die Einhaltung des Finanzplanes einschließlich des Investitions- und Stellenplanes zu berichten. Ergeben sich voraussichtlich Überschreitungen der Planwerte im Ausmaß von mehr als 5 vH pro Rechnungskreis, so dürfen die entsprechenden Maßnahmen nur nach Genehmigung des Aufsichtsrates getroffen werden.
 (6) Durch eine im Finanzplan, Investitions- oder Stellenplan angeführte bindende Grundlage werden Ansprüche oder Verbindlichkeiten weder begründet noch aufgehoben.
 (7) Der Vorstand hat den Mitgliedern des Aufsichtsrates und den kostenpflichtigen Institutionen im Wege von deren gesetzlicher Interessensvertretung aussagekräftige Informationen über die wesentlichen Positionen des Finanzplans und des Investitions- und Stellenplans ehestmöglich, in der Regel zwei Wochen vor der betreffenden Sitzung des Aufsichtsrates, zu übermitteln. Der Vorstand hat hierbei erforderlichenfalls jene Informationen zu bezeichnen, über die die Amtsverschwiegenheit zu wahren ist. Die kostenpflichtigen Institutionen sind berechtigt, zu den übermittelten Informationen im Wege ihrer gesetzlichen Interessensvertretung sowie durch innerhalb dieser Interessensvertretung bestehende Fachorganisationen Stellung zu nehmen. Der Vorstand ist verpflichtet, solche Stellungnahmen dem Aufsichtsrat unverzüglich zur Kenntnis zu bringen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40020504","since":"2002-04-01"} -->
+
+**Jahresabschluss**
+§ 18. (1) Die FMA hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Handelsgesetzbuches - HGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist.
+(2) Der Jahresabschluss und die Kostenabrechnung gemäß § 19 Abs. 1 sind von einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft zu prüfen. § 273 HGB ist anzuwenden.
+(3) Der geprüfte Jahresabschluss samt Kostenabrechnung ist vom Vorstand dem Aufsichtsrat innerhalb von fünf Monaten nach Ablauf des vorangegangenen Geschäftsjahres zur Genehmigung vorzulegen. Die Beschlussfassung des Aufsichtsrates über die Genehmigung des Jahresabschlusses samt Kostenabrechnung hat so rechtzeitig zu erfolgen, dass der Vorstand den Jahresabschluss samt Kostenabrechnung dem Bundesminister für Finanzen innerhalb von sechs Monaten nach Ablauf des vorangegangenen Geschäftsjahres übermitteln und gemäß Abs. 6 veröffentlichen kann.
+(4) Der Aufsichtsrat hat die Mitglieder des Vorstandes zu entlasten, wenn der Jahresabschluss und die Kostenabrechnung genehmigt wurde, die Geschäftsführung im abgelaufenen Geschäftsjahr jeweils ordnungsgemäß erfolgt ist und der Entlastung keine im abgelaufenen Geschäftsjahr gesetzte Pflichtverletzung entgegensteht, die einen Abberufungsgrund gemäß § 7 Abs. 3 Z 3 oder 5 darstellt.
+(5) Das Geschäftsjahr der FMA ist das Kalenderjahr.
+(6) Der Vorstand hat den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss in der Internet-Homepage der FMA zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internet-Adresse der FMA in der Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40020505","since":"2002-04-01"} -->
+
+**Kosten der Aufsicht**
+§ 19. (1) Die FMA hat für jeden der in § 2 Abs. 1 bis 4 genannten Aufsichtsbereiche einen eigenen Rechnungskreis zu bilden. Sie hat bei der internen Organisation für die weitestmögliche direkte Zuordnung der Aufsichtskosten (Personal- und Sachaufwand, Abschreibungen und sonstige Aufwendungen) zu diesen Rechnungskreisen Vorsorge zu treffen. Jene Kosten, die einem bestimmten Rechnungskreis nicht direkt zugeordnet werden können, sind gemäß Abs. 2 auf die einzelnen Rechnungskreise aufzuteilen. Diese Rechnungskreise sind:
+- 1. Rechnungskreis 1 für die Kosten der Bankenaufsicht;
+- 2. Rechnungskreis 2 für die Kosten der Versicherungsaufsicht;
+- 3. Rechnungskreis 3 für die Kosten der Wertpapieraufsicht;
+- 4. Rechnungskreis 4 für die Kosten der Pensionskassenaufsicht.
+Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Kostenabrechnung zu erstellen.
+(2) Die FMA hat auf Grund der für die Rechnungskreise 1 bis 4 ermittelten direkt zurechenbaren Kosten die Verhältniszahlen der Kosten je Rechnungskreis zueinander zu ermitteln. Unter Anwendung dieser Verhältniszahlen sind die nicht gemäß Abs. 1 direkt einem Rechnungskreis zuordenbaren Kosten auf die einzelnen Rechnungskreise aufzuteilen. Zu den nicht direkt zuordenbaren Kosten zählt auch die gemäß § 20 erlaubte Rücklagendotierung.
+(3) Die Summe der gemäß Abs. 1 direkt und Abs. 2 verhältnismäßig einem Rechnungskreis zugeordneten Kosten bilden die Gesamtkosten des Rechnungskreises. Die Summe der Gesamtkosten der Rechnungskreise 1 bis 4 bilden die Gesamtkosten der FMA.
+(4) Der Bund leistet pro Geschäftsjahr der FMA einen Beitrag von 3,5 Millionen Euro. Dieser Beitrag sowie Erträge, die nicht auf Grund des Ersatzes von Aufsichtskosten oder diesbezüglichen Vorauszahlungen oder gemäß Abs. 10 der FMA zufließen, sind von den Gesamtkosten der FMA abzuziehen. Der verbleibende Differenzbetrag ist in Anwendung der Verhältniszahlen gemäß Abs. 2 auf die Rechnungskreise 1 bis 4 aufzuteilen. Die sich hieraus je Rechnungskreis ergebenden Beträge stellen nach Abzug der auf Grund von Abs. 10 erhaltenen Bewilligungsgebühren jene Kosten dar, die von den der Aufsicht der FMA unterliegenden natürlichen und juristischen Personen gemäß den Bestimmungen des BWG, des VAG, des WAG und des PKG nach Vorschreibung durch die FMA zu ersetzen sind.
+(5) Die FMA hat auf der Grundlage eines jeden Jahresabschlusses unverzüglich die auf die einzelnen Kostenpflichtigen gemäß Abs. 4 letzter Satz entfallenden Kosten für das vorangegangene Geschäftsjahr zu errechnen. Der errechnete Betrag ist mit den erhaltenen Vorauszahlungen für das vorangegangene Geschäftsjahr gegenzurechnen. Der Differenzbetrag hieraus ist zur Zahlung vorzuschreiben, sofern sich nicht ein Guthaben zugunsten des Kostenpflichtigen ergibt; Guthaben sind auszuzahlen. Für das nächstfolgende FMA-Geschäftsjahr sind den Kostenpflichtigen Vorauszahlungen in Höhe von 105 vH des gemäß dem ersten Satz jeweils errechneten Betrages vorzuschreiben. Auf Grund dieser Vorschreibungen haben die Kostenpflichtigen den vorgeschriebenen Betrag in vier gleichen Teilen jeweils bis spätestens 15. Jänner, April, Juli und Oktober des betreffenden Jahres zu leisten.
+(6) Die FMA hat in den Kostenbescheiden gemäß Abs. 5 abzusprechen über:
+- 1. die Höhe der auf den einzelnen Kostenpflichtigen im jeweiligen Rechnungskreis entfallenden Kosten aus der Jahresabrechnung für das vorangegangene Geschäftsjahr;
+- 2. die für das vorangegangene Geschäftsjahr von ihm geleisteten Vorauszahlungen;
+- 3. die Höhe des negativen oder positiven Differenzbetrages, der zur Zahlung vorgeschrieben oder zur Auszahlung freigegeben wird;
+- 4. die Vorauszahlungen für das nächstfolgende Geschäftsjahr im Ausmaß von 105 vH des Betrages gemäß Z 1.
+(7) Die FMA hat nähere Regelungen über die Durchführung der Vorauszahlungen und der Kostenerstattung, insbesondere die Termine für die Vorschreibung und Fristen für die Zahlung, sofern nicht Abs. 5 oder § 26 anderes anordnen, durch Verordnung festzusetzen.
+(8) Für den Finanzplan gemäß § 17 ist eine rechnungskreisbezogene Kostenschätzung zu erstellen, hierbei ist gemäß Abs. 1 bis 4 vorzugehen.
+(9) Zusätzlich zum Beitrag gemäß Abs. 4 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diesen Zweck vorgesehenen Mittel einen weiteren Kostenbeitrag leisten, wenn dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der FMA zur Abdeckung notwendiger Aufsichtskosten erforderlich ist. Auch dieser Beitrag ist von den Gesamtkosten der FMA vor Aufteilung der FMA-Kosten auf die Rechnungskreise (Abs. 4) abzuziehen.
+(10) Für die Bewilligung von Tatbeständen gemäß den Tarifposten 44, 45 und 50 bis 59 der Bundesverwaltungsabgabenverordnung 1983, BGBl. Nr. 24/1983, in der Fassung des BGBl. II Nr. 146/2000 sind an Stelle der Bundesverwaltungsabgaben Bewilligungsgebühren entsprechend der von der FMA zu erlassenden Gebührenverordnung an die FMA zu entrichten. Dies gilt ebenso für die Amtshandlungen gemäß den Tarifposten 1 bis 5, soweit diese Amtshandlungen in den Zuständigkeitsbereich der FMA fallen. Die Gebühren dürfen die durch die Bewilligung oder sonstige Amtshandlung durchschnittlich entstehenden Kosten, unter Berücksichtigung eines Fixkostenanteiles, nicht überschreiten. Die Bewilligungsgebühren sind rechnungskreisbezogen zuzuordnen und im jeweiligen Rechnungskreis unter Berücksichtigung der Subrechnungskreise gemäß § 7 Abs. 1 WAG kostenmindernd anzusetzen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40020506","since":"2002-04-01"} -->
+
+§ 20. (1) Die FMA ist berechtigt, nach Maßgabe der Abs. 2 und 3 eine Rücklage für unvorhergesehene Belastungen zu bilden. Diese Rücklage darf nur zur Bedeckung von außergewöhnlichen Aufsichtsaufwendungen verwendet werden.
+(2) Die Dotierung der Rücklage darf je Geschäftsjahr der FMA im Ausmaß von höchstens 1 vH der Gesamtkosten der FMA auf Basis des zuletzt festgestellten Jahresabschlusses so lange und insoweit erfolgen, als die Rücklage insgesamt ein Ausmaß von 5 vH der jeweils im letzten Jahresabschluss festgestellten Gesamtkosten nicht erreicht hat.
+(3) Die Rücklage ist im Jahresabschluss offen als Rücklage auszuweisen.
+(4) Im Finanzplan ist die Rücklage und deren Dotierung entsprechend vorzusehen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40020507","since":"2002-04-01"} -->
+
+**Amtshilfe**
+§ 21. (1) Alle Organe des Bundes, der Länder und der Gemeinden sind im Rahmen ihres gesetzlichen Wirkungsbereiches zur Hilfeleistung an die FMA verpflichtet. Dies gilt auch für den Hauptverband der Sozialversicherungsträger, soweit die von diesem erteilten Auskünfte für die von der FMA zu führenden Verwaltungsverfahren und Verwaltungsstrafverfahren erforderlich sind.
+(2) Die Gerichte, der Bundesminister für Finanzen im Rahmen seiner Aufgaben nach den in § 2 genannten Bundesgesetzen, die Oesterreichische Nationalbank im Rahmen ihrer bundesgesetzlichen Aufgaben sowie ihrer Aufgaben im Rahmen des Europäischen Systems der Zentralbanken (ESZB), die Übernahmekommission sowie das zuständige Börseunternehmen nach dem BörseG arbeiten mit der FMA in wechselseitiger Hilfeleistung zusammen.
+(3) Eine Amtshilfeleistung der FMA an Organe der Finanzverwaltung, insbesondere gemäß § 158 Bundesabgabenordnung - BAO, BGBl. Nr. 194/1961, findet nicht statt.
+(4) Die Organe des öffentlichen Sicherheitsdienstes haben der FMA über deren Ersuchen zur Sicherung der Aufsichtsbefugnisse gemäß § 2 im Rahmen ihres gesetzlichen Wirkungsbereiches Hilfe zu leisten, wenn ansonsten die Vereitelung der angeordneten Maßnahmen droht.
+(5) Die Finanzprokuratur kann die FMA über deren Ersuchen entgeltlich vertreten.
+(6) Die Oesterreichische Nationalbank kann sich zur Vornahme der ihr gemeinschaftsrechtlich übertragenen, in den Aufgabenbereich des Europäischen Systems der Zentralbanken (ESZB) fallenden Überprüfungen im Einvernehmen mit der FMA auch der Prüforgane der FMA bedienen, wenn hierdurch das Verfahren wesentlich vereinfacht oder beschleunigt wird oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40020508","since":"2002-04-01"} -->
+
+**Verfahrensbestimmungen**
+§ 22. (1) Die FMA ist zur Vollstreckung der von ihr erlassenen Bescheide, mit Ausnahme der Verwaltungsstrafbescheide, zuständig. Das Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991, findet, soweit sich aus Abs. 2 nichts anderes ergibt, Anwendung.
+(2) Gegen Bescheide der FMA ist, ausgenommen im Verwaltungsstrafverfahren, keine Berufung zulässig.
+(3) Verordnungen der FMA sind im Bundesgesetzblatt kundzumachen.
+(4) Die FMA hat Unterlagen und Aufzeichnungen von allgemeiner oder grundsätzlicher Bedeutung dauernd aufzubewahren. Der dauernden Aufbewahrungspflicht unterliegen jedenfalls die von ihr erlassenen Bescheide. Sonstige Unterlagen und Aufzeichnungen sind mindestens sieben Jahre aufzubewahren; diese Frist beginnt mit Ablauf des Kalenderjahres, in dem
+- 1. bei Dauerrechtsverhältnissen das Rechtsverhältnis geendet hat;
+- 2. in den übrigen Fällen die FMA letztmalig in der betreffenden Angelegenheit tätig gewesen ist.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40020509","since":"2002-04-01"} -->
+
+**Anrufung des Verwaltungsgerichtshofes**
+§ 23. Die FMA kann gegen Entscheidungen des unabhängigen Verwaltungssenates über Berufungen gegen ihre Verwaltungsstrafbescheide Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an die FMA.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40020510","since":"2001-08-08"} -->
