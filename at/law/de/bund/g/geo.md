@@ -2204,12 +2204,6 @@ Freiheitsstrafen.
 **§ 243. Kosten der Vollziehung der von einem Gerichte verhängten Ordnungs-, Mutwillens- und Zwangsstrafen.**
 Die Kosten der Vollstreckung einer Arreststrafe (Haft), die von einem Gericht als Ordnungs-, Mutwillens- oder Zwangsstrafe (Zwangsmittel) oder nach der Verordnung, betreffend die Behandlung der Winkelschreiberei, RGBl. Nr. 114/1857, in der Fassung des Artikels IX des Bundesgesetzes BGBl. Nr. 26/1948, verhängt werden, sind von dem Gerichte, zu dem das Gefangenhaus gehört, nach dem für die Verwahrung- und Untersuchungshaft festgesetzten Vergütungssatz (§ 240 Abs. 3 lit. b) zu bestimmen. Für die Einbringung gelten die Bestimmungen des 2. Kapitels, sofern nicht die Kosten der Haft von einer Partei vorgeschossen wurden.
 
-## § 244
-<!-- {"label":"§ 244","id":"NOR12004089","since":"1953-01-01"} -->
-
-§ 244. Kosten der Anhaltung in einem gerichtlichen Gefangenhaus auf Ersuchen anderer Behörden als der Gerichte.
-Wird eine von einer anderen Behörde verhängte Arreststrafe oder Haft in einem gerichtlichen Gefangenhaus vollzogen, so hat das Gericht den Ersatzbetrag für die Kosten des Vollzuges nach dem für die Verwahrungs- und Untersuchungshaft festgesetzten Vergütungssatz zu berechnen (§ 240 Abs. 1) und dessen Einbringung im Sinne des 2. Kapitels zu veranlassen. Hievon ist abzusehen, wenn die Behörde dem Gerichte mitteilt, daß nach ihrem Dafürhalten der Bestrafte nicht in der Lage ist, die Kosten zu ersetzen oder wenn das Gericht auf Grund der ihm bekannten Verhältnisse des Bestraften den Ersatz der Kosten im Sinne des § 391 StPO. für uneinbringlich erklärt. Ein Ersatz dieser Kosten durch die Behörde findet nicht statt.
-
 ## § 245
 <!-- {"label":"§ 245","id":"NOR12004090","since":"1963-01-30"} -->
 
