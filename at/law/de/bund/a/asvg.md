@@ -149,21 +149,6 @@ language_status: "official"
 **Kostenerstattung bei Fehlen vertraglicher Regelungen mit den Ärzten (Dentisten).**
 § 131a. Stehen Vertragsärzte (Vertragsdentisten) infolge des Fehlens einer Regelung durch Verträge (§ 338) nicht zur Verfügung, so hat der Versicherungsträger dem Versicherten für die außerhalb einer eigenen Einrichtung in Anspruch genommene Behandlung (den Zahnersatz) die Kostenerstattung in der Höhe des Betrages zu leisten, der vor Eintritt des vertragslosen Zustandes bei Inanspruchnahme eines Wahlarztes (Wahldentisten) zu leisten gewesen wäre. Der Versicherungsträger kann diese Kostenerstattung durch die Satzung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und das wirtschaftliche Bedürfnis der Versicherten erhöhen.
 
-## § 146
-<!-- {"label":"§ 146","id":"NOR12093630","since":"1962-01-01"} -->
-
-**Höchstdauer der Pflege in öffentlichen Krankenanstalten für Versicherte.**
-§ 146. (1) Die Pflege in einer öffentlichen Krankenanstalt ist an Versicherte für ein und denselben Versicherungsfall bis zur Dauer von 26 Wochen zu gewähren, auch wenn während dieser Zeit zu der Krankheit, für die Anstaltspflege zuerst gewährt wurde, eine neue Krankheit hinzugetreten ist. Für Versicherte, für die die Höchstdauer des Krankengeldanspruches nach § 139 Abs. 2 durch die Satzung auf 52 Wochen erhöht worden ist, beträgt die Höchstdauer der Anstaltspflege 52 Wochen.
-(2) § 139 Abs. 3 und 4 gilt entsprechend.
-(3) Zeiten, für die der Versicherte Anspruch auf Krankengeld hat oder für die ein solcher Anspruch ruht, sind auf die Höchstdauer gemäß Abs. 1 anzurechnen.
-
-## § 147
-<!-- {"label":"§ 147","id":"NOR12093631","since":"1962-01-01"} -->
-
-**Höchstdauer der Pflege in öffentlichen Krankenanstalten für Angehörige.**
-§ 147. (1) Durch die Satzung kann bestimmt werden, daß für Angehörige die Pflege in einer öffentlichen Krankenanstalt unter den gleichen Voraussetzungen wie für den Versicherten selbst längstens durch 26 Wochen für ein und denselben Versicherungsfall gewährt wird.
-(2) § 139 Abs. 3 gilt entsprechend. War mit der Beendigung der Anstaltspflege für den Angehörigen die Höchstdauer der Pflege abgelaufen, so entsteht ein neuer Anspruch auf Anstaltspflege für den Angehörigen, wenn der Versicherte nachher mindestens 52 Wochen in einer gesetzlichen Krankenversicherung versichert war.
-
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12093647","since":"1956-01-01"} -->
 
@@ -687,6 +672,12 @@ language_status: "official"
 **Leistungen aus dem Versicherungsfall der Mutterschaft bei Wechsel der Versicherungszuständigkeit.**
 § 480a. Tritt innerhalb der letzten sechs Wochen vor der voraussichtlichen Entbindung ein Wechsel in der Versicherungszuständigkeit zwischen der Krankenversicherungsanstalt der Bundesangestellten oder der Versicherungsanstalt der österreichischen Eisenbahnen, soweit diese Träger der Krankenversicherung im Sinne des § 473 ist, und einem anderen Träger der gesetzlichen Krankenversicherung ein, so ist zur Erbringung der Leistungen aus dem Versicherungsfall der Mutterschaft der Versicherungsträger zuständig, bei dem die Versicherung im Zeitpunkt der Entbindung besteht. Der Versicherungsträger, bei dem die Versicherung vor dem Wechsel der Versicherungszuständigkeit bestanden hat, hat, wenn nur aus dem Grunde des Wechsels der Versicherungszuständigkeit keine Leistung erbracht worden ist, dem leistungszuständigen Versicherungsträger die Hälfte dieser Leistungen zu ersetzen.
 
+## § 481
+<!-- {"label":"§ 481","id":"NOR12094075","since":"1966-07-01"} -->
+
+**Satzung und Krankenordnung.**
+§ 481. Hinsichtlich der Satzung und Krankenordnung für die Krankenversicherungsanstalt der Bundesangestellten und für die Versicherungsanstalt der österreichischen Eisenbahnen als Träger der Krankenversicherung im Sinne des § 473 gelten die einschlägigen Bestimmungen des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94, hinsichtlich der Satzung für die Versicherungsanstalt des österreichischen Notariates die einschlägigen Bestimmungen des Notarversicherungsgesetzes 1938, BGBl. Nr. 2, weiter.
+
 ## § 482
 <!-- {"label":"§ 482","id":"NOR12094076","since":"1958-02-08"} -->
 
@@ -764,39 +755,6 @@ language_status: "official"
 
 **Aufnahme in ein öffentlich-rechtliches Dienstverhältnis oder Ausscheiden aus einem solchen.**
 § 489. Die Bestimmungen des § 10 Abs. 1 zweiter Satz und des § 11 Abs. 5 über den Wirksamkeitsbeginn des Ausscheidens aus einem öffentlich-rechtlichen Dienstverhältnis beziehungsweise der Aufnahme in ein solches hinsichtlich der Pflichtversicherung sind in der Krankenversicherung der Bundesangestellten entsprechend anzuwenden.
-
-## § 491
-<!-- {"label":"§ 491","id":"NOR12094087","since":"1962-01-01"} -->
-
-**Anwendung sonstiger Bestimmungen des Ersten, Zweiten, Fünften und Achten Teiles in der Meisterkrankenversicherung.**
-§ 491. In der Meisterkrankenversicherung sind außer den gemäß §§ 480 und 481 letzter Satz anzuwendenden Bestimmungen des Ersten bis Achten Teiles noch folgende Bestimmungen des Ersten, Zweiten, Fünften und Achten Teiles entsprechend anzuwenden:
-- 1. von den Bestimmungen des Ersten Teiles die §§ 21, 22, 39, 40, 43, 58 Abs. 3, 59, 64 bis 66, 68, 69, 78 Abs. 1 erster Satz, Abs. 3 und 5, 79, 89, 111 bis 113; ferner die Bestimmungen des § 16 mit der Maßgabe, daß die Frist für die Geltendmachung des Rechtes auf Weiterversicherung mit dem Tag beginnt, an welchem dem Versicherten die Verständigung über das Erlöschen der Pflichtversicherung zugestellt wird, und die Bestimmung des § 98 mit der Maßgabe, daß die Übertragung, Pfändung und Verpfändung von Ansprüchen auf Geldleistungen in der Meisterkrankenversicherung auch wegen rückständiger Beiträge, die nicht seit länger als drei Monaten fällig sind, zulässig ist;
-- 2. von den Bestimmungen des Zweiten Teiles die §§ 120, 121 Abs. 4, 126 bis 129, 131 Abs. 3 und 4, 133 und 144 Abs. 4;
-- 3. von den Bestimmungen des Fünften Teiles die §§ 321 Abs. 1 und 2, 322 bis 325, 329, 330, 332, 336 und 337 Abs. 2;
-- 4. von den Bestimmungen des Achten Teiles die §§ 419 bis 429, 431, 432, 435 bis 438 und 442 mit der Maßgabe, daß die Verwaltungskörper der Meisterkrankenkassen aus Vertretern der Versicherten bestehen, die von den örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretungen der Versicherten in die Verwaltungskörper zu entsenden sind.
-
-## § 492
-<!-- {"label":"§ 492","id":"NOR12094088","since":"1962-01-01"} -->
-
-**Ruhen der Meisterkrankenversicherung.**
-§ 492. (1) Für Personen, die
-- a) nach diesem Bundesgesetz in der Krankenversicherung auf Grund einer Erwerbstätigkeit pflichtversichert sind oder
-- b) Anspruch auf Kranken- oder Wochengeld haben, auch wenn dieser Anspruch ruht, oder auf Rechnung des Versicherungsträgers in Anstaltspflege stehen,
-ruht eine bestehende beziehungsweise eintretende Pflichtversicherung in der Meisterkrankenversicherung, wenn diese Personen einen diesbezüglichen Antrag an den Träger der Meisterkrankenversicherung stellen. Eine Unterbrechung der in lit. a bezeichneten Pflichtversicherung oder der ihr in lit. b gleichgestellten Zeiten bis zu 14 Tagen berührt das Ruhen der Pflichtversicherung in der Meisterkrankenversicherung nicht. Tritt die Pflichtversicherung in der Meisterkrankenversicherung während des Bestehens der Pflichtversicherung nach diesem Bundesgesetz oder während der Zeit einer Anspruchsberechtigung nach lit. b ein, wirkt das Ruhen ab Beginn der Meisterkrankenversicherung, wenn der Antrag innerhalb von vier Wochen ab dem Tag der Verständigung durch die Meisterkrankenkasse über den Eintritt der Pflichtversicherung gestellt wird, sonst von dem Monatsersten an, der auf den Antrag folgt. Ruht die Pflichtversicherung in der Meisterkrankenversicherung, so ruht auch eine allenfalls bestehende Familien- oder Angehörigenversicherung oder eine sonstige Zusatzversicherung beim Träger der Meisterkrankenversicherung.
-(2) Abs. 1 gilt nicht für die gemäß § 5 Abs. 1 Z. 10 von der Vollversicherung ausgenommenen Zwischenmeister (Stückmeister).
-
-## § 493
-<!-- {"label":"§ 493","id":"NOR12094089","since":"1962-01-01"} -->
-
-**Verband der Meisterkrankenkassen.**
-§ 493. (1) Die Meisterkrankenkassen haben dem Verband der Meisterkrankenkassen anzugehören. Diesem obliegen die im § 5a des Bundesgesetzes BGBl. Nr. 547/1935 in der Fassung der Bundesgesetze BGBl. Nr. 466/1936 und 449/1937 bezeichneten Aufgaben, soweit nicht hiefür nach diesem Bundesgesetz der Hauptverband zuständig ist.
-(2) Auf den Verband der Meisterkrankenkassen sind, abgesehen von den in den §§ 480 und 481 letzter Satz bezeichneten Vorschriften, soweit sie für den Verband in Betracht kommen, auch die für die Meisterkrankenkassen geltenden Vorschriften, betreffend die Verwaltungskörper (§ 491 Z. 4), mit folgender Maßgabe entsprechend anzuwenden:
-- 1. Verwaltungskörper des Verbandes der Meisterkrankenkassen sind der Vorstand und der Überwachungsausschuß;
-- 2. die Zahl der Mitglieder des Vorstandes und des Überwachungsausschusses des Verbandes der Meisterkrankenkassen wird durch die Satzung festgesetzt;
-- 3. die Verwaltungskörper des Verbandes der Meisterkrankenkassen bestehen aus Vertretern der angeschlossenen Krankenkassen; die Vertreter im Vorstande werden von den Vorständen, die Vertreter im Überwachungsausschusse von den Überwachungsausschüssen der Krankenkassen aus ihrer Mitte gewählt;
-- 4. das Bundesministerium für soziale Verwaltung bestimmt die in den Verwaltungskörpern des Verbandes auf die einzelnen Meisterkrankenkassen entfallende Zahl von Vertretern;
-- 5. bezüglich der Angelobung des Obmannes des Verbandes der Meisterkrankenkassen sind die Bestimmungen des § 434 über die Angelobung des Präsidenten des Hauptverbandes anzuwenden.
-(3) Hinsichtlich der Aufbringung der Mittel für die Verbandszwecke gilt § 454 entsprechend.
 
 ## § 495
 <!-- {"label":"§ 495","id":"NOR12094091","since":"1956-01-01"} -->
@@ -1075,11 +1033,11 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161014","since":"1965-09-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161016","since":"1966-07-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 220/1965, zu BGBl. Nr. 189/1955)**
-Für das Kalenderjahr 1965 bereits festgesetzte Geschäftsverteilungen gelten als auf Grund des § 378 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 13 erlassen. Bei allen Änderungen der geltenden Geschäftsverteilungen ist § 378 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der geänderten Fassung jedoch bereits anzuwenden.
+**(Anm.: aus BGBl. Nr. 168/1966, zu BGBl. Nr. 189/1955)**
+Die Bestimmungen des Artikels I Z. 7 bis 13 sind auch anzuwenden, wenn der Versicherungsfall der Krankheit beziehungsweise der Arbeitsunfähigkeit infolge Krankheit vor dem Wirksamkeitsbeginn dieses Bundesgesetzes eingetreten ist und der Anspruch auf Anstaltspflege am 30. Juni 1966 noch nicht erschöpft war.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161015","since":"1965-07-30"} -->
