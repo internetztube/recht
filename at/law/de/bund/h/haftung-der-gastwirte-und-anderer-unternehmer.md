@@ -13,10 +13,10 @@ language_status: "official"
 # Haftung der Gastwirte und anderer Unternehmer
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12035051","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 1","id":"NOR12039840","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 1.
-(1) Die im § 970, Absatz 1 und 3, a. b. G. B. den Gastwirten und Badeanstaltsbesitzern auferlegte Haftung wird bis auf weiteres auf den Höchstbetrag von 12.000 S beschränkt, es sei denn, daß die Sachen dem Unternehmer besonders zur Aufbewahrung übergeben worden sind oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
+(1) Die im § 970, Absatz 1 und 3, a. b. G. B. den Gastwirten und Badeanstaltsbesitzern auferlegte Haftung wird bis auf weiteres auf den Höchstbetrag von 15 000 S beschränkt, es sei denn, daß die Sachen dem Unternehmer besonders zur Aufbewahrung übergeben worden sind oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
 (2) Auf die Haftung von Unternehmern, die Stallungen und Aufbewahrungsräume halten, für die bei ihnen eingestellten Tiere und Fahrnisse und die auf diesen befindlichen Sachen (§ 970, Absatz 2, a. b. G. B.) findet die Vorschrift des Absatzes 1 keine Anwendung.
 
 ## § 2
