@@ -133,6 +133,12 @@ Wenn mit der Klage auf eidliche Angabe des Vermögens die Klage auf Herausgabe d
 **Artikel XLIII.**
 Die Vorlage einer gemeinschaftlichen Urkunde (§. 304 C. P. O.) kann auch außerhalb eines anhängigen Rechtsstreites im Wege der Klage gefordert werden.
 
+## Art. 45
+<!-- {"label":"Art. 45","id":"NOR12020119","since":"1932-09-28"} -->
+
+**Artikel XLV.**
+(Anm.: aufgehoben durch § 5 Abs. 1 BGBl. Nr. 291/1932)
+
 ## Art. 46
 <!-- {"label":"Art. 46","id":"NOR12020120","since":"1895-09-23"} -->
 
