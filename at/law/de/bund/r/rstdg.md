@@ -963,13 +963,13 @@ Verfall des Erholungsurlaubes
 § 73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des nächstfolgenden Kalenderjahres ein.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40010327","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 74","id":"NOR40031349","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Sonderurlaub
+**Sonderurlaub**
 § 74. (1) Dem Richter kann auf sein Ansuchen aus wichtigen persönlichen oder familiären Gründen oder aus einem sonstigen besonderen Anlaß ein Sonderurlaub gewährt werden.
 (2) Für die Zeit des Sonderurlaubes behält der Richter den Anspruch auf die vollen Bezüge.
 (3) Der Sonderurlaub darf nur gewährt werden, wenn keine zwingenden dienstlichen Erfordernisse entgegenstehen. Der Sonderurlaub darf die dem Anlaß angemessene Dauer nicht übersteigen. Er ist in den Erholungsurlaub nicht einzurechnen.
-(4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
+(4) Die Gesamtdauer der für ein Kalenderjahr gewährten Sonderurlaube darf die auf zwölf Wochen entfallende Zahl an Werktagen nicht übersteigen.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40010328","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -1035,6 +1035,21 @@ Pflegefreistellung
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
 - 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes, Wahl- oder Pflegekindes, das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
 (5) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige kalendermäßige Festlegung nach § 71 Abs. 3 angetreten werden.
+
+## § 75d
+<!-- {"label":"§ 75d","id":"NOR40031350","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Allgemeine Dienstfreistellung gegen Refundierung**
+§ 75d. (1) Dem Richter kann auf Antrag die zur Ausübung einer im öffentlichen Interesse liegenden Tätigkeit erforderliche volle Dienstfreistellung unter Fortzahlung der laufenden Bezüge gewährt werden, wenn
+- 1. keine wichtigen dienstlichen Gründe entgegenstehen und
+- 2. dem Bund von der Einrichtung, für die der Richter tätig werden soll, Ersatz nach Abs. 4 geleistet wird.
+Eine teilweise Dienstfreistellung ist unzulässig.
+(2) Für die Dauer der Ausübung einer Funktion in einer auf freiwilliger Mitgliedschaft beruhenden kollektivvertragsfähigen Berufsvereinigung öffentlich Bediensteter ist auf Antrag eine Dienstfreistellung unter Fortzahlung der vollen Bezüge zu gewähren, wenn dem Bund Ersatz nach Abs. 4 geleistet wird.
+(3) Aus dem im Abs. 2 genannten Anlass ist der Dienst des Richters auf seinen Antrag gegen anteiligen Ersatz nach Abs. 4 auf die Hälfte des regelmäßigen Dienstes zu ermäßigen, wenn der Verwendung in diesem Ausmaß keine wichtigen dienstlichen Gründe entgegenstehen. § 76c Abs. 3 ist anzuwenden.
+(4) Der Ersatz hat zu umfassen:
+- 1. den (dem Ausmaß der Ermäßigung entsprechenden) laufenden Aktivitätsaufwand samt Nebenkosten für den Richter sowie
+- 2. einen Beitrag zur Deckung des Pensionsaufwandes (Deckungsbeitrag) im Ausmaß von 31,8 vH des Aufwandes an Aktivbezügen, wobei die vom Richter einbehaltenen Pensionsbeiträge anzurechnen sind.
+Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages des Richters gemäß § 22 GehG ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12114076","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -1834,36 +1849,30 @@ Fristen.
 (3) Für Karenzurlaube nach § 75a Abs. 2 Z 2, die am Tag des In-Kraft-Tretens des § 75a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren, läuft die Frist für eine Antragstellung nach § 75a Abs. 3 bis 30. Juni 2002.
 
 ## § 166c
-<!-- {"label":"§ 166c","id":"NOR40035746","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 166c","id":"NOR40031357","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
-Versetzung in den Ruhestand
-§ 166c. (1) § 87 ist auf vor dem 1. Oktober 1945 geborene Richter mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand auf Antrag frühestens mit Ablauf des Monats erfolgen kann, in dem der Richter sein 60. Lebensjahr vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist.
-(2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
-- 1. die ruhegenussfähige Bundesdienstzeit, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
-- 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
-- 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von zwölf Monaten,
-- 4. Zeiten der Kindererziehung im Sinne der §§ 227a und 228a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG oder nach den entsprechenden Bestimmungen in früheren Fassungen dieser Bundesgesetze, sowie
-- 5. nach den Abs. 3 bis 5 nachgekaufte Zeiten.
-(3) Der Richter des Dienststandes kann durch nachträgliche Entrichtung eines besonderen Pensionsbeitrages bewirken, dass beitragsfrei angerechnete Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
-(4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach
-Abs. 3 beträgt
-1. für Zeiten nach § 53 Abs. 2 lit. h des
-Pensionsgesetzes 1965 ....................... 1 868,3 Euro und
-2. für Zeiten nach § 53 Abs. 2 lit. i des
-Pensionsgesetzes 1965 ....................... 3 736,6 Euro.
-Ändert sich nach dem 1. Jänner 2002 das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage, sind die in Z 1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen. Für die Ermittlung der Bemessungsgrundlage ist das Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages maßgeblich.
-(5) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der nach Abs. 3 nachgekauften Zeiten jenen Prozentsatz der Bemessungsgrundlage, der sich aus § 22 Abs. 2 des Gehaltsgesetzes 1956 in der zum Zeitpunkt der Antragstellung geltenden Fassung ergibt.
-(5a) Wurden nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 beitragsfrei als Ruhegenussvordienstzeiten angerechnete Monate ganz oder zum Teil durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so ist für die Berücksichtigung dieser entfertigten Monate für die beitragsgedeckte Gesamtdienstzeit anstelle des besonderen Pensionsbeitrages nach Abs. 4 und 5 der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Beamten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Beamten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
-(5b) Abs. 5a ist in allen nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten und in allen zu diesem Zeitpunkt noch nicht rechtskräftig erledigten Verfahren betreffend Bemessung des besonderen Pensionsbeitrages nach Abs. 3 anzuwenden.
-(6) Richter des Dienststandes können eine bescheidmäßige Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
-(7) Auf Antrag des vor dem 1. Oktober 1945 geborenen Richters des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 54 Abs. 3 des Pensionsgesetzes 1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten nach § 56 des Pensionsgesetzes 1965 zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Richters begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
-(8) Im Bescheid über die Versetzung in den Ruhestand nach § 83 Abs. 1 ist auf das Ausmaß der zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand vorliegenden beitragsgedeckten Gesamtdienstzeit hinzuweisen.
+**Sonderurlaub**
+§ 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40020403","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 166d","id":"NOR40035747","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 § 166d. (1) Für Richter, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in den §§ 83 Abs. 1, 87 Abs. 1 und 88 Z 1 jeweils angeführten 738. Lebensmonats der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+bis einschließlich 1. Oktober 1940 ............... 720.
+2. Oktober 1940 bis 1. Jänner 1941 ............... 722.
+2. Jänner 1941 bis 1. April 1941 ................. 724.
+2. April 1941 bis 1. Juli1941 .................... 726.
+2. Juli 1941 bis 1. Oktober 1941 ................. 728.
+2. Oktober 1941 bis 1. Jänner 1942 ............... 730.
+2. Jänner 1942 bis 1. April 1942 ................. 732.
+2. April 1942 bis 1. Juli 1942 ................... 734.
+2. Juli 1942 bis 1. Oktober 1942 ................. 736.
+(2) Auf Richter, die bis spätestens 30. Juni 2000 einen Antrag nach § 87 gestellt haben und zu diesem Zeitpunkt bereits ihr 59. Lebensjahr vollendet haben, ist § 87 in der am 30. September 2000 geltenden Fassung weiterhin anzuwenden.
+
+## § 166e
+<!-- {"label":"§ 166e","id":"NOR40031356","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+§ 166e. (1) Für Richter, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in den §§ 83 Abs. 1, 87 Abs. 1 und 88 Z 1 jeweils angeführten 738. Lebensmonats der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
 bis einschließlich 1. Oktober 1940 ............... 720.
 2. Oktober 1940 bis 1. Jänner 1941 ............... 722.
 2. Jänner 1941 bis 1. April 1941 ................. 724.
