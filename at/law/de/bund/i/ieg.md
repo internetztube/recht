@@ -129,20 +129,24 @@ Artikel XI
 § 3. Die auf § 23a AO beruhenden Kundmachungen über die Erteilung oder den Widerruf eines Kostenvorrechts gelten als Kundmachungen nach Art. XI der Einführungsverordnung in der Fassung dieses Bundesgesetzes weiter. In Konkursen kann das Kostenvorrecht nur in Anspruch genommen werden, wenn die Voraussetzungen des § 2 Abs. 2 lit. c vorliegen.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12037300","since":"1994-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"Art. 12","id":"NOR12160338","since":"1997-09-13"} -->
 
-Bevorrechtung einer Schuldnerberatungsstelle
-Art. XII. (1) Der Bundesminister für Justiz hat eine Schuldnerberatungsstelle auf Antrag mit Bescheid zu bevorrechten, wenn diese
-- 1. nicht auf Gewinn gerichtet ist,
-- 2. verläßlich ist,
-- 3. im Geschäftsjahr durchschnittlich mindestens drei Mitarbeiter ganztägig beschäftigt,
-- 4. über eine zeitgemäße technische Ausstattung verfügt und
-- 5. sich seit mindestens zwei Jahren auf dem Gebiet der Schuldnerberatung erfolgreich betätigt.
-Vor der Entscheidung ist eine Stellungnahme des Dachverbands der Schuldnerberatungsstellen einzuholen.
-(2) Das Vorrecht erlischt mit der Auflösung der Schuldnerberatungsstelle. Der Bundesminister für Justiz hat das Erlöschen mit Bescheid festzustellen.
-(3) Der Bundesminister für Justiz hat das Vorrecht mit Bescheid zu entziehen, wenn die Voraussetzungen wegfallen, unter denen es erteilt worden ist.
-(4) Der Bundesminister für Justiz hat die Erteilung, die Entziehung oder das Erlöschen des Vorrechts unverzüglich im „Amtsblatt der Österreichischen Justizverwaltung'' kundzumachen.
-(5) Die Erteilung, die Entziehung und das Erlöschen des Vorrechts werden mit dem Ablauf des Tages der Kundmachung wirksam.
+**Artikel XII**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 114/1997, zu RGBl. Nr. 337/1914)**
+(1) (Anm.: Inkrafttretensbestimmung)
+(2) Art. III Z 3 (§§ 7 bis 9a IEG) tritt zu demselben Zeitpunkt wie das Europäische Übereinkommen über Insolvenzverfahren in Kraft.
+(3) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(4) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(5) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(6) Art. I bis III sind, soweit Abs. 2 bis 5, 9 und 10 nichts anderes bestimmen, auf Verfahren (Konkurs, Anschlußkonkurs, Ausgleichsverfahren) anzuwenden, die nach dem 30. September 1997 eröffnet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
+(7) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(8) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(9) Die auf Art. XI der Einführungsverordnung beruhenden Bevorrechtungen gelten als Bevorrechtungen nach § 11 IEG in der Fassung dieses Bundesgesetzes weiter.
+(10) Die im oder nach dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes beim Verfassungsgerichtshof oder Verwaltungsgerichtshof anhängigen oder anhängig werdenden Verfahren über die Bevorrechtung eines Gläubigerschutzverbandes sind von diesen Gerichtshöfen nach den bisherigen Vorschriften zu Ende zu führen. Im übrigen ist auch auf Anträge, die vor dem 1. Oktober 1997 gestellt worden sind, § 11 IEG anzuwenden.
+(11) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(12) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
+(13) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12023239","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
