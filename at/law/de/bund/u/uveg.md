@@ -151,6 +151,14 @@ ABSCHNITT V.
 § 20. (1) Dieses Bundesgesetz tritt am Tage des Inkrafttretens des Finanz- und Ausgleichsvertrages zwischen der Republik Österreich und der Bundesrepublik Deutschland in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 5 Abs. 5 das Bundesministerium für soziale Verwaltung, im übrigen jedoch je nach ihrem Wirkungsbereich die Bundesministerien für Finanzen und für Justiz betraut.
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12160003","since":"1965-05-12"} -->
+
+**Artikel I**
+**(Anm.: zu §§ 2 Abs. 1, 3 Abs. 2 UVEG, BGBl. Nr. 177/1962)**
+(1) Sind mehrere in § 2 Abs. 1 UVEG. genannte Berechtigte hinsichtlich eines Sachschadens vorhanden und ist wenigstens von einem Berechtigten die Anmeldung fristgerecht bei einer Finanzlandesdirektion eingebracht worden, so sind die Ansprüche der bisher nicht aufgetretenen Anmeldeberechtigten gemäß dieser Anmeldung gewahrt, wenn sie entweder vor dem 1. Jänner 1966 gegenüber der Finanzlandesdirektion schriftlich im eigenen Namen auftreten oder ansonsten von sich aus eine nach § 3 Abs. 2 UVEG. zulässige Verzichtserklärung abgeben.
+(2) Die Ansprüche eines Anmeldeberechtigten sind insoweit zu entschädigen, als nicht schon wegen einer Einigung oder auf Grund einer Entscheidung der Bundesentschädigungskommission Zahlung zugunsten eines anderen Berechtigten zu leisten ist. Eine dem Anmeldeberechtigten gegenüber ablehnende Entscheidung der Bundesentschädigungskommission oder eine ablehnende Erklärung der Finanzlandesdirektion steht der Berücksichtigung gemäß Abs. 1 nicht entgegen.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12006146","since":"1962-10-11"} -->
 
