@@ -193,7 +193,7 @@ Anzeige von Ausschließungs- und Befangenheitsgründen
 (3) Der Präsident des Gerichtshofes erster Instanz kann aus dienstlichen Interessen vom Abs. 2 abweichende Vertretungsregelungen treffen. Erforderlichenfalls kann er auch Richter anderer Gerichte desselben Gerichtshofsprengels mit der Vertretung in Justizverwaltungsangelegenheiten betrauen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40050364","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40050367","since":"2005-01-01","amended_by":"BGBl. I Nr. 15/2004"} -->
 
 § 26. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Bezirksgericht zufallenden gerichtlichen Geschäfte sind jeweils im vorhinein für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung der Leiter der einzelnen Gerichtsabteilungen erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind.
 (2) Für die systemisierten Richterplanstellen - abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung - sind Gerichtsabteilungen zu eröffnen. Weder für die Sprengelrichter (§ 65a RDG) noch für die Vertretungsrichter (§ 77 Abs. 3 bis 6 und 8 RDG) dürfen eigene Gerichtsabteilungen eröffnet werden.
@@ -268,7 +268,7 @@ Anzeige von Ausschließungs- und Befangenheitsgründen
 (3) Falls der Präsident verhindert ist, seinen Aufgaben nach Abs. 1 nachzukommen, oder falls die Planstelle des Präsidenten nicht besetzt ist, obliegen die Aufgaben nach Abs. 1 dem Vizepräsidenten (bei mehreren Vizepräsidenten bestimmt sich die Reihenfolge nach § 36 Abs. 3 des Richterdienstgesetzes), in Ermangelung eines Vizepräsidenten dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richter, sofern nicht der Präsident des Oberlandesgerichtes aus dienstlichen Interessen eine andere Anordnung trifft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40050369","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 32","id":"NOR40058156","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 32. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Gerichtshof zufallenden gerichtlichen Geschäfte sind jeweils für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung aller Richter des Gerichtshofes erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend (§ 31 Abs. 2) zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind. Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
 (2) Gerichtsabteilungen dürfen nur nach Maßgabe der systemisierten Richterplanstellen abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung eröffnet werden. Weder für die Sprengelrichter noch für die auf Ersatzplanstellen nach dem Allgemeinen Teil des jährlichen Stellenplans ernannten Richter dürfen eigene Gerichtsabteilungen eröffnet werden. Die Leitung einer Gerichtsabteilung schließt nicht aus, daß der Richter in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
@@ -302,7 +302,7 @@ _____________________________
 § 36. Bei jedem Gerichtshof ist im Rahmen der Geschäftsverteilung ein Begutachtungssenat zu bilden, der sich aus dem Präsidenten und sechs weiteren Richtern zusammensetzt, die tunlichst in den verschiedenen Geschäftssparten des Gerichtshofes tätig sein sollen. Aufgabe dieses Senates ist es, auf Ersuchen des Bundesministers für Justiz oder des Präsidenten des Oberlandesgerichtes zu Gesetzes- oder Verordnungsentwürfen Gutachten abzugeben.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12013577","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 37","id":"NOR40058157","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 §. 37.
 (1) Außer den Fällen, welche die Strafprocessordnung und die für die Ausübung der Gerichtsbarkeit in bürgerlichen Rechtsfragen geltenden Gesetze bezeichnen, bedarf bei Gerichtshöfen erster Instanz keiner Beschlussfassung des Senates:
@@ -376,7 +376,7 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 (2) Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12014794","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 46","id":"NOR40058158","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 46. (1) Senatsabteilungen dürfen nur nach Maßgabe der systemisierten Senatspräsidentenplanstellen abzüglich der für den Leitenden Visitator gebundenen Senatspräsidentenplanstelle eröffnet werden. Der Präsident, der Vizepräsident und die anderen nach § 43 für Justizverwaltungssachen herangezogenen Senatspräsidenten und Richter des Oberlandesgerichtes dürfen in die Geschäftsverteilung jedoch nur in einem solchen Ausmaß einbezogen werden, das die für die Justizverwaltung gemäß § 43 gebundenen Arbeitskapazitäten nicht schmälert. Für den Präsidenten und den Vizepräsidenten sind mit deren Zustimmung zusätzliche Senatsabteilungen zu eröffnen.
 (2) Innerhalb jedes Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat - unter Bedachtnahme auf seine Aufgaben als Vorsitzender - zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen. Die Leitung einer Senatsabteilung schließt nicht aus, daß der Senatsvorsitzende in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
@@ -464,11 +464,11 @@ Die Ordnung des Dienstverhältnisses der in der Gerichtskanzlei beschäftigten P
 § 55. Die Vornahme der verfügten Eintragungen in das Firmenbuch, die Anordnung, welche Unterlagen in die Urkundensammlung aufzunehmen sind, sowie die Überwachung und Feststellung der gehörigen Veröffentlichungen von Firmenbucheintragungen sind Aufgaben des Rechtspflegers. Soweit der Richter als Rechtsprechungsorgan einschreitet oder die Entscheidung an sich zieht, stehen ihm auch die vorstehend angeführten Aufgaben zu. Die Führung der Register und die Besorgung aller anderen mit der Führung des Firmenbuchs zusammenhängenden Kanzleigeschäfte sind jedenfalls Aufgaben der Geschäftsstelle.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12012993","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 56","id":"NOR40046940","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§. 56.
+**§. 56.**
 (1) Anträge, Gesuche und bei Gericht abgegebene Erklärungen, die mündlich vorgebracht werden dürfen und nicht nach gesetzlicher Vorschrift vom Richter selbst entgegenzunehmen sind, können in der Gerichtskanzlei zu Protokoll genommen werden. Vormünder und Kuratoren können die Angelobung in der Gerichtskanzlei leisten.
-(2) Die Beamten der Gerichtskanzlei können folgende Geschäfte selbstständig besorgen: Die Beglaubigung von Unterschriften und Abschriften, die Aufnahme gerichtlicher Wechselproteste, Todfallsaufnahmen, die Anlegung von Sperren und Versiegelungen, ferner Inventierungen, freiwillige Feilbietungen beweglicher Sachen und die Kundmachung schriftlicher letztwilliger Anordnungen (selbständiger Wirkungskreis). Der Richter kann ihnen ferner die Benachrichtigung der Parteien von Zustellanständen und die Anordnungen zur Beseitigung bestimmter Formgebrechen übertragen.
+(2) Die Beamten der Gerichtskanzlei können folgende Geschäfte selbstständig besorgen: Die Beglaubigung von Unterschriften und Abschriften, die Aufnahme gerichtlicher Wechselproteste, Todfallsaufnahmen, die Anlegung von Sperren und Versiegelungen, ferner Inventierungen und die Kundmachung schriftlicher letztwilliger Anordnungen (selbständiger Wirkungskreis). Der Richter kann ihnen ferner die Benachrichtigung der Parteien von Zustellanständen und die Anordnungen zur Beseitigung bestimmter Formgebrechen übertragen.
 (3) Der Gerichtskanzlei obliegt die Herstellung, Unterfertigung und Abfertigung der Zählblätter, Strafkarten, Gebührenberechnungsblätter und ähnlicher, Verwaltungszwecken dienender Behelfe sowie die Verfassung der Geschäftsausweise.
 (4) Die Gerichtskanzlei erteilt den Parteien die nach Zulaß des Gesetzes begehrten Ausfertigungen, Auszüge und Abschriften aus den Gerichtsakten, sowie Auskünfte und Bestätigungen über den Stand der Rechtssachen, über die Einbringung von Rechtsmitteln u. s. w.
 (5) Die in der Gerichtskanzlei verwendeten Personen haben, soweit es ihre Ausbildung und dienstliche Erfahrung gestattet, Schriftführerdienste zu leisten und für die richterliche Erledigung Entwürfe vorzubereiten. Näheres bestimmt die Geschäftsordnung.
@@ -618,7 +618,7 @@ Ausfertigung gerichtlicher Erledigungen.
 (2) Kann mit den Maßnahmen nach Abs. 1 das Auslangen nicht gefunden werden, ist in Verfahren in bürgerlichen Rechtssachen einer solchen Partei unabhängig von ihren Einkommens- und Vermögensverhältnissen auf Antrag Verfahrenshilfe (§ 64 Abs. 1 Z 3 und 4 ZPO) zu gewähren; für die Beigebung eines Verteidigers in Strafsachen ist § 41 Abs. 2 StPO mit der Maßgabe anzuwenden, daß auf die Einkommens- und Vermögensverhältnisse des Beschuldigten nicht Bedacht zu nehmen ist.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12013008","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 80","id":"NOR40058159","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Register und Vormerkungen.
 §. 80.
@@ -635,7 +635,7 @@ Register und Vormerkungen.
 (3) Wie die Akten in Grundbuchssachen zu bilden sind, wird durch Verordnung bestimmt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12013010","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 82","id":"NOR40058160","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Geschäftsausweise
 §. 82.
@@ -644,20 +644,20 @@ Geschäftsausweise
 (3) Ebensolche Berichte haben der Oberste Gerichts- und Cassationshof und der Generalprocurator sowie die Oberstaatsanwälte bei Vorlage ihrer regelmäßigen Geschäftsausweise an das Justizministerium zu erstatten.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12000159","since":"1945-07-10"} -->
+<!-- {"label":"§ 83","id":"NOR40058161","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Geschäfte der freiwilligen Gerichtsbarkeit.
 §. 83.
 Die in Angelegenheiten der Gerichtsbarkeit außer Streitsachen von einem Gerichtshofe gefaßten Beschlüsse sind als nichtig aufzuheben, wenn der Senat bei der Beschlußfassung nicht vorschriftsmäßig besetzt war und dieser Mangel durch Recurs geltend gemacht oder von dem höheren Gerichte gelegentlich eines aus anderen Gründen erhobenen Recurses wahrgenommen wird. Zugleich ist eine neuerliche, bei gesetzmäßiger Besetzung des Gerichtes vorzunehmende Berathung anzuordnen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12000160","since":"1945-07-10"} -->
+<!-- {"label":"§ 84","id":"NOR40058162","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 §. 84.
 Wenn in einer Angelegenheit der Gerichtsbarkeit außer Streitsachen von einem Senate ein Beschluß gefaßt wird, der nach Überzeugung des Vorsitzenden auf offenbarer Verletzung oder unrichtiger Anwendung des Gesetzes beruht und Minderjährigen oder Pflegebefohlenen Nachtheil bringen oder das Gericht einer Ersatzpflicht aussetzen würde, so kann der Vorsitzende des Senates die Ausfertigung des Beschlusses einstweilen einstellen und die Acten dem übergeordneten Gerichte zur Entscheidung vorlegen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12013011","since":"1989-08-01"} -->
+<!-- {"label":"§ 85","id":"NOR40058163","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 §. 85.
 (1) Gegen Parteien, die in Angelegenheiten der Gerichtsbarkeit außer Streitsachen in schriftlichen Eingaben die dem Gerichte schuldige Achtung durch beleidigende Ausfälle verletzen oder in schriftlichen Eingaben die andere Partei, einen Vertreter, Bevollmächtigten, Zeugen oder Sachverständigen beleidigen, kann unbeschadet der deshalb eintretenden strafgerichtlichen Verfolgung vom Gerichte eine Ordnungsstrafe (§. 220 der Civilprocessordnung) verhängt werden.
@@ -716,7 +716,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (2) Elektronisch übermittelte gerichtliche Erledigungen und Eingaben (§ 89a Abs. 2) gelten als zugestellt, sobald ihre Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind.
 
 ## § 89e
-<!-- {"label":"§ 89e","id":"NOR12016062","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
+<!-- {"label":"§ 89e","id":"NOR40058164","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 89e. (1) Personenbezogene Daten im Sinne des Datenschutzgesetzes dürfen nur zur Führung zusammenhängender Verfahren sowie zu statistischen Zwecken verknüpft werden. Die §§ 11 und 12 des Datenschutzgesetzes, BGBl. Nr. 565/1978, sind nicht anzuwenden.
 (2) Der Bund haftet für durch den Einsatz der automationsunterstützten Datenverarbeitung verursachte Schäden aus Fehlern bei der elektronischen Übermittlung von Eingaben und Erledigungen, sofern der Fehler entstanden ist
@@ -725,7 +725,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht; im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
 
 ## § 89f
-<!-- {"label":"§ 89f","id":"NOR12016063","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
+<!-- {"label":"§ 89f","id":"NOR40058165","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 89f. (1) Der Bundesrechenzentrum GmbH obliegt nach Maßgabe seiner maschinellen und personellen Ausstattung die Mitwirkung an der automationsunterstützten Führung von Gerichtsverfahren als Dienstleister (§ 3 Z 4 DSG), soweit dies der Einfachheit, Zweckmäßigkeit und Kostenersparnis dient.
 (2) Die Übermittlung von Daten im Sinn des Abs. 1 durch den Dienstleister an andere Rechtsträger ist nur auf Grund eines Auftrags eines Auftraggebers (§ 3 Z 3 DSG) zulässig; die Bestimmungen, die für das auf automationsunterstützte Datenverarbeitung umgestellte Grundbuch gelten, bleiben jedoch unberührt.
@@ -736,18 +736,18 @@ die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereigni
 § 89g. Die Gerichte und Justizverwaltungsbehörden sind zur Übermittlung aller gesetzmäßig ermittelten und verarbeiteten Daten an diejenigen Empfänger im Ausland ermächtigt, welche als solche nach den bestehenden Rechtsvorschriften vorgesehen sind.
 
 ## § 89h
-<!-- {"label":"§ 89h","id":"NOR12013225","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+<!-- {"label":"§ 89h","id":"NOR40058166","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Amtshilfe der Sozialversicherungsträger
 § 89h. Die Sozialversicherungsträger und deren Hauptverband haben den Gerichten auf deren Ersuchen Auskünfte über verfahrenserhebliche Umstände zu erteilen; die Ersuchen und die Auskünfte haben möglichst automationsunterstützt zu erfolgen (§ 31 Abs. 3 Z 15 ASVG). Vorschriften, die für bestimmte Verfahren besonderes anordnen, bleiben unberührt.
 
 ## § 89i
-<!-- {"label":"§ 89i","id":"NOR12015839","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 89i","id":"NOR40058167","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 89i. Soweit Parteien und Beteiligten ein Recht auf Akteneinsicht zusteht, haben sie nach Maßgabe der vorhandenen technischen Möglichkeiten Anspruch darauf, Ablichtungen der ihre Sache betreffenden Akten und Aktenteile zu erhalten.
 
 ## § 89j
-<!-- {"label":"§ 89j","id":"NOR12016284","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 89j","id":"NOR40058168","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Ediktsdatei
 § 89j. (1) Der Bundesminister für Justiz hat eine allgemein zugängliche Datenbank (Ediktsdatei) einzurichten, in die von den Gerichten die Daten jener gerichtlichen Bekanntmachungen aufzunehmen sind, die auf Grund gesetzlicher Vorschriften durch die Aufnahme in die Ediktsdatei bekanntzumachen sind. Wird eine solche Bekanntmachung angeordnet, so treten ihre Wirkungen mit der Aufnahme ihrer Daten in die Ediktsdatei ein.
@@ -889,6 +889,21 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 (1) bis (10) (Anm.: die Absätze 1 bis 10 betreffen das Firmenbuchgesetz)
 (11) Die §§ 3 bis 11, 13 Abs. 2 und 29 bis 37 FBG, die §§ 9, 13, 13a des HGB in der Fassung des Art. II dieses Bundesgesetzes, die §§ 29 Abs. 2 Z 3, 33 Abs. 1 Z 3, 91, 233 Abs. 7, 240 Abs. 1 zweiter Satz, 249 des AktG in der Fassung des Art. III dieses Bundesgesetzes, die §§ 9 Abs. 2 Z 2, 3 und 4, 12 und 30f GmbHG in der Fassung des Art. IV dieses Bundesgesetzes, die §§ 5b, 6, 24b des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften in der Fassung des Art. V dieses Bundesgesetzes, Art. 6 Nr. 7 Abs. 2 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich in der Fassung des Art. VII dieses Bundesgesetzes, § 38 des VAG in der Fassung des Art. X dieses Bundesgesetzes, § 120 Abs. 2 und 3 der Jurisdiktionsnorm in der Fassung des Art. XII dieses Bundesgesetzes, § 55 des Gerichtsorganisationsgesetzes in der Fassung des Art. XIII dieses Bundesgesetzes sowie Art. XXII Abs. 3 dritter Satz sind auf einen Rechtsträger ab dem Zeitpunkt seiner vollständigen Übertragung (Abs. 5) anzuwenden.
 (12) (Anm.: betrifft andere Rechtsvorschriften)
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40046941","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 26, 37 und 56, RGBl. Nr. 217/1896)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
+## Art. 32 § 6
+<!-- {"label":"Art. 32 § 6","id":"NOR40047130","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 26 und 56, RGBl. Nr. 217/1896)**
+§ 6. (1) § 26 GOG in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn der verfahrenseinleitende Antrag nach dem 31. Dezember 2004 eingebracht wurde.
+(2) § 56 GOG ist auf anhängige Verfahren weiter anzuwenden.
 
 ## Art. 33
 <!-- {"label":"Art. 33","id":"NOR40007725","since":"2000-05-20"} -->
