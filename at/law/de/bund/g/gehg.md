@@ -5300,6 +5300,54 @@ bewirken, daß auf sie statt der Abs. 1 bis 4 die Besoldungsregelung des § 71 a
 (3) Rechtswirksam sind Anträge gemäß Abs. 1, wenn sie vor Ablauf des 30. Juni 2004 gestellt werden.
 (4) Für besoldungs- und pensionsrechtliche Ansprüche, die aus der Anwendung des Abs. 1 für Zeiten entstehen, die vor dem 1. Juli 2004 liegen, ist der Zeitraum vom 30. September 2003 bis zum 30. Juni 2004 nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes und des § 40 des Pensionsgesetzes 1965 anzuwenden.
 
+## § 169g
+<!-- {"label":"§ 169g","id":"NOR40215746","since":"2004-01-01","amended_by":"BGBl. I Nr. 58/2019"} -->
+
+**Vergleichsstichtag**
+§ 169g. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die nach Erreichen des Mindestalters für eine Beschäftigung im Rahmen eines Systems der dualen Ausbildung nach Art. 4 Abs. 2 lit. b der Richtlinie 94/33/EG des Rates vom 22. Juni 1994 über den Jugendarbeitsschutz, in der Fassung ABl. Nr. L 216 vom 20.08.1994 S. 12, zurückgelegten Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 6 dem Tag der Anstellung vorangestellt werden.
+(2) Für die Ermittlung des Vergleichsstichtags sind folgende Bestimmungen über den Vorrückungsstichtag nach Maßgabe der Abs. 3 bis 6 anzuwenden:
+- 1. § 12 in der Fassung der 2. Dienstrechts-Novelle 2007, BGBl. I Nr. 96/2007,
+- 2. § 12a in der Fassung der Dienstrechts-Novelle 2011, BGBl. I Nr. 140/2011,
+- 3. § 113 in der Fassung der Dienstrechts-Novelle 2004, BGBl. I Nr. 176/2004,
+- 4. § 113a in der Fassung der Dienstrechts-Novelle 2007, BGBl. I Nr. 53/2007 und
+- 5. die Anlage 1 in der Fassung der Dienstrechts-Novelle 2004, BGBl. I Nr. 176/2004.
+Maßgebend sind die Bestimmungen für jene Verwendungsgruppe, welcher die Beamtin oder der Beamte im Zeitpunkt der Festsetzung des Vorrückungsstichtags nach § 169f Abs. 4 letzter Satz angehört hat.
+(3) Abweichend von den Bestimmungen nach Abs. 2 Z 1 bis 5
+- 1. treten an Stelle der vor Vollendung des 18. Lebensjahres liegenden Zeiten die vor Erreichen des Mindestalters für eine Beschäftigung im Rahmen eines Systems der dualen Ausbildung nach Art. 4 Abs. 2 lit. b der Richtlinie 94/33/EG des Rates vom 22. Juni 1994 über den Jugendarbeitsschutz, in der Fassung ABl. Nr. L 216 vom 20.08.1994 S. 12, liegenden Zeiten;
+- 2. sind bei Beamtinnen und Beamten, für deren Verwendungsgruppen die Bestimmungen über den Vorrückungsstichtag eine Voranstellung von Zeiten des erfolgreichen Studiums an einer höheren Schule vorsehen, ausschließlich jene Zeiten als Zeiten des erfolgreichen Studiums an einer höheren Schule voranzustellen, die
+  - a) zwischen dem Ablauf des 31. August jenes Kalenderjahres, in dem die Beamtin oder der Beamte die Aufnahme in die zwölfte Schulstufe erreicht hat, und
+  - b) dem Ablauf des 30. Juni des nachfolgenden Kalenderjahres
+zurückgelegt wurden. Wenn die für die Beamtin oder den Beamten geltenden schulrechtlichen Vorschriften eine Regelstudiendauer von mehr als zwölf Schulstufen vorsehen, so verlängert sich der voranzustellende Zeitraum für jede weitere Schulstufe um ein Jahr;
+- 3. können sonstige Zeiten einer Tätigkeit oder eines Studiums, die nur deshalb nicht im öffentlichen Interesse vorangestellt wurden, weil sie
+  - a) das für die Verwendungsgruppe, welcher die Beamtin oder der Beamte angehört, zuvor gesetzlich vorgesehene Höchstausmaß übersteigen, oder
+  - b) vor Vollendung des 18. Lebensjahres zurückgelegt wurden,
+nach Maßgabe des § 169h Abs. 2 im öffentlichen Interesse mit Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport vorangestellt werden;
+- 4. sind sonstige Zeiten, die bis zum Höchstausmaß von drei Jahren zur Hälfte zu berücksichtigen sind, bis zum Höchstausmaß von sieben Jahren zur Hälfte zu berücksichtigen;
+- 5. sind Zeiten in einem Ausbildungsverhältnis zu einer inländischen Gebietskörperschaft als Lehrling nur dann voranzustellen, wenn die Beamtin oder der Beamte nach dem 31. März 2000 ins Dienstverhältnis eingetreten ist;
+- 6. sind Zeiten einer Tätigkeit als Wissenschaftlicher (Künstlerischer) Mitarbeiter (in Ausbildung) gemäß § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974, nur dann voranzustellen, wenn die Beamtin oder der Beamte nach dem 30. September 2001 ins Dienstverhältnis eingetreten ist.
+(4) Die zur Hälfte zu berücksichtigenden sonstigen Zeiten sind bei der Ermittlung des Vergleichsstichtags nur insoweit voranzustellen, als sie das Ausmaß von vier zur Hälfte zu berücksichtigenden Jahren übersteigen.
+(5) Wenn für die Voranstellung von Zeiten nach Vollendung des 18. Lebensjahres ein Höchstausmaß oder ein Verlust wie im Fall einer Überstellung gesetzlich vorgesehen war, sind diese Bestimmungen gleichermaßen auf alle zu berücksichtigenden Zeiten anzuwenden.
+(6) Soweit die Abs. 3 bis 5 keine abweichenden Regelungen vorsehen, ist bei der Voranstellung von Zeiten von entschiedener Sache hinsichtlich der nach Vollendung des 18. Lebensjahres zurückgelegten Zeiten auszugehen, wenn diese bereits bei der Festsetzung des Vorrückungsstichtags (§ 169f Abs. 4 letzter Satz) nach den Bestimmungen gemäß Abs. 2 Z 1 bis 5 oder nach früher geltenden Fassungen dieser Bestimmungen zur Gänze vorangestellt oder nicht vorangestellt wurden.
+
+## § 169h
+<!-- {"label":"§ 169h","id":"NOR40215747","since":"2004-01-01","amended_by":"BGBl. I Nr. 58/2019"} -->
+
+**Freizügigkeit der Arbeitnehmerinnen und Arbeitnehmer**
+§ 169h. (1) Bei Beamtinnen und Beamten,
+- 1. deren erstmalige Festsetzung des Vorrückungsstichtags unter Berücksichtigung der Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, erfolgt ist, und
+- 2. bei denen Zeiten einer Tätigkeit oder eines Studiums nur deshalb nicht im öffentlichen Interesse vorangestellt wurden, weil sie das für die Verwendungsgruppe, welcher die Beamtin oder der Beamte im Zeitpunkt der Festsetzung nach Z 1 angehörte, zuvor gesetzlich vorgesehene Höchstausmaß übersteigen,
+kann auf Antrag das Besoldungsdienstalter mit Zustimmung der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport nach Maßgabe des Abs. 2 im öffentlichen Interesse um Zeiten einer Tätigkeit oder eines Studiums erhöht werden.
+(2) Ein öffentliches Interesse liegt vor, soweit
+- 1. die für den Arbeitsplatz erforderlichen Kenntnisse und Fähigkeiten nicht im Rahmen einer vom Dienstgeber vorgesehenen Aus- oder Fortbildung vermittelt werden oder
+- 2. die Besorgung der mit dem Arbeitsplatz verbundenen Aufgaben für die Dauer der vom Dienstgeber vorgesehenen Aus- oder Fortbildung nicht in vollem Umfang gewährleistet wäre
+und ein wichtiges Interesse an der Anstellung einer Person mit den erforderlichen Kenntnissen und Fähigkeiten besteht. Die Anrechnung erfolgt nach Maßgabe der für eine uneingeschränkte Verwendbarkeit auf dem zugewiesenen Arbeitsplatz unter Bedachtnahme auf die Kriterien des § 137 Abs. 3 Z 1 bis 3 BDG 1979 erforderlichen Verwendungszeit. Maßgebend ist die Verwendung in den ersten sechs Monaten des öffentlich-rechtlichen Bundesdienstverhältnisses.
+(3) Bei Beamtinnen und Beamten, deren anrechenbare Vordienstzeiten nach § 12 Abs. 5 in einer ab dem 12. Februar 2015 geltenden Fassung festgestellt wurden, sind zusätzliche Zeiten nach § 12 Abs. 3 auf Antrag anrechenbar, wenn diese bisher nur deshalb nicht angerechnet wurden, weil sie das zuvor gesetzlich vorgesehene Höchstausmaß von zehn Jahren übersteigen.
+(4) Die Voranstellung oder Anrechnung von Zeiten nach Abs. 1 oder 3
+- 1. ist nicht zulässig, wenn derselbe Zeitraum bereits bei der Festsetzung des Vorrückungsstichtags zur Gänze vorangestellt oder bei der Feststellung der auf das Besoldungsdienstalter anzurechnenden Vordienstzeiten zur Gänze angerechnet wurde und
+- 2. erfolgt nur zur Hälfte, wenn derselbe Zeitraum bereits bei der Festsetzung des Vorrückungsstichtags zur Hälfte berücksichtigt wurde.
+Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten nach den Bestimmungen über den Vorrückungsstichtag von einem Verlust wie im Fall einer Überstellung betroffen gewesen wären.
+(5) Bei allfälligen Nachzahlungen wird der Zeitraum vom 8. Mai 2019 bis zum Ablauf des Tages der Kundmachung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, nicht in die Verjährungsfrist nach § 13b Abs. 1 eingerechnet.
+
 ## § 170
 <!-- {"label":"§ 170","id":"NOR12117447","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
