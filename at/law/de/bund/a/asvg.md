@@ -2108,6 +2108,16 @@ Für die Aufwertung dieser Beiträge ist § 248 Abs. 2 vorletzter Satz entsprech
 (4) Zeiten, für die nach § 114 Abs. 4 des Sozialversicherungs-Überleitungsgesetzes 1953 in der Fassung der 3. Novelle, BGBl. Nr. 165/1954, oder nach § 502 Abs. 4 oder 5 Beiträge entrichtet oder die auf Grund dieser Bestimmungen beitragsfrei berücksichtigt wurden, gelten als Beitragszeiten der Pflichtversicherung in dem Zweig der Pensionsversicherung, in dem der Versicherte vor der Auswanderung zuletzt Beitrags- oder Ersatzzeiten nachweist; lassen sich auf Grund dieser Bestimmung die Beitragszeiten keinem Zweig der Pensionsversicherung zuordnen, gelten sie als Beitragszeiten der Pensionsversicherung der Angestellten. Als Beitragsgrundlage gilt in jedem Fall 7 S für den Kalendertag (210 S für den Kalendermonat).
 (5) Die Vorschriften des Abs. 4 gelten auch, wenn der Versicherungsfall schon vor dem 1. Jänner 1956 eingetreten ist.
 
+## § 253
+<!-- {"label":"§ 253","id":"NOR12093761","since":"1996-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+
+**ABSCHNITT II.**
+**Pensionsversicherung der Arbeiter.**
+**Alterspension**
+§ 253. (1) Anspruch auf Alterspension hat der Versicherte nach Vollendung des 65. Lebensjahres, die Versicherte nach Vollendung des 60. Lebensjahres, wenn die Wartezeit (§ 236) erfüllt ist.
+(2) Ab dem Tag, ab dem der (die) Versicherte eine die Versicherungspflicht nach diesem Bundesgesetz oder dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz begründende Erwerbstätigkeit ausübt, gebührt die Alterspension als Teilpension im Ausmaß von 85 vH der nach § 261 ermittelten Pension, sofern am Stichtag nicht mehr als 360 Beitragsmonate vorliegen. Der Hundertsatz von 85 erhöht sich ab dem 361. Beitragsmonat für jeden Beitragsmonat um 0,25 bis zum Höchstausmaß von 100; erreicht eine Teilpension das Ausmaß von 100 vH, gilt sie weiter als Teilpension, solange eine die Versicherungspflicht begründende Erwerbstätigkeit ausgeübt wird. Eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das den nach § 293 Abs. 1 lit. a bb jeweils in Betracht kommenden Richtsatz nicht übersteigt, bleibt hiebei unberücksichtigt. Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge. Endet die Erwerbstätigkeit, gebührt die Alterspension ab dem dem Ende der Erwerbstätigkeit folgenden Monatsersten in der sich nach § 261b ergebende Höhe.
+(3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 253a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 253b), eine Gleitpension (§ 253c) oder eine vorzeitige Alterspension wegen geminderter Arbeitsfähigkeit (§ 253d) besteht.
+
 ## § 257
 <!-- {"label":"§ 257","id":"NOR12093770","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
 
@@ -2176,6 +2186,15 @@ der Alterspension gemäß § 253, die nach den am Stichtag der erhöhten Altersp
 **Knappschaftssold.**
 § 275. (1) Anspruch auf Knappschaftssold hat der Versicherte, der das 45. Lebensjahr vollendet hat, wenn die Wartezeit erfüllt ist (§ 236).
 (2) Der Anspruch auf Knappschaftssold ruht für die Dauer des bescheidmäßig zuerkannten Anspruches auf eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit sowie auf eine vorzeitige Knappschaftsalterspension. Er fällt mit dem Anfall des Anspruches auf die Knappschaftsalterspension weg; § 100 Abs. 2 letzter Satz ist entsprechend anzuwenden.
+
+## § 276
+<!-- {"label":"§ 276","id":"NOR12093794","since":"1996-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+
+**Knappschaftsalterspension**
+§ 276. (1) Anspruch auf Knappschaftsalterspension hat der Versicherte nach Vollendung des 65. Lebensjahres, die Versicherte nach Vollendung des 60. Lebensjahres, wenn die Wartezeit (§ 236) erfüllt ist.
+(2) Ab dem Tag, ab dem der (die) Versicherte eine die Versicherungspflicht nach diesem Bundesgesetz oder dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz begründende Erwerbstätigkeit ausübt, gebührt die Alterspension als Teilpension im Ausmaß von 85 vH der nach § 284 ermittelten Pension, sofern am Stichtag nicht mehr als 360 Beitragsmonate vorliegen. Der Hundertsatz von 85 erhöht sich ab dem 361. Beitragsmonat für jeden Beitragsmonat um 0,25 bis zum Höchstausmaß von 100; erreicht eine Teilpension das Ausmaß von 100 vH, gilt sie weiter als Teilpension, solange eine die Versicherungspflicht begründende Erwerbstätigkeit ausgeübt wird. Eine Erwerbstätigkeit, auf Grund derer ein Erwerbseinkommen bezogen wird, das den nach § 293 Abs. 1 lit. a bb jeweils in Betracht kommenden Richtsatz nicht übersteigt, bleibt hiebei unberücksichtigt. Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge. Endet die Erwerbstätigkeit, gebührt die Alterspension ab dem dem Ende der Erwerbstätigkeit folgenden Monatsersten in der sich nach § 284b ergebenden Höhe.
+(3) Anspruch auf Knappschaftsalterspension hat ferner der männliche Versicherte nach Vollendung des 60. Lebensjahres, wenn die Wartezeit (§ 236) für den Knappschaftssold erfüllt ist.
+(4) Ein Antrag auf Knappschaftsalterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit (§ 276a), eine vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer (§ 276b), eine Knappschaftsgleitpension (§ 276c) oder eine vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit (§ 276d) besteht.
 
 ## § 278
 <!-- {"label":"§ 278","id":"NOR12093800","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -4589,7 +4608,7 @@ Die Anwartschaft (Pension) darf das im § 420 Abs. 5 und den darauf beruhenden R
 (3) Von der Zuführung der Mittel an die Rücklage gemäß § 447a Abs. 4 des Allgemeinen Sozialversicherungsgesetzes sind in den Geschäftsjahren 1992 bis 1994 jeweils drei Viertel einer gesonderten Rücklage zuzuführen. Diese Rücklage ist ausschließlich für die Stützbeträge gemäß Abs. 1 zu verwenden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161083","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
+<!-- {"label":"Art. 4","id":"NOR12161116","since":"1996-01-01","amended_by":"BGBl. Nr. 853/1995"} -->
 
 **Artikel IV**
 **Übergangsbestimmungen**
