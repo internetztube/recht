@@ -394,6 +394,11 @@ Abbau in Kohlengruben.
 
 § 62. Die Vorschriften der §§ 60 und 61 gelten sinngemäß auch für andere motorisch angetriebene Grubenfahrzeuge.
 
+## § 63
+<!-- {"label":"§ 63","id":"NOR40008661","since":"1999-01-01"} -->
+
+§ 63. (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
+
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40008662","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -865,6 +870,12 @@ Feste Beleuchtung.
 § 129. (1) An geeigneten Stellen der Grube sind in ausreichender Zahl elektrische Ersatzlampen für unbrauchbar gewordene Lampen vorrätig zu halten.
 (2) Die Arbeiter sind verpflichtet, Lampen, bei denen sie während der Schicht Fehler oder Beschädigungen wahrnehmen, sofort gegen Ersatzlampen umzutauschen.
 
+## § 130
+<!-- {"label":"§ 130","id":"NOR40008728","since":"1999-01-01","amended_by":"BGBl. I Nr. 38/1999"} -->
+
+**4. Benzin-Sicherheitslampen.**
+§ 130. (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
+
 ## § 131
 <!-- {"label":"§ 131","id":"NOR40008729","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -1254,6 +1265,19 @@ Großbohrlochsprengungen.
 (7) Die Sprengladungen sind mit detonierender Zündschnur zu zünden, die mit der zuerst eingebrachten Patrone fest zu verbinden ist.
 (8) Für seismische Großbohrlochsprengungen finden die Abs. 1 bis 4 und 7 keine Anwendung. Vor Durchführung solcher Sprengungen ist jedoch der Berghauptmannschaft die Lage der Profillinie spätestens eine Woche vorher anzuzeigen.
 
+## § 185
+<!-- {"label":"§ 185","id":"NOR40008783","since":"1999-01-01","amended_by":"BGBl. I Nr. 38/1999"} -->
+
+XI. FEUERSGEFAHR.
+Feuerlöscheinrichtungen.
+Feuerlöschpläne.
+§ 185. (1) Bei jedem Bergbau müssen ausreichende Feuerlöscheinrichtungen zur Verfügung stehen und Arbeiter in genügender Zahl in ihrem Gebrauch ausgebildet sein.
+(2) Solche Einrichtungen sind im Falle des § 187 Abs. 2, insbesondere auch in der Nähe der einziehenden Schächte und Stollen, an leicht zugänglichen Orten vorzusehen.
+(3) An besonders gefährlichen Stellen sind Feuerlöscher bereitzuhalten. Diese sind mindestens einmal jährlich auf Betriebsfähigkeit zu prüfen. Das Datum der letzten Überprüfung ist am Gerät zu vermerken.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
+(5) Feuerlöscher, die zur Brandbekämpfung in elektrischen Anlagen geeignet sind, müssen hiefür deutlich gekennzeichnet sein.
+(6) Die Berghauptmannschaft kann für größere Anlagen vorschreiben, daß unter Mitwirkung eines Brandsachverständigen zur wirksamen Verhütung und Bekämpfung von Bränden ein Feuerlöschplan aufgestellt und ihr zur Genehmigung vorgelegt werde.
+
 ## § 186
 <!-- {"label":"§ 186","id":"NOR40008784","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -1371,6 +1395,14 @@ Wetteruntersuchungen.
 
 **Wetterbuch.**
 § 202. Die Ergebnisse aller Wettermessungen und untersuchungen sind in einem eigenen Wetterbuch einzutragen. Das Wetterbuch ist mindestens ein Jahr aufzubewahren.
+
+## § 203
+<!-- {"label":"§ 203","id":"NOR40008801","since":"1999-01-01","amended_by":"BGBl. I Nr. 38/1999"} -->
+
+**Untersuchungen der Grubenbaue auf das Vorhandensein schlechter Wetter.**
+§ 203. (1) Grubenbaue, in denen erfahrungsgemäß ein Auftreten schlagender, böser oder matter Wetter (schlechter Wetter) nicht ausgeschlossen ist, müssen nach Betriebsunterbrechungen von acht Stunden oder darüber vor der Wiederbelegung auf die Beschaffenheit der Wetter untersucht werden. Diese Untersuchungen sind auch während der Belegung des Ortes durchzuführen, wenn die Gefahr des Auftretens solcher Wetter gegeben ist.
+(2) Für die Untersuchung auf Schlagwetter sind mindestens zwei Sicherheitslampen (§ 130) gebrauchsfertig in der Grube bereitzuhalten. Sie müssen während der Schicht verteilt an jederzeit zugänglichen bekanntgegebenen Orten aufbewahrt sein.
+(3) Werden an einem Belegort gefährliche Ansammlungen schlechter Wetter wahrgenommen, die nicht sofort beseitigt werden können, so ist das Ort einzustellen und an sämtlichen Zugängen abzukreuzen.
 
 ## § 204
 <!-- {"label":"§ 204","id":"NOR40008802","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
@@ -1709,6 +1741,11 @@ Allgemeines.
 § 254. (1) In schlagwettergefährdeten Gruben hat der Betriebsleiter Sorge zu tragen, daß belegte Grubenbaue, in denen das Auftreten von Schlagwettern nicht vollkommen ausgeschlossen ist, regelmäßig nach jeder länger als vier Stunden dauernden Unterbrechung des Ortsbetriebes vor dem Anfahren der Belegschaft durch die Grubenaufseher oder besonders beauftragte erfahrene Arbeiter (Wettermänner) auf das Vorhandensein von Schlagwettern untersucht werden.
 (2) Außerdem haben die zuständigen Grubenaufseher während der Schicht die Wetter der von ihnen befahrenen Belegörter zu untersuchen. Auch die Kürführer sind verpflichtet, ihr Arbeitsort sowohl vor Beginn der Arbeit als auch während der Schicht, insbesondere vor und nach dem Schießen und vor Wiederaufnahme der Arbeit nach Arbeitsunterbrechungen, auf Schlagwetter zu untersuchen.
 
+## § 255
+<!-- {"label":"§ 255","id":"NOR40008853","since":"1999-01-01"} -->
+
+§ 255. (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
+
 ## § 256
 <!-- {"label":"§ 256","id":"NOR40008854","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -1823,6 +1860,19 @@ geschaffen und Wasserschleier oder Wassertrogsperren eingebaut werden, um die Fo
 § 274. (1) Belegörter, in denen der Kohlenstaub nicht unschädlich gemacht werden kann, sind einzustellen.
 (2) Grubenbaue, in denen sich während einer Betriebsunterbrechung trockener Kohlenstaub angesammelt hat, dürfen erst wieder belegt werden, nachdem der Kohlenstaub unschädlich gemacht und entfernt worden ist.
 
+## § 275
+<!-- {"label":"§ 275","id":"NOR40008873","since":"1999-01-01"} -->
+
+5. Schießarbeit in schlagwetter- und
+kohlenstaubgefährdeten Gruben.
+Wettersichere Sprengstoffe.
+§ 275. (1) In schlagwetter- und kohlenstaubgefährdeten Gruben dürfen zur Schießarbeit in der Kohle nur wettersichere Sprengstoffe verwendet werden.
+(2) Solche Sprengstoffe müssen auch bei der Schießarbeit im Gestein verwendet werden:
+- a) wenn mit einem Bohrloch Kohle angebohrt worden ist,
+- b) in schwebenden Ortsbetrieben, die nicht mehr als 10 m von Sprüngen (Verwerfungen) entfernt sind,
+- c) wenn an irgendeiner Stelle des Ortes ein Grubengasgehalt von mehr als 1 1/2 vom Hundert festgestellt wurde.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
+
 ## § 276
 <!-- {"label":"§ 276","id":"NOR40008874","since":"1975-10-01"} -->
 
@@ -1885,6 +1935,11 @@ Schießvorschriften.
 <!-- {"label":"§ 289","id":"NOR40008887","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
 § 289. Für die Leitung der Gasschutzwehr ist eine Person zu bestellen, die hiefür die erforderlichen Kenntnisse und Erfahrungen aufweist. Die Bestellung ist der Berghauptmannschaft zu melden.
+
+## § 290
+<!-- {"label":"§ 290","id":"NOR40008888","since":"1999-01-01"} -->
+
+§ 290. (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
 
 ## § 291
 <!-- {"label":"§ 291","id":"NOR40008889","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
