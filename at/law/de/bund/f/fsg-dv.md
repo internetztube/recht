@@ -25,7 +25,7 @@ language_status: "official"
 (3) Über die Seite 2 ist nach dem Ausfüllen und der Unterschrift des Führerscheinbesitzers von der Behörde eine selbsthaftende Folie anzubringen, die sich nicht ohne Beschädigung der auf dieser Seite enthaltenen Angaben und des Lichtbildes ablösen läßt. Das Lichtbild des Führerscheinbesitzers darf nicht höher als 40 mm und nicht breiter als 32 mm sein.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40005418","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40038061","since":"2002-12-21","amended_by":"BGBl. II Nr. 495/2002"} -->
 
 **Eintragungen in den Führerschein**
 § 2. (1) Die Behörde hat einzutragen
@@ -37,7 +37,7 @@ language_status: "official"
   - b) allfällige Zahlencodes gemäß Abs. 2, wobei harmonisierte gemäß Abs. 3 den nationalen gemäß Abs. 4 voranzustellen sind, und unmittelbar hinter jeder Eintragung das Dienstsiegel anzubringen ist;
 - 3. auf Seite 5 auf Antrag des Führerscheinbesitzers die Blutgruppe; des weiteren ist allenfalls der Datumstempel und das Dienstsiegel der Behörde anzubringen, wenn ärztliche Kontrolluntersuchungen in kurzen Abständen als Bedingung vorgeschrieben sind;
 - 4. auf Seite 6
-  - a) die Lenkberechtigungen für die Klassen F und G sowie die vorgezogene Lenkberechtigung für die Klasse B, die nur innerhalb Österreichs gültig sind, mit dem Datum des Beginns und eines allfälligen Endes der Gültigkeit;
+  - a) die Lenkberechtigung für die Klasse F sowie die vorgezogene Lenkberechtigung für die Klasse B, die nur innerhalb Österreichs gültig sind, mit dem Datum des Beginns und eines allfälligen Endes der Gültigkeit;
   - b) der neue Ort des Hauptwohnsitzes des Führerscheinbesitzers im Falle eines Wechsels des Hauptwohnsitzes gemäß § 14 Abs. 5 FSG; dies gilt auch für Angehörige eines EWR-Staates, die ihren Hauptwohnsitz nach Österreich verlegen, wenn die Eintragung des Wohnortes in deren nationalen Führerschein vorgesehen ist.
 (2) Die Behörde hat für die in § 13 Abs. 2 FSG genannten Eintragungen Zahlencodes gemäß den Abs. 3 und 4 zu verwenden. Soweit die Codes ergänzende Angaben vorsehen, sind diese in Klammern neben den Codes auf Grund des Einzelfalles einzutragen.
 (3) Folgende durch Gemeinschaftsrecht harmonisierte Zahlencodes und Untercodes sind zu verwenden:
@@ -114,10 +114,6 @@ Richtlinie 91/439/EWG.
 (4) Folgende Zahlencodes mit ausschließlicher Geltung für
 Österreich sind zu verwenden:
 101 Erteilung der Lenkberechtigung unter einer Auflage
-101.01 Brille
-101.02 Kontaktlinsen
-101.03 Brille oder Kontaktlinsen
-101.04 Augenschutz
 101.05 der Körpergröße angepaßter Lenkersitz
 101.06 Sitzpolster
 104 Lenkberechtigung ist auf Grund ärztlicher
@@ -136,7 +132,7 @@ lit. c FSG
 nichtlinienmäßigen Personenverkehr - BO 1994; BGBl. Nr.
 951/1993 idF BGBl. Nr. 1028/1994.
 113 Gewerbeprüfung Personenbeförderung gemäß § 15 Abs. 1 Z 2 BO 1994
-(5) Wird die Lenkberechtigung unter einer Bedingung, Befristung oder Beschränkung erteilt, sind die Zahlencodes 01 bis 55 sowie 72 bis 79 zu verwenden. Für die Bedingung regelmäßiger ärztlicher Kontrolluntersuchungen gemäß § 2 Abs. 3 FSG-GV ist der Zahlencode 104 sowie in Klammern die Anzahl der Monate, nach deren Ablauf die ärztliche Stellungnahme vorzulegen ist, einzutragen.
+(5) Wird die Lenkberechtigung unter einer Auflage, Befristung oder Beschränkung erteilt, sind die Zahlencodes 01 bis 55 sowie 72 bis 79 zu verwenden.
 (6) Wird einer Person ein Führerschein ausgehändigt, in dem ein oder mehrere der in Abs. 3 oder 4 genannten Zahlencodes vermerkt sind, so ist ihr deren Bedeutung in einem Merkblatt zur Kenntnis zu bringen.
 
 ## § 3
@@ -297,13 +293,14 @@ wenn sie über qualifizierte Personen (§ 11 Abs. 4) und geeignete Räumlichkeit
 § 13. Den für den Wohnsitz des Ausweisinhabers örtlich zuständigen Behörden erster Instanz sind innerhalb einer Woche jene Personen bekanntzugeben, denen ein Mopedausweis ausgestellt wurde. Der Landeshauptmann kann im Ermächtigungsbescheid dem Ermächtigten auch das Recht zur Ausstellung von Duplikaten (§ 31 Abs. 4 FSG) der von ihm ausgestellten Mopedausweise übertragen. In diesem Fall ist auch die Ausstellung von Duplikaten der Behörde bekanntzugeben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40005438","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40038066","since":"2002-12-21","amended_by":"BGBl. II Nr. 495/2002"} -->
 
-**5. Abschnitt**
+**6. Abschnitt**
 **Inkrafttreten**
 § 14. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung treten die §§ 28b, 29 und 35a einschließlich der Anlagen 6 und 6a der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, in der Fassung der Verordnung BGBl. II Nr. 80/1997 außer Kraft.
 (3) Formblätter gemäß Anlage 2, die nicht der Fassung BGBl. II Nr. 88/2000 entsprechen, dürfen bis 30. Juni 2000 weiter verwendet werden.
+(4) §§ 13a bis 13d treten mit 1. Jänner 2003 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12157981","since":"1997-11-01"} -->
