@@ -13,7 +13,7 @@ language_status: "official"
 # Bundes-Personalvertretungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12108282","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 1","id":"NOR12111938","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 ABSCHNITT I
 Personalvertretung bei den Dienststellen des Bundes.
@@ -218,7 +218,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12110691","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 13","id":"NOR12111470","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -238,10 +238,14 @@ Zentralausschüsse
 - 4. beim Bundesministerium für Finanzen zwei, und zwar je einer für
   - a) die Bediensteten der Finanzverwaltung und
   - b) die Bediensteten des Zollwachdienstes,
-- 5. beim Bundesministerium für Wissenschaft und Forschung zwei, und zwar je einer für
-  - a) die Hochschullehrer (Ordentliche Universitäts- und Hochschulprofessoren, Außerordentliche Universitätsprofessoren, Universitäts- und Hochschulassistenten, Bundeslehrer der Verwendungsgruppe L 1 an Universitäten oder Hochschulen, Vertragslehrer der Entlohnungsgruppe l 1 an Universitäten oder Hochschulen und Vertragsassistenten) und
-  - b) die Bediensteten mit Ausnahme der Hochschullehrer,
-- 6. bei den übrigen Bundesministerien je einer.
+- 5. beim Bundesministerium für Wissenschaft, Verkehr und Kunst drei, und zwar einer für
+  - a) die Hochschullehrer (Ordentliche Universitäts- und Hochschulprofessoren, Außerordentliche Universitätsprofessoren, Universitäts- und Hochschulassistenten, Bundeslehrer der Verwendungsgruppe L 1 an Universitäten oder Hochschulen, Vertragslehrer der Entlohnungsgruppe l 1 an Universitäten oder Hochschulen und Vertragsassistenten),
+  - b) die Bediensteten des Verkehrswesens und
+  - c) die Bediensteten mit Ausnahme der Hochschullehrer und des Verkehrswesens,
+- 6. beim Bundesministerium für Umwelt, Jugend und Familie zwei, und zwar einer für
+  - a) die Bediensteten im Bereich der Angelegenheiten der Umwelt und
+  - b) die Bediensteten im Bereich der Angelegenheiten von Jugend und Familie,
+- 7. bei den übrigen Bundesministerien je einer.
 (2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof und beim Obersten Gerichtshof sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, daß dem Dienststellenausschuß auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuß auch die Aufgaben des Zentralwahlausschusses zukommen.
 (3) Der Zentralausschuß wird von der Gesamtheit der wahlberechtigten Dienstnehmer des Ressorts, für die der Zentralausschuß errichtet ist, jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt.
 (4) Gehören am Tag der Ausschreibung der Wahl des Zentralausschusses dem Zentralausschußbereich weniger als 2 000 Bedienstete an, so besteht der Zentralausschuß aus vier Mitgliedern. Die Zahl der Mitglieder des Zentralausschusses erhöht sich bis zu 4 000 Bediensteten für je 1 000 Bedienstete und ab 4 000 Bedienstete für je 2 000 Bedienstete jeweils um ein Mitglied, höchstens jedoch auf 12 Mitglieder. § 8 Abs. 2 letzter Satz, Abs. 3 und Abs. 4 ist anzuwenden.
@@ -627,7 +631,7 @@ Schlußbestimmungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, das Bundesministerium für Unterricht, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, das Bundesministerium für Land- und Forstwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12110697","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 45","id":"NOR12111471","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -639,12 +643,14 @@ Schlußbestimmungen
 (7) § 37a Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
 (8) § 9 Abs. 3 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
 (9) § 8 Abs. 1, 3 und 4, § 11 Abs. 1 und 3, § 13 Abs. 1 und 4, § 15 Abs. 2, § 16 Abs. 4, § 20 Abs. 1 und 3, § 27 Abs. 5, § 30 Abs. 1 und § 46 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 522/ 1995 treten mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag in Kraft.
+(10) § 13 Abs. 1 Z 5 bis 7 und § 46 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12110698","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 46","id":"NOR12111472","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Übergangsbestimmungen
-§ 46. Der bei der Wasserstraßendirektion eingerichtete Fachausschuß hat seine Tätigkeit bis zum Ablauf seiner gesetzlichen Funktionsdauer weiterhin auszuüben.
+§ 46. (1) Der Wirkungsbereich der Personalvertretungsorgane, die bis zum Ablauf des 30. April 1996 beim bisherigen Bundesministerium für Jugend und Familie eingerichtet sind, erstreckt sich bis zum Ablauf ihrer Funktionsperiode auf diejenigen Bediensteten, die vom Bundesministerium für Umwelt, Jugend und Familie übernommen wurden. Sie haben ihren Sitz beim Bundesministerium für Umwelt, Jugend und Familie.
+(2) Der Wirkungsbereich der Personalvertretungsorgane, die bis zum Ablauf des 30. April 1996 beim bisherigen Bundesministerium für öffentliche Wirtschaft und Verkehr sowie im Bereich des Fernmeldezentralbüros, der nachgeordneten Fernmeldebüros und des Frequenz- und Zulassungsbüros eingerichtet sind, erstreckt sich bis zum Ablauf ihrer Funktionsperiode auf diejenigen Bediensteten, die vom Bundesministerium für Wissenschaft, Verkehr und Kunst übernommen wurden. Die beim bisherigen Bundesministerium für öffentliche Wirtschaft und Verkehr eingerichteten Personalvertretungsorgane haben ihren Sitz beim Bundesministerium für Wissenschaft, Verkehr und Kunst.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161556","since":"1992-01-01"} -->
