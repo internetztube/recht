@@ -1,0 +1,1157 @@
+---
+title: "Forstgesetz 1975"
+short: "ForstG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 440/1975"
+source_id: "10010371"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Forstgesetz 1975
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12132133","since":"1976-01-01"} -->
+
+**Neubewaldung**
+§ 4. (1) Grundflächen, die bisher nicht Wald waren, unterliegen im Falle der Aufforstung (Saat oder Pflanzung) nach Ablauf von zehn Jahren ab deren Durchführung, im Falle der Naturverjüngung nach Erreichen einer Überschirmung von fünf Zehnteln ihrer Fläche, den Bestimmungen dieses Bundesgesetzes; die Bestimmungen des IV. Abschnittes sind jedoch bereits ab dem Vorhandensein des Bewuchses anzuwenden.
+(2) Grundflächen, auf denen eine Ersatzaufforstung (§ 18 Abs. 2) durchgeführt wurde, gelten ab Sicherung der Kultur im Sinne des § 13 Abs. 8 als Wald.
+(3) Grundflächen, zu deren Aufforstung Förderungsmittel gemäß den Bestimmungen des X. Abschnittes gewährt wurden, gelten mit dem Zeitpunkt der Auszahlung der Förderungsmittel als Waldboden; im Falle von Hochlagenaufforstungen gilt dies jedoch erst ab Sicherung der Kultur im Sinne des § 13 Abs. 8.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12132134","since":"1976-01-01"} -->
+
+**Feststellungsverfahren**
+§ 5. (1) Bestehen Zweifel, ob
+- a) eine Grundfläche Wald ist oder
+- b) ein bestimmter Bewuchs in der Kampfzone des Waldes oder als Windschutzanlage den Bestimmungen dieses Bundesgesetzes unterliegt,
+so hat die Behörde von Amts wegen oder auf Antrag eines gemäß § 19 Abs. 2 Berechtigten ein Feststellungsverfahren durchzuführen. § 19 Abs. 4 ist sinngemäß anzuwenden.
+(2) Stellt die Behörde fest, daß die Grundfläche zum Zeitpunkt der Antragstellung oder innerhalb der vorangegangenen 15 Jahre Wald im Sinne dieses Bundesgesetzes war, so hat sie mit Bescheid auszusprechen, daß es sich bei dieser Grundfläche um Wald im Sinne dieses Bundesgesetzes handelt. Weist der Antragsteller nach, daß
+- a) die Voraussetzungen des ersten Satzes nicht zutreffen oder
+- b) eine Rodungsbewilligung erteilt wurde oder
+- c) die Behörde aus einem anderen Anlaß festgestellt hat, daß es sich nicht um Wald im Sinne dieses Bundesgesetzes handelt,
+und ist inzwischen keine Neubewaldung erfolgt, so hat die Behörde mit Bescheid auszusprechen, daß es sich bei dieser Grundfläche nicht um Wald im Sinne dieses Bundesgesetzes handelt.
+(3) Sind solche Grundflächen mit Weiderechten belastet, so ist vor der Entscheidung die Agrarbehörde zu hören.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12132136","since":"1976-01-01"} -->
+
+Umfang der forstlichen Raumplanung
+§ 7. Die forstliche Raumplanung hat sich insbesondere zu erstrecken
+- a) auf die Darstellung und Planung von Waldgebieten
+  - 1. mit überwiegender Nutzwirkung unter besonderer Berücksichtigung von Waldgebieten mit Eignung zu hoher Rohstoffproduktion,
+  - 2. mit überwiegender Schutz-, Wohlfahrts- oder Erholungswirkung, wie Schutz- oder Bannwälder oder Wälder, die vor Immissionen einschließlich Lärm schützen, sowie
+  - 3. Erholungsgebiete, die besonderer Maßnahmen zum Schutze vor Immissionen bedürfen,
+- b) auf die Darstellung von
+  - 1. Einzugsgebieten von Wildbächen oder Lawinen und
+  - 2. wildbach- oder lawinenbedingten Gefahrenzonen,
+- c) auf die Planung der
+  - 1. Neuaufforstung auf hiezu heranstehenden Flächen sowie der Aufforstung zum Zwecke des Windschutzes, der Landschaftsgestaltung und der Verbesserung des Wasserhaushaltes, insbesondere in unterbewaldeten Gebieten,
+  - 2. Abgrenzung zwischen Forst-, Land- und Almwirtschaft, wo dies, wie in der Kampfzone des Waldes, für eine bessere Entfaltung der Wirkungen des Waldes vorteilhaft ist.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12132137","since":"1976-01-01"} -->
+
+**Forstliche Raumpläne**
+§ 8. (1) in den forstlichen Raumplänen sind die Sachverhalte und erkennbaren Entwicklungen, die die Waldverhältnisse des Planungsgebietes bestimmen und beeinflussen, unter Bedachtnahme auf die Bestimmungen der §§ 6 und 7
+- a) kartographisch und textlich darzustellen (Planerstellung) und
+- b) diese Darstellungen der jeweiligen tatsächlichen Entwicklung im Planungsgebiet anzupassen.
+(2) Forstliche Raumpläne sind
+- a) der Waldentwicklungsplan (§ 9),
+- b) der Waldfachplan (§ 10),
+- c) der Gefahrenzonenplan (§ 11).
+(3) Nähere Vorschriften über den Inhalt sowie die Form und Ausgestaltung der forstlichen Raumpläne hat der Bundesminister für Land- und Forstwirtschaft durch Verordnung zu erlassen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12132138","since":"1976-01-01"} -->
+
+**Waldentwicklungsplan**
+§ 9. (1) Der Waldentwicklungsplan erstreckt sich auf das Bundesgebiet (Gesamtplan) und setzt sich aus Teilplänen zusammen.
+(2) Den Teilplan hat der Landeshauptmann zu erstellen. Der Plan hat sich auf den Bereich eines Bundeslandes oder auf Teile hievon zu erstrecken. Zur Ausarbeitung dieser forstlichen Teilpläne sind nur Forstwirte (§ 105 Abs. 1 lit. c) befugt.
+(3) Kann ein Teilplan aus dem Grunde der Gesamtheit der Planung zweckmäßigerweise nur erstellt werden, wenn er in einem Teilplan des benachbarten Bundeslandes seine Fortsetzung findet, oder soll ein bereits bestehender Teilplan aus demselben Grund im benachbarten Bundesland fortgesetzt werden, so hat der Bundesminister für Land- und Forstwirtschaft für die danach erforderliche einheitliche Gestaltung dieser Teilpläne vorzusorgen.
+(4) Im Teilplan sind die Wirkungen des Waldes, insbesondere unter Bedachtnahme auf deren Bedeutung für die Allgemeinheit, nach Maßgabe der §§ 6 bis 8 festzuhalten. Der Plan ist in einen Textteil (Beschreibung) und in einen Kartenteil (Darstellung) zu gliedern.
+(5) Der Landeshauptmann hat auf Antrag einen Waldfachplan auf dessen Zulässigkeit und Zweckmäßigkeit nach den Bestimmungen dieses Abschnittes zu prüfen und für den Fall, daß das Ergebnis der Überprüfung zu Bedenken keinen Anlaß gibt,
+- a) in den Teilplan aufzunehmen oder, sofern ein solcher nicht vorliegt,
+- b) als Teilplan für das betreffende Gebiet anwendbar zu machen.
+(6) Der Teilplan und seine Anpassungen an den jeweiligen tatsächlichen Stand der Entwicklung bedürfen der Zustimmung des Bundesministers für Land- und Forstwirtschaft. Diese ist zu erteilen, wenn der Plan den Bestimmungen dieses Abschnittes entspricht und auf bestehende Teilpläne benachbarter Bundesländer Bedacht nimmt. Vor der Einholung der Zustimmung hat der Landeshauptmann eine Stellungnahme des Landes vom Standpunkte der Landesraumplanung einzuholen. Nach Vorliegen der Zustimmung des Bundesministers für Land- und Forstwirtschaft hat der Landeshauptmann den Plan den in Betracht kommenden Bezirksverwaltungsbehörden zur Kenntnis zu bringen. Diese haben den Plan in ihren Amtsräumen während der Amtsstunden zur allgemeinen Einsichtnahme aufzulegen und dies in geeigneter Weise kundzumachen. Jedermann ist berechtigt, in den Plan Einsicht zu nehmen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12132139","since":"1976-01-01"} -->
+
+**Waldfachplan**
+§ 10. (1) Der Waldfachplan ist ein vom Waldeigentümer oder von hiefür in Betracht kommenden Stellen erstellter forstlicher Plan, der Darstellungen und Planungen für den Interessenbereich des Planungsträgers enthält.
+(2) Zur Ausarbeitung des Waldfachplanes sind Forstwirte und Ziviltechniker für Forstwirtschaft befugt.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12132140","since":"1976-01-01"} -->
+
+**Gefahrenzonenpläne**
+§ 11. (1) Zur Erstellung der Gefahrenzonenpläne und deren Anpassung an den jeweiligen Stand der Entwicklung ist der Bundesminister für Land- und Forstwirtschaft unter Heranziehung von Dienststellen gemäß § 102 Abs. 1 zuständig.
+(2) Im Gefahrenzonenplan sind die wildbach- und lawinengefährdeten Bereiche und deren Gefährdungsgrad sowie jene Bereiche darzustellen, für die eine besondere Art der Bewirtschaftung oder deren Freihaltung für spätere Schutzmaßnahmen erforderlich ist.
+(3) Der Entwurf des Gefahrenzonenplanes ist dem Bürgermeister zu übermitteln und von diesem durch vier Wochen in der Gemeinde zur allgemeinen Einsicht aufzulegen. Die Auflegung ist öffentlich kundzumachen.
+(4) Jedermann, der ein berechtigtes Interesse glaubhaft machen kann, ist berechtigt, innerhalb der Auflegungsfrist zum Entwurf des Gefahrenzonenplanes schriftlich Stellung zu nehmen. Auf diese Bestimmung ist in der Kundmachung (Abs. 3) ausdrücklich hinzuweisen.
+(5) Der Entwurf des Gefahrenzonenplanes ist durch eine Kommission (Abs. 6) auf seine fachliche Richtigkeit zu überprüfen und erforderlichenfalls abzuändern; rechtzeitig abgegebene Stellungnahmen (Abs. 4) sind hiebei in Erwägung zu ziehen.
+(6) Die Kommission besteht aus einem Vertreter des Bundesministers für Land- und Forstwirtschaft als Vorsitzenden, sowie je einem Vertreter der gemäß § 102 Abs. 1 lit. a zuständigen Dienststelle, des Landes und der Gemeinde. Die Kommission faßt ihre Beschlüsse durch einfache Stimmenmehrheit; bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
+(7) Der Bundesminister hat den von der Kommission geprüften Entwurf des Gefahrenzonenplanes zu genehmigen, wenn die Bestimmungen dieses Abschnittes dem nicht entgegenstehen.
+(8) Die im § 102 Abs. 1 lit. b genannten Dienststellen haben die genehmigten Gefahrenzonenpläne zur Einsicht- und Abschriftnahme aufzulegen. Je ein Gleichstück ist den betroffenen Gebietskörperschaften und Bezirksverwaltungsbehörden zur Verfügung zu stellen.
+(9) Im Falle der Änderung der Grundlagen oder ihrer Bewertung ist der Gefahrenzonenplan an die geänderten Verhältnisse anzupassen. Auf das Verfahren finden die Abs. 3 bis 8 sinngemäß Anwendung.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12132151","since":"1976-01-01"} -->
+
+**B. Wälder mit Sonderbehandlung**
+**Schutzwald, Begriff**
+§ 21. (1) Schutzwälder im Sinne dieses Bundesgesetzes sind Wälder, deren Standort durch die abtragenden Kräfte von Wind, Wasser und Schwerkraft gefährdet ist und die eine besondere Behandlung zum Schutze des Bodens und des Bewuchses sowie zur Sicherung der Wiederbewaldung erfordern.
+(2) Schutzwälder sind
+- a) Wälder auf Flugsand- und Flugerdeböden,
+- b) Wälder auf zur Verkarstung neigenden oder stark erosionsgefährdeten Standorten,
+- c) Wälder in felsigen, seichtgründigen oder schroffen Lagen, wenn ihre Wiederbewaldung nur unter schwierigen Bedingungen möglich ist,
+- d) Wälder auf Hängen, wo gefährliche Abrutschungen zu befürchten sind,
+- e) der Bewuchs in der Kampfzone des Waldes,
+- f) der an die Kampfzone unmittelbar angrenzende Waldgürtel.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12132152","since":"1976-01-01"} -->
+
+**Behandlung und Nutzung des Schutzwaldes**
+§ 22. (1) Der Eigentümer eines Schutzwaldes hat diesen entsprechend den örtlichen Verhältnissen jeweils so zu behandeln, daß seine Erhaltung als möglichst stabiler, dem Standort entsprechender Bewuchs mit kräftigem inneren Gefüge bei rechtzeitiger Erneuerung gewährleistet ist.
+(2) Liegen bei einem Wald die Voraussetzungen für die Qualifikation als Schutzwald gemäß § 21 vor, so hat der Waldeigentümer den Wald, auch wenn der Schutzwaldcharakter nicht bescheidmäßig festgestellt worden ist, als Schutzwald zu behandeln.
+(3) Der Eigentümer eines Schutzwaldes ist zur Durchführung von Maßnahmen gemäß den Absätzen 1 und 4 insoweit verpflichtet, als diese aus den Erträgnissen von Fällungen im Schutzwald gedeckt werden können. Darüber hinaus ist er zur Wiederbewaldung von Kahlflächen und Räumden, ausgenommen in ertragslosem Schutzwald, sowie zu Forstschutzmaßnahmen gemäß den §§ 40 bis 45 verpflichtet.
+(4) Der Bundesminister für Land- und Forstwirtschaft hat die Behandlung und Nutzung der Schutzwälder durch Verordnung näher zu regeln. In dieser kann insbesondere angeordnet werden, daß
+- a) freie Fällungen einer Bewilligung oder Genehmigung bedürfen (§§ 85 und 94), soweit nicht § 96 Abs. 1 lit. a und § 97 lit. a Anwendung findet,
+- b) die Wiederbewaldungsfrist abweichend von § 13 festzusetzen ist,
+- c) ein von einer Verordnung nach § 80 Abs. 4 abweichendes Alter der Hiebsunreife einzuhalten ist.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12132153","since":"1976-01-01"} -->
+
+**Feststellungsverfahren bei Schutzwald**
+§ 23. (1) Bestehen Zweifel, ob ein Wald oder Teile desselben Schutzwald sind, so hat die Behörde auf Antrag des Waldeigentümers zu entscheiden.
+(2) Das Feststellungsverfahren ist von Amts wegen einzuleiten, wenn dies zur Hintanhaltung einer nachteiligen Behandlung von Schutzwald erforderlich erscheint. Eine dem § 22 zuwiderlaufende Waldbehandlung hat die Behörde vorläufig zu untersagen.
+(3) Sind die Voraussetzungen für die Qualifikation eines Waldes als Schutzwald gegeben, so hat die Behörde dies, erforderlichenfalls nach Durchführung einer mit einem Augenschein verbundenen Verhandlung, durch Bescheid festzustellen; sind sie nicht oder nicht mehr gegeben, so hat die Behörde auf Antrag des Waldeigentümers oder von Amts wegen durch Bescheid festzustellen, daß Schutzwald nicht vorliegt.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12132154","since":"1976-01-01"} -->
+
+**Maßnahmen zur Sanierung von Schutzwald**
+§ 24. (1) Der Landeshauptmann hat, wenn zur Sicherung des Schutzwaldes Sanierungsmaßnahmen erforderlich sind, für das betreffende Schutzwaldgebiet einen besonders ausgestalteten Waldentwicklungsplan zu erstellen oder einen bestehenden Waldentwicklungsplan durch besondere Ausgestaltung anzupassen.
+(2) Sanierungsmaßnahmen gemäß Abs. 1 können insbesondere sein
+- a) die Wiederbewaldung unzureichend verjüngter und in ihrer Schutzfunktion beeinträchtigter Schutzwälder,
+- b) die zur Erhaltung der Schutzfunktion erforderliche Behandlung des Schutzwaldgebietes, auch im Hinblick auf dessen Erschließung.
+(3) Die besondere Ausgestaltung des Waldentwicklungsplanes hat zu umfassen:
+- a) die kartenmäßige Erfassung der Schutzwälder hinsichtlich des Zustandes und der Eigentums- und sonstigen Rechtsverhältnisse,
+- b) die gemäß Abs. 1 zur Erhaltung der Schutzwälder oder zur Verbesserung ihres Zustandes erforderlichen Maßnahmen, deren zeitlichen Ablauf und Kosten.
+(4) Ist zur Durchführung von Sanierungsmaßnahmen gemäß Abs. 1 eine Fällung überalterter Bestände zum Zwecke der Verjüngung erforderlich, so hat der Waldeigentümer diese nach behördlicher Auszeige durchzuführen. Ist in einem Betrieb ein leitender Forstwirt bestellt, so kann die Auszeige auch von diesem vorgenommen werden. § 22 findet Anwendung.
+(5) Für die Durchführung der im Abs. 3 lit. b umschriebenen Maßnahmen können nach Maßgabe des Abschnittes X Bundesmittel bewilligt werden. Die Verpflichtung des Waldeigentümers, die im § 22 Abs. 3 vorgesehenen Maßnahmen durchzuführen, bleibt hievon unberührt.
+(6) Sofern die Kostenaufbringung gesichert ist, hat der Landeshauptmann die sich aus der besonderen Ausgestaltung des Waldentwicklungsplanes zur Schutzwaldsanierung ergebenden Maßnahmen sowie deren zeitlichen Ablauf festzulegen und die Durchführung der Maßnahmen durch Bescheid vorzuschreiben.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12132158","since":"1976-01-01"} -->
+
+**Inhalt der Bannlegung**
+§ 28. (1) Die Bannlegung besteht in der Vorschreibung der nach dem Bannzweck und den örtlichen Verhältnissen erforderlichen Maßnahmen und Unterlassungen sowie in der bestmöglichen Gewährleistung der Durchführung der Maßnahmen.
+(2) Soweit es zur Erfüllung der im Abs. 1 umschriebenen Aufgaben erforderlich ist, hat die Behörde insbesondere
+- a) Maßnahmen zur Aufrechterhaltung oder Herbeiführung eines Bewuchses anzuordnen, der den Bannzweck am besten zu erfüllen vermag, wie überhaupt eine bestimmte Waldbehandlung zu verbieten oder aufzuerlegen,
+- b) bestimmte Fällungen oder Nutzungsarten vorzuschreiben, einzuschränken oder zu verbieten,
+- c) im Bannwald bestehende Nutzungsrechte einzuschränken oder aufzuheben,
+- d) bestimmte Bringungsarten oder die Benützung bestimmter Bringungsanlagen vorzuschreiben, örtlich oder zeitlich zu beschränken oder zu verbieten,
+- e) auf Antrag des Begünstigten den Eigentümer des Bannwaldes zu verpflichten, besondere Maßnahmen (wie die Errichtung und Erhaltung von Anlagen zum Schutze vor Steinschlag, Vermurungen und Lawinen, die Durchführung von Anpflanzungen u. dgl.) im erforderlichen Ausmaß zu dulden.
+(3) Die Behörde hat ferner erforderlichenfalls
+- a) die Fällung an die vorherige Anmeldung oder forstfachliche Auszeige oder an eine Bewilligung zu binden,
+- b) die Bewirtschaftung nach einem behördlich genehmigten Wirtschaftsplan vorzuschreiben,
+- c) den Begünstigten die Bestellung und Namhaftmachung einer für die Überwachung der Einhaltung der angeordneten Maßnahmen verantwortlichen Person vorzuschreiben,
+- d) ein allgemeines, gemäß § 34 Abs. 10 ersichtlich zu machendes Verbot des Betretens des Bannwaldes durch Unbefugte zu erlassen.
+(4) Auf Verlangen des Eigentümers des Bannwaldes hat die Behörde die Durchführung der gemäß Abs. 2 und 3 vorgesehenen und für den Bannzweck erforderlichen Maßnahmen dem durch den Bannwald Begünstigten aufzutragen.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12132159","since":"1976-01-01"} -->
+
+**Bannlegung im Interesse von Verkehrsanlagen**
+§ 29. (1) Wird Wald zugunsten einer Verkehrsanlage in Bann gelegt und erscheint es im Interesse eines gefahrlosen Verkehrs erforderlich, so hat die Behörde, abgesehen von den im § 28 Abs. 2 und 3 vorgesehenen Maßnahmen, im Bannlegungsbescheid insbesondere noch anzuordnen, daß die beabsichtigte Durchführung von Waldarbeiten mindestens 48 Stunden vor Beginn dem für die Verkehrsanlage örtlich zuständigen technischen Aufsichtsdienst anzuzeigen ist.
+(2) Dem Erhalter der Verkehrsanlage obliegt es, in Bannwäldern die im § 28 Abs. 2 lit. e näher umschriebenen Maßnahmen auf eigene Kosten zu treffen.
+(3) Werden in einem Bannwald Waldarbeiten durchgeführt, die im Interesse der Sicherheit des Straßenverkehrs oder des schienen- oder seilgebundenen Verkehrs die Anwesenheit eines Überwachungsorgans des Straßen bzw. des Bahnaufsichtsdienstes erforderlich machen, so hat der Straßenerhalter bzw. das Verkehrsunternehmen für die Entsendung eines solchen Organs auf eigene Kosten Sorge zu tragen.
+(4) Das Überwachungsorgan ist berechtigt, soweit es zur ungestörten und sicheren Aufrechterhaltung des Verkehrs notwendig ist, die Einstellung der Waldarbeiten vor und während des Verkehrs, allenfalls auch durch Signalgebung, zu verfügen.
+(5) Der Waldeigentümer ist verpflichtet,
+- a) das Betreten des Bannwaldes durch Überwachungsorgane zwecks Erhebung von allfälligen, die Verkehrsanlage oder den Verkehr gefährdenden Gebrechen sowie die Ausführung etwaiger Vorkehrungen im Sinne des Abs. 2 zu dulden und
+- b) den Anordnungen des Überwachungsorgans (Abs. 4) Folge zu leisten.
+(6) Die Verpflichtung gemäß Abs. 5 lit. b trifft auch die Leute des Waldeigentümers, sowie den Käufer von Holz auf dem Stock, den Schlag- und den Bringungsunternehmer und deren Leute.
+(7) Vor Erlassung des Bannlegungsbescheides ist die für die Verkehrsanlage zuständige Aufsichtsbehörde zu hören.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12132161","since":"1976-01-01"} -->
+
+**Entschädigung**
+§ 31. (1) Der Waldeigentümer hat, sofern ihm aus der Bannlegung vermögensrechtliche Nachteile erwachsen, Anspruch auf Entschädigung. Die Kosten für die Ausführung angeordneter Maßnahmen hat der Begünstigte zu tragen.
+(2) Die Entschädigung entfällt insoweit, als der Waldeigentümer nach anderen Bestimmungen dieses Bundesgesetzes oder nach sonstigen gesetzlichen Vorschriften oder aus einem Privatrechtstitel zur Durchführung oder Duldung von Maßnahmen verpflichtet ist.
+(3) Ist die Bannlegung ihrem Bannzwecke nach voraussichtlich eine bleibende und zugleich mit solchen Erschwernissen der Bewirtschaftung verbunden, daß eine ordnungsgemäße Nutzung durch den Waldeigentümer dauernd ausgeschlossen erscheint, so ist auf dessen Verlangen statt auf Entschädigung auf die gänzliche Ablösung des Waldes durch den Begünstigten zu erkennen.
+(4) Bei der Ermittlung der Entschädigung sind die Vorschriften der §§ 4 bis 9 Abs. 1 des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, dem Sinne nach anzuwenden. Der Gesamtbetrag der Entschädigung oder die erste Rente ist binnen zwei Monaten ab Rechtskraft des Entschädigungsbescheides auszuzahlen. Auf Verlangen des Waldeigentümers hat die Behörde dem Begünstigten die Leistung einer angemessenen Vorauszahlung im Bannlegungsbescheid vorzuschreiben.
+(5) Nach den vorstehenden Grundsätzen sind auch Personen, die Nutzungsrechte am Bannwald haben, für die mit der Bannlegung etwa verbundenen vermögensrechtlichen Nachteile zu entschädigen.
+(6) Die Entschädigung ist vom Begünstigten zu leisten; gereicht jedoch die Bannlegung mehreren Begünstigten zum Vorteil, so ist die Entschädigung von diesen im Verhältnis des erlangten Vorteiles oder abgewendeten Nachteiles zu tragen. Auch eine Begünstigung des Waldeigentümers selbst ist hiebei einzurechnen.
+(7) Die Höhe der Entschädigung ist auf Antrag von der Behörde mit Bescheid festzusetzen; sofern die Bannlegung mehreren Begünstigten zum Vorteil gereicht, hat die Behörde im Bescheid auch die Aufteilung der Entschädigung zu bestimmen.
+(8) Innerhalb eines Jahres nach Eintritt der Rechtskraft des Entschädigungsbescheides kann jede der Parteien die Festlegung der Entschädigung bei dem nach der örtlichen Lage des Bannwaldes zuständigen Bezirksgericht beantragen. Der Entschädigungsbescheid tritt durch diesen Antrag außer Kraft. Wurde die Entschädigung in Form einer Rente zuerkannt, kann jede der Parteien die Neufestsetzung durch das Bezirksgericht jederzeit beantragen.
+(9) Anträge gemäß Abs. 8 können nur mit Zustimmung des Antragsgegners zurückgenommen werden.
+(10) Für das gerichtliche Verfahren zur Feststellung der Entschädigung ist § 24 Abs. 1 des Eisenbahnenteignungsgesetzes anzuwenden.
+(11) Im Streitfall hat die Behörde die Höhe der Kosten gemäß Abs. 1 zweiter Satz auf Antrag festzustellen und vorzuschreiben.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12132162","since":"1976-01-01"} -->
+
+**Einforstungswälder**
+§ 32. (1) Unbeschadet der sonstigen Bestimmungen dieses Bundesgesetzes sind Wälder, auf denen Nutzungsrechte (Einforstungsrechte) im Sinne des § 1 Abs. 1 des Grundsatzgesetzes 1951 über die Behandlung der Wald- und Weidenutzungsrechte sowie besonderer Felddienstbarkeiten, BGBl. Nr. 103, lasten (Einforstungswälder), unter Bedachtnahme auf die Grundsätze des § 12 von ihren Eigentümern so zu bewirtschaften, daß die Ausübung der Einforstungsrechte gewährleistet ist.
+(2) Die Bestimmungen des Abs. 1 gelten auch für Wälder, die Gemeindegut sind (Gemeindegutswälder) und für Nutzungsrechte an diesen Wäldern (Gemeindegutnutzungsrechte).
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12132168","since":"1976-01-01"} -->
+
+**Streugewinnung**
+§ 38. (1) Bodenstreu, wie Laub- oder Nadelstreu u. dgl., darf nur unter Schonung des Waldbodens gewonnen werden. Die Gewinnung von Rechstreu ist nur mit Holzrechen und auf derselben Stelle höchstens jedes vierte Jahr zulässig. In Wäldern, deren Böden zur Verarmung neigen, in Schutzwäldern sowie auf Waldflächen, auf denen die Streunutzung die Wiederbewaldung gefährden würde, ist die Gewinnung vn Bodenstreu gänzlich untersagt.
+(2) Die Aststreugewinnung an stehenden Bäumen (Schneiteln) ist verboten.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12132170","since":"1976-01-01"} -->
+
+**IV. ABSCHNITT**
+**FORSTSCHUTZ**
+**A. Schutz vor Waldbrand**
+**Feuerentzünden im Wald**
+§ 40. (1) Im Wald, in der Kampfzone des Waldes und, soweit Verhältnisse vorherrschen, die die Ausbreitung eines Waldbrandes begünstigen, auch in Waldnähe (Gefährdungsbereich), ist das Entzünden oder Unterhalten von Feuer durch hiezu nicht befugte Personen und der unvorsichtige Umgang mit feuergefährlichen Gegenständen verboten. Hiezu zählt auch das Wegwerfen von brennenden oder glimmenden Gegenständen, wie insbesondere von Zündhölzern und Rauchwaren.
+(2) Zum Entzünden oder Unterhalten von Feuer im Walde sind befugt:
+- a) der Waldeigentümer, seine Forst-, Forstschutz- und Jagdschutzorgane und Forstarbeiter,
+- b) sonstige Personen, sofern sie im Besitze einer schriftlichen Erlaubnis des Waldeigentümers sind, und
+- c) im Gefährdungsbereich der Grundeigentümer und seine Beauftragten.
+(3) Ständige Zelt- oder Lagerplätze können vom Verbot des Abs. 1 erster Satz ausgenommen werden, sofern die Behörde dies bewilligt. Ist der Waldeigentümer nicht selbst der Antragsteller, so ist dem Antrag dessen Zustimmungserklärung anzuschließen. Die Bewilligung ist zu erteilen, wenn keine Gefährdung durch Feuer besteht. Erforderlichenfalls ist die Bewilligung von Bedingungen und Auflagen zur Hintanhaltung einer Waldbrandgefahr abhängig zu machen.
+(4) Das Schlagbrennen oder sonstiges flächenweises Abbrennen von Pflanzenresten (Schlag- und Schwendabraum, Fratten) ist nur zulässig, wenn damit nicht der Wald gefährdet, die Bodengüte beeinträchtigt oder die Gefahr eines Waldbrandes herbeigeführt wird. Das beabsichtigte Anlegen solcher Feuer ist spätestens vor Beginn unter Angabe des Ortes und des Zeitpunktes der Gemeinde zu melden.
+(5) Die zum Feuerentzünden befugten Personen haben mit größter Vorsicht vorzugehen. Das Feuer ist zu beaufsichtigen und vor seinem Verlassen sorgfältig zu löschen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12132171","since":"1976-01-01"} -->
+
+**Vorbeugungsmaßnahmen**
+§ 41. (1) In Zeiten besonderer Brandgefahr hat die Behörde für besonders waldbrandgefährdete Gebiete jegliches Feuerentzünden sowie das Rauchen im Wald und in dessen Gefährdungsbereich zu verbieten.
+(2) Liegen besondere Gründe vor, die in waldbrandgefährdeten Gebieten Verbote gemäß Abs. 1 zum Schutze vor Waldbränden voraussichtlich als nicht ausreichend erscheinen lassen, so hat die Behörde das Betreten dieser Gebiete durch an der Waldbewirtschaftung nicht beteiligte Menschen zu verbieten. Hiebei ist insbesondere auf Gefährdungen durch starken Erholungsverkehr und hiefür ungünstige Waldstrukturen entsprechend Bedacht zu nehmen.
+(3) Verbote gemäß den Abs. 1 und 2 hat die Behörde in geeigneter Weise kundzumachen. Der Waldeigentümer darf solche Verbote ersichtlich machen.
+(4) Zur Hintanhaltung von Waldbränden an Stellen, die infolge des Betriebes einer Eisenbahn durch Funkenflug oder sonstige brandverursachende Einwirkungen besonderer Brandgefahr ausgesetzt sind, hat die Behörde im Einvernehmen mit der für die Eisenbahnangelegenheiten zuständigen Behörde dem Eisenbahnunternehmen die Durchführung geeigneter Schutzmaßnahmen in dem betroffenen Wald und in dessen Gefährdungsbereich (wie die Errichtung und Erhaltung von feuerhemmenden Vorkehrungen etwa in Form von Wundstreifen oder die Entfernung von leicht entzündbaren Gegenständen aus dem gefährdeten Bereich) mit Bescheid aufzutragen. Der Waldeigentümer hat solche Maßnahmen sowie das Betreten seines Grundes zu dulden. Für die ihm daraus entstehenden vermögensrechtlichen Nachteile hat er Anspruch auf eine angemessene Entschädigung; hiefür finden die Bestimmungen des § 31 Abs. 4 bis 10 sinngemäß Anwendung.
+(5) Bei Neubewaldung entlang von Eisenbahnanlagen hat die Behörde die Durchführung der Schutzmaßnahmen gemäß Abs. 4 dem Waldeigentümer mit Bescheid aufzutragen.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12132172","since":"1976-01-01"} -->
+
+**Ermächtigung der Landesgesetzgebung**
+§ 42. Die Landesgesetzgebung wird gemäß Art. 10 Abs. 2 B-VG ermächtigt, nähere Vorschriften über die
+- a) Meldung von Waldbränden,
+- b) Organisation der Bekämpfung von Waldbränden,
+- c) Hilfeleistung bei der Abwehr,
+- d) Bekämpfungsmaßnahmen am Brandorte,
+- e) nach einem Waldbrand zu treffenden Vorkehrungen und
+- f) Tragung der Kosten der Waldbrandbekämpfung
+zu erlassen.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12132173","since":"1976-01-01"} -->
+
+**B. Schutz vor Forstschädlingen**
+**Forstschädlinge, Anzeigepflicht**
+§ 43. (1) Der Waldeigentümer, seine Forst- und Forstschutzorgane sowie die Inhaber von Flächen gemäß § 1 Abs. 4 und 5 und § 2 haben ihr Augenmerk auf die Gefahr des Auftretens von Forstschädlingen zu richten und Wahrnehmungen über eine gefahrdrohende Vermehrung von Forstschädlingen umgehend der Behörde zu melden.
+(2) Forstschädlinge im Sinne des Abs. 1 sind tierische und pflanzliche Schädlinge, wie Insekten, Mäuse, Pilze oder Viren, die bei stärkerem Auftreten den Wald gefährden oder den Holzwert erheblich herabsetzen können.
+(3) Für Gebiete mit Verhältnissen, die eine rasche Vermehrung eines Forstschädlings begünstigen, kann die Behörde durch Verordnung anordnen, daß schon Erscheinungen anzuzeigen sind, die erfahrungsgemäß eine gefahrdrohende Vermehrung des Forstschädlings erwarten lassen (verschärfte Anzeigepflicht). In der Verordnung sind die Erscheinungen, die die Anzeigepflicht begründen, anzuführen. Mit der Anzeigepflicht können gleichzeitig auch geeignete Maßnahmen zur Feststellung der Befallsdichte und auch schon zur Abwehr des Forstschädlings (§ 44) angeordnet werden. Diese Verordnung ist auf die voraussichtliche Dauer der Gefahrenlage zu befristen.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12132174","since":"1976-01-01"} -->
+
+**Maßnahmen bei Schädlingsbefall oder gefahrdrohender**
+**Schädlingsvermehrung**
+§ 44. (1) Der Waldeigentümer hat in geeigneter, ihm zumutbarer Weise
+- a) der Gefahr einer Schädigung des Waldes durch Forstschädlinge vorzubeugen und
+- b) Forstschädlinge, die sich bereits in gefahrdrohender Weise vermehren, wirksam zu bekämpfen.
+(2) Sind durch die Schädlingsgefahr auch andere Wälder bedroht, so hat die Behörde, wenn es die erfolgreiche Vorbeugung oder Bekämpfung erfordert, den Waldeigentümern des gefährdeten Gebietes gemeinsam oder gleichzeitig durchzuführende Maßnahmen durch Bescheid oder Verordnung vorzuschreiben.
+(3) Lassen es die Größe der Gefahr, der Umfang des Befalls oder die Art der anzuwendenden Maßnahmen geboten erscheinen, so kann der Landeshauptmann oder, wenn sich die Maßnahmen über zwei oder mehrere Bundesländer zu erstrecken haben, der Bundesminister für Land- und Forstwirtschaft unmittelbar eingreifen und die erforderlichen Vorkehrungen, allenfalls nach einem einheitlichen Plan, im Sinne der Abs. 1 und 2 treffen. Für die Vorbereitung und Durchführung der Bekämpfungsmaßnahmen können im Nahbereich der gefährdeten Waldflächen landwirtschaftliche Grundstücke in zumutbarem Ausmaß und gegen Entschädigung in Anspruch genommen werden. Hinsichtlich der Entschädigung findet § 14 Abs. 1 dritter bis sechster Satz sinngemäß Anwendung.
+(4) Die Kosten der gemeinsam oder gleichzeitig durchgeführten Maßnahmen (Abs. 2 und 3) sind, soweit sie nicht aus öffentlichen Mitteln getragen werden, im Verhältnis des Flächenausmaßes der dadurch geschützten Waldflächen oder nach einem anderen, billigen Wertmaßstab auf die einzelnen Waldeigentümer aufzuteilen. Über den Wertmaßstab, der anzuwenden ist, ist ein Gutachten der Landwirtschaftskammer einzuholen.
+(5) Müssen die gemäß den Abs. 2 und 3 mit der Bekämpfung befaßten Stellen zur Durchführung der Hand- und Zugarbeiten, zur Beaufsichtigung oder zur Hilfeleistung fremde Personen oder fremde Fahrzeuge in Anspruch nehmen, so haben die danach entstehenden Kosten die Grundeigentümer in dem im Abs. 4 umschriebenen Flächenverhältnis zu tragen; die Kostentragung entfällt, wenn die erforderlichen Leistungen von den Waldeigentümern selbst erbracht werden.
+(6) Landwirtschaftlich und gärtnerisch genutzte Grundstücke sind in die Maßnahmen einzubeziehen, wenn sie im Bereiche der gefährdeten Waldflächen liegen und die Anfälligkeit der auf ihnen befindlichen Kulturen für Forstschädlinge die Einbeziehung notwendig macht. Vor Entscheidung über die Einbeziehung ist ein Gutachten der Landwirtschaftskammer einzuholen.
+(7) Zur Vermeidung von Gefahren für Menschen und Tiere hat bei Maßnahmen gemäß Abs. 1 lit. b auf Antrag des Waldeigentümers die Behörde, bei Maßnahmen gemäß den Abs. 2 und 3 die danach zuständige Behörde, die erforderlichen Verkehrsbeschränkungen in dem in das Bekämpfungsverfahren einbezogenen Gebiet (Bekämpfungsgebiet) anzuordnen (Sperre). Bei Großbekämpfungen sind die Eigentümer gefährdeter Bienenvölker, die Jagd- und Fischereiausübungsberechtigten sowie die zuständigen Organe von Wasserversorgungseinrichtungen rechtzeitig von der Einleitung der Bekämpfung zu verständigen.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12132175","since":"1976-01-01"} -->
+
+**Sonstige Maßnahmen**
+§ 45. (1) Es ist verboten, durch Handlungen oder Unterlassungen die Vermehrung von Forstschädlingen zu begünstigen; dies gilt auch für den Fall, daß eine Massenvermehrung nicht unmittelbar droht. Bereits gefälltes Holz, das von Forstschädlingen befallen ist oder als deren Brutstätte dienen kann, ist, wo immer es sich befindet, so rechtzeitig zu behandeln, daß eine Verbreitung von Forstschädlingen unterbunden wird. Diese Verpflichtung trifft den Waldeigentümer oder den jeweiligen Inhaber des Holzes.
+(2) Die näheren Anordnungen hat der Bundesminister für Land- und Forstwirtschaft durch Verordnung zu erlassen. In dieser kann insbesondere vorgesehen werden,
+- a) daß innerhalb einer dem Erfordernis der bestmöglichen Verhinderung der Forstschädlingsvermehrung entsprechenden Frist befallene oder vom Befall bedrohte Stämme gefällt, solche Hölzer raschest aufgearbeitet, aus dem Walde entfernt, entrindet oder sonst für eine Forstschädlingsvermehrung ungeeignet gemacht werden,
+- b) daß der Transport oder die Lagerung solcher Hölzer, auch außerhalb des Waldes, nur gestattet ist, wenn sie bestimmten chemischen oder mechanischen Behandlungsweisen, wie Besprühung oder Entrindung, unterworfen worden sind.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12132177","since":"1976-01-01"} -->
+
+**C. Forstschädliche Luftverunreinigungen**
+**Begriffsbestimmungen**
+§ 47. Forstschädliche Luftverunreinigungen im Sinne dieses Bundesgesetzes sind Luftverunreinigungen, die meßbare Schäden an Waldboden oder Bewuchs (Gefährdung der Waldkultur) verursachen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12132180","since":"1976-01-01"} -->
+
+**Bewilligungsverfahren**
+§ 50. (1) Für die Durchführung des Verfahrens und die Erteilung der Bewilligung ist die Behörde zuständig.
+(2) Bei der Errichtung oder Änderung von Anlagen, die nach den gewerbe-, berg-, eisen-, bahn-, energie- oder dampfkesselrechtlichen Bestimmungen einer Bewilligung bedürfen, entfällt eine gesonderte Bewilligung nach § 49, es sind jedoch dessen materiellrechtliche Bestimmungen anzuwenden. Dem Verfahren ist ein Forstsachverständiger der Behörde beizuziehen. Wird eine Bewilligung erteilt, so gilt diese auch als solche im Sinne des Abs. 1.
+(3) Ergibt sich im Zuge des Verfahrens gemäß Abs. 2, daß durch Emissionen Schutz- oder Bannwälder betroffen werden, so ist ein Bewilligungsverfahren gemäß Abs. 1 gesondert durchzuführen. Bis zur Entscheidung hierüber ist das Verfahren nach Abs. 2 zu unterbrechen.
+(4) Abs. 3 gilt nicht für Bannwälder, die zur Abwehr der von der Anlage ausgehenden Gefahren oder zum Schutz der Anlage selbst bestimmt sind.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12132184","since":"1976-01-01"} -->
+
+**Vermutung der Verursachung**
+§ 54. Kommen nach den Umständen des Falles als Ursache des Schadens forstschädliche Luftverunreinigungen in Betracht, die von verschiedenen Anlagen ausgehen, so wird vermutet, daß der Schaden von diesen Anlagen gemeinsam verursacht worden ist. Diese Vermutung kann vom Inhaber der Anlage durch den Nachweis der Unwahrscheinlichkeit der Verursachung durch seine Anlage entkräftet werden.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12132185","since":"1976-01-01"} -->
+
+**Verjährung**
+§ 55. (1) Die in diesem Abschnitt festgesetzten Ersatzansprüche verjähren in drei Jahren von dem Zeitpunkt an, in dem der Ersatzberechtigte von dem Schaden und von der Person des Ersatzpflichtigen Kenntnis erlangt hat, ohne Rücksicht auf diese Kenntnis in 30 Jahren nach Feststellung der Luftverunreinigung.
+(2) Im übrigen gelten für die Verjährung die Vorschriften des ABGB.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12132186","since":"1976-01-01"} -->
+
+**Vorschriften des bürgerlichen Rechtes**
+§ 56. (1) Unberührt bleiben die Vorschriften des ABGB und andere Vorschriften, nach denen der Inhaber der Anlage für den durch forstschädliche Luftverunreinigungen verursachten Schaden über die Bestimmungen der §§ 53 und 54 hinaus haftet oder nach denen ein anderer für den Schaden verantwortlich ist. Soweit eine Pflicht zur Entschädigung nach § 364a ABGB gegeben ist, finden die §§ 53 Abs. 2 und 54 sinngemäß Anwendung; forstschädliche Luftverunreinigungen im Sinne des § 47 gelten dabei jedenfalls als solche, die das ortsübliche Ausmaß im Sinne des § 364 Abs. 2 ABGB überschreiten.
+(2) Auch dort, wo die Ersatzansprüche für einen durch forstschädliche Luftverunreinigungen verursachten Schaden nach den Vorschriften des ABGB zu beurteilen sind, haftet der Inhaber der Anlage für das Verschulden der Personen, die nach seinem Willen beim Betrieb der Anlage tätig waren, soweit diese Tätigkeit für den entstandenen Schaden ursächlich war.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12132187","since":"1976-01-01"} -->
+
+**Schadenersatzansprüche, Gerichtsstand**
+§ 57. (1) Schadenersatzansprüche für forstschädliche Luftverunreinigungen sind, unbeschadet der Bestimmung des Abs. 3, im ordentlichen Rechtsweg geltend zu machen.
+(2) Für Klagen, die auf Grund dieses Abschnittes erhoben werden, ist auch das Gericht zuständig, in dessen Sprengel die Immissionsschäden aufgetreten sind.
+(3) Die Bestimmungen der Abs. 1 und 2 sowie der §§ 53 bis 56 gelten nicht für Bergbauanlagen; auf diese finden die Bestimmungen des Bergschadensrechtes Anwendung.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12132188","since":"1976-01-01"} -->
+
+**V. ABSCHNITT**
+**BRINGUNG**
+**A. Bringung zu Lande**
+**Bringung**
+§ 58. (1) Bringung im Sinne dieses Bundesgesetzes ist die Beförderung von Holz oder sonstigen Forstprodukten aus dem Wald vom Gewinnungsort bis zu einer öffentlichen Verkehrsanlage.
+(2) Die Bringung umfaßt auch die in ihrem Zuge auftretende Zwischenlagerung der Forstprodukte sowie den Transport der mit der Bringung befaßten Personen und der für diese notwendigen Geräte zum und vom Gewinnungsort.
+(3) Die Bringung hat so zu erfolgen, daß
+- a) der Waldboden möglichst wenig beschädigt wird, neue Runsen oder Wasserläufe nicht entstehen und die Wasserführung in bestehenden Runsen oder Wasserläufen nicht beeinträchtigt wird,
+- b) der Bewuchs möglichst wenig Schaden erleidet, die Bringung die rechtzeitige Wiederbewaldung gemäß § 13 nicht behindert und im Zuge der Bringung im Hochwasserbereich gelagerte Hölzer raschestmöglich weggeschafft oder sonstwie als Hindernis für den Hochwasserabfluß beseitigt werden.
+(4) Schädigungen im Sinne des Abs. 3 sind nur insoweit zulässig, als sie unvermeidbar und behebbar sind. Die Behebung hat sogleich nach Beendigung der Bringung zu erfolgen.
+(5) Für die Behebung von Schädigungen gemäß Abs. 3 sind der Bringungsunternehmer und der Waldeigentümer, bei bestehenden Nutzungsrechten der Bringungsunternehmer und der Nutzungsberechtigte, gemeinsam verantwortlich.
+(6) Sofern mit der Bringung eine Gefährdung von Eisenbahnanlagen verbunden sein kann, darf die Bringung, unbeschadet der Bestimmungen des § 39 des Eisenbahngesetzes 1957, BGBl. Nr. 70, nur im Einvernehmen mit dem für die Verkehrsanlage örtlich zuständigen technischen Aufsichtsdienst vorgenommen werden. Dieser entscheidet über die Notwendigkeit der Beistellung eines Aufsichtsorgans. Die Kosten des Aufsichtsorgans trägt die Eisenbahnverwaltung.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12132189","since":"1976-01-01"} -->
+
+**Forstliche Bringungsanlagen**
+§ 59. (1) Forstliche Bringungsanlagen im Sinne dieses Bundesgesetzes (kurz Bringungsanlagen genannt) sind Forststraßen (Abs. 2), Waldbahnen (Abs. 3) und forstliche Materialseilbahnen (Abs. 4).
+(2) Eine Forststraße ist eine für den Verkehr von Kraftfahrzeugen und Fuhrwerken bestimmte nichtöffentliche Straße samt den in ihrem Zuge befindlichen dazugehörigen Bauwerken, die der Bringung und dem wirtschaftlichen Verkehr innerhalb der Wälder sowie deren Verbindung zum öffentlichen Verkehrsnetz dient.
+(3) Eine Waldbahn ist eine Schienenbahn ohne öffentlichen oder beschränkt öffentlichen Verkehr (§ 9 und 51 Abs. 4 des Eisenbahngesetzes, BGBl. Nr. 60/1957), die Bestandteil eines Forstbetriebes ist und vorwiegend der Bringung dient.
+(4) Eine forstliche Materialseilbahn ist eine der Bringung dienende Seilförderanlage mit Tragseil ohne beschränkt öffentlichen Verkehr.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12132190","since":"1976-01-01"} -->
+
+**Allgemeine Vorschriften für Bringungsanlagen**
+§ 60. (1) Bringungsanlagen sind so zu planen, zu errichten und zu erhalten, daß unter Berücksichtigung technischer und wirtschaftlicher Gesichtspunkte Waldboden und Bewuchs möglichst wenig Schaden erleiden, insbesondere in den Wald nur so weit eingegriffen wird, als es dessen Erschließung erfordert.
+(2) Unbeschadet der Bestimmung des Abs. 1 darf durch die Errichtung, Erhaltung und Benützung von Bringungsanlagen jedenfalls nicht
+- a) eine gefährliche Erosion herbeigeführt,
+- b) der Hochwasserabfluß von Wildbächen behindert,
+- c) die Entstehung von Lawinen begünstigt oder deren Schadenswirkung erhöht,
+- d) die Gleichgewichtslage von Rutschgelände gestört oder
+- e) der Abfluß von Niederschlagswässern so ungünstig beeinflußt werden, daß Gefahren oder Schäden landeskultureller Art heraufbeschworen oder die Walderhaltung gefährdet oder unmöglich gemacht werden.
+(3) Im Zusammenhang mit der Errichtung oder Erhaltung von Bringungsanlagen sind Eingriffe der im Abs. 2 umschriebenen Art zulässig, sofern sie unvermeidbar sind, möglichst gering und kurzfristig gehalten werden und durch sie verursachte Gefährdungen jederzeit behoben werden können. Die Eingriffe müssen jedoch raschestmöglich wieder beseitigt oder abgesichert werden.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12132192","since":"1976-01-01"} -->
+
+**Bewilligungspflichtige Bringungsanlagen**
+§ 62. (1) Die Errichtung folgender Bringungsanlagen bedarf der Bewilligung der Behörde (Errichtungsbewilligung):
+- a) Waldbahnen,
+- b) ortsfeste forstliche Materialseilbahnen,
+- c) nicht ortsfeste forstliche Materialseilbahnen, wenn sie ortsfeste forstliche Materialseilbahnen kreuzen oder fremde Gebäude gefährden könnten,
+- d) Forststraßen, wenn sie durch ein Arbeitsfeld der Wildbach- und Lawinenverbauung oder durch Schutzwald oder Bannwald führen,
+- e) sämtliche Bringungsanlagen, wenn durch das Bauvorhaben öffentliche Interessen der Landesverteidigung, der Eisenbahnverwaltungen, des Luftverkehrs, des Bergbaues, der Post- und Telegraphenverwaltung, der öffentlichen Straßen und der Elektrizitätsunternehmungen berührt werden.
+(2) Die Bewilligung ist zu erteilen, wenn die Bringungsanlage so geplant ist, daß
+- a) sie den Bestimmungen des § 60, gegebenenfalls auch jenen des § 22 Abs. 1, entspricht,
+- b) sie unter Bedachtnahme auf die besonderen Verhältnisse im Wald nach den forstfachlichen Erkenntnissen unbedenklich ist,
+- c) sie, soweit es sich um Anlagen gemäß Abs. 1 lit. a bis c handelt, vom Standpunkt der Betriebssicherheit aus unbedenklich ist,
+- d) soweit es sich um Forststraßen gemäß Abs. 1 lit. d handelt, die Interessen der Wildbach- und Lawinenverbauung nicht beeinträchtigt werden oder die Einhaltung der Vorschreibungen im Bannlegungsbescheid gewährleistet erscheint.
+(3) In der Errichtungsbewilligung sind bei Bringungsanlagen gemäß Abs. 1 lit. a bis c die vom Standpunkt der Sicherheit und Ordnung des Betriebes der Anlage, bei Bringungsanlagen gemäß Abs. 1 lit. d und e die zur Wahrung der angeführten öffentlichen Interessen zusätzlich beantragten und erforderlichen Vorkehrungen vorzuschreiben. Soweit die Vorschreibung in den Fällen des Abs. 1 lit. d und e Maßnahmen zum Gegenstand hat, die in Wahrung öffentlicher Interessen auch ohne die Errichtung der beantragten Bringungsanlage beabsichtigt waren oder jedenfalls zweckmäßig sind, ist der hiefür in Betracht kommende Kostenanteil von demjenigen zu tragen, der auch ohne die Errichtung der Bringungsanlage die Kosten für diese Maßnahmen zu tragen gehabt hätte.
+(4) Die Bringungsanlagen gemäß Abs. 1 lit. a bis c bedürfen auch zu ihrer Inbetriebnahme einer Bewilligung. Diese ist zu erteilen, wenn die Anlage gemäß der Errichtungsbewilligung ausgeführt wurde.
+(5) Die Fertigstellung von bewilligungspflichtigen Forststraßen ist der Behörde anzuzeigen. Diese hat die Einhaltung der in der Errichtungsbewilligung enthaltenen Vorschreibungen zu überprüfen und hierüber einen Bescheid zu erlassen.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12132193","since":"1976-01-01"} -->
+
+**Bewilligungsverfahren**
+§ 63. (1) Der Antrag auf Erteilung einer Errichtungsbewilligung hat alle für die Einleitung des Verfahrens notwendigen Angaben, insbesondere über den beabsichtigten Baubeginn sowie über die voraussichtliche Baudauer, zu enthalten. Dem Antrag ist ein technischer Bericht samt maßstabgerechter Lageskizze in zweifacher Ausfertigung anzuschließen.
+(2) Dem Verfahren sind als Partei auch die Eigentümer solcher Liegenschaften beizuziehen, die durch die Bringungsanlage in Nutzung oder Produktionskraft beeinträchtigt werden können. Soweit eine Bringungsanlage über eine Bergbauanlage oder unmittelbar an dieser entlang geführt werden soll, ist auch der Bergbauberechtigte dem Verfahren als Partei beizuziehen.
+(3) Werden gegen ein Bauvorhaben, gegen das sonst kein Anstand obwaltet, zivilrechtliche Einwendungen erhoben, so hat die Behörde auf eine gütliche Einigung der Parteien hinzuwirken. Kommt eine solche nicht zustande, so hat die Behörde in ihrer Entscheidung über den Antrag die Parteien unter ausdrücklicher Anführung der durch den Bescheid nicht erledigten zivilrechtlichen Einwendungen zur Austragung derselben auf den Zivilrechtsweg zu verweisen.
+(4) In der Errichtungsbewilligung ist für die Fertigstellung der Bringungsanlage eine Frist vorzuschreiben. Diese ist von der Behörde auf begründeten Antrag zu verlängern.
+(5) Die Betriebsbewilligung gemäß § 62 Abs. 5 hat der Waldeigentümer spätestens vier Wochen vor der beabsichtigten Benützung der Bringungsanlage bei der Behörde zu beantragen. Im Antrag ist die Geschäftszahl des Bescheides über die Errichtungsbewilligung anzugeben.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12132194","since":"1976-01-01"} -->
+
+**Anmeldepflichtige Forststraßen**
+§ 64. Die Errichtung von Forststraßen, die keiner Bewilligung gemäß § 62 bedürfen, hat der Bauwerber spätestens vier Wochen vor dem Trassenfreihieb der Behörde zu melden. Die Meldung hat die Namen der mit der Planung und Bauaufsicht (§ 61) betrauten befugten Fachkräfte und die Angaben über das Bauvorhaben, wie über wesentliche technische Details, den beabsichtigten Baubeginn und die voraussichtliche Baudauer, zu enthalten. Der Meldung ist eine maßstabgerechte Lageskizze anzuschließen.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12132195","since":"1976-01-01"} -->
+
+**Waldflächen, die für eine Bringungsanlage**
+**beansprucht wurden**
+§ 65. (1) Nach Erteilung der Errichtungsbewilligung gemäß § 63 oder nach erstatteter Anmeldung gemäß § 64 bedarf es zur Fällung eines etwa bestehenden Bewuchses auf der Fläche, die zur Errichtung einer Bringungsanlage erforderlich ist, keiner besonderen Bewilligung oder Anzeige nach diesem Bundesgesetz; dasselbe gilt für die entlang einer Bringungsanlage liegenden Flächen, die für die Materialgewinnung zur Errichtung dieser Anlage in Anspruch genommen werden. Solche Flächen bleiben auch weiterhin Waldboden, die Verpflichtung zur Aufforstung ruht jedoch bis zum Zeitpunkt der Auflassung der Bringungsanlage oder bis zur Beendigung der Materialgewinnung.
+(2) Fällungen nach Abs. 1 begründen dann die Pflicht zur Wiederbewaldung, wenn die Bauarbeiten zur Herstellung der Bringungsanlage nicht innerhalb der im § 63 Abs. 4 angeführten Frist, im Falle der Anmeldung (§ 64) nicht innerhalb von drei Jahren nach beabsichtigtem Baubeginn, begonnen wurden. Die Wiederbewaldung ist in dem Jahre, das dem Fristablauf folgt, durchzuführen.
+(3) Wird der Bau einer Bringungsanlage endgültig eingestellt oder eine bestehende Bringungsanlage aufgelassen, hat der Waldeigentümer die für diese Anlage beanspruchte Waldfläche wieder in ertragsfähigen Waldboden überzuführen und rechtzeitig (§ 13 Abs. 2) wiederzubewalden.
+(4) Erscheint dem Waldeigentümer die Wiederbewaldung von gemäß Abs. 1 verwendeten Flächen, gemessen an dem Ausmaß des ertragsfähigen Waldbodens, der gewonnen werden kann, unwirtschaftlich oder sollen diese Flächen anderen als Zwecken der Waldkultur zugeführt werden, so ist hiefür eine Rodungsbewilligung zu beantragen. Im Falle der Stattgebung sind alle Vorkehrungen vorzuschreiben, die erforderlich sind, Gefahren im Sinne des § 60 Abs. 2 hintanzuhalten.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12132200","since":"1976-01-01"} -->
+
+**Bringungsgenossenschaften mit Beitrittszwang**
+§ 69. (1) Die Behörde hat auf Antrag der Mehrheit der Beteiligten eine Minderheit durch Bescheid zu verhalten, der zu bildenden Genossenschaft beizutreten, wenn
+- a) sich mindestens zwei Drittel der durch die Anlage zu erschließenden Waldflächen im Eigentum der Mehrheit befinden und
+- b) eine forstlich, technisch oder wirtschaftlich zweckmäßige Ausführung der Anlage ohne Einbeziehung von Liegenschaften der widerstrebenden Minderheit nicht möglich ist.
+(2) Die Behörde hat nach Ermittlung aller für die Bildung der Genossenschaft maßgebenden Umstände zunächst den Umfang des Vorhabens klarzustellen und zu bestimmen, welche Liegenschaften oder Anlagen bei Bildung der Genossenschaft als beteiligt anzusehen sind und in welchem Ausmaß. Hierauf ist das Verhältnis der für oder gegen das Vorhaben abgegebenen Stimmen zu ermitteln; wer sich nicht oder nicht bestimmt erklärt hat, ist den für das Unternehmen Stimmenden beizuzählen.
+(3) Ergibt sich nicht die gesetzlich erforderlich Stimmenmehrheit oder sind die sonstigen Erfordernisse nicht vorhanden, sodaß ein Zwang gegen die Minderheit nicht gerechtfertigt ist, so hat das weitere Verfahren zu entfallen und die behördliche Entscheidung sich auf den Ausspruch zu beschränken, daß die den Beitritt Verweigernden hiezu nicht verhalten werden können.
+(4) Der Beitrittszwang besteht, unbeschadet der Bestimmung des § 1 Abs. 4 lit. e, nicht für Eisenbahnunternehmungen hinsichtlich jener Grundflächen, die als Eisenbahnanlagen im Sinne des § 10 des Eisenbahngesetzes 1957, BGBl. Nr. 60, anzusehen sind.
+(5) Der Beitrittszwang besteht weiters nicht für Grundeigentümer, welche sich zur Vorauszahlung von jährlich zu entrichtenden Benützungsgebühren in mindestens jener Höhe verpflichtet haben, die der Grundeigentümer im Falle seiner zwangsweisen Einbeziehung als Beteiligter an anteiligen Errichtungs- und Erhaltungskosten zu leisten hätte.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12132202","since":"1976-01-01"} -->
+
+**Genossenschaftsverhältnis**
+§ 71. (1) Wer in die Genossenschaft einbezogene Liegenschaften oder Anlagen erwirbt, wird Mitglied der Genossenschaft und ist zu den aus diesem Verhältnis entspringenden Leistungen verpflichtet. Die Verpflichtung zur weiteren Beitragsleistung erlischt erst mit dem ordnungsmäßigen Ausscheiden der belasteten Liegenschaft oder der Anlage aus der Genossenschaft oder mit deren Auflösung. Die Eigentümer der ausgeschiedenen Liegenschaften oder Anlagen haften für die vor deren Ausscheiden fällig gewordenen Beiträge.
+(2) Wenn hierüber zwischen Genossenschaft und Eigentümer Einverständnis besteht, können Liegenschaften oder Anlagen nachträglich einbezogen oder ausgeschieden werden. § 70 Abs. 5 findet Anwendung.
+(3) Die Genossenschaft ist verpflichtet, einzelne Liegenschaften oder Anlagen auf Verlangen ihres Eigentümers auszuscheiden, wenn diesem aus der Teilnahme am genossenschaftlichen Unternehmen kein wesentlicher Vorteil und der Genossenschaft durch das Ausscheiden kein wesentlicher Nachteil erwächst.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12132203","since":"1976-01-01"} -->
+
+**Kosten**
+§ 72. (1) Die Kosten, die der Genossenschaft aus der Erfüllung ihrer Aufgaben erwachsen, sind, wenn nicht nach der Satzung etwas anderes vorgesehen ist, von den Mitgliedern nach einem Aufteilungsschlüssel, der sich aus der Größe der einzubeziehenden Grundfläche ergibt, zu tragen.
+(2) Eine Änderung des Aufteilungsschlüssels durch die Satzung ist dann nicht zulässig, wenn hiedurch in einer Bringungsgenossenschaft mit Beitrittszwang die zum Beitritt gezwungene Minderheit gegenüber der Mehrheit schlechter gestellt würde.
+(3) Bei der Festlegung des Kostenaufteilungsschlüssels können auf Verlangen des Mitgliedes eingebrachte Bringungsanlagen, bestehende Verpflichtungen und besondere Vorteile, die die Genossenschaft einzelnen Mitgliedern auferlegt oder bietet, entsprechend berücksichtigt werden.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12132204","since":"1976-01-01"} -->
+
+**Aufsicht**
+§ 73. (1) Die Aufsicht über die Genossenschaft obliegt der Behörde; diese hat auch über alle aus dem Genossenschaftsverhältnis und den Verpflichtungen der Genossenschaft entspringenden Streitfälle der Mitglieder zu entscheiden. Die Aufsicht erstreckt sich auf die Einhaltung der Bestimmungen dieses Abschnittes. In Ausübung des Aufsichtsrechtes hat die Behörde Beschlüsse oder Verfügungen der Genossenschaft, die gesetz- oder satzungswidrig sind, zu beheben und zu veranlassen, daß Maßnahmen, die auf Grund solcher Beschlüsse oder Verfügungen getroffen wurden, rückgängig gemacht werden.
+(2) Rückständige Genossenschaftsbeiträge hat auf Antrag der Genossenschaft die Behörde mit Bescheid dem säumigen Mitglied vorzuschreiben. Diese Bescheide sind nach den Bestimmungen des Verwaltungsvollstreckungsgesetzes – VVG 1950, zu vollstrecken.
+(3) Unterläßt es die Genossenschaft, die zur Erfüllung ihrer Verbindlichkeiten gegen Dritte notwendigen Mittel rechtzeitig bereitzustellen, so kann die Leistung der erforderlichen Beiträge den Genossenschaftsmitgliedern unter sinngemäßer Anwendung der Bestimmungen des Abs. 2 durch Bescheid aufgetragen werden.
+(4) Die Auflösung einer Genossenschaft ist von der Behörde auszusprechen, wenn
+- a) die Genossenschaft nach den Bestimmungen der Satzung die Auflösung beschließt oder
+- b) an dem Weiterbestand der Genossenschaft im Hinblick auf die gegebenen Verhältnisse kein forstwirtschaftliches Interesse besteht.
+(5) Bei der Auflösung hat die Behörde Interessen der Genossenschaftsgläubiger und die der Genossenschaft obliegenden Verpflichtungen gemäß Abs. 3 wahrzunehmen und die erforderlichen Maßnahmen vorzuschreiben.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12132205","since":"1976-01-01"} -->
+
+**D. Bringung zu Wasser**
+**Trift, Bewilligungsbehörde**
+§ 74. (1) Die Bringung des Holzes in den Wildbächen, sonstigen Bachläufen oder in den Oberläufen der Flüsse unter Ausnützung der natürlichen oder der durch besondere Vorrichtungen erhöhten Triebkraft des Wassers (Trift) und die Errichtung der dazugehörigen Bauten (Triftbauten) bedürfen unbeschadet der erforderlichen Bewilligung nach den wasserrechtlichen Vorschriften auch der Bewilligung der Behörden auf Grund der Bestimmungen dieses Bundesgesetzes.
+(2) Erstreckt sich die Trift auf das Gebiet mehrerer politischer Bezirke, so ist für die Erteilung der Bewilligung der Landeshauptmann, erstreckt sie sich auf zwei oder mehrere Bundesländer oder ist eine Bewilligungsdauer von mehr als zehn Jahren beantragt, der Bundesminister für Land- und Forstwirtschaft zuständig. Die Bestimmung des § 98 Abs. 5 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215, bleibt unberührt.
+(3) Erstreckt sich die Trift auch auf schiff- oder floßbare Gewässer oder ist auf Grund der gegebenen Verhältnisse anzunehmen, daß Triftholz aus den Triftgewässern in schiff- oder floßbare Gewässer gelangen kann, so ist das Einvernehmen mit der für das betreffende Gewässer zuständigen Schiffahrtsbehörde herzustellen.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12132206","since":"1976-01-01"} -->
+
+**Zulässigkeit der Trift**
+§ 75. Die Trift darf nur bewilligt werden, wenn sie nicht mit erheblichen Gefahren für die Sicherheit von Menschen oder Sachen verbunden ist und ihr nicht öffentliche Interessen entgegenstehen.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12132207","since":"1976-01-01"} -->
+
+**Bewilligungsverfahren**
+§ 76. (1) Das Einlangen von Ansuchen um eine Bewilligung zur Trift oder zur Errichtung von Triftbauten ist, sofern solche Begehren nicht schon gemäß § 75 abzuweisen sind, ohne Verzug in den Gemeinden, durch deren Gebiet die Trift gehen soll oder auf deren Gebiet die Wirkung der Triftbauten sich erstreckt, mit der Aufforderung ortsüblich zu verlautbaren, allfällige Mitbewerbungen innerhalb einer angemessenen, vier Wochen nicht übersteigenden Frist einzubringen, widrigenfalls sie im anhängigen Verfahren nicht mehr berücksichtigt werden können. Nach Ablauf der Frist ist eine mündliche Verhandlung, notwendigenfalls an Ort und Stelle, anzuberaumen. Die forstrechtliche Amtshandlung ist tunlichst zugleich mit der wasserrechtlichen Verhandlung durchzuführen.
+(2) Bewerben sich mehrere Personen um eine Trift für die gleiche oder nahezu gleiche Strecke, so ist womöglich jedem Bewerber eine besondere Triftzeit einzuräumen. Reicht die gegebene Triftzeit hiezu nicht aus, so ist eine Einteilung zu treffen, daß Bewerber in größtmöglicher Anzahl zum Zuge kommen. Können so nicht alle Bewerber berücksichtigt werden, so sind jene zu bevorzugen, welche die zweckmäßigste Ausnützung der Leistungsfähigkeit der Triftstrecke erwarten lassen.
+(3) Bei Bewerbungen mehrerer Personen um die Einrichtung von Triftbauten ist die Bestimmung des Abs. 2 letzter Satz sinngemäß anzuwenden.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12132208","since":"1976-01-01"} -->
+
+**Bewilligung**
+§ 77. (1) Die Bewilligung zur Trift oder zur Errichtung von Triftbauten ist auf eine bestimmte Zeit, die 20 Jahre nicht übersteigen darf, zu erteilen.
+(2) Die Erteilung einer Bewilligung im Sinne des Abs. 1 ist von Bedingungen abhängig zu machen, wenn diese notwendig und geeignet sind, die Sicherheit von Personen und Sachen zu gewährleisten und einen geordneten Triftbetrieb zu ermöglichen (Triftordnung). Insbesondere kann die Behörde Anordnungen über die Ablagerung der zu triftenden oder getrifteten Hölzer treffen, den Nachweis des Eigentums am Holz verlangen und die Kennzeichnung der Trifthölzer durch eine Marke vorschreiben sowie zur Hintanhaltung von Beschädigungen der Ufer, Brücken, Schutz- und Regulierungswerke unter Bedachtnahme auf die erfahrungsmäßigen Hochwasserstände entsprechende Maßnahmen anordnen.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12132209","since":"1976-01-01"} -->
+
+**Pflichten der Triftberechtigten**
+§ 78. (1) Der Triftberechtigte ist verpflichtet, das Triftholz anderen Personen, die bei der Bringung ihres Holzes auf die Trift im gleichen Wasserlauf angewiesen sind, gegen angemessene Vergütung mitzutriften, soweit dadurch die Abtriftung seines Holzes nicht unbillig erschwert wird. Unter den gleichen Bedingungen hat der Triftberechtigte seine Triftbauten anderen Trift- oder Mittriftberechtigten zur Mitbenützung zu überlassen.
+(2) Der Triftberechtigte hat seine Triftbauten in dem der Bewilligung entsprechenden Zustand zu erhalten. Will er sie nicht mehr benützen oder endet sein Triftrecht, so hat er sie gegen angemessene Vergütung anderen Trift- oder Mittriftberechtigten zu überlassen. Erlöschen auch deren Triftrechte und werden die Triftbauten als solche nicht mehr benötigt, so hat die Bewilligungsbehörde (§ 74) das Erlöschen des Rechtes auf Benützung der Bauten für Triftzwecke auszusprechen und hievon die zuständige Wasserrechtsbehörde zur weiteren Veranlassung im Sinne der wasserrechtlichen Vorschriften zu verständigen.
+(3) Der Triftberechtigte ist verpflichtet, die Ufer des Wasserlaufes und die Gebäude und Anlagen am Wasserlauf, die durch das Triftholz beschädigt werden können, erforderlichenfalls durch Schutzbauten zu sichern. Dienen diese Bauten zugleich dem Schutze gegen Wasserschaden, die nicht durch die Trift verursacht werden, so haben die Eigentümer der Grundstücke, Gebäude oder Anlagen, die geschützt werden sollen, nach dem Verhältnis des erlangten Vorteiles einen angemessenen Beitrag zu den Kosten zu leisten. Ebenso hat der Triftberechtigte zu Kosten von Schutzbauten, die nicht bloß der Trift wegen, sondern überhaupt gegen Beschädigung durch Wasserfluten auszuführen sind, nach dem Verhältnis seines Vorteiles beizutragen.
+(4) Für Schäden, die durch die Trift verursacht worden sind, hat der Triftberechtigte Ersatz zu leisten. § 26 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215, findet sinngemäß Anwendung.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12132210","since":"1976-01-01"} -->
+
+**Betreten fremder Grundstücke durch Triftberechtigte**
+§ 79. Die Eigentümer von Grundstücken entlang der Triftstrecke haben das Betreten ihrer Grundstücke durch die Triftberechtigten und ihre Beauftragten zu dulden. Hiedurch bleiben die nach dem Eisenbahngesetz 1957, BGBl. Nr. 60, und dem Bundesgesetz über militärische Sperrgebiete, BGBl. Nr. 204/1963, aus Gründen der Sicherheit für das Betreten von Grundstücken geforderten Voraussetzungen unberührt. Der zur Duldung verpflichtete Eigentümer hat Anspruch auf Entschädigung für vermögensrechtliche Nachteile. Die Bestimmungen des § 14 Abs. 1 dritter bis sechster Satz sind sinngemäß anzuwenden.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12132213","since":"1976-01-01"} -->
+
+**Verbot von Kahlhieben**
+§ 82. (1) Verboten sind
+- a) Kahlhiebe, die
+  - 1. die Produktionskraft des Waldbodens dauernd vermindern,
+  - 2. den Wasserhaushalt des Waldbodens erheblich oder dauernd beeinträchtigen,
+  - 3. eine stärkere Abschwemmung oder Verwehung von Waldboden herbeiführen oder
+  - 4. die Wirkung von Schutz- oder Bannwäldern gefährden,
+- b) Großkahlhiebe im Hochwald.
+(2) Ein Großkahlhieb gemäß Abs. 1 lit. b liegt vor, wenn die entstehende Kahlfläche
+- a) bei einer Breite bis zu 50 Meter über eine Länge von 600 Metern hinausgeht oder
+- b) bei einer Breite über 50 Meter ein Ausmaß von 2 ha überschreitet.
+Hiebei sind angrenzende Kahlflächen oder noch nicht gesicherte Verjüngungen ohne Rücksicht auf die Eigentumsgrenzen anzurechnen.
+(3) Die Behörde hat auf Antrag Ausnahmen vom Verbot des Abs. 1 lit. b zu bewilligen, wenn
+- a) forstbetriebliche Gründe, wie insbesondere schwierige Bringungsverhältnisse oder die Notwendigkeit der Beseitigung minderproduktiver oder gefährdeter Bestände (§ 81 Abs. 1 lit. c und Abs. 3), vorliegen,
+- b) eine Bewilligung gemäß § 81 Abs. 1 lit. d erteilt worden ist,
+- c) ansonsten der Fortbestand des land- und forstwirtschaftlichen Betriebes gefährdet wäre oder
+- d) dies zur Errichtung einer energiewirtschaftlichen Leitungsanlage erforderlich ist
+und gegen den Großkahlhieb Bedenken aus den Gründen des Abs. 1 lit. a oder des § 16 Abs. 2 nicht bestehen. Für die Antragstellung gelten die Bestimmungen des § 87 sinngemäß.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12132216","since":"1976-01-01"} -->
+
+**B. Behördliche Überwachung der Fällungen**
+**Bewilligungspflichtige Fällungen**
+§ 85. (1) Einer Bewilligung der Behörde bedürfen
+- a) Kahlhiebe und diesen gleichzuhaltende Einzelstammentnahmen (Abs. 2) auf einer zusammenhängenden Fläche ab einer Größe von einem halben Hektar,
+- b) Kahlhiebe und diesen gleichzuhaltende Einzelstammentnahmen, wenn die vorgesehene Hiebsfläche, ohne Rücksicht auf Eigentumsgrenzen, unmittelbar an Kahlflächen oder an Flächen mit nicht gesicherter Verjüngung angrenzt und im Falle der Fällung die danach entstehende gesamte unbestockte Fläche oder die vorgesehene Hiebsfläche zusammen mit der nicht gesichert verjüngten Fläche ein halbes Hektar oder mehr als dieses betragen würde,
+- c) Fällungen in Wäldern, die wegen Übertretungen des Waldeigentümers (Abs. 3) einer besonderen, durch Bescheid der Behörde festgelegten behördlichen Überwachung bedürfen.
+(2) Einzelstammentnahmen sind Kahlhieben gleichzuhalten, wenn nach ihrer Ausführung weniger als sechs Zehntel der vollen Überschirmung zurückbleiben würde. Gesicherte Verjüngungen auf Teilflächen sind bei dieser Berechnung als voll überschirmt einzubeziehen.
+(3) Übertretungen im Sinne des Abs. 1 lit. c liegen vor, wenn der Waldeigentümer wegen
+- a) Waldverwüstung (§ 16),
+- b) wiederholten Verstoßes gegen § 13,
+- c) wiederholten Verstoßes gegen die im Abs. 1 vorgesehene Bewilligungspflicht oder gegen bescheidmäßig vorgeschriebene Bedingungen und Auflagen (§ 88 Abs. 4)
+rechtskräftig bestraft wurde und das Straferkenntnis nicht länger als fünf Jahre, gerechnet ab dem Beginn der beabsichtigten Fällung, zurückliegt.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12132217","since":"1976-01-01"} -->
+
+**Freie Fällungen**
+§ 86. (1) Freie Fällungen sind
+- a) Fällungen, nach deren Durchführung eine gesicherte Verjüngung zurückbleibt (Räumung),
+- b) Fällungen infolge höherer Gewalt, die sich aus der notwendigen Aufarbeitung von Schadhölzern einschließlich allfälliger Schlagfrontbegradigungen sowie der Durchführung behördlicher Aufträge ergeben,
+- c) Fällungen von Einzelstämmen und Baumgruppen auf Waldflächen, auf denen ein Bringungsrecht nach dem Güter- und Seilwegegrundsatzgesetz 1967, BGBl. Nr. 198, ohne Errichtung einer Bringungsanlage eingeräumt wird, in dem für die Bringung notwendigen Ausmaß,
+- d) alle sonstigen Fällungen, soweit auf sie nicht § 85 Abs. 1 anzuwenden ist.
+(2) Der Waldeigentümer hat Fällungen gemäß Abs. 1 lit. a und b, sofern diese ein halbes Hektar oder mehr umfassen, spätestens eine Woche vor deren Beginn der Behörde zu melden. § 87 Abs. 4 findet sinngemäß Anwendung.
+(3) Bei der Fällung und Aufarbeitung ist jede Beschädigung stehender Bäume und Jungbäume tunlichst zu vermeiden.
+(4) Die Bestimmungen über Beschränkungen von Fällungen in Schutz- und Bannwäldern sowie in der Kampfzone des Waldes bleiben unberührt.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR12132218","since":"1976-01-01"} -->
+
+**Fällungsantrag**
+§ 87. (1) Die Erteilung einer Fällungsbewilligung hat der Waldeigentümer zu beantragen. Steht das Verfügungsrecht über den Wald, der Gegenstand des Bewilligungsverfahrens ist, auf Grund einer Fruchtnießung nicht dem Waldeigentümer zu, so hat der danach Verfügungsberechtigte den Antrag zu stellen.
+(2) Neben den im Abs. 1 bezeichneten Personen steht das Recht zur Antragstellung auch sonstigen Verfügungsberechtigten zu, soweit die Ausübung ihrer Rechte Fällungen erforderlich macht.
+(3) Wird in den Fällen des Abs. 1 zweiter Satz oder des Abs. 2 das Recht zur Antragstellung ausgeübt, so kommt in den Verfahren hierüber dem Waldeigentümer Parteistellung zu.
+(4) Der Antrag hat die für seine Erledigung erforderlichen Angaben, wie über Hiebsort und -fläche, Zeitraum der Fällung, Holzmenge, zutreffendenfalls auch über den Käufer von Holz auf dem Stock oder den Schlägerungsunternehmer, zu enthalten.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12132219","since":"1976-01-01"} -->
+
+**Fällungsbewilligung**
+§ 88. (1) Die Fällungsbewilligung ist zu erteilen, wenn der beantragten Fällung Bestimmungen dieses Bundesgesetzes nicht entgegenstehen.
+(2) Hat der Antragsteller einer gemäß § 13 bestehenden Verpflichtung zur Wiederbewaldung wiederholt nicht entsprochen, so ist die beantragte Fällungsbewilligung jedenfalls solange zu versagen, bis er der Verpflichtung entsprochen hat.
+(3) Unbeschadet der Bestimmung des Abs. 2 ist bei Vorhandensein von Aufforstungsrückständen die Fällungsbewilligung jedenfalls mit der Auflage zu verbinden, daß die ausständige Wiederbewaldung innerhalb einer angemessenen Frist nachgeholt wird. § 13 Abs. 4 bis 6 findet Anwendung.
+(4) Die Bewilligung ist erforderlichenfalls unter Bedingungen und Auflagen zu erteilen, die geeignet sind, eine den Bestimmungen dieses Bundesgesetzes entsprechende Waldbehandlung zu gewährleisten (wie Vorschreibungen über die Wiederbewaldung oder über eine pflegliche Bringung des gefällten Holzes, die Anordnung von Forstschutzmaßnahmen oder der Auszeige der zur Fällung bewilligten Bestände oder Stämme durch ein Behördenorgan u. dgl.). Soweit die behördliche Auszeige vorgeschrieben wird, ist für diese der Waldhammer (§ 172 Abs. 7) zu verwenden.
+(5) Die Behörde hat dahin zu wirken, daß sonstige nach bundesrechtlichen Vorschriften erforderliche Amtshandlungen tunlichst zugleich mit den Amtshandlungen gemäß diesem Abschnitt vorgenommen werden.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12132220","since":"1976-01-01"} -->
+
+**Sicherheitsleistung**
+§ 89. (1) Bestehen begründete Zweifel an der Erfüllung der Pflicht zur Wiederbewaldung durch den Antragsteller, so ist eine den Kosten der Wiederbewaldung angemessene Sicherheitsleistung vorzuschreiben. Vor deren Erlag darf mit der Fällung nicht begonnen werden.
+(2) Die Sicherheitsleistung kann in der Hinterlegung von Bargeld, Staatsobligationen oder anderen für mündelsicher erklärten Wertpapieren oder Einlagebüchern inländischer Geldinstitute bei der Behörde, in der Begründung einer Höchstbetragshypothek oder in der unwiderrufbaren Erklärung eines Geldinstitutes bestehen, für den vorgeschriebenen Betrag als Bürge und Zahler gegenüber der Behörde zu haften.
+(3) Eine Sicherheitsleistung kann dem Antragsteller auch nachträglich vorgeschrieben werden, wenn die Frist für die Wiederbewaldung überschritten wurde. Dies gilt auch für Fällungen, die bewilligungsfrei sind.
+(4) Die Sicherheitsleistung ist dem Erleger nach Maßgabe der durchgeführten Wiederbewaldungsarbeiten auszufolgen; wurde eine Höchstbetragshypothek begründet, so ist eine Löschungsquittung auszustellen. Der Restbetrag ist nach ordnungsgemäßer Durchführung, spätestens aber nach gesicherter Aufforstung ohne Verzug freizugeben. Wurde die Sicherheitsleistung zur Deckung der Kosten einer Ersatzvornahme in Anspruch genommen, so hat die Behörde dem Erleger Rechnung zu legen und allenfalls nicht in Anspruch genommene Werte der Sicherheitsleistung auszufolgen.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12132221","since":"1976-01-01"} -->
+
+**Verpflichtung sonstiger Personen aus der Bewilligung**
+§ 90. (1) Wird einem Berechtigten gemäß § 87 Abs. 1 oder 2 die Fällungsbewilligung erteilt, so tritt dieser, unbeschadet allfälliger zivilrechtlicher Vereinbarungen, hinsichtlich der Rechte und der Verpflichtungen aus der Fällungsbewilligung an die Stelle des Waldeigentümers. Kommt der gemäß § 87 Abs. 1 Berechtigte den Verpflichtungen nicht nach, so hat für deren Erfüllung der Waldeigentümer Sorge zu tragen.
+(2) Schlägerungsunternehmer und Käufer von Holz auf dem Stock sind wie der Waldeigentümer für die Einhaltung der Bestimmungen über die Fällung und Bringung verantwortlich. Sie haben sich auch vor Beginn der Fällung zu unterrichten, ob und zutreffendenfalls unter welchen Bedingungen und Auflagen eine Fällungsbewilligung erteilt wurde.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12132222","since":"1976-01-01"} -->
+
+**Entscheidung über den Fällungsantrag**
+§ 91. (1) Die Behörde hat über den Fällungsantrag binnen sechs Wochen nach dessen Einlangen zu entscheiden. Trifft sie innerhalb dieser Frist keine Entscheidung, so darf der Antragsteller die beantragte Fällung unter Einhaltung der Bestimmungen dieses Bundesgesetzes durchführen.
+(2) Verhindern die Witterungsverhältnisse die Vornahme erforderlicher Erhebungen an Ort und Stelle, so darf die Behörde die sechswöchige Frist bis zum voraussichtlichen Wegfallen der Verhinderung verlängern. Hievon ist der Antragsteller durch Bescheid in Kenntnis zu setzen.
+(3) Werden im Verfahren zivilrechtliche Einwendungen vorgebracht, so hat die Behörde auf eine gütliche Einigung der Parteien hinzuwirken. Kommt eine solche nicht zustande, so hat die Behörde in ihrer Entscheidung über die forstrechtliche Zulässigkeit der Fällung die Parteien unter ausdrücklicher Anführung der durch den Bescheid nicht erledigten Einwendungen zur Austragung derselben auf den Zivilrechtsweg zu verweisen.
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR12132225","since":"1976-01-01"} -->
+
+**Genehmigung von Fällungsplänen**
+§ 94. (1) Der Fällungsplan ist zu genehmigen, wenn er den Bestimmungen dieses Bundesgesetzes entspricht. § 88 Abs. 4 findet Anwendung.
+(2) Bei Wäldern von Agrargemeinschaften und bei Gemeindegutswäldern ist vor Genehmigung die zuständige Behörde zu hören, sofern diese nicht den Plan selbst erstellt hat.
+(3) Der Waldeigentümer kann vor dem Ende der Laufzeit eines genehmigten Fällungsplanes einen umgearbeiteten, erforderlichenfalls einen neuen Plan der Behörde zur Genehmigung vorlegen. Für die Genehmigung ist Abs. 1 anzuwenden.
+(4) Der Waldeigentümer hat während der Laufzeit eines genehmigten Fällungsplanes Änderungen des Waldflächenausmaßes oder des Waldzustandes infolge höherer Gewalt anzuzeigen.
+(5) Ergibt sich auf Grund der angezeigten Änderung, daß die Durchführung der genehmigten Fällungen den Bestimmungen dieses Bundesgesetzes widerspricht, so hat die Behörde die Genehmigung insoweit zu widerrufen.
+(6) Für das Erlöschen der Geltungsdauer der Genehmigung gilt § 92 Abs. 2 sinngemäß.
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR12132226","since":"1976-01-01"} -->
+
+**C. Ermächtigung der Landesgesetzgebung**
+**Allgemeine Ermächtigung der Landesgesetzgebung**
+§ 95. (1) Die Landesgesetzgebung wird gemäß Art. 10 Abs. 2 B-VG ermächtigt,
+- a) die gemäß § 80 Abs. 3 festgelegte Obergrenze der Hiebsunreife von Hochwaldbeständen für bestimmte Gebiete des Landes auf 50 Jahre herab- oder bis auf 80 Jahre hinaufzusetzen, sofern nicht die Bestimmung des § 22 Abs. 4 lit. c Anwendung findet,
+- b) Fällungsanträge, die bis zu einem zu bestimmenden Zeitpunkt in Form einer Eintragung in ein von der Gemeinde zu führendes Verzeichnis eingebracht werden, als solche im Sinne des § 87 Abs. 4 gelten zu lassen,
+- c) die Geltungsdauer der Fällungsbewilligung bis auf ein Jahr herabzusetzen.
+(2) Wird gemäß Abs. 1 lit. a die Altersgrenze herab- oder hinaufgesetzt, so ist auf § 81 Abs. 4 entsprechend Bedacht zu nehmen.
+
+## § 96
+<!-- {"label":"§ 96","id":"NOR12132227","since":"1976-01-01"} -->
+
+**Sonderbestimmungen für Tirol, Vorarlberg und Oberösterreich**
+§ 96. (1) Die Landesgesetzgebung der Länder Tirol und Vorarlberg wird gemäß Art. 10 Abs. 2 B-VG ermächtigt,
+- a) das Ausmaß der freien Fällungen, ausgenommen jene, die durch § 86 Abs. 1 lit. c erfaßt sind, herabzusetzen,
+- b) alle Fällungen in den Gemeindevermögens- und unverteilten Agrargemeinschaftswäldern sowie in den Schutz- und Bannwäldern für bewilligungspflichtig zu erklären und
+- c) die forstlichen Nebennutzungen (wie Streugewinnung, Weide) näher zu regeln.
+(2) Die Landesgesetzgebung der Länder Tirol, Vorarlberg und Oberösterreich wird gemäß Art. 10 Abs. 2 B-VG ermächtigt,
+- a) den Aufgabenbereich der Forstaufsichtsorgane der Behörde, das sind die dieser zur Erfüllung ihrer behördlichen Aufgaben zugewiesenen Hilfsorgane, festzulegen,
+- b) soweit solche Organe mit forstwirtschaftlichen Aufgaben betraut sind, vorzuschreiben, daß sie einen mehrwöchigen Ausbildungskurs an einer forstlichen Lehranstalt oder an einer forstlichen Ausbildungsstätte mit Erfolg besucht haben müssen, und die Gestaltung dieses Kurses näher zu regeln.
+(3) Die Landesgesetzgebung der Länder Tirol und Vorarlberg wird überdies gemäß Art. 10 Abs. 2 B-VG ermächtigt, soweit für die Behandlung von im Abs. 1 bezeichneten Angelegenheiten in Gemeinden Forsttagsatzungskommissionen als Behörden erster Instanz eingerichtet sind, deren Aufgabenbereich und die Abkürzung des Instanzenzuges zu regeln.
+(4) Die Landesgesetzgebung der Länder Tirol und Vorarlberg wird schließlich für den Fall, daß sie die Einrichtung von Forstaufsichtsorganen vorsieht, gemäß Art. 10 Abs. 2 B-VG ermächtigt, festzulegen, daß in Forstaufsichtsgebieten die Bestimmungen des § 104 Abs. 1 bis 3 sowie die §§ 113 bis 116 keine Anwendung finden.
+(5) Die Bestimmungen des § 104 Abs. 1 bis 3 und der §§ 113 bis 116 bleiben unberührt, soweit sich aus Abs. 4 nicht anderes ergibt.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12132228","since":"1976-01-01"} -->
+
+**Sonderbestimmungen für Salzburg**
+§ 97. Die Landesgesetzgebung des Landes Salzburg wird gemäß Art. 10 Abs. 2 B-VG ermächtigt,
+- a) das Ausmaß der freien Fällungen, ausgenommen jene, die durch § 86 Abs. 1 lit. c erfaßt sind, herabzusetzen,
+- b) unbeschadet der Bestimmungen des § 94 alle Fällungen in einem den gewöhnlichen Haus- und Gutsbedarf übersteigenden Umfang für bewilligungspflichtig zu erklären und
+- c) die forstlichen Nebennutzungen (wie Streugewinnung, Waldweide) näher zu regeln.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12132229","since":"1976-01-01"} -->
+
+**VII. ABSCHNITT**
+**SCHUTZ VOR WILDBÄCHEN UND LAWINEN**
+**Anwendungsbereich und Weitergeltung bisheriger Vorschriften**
+§ 98. (1) Die Bestimmungen dieses Abschnittes sind auch auf Grundstücke anzuwenden, die nicht Wald im Sinne des § 1 sind.
+(2) Die Bestimmungen des Gesetzes vom 30. Juni 1884, RGBl. Nr. 117, betreffend Vorkehrungen zur unschädlichen Ableitung der Gebirgswässer, in der Fassung der Wasserrechtsnovelle 1959, BGBl. Nr. 54, bleiben, soweit die nachfolgenden Bestimmungen nicht anderes vorsehen, unberührt.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12132230","since":"1976-01-01"} -->
+
+**Begriffsbestimmungen; Festlegung der Einzugsgebiete**
+§ 99. (1) Ein Wildbach im Sinne dieses Bundesgesetzes ist ein dauernd oder zeitweise fließendes Gewässer, das durch rasch eintretende und nur kurze Zeit dauernde Anschwellungen Feststoffe aus seinem Einzugsgebiet oder aus seinem Bachbett in gefahrdrohendem Ausmaße entnimmt, diese mit sich führt und innerhalb oder außerhalb seines Bettes ablagert oder einem anderen Gewässer zuführt.
+(2) Unter einer Lawine im Sinne dieses Bundesgesetzes sind Schneemassen zu verstehen, die bei raschem Absturz auf steilen Hängen, Gräben u. ä., infolge der kinetischen Energie oder der von ihnen verursachten Luftdruckwelle oder durch ihre Ablagerung Gefahren oder Schäden verursachen können.
+(3) Das Einzugsgebiet eines Wildbaches im Sinne dieses Bundesgesetzes ist die Fläche des von diesem und seinen Zuflüssen entwässerten Niederschlagsgebietes sowie der Ablagerungsbereich des Wildbaches.
+(4) Das Einzugsgebiet einer Lawine im Sinne dieses Bundesgesetzes ist deren Nähr-, Abbruch- und Ablagerungsbereich sowie die Lawinenbahn.
+(5) Der Landeshauptmann hat auf Vorschlag der Dienststelle (§ 102 Abs. 1 lit. a) und nach Anhörung der Landwirtschaftskammer die Einzugsgebiete der Wildbäche und Lawinen durch Verordnung festzulegen.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR12132234","since":"1976-01-01"} -->
+
+**Verfahren, Zuständigkeit**
+§ 103. (1) Zur Durchführung von Verfahren gemäß diesem Abschnitt sind,
+- a) soweit auf diese die Bestimmungen des Gesetzes vom 30. Juni 1884, RGBl. Nr. 117, in der Fassung der Wasserrechtsnovelle 1959, BGBl. Nr. 54, anzuwenden sind, jene Behörden, die nach den Bestimmungen des Wasserrechtsgesetzes zur Behandlung des wasserrechtlichen Teiles eines Vorhabens zuständig sind,
+- b) soweit sie sich auf die Bestimmungen der §§ 99 bis 101 beziehen, die im § 170 Abs. 1 umschriebenen Behörden
+zuständig.
+(2) Ist ein forstrechtliches Verfahren gemäß diesem Abschnitt durchzuführen, so ist es tunlichst gleichzeitig mit dem wasserrechtlichen Verfahren durchzuführen.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR12132243","since":"1976-01-01"} -->
+
+**Recht auf Ausweisung von Personen aus dem Wald**
+**und auf Festnahme**
+§ 112. Das Forstschutzorgan ist berechtigt,
+- a) Personen aus dem Walde seines Dienstbereiches zu weisen, die eine Verwaltungsübertretung gemäß § 174 Abs. 4 begangen oder gegen die Bestimmungen des § 40 Abs. 1 verstoßen haben oder deren weiterer Aufenthalt begründeten Anlaß zur Besorgnis für den Schutz des Waldes, für die ordnungsgemäße Waldbewirtschaftung oder für die Sicherheit des Eigentums gibt,
+- b) in den Fällen des § 40 Abs. 1 und des § 174 Abs. 4 lit. a, letzter Satzteil, lit. b, c oder d die Nämlichkeit des Betretenen festzustellen und danach diesen bei der Behörde anzuzeigen,
+- c) in den im § 35 des Verwaltungsstrafgesetzes 1950 vorgesehenen Fällen eine Person zum Zwecke ihrer Vorführung vor die Behörde auch festzunehmen und, falls sich diese Person der Festnahme durch Flucht entzieht, sie auch über seinen Dienstbereich hinaus zu verfolgen und außerhalb desselben festzunehmen,
+- d) die im Besitze des Betretenen vorgefundenen Forstprodukte und Werkzeuge, die gewöhnlich zur Gewinnung oder Bringung der Forstprodukte verwendet werden, vorläufig zu beschlagnahmen und zu diesem Zwecke Behältnisse und Transportmittel zu durchsuchen.
+
+## § 113
+<!-- {"label":"§ 113","id":"NOR12132244","since":"1976-01-01"} -->
+
+**Pflicht zur Bestellung von Forstorganen**
+§ 113. (1) Eigentümer von Wäldern im Ausmaß von mindestens 500 ha, wenn diese eine wirtschaftliche Einheit, auch ohne räumlichen Zusammenhang, bilden (Pflichtbetrieb), haben leitende Forstorgane zu bestellen (Abs. 2) und diesen in den Fällen des Abs. 2 lit. b weitere Forstorgane (Abs. 3) zuzuteilen.
+(2) Der Verpflichtung gemäß Abs. 1 ist entsprochen, wenn für jeden Pflichtbetrieb
+- a) mit einer Waldfläche von weniger als 1800 ha ein Förster,
+- b) mit einer Waldfläche von mindestens 1800 ha ein Forstwirt als leitendes Forstorgan bestellt wird.
+(3) Der Verpflichtung gemäß Abs. 1 hinsichtlich der Zuteilung weiterer Forstorgane ist entsprochen, wenn für je weitere 1800 ha Wald ein Forstorgan zugeteilt ist und jedes vierte beigegebene Forstorgan ein Forstwirt ist. Bei der Ermittlung der Pflichtanzahl der zuzuteilenden Forstorgane sind Restflächen
+- a) unter 500 ha unberücksichtigt zu lassen,
+- b) von 500 ha bis 1000 ha dann unberücksichtigt zu lassen, wenn im Pflichtbetrieb ein Absolvent der Forstfachschule (Forstwart) beschäftigt ist,
+- c) über 1000 ha voll anzurechnen.
+(4) Auf die Pflichtanzahl gemäß Abs. 3 anzurechnen sind:
+- a) Forstassistenten und Forstadjunkten, wenn ihre Anzahl zu der der sonstigen Forstorgane in einem solchen Verhältnis steht, daß die den Vorschriften dieses Bundesgesetzes entsprechende fachliche Bewirtschaftung des Pflichtbetriebes gewährleistet ist,
+- b) die Forstorgane einer zentralen Forstverwaltung, wenn sie die im Außendienst stehenden Forstorgane in der Wirtschaftsführung oder im Betriebs- oder Forstschutzdienst maßgeblich entlasten.
+(5) Die Bestimmung des Abs. 1 findet auf Waldgrundstücke, die als Eisenbahnanlagen im Sinne des § 10 des Eisenbahngesetzes 1957, BGBl. Nr. 60, anzusehen sind, keine Anwendung.
+
+## § 114
+<!-- {"label":"§ 114","id":"NOR12132245","since":"1976-01-01"} -->
+
+**Besondere Fälle**
+§ 114. (1) Der Landeshauptmann hat auf gemeinsamen Antrag der beteiligten Waldeigentümer zu bewilligen, daß für mehrere Pflichtbetriebe ein gemeinsames leitendes Forstorgan bestellt werden kann, wenn die gesamte Waldfläche örtlich und verkehrsmäßig so liegt, daß eine gemeinsame Wirtschaftsführung in ordnungsgemäßer Form gewährleistet ist und die Voraussetzungen des § 116 Abs. 1 und 2 vorliegen. Die Waldflächen der Pflichtbetriebe sind für die Ermittlung der Pflichtanzahl der zuzuteilenden Forstorgane (§ 113 Abs. 3) zusammenzurechnen.
+(2) Der Verpflichtung gemäß § 113 Abs. 2 ist auch entsprochen, wenn ein Ziviltechniker für Forstwirtschaft, der die Voraussetzungen gemäß § 105 Abs. 1 lit. c erfüllt, mit der Wahrnehmung der Wirtschaftsführung beauftragt ist und die ihm insgesamt derart anvertraute Waldfläche nicht größer als 5000 ha ist, sofern dem Ziviltechniker bei Pflichtbetrieben gemäß § 113 Abs. 2 lit. a mindestens ein Forstwart und bei Pflichtbetrieben gemäß § 113 Abs. 2 lit. b mindestens ein Förster zugeteilt ist. Abs. 1 ist sinngemäß anzuwenden.
+(3) Der Landeshauptmann hat, wenn die Erfüllung der Aufgaben gemäß § 104 Abs. 3 hiedurch nicht gefährdet wird, zum Ausgleich von wirtschaftlichen Härten infolge ungünstiger Produktionsverhältnisse auf Antrag des Waldeigentümers die Pflichtanzahl bis zur Hälfte derselben zu vermindern. Hiebei hat als Richtlinie der Verminderung zu gelten, daß der auf die Forstbetriebsfläche entfallende Einheitswert (§ 46 des Bewertungsgesetzes 1955, BGBl. Nr. 148) des Pflichtbetriebes, der
+- a) auf einen Förster als leitendes Forstorgan (§ 113 Abs. 2 lit. a) entfällt, 1,500.000 S,
+- b) auf einen Forstwirt als leitendes Forstorgan (§ 113 Abs. 2 lit. b) entfällt, 4,000.000 S,
+- c) auf ein zugeteiltes Forstorgan (§ 113 Abs. 3) entfällt, 4,000.000 S
+nicht übersteigt. In den Fällen der lit. b ist unabhängig von der Höhe des Einheitswertes ein Förster zu bestellen.
+(4) Tritt in den gemäß § 46 des Bewertungsgesetzes 1955 vorgesehenen Feststellungen über den Einheitswert eine Änderung ein, so hat der Bundesminister für Land- und Forstwirtschaft die gemäß Abs. 3 lit. a bis c angeführten Beträge dieser Änderung entsprechend durch Verordnung anzupassen.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR12132246","since":"1976-01-01"} -->
+
+**Bestellungsvorgang**
+§ 115. (1) In Pflichtbetrieben hat der Waldeigentümer die gemäß den §§ 113 und 114 vorgesehenen Forstorgane binnen sechs Monaten, gerechnet ab dem Zeitpunkt des Entstehens der Verpflichtung, zu bestellen und diese Organe innerhalb eines Monats nach der Bestellung, jedenfalls aber drei Tage nach Dienstantritt, der Behörde zu melden. In der Meldung ist der zugewiesene Dienstbereich und dessen Ausmaß anzugeben.
+(2) Entspricht die Bestellung nicht den Voraussetzungen gemäß den §§ 113 und 114, so hat die Behörde durch Bescheid auszusprechen, daß die Meldung nicht zur Kenntnis genommen wird.
+(3) Die Behörde hat die sechsmonatige Frist auf Grund eines noch vor deren Ablauf eingebrachten Antrages des Waldeigentümers um ein halbes Jahr zu verlängern, wenn der Waldeigentümer nachzuweisen vermag, daß ihm eine Bestellung innerhalb der Frist gemäß Abs. 1 nicht möglich ist, weil entsprechende Forstorgane auf dem Arbeitsmarkt nicht zur Verfügung stehen.
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR12132247","since":"1976-01-01"} -->
+
+**Gemeinsame Bestimmungen für Forst- und Forstschutzorgane**
+§ 116. (1) Der Waldeigentümer hat vorzusorgen, daß
+- a) Forstorgane, zu deren Bestellung er verpflichtet ist, ihren Dienst in dem ihnen übertragenen Dienstbereich hauptberuflich ausüben, und
+- b) diese Forstorgane sowie die Forstschutzorgane innerhalb des Dienstbereiches oder in solcher Nähe desselben wohnen, daß der Dienstbereich leicht überwacht werden kann.
+(2) Die Behörde kann von der im Abs. 1 lit. b festgelegten Verpflichtung Ausnahmen bewilligen, wenn hiedurch keine wesentliche Beeinträchtigung des Dienstes zu befürchten ist.
+(3) Der Pflicht zur Bestellung ist auch dann entsprochen, wenn für die zu besetzende Stelle ein Forstorgan mit höherer Ausbildung bestellt wird als hiefür erforderlich ist.
+(4) Der Waldeigentümer kann auch sich selbst der Behörde als Forstorgan namhaft machen, wenn er den Bestellungserfordernissen Genüge leistet.
+(5) Der Waldeigentümer hat die Beendigung der Tätigkeit seiner Forstorgane (§ 104) oder Forstschutzorgane (§ 110) innerhalb eines Monates der Behörde mitzuteilen.
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR12132260","since":"1976-01-01"} -->
+
+**C. Forstliche Ausbildungsstätten**
+**Forstliche Ausbildungsstätten**
+§ 129. (1) Der Bundesminister für Land- und Forstwirtschaft hat namens des Bundes im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf den Bedarf Forstliche Ausbildungsstätten zu errichten und zu erhalten.
+(2) Die Anzahl und den Sitz der Forstlichen Ausbildungsstätten bestimmt der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung.
+(3) Den Forstlichen Ausbildungsstätten sind Internate anzugliedern. Ferner ist für jede Ausbildungsstätte die Möglichkeit zur Ausbildung im Walde und zur praktischen Erprobung von Arbeitsverfahren, Geräten und Maschinen sicherzustellen.
+
+## § 130
+<!-- {"label":"§ 130","id":"NOR12132261","since":"1976-01-01"} -->
+
+**Aufgabe der Forstlichen Ausbildungsstätten**
+§ 130. (1) Die Forstlichen Ausbildungsstätten haben die Aufgabe, die in der Forstwirtschaft Tätigen durch geeignete Veranstaltungen, wie Kurse, Vorträge und Vorführungen, weiterzubilden. Sie sind ferner ermächtigt, Forstschutzorgane auszubilden und an der Forstarbeiterausbildung mitzuwirken.
+(2) Die Forstlichen Ausbildungsstätten haben weiters die Aufgabe, die bei der praktischen Erprobung von forstlichen Arbeitsverfahren, Geräten und Maschinen gewonnenen Erkenntnisse weiterzugeben.
+
+## § 131
+<!-- {"label":"§ 131","id":"NOR12132262","since":"1976-01-01"} -->
+
+**Organisation**
+§ 131. (1) Die Forstlichen Ausbildungsstätten unterstehen dem Bundesminister für Land- und Forstwirtschaft und besitzen keine Rechtspersönlichkeit.
+(2) Die Forstliche Ausbildungsstätte ist von einem Direktor zu leiten, der Forstwirt sein muß. Diesem ist das erforderliche Fach- und Verwaltungspersonal beizugeben.
+(3) Der Direktor hat alljährlich rechtzeitig dem Bundesministerium für Land- und Forstwirtschaft sowohl ein Arbeitsprogramm für das kommende Jahr als auch einen Tätigkeitsbericht über das vorangegangene Jahr vorzulegen.
+(4) Die näheren Bestimmungen über das Arbeitsprogramm und den Betrieb der Forstlichen Ausbildungsstätte hat der Bundesminister für Land- und Forstwirtschaft festzulegen.
+
+## § 132
+<!-- {"label":"§ 132","id":"NOR12132263","since":"1976-01-01"} -->
+
+**Verordnungsermächtigung**
+§ 132. (1) Der Bundesminister für Land- und Forstwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung die Höhe
+- a) der Veranstaltungsbeiträge,
+- b) des Internatsbeitrages so, daß die laufenden Ausgaben für Verpflegung und Internatsbetrieb gedeckt sind, und
+- c) der Exkursions- und Lehrmittelbeiträge so, daß sie kostendeckend sind,
+festzusetzen. Die Beiträge fließen dem Bund zu.
+(2) Für alle Arbeiten, die zu Gunsten eines Dritten im Rahmen praktischer Übungen und Erprobungen durchgeführt werden, ist nach Maßgabe des entstandenen Nutzens ein angemessenes Entgelt zu vereinbaren. Eingehende Entgelte sind Einnahmen des Bundes.
+
+## § 133
+<!-- {"label":"§ 133","id":"NOR12132264","since":"1976-01-01"} -->
+
+**Kursbestätigung**
+§ 133. Kursteilnehmern ist auf Verlangen eine Bestätigung über die Art des besuchten Kurses und einen allfälligen Kurserfolg auszustellen.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR12132266","since":"1976-01-01"} -->
+
+IX. ABSCHNITT
+FORSTLICHE BUNDESVERSUCHSANSTALT
+Forstliche Bundesversuchsanstalt
+§ 135. Die Forstliche Bundesversuchsanstalt ist eine dem Bundesministerium für Land- und Forstwirtschaft unterstehende Bundesanstalt ohne Rechtspersönlichkeit. Sie hat ihren Sitz in Wien und ist zur fachwissenschaftlichen Bearbeitung und Lösung forstlicher Fragen berufen. Sie wird in diesem Abschnitt sowie im Abschnitt XI kurz Anstalt genannt.
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR12132267","since":"1976-01-01"} -->
+
+**Aufgaben der Anstalt**
+§ 136. (1) Die Anstalt hat die Aufgabe, durch Untersuchungen und Versuche auf fachwissenschaftlicher Grundlage sowie durch Vermittlung der Anwendbarkeit ihrer Untersuchungsergebnisse für die forstliche Praxis den forstlichen Belangen im allgemeinen und der Forstwirtschaft im besonderen zu dienen.
+(2) Zu den Aufgaben der Anstalt im Sinne des Abs. 1 zählen insbesondere:
+- a) Erhebungen aller Art über den Zustand und die Entwicklung des österreichischen Waldes;
+- b) die Feststellung der Ursachen von Forstschäden (wie durch Wild und Immissionen u. a.), allenfalls in Zusammenarbeit mit anderen an diesen Untersuchungen interessierten Stellen, sowie die Prüfung von Fragen der forstlichen Raumplanung und der Wildbach- und Lawinenverbauung;
+- c) die Prüfung von Geräten, Werkzeugen, Maschinen sowie von chemischen und anderen Mitteln, die für eine Verwendung in der Forstwirtschaft bestimmt sind, von forstlichem Vermehrungsgut, weiters von Arbeitsverfahren und Anwendungsmethoden auf ihre Eignung in der Forstwirtschaft, sowie die Ausstellung von Zeugnissen hierüber;
+- d) die Abgabe von Gutachten im Sinne des Abs. 1.
+(3) Die gemäß Abs. 2 lit. c auszustellenden Zeugnisse sind öffentliche Urkunden.
+(4) Bestimmungen dieses Bundesgesetzes oder anderer Bundesgesetze, bei deren Durchführung die Mitwirkung der Anstalt vorgesehen ist, bleiben unberührt.
+
+## § 138
+<!-- {"label":"§ 138","id":"NOR12132269","since":"1976-01-01"} -->
+
+**Tarif**
+§ 138. (1) Für die Inanspruchnahme der Tätigkeit der Anstalt ist unter Bedachtnahme auf den mit dieser Tätigkeit verbundenen Aufwand ein Entgelt nach Maßgabe eines Tarifs zu leisten. Die Einhebung eines Entgeltes hat zu unterbleiben, soweit an der Angelegenheit ein öffentliches Interesse im Sinne des § 141 in Verbindung mit § 1 Abs. 1 besteht, worüber im Zweifel auf Antrag der Bundesminister für Land- und Forstwirtschaft zu entscheiden hat.
+(2) Der Bundesminister für Land- und Forstwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen den Tarif durch Verordnung zu erlassen.
+(3) Die Entgelte sind Einnahmen des Bundes.
+
+## § 139
+<!-- {"label":"§ 139","id":"NOR12132270","since":"1976-01-01"} -->
+
+**Versuchsflächen**
+§ 139. (1) Im Zusammenhang mit der Durchführung von fachwissenschaftlichen Aufgaben, insbesondere zur Anlage von Versuchsreihen oder für Untersuchungen, ist die Anstalt mit Zustimmung des Bundesministeriums für Land- und Forstwirtschaft ermächtigt, Versuchsflächen oder Versuchsanlagen einzurichten und zu diesem Zwecke die notwendigen Vereinbarungen mit den Eigentümern der hiefür erforderlichen Grundstücke zu treffen, sofern geeignete bundeseigene Flächen nicht zur Verfügung stehen.
+(2) In den Vereinbarungen gemäß Abs. 1 sind die Art und Weise der Zusammenarbeit sowie die gegenseitig eingeräumten Befugnisse und Verpflichtungen festzulegen.
+
+## § 140
+<!-- {"label":"§ 140","id":"NOR12132271","since":"1976-01-01"} -->
+
+**Veröffentlichung der Forschungsergebnisse**
+§ 140. (1) Das Recht, die Forschungsergebnisse von Sachbearbeitern der Anstalt erstmalig zu veröffentlichen, steht ausschließlich der Anstalt namens des Bundes zu. Die Anstalt hat in der Veröffentlichung den Sachbearbeiter als Verfasser derselben zu bezeichnen.
+(2) Der Sachbearbeiter darf jedoch, wenn eine Veröffentlichung durch die Anstalt nicht beabsichtigt ist, das Ergebnis seiner Arbeiten mit Zustimmung des Direktors selbst veröffentlichen. Bei Veröffentlichung ist darauf hinzuweisen, daß die den Ergebnissen zugrunde liegenden Arbeiten an der Anstalt geleistet wurden. Der Sachbearbeiter hat zwei Exemplare der Veröffentlichung der Anstalt unentgeltlich zu überlassen.
+
+## § 141
+<!-- {"label":"§ 141","id":"NOR12132272","since":"1976-01-01"} -->
+
+X. ABSCHNITT
+FORSTLICHE FÖRDERUNG
+Geldmittel des Bundes
+§ 141. Aufgabe des Bundes nach diesem Bundesgesetz ist es, die Forstwirtschaft hinsichtlich ihrer im öffentlichen Interesse liegenden Wirkungen zu fördern.
+
+## § 144
+<!-- {"label":"§ 144","id":"NOR12132275","since":"1976-01-01"} -->
+
+**Förderungsvertrag**
+§ 144. (1) Im Förderungsvertrag ist der Förderungswerber insbesondere zu verpflichten,
+- a) die ordnungsgemäße Durchführung sowohl der erforderlichen vorbereitenden Arbeiten als auch der Förderungsmaßnahmen selbst sowie den Erfolg derselben nach Maßgabe der Bestimmungen dieses Bundesgesetzes zu sichern und den Zeitplan einzuhalten,
+- b) die Geldmittel unter Bedachtnahme auf die Grundsätze der Sparsamkeit, Zweckmäßigkeit und Wirtschaftlichkeit im Rahmen des § 143 Abs.4 widmungsgemäß zu verwenden,
+- c) einen erhaltenen Zuschuß umgehend zurückzuzahlen, wenn
+  - 1. er wesentliche Pflichten aus dem Förderungsvertrag aus seinem Verschulden nicht erfüllt,
+  - 2. er die Förderung erschlichen hat oder
+  - 3. eine Förderung nach § 143 Abs. 3 ausgeschlossen ist,
+wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit 3 vom Hundert über dem jeweils für Eskontierungen der Oesterreichischen Nationalbank geltenden Zinsfuß (Anm.: Basiszinssatz) pro Jahr zu verzinsen ist,
+- d) zur Überprüfung der Projektsabwicklung
+  - 1. erforderliche Auskünfte mündlich oder schriftlich zu erteilen,
+  - 2. in das geförderte Vorhaben betreffende Aufzeichnungen Einsicht nehmen zu lassen,
+  - 3. das Betreten von Grundstücken, Betriebsräumen oder Anlagen, auf die sich das geförderte Vorhaben bezieht, zu gestatten, und
+  - 4. nach Abschluß des geförderten Vorhabens umgehend einen Bericht zu erstatten, der insbesondere eine Übersicht über die durchgeführten Maßnahmen und deren Ergebnis sowie einen zahlenmäßig aufgeschlüsselten Nachweis über die das geförderte Projekt betreffenden Einnahmen und Ausgaben zu enthalten hat,
+- e) im Falle einer Veräußerung oder Verpachtung der Liegenschaft, auf die sich die Förderungsmaßnahme bezieht, die Vertragspflichten aus lit. a und b auf den Erwerber bzw. Pächter zu überbinden.
+(2) Im Förderungsvertrag ist der Zeitpunkt der Auszahlung der Zuschüsse so festzusetzen, daß sie nur insoweit und nicht eher vorzunehmen ist, als die Zuschüsse zur Leistung fälliger Zahlungen bei der Durchführung des Vorhabens benötigt werden. Frühere Auszahlungszeitpunkte dürfen vorgesehen werden, wenn dies aus Gründen notwendig erscheint, die sich aus der Eigenart des Vorhabens ergeben. Bei der Festlegung der Auszahlungszeitpunkte ist auf die Verfügbarkeit der erforderlichen Bundesmittel Bedacht zu nehmen.
+(3) Im Förderungsvertrag ist weiter die Möglichkeit vorzusehen, daß der Bund den Vertrag durch einseitige Erklärung insoweit auflöst, als
+- a) durch eine Änderung der wirtschaftlichen Verhältnisse des Förderungswerbers eine zweckentsprechende Durchführung der geförderten Maßnahme nicht mehr möglich ist oder
+- b) der Förderungswerber mit der Erfüllung seiner Pflichten in Verzug gerät, wobei sinngemäß die §§ 918 ff. ABGB anzuwenden sind.
+
+## § 145
+<!-- {"label":"§ 145","id":"NOR12132276","since":"1976-01-01"} -->
+
+**Richtlinien**
+§ 145. (1) Der Bundesminister für Land- und Forstwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen zu Einzelheiten der Förderung und der Durchführung der Förderungsmaßnahmen Richtlinien aufzustellen.
+(2) In den Richtlinien nach Abs. 1 ist insbesondere auch festzulegen, daß
+- a) Förderungsmaßnahmen, die sich auf die Erhaltung und Verbesserung einer gesunden Umwelt günstig auswirken, sowie
+- b) großflächigen Projekten oder Projekten, die die Gesamtsanierung eines Gebietes zum Gegenstand haben (Integralprojekte),
+besondere Bedeutung zukommt.
+(3) Weiters kann in den Richtlinien die Förderung von kleineren Einzelprojekten aus Gründen der Verwaltungsvereinfachung unter Wahrung der Beihilfensätze des § 146 in Bauschsätzen festgelegt werden.
+(4) Die Richtlinien sind dem Rechnungshof zur Kenntnis zu bringen und sodann im “Amtsblatt zur Wiener Zeitung” zu veröffentlichen.
+
+## § 146
+<!-- {"label":"§ 146","id":"NOR12132277","since":"1976-01-01"} -->
+
+**Höhe der Zuschüsse**
+§ 146. (1) Für Förderungsmaßnahmen gemäß § 142 Abs. 2 lit. a Z 1 und 2 beträgt die Beihilfe aus Bundesmitteln bis zu 60 vom Hundert der Projektskosten, wenn aus Landesmitteln die Hälfte der Bundesbeihilfe als Beihilfe gewährt wird. Ist der Förderungswerber eine Gebietskörperschaft, so kann die Beihilfe aus Landesmitteln so weit entfallen, als sich der Förderungswerber zu deren Übernahme verpflichtet.
+(2) Für Förderungsmaßnahmen gemäß § 142 Abs. 2 lit. a Z 3 beträgt die Beihilfe aus Bundesmitteln bis zu 40 vom Hundert der Projektskosten, wenn aus Mitteln anderer Gebietskörperschaften ein mindestens gleich hoher Beitrag als Beihilfe gewährt wird.
+(3) Für Förderungsmaßnahmen gemäß § 142 Abs. 2 lit. b beträgt die Beihilfe aus Bundesmitteln bis zu 45 vom Hundert der Projektskosten.
+(4) Bei Förderungsmaßnahmen gemäß § 142 Abs. 2 lit. c richtet sich der Beihilfensatz entsprechend dem jeweiligen Förderungszweck nach den Bestimmungen der Abs. 1. bis 3.
+(5) Für Förderungen durch Zinsenzuschüsse ist die Höhe der Darlehen mit bis zu 70 vom Hundert der Projektskosten beschränkt.
+(6) Für Förderungen durch Zinsenzuschüsse ist
+- a) die Höhe der Zinsenzuschüsse so zu bemessen, daß die verbleibenden Zinsen nicht weniger als
+  - 1. bei Maßnahmen gemäß § 142 Abs. 2 lit. b Z 1 nicht weniger als 15 vom Hundert,
+  - 2. bei Maßnahmen gemäß § 142 Abs. 2 lit. b Z 2 erster Halbsatz nicht weniger als 3 vom Hundert,
+  - 3. bei sonstigen Maßnahmen nicht weniger als 5 vom Hundert
+betragen und
+- b) die Laufzeit der Darlehen
+  - 1. in den Fällen der lit. a Z 1 und 2 15 Jahre und
+  - 2. in den Fällen der lit. a Z 3 fünf Jahre
+nicht übersteigt.
+
+## § 147
+<!-- {"label":"§ 147","id":"NOR12132278","since":"1976-01-01"} -->
+
+**Bundeszuschuß zur Waldbrandversicherung**
+§ 147. (1) Den österreichischen Versicherungsanstalten, die Waldbrandversicherungen durchführen, wird aus Bundesmitteln ein Zuschuß gewährt. Dieser ist ausschließlich zur Verbilligung der Waldbrandversicherungsprämien der Waldeigentümer als Versicherungsnehmer zu verwenden.
+(2) Der Zuschuß ist gleichmäßig für alle Versicherungsnehmer mit einem Hundertsatz der Waldbrandversicherungsprämien festzusetzen.
+(3) Der Bundesminister für Land- und Forstwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung
+- a) die Höhe des Hundertsatzes des Zuschusses und
+- b) die Einzelheiten der Durchführung des Verfahrens festzulegen.
+(4) Die Höhe des Zuschusses zu einzelnen Prämien ist in der Prämienabrechnung zahlenmäßig auszuweisen.
+(5) Gebietskörperschaften und deren Betriebe erhalten keine Prämienzuschüsse.
+(6) Die Überprüfung der widmungsgemäßen Verwendung der Zuschüsse obliegt dem Bundesminister für Land- und Forstwirtschaft. Die Versicherungsanstalten sind verpflichtet, die erforderlichen Auskünfte zu erteilen und in die bezüglichen Unterlagen Einsicht nehmen zu lassen.
+
+## § 148
+<!-- {"label":"§ 148","id":"NOR12132279","since":"1976-01-01"} -->
+
+**XI. ABSCHNITT**
+**FORSTSAAT- UND FORSTPFLANZGUT**
+**A. Allgemeines**
+**Anwendungsbereich**
+§ 148. (1) Dieser Abschnitt ist, nach Maßgabe des § 150, auf forstliches Vermehrungsgut (§ 149 Abs. 1), das in Verkehr gebracht wird, sowie auf das für solches Vermehrungsgut bestimmte Ausgangsmaterial (§ 149 Abs. 2) anzuwenden.
+(2) Die Bestimmung des Abs. 1 gilt nicht für forstliches Vermehrungsgut, das nachweislich
+- a) für wissenschaftliche Zwecke (wie für Versuche oder Züchtungsvorhaben) verwendet wird oder
+- b) für andere Zwecke als für solche der Waldkultur bestimmt ist.
+
+## § 150
+<!-- {"label":"§ 150","id":"NOR12132281","since":"1976-01-01"} -->
+
+**Forstliche Baumarten**
+§ 150. (1) Forstliche Baumarten, auf deren Vermehrungsgut und Ausgangsmaterial dieser Abschnitt anzuwenden ist, sind:
+- a) von den Baumarten, bei denen die generative Vermehrung die Regel ist, jene, die für die inländische Forstwirtschaft von Bedeutung sind und bei denen die Kenntnis der Herkunft für die richtige Auswahl des standortstauglichen Saat- und Pflanzgutes unerläßlich ist;
+- b) von den Baumarten, bei denen die vegetative Vermehrung die Regel ist, die Pappel.
+(2) Die Baumarten gemäß Abs. 1 lit. 1 hat der Bundesminister für Land- und Forstwirtschaft durch Verordnung festzustellen.
+
+## § 151
+<!-- {"label":"§ 151","id":"NOR12132282","since":"1976-01-01"} -->
+
+**Herkunftsgebiete**
+§ 151. (1) Der Bundesminister für Land- und Forstwirtschaft hat durch Verordnung das Bundesgebiet in Herkunftsgebiete einzuteilen und diese, soweit ein Bedarf hiezu gegeben ist, in Wuchsgebiete zusammenzufassen.
+(2) In der Verordnung gemäß Abs. 1 sind die Herkunftsgebiete unter Bedachtnahme auf die Klimaunterschiede in den einzelnen Höhenlagen in Höhengürtel unterzuteilen.
+
+## § 152
+<!-- {"label":"§ 152","id":"NOR12132283","since":"1976-01-01"} -->
+
+**Behandlung des Saatgutes**
+§ 152. (1) Saatgut aus anerkannten Beständen darf mit Saatgut aus nicht anerkannten Beständen nicht vermengt werden.
+(2) Saatgut aus anerkannten Beständen ist nach folgenden Merkmalen getrennt zu halten:
+- a) Gattung, Art, gegebenenfalls Unterart, und Sorte,
+- b) Anerkennungseinheit, gegebenenfalls Höhengürtel,
+- c) bodenständige oder nicht bodenständige Herkunft,
+- d) Reifejahr.
+(3) Der Landeshauptmann hat die Vermengung von Saatgut auf Antrag oder von Amts wegen zuzulassen, wenn verschiedene Anerkennungseinheiten des gleichen Herkunftsgebietes und Höhengürtels hinsichtlich ihrer genetischen oder morphologischen Eigenschaften als gleichwertig angesehen werden können. Über die Gleichwertigkeit hat der Antragsteller ein Gutachten der Anstalt beizubringen.
+
+## § 154
+<!-- {"label":"§ 154","id":"NOR12132285","since":"1976-01-01"} -->
+
+**Bezeichnung von Vermehrungsgut**
+§ 154. (1) Die Bezeichnung von Saatgut hat zu enthalten:
+- a) die Baumart und das Reifejahr sowie
+- b) das Anerkennungszeichen des Ausgangsmaterials.
+(2) Die Bezeichnung von Pflanzgut hat zu enthalten:
+- a) die Baumart und das Alter, dieses getrennt nach Sämlings- und Verschulalter, überdies
+- b) bei generativem Pflanzgut das Anerkennungszeichen des Ausgangsmaterials, und
+- c) bei Pappeln die Sorte und den Klon des Ausgangsmaterials sowie dessen Pappel-Anerkennungsnummer.
+(3) Für die Bezeichnung von eingeführtem Vermehrungsgut gilt § 164 Abs. 3.
+(4) Im geschäftlichen Verkehr mit Vermehrungsgut ist ein Lieferschein oder eine Rechnung beizuschließen. Diese Bestimmung gilt nicht für Warenproben. Die Vorschriften der Abs. 1 und 2 gelten für Lieferscheine und Rechnungen sinngemäß.
+
+## § 155
+<!-- {"label":"§ 155","id":"NOR12132286","since":"1976-01-01"} -->
+
+**Betriebsbücher**
+§ 155. (1) Die Inhaber der nachfolgend näher bezeichneten Forstsamen- und Forstpflanzenbetriebe haben folgende Betriebsbücher zu führen:
+- a) Klengbetrieb:
+ein Zapfenbuch über Eingang und Verarbeitung der Zapfen sowie ein Saatgutbuch über Ein- und Ausgang und Verwendung von Saatgut;
+- b) Forstgarten:
+ein Aussaatbuch über die Aussaat von Saatgut und über das erzeugte generative Pflanzgut und, soweit auch Pappeln erzeugt werden, ein Pappelbuch über Ein- und Ausgang und Verwendung von Pappelpflanzgut sowie ein Pflanzenbuch über Ein- und Ausgang und Verwendung von Pflanzgut;
+- c) Forstsamenhandlung:
+ein Saatgutbuch;
+- d) Forstpflanzenhandlung:
+ein Pflanzenbuch.
+(2) Die Betriebsbücher sind so zu führen, daß ein lückenloser Nachweis der Eingänge und Ausgänge, der Herkunft, der Verwendung und Verarbeitung des Saat- und Pflanzgutes jederzeit möglich ist. Sie sind durch mindestens fünf Jahre, gerechnet ab der letzten Eintragung, aufzubewahren.
+(3) Inhaber von Forstgärten haben überdies Lagepläne über die für die Heranzucht von Forstpflanzgut bestimmten Forstgartenflächen (Quartiere) anzufertigen. Diesen Plänen muß jeweils entnommen werden können, mit welchem Pflanzgut die einzelnen Quartiere besetzt sind.
+
+## § 156
+<!-- {"label":"§ 156","id":"NOR12132287","since":"1976-01-01"} -->
+
+**Überwachung**
+§ 156. (1) Der Bundesminister für Land- und Forstwirtschaft hat die Ein- und Ausfuhr, der Landeshauptmann die Betriebe, die Saatgut oder Vermehrungsgut von Pappel erzeugen oder damit handeln, überwachen zu lassen.
+(2) Der Landeshauptmann hat sich, sofern bei Durchführung der Überwachung die Abgabe von Gutachten erforderlich ist, der Anstalt zu bedienen.
+(3) Die Überwachungsorgane dürfen in Ausübung ihres Amtes Erzeugungs- und Lagerstätten, Sammelstellen, Betriebs- und Geschäftsräume der Ernteunternehmer, Forstsamen- und Forstpflanzenbetriebe sowie Transportmittel betreten, soweit dies zur Überwachung der Einhaltung der Bestimmungen dieses Abschnittes notwendig ist. Der Betriebsinhaber oder sein Vertreter ist spätestens beim Betreten des Betriebes zu verständigen. Er ist berechtigt, bei der Überwachungstätigkeit anwesend zu sein. Auf Verlangen ist ihm Auskunft über Art und Ergebnis der Überwachungstätigkeit zu geben. Die Betriebsinhaber oder deren Beauftragte sind verpflichtet, den Überwachungsorganen auf deren Verlangen das Betreten zu gestatten, ihnen Einsicht in die einschlägigen Aufzeichnungen des Betriebes zu gewähren und geforderte Auskünfte zu erteilen sowie ihren Anordnungen bezüglich Bereitstellung der zu überprüfenden Ware Folge zu leisten.
+(4) Wurden bei einer Nachschau Zuwiderhandlungen gegen die Bestimmungen dieses Abschnittes festgestellt, so sind, abgesehen von etwaigen Straffolgen (§ 174), sämtliche Kosten der Nachschau vom Betriebsinhaber zu tragen.
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR12132289","since":"1976-01-01"} -->
+
+**Ernte in anerkannten Beständen**
+§ 158. (1) Der Ernteunternehmer hat
+- a) den beabsichtigten Beginn der Ernte tunlichst einen Monat vorher und deren tatsächlichen Beginn drei Werktage vorher der Bezirksverwaltungsbehörde anzuzeigen,
+- b) für die Errichtung von Sammelstellen, in denen für die ordnungsgemäße Lagerung und Weiterleitung des Saatgutes an die Verarbeitungsstelle bestimmte Einrichtungen vorhanden sein müssen, vorzusorgen,
+- c) für jede Sammelstelle eine für die ordnungsgemäße Sammeltätigkeit und Ablieferung des Saatgutes verantwortliche Person zu bestellen,
+- d) schriftliche Unterlagen über die nach Baumarten und Anerkennungseinheiten gegliederte Erfassung der Ernteergebnisse zu führen und diese der Bezirksverwaltungsbehörde zur Einsichtnahme bereitzustellen und
+- e) von jeder Anerkennungseinheit eine der durchschnittlichen Saatgutbeschaffenheit entsprechende Probe an die Anstalt einzusenden.
+(2) Die Ernte unterliegt der Aufsicht der Behörde. Diese hat, wenn sie sich von der Einhaltung der Bestimmungen des § 152 Abs. 1 und 2 und des § 154 Abs. 1 durch den Ernteunternehmer überzeugt hat, über die erzielten Erntemengen eine Bescheinigung (Begleitschein) auszustellen.
+
+## § 160
+<!-- {"label":"§ 160","id":"NOR12132291","since":"1976-01-01"} -->
+
+**Anerkennung von generativem Pflanzgut**
+§ 160. (1) Der Inhaber eines Forstgartens hat die Anerkennung von generativem Pflanzgut spätestens vier Wochen vor dessen Aushub bei der Behörde zu beantragen.
+(2) Die Behörde hat generatives Pflanzgut mit Bescheid anzuerkennen, wenn
+- a) zur Aussaat anerkanntes Saatgut verwendet wurde,
+- b) das Pflanzgut bei der Aufzucht gemäß § 152 Abs. 2 getrennt gehalten wurde und
+- c) die Pflanzen gesund, von guter Wuchsform und Bewurzelung sind.
+(3) Die Behörde hat Wildlinge von Tanne und Rotbuche mit Bescheid anzuerkennen, wenn sie aus anerkannten Beständen stammen und die Erfordernisse gemäß Abs. 2 lit.c gegeben sind. § 158 Abs. 2 findet sinngemäß Anwendung.
+(4) Anläßlich der ersten Anerkennung hat die Behörde dem Forstgarten eine Nummer zuzuteilen (Forstgartennummer).
+(5) Anerkanntes generatives Pflanzgut darf mit solchem aus einem anderen Herkunftsgebiet oder Höhengürtel, mit nicht anerkanntem oder mit vegetativem Pflanzgut oder mit Pflanzgut verschiedenen Ursprungs oder Alters nicht vermengt werden. § 152 Abs. 3 findet sinngemäß Anwendung.
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR12132292","since":"1976-01-01"} -->
+
+**Anerkennung des Ausgangsmaterials von vegetativem Pflanzgut (Pappel)**
+§ 161. (1) Der Eigentümer von Ausgangsmaterial der Pappel hat dessen Anerkennung beim Landeshauptmann zu beantragen. Im Antrag sind die Sorte, die örtliche Lage und das Alter der beantragten Ausgangspflanzen anzugeben. Dem Antrag ist eine örtliche Lageskizze beizuschließen.
+(2) Über den Anerkennungsantrag entscheidet der Landeshauptmann. Dieser hat vor der Entscheidung die Anstalt zur Abgabe eines Gutachtens, dem eine örtliche Besichtigung voranzugehen hat, beizuziehen. Die Besichtigung kann entfallen, sofern geeignete Angaben zur Beurteilung des Ausgangsmaterials der Anstalt zur Verfügung stehen.
+(3) Der Landeshauptmann hat Ausgangsmaterial der Pappel anzuerkennen, wenn dieses gesund, sortenrein und für die Weiterzucht wertvoll befunden wurde.
+(4) Im Anerkennungsbescheid hat der Landeshauptmann für das Ausgangsmaterial, getrennt nach Pappelsorten, eine Nummer zuzuweisen (Pappel-Anerkennungsnummer). § 157 Abs. 6 zweiter und dritter Satz ist sinngemäß anzuwenden.
+
+## § 163
+<!-- {"label":"§ 163","id":"NOR12132294","since":"1976-01-01"} -->
+
+**C. Ein- und Ausfuhr von Vermehrungsgut**
+**Einfuhrbewilligung**
+§ 163. (1) Unbeschadet einer nach anderen Gesetzen allenfalls erforderlichen Bewilligung oder Genehmigung darf Vermehrungsgut nur mit Bewilligung des Bundesministers für Land- und Forstwirtschaft über die Grenze des österreichischen Zollgebietes eingeführt werden (Einfuhrbewilligung).
+(2) Eine Einfuhrbewilligung darf für Saatgut und generatives Pflanzgut nur erteilt werden, wenn
+- a) von einer nach den Vorschriften des Herkunftsstaates hiezu ermächtigten Stelle bestätigt wird, daß es aus dem angegebenen Herkunftsgebiet oder -ort und aus amtlich zugelassenen Beständen stammt und unter behördlicher Überwachung gewonnen wurde (Herkunftszeugnis) und
+- b) es hinsichtlich der angegebenen Herkunft, bei Pflanzgut auch hinsichtlich der Wuchsform, für den Anbau im Bundesgebiet oder in bestimmten Gebieten hievon geeignet ist. Über diese Eignung hat das Bundesministerium für Land- und Forstwirtschaft ein Gutachten der Anstalt einzuholen.
+(3) Für Pappel darf die Einfuhrbewilligung nur erteilt werden, wenn von einer der im Abs. 2 lit. a angeführten Stellen bestätigt wird, daß die Pappel einer Sorte gemäß § 161 Abs. 4 zugehört und unter behördlicher Überwachung gewonnen wurde (Sortenbescheinigung).
+(4) Keiner Einfuhrbewilligung bedarf die Einfuhr von
+- a) Pflanzgut und Pflanzenteilen von weniger als 500 Stück oder von Saatgut bis 250 g oder von Zapfen bis 10 kg oder
+- b) Saatgut und Pflanzgut, solange es nicht nach den zollrechtlichen Vorschriften in den freien Verkehr verbracht oder darüber entgegen den zollrechtlichen Vorschriften oder in einem Vormerkverkehr so verfügt wird, als wäre es im freien Verkehr.
+(5) Wildlinge von Tanne und Rotbuche sind zur Einfuhr nicht zugelassen.
+(6) Wenn Vermehrungsgut im Eingangsvormerkverkehr im Sinne der zollrechtlichen Vorschriften eingebracht wird, hat der Vormerknehmer im Sinne der zollrechtlichen Vorschriften die Einfuhr und Wiederausfuhr der Anstalt bekanntzugeben.
+
+## § 165
+<!-- {"label":"§ 165","id":"NOR12132296","since":"1976-01-01"} -->
+
+**Einfuhrkontrolle von Saatgut**
+§ 165. (1) Die Einfuhrbewilligung ist Voraussetzung für die Abfertigung von Saatgut zum freien Verkehr.
+(2) Der Verfügungsberechtigte hat unter Aufsicht des Zollorgans eine Probe des Saatgutes zu entnehmen und diese nach zollamtlicher Sicherung der Nämlichkeit zur Untersuchung an die Anstalt einzusenden.
+(3) Saatgut darf erst in Verkehr gesetzt werden, wenn die Anstalt binnen drei Werktagen nach Einlangen der Probe dagegen keinen Einwand erhebt.
+
+## § 166
+<!-- {"label":"§ 166","id":"NOR12132297","since":"1976-01-01"} -->
+
+**Einfuhrkontrolle von Pflanzgut**
+§ 166. (1) Die fachliche Kontrolle von eingeführtem Pflanzgut hat der forsttechnische Dienst der Behörde (Kontrollorgan) durchzuführen.
+(2) Der Inhaber der Einfuhrbewilligung hat nach deren Erhalt die nach dem jeweiligen Ort der zollamtlichen Abfertigung der Sendung zuständige Behörde
+- a) vom voraussichtlichen Eintreffen der Sendung am Bestimmungsort mindestens eine Woche vor diesem Zeitpunkt und
+- b) vom Einlangen der Sendung am Bestimmungsort spätestens einen Werktag vorher auf kürzestem Wege
+zu verständigen.
+(3) Das Kontrollorgan hat sich nach Eintreffen der Sendung unverzüglich an den Ort der zollamtlichen Abfertigung zu begeben und bei dieser anwesend zu sein.
+(4) Das Kontrollorgan hat vorerst zu prüfen, ob zu der Sendung die Einfuhrbewilligung und das Herkunftszeugnis sowie – bei Pappeln – die Sortenbescheinigung vorliegen.
+(5) Liegen die Unterlagen gemäß Abs. 4 vor, so hat das Kontrollorgan zu prüfen, ob das einzuführende Pflanzgut
+- a) mit den Angaben in der Einfuhrbewilligung und dem Herkunftszeugnis (Sortenbescheinigung) übereinstimmt,
+- b) entsprechend den Bestimmungen der §§ 153 und 154 verpackt und gekennzeichnet ist,
+- c) innerhalb der Sendung gemäß den Bestimmungen dieses Abschnittes getrennt gehalten ist,
+- d) den in der Einfuhrbewilligung allenfalls vorgeschriebenen Bedingungen oder Auflagen entspricht und
+- e) gesund, von guter Wuchsform und Bewurzelung ist.
+(6) Ist das Kontrollorgan außerstande, die Untersuchung ohne Hilfeleistung durch andere Personen durchzuführen und hat der Empfänger für die Hilfeleistung nicht vorgesorgt, so hat, wenn auch das Verkehrsunternehmen außerstande ist, diese Hilfe zu leisten oder eine solche Hilfeleistung ablehnt, das Kontrollorgan die Durchführung der Kontrolle zu verweigern.
+(7) Bei einwandfreiem Ergebnis der Untersuchung hat das Kontrollorgan hierüber eine Bescheinigung auszustellen (Freigabeschein), andernfalls hat es das Bundesministerium für Land- und Forstwirtschaft unter Angabe der festgestellten Mängel unverzüglich zu verständigen. Der Bundesminister für Land- und Forstwirtschaft hat über die Zulässigkeit der Einfuhr durch Bescheid zu entscheiden.
+(8) Der Freigabeschein oder der Bescheid des Bundesministers für Land- und Forstwirtschaft über die Zulässigkeit der Einfuhr ist Voraussetzung für die Abfertigung von Pflanzgut zum freien Verkehr durch das Zollamt.
+
+## § 167
+<!-- {"label":"§ 167","id":"NOR12132298","since":"1976-01-01"} -->
+
+**Behandlung von Vermehrungsgut, das zur Einfuhr**
+**nicht zugelassen ist**
+§ 167. Darf das Vermehrungsgut im Inland nicht in Verkehr gesetzt werden, ist der Verfügungsberechtigte verpflichtet, die Sendung wieder über die Grenze zu bringen. Ist dies nicht möglich oder lehnt der Verfügungsberechtigte die Rücksendung ab, so hat das Bundesministerium für Land- und Forstwirtschaft die Sendung als verfallen zu erklären und, sofern eine den Vorschriften dieses Bundesgesetzes entsprechende Verwertung nicht möglich ist, auf Kosten des Verfügungsberechtigten vernichten zu lassen.
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR12132299","since":"1976-01-01"} -->
+
+**Kontrollgebühren**
+§ 168. (1) Für die Durchführung der Einfuhrkontrolle gemäß § 166 hat der Inhaber der Einfuhrbewilligung eine Gebühr (Kontrollgebühr) zu entrichten.
+(2) Die Höhe der Kontrollgebühren hat der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen. Die Kontrollgebühren sind nach Art und Dauer der Amtshandlung, dem Arbeitsaufwand sowie der Menge und Art der Einfuhrsendung, zu bemessen.
+(3) Die Kontrollgebühren sind Einnahmen des Bundes.
+(4) Die Höhe der Kontrollgebühr ist dem Inhaber der Einfuhrbewilligung vom Kontrollorgan schriftlich bekanntzugeben. Der Inhaber der Einfuhrbewilligung hat die Kontrollgebühr binnen einer Woche an das Bundesministerium für Land- und Forstwirtschaft einzuzahlen. Auf Verlangen des Inhabers der Einfuhrbewilligung hat der Bundesminister für Land- und Forstwirtschaft über die Höhe der Gebühr einen Bescheid zu erlassen.
+(5) Für das Verfahren in Angelegenheiten der Kontrollgebühren gelten die Bestimmungen der Verwaltungsverfahrensgesetze.
+
+## § 169
+<!-- {"label":"§ 169","id":"NOR12132300","since":"1976-01-01"} -->
+
+**Ausfuhrzeugnisse**
+§ 169. (1) Reichen die für den Inlandsverkehr vorgesehenen Begleitpapiere für Vermehrungsgut für die Zulassung zur Ausfuhr in ein bestimmtes Land nicht aus, so kann die Ausstellung eines Ausfuhrzeugnisses beantragt werden. Das Ausfuhrzeugnis hat die Anstalt auszustellen.
+(2) Sofern im Sinne des Abs. 1 Bedarf danach besteht, hat der Bundesminister für Land- und Forstwirtschaft unter Bedachtnahme auf die Anforderungen des Einfuhrstaates nähere Vorschriften über die Form, den wesentlichen Inhalt und die Gültigkeitsdauer des Ausfuhrzeugnisses sowie über die sonstigen Erfordernisse im Sinne dieses Abschnittes durch Verordnung zu erlassen.
+
+## § 173
+<!-- {"label":"§ 173","id":"NOR12132304","since":"1976-01-01"} -->
+
+**Sachverständigentätigkeit der Behörden**
+§ 173. (1) Die Behörden haben forstfachliche Gutachten in Angelegenheiten, die in diesem Bundesgesetz behandelt sind, von Amts wegen oder auf Antrag zu erstatten.
+(2) Die Behörde hat auf Antrag des Waldeigentümers insbesondere
+- a) Art und Ausmaß von Fällungen infolge höherer Gewalt zu bescheinigen,
+- b) festzustellen, ob vorgesehene Fällungen insgesamt und unabhängig von ihrer Bewilligungspflicht der nachhaltigen Leistungsfähigkeit des Waldes, gemessen am Holzvorrat, entsprechen, und
+- c) das Ausmaß jener Flächen seines Betriebes festzustellen, die Wald im Sinne des § 1 Abs. 1 sind,
+sofern der Waldeigentümer den zu begutachtenden Sachverhalt nachzuweisen imstande ist und den Antrag so rechtzeitig stellt, daß der Sachverhalt innerhalb der zur Verfügung stehenden Zeit überprüft werden kann. In den Fällen gemäß lit. a und b kommt das Antragsrecht auch dem Fruchtgenußberechtigten zu.
+(3) Soweit sich Gutachten gemäß Abs. 2 auf einzelne Betriebe beziehen, dürfen sie nur dem Antragsteller übermittelt werden. § 172 Abs. 5 findet Anwendung.
+(4) Die Behörde kann die Abgabe von Gutachten gemäß Abs. 2, für die umfangreiche Erhebungen erforderlich wären oder für die ausreichende Unterlagen nicht beigebracht werden, ablehnen.
+
+## § 175
+<!-- {"label":"§ 175","id":"NOR12132306","since":"1976-01-01"} -->
+
+**Verjährung**
+§ 175. Die Verfolgung einer Person wegen Übertretung dieses Bundesgesetzes oder der hiezu gemäß Art. 10 Abs. 2 B-VG erlassenen Landesausführungsgesetze ist unzulässig, wenn gegen sie binnen einem Jahr von der Behörde keine Verfolgungshandlung vorgenommen worden ist.
+
+## § 176
+<!-- {"label":"§ 176","id":"NOR12132307","since":"1976-01-01"} -->
+
+**Allgemeine Haftungsbestimmungen**
+§ 176. (1) Wer sich im Wald abseits von öffentlichen Straßen und Wegen aufhält, hat selbst auf alle ihm durch den Wald, im besonderen auch durch die Waldbewirtschaftung drohenden Gefahren zu achten.
+(2) Den Waldeigentümer und dessen Leute sowie sonstige an der Waldbewirtschaftung mitwirkende Personen (wie Nutznießer, Einforstungs- oder Bringungsberechtigte, Schlägerungs- oder Bringungsunternehmer) und deren Leute trifft, vorbehaltlich des Abs. 4 oder des Bestehens eines besonderen Rechtsgrundes, keine Pflicht zur Abwendung der Gefahr von Schäden, die abseits von öffentlichen Straßen und Wegen durch den Zustand des Waldes entstehen könnten; sie sind insbesondere nicht verpflichtet, den Zustand des Waldbodens und dessen Bewuchses so zu ändern, daß dadurch solche Gefahren abgewendet oder vermindert werden.
+(3) Wird im Zusammenhang mit Arbeiten im Zuge der Waldbewirtschaftung ein an diesen nicht beteiligter Mensch getötet, an seinem Körper oder an seiner Gesundheit verletzt oder eine ihm gehörige Sache beschädigt, so haftet der Waldeigentümer oder eine sonstige, an der Waldbewirtschaftung mitwirkende Person für den Ersatz des Schadens, sofern sie oder einer ihrer Leute den Schaden vorsätzlich oder grob fahrlässig verschuldet haben. Ist der Schaden durch Leute des Haftpflichtigen verschuldet worden, so haften auch sie nur bei Vorsatz oder bei grober Fahrlässigkeit. Entsteht der Schaden in einer gesperrten Fläche, so wird nur für Vorsatz gehaftet. Das Eisenbahn- und Kraftfahrzeughaftpflichtgesetz, BGBl. Nr. 48/1959, bleibt unberührt.
+(4) Für die Haftung für den Zustand einer Forststraße oder eines sonstigen Weges im Wald gilt § 1319a ABGB; zu der dort vorgeschriebenen Vermeidung von Gefahren durch den mangelhaften Zustand eines Weges sind der Waldeigentümer und sonstige an der Waldbewirtschaftung mitwirkende Personen jedoch nur bei Forststraßen verpflichtet sowie bei jenen sonstigen Wegen, die der Waldeigentümer durch eine entsprechende Kennzeichnung der Benützung durch die Allgemeinheit ausdrücklich gewidmet hat. Wird ein Schaden auf Wegen durch den Zustand des danebenliegenden Waldes verursacht, so haften der Waldeigentümer, sonstige an der Waldbewirtschaftung mitwirkende Personen und deren Leute keinesfalls strenger als der Wegehalter.
+
+## § 177
+<!-- {"label":"§ 177","id":"NOR12132308","since":"1976-01-01"} -->
+
+**Holzankauf in Bausch und Bogen**
+§ 177. (1) Verträge mit Waldeigentümern über Holzankauf in Bausch und Bogen (Überhappsverträge) im Hochwald sind verboten.
+(2) Entgegen dem Verbot des Abs. 1 geschlossene Verträge sind rechtsunwirksam.
+
+## § 178
+<!-- {"label":"§ 178","id":"NOR12132309","since":"1976-01-01"} -->
+
+**Befreiung von Bundesverwaltungsabgaben**
+§ 178. Schriften und Amtshandlungen nach diesem Bundesgesetz sind von den Bundesverwaltungsabgaben befreit.
+
+## § 180
+<!-- {"label":"§ 180","id":"NOR12132311","since":"1976-01-01"} -->
+
+**Außerkrafttreten von Vorschriften**
+§ 180. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
+- 1. mit Wirksamkeit für das gesamte Bundesgebiet
+  - a) die §§ 1 bis 21 des Forstgesetzes aus dem Jahre 1852, RGBl. Nr. 250,
+  - b) das Forstrechts-Bereinigungsgesetz, BGBl. Nr. 222/1962, in der Fassung BGBl. Nr. 372/1971, vorbehaltlich der Regelung des § 184 Z 7 Abs. 3,
+  - c) das Forstsaatgutgesetz, BGBl. Nr. 114/1960,
+  - d) der § 18 Abs. 1 und 2 des Güter- und Seilwege-Grundsatzgesetzes 1967, BGBl. Nr. 198,
+  - e) das Bundesgesetz zur Verbesserung der Schutz- und Erholungswirkungen des Waldes, BGBl. Nr. 371/1971;
+- 2. mit Wirksamkeit jeweils für das betreffende Bundesland folgende Vorschriften, soweit sie noch gelten:
+  - a) für die Bundesländer Niederösterreich, Wien und Burgenland:
+das Gesetz vom 13. Juni 1922, LGBl. für Niederösterreich Nr. 251, betreffend Maßnahmen zum Schutze des Waldes;
+  - b) für das Bundesland Kärnten:
+das Gesetz vom 28. Juli 1911, LGBl. für Kärnten Nr. 30/1912, gültig für das Herzogtum Kärnten, betreffend einige forst- und wasserpolizeiliche Maßnahmen;
+  - c) für das Bundesland Oberösterreich:
+das Gesetz vom 21. Februar 1924, LGBl. für Oberösterreich Nr. 36, betreffend forst- und wasserpolizeiliche Maßnahmen zur Pflege der Gewässer und Einschränkung von Hochwasserschäden;
+  - d) für das Bundesland Salzburg:
+das Gesetz vom 7. August 1895, LGBl. für Salzburg Nr. 28, betreffend einige forst- und wasserpolizeiliche Maßnahmen, und das Gesetz vom 11. Dezember 1899, LGBl. für Salzburg Nr. 3/1900, wirksam für das Herzogtum Salzburg, betreffend einige Maßregeln zum Schutz der Wälder;
+  - e) für das Bundesland Steiermark:
+das Walderhaltungsgesetz, LGBl. für Steiermark Nr. 348/1921, in der Fassung LGBl. Nr. 62/1923.
+(2) Nach Ablauf von zwei Jahren, gerechnet ab dem Tage des Inkrafttretens dieses Bundesgesetzes, treten die folgenden Vorschriften, soweit sie in Gesetzgebung und Vollziehung in die Zuständigkeit des Bundes fallen, außer Kraft:
+- a) für das Bundesland Burgenland:
+der ung. G. A. XIX.: 1898 über die staatliche Verwaltung der Gemeinde- sowie einige andere Forste, ferner über die Regelung über die Bewirtschaftung der ungeteilten Besitze der Kompossessorate und gewesenen Urbarialisten befindlichen gemeinsam benützten Forste und kahlen Flächen, und die Bestimmungen des Gesetzes vom 5. November 1924, LGBl. für das Burgenland Nr. 11/1925, betreffend die Verpflichtung der Waldbesitzer zur Anstellung von Forstpersonal;
+- b) für das Bundesland Tirol:
+die Provisorische Waldordnung für Tirol und Vorarlberg, II. Teil. Provinzialgesetzsammlung von Tirol und Vorarlberg für das Jahr 1839, S. 621, das Gesetz vom 5. Juni 1897, LGBl. für Tirol Nr. 21, betreffend die Anmeldung und Auszeige der Waldnutzungen aus den unverteilten Gemeinde-, Lokal-, Stiftungs- und Interessentschafts-Waldungen sowie aus den Teil- und Privatwäldern, und das Gesetz vom 29. März 1886, LGBl. für Tirol und Vorarlberg Nr. 2, betreffend die Bestrafung gemeingefährlicher Übertretungen;
+- c) für das Bundesland Vorarlberg:
+das Gesetz vom April 1912, LGBl. für Tirol und Vorarlberg Nr. 48/1914, wirksam für das Land Vorarlberg, betreffend einige forst- und wasserpolizeiliche Maßnahmen, in der Fassung des Gesetzes vom 11. Juli 1921, LGBl. Nr. 102, und das Waldaufsichtsgesetz, LGBl. für Vorarlberg Nr. 110/1921, in der Fassung des § 129 Abs. 2 lit. c des Vorarlberger Landesbedienstetengesetzes, LGBl. Nr. 16/1972, soweit sich diese Vorschriften auf forstrechtliche Bestimmungen beziehen.
+
+## § 181
+<!-- {"label":"§ 181","id":"NOR12132312","since":"1976-01-01"} -->
+
+**Weitergeltung von Rechtsvorschriften**
+§ 181. (1) Bis zur Neuregelung der betreffenden Gebiete durch auf Grund dieses Bundesgesetzes vorgesehene Verordnungen, längstens jedoch für einen Zeitraum von zwei Jahren ab Inkrafttreten dieses Bundesgesetzes, bleiben die nachstehend angeführten Rechtsvorschriften im bisherigen Umfang und, soweit nicht durch dieses Bundesgesetz eine diesbezügliche Regelung getroffen wird, als Bundesgesetze in Geltung:
+- 1. die Forstverordnung, BGBl. Nr. 32/1963,
+- 2. die §§ 1 bis 18 der Ausbildungsverordnung für Forstorgane, BGBl. Nr. 33/1963,
+- 3. die Forstsaatgutverordnung, BGBl. Nr. 45/1961,
+- 4. die Kundmachung der Statthalterei von Steiermark vom 4. Dezember 1906, LGBl. Nr. 96, betreffend die Hegelegung von Waldflächen,
+- 5. die Statthalterei-Verordnung vom 19. November 1891, LGBl. Nr. 43, über die Ziegen- und Schafweide in Tirol.
+(2) Auf Übertretungen der gemäß Abs. 1 aufrechterhaltenen Rechtsvorschriften sind die Bestimmungen des § 174 sinngemäß anzuwenden.
+
+## § 183
+<!-- {"label":"§ 183","id":"NOR12132314","since":"1976-01-01"} -->
+
+**Anwendbarkeit der Bestimmungen dieses Bundesgesetzes; bestehende individuelle Verwaltungsakte**
+§ 183. (1) Soweit in anderen Rechtsvorschriften des Bundes auf durch dieses Bundesgesetz aufgehobene Vorschriften verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
+(2) Individuelle Verwaltungsakte, die auf Grund von Vorschriften erlassen worden sind, die durch dieses Bundesgesetz außer Kraft gesetzt werden, bleiben aufrecht, soweit sich aus diesem Bundesgesetz nicht etwas anderes ergibt.
