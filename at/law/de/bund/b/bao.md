@@ -37,7 +37,7 @@ soweit diese Abgaben und Beiträge durch Abgabenbehörden des Bundes (§49 Abs.1
 - a) die Abgabenerhöhungen,
 - b) der Verspätungszuschlag,
 - c) die im Abgabenverfahren auflaufenden Kosten und die in diesem Verfahren festgesetzten Zwangs- und Ordnungsstrafen sowie die Kosten der Ersatzvornahme,
-- d) die Nebengebühren der Abgaben, wie die Stundungszinsen, der Säumniszuschlag und die Kosten (Gebühren und Auslagenersätze) des Vollstreckungs- und Sicherungsverfahrens.
+- d) die Nebengebühren der Abgaben, wie die Stundungszinsen, die Aussetzungszinsen, der Säumniszuschlag und die Kosten (Gebühren und Auslagenersätze) des Vollstreckungs- und Sicherungsverfahrens.
 (3) Abgabenvorschriften im Sinn dieses Bundesgesetzes sind die Vorschriften der Bundesabgabenordnung und aller Gesetze, die Abgaben im Sinn des Abs.1 sowie Monopole (§2 lit.b) regeln oder sichern.
 (4) Die von den Abgabenbehörden des Bundes zu Beiträgen zu erhebenden Nebenansprüche sind Einnahmen des Bundes.
 (5) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
