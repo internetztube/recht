@@ -190,10 +190,10 @@ eigeschränkt wird.
 jedoch nie mehr als insgesamt 50 v. H. der Verdienstsumme einschließlich des Einheitssatzes; Reisekosten, Entschädigung für Zeitversäumnis und sonstige Auslagen zählen hiebei nicht zur Verdienstsumme.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40016655","since":"1999-06-01","amended_by":"BGBl. I Nr. 71/1999"} -->
+<!-- {"label":"§ 16","id":"NOR40045481","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 Auslagen
-§ 16. Die Auslagen für Gerichts-, Stempel- und Postgebühren sowie andere Auslagen, einschließlich der Umsatzsteuer, sind, soweit § 23 nicht anderes bestimmt, gesondert zu vergüten. Ebenso gesondert zu vergüten sind zusätzliche Auslagen, die einer Partei durch Beiziehung eines Einvernehmensrechtsanwalts nach § 4 Abs. 1 EWR-RAG 1992 entstehen, jedoch nicht mehr als 25 vH der Verdienstsumme einschließlich des Einheitssatzes; Reisekosten, Entschädigung für Zeitversäumnis und sonstige Auslagen zählen hiebei nicht zur Verdienstsumme.
+§ 16. Die Auslagen für Gerichts-, Stempel- und Postgebühren sowie andere Auslagen, einschließlich der Umsatzsteuer, sind, soweit § 23 nicht anderes bestimmt, gesondert zu vergüten. Ebenso gesondert zu vergüten sind zusätzliche Auslagen, die einer Partei durch Beiziehung eines Einvernehmensrechtsanwalts nach § 5 Abs. 1 EuRAG entstehen, jedoch nicht mehr als 25 vH der Verdienstsumme einschließlich des Einheitssatzes; Reisekosten, Entschädigung für Zeitversäumnis und sonstige Auslagen zählen hiebei nicht zur Verdienstsumme.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40016656","since":"1969-07-01"} -->
@@ -233,7 +233,7 @@ Auslagen
 § 22. Im Zivilprozeß und im Exekutions(Sicherungs)verfahren werden Schriftsätze nur dann abgesondert entlohnt, wenn sie mit anderen Schriftsätzen nicht verbunden werden können oder das Gericht ihre abgesonderte Anbringung als notwendig oder als zweckmäßig erkennt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40023522","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
+<!-- {"label":"§ 23","id":"NOR40045482","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 Einheitssatz für Nebenleistungen
 § 23. (1) Bei Entlohnung von Leistungen, die unter die Tarifposten 1, 2, 3, 4 oder 7 fallen, gebührt an Stelle aller unter die Tarifposten 5, 6 und 8 fallenden Nebenleistungen und an Stelle des Ersatzes für die Postgebühren im Inland ein Einheitssatz.
@@ -241,8 +241,8 @@ Einheitssatz für Nebenleistungen
 (3) Der Einheitssatz beträgt bei einem Streitwert bis einschließlich 10 170 Euro 60 vH, bei einem Streitwert über 10 170 Euro 50 vH der Verdienstsumme ausschließlich der Reisekosten, der Entschädigung für Zeitversäumnis und der sonstigen Auslagen.
 (4) Der Einheitssatz umfaßt nicht solche Nebenleistungen im Zug außergerichtlicher mündlicher oder schriftlicher Verhandlungen, die vor oder während eines gerichtlichen Verfahrens zur Vermeidung eines Rechtsstreites oder zur Herbeiführung eines Vergleiches vorgenommen worden sind, falls sie einen erheblichen Aufwand an Zeit und Mühe verursacht haben. Sie sind nach der für jede einzelne Leistung geltenden Tarifpost zu entlohnen. Das gleiche gilt für Nebenleistungen, wenn die Rechtssache beendet worden ist, ehe die den Nebenleistungen entsprechende Hauptleistung verrichtet wurde.
 (5) Für Leistungen, die unter die Tarifpost 3 Abschnitt A Z. II, Abschnitt B Z. II, Abschnitt C Z. II oder Tarifpost 4 Abschnitt I Z. 5, 6, Abschnitt II fallen, ist der auf diese Leistung entfallende Teil des Einheitssatzes doppelt zuzusprechen, wenn der Rechtsanwalt die Leistung an einem Ort außerhalb des Sitzes seiner Kanzlei vornimmt oder mit der Vornahme dieser Leistung einen anderen Rechtsanwalt beauftragt und keinen Anspruch auf Ersatz der Reisekosten und auf Entschädigung für Zeitversäumnis geltend macht oder das Gericht ihm einen solchen Anspruch nicht zuerkennt, weil er sich durch einen am Gerichtsort ansässigen Rechtsanwalt hätte vertreten lassen können.
-(6) In Rechtsstreitigkeiten, in denen ein bedingter Zahlungsbefehl (§ 448 der Zivilprozeßordnung) zu erlassen ist und keine erste Tagsatzung stattfindet oder in denen die erste Tagsatzung nach § 243 Abs. 4 der Zivilprozeßordnung entfällt, ist - vorbehaltlich des Abs. 7 - auch für die Klage, die Beantwortung der Klage und den Einspruch gegen den Zahlungsbefehl der auf diese Leistung entfallende Teil des Einheitssatzes doppelt zuzusprechen.
-(7) In Rechtsstreitigkeiten, in denen die Zahlung eines 360 Euro nicht übersteigenden Geldbetrags begehrt wird und ein bedingter Zahlungsbefehl (§ 448 der Zivilprozeßordnung) zu erlassen ist, gebührt für die in der Tarifpost 2 genannten Klagen der Einheitssatz nach Abs. 3. Wird gegen den Zahlungsbefehl Einspruch erhoben und findet keine erste Tagsatzung statt, so ist stattdessen für die Klage der doppelte Einheitssatz zuzusprechen.
+(6) In Rechtsstreitigkeiten, in denen ein bedingter Zahlungsbefehl zu erlassen ist oder in denen die Beantwortung der Klage gemäß § 243 ZPO aufgetragen wird, ist - vorbehaltlich des Abs. 7 - auch für die Klage, die Beantwortung der Klage und den Einspruch gegen den Zahlungsbefehl der auf diese Leistung entfallende Teil des Einheitssatzes doppelt zuzusprechen.
+(7) In Rechtsstreitigkeiten, in denen die Zahlung eines 360 Euro nicht übersteigenden Geldbetrags begehrt wird und ein bedingter Zahlungsbefehl zu erlassen ist, gebührt für die in der Tarifpost 2 genannten Klagen der Einheitssatz nach Abs. 3. Wird gegen den Zahlungsbefehl Einspruch erhoben, so ist stattdessen für die Klage der doppelte Einheitssatz zuzusprechen.
 (8) Für Anträge auf Exekutionsbewilligung sowie für Anträge des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 ist der auf diese Leistung entfallende Teil des Einheitssatzes doppelt zuzusprechen.
 (9) In Berufungsverfahren, in denen keine Beweise aufgenommen oder keine sonstigen Ergänzungen des Verfahrens vorgenommen werden, ist für die Berufung und die Berufungsbeantwortung der auf diese Leistungen entfallende Teil des Einheitssatzes dreifach - im Fall der Verrichtung einer Berufungsverhandlung nach Abs. 5 vierfach - zuzusprechen; damit sind auch alle mit der Verrichtung der Berufungsverhandlung verbundenen Leistungen abgegolten.
 (10) Der Abs. 9 gilt nicht für Berufungsverfahren, in denen § 501 Abs. 1 ZPO anzuwenden ist.
@@ -254,7 +254,7 @@ Einheitssatz für Nebenleistungen
 § 23a. Wird der das Verfahren einleitende Schriftsatz im Weg des elektronischen Rechtsverkehrs eingebracht, so gebührt dem Rechtsanwalt dafür eine Erhöhung der Entlohnung von 3,20 Euro; dieser Betrag ist bei der Bemessung des Einheitssatzes (§ 23) und des Streitgenossenzuschlags (§ 15) nicht zu berücksichtigen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40016664","since":"1969-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40045483","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 **Abgekürzte Verzeichnung der Kosten**
 **(Normalkostentarif)**
@@ -262,7 +262,7 @@ Einheitssatz für Nebenleistungen
 - a) im Zivilprozeß auf Versäumungsurteile,
 - b) im Exekutionsverfahren auf Tagsatzungen zur Ablegung des Offenbarungseides,
 - c) im Zivilprozeß und im Exekutionsverfahren auf Anträge, über die ohne mündliche Verhandlung vom Gericht entschieden wird, mit Ausnahme von Rechtsmitteln.
-(2) In den im Abs. 1 genannten Fällen können die Kosten in der Weise verzeichnet werden, daß der Ersatz der Kosten nach dem Normalkostentarif verlangt wird.
+(2) In den im Abs. 1 genannten Fällen können die Kosten in der Weise verzeichnet werden, dass der Ersatz der Kosten und Gebühren nach dem Normalkostentarif verlangt wird.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40023525","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
@@ -320,7 +320,7 @@ Schluß- und Übergangsbestimmungen
 (Anm.: Z 27 bis 30 betrifft andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40023529","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
+<!-- {"label":"Anl. 1","id":"NOR40045484","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
 
 **Tarif**
 **Tarifpost 1**
@@ -331,7 +331,7 @@ I. In allen Verfahren für folgende Schriftsätze:
 - d) Anträge auf Kostenbestimmung;
 - e) Widerruf oder Kündigung von Vollmachten;
 - f) Zurücknahme von Anträgen oder Rechtsmitteln, Verzichtserklärungen;
-- g) Nachweis des Einvernehmens und Mitteilung dessen Widerrufs nach § 4 Abs. 2 EWR-RAG 1992;
+- g) Nachweis des Einvernehmens und Mitteilung dessen Widerrufs nach § 5 Abs. 2 EuRAG;
 II. im Zivilprozeß:
 - a) Anträge auf Bestellung eines Kurators für den Prozeßgegner;
 - b) Beitrittserklärungen des Nebenintervenienten;
@@ -420,7 +420,7 @@ um 11,90 Euro mehr,
 jedoch nie mehr als 1 039,70 Euro;
 II. für folgende Tagsatzungen:
 - 1. im Zivilprozeß:
-  - a) erste Tagsatzungen, auch wenn eine der im § 239 Abs. 2 der Zivilprozeßordnung genannten Prozeßhandlungen vorgenommen wird;
+(Anm.: lit. a aufgehoben durch BGBl. I Nr. 93/2003)
   - b) Tagsatzungen, die erstreckt werden, ehe es zu einer Verhandlung gekommen ist;
   - c) Tagsatzungen, die, ehe es zur Erörterung des Sachverhaltes gekommen ist, zu einem Versäumungs-, Anerkenntnis- oder Verzichtsurteil oder zum Abschluß eines Vergleiches führen;
   - d) Tagsatzungen, die bloß zum Zweck eines Vergleichsabschlusses angeordnet worden sind;
@@ -444,7 +444,7 @@ I. Für folgende Schriftsätze:
   - a) Klagen, soweit sie nicht unter Tarifpost 2 fallen;
   - b) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge, soweit diese Schriftsätze weder unter Tarifpost 1 noch unter Tarifpost 2 fallen;
   - c) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung sowie Einwendungen dagegen, soweit sie nicht unter Tarifpost 2 fallen;
-  - d) vorbereitende Schriftsätze, die nach § 258 der Zivilprozeßordnung zulässig sind oder vom Gericht aufgetragen werden;
+  - d) vorbereitende Schriftsätze, die nach § 257 Abs. 3 der Zivilprozeßordnung zulässig sind oder vom Gericht aufgetragen werden;
   - e) Anträge auf Sicherung von Beweisen;
 - 2. im Exekutionsverfahren:
 Anträge auf Vollstreckbarerklärung von Akten und Urkunden, die im Ausland errichtet worden sind, wenn sie mit einem Exekutionsantrag verbunden sind, und Widersprüche gegen die Vollstreckbarerklärung.
@@ -501,7 +501,7 @@ bis einschließlich 40 Euro 29,10 Euro,
 über 1 090 Euro bis einschließlich 1 820 Euro 130,10 Euro,
 über 1 820 Euro bis einschließlich 3 630 Euro 144,60 Euro,
 über 3 630 Euro bis einschließlich 5 450 Euro 173,50 Euro,
-über 5 450 Euro bis einschließlich 7 270 Euro 216,70 Euro,
+über 5 450 Euro bis einschließlich 270 Euro 216,70 Euro,
 über 7 270 Euro bis einschließlich 10 170 Euro 289,00 Euro,
 über 10 170 Euro bis einschließlich 34 820 Euro
 für je angefangene weitere 1 450 Euro um 29,10 Euro mehr,
@@ -559,7 +559,7 @@ Anmerkungen zu Tarifpost 3:
 **Tarifpost 4**
 I.) Im strafgerichtlichen Verfahren über eine Privatanklage sowie über Anträge nach dem Mediengesetz:
 - 1. für Anklagen
-  - a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen . 123,10 Euro;
+  - a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen 123,10 Euro;
   - b) wegen sonstiger Vergehen 205,20 Euro;
 - 2. für selbständige Anträge nach den §§ 8, 33 Abs. 2 und 34 Abs. 3 Mediengesetz, Anträge nach den §§ 14, 16 und 39 Mediengesetz sowie erste Anträge nach § 20 Mediengesetz 205,20 Euro;
 - 3. für Beweisanträge und für alle anderen Eingaben, soweit sie nicht unter Z 4 dieser Tarifpost oder unter Tarifpost 1 fallen:
@@ -596,7 +596,8 @@ bis einschließlich 70 Euro 2,70 Euro,
 über 730 Euro bis einschließlich 1 820 Euro 6,00 Euro,
 über 1 820 Euro bis einschließlich 2 910 Euro 7,10 Euro,
 über 2 910 Euro
-für je angefangene weitere 1 450 Euro um 2,10 Euro mehr, jedoch nie mehr als 69,60 Euro.
+für je angefangene weitere 1 450 Euro um 2,10 Euro mehr,
+jedoch nie mehr als 69,60 Euro.
 **Tarifpost 6**
 Für die Verfassung und Abfertigung von Briefen anderer Art, mit Ausnahme solcher, die sich als Rechtsgutachten oder Vertragsurkunden darstellen:
 das Doppelte der in Tarifpost 5 festgesetzten Entlohnung, jedoch nie mehr als 138,90 Euro.
@@ -617,7 +618,7 @@ bis einschließlich 70 Euro 9,70 Euro,
 über 730 Euro bis einschließlich 1 820 Euro 34,90 Euro,
 über 1 820 Euro bis einschließlich 20 670 Euro
 für je angefangene weitere 1 450 Euro um 7,30 Euro mehr,
-über 20 670 Euro bis einschließlich 21 800 Euro
+über 20 670 Euro bis einschließlich 2 800 Euro
 um 7,30 Euro mehr,
 über 21 800 Euro
 für je angefangene weitere 1 450 Euro um 3,80 Euro mehr,
