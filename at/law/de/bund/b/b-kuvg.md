@@ -215,6 +215,12 @@ der Beitragsgrundlage.
 (2) Die Erhöhung der Witwen(Witwer)rente wegen Krankheit oder Gebrechen ist auch für die Zeit der Minderung der Erwerbsfähigkeit vor der Anmeldung des Anspruches, längstens jedoch bis zu drei Monaten vor der Anmeldung zu gewähren. Das gleiche gilt für die Erhöhung von Waisenrenten, für die Erhöhung von Renten infolge Zuerkennung von Kinderzuschüssen sowie für die Weitergewährung von Kinderzuschüssen oder Waisenrenten.
 (3) Die Herabsetzung einer Rente wird, wenn der Herabsetzungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Rentners oder seines Kindes (§ 105 Abs. 3 Z. 2) gelegen ist, mit dem Ablauf des Kalendermonates wirksam, der auf die Zustellung des Bescheides folgt, sonst mit dem Ende des Kalendermonates, in dem der Herabsetzungsgrund eingetreten ist.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR12095509","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+
+**Pfändung von Leistungsansprüchen**
+§ 39. Die Exekutionsordnung regelt, inwieweit Leistungsansprüche nach diesem Bundesgesetz pfändbar sind.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12095510","since":"1967-07-01"} -->
 
