@@ -90,7 +90,7 @@ Begriffsbestimmungen
 § 5a. Eine unrichtige Bezeichnung einer Partei in einer Entscheidung ist auf Antrag oder von Amts wegen zu berichtigen, wenn nach dem Inhalt der Entscheidung und nach den tatsächlich gegebenen Umständen, insbesondere durch die Anführung der Bezeichnung eines Unternehmens der Partei in deren Anbringen, über die Nämlichkeit der Partei kein Zweifel besteht. Die Entscheidung wird durch die Berichtigung für die Partei rückwirkend auf den Zeitpunkt ihrer Bekanntgabe wirksam.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40051422","since":"2004-05-01","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40061871","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 Abschnitt B
 Zollverwaltung
@@ -104,7 +104,8 @@ Aufgaben der Zollverwaltung
 - - die Vollziehung der Verbote und Beschränkungen im Sinn des § 29,
 - - die Betrugsbekämpfung (§ 4 Abs. 2 Z 15),
 - - die zwischenstaatliche Amtshilfe (Abschnitt G),
-- - die Vollziehung der mit dem Ausländerbeschäftigungsgesetz und Arbeitsvertragsrecht-Anpassungsgesetz sowie dem § 89 Abs. 3 des Einkommensteuergesetzes zugewiesenen Aufgaben.
+- - die Vollziehung der mit dem Ausländerbeschäftigungsgesetz und Arbeitsvertragsrecht-Anpassungsgesetz sowie dem § 89 Abs. 3 des Einkommensteuergesetzes zugewiesenen Aufgaben,
+- - die Erhebung der Punzierungskontrollgebühr.
 (2) Die Organisation der Zollbehörden und Zollstellen sowie ihre sachlichen und örtlichen Zuständigkeiten bestimmen sich nach dem Abgabenverwaltungsorganisationsgesetz, BGBl. Nr. 18/1975, soweit in diesem Bundesgesetz oder in den Verbrauchsteuergesetzen nicht besondere Regelungen getroffen werden. Ergibt sich nach diesen Bestimmungen keine örtliche Zuständigkeit, so gilt § 69 BAO.
 (3) Für Zwecke der Betrugsbekämpfung haben die Zollbehörden eine regelmäßige Analyse der ihnen im Rahmen ihrer Tätigkeit zur Kenntnis gelangten Daten vorzunehmen, um die Zollkontrollen auf jene Maßnahmen zu beschränken, die notwendig sind, um die Einhaltung des Zollrechts und die Zollaufsicht (Abschnitt C) zu gewährleisten.
 
@@ -308,7 +309,7 @@ Nebenwegverkehr
 (4) Ist die Ausübung der Befugnis nach Abs. 2 oder 3 an Ort und Stelle nicht tunlich, so hat sie bei der nächstgelegenen der Zollverwaltung zur Verfügung stehenden Einrichtung zu erfolgen, welche die dafür erforderlichen Voraussetzungen bietet. Dies gilt für körperliche Durchsuchungen auch dann, wenn es die angehaltene Person verlangt. Bei der Durchsuchung von Personen sind § 31 Abs. 2 Z 6 und § 40 Abs. 4 des Sicherheitspolizeigesetzes sinngemäß anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12053827","since":"1995-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40061872","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 Führung von Aufzeichnungen
 § 23. (1) Personen,
@@ -316,8 +317,10 @@ Führung von Aufzeichnungen
 - 2. denen im Rahmen des Zollrechts Begünstigungen oder Verfahrenserleichterungen zustehen, die an ein Verhalten dieser Personen gebunden sind, oder
 - 3. die die Erteilung eines Nachweises zur Anwendung von Zollpräferenzmaßnahmen (Präferenznachweis) beantragen oder einen solchen oder eine Lieferantenerklärung ausstellen,
 treffen besondere Aufzeichnungspflichten.
-(2) Die in Abs. 1 genannten Personen haben alle amtlichen Belege über die Durchführung des Zollverfahrens und ihre die zollrechtlich bedeutsamen Vorgänge betreffenden kaufmännischen und sonstigen Belege (wie Handelsrechnungen, Frachtrechnungen, Präferenznachweise, Lieferantenerklärungen) sowie die diesbezüglichen Bücher und Aufzeichnungen nach einer zeitlichen und sachlichen Ordnung so zu bezeichnen und durch drei Jahre aufzubewahren, daß deren Vollständigkeit und Zusammengehörigkeit ohne besonderen Aufwand und ohne wesentliche zeitliche Verzögerung festgestellt werden kann. Werden Belege einem anderen weitergegeben, so ist dies in den Aufzeichnungen festzuhalten; von Belegen, die in das Ausland weitergegeben werden, sind Kopien aufzubewahren.
-(3) Der Anmelder hat den inländischen Versendern oder Empfängern von Waren, denen er keine Belege über die Durchführung des Zollverfahrens weitergeben kann, die Daten der zollrechtlichen Behandlung der Waren schriftlich bekanntzugeben.
+(2) Die in Abs. 1 genannten Personen haben alle Belege über die Durchführung des Zollverfahrens, die von der Zollbehörde mit Mitteln der Datenverarbeitung übermittelten Daten und ihre die zollrechtlich bedeutsamen Vorgänge betreffenden kaufmännischen und sonstigen Belege (wie Handelsrechnungen, Frachtrechnungen, Präferenznachweise, Lieferantenerklärungen) sowie die diesbezüglichen Bücher und Aufzeichnungen nach einer zeitlichen und sachlichen Ordnung so zu bezeichnen und durch drei Jahre aufzubewahren, daß deren Vollständigkeit und Zusammengehörigkeit ohne besonderen Aufwand und ohne wesentliche zeitliche Verzögerung festgestellt werden kann. Werden Belege einem anderen weitergegeben, so ist dies in den Aufzeichnungen festzuhalten; von Belegen, die in das Ausland weitergegeben werden, sind Kopien aufzubewahren.
+(3) Der Anmelder hat den inländischen Versendern oder Empfängern von Waren, denen er keine Belege über die Durchführung des Zollverfahrens weitergeben kann, die Daten der zollrechtlichen Behandlung der Waren schriftlich oder elektronisch bekanntzugeben.
+(4) Sofern die Anmeldung mit Mitteln der Datenverarbeitung abgegeben wird, haben die in Abs. 1 genannten Personen auf Anforderung der Zollbehörden die in Abs. 2 genannten Belege papiermäßig oder elektronisch zu übermitteln. Die Abs. 2 und 3 gelten im Falle einer Anmeldung, die mittels Datenverarbeitung abgegeben wird, sinngemäß.
+(5) Das Führen von Aufzeichnungen mit Mitteln der Datenverarbeitung ist zulässig, sofern sich aus den anwendbaren Rechtsvorschriften nicht gegenteiliges ergibt.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40051432","since":"2004-04-28","amended_by":"BGBl. I Nr. 26/2004"} -->
@@ -458,12 +461,6 @@ Mitwirkung an Finanzstrafverfahren
 **Zu Art. 4 Nr. 1 ZK**
 § 36. Personenvereinigungen ohne eigene Rechtspersönlichkeit können im Zollverfahren durch gemeinsame Abgabe einer Anmeldung oder eines sonstigen Antrags im betreffenden Verfahren gemeinsam als Partei auftreten; kommt es in diesem Verfahren zum Entstehen einer Zollschuld, so sind sie hinsichtlich dieser Schuld Gesamtschuldner. Sie haben einen gemeinsamen Zustellungsbevollmächtigten namhaft zu machen und ausreichende gemeinsame Aufzeichnungen über die den Gegenstand des Verfahrens bildenden Vorgänge zu führen.
 
-## § 37
-<!-- {"label":"§ 37","id":"NOR12056737","since":"1998-07-01"} -->
-
-Zu Art. 4 Nr. 19 ZK
-§ 37. Zur Gestellung ist es ausreichend, daß Waren auf verkehrsübliche Weise befördert werden und das einschreitende Zollorgan daher von ihrem Vorhandensein ohne Schwierigkeit Kenntnis erlangen kann. Wenn sich die Waren nicht bei der Zollstelle oder bei einem Zollager, einer Freizone, einem Freilager oder an einem sonstigen für Abfertigungen zugelassenen Ort befinden, ist die Gestellung nur wirksam, wenn gleichzeitig eine summarische Anmeldung oder die Anmeldung für das anschließende Zollverfahren abgegeben wird.
-
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12056530","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
 
@@ -567,40 +564,40 @@ hat der Bundesminister für Finanzen durch Aufnahme in den Gebrauchszolltarif in
 (3) Wird der Antrag auf Erteilung eines Präferenznachweises erst nach Ausfuhr der Ware, auf die sich dieser Nachweis bezieht, gestellt, so kann das mit der Sache befaßte Zollamt den Antrag an ein anderes dem Wohnsitz (Sitz) des Ausführers oder der Betriebsstätte, aus der die ausgeführte Ware stammt, nähergelegenes sachlich zuständiges Zollamt weiterleiten, sofern dies zur Vereinfachung oder Beschleunigung des Verfahrens zweckdienlich ist und nicht überwiegende Interessen des Antragstellers entgegenstehen. Der Antragsteller ist von der Weiterleitung zu verständigen.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40047813","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 54a","id":"NOR40061875","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 Zu Art. 61 ZK
 § 54a. (1) Soweit der Inhalt der schriftlich oder mit Mitteln der Datenverarbeitung abgegebenen Anmeldung nicht bereits durch die Durchführungsbestimmungen zum Zollkodex festgelegt ist, hat der Bundesminister für Finanzen diese Festlegung mit Verordnung zu treffen; dabei hat er auch die für eine automationsunterstützte Bearbeitung notwendigen Codes zu bestimmen.
-(2) Zur Bezeichnung von am Zollverfahren beteiligten Personen (Anmelder, Versender, Empfänger, Aussteller von Unterlagen ua.) können Zollbeteiligten-Identifikationsnummern festgelegt werden. Das Zollamt Innsbruck hat über die festgelegten Zollbeteiligten-Identifikationsnummern eine Datenbank zu führen.
-(3) Jedermann, der ein zollrechtliches Interesse glaubhaft macht, eine Zollbeteiligten-Identifikationsnummer im Zollverfahren zu benötigen, kann beim Zollamt Innsbruck beantragen, daß eine solche für ihn oder für eine andere am Zollverfahren beteiligte Person festgelegte Nummer bekanntgegeben wird. Der Antrag hat Name/Firma und Anschrift der Person zu enthalten, deren Nummer bekanntgegeben werden soll. Über die Zollbeteiligten-Identifikationsnummer ist dem Antragsteller eine Bestätigung zu erteilen.
-(4) Die Verordnung nach Abs. 1 ist in der Form kundzumachen, dass die Verordnung in die durch die Durchführungsbestimmungen zum Zollkodex festgelegten Texte eingearbeitet, druckmäßig aber von diesen unterschieden wird und der gemeinsame Text beim Bundesministerium für Finanzen, bei den Zollämtern sowie bei den Kammerdirektionen der Wirtschaftskammern zur Einsichtnahme aufgelegt wird. Außerdem hat eine Kundmachung über elektronische Medien zu erfolgen. Verordnungen, mit denen die genannte Verordnung geändert wird, sind in der Form kundzumachen, dass die Stammfassung mit dem geänderten Wortlaut aufgelegt bzw. über elektronische Medien kundgemacht wird.
+(2) Zur Bezeichnung von am Zollverfahren beteiligten Personen (Anmelder, Versender, Empfänger, Aussteller von Unterlagen u.a.) können Zollbeteiligten-Identifikationsnummern (TIN – Trader-Identifikations-Nummer) festgelegt werden. Das Zollamt Wiener Neustadt hat über die festgelegten Zollbeteiligten-Identifikationsnummern eine Datenbank zu führen.
+(3) Jedermann, der ein zollrechtliches Interesse glaubhaft macht, eine Zollbeteiligten-Identifikationsnummer im Zollverfahren zu benötigen, kann beim Zollamt Wiener Neustadt beantragen, daß eine solche für ihn oder für eine andere am Zollverfahren beteiligte Person festgelegte Nummer bekanntgegeben wird. Der Antrag hat Name/Firma und Anschrift der Person zu enthalten, deren Nummer bekanntgegeben werden soll. Über die Zollbeteiligten-Identifikationsnummer ist dem Antragsteller eine Bestätigung zu erteilen.
+(4) Die Verordnung nach Abs. 1 ist über elektronische Medien kundzumachen. Die Kundmachung hat in der Form zu erfolgen, dass die Verordnung im Internet unter der Adresse www.bmf.gv.at zur Abfrage bereit gehalten wird. Außerdem ist die Stammfassung der Verordnung mit geändertem Wortlaut bei den Zollämtern zur Einsichtnahme aufzulegen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40047814","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 55","id":"NOR40061876","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 § 55. (1) Der Bundesminister für Finanzen hat unter Anordnung von dem Stand der Datentechnik entsprechenden Maßnahmen zur Wahrung der Sicherheit und des Schutzes der Daten mit Verordnung zu bestimmen, welche schriftlich zu erledigenden Förmlichkeiten auf der Grundlage von Informatikverfahren (Artikel 4a ZK-DVO) durchgeführt werden können. In dieser Verordnung ist weiters zu bestimmen:
-- 1. die Art des Informatikverfahrens (Datenübertragung oder Übergabe von Datenträgern),
-- 2. der Aufbau der übermittelten Nachrichten,
-- 3. die Abgabe bei der Zollbehörde oder bei einer in der Verordnung genannten, für die Zollbehörde tätigen Übertragungsstelle.
+- 1. die Art des Informatikverfahrens (Datenübertragung oder Übergabe von Datenträgern) und
+- 2. der Aufbau der übermittelten Nachrichten, welche ausschließlich bei den Zollbehörden abzugeben sind.
 (2) Die Teilnahme an einem zugelassenen Informatikverfahren im Sinn des Abs. 1 bedarf einer Bewilligung. Für die Bewilligung ist das Zollamt zuständig, in dessen Bereich der Antragsteller seinen normalen Wohnsitz oder Sitz hat. Die Bewilligung ist nur zu erteilen, wenn das bisherige Verhalten des Antragstellers Gewähr für die Einhaltung der Zollvorschriften bietet und das von ihm angewendete Informatikverfahren die Richtigkeit der Übermittlung und Wiedergabe der Daten gewährleistet. Der Inhaber der Bewilligung unterliegt der Zollaufsicht, auch wenn sich dies nicht schon aus Abschnitt C ergibt. Die Bewilligung hat auch zu enthalten, ob
 - 1. nur eigene Schriften oder auch solche, für die der Teilnehmer als Stellvertreter tätig wird oder für die er bloß seine technischen Anlagen zur Verfügung stellt, im Informatikverfahren übermittelt werden können, und wie in den beiden letztgenannten Fällen die Erledigung bekanntzugeben ist;
 - 2. Anmeldungen, die zunächst nicht im Informatikverfahren abgegeben worden sind, für die Durchführung des weiteren Zollverfahrens im Informatikverfahren zu wiederholen sind.
+Der Bundesminister für Finanzen kann mit der in Abs. 1 genannten Verordnung Ausnahmen von der Bewilligungspflicht festlegen.
 (3) Nachrichten im Informatikverfahren bedürfen nicht der eigenhändigen Unterschrift, müssen aber eine Angabe darüber enthalten, wer sie abgefaßt hat.
 (4) Erledigungen von in einem Informatikverfahren übermittelten Schriften erfolgen im selben Verfahren. Die Daten der so bekanntgegebenen Erledigungen dürfen nicht verändert werden. Durch die Teilnehmer am Verfahren hergestellte Ausdrucke solcher Erledigungen gelten als von der Zollstelle ausgestellte schriftliche Ausfertigungen der Erledigung (öffentliche Urkunde).
-(5) Wenn übermittelte Daten wiederholt zur automationsunterstützten Verarbeitung ungeeignet sind, oder die ausgedruckten Daten mit den übermittelten Daten nicht übereinstimmen, ist dies dem Teilnehmer am Verfahren unverzüglich mitzuteilen. Der Teilnehmer hat unverzüglich Maßnahmen zur Behebung des Mangels zu setzen. Vom Zeitpunkt dieser Mitteilung bis zur Behebung des Mangels ist die Bewilligung nach Abs. 2 nicht anzuwenden. Ist der Mangel innerhalb von drei Monaten nach der Mitteilung nicht behoben, so erlischt die Bewilligung. Das Erlöschen ist auf Antrag mit Entscheidung festzustellen.
-(6) Verordnungen nach Abs. 1 sind durch Auflage beim Bundesministerium für Finanzen, bei den Zollämtern und bei den Kammerdirektionen der Wirtschaftskammern kundzumachen. Außerdem hat eine Kundmachung über elektronische Medien zu erfolgen. Verordnungen, mit denen die genannte Verordnung geändert wird, sind in der Form kundzumachen, dass die Stammfassung mit dem geänderten Wortlaut aufgelegt bzw. über elektronische Medien kundgemacht wird.
+(5) Wenn übermittelte Daten wiederholt zur automationsunterstützten Verarbeitung ungeeignet sind, oder die ausgedruckten Daten mit den übermittelten Daten nicht übereinstimmen, ist dies dem Teilnehmer am Verfahren unverzüglich mitzuteilen. Der Teilnehmer hat unverzüglich Maßnahmen zur Behebung des Mangels zu setzen.
+(6) Die Verordnung nach Abs. 1 ist über elektronische Medien kundzumachen. Die Kundmachung hat in der Form zu erfolgen, dass die Verordnung im Internet unter der Adresse www.bmf.gv.at zur Abfrage bereit gehalten wird. Außerdem ist die Stammfassung der Verordnung mit geändertem Wortlaut bei den Zollämtern zur Einsichtnahme aufzulegen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12053860","since":"1995-01-01"} -->
+<!-- {"label":"§ 56","id":"NOR40061877","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-Zu Art. 63 ZK
-§ 56. Sofern der Anmelder dies durch Abgabe einer zusätzlichen Ausfertigung der Anmeldung verlangt, ist ihm auf dieser die Annahme der Anmeldung zu bestätigen. Die Bestätigung ist keine Entscheidung im Sinn des Artikels 4 ZK.
+**Zu Art. 63 ZK**
+§ 56. Sofern der Anmelder dies durch Abgabe einer zusätzlichen Ausfertigung der Anmeldung verlangt, ist ihm auf dieser die Annahme der Anmeldung zu bestätigen. Wird die Anmeldung mit Mitteln der Datenverarbeitung abgegeben, erfolgt die Bestätigung über die Annahme der Anmeldung in elektronischer Form. Die Bestätigung ist keine Entscheidung im Sinn des Artikels 4 ZK.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12053861","since":"1995-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR40061878","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-Zu Art. 66 ZK
-§ 57. Die Ungültigerklärung der Anmeldung vor der Überlassung der Waren hat durch einen diesbezüglichen Vermerk auf der Anmeldung zu erfolgen; dieser ist eine Entscheidung im Sinn des Artikels 4 ZK. Nach der Überlassung der Waren hat die Ungültigerklärung mit gesonderter Entscheidung zu erfolgen.
+**Zu Art. 66 ZK**
+§ 57. Die Ungültigerklärung der Anmeldung vor der Überlassung der Waren hat durch einen diesbezüglichen Vermerk auf der Anmeldung zu erfolgen; dieser ist eine Entscheidung im Sinn des Artikels 4 ZK. Sofern die Anmeldung mit Mitteln der Datenverarbeitung abgegeben wird, erfolgt die Ungültigerklärung in elektronischer Form. Nach der Überlassung der Waren hat die Ungültigerklärung mit gesonderter Entscheidung zu erfolgen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12053862","since":"1995-01-01"} -->
@@ -697,10 +694,15 @@ Zu Art. 76 ZK
 § 69. Einer Barsicherheit sind im Sinn des Artikels 194 Abs. 1 zweiter Unterabsatz ZK solche Zahlungsmittel gleichgestellt, die auch zur Entrichtung von Abgaben nach Artikel 223 ZK (§ 76 Abs. 1) verwendet werden können.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12053874","since":"1995-01-01"} -->
+<!-- {"label":"§ 70","id":"NOR40061879","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 Zu Art. 195
-§ 70. Als Steuerbürge zugelassen im Sinn des Artikels 195 zweiter Unterabsatz ZK sind in der Gemeinschaft ansässige Kreditinstitute mit Niederlassung im Anwendungsgebiet. Bürgschaftserklärungen anderer Personen mit Wohnsitz, Sitz oder Niederlassung im Anwendungsgebiet können zur Vereinfachung des Verfahrens angenommen werden, wenn die jederzeitige Einbringung der verbürgten Beträge gewährleistet ist.
+§ 70. (1) Als Steuerbürge zugelassen im Sinn des Artikels 195 zweiter Unterabsatz ZK sind:
+– in der Gemeinschaft ansässige Kreditinstitute mit Niederlassung
+im Anwendungsgebiet,
+– Personen, die den Nachweis erbringen, dass sie in anderen
+Mitgliedstaaten als Steuerbürge zugelassen sind.
+(2) Andere Personen mit Wohnsitz, Sitz oder Niederlassung in der Gemeinschaft können zur Vereinfachung des Verfahrens angenommen werden, wenn die jederzeitige Einbringung der verbürgten Beträge gewährleistet ist.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12053875","since":"1995-01-01"} -->
@@ -775,11 +777,11 @@ Artikel 201 ZK, die Festsetzung von Einfuhrumsatzsteuer in Bescheiden gemäß §
 (4) Für jeden Kalendermonat, für den nach Abs. 3 Kreditzinsen zu berechnen sind, sind als Bemessungsgrundlage ein Zwölftel des am Beginn dieses Kalendermonats nach Abs. 2 geltenden Jahreszinssatzes und der am Beginn dieses Kalendermonats noch nicht entrichtete Zollschuldbetrag heranzuziehen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40047821","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 79","id":"NOR40061880","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-Zu Art. 231 ZK
+**Zu Art. 231 ZK**
 § 79. (1) Unbeschadet des Artikels 231 ZK kann eine Zollschuld von einer dritten Person mit Bewilligung des Zollamtes übernommen werden. Die Bewilligung ist zu erteilen, wenn dadurch die Einbringlichkeit der Abgaben nicht gefährdet ist. Für das Wirksamwerden der Übernahme genügt es, daß die Entscheidung dem Übernehmer bekanntgegeben wird; der Übernehmer tritt an Stelle des bisherigen Zollschuldners in das bestehende Zollschuldverhältnis ein (Schuldnerwechsel). Weiters kann bewilligt werden, daß eine dritte Person neben dem Zollschuldner ganz oder teilweise der Zollschuld beitritt und dadurch im entsprechenden Ausmaß Gesamtschuldner wird (Schuldbeitritt).
-(2) Eine Zollschuld, die für einen Dienstnehmer oder sonstigen Beauftragten eines Unternehmers entstanden ist, weil dieser in Besorgung von Angelegenheiten seines Dienstgebers oder Auftraggebers bei der Wahrnehmung zollrechtlicher Pflichten ein rechtswidriges Verhalten gesetzt hat, entsteht im selben Zeitpunkt auch für den Dienstgeber oder Auftraggeber, soweit dieser nicht bereits nach einer anderen Bestimmung in derselben Sache Zollschuldner geworden ist.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 180/2004)
 (3) Andere Zahlungserleichterungen (Art. 229 ZK) können auch lediglich einem Gesamtschuldner bewilligt werden und sind den anderen Gesamtschuldnern gegenüber dann ohne Wirkung.
 
 ## § 80
@@ -799,10 +801,11 @@ Zu Art. 231 ZK
 § 81. Der Rückzahlung im Sinne von Artikel 235 Buchstabe a ZK steht die Gutschrift, Umbuchung oder Überrechnung des Betrages gleich.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12056549","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 82","id":"NOR40061881","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 Zu Art. 236 bis 241 ZK
-§ 82. Zuständig für die Erstattung oder den Erlaß im Sinn der Artikel 236 bis 239 ZK ist die Zollbehörde, in deren Bereich die buchmäßige Erfassung des zu erstattenden oder zu erlassenden Betrages erfolgt ist. Sollen die Erstattung oder der Erlaß im Zusammenhang mit nachträglichen buchmäßigen Erfassungen erfolgen, ist hiefür auch die Zollbehörde zuständig, die die nachträglichen buchmäßigen Erfassungen durchführt.
+§ 82. (1) Zuständig für die Erstattung oder den Erlass im Sinn der Artikel 236 bis 239 ZK ist die Zollbehörde, in deren Bereich die buchmäßige Erfassung des zu erstattenden oder zu erlassenden Betrages erfolgt ist. Sollen die Erstattung oder der Erlass im Zusammenhang mit nachträglichen buchmäßigen Erfassungen erfolgen, ist hiefür auch die Zollbehörde zuständig, die die nachträglichen buchmäßigen Erfassungen durchführt.
+(2) Abweichend von Absatz 1 ist in den Fällen einer Ungültigkeitserklärung nach Artikel 251 Absatz 1c ZK-DVO infolge einer rückwirkenden Bewilligungserteilung nach den Artikeln 294 oder 508 ZK-DVO das für die Erteilung der Bewilligung zuständige Zollamt auch für die Erstattung oder den Erlass nach Artikel 237 ZK zuständig.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40047822","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
@@ -1193,23 +1196,23 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 (4) Der Beschwerdeführer kann sich in einer Beschwerde nach den Abs. 1 oder 2 nicht auf ausländisches Recht berufen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40043953","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 117","id":"NOR40061885","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
-Unterabschnitt 3
-Vollstreckungshilfe
+**Unterabschnitt 3**
+**Vollstreckungshilfe**
 § 117. (1) Amtshilfe zur Einhebung und zwangsweisen Einbringung (Vollstreckung) von Einfuhr- oder Ausfuhrabgaben wird nur geleistet nach Maßgabe
 - a) völkerrechtlicher Vereinbarungen oder
 - b) der Richtlinie 76/308/EWG des Rates vom 15. März 1976 über die gegenseitige Unterstützung bei der Beitreibung von Forderungen in Bezug auf bestimmte Abgaben, Zölle, Steuern und sonstige Maßnahmen, ABl. EG Nr. L 73 vom 19. März 1976, S. 18, (Beitreibungsrichtlinie).
 (2) In einem Ersuchen an eine ausländische Zollbehörde ist, wenn einem gleichartigen Ersuchen dieser Behörde nicht entsprochen werden könnte, auf das Fehlen der Gegenseitigkeit hinzuweisen.
 (3) Bedingungen, die eine ausländische Zollbehörde anläßlich der Gewährung von Amtshilfe gestellt hat, sind einzuhalten.
-(4) Der § 112 mit Ausnahme des Abs. 3 gilt für die Vollstreckungshilfe sinngemäß.
+(4) § 112 Abs. 1 und 2 gelten für die Vollstreckungshilfe sinngemäß.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40043954","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 118","id":"NOR40061886","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 § 118. (1) Die Vollstreckungshilfe wird anderen Mitgliedstaaten gegenüber auf nicht vom Geltungsbereich der Beitreibungsrichtlinie erfasste Geldstrafen und Geldbußen, die von einer Zollbehörde wegen einer Zollzuwiderhandlung einzuheben sind, ausgedehnt, wenn der ersuchende Mitgliedstaat Gegenseitigkeit gewährt.
 (2) Das Verfahren richtet sich nach den für die Vollstreckung österreichischer Abgabenansprüche maßgeblichen Vorschriften, soweit in diesem Unterabschnitt nicht anderes bestimmt ist. Im Übrigen sind die in der Beitreibungsrichtlinie getroffenen Bestimmungen unmittelbar anzuwenden.
-(3) Zuständige Behörde im Sinne des Artikels 3 der Beitreibungsrichtlinie ist der Bundesminister für Finanzen.
+(3) Zuständige Behörde im Sinne des Artikels 3 der Beitreibungsrichtlinie ist der Bundesminister für Finanzen. Zuständige Behörde im Rahmen völkerrechtlicher Vereinbarungen gemäß § 117 Abs. 1 Buchstabe a ist der Bundesminister für Finanzen, sofern in den Vereinbarungen selbst nicht ausdrücklich anderes bestimmt ist.
 (4) Der Bundesminister für Finanzen kann diese Zuständigkeit mit Verordnung ganz oder teilweise den in seinem Wirkungsbereich gelegenen Zollbehörden übertragen.
 
 ## § 119
@@ -1219,7 +1222,7 @@ Vollstreckungshilfe
 (2) Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40051448","since":"2004-05-01","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"§ 120","id":"NOR40061887","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
@@ -1235,6 +1238,7 @@ Vollstreckungshilfe
 (1i) (Verfassungsbestimmung) § 85d in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002 tritt mit 1. Jänner 2003 in Kraft.
 (1j) § 4 Abs. 2 Z 13, § 10 Abs. 1, § 15a Abs. 1 und 6, § 19 Abs. 1 und 2, § 20 Abs. 2, 4 und 5, § 21 Abs. 1 und 2, § 24 Abs. 2, § 26 Abs. 2, § 27 Abs. 4 und 5, § 27a Abs. 1, § 50 Abs. 4, § 54 Abs. 1 und 2, § 54a Abs. 2, 3 und 4, § 55 Abs. 2 und 6, § 59 Abs. 2, § 62 Abs. 3 Z 2, § 63 Abs. 1, § 72 Abs. 5, § 77 Abs. 1, § 79 Abs. 1, § 85a Abs. 2, § 87 Abs. 3, § 88 Abs. 2, § 106 Abs. 2 und § 109 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 treten mit 1. Mai 2004 in Kraft.
 (1k) § 6 Abs. 1, § 8, § 14 Abs. 1 und 2 (Anm.: von Novelle nicht betroffen), § 15a und § 120 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2004 treten mit 1. Mai 2004 in Kraft, § 115 Abs. 2 und 3 tritt in dem Zeitpunkt in Kraft, in dem das Neapel II-Übereinkommen in Kraft tritt. Die Aufhebung der §§ 14 Abs. 4, 15, 72 Abs. 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 tritt mit Ablauf des 30. April 2004 in Kraft.
+(1l) § 97 Abs. 1, § 105 und § 108 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 treten mit 1. März 2005 in Kraft.
 (2) Gleichzeitig treten außer Kraft:
 - 1. das Zollgesetz 1988, BGBl. Nr. 644, in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993,
 - 2. das Wertzollgesetz 1980, BGBl. Nr. 221/1980, in der Fassung des Bundesgesetzes BGBl. Nr. 377/1989,
