@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40042658","since":"2003-08-01","amended_by":"BGBl. II Nr. 353/2003"} -->
+<!-- {"label":"Anl. 1","id":"NOR40051326","since":"2004-04-22","amended_by":"BGBl. II Nr. 175/2004"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -550,11 +550,12 @@ Müllabfuhr, sofern diese Tätigkeit während der Wochenend- und Feiertagsruhe d
 Unaufschiebbare Arbeiten zur Behebung von Störungen und Gebrechen der Kanalsysteme, Bedienen und Überwachen von Kläranlagen.
 XI. Verkehr
   - 1. a) Eisenbahnen im Sinne des Eisenbahngesetzes 1957:
-Haupt- und Nebenbahnen, Straßenbahnen sowie Haupt- und Kleinseilbahnen
+Haupt- und Nebenbahnen, Straßenbahnen, Oberleitungsomnibusse
   - b) Unternehmungen im Sinne des Schifffahrtsgesetzes 1997, BGBl. I Nr. 62
   - c) Unternehmungen im Sinne des Luftfahrtgesetzes 1957, BGBl. Nr. 253, und des Flughafen-Bodenabfertigungsgesetzes, BGBl. I Nr. 97/1998
   - d) Kraftfahrlinienbetriebe im Sinne des Kraftfahrliniengesetzes (KfLG), BGBl. I Nr. 203/1999
-  - e) Schlepplifte im Sinne des § 276 GewO 1994, BGBl. Nr. 194
+  - e) Seilbahnen im Sinne des Seilbahngesetzes 2003, BGBl. I Nr. 103:
+Haupt- und Kleinseilbahnen, Schlepplifte
   - f) Schlaf-(Liege)Wagen- und Speisewagenbetriebe
   - g) Ausflugswagen-(Stadtrundfahrten)Gewerbe, Mietwagengewerbe mit Omnibussen
   - h) Mietwagengewerbe mit Pkw, Taxi-, Hotelwagen-, Fiakergewerbe, Kraftfahrzeugverleih sowie Funkzentralen der Taxigewerbe.
@@ -643,7 +644,7 @@ Großglockner-Hochalpenstraße-Mautstellen, Mondsee, Parkplatz Europabrücke, Sc
 - 6. Freibäder, Hallenbäder, Saunabetriebe, Wannen- und Brausebäder, sanitäre Anlagen; Erholungszentren
 Beaufsichtigung des Betriebes; Betreuung der Kassa;
 Badeaufsicht; Betreuung der technischen Anlagen; Wartung der Sauna; Reinigung; Verleih von Sportgeräten, Badewäsche, Liegestühlen usw.; Schwimmunterricht an Samstagen bis 18 Uhr;
-Massage und Fußpflege während der zulässigen Betriebszeiten.
+Fußpflege, Kosmetik und Massage während der zulässigen Betriebszeiten.
 - 7. Betriebe des Freizeit- oder Fremdenverkehrsbereiches wie Parkanlagen, Campingplätze, Sportbetriebe (zB Bootsvermietung, Sportgeräteverleih, Eislaufplätze, Golfplätze, Kegelbahnen, Minigolf-, Miniaturgolf-, Kleingolfplätze, Tennisplätze, Tennishallen, Tischtennisanlagen), Schischulen, Tanzschulen, Spielhallen, Spielautomatenaufsteller und -verleiher (einschließlich Musikautomaten), Sehenswürdigkeiten, persönliche Dienstleistungen im Fremdenverkehr wie Gepäckträger, Fremdenführer, Parkplatzbewacher, Lotsen Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste oder Kunden unbedingt erforderlich sind.
 - 8. Veranstaltungen im öffentlichen Interesse zur Förderung der Verkehrssicherheit und des Umweltschutzes
 Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen und zur Betreuung der Teilnehmer unbedingt erforderlich sind, unter Ausschluß jeglicher gewerblicher Betätigung.
@@ -715,7 +716,7 @@ Innsbruck,
 Bregenz,
 Feldkirch
 an Samstagen bis 20 Uhr, an Sonn- und Feiertagen von 8 bis 13 Uhr jeweils einschließlich der Abschluß- und Reinigungsarbeiten.
-- 7. Immobilientreuhänder (§§ 259, 263 GewO 1973)
+- 7. Immobilientreuhänder (§ 117 GewO 1994)
   - a) Die Vermietung von Appartements, die dem Fremdenverkehr dienen;
   - b) die Durchführung von Mieter- und Wohnungseigentümerversammlungen;
   - c) an Samstagen bis 19 Uhr und an 15 Sonn- bzw. Feiertagen im Jahr alle Tätigkeiten, die zur Herstellung des Konsenses bei Vermittlung von Bestandverträgen über Wohnungen und Geschäftsräume sowie bei Vermittlung des Kaufes, Verkaufes und Tausches von bebauten und unbebauten Grundstücken notwendig sind.
@@ -762,7 +763,7 @@ Alle Tätigkeiten, die zur Vorbereitung und Durchführung von Wahlen, Volksabsti
 - 17. Überwachungstätigkeiten der gesetzlichen Interessenvertretungen Überwachung der Einhaltung der arbeitsrechtlichen und gewerberechtlichen Bestimmungen durch die gesetzlichen Interessenvertretungen, soweit dies zu deren gesetzlichen Aufgaben gehört.
 - 18. Kreditunternehmungen und deren Rechenzentren Unaufschiebbare Rechnungs- und Postarbeiten zur Erstellung des Jahresabschlusses in den hiefür zuständigen organisatorischen Einheiten am 1. und 6. Jänner.
 - 19. Banken im Internationalen Zentrum Wien
-Bankgeschäfte im Sinne des § 1 Abs. 2 des Kreditwesengesetzes, BGBl. Nr. 63/1979, an jenen Feiertagen, die nach den bei den internationalen Organisationen geltenden Regelungen als Werktag anzusehen sind.
+Bankgeschäfte im Sinne des § 1 Abs. 2 des Bankwesengesetzes, BGBl. Nr. 532/1993, an jenen Feiertagen, die nach den bei den internationalen Organisationen geltenden Regelungen als Werktag anzusehen sind.
 - 20. Kreditkartenunternehmen
 Die Kontrolle, Überprüfung und Genehmigung bzw. Ablehnung von Kreditkartenumsätzen, die Entgegennahme von Verlust- und Diebstahlsanzeigen von Kreditkarten einschließlich der entsprechenden Abhilfemaßnahmen.
 - 21. Verwertungsgesellschaften im Sinne des Verwertungsgesellschaftengesetzes, BGBl. Nr. 112/1936 Tätigkeiten zur Erfassung von Daten über Aufführungen und Sendungen sowie Kontrolltätigkeiten im Außendienst zu diesem Zweck.
@@ -779,6 +780,8 @@ Folgende Tätigkeiten, soweit sie nicht an Werktagen vorgenommen werden können,
   - e) Anbieten und Durchführen von Tätigkeiten im Rahmen der Leitung und Verwaltung von Börsen, die im Zusammenhang mit dem Wertpapier- und Derivatehandel erforderlich sind.
 - 25. Betrieb eines Call-Shops
 Geschäftsvermittlung in Form der Vermittlung von Internet- und Telekommunikationsdienstleistungen mit zugehöriger Beratung und Betreuung zwischen befugten Betreibern und Kunden.
+- 26. Fußpfleger, Kosmetiker und Masseure
+Alle Tätigkeiten, die zur Betreuung der Gäste oder Kunden erforderlich sind, in Hotels sowie in Wellnessbetrieben, soweit sie nicht bereits durch Abschnitt XIII Z 6 erfasst werden (Fitnessstudios, Solarien, Sonnenbäder und vergleichbare Freizeit- und Fremdenverkehrseinrichtungen).
 XVII. Handel
 - 1. (Anm.: aufgehoben durch BGBl. I Nr. 5/1997)
 - 1a. Inventurarbeiten an Samstagen
@@ -799,11 +802,11 @@ Kabaretts und Zirkussen (XIV/1a);
   - f) in Freibädern, Hallenbädern, Wannen- und Brausebädern, Saunabetrieben und Erholungszentren (XIII/6);
   - g) bei Sport- und Freizeitveranstaltungen, in Sport- und Freizeiteinrichtungen und auf Campingplätzen (XIII/7 und 9);
   - h) in Heil- und Pflegeanstalten (Krankenanstalten) und Kuranstalten (XV/1);
-  - i) bei Haupt- und Kleinseilbahnen (XI/1a) sowie bei Schleppliften (XI/1e);
+  - i) bei Seilbahnen (XI/1e);
   - j) in Verkaufsstellen für Devotionalien in Wallfahrtsorten;
   - k) in Andenkenläden, Verkaufsstellen für Süßwaren;
   - l) in Trafiken, soweit im Zeitpunkt des Inkrafttretens des Arbeitsruhegesetzes, BGBl. Nr. 144/1983, von der Monopolverwaltungsstelle Verschleißzeiten in Zeiten der Arbeitsruhe festgelegt sind;
-  - m) das Feilbieten im Umherziehen gemäß § 53 Abs. 1 GewO 1973 im jeweils erforderlichen Ausmaß.
+  - m) das Feilbieten im Umherziehen gemäß den §§ 53 Abs. 1 und 53a GewO 1994
 - 3. Blumengroßhandel
 Die unbedingt notwendigen Tätigkeiten im erforderlichen Zeitausmaß zur Verhütung der Gefahr des Verderbens von Blumen einschließlich der Zustellung an Betriebe im Sinne des Abschnittes I Z 2 lit. c.
 - 4. Christbaumverkauf
