@@ -108,15 +108,15 @@ language_status: "official"
 § 11. Das Bundesministerium für Justiz hat für die fachliche Ausbildung und Fortbildung der Bewährungshelfer zu sorgen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12028138","since":"1981-01-01","amended_by":"BGBl. Nr. 578/1980"} -->
+<!-- {"label":"§ 12","id":"NOR12039011","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 **Ehrenamtlich tätige Bewährungshelfer**
 § 12. (1) Personen, die dazu bereit sind, die Tätigkeit eines Bewährungshelfers ehrenamtlich auszuüben und die hiefür geeignet erscheinen (Abs. 3), sind vom Leiter der Dienststelle in ein Verzeichnis aufzunehmen. Sobald sie in das Verzeichnis aufgenommen sind, dürfen sie für diese Dienststelle als ehrenamtlich tätige Bewährungshelfer herangezogen werden. Bei Wegfall der Voraussetzungen sind sie aus dem Verzeichnis auszuscheiden. Der Dienststellenleiter hat jede Eintragung oder Streichung einer Person in diesen Verzeichnissen dem Präsidenten des in Strafsachen tätigen Gerichtshofes erster Instanz, an dessen Sitz die Dienststelle errichtet ist, und dem Bundesministerium für Justiz schriftlich mitzuteilen.
-(2) Als ehrenamtlich tätiger Bewährungshelfer darf nur aufgenommen werden, wer das 24. Lebensjahr, wenn er aber ausnahmsweise aus besonderen Gründen schon vorher zur Ausübung der Tätigkeit eines Bewährungshelfers geeignet erscheint, doch mindestens das 21. Lebensjahr vollendet hat; im übrigen muß er fähig sein, das Amt eines Geschwornen oder Schöffen auszuüben, wobei jedoch vom Erfordernis der österreichischen Staatsbürgerschaft abgesehen werden kann, wenn dies aus besonderen Gründen geboten erscheint, um anfallende Betreuungsaufgaben erfüllen zu können. Personen, die zu Aufgaben der Sicherheits- oder Kriminalpolizei verwendet werden, dürfen nicht als Bewährungshelfer aufgenommen werden.
+(2) Als ehrenamtlich tätiger Bewährungshelfer darf nur aufgenommen werden, wer das 24. Lebensjahr, wenn er aber ausnahmsweise aus besonderen Gründen schon vorher zur Ausübung der Tätigkeit eines Bewährungshelfers geeignet erscheint, doch mindestens das 21. Lebensjahr vollendet hat; im übrigen muß er fähig sein, das Amt eines Geschworenen oder Schöffen auszuüben, wobei jedoch vom Erfordernis der österreichischen Staatsbürgerschaft abgesehen werden kann, wenn dies aus besonderen Gründen geboten erscheint, um anfallende Betreuungsaufgaben erfüllen zu können. Personen, die zu Aufgaben der Sicherheits- oder Kriminalpolizei verwendet werden, dürfen nicht als Bewährungshelfer aufgenommen werden.
 (3) Ob eine Person für die Tätigkeit als Bewährungshelfer geeignet erscheint, hat der Leiter der Dienststelle für Bewährungshilfe (Abs. 1) festzustellen. Zu diesem Zweck hat er ein Gespräch mit dem Bewerber zu führen, Einsicht in die von diesem vorzulegenden Urkunden über seine Person, seine Ausbildung und seine berufliche Tätigkeit zu nehmen und eine Auskunft des Strafregisteramtes einzuholen.
 (4) Den ehrenamtlich tätigen Bewährungshelfern gebührt für den mit ihrer Tätigkeit verbundenen Aufwand eine steuerfreie Entschädigung sowie unbeschadet des Abs. 6 der Ersatz der diese Entschädigung übersteigenden Barauslagen, soweit sie für ihre Tätigkeit erforderlich sind. Die Höhe der ohne Nachweis der Barauslagen zu leistenden Entschädigung beträgt je Schützling monatlich 300 S; sie erhöht sich jedoch um ein Drittel, wenn nach der Erklärung des Dienststellenleiters die Barauslagen diesen Betrag im Durchschnitt um wenigstens ein Drittel übersteigen.
 (5) Erhöht sich nach Inkrafttreten dieses Bundesgesetzes bis zum 1. März eines Kalenderjahres der vom Österreichischen Statistischen Zentralamt veröffentlichte Index der Verbraucherpreise gegenüber dem Stand vom 1. Jänner 1975 in einem Ausmaß, daß eine entsprechende Erhöhung des im Abs. 4 genannten Betrages einen wiederum durch 25 S teilbaren Betrag ergibt oder übersteigt, so hat der Bundesminister für Justiz durch Verordnung für das folgende Kalenderjahr den im Abs. 4 genannten Betrag auf diesen durch 25 S teilbaren Betrag zu erhöhen.
-(6) Die ehrenamtlichen Bewährungshelfer haben Anspruch auf Ersatz der notwendigen Kosten, die ihnen durch die Reise an den Ort der Besprechung (§ 7), durch den Aufenthalt an diesem Ort und durch die Rückreise verursacht werden. Auf diesen Anspruch finden die Bestimmungen des Gebührenanspruchsgesetzes 1965, BGBl. Nr. 179, über die Gebühren der Geschwornen und Schöffen mit der Maßgabe Anwendung, daß die Bestimmung der Gebühren dem Dienststellenleiter und die Entscheidung über eine Beschwerde gegen diese Bestimmung dem Bundesministerium für Justiz zustehen.
+(6) Die ehrenamtlichen Bewährungshelfer haben Anspruch auf Ersatz der notwendigen Kosten, die ihnen durch die Reise an den Ort der Besprechung (§ 7), durch den Aufenthalt an diesem Ort und durch die Rückreise verursacht werden. Auf diesen Anspruch finden die Bestimmungen des Gebührenanspruchsgesetzes 1965, BGBl. Nr. 179, über die Gebühren der Geschworenen und Schöffen mit der Maßgabe Anwendung, daß die Bestimmung der Gebühren dem Dienststellenleiter und die Entscheidung über eine Beschwerde gegen diese Bestimmung dem Bundesministerium für Justiz zustehen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12028139","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -142,23 +142,18 @@ language_status: "official"
 § 14. Die Dienststellen für Bewährungshilfe unterstehen dem Bundesministerium für Justiz, das auch über Berufungen gegen Bescheide der Dienststellen zu entscheiden hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12028141","since":"1969-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR12039012","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 **ZWEITER ABSCHNITT**
 **Durchführung der Bewährungshilfe**
-**Vorbereitung der Bestellung eines Bewährungshelfers**
-§ 15. Hegt das Gericht Zweifel, ob für einen Rechtsbrecher ein Bewährungshelfer zu bestellen sei, so hat es unter Bekanntgabe der bisherigen für die Beurteilung des Falles erforderlichen Verfahrensergebnisse über die Zweckmäßigkeit einer solchen Anordnung eine Äußerung des Leiters der Dienststelle für Bewährungshilfe einzuholen, in deren Sprengel der Rechtsbrecher seinen Wohnsitz oder gewöhnlichen Aufenthalt hat. Zur Vorbereitung dieser Äußerung sind die Bestimmungen des § 19 Abs. 1 bis 3 dem Sinne nach anzuwenden. Die Äußerung des Dienststellenleiters ist für das Gericht nicht verbindlich.
+**Vorbereitung der Anordnung der Bewährungshilfe**
+§ 15. Hegt das Gericht Zweifel, ob für einen Rechtsbrecher Bewährungshilfe anzuordnen sei, so hat es unter Bekanntgabe der bisherigen für die Beurteilung des Falles erforderlichen Verfahrensergebnisse über die Zweckmäßigkeit einer solchen Anordnung eine Äußerung des Leiters der Dienststelle für Bewährungshilfe einzuholen, in deren Sprengel der Rechtsbrecher seinen Wohnsitz oder gewöhnlichen Aufenthalt hat. Zur Vorbereitung dieser Äußerung sind die Bestimmungen des § 19 Abs. 1 bis 3 dem Sinne nach anzuwenden. Die Äußerung des Dienststellenleiters ist für das Gericht nicht verbindlich.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12028142","since":"1975-01-01","amended_by":"BGBl. Nr. 426/1974"} -->
+<!-- {"label":"§ 16","id":"NOR12039013","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 **Bestimmung des Bewährungshelfers**
-§ 16. (1) In der Entscheidung, mit der ein Bewährungshelfer bestellt wird, hat das Gericht mit Ausnahme der Fälle des Abs. 3 auch die Person des Bewährungshelfers zu bestimmen.
-(2) Vor jeder Entscheidung, mit der die Person des Bewährungshelfers bestimmt wird, hat das Gericht eine Äußerung des Leiters der Dienststelle für Bewährungshilfe, in deren Sprengel der Rechtsbrecher seinen Wohnsitz oder gewöhnlichen Aufenthalt hat, darüber einzuholen, welche Person zum Bewährungshelfer bestimmt werden soll. Dem Dienststellenleiter sind die Ergebnisse des bisherigen Verfahrens so weit bekanntzugeben, als es zur Beurteilung des Falles erforderlich ist. Zur Vorbereitung dieser Äußerung sind die Bestimmungen des § 19 Abs. 1 bis 3 dem Sinne nach anzuwenden. Die Äußerung des Dienststellenleiters ist für das Gericht nicht verbindlich.
-(3) Liegt eine Äußerung des Dienststellenleiters (Abs. 2) noch nicht vor oder erachtet das Gericht noch Erhebungen für erforderlich, so hat es die Person des Bewährungshelfers nach Rechtskraft der Entscheidung (Abs. 1) durch Beschluß zu bestimmen.
-(4) Findet vor der Bestimmung der Person des Bewährungshelfers noch eine Hauptverhandlung statt, so hat das Gericht die von ihm in Aussicht genommene Person dazu zu laden.
-(5) Das Gericht hat die Entscheidung, mit der die Person des Bewährungshelfers bestimmt wird, nach deren Rechtskraft dem Dienstellenleiter (Abs. 2) zuzustellen.
-(6) Die Entscheidung, mit der die Person des Bewährungshelfers bestimmt wird, kann nur mit Beschwerde angefochten werden. Die Bestimmungen des § 498 der Strafprozeßordnung 1960 gelten dem Sinne nach.
+§ 16. Das Gericht hat die Entscheidung, mit der Bewährungshilfe angeordnet wird, nach deren Rechtskraft dem Leiter der Dienststelle für Bewährungshilfe, in deren Sprengel der Rechtsbrecher seinen Wohnsitz oder gewöhnlichen Aufenthalt hat, zuzustellen. Der Dienststellenleiter hat die Person des Bewährungshelfers zu bestimmen und diese dem Gericht unverzüglich bekanntzugeben. Zur Vorbereitung der Entscheidung des Dienststellenleiters sind die Bestimmungen des § 19 Abs. 1 bis 3 dem Sinne nach anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12028143","since":"1969-07-01"} -->
@@ -169,10 +164,10 @@ language_status: "official"
 (3) Ein hauptamtlich tätiger Bewährungshelfer darf nicht mehr als 30 und ein ehrenamtlich tätiger Bewährungshelfer in der Regel nicht mehr als fünf Schützlinge betreuen; hierauf ist bei der Auswahl Bedacht zu nehmen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12028144","since":"1969-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR12039014","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 **Belehrung des Rechtsbrechers über die Bewährungshilfe**
-§ 18. Bestellt das Gericht einen Bewährungshelfer, so hat es den Rechtsbrecher über die Bewährungshilfe zu belehren.
+§ 18. Ordnet das Gericht Bewährungshilfe an, so hat es den Rechtsbrecher über diese zu belehren.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12028145","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -185,12 +180,16 @@ language_status: "official"
 (5) Ein ehrenamtlich tätiger Bewährungshelfer steht in Ausübung seines Amtes einem Beamten (§ 74 Z. 4 des Strafgesetzbuches) gleich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12028146","since":"1975-01-01","amended_by":"BGBl. Nr. 426/1974"} -->
+<!-- {"label":"§ 20","id":"NOR12039015","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 **Pflichten des Bewährungshelfers in Ausübung seines Amtes**
 § 20. (1) Der Bewährungshelfer hat seine Aufgaben mit tunlichster Schonung der Ehre des Schützlings zu erfüllen.
-(2) Der Bewährungshelfer hat dem Gericht halbjährlich über seine Tätigkeit und seine Wahrnehmungen schriftlich zu berichten. Auf Anordnung des Gerichtes ist jedoch in kürzeren Abständen schriftlich oder mündlich Bericht zu erstatten, wenn dies wegen der Eigenart und der persönlichen Verhältnisse des Schützlings erforderlich ist, um den Zweck der Bewährungshilfe zu erreichen.
-(3) Die schriftlichen Berichte sind im Wege der Dienststelle für Bewährungshilfe zu übermitteln. Der Dienststellenleiter hat die Berichte, wenn es nach seiner eigenen Kenntnis des Einzelfalles und nach seinen Kenntnissen und Erfahrungen auf dem Gebiete der Bewährungshilfe erforderlich ist, ergänzen zu lassen oder auch selbst zu ergänzen; die Ergänzung ist als solche zu kennzeichnen.
+(2) Der Bewährungshelfer hat dem Gericht über seine Tätigkeit und seine Wahrnehmungen zu berichten,
+- 1. soweit dies das Gericht verlangt oder es erforderlich oder zweckmäßig ist, um den Zweck der Bewährungshilfe zu erreichen,
+- 2. wenn Anlaß besteht, die Bewährungshilfe aufzuheben,
+- 3. in jedem Fall aber sechs Monate nach Anordnung der Bewährungshilfe sowie bei deren Beendigung.
+Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bestimmt.
+(3) Schriftliche Berichte sind im Wege der Dienststelle für Bewährungshilfe zu übermitteln. Der Dienststellenleiter hat die Berichte, wenn es nach seiner eigenen Kenntnis des Einzelfalles und nach seinen Kenntnissen und Erfahrungen auf dem Gebiete der Bewährungshilfe erforderlich ist, ergänzen zu lassen oder auch selbst zu ergänzen; die Ergänzung ist als solche zu kennzeichnen. Den wesentlichen Inhalt mündlich erstatteter Berichte hat der Bewährungshelfer in seinen Akten festzuhalten und dem Dienststellenleiter zur Kenntnis zu bringen.
 (4) Der Bewährungshelfer hat die wesentlichen Vorkommnisse bei der Betreuung seines Schützlings in einem Tagebuch festzuhalten. Aus dem Tagebuch müssen der Stand der Betreuung und die jeweiligen nächsten Zielsetzungen der Betreuungsarbeit jederzeit ersichtlich sein.
 (5) Ein ehrenamtlich tätiger Bewährungshelfer ist, außer wenn er eine amtliche Mitteilung zu machen hat, jedermann gegenüber zur Verschwiegenheit über die in Ausübung seiner Tätigkeit gemachten Wahrnehmungen verpflichtet, soweit die Geheimhaltung im Interesse eines Beteiligten erforderlich ist. Die Verletzung dieser Pflicht ist ebenso zu bestrafen wie eine verbotene Veröffentlichung (§ 301 des Strafgesetzbuches).
 
@@ -202,60 +201,76 @@ language_status: "official"
 (2) Der hauptamtlich tätige Bewährungshelfer hat in der Dienststelle insoweit anwesend zu sein, als es zur gewissenhaften Ausführung seiner dort zu verrichtenden Dienstobliegenheiten erforderlich ist. Im übrigen ist er bei seiner Tätigkeit an keine festen Dienststunden gebunden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12028148","since":"1975-01-01","amended_by":"BGBl. Nr. 426/1974"} -->
+<!-- {"label":"§ 22","id":"NOR12039016","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 **Wechsel in der Person des Bewährungshelfers**
-§ 22. (1) Das Gericht hat den einem Rechtsbrecher bestellten Bewährungshelfer zu entheben und an seiner Stelle einen anderen Bewährungshelfer zu bestimmen:
+§ 22. (1) Der Dienststellenleiter hat den einem Rechtsbrecher bestellten Bewährungshelfer zu entheben und an seiner Stelle einen anderen Bewährungshelfer zu bestimmen,
 - 1. wenn der hauptamtlich tätige Bewährungshelfer aus dem Dienststand ausscheidet oder für eine andere Dienststelle bestellt wird oder der ehrenamtlich tätige Bewährungshelfer aus dem Verzeichnis (§ 12 Abs. 1) ausgeschieden wird, oder
 - 2. wenn der Bewährungshelfer wegen seines Gesundheitszustandes oder aus anderen Gründen voraussichtlich für einen sechs Wochen übersteigenden Zeitraum verhindert ist, dem Schützling weiterhin Bewährungshilfe zu leisten, oder wenn der Bewährungshelfer hiezu nicht geeignet ist.
-(2) Nimmt der Schützling seinen Wohnsitz oder gewöhnlichen Aufenthalt im Sprengel einer anderen Dienststelle für Bewährungshilfe, so hat das Gericht den bisher bestellten Bewährungshelfer zu entheben und an seiner Stelle einen Bewährungshelfer der nunmehr zuständigen Dienststelle (§ 17 Abs. 1) zu bestimmen, es sei denn, daß die Fortführung der Bewährungshilfe durch den bisher bestellten Bewährungshelfer zweckmäßiger erscheint und wirtschaftlich gerechtfertigt ist.
-(3) Der Bewährungshelfer hat das Gericht unverzüglich davon zu verständigen, wenn der Schützling den Wohnsitz oder gewöhnlichen Aufenthalt im Sprengel einer anderen Dienststelle der Bewährungshilfe nimmt.
-(4) § 16 Abs. 2, 5 und 6 dieses Bundesgesetzes ist anzuwenden.
-(5) Wird die Bewährungshilfe vor Ablauf der Probezeit aufgehoben (§ 52 Abs. 3 des Strafgesetzbuches), so hat das Gericht zugleich den Bewährungshelfer zu entheben und dies dem Leiter der zuständigen Dienststelle für Bewährungshilfe (§ 17 Abs. 1) mitzuteilen. Endet die Bewährungshilfe mit dem Ablauf der Probezeit, so gilt der Bewährungshelfer als mit diesem Zeitpunkt enthoben.
+(2) Nimmt der Schützling seinen Wohnsitz oder gewöhnlichen Aufenthalt im Sprengel einer anderen Dienststelle für Bewährungshilfe, so hat der Dienststellenleiter den bisher bestellten Bewährungshelfer zu entheben, es sei denn, daß die Fortführung der Bewährungshilfe durch diesen zweckmäßiger erscheint als ein Wechsel in dessen Person und wirtschaftlich gerechtfertigt ist. An Stelle des enthobenen Bewährungshelfers hat der nunmehr zuständige Dienststellenleiter einen Bewährungshelfer seiner Dienststelle (§ 17 Abs. 1) zu bestimmen. Die Enthebung des bisher bestellten Bewährungshelfers wird erst mit der Bestellung des neuen Bewährungshelfers wirksam. Das Gericht ist von der Neubestellung zu verständigen.
+(3) Wird die Bewährungshilfe vorzeitig aufgehoben (§ 52 Abs. 3 des Strafgesetzbuches), so hat das Gericht dies dem Leiter der zuständigen Dienststelle für Bewährungshilfe (§ 17 Abs. 1) mitzuteilen, der den Bewährungshelfer zu entheben hat. Endet die Bewährungshilfe mit dem Ablauf der Probezeit oder des sonst vom Gericht bestimmten Zeitraums (§ 50 Abs. 2 des Strafgesetzbuches), so gilt der Bewährungshelfer als mit diesem Zeitpunkt enthoben.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12028149","since":"1975-01-01","amended_by":"BGBl. Nr. 426/1974"} -->
+<!-- {"label":"§ 23","id":"NOR12039017","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 **Zuständigkeit**
-§ 23. Die im zweiten Abschnitt bezeichneten Amtshandlungen des Gerichtes obliegen dem Gericht, das für die Bestellung eines Bewährungshelfers zuständig ist.
+§ 23. Die im zweiten Abschnitt bezeichneten Amtshandlungen des Gerichtes obliegen dem Gericht, das für die Anordnung der Bewährungshilfe zuständig ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12028150","since":"1981-01-01","amended_by":"BGBl. Nr. 578/1980"} -->
+<!-- {"label":"§ 24","id":"NOR12039018","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 **DRITTER ABSCHNITT**
 **Mitwirkung privater Vereinigungen**
 **Führung der Bewährungshilfe durch private Vereinigungen**
-§ 24. (1) Der Bundesminister für Justiz kann die Besorgung der Aufgaben der im ersten Abschnitt dieses Bundesgesetzes vorgesehenen Einrichtungen für den Bereich einer oder mehrerer Dienststellen einer privaten Vereinigung übertragen, die in der Bewährungshilfe tätig ist, über ähnliche Einrichtungen verfügt und zur Mitarbeit bereit ist. Im Fall einer solchen Übertragung bleiben dem Bundesminister für Justiz unbeschadet der §§ 12 und 13 die Aufgaben vorbehalten, die sich aus einer sinngemäßen Anwendung des § 14 in Verbindung mit dem folgenden Abs. 3 und den §§ 25 bis 27 ergeben.
-(2) Solange die Führung der Bewährungshilfe privaten Vereinigungen übertragen ist, sind die Vorschriften des zweiten Abschnittes dieses Bundesgesetzes mit der Maßgabe anzuwenden, daß an die Stelle des Leiters der Dienststelle für Bewährungshilfe der Leiter der Geschäftsstelle der Vereinigung tritt, der die Führung der Bewährungshilfe im Sprengel der Dienststelle übertragen ist.
+§ 24. (1) Der Bundesminister für Justiz kann die Besorgung der Aufgaben der im ersten Abschnitt dieses Bundesgesetzes vorgesehenen Einrichtungen für den Bereich einer oder mehrerer Dienststellen einer privaten Vereinigung übertragen, die in der Bewährungshilfe tätig ist, über ähnliche Einrichtungen verfügt und zur Mitarbeit bereit ist. Der Bundesminister für Justiz hat mit einer solchen Vereinigung einen Vertrag über die Führung der Bewährungshilfe abzuschließen, der insbesondere nähere Regelungen über Inhalt und Umfang der übertragenen Aufgabenbereiche, über Kontrolle und Aufsicht über die Vereinigung durch den Bundesminister für Justiz, über die innere Kontrolle, die Gebarung und das Berichtswesen der Vereinigung sowie über das vom Bundesministerium für Justiz an die Vereinigung zu leistende Entgelt zu enthalten hat. Im Fall einer solchen Übertragung bleiben dem Bundesminister für Justiz unbeschadet der §§ 12 und 13 die Aufgaben vorbehalten, die sich aus einer sinngemäßen Anwendung des § 14 in Verbindung mit dem folgenden Abs. 3 und § 26 ergeben.
+(2) Soweit die Führung der Bewährungshilfe privaten Vereinigungen übertragen ist, sind die Vorschriften des zweiten Abschnittes dieses Bundesgesetzes mit Ausnahme des § 21 Abs. 1 mit der Maßgabe anzuwenden, daß an die Stelle des Leiters der Dienststelle für Bewährungshilfe der Leiter der Geschäftsstelle der Vereinigung tritt, der die Führung der Bewährungshilfe im Sprengel der Dienststelle übertragen ist. Die Vereinigung hat die ihr übertragenen Aufgaben unbeschadet des § 26 durch bei ihr angestellte und für die Durchführung von Aufgaben der Bewährungshilfe geeignete Personen zu besorgen. Die §§ 19 Abs. 5 und 20 Abs. 5 gelten für diese Personen sinngemäß.
 (3) Soweit die Führung der Bewährungshilfe einer privaten Vereinigung übertragen ist, hat diese unbeschadet der dem Bundesministerium für Justiz vorbehaltenen Rechte dafür Sorge zu tragen, daß innerhalb des durch die gesetzlichen Bestimmungen und die für die Erfüllung zur Verfügung stehenden Personen und Mittel gezogenen Rahmens die Bewährungshilfe nach einheitlichen Gesichtspunkten und nach den Erkenntnissen über ihre zweckmäßigste Gestaltung durchgeführt wird.
 (4) Der Bundesminister für Justiz hat durch Veröffentlichung im Amtsblatt der österreichischen Justizverwaltung kundzumachen, für den Bereich welcher Dienststellen und an welche Vereinigungen eine Übertragung erfolgt.
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR12028151","since":"1981-01-01"} -->
-
-**Ersatz des Aufwandes**
-§ 25. (1) Das Bundesministerium für Justiz hat einen Vorschuß auf den vermutlichen Aufwand, der privaten Vereinigungen aus der Führung der Bewährungshilfe (§ 24) erwächst, auf Grund der Voranschläge der Vereinigungen unter Zugrundelegung einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung aus den im jeweiligen Bundesfinanzgesetz vorgesehenen Aufwandskrediten für Bewährungshilfe zu gewähren. Hat eine Vereinigung mehrere Geschäftsstellen eingerichtet, so ist in den Voranschlägen der Aufwand der einzelnen Geschäftsstellen gesondert auszuweisen.
-(2) § 13 Abs. 5 und 6 dieses Bundesgesetzes ist dem Sinne nach anzuwenden.
-(3) Soweit sich das Bundesministerium für Justiz nicht in Vollziehung des § 27 Abs. 2 die unmittelbare Anweisung von Mitteln an einzelne Geschäftsstellen vorbehält, hat es erforderlichenfalls auf andere Weise dafür Sorge zu tragen, daß die einer Vereinigung hiefür zur Verfügung gestellten Mittel auf die von ihr eingerichteten Geschäftsstellen entsprechend dem Bedarf dieser Stellen aufgeteilt werden.
-
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12028152","since":"1981-01-01","amended_by":"BGBl. Nr. 578/1980"} -->
+<!-- {"label":"§ 26","id":"NOR12039019","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-**Verwendung von Beamten und Vertragsbediensteten für die Bewährungshilfe**
-§ 26. Soweit die Führung der Bewährungshilfe einer privaten Vereinigung übertragen ist, hat das Bundesministerium für Justiz nach Maßgabe der folgenden Bestimmungen die Planstellen des Planstellenbereiches Bewährungshilfe mit Beamten und Vertragsbediensteten zu besetzen und diese Beamten und Vertragsbediensteten der Vereinigung zur Besorgung von Aufgaben der Bewährungshilfe einschließlich der damit verbundenen Verwaltungsaufgaben zur Verfügung zu stellen:
-- 1. Die Vereinigung muß eine gutächtliche Äußerung erstattet haben, wonach der in Betracht kommende Bewerber zur Erfüllung von Aufgaben der Bewährungshilfe voraussichtlich geeignet ist.
-- 2. Die Beschäftigung des Bediensteten bei der Geschäftsstelle, an der er Aufgaben der Bewährungshilfe besorgen soll, muß nach übereinstimmender Auffassung des Bundesministeriums für Justiz und der Vereinigung in jenem Umfang gesichert sein, wie sie für hauptamtlich tätige Bewährungshelfer vorgesehen ist (§ 21 Abs. 1).
-- 3. Die Bestellung zum Geschäftsstellenleiter erfolgt durch das Bundesministerium für Justiz nach Anhörung der betreffenden Vereinigung. Der zum Geschäftsstellenleiter bestellte Beamte oder Vertragsbedienstete ist vorgesetztes Organ der übrigen der Geschäftsstelle zugeteilten Beamten und Vertragsbediensteten.
-- 4. Die einer Vereinigung zur Verfügung gestellten Beamten und Vertragsbediensteten haben unbeschadet der dem Bundesministerium für Justiz vorbehaltenen Rechte den Anordnungen Folge zu leisten, die die von der Vereinigung hiezu bestellten Organe zur Erfüllung der nach § 24 Abs. 3 der Vereinigung obliegenden Verpflichtungen treffen.
+**Verwendung von Beamten bei einer privaten Vereinigung**
+§ 26. (1) Soweit die Führung der Bewährungshilfe einer privaten Vereinigung übertragen ist, gilt für die Verwendung der dieser Vereinigung zur Verfügung gestellten Bundesbeamten folgendes:
+- 1. Der Arbeitsplatz des Beamten bei der Vereinigung muß die Erfordernisse des § 36 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, erfüllen.
+- 2. Der Beamte darf für die Dauer der Verwendung bei der Vereinigung nur auf einem Arbeitsplatz verwendet werden, der bis 31. Dezember 1998 gemäß § 137 Abs. 1 BDG 1979 in der Fassung des Besoldungsreform-Gesetzes 1994, BGBl. Nr. 550, bewertet und zugeordnet worden ist.
+- 3. Die Dienstaufsicht des Bundesministeriums für Justiz und der Bundespersonalstelle für Bewährungshilfe (§ 26a) über einen der Vereinigung zur Verfügung gestellten Beamten erstreckt sich auch auf seine dort ausgeübte Tätigkeit. Der Beamte hat unbeschadet der dem Bundesministerium für Justiz und der Bundespersonalstelle vorbehaltenen Rechte den Anordnungen Folge zu leisten, die die von der Vereinigung hiezu bestellten Organe zur Erfüllung der nach § 24 Abs. 3 der Vereinigung obliegenden Pflichten treffen.
+(2) Ab 1. Juli 1997 dürfen einer mit der Führung der Bewährungshilfe betrauten privaten Vereinigung nur Beamte zur Verfügung gestellt werden, die am 30. Juni 1997 im Planstellenbereich Bewährungshilfe ernannt und an diesem Tag einer derartigen Vereinigung zur Verfügung gestellt waren.
 
-## § 27
-<!-- {"label":"§ 27","id":"NOR12028153","since":"1981-01-01"} -->
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR12039020","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-**Aufsicht**
-§ 27. (1) Das Bundesministerium für Justiz hat die Besorgung der Aufgaben der Bewährungshilfe durch die Geschäftsstellen und die ihnen zugewiesenen Personen zu überprüfen.
-(2) Das Bundesministerium für Justiz hat die Zuweisung von Vorschüssen (§ 25) davon abhängig zu machen, daß Geschäftsstellen ihre Gebarung den für Dienststellen des Bundes geltenden Bestimmungen angleichen, soweit dies für eine sparsame, wirtschaftliche und zweckmäßige Verwaltung notwendig erscheint.
-(3) Die Dienstaufsicht des Bundesministeriums für Justiz über die einer Vereinigung zur Verfügung gestellten Beamten und Vertragsbediensteten erstreckt sich auch auf ihre dort ausgeübte Tätigkeit.
-(4) Der Bundesminister für Justiz hat für das Verhalten der den Geschäftsstellen zugeteilten Beamten und Vertragsbediensteten in dem im § 24 Abs. 3 umschriebenen Bereich die notwendigen Weisungen zu erteilen, um eine den gesetzlichen Bestimmungen entsprechende einheitliche Vorgangsweise zu gewährleisten. Vor Erteilung solcher Weisungen hat der Bundesminister der Vereinigung Gelegenheit zu einer Äußerung zu geben.
+**Dienstrechtliche Sonderbestimmungen**
+§ 26a. (1) Zur Wahrnehmung der Dienstaufsicht und der anderen dienstrechtlichen Zuständigkeiten gegenüber Beamten, die gemäß § 26 einer privaten Vereinigung zur Verfügung gestellt sind, wird mit Wirksamkeit vom 1. Juli 1997 eine Bundespersonalstelle für Bewährungshilfe errichtet. Die Bundespersonalstelle ist eine nachgeordnete Dienstbehörde im Wirkungsbereich des Bundesministers für Justiz im Sinne des § 2 Abs. 2 des Dienstrechtsverfahrensgesetzes 1984, BGBl. Nr. 29.
+(2) Der Bundespersonalstelle für Bewährungshilfe kommen auch die Wahrnehmung der dienstrechtlichen Zuständigkeiten nach § 2 Abs. 4 DVG und die Erteilung von Dienstaufträgen zu Dienstreisen zu. Diese Zuständigkeiten können vom Bundesminister für Justiz nach Einholung eines Vorschlages des Leiters der Bundespersonalstelle an den Leiter einer Organisationseinheit der privaten Vereinigung übertragen werden.
+(3) Der Leiter der Bundespersonalstelle für Bewährungshilfe ist vom Bundesminister für Justiz nach Durchführung eines Ausschreibungsverfahrens nach den §§ 5 ff. des Ausschreibungsgesetzes 1989 für die Dauer von fünf Jahren, längstens jedoch für die Dauer des Bestehens der Bundespersonalstelle für Bewährungshilfe, zu bestellen. Eine Wiederbestellung ist zulässig. Bei gleicher Eignung mehrerer Bewerber ist einem Bewerber der Vorzug zu geben, der bei einer im § 24 genannten Vereinigung tätig war oder ist.
+(4) Der Leiter der Bundespersonalstelle für Bewährungshilfe wird von einem vom Bundesminister für Justiz bestellten Stellvertreter vertreten. Vor der Bestellung des Stellvertreters hat der Bundesminister für Justiz einen Vorschlag des Leiters der Bundespersonalstelle einzuholen.
+(5) Soweit Organen der gesetzlichen Personalvertretung Mitwirkungsrechte gegenüber der Bundespersonalstelle für Bewährungshilfe zukommen, sind sie von dem gemäß § 11 Abs. 1 Z 4 lit. b des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, eingerichteten Fachausschuß wahrzunehmen.
+
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR12039021","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+§ 26b. Ein im § 26 genannter Beamter, der bis zum 31. Dezember 1997 aus dem öffentlich-rechtlichen Dienstverhältnis zum Bund austritt, hat Anspruch darauf, unmittelbar anschließend in ein Angestelltenverhältnis zu der mit der Führung der Bewährungshilfe betrauten privaten Vereinigung, der er zur Verfügung gestellt ist, aufgenommen zu werden. Ansprüche, die sich auf die Zeit vor der Auflösung des Dienstverhältnisses zum Bund beziehen, bleiben hievon unberührt.
+
+## § 26c
+<!-- {"label":"§ 26c","id":"NOR12039022","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+§ 26c. Die im § 26 genannten Beamten können Erklärungen gemäß § 254 Abs. 1 BDG 1979 nur bis 31. Dezember 1998 abgeben.
+
+## § 26d
+<!-- {"label":"§ 26d","id":"NOR12039023","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+§ 26d. Dienstort im Sinne des § 2 Abs. 5 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, ist diejenige Ortsgemeinde, in der die Organisationseinheit liegt, der der zur Verfügung gestellte Beamte dauernd zur Dienstleistung zugewiesen ist.
+
+## § 26e
+<!-- {"label":"§ 26e","id":"NOR12039024","since":"1997-07-01"} -->
+
+§ 26e. Die Bundespersonalstelle für Bewährungshilfe ist mit Ablauf des Kalenderjahres aufgelöst, in dem die Zahl der in § 26 genannten Beamten unter 40 sinkt.
+
+## § 26f
+<!-- {"label":"§ 26f","id":"NOR12039025","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+§ 26f. Vertragsbedienstete des Bundes, die am 31. Dezember 1997 einer mit der Führung der Bewährungshilfe betrauten Vereinigung zur Verfügung gestellt sind, scheiden mit Ablauf des 31. Dezember 1997 aus dem Dienstverhältnis zum Bund aus und sind mit Wirksamkeit vom 1. Jänner 1998 Angestellte dieser Vereinigung. Ansprüche, die sich auf die Zeit vor der Auflösung des Dienstverhältnisses zum Bund beziehen, bleiben unberührt.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR12028154","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
