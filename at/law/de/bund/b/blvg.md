@@ -164,7 +164,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (3) (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12111464","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 8","id":"NOR12114007","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 8. (1) Über das Ausmaß der Lehrverpflichtung hinaus kann ein Lehrer nur aus zwingenden Gründen zu Mehrdienstleistungen bis zu einem Viertel des Ausmaßes seiner Lehrverpflichtung verhalten werden.
 (2) Die Lehrverpflichtung kann auf Ansuchen des Lehrers herabgesetzt werden (Lehrpflichtermäßigung). Eine Lehrpflichtermäßigung ist nur zulässig:
@@ -180,8 +180,8 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (7) Der Ersatz gemäß Abs. 2 Z 3 hat zu umfassen:
 - 1. den dem Ausmaß der Lehrpflichtermäßigung entsprechenden Aktivitätsaufwand für den Lehrer und
 - 2. einen Zuschlag im Ausmaß von 50% der dem Ausmaß der Lehrpflichtermäßigung entsprechenden Bezüge, von denen der Lehrer einen Pensionsbeitrag gemäß § 22 des Gehaltsgesetzes 1956 oder gemäß § 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, zu leisten hat.
-(8) In Bereichen, in denen insbesondere wegen der Arbeitsmarktsituation ein dringendes öffentliches Interesse gegeben ist, verstärkt Bewerber im Schuldienst zu beschäftigen oder Teilzeitkräfte zu gewinnen, kann - unabhängig von den Anlässen des Abs. 2 - die Lehrverpflichtung des Lehrers auf dessen Antrag bis auf die Hälfte ermäßigt werden, wenn dienstliche Interessen nicht entgegenstehen. Eine solche Ermäßigung wird für die Dauer eines Schuljahres oder eines Vielfachen eines Schuljahres wirksam und darf eine Gesamtdauer von insgesamt zehn Jahren nicht übersteigen. Der Antrag auf Ermäßigung ist spätestens drei Monate vor dem gewollten Wirksamkeitsbeginn zu stellen.
-(9) Während der Dauer einer Ermäßigung der Lehrverpflichtung nach Abs. 8 gebührt der Monatsbezug in dem Ausmaß, das dem Anteil der ermäßigten Lehrverpflichtung an der vollen Lehrverpflichtung entspricht. Von dieser Verminderung bleiben die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, unberührt. Die Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Zeitraum wirksam, für den die Ermäßigung gilt. Die Zeit der Ermäßigung gilt als Zeit der Herabsetzung der Lehrverpflichtung gemäß § 61 Abs. 13 des Gehaltsgesetzes 1956.
+(8) (Anm.: aufgehoben durch BGBl. I Nr. 61/1997)
+(9) (Anm.: aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12108339","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
@@ -281,8 +281,16 @@ Mitverwendung an einer Schule im Ausland
 
 § 14. Soweit durch die Bestimmungen dieses Bundesgesetzes für Lehrer, die sich am 31. August 1964 im Dienststande befanden, eine Erhöhung des Ausmaßes der Lehrverpflichtung in einzelnen Unterrichtsgegenständen eintritt, gilt für sie das am 31. August 1964 geltende Ausmaß der Lehrverpflichtung für diese Unterrichtsgegenstände weiter.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR12114008","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+Ermäßigung der Lehrverpflichtung
+§ 14a. (1) Auf Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind § 8 Abs. 8 und 9 in der bis zum 30. Juni 1997 geltenden Fassung und § 22 Abs. 4 des Gehaltsgesetzes 1956 in der bis zum 30. Juni 1997 geltenden Fassung weiterhin anzuwenden.
+(2) Das Außerkrafttreten des § 8 Abs. 8 mit 30. Juni 1997 bewirkt kein vorzeitiges Enden einer nach dieser Bestimmung erfolgten Ermäßigung der Lehrverpflichtung.
+(3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 2 BDG 1979 nicht anzurechnen.
+
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12111465","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 15","id":"NOR12114009","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die im § 13 Abs. 1 enthaltene Zitierung.
@@ -315,6 +323,7 @@ Mitverwendung an einer Schule im Ausland
 - 1. § 5, § 7 Abs. 1, § 8 Abs. 4 und 5 und
 - 2. die Aufhebung des § 7 Abs. 3
 mit 1. September 1996. § 7 Abs. 1 und 3 in der bis zum Ablauf des 31. August 1996 geltenden Fassung tritt mit 1. September 1998 wieder in Kraft.
+(12) § 14a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 und die Aufhebung des § 8 Abs. 8 und 9 durch das Bundesgesetz BGBl. I Nr. 61/1997 treten mit 1. Juli 1997 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
