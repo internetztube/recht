@@ -551,6 +551,12 @@ Verkehr mit Wein mit anderen Mitgliedstaaten
 
 § 48b. § 41 Abs. 1 erster Satz und Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2000 sind auf Zwischenerzeugnisse anzuwenden, für welche die Steuerschuld nach dem 31. Dezember 2001 entsteht. § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 427/1996 ist weiterhin auf Zwischenerzeugnisse anzuwenden, für welche die Steuerschuld vor dem 1. Juni 2000 entsteht.
 
+## § 48c
+<!-- {"label":"§ 48c","id":"NOR40014112","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 48c. (1) § 4 Abs. 1 Z 3 letzter Satz, § 7 Abs. 2 vorletzter und letzter Satz, § 9 Abs. 4, § 13 Abs. 3 letzter Satz, § 16 Abs. 5 und 6, § 17 Abs. 3, § 20 Abs. 1 erster Satz, Abs. 5 letzter Satz und Abs. 6 erster Satz, § 23 Abs. 5 letzter Satz, § 28 Abs. 2, § 29 Abs. 2, § 30 Abs. 1 Z 7 und 8 sowie Abs. 3, § 32 Abs. 4, § 33 vorletzter und letzter Satz, § 35 Abs. 2 Z 5 lit. c und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten am 1. Jänner 2001 in Kraft. § 3 Abs. 1, § 18 und § 41 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten am 1. Jänner 2002 in Kraft.
+(2) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2000 ist weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Jänner 2002 entstanden ist. § 3 Abs. 1 BGBl. I Nr. 142/2000 ist auf Waren anzuwenden, für welche die Steuerschuld nach dem 31. Dezember 2001 entsteht.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12053328","since":"1995-01-01"} -->
 
