@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12039225","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12041040","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 Entstehung der Gebührenpflicht
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -45,7 +45,7 @@ Protokollaranträgen mit dem Beginn der Niederschrift;
 - 3. bei Gebühren für Entscheidungen über Unterhaltsansprüche im
 außerstreitigen Verfahren mit der Zustellung der Entscheidung an den Unterhaltsschuldner;
 - 4. hinsichtlich der Gebühren für die Eintragung in die öffentlichen
-Bücher oder Register mit der Vornahme der Eintragung; in den Fällen der Selbstberechnung der Grunderwerbsteuer (§ 11 Grunderwerbsteuergesetz 1987) wird der Anspruch des Bundes auf die Eintragungsgebühr nach Tarifpost 9 lit. b Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer maßgebenden Zeitpunkt begründet;
+Bücher oder Register mit der Vornahme der Eintragung; in den Fällen der Selbstberechnung der Grunderwerbsteuer (§ 11 Grunderwerbsteuergesetz 1987) oder der Schenkungssteuer (§ 23a Erbschafts- und Schenkungssteuergesetz 1955) wird der Anspruch des Bundes auf die Eintragungsgebühr nach Tarifpost 9 lit. b Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der Schenkungssteuer maßgebenden Zeitpunkt begründet;
 - 5. hinsichtlich der Gebühren für die gerichtliche Hinterlegung von
 Urkunden (§§ 434 bis 437, 451 Abs. 2 ABGB), die pfandweise Beschreibung (§§ 90 bis 95 EO) sowie die Einreihung der Protokollsabschrift über den Zuschlag (§ 183 EO) mit der Bewilligung;
 - 6. hinsichtlich der Pauschalgebühren, die in Tarifpost 14 Z 1, 2
@@ -65,7 +65,7 @@ Beginn.
 (3) Die im Tarif „für jede Seite“ festgesetzte Gebühr ist im vollen Betrag zu bezahlen, auch wenn die Seite nur teilweise beschrieben ist. Unbeschriebene Seiten sind bei der Berechnung der Gebühr nicht zu berücksichtigen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR12037797","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR12041041","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 II. Art der Gebührenentrichtung
 § 4. (1) Wird der Anspruch des Bundes auf die Gebühren mit der Überreichung der Eingabe (§ 2 Z 1 lit. a, d, e, h, Z 2 und 7) begründet, so können die Gebühren durch Verwendung von Gerichtskostenmarken, durch Freistempelabdrucke, durch Einzahlung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, oder durch Bareinzahlung beim Rechnungsführer (bei der Kasse) dieses Gerichtes entrichtet werden. Wird zur Abfrage aus einer Datenbank eine Übermittlungsstelle in Anspruch genommen, so hat die Verordnung, die die Gebühren bestimmt, auch Art und Zeitpunkt der Entrichtung zu bestimmen; in diesem Fall sind die Gebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
@@ -79,7 +79,7 @@ II. Art der Gebührenentrichtung
 - b) eine Gleichschrift des spätestens zugleich mit dem Schriftsatz abzusendenden Überweisungsauftrages, wenn darauf der Parteienvertreter oder die öffentlich-rechtliche Körperschaft mit Datum und Unterschrift bestätigt, daß der Überweisungsauftrag unter einem unwiderruflich erteilt wird.
 (4) Wird eine Eingabe im Weg des elektronischen Rechtsverkehrs (§§ 89a bis 89d GOG) eingebracht, so sind die Gebühren durch Abbuchung und Einziehung (Abs. 2 Z 2) zu entrichten; in diesem Fall darf ein höchstens abzubuchender Betrag nicht angegeben werden. Das gilt auch für Körperschaften des öffentlichen Rechts und Rechtsträger, welche einer behördlichen Wirtschaftsaufsicht unterliegen.
 (5) Der Bundesminister für Justiz hat nach den Grundsätzen einer einfachen und sparsamen Verwaltung durch Verordnung die näheren Umstände des Abbuchungs- und Einziehungsverfahrens zu regeln, hiefür ein Justizkonto zu bestimmen und nach Maßgabe der technischen Möglichkeiten den Zeitpunkt festzulegen, ab dem Gebühren durch Abbuchung und Einziehung entrichtet werden können.
-(5a) In den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987) ist die gerichtliche Eintragungsgebühr bei dem für die Erhebung der Grunderwerbsteuer zuständigen Finanzamt zu entrichten; wurde aber die Eintragungsgebühr nicht oder in zu geringer Höhe entrichtet, so ist der Fehlbetrag und der im § 31 Abs. 5 angeführte Mehrbetrag abweichend von dieser Regelung nach den Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962 einzubringen.
+(5a) In den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987, § 23a Erbschafts- und Schenkungssteuergesetz 1955) ist die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt zu entrichten; wurde aber die Eintragungsgebühr nicht oder in zu geringer Höhe entrichtet, so ist der Fehlbetrag und der im § 31 Abs. 5 angeführte Mehrbetrag abweichend von dieser Regelung nach den Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962 einzubringen.
 (6) Die festen Gebühren, die in den Tarifposten 9 lit. c (Grundbuchsauszüge), lit. d (Abschriftgebühr), 10 III (Firmenbuch- und Schiffsregisterauszüge), 11 (Beglaubigungen und Beurkundungen), 14 Z 3 (Justizverwaltungsgebühren) und 15 (Abschriften und Amtsbestätigungen) angeführt sind, sind durch Verwendung von Gerichtskostenmarken zu entrichten.
 (7) Ist bereits ein Zahlungsauftrag erlassen worden, so können die Gebühren durch Einzahlung oder durch Überweisung auf das Postscheckkonto des Gerichtes oder der Einbringungsstelle entrichtet werden.
 
@@ -109,12 +109,12 @@ Elektronischer Rechtsverkehr
 § 6a. Wird der das Verfahren einleitende Schriftsatz im Weg des elektronischen Rechtsverkehrs eingebracht (§§ 89a bis 89e GOG), so verringern sich die Gerichtsgebühren, die hiefür zu entrichten sind, um 50 S.
 
 ## Art. 1 § 6b
-<!-- {"label":"Art. 1 § 6b","id":"NOR12039592","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"Art. 1 § 6b","id":"NOR12041042","since":"2000-01-01"} -->
 
-§ 6b. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung bei einer Einsicht in die Register, Vormerkungen, Verzeichnisse und in die Ediktsdatei ist - sofern in den besonderen Bestimmungen sowie in den dem vorliegenden Bundesgesetz angeschlossenen Tarif (samt Anmerkungen) nichts anderes vorgesehen ist - eine Gerichtsgebühr von 0,5 Groschen je dem Einsichtnehmenden übermittelten Zeichen zu entrichten. Wird zu dieser Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist der Bundesminister für Justiz ermächtigt, unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand Art und Zeitpunkt der Entrichtung der Gerichtsgebühr durch Verordnung zu bestimmen; in diesem Fall sind die Gerichtsgebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
+§ 6b. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung bei einer Einsicht in die Register, Vormerkungen und Verzeichnisse ist - sofern in den besonderen Bestimmungen sowie in dem diesem Bundesgesetz angeschlossenen Tarif (samt Anmerkungen) nichts anderes vorgesehen ist - eine Gerichtsgebühr von 0,5 Groschen je dem Einsichtnehmenden übermittelten Zeichen zu entrichten. Wird zu dieser Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist der Bundesminister für Justiz ermächtigt, unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand Art und Zeitpunkt der Entrichtung der Gerichtsgebühr durch Verordnung zu bestimmen; in diesem Fall sind die Gerichtsgebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
 (2) Der Bundesminister für Justiz hat durch Verordnung den im Abs. 1 genannten Betrag neu festzusetzen, sobald und soweit sich der vom Österreichischen Statistischen Zentralamt verlautbarte Verbraucherpreisindex 1986 oder der an seine Stelle tretende Index gegenüber der für Mai 1996 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10 vH geändert hat. Der neue Betrag ist aus dem im Abs. 1 genannten Betrag im Verhältnis der Veränderung der für Mai 1996 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf den nächsthöheren Zehntelgroschen aufzurunden; der neue Betrag gilt ab dem der Verlautbarung durch das Österreichische Statistische Zentralamt folgenden übernächsten Monatsersten.
 (3) § 31a ist auf die im Abs. 1 angeführten Vorgänge nicht anzuwenden.
-(4) Vorgänge nach § 89k Abs. 3 GOG sind gebührenfrei.
+(4) Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
 
 ## Art. 1 § 7
 <!-- {"label":"Art. 1 § 7","id":"NOR12039226","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
@@ -312,20 +312,20 @@ außerstreitigen Verfahren
 (3) Die Zahlungspflicht für die Eintragungsgebühr erlischt, wenn die Grundbuchseintragung auf Grund eines Rekurses gegen den Bewilligungsbeschluß gelöscht wird. Bereits entrichtete Gerichtsgebühren sind zurückzuzahlen; bei teilweiser Löschung sind entrichtete Gerichtsgebühren verhältnismäßig zurückzuzahlen.
 
 ## Art. 1 § 26
-<!-- {"label":"Art. 1 § 26","id":"NOR12037798","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+<!-- {"label":"Art. 1 § 26","id":"NOR12041045","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 Wertberechnung für die Eintragungsgebühr
-§ 26. (1) Der für die Berechnung der Eintragungsgebühr maßgebende Wert ist bei der Eintragung des Eigentumsrechtes und des Baurechtes - ausgenommen in den Fällen der Vormerkung - sowie bei der Anmerkung der Rechtfertigung der Vormerkung zum Erwerb des Eigentums und des Baurechtes mit dem Betrag anzusetzen, der der Ermittlung der Grunderwerbsteuer oder Erbschafts- und Schenkungssteuer zugrunde zu legen wäre; hiebei sind Steuerbegünstigungen nicht zu berücksichtigen. Wenn keine Selbstberechnung nach § 11 des Grunderwerbsteuergesetzes 1987 vorgenommen wurde, hat das Finanzamt diesen Betrag (Bemessungsgrundlage) in der Unbedenklichkeitsbescheinigung anzugeben; dies gilt auch für den Fall, als die Vorschreibung der Grunderwerbsteuer oder der Erbschafts- und Schenkungssteuer unterbleibt. Soll das Eigentumsrecht oder das Baurecht auf mehrere Personen übertragen werden, so sind die auf jeden Berechtigten entfallenden Teilwerte vom Finanzamt gesondert anzuführen. Das Finanzamt hat die in der Unbedenklichkeitsbescheinigung angegebene Bemessungsgrundlage zu berichtigen, wenn sich ihre Unrichtigkeit im Zuge eines die Grunderwerbsteuer oder die Erbschafts- und Schenkungssteuer betreffenden abgabenbehördlichen Verfahrens oder auf Grund einer Anfrage der mit der Einhebung der Eintragungsgebühr betrauten Stellen herausstellt. Erfolgt eine solche Berichtigung nach der in Rechtskraft erwachsenen Vorschreibung der Eintragungsgebühr, so ist die Eintragungsgebühr von Amts wegen neu zu bemessen. Im Zwangsversteigerungsverfahren ist die Höhe des Meistbotes (Überbotes, Übernahmspreises) maßgebend.
-(1a) Stellt sich die Unrichtigkeit der Angaben in der Selbstberechnungserklärung nach § 12 des Grunderwerbsteuergesetzes 1987 nachträglich - beispielsweise auf Grund einer Mitteilung des Finanzamts nach § 16 des Grunderwerbsteuergesetzes 1987, eines die Grunderwerbsteuer betreffenden abgabenbehördlichen Verfahrens oder einer Anfrage einer mit der Einbringung der Eintragungsgebühr betrauten Stelle - heraus, so ist die Eintragungsgebühr von Amts wegen neu zu bemessen; dies gilt auch dann, wenn sich die Unrichtigkeit der Angaben erst nach Eintritt der Rechtskraft der Gebührenvorschreibung herausstellt.
+§ 26. (1) Der für die Berechnung der Eintragungsgebühr maßgebende Wert ist bei der Eintragung des Eigentumsrechtes und des Baurechtes - ausgenommen in den Fällen der Vormerkung - sowie bei der Anmerkung der Rechtfertigung der Vormerkung zum Erwerb des Eigentums und des Baurechtes mit dem Betrag anzusetzen, der der Ermittlung der Grunderwerbsteuer oder Erbschafts- und Schenkungssteuer zugrunde zu legen wäre; hiebei sind Steuerbegünstigungen nicht zu berücksichtigen. Wenn keine Selbstberechnung nach § 11 des Grunderwerbsteuergesetzes 1987 oder § 23a des Erbschafts- und Schenkungssteuergesetzes 1955 vorgenommen wurde, hat das Finanzamt diesen Betrag (Bemessungsgrundlage) in der Unbedenklichkeitsbescheinigung anzugeben; dies gilt auch für den Fall, als die Vorschreibung der Grunderwerbsteuer oder der Erbschafts- und Schenkungssteuer unterbleibt. Soll das Eigentumsrecht oder das Baurecht auf mehrere Personen übertragen werden, so sind die auf jeden Berechtigten entfallenden Teilwerte vom Finanzamt gesondert anzuführen. Das Finanzamt hat die in der Unbedenklichkeitsbescheinigung angegebene Bemessungsgrundlage zu berichtigen, wenn sich ihre Unrichtigkeit im Zuge eines die Grunderwerbsteuer oder die Erbschafts- und Schenkungssteuer betreffenden abgabenbehördlichen Verfahrens oder auf Grund einer Anfrage der mit der Einhebung der Eintragungsgebühr betrauten Stellen herausstellt. Erfolgt eine solche Berichtigung nach der in Rechtskraft erwachsenen Vorschreibung der Eintragungsgebühr, so ist die Eintragungsgebühr von Amts wegen neu zu bemessen. Im Zwangsversteigerungsverfahren ist die Höhe des Meistbotes (Überbotes, Übernahmspreises) maßgebend.
+(1a) Stellt sich die Unrichtigkeit der Angaben in der Selbstberechnungserklärung nach § 12 des Grunderwerbsteuergesetzes 1987 oder § 23a Abs. 6 des Erbschafts- und Schenkungssteuergesetzes 1955 nachträglich - beispielsweise auf Grund einer Mitteilung des Finanzamts (§ 16 des Grunderwerbsteuergesetzes 1987 oder § 23a Abs. 9 des Erbschafts- und Schenkungssteuergesetzes 1955), eines die selbstberechnete Steuer betreffenden abgabenbehördlichen Verfahrens oder einer Anfrage einer mit der Einbringung der Eintragungsgebühr betrauten Stelle - heraus, so ist die Eintragungsgebühr von Amts wegen neu zu bemessen; dies gilt auch dann, wenn sich die Unrichtigkeit der Angaben erst nach Eintritt der Rechtskraft der Gebührenvorschreibung herausstellt.
 (2) Bei der Eintragung zum Erwerb eines Pfandrechtes und bei der Anmerkung der Rangordnung für eine beabsichtigte Verpfändung bestimmt sich der Wert nach dem Nennbetrag (Höchstbetrag, § 14 Abs. 2 GBG 1955) der Forderung einschließlich der Nebengebührensicherstellung. Bei Afterpfandrechten kann dieser Wert nie größer sein als der der belasteten Forderung.
 (3) Wird die Eintragung von mehreren Berechtigten in einer Eingabe verlangt, so ist die Eintragungsgebühr für jeden Berechtigten nach dem Wert seiner Rechte zu berechnen.
 (4) Wird eine Eintragung zum Erwerb eines Rechtes gemeinschaftlich von einer oder mehreren gebührenpflichtigen und gebührenbefreiten Personen begehrt, so ist die Gebühr nur nach dem Anteil des Gebührenpflichtigen zu berechnen.
 
 ## Art. 1 § 26a
-<!-- {"label":"Art. 1 § 26a","id":"NOR12037799","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+<!-- {"label":"Art. 1 § 26a","id":"NOR12041046","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
-Mitteilungspflicht
-§ 26a. Stellt sich bei Erledigung des Grundbuchsantrags heraus, daß die in der Selbstberechnungserklärung nach § 12 des Grunderwerbsteuergesetzes 1987 angegebene Bemessungsgrundlage offenbar unrichtig ist, so hat das Grundbuchsgericht hievon das zur Erhebung der Grunderwerbsteuer zuständige Finanzamt ohne unnötigen Aufschub zu verständigen.
+**Mitteilungspflicht**
+§ 26a. Stellt sich bei Erledigung des Grundbuchsantrags heraus, daß die in der Selbstberechnungserklärung nach § 12 des Grunderwerbsteuergesetzes 1987 oder § 23a Abs. 6 des Erbschafts- und Schenkungssteuergesetzes 1955 angegebene Bemessungsgrundlage offenbar unrichtig ist, so hat das Grundbuchsgericht hievon das für die Erhebung der jeweiligen Steuer zuständige Finanzamt ohne unnötigen Aufschub zu verständigen.
 
 ## Art. 1 § 27
 <!-- {"label":"Art. 1 § 27","id":"NOR12033563","since":"1985-01-01"} -->
@@ -363,20 +363,20 @@ VIII. Abschriftgebühr im Strafverfahren
 § 29a. Die Tarifpost 15 ist auch auf die Strafverfahren anzuwenden, die von Amts wegen zu verfolgende Straftaten zum Gegenstand haben; § 45 Abs. 2 und § 45a StPO bleiben unberührt.
 
 ## Art. 1 § 30
-<!-- {"label":"Art. 1 § 30","id":"NOR12040022","since":"1997-07-12","amended_by":"BGBl. I Nr. 70/1997"} -->
+<!-- {"label":"Art. 1 § 30","id":"NOR12041047","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
-D. ÄNDERUNG DER GEBÜHRENPFLICHT. RÜCKZAHLUNG VON GEBÜHREN
+**D. ÄNDERUNG DER GEBÜHRENPFLICHT. RÜCKZAHLUNG VON GEBÜHREN**
 § 30. (1) Ist in diesem Bundesgesetz nichts anderes bestimmt, erlischt die Gebührenpflicht, wenn sie durch eine nachfolgende Entscheidung berührt wird.
 (2) Gebühren sind zurückzuzahlen:
 - 1. wenn sie ohne Zahlungsauftrag entrichtet wurden, sich aber in der Folge ergibt, daß überhaupt nichts oder ein geringerer Betrag geschuldet wurde;
 - 2. wenn die Gebühr vor Vornahme der Amtshandlung zu entrichten war, ihre Vornahme jedoch unterbleibt.
-(2a) Wird der Anspruch des Bundes auf eine Eintragungsgebühr zu dem für die Fälligkeit der Grunderwerbsteuer maßgebenden Zeitpunkt begründet (§ 2 Z 4 zweiter Halbsatz), so ist die entrichtete Gebühr auf Antrag der Partei, die die Gebühr beigebracht hat, zurückzuzahlen, wenn die Grundbuchseintragung nicht vorgenommen wurde und wenn der Rückzahlungswerber eine Bescheinigung des für die Erhebung der Grunderwerbsteuer zuständigen Finanzamts vorlegt, daß die Eintragungsgebühr beim Finanzamt entrichtet worden ist. Wird nach Rückzahlung der Gebühr die Eintragung bewirkt, so wird die Gebühr zu dem im § 2 Z 4 zweiter Halbsatz angeführten Zeitpunkt fällig; in diesem Fall ist die Gebühr nach den Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962 einzubringen.
+(2a) Wird der Anspruch des Bundes auf eine Eintragungsgebühr zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der Schenkungssteuer maßgebenden Zeitpunkt begründet (§ 2 Z 4 zweiter Halbsatz), so ist die entrichtete Gebühr auf Antrag der Partei, die die Gebühr beigebracht hat, zurückzuzahlen, wenn die Grundbuchseintragung nicht vorgenommen wurde und wenn der Rückzahlungswerber eine Bescheinigung des für die Erhebung der jeweiligen Steuer zuständigen Finanzamts vorlegt, daß die Eintragungsgebühr beim Finanzamt entrichtet worden ist. Wird nach Rückzahlung der Gebühr die Eintragung bewirkt, so wird die Gebühr zu dem im § 2 Z 4 zweiter Halbsatz angeführten Zeitpunkt fällig; in diesem Fall ist die Gebühr nach den Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962 einzubringen.
 (3) Die Rückzahlung hat der Kostenbeamte von Amts wegen oder auf Antrag der Partei, die die Gebühr entrichtet hat, zu verfügen. Hält der Kostenbeamte den Rückzahlungsanspruch nicht für begründet, dann entscheidet über den Rückzahlungsantrag der Präsident des Gerichtshofes erster Instanz mit Bescheid. Gegen diesen Bescheid ist ein ordentliches Rechtsmittel nicht zulässig.
 (3a) Die Entscheidung über einen Rückzahlungsantrag kann ausgesetzt werden, wenn wegen einer gleichen oder ähnlichen Rechtsfrage vor einem Gericht ein Verfahren anhängig ist, dessen Ausgang von wesentlicher Bedeutung für die Entscheidung über den Antrag ist, und der Aussetzung nicht überwiegende Interessen der Partei entgegenstehen. Die Aussetzung hat der Präsident des Gerichtshofs erster Instanz auszusprechen. Nach rechtskräftiger Beendigung des Gerichtsverfahrens, das Anlaß zur Aussetzung gegeben hat, ist das Verfahren von Amts wegen fortzusetzen.
 (4) Der Anspruch auf Rückzahlung erlischt fünf Jahre nach Ablauf des Kalenderjahrs, in dem die Gebühr entrichtet wurde.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR12039876","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR12041048","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 E. FEHLBETRÄGE UND HAFTUNG
 § 31. (1) Wird der Anspruch des Bundes auf eine Gebühr mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis c, e, h, Z 2 und 7) begründet und ist die Gebühr nicht oder nicht vollständig beigebracht worden oder die Einziehung erfolglos geblieben, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 3 000 S nicht übersteigen.
@@ -386,7 +386,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 - b) im Fall der Überweisung der Gerichtsgebühren der Überweisungsauftrag spätestens am Tag der Überreichung der Eingabe von dem Kreditinstitut (§ 1 Abs. 1 KWG) entgegengenommen und der Betrag innerhalb von 10 Tagen nach dem jeweiligen im § 2 angeführten Zeitpunkt dem Postscheck(Sonder)konto des Gerichtes gutgeschrieben wird;
 - c) die Eingabe von einem nach § 64 Abs. 1 Z 3 ZPO beigegebenen Rechtsanwalt verfaßt oder überreicht wird.
 (4) Der Kostenbeamte kann von der Vorschreibung des Mehrbetrages nach Abs. 1 absehen, wenn dem Zahlungspflichtigen nicht zugemutet werden konnte, mit der Überreichung des Schriftsatzes bis zur Entscheidung über seinen in der Folge abgewiesenen Antrag auf Bewilligung der Verfahrenshilfe (§ 64 Abs. 1 Z 1 lit. a ZPO) zuzuwarten, und dieser Antrag bei Würdigung der Umstände des Einzelfalles - insbesondere im Hinblick auf den Inhalt des vorgelegten Vermögensbekenntnisses (§ 66 Abs. 1 ZPO) - nicht von vornherein als unberechtigt anzusehen war.
-(5) Wurde in den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987) die gerichtliche Eintragungsgebühr bei dem für die Erhebung der Grunderwerbsteuer zuständigen Finanzamt nicht oder in zu geringer Höhe entrichtet, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 3 000 S nicht übersteigen. Für den Fehlbetrag sowie den Mehrbetrag haftet als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen der im § 11 Abs. 1 des Grunderwerbsteuergesetzes 1987 angeführte Parteienvertreter, der den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Eintragungsgebühr begründet wurde, verfaßt oder überreicht hat.
+(5) Wurde in den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987, § 23a Erbschafts- und Schenkungssteuergesetz 1955) die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt nicht oder in zu geringer Höhe entrichtet, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 3 000 S nicht übersteigen. Für den Fehlbetrag sowie den Mehrbetrag haftet als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen der im § 11 Abs. 1 des Grunderwerbsteuergesetzes 1987 bzw. § 23a Abs. 1 des Erbschafts- und Schenkungssteuergesetzes 1955 angeführte Parteienvertreter, der den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Eintragungsgebühr begründet wurde, verfaßt oder überreicht hat.
 
 ## Art. 1 § 31a
 <!-- {"label":"Art. 1 § 31a","id":"NOR12038183","since":"1995-10-01","amended_by":"BGBl. Nr. 521/1995"} -->
@@ -396,7 +396,7 @@ Neufestsetzung von Gebühren und Bemessungsgrundlagen
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 5 Millionen Schilling sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12041049","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12041050","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
