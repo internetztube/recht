@@ -42,6 +42,12 @@ language_status: "official"
 - 2. eine Privaturkunde über ein unter die §§ 18 bis 20 und 22 fallendes Geschäft nach § 54 Notariatsordnung bekräftigt, auch wenn die Errichtung des Notariatsaktes oder die Bekräftigung der Privaturkunde nur vorgenommen worden ist, um einen Anspruch vollstreckbar zu machen, oder
 - 3. für die Verfassung einer Urkunde ein von einer Gebietskörperschaft oder einer unter öffentlicher Aufsicht stehendem Kreditinstitut oder Versicherungsunternehmung zur Verfügung gestelltes Formblatt ohne wesentliche Änderung oder Ergänzung verwenden kann.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40022018","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+
+**Gebühr bei Behinderung einer Partei**
+§ 4a. Ergibt sich bei sonst gleichen Voraussetzungen für die Erfüllung eines Auftrages aus der Behinderung einer Partei ein zusätzliches oder strengeres Beurkundungserfordernis, ist dieser Umstand bei Berechnung der tarifmäßigen Gebühr außer acht zu lassen.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12029171","since":"1974-01-01"} -->
 
@@ -91,10 +97,10 @@ language_status: "official"
 § 10. Die Gerichtsgebühren, die Stempel- und Rechtsgebühren, die Postgebühren, die angemessenen Kosten notwendiger Ermittlungen, die auf Ersuchen des Notars vorgenommen werden, die Entfernungsgebühren und sonstige Barauslagen sowie die Umsatzsteuer sind gesondert zu ersetzen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12029177","since":"1974-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40022019","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Aufrundung
-§ 11. Die Gebührenbeträge sind auf volle Schilling aufzurunden.
+**Aufrundung**
+§ 11. Gebührenbeträge sind auf volle 10 Cent aufzurunden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12029178","since":"1974-01-01"} -->
@@ -139,106 +145,202 @@ Aufrundung
 (2) Die Notariatskammer hat auf Ersuchen des Gerichtes eine Stellungnahme über die Richtigkeit und Angemessenheit der beanspruchten Gebühren zu erstatten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12039340","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
+<!-- {"label":"§ 18","id":"NOR40022020","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **II. ABSCHNITT**
 **TARIF**
 **Wertgebühren**
 § 18. (1) Für zweiseitige Rechtsgeschäfte, soweit sie nicht unter die §§ 19, 20 oder 22 fallen, beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 105 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 208 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 60 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 179 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 263 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 442 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 555 S mehr,
-- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 666 S mehr,
-- 9. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 100 000 S um 1 332 S mehr,
-- 10. über 5 000 000 S bis einschließlich 10 000 000 S für je angefangene weitere 500 000 S um 1 332 S mehr,
-- 11. über 10 000 000 S für je angefangene weitere 1 000 000 S um 1 332 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
+- 1. bis einschließlich 70 Euro 7,60 Euro (Anm. 1),
+- 2. über 70 Euro bis einschließlich 150 Euro 15,10 Euro (Anm. 2),
+- 3. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 4,40 Euro (Anm. 3) mehr,
+- 4. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 13 Euro (Anm. 4) mehr,
+- 5. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 19,10 Euro (Anm. 5) mehr,
+- 6. über 4 360 Euro bis einschließlich 7 270 Euro für je angefangene weitere 730 Euro um 32,10 Euro (Anm. 6) mehr,
+- 7. über 7 270 Euro bis einschließlich 21 800 Euro für je angefangene weitere 1 820 Euro um 40,30 Euro (Anm. 7) mehr,
+- 8. über 21 800 Euro bis einschließlich 72 670 Euro für je angefangene weitere 3 630 Euro um 48,40 Euro (Anm. 8) mehr,
+- 9. über 72 670 Euro bis einschließlich 363 360 Euro für je angefangene weitere 7 270 Euro um 96,80 Euro (Anm. 9) mehr,
+- 10. über 363 360 Euro bis einschließlich 726 730 Euro für je angefangene weitere 36 340 Euro um 96,80 Euro (Anm. 9) mehr,
+- 11. über 726 730 Euro für je angefangene weitere 72 670 Euro um 96,80 Euro (Anm. 9) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 3 633 640 Euro entspräche.
 (2) Betrifft jedoch das Rechtsgeschäft hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet sind, und dient es unmittelbar land- oder forstwirtschaftlichen Zwecken, so beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 66 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 132 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 48 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 113 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 171 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 226 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 555 S mehr,
-- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 666 S mehr,
-- 9. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 100 000 S um 1 332 S mehr,
-- 10. über 5 000 000 S bis einschließlich 10 000 000 S für je angefangene weitere 500 000 S um 1 332 S mehr,
-- 11. über 10 000 000 S für je angefangene weitere 1 000 000 S um 1 332 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
+- 1. bis einschließlich 70 Euro 4,80 Euro (Anm. 10),
+- 2. über 70 Euro bis einschließlich 150 Euro 9,60 Euro (Anm. 11),
+- 3. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 3,50 Euro (Anm. 12) mehr,
+- 4. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um weitere 8,20 Euro (Anm. 13) mehr,
+- 5. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 12,40 Euro (Anm. 14) mehr,
+- 6. über 4 360 Euro bis einschließlich 7 270 Euro für je angefangene weitere 730 Euro um 16,40 Euro (Anm. 15) mehr,
+- 7. über 7 270 Euro bis einschließlich 21 800 Euro für je angefangene weitere 1 820 Euro um 40,30 Euro (Anm .7) mehr,
+- 8. über 21 800 Euro bis einschließlich 72 670 Euro für je angefangene weitere 3 630 Euro um 48,40 Euro (Anm. 8) mehr,
+- 9. über 72 670 Euro bis einschließlich 363 360 Euro für je angefangene weitere 7 270 Euro um 96,80 Euro (Anm. 9) mehr,
+- 10. über 363 360 Euro bis einschließlich 726 730 Euro für je angefangene weitere 36 340 Euro um 96,80 Euro (Anm. 9) mehr,
+- 11. über 726 730 Euro für je angefangene weitere 72 670 Euro um 96,80 Euro (Anm. 9) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 3 633 640 Euro entspräche.
+(_______________________
+Anm. 1: gemäß BGBl. II Nr. 218/2010 ab 1.8.2010: 9,20 Euro
+gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 12 Euro
+Anm. 2: ab 1.8.2010: 18,20 Euro
+ab 1.5.2023: 23,70 Euro
+Anm. 3: ab 1.8.2010: 5,30 Euro
+ab 1.5.2023: 6,90 Euro
+Anm. 4: ab 1.8.2010: 15,60 Euro
+ab 1.5.2023: 20,30 Euro
+Anm. 5: ab 1.8.2010: 23 Euro
+ab 1.5.2023: 29,90 Euro
+Anm. 6: ab 1.8.2010: 38,60 Euro
+ab 1.5.2023: 50,20 Euro
+Anm. 7: ab 1.8.2010: 48,40 Euro
+ab 1.5.2023: 63 Euro
+Anm. 8: ab 1.8.2010: 58,10 Euro
+ab 1.5.2023: 75,60 Euro
+Anm. 9: ab 1.8.2010: 116,20 Euro
+ab 1.5.2023: 151,10 Euro
+Anm. 10: ab 1.8.2010: 5,80 Euro
+ab 1.5.2023: 7,60 Euro
+Anm. 11: ab 1.8.2010: 11,60 Euro
+ab 1.5.2023: 15,10 Euro
+Anm. 12: ab 1.8.2010: 4,20 Euro
+ab 1.5.2023: 5,50 Euro
+Anm. 13: ab 1.8.2010: 9,90 Euro
+ab 1.5.2023: 12,90 Euro
+Anm. 14: ab 1.8.2010: 14,90 Euro
+ab 1.5.2023: 19,40 Euro
+Anm. 15: ab 1.8.2010: 19,70 Euro
+ab 1.5.2023: 25,70 Euro)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12039341","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
+<!-- {"label":"§ 19","id":"NOR40022021","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 19. (1) Für Verträge (Erklärungen) über Darlehen, sonstige Schuldbekenntnisse, Pfandbestellungen, Krediteinräumungen, Forderungsabtretungen oder Bürgschaften beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 58 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 113 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 42 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 124 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 171 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 263 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 339 S mehr
-- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 339 S mehr,
-- 9. über 1 000 000 S bis einschließlich 10 000 000 S für je angefangene weitere 100 000 S um 666 S mehr,
-- 10. über 10 000 000 S für je angefangene weitere 1 000 000 S um 666 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
+- 1. bis einschließlich 70 Euro 4,20 Euro (Anm. 1),
+- 2. über 70 Euro bis einschließlich 150 Euro 8,20 Euro (Anm. 2),
+- 3. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 3,10 Euro (Anm. 3) mehr,
+- 4. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 9 Euro (Anm. 4) mehr,
+- 5. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 12,40 Euro (Anm. 5) mehr,
+- 6. über 4 360 Euro bis einschließlich 7 270 Euro für je angefangene weitere 730 Euro um 19,10 Euro (Anm. 6) mehr,
+- 7. über 7 270 Euro bis einschließlich 21 800 Euro für je angefangene weitere 1 820 Euro um 24,60 Euro (Anm. 7) mehr,
+- 8. über 21 800 Euro bis einschließlich 72 670 Euro für je angefangene weitere 3 630 Euro um 24,60 Euro (Anm. 7) mehr,
+- 9. über 72 670 Euro bis einschließlich 726 730 Euro für je angefangene weitere 7 270 Euro um 48,40 Euro (Anm. 8) mehr,
+- 10. über 726 730 Euro für je angefangene weitere 72 670 Euro um 48,40 Euro (Anm. 8) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 3 633 640 Euro entspräche.
 (2) Betrifft jedoch der Vertrag (die Erklärung) hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet sind, und dient er (sie) unmittelbar land- oder forstwirtschaftlichen Zwecken, so beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 48 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 95 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 39 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 87 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 113 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 132 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 339 S mehr,
-- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 339 S mehr,
-- 9. über 1 000 000 S bis einschließlich 10 000 000 S für je angefangene weitere 100 000 S um 666 S mehr,
-- 10. über 10 000 000 S für je angefangene weitere 1 000 000 S um 666 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 50 000 000 S entspräche.
+- 1. bis einschließlich 70 Euro 3,50 Euro (Anm. 9),
+- 2. über 70 Euro bis einschließlich 150 Euro 6,90 Euro (Anm. 10),
+- 3. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 2,80 Euro (Anm. 11) mehr,
+- 4. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 6,30 Euro (Anm. 12) mehr,
+- 5. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 8,20 Euro (Anm. 2) mehr,
+- 6. über 4 360 Euro bis einschließlich 7 270 Euro für je angefangene weitere 730 Euro um 9,60 Euro (Anm. 13) mehr,
+- 7. über 7 270 Euro bis einschließlich 21 800 Euro für je angefangene weitere 1 820 Euro um 24,60 Euro (Anm. 7) mehr,
+- 8. über 21 800 Euro bis einschließlich 72 670 Euro für je angefangene weitere 3 630 Euro um 24,60 Euro (Anm. 7) mehr,
+- 9. über 72 670 Euro bis einschließlich 726 730 Euro für je angefangene weitere 7 270 Euro um 48,40 Euro (Anm. 8) mehr,
+- 10. über 726 730 Euro für je angefangene weitere 72 670 Euro um 48,40 Euro (Anm. 8) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 3 633 640 Euro entspräche.
+(________________________
+Anm. 1: gemäß BGBl. II Nr. 218/2010 ab 1.8.2010: 5,10 Euro
+gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 6,70 Euro
+Anm. 2: ab 1.8.2010: 9,90 Euro
+ab 1.5.2023: 12,90 Euro
+Anm. 3: ab 1.8.2010: 3,80 Euro
+ab 1.5.2023: 5 Euro
+Anm. 4: ab 1.8.2010: 10,80 Euro
+ab 1.5.2023: 14,10 Euro
+Anm. 5: ab 1.8.2010: 14,90 Euro
+ab 1.5.2023: 19,40 Euro
+Anm. 6: ab 1.8.2010: 23 Euro
+ab 1.5.2023: 29,90 Euro
+Anm. 7: ab 1.8.2010: 29,60 Euro
+ab 1.5.2023: 38,50 Euro
+Anm. 8: ab 1.8.2010: 58,10 Euro
+ab 1.5.2023: 75,60 Euro
+Anm. 9: ab 1.8.2010: 4,20 Euro
+ab 1.5.2023: 5,50 Euro
+Anm. 10: ab 1.8.2010: 8,30 Euro
+ab 1.5.2023: 10,80 Euro
+Anm. 11: ab 1.8.2010: 3,40 Euro
+ab 1.5.2023: 4,50 Euro
+Anm. 12: ab 1.8.2010: 7,60 Euro
+ab 1.5.2023: 9,90 Euro
+Anm. 13: ab 1.8.2010: 11,60 Euro
+ab 1.5.2023: 15,10 Euro)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12039342","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
+<!-- {"label":"§ 20","id":"NOR40022022","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 20. (1) Für Vereinbarungen, die sich nur auf Wertsicherung, Stundung oder Änderung der Verzinsung beziehen, für umfangreiche Vollmachten, die bereits die wesentlichen Bestimmungen des vorzunehmenden Rechtsgeschäfts enthalten, für Anweisungen und für Erklärungen, die die Zustimmung zu einer Einverleibung oder Löschung in den öffentlichen Büchern, eine Vorrangseinräumung oder den Verzicht auf einen bücherlichen Rang oder auf ein anderes bücherliches Recht enthalten, sowie für einseitige Erklärungen, die nicht unter eine andere Bestimmung dieses Tarifes fallen, beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 39 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 76 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 30 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 69 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 90 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 106 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 136 S mehr,
-- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 270 S mehr,
-- 9. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 250 000 S um 270 S mehr,
-- 10. über 5 000 000 S für je angefangene weitere 500 000 S um 270 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 10 000 000 S entspräche.
-(2) Betrifft jedoch ein in Abs. 1 genanntes Geschäft hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet sind, und dient es unmittelbar land- oder forstwirtschaftlichen Zwecken, so beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 30 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 60 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 23 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 53 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 69 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 76 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 90 S mehr,
-- 8. über 300 000 S bis einschließlich 1 000 000 S für je angefangene weitere 50 000 S um 180 S mehr,
-- 9. über 1 000 000 S bis einschließlich 5 000 000 S für je angefangene weitere 250 000 S um 180 S mehr,
-- 10. über 5 000 000 S für je angefangene weitere 500 000 S um 180 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 10 000 000 S entspräche.
+- 1. bis einschließlich 70 Euro 2,80 Euro (Anm. 1),
+- 2. über 70 Euro bis einschließlich 150 Euro 5,50 Euro (Anm. 2),
+- 3. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 2,20 Euro (Anm. 3) mehr,
+- 4. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 5 Euro (Anm. 4) mehr,
+- 5. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 6,50 Euro (Anm.51) mehr,
+- 6. über 4 360 Euro bis einschließlich 7 270 Euro für je angefangene weitere 730 Euro um 7,70 Euro (Anm. 6) mehr,
+- 7. über 7 270 Euro bis einschließlich 21 800 Euro für je angefangene weitere 1 820 Euro um 9,90 Euro (Anm. 7) mehr,
+- 8. über 21 800 Euro bis einschließlich 72 670 Euro für je angefangene weitere 3 630 Euro um 19,60 Euro (Anm. 8) mehr,
+- 9. über 72 670 Euro bis einschließlich 363 360 Euro für je angefangene weitere 18 170 Euro um 19,60 Euro (Anm. 8) mehr,
+- 10. über 363 360 Euro für je angefangene weitere 36 340 Euro um 19,60 Euro (Anm. 8) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 726 730 Euro entspräche.
+(2) Betrifft jedoch ein im Abs. 1 genanntes Geschäft hauptsächlich Liegenschaften, die der Land- oder Forstwirtschaft gewidmet sind, und dient es unmittelbar land- oder forstwirtschaftlichen Zwecken, so beträgt die Wertgebühr bei einer Bemessungsgrundlage
+- 1. bis einschließlich 70 Euro 2,20 Euro (Anm. 3),
+- 2. über 70 Euro bis einschließlich 150 Euro 4,40 Euro (Anm. 9),
+- 3. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 1,70 Euro (Anm. 10) mehr,
+- 4. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 3,90 Euro (Anm. 11) mehr,
+- 5. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 5 Euro (Anm. 4) mehr,
+- 6. über 4 360 Euro bis einschließlich 7 270 Euro für je angefangene weitere 730 Euro um 5,50 Euro (Anm. 2) mehr,
+- 7. über 7 270 Euro bis einschließlich 21 800 Euro für je angefangene weitere 1 820 Euro um 6,50 Euro mehr,
+- 8. über 21 800 Euro bis einschließlich 72 670 Euro für je angefangene weitere 3 630 Euro um 13,10 Euro (Anm. 5) mehr,
+- 9. über 72 670 Euro bis einschließlich 363 360 Euro für je angefangene weitere 18 170 Euro um 13,10 Euro (Anm. 12) mehr,
+- 10. über 363 360 Euro für je angefangene weitere 36 340 Euro um 13,10 Euro (Anm. 12) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 726 730 Euro entspräche.
+(_______________________
+Anm. 1: gemäß BGBl. II Nr. 218/2010 ab 1.8.2010: 3,40 Euro
+gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 4,50 Euro
+Anm. 2: ab 1.8.2010: 6,60 Euro
+ab 1.5.2023: 8,60 Euro
+Anm. 3: ab 1.8.2010: 2,70 Euro
+ab 1.5.2023: 3,60 Euro
+Anm. 4: ab 1.8.2010: 6 Euro
+ab 1.5.2023: 7,80 Euro
+Anm. 5: ab 1.8.2010: 7,80 Euro
+ab 1.5.2023: 10,20 Euro
+Anm. 6: ab 1.8.2010: 9,30 Euro
+ab 1.5.2023: 12,10 Euro
+Anm. 7: ab 1.8.2010: 11,90 Euro
+ab 1.5.2023: 15,50 Euro
+Anm. 8: ab 1.8.2010: 23,60 Euro
+ab 1.5.2023: 30,70 Euro
+Anm. 9: ab 1.8.2010: 5,30 Euro
+ab 1.5.2023: 6,90 Euro
+Anm. 10: ab 1.8.2010: 2,10 Euro
+ab 1.5.2023: 2,80 Euro
+Anm. 11: ab 1.8.2010: 4,70 Euro
+ab 1.5.2023: 6,20 Euro
+Anm. 12: ab 1.8.2010: 15,80 Euro
+ab 1.5.2023: 20,60 Euro)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12029187","since":"1974-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40022023","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 21. Besorgt der Notar bei Geschäften, die unter die §§ 18 Abs. 2, § 19 Abs. 2 oder § 20 Abs. 2 fallen, auch die grundbücherliche Durchführung, so hat er für die damit verbundenen Tätigkeiten bei einer Bemessungsgrundlage bis einschließlich 100.000 S Anspruch auf zwei Drittel, bei einer Bemessungsgrundlage von über 100.000 S Anspruch auf die Hälfte der ihm für diese anderen Tätigkeiten zustehenden Entlohnung.
+§ 21. Besorgt der Notar bei Geschäften, die unter die §§ 18 Abs. 2, § 19 Abs. 2 oder § 20 Abs. 2 fallen, auch die grundbücherliche Durchführung, so hat er für die damit verbundenen Tätigkeiten bei einer Bemessungsgrundlage bis einschließlich 7 270 Euro Anspruch auf zwei Drittel, bei einer Bemessungsgrundlage von über 7 270 Euro Anspruch auf die Hälfte der ihm für diese anderen Tätigkeiten zustehenden Entlohnung.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12039343","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
+<!-- {"label":"§ 22","id":"NOR40022025","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 22. Für einfache Vollmachten, besonders wenn eine Drucksorte verwendet werden kann, und für Quittungen beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 5 000 S 21 S,
-- 2. über 5 000 S bis einschließlich 10 000 S, oder wenn der Wert nicht bestimmbar ist, 27 S,
-- 3. über 10 000 S bis einschließlich 30 000 S 30 S,
-- 4. über 30 000 S bis einschließlich 50 000 S 45 S,
-- 5. über 50 000 S bis einschließlich 100 000 S 65 S,
-- 6. über 100 000 S 90 S.
+- 1. bis einschließlich 360 Euro 1,50 Euro (Anm. 1),
+- 2. über 360 Euro bis einschließlich 730 Euro, oder wenn der Wert nicht bestimmbar ist, 2 Euro (Anm. 2),
+- 3. über 730 Euro bis einschließlich 2 180 Euro 2,20 Euro (Anm. 3),
+- 4. über 2 180 Euro bis einschließlich 3 630 Euro 3,30 Euro (Anm. 4),
+- 5. über 3 630 Euro bis einschließlich 7 270 Euro 4,70 Euro (Anm. 5),
+- 6. über 7 270 Euro 6,50 Euro (Anm. 6).
+(___________
+Anm. 1: gemäß BGBl. II Nr. 218/2010 ab 1.8.2010: 1,80 Euro
+gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 2,40 Euro
+Anm. 2: ab 1.8.2010: 2,40 Euro
+ab 1.5.2023: 3,20 Euro
+Anm. 3: ab 1.8.2010: 2,70 Euro
+ab 1.5.2023: 3,60 Euro
+Anm. 4: ab 1.8.2010: 4 Euro
+ab 1.5.2023: 5,20 Euro
+Anm. 5: ab 1.8.2010: 5,70 Euro
+ab 1.5.2023: 7,50 Euro
+Anm. 6: ab 1.8.2010: 7,80 Euro
+ab 1.5.2023: 10,20 Euro)
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12039344","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
+<!-- {"label":"§ 23","id":"NOR40023534","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
 
 § 23. (1) Für Proteste über Wechsel, Schecks und andere Urkunden beträgt die Wertgebühr bei einer Bemessungsgrundlage
 - 1. bis einschließlich 2 000 S 58 S,
@@ -248,38 +350,67 @@ Aufrundung
 (2) Für jede weitere Vorlegung des Wechsels, des Schecks oder der anderen Urkunde und für die Nachfrage bei der Meldebehörde ist die Zeitgebühr, jedoch für die halbe Stunde nie mehr als die Wertgebühr zu entrichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12039345","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
+<!-- {"label":"§ 24","id":"NOR40022034","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 24. (1) Für die Übernahme von Geldern, Sparbüchern, Wertpapieren und Wertsachen zur Verwahrung einschließlich der Verbuchung, Verrechnung und Ausfolgung an den bestimmten Empfänger, der Rückstellung an den Übergeber oder der Besorgung des Erlages bei Behörden beträgt die Wertgebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 1 000 S 21 S,
-- 2. über 1 000 S bis einschließlich 2 000 S 34 S,
-- 3. über 2 000 S bis einschließlich 15 000 S für je angefangene weitere 1 000 S um 15 S mehr,
-- 4. über 15 000 S bis einschließlich 30 000 S für je angefangene weitere 2 500 S um 30 S mehr,
-- 5. über 30 000 S bis einschließlich 60 000 S für je angefangene weitere 5 000 S um 66 S mehr,
-- 6. über 60 000 S bis einschließlich 100 000 S für je angefangene weitere 10 000 S um 87 S mehr,
-- 7. über 100 000 S bis einschließlich 300 000 S für je angefangene weitere 25 000 S um 226 S mehr,
-- 8. über 300 000 S für je angefangene weitere 50 000 S um 450 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 1 000 000 S entspräche.
+- 1. bis einschließlich 70 Euro 1,50 Euro (Anm. 1),
+- 2. über 70 Euro bis einschließlich 150 Euro 2,50 Euro (Anm. 2),
+- 3. über 150 Euro bis einschließlich 1 090 Euro für je angefangene weitere 70 Euro um 1,10 Euro (Anm. 3) mehr,
+- 4. über 1 090 Euro bis einschließlich 2 180 Euro für je angefangene weitere 180 Euro um 2,20 Euro (Anm. 4) mehr,
+- 5. über 2 180 Euro bis einschließlich 4 360 Euro für je angefangene weitere 360 Euro um 4,80 Euro (Anm. 5) mehr,
+- 6. über 4 360 Euro bis einschließlich 7 270 Euro für je angefangene weitere 730 Euro um 6,30 Euro (Anm. 6) mehr,
+- 7. über 7 270 Euro bis einschließlich 21 800 Euro für je angefangene weitere 1 820 Euro um 16,40 Euro (Anm. 7) mehr,
+- 8. über 21 800 Euro für je angefangene weitere 3 630 Euro um 32,70 Euro (Anm. 8) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 72 670 Euro entspräche.
 (2) Die Gebühr nach Abs. 1 gilt für die ersten zwölf Monate der Verwahrung. Für jeden angefangenen weiteren Monat ist ein Zwölftel der Gebühr zu entrichten.
 (3) Für die Gebarung mit Wechseln, Schecks oder anderen Urkunden, die zur Erhebung eines Protestes übernommen werden, ist außer der Protestgebühr keine Gebühr nach Abs. 1 zu entrichten.
+(___________
+Anm. 1: gemäß BGBl. II Nr. 218/2010 ab 1.8.2010: 1,80 Euro
+gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 2,40 Euro
+Anm. 2: ab 1.8.2010: 3,00 Euro
+ab 1.5.2023: 3,90 Euro
+Anm. 3: ab 1.8.2010: 1,40 Euro
+ab 1.5.2023: 1,90 Euro
+Anm. 4: ab 1.8.2010: 2,70 Euro
+ab 1.5.2023: 3,60 Euro
+Anm. 5: ab 1.8.2010: 5,80 Euro
+ab 1.5.2023: 7,60 Euro
+Anm. 6: ab 1.8.2010: 7,60 Euro
+ab 1.5.2023: 9,90 Euro
+Anm. 7: ab 1.8.2010: 19,70 Euro
+ab 1.5.2023: 25,70 Euro
+Anm. 8: ab 1.8.2010: 39,30 Euro
+ab 1.5.2023: 51,10 Euro)
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12039346","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
+<!-- {"label":"§ 25","id":"NOR40022035","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 25. (1) Für die Beglaubigung einer Unterschrift beträgt die Gebühr bei einer Bemessungsgrundlage
-- 1. bis einschließlich 5 000 S 24 S,
-- 2. über 5 000 S bis einschließlich 10 000 S, oder wenn der Wert nicht bestimmbar ist, 30 S,
-- 3. über 10 000 S bis einschließlich 50 000 S 60 S,
-- 4. über 50 000 S bis einschließlich 600 000 S für je angefangene weitere 50 000 S um 30 S mehr,
-- 5. über 600 000 S bis einschließlich 1 000 000 S für je angefangene weitere 200 000 S um 30 S mehr,
-- 6. über 1 000 000 S für je angefangene weitere 1 000 000 S um 120 S mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 10 000 000 S entspräche.
+- 1. bis einschließlich 360 Euro 1,70 Euro (Anm. 1),
+- 2. über 360 Euro bis einschließlich 730 Euro, oder wenn der Wert nicht bestimmbar ist, 2,20 Euro (Anm. 2),
+- 3. über 730 Euro bis einschließlich 3 630 Euro 4,40 Euro (Anm. 3),
+- 4. über 3 630 Euro bis einschließlich 43 600 Euro für je angefangene weitere 3 630 Euro um 2,20 Euro (Anm. 2) mehr,
+- 5. über 43 600 Euro bis einschließlich 72 670 Euro für je angefangene weitere 14 530 Euro um 2,20 Euro (Anm. 2) mehr,
+- 6. über 72 670 Euro für je angefangene weitere 72 670 Euro um 8,70 Euro (Anm. 4) mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 726 730 Euro entspräche.
 (2) Sind gleichzeitig die Unterschriften mehrerer Personen auf einem Schriftstück zu beglaubigen, so ist für die zweite und jede weitere Unterschrift nur die Hälfte der Gebühr nach Abs. 1 zu entrichten.
 (3) Die Gebühren nach Abs. 1 gelten auch für Lebenszeugnisse.
+(___________
+Anm. 1: gemäß BGBl. II Nr. 218/2010 ab 1.8.2010: 2,10 Euro
+gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 2,80 Euro
+Anm. 2: ab 1.8.2010: 2,70 Euro
+ab 1.5.2023: 3,60 Euro
+Anm. 3: ab 1.8.2010: 5,30 Euro
+ab 1.5.2023: 6,90 Euro
+Anm. 4: ab 1.8.2010: 10,50 Euro
+ab 1.5.2023: 13,70 Euro)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12039347","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
+<!-- {"label":"§ 26","id":"NOR40022038","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Zeitgebühren**
-§ 26. Die Zeitgebühr beträgt für jede, wenn auch bloß angefangene halbe Stunde 113 S.
+§ 26. Die Zeitgebühr beträgt für jede, wenn auch bloß angefangene halbe Stunde 8,20 Euro (Anm. 1).
+(___________
+Anm. 1: gemäß BGBl. II Nr. 218/2010 ab 1.8.2010: 9,90 Euro
+gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 12,90 Euro)
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12029193","since":"1974-01-01"} -->
@@ -296,10 +427,13 @@ Aufrundung
 - 4. für die Beurkundung von Beratungen oder Beschlüssen (§ 87 Notariatsordnung) oder von Auslosungen (§ 88 Notariatsordnung) das Achtfache; wird hierbei jedoch ein unter die §§ 18 bis 20 oder 22 fallendes Geschäft beurkundet, so hat hierfür der Notar Anspruch auf die Wertgebühr, sofern diese höher ist als die Zeitgebühr.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12039348","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
+<!-- {"label":"§ 29","id":"NOR40022039","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Abschriftenbeglaubigungsgebühren**
-§ 29. Für die Bestätigung der Übereinstimmung von Abschriften oder Ablichtungen beträgt die Gebühr für jede Seite der Abschrift oder Ablichtung 21 S, bei Ziffernausweisen und fremdsprachigen Texten das Doppelte. Eine angefangene Seite wird für voll gerechnet.
+§ 29. Für die Bestätigung der Übereinstimmung von Abschriften oder Ablichtungen beträgt die Gebühr für jede Seite der Abschrift oder Ablichtung 1,50 Euro (Anm. 1), bei Ziffernausweisen und fremdsprachigen Texten das Doppelte. Eine angefangene Seite wird für voll gerechnet.
+(___________
+Anm. 1: gemäß BGBl. II Nr. 218/2010 ab 1.8.2010: 1,80 Euro
+gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 2,40 Euro)
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12029196","since":"1974-01-01"} -->
@@ -323,10 +457,13 @@ Aufrundung
 (2) Ist in den Fällen des Abs. 1 wegen Dringlichkeit der Tätigkeit die Benützung eines Kraftwagens geboten, so ist der Aufwand für den Kraftwagen zu ersetzen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12039349","since":"1997-07-01","amended_by":"BGBl. II Nr. 149/1997"} -->
+<!-- {"label":"§ 32","id":"NOR40022040","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Kanzleigebühren**
-§ 32. Die Schreibgebühr beträgt für jede Seite 21 S, bei Ziffernausweisen und fremdsprachigen Texten das Doppelte. Eine angefangene Seite wird für voll gerechnet.
+§ 32. Die Schreibgebühr beträgt für jede Seite 1,50 Euro (Anm. 1), bei Ziffernausweisen und fremdsprachigen Texten das Doppelte. Eine angefangene Seite wird für voll gerechnet.
+(___________
+Anm. 1: gemäß BGBl. II Nr. 218/2010 ab 1.8.2010: 1,80 Euro
+gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 2,40 Euro)
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12029199","since":"1974-01-01"} -->
@@ -340,11 +477,11 @@ Aufrundung
 § 34. Für Ausfertigungen und für die den Parteien erteilten Beurkundungen über Amtshandlungen nach den §§ 83, 87 und 88 Notariatsordnung ist neben der Schreibgebühr die Gebühr nach § 29 zu entrichten.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12029201","since":"1974-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40022041","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-III. ABSCHNITT
-FESTSETZUNG VON ZUSCHLÄGEN
-§ 35. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrats durch Verordnung zu den in diesem Bundesgesetz angeführten festen Gebührenbeträgen einen Zuschlag festzusetzen, soweit dies notwendig ist, um den Notaren eine den geänderten wirtschaftlichen Verhältnissen entsprechende angemessene Gebühr zu sichern. Die sich hiernach ergebenden Gebührenbeträge sind in der Verordnung festzustellen; sie sind auf volle Schilling aufzurunden.
+**III. ABSCHNITT**
+**FESTSETZUNG VON ZUSCHLÄGEN**
+§ 35. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrats durch Verordnung zu den in diesem Bundesgesetz angeführten festen Gebührenbeträgen einen Zuschlag festzusetzen, soweit dies notwendig ist, um den Notaren eine den geänderten wirtschaftlichen Verhältnissen entsprechende angemessene Gebühr zu sichern. Die sich hiernach ergebenden Gebührenbeträge sind in der Verordnung festzustellen; sie sind auf volle 10 Cent aufzurunden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12029202","since":"1975-07-12","amended_by":"BGBl. Nr. 381/1975"} -->

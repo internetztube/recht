@@ -56,11 +56,11 @@ language_status: "official"
 § 2c. Ein Notar, der gemäß § 35a FBG Anmeldungen zur Eintragung in das Firmenbuch an Stelle des Gerichts entgegennimmt und sie weiterleitet, ist hiebei als Gerichtskommissär tätig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12028601","since":"1970-12-01"} -->
+<!-- {"label":"§ 3","id":"NOR40021697","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Schriftsätze der Parteien an das Abhandlungsgericht.
 **Bevollmächtigung**
-§ 3. (1) In Verlassenschaftsabhandlungen können die Parteien jederzeit die für den Fortgang des Verfahrens erforderlichen Erklärungen, Anträge oder Ausweise schriftlich verfassen und unmittelbar dem Gericht vorlegen. Auch können sie sich dazu eines eigenberechtigten Bevollmächtigten bedienen. Übersteigt der Wert der Aktiven des Nachlasses voraussichtlich 100.000 S, so können sie nur einen Rechtsanwalt oder einen Notar bevollmächtigen; stellt sich im Zug der Verlassenschaftsabhandlung heraus, daß der Wert der Aktiven des Nachlasses 100.000 S übersteigt, so hat das Gericht die Vertretungsbefugnis des Bevollmächtigten, der nicht Rechtsanwalt oder Notar ist, für erloschen zu erklären.
+§ 3. (1) In Verlassenschaftsabhandlungen können die Parteien jederzeit die für den Fortgang des Verfahrens erforderlichen Erklärungen, Anträge oder Ausweise schriftlich verfassen und unmittelbar dem Gericht vorlegen. Auch können sie sich dazu eines eigenberechtigten Bevollmächtigten bedienen. Übersteigt der Wert der Aktiven des Nachlasses voraussichtlich 7 260 Euro, so können sie nur einen Rechtsanwalt oder einen Notar bevollmächtigen; stellt sich im Zug der Verlassenschaftsabhandlung heraus, daß der Wert der Aktiven des Nachlasses 7 260 Euro übersteigt, so hat das Gericht die Vertretungsbefugnis des Bevollmächtigten, der nicht Rechtsanwalt oder Notar ist, für erloschen zu erklären.
 (2) Eignen sich die Schriftsätze der Parteien oder der Bevollmächtigten, die nicht Rechtsanwälte oder Notare sind, nicht zu einer zweckentsprechenden Erledigung und können sie nicht auf einfache Weise verbessert werden oder werden die Parteien trotz Setzung einer angemessenen Nachfrist mit ihren Schriftsätzen säumig, so hat das Gericht die von diesen Schriftsätzen betroffenen und, soweit erforderlich, auch die weiteren Amtshandlungen in der Sache dem Notar als Gerichtskommissär aufzutragen.
 
 ## § 4
