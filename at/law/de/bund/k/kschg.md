@@ -34,7 +34,7 @@ language_status: "official"
 (2) Soweit in Vereinbarungen von diesem Hauptstück zum Nachteil des Verbrauchers abgewichen wird, sind sie unwirksam.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12039266","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40021817","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Abschnitt II
 Allgemeine Regeln
@@ -207,20 +207,25 @@ Unzulässige Vertragsbestandteile
 § 7. Ist der Unternehmer zur Einbehaltung oder Rückforderung eines Angeldes (§ 908 ABGB) berechtigt oder der Verbraucher zur Zahlung eines Reugeldes (§ 909 ABGB) verpflichtet, so kann der Richter das Angeld beziehungsweise das Reugeld in sinngemäßer Anwendung des § 1336 Abs. 2 ABGB mäßigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12031490","since":"1979-10-01"} -->
+<!-- {"label":"§ 8","id":"NOR40018136","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
 
-Gewährleistung
-§ 8. (1) Ist der Unternehmer nach § 932 ABGB verpflichtet, seine Leistung zu verbessern oder Fehlendes nachzutragen, so hat er diese Pflicht zu erfüllen,
+**Gewährleistung**
+§ 8. (1) Ist der Unternehmer zur Verbesserung oder zum Austausch verpflichtet (§ 932 ABGB), so hat er diese Pflicht zu erfüllen
 - 1. an dem Ort, an dem die Sache übergeben worden ist; hat der Unternehmer die Sache vertragsgemäß nach einem im Inland gelegenen Ort befördert oder versendet, so tritt dieser Ort an die Stelle des Übergabsortes; oder wenn es der Verbraucher verlangt
 - 2. an dem Ort, an dem sich die Sache gewöhnlich befindet, sofern dieser Ort im Inland gelegen ist, für den Unternehmer nicht überraschend sein mußte und sofern nach der Art der Sache deren Beförderung zum Unternehmer für den Verbraucher untunlich ist, besonders weil die Sache sperrig, gewichtig oder durch Einbau unbeweglich geworden ist.
-(2) Ist es für den Verbraucher tunlich, die Sache dem Unternehmer zu senden, so kann dieser diese Übersendung verlangen, er hat jedoch deren Gefahr und Kosten zu tragen.
+(2) Der Unternehmer kann verlangen, dass ihm der Verbraucher, wenn es für diesen tunlich ist, die Sache übersendet. Der Unternehmer hat jedoch die Gefahr der Übersendung zu tragen.
+(3) Die notwendigen Kosten der Verbesserung oder des Austauschs, insbesondere Versand-, Arbeits- und Materialkosten, hat der Unternehmer zu tragen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12031491","since":"1979-10-01"} -->
+<!-- {"label":"§ 9","id":"NOR40018137","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
 
-§ 9. Gewährleistungsansprüche des Verbrauchers dürfen nur durch Vereinbarungen beschränkt werden, nach denen
-- 1. sich der Unternehmer bei einer Gattungsschuld von den Ansprüchen auf Aufhebung des Vertrages oder auf angemessene Preisminderung dadurch befreien kann, daß er in angemessener Frist die mangelhafte Sache gegen eine mängelfreie austauscht;
-- 2. sich der Unternehmer von der Pflicht zur Gewährung einer angemessenen Preisminderung dadurch befreien kann, daß er in angemessener Frist in einer für den Verbraucher zumutbaren Weise eine Verbesserung bewirkt oder das Fehlende nachträgt.
+§ 9. (1) Gewährleistungsrechte des Verbrauchers (§§ 922 bis 933 ABGB) können vor Kenntnis des Mangels nicht ausgeschlossen oder eingeschränkt werden. Die Vereinbarung einer kürzeren als der gesetzlichen Gewährleistungsfrist ist unwirksam, doch kann bei der Veräußerung gebrauchter beweglicher Sachen die Gewährleistungsfrist auf ein Jahr verkürzt werden, sofern dies im Einzelnen ausgehandelt wird. Bei Kraftfahrzeugen ist eine solche Verkürzung nur dann wirksam, wenn seit dem Tag der ersten Zulassung mehr als ein Jahr verstrichen ist.
+(2) Die §§ 925 bis 927 und 933 Abs. 2 ABGB über Viehmängel sind auf den Erwerb durch Verbraucher nicht anzuwenden.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40018138","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
+
+§ 9a. War der Unternehmer nach dem Vertrag zur Montage verpflichtet, so haftet er auch für einen dabei durch sein unsachgemäßes Verhalten an der Sache verursachten Mangel. Dasselbe gilt, wenn die Sache zur Montage durch den Verbraucher bestimmt war und die unsachgemäße Montage auf einem Fehler der Montageanleitung beruht.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12031492","since":"1979-10-01"} -->
@@ -245,7 +250,7 @@ Gewährleistung
 (2) Hat der Dienstgeber dem Unternehmer oder einem Dritten auf Grund einer entgegen dem Abs. 1 abgetretenen Lohn- oder Gehaltsforderung Beträge mit der Wirkung gezahlt, daß er von der Lohn- oder Gehaltsforderung des Verbrauchers befreit worden ist, so hat der Verbraucher an den Unternehmer einen Anspruch auf Ersatz dieses Betrages, soweit nicht der Unternehmer beweist, daß der Verbraucher durch die Abtretung oder die Bezahlung der Lohn- oder Gehaltsforderung von einer Schuld befreit worden ist.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12036651","since":"1994-01-01","amended_by":"BGBl. Nr. 247/1993"} -->
+<!-- {"label":"§ 12a","id":"NOR40021818","since":"2002-01-01"} -->
 
 Vorzeitige Rückzahlung
 § 12a. (1) Der Verbraucher ist berechtigt, seine Verbindlichkeiten aus einem Kreditvertrag vorzeitig zu erfüllen. In diesem Fall hat er Anspruch auf Ermäßigung der Kreditkosten um jenen Betrag an Zinsen und laufzeitabhängigen Kosten, der bei kontokorrentmäßiger Abrechnung des vorzeitig zurückgezahlten Betrags nicht anfällt. Die Vereinbarung oder Verrechnung darüber hinausgehender Entgelte ist nicht zulässig.
@@ -263,13 +268,14 @@ Vorzeitige Rückzahlung
 §13. Hat der Verbraucher seine Schuld in Raten zu zahlen und hat sich der Unternehmer für den Fall der Nichtzahlung von Teilbeträgen oder Nebenforderungen das Recht vorbehalten, die sofortige Entrichtung der gesamten noch offenen Schuld zu fordern (Terminsverlust), so darf er dieses Recht nur ausüben, wenn er selbst seine Leistungen bereits erbracht hat, zumindest eine rückständige Leistung des Verbrauchers seit mindestens sechs Wochen fällig ist sowie der Unternehmer den Verbraucher unter Androhung des Terminsverlustes und unter Setzung einer Nachfrist von mindestens zwei Wochen erfolglos gemahnt hat.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR12041211","since":"2000-06-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 13a","id":"NOR40018140","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
 
 Verbraucherverträge mit Auslandsbezug
 § 13a. (1) Haben die Parteien eines Verbrauchervertrags mit Auslandsbezug das Recht eines Staates gewählt, der nicht Vertragsstaat des EWR-Abkommens ist, so ist diese Rechtswahl für die Beurteilung
 - 1. der Gültigkeit und der Folgen der Ungültigkeit einer Vertragsbestimmung, die nicht eine der beiderseitigen Hauptleistungen festlegt,
-- 2. der Folgen einer unklar und unverständlich abgefaßten Vertragsbestimmung und
-- 3. des Schutzes im Sinn der §§ 5c bis 5i und 31a bei Fernabsatzverträgen (§ 5a)
+- 2. der Folgen einer unklar und unverständlich abgefaßten Vertragsbestimmung,
+- 3. des Schutzes im Sinn der §§ 5c bis 5i und 31a bei Fernabsatzverträgen (§ 5a) und
+- 4. der Gewährleistung und der Garantie beim Kauf oder bei der Herstellung beweglicher Sachen im Sinne der §§ 8 bis 9b sowie der §§ 922 bis 924, 928, 932 und 933 ABGB
 insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger ist als das Recht, das ohne die Rechtswahl maßgebend wäre. Dies gilt nur, wenn ohne die Rechtswahl das Recht eines Staates anzuwenden wäre, der Vertragsstaat des EWR-Abkommens ist.
 (2) § 6 KSchG und die §§ 864a und 879 Abs. 3 ABGB sind zum Schutz des Verbrauchers ohne Rücksicht darauf anzuwenden, welchem Recht der Vertrag unterliegt, wenn dieser im Zusammenhang mit einer in Österreich entfalteten, auf die Schließung solcher Verträge gerichteten Tätigkeit des Unternehmers oder der von ihm hiefür verwendeten Personen zustande gekommen ist.
 
@@ -294,7 +300,7 @@ insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger
 (4) Eine Kündigung des Verbrauchers, die nicht fristgerecht ausgesprochen worden ist, wird zum nächsten nach Ablauf der Kündigungsfrist liegenden Kündigungstermin wirksam.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12039271","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 16","id":"NOR40021819","since":"2002-01-01"} -->
 
 Abzahlungsgeschäfte
 § 16. (1) Die §§ 18 bis 25 gelten für Abzahlungsgeschäfte, bei denen
@@ -323,7 +329,7 @@ Abzahlungsgeschäfte
 - 3. Hat der Verbraucher dem Darlehensgeber Zahlungen zu leisten, zu denen er nicht verpflichtet wäre, wenn der Darlehensvertrag ein Rechtsgeschäft nach §18 wäre, so hat der Unternehmer den Verbraucher von der Pflicht zur Zahlung dieser Beträge an den Geldgeber zu befreien beziehungsweise dem Verbraucher bereits gezahlte Beträge zu vergüten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12039273","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 20","id":"NOR40021820","since":"2002-01-01"} -->
 
 Anzahlung
 § 20. (1) Der Verbraucher hat einen Teil des Barzahlungspreises spätestens bei der Übergabe der Sache anzuzahlen; die Anzahlung muß mindestens zehn vom Hundert des Barzahlungspreises oder, wenn dieser 3 000 S übersteigt, mindestens zwanzig vom Hundert des Barzahlungspreises betragen. Wird als Anzahlung eine bewegliche körperliche Sache gegeben, so ist ihr gemeiner Wert anzurechnen. In den Fällen der §§ 18 und 19 kann der Verbraucher die Anzahlung entweder dem Unternehmer oder dem Geldgeber leisten.
@@ -428,7 +434,7 @@ Anzahlung
 (2) Der Abs. 1 gilt nicht für periodische Druckschriften, die mindestens sechsmal wöchentlich erscheinen.
 
 ## § 26b
-<!-- {"label":"§ 26b","id":"NOR12036661","since":"1994-01-01","amended_by":"BGBl. Nr. 247/1993"} -->
+<!-- {"label":"§ 26b","id":"NOR40021821","since":"2002-01-01"} -->
 
 § 26b. Die §§ 26 und 26a gelten nicht für Verträge, in denen der Gesamtpreis oder, wenn ein solcher noch nicht errechenbar ist, der innerhalb eines Jahres zu leistende Kaufpreis mit mehr als 310 000 S zahlenmäßig bestimmt ist.
 
@@ -480,9 +486,9 @@ Unterlassungsanspruch
 (2) Die Gefahr einer Verwendung und Empfehlung derartiger Bedingungen besteht nicht mehr, wenn der Unternehmer nach Abmahnung durch eine gemäß § 29 klageberechtigte Einrichtung binnen angemessener Frist eine mit angemessener Konventionalstrafe (§ 1336 ABGB) besicherte Unterlassungserklärung abgibt.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR12041212","since":"2001-01-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 28a","id":"NOR40018141","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
 
-§ 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, Verbraucherkreditverhältnissen, Pauschalreisevereinbarungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz oder der Vereinbarung von mißbräuchlichen Vertragsklauseln gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
+§ 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, Verbraucherkreditverhältnissen, Pauschalreisevereinbarungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen oder im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
 (2) § 28 Abs. 2 ist anzuwenden.
 
 ## § 29
@@ -587,7 +593,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (2) Soweit in Vereinbarungen von den §§ 31b bis 31e zum Nachteil des Reisenden abgewichen wird, sind sie unwirksam.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12041216","since":"2000-06-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 32","id":"NOR40021822","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
 § 32. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht ein Unternehmer, in den Fällen des § 18 auch der Geldgeber, oder ein für diese Personen handelnder Vertreter eine Verwaltungsübertretung und ist mit einer Geldstrafe bis 20 000 S zu bestrafen, der
@@ -635,7 +641,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40018142","since":"2001-05-09","amended_by":"BGBl. I Nr. 48/2001"} -->
+<!-- {"label":"§ 41a","id":"NOR40021823","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.

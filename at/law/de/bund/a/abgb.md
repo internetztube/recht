@@ -945,7 +945,7 @@ b) in Angelegenheiten der Vermögensverwaltung
 2. Liegenschaften, die nicht geeignet im Sinn des § 230d sind, sofern ihr Erwerb dem Mündel mit Beziehung auf die gegenwärtige oder künftige Berufsausübung oder sonst zum klaren Vorteil gereichen würde; der Kaufpreis darf auch hier den gemeinen Wert nicht übersteigen.
 
 ## § 231
-<!-- {"label":"§ 231","id":"NOR40013368","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 231","id":"NOR40021276","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 231. Das übrige bewegliche Vermögen, das nicht zur Befriedigung der gegenwärtigen oder zukünftigen Bedürfnisse des minderjährigen Kindes benötigt wird oder zumindest nicht dazu geeignet scheint, ist bestmöglich zu verwerten. Einer gerichtlichen Genehmigung bedarf es nur, wenn der Verkehrswert der einzelnen Sache voraussichtlich 13 000 S oder die Summe der Werte der zur Verwertung bestimmten Sachen voraussichtlich 130 000 S übersteigt.
 
@@ -955,7 +955,7 @@ b) in Angelegenheiten der Vermögensverwaltung
 § 232. Ein unbewegliches Gut darf nur im Notfall oder zum offenbaren Vorteil des minderjährigen Kindes mit gerichtlicher Genehmigung veräußert werden.
 
 ## § 234
-<!-- {"label":"§ 234","id":"NOR40013370","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 234","id":"NOR40021279","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 234. Der gesetzliche Vertreter kann 130 000 S übersteigende Zahlungen an das minderjährige Kind nur entgegennehmen und darüber quittieren, wenn er dazu vom Gericht im Einzelfall oder allgemein ermächtigt wurde. Fehlt eine solche Ermächtigung, so wird der Schuldner durch Zahlung an den Vertreter von seiner Schuld nur befreit, wenn das Gezahlte noch im Vermögen des minderjährigen Kindes vorhanden ist oder für seine Zwecke verwendet wurde.
 
@@ -983,7 +983,7 @@ b) in Angelegenheiten der Vermögensverwaltung
 § 265. Der Richter kann die Ersatzpflicht nach § 264 insoweit mäßigen oder ganz erlassen, als sie die mit der Obsorge betraute Person unter Berücksichtigung aller Umstände, insbesondere des Grades des Verschuldens oder eines besonderen Naheverhältnisses zwischen dem minderjährigen Kind und der mit der Obsorge betrauten Person, unbillig hart träfe.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR40013375","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 266","id":"NOR40021281","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Entschädigung
 § 266. (1) Der nach § 187 mit der Obsorge betrauten Person gebührt unter Bedachtnahme auf Art und Umfang ihrer Tätigkeit und des damit gewöhnlich verbundenen Aufwands an Zeit und Mühe eine jährliche Entschädigung, soweit dadurch die Befriedigung der Lebensbedürfnisse des Kindes nicht gefährdet wird.
@@ -1732,17 +1732,17 @@ Vorschriften über das Finden:
 §388. Es ist im Zweifel nicht zu vermuthen, daß jemand sein Eigenthum wolle fahren lassen; daher darf kein Finder eine gefundene Sache für verlassen ansehen und sich dieselbe zueignen. Noch weniger darf sich jemand des Strandrechtes anmaßen.
 
 ## § 389
-<!-- {"label":"§ 389","id":"NOR12039749","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 389","id":"NOR40021282","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §389. Der Finder ist also verbunden, dem vorigen Besitzer, wenn er aus den Merkmahlen der Sache, oder aus andern Umständen deutlich erkannt wird, die Sache zurück zu geben. Ist ihm der vorige Besitzer nicht bekannt, so muß er, wenn das Gefundene 130S am Werthe übersteigt, den Fund innerhalb acht Tagen auf die an jedem Orte gewöhnliche Art bekannt machen lassen, und wenn die gefundene Sache mehr als 500S werth ist, den Vorfall der Ortsobrigkeit anzeigen.
 
 ## § 390
-<!-- {"label":"§ 390","id":"NOR12039750","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 390","id":"NOR40021283","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §390. Die Obrigkeit hat die gemachte Anzeige, ohne die besondern Merkmahle der gefundenen Sachen zu berühren, ungesäumt auf die an jedem Orte gewöhnliche Art; wenn aber der Eigenthümer in einer den Umständen angemessenen Zeitfrist sich nicht entdecket, und der Werth der gefundenen Sache 5000S übersteigt, drey Mahl durch die öffentlichen Zeitungsblätter bekannt zu machen. Kann die gefundene Sache nicht ohne Gefahr in den Händen des Finders gelassen werden; so muß die Sache, oder, wenn diese nicht ohne merklichen Schaden aufbewahrt werden könnte, der durch die öffentliche Feilbiethung daraus gelöste Werth gerichtlich hinterlegt, oder einem Dritten zur Verwahrung übergeben werden.
 
 ## § 391
-<!-- {"label":"§ 391","id":"NOR12039751","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 391","id":"NOR40021284","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 §391. Wenn sich der vorige Inhaber oder Eigenthümer der gefundenen Sache in einer Jahresfrist, von der Zeit der vollendeten Kundmachung, meldet, und sein Recht gehörig darthut, wird ihm die Sache oder das daraus gelöste Geld verabfolget. Er ist jedoch verbunden, die Auslagen zu vergüten, und dem Finder auf Verlangen Zehn von Hundert des gemeinen Werthes als Finderlohn zu entrichten. Wenn aber nach dieser Berechnung die Belohnung eine Summe von 2500S erreicht hat; so soll sie in Rücksicht des Uebermaßes nur zu Fünf von Hundert ausgemessen werden.
 
@@ -4586,16 +4586,23 @@ Erfordernisse eines gültigen Vertrages:
 § 921. Der Rücktritt vom Vertrage läßt den Anspruch auf Ersatz des durch verschuldete Nichterfüllung verursachten Schadens unberührt. Das bereits empfangene Entgelt ist auf solche Art zurückzustellen oder zu vergüten, daß kein Teil aus dem Schaden des anderen Gewinn zieht.
 
 ## § 922
-<!-- {"label":"§ 922","id":"NOR12018647","since":"1812-01-01"} -->
+<!-- {"label":"§ 922","id":"NOR40018128","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
 
-Gewährleistung.
-§ 922. Wenn jemand eine Sache auf eine entgeldliche Art einem Andern überläßt, so leistet er Gewähr, daß sie die ausdrücklich bedungenen, oder gewöhnlich dabey vorausgesetzten Eigenschaften habe, und daß sie der Natur des Geschäftes, oder der getroffenen Verabredung gemäß benützt, und verwendet werden könne.
+**Gewährleistung**
+§ 922. (1) Wer einem anderen eine Sache gegen Entgelt überlässt, leistet Gewähr, dass sie dem Vertrag entspricht. Er haftet also dafür, dass die Sache die bedungenen oder gewöhnlich vorausgesetzten Eigenschaften hat, dass sie seiner Beschreibung, einer Probe oder einem Muster entspricht und dass sie der Natur des Geschäftes oder der getroffenen Verabredung gemäß verwendet werden kann.
+(2) Ob die Sache dem Vertrag entspricht, ist auch danach zu beurteilen, was der Übernehmer auf Grund der über sie gemachten öffentlichen Äußerungen des Übergebers oder des Herstellers, vor allem in der Werbung und in den der Sache beigefügten Angaben, erwarten kann; das gilt auch für öffentliche Äußerungen einer Person, die die Sache in den Europäischen Wirtschaftsraum eingeführt hat oder die sich durch die Anbringung ihres Namens, ihrer Marke oder eines anderen Kennzeichens an der Sache als Hersteller bezeichnet. Solche öffentlichen Äußerungen binden den Übergeber jedoch nicht, wenn er sie weder kannte noch kennen konnte, wenn sie beim Abschluss des Vertrags berichtigt waren oder wenn sie den Vertragsabschluss nicht beeinflusst haben konnten.
 
 ## § 923
 <!-- {"label":"§ 923","id":"NOR12018648","since":"1812-01-01"} -->
 
 **Fälle der Gewährleistung.**
 § 923. Wer also der Sache Eigenschaften beylegt, die sie nicht hat, und die ausdrücklich oder vermöge der Natur des Geschäftes stillschweigend bedungen worden sind; wer ungewöhnliche Mängel, oder Lasten derselben verschweigt; wer eine nicht mehr vorhandene, oder eine fremde Sache als die seinige veräußert; wer fälschlich vorgibt, daß die Sache zu einem bestimmten Gebrauche tauglich; oder daß sie auch von den gewöhnlichen Mängeln und Lasten frey sey; der hat, wenn das Widerspiel hervorkommt, dafür zu haften.
+
+## § 924
+<!-- {"label":"§ 924","id":"NOR40018129","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
+
+**Vermutung der Mangelhaftigkeit**
+§ 924. Der Übergeber leistet Gewähr für Mängel, die bei der Übergabe vorhanden sind. Dies wird bis zum Beweis des Gegenteils vermutet, wenn der Mangel innerhalb von sechs Monaten nach der Übergabe hervorkommt. Die Vermutung tritt nicht ein, wenn sie mit der Art der Sache oder des Mangels unvereinbar ist.
 
 ## § 925
 <!-- {"label":"§ 925","id":"NOR12018650","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -4634,11 +4641,13 @@ Gewährleistung.
 § 931. Wenn der Übernehmer wegen eines von einem Dritten auf die Sache erhobenen Anspruches von der Gewährleistung Gebrauch machen will, so muß er seinem Vormann den Streit verkündigen. Unterläßt er dies, so verliert er zwar noch nicht das Recht der Schadloshaltung, aber sein Vormann kann ihm alle wider den Dritten unausgeführt gebliebenen Einwendungen entgegensetzen und sich dadurch von der Entschädigung in dem Maße befreien, als erkannt wird, daß diese Einwendungen, wenn von ihnen der gehörige Gebrauch gemacht worden wäre, eine andere Entscheidung gegen den Dritten veranlaßt haben würden.
 
 ## § 932
-<!-- {"label":"§ 932","id":"NOR12018657","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 932","id":"NOR40018130","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
 
-Wirkung.
-§ 932. (1) Ist der die Gewährleistung begründende Mangel von der Art, daß er nicht behoben werden kann und daß er den ordentlichen Gebrauch der Sache verhindert, so kann der Übernehmer die gänzliche Aufhebung des Vertrages, wenn hingegen der Mangel den ordentlichen Gebrauch nicht verhindert oder wenn er behoben werden kann, entweder eine angemessene Minderung des Entgelts oder die Verbesserung oder den Nachtrag des Fehlenden fordern. In allen Fällen haftet der Übergeber für den verschuldeten Schaden.
-(2) Eine unerhebliche Minderung des Wertes kommt nicht in Betracht.
+**Rechte aus der Gewährleistung**
+§ 932. (1) Der Übernehmer kann wegen eines Mangels die Verbesserung (Nachbesserung oder Nachtrag des Fehlenden), den Austausch der Sache, eine angemessene Minderung des Entgelts (Preisminderung) oder die Aufhebung des Vertrags (Wandlung) fordern.
+(2) Zunächst kann der Übernehmer nur die Verbesserung oder den Austausch der Sache verlangen, es sei denn, dass die Verbesserung oder der Austausch unmöglich ist oder für den Übergeber, verglichen mit der anderen Abhilfe, mit einem unverhältnismäßig hohen Aufwand verbunden wäre. Ob dies der Fall ist, richtet sich auch nach dem Wert der mangelfreien Sache, der Schwere des Mangels und den mit der anderen Abhilfe für den Übernehmer verbundenen Unannehmlichkeiten.
+(3) Die Verbesserung oder der Austausch ist in angemessener Frist und mit möglichst geringen Unannehmlichkeiten für den Übernehmer zu bewirken, wobei die Art der Sache und der mit ihr verfolgte Zweck zu berücksichtigen sind.
+(4) Sind sowohl die Verbesserung als auch der Austausch unmöglich oder für den Übergeber mit einem unverhältnismäßig hohen Aufwand verbunden, so hat der Übernehmer das Recht auf Preisminderung oder, sofern es sich nicht um einen geringfügigen Mangel handelt, das Recht auf Wandlung. Dasselbe gilt, wenn der Übergeber die Verbesserung oder den Austausch verweigert oder nicht in angemessener Frist vornimmt, wenn diese Abhilfen für den Übernehmer mit erheblichen Unannehmlichkeiten verbunden wären oder wenn sie ihm aus triftigen, in der Person des Übergebers liegenden Gründen unzumutbar sind.
 
 ## § 932a
 <!-- {"label":"§ 932a","id":"NOR12018658","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -4646,11 +4655,27 @@ Wirkung.
 § 932a. Während des Rechtsstreites über die Aufhebung des Vertrages wegen eines Viehmangels hat das Gericht auf Antrag einer der Parteien, sobald die Besichtigung nicht mehr erforderlich ist, durch einstweilige Verfügung den gerichtlichen Verkauf des Tieres und die gerichtliche Hinterlegung des Erlöses anzuordnen.
 
 ## § 933
-<!-- {"label":"§ 933","id":"NOR12018659","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 933","id":"NOR40018131","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
 
-Erlöschung des Rechtes der Gewährleistung.
-§ 933. (1) Wer die Gewährleistung fordern will, muß sein Recht, wenn es unbewegliche Sachen betrifft, binnen drei Jahren, wenn es bewegliche Sachen betrifft, binnen sechs Monaten und, wenn es sich um Viehmängel handelt, binnen sechs Wochen gerichtlich geltend machen, sonst ist die Klage erloschen. Die Frist beginnt von dem Tage der Ablieferung der Sache; für die Gewährleistung wegen solcher Viehmängel, bezüglich deren eine Vermutungsfrist besteht, von dem Tage, an dem diese endet; für die Gewährleistung wegen eines von einem Dritten auf die Sache erhobenen Anspruches aber von dem Tage, an welchem dieser dem Erwerber bekannt wurde.
-(2) Die Geltendmachung durch Einrede bleibt dem Erwerber vorbehalten, wenn er innerhalb der Frist dem Übergeber den Mangel angezeigt hat.
+**Verjährung**
+§ 933. (1) Das Recht auf die Gewährleistung muss, wenn es unbewegliche Sachen betrifft, binnen drei Jahren, wenn es bewegliche Sachen betrifft, binnen zwei Jahren gerichtlich geltend gemacht werden. Die Frist beginnt mit dem Tag der Ablieferung der Sache, bei Rechtsmängeln aber erst mit dem Tag, an dem der Mangel dem Übernehmer bekannt wird. Die Parteien können eine Verkürzung oder Verlängerung dieser Frist vereinbaren.
+(2) Bei Viehmängeln beträgt die Frist sechs Wochen. Sie beginnt bei Mängeln, für die eine Vermutungsfrist besteht, erst nach deren Ablauf.
+(3) In jedem Fall bleibt dem Übernehmer die Geltendmachung durch Einrede vorbehalten, wenn er innerhalb der Frist dem Übergeber den Mangel anzeigt.
+
+## § 933a
+<!-- {"label":"§ 933a","id":"NOR40018132","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
+
+**Schadenersatz**
+§ 933a. (1) Hat der Übergeber den Mangel verschuldet, so kann der Übernehmer auch Schadenersatz fordern.
+(2) Wegen des Mangels selbst kann der Übernehmer auch als Schadenersatz zunächst nur die Verbesserung oder den Austausch verlangen. Er kann jedoch Geldersatz verlangen, wenn sowohl die Verbesserung als auch der Austausch unmöglich ist oder für den Übergeber mit einem unverhältnismäßig hohen Aufwand verbunden wäre. Dasselbe gilt, wenn der Übergeber die Verbesserung oder den Austausch verweigert oder nicht in angemessener Frist vornimmt, wenn diese Abhilfen für den Übernehmer mit erheblichen Unannehmlichkeiten verbunden wären oder wenn sie ihm aus triftigen, in der Person des Übergebers liegenden Gründen unzumutbar sind.
+(3) Nach Ablauf von zehn Jahren ab der Übergabe der Sache obliegt für einen Ersatzanspruch wegen der Mangelhaftigkeit selbst und wegen eines durch diese verursachten weiteren Schadens dem Übernehmer der Beweis des Verschuldens des Übergebers.
+
+## § 933b
+<!-- {"label":"§ 933b","id":"NOR40018133","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
+
+**Besonderer Rückgriff**
+§ 933b. (1) Hat ein Unternehmer einem Verbraucher Gewähr geleistet, so kann er von seinem Vormann, wenn auch dieser Unternehmer ist, auch nach Ablauf der Fristen des § 933 die Gewährleistung fordern. Dasselbe gilt für frühere Übergeber im Verhältnis zu ihren Vormännern, wenn sie selbst wegen der Gewährleistungsrechte des letzten Käufers ihrem Nachmann Gewähr geleistet haben. Der Anspruch ist mit der Höhe des eigenen Aufwandes beschränkt.
+(2) Ansprüche nach Abs. 1 sind innerhalb von zwei Monaten ab Erfüllung der eigenen Gewährleistungspflicht gerichtlich geltend zu machen. Die Haftung eines Rückgriffspflichtigen verjährt jedenfalls in fünf Jahren nach Erbringung seiner Leistung. Die Frist wird durch eine Streitverkündigung für die Dauer des Rechtsstreits gehemmt.
 
 ## § 934
 <!-- {"label":"§ 934","id":"NOR12018660","since":"1812-01-01"} -->
@@ -4874,7 +4899,7 @@ Erlöschung des Rechtes der Gewährleistung.
 (3) Den Wirten werden gleichgehalten die Besitzer von Badeanstalten in Rücksicht auf die üblicherweise eingebrachten Sachen der Badegäste.
 
 ## § 970a
-<!-- {"label":"§ 970a","id":"NOR12039752","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 970a","id":"NOR40021285","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 970a. Ablehnung der Haftung durch Anschlag ist ohne rechtliche Wirkung. Für Kostbarkeiten, Geld oder Wertpapiere haftet der Gastwirt nur bis zum Betrage von 7500 S, es sei denn, daß er diese Sachen in Kenntnis ihrer Beschaffenheit zur Aufbewahrung übernommen hat oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
 
@@ -6024,10 +6049,10 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1166. Hat derjenige, der die Verfertigung einer Sache übernommen hat, den Stoff dazu zu liefern, so ist der Vertrag im Zweifel als Kaufvertrag; liefert aber der Besteller den Stoff, im Zweifel als Werkvertrag zu betrachten.
 
 ## § 1167
-<!-- {"label":"§ 1167","id":"NOR12018907","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 1167","id":"NOR40018134","since":"2002-01-01","amended_by":"BGBl. I Nr. 48/2001"} -->
 
-Gewährleistung für Mängel.
-§ 1167. Bei wesentlichen Mängeln, welche das Werk unbrauchbar machen oder der ausdrücklichen Bedingung zuwiderlaufen, kann der Besteller vom Vertrage abgehen. Will er das nicht oder sind die Mängel weder wesentlich noch gegen die ausdrückliche Bedingung, so kann er die Verbesserung, falls diese nicht einen unverhältnismäßigen Aufwand erfordern würde, oder eine angemessene Minderung des Entgelts fordern. Zur Verbesserung muß er dem Unternehmer eine angemessene Frist setzen, mit der Erklärung, daß er nach deren Ablauf die Verbesserung ablehne. Im übrigen kommen die für die Gewährleistung bei entgeltlichen Verträgen überhaupt gegebenen Vorschriften zur Anwendung.
+**Gewährleistung**
+§ 1167. Bei Mängeln des Werkes kommen die für entgeltliche Verträge überhaupt geltenden Bestimmungen (§§ 922 bis 933b) zur Anwendung.
 
 ## § 1168
 <!-- {"label":"§ 1168","id":"NOR12018908","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
