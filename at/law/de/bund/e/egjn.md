@@ -85,12 +85,11 @@ Desgleichen bleiben unberührt:
 - 7. die Vorschriften des Gesetzes vom 16. Februar 1883, R. G. Bl. Nr. 20, über die Zuständigkeit für das Verfahren zum Zwecke der Todeserklärung oder der Beweisführung des Todes.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12020760","since":"1971-06-25","amended_by":"BGBl. Nr. 217/1971"} -->
+<!-- {"label":"Art. 9","id":"NOR12039771","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-**Artikel IX.**
-Die Vorschriften der Jurisdictionsnorm haben auch auf bürgerliche Rechtssachen Anwendung zu finden, welche durch Staatsverträge oder nach völkerrechtlichen Grundsätzen der inländischen Gerichtsbarkeit unterstellt und nicht durch gesetzliche Vorschriften der Gerichtsbarkeit der ordentlichen Gerichte entzogen sind.
-Die inländische Gerichtsbarkeit erstreckt sich auf Personen, die nach völkerrechtlichen Grundsätzen die Exterritorialität genießen, wenn und insofern sie sich den inländischen Gerichten freiwillig unterwerfen oder die Rechtssache ihre im Inlande gelegenen unbeweglichen Güter oder ihre dinglichen Rechte an inländischen Liegenschaften anderer Personen zum Gegenstande hat.
-Wenn es zweifelhaft ist, ob die inländische Gerichtsbarkeit über eine exterritoriale Person begründet oder die Exterritorialität zu Gunsten einer Person anerkannt ist, hat das Gericht hierüber die Erklärung des Justizministers einzuholen.
+Art. IX. (1) Die Vorschriften der Jurisdiktionsnorm haben auch auf bürgerliche Rechtssachen Anwendung zu finden, welche nach Völkerrecht der inländischen Gerichtsbarkeit unterstellt und nicht durch gesetzliche Vorschriften der Gerichtsbarkeit der ordentlichen Gerichte entzogen sind.
+(2) Die inländische Gerichtsbarkeit erstreckt sich auf Personen, die nach Völkerrecht Immunität genießen, wenn und insofern sie sich den inländischen Gerichten freiwillig unterwerfen oder die Rechtssache ihre im Inland gelegenen unbeweglichen Güter oder ihre dinglichen Rechte an inländischen Liegenschaften anderer Personen zum Gegenstand hat.
+(3) Wenn es zweifelhaft ist, ob die inländische Gerichtsbarkeit über eine Immunität genießende Person begründet oder die Immunität zugunsten einer Person anerkannt ist, so hat das Gericht hierüber die Erklärung des Bundesministeriums für Justiz einzuholen.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12020761","since":"1895-09-23"} -->
