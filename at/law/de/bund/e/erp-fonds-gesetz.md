@@ -57,6 +57,17 @@ Organe des Fonds sind die ERP-Kreditkommission und die Geschäftsführung.
 (3) Die ERP-Kreditkommission ist beschlußfähig, wenn alle Mitglieder zeitgerecht geladen wurden und mindestens sieben Mitglieder anwesend sind. Jedes Mitglied der Kommission kann sich durch ein anderes Mitglied vertreten lassen.
 (4) Die ERP-Kreditkommission faßt ihre Beschlüsse mit einfacher Stimmenmehrheit der Mitglieder, die sich an der Abstimmung beteiligen.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12068911","since":"1989-10-21","amended_by":"BGBl. Nr. 499/1989"} -->
+
+III.
+Jahresprogramm und Richtlinien.
+§ 10.
+(1) Die Geschäftsführung hat bis Ende April eines jeden Jahres ein Jahresprogramm für das kommende Wirtschaftsjahr zusammen mit einer Stellungnahme des Bundesministeriums für Finanzen dazu und einem Gutachten der Oesterreichischen Nationalbank über die Auswirkungen des Jahresprogrammes auf die Währungslage der Bundesregierung zur Genehmigung vorzulegen.
+(2) In dem Jahresprogramm ist unter Bedachtnahme auf die in Abs. 1 genannten Unterlagen und auf den vordringlichen Investitionsbedarf der österreichischen Wirtschaft, der nach seinen volkswirtschaftlichen Auswirkungen zu beurteilen ist, das ziffernmäßige Ausmaß der im kommenden Wirtschaftsjahr einzusetzenden Fondsmittel und ihre Aufteilung auf die einzelnen Zweige der Wirtschaft festzusetzen. Im Jahresprogramm ist auch festzusetzen, welche sonstigen Maßnahmen gemäß § 5 Abs. 2 der Fonds neben der Gewährung von Investitionskrediten treffen kann.
+(3) Hat die Bundesregierung bis spätestens zwei Wochen nach Ablauf eines Wirtschaftsjahres kein Jahresprogramm für das neue Wirtschaftsjahr genehmigt, so kann die Geschäftsführung bis zur Genehmigung des Jahresprogrammes durch die Bundesregierung, längstens jedoch auf die Dauer von drei Monaten, die Geschäfte des Fonds unter Zugrundelegung eines monatlichen Rahmens von einem Zwölftel jenes Jahresprogrammes führen, das sie der Bundesregierung gemäß Abs. 1 vorgelegt hat. Darüber hinaus darf der Fonds bis zur Genehmigung des Jahresprogrammes durch die Bundesregierung nur solche Leistungen erbringen, zu denen der Fonds auf Grund bereits eingegangener rechtsverbindlicher Zusagen verpflichtet ist.
+(4) Das Wirtschaftsjahr des Fonds läuft vom 1. Juli bis Ende Juni des folgenden Kalenderjahres.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12068912","since":"1962-07-01"} -->
 
@@ -73,6 +84,13 @@ Organe des Fonds sind die ERP-Kreditkommission und die Geschäftsführung.
 (1) Der Zinssatz, zu dem die Kredite des Fonds zu gewähren und zu dem die Finanzwechsel durch die Oesterreichische Nationalbank zu eskontieren sind, ist von der Geschäftsführung einheitlich so festzusetzen, daß er in der Regel den Zinssätzen des Kapitalmarktes nahekommt. Vor Festsetzung des Zinssatzes ist die Oesterreichische Nationalbank zu hören.
 (2) Für bestimmte Arten von Investitionen, die in einzelnen Teilbereichen der Wirtschaft im Interesse einer gesunden wirtschaftlichen Entwicklung eindeutig wünschenswert sind, kann ein abweichender Zinssatz festgesetzt werden, wenn der Ertrag dieser Arten von Investitionen den gemäß Abs. 1 festgesetzten Zinssatz nicht zuläßt.
 (3) Die Entscheidung der Geschäftsführung gemäß Abs. 1 und 2 über den Zinssatz, der eine Stellungnahme des Bundesministeriums für Finanzen beizufügen ist, bedarf der Genehmigung der Bundesregierung.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12068923","since":"1989-10-21","amended_by":"BGBl. Nr. 499/1989"} -->
+
+**VII.**
+**§ 22. Jahresbericht.**
+§ 22. Die Geschäftsführung hat spätestens vier Monate nach Abschluß eines Wirtschaftsjahres der Bundesregierung einen Bericht über die Tätigkeit des Fonds im abgelaufenen Wirtschaftsjahr einschließlich eines Jahresabschlusses zu erstatten. Die genehmigten Jahresberichte von zwei Wirtschaftsjahren sind von der Bundesregierung dem Nationalrat alle zwei Jahre und dem Rechnungshof jährlich zur Kenntnis zu bringen. Den Berichten an den Nationalrat ist das Jahresprogramm (§ 10 Abs. 1) des laufenden Wirtschaftsjahres anzuschließen. In den Berichten dürfen Kreditnehmer nicht namentlich genannt werden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12068925","since":"1962-07-01"} -->
