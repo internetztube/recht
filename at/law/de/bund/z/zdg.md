@@ -250,7 +250,7 @@ ist - sofern Erfordernisse des Zivildienstes nicht entgegenstehen - auf deren An
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR12062045","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
 
-§ 18a. (1) Der Zivildienstleistende ist während des ordentlichen Zivildienstes vom Bundesminister für Inneres einem Grundlehrgang zu unterziehen, soweit dies für die Leistung eines außerordentlichen Zivildienstes nach § 21 Abs. 1 erforderlich ist.
+§ 18a. (1) Der Zivildienstleistende ist während des Grundzivildienstes vom Bundesminister für Inneres einem Grundlehrgang in der Dauer von drei Wochen zu unterziehen, soweit dies für die Leistung eines Zivildienstes gemäß den §§ 8a und 21 Abs. 1 erforderlich ist.
 (2) Der Bundesminister für Inneres hat die Durchführung des Grundlehrganges (Abs. 1) den Ländern zu übertragen. Stimmen diese einer Übertragung nicht zu, sind andere hiezu bereite und geeignete Rechtsträger von im § 21 Abs. 1 zweiter Satz genannten Einrichtungen mit der Durchführung des Grundlehrganges ganz oder zum Teil zu betrauen.
 (3) Die den Rechtsträgern durch die Ausbildung nach Abs. 2 erwachsenden Kosten sind diesen in sinngemäßer Anwendung des § 41 Abs. 2 zu ersetzen.
 (4) Der Bundesminister hat im Einvernehmen mit dem Hauptausschuß des Nationalrates die Art, den Umfang und die Dauer des Grundlehrganges unter Bedachtnahme auf Abs. 1 durch Verordnung festzusetzen.
@@ -416,7 +416,7 @@ Außerordentlicher Zivildienst
 <!-- {"label":"§ 31","id":"NOR12062119","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
 
 § 31. (1) Dem Zivildienstpflichtigen sind die notwendigen Fahrtkosten für folgende Reisen zu ersetzen:
-- 1. Bei Antritt des Zivildienstes die Anreise von der Wohnung oder Arbeitsstelle des Zivildienstpflichtigen im Inland, sofern aber diese im Ausland gelegen sind, von der Staatsgrenze zur Einrichtung (Dienstverrichtungsstelle).
+- 1. Bei Antritt des Zivildienstes die Anreise von der Wohnung oder Arbeitsstelle des Zivildienstpflichtigen im Inland, sofern aber diese im Ausland gelegen sind, von der Staatsgrenze zur Einrichtung (Dienstverrichtungsstelle),
 - 1a. bei Antritt des Grundlehrganges die Anreise von der Einrichtung (Dienstverrichtungsstelle) zum Ort des Grundlehrganges,
 - 1b. bei Beendigung des Grundlehrganges die Rückreise auf der in Z 1a genannten Strecke,
 - 2. bei Beendigung des Zivildienstes die Rückreise auf der in Z 1 genannten Strecke,
@@ -432,11 +432,15 @@ Außerordentlicher Zivildienst
 (5) Sofern es im Interesse der Einfachheit und Zweckmäßigkeit gelegen ist, sind dem Zivildienstpflichtigen für die Fahrten nach Abs. 1 Z 1 bis 5 Fahrscheine (Gutscheine) für die Benützung der jeweils in Betracht kommenden Massenbeförderungsmittel (Abs. 2) zur Verfügung zu stellen. Werden Fahrscheine nicht zur Verfügung gestellt, sind die notwendigen Fahrtkosten in den Fällen des Abs. 1 Z 1, 1a, 1b, 3, 4 und 5 innerhalb von drei Tagen nach Beendigung der Reise bei der Einrichtung (Dienstverrichtungsstelle) nachzuweisen. Wird der Nachweis innerhalb der genannten Frist unterlassen, so erlischt der Anspruch auf Reisekostenvergütung.
 (6) Die Reisekostenvergütung nach Abs. 1 Z 1 bis 5 ist, sofern nicht Fahrscheine (Gutscheine) zur Verfügung gestellt werden, innerhalb von zwei Monaten nach Beendigung der Reise auszuzahlen.
 (7) Dem Zivildienstleistenden, der in Gebieten eingesetzt ist, die nicht oder nur ungenügend mit öffentlichen Verkehrsmitteln versorgt werden, ist ein Fahrtkostenersatz für die nach Abs. 1 Z 1, 2, 3 und 4 durchgeführten Reisen in jener Höhe zu gewähren, wie sie bei Benützung eines Massenbeförderungsmittels (Abs. 2) gebühren würden. Die Frist für die Geltendmachung eines derartigen Anspruches richtet sich nach den Bestimmungen des Abs. 5.
+(8) Dem Zivildienstleistenden, der die Funktion eines Vertrauensmannes ausübt (§ 37c Abs. 1 und 2), gebührt für die von ihm nach § 37c Abs. 4 durchgeführten Reisen
+- 1. eine Fahrtkostenvergütung für die Beförderung einer Person für die Strecke zwischen seiner Einrichtung (Einsatzstelle) und dem Ort der Dienstverrichtung mit dem billigsten Massenbeförderungsmittel und
+- 2. eine Reisezulage (Tages- und Nächtigungsgebühr), wie sie einem auf Dienstreise befindlichen Bundesbeamten in der Gebührenstufe 1, Tarif II, der Reisegebührenvorschrift 1955 zusteht.
+Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12062059","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
 
-§ 32. (1) Die nach den §§ 26 bis 30 und nach § 31 Abs. 1 Z 1 bis 7 gebührenden Beträge sind vom Bund zu tragen. Das Bundesministerium für Inneres hat sie zu berechnen, zahlbar zu stellen, auszuzahlen und zu verrechnen. Auf Verlangen des Bundesministeriums für Inneres ist der Rechtsträger der Einrichtung verpflichtet, die Auszahlung durchzuführen.
+§ 32. (1) Die nach den §§ 26 bis 30 sowie nach § 31 Abs. 1 Z 1 bis 7 und Abs. 8 gebührenden Beträge sind vom Bund zu tragen. Das Bundesministerium für Inneres hat sie zu berechnen, zahlbar zu stellen, auszuzahlen und zu verrechnen. Auf Verlangen des Bundesministeriums für Inneres ist der Rechtsträger der Einrichtung verpflichtet, die Auszahlung durchzuführen.
 (2) Das Taggeld, die Monatsprämie, das Quartiergeld (soweit es die normale Nächtigungsgebühr nicht übersteigt) und das Kostgeld sind am Dienstantrittstag für den laufenden Monat, für die übrige Zeit jeweils am 1. jeden Monats im voraus auszuzahlen. § 44 Abs. 1 und 2 HGG ist sinngemäß anzuwenden.
 (3) Die Reisekostenvergütung für die im § 31 Abs. 1 Z 8 genannten Reisen ist vom Rechtsträger der Einrichtung auf eigene Kosten auszuzahlen.
 (4) Auf Antrag des Zivildienstleistenden hat der Bundesminister für Inneres über die nach den §§ 26 bis 31 gebührenden Geldbeträge mit Bescheid zu erkennen.
@@ -595,6 +599,7 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 § 39. (1) Der Rechtsträger der Einrichtung ist - unbeschadet der Bestimmungen des § 65 - verpflichtet,
 - 1. unverzüglich das Bundesministerium für Inneres zu verständigen, wenn der Zivildienstleistende die ihm nach den §§ 22 und 23 obliegenden Pflichten vernachlässigt oder wenn die Voraussetzungen für eine Änderung des Zuweisungsbescheides nach den §§ 17 und 18 eintreten,
 - 2. Dienstabwesenheiten der Zivildienstleistenden in den Fällen der §§ 23a und 23b dem Bundesministerium für Inneres mitzuteilen und
+- 3. nach Maßgabe des § 37d Abs. 7 und 8 bei der Wahl des Vertrauensmannes (des Stellvertreters) sowie bei der Wahrnehmung der Aufgaben durch diese mitzuwirken.
 (2) Der Vorgesetzte des Zivildienstleistenden (§ 38 Abs. 5) ist verpflichtet, dem Rechtsträger entsprechende Wahrnehmungen zu melden.
 (3) Der Vorgesetzte (§ 38 Abs. 5), der eine Dienstpflichtverletzung eines ihm unterstellten Zivildienstleistenden selbst wahrnimmt oder auf Grund eines vor ihm abgelegten Geständnisses von einer solchen Kenntnis erlangt, ist den anzeigeberechtigten Organen des § 47 Abs. 1 VStG 1950 gleichgestellt.
 
