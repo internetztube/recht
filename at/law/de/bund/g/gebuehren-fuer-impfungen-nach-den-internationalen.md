@@ -13,10 +13,11 @@ language_status: "official"
 # Gebühren für Impfungen nach den Internationalen Gesundheitsregelungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12133654","since":"1985-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40024585","since":"2002-01-01","amended_by":"BGBl. II Nr. 362/2001"} -->
 
 § 1. Für die auf Grund der Internationalen Gesundheitsregelungen vorgenommene Impfung einer Person und die Ausstellung des Zeugnisses darüber sind Gebühren in nachstehender Höhe zu entrichten:
-1. Impfung gegen Cholera, für jede Injektion ....... 100 S 2. Impfung gegen Gelbfieber ........................ 380 S
+- 1. Impfung gegen Cholera, für jede Injektion 7,2 €
+- 2. Impfung gegen Gelbfieber 27,6 €
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12133655","since":"1985-07-01"} -->
