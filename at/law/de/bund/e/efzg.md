@@ -240,3 +240,15 @@ Der Hauptverband hat für die Aufteilung dieses Zuschusses auf die einzelnen Tr�
 (1) Dieses Bundesgesetz tritt hinsichtlich des Art. I § 13 und des Art. VI Z. 1 und 2 mit dem Beginn des Beitragszeitraumes (§ 44 Abs. 2 ASVG) September 1974, im übrigen mit 1. September 1974 in Kraft.
 (2) Im Arbeits(Kalender)jahr, in das der Geltungsbeginn dieses Bundesgesetzes fällt, sind auf die Anspruchsdauer gemäß § 2 Zeiten, für die vor dem Inkrafttreten dieses Bundesgesetzes volles oder Teilentgelt für Arbeitsverhinderungen wegen Krankheit (Unglücksfall), Arbeitsunfall oder Berufskrankheit bezogen wurde, zur Hälfte anzurechnen.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Verwaltung, soweit Art. VII die Beteiligung des Bundes am Erstattungsfonds vorsieht, der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR12161248","since":"1991-05-11","amended_by":"BGBl. Nr. 234/1991"} -->
+
+**Artikel XI**
+**Inkrafttreten**
+**(Anm.: aus BGBl. Nr. 283/1988, zu §§ 2 und 13, BGBl. Nr. 399/1974)**
+(1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, mit 1. Jänner 1988 in Kraft.
+(2) Es treten in Kraft:
+- 1. mit dem Beginn des Beitragszeitraumes Juli 1988 Art. I Z 1 bis 8, 10, 12 bis 19 und 21 bis 23 und Art. VII Z 2;
+- 2. mit 1. Juli 1988 Art. I Z 11 und 11a, Art. II, Art. III, Art. IV, Art. V, Art. VI und Art. VII Z 1.
+(3) Art. VIII § 1 und § 2 treten mit 31. Dezember 1991 außer Kraft. Art. VIII § 3 und § 4 treten gemeinsam mit der zwischen dem Bund und den Ländern geschlossenen Vereinbarung gemäß Art. 15a B-VG über die Krankenanstaltenfinanzierung und die Dotierung des Umwelt- und Wasserwirtschaftsfonds außer Kraft.
