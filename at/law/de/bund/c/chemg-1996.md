@@ -87,7 +87,7 @@ wenn sie im Fall des Eintritts in die Umwelt eine sofortige oder spätere Gefahr
 (4) Der Bundesminister für Umwelt, Jugend und Familie hat durch Verordnung die in Abs. 1 bezeichneten Eigenschaften nach Maßgabe des Standes der wissenschaftlichen Erkenntnisse über diese Eigenschaften näher zu bestimmen, sofern dies im Hinblick auf die Schutzziele dieses Bundesgesetzes erforderlich ist. In dieser Verordnung kann weiters festgelegt werden, daß Stoffe und Zubereitungen auch dann als gefährlich gelten, wenn sie Bestandteile mit Eigenschaften im Sinne des Abs. 1 enthalten. Bei der Erlassung der Verordnung ist auf einschlägige Regelungen der Europäischen Union sowie auf vergleichbare Regelungen anderer Staaten und internationaler Organisationen Bedacht zu nehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12141671","since":"1997-03-01"} -->
+<!-- {"label":"§ 4","id":"NOR40011835","since":"2000-10-01","amended_by":"BGBl. I Nr. 105/2000"} -->
 
 **Geltungsbereich**
 § 4. (1) Soweit dieses Bundesgesetz brandverhütende Maßnahmen und Maßnahmen zum Schutz der Umwelt, die Prüfung der Brandgefährlichkeit oder Umweltgefährlichkeit oder die Bedachtnahme auf den Umweltschutz vorsieht, ist es nur auf Stoffe, Zubereitungen und Fertigwaren anzuwenden, die gewerblich hergestellt oder in Verkehr gesetzt werden.
@@ -107,11 +107,13 @@ wenn sie im Fall des Eintritts in die Umwelt eine sofortige oder spätere Gefahr
 - 2. Stoffe, die ausschließlich als Zusatzstoffe gemäß § 4 des Lebensmittelgesetzes 1975 verwendet werden;
 - 3. Stoffe, die ausschließlich als Weinbehandlungsmittel gemäß § 6 Abs. 1 des Weingesetzes 1985 verwendet werden;
 - 4. Stoffe, die ausschließlich in Futtermitteln gemäß § 1 Abs. 1 des Futtermittelgesetzes 1993 verwendet werden;
-- 5. Stoffe, die ausschließlich als Bestandteile in Pflanzenschutzmitteln verwendet werden, welche nach dem Pflanzenschutzmittelgesetz - PMG, BGBl. Nr. 476/1990, zugelassen oder zulassungspflichtig sind.
+- 5. Stoffe, die ausschließlich als Bestandteile in Pflanzenschutzmitteln verwendet werden, welche nach dem Pflanzenschutzmittelgesetz - PMG, BGBl. Nr. 476/1990, zugelassen oder zulassungspflichtig sind;
+- 6. Wirkstoffe, die ausschließlich für Biozid-Produkte gemäß § 2 Abs. 1 Z 2 und 3 des Biozid-Produkte-Gesetzes - BPG, BGBl. I Nr. 105/2000, oder ausschließlich für Grundstoffe gemäß § 2 Abs. 1 Z 5 des Biozid-Produkte-Gesetzes verwendet werden.
 (4) Die §§ 21 bis 25 finden keine Anwendung auf Schieß- und Sprengmittel im Sinne des Schieß- und Sprengmittelgesetzes, BGBl. Nr. 196/1935, in der Fassung des Bundesgesetzes BGBl. Nr. 92/1975 und auf pyrotechnische Gegenstände im Sinne des Pyrotechnikgesetzes, BGBl. Nr. 282/1974, in der Fassung des Bundesgesetzes BGBl. Nr. 109/1994. Ebenso sind die §§ 21 bis 25 auf Schieß- und Sprengmittel sowie pyrotechnische Gegenstände des Bundesheeres nicht anwendbar.
 (5) Der III. Abschnitt dieses Bundesgesetzes findet keine Anwendung auf Heizöle. Kraftstoffe für Verbrennungsmotoren sind von der Anwendung des III. Abschnittes dieses Bundesgesetzes dann ausgenommen, wenn sie nicht zum Betrieb von Modellen (Modellflugzeuge, Modellautos usw.) bestimmt sind. Zum Betrieb von Modellen bestimmte giftige (§ 3 Abs. 1 Z 7) Kraftstoffe sind von der Anwendung der §§ 41 bis 44 ausgenommen, wobei volljährige eigenberechtigte Personen als zum Bezug Berechtigte gemäß § 41 gelten, minderjährige Personen jedoch nur dann, wenn eine schriftliche Bestätigung des Erziehungsberechtigten vorliegt, daß er dem Bezug dieser Gifte zustimmt.
 (6) Die §§ 5 bis 28 dieses Bundesgesetzes finden keine Anwendung auf Zubereitungen, die als Pflanzenschutzmittel nach dem PMG zugelassen oder zulassungspflichtig sind, sofern die pflanzenschutzrechtlichen Vorschriften über Einstufung, Kennzeichnung und Verpackung im Hinblick auf die Schutzziele dieses Bundesgesetzes gleichwertig sind. Angaben, Unterlagen und Prüfnachweise über Pflanzenschutzmittel und die darin enthaltenen Stoffe, die dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Gesundheit und Konsumentenschutz auf Grund des PMG vorgelegt werden, gelten auch als gemäß §§ 5 bis 16 und 40 Abs. 2 dieses Bundesgesetzes vorgelegt.
 (7) Die §§ 5 bis 28 sowie der III. Abschnitt dieses Bundesgesetzes finden keine Anwendung auf Saatgut im Sinne des Saatgutgesetzes 1937, BGBl. Nr. 236, und des Forstgesetzes 1975, BGBl. Nr. 440, das mit nach dem PMG zugelassenen Pflanzenschutzmitteln oder mit Stoffen (Zubereitungen) behandelt wurde, die in ihrer Zusammensetzung und Aufwandmenge einem für diese Behandlung genehmigten Pflanzenschutzmittel entsprechen.
+(8) Die §§ 5 bis 28 dieses Bundesgesetzes finden keine Anwendung auf Stoffe und Zubereitungen, die als Biozid-Produkte oder als Grundstoffe gemäß § 4 des Biozid-Produkte-Gesetzes in Verkehr gebracht werden dürfen und gemäß § 24 des Biozid-Produkte-Gesetzes eingestuft, gekennzeichnet und verpackt sind und hinsichtlich des Sicherheitsdatenblattes dem § 25 des Biozid-Produkte-Gesetzes entsprechen. § 37 Abs. 2 dieses Bundesgesetzes ist auf Biozid-Produkte, für die dem Bundesminister für Umwelt, Jugend und Familie eine Meldung gemäß § 27 Abs. 3 und 4 übermittelt worden ist, und auf Biozid-Produkte, die gemäß dem Biozid-Produkte-Gesetz zugelassen oder registriert sind, nicht anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12141672","since":"1997-03-01"} -->
@@ -768,13 +770,13 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 (4) Sämtliche nach diesem Bundesgesetz zu erstattenden Informationen und Mitteilungen, die gefährliche Eigenschaften gemäß § 3 Abs. 1 Z 6 bis 8 betreffen können, sind vom Bundesminister für Umwelt, Jugend und Familie unverzüglich dem Bundesminister für Gesundheit und Konsumentenschutz zu übermitteln.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12141725","since":"1997-03-01"} -->
+<!-- {"label":"§ 58","id":"NOR40011836","since":"2000-10-01","amended_by":"BGBl. I Nr. 105/2000"} -->
 
 § 58. (1) Die Organe des Landeshauptmanns und des Bundesministers für Umwelt, Jugend und Familie und - soweit dies zur Überwachung des Giftverkehrs notwendig ist - des Bundesministers für Gesundheit und Konsumentenschutz sowie die von diesen herangezogenen Sachverständigen sind befugt, überall, wo durch dieses Bundesgesetz erfaßte Stoffe, Zubereitungen oder Fertigwaren hergestellt, in Verkehr gesetzt oder verwendet werden, Nachschau zu halten.
 (2) Die Nachschau ist, außer bei Gefahr im Verzug, während der üblichen Geschäfts- oder Betriebsstunden und unter Beiziehung eines informierten Betriebsangehörigen vorzunehmen.
 (3) Betrifft die Nachschau Stoffe, Zubereitungen oder Fertigwaren, die nach den zollgesetzlichen Vorschriften zollhängig sind, so darf die Nachschau nur bei einem Zollamt oder anläßlich einer den Stoff, die Zubereitung oder die Fertigware betreffenden Zollamtshandlung vorgenommen werden; in Zollagern oder einer Zollfreizone ist, während sie für Zollamtshandlungen geöffnet sind, die Nachschau jederzeit statthaft.
 (4) Bei der Nachschau ist darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird.
-(5) Die Organe (Abs. 1) können bei der Wahrnehmung von Verstößen gegen die Bestimmungen dieses Bundesgesetzes und seiner Verordnungen von der Erstattung einer Anzeige absehen, wenn das Verschulden des Täters geringfügig ist und die Folgen der Übertretung unbedeutend sind (§ 21 VStG, BGBl. Nr. 52/1991). In solchen Fällen haben sie den Täter in geeigneter Weise auf die Rechtswidrigkeit seines Verhaltens aufmerksam zu machen und ihn zur Einhaltung der betreffenden Bestimmungen aufzufordern.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 105/2000)
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12141726","since":"1997-03-01"} -->
@@ -851,18 +853,19 @@ Die Überwachungsorgane haben die vorläufige Beschlagnahme dem Landeshauptmann 
 (8) Für die zwangsweise Durchsetzung einer vorläufigen Beschlagnahme ist § 62 Abs. 2 anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12141735","since":"1997-03-01"} -->
+<!-- {"label":"§ 68","id":"NOR40011837","since":"2000-10-01","amended_by":"BGBl. I Nr. 105/2000"} -->
 
-§ 68. Besteht der begründete Verdacht, daß Stoffe, Zubereitungen oder Fertigwaren, die diesem Bundesgesetz unterliegen, abgesehen von den in § 67 Abs. 1 genannten Verdachtsmomenten, Vorschriften dieses Bundesgesetzes oder einschlägigen Verordnungen der Europäischen Union widersprechen, hat der Landeshauptmann dem Verfügungsberechtigten mit Bescheid die Verdachtsmomente mitzuteilen und ihm Gelegenheit zu geben, binnen einer gleichzeitig festzusetzenden Frist die betreffenden Stoffe, Zubereitungen oder Fertigwaren den gesetzlichen Vorschriften anzupassen oder aus dem Verkehr zu ziehen. § 58 Abs. 5 ist sinngemäß anzuwenden.
+§ 68. (1) Besteht der begründete Verdacht, dass Gegenstände, die diesem Bundesgesetz unterliegen, abgesehen von den in § 67 Abs. 1 genannten Fällen, Vorschriften dieses Bundesgesetzes, darauf beruhenden Verwaltungsakten oder einschlägigen Verordnungen oder Entscheidungen der Organe der Europäischen Gemeinschaft widersprechen, hat das Überwachungsorgan dem Verfügungsberechtigten die Verdachtsmomente mitzuteilen und ihn aufzufordern, gegebenenfalls unter Einräumung einer angemessenen Frist, den rechtmäßigen Zustand herzustellen oder den mitgeteilten Verdachtsmomenten entgegenzutreten. Trifft der Verfügungsberechtigte, gegebenenfalls mit Ablauf der gesetzten Frist, keine entsprechenden Maßnahmen und bleiben die Verdachtsmomente aufrecht, hat das Überwachungsorgan die betroffenen Gegenstände vorläufig zu beschlagnahmen, wenn dies unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes erforderlich ist. Ist eine vorläufige Beschlagnahme nicht erforderlich, so kann der Landeshauptmann mit Bescheid die Herstellung des rechtmäßigen Zustandes anordnen. § 21 VStG ist sinngemäß anzuwenden.
+(2) Die Überwachungsorgane haben die vorläufige Beschlagnahme gemäß Abs. 1 zweiter Satz dem Landeshauptmann jenes Bundeslandes, in dem die vorläufige Beschlagnahme erfolgt ist, unverzüglich anzuzeigen. Die vorläufige Beschlagnahme tritt außer Kraft, wenn der Landeshauptmann nicht binnen zwei Wochen nach Einlangen der Anzeige die Beschlagnahme mit Bescheid gemäß § 69 anordnet. § 67 Abs. 2 bis 8 ist anzuwenden.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12141736","since":"1997-03-01"} -->
+<!-- {"label":"§ 69","id":"NOR40011838","since":"2000-10-01","amended_by":"BGBl. I Nr. 105/2000"} -->
 
 § 69. (1) Der Landeshauptmann hat unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes für Stoffe, Zubereitungen und Fertigwaren, die diesem Bundesgesetz unterliegen, einschließlich ihrer Verpackung (im folgenden „Gegenstände“ genannt) mit Bescheid die Beschlagnahme zu verfügen:
 - 1. bei Vorliegen der Voraussetzungen gemäß § 22 Abs. 1;
 - 2. bei Vorliegen der Voraussetzungen gemäß § 67 Abs. 1 binnen zwei Wochen nach Einlangen der Anzeige einer vorläufigen Beschlagnahme gemäß § 67 durch die Überwachungsorgane dieses Bundesgesetzes;
 - 3. bei Vorliegen der Voraussetzungen gemäß § 67 Abs. 1 binnen zwei Wochen nach Einlangen der Anzeige einer Beschlagnahme gemäß § 29 Abs. 3 Zollrechtsdurchführungsgesetz, BGBl. Nr. 659/1994, durch die Zollorgane;
-- 4. sofern die gemäß § 68 beanstandeten Gegenstände nicht binnen der behördlich festgesetzten Frist den Vorschriften dieses Bundesgesetzes oder den einschlägigen Verordnungen der Europäischen Union angepaßt oder aus dem Verkehr gezogen worden sind.
+- 4. bei Vorliegen der Voraussetzungen gemäß § 68 Abs. 1 zweiter Satz binnen zwei Wochen ab Einlangen der Anzeige einer vorläufigen Beschlagnahme gemäß § 68.
 (2) Die Beschlagnahme ist vom Landeshauptmann unverzüglich aufzuheben, sobald die Voraussetzungen gemäß Abs. 1 nicht mehr vorliegen.
 (3) Das Verfügungsrecht über die gemäß Abs. 1 beschlagnahmten Gegenstände steht dem Landeshauptmann zu. § 67 Abs. 4 bis 7 ist sinngemäß anzuwenden.
 
