@@ -21,6 +21,16 @@ language_status: "official"
 (2) Wohnhäuser im Sinne dieses Bundesgesetzes sind Baulichkeiten, die ganz oder überwiegend Wohnzwecken dienen. Das Bundesministerium für Handel und Wiederaufbau bestimmt in Zweifelsfällen, ob diese Voraussetzung vorliegt.
 (3) Eine Baulichkeit dient ganz oder überwiegend Wohnzwecken, wenn die Summe der Bodenflächen der Wohnzwecken dienenden Räume der Baulichkeit größer ist als die Summe der Bodenflächen der anderen Zwecken dienenden Räume, wobei die Bödenfläche der der gemeinsamen Benützung dienenden Gebäudeteile, wie Dachboden, Keller, Stiegenhaus, Gänge u. dgl., sofern diese nicht Betriebs- oder Bürozwecken dienen, außer Betracht bleiben.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12145119","since":"1967-01-01","amended_by":"BGBl. Nr. 26/1951"} -->
+
+**Erstes Hauptstück.**
+**I. Gegenstand des Gesetzes**
+§ 2. Von den Bestimmungen dieses Bundesgesetzes sind ausgenommen:
+- a) Wohnhäuser, die unter die Bestimmungen des Bundesgesetzes vom 26. Juli 1946, B. G. Bl. Nr. 176 (Landwirtschaftliches Wiederaufbaugesetz), fallen;
+- b) Wohnhäuser und andere bebaute Grundstücke, die zu mehr als 50 v. H. entweder im Eigentum oder in der Benützung eines fremden Staates oder Staatsoberhauptes, der Mitglieder der fremden diplomatischen Vertretungsbehörden und der sonstigen als exterritorial anerkannten Personen stehen; dies gilt auch für Wohnhäuser, die im Eigentum oder in der Benützung der fremden konsularischen Vertretungen und auf Grund von Staatsverträgen bestellten Kommissionen stehen, denen das Recht der Exterritorialität nicht zusteht, sofern ihr Personal ausschließlich den Zwecken der betreffenden Körperschaft dient und die Staatsbürgerschaft des Absendestaates besitzt. Durch diese Bestimmungen wird anders lautenden Regelungen durch Staatsverträge in keiner Weise vorgegriffen;
+- c) Bebaute Grundstücke, die zu mehr als 50 v. H. im Eigentum des Bundes, eines Landes oder einer Gemeinde stehen und öffentlichen Zwecken dienen, sowie Gotteshäuser und Friedhofgebäude der gesetzlich anerkannten Religionsgesellschaften.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12145120","since":"1948-08-06"} -->
 
