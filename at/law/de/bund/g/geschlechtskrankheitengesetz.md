@@ -108,6 +108,11 @@ die Ankündigung von Mitteln, Gegenständen oder Verfahren zur Heilung oder Lind
 § 12. (1) Übertretungen der in § 9, Abs. (1), dieses Gesetzes ausgesprochenen Verbote werden, sofern nicht nach anderen Vorschriften eine strengere Bestrafung stattfindet, als Verwaltungsübertretung von der Bezirksverwaltungsbehörde (in Orten, wo eine staatliche Polizeibehörde besteht, von dieser) mit Geld bis zu 5000 S oder mit Arrest bis zu sechs Monaten bestraft. Bei erschwerenden Umständen können Arrest und Geldstrafen nebeneinander verhängt werden.
 (2) Übertretungen der sonstigen Vorschriften dieses Gesetzes, der auf Grund desselben ergehenden Verordnungen und Bescheide werden, sofern nicht nach anderen Vorschriften eine strengere Bestrafung stattfindet, als Verwaltungsübertretung von der Bezirksverwaltungsbehörde (in Orten, wo eine staatliche Polizeibehörde besteht, von dieser) mit Geld bis zu 1000 S oder mit Arrest bis zu zwei Monaten bestraft. Bei erschwerenden Umständen können Arrest und Geldstrafen nebeneinander verhängt werden.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR12129680","since":"1946-03-31","amended_by":"BGBl. Nr. 54/1946"} -->
+
+§ 12a. Wer in Kenntnis des Umstandes, geschlechtskrank zu sein, diese Krankheit auf einen anderen überträgt, unterliegt den im § 393 des Strafgesetzes vorgesehenen Strafen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12129681","since":"1945-09-16"} -->
 
@@ -115,12 +120,12 @@ die Ankündigung von Mitteln, Gegenständen oder Verfahren zur Heilung oder Lind
 § 13. Berufungen gegen die auf Grund dieses Gesetzes und der nach demselben erlassenen Verordnungen ergehenden Bescheide, ausgenommen die auf Grund des § 12 dieses Gesetzes erlassenen Strafbescheide, kommt eine aufschiebende Wirkung nicht zu.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40256902","since":"1945-09-16"} -->
+<!-- {"label":"§ 14","id":"NOR12129682","since":"1946-03-31","amended_by":"BGBl. Nr. 54/1946"} -->
 
 **Portobehandlung.**
 § 14. (1) Die nach diesem Gesetze zur Erstattung von Anzeigen und Meldungen verpflichteten Personen haben für die nicht eingeschriebene und nicht mit Zustellungsnachweis erfolgende Postbeförderung solcher Anzeigen und Meldungen Briefumschläge oder Karten zu verwenden, die mit dem Vermerk „Gebührenpflichtige Dienstsache“ und dem Dienstsiegel der empfangenden Behörde zu versehen sind. Diese hat bei der Aushändigung der Meldung die einfache Postgebühr für die in Betracht kommende Briefpostsendung zu entrichten.
 (2) Wenn die empfangende Behörde die entfallenden Gebühren nicht in jedem Einzelfall bezahlen will, so können diese Gebühren monatlich gestundet werden.
-(3) Die Kosten der betreffenden Beförderungen werden – sofern sie nicht nach Maßgabe der bestehenden Gesetze die Portofreiheit genießen – von der Sanitätsverwaltung in einem jährlichen Pauschalbetrage vergütet.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 54/1946)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12129683","since":"1945-09-16"} -->
