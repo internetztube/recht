@@ -1169,7 +1169,7 @@ Sicherheitsbericht
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40032781","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
-**8. Teil**
+**9. Teil**
 **Schlußbestimmungen**
 **Inkrafttreten**
 § 94. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft, § 62 tritt mit 1. Jänner 1994 in Kraft.

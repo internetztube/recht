@@ -219,6 +219,21 @@ Gebietskörperschaften sind von der Entrichtung der Eingabengebühr befreit. Die
 (2) Die Beschwerde kann auch erhoben werden, bevor der Bescheid dem Beschwerdeführer zugestellt oder verkündet worden ist. Für das Verfahren vor dem Verwaltungsgerichtshof gilt in diesem Falle der Bescheid als an dem Tag zugestellt, an dem der Beschwerdeführer von seinem Inhalt Kenntnis erlangt hat.
 (3) Hat die Partei innerhalb der Frist zur Erhebung der Beschwerde die Bewilligung der Verfahrenshilfe beantragt (§ 61), so beginnt für sie die Frist zur Erhebung der Beschwerde mit der Zustellung des Bescheides über die Bestellung des Rechtsanwaltes an diesen. Der Bescheid ist durch den Verwaltungsgerichtshof zuzustellen. Wird der rechtzeitig gestellte Antrag auf Bewilligung der Verfahrenshilfe abgewiesen, so beginnt die Frist zur Erhebung der Beschwerde mit der Zustellung des abweisenden Beschlusses an die Partei.
 
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40034315","since":"2002-10-01"} -->
+
+§ 26a. (1) Ist beim Verwaltungsgerichtshof eine erhebliche Anzahl von Verfahren über beschwerden gegen Bescheide nach Art. 131 Abs. 1 Z 1 B-VG anhängig, in denen gleichartige Rechtsfragen zu lösen sind, oder besteht Grund zur Annahme, dass eine erhebliche Anzahl solcher Beschwerden eingebracht werden wird, so kann der Verwaltungsgerichtshof dies mit Beschluss aussprechen. Ein solcher Beschluss hat zu enthalten:
+- 1. die in diesem Verfahren anzuwendenden Rechtsvorschriften;
+- 2. die auf Grund dieser Rechtsvorschriften zu lösenden Rechtsfragen;
+- 3. die Angabe, welche der Beschwerden der Verwaltungsgerichtshof behandeln wird.
+Die Beschlüsse werden von dem nach der Geschäftsverteilung zuständigen Senat gefasst.
+(2) Beschlüsse gemäß Abs. 1 verpflichten, soweit sich die zu lösenden Rechtsfragen auf Grund von Gesetzen gemäß Art. 50 Abs. 1 B-VG genehmigten Staatsverträgen oder Staatsverträgen gemäß Art. 16 Abs. 1 B-VG, die gesetzesändernd oder gesetzesergänzend sind, ergeben, den Bundeskanzler oder den zuständigen Landeshauptmann, im Übrigen die zuständige oberste Behörde des Bundes oder des Landes zu ihrer unverzüglichen Kundmachung.
+(3) Mit Ablauf des Tages der Kundmachung des Beschlusses gemäß Abs. 1
+- 1. dürfen in allen Rechtssachen, in denen eine zur Entscheidung in oberster Instanz berufene Verwaltungsbehörde die im Beschluss genannten Rechtsvorschriften anzuwenden und eine darin genannte Rechtsfrage zu beurteilen hat, nur solche Handlungen vorgenommen oder Entscheidungen und Verfügungen getroffen werden, die durch das Erkenntnis des Verwaltungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten;
+- 2. beginnt für Rechtssachen nach Z 1 die Frist zur Erhebung einer Beschwerde gemäß § 26 Abs. 1 Z 1 und Abs. 2 nicht zu laufen und wird eine laufende Beschwerdefrist unterbrochen;
+- 3. dürfen in allen beim Verwaltungsgerichtshof anhängigen Verfahren gemäß Abs. 1, die im Beschluss gemäß Abs. 1 nicht genannt sind, nur solche Handlungen vorgenommen oder Entscheidungen und Verfügungen getroffen werden, die durch das Erkenntnis des Verwaltungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(4) In seinem Erkenntnis fasst der Verwaltungsgerichtshof die Antwort auf die zu lösenden Rechtsfragen in einem Rechtssatz zusammen, der nach Maßgabe des Abs. 2 unverzüglich kundzumachen ist. Mit Ablauf des Tages der Kundmachung des Rechtssatzes enden die Wirkungen des Abs. 3 Z 1 und 3 und beginnt die gemäß Abs. 3 Z 2 gehemmte oder unterbrochene Beschwerdefrist zu laufen.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12016852","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
