@@ -281,6 +281,29 @@ so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
 § 38. (1) Wer Geburtenbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 5000 S zu bestrafen. Der Versuch ist strafbar.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
 
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR12095430","since":"1988-01-01","amended_by":"BGBl. Nr. 604/1987"} -->
+
+**ABSCHNITT IIa**
+**Familienhärteausgleich**
+§ 38a. (1) Der Bundesminister für Umwelt, Jugend und Familie kann Familien sowie werdenden Müttern, die durch ein besonderes Ereignis unverschuldet in Not geraten sind, finanzielle Zuwendungen zur Milderung oder Beseitigung der Notsituation gewähren.
+(2) Als Familien sind Eltern (Großeltern, Adoptiveltern, Pflegeeltern) oder Elternteile mit Kindern zu verstehen, für die ihnen Familienbeihilfe gewährt wird. Leben beide Elternteile mit den Kindern im gemeinsamen Haushalt, kann die Zuwendung ihnen gemeinsam gewährt werden. Zuwendungen können auch Kindern gewährt werden, die für sich selbst Anspruch auf Familienbeihilfe haben.
+(3) Empfänger von Zuwendungen können nur österreichische Staatsbürger, Staatenlose mit ausschließlichem Wohnsitz im Bundesgebiet und Flüchtlinge im Sinne des Art. 1 des Abkommens über die Rechtsstellung der Flüchtlinge vom 28. Juli 1951, BGBl. Nr. 55/1955, und des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 78/1974, die voraussichtlich im Bundesgebiet bleiben werden, sein.
+(4) Auf die Gewährung von Zuwendungen besteht kein Rechtsanspruch.
+
+## § 38b
+<!-- {"label":"§ 38b","id":"NOR12095431","since":"1988-01-01","amended_by":"BGBl. Nr. 604/1987"} -->
+
+§ 38b. An Zuwendungen können gewährt werden:
+- a) zins- oder amortisationsbegünstigte Gelddarlehen; hiebei soll die Laufzeit zehn Jahre und die tilgungsfreie Zeit drei Jahre nicht überschreiten. Die Höhe der Zinsen soll höchstens 4 vH betragen, die Zinsenberechnung hat kontokorrentmäßig zu erfolgen;
+- b) Annuitäten-, Zinsen- und Kreditkostenzuschüsse; hiebei soll der Zinsen- und Annuitätenzuschuß 50 vH des Bruttozinssatzes bzw. der Annuitäten nicht übersteigen, eine zeitliche Begrenzung der Gewährung der Zuschüsse ist zulässig;
+- c) sonstige Geldzuwendungen.
+
+## § 38c
+<!-- {"label":"§ 38c","id":"NOR12095432","since":"1988-01-01","amended_by":"BGBl. Nr. 604/1987"} -->
+
+§ 38c. Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
+
 ## § 39b
 <!-- {"label":"§ 39b","id":"NOR12095435","since":"1987-01-01","amended_by":"BGBl. Nr. 604/1987"} -->
 
