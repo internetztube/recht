@@ -13,7 +13,7 @@ language_status: "official"
 # Kriegsgefangenenentschädigungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40020018","since":"2001-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40028679","since":"2002-01-01","amended_by":"BGBl. I Nr. 40/2002"} -->
 
 **Personenkreis**
 § 1. Österreichische Staatsbürger, die
@@ -35,13 +35,13 @@ haben Anspruch auf eine Leistung nach Maßgabe der Bestimmungen dieses Bundesges
 § 3. Die im § 1 genannten Personen haben Anspruch auf eine Leistung nach diesem Bundesgesetz, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40013645","since":"2001-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40020019","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
 **Leistung**
-§ 4. (1) Anspruchsberechtigten nach diesem Bundesgesetz gebührt zwölfmal jährlich eine monatliche Geldleistung in Höhe von 200 S, sofern die Gefangenschaft im Sinne des § 1 mindestens drei Monate andauerte,
-300 S, sofern die Gefangenschaft im Sinne des § 1 mindestens zwei Jahre andauerte,
-400 S, sofern die Gefangenschaft im Sinne des § 1 mindestens vier Jahre andauerte und
-500 S, sofern die Gefangenschaft im Sinne des § 1 mindestens sechs Jahre andauerte.
+§ 4. (1) Anspruchsberechtigten nach diesem Bundesgesetz gebührt zwölfmal jährlich eine monatliche Geldleistung in Höhe von 14,53 Euro, sofern die Gefangenschaft im Sinne des § 1 mindestens drei Monate andauerte,
+21,8 Euro, sofern die Gefangenschaft im Sinne des § 1 mindestens zwei Jahre andauerte,
+29,07 Euro, sofern die Gefangenschaft im Sinne des § 1 mindestens vier Jahre andauerte und
+36,34 Euro, sofern die Gefangenschaft im Sinne des § 1 mindestens sechs Jahre andauerte.
 (2) Die Leistung nach Abs. 1 gilt bei der Bemessung von Ausgleichszulagen aus der gesetzlichen Sozialversicherung und vergleichbarer Leistungen nicht als Einkommen.
 
 ## § 5
@@ -161,13 +161,13 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 (3) Ergibt sich nachträglich, dass eine Leistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt oder entzogen wurde, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40013658","since":"2001-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40028680","since":"2002-01-01","amended_by":"BGBl. I Nr. 40/2002"} -->
 
 **Ermittlung und Verarbeitung von Daten**
 § 17. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 11 genannten Normen verarbeiteten Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer und Zugehörigkeit zum anspruchsberechtigten Personenkreis (§§ 1 bis 3) zur Feststellung der Gebührlichkeit der Leistung insoweit zu ermitteln und zu verarbeiten, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40013659","since":"2001-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40028681","since":"2002-01-01","amended_by":"BGBl. I Nr. 40/2002"} -->
 
 **Mitwirkung**
 § 18. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sowie öffentliche Stellen, die über für die Vollziehung dieses Bundesgesetzes relevante Daten verfügen, sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit der Leistung erforderlichen Daten im Sinne des Datenschutzgesetzes betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§§ 1 bis 3) zu übermitteln.
