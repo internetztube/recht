@@ -151,6 +151,13 @@ In den Fällen der lit. a gilt Abs. 2 zweiter Satz sinngemäß.
   - d) die §§ 409, 410 und 412 bis 414 mit der Maßgabe, daß hinsichtlich des Anspruches auf Leistung von Erstattungsbeträgen der Einspruch an den Landeshauptmann zusteht; eine Berufung an das Bundesministerium für soziale Verwaltung ist ausgeschlossen;
 - 4. die Bestimmungen des Achten Teiles über den Aufbau der Verwaltung.
 
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12097413","since":"1975-01-01"} -->
+
+**Artikel VI**
+**ÄNDERUNG DES ALLGEMEINEN SOZIALVERSICHERUNGSGESETZES**
+(Anm.: aufgehoben durch Art. III Abs. 2, BGBl. Nr. 775/1974)
+
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12097414","since":"1974-09-01"} -->
 

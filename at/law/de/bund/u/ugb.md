@@ -211,6 +211,11 @@ Handelsstand.
 
 § 102. Im Laufe eines Rechtsstreits kann das Gericht auch ohne Antrag einer Partei die Vorlegung des Tagebuchs anordnen, um es mit der Schlußnote, den Auszügen oder anderen Beweismitteln zu vergleichen.
 
+## § 103
+<!-- {"label":"§ 103","id":"NOR12021637","since":"1975-01-01"} -->
+
+§ 103. Handelsmäkler, die den Vorschriften über die Führung und Aufbewahrung des Tagebuchs zuwiderhandeln, werden mit Geldstrafe von zwei Tagsätzen bis zu 90 Tagessätzen, wenn die Tat auf Gewinnsucht beruht, bis zu 360 Tagessätzen, bestraft.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12021638","since":"1939-03-01"} -->
 

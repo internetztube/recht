@@ -1194,6 +1194,12 @@ Für den Umtausch der Geschäftsanteile gegen Aktien gilt § 67, bei Zusammenleg
 § 254. Zulassung ausländischer Aktiengesellschaften
 Die Zulassung einer ausländischen Aktiengesellschaft zur Ausübung einer Erwerbstätigkeit im Inland bedarf, unbeschadet zwischenstaatlicher Vereinbarungen, der Bewilligung des nach dem Gegenstand des Unternehmens zuständigen Bundesministeriums.
 
+## § 257
+<!-- {"label":"§ 257","id":"NOR12027502","since":"1975-01-01"} -->
+
+§ 257. Verletzung der Verschwiegenheitspflicht
+(Anm.: Aufgehoben durch Art. XI Z 35, BGBl. Nr. 422/1974.)
+
 ## § 263
 <!-- {"label":"§ 263","id":"NOR12027508","since":"1966-01-01"} -->
 
