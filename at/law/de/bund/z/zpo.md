@@ -359,6 +359,37 @@ Der Beklagte kann auch dann Sicherheitsleistung verlangen, wenn der Kläger wäh
 (1) Nach rechtzeitigem Erlage der Sicherheitssumme oder Ableistung des Eides ist das Verfahren in der Hauptsache auf Antrag einer Partei fortzusetzen.
 (2) Ergibt sich im Laufe des Rechtsstreites, dass die geleistete Sicherheit nicht hinreicht, so kann der Beklagte die Ergänzung derselben beantragen, sofern nicht ein zur Deckung ausreichender Theil des erhobenen Anspruches unbestritten ist. Einem solchen Antrage kommt aufschiebende Wirkung nicht zu; der Beschluss, wodurch die Ergänzung der Sicherheit angeordnet wird, ist nach eingetretener Rechtskraft vollstreckbar.
 
+## § 68
+<!-- {"label":"§ 68","id":"NOR12020201","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+
+§ 68. (1) Die Verfahrenshilfe erlischt mit dem Tod der Partei. Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag - auch des bestellten Rechtsanwalts - die Verfahrenshilfe so weit für erloschen zu erklären, als Änderungen in den Vermögensverhältnissen der Partei dies erfordern, oder die weitere Rechtsverfolgung oder Rechtsverteidigung als offenbar mutwillig oder aussichtslos erscheint.
+(2) Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag - auch des bestellten Rechtsanwalts - die Verfahrenshilfe so weit zu entziehen, als sich herausstellt, daß die seinerzeit angenommenen Voraussetzungen nicht gegeben gewesen sind. In diesem Fall hat die Partei die im § 64 Abs. 1 Z. 1 genannten Beträge, von deren Bestreitung sie einstweilen befreit gewesen ist, insoweit zu entrichten bzw. zu ersetzen und den ihr beigegebenen Rechtsanwalt nach dem Tarif zu entlohnen. Über den Entlohnungsanspruch hat das Gericht mit Beschluß zu entscheiden.
+(3) Im Zug eines in den Abs. 1 und 2 vorgesehenen Verfahrens kann das Gericht die Parteien unter Setzung einer angemessenen Frist zur Beibringung eines neuen Vermögensbekenntnisses und, soweit zumutbar, von Belegen auffordern. Der § 381 ist sinngemäß anzuwenden.
+(4) Erklärt das Gericht die Verfahrenshilfe für erloschen oder entzieht es sie, so bleibt der bestellte Rechtsanwalt noch bis zum Eintritt der Rechtskraft des Beschlusses berechtigt und verpflichtet, für die Partei zu handeln, soweit dies nötig ist, um sie vor Rechtsnachteilen zu schützen. Die Zustellung des Beschlusses, womit das Gericht die Verfahrenshilfe für erloschen erklärt oder entzieht, an den Rechtsanwalt unterbricht den Lauf der Frist zur Beantwortung der Klage bzw. Erhebung von Rechtsmitteln gegen andere Entscheidungen des Gerichtes bis zum Eintritt der Rechtskraft des genannten Beschlusses. Mit dem Eintritt der Rechtskraft beginnt die volle Frist von neuem zu laufen.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12020202","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+
+§ 69. Gegen denjenigen, der durch unrichtige oder unvollständige Angaben im Vermögensbekenntnis (§ 66) die Verfahrenshilfe erschleicht, hat das Prozeßgericht erster Instanz eine Mutwillensstrafe (Ersatzfreiheitsstrafe) bis zum Zehnfachen des im § 220 Abs. 1 genannten Ausmaßes zu verhängen. Derjenige, gegen den eine solche Mutwillensstrafe rechtskräftig verhängt worden ist, schuldet überdies - vorbehaltlich der Nachzahlungspflicht der Partei (§ 68 Abs. 2) - die Gerichtsgebühren in zweifacher Höhe. Schließlich hat das Prozeßgericht den Sachverhalt in jedem Fall der Staatsanwaltschaft anzuzeigen.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12020203","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+
+§ 70. Die im § 64 Abs. 1 Z. 1 genannten Beträge, von deren Bestreitung die Partei einstweilen befreit ist, sind unmittelbar beim Gegner einzuheben, soweit diesem die Kosten des Rechtsstreits auferlegt worden sind oder er sie in einem Vergleich übernommen hat. Das Gericht hat auch dann, wenn die Partei zwar obsiegt, aber keinen Kostenersatz beansprucht, darüber zu entscheiden, ob und wieweit der Gegner zum Ersatz der im § 64 Abs. 1 Z. 1 genannten Beträge verpflichtet ist. Ist der Gegner der Partei zum Kostenersatz verpflichtet, so ist bei der Kostenfestsetzung so vorzugehen, als wäre der Rechtsanwalt der Partei nicht vorläufig unentgeltlich beigegeben worden.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12020204","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+
+§ 71. (1) Die die Verfahrenshilfe genießende Partei ist mit Beschluß zur Nachzahlung der Beträge zu verpflichten, von deren Berichtigung sie einstweilen befreit gewesen ist und die noch nicht berichtigt sind, wie ebenso zur tarifmäßigen Entlohnung des ihr beigegebenen Rechtsanwalts, soweit und sobald sie ohne Beeinträchtigung des notwendigen Unterhalts dazu imstande ist. Nach Ablauf von drei Jahren nach Abschluß des Verfahrens kann die Verpflichtung zur Nachzahlung nicht mehr auferlegt werden.
+(2) In dem Beschluß über die Nachzahlung ist der Partei zunächst der Ersatz der im § 64 Abs. 1 Z. 1 Buchstaben b bis f genannten Beträge aufzuerlegen, dann die Leistung der Entlohnung des Rechtsanwalts unter gleichzeitiger Bestimmung ihrer Höhe und endlich die Entrichtung der im § 64 Abs. 1 Z. 1 Buchstabe a genannten Beträge; dieser Beschluß ist erst nach Eintritt der Rechtskraft vollstreckbar.
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12020205","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+
+§ 72. (1) Die nach diesem Titel ergehenden Beschlüsse sind ohne mündliche Verhandlung zu fassen, sofern das Prozeßgericht eine solche nicht zur Erörterung ihm erheblich scheinender Tatsachen für erforderlich hält.
+(2) Gegen die nach diesem Titel ergehenden Beschlüsse steht auch dem Gegner der Rekurs zu. Sein Recht, einen Antrag nach § 68 Abs. 1 oder 2 zu stellen, bleibt ihm vorbehalten.
+(3) Einer Vertretung durch Rechtsanwälte bedürfen die Parteien bei den nach diesem Titel bei Gericht vorzunehmenden Handlungen auch im Anwaltsprozeß nicht. Rekurse gegen Beschlüsse über die Verfahrenshilfe können auch bei Gerichtshöfen mündlich zu Protokoll erklärt werden.
+
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12020207","since":"1898-01-01"} -->
 
@@ -1914,6 +1945,12 @@ Sind zur Abgabe eines Gutachtens mehrere Sachverständige bestellt, so können s
 (1) Die Partei, welche den Beweis durch Sachverständige angeboten hat, kann auf denselben verzichten. Der Gegner kann jedoch verlangen, dass die angeordnete Beweisaufnahme demungeachtet vorgenommen werde, wenn entweder die Beweisaufnahme bereits begonnen hat oder wenigstens die Sachverständigen zum Zwecke der Beweisaufnahme schon bei Gericht erschienen sind.
 (2) Die dem Vorsitzenden nach §. 183 zustehende Befugnis, von amtswegen eine Begutachtung durch Sachverständige anzuordnen, wird durch einen Verzicht der Parteien nicht berührt.
 
+## § 365
+<!-- {"label":"§ 365","id":"NOR12020501","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+
+**Kostenvorschuß.**
+§ 365. Wenn dem Beweisführer nicht die Verfahrenshilfe bewilligt ist, hat der Vorsitzende oder der beauftragte oder ersuchte Richter anzuordnen, daß ein von ihm zu bestimmender Betrag zur Deckung des mit der Aufnahme des Beweises durch Sachverständige verbundenen Aufwandes vom Beweisführer innerhalb einer bestimmten Frist vorschußweise zu erlegen ist. § 332 Abs. 2 ist sinngemäß anzuwenden.
+
 ## § 366
 <!-- {"label":"§ 366","id":"NOR12020502","since":"1898-01-01"} -->
 
@@ -2923,3 +2960,19 @@ Wenn mehr als zwei Schiedsrichter zur Entscheidung berufen sind, ist der Schieds
 §. 599.
 (1) Die Vorschriften dieses Abschnittes finden auf Schiedsgerichte sinngemäße Anwendung, die in gesetzlich zulässiger Weise durch letztwillige oder andere nicht auf Vereinbarung der streitenden Theile beruhende Verfügungen oder durch Statuten angeordnet werden. Die Anwendung der §§. 586, 592 und 595 kann auch nicht durch einseitige Verfügungen oder durch Statutenbestimmungen wirksam ausgeschlossen werden.
 (2) Die in Gemäßheit des Gesetzes vom 15. November 1867, R. G. Bl. Nr. 134, zur Schlichtung von Streitigkeiten aus dem Vereinsverhältnisse errichteten Schiedsgerichte sind den Bestimmungen dieses Abschnittes nicht unterworfen.
+
+## Art. 8 § 3
+<!-- {"label":"Art. 8 § 3","id":"NOR12160146","since":"1973-12-01"} -->
+
+**Artikel VIII**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 569/1973, zu den §§ 63-73, RGBl. Nr. 113/1895)**
+§ 3. (1) Die Bestimmungen der ZPO in der Fassung des Art. II dieses Bundesgesetzes über die Verfahrenshilfe gelten sinngemäß für das Verfahren außer Streitsachen.
+(Anm.: Abs. 2 betrifft nicht die ZPO)
+
+## Art. 8 § 4
+<!-- {"label":"Art. 8 § 4","id":"NOR40141377","since":"1973-12-01"} -->
+
+**Artikel VIII**
+**(Anm.: aus BGBl. I Nr. 569/1973, zu § 66, RGBl. Nr. 113/1895)**
+§ 4. Hat eine Partei vor Inkrafttreten dieses Bundesgesetzes die Bewilligung des Armenrechts beantragt, ist aber in diesem Zeitpunkt darüber noch nicht rechtkräftig entschieden, so ist das von ihr vorgelegte Armenrechtszeugnis als Vermögensbekenntnis nach § 66 ZPO in der Fassung des Art. II dieses Bundesgesetzes anzusehen.
