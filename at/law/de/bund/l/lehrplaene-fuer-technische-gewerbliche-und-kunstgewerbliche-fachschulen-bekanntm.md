@@ -145,97 +145,185 @@ Metallbearbeitung und Werkzeugbau, Motoren- und Kraftfahrzeugbau, Motoren und La
 Die in den Anlagen wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekanntgemacht.
 
 ## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR40041680","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 1a","id":"NOR40054571","since":"2004-07-13","amended_by":"BGBl. II Nr. 283/2004"} -->
 
-Anlage 1A.6.7
------------------
-LEHRPLAN DER FACHSCHULE FÜR FLUGTECHNIK
-I. STUNDENTAFEL
-(Gesamtstundenanzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände)
----------------------------------------------------------------------
-Wochenstunden Lehrver-
-A. Pflichtgegenstände *1) Summe pflich-
-Klasse tungs-
-1. 2. 3. 4. gruppe
----------------------------------------------------------------------
-1. Religion ................... 2 2 2 2 8 (III)
-2. Deutsch .................... 2 2 2 2 (I)
-3. Englisch ................... 2 2 2 2 (I)
-4. Geschichte ................. 2 - - - (III)
-5. Geographie ................. 2 - - - (III)
-6. Wirtschaftliche Bildung,
-Rechtskunde und Politische
-Bildung .................... - - 2 2 III
-7. Luftfahrtenglisch .......... - - - 2 (II)
-8. Leibesübungen .............. 2 2 2 2 (IVa)
-9. Mathematik und angewandte
-Mathematik ................. 5 2 - - (I)
-10. Physik und angewandte
-Physik ..................... 2 1 - - (II)
-11. Chemie, angewandte Chemie
-und Umwelttechnik .......... 2 1 - - II
-12. Elektronische
-Datenverarbeitung und
-angewandte elektronische
-Datenverarbeitung .......... - 2 - - I
-13. Mechanik ................... 3 2 2 - (I)
-14. Elektrotechnik und
-Elektronik ................. - 3 2 2 I
-15. Instrumente und Avionik .... - - 3 2 I
-16. Maschinenelemente .......... - 2 2 - I
-17. Triebwerke ................. - - 3 3 I
-18. Fertigungstechnik .......... 2 2 1 - I
-19. Luftfahrzeugbau ............ - 2 2 2 I
-20. Konstruktionsübungen ....... 3 3 3 3 I
-21. Werkstättenlaboratorium .... - - - 3 (III)
-22. Werkstätte ................. 10 11 11 12 (Va)
----------------------------------------------------------------------
-Gesamtwochenstundenzahl 36- 36- 36- 36- 148 *1)
-39 39 39 39
-23. Pflichtpraktikum ........... mindestens acht Wochen vor Eintritt
-in die 4. Klasse.
----------------------------------------------------------------------
-Wochenstunden Lehrver-
-B. Freigegenstände *1) pflich-
-Klasse tungs-
-1. 2. 3. 4. gruppe
----------------------------------------------------------------------
-Stenotypie ..................... 2 2 - - (V)
-Darstellende Geometrie ......... 2 - - - (I)
-Flugfunktelefonie .............. - - 2 2 II
-Flugbetrieb .................... - - - 2 II
-Elektronische Datenverarbeitung - - 2 - I
----------------------------------------------------------------------
-C. Unverbindliche Übungen *1)
----------------------------------------------------------------------
-Leibesübungen .................. 2 2 2 2 (IVa)
----------------------------------------------------------------------
-D. Förderunterricht *1)
----------------------------------------------------------------------
-Deutsch ........................ *2) *2) *2) *2) (I)
-Englisch ....................... *2) *2) *2) *2) (I)
-Mathematik und angewandte
-Mathematik ..................... *2) *2) *2) *2) (I)
-Mechanik ....................... *2) *2) *2) *2) (I)
----------------------------------------------------------------------
-*1) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden und sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Anlage 1A Abschnitt Ia.
-*2) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Klasse bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
-II. ALLGEMEINES BILDUNGSZIEL
-Siehe Anlage 1A.
-III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
-Siehe Anlage 1A.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-Siehe Anlage 1A.
-V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
-GRUNDSÄTZE
-**A. PFLICHTGEGENSTÄNDE**
-2. DEUTSCH
-Siehe Anlage 1A.
-3. ENGLISCH
+**Anlage 1A**
+---------
+**ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,**
+**ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME**
+**UNTERRICHTSGEGENSTÄNDE AN DEN VIERJÄHRIGEN TECHNISCHEN UND**
+**GEWERBLICHEN FACHSCHULEN**
+I. ALLGEMEINES BILDUNGSZIEL
+Die Fachschule hat im Sinne der §§ 52 und 58 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes der Erlernung einschlägiger Berufe und der facheinschlägigen Ausbildung zu dienen.
+Der Absolvent der Fachschule soll über die im Alltag und im Berufsleben häufig benötigten Fertigkeiten und Kenntnisse nach dem Stand der Technik sicher verfügen können. Er soll die durch Gesetz oder Norm festgelegten Erfordernisse der Berufspraxis kennen und beachten sowie die in der Berufspraxis verwendeten Maschinen und Geräte sicher bedienen können.
+Der Absolvent soll bei der Anwendung der naturwissenschaftlichen Erkenntnisse in der technischen Problemlösung die Wechselwirkung von Mensch und Umwelt richtig beurteilen können; er soll mit seiner Arbeit bei der Erhaltung des Lebensraumes mitwirken können.
+Er soll Vorgänge und Zustände nach vorgegebenen Gesichtspunkten präzise beobachten, Wesentliches erkennen und Sachverhalte in gesprochenem und geschriebenem Deutsch, in mathematischnaturwissenschaftlicher Symbolik sowie durch graphische Darstellungen ausdrücken können. Er soll Betriebs-, Wartungs- und Reparaturanleitungen in einer Fremdsprache verstehen und anwendungsorientiert ins Deutsche übertragen können.
+Der Absolvent soll verantwortungsbewußt handeln und die Auswirkungen seiner Tätigkeit auf Arbeitskollegen, Betrieb, Gesellschaft und Umwelt abschätzen können.
+Der Absolvent soll zur Mitwirkung am öffentlichen Geschehen und am österreichischen Kulturleben befähigt und bereit sein; er soll die demokratischen Prinzipien sowie die Eigenart der Bevölkerung seiner engeren und weiteren Heimat und seines Berufsstandes kennen und bejahen. Er soll nach Objektivität streben und fremden Standpunkten mit Achtung und Toleranz gegenübertreten. Er soll zur Zusammenarbeit bei Problemlösungen befähigt und bereit sein. Er soll die Arbeit anderer achten. Er soll zur Weiterbildung bereit sein und seine Weiterbildung planen können.
+Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden. Er soll in kulturellen Tätigkeiten Entspannung finden. Er soll seine physische und psychische Gesundheit und seine Leistungsfähigkeit durch gesunde Bewegung und Haltung sowie durch Betätigung in Spiel und Sport fördern.
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+Schulautonome Lehrplanbestimmungen haben auf das allgemeinbildende, das fachtheoretische und fachpraktische Ausbildungsziel des Lehrplanes, die damit verbundenen gewerblichen Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens Bedacht zu nehmen.
+In der Stundentafel ist für die einzelnen Klassen im Bereich der Pflichtgegenstände die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”) in den einzelnen Klassen innerhalb des in der Stundentafel vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird. Die Veränderungen unterliegen der Beschränkung, dass Pflichtgegenstände in jeder Klasse um höchstens eine Wochenstunde reduziert werden dürfen. Die Veränderungen dürfen weiters nicht zu einem gänzlichen Entfall des Pflichtgegenstandes führen.
+Die Neufestsetzung der Wochenstundenaufteilung hat unter Beachtung des allgemeinen Bildungszieles, der gewerblichen Berechtigungen, der Erhaltung der Übertrittsmöglichkeiten, der schulautonomen Schwerpunktsetzungen sowie unter Zugrundelegung eines pädagogischen Konzepts zu erfolgen. Wird das Wochenstundenausmaß von Pflichtgegenständen verändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
+Durch schulautonome Lehrplanbestimmungen können ferner innerhalb des in der Stundentafel vorgesehenen Rahmens im Bereich der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”) Abweichungen von der Stundentafel unter Beachtung der folgenden Bestimmungen vorgenommen werden:
+- 1. In jedem Pflichtgegenstand ist es zulässig, die Aufteilung der Wochenstunden auf die Klassen (und entsprechend der Verteilung des Lehrstoffs) abweichend vorzunehmen.
+- 2. Das Stundenausmaß der lehrplanmäßig festgelegten Pflichtgegenstände kann um durchschnittlich bis zu zwei Wochenstunden pro Klasse reduziert werden, um - im Ausmaß der Reduktionen - zusätzliche Pflichtgegenstände einzuführen und/oder das Stundenausmaß von vorgesehenen Pflichtgegenständen zu erhöhen. Die Reduktionen unterliegen der Beschränkung, dass Pflichtgegenstände in jeder Klasse um höchstens eine Wochenstunde reduziert werden dürfen. Die Reduktionen dürfen weiters nicht zu einem gänzlichen Entfall des Pflichtgegenstandes führen.
+- 3. In jeder Klasse kann ein Pflichtgegenstand mit einem bezüglich Fachgebiet und Methodik verwandten Pflichtgegenstand als zusammengefasster Pflichtgegenstand geführt werden; aus der neuen Bezeichnung müssen die Bezeichnungen der zusammengefassten Pflichtgegenstände hervorgehen. Bei Anwendung der in Z 1 und 2 genannten Maßnahmen ist zu beachten, dass die Gesamtwochenstundenzahl der Ausbildung erhalten bleibt.
+Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Unterrichtsgegenstände vorgesehen werden, für die dieser Lehrplan keinen Lehrstoff enthält, haben die schulautonomen Lehrplanbestimmungen auch die diesbezüglichen Bestimmungen zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, Lehrstoffumschreibungen und didaktische Grundsätze vorgenommen werden.
+Freigegenstände und Unverbindliche Übungen können bei Bedarf schulstufenübergreifend geführt werden.
+Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
+Bei der Schaffung zusätzlicher Unterrichtsgegenstände und bei der Veränderung bestehender Unterrichtsgegenstände ist auf das fachliche Ausbildungsziel des Lehrplanes und die folgenden Richtlinien zu achten:
+Richtlinien für die Bildungs- und Lehraufgabe:
+Der Schüler soll allgemeine oder fachliche Kompetenzen erwerben, die die in den anderen Pflichtgegenständen vermittelten Haltungen, Kenntnisse und Fertigkeiten unter Berücksichtigung regionaler Erfordernisse vertiefen oder ergänzen.
+Richtlinien für den Lehrstoff:
+Soweit sich der Lehrstoff auf Inhalte erstreckt, die nicht innerhalb der lehrplanmäßig vorgesehenen Unterrichtsgegenstände durch entsprechende Erhöhung des Stundenausmaßes abgedeckt werden können, sind folgende zusätzliche Fachgebiete vorgesehen:
+Fachgebiet „Fremdsprache”:
+Eine weitere lebende Fremdsprache mit einer zum Pflichtgegenstand
+Englisch analogen Gestaltung des Lehrstoffes und der didaktischen
+Grundsätze (Lehrverpflichtungsgruppe I).
+Fachgebiet „Persönlichkeitsbildung”:
+Förderung der Persönlichkeitsentwicklung durch allgemeinbildende, musische oder berufsbezogene Unterrichtsangebote. (Hinsichtlich der Einstufung in Lehrverpflichtungsgruppe siehe § 7 des Bundeslehrer-Lehrverpflichtungsgesetzes.)
+Fachgebiet „Wirtschaft und Technik”:
+Unterrichtsangebote, die die wirtschaftliche Bildung in bezug zur jeweiligen Fachrichtung vertiefen (Lehrverpflichtungsgruppe I für die Ausbildungsbereiche Wirtschaftsingenieurwesen, Elektronische Datenverarbeitung und Organisation sowie Betriebstechnik; sonst Lehrverpflichtungsgruppe II).
+Fachgebiet „Recht und Politische Bildung”:
+Unterrichtsangebote, die die rechtlichen Pflichtgegenstände vor allem im Hinblick auf die selbständige Ausübung eines Handwerkes oder gebundenen Gewerbes bzw. die Politische Bildung vertiefen (Lehrverpflichtungsgruppe III).
+Fachgebiet „Umwelt”:
+Einführende Darstellungen zur Ergänzung der technisch-naturwissenschaftlichen Bildung in allgemein-naturwissenschaftlichen Bereichen (Lehrverpflichtungsgruppe III).
+Fachgebiet „Spezielle Fachtheorie”:
+Den Ausbildungsschwerpunkt im Bereich der Fachtheorie vertiefende
+oder ergänzende Unterrichtsangebote mit nicht-enzyklopädischem
+Charakter (Lehrverpflichtungsgruppe I).
+Fachgebiet „Projekt”:
+Unterrichtsangebote, die eine gegenstandsübergreifende Vertiefung innerhalb der Fachrichtung zum Ziel haben unter Einbeziehung von fachtheoretischen sowie fachpraktischen Elementen mit Laboratoriumscharakter bzw. Konstruktionsübungen (Lehrverpflichtungsgruppe I).
+Fachgebiet „Allgemeine Fachtheorie”:
+Einführung in technische Disziplinen, die nicht den Schwerpunkt der Fachausbildung darstellen (Lehrverpflichtungsgruppe II).
+Richtlinien für die didaktischen Grundsätze:
+Die pädagogischen Möglichkeiten sollten so eingesetzt werden, daß insbesondere die Kooperationsfähigkeit, die gedankliche Mobilität sowie die Auseinandersetzung mit dem sozialen, ökonomischen und ökologischen Umfeld gefördert werden. Wo es das Sachgebiet zuläßt, ist Projektunterricht - auch klassenübergreifend oder geblockt - zu empfehlen.
+II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+Zur Erreichung des allgemeinen Bildungszieles ist es erforderlich, von der Vorbildung der Schüler auszugehen und den Lehrstoff nach den Kriterien der Praxisnähe und des für den Fachbereich Typischen auszuwählen. Der gründlichen Arbeit in der notwendigen Beschränkung gebührt der Vorzug vor einer oberflächlichen Vielheit.
+Um die im allgemeinen Bildungsziel geforderte sprachliche Ausdrucksfähigkeit zu erreichen, sind auch in den fachlich-theoretischen Pflichtgegenständen Referate mit steigendem Schwierigkeitsgrad vorzusehen.
+Damit der Schüler seine Kenntnisse in verschiedenen Zusammenhängen anwenden kann, ist eine problemorientierte, Zusammenhänge (auch mit anderen Unterrichtsgegenständen) ausleuchtende, schüler- und altersadäquate Aufbereitung des Lehrstoffes erforderlich, die sich geeigneter, erforderlichenfalls vom Lehrer selbst angefertigter Unterrichtsmittel und Verständnishilfen bedient. Dem praxisbezogenen Bildungsziel entsprechend, kommt der Verwendung praxisüblicher Hilfsmittel größte Bedeutung zu.
+Die vom allgemeinen Bildungsziel geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld betreffen, ständig beobachtet und aufnimmt und den Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff” kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen.
+Das Erreichen des Bildungszieles verlangt die Absprache aller Lehrer verwandter Unterrichtsgegenstände zwecks rechtzeitiger Vorbereitung der Schüler auf den erforderlichen Wissensstand sowie zur Vermeidung von Doppelgleisigkeiten. In diesem Zusammenhang sind Stoffverteilungspläne notwendig.
+Die Bearbeitung von Projekten in Gruppenarbeit erweist sich als besonders nützliche Vorbereitung auf die berufliche Situation, zu der auch die Kommunikationsfähigkeit gehört. Die Kritik der Mitschüler bei der Problemlösung und die Selbstdiagnose sind für den Lernfortschritt wichtig.
+Exkursionen und Lehrausgänge fördern die Einsicht in fachlich-technische und betrieblich-organisatorische Zusammenhänge sowie in soziale Beziehungen und fördern das Verständnis für persönliche Situationen der Arbeitswelt.
+Verschiedene Themenbereiche eines Unterrichtsgegenstandes können durch mehrere Lehrer entsprechend ihrer Vorbildung unterrichtet werden.
+Aus pädagogischen und organisatorischen Gründen können zur Konzentration des Unterrichtes einzelne einander ergänzende Pflichtgegenstände in Form eines zusammenfassenden Unterrichtes dargeboten werden.
+Ebenso kann das in der Stundentafel vorgesehene Stundenausmaß ganz oder teilweise in Form eines Blockunterrichtes erfüllt werden, wobei eine Wochenstunde etwa vierzig Unterrichtsstunden pro Schuljahr entspricht.
+**III. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT AN DEN TECHNISCHEN,**
+GEWERBLICHEN UND KUNSTGEWERBLICHEN FACHSCHULEN
+- a) Katholischer Religionsunterricht
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+- b) Evangelischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 515/1991.
+- c) ALTKATHOLISCHER RELIGIONSUNTERRICHT
+ALLGEMEINE UND DIDAKTISCHE GRUNDSÄTZE
+Der altkatholische Religionsunterricht wird vor allem als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt.
+Das Zusammenziehen von Schülern mehrerer Klassen und Schulen macht es notwendig, daß der Unterrichtsstoff, wie er vom vorliegenden Lehrplan für die einzelnen Klassen vorgesehen ist, im besonderen für die eingerichteten Religionsunterrichtsgruppen auch in einer jährlichen Wechselfolge angewendet wird. Es ist erstrebenswert, mit einer höchstmöglichen Organisationsform den größtmöglichen Bildungs- und Lehrertrag zu erzielen. Die im allgemeinen gültigen didaktischen Grundsätze sind auch für den Religionsunterricht anzuwenden, soweit dessen Eigenart es zuläßt.
+Bei dreijährigen berufsbildenden mittleren Schulen ist der nachstehend gebotene Lehrstoff durch entsprechende Kürzungen auf die zur Verfügung stehenden drei Jahre zu verteilen.
+ALLGEMEINES BILDUNGSZIEL
+Der Religionsunterricht baut auf den Bildungs- und Lernerfolg, der bis zur 8. Schulstufe erzielt wurde, auf und soll einen Einblick in das religiöse Leben der Christenheit gewähren. Dabei sind die kulturgeschichtlichen Voraussetzungen zu beachten. Es soll außerdem eine Vertiefung des Verständnisses für die Lehre der Kirche erreicht werden. Auf Grund der dahingehend angestrebten Bildung und der zu erzielenden Kenntnisse sollen die jungen Menschen in Fragen des religiösen Lebens zu einem selbständigen Urteilen, zu einer duldsamen und aufgeschlossenen Haltung befähigt werden, die von einer gesicherten Einführung in das Leben der Kirche, der menschlichen Gesellschaft und ihrer Ordnung ausgeht.
+Bildungs- und Lehraufgabe, einschließlich Lehrstoff:
+- 1. Klasse:
+Überblick über die religionsgeschichtliche Situation zur Zeitenwende. Jesus, sein Leben und sein Wirken, die Anfänge des Christentums. Die Entwicklung des Gemeindelebens. Die Persönlichkeit des Apostels Paulus; sein Leben und sein Wirken. Das nachpaulinische Zeitalter und die Zeit der Verfolgung bis zum „Mailänder Edikt”.
+- 2. Klasse:
+Die Entwicklung der abendländischen Kirche vom Konzil zu Nicäa bis zur Kirchenversammlung von Konstanz unter der besonderen Beobachtung der Voraussetzungen für die Kirchenspaltung des 11. Jahrhunderts und für die Entstehung der Kirche von England.
+- 3. Klasse:
+Die Reformatoren und die Kirche der Reformation. Die Gegenreformation. Die kirchliche Entwicklung bis zur Gegenwart. Äußerer Anlaß zu der Entstehung altkatholischer Bistümer. Der Altkatholizismus als Reform im altkatholischen Sinn. Die Utrechter Union. Die Altkatholische Kirche in Österreich. Die Kirchengemeinschaft mit den anglikanischen Kirchen und die Beziehungen zu den Kirchen der Ökumene.
+- 4. Klasse:
+Vertiefung der bisher im Religionsunterricht gewonnenen Erkenntnisse.
+Behandlung der Erfahrungen des täglichen Lebens in ihren Beziehungen zur christlichen Lehre.
+Im besonderen ist auf eine Darlegung des Verhältnisses zwischen Kirche und Staat sowie der ökumenischen Situation Bedacht zu nehmen.
+Ferner ist das Verhältnis des einzelnen Gemeindemitgliedes zu seiner Kirche unter Beachtung von Verfassung, Lehre und Liturgie zu erörtern.
+- d) ISLAMISCHER RELIGIONSUNTERRICHT
+Siehe die Bekanntmachung BGBl. Nr. 421/1983.
+- e) Israelitischer Religionsunterricht:
+Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+- f) Neuapostolischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 269/1986.
+- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage:
+Siehe Bekanntmachung BGBl. Nr. 239/1988.
+- h) Syrisch - orientalischer (orthodoxer) Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 467/1988.
+- i) Griechisch - orientalischer (orthodoxer) Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 441/1991.
+- j) Buddhistischer Religionsunterricht:
+Siehe Bekanntmachung BGBl. Nr. 255/1992.
+IV. BILDUNGS- UND LEHRAUFGABEN DER GEMEINSAMEN
+UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN
+SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE
+**A. Pflichtgegenstände**
+DEUTSCH
 Bildungs- und Lehraufgabe:
-Der Schüler soll einfache englische Texte, insbesondere mit technischem Inhalt, unter Verwendung von zweisprachigen Wörterbüchern lesen und sinngemäß ins Deutsche übertragen können. Er soll einfache Sachverhalte des Alltages und der Berufswelt - erforderlichenfalls unter Verwendung eines zweisprachigen Wörterbuches - in verständlichem Englisch mündlich und schriftlich beschreiben und diskutieren können.
+Der Schüler soll die Verkehrssprache mündlich und schriftlich beherrschen. Insbesondere soll er Zustände und Vorgänge zweckorientiert, auch unter Verwendung graphischer Hilfsmittel beschreiben und zweckorientiert exzerpieren können. Der Schüler soll die Hochsprache in Wort und Schrift verstehen.
+Der Schüler soll die Funktion der Massenmedien verstehen und aus dem Medienangebot zweckorientiert auswählen können.
+Der Schüler soll Schriftstücke der Berufspraxis abfassen können; dabei soll er seine Arbeit ökonomisch planen und Informationen zielorientiert beschaffen können.
+Der Schüler soll literarische Werke gern aufnehmen und sich mit ihnen so auseinandersetzen können, daß er Zusammenhänge mit seinem eigenen Lebensbereich erfaßt. Er soll zur sprachlichen und kulturellen Weiterbildung bereit sein, aus kulturellen Angeboten auswählen und am kulturellen Leben teilnehmen.
+Der Schüler soll Probleme des menschlichen Lebens erkennen, analysieren und zu ihnen Stellung nehmen können. Dabei soll er seine eigene Meinung begründet vertreten können und fremden Standpunkten mit Achtung und Toleranz gegenübertreten.
+Der Schüler soll zur Gruppenarbeit fähig und bereit sein.
+Lehrstoff:
+- 1. Klasse (3 Wochenstunden):
+Sprachnormen:
+Aussprache. Rechtschreibung, Wort- und Satzlehre, Zeichensetzung (wiederholender Überblick und Behebung von Unzulänglichkeiten beim Sprechen und Schreiben).
+Sprachgestaltung:
+Wiedergabe gelesener, gehörter und erlebter einfacher Sachverhalte und Abläufe in freier Rede (vorbereitet und unvorbereitet) und in schriftlichen Formen. Zielbezogene Kurzfassung. Stellenbewerbung; Lebenslauf. Gesuch. Brief; Telegramm. Rundgespräch. Sachliche und emotionale Darstellungsform. Strukturierung einfacher Sachverhalte (Ober- und Unterbegriffe, Definition).
+Auseinandersetzung mit Texten:
+Literarische Werke mit besonderer Berücksichtigung der Gegenwartsliteratur und österreichischer Autoren; Trivialliteratur; Sach- und Gebrauchstexte (auch der Massenmedien). Vergleich desselben Sachverhalts in verschiedenen Darstellungsformen (auch in nichtliterarischen künstlerischen Formen und in den Massenmedien).
+Arten der Massenmedien. Arbeitstechniken:
+Benützung von Nachschlagwerken. Stoffsammlung und Exzerpieren des Wesentlichen in bezug auf ein gegebenes Kriterium. Lerntechnik.
+- 2. Klasse (2 Wochenstunden):
+Sprachnormen:
+Direkte und indirekte Rede, Verneinung, Ellipse. Sprachschichten.
+Sprachgestaltung:
+Strukturierung von Sachzusammenhängen in freier Rede und in schriftlichen Formen. Zulässige und unzulässige Verallgemeinerung. Ursache, Wirkung, Bedingung. Protokoll. Gesprächsführung. Schriftverkehr (persönliche Schreiben an Firmen und Behörden).
+Auseinandersetzung mit Texten:
+Texte aus Fachzeitschriften. Literarische Werke des deutschsprachigen Schrifttums des 19. und 20. Jahrhunderts.
+Arbeitstechniken:
+Informationsbeschaffung, Informationsauswertung. Benützung von Bibliotheken.
+- 3. Klasse (2 Wochenstunden):
+Sprachnormen:
+Fachsprache der Berufspraxis.
+Sprachgestaltung:
+Analysen einfacher Alltags- und Berufsprobleme in freier Rede und
+in schriftlichen Formen. Arbeitsanleitung (mündlich und schriftlich).
+Schriftverkehr (einfache Geschäftsfälle).
+Auseinandersetzung mit Texten:
+Einfache Analyse (Thema, Motiv, Stoff, Umraum, Handlung) von Texten
+aus Massenmedien und von zeitgenössischen literarischen Werken.
+Fachtexte.
+Arbeitstechniken:
+Arbeitsplanung. Grundsätze der Gruppenarbeit.
+- 4. Klasse (2 Wochenstunden):
+Sprachgestaltung:
+Analyse von Alltags- und Berufsproblemen in freier Rede und in schriftlichen Formen. Facharbeit. Schriftverkehr (innerbetriebliche Schriftstücke des Fachgebietes).
+Auseinandersetzung mit Texten:
+Literarische Werke unter Betonung der Wechselwirkung zwischen Form
+und Inhalt und in ihrer Beziehung zur bildenden Kunst und zur Musik.
+Analyse von Medieninhalten.
+Arbeitstechniken:
+Medienauswahl durch den Konsumenten. Auswahl aus dem Freizeitangebot.
+Didaktische Grundsätze:
+Die Bereitschaft zur Vervollkommnung in der Verkehrssprache wird durch die Erkenntnis erhöht, daß Umgangssprache, Mundart und Jargon in bestimmten Sprechsituationen durchaus ihren Platz haben, darüber hinaus jedoch für die Bewältigung beruflicher Aufgaben zusätzlich die Beherrschung der Verkehrssprache notwendig ist.
+Um die Beherrschung der Verkehrssprache zu erreichen, bedarf es
+- - ständiger Verwendung der Verkehrssprache im Deutschunterricht (ausgenommen bei der Behandlung der anderen Sprachebenen);
+- - Übungen zu Schwachstellen (zB deutliches Sprechen, Aussprache bestimmter Laute);
+- - „Übersetzungsübungen” aus anderen Sprachebenen in die Verkehrssprache.
+Die Bereitschaft zum Verständnis der Hochsprache wird durch die Erkenntnis erhöht, daß komplexe Denk- und Gefühlsmitteilungen eine differenzierte Sprachleistung erfordern und umgekehrt Denkleistungen in einem direkten Zusammenhang mit der sprachlichen Kompetenz stehen.
+Grammatik, Rechtschreibung, Zeichensetzung und Stilistik sind im Sinne der Bildungs- und Lehraufgabe nur Mittel zur Erreichung der Sprachkompetenz, die durch das Setzen handlungs- und berufsbezogener Schwerpunkte sowie durch die Einbindung in einen kommunikativen Zusammenhang unterstützt werden. Dementsprechend kann auf die Behandlung von Erscheinungen, die weder für den Alltag noch für die berufliche Kommunikation von Bedeutung sind, verzichtet werden.
+Kriterien für die Auswahl nichtliterarischer Texte für Sprachübungen ergeben sich aus der angestrebten Sprachkompetenz (inhaltliche Verständlichkeit, Schülerinteresse, Aktualität, Anwendbarkeit im Alltag oder im Beruf).
+Das Ziel der Medienerziehung erfordert einfache analytische Übungen, für die sich Gruppenarbeit besonders eignet. Der Unterricht in Medienkunde kann durch eigene Produktionen und durch Besichtigungen einschlägiger Institutionen unterstützt werden.
+Der Vergleich ausgewählter literarischer Texte mit dem täglichen Sprachgebrauch und der Trivialliteratur dient der kulturellen Aufnahmebereitschaft und fördert die Kommunikationsfähigkeit. Die Analyse von Texten wird durch Gruppenarbeit sowie durch Gegenwarts- und Altersbezogenheit der Thematik erleichtert. Die Selbständigkeit des Schülers wird erhöht, wenn der Lehrer nicht alle Informationen vorgibt, sondern den Schüler zur Informationsbeschaffung und -auswertung anleitet.
+Auf Grund des vorgegebenen Stundenausmaßes kommt der Aufnahme literarischer Inhalte durch audiovisuelle Medien eine besondere Rolle zu. Das Verständnis für literarische Inhalte wird durch eigene kulturelle Aktivitäten erhöht (Theaterbesuche, Gestaltung von Problemen im Rollenspiel).
+Die von der Bildungs- und Lehraufgabe geforderten Fertigkeiten können nur durch Üben erreicht werden; daher benötigt der Schüler zahlreiche Sprech- und Schreibanlässe im Unterricht. Kriterien für die Auswahl sind die Vielseitigkeit in Form und Inhalt und der Beitrag zur sozialen Handlungskompetenz auf allen Gebieten der Lebenswirklichkeit, insbesondere im Beruf. Probleme und Fragen des Schülers können in diesem Rahmen durchaus zum Gegenstand des Unterrichtes gemacht werden. Dabei kommt auch schriftlichen Formen der persönlichen Vorbereitung oder der Zusammenfassung von Themenkreisen eine wesentliche Rolle zu. Der Projektunterricht ermöglicht eine praxisbezogene Verbindung von mündlicher und schriftlicher Kommunikation.
+Bei der Diskussion gesellschaftlicher Probleme ist das Rollenspiel von großem Nutzen. Die Selbständigkeit der Schüler wird erhöht, wenn der Lehrer durch Zwischenfragen dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
+Die Weiterbildung wird durch Vorträge auch schulfremder Personen, auch zu Sachfragen, gefördert. Für das Wissen um Weiterbildungsmöglichkeiten sind Besuche einschlägiger Einrichtungen und Nachschlageübungen in Fachbüchern wichtig.
+In der 1. und 2. Klasse je drei einstündige, in der 3. Klasse zwei einstündige, in der 4. Klasse zwei zweistündige Schularbeiten.
+**LEBENDE FREMDSPRACHE**
+(Englisch)
+Bildungs- und Lehraufgabe:
+Der Schüler soll einfache englische Texte, insbesondere mit technischem Inhalt, unter Verwendung von zweisprachigen Wörterbüchern lesen und sinngemäß ins Deutsche übertragen können. Er soll einfache Sachverhalte des Alltags und der Berufswelt - erforderlichenfalls unter Verwendung eines zweisprachigen Wörterbuchs - in verständlichem Englisch mündlich und schriftlich beschreiben und diskutieren können.
 Lehrstoff:
 - 1. Klasse (2 Wochenstunden):
 Alltag und Aktuelles:
@@ -248,556 +336,268 @@ Werkzeuge, Geräte, Maschinen und Produkte der Technik (Grobaufbau, Verwendungsz
 Alltag und Aktuelles:
 Sachverhalte mit einfacher Struktur.
 Wirtschaft und Arbeitswelt:
-Arbeitsplätze.
+Arbeitsplätze, Betrieb.
 Technik und Hilfswissenschaften:
-Werkzeuge, Geräte, Maschinen und Produkte der Technik (Bauarten, Funktion, Bedienung). Naturgesetze; einfache geometrische Darstellungen.
-- 3. Klasse (2 Wochenstunden):
+Werkzeuge, Geräte, Maschinen und Produkte der Technik (Bauarten, Funktion, Bedienung).
+- 3. Klasse (1 Wochenstunde):
 Alltag und Aktuelles:
-Sachverhalte mit komplexer Struktur.
+Kompliziertere Sachverhalte.
 Wirtschaft und Arbeitswelt:
-Berufliche Auslandsbeziehungen, einfache Geschäftsfälle.
+Berufliche Auslandsbeziehungen.
 Technik und Hilfswissenschaften:
-Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung, Schutz, Wartung und Pflege komplexer Objekte; Anwendungen).
-- 4. Klasse (2 Wochenstunden):
-Alltag und Aktuelles:
-Kontroversielle Themen von vorwiegend regionaler oder
-überregionaler Bedeutung.
-Wirtschaft und Arbeitswelt:
-Betriebliche Organisation im Fachgebiet (Strukturen, Probleme).
-Technik:
-Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung, Schutz, Wartung und Pflege komplexer Objekte; Anwendungen).
+Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung, Schutz, Wartung und Pflege einfacher Objekte).
 Didaktische Grundsätze:
-Siehe Anlage 1A.
-4. GESCHICHTE
-Siehe Anlage 1A.
-5. GEOGRAPHIE
-Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde” in Anlage 1A.
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit im Beruf, insbesondere im Zusammenhang mit modernen Technologien. Themen, die mehrere Lehrstoffgebiete kombinieren,
+sparen Unterrichtszeit und fördern das fachübergreifende Denken; besonders nützlich sind Themen und Aktivitäten, die zugleich die Fertigkeiten in der Alltagskommunikation festigen und ausbauen und/oder angelsächsische Besonderheiten auf gesellschaftlichem, wirtschaftlichem oder technischem Gebiet behandeln. Die Berücksichtigung der Interessen der Schüler bei der Themenwahl erhöht die Motivation.
+Zur Verbesserung der Chancen von Schülern, die keine Vorbildung in der Fremdsprache Englisch besitzen, tritt anfangs bei der Vermittlung des Lehrstoffes die Leistungsbeurteilung in den Hintergrund. Das Schwergewicht des Unterrichtes für diese Schüler liegt im ersten Unterrichtsjahr auf der Vermittlung der sprachlichen Grundfertigkeiten. Je nach den Vorkenntnissen der Schüler kann auch die Vermittlung von Strukturregeln anläßlich festgestellter Lücken für die kommunikativen Fertigkeiten von Nutzen sein.
+Für das erfolgreiche Verstehen, Umsetzen und Produzieren von Texten (das sind sowohl vorbereitete als auch in unmittelbarer Reaktion gegebene schriftliche und mündliche Äußerungen) ist es erforderlich, daß der Lehrer zunächst schrittweise Verfahren für diese komplexen Vorgänge vorstellt und an Beispielen erklärt. Der Wortschatz wird zweckmäßigerweise auf die am häufigsten gebrauchten Morpheme aufgebaut, damit schon früh eine Verständigung möglich ist.
+Wo die Vorkenntnisse der Schüler die Verwendung des Englischen im Unterricht ermöglichen, ist die Verwendung im Dienste der mündlichen Sprachbeherrschung empfehlenswert, ausgenommen sind Situationen mit praxisfremdem Wortschatz (zB Erklärungen zur Grammatik und zu Übersetzungen). Die mündliche Sprachbeherrschung wird ferner durch Übungen an Sprachmustern und durch einfache Referate gefördert. Sprechhemmungen können dadurch abgebaut werden, daß in der Leistungsbeurteilung die Sprachrichtigkeit hinter das Ausmaß der Beteiligung am Sprachgeschehen zurücktritt. Bei Referaten wird der Gefahr der Überforderung des Vortragenden und der Zuhörer am besten durch eine Beschränkung auf etwa eine Länge von zwei bis drei Minuten sowie durch eingehende Beratung der Schüler vorgebeugt.
+Bei Übungen im schriftlichen Ausdruck ist es zweckmäßig, den Aufgabenstellungen der Praxis durch genaue Angabe der Zielgruppe und des Verwendungszweckes des Textes nahezukommen. Der Bildungs- und Lehraufgabe ist vor allem die Form der Reaktion in deutscher Sprache auf vorgegebene englische Texte angemessen; Reaktionen in englischer Sprache auf bekannte Sachverhalte oder auf vorgegebene deutsche Texte sind zur Vorbereitung mündlicher Aussagen wertvoll.
+In Themenbereichen der alltags- und berufsorientierten Kommunikation fördern Hinweise auf die Lebensart des fremden Sprachraumes die Motivation. Im technischen Bereich erscheint der systematische Aufbau vom Einfachen zum Komplexen (zB Konstruktionselement - Bauteil - Baugruppe - Gerät - System) besonders zielführend. Als Unterrichtsmittel bewähren sich hier neben bildlichen Darstellungen auch Originalobjekte und Modelle.
+In jeder Klasse zwei einstündige Schularbeiten.
+GESCHICHTE
 Bildungs- und Lehraufgabe:
-Siehe Anlage 1A.
+Der Schüler soll in gesellschafts-, politik- und wirtschaftsrelevanten Fragen die Bandbreiten der möglichen Standpunkte überblicken und einen seinem Lebensalter entsprechenden eigenen Standpunkt beziehen können.
+Der Schüler soll die europäische Geschichte seit 1900 und die Weltgeschichte seit 1945 in ihren Grundzügen kennen.
+Der Schüler soll Interessenkonflikte analysieren und Manipulationsversuche aufdecken können. Er soll die Notwendigkeit von Prioritäten und von Kompromissen einsehen.
 Lehrstoff:
-- 3. Klasse (2 Wochenstunden):
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde” in Anlage 1A.
-- 4. Klasse (2 Wochenstunden):
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde” in Anlage 1A; zusätzlich
-Luftrecht:
-Rechtsnormen über die Prüfung, den Betrieb und die Wartung von Luftfahrzeugen und Luftfahrgerät (Zivil- und Militärluftfahrt). Rechtsnormen über Luftfahrpersonal, Flugplätze, Flugsicherung. Nationale und internationale Luftfahrorganisationen.
+Klasse laut Stundentafel (2 Wochenstunden):
+Europa 1900-1914:
+Politische Interessen der Großmächte, Bündnissysteme. Wirtschafts- und Sozialstruktur. Kulturelle Strömungen,
+wissenschaftlich-technisches Weltbild.
+Der Erste Weltkrieg:
+Ursachen, politische und militärische Entwicklung, Friedensverträge, neue Staatsgebiete und Staatsformen (Nachfolgestaaten Österreich-Ungarns, Sowjetunion).
+Europa zwischen den Weltkriegen:
+Politische Interessen der Großmächte, Wirtschafts- und Sozialentwicklung (Inflation, Expansion und Zusammenbruch der Wirtschaft; Massenarbeitslosigkeit). Entwicklung der Technik. Kulturelle Strömungen. Totalitäre Ideologien, innerstaatliche Konfrontationen, Bündnissysteme.
+Der Zweite Weltkrieg:
+Ursachen, politische und militärische Entwicklung. Das nationalsozialistische Deutschland (Außen- und Wirtschaftspolitik; Verfolgung und Widerstand) und seine Gegner. Neue Grenzen und besetzte Gebiete. Die Vereinten Nationen.
+Die Welt seit 1945:
+Wiederaufbau, Friedensverträge, Bündnissysteme und wirtschaftliche Zusammenschlüsse. Ost-West-Konflikt. Dekolonisation, Staatengründungen. Internationale Organisationen. Bewegung der Blockfreien. Revolutionen und Umstürze; Stellvertreterkriege. Rassen- und Religionsprobleme, Entwicklung der Weltwirtschaft; Probleme der Entwicklungsländer; Nord-Süd-Beziehungen; multinationale Konzerne. Technische Entwicklung. Kulturelle Strömungen.
+Österreich von 1945 bis 1955:
+Zweite Republik, Besatzung, Wiederaufbau. Industriebeschlagnahmen,
+Verstaatlichung. Innenpolitische Krise 1950. Sozialpartnerschaft.
+Staatsvertrag, immerwährende Neutralität.
+Österreich seit 1955:
+Innen-, Außen- und Sozialpolitik. Entwicklung der Sozial- und Wirtschaftsstruktur. Umfassende Landesverteidigung. Kulturelle Strömungen, wissenschaftlich-technische Leistungen. Aktuelle politische Probleme.
 Didaktische Grundsätze:
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde” in Anlage 1A.
-7. LUFTFAHRTENGLISCH
+Hauptkriterium für die Lehrstoffauswahl ist die Auswirkung der geschichtlichen Entwicklung auf die Gegenwart. In diesem Sinne können auch gegenwartsbezogene Rückblicke auf frühere Jahrhunderte zum Verständnis des Lehrstoffs beitragen.
+Diskussionen über gesellschafts-, politik- und wirtschaftsrelevante Fragen fördern die Selbständigkeit, insbesondere dadurch, daß der Lehrer nicht selbst Stellung bezieht, aber dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
+Die Fähigkeit zur Analyse von Interessenkonflikten und Manipulationsversuchen wird durch Simulation gefördert, wobei die Schüler zu selbständiger Lösung angeregt werden.
+Zur Herstellung von Querverbindungen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern der Pflichtgegenstände „Deutsch” und „Geographie und Wirtschaftskunde” wichtig.
+GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 Bildungs- und Lehraufgabe:
-Der Schüler soll jene grundlegenden Kenntnisse erwerben, die ihm das Verstehen englischer Betriebs- und Wartungsvorschriften ermöglichen. Weiters soll er den Funksprechverkehr zwischen Luftfahrzeugen und einer Bodenfunkstelle verstehen und selbst einfache Meldungen vermitteln können.
-Der Schüler soll in der Lage sein, die Fachausdrücke der nachstehend angeführten Bereiche zu verstehen und selbst im Sprachgebrauch zu verwenden.
-Lehrstoff:
-- 4. Klasse (2 Wochenstunden):
-Flugbetrieb:
-Vorflugkontrolle, Flugplatzanlagen, Phraseologie. Durchführung des Flugfunksprechverkehrs nach Sichtflug-Bedingungen in englischer Sprache.
-Technischer Betrieb:
-Zahlen, Fachrechnen, Flugphysik; Aufbau und Wirkungsweise von Flugzeugen, Hubschraubern, Triebwerken, Instrumenten; Elektrotechnik, Elektronik, Schaltpläne, Konstruktionszeichnungen, Diagramme, Werkzeuge, Maschinenelemente und Werkstoffe.
-Wartung:
-Instandhaltung, Instandsetzung (planmäßige, außerplanmäßige Wartungsereignisse), Fehlersuche.
-Didaktische Grundsätze:
-Der Schüler soll, ausgehend von dem bereits erreichten Beherrschungsgrad der englischen Sprache, in das berufsspezifische Englisch eingeführt werden. Dabei ist besonders auf die praxisbezogene flugtechnische Anwendung der englischen Sprache einzugehen.
-Der Lehrplan stellt einen Rahmen dar. Die ständigen Veränderungen der Flugtechnik erfordern die ununterbrochene Anpassung des Lehrgutes an die Bedürfnisse der Praxis, sodaß dem Lehrer die Verantwortung für die sorgfältige Auswahl des Lehrgutes, innerhalb des durch den Lehrplan gegebenen Rahmens, nicht abgenommen werden kann. Aktuelles ist unbedingt einzubeziehen.
-Trotz der dadurch notwendigen Beschränkung gebührt der Erarbeitung der Grundlagen und der sicheren aktiven Beherrschung des Wesentlichen der Vorzug vor einer oberflächlichen passiven Vielheit.
-Dem Lehrer bleibt es vorbehalten, die Methode seines Unterrichtes so zu wählen, daß der Schüler lernt, das Wesentliche deutlich zu erkennen, Neues mit Interesse aufzunehmen und zu verfolgen sowie Freude an der eigenen Leistung zu empfinden. Die Notwendigkeit und die Möglichkeiten der Weiterbildung sollen dem Schüler bewußt gemacht werden.
-Audiovisuelle Hilfsmittel, Wartungsvorschriften, Bauteile und Geräte sind zur praxisnahen Gestaltung und als wertvolle Ergänzung des Unterrichtes heranzuziehen. Informationen aus Fachzeitschriften und sonstigen einschlägigen Publikationen sollen den Unterricht bereichern und die Fortbildung sichern.
-8. LEIBESÜBUNGEN
-Siehe Anlage 1A.
-- 9. MATHEMATIK UND ANGEWANDTE MATHEMATIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen.
-Lehrstoff:
-- 1. Klasse (5 Wochenstunden):
-Algebra:
-Zahlenbereiche, Gleichungen (Terme, lineare Gleichungen und Ungleichungen, Formelumwandlungen, rein quadratische Gleichung), lineare Gleichungssysteme mit bis zu 3 Variablen, Funktionen (Darstellung von Funktionen, lineare Funktionen, Geradengleichungen, Kreisfunktionen, Einheitskreis). Addition und Subtraktion von Vektoren, Multiplikation eines Vektors mit einem Skalar.
-Numerik:
-Numerisches Rechnen (Überschlagsrechnungen, Gleitkommazahlen, Zahlen begrenzter Genauigkeit, Gebrauch der in der Praxis üblichen Rechengeräte, Gebrauch von Funktionstafeln).
-Geometrie:
-Planimetrie (Kongruenz, Ähnlichkeit; Dreieck, Viereck, Vieleck, Kreis; pythagoräische Lehrsatzgruppe). Trigonometrie des rechtwinkeligen Dreiecks. Sinus- und Cosinussatz.
-- 2. Klasse (2 Wochenstunden):
-Algebra:
-Potenzen mit reellen Exponenten, Rechenoperationen mit Logarithmen; quadratische Gleichungen, Exponentialgleichungen; Potenz- und Wurzelfunktionen, Kreis- und Arkusfunktionen, Exponentialfunktion und logarithmische Funktionen. Darstellung komplexer Zahlen, algebraische und graphische Operationen.
-Geometrie:
-Summensätze; allgemeine Sinusfunktion; goniometrische Gleichungen.
-Oberflächen- und Volumsberechnungen.
-Didaktische Grundsätze:
-Siehe Anlage 1A.3.1.
-- 10. PHYSIK UND ANGEWANDTE PHYSIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll Vorgänge exakt beobachten und beschreiben können. Er soll die kausalen Zusammenhänge physikalischer Vorgänge beschreiben sowie aus den Beobachtungsergebnissen physikalische Gesetzmäßigkeiten ableiten und erklären können.
-Er soll in den für das Fachgebiet wichtigen Teilbereichen der Physik grundlegende Kenntnisse besitzen.
+Der Schüler soll um die gegenseitige Abhängigkeit von Mensch und Ökosystem wissen und bei Entscheidungen in der Konfrontation von Technik und Natur Verantwortung übernehmen.
+Der Schüler soll wirtschaftliche Abläufe interpretieren können.
+Der Schüler soll politische, wirtschaftliche und soziale Informationen beschaffen, selbständig in einen topographischen Orientierungsraster einordnen und auswerten können.
 Lehrstoff:
 - 1. Klasse (2 Wochenstunden):
-Allgemeine Physik:
-Aufgabe und Arbeitsweise der Physik. Gesetzliche Maßeinheiten. Internationales Einheitensystem (SI). Maßeinheiten in der Luftfahrt. Meßfehler.
-Mechanik deformierbarer Körper:
-Hydro- und Aerostatik (Aggregatzustände, Druck, Schweredruck, die Atmosphäre), Oberflächenspannung und Kapillarität. Strömungen (innere Reibung, laminare und turbulente Strömung, Viskosität).
-Elektrizität und Magnetismus:
-Elektrische Grundgrößen und Einheiten. Der Stromkreis, Leitfähigkeit und Einheitswiderstand, Ohmsches Gesetz, die Kirchhoffschen Gesetze, Serien- und Parallelschaltung, gemischte Schaltungen von Widerständen und Spannungsquellen. Magnetisches Feld, Magnetfelder von Strömen, der magnetische Kreis. Magnetische Eigenschaften von Werkstoffen.
-- 2. Klasse (2 Wochenstunden):
-Mechanik deformierbarer Körper:
-Aerodynamik (Strömungsgesetze, Strömungsformen, Grenzschicht, Unterschallwindkanäle). Kräfte am Tragflügel.
-Hochgeschwindigkeitsaerodynamik, (Schallgeschwindigkeit, Verdichtungsstoß, Machzahl).
-Mechanische Schwingungen und Wellen:
-Charakteristische Eigenschaften. Akustik einschließlich Infraschall
-und Ultraschall.
-Optik:
-Strahlenoptik, Wellenoptik (Beugung, Interferenz, Polarisation).
+Landschafts- und Humanökologie unter besonderer Berücksichtigung Österreichs:
+Ökologisches Wirkungsgefüge (Klima, Relief, Boden, Pflanzenkleid). Landschaftsgürtel der Erde (Entstehung, Lage, Verteilung). Wechselwirkungen zwischen Ökosystemen und dem wirtschaftenden Menschen.
+Bevölkerung:
+Darstellung des Bevölkerungsgeschehens. Demographische Strukturen
+und Prozesse. Tragfähigkeit der Erde.
+Gesellschafts- und Wirtschaftssysteme:
+Die 1., 2. und 3. Welt. Überstaatliche Machtkonzentrationen (wirtschaftliche, politische, militärische). Verflechtung von Machtinteressen.
 Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Fachrichtung. Im Sinne der Bildungs- und Lehraufgabe bewährt sich das Ausgehen vom experimentellen Nachweis der physikalischen Zusammenhänge, gefolgt von der Erläuterung an Beispielen aus dem Bereich der Elektrotechnik und der Elektronik.
-- 11. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Wechselwirkung zwischen geographischem Raum und dem Menschen, der Österreichbezug und die Bereitschaft zum Beschaffen und Verarbeiten von Informationen durch die Schüler.
+Wirtschaftskundliche Begriffe lassen sich am besten aus den geographischen Inhalten entwickeln.
+Die Wechselwirkung Raum - Mensch läßt sich insbesondere in den Themenbereichen „Ökologisches Wirkungsgefüge” und „Wechselwirkung zwischen Ökosystemen und dem wirtschaftenden Menschen” darstellen. Hier kann durch Fallbeispiele, unter anderem auch aus Raumordnungsmaßnahmen und der Raumplanung, der Österreichbezug hergestellt werden. Im Themenbereich „Landschaftsgürtel der Erde” kann das von den Schülern früher erworbene topographische Orientierungswissen erweitert und vertieft werden.
+Die Beschaffung und Auswertung von politischen, wirtschaftlichen und sozialen Informationen kann am besten in den Themenbereichen „Bevölkerung und Gesellschaft” und „Gesellschafts- und Wirtschaftssysteme” demonstriert und durchgeführt werden.
+WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe und Gesetze der Chemie beherrschen.
-Der Schüler soll Strukturen im Aufbau der Werk- und Hilfsstoffe der Fachrichtung beschreiben können. Er soll den Aufbau, die Funktion und den Einsatz der im Fachgebiet verwendeten Stoffe sowie deren Auswirkungen auf die Umwelt kennen.
+Der Schüler soll die Bedeutung betriebswirtschaftlicher Überlegungen und volkswirtschaftlicher Zusammenhänge für die Produktion im Fachgebiet kennen. Er soll einfache Geschäftsfälle in doppelter Buchhaltung und in der Kostenrechnung erfassen können. Er soll einfache Formen des branchenüblichen Schriftverkehrs und Zahlungsverkehrs durchführen können.
+Der Schüler soll die für die Berufsausübung im Fachgebiet bedeutsamen Rechtsvorschriften kennen.
+Der Schüler soll die für das Verständnis des politischen und sozialen Lebens und zur Wahrnehmung der staatsbürgerlichen Rechte und Pflichten erforderlichen Kenntnisse besitzen. Er soll die demokratischen Prinzipien bejahen.
 Lehrstoff:
-- 1. Klasse (2 Wochenstunden):
-Begriffe und Gesetze:
-Atomaufbau und Periodensystem; chemische Bindung; Oxidationszahl; pH-Wert; Redoxreaktionen, Elektrolyse, Energieverhältnisse chemischer Reaktionen. Stöchiometrische Gesetze und einfache Berechnungen, Verbrennung und Luftbedarf.
-Anorganische Werk- und Hilfsstoffe:
-Metalle, Nichtmetalle; Redoxreihe; Galvanostegie.
-- 2. Klasse (1 Wochenstunde):
-Kohlenwasserstoffe:
-Molekularer Aufbau, Nomenklatur, Rohstoffbasis, in organischen Werkstoffen des Fachgebietes enthaltene funktionelle Gruppen. Kunststoffe (molekularer Aufbau, Eigenschaften), Treibstoffe und Betriebsmittel der Luftfahrt.
-Umwelttechnik:
-Luft-, Abwässer- und Bodenverunreinigungen (Entstehung, Vorbeugung, Behebung). Sondermüll. Biologisch gefährliche Stoffe am Arbeitsplatz. Feuerlöschmittel. Sozial- und wirtschaftspolitische Aspekte (Verursacherprinzip; Interessenkonflikte).
+Klasse laut Stundentafel (erstmalige Führung) (2 Wochenstunden):
+Betriebswirtschaft:
+Unternehmens- und Betriebsformen, betriebliche Organisation.
+Rechnungswesen:
+Gesetzliche Grundlagen. Prinzip der doppelten Buchhaltung.
+Kostenrechnung.
+Volkswirtschaft:
+Wirtschaftsordnungen. Volkswirtschaftlicher Kreislauf; Markt; Geld,
+Währung; Konjunktur. Außenhandel.
+Klasse laut Stundentafel (zweite Führung) (2 Wochenstunden):
+Unternehmerrecht:
+Privatrecht, Handelsrecht (Kaufmann, Handelsregister, Dienstleistungen, Handelsgeschäfte, Handelskauf). Gewerberecht (Antritt und Ausübung eines Gewerbes).
+Arbeiternehmerrecht:
+Arbeitsrecht (Arbeitsvertrag, Rechte und Pflichten der Vertragspartner, Auflösung von Arbeitsverhältnissen; Angestelltengesetz; Arbeiter, Lehrling), Arbeitsschutz, (Arbeitszeitschutz, allgemeiner und besonderer technischer Arbeitsschutz, Sozialversicherung). Schutz geistigen Eigentums.
+Politische Bildung:
+Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen, politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechtsstaatliches Prinzip). Rechte und Pflichten des Staatsbürgers. Verfassungen bedeutender Staaten; internationale Stellung Österreichs, immerwährende Neutralität, umfassende Landesverteidigung. Zwischenstaatliche Organisationen.
 Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung. Aus methodischen Gründen erweist es sich als zweckmäßig, die erforderlichen Versuche vor allem in der 2. Klasse durch audiovisuelle Hilfsmittel zu unterstützen.
-- 12. ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE ELEKTRONISCHE
-DATENVERARBEITUNG
-Siehe Anlage 1A.
-13. MECHANIK
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
+In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde” zurückgegriffen werden können.
+Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung vor allem durch Erleben erworben wird, kommt Diskussionen, Rollenspielen, Besuchen von Institutionen und Vorträgen auch schulfremder Personen große Bedeutung zu.
+In den wirtschaftlichen und rechtlichen Themenbereichen sind Fallbeispiele besonders nützlich, für die die Arbeit in Gruppen und die Diskussion zweckmäßige Arbeitsformen sind. Die Selbständigkeit der Schüler wird erhöht, wenn der Lehrer in Diskussionen durch Zwischenfragen dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
+BETRIEBSLEHRE UND TECHNISCHE KALKULATION
 Bildungs- und Lehraufgabe:
-Der Schüler soll mechanisch-technische Berechnungen aus dem Stoffgebiet durchführen können. Er soll die Grundbeziehungen der Mechanik auf Aufgaben der Fachpraxis anwenden können.
-Lehrstoff:
-- 1. Klasse (3 Wochenstunden):
-Statik:
-Kraft, Kraftmoment, starrer Körper, statisches Gleichgewicht, Freimachen von Bauteilen. Ebenes zentrales Kräftesystem, ebenes allgemeines Kräftesystem. Schwerpunkt von Flächen und Körpern. Luftfahrzeugschwerpunkt; Standsicherheit.
-Festigkeit:
-Mechanische Spannungsbegriffe (Normal- und Schubspannung). Beanspruchungsarten des geraden Stabes. Zulässige Spannung. Spannungs-Dehnungs-Diagramm, Hookesches Gesetz für Zug und Schub.
-Reibung:
-Haft- und Gleitreibung, Seilreibung, Rollwiderstand.
-Hydrostatik:
-Druck, Dichte, Kraftwirkungen.
-- 2. Klasse (2 Wochenstunden):
-Dynamik:
-Begriffe und Gesetze für den Massenpunkt für Translation und Rotation (Geschwindigkeit, Beschleunigung, dynamisches Grundgesetz). Arbeit, Leistung, Energie, Energiesatz, Wirkungsgrad.
-Statik:
-Statisch bestimmt gelagerter Träger (Auflagereaktionen, Biegemoment und Querkraft), zusammengesetzte Beanspruchung.
-Festigkeit:
-Biegung, Schub, Torsion.
-Strömung inkompressibler Fluide:
-Durchflußgleichung, Ausflußgleichung.
-- 3. Klasse (2 Wochenstunden):
-Wärme:
-Hauptsätze, Enthalpie, Entropie, ideale Gase, Luft, Wasserdampf, Zustandsänderungen, thermischer Wirkungsgrad, Nutzarbeit, Arten der Wärmeübertragung.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgabenstellungen der Praxis des Fachgebietes.
-Der Unterricht baut auf Vorkenntnissen aus dem Pflichtgegenstand „Physik und angewandte Physik” auf.
-Die Praxisnähe wird durch Lösung spezifischer Beispiele und durch Einsatz moderner technischer Hilfsmittel einschließlich der elektronischen Datenverarbeitung erhöht.
-- 14. ELEKTROTECHNIK UND ELEKTRONIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Fachrichtung bedeutsamen Gesetze der Elektrotechnik und der Elektronik und ihre Anwendung im Ausbildungszweig sowie die Bauarten, die Wirkungsweise und das Betriebsverhalten von elektrischen Maschinen kennen. Er soll die einschlägigen Vorschriften, Normen und Sicherheitsmaßnahmen kennen und beachten.
-Lehrstoff:
-- 2. Klasse (3 Wochenstunden):
-Gleichstromtechnik:
-Arbeit, Leistung und Wirkungsgrad im Gleichstromkreis.
-Elektrische Meßgeräte:
-Aufbau, Wirkungsweise, Anwendung, Meßbereichserweiterung. Messung von Strom, Spannung, Widerstand, Leistung. Messung von nichtelektrischen Größen mit elektrischen Meßwerken.
-Elektroinstallation:
-Arten von Leitungen, Installationsmaterial und Schaltgeräte im Luftfahrzeug. Schutzmaßnahmen gegen Berührungsspannung.
-Wechselstromtechnik:
-Sinusförmige Größen, Kennwerte (Spitzenwert, Effektivwert, Mittelwert, Gleichrichtmittelwert). Phasenverschiebung.
-- 3. Klasse (2 Wochenstunden):
-Wechselstromtechnik:
-Wechselstromwiderstände. Wirk-, Blind- und Scheinleistung. Dreiphasen-Wechselstrom (Drei- und Vierleitersysteme).
-Elektromotorische Antriebe:
-Leistungsermittlung, Betriebsverhalten, Auswahlkriterien.
-Elektrische Maschinen im Luftfahrzeug:
-Motoren und Generatoren, statische und dynamische Umformer (Aufbau, Wirkungsweise, Betriebsverhalten).
-Elektrische Anlagen im Luftfahrzeug:
-Gleichstrombordnetz, Spannungsregler, Rückstromrelais, Generator-Parallelbetrieb, Wechselstrombordnetz, Drehstrombordnetz.
-- 4. Klasse (2 Wochenstunden):
-Halbleitertechnik:
-Halbleiter (Aufbau, Eigenschaften), Dioden und Transistoren
-(Aufbau, Kennlinien).
-Analogtechnik:
-Transistorverstärker. Operationsverstärker, opto-elektronische
-Bauteile.
-Digitaltechnik:
-Transistorschalter, logische Grundverknüpfungen, Gatter, Kippschaltungen, Zähler, Addierer, Schieberegister, Multiplexer.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Fachgebietes, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird.
-Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
-- 15. INSTRUMENTE UND AVIONIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die gängigen Verfahren der Flugnavigation kennen; er soll Flugnavigationsgeräte warten können.
-Der Schüler soll die in der Flugnavigation gebräuchlichen Fachausdrücke in deutscher und englischer Sprache kennen.
-Lehrstoff:
-- 3. Klasse (3 Wochenstunden):
-Bordinstrumente:
-Einteilung der Instrumente. Anforderungen an Bordinstrumente.
-Dosengeräte:
-Eigenschaften der Luft; Höhenmesser, Variometer, Fahrtmesser.
-Kreiselgeräte:
-Eigenschaften des Kreisels; Wendezeiger, künstlicher Horizont,
-Kurskreisel.
-Goniometer:
-Selsyn, Magnesyn, Autosyn, CTR-Transformer, Resolver.
-Kompaßanlagen:
-Magnetkompaß, Fernkompaß, Slaved Gyro.
-- 4. Klasse (2 Wochenstunden):
-Elektronische Navigation:
-Ausbreitung elektromagnetischer Wellen; elektronische
-Navigationssysteme.
-Kommunikationsgeräte:
-Sprechfunkanlagen, Bordsprechanlagen.
-Navigationsgeräte:
-Radiokompaß, UKW-Funkfeuer (VOR, TACAN), Instrumentenlandesysteme
-(ILS, MLS), integrierte elektrische Systeme, Trägheitsnavigation,
-Satellitennavigation.
-Radargeräte:
-ATC-Transponder, Entfernungsmessung, Anflugradar (ASR, PAR),
-Anflugverfahren (GCA), Bordwetterradar.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis der Luftfahrzeugwartung, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. Der Unterricht baut auf „Physik und angewandte Physik” und „Elektrotechnik und Elektronik” auf.
-Skizzenblätter, Bilder, Filme und Modelle erhöhen die Anschaulichkeit des Unterrichtes.
-16. MASCHINENELEMENTE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die im allgemeinen Maschinenbau gebräuchlichsten Maschinenteile kennen und skizzieren können.
-Lehrstoff:
-- 2. Klasse (2 Wochenstunden):
-Verbindungselemente:
-Formschlüssige, kraftschlüssige, stoffschlüssige.
-Federelemente:
-Biegefeder, Torsionsfeder, Silentelemente.
-Elemente der Fördertechnik:
-Seile, Ketten. Lastenaufnahmemittel.
-- 3. Klasse (2 Wochenstunden):
-Elemente der drehenden Bewegung:
-Achsen, Wellen, Lager (Gleitlager, Wälzlager). Kupplungen.
-Getriebe:
-Rädergetriebe, Zugmitteltriebe, Kurbeltriebe, hydraulische Getriebe.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung.
-Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Mechanik” und „Fertigungstechnik” erforderlich.
-Anschauliche Beispiele fördern das Verständnis. Die Praxisnähe des Unterrichtes wird durch Verwendung von Modellen und Abbildungen und durch Aufgabenlösung unter Zuhilfenahme der elektronischen Datenverarbeitung erhöht.
-17. TRIEBWERKE
-Bildungs- und Lehraufgabe:
-Der Schüler soll den Aufbau, die Bauarten, die Arbeitsweise und die Maßnahmen der Wartung, Prüfung und Reparatur kennen.
-Lehrstoff:
-- 3. Klasse (2 Wochenstunden):
-Betrieb von Kolbenflugtriebwerken:
-Aufbau, Bauarten, Arbeitsweise, Bauteile, Kenngrößen; Gemischbildung, Zündanlagen, Propelleranlagen; Kennlinien und Diagramme.
-Wartung von Kolbenflugtriebwerken:
-Instandhaltung, Instandsetzung. Wartungskonzepte, Arbeitsverfahren,
-Prüfung, Dokumentation, Publikationen.
-- 4. Klasse (4 Wochenstunden):
-Betrieb von Luftstrahltriebwerken:
-Aufbau, Bauarten (Staustrahl-, Turbinenluftstrahl-, Zweikreisturbinenluftstrahl-, Propellerturbinenluftstrahltriebwerk, Turbomotoren); Arbeitsweise; Kenngrößen, Gasstrom, Wirkungsgrad, offener und geschlossener Gasturbinenprozeß. Lufteinlaß, Verdichter, Brennkammer, Turbine, Abgasgehäuse; Methoden zur Leistungserhöhung.
-Hilfsaggregate:
-Luft-, Schmierstoff-, Kraftstoffsystem, Regelung, Getriebe.
-Wartung von Luftstrahltriebwerken:
-Instandhaltung, Instandsetzung. Wartungskonzepte, Arbeitsverfahren, Prüfung, Dokumentation, Publikationen.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung in der Praxis des Fachgebietes. Zur Praxisnähe gehört auch die Verwendung einschlägiger Vorschriften und Tabellen. Bildliche Darstellungen und Modelle erhöhen die Anschaulichkeit.
-18. FERTIGUNGSTECHNIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die in der Praxis des Fachgebietes verwendeten Werkstoffe und ihre Eigenschaften sowie die Verfahren der Einzel-, Reihen- und Massenfertigung kennen.
-Lehrstoff:
-- 1. Klasse (2 Wochenstunden):
-Werkstoffe:
-Eisenmetalle, Nichteisenmetalle, Legierungen; Kunststoffe, Keramik, optisches Glas. Materialien für konstruktive Zwecke und für den Oberflächenschutz.
-Meßwerkzeuge:
-Maßschieber, Bügelmeßschraube, Maßuhr, Lehren.
-Spanende Fertigung:
-Handwerkzeug, Drehen, Fräsen, Bohren, Hobeln, Stoßen, Räumen,
-Schleifen.
-- 2. Klasse (2 Wochenstunden):
-Werkzeug und Vorrichtungsbau:
-Schnitt-, Stanz-, Biege- und Spritzgußwerkzeuge.
-Oberflächen:
-Korrosionsschutz, Galvanotechnik, Oberflächenschutz durch
-nichtmetallische Überzüge.
-Spanlose Fertigung:
-Gießen, Schmieden, Walzen, Pressen, Ziehen, Schweißen, Löten,
-Kleben.
-Programmgesteuerte Werkzeugmaschinen:
-Elemente der CNC-Verfahren.
-- 3. Klasse (2 Wochenstunden):
-Programmgesteuerte Werkzeugmaschinen und Montagemaschinen:
-Aufbau, Funktion, Verkettung, Werkzeugspeicher.
-Flexible Fertigung:
-Leitsysteme, Werkstückspeicher; Steuerung.
-Sonderbearbeitungsverfahren:
-Erosion, Ultraschall, Laser, Bearbeitungsverfahren im Luftfahrzeugbau.
-Qualitätssicherung:
-Aufgaben, Maßnahmen; Qualitätsregelkarten, Stichproben- und Auswerteverfahren, Werkstoffprüfung.
-Feinste Metallbearbeitung:
-Mikrogeometrie; Honen, Läppen, Polieren, Superfinish.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Fachgebietes. Daher wird zB im Themenbereich „Werkstoffe” die Gewinnung der Werkstoffe gegenüber den Eigenschaften und Verwendungen zurücktreten.
-Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Physik und angewandte Physik” und „Chemie, angewandte Chemie und Umwelttechnik” auf. Um Doppelgleisigkeiten zu vermeiden, sind Absprachen mit Lehrern der Pflichtgegenstände „Mechanik”, „Werkstättenlaboratorium” und „Werkstätte” erforderlich.
-19. LUFTFAHRZEUGBAU
-Bildungs- und Lehraufgabe:
-Der Schüler soll den Aufbau und die Bauarten der Baugruppen von Luftfahrzeugen sowie die Verfahren ihrer Wartung, Prüfung und Reparatur kennen.
-Lehrstoff:
-- 2. Klasse (2 Wochenstunden):
-Flugmechanik:
-Polare, Profilformen und Polare, Interferenzen.
-Flugzeuge:
-Aufbau, Baugruppen wie Fahrwerk, Rumpf, Tragwerk, Leitwerk,
-Steuerung.
-Steuerungssysteme:
-Hydraulik, Steuerung von Fahrwerk und Bremsen, elektrische
-Übertragungssysteme.
-- 3. Klasse (2 Wochenstunden):
-Flugmechanik:
-Flugeigenschaften, Flugleistungen.
-Luftfahrzeugmasse:
-Beladung und Schwerpunkt.
-Wartung und Reparatur von Luftfahrzeugen:
-Holzbauweise.
-Drehflügler:
-Aufbau, mechanische Baugruppen, Rumpf, Tragwerk, Leitwerk,
-Steuerung.
-- 4. Klasse (2 Wochenstunden):
-Wartung und Reparatur von Luftfahrzeugen:
-Metall- und Kunststoffbauweise.
-Flugsicherheit:
-Sicherheits- und Rettungsgeräte.
-Vorschriften:
-Österreichische, US-amerikanische und internationale Baurichtlinien
-und gesetzliche Bestimmungen.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung in österreichischen Luftfahrzeugwerkstätten. Bilder, Tabellen und Modelle erhöhen die Anschaulichkeit des Unterrichtes.
-20. KONSTRUKTIONSÜBUNGEN
-Bildungs- und Lehraufgabe:
-Der Schüler soll Skizzen, Werkstattzeichnungen, Schaubilder und Pläne des Fachgebietes lesen sowie sach- und normgerecht anfertigen können.
-Lehrstoff:
-- 1. Klasse (3 Wochenstunden):
-Elemente:
-Zeichengeräte, Zeichentechniken, Ö-Normen, Planerstellung, Bemaßung
-und Beschriftung, Toleranzen und Passungen.
-Fertigkeiten:
-Skizzieren und Darstellen einfacher technischer Körper in drei
-Hauptrissen und in genormter Axonometrie.
-Pläne:
-Werkzeichnungen einfacher Normteile und Bauteile nach Vorlage der Modellaufnahme, Stücklisten.
-- 2. Klasse (3 Wochenstunden):
-Verbindungselemente:
-Formschlüssige, kraftschlüssige, stoffschlüssige.
-Elemente der drehenden Bewegung:
-Achsen, Wellen, Gleitlager.
-- 3. Klasse (3 Wochenstunden):
-Elemente der drehenden Bewegung:
-Wälzlager, Kupplungen. Zahnrad-, Riemen- und Kettengetriebe.
-Fördertechnik:
-Absperrorgane
-- 4. Klasse (3 Wochenstunden):
-Fördertechnik:
-Hebezeuge, Transportsysteme.
-Vorrichtungsbau:
-Stanz- und Biegeeinrichtungen, Schablonen.
-Ölhydraulik und Pneumatik:
-Bauteile, Installations-, Detail- und Schaltpläne.
-Didaktische Grundsätze:
-Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der betrieblichen Praxis und der Beitrag zum konstruktiven Denken in bezug auf funktionstreues, wirtschaftliches, fertigungs-, norm- und designgerechtes Gestalten.
-Zur Praxisnähe gehören auch die Verwendung praxisüblicher Unterlagen und Behelfe, der Einsatz elektronischer Rechen- und Zeichenhilfen und fachspezifischer Programme sowie die systematische Darstellung des Projektes.
-- 21. WERKSTÄTTENLABORATORIUM
-Bildungs- und Lehraufgabe:
-Der Schüler soll die in der Praxis des Fachgebietes anfallenden Meß- und Prüfungsaufgaben sowie Sonderprobleme der Fertigung, die über den Rahmen der Werkstättenausbildung hinausgehen, lösen und dokumentieren können.
-Lehrstoff:
-- 4. Klasse (3 Wochenstunden):
-Stoffgebiet Motorenprüfstand:
-Prüfen von Flugtriebwerken auf Prüfständen.
-Stoffgebiet Werkstoffprüfung:
-Zerstörende und zerstörungsfreie Werkstoffprüfung, Härteprüfung.
-Stoffgebiet Elektrotechnik und Elektronik:
-Messungen an der elektrischen und elektronischen Anlage von Luftfahrzeugen, Messungen an der Bordausrüstung von Luftfahrzeugen, Fehlersuche im elektrischen System, Ausstellen eines Prüfscheines, Flugsteuerung (elektrische Trimmkreise, Autopilot), Flugnavigation.
-Stoffgebiet Steuerungstechnik:
-Bausteine, logische Grundfunktionen, Schaltplanentwurf. Signalaufnahme und Signalverarbeitung, fest verdrahtete und freiprogrammierbare Steuerungen. Erarbeiten von Lösungsmöglichkeiten komplexer industrieller Steuerungsaufgaben.
-Stoffgebiet Fertigungsmeßtechnik und Qualitätssicherung:
-Messen mit mechanischen und elektronischen Längenmeßgeräten, Lehren, Meß- und Profilprojektoren; Oberflächenrauhigkeitsmessungen. Qualitätsdaten, Aufbereitung, Prüfungsablauf, Fehlerverhütung, Fehlerbeseitigung, Qualitätsberichterstattung.
-Stoffgebiet Arbeitsvorbereitung:
-Rechnerunterstützte Arbeitsplanung, Arbeitssteuerung und Arbeitsauftragserstellung, statistische Auswertung. Führung praxisüblicher Dateien, Lagerhaltung.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Fachgebietes, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird.
-Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
-22. WERKSTÄTTE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe sicher handhaben und instandhalten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der für das Fachgebiet bedeutsamen Werk- und Hilfsstoffe kennen.
-Der Schüler soll facheinschlägige Erzeugnisse nach normgerechten Zeichnungen und Schaltplänen herstellen sowie facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsvorgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können.
-Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
-Lehrstoff:
-- 1. Klasse (9 Wochenstunden):
-Grundausbildung:
-Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Fertigkeiten (Messen, Anreißen, Körnen, Feilen, Schleifen von Hand, Meißeln, Sägen, Bohren, Senken, Reiben, Gewindeschneiden, Schaben, Stempeln, Passen, Gravieren), Schleifen und Härten von Handwerkzeugen.
-Mechanische Werkstätte:
-Fräsen und Hobeln verschiedener Werkstoffe nach Anriß und nach Maß unter Einhalten vorgegebener Toleranzen. Zentrierbohren, Längs-, Plan-, Kegel- und Innendrehen, Einstechen, Abstechen, Rändeln, maschinelles Gewindeschneiden.
-Blechbearbeitung:
-Schneiden mit der Hand- und Hebelschere, Richten, Biegen, Abkanten,
-Bördeln, Treiben, Schweifen, Nieten, Weichlöten, Oberflächenschutz
-durch Anstrich, Kleben, gebräuchliche Beschläge.
-Kunststoffverarbeitung:
-Fertigkeiten (Zuschneiden, Schleifen, Polieren, Bohren, Verformen, Verbinden; Kleben, Schweißen). Anfertigen einfacher Modelle.
-Holzbearbeitung:
-Fertigkeiten (Messen, Anreißen, Sägen, Hobeln, Bohren, Stemmen, Stechen, Raspeln, Feilen, Schlitzen, Schleifen). Holzverbindungen (Schrauben, Leimen, Fügen, Überplatten, Falzen, Nuten, Zapfen, Zinken, Schäften). Anfertigen einfacher Modelle aus verschiedenen Werkstoffen.
-- 2. Klasse (11 Wochenstunden):
-Mechanische Werkstätte:
-Arbeiten an Bohr- und Fräsmaschinen. Stirn- und Mantelfräsen. Teilkopfarbeiten. Einfache Arbeiten an programmgesteuerten Fräsmaschinen (manuelle Programmierung).
-Dreharbeiten mit der Zug- und Leitspindeldrehmaschine zwischen Spitzen, mit Setzstöcken, Planscheiben und Drehdornen. Herstellen von Innen- und Außengewinden, Federwickeln. Einfache Arbeiten an programmgesteuerten Drehmaschinen. Schärfen von spanabhebenden Werkzeugen, Arbeiten an Rund- und Flächenschleifmaschine.
-Blechbearbeitung:
-Arbeiten an Blechbearbeitungsmaschinen. Arbeiten mit pneumatischen, hydraulischen und elektrischen Arbeitsgeräten. Abkanten, Bördeln, Spannen, Schweifen, Einziehen, Walzen, Sicken, Falzen, Blechabwicklungen; Blechversteifungen, Punktschweißen. Behandeln und Schützen von Oberflächen. Nieten mit besonderer Berücksichtigung der Nietverfahren des Luftfahrzeugbaues. Trennen von lösbaren und nichtlösbaren Verbindungen.
-Kunststoffverarbeitung:
-Be- und Verarbeiten von Kunststoffen, Gießtechnik, Herstellen von Sandwichbauteilen aus faserverstärkten Kunststoffen.
-Schweißen:
-Sicherheitsvorschriften für die Durchführung von Schweißarbeiten. Gasschmelz-, Elektro- und Schutzgasschweißen (Arbeitsweise und Bedienung von Schweißgeräten. Schweißen von Stumpf-, Kehl- und Ecknähten an verschiedenen Werkstücken, Werkstoffen und in verschiedenen Positionen, Blech- und Rohrschweißen); Hartlöten, Brennschneiden.
-Elektrotechnik, Elektronik:
-Handwerkzeuge und Meßgeräte. Einfache Schaltübungen der Elektroinstallation. Aufbau und Messen von einfachen Halbleiterschaltungen. Arbeiten mit Schaltplänen von Luftfahrzeugen. Zurichten von Kabeln, Montage von Kabelschuhen, Steckern und Steckerkontakten.
-Pneumatik, Hydraulik:
-Herstellen und Montieren von Schlauch- und Rohrverbindungen sowie Rohrleitungssystemen. Feststellen und Beheben von Fehlern an Leitungen und Anlagen. Besondere Sicherheitsvorschriften.
-Luftfahrzeugwerkstätte:
-Arbeiten an Luftfahrzeugteilen nach Wartungsanweisungen. Montage und Prüfen von Luftfahrzeugteilen nach englischen Publikationen. Aufbau des Fluggeräts sowie der Steuerungs- und Regelungssysteme, Prüfen, Instandsetzen und Montieren von mechanischen Bauteilen, Anlagen und Aggregaten des Fluggeräts. Herstellen und Sichern von Schrauben-, Bolzen- und Stiftverbindungen. Montieren von Seilen und Schubstangen.
-- 3. Klasse (12 Wochenstunden):
-Mechanische Werkstätte:
-Arbeiten an Fräs- und Drehmaschinen, Teilkopfarbeit, Formdrehen, Außermittedrehen, Kegeldrehen, Schneiden von Trapezgewinden. Arbeiten an numerisch gesteuerten Fräs- und Drehmaschinen (rechnergestützte Programmierung), Kontrolle und Abnahme von Werkstücken und Werkzeugen.
-Kunststoffverarbeitung:
-Instandsetzung und Reparatur von Bauteilen aus Faserkunststoff. Herstellung und Bearbeitung von Bauteilen in Sandwichbauweise.
-Elektrotechnik, Elektronik:
-Behandlung von Akkumulatoren. Schaltungen elektrischer Maschinen, Schaltungen der Halbleitertechnik (Netzteil, Verstärker) und der Digitaltechnik (Herstellen von Grundschaltungen und Inbetriebsetzung elektronischer Systeme sowie gedruckter Schaltungen). Elektrotechnik am Flugtriebwerk und Fluggerät. Installation von Kabelbäumen (Leitungsdimensionierung, Sicherungsdimensionierung).
-Pneumatik, Hydraulik:
-Prüfen, Instandsetzen und Montieren von pneumatischen und hydraulischen Bauteilen, Aggregaten und Anlagen an Fluggeräten.
-Luftfahrzeugwerkstätte:
-Prüfen und Instandsetzen mechanischer Baugruppen, des Rumpfes und des Tragwerks, Wuchten von Rotorblättern. Erhalten der Betriebssicherheit von Fluggeräten sowie von deren Anlagen und Systemen. Durchführung von Wartungen im Luftfahrzeug nach den entsprechenden Publikationen.
-Triebwerkswerkstätte:
-Demontieren und Montieren des Flugtriebwerks, Feststellen des Befundes durch Maß- und Sichtkontrollen. Überholen und Prüfen der Flugtriebwerkelektrik.
-Bordinstrumente:
-Prüfen und einfache Justierungen von Doseninstrumenten, Kreiselinstrumenten, Drehzahl-, Druck-, Temperatur- und Kraftstoffvorratsmeßanlagen sowie von elektrischen Winkelwertübertragungssystemen, Brückenschaltungen. Kompensieren.
-- 4. Klasse (12 Wochenstunden):
-Blechbearbeitung:
-Durchführung von Reparaturen laut Reparaturhandbuch (Verstärkungen, Versteifungen, Einsetzen neuer Teilstücke). Kleben von Metallen. Wärmebehandeln von Stahl- und Leichtmetallegierungen.
-Elektrotechnik, Elektronik:
-Bordstromversorgung; Warnanlagen, Beleuchtung. Sprechfunksystem.
-Impulsgerät. Luftwerterechner. Radar.
-Luftfahrzeugwerkstätte:
-Prüfen und Instandsetzen des Leit- und Steuerwerks sowie des Fahrwerks, der Kraftstoffanlage und des Druck-/Prüfens und Instandsetzens des Leit- und Steuerwerks sowie des Fahrwerks, Klimaanlage, Messen und Einstellen am Fluggerät. Prüfen von Rettungs- und Sicherheitsanlagen. Instandhalten und Instandsetzen von Leichtflugzeugen. Führung der erforderlichen Dokumentation.
-Triebwerkswerkstätte:
-Wartung von Kolbentriebwerken und Luftstrahltriebwerken. Instandsetzung von Flugtriebwerksteilen und Flugtriebwerksbaugruppen. Ab- und Aufrüsten von Flugtriebwerken, Geräten und Anlagen. Erhalten der Betriebssicherheit von Flugtriebwerken sowie von deren Anlagen und Systemen.
-Arbeitsvorbereitung:
-Arbeitsaufträge, Werkstattzeichnungen, Arbeitsplanung. Vor- und Nachkalkulation von Arbeitsaufträgen. Arbeitssteuerung. Bestellwesen. Führung von praxisüblichen Dateien; statistische Auswertung. Lagerhaltung.
-Didaktische Grundsätze:
-Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, den Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit einschlägigen Sicherheitsvorschriften vertraut sein. Die in der Allgemeinen Dienstnehmerschutzverordnung und Allgemeinen Maschinen-Schutzvorrichtungsverordnung sowie im Arbeitnehmerschutzgesetz vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretisch-technischen Unterrichtsgegenstände von besonderer Wichtigkeit.
-Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisungen für die einzelnen Arbeitsschritte erhöht.
-Damit der Schüler mit der Werkstättenorganisation von Fertigungsbetrieben vertraut wird, erscheint es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die organisatorischen Arbeiten vom Fertigungsauftrag bis zur Fertigungskontrolle kennenlernt. Der Praxisbezug wird druch Herstellen und Bearbeiten branchenüblicher Produkte mit Verkaufswert erhöht.
-Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
-23. PFLICHTPRAKTIKUM
-Siehe Anlage 1A.
-**B. FREIGEGENSTÄNDE**
-STENOTYPIE
-Siehe Anlage 1A.
-DARSTELLENDE GEOMETRIE
-Siehe Anlage 1A.
-FLUGFUNKTELEFONIE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die Funker-Zeugnisse gemäß § 3 lit.a Z.2 und 3 der Funker-Zeugnisverordnung, BGBl. Nr. 139/1967 in der jeweils geltenden Fassung, und die beschränkte Sprechfunkberechtigung gemäß § 113 der Zivilluftfahrtpersonalverordnung, BGBl. Nr. 219/1958 in der jeweils geltenden Fassung, erwerben können.
-Der Schüler soll die Aufgaben der Flugsicherung kennen und Flugsituationen verstehen.
-Lehrstoff:
-- 3. Klasse (2 Wochenstunden):
-Fertigkeiten:
-Funktelefonische Aufnahme und Abgabe von Texten aus dem Flugverkehrskontrolldienst in deutscher und englischer Sprache. Verwenden des für die internationale Zivilluftfahrt geltenden Buchstabieralphabetes. Übersetzen von englischen Texten in die deutsche Sprache.
-Fernmelderecht:
-Fernmeldegesetz, Verordnung über Privatfernmeldeanlagen,
-Funker-Zeugnisverordnung.
-Sonderbestimmungen für den Flugfunktelefoniedienst:
-Auf den Flugdienst anzuwendende Bestimmungen über den Flugfernmelde- und Flugnavigationsdienst.
-Nachrichtentechnik:
-Im Funktelefoniedienst verwendete Sende- und Empfangsanlagen (Wirkungsweise, Aufbau, Inbetriebnahme, Bedienung). Ausbreitung von elektrischen Schwingungen, Störungsursachen im Funktelefonieverkehr.
-- 4. Klasse (2 Wochenstunden):
-Fertigkeiten:
-Funktelefonieverkehr in englischer und deutscher Sprache unter Annahme von Flügen nach Sicht- und Instrumentenflugregeln und unter Verwendung der dafür festgelegten Redewendungen, Ausdrücke und Abkürzungen.
-Fernmelderecht:
-Internationaler Fernmeldevertrag, Vollzugsordnung für den Funkdienst.
-Sonderbestimmungen für den Flugfernmelde- und Flugnavigationsdienst, Lage der in Österreich errichteten Funkanlagen für Flugfernmeldeverkehr und Navigation. Auf den Flugfunktelefoniedienst anzuwendende Bestimmungen zum Schutz des menschlichen Lebens auf See.
-Nachrichtentechnik:
-Funknavigationsanlagen (Wirkungsweise, Aufbau, Bedienung der Anlage an Bord von Luftfahrzeugen). Den Flugfunktelefoniedienst betreffende Bestimmungen der Vollzugsordnung für den Funkdienst über „technische Merkmale” und „Bezeichnung der Aussendung”.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur erfolgreichen Ablegung der in der Bildungs- und Lehraufgabe genannten Prüfungen. Die Bildungs- und Lehraufgabe erfordert die Festigung der erworbenen Kenntnisse und Fertigkeiten durch intensives Üben.
-Die Einbringung von Vorkenntnissen aus den Pflichtgegenständen „Lebende Fremdsprache (Englisch)”, „Elektrotechnik und Elektronik”, „Instrumente und Avionik”, „Luftfahrzeugbau” und dem Freigegenstand „Flugbetrieb” weckt das Verständnis für die jeweilige fliegerische Situation und festigt die Kenntnisse in diesen Unterrichtsgegenständen.
-Als Unterrichtsmittel bewähren sich die einschlägigen Bundesgesetzblätter.
-FLUGBETRIEB
-Bildungs- und Lehraufgabe:
-Der Schüler soll die Organisation des Flugbetriebes und die erforderlichen Bodeneinrichtungen kennen.
+Der Schüler soll die Grundsätze der Führung gewerblicher und industrieller Mittelbetriebe kennen. Er soll Kalkulationen solcher Betriebe durchführen können.
 Lehrstoff:
 - 4. Klasse (2 Wochenstunden):
-Betrieb am Boden:
-Rangierung von Luftfahrzeugen, Betriebsmittelversorgung, Energieversorgung, Wartung vor und nach dem Flug, Flugsicherung im Flugplatzbereich.
-Betrieb im Flug:
-Durchführung des Flugbetriebes in der Platzrunde, Durchführung von Überlandflügen nach Sichtflugregelungen. Flugnavigation beim Sicht- und Instrumentenflug.
+Betriebliche Organisation:
+Aufbauorganisation, Ablauforganisation, Grundlagen der Materialwirtschaft, Grundlagen der Zeitwirtschaft nach REFA, Lohnformen. Lagerbestandführung. Materialeigenschaften.
+Kalkulation:
+Stundensatzrechnung, Betriebsabrechnung auf Voll- und Teilkostenbasis, Deckungsbeitragsrechnung, unternehmerische Entscheidungen auf Basis der Teilkostenrechnung.
 Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung im österreichischen Flugbetrieb. Skizzenblätter, Bilder, Filme und Modelle erhöhen die Anschaulichkeit. Die Verwendung einschlägiger Vorschriften fördert den Praxisbezug.
-ELEKTRONISCHE DATENVERARBEITUNG
-Siehe Anlage 1A.
-**C. UNVERBINDLICHE ÜBUNGEN**
+Der Unterricht baut auf Kenntnisse aus den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung”, „Mechanische Technologie” und „Werkstätte” auf. Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Betriebspraxis in den Bereichen Betriebsführung, Arbeitsvorbereitung und Kalkulation. Dementsprechend wird die Unterrichtsform der Lösung praktischer Aufgaben vorherrschen.
 LEIBESÜBUNGEN
-Siehe Anlage 1A.
-D. FÖRDERUNTERRICHT
-Siehe Anlage 1A.
+Siehe BGBl. Nr. 37/1989.
+**ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE ELEKTRONISCHE**
+DATENVERARBEITUNG
+Bildungs- und Lehraufgabe:
+Der Schüler soll zu einfachen Aufgaben des Fachgebietes Programme in einer mathematisch-technisch orientierten Programmiersprache erstellen, testen und verbessern können. Er soll Programme an einer digitalen Rechenanlage eingeben, ablaufen lassen, auflisten, redigieren, speichern und aufrufen können.
+Der Schüler soll die wirtschafts- und gesellschaftspolitischen Auswirkungen des Einsatzes der elektronischen Datenverarbeitung beurteilen können. Er soll die moderne Technik in unsere Kultur integrieren können.
+Lehrstoff:
+- 2. Klasse (2 Wochenstunden):
+EDV-Anlagen:
+Aufbau, Funktion, Organisation.
+Algorithmik:
+Systematik der Problemlösung, Strukturelemente, Programmierhilfen.
+Rechnerbedienung:
+Programmeingabe, Programmlauf. Programmauflistung, -korrektur,
+-abspeicherung, -aufruf.
+Programmieren:
+Programme ohne Dateizugriff. Anwendungen (Aufgaben des Fachgebietes).
+Auswirkungen der elektronischen Datenverarbeitung:
+Betriebswirtschaft (Rationalisierung, zunehmende Bedeutung der Organisation), Volkswirtschaft (Strukturwandel in der Wirtschaft und auf dem Arbeitsmarkt), Sozialpolitik (Beschäftigungspolitik, Arbeitszeit; neue Arbeitsformen und -belastungen), Datenschutz (Persönlichkeitsschutz, Schutz geistigen Eigentums).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik” und „Programmieren”, bei den Beispielen auf Aufgaben aus den theoretisch-technischen Unterrichtsgegenständen. Als Programmierhilfen bewähren sich insbesondere graphische Darstellungen wie Programmablaufplan und Struktogramm, allenfalls auch Pseudocode.
+Für umfangreichere Programme bewährt sich Gruppenarbeit.
+PFLICHTPRAKTIKUM
+Bildungs- und Lehraufgabe:
+Der Schüler soll die im Unterricht der fachtheoretischen und praktischen Unterrichtsgegenstände erworbenen Kenntnisse, Fertigkeiten und Einstellungen auf die Berufspraxis seines Fachgebietes anwenden können.
+Organisationsform und Inhalt:
+Die Dauer des Pflichtpraktikums hat mindestens 4 Wochen zu betragen. Es ist spätestens vor dem Eintritt in die 4. Klasse abzulegen. Das Pflichtpraktikum hat facheinschlägige, vor allem praktische Tätigkeiten im Zusammenhang mit der Berufsausbildung zu umfassen; es soll darüber hinaus dem Schüler Einblick in betriebsorganisatorische Aufgaben gewähren. Am Ende des Pflichtpraktikums ist von jedem Schüler ein selbstverfaßter Pflichtpraktikumsbericht mit Angaben über die ausgeübten Tätigkeiten und die erworbenen Erfahrungen an den Abteilungsvorstand zu übermitteln.
+Didaktische Grundsätze:
+Der erste enge Kontakt mit dem Berufsleben bedarf sorgfältiger Vor- und Nachbereitung durch die Schule. Besonders wichtig ist die Auswertung des Pflichtpraktikumsberichtes in den fachtheoretischen und fachpraktischen Unterrichtsgegenständen.
+**B. Freigegenstände**
+STENOTYPIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll Texte nach Diktat unter Einhaltung des für die Staatliche Stenotypieprüfung geltenden Fehlerschlüssels auf der Maschine schreiben können. Er soll Texte und Diktate sicher in Kurzschrift aufnehmen und wortgetreu lesen können. Er soll sich der Kurzschrift als Organisationsmittel (Notizschrift) bedienen können. Er soll Texte aus Langschrift, aus Kurzschrift und vom Phonotypieträger in Maschinschrift übertragen können. Er soll die Schreibmaschine pflegen können. Er soll Texte aus dem Geschäfts-, Behörden- und Privatbereich nach den Richtlinien für Maschinschreiben (ÖNORM A 1080) sicher und einwandfrei gestalten können.
+Lehrstoff:
+- 1. Klasse (2 Wochenstunden):
+Zehn-Finger-Tastschreiben:
+Buchstaben, Ziffern, Zeichen. Anwendung nach den Richtlinien für Maschinschreiben (ÖNORM A 1080). Abschrift und Schreiben nach Diktat und allgemeinen Angaben; Tabellieren.
+Die Schreibmaschine:
+Bedienung aller Einrichtungen.
+- 2. Klasse (2 Wochenstunden):
+Zehn-Finger-Tastschreiben:
+Abschrift und Schreiben nach Diktat und allgemeinen Angaben mit
+erhöhter Geschwindigkeit.
+Die Schreibmaschine:
+Farbbandwechsel, Typen- und Maschinenreinigung.
+Normen und Usancen:
+Äußere Form der kaufmännischen Schriftstücke; genormte und ungenormte Geschäftsbriefe; Ausführung von Schriftstücken nach Konzepten und ungegliederten Vorlagen; Ausfüllen von Formularen.
+Kurzschrift nach der Wiener Urkunde:
+Aufnahme und Lesen eigener Niederschriften und kurzschriftlicher Vorlagen, Übertragung in Maschinschrift.
+Didaktische Grundsätze:
+Hauptkriterium für die Textauswahl ist die Brauchbarkeit in der betrieblichen Praxis und im Alltag. Reinschriften werden zweckmäßigerweise in Mappen gesammelt.
+DARSTELLENDE GEOMETRIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll aus Rissen eines Objektes dessen Aufbau ablesen und die in der Zeichnung enthaltenen Informationen deuten und konstruktiv verwerten können. Er soll geometrische Formen an technischen Objekten erkennen.
+Der Schüler soll geometrische Sachverhalte präzise beschreiben und sich dabei sprachlich präzise ausdrücken können. Er soll Gewissenhaftigkeit, Genauigkeit, Sauberkeit, Geduld, Selbstkritik und logisches Denken als Voraussetzung zur Bewältigung von Aufgaben erkennen und bejahen.
+- 1. Klasse (2 Wochenstunden):
+Projektion und Axonometrie, Anwendung auf ebenflächig begrenzte Körper und spezielle einfache Flächen:
+Räumliches kartesisches Rechtssystem, Parallelprojektion. Aufbauverfahren der Axonometrie, spezielle axonometrische Angaben gemäß ÖNORM A 6061. Anwendung auf prismatische und pyramidenförmige Werkstücke, Gegenüberstellung der Begriffe Strecke und Gerade, ebene Figur und Ebene, Körper und Fläche. Aufriß, Grundriß und Kreuzriß (Normalrisse in den Koordinatenebenen, Anordnung in der Zeichenebene). Konstruktion axonometrischer Risse aus gegebenen Hauptrissen und umgekehrt. Prismenfläche, Zylinderfläche, Pyramidenfläche und Kegelfläche. Konturerzeugende von Zylinder- und Kegelflächen.
+Lösung stereometrischer Aufgaben mit Hilfe von Normalprojektionen:
+Angittern einer Geraden in einer Ebene, Schnitte ebenflächig begrenzter Werkstückformen. Seitenrisse als Konstruktionshilfsmittel. Länge einer Strecke, Paralleldrehen einer Ebene, orthogonale Lage einer Geraden und einer Ebene. Anwendung auf fachbezogene technische Objekte.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit im Konstruktionsunterricht der Fachrichtung. Es empfiehlt sich, neue geometrische Begriffe anhand konkreter technischer Objekte einzuführen. Die zunehmende Bedeutung computerunterstützten Konstruierens legt die konsequente Verwendung eines Koordinatensystems nahe. Im Sinne der Praxisbezogenheit erscheint es zweckmäßig, Konstruktionsvorgänge am Objekt zu erklären, sodaß sich die Verwendung von Spuren und Rißachsen erübrigt.
+Zwei Schularbeiten sind zulässig.
+**LEBENDE FREMDSPRACHE**
+(Englisch)
+Bildungs- und Lehraufgabe:
+Der Schüler soll branchenübliche englische Texte, insbesondere Bedienungs-, Wartungs- und Reparaturanleitungen, unter Verwendung von zweisprachigen Wörterbüchern lesen und sinngemäß ins Deutsche übertragen können. Er soll komplexere Sachverhalte des Alltags und der Berufswelt, erforderlichenfalls unter Verwendung eines zweisprachigen Wörterbuchs, in verständlichem Englisch mündlich und schriftlich beschreiben und diskutieren können.
+Lehrstoff:
+- 4. Klasse (2 Wochenstunden):
+Alltag und Aktuelles:
+Kontroversielle Themen, die volks- und sprachbedingte Unterschiede
+illustrieren.
+Wirtschaft und Arbeitswelt:
+Wirtschafts- und Arbeitsformen in Österreich und im
+angelsächsischen Bereich.
+Technik:
+Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung, Schutz, Wartung, Pflege, Entstörung, Reparatur).
+Didaktische Grundsätze:
+Wie im Pflichtgegenstand Englisch.
+AKTUELLE FACHGEBIETE
+Bildungs- und Lehraufgabe:
+Der Schüler soll Kenntnisse und Fertigkeiten auf bestimmten, durch den Fortschritt der Technik für die Berufsausübung aktuell gewordenen Fachgebieten aufweisen.
+Lehrstoff und didaktische Grundsätze:
+- 3. und 4.Klasse (bis zu 2 Wochenstunden):
+Die jeweilige konkrete Lehrstoffumschreibung und die didaktischen Grundsätze sind in allen Fällen vor Einführung dieses Freigegenstandes dem Bundesministerium für Unterricht, Kunst und Sport zur Genehmigung und zur Einstufung des Unterrichtsgegenstandes in die entsprechende Lehrverpflichtungsgruppe vorzulegen.
+**C. Unverbindliche Übungen**
+LEIBESÜBUNGEN
+Siehe BGBl. Nr. 37/1989.
+D. Förderunterricht
+Bildungs- und Lehraufgabe:
+Der vorübergehend von einem Leistungsabfall betroffene, grundsätzlich geeignete und leistungswillige Schüler soll jene Kenntnisse und Fertigkeiten aufweisen, die ihm die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Pflichtgegenstandes ermöglichen.
+Lehrstoff:
+Wie in der jeweiligen Klasse des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+Didaktische Grundsätze:
+Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes ohne jede Ausweitung in der Breite oder Tiefe. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
+Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
+Der Förderunterricht darf nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 1b
-<!-- {"label":"Anl. 1b","id":"NOR40041987","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 1b","id":"NOR40054574","since":"2004-07-13","amended_by":"BGBl. II Nr. 283/2004"} -->
 
-Anlage 1B.5.7
------------------
-**FACHSCHULE FÜR MODE UND BEKLEIDUNGSTECHNIK FÜR HÖRBEHINDERTE**
+Anlage 1B.5.6
+---------------
+FACHSCHULE FÜR MODE UND BEKLEIDUNGSTECHNIK
 I. Stundentafel
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 Unterrichtsgegenstände)
 ---------------------------------------------------------------------
 Wochenstunden Lehrver-
-A. Pflichtgegenstände pflich-
+A. Pflichtgegenstände *1) pflich-
 Klasse tungs-
 1. 2. 3. Summe gruppe
 ---------------------------------------------------------------------
 KERNBEREICH
 1. Religion ........................ 2 2 2 6 (III)
 2. Deutsch ......................... 2 2 2 (I)
-3. Sprach- und Sprecherziehung ..... 2 2 2 III
+3. Englisch ........................ 2 2 2 (I)
 4. Geschichte und Kultur ........... - 2 - III
 5. Wirtschaftsgeographie ........... 2 - - III
 6. Biologie und Ökologie ........... 2 - - III
-7. Politische Bildung und Recht .... - - 2 III
-8. Betriebswirtschaft .............. - 2 2 II
-9. Rechnungswesen *1) .............. 2 2 2 I
-10. Wirtschaftsinformatik ........... 1 - - I
-11. Textverarbeitung *1) ............ 1 - - III
+7. Betriebswirtschaft .............. - 2 2 II
+8. Rechnungswesen *1) .............. 2 2 2 I
+9. Wirtschaftsinformatik ........... 1 - - I
+10. Textverarbeitung *1) ............ 1 - - III
+11. Politische Bildung und Recht .... - - 2 III
 12. Leibesübungen ................... 2 2 2 (IVa)
 13. Fertigungsplanung und
-Arbeitsorganisation *1) ....... - 2 2 II
+Arbeitsorganisation *1) ......... - 2 2 II
 14. Textiltechnologie ............... 1 2 2 III
-15. Entwurf- und Modezeichnen ....... 2 1 2 (IVa)
+15. Entwurf- und Modezeichnen ....... 2 1 2 IVa
 16. Schnittkonstruktion, Gradieren
 und Modellgestaltung mit CAD .... 2 2 2 II
 17. Technologie der
-Bekleidungsmaschinen ............ 1 1 - II
+Bekleidungsmaschinen ............ 1 1 II
 18. Werkstätte und
 Fertigungstechnik ............... 15 11 *2) V
 ---------------------------------------------------------------------
 ERWEITERUNGSBEREICH
 a) Ausbildungsschwerpunkte *2)
 Bekleidungstechnik
-Projektmanagement .............. - 4 4 II
-Projektwerkstätte .............. - - 11 V
+Projektmanagement ............... - 4 4 II
+Projektwerkstätte ............... - - 11 V
 Modeatelier
-Projektmanagement .............. - 4 4 II
-Projektwerkstätte .............. - - 11 V
+Projektmanagement ............... - 4 4 II
+Projektwerkstätte ............... - - 11 V
 Modedesign
 Projektmanagement ............... - 4 4 II
 Projektwerkstätte ............... - - 11 V
+Modemarketing
+Englische Wirtschaftssprache .... - 2 2 I
+Projektmanagement ............... - 2 5 II
+Projektwerkstätte ............... - - 8 V
 b) Schulautonome
-Pflichtgegenstände *2) ......... 2 2 2
+Pflichtgegenstände *2) .......... 2 2 2
 Pflichtgegenstände mit erhöhtem
-Stundenausmaß *3)
+Stundenausmaß I-V *3)
 Seminare:
 Fremdsprachenseminar *4) I
 Betriebsorganisatorisches Seminar I
@@ -816,123 +616,914 @@ B. Pflichtpraktikum
 4 Wochen Betriebspraxis zwischen der 2. und 3. Klasse.
 ---------------------------------------------------------------------
 C. Freigegenstände und unverbindliche Übungen *2)
+Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+---------------------------------------------------------------------
+Spielmusik .......................... 1 1 1 3 V
+Chorgesang .......................... 1 1 1 3 V
 ---------------------------------------------------------------------
 D. Förderunterricht *2)
 Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 ---------------------------------------------------------------------
-Deutsch ............................ (2) (2) (-) (4) (I)
-Sprach- und Sprecherziehung ........ (2) (2) (-) (4) III
-Rechnungswesen ..................... (2) (2) (-) (4) I
+Deutsch ............................. (2) (2) (-) (4) (I)
+Englisch ............................ (2) (2) (-) (4) (I)
+Rechnungswesen ...................... (2) (2) (-) (4) I
 Schnittkonstruktion, Gradieren
-und Modellgestaltung mit CAD ..... (2) (2) (-) (4) II
+und Modellgestaltung mit CAD ...... (2) (2) (-) (4) II
 ---------------------------------------------------------------------
 *1) Mit Computerunterstützung.
 *2) Festlegung durch schulautonome Lehrplanbestimmungen. *3) Wie der jeweilige Pflichtgegenstand.
 *4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.
 *5) Durch schulautonome Lehrplanbestimmungen sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen, siehe im Übrigen Abschnitt III.
 II. ALLGEMEINES BILDUNGSZIEL
-Die Fachschule für Mode und Bekleidungstechnik für Hörbehinderte hat im Sinne der §§ 52 und 58 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, den Schülern jene Kenntnisse und Fertigkeiten zu vermitteln, die unmittelbar zur Ausübung der Berufe in der Bekleidungswirtschaft befähigen.
+Die Fachschule für Mode und Bekleidungstechnik hat im Sinne der §§ 52 und 58 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, den Schülern jene Kenntnisse und Fertigkeiten zu vermitteln, die unmittelbar zur Ausübung der Berufe in der Bekleidungswirtschaft befähigen.
 Der Lehrplan umfaßt die Ausbildung in allgemeinbildenden, kaufmännischen, fachtheoretischen und fachpraktischen Unterrichtsgegenständen sowie ein Pflichtpraktikum als Vorbereitung für den Eintritt in das Berufsleben.
-Die wesentlichen Ziele der Ausbildung sind Persönlichkeitsbildung, berufliche Mobilität und Flexibilität, Kreativität, Kritikfähigkeit und soziales Engagement, Kommunikationsfähigkeit in der Muttersprache
+Die wesentlichen Ziele der Ausbildung sind Persönlichkeitsbildung, berufliche Mobilität und Flexibilität, Kreativität, Kritikfähigkeit und soziales Engagement, Kommunikationsfähigkeit in der Muttersprache und in mindestens einer Fremdsprache.
 Einen weiteren Schwerpunkt bildet die Schulung der Fähigkeit, betriebliche Organisationsprobleme unter Bedachtnahme auf ökonomische, ökologische und soziale Gesichtspunkte unter Einsatz moderner technischer Hilfsmittel zu lösen.
 Der Schüler soll befähigt werden, verantwortungsbewußt und ganzheitlich zu denken und zu handeln. Ausgestattet mit theoretischem Wissen und praktischem Können, soll er zu einer verantwortungsvollen Haltung im Umgang mit Menschen herangeführt werden.
 Er soll sich mit der Gesellschaft, der Kultur und der Wirtschaft Österreichs und Europas auseinandersetzen und die wechselseitige Abhängigkeit von Wirtschaft und Umwelt sowie die Bedeutung der Zusammenarbeit der Staaten der Europäischen Union mit anderen Staaten Europas und der Welt erkennen.
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
-siehe Anlage 1B.5.6
+**III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
+IIIa. Allgemeine Bestimmungen
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Kern- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und der ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+Schulautonome Lehrplanbestimmungen haben auf das in Abschnitt II umschriebene allgemeine Bildungsziel des Lehrplanes und insbesondere auf die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht zu nehmen.
+IIIb. Schulautonome Abweichungen von der Stundentafel
+In der Stundentafel ist für die einzelnen Klassen im Bereich der Pflichtgegenstände die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände in den einzelnen Klassen innerhalb des in der Stundentafel vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird. Dabei ist auf Basis eines pädagogischen Konzeptes sowie unter Abstimmung auf die schulautonomen Schwerpunktsetzungen vorzugehen. Die schulautonomen Lehrplanbestimmungen haben bei der Neufestsetzung der Wochenstundenverteilung das allgemeine Bildungsziel des Lehrplanes und die Erhaltung der Übertrittsmöglichkeiten zu beachten.
+Die in der Stundentafel enthaltene Aufteilung der Wochenstunden der Pflichtgegenstände (Kern- und Erweiterungsbereich) kann nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
+- 1. Ein Pflichtgegenstand des Kernbereiches mit bis zu vier Gesamtwochenstunden darf um höchstens eine Wochenstunde, ein Pflichtgegenstand des Kernbereiches mit mehr als vier Gesamtwochenstunden um höchstens zwei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf. Pflichtgegenstände, die nicht über die gesamte Ausbildungsdauer angeboten werden, sind in aufeinander folgenden Klassen zu führen.
+- 2. Im Verlauf der gesamten Ausbildung können im Ausmaß von maximal sechs Wochenstunden im Bereich der schulautonomen Pflichtgegenstände Pflichtgegenstände vertieft und erweitert werden und/oder Seminare geführt werden.
+- 3. Der schulautonom gewählte Ausbildungsschwerpunkt darf im Verlauf der gesamten Ausbildung nicht weniger als 15 Wochenstunden betragen.
+Wird das Wochenstundenausmaß von Pflichtgegenständen verändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
+Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (1. bis 3. Klasse) zu erstellen und über den gesamten Ausbildungsgang beizubehalten.
+IIIc. Schulautonomer Erweiterungsbereich
+Ausbildungsschwerpunkte sind Pflichtgegenstände, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden.
+Die Seminare (eines oder mehrere) dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen.
+Werden an der Schule (den einzelnen Klassen) ein oder mehrere Seminare geführt, so hat deren Auswahl sowie die Festlegung ihrer Zusatzbezeichnung, der Bildungs- und Lehraufgabe, des Lehrstoffes und ihres Stundenausmaßes schulautonom zu erfolgen.
+Die schulautonome Blockung von Wochenstunden im Bereich der Seminare ist zulässig.
+IIId. Freigegenstände, unverbindliche Übungen und Förderunterricht
+Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen, ein Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden. Soweit im Rahmen der schulautonomen Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Freigegenstände, unverbindliche Übungen sowie ein Förderunterricht geschaffen werden, haben die schulautonomen Lehrplanbestimmungen die Bildungs- und Lehraufgabe, den Lehrstoff und die didaktischen Grundsätze zu enthalten. Sofern durch schulautonome Lehrplanbestimmungen ein geändertes Stundenausmaß vorgesehen wird, können die Bildungs- und Lehraufgabe, der Lehrstoff und die didaktischen Grundsätze schulautonom entsprechend geändert werden.
 IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Der Unterricht ist fächerübergreifend auszurichten und hat auf regionale Besonderheiten und aktuelle Begebenheiten einzugehen. Die Bereitschaft zur ständigen Weiterbildung soll gefördert werden.
 Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterrichtsgegenstände vorausgehen, damit das fächerübergreifende Denken und Verstehen gewährleistet wird. In den allgemeinbildenden und kaufmännischen Unterrichtsgegenständen ist dort, wo es die Unterrichtsinhalte zulassen, der Bezug zur Bekleidungswirtschaft herzustellen.
 Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
 Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
+Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
 Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
 Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
-In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Gegenständen, sind nach Möglichkeit auch die neuesten technischen Entwicklungen (zB CAD) einzubeziehen.
-Der Unterricht ist nach den individuellen Möglichkeiten der Schüler und auf weitgehende individuelle Förderung auszurichten. Wegen der gradmäßig verschieden schweren Hörschädigung und der sich daraus ergebenden Sprach- und Sprechmängel sind analoge Lehr-, Lern- und Prüfungsvorgänge wie bei Hörenden nur beschränkt übertragbar. Es sind daher behinderungsspezifische methodisch-didaktische Überlegungen anzustellen, die dem Erreichen des Bildungsziels dienen sollen.
+In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Gegenständen, sind nach Möglichkeit die neuesten technischen Entwicklungen (zB CAD) einzubeziehen.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-siehe Anlage 1B.5.6
-**VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN**
-**UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE**
-**EINZELNEN SCHULSTUFEN**
-**A. Pflichtgegenstände**
+- a) Katholischer Religionsunterricht
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+- b) Evangelischer Religionsunterricht
+Siehe die Bekanntmachung BGBl. Nr. 515/1991.
+- c) Altkatholischer Religionsunterricht
+Siehe die Bekanntmachung BGBl. Nr. 279/1965.
+- d) Islamischer Religionsunterricht
+Siehe die Bekanntmachung BGBl. Nr. 421/1983.
+- e) Israelitischer Religionsunterricht
+Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+- f) Neuapostolischer Religionsunterricht
+Siehe die Bekanntmachung BGBl. Nr. 269/1986.
+- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
+letzten Tage
+Siehe die Bekanntmachung BGBl. Nr. 239/1988.
+- h) Syrisch-orthodoxer Religionsunterricht
+Siehe die Bekanntmachung BGBl. Nr. 467/1988.
+- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht Siehe die Bekanntmachung BGBl. Nr. 441/1991.
+- j) Buddhistischer Religionsunterricht
+Siehe die Bekanntmachung BGBl. Nr. 255/1992.
+VI. BILDUNGS- UND LEHRAUFGABEN
+**DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN,**
+DIDAKTISCHE GRUNDSÄTZE
+A. Pflichtgegenstände
 **KERNBEREICH**
 2. DEUTSCH
-siehe Anlage 1B.5.6
 Bildungs- und Lehraufgabe:
 Der Schüler soll
-- - die Sprach- und Sprechfertigkeit durch artikulatorische, inhaltsbezogene und formale Sprachübungen mündlich verbessern können;
-- - mit Hörenden besser kommunizieren können.
+- - am kulturellen und öffentlichen Leben teilhaben und es mitgestalten können;
+- - die ästhetischen Qualitäten eines literarischen Werkes und dessen Zusammenhang mit soziokulturellen Rahmenbedingungen erfassen können;
+- - mündliche und schriftliche Kommunikationssituationen im persönlichen und beruflichen Bereich bewältigen können;
+- - sich insbesondere unmittelbar, klar und unmißverständlich artikulieren und schriftliche Äußerungen erfassen, verarbeiten und folgerichtig wiedergeben können;
+- - zu sprachlicher Kreativität unter Berücksichtigung der Sprech- und Schreibrichtigkeit gelangen;
+- - Hilfsmittel für die Aussprache, die Rechtschreibung, die Grammatik und den Ausdruck im Deutschen handhaben können;
+- - Informationen aus allgemeinen, kulturellen und fachspezifischen Nachschlagwerken erschließen können;
+- - Medien als Institution und als Wirtschaftsfaktor sowie die Bildungs-, Unterhaltungs- und Informationsmöglichkeiten der Medien verstehen und in seinem Lebensbereich zu aktivem, bewußtem und kritischem Umgang mit Medien fähig sein.
 Lehrstoff:
 - 1. Klasse:
-Artikulationsübungen; rhythmisches Sprechen mit Beachtung von Klanghöhen.
-Abschluß von Sinneinheiten. Verbesserung der Atmung.
-Sprachlicher Ausdruck:
-Berichte, Gespräche, Beobachtungen in mündlicher Form.
-Sprachauffassung:
-Lesen bekannter und unbekannter Texte in bearbeiteter Form für Hörbehinderte. Ablesen unter verschiedenen erschwerenden Umständen unter Vermeidung von Überartikulation.
+Normative Sprachrichtigkeit:
+Anwendung der Rechtschreib- und Zeichensetzungsregeln. Schreibung und Bedeutung häufiger Fremdwörter und fachsprachlicher Ausdrücke.
+Grammatische Grundstrukturen (Wörter, Satzglieder, Sätze).
+Mündliche Kommunikation:
+Darstellung von Sachverhalten (Erlebtem, Gehörtem, Gesehenem, Gelesenem) in Standardsprache. Telefonat.
+Lesen und Vortragen von Texten.
+Schriftliche Kommunikation:
+Formen des Erzählens; praxisnahe Textformen (Bericht, Inhaltsangabe, Kurzfassung).
+Kreatives Schreiben.
+Literarische Texte und kulturelle Bezüge:
+Behandlung von Themenkreisen aus dem Erlebnisbereich des Schülers
+(Motive, Themen, formale Aspekte von Texten).
+Medien:
+Massenmedien (Arten und Funktionen der Printmedien).
 - 2. Klasse:
-Artikulationsübungen, Atmungsübungen.
-Setzen von Akzentgruppen zur besseren Verständlichkeit.
-Sprachlicher Ausdruck:
-Erzählen und berichten von Erlebnissen. Gespräche im Alltag. Konversationsübungen. Umgangssprachliche Redewendungen.
-Sprachauffassung:
-Ableseübungen. Lesen bekannter und unbekannter Texte, zum Teil nicht vereinfacht. Lesen von Gebrauchstexten (Ankündigungen, Verbotstafeln, Gebrauchsanweisungen).
+Mündliche Kommunikation:
+Lesen und Vortragen von Texten.
+Schriftliche Kommunikation:
+Freies Mitschreiben; praxisnahe Textformen (Protokoll, Exzerpt,
+Lebenslauf, Bewerbungsschreiben; Charakteristik, Beschreibung).
+Analysieren, Argumentieren, Appellieren.
+Kreatives Schreiben.
+Literarische Texte und kulturelle Bezüge:
+Behandlung von gesellschaftsrelevanten Themenkreisen (Motive, Themen und formale Aspekte von Texten).
+Medien:
+Massenmedien (Arten und Funktionen audiovisueller Medien).
+Werbung und Konsumverhalten.
 - 3. Klasse:
-Artikulationskorrekturen. Rhythmisierung von Wörtern, Wortgruppen, Sätzen. Atmungsübungen.
-Sprachlicher Ausdruck:
-Referate. Stellungnahmen. Diskussion. Sachliche Gespräche und Unterhaltungsgespräche.
-Sprachauffassung:
-Ableseübungen aus verschiedenen Positionen und Entfernungen, mit und ohne Gegenlicht. Lesen verschiedener längerer Texte. Gebrauchstexte (Bericht, Inserat, Protokoll, Gesuch, Lebenslauf, Protokoll, Betriebsordnung, Gesetzestext).
+Normative Sprachrichtigkeit:
+Strukturen der Gegenwartssprache, Sprachschichten, Sprachwandel.
+Mündliche Kommunikation:
+Darstellung von problemorientierten Standpunkten.
+Referat. Diskussion.
+Lesen und Vortragen von Texten.
+Kommunikationstechniken (Rollenspiel, nonverbale Kommunikation, Einstellungsgespräch).
+Schriftliche Kommunikation:
+Analysieren, Argumentieren, Appellieren, Kommentieren.
+Kreatives Schreiben.
+Literarische Texte und kulturelle Bezüge:
+Literarische Gattungen anhand ausgewählter Beispiele der Gegenwartsliteratur.
+Medien:
+Gestalten von und mit Medien (Erstellung von Videoclips, Herstellung einer Schülerzeitung; Nachrichtensendung).
+Informationsquellen (Werke, Institutionen; Bibliotheksnutzung).
+Schularbeiten:
+- 1. und 2. Klasse: je 2 einstündige Schularbeiten;
+- 3. Klasse: 2 ein- oder zweistündige Schularbeiten.
+3. ENGLISCH
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - die Fertigkeiten des Hörverstehens, des Sprechens, des Lesens und des Schreibens im Kommunikationsprozeß in der englischen Sprache situationsgerecht einsetzen können;
+- - dabei auch technische Kommunikationsmittel sowie in anderen Unterrichtsgegenständen erworbene Kenntnisse einsetzen können;
+- - einfache Geschäftsfälle unter Berücksichtigung der in der Berufspraxis üblichen Kommunikationsformen mündlich und schriftlich abwickeln können;
+- - von englischsprachigen Gesprächspartnern häufig gestellte Fragen über österreichische Verhältnisse in englischer Sprache beantworten können;
+- - zur Selbsttätigkeit und Eigeninitiative im Erwerb von sprachlichen Fertigkeiten und Sachkompetenz fähig sein;
+- - zu internationaler Verständigung und Zusammenarbeit bereit sein.
+Lehrstoff:
+- 1. Klasse:
+Integration der Vorkenntnisse.
+Themen aus dem persönlichen Umfeld des Schülers.
+Aktuelle Themen.
+Situationen des täglichen Lebens.
+Sprachstrukturen:
+Die für die kommunikative Kompetenz erforderlichen Strukturen.
+- 2. Klasse:
+Themen aus dem sozialen Umfeld der Schüler.
+Kulturelle und soziale Besonderheiten der englischsprachigen
+Länder.
+Aktuelle Themen.
+Standardsituationen der beruflichen Praxis.
+Sprachstrukturen:
+Die für die Kommunikationsthemen erforderlichen Strukturen.
+- 3. Klasse:
+Themen mit vorwiegendem Bezug auf Österreich.
+Kulturleben.
+Aktuelle Themen.
+Standardformen der Korrespondenz.
+Fallbeispiele aus der beruflichen Praxis.
+Sprachstrukturen:
+Die für die Kommunikationsthemen erforderlichen Strukturen.
+Fachsprache (Wort- und Phrasenschatz).
+Schularbeiten:
+- 1. und 2. Klasse: je zwei einstündige Schularbeiten;
+- 3. Klasse: zwei ein- oder zweistündige Schularbeiten.
 - 4. GESCHICHTE UND KULTUR
-siehe Anlage 1B.5.6
-- 5. WIRTSCHAFTGEOGRAPHIE
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - über im Alltag und im Beruf benötigtes historisches Wissen unter besonderer Berücksichtigung der österreichischen Geschichte sicher verfügen und dieses für politisches und soziales Handeln nutzen können;
+- - Informationen, die für das Verständnis der gegenwärtigen Weltlage und der Wechselbeziehungen zwischen Politik, Wirtschaft und Kultur erforderlich sind, beschaffen und auswerten können;
+- - die Bewahrung des kulturellen Erbes bejahen;
+- - zur aktiven Teilnahme am öffentlichen und kulturellen Leben und zur Übernahme von politischer und sozialer Verantwortung bereit sein;
+- - die demokratischen Prinzipien bejahen, zur interkulturellen Begegnung und zur friedlichen Konfliktbewältigung bereit sein.
+Lehrstoff:
+- 2. Klasse:
+Bedeutende soziale, kulturelle, politische und ökonomische Faktoren für die Entwicklung der modernen Gesellschaft von den Anfängen bis zum Beginn des 20. Jahrhunderts.
+Entwicklungen nach dem Ersten Weltkrieg:
+Neuordnung Europas.
+Österreich in der Ersten Republik.
+Totalitäre Ideologien und Systeme (Politik, Verfolgung,
+Widerstand; Antisemitismus, Faschismus in Österreich). Krise der Demokratien.
+Internationale Organisationen.
+Außereuropäische Entwicklungen.
+Zweiter Weltkrieg.
+Gesellschaft, Frauenpolitik, Wirtschaft, Wissenschaft, Technik,
+Kultur; Mode.
+Entwicklungen in Österreich.
+Zeitalter des Pluralismus:
+Vereinte Nationen.
+Ost-West-Konflikt (Blockbildung, Krisenherde).
+Einigung Europas.
+Dekolonisation und Bewegung der Blockfreien.
+Rassismus, Alternativbewegungen, Terrorismus, soziale Konflikte.
+Nord-Süd-Konflikt.
+Gesellschaft, Wirtschaft (Sozialpartnerschaft; Wirtschaftswachstum
+und Ökologie, Wissenschaft, Technik).
+Kultur und Mode als Wirtschaftsfaktor.
+Entwicklungen in Österreich (Zweite Republik).
+Welt im Umbruch:
+Revolutionen im Osten, Zusammenbruch der sozialistischen
+Staatengemeinschaft.
+Neonationalismus und multikulturelle Gesellschaft.
+Rollenverständnis der Frau.
+Europäische Integration.
+Migrationsprobleme.
+Aktuelle zeitgeschichtliche Themen.
+- 5. WIRTSCHAFTSGEOGRAPHIE
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - über topographische Kenntnisse und regionale und globale Raumvorstellungen für Beruf und Alltag verfügen;
+- - die zur Beurteilung von Lebensräumen notwendigen Informationen beschaffen, auswerten und darstellen können;
+- - über grundlegende wirtschaftsgeographische Kenntnisse verfügen;
+- - die Natur- und Humanfaktoren auf der Erde erklären und ihre Vernetzung in Öko- und Wirtschaftssystemen verstehen können;
+- - über die Begrenztheit der Ressourcen der Erde Bescheid wissen und Konflikte um ihre Nutzung und Verteilung erklären können;
+- - individuelle und gesellschaftliche Ansprüche an den geographischen Raum verstehen können;
+- - die Bedeutung der Raumordnung zur Sicherung der Lebensqualität verstehen können;
+- - bereit sein, an der Gestaltung und Erhaltung des Lebensraumes verantwortungsbewußt mitzuwirken.
+Lehrstoff:
+- 1. Klasse:
+Orientierung auf der Erde.
+Raum und Gesellschaft:
+Demographische Strukturen und Prozesse, Sozialstrukturen, Mobilität, sozialer Wandel, städtische Siedlung und ländlicher Raum.
+Wirtschaftssysteme und Wirtschaftsräume:
+Wirtschaftsgeographische Begriffe, Wirtschaftsordnungen,
+Wirtschaftsregionen. Europäische Integration.
+Länder der Dritten Welt:
+Typen, Merkmale, soziale und wirtschaftliche Probleme.
+Schwellenländer, Entwickungspolitk (Anm: richtig: Entwicklungspolitik) und ihre Folgen.
+Industrieländer:
+Typen, Merkmale, Probleme. Strukturen des Arbeitsmarktes.
+Standortfaktoren und Strukturveränderungen von Industriegebieten (insbesondere im Hinblick auf die Bekleidungs- und Textilindustrie), Freizeitgesellschaft.
+Großregionen:
+Naturpotential, Raum und Gesellschaft, Wirtschaftsräume, Verkehr,
+politische Gliederung, Krisengebiete.
+Österreich:
+Naturpotential, Raum und Gesellschaft, Wirtschaftsräume, Verkehr,
+politische Gliederung. Aktuelle Entwicklungen.
 - 6. BIOLOGIE UND ÖKOLOGIE
-siehe Anlage 1B.5.6
-- 7. POLITISCHE BILDUNG UND RECHT
-siehe Anlage 1B.5.6
-- 8. BETRIEBSWIRTSCHAFT
-siehe Anlage 1B.5.6
-9. RECHNUNGSWESEN
-siehe Anlage 1B.5.6
-- 10. WIRTSCHAFTSINFORMATIK
-siehe Anlage 1B.5.6
-- 11. TEXTVERARBEITUNG
-siehe Anlage 1B.5.6
-- 12. LEIBESÜBUNGEN
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - Einsicht in die Zusammenhänge biologischer Vorgänge gewinnen und die Welt als vernetztes System begreifen;
+- - den Bau des menschlichen Körpers, seine Aufgaben und Funktionen kennen;
+- - alles Leben als schützenswert erkennen, Verständnis und Verantwortungsbewußtsein für die Umwelt entwickeln;
+- - der Natur positiv gegenüberstehen und zu aktivem Umweltschutz bereit sein;
+- - in ökologisch-ökonomischen Fragen verantwortungsbewußt entscheiden;
+- - die Auswirkungen von Störungen des ökologischen Gleichgewichtes beurteilen können;
+- - die Verantwortung für die eigene Gesundheit und die Gesundheit anderer übernehmen.
+Lehrstoff:
+- 1. Klasse:
+Allgemeine Biologie:
+Biologische Strukturen und Funktionen. Mikroorganismen.
+Somatologie:
+Anatomie und Physiologie der menschlichen Organsysteme; Entwicklung des Menschen, Sexualität, Sexualhygiene und Familienplanung; Ontogenese des Kindes.
+Körperbewußtsein und Körperhygiene, Psychohygiene und Streßbewältigung.
+Gefährdung des Menschen durch Umweltfaktoren; Suchtgifte und Abhängigkeitsproblematik.
+Vorbeugung und Bekämpfung von Infektionskrankheiten.
+Erste Hilfe.
+Arbeitshygiene:
+Arbeitsplatz und -rhythmus; Arbeitshaltung und -kleidung; Gefahren am Arbeitsplatz, Unfallverhütung; gesundheitliche Schädigung durch Werkstoffe und Betriebsmittel; Gefahren des elektrischen Stromes; Feuerschutzmaßnahmen; rechtliche Grundlagen des arbeitshygienischen Dienstnehmerschutzes (Arbeitsinspektorat).
+Ökologie:
+Naturnahe und naturferne Ökosysteme. Das biologische Gleichgewicht
+und seine Beeinflussung durch den Menschen.
+Humanökologie: Probleme der Umweltgestaltung, Umwelt- und Naturschutz.
+7. BETRIEBSWIRTSCHAFT
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - grundsätzliche wirtschaftliche Zusammenhänge verstehen und deren Auswirkungen auf die Gesellschaft beurteilen können;
+- - die Rechtsformen der Unternehmungen, den Aufbau, die Leistungsfaktoren und die Leistungsbereiche von Betrieben, das Betriebsgeschehen einschließlich der Beziehungen des Betriebes nach außen kennen;
+- - über die wichtigsten Rechtsvorschriften, die im wirtschaftlichen Verkehr benötigt werden, Bescheid wissen;
+- - betriebswirtschaftliche Probleme kritisch betrachten und Problemlösungen anbieten können;
+- - die im Wirtschaftsleben üblichen Schriftstücke formulieren können;
+- - sich des Wertes der Berufsarbeit und der Verantwortung des wirtschaftlich Tätigen bewußt sein.
+Lehrstoff:
+- 2. Klasse:
+Grundlagen der Wirtschaft:
+Bedarf, Bedürfnisse, Markt.
+Wirtschaft, Wirtschaftssubjekt, Wirtschaftsobjekt.
+Betrieb:
+Betriebsarten; betriebliche Leistungsbereiche. Standortwahl.
+Kaufvertrag:
+Rechtsgrundlagen, Bestandteile, Form, Usancen; Abwicklung (Anbahnung, Abschluß, Lieferung; Zahlung). Vertragswidrige Erfüllung (Lieferung mangelhafter Ware; Liefer-, Annahme-, Zahlungsverzug);
+Schriftverkehr im Zusammenhang mit dem Kaufvertrag;
+Konsumentenschutz.
+Personalwesen:
+Aufnahme, Arbeitsvertrag, Kollektivvertrag.
+Auflösung des Dienstverhältnisses.
+Betriebliche und überbetriebliche Interessenvertretungen. Arbeitsmarkt. Mitarbeiterauswahl und -motivation. Arbeitsplatzgestaltung; Humanisierung der Arbeitswelt.
+Schriftverkehr im Personalbereich (Bewerbung; Lebenslauf; Kündigung, Arbeitszeugnis).
+- 3. Klasse:
+Wechsel:
+Regelmäßiger Wechselumlauf.
+Unternehmung:
+Handelsrecht (Kaufmannseigenschaft, Firma, Vollmachten in der Unternehmung, Firmenbuch).
+Unternehmensgründung; Rechtsformen; Einflußfaktoren bei der Wahl
+der Rechtsform.
+Produktionsbetriebe:
+Handwerk, Industrie.
+Dienstleistungsbetriebe:
+Handelsbetriebe, Kreditinstitute; Versicherungsbetriebe.
+Gewerbe:
+Gewerbeordnung; Einteilung der Gewerbe; Berechtigungen; Antritt, Ausübung, Übergang, Endigung; Gewerbebehörden und -verfahren.
+Finanzierung und Investition:
+Arten, Finanzierungsgrundsätze. Investitionsplanung und -entscheidung.
+8. RECHNUNGSWESEN
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - die Aufgaben des betrieblichen Rechnungswesens kennen;
+- - insbesondere für Handels- und Produktionsbetriebe praxisgerechte Aufzeichnungen anhand von Belegen nach dem System der Einnahmen- und Ausgabenrechnung und der doppelten Buchführung führen und unter Berücksichtigung der Umsatzsteuer verbuchen können;
+- - über grundsätzliche Probleme bei der Erstellung von Jahresabschlüssen Bescheid wissen;
+- - Kenntnisse aus der Kostenrechnung in der Kalkulation anwenden können;
+- - die wirtschaftlichen Rechenverfahren einschließlich der Kalkulation unter Berücksichtigung der einschlägigen Steuern und Abgaben sowie der Personalverrechnung durchführen können;
+- - Aufgaben der Finanzbuchführung mit Hilfe von Standardprogrammen lösen und die Ergebnisse präsentieren können.
+Lehrstoff:
+- 1. Klasse:
+Wirtschaftliches Rechnen:
+Prozentrechnung, Grundzüge der Zinsenrechnung.
+Grundlagen des Rechnungswesens:
+Begriff, Aufgaben und rechtliche Grundlagen; Buchführungssysteme
+(Überblick).
+System der doppelten Buchführung:
+Begriff und Merkmale; Konto; Konteneröffnung, Verbuchung von
+Geschäftsfällen, Kontenabschluß; Kontenarten, Kontenrahmen und Kontenplan, Bilanz und Erfolgsrechnung.
+Umsatzsteuer:
+System und gesetzliche Bestimmungen; Erfassung von Umsatzsteuer und Vorsteuer.
+Beleg und Belegwesen.
+Verbuchung von Geschäftsfällen:
+Kontierung und Verbuchung einfacher laufender Geschäftsfälle;
+Organisation:
+Buchführungsvorschriften; Bücher der doppelten Buchführung (Journal, Hauptbuch, Hilfs- und Nebenbücher).
+- 2. Klasse:
+Grundzüge des Jahresabschlusses:
+Waren- und Materialbewertung;
+Anlagenabschreibung.
+Rechnungsabgrenzung, Rückstellungen, Forderungsbewertung.
+Erfolgsermittlung bei der Einzelunternehmung.
+Einnahmen-Ausgaben-Rechnung.
+Organisation:
+Buchführung in Klein- und Mittelbetrieben (besonders bei EDV-Einsatz); Zusammenarbeit mit dem Steuerberater.
+Computerunterstütztes Rechnungswesen:
+EDV-Einsatz in der Finanzbuchführung (Eröffnung, Buchen von Geschäftsfällen, Verwaltung von Debitoren und Kreditoren, Fakturierung, Lagerverwaltung, Anlagenbuchführung, Monatsabschluß und Jahresabschluß anhand einer Belegsammlung).
+- 3. Klasse:
+Kostenrechnung:
+Begriffe; Kostenrechnungssysteme im Überblick; Aufgaben und Stellung im Rechnungswesen.
+Ist-Kostenrechnung zu Vollkosten (Kostenarten-, Kostenstellen-, Kostenträgerrechnung).
+Kalkulation in Handels- sowie in Produktionsbetrieben.
+Steuern:
+Einteilung; Steuerermittlung (Steuererklärung, Betriebsprüfung),
+Steuerentrichtung (Vorschreibung, Termine).
+Personalverrechnung:
+Abrechnung laufender Bezüge, von Zulagen, Zuschlägen,
+Sonderzahlungen; Lohn- und Gehaltsverbuchung; Abrechnung der
+lohnabhängigen Abgaben.
+Computerunterstütztes Rechnungswesen:
+EDV-Einsatz in der Personalverrechnung
+(Dienstnehmer-Stammdatenverwaltung, Lohnartenverwaltung;
+Auswertungen).
+Schularbeiten:
+- 1. - 3. Klasse: je zwei einstündige Schularbeiten.
+- 9. WIRTSCHAFTSINFORMATIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - den Aufbau, die Funktionsweise und die Einsatzmöglichkeiten elektronischer Informationsverarbeitungsanlagen kennen;
+- - diese Geräte bedienen können;
+- - Standardsoftware zur Lösung von Aufgaben der Berufspraxis auswählen und einsetzen können;
+- - auf elektronischem Weg Informationen beschaffen und weitergeben können;
+- - die Auswirkungen des Einsatzes der elektronischen Informationsverarbeitung auf Mitarbeiter, Betrieb, Kultur und Gesellschaft kennen und dazu fundiert Stellung nehmen können.
+Lehrstoff:
+- 1. Klasse:
+Informationsverarbeitungssysteme:
+Aufbau, Funktion, Zusammenwirken der Komponenten. Betriebssysteme.
+Bedienung.
+Standardsoftware:
+Textverarbeitung, Tabellenkalkulation, Grafik, Datenbanken.
+Auswirkungen der Informationsverarbeitung:
+Individuum, Gesellschaft.
+Datensicherheit, Datenschutz, Schutz geistigen Eigentums.
+Zwei einstündige Schularbeiten.
+10. TEXTVERARBEITUNG
+Bildungs- und Lehraufgabe:
+Der Schüler soll unter Einsatz eines Textverarbeitungsprogrammes einfache Schriftstücke aus dem berufsbezogenen und persönlichen Bereich formal richtig und praxisgemäß anfertigen können.
+Lehrstoff:
+- 1. Klasse:
+Zehnfinger-Tastschreiben aller Zeichen der Computertastatur. Schreibfertigkeit von etwa 120 Bruttoanschlägen in der Minute.
+Textgestaltung:
+Einfache genormte und ungenormte Schriftstücke aus dem beruflichen und persönlichen Bereich.
+Grundfunktionen eines Textverarbeitungsprogrammes.
+Grundbegriffe des Layouts und der Typographie.
+Zwei einstündige Schularbeiten.
+- 11. POLITISCHE BILDUNG UND RECHT
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - die für das Verständnis des politischen und sozialen Lebens und zur Wahrnehmung der staatsbürgerlichen Rechte und Pflichten erforderlichen Kenntnisse erwerben;
+- - aktuelle politische und soziale Situationen und Vorgänge analysieren und kritisch beurteilen können;
+- - die für sein Privat- und Berufsleben bedeutsamen Rechtsvorschriften kennen und um die Wege der Rechtsdurchsetzung Bescheid wissen;
+- - Entwicklungstendenzen der heutigen Gesellschaft kennen;
+- - die Prinzipien der österreichischen Bundesverfassung bejahen;
+- - andere Menschen und Kulturen achten und den Konfliktausgleich anstreben;
+- - zur Teilnahme am öffentlichen und kulturellen Leben und zur Übernahme von politischer und sozialer Verantwortung bereit sein.
+Lehrstoff:
+- 3. Klasse:
+Staat:
+Staatselemente, Aufgaben des Staates, Staats- und Regierungsformen.
+Völkerrecht:
+Internationale Beziehungen und Organisationen; Friedenssicherung.
+Österreichische Bundesverfassung:
+Leitende Grundsätze (demokratisches, republikanisches, bundesstaatliches und rechtsstaatliches Prinzip; Neutralität, umfassende Landesverteidigung; Umweltschutz, Menschenrechte). Gesetzgebung des Bundes und der Länder, Verwaltung (Aufbau, Körperschaften mit Selbstverwaltung). Österreich und Europa.
+Politische Willensbildung:
+Politische Parteien, Interessenvertretungen, Medien.
+Rechtsstruktur:
+Arten des Rechts, Auslegung, Zugang zum Recht.
+Gerichtsbarkeit (Instanzen, Gerichtsverfahren). Kontrolle der Staatsgewalt (Höchstgerichte, Volksanwaltschaft, Rechnungshof).
+Privatrecht:
+Personen-, Familien-, Erb-, Sachen-, Schuldrecht; Vertrags-,
+Schadenersatz-, Konsumentenschutzrecht.
+Arbeits- und Sozialrecht:
+Individuelles und kollektives Arbeitsrecht; Sozialversicherung.
+Grundzüge des Strafrechts.
+12. LEIBESÜBUNGEN
+Siehe Verordnung BGBl. Nr. 37/1989.
 - 13. FERTIGUNGSPLANUNG UND ARBEITSORGANISATION
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - Einblick in die Zusammenhänge der betrieblichen Aufgaben und die Tätigkeiten der Führungskräfte in der Bekleidungsindustrie erhalten;
+- - die unterschiedlichen Arbeitsverfahren und Methoden kennen, um die Fertigungs- und Arbeitsplanung durchführen zu können;
+- - Kenntnis über die Grundlagen der Methodenlehre des Arbeitsstudiums besitzen, um die Zusammenhänge einer menschengerechten Arbeitsgestaltung und einer wirtschaftlichen Betriebsführung zu begreifen;
+- - die wesentlichsten Bereiche der Datenermittlung kennen und anwenden können;
+- - computerunterstützte Arbeitsvorbereitung, Analyse und Synthese praxisbezogen anwenden können.
+Lehrstoff:
+- 2. Klasse:
+Lernen und Lerntechniken.
+Arbeitsstudium:
+Ziele und Grundlagen. Arbeitssystem, Arbeitsverfahren, Arbeitsmethode, Arbeitsleistung, IST-SOLL, Arbeitsteilung.
+Ergonomie:
+Leistung, Leistungsänderung, Formen der Arbeit, Belastung und Beanspruchung, Umwelteinflüsse.
+Betriebsorganisation:
+Planung und Steuerung, Auftrag, Erzeugnisgliederung, Fertigungs- und Arbeitsplan, Arbeitsverteilungsplan.
+Analyse:
+Daten- und Ablaufarten. Ablaufanalyse, Ist- und Sollzustand. Methoden und Technik der Systemgestaltung. Erzeugnisgliederung bei der Wertanalyse.
+Computerunterstützte Fertigungs- und Arbeitsplanung:
+Erstellen der erforderlichen Arbeitsunterlagen im Rahmen der Arbeitsvorbereitung (Arbeitsplanung und Arbeitsoptimierung).
+- 3. Klasse:
+Synthese:
+Zeiten und Zeitarten. Datenermittlung durch Zeitaufnahme. Leistungsgrad, Durchführung und Auswertung von Zeitaufnahmen. Verteilzeitaufnahme. Planzeiten. Multimomentaufnahme.
+Computerunterstützte Datenauswertung:
+Erfassen, Bearbeiten und Auswerten von Daten (Zeitaufnahme, Vorgabezeitermittlung, Verteilzeitermittlung, Multimomentauswertung).
 - 14. TEXTILTECHNOLOGIE
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - über die Verarbeitungs-, Trage- und Pflegeeigenschaften handelsüblicher Stoffe Bescheid wissen;
+- - Kenntnisse über Faserstoffaufbau und Faserstoffeigenschaften, Garneigenschaften und Eigenschaften textiler Flächen haben;
+- - die Herstellung textiler Zwischen- und Fertigprodukte beschreiben können;
+- - Veredlungen und deren Auswirkungen auf die Eigenschaften des Fertigproduktes unterscheiden können;
+- - sein Wissen über Systemvernetzungen zwischen Ökologie und Ökonomie umsetzen können.
+Lehrstoff:
+- 1. Klasse:
+Textile Fasern, textile Fäden und Fertigprodukte:
+Faserstoffaufbau natürlicher Faserstoffe unter Einbeziehung der daraus resultierenden Eigenschaften und möglicher Eigenschaftsveränderungen. Naturfasern.
+Material- und Stoffsammlung.
+- 2. Klasse:
+Wichtige Chemiefasern:
+Chemiefasern aus natürlichen und synthetischen Polymeren.
+Fasern aus dem High-Tech-Bereich.
+Textile Fäden:
+Prinzip des Spinnens; Spinnverfahren.
+Textile Flächen:
+Bindungen. Webvorbereitung; Weben. Fadenverbundstoffe.
+Faserverbundstoffe. Kombinierte Verbundstoffe.
+Material- und Stoffsammlung.
+- 3. Klasse:
+Veredlung:
+Vorbereitungsarbeiten. Farbgebung. Ausrüstung. Vollendungsarbeiten.
+Texitlkennzeichnung:
+Textilpflegekennzeichnung; Umweltproblematik.
+Qualitätsbestimmung:
+Faseruntersuchungen. Stoffuntersuchungen.
+Material- und Stoffsammlung.
 - 15. ENTWURF- UND MODEZEICHNEN
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - Linien, Formen und Details erfassen und proportionsgerecht darstellen können;
+- - die Farbenlehre praktisch anwenden können;
+- - Entwürfe auf ihre Durchführbarkeit beurteilen können;
+- - Werkzeichnungen erstellen können;
+- - Modebilder in verschiedenen Techniken ausführen können.
+Lehrstoff:
+- 1. Klasse:
+Farbenlehre:
+Farbkreis und Farbkompositionen.
+Naturstudien:
+Proportionslehre der menschlichen Figur; Faltenwurf und modische
+Details.
+Entwürfe und Werkzeichnungen für die Werkstätte.
+- 2. Klasse:
+Proportionsstudien für die Werkzeichnung; Detailskizzen. Entwürfe und Werkzeichnungen für die Werkstätte.
+- 3. Klasse:
+Figurales Zeichnen:
+Proportions- und Bewegungsstudien für die Modezeichnung. Entwürfe und Modezeichnungen nach Themenstellung.
+Entwürfe und Werkzeichnungen für die Projektwerkstätte.
 - 16. SCHNITTKONSTRUKTION, GRADIEREN UND MODELLGESTALTUNG MIT CAD
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - die Schnitterstellung und Schnittgestaltung für unterschiedliche Bekleidungsstücke erfassen;
+- - fähig sein, Entwürfe und Modebilder in Schnittbilder umzusetzen, um daraus Schnittschablonen entwickeln zu können;
+- - Verständnis für gute Linienführung und Proportionen bei der Gestaltung von Modellen entwickeln;
+- - Schnitte unter fertigungstechnischen und wirtschaftlichen Gesichtspunkten gestalten können;
+- - Schnitte konstruieren, modifizieren, gradieren und auswerten können;
+- - optimale Schnittlagenbilder erstellen können;
+- - serienreife Größensätze entwickeln können;
+- - die Anwendungsbereiche der CAD in die Praxis der Bekleidungswirtschaft umsetzen können;
+- - die Fachsprache beherrschen.
+Lehrstoff:
+- 1. Klasse:
+Maßnehmen:
+Maßtabellen. Merkmale von Körper- und Proportionsmaßen.
+Schnittkonstruktion:
+Rock-, Hemd-, Blusen- und/oder Kleidergrundschnitte.
+Ärmel- und Kragenformen.
+Modifizieren von Grundschnitten mit CAD-Unterstützung.
+- 2. Klasse:
+Schnittkonstruktion mit CAD-Unterstützung:
+Rock-, Hosen- und Kleiderschnitte.
+Ärmel- und Kragenformen.
+Schnittschablonen für Rock, Hose und Kleid.
+Größensatz und Schnittlagenbilder.
+Gradieren mit CAD-Unterstützung:
+Gradiertechnik.
+Gradieren von Grundformen.
+- 3. Klasse:
+Schnittkonstruktion mit CAD-Unterstützung:
+Schnitte für DOB und/oder HAKE.
+Modellschnitte, Schnittentwicklung und Schnittschablonen.
+Größensatz und Schnittlagebilder.
+Gradieren mit CAD-Unterstützung:
+Gradieren von Modellen für DOB und/oder HAKE.
+Schularbeiten:
+- 1. und 2. Klasse: vier ein- oder zweistündige Schularbeiten;
+- 3. Klasse: drei zwei- oder dreistündige Schularbeiten.
 - 17. TECHNOLOGIE DER BEKLEIDUNGSMASCHINEN
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - Grundkenntnisse über Maschinen- und Betriebseinrichtungen der Bekleidungswirtschaft haben;
+- - Kenntnisse über die Zuschneide- und Nähtechniken haben;
+- - einfache Nähstörungen erkennen und beheben können;
+- - die Rechtsvorschriften für Arbeitssicherheit und Unfallverhütung kennen.
+Lehrstoff:
+- 1. Klasse:
+Nähtechnik:
+Nähstich, Stichtypen.
+Betriebsmittel der Bekleidungswirtschaft:
+Zuschnitt, Einrichten, Nähen, Bügeln.
+Technologie der Nähmaschinen:
+Steppstichnähmaschinen, Kettenstichnähmaschinen.
+Aufbau, Funktion, Bedienung, Einsatz.
+Transporteinrichtungen.
+Spezialmaschinen der Stepp- und Kettenstichnähmaschinen.
+Maschinenantriebe und Automation.
+Technologie der Zuschneidemaschinen:
+Aufbau, Funktion, Bedienung, Einsatz.
+Technologie der Bügelmaschinen:
+Aufbau, Funktion, Bedienung, Einsatz.
+- 2. Klasse:
+Technologie der Nähmaschinen:
+Problemlösungen im Nähprozeß.
+Technologie der Zuschneidemaschinen:
+Einsatz von Zuschneideautomaten.
+Technologie der Bügel- und Fixiermaschinen:
+Bügel- und Fixierfaktoren.
+Arbeitssicherheit und Unfallverhütung.
 - 18. WERKSTÄTTE UND FERTIGUNGSTECHNIK
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - die Werkstücke sowohl in Einzel- als auch in industrieller Fertigung herstellen können;
+- - die richtige Wahl der Materialien für die Anfertigung von Kleidungsstücken treffen können;
+- - den Materialbedarf für die Werkstücke erstellen können;
+- - die erforderlichen Arbeitspapiere vorbereiten können;
+- - die Fertigungsmethoden bei technischen Detailarbeiten, Einzel- und industrieller Fertigung anwenden können;
+- - die hiezu erforderlichen Einrichtungen, Geräte und Maschinen zweckentsprechend und sicherheitsbewußt handhaben können;
+- - die Fachsprache beherrschen.
+Lehrstoff:
+- 1. Klasse:
+Methoden des Hand- und Maschinnähens und des Bügelns.
+Basis- und Methodentraining.
+Werkstücke aus leicht zu verarbeitenden Materialien in Einzel- und industrieller Fertigung:
+Arbeits- und Freizeitkleidung, Rock, Blusen und/oder Hemd.
+Detailarbeiten zu den genannten Werkstücken.
+Betriebsmitteleinsatz in der Fertigung:
+Doppelsteppstichnähmaschinen, Überwendlingsmaschinen, Wäscheknopflochautomat, Bügelanlagen und Zuschneidemaschinen.
+Fertigungstechnik:
+Verarbeitungstechnik der Werkstücke; technische Details.
+Arbeitsplanung und Qualitätsbestimmung, Arbeitssicherheit beim Einsatz der Betriebsmittel.
+- 2. Klasse:
+Werkstücke aus unterschiedlichen Materialien in Einzel- und industrieller Fertigung:
+Rocke, Kleid, Hose, modische Kombination; Herrenbekleidung. Technische Detailarbeiten zu den genannten Werkstücken.
+Betriebsmitteleinsatz in der Fertigung entsprechend den Verarbeitungstechniken.
+Fertigungstechnik:
+Verarbeitungstechnik der Werkstücke; technische Details.
+Materialbedarfs- und Arbeitsablaufplanung für die Werkstücke.
+Fixiertechniken.
+Kriterien der Qualitätskontrolle.
 ERWEITERUNGSBEREICH
-  - a) Ausbildungsschwerpunkte
+- a) Ausbildungsschwerpunkte
 BEKLEIDUNGSTECHNIK
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - Kleidungsstücke in industrieller Fertigung unter Anwendung zeitgemäßer Fertigungsverfahren und -methoden unter Berücksichtigung ergonomischer, technischer und wirtschaftlicher Erfordernisse herstellen können;
+- - Produktionsgestaltung von Modellentwurf, Materialauswahl über Grundschnitt und Modifikation, bis zur Produktionsreife durchführen können;
+- - die bekleidungstechnischen Produktionsmethoden an technischen Detailarbeiten, Modellstücken und Serienstücken verstehen und anwenden können;
+- - die hiezu erforderlichen Einrichtungen, Geräte und Maschinen rationell und sicherheitsbewußt handhaben können;
+- - die praktischen Kenntnisse an Maschinen, entsprechend ihrer Funktion, Einsetzbarkeit, Wirtschaftlichkeit und Arbeitssicherheit in der Bekleidungsfertigung anwenden können;
+- - die Fachsprache beherrschen;
+- - den Zusammenhang zwischen Auftragsbearbeitung und Produktionsplanung verstehen;
+- - nach technischen, wirtschaftlichen und ergonomischen Gesichtspunkten sowie nach zeitgemäßen Arbeitsmethoden planen können;
+- - Qualitätsanforderungen erstellen und nachvollziehen können.
+Lehrstoff:
+- 2. Klasse:
+Projektmanagement:
+Auftragsbearbeitung, Produktionsplanung und -steuerung mit EDV:
+Organisation von Stammdaten.
+Erstellen von Produktionspapieren.
+Schnittkonstruktion, Gradieren und Modellgestaltung mit CAD unter dem Aspekt der betrieblichen Umsetzbarkeit.
+- 3. Klasse:
+Projektmanagement:
+Auftragsbearbeitung, Produktionsplanung und Steuerung mit EDV:
+Bearbeiten von Aufträgen nach vorgegebenen Stammdaten. Erstellen von Produktionsunterlagen für Planung und Steuerung sowie für Materialdisposition und Logistik.
+Technologie der Bekleidungsmaschinen:
+Installierung und Einsatz von Zusatzgeräten im Nähprozeß.
+Automateneinsatz.
+Justier- und Umrüstarbeiten.
+Arbeitssicherheit und Unfallverhütung.
+Schnittkonstruktion, Gradieren und Modellgestaltung mit CAD:
+Erstellen von Modellschnitten; Schnittentwicklung und Herstellung von Schnittschablonen für die Projektwerkstätte unter dem Aspekt der betrieblichen Umsetzbarkeit.
+Kriterien der Qualitätssicherung.
+Projektwerkstätte:
+Werkstücke der DOB und HAKA in industrieller Fertigung unter
+Anwendung aktueller Arbeitstechniken und aller bekleidungs- und
+maschinentechnischen Grundlagen.
+Projekte:
+Durchführung von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
 MODEATELIER
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - in seiner zeichnerischen und kreativen Ausdrucksfähigkeit gefördert werden;
+- - seine modischen Ideen selbständig, zeitökonomisch und sorgfältig umsetzen können;
+- - Entwürfe, Modezeichnungen und Skizzen für die Einzelfertigung, typgerecht auf die Trägerin abgestimmt, entwerfen können;
+- - die Fähigkeit besitzen, dem Werkstück entsprechende Stoffqualitäten und Zugehörmaterialien auswählen zu können;
+- - zeitgemäße Fertigungsmethoden an technischen Details und Modellstücken anwenden können;
+- - die praktischen Kenntnisse an Maschinen, entsprechend ihrer Funktion, Einsetzbarkeit, Wirtschaftlichkeit und Arbeitssicherheit bei der Fertigung von Modellstücken anwenden können;
+- - über das zu fertigende Werkstück entsprechende Unterlagen für Materialbedarf, Fertigungsplanung und Kalkulation zielgerecht erstellen können;
+- - die Fachsprache beherrschen;
+- - Paßformfehler erkennen und beheben können.
+Lehrstoff:
+- 2. Klasse:
+Projektmanagement:
+Individuelle Entwürfe für Werkstücke in Einzelfertigung mit erhöhten kreativen und technischen Anforderungen. Erforderliche Schnitterstellung und Modellschnittgestaltung mit
+CAD.
+Technische Details des Projektwerkstückes.
+Materialbedarfsermittlung, Arbeitsablauferstellung.
+Präsentation des Projektwerkstückes.
+- 3. Klasse:
+Projektmanagement:
+Fertigungstechnik:
+Erkennen und Beheben von Paßformfehlern.
+Ergänzende Verarbeitungstechniken für schwierig zu verarbeitende
+Materialien.
+Einsatz der Betriebsmittel entsprechend den Verarbeitungstechniken.
+Materialbedarfsermittlung, Arbeitsablauferstellung.
+Schnittkonstruktion, Gradieren und Modellschnittgestaltung mit CAD:
+Schnitterstellung für die Projektwerkstätte.
+Entwurf- und Modezeichnen:
+Modezeichnungen für die Projektwerkstätte.
+Kreatives Gestalten von Einzel- und Gemeinschaftsprojekten.
+Projektwerkstätte:
+Damenoberbekleidung: Werkstücke in französischer und englischer Machart in Einzelfertigung nach eigenen Entwürfen aus anspruchvollen aktuellen Materialien unter Berücksichtigung spezifischer technischer Details.
+Herrenbekleidung in Einzelfertigung unter Berücksichtigung
+spezifischer technischer Details.
+Projekte:
+Durchführung von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
 MODEDESIGN
-siehe Anlage 1B.5.6
-  - b) Schulautonome Pflichtgegenstände
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - nach künstlerischen, technischen, wirtschaftlichen und ergonomischen Gesichtspunkten planen können;
+- - seine modischen Ideen im Entwurf von Modellwerkstücken und Kollektionen unter Anwendung seiner zeichnerischen und gestalterischen Fähigkeiten und zeitgemäßer Arbeitsmethoden umsetzen können;
+- - den Produktionsablauf von Modellentwurf, Materialauswahl über Grundschnitt und Modifikation bis zur Produktionsreife organisieren können;
+- - die hiezu erforderlichen Einrichtungen, Geräte und Maschinen entsprechend ihrer Funktion, Einsetzbarkeit, Wirtschaftlichkeit und Arbeitssicherheit handhaben können;
+- - die Fachsprache beherrschen;
+- - Qualitätsanforderungen erstellen und nachvollziehen können;
+- - fachspezifisch mit CAD arbeiten können;.
+- - Modepräsentationen vorbereiten und durchführen können.
+Lehrstoff:
+- 2. Klasse:
+Projektmanagement:
+Entwurf- und Modezeichnen:
+Kollektionserstellung unter dem Aspekt der betrieblichen
+Umsetzbarkeit.
+Schnittkonstruktion, Gradieren, Modellgestaltung mit CAD:
+Modifizieren von Grundformen.
+Modellieren.
+Modepräsentation:
+Präsentation von Kollektionen.
+Vorführtechnik.
+- 3. Klasse:
+Projektmanagement:
+Entwurf- und Modezeichnen:
+Kollektionserstellung unter dem Aspekt der betrieblichen
+Umsetzbarkeit.
+Schnittkonstruktion, Gradieren, Modellgestaltung mit CAD:
+Modellschnitte, Schablonenerstellung
+Modepräsentation:
+Präsentation von Kollektionen.
+Vorführtechnik.
+Gesamtplanung einer Kollektion oder eines Produktionsauftrages unter
+künstlerischen, technischen, wirtschaftlichen und ergonomischen
+Gesichtspunkten.
+Kriterien der Qualitätssicherung.
+Projektwerkstätte:
+Erstellen der erforderlichen Planungsunterlagen.
+Fertigung von Werkstücken (DOB und HAKA), vorwiegend als Kollektion, aber auch in industrieller Fertigung.
+Projekte:
+Erstellung einer Kollektion oder Durchführung von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+MODEMARKETING
+Bildungs- und Lehraufgabe:
+Englische Wirtschaftssprache:
+Der Schüler soll
+- - gehörte und gelesene Informationen aus dem beruflichen Bereich in der Fremdsprache verstehen, verarbeiten und anwenden können;
+- - die Fremdsprache in Berufssituationen aktiv in Wort und Schrift anwenden können;
+- - das nach einem gegebenen Kriterium Wesentliche eines berufsrelevanten fremdsprachigen Textes in deutscher Sprache wiedergeben und einen deutschsprachigen Text in der Fremdsprache zusammenfassen können;
+- - die für das Modemarketing erforderliche fremdsprachliche Kompetenz erwerben;
+- - einen Überblick über die politischen, wirtschaftlichen und sozialen Gegebenheiten der englischsprachigen Länder erlangen.
+In Englischer Wirtschaftssprache sind zwei einstündige Schularbeiten pro Lernjahr vorzusehen.
+Projektmanagement:
+Der Schüler soll
+- - verschiedene Marketingstrategien kennen und anwenden können;
+- - die Bedeutung der richtigen Sortimentsgestaltung und des Einkaufs für die erfolgreiche Betriebsführung kennen;
+- - die Organisation und Planung des Einkaufs in einem Bekleidungsbetrieb durchführen können;
+- - die Funktion von Logistik und Marketing und deren Aufgaben und Ziele in Betrieben der Bekleidungsbranche kennen;
+- - verschiedene Präsentationstechniken anwenden können;
+- - über Auswahl, Herstellung und Einsatz entsprechender Werbemittel Bescheid wissen;
+- - in der Lage sein, selbständig Ausstellungen, Messebeteiligungen und Modeschauen zu organisieren.
+Projektwerkstätte:
+Der Schüler soll
+- - nach wirtschaftlichen und ergonomischen Gesichtspunkten sowie nach zeitgemäßen Arbeitsmethoden planen können;
+- - Kleidungsstücke in industrieller Fertigung unter Anwendung zeitgemäßer Fertigungsverfahren und -methoden unter Berücksichtigung ergonomischer, technischer und wirtschaftlicher Erfordernisse herstellen können;
+- - die hiezu erforderlichen Einrichtungen, Geräte und Maschinen entsprechend ihrer Funktion, Einsetzbarkeit, Wirtschaftlichkeit und Arbeitssicherheit handhaben können;
+- - die Fachsprache beherrschen.
+Lehrstoff:
+- 2. Klasse:
+Englische Wirtschaftssprache:
+Mündliche und schriftliche Bearbeitung berufsbezogener Texte:
+Bericht und Zusammenfassung.
+Situative Sprachbeherrschung (berufsrelevante Gesprächsmodelle). Übertragung von berufsbezogenen Texten aus der und in die Fremdsprache unter Beachtung der betrieblichen Verwertbarkeit.
+Projektmanagement:
+Marketing:
+Gesellschaftliche Grundlagen und Umfeld des Marketing.
+Ablauf marktwirtschaftlicher Vorgänge.
+Standortwahl.
+Beschaffungspolitik der Bekleidungsbranche:
+Festlegung des Beschaffungsprogramms.
+Preisbildung, Vertragsbedingungen.
+Beschaffungsmethoden und -organisation.
+Wahl der Bestellmengen und -termine.
+Logistik der Lagerhaltung. Ermittlung der wichtigsten
+Lagerkennzahlen.
+Besonderheiten der Beschaffungspolitik im Modehandel
+(Beschaffungsquellen, Sortimentsplanung).
+Innerbetriebliche Logistik:
+Fertigungsstruktur; Auslastungsplanung; Qualitätssicherung.
+Modepräsentation:
+Gestaltung von Accessoires.
+Arrangieren von Vitrinen, Schaufenstern, Ausstellungen,
+Verkaufsräumen.
+Vorführtechnik.
+- 3. Klasse:
+Englische Wirtschaftssprache:
+Mündliche und schriftliche Bearbeitung berufsbezogener Texte:
+Exzerpt und Verarbeitung für betriebsbedingte Erfordernisse. Situative Sprachbeherrschung (anspruchsvollere berufsrelevante Gesprächsmodelle).
+Übertragung von schwierigeren berufsbezogenen Texten aus der und in die Fremdsprache unter Beachtung der betrieblichen Verwertbarkeit.
+Projektmanagement:
+Marketing:
+Absatzpolitik der Bekleidungsbranche:
+Marktforschung und Analyse von Modetrends.
+Absatzplanung (Ziele und Strategien).
+Produktentwicklung, Kollektionserstellung.
+Preispolitik, Vertragsbedingungen.
+Absatzwege.
+Neue Wege des Marketing (zB Franchising).
+Planung und Gestaltung der Werbung.
+Verkaufsförderung.
+Organisation des Außendienstes.
+Umgang mit Kunden, Verkaufsgespräch.
+EDV-unterstützter Einsatz absatzpolitische Instrumente:
+Fallstudien, Planspiele.
+Einsatz der EDV im Marketing: Graphiken, Tabellenkalkulation,
+Desktop-Publishing.
+Modepräsentation:
+Produktpräsentation.
+Moderation.
+Organisation von Veranstaltungen.
+Produktionsplanung mit EDV:
+Erstellen der erforderlichen Produktionspapiere mit EDV (Arbeitsplan, Arbeitsverteilungsplan, Maschinenplan, Qualitätsanforderung, Materialstückliste usw.)
+Projektwerkstätte:
+Werkstücke der Damenoberbekleidung in industrieller und/oder Einzelfertigung unter Anwendung aktueller Arbeitstechniken und aller bekleidungs- und maschinentechnischer Grundlagen.
+Projekte:
+Durchführung von Veranstaltungen aus dem Bereich der Modepräsentation oder von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+- b) Schulautonome Pflichtgegenstände
+Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
+Folgende Varianten können vorgesehen werden:
+- 1. die Erhöhung des Stundenausmaßes eines oder zweier Pflichtgegenstände um insgesamt zwei Wochenstunden je Klasse oder
+- 2. ein oder zwei Seminare mit insgesamt zwei Wochenstunden je Klasse oder
+- 3. ein Seminar mit einer Wochenstunde und die Erhöhung des Stundenausmaßes eines Pflichtgegenstandes um eine Wochenstunde je Klasse.
 PFLICHTGEGENSTÄNDE MIT ERHÖHTEM STUNDENAUSMASS
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll im jeweiligen Pflichtgegenstand vertiefte und/oder erweiterte Kenntnisse und Fertigkeiten erwerben.
+Didaktische Grundsätze:
+Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden
+Formen geführt werden:
+- 1. durch Erhöhung der Wochenstundenanzahl in jenen Klassen, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
+- 2. durch Fortführung des Pflichtgegenstandes in einer oder mehreren Klassen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
+Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
+Soferne in der Bildungs- und Lehraufgabe oder im Lehrstoff Zusätze festgelegt werden, sind diese mit den entsprechenden Bestimmungen des jeweiligen Pflichtgegenstandes sorgfältig abzustimmen. Es ist darauf zu achten, daß im Lehrstoff der einzelnen Klassen auch im Hinblick auf die übrigen Pflichtgegenstände keine Überschneidungen auftreten.
+Ein Pflichtgegenstand mit erhöhtem Stundenausmaß ist als Einheit auch im Sinne der Leistungsfeststellung und -beurteilung anzusehen.
 SEMINARE
-siehe Anlage 1B.5.6
-B) Pflichtpraktikum
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der Schüler soll sich zusätzlich zu den im Kernbereich und im Ausbildungsschwerpunkt erworbenen Haltungen, Kenntnissen und Fertigkeiten in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten durch Entwicklung seines kreativen und kommunikativen Potentials kulturelle, ökologische, wirtschaftliche und soziale Kompetenzen und Einstellungen erschließen, vor allem solche, die nach Abschluß der Schule in seinem Berufs- und Lebenskreis voraussichtlich von besonderer Bedeutung sind und unmittelbar verwertet werden können.
+Lehrstoff:
+Inhalte, die nicht durch eine Ergänzung oder Vertiefung bereits im Lehrplan enthaltener Pflichtgegenstände vermittelt werden können.
+Fremdsprachenseminar:
+Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
+wie im Fremdsprachenunterricht des Kernbereichs.
+Betriebsorganisatorisches Seminar:
+Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
+Allgemeinbildendes Seminar:
+Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit
+berufsrelevante Aspekte einzubeziehen sind.
+Fachtheoretisches Seminar:
+Inhalte, die die berufsbezogene Bildung im Theoriebereich
+erweitern; auf die Anwendungsorientiertheit ist besonders Bedacht zu
+nehmen.
+Praxisseminar:
+Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen, die in einem deutlich erkennbaren Ausmaß integriert zu vermitteln sind.
+Didaktische Grundsätze:
+Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfaßte Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, daß diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
+Das gewählte Seminar ist in der Bildungs- und Lehraufgabe und im Lehrstoff im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
+Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
+Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülerjahrgänge kann rasch erfolgen, ein Seminar kann aber auch über mehrere Klassen beibehalten werden.
+Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit Mitschülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zuläßt, ist auch hier Projektunterricht zu empfehlen.
+In Fremdsprachenseminaren sind zwei einstündige Schularbeiten pro Lernjahr vorzusehen.
+B. Pflichtpraktikum
+Bildungs- und Lehraufgabe:
+Der Schüler soll
+- - ergänzend zu den Kenntnissen und Fertigkeiten, die durch die facheinschlägigen Unterrichtsgegenstände vermittelt werden, in einem Betrieb der Bekleidungswirtschaft jene Gewandtheit der Berufsausübung erlangen, die den Anforderungen des jeweiligen Berufsfeldes an Absolventen der Schulart entspricht;
+- - die in der Schule erworbenen Sachkompetenzen in der Berufsrealität umsetzen können;
+- - einen umfassenden Einblick in die Organisation von Betrieben gewinnen;
+- - über Pflichten und Rechte eines Arbeitnehmers Bescheid wissen und die unmittelbare berufliche Situation daraufhin überprüfen können;
+- - sich Vorgesetzten und Mitarbeitern gegenüber freundlich, korrekt, selbstsicher und effizient verhalten können;
+- - aus der Zusammenschau der Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Arbeitsleben insgesamt und zum konkreten beruflichen Umfeld im besonderen gewinnen.
+Zeitlicher und sachlicher Rahmen:
+Grundsätzlich zwischen der 2. und 3. Klasse im Ausmaß von 4 Wochen in Betrieben der Bekleidungswirtschaft in Akkordanz zu den vor dem Praktikum unterrichteten Sachgebieten.
+In begründeten Fällen ist im Rahmen der Gesamtpraktikumsdauer auch ein Praktikum in den Ferien während des Unterrichtsjahres zulässig.
+Didaktische Grundsätze:
+Das Pflichtpraktikum soll auf Grund einer möglichst präzise gefaßten Vereinbarung zwischen einem dem Bildungsziel der Schulart entsprechenden, facheinschlägigen Betrieb und dem Schüler bzw. seinen Erziehungsberechtigten abgeleistet werden.
+Die Schule soll Hilfestellung für das Auffinden geeigneter Praxisstellen bieten; sie ist jedoch nicht dafür verantwortlich, daß solche in ausreichender Zahl zur Verfügung stehen.
+Die Schule soll darauf hinwirken, daß beim Abschluß von Praktikumsverträgen die relevanten arbeits- und sozialrechtlichen Bestimmungen eingehalten werden. In der Regel sind Praktikantenverhältnisse mit Arbeitsverträgen, die nach den Vereinbarungen zwischen den Sozialpartnern gestaltet sind, abzusichern.
+Die Praktikanten sollen von der Schule veranlaßt werden, in geeigneter Weise Aufzeichnungen über ihre Tätigkeit zu führen, die in den facheinschlägigen Unterrichtsgegenständen des folgenden Schuljahres ausgewertet werden können.
+Die Schüler sind vor dem Beginn des Praktikums über ihre Rechte und Pflichten als Praktikanten und auch darüber zu informieren, welche Schritte sie bei gravierenden Problemen während des Praktikums setzen sollen.
+Es empfiehlt sich andererseits auch für die Schule, mit den Betrieben, an denen die Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
+Praktika können im Inland und auch im Ausland durchgeführt werden; bei Auslandspraktika obliegt es der Schule, die Schüler auf die damit verbundenen Besonderheiten hinzuweisen. Die Eignung von Praxisstellen im Ausland ist mit geeigneten Unterlagen glaubhaft zu machen.
+Die sachkundige und vertrauensfördernde Beratung der Schüler durch den Direktor, den Fachvorstand und die Lehrer der Schule ist gerade im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung dafür, daß dieses für die Schüler zu einem positiven Erlebnis wird und sie dazu veranlaßt, sich dem Berufsfeld auch nach Abschluß der Schule innerlich verbunden zu fühlen.
 C. Freigegenstände und Unverbindliche Übungen
-siehe Anlage 1B.5.6
+- a) Im schulautonomen Bereich:
+Bildungs- und Lehraufgabe:
+Freigegenstände und unverbindliche Übungen können bestehende Pflichtgegenstände ergänzen oder Inhalte anderer, mit dem allgemeinen Bildungsziel in Einklang stehender Fachgebiete vermitteln. Als Bezeichnung ist der Name des entsprechenden Pflichtgegenstandes im Kernbereich oder Ausbildungsschwerpunkt oder des entsprechenden Seminars zu wählen. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist gegebenenfalls eine Zusatzbezeichnung festzulegen, die den konkreten Lehrinhalt angibt. Im übrigen gelten die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß.
+Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich. Dem thematischen Schwerpunkt entsprechend kann die klassen-, schulstufen- und schulartenübergreifende Führung sinnvoll sein.
+- b) Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+**Unverbindliche Übung**
+SPIELMUSIK
+Bildungs- und Lehraufgabe, Lehrstoff:
+- 1. bis 3. Klasse:
+Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik” (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
+Gelegentliche Zusammenarbeit mit dem Schulchor. Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Orchesteraufgaben für die Schülergottesdienste.
+**Unverbindliche Übung**
+CHORGESANG
+Bildungs- und Lehraufgabe, Lehrstoff,
+- 1. bis 3. Klasse:
+Singen geeigneter Chorsätze aus folgenden Gebieten:
+Österreichisches und ausländisches Volkslied, Jugendlied, Kanon, Gregorianik und mehrstimmige originale Chormusik aus allen Epochen.
+Fallweise Einbeziehung von Instrumenten, nach Möglichkeit auch der gesamten Spielmusikgruppe der Schule.
+Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Aufgaben eines Kirchenchores für die Schülergottesdienste.
 D. Förderunterricht
-siehe Anlage 1B.5.6
+Bildungs- und Lehraufgabe:
+Der vorübergehend von einem Leistungsabfall betroffene, grundsätzlich geeignete und leistungswillige Schüler soll jene Kenntnisse und Fertigkeiten aufweisen, die ihm die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Pflichtgegenstandes ermöglichen.
+Lehrstoff:
+Wie in der jeweiligen Klasse des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
+Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
+Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 1c
 <!-- {"label":"Anl. 1c","id":"NOR40041698","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
@@ -1232,7 +1823,7 @@ D. FÖRDERUNTERRICHT
 Siehe Anlage 1C.
 
 ## Anl. 1d
-<!-- {"label":"Anl. 1d","id":"NOR40041988","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 1d","id":"NOR40054575","since":"2004-07-13","amended_by":"BGBl. II Nr. 283/2004"} -->
 
 Anlage 1D
 -------------
@@ -1353,7 +1944,7 @@ Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug geg
 Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 - a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 157/1987.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
 - b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 515/1991.
 - c) Altkatholischer Religionsunterricht
@@ -2232,7 +2823,7 @@ Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist e
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 1e
-<!-- {"label":"Anl. 1e","id":"NOR40041991","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Anl. 1e","id":"NOR40054577","since":"2004-07-13","amended_by":"BGBl. II Nr. 283/2004"} -->
 
 Anlage 1E
 --------------
@@ -2345,7 +2936,7 @@ Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug geg
 Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 - a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 157/1987.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
 - b) Evangelischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. Nr. 515/1991.
 - c) Altkatholischer Religionsunterricht

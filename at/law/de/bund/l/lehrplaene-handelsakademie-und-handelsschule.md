@@ -3869,7 +3869,7 @@ D. FÖRDERUNTERRICHT
 Wie im Lehrplan des Kollegs an Handelsakademien (A4).
 
 ## Anl. 2/01
-<!-- {"label":"Anl. 2/01","id":"NOR40042042","since":"2003-09-01","amended_by":"BGBl. II Nr. 315/2003"} -->
+<!-- {"label":"Anl. 2/01","id":"NOR40054620","since":"2004-07-13","amended_by":"BGBl. II Nr. 283/2004"} -->
 
 Anlage B1
 LEHRPLAN DER HANDELSSCHULE
@@ -4078,7 +4078,7 @@ Im Fachbereich (schulautonomer Bereich 12.) sind die Wochenstunden in dem in der
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
   - 1. Katholischer Religionsunterricht
-Siehe BGBl. Nr. 157/1987.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
   - 2. Evangelischer Religionsunterricht
 Siehe BGBl. Nr. 515/1991.
   - 3. Altkatholischer Religionsunterricht
