@@ -2007,6 +2007,26 @@ gemäß BGBl. II Nr. 431/1997 für 1998: 1 933 S
 gemäß BGBl. II Nr. 455/1998 für 1999: 1 968 S
 gemäß BGBl. II Nr. 513/1999 für 2000: 2 007 S)
 
+## § 141
+<!-- {"label":"§ 141","id":"NOR40006192","since":"2000-01-01","amended_by":"BGBl. I Nr. 1/2000"} -->
+
+**Richtsätze**
+§ 141. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
+- a) für Pensionsberechtigte aus eigener Pensionsversicherung,
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 11 859 S,
+  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 8 312 S,
+- b) für Pensionsberechtigte auf Witwen(Witwer)pension 8 312 S,
+- c) für Pensionsberechtigte auf Waisenpension:
+  - aa) bis zur Vollendung des 24. Lebensjahres 3 104 S,
+falls beide Elternteile verstorben sind 4 661 S,
+  - bb) nach Vollendung des 24. Lebensjahres 5 516 S,
+falls beide Elternteile verstorben sind 8 312 S.
+Der Richtsatz nach lit. a erhöht sich um 885 S für jedes Kind (§ 119), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+(2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, die unter Bedachtnahme auf § 47 mit dem Anpassungsfaktor (§ 45) vervielfachten Beträge.
+(3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
+(4) Haben beide Ehegatten Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 413/1996)
+
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40006193","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
 
