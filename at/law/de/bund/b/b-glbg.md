@@ -541,3 +541,10 @@ Berichtswesen
 Inkrafttreten
 § 54. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
 (2) Dieses Bundesgesetz ist auf Sachverhalte anzuwenden, die nach dem der Kundmachung im Bundesgesetzblatt folgenden Tag verwirklicht wurden.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12106983","since":"1993-02-13"} -->
+
+Vollziehung
+§ 55. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit im folgenden nicht anderes bestimmt ist, die Bundesregierung betraut.
+(2) Die Vollziehung des § 45 obliegt den Ländern.
