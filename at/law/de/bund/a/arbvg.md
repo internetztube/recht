@@ -1145,7 +1145,7 @@ Anfechtung von Kündigungen
   - e) wegen seiner Bewerbung um eine Mitgliedschaft zum Betriebsrat oder wegen einer früheren Tätigkeit im Betriebsrat;
   - f) wegen seiner Tätigkeit als Mitglied der Schlichtungsstelle;
   - g) wegen seiner Tätigkeit als Sicherheitsvertrauensperson, Sicherheitsfachkraft oder Arbeitsmediziner oder als Fach- oder Hilfspersonal von Sicherheitsfachkräften oder Arbeitsmedizinern;
-  - h) wegen der bevorstehenden Einberufung des Arbeitnehmers zum Präsenzdienst (§ 11 Arbeitsplatzsicherungsgesetz, BGBl. Nr. 154/1956);
+  - h) wegen der bevorstehenden Einberufung des Arbeitnehmers zum Präsenzdienst (§ 12 Arbeitsplatzsicherungsgesetz 1991, BGBl. Nr. 683);
   - i) wegen der offenbar nicht unberechtigten Geltendmachung vom Arbeitgeber in Frage gestellter Ansprüche aus dem Arbeitsverhältnis durch den Arbeitnehmer;
   - j) wegen seiner Tätigkeit als Sprecher gemäß § 177 Abs. 1
 erfolgt ist oder
