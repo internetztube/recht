@@ -657,7 +657,7 @@ S. 415/1944.
 - 3. Die durch Bescheid des Bundesministers für Arbeit, Gesundheit und Soziales gemäß § 17 Abs. 4 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 zugelassenen Nachweise gelten als geeigneter Nachweis im Sinne des § 17 Abs. 4. Eine Übermittlung an das Arbeitsinspektorat gemäß § 17 Abs. 4 vierter Satz kann entfallen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40022276","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 33","id":"NOR40026156","since":"2001-12-29","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 Inkrafttreten und Vollziehung
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
@@ -673,6 +673,7 @@ Inkrafttreten und Vollziehung
 (1j) § 9 Abs. 2, 3 und 5, § 19a, § 20 Abs. 1, § 27 Abs. 4 und § 28 Abs. 1 Z 1 bis 8, in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1999 treten mit 1. Jänner 2000 in Kraft.
 (1k) § 1 Abs. 2 Z 5 und § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2000 treten mit 1. Juli 2000 in Kraft.
 (1l) § 28 Abs. 1 bis 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
+(1m) § 1 Abs. 2 Z 5 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 46/1997)
 (4) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
