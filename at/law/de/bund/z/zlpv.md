@@ -193,6 +193,18 @@ Bordtechniker und Bordnavigatoren.
 (3) Wird die geforderte Sehschärfe nur durch Korrekturgläser erreicht, so ist der Zivilluftfahrer oder Flugschüler verpflichtet, bei der Ausübung seiner Berechtigungen entsprechende Korrekturgläser zu tragen und Ersatzkorrekturgläser mitzuführen.
 (4) Das Bundesamt für Zivilluftfahrt hat mit Zustimmung des Bundesministeriums für Gesundheit und Umweltschutz nach den im § 6 Abs. 2 angeführten Grundsätzen die Anforderungen an die Tauglichkeit festzusetzen, denen Bewerber um eine bestimmte Sonderberechtigung (§ 112) entsprechen müssen.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12146359","since":"1992-05-01","amended_by":"BGBl. Nr. 227/1992"} -->
+
+§ 9. Fliegerärztliche Sachverständige.
+(1) Über die Tauglichkeit von Zivilluftfahrern und Flugschülern hat das Bundesamt für Zivilluftfahrt ein fliegerärztliches Sachverständigengutachten einzuholen.
+(2) Als fliegerärztliche Sachverständige sind unbeschadet der Bestimmungen des § 52 Abs. 1 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG vom Bundesamt für Zivilluftfahrt Personen zu bestellen, die in Österreich zur selbständigen Ausübung des ärztlichen Berufes berechtigt sind und über Kenntnisse und Erfahrungen auf dem Gebiet der Luftfahrtmedizin verfügen. Die erforderlichen luftfahrtmedizinischen Kenntnisse sind in der Regel durch den erfolgreichen Abschluß eines entsprechenden Ausbildungslehrganges nachzuweisen.
+(3) Das Bundesamt für Zivilluftfahrt hat eine Liste der fliegerärztlichen Sachverständigen zu führen.
+(4) Fliegerärztliche Sachverständige sind vom Bundesamt für Zivilluftfahrt ihres Amtes zu entheben,
+- a) wenn sie ihre Amtspflichten in schwerwiegender Weise verletzten, oder
+- b) wenn eine der Voraussetzungen für die Bestellung nicht mehr gegeben ist oder im Zeitpunkt der Bestellung nicht gegeben war und dieser Mangel noch fortdauert, oder
+- c) wenn sie innerhalb von drei Jahren nicht mindestens einmal an einem die Luftfahrtmedizin zum Gegenstand habenden Kurs, Seminar oder einer sonstigen einschlägigen Veranstaltung im Inland oder im Ausland teilgenommen haben. Der Nachweis über die erfolgreiche Teilnahme ist dem Bundesamt für Zivilluftfahrt zu erbringen.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12146360","since":"1979-01-01","amended_by":"BGBl. Nr. 549/1978"} -->
 
