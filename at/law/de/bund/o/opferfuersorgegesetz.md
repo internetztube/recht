@@ -18,6 +18,14 @@ language_status: "official"
 **Begünstigungen auf dem Gebiete der Unfall- und Rentenversicherung.**
 § 5. Inhabern einer Amtsbescheinigung oder eines Opferausweises werden besondere Begünstigungen auf dem Gebiete der Unfall- und Rentenversicherung nach Maßgabe der einschlägigen Sozialversicherungsvorschriften gewährt.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12092774","since":"1971-01-01","amended_by":"BGBl. Nr. 352/1970"} -->
+
+**Begünstigungen auf dem Gebiet der Steuer- und Gebührenpflicht.**
+§ 9. (1) Den Inhabern von Amtsbescheinigungen und Opferausweisen ist bei der Ermittlung der Einkommensteuer (Lohnsteuer) über Antrag der Abzug eines besonderen Betrages vom Einkommen (Arbeitslohn) zu gewähren. Die Höhe dieses Betrages wird im Einkommensteuergesetz bestimmt.
+(2) Für Zwecke des Steuerabzuges vom Arbeitslohn ist den Inhabern von Amtsbescheinigungen und Opferausweisen der besondere Freibetrag auf der Lohnsteuerkarte einzutragen. Steht der Arbeitnehmer in zwei oder mehreren Dienstverhältnissen, dann gebührt der Freibetrag nur einmal.
+(3) Inwieweit den Inhabern von Amtsbescheinigungen und Opferausweisen weitere steuer- und gebührenrechtliche Begünstigungen zustehen, wird durch die Steuer- und Gebührenvorschriften geregelt.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12092775","since":"1947-09-02"} -->
 
