@@ -50,6 +50,12 @@ language_status: "official"
 § 6. (1) Als Vereinbarung im Sinne des § 5, Absatz 1, gelten auch Verträge, die zwischen Berufsvereinigungen der Dienstnehmer und einem oder mehreren Dienstgebern oder Berufsvereinigungen der letzteren schriftlich abgeschlossen wurden und die gegenseitigen, aus dem Dienstverhältnis entspringenden Rechte und Pflichten oder sonstige Angelegenheiten regeln, die für das Dienstverhältnis von Bedeutung sind (Kollektivverträge); Sondervereinbarungen zwischen Dienstgebern und Dienstnehmern, für die der Kollektivvertrag Geltung hat, sind nur dann gültig, wenn sie Gegenstände betreffen, die im Kollektivvertrage keine Regelung erfahren haben oder wenn sie dem Dienstnehmer günstiger sind.
 (2) Zum Zwecke der Übersicht über die Arbeitsverhältnisse in der Land- und Forstwirtschaft können die einen Kollektivvertrag schließenden Parteien durch Verordnung des Bundesministeriums für Land- und Forstwirtschaft verpflichtet werden, beglaubigte Gleichschriften des Vertrages den in der Verordnung zu bestimmenden Stellen vorzulegen. Zuwiderhandlungen gegen die Vorschriften der zu erlassenden Verordnung können von den politischen Bezirksbehörden mit Geldstrafen bis zu 100.000 K geahndet werden.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12092510","since":"1994-01-01","amended_by":"BGBl. Nr. 459/1993"} -->
+
+**Schriftliche Aufzeichnung des Dienstvertrages.**
+§ 7. Dem Dienstnehmer ist bei Abschluß des Dienstvertrages vom Dienstgeber eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Dienstvertrag auszuhändigen, auf die die Vorschriften des § 2 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, in der jeweils geltenden Fassung anzuwenden sind.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12092511","since":"1975-08-01","amended_by":"BGBl. Nr. 418/1975"} -->
 
