@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Kranken-, Unfall- und Pensionsversicherung einiger Gruppen im Inland freiberuflich selbständig Erwerbstätiger nach Maßgabe der folgenden Bestimmungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40026649","since":"2000-01-01","amended_by":"BGBl. I Nr. 5/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40028423","since":"2002-01-01","amended_by":"BGBl. I Nr. 5/2002"} -->
 
 **Pflichtversicherung**
 § 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
@@ -112,10 +112,10 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 - 2. des § 117 des Gewerblichen Sozialversicherungsgesetzes ist der Beitragssatz nach § 8 dieses Bundesgesetzes heranzuziehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12116140","since":"2000-01-01","amended_by":"BGBl. I Nr. 141/1998"} -->
+<!-- {"label":"§ 12","id":"NOR40021899","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
 **Ermittlung der Bemessungsgrundlage aus den Beitragsgrundlagen**
-§ 12. (1) Bei Anwendung des § 127c GSVG ist als Beitragsgrundlage für Beitragszeiten nach § 20, sofern sich aus Abs. 2 nichts anderes ergibt, bei Männern der Betrag von 13 450 S, bei Frauen der Betrag von 9 415 S heranzuziehen. Diese Beträge sind mit dem jeweils für das Jahr 1979 festgestellten Aufwertungsfaktor (§ 47 des Gewerblichen Sozialversicherungsgesetzes) aufzuwerten.
+§ 12. (1) Bei Anwendung des § 127c GSVG ist als Beitragsgrundlage für Beitragszeiten nach § 20, sofern sich aus Abs. 2 nichts anderes ergibt, bei Männern der Betrag von 977,45 Euro, bei Frauen der Betrag von 684,21 Euro heranzuziehen. Diese Beträge sind mit dem jeweils für das Jahr 1979 festgestellten Aufwertungsfaktor (§ 47 des Gewerblichen Sozialversicherungsgesetzes) aufzuwerten.
 (2) Wurden jedoch die monatlichen Beiträge gemäß § 20 Abs. 9 herabgesetzt, gilt als der für die Ermittlung der Bemessungsgrundlage heranzuziehende Betrag nur jener Teil des Betrages nach Abs. 1, der dem Ausmaß des herabgesetzten Beitrages verhältnismäßig entspricht.
 
 ## § 15
@@ -147,7 +147,7 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 § 19. Zur Feststellung der Beitragsgrundlagen in der Kranken- und Pensionsversicherung nach diesem Bundesgesetz bei Beginn der Versicherung und in den folgenden zwei Kalenderjahren ist § 25 des Gewerblichen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß den Einkünften aus einer die Pflichtversicherung begründenden Erwerbstätigkeit die Einkünfte gleichzuhalten sind, die aus der Erwerbstätigkeit erzielt wurden, die bei früherem Wirksamkeitsbeginn der Bestimmungen über die Pflichtversicherung diese begründet hätte.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12098456","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 20","id":"NOR40021900","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
 **Nachträglicher Einkauf von Versicherungszeiten**
 § 20. (1) Personen, die im Zeitpunkt des Inkrafttretens einer Verordnung nach § 2 Abs. 2 die Voraussetzungen für den Eintritt der Pflichtversicherung in der Pensionsversicherung erfüllen, können auf Antrag nach Maßgabe der Bestimmungen der Abs. 2 bis 13 für die nach dem 31. Dezember 1957 und vor dem Zeitpunkt ihrer Einbeziehung gelegenen Zeiten durch Entrichtung von Beiträgen für den eigenen Versicherungsverlauf wirksame Versicherungszeiten einkaufen. Auf Antrag des Versicherten ist der Einkauf auch auf sämtliche vor dem 1. Jänner 1958 gelegenen Zeiten einer freiberuflichen selbständigen Erwerbstätigkeit zu erstrecken, die bei früherem Wirksamkeitsbeginn der Verordnung nach § 2 Abs. 2 die Pflichtversicherung in der Pensionsversicherung nach § 2 begründet hätten. Die so erworbenen Versicherungsmonate sind Beitragsmonate der freiwilligen Versicherung. Ausgeschlossen sind Personen, die im Zeitpunkt der Antragstellung
@@ -157,7 +157,7 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 (2) Die Entrichtung von Beiträgen ist nur für die Gesamtzahl der vollen Kalendermonate solcher nach Abs. 1 in Betracht kommenden Zeiten zulässig, die nicht schon als Versicherungsmonate aus einer gesetzlichen Pensionsversicherung gelten und nach dem Kalenderjahr liegen, in dem der Antragsteller das 15. Lebensjahr vollendet hat.
 (3) Der Antrag ist längstens innerhalb von zwei Jahren nach dem Zeitpunkt der Einbeziehung bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft einzubringen, die auch zur Durchführung des Einkaufes zuständig ist.
 (4) Verstirbt der Antragsteller vor der rechtskräftigen Entscheidung über seinen Antrag, so sind die im § 408 des Allgemeinen Sozialversicherungsgesetzes genannten Personen zur Fortsetzung des Verfahrens berechtigt.
-(5) Für jeden einzukaufenden Versicherungsmonat ist für Männer ein Betrag von 1 177 S, für Frauen ein Betrag von 824 S zu entrichten.
+(5) Für jeden einzukaufenden Versicherungsmonat ist für Männer ein Betrag von 85,54 Euro, für Frauen ein Betrag von 59,88 Euro zu entrichten.
 (6) Die Entrichtung hat in einem Betrag innerhalb von sechs Monaten ab der Rechtskraft des Bescheides über die Bewilligung des Einkaufes von Versicherungszeiten zu erfolgen. Wenn dem Antragsteller die Zahlung in einem Betrag nach seiner wirtschaftlichen Lage nicht zugemutet werden kann, hat der Versicherungsträger Teilzahlungen, und zwar höchstens 60 aufeinanderfolgende Monatsraten, beginnend mit dem Kalendermonat, das der Zustellung des die Ratenzahlung bewilligenden Bescheides folgt, zuzulassen. Die Teilzahlungen sind jeweils am 20. des betreffenden Kalendermonates fällig.
 (7) Die Versicherungszeiten gelten erst in dem Zeitpunkt als erworben, in dem der zu entrichtende Beitrag (der letzte Teilzahlungsbetrag) beim Versicherungsträger eingelangt ist. Der Versicherungsträger hat einen in diesem Zeitpunkt bereits bestehenden Leistungsanspruch unter Berücksichtigung der durch den Einkauf erworbenen Versicherungszeiten mit Wirksamkeit ab dem dem Einlangen des Beitrages (des letzten Teilzahlungsbetrages) folgenden Monatsersten neu festzustellen.
 (8) Beiträge, die nach dem 31. Dezember 1979 entrichtet werden, erhöhen sich in jedem Kalenderjahr um 8,5 v. H. Dies gilt nicht für Beiträge, deren Entrichtung erfolgt:
