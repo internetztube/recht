@@ -1861,7 +1861,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 <!-- {"label":"§ 131","id":"NOR40012012","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Vorzeitige Alterspension bei langer Versicherungsdauer**
-§ 131. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
+§ 131. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
 - 1. die Wartezeit (§ 120) erfüllt ist,
   - 2. a) am Stichtag 450 für die Bemessung der Leistung zu berücksichtigende Versicherungsmonate oder
   - b) 420 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben sind,
@@ -1879,7 +1879,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 <!-- {"label":"§ 131a","id":"NOR40012015","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Vorzeitige Alterspension bei Arbeitslosigkeit**
-§ 131a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
+§ 131a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
 - 1. die Wartezeit (§ 120) erfüllt ist,
 - 2. am Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben sind; hat der (die) Versicherte mindestens 120 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben, so werden auch Ersatzmonate gemäß § 116a dieses Bundesgesetzes, gemäß §§ 227a und 228a des Allgemeinen Sozialversicherungsgesetzes und gemäß § 107a des Bauern-Sozialversicherungsgesetzes berücksichtigt, und
 - 3. der (die) Versicherte am Stichtag (§ 113 Abs. 2) die Voraussetzung des § 131 Abs. 1 Z 4 erfüllt und innerhalb der letzten fünfzehn Monate vor dem Stichtag (§ 113 Abs. 2) mindestens 52 Wochen wegen Arbeitslosigkeit eine Geldleistung aus der Arbeitslosenversicherung bezogen hat,
@@ -1901,9 +1901,9 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 <!-- {"label":"§ 131b","id":"NOR40012018","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Gleitpension**
-§ 131b. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
+§ 131b. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
   - 1. a) die Voraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden unselbständigen Erwerbstätigkeit am Stichtag – erfüllt sind oder
-  - b) die Wartezeit (§ 120) erfüllt ist, am Stichtag mindestens 300 Versicherungsmonate erworben sind, innerhalb der letzten 180 Kalendermonate vor der Vollendung des 60. Lebensjahres bei Männern bzw. des 55. Lebensjahres bei Frauen mindestens 108 Beitragsmonate der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz vorliegen und seit der Vollendung des 60. Lebensjahres bei Männern bzw. des 55. Lebensjahres bei Frauen mindestens ein Jahr verstrichen ist;
+  - b) die Wartezeit (§ 120) erfüllt ist, am Stichtag mindestens 300 Versicherungsmonate erworben sind, innerhalb der letzten 180 Kalendermonate vor der Vollendung des 738. Lebensmonates bei Männern oder des 678. Lebensmonates bei Frauen mindestens 108 Beitragsmonate der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz vorliegen und seit der Vollendung des 738. Lebensmonates bei Männern oder des 678. Lebensmonates bei Frauen mindestens ein Jahr verstrichen ist;
 - 2. die letzten 24 Kalendermonate vor dem Stichtag Beitragsmonate der Pflichtversicherung oder Ersatzmonate auf Grund von Arbeitslosengeldbezug gemäß § 227 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes oder Ersatzmonate gemäß § 227 Abs. 1 Z 6 des Allgemeinen Sozialversicherungsgesetzes sind;
 - 3. der Antrag auf Gleitpension vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 130 Abs. 1) gestellt wird und gleichzeitig
   - a) im Falle einer im letzten Jahr vor dem Stichtag ausgeübten unselbständigen Erwerbstätigkeit erklärt wird, welches Ausmaß der wöchentlichen Arbeitszeit in diesem Zeitraum zu leisten war, und
@@ -1927,9 +1927,13 @@ der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pe
 An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge.
 (_______________________
 Anm. 1: gemäß BGBl. II Nr. 455/1998 für 1999: 12 180 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 12 253 S
 Anm. 2: für 1999: 16 240 S
+für 2000: 16 337 S
 Anm. 3: für 1999: 20 300 S
-Anm. 4: für 1999: 24 360 S)
+für 2000: 20 422 S
+Anm. 4: für 1999: 24 360 S
+für 2000: 24 506 S)
 (3) Der Prozentsatz der Teilpension gemäß Abs. 2 ist erstmalig auf Grund des Pensionsantrages festzustellen. Neufeststellungen dieses Prozentsatzes erfolgen sodann
 - 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 50;
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
@@ -2095,13 +2099,13 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 
 **Witwen(Witwer)pension, Ausmaß**
 § 145. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
-- 1. das 57. (55.) Lebensjahr noch nicht vollendet und keinen Anspruch auf Erwerbsunfähigkeitspension hatte, die Pension, auf die er (sie) in diesem Zeitpunkt Anspruch gehabt hätte;
-- 2. das 57. (55.) Lebensjahr vollendet und keinen Anspruch auf Erwerbsunfähigkeits(Alters)pension hatte, die Alterspension, auf die er (sie) in diesem Zeitpunkt Anspruch gehabt hätte;
+- 1. den 738. (678.) Lebensmonat noch nicht vollendet und keinen Anspruch auf Erwerbsunfähigkeitspension hatte, die Pension, auf die er (sie) in diesem Zeitpunkt Anspruch gehabt hätte;
+- 2. den 738. (678.) Lebensmonat vollendet und keinen Anspruch auf Erwerbsunfähigkeits(Alters)pension hatte, die Alterspension, auf die er (sie) in diesem Zeitpunkt Anspruch gehabt hätte;
 - 3. Anspruch auf Erwerbsunfähigkeits(Alters)pension hatte, ohne nach dem Stichtag weitere Beitragszeiten der Pflichtversicherung erworben zu haben, diese Pension;
 - 4. Anspruch auf Erwerbsunfähigkeitspension und nach dem Stichtag weitere Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz erworben hatte, diese Erwerbsunfähigkeitspension; hiebei ist das Ausmaß des in der Erwerbsunfähigkeitspension berücksichtigten Steigerungsbetrages (§ 139) um den auf die weiteren Beitragszeiten entfallenden Steigerungsbetrag und das Ausmaß des in der Erwerbsunfähigkeitspension berücksichtigten besonderen Steigerungsbetrages (§ 141) unter Berücksichtigung weiterer Höherversicherungsbeiträge zu erhöhen. Wurden gemäß § 139 Abs. 3 Monate bei der Erwerbsunfähigkeitspension angerechnet, so sind diese unter Berücksichtigung der weiteren Beitragszeiten entsprechend zu vermindern. Der Steigerungsbetrag der Pension darf 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen;
 - 5. Anspruch auf eine Leistung aus den Versicherungsfällen des Alters und nach deren Anfall weitere Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz erworben hatte, die unter Anwendung des § 143 zum Zeitpunkt des Todes zu ermittelnde Pension.
 In den Fällen der Z 1, 3 und 4 ist ein zur Erwerbsunfähigkeitspension gebührender Zurechnungszuschlag ohne Anwendung des § 140 Abs. 3 zu ermitteln. Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein besonderer Steigerungsbetrag (§ 141) außer Ansatz zu bleiben. Zu der so bemessenen Witwen(Witwer)pension sind 60 vH des besonderen Steigerungsbetrages (§ 141) zuzuschlagen.
-(2) Zur Ermittlung des Hundertsatzes wird vorerst die Berechnungsgrundlage der Witwe (des Witwers) durch die Berechnungsgrundlage des (der) Verstorbenen geteilt, mit der Zahl 24 vervielfacht und auf drei Dezimalstellen gerundet. Der Hundertsatz ergibt sich sodann aus der Verminderung der Zahl 76 um die vorhin ermittelte Zahl. Er beträgt jedoch mindestens 40 und höchstens 60.
+(2) Zur Ermittlung des Hundertsatzes wird vorerst der Anteil der Berechnungsgrundlage der Witwe (des Witwers) in Prozent an der Berechnungsgrundlage des (der) Verstorbenen errechnet. Bei einem Anteil von 100% beträgt der Hundertsatz 40. Er erhöht oder vermindert sich für jeden Prozentpunkt des Anteiles, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach unten hin mit Null und nach oben hin mit 60 begrenzt. Teile von Prozentpunkten des Anteiles sind verhältnismäßig zu berücksichtigen.
 (3) Als Berechnungsgrundlage der Witwe (des Witwers) im Sinne des Abs. 2 gilt für den Fall, daß die Witwe (der Witwer) im Zeitpunkt des Todes des (der) Versicherten
 - 1. keine Pension aus der Pensionsversicherung bezieht, die zu dem durch den Tod ausgelösten Stichtag (§ 113 Abs. 2) zu ermittelnde Bemessungsgrundlage im Sinne des § 122, erhöht um 11 vH, aufgerundet auf volle Schilling;
 - 2. eine Pension aus der Pensionsversicherung bezieht, die für diese Pension maßgebliche Bemessungsgrundlage (§§ 122 Abs. 1, 126), erhöht um 11 vH, aufgerundet auf volle Schilling. Die §§ 50 Abs. 4 und 143 sind anzuwenden. Kommen mehrere Bemessungsgrundlagen in Betracht, so ist die höchste heranzuziehen.
@@ -2127,7 +2131,7 @@ Abs. 3 vorletzter und letzter Satz sind anzuwenden.
 - 11. auf Grund sonstiger gemäß § 5 Abs. 1 Z 3 des Allgemeinen Sozialversicherungsgesetzes pensionsversicherungsfreier Dienstverhältnisse,
 - 12. auf Grund vertraglicher Pensionszusagen einer Gebietskörperschaft
 sowie der unbefristete Bezug eines außerordentlichen Versorgungsgenusses gleichzuhalten. Als Berechnungsgrundlage im Sinne der Abs. 3 und 4 für Bezüge gemäß Z 1 gilt die Berechnungsgrundlage gemäß § 15 Abs. 3, 4, 5 oder 6 des Pensionsgesetzes 1965; für Bezüge gemäß den Z 2 bis 12 und den unbefristeten Bezug eines außerordentlichen Versorgungsgenusses sind vergleichbare Berechnungsgrundlagen nach anderen Regelungen heranzuziehen. Kann eine vergleichbare Berechnungsgrundlage nicht ermittelt werden, so ist § 15a Abs. 6 des Pensionsgesetzes 1965 anzuwenden.
-(6) Erreicht die Summe aus eigenem Einkommen der Witwe (des Witwers) und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), nicht den Betrag von 16 000 S (Anm. 1), so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, daß die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), den Betrag von 16 000 S (Anm. 1) überschreitet, tritt diese an die Stelle des Betrages von 16 000 S (Anm. 1). An die Stelle des Betrages von 16 000 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1996, der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag. Als eigenes Einkommen gelten:
+(6) Erreicht die Summe aus eigenem Einkommen der Witwe (des Witwers) und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), nicht den Betrag von 20 000 S, so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, daß die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 141), den Betrag von 20 000 S überschreitet, tritt diese an die Stelle des Betrages von 20 000 S. An die Stelle des Betrages von 20 000 S tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag. Als eigenes Einkommen gelten:
 - 1. jedes Einkommen aus selbständiger oder unselbständiger Erwerbstätigkeit,
 - 2. die im § 1 Z 4 lit. c des Teilpensionsgesetzes genannten Bezüge.
 - 3. wiederkehrende Geldleistungen
@@ -2136,7 +2140,12 @@ sowie der unbefristete Bezug eines außerordentlichen Versorgungsgenusses gleich
 - 4. wiederkehrende Geldleistungen auf Grund der im Abs. 5 genannten Vorschriften,
 - 5. außerordentliche Versorgungsbezüge und
 - 6. Pensionen auf Grund ausländischer Versicherungs- oder Versorgungssysteme.
+(6a) Überschreitet in einem Kalendermonat die Summe aus
+- 1. eigenem Einkommen der Witwe (des Witwers) nach Abs. 6 Z 1 bis 6 und
+- 2. der Witwen-(Witwer-)Pension mit Ausnahme des besonderen Steigerungsbetrages (§ 141)
+das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange diese Voraussetzung zutrifft – der Hundertsatz der Witwen-(Witwer-)Pension so weit zu vermindern, dass die Summe aus eigenem Einkommen und Witwen-(Witwer-)Pension das 60fache dieser Höchstbeitragsgrundlage nicht überschreitet. Der so ermittelte Hundertsatz ist nach unten hin mit Null begrenzt.
 (7) Die Erhöhung der Witwen(Witwer)pension gemäß Abs. 6 ist erstmalig auf Grund des Pensionsantrages festzustellen. Sie gebührt ab dem Beginn des Monats, in dem die Voraussetzungen für die Erhöhung erfüllt sind. Werden die Voraussetzungen für eine (weitere) Erhöhung zu einem späteren Zeitpunkt erfüllt, so gebührt diese auf besonderen Antrag. Die Erhöhung gebührt bis zum Ablauf des Monats, in dem die Voraussetzungen weggefallen sind. Das gleiche gilt für die Festsetzung eines geringeren Ausmaßes der Erhöhung. Die Erhöhung gebührt längstens bis zum Ablauf des Monats, der einer Anpassung von Pensionen gemäß § 50 vorangeht. Aus Anlaß jeder Anpassung von Pensionen gemäß § 50 ist die Erhöhung der Witwen(Witwer)pension gemäß Abs. 6 neu festzustellen.
+(7a) Die Verminderung der Witwen-(Witwer-)Pension erfolgt ab dem Beginn des Monats, in dem die Voraussetzungen nach Abs. 6a vorliegen. Ihr Ausmaß ist erstmalig auf Grund des Pensionsantrages festzustellen. Umstände, die zu einer Erhöhung oder Herabsetzung dieser Verminderung führen (insbesondere die Aufwertung der Höchstbeitragsgrundlage) sind auch von Amts wegen wahrzunehmen. Die Verminderung erfolgt bis zum Ablauf des Monats, in dem die Voraussetzungen hiefür weggefallen sind.
 (8) Die Witwen(Witwer)pension nach § 136 Abs. 4 lit. a bis c darf den gegen den Versicherten (die Versicherte) zur Zeit seines (ihres) Todes bestehenden und mit dem im Zeitpunkt des Pensionsanfalles für das Jahr des Todes geltenden Aufwertungsfaktor (§ 47) aufgewerteten Anspruch auf Unterhalt (Unterhaltsbeitrag), vermindert um eine der (dem) Anspruchsberechtigten nach dem (der) Versicherten gemäß § 215 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gebührende Witwen(Witwer)rente, nicht übersteigen. Eine vertraglich oder durch gerichtlichen Vergleich übernommene Erhöhung des Unterhaltes (Unterhaltsbeitrages) bleibt außer Betracht, wenn seit dem Abschluß des Vertrages (Vergleiches) bis zum Tod nicht mindestens ein Jahr vergangen ist.
 (9) Die Witwen(Witwer)pension nach § 136 Abs. 4 lit. d darf den vom Versicherten bzw. von der Versicherten in dem dort genannten Zeitraum, längstens jedoch während der letzten drei Jahre vor seinem (ihrem) Tod geleisteten durchschnittlichen monatlichen Unterhalt, vermindert um eine der (dem) Anspruchsberechtigten nach dem (der) Versicherten gemäß § 215 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gebührende Witwen(Witwer)rente, nicht übersteigen. Eine Erhöhung des Unterhaltes bleibt außer Betracht, wenn seit dem Zeitpunkt der Erhöhung bis zum Tod nicht mindestens ein Jahr vergangen ist.
 (10) Die Abs. 8 und 9 sind nicht anzuwenden, wenn
@@ -2145,35 +2154,6 @@ sowie der unbefristete Bezug eines außerordentlichen Versorgungsgenusses gleich
 - 3. die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat. Die unter Z 3 genannte Voraussetzung entfällt, wenn
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 128 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 128 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
-(_____________________
-Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 16 936 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 17 071 S
-gemäß BGBl. II Nr. 475/2001 für 2002: 1 254,25 €
-gemäß BGBl. II Nr. 479/2002 für 2003: 1 260,52 €
-gemäß BGBl. II Nr. 611/2003 für 2004: 1 273,13 €
-gemäß BGBl. II Nr. 531/2004 für 2005: 1 292,23 €
-gemäß BGBl. II Nr. 446/2005 für 2006: 1 324,54 €
-gemäß BGBl. II Nr. 532/2006 für 2007: 1 345,73 €
-gemäß BGBl. II Nr. 359/2007 für 2008: 1 368,61 €
-gemäß BGBl. II Nr. 7/2009 für 2009: 1 412,41 €
-gemäß BGBl. I Nr. 14/2009 rückwirkend ab 1.11.2008: 1 415,14 €
-gemäß BGBl. II Nr. 450/2009 für 2010: 1 436,37 €
-gemäß BGBl. II Nr. 403/2010 für 2011: 1 453,61 €
-gemäß BGBl. II Nr. 398/2011 für 2012: 1 492,86 €
-gemäß BGBl. II Nr. 441/2012 für 2013: 1 534,66 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 1 571,49 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 1 598,21 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 1 617,39 €
-gemäß BGBl. II Nr. 391/2016 für 2017: 1 630,33 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 1 656,42 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 1 689,55 €
-gemäß BGBl. II Nr. 348/2019 für 2020: 1 719,96 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 1 745,76 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 1 777,18 €
-gemäß BGBl. II Nr. 459/2022 für 2023: 1 880,26 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 2 062,65 €
-gemäß BGBl. II Nr. 417/2024 für 2025: 2 157,53 €
-gemäß BGBl. II Nr. 263/2025 für 2026: 2 215,78 €)
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12098642","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
