@@ -417,7 +417,7 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 (4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung - abgesehen von dem Falle des normalmäßigen Erholungsurlaubes - vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12117516","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 22","id":"NOR40010238","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **ABSCHNITT V**
 **Dienstzuteilung**
@@ -425,8 +425,10 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 (2) Die Zuteilungsgebühr beträgt:
 - 1. für die ersten 30 Tage der Dienstzuteilung 100% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13;
 - 2. ab dem 31. Tag der Dienstzuteilung
-  - a) für Beamte, wenn ihnen oder ihrem Ehegatten oder früherem Ehegatten mindestens eine Kinderzulage gebührt, 75% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
-  - b) für verheiratete Beamte, wenn weder ihnen noch ihrem Ehegatten eine Kinderzulage gebührt, 50% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
+  - a) für Beamte 75% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13, wenn
+    - aa) ihnen oder ihrem Ehegatten mindestens eine Kinderzulage gebührt oder
+    - bb) dem früheren Ehegatten des Beamten mindestens eine Kinderzulage für ein gemeinsames Kind gebührt,
+  - b) für verheiratete Beamte in den übrigen Fällen 50% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
   - c) für die übrigen Beamten 25% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13.
 (3) Beträgt die fahrplanmäßige Fahrzeit für die Strecke von dem der Wohnung nächstgelegenen für die Fahrt in Betracht kommenden Bahnhof zum Zuteilungsort und zurück zusammen nicht mehr als zwei Stunden, ohne daß durch die Rückfahrt eine ununterbrochene elfstündige Ruhezeit verhindert wird, so erhält der Beamte an Stelle der Zuteilungsgebühr
 - a) den Ersatz der Fahrtauslagen für die Fahrtstrecke und für die notwendige Benützung eines innerstädtischen Massenbeförderungsmittels im Zuteilungsort, höchstens aber die nach Abs.2 zustehende Nächtigungsgebühr;
