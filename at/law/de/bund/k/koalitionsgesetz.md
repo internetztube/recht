@@ -1,0 +1,34 @@
+---
+title: "Koalitionsgesetz"
+short: "Koalitionsgesetz"
+type: "bundesgesetze"
+first_published: "RGBl. Nr. 43/1870"
+source_id: "10001676"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Koalitionsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12019835","since":"1870-04-09"} -->
+
+§ 1. Die Bestimmungen der §§. 479, 480 und 481 des allgemeinen Strafgesetzes vom 27. Mai 1852, R. G. Bl. Nr. 117, treten außer Wirksamkeit.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12019836","since":"1870-04-09"} -->
+
+§ 2. Verabredungen von Arbeitgebern (Gewerbsleuten, Dienstgebern, Leitern von Fabriks-, Bergbau-, Hüttenwerks-, landwirthschaftlichen oder anderen Arbeitsunternehmungen), welche bezwecken, mittelst Einstellung des Betriebes oder Entlassung von Arbeitern diesen eine Lohnverringerung oder überhaupt ungünstigere Arbeitsbedingungen aufzuerlegen; - sowie Verabredungen von Arbeitnehmern (Gesellen, Gehilfen, Bediensteten, oder sonstigen Arbeitern um Lohn), welche bezwecken, mittelst gemeinschaftlicher Einstellung der Arbeit von den Arbeitgebern höheren Lohn oder überhaupt günstigere Arbeitsbedingungen zu erzwingen; - endlich alle Vereinbarungen zur Unterstützung derjenigen, welche bei den erwähnten Verabredungen ausharren, oder zur Benachtheiligung derjenigen, welche sich davon lossagten, haben keine rechtliche Wirkung.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40256369","since":"1870-04-09"} -->
+
+§ 3. Wer, um das Zustandekommen, die Verbreitung oder die zwangsweise Durchführung einer der in dem §. 2 bezeichneten Verabredungen zu bewirken, Arbeitgeber oder Arbeitnehmer an der Ausführung ihres freien Entschlusses, Arbeit zu geben oder zu nehmen, durch Mittel der Einschüchterung oder Gewalt hindert oder zu hindern versucht, ist, sofern seine Handlung nicht unter eine strengere Bestimmung des Strafgesetzes fällt, einer Uebertretung schuldig und von dem Gerichte mit Arrest von acht Tagen bis zu drei Monaten zu bestrafen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12019839","since":"1870-04-09"} -->
+
+§ 5. Dieses Gesetz tritt mit dem Tage seiner Kundmachung in Wirksamkeit. Mit dem Vollzuge desselben sind die Minister der Justiz, des Handels und des Innern beauftragt.
+Wien, am 7. April 1870.
