@@ -27,6 +27,27 @@ language_status: "official"
 **Sprachliche Gleichbehandlung**
 § 1a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12098469","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+**ABSCHNITT II**
+**Umfang der Versicherung**
+**1. Unterabschnitt**
+**Pflichtversicherung**
+**Pflichtversicherung in der Krankenversicherung und in der Pensionsversicherung**
+§ 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Krankenversicherung und in der Pensionsversicherung nach Maßgabe der folgenden Bestimmungen pflichtversichert:
+- 1. die Mitglieder der Kammern der gewerblichen Wirtschaft;
+- 2. die Gesellschafter einer offenen Handelsgesellschaft, die persönlich haftenden Gesellschafter einer Kommanditgesellschaft, die Gesellschafter einer offenen Erwerbsgesellschaft und die persönlich haftenden Gesellschafter einer Kommandit-Erwerbsgesellschaft, sofern diese Gesellschaften Mitglieder einer der in Z 1 bezeichneten Kammern sind;
+- 3. die zu Geschäftsführern bestellten Gesellschafter einer Gesellschaft mit beschränkter Haftung, sofern diese Gesellschaft Mitglied einer der in Z. 1 bezeichneten Kammern ist und diese Personen nicht bereits aufgrund ihrer Beschäftigung (§ 4 Abs. 1 Z 1 in Verbindung mit § 4 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes) als Geschäftsführer der Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz unterliegen oder aufgrund dieser Pflichtversicherung Anspruch auf Kranken- oder Wochengeld aus der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz haben, auch wenn dieser Anspruch ruht, oder auf Rechnung eines Versicherungsträgers Anstaltspflege erhalten oder in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt untergebracht sind oder Anspruch auf Ersatz der Pflegegebühren gemäß § 131 oder § 150 des Allgemeinen Sozialversicherungsgesetzes einem Versicherungsträger gegenüber haben.
+(2) Die Pflichtversicherung in der Pensionsversicherung besteht für die im Abs. 1 genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
+(3) Üben die Pflichtversicherten eine Erwerbstätigkeit durch
+- a) den Verschleiß von Zeitungen und Zeitschriften,
+- b) den Verschleiß von Postwertzeichen, Stempelmarken und Gerichtskostenmarken,
+- c) den Verschleiß von Fahrscheinen öffentlicher Verkehrseinrichtungen,
+- d) den Vertrieb von Spielanteilen der Lotterien oder durch
+- e) den Betrieb von Lotto-Toto-Annahmestellen
+aus, so erstreckt sich ihre Pflichtversicherung in der Kranken- und Pensionsversicherung auf jede dieser Tätigkeiten.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12098470","since":"1996-07-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
@@ -474,6 +495,15 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 **Fälligkeit und Einzahlung der Beiträge zur Pensionsversicherung bei Ausübung mehrerer versicherungspflichtiger Erwerbstätigkeiten**
 § 35a. (1) Übt ein nach den Bestimmungen dieses Bundesgesetzes in der Pensionsversicherung Pflichtversicherter auch eine Erwerbstätigkeit aus, die die Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz begründet, und macht der Versicherte glaubhaft, daß die Summe aus den monatlichen Beitragsgrundlagen in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz einschließlich der Sonderzahlungen und den Beitragsgrundlagen in der Pensionsversicherung nach diesem Bundesgesetz die Summe der monatlichen Gesamtbeitragsgrundlagen in einem Kalenderjahr (§ 127 bzw. § 127a Abs. 5) überschreiten wird, so ist die Beitragsgrundlage in der Pensionsversicherung nach diesem Bundesgesetz für die Monate eines gleichzeitigen Bestandes der Pflichtversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und nach diesem Bundesgesetz vorläufig in einer Höhe festzusetzen, die voraussichtlich nicht zu einer solchen Überschreitung führt. Können die vorgenannten Voraussetzungen erst nach Ablauf des Beitragsjahres festgestellt werden, so ist eine vorläufige Festsetzung der Beitragsgrundlage so lange zulässig, als die Summe der monatlichen Gesamtbeitragsgrundlagen für dieses Kalenderjahr noch nicht endgültig festgestellt werden kann.
 (2) Ergibt sich in den Fällen des Abs. 1 nach Feststellung der endgültigen Beitragsgrundlage, daß noch Beiträge zur Pensionsversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des zweiten Monates des Kalendervierteljahres fällig, in dem die Vorschreibung erfolgt.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12098511","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+**Erstattung von Beiträgen in der Krankenversicherung**
+§ 36. (1) Überschreitet bei in der Krankenversicherung versicherungspflichtigen Erwerbstätigkeiten nach diesem Bundesgesetz und bei einer oder mehreren Pflichtversicherungen in der Krankenversicherung gemäß § 4 Abs. 4 und 5 des Allgemeinen Sozialversicherungsgesetzes in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten mit dem halben Beitragssatz zu erstatten; hiebei ist als Beitragssatz jeweils der aus der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 1 lit. d und § 51b des Allgemeinen Sozialversicherungsgesetzes sich ergebende Beitragssatz zur Zeit der Entrichtung heranzuziehen.
+(2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
+(3) Der (die) Versicherte kann bei sonstigem Ausschluß bis 31. Jänner eines jeden Kalenderjahres für im Vorjahr fällig gewordene Beiträge bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Kalenderjahre gestellt werden. Wird eine Pflichtversicherung, die in dem betreffenden Kalenderjahr eine Mehrfachversicherung bewirkt, erst nach dem Ablauf des betreffenden Kalenderjahres festgestellt, dann verlängert sich die Antragsfrist bis zum Ende des auf die Feststellung der Mehrfachversicherung folgenden Kalendermonats.
+(4) Der dem Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung nach diesem Bundesgesetz bzw. aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach dem Allgemeinen Sozialversicherungsgesetz aufzuteilen. Die Sozialversicherungsanstalt der gewerblichen Wirtschaft hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem Allgemeinen Sozialversicherungsgesetz.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12098512","since":"1981-01-01","amended_by":"BGBl. Nr. 586/1980"} -->
@@ -1797,7 +1827,7 @@ der Alterspension gemäß § 130 Abs. 1, die nach den am Stichtag der erhöhten 
 (2) Der Kinderzuschuß beträgt 300 S monatlich.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40012023","since":"1996-09-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 145","id":"NOR40012024","since":"1997-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 145. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
