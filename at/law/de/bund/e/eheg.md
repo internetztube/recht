@@ -255,10 +255,10 @@ Hat der gesetzliche Vertreter eines geschäftsunfähigen Ehegatten die Aufhebung
 (2) Macht der frühere Ehegatte von dem ihm nach Abs. 1 zustehenden Recht Gebrauch und wird die neue Ehe aufgehoben, so kann er zu Lebzeiten seines Ehegatten aus der früheren Ehe eine neue Ehe nur mit diesem eingehen. Im übrigen bestimmen sich die Folgen der Aufhebung nach § 42.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12024783","since":"1938-08-01"} -->
+<!-- {"label":"§ 45","id":"NOR40046950","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§ 45
-Ist eine Ehe gemäß § 43 Abs. 2 aufgelöst, so regelt sich das Recht, für die Person eines Kindes aus dieser Ehe zu sorgen, sowie die Verpflichtung eines der Ehegatten, dem anderen einen Beitrag zu dem Unterhalt dieses Kindes zu leisten, in gleicher Weise, wie wenn die Ehe ohne Schuldausspruch geschieden worden wäre.
+**G. Wiederverheiratung nach Auflösung der Vorehe durch eine ausländische Entscheidung**
+§ 45. Geht ein Ehegatte nach Auflösung seiner Ehe durch eine ausländische Entscheidung eine neue Ehe ein, so ist die neue Ehe nicht deswegen nichtig, weil die Voraussetzungen für eine Anerkennung der ausländischen Entscheidung nicht gegeben sind. Dies gilt nicht, wenn beide Gatten der neuen Ehe bei ihrer Eheschließung wussten, dass die ausländische Entscheidung im Inland nicht anerkannt werden kann.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12024785","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
@@ -649,9 +649,9 @@ Müßte der Exekutionstitel im Ausland erwirkt oder müßten die angeführten Ex
 § 43 Abs. 2 Satz 2 gilt für den Fall, daß die Todeserklärung durch gerichtlichen Beschluß aufgehoben oder berichtigt wird.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12024848","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+<!-- {"label":"§ 107","id":"NOR40046951","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-§ 107. Die §§ 45, 76 und 79 sind nicht anzuwenden.
+§ 107. Die §§ 76 und 79 sind nicht anzuwenden.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12024849","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
@@ -878,3 +878,17 @@ Die folgenden Bestimmungen gelten sinngemäß auch für den geschiedenen Ehemann
 (4) Die §§ 61 und 69 Ehegesetz in der Fassung dieses Bundesgesetzes sind nicht anzuwenden, wenn das Urteil, mit dem die Ehe geschieden wird oder worden ist, auf der bisher geltenden Fassung des § 55 Ehegesetz beruht.
 (5) Die Bestimmungen dieses Bundesgesetzes über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse sowie die §§ 66 und 67 Ehegesetz in der Fassung dieses Bundesgesetzes sind nicht anzuwenden, wenn die Rechtskraft des auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe lautenden Urteils vor dem Inkrafttreten dieser Bestimmungen eingetreten ist oder, sofern das Verfahren über die Scheidung, Aufhebung oder Nichtigerklärung der Ehe im Zeitpunkt des Inkrafttretens noch anhängig ist, die mündliche Verhandlung, auf die das Urteil ergeht, schon geschlossen ist (§ 76 Abs. 1 der Durchführungsverordnung zum Ehegesetz).
 (6) Soweit die in den Abs. 2 bis 5 bezeichneten Bestimmungen dieses Bundesgesetzes nicht anzuwenden sind, ist das bisher geltende Recht maßgeblich.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40046954","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu den §§ 45 und 107, dRGBl. I S 807/1938)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
+## Art. 32 § 9
+<!-- {"label":"Art. 32 § 9","id":"NOR40047189","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 45, dRGBl. I S 807/1938)**
+§ 9. § 45 Ehegesetz ist in ab 1. Jänner 2005 bei Gericht anhängig gemachten Verfahren auch auf vor dem In-Kraft-Treten dieses Bundesgesetzes geschlossene Ehen anzuwenden.
