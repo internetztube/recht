@@ -144,6 +144,17 @@ Die bei Auflösung der Genossenschaft vorhandenen und die während der Liquidati
 - 2. aus den verbleibenden Ueberschüssen werden die auf die Geschäftsantheile eingezahlten Beträge an die Genossenschafter zurückgezahlt. Reicht der Bestand zur vollständigen Deckung nicht aus, so erfolgt die Vertheilung desselben nach Verhältniß der Höhe der einzelnen Guthaben, wenn in dem Genossenschaftsvertrage nichts Anderes bestimmt ist;
 - 3. der nach Deckung der Schulden der Genossenschaft, sowie der Geschäftsantheile der Genossenschafter noch vorhandene Ueberschuß wird, nach den Bestimmungen des Genossenschaftsvertrages über die Gewinnstvertheilung (§. 5, Abs. 6) unter die Genossenschafter vertheilt.
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR12019911","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
+
+§ 49. Die Liquidatoren haben sofort beim Beginn der Liquidation eine Bilanz aufzustellen. Ergibt diese oder eine später aufgestellte Bilanz, daß die Aktiven der Genossenschaft einschließlich des Reservefonds und der Geschäftsanteile der Genossenschafter nicht hinreichen, so haben die Liquidatoren bei eigener Verantwortlichkeit sofort der Generalversammlung zu berichten.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12019914","since":"1983-01-01"} -->
+
+§. 52.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982).
+
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12019918","since":"1873-07-01"} -->
 
@@ -155,6 +166,96 @@ Die Privatgläubiger eines Genossenschafters sind nicht befugt, die zum Genossen
 
 **§. 58.**
 Eine Compensation zwischen Forderungen der Genossenschaft und Privatforderungen des Genossenschaftsschuldners gegen einen Genossenschafter findet während der Dauer der Genossenschaft weder ganz noch theilweise statt. Nach Auflösung der Genossenschaft ist sie zulässig, wenn und soweit die Genossenschaftsforderung dem Genossenschafter bei der Auseinandersetzung überwiesen ist.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12019923","since":"1983-01-01"} -->
+
+§. 61.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12019924","since":"1983-01-01"} -->
+
+§. 62.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12019925","since":"1983-01-01"} -->
+
+§. 63.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12019926","since":"1983-01-01"} -->
+
+§. 64.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12019927","since":"1983-01-01"} -->
+
+§. 65.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12019928","since":"1983-01-01"} -->
+
+§. 66.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12019929","since":"1983-01-01"} -->
+
+§. 67.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR12019930","since":"1983-01-01"} -->
+
+§. 68.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12019931","since":"1983-01-01"} -->
+
+§. 69.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12019932","since":"1983-01-01"} -->
+
+§. 70.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR12019933","since":"1983-01-01"} -->
+
+§. 71.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 72
+<!-- {"label":"§ 72","id":"NOR12019934","since":"1983-01-01"} -->
+
+§. 72.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12019935","since":"1983-01-01"} -->
+
+§. 73.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12019936","since":"1983-01-01"} -->
+
+§. 74.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12019937","since":"1983-01-01"} -->
+
+§. 75.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12019938","since":"1873-07-01"} -->
@@ -175,6 +276,18 @@ Die Bestimmungen der §§. 78 und 79 haben auch in Beziehung auf die Fortdauer d
 
 **§. 82.**
 Mitglieder des Vorstandes und Liquidatoren, welche den Vorschriften der §§. 79 81 entgegenhandeln, sind persönlich und solidarisch zur Erstattung der geleisteten Zahlungen verpflichtet.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12019947","since":"1983-01-01"} -->
+
+§. 85.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR12019948","since":"1983-01-01"} -->
+
+§. 86.
+(Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982.)
 
 ## § 86a
 <!-- {"label":"§ 86a","id":"NOR12019949","since":"1920-07-29"} -->
