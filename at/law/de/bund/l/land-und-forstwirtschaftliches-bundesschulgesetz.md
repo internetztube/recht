@@ -251,14 +251,15 @@ Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalte
 (2) Für die Lehrpläne gelten die Bestimmungen des § 17 entsprechend.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12126158","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
+<!-- {"label":"§ 19","id":"NOR40055271","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2004"} -->
 
-Land- und forstwirtschaftliche Versuchsanstalten
+**Bundesämter für Landwirtschaft und landwirtschaftliche Bundesanstalten in Verbindung mit höheren land- und forstwirtschaftlichen Lehranstalten**
 § 19. (1) Zur Gewährleistung von lehrplanmäßig vorgesehenen Übungen und praktischem Unterricht werden organisatorisch verbunden
-- a) die höhere Bundeslehr- und Versuchsanstalt für Gartenbau in Wien (§ 2 Abs. 1 Z 9 und § 26 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. Nr. 515/1994 in der jeweils geltenden Fassung) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Gartenbau) und
-- b) die höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg (§ 1 Abs. 1 Z 3 und § 15 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Wein- und Obstbau).
-(2) Die Bundesanstalt für Landtechnik in Wieselburg (§ 2 Abs. 1 Z 6 und § 23 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten) hat der Fachrichtung Landtechnik bei der höheren landwirtschaftlichen Bundeslehranstalt Francisco Josephinum in Weinzierl zur Durchführung im Lehrplan vorgesehener Übungen und praktischen Unterrichtes ohne organisatorische Verbindung zur Verfügung zu stehen.
-(3) Durch Verordnung ist zu bestimmen, welche sonstigen landwirtschaftlichen Bundesanstalten und Bundesversuchswirtschaften zur Durchführung lehrplanmäßig vorgesehener Übungen und praktischen Unterrichtes ohne organisatorische Verbindung herangezogen werden können.
+- 1. die höhere Bundeslehranstalt und das Bundesamt für Wein- und Obstbau in Klosterneuburg (§ 1 Z 1 und § 13 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Wein- und Obstbau),
+- 2. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft Raumberg-Gumpenstein in der Marktgemeinde Irdning (§ 2 Abs. 1 Z 2 und § 17 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Landwirtschaft),
+- 3. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft, Landtechnik und Lebensmitteltechnologie Francisco Josephinum in Wieselburg (§ 2 Abs. 1 Z 5 und § 20 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtungen Landwirtschaft, Landtechnik sowie Lebensmittel- und Biotechnologie) und
+- 4. die Höhere Bundeslehr- und Forschungsanstalt für Gartenbau Schönbrunn in Wien (§ 2 Abs. 1 Z 6 und § 21 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Gartenbau sowie Garten- und Landschaftsgestaltung).
+(2) Durch Verordnung kann bestimmt werden, dass weitere Bundesämter für Landwirtschaft und landwirtschaftliche Bundesanstalten zur Durchführung lehrplanmäßig vorgesehener Übungen und praktischen Unterrichtes ohne organisatorische Verbindung herangezogen werden können.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118771","since":"1966-09-01"} -->
@@ -456,3 +457,9 @@ Vollziehung
 - 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2, § 20, § 27 und § 31 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen;
 - 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur und dem Bundesminister für Finanzen;
 - 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Bildung, Wissenschaft und Kultur.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40055312","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2004"} -->
+
+Übergangsbestimmung zu § 19
+§ 37. Die organisatorische Verbindung gemäß § 19 dieses Bundesgesetzes bezieht sich auch auf die jeweiligen Fachrichtungen dieses Bundesgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 112/2004.
