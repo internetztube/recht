@@ -43,11 +43,11 @@ language_status: "official"
 - 10. Beamte der Post- und Fernmeldehoheitsverwaltung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12110466","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 3","id":"NOR40001740","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
 
-Bezüge
+**Bezüge**
 § 3. (1) Dem Beamten gebühren Monatsbezüge.
-(2) Der Monatsbezug besteht aus dem Gehalt und allfälligen Zulagen (Dienstalterszulagen, Dienstzulagen, Funktionszulagen, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulagen, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Erzieherzulage, Wachdienstzulage, Truppendienstzulage, Truppenverwendungszulage, Kinderzulage, Teuerungszulagen).
+(2) Der Monatsbezug besteht aus dem Gehalt und allfälligen Zulagen (Dienstalterszulagen, Dienstzulagen, Funktionszulagen, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulagen, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Erzieherzulage, Wachdienstzulage, Truppendienstzulage, Kinderzulage, Teuerungszulagen).
 (3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
 
 ## § 4
@@ -114,7 +114,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40020185","since":"1999-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40020187","since":"2000-01-14","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -188,7 +188,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 (10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe E 1 oder W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 5 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12116457","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
+<!-- {"label":"§ 12a","id":"NOR40001745","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Überstellung
 § 12a. (1) Überstellung ist die Ernennung zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe.
@@ -198,7 +198,7 @@ L 3, E 1, E 2a, E 2b, E 2c, W 1 bis W 3, M BO 1, M BO 2,
 M BUO 1, M B UO 2, M ZO 1, M ZO 2, M ZUO 1, M ZUO 2, M ZCh,
 H 2, PT 1 bis PT 9, PF 1 bis PF 9 und K 1 bis K 6;
 - 2. Verwendungsgruppen L 2a;
-- 3. Verwendungsgruppen A, L PA, L 1 und H 1, Richteramtsanwärter, Richter und Staatsanwälte, Universitäts(Hochschul)dozenten und Universitäts(Hochschul)assistenten.
+- 3. Verwendungsgruppen A, L PA, L 1 und H 1, Richteramtsanwärter, Richter und Staatsanwälte, Universitätsdozenten und Universitätsassistenten.
 (3) Wird ein Beamter aus einer Besoldungs- oder Verwendungsgruppe in eine gleichwertige oder höhere Besoldungs- oder Verwendungsgruppe derselben Ziffer des Abs. 2 überstellt,so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben würde, wenn er die in der Besoldungs- oder Verwendungsgruppe anrechenbare Gesamtdienstzeit als Beamter der neuen Besoldungs- oder Verwendungsgruppe zurückgelegt hätte.
 (4) Wird ein Beamter aus einer Verwendungsgruppe in eine höhere Besoldungs- oder Verwendungsgruppe einer anderen Ziffer des Abs. 2 überstellt, so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben würde, wenn er die in der bisherigen Verwendungsgruppe anrechenbare Gesamtdienstzeit in dem Ausmaß in der neuen Besoldungs- oder Verwendungsgruppe zurückgelegt hätte, um das diese Zeit die in der folgenden Tabelle angeführten Zeiträume übersteigt:
 ------------------+-----------------------------------+--------------
@@ -1118,7 +1118,7 @@ Richteramtsanwärter und Richter
 § 41. Die besoldungsrechtlichen Sonderbestimmungen für Richteramtsanwärter und Richter sind im Richterdienstgesetz geregelt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40001783","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 42","id":"NOR40001784","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 UNTERABSCHNITT B
 Staatsanwälte
@@ -1400,7 +1400,7 @@ Abgeltung der Lehrtätigkeit der Universitätsassistenten
 (7) Werden einem Universitätsassistenten von einer anderen Fakultät, Universität oder Universität der Künste Lehraufträge erteilt, sind diese Lehrauftragsstunden in die Berechnung der Abgeltung der Lehrtätigkeit des Universitätsassistenten gemäß Abs. 3, 5 und 6 einzubeziehen. In die Berechnung der Abgeltung gemäß Abs. 1 sind solche Lehrauftragsstunden nur im Falle einer Lehrtätigkeit an einer Universität (Hochschule künstlerischer Richtung) des Dienstortes zu berücksichtigen. Eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen gebührt nicht.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12117401","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 53","id":"NOR40001800","since":"2000-01-14"} -->
 
 Amtszulagen
 § 53. (1) Den in Abs. 4 und 5 aufgezählten akademischen Funktionären gemäß UOG sowie den in Abs. 4 bis 6 aufgezählten akademischen Funktionären gemäß KH-OG und AOG gebührt für die Dauer der Ausübung der Funktion eine Amtszulage, die durch die Funktion und die Amtszulagengruppe bestimmt wird.
@@ -4812,7 +4812,7 @@ Staatsanwälte der Gehaltsgruppen I bis III
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40001966","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 158","id":"NOR40001967","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Planstellen für Staatsanwälte der Gehaltsgruppen I bis III
 § 158. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
@@ -5075,10 +5075,10 @@ Automationsunterstützte Datenverarbeitung
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR12116471","since":"1999-08-18","amended_by":"BGBl. I Nr. 161/1999"} -->
+<!-- {"label":"§ 175","id":"NOR40001971","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Inkrafttreten
-§ 175. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
+§ 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
 (2) Es treten in Kraft:
 - 1. § 58 Abs. 5 Z 4 und 5, § 59 Abs. 7 bis 13, § 59c Abs. 3 Z 1, § 61 Abs. 4 und § 94a in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1992,
 - 2. § 60 Abs. 3 in der Fassung des Art. 1 Z 35 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1992,
@@ -5268,6 +5268,9 @@ Mit Ablauf des 31. Juli 1999 tritt § 142 Abs. 2 und 3 in der bis zu diesem Zeit
 - 1. § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2 Z 1 bis 6, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a Z 2, § 59b Abs. 1, 2, 3, 4, 5 und 6, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 74 Abs. 1, § 81 Abs. 2, § 82a Abs. 1, § 82b Abs. 4, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 103 Abs. 2, 3 und 5, § 105 Abs. 1, 2 und 4, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 Z 1 bis 6 und Abs. 3, § 115 Abs. 1, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Abs. 1, § 140 Abs. 1, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 156b Abs. 2, § 156c und § 156e Abs. 1 mit 1. Jänner 1999,
 - 2. § 63b Abs. 1 und 5 mit 1. April 1999.
 (34) § 2, § 12a Abs. 2 Z 1, § 103 Abs. 1, § 104 Abs. 1 und 2, § 105 Abs. 1 und 3, der Unterabschnitt D des XI. Abschnittes und die Änderung der Bezeichnungen der Unterabschnitte D bis H des XI. Abschnittes in der Fassung des Bundesgesetzes BGBl. I Nr. 161/1999 treten mit 1. September 1999 in Kraft. Gleichzeitig tritt § 105 Abs. 2 in der bis dahin geltenden Fassung außer Kraft.
+(35) In der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 treten in Kraft:
+- 1. § 113b Abs. 1 Z 4 mit 1. September 1999,
+- 2. § 10 Abs. 1 Z 3, § 13 Abs. 10 Z 2, § 15a Abs. 1 Z 2, § 22 Abs. 3 Z 2 und Abs. 10 Z 1, § 26 Abs. 3 Z 2 lit. c, § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2 Z 1 bis 6 und Abs. 5 Z 2, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a Z 2, § 59b Abs. 1, 2, 3, 4, 5 und 6, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 61 Abs. 7, § 62a Abs. 2, 3 und 5, § 63b Abs. 1 und 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 81 Abs. 2, § 83 Abs. 1 und 2 Z 2, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1 und 4 Z 2 und 3, § 114 Abs. 2 und 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2 Z 1, § 138 Abs. 1, § 140 Abs. 1, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 158 Abs. 2, § 159, § 161 Abs. 1 und § 165 Abs. 1, 3 und 4 mit 1. Jänner 2000.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
