@@ -281,18 +281,6 @@ in Rücksicht dieses Gegenstandes.
 Antritt der Vormundschaft.
 § 204. Man kann das vormundschaftliche Amt nur nach einem von dem gehörigen Gerichtsstande dazu erhaltenen Auftrage übernehmen. Wer sich eigenmächtig in eine Vormundschaft eindringt, ist verbunden, allen dem Minderjährigen dadurch erwachsenen Schaden zu ersetzen.
 
-## § 207
-<!-- {"label":"§ 207","id":"NOR12017930","since":"1954-05-18"} -->
-
-Anwaltsvormundschaft
-§ 207. (Anm.: Aufgehoben durch § 41 Abs. 1 Z 2, BGBl. Nr. 99/1954.)
-
-## § 208
-<!-- {"label":"§ 208","id":"NOR12017931","since":"1954-05-18"} -->
-
-Generalvormundschaft
-§ 208. (Anm.: Aufgehoben durch § 41 Abs. 1 Z 2, BGBl. Nr. 99/1954.)
-
 ## § 217
 <!-- {"label":"§ 217","id":"NOR12017940","since":"1812-01-01"} -->
 
@@ -422,12 +410,6 @@ an einem Geschäfte;
 <!-- {"label":"§ 278","id":"NOR12018004","since":"1939-07-15","amended_by":"dRGBl. I S 1186/1939"} -->
 
 § 278. Der Tag, an welchem eine Todeserklärung ihre Rechtskraft erlangt hat, wird für den rechtlichen Sterbetag eines Abwesenden gehalten, doch schließt eine Todeserklärung den Beweis nicht aus, daß der Abwesende früher oder später gestorben; oder, daß er noch am Leben sey. Kommt ein solcher Beweis zu Stande, so ist derjenige, welcher auf den Grund der gerichtlichen Todeserklärung ein Vermögen in Besitz genommen hat, wie ein anderer redlicher Besitzer zu behandeln.
-
-## § 284
-<!-- {"label":"§ 284","id":"NOR12018009","since":"1954-05-18"} -->
-
-Vormundschaftsrat
-§ 284. (Anm.: Aufgehoben durch § 41 Abs. 1 Z 2, BGBl. Nr. 99/1954.)
 
 ## § 285
 <!-- {"label":"§ 285","id":"NOR12018010","since":"1812-01-01"} -->
