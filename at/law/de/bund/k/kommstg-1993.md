@@ -19,12 +19,12 @@ language_status: "official"
 § 1. Der Kommunalsteuer unterliegen die Arbeitslöhne, die jeweils in einem Kalendermonat an die Dienstnehmer einer im Inland (Bundesgebiet) gelegenen Betriebsstätte des Unternehmens gewährt worden sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40013803","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40025061","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Dienstnehmer
 § 2. Dienstnehmer sind:
 - a) Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
-- b) Personen, die von einem Arbeitskräfteüberlassungsunternehmen einem Unternehmen zur Arbeitsleistung überlassen werden, insoweit beim Unternehmer, dem sie überlassen werden.
+- b) Personen, die nicht von einer inländischen Betriebsstätte (§ 4) eines Unternehmens zur Arbeitsleistung im Inland überlassen werden, insoweit beim Unternehmer, dem sie überlassen werden.
 - c) Personen, die seitens einer Körperschaft des öffentlichen Rechts zur Dienstleistung zugewiesen werden.
 
 ## § 3
@@ -43,10 +43,13 @@ Unternehmen, Unternehmer
 (2) Bei einem Schiffahrtsunternehmen gilt als im Inland gelegene Betriebsstätte auch der inländische Heimathafen oder der inländische Ort, an dem ein Schiff in einem Schiffsregister eingetragen ist. Gleiches gilt für auf solchen Schiffen befindliche Einrichtungen zur Ausübung einer unternehmerischen Tätigkeit.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40013804","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40025062","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Bemessungsgrundlage
-§ 5. (1) Bemessungsgrundlage ist die Summe der Arbeitslöhne, die an die Dienstnehmer der in der Gemeinde gelegenen Betriebsstätte gewährt worden sind, gleichgültig, ob die Arbeitslöhne beim Empfänger der Einkommensteuer (Lohnsteuer) unterliegen. Arbeitslöhne sind Bezüge gemäß § 25 Abs. 1 Z 1 lit. a und b des Einkommensteuergesetzes 1988 sowie Gehälter und sonstige Vergütungen jeder Art im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988. Bemessungsgrundlage ist im Falle des § 2 lit. b 70% des Gestellungsentgeltes und im Falle des § 2 lit. c der Ersatz der Aktivbezüge.
+§ 5. (1) Bemessungsgrundlage ist die Summe der Arbeitslöhne, die an die Dienstnehmer der in der Gemeinde gelegenen Betriebsstätte gewährt worden sind, gleichgültig, ob die Arbeitslöhne beim Empfänger der Einkommensteuer (Lohnsteuer) unterliegen. Arbeitslöhne sind
+- a) im Falle des § 2 lit. a Bezüge gemäß § 25 Abs. 1 Z 1 lit. a und b des Einkommensteuergesetzes 1988 sowie Gehälter und sonstige Vergütungen jeder Art im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988,
+- b) im Falle des § 2 lit. b 70% des Gestellungsentgeltes,
+- c) im Falle des § 2 lit. c der Ersatz der Aktivbezüge.
 (2) Zur Bemessungsgrundlage gehören nicht:
 - a) Ruhe- und Versorgungsbezüge;
 - b) die im § 67 Abs. 3 und 6 des Einkommensteuergesetzes 1988 genannten Bezüge;
@@ -56,16 +59,19 @@ Bemessungsgrundlage
 (3) Die Arbeitslöhne sind nur insoweit steuerpflichtig, als sie mit der unternehmerischen Tätigkeit zusammenhängen. Ist die Feststellung der mit der unternehmerischen Tätigkeit zusammenhängenden Arbeitslöhne mit einem unverhältnismäßigen Aufwand verbunden, können die erhebungsberechtigten Gemeinden mit dem Steuerschuldner eine Vereinbarung über die Höhe der Bemessungsgrundlage treffen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40013805","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40025063","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Steuerschuldner
-§ 6. Steuerschuldner ist der Unternehmer, in dessen Unternehmen die Dienstnehmer beschäftigt werden. Wird das Unternehmen für Rechnung mehrerer Personen betrieben, sind diese Personen und der Unternehmer Gesamtschuldner; dies gilt auch für Mitunternehmer im Sinne des Einkommensteuergesetzes 1988.
+§ 6. Steuerschuldner ist der Unternehmer, in dessen Unternehmen die Dienstnehmer beschäftigt werden. Werden Personen von einer inländischen Betriebsstätte eines Unternehmens zur Arbeitsleistung überlassen, ist der überlassende Unternehmer Steuerschuldner. Wird das Unternehmen für Rechnung mehrerer Personen betrieben, sind diese Personen und der Unternehmer Gesamtschuldner; dies gilt auch für Mitunternehmer im Sinne des Einkommensteuergesetzes 1988.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12056472","since":"1998-01-10","amended_by":"BGBl. I Nr. 10/1998"} -->
+<!-- {"label":"§ 7","id":"NOR40025064","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Erhebungsberechtigte Gemeinde
-§ 7. (1) Das Unternehmen unterliegt der Kommunalsteuer in der Gemeinde, in der eine Betriebsstätte (§ 4) unterhalten wird.
+§ 7. (1) Das Unternehmen unterliegt der Kommunalsteuer in der Gemeinde, in der eine Betriebsstätte unterhalten wird. Werden Personen von einer inländischen Betriebsstätte eines Unternehmens einem Beschäftiger länger als sechs Kalendermonate zur Arbeitsleistung überlassen, so ist die Gemeinde, in der sich die Unternehmensleitung des Beschäftigers befindet, für Zeiträume nach Ablauf des sechsten Kalendermonates erhebungsberechtigt. Im Falle einer Arbeitsunterbrechung, die länger als einen Kalendermonat dauert, beginnt die Frist nach Ablauf des Kalendermonates der Beendigung der Arbeitsunterbrechung neu zu laufen. Wird eine neue Sechsmonatsfrist in Gang gesetzt, bleibt die bisherige Gemeinde
+- - bei Beschäftigerwechsel für den Kalendermonat des Beschäftigerwechsels,
+- - bei mehr als einmonatiger Arbeitsunterbrechung für die Kalendermonate, in denen die Arbeit unterbrochen ist,
+noch erhebungsberechtigt.
 (2) Erstreckt sich eine Betriebsstätte über mehrere Gemeinden (mehrgemeindliche Betriebsstätte), wird die Kommunalsteuer von jeder Gemeinde nach Maßgabe des § 10 erhoben. Bei den Österreichischen Bundesbahnen begründen Verbindungen durch Gleisanlagen für sich allein keine mehrgemeindliche Betriebsstätte.
 (3) Wanderunternehmen unterliegen der Kommunalsteuer in den Gemeinden, in denen das Unternehmen ausgeübt wird. Unter Wanderunternehmen wird eine ohne örtlich feste Betriebsstätte im Inland im Umherziehen ausgeübte unternehmerische Tätigkeit verstanden.
 (4) Schiffahrtsunternehmen, die im Inland eine feste örtliche Anlage oder Einrichtung zur Ausübung des Unternehmens nicht unterhalten, unterliegen der Kommunalsteuer in der Gemeinde, in der die inländischen Heimathäfen der Schiffe gelegen sind, oder, wenn kein inländischer Heimathafen vorhanden ist, in der Gemeinde, in der die Schiffe in einem inländischen Schiffsregister eingetragen sind; gleiches gilt für auf solchen Schiffen unterhaltene Betriebsstätten. Dies gilt nicht für Schiffe, die im regelmäßigen Liniendienst ausschließlich zwischen ausländischen Häfen verkehren.
@@ -79,10 +85,10 @@ Steuerbefreiungen
 - 2. Körperschaften, Personenvereinigungen oder Vermögensmassen, soweit sie mildtätigen Zwecken und/oder gemeinnützigen Zwecken auf dem Gebiet der Gesundheitspflege, Kinder-, Jugend-, Familien-, Kranken-, Behinderten-, Blinden- und Altenfürsorge dienen (§§ 34 bis 37, §§ 39 bis 47 der Bundesabgabenordnung). § 5 Abs. 3 letzter Satz ist sinngemäß anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40018897","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40025065","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
-Steuersatz
-§ 9. Die Steuer beträgt 3% der Bemessungsgrundlage. Übersteigt bei einem Unternehmen, das nur eine einzige Betriebsstätte unterhält, die Bemessungsgrundlage im Kalendermonat nicht 1 460 Euro, wird von ihr 1 095 Euro abgezogen.
+**Steuersatz**
+§ 9. Die Steuer beträgt 3% der Bemessungsgrundlage. Übersteigt bei einem Unternehmen die Bemessungsgrundlage im Kalendermonat nicht 1 460 Euro, wird von ihr 1 095 Euro abgezogen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12052706","since":"1993-12-01"} -->
@@ -126,22 +132,23 @@ Beistandsleistung
 (2) Die in einer Gemeinde zum 31. Dezember eines jeden Jahres erfaßten Dienstgeber sowie die Summe der ihnen für dieses Jahr gebarungsmäßig vorgeschriebenen Dienstgeberbeiträge sind der jeweiligen Gemeinde von der Bundesfinanzverwaltung bis 15. Februar des Folgejahres bekanntzugeben. Eine Bekanntgabe dieser Daten hat erstmalig für das Kalenderjahr 1993 bis 15. Februar 1994 zu erfolgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40018898","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40025066","since":"2001-12-19"} -->
 
 Strafbestimmungen
-§ 15. (1) Handlungen oder Unterlassungen, durch welche die Kommunalsteuer verkürzt wird, sind als Verwaltungsübertretungen mit Geldstrafe bis zum Zweifachen des verkürzten Betrages, höchstens aber mit 58 500 Euro, zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
-(2) Wer die Kommunalsteuer nicht bis zum Zeitpunkt der Fälligkeit entrichtet oder die Steuererklärung nicht termingemäß einreicht, begeht eine Verwaltungsübertretung und ist, soweit die Tat nicht nach Abs. 1 zu bestrafen ist, mit Geldstrafen bis zu 440 Euro zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu zwei Wochen festzusetzen.
+§ 15. (1) Handlungen oder Unterlassungen, durch welche die Kommunalsteuer verkürzt wird, sind als Verwaltungsübertretungen mit Geldstrafe bis zum Zweifachen des verkürzten Betrages, höchstens aber mit 58 135 Euro, zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu sechs Wochen festzusetzen.
+(2) Wer die Kommunalsteuer nicht bis zum Zeitpunkt der Fälligkeit entrichtet oder die Steuererklärung nicht termingemäß einreicht, begeht eine Verwaltungsübertretung und ist, soweit die Tat nicht nach Abs. 1 zu bestrafen ist, mit Geldstrafen bis zu 435 Euro zu bestrafen; für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe bis zu zwei Wochen festzusetzen.
 (3) Die Ahndung der Verwaltungsübertretungen richtet sich nach dem Verwaltungsstrafgesetz 1991.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40018900","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40025067","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 Inkrafttreten
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
-(2) In anderen Bundesgesetzen vorgesehene Befreiungen von bundesgesetzlich geregelten Abgaben gelten nicht für die Kommunalsteuer mit der Maßgabe, daß die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten Begünstigungen unberührt bleiben.
+(2) In anderen Bundesgesetzen vorgesehene Befreiungen von bundesgesetzlich geregelten Abgaben gelten nicht für die Kommunalsteuer mit der Maßgabe, daß die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten Begünstigungen unberührt bleiben. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (3) § 7 Abs. 2 und § 8 Z 1, jeweils in der Fassung BGBl. I Nr. 10/1998, sind erstmals für den Monat Jänner 1998 anzuwenden.
 (4) § 2, § 5 Abs. 1 letzter Satz, § 6 erster Satz und § 11 Abs. 1 erster Satz, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, sind erstmals für den Monat Jänner 2001 anzuwenden.
-(4) § 9 sowie § 15 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001, sind erstmals für den Monat Jänner 2002 anzuwenden.
+(5) § 9 sowie § 15 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001, sind erstmals für den Monat Jänner 2002 anzuwenden.
+(6) § 2 lit. b, § 5 Abs. 1, § 6, § 7 Abs. 1, § 9, § 15 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2001 sind erstmals für den Monat Jänner 2002 anzuwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
