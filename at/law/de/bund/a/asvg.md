@@ -8968,6 +8968,31 @@ Dabei sind jeweils außer Acht zu lassen:
   - – 1. Jänner 1958 bis 31. Dezember 1958 58. Lebensjahr;
   - – 1. Jänner 1959 bis 31. Dezember 1959 59. Lebensjahr.
 
+## § 618
+<!-- {"label":"§ 618","id":"NOR40061142","since":"2004-12-31","amended_by":"BGBl. I Nr. 171/2004"} -->
+
+**Schlussbestimmungen zu Art. 1 Teil 1 des Bundesgesetzes BGBl. I Nr. 171/2004 (63. Novelle)**
+§ 618. (1) Die §§ 31 Abs. 3 Z 13 und Abs. 5a, 31b Abs. 2, 32a samt Überschrift, 32b Abs. 1 bis 3, 32c, 32d Abs. 2, 32f samt Überschrift, 34 Abs. 2, 420 Abs. 5 Z 2, 440 Abs. 5 Z 1, 440a Abs. 3 Z 3 und Abs. 5 Z 2, 440f Abs. 4, 441 bis 441h samt Überschriften, 442 bis 442b samt Überschriften, 446a, 447b Abs. 2, 448 Abs. 1a und 3, 453 Abs. 2, 455 Abs. 3, 456a Abs. 1, 3 und 4, 460 Abs. 1, 3 und 5 sowie 593 Abs. 3 und die Überschrift zum 6. Unterabschnitt des Abschnittes III des Ersten Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004 treten mit 1. Jänner 2005 in Kraft.
+(2) § 32b Abs. 1 tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
+(3) Die drei mitgliederstärksten im Bundesseniorenbeirat vertretenen Seniorenorganisationen (§ 3 des Bundesseniorengesetzes, BGBl. I Nr. 84/1998) sind verpflichtet, die von ihnen nach § 441a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004 zu entsendenden Mitglieder der Trägerkonferenz bis zum 31. Dezember 2004 zu bestimmen und dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz namhaft zu machen.
+(4) Die Mitglieder der Trägerkonferenz nach § 441a in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004 werden erstmals vom Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zur konstituierenden Sitzung eingeladen. Mit ihrem ersten Zusammentreten ist die Trägerkonferenz konstituiert. In der konstituierenden Sitzung wählen die Mitglieder der Trägerkonferenz aus ihrer Mitte einen Vorsitzenden/eine Vorsitzende und zwei Vorsitzenden-StellvertreterInnen; das an Lebensjahren älteste Mitglied aus dem Kreis der Obmänner/Obfrauen führt hiebei den Vorsitz. Die Trägerkonferenz hat bis zum 31. Jänner 2005 die Mitglieder und Ersatzmitglieder des Verbandsvorstandes zu entsenden; die entsprechenden Vorschläge der Interessenvertretungen sind bis längstens 7. Jänner 2005 zu erstatten.
+(5) Die Mitglieder des Verbandsvorstandes nach § 441b in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004 werden erstmals vom Vorsitzenden/von der Vorsitzenden der Trägerkonferenz zur konstituierenden Sitzung in der Weise eingeladen, dass der Verbandsvorstand ab 1. Februar 2005 seine Aufgaben und Obliegenheiten wahrnehmen kann. Mit seinem ersten Zusammentreten ist der Verbandsvorstand konstituiert. In der konstituierenden Sitzung wählen die Mitglieder des Verbandsvorstandes aus ihrer Mitte einen Verbandsvorsitzenden/eine Verbandsvorsitzende und einen/eine Verbandsvorsitzenden-StellvertreterIn; der/die Vorsitzende der Trägerkonferenz führt hiebei den Vorsitz.
+(6) Der Verbandsvorstand hat bis zum 31. März 2005 mit Wirkung ab 1. April 2005 das Verbandsmanagement zu bestellen.
+(7) Bis zum Ablauf des 31. März 2005 führt die bisherige Geschäftsführung nach den §§ 441c und 442b ASVG in der am 31. Dezember 2004 geltenden Fassung die Geschäfte des Hauptverbandes unter Weisungsgebundenheit gegenüber dem Verbandsvorstand und der Trägerkonferenz weiter. Bis zur Konstituierung der Trägerkonferenz nach Abs. 4 haben der Verwaltungsrat nach den § 441b und 442a ASVG in der am 31. Dezember 2004 geltenden Fassung und die Hauptversammlung nach den §§ 441a und 442 ASVG in der am 31. Dezember 2004 geltenden Fassung ihre Aufgaben weiter zu besorgen.
+
+## § 619
+<!-- {"label":"§ 619","id":"NOR40061169","since":"2004-12-31","amended_by":"BGBl. I Nr. 171/2004"} -->
+
+**Schlussbestimmungen zu Art. 1 Teil 2 des Bundesgesetzes BGBl. I Nr. 171/2004 (63. Novelle)**
+§ 619. (1) Es treten in Kraft:
+- 1. mit 1. Dezember 2004 § 609 Abs. 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004;
+- 2. mit 1. Jänner 2005 die §§ 26 Abs. 1 Z 4 lit. a, 31 Abs. 5 Z 16, 31c samt Überschrift, 53b samt Überschrift, 71 Abs. 1 und 3, 128 samt Überschrift, 172 Abs. 1, 173 Z 2 und 3, 175 Abs. 5 Z 1, 447h samt Überschrift, 473 Abs. 3, 474 Abs. 2 in der Fassung der Z 13, 597 Abs. 6, 600 Abs. 1 Z 4a und 4b sowie 609 Abs. 1 Z 2 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004;
+- 3. mit 1. Jänner 2006 die §§ 135 Abs. 3 und 153 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004;
+- 4. mit 1. Jänner 2008 § 131b in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004.
+(2) Die §§ 31 Abs. 5 Z 33 und 474 Abs. 2 in der Fassung der Z 12 treten mit Ablauf des 31. Dezember 2004 außer Kraft.
+(3) Gesamtvertragspartner nach § 341 können durch Vereinbarung die für die Abgabe von Arzneispezialitäten auf Rechnung eines Sozialversicherungsträgers notwendigen ärztlichen Bewilligungen (§ 350 Abs. 3 erster Satz) des chef- und kontrollärztlichen Dienstes der Sozialversicherungträger aussetzen. Die Wahrung des finanziellen Gleichgewichtes des Systems der sozialen Sicherheit ist durch verbindliche Ziele sicherzustellen. Verlängerungen der Vereinbarung können nur erfolgen, solange die Ziele nicht überschritten werden. Der erforderliche Inhalt der Vereinbarung ist in der Rahmenvereinbarung oder der Verordnung nach § 609 Abs. 9 zu bestimmen.
+(4) Der Hauptverband hat der Bundesministerin für Gesundheit und Frauen bis zum 31. Mai 2005 einen gemeinsam mit den im Ausgleichsfonds vertretenen Krankenversicherungsträgern erarbeiteten Vorschlag für eine Neuregelung über einen Strukturausgleich zwischen den Gebietskrankenkassen zu übermitteln.
+
 ## § 620
 <!-- {"label":"§ 620","id":"NOR40061073","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
 
