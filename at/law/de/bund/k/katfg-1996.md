@@ -37,16 +37,15 @@ language_status: "official"
 § 6. Der Bundesminister für Finanzen ist ermächtigt, zu Ende des Jahres 1995 bestehende Rücklagen von Katastrophenfondsmitteln aufzulösen.
 
 ## Art. 66 § 3
-<!-- {"label":"Art. 66 § 3","id":"NOR12057735","since":"1999-01-01","amended_by":"BGBl. I Nr. 78/1999"} -->
+<!-- {"label":"Art. 66 § 3","id":"NOR40014563","since":"2000-12-30","amended_by":"BGBl. I Nr. 143/2000"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2 sind wie folgt zu verwenden:
 - 1. 6,25 vH für den Bund, 2,79 vH für die Länder und 7,67 vH für die Gemeinden für die zusätzliche Finanzierung von Maßnahmen zur Beseitigung von außergewöhnlichen Schäden, die durch Hochwasser, Erdrutsch, Vermurung, Lawinen, Erdbeben, Schneedruck, Orkan, Bergsturz und Hagel im Vermögen dieser Gebietskörperschaften eingetreten sind.
 - 2. 7,16 vH zur Beschaffung von Einsatzgeräten der Feuerwehren durch die Länder. Die Einsatzgeräte müssen Ausstattungen aufweisen, die entweder zur Beseitigung der in Z 1 genannten Schäden dienen oder zur Beseitigung von Katastrophenschäden im weiteren Sinne geeignet sind. Die Mittel sind den einzelnen Ländern nach der Volkszahl zur Verfügung zu stellen. Die Volkszahl bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
 - 3. 3,55 vH
-  - a) zur Deckung außerordentlicher Erfordernisse, die einem Land durch finanzielle Hilfe zur Beseitigung außergewöhnlicher Schäden gemäß Z 1 im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften entstehen. Hagelschäden an landwirtschaftlichen Kulturen sind nicht anzuerkennen, soweit sie versicherungsfähig gewesen sind;
-  - b) zur Deckung von Erfordernissen, die einem Land dadurch entstehen, daß es nach einer im Jahr 1999 eingetretenen Lawinenkatastrophe zu den Kosten der Überführung von Leichen und der Überstellung von Kraftfahrzeugen an den Ort ihrer Übergabe an den Verfügungsberechtigten eine finanzielle Hilfe gewährt.
-Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium für Finanzen innerhalb eines Zeitraumes von drei Jahren, gerechnet vom Tag, an dem der einzelne Schadensfall eingetreten ist, einzubringen. Das Land hat auch zur Frage der Versicherungsfähigkeit bei Hagelschäden Stellung zu nehmen. Die Fondsmittel dürfen im einzelnen Schadensfall 60 vH der Beihilfe des Landes nicht übersteigen.
+  - a) zur Deckung außerordentlicher Erfordernisse, die einem Land durch finanzielle Hilfe zur Beseitigung außergewöhnlicher Schäden gemäß Z 1 im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften entstehen. Hagelschäden an landwirtschaftlichen Kulturen sind nicht anzuerkennen, soweit sie versicherungsfähig gewesen sind. Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium für Finanzen innerhalb eines Zeitraumes von drei Jahren, gerechnet vom Tag, an dem der einzelne Schadensfall eingetreten ist, einzubringen. Das Land hat auch zur Frage der Versicherungsfähigkeit bei Hagelschäden Stellung zu nehmen. Die Fondsmittel dürfen im einzelnen Schadensfall 60 vH der Beihilfe des Landes nicht übersteigen.
+  - b) im Jahr 2001 für Zuschüsse zu außergewöhnlichen Aufwendungen, die im Zusammenhang mit der BSE-Krise entstehen. Der Bundesminister für Finanzen wird ermächtigt, nähere Bestimmungen hinsichtlich der Aufbringung der Mittel, Höhe und sonstigen Voraussetzungen der Gewährung des Zuschusses durch Verordnung zu regeln. In diesem Zusammenhang ist vorzusehen, dass die Länder einen gleich hohen Zuschuss wie der Bund zur Verfügung stellen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen haben nach Anhörung des Bundesministers für Finanzen die Abwicklung, insbesondere Art der Aufwendungen und den Begünstigtenkreis, festzulegen.
 - 4. 72,58 vH
   - a) zur Beseitigung und zur Vorbeugung von Hochwasser- und Lawinenschäden, zur Finanzierung von passiven Hochwasserschutzmaßnahmen im Sinne des Wasserbautenförderungsgesetzes 1985, BGBl. Nr. 148/1985;
   - b) zur Erhebung der Wassergüte gemäß Hydrographiegesetz, BGBl. Nr. 58/1979;
@@ -54,11 +53,12 @@ Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium fü
   - d) zur Förderung der Frost- und Hagelversicherungsprämien gemäß §§ 1 und 2 des Hagelversicherungs-Förderungsgesetzes, BGBl. Nr. 64/1955.
 
 ## Art. 66 § 5
-<!-- {"label":"Art. 66 § 5","id":"NOR40010824","since":"2000-08-09","amended_by":"BGBl. I Nr. 84/2000"} -->
+<!-- {"label":"Art. 66 § 5","id":"NOR40014564","since":"2000-12-30","amended_by":"BGBl. I Nr. 143/2000"} -->
 
 **Bereitstellung und Verwendung von Reserven des Fonds**
 § 5. (1) Nicht durch Zahlungen in Anspruch genommene Mittel des Katastrophenfonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen. Die Höhe der Rücklage ist mit insgesamt 400 Millionen Schilling begrenzt. Darüber hinaus vorhandene Mittel sind gemäß § 38 Abs. 1 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, zu verwenden.
 (2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen. Im Jahr 2000 ist die Rücklage bis zu einem Betrag von 100 Millionen Schilling für die Finanzierung von Zinsenzuschüssen für Betriebsmittelkredite für nachweislich dürregeschädigte Landwirte unter der Voraussetzung zu verwenden, dass die Länder einen gleich hohen Betrag zur Verfügung stellen.
+(3) Im Jahr 2001 ist die Rücklage weiters für die Finanzierung des Zuschusses auf Grund der BSE-Krise gemäß § 3 Z 3 lit. b zu verwenden.
 
 ## Art. 66 § 7
 <!-- {"label":"Art. 66 § 7","id":"NOR12057736","since":"1999-05-21","amended_by":"BGBl. I Nr. 78/1999"} -->
@@ -74,6 +74,6 @@ Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium fü
 (5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
 
 ## Art. 66 § 8
-<!-- {"label":"Art. 66 § 8","id":"NOR12055019","since":"1996-01-01"} -->
+<!-- {"label":"Art. 66 § 8","id":"NOR40014566","since":"2000-12-30","amended_by":"BGBl. I Nr. 143/2000"} -->
 
-§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich § 3 Z 3 lit. b letzter Satz der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen betraut.
