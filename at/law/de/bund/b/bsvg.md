@@ -405,6 +405,13 @@ Die Beitragsgrundlage ist jeweils auf volle Schilling zu runden.
 - 4. wenn und solange der (die) Angehörige den Versicherten (die Versicherte) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
 (4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 140 des (der) Versicherten den Richtsatz nach § 141 Abs. 1 lit. a sublit. aa nicht übersteigt.
 
+## § 24c
+<!-- {"label":"§ 24c","id":"NOR40022585","since":"2001-01-01"} -->
+
+**Zusatzbeitrag in der Kranken-, Unfall- und Pensionsversicherung im Falle einer Beitragsgrundlagenoption**
+§ 24c. (1) Pflichtversicherte, deren Beitragsgrundlage auf Grund einer Beitragsgrundlagenoption nach § 23 Abs. 1a gebildet wird, haben einen Zusatzbeitrag im Ausmaß von 3% der Summe der von ihnen zu entrichtenden Beiträge zu leisten.
+(2) Alle für die Beiträge zur Pflichtversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40006038","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
@@ -3114,30 +3121,10 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 **VIERTER TEIL**
 **Aufbau der Verwaltung**
 **ABSCHNITT I**
-**Haupt-, Landes- und Außenstellen**
-§ 183. (1) Die Verwaltung des Versicherungsträgers ist durch die Hauptstelle, durch Landesstellen und, soweit dies nach Abs. 4 vorgesehen ist, durch Außenstellen zu führen.
-(2) Die Hauptstelle ist am Sitz des Versicherungsträgers eingerichtet. Die Hauptstelle hat die Verwaltung des Versicherungsträgers zu führen, soweit nicht einzelne Aufgaben durch Gesetz den Landesstellen zugewiesen sind.
-(3) Der Versicherungsträger hat für die Bundesländer Niederösterreich und Wien eine gemeinsame und für jedes weitere Bundesland eine eigene Landesstelle zu errichten, deren jeweiliger Sitz durch die Satzung zu bestimmen ist. Die Landesstellen haben für den Bereich ihres Sprengels folgende Aufgaben zu besorgen:
-- 1. Entgegennahme der Meldungen;
-- 2. Standesführung und Kontrolle der Versicherten und Leistungsempfänger;
-- 3. Feststellung der Versicherungspflicht und der Versicherungsberechtigung;
-- 4. Vorschreibung, Einhebung und Eintreibung der Beiträge;
-- 5. Entgegennahme von Leistungsanträgen;
-- 6. Feststellung der Leistungen aus der Krankenversicherung und Mitwirkung an der Feststellung aller übrigen Leistungen sowie Vorlage der Leistungsanträge an den zur Entscheidung zuständigen Verwaltungskörper;
-- 7. Gewährung von Leistungen aus dem Unterstützungsfonds im Rahmen der der Landesstelle aus diesem Fonds zugewiesenen Mittel;
-- 8. Mitwirkung an der Durchführung der Rehabilitation im Rahmen der Unfallversicherung und der Pensionsversicherung, Gewährung von Maßnahmen der Gesundheitsvorsorge sowie zur Festigung der Gesundheit und ihre Durchführung;
-- 9. Mitwirkung bei der Durchführung der Unfallverhütungsvorschriften, bei der Überwachung derselben durch Besichtigung der Betriebe und bei der Vorsorge für erste Hilfeleistung bei Arbeitsunfällen;
-- 10. Mitwirkung bei der Durchführung beruflicher Maßnahmen der Rehabilitation im Rahmen der Unfallversicherung der Bauern;
-- 11. Einhebung der Kostenanteile der Versicherten;
-- 12. Rückforderung zu Unrecht erbrachter Leistungen der Krankenversicherung und Geltendmachung von Regreßansprüchen auf Grund von Leistungen aus dieser Versicherung;
-- 13. Bestellung von Bevollmächtigten zur Vertretung des Versicherungsträgers bei den für den Sprengel der Landesstelle in Betracht kommenden Landesgerichten als Arbeits- und Sozialgericht bzw. dem Arbeits- und Sozialgericht Wien, dem Oberlandesgericht und dem Landeshauptmann sowie bei anderen Behörden für das in Betracht kommende Land;
-- 14. Aufnahme, Kündigung und Entlassung der Bediensteten der Landesstellen nach Maßgabe der vom Vorstand erlassenen allgemeinen Richtlinien;
-- 15. Besorgung der mit der laufenden Geschäftsführung der Landesstelle verbundenen Vermögensverwaltung; die Satzung hat einen Betrag festzusetzen, bei dessen Überschreiten rechtsgeschäftliche Verfügungen der Genehmigung der Hauptstelle bedürfen;
-- 16. Durchführung der Gesamtverträge und der damit verbundenen Kontroll- und Verrechnungstätigkeit.
-(4) Der Versicherungsträger kann, soweit eine im Verhältnis zu den Versicherten örtlich nahe Verwaltung zweckmäßig ist, Außenstellen einrichten.
-(5) Die örtliche Zuständigkeit der Landesstelle richtet sich nach dem Wohnsitz des Versicherten im Inland, in Ermangelung eines solchen nach dem (letzten) Betriebssitz im Inland.
-(6) Auftraggeber im Sinne des § 3 Z 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978, ist hinsichtlich der im Abs. 3 genannten Aufgaben stets die Hauptstelle des Versicherungsträgers.
-(7) Die den Landesstellen nach den am 31. Dezember 1993 in Geltung stehenden Satzungsbestimmungen übertragenen Aufgaben gelten ab 1. Jänner 1994 als durch den Vorstand gemäß § 195 Abs. 1 übertragene Obliegenheiten.
+**Hauptstelle und Regionalbüros**
+§ 183. (1) Die Verwaltung des Versicherungsträgers ist durch die Hauptstelle und durch Regionalbüros zu führen.
+(2) Die Hauptstelle ist am Sitz des Versicherungsträgers eingerichtet.
+(3) Der Versicherungsträger hat für die Bundesländer Niederösterreich und Wien ein gemeinsames und für jedes weitere Bundesland ein eigenes Regionalbüro zu errichten, deren jeweiliger Sitz durch die Satzung zu bestimmen ist.
 
 ## § 184
 <!-- {"label":"§ 184","id":"NOR40011680","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
