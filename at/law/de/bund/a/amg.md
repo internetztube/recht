@@ -13,7 +13,7 @@ language_status: "official"
 # Arzneimittelgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12139673","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12140245","since":"1997-01-01","amended_by":"BGBl. Nr. 657/1996"} -->
 
 **I. ABSCHNITT**
 **Allgemeine Bestimmungen**
@@ -36,10 +36,11 @@ language_status: "official"
 - 6. Stoffe oder Zubereitungen aus Stoffen, die in der Zahn-, Mund- und Kieferheilkunde verwendet werden und im physikalisch stabilen Zustand keine pharmakologische Wirkung entfalten,
 - 7. natürliche Heilvorkommen und Produkte aus einem natürlichen Heilvorkommen im Sinne des Bundesgesetzes über natürliche Heilvorkommen und Kurorte, BGBl. Nr. 272/1958, sofern nicht deren Zusammensetzung durch die Beifügung von Stoffen mit Einfluß auf die Wirksamkeit verändert wurde, oder auf Grund der natürlichen Zusammensetzung nach dem Stand der Wissenschaften auch bei bestimmungsgemäßem Gebrauch unerwünschte Wirkungen beim Menschen zu erwarten sind,
 - 8. Stoffe oder Zubereitungen aus Stoffen, die ausschließlich prophylaktischen Zwecken dienen, um Krankheitserreger, Parasiten oder körperfremde Stoffe abzuwehren, zu beseitigen oder unschädlich zu machen, sofern ihre Anwendung und Wirkung auf die gesunde Haut und deren Anhangsgebilde beschränkt sind und sofern sie nicht zur Anwendung am Patienten vor operativen oder anderen medizinischen Eingriffen, die eine Desinfektion der Haut voraussetzen, bestimmt sind,
-- 9. Stoffe oder Zubereitungen aus Stoffen, die ausschließlich dazu bestimmt sind, nach komplementärmedizinischen Methoden angewendet zu werden, sofern sie weder nach der allgemeinen Verkehrsauffassung noch nach Art und Form des Inverkehrbringens dazu dienen oder dazu bestimmt sind, die Zweckbestimmungen des Abs. 1 Z 1 bis 4 zu erfüllen, es sei denn, es handelt sich um Stoffe oder Zubereitungen aus Stoffen, die nach homöopathischen Grundsätzen und Verfahrenstechniken hergestellt sind, und
+- 9. Stoffe oder Zubereitungen aus Stoffen, die ausschließlich dazu bestimmt sind, nach komplementärmedizinischen Methoden angewendet zu werden, sofern sie weder nach der allgemeinen Verkehrsauffassung noch nach Art und Form des Inverkehrbringens dazu dienen oder dazu bestimmt sind, die Zweckbestimmungen des Abs. 1 Z 1 bis 4 zu erfüllen, es sei denn, es handelt sich um Stoffe oder Zubereitungen aus Stoffen, die nach homöopathischen Grundsätzen und Verfahrenstechniken hergestellt sind,
 - 10. Stoffe oder Zubereitungen aus Stoffen, die zur Anwendung an Tieren bestimmt sind und
   - a) zur Reinigung, Pflege, Vermittlung bestimmter Geruchseindrücke beim Tier, zur Beeinflussung des Aussehens oder zum Schutz der Haut dienen und
-  - b) keine Stoffe enthalten, die nach lebensmittelrechtlichen Bestimmungen in kosmetischen Mitteln im Sinne des § 5 des Lebensmittelgesetzes 1975 nicht enthalten sein dürfen.
+  - b) keine Stoffe enthalten, die nach lebensmittelrechtlichen Bestimmungen in kosmetischen Mitteln im Sinne des § 5 des Lebensmittelgesetzes 1975 nicht enthalten sein dürfen, und
+- 11. Medizinprodukte im Sinne des Medizinproduktegesetztes (Anm.: richtig: Medizinproduktegesetzes), BGBl. Nr. 657/1996.
 (4) „Stoffe“ sind
 - 1. chemische Elemente, chemische Verbindungen sowie deren Gemische und Lösungen,
 - 2. Pflanzen, Pflanzenteile und Pflanzenbestandteile in jeglicher Form,
