@@ -139,6 +139,7 @@ Ihm gehören an:
 (4) Der Titel, § 2 Abs. 2 letzter Satz, § 3 Abs. 2 dritter Satz, § 7 Abs. 1 bis 4, § 9 Abs. 1 bis 7 und die Paragraphenbezeichnung des neuen § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 treten mit 1. Jänner 1998 in Kraft.
 (5) § 2 Abs. 2 letzter Satz und § 3 Abs. 2 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 treten mit 1. Jänner 2000 in Kraft.
 (6) § 12 Abs. 2 in der Fassung BGBl. I Nr. 129/2000 tritt mit 1. Jänner 2001 in Kraft.
+(7) § 2 Abs. 2 und § 12 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2003 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12016409","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
