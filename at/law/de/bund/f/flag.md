@@ -219,20 +219,18 @@ sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei beson
 (2) Die Verjährungsfrist (§ 31 Verwaltungsstrafgesetz 1950) beträgt bei den im Abs. 1 angeführten Verwaltungsübertretungen drei Jahre.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40036146","since":"2002-09-01","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"§ 30a","id":"NOR40055634","since":"2004-09-01","amended_by":"BGBl. I Nr. 110/2004"} -->
 
 **ABSCHNITT Ia**
 **Schulfahrtbeihilfe und Schülerfreifahrten**
-§ 30a. (1) Anspruch auf Schulfahrtbeihilfe haben Personen für Kinder, für die ihnen Familienbeihilfe gewährt oder ausgezahlt (§ 12) wird oder für die sie nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn das Kind
+§ 30a. (1) Anspruch auf Schulfahrtbeihilfe haben Personen für Kinder, für die ihnen Familienbeihilfe gewährt wird oder für die sie nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn das Kind
 - a) eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schule im Inland als ordentlicher Schüler besucht oder
 - b) eine gleichartige Schule im grenznahen Gebiet im Ausland als ordentlicher Schüler besucht, die für das Kind günstiger zu erreichen ist als eine inländische Schule, wenn bei Pflichtschulen hiefür die schulbehördliche Bewilligung vorliegt, oder
-- c) eine im Bundesgesetz betreffend die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, oder eine im Bundesgesetz über Gesundheits- und Krankenpflegeberufe, BGBl. I Nr. 108/1997, geregelte Schule besucht und
-der kürzeste Weg zwischen der Wohnung im Inland und der Schule in einer Richtung (Schulweg) bzw. der kürzeste Weg zwischen der Wohnung im Inland und dem Zweitwohnsitz am Ort oder in der Nähe des Ortes der Schule in einer Richtung mindestens 2 km lang ist. Für behinderte SchülerInnen besteht Anspruch auf Schulfahrtbeihilfe auch dann, wenn dieser Weg weniger als 2 km lang und die Zurücklegung dieses Weges ohne Benutzung eines Verkehrsmittels nicht zumutbar ist.
-(2) Anspruch auf Schulfahrtbeihilfe haben auch Vollwaisen, denen Familienbeihilfe gewährt wird (§ 6) oder die nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn die Vollwaise
-- a) eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schule im Inland als ordentlicher Schüler besucht oder
-- b) eine gleichartige Schule im grenznahen Gebiet im Ausland als ordentlicher Schüler besucht, die günstiger zu erreichen ist als eine inländische Schule, wenn bei Pflichtschulen hiefür die schulbehördliche Bewilligung vorliegt, oder
-- c) eine im Bundesgesetz betreffend die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, oder eine im Bundesgesetz über Gesundheits- und Krankenpflegeberufe, BGBl. I Nr. 108/1997, geregelte Schule besucht
-und der Schulweg bzw. der kürzeste Weg zwischen der Wohnung im Inland und dem Zweitwohnsitz am Ort oder in der Nähe des Ortes der Schule mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann Anspruch auf Schulfahrtbeihilfe, wenn dieser Weg weniger als 2 km lang und die Zurücklegung dieses Weges ohne Benutzung eines Verkehrsmittels nicht zumutbar ist.
+- c) eine im Bundesgesetz betreffend die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, oder eine im Bundesgesetz über Gesundheits- und Krankenpflegeberufe, BGBl. I Nr. 108/1997, geregelte Schule besucht, oder
+- d) ein nach den Lehrplänen der in lit. a und b bezeichneten Schulen verpflichtendes Praktikum im Inland oder im grenznahen Gebiet im Ausland besucht, das außerhalb der schulischen Unterrichtszeiten stattfindet und der Schule durch Vorlage eines Praktikantenvertrages nachzuweisen ist, oder
+- e) eine nach den Ausbildungsverordnungen der in lit. c bezeichneten Schulen für die praktische Ausbildung vorgesehene Krankenanstalt oder sonstige Einrichtung im Inland oder im grenznahen Gebiet im Ausland besucht
+und der kürzeste Weg zwischen der Wohnung im Inland und der Schule (Schule/Praktikum gemäß lit. d und e) in einer Richtung (Schulweg) bzw. der kürzeste Weg zwischen der Wohnung im Inland und dem Zweitwohnsitz am Ort oder in der Nähe des Ortes der Schule (Schule/Praktikum gemäß lit. d und e) in einer Richtung mindestens 2 km lang ist. Für behinderte Schülerinnen und Schüler besteht Anspruch auf Schulfahrtbeihilfe auch dann, wenn dieser Weg weniger als 2 km lang und die Zurücklegung dieses Weges ohne Benutzung eines Verkehrsmittels nicht zumutbar ist.
+(2) Anspruch auf Schulfahrtbeihilfe haben auch Vollwaisen, denen Familienbeihilfe gewährt wird (§ 6) oder die nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), unter denselben Voraussetzungen, unter denen nach Abs. 1 Anspruch auf Schulfahrtbeihilfe für Kinder besteht.
 (3) Als eine Schule im Sinne des Abs. 1 lit. a und Abs. 2 lit. a gilt auch eine Schule, die gemäß § 12 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, als zur Erfüllung der Schulpflicht geeignet anerkannt wurde, sowie eine Privatschule, der die Führung einer gesetzlich geregelten Schulartbezeichnung bewilligt wurde (§ 11 des Privatschulgesetzes, BGBl. Nr. 244/1962).
 (4) Als ordentliche Schüler im Sinne dieses Abschnittes gelten auch Schüler, die wegen mangelnder Kenntnis der Unterrichtssprache oder wegen der Zulassung zur Ablegung einer Einstufungsprüfung (§ 3 Abs. 6 des Schulunterrichtsgesetzes 1986, BGBl. Nr. 472) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§ 29 Abs. 5 des Schulunterrichtsgesetzes) als außerordentliche Schüler geführt werden.
 (5) Als ordentliche Schüler im Sinne dieses Abschnittes gelten auch Berufsschüler, die eine fachliche Berufsschule des der Ausbildung entsprechenden anerkannten Lehrberufes besuchen und mangels der Berufsschulpflicht als außerordentliche Schüler geführt werden.
@@ -264,10 +262,10 @@ und der Schulweg bzw. der kürzeste Weg zwischen der Wohnung im Inland und dem Z
 Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort und der Zweitunterkunft verkehrenden öffentlichen Verkehrsmittels zu messen. Sofern ein öffentliches Verkehrsmittel auf der Strecke nicht verkehrt, ist die Entfernung nach der kürzesten Straßenverbindung zu messen.
 
 ## § 30d
-<!-- {"label":"§ 30d","id":"NOR40036149","since":"2002-09-01","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"§ 30d","id":"NOR40055635","since":"2004-09-01","amended_by":"BGBl. I Nr. 110/2004"} -->
 
-§ 30d. (1) Die Schulfahrtbeihilfe wird für ein Kind nur einmal gewährt. Wird die Familienbeihilfe für ein Kind gemäß § 12 einer anderen Person als dem Anspruchsberechtigten ausgezahlt, so ist die Schulfahrtbeihilfe für das Kind der Person zu gewähren, der die Familienbeihilfe ausgezahlt wird.
-(2) Die Schulfahrtbeihilfe wird für jeden Monat gewährt, in dem der Schüler die Schule besucht, in einem Schuljahr jedoch höchstens für zehn Monate. Liegen in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge für die Fahrt zu und von der Schule (§ 30c Abs. 1 und 2) vor, so ist diese Schulfahrtbeihilfe in Höhe des höheren Pauschbetrages zu gewähren. Liegen in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge für die Fahrt zwischen der Wohnung im Hauptwohnort und der Zweitunterkunft (§ 30c Abs. 4) vor, so ist diese Schulfahrtbeihilfe in Höhe des höheren Pauschbetrages zu gewähren.
+§ 30d. (1) Die Schulfahrtbeihilfe wird für ein Kind nur einmal gewährt.
+(2) Die Schulfahrtbeihilfe wird für jeden Monat gewährt, in dem der Schüler die Schule besucht, in einem Schuljahr jedoch höchstens für zehn Monate und in Verbindung mit einem Praktikum (§ 30a Abs. 1 lit. d und e) höchstens elf Monate. Liegen in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge für die Fahrt zu und von der Schule (§ 30c Abs. 1 und 2) vor, so ist diese Schulfahrtbeihilfe in Höhe des höheren Pauschbetrages zu gewähren. Liegen in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge für die Fahrt zwischen der Wohnung im Hauptwohnort und der Zweitunterkunft (§ 30c Abs. 4) vor, so ist diese Schulfahrtbeihilfe in Höhe des höheren Pauschbetrages zu gewähren.
 
 ## § 30e
 <!-- {"label":"§ 30e","id":"NOR12111651","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -278,7 +276,7 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (4) Die Schulfahrtbeihilfe wird für ein Schuljahr nur einmal, nach Ablauf des Unterrichtsjahres gewährt.
 
 ## § 30f
-<!-- {"label":"§ 30f","id":"NOR40055636","since":"2004-05-01","amended_by":"BGBl. I Nr. 110/2004"} -->
+<!-- {"label":"§ 30f","id":"NOR40055640","since":"2004-09-01","amended_by":"BGBl. I Nr. 110/2004"} -->
 
 § 30f. (1) Der Bundesminister für Jugend und Familie ist ermächtigt, mit Verkehrsunternehmen des öffentlichen Verkehrs Verträge abzuschließen, wonach der Bund den Verkehrsunternehmen die im Tarif jeweils vorgesehenen Fahrpreise für die Beförderung der Schüler zur und von der Schule ersetzt, wenn sich die Verkehrsunternehmen verpflichten, einen Fahrausweis zur freien Beförderung der Schüler gegen Nachweis eines geleisteten Eigenanteiles des Schülers am Fahrpreis in Höhe von 19,6 € für jedes Schuljahr an den Schüler auszugeben, wobei der nach Abs. 3 vom Schüler geleistete Eigenanteil für dieses Schuljahr anzurechnen ist. Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung des Fahrpreisersatzes ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz unterliegt, vermindert er sich um den entsprechenden Betrag.
 (2) Der Fahrpreisersatz darf nur für Fahrten zwischen der Wohnung im Inland und der Schule sowie nur für Schüler geleistet werden, für die eine Schulbestätigung im Sinne des § 30e Abs. 3 beigebracht wird, und für die, sofern sie volljährig sind, Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Schülern, die nicht die österreichische Staatsbürgerschaft besitzen, überdies davon abhängig zu machen, daß eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Schüler Familienbeihilfe bezogen wird. Für die Erlangung der Schülerfreifahrt ist überdies ein Antrag des Erziehungsberechtigten erforderlich, wenn der Schüler minderjährig ist.
@@ -659,11 +657,10 @@ gewährleisten, auf Ansuchen fördern.
 (Anm.: Abs. 10 aufgehoben durch BGBl. I Nr. 103/2001)
 
 ## § 39f
-<!-- {"label":"§ 39f","id":"NOR40013681","since":"2000-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 39f","id":"NOR40055681","since":"2004-09-01","amended_by":"BGBl. I Nr. 110/2004"} -->
 
-§ 39f. (1) Die für die Schülerfreifahrten und Lehrlingsfreifahrten vorgesehenen Tarife können nur im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Wissenschaft, Verkehr und Kunst festgesetzt werden.
-(2) Der Bundesminister für Umwelt, Jugend und Familie ist ermächtigt, im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zur Durchführung von Schülerfreifahrten und Lehrlingsfreifahrten in Verkehrsverbünden oder Tarifverbünden Grund- und Finanzierungsverträge zu schließen.
-(3) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
+§ 39f. (1) Der Bundesminister für Umwelt, Jugend und Familie ist ermächtigt, im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zur Durchführung von Schülerfreifahrten und Lehrlingsfreifahrten in Verkehrsverbünden oder Tarifverbünden Grund- und Finanzierungsverträge zu schließen.
+(2) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
 
 ## § 39g
 <!-- {"label":"§ 39g","id":"NOR40044077","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
