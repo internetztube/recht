@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12110607","since":"1995-06-22","amended_by":"BGBl. Nr. 404/1995"} -->
+<!-- {"label":"Anl. 1","id":"NOR12110918","since":"1995-11-08","amended_by":"BGBl. Nr. 737/1995"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -72,6 +72,8 @@ Kontinuierlich betriebene Schachtöfen.
 Beschicken der Öfen, Überwachen des Brennprozesses und Ziehen des Materials.
 - 5. Gipsbrennereien
 Kontinuierlich betriebene Gipsbrenn- und -trocknungsanlagen. Beschicken der Brennanlagen, Überwachen des Brenn- und Trocknungsprozesses und Ziehen bzw. Abtransport des gebrannten Materials.
+- 5a. Gipskartonplattenerzeugung
+Bedienung der Dosier- und Mischstation, der Formstation und des Formstranges, Beaufsichtigung und Regelung des kontinuierlichen Trocknungsprozesses, Beaufsichtigung und Regelung der Formatsäge einschließlich Abnahme und Lagerung sowie die im kontinuierlichen Prozeß erforderliche Qualitätskontrolle.
 - 6. Magnesitbrennereien
 Der Brenn- und Schmelzprozeß, Vortrocknen und Aufbereiten des Rohmaterials, Brikettieren des Ofenaufgabematerials, Beschicken der Öfen, Ziehen, Fortschaffen und Aufbereiten des gebrannten oder geschmolzenen Materials.
 - 7. Magnesit-Dolomitbrennereien
@@ -700,7 +702,7 @@ Unbedingt erforderliche Tätigkeiten zur Durchführung gesetzlicher Pflichtprüf
     - aa) Unaufschiebbare, unvorhersehbare und kurzfristige Arbeiten der Notdienste zur Behebung von Störungen und Gebrechen an Kraftfahrzeugen, welche während der Fahrt auftreten oder vor Antritt der Fahrt festgestellt werden und die die Verkehrs- und Betriebssicherheit oder die Betriebsfähigkeit (im Sinne des Kraftfahrgesetzes) beeinträchtigen;
     - bb) unbedingt notwendiger Verkauf von Kraftfahrzeugersatzteilen und Kraftfahrzeugzubehör, soweit dies für die Erhaltung oder Wiederherstellung der Betriebsfähigkeit des Kraftfahrzeuges oder für die Verkehrssicherheit notwendig ist.
   - b) Installationsanlagen
-Unaufschiebbare Arbeiten zur Behebung von Störungen und Gebrechen an Heizungs- und Klimaanlagen sowie an Gas-, Wasserleitungs- und Elektroinstallationen.
+Unaufschiebbare Arbeiten zur Behebung von Störungen und Gebrechen an Heizungs-, Klima- und Kälteanlagen sowie Gas-, Wasserleitungs- und Elektroinstallationen.
   - c) Sende- und Empfangsanlagen
 Unaufschiebbare Arbeiten zur Behebung von Störungen und Gebrechen an
     - aa) Sende- und Empfangsanlagen von Nachrichtenagenturen, für das Verkehrswesen, für öffentliche Dienste, Sicherheitsdienste und im Gesundheitswesen;
