@@ -5554,7 +5554,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (5) Lehnt der Versicherungsträger den Kostenersatz gemäß Abs. 2 ganz oder zum Teil ab, so hat er die Ablehnung auf Antrag bescheidmäßig auszusprechen. Ein Kostenersatz gemäß Abs. 4 ist auf jeden Fall bescheidmäßig aufzuerlegen. Gegen Bescheide über Kostenersatz im Verfahren in Verwaltungssachen ist das gegen Bescheide der Versicherungsträger in Verwaltungssachen vorgesehene Rechtsmittel zulässig.
 
 ## § 360
-<!-- {"label":"§ 360","id":"NOR12113509","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 360","id":"NOR40017075","since":"2001-03-31","amended_by":"BGBl. I Nr. 28/2001"} -->
 
 **Rechts- und Verwaltungshilfe.**
 § 360. (1) Die Verwaltungsbehörden und die Gerichte sind verpflichtet, den im Vollzug dieses Bundesgesetzes an sie ergehenden Ersuchen der Versicherungsträger und des Hauptverbandes im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen. In gleicher Weise haben die Versicherungsträger (der Hauptverband) den Verwaltungsbehörden und den Gerichten Verwaltungshilfe zu leisten.
@@ -5562,6 +5562,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (3) Die Sozialversicherungsträger und der Hauptverband sind berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das zentrale Gewerberegister und in das automationsunterstützt geführte Firmenbuch zu nehmen, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben, insbesondere zur Erbringung von Leistungen und zur Durchführung des Versicherungs-, Melde- und Beitragswesens, notwendig ist. Die Berechtigung zur Einsicht in das Grundbuch umfaßt auch die Einsichtnahme in das Personenverzeichnis. Die Berechtigung zur Einsicht in das Firmenbuch umfaßt auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 139/1997)
 (5) Die Personenstandsbehörde, die das Sterbebuch führt, hat jeden Todesfall der Gebietskrankenkasse ihres Zuständigkeitsbereiches mitzuteilen.
+(6) Die Sozialversicherungsträger und der Hauptverband haben zur Sicherung der Unverwechselbarkeit und Richtigkeit der von ihnen verwendeten Daten sowie zur Durchführung ihrer Verfahren das Recht, das Verfahren der Meldebehörden nach § 14 Abs. 2 des Meldegesetzes 1991 in Anspruch zu nehmen. Sie sind verpflichtet, bei Änderungen (Feststellung, Richtigstellung usw.) von Familiennamen, Vornamen, Geschlechtsangabe, Staatsbürgerschaft und Geburtsdaten sowie der ZMR-Zahl (§ 16 Meldegesetz 1991) mit dem Zentralen Melderegister beim Bundesminister für Inneres zum Zwecke der Führung der Gleichsetzungstabelle (§ 16b Meldegesetz 1991 in der Fassung des Artikels II des Bundesgesetzes BGBl. I Nr. 28/2001) zusammenzuarbeiten und dort geänderte Daten zu verwenden, soweit dies zur eindeutigen Identifizierung einer Person notwendig ist. Leistungsansprüche, Anwartschaften oder deren Veränderungen können aus solchen Änderungen nicht abgeleitet werden.
 
 ## § 361
 <!-- {"label":"§ 361","id":"NOR40016395","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -6632,7 +6633,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (5) Die im Abs. 1, 3 und 4 bezeichneten Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
 
 ## § 460b
-<!-- {"label":"§ 460b","id":"NOR40016413","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 460b","id":"NOR40023774","since":"2001-03-31","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Mittel für Pensionen nach den Dienstordnungen**
 § 460b. Zur Deckung des Aufwandes für Leistungen auf Grund des Pensionsrechts nach der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs (DO. A), nach der Dienstordnung B für die Ärzte und Dentisten bei den Sozialversicherungsträgern Österreichs (DO. B) und nach der Dienstordnung C für die Arbeiter bei den Sozialversicherungsträgern Österreichs (DO. C) haben die Bediensteten sowohl von den monatlich fällig werdenden Bezügen als auch vom Urlaubszuschuss und von der Weihnachtsremuneration außer ihrem Beitrag zur gesetzlichen Pensionsversicherung einen Pensionsbeitrag zu leisten; dieser beträgt
@@ -6650,7 +6651,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 460c. Bezieher von Leistungen auf Grund des Pensionsrechts nach den Dienstordnungen haben von diesen Leistungen einen Beitrag in der Höhe von 2,3% zu leisten.
 
 ## § 460d
-<!-- {"label":"§ 460d","id":"NOR40016411","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 460d","id":"NOR40023775","since":"2001-03-31","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **ABSCHNITT X**
 **Elektronische Datenverarbeitung**
