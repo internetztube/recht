@@ -66,10 +66,73 @@ language_status: "official"
 § 7. (1) Die Auftraggeber sind verpflichtet, eine fortlaufend richtiggestellte Liste aller unmittelbar beschäftigten Heimarbeiter, Zwischenmeister und verwendeten Mittelspersonen in zweifacher Ausfertigung zu führen. Diese Verpflichtung gilt auch für Mittelspersonen und Zwischenmeister hinsichtlich der Personen, an die sie Heimarbeit weitergeben. Form und Inhalt der zu führenden Liste werden durch Verordnung des Bundesministers für soziale Verwaltung geregelt.
 (2) Bis zum 15. Jänner eines jeden Jahres ist die erste Ausfertigung der nach Abs. 1 zu führenden Liste dem Arbeitsinspektorat, in dessen Aufsichtsbezirk der zur Listenführung Verpflichtete seinen Standort hat, vorzulegen. Außerhalb dieses Termins sind Abschriften der Liste dem Arbeitsinspektorat auf besonderes Verlangen vorzulegen.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12094744","since":"1993-01-01","amended_by":"BGBl. Nr. 836/1992"} -->
+
+**Bekanntgabe der Arbeits- und Lieferungsbedingungen**
+§ 8. (1) Wer Heimarbeit vergibt, hat in den Räumen, in denen die Arbeit vergeben oder die Ware abgeliefert wird oder die Auszahlung erfolgt, einen Abdruck des Heimarbeitsgesetzes sowie eine Bekanntmachung der jeweils geltenden Arbeits- und Lieferungsbedingungen an gut sichtbarer Stelle zur Einsichtnahme für die mit Heimarbeit Beschäftigten aufzulegen.
+(2) Die Bekanntmachung hat zu enthalten:
+- a) Angaben über Zeit und Ort der Ausgabe und Ablieferung der Heimarbeit,
+- b) Angaben über das allenfalls vom Heimarbeiter (Zwischenmeister) beizustellende Material und dessen Verrechnung,
+- c) ein Entgeltverzeichnis,
+- d) Angaben über Zeit und Ort der Auszahlung der Entgelte,
+- e) Angaben, bis zu welcher Entgelthöhe die Beschäftigung als geringfügig im Sinne des § 5 des Allgemeinen Sozialversicherungsgesetzes - ASVG, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung anzusehen ist und daß der Heimarbeiter, wenn das von ihm erzielte Entgelt diese Höhe nicht oder nicht mehr erreicht, lediglich in der Unfallversicherung teilversichert ist; ferner einen Hinweis auf die Möglichkeit der freiwilligen Weiterversicherung (§§ 16 und 17 ASVG).
+(3) Das Entgeltverzeichnis hat die Artikelnummer oder die Bezeichnung des Arbeitsstückes sowie das Entgelt für jedes einzelne Arbeitsstück und die hiefür vorgesehene Arbeitszeit zu enthalten. Ist dies nicht möglich, so ist eine übersichtliche Berechnungsgrundlage des Entgeltes einzutragen. Bestehende Musterbücher sind beizuschließen.
+(4) Ist das Entgelt durch Heimarbeitsgesamtvertrag (§ 43) oder Heimarbeitstarif (§ 34) geregelt, so sind diese zur Einsichtnahme aufzulegen.
+(5) Wer Heimarbeit vergibt, hat für den Fall, daß die Heimarbeit in die Wohnung oder Arbeitsstätte des mit Heimarbeit Beschäftigten gebracht wird, dafür zu sorgen, daß diesem anläßlich der erstmaligen Vergabe von Heimarbeit sowie auf dessen Verlangen jederzeit ein Abdruck des Heimarbeitsgesetzes sowie die Arbeits- und Lieferungsbedingungen, insbesondere Heimarbeitsgesamtverträge und Heimarbeitstarife, zur Einsichtnahme vorgelegt werden. Jede Änderung des Heimarbeitsgesetzes sowie der Arbeits- und Lieferungsbedingungen ist dem mit Heimarbeit Beschäftigten bei der nächsten Zustellung von Heimarbeit zur Einsichtnahme zu bringen. Jede Einsichtnahme ist von dem mit Heimarbeit Beschäftigen zu bestätigen.
+(6) Allen mit Heimarbeit Beschäftigten ist überdies eine schriftliche Ausfertigung aller im Abs. 2 verlangten Angaben auszufolgen.
+(7) Die Vorschriften über die Entgeltverzeichnisse finden bei der Herstellung neuer Muster, die als Einzelstücke erst auszuarbeiten sind, keine Anwendung.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12094745","since":"1993-01-01","amended_by":"BGBl. Nr. 836/1992"} -->
+
+**Entgeltzahlung und Mitteilung der Abmeldung von der Pflichtversicherung**
+§ 9. (1) Das Entgelt ist einmal im Kalendermonat abzurechnen und auszuzahlen; anstelle des Kalendermonats kann der vier- bzw. fünfwöchige Beitragszeitraum gemäß § 44 Abs. 2 ASVG als Abrechnungszeitraum gewählt werden. Auf das zur Abrechnung gelangende Entgelt sind der geleisteten Arbeit entsprechende Vorschüsse zu leisten. In jedem Fall wird das Entgelt mit der Beendigung des Heimarbeitsverhältnisses fällig.
+(2) Meldet der Auftraggeber den Heimarbeiter von der Krankenversicherung ab, so hat er diesem unverzüglich eine Durchschrift der Abmeldung zu übermitteln.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12094746","since":"1993-01-01","amended_by":"BGBl. Nr. 836/1992"} -->
+
+**Ausgabe- und Abrechnungsnachweise**
+§ 10. (1) Der Auftraggeber hat über jede unmittelbare Ausgabe (Zustellung) von Heimarbeit an Heimarbeiter oder an Zwischenmeister (§§ 3 und 4), über jede Übernahme (Abholung) der durchgeführten Heimarbeit und über die Entgeltzahlung (§ 9) Nachweise in zweifacher Ausfertigung zu führen. Für Ausgabe (Zustellung), Übernahme (Abholung) und Entgeltzahlung kann ein gemeinsamer Nachweis geführt werden. Werden gesonderte Nachweise für die Ausgabe und Übernahme geführt, sind diese Nachweise dem Abrechnungsnachweis anzuschließen.
+(2) Die Nachweise über die Ausgabe (Zustellung) von Heimarbeit haben zu enthalten:
+- 1. Datum der Ausgabe (Zustellung)
+- 2. Artikelnummer oder Bezeichnung des Arbeitsstückes laut Entgeltverzeichnis und Menge der vergebenen Arbeiten,
+- 3. das für die vergebene Arbeit je Einheit gebührende Entgelt unter Angabe der hiefür vorgesehenen Arbeitszeit oder Berechnungsgrundlage und
+- 4. einen allfällig vereinbarten Liefertermin.
+(3) Die Nachweise über die Übernahme (Abholung) von Heimarbeit haben zu enthalten:
+- 1. Datum der Übernahme (Abholung) und
+- 2. Artikelnummer oder Bezeichnung des Arbeitsstückes laut Entgeltverzeichnis und Menge der gelieferten Arbeiten.
+(4) Die Nachweise über die Entgeltzahlung (Abrechnungsnachweise) haben zu enthalten:
+- 1. Bezeichnung des Abrechnungszeitraumes (§ 9)
+- 2. Bezeichnung der in den Abrechnungszeitraum fallenden Übernahme (Abholungsnachweise) (Abs. 3),
+- 3. Höhe des erzielten Arbeitsentgelts,
+- 4. Höhe des Entgelts gemäß § 25 unter Angabe des Beginns und Endes der Krankheit und der Berechnungsgrundlage je Werktag,
+- 5. Höhe des Feiertagsentgelts unter Angabe der Berechnungsgrundlage, des Berechnungszeitraumes, des Prozentsatzes und des Auszahlungstermines (§ 18 Abs. 4),
+- 6. Höhe des Urlaubsentgelts und der Urlaubsabfindung bzw. Urlaubsentschädigung unter Angabe der Berechnungsgrundlage, des Urlaubszeitraumes und des Prozentsatzes,
+- 7. Höhe des Urlaubszuschusses und der Weihnachtsremuneration unter Angabe der Berechnungsgrundlage, des Berechnungszeitraumes, des Prozentsatzes und des Auszahlungstermines (§ 27 Abs. 2),
+- 8. Höhe allfälliger Materialvergütungen und Unkostenzuschläge,
+- 9. Höhe der Familienbeihilfe,
+- 10. Höhe eines allfällig geleisteten Vorschusses,
+- 11. Höhe des jeweiligen Bruttobetrages,
+- 12. Höhe der Abzüge vom Bruttoentgelt und deren Aufschlüsselung,
+- 13. Höhe des jeweiligen Nettobetrages,
+- 14. Höhe des auszuzahlenden Betrages,
+- 15. Datum der Auszahlung (Überweisung).
+(5) Der mit Heimarbeit Beschäftigte hat den Erhalt des auszuzahlenden Betrages auf dem Abrechnungsnachweis zu bestätigen. Erfolgt die Entgeltauszahlung mittels Überweisung, so ist die Unterschrift, des mit Heimarbeit Beschäftigten durch den vom Auftraggeber einzutragenden Hinweis auf die Überweisung zu ersetzen.
+(6) Die gemäß Abs. 1 bis 4 zu führenden Nachweise sind jeweils mit fortlaufenden Nummern zu versehen. Für jeden Heimarbeiter ist ein eigener namentlich zuordenbarer Nachweis zu verwenden. Die Erstausfertigung ist drei Jahre im Betrieb des Auftraggebers nach Heimarbeitern und Namen geordnet aufzubewahren und auf Verlangen den Organen der Arbeitsinspektion, der Heimarbeitskommissionen, der Berufungskommission für Heimarbeit und dem zuständigen Krankenversicherungsträger vorzulegen. Die Zweitausfertigung ist dem mit Heimarbeit Beschäftigten zu übergeben und von diesem aufzubewahren. Der Auftraggeber hat dem mit Heimarbeit Beschäftigten eine entsprechende Vorrichtung zur Abheftung der Zweitausfertigungen zur Verfügung zu stellen.
+(7) Auftraggeber, die die Lohnverrechnung mittels automationsunterstützter Datenverarbeitung durchführen, können die Nachweise gemäß Abs. 1 bis 4 im gleichen Verfahren erstellen. Die Nachvollziehbarkeit und Überprüfbarkeit der Berechnung der Entgelte muß durch einen schriftlichen Ausdruck gewährleistet sein.
+(8) Abs. 2 Z 3 findet bei der Herstellung neuer Muster, die als Einzelstücke erst auszuarbeiten sind, keine Anwendung.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12094747","since":"1975-07-01"} -->
 
 § 11. Erfolgt die Vergabe der Heimarbeit durch Mittelspersonen, die gemäß § 4 gleichgestellt sind, so gilt § 10 für sie sinngemäß.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12094748","since":"1993-01-01","amended_by":"BGBl. Nr. 836/1992"} -->
+
+§ 12. An Sonntagen und an den im Arbeitsruhegesetz, BGBl. Nr. 144/1983, in seiner jeweils geltenden Fassung, angeführten Feiertagen darf weder Heimarbeit ausgegeben (zugestellt) noch durchgeführte Heimarbeit übernommen (abgeholt) werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12094749","since":"1975-07-01","amended_by":"BGBl. Nr. 303/1975"} -->
@@ -105,6 +168,20 @@ language_status: "official"
 (2) Wird Heimarbeit, für die nach Abs. 1 besondere Vorschriften erlassen worden sind, erstmalig vergeben, so ist in der nach § 5 zu erstattenden Anzeige ausdrücklich darauf hinzuweisen. Wurde Heimarbeit bereits vor der Erlassung solcher Vorschriften vergeben, so ist binnen einer Woche nach Inkrafttreten dieser Vorschriften eine neue Anzeige nach § 5 zu erstatten.
 (3) Wird Heimarbeit, bei der infolge ihrer besonderen Art erfahrungsgemäß das Leben oder die Gesundheit der damit Beschäftigten gefährdet erscheint, erstmalig vergeben und sind für diese Heimarbeit besondere Schutzvorschriften nach Abs. 1 nicht erlassen worden, so haben die Auftraggeber hierüber dem nach ihrem Standorte zuständigen Arbeitsinspektorat Anzeige zu erstatten. § 5 Abs. 2 findet Anwendung.
 (4) In Erzeugungszweigen, für die Vorschriften gemäß Abs. 1 nicht erlassen sind, kann das Arbeitsinspektorat im Einzelfalle die Vergebung bestimmter Heimarbeiten untersagen oder für die Durchführung von Heimarbeit Bedingungen vorschreiben, wenn infolge der besonderen Art der Heimarbeit das Leben, die Gesundheit oder die Sittlichkeit der mit Heimarbeit Beschäftigten gefährdet erscheint.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12094754","since":"1993-01-01","amended_by":"BGBl. Nr. 836/1992"} -->
+
+**III. Hauptstück**
+**Feiertags- und Urlaubsregelung, Leistung im Pflegefall,**
+**Krankenentgelt, Beendigung des Heimarbeitsverhältnisses und Abfertigung**
+**Abschnitt 1**
+**Entgeltzahlung für Feiertage**
+**Regelung für Heimarbeiter**
+§ 18. (1) Heimarbeiter haben für die im Arbeitsruhegesetz, BGBl. Nr. 144/1983, in seiner jeweils geltenden Fassung angeführten Feiertage Anspruch auf Feiertagsentgelt.
+(2) Das Feiertagsentgelt ist in Form eines Zuschlages zu leisten. Als Berechnungsgrundlage ist die Summe aus den im Berechnungszeitraum erzielten Arbeitsentgelten, allfälligen Urlaubsentgelten und allfälligen Entgelten gemäß § 25, ausschließlich allfälliger Unkostenzuschläge, heranzuziehen.
+(3) Der Zuschlag beträgt 4 vH. Für die Angehörigen der evangelischen Kirche AB und HB, der Altkatholischen Kirche und der Methodistenkirche beträgt der Zuschlag 4 1/3 vH. Er darf in das Arbeitsentgelt nicht einbezogen werden.
+(4) Das Feiertagsentgelt ist jeweils bei der ersten Entgeltzahlung nach dem 15. Juni und nach dem 15. Dezember abzurechnen und auszuzahlen. Hat der Heimarbeiter einen Anspruch auf Urlaubszuschuß und Weihnachtsremuneration, so kann das Feiertagsentgelt gemeinsam mit dem Urlaubszuschuß und der Weihnachtsremuneration abgerechnet und ausgezahlt werden. Endet das Heimarbeitsverhältnis früher, so ist das Feiertagsentgelt bei der letzten Entgeltabrechnung abzurechnen und auszuzahlen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12094755","since":"1961-04-27"} -->
@@ -174,6 +251,68 @@ language_status: "official"
 **Ablöseverbot**
 § 22a. Vereinbarungen zwischen Auftraggeber und Heimarbeiter, die für den Nichtverbrauch des Urlaubes Geld oder sonstige vermögenswerte Leistungen des Auftraggebers vorsehen, sind rechtsunwirksam.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12094762","since":"1993-01-01","amended_by":"BGBl. Nr. 836/1992"} -->
+
+**Abfindung und Urlaubsentschädigung**
+§ 23. (1) Wird das Beschäftigungsverhältnis des Heimarbeiters vor Erwerb eines Urlaubsanspruches (§ 20 Abs. 1) gelöst, so gebührt dem Heimarbeiter eine Abfindung der Anwartschaft auf Urlaub. Diese Abfindung ist je nach der Gesamtdauer des Beschäftigungsverhältnisses mit dem gemäß § 22 in Betracht kommenden Hundertsatz des Arbeitsentgeltes zu bemessen, das für den durch einen Urlaubsanspruch nicht erfaßten Zeitraum gebührt.
+(2) Wird das Beschäftigungsverhältnis vor Verbrauch des erworbenen Urlaubsanspruches gelöst, so gebührt dem Heimarbeiter eine Urlaubsentschädigung in der Höhe des Urlaubsentgeltes, das gebührt hätte, wenn der Urlaub tatsächlich verbraucht worden wäre. Die Urlaubsentschädigung umfaßt auch den aliquoten Urlaubszuschuß und die aliquote Weihnachtsremuneration für die Zeit des nicht verbrauchten Urlaubes.
+(3) Der Heimarbeiter verliert den Anspruch auf Urlaubsentschädigung und Abfindung, wenn er das Beschäftigungsverhältnis ohne wichtigen Grund vorzeitig auflöst.
+(4) Endet das Beschäftigungsverhältnis durch den Tod des Heimarbeiters, so gebührt die Urlaubsentschädigung beziehungsweise die Abfindung den Erben.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12094763","since":"1993-01-01"} -->
+
+**Regelung für Zwischenmeister und Mittelspersonen**
+§ 24. (1) Zwischenmeistern und Mittelspersonen, die unter die Bestimmungen des § 3 oder des § 4 fallen, gebührt als Urlaubsentgelt ein Zuschlag zu den erzielten reinen Arbeitsentgelten ohne Unkostenzuschläge, jedoch einschließlich der Feiertagsentgelte.
+(2) Der Zuschlag nach Abs. 1 und der Zeitpunkt der Auszahlung ist, sofern nicht durch Heimarbeitsgesamtvertrag eine Regelung getroffen wurde, von der Heimarbeitskommission durch Heimarbeitstarif festzusetzen. Der Zuschlag muß mit mindestens 10 vH bemessen sein. Liegt eine solche Festsetzung nicht vor, beträgt der Zuschlag 10 vH. Der Zuschlag ist für die Zeit vom 15. Dezember bis 14. Juni jeweils bei der ersten Entgeltzahlung nach dem 15. Juni, für die Zeit vom 15. Juni bis 14. Dezember jeweils bei der ersten Entgeltzahlung nach dem 15. Dezember auszuzahlen. Endet das Vertragsverhältnis früher, so ist der Zuschlag bei der letzten Entgeltzahlung abzurechnen und auszuzahlen.
+(3) Der Zuschlag gemäß Abs. 1 und 2 darf in das Arbeitsentgelt nicht einbezogen werden. Er ist im Abrechnungsnachweis gesondert auszuweisen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12094765","since":"1993-01-01","amended_by":"BGBl. Nr. 836/1992"} -->
+
+**Leistung im Pflegefall**
+§ 26. (1) Ist ein Zeitpunkt des Eintritts des Verhinderungsfalles dem Versicherungsschutz gemäß § 122 ASVG unterliegender Heimarbeiter an der Leistung seiner Arbeit wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (Wahl- oder Pflegekindes), welches das zwölfte Lebensjahr noch nicht überschritten hat, nachweislich verhindert, so hat er gegenüber dem zuständigen Krankenversicherungsträger Anspruch auf Entgeltersatz aus den Mitteln der Krankenversicherung bis zum Höchstausmaß von sechs Tagen. Dieser Anspruch besteht nur einmal innerhalb eines Kalenderjahres.
+(2) Das Ausmaß des Entgeltersatzes richtet sich nach dem täglichen Wochengeld gemäß § 3 Abs. 5 des Betriebshilfegesetzes, BGBl. Nr. 359/1982, in der jeweils geltenden Fassung.
+(3) Der Heimarbeiter ist verpflichtet, ohne Verzug die Arbeitsverhinderung dem zuständigen Krankenversicherungsträger unter Vorlage einer ärztlichen Bestätigung über die Notwendigkeit der Pflege (Abs. 1) und deren Dauer bekanntzugeben. Er ist weiters verpflichtet, ohne Verzug die Arbeitsverhinderung dem Auftraggeber bekanntzugeben und auf dessen Verlangen eine Ablichtung der ärztlichen Bestätigung vorzulegen.
+(4) Durch Arbeitsverhinderungen gemäß Abs. 1 wird das Heimarbeitsverhältnis nicht unterbrochen. Ein allfällig vereinbarter Liefertermin verschiebt sich entsprechend der Dauer der Arbeitsverhinderung.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12094766","since":"1993-01-01","amended_by":"BGBl. Nr. 836/1992"} -->
+
+**Abschnitt 4**
+**Urlaubszuschuß und Weihnachtsremuneration**
+§ 27. (1) Heimarbeiter haben Anspruch auf Urlaubszuschuß und Weihnachtsremuneration unter den Voraussetzungen und in dem Ausmaß, als solche Leistungen in dem für Betriebsarbeiten des betreffenden Erzeugungszweiges geltenden Kollektivvertrag vorgesehen sind. Werden diese Leistungen im Kollektivvertrag in Wochenlöhnen berechnet, so gebührt dem Heimarbeiter für jeden dem Betriebsarbeiter zustehenden Wochenlohn ein Zuschlag von 2 vH der im Abrechnungszeitraum erzielten Arbeitsentgelte einschließlich allfällig gezahlter Urlaubsentgelte, Feiertagsentgelte und Entgelte gemäß § 25, jedoch ausschließlich der Unkostenzuschläge. Ist in dem betreffenden Erzeugungszweig kein Kollektivvertrag wirksam, so können Regelungen über die Gewährung eines Urlaubszuschusses oder einer Weihnachtsremuneration durch Heimarbeitsgesamtvertrag oder Heimarbeitstarif getroffen werden.
+(2) Der Urlaubszuschuß ist jeweils bei Urlaubsantritt für den Urlaubszeitraum (§ 20 Abs. 2) abzurechnen und auszuzahlen. Der Auftraggeber kann auch einen anderen ein Jahr umfassenden Abrechnungszeitraum wählen. Wählt der Auftraggeber einen anderen Abrechnungszeitraum, so hat er dem Heimarbeiter nachweislich mitzuteilen, wann die Abrechnung und Auszahlung des Urlaubszuschusses erfolgt. Die Weihnachtsremuneration ist jeweils bei der Entgeltzahlung für den Monat November für die Zeit von Anfang Dezember des vergangenen Jahres bis Ende November des laufenden Jahres abzurechnen und auszuzahlen. Endet das Heimarbeitsverhältnis früher, so sind die aliquoten Teile des Urlaubszuschusses und der Weihnachtsremuneration bei der letzten Entgeltzahlung abzurechnen und auszuzahlen.
+(3) Für Zwischenmeister und Mittelspersonen können durch Heimarbeitsgesamtvertrag oder Heimarbeitstarif als Urlaubszuschuß und Weihnachtsremuneration Zuschläge zu den jeweils erzielten Arbeitsentgelten einschließlich der Feiertagsentgelte und Urlaubsentgelte, jedoch ausschließlich der Unkostenzuschläge, festgesetzt werden, die das Ausmaß des Urlaubszuschusses und der Weihnachtsremuneration für die Betriebsarbeiter des betreffenden Erzeugungszweiges im Durchschnitt nicht übersteigen dürfen. Die Regelung hat auch den Zeitpunkt der Auszahlung zu enthalten.
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12094767","since":"1993-01-01","amended_by":"BGBl. Nr. 836/1992"} -->
+
+**Abschnitt 5**
+**Beendigung des Heimarbeitsverhältnisses**
+§ 27a. (1) Das Heimarbeitsverhältnis endet
+- 1. zu dem vom Auftraggeber oder Heimarbeiter ausdrücklich erklärten Zeitpunkt oder
+- 2. 30 Tage nach der Ablieferung des letzten Auftrages, wenn der Auftraggeber dem Heimarbeiter innerhalb dieser Frist keinen weiteren Auftrag vergibt oder
+- 3. 30 Tage nach der Ablieferung des letzten Auftrages, wenn sich der Heimarbeiter grundlos weigert, innerhalb dieser Frist einen weiteren Auftrag anzunehmen.
+(2) Wird das Heimarbeitsverhältnis durch ausdrückliche Erklärung aufgelöst (Abs. 1 Z 1), so ist zwischen dem Zugang der Auflösungserklärung und dem erklärten Ende des Heimarbeitsverhältnisses eine Frist von mindestens einer Woche einzuhalten.
+(3) Der Heimarbeiter hat für die Woche nach dem Zugang der Auflösungserklärung Anspruch auf Vergabe von Heimarbeit im Ausmaß des Durchschnittsverdienstes der letzten 13 Wochen, in denen der Heimarbeiter Arbeitsaufträge erhalten hat (Abs. 4 letzter Satz).
+(4) Wir dem Heimarbeiter nach dem Zugang der Auflösungserklärung durch den Auftraggeber (Abs. 1 Z 1) keine Arbeit ausgegeben, so hat er Anspruch auf eine Entschädigung in Höhe eines Wochenentgeltes nach dem Durchschnitt der letzten 13 Wochen, in denen er Arbeitsaufträge erhalten hat. Für die Berechnung des Durchschnittsverdienstes sind die in den 13 Wochen erzielten Arbeitsentgelte einschließlich allfälliger Urlaubsentgelte, Feiertagsentgelte und Entgelte gemäß § 25, jedoch ausschließlich der Unkostenzuschläge, zu berücksichtigen; für Urlaubszuschuß und Weihnachtsremuneration ist ein Zuschlag von 14% hinzuzurechnen.
+(5) Wird dem Heimarbeiter nach dem Zugang der Auflösungserklärung eine geringere Arbeitsmenge ausgegeben, als dem Durchschnitt der letzten 13 Wochen entspricht, in denen er Arbeitsaufträge erhalten hat, so ist ihm die Differenz auf den Entgeltanspruch für eine Woche, berechnet nach dem Durchschnittsverdienst dieser 13 Wochen (Abs. 4 letzter Satz), zu bezahlen.
+(6) Hat das Heimarbeitsverhältnis weniger als 13 Wochen gedauert, so ist für die Berechnung der Ansprüche gemäß Abs. 3, 4 und 5 der Durchschnitt der Wochen, in denen der Heimarbeiter Arbeitsaufträge erhalten hat, heranzuziehen.
+(7) Der Anspruch gemäß Abs. 4 gebührt dem Heimarbeiter auch bei Beendigung des Heimarbeitsverhältnisses gemäß Abs. 1 Z 2.
+(8) Hält der Heimarbeiter die in Abs. 2 festgelegte Frist für die Auflösungserklärung grundlos nicht ein oder wird das Heimarbeitsverhältnis gemäß Abs. 1 Z 3 beendet, so verliert er seinen Anspruch auf die aliquoten Teile des Urlaubszuschusses und der Weihnachtsremuneration (§ 27 Abs. 2 letzter Satz).
+
+## § 27b
+<!-- {"label":"§ 27b","id":"NOR12094768","since":"1993-01-01","amended_by":"BGBl. Nr. 836/1992"} -->
+
+**Abfertigung**
+§ 27b. (1) Dem Heimarbeiter gebührt bei Beendigung des Heimarbeitsverhältnisses eine Abfertigung. Auf diese sind die §§ 23 und 23a des Angestelltengesetzes, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung nach Maßgabe der folgenden Bestimmungen anzuwenden.
+(2) Für die Bemessung der Anwartschaftszeiten sind die Zeiten zwischen erster Auftragsvergabe und Beendigung des Heimarbeitsverhältnisses heranzuziehen.
+(3) Für die Berechnung der Höhe des Abfertigungsanspruches ist der monatliche Durchschnittsverdienst des vor der Beendigung des Heimarbeitsverhältnisses liegenden Arbeitsjahres, einschließlich Urlaubsentgelt, Feiertagsentgelt und Entgelt gemäß § 25, jedoch ausschließlich der Unkostenzuschläge, heranzuziehen. Zu dem monatlichen Durchschnittsverdienst ist ein Zuschlag von 14% für Urlaubszuschuß und Weihnachtsremuneration hinzuzurechnen.
+(4) Wird das Heimarbeitsverhältnis durch den Auftraggeber gemäß § 27a Abs. 1 Z 1 aufgelöst und erhält der Heimarbeiter innerhalb von 30 Tagen einen weiteren Arbeitsauftrag, so sind die Anwartschaftszeiten aus den Heimarbeitsverhältnissen zusammenzurechnen.
+(5) Zeiten eines Arbeitsverhältnisses des Heimarbeiters zum selben Auftraggeber sind für die Abfertigung nur zu berücksichtigen, wenn das Arbeitsverhältnis dem Heimarbeitsverhältnis unmittelbar vorangegangen ist. Nicht zu berücksichtigen sind Zeiten, für die der Heimarbeiter als Arbeitnehmer im Betrieb desselben Auftraggebers bereits eine Abfertigung erhalten hat.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12094769","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
 
@@ -200,12 +339,35 @@ language_status: "official"
 - f) einen Kataster der von ihnen erlassenen Heimarbeitstarife und der hinterlegten Heimarbeitsgesamtverträge zu führen.
 (2) Zur Erledigung der in Abs. 1 lit. d angeführten Aufgabe hat die Heimarbeitskommission einen Ausschuß (Entgeltberechnungsausschuß) einzusetzen.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR12094771","since":"1993-01-01"} -->
+
+**Zusammensetzung**
+§ 30. (1) Die Heimarbeitskommission besteht aus einem Vorsitzenden und nach Bedarf aus einem oder mehreren Stellvertretern sowie aus der erforderlichen Zahl von Mitgliedern.
+(2) Die Mitglieder sind den Gruppen der Auftraggeber, der Heimarbeiter, der Zwischenmeister und der Mittelspersonen unter Bedachtnahme auf den jeweiligen fachlichen Wirkungsbereich der Heimarbeitskommission zu entnehmen. Die Mitglieder können auch dem Kreise der Funktionäre und Angestellten der Interessenvertretungen der in Betracht kommenden Gruppen entnommen werden.
+(3) Der Heimarbeitskommission gehören ferner als Mitglieder eine entsprechende Zahl von Fachleuten mit beratender Stimme an, die, ohne einer der unter Abs. 2 genannten Gruppen anzugehören, die erforderlichen Kenntnisse und Erfahrungen auf dem einschlägigen Gebiete der Heimarbeit besitzen.
+(4) Der Vorsitzende und seine Stellvertreter werden vom Bundesminister für soziale Verwaltung auf Grund eines gemeinsamen Vorschlages der Bundeskammer für Arbeiter und Angestellte, des Österreichischen Gewerkschaftsbundes und der Bundeskammer der gewerblichen Wirtschaft bestellt. Sie haben, wenn sie nicht schon als öffentliche Beamte zur unparteiischen und gewissenhaften Ausübung der Amtspflichten verpflichtet wurden, dieses Gelöbnis vor dem Bundesminister für soziale Verwaltung zu leisten.
+(5) Die Mitglieder werden vom Bundesminister für soziale Verwaltung bestellt. Die Bestellung der in Abs. 2 genannten Mitglieder erfolgt auf Grund von Vorschlägen der gesetzlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber, und zwar sind die Vorschläge hinsichtlich der Mitglieder aus dem Kreise der Heimarbeiter von der Bundeskammer für Arbeiter und Angestellte im Einvernehmen mit dem Österreichischen Gewerkschaftsbund und hinsichtlich der Mitglieder aus den Kreisen der Auftraggeber, der Zwischenmeister und der Mittelspersonen von der Bundeskammer der gewerblichen Wirtschaft zu erstatten. Die Bestellung der in Abs. 3 genannten Mitglieder erfolgt auf Grund von Vorschlägen, die für je die Hälfte der Mitglieder von der Bundeskammer für Arbeiter und Angestellte und von der Bundeskammer der gewerblichen Wirtschaft zu erstatten sind.
+(6) Wird das Vorschlagsrecht gemäß Abs. 4 und 5 nicht binnen zwei Monaten nach Aufforderung ausgeübt, so ist der Bundesminister für soziale Verwaltung bei der Bestellung an Vorschläge nicht gebunden.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12094772","since":"1975-07-01"} -->
 
 § 31. (1) Als Vorsitzende, Stellvertreter und Mitglieder können nur österreichische Staatsbürger berufen werden, die das 24. Lebensjahr vollendet haben und eigenberechtigt sind. Ausgeschlossen vom Amt eines Vorsitzenden, Stellvertreters oder Mitgliedes sind Personen, die nach dem Geschwornen- und Schöffenlistengesetz, BGBl. Nr. 135/1946, in der jeweils geltenden Fassung wegen einer strafgerichtlichen Verurteilung zum Amt eines Geschwornen oder Schöffen unfähig sind.
 (2) Die Vorsitzenden, Stellvertreter und Mitglieder werden gemeinsam für eine Amtsdauer von fünf Jahren berufen. Das Amt von Vorsitzenden, Stellvertretern und Mitgliedern, die innerhalb der allgemeinen fünfjährigen Amtsdauer berufen werden, endet mit deren Ablauf. Sie haben bei Ausscheiden infolge des Ablaufes der allgemeinen Amtsdauer ihr Amt bis zur Wiederbesetzung auszuüben. Wiederbestellung ist zulässig. Die Mitglieder haben vor Antritt ihres Amtes dem Vorsitzenden (Stellvertreter) durch Handschlag die gewissenhafte und unparteiische Ausübung des Amtes zu geloben.
 (3) Der Bundesminister für soziale Verwaltung hat einen Vorsitzenden, einen Stellvertreter oder ein Mitglied seines Amtes zu entheben, wenn ein der Bestellung entgegenstehendes gesetzliches Hindernis bekannt wird oder wenn der Betreffende sich einer groben Verletzung oder dauernden Vernachlässigung seiner Amtspflichten schuldig gemacht hat. Ein Mitglied ist auch dann zu entheben, wenn in seiner Berufstätigkeit eine Änderung eintritt, durch die es nicht mehr geeignet erscheint, die Interessen jener Gruppe wahrzunehmen, zu deren Vertretung es bestellt wurde. Der Bundesminister für soziale Verwaltung kann ferner einen Vorsitzenden, einen Stellvertreter oder ein Mitglied auf begründeten Antrag der Stelle, auf deren Vorschlag die Bestellung erfolgte, seines Amtes entheben; zugleich mit dem Antrag auf Enthebung ist ein neuer Besetzungsvorschlag zu erstatten.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12094773","since":"1993-01-01"} -->
+
+**Verhandlungs- und Beschlußfähigkeit**
+§ 32. (1) Die Heimarbeitskommission faßt ihre Beschlüsse in Senaten, die verschieden zusammengesetzt sind, je nachdem es sich um Ansprüche der Heimarbeiter, Zwischenmeister oder Mittelspersonen handelt.
+(2) Den Vorsitz im Senat führt der Vorsitzende (Stellvertreter) der Heimarbeitskommission. Er hat in den Senat zu berufen:
+- a) wenn es sich um Angelegenheiten handelt, die Ansprüche der Heimarbeiter betreffen, mindestens je zwei Mitglieder mit Stimmrecht aus der Gruppe der Auftraggeber und aus der Gruppe der Heimarbeiter sowie als Mitglieder mit beratender Stimme je ein Mitglied aus der Gruppe der Zwischenmeister und aus der Gruppe der Mittelspersonen und mindestens ein Mitglied aus der Gruppe der Fachleute;
+- b) wenn es sich um Angelegenheiten handelt, die Ansprüche der Zwischenmeister betreffen, mindestens je zwei Mitglieder mit Stimmrecht aus der Gruppe der Auftraggeber und aus der Gruppe der Zwischenmeister sowie mindestens je ein Mitglied mit beratender Stimme aus der Gruppe der Heimarbeiter und aus der Gruppe der Fachleute. An Stelle der Mitglieder aus der Gruppe der Zwischenmeister treten solche aus der Gruppe der Mittelspersonen, wenn es sich um Angelegenheiten handelt, die Ansprüche der Mittelspersonen betreffen. Bei der Auswahl der Mitglieder innerhalb der einzelnen Gruppen soll auf den Erzeugungszweig, für den eine Regelung getroffen werden soll, tunlichst Bedacht genommen werden.
+(3) Wenn es sich um allgemeine Angelegenheiten der Heimarbeitskommission, insbesondere um die Frage der Zusammensetzung des Entgeltberechnungsausschusses handelt, ist ein Senat nach den Bestimmungen des Abs. 2 lit. a, jedoch mit der doppelten Anzahl der Mitglieder, zu bilden. Dieser Senat kann aus seiner Mitte einen Unterausschuß, bestehend aus dem Vorsitzenden (Stellvertreter) und je einem Mitglied aus der Gruppe der Auftraggeber und der Heimarbeiter wählen und mit der Aufgabe betrauen, im Bedarfsfalle weitere Mitglieder des Entgeltberechnungsausschusses zu bestellen. Diesem Unterausschuß ist mit beratender Stimme je ein Mitglied aus der Gruppe der Zwischenmeister und der Mittelspersonen beizuziehen.
+(4) Die Senate sind verhandlungs- und beschlußfähig, wenn außer dem Vorsitzenden oder dessen Stellvertreter von jeder stimmberechtigten Gruppe mindestens zwei Mitglieder anwesend sind.
+(5) Sind die Mitglieder einer stimmberechtigten Gruppe in der Überzahl, so haben in dieser Gruppe die dem Alter nach jüngsten Mitglieder, soweit sie überzählig sind, kein Stimmrecht.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12094774","since":"1975-07-01"} -->
@@ -259,6 +421,18 @@ Der Vorsitzende darf sich der Stimme nicht enthalten.
 (3) Der Entgeltberechnungsausschuß ist verhandlungs- und beschlußfähig, wenn außer dem Vorsitzenden oder dessen Stellvertreter beide der in Betracht kommenden Gruppen vertreten sind. Im übrigen gelten die Bestimmungen des § 33.
 (4) Der Entgeltberechnungsausschuß kann die Entscheidung hinsichtlich einzelner seiner Aufgaben dem Vorsitzenden (Stellvertreter) übertragen. Zur Beschlußfassung hierüber ist Stimmeneinhelligkeit erforderlich.
 (5) Wenn der Entgeltberechnungsausschuß bei einer Überprüfung gemäß § 29 Abs. 1 lit. d die Unrichtigkeit einer Entgeltberechnung feststellt, hat er über das für die Stück- oder Leistungseinheit gebührende Entgelt in einem Feststellungsbescheid abzusprechen. Dieser ist auch dem zuständigen Arbeitsinspektorat zur Kenntnis zu bringen. Rechtskräftige Entscheidungen dieser Art sind für die Parteien rechtsverbindlich.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12094780","since":"1993-01-01"} -->
+
+**Berufungskommission für Heimarbeit**
+§ 39. (1) Über Berufungen gegen Bescheide der Entgeltberechnungsausschüsse entscheidet die beim Bundesministerium für soziale Verwaltung errichtete Berufungskommission für Heimarbeit.
+(2) Die Berufungskommission besteht aus einem Vorsitzenden und nach Bedarf aus einem oder mehreren Stellvertretern sowie aus der erforderlichen Zahl von Beisitzern. Der Vorsitzende und seine Stellvertreter müssen Richter sein.
+(3) Die Beisitzer sind aus den Gruppen der Auftraggeber, der Heimarbeiter, der Zwischenmeister und der Mittelspersonen unter Berücksichtigung der wichtigsten, in den Wirkungsbereich der Heimarbeitskommission fallenden Erzeugungszweige zu entnehmen. Funktionäre und Angestellte der Interessenvertretungen der in Betracht kommenden Gruppen gelten hiebei als Angehörige dieser Gruppen.
+(4) Der Vorsitzende (Stellvertreter) wird vom Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für soziale Verwaltung nach Anhörung der Bundeskammer für Arbeiter und Angestellte, des Österreichischen Gewerkschaftsbundes und der Bundeskammer der gewerblichen Wirtschaft ernannt.
+(5) Die Beisitzer werden vom Bundesminister für soziale Verwaltung auf Grund von Vorschlägen bestellt, die hinsichtlich der Beisitzer aus der Gruppe der Heimarbeiter von der Bundeskammer für Arbeiter und Angestellte im Einvernehmen mit dem Österreichischen Gewerkschaftsbund, hinsichtlich der Beisitzer aus den Gruppen der Auftraggeber, Zwischenmeister und Mittelspersonen von der Bundeskammer der gewerblichen Wirtschaft zu erstatten sind. Wird das Vorschlagsrecht nicht binnen zwei Monaten nach Aufforderung ausgeübt, so ist der Bundesminister für soziale Verwaltung bei der Bestellung an Vorschläge nicht gebunden.
+(6) Der Vorsitzende und seine Stellvertreter sowie die Beisitzer der Berufungskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
+(7) Vorsitzende, Stellvertreter und Mitglieder der Heimarbeitskommissionen sind vom Amt als Beisitzer der Berufungskommission ausgeschlossen. Im übrigen ist für den Vorsitzenden, die Stellvertreter und die Beisitzer der Berufungskommission § 31 Abs. 1 und 2 anzuwenden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12094781","since":"1961-04-27"} -->
@@ -437,6 +611,12 @@ dem Österreichischen Statistischen Zentralamt in Wien, den nach dem örtlichen 
 
 **Stempel- und Gebührenfreiheit**
 § 63. Die in Verfahren nach diesem Bundesgesetz erforderlichen Schriften und Amtshandlungen sind von den Stempelgebühren und den Bundes-Verwaltungsabgaben befreit.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12094806","since":"1993-01-01","amended_by":"BGBl. Nr. 836/1992"} -->
+
+Strafbestimmungen
+§ 64. Personen, die den Vorschriften dieses Bundesgesetzes, mit Ausnahme der §§ 26, 27a und 27b, oder einer auf Grund dieses Bundesgesetzes erlassenen Vorschrift (Verordnungen oder Bescheide) zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften strenger zu bestrafen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 S, im Wiederholungsfall von 2 000 S bis 60 000 S zu bestrafen. In gleicher Weise ist zu bestrafen, wer sich einer erheblichen oder wiederholten Unterentlohnung (§ 52 Abs. 2) schuldig macht. Verstöße gegen § 14 Abs. 1 sind, sofern die Tat nicht nach anderen Vorschriften strenger zu bestrafen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 100 000 S zu bestrafen.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12094807","since":"1961-04-27"} -->
