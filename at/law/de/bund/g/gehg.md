@@ -157,7 +157,7 @@ M BO 1, M ZO 1, H 1, PT 1 oder PT 2 (mit Hochschulbildung) oder für einen Richt
 (2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfaßt
 - 1. bei Studien, auf die ausschließlich das Universitäts-Studiengesetz (UniStG), BGBl. I Nr. 48/1997, und die auf Grund des UniStG zu beschließenden Studienpläne anzuwenden sind, höchstens die in der Anlage 1 UniStG für die betreffende Studienrichtung vorgesehene Studiendauer,
 - 2. bei Studien, auf die das Allgemeine Hochschul-Studiengesetz, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze anzuwenden sind, und bei Studien, auf die die nach dem Allgemeinen Hochschul-Studiengesetz erlassenen besonderen Studiengesetze auf Grund des § 77 Abs. 2 UniStG anzuwenden sind, höchstens die in den besonderen Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehene Studiendauer,
-- 3. bei Studien, auf die weder Z 1 noch Z 2 zutrifft, höchstens das in der Anlage festgesetzte Ausmaß.
+- 3. bei Studien, auf die weder Z 1 noch Z 2 zutrifft, höchstens das in der Anlage 1 festgesetzte Ausmaß.
 (2b) Hat der Beamte nach einem Diplomstudium, auf das das UniStG oder das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen und
   - 1. a) war auf dieses Doktoratsstudium weder das UniStG noch das Allgemeine Hochschul-Studiengesetz anzuwenden oder
   - b) wird die Dauer des Doktoratsstudiums in den Studienvorschriften nicht genau festgelegt,
