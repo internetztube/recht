@@ -202,6 +202,12 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 (3) Anträge eines Drittels der Mitglieder des Nationalrates, des Bundesrates oder eines Landtages gemäß Art. 140 Abs. 1 des Bundes-Verfassungsgesetzes müssen nicht durch einen bevollmächtigten Rechtsanwalt eingebracht werden.
 (4) Die Eingaben können auch Rechtsausführungen enthalten.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR12016153","since":"1997-08-01","amended_by":"BGBl. I Nr. 88/1997"} -->
+
+§ 17a. (1) Für Anträge einzelner, mit Ausnahme von Gebietskörperschaften, nach § 15 Abs. 1 - einschließlich der Beilagen - ist spätestens im Zeitpunkt ihrer Überreichung eine Gebühr von 2 500 S zu entrichten. Die Gebühr ist durch Aufkleben von Stempelmarken auf einer Ausfertigung des Antrages oder durch Einzahlung mit Erlagschein auf das Konto des Finanzamtes für Gebühren und Verkehrsteuern in Wien unter Angabe des Verwendungszwecks zu entrichten. Die Stempelmarken sind durch amtliche Überstempelung mit einer Amtsstampiglie des Gerichtshofes so zu entwerten, daß der Stempelaufdruck zum Teil auf dem farbigen Feld der Stempelmarke und zum Teil auf dem die Marke tragenden Papier ersichtlich wird. Bei Entrichtung durch Erlagscheineinzahlung ist der postamtlich bestätigte Nachweis der Beschwerdeschrift anzuschließen; eine Rückgabe des Zahlungsnachweises an den Beschwerdeführer ist nur nach Anbringen eines deutlichen Sichtvermerkes durch die Einlaufstelle des Gerichtshofes möglich; auf der beim Gerichtshof verbleibenden Beschwerdeausfertigung ist von einem Organ der Einlaufstelle zu bescheinigen, daß die durch Erlagscheineinzahlung erfolgte Gebührenentrichtung nachgewiesen wurde. Im übrigen gelten - mit Ausnahme des § 14 des Gebührengesetzes 1957, BGBl. Nr. 267 in der jeweils geltenden Fassung - die auch für Eingaben maßgeblichen sonstigen Bestimmungen des Gebührengesetzes sinngemäß. Die Erhebung der Gebühr, die eine in Wertzeichen zu entrichtende Abgabe im Sinne der Bundesabgabenordnung, BGBl. Nr. 194/1961 in der jeweils geltenden Fassung, ist, obliegt in erster Instanz dem Finanzamt für Gebühren und Verkehrsteuern in Wien. Die Gebühr ist eine ausschließliche Bundesabgabe.
+(2) Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrates durch Verordnung diese Gebühr zu erhöhen, sobald und soweit sich der vom Österreichischen Statistischen Zentralamt verlautbarte Verbraucherpreisindex 1996 oder der an seine Stelle tretende Index gegenüber der für Jänner 1997 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrundegelegten Indexzahl um mehr als 10 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes im Verhältnis der Veränderung der für Jänner 1997 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf volle zehn Schilling abzurunden.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12004572","since":"1953-07-05"} -->
 
@@ -774,7 +780,7 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12016155","since":"1997-08-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
-§ 90. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
+§ 90. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 17a, soweit dessen Abs. 2 nicht anderes bestimmt, der Bundesminister für Finanzen, im übrigen der Bundeskanzler betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160057","since":"1991-01-01"} -->
