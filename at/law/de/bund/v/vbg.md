@@ -129,6 +129,12 @@ weniger als 6 Monaten ........................... 1 Woche,
 Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie nach Monaten bemessen ist, mit dem Ablauf eines Kalendermonates zu enden. Bei der Berechnung der Kündigungsfrist ist § 24 Abs. 10 sinngemäß anzuwenden.
 (2) Während der Kündigungsfrist sind dem Vertragsbediensteten auf sein Verlangen wöchentlich mindestens acht Arbeitsstunden zum Aufsuchen eines neuen Dienstpostens ohne Schmälerung des Entgeltes freizugeben.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR12095275","since":"1966-07-13","amended_by":"BGBl. Nr. 110/1966"} -->
+
+Sonderverträge
+§ 36. In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von den Bestimmungen dieses Bundesgesetzes abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundeskanzleramtes und des Bundesministeriums für Finanzen.
+
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR12098124","since":"1961-07-01","amended_by":"BGBl. Nr. 663/1977"} -->
 
