@@ -81,10 +81,10 @@ language_status: "official"
 (5) In der gemäß Abs. 2 oder 3 erlassenen Verordnung ist der Entscheidungsträger (§ 22) zu bezeichnen, dem die Durchführung des Bundespflegegeldgesetzes hinsichtlich der einbezogenen Personengruppen obliegt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12110284","since":"1995-07-01","amended_by":"BGBl. Nr. 131/1995"} -->
+<!-- {"label":"§ 4","id":"NOR12111479","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Anspruchsvoraussetzungen**
-§ 4. (1) Das Pflegegeld gebührt bei Zutreffen der Anspruchsvoraussetzungen ab Vollendung des dritten Lebensjahres, wenn auf Grund einer körperlichen, geistigen oder psychischen Behinderung oder einer Sinnesbehinderung der ständige Betreuungs- und Hilfsbedarf (Pflegebedarf) voraussichtlich mindestens sechs Monate andauern wird oder würde.
+§ 4. (1) Das Pflegegeld gebührt bei Zutreffen der Anspruchsvoraussetzungen ab Vollendung des dritten Lebensjahres, wenn auf Grund einer körperlichen, geistigen oder psychischen Behinderung oder einer Sinnesbehinderung der ständige Betreuungs- und Hilfsbedarf (Pflegebedarf) voraussichtlich mindestens sechs Monate andauern wird oder würde. Anspruch auf Pflegegeld vor Vollendung des dritten Lebensjahres besteht jedoch dann, wenn damit für den Pflegebedürftigen eine besondere Härte vermieden wird; insbesondere sind hiebei die persönlichen, wirtschaftlichen und familiären Umstände zu berücksichtigen.
 (2) Anspruch auf Pflegegeld besteht in Höhe der
 Stufe 1:
 für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 50 Stunden monatlich beträgt;
@@ -107,20 +107,20 @@ für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stun
 - 4. Mindesteinstufungen für bestimmte Gruppen von behinderten Personen mit einem weitgehend gleichartigen Pflegebedarf.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12108163","since":"1994-01-01","amended_by":"BGBl. Nr. 27/1994"} -->
+<!-- {"label":"§ 5","id":"NOR12111480","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **3. ABSCHNITT**
 **Pflegegeld**
-**Höhe des Pflegegeldes**
-§ 5. (1) Das Pflegegeld gebührt zwölfmal jährlich und beträgt monatlich in Stufe 1 2 500 S,
-Stufe 2 3 500 S,
-Stufe 3 5 400 S,
-Stufe 4 8 100 S,
-Stufe 5 11 000 S,
-Stufe 6 15 000 S und in Stufe 7 20 000 S.
-(2) An die Stelle dieser Beträge treten mit Wirkung vom 1. Jänner 1994 und in der Folge mit Wirkung vom 1. Jänner 1995 die mit dem Anpassungsfaktor des § 108f ASVG vervielfachten und gemäß § 18 Abs. 3 auf volle Schillingbeträge gerundeten Beträge. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen.
-(3) Der Bundesminister für Arbeit und Soziales hat die sich gemäß Abs. 2 ergebenden Beträge für jedes Jahr durch Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
-(4) Die Anpassung des Pflegegeldes ist von Amts wegen vorzunehmen.
+Höhe des Pflegegeldes
+§ 5. Das Pflegegeld gebührt zwölfmal jährlich und beträgt
+monatlich in
+Stufe 1 ....................................... 2 000 S,
+Stufe 2 ....................................... 3 688 S,
+Stufe 3 ....................................... 5 690 S,
+Stufe 4 ....................................... 8 535 S,
+Stufe 5 ....................................... 11 591 S,
+Stufe 6 ....................................... 15 806 S und in
+Stufe 7 ....................................... 21 074 S.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12109804","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -154,14 +154,14 @@ Stufe 6 15 000 S und in Stufe 7 20 000 S.
 (3) Zu Unrecht empfangene Vorschüsse sind dem Entscheidungsträger nach § 11 zu ersetzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12110285","since":"1995-07-01","amended_by":"BGBl. Nr. 131/1995"} -->
+<!-- {"label":"§ 9","id":"NOR12111481","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Beginn, Änderung und Ende des Anspruches**
-§ 9. (1) Das Pflegegeld gebührt mit Beginn des Monates, in dem die Voraussetzungen für die Zuerkennung erfüllt sind, frühestens aber mit Beginn des Monates, in dem der Antrag gestellt oder in dem das amtswegige Verfahren zur Feststellung der Anspruchsvoraussetzungen gemäß § 4 durch einen Unfallversicherungsträger eingeleitet wurde. Das Pflegegeld gebührt, wenn die Leistungszuständigkeit des Landes entfällt, weil der Bund gemäß § 3 für die Leistung des Pflegegeldes zuständig wird, bei Zutreffen der Voraussetzungen mit Beginn des auf den Zeitpunkt des Entfalles der Leistungszuständigkeit des Landes folgenden Monates; das Verfahren zur Feststellung der Anspruchsvoraussetzungen gemäß § 4 ist in diesem Fall von Amts wegen einzuleiten.
+§ 9. (1) Das Pflegegeld gebührt mit Beginn des auf die Antragstellung oder die Einleitung des amtswegigen Verfahrens zur Feststellung der Anspruchsvoraussetzungen gemäß § 4 durch einen Unfallversicherungsträger folgenden Monates. Das Pflegegeld gebührt, wenn die Leistungszuständigkeit des Landes entfällt, weil der Bund gemäß § 3 für die Leistung des Pflegegeldes zuständig wird, bei Zutreffen der Voraussetzungen mit Beginn des auf den Zeitpunkt des Entfalles der Leistungszuständigkeit des Landes folgenden Monates; das Verfahren zur Feststellung der Anspruchsvoraussetzungen gemäß § 4 ist in diesem Fall von Amts wegen einzuleiten. Der Anspruch auf Pflegegeld erlischt mit dem Todestag des Anspruchsberechtigten. In diesem Kalendermonat gebührt nur der verhältnismäßige Teil des Pflegegeldes.
 (2) Wenn eine Voraussetzung für die Gewährung von Pflegegeld wegfällt, ist das Pflegegeld zu entziehen; wenn eine für die Höhe des Pflegegeldes wesentliche Veränderung eintritt, ist das Pflegegeld neu zu bemessen.
 (3) Die Entziehung oder Neubemessung des Pflegegeldes wird mit dem auf die wesentliche Veränderung folgenden Monat wirksam. Von diesem Grundsatz gelten folgende Ausnahmen:
 - 1. die Entziehung oder Herabsetzung des Pflegegeldes wegen einer Veränderung im Ausmaß des Pflegebedarfes wird mit Ablauf des Monates wirksam, der auf die Zustellung des Bescheides folgt, mit dem die Entziehung oder Herabsetzung ausgesprochen wurde;
-- 2. die Erhöhung des Pflegegeldes wegen einer Veränderung im Ausmaß des Pflegebedarfes wird mit Beginn des Monates wirksam, in dem die wesentliche Veränderung geltend gemacht oder von Amts wegen ärztlich festgestellt wurde;
+- 2. die Erhöhung des Pflegegeldes wegen einer Veränderung im Ausmaß des Pflegebedarfes wird mit Beginn des Monates wirksam, der auf die Geltendmachung der wesentlichen Veränderung oder die amtswegige ärztliche Feststellung folgt;
 - 3. die Neubemessung des Pflegegeldes, die sich auf Grund von gesetzlichen Änderungen oder der alljährlichen Anpassung der nach § 7 auf das Pflegegeld anzurechnenden Leistungen ergibt, wird mit Beginn des Monates wirksam, in dem diese Änderung eingetreten ist.
 
 ## § 10
@@ -183,17 +183,19 @@ Stufe 6 15 000 S und in Stufe 7 20 000 S.
 (7) (Anm.: aufgehoben durch BGBl. Nr. 131/1995)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12107007","since":"1993-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR12111482","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Ruhen des Anspruches**
-§ 12. (1) Der Anspruch auf Pflegegeld ruht während eines stationären Aufenthaltes in einer Krankenanstalt ab dem Beginn der fünften Woche dieser Pflege, wenn ein in- oder ausländischer Träger der Sozialversicherung oder der Bund für die Kosten der Pflege der allgemeinen Gebührenklasse in einer in- oder ausländischen Krankenanstalt aufkommt.
-(2) Für die Dauer der Rentenumwandlung gemäß § 56 KOVG 1957, § 61 HVG oder § 2 OFG ruht der Anspruch auf Pflegegeld.
-(3) Für die Dauer der Unterbringung des Anspruchsberechtigten auf Kosten des Bundes in einer Anstalt für geistig abnorme Rechtsbrecher gemäß § 21 Abs. 1 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, ruht der Anspruch auf Pflegegeld.
-(4) Für die Zeit des Ruhens des Anspruches auf Pflegegeld gemäß Abs. 2 oder 3 gebührt ein Taschengeld in Höhe von 20 vH des Pflegegeldes der Stufe 3.
-(5) Hat der Entscheidungsträger Pflegegelder angewiesen, die gemäß Abs. 1, 2 oder 3 nicht mehr auszuzahlen waren, so sind diese Pflegegelder auf das Taschengeld oder auf künftig auszuzahlendes Pflegegeld anzurechnen.
+§ 12. (1) Der Anspruch auf Pflegegeld ruht während eines stationären Aufenthaltes in einer Krankenanstalt ab dem Tag, der auf die Aufnahme folgt, wenn ein in- oder ausländischer Träger der Sozialversicherung, der Bund oder eine Krankenfürsorgeanstalt für die Kosten der Pflege der allgemeinen Gebührenklasse in einer in- oder ausländischen Krankenanstalt aufkommt. Bescheide über das Ruhen des Pflegegeldes sind nur dann zu erlassen, wenn dies der Pflegegeldbezieher innerhalb einer Frist von einem Monat nach dem Wegfall des Ruhensgrundes beantragt. Die Träger der Krankenversicherung, der Unfallversicherung und die Krankenfürsorgeanstalten sind verpflichtet, dem zuständigen Entscheidungsträger einen stationären Aufenthalt eines Pflegegeldbeziehers in einer Krankenanstalt umgehend zu melden.
+(2) Das Pflegegeld ist auf Antrag bis zum Beginn der fünften Woche des stationären Aufenthaltes in einer Krankenanstalt in dem Umfang weiterzuleisten, in dem pflegebedingte Aufwendungen nachgewiesen werden, die sich aus einem der Pflichtversicherung nach dem ASVG unterliegenden Dienstverhältnis (Vollversicherung oder Teilversicherung in der Unfallversicherung) eines Pflegegeldbeziehers mit einer Pflegeperson ergeben.
+(3) Für die Dauer der Rentenumwandlung gemäß § 56 KOVG 1957, § 61 HVG oder § 2 OFG sowie einer Unterbringung gemäß § 2 Abs. 2 lit. c des Impfschadengesetzes ruht der Anspruch auf Pflegegeld.
+(4) Für die Dauer der Unterbringung des Anspruchsberechtigten auf Kosten des Bundes in einer Anstalt für geistig abnorme Rechtsbrecher gemäß § 21 Abs. 1 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, ruht der Anspruch auf Pflegegeld.
+(5) Für die Dauer der Verbüßung einer Freiheitsstrafe oder der Unterbringung des Anspruchsberechtigten auf Kosten des Bundes in einer der in §§ 21 Abs. 2, 22 und 23 StGB genannten Anstalten ruht der Anspruch auf Pflegegeld.
+(6) Für die Zeit des Ruhens des Anspruches auf Pflegegeld gemäß Abs. 3 gebührt ein Taschengeld in Höhe von 10 vH des Pflegegeldes der Stufe 3.
+(7) Hat der Entscheidungsträger Pflegegelder angewiesen, die gemäß Abs. 1, 3, 4 oder 5 nicht mehr auszuzahlen waren, so sind diese Pflegegelder auf das Taschengeld oder auf künftig auszuzahlendes Pflegegeld anzurechnen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12107008","since":"1993-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR12111483","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Ersatzansprüche des Trägers der Sozialhilfe**
 § 13. (1) Wird eine pflegebedürftige Person auf Kosten oder unter Kostenbeteiligung eines Landes, einer Gemeinde oder eines Sozialhilfeträgers
@@ -202,7 +204,7 @@ Stufe 6 15 000 S und in Stufe 7 20 000 S.
 - 3. außerhalb einer der in Z 1 und 2 angeführten Einrichtungen im Rahmen eines Familienverbandes,
 - 4. auf einer von einem Träger der öffentlichen Wohlfahrtspflege, einer kirchlichen oder an deren karitativen Vereinigung geführten Pflegestelle oder
 - 5. in einer Krankenanstalt, sofern der Aufenthalt nicht durch die Notwendigkeit ärztlicher Behandlung bedingt ist (Asylierung),
-stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflegegeld bis zur Höhe der Verpflegskosten, höchstens jedoch bis zu 80 vH, auf den jeweiligen Kostenträger über. Im Fall der Z 5 erfolgt der Anspruchsübergang höchstens für die Dauer von drei Monaten. Für die Dauer des Anspruchsüberganges gebührt der pflegebedürftigen Person ein Taschengeld in Höhe von 20 vH des Pflegegeldes der Stufe 3; im übrigen ruht der Anspruch auf Pflegegeld. Übersteigt die Summe aus Taschengeld und übergehendem Anspruch die gebührende Pflegegeldleistung, so ist der übergehende Anspruch entsprechend zu kürzen.
+stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflegegeld bis zur Höhe der Verpflegskosten, höchstens jedoch bis zu 80 vH, auf den jeweiligen Kostenträger über. Im Fall der Z 5 erfolgt der Anspruchsübergang höchstens für die Dauer von drei Monaten. Für die Dauer des Anspruchsüberganges gebührt der pflegebedürftigen Person ein Taschengeld in Höhe von 10 vH des Pflegegeldes der Stufe 3; im übrigen ruht der Anspruch auf Pflegegeld. Übersteigt die Summe aus Taschengeld und übergehendem Anspruch die gebührende Pflegegeldleistung, so ist der übergehende Anspruch entsprechend zu kürzen.
 (2) Der Anspruchsübergang tritt mit dem auf das Einlangen der Verständigung beim Entscheidungsträger folgenden Monat ein.
 (3) Abs. 1 ist nur anzuwenden, wenn und insoweit die Verpflegskosten nicht auf Grund anderer bundesgesetzlicher Ersatzansprüche der Kostenträger gedeckt sind.
 (4) Hat der Entscheidungsträger Pflegegelder angewiesen, die gemäß Abs. 1 und 2 nicht mehr auszuzahlen waren, so sind diese Pflegegelder auf das Taschengeld oder auf künftig auszuzahlendes Pflegegeld anzurechnen.
@@ -212,6 +214,13 @@ stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflege
 
 § 14. (1) Erbringt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Verpflichtung eine dem Pflegegeld gleichartige Geldleistung für einen Zeitraum, in dem der Pflegebedürftige Anspruch auf Pflegegeld nach diesem Bundesgesetz hat, so hat der Entscheidungsträger dem Träger der Sozialhilfe die von diesem erbrachte Leistung bis zur Höhe des nach diesem Bundesgesetz nachzuzahlenden Pflegegeldes zu ersetzen, sofern die Voraussetzungen des Abs. 2 erfüllt sind.
 (2) Der Anspruch des Pflegebedürftigen auf das Pflegegeld nach Abs. 1 geht auf den Träger der Sozialhilfe über, wenn dem Entscheidungsträger die Erbringung der dem Pflegegeld gleichartigen Geldleistung vor Abschluß des Verfahrens nach diesem Bundesgesetz angezeigt und der Anspruch auf Ersatz innerhalb von vier Wochen nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Entscheidungsträger von der Gewährung des Pflegegeldes benachrichtigt worden ist.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR12111484","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Ersatzansprüche der Entscheidungsträger**
+§ 14a. (1) Hat ein Entscheidungsträger für einen Zeitraum ein Pflegegeld gewährt, in dem der Pflegebedürftige einen Anspruch auf eine nach bundesgesetzlichen Vorschriften gewährte und gemäß § 7 anrechenbare Geldleistung hat, so geht der Anspruch auf diese wegen Pflegebedürftigkeit gewährte Leistung auf den Bund oder den Träger der Sozialversicherung über, wenn der Entscheidungsträger den Anspruchsübergang innerhalb der im Abs. 2 bestimmten Frist geltend gemacht hat. Der Anspruch geht in Höhe des Betrages über, der sich auf Grund der durch die Anrechnung der pflegebezogenen Geldleistung bedingten Minderung oder Einstellung des Pflegegeldes ergibt, jedoch nur bis zur Höhe des nachzuzahlenden Betrages.
+(2) Die für die Gewährung einer gemäß § 7 anrechenbaren Geldleistung zuständigen Behörden haben die Anspruchswerber bei Einleitung des Verfahrens zu befragen, ob sie auch ein Pflegegeld nach diesem Bundesgesetz beziehen oder beantragt haben; zutreffendenfalls haben sie den zuständigen Entscheidungsträger von der Einleitung des Verfahrens unverzüglich zu verständigen. Der Entscheidungsträger hat innerhalb von vier Wochen nach Einlangen dieser Verständigung den Übergang des Anspruches dem Grunde nach geltend zu machen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12107010","since":"1993-07-01"} -->
@@ -229,11 +238,10 @@ stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflege
 (4) Zur Entscheidung von Streitigkeiten betreffend Schadenersatz sind die ordentlichen Gerichte berufen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12107012","since":"1993-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR12111485","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-**Fälligkeit und Auszahlung**
-§ 17. (1) Das Pflegegeld wird jeweils am Monatsersten im voraus fällig.
-(2) Bezüglich der Auszahlung gelten, soweit dieses Bundesgesetz nichts anderes bestimmt, die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
+**Auszahlung**
+§ 17. Bezüglich der Auszahlung des Pflegegeldes gelten, soweit dieses Bundesgesetz nichts anderes bestimmt, die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12107013","since":"1993-07-01"} -->
@@ -313,10 +321,10 @@ Für Personen nach
 § 24. Auf das Verfahren finden, soweit dieses Bundesgesetz nichts anderes bestimmt, vor den Sozialversicherungsträgern die Bestimmungen der §§ 354, 357 bis 361, 363 bis 367 ASVG und vor den übrigen Entscheidungsträgern die Vorschriften des AVG mit Ausnahme des § 68 Abs. 2 AVG Anwendung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12110288","since":"1995-07-01","amended_by":"BGBl. Nr. 131/1995"} -->
+<!-- {"label":"§ 25","id":"NOR12111486","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Antragstellung**
-§ 25. (1) Die Leistungen nach diesem Bundesgesetz sind, ausgenommen bei Einleitung eines amtswegigen Verfahrens zur Feststellung der Anspruchsvoraussetzungen gemäß § 4 durch einen Unfallversicherungsträger oder im Falle der Einleitung eines amtswegigen Verfahrens gemäß § 9 Abs. 1 letzter Satz, durch Antrag beim zuständigen Entscheidungsträger geltend zu machen. Wird der Antrag bei einer anderen Behörde, einem anderen Sozialversicherungsträger, einem Gericht oder einem Gemeindeamt eingebracht, so ist der Antrag unverzüglich an den zuständigen Entscheidungsträger weiterzuleiten und gilt als ursprünglich richtig eingebracht.
+§ 25. (1) Die Leistungen nach diesem Bundesgesetz sind, ausgenommen bei Einleitung eines amtswegigen Verfahrens zur Feststellung der Anspruchsvoraussetzungen gemäß § 4 durch einen Unfallversicherungsträger oder im Falle der Einleitung eines amtswegigen Verfahrens gemäß § 9 Abs. 1 zweiter Satz, durch Antrag beim zuständigen Entscheidungsträger geltend zu machen. Wird der Antrag bei einer anderen Behörde, einem anderen Sozialversicherungsträger, einem Gericht oder einem Gemeindeamt eingebracht, so ist der Antrag unverzüglich an den zuständigen Entscheidungsträger weiterzuleiten und gilt als ursprünglich richtig eingebracht.
 (2) Anträge auf Zuerkennung oder Erhöhung des Pflegegeldes sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit Rechtskraft der letzten Entscheidung noch kein Jahr verstrichen ist und keine wesentliche Änderung der Anspruchsvoraussetzungen glaubhaft bescheinigt ist.
 
 ## § 26
@@ -365,10 +373,10 @@ Für Personen nach
 § 31. Bezüglich der Bestellung, Enthebung und Honorierung der freien ärztlichen Sachverständigen gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12107027","since":"1993-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR12111487","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-**Verarbeitung von Daten**
-§ 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu verarbeiten.
+**Ermittlung und Verarbeitung von Daten**
+§ 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu ermitteln und zu verarbeiten.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12110289","since":"1995-07-01","amended_by":"BGBl. Nr. 131/1995"} -->
@@ -478,6 +486,20 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 
 § 46. (1) Personen, denen zum 30. Juni 1993 eine bisherige pflegebezogene Leistung rechtskräftig zuerkannt ist und die am 1. Juli 1993 ihren gewöhnlichen Aufenthalt im Ausland haben, sind diese Leistungen für die Dauer dieses Aufenthaltes im bisherigen Ausmaß weiterhin zu erbringen; diese Leistungen gelten als rechtskräftig zuerkannt. Die Beträge sind mit Wirkung vom 1. Jänner 1994 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen und gemäß § 18 Abs. 3 auf volle Schillingbeträge zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Im übrigen gelten die jeweiligen Bestimmungen der im § 3 genannten Normen in der bis zum 30. Juni 1993 geltenden Fassung.
 (2) Allen am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren auf bisherige pflegebezogene Leistungen jener Personen, die am 1. Juli 1993 ihren gewöhnlichen Aufenthalt im Ausland haben, sind für die Zeit bis zum 30. Juni 1993 die bis zu diesem Zeitpunkt jeweils geltenden Bestimmungen der im § 3 genannten Normen zugrunde zu legen. Wird festgestellt, daß zum 30. Juni 1993 eine bisherige pflegebezogene Leistung gebührt, gilt Abs. 1 sinngemäß.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12111488","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 47. (1) § 5 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist nicht anzuwenden, wenn die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Mai 1996 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Dies gilt auch für gerichtliche Verfahren. Personen, denen vor dem 1. Mai 1996 ein Pflegegeld in Höhe der Stufe 1 bereits rechtskräftig zuerkannt wurde, ist dieses weiterhin im Betrag von monatlich 2 635 S zu erbringen.
+(2) § 9 Abs. 1 erster Satz und Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind nicht anzuwenden, wenn die Antragstellung oder die Einleitung des amtswegigen Verfahrens vor dem 1. Mai 1996 erfolgt ist und das Verfahren noch nicht rechtskräftig abgeschlossen ist. Dies gilt auch für gerichtliche Verfahren.
+(3) § 12 Abs. 6 und § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 sind nicht anzuwenden, wenn die Rentenumwandlung, die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder der Anspruchsübergang bereits vor dem 1. Mai 1996 erfolgt sind.
+(4) Ist in den in Vollziehung der im § 3 genannten Normen eine Vorschußzahlung zur Pension (Rente) gesetzlich angeordnet, so ist Personen, die im Dezember 1996 ein Pflegegeld beziehen und bei denen der Leistungsanspruch am 31. Dezember 1996 aufrecht ist, auch ein Vorschuß an Pflegegeld zu leisten. Dieser Vorschuß gebührt anstelle des verhältnismäßigen Teiles des Pflegegeldes gemäß § 9 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 für den Kalendermonat, in dem der Anspruch auf Pflegegeld erlischt. Die Vorschußzahlung ist in der Höhe des für Dezember 1996 ausgezahlten Pflegegeldes spätestens am 1. Jänner 1997 flüssig zu machen. Alle auf das Pflegegeld anzuwendenden Bestimmungen gelten auch für die Vorschußzahlung.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12111489","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Inkrafttreten**
+§ 48. § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12106995","since":"1993-07-01"} -->
