@@ -12,6 +12,12 @@ language_status: "official"
 
 # Durchführung des Adelsaufhebungsgesetzes
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12000671","since":"1919-10-23","amended_by":"BGBl. Nr. 484/1919"} -->
+
+**§ 1.**
+Die Aufhebung des Adels, seiner äußeren Ehrenvorzüge, weiters der bloß zur Auszeichnung verliehenen, mit einer amtlichen Stellung, dem Berufe oder einer wissenschaftlichen oder künstlerischen Befähigung nicht im Zusammenhange stehenden Titel und Würden und der damit verbundenen Ehrenvorzüge trifft alle österreichischen Staatsbürger, und zwar, gleichviel, ob es sich um im Inlande erworbene, oder um ausländische Vorzüge handelt.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12000672","since":"1919-04-20"} -->
 
