@@ -319,7 +319,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (4) Zur knappschaftlichen Pensionsversicherung gehören ferner Personen, die in nichtknappschaftlichen Betrieben tätig sind, hinsichtlich einer Beschäftigung mit Arbeiten im Bereich eines knappschaftlichen oder gleichgestellten Betriebes, die dem Aufschluß, der Gewinnung oder der Förderung von Bodenschätzen, dem Schutze der Belegschaft oder der Erhaltung des Bergwerks oder gefristeter (zeitweilig eingestellter) Bergbauanlagen dienen, sofern es sich nicht um einmalige kurzfristige Arbeiten dieser Art, wie insbesondere Reparatur- oder Montagearbeiten, handelt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12115839","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 16","id":"NOR12117697","since":"1999-07-01","amended_by":"BGBl. I Nr. 173/1999"} -->
 
 **3. UNTERABSCHNITT.**
 **Freiwillige Versicherung.**
@@ -331,7 +331,13 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 - 3. Personen, die zur Studienberechtigungsprüfung im Sinne des Studienberechtigungsgesetzes zugelassen sind oder sich auf Prüfungen zwecks Zulassung zu einem Fachhochschul-Studiengang vorbereiten und die zwecks Vorbereitung auf diese Prüfungen Kurse bzw. Lehrgänge an Universitäten, Hochschulen, Einrichtungen der Erwachsenenbildung im Sinne des § 5 Abs. 1 Z 5, privaten Werkmeisterschulen mit Öffentlichkeitsrecht, Einrichtungen, die Fachhochschul-Studiengänge durchführen, oder staatlich organisierte Lehrgänge besuchen, sowie
 - 4. Hörer (Lehrgangsteilnehmer) der Diplomatischen Akademie in Wien
 mit der Maßgabe, daß an die Stelle des Wohnsitzes im Inland der gewöhnliche Aufenthalt im Inland tritt; zum Studien(Lehr)gang zählt auch ein angemessener Zeitraum für die Vorbereitung auf die Ablegung der entsprechenden Abschlußprüfungen und auf die Erwerbung eines akademischen Grades.
-(3) Die Selbstversicherung schließt bei Personen, die nach diesem oder einem anderen Bundesgesetz – außer dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz – krankenversichert waren oder für die eine Anspruchsberechtigung in der Krankenversicherung bestand, zeitlich unmittelbar an das Ende der vorangegangenen Versicherung bzw. Anspruchsberechtigung an, wenn der Antrag auf Selbstversicherung innerhalb von sechs Wochen nach dem Ende der Versicherung bzw. Anspruchsberechtigung gestellt wird. In allen übrigen Fällen beginnt die Selbstversicherung mit dem auf die Antragstellung folgenden Tag, bei Personen, die aus der Pflichtversicherung gemäß § 2 des Gewerblichen Sozialversicherungsgesetzes bzw. gemäß § 2 des Bauern-Sozialversicherungsgesetzes ausgeschieden sind, jedoch frühestens mit dem Ablauf von 60 Kalendermonaten nach dem Ausscheiden aus dieser Pflichtversicherung.
+(3) Die Selbstversicherung beginnt
+- 1. unmittelbar im Anschluß an die Krankenversicherung oder Anspruchsberechtigung in der Krankenversicherung nach diesem oder einem anderen Bundesgesetz, mit Ausnahme des GSVG und des BSVG, wenn der Antrag binnen sechs Wochen nach dem Ende der Versicherung oder Anspruchsberechtigung gestellt wird,
+- 2. sonst mit dem der Antragstellung folgenden Tag, im Falle des Ausscheidens
+  - a) aus der Pflichtversicherung nach § 2 GSVG oder § 2 BSVG oder
+  - b) aus der Selbstversicherung nach § 14a GSVG oder
+  - c) aus der Pflichtversicherung nach § 14b GSVG oder aus einer wahlweise zur Pflichtversicherung nach § 2 Abs. 1 Z 4 GSVG geschaffenen Versorgungseinrichtung einer gesetzlichen beruflichen Vertretung
+jedoch frühestens 60 Kalendermonate nach dem Ausscheiden.
 (4) War der Antragsteller in der Krankenversicherung nach diesem Bundesgesetz
 - 1. bereits versichert, so ist der Antrag auf Selbstversicherung bei dem Träger der Krankenversicherung einzubringen, bei dem er zuletzt versichert war, wenn er in dessen Bereich seinen Wohnsitz (gewöhnlichen Aufenthalt) hat; ist eine Betriebskrankenkasse zuletzt Träger der Krankenversicherung gewesen, so kann der Antrag statt bei der Betriebskrankenkasse bei der für seinen Wohnsitz (gewöhnlichen Aufenthalt) zuständigen Gebietskrankenkasse eingebracht werden;
 - 2. nicht versichert oder hat er seinen Wohnsitz (gewöhnlichen Aufenthalt) nicht im Bereich des Trägers der Krankenversicherung nach diesem Bundesgesetz, bei dem er zuletzt versichert war, so ist der Antrag auf Selbstversicherung bei der Gebietskrankenkasse einzubringen, in deren Bereich er seinen Wohnsitz (gewöhnlichen Aufenthalt) hat.
@@ -2782,7 +2788,7 @@ so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdien
 (6) Verbotswidriges Handeln schließt die Annahme eines Arbeitsunfalles nicht aus.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40083029","since":"1999-02-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 176","id":"NOR40083035","since":"1999-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Arbeitsunfällen gleichgestellte Unfälle.**
 § 176. (1) Den Arbeitsunfällen sind Unfälle gleichgestellt, die sich bei nachstehenden Tätigkeiten ereignen:
@@ -6869,7 +6875,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 § 477. Die Satzung der Versicherungsanstalt der österreichischen Eisenbahnen kann die dem Verletzten gebührende Versehrtenrente um die Hälfte, die Hinterbliebenenrenten um zwei Drittel erhöhen, wenn dem Anspruchsberechtigten neben der Rente aus der Unfallversicherung ein gesetzlich begründeter Schadenersatzanspruch nach den gesetzlichen Bestimmungen über die erhöhte Haftpflicht der Eisenbahnen bei Dienst- und Arbeitsunfällen gegen ein dem öffentlichen Verkehr dienendes Eisenbahnunternehmen zustünde; im Falle einer solchen Erhöhung entfällt der Schadenersatzanspruch gegen das Unternehmen.
 
 ## § 479
-<!-- {"label":"§ 479","id":"NOR12115959","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 479","id":"NOR12117679","since":"1999-07-01","amended_by":"BGBl. I Nr. 173/1999"} -->
 
 **3. UNTERABSCHNITT.**
 **Pensionsversicherung.**
@@ -6881,6 +6887,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 - 3. die Bestimmungen des Siebenten Teiles;
 - 4. von den Bestimmungen des Achten Teiles die §§ 421 bis 425, 426 Abs. 1 Z 2 und Abs. 2, 431 bis 434 mit der Maßgabe, daß eine gültige Beschlußfassung über die Satzung und deren Änderung, soweit es sich um Beiträge und Leistungen handelt, oder über die Auflösung eines Trägers der zusätzlichen Pensionsversicherung nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen in jeder der beiden Gruppen erfolgen kann, 436 bis 438, 443, 444, 446, 447, 448 bis 453, 455 Abs. 1, 460, 460a und 460c; § 421 für den Bereich des Pensionsinstitutes der Linzer Elektrizitäts-, Fernwärme- und Verkehrsbetriebe Aktiengesellschaft mit der weiteren Maßgabe, daß die Versicherungsvertreter aus der Gruppe der Dienstgeber vom Betriebsunternehmer Linzer Elektrizitäts-, Fernwärme- und Verkehrsbetriebe Aktiengesellschaft zu entsenden sind.
 (3) Die in die Verwaltungskörper der in Abs. 1 bezeichneten Pensionsinstitute berufenen Versicherungsvertreter und die Mitglieder der bei diesen eingerichteten Beiräte unterliegen der Unfallversicherung im Sinne des § 8 Abs. 1 Z. 3 lit. e.
+(4) Die finanzielle Leistungsfähigkeit der in Abs. 1 bezeichneten Pensionsinstitute ist gegeben, wenn und solange der Abgang in der versicherungstechnischen Bilanz 5% der bilanzierten Summe nicht überschreitet. Bei Überschreiten dieses Betrages sind zur Deckung des Abganges die Versicherungsleistungen zu vermindern oder die Beiträge zu erhöhen.
 
 ## § 479a
 <!-- {"label":"§ 479a","id":"NOR12117185","since":"1999-06-12"} -->
