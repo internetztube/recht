@@ -467,13 +467,14 @@ language_status: "official"
 § 53. Die zur Durchführung des Behinderteneinstellungsgesetzes automationsunterstützt verarbeiteten Daten über begünstigte Personen und Förderungswerber betreffend Name, Adresse, Versicherungsnummer, Grad der Behinderung, Gesundheitsschädigungen und Einkommen dürfen von den Bundesämtern für Soziales und Behindertenwesen zu den im § 52 Abs. 2 angeführten Zwecken verwendet werden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12108757","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 54","id":"NOR12116492","since":"1999-08-20","amended_by":"BGBl. I Nr. 177/1999"} -->
 
 **Inkrafttreten**
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
 (2) § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 695/1991 tritt mit 1. Jänner 1992 in Kraft.
 (3) §§ 3 Abs. 1, 9 Abs. 1, 12 Abs. 1 und 4, 13, 19, 20, 22 Abs. 2, 31 Abs. 1, 36 Abs. 2 und 3, 37, 38 Abs. 2, 39, 40 Abs. 1, 41, 42 Abs. 1, 45 Abs. 1 und 2, 48, 50, 55 und 56 in der Fassung des Bundesgesetzes BGBl. Nr. 26/1994 treten mit 1. Jänner 1994 in Kraft.
 (4) § 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt mit 1. Juli 1994 in Kraft.
+(5) § 9 Abs. 1 Z 3, § 10 Abs. 1 Z 5, § 12 Abs. 3, § 14 Abs. 1a und 2, § 15 Abs. 1 Z 4, § 17 Abs. 2, § 18 samt Überschrift, § 24, § 31 Abs. 2, § 32 Abs. 1, § 36 Abs. 2 Z 3, Abschnitt Va, § 45 Abs. 1 und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/1999 sowie die Aufhebung des § 20 und des § 55 samt Überschrift treten mit 1. September 1999 in Kraft.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12108193","since":"1994-01-01"} -->
