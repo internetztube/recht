@@ -20,10 +20,12 @@ language_status: "official"
 (2) Bei Durchführung der Prüfungen müssen die in Anlage 2 angeführten Mindestanforderungen erfüllt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12139825","since":"1996-09-06"} -->
+<!-- {"label":"§ 2","id":"NOR40036194","since":"2002-10-16","amended_by":"BGBl. II Nr. 380/2002"} -->
 
-Formblatt
-§ 2. Die Anerkennung von Vorstufen-, Basis- und Zertifiziertem Vermehrungsgut sowie die Kontrolle von Standardvermehrungsgut sind mit Formblatt gemäß Anlage 3 (Anm.: Anlage nicht darstellbar) zu beantragen.
+**Grundsätze für die Durchführung der Anerkennung**
+§ 2. (1) Die Anerkennung von Vorstufen-, Basis- und Zertifiziertem Vermehrungsgut sowie die Kontrolle von Standardvermehrungsgut sind mit Formblatt gemäß Anlage 3 zu beantragen.
+(2) Die Ergänzung des Antrages auf Anerkennung ist bis spätestens 15. September zu stellen.
+(3) Die Behörde hat bis spätestens 15. November dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die Zahl der bewilligten Reben, aufgeschlüsselt nach den Kategorien, Vorstufenvermehrungsgut, Basisvermehrungsgut und Zertifiziertes Vermehrungsgut, zu melden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12139826","since":"1996-09-06"} -->
@@ -47,17 +49,18 @@ Etikett
 (3) Bei lose verladenen Topfreben, in-vitro vermehrten Wurzelreben und Grünveredlungen ist das Etikett je Sendung an einer der Pflanzen anzubringen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40026994","since":"2002-01-01","amended_by":"BGBl. II Nr. 27/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40036195","since":"2002-10-16","amended_by":"BGBl. II Nr. 380/2002"} -->
 
-Gebühren
+**Gebühren und Beitrag zur Förderung der Pflanzengesundheit**
 § 6. (1) Für Untersuchungen ist eine Grundgebühr von 64 Punkten und eine Gebühr für den Zeitaufwand von 16 Punkten für jede angefangene halbe Stunde zu entrichten.
 (2) Für Untersuchungen anläßlich der Ausfuhr in Drittländer, bei denen die Sendung dem Kontrollorgan vorgeführt wird, ist eine Grundgebühr von 8 Punkten und eine Gebühr für den Zeitaufwand von 16 Punkten je angefangene halbe Stunde zu entrichten.
 (3) Wird eine Untersuchung gemäß Abs. 2 auf Verlangen des Antragstellers außerhalb der Dienstzeit durchgeführt, so erhöht sich die Gebühr um ein Pauschale von 16 Punkten.
 (4) Ein Punkt der in den Absätzen 1 bis 3 festgelegten Gebühren entspricht einem Betrag von 0,98 Euro.
-(5) Reisekosten, die im Zusammenhang mit Untersuchungen anfallen, sind - sofern es sich um Bundesbedienstete handelt - nach der Reisegebührenvorschrift des Bundes, in den übrigen Fällen unter sinngemäßer Anwendung der Reisegebührenvorschrift des Bundes zu ersetzen.
+(5) Reisekosten, die im Zusammenhang mit Untersuchungen anfallen, sind – sofern es sich um Bundesbedienstete handelt – nach der Reisegebührenvorschrift des Bundes, in den übrigen Fällen unter sinngemäßer Anwendung der Reisegebührenvorschrift des Bundes zu ersetzen.
 (6) Gebühren für sonstige Untersuchungen sind im Einzelfall nach den erbrachten Aufwendungen (Personal- und Sachaufwand) zu verrechnen.
 (7) Bei der Verrechnung der Gebühren ist die Endsumme auf volle 10 Eurocent abzurunden oder aufzurunden. Hiebei werden Beträge bis einschließlich 4 Eurocent abgerundet, Beträge ab 5 Eurocent aufgerundet.
 (8) Soweit Tätigkeiten im Rahmen der mittelbaren Bundesverwaltung durchgeführt werden, verbleibt ein Gebührenanteil von achtzig Prozent bei der Behörde, welche diese Tätigkeiten durchgeführt hat; der verbleibende Anteil von zwanzig Prozent ist eine Einnahme des Bundes.
+(9) Die Höhe des Beitrages zur Förderung der Pflanzengesundheit beträgt 0,8 Cent pro bewilligter Rebe.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40026995","since":"2002-01-19","amended_by":"BGBl. II Nr. 27/2002"} -->
@@ -183,11 +186,10 @@ Außer der Reifezeit sollen die Dichte oder der voraussichtliche Alkoholgrad des
   - – ein Standort
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12139832","since":"1996-09-06"} -->
+<!-- {"label":"Anl. 3","id":"NOR40036196","since":"2002-10-16","amended_by":"BGBl. II Nr. 380/2002"} -->
 
-Anlage 3
-------------
-(Anm.: Anlage nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
+**Anlage 3**
+(Anm.: Anlage 3 ist als PDF dokumentiert.)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR12139833","since":"1996-09-06"} -->
