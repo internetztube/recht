@@ -1972,6 +1972,11 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (6) Für eine Anstaltspflege vor dem 1. Jänner 1997, die nach Verpflegstagen abgerechnet wird, ist § 125 Abs. 1 in der am 31. Dezember 1996 geltenden Fassung weiterhin anzuwenden.
 (7) § 24a ist für Zusatzbeiträge in der Krankenversicherung (§ 20a), die für die Jahre 1997 bis 2000 geleistet werden, nicht anzuwenden.
 
+## § 186
+<!-- {"label":"§ 186","id":"NOR12095352","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+§ 186. § 1 Abs. 1 Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit dem Zeitpunkt in Kraft, in dem für das betreffende Land des Amtsführenden Präsidenten und des Vizepräsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, außer Kraft tritt.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
