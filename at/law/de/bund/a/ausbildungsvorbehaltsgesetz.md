@@ -37,6 +37,11 @@ jeweils in der geltenden Fassung, geregelt sind, obliegt ausschließlich den nac
 
 § 2a. § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/1997 tritt mit 1. September 1997 in Kraft.
 
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR12142408","since":"1998-07-22","amended_by":"BGBl. I Nr. 96/1998"} -->
+
+§ 2b. § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/1998 tritt mit 1. Jänner 1999 in Kraft.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12139626","since":"1996-08-01"} -->
 
