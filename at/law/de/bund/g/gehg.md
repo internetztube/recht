@@ -41,6 +41,14 @@ Sterbekostenbeitrag
 § 82. (1) Stirbt der zeitverpflichtete Soldat, so gebührt den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war, ein Sterbekostenbeitrag. Dieser beträgt, wenn das Dienstverhältnis noch nicht drei Jahre gedauert hat, das Einfache des dem zeitverpflichteten Soldaten für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges, in allen anderen Fällen die Hälfte der Abfertigung, die im Falle der Kündigung wegen Dienstunfähigkeit gebühren würde.
 (2) Sind anspruchsberechtigte gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teile den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tode gepflegt haben.
 
+## § 83
+<!-- {"label":"§ 83","id":"NOR12094481","since":"1956-02-01","amended_by":"BGBl. Nr. 94/1959"} -->
+
+ABSCHNITT X
+Übergangs- und Schlußbestimmungen
+---------------------------------
+§ 83. (Anm.: Gegenstandslos)
+
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12094261","since":"1956-02-01"} -->
 
