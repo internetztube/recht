@@ -170,14 +170,14 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 § 20. Der Verwaltungsgerichtshof verfaßt nach Schluß jedes Jahres einen Bericht über seine Tätigkeit und die hiebei gesammelten Erfahrungen und teilt diesen Bericht dem Bundeskanzler mit.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12011206","since":"1985-01-05"} -->
+<!-- {"label":"§ 21","id":"NOR12013201","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
 
 **II. ABSCHNITT**
 **Verfahren des Verwaltungsgerichtshofes**
 **1. Unterabschnitt**
 **Allgemeine Bestimmungen über Beschwerden**
 **Parteien**
-§ 21. (1) Parteien im Verfahren vor dem Verwaltungsgerichtshof sind der Beschwerdeführer, die belangte Behörde und die Personen, die durch den Erfolg der Anfechtung des Verwaltungsaktes in ihren rechtlichen Interessen berührt werden (Mitbeteiligte). (BGBl. Nr. 316/1976, Art. I Z 1)
+§ 21. (1) Parteien im Verfahren vor dem Verwaltungsgerichtshof sind der Beschwerdeführer, die belangte Behörde, bei Beschwerden gegen eine Entscheidung eines unabhängigen Verwaltungssenates auch die in der Verwaltungsangelegenheit sachlich in Betracht kommende oberste Verwaltungsbehörde und die Personen, die durch den Erfolg der Anfechtung des Verwaltungsaktes in ihren rechtlichen Interessen berührt werden (Mitbeteiligte).
 (2) Auch wenn in der Beschwerde Mitbeteiligte nicht bezeichnet sind, ist von Amts wegen darauf Bedacht zu nehmen, daß alle Mitbeteiligten gehört werden und Gelegenheit zur Wahrung ihrer Rechte erhalten.
 
 ## § 22
@@ -209,41 +209,39 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (2) Die Behörden können bei der Vorlage von Akten an den Verwaltungsgerichtshof verlangen, daß bestimmte Akten oder Aktenteile im öffentlichen Interesse von der Einsicht und Abschrift ausgeschlossen werden. Hält der Berichter das Verlangen für zu weitgehend, so hat er die Behörde über seine Bedenken zu hören und allenfalls einen Beschluß des Senates einzuholen. Doch darf ohne Zustimmung der belangten Behörde die Einsicht in jene Akten oder Aktenteile nicht gewährt werden, die die Behörde im Verwaltungsverfahren der Parteieneinsicht zu entziehen nach geltender Vorschrift berechtigt war. Die belangte Behörde hat die in Betracht kommenden Stellen im Vorlagebericht zu bezeichnen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12011211","since":"1985-01-05"} -->
+<!-- {"label":"§ 26","id":"NOR12013202","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
 
-**Beschwerdefrist**
-§ 26. (1) Die Frist zur Erhebung einer Beschwerde gegen den Bescheid einer Verwaltungsbehörde gemäß Art. 131 B-VG, gegen die Ausübung unmittelbarer behördlicher Befehls- und Zwangsgewalt gemäß Art. 131a B-VG oder gegen eine Weisung gemäß Art. 81a Abs. 4 B-VG beträgt sechs Wochen. Sie beginnt
+| Beschwerdefrist |
+§ 26. (1) Die Frist zur Erhebung einer Beschwerde gegen den Bescheid einer Verwaltungsbehörde gemäß Art. 131 B-VG oder gegen eine Weisung gemäß Art. 81a Abs. 4 B-VG beträgt sechs Wochen. Sie beginnt
 - 1. in den Fällen des Art. 131 Abs. 1 Z 1 B-VG dann, wenn der Bescheid dem Beschwerdeführer zugestellt wurde, mit dem Tag der Zustellung, wenn der Bescheid dem Beschwerdeführer bloß mündlich verkündet wurde, mit dem Tag der Verkündung;
 - 2. in den Fällen des Art. 131 Abs. 1 Z 2 B-VG dann, wenn der Bescheid auf Grund der Verwaltungsvorschriften dem zuständigen Bundesminister zugestellt wurde, mit dem Tag der Zustellung, sonst mit dem Zeitpunkt, zu dem der zuständige Bundesminister von dem Bescheid Kenntnis erlangt hat;
 - 3. in den Fällen des Art. 131 Abs. 1 Z 3 B-VG dann, wenn der Bescheid auf Grund der Verwaltungsvorschriften der zuständigen Landesregierung zugestellt wurde, mit dem Tag der Zustellung, sonst mit dem Zeitpunkt, zu dem die zuständige Landesregierung von dem Bescheid Kenntnis erlangt hat;
 - 4. in den Fällen des Art. 131 Abs. 2 B-VG dann, wenn der Bescheid auf Grund der Verwaltungsvorschriften dem zur Erhebung der Beschwerde befugten Organ zugestellt wurde, mit dem Tag der Zustellung, sonst mit dem Zeitpunkt, zu dem dieses Organ von dem Bescheid Kenntnis erlangt hat;
-- 5. in den Fällen des Art. 131a B-VG mit dem Zeitpunkt, in dem der Betroffene Kenntnis von der Ausübung unmittelbarer behördlicher Befehls- und Zwangsgewalt erlangt hat, sofern er aber durch diese behindert war, von seinem Beschwerderecht Gebrauch zu machen, mit dem Wegfall dieser Behinderung;
-- 6. im Falle einer Beschwerde gegen eine Weisung gemäß Art. 81a Abs. 4 B-VG mit dem Zeitpunkt, zu dem die Schulbehörde, an die die Weisung gerichtet ist, von dieser Kenntnis erlangt hat.
-(BGBl. Nr. 316/1976, Art. I Z 2)
+- 5. im Falle einer Beschwerde gegen eine Weisung gemäß Art. 81a Abs. 4 B-VG mit dem Zeitpunkt, zu dem die Schulbehörde, an die die Weisung gerichtet ist, von dieser Kenntnis erlangt hat.
 (2) Die Beschwerde kann auch erhoben werden, bevor der Bescheid dem Beschwerdeführer zugestellt oder verkündet worden ist. Für das Verfahren vor dem Verwaltungsgerichtshof gilt in diesem Falle der Bescheid als an dem Tag zugestellt, an dem der Beschwerdeführer von seinem Inhalt Kenntnis erlangt hat.
-(3) Hat die Partei innerhalb der Frist zur Erhebung der Beschwerde die Bewilligung der Verfahrenshilfe beantragt (§ 61), so beginnt für sie die Frist zur Erhebung der Beschwerde mit der Zustellung des Bescheides über die Bestellung des Rechtsanwaltes an diesen. Der Bescheid ist durch den Verwaltungsgerichtshof zuzustellen. Wird der rechtzeitig gestellte Antrag auf Bewilligung der Verfahrenshilfe abgewiesen, so beginnt die Frist zur Erhebung der Beschwerde mit der Zustellung des abweisenden Beschlusses an die Partei. (BGBl. Nr. 569/1973, Art. V Z 2)
+(3) Hat die Partei innerhalb der Frist zur Erhebung der Beschwerde die Bewilligung der Verfahrenshilfe beantragt (§ 61), so beginnt für sie die Frist zur Erhebung der Beschwerde mit der Zustellung des Bescheides über die Bestellung des Rechtsanwaltes an diesen. Der Bescheid ist durch den Verwaltungsgerichtshof zuzustellen. Wird der rechtzeitig gestellte Antrag auf Bewilligung der Verfahrenshilfe abgewiesen, so beginnt die Frist zur Erhebung der Beschwerde mit der Zustellung des abweisenden Beschlusses an die Partei.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12011212","since":"1985-01-05"} -->
+<!-- {"label":"§ 27","id":"NOR12013203","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
 
-§ 27. Beschwerde wegen Verletzung der Entscheidungspflicht (Säumnisbeschwerde) nach Art. 132 B-VG kann erst erhoben werden, wenn die oberste Behörde, die im Verwaltungsverfahren, sei es im Instanzenzug, sei es im Weg eines Antrages auf Übergang der Entscheidungspflicht, angerufen werden konnte, von einer Partei angerufen worden ist und nicht binnen sechs Monaten in der Sache entschieden hat. Die Frist läuft von dem Tag, an dem der Antrag auf Sachentscheidung bei der Stelle eingelangt ist, bei der er einzubringen war.
+§ 27. Beschwerde wegen Verletzung der Entscheidungspflicht (Säumnisbeschwerde) nach Art. 132 B-VG kann erst erhoben werden, wenn die oberste Behörde, die im Verwaltungsverfahren, sei es im Instanzenzug, sei es im Weg eines Antrages auf Übergang der Entscheidungspflicht, bzw. der unabhängige Verwaltungssenat, der nach Erschöpfung des Instanzenzuges, sei es durch Berufung oder im Weg eines Antrages auf Übergang der Entscheidungspflicht, angerufen werden konnte, von einer Partei angerufen worden ist und nicht binnen sechs Monaten in der Sache entschieden hat. Die Frist läuft von dem Tag, an dem der Antrag auf Sachentscheidung bei der Stelle eingelangt ist, bei der er einzubringen war.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12011213","since":"1985-01-05"} -->
+<!-- {"label":"§ 28","id":"NOR12013204","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
 
 **Inhalt der Beschwerde**
 § 28. (1) Die Beschwerde hat zu enthalten
-- 1. die Bezeichnung des angefochtenen Verwaltungsaktes, (BGBl. Nr. 316/1976, Art. I Z 3)
-- 2. die Bezeichnung der Behörde, die den Bescheid (die Weisung) erlassen hat, im Falle der Ausübung unmittelbarer behördlicher Befehls- und Zwangsgewalt, soweit dies zumutbar ist, eine Angabe darüber, welches Organ die unmittelbare behördliche Befehls- und Zwangsgewalt ausgeübt hat und welcher Behörde sie zuzurechnen ist (belangte Behörde), (BGBl. Nr. 316/1976, Art. I Z 3)
+- 1. die Bezeichnung des angefochtenen Verwaltungsaktes,
+- 2. die Bezeichnung der Behörde, die den Bescheid (die Weisung) erlassen hat,
 - 3. den Sachverhalt,
 - 4. die bestimmte Bezeichnung des Rechtes, in dem der Beschwerdeführer verletzt zu sein behauptet (Beschwerdepunkte),
 - 5. die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt,
 - 6. ein bestimmtes Begehren,
 - 7. die Angaben, die erforderlich sind, um zu beurteilen, ob die Beschwerde rechtzeitig eingebracht ist.
-(2) Bei Beschwerden gegen Bescheide nach Art. 131 Abs. 1 Z 2 und 3 sowie Abs. 2 B-VG, bei denen gemäß den in Betracht kommenden Bundes- oder Landesgesetzen die Behauptung der Verletzung eines Rechtes des Beschwerdeführers nicht in Betracht kommt, und bei Beschwerden gegen Weisungen nach Art. 81a Abs. 4 B-VG tritt an die Stelle der Beschwerdepunkte die Erklärung über den Umfang der Anfechtung. (BGBl. Nr. 316/1976, Art. I Z 4)
+(2) Bei Beschwerden gegen Bescheide nach Art. 131 Abs. 1 Z 2 und 3 sowie Abs. 2 B-VG, bei denen gemäß den in Betracht kommenden Bundes- oder Landesgesetzen die Behauptung der Verletzung eines Rechtes des Beschwerdeführers nicht in Betracht kommt, und bei Beschwerden gegen Weisungen nach Art. 81a Abs. 4 B-VG tritt an die Stelle der Beschwerdepunkte die Erklärung über den Umfang der Anfechtung.
 (3) Bei Säumnisbeschwerden nach Art. 132 B-VG entfallen die Angaben nach Abs. 1 Z 1, 2, 5 und 7. Als belangte Behörde ist die oberste Behörde zu bezeichnen, deren Entscheidung in der Rechtssache verlangt wurde. Ferner ist glaubhaft zu machen, daß die sechsmonatige Frist (§ 27) abgelaufen ist.
-(4) In den Fällen des § 26 Abs. 1 Z 2 bis 4, wenn der Bescheid nicht zugestellt worden ist, sowie im Falle des § 26 Abs. 2 ist es dem Beschwerdeführer gestattet, die Begründung der Rechtswidrigkeit im Vorverfahren nachzutragen. (BGBl. Nr. 316/1976, Art. I Z 5)
-(5) Beschwerden nach Art. 131 B-VG ist, sofern dem Beschwerdeführer der Bescheid zugestellt worden ist, eine Ausfertigung, Gleichschrift oder Kopie des angefochtenen Bescheides anzuschließen. Beschwerden gegen eine Weisung (Art. 81a Abs. 4 B-VG) ist eine Ausfertigung, Gleichschrift oder Kopie der angefochtenen Weisung anzuschließen, wenn sie schriftlich ergangen ist. (BGBl. Nr. 316/1976, Art. I Z 5)
+(4) In den Fällen des § 26 Abs. 1 Z 2 bis 4, wenn der Bescheid nicht zugestellt worden ist, sowie im Falle des § 26 Abs. 2 ist es dem Beschwerdeführer gestattet, die Begründung der Rechtswidrigkeit im Vorverfahren nachzutragen.
+(5) Beschwerden nach Art. 131 B-VG ist, sofern dem Beschwerdeführer der Bescheid zugestellt worden ist, eine Ausfertigung, Gleichschrift oder Kopie des angefochtenen Bescheides anzuschließen. Beschwerden gegen eine Weisung (Art. 81a Abs. 4 B-VG) ist eine Ausfertigung, Gleichschrift oder Kopie der angefochtenen Weisung anzuschließen, wenn sie schriftlich ergangen ist.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12011214","since":"1985-01-05"} -->
@@ -283,6 +281,12 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 § 33. (1) Wenn in irgendeiner Lage des Verfahrens offenbar wird, daß der Beschwerdeführer klaglos gestellt wurde, ist nach dessen Einvernahme die Beschwerde in nichtöffentlicher Sitzung mit Beschluß als gegenstandslos geworden zu erklären und das Verfahren einzustellen. Dasselbe gilt, wenn die Beschwerde zurückgezogen wurde.
 (2) Beruht die Beschwerde auf einer Rechtsansicht, die der bisherigen Rechtsprechung des Verwaltungsgerichtshofes widerspricht, so kann der Berichter den Beschwerdeführer mit Zustimmung des Vorsitzenden unter Hinweis auf die einschlägigen Erkenntnisse oder Beschlüsse des Verwaltungsgerichtshofes und unter Anberaumung einer angemessenen Frist auffordern, die Beschwerde durch Angabe der Gründe zu ergänzen, aus denen er die der bisherigen Rechtsprechung zugrunde liegende Rechtsansicht für unrichtig hält; die Versäumung dieser Frist gilt als Zurückziehung.
 
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR12013205","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
+
+**Ablehnung**
+§ 33a. Der Verwaltungsgerichtshof kann die Behandlung einer Beschwerde gegen einen Bescheid eines unabhängigen Verwaltungssenates in einer Verwaltungsstrafsache durch Beschluß ablehnen, wenn weder eine primäre Freiheitsstrafe noch eine 10 000 S übersteigende Geldstrafe verhängt wurde und die Entscheidung nicht von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil der unabhängige Verwaltungssenat von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12011219","since":"1985-01-05"} -->
 
@@ -301,17 +305,17 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (BGBl. Nr. 203/1982, Art. I Z 6)
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12011221","since":"1985-01-05"} -->
+<!-- {"label":"§ 36","id":"NOR12013206","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
 
 § 36. (1) Ausfertigungen der Beschwerde samt Beilagen sind der belangten Behörde und den etwaigen Mitbeteiligten mit der Aufforderung zuzustellen, binnen einer mit längstens acht Wochen festzusetzenden Frist eine Gegenschrift einzubringen. Gleichzeitig ist der belangten Behörde die Vorlage der Akten des Verwaltungsverfahrens aufzutragen.
-(2) Bei Säumnisbeschwerden nach Art. 132 B-VG ist der belangten Behörde aufzutragen, innerhalb einer Frist bis zu drei Monaten den Bescheid zu erlassen und eine Abschrift des Bescheides dem Verwaltungsgerichtshof vorzulegen oder anzugeben, warum eine Verletzung der Entscheidungspflicht nicht vorliegt. Die Frist kann einmal verlängert werden, wenn die Verwaltungsbehörde das Vorliegen von in der Sache gelegenen Gründen nachzuweisen vermag, die eine fristgerechte Erlassung des Bescheides unmöglich machen. Wird der Bescheid fristgerecht erlassen, so ist das Verfahren über die Säumnisbeschwerde einzustellen. (BGBl. Nr. 298/1984, Art. I Z 13)
+(2) Bei Säumnisbeschwerden nach Art. 132 B-VG ist der belangten Behörde aufzutragen, innerhalb einer Frist bis zu drei Monaten den Bescheid zu erlassen und eine Abschrift des Bescheides dem Verwaltungsgerichtshof vorzulegen oder anzugeben, warum eine Verletzung der Entscheidungspflicht nicht vorliegt. Die Frist kann einmal verlängert werden, wenn die Verwaltungsbehörde das Vorliegen von in der Sache gelegenen Gründen nachzuweisen vermag, die eine fristgerechte Erlassung des Bescheides unmöglich machen. Wird der Bescheid fristgerecht erlassen, so ist das Verfahren über die Säumnisbeschwerde einzustellen.
 (3) Ist die belangte Behörde in einer Angelegenheit der Bundesverwaltung nicht ein Bundesminister, in einer Angelegenheit der Landesverwaltung nicht die Landesregierung, so hat der Verwaltungsgerichtshof gleichzeitig mit der Mitteilung an die belangte Behörde eine Ausfertigung der Beschwerde samt Beilagen unter Bekanntgabe der für die Einbringung der Gegenschrift gesetzten Frist auch dem zuständigen Bundesminister oder der zuständigen Landesregierung zu übermitteln.
 (4) Die Gegenschrift ist in doppelter Ausfertigung zu überreichen. Ihr sind auch Abschriften der etwaigen Beilagen anzuschließen, soweit nicht § 24 Abs. 1 dritter Satz anzuwenden ist.
-(5) Eine Ausfertigung der Gegenschrift samt Beilagen hat der Verwaltungsgerichtshof dem Beschwerdeführer unverzüglich, jedenfalls aber spätestens mit der Ladung zur mündlichen Verhandlung, zur Kenntnis zu bringen. (BGBl. Nr. 203/1982, Art. I Z 7)
-(6) Ergibt sich aus den Akten des Verwaltungsverfahrens, daß der angefochtene Verwaltungsakt auf einer Rechtsansicht beruht, die der bisherigen Rechtsprechung des Verwaltungsgerichtshofes widerspricht, und sind weder im Bescheid noch in einer Gegenschrift Gründe angeführt, aus denen die belangte Behörde oder ein Mitbeteiligter die bisherige Rechtsprechung für unrichtig hält, so kann der Berichter die belangte Behörde und die Mitbeteiligten unter Hinweis auf die einschlägigen Erkenntnisse oder Beschlüsse des Verwaltungsgerichtshofes und Anberaumung einer angemessenen Frist auffordern, diese Gründe in einem besonderen Schriftsatz darzulegen. (BGBl. Nr. 316/1976, Art. I Z 7; BGBl. Nr. 203/1982, Art. I Z 8)
+(5) Eine Ausfertigung der Gegenschrift samt Beilagen hat der Verwaltungsgerichtshof dem Beschwerdeführer unverzüglich, jedenfalls aber spätestens mit der Ladung zur mündlichen Verhandlung, zur Kenntnis zu bringen.
+(6) Ergibt sich aus den Akten des Verwaltungsverfahrens, daß der angefochtene Verwaltungsakt auf einer Rechtsansicht beruht, die der bisherigen Rechtsprechung des Verwaltungsgerichtshofes widerspricht, und sind weder im Bescheid noch in einer Gegenschrift Gründe angeführt, aus denen die belangte Behörde oder ein Mitbeteiligter die bisherige Rechtsprechung für unrichtig hält, so kann der Berichter die belangte Behörde und die Mitbeteiligten unter Hinweis auf die einschlägigen Erkenntnisse oder Beschlüsse des Verwaltungsgerichtshofes und Anberaumung einer angemessenen Frist auffordern, diese Gründe in einem besonderen Schriftsatz darzulegen.
 (7) In den Fällen des Art. 132 B-VG kann dem Beschwerdeführer aufgetragen werden, zur Gegenschrift binnen einer mit höchstens sechs Wochen festzusetzenden Frist eine schriftliche Gegenäußerung zu erstatten. Wird dieser Auftrag nicht befolgt, so gilt die Beschwerde als zurückgezogen. Die Gegenäußerung ist der belangten Behörde und den allfälligen Mitbeteiligten zur Kenntnis zu bringen.
-(8) Der Verwaltungsgerichtshof kann die Parteien auffordern, binnen angemessener Frist auch noch weitere schriftliche Äußerungen und Gegenäußerungen zu erstatten. Die Parteien können auch unaufgefordert schriftliche Äußerungen und Gegenäußerungen erstatten. (BGBl. Nr. 203/1982, Art. I Z 9)
-(9) In den Fällen der Art. 131a und 132 B-VG kann der Verwaltungsgerichtshof das zur Feststellung des maßgebenden Sachverhaltes erforderliche Ermittlungsverfahren durch die von ihm selbst zu bestimmende Gerichts- oder Verwaltungsbehörde durchführen oder ergänzen lassen. (BGBl. Nr. 316/1976, Art. I Z 8)
+(8) Der Verwaltungsgerichtshof kann die Parteien auffordern, binnen angemessener Frist auch noch weitere schriftliche Äußerungen und Gegenäußerungen zu erstatten. Die Parteien können auch unaufgefordert schriftliche Äußerungen und Gegenäußerungen erstatten.
+(9) In den Fällen des Art. 132 B-VG kann der Verwaltungsgerichtshof das zur Feststellung des maßgebenden Sachverhaltes erforderliche Ermittlungsverfahren durch die von ihm selbst zu bestimmende Gerichts- oder Verwaltungsbehörde durchführen oder ergänzen lassen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12011222","since":"1985-01-05"} -->
@@ -320,11 +324,11 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (2) Hat der Beschwerdeführer die Begründung der Rechtswidrigkeit des angefochtenen Bescheides rechtzeitig nachgetragen, so findet das weitere Verfahren wie sonst statt.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12011223","since":"1985-01-05"} -->
+<!-- {"label":"§ 38","id":"NOR12013207","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
 
 § 38. (1) Das Verfahren ist auch dann fortzuführen, wenn die im § 36 Abs. 1 und 8 angeführten Schriftsätze nicht eingebracht oder die Akten nicht vorgelegt wurden.
-(2) Hat die Behörde die Akten nicht vorgelegt, so kann der Verwaltungsgerichtshof, wenn er die Behörde auf diese Säumnisfolge vorher ausdrücklich hingewiesen hat, auf Grund der Behauptungen des Beschwerdeführers erkennen.
-(3) Auf Beschwerden nach Art. 131a B-VG ist Abs. 2 nicht anzuwenden, wenn die Behörde mitteilt, daß keine Akten vorliegen. (BGBl. Nr. 316/1976, Art. I Z 9)
+(2) Die Behörde hat die Akten vorzulegen. Unterläßt sie dies, so kann der Verwaltungsgerichtshof, wenn er die Behörde auf diese Säumnisfolge vorher ausdrücklich hingewiesen hat, auf Grund der Behauptungen des Beschwerdeführers erkennen.
+(3) (Anm.: aufgehoben durch BGBl. Nr. 330/1990)
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12011224","since":"1985-01-05"} -->
@@ -355,17 +359,18 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (8) Eine Verhandlung darf nur aus erheblichen Gründen vertagt werden; im Zuge einer Verhandlung beschließt die Vertagung der Senat, sonst verfügt sie der Vorsitzende.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12011226","since":"1985-01-05"} -->
+<!-- {"label":"§ 41","id":"NOR12013208","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
 
-**Prüfung des angefochtenen Bescheides**
-§ 41. (1) Der Verwaltungsgerichtshof hat, soweit er nicht Rechtswidrigkeit wegen Unzuständigkeit der belangten Behörde oder wegen Verletzung von Verfahrensvorschriften gegeben findet (§ 42 Abs. 2 Z 2 und 3) und nicht § 38 Abs. 2 anwendbar ist, den angefochtenen Bescheid auf Grund des von der belangten Behörde angenommenen Sachverhaltes im Rahmen der geltend gemachten Beschwerdepunkte (§ 28 Abs. 1 Z 4) oder im Rahmen der Erklärung über den Umfang der Anfechtung (§ 28 Abs. 2) zu überprüfen. Ist er der Ansicht, daß für die Entscheidung über die Rechtswidrigkeit des Bescheides in einem der Beschwerdepunkte oder im Rahmen der Erklärung über den Umfang der Anfechtung Gründe maßgebend sein könnten, die einer Partei bisher nicht bekanntgegeben wurden, so hat er die Parteien darüber zu hören und, wenn nötig, eine Vertagung zu verfügen. (BGBl. Nr. 316/1976, Art. I Z 10)
-(2) In den Fällen der Art. 131a und 132 B-VG hat der Gerichtshof den Sachverhalt unter Bedachtnahme auf § 36 Abs. 9 festzustellen. (BGBl. Nr. 316/1976, Art. I Z 10)
+| Prüfung des angefochtenen Bescheides |
+§ 41. (1) Der Verwaltungsgerichtshof hat, soweit er nicht Rechtswidrigkeit wegen Unzuständigkeit der belangten Behörde oder wegen Verletzung von Verfahrensvorschriften gegeben findet (§ 42 Abs. 2 Z 2 und 3) und nicht § 38 Abs. 2 anwendbar ist, den angefochtenen Bescheid auf Grund des von der belangten Behörde angenommenen Sachverhaltes im Rahmen der geltend gemachten Beschwerdepunkte (§ 28 Abs. 1 Z 4) oder im Rahmen der Erklärung über den Umfang der Anfechtung (§ 28 Abs. 2) zu überprüfen. Ist er der Ansicht, daß für die Entscheidung über die Rechtswidrigkeit des Bescheides in einem der Beschwerdepunkte oder im Rahmen der Erklärung über den Umfang der Anfechtung Gründe maßgebend sein könnten, die einer Partei bisher nicht bekanntgegeben wurden, so hat er die Parteien darüber zu hören und, wenn nötig, eine Vertagung zu verfügen.
+(2) In den Fällen des Art. 132 B-VG hat der Gerichtshof den Sachverhalt unter Bedachtnahme auf § 36 Abs. 9 festzustellen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12011227","since":"1985-01-05"} -->
+<!-- {"label":"§ 42","id":"NOR12013209","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
 
 **Erkenntnisse**
-§ 42. (1) Der Verwaltungsgerichtshof hat alle Rechtssachen, soweit dieses Bundesgesetz nicht anderes bestimmt, mit Erkenntnis zu erledigen. Das Erkenntnis hat, abgesehen von den Fällen des Art. 131a B-VG und der Säumnisbeschwerden (Art. 132 B-VG), entweder die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzuheben. (BGBl. Nr. 316/1976, Art. I Z 11)
+§ 42. (1) Der Verwaltungsgerichtshof hat alle Rechtssachen, soweit dieses Bundesgesetz nicht anderes bestimmt, mit Erkenntnis zu erledigen. Das Erkenntnis hat, abgesehen von den Fällen der Säumnisbeschwerden (Art. 132 B-VG), entweder
+die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzuheben.
 (2) Der angefochtene Bescheid ist aufzuheben
 - 1. wegen Rechtswidrigkeit seines Inhaltes,
 - 2. wegen Rechtswidrigkeit infolge Unzuständigkeit der belangten Behörde,
@@ -374,8 +379,7 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
   - b) der Sachverhalt in einem wesentlichen Punkt einer Ergänzung bedarf oder
   - c) Verfahrensvorschriften außer acht gelassen wurden, bei deren Einhaltung die belangte Behörde zu einem anderen Bescheid hätte kommen können.
 (3) Durch die Aufhebung des angefochtenen Bescheides nach Abs. 2 tritt die Rechtssache in die Lage zurück, in der sie sich vor Erlassung des angefochtenen Bescheides befunden hatte.
-(4) In den Fällen des Art. 131a B-VG ist die Beschwerde nach deren Prüfung im Rahmen der geltend gemachten Beschwerdepunkte entweder als unbegründet abzuweisen oder der angefochtene Verwaltungsakt für rechtswidrig zu erklären und gegebenenfalls aufzuheben. (BGBl. Nr. 316/1976, Art. I Z 12)
-(5) In den Fällen des Art. 132 B-VG kann der Verwaltungsgerichtshof sein Erkenntnis vorerst auf die Entscheidung einzelner maßgebender Rechtsfragen beschränken und der Behörde auftragen, den versäumten Bescheid unter Zugrundelegung der hiemit festgelegten Rechtsanschauung binnen bestimmter, acht Wochen nicht übersteigender Frist zu erlassen. Macht der Verwaltungsgerichtshof von dieser Möglichkeit keinen Gebrauch oder kommt die belangte Behörde dem Auftrag nicht nach, so entscheidet er über die Säumnisbeschwerde durch Erkenntnis in der Sache selbst, wobei er auch das sonst der Verwaltungsbehörde zustehende freie Ermessen handhabt. (BGBl. Nr. 316/1976, Art. I Z 13)
+(4) In den Fällen des Art. 132 B-VG kann der Verwaltungsgerichtshof sein Erkenntnis vorerst auf die Entscheidung einzelner maßgebender Rechtsfragen beschränken und der Behörde auftragen, den versäumten Bescheid unter Zugrundelegung der hiemit festgelegten Rechtsanschauung binnen bestimmter, acht Wochen nicht übersteigender Frist zu erlassen. Macht der Verwaltungsgerichtshof von dieser Möglichkeit keinen Gebrauch oder kommt die belangte Behörde dem Auftrag nicht nach, so entscheidet er über die Säumnisbeschwerde durch Erkenntnis in der Sache selbst, wobei er auch das sonst der Verwaltungsbehörde zustehende freie Ermessen handhabt.
 
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR12011258","since":"1985-01-05"} -->
@@ -635,3 +639,12 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 
 **Artikel II**
 Personen, deren Ernennung zum Mitglied des Verwaltungsgerichtshofes vor dem 1. April 1986 liegt, erfüllen durch die Rechtsanwaltsprüfung das Erfordernis der Befähigung zum Richteramt.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160056","since":"1991-01-01"} -->
+
+**Artikel III**
+**(Anm.: zu den §§ 21, 26, 27, 28, 33a, 36, 38, 41 und 42)**
+(1) Artikel II dieses Bundesgesetzes tritt mit 1. Juli 1990 in Kraft.
+(2) Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Jänner 1991 in Kraft.
+(3) Am 1. Jänner 1991 anhängige Verfahren vor dem Verwaltungsgerichtshof gemäß Art. 131a B-VG sind vom Verwaltungsgerichtshof nach der bisherigen Rechtslage zu Ende zu führen.
