@@ -335,9 +335,9 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 
 **Beitragssatz**
 § 14f. (1) Für die Dauer der Versicherung in der Krankenversicherung haben die Versicherten
-- 1. gemäß den §§ 14a Abs. 1 Z 1 sowie 14b Abs. 1 und Abs. 3 als Beitrag 8,4%,
-- 2. gemäß den §§ 14a Abs. 1 Z 2 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 8,4%, in allen übrigen Fällen 6,3% und
-- 3. gemäß § 14a Abs 2 als Beitrag 6,3%
+- 1. gemäß den §§ 14a Abs. 1 Z 1 sowie 14b Abs. 1 und Abs. 3 als Beitrag 8,5%,
+- 2. gemäß den §§ 14a Abs. 1 Z 2 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 8,5%, in allen übrigen Fällen 6,4% und
+- 3. gemäß § 14a Abs 2 als Beitrag 6,4%
 der Beitragsgrundlage zu leisten.
 (2) In den Fällen des Abs. 1 sind die §§ 27a und 27d anzuwenden.
 
@@ -497,14 +497,38 @@ Die vorläufige Beitragsgrundlage darf die in § 25 Abs. 4 und 5 genannten Betr�
 
 **Beiträge zur Pflichtversicherung**
 § 27. (1) Die Pflichtversicherten nach § 2 Abs. 1 haben für die Dauer der Pflichtversicherung
-- 1. als Beitrag in der Krankenversicherung 8,4%,
-- 2. als Beitrag in der Pensionsversicherung 15%
+- 1. als Beitrag zur Krankenversicherung 8,5%,
+- 2. als Beitrag zur Pensionsversicherung 22,8%
 der Beitragsgrundlage zu leisten. Zahlungen, die von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem Versicherungsträger oder aus Mitteln des Künstler-Sozialversicherungsfonds geleistet werden, sind auf den Beitrag anzurechnen.
-(2) Für den Kalendermonat, in dem die Pflichtversicherung beginnt, ist der volle Beitrag zu leisten. Ist jedoch in einem Kalendermonat auf Grund einer vorangegangenen Beitragspflicht bereits ein Beitrag in der Kranken- oder Pensionsversicherung nach diesem Bundesgesetz zu entrichten, so beginnt die Beitragspflicht in der Kranken- oder Pensionsversicherung erst mit dem nächsten Monatsersten.
-(3) Beginnt in den Fällen der Fortführung des Betriebes durch die Witwe (den Witwer) die Berechtigung zur Fortführung der Erwerbstätigkeit des verstorbenen Ehegatten (der verstorbenen Ehegattin) oder das Gesellschaftsverhältnis der Witwe (des Witwers) bereits im Monat des Ablebens des Ehegatten (der Ehegattin), so beginnt die Beitragspflicht in der Pensionsversicherung mit dem auf das Ableben des versicherten Ehegatten (der versicherten Ehegattin) folgenden Monatsersten, sofern für den verstorbenen Ehegatten (die verstorbene Ehegattin) im Monat des Ablebens Beitragspflicht bestanden hat. Dies gilt entsprechend für die Fälle des § 115 Abs. 4. Die Beitragspflicht in der Kranken- und Pensionsversicherung endet mit dem Ende der Pflichtversicherung gemäß § 7.
-(4) Kommt der Pflichtversicherte seiner Auskunftspflicht gemäß § 22 nicht rechtzeitig nach, so hat er, solange er dieser Pflicht nicht nachkommt, einen von der Höchstbeitragsgrundlage (§ 25 Abs. 5) bemessenen Beitrag zu leisten. Bei nachträglicher Erfüllung der Auskunftspflicht ändert sich der Beitrag auf jenen Betrag, der bei ihrer rechtzeitigen Erfüllung anzuwenden gewesen wäre.
-(Anm.: Abs. 5 bis 7 aufgehoben durch BGBl. I Nr. 139/1998)
-(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 101/2000)
+(2) Der Beitrag zur Pensionsversicherung nach Abs. 1 Z 2 wird aufgebracht
+- 1. durch Leistungen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
+– ab 1. Jänner 2005 15%,
+– ab 1. Jänner 2006 15,25%,
+– ab 1. Jänner 2007 15,5%,
+– ab 1. Jänner 2008 15,75%,
+– ab 1. Jänner 2009 16%,
+– ab 1. Jänner 2010 16,25%,
+– ab 1. Jänner 2011 16,5%,
+– ab 1. Jänner 2012 16,75%,
+– ab 1. Jänner 2013 17%,
+– ab 1. Jänner 2014 17,25%,
+– ab 1. Jänner 2015 17,5%;
+- 2. durch eine Leistung aus dem Steueraufkommen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
+– ab 1. Jänner 2005 7,80%,
+– ab 1. Jänner 2006 7,55%,
+– ab 1. Jänner 2007 7,30%,
+– ab 1. Jänner 2008 7,05%,
+– ab 1. Jänner 2009 6,80%,
+– ab 1. Jänner 2010 6,55%,
+– ab 1. Jänner 2011 6,30%,
+– ab 1. Jänner 2012 6,05%,
+– ab 1. Jänner 2013 5,80%,
+– ab 1. Jänner 2014 5,55%,
+– ab 1. Jänner 2015 5,30%.
+Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
+(3) Für den Kalendermonat, in dem die Pflichtversicherung beginnt, ist der volle Beitrag zu leisten. Ist jedoch in einem Kalendermonat auf Grund einer vorangegangenen Beitragspflicht bereits ein Beitrag in der Kranken- oder Pensionsversicherung nach diesem Bundesgesetz zu entrichten, so beginnt die Beitragspflicht in der Kranken- oder Pensionsversicherung erst mit dem nächsten Monatsersten.
+(4) Beginnt in den Fällen der Fortführung des Betriebes durch die Witwe (den Witwer) die Berechtigung zur Fortführung der Erwerbstätigkeit des verstorbenen Ehegatten (der verstorbenen Ehegattin) oder das Gesellschaftsverhältnis der Witwe (des Witwers) bereits im Monat des Ablebens des Ehegatten (der Ehegattin), so beginnt die Beitragspflicht in der Pensionsversicherung mit dem auf das Ableben des versicherten Ehegatten (der versicherten Ehegattin) folgenden Monatsersten, sofern für den verstorbenen Ehegatten (die verstorbene Ehegattin) im Monat des Ablebens Beitragspflicht bestanden hat. Dies gilt entsprechend für die Fälle des § 115 Abs. 4. Die Beitragspflicht in der Kranken- und Pensionsversicherung endet mit dem Ende der Pflichtversicherung gemäß § 7.
+(5) Kommt der Pflichtversicherte seiner Auskunftspflicht gemäß § 22 nicht rechtzeitig nach, so hat er, solange er dieser Pflicht nicht nachkommt, einen von der Höchstbeitragsgrundlage (§ 25 Abs. 5) bemessenen Beitrag zu leisten. Bei nachträglicher Erfüllung der Auskunftspflicht ändert sich der Beitrag auf jenen Betrag, der bei ihrer rechtzeitigen Erfüllung anzuwenden gewesen wäre.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR12098497","since":"1992-01-01"} -->
@@ -553,9 +577,9 @@ der Beitragsgrundlage zu leisten. Zahlungen, die von einer Einrichtung zur wirts
 <!-- {"label":"§ 29","id":"NOR40061368","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
-§ 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 4,75% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
+§ 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 4,85% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
 (1a) Zuzüglich zu den nach Abs. 1 einzubehaltenden Beiträgen ist ein Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung (§ 27d) im Ausmaß von 0,1 % einzubehalten.
-(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 203% der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen. Ebenso sind die nach Abs. 1a einbehaltenen Beiträge zu überweisen.
+(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 201% der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen. Ebenso sind die nach Abs. 1a einbehaltenen Beiträge zu überweisen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40043295","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -1301,9 +1325,11 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - a) die notwendigen Arzneien und
 - b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen,
 soweit sie von Ärzten verschrieben und in Apotheken bzw. von Hausapotheken führenden Ärzten bezogen werden.
-(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 4,35 € zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Der Hauptverband hat durch Richtlinien (§ 31 Abs. 5 Z 13a ASVG) für bestimmte Gruppen von Heilmitteln einen Abschlag von der Rezeptgebühr festzusetzen. Diese Richtlinien bedürfen der Genehmigung durch die Bundesministerin für Gesundheit und Frauen. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
+(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 4,35 € (Anm. 1) zu zahlen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Der vervielfachte Betrag ist auf fünf Cent zu runden. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle auf Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Hauptverband der österreichischen Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr abzusehen.
+(_______________
+Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 4,45 €)
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40061370","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
@@ -1311,8 +1337,9 @@ soweit sie von Ärzten verschrieben und in Apotheken bzw. von Hausapotheken füh
 **Heilbehelfe und Hilfe bei körperlichen Gebrechen**
 § 93. (1) Brillen, orthopädische Schuheinlagen, Bruchbänder und sonstige notwendige Heilbehelfe sowie Hilfsmittel (Abs. 6) sind dem Versicherten für sich und seine Angehörigen in einfacher und zweckentsprechender Ausführung nach Maßgabe der folgenden Bestimmungen zu gewähren.
 (2) Die Kosten der Heilbehelfe und Hilfsmittel werden vom Versicherungsträger nur dann übernommen, wenn sie höher sind als 20% der Höchstbeitragsgrundlage (§ 108 Abs. 3 ASVG). Der vom Versicherten zu tragende Kostenanteil (§ 86) hat mindestens 20% dieser Höchstbeitragsgrundlage zu betragen.
+(2a) Die Kosten für Brillen und Kontaktlinsen werden vom Versicherungsträger nur dann übernommen, wenn sie höher sind als 60% der Höchstbeitragsgrundlage (§ 108 Abs. 3 ASVG); bei Leistungen für Angehörige nach § 83 Abs. 2 Z 2 bis 6 und Abs. 4 ist Abs. 2 anzuwenden. Der vom Versicherten/von der Versicherten zu tragende Kostenanteil (§ 86) hat mindestens 60% dieser Höchstbeitragsgrundlage (20% dieser Höchsbeitragsgrundlage bei Leistungen für Angehörige nach § 83 Abs. 2 Z 2 bis 6 und Abs. 4) zu betragen. Die Kosten für Dreistärkengläser (Gleitsicht- und Trifokalgläser) werden nicht übernommen.
 (3) Abs. 2 gilt nicht für ständig benötigte Heilbehelfe und Hilfsmittel, die nur einmal oder nur kurzfristig verwendet werden können und daher in der Regel mindestens einmal im Monat erneuert werden müssen.
-(4) Der Versicherungsträger hat auch die sonst vom Versicherten gemäß Abs. 2 zu tragenden Kosten bzw. den Kostenanteil (§ 86) zu übernehmen:
+(4) Der Versicherungsträger hat auch die sonst vom Versicherten gemäß Abs. 2 und 2a zu tragenden Kosten bzw. den Kostenanteil (§ 86) zu übernehmen:
 - a) bei Versicherten (Angehörigen), die das 15. Lebensjahr noch nicht vollendet haben bzw. für die ohne Rücksicht auf das Lebensalter Anspruch auf die erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 bis 7 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, besteht und
 - b) bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit im Sinne des § 92 Abs. 5.
 (5) Das Ausmaß der vom Versicherungsträger zu übernehmenden Kosten darf einen durch die Satzung festzusetzenden Höchstbetrag nicht übersteigen; die Satzung kann diesen Höchstbetrag einheitlich oder für bestimmte Arten von Heilbehelfen und Hilfsmitteln in unterschiedlicher Höhe festsetzen, und zwar bei Hilfsmitteln im Sinne des Abs. 6 lit. a und bei Krankenfahrstühlen höchstens mit dem 25fachen, ansonsten höchstens mit dem 10fachen der Höchstbeitragsgrundlage (§ 108 Abs. 3 ASVG). In den Fällen des Abs. 3 gilt der Höchstbetrag für den Monatsbedarf.
@@ -1322,7 +1349,7 @@ soweit sie von Ärzten verschrieben und in Apotheken bzw. von Hausapotheken füh
 Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überdies, sofern dies notwendig und zweckmäßig ist, Krankenbehandlung und Anstaltspflege gewähren, soweit auf diese Leistungen nicht schon ein Anspruch aus dem Versicherungsfall der Krankheit besteht.
 (7) Für Heilbehelfe und Hilfsmittel, die nur vorübergehend gebraucht werden und nach ihrer Art ohne gesundheitliche Gefahren von mehreren Personen benützt werden können, wie zum Beispiel Krücken oder Krankenfahrstühle, kann die Satzung bestimmen, daß diese auch leihweise durch den Versicherungsträger bzw. durch Vertragsstellen zur Verfügung gestellt werden können; sie kann auch eine Vergütung angefallener Leihgebühren unter Bedachtnahme auf § 86 vorsehen. Abs. 2 gilt in diesen Fällen nicht.
 (8) Die Instandsetzungskosten notwendiger Heilbehelfe und Hilfsmittel sind vom Versicherungsträger unter Bedachtnahme auf § 86 bis zu zwei Drittel der Kosten zu übernehmen, die dem Versicherungsträger bei Neuanschaffung des Heilbehelfes oder des Hilfsmittels entstehen würden.
-(9) Die Satzung kann unter Bedachtnahme auf die Abnützung bei ordnungsmäßigem Gebrauch eine Gebrauchsdauer für Heilbehelfe und Hilfsmittel festsetzen.
+(9) Die Satzung kann unter Bedachtnahme auf die Abnützung bei ordnungsmäßigem Gebrauch eine Gebrauchsdauer für Heilbehelfe und Hilfsmittel festsetzen. Die Gebrauchsdauer darf für Brillen drei Jahre nicht unterschreiten.
 (10) Die Leistung bestimmt sich im einzelnen im Rahmen der durch Gesetz und Satzung festgesetzten Höchstbeträge nach Maßgabe der bestehenden Verträge mit den entsprechenden Vertragspartnern oder nach einem Vergütungstarif, der einen Bestandteil der Satzung darstellt.
 
 ## § 94
