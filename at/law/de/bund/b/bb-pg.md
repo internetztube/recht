@@ -547,7 +547,7 @@ der sich gemäß § 4 ergebenden Ruhegenussberechnungsgrundlage des Beamten. § 
 (4) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40020629","since":"2000-10-01"} -->
+<!-- {"label":"§ 37","id":"NOR40067075","since":"2003-08-21","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen,
 des Gehaltes und der ruhegenussfähigen Zulagen
@@ -833,10 +833,11 @@ ____________________________________________________________________
 ____________________________________________________________________
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR40020887","since":"2003-01-01"} -->
+<!-- {"label":"§ 53b","id":"NOR40043233","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Erhöhung des Ruhegenusses**
-§ 53b. Anlässlich der Bemessung des Ruhegenusses ist ein Vergleichsruhegenuss gemäß § 53c zu berechnen. Soweit § 53c nichts anderes vorsieht, sind dabei die Bestimmungen dieses Bundesgesetzes anzuwenden.
+§ 53b. (1) Abs. 2 und die §§ 53c und 53d sind nur auf Beamte anzuwenden, die spätestens mit Ablauf des 30. Juni 2021 gemäß § 2 Abs. 1 Z 3 in der am 31. Dezember 2003 geltenden Fassung auf ihr Ansuchen in den dauernden Ruhestand zu versetzen gewesen wären.
+(2) Anlässlich der Bemessung des Ruhegenusses ist ein Vergleichsruhegenuss gemäß § 53c zu berechnen. Soweit § 53c nichts anderes vorsieht, sind dabei die Bestimmungen dieses Bundesgesetzes anzuwenden.
 
 ## § 53c
 <!-- {"label":"§ 53c","id":"NOR40031442","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -961,7 +962,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40035057","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 60","id":"NOR40043236","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -973,6 +974,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 4. im Jahr 2004 ................. 40%
 der Vollpension nicht überschreiten.
 (4) § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist in nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten Ruhestandsversetzungsverfahren nach § 2 Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 anzuwenden. § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist bereits in allen zum Zeitpunkt seines In-Kraft-Tretens anhängigen Ruhestandsversetzungsverfahren nach § 2 Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 anzuwenden.
+(5) § 2 Abs. 1 und 2, § 4, § 8, § 53 Abs. 2, § 53a Abs. 2, § 54a und § 64 samt Überschrift sowie die Aufhebung des § 53a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
