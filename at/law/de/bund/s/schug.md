@@ -194,7 +194,7 @@ Förderunterricht
 (2) Während des Unterrichtsjahres kann eine Abmeldung vom Betreuungsteil nur zum Ende des ersten Semesters erfolgen; diese Abmeldung hat spätestens drei Wochen vor Ende des ersten Semesters zu erfolgen. Zu einem anderen als im ersten Satz genannten Zeitpunkt kann eine Abmeldung nur bei Vorliegen besonders berücksichtigungswürdiger Gründe erfolgen. Sofern an der Schule keine entsprechenden Klassen mit bloßem Unterrichtsteil oder ohne verschränkter Form von Unterrichts- und Betreuungsteil bestehen, ist nur eine Abmeldung von der Schule möglich.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40019398","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40019399","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
 Schulveranstaltungen
 § 13. (1) Aufgabe der Schulveranstaltungen ist die Ergänzung des lehrplanmäßigen Unterrichtes durch unmittelbaren und anschaulichen Kontakt zum wirtschaftlichen, gesellschaftlichen und kulturellen Leben, durch die Förderung der musischen Anlagen der Schüler und durch die körperliche Ertüchtigung.
@@ -210,11 +210,15 @@ Schulveranstaltungen
 (4) Schüler, die aus dem Grunde des Abs. 3 lit. b an einer Schulveranstaltung nicht teilnehmen, sind vom Schulleiter nach Möglichkeit einer anderen Klasse zu einem ersatzweisen Schulbesuch zuzuweisen. Die Beurteilung der Erreichung des Lehrzieles der betreffenden Schulstufe hat ohne Rücksicht auf die Nichtteilnahme an der Schulveranstaltung zu erfolgen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR12126561","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 13a","id":"NOR40019400","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
-Schulbezogene Veranstaltungen
+**Schulbezogene Veranstaltungen**
 § 13a. (1) Veranstaltungen, die nicht Schulveranstaltungen im Sinne des § 13 sind, können zu schulbezogenen Veranstaltungen erklärt werden, wenn sie auf einem lehrplanmäßigen Unterricht aufbauen und der Erfüllung der Aufgabe der österreichischen Schule gemäß § 2 des Schulorganisationsgesetzes dienen und eine Gefährdung der Schüler weder in sittlicher noch in körperlicher Hinsicht zu befürchten ist. Die Erklärung einer Veranstaltung zu einer schulbezogenen Veranstaltung obliegt der Schulbehörde. Sofern die Veranstaltung nur einzelne Schulen betrifft und wegen der Veranstaltung für die betreffende Klasse (Klassen) eine Teilnahme am Unterricht an nicht mehr als insgesamt drei Tagen im Unterrichtsjahr entfällt, kann die Erklärung jeweils auch durch das Klassen- bzw. Schulforum (§ 63a) bzw. den Schulgemeinschaftsausschuß (§ 64) erfolgen, sofern die hiefür erforderlichen Lehrer sich zur Durchführung bereit erklären, die Finanzierung sichergestellt ist und allenfalls erforderliche Zustimmungen anderer Stellen eingeholt worden sind; das Vorliegen der Voraussetzungen ist vom Schulleiter festzustellen. Schulbezogene Veranstaltungen können zB Wettbewerbe in Aufgabenbereichen einzelner Unterrichtsgegenstände oder Fahrten zu Veranstaltungen, die nicht unter § 13 fallen, sein.
-(2) Die Teilnahme an schulbezogenen Veranstaltungen bedarf der vorhergehenden Anmeldung durch den Schüler. Die Teilnahme ist zu untersagen, sofern der Schüler die für die Teilnahme an der schulbezogenen Veranstaltung erforderlichen Voraussetzungen nicht erbringt oder durch die Teilnahme daran der erfolgreiche Abschluß der Schulstufe in Frage gestellt erscheint. Zuständig für die Annahme der Anmeldung und für die Untersagung ist der Schulleiter oder ein von ihm hiezu beauftragter Lehrer; die Untersagung hat unter Angabe des Grundes zu erfolgen.
+(2) Die Teilnahme an schulbezogenen Veranstaltungen bedarf der vorhergehenden Anmeldung durch den Schüler. Die Teilnahme ist zu untersagen, wenn
+- 1. der Schüler die für die Teilnahme an der schulbezogenen Veranstaltung erforderlichen Voraussetzungen nicht erbringt oder
+- 2. wenn auf Grund des bisherigen Verhaltens des Schülers eine Gefährdung der Sicherheit des Schülers oder anderer Personen mit großer Wahrscheinlichkeit zu erwarten ist oder
+- 3. durch die Teilnahme an der schulbezogenen Veranstaltung der erfolgreiche Abschluss der Schulstufe in Frage gestellt erscheint.
+Zuständig für die Annahme der Anmeldung und für die Untersagung ist der Schulleiter oder ein von ihm hiezu beauftragter Lehrer; die Untersagung hat nach Anhörung der Klassenkonferenz unter Angabe des Grundes zu erfolgen.
 (3) Schüler, die zur Teilnahme an der schulbezogenen Veranstaltung angemeldet sind und deren Teilnahme nicht untersagt worden ist, sind zur Teilnahme verpflichtet, sofern kein Grund für das Fernbleiben im Sinne der Vorschriften über das Fernbleiben von der Schule (§ 45) gegeben ist. Sofern die Anmeldung für eine Reihe von Veranstaltungen erfolgt ist, darf sich der Schüler frühestens nach der ersten Veranstaltung, spätestens jedoch vier Wochen vor einer weiteren abmelden.
 
 ## § 14
@@ -282,7 +286,7 @@ Leistungsbeurteilung
 (13) Pflichtpraktika und Praktika außerhalb des schulischen Unterrichtes, verbindliche und unverbindliche Übungen sowie therapeutische und funktionelle Übungen sowie Kurse im Zusammenhang mit der Feststellung des sonderpädagogischen Förderbedarfes (§ 8 Abs. 2 und 3 des Schulpflichtgesetzes 1985) sind nicht zu beurteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40019405","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40019406","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
 Information der Erziehungsberechtigten und der Lehrberechtigten
 § 19. (1) Die Erziehungsberechtigten sind von der Beurteilung der Leistungen des Schülers durch Schulnachrichten im Sinne der folgenden Bestimmungen in Kenntnis zu setzen. Darüber hinaus ist den Erziehungsberechtigten an allgemeinbildenden Pflichtschulen durch zwei Sprechtage im Unterrichtsjahr, an allen anderen Schularten - ausgenommen an Berufsschulen - durch die wöchentliche Sprechstunde des einzelnen Lehrers sowie bei Bedarf durch Sprechtage Gelegenheit zu Einzelaussprachen zu geben. An allgemeinbildenden Pflichtschulen haben die Lehrer den Erziehungsberechtigten, an Berufsschulen den Erziehungsberechtigten und den Lehrberechtigten auf deren Verlangen zu Einzelaussprachen zur Verfügung zu stehen.
@@ -311,7 +315,7 @@ Leistungsbeurteilung für eine Schulstufe
 (9) In lehrgangsmäßigen Berufsschulen haben die im Abs. 6 vorgesehene Beratung und die dort vorgesehenen Entscheidungen der Klassenkonferenz in der letzten Lehrgangswoche zu erfolgen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40019407","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40019408","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
 Beurteilung des Verhaltens in der Schule
 § 21. (1) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben der einzelnen Schularten und der Altersstufe der Schüler zu bestimmen, in welchen Schularten und Schulstufen das Verhalten des Schülers in der Schule zu beurteilen ist.
@@ -496,7 +500,7 @@ Einstufung in die Leistungsgruppen
 (BGBl. Nr. 367/1982, Art. I Z 31)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12127418","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
+<!-- {"label":"§ 32","id":"NOR40019414","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
 7. ABSCHNITT
 HÖCHSTDAUER UND BEENDIGUNG DES
@@ -506,6 +510,7 @@ Höchstdauer des Schulbesuches
 (2) Schüler mit sonderpädagogischem Förderbedarf sind mit Zustimmung des Schulerhalters und mit Bewilligung der Schulbehörde erster Instanz berechtigt, eine Sonderschule zwei Jahre über den im Abs. 1 genannten Zeitraum hinaus zu besuchen.
 (2a) Schüler, die während der Schulpflicht oder nach Weiterbesuch der Schule in einem freiwilligen 10. Schuljahr (§ 19 Abs. 1 des Schulpflichtgesetzes 1985) die 4. Klasse der Hauptschule oder die Polytechnische Schule nicht erfolgreich abgeschlossen haben, dürfen in einem freiwilligen 10. bzw. 11. Schuljahr die Hauptschule oder die Polytechnische Schule mit Zustimmung des Schulerhalters und mit Bewilligung der Schulbehörde erster Instanz besuchen, sofern sie zu Beginn des betreffenden Schuljahres das 18. Lebensjahr noch nicht vollendet haben.
 (3) Der Besuch einer Berufsschule ist längstens bis zum Ende des Unterrichtsjahres zulässig, in dem das Lehrverhältnis endet.
+(3a) Schüler von Berufsschulen, die nach Beendigung des Lehrverhältnisses bzw. eines auf Grund anderer Rechtsvorschriften gleichwertigen Ausbildungsverhältnisses infolge von Wiederholen einer Schulstufe die Berufsschule nicht abgeschlossen haben, sind berechtigt, mit Zustimmung des Schulerhalters sowie mit Bewilligung der Schulbehörde erster Instanz die letzte Stufe der Berufsschule zum Zweck der Erlangung eines erfolgreichen Berufsschulabschlusses zu besuchen. Ein Wiederholen dieser Schulstufe gemäß § 27 ist nicht zulässig.
 (4) An der Unterstufe einer allgemeinbildenden höheren Schule sowie an den berufsbildenden mittleren und höheren Schulen darf ein Schüler für die 1. Stufe nicht länger als zwei Schuljahre benötigen.
 (5) Zum Abschluß einer mittleren oder höheren Schule mit einer bis drei Schulstufen darf ein Schüler höchstens um ein Schuljahr länger benötigen, als der Zahl der Schulstufen entspricht.
 (6) Zum Abschluß einer mittleren oder höheren Schule mit vier bis neun Schulstufen darf ein Schüler höchstens um zwei Schuljahre länger benötigen, als der Zahl der Schulstufen entspricht.
@@ -672,12 +677,12 @@ Externistenprüfungen
 (15) Die näheren Vorschriften über die Externistenprüfungen hat der zuständige Bundesminister auf Grund der vorstehenden Absätze durch Verordnung zu erlassen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12124423","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 43","id":"NOR40019418","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
-9. ABSCHNITT
-SCHULORDNUNG
-Pflichten der Schüler
-§ 43. (1) Die Schüler sind verpflichtet, durch ihre Mitarbeit und ihre Einordnung in die Gemeinschaft der Klasse und der Schule mitzuhelfen, die Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) zu erfüllen und die Unterrichtsarbeit (§ 17) zu fördern. Sie haben den Unterricht während der vorgeschriebenen Schulzeit regelmäßig und pünktlich zu besuchen, auch am Unterricht in den Freigegenständen und unverbindlichen Übungen, für die sie angemeldet sind, regelmäßig teilzunehmen, sich an den verpflichtend vorgeschriebenen Schulveranstaltungen zu beteiligen und die notwendigen Unterrichtsmittel mitzubringen. Schüler, die zum Betreuungsteil an ganztägigen Schulformen angemeldet sind, haben auch den Betreuungsteil regelmäßig und pünktlich zu besuchen.
+**9. ABSCHNITT**
+**SCHULORDNUNG**
+**Pflichten der Schüler**
+§ 43. (1) Die Schüler sind verpflichtet, durch ihre Mitarbeit und ihre Einordnung in die Gemeinschaft der Klasse und der Schule an der Erfüllung der Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) mitzuwirken und die Unterrichtsarbeit (§ 17) zu fördern. Sie haben den Unterricht (und den Betreuungsteil an ganztägigen Schulformen, zu dem sie angemeldet sind) regelmäßig und pünktlich zu besuchen, die erforderlichen Unterrichtsmittel mitzubringen und die Schulordnung bzw. die Hausordnung einzuhalten.
 (2) Der Schüler ist über Auftrag des Schulleiters, eines Abteilungsvorstandes, eines Fachvorstandes oder eines Lehrers, an Höheren Internatsschulen auch eines Erziehers verpflichtet, vorsätzlich durch ihn herbeigeführte Beschädigungen oder Beschmutzungen der Schulliegenschaft und schulischer Einrichtungen zu beseitigen, sofern dies zumutbar ist.
 
 ## § 44
@@ -737,10 +742,10 @@ Diese Personen (zB Erziehungsberechtigte) werden funktionell als Bundesorgane t�
 § 48. Wenn es die Erziehungssituation eines Schülers erfordert, haben der Klassenvorstand oder der Schulleiter (der Abteilungsvorstand) das Einvernehmen mit den Erziehungsberechtigten zu pflegen. Wenn die Erziehungsberechtigten ihre Pflichten offenbar nicht erfüllen oder in wichtigen Fragen uneinig sind, hat der Schulleiter dies dem zuständigen Jugendwohlfahrtsträger gemäß § 37 des Jugendwohlfahrtsgesetzes, BGBl. Nr. 161/1989, in der jeweils geltenden Fassung, mitzuteilen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12124426","since":"1993-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 49","id":"NOR40019421","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
-Ausschluß eines Schülers
-§ 49. (1) Wenn ein Schüler seine Pflichten (§ 43) in schwerwiegender Weise verletzt und die Anwendung von Erziehungsmitteln (§ 47) erfolglos bleibt oder wenn das Verhalten eines Schülers eine dauernde Gefährdung anderer Schüler hinsichtlich ihrer Sittlichkeit, körperlichen Sicherheit oder ihres Eigentums darstellt, ist der Schüler von der Schule auszuschließen. An allgemeinbildenden Pflichtschulen ist ein Ausschluß nur zulässig, wenn das Verhalten des Schülers eine dauernde Gefährdung anderer Schüler hinsichtlich ihrer Sittlichkeit, körperlichen Sicherheit oder ihres Eigentums darstellt und die Erfüllung der Schulpflicht gesichert ist.
+**Ausschluß eines Schülers**
+§ 49. (1) Wenn ein Schüler seine Pflichten (§ 43) in schwer wiegender Weise verletzt und die Anwendung von Erziehungsmitteln gemäß § 47 oder von Maßnahmen gemäß der Hausordnung erfolglos bleibt oder wenn das Verhalten eines Schülers eine dauernde Gefährdung von Mitschülern oder anderer an der Schule tätigen Personen hinsichtlich ihrer Sittlichkeit, körperlichen Sicherheit oder ihres Eigentums darstellt, ist der Schüler von der Schule auszuschließen. An allgemein bildenden Pflichtschulen ist ein Ausschluss nur zulässig, wenn das Verhalten des Schülers eine dauernde Gefährdung von Mitschülern oder anderer an der Schule tätigen Personen hinsichtlich ihrer Sittlichkeit, körperlichen Sicherheit oder ihres Eigentums darstellt und die Erfüllung der Schulpflicht gesichert ist.
 (2) Bei Vorliegen der Voraussetzungen nach Abs. 1 hat die Schulkonferenz (bei Schulen, die in Fachabteilungen gegliedert sind, die Abteilungskonferenz) einen Antrag auf Ausschluß des Schülers an die Schulbehörde erster Instanz zu stellen. Dem Schüler ist vor der Beschlußfassung über die Antragstellung Gelegenheit zur Rechtfertigung zu geben. Überdies ist den Erziehungsberechtigten Gelegenheit zur Stellungnahme zu geben. Die Schulkonferenz hat bei ihrer Beratung die für und gegen den Ausschluß sprechenden Gründe zu berücksichtigen und ihren Antrag zu begründen. Eine Zweitschrift des Antrages ist dem Schüler zuzustellen.
 (3) Die Schulbehörde erster Instanz hat bei Gefahr im Verzug auszusprechen, daß der Schüler vom weiteren Schulbesuch suspendiert wird. Die Suspendierung darf mit höchstens vier Wochen bemessen werden; sie ist unverzüglich aufzuheben, sobald sich im Zuge des Verfahrens ergibt, daß die Voraussetzungen nach Abs. 1 nicht oder nicht mehr gegeben sind. Der Schüler ist berechtigt, sich während der Suspendierung über den durchgenommenen Lehrstoff regelmäßig zu informieren. Am Ende eines Unterrichtsjahres ist dem Schüler Gelegenheit zur Ablegung einer Feststellungsprüfung gemäß § 20 Abs. 2 zu geben, soweit eine Beurteilung wegen der Dauer der Suspendierung sonst nicht möglich wäre.
 (4) Die Schulbehörde erster Instanz hat nach Durchführung des Ermittlungsverfahrens die Beendigung des Ausschlußverfahrens festzustellen, wenn die Voraussetzungen im Sinne des Abs. 1 für einen Ausschluß nicht vorliegen. Sie kann zugleich dem Schüler eine Rüge erteilen oder eine Maßnahme nach § 47 Abs. 2 anordnen, wenn sein Verhalten zwar einen Ausschluß nicht begründet, er aber sonst gegen seine Pflichten verstoßen hat. Andernfalls hat die Schulbehörde erster Instanz den Ausschluß des Schülers mit Bescheid auszusprechen.
@@ -833,7 +838,7 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
 (8) An ganztägigen Schulformen, in denen ein Lehrer oder Erzieher zur Unterstützung des Schulleiters bezüglich des Betreuungsteiles bestellt wird (Leiter des Betreuungsteiles), obliegt ihm die Wahrnehmung jener Verwaltungsaufgaben, die in engem Zusammenhang mit diesem Bereich der Schule stehen; die diesem Lehrer einzeln obliegenden Pflichten können generell durch Dienstanweisung des zuständigen Bundesministers oder im Einzelfall durch den Schulleiter festgelegt werden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12127422","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
+<!-- {"label":"§ 57","id":"NOR40019425","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
 Lehrerkonferenzen
 § 57. (1) Lehrerkonferenzen sind die Schulkonferenz, die Abteilungskonferenz, die Werkstättenlehrer(Bauhoflehrer)konferenz und die Klassenkonferenz.
@@ -846,7 +851,7 @@ Lehrerkonferenzen
 (8) Der Schulleiter kann jederzeit den Vorsitz einer Abteilungs-, Werkstättenlehrer-(Bauhoflehrer-) oder Klassenkonferenz oder einer Lehrerkonferenz gemäß Abs. 3, der Abteilungsvorstand den Vorsitz einer Klassenkonferenz übernehmen. Im Falle der Übernahme des Vorsitzes einer Abteilungs-, Werkstättenlehrer-(Bauhoflehrer-) oder Klassenkonferenz oder einer Lehrerkonferenz gemäß Abs. 3 durch den Schulleiter oder einer Klassenkonferenz durch den Abteilungsvorstand kommt diesen jedoch nur dann beschließende Stimme zu, wenn sie Mitglieder der betreffenden Lehrerkonferenzen sind. Bei Stimmengleichheit haben sie jedoch das Entscheidungsrecht.
 (9) Die Klassenkonferenzen für mehrere Klassen können auch in der Weise abgehalten werden, daß die Lehrer aller in Betracht kommenden Klassen eine gemeinsame Sitzung abhalten, wobei aber bei der Beratung der Angelegenheiten einer Klasse nur die Lehrer dieser Klasse Stimmrecht haben. Das gleiche gilt sinngemäß für die gemeinsame Abhaltung mehrerer Abteilungskonferenzen.
 (10) An Schulen mit Klassenlehrersystem kommen die Aufgaben der Klassenkonferenz der Schulkonferenz zu.
-(11) In Angelegenheiten, die in die Zuständigkeit von Lehrerkonferenzen fallen und bei denen den Schülern und Erziehungsberechtigten ein Mitentscheidungsrecht zusteht, ist dieses Recht von den Vertretern der Schüler bzw. Erziehungsberechtigten im Schulgemeinschaftsausschuß (§ 64) durch Teilnahme an den Beratungen und Abstimmungen in den Lehrerkonferenzen auszuüben. Über Antrag des Schulsprechers kann an den Beratungen in den Angelegenheiten des § 58 Abs. 2 Z 2 auch der Klassensprecher der Klasse des betroffenen Schülers teilnehmen.
+(11) In Angelegenheiten, die in die Zuständigkeit von Lehrerkonferenzen fallen und bei denen den Schülern und Erziehungsberechtigten ein Mitentscheidungsrecht zusteht, ist dieses Recht von den Vertretern der Schüler bzw. Erziehungsberechtigten im Schulgemeinschaftsausschuß (§ 64) durch Teilnahme an den Beratungen und Abstimmungen in den Lehrerkonferenzen auszuüben. Über Antrag des Schulsprechers kann an den Beratungen in den Angelegenheiten des § 58 Abs. 2 Z 2 auch der Klassensprecher der Klasse des betroffenen Schülers teilnehmen. Die Einladung der Vertreter der Schüler und der Erziehungsberechtigten zu einer Lehrerkonferenz hat rechtzeitig vor dem anberaumten Termin und nachweislich zu erfolgen.
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR12121788","since":"1986-09-06"} -->
@@ -858,7 +863,7 @@ Lehrerkonferenzen
 (BGBl. Nr. 211/1986, Art. I Z 32)
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12126605","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 58","id":"NOR40019426","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
 **Schülermitverwaltung**
 § 58. (1) Die Schüler einer Schule haben das Recht der Schülermitverwaltung in Form der Vertretung ihrer Interessen und der Mitgestaltung des Schullebens. Die Schüler haben sich bei dieser Tätigkeit von der Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) leiten zu lassen.
@@ -877,6 +882,7 @@ Lehrerkonferenzen
 Die in Z 1 lit. d und Z 2 genannten Rechte stehen erst ab der 9. Schulstufe zu.
 (3) Im Rahmen der Mitgestaltung haben die Schüler gemeinsam jene Aufgaben wahrzunehmen, die über die Mitarbeit des einzelnen Schülers hinausreichen. Als solche kommen Vorhaben in Betracht, die der politischen, staatsbürgerlichen und kulturellen Bildung der Schüler im Sinne demokratischer Grundsätze dienen, ihr soziales Verhalten entwickeln und festigen und ihren Neigungen entsprechende Betätigungsmöglichkeiten in der Freizeit bieten.
 (4) Veranstaltungen der Schülermitverwaltung (Abs. 3) unterliegen nicht der Aufsichtspflicht des Lehrers (des Schulleiters). Die Befugnis der Lehrer (des Schulleiters), an diesen Veranstaltungen teilzunehmen, wird davon nicht berührt.
+(5) Die Schulleiter haben die Tätigkeit der Schülervertreter zu unterstützen und zu fördern.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12128682","since":"1999-09-01","amended_by":"BGBl. I Nr. 98/1999"} -->
@@ -923,6 +929,14 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 (10) Die gewählten Schülervertreter bedürfen keiner Bestätigung. Die Funktion eines Schülervertreters endet durch Zeitablauf, Ausscheiden aus dem Verband, für den er gewählt wurde (Klasse, Fachabteilung, Schule), Rücktritt oder Abwahl. Ein Schülervertreter ist abgewählt, wenn es die unbedingte Mehrheit der jeweils Wahlberechtigten (Abs. 2) beschließt. Auf die Abwahl ist Abs. 5 mit der Abweichung anzuwenden, daß die Abwahl von einem Drittel der Wahlberechtigten beantragt werden muß.
 (11) Bei Ausscheiden eines Klassensprechers oder eines Jahrgangssprechers aus seiner Funktion sind unverzüglich Neuwahlen durchzuführen. Auf Vertreter der Klassensprecher, Abteilungssprecher, Tagessprecher oder Schulsprecher ist der erste Satz nur anzuwenden, wenn kein Stellvertreter vorhanden ist. Die Funktion neugewählter Schülervertreter dauert bis zur nächsten gemäß Abs. 5 durchzuführenden Wahl.
 (12) Der zuständige Bundesminister hat durch Verordnung die näheren Bestimmungen über die Durchführung der Wahl der Schülervertreter zu erlassen.
+
+## § 59b
+<!-- {"label":"§ 59b","id":"NOR40019428","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
+
+**Schülervertreterstunden**
+§ 59b. (1) Der Schulsprecher, in Schulen in welchen ein Abteilungssprecher zu wählen ist, der Abteilungssprecher, hat das Recht, die Schüler einer Klasse innerhalb der Schulliegenschaft zur Beratung und Information über Angelegenheiten, die sie in ihrer Eigenschaft als Schüler betreffen, zu versammeln.
+(2) Die Schülervertreter nach Abs. 1 haben eine beabsichtigte Schülervertreterstunde zeitgerecht und unter Angabe des gewünschten Versammlungsortes, der Anzahl der voraussichtlich teilnehmenden Schüler sowie der Tagesordnungspunkte beim Schulleiter anzuzeigen. Während der Unterrichtszeit dürfen Schülervertreterstunden im Gesamtausmaß von höchstens drei Unterrichtsstunden in jedem Semester durchgeführt werden; während dieser Zeit sind die Schüler der betreffenden Klasse zur Teilnahme an der Schülervertreterstunde verpflichtet. Der Schulleiter hat die Schülervertreterstunde zu untersagen, wenn die Gewährleistung eines ordnungsgemäßen Unterrichts nicht gegeben ist und die Sicherheit der Schüler oder sonstiger in der Schule tätiger Personen gefährdet wäre.
+(3) Schülervertreterstunden, die außerhalb der Unterrichtszeit stattfinden unterliegen nicht der Aufsichtspflicht des Lehrers.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12121790","since":"1986-09-06"} -->
@@ -1126,9 +1140,9 @@ Schulgemeinschaftsausschuß
 § 69. Macht der nichteigenberechtigte Schüler von der ihm eingeräumten Befugnis zum selbständigen Handeln in den im § 68 angeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des § 68, in denen Handlungen des nichteigenberechtigten Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechtigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend; dies gilt nicht für die Anmeldung zur Teilnahme am Freigegenstand Religion an Berufsschulen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12128687","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 70","id":"NOR40019432","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
-Verfahren
+**Verfahren**
 § 70. (1) Soweit zur Durchführung von Verfahren auf Grund dieses Bundesgesetzes andere Organe als die Schulbehörden des Bundes (Schulleiter, Lehrerkonferenz, Prüfungskommission usw.) berufen sind, sind in den nachstehend angeführten Angelegenheiten die Abs. 2 bis 4 anzuwenden:
 - a) Aufnahme in die Schule und Übertritt in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart (§§ 3 bis 5, 29 bis 31),
 - b) Zulassung zu Aufnahms- und Eignungsprüfungen (§ 6),
@@ -1141,6 +1155,7 @@ Verfahren
 - i) Fernbleiben von der Schule (§ 45),
 - j) Versetzung in eine Parallelklasse oder einen anderen Lehrgang (§ 47 Abs. 2).
 (2) Der Erlassung einer Entscheidung hat die Feststellung des maßgebenden Sachverhaltes, soweit er nicht von vornherein klar gegeben ist, durch Beweise voranzugehen. Als Beweismittel kommt alles in Betracht, was zur Feststellung des maßgebenden Sachverhaltes geeignet und nach Lage des einzelnen Falles zweckdienlich ist. Dem Schüler (Aufnahmsbewerber, Prüfungskandidaten) ist, sofern der Sachverhalt nicht von vornherein klar gegeben ist oder seinem Standpunkt nicht vollinhaltlich Rechnung getragen werden soll, Gelegenheit zu geben, zu den Sachverhaltsfeststellungen Stellung zu nehmen.
+(2a) Das verfahrensleitende Organ hat von den Verfahrensbestimmungen nach Maßgabe der technischen Gegebenheiten abzuweichen, wenn dies für Körper- oder Sinnesbehinderte, die am Verfahren beteiligt sind, erforderlich ist.
 (3) Entscheidungen können sowohl mündlich als auch schriftlich erlassen werden. Sofern einem Ansuchen nicht vollinhaltlich stattgegeben wird, kann innerhalb einer Woche eine schriftliche Ausfertigung der Entscheidung verlangt werden.
 (4) Die schriftliche Ausfertigung einer Entscheidung hat zu enthalten:
 - a) Bezeichnung und Standort der Schule, Bezeichnung des entscheidenden Organes;
@@ -1151,25 +1166,25 @@ Verfahren
 - f) die Rechtsmittelbelehrung, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12128688","since":"1999-06-26","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 71","id":"NOR40019433","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
 Berufung
-§ 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich, telegraphisch oder mittels Telekopie innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
+§ 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich (nach Maßgabe der technischen Möglichkeiten auch telegrafisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
 (2) Gegen die Entscheidung,
 - a) daß die Einstufungs-, Aufnahms- oder Eignungsprüfung nicht bestanden worden ist (§§ 3, 8, 28 bis 31),
 - b) betreffend den Wechsel von Schulstufen in der Grundstufe I der Volksschule (§ 17 Abs. 5),
 - c) daß der Schüler zum Aufsteigen nicht berechtigt ist oder die letzte Stufe der besuchten Schulart nicht erfolgreich abgeschlossen hat (Entscheidung gemäß § 20 Abs. 6, Entscheidung nach Ablegung von einer oder zwei Wiederholungsprüfungen, jeweils in Verbindung mit § 25),
 - d) daß die Aufnahmsprüfung gemäß § 31b Abs. 4 nicht bestanden worden ist,
-- e) daß der Schüler auf der nächsten Schulstufe eine niedrigere Leistungsgruppe zu besuchen hat oder daß sein Antrag auf Umstufung in die höhere Leistungsgruppe für die nächste Schulstufe abgelehnt wird (§ 31c Abs. 7),
+- e) daß der Schüler auf der nächsten Schulstufe eine niedrigere Leistungsgruppe zu besuchen hat oder daß sein Antrag auf Umstufung in die höhere Leistungsgruppe für die nächste Schulstufe abgelehnt wird (§ 31c Abs. 6),
 - f) daß eine Reifeprüfung, eine Reife- und Diplomprüfung, eine Diplomprüfung, eine Abschlußprüfung, eine Zusatzprüfung oder eine Externistenprüfung nicht bestanden worden ist (§§ 38, 41, 42),
-ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich, telegraphisch oder mittels Telekopie innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen. Der Schulleiter (der Vorsitzende der Prüfungskommission) hat die Berufung unter Anschluß einer Stellungnahme der Lehrer (Prüfer), auf deren Beurteilungen sich die Entscheidung gründet, sowie unter Anschluß aller sonstigen Beweismittel unverzüglich der Schulbehörde erster Instanz vorzulegen.
+ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich (nach Maßgabe der technischen Möglichkeiten auch telegrafisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen. Der Schulleiter (der Vorsitzende der Prüfungskommission) hat die Berufung unter Anschluß einer Stellungnahme der Lehrer (Prüfer), auf deren Beurteilungen sich die Entscheidung gründet, sowie unter Anschluß aller sonstigen Beweismittel unverzüglich der Schulbehörde erster Instanz vorzulegen.
 (3) Die Frist für die Einbringung der Berufung beginnt im Falle der mündlichen Verkündung der Entscheidung mit dieser, im Falle der schriftlichen Ausfertigung der Entscheidung jedoch mit der Zustellung.
-(4) Die Schulbehörde erster Instanz hat in den Fällen des Abs. 2, insoweit sich die Berufung auf behauptete unrichtige Beurteilungen mit „Nicht genügend'' stützt, diese zu überprüfen. Wenn die Unterlagen nicht zur Feststellung, daß eine auf „Nicht genügend'' lautende Beurteilung unrichtig oder richtig war, ausreichen, ist das Verfahren zu unterbrechen und der Berufungswerber zu einer kommissionellen Prüfung (Abs. 5) zuzulassen. Die Überprüfung der Beurteilungen bzw. die Zulassung zur kommissionellen Prüfung hat auch dann zu erfolgen, wenn deren Ergebnis keine Grundlage für eine Änderung der angefochtenen Entscheidung gibt.
+(4) Die Schulbehörde erster Instanz hat in den Fällen des Abs. 2, insoweit sich die Berufung auf behauptete unrichtige Beurteilungen mit „Nicht genügend” stützt, diese zu überprüfen. Wenn die Unterlagen nicht zur Feststellung, daß eine auf „Nicht genügend” lautende Beurteilung unrichtig oder richtig war, ausreichen, ist das Verfahren zu unterbrechen und der Berufungswerber zu einer kommissionellen Prüfung (Abs. 5) zuzulassen. Die Überprüfung der Beurteilungen bzw. die Zulassung zur kommissionellen Prüfung hat auch dann zu erfolgen, wenn deren Ergebnis keine Grundlage für eine Änderung der angefochtenen Entscheidung gibt.
 (5) Für die Durchführung der kommissionellen Prüfung gelten die Bestimmungen über die Wiederholungsprüfung (§ 23 Abs. 6) mit der Maßgabe, dass
 - 1. die Prüfung unter dem Vorsitz eines Schulaufsichtsbeamten oder eines von diesem bestimmten Vertreters stattzufinden hat und
 - 2. der Vorsitzende den Lehrer, der den betreffenden Unterrichtsgegenstand in der betreffenden Klasse unterrichtet hat, oder einen anderen für den betreffenden Unterrichtsgegenstand (das Prüfungsgebiet) lehrbefähigten Lehrer als Prüfer und einen weiteren Lehrer als Beisitzer zu bestellen hat.
 Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht zu Stande kommt, entscheidet der Vorsitzende.
-(6) Der der Berufung stattgebenden oder diese abweisenden Entscheidung ist die Beurteilung zugrunde zu legen, die die Behörde nach der Überprüfung bzw. die Prüfungskommission nach der Durchführung der Prüfung für richtig hält. Sofern diese Beurteilung nicht auf „Nicht genügend'' lautet, ist ein Zeugnis auszustellen, das diese Beurteilung enthält.
+(6) Der der Berufung stattgebenden oder diese abweisenden Entscheidung ist die Beurteilung zugrunde zu legen, die die Behörde nach der Überprüfung bzw. die Prüfungskommission nach der Durchführung der Prüfung für richtig hält. Sofern diese Beurteilung nicht auf „Nicht genügend” lautet, ist ein Zeugnis auszustellen, das diese Beurteilung enthält.
 (7) Im Berufungsverfahren gegen die Entscheidung der Schulbehörde erster Instanz darf eine kommissionelle Prüfung im Sinne der Abs. 4 und 5 nicht wiederholt werden.
 (8) In den Fällen des § 70 Abs. 1 und des § 71 Abs. 2 lit. a, lit. b, lit. c nach Ablegung von einer oder zwei Wiederholungsprüfung(en) oder nach Ablegung einer Nachtragsprüfung, lit. d und lit. e ist gegen die Entscheidung der Schulbehörde erster Instanz ein ordentliches Rechtsmittel nicht zulässig. In den Fällen des § 71 Abs. 2 lit. c (sofern nicht der erste Satz Anwendung findet) und lit. f sowie in den Fällen der Beendigung des Schulbesuches (§ 33) geht der Instanzenzug der Verwaltung bis zur Schulbehörde zweiter Instanz, gegen deren Entscheidung kein ordentliches Rechtsmittel zulässig ist.
 (9) Gegen Entscheidungen, die weder im Abs. 1 noch im Abs. 2 genannt werden, noch in erster Instanz von einer Schulbehörde zu treffen sind, ist eine Berufung nicht zulässig.
@@ -1184,14 +1199,14 @@ Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht z
 (BGBl. Nr. 231/1977, Art. I Z 28)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12121798","since":"1986-09-06"} -->
+<!-- {"label":"§ 73","id":"NOR40019434","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
 
-Entscheidungspflicht
+**Entscheidungspflicht**
 § 73. (1) In den Fällen des § 70 Abs. 1 haben die zuständigen Organe über Ansuchen des Schülers (Aufnahmsbewerbers, Prüfungskandidaten) spätestens vier Wochen nach deren Einlangen, in den Fällen des § 70 Abs. 1 lit. a spätestens zwei Wochen nach Erfüllung sämtlicher Aufnahmsvoraussetzungen, die Entscheidung zu erlassen. Bei Nichteinhalten dieser Fristen geht die Zuständigkeit zur Entscheidung auf schriftliches Verlangen des Schülers (Aufnahmsbewerbers, Prüfungskandidaten) auf die Schulbehörde erster Instanz über. Ein solches Verlangen ist unmittelbar bei der Schulbehörde erster Instanz einzubringen. Das Verlangen ist abzuweisen, wenn die Verzögerung der Entscheidung nicht ausschließlich auf ein Verschulden des zuständigen Organes zurückzuführen ist.
 (2) Die Fristen des Abs. 1 werden für die Dauer der Hauptferien, der Weihnachtsferien, der Semesterferien, der Osterferien und der Pfingstferien gehemmt.
 (3) Die Schulbehörden haben über Ansuchen und Berufungen des Schülers (Aufnahmsbewerbers, Prüfungskandidaten) spätestens, soweit im Abs. 4 nicht anderes bestimmt ist, drei Monate nach deren Einbringung die Entscheidung zu erlassen.
+(3a) Die Schulbehörden haben über Anträge auf Suspendierung gemäß § 49 Abs. 3 binnen zwei Tagen zu entscheiden.
 (4) In den Fällen des § 71 Abs. 2 hat die Schulbehörde erster Instanz über die Berufung innerhalb von drei Wochen nach deren Einlangen bei der Schule die Entscheidung zu erlassen.
-(BGBl. Nr. 231/1977, Art. I Z 28)
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12124161","since":"1992-08-01","amended_by":"BGBl. Nr. 455/1992"} -->
