@@ -939,10 +939,10 @@ verursacht worden ist.
 § 79i. Bestimmungen des allgemeinen bürgerlichen Gesetzbuchs und anderer Vorschriften, nach denen Schäden in anderem Umfang oder von anderen Personen als nach diesem Bundesgesetz zu ersetzen sind, bleiben unberührt.
 
 ## § 79j
-<!-- {"label":"§ 79j","id":"NOR12142369","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 79j","id":"NOR40021391","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Deckungsvorsorge**
-§ 79j. (1) Der Betreiber einer Tätigkeit nach § 79a hat in einer Art und in einem Ausmaß, wie sie im redlichen Geschäftsverkehr üblich sind, durch Eingehen einer Versicherung oder in anderer geeigneter Weise dafür Vorsorge zu treffen, daß Schadenersatzpflichten nach diesem Abschnitt erfüllt werden können. Besteht die Tätigkeit in Arbeiten mit GVO der Sicherheitsstufe 3 im großen Maßstab oder in der Freisetzung von GVO in einem kleinen Ausmaß (§ 36 Abs. 1 Z 1), so muß diese Vorsorge jedenfalls in einer Haftpflichtversicherung mit einer Versicherungssumme von mindestens 9 800 000 S für jeden Schadensfall bestehen. Besteht die Tätigkeit in Arbeiten mit GVO der Sicherheitsstufe 4 oder in der Freisetzung von GVO in einem großen Ausmaß (§ 36 Abs. 1 Z 2), so muß diese Vorsorge jedenfalls in einer Haftpflichtversicherung mit einer Versicherungssumme von mindestens 56 000 000 S für jeden Schadensfall bestehen. Die Haftpflichtversicherung muß bei einem zum Betrieb dieses Versicherungszweigs in Österreich berechtigten Versicherer abgeschlossen sein; darauf muß österreichisches Recht anzuwenden sein. Zuständige Stelle im Sinne des § 158c Abs. 2 Versicherungsvertragsgesetz 1958 ist die Behörde nach § 100.
+§ 79j. (1) Der Betreiber einer Tätigkeit nach § 79a hat in einer Art und in einem Ausmaß, wie sie im redlichen Geschäftsverkehr üblich sind, durch Eingehen einer Versicherung oder in anderer geeigneter Weise dafür Vorsorge zu treffen, daß Schadenersatzpflichten nach diesem Abschnitt erfüllt werden können. Besteht die Tätigkeit in Arbeiten mit GVO der Sicherheitsstufe 3 im großen Maßstab oder in der Freisetzung von GVO in einem kleinen Ausmaß (§ 36 Abs. 1 Z 1), so muß diese Vorsorge jedenfalls in einer Haftpflichtversicherung mit einer Versicherungssumme von mindestens 712 200 Euro für jeden Schadensfall bestehen. Besteht die Tätigkeit in Arbeiten mit GVO der Sicherheitsstufe 4 oder in der Freisetzung von GVO in einem großen Ausmaß (§ 36 Abs. 1 Z 2), so muß diese Vorsorge jedenfalls in einer Haftpflichtversicherung mit einer Versicherungssumme von mindestens 4 069 700 Euro für jeden Schadensfall bestehen. Die Haftpflichtversicherung muß bei einem zum Betrieb dieses Versicherungszweigs in Österreich berechtigten Versicherer abgeschlossen sein; darauf muß österreichisches Recht anzuwenden sein. Zuständige Stelle im Sinne des § 158c Abs. 2 Versicherungsvertragsgesetz 1958 ist die Behörde nach § 100.
 (2) Eine Verpflichtung zur Deckungsvorsorge besteht nicht, wenn der Bund oder ein Land Betreiber ist.
 
 ## § 80
@@ -1323,18 +1323,18 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 (7) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) bereits begonnene klinische Prüfungen zum Zweck der somatischen Gentherapie sind weiterhin bis zu ihrer Beendigung zulässig. Wer solche klinische Prüfungen durchführt, hat diesen Umstand binnen zwölf Monaten ab Inkrafttreten dieses Bundesgesetzes der Behörde schriftlich zu melden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12142383","since":"1998-10-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 109","id":"NOR40021392","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen, Beschlagnahme, Verfall**
-§ 109. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 000 Schilling zu bestrafen, wer
+§ 109. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 36 300 Euro zu bestrafen, wer
 - 1. entgegen dem Verbot des § 67 von Arbeitnehmern oder von Arbeitssuchenden Ergebnisse von Genanalysen erhebt, verlangt, annimmt oder sonst verwertet,
 - 2. entgegen dem Verbot des § 67 von Versicherungsnehmern oder von Versicherungswerbern Ergebnisse von Genanalysen erhebt, verlangt, annimmt oder sonst verwertet.
 Der Versuch ist strafbar.
-(2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 300 000 Schilling zu bestrafen, wer
+(2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 21 800 Euro zu bestrafen, wer
 - 1. entgegen der Bestimmung des § 37 Abs. 1 eine Freisetzung ohne vorherige Genehmigung durchführt,
 - 2. entgegen den Bestimmungen des § 54 Erzeugnisse in den Verkehr bringt,
 - 3. wer es entgegen § 79j Abs. 1 zweiter und dritter Satz unterläßt, eine Haftpflichtversicherung abzuschließen.
-(3) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 000 Schilling zu bestrafen, wer
+(3) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 260 Euro zu bestrafen, wer
 - 1. entgegen den Bestimmungen des § 6 es unterläßt, eine Sicherheitseinstufung vorzunehmen, diese schriftlich festzuhalten oder zu begründen,
 - 2. Vorschriften des § 11 Abs. 1 betreffend den Notfallplan oder den Bereitschaftsdienst zuwiderhandelt,
 - 3. Vorschriften des § 11 Abs. 2, 3 oder 5 betreffend Verhalten bei Unfällen zuwiderhandelt oder als Betreiber entgegen den Bestimmungen des § 11 Abs. 4 es unterläßt, eine Kontrolle durchzuführen,
