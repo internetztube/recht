@@ -697,7 +697,7 @@ von jedem Bogen feste Gebühr ............................ S 120.-.
 und überhaupt zur Sicherung allgemeiner Interessen
 außer dem öffentlichen Dienst oder einem
 Vertragsverhältnisse gegeben werden müssen.
-2. Bürgschaftserklärungen von Banken an
+2. Bürgschaftserklärungen von Kreditinstituten an
 Körperschaften des öffentlichen Rechtes sowie an
 Eisenbahnunternehmungen, die dem öffentlichen
 Verkehre dienen.
@@ -706,7 +706,7 @@ Darlehensverträge
 (1) Darlehensverträge nach dem Werte der
 dargeliehenen Sache .................................... 0,8 v.H.
 (2) Der Gebühr unterliegen nicht:
-- 1. Darlehensverträge gegen Verpfändung von Wertpapieren oder Waren mit statutenmäßig zu solchen Darlehensgeschäften berechtigten Banken, soweit und solange Wertpapiere oder Waren verpfändet sind;
+- 1. Darlehensverträge gegen Verpfändung von Wertpapieren oder Waren mit statutenmäßig zu solchen Darlehensgeschäften berechtigten Kreditinstituten, soweit und solange Wertpapiere oder Waren verpfändet sind;
 - 2. Darlehensverträge gegen Faustpfand mit Pfandleihanstalten;
 - 3. Darlehensverträge, die den Voraussetzungen für die Gebührenfreiheit von Kreditverträgen gemäß § 33 Tarifpost 19 Abs. 4 sinngemäß entsprechen.
 (3) Erklärt der Darlehensschuldner in der Darlehensurkunde, die dargeliehenen Sachen erhalten zu haben, so wird bei Erhebung der Gebühr vermutet, daß der Darlehensvertrag gültig zustande gekommen ist; diese Vermutung kann durch die Einrede der nicht erfolgten Zuzählung der Darlehensvaluta nicht widerlegt werden.
@@ -928,8 +928,8 @@ Kreditvertrages mehrmals verfügen kann .................. 0,8 v.H.;
 2. Urkunden über Kreditauftragsverträge, durch die der Auftragnehmer verpflichtet wird, einem Dritten im eigenen Namen und auf eigene Rechnung Kredit zu gewähren, gelten als Urkunden über den Kreditvertrag mit dem aus dem Kreditverhältnis Begünstigten.
 (4) Gebührenfrei sind:
 - 1. Prolongationen von Kreditverträgen, für die nach diesem Bundesgesetz eine Gebühr zu entrichten war, bis zu einer Dauer des Kreditverhältnisses von fünf Jahren; im übrigen bei wiederholten Prolongationen jene, mit denen nicht ein Vielfaches von fünf Jahren überschritten wird;
-- 2. Verträge über Kredite an Banken, die zum Kreditgeschäft (§ 1 Abs. 2 Z 3 KWG) berechtigt sind oder gebührenpflichtige Kredite gemäß Abs. 3 gewähren, sowie Verträge über Kredite an die Oesterreichische Nationalbank und an Bausparkassen, ausgenommen Verträge über Kredite zur Schaffung von Ergänzungskapital im Sinne des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung;
-- 3. Verträge über Kredite von Banken und der Oesterreichischen Nationalbank an Kreditnehmer, die im Inland weder einen Wohnsitz (gewöhnlichen Aufenthalt) noch ihre Geschäftsleitung oder ihren Sitz haben;
+- 2. Verträge über Kredite an Kreditinstituten, die zum Kreditgeschäft (§ 1 Abs. 2 Z 3 KWG) berechtigt sind oder gebührenpflichtige Kredite gemäß Abs. 3 gewähren, sowie Verträge über Kredite an die Oesterreichische Nationalbank und an Bausparkassen, ausgenommen Verträge über Kredite zur Schaffung von Ergänzungskapital im Sinne des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung;
+- 3. Verträge über Kredite von Kreditinstituten und der Oesterreichischen Nationalbank an Kreditnehmer, die im Inland weder einen Wohnsitz (gewöhnlichen Aufenthalt) noch ihre Geschäftsleitung oder ihren Sitz haben;
 - 4. Kreditverträge zur Finanzierung von Rechtsgeschäften oder Rechten, soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat;
 - 5. Verträge über Kredite, die aus Mitteln der Exportfonds-Gesellschaft mit beschränkter Haftung refinanziert werden;
 - 6. Verträge über Kredite aus Mitteln des ERP-Fonds (Eigenblock, Nationalbankblock);
@@ -972,7 +972,7 @@ Anteile ........................................... 2 vH.
 (2) Wurde über die Abtretung eines Anteiles an einer Gesellschaft mit beschränkter Haftung keine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet, so ist die Mitteilung des Überganges des Geschäftsanteiles an das Handelsgericht, insbesondere auch die beim Handelsgericht eingereichte Liste der Gesellschafter, als Urkunde über das Rechtsgeschäft anzusehen.
 (3) Der Gebühr unterliegen nicht:
 - 1. Zessionen an Gebietskörperschaften zur Sicherung rückständiger öffentlicher Abgaben;
-- 2. Zessionen von Forderungen zwischen Banken, der Oesterreichischen Nationalbank und den Bausparkassen sowie Zessionen von Forderungen gegen Gebietskörperschaften zwischen den genannten Instituten einerseits und Versicherungsunternehmen oder Pensionskassen im Sinne des Pensionskassengesetzes andererseits;
+- 2. Zessionen von Forderungen zwischen Kreditinstituten, der Oesterreichischen Nationalbank und den Bausparkassen sowie Zessionen von Forderungen gegen Gebietskörperschaften zwischen den genannten Instituten einerseits und Versicherungsunternehmen oder Pensionskassen im Sinne des Pensionskassengesetzes andererseits;
 - 3. Zessionen von
 Forderungen zur Erfüllung eines Factoringvertrages, in dem eine gemäß § 33 Tarifpost 19 Abs. 3 gebührenpflichtige Rahmenvereinbarung getroffen wurde;
 - 4. Zessionen der Exporteure von Forderungen aus Ausfuhrgeschäften,
