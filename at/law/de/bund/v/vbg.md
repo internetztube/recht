@@ -350,15 +350,12 @@ Einreihung in Entlohnungsschemas
 § 39. (1) Die Vertragslehrer sind, sofern im Abs. 2 nicht anderes bestimmt ist, in das Entlohnungsschema I L einzureihen.
 (2) Vertragslehrer, die nur zur Vertretung oder sonst für eine vorübergehende Verwendung aufgenommen werden (§ 38 Abs. 3), sind in das Entlohnungsschema II L einzureihen. Ebenso sind Vertragslehrer an Volks-, Haupt- und Sonderschulen, an Polytechnischen Lehrgängen, an Berufsschulen und an der Höheren technischen Bundeslehranstalt und Bundes-Handelsschule Wien V, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
 
-## § 42a
-<!-- {"label":"§ 42a","id":"NOR12098124","since":"1961-07-01","amended_by":"BGBl. Nr. 663/1977"} -->
+## § 42
+<!-- {"label":"§ 42","id":"NOR12098104","since":"1977-06-01","amended_by":"BGBl. Nr. 319/1977"} -->
 
-§ 42a. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 663/1977)
-
-## § 42b
-<!-- {"label":"§ 42b","id":"NOR12098125","since":"1961-07-01","amended_by":"BGBl. Nr. 663/1977"} -->
-
-§ 42b. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 663/1977)
+Überstellung
+§ 42. (1) Wird ein Vertragslehrer aus dem Entlohnungsschema II L in ein anderes Entlohnungsschema überstellt, so ist der für die neue Entlohnungsgruppe geltende Vorrückungsstichtag so zu ermitteln, als ob der Vertragsbedienstete bzw. Vertragslehrer in diesem Zeitpunkt in die neue Entlohnungsgruppe aufgenommen worden wäre.
+(2) Wird aus Anlaß der Überstellung das Beschäftigungsausmaß herabgesetzt oder lag das bisherige Beschäftigungsausmaß über der für Vollbeschäftigung im Entlohnungsschema I L vorgeschriebenen Höchstwochenstundenzahl, ist bei Anwendung des § 15 Abs. 8 die Ergänzungszulage von dem Monatsentgelt zu berechnen, das dem Vertragslehrer im Entlohnungsschema II L unter Zugrundelegung des neuen Beschäftigungsausmaßes, höchstens jedoch des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes gebührt hätte.
 
 ## § 44b
 <!-- {"label":"§ 44b","id":"NOR12094496","since":"1961-01-01","amended_by":"BGBl. Nr. 282/1960"} -->
