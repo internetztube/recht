@@ -329,18 +329,6 @@ bleiben unberührt.
 **Auflagen**
 § 36. Für die Abfrage aus dem Firmenbuch können zur Sicherung des ordnungsgemäßen Betriebs Auflagen erteilt werden.
 
-## § 37
-<!-- {"label":"§ 37","id":"NOR40192674","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
-
-**Haftung des Bundes**
-§ 37. Für die durch den Einsatz der automationsunterstützten Datenverarbeitung verursachten Schäden aus Fehlern bei der Führung des Firmenbuchs haftet der Bund. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR40258422","since":"2024-01-01","amended_by":"BGBl. I Nr. 178/2023"} -->
-
-**Anwendung des Datenschutzgesetzes**
-§ 38. Die §§ 8 Abs. 5, 11, 12, 25 und 32 bis 34 des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, sind auf das Firmenbuch nicht anzuwenden.
-
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12040975","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
 
