@@ -635,7 +635,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR12041217","since":"1999-08-20","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 41a","id":"NOR40018142","since":"2001-05-09","amended_by":"BGBl. I Nr. 48/2001"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -650,6 +650,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (8) Die §§ 5a bis 5i, 13a Abs. 1, 31a und 32 Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. Juni 2000 in Kraft.
 (9) Die in Abs. 8 genannten Bestimmungen sind auf Verträge, die vor dem 1. Juni 2000 geschlossen worden sind, nicht anzuwenden.
 (10) Die §§ 28a und 29 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. Jänner 2001 in Kraft.
+(11) Die §§ 8, 9, 9a, 9b, 13a und 28a in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2001 treten mit 1. Jänner 2002 in Kraft. Sie sind in dieser Fassung auf Verträge anzuwenden, die nach dem 31. Dezember 2001 geschlossen werden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12041218","since":"1999-10-01","amended_by":"BGBl. I Nr. 185/1999"} -->
@@ -679,6 +680,14 @@ Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschut
 **(Anm.: aus BGBl. Nr. 481/1985, zu BGBl. Nr. 140/1979)**
 § 2. (1) Die Art. I und II sind nur anzuwenden, wenn das Scheidungsverfahren nach dem Inkrafttreten dieses Bundesgesetzes eingeleitet worden ist.
 (Anm.: Abs. 2 Zu den §§ 31a und 32 Abs. 1 Z 1 lit. c des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979) Der Art. III ist nur auf Verträge anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes geschlossen werden.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40018143","since":"2001-05-09"} -->
+
+**Artikel V**
+**Umsetzung**
+**(Anm.: aus BGBl. I Nr. 48/2001, zu BGBl. Nr. 140/1979)**
+Mit diesem Bundesgesetz wird die Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S 12, umgesetzt.
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160359","since":"1998-01-01"} -->

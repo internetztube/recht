@@ -8116,6 +8116,14 @@ Insonderheit durch Verzögerung der Zahlung.
 - 2. § 45 des Generalsanitätsnormativums vom 2. Jänner 1770, Slg. 1152 Bd. 6, 87, und § 71 des Hofdekrets vom 30. Juni 1837, PGS 65 (Pestpolizeiordnung), werden aufgehoben.
 - 3. Mit der Vollziehung des Art. I ist der Bundesminister für Justiz, mit der Vollziehung des Art. II der Bundesminister für Finanzen betraut.
 
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40018135","since":"2001-05-09"} -->
+
+**Artikel V**
+**Umsetzung**
+**(Anm.: aus BGBl. I Nr. 48/2001, zu JGS Nr. 946/1811)**
+Mit diesem Bundesgesetz wird die Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S 12, umgesetzt.
+
 ## Art. 6 § 2
 <!-- {"label":"Art. 6 § 2","id":"NOR12160365","since":"1997-04-01"} -->
 
