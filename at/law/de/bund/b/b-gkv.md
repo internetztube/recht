@@ -13,7 +13,7 @@ language_status: "official"
 # Bundes-Grenzwerteverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40040629","since":"2003-10-01","amended_by":"BGBl. II Nr. 231/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40051351","since":"2004-04-23","amended_by":"BGBl. II Nr. 180/2004"} -->
 
 Anwendung von Bestimmungen der GKV 2003
 § 1. (1) Die Bestimmungen des § 1 Abs. 2 bis 5, der Abschnitte 1 bis 3 sowie der Anhänge der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe (Grenzwerteverordnung 2003 - GKV 2003), BGBl. II Nr. 253/2001 in der Fassung BGBl. II Nr. 184/2003, sind in den Dienststellen des Bundes mit Ausnahme von Betrieben des Bundes mit der Maßgabe anzuwenden, dass
@@ -22,10 +22,10 @@ Anwendung von Bestimmungen der GKV 2003
 - 3. an die Stelle des Begriffes "Arbeitgeber" oder "Arbeitgeberin" der Begriff "Dienstgeber"
 im jeweils richtigen grammatikalischen Zusammenhang tritt.
 (2) § 11 GKV 2003 ist mit der Maßgabe anzuwenden, dass an die Stelle des Zitates "§ 95 Abs. 2" das Zitat "§ 87 Abs. 2" tritt.
-(3) Verweise auf die GKV 2003 beziehen sich auf die in Abs. 1 angeführte Fassung.
+(3) (Anm.: aufgehoben durch BGBl. II Nr. 180/2004)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40040631","since":"2003-04-26","amended_by":"BGBl. II Nr. 231/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40051354","since":"2004-04-23","amended_by":"BGBl. II Nr. 180/2004"} -->
 
 Übergangsbestimmungen
 § 2. (1) Gemäß § 104 Abs. 4 B-BSG wird festgestellt, dass mit dem In-Kraft-Treten dieser Verordnung außer Kraft treten:
@@ -34,3 +34,4 @@ im jeweils richtigen grammatikalischen Zusammenhang tritt.
 (2) Gemäß § 101 Abs. 4 B-BSG wird festgestellt, dass § 71 Abs. 2 B-BSG hinsichtlich der Verwendung eindeutig krebserzeugender Arbeitsstoffe gleichzeitig mit dieser Verordnung in Kraft tritt.
 (3) Diese Verordnung tritt mit 1. November 2002 in Kraft.
 (4) § 1 Abs. 1 bis 3 samt Überschrift in der Fassung BGBl. II Nr. 231/2003 tritt mit 1. Oktober 2003 in Kraft.
+(5) § 1 Abs. 1 in der Fassung BGBl. II Nr. 180/2004 tritt mit 1. Mai 2004 in Kraft.
