@@ -259,9 +259,9 @@ den betroffenen Bundesministern, hinsichtlich § 13 Abs. 3 und 4 der Bundesminis
 (Anm.: es folgt die Novellierungsanordnung)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR12016088","since":"1997-01-01"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR12016264","since":"1997-07-25","amended_by":"BGBl. I Nr. 82/1997"} -->
 
-Änderung des Heeresgebührengesetzes 1992
+**Änderung des Heeresgebührengesetzes 1992**
 § 25. Das Heeresgebührengesetz 1992, BGBl. Nr. 422, wird wie folgt geändert:
 (Anm.: es folgt die Novellierungsanordnung)
 
