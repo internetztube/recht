@@ -456,6 +456,25 @@ Tätigkeitsdauer des Betriebsrates
 (2) Erklärt das Gericht die Wahl eines Betriebsrates auf Grund einer Anfechtung nach § 59 Abs. 1 oder 2 für ungültig, so führt der frühere Betriebsrat die laufenden Geschäfte bis zur Konstituierung des neu gewählten Betriebsrates, höchstens jedoch bis zum Ablauf von drei Monaten, ab dem Tag der Ungültigkeitserklärung gerechnet, weiter. Dies gilt nicht, wenn die Tätigkeitsdauer des früheren Betriebsrates gemäß § 62 vorzeitig geendet hat.
 (3) Die nach Beginn der Tätigkeitsdauer (Abs. 1) gesetzten Rechtshandlungen eines Betriebsrates werden in ihrer Gültigkeit durch die zufolge einer Wahlanfechtung nachträglich erfolgte Aufhebung der Betriebsratswahl nicht berührt.
 
+## § 62
+<!-- {"label":"§ 62","id":"NOR12097030","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+
+**Vorzeitige Beendigung der Tätigkeitsdauer**
+§ 62. Vor Ablauf des im § 61 Abs. 1 bezeichneten Zeitraumes endet die Tätigkeitsdauer des Betriebsrates, wenn
+- 1. der Betrieb dauernd eingestellt wird;
+- 2. der Betriebsrat dauernd funktionsunfähig wird, insbesondere wenn die Zahl der Mitglieder unter die Hälfte der im § 50 Abs. 1 festgesetzten Mitgliederzahl sinkt;
+- 3. die Betriebs(Gruppen)versammlung die Enthebung des Betriebsrates beschließt;
+- 4. der Betriebsrat seinen Rücktritt beschließt;
+- 5. das Gericht die Wahl für ungültig erklärt;
+- 6. das Gericht die Gleichstellung der Arbeitsstätte gemäß § 35 Abs. 2 für beendet erklärt;
+- 7. der Betriebsrat im Hinblick auf die durch ein erstes Urteil eines Gerichtes erster Instanz ausgesprochene Ungültigkeitserklärung der Wahl des zuvor gewählten Betriebsrates gewählt, die erhobene Anfechtungsklage schließlich aber rechtskräftig abgewiesen worden ist und die Tätigkeitsdauer des zuvor gewählten Betriebsrates noch nicht gemäß § 61 Abs. 1 beendet ist.
+
+## § 62a
+<!-- {"label":"§ 62a","id":"NOR12097031","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+
+**Verlängerung der Partei- und Prozeßfähigkeit**
+§ 62a. Endet die Tätigkeitsdauer des Betriebsrates nach den §§ 61 und 62 Z 1 und 2 während eines Verfahrens vor Gericht oder einer Verwaltungsbehörde, in dem der Betriebsrat Partei ist, so besteht seine Partei- und Prozeßfähigkeit in bezug auf dieses Verfahren bis zu dessen Abschluß, längstens jedoch bis zur Konstituierung eines neuen Betriebsrates, weiter. Dies gilt auch im Falle der Ergreifung eines außerordentlichen Rechtsmittels. Im Falle des § 62 Z 5 besteht die Partei- und Prozeßfähigkeit des Betriebsrates, dessen Wahl angefochten worden ist, in bezug auf dieses gerichtliche Verfahren bis zu dessen Abschluß weiter.
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12097034","since":"1974-07-01"} -->
 
