@@ -30,12 +30,6 @@ language_status: "official"
 
 § 3. Verfahren nach §§ 1 und 2 dürfen vom Antragsgegner nicht zum Anlaß genommen werden, den von einer Verhaltensweise nach diesen Bestimmungen betroffenen Unternehmer von einer weiteren Belieferung oder Abnahme zu angemessenen Bedingungen auszuschließen.
 
-## § 3a
-<!-- {"label":"§ 3a","id":"NOR12031193","since":"1990-09-19"} -->
-
-**Verkauf unter dem Einstandspreis**
-§ 3a. (Anm.: Aufgehoben durch VfGH, BGBl. Nr. 590a/1990.)
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12031194","since":"1977-10-01"} -->
 
