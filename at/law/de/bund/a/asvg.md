@@ -4653,6 +4653,11 @@ Die Anwartschaft (Pension) darf das im § 420 Abs. 5 und den darauf beruhenden R
 
 § 561. Für das Jahr 1996 sind den Gebietskrankenkassen, der Versicherungsanstalt des österreichischen Bergbaues als Träger der Krankenversicherung und der Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung aus der gesonderten Rücklage gemäß § 447a Abs. 4 Zuwendungen zu gewähren, wenn durch die Überweisungen gemäß § 447f Abs. 8 die Zahlungsfähigkeit des Krankenversicherungsträgers gefährdet wäre.
 
+## § 562
+<!-- {"label":"§ 562","id":"NOR12094181","since":"1996-03-30","amended_by":"BGBl. Nr. 153/1996"} -->
+
+§ 562. Die §§ 253a Abs. 1 Z 7 und 276a Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 treten am 1. April 1996 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
