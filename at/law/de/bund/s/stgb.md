@@ -1007,6 +1007,19 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 § 158. (1) Wer nach Eintritt seiner Zahlungsunfähigkeit einen Gläubiger begünstigt und dadurch die anderen Gläubiger oder wenigstens einen von ihnen benachteiligt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Der Gläubiger, der den Schuldner zur Sicherstellung oder Zahlung einer ihm zustehenden Forderung verleitet oder die Sicherstellung oder Zahlung annimmt, ist nach Abs. 1 nicht zu bestrafen.
 
+## § 159
+<!-- {"label":"§ 159","id":"NOR12029705","since":"1982-07-01","amended_by":"BGBl. Nr. 205/1982"} -->
+
+Fahrlässige Krida
+§ 159. (1) Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer als Schuldner mehrerer Gläubiger
+- 1. fahrlässig seine Zahlungsunfähigkeit herbeiführt, insbesondere dadurch, daß er übermäßigen Aufwand treibt, leichtsinnig oder unverhältnismäßig Kredit benutzt oder gewährt, einen Bestandteil seines Vermögens verschleudert oder ein gewagtes Geschäft abschließt, das nicht zum ordnungsgemäßen Betrieb seines Geschäftes gehört oder mit seinen Vermögensverhältnissen in auffallendem Widerspruch steht, oder
+- 2. in Kenntnis oder fahrlässiger Unkenntnis seiner Zahlungsunfähigkeit fahrlässig die Befriedigung seiner Gläubiger oder wenigstens eines von ihnen vereitelt oder schmälert, insbesondere dadurch, daß er eine neue Schuld eingeht, eine Schuld zahlt, ein Pfand bestellt oder die Geschäftsaufsicht, das Ausgleichsverfahren oder die Eröffnung des Konkurses nicht rechtzeitig beantragt.
+(2) Ebenso ist zu bestrafen, wer als Schuldner mehrerer Gläubiger fahrlässig, insbesondere auf die in Abs. 1 Z 1 bezeichnete Weise, seine wirtschaftliche Lage derart beeinträchtigt, daß Zahlungsunfähigkeit eingetreten wäre, wenn nicht von einer oder mehreren Gebietskörperschaften ohne Verpflichtung hiezu
+- 1. unmittelbar oder mittelbar Zuwendungen erbracht,
+- 2. vergleichbare Maßnahmen getroffen oder
+- 3. Zuwendungen oder vergleichbare Maßnahmen anderer veranlaßt worden wären.
+(3) Hat der Täter durch die im Abs. 1 mit Strafe bedrohte Handlung die Volkswirtschaft erschüttert oder die wirtschaftliche Existenz vieler Menschen geschädigt oder hat er im Fall des Abs. 2 seine wirtschaftliche Lage derart beeinträchtigt, daß eine dieser Folgen ohne Eingreifen einer Gebietskörperschaft eingetreten wäre, so ist er mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist der Täter der im Abs. 1 oder 2 mit Strafe bedrohten Handlung zu bestrafen, wenn er seine Geschäftsbücher verfälscht, beiseite geschafft oder vernichtet hat.
+
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12029706","since":"1975-01-01"} -->
 
