@@ -18,10 +18,10 @@ language_status: "official"
 § 1. Gemäß § 10 Abs. 3 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern gelten für die Schulen zur Ausbildung von Leibeserziehern und Sportlehrern hinsichtlich der Unterrichtszeit die Bestimmungen des Schulzeitgesetzes, BGBl. Nr. 193/1964, für die mittleren Anstalten der Lehrerbildung und der Erzieherbildung nach Maßgabe der folgenden Abweichungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12120688","since":"1980-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR12120693","since":"1997-02-01","amended_by":"BGBl. Nr. 774/1995"} -->
 
 § 2. (1) Das Schuljahr beginnt mit dem ersten Werktag im Oktober und dauert bis zum Beginn des nächsten Schuljahres.
-(2) Das Schuljahr besteht aus dem Wintersemester, den Semesterferien, dem Sommersemester und den Hauptferien. Das Wintersemester beginnt mit dem Schuljahr und endet mit dem Beginn der Semesterferien. Die Semesterferien dauern eine Woche und beginnen in den Bundesländern Burgenland, Niederösterreich und Wien am ersten Montag im Februar, in den übrigen Bundesländern am zweiten Montag im Feber. Das Sommersemester beginnt am ersten Montag nach den Semesterferien und endet mit dem Beginn der Hauptferien. Die Hauptferien beginnen an dem Samstag, der frühestens am 28. Juni und spätestens am 4. Juli liegt; sie enden mit dem Beginn des nächsten Schuljahres.
+(2) Das Schuljahr besteht aus dem Wintersemester, den Semesterferien, dem Sommersemester und den Hauptferien. Das Wintersemester beginnt mit dem Schuljahr und endet mit dem Beginn der Semesterferien. Die Semesterferien dauern eine Woche und beginnen in den Bundesländern Niederösterreich und Wien am ersten Montag im Februar, in den Bundesländern Burgenland, Kärnten, Salzburg, Tirol und Vorarlberg am zweiten Montag im Februar und in den Bundesländern Oberösterreich und Steiermark am dritten Montag im Februar. Das Sommersemester beginnt am ersten Montag nach den Semesterferien und endet mit dem Beginn der Hauptferien. Die Hauptferien beginnen an dem Samstag, der frühestens am 28. Juni und spätestens am 4. Juli liegt; sie enden mit dem Beginn des nächsten Schuljahres.
 (3) Alle Tage des Winter- bzw. Sommersemesters, die nicht nach Abs. 4 schulfrei sind, sind Schultage.
 (4) Schulfrei sind folgende Tage des Winter- bzw. Sommersemesters:
 - a) die Samstage, die Sonntage und die gesetzlichen Feiertage, der Allerseelentag, in jedem Bundesland der Festtag des Landespatrons sowie der Landesfeiertag, wenn ein solcher in dem betreffenden Bundesland arbeitsfrei begangen wird;
