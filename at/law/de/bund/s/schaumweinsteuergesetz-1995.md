@@ -36,12 +36,12 @@ language_status: "official"
 (3) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch die Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 45 Abs. 1 Zollrechts-Durchführungsgesetz) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40014088","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40051960","since":"2005-04-01","amended_by":"BGBl. I Nr. 57/2004"} -->
 
-Steuersätze
-§ 3. (1) Die Schaumweinsteuer beträgt für einen Hektoliter Schaumwein
-- 1. ausgenommen der in Z 2 angeführten Waren, 144 Euro,
-- 2. mit einem vorhandenen Alkoholgehalt von weniger als 7% vol. 72 Euro.
+**Steuersätze**
+§3. (1) Die Schaumweinsteuer beträgt für einen Hektoliter Schaumwein
+- 1. ausgenommen der in Z2 angeführten Waren, 0€,
+- 2. mit einem vorhandenen Alkoholgehalt von weniger als 7% vol. 0€.
 (2) Der Berechnung der Steuer für Schaumwein, der sich in einer Umschließung befindet, die nach Handelsbrauch mit an den Verbraucher übergeht, ist die Menge zugrunde zu legen, welche dem Rauminhalt (Nenninhalt) der unmittelbaren Umschließung des Schaumweins entspricht.
 
 ## § 4
@@ -468,14 +468,10 @@ Zwecken in andere Mitgliedstaaten oder Drittländer
 (3) Auf Zwischenerzeugnisse sind vorbehaltlich des §42 die §§1 Abs.2 bis 5, 2 Abs.2 und 3 sowie die §§4 bis 39 sinngemäß anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40014108","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 41","id":"NOR40051967","since":"2005-04-01","amended_by":"BGBl. I Nr. 57/2004"} -->
 
-Steuersätze
-§ 41. (1) Die Zwischenerzeugnissteuer beträgt 73 Euro je Hektoliter. Für Zwischenerzeugnisse, für welche die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Zwischenerzeugnissteuer 1 000 S je Hektoliter.
-(2) Abweichend von Abs. 1 beträgt die Steuer für Zwischenerzeugnisse
-- 1. in Flaschen mit Schaumweinstopfen, der durch eine besondere Haltevorrichtung befestigt ist, oder
-- 2. die bei + 20 Grad C einen auf gelöstes Kohlendioxid zurückzuführenden Überdruck von 3 bar oder mehr aufweisen,
-144 Euro je Hektoliter. Für in Z 1 und 2 angeführte Zwischenerzeugnisse, für welche die Steuerschuld nach dem 31. Mai 2000 und vor dem 1. Jänner 2002 entsteht, beträgt die Zwischenerzeugnissteuer 2 000 S je Hektoliter.
+**Steuersatz**
+§ 41. Die Zwischenerzeugnissteuer beträgt 73 € je Hektoliter.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40014109","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
