@@ -188,6 +188,17 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Der Versicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 103 zu ersetzen.
 (4) Der Bund ersetzt dem Versicherungsträger 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes gemäß Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der vom Versicherungsträger vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
 
+## § 105
+<!-- {"label":"§ 105","id":"NOR12098587","since":"1983-01-01","amended_by":"BGBl. Nr. 648/1982"} -->
+
+**3. Unterabschnitt**
+**Leistungen bei Bestand einer Zusatzversicherung auf Kranken- und Taggeld**
+**Umfang der Leistungen; Anspruchsberechtigung**
+§ 105. (1) Die Leistungen bei Bestand einer Zusatzversicherung auf Kranken- und Taggeld (§ 9) umfassen
+- 1. Krankengeld gemäß § 106;
+- 2. Taggeld gemäß § 108.
+(2) Die Anspruchsberechtigung auf Leistungen gemäß Abs. 1 entsteht nach Ablauf von sechs Monaten ab Beginn der Zusatzversicherung. Bei Feststellung der Anspruchsberechtigung hat eine Unterbrechung der Zusatzversicherung wegen einer Ausnahme von der Pflichtversicherung in der Krankenversicherung in der Dauer von weniger als 12 Monaten außer Betracht zu bleiben. Die Anspruchsberechtigung auf Leistungen der Zusatzversicherung endet mit dem Ende der Zusatzversicherung.
+
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12098590","since":"1979-01-01"} -->
 
@@ -492,7 +503,7 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 § 253. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Gewerbliche Selbständigen-Pensionsversicherung und die Gewerbliche Selbständigen-Krankenversicherung außer Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161279","since":"1982-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161284","since":"1983-01-01","amended_by":"BGBl. Nr. 384/1983"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
@@ -504,23 +515,22 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 (5) Die Bestimmungen des § 239 Abs. 13 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 23 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1981 liegt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161276","since":"1981-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161285","since":"1983-01-01"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 586/1980, zu BGBl. Nr. 560/1978)**
-(1) Art. III Abs. 2 der 2. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 531/1979, hat zu lauten:
-„(2) Soweit nach den Bestimmungen des Gewerblichen Sozialversicherungsgesetzes Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung (§ 20 des Bewertungsgesetzes 1955, BGBl. Nr. 148) zum 1. Jänner 1979 für die Zeit vor dem 1. Jänner 1982 nicht zu berücksichtigen.“
-(2) Personen, die am 31. Dezember 1979 gemäß § 4 Abs. 3 Z. 2 des Gewerblichen Sozialversicherungsgesetzes in der an diesem Tag in Geltung gestandenen Fassung von der Pflichtversicherung in der Pensionsversicherung ausgenommen waren, sind auf Antrag von der Pflichtversicherung in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz zu befreien, wenn der Antrag bis 31. Dezember 1981 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft gestellt wird. Die Befreiung gilt rückwirkend ab 1. Jänner 1980 für die Dauer des Bestandes der Voraussetzungen für die seinerzeitige Ausnahme von der Pflichtversicherung.
-(3) Den von der Pflichtversicherung nach Abs. 2 befreiten Personen sind die von ihnen für Zeiträume nach ihrer Befreiung zur Pflichtversicherung in der Gewerblichen Selbständigen-Pensionsversicherung entrichteten Beiträge zu erstatten. Mit der Erstattung der Beiträge verlieren die zurückgelegten Versicherungszeiten jegliche Wirksamkeit. Die Erstattung von Beiträgen ist ausgeschlossen, wenn aus der Versicherung vor der Geltendmachung der Erstattung eine Leistung aus einer gesetzlichen Pensionsversicherung gewährt worden ist und diese Beiträge auf Bestand bzw. Umfang dieses Leistungsanspruches von Einfluß waren.
+**(Anm.: aus BGBl. Nr. 648/1982, zu BGBl. Nr. 560/1978)**
+(1) Für das Jahr 1983 betragen die Richtzahl und der Anpassungsfaktor (§ 47 des Gewerblichen Sozialversicherungsgesetzes) je 1,055.
+(2) Soweit nach den Bestimmungen des Gewerblichen Sozialversicherungsgesetzes die anläßlich der Hauptfeststellung zum 1. Jänner 1979 festgestellten Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei für Zeiträume nach dem 31. Dezember 1982 jeweils auch Erhöhungen dieser Einheitswerte gemäß Art. II Abs. 1 des Bewertungsänderungsgesetzes 1979, BGBl. Nr. 318, zu berücksichtigen.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161282","since":"1982-07-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161286","since":"1983-01-01"} -->
 
 **Artikel IV**
-**Übergangsbestimmungen zu Art. II**
-**(Anm.: aus BGBl. Nr. 359/1982, zu BGBl. Nr. 560/1978)**
-Personen, die vor dem 1. Juli 1982 eine Zusatzversicherung gemäß § 9 des Gewerblichen Sozialversicherungsgesetzes abgeschlossen haben, können diese Zusatzversicherung, sofern sie am 30. Juni 1982 aufrecht war, nach diesem Zeitpunkt fortsetzen, solange die für diese Zusatzversicherung maßgeblich gewesenen Voraussetzungen zutreffen. Für Leistungsansprüche aus einer solchen Zusatzversicherung sind die §§ 105, 109 und 110 des Gewerblichen Sozialversicherungsgesetzes in der am 30. Juni 1982 in Geltung gestandenen Fassung weiterhin anzuwenden.
+**Inkrafttreten**
+**(Anm.: aus BGBl. Nr. 648/1982, zu BGBl. Nr. 560/1978)**
+(1) Dieses Bundesgesetz tritt am 1. Jänner 1983 in Kraft.
+(2) Zur Vorbereitung der Durchführung kann schon vor dem 1. Jänner 1983 von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an eine Verordnung im Sinne des § 229 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 18 erlassen werden. Diese Verordnung tritt frühestens mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161283","since":"1982-07-01"} -->
