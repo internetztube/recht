@@ -3064,6 +3064,15 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 - 2. für die Teilnahme an Sitzungen der Generalversammlung (Verbandskonferenz) und des Vorstandes (Verbandsvorstandes) (§ 453 Abs. 1 Z 5)
 gebühren.
 
+## § 440b
+<!-- {"label":"§ 440b","id":"NOR12093992","since":"1994-01-01"} -->
+
+**Pflichten der Beiratsmitglieder**
+§ 440b. (1) Den Mitgliedern des Beirates obliegt es,
+- 1. zum Zwecke der Information und Vertretung im sozialversicherungsrechtlichen Bereich Verbindung zu möglichst vielen Mitgliedern jenes Personenkreises aufzunehmen, als dessen Vertreter sie bestellt worden sind, und
+- 2. an den Sitzungen des Beirates teilzunehmen und dabei unter Bedachtnahme auf die Aufgaben des Versicherungsträgers die sozialversicherungsrechtlichen Interessen des von ihnen zu vertretenden Personenkreises durch die Anregung von und die Teilnahme an darauf abzielenden Erörterungen sowie die Einbringung entsprechender Anträge an den Beirat wahrzunehmen.
+(2) § 424 erster und zweiter Satz ist anzuwenden.
+
 ## § 440c
 <!-- {"label":"§ 440c","id":"NOR12093993","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
 
@@ -3075,6 +3084,25 @@ gebühren.
 - 3. hinsichtlich der Vertreter von Dienstgebern der beim Versicherungsträger pflichtversicherten Dienstnehmer jenen Vereinen, zu deren Vereinszwecken die Wahrnehmung oder Förderung der Interessen auch solcher Dienstgeber gehört,
 - 4. hinsichtlich der Vertreter der im § 440a Abs. 1 Z 4 genannten Leistungsbezieher jenen Vereinen, die von ihrer Tätigkeit her dazu geeignet erscheinen, die Interessen dieses Personenkreises wahrzunehmen oder zumindest wirksam zu fördern.
 (3) Die Bestellungsvorschläge sind spätestens am Tag vor Beginn einer neuen Amtsdauer zugleich mit dem Nachweis der Voraussetzungen nach Abs. 2 beim Versicherungsträger einzubringen.
+
+## § 440d
+<!-- {"label":"§ 440d","id":"NOR12093994","since":"1994-01-01"} -->
+
+**Enthebung von Beiratsmitgliedern (Stellvertretern)**
+§ 440d. (1) Ein Mitglied des Beirates (Stellvertreter) ist von seinem Amt zu entheben:
+- 1. wenn die im § 440a Abs. 2 genannten Bedingungen nicht mehr zutreffen;
+- 2. wenn einer der im § 440a Abs. 4 bezeichneten Ausschließungsgründe nach der Bestellung eingetreten ist.
+Überdies findet § 423 Abs. 1 Z 1 bis 4 Anwendung.
+(2) Die Enthebung des Vorsitzenden des Beirates steht der Generalversammlung, die Enthebung der sonstigen Mitglieder (Stellvertreter) des Beirates dem Vorstand zu.
+
+## § 440e
+<!-- {"label":"§ 440e","id":"NOR12093995","since":"1994-01-01"} -->
+
+**Zusammensetzung des Beirates**
+§ 440e. (1) Die Generalversammlung hat unter Berücksichtigung des sachlichen und örtlichen Wirkungskreises des Versicherungsträgers die Zahl der Mitglieder des Beirates festzusetzen; sie muß durch sechs teilbar sein und darf 18 nicht übersteigen.
+(2) Die Mitglieder des Beirates setzen sich zusammen zu
+- 1. je zwei Sechsteln aus Vertretern der im § 440a Abs. 1 Z 1 und 2 bezeichneten Gruppen,
+- 2. je einem Sechstel aus Vertretern der im § 440a Abs. 1 Z 3 und 4 bezeichneten Gruppen.
 
 ## § 440f
 <!-- {"label":"§ 440f","id":"NOR12093996","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
@@ -3133,6 +3161,12 @@ anzugehören haben.
 - 7. die Beschlußfassung über Angelegenheiten gemäß § 31 Abs. 3 Z 11, wenn die Gesamtverträge eine wesentliche dauernde Belastung des Versicherungsträgers herbeiführen.
 § 437 Abs. 2 und 3 ist mit der Maßgabe anzuwenden, daß an die Stelle des Vorstandes der Verbandsvorstand (die Verbandskonferenz) und an die Stelle der Generalversammlung die Verbandskonferenz tritt.
 (3) Wird in den Fällen des § 447c Abs. 4 eine Entscheidung des Verbandsvorstandes mit Stimmenmehrheit getroffen, so hat die Kontrollversammlung hiezu so rechtzeitig Stellung zu nehmen, daß eine fristgerechte Vorlage an den Bundesminister für Arbeit und Soziales möglich ist.
+
+## § 442e
+<!-- {"label":"§ 442e","id":"NOR12094003","since":"1994-01-01"} -->
+
+**Teilnahme der Betriebsvertretung an den Sitzungen der Verwaltungskörper des Hauptverbandes**
+§ 442e. § 439 ist mit der Maßgabe anzuwenden, daß anstelle der Betriebsvertretung des Versicherungsträgers zwei von den Betriebsvertretungen aller Versicherungsträger namhaft gemachte Betriebsräte an den Sitzungen der Verbandskonferenz und des Verbandsvorstandes mit beratender Stimme teilnahmeberechtigt sind.
 
 ## § 443
 <!-- {"label":"§ 443","id":"NOR12094004","since":"1956-01-01"} -->
