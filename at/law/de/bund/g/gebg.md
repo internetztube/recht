@@ -29,7 +29,7 @@ language_status: "official"
 - 4. die als Gesandte fremder Mächte bestellten Angehörigen auswärtiger Staaten rücksichtlich der von ihnen selbst oder ihren Bevollmächtigten oder Vertretern statt ihrer ausgestellten Schriften, sofern diese sich nicht auf Rechtsgeschäfte über unbewegliche, im Inlande gelegene Sachen oder auf den letzteren haftende Forderungen beziehen. (BGBl. Nr. 116/1957, Z 1 lit. a.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12057828","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 3","id":"NOR12057829","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 § 3. (1) Die Gebühren sind entweder feste Gebühren oder Hundertsatzgebühren.
 (2) 1. Die festen Gebühren sind, sofern in den Tarifbestimmungen nichts anderes verfügt wird, durch Verwendung von Stempelmarken und, wenn die gebührenpflichtigen Schriften und Amtshandlungen bei einer Behörde anfallen, auch durch Barzahlung, mittels Eurochequekarte mit Bankomatfunktion oder Kreditkarte zu entrichten. Die über die Verwendung von Stempelmarken hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die gebührenpflichtigen Schriften oder Amtshandlungen anfallen, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die im § 14 Tarifpost 8 Abs. 4, Tarifpost 9 Abs. 5 und Tarifpost 16 Abs. 5 angeführten Pauschalbeträge können, wenn die Ausstellung der Schrift oder die Amtshandlung durch eine Behörde eines Landes oder einer Gemeinde erfolgt, nicht durch Verwendung von Stempelmarken entrichtet werden. Im übrigen gelten § 203 BAO und § 241 Abs. 2 und 3 BAO sinngemäß.
@@ -606,7 +606,7 @@ Tarifpost
 (3) Rechtsgeschäfte, die unter das Erbschafts- und Schenkungssteuergesetz, Grunderwerbsteuergesetz, Kapitalverkehrsteuergesetz (I. Teil Gesellschaftsteuer und II. Teil Wertpapiersteuer), Versicherungssteuergesetz oder Beförderungssteuergesetz fallen, sind von der Gebührenpflicht ausgenommen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12055698","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 16","id":"NOR12057831","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 § 16. (1) Die Gebührenschuld entsteht, wenn die Urkunde über das Rechtsgeschäft im Inland errichtet wird,
 - 1. bei zweiseitig verbindlichen Rechtsgeschäften,
@@ -616,10 +616,9 @@ Tarifpost
   - a) wenn die Urkunde nur von dem unterzeichnet wird, der sich verbindet, im Zeitpunkte der Aushändigung (Übersendung) der Urkunde an den Berechtigten oder dessen Vertreter;
   - b) wenn die Urkunde auch von dem Berechtigten unterzeichnet wird, im Zeitpunkte der Unterzeichnung.
 (2) Wird über ein Rechtsgeschäft eine Urkunde im Ausland errichtet, so entsteht die Gebührenschuld,
-- 1. wenn die Parteien des Rechtsgeschäftes im Inland einen Wohnsitz (gewöhnlichen Aufenthalt), ihre Geschäftsleitung oder ihren Sitz haben oder eine inländische Betriebsstätte unterhalten und
+- 1. wenn mindestens eine Partei des Rechtsgeschäftes im Inland einen Wohnsitz (gewöhnlichen Aufenthalt), ihre Geschäftsleitung oder ihren Sitz hat oder eine inländische Betriebsstätte unterhält und
   - a) das Rechtsgeschäft eine im Inland befindliche Sache betrifft oder
-  - b) eine Partei im Inland zu einer Leistung auf Grund des Rechtsgeschäftes berechtigt oder verpflichtet ist,
-in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch die in lit. a oder lit. b bezeichneten Erfordernisse erst im Zeitpunkt der Errichtung eines Zusatzes oder Nachtrages erfüllt sind, in diesem Zeitpunkt; im übrigen
+  - b) eine Partei im Inland zu einer Leistung auf Grund des Rechtsgeschäftes, ausgenommen das Rechtsgeschäft betrifft eine im Ausland befindliche Sache und eine Partei hat im Inland weder einen Wohnsitz (gewöhnlichen Aufenthalt), noch ihre Geschäftsleitung oder ihren Sitz oder eine Betriebsstätte, berechtigt oder verpflichtet ist, in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch die in lit. a oder lit. b bezeichneten Erfordernisse erst im Zeitpunkt der Errichtung eines Zusatzes oder Nachtrages erfüllt sind, in diesem Zeitpunkt; im übrigen
 - 2. wenn die Urkunde (beglaubigte Abschrift) in das Inland gebracht wird und entweder
   - a) das Rechtsgeschäft ein in Z 1 lit. a oder lit. b bezeichnetes Erfordernis erfüllt, im Zeitpunkt der Einbringung der Urkunde in das Inland, oder
   - b) auf Grund des Rechtsgeschäftes im Inland eine rechtserhebliche Handlung vorgenommen oder von der Urkunde (Abschrift) ein amtlicher Gebrauch gemacht wird, mit der Vornahme dieser Handlungen.
@@ -755,7 +754,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12057832","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 33","id":"NOR12057833","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost 1
