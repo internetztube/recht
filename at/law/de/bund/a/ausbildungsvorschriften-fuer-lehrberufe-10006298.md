@@ -45,15 +45,6 @@ Artikel XVII
 (Anm.: Zur V über Ausbildungsvorschriften BGBl. Nr. 116/1972)
 Die Bestimmungen der Artikel I bis XVI (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 291/1979 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
 
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12072365","since":"1979-07-01"} -->
-
-Anlage 1
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Elektromechaniker
-(Anm.: aufgehoben durch V BGBl. Nr. 291/1979)
-
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12072366","since":"1979-07-01","amended_by":"BGBl. Nr. 291/1979"} -->
 
