@@ -934,18 +934,18 @@ Gehaltsstufe I II III
 -------------------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-1 21 627 - -
-2 24 169 - -
-3 26 715 - -
-4 29 260 - -
-5 31 804 - -
-6 34 348 - -
-7 36 896 - -
-8 39 439 42 197 -
-9 41 983 44 740 45 337
-10 44 527 47 286 47 881
-11 47 074 49 832 52 972
-12 49 618 52 376 60 607
+1 23 127 - -
+2 25 669 - -
+3 28 215 - -
+4 30 760 - -
+5 33 304 - -
+6 35 848 - -
+7 38 396 - -
+8 40 064 42 197 -
+9 42 483 44 740 45 337
+10 44 902 47 286 47 881
+11 47 324 49 832 52 972
+12 49 743 52 376 60 607
 13 52 161 54 919 63 151
 14 54 707 60 008 65 696
 15 57 249 65 096 68 239
@@ -973,36 +973,43 @@ Dienstalterszulage
 Dienstzulage
 § 44. (1) Den Staatsanwälten gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. Die Hälfte der Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
 (2) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsgruppe I, Gehaltsstufe 1:
-Hundert-
-satz
-1. Staatsanwälte, soweit sie nicht unter Z 2 bis 6
-angeführt sind ......................................... 39,8
-2. a) Leiter einer Staatsanwaltschaft, die nicht
-unter Z 3 oder 4 angeführt ist,
+Hundertsatz
+1. Staatsanwälte, soweit sie nicht unter Z 2
+bis 6 angeführt sind ........................ 37,22
+2. a) Leiter einer Staatsanwaltschaft, die
+nicht unter Z 3 oder 4 angeführt ist,
 b) Stellvertreter des Leiters einer
 Oberstaatsanwaltschaft ab der
-Gehaltsstufe 13 ..................................... 47,50
-3. a) Leiter einer Staatsanwaltschaft am Sitz eines
-Oberlandesgerichtes, soweit sie nicht unter Z 4
-angeführt ist,
-b) Leiter der Staatsanwaltschaft Klagenfurt,
+Gehaltsstufe 13 .......................... 44,42
+3. a) Leiter einer Staatsanwaltschaft am
+Sitz eines Oberlandesgerichtes, soweit
+sie nicht unter Z 4 angeführt ist,
+b) Leiter der Staatsanwaltschaft
+Klagenfurt,
 c) Leiter der Staatsanwaltschaft Salzburg,
 d) Erste Stellvertreter des Leiters einer
-Oberstaatsanwaltschaft .............................. 58,4
+Oberstaatsanwaltschaft ................... 54,61
 4. a) Leiter der Staatsanwaltschaft Wien,
 b) Leiter einer Oberstaatsanwaltschaft,
-c) Stellvertreter des Leiters der Generalprokuratur .... 69,4
-5. Erste Stellvertreter des Leiters der Generalprokuratur . 80,3
-6. Leiter der Generalprokuratur ........................... 91,3
-(3) Staatsanwälten der Gehaltsgruppe I, die bei einer Justizbehörde in den Ländern verwendet werden, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 10,03% des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I.
+c) Stellvertreter des Leiters der
+Generalprokuratur ........................ 64,90
+5. Erste Stellvertreter des Leiters der
+Generalprokuratur ........................... 75,09
+6. Leiter der Generalprokuratur ................ 85,38.
+(3) Staatsanwälten der Gehaltsgruppe I, die bei einer Justizbehörde in den Ländern verwendet werden, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 9,38% des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I.
 (4) Staatsanwälten der Gehaltsgruppe III und dem Leiter der Generalprokuratur gebührt zu ihrer Dienstzulage gemäß § 44 Abs. 2 Z 4 lit. c oder Z 5 oder Z 6 ein Zuschlag im Ausmaß von 11% des Gehaltes eines Staatsanwaltes der Gehaltsstufe 13 der Gehaltsgruppe III.
-(5) Folgenden Staatsanwälten gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 2 oder gemäß den Abs. 2 und Abs. 3 in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsgruppe I, Gehaltsstufe 1:
+(5) Folgenden Staatsanwälten gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 2 in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsgruppe I, Gehaltsstufe 1:
 Hundertsatz
-1. Leiter einer Staatsanwaltschaft ............. 16,50
-2. Erste Stellvertreter des Leiters einer
+1. a) Erste Stellvertreter des Leiters einer
 Staatsanwaltschaft, die dauernd im
 erheblichen Ausmaß
-Justizverwaltungsaufgaben wahrnehmen ........ 13,26.
+Justizverwaltungsaufgaben wahrnehmen,
+b) Erste Stellvertreter des Leiters einer
+Oberstaatsanwaltschaft, die dauernd im
+erheblichen Ausmaß
+Justizverwaltungsaufgaben wahrnehmen ..... 12,40
+2. Leiter einer Staatsanwaltschaft ............. 15,43
+3. Leiter einer Oberstaatsanwaltschaft ......... 30,86.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12107464","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
