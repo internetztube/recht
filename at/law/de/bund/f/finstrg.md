@@ -302,14 +302,14 @@ Verjährung der Vollstreckbarkeit.
 (5) Die Bestimmungen der Abs. 1 und 3 gelten dem Sinne nach auch für den Haftungsbeteiligten (§ 76 lit. b).
 
 ## Art. 1 § 33
-<!-- {"label":"Art. 1 § 33","id":"NOR12043064","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 33","id":"NOR12050396","since":"1989-10-01","amended_by":"BGBl. Nr. 375/1989"} -->
 
 II. Hauptstück.
 Besonderer Teil.
 Abgabenhinterziehung.
 § 33. (1) Der Abgabenhinterziehung macht sich schuldig, wer vorsätzlich unter Verletzung einer abgabenrechtlichen Anzeige-, Offenlegungs- oder Wahrheitspflicht eine Abgabenverkürzung bewirkt.
 (2) Der Abgabenhinterziehung macht sich weiters schuldig, wer vorsätzlich
-- a) unter Verletzung der Verpflichtung zur Abgabe von dem § 21 des Umsatzsteuergesetzes 1972 entsprechenden Voranmeldungen eine Verkürzung von Vorauszahlungen an Umsatzsteuer oder
+- a) unter Verletzung der Verpflichtung zur Abgabe von dem § 21 des Umsatzsteuergesetzes 1972 entsprechenden Voranmeldungen eine Verkürzung von Umsatzsteuer (Vorauszahlungen oder Gutschriften) oder
 - b) unter Verletzung der Verpflichtung zur Führung von dem § 76 des Einkommensteuergesetzes 1972 entsprechenden Lohnkonten eine Verkürzung von Lohnsteuer oder Dienstgeberbeiträgen zum Ausgleichsfonds für Familienbeihilfen
 bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (3) Eine Abgabenverkürzung nach Abs. 1 oder 2 ist bewirkt,
@@ -608,12 +608,12 @@ A. Zuständigkeit.
 (2) Von einer Verbindung nach Abs. 1 kann abgesehen werden, wenn dies zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens oder zur Verkürzung der Verwahrung oder der Untersuchungshaft eines Beschuldigten dienlich scheint.
 
 ## Art. 1 § 62
-<!-- {"label":"Art. 1 § 62","id":"NOR12043093","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 62","id":"NOR12050398","since":"1989-10-01","amended_by":"BGBl. Nr. 375/1989"} -->
 
 § 62. (1) Über Rechtsmittel entscheidet die Finanzlandesdirektion als Finanzstrafbehörde zweiter Instanz.
 (2) Die Durchführung der mündlichen Verhandlung und die Entscheidung über das Rechtsmittel obliegt einem Berufungssenat als Organ der Finanzstrafbehörde zweiter Instanz,
 - a) wenn das Rechtsmittel sich gegen ein Erkenntnis oder einen sonstigen Bescheid eines Spruchsenates richtet,
-- b) wenn der Beschuldigte oder ein Nebenbeteiligter dies im Rechtsmittel begehrt.
+- b) wenn der Beschuldigte oder ein Nebenbeteiligter dies in der Berufung oder in der Beschwerde gegen einen Bescheid gemäß § 149 Abs. 4 begehrt.
 
 ## Art. 1 § 63
 <!-- {"label":"Art. 1 § 63","id":"NOR12043094","since":"1959-01-01"} -->
@@ -1496,10 +1496,10 @@ C. Besondere Bestimmungen.
 (2) Auch dem Präsidenten der Finanzlandesdirektion wird das Recht eingeräumt, gegen eine Entscheidung eines Berufungssenates wegen Rechtswidrigkeit die Beschwerde gemäß Artikel 131 Abs. 2 des Bundes-Verfassungsgesetzes an den Verwaltungsgerichtshof zu erheben. Dies kann sowohl zugunsten als auch zum Nachteil der durch die Entscheidung Betroffenen geschehen. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an den Rechtsmittelwerber zu laufen.
 
 ## Art. 1 § 170
-<!-- {"label":"Art. 1 § 170","id":"NOR12043200","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 170","id":"NOR12050400","since":"1989-10-01","amended_by":"BGBl. Nr. 375/1989"} -->
 
 § 170. (1) Die Behörde, welche die Entscheidung erlassen hat, kann bis zum Eintritt der Verjährung der Strafbarkeit in der Entscheidung unterlaufene Schreib- und Rechenfehler oder andere offenbar auf einem ähnlichen Versehen beruhende tatsächliche Unrichtigkeiten berichtigen.
-(2) Für die Aufhebung von Entscheidungen in Ausübung des Aufsichtsrechtes durch die Oberbehörde gelten die Bestimmungen der Bundesabgabenordnung sinngemäß; jedoch dürfen Entscheidungen der Spruchsenate und der Berufungssenate in Ausübung des Aufsichtsrechtes nicht aufgehoben werden.
+(2) Für die Aufhebung von Entscheidungen in Ausübung des Aufsichtsrechtes durch die Oberbehörde gelten die Bestimmungen der Bundesabgabenordnung sinngemäß. Die Finanzstrafbehörde, deren Entscheidung aufgehoben wurde, ist an die Rechtsansicht der aufhebenden Behörde gebunden; eine Strafentscheidung darf jedoch für den Beschuldigten nicht nachteiliger sein als die aufgehobene Entscheidung. Entscheidungen der Spruchsenate und der Berufungssenate dürfen in Ausübung des Aufsichtsrechtes nicht aufgehoben werden.
 
 ## Art. 1 § 171
 <!-- {"label":"Art. 1 § 171","id":"NOR12043201","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
@@ -1666,9 +1666,9 @@ Die in lit. b und c bezeichneten Kosten sind nur insoweit zu ersetzen, als sie d
 § 189. Der Entschädigungsanspruch kann durch Exekutions- oder Sicherungsmaßnahmen nicht getroffen werden, außer zugunsten einer Forderung auf Leistung des gesetzlichen Unterhaltes oder auf Ersatz von Unterhaltsaufwendungen, die der Geschädigte nach dem Gesetz zu machen gehabt hätte (§ 1042 ABGB). Soweit Exekutions- und Sicherungsmaßnahmen ausgeschlossen sind, ist auch jede Verpflichtung und Verfügung des Geschädigten durch Abtretung, Anweisung, Verpfändung oder durch ein anderes Rechtsgeschäft unter Lebenden ohne rechtliche Wirkung.
 
 ## Art. 1 § 190
-<!-- {"label":"Art. 1 § 190","id":"NOR12043220","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 190","id":"NOR12050402","since":"1989-10-01","amended_by":"BGBl. Nr. 375/1989"} -->
 
-§ 190. (1) Der Geschädigte hat zunächst den Bund zur Anerkennung der von ihm begehrten Entschädigung schriftlich aufzufordern. Die Aufforderung ist an die Finanzprokuratur zu richten.
+§ 190. (1) Der Geschädigte hat zunächst den Bund zur Anerkennung der von ihm begehrten Entschädigung schriftlich aufzufordern. Die Aufforderung ist an die Finanzprokuratur zu richten. Das im § 192 Abs. 1 genannte Gericht hat dem Geschädigten für das Aufforderungsverfahren nach den Bestimmungen der ZPO über die Verfahrenshilfe einen Rechtsanwalt beizugeben.
 (2) Kommt dem Geschädigten die Erklärung der Finanzprokuratur nicht binnen sechs Monaten zu, nachdem diese die Aufforderung erhalten hat, oder wird innerhalb dieser Frist die Entschädigung zur Gänze oder zum Teil verweigert, so kann der Geschädigte den Entschädigungsanspruch durch Klage gegen den Bund geltend machen.
 
 ## Art. 1 § 191
@@ -1996,15 +1996,15 @@ Zum XXIV. Hauptstück.
 § 232. Flüchtigen Beschuldigten ist im Verfahren vor den Strafgerichten von Amts wegen ein Verteidiger zu bestellen.
 
 ## Art. 1 § 233
-<!-- {"label":"Art. 1 § 233","id":"NOR12043266","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 233","id":"NOR12050404","since":"1989-10-01","amended_by":"BGBl. Nr. 375/1989"} -->
 
 § 233. (1) Besteht hinreichend Verdacht, daß sich ein Flüchtiger eines Finanzvergehens schuldig gemacht habe, so hat die Ratskammer auf Antrag des Staatsanwalts zur Sicherung der Geldstrafe, des Verfalls und des Wertersatzes eine einstweilige Verfügung zu erlassen, wenn zu befürchten ist, daß andernfalls die Einbringung gefährdet oder wesentlich erschwert würde.
-(2) § 207a Abs. 2 bis 9 gilt dem Sinne nach.
+(2) § 207a Abs. 2 bis 6 und 8 bis 10 gilt dem Sinne nach.
 
 ## Art. 1 § 235
-<!-- {"label":"Art. 1 § 235","id":"NOR12043268","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 235","id":"NOR12050406","since":"1989-10-01","amended_by":"BGBl. Nr. 375/1989"} -->
 
-§ 235. Außer dem Fall einer öffentlichen Vorladung zur Hauptverhandlung gilt die Zustellung von Gerichtsstücken an den Flüchtigen als bewirkt, sobald sie seinem Verteidiger zugestellt sind.
+§ 235. Die Zustellung von Gerichtsstücken an den Flüchtigen gilt als bewirkt, sobald sie seinem Verteidiger zugestellt sind.
 
 ## Art. 1 § 236
 <!-- {"label":"Art. 1 § 236","id":"NOR12043269","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -2131,11 +2131,11 @@ ARTIKEL III.
 (2) Die Regelung des Abs. 1 gilt nicht für jene Fälle, in denen zur Durchführung des Strafverfahrens in erster Instanz gemäß Artikel 97 Abs. 2 des B.-VG. eine Finanzstrafbehörde des Bundes zuständig ist. In diesen Fällen gelten für das Verfahren in allen Instanzen die verfahrensrechtlichen Bestimmungen des Artikels I dieses Bundesgesetzes.
 
 ## Art. 4 § 256
-<!-- {"label":"Art. 4 § 256","id":"NOR12043289","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 4 § 256","id":"NOR12050408","since":"1989-10-01","amended_by":"BGBl. Nr. 375/1989"} -->
 
-Artikel IV.
-Übergangs- und Schlußbestimmungen.
-§ 256. (Anm.: Aufgehoben durch Art. I Z 149 BG, BGBl. Nr. 335/1975.)
+**Artikel IV.**
+**Übergangs- und Schlußbestimmungen.**
+§ 256. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 4 § 262
 <!-- {"label":"Art. 4 § 262","id":"NOR12043295","since":"1959-01-01"} -->
