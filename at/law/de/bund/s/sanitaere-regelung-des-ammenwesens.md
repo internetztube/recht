@@ -44,9 +44,9 @@ language_status: "official"
 § 6. Alle aus der vorgeschriebenen ärztlichen Untersuchung und aus der Ausstellung der ärztlichen Zeugnisse sich ergebenden Kosten sind von dem Dienstgeber zu tragen, beziehungsweise zu ersetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12129255","since":"1926-04-01"} -->
+<!-- {"label":"§ 7","id":"NOR40021247","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 7. Von der politischen Bezirksbehörde ist, sofern nicht eine nach Strafgesetz zu ahndende Handlung vorliegt, mit Geld bis zu S 200 oder Arrest bis zu zwei Wochen zu bestrafen:
+§ 7. Von der politischen Bezirksbehörde ist, sofern nicht eine nach Strafgesetz zu ahndende Handlung vorliegt, mit Geld bis zu 14 Euro oder Arrest bis zu zwei Wochen zu bestrafen:
 - a) jede Amme, die ohne daß sie sich mit dem in § 1 vorgesehenen Zeugnis auszuweisen vermag, oder die im Falle des § 4 ohne die Bewilligung des leitenden Arztes ein Kind zum Stillen übernimmt;
 - b) wer einer Amme, die sich mit dem in § 1 vorgesehenen Zeugnis nicht auszuweisen vermag, ein Kind zum Stillen übergibt;
 - c) wer, ohne daß er sich mit dem im § 2 vorgesehenen Zeugnis auszuweisen vermag oder im Falle des § 4 ohne die Bewilligung des Arztes einer Amme ein Kind zum Stillen übergibt.
