@@ -184,3 +184,9 @@ Nutzerbeirat
 - 1. hinsichtlich des § 4, § 10 und § 12 der jeweils zuständige Bundesminister;
 - 2. hinsichtlich des § 16 der Bundesminister für soziale Sicherheit und Generationen;
 - 3. im Übrigen der Bundesminister für Finanzen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40031758","since":"2002-06-29","amended_by":"BGBl. I Nr. 99/2002"} -->
+
+In-Kraft-Treten
+§ 20. § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2002 tritt mit 1. September 2002 in Kraft.
