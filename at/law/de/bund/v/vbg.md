@@ -1985,7 +1985,7 @@ Automationsunterstützte Datenverarbeitung
 (3) Die Abs. 1 und 2 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12113274","since":"1997-08-20","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 76","id":"NOR12113383","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 76. (1) Es treten in Kraft:
@@ -2046,6 +2046,8 @@ des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Oktober 1996,
 - 8. § 28a Abs. 3 mit dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 61/1997 folgenden Tag,
 - 9. § 29b Abs. 2 Z 3 mit dem Zeitpunkt, in dem für das betreffende Land des Vizepräsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, außer Kraft tritt.
 (16) § 50 Abs. 3, § 53, die §§ 54c bis 54e, der Abschnitt IV (§§ 55, 55a, 56, 56a bis 56d, 57, 57a, 58, 58a bis 58c samt Überschriften) in der Fassung des Bundesgesetzes BGBl. I Nr. 109/1997 treten mit 1. Oktober 1997 in Kraft.
+(Anm.: Abs. 17 und 18 wurden nicht vergeben)
+(19) § 2a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 tritt mit 1. Jänner 1998 in Kraft.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12106652","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
