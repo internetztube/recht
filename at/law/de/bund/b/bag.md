@@ -714,18 +714,6 @@ in der zu diesem Zeitpunkt geltenden Fassung ihre Kraft.
 - 4. Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem Zeitpunkt in Kraft gesetzt werden, in dem gemäß Z 3 die die betreffende Verordnungsermächtigung enthaltende Bestimmung in Kraft tritt.
 (Anm.: Z 5 Vollzugsklausel des BG BGBl. Nr. 232/1978)
 
-## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12160874","since":"1987-01-01"} -->
-
-**Artikel VIII**
-**Schluß- und Übergangsbestimmungen**
-**(Anm.: zu § 15 Abs. 5 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969)**
-(Anm.: Abs. 1 Inkrafttretensdatum der Novelle BGBl. Nr. 563/1986)
-(2) Verordnungen auf Grund der Artikel I bis VII können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit 1. Jänner 1987 in Kraft gesetzt werden.
-(Anm.: Abs. 3 Übergangsrecht zum Arbeitsverfassungsgesetz, zum Mutterschutzgesetz 1979 und zum Arbeitsplatz-Sicherungsgesetz)
-(Anm.: Abs. 4 bis 8 Übergangsrecht zum Arbeitsverfassungsgesetz)
-(Anm.: Abs. 9 Vollzugsklausel der Novelle BGBl. Nr. 563/1986)
-
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12069385","since":"1970-01-01"} -->
 
