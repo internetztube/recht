@@ -134,6 +134,17 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Als Todestag ist der Tag anzunehmen, den der Verschollene nach den Umständen wahrscheinlich nicht überlebt hat, spätestens der erste Tag nach Ablauf des Jahres, während dessen keine Nachrichten im Sinne des Abs. 1 mehr eingelangt sind.
 (3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der gemäß Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
 
+## § 57
+<!-- {"label":"§ 57","id":"NOR12098533","since":"1982-01-01","amended_by":"BGBl. Nr. 589/1981"} -->
+
+**Verwirkung des Leistungsanspruches**
+§ 57. (1) Ein Anspruch auf Geldleistungen aus der Krankenversicherung gemäß § 85 Abs. 2 lit. a und auf Geldleistungen aus der Pensionsversicherung aus dem betreffenden Versicherungsfall steht nicht zu.
+- 1. Versicherten, die den Versicherungsfall durch Selbstbeschädigung vorsätzlich herbeigeführt haben;
+- 2. Personen, die den Versicherungsfall durch die Verübung einer mit Vorsatz begangenen gerichtlich strafbaren Handlung veranlaßt haben, derentwegen sie zu einer mehr als einjährigen Freiheitsstrafe rechtskräftig verurteilt worden sind.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 589/1981)
+(3) Aus der Pensionsversicherung gebühren in den Fällen des Abs. 1 den im Inland wohnenden bedürftigen Angehörigen des Versicherten, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend von diesem bestritten wurde und nicht ihre Beteiligung an den im Abs. 1 bezeichneten Handlungen, im Falle der Z. 2 durch rechtskräftiges Strafurteil, festgestellt ist, bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenpensionen. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten wird hiedurch nicht vorgegriffen.
+(4) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
+
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12098546","since":"1979-01-01"} -->
 
@@ -495,18 +506,16 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 § 253. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Gewerbliche Selbständigen-Pensionsversicherung und die Gewerbliche Selbständigen-Krankenversicherung außer Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161275","since":"1981-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161279","since":"1982-01-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 586/1980, zu BGBl. Nr. 560/1978)**
-(1) Für die Berechnung der Verzugszinsen für rückständige Beiträge gemäß § 35 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes ist bis zur Erlassung einer Verordnung im Sinne des § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes Art. VI Abs. 6 der 35. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 585/1980, entsprechend anzuwenden. Das gleiche gilt für rückständige Beiträge aus Kalendermonaten, die vor dem 1. Jänner 1981 liegen, soweit sie in diesem Zeitpunkt nicht bereits vorgeschrieben sind.
-(2) Die Bestimmungen des § 227 Abs. 2 und 3 und des § 228 der Bundesabgabenordnung, BGBl. Nr. 194/1961, in der vor Inkrafttreten des Bundesgesetzes vom 19. März 1980, BGBl. Nr. 151, geltenden Fassung sind für Mahnverfahren nach § 37 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes, die bis zum Ende des Kalenderjahres 1980 eingeleitet wurden, sinngemäß anzuwenden.
-(3) Die Bestimmungen des § 57 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 12 gelten auch für Versicherungsfälle, die vor dem 1. Jänner 1981 eingetreten sind.
-(4) Die Bestimmungen des § 61a des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 15 sind auch auf Pensionsansprüche anzuwenden, deren Stichtag vor dem 1. Jänner 1981 liegt.
-(5) Die Bestimmungen des § 116 Abs. 7 bzw. des § 123 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 24 bzw. Z. 27 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1980 liegt.
-(6) Die Bestimmungen des § 122 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 26 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1986 liegt.
-(7) Die Bestimmungen des § 71 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes in der am 31. Dezember 1978 in Geltung gestandenen Fassung sind – soweit es für den Leistungswerber günstiger ist – auf Antrag auf jene Fälle anzuwenden, in denen der Stichtag (§ 113 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes) nach dem 31. Dezember 1978 und vor dem 1. Jänner 1980 gelegen ist. Der Antrag ist längstens bis zum 31. Dezember 1981 zulässig. Die Leistung gebührt bei Zutreffen aller sonstigen Voraussetzungen frühestens ab 1. Jänner 1979. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+**(Anm.: aus BGBl. Nr. 589/1981, zu BGBl. Nr. 560/1978)**
+(1) § 102 Abs. 5 des Gewerblichen Sozialversicherungsgesetzes in der am 31. Dezember 1981 in Geltung gestandenen Fassung ist nur auf Versicherungsfälle anzuwenden, in denen die Entbindung vor dem 1. Jänner 1982 erfolgt.
+(2) Bis zur satzungsmäßigen Festsetzung des Ausmaßes des Kostenersatzes bzw. des Kostenanteiles gemäß den §§ 93 und 103 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 12 bzw. 14 hat die Übernahme der Kosten für Heilbehelfe und Hilfsmittel bzw. der Ersatz der Reise(Fahrt)- und Transportkosten nach den am 31. Dezember 1981 in Geltung gestandenen Bestimmungen zu erfolgen.
+(3) Die Bestimmungen des § 104 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 15 sind nur anzuwenden, wenn der Versicherungsfall nach dem 31. Dezember 1981 eingetreten ist.
+(4) Die Bestimmungen des § 131 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 17 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1980 liegt. Liegt der Stichtag nach dem 31. Dezember 1980, aber vor dem 1. Jänner 1982, sind die Bestimmungen des § 131 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 17 nur anzuwenden, wenn dies bis 31. Dezember 1982 beantragt wird. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+(5) Die Bestimmungen des § 239 Abs. 13 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 23 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1981 liegt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161276","since":"1981-01-01"} -->
