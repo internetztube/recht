@@ -120,6 +120,7 @@ language_status: "official"
 § 20. Das Bundesministerium für Inneres ist mit dem Vollzug dieses Gesetzes betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12015843","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 21","id":"NOR40021201","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 21. § 18 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juli 1996 in Kraft.
+§ 21. (1) § 18 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juli 1996 in Kraft.
+(2) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
