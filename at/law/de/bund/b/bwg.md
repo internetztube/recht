@@ -217,12 +217,12 @@ nicht als qualifizierte Aktiva gelten Kauf- und Verkaufspositionen in Aktivposte
   - e) anerkannte Börsen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12055600","since":"1997-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 3","id":"NOR12055533","since":"1997-05-14","amended_by":"BGBl. Nr. 742/1996"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
 - 1. die Oesterreichische Nationalbank, unbeschadet der ihr durch dieses Bundesgesetz übertragenen Aufgaben;
-- 2. die Österreichische Postsparkasse hinsichtlich der §§ 4 bis 7, 21 und 73 Abs. 1 Z 1 und 7;
+(Anm.: Z 2 aufgehoben durch BGBl. Nr. 742/1996)
 - 3. die Post hinsichtlich ihres Geldverkehrs;
 - 4. Gebietskörperschaften, soweit sie auf Grund bundes- oder landesgesetzlicher Ermächtigung Kredite oder Darlehen mit Förderungscharakter vergeben;
 - 5. Börsesensale, soweit sie die ihnen gemäß § 35 BörseG erlaubten Geschäfte betreiben;
