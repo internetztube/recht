@@ -616,6 +616,15 @@ Strafbestimmungen
 
 § 58. Im Verwaltungsstrafverfahren nach § 57 sowie in einem anderen Verfahren wegen Winkelschreiberei durch unbefugte Ausübung einer den Rechtsanwälten vorbehaltenen Tätigkeit hat die Rechtsanwaltskammer, in deren Sprengel die zur Verfolgung zuständige Behörde ihren Sitz hat, Parteistellung einschließlich der Rechtsmittelbefugnis und des Rechtes auf Erhebung der Verwaltungsgerichtshofbeschwerde gemäß Art. 131 B-VG.
 
+## § 59
+<!-- {"label":"§ 59","id":"NOR40030079","since":"2002-05-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+
+**IX. Abschnitt**
+**Schiedsgerichtsbarkeit**
+§ 59. (1) Bei den Rechtsanwaltskammern können durch Beschluss der Plenarversammlung, beim Österreichischen Rechtsanwaltskammertag durch Beschluss der Vertreterversammlung jeweils Schiedsgerichte für Streitigkeiten im Sinne der §§ 577 ff ZPO errichtet werden.
+(2) Für die Schiedsgerichte der Rechtsanwaltskammern hat der jeweilige Ausschuss, für das Schiedsgericht des Österreichischen Rechtsanwaltskammertags die Vertreterversammlung eine Schiedsgerichtsordnung zu erlassen. Die Vertreterversammlung des Österreichischen Rechtsanwaltskammertags ist darüber hinaus befugt, eine Rahmenschiedsgerichtsordnung zu beschließen, in der die wesentlichen Grundsätze für die von den Rechtsanwaltskammern zu erlassenden Schiedsgerichtsordnungen festgelegt werden können.
+(3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40012422","since":"1919-02-13","amended_by":"StGBl. Nr. 95/1919"} -->
 
