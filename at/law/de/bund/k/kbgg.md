@@ -89,8 +89,10 @@ Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht nicht, sofern ein Anspr
 
 **Mutter-Kind-Pass-Untersuchungen**
 § 7. (1) Im Zusammenhang mit der Geburt eines Kindes sowie der Gewährung des Kinderbetreuungsgeldes hat der Bundesminister für soziale Sicherheit und Generationen ein Mutter-Kind-Pass-Untersuchungsprogramm für die Schwangere und das Kind mittels Verordnung festzulegen und einen Mutter-Kind-Pass aufzulegen. Die Verordnung hat den Umfang, die Art und den Zeitpunkt der ärztlichen Untersuchungen zu bestimmen, wobei auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit der Schwangeren und des Kindes Bedacht zu nehmen ist. In der Verordnung sind Untersuchungen der Schwangeren und weitere Untersuchungen des Kindes bis zur Vollendung des 62. Lebensmonats vorzusehen. Für den Nachweis der ärztlichen Untersuchungen hat der Mutter-Kind-Pass einen entsprechenden Vordruck zu enthalten.
-(2) Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 1 ab dem 21. Lebensmonat besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere fünf Untersuchungen des Kindes bis zum 14. Lebensmonat nach der im Abs. 1 genannten Verordnung vorgenommen und spätestens bis zum Ende des 18. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
-(3) Ungeachtet des Abs. 2 besteht der Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 1, wenn die Vornahme der Untersuchungen aus Gründen, die nicht von den Kindeseltern zu vertreten sind, unterbleibt.
+(2) Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 1 und § 3a Abs. 1 ab dem 21. Lebensmonat besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere fünf Untersuchungen des Kindes bis zum 14. Lebensmonat nach der im Abs. 1 genannten Verordnung vorgenommen und spätestens bis zum Ende des 18. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
+(3) Ungeachtet des Abs. 2 besteht der Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 1 und § 3a Abs. 1, wenn
+- 1. die Vornahme oder der Nachweis der Untersuchungen aus Gründen, die nicht vom beziehenden Elternteil zu vertreten sind, unterbleibt oder
+- 2. der Nachweis bis spätestens zur Vollendung des dritten Lebensjahres des Kindes nachgebracht wird.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40047006","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
@@ -98,10 +100,8 @@ Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht nicht, sofern ein Anspr
 **Gesamtbetrag der Einkünfte**
 § 8. (1) Der maßgebliche Gesamtbetrag der Einkünfte (§ 2 Abs. 1 Z 3) ist wie folgt zu ermitteln:
 - 1. Soweit im Gesamtbetrag der Einkünfte gemäß § 2 Abs. 2 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, solche aus nichtselbstständiger Arbeit (§ 25 EStG 1988) enthalten sind, ist von jenen Einkünften auszugehen, die während der Kalendermonate mit Anspruch auf Auszahlung des Kinderbetreuungsgeldes (Anspruchszeitraum) zugeflossen sind. Sonstige Bezüge im Sinne des § 67 EStG 1988 bleiben außer Ansatz. Der danach ermittelte Betrag ist um 30% zu erhöhen und sodann auf einen Jahresbetrag umzurechnen. Besteht der Anspruch auf die Auszahlung des Kinderbetreuungsgeldes für mehr als die Hälfte des Kalendermonates, zählt dieser Kalendermonat zur Gänze zum Anspruchszeitraum, andernfalls ist dieser Kalendermonat nicht in den Anspruchszeitraum einzubeziehen. Das Arbeitslosengeld und die Notstandshilfe gelten als Einkünfte aus nichtselbständiger Arbeit, abweichend vom vorletzten Satz ist der ermittelte Betrag um 15% zu erhöhen.
-- 2. Andere Einkünfte (§§ 21 bis 23 sowie §§ 27 bis 29 EStG 1988) einschließlich jener, die der Steuerabgeltung nach § 97 EStG 1988 unterliegen, sind mit jenem Betrag zu berücksichtigen, der in die Ermittlung des Einkommens für das betreffende Kalenderjahr eingeht. Einkünfte aus Betätigungen, die Grundlage für Pflichtbeiträge in der gesetzlichen Sozialversicherung darstellen, sind um die darauf entfallenden vorgeschriebenen Beiträge zur gesetzlichen Sozialversicherung zu erhöhen. Wird eine Betätigung vor Beginn des Anspruchszeitraumes (Z 1)
-beendet oder nach Ablauf des Anspruchszeitraumes begonnen, bleiben die aus einer solchen Betätigung bezogenen Einkünfte
-außer Ansatz. Wird nachgewiesen, in welchem Ausmaß Einkünfte vor Beginn oder nach Ende des Anspruchszeitraumes angefallen sind, sind nur jene Einkünfte zu berücksichtigen, die während des Anspruchszeitraumes angefallen sind. Im Falle eines derartigen Nachweises sind die während des Anspruchszeitraumes angefallenen Einkünfte auf einen Jahresbetrag umzurechnen. Z 1 vorletzter Satz ist anzuwenden.
-(2) Wird auf den Anspruch auf Kinderbetreuungsgeld verzichtet (§ 2 Abs. 7), so bleiben die während der Dauer des Verzichtes erzielten Einkünfte bei der Ermittlung des maßgeblichen Gesamtbetrages der Einkünfte gemäß Abs. 1 außer Ansatz.
+- 2. Andere Einkünfte (§§ 21 bis 23 sowie §§ 27 bis 29 EStG 1988) einschließlich jener, die der Steuerabgeltung nach § 97 EStG 1988 unterliegen, sind mit jenem Betrag zu berücksichtigen, der in die Ermittlung des Einkommens für das betreffende Kalenderjahr eingeht. Einkünfte aus Betätigungen, die Grundlage für Pflichtbeiträge in der gesetzlichen Sozialversicherung darstellen, sind um die darauf entfallenden vorgeschriebenen Beiträge zur gesetzlichen Sozialversicherung zu erhöhen. Wird eine Betätigung vor Beginn des Anspruchszeitraumes (Z 1) beendet oder nach Ablauf des Anspruchszeitraumes begonnen, bleiben die aus einer solchen Betätigung bezogenen Einkünfte außer Ansatz. Wird nachgewiesen, in welchem Ausmaß Einkünfte vor Beginn oder nach Ende des Anspruchszeitraumes angefallen sind, sind nur jene Einkünfte zu berücksichtigen, die während des Anspruchszeitraumes angefallen sind. Im Falle eines derartigen Nachweises sind die während des Anspruchszeitraumes angefallenen Einkünfte auf einen Jahresbetrag umzurechnen. Z 1 vorletzter Satz ist anzuwenden.
+(2) Wird auf den Anspruch auf Kinderbetreuungsgeld oder auf den Anspruch auf Zuschuss zum Kinderbetreuungsgeld verzichtet (§ 2 Abs. 7 und § 9 Abs. 4), so bleiben die während der Dauer des Verzichtes erzielten Einkünfte bei der Ermittlung des maßgeblichen Gesamtbetrages der Einkünfte gemäß Abs. 1 außer Ansatz.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40047007","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
@@ -112,9 +112,11 @@ außer Ansatz. Wird nachgewiesen, in welchem Ausmaß Einkünfte vor Beginn oder 
 § 9. (1) Anspruch auf Zuschuss zum Kinderbetreuungsgeld haben
 - 1. alleinstehende Elternteile (§ 11),
 - 2. verheiratete Mütter oder verheiratete Väter nach Maßgabe des § 12,
-- 3. nicht alleinstehende Mütter oder Väter nach Maßgabe des § 13 und 4. Frauen oder Männer, die allein oder mit ihrem Ehegatten ein Kind, welches das dritte Lebensjahr noch nicht vollendet hat, an Kindes Statt angenommen oder in Pflege genommen haben, sofern sie verheiratet sind, nach Maßgabe der §§ 12 und 13.
-(2) Voraussetzung für die Gewährung des Zuschusses ist, dass Kinderbetreuungsgeld zuerkannt worden ist.
-(3) Ausgeschlossen vom Zuschuss sind Personen, deren maßgeblicher Gesamtbetrag der Einkünfte (§ 8) einen Grenzbetrag von 3 997 Euro übersteigt.
+- 3. nicht alleinstehende Mütter oder Väter nach Maßgabe des § 13 und 4. Frauen oder Männer, die allein oder gemeinsam mit dem anderen
+Elternteil ein Kind, welches das dritte Lebensjahr noch nicht vollendet hat, an Kindes statt angenommen oder in Pflege genommen haben, nach Maßgabe der §§ 11, 12 oder 13.
+(2) Voraussetzung für den Anspruch auf Zuschuss zum Kinderbetreuungsgeld ist, dass ein Anspruch auf Auszahlung des Kinderbetreuungsgeldes besteht.
+(3) Ausgeschlossen vom Zuschuss sind Personen, deren maßgeblicher Gesamtbetrag der Einkünfte (§ 8) einen Grenzbetrag von 5 200 Euro übersteigt.
+(4) Auf den Anspruch auf Zuschuss zum Kinderbetreuungsgeld kann verzichtet werden, wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichtes verkürzt.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40021461","since":"2002-01-01"} -->
@@ -294,7 +296,7 @@ Als versichert im Sinne der Z 2 gelten auch Angehörige, für die Anspruch auf L
 
 **Rückforderung**
 § 31. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Leistungsbezieher zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen musste, dass die Leistung nicht oder nicht in dieser Höhe gebührte.
-(2) Die Verpflichtung zum Ersatz der empfangenen Leistung besteht auch dann, wenn rückwirkend eine Tatsache festgestellt wurde, bei deren Vorliegen kein Anspruch besteht. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund des von der Abgabenbehörde an die Niederösterreichische Gebietskrankenkasse übermittelten Gesamtbetrages der Einkünfte ergibt, dass die Leistung nicht oder nicht in diesem Umfang gebührt hat.
+(2) Die Verpflichtung zum Ersatz der empfangenen Leistung besteht auch dann, wenn rückwirkend eine Tatsache festgestellt wurde, bei deren Vorliegen kein Anspruch besteht oder die zur Ermittlung des maßgeblichen Gesamtbetrages der Einkünfte (§ 8) erforderliche Mitwirkung trotz Aufforderung innerhalb angemessener Frist verweigert wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund des von der Abgabenbehörde an die Niederösterreichische Gebietskrankenkasse übermittelten Gesamtbetrages der Einkünfte ergibt, dass die Leistung nicht oder nicht in diesem Umfang gebührt hat.
 (3) Wenn eine dritte Person eine ihr obliegende Anzeige vorsätzlich oder grob fahrlässig unterlassen oder falsche Angaben gemacht und hiedurch einen unberechtigten Bezug verursacht hat, kann sie zum Ersatz verpflichtet werden.
 (4) Rückforderungen, die gemäß den Abs. 1 bis 3 vorgeschrieben wurden, können auf die zu erbringenden Leistungen bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Leistungsanspruch entsprechend. Der Krankenversicherungsträger kann bei Vorliegen berücksichtigungswürdiger Umstände (Härtefälle), insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers,
 - 1. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen (Ratenzahlungen) zulassen,
@@ -318,8 +320,9 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 **Abschnitt 8**
 **Auszahlung der Leistungen**
 **Art der Auszahlung**
-§ 33. (1) Die Auszahlung der Leistungen nach diesem Bundesgesetz erfolgt jeweils monatlich im Nachhinein auf ein Konto bei einem inländischen Geldinstitut oder per Post bis zum Zehnten des Folgemonats.
+§ 33. (1) Die Auszahlung der Leistungen nach diesem Bundesgesetz erfolgt jeweils monatlich im Nachhinein auf ein Konto bei einem inländischen Geldinstitut oder per Post an eine inländische Adresse bis zum Zehnten des Folgemonats.
 (2) In besonders berücksichtigungswürdigen Fällen, wie zB im Falle einer besonderen finanziellen Notlage oder einer Rückbuchung, kann eine vorzeitige Auszahlung im Höchstausmaß von einem Monatsbetrag unter Bedachtnahme auf die vorliegenden Anspruchstage erfolgen. Diese kann auch vor der Zuerkennung des Anspruches erfolgen, sofern mit der Zuerkennung gerechnet werden kann. Eine wiederholte Vorauszahlung ist jedoch nicht vorzunehmen, wenn sie in der Absicht begehrt wird, die im Abs. 1 festgelegte monatliche Auszahlung zu umgehen.
+(3) Soweit die nach diesem Bundesgesetz gebührenden Beträge Bruchteile eines Cents ergeben, sind diese kaufmännisch auf einen Cent zu runden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40021485","since":"2002-01-01"} -->
