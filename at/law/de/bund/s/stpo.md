@@ -343,6 +343,12 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (4) Der Untersuchungsrichter darf den Briefverkehr des verhafteten Beschuldigten mit seinem Verteidiger nur unter den im Abs. 3 erwähnten Voraussetzungen überwachen.
 (BGBl. Nr. 273/1971, Art. II Z. 1)
 
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR12030341","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§ 45a. (1) Inwiefern ein Rechtsanwalt berechtigt ist, sich durch einen Rechtsanwaltsanwärter vertreten zu lassen, regelt die Rechtsanwaltsordnung.
+(2) Die Bestimmungen über die Ausschließung von der Verteidigung (§ 40 Abs. 1) gelten für den Rechtsanwaltsanwärter sowohl dann, wenn die Ausschließungsgründe in seiner Person, als auch dann, wenn sie in der Person des Rechtsanwaltes bestehen, bei dem er in Verwendung steht.
+
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12030342","since":"1975-12-31"} -->
 

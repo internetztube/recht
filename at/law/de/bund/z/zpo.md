@@ -235,6 +235,18 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (2) Schreitet ein Rechtsanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis.
 (3) Die Erklärung über die ertheilte Bevollmächtigung kann vor Bezirksgerichten, wenn die Partei bei einer in der Streitsache anberaumten Tagsatzung mit dem Bevollmächtigten persönlich vor Gericht erscheint, auch zu gerichtlichem Protokoll aufgenommen werden.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR12020162","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+
+§. 31.
+(1) Die einem Rechtsanwalt ertheilte Vollmacht zur Processführung (Processvollmacht) ermächtigt kraft Gesetzes:
+- 1. zur Anbringung und Empfangnahme der Klage und zu allen den Rechtsstreit betreffenden Processhandlungen, einschließlich derjenigen, welche durch eine Widerklage, durch eine Wiederaufnahme des Verfahrens, durch den Antrag auf einstweilige Verfügungen, oder durch eine im Sinne des §. 16 erfolgende Klageführung veranlasst werden;
+- 2. zum Abschlusse von Vergleichen über den Gegenstand des Rechtsstreites, zu Anerkenntnissen der vom Gegner behaupteten Ansprüche, sowie zu Verzichtleistungen auf die von der bevollmächtigenden Partei geltend gemachten Ansprüche;
+- 3. zur Einleitung der Execution wider den Processgegner, zur Vornahme aller im Executionsverfahren auf Seiten des Executionsführers vorkommenden Handlungen und zur Erwirkung des Sicherungsverfahrens;
+- 4. zur Empfangnahme der von dem Processgegner zu erstattenden Processkosten.
+(2) Der Rechtsanwalt kann die ihm erteilte Prozeßvollmacht für einzelne Akte oder Abschnitte des Verfahrens an einen anderen Rechtsanwalt übertragen. Inwiefern der Rechtsanwalt berechtigt ist, sich durch einen Rechtsanwaltsanwärter vertreten zu lassen, regelt die Rechtsanwaltsordnung.
+(3) Der Rechtsanwalt kann sich ferner bei der ersten Tagsatzung (§ 239) und bei den im Zwangsvollstreckungsverfahren vorkommenden Vollzugshandlungen, Tagsatzungen und Einvernehmungen durch einen bei ihm angestellten vertretungsbefugten Kanzleibeamten vertreten lassen. Wenn sich bei der ersten Tagsatzung die Notwendigkeit einer Erörterung oder Verhandlung gemäß § 239 Absatz 3, ergibt, kann der Richter die Tagsatzung nach seinem Ermessen auf Kosten des durch den Kanzleibeamten vertretenen Rechtsanwalt erstrecken. Die Vertretungsbefugnis wird vom Ausschusse der Rechtsanwaltskammer auf Antrag des Rechtsanwalts durch Ausfertigung einer Beglaubigungsurkunde gewährt. Sie kann vom Ausschusse jederzeit zurückgenommen werden.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12020163","since":"1898-01-01"} -->
 
