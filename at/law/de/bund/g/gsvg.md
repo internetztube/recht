@@ -3601,7 +3601,7 @@ Die Anwartschaft (Pension) darf das im § 197 Abs. 5 und den darauf beruhenden R
 § 265. § 131a Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 tritt am 1. April 1996 in Kraft.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR12116086","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 266","id":"NOR40003681","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
 
 **Schlußbestimmung zu Art. 35 des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201**
 § 266. (1) Es treten in Kraft:
@@ -3809,7 +3809,7 @@ der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pe
 (28) § 156 ist für die zusätzliche Ausgleichszulage nicht anzuwenden. Der Aufwand ist vom Bund zu tragen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR12116095","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 274","id":"NOR40003696","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
 
 **Schlußbestimmungen zu Art. 8, Abschnitt II des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (Abschnitt II der 22. Novelle)**
 § 274. (1) Die §§ 4 Abs. 2 Z 6, 6 Abs. 1 Z 5, 35b, 36 Abs. 1, 87 und 102 Abs. 5 treten mit 1. Jänner 2000 in Kraft.
@@ -3915,7 +3915,7 @@ der Beitragsgrundlage zu leisten.
 (3) § 46 Abs. 1 und 2 in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR12117786","since":"1999-08-20","amended_by":"BGBl. I Nr. 175/1999"} -->
+<!-- {"label":"§ 281","id":"NOR40003698","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 175/1999 (24. Novelle)**
 § 281. (1) Es treten in Kraft:
@@ -3953,6 +3953,20 @@ Leistungsteile für Beitragsgrundlagen über der jeweils geltenden Höchstbeitra
 
 **Schlußbestimmung zu Art. 7 des Bundesgesetzes BGBl. I Nr. 179/1999**
 § 282. Die §§ 131b Abs. 2 Z 4, Abs. 7 und Abs. 9 bis 12 sowie 143 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
+
+## § 283
+<!-- {"label":"§ 283","id":"NOR40003615","since":"2000-01-12","amended_by":"BGBl. I Nr. 1/2000"} -->
+
+**Schlussbestimmungen zu Art. 2 des Sozialrechts-Änderungsgesetzes 1999, BGBl. I Nr. 1/2000**
+§ 283. (1) § 150 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2000 tritt mit 1. Jänner 2000 in Kraft.
+(2) Beträgt das Gesamtpensionseinkommen einer Person (Abs. 3) nicht mehr als 10 400 S monatlich, so ist die Pensionserhöhung für das Kalenderjahr 2000 abweichend von § 108h ASVG nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen ist zu erhöhen
+- 1. wenn es nicht mehr als 7 000 S monatlich beträgt, um 1,5%;
+- 2. wenn es über 7 000 S bis zu 8 000 S monatlich beträgt, um jenen Prozentsatz, der sich aus der Summe des Betrages des Prozentsatzes nach Z 1 und jenem Betrag ergibt, der sich im Verhältnis des um 7 000 verminderten Gesamtpensionseinkommenswertes zur Zahl 1 000 errechnet;
+- 3. wenn es über 8 000 S bis zu 9 750 S monatlich beträgt, um 200 S;
+- 4. wenn es über 9 750 S bis zu 10 400 S monatlich beträgt, um jenen Betrag, der sich aus der Verminderung des Erhöhungsbetrages nach Z 3 um zehn Groschen für jeden Schilling, der 9 750 S übersteigt, ergibt.
+Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jedenfalls um mindestens 135 S zu erhöhen.
+(3) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 1999 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse, der Ausgleichszulage und des besonderen Steigerungsbetrages und vor Anwendung von Ruhensbestimmungen.
+(4) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, so ist der Erhöhungsbetrag nach Abs. 2 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
