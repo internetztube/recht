@@ -36,12 +36,6 @@ Die Bestimmungen der §§. 68 bis 72, 81, 82, 312, 313 des allgemeinen Strafgese
 **§. 8.**
 Das Verfahren und die Urtheilsfällung rücksichtlich der in diesem Gesetze bezeichneten strafbaren Handlungen steht den Gerichten zu.
 
-## Art. 1 § 9
-<!-- {"label":"Art. 1 § 9","id":"NOR12020067","since":"1888-05-01"} -->
-
-**§. 9.**
-Bezüglich der unter der Militärgerichtsbarkeit stehenden Personen steht das Verfahren und das Straferkenntnis den zuständigen Militärbehörden nach den Militärstrafvorschriften zu.
-
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR12020068","since":"1888-05-01"} -->
 
