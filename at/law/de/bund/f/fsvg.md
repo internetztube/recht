@@ -227,6 +227,11 @@ In allen diesen Fällen sind die Beiträge in der zum Zeitpunkt der Antragstellu
 - 2. nach dem Allgemeinen Sozialversicherungsgesetz in der Pensionsversicherung weiterversichert sind bzw. als weiterversichert gelten.
 Der Antrag muß bis längstens 1. August 1997 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft gestellt werden. Die Befreiung gilt rückwirkend ab dem Zeitpunkt der Einbeziehung. Die Entscheidung über den Befreiungsantrag obliegt der Sozialversicherungsanstalt der gewerblichen Wirtschaft.
 
+## § 21d
+<!-- {"label":"§ 21d","id":"NOR12112666","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+§ 21d. § 2, § 3 Abs. 1, § 4 Abs. 1 Z 1, § 5 Z 1 sowie § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12098463","since":"1979-01-01"} -->
 
