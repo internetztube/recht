@@ -801,6 +801,11 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (6) § 35 Abs. 6 tritt mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 367/1991 folgenden Tag außer Kraft.
 (7) § 2a Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 tritt mit 31. Dezember 1994 außer Kraft.
 
+## § 50b
+<!-- {"label":"§ 50b","id":"NOR12095454","since":"1992-12-31","amended_by":"BGBl. Nr. 696/1991"} -->
+
+§ 50b. § 8 Abs. 2 bis 4 in der Fassung des Bundesgesetzes BGBl. Nr. 696/1991 tritt mit 1. Jänner 1992 in Kraft.
+
 ## § 50c
 <!-- {"label":"§ 50c","id":"NOR12095455","since":"1992-06-27","amended_by":"BGBl. Nr. 311/1992"} -->
 
