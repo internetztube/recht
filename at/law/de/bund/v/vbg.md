@@ -1985,7 +1985,7 @@ Automationsunterstützte Datenverarbeitung
 (3) Die Abs. 1 und 2 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12113383","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 76","id":"NOR12112924","since":"1997-12-30","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 76. (1) Es treten in Kraft:
@@ -2046,7 +2046,11 @@ des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Oktober 1996,
 - 8. § 28a Abs. 3 mit dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 61/1997 folgenden Tag,
 - 9. § 29b Abs. 2 Z 3 mit dem Zeitpunkt, in dem für das betreffende Land des Vizepräsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, außer Kraft tritt.
 (16) § 50 Abs. 3, § 53, die §§ 54c bis 54e, der Abschnitt IV (§§ 55, 55a, 56, 56a bis 56d, 57, 57a, 58, 58a bis 58c samt Überschriften) in der Fassung des Bundesgesetzes BGBl. I Nr. 109/1997 treten mit 1. Oktober 1997 in Kraft.
-(Anm.: Abs. 17 und 18 wurden nicht vergeben)
+(Anm.: Abs. 17 wurden nicht vergeben)
+(18) In der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten in Kraft:
+- 1. § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 41 Abs. 1, § 42f Abs. 1, § 44, die §§ 47a bis 47e samt Überschriften, § 54, § 56 Abs. 1, § 61 Abs. 1, § 70 Abs. 1 und § 73b Abs. 1 und 2 mit 1. Jänner 1998,
+- 2. § 41 Abs. 4 und § 45 Abs. 2 und 3 mit 1. September 1998.
+Die §§ 47a bis 47c samt Überschrift treten mit Ablauf des 31. August 2003 außer Kraft; sie sind jedoch auf Rahmenzeiten, die zu diesem Zeitpunkt noch nicht abgelaufen sind, bis zu deren Ablauf weiterhin anzuwenden.
 (19) § 2a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 tritt mit 1. Jänner 1998 in Kraft.
 
 ## § 77
