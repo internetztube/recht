@@ -315,7 +315,7 @@ gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Neb
 - 2. für Überstunden während der Nachtzeit 100 vH der Grundvergütung.
 (4) Abrechnungszeitraum für die Überstundenvergütung ist der Kalendermonat. Die im Kalendermonat geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden, die sich dabei ergeben, gebührt dem Beamten der verhältnismäßige Teil der Überstundenvergütung.
 (5) Die Teilnahme an Empfängen und gesellschaftlichen Veranstaltungen begründet, auch wenn sie dienstlich notwendig ist, keinen Anspruch auf Überstundenvergütung.
-(6) Die Abs. 1 bis 5 sind auf zusätzliche Dienstleistungen im Sinne des § 50d BDG 1979 mit der Maßgabe anzuwenden, daß der Überstundenzuschlag nur für Zeiten gebührt, mit denen der Beamte die volle Wochendienstzeit überschreitet. Werden in einem solchen Fall Dienstleistungen erbracht, die mit verschieden hohen Überstundenzuschlägen abzugelten wären, so sind jene als Überstunden im Sinne des ersten Satzes abzugelten, für die die höheren Überstundenzuschläge gebühren.
+(6) Die Abs. 1 bis 5 sind auf zusätzliche Dienstleistungen im Sinne des § 50d BDG 1979, des § 23 Abs. 5 MSchG und des § 10 Abs. 8 EKUG mit der Maßgabe anzuwenden, daß der Überstundenzuschlag nur für Zeiten gebührt, mit denen der Beamte die volle Wochendienstzeit überschreitet. Werden in einem solchen Fall Dienstleistungen erbracht, die mit verschieden hohen Überstundenzuschlägen abzugelten wären, so sind jene als Überstunden im Sinne des ersten Satzes abzugelten, für die die höheren Überstundenzuschläge gebühren.
 
 ## § 16a
 <!-- {"label":"§ 16a","id":"NOR12099087","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
@@ -446,13 +446,23 @@ Vergütung nach § 23 des Volksgruppengesetzes
 
 Besoldung der im Ausland verwendeten Beamten
 § 21. (1) Dem Beamten, der seinen Dienstort in einem Gebiet hat, in dem die österreichische Währung nicht gesetzliches Zahlungsmittel ist, und der dort wohnen muß, gebührt
-- a) zum Monatsbezug und zur Sonderzahlung eine Kaufkraft-Ausgleichszulage, wenn die Kaufkraft des Schillings in diesem Gebiet geringer ist als im Währungsgebiet des Schillings,
-- b) zum Monatsbezug eine Auslandsverwendungszulage, wenn ihm die Verwendung im Ausland besondere Kosten verursacht.
-(2) Die Kaufkraft-Ausgleichszulage bemißt sich nach dem Verhältnis der Kaufkraft des Schillings innerhalb seines Währungsgebietes zur Kaufkraft des Schillings im Gebiet des ausländischen Dienstortes des Beamten.
-(3) Bei der Bemessung der Auslandsverwendungszulage ist auf die dienstrechtliche Stellung und die dienstliche Verwendung des Beamten, auf seine Familienverhältnisse, auf die Kosten der Erziehung und Ausbildung seiner Kinder sowie auf die besonderen Lebensverhältnisse im ausländischen Dienst- und Wohnort billige Rücksicht zu nehmen. Nähere Bestimmungen können durch Verordnung der Bundesregierung getroffen werden.
-(4) Die Bemessung der Kaufkraft-Ausgleichszulage und der Auslandsverwendungszulage obliegt dem zuständigen Bundesministerium im Einvernehmen mit dem Bundesministerium für Finanzen.
-(5) Die Kaufkraft-Ausgleichszulage und die Auslandsverwendungszulage gelten als Aufwandsentschädigung.
-(6) Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können die Bezüge, die Kaufkraft-Ausgleichszulage und die Auslandsverwendungszulage mit Zustimmung des Bundesministeriums für Finanzen ganz oder teilweise in einer ausländischen Währung ausgezahlt werden. Aus denselben Gründen können die Bezüge, die Kaufkraft-Ausgleichszulage und die Auslandsverwendungszulage mit Zustimmung des Bundesministeriums für Finanzen bis zu drei Monaten im voraus ausgezahlt werden.
+- 1. eine Kaufkraft-Ausgleichszulage, wenn die Kaufkraft des Schillings in diesem Gebiet geringer ist als im Währungsgebiet des Schillings,
+- 2. eine Auslandsverwendungszulage, wenn ihm durch die Ausübung des Dienstes oder aus Anlaß der Ausübung des Dienstes im Ausland besondere Kosten entstehen, und
+- 3. auf Antrag ein Auslandsaufenthaltszuschuß, wenn ihm durch den Aufenthalt im Ausland besondere Kosten entstehen.
+(2) Die Kaufkraft-Ausgleichszulage gebührt zum Monatsbezug, zur Sonderzahlung und zur Auslandsverwendungszulage. Zu bemessen ist sie nach dem Verhältnis der Kaufkraft des Schillings innerhalb seines Währungsgebietes zur Kaufkraft des Schillings im Gebiet des ausländischen Dienstortes des Beamten.
+(3) Bei der Bemessung der Auslandsverwendungszulage und des Auslandsaufenthaltszuschusses ist auf folgende Umstände billige Rücksicht zu nehmen:
+- 1. auf die dienstrechtliche Stellung und die dienstliche Verwendung des Beamten,
+- 2. auf seine Familienverhältnisse,
+- 3. auf die Kosten der Erziehung und Ausbildung seiner Kinder und
+- 4. auf die besonderen Lebensverhältnisse im ausländischen Dienst- und Wohnort.
+Die Bundesregierung kann die Bemessung durch Verordnung näher regeln.
+(4) Der Beamte hat seiner Dienstbehörde alle Tatsachen zu melden, die für den Anfall, die Änderung oder die Einstellung der Auslandsverwendungszulage oder des Auslandsaufenthaltszuschusses von Bedeutung sind. Die Meldung ist zu erstatten:
+- 1. binnen einem Monat nach dem Eintritt der Tatsache oder,
+- 2. wenn der Beamte nachweist, daß er von dieser Tatsache erst später Kenntnis erlangt hat, binnen einem Monat nach Kenntnis.
+(5) Die Auslandsverwendungszulage, der Auslandsaufenthaltszuschuß und die Kaufkraft-Ausgleichszulage gelten als Aufwandsentschädigung und sind vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen zu bemessen.
+(6) Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können mit Zustimmung des Bundesministers für Finanzen ausgezahlt werden:
+- 1. sämtliche Bezüge ganz oder teilweise in einer ausländischen Währung,
+- 2. die Auslandsverwendungszulage und die Kaufkraft-Ausgleichszulage bis zu drei Monate im voraus. Ein solcher Vorgriff ist längstens binnen einem Jahr durch Abzug von den gebührenden Bezügen hereinzubringen.
 (7) Die Abs. 1 bis 6 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
@@ -464,8 +474,12 @@ Pensionsbeitrag
 - 1. dem Gehalt,
 - 2. den als ruhegenußfähig erklärten Zulagen und
 - 3. den einen Anspruch auf eine Zulage zum Ruhegenuß begründenden Zulagen,
-die der besoldungsrechtlichen Stellung des Beamten entsprechen. Den Pensionsbeitrag in der im ersten Satz angeführten Höhe hat der Beamt auch von den Teilen der Sonderzahlung zu entrichten, die den unter Z 1 bis 3 genannten Geldleistungen entsprechen. Für Zeiträume, in denen die Wochendienstzeit des Beamten nach den §§ 50a und 50b BDG 1979 herabgesetzt ist, umfaßt die Bemessungsgrundlage die in Z 1 bis 3 angeführten Geldleistungen in der Höhe, wie sie sich aus § 13 Abs. 10 und 11 ergibt.
-(3) Der Pensionsbeitrag ist von den Bezügen des Beamten einzubehalten. Soweit gesetzlich nicht anderes bestimmt ist, hat der Beamte für die Monate, in denen ihm keine Bezüge gebühren, die Pensionsbeiträge einzuzahlen. In diesem Fall kann der zuständige Bundesminister aus besonders berücksichtigungswürdigen Gründen Zahlungserleichterungen (Stundung, Ratenzahlung) gewähren.
+die der besoldungsrechtlichen Stellung des Beamten entsprechen. Den Pensionsbeitrag in der im ersten Satz angeführten Höhe hat der Beamte auch von den Teilen der Sonderzahlung zu entrichten, die den unter Z 1 bis 3 genannten Geldleistungen entsprechen.
+(2a) Für Zeiträume, in denen
+- 1. die Wochendienstzeit des Beamten nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist oder
+- 2. der Beamte eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt,
+umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 bis 3 angeführten Geldleistungen in der Höhe, wie sie sich aus § 13 Abs. 10 und 11 ergibt.
+(3) Der Pensionsbeitrag ist von den Bezügen des Beamten einzubehalten. Soweit gesetzlich nicht anderes bestimmt ist, hat der Beamte für die Monate, in denen ihm keine Bezüge gebühren, die Pensionsbeiträge einzuzahlen. In diesem Fall kann der zuständige Bundesminister aus besonders berücksichtigungswürdigen Gründen Zahlungserleichterungen (Stundung, Ratenzahlung) gewähren. Bescheide, mit denen Pensionsbeiträge vorgeschrieben werden, sind nach dem VVG zu vollstrecken.
 (4) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte wegen
 - 1. Karenzurlaubes nach den §§ 15 bis 15 b und 15 d MSchG oder nach den §§ 2 bis 5 und 9 EKUG oder nach § 75 a BDG 1979 oder
 - 2. Präsenz- oder Zivildienstes
@@ -896,6 +910,8 @@ b) Leiter einer Oberstaatsanwaltschaft,
 c) Stellvertreter des Leiters der Generalprokuratur .... 69,4
 5. Erste Stellvertreter des Leiters der Generalprokuratur . 80,3
 6. Leiter der Generalprokuratur ........................... 91,3
+(3) Staatsanwälten der Gehaltsgruppe I, die bei einer Justizbehörde in den Ländern verwendet werden, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 10,03% des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I.
+(4) Staatsanwälten der Gehaltsgruppe III und dem Leiter der Generalprokuratur gebührt zu ihrer Dienstzulage gemäß § 44 Abs. 2 Z 4 lit. c oder Z 5 oder Z 6 ein Zuschlag im Ausmaß von 11% des Gehaltes eines Staatsanwaltes der Gehaltsstufe 13 der Gehaltsgruppe III.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12103420","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
