@@ -196,9 +196,9 @@ Kündigungs- und Entlassungsschutz
 (3) Wird der Ablauf des Arbeitsverhältnisses gemäß Abs. 1 gehemmt, so besteht bei einem Beschäftigungsverbot gemäß den §§ 4 oder 6 Anspruch auf Wochengeld gemäß den Bestimmungen des ASVG.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12117699","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 11","id":"NOR40022135","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
 
-§ 11. Der Ablauf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines (nach dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975) einer Ausländerin wird im Falle der Schwangerschaft und der Entbindung bis zu dem Zeitpunkt gehemmt, in dem ihr Dienstverhältnis nach den §§ 10 Abs. 1, 3 und 4, 10a Abs. 1, 15 Abs. 4, 15a Abs. 5, 15d Abs. 1 erster Satz in Verbindung mit Abs. 5 und § 15g Abs. 11 und den dafür sonst geltenden gesetzlichen oder vertraglichen Bestimmungen rechtsgültig beendet werden kann.
+§ 11. Der Ablauf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines (nach dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975) einer Ausländerin wird im Falle der Schwangerschaft und der Entbindung bis zu dem Zeitpunkt gehemmt, in dem ihr Dienstverhältnis nach den §§ 10 Abs. 1, 3 und 4, 10a Abs. 1, 15 Abs. 4, 15a Abs. 5, 15d Abs. 1 erster Satz in Verbindung mit Abs. 5 und § 15h Abs. 11 und den dafür sonst geltenden gesetzlichen oder vertraglichen Bestimmungen rechtsgültig beendet werden kann.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12099219","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
@@ -529,6 +529,15 @@ Sonderbestimmungen für Heimarbeiterinnen
 
 § 38c. In Arbeitsstätten, die vor Inkrafttreten dieses Bundesgesetzes errichtet wurden und die über keine Ruhemöglichkeiten im Sinne des § 8a verfügen, sind solche Ruhemöglichkeiten bis spätestens 1. Jänner 1996 herzustellen.
 
+## § 38d
+<!-- {"label":"§ 38d","id":"NOR40022222","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+
+**Übergangsbestimmungen (Option) für Geburten nach dem 30. Juni 2000, jedoch vor dem 1. Jänner 2002**
+§ 38d. (1) Mütter, deren Kinder nach dem 30. Juni 2000, jedoch vor dem Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 103/2001 geboren wurden, können, wenn sich entweder Mutter oder Vater am Tag der Kundmachung in Karenz befindet oder einen Teil der Karenz aufgeschoben haben, binnen drei Monaten ab Kundmachung ihrem Dienstgeber bekannt geben, ob sie Karenz bis zum Ablauf des zweiten Lebensjahres des Kindes nach den Bestimmungen dieses Bundesgesetzes in der Fassung BGBl. I Nr. 103/2001 in Anspruch nehmen.
+(2) Mütter, deren Kinder nach dem 30. Juni 2000, jedoch vor dem 1. Jänner 2002 geboren wurden, können ab 1. Jänner 2002 eine Beschäftigung im Sinne des § 15e Abs. 2 und 3 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 103/2001 vereinbaren.
+(3) Vor dem 1. Jänner 2002 vereinbarte Teilzeitbeschäftigungen nach den Bestimmungen dieses Bundesgesetzes in der Fassung BGBl. I Nr. 153/1999 bleiben aufrecht, soweit Dienstgeber und Dienstnehmerin nicht anderes vereinbaren.
+(4) Vor dem 1. Jänner 2002 bescheidmäßig festgelegte Teilzeitbeschäftigungen nach den Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 153/1999 bleiben aufrecht, soweit nicht auf Antrag der Beamtin durch Bescheid eine Abänderung verfügt wird.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40022387","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
@@ -547,7 +556,7 @@ Sonderbestimmungen für Heimarbeiterinnen
 (5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12117717","since":"1999-08-18","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 40","id":"NOR40022223","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 § 40. (1) Die §§ 3 Abs. 4, 6 und 7, 4 Abs. 2 Z 2, 4, 9 und 10, 4 Abs. 5 und 6, 5 Abs. 1 und 5, 8, 10 Abs. 4 und 6, 10a, 11, 12, 14 Abs. 1 und 4, 15 Abs. 2, 15c Abs. 2 bis 6, 15d Abs. 1, 19, 21, 22, 23 Abs. 2, 24, 25, 27, 29 Abs. 1, 35, 36, 37 Abs. 1, 39 Abs. 1 Z 4 lit. c und 38a sowie der Entfall der §§ 26 und 28, in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 36 und die Bezeichnung des früheren § 39 Abs. 6 als § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -567,3 +576,8 @@ Sonderbestimmungen für Heimarbeiterinnen
 (8) § 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 tritt mit 1. Juli 1998 in Kraft.
 (9) § 19 Abs. 1 und 2 zweiter Satz und § 40 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/1999 tritt mit 1. Juni 1999 in Kraft.
 (10) § 3 Abs. 8, § 11, §13, §§15 bis 15i, § 16, § 20 Abs. 2 bis 2b, § 23 Abs. 1 bis 2d, 3, 4, 7 bis 9, § 25, § 35 Abs. 3 und § 38b Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/1999 treten mit 1. Jänner 2000 in Kraft.
+(11) § 2a Abs. 2, § 4 Abs. 2, § 4a Abs. 2, § 5 Abs. 3, § 36 und § 39 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. August 2001 in Kraft. Gleichzeitig treten außer Kraft:
+- 1. das Gesetz vom 28. Juli 1919, StGBl. Nr. 406, über die Beschäftigung von jugendlichen und weiblichen Arbeitern, dann über die Arbeitszeit und die Sonntagsruhe beim Bergbau (Bergarbeitergesetz);
+- 2. das Bundesgesetz über das Verbot der Verwendung von Frauen zu Untertagearbeiten beim Bergbau, BGBl. Nr. 70/1937.
+(12) § 37 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
+(11) (Anm.: richtig: (13))§ 10, §§ 15 bis 15j, 20 Abs. 2a und 2b, 23 und § 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft und gelten, soweit § 38d nicht anderes bestimmt, für Mütter, deren Kinder nach dem 31. Dezember 2001 geboren werden.
