@@ -229,10 +229,10 @@ Aufzeichnungen
 (4) § 16 sowie die Abs. 1 bis 3 gelten auch für die Lohnveredlung für den Eigenbedarf.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12139742","since":"1996-08-21"} -->
+<!-- {"label":"§ 18","id":"NOR12140426","since":"1996-12-31","amended_by":"BGBl. Nr. 793/1996"} -->
 
 Gebühren
-§ 18. (1) Für die Tätigkeit der Behörde ist eine Gebühr nach Maßgabe eines Tarifs zu entrichten, den der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen kostendeckend festzusetzen hat. Die Gebühr ist eine Einnahme des Bundes.
+§ 18. (1) Für die Tätigkeit der Behörde ist eine Gebühr nach Maßgabe eines Tarifs zu entrichten, den der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen kostendeckend festzusetzen hat. In dieser Verordnung ist jener Gebührenanteil festzulegen, der bei der Behörde verbleibt, welche diese Tätigkeit durchgeführt hat.
 (2) Anläßlich der Überwachung (§ 16) ist - abgesehen von etwaigen Straffolgen - eine Gebühr gemäß Abs. 1 nur dann zu entrichten, wenn Zuwiderhandlungen gegen Bestimmungen dieses Bundesgesetzes festgestellt wurden.
 (3) Wenn Gebühren nicht ohne weiteres entrichtet werden, sind sie mit Bescheid vorzuschreiben.
 
