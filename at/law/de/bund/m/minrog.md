@@ -13,7 +13,7 @@ language_status: "official"
 # Mineralrohstoffgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12091315","since":"1999-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40026388","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **I. Hauptstück**
 **Allgemeine Bestimmungen**
@@ -41,10 +41,13 @@ language_status: "official"
 - 20. „Bergbauberechtigter” der Aufsuchungsberechtigte, der Gewinnungsberechtigte, der Schurfberechtigte, der Bergwerksberechtigte und der Speicherberechtigte;
 - 21. „Fremdunternehmer” ein Unternehmer, der eine Tätigkeit oder einzelne Tätigkeiten der im § 2 Abs. 1 genannten Art im Auftrag des Bergbauberechtigten durchführt;
 - 22. „Lockergestein” ein durch geologische Vorgänge gebildetes, unverfestigtes, körniges oder bindiges natürliches Gemenge aus Mineralien und/oder Gesteinsbruchstücken (zB Schotter, Kiese, Sande, Tone) sowie verlassene Halden aus der Gewinnung von Lockergestein;
-- 23. „Festgestein” ein durch geologische Vorgänge gebildetes natürliches Mineralgemenge, das eine derartige Bindung aufweist, daß es nur durch Spreng-, Schrämm- oder Reißarbeit abgebaut werden kann, sowie verlassene Halden aus der Gewinnung von Festgestein.
+- 23. „Festgestein” ein durch geologische Vorgänge gebildetes natürliches Mineralgemenge, das eine derartige Bindung aufweist, daß es nur durch Spreng-, Schrämm- oder Reißarbeit abgebaut werden kann, sowie verlassene Halden aus der Gewinnung von Festgestein;
+- 24. „Bergbaubetrieb” jede selbständige organisatorische Einheit, innerhalb der ein Bergbauberechtigter unter Zuhilfenahme von technischen und immateriellen Mitteln bergbauliche Aufgaben fortgesetzt verfolgt. Der Bereich eines Bergbaubetriebes kann sich auch über den politischen Bezirk oder ein Bundesland hinaus erstrecken.
+- 25. „selbständige Betriebsabteilung” jede selbständige organisatorische Einheit innerhalb eines Bergbaubetriebes;
+- 26. „Betriebsstätte” eine Gewinnungsstätte, eine Gewinnungsstation, eine Aufbereitungsanlage, eine Speicherstation, eine Werkstätte u. dgl.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12091316","since":"1999-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40026389","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Anwendungsbereich**
 § 2. (1) Dieses Bundesgesetz gilt
@@ -58,19 +61,19 @@ language_status: "official"
 - 3. des Suchens und Erforschens von geologischen Strukturen, die sich zur Aufnahme von einzubringenden Stoffen eignen,
 - 4. des Einbringens der Stoffe in die geologischen Strukturen und des Lagerns in diesen sowie
 - 5. der Benützung von Grubenbauen eines stillgelegten Bergwerks zu anderen Zwecken als dem Gewinnen mineralischer Rohstoffe.
-(3) Für die bergbautechnischen Aspekte des Suchens und Erforschens von Vorkommen geothermischer Energie sowie des Gewinnens der Erdwärme, soweit hiezu Stollen, Schächte oder mehr als 300 m tiefe Bohrlöcher benützt werden, des Untersuchens des Untergrundes auf Eignung zum Lagern von Materialien in unterirdischen Hohlräumen, bei deren Herstellung und Benützung, des Suchens von geologischen Strukturen, die sich zur Aufnahme von einzubringenden Stoffen eignen, des Erforschens von in Betracht kommenden Strukturen, des Einbringens der Stoffe in die geologischen Strukturen und des Lagerns in diesen gelten - mit der Maßgabe des Abs. 4 - der I. Abschnitt des VI. Hauptstücks, die §§ 108 bis 110, der I. und IV. bis VIII. Abschnitt des VII. Hauptstücks, der I., IV. und V. Abschnitt des VIII. Hauptstücks, das IX., X. und XV. Hauptstück dieses Bundesgesetzes. Für die bergbautechnischen Aspekte der Benützung von Grubenbauen eines stillgelegten Bergwerks zu anderen Zwecken als dem Gewinnen mineralischer Rohstoffe gelten - mit der Maßgabe des Abs. 4 - die §§ 97 und 108 bis 110, der IV. bis VIII. Abschnitt des VII. Hauptstücks, der I., IV. und V. Abschnitt des VIII. Hauptstücks, das IX., X. und XV. Hauptstück dieses Bundesgesetzes.
-(4) Natürliche oder juristische Personen oder Personengesellschaften des Handelsrechtes, die Vorkommen geothermischer Energie suchen und erforschen, Erdwärme gewinnen, den Untergrund auf Eignung zum Lagern von Materialien in unterirdischen Hohlräumen untersuchen, solche herstellen und benützen, weiters natürliche oder juristische Personen oder Personengesellschaften des Handelsrechtes, die geologische Strukturen suchen und erforschen, Stoffe in sie einbringen und darin lagern, weiters natürliche oder juristische Personen oder Personengesellschaften des Handelsrechtes, die Grubenbaue eines stillgelegten Bergwerks zu anderen Zwecken als dem Gewinnen mineralischer Rohstoffe benützen, sind hinsichtlich dieser Tätigkeiten einem Bergbauberechtigten gleichgestellt.
+(3) Für die bergbautechnischen Aspekte der im Abs. 2 Z 1 bis 4 angeführten Tätigkeiten gelten mit der Maßgabe des Abs. 4 der I. Abschnitt des VI. Hauptstückes, das VII. Hauptstück, der I., IV. und V. Abschnitt des VIII. Hauptstückes, das IX., X. und XV. Hauptstück und die §§ 187 bis 187e dieses Bundesgesetzes sowie die Bestimmungen der in den §§ 195 Abs. 1 Z 1, 4 und 7 und 196 Abs. 1 Z 7 und 8 dieses Bundesgesetzes angeführten Bergpolizeiverordnungen sinngemäß. Für die bergbautechnischen Aspekte der in Abs. 2 Z 5 angeführten Tätigkeiten gelten mit der Maßgabe des Abs. 4 das VII. Hauptstück, der I., IV. und V. Abschnitt des VIII. Hauptstückes, das IX., X. und XV. Hauptstück und die §§ 187 bis 187e dieses Bundesgesetzes sowie die Bestimmungen der in den §§ 195 Abs. 1 Z 1, 4, 6 und 7 und 196 Abs. 1 Z 7 und 8 dieses Bundesgesetzes angeführten Bergpolizeiverordnungen sinngemäß.
+(4) Natürliche oder juristische Personen oder Personengesellschaften des Handelsrechts, die eine der in Abs. 2 angeführten Tätigkeiten ausüben, sind hinsichtlich dieser Tätigkeit einem Bergbauberechtigten gleichgestellt.
 (5) Für Tätigkeiten der im Abs. 1 genannten Art, die ausschließlich wissenschaftlichen Zwecken dienen, sowie für das Sammeln von Mineralien gilt dieses Bundesgesetz nicht. Bergbauberechtigungen sind jedoch zu beachten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12091317","since":"1999-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40026390","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-Bergfreie mineralische Rohstoffe
+**Bergfreie mineralische Rohstoffe**
 § 3. (1) Bergfreie mineralische Rohstoffe sind:
 - 1. alle mineralischen Rohstoffe, aus denen Eisen, Mangan, Chrom, Molybdän, Wolfram, Vanadium, Titan, Zirkon, Kobalt, Nickel, Kupfer, Silber, Gold, Platin und Platinmetalle, Zink, Quecksilber, Blei, Zinn, Wismut, Antimon, Arsen, Schwefel, Aluminium, Beryllium, Lithium, Seltene Erden oder Verbindungen dieser Elemente technisch gewinnbar sind, soweit sie nicht nachstehend oder in den folgenden Paragraphen angeführt sind;
 - 2. Gips, Anhydrit, Schwerspat, Flußspat, Graphit, Talk, Kaolin und Leukophyllit;
 - 3. alle Arten von Kohle und Ölschiefer;
-- 4. Magnesit, Kalkstein (mit einem CaCO3-Anteil von gleich oder größer als 95%) und Diabas (basaltische Gesteine), soweit diese als Festgesteine vorliegen, Quarzsand (SiO2-Anteil von gleich oder größer als 80%) und Illitton und andere Blähtone, soweit diese als Lockergesteine vorliegen.
+- 4. Magnesit, Kalkstein (mit einem CaCO3-Anteil von gleich oder größer als 95%) und Diabas (basaltische Gesteine), soweit diese als Festgesteine vorliegen, Quarzsand (SiO2-Anteil von gleich oder größer als 80%) und Tone, soweit diese als Lockergesteine vorliegen.
 (2) Das Eigentumsrecht an Grund und Boden erstreckt sich nicht auf die im Abs. 1 Z 1 bis 3 angeführten bergfreien mineralischen Rohstoffe. Die bergfreien mineralischen Rohstoffe gehen mit der Aneignung in das Eigentum des hiezu Berechtigten über.
 
 ## § 4
@@ -230,10 +233,10 @@ zu enthalten hat.
 § 24. Ein Grubenmaß ist ein nach der Tiefe nicht beschränkter Raum, dessen Schnittfigur im Projektionsniveau des Systems der Landesvermessung ein ebenes Rechteck mit einem Flächeninhalt von 48 000 m2 ist. Die kurzen Seiten des Rechtecks dürfen 120 m nicht unterschreiten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12091339","since":"1999-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40026391","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 25. (1) Bergwerksberechtigungen für Grubenmaße sind von der Behörde natürlichen oder juristischen Personen oder Personengesellschaften des Handelsrechtes auf Ansuchen zu verleihen, wenn
-- 1. das erschlossene natürliche Vorkommen bergfreier mineralischer Rohstoffe oder die solche enthaltende erschlossene verlassene Halde, falls aber nur ein Teil davon erschlossen worden ist, dieser auf Grund von genehmigten Erschließungs- und Untersuchungsarbeiten (Schurfarbeiten) als abbauwürdig (Abs. 4) angesehen werden kann,
+- 1. das erschlossene natürliche Vorkommen bergfreier mineralischer Rohstoffe oder die solche enthaltende erschlossene verlassene Halde, falls aber nur ein Teil davon erschlossen worden ist, dieser als abbauwürdig (Abs. 4) angesehen werden kann,
 - 2. der Verleihungswerber glaubhaft gemacht hat, daß er über die bis zur Aufnahme eines planmäßigen und systematischen Abbaues voraussichtlich erforderlichen technischen und finanziellen Mittel verfügt, und
 - 3. Bergwerksberechtigungen sowie vor dem Einlangen des Verleihungsgesuches bei der Behörde erworbene Schurfberechtigungen der Verleihung nicht entgegenstehen und durch die Ausübung der begehrten Bergwerksberechtigungen die Gewinnungs- oder Speichertätigkeit anderer nicht verhindert oder erheblich erschwert wird, es sei denn, diese stimmen der Verleihung zu.
 (2) Auf öffentliche Interessen, besonders auf solche des Naturschutzes, der Raumordnung, des Fremdenverkehrs, des Umweltschutzes, der Wasserwirtschaft, des Eisenbahn- und Straßenverkehrs sowie der Landesverteidigung, ist dabei Bedacht zu nehmen.
@@ -253,7 +256,7 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 (3) Mehrere Grubenmaße, auf die sich nach Abs. 1 oder 2 verliehene Bergwerksberechtigungen beziehen, bilden, wenn sie aneinandergrenzen, mit allfälligen angrenzenden Überscharen ein Grubenfeld. Ein solches wird auch von einem Grubenmaß und einer oder mehreren angrenzenden Überscharen gebildet.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12091341","since":"1999-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40026392","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 27. (1) Das Verleihungsgesuch hat zu enthalten:
 - 1. Vor- und Familiennamen, Beruf und Anschrift des Verleihungswerbers, bei einer juristischen Person oder einer Personengesellschaft des Handelsrechtes Namen und Sitz,
@@ -268,7 +271,7 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 - 10. die eigenhändige Unterschrift des Verleihungswerbers oder seines durch schriftliche Vollmacht ausgewiesenen Bevollmächtigten, bei juristischen Personen des vertretungsbefugten Organs oder dessen Bevollmächtigten.
 (2) Wird das Verleihungsgesuch von mehreren Verleihungswerbern eingebracht, so gilt der Abs. 1 Z 1 und 10 für jeden einzelnen Verleihungswerber. Im Verleihungsgesuch ist auch anzugeben, wie groß die Anteile der einzelnen Verleihungswerber sind.
 (3) Ist das begehrte Grubenmaß oder Grubenfeld als Reservefeld vorgesehen, so können die nach Abs. 1 Z 4 und 5 erforderlichen Angaben entfallen.
-(4) Dem Verleihungsgesuch sind drei Abschriften von diesem anzuschließen, ferner die Vermessungsprotokolle und Berechnungen, eine von einem Ingenieurkonsulenten für Markscheidewesen oder einem verantwortlichen Markscheider angefertigte Lagerungskarte in vierfacher Ausfertigung, etwaige Untersuchungsbefunde und Gutachten samt drei Abschriften davon sowie Unterlagen zur Glaubhaftmachung des Verfügens über die voraussichtlich erforderlichen technischen und finanziellen Mittel (Abs. 1 Z 5), Unterlagen zum Nachweis der Überlassung des Gewinnens der im § 3 Abs. 1 Z 4 angeführten bergfreien mineralischen Rohstoffen auf den nicht dem Verleihungswerber gehörenden Grundstücken, etwaige Zustimmungserklärungen, die Vollmacht eines allfälligen Bevollmächtigten des Verleihungswerbers sowie ein den letzten Stand wiedergebender Firmenbuchauszug, wenn der Verleihungswerber im Firmenbuch eingetragen ist.
+(4) Dem Verleihungsgesuch sind drei Abschriften von diesem anzuschließen, ferner die Vermessungsprotokolle und Berechnungen, eine von einem Ingenieurkonsulenten für Markscheidewesen oder Vermessungswesen, einem verantwortlichen Markscheider oder einem Technischen Büro für Markscheidewesen oder für Vermessungswesen angefertigte Lagerungskarte in vierfacher Ausfertigung, etwaige Untersuchungsbefunde und Gutachten samt drei Abschriften davon sowie Unterlagen zur Glaubhaftmachung des Verfügens über die voraussichtlich erforderlichen technischen und finanziellen Mittel (Abs. 1 Z 5), Unterlagen zum Nachweis der Überlassung des Gewinnens der im § 3 Abs. 1 Z 4 angeführten bergfreien mineralischen Rohstoffen auf den nicht dem Verleihungswerber gehörenden Grundstücken, etwaige Zustimmungserklärungen, die Vollmacht eines allfälligen Bevollmächtigten des Verleihungswerbers sowie ein den letzten Stand wiedergebender Firmenbuchauszug, wenn der Verleihungswerber im Firmenbuch eingetragen ist.
 (5) Entspricht das Verleihungsgesuch nicht dem Abs. 1 Z 2, 3 oder 7, hat es die Behörde zurückzuweisen. Sind andere Bestimmungen des Abs. 1, der Abs. 2 oder der Abs. 4 nicht eingehalten worden, hat sie dem Verleihungswerber eine angemessene Frist zu setzen, innerhalb der dieser den nicht eingehaltenen Bestimmungen noch entsprechen kann. Bei fruchtlosem Ablauf der Frist hat die Behörde das Verleihungsgesuch zurückzuweisen.
 
 ## § 28
@@ -300,22 +303,26 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 § 32. Deckt sich das in einem Verleihungsgesuch angegebene Grubenmaß oder Grubenfeld ganz oder teilweise mit dem in einem anderen Verleihungsgesuch angeführten Grubenmaß oder Grubenfeld, so ist über die Ansuchen um Verleihung der Bergwerksberechtigungen in der Reihenfolge des Einlangens der Verleihungsgesuche bei der Behörde zu entscheiden. Sind diese aber am selben Tage eingelangt, so sind die Bergwerksberechtigungen für die sich ganz deckenden Grubenmaße mangels Einigung den Verleihungswerbern gemeinsam zu verleihen. Im Fall einer teilweisen Überdeckung hat die Behörde nach billigem Ermessen eine Umlagerung der Grubenmaße vorzunehmen, wenn ein Versuch der Einigung zwischen den Verleihungswerbern erfolglos geblieben ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12091347","since":"1999-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40026393","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Überscharen**
-§ 33. Eine Überschar ist ein von Grubenmaßen ganz oder weitgehend umgebener, nach der Tiefe nicht beschränkter Raum, in dem ein Grubenmaß nicht Platz findet. Als Überschar gilt auch ein Raum, der ganz oder weitgehend von Grubenmaßen und Überscharen oder nur von Überscharen umgeben ist, wenn in ihm aus Platzmangel kein Grubenmaß gelagert werden kann.
+§ 33. Eine Überschar ist ein nach der Tiefe nicht beschränkter Raum, der
+- 1. ein Vorkommen der im § 3 Abs. 1 Z 4 angeführten bergfreien mineralischen Rohstoffe enthält oder
+- 2. an ein Grubenmaß angrenzt oder
+- 3. ganz oder teilweise von Grubenmaßen und Überscharen oder
+- 4. nur von Überscharen umgeben ist, sofern in den in Z 2 und 3 genannten Fällen aus Platzmangel kein Grubenmaß gelagert werden kann.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12091348","since":"1999-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40026394","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-§ 34. (1) Eine Bergwerksberechtigung für eine Überschar ist von der Behörde natürlichen oder juristischen Personen oder Personengesellschaften des Handelsrechtes, die Bergwerksberechtigte für die angrenzenden Grubenmaße oder Überscharen sind, auf Ansuchen zu verleihen, wenn
+§ 34. (1) Eine Bergwerksberechtigung für eine Überschar ist von der Behörde natürlichen oder juristischen Personen oder Personengesellschaften des Handelsrechtes, die Bergwerksberechtigte für die angrenzenden Grubenmaße oder Überscharen sind, oder wenn es sich um die in § 3 Abs. 1 Z 4 angeführten bergfreien mineralischen Rohstoffe handelt, auf Ansuchen zu verleihen, wenn
 - 1. nach den geologisch-lagerstättenkundlichen Verhältnissen anzunehmen ist, daß sich ein erschlossenes natürliches Vorkommen bergfreier mineralischer Rohstoffe oder eine solche enthaltende erschlossene verlassene Halde von den angrenzenden Grubenmaßen oder Überscharen aus in die begehrte Überschar fortsetzt oder sich ein erschlossenes natürliches Vorkommen bergfreier mineralischer Rohstoffe oder eine solche enthaltende erschlossene verlassene Halde innerhalb der begehrten Überschar befindet, und
 - 2. Bergwerksberechtigungen der Verleihung nicht entgegenstehen und durch die Ausübung der begehrten Bergwerksberechtigung die Gewinnungs- oder Speichertätigkeit anderer nicht verhindert oder erheblich erschwert wird, es sei denn, diese stimmen der Verleihung zu.
 (2) Würde durch die Ausübung der begehrten Bergwerksberechtigung die Gewinnungs- oder Speichertätigkeit anderer verhindert oder erheblich erschwert werden und stimmen diese der Verleihung nicht zu, so hat die Behörde zu prüfen, ob die begehrte Bergwerksberechtigung bei Festsetzung von Bedingungen und Auflagen verliehen werden kann.
 (3) Auf öffentliche Interessen, besonders auf solche des Naturschutzes, der Raumordnung, des Fremdenverkehrs, des Umweltschutzes, der Wasserwirtschaft, des Eisenbahn- und Straßenverkehrs sowie der Landesverteidigung, ist bei der Verleihung Bedacht zu nehmen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12091349","since":"1999-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40026395","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 35. (1) Das Verleihungsgesuch hat zu enthalten:
 - 1. Vor- und Familiennamen, Beruf und Anschrift des Verleihungswerbers, bei einer juristischen Person oder einer Personengesellschaft des Handelsrechtes Namen und Sitz,
@@ -325,10 +332,19 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 - 5. die Lage der Eckpunkte der Schnittfigur der begehrten Überschar im Projektionsniveau des Systems der Landesvermessung in Koordinaten dieses Systems in Metern auf zwei Dezimalstellen sowie den Flächeninhalt der Schnittfigur in Quadratmetern,
 - 6. die Nummern der Grundstücke, auf denen die begehrte Überschar zu liegen kommt, die Katastral- und Ortsgemeinde sowie den politischen Bezirk, wo sich die Grundstücke befinden, die Einlagezahlen des Grundbuches, die Namen und Anschriften der Grundeigentümer sowie deren Eigentumsanteile,
 - 7. Angaben über die Gewinnungsberechtigungen und Speicherbewilligungen im Verleihungsgebiet sowie die Namen und Anschriften der Berechtigten,
-- 8. die Bergbuchseinlage, der die begehrte Bergwerksberechtigung zugeschrieben werden soll,
+- 8. sofern es sich nicht um die im § 3 Abs. 1 Z 4 angeführten bergfreien mineralischen Rohstoffe handelt, die Bergbuchseinlage, der die begehrte Bergwerksberechtigung zugeschrieben werden soll,
 - 9. die eigenhändige Unterschrift des Verleihungswerbers oder seines durch schriftliche Vollmacht ausgewiesenen Bevollmächtigten, bei juristischen Personen des vertretungsbefugten Organs oder dessen Bevollmächtigten.
 (2) Wird das Verleihungsgesuch von mehreren Verleihungswerbern eingebracht, so gilt der Abs. 1 Z 1 und 9 für jeden einzelnen Verleihungswerber. Im Verleihungsgesuch ist auch anzugeben, wie groß die Anteile der einzelnen Verleihungswerber sind.
-(3) Dem Verleihungsgesuch sind drei Abschriften von diesem anzuschließen, ferner etwaige Vermessungsprotokolle und Berechnungen, eine von einem Ingenieurkonsulenten für Markscheidewesen oder einem verantwortlichen Markscheider angefertigte Lagerungskarte in vierfacher Ausfertigung, etwaige Untersuchungsbefunde und Gutachten samt drei Abschriften davon, allfällige Zustimmungserklärungen, ein Bergbuchsauszug letzten Standes betreffend die Bergbuchseinlage, der die begehrte Überschar zugeschrieben werden soll, die Vollmacht eines allfälligen Bevollmächtigten des Verleihungswerbers und ein den letzten Stand wiedergebender Firmenbuchauszug, wenn der Verleihungswerber im Firmenbuch eingetragen ist.
+(3) Dem Verleihungsgesuch sind anzuschließen:
+- 1. drei Abschriften des Verleihungsgesuches,
+- 2. etwaige Vermessungsprotokolle und Berechnungen,
+- 3. eine von einem Ingenieurkonsulenten für Markscheidewesen oder Vermessungswesen, einem verantwortlichen Markscheider oder einem Technischen Büro für Markscheidewesen oder für Vermessungswesen angefertigte Lagerungskarte in vierfacher Ausfertigung,
+- 4. etwaige Untersuchungsbefunde und Gutachten samt drei Abschriften davon,
+- 5. allfällige Zustimmungserklärungen,
+- 6. ein Bergbuchsauszug letzten Standes betreffend die Bergbuchseinlage, der die begehrte Überschar zugeschrieben werden soll, sofern es sich nicht um einen im § 3 Abs. 1 Z 4 angeführten bergfreien mineralischen Rohstoff handelt,
+- 7. die Vollmacht eines allfälligen Bevollmächtigten des Verleihungswerbers,
+- 8. ein den letzten Stand wiedergebender Firmenbuchauszug, wenn der Verleihungswerber im Firmenbuch eingetragen ist,
+- 9. sofern es sich um einen in § 3 Abs. 1 Z 4 angeführten bergfreien mineralischen Rohstoff handelt und der Verleihungswerber nicht Eigentümer der von der begehrten Überschar erfassten Grundstücke ist, Unterlagen zum Nachweis der Überlassung des Gewinnens der im § 3 Abs. 1 Z 4 angeführten bergfreien mineralischen Rohstoffe und ein den letzten Stand wiedergebender Grundbuchsauszug.
 (4) Entspricht das Verleihungsgesuch nicht dem Abs. 1 Z 2, 3 oder 5, so hat es die Behörde zurückzuweisen. Sind andere Bestimmungen des Abs. 1, der Abs. 2 oder der Abs. 3 nicht eingehalten worden, so hat sie dem Verleihungswerber eine angemessene Frist zu setzen, innerhalb der dieser den nicht eingehaltenen Bestimmungen noch entsprechen kann. Bei fruchtlosem Ablauf der Frist hat die Behörde das Verleihungsgesuch zurückzuweisen.
 
 ## § 36
@@ -349,9 +365,9 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 § 38. Vor Verleihung der Bergwerksberechtigung sind die Geologische Bundesanstalt und, soweit hiedurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12091353","since":"1999-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40026396","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-§ 39. Deckt sich die in einem Verleihungsgesuch angegebene Überschar ganz oder teilweise mit der in einem anderen Verleihungsgesuch angeführten Überschar, so ist über die Ansuchen um Verleihung der Bergwerksberechtigung in der Reihenfolge des Einlangens der Verleihungsgesuche bei der Behörde zu entscheiden. Sind diese aber am selben Tage eingelangt, so ist demjenigen die Bergwerksberechtigung für die Überschar zu verleihen, dessen Grubenmaße und Überscharen diese auf eine größere Länge umschließen.
+§ 39. Deckt sich die in einem Verleihungsgesuch angegebene Überschar ganz oder teilweise mit der in einem anderen Verleihungsgesuch angeführten Überschar, so ist über die Ansuchen um Verleihung der Bergwerksberechtigung in der Reihenfolge des Einlangens der Verleihungsgesuche bei der Behörde zu entscheiden. Sind diese aber am selben Tage eingelangt, so ist demjenigen die Bergwerksberechtigung für die Überschar zu verleihen, dessen Grubenmaße und Überscharen an diese auf einer größeren Länge angrenzen. Deckt sich in den Fällen des § 3 Abs. 1 Z 4 die in einem Verleihungsgesuch angegebene Überschar ganz oder teilweise mit dem in einem anderen Verleihungsgesuch angeführten Grubenmaß oder Grubenfeld oder mit der in einem anderen Verleihungsgesuch angeführten Überschar, hat die Behörde nach billigem Ermessen eine Umlagerung der Überschar vorzunehmen, wenn ein Versuch der Einigung zwischen den Verleihungswerbern erfolglos geblieben ist.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12091354","since":"1999-01-01"} -->
@@ -542,6 +558,12 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 § 67. (1) Ist die entzogene Bergwerksberechtigung nicht mit Hypotheken belastet oder ist ein Zwangsversteigerungsverfahren nicht eingeleitet worden oder hat dieses zu keinem Ergebnis geführt, so hat die Behörde bei Bestehen eines öffentlichen Interesses am Gewinnen der im Grubenmaß oder in der Überschar noch vorhandenen bergfreien mineralischen Rohstoffe binnen zwei Monaten nach Verständigung durch das Bergbuchsgericht namens des Bundes einen Antrag auf Zwangsversteigerung der Bergwerksberechtigung zu stellen. Für das Zwangsversteigerungsverfahren gilt der § 57 mit der Maßgabe, daß dem Bund, vertreten durch die Behörde, die Stellung eines betreibenden Gläubigers zukommt und bei der Meistbotverteilung aus der Verteilungsmasse zuerst alle fälligen Forderungen des Bundes gegen den Bergwerksberechtigten auf Ersatz von Kosten des Entziehungsverfahrens zu berichtigen sind.
 (2) Hat das nach Abs. 1 eingeleitete Zwangsversteigerungsverfahren zu keinem Ergebnis geführt oder ist von der Behörde kein Antrag auf Zwangsversteigerung gestellt worden, so ist der Bergwerksberechtigte aufzufordern, der Behörde binnen zwei Monaten über die von ihm durchzuführenden Abschlußarbeiten einen Abschlußbetriebsplan, ferner eine Bergbauchronik und die im § 54 Abs. 2 angeführten Verzeichnisse in dreifacher Ausfertigung vorzulegen, es sei denn, daß die auf Grund der entzogenen Bergwerksberechtigung ausgeübten Tätigkeiten schon früher eingestellt worden sind. Außerdem sind die im § 54 Abs. 2 verlangten Angaben zu machen. Die §§ 58 bis 65 gelten sinngemäß.
 
+## § 67a
+<!-- {"label":"§ 67a","id":"NOR40026397","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+
+**Ausnahme für bestimmte bergfreie mineralische Rohstoffe**
+§ 67a. Die §§ 40 bis 51, 52 Abs. 3 und 4, 55 bis 57, 62, 66 und 67 Abs. 1 gelten nicht für die im § 3 Abs. 1 Z 4 angeführten bergfreien mineralischen Rohstoffe.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12091382","since":"1999-01-01"} -->
 
@@ -553,11 +575,11 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 (2) Die Ausübung der Rechte nach Abs. 1 wird hinsichtlich des Steinsalzes und aller anderen mit diesem vorkommenden Salze einschließlich des Rechtes zur Aneignung dieser mineralischen Rohstoffe der Österreichischen Salinen Aktiengesellschaft, einem Unternehmen mit eigener Rechtspersönlichkeit innerhalb des Konzerns dieser Gesellschaft oder deren Gesamtrechtsnachfolger überlassen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12091383","since":"1999-01-01"} -->
+<!-- {"label":"§ 69","id":"NOR40026398","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Überlassung der Rechte**
 § 69. (1) Der Bund kann die Ausübung der Rechte nach § 68 einschließlich des Rechtes zur Aneignung dieser mineralischen Rohstoffe in von ihm zu bestimmenden Gebieten (Aufsuchungsgebieten) natürlichen oder juristischen Personen oder Personengesellschaften des Handelsrechtes, die über die notwendigen technischen und finanziellen Mittel zur Eröffnung und Führung eines Bergbaus verfügen, gegen ein angemessenes Entgelt überlassen. Für die Dauer der Überlassung der Ausübung der Rechte des Aufsuchens von bundeseigenen mineralischen Rohstoffen sowie der Suche und Erforschung kohlenwasserstofführender geologischer Strukturen, die zum Speichern von flüssigen oder gasförmigen Kohlenwasserstoffen verwendet werden sollen, ist ein Flächenzins zu entrichten. Für die Dauer der Überlassung der Ausübung des Rechtes des Gewinnens von bundeseigenen mineralischen Rohstoffen einschließlich des Rechtes zur Aneignung dieser mineralischen Rohstoffe sind ein Feldzins und ein Förderzins zu entrichten. Für die Ausübung des mit dem Recht des Gewinnens von Kohlenwasserstoffen verbundenen Rechtes zum Speichern von flüssigen oder gasförmigen Kohlenwasserstoffen in kohlenwasserstofführenden geologischen Strukturen oder Teilen von solchen ist ein Speicherzins zu entrichten. Der Bundesminister für wirtschaftliche Angelegenheiten hat im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung für einzelne oder alle bundeseigenen mineralischen Rohstoffe für einen bestimmten Zeitraum jedoch eine Befreiung von der Entrichtung eines Flächen-, Feld-, Förder- oder Speicherzinses vorzusehen, falls es zur Abwehr einer Störung des gesamtwirtschaftlichen Gleichgewichts oder zur Abwehr einer Beeinträchtigung der Wettbewerbslage der Bergbauberechtigten oder zur Abwehr einer Verschlechterung der Sicherung der Versorgung des Marktes mit bundeseigenen mineralischen Rohstoffen oder zur Verbesserung der Ausnutzung von Vorkommen bundeseigener mineralischer Rohstoffe oder zum Schutz anderer volkswirtschaftlich bedeutender Belange erforderlich ist.
-(2) Der Förderzins beträgt für flüssige Kohlenwasserstoffe 20% und für gasförmige Kohlenwasserstoffe 15% des Wertes, der sich bei Zugrundelegung des durchschnittlichen jährlichen Importwertes loco Grenze pro Tonne Rohöl (für flüssige Kohlenwasserstoffe) und pro TJ Erdgas (für gasförmige Kohlenwasserstoffe) im Kalenderjahr der Förderung, errechnet auf Grund der Einfuhrstatistik des Österreichischen Statistischen Zentralamtes, ergibt. Dieser durchschnittliche Importwert pro Einheit ist durch Teilung des im Jahr ausgewiesenen Gesamtimportwertes loco Grenze durch die ausgewiesene Jahresgesamtimportmenge zu errechnen. Ist in einem Kalenderjahr kein Import erfolgt, so ist der auf Grund der deutschen Einfuhrstatistik für die Bundesrepublik Deutschland errechnete durchschnittliche jährliche Importwert loco deutsche Grenze pro Tonne Rohöl (pro TJ Erdgas) der Berechnung zugrunde zu legen, wobei für die Fördermengen der einzelnen Monate die Deutsche Mark nach dem Wiener Devisenmittelkurs am Letzten des jeweiligen Fördermonates in Schilling umzurechnen ist.
+(2) Der Förderzins beträgt für flüssige Kohlenwasserstoffe 20% und für gasförmige Kohlenwasserstoffe 15% des Wertes, der sich bei Zugrundelegung des durchschnittlichen jährlichen Importwertes loco Grenze pro Tonne Rohöl (für flüssige Kohlenwasserstoffe) und pro TJ Erdgas (für gasförmige Kohlenwasserstoffe) im Kalenderjahr der Förderung, errechnet auf Grund der Einfuhrstatistik der Statistik Österreich, ergibt. Dieser durchschnittliche Importwert pro Einheit ist durch Teilung des im Jahr ausgewiesenen Gesamtimportwertes loco Grenze durch die ausgewiesene Jahresgesamtimportmenge zu errechnen. Ist in einem Kalenderjahr kein Import erfolgt, so ist der auf Grund der deutschen Einfuhrstatistik für die Bundesrepublik Deutschland errechnete durchschnittliche jährliche Importwert loco deutsche Grenze pro Tonne Rohöl (pro TJ Erdgas) der Berechnung zugrunde zu legen.
 (3) Förderzinspflichtig bei flüssigen Kohlenwasserstoffen ist der Teil der gesamten geförderten Menge an Rohöl, der Dritten überlassen, gespeichert, gelagert, verarbeitet oder sonstwie verwertet wird (auch für eigene Zwecke). Förderzinspflichtig bei gasförmigen Kohlenwasserstoffen ist die gesamte geförderte Menge an Rohgas ohne das in kohlenwasserstofführende geologische Strukturen rückgeführte Gas, abzüglich der aus dem Rohgas abgeschiedenen Menge an H2S und abzüglich einer jeweils vertraglich zu bestimmenden Menge für Verluste, Meßdifferenzen und den Eigenverbrauch für Bergbauzwecke beim Kohlenwasserstoffbergbau. Die Wiederproduktion des in kohlenwasserstofführende geologische Strukturen rückgeführten inländischen Gases ist der jeweiligen gesamten geförderten Menge an Rohgas zuzuzählen. Soweit die Importstatistik für Erdgas auf einer anderen Volumsermittlung beruht als die Ermittlung der förderzinspflichtigen Menge, ist das Volumen entsprechend umzurechnen. Für Ligroin (Erdgaskondensat) ist derselbe Förderzins wie für flüssige Kohlenwasserstoffe zu entrichten, sofern die das Ligroin bildenden höheren Kohlenwasserstoffe nicht in der förderzinspflichtigen Rohgasmenge berücksichtigt sind.
 (4) Der Bundesminister für wirtschaftliche Angelegenheiten und der Bundesminister für Finanzen haben erstmals 2000 und in der Folge in Abständen von jeweils einem Jahr gemeinsam zu überprüfen, ob der Förderzins für bundeseigene mineralische Rohstoffe noch ein angemessenes Entgelt im Sinne des Abs. 1 darstellt, und, falls dies infolge Änderung der für die betreffenden Bergbauzweige maßgebenden volkswirtschaftlichen, technischen oder lagerstättenbedingten Verhältnisse nicht mehr zutrifft, hat der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung Zuschläge zum Förderzins oder Abschläge von diesem festzusetzen, sofern keine Verordnung nach Abs. 1 vorliegt. Hiebei sind Zuschläge zum Förderzins
 - 1. für flüssige Kohlenwasserstoffe
@@ -610,7 +632,7 @@ niedriger und die Abschläge vom Förderzins höher festzusetzen.
 (4) Ein Gewinnungsfeld auf Vorkommen von Kohlenwasserstoffen ist von der Behörde auf Ansuchen des Bergbauberechtigten vorzumerken, wenn die im Abs. 1 angeführten Erfordernisse vorliegen. Ist eines der Erfordernisse des Abs. 1 nicht erfüllt, hat die Behörde die Vormerkung des Gewinnungsfeldes mit Bescheid abzuweisen. Sind die Erfordernisse nach Abs. 1 gegeben, beginnen die Rechte nach § 68 Abs. 1 zwei Monate nach dem Tag des Einlangens des Ansuchens bei der Behörde. Die Behörde hat den Bergbauberechtigten von der Vormerkung schriftlich zu verständigen und ihm auf sein Verlangen einen Feststellungsbescheid über die erfolgte Vormerkung auszustellen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12091389","since":"1999-01-01"} -->
+<!-- {"label":"§ 75","id":"NOR40026399","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 75. (1) Das Ansuchen um Anerkennung (Vormerkung) des Gewinnungsfeldes hat zu enthalten:
 - 1. eine geologisch-lagerstättenkundliche Beschreibung des erschlossenen Vorkommens bundeseigener mineralischer Rohstoffe; ist nur ein Teil erschlossen worden, so eine geologisch-lagerstättenkundliche Beschreibung von diesem,
@@ -618,13 +640,17 @@ niedriger und die Abschläge vom Förderzins höher festzusetzen.
 - 3. die Lage der Eckpunkte des Vielecks in Koordinaten, die sich auf das System der Landesvermessung beziehen, in Metern auf zwei Dezimalstellen, sowie den Flächeninhalt des Vielecks in Quadratmetern,
 - 4. die Nummern der Grundstücke, auf denen das begehrte Gewinnungsfeld zu liegen kommt, die Katastral- und Ortsgemeinde sowie den politischen Bezirk, wo sich die Grundstücke befinden, die Einlagezahlen des Grundbuches, die Namen und Anschriften der Grundeigentümer, bei einem begehrten Gewinnungsfeld auf ein Vorkommen von Kohlenwasserstoffen nur die Katastral- und Ortsgemeinde sowie den politischen Bezirk,
 - 5. Angaben über die Gewinnungsberechtigungen und Speicherbewilligungen im Bereich des begehrten Gewinnungsfeldes sowie die Namen und Anschriften der Berechtigten.
-(2) Dem Ansuchen sind zwei Abschriften von diesem anzuschließen, ferner eine von einem Ingenieurkonsulenten für Markscheidewesen oder einem verantwortlichen Markscheider angefertigte Lagerungskarte - für sie gilt der § 28 sinngemäß - sowie etwaige Untersuchungsbefunde und Gutachten samt drei Abschriften davon und allfällige Zustimmungserklärungen; handelt es sich um ein Ansuchen zur Vormerkung eines Gewinnungsfeldes auf ein Vorkommen von Kohlenwasserstoffen, ist anstelle der Lagerungskarte ein von einem Ingenieurkonsulenten für Markscheidewesen oder einem verantwortlichen Markscheider angefertigter Lageplan im Maßstab einer Katastralmappe mit den Angaben nach Abs. 1 Z 3 anzuschließen.
+(2) Dem Ansuchen sind anzuschließen:
+- 1. zwei Abschriften des Ansuchens,
+- 2. eine von einem Ingenieurkonsulenten für Markscheidewesen oder Vermessungswesen, einem verantwortlichen Markscheider oder einem Technischen Büro für Markscheidewesen oder Vermessungswesen angefertigte Lagerungskarte für sie gilt der § 28 sinngemäß , wenn es sich jedoch um ein Ansuchen um Vormerkung eines Gewinnungsfeldes auf Kohlenwasserstoffe handelt, ein von einem Ingenieurkonsulenten für Markscheidewesen oder Vermessungswesen, einem verantwortlichen Markscheider oder einem Technischen Büro für Markscheidewesen oder Vermessungswesen angefertigter Lageplan, der unter Bedachtnahme auf die Darstellung im Grenz- und Grundsteuerkataster die Angaben nach Abs. 1 Z 3 zu enthalten hat,
+- 3. etwaige Untersuchungsbefunde und Gutachten samt drei Abschriften davon,
+- 4. allfällige Zustimmungserklärungen.
 (3) Entspricht das Ansuchen nicht dem Abs. 1 Z 1, 2 oder 3, hat es die Behörde zurückzuweisen. Sind andere Bestimmungen des Abs. 1 oder der Abs. 2 nicht eingehalten worden, hat sie dem Ansuchenden eine angemessene Frist zu setzen, innerhalb der dieser den nicht eingehaltenen Bestimmungen noch entsprechen kann. Bei fruchtlosem Ablauf der Frist hat die Behörde das Ansuchen zurückzuweisen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12091390","since":"1999-01-01"} -->
+<!-- {"label":"§ 76","id":"NOR40026400","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-§ 76. Parteien im Verfahren wegen Anerkennung eines Gewinnungsfeldes sind der Ansuchende, ferner, soweit sie durch die Anerkennung des Gewinnungsfeldes berührt werden, Gewinnungsberechtigte, Speicherberechtigte sowie die Eigentümer der Grundstücke, auf denen das begehrte Gewinnungsfeld zu liegen kommt, bei Erschließung eines Vorkommens von Kohlenwasserstoffen oder eines Teiles davon jedoch nur, wenn das Vorkommen oder der erschlossene Teil im oberflächennahen Bereich der Grundstücke gelegen ist.
+§ 76. Parteien im Verfahren wegen Anerkennung eines Gewinnungsfeldes sind der Ansuchende, ferner, soweit sie durch die Anerkennung des Gewinnungsfeldes berührt werden, Gewinnungsberechtigte, Speicherberechtigte sowie die Eigentümer der Grundstücke, auf denen das begehrte Gewinnungsfeld zu liegen kommt.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12091391","since":"1999-01-01"} -->
@@ -642,67 +668,70 @@ niedriger und die Abschläge vom Förderzins höher festzusetzen.
 § 79. Für die Einstellung der Gewinnung oder des Speicherns in einem Gewinnungsfeld gelten die §§ 112, 114, 115 und 117.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12091394","since":"1999-01-01"} -->
+<!-- {"label":"§ 80","id":"NOR40026401","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **V. Hauptstück**
 **Obertägiges Gewinnen grundeigener mineralischer Rohstoffe**
-**Gewinnungsbetriebsplan - Inhalt**
-§ 80. (1) Natürliche Personen, juristische Personen oder Personengesellschaften des Handelsrechtes, die beabsichtigen, grundeigene mineralische Rohstoffe, obertägig zu gewinnen, haben der Behörde einen Gewinnungsbetriebsplan zur Genehmigung vorzulegen. Vor Genehmigung des Gewinnungsbetriebsplanes darf nicht mit dem Gewinnen begonnen werden.
+**Gewinnungsbetriebsplan Inhalt**
+§ 80. (1) Natürliche Personen, juristische Personen oder Personengesellschaften des Handelsrechtes, die beabsichtigen, grundeigene mineralische Rohstoffe obertägig zu gewinnen, haben der Behörde einen Gewinnungsbetriebsplan zur Genehmigung vorzulegen. Vor Genehmigung des Gewinnungsbetriebsplanes darf nicht mit dem Gewinnen begonnen werden. Soweit sich ein Gewinnungsbetriebsplan auf einen Grundstücksteil (auf Grundstücksteile) bezieht, gelten Abs. 2 Z 5 und 6 sowie §§ 81 Z 1, 82 Abs. 1, 2 und 3, 83 Abs. 1 Z 1 und Abs. 3 und § 85 für den Grundstücksteil (die Grundstücksteile).
 (2) Anstelle der im § 113 Abs. 2 angeführten Unterlagen sind dem Ansuchen um Genehmigung eines Gewinnungsbetriebsplanes anzuschließen:
 - 1. eine geologisch-lagerstättenkundliche Beschreibung des natürlichen Vorkommens grundeigener mineralischer Rohstoffe oder der solche enthaltenden verlassenen Halde sowie Angaben über Art und Umfang der Erschließung des Vorkommens oder der verlassenen Halde,
-- 2. ein Verzeichnis der Nummern der Grundstücke, auf die sich der Gewinnungsbetriebsplan bezieht, mit Angabe der Katastral- und Ortsgemeinde sowie des politischen Bezirkes, in dem sich die Grundstücke befinden, die Einlagezahlen des Grundbuches und die Namen und Anschriften der Grundeigentümer,
+- 2. ein Verzeichnis der Nummern der Grundstücke, auf die oder auf deren Teile sich der Gewinnungsbetriebsplan bezieht, mit Angabe der Katastral- und Ortsgemeinde sowie des politischen Bezirkes, in dem sich die Grundstücke befinden, der Einlagezahlen des Grundbuches und der Namen und Anschriften der Grundeigentümer,
 - 3. ein den letzten Stand wiedergebender Grundbuchsauszug,
 - 4. Unterlagen zum Nachweis der Überlassung des Gewinnens grundeigener mineralischer Rohstoffe auf den nicht dem Ansuchenden gehörenden Grundstücken einschließlich des Rechtes zur Aneignung dieser mineralischen Rohstoffe,
-- 5. ein von einem Ingenieurkonsulenten für Markscheidewesen oder einem verantwortlichen Markscheider angefertigter Lageplan im Maßstab der Katastralmappe mit eingetragenen Grundstücken (Grundstücksteilen), mit der Lage der Eckpunkte der Grundstücke (Grundstücksteile) im Projektionsniveau des Systems der Landesvermessung in Koordinaten dieses Systems in Metern auf zwei Dezimalstellen sowie mit dem Flächeninhalt der Grundstücke (Grundstücksteile) in Quadratmetern, in dreifacher Ausfertigung,
+- 5. ein von einem Ingenieurkonsulenten für Markscheidewesen oder Vermessungswesen, einem verantwortlichen Markscheider oder einem Technischen Büro für Markscheidewesen oder Vermessungswesen angefertigter Lageplan im Maßstab einer Katastralmappe mit eingetragenen Grundstücken, mit der Lage der Eckpunkte der Grundstücke im Projektionsniveau des Systems der Landesvermessung in Koordinaten dieses Systems in Metern auf zwei Dezimalstellen sowie dem Flächeninhalt der Grundstücke in Quadratmetern in dreifacher Ausfertigung.
 - 6. Angaben über Gewinnungsberechtigungen und Speicherbewilligungen auf den Grundstücken nach Z 2 sowie die Namen und Anschriften der Berechtigten sowie allfällige Zustimmungserklärungen der Gewinnungs- oder Speicherberechtigten,
 - 7. wenn der Anzeigende im Firmenbuch eingetragen ist, ein den letzten Stand wiedergebender Firmenbuchauszug,
 - 8. ein Lageplan mit den beabsichtigten Aufschluß- und Abbauabschnitten und den zu erwartenden Vorkehrungen zum Schutz der Oberfläche und zur Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeiten, in dreifacher Ausfertigung,
-- 9. Unterlagen zur Glaubhaftmachung des Verfügens über die für die Ausführung des Gewinnungsbetriebsplanes voraussichtlich erforderlichen technischen und finanziellen Mittel,
+- 9. (Anm.: aufgehoben durch BGBl. I Nr. 21/2002),
 - 10. ein Konzept über den Abtransport grundeigener mineralischer Rohstoffe von den in Z 8 angeführten Abbauen, das nach von der Standortgemeinde und bei Vorliegen der Voraussetzungen nach § 82 Abs. 1 auch nach von der an den vorgesehenen Aufschluß und/oder Abbau unmittelbar angrenzenden Gemeinde (Gemeinden) bekanntgegebenen Verkehrsgrundsätzen (Routenwahl, Transportgewicht, Transportzeiten u. dgl.) ausgearbeitet worden ist, sowie
-- 11. Sachverständigengutachten, nach denen die Einhaltung der dem besten Stand der Technik entsprechenden Immissionsgrenzwerte für Lärm und den Luftschadstoff Staub (Immissionsschutzgesetz Luft - IG-L) bei Ausübung der im Gewinnungsbetriebsplan vorgesehenen Arbeiten und Maßnahmen gewährleistet erscheint.
+- 11. dem besten Stand der Technik entsprechende technische Unterlagen für die Beurteilung der zu erwartenden Emissionen an Lärm und den Luftschadstoff Staub.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12091395","since":"1999-01-01"} -->
+<!-- {"label":"§ 81","id":"NOR40026402","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Parteistellung**
 § 81. Parteien im Verfahren zur Genehmigung eines Gewinnungsbetriebsplanes für die obertägige Gewinnung grundeigener mineralischer Rohstoffe sind neben den im § 116 Abs. 3 genannten Parteien:
-- 1. das Land, in dessen Gebiet die Grundstücke oder Grundstücksteile liegen, auf die sich der Gewinnungsbetriebsplan bezieht. Das Land ist berechtigt, das Interesse der überörtlichen Raumordnung als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof zu erheben. Davon wird eine allfällige Parteistellung des Landes als Träger von Privatrechten nicht beeinträchtigt.
+- 1. das Land, in dessen Gebiet die Grundstücke liegen, auf die sich der Gewinnungsbetriebsplan bezieht. Das Land ist berechtigt, das Interesse der überörtlichen Raumordnung als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof zu erheben. Davon wird eine allfällige Parteistellung des Landes als Träger von Privatrechten nicht beeinträchtigt.
 - 2. die Gemeinde (Standortgemeinde), auf deren Gebiet der Aufschluß und/oder Abbau beabsichtigt ist, und die unmittelbar angrenzenden Gemeinden zum Schutz der in § 116 Abs. 1 Z 4 bis 9 sowie §§ 82 und 83 genannten Interessen. Die Gemeinde ist berechtigt, den Schutz der genannten Interessen als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verfassungsgerichtshof und den Verwaltungsgerichtshof zu erheben. Davon wird eine allfällige Parteistellung der Gemeinde als Trägerin von Privatrechten nicht beeinträchtigt.
 - 3. Gewinnungs- und Speicherberechtigte, soweit sie durch die Genehmigung des Gewinnungsbetriebsplanes in der Ausübung ihrer Tätigkeiten berührt werden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12091396","since":"1999-01-01"} -->
+<!-- {"label":"§ 82","id":"NOR40026403","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-**Gewinnungsbetriebsplan - Raumordnung**
+**Gewinnungsbetriebsplan Raumordnung**
 § 82. (1) Die Genehmigung eines Gewinnungsbetriebsplanes für die obertägige Gewinnung grundeigener mineralischer Rohstoffe ist von der Behörde zu versagen, wenn im Zeitpunkt des Ansuchens nach dem Flächenwidmungsplan der Gemeinde (Standortgemeinde), in deren Gebiet die bekanntgegebenen Grundstücke nach § 80 Abs. 2 Z 2 liegen, diese Grundstücke als
 - 1. Bauland, in dem Wohnbauten errichtet werden dürfen,
 - 2. erweitertes Wohngebiet: das sind Bauhoffnungsgebiete und Flächen, die für die künftige Errichtung von Wohnhäusern, Appartementhäusern, Ferienhäusern, Wochendhäusern und Wochenendsiedlungen, Garten- und Kleingartensiedlungen,
 - 3. Gebiete, die für Kinderbetreuungseinrichtungen, Kinderspielplätze, Schulen oder ähnliche Einrichtungen, Krankenhäuser, Kuranstalten, Seniorenheime, Friedhöfe, Kirchen und gleichwertige Einrichtungen anerkannter Religionsgemeinschaften, Parkanlagen, Campingplätze und Freibeckenbäder oder
 - 4. Naturschutz- und Nationalparkgebiete, Naturparks, Ruhegebiete sowie als Schutzgebiet Wald- und Wiesengürtel in Wien
 festgelegt oder ausgewiesen sind (Abbauverbotsbereich). Dies gilt auch für Grundstücke in einer Entfernung bis zu 300 m von den in Z 1 bis 3 genannten Gebieten, unabhängig davon, ob diese Grundstücke in der Standortgemeinde oder in einer unmittelbar angrenzenden Gemeinde liegen.
-(2) Ein Gewinnungsbetriebsplan, der sich auf Grundstücke (Grundstücksteile) bezieht, die in einer Entfernung bis zu 300 m von den in Abs. 1 Z 1 bis 3 genannten Gebieten liegen, ist abweichend von Abs. 1 zu genehmigen, wenn
-- 1. diese Grundstücke im Flächenwidmungsplan der Gemeinde (Gemeinden) als Abbaugebiete gewidmet sind, oder
-- 2. diese Grundstücke im Flächenwidmungsplan der Gemeinde (Gemeinden) als Grünland gewidmet sind und die Eigentümer der Grundstücke und die Gemeinde (Gemeinden) stimmen dem Abbau zu; das Vorliegen der Zustimmung ist nachzuweisen, oder
-- 3. die besonderen örtlichen Gegebenheiten, das ist das Vorliegen von Autobahnen, Schnellstraßen und Bahntrassen zwischen den vom Gewinnungsbetriebsplan erfaßten Grundstücken und den in Abs. 1 Z 1 bis 3 genannten Gebieten, lassen kürzere Abstände zu.
-(3) Ein Gewinnungsbetriebsplan, der sich auf Grundstücke (Grundstücksteile) bezieht, die unmittelbar an bereits in Abbau befindliche Grundstücke angrenzen, ist abweichend von Abs. 1 zu genehmigen, wenn seit der ursprünglichen Genehmigung des Gewinnungsbetriebsplanes die im Abs. 1 genannte Entfernung von 300 m zu den vom genehmigten Gewinnungsbetriebsplan erfaßten Grundstücken durch zwischenzeitlich erfolgte Widmungen im Sinne des Abs. 1 Z 1 bis 3 verringert wurden und durch die Erweiterung der bestehende Abstand zu den Gebieten nach Abs. 1 Z 1 bis 3 nicht verkleinert wird.
+(2) Ein Gewinnungsbetriebsplan, der sich auf Grundstücke bezieht, die in einer Entfernung bis zu 300 m von den in Abs. 1 Z 1 bis 3 genannten Gebieten liegen, ist abweichend von Abs. 1 zu genehmigen, wenn
+- 1. diese Grundstücke im Flächenwidmungsplan der Standortgemeinde als Abbaugebiete gewidmet sind oder
+- 2. diese Grundstücke im Flächenwidmungsplan der Standortgemeinde als Grünland gewidmet sind und die Standortgemeinde dem Abbau zustimmt; das Vorliegen der Zustimmung ist nachzuweisen, oder
+- 3. sofern es sich um keinen Festgesteinsabbau mit regelmäßiger Sprengarbeit handelt, die besonderen örtlichen und landschaftlichen Gegebenheiten, bauliche Einrichtungen auf oder zwischen den vom Gewinnungsbetriebsplan erfassten Grundstücken und den im Abs. 1 Z 1 bis 3 genannten Gebieten oder abbautechnische Maßnahmen kürzere Abstände zulassen und durch die Verkürzung des Abstandes in den in Abs. 1 Z 1 bis 3 genannten Gebieten keine höheren Immissionen auftreten als bei Einhaltung des Schutzabstandes von 300 m, wobei insbesondere die Immissionsschutzgrenzwerte gemäß IG-L einzuhalten sind.
+(3) Ein Gewinnungsbetriebsplan, der sich auf Grundstücke bezieht, die unmittelbar an Grundstücke angrenzen, auf die sich ein genehmigter Gewinnungsbetriebsplan bezieht, ist abweichend von Abs. 1 zu genehmigen, wenn seit der Genehmigung des bestehenden Gewinnungsbetriebsplanes die im Abs. 1 genannte Entfernung von 300 m zu den vom genehmigten Gewinnungsbetriebsplan erfassten Grundstücken durch zwischenzeitig erfolgte Widmungen im Sinne des Abs. 1 Z 1 bis 3 verringert wurde und durch die Erweiterung der bestehende Abstand zu den Gebieten nach Abs. 1 Z 1 bis 3 nicht verkleinert wird.
 (4) Die Genehmigung eines Gewinnungsbetriebsplanes nach Abs. 2 und 3 ist zu versagen, wenn ein Mindestabstand von 100 m zu den in Abs. 1 Z 1 bis 3 genannten Gebieten unterschritten wird.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12091397","since":"1999-01-01"} -->
+<!-- {"label":"§ 83","id":"NOR40026404","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-**Gewinnungsbetriebsplan für grundeigene mineralische Rohstoffe - zusätzliche Genehmigungsvoraussetzungen**
+**Gewinnungsbetriebsplan für grundeigene mineralische Rohstoffe zusätzliche Genehmigungsvoraussetzungen**
 § 83. (1) Neben den in § 116 Abs. 1 und 2 angeführten Genehmigungsvoraussetzungen ist ein Gewinnungsbetriebsplan erforderlichenfalls unter Festsetzung von Bedingungen und Auflagen, wenn nötig auch nur befristet, zu genehmigen, wenn
-- 1. das öffentliche Interesse an der Genehmigung eines Gewinnungsbetriebsplanes auf den bekanntgegebenen Grundstücken oder Grundstücksteilen andere öffentliche Interessen im Hinblick auf die Versagung des Gewinnungsbetriebsplanes überwiegt,
+- 1. das öffentliche Interesse an der Genehmigung eines Gewinnungsbetriebsplanes auf den bekanntgegebenen Grundstücken andere öffentliche Interessen im Hinblick auf die Versagung des Gewinnungsbetriebsplanes überwiegt,
 - 2. die Einhaltung des nach § 80 Abs. 2 Z 10 vorgelegten Konzeptes über den Abtransport grundeigener mineralischer Rohstoffe von den in § 80 Abs. 2 Z 8 angeführten Abbauen sichergestellt ist,
 - 3. die Gewinnungs- und Speichertätigkeit anderer (§ 81 Z 3) nicht verhindert oder erheblich erschwert wird, es sei denn, diese stimmen der Genehmigung des Gewinnungsbetriebsplanes zu.
 (2) Öffentliche Interessen im Sinne des Abs. 1 Z 1 sind in der Mineralrohstoffsicherung und in der Mineralrohstoffversorgung, in der im Zeitpunkt des Ansuchens um Genehmigung eines Gewinnungsbetriebsplanes gegebenen Raumordnung und örtlichen Raumplanung, in der Wasserwirtschaft, im Schutz der Umwelt, im Schutz der Bevölkerung vor unzumutbaren Belästigungen durch den Abbau, den ihm dienenden Bergbauanlagen und den durch ihn erregten Verkehr sowie in der Landesverteidigung begründet. Bei der Abwägung der öffentlichen Interessen hat die Behörde insbesondere auf die Standortgebundenheit von Vorkommen grundeigener mineralischer Rohstoffe, auf die Verfügbarkeit grundeigener mineralischer Rohstoffe sowie auf die Minimierung der Umweltauswirkungen durch möglichst kurze Transportwege Bedacht zu nehmen.
 (3) Haben die Grundeigentümer das Gewinnen grundeigener mineralischer Rohstoffe einschließlich des Rechtes zu deren Aneignung auf eine bestimmte Zeitdauer überlassen, ist die Genehmigung des Gewinnungsbetriebsplanes für die betroffenen Grundstücke nur auf diese Zeitdauer zu erteilen. Bezieht sich die Zustimmung nur auf einzelne grundeigene mineralische Rohstoffe, ist der Gewinnungsbetriebsplan auf diese zu beschränken.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12091398","since":"1999-01-01"} -->
+<!-- {"label":"§ 84","id":"NOR40026405","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Bergbauberechtigter**
-§ 84. Der Inhaber eines genehmigten Gewinnungsbetriebsplanes (§§ 83 und 116) für das Gewinnen grundeigener mineralischer Rohstoffe gilt als Bergbauberechtigter.
+§ 84. (1) Der Inhaber eines genehmigten Gewinnungsbetriebsplanes (§§ 83 und 116) für das Gewinnen grundeigener mineralischer Rohstoffe gilt als Bergbauberechtigter.
+(2) Ein Wechsel des Inhabers eines genehmigten Gewinnungsbetriebsplanes ist der Behörde anzuzeigen und nachzuweisen.
+(3) Ein genehmigter Gewinnungsbetriebsplan erlischt bei Festsetzung einer Frist mit deren Ablauf, mit dem Untergang der juristischen Person, sofern nicht Gesamtrechtsnachfolge eintritt, durch Erklärung an die Behörde, dass er zurückgelegt wird, durch Entziehung nach § 193 Abs. 9 oder durch Erlöschen des vom Grundeigentümer dem Inhaber des genehmigten Gewinnungsbetriebsplanes eingeräumten Rechtes im Sinne des § 83 Abs. 3. Durch das Erlöschen des Gewinnungsbetriebsplanes werden die Pflichten, die dieses Bundesgesetz dem Bergbauberechtigten auferlegt, nicht berührt. Diese Pflichten treffen den letzten Inhaber des Gewinnungsbetriebsplanes. An diesen haben auch die behördlichen Anordnungen zu ergehen.
+(4) Die Abs. 1 bis 3 sind auf Gewinnungsbewilligungen nach §§ 94 und 238 des Berggesetzes 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, sinngemäß anzuwenden.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12091399","since":"1999-01-01"} -->
@@ -711,14 +740,14 @@ festgelegt oder ausgewiesen sind (Abbauverbotsbereich). Dies gilt auch für Grun
 § 85. Für die Einstellung der Gewinnung auf den Grundstücken nach § 80 Abs. 2 Z 2 gelten die §§ 112, 114, 115 und 117.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12091400","since":"1999-01-01"} -->
+<!-- {"label":"§ 86","id":"NOR40026406","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **VI. Hauptstück**
 **Speichern von Kohlenwasserstoffen in nichtkohlenwasserstofführenden geologischen Strukturen**
 **I. Abschnitt**
 **Suchen und Erforschen nichtkohlenwasserstofführender geologischer Strukturen**
 § 86. (1) Das Suchen und Erforschen nichtkohlenwasserstofführender geologischer Strukturen, die zum Speichern von flüssigen oder gasförmigen Kohlenwasserstoffen verwendet werden sollen, bedarf einer Bewilligung der Behörde. Sie ist natürlichen oder juristischen Personen oder Personengesellschaften des Handelsrechtes auf Ansuchen zu erteilen.
-(2) Durch die Bewilligung erlangt deren Inhaber die Befugnis, außer in fremden Bergbaugebieten sowie in Gewinnungsfeldern von Kohlenwasserstoffen, es sei denn, die in diesen Gewinnungs- oder Speicherberechtigten stimmen zu, nach von dieser zu genehmigenden Arbeitsprogrammen nichtkohlenwasserstofführende geologische Strukturen, die zum Speichern von flüssigen oder gasförmigen Kohlenwasserstoffen verwendet werden sollen, zu suchen und zu erforschen.
+(2) Durch die Bewilligung erlangt deren Inhaber die Befugnis, außer in fremden Bergbaugebieten sowie in Gewinnungsfeldern von Kohlenwasserstoffen, es sei denn, die in diesen Gewinnungs- oder Speicherberechtigten stimmen zu, nach von der Behörde zu genehmigenden Arbeitsprogrammen nichtkohlenwasserstofführende geologische Strukturen, die zum Speichern von flüssigen oder gasförmigen Kohlenwasserstoffen verwendet werden sollen, zu suchen und zu erforschen.
 (3) Die Übertragung von Bewilligungen ist der Behörde anzuzeigen und nachzuweisen.
 (4) Die Ausübung der durch die Bewilligung erlangten Befugnis kann einem anderen nicht überlassen werden.
 (5) Die Bewilligung erlischt bei Festsetzung einer Frist mit deren Ablauf, mit dem Untergang der juristischen Person, sofern nicht eine Gesamtrechtsnachfolge eintritt, durch Erklärung an die Behörde, daß sie zurückgelegt wird, oder durch Entziehung nach § 193 Abs. 9.
@@ -755,7 +784,7 @@ festgelegt oder ausgewiesen sind (Abbauverbotsbereich). Dies gilt auch für Grun
 (3) Auf öffentliche Interessen ist bei der Erteilung der Speicherbewilligung Bedacht zu nehmen. Dies gilt besonders in den Fällen des § 149 Abs. 4.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12091405","since":"1999-01-01"} -->
+<!-- {"label":"§ 91","id":"NOR40026407","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 91. (1) Das Ansuchen um Erteilung der Speicherbewilligung hat zu enthalten:
 - 1. eine geologisch-lagerstättenkundliche Beschreibung der festgestellten nichtkohlenwasserstofführenden geologischen Struktur oder des festgestellten Teiles einer solchen,
@@ -765,7 +794,7 @@ festgelegt oder ausgewiesen sind (Abbauverbotsbereich). Dies gilt auch für Grun
 - 5. die Lage der Eckpunkte des Vielecks in Koordinaten, die sich auf das System der Landesvermessung beziehen, in Metern auf zwei Dezimalstellen sowie den Flächeninhalt des Vielecks in Quadratmetern,
 - 6. die Nummern der Grundstücke, auf denen das begehrte Speicherfeld zu liegen kommt, die Katastral- und Ortsgemeinde sowie den politischen Bezirk, wo sich die Grundstücke befinden, die Einlagezahlen des Grundbuches, die Namen und Anschriften der Grundeigentümer sowie deren Eigentumsanteile,
 - 7. Angaben über die Gewinnungsberechtigungen und Speicherbewilligungen im Bereich des begehrten Speicherfeldes sowie die Namen und Anschriften der Berechtigten.
-(2) Dem Ansuchen sind zwei Abschriften von diesem anzuschließen, ferner eine von einem Ingenieurkonsulenten für Markscheidewesen oder eiem verantwortlichen Markscheider angefertigte Lagerungskarte - für sie gilt der § 28 sinngemäß -, etwaige Untersuchungsbefunde und Gutachten samt drei Abschriften davon, Unterlagen zur Glaubhaftmachung des Verfügens über die voraussichtlich erforderlichen technischen und finanziellen Mittel (Abs. 1 Z 4), allfällige Zustimmungserklärungen und, wenn der Bewilligungswerber im Firmenbuch eingetragen ist, ein den letzten Stand wiedergebender Firmenbuchauszug.
+(2) Dem Ansuchen sind zwei Abschriften von diesem anzuschließen, ferner eine von einem Ingenieurkonsulenten für Markscheidewesen oder Vermessungswesen, einem verantwortlichen Markscheider oder einem Technischen Büro für Markscheidewesen oder für Vermessungswesen angefertigte Lagerungskarte für sie gilt der § 28 sinngemäß , etwaige Untersuchungsbefunde und Gutachten samt drei Abschriften davon, Unterlagen zur Glaubhaftmachung des Verfügens über die voraussichtlich erforderlichen technischen und finanziellen Mittel (Abs. 1 Z 4), allfällige Zustimmungserklärungen und, wenn der Bewilligungswerber im Firmenbuch eingetragen ist, ein den letzten Stand wiedergebender Firmenbuchauszug.
 (3) Entspricht das Ansuchen nicht dem Abs. 1 Z 1, 2 oder 5, hat es die Behörde zurückzuweisen. Sind andere Bestimmungen des Abs. 1 oder der Abs. 2 nicht eingehalten worden, hat sie dem Bewilligungswerber eine angemessene Frist zu setzen, innerhalb der dieser den nicht eingehaltenen Bestimmungen noch entsprechen kann. Bei fruchtlosem Ablauf der Frist hat die Behörde das Ansuchen zurückzuweisen.
 
 ## § 92
@@ -796,14 +825,14 @@ festgelegt oder ausgewiesen sind (Abbauverbotsbereich). Dies gilt auch für Grun
 (3) Die Speicherbewilligung erlischt bei Festsetzung einer Frist mit deren Ablauf, mit dem Untergang der juristischen Person, sofern nicht eine Gesamtrechtsnachfolge eintritt, durch Erklärung an die Behörde, daß sie zurückgelegt wird, oder durch Entziehung nach § 193 Abs. 9.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12091411","since":"1999-01-01"} -->
+<!-- {"label":"§ 97","id":"NOR40026408","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **VII. Hauptstück**
 **Ausübung der Bergbauberechtigungen**
 **I. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anzeigepflicht für Unfälle und gefährliche Ereignisse**
-§ 97. Bergbauberechtigte, deren Betriebsleiter, Verantwortliche nach § 17 Abs. 1 Z 4, § 71 Abs. 1 und nach § 87 Abs. 1 sowie bei Tätigkeiten von Fremdunternehmern die für die Leitung verantwortlichen Personen haben der Behörde tödliche und schwere Unfälle und gefährliche Vorfälle, bei denen nur durch Zufall kein Personenschaden eingetreten ist sowie gefährliche Ereignisse, wie Explosionen, Grubenbrände, andere Brände, Wassereinbrüche, Gebirgsschläge, Verbrüche, Rutschungen, Gas- und Ölausbrüche u. dgl., unverzüglich, leichte Unfälle mit Personenschaden binnen einem Monat anzuzeigen.
+§ 97. Bergbauberechtigte, deren Betriebsleiter, Verantwortliche nach § 17 Abs. 1 Z 4, § 71 Abs. 1 und nach § 87 Abs. 1 sowie bei Tätigkeiten von Fremdunternehmern die für die Leitung verantwortlichen Personen haben der Behörde tödliche und schwere Unfälle (ausgenommen Arbeitsunfälle) und gefährliche Vorfälle, bei denen nur durch Zufall kein Personenschaden eingetreten ist sowie gefährliche Ereignisse, wie Explosionen, Grubenbrände, andere Brände, Wassereinbrüche, Gebirgsschläge, Verbrüche, Rutschungen, Gas- und Ölausbrüche u. dgl., unverzüglich, leichte Unfälle mit Personenschaden (ausgenommen Arbeitsunfälle) binnen einem Monat anzuzeigen.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12091412","since":"1999-01-01"} -->
@@ -823,10 +852,10 @@ festgelegt oder ausgewiesen sind (Abbauverbotsbereich). Dies gilt auch für Grun
 § 99. Beeinträchtigen Aufsuchungsberechtigte einander in der Aufsuchungstätigkeit, entscheidet die Behörde über Art und Reihenfolge der Durchführung der Arbeiten unter Bedachtnahme auf deren Notwendigkeit und Dringlichkeit.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12091414","since":"1999-01-01"} -->
+<!-- {"label":"§ 100","id":"NOR40026409","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 100. (1) Treffen beim Gewinnen mineralischer Rohstoffe Gewinnungsberechtigte aufeinander, so haben sie zunächst zu versuchen, sich zu einigen.
-(2) Mangels Einigung entscheidet die Behörde über Art und Reihenfolge der Gewinnung unter möglichster Schonung aller Gewinnungsrechte.
+(2) Mangels Einigung entscheidet die Behörde über Art und Reihenfolge der Gewinnung unter möglichster Schonung aller Gewinnungsrechte. Behörde im Sinne dieser Bestimmung ist, wenn es sich bei allen betroffenen Gewinnungsberechtigten um solche handelt, die zum ausschließlich obertägigen Gewinnen grundeigener mineralischer Rohstoffe berechtigt sind, die Bezirksverwaltungsbehörde, in den übrigen Fällen der Bundesminister für Wirtschaft und Arbeit.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12091415","since":"1999-01-01"} -->
@@ -834,25 +863,26 @@ festgelegt oder ausgewiesen sind (Abbauverbotsbereich). Dies gilt auch für Grun
 § 101. Der § 100 gilt sinngemäß für das Aufeinandertreffen von Speicherberechtigten und Gewinnungsberechtigten sowie für die gegenseitige Beeinträchtigung von Speicherberechtigten.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12091416","since":"1999-01-01"} -->
+<!-- {"label":"§ 102","id":"NOR40026410","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **II. Abschnitt**
 **Besondere Befugnisse des Bergbauberechtigten**
 **Aneignung anderer mineralischer Rohstoffe**
-§ 102. (1) Der Bergbauberechtigte darf sich beim Aufsuchen und Gewinnen bergfreier mineralischer Rohstoffe die mit diesen zusammen vorkommenden bundeseigenen oder grundeigenen mineralischen Rohstoffe aneignen, wenn sich deren selbständige Gewinnung nicht lohnt. Ob dies zutrifft, entscheidet im Streitfall die Behörde unter Anwendung des § 25 Abs. 4.
+§ 102. (1) Der Bergbauberechtigte darf sich beim Aufsuchen und Gewinnen bergfreier mineralischer Rohstoffe die mit diesen zusammen vorkommenden bundeseigenen oder grundeigenen mineralischen Rohstoffe aneignen, wenn sich deren selbständige Gewinnung nicht lohnt. Ob dies zutrifft, entscheidet im Streitfall der Bundesminister für Wirtschaft und Arbeit unter Anwendung des § 25 Abs. 4.
 (2) Außer im Fall des Abs. 1 darf sich der Bergbauberechtigte, wenn er Gewinnungsberechtigter ist, beim Gewinnen bergfreier mineralischer Rohstoffe anfallende grundeigene mineralische Rohstoffe dann ohne Entschädigung aneignen, wenn sich diese nicht in Grundstücken, auf die sich ein genehmigter Gewinnungsbetriebsplan bezieht, befinden und er ihrer bei der Ausübung der Bergwerksberechtigung bedarf. Sonst hat er sie binnen einem Monat gegen Erstattung der Gestehungskosten dem Grundeigentümer, wenn dieser aber das Gewinnen der auf seinen Grundstücken vorkommenden grundeigenen mineralischen Rohstoffe einem anderen überlassen hat, diesem anzubieten. Wird das Anbot innerhalb einer Frist von einem Monat nicht angenommen, so kann der Bergbauberechtigte über sie verfügen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12091417","since":"1999-01-01"} -->
+<!-- {"label":"§ 103","id":"NOR40026411","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-§ 103. Der Bergbauberechtigte darf sich beim Aufsuchen und Gewinnen von Steinsalz und anderen im § 4 Abs. 1 Z 1 angeführten Salzen, von Kohlenwasserstoffen oder von uran- und thoriumhaltigen mineralischen Rohstoffen die mit diesen zusammen vorkommenden anderen bundeseigenen, bergfreien oder grundeigenen mineralischen Rohstoffe aneignen, wenn sich deren selbständige Gewinnung nicht lohnt. Ob dies zutrifft, entscheidet im Streitfall die Behörde. Der § 25 Abs. 4 und § 102 Abs. 2 sind anzuwenden.
+§ 103. Der Bergbauberechtigte darf sich beim Aufsuchen und Gewinnen von Steinsalz und anderen im § 4 Abs. 1 Z 1 angeführten Salzen, von Kohlenwasserstoffen oder von uran- und thoriumhaltigen mineralischen Rohstoffen die mit diesen zusammen vorkommenden anderen bundeseigenen, bergfreien oder grundeigenen mineralischen Rohstoffe aneignen, wenn sich deren selbständige Gewinnung nicht lohnt. Ob dies zutrifft, entscheidet im Streitfall der Bundesminister für Wirtschaft und Arbeit. Der § 25 Abs. 4 und § 102 Abs. 2 sind anzuwenden.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12091418","since":"1999-01-01"} -->
+<!-- {"label":"§ 104","id":"NOR40026412","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 104. (1) Die mit grundeigenen mineralischen Rohstoffen zusammen vorkommenden bergfreien und bundeseigenen mineralischen Rohstoffe, deren selbständige Gewinnung sich nicht lohnt, darf sich der zum Aufsuchen oder Gewinnen grundeigener mineralischer Rohstoffe Berechtigte aneignen. Im Streitfall entscheidet die Behörde, ob sich die selbständige Gewinnung lohnt. § 25 Abs. 4 ist anzuwenden.
-(2) Andere bergfreie mineralische Rohstoffe als die im Abs. 1 genannten darf sich der zum Gewinnen grundeigener mineralischer Rohstoffe Berechtigte aneignen, wenn sie nicht nach § 11 einem Aufsuchungsberechtigten gehören und sich die natürlichen Vorkommen der bergfreien mineralischen Rohstoffe oder die diese enthaltenden verlassenen Halden außerhalb von Grubenmaßen und Überscharen befinden und nicht abbauwürdig sind. Ob diese Voraussetzungen zutreffen, entscheidet im Streitfall die Behörde.
+(2) Andere bergfreie mineralische Rohstoffe als die im Abs. 1 genannten darf sich der zum Gewinnen grundeigener mineralischer Rohstoffe Berechtigte aneignen, wenn sie nicht nach § 21 einem Aufsuchungsberechtigten gehören und sich die natürlichen Vorkommen der bergfreien mineralischen Rohstoffe oder die diese enthaltenden verlassenen Halden außerhalb von Grubenmaßen und Überscharen befinden und nicht abbauwürdig sind. Ob diese Voraussetzungen zutreffen, entscheidet im Streitfall die Behörde.
 (3) Beziehen sich die Bergbauberechtigungen nur auf einzelne grundeigene mineralische Rohstoffe, so gelten für die Aneignung der anderen grundeigenen mineralischen Rohstoffe die Abs. 1 und 2 sinngemäß.
+(4) Behörde im Sinne der Abs. 1 und 2 ist, soweit es sich um das ausschließlich obertägige Gewinnen grundeigener mineralischer Rohstoffe handelt, die Bezirksverwaltungsbehörde, ansonsten der Bundesminister für Wirtschaft und Arbeit.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12091419","since":"1999-01-01"} -->
@@ -877,18 +907,22 @@ festgelegt oder ausgewiesen sind (Abbauverbotsbereich). Dies gilt auch für Grun
 (2) Für die im Abs. 1 bezeichneten Arbeiten gewerblicher Natur und, unbeschadet der Bewilligungspflicht nach anderen Bundesgesetzen oder Landesgesetzen, für das Benützen von Grubenbauen zu anderen Zwecken als dem Gewinnen mineralischer Rohstoffe, Einbringen von Stoffen in geologische Strukturen und Lagern in diesen gelten das VII. bis XII. sowie das XV. und XVI. Hauptstück dieses Bundesgesetzes sinngemäß. Abfallrechtliche Vorschriften bleiben hievon unberührt.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12091422","since":"1999-01-01"} -->
+<!-- {"label":"§ 108","id":"NOR40026413","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **III. Abschnitt**
 **Besondere Pflichten des Bergbauberechtigten**
 **Anzeige über die Errichtung und Auflösung eines Bergbaubetriebes**
-§ 108. Der Bergbauberechtigte hat der Behörde die Errichtung und Auflösung eines Bergbaubetriebes zeitgerecht vorher bekanntzugeben. Als Bergbaubetrieb ist jede selbständige organisatorische Einheit anzusehen, innerhalb der ein Bergbauberechtigter mit Arbeitnehmern unter Zuhilfenahme von technischen und immateriellen Mitteln bergbauliche Aufgaben fortgesetzt verfolgt. Der Bereich eines Bergbaubetriebes kann sich auch über den politischen Bezirk oder ein Bundesland hinaus erstrecken.
+§ 108. Der Bergbauberechtigte hat der Behörde unter Angabe der Bezeichnung die Errichtung eines Bergbaubetriebes oder einer selbständigen Betriebsabteilung zeitgerecht vorher bekannt zu geben. Die Anzeige hat die dazugehörigen Betriebsstätten zu enthalten. Für jede Betriebsstätte ist anzugeben:
+- 1. die Betriebsstättenart,
+- 2. die Bezeichnung,
+- 3. die Lage nach Grundstücken und Katastralgemeinde (Nummer und Name).
+Weiters sind der Behörde die Änderung und die Auflösung eines Bergbaubetriebes oder einer selbständigen Betriebsabteilung bekannt zu geben.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12091423","since":"1999-01-01"} -->
+<!-- {"label":"§ 109","id":"NOR40026414","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Sicherungspflicht des Bergbauberechtigten**
-§ 109. (1) Der Bergbauberechtigte hat bei Ausübung der im § 2 Abs. 1 angeführten Tätigkeiten für den Schutz des Lebens und der Gesundheit von Personen, ferner von fremden, ihm nicht zur Benützung überlassenen Sachen, der Umwelt, von Lagerstätten und der Oberfläche sowie für die Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit vorzusorgen. Dies gilt auch für den Fall der Unterbrechung der genannten Tätigkeiten. Der Bergbauberechtigte hat ferner die im Zusammenhang mit Unfällen und Ereignissen der im § 97 genannten Art erforderlichen Veranlassungen zu treffen und einen auf jeden Bergbau zugeschnittenen Notfallplan für die im § 182 genannten Ereignisse auszuarbeiten.
+§ 109. (1) Der Bergbauberechtigte hat bei Ausübung der im § 2 Abs. 1 angeführten Tätigkeiten für den Schutz des Lebens und der Gesundheit von Personen, ferner von fremden, ihm nicht zur Benützung überlassenen Sachen, der Umwelt, von Lagerstätten und der Oberfläche sowie für die Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit vorzusorgen. Dies gilt auch für den Fall der Unterbrechung der genannten Tätigkeiten. Der Bergbauberechtigte ist für die Einhaltung der sich aus diesem Bundesgesetz, der auf Grund dieses Bundesgesetzes erlassenen oder nach den bergrechtlichen Bestimmungen der nach §§ 195 und 196 auf Gesetzesstufe stehenden Verordnungen und den auf diesen beruhenden behördlichen Anordnungen sich ergebenden Verpflichtungen verantwortlich; eine Übertragung dieser Verantwortung ist nicht zulässig. Der Bergbauberechtigte hat ferner einen auf jeden Bergbau zugeschnittenen Notfallplan für Unfälle, gefährliche Ereignisse (§ 97) und vernünftigerweise vorhersehbare Natur- und Industriekatastrophen aufzustellen und regelmäßig zu aktualisieren sowie im Anlassfall die erforderlichen Veranlassungen zu treffen. Eine Einbindung von Feuerwehren und Katastrophenhilfsdiensten ist zulässig.
 (2) Zur Vorsorge für den Schutz des Lebens und der Gesundheit der Arbeitnehmer hat der Bergbauberechtigte besondere Maßnahmen zu treffen, die der Verhütung von beruflich bedingten Unfällen und Erkrankungen der Arbeitnehmer dienen oder sich sonst aus den durch die Berufsausübung bedingten hygienischen Erfordernissen ergeben sowie Warn-, Alarm- und sonstige Kommunikationssysteme einzurichten, damit im Bedarfsfall unverzüglich Maßnahmen eingeleitet werden können. Durch die zuvor genannten Maßnahmen muß für eine dem besten Stand der Technik, Bergbausicherheit und der Medizin, besonders der Arbeitshygiene und Arbeitsphysiologie, sowie der Ergonomie entsprechende Gestaltung der Arbeitsvorgänge und der Arbeitsbedingungen Sorge getragen und dadurch ein unter Berücksichtigung aller Umstände bei umsichtiger Verrichtung der Arbeit möglichst wirksamer Schutz des Lebens und der Gesundheit der Arbeitnehmer erreicht werden. Zur Erreichung der zuvor genannten Ziele hat der Bergbauberechtigte schriftliche Anweisungen, die zur Gewährleistung der Sicherheit und des Gesundheitsschutzes der Arbeitnehmer, des sicheren Einsatzes des Bergbauzubehörs und der sicheren Durchführung gefährlicher Arbeiten (Arbeitsfreigabe) erforderlich sind, zu erteilen.
 (3) Zur Vorsorge für den Schutz der Umwelt hat der Bergbauberechtigte Maßnahmen zur Vermeidung von Einwirkungen zu treffen, die geeignet sind, insbesondere den Boden, den Pflanzenbestand oder den Tierbestand bleibend zu schädigen. Nach bergrechtlichen Vorschriften zulässige Veränderungen an Grundstücken sind hievon nicht betroffen, jedoch sind Einwirkungen der vorgenannten Art so gering wie möglich zu halten. Er hat ferner die im § 2 Abs. 1 angeführten Tätigkeiten so auszuüben, daß nach dem besten Stand der Technik vermeidbare Emissionen unterbleiben. Hiebei ist bester Stand der Technik der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen und Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des besten Standes der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen oder Betriebsweisen heranzuziehen.
 
@@ -909,17 +943,24 @@ festgelegt oder ausgewiesen sind (Abbauverbotsbereich). Dies gilt auch für Grun
 § 111. In einem Unglücksfall bei Ausübung der im § 2 Abs. 1 genannten Tätigkeiten hat jeder Bergbauberechtigte auf Verlangen des davon betroffenen Bergbauberechtigten oder Fremdunternehmers und ferner auf Verlangen der Behörde Arbeitnehmer und Hilfsmittel, soweit es ohne Gefährdung seiner eigenen Bergbaubetriebe möglich ist, zur Hilfe aufzubieten. Für die Hilfeleistung hat der Bergbauberechtigte oder Fremdunternehmer, dem die Hilfe zuteil geworden ist, eine angemessene Entschädigung zu leisten. Diese hat den durch den Entzug der Arbeitnehmer und Hilfsmittel erlittenen Verdienstausfall, die Wertminderung der in Anspruch genommenen Hilfsmittel sowie allfällige Kosten einer durch den Einsatz notwendig gewordenen Instandsetzung der Hilfsmittel zu berücksichtigen. Sofern keine Einigung über die Entschädigung zustande kommt, entscheidet darüber die Behörde. Der § 149 Abs. 6 gilt sinngemäß.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR12091426","since":"1999-01-01"} -->
+<!-- {"label":"§ 112","id":"NOR40026415","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **IV. Abschnitt**
 **Betriebspläne, Bergbauanlagen, Bergbauzubehör**
 **Betriebspläne**
-§ 112. (1) Gewinnungsbetriebspläne beziehen sich auf den Aufschluß und Abbau von mineralischen Rohstoffen, ausgenommen Kohlenwasserstoffe, sowie auf das Speichern und haben in großen Zügen die vorgesehenen Arbeiten, die hiefür notwendigen Bergbauanlagen und das erforderliche Bergbauzubehör zu bezeichnen sowie die beabsichtigten Maßnahmen anzugeben, die für die im Rahmen der behördlichen Aufsicht zu beachtenden Belange von Bedeutung sind. Handelt es sich um Gewinnungsbetriebspläne für die Gewinnung bergfreier und bundeseigener mineralischer Rohstoffe sowie für die untertägige Gewinnung von grundeigenen mineralischen Rohstoffen, sind die Gewinnungsbetriebspläne für die Dauer eines Jahres aufzustellen, sofern in einer Verordnung nach Abs. 3 keine kürzeren Fristen festgesetzt sind.
+§ 112. (1) Gewinnungsbetriebspläne beziehen sich auf den Aufschluß und Abbau von mineralischen Rohstoffen, ausgenommen Kohlenwasserstoffe, sowie auf das Speichern und haben in großen Zügen die vorgesehenen Arbeiten, die hiefür notwendigen Bergbauanlagen und das erforderliche Bergbauzubehör zu bezeichnen sowie die beabsichtigten Maßnahmen anzugeben, die für die im Rahmen der behördlichen Aufsicht zu beachtenden Belange von Bedeutung sind. Handelt es sich um Gewinnungsbetriebspläne für die Gewinnung bergfreier und bundeseigener mineralischer Rohstoffe, für die untertägige und für die unter- und obertägige Gewinnung von grundeigenen mineralischen Rohstoffen, im letzten Fall nur, wenn eine wechselseitige Beeinflussung der unter- und obertägigen Gewinnung gegeben ist, sind die Gewinnungsbetriebspläne für die Dauer von fünf Jahren aufzustellen. Der Bundesminister für Wirtschaft und Arbeit hat im Einzelfall diese Frist durch Bescheid bis auf ein Jahr zu verkürzen, wenn Verhältnisse vorliegen, die zur Gewährleistung der Einhaltung der sicherheitstechnischen und bergtechnischen Erfordernisse eine kürzere Frist erfordern, wie etwa geringe Standfestigkeit des Gebirges, Umstellung oder Änderung des Abbauverfahrens, Auffahrung neuer Feldesteile, geologisch oder geotechnisch unbekannte Verhältnisse. Nach der erstmaligen Genehmigung eines Gewinnungsbetriebsplanes kann der Bundesminister für Wirtschaft und Arbeit den Bergbauberechtigten auf Antrag für Bergbaue geringer Gefährlichkeit (Abs. 4) ganz oder teilweise oder für einen bestimmten Zeitraum von der Verpflichtung, nachfolgende Gewinnungsbetriebspläne aufzustellen, entbinden, wenn die Schutzinteressen des § 116 Abs. 1 Z 4 bis 8 auch ohne Betriebsplanpflicht sichergestellt werden können. Die Befreiung von der Verpflichtung zur Aufstellung von Gewinnungsbetriebsplänen ist vom Bundesminister für Wirtschaft und Arbeit zu widerrufen, wenn sich die für die Befreiung maßgeblich gewesenen Umstände geändert haben oder wenn eine Änderung dieser Umstände absehbar ist.
 (2) Abschlußbetriebspläne beziehen sich auf die Einstellung der Gewinnung in einem Bergbau oder auf die Einstellung der Tätigkeit eines Bergbaubetriebes, einer selbständigen Betriebsabteilung oder eines größeren Teiles davon.
 (3) Die Gliederung, den näheren Inhalt, die Ausgestaltung von Gewinnungs- und Abschlußbetriebsplänen für einzelne oder alle Bergbauzweige oder Bergbauarten (Untertagebergbau, Tagbau, Bohrlochbergbau) sowie die Zeiträume, in denen Gewinnungsbetriebspläne für einzelne Bergbauzweige oder Bergbauarten aufzustellen sind, bestimmt nach dem Stand der Wissenschaft und Technik auf dem Gebiet des Montanwesens, nach den Belangen der Sicherheit unter Berücksichtigung der Gefährlichkeit des Abbaues und nach den Erfordernissen des Arbeitnehmerschutzes der Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung.
+(4) Ein Bergbau geringer Gefährlichkeit liegt vor, wenn
+- 1. der Abbau obertägig erfolgt und
+- 2. das Abbauverfahren keine Großbohrlochsprengungen (Tiefbohrlochssprengungen) und keine sonstige regelmäßige Sprengarbeit beinhaltet und
+- 3. die gesamte Motorleistung der für den Aufschluss und Abbau in Verwendung stehenden Geräte nicht mehr als 2 MW aufweist und
+- 4. keine planmäßige Änderung des Grundwasserspiegels erfolgt und
+- 5. der Abbau nicht im Bereich von Grubenbauen, in einem geotechnisch instabilen Gebiet (Gefahr von Rutschungen oder Felsstürzen) oder in einem bergbautechnisch sanierungsbedürftigen Gebiet umgeht,
+es sei denn, der Bundesminister für Wirtschaft und Arbeit hat mit Bescheid festgestellt, dass auf Grund besonderer Umstände, wie insbesondere der sensiblen örtlichen Lage und Umgebung des Abbaues, einer überdurchschnittlich großen Abbaumenge u. dgl., ein Bergbau geringer Gefährlichkeit nicht vorliegt. Eine solche Entscheidung ist auf Antrag des Bergbauberechtigten aufzuheben, wenn die besonderen Umstände, die hiefür maßgeblich waren, weggefallen sind.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR12091427","since":"1999-01-01"} -->
+<!-- {"label":"§ 113","id":"NOR40026416","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Gewinnungsbetriebsplan**
 § 113. (1) Der Bergbauberechtigte oder die in § 80 Abs. 1 genannten Personen haben die beabsichtigte Aufnahme sowie nach einer länger als fünf Jahre dauernden Unterbrechung die Wiederaufnahme des Aufschlusses und Abbaues von Vorkommen mineralischer Rohstoffe oder des Speicherns der Behörde, sofern nicht § 112 Abs. 1 zweiter Satz gilt, anzuzeigen. Der Anzeige ist ein Gewinnungsbetriebsplan beizufügen, der unter Bedachtnahme auf § 112 Abs. 1 insbesondere
@@ -927,13 +968,13 @@ festgelegt oder ausgewiesen sind (Abbauverbotsbereich). Dies gilt auch für Grun
 - 2. die Beschreibung des beabsichtigten Aufschlusses, des vorgesehenen Abbaus und des vorgesehenen Abtransportes der mineralischen Rohstoffe, sowie des vorgesehenen Speicherns,
 - 3. die vorgesehenen Sicherheitsmaßnahmen,
 - 4. Angaben über die zu erwartenden Emissionen durch den vorgesehenen Aufschluß und/oder Abbau und Angaben zu deren Minderung,
-- 5. die Beschreibung der Maßnahmen zum Schutz der Oberfläche und zur Sicherung der Oberflächennutzung nach Beendigung des Abbaus (§ 159) sowie
+- 5. die Beschreibung der Maßnahmen zum Schutz der Oberfläche und zur Sicherung der Oberflächennutzung nach Beendigung des Abbaus (§ 159) samt Angaben über die für diese Maßnahmen erforderlichen Kosten sowie
 - 6. Angaben über die vorgesehene Nutzung des Tagbaugeländes nach Einstellung der Bergbautätigkeit
 enthalten muß.
 (2) Dem Gewinnungsbetriebsplan sind, soweit nicht § 80 Abs. 2 anzuwenden ist, anzuschließen:
 - 1. Lagepläne in dreifacher Ausfertigung, in denen die Begrenzungen der Bergbaugebiete, die beabsichtigten Aufschluß- und Abbauabschnitte und die zu treffenden Vorkehrungen zum Schutz der Oberfläche und zur Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit enthalten sind,
-- 2. Unterlagen zur Glaubhaftmachung des Verfügens über die für die Ausführung des Gewinnungsbetriebsplanes voraussichtlich erforderlichen technischen und finanziellen Mittel sowie
-- 3. ein Verzeichnis der Grundstücke, auf denen der Aufschluß und/oder Abbau geplant ist, sowie der angrenzenden Grundstücke mit den Namen und Anschriften der Grundeigentümer.
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 21/2002)
+- 3. ein Verzeichnis der Grundstücke, auf denen der Aufschluß und/oder Abbau geplant ist, mit den Namen und Anschriften der Grundeigentümer.
 (3) Gewinnungsbetriebspläne nach Abs. 1 und aufzustellende Gewinnungsbetriebspläne in den Fällen des § 112 Abs. 1 zweiter Satz bedürfen hinsichtlich der vorgesehenen Arbeiten und beabsichtigten Maßnahmen der Genehmigung der Behörde.
 
 ## § 114
@@ -952,20 +993,20 @@ enthalten muß. Bezieht sich der Abschlußbetriebsplan auf die Einstellung der T
 (3) Abschlußbetriebspläne bedürfen hinsichtlich der vorgesehenen Arbeiten und beabsichtigten Maßnahmen der Genehmigung der Behörde.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12091429","since":"1999-01-01"} -->
+<!-- {"label":"§ 115","id":"NOR40026417","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Vorlage; Wesentliche Änderungen von Betriebsplänen**
 § 115. (1) Gewinnungs- und Abschlußbetriebspläne sind samt den zugehörigen Unterlagen in dreifacher Ausfertigung der zuständigen Behörde zur Genehmigung vorzulegen. Im Bedarfsfall kann diese weitere Ausfertigungen verlangen.
 (2) Unvollständige oder mangelhafte Betriebspläne sind zurückzuweisen, wenn sie innerhalb einer von der Behörde festzusetzenden Frist nicht ergänzt oder in dieser Frist die mitgeteilten Mängel nicht behoben werden.
-(3) Wesentliche Änderungen und Ergänzungen der Betriebspläne, besonders das Durchführen anderer als der ursprünglich vorgesehenen oder zusätzlichen Arbeiten oder Maßnahmen, sind der Behörde bekanntzugeben. Der Abs. 1 zweiter Satz und der Abs. 2 gelten sinngemäß. Wesentliche Änderungen von Betriebsplänen bedürfen der Genehmigung der Behörde. Eine wesentliche Änderung wird dann gegeben sein, wenn die Schutzinteressen nach § 116 Abs. 1, in den Fällen des § 80 auch die Schutzinteressen der §§ 82 und 83, beeinträchtigt werden.
+(3) Wesentliche Änderungen und Ergänzungen der Betriebspläne, besonders das Durchführen anderer als der ursprünglich vorgesehenen oder zusätzlichen Arbeiten oder Maßnahmen, bedürfen der Genehmigung der Behörde. Eine wesentliche Änderung eines Gewinnungsbetriebsplanes liegt vor, wenn die im § 116 Abs. 1 angeführten Schutzinteressen, in den Fällen des § 80 auch die in § 83 angeführten Schutzinteressen, beeinträchtigt werden. Ein Ansuchen um Genehmigung einer wesentlichen Änderung eines Gewinnungsbetriebsplanes hat die im § 113 Abs. 1 angeführten Angaben soweit zu enthalten, als dies zur Beurteilung der Auswirkungen der beabsichtigten Änderung auf die im § 116 Abs. 1 angeführten Schutzinteressen, in den Fällen des § 80 auch auf die in § 83 angeführten Schutzinteressen, erforderlich ist. Dem Ansuchen sind in den Fällen des § 80 die im § 80 Abs. 2 angeführten Unterlagen und in den Fällen des § 112 Abs. 1 zweiter Satz die im § 113 Abs. 2 angeführten Unterlagen anzuschließen, soweit diese jeweils für die beabsichtigte Änderung von Belang sind. Der Abs. 1 zweiter Satz und der Abs. 2 gelten sinngemäß. Für die Genehmigung einer wesentlichen Änderung eines Gewinnungsbetriebsplanes gilt in den Fällen des § 112 Abs. 1 zweiter Satz der § 116 sinngemäß; in den Fällen des § 80 gelten die §§ 81, 83 und 116 mit Ausnahme des Abs. 10 sinngemäß.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR12091430","since":"1999-01-01"} -->
+<!-- {"label":"§ 116","id":"NOR40026418","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Genehmigung von Gewinnungsbetriebsplänen**
 § 116. (1) Gewinnungsbetriebspläne sind, erforderlichenfalls unter Festsetzung von Bedingungen und Auflagen, wenn nötig auch nur befristet, zu genehmigen, wenn
 - 1. die im Betriebsplan angeführten Arbeiten, sofern sich diese nicht auf grundeigene mineralische Rohstoffe beziehen, durch Gewinnungsberechtigungen gedeckt sind,
-- 2. glaubhaft gemacht wird, daß über die für die Ausführung des Betriebsplanes erforderlichen technischen und finanziellen Mittel verfügt wird,
+- 2. sofern sich der Gewinnungsbetriebsplan auf das Gewinnen grundeigener mineralischer Rohstoffe bezieht, der (die) Grundeigentümer dem Ansuchenden das Gewinnen auf den nicht dem Ansuchenden gehörenden Grundstücken einschließlich des Rechtes zur Aneignung dieser mineralischen Rohstoffe überlassen hat (haben).
 - 3. gewährleistet ist, daß im Hinblick auf die Ausdehnung der Lagerstätte ein den bergtechnischen, bergwirtschaftlichen und sicherheitstechnischen Erfordernissen entsprechender Abbau dieser Lagerstätte erfolgt,
 - 4. ein sparsamer und schonender Umgang mit der Oberfläche gegeben ist und die zum Schutz der Oberfläche vorgesehenen Maßnahmen als ausreichend anzusehen sind,
 - 5. im konkreten Fall nach dem besten Stand der Technik vermeidbare Emissionen unterbleiben,
@@ -979,14 +1020,15 @@ enthalten muß. Bezieht sich der Abschlußbetriebsplan auf die Einstellung der T
 - 2. die Eigentümer der Grundstücke, auf deren Oberfläche der Aufschluß und/oder der Abbau erfolgt,
 - 3. Nachbarn: das sind im Sinne dieser Bestimmung alle Personen, die durch die Genehmigung des Gewinnungsbetriebsplanes gefährdet oder belästigt oder deren Eigentum oder sonstige dingliche Rechte gefährdet werden könnten. Als Nachbarn gelten nicht Personen, die sich vorübergehend in der Nähe des Gebietes, auf dem der Aufschluß/Abbau beabsichtigt ist, aufhalten und nicht im Sinne des vorherigen Satzes dinglich berechtigt sind. Als Nachbarn gelten jedoch die Inhaber von Einrichtungen, in denen sich, wie etwa in Beherbergungsbetrieben, Krankenanstalten und Heimen, regelmäßig Personen vorübergehend aufhalten, hinsichtlich des Schutzes dieser Personen und die Erhalter von Schulen hinsichtlich des Schutzes der Schüler, der Lehrer und der sonst in Schulen ständig beschäftigten Personen.
 - 4. Die Gemeinde (Standortgemeinde), auf deren Gebiet der Aufschluß und/oder Abbau beabsichtigt ist, zum Schutz der in Abs. 1 Z 4 bis 9 genannten Interessen. Die Gemeinde ist berechtigt, die genannten Interessen als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Beschwerde an den Verfassungsgerichtshof und den Verwaltungsgerichtshof zu erheben. Davon wird eine allfällige Parteistellung der Gemeinde als Trägerin von Privatrechten nicht beeinträchtigt.
-(4) Nach der erstmaligen Genehmigung eines Gewinnungsbetriebsplanes für bergfreie und bundeseigene mineralische Rohstoffe sowie für die untertägige Gewinnung von grundeigenen mineralischen Rohstoffen haben im Verfahren bei der Genehmigung eines nachfolgenden Gewinnungsbetriebsplanes die im Abs. 3 Z 2 bis 4 genannten Personen nur dann Parteistellung, wenn insbesondere durch eine wesentliche horizontale oder vertikale Ausweitung des Abbaus die Schutzinteressen nach Abs. 1 beeinträchtigt werden.
+(4) Nach der erstmaligen Genehmigung eines Gewinnungsbetriebsplanes für bergfreie und bundeseigene mineralische Rohstoffe, für die untertägige und für die unter- und obertägige Gewinnung grundeigener mineralischer Rohstoffe, im letzten Fall nur, wenn eine wechselseitige Beeinflussung der unter- und obertägigen Gewinnung gegeben ist, haben im Verfahren zur Genehmigung eines nachfolgenden Gewinnungsbetriebsplanes die im Abs. 3 Z 2 bis 4 genannten Personen nur Parteistellung, wenn durch eine wesentliche horizontale oder vertikale Ausweitung des Abbaus die Schutzinteressen nach Abs. 1 Z 4 bis 8 beeinträchtigt werden.
 (5) Vor Genehmigung des Gewinnungsbetriebsplanes sind, soweit hiedurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt insbesondere für die in § 149 Abs. 4 genannten Fälle. Ist eine qualitative oder quantitative Beeinträchtigung von Gewässern oder eine Gefährdung des Wasserhaushaltes zu befürchten, so ist dem Verfahren ein wasserfachlicher Sachverständiger beizuziehen, soweit nicht eine Bewilligungspflicht nach wasserrechtlichen Vorschriften gegeben ist.
 (6) Unter einer Gefährdung von Sachen ist die Möglichkeit einer bloßen Minderung des Verkehrswertes der Sache nicht zu verstehen.
-(7) Über die Anzeige um Genehmigung eines Gewinnungsbetriebsplanes ist eine mündliche Verhandlung an Ort und Stelle durchzuführen. Den Nachbarn nach Abs. 3 Z 3 sind Gegenstand, Zeit und Ort der mündlichen Verhandlung durch Anschlag in der Gemeinde sowie durch Verlautbarung in einer weitverbreiteten Tageszeitung im politischen Bezirk, wo sich die Grundstücke befinden, auf denen der Aufschluß und/oder der Abbau beabsichtigt ist, bekanntzugeben.
-(8) Vor Genehmigung des Gewinnungsbetriebsplanes darf nicht mit dem Gewinnen der mineralischen Rohstoffe begonnen werden.
+(7) Über die Anzeige um Genehmigung eines Gewinnungsbetriebsplanes ist eine mündliche Verhandlung an Ort und Stelle durchzuführen. Den Nachbarn nach Abs. 3 Z 3 sind Gegenstand, Zeit und Ort der mündlichen Verhandlung durch Anschlag in der Gemeinde sowie durch Verlautbarung in einer weitverbreiteten Tageszeitung oder einer wöchentlich erscheinenden Bezirkszeitung im politischen Bezirk, wo sich die Grundstücke befinden, auf denen der Aufschluß und/oder der Abbau beabsichtigt ist, bekanntzugeben.
+(8) Vor Genehmigung des Gewinnungsbetriebsplanes darf nicht mit dem Gewinnen der mineralischen Rohstoffe oder dem Speichern begonnen werden.
 (9) Jede länger als sechs Monate dauernde Unterbrechung sowie die Wiederaufnahme des Gewinnens, soweit nicht § 113 Abs. 1 gilt, sind der Behörde unverzüglich anzuzeigen. Bei Unterbrechung der Gewinnung ist auch die voraussichtliche Dauer der Unterbrechung anzugeben.
-(10) Handelt es sich um die Genehmigung eines Gewinnungsbetriebsplanes für die obertägige Gewinnung grundeigener mineralischer Rohstoffe, sind für dessen Genehmigung auch noch die §§ 81, 82 und 83 anzuwenden.
-(11) Für den Fall der Aufhebung eines Genehmigungsbescheides durch den Verwaltungsgerichtshof gilt § 119 Abs. 12 sinngemäß.
+(10) Handelt es sich um die Genehmigung eines Gewinnungsbetriebsplanes für die ausschließlich obertägige Gewinnung grundeigener mineralischer Rohstoffe, sind für dessen Genehmigung auch noch die §§ 81, 82 und 83 anzuwenden.
+(11) Wenn es erforderlich ist, kann die Behörde bei Genehmigung eines Gewinnungsbetriebsplanes vorschreiben, dass der Bergbauberechtigte bei Inangriffnahme des Abbaues die zu erwartenden Kosten der Maßnahmen zum Schutz der Oberfläche (Abs. 1 Z 4) und zur Sicherung der Oberflächennutzung nach Beendigung des Abbaues (Abs. 1 Z 8) sicherstellt. Die Vorschreibung einer Sicherheitsleistung ist insbesondere insoweit nicht erforderlich, als nach anderen Rechtsvorschriften eine angemessene Sicherheitsleistung o. dgl. für Maßnahmen, die dem Inhalt nach ebenfalls dem Schutz der Oberfläche und der Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit dienen, vorgeschrieben wurde. Die Sicherheitsleistung kann in jeder Art (Garantie, Versicherung, grundbücherliche Sicherstellung u. dgl.) erfolgen, sofern diese geeignet und ausreichend ist. Die Behörde kann die Sicherheitsleistung für die ihr oder der Vollstreckungsbehörde bei einer notwendigen Ersatzvornahme (§ 178) von Maßnahmen der in Satz 1 genannten Art entstandenen Kosten verwenden bzw. hiefür eine allfällige Versicherung in Anspruch nehmen. Die (verbliebene) Sicherheitsleistung ist dem Bergbauberechtigten in dem Maß auszufolgen, als mit einer weiteren Gefährdung der Oberfläche nicht mehr zu rechnen ist oder weitere Maßnahmen zur Sicherung der Oberflächennutzung nach Beendigung des Abbaues nicht mehr erforderlich sind.
+(12) Für den Fall der Aufhebung eines Genehmigungsbescheides durch den Verwaltungsgerichtshof gilt § 119 Abs. 12 sinngemäß.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12091431","since":"1999-01-01"} -->
@@ -1001,7 +1043,7 @@ enthalten muß. Bezieht sich der Abschlußbetriebsplan auf die Einstellung der T
 § 118. Unter einer Bergbauanlage ist jedes für sich bestehende, örtlich gebundene und künstlich geschaffene Objekt zu verstehen, das den im § 2 Abs. 1 angeführten Tätigkeiten zu dienen bestimmt ist.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR12091433","since":"1999-01-01"} -->
+<!-- {"label":"§ 119","id":"NOR40026419","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Bewilligung von Bergbauanlagen**
 § 119. (1) Zur Herstellung (Errichtung) von obertägigen Bergbauanlagen sowie von Zwecken des Bergbaus dienenden von der Oberfläche ausgehende Stollen, Schächten, Bohrungen mit Bohrlöchern ab 300 m Tiefe und Sonden ab 300 m Tiefe ist eine Bewilligung der Behörde einzuholen. Das Ansuchen um Erteilung einer Herstellungs-(Errichtungs)Bewilligung hat zu enthalten:
@@ -1012,7 +1054,7 @@ enthalten muß. Bezieht sich der Abschlußbetriebsplan auf die Einstellung der T
 - 5. handelt es sich um Bergbauanlagen mit Emissionsquellen, auch die für die Beurteilung der zu erwartenden Emissionen erforderlichen Unterlagen sowie
 - 6. gegebenenfalls einen Alarmplan für schwere Unfälle (gefährliche Ereignisse, bei denen das Leben oder die Gesundheit von Personen oder im großen Ausmaß dem Bergbauberechtigten nicht zur Benützung überlassene Sachen oder die Umwelt bedroht werden oder bedroht werden können).
 Im Bedarfsfall kann die Behörde weitere Ausfertigungen verlangen.
-(2) Über das Ansuchen ist eine mündliche Verhandlung an Ort und Stelle durchzuführen. Den Nachbarn nach Abs. 6 Z 3 sind Gegenstand, Zeit und Ort der mündlichen Verhandlung durch Anschlag in der Gemeinde sowie durch Verlautbarung in einer weitverbreiteten Tageszeitung im politischen Bezirk, wo sich die Grundstücke befinden, auf denen die Bergbauanlage errichtet werden soll, bekanntzugeben.
+(2) Über das Ansuchen ist eine mündliche Verhandlung an Ort und Stelle durchzuführen. Den Nachbarn nach Abs. 6 Z 3 sind Gegenstand, Zeit und Ort der mündlichen Verhandlung durch Anschlag in der Gemeinde sowie durch Verlautbarung in einer weitverbreiteten Tageszeitung oder einer wöchentlich erscheinenden Bezirkszeitung im politischen Bezirk, wo sich die Grundstücke befinden, auf denen die Bergbauanlage errichtet werden soll, bekanntzugeben.
 (3) Die Bewilligung ist, erforderlichenfalls unter Festsetzung von Bedingungen und Auflagen, wenn nötig auch nur befristet, zu erteilen, wenn
 - 1. die Bergbauanlage auf Grundstücken des Bewilligungswerbers hergestellt (errichtet) wird oder er nachweist, daß der Grundeigentümer der Herstellung (Errichtung) zugestimmt hat oder eine rechtskräftige Entscheidung nach §§ 148 bis 150 vorliegt,
 - 2. im konkreten Fall nach dem besten Stand der Technik (§ 109 Abs. 3) vermeidbare Emissionen unterbleiben,
@@ -1027,13 +1069,13 @@ Die Auflagen haben auch Maßnahmen zu umfassen, um schwere Unfälle (Abs. 1 Z 6)
 - 2. die Eigentümer der Grundstücke, auf deren Oberfläche oder in deren oberflächennahem Bereich die Bergbauanlage errichtet und betrieben wird,
 - 3. Nachbarn: das sind im Sinne dieser Bestimmung alle Personen, die durch die Herstellung (Errichtung) oder den Betrieb (die Benützung) der Bergbauanlage gefährdet oder belästigt oder deren Eigentum oder sonstige dingliche Rechte gefährdet werden könnten. Als Nachbarn gelten nicht Personen, die sich vorübergehend in der Nähe der Bergbauanlage aufhalten und nicht im Sinne des vorherigen Satzes dinglich berechtigt sind. Als Nachbarn gelten jedoch die Inhaber von Einrichtungen, in denen sich, wie etwa in Beherbergungsbetrieben, Krankenanstalten und Heimen, regelmäßig Personen vorübergehend aufhalten, hinsichtlich des Schutzes dieser Personen und die Erhalter von Schulen hinsichtlich des Schutzes der Schüler, der Lehrer und der sonst in Schulen ständig beschäftigten Personen.
 - 4. Bergbauberechtigte, soweit sie durch die Bergbauanlage in der Ausübung der Bergbauberechtigungen behindert werden könnten.
-(7) Vor Erteilung der Bewilligung sind, soweit hiedurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4 und, soweit es sich um obertägige Bergbauanlagen handelt, für die den Gemeinden zur Vollziehung zukommenden Angelegenheiten der örtlichen Gesundheitspolizei, vor allem aus dem Gesichtspunkt des Umweltschutzes, und der örtlichen Raumplanung. Werden wasserwirtschaftliche Interessen, insbesondere durch Lagerung oder Leitung wassergefährdender Stoffe, berührt, so ist auch das wasserwirtschaftliche Planungsorgan zu hören. Ist eine qualitative oder quantitative Beeinträchtigung von Gewässern oder eine Gefährdung des Wasserhaushaltes zu befürchten, so ist dem Verfahren ein wasserfachlicher Sachverständiger beizuziehen, soweit nicht eine Bewilligungspflicht nach wasserrechtlichen Vorschriften gegeben ist. Der § 31a Abs. 5 und 6 des Wasserrechtsgesetzes 1959 in der Fassung der Wasserrechtsgesetz-Novelle 1997 findet auf die Lagerung oder die Leitung wassergefährdender Stoffe, die für den Bergbau nicht benötigt werden, keine Anwendung.
+(7) Vor Erteilung der Bewilligung sind, soweit hiedurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4 und, soweit es sich um obertägige Bergbauanlagen handelt, für die den Gemeinden zur Vollziehung zukommenden Angelegenheiten der örtlichen Gesundheitspolizei, vor allem aus dem Gesichtspunkt des Umweltschutzes, und der örtlichen Raumplanung. Werden wasserwirtschaftliche Interessen, insbesondere durch Lagerung oder Leitung wassergefährdender Stoffe, berührt, so ist auch das wasserwirtschaftliche Planungsorgan zu hören. Ist eine qualitative oder quantitative Beeinträchtigung von Gewässern oder eine Gefährdung des Wasserhaushaltes zu befürchten, so ist dem Verfahren ein wasserfachlicher Sachverständiger beizuziehen, soweit nicht eine Bewilligungspflicht nach wasserrechtlichen Vorschriften gegeben ist.
 (8) Die Behörde hat im Herstellungs-(Errichtungs)Bescheid anzuordnen, daß die Bergbauanlage erst auf Grund einer Betriebsbewilligung in Betrieb genommen werden darf, wenn zum Zeitpunkt der Herstellungs-(Errichtungs)Bewilligung nicht ausreichend beurteilt werden kann, ob die die Auswirkungen des Betriebes der bewilligten Bergbauanlage betreffenden Auflagen des Bescheides die in Abs. 3 angeführten Interessen hinreichend schützen oder zur Erreichung dieses Schutzes andere oder zusätzliche Auflagen erforderlich sind. Die Behörde kann zu diesem Zweck auch einen befristeten Probebetrieb zulassen oder anordnen. Dieser darf höchstens zwei Jahre und im Falle einer Fristverlängerung insgesamt höchstens drei Jahre dauern. Im Betriebsbewilligungsbescheid ist unter Bedachtnahme auf Abs. 3 Z 2 bis 4 auch festzusetzen, ob, in welchen Abständen und durch wen die Bergbauanlage auf ihren ordnungsgemäßen Zustand zu überprüfen ist. Soweit in den im § 174 Abs. 1 außer diesem Bundesgesetz angeführten Rechtsvorschriften keine kürzeren Fristen vorgesehen sind, darf der Abstand der Überprüfungen von Bergbauanlagen nicht größer als fünf Jahre sein. Für das Verfahren zur Erteilung einer Betriebsbewilligung gelten die Absätze 2, 6 und 7.
-(9) Wenn es zur Wahrung der im Abs. 3 umschriebenen Interessen erforderlich ist, bedarf auch die Herstellung einer Änderung einer bewilligten Bergbauanlage einer Bewilligung. Diese Bewilligung hat auch die bereits bewilligte Anlage soweit zu umfassen, als es wegen der Änderung zur Wahrung der im Abs. 3 umschriebenen Interessen gegenüber der bereits bewilligten Anlagen erforderlich ist. Eine bewilligungspflichtige Änderung einer bewilligten Bergbauanlage liegt dann nicht vor, wenn mit der Änderung der Bergbauanlage weder qualitativ andere noch quantitativ zusätzliche Emissionen auftreten oder wenn es sich um eine gesetzlich oder bescheidmäßig angeordnete Sanierung (Abs. 11) der Bergbauanlage handelt.
+(9) Wenn es zur Wahrung der im Abs. 3 umschriebenen Interessen erforderlich ist, bedarf auch die Herstellung einer Änderung einer bewilligten Bergbauanlage einer Bewilligung. Diese Bewilligung hat auch die bereits bewilligte Anlage soweit zu umfassen, als es wegen der Änderung zur Wahrung der im Abs. 3 umschriebenen Interessen gegenüber der bereits bewilligten Anlagen erforderlich ist. Eine bewilligungspflichtige Änderung einer bewilligten Bergbauanlage liegt dann nicht vor, wenn mit der Änderung der Bergbauanlage weder qualitativ andere noch quantitativ zusätzliche Emissionen auftreten oder wenn es sich um eine gesetzlich oder bescheidmäßig angeordnete Sanierung (Abs. 11) der Bergbauanlage handelt. Ein Ansuchen um Erteilung einer Bewilligung für eine wesentliche Änderung einer bewilligungspflichtigen Bergbauanlage hat die im Abs. 1 angeführten Angaben und Unterlagen soweit zu enthalten, als dies für die Beurteilung der Bewilligungsvoraussetzungen nach Abs. 3 erforderlich ist. Abs. 1 letzter Satz, Abs. 2 bis 8 und 10 bis 12 gelten sinngemäß.
 (10) Bergbauanlagen, für die im Herstellungs-(Errichtungs)Bescheid keine Betriebsbewilligung vorgeschrieben ist, dürfen nach Eintritt der Rechtskraft des Bescheides betrieben werden, wenn die Auflagen bei der Herstellung (Errichtung) der Bergbauanlage erfüllt worden sind bzw. eingehalten werden. Für die Überprüfung des ordnungsgemäßen Zustandes gelten der vierte und fünfte Satz des Abs. 8. Der Inhaber der Bergbauanlage hat die projektsgemäße Ausführung, die Erfüllung bzw. Einhaltung der Auflagen sowie die beabsichtigte Inbetriebnahme der Behörde anzuzeigen. Diese hat sich längstens binnen Jahresfrist ab Einlangen der Anzeige in geeigneter Weise von der Übereinstimmung der Bergbauanlage mit der erteilten Bewilligung zu überzeugen und das Ergebnis dieser Überprüfung dem Inhaber der Bergbauanlage bekanntzugeben. Stellt die Behörde bei der Überprüfung fest, daß die bei der Erteilung der Bewilligung zur Herstellung (Errichtung) der Bergbauanlage festgesetzten Auflagen nicht erfüllt worden sind bzw. nicht eingehalten werden, hat die Behörde bis zur Behebung dieser Mängel die Benützung der Bergbauanlage im erforderlichen Umfang zu untersagen. Die Bestimmungen des § 179 Abs. 1 und 2 sind anzuwenden.
 (11) Ergibt sich nach Bewilligung einer Bergbauanlage, daß die gemäß Abs. 3 wahrzunehmenden Interessen trotz Einhaltung der im Bewilligungsbescheid vorgeschriebenen Auflagen nicht hinreichend geschützt sind, hat die Behörde die Sanierung bescheidmäßig anzuordnen und die nach dem besten Stand der Technik (§ 109 Abs. 3) und dem Stand der medizinischen und der sonst in Betracht kommenden Wissenschaften zur Erreichung dieses Schutzes erforderlichen anderen oder zusätzlichen Auflagen vorzuschreiben. Die Behörde hat solche Auflagen nicht vorzuschreiben, wenn sie unverhältnismäßig sind, vor allem wenn der mit der Erfüllung der Auflagen verbundene Aufwand außer Verhältnis zu dem mit den Auflagen angestrebten Erfolg steht. Dabei sind insbesondere Art, Menge und Gefährlichkeit der von der Bergbauanlage ausgehenden Emissionen sowie die Nutzungsdauer und die technischen Besonderheiten der Bergbauanlage zu berücksichtigen.
 (12) Wird ein Bewilligungsbescheid vom Verwaltungsgerichtshof aufgehoben, darf der Bewilligungswerber die betreffende Bergbauanlage bis zur Rechtskraft des Ersatzbescheides, längstens jedoch ein Jahr, weiter betreiben, wenn er die Bergbauanlage entsprechend dem aufgehobenen Bewilligungsbescheid betreibt. Das gilt nicht, wenn der Verwaltungsgerichtshof der Beschwerde, die zur Aufhebung des Bewilligungsbescheides führte, die aufschiebende Wirkung zuerkannt hatte.
-(13) Ob eine Bergbauanlage vorliegt, deren Herstellung einer Bewilligung nach Abs. 1 bedarf, entscheidet im Zweifel der Bundesminister für wirtschaftliche Angelegenheiten über Antrag des Bergbauberechtigten.
+(13) Ob eine Bergbauanlage oder eine Änderung einer bewilligten Bergbauanlage vorliegt, deren Herstellung einer Bewilligung nach Abs. 1 oder Abs. 9 bedarf, entscheidet im Zweifel auf Antrag des Bergbauberechtigten der Bundesminister für Wirtschaft und Arbeit.
 (14) Die Auflassung von Bergbauanlagen hat der Inhaber der Bergbauanlage der Behörde anzuzeigen. Eine Anzeige ist dann nicht erforderlich, wenn die Auflassung von Bergbauanlagen anläßlich der Einstellung der Gewinnung in einem Bergbau oder der Einstellung der Tätigkeit eines Bergbaubetriebes, einer selbständigen Betriebsabteilung oder eines größeren Teiles davon erfolgt und die vorgesehene Auflassung im Abschlußbetriebsplan angeführt ist.
 
 ## § 120
@@ -1043,17 +1085,82 @@ Die Auflagen haben auch Maßnahmen zu umfassen, um schwere Unfälle (Abs. 1 Z 6)
 (2) Ist das vom Bergbauberechtigten vorgelegte Sanierungskonzept zur Erfüllung der im Maßnahmenkatalog festgelegten Anforderungen geeignet, ist es von der Behörde erforderlichenfalls unter Vorschreibung von Auflagen zu genehmigen. Gleichzeitig ist dem Bergbauberechtigten die Verwirklichung des genehmigten Konzeptes innerhalb der sich aus dem Maßnahmenkatalog gemäß § 10 IG-L ergebenden Frist aufzutragen.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12091435","since":"1999-10-01"} -->
+<!-- {"label":"§ 121","id":"NOR40026420","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Maßnahmen für Aufbereitungsanlagen**
-§ 121. (1) Für die im Anhang I der Richtlinie 96/61/EG des Rates vom 24. September 1996 über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, Amtsblatt Nr. L 257/96, angeführten Aufbereitungsanlagen gelten zusätzlich zu §§ 119 und 120 die in den folgenden Absätzen angeführten Bestimmungen.
-(2) Das Ansuchen um Erteilung einer Herstellungs-(Errichtungs)Bewilligung hat Angaben über Roh- und Hilfsstoffe, sonstige Stoffe und Energie, die in der Bergbauanlage verwendet oder erzeugt werden, gegebenenfalls Angaben über erhebliche Auswirkungen der Emissionen auf die Umwelt sowie Angaben über die vorgesehenen Maßnahmen zur Überwachung der Emissionen in die Umwelt und ferner eine allgemein verständliche Zusammenfassung aller Angaben zu enthalten.
-(3) Wenn die beabsichtigte Herstellung (Errichtung) der im Abs. 1 genannten Bergbauanlage erhebliche Auswirkungen auf die Umwelt eines anderen Staates haben könnte, oder wenn ein Staat, der von den Auswirkungen des Vorhabens betroffen sein könnte, ein diesbezügliches Ersuchen stellt, hat die Behörde diesen Staat so früh wie möglich, spätestens im Zeitpunkt der Anberaumung einer mündlichen Verhandlung nach § 119 Abs. 2 über die beabsichtigte Herstellung (Errichtung) zu benachrichtigen, wobei verfügbare Informationen über mögliche grenzüberschreitende Auswirkungen als Unterlage beizuschließen sind.
-(4) Auf Grundlage der übermittelten Unterlagen sind von der Behörde erforderlichenfalls Konsultationen über mögliche grenzüberschreitende Auswirkungen und allfällige Maßnahmen zur Vermeidung oder Verminderung von schädlichen grenzüberschreitenden Umweltauswirkungen zu führen.
-(5) Die Behörde hat die Entscheidung über das Ansuchen zur Herstellung (Errichtung) der im Abs. 1 genannten Bergbauanlage dem betroffenen Staat zu übermitteln.
-(6) Für die Bestimmungen der Abs. 3 bis 5 gilt hinsichtlich Staaten, die nicht Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, der Grundsatz der Gegenseitigkeit.
-(7) Die Ergebnisse der Überwachung der Emissionen (Abs. 2) sowie alle Unfälle mit erheblichen Umweltauswirkungen sind unverzüglich der Behörde bekanntzugeben.
-(8) Eine über das zumutbare Maß hinausgehende Beeinträchtigung der Umwelt (§ 119 Abs. 5) liegt auch dann vor, wenn die in Erfüllung einer gemeinschaftsrechtlichen Verpflichtung für das Gebiet, in dem die Bergbauanlage hergestellt (errichtet) werden soll, festgestellten Immissionsgrenzwerte nicht eingehalten werden.
+§ 121. (1) Handelt es sich um eine in der Anlage 3 zur Gewerbeordnung 1994 angeführte Aufbereitungsanlage, so ist im Bewilligungsbescheid, in dem auf die eingelangten Stellungnahmen (§ 121d Abs. 2 und 5) Bedacht zu nehmen ist, über § 119 hinaus sicherzustellen, dass die Anlage so hergestellt, betrieben und aufgelassen wird, dass:
+- 1. alle geeigneten Vorsorgemaßnahmen gegen Umweltverschmutzungen (Abs. 2), insbesondere durch den Einsatz von dem Stand der Technik (§ 109 Abs. 3) entsprechenden technologischen Verfahren, Einrichtungen und Betriebsweisen, getroffen werden;
+- 2. Energie effizient verwendet wird;
+- 3. die notwendigen Maßnahmen ergriffen werden, um Unfälle zu verhindern und deren Folgen zu begrenzen;
+- 4. die erforderlichen Maßnahmen getroffen werden, um bei der Auflassung der Aufbereitungsanlage die Gefahr einer Umweltverschmutzung (Abs. 2) zu vermeiden und um einen zufrieden stellenden Zustand des Aufbereitungsanlagengeländes wiederherzustellen.
+(2) Umweltverschmutzung im Sinne des Abs. 1 ist die durch menschliche Tätigkeiten direkt oder indirekt bewirkte Freisetzung von Stoffen, Erschütterungen, Wärme oder Lärm in Luft, Wasser oder Boden, die der menschlichen Gesundheit oder der Umweltqualität schaden oder zu einer Schädigung von Sachwerten oder zu einer unzumutbaren Beeinträchtigung oder Störung des durch die Umwelt bedingten Wohlbefindens eines gesunden, normal empfindenden Menschen oder von anderen zulässigen Nutzungen der Umwelt führen können.
+(3) Soweit nicht bereits nach Abs. 1 geboten, hat der Bewilligungsbescheid für in der Anlage 3 zur Gewerbeordnung 1994 angeführte Aufbereitungsanlagen zu enthalten:
+- 1. jedenfalls Emissionsgrenzwerte für Schadstoffe, die in der Anlage 4 zur Gewerbeordnung 1994 genannt sind, sofern sie von der Aufbereitungsanlage in relevanter Menge emittiert werden können, wobei die mögliche Verlagerung der Verschmutzung von einem Medium (Wasser, Luft, Boden) in ein anderes zu berücksichtigen ist, um zu einem hohen Schutzniveau für die Umwelt insgesamt beizutragen; gegebenenfalls können andere technische Maßnahmen vorgesehen werden, die zu einem gleichwertigen Ergebnis führen;
+- 2. Anforderungen für die Überwachung der Emissionen (einschließlich Messmethodik, Messhäufigkeit und Bewertungsverfahren sowie Information der Behörde);
+- 3. erforderlichenfalls geeignete Auflagen zum Schutz des Bodens;
+- 4. Maßnahmen für andere als normale Betriebsbedingungen, soweit damit eine Gefahr für die Umwelt verbunden sein könnte.
+(4) Im Bewilligungsbescheid für in der Anlage 3 zur Gewerbeordnung 1994 angeführte Aufbereitungsanlagen sind über den Stand der Technik (§ 109 Abs. 3) hinausgehende bestimmte, geeignete Auflagen vorzuschreiben, wenn und soweit dies zur Verhinderung des Überschreitens eines gemeinschaftsrechtlich festgelegten Immissionsgrenzwertes erforderlich ist.
+(5) Im redaktionellen Teil zweier im Bundesland weit verbreiteter Tageszeitungen und im “Amtsblatt zur Wiener Zeitung” ist von der Behörde (§§ 170, 171) bekannt zu geben, dass die Entscheidung über die Bewilligung einer in der Anlage 3 zur Gewerbeordnung 1994 angeführten Aufbereitungsanlage innerhalb eines bestimmten, mindestens sechs Wochen betragenden Zeitraums bei der Behörde während der Amtsstunden zur Einsichtnahme aufliegt. Betriebs- und Geschäftsgeheimnisse sind zu wahren.
+(6) Bei in der Anlage 3 zur Gewerbeordnung 1994 angeführten Aufbereitungsanlagen, zu deren Herstellung, Betrieb oder Änderung auch nach anderen Verwaltungsvorschriften des Bundes eine Genehmigung (Bewilligung) zum Schutz vor Auswirkungen der Aufbereitungsanlage oder zum Schutz des Erscheinungsbildes der Aufbereitungsanlage erforderlich ist, entfallen, soweit im Folgenden nicht anderes bestimmt ist, gesonderte Genehmigungen (Bewilligungen) nach diesen anderen Verwaltungsvorschriften, es sind aber deren materiellrechtliche Genehmigungs-(Bewilligungs)Regelungen bei Erteilung der Bewilligung anzuwenden. Dem Verfahren sind Sachverständige für die von den anderen Verwaltungsvorschriften erfassten Gebiete beizuziehen. Die Bewilligung gilt auch als entsprechende Genehmigung (Bewilligung) nach den anderen Verwaltungsvorschriften des Bundes. Die Mitanwendung der Bestimmungen des Wasserrechtsgesetzes 1959 (WRG 1959), BGBl. Nr. 215, in der Fassung des Bundesgesetzes BGBl. I Nr. 155/1999, bezieht sich auf folgende mit der Herstellung und dem Betrieb der Aufbereitungsanlage verbundene Maßnahmen:
+- 1. Wasserentnahmen für Feuerlöschzwecke (§§ 9 und 10 WRG 1959);
+- 2. Erd- und Wasserwärmepumpen (§ 31c Abs. 6 WRG 1959);
+- 3. Abwassereinleitungen in Gewässer (§ 32 Abs. 2 lit. a, b und e WRG 1959), ausgenommen Abwassereinleitungen aus Anlagen zur Behandlung der in einer öffentlichen Kanalisation gesammelten Abwässer;
+- 4. Lagerung von Stoffen, die zur Folge haben, dass durch Eindringen (Versickern) von Stoffen in den Boden das Grundwasser verunreinigt wird (§ 32 Abs. 2 lit. c WRG 1959);
+- 5. Abwassereinleitungen in wasserrechtlich bewilligte Kanalisationsanlagen (§ 32b WRG 1959).
+Insbesondere sind die Bestimmungen des WRG 1959 betreffend Stand der Technik einschließlich der Gewährung von Ausnahmen vom Stand der Technik, persönliche Ladung von Parteien, Emissions- und Immissionsbegrenzungen sowie Überwachung jedenfalls mit anzuwenden. Über die mitanzuwendenden wasserrechtlichen Tatbestände ist in einem gesonderten Spruchpunkt abzusprechen.
+(7) Über Berufungen gegen im Verfahren nach Abs. 6 ergangene Bescheide des Landeshauptmanns (§ 171 Abs. 2 Z 2) entscheidet der Bundesminister für Wirtschaft und Arbeit; soweit wasserrechtliche Tatbestände mitvollzogen werden, ist im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu entscheiden.
+(8) Die Behörde (§§ 170, 171) hat das Bewilligungsverfahren gemäß Abs. 6 mit den anderen zuständigen Behörden zu koordinieren, wenn nach anderen, nicht gemäß Abs. 6 mitanzuwendenden Verwaltungsvorschriften eine Genehmigung, Bewilligung oder eine Anzeige zum Schutz vor Auswirkungen der Aufbereitungsanlage oder zum Schutz des Erscheinungsbildes der Aufbereitungsanlage erforderlich ist.
+(9) Die nach anderen Verwaltungsvorschriften des Bundes im Sinne des Abs. 6 bestehenden behördlichen Befugnisse und Aufgaben zur Überprüfung der Ausführung der Anlage, zur Kontrolle, zur Herstellung des gesetzmäßigen Zustands, zur Gefahrenabwehr, zur nachträglichen Konsensanpassung, zur Vorschreibung und Durchführung von Maßnahmen bei Errichtung, Betrieb, Änderung und Auflassung, der Wiederverleihung von Rechten von der Anlage 3 zur Gewerbeordnung 1994 unterliegenden Aufbereitungsanlagen sind von der Behörde (§§ 170, 171), hinsichtlich des Wasserrechtsgesetzes 1959 nur für die im Abs. 6 Z 1 bis 5 genannten Maßnahmen, wahrzunehmen. Die Zuständigkeit des Landeshauptmanns nach § 17 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 760/1992, bleibt unberührt. Die Bestimmungen betreffend die allgemeine Gewässeraufsicht (§§ 130 ff WRG 1959) bleiben unberührt.
+(10) Abs. 9 ist hinsichtlich der Aufgaben und Befugnisse, die nach dem Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/1999, den Arbeitsinspektionen obliegen, nicht anzuwenden.
+
+## § 121a
+<!-- {"label":"§ 121a","id":"NOR40026421","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+
+§ 121a. Für die Änderung einer in der Anlage 3 zur Gewerbeordnung 1994 angeführten Aufbereitungsanlage gilt Folgendes:
+- 1. Die wesentliche Änderung (das ist eine Änderung, die erhebliche nachteilige Auswirkungen auf den Menschen oder die Umwelt haben kann) bedarf einer Bewilligung im Sinne des § 121. Die Änderungsbewilligung hat auch die bereits genehmigte Aufbereitungsanlage soweit zu umfassen, als es wegen der Änderung zur Wahrung der im § 121 Abs. 1 umschriebenen Interessen gegenüber der bereits genehmigten Aufbereitungsanlage erforderlich ist.
+- 2. Eine Änderung des Betriebs (das ist die Änderung der Beschaffenheit oder der Funktionsweise oder eine Erweiterung der Aufbereitungsanlage, die Auswirkungen ausschließlich auf die Umwelt haben kann) ist der Behörde (§§ 170, 171) vom Inhaber der Aufbereitungsanlage vier Wochen vorher anzuzeigen. Die Behörde hat diese Anzeige, erforderlichenfalls unter Erteilung von bestimmten, geeigneten Aufträgen zur Erfüllung der im § 121 Abs. 1, 3 und 4 und in den nach § 121 Abs. 6 mitanzuwendenden Verwaltungsvorschriften festgelegten Anforderungen, mit Bescheid zur Kenntnis zu nehmen. Dieser Bescheid bildet einen Bestandteil des Bewilligungsbescheids.
+- 3. Auf eine weder unter Z 1 noch unter Z 2 fallende Änderung ist § 119 Abs. 9 anzuwenden, sofern dessen Voraussetzungen zutreffen.
+
+## § 121b
+<!-- {"label":"§ 121b","id":"NOR40026422","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+
+§ 121b. (1) Der Inhaber einer in der Anlage 3 zur Gewerbeordnung 1994 angeführten Aufbereitungsanlage hat jeweils innerhalb einer Frist von zehn Jahren zu prüfen, ob sich der seine Aufbereitungsanlage betreffende Stand der Technik (§ 109 Abs. 3) wesentlich geändert hat, und gegebenenfalls unverzüglich die erforderlichen, wirtschaftlich verhältnismäßigen (Abs. 2 Z 1) Anpassungsmaßnahmen zu treffen. Der Inhaber der Aufbereitungsanlage hat der Behörde (§§ 170, 171) unverzüglich eine Darstellung der Entwicklung des Standes der Technik und eine Darstellung der getroffenen Anpassungsmaßnahmen zu übermitteln. Hat der Inhaber der Aufbereitungsanlage Maßnahmen im Sinne des ersten Satzes nicht ausreichend getroffen, so hat die Behörde entsprechende Maßnahmen mit Bescheid anzuordnen. § 119 Abs. 11 bleibt unberührt.
+(2) Die Behörde hat auch vor Ablauf der Zehnjahresfrist gemäß Abs. 1 entsprechende Maßnahmen im Sinne des Abs. 1 mit Bescheid anzuordnen, wenn:
+- 1. sich wesentliche Veränderungen des Standes der Technik (§ 109 Abs. 3) ergeben haben, die eine erhebliche Verminderung der Emissionen ermöglichen, ohne unverhältnismäßig hohe Kosten zu verursachen,
+- 2. die Betriebssicherheit die Anwendung anderer Techniken erfordert, oder
+- 3. die durch die Anlage verursachte Umweltverschmutzung (§ 121 Abs. 2) so stark ist, dass neue Emissionsgrenzwerte festgelegt werden müssen.
+(3) Würden die gemäß Abs. 1 oder 2 vorzuschreibenden Maßnahmen eine in der Anlage 3 zur Gewerbeordnung 1994 angeführte Aufbereitungsanlage in ihrem Wesen verändern, so hat die Behörde dem Inhaber der Anlage mit Bescheid aufzutragen, zur Erreichung des hinreichenden Interessenschutzes und der Begrenzung der Emissionen von Luftschadstoffen nach dem Stand der Technik innerhalb einer dem hiefür erforderlichen Zeitaufwand angemessenen Frist ein Sanierungskonzept für die Anlage zur Genehmigung vorzulegen; für dieses Sanierungskonzept ist der Grundsatz der Verhältnismäßigkeit anzuwenden, das heißt, dass der Aufwand nicht außer Verhältnis zum angestrebten Erfolg stehen darf. Dabei sind insbesondere Art, Menge und Gefährlichkeit der von der Anlage ausgehenden Emissionen und der von ihr verursachten Immissionen sowie die Nutzungsdauer und die technischen Besonderheiten der Anlage zu berücksichtigen. Im Bescheid, mit dem die Sanierung genehmigt wird, hat die Behörde, erforderlichenfalls unter Vorschreibung bestimmter Auflagen, eine dem Zeitaufwand für die vorgesehenen Sanierungsmaßnahmen entsprechende Frist zur Durchführung der Sanierung festzulegen. § 119 Abs. 11 ist auf diese Sanierung nicht anzuwenden.
+
+## § 121c
+<!-- {"label":"§ 121c","id":"NOR40026423","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+
+§ 121c. Spätestens am 31. Dezember 2001 nach den bisher geltenden Rechtsvorschriften genehmigte, in der Anlage 3 zur Gewerbeordnung 1994 angeführte Aufbereitungsanlagen müssen den Anforderungen des § 121 bis spätestens 31. Oktober 2007 entsprechen. Der Inhaber einer Aufbereitungsanlage im Sinne des ersten Satzes hat der Behörde (§§ 170, 171) rechtzeitig vor dem 31. Oktober 2007 die Maßnahmen mitzuteilen, die er getroffen hat oder treffen wird, um die Anforderungen des ersten Satzes zu erfüllen. Sind die vom Inhaber der Aufbereitungsanlage mitgeteilten Anpassungsmaßnahmen nicht ausreichend, so hat die Behörde die entsprechenden Maßnahmen mit Bescheid anzuordnen; würden die vorzuschreibenden Maßnahmen die Aufbereitungsanlage in ihrem Wesen verändern, so hat die Behörde § 121b Abs. 3 sinngemäß anzuwenden.
+
+## § 121d
+<!-- {"label":"§ 121d","id":"NOR40026424","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+
+§ 121d. (1) Soweit nicht bereits nach § 119 erforderlich, hat ein Bewilligungsansuchen für eine gemäß § 121 zu genehmigende Aufbereitungsanlage folgende Angaben zu enthalten:
+- 1. die in der Aufbereitungsanlage verwendeten oder erzeugten Stoffe und Energien;
+- 2. eine Beschreibung des Zustands des Geländes der Aufbereitungsanlage;
+- 3. die Quellen der Emissionen aus der Aufbereitungsanlage;
+- 4. Art und Menge der vorhersehbaren Emissionen aus der Aufbereitungsanlage in jedes Umweltmedium;
+- 5. die zu erwartenden erheblichen Auswirkungen der Emissionen auf die Umwelt;
+- 6. Maßnahmen zur Überwachung der Emissionen;
+- 7. Maßnahmen zur Vermeidung oder, sofern dies nicht möglich ist, Verminderung der Emissionen;
+- 8. sonstige Maßnahmen zur Erfüllung der Voraussetzungen gemäß § 121;
+- 9. eine allgemein verständliche Zusammenfassung der vorstehenden sowie der gemäß § 119 Abs. 1 Z 1 und 4 erforderlichen Angaben. Sind Vorschriften des WRG 1959 mit anzuwenden (§ 121 Abs. 6), so hat der Bewilligungswerber schon vor dem Bewilligungsansuchen dem wasserwirtschaftlichen Planungsorgan die Grundzüge des Projekts anzuzeigen.
+(2) Im redaktionellen Teil zweier im Bundesland weit verbreiteter Tageszeitungen und im “Amtsblatt zur Wiener Zeitung” ist von der Behörde (§§ 170, 171) bekannt zu geben, dass das Bewilligungsansuchen gemäß Abs. 1 innerhalb eines bestimmten, mindestens sechs Wochen betragenden Zeitraums bei der Behörde während der Amtsstunden zur Einsichtnahme aufliegt und dass jedermann innerhalb dieses Zeitraums zum Bewilligungsansuchen Stellung nehmen kann; Betriebs- und Geschäftsgeheimnisse sind zu wahren. § 119 Abs. 3 bleibt unberührt.
+(3) Die Abs. 1 und 2 gelten sinngemäß für den Antrag um Bewilligung einer wesentlichen Änderung (§ 121a Z 1) einer dem § 121 unterliegenden Aufbereitungsanlage.
+(4) Wenn die Verwirklichung eines Projekts für eine dem § 121 unterliegende Aufbereitungsanlage oder für die wesentliche Änderung (§ 121a Z 1) einer solchen Aufbereitungsanlage erhebliche Auswirkungen auf die Umwelt eines anderen Staats haben könnte oder wenn ein von den Auswirkungen eines solchen Projekts möglicherweise betroffener Staat ein diesbezügliches Ersuchen stellt, so hat die Behörde diesen Staat, spätestens wenn die Bekanntgabe (Abs. 2) erfolgt, über das Projekt zu benachrichtigen; verfügbare Informationen über mögliche grenzüberschreitende Auswirkungen und über den Ablauf des Bewilligungsverfahrens sind diesem Staat zu erteilen. Dem Staat (erster Satz) ist eine angemessene Frist für die Mitteilung einzuräumen, ob er am Verfahren teilzunehmen wünscht.
+(5) Wünscht der Staat (Abs. 4 erster Satz) am Verfahren teilzunehmen, so sind ihm die Ansuchensunterlagen zuzuleiten und ist ihm eine angemessene Frist zur Stellungnahme einzuräumen. Diese Frist ist so zu bemessen, dass es dem am Verfahren teilnehmenden Staat ermöglicht wird, der Öffentlichkeit die Ansuchensunterlagen zugänglich zu machen und Gelegenheit zur Stellungnahme zu geben. Erforderlichenfalls sind Konsultationen über mögliche grenzüberschreitende Auswirkungen und allfällige Maßnahmen zur Vermeidung oder Verminderung schädlicher grenzüberschreitender Umweltauswirkungen zu führen.
+(6) Einem am Verfahren teilnehmenden Staat sind ferner die Ergebnisse des Ermittlungsverfahrens und die Entscheidung über das Bewilligungsansuchen zu übermitteln.
+(7) Wird im Rahmen eines in einem anderen Staat durchgeführten Verfahrens betreffend die Bewilligung oder die wesentliche Änderung (§ 121a Z 1) einer dem § 121 unterliegenden Aufbereitungsanlage das Bewilligungsansuchen übermittelt, so hat die Behörde im Sinne des Abs. 2 vorzugehen. Bei der Behörde eingelangte Stellungnahmen sind von der Behörde dem Staat zu übermitteln, in dem das Projekt, auf das sich das Bewilligungsansuchen bezieht, verwirklicht werden soll.
+(8) Die Abs. 4 bis 7 gelten für Staaten, die nicht Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, nur nach Maßgabe des Grundsatzes der Gegenseitigkeit.
+
+## § 121e
+<!-- {"label":"§ 121e","id":"NOR40026425","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+
+§ 121e. Der Inhaber einer in der Anlage 3 zur Gewerbeordnung 1994 angeführten Aufbereitungsanlage hat die Behörde (§§ 170, 171) unverzüglich über einen nicht unter § 182 fallenden Unfall mit erheblichen Auswirkungen auf die Umwelt zu unterrichten.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12091436","since":"1999-01-01"} -->
@@ -1091,14 +1198,14 @@ zurückzuführen ist.
 (4) Das Schutzklauselverfahren hat keine aufschiebende Wirkung für den Bescheid (Abs. 2) der Behörde. Ergibt das Schutzklauselverfahren, daß die sicherheitstechnischen Bedenken, die zur Untersagung oder zur Einschränkung des Inverkehrbringens geführt haben, unbegründet sind, so ist der Bescheid (Abs. 2) vom Bundesminister für wirtschaftliche Angelegenheiten aufzuheben.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12091439","since":"1999-01-01"} -->
+<!-- {"label":"§ 125","id":"NOR40026426","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **V. Abschnitt**
 **Verantwortliche Personen**
 **Betriebsleiter und Betriebsaufseher**
-§ 125. (1) Der Bergbauberechtigte hat für jeden Bergbaubetrieb und für jede selbständige Betriebsabteilung als verantwortliche Person für die Leitung einen Betriebsleiter und für die technische Aufsicht Betriebsaufseher zu bestellen.
-(2) Betriebsleiter und Betriebsaufseher dürfen nicht in dieser Funktion für einen anderen Bergbaubetrieb oder eine selbständige Betriebsabteilung, bei einem in mehrere selbständige Betriebsabteilungen gegliederten Bergbaubetrieb für eine andere selbständige Betriebsabteilung oder einen Bergbaubetrieb, bestellt sein. Mehrfachbestellungen sind zulässig, sofern die betreffende Person in der Lage ist, bei allen Bergbaubetrieben, für die sie verantwortlich sein soll, ihre Funktion einwandfrei auszuüben.
-(3) Erfordert es die Art des Bergbaubetriebes oder einer selbständigen Betriebsabteilung, hat der Bergbauberechtigte nachweislich dafür zu sorgen, daß der Betriebsleiter im Fall längerer Abwesenheit von einem für die Vertretung geeigneten Betriebsaufseher vertreten wird. Die Zeitdauer dieser Vertretung darf vier Wochen nicht überschreiten. Über Ansuchen des Bergbauberechtigten hat die Behörde die Zeitdauer der Vertretung auf bis zu drei Monate mit Bescheid zu verlängern, wenn der Betriebsaufseher die für die Leitung des Bergbaubetriebes oder der selbständigen Betriebsabteilung erforderlichen Voraussetzungen nach § 127 erfüllt.
+§ 125. (1) Der Bergbauberechtigte hat für jeden Bergbaubetrieb und für jede selbständige Betriebsabteilung einen Betriebsleiter und, soweit es die sichere und planmäßige Beaufsichtigung des Bergbaus erfordert, für die technische Aufsicht Betriebsaufseher zu bestellen. Diese Personen sind mit zur technisch sicheren und einwandfreien Ausübung der Bergbautätigkeit entsprechenden Befugnissen auszustatten. Bergbauberechtigte, die natürliche Personen sind, können die Funktion eines Betriebsleiters oder Betriebsaufsehers auch selbst innehaben.
+(2) Mehrfachbestellungen von Betriebsleitern und Betriebsaufsehern sind zulässig, sofern die betreffende Person unter Berücksichtigung der konkreten Umstände, wie insbesondere des Gefahrenpotenzials der einzelnen Bergbaubetriebe oder selbständigen Betriebsabteilungen und der Entfernung der einzelnen Bergbaubetriebe oder selbständigen Betriebsabteilungen, sowie der Art und des Umfanges des übertragenen Aufgabenbereiches in der Lage ist, bei allen Bergbaubetrieben und selbständigen Betriebsabteilungen, für die sie verantwortlich sein soll, ihre Funktion einwandfrei auszuüben. Soweit es sich um Kleinbetriebe geringer Gefährlichkeit handelt, sind höchstens fünf Mehrfachbestellungen, im Übrigen höchstens drei Mehrfachbestellungen zulässig. Kleinbetriebe geringer Gefährlichkeit sind Bergbaubetriebe oder selbständige Betriebsabteilungen, in denen weniger als 10 Personen beschäftigt sind und die Bergbaue geringer Gefährlichkeit (§ 112 Abs. 4) sind. Zur Berechnung der Personenzahl ist der Durchschnittswert jener drei Monate des Vorjahres, in denen der höchste Beschäftigtenstand gegeben war, heranzuziehen. Wenn sich die Zahl der Beschäftigten auf 10 oder mehr Personen erhöht, ist dies der Behörde unverzüglich mitzuteilen.
+(3) Erfordert es die Art des Bergbaubetriebes oder einer selbständigen Betriebsabteilung, hat der Bergbauberechtigte nachweislich dafür zu sorgen, dass der Betriebsleiter im Fall längerer Abwesenheit von jemandem vertreten wird, der zumindest die Voraussetzungen des § 127 für einen Betriebsaufseher aufweist. Die Zeitdauer dieser Vertretung darf vier Wochen nicht übersteigen. Über Ansuchen des Bergbauberechtigten hat die Behörde die Zeitdauer der Vertretung bis zu drei Monate mit Bescheid zu verlängern, wenn der Vertreter die für die Leitung des Bergbaubetriebes oder der selbständigen Betriebsabteilung erforderlichen Voraussetzungen nach § 127 erfüllt.
 (4) Der Bergbauberechtigte kann gleichartige Tätigkeiten ausübende Abteilungen verschiedener Bergbaubetriebe einem eigenen Betriebsleiter unterstellen. Die Abs. 1 bis 3 gelten sinngemäß.
 (5) Ist der Betriebsleiter, besonders infolge des großen Umfanges des Bergbaubetriebes oder der selbständigen Betriebsabteilung, der großen Entfernung der Arbeitsstellen voneinander oder des Ausmaßes und des Grades der allgemeinen Gefährdung, nicht in der Lage, den Betrieb oder die Betriebsabteilung den Erfordernissen der Sicherheit entsprechend zu leiten, so hat die zuständige Behörde (§ 129) dem Bergbauberechtigten die Unterteilung des Bergbaubetriebes in selbständige Betriebsabteilungen oder die Schaffung zusätzlicher selbständiger Betriebsabteilungen aufzutragen.
 
@@ -1108,38 +1215,33 @@ zurückzuführen ist.
 § 126. Der Bergbauberechtigte hat den Aufgabenbereich und die Befugnisse der Betriebsleiter und Betriebsaufseher bei deren Bestellung genau festzulegen. Hiebei hat er darauf zu achten, daß die Abgrenzung eindeutig ist und eine geordnete Zusammenarbeit gewährleistet wird.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR12091441","since":"1999-01-01"} -->
+<!-- {"label":"§ 127","id":"NOR40026427","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Voraussetzungen der Bestellung**
 § 127. (1) Als Betriebsleiter oder Betriebsaufseher dürfen nur Personen bestellt werden, die im Zeitpunkt ihrer Bestellung eine entsprechende Vorbildung (Abs. 2) oder bei Fehlen einer solchen die für die Leitung des betreffenden Bergbaubetriebes, der betreffenden selbständigen Betriebsabteilung oder der betreffenden Abteilungen im Fall des § 125 Abs. 4 oder die für die technische Aufsicht erforderlichen theoretischen Kenntnisse, eine hinreichend lange einschlägige praktische Verwendung (Abs. 4) und eine hinreichende Kenntnis der im § 174 angeführten Rechtsvorschriften (Abs. 5) aufweisen.
-(2) Als entsprechende Vorbildung zur Leitung eines Bergbaubetriebes, einer selbständigen Betriebsabteilung oder der Abteilungen im Fall des § 125 Abs. 4 gilt eine einschlägige Hochschulausbildung, bei Bauangelegenheiten, Maschinenbauangelegenheiten, elektrotechnischen Angelegenheiten oder anderen Angelegenheiten gewerblicher Natur auch eine Ausbildung an einer einschlägigen Lehranstalt oder eine durch den Besuch einer Lehrveranstaltung einschlägiger Art erfolgreich abgeschlossene Ausbildung (§ 133), als entsprechende Vorbildung zur technischen Aufsicht eine einschlägige Hochschulausbildung, die Ausbildung an einer einschlägigen Lehranstalt, eine durch den Besuch einer Lehrveranstaltung einschlägiger Art erfolgreich abgeschlossene Ausbildung oder eine abgeschlossene Ausbildung in einem einschlägigen Lehrberuf.
+(2) Als entsprechende Vorbildung zur Leitung eines Bergbaubetriebes, einer selbständigen Betriebsabteilung oder der Abteilungen im Fall des § 125 Abs. 4 gilt eine einschlägige Hochschulausbildung, bei Bauangelegenheiten, Maschinenbauangelegenheiten, elektrotechnischen Angelegenheiten oder anderen Angelegenheiten gewerblicher Natur sowie bei Kleinbetrieben geringer Gefährlichkeit (§ 125 Abs. 2) auch eine Ausbildung an einer einschlägigen Lehranstalt oder eine durch den Besuch einer Lehrveranstaltung einschlägiger Art erfolgreich abgeschlossene Ausbildung (§ 133), als entsprechende Vorbildung zur technischen Aufsicht eine einschlägige Hochschulausbildung, die Ausbildung an einer einschlägigen Lehranstalt, eine durch den Besuch einer Lehrveranstaltung einschlägiger Art erfolgreich abgeschlossene Ausbildung oder eine abgeschlossene Ausbildung in einem einschlägigen Lehrberuf.
 (3) Eine an einer ausländischen Hochschule oder Lehranstalt oder durch den Besuch einer ausländischen Lehrveranstaltung erfolgreich abgeschlossene Ausbildung gilt dann als einschlägig im Sinne des Abs. 2, wenn sie der entsprechenden erfolgreich abgeschlossenen Ausbildung an einer inländischen Hochschule oder Lehranstalt oder der erfolgreich abgeschlossenen Ausbildung durch eine Lehrveranstaltung gleichwertig ist. Über die Gleichwertigkeit entscheidet unter Bedachtnahme auf § 142 der Bundesminister für wirtschaftliche Angelegenheiten mit Bescheid, bei einer Hochschulausbildung nach Anhörung des Bundesministers für Wissenschaft und Verkehr, bei Ausbildung an einer Lehranstalt nach Anhörung des Bundesministers für Unterricht und kulturelle Angelegenheiten.
 (4) Die praktische Verwendung muß einschlägiger Art und bei entsprechender Vorbildung von mindestens dreijähriger Dauer gewesen sein. Bei Absolventen mit einschlägiger Hochschulausbildung gilt für die technische Aufsicht eine vor oder während der Studien geleistete praktische Tätigkeit in der in den Studienplänen festgelegten Dauer als hinreichend lange einschlägige praktische Verwendung. Fehlt die entsprechende Vorbildung, so muß die einschlägige praktische Verwendung mindestens fünf Jahre gedauert haben.
-(5) Eine hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften gilt für Betriebsleiter und Betriebsaufseher als nachgewiesen, wenn sie eine Lehrveranstaltung einschlägiger Art an einer Hochschule oder Lehranstalt besucht haben und sie ein Zeugnis über die erfolgreiche Ablegung einer Prüfung über den vorgetragenen Stoff erhalten haben. Eine hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften ist auch anzunehmen, wenn der Betriebsleiter oder Betriebsaufseher schon einmal in der gleichen Funktion bestellt gewesen ist und nach den Bestimmungen dieses Bundesgesetzes anerkannt worden ist oder nach dem Berggesetz 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, anerkannt worden ist oder als anerkannt gilt. Sonst kann der Nachweis nur durch eine Prüfung durch den Bundesminister für wirtschaftliche Angelegenheiten erbracht werden. Hierüber hat dieser ein Zeugnis auszustellen.
-(6) Die für die Leitung eines Bergbaubetriebes, einer selbständigen Betriebsabteilung oder der Abteilungen im Fall des § 125 Abs. 4 oder die für die technische Aufsicht erforderlichen theoretischen Kenntnisse sind bei Fehlen einer entsprechenden Vorbildung durch Vorlage von Prüfungszeugnissen sowie Bestätigungen über den erfolgreich abgeschlossenen Besuch von Kursen u. dgl. oder durch eine bestandene Prüfung durch Sachverständige nachzuweisen. Die Sachverständigen sind vom Bundesminister für wirtschaftliche Angelegenheiten zu bestimmen und in einer Sachverständigenliste zu veröffentlichen. Die theoretischen Kenntnisse sind auch als gegeben anzusehen, wenn ein Betriebsleiter oder Betriebsaufseher schon einmal in der gleichen Funktion bestellt gewesen ist und von der zuständigen Behörde nach diesem Bundesgesetz anerkannt worden ist oder nach den Bestimmungen des Berggesetzes 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, anerkannt worden ist oder als anerkannt gilt und sich der neue Aufgabenbereich nach Art und Umfang vom früheren nicht erheblich unterscheidet.
+(5) Eine hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften gilt für Betriebsleiter und Betriebsaufseher als nachgewiesen, wenn sie eine Lehrveranstaltung einschlägiger Art an einer Hochschule oder Lehranstalt besucht haben und sie ein Zeugnis über die erfolgreiche Ablegung einer Prüfung über den vorgetragenen Stoff erhalten haben. Eine hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften ist auch dann anzunehmen, wenn der Betriebsleiter oder Betriebsaufseher schon einmal in der gleichen Funktion bestellt gewesen ist und nach den Bestimmungen dieses Bundesgesetzes anerkannt oder vorgemerkt worden ist oder nach den Bestimmungen des Berggesetzes 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, anerkannt worden ist oder als anerkannt gilt. Sonst kann der Nachweis nur durch eine Prüfung durch den Bundesminister für wirtschaftliche Angelegenheiten erbracht werden. Hierüber hat dieser ein Zeugnis auszustellen.
+(6) Die für die Leitung eines Bergbaubetriebes, einer selbständigen Betriebsabteilung oder der Abteilungen im Fall des § 125 Abs. 4 oder die für die technische Aufsicht erforderlichen theoretischen Kenntnisse sind bei Fehlen einer entsprechenden Vorbildung durch Vorlage von Prüfungszeugnissen sowie Bestätigungen über den erfolgreich abgeschlossenen Besuch von Kursen u. dgl. oder durch eine bestandene Prüfung durch Sachverständige nachzuweisen. Die Sachverständigen sind vom Bundesminister für wirtschaftliche Angelegenheiten zu bestimmen und in einer Sachverständigenliste zu veröffentlichen. Die theoretischen Kenntnisse sind auch als gegeben anzusehen, wenn ein Betriebsleiter oder Betriebsaufseher schon einmal in der gleichen Funktion bestellt gewesen ist und nach den Bestimmungen dieses Bundesgesetzes anerkannt oder vorgemerkt worden ist oder nach den Bestimmungen des Berggesetzes 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, anerkannt worden ist oder als anerkannt gilt und sich der neue Aufgabenbereich nach Art und Umfang vom früheren nicht erheblich unterscheidet.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR12091442","since":"1999-01-01"} -->
+<!-- {"label":"§ 128","id":"NOR40026428","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-§ 128. (1) Der Bergbauberechtigte hat der zuständigen Behörde die Betriebsleiter und Betriebsaufseher umgehend nach deren Bestellung unter Angabe ihrer Aufgabenbereiche und Befugnisse, ihrer Vorbildung und bisherigen Tätigkeit unter Beifügung von Unterlagen hierüber sowie über die hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften bekanntzugeben.
-(2) Die Unterlagen sind im Original oder in gerichtlich oder notariell beglaubigter Abschrift oder Ablichtung, fremdsprachige Nachweise überdies in beglaubigter Übersetzung vorzulegen.
+§ 128. (1) Der Bergbauberechtigte hat dem Bundesminister für Wirtschaft und Arbeit die Betriebsleiter und Betriebsaufseher umgehend nach deren Bestellung unter Angabe ihrer Aufgabenbereiche und Befugnisse, ihrer Vorbildung und bisherigen Tätigkeit unter Beifügung von Unterlagen hierüber sowie über die hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften bekannt zu geben. Ist die bestellte Person auch für Bergbaubetriebe oder selbständige Betriebsabteilungen anderer Bergbauberechtigter bestellt (Mehrfachbestellung), so hat sie alle Bergbauberechtigte, für die sie tätig ist, anzugeben.
+(2) Die Unterlagen sind im Original oder in Ablichtung (Abschrift) vorzulegen. Bei Zweifeln kann der Bundesminister für Wirtschaft und Arbeit die Vorlage der Originale oder beglaubigter Ablichtungen (Abschriften) der Unterlagen verlangen. Fremdsprachigen Nachweisen ist eine beglaubigte Übersetzung beizufügen.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR12091443","since":"1999-01-01"} -->
+<!-- {"label":"§ 129","id":"NOR40026429","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Zuständigkeit**
-§ 129. Zur Anerkennung der Bestellung von Betriebsleitern und Betriebsaufsehern ist zuständig:
-- 1. der Bundesminister für wirtschaftliche Angelegenheiten
-  - - in den im § 171 Abs. 1 nicht genannten Fällen sowie
-  - - in den im § 171 Abs. 1 genannten Fällen, wenn sich der Bereich des Bergbaubetriebes, der selbständigen Betriebsabteilung oder der Abteilungen im Fall des § 125 Abs. 4 über ein Bundesland hinaus erstreckt oder bei Mehrfachbestellungen die Bergbaubetriebe in zwei oder mehr Bundesländern liegen;
-- 2. der Landeshauptmann in den im § 171 Abs. 1 genannten Fällen, wenn sich der Bereich des Bergbaubetriebes, der selbständigen Betriebsabteilung oder der Abteilungen im Fall des § 125 Abs. 4 über den politischen Bezirk hinaus erstreckt oder bei Mehrfachbestellungen die Bergbaubetriebe in zwei oder mehr politischen Bezirken liegen;
-- 3. die Bezirksverwaltungsbehörde in den übrigen Fällen.
+§ 129. Zur Vormerkung der Bestellung von Betriebsleitern und Betriebsaufsehern ist der Bundesminister für Wirtschaft und Arbeit zuständig.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR12091444","since":"1999-01-01"} -->
+<!-- {"label":"§ 130","id":"NOR40026430","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-**Anerkennung der Bestellung**
-§ 130. Die Bestellung von Betriebsleitern und Betriebsaufsehern ist mit Bescheid von der Behörde anzuerkennen, wenn die bestellten Personen die Voraussetzung des § 127 erfüllen.
+**Mitteilung über die Vormerkung**
+§ 130. Wenn die vom Bergbauberechtigten vorgelegten Unterlagen § 128 entsprechen und die Voraussetzungen nach § 125 Abs. 2 und § 127 erfüllt sind, hat der Bundesminister für Wirtschaft und Arbeit dem Bergbauberechtigten sowie dem bestellten Betriebsleiter oder Betriebsaufseher und in den Fällen des § 171 Abs. 1 der zuständigen Bezirksverwaltungsbehörde die Entgegennahme und Vormerkung der Anzeige schriftlich mitzuteilen. Entsprechen die vorgelegten Unterlagen nicht § 128, hat der Bundesminister für Wirtschaft und Arbeit dem Bergbauberechtigten aufzutragen, diese Unterlagen binnen einer angemessenen Frist zu ergänzen. Wird diesem Auftrag nicht oder nur unzureichend nachgekommen, ist die Anzeige mit Bescheid zurückzuweisen. Sind die Voraussetzungen nach § 127 nicht erfüllt oder liegt eine dem § 125 Abs. 2 widersprechende Mehrfachbestellung vor oder gibt die bestellte Person trotz Aufforderung die Bergbauberechtigten, für die sie tätig ist, nicht bekannt, ist die Anzeige mit Bescheid abzuweisen. Dies ist in den Fällen des § 171 Abs. 1 der zuständigen Bezirksverwaltungsbehörde mitzuteilen.
 
 ## § 131
 <!-- {"label":"§ 131","id":"NOR12091445","since":"1999-01-01"} -->
@@ -1148,11 +1250,11 @@ zurückzuführen ist.
 § 131. Das Ausscheiden oder die Betrauung des Betriebsleiters oder Betriebsaufsehers mit einer anderen Funktion dieser Art hat der Bergbauberechtige der zuständigen Behörde unverzüglich anzuzeigen. Die Entgegennahme der Anzeige und die Berücksichtigung in den Vormerkungen ist dem Bergbauberechtigten schriftlich mitzuteilen.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR12091446","since":"1999-01-01"} -->
+<!-- {"label":"§ 132","id":"NOR40026431","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Abberufung**
-§ 132. (1) Stellt die zuständige Behörde fest, daß die bestellte Person nicht den Erfordernissen des § 127 entspricht oder sie nicht mehr zur einwandfreien Ausübung ihrer Funktion geeignet ist, hat sie dem Bergbauberechtigten die unverzügliche Abberufung der bestellten Person und die Bestellung einer geeigneten anderen Person in einer angemessenen, drei Monate nicht überschreitenden Frist mit Bescheid aufzutragen. Dies hat für Betriebsleiter oder Betriebsaufseher, die von verschiedenen Bergbauberechtigten mehrfach oder für mehrere Funktionen bestellt worden sind und nicht mehr zur einwandfreien Ausübung ihrer Funktion geeignet sind, gegenüber jenen Bergbauberechtigten zu erfolgen, bei deren Bergbaubetrieben, selbständigen Betriebsabteilungen oder Abteilungen im Fall des § 125 Abs. 3 die bestellte Person nicht dem § 127 entspricht oder sie ihre Funktion nicht mehr einwandfrei ausüben kann.
-(2) Hat der Bergbauberechtigte innerhalb der festgesetzten Frist nach Abs. 1 keine geeignete andere Person als Betriebsleiter bekanntgegeben, hat die zuständige Behörde die Weiterführung des Bergbaubetriebes, der selbständigen Betriebsabteilung oder der Abteilungen im Fall des § 125 Abs. 3 bis zur Bestellung einer geeigneten anderen Person mit Bescheid zu untersagen.
+§ 132. (1) Stellt die Behörde fest, dass die bestellte Person nicht mehr den Erfordernissen des § 127 entspricht oder sie nicht zur einwandfreien Ausübung ihrer Funktion geeignet ist oder dass eine § 125 Abs. 2 widersprechende Mehrfachbestellung oder eine § 135 Abs. 1 dritter Satz widersprechende Bestellung vorliegt, oder wenn eine bestellte verantwortliche Person der Behörde gegenüber erklärt, dass sie ihre Funktion zurückgelegt hat, oder wenn ein abweisender Bescheid nach § 130 vorletzter Satz ergangen ist, hat die Behörde dem Bergbauberechtigten die unverzügliche Abberufung der bestellten Person und die Bestellung einer geeigneten anderen Person in einer angemessenen, drei Monate nicht übersteigenden Frist mit Bescheid aufzutragen. Dies hat für Betriebsleiter oder Betriebsaufseher, die von verschiedenen Bergbauberechtigten mehrfach oder für mehrere Funktionen bestellt worden sind und nicht zur einwandfreien Ausübung ihrer Funktion geeignet sind, gegenüber jenen Bergbauberechtigten zu erfolgen, bei deren Bergbaubetrieben, selbständigen Betriebsabteilungen oder Abteilungen im Fall des § 125 Abs. 4 die bestellte Person nicht mehr § 127 entspricht oder sie ihre Funktion nicht einwandfrei ausübt.
+(2) Hat der Bergbauberechtigte innerhalb der festgesetzten Frist nach Abs. 1 dem Bundesminister für Wirtschaft und Arbeit keine geeignete andere Person als Betriebsleiter bekannt gegeben, hat die Behörde die Weiterführung des Bergbaubetriebes, der selbständigen Betriebsabteilung oder der Abteilungen im Fall des § 125 Abs. 4 bis zur Bestellung einer geeigneten anderen Person mit Bescheid zu untersagen. Dies gilt auch dann, wenn der Bergbauberechtigte die Bestellung verantwortlicher Personen oder deren Bekanntgabe nach § 128 Abs. 1 unterlässt.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR12091447","since":"1999-01-01"} -->
@@ -1161,52 +1263,46 @@ zurückzuführen ist.
 § 133. Nähere Vorschriften über die verlangte Vorbildung, über die Erfordernisse der Gleichwertigkeit einer Ausbildung an einer ausländischen Hochschule, Lehranstalt oder durch eine ausländische Lehrveranstaltung die Art der erforderlichen praktischen Verwendung, die Prüfung nach § 127 Abs. 5 und den Nachweis der erforderlichen theoretischen Kenntnisse über die Leitung eines Bergbaubetriebes, einer selbständigen Betriebsabteilung und der Abteilungen im Fall des § 125 Abs. 3 sowie für die technische Aufsicht bei Fehlen einer entsprechenden Vorbildung erläßt der Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR12091448","since":"1999-01-01"} -->
+<!-- {"label":"§ 134","id":"NOR40026432","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Leitung und technische Aufsicht bei Tätigkeiten von Fremdunternehmern**
-§ 134. (1) Fremdunternehmer haben der im § 129 genannten Behörde vor Aufnahme der ihnen vom Bergbauberechtigten übertragenen Tätigkeiten die für die Leitung und technische Aufsicht verantwortlichen Personen unter Angabe der Aufgabenbereiche und Befugnisse bekanntzugeben und nachzuweisen, daß die namhaft gemachten Personen über eine hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften verfügen, soweit diese für die Ausführung der Tätigkeiten in Betracht kommen. Der § 126 zweiter Satz und der § 127 Abs. 5 gelten sinngemäß.
-(2) Werden die im § 2 Abs. 1 genannten Tätigkeiten durch einen Fremdunternehmer ausgeübt und ist es aus Gründen der Sicherheit erforderlich, hat die im § 129 genannte Behörde dem Fremdunternehmer mit Bescheid aufzutragen, mit der Leitung und der technischen Aufsicht Personen zu betrauen, die den im § 127 genannten Erfordernissen entsprechen. Die Bestellung geeigneter Personen ist der im § 129 genannten Behörde unverzüglich anzuzeigen. Für die Anzeige gilt § 128. Diese Behörde hat die Bestellung mit Bescheid anzuerkennen. Stellt die im § 129 genannte Behörde fest, daß die bestellte Person nicht den Erfordernissen des § 127 entspricht oder nicht mehr zur einwandfreien Ausübung ihrer Funktion geeignet ist, ist § 132 mit der Maßgabe anzuwenden, daß der Fremdunternehmer bis zur Bestellung einer geeigneten anderen Person die ihm vom Bergbauberechtigten übertragenen Tätigkeiten einzustellen hat.
-(3) Werden von Fremdunternehmern ausschließlich Tätigkeiten gewerblicher Natur obertags durchgeführt, so entfällt eine Anzeige nach Abs. 1. Der Bergbauberechtigte hat diesfalls eine Liste der für die Leitung und technische Aufsicht verantwortlichen Personen der Fremdunternehmer zu führen. Diese Personen sind vom Bergbauberechtigten vor Aufnahme der Tätigkeiten soweit über die im § 174 Abs. 1 angeführten Rechtsvorschriften zu belehren, als diese für die Ausübung der Tätigkeiten in Betracht kommen.
+§ 134. (1) Fremdunternehmer haben der Behörde, soweit sie nicht ausschließlich Tätigkeiten gewerblicher Natur obertags durchführen, vor Aufnahme der ihnen vom Bergbauberechtigten übertragenen Tätigkeiten die für die Leitung und technische Aufsicht verantwortlichen Personen unter Angabe der Aufgabenbereiche und Befugnisse bekannt zu geben. § 126 zweiter Satz gilt sinngemäß.
+(2) Ist es aus Gründen der Sicherheit erforderlich, hat die Behörde dem Fremdunternehmer mit Bescheid aufzutragen, mit der Leitung und technischen Aufsicht Personen zu betrauen, die den im § 127 genannten Erfordernissen entsprechen. Die Bestellung geeigneter Personen ist dem Bundesminister für Wirtschaft und Arbeit unverzüglich anzuzeigen. §§ 128 und 130 gelten sinngemäß. § 132 ist mit der Maßgabe anzuwenden, dass der Fremdunternehmer bis zur Bestellung einer geeigneten anderen Person die ihm vom Bergbauberechtigten übertragenen Tätigkeiten einzustellen hat.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR12091449","since":"1999-01-01"} -->
+<!-- {"label":"§ 135","id":"NOR40026433","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Verantwortliche Markscheider**
-§ 135. (1) Der Bergbauberechtigte hat für jeden Bergbaubetrieb einen verantwortlichen Markscheider zu bestellen. Dieser hat vor allem die Anfertigung und Führung des Bergbaukartenwerkes und die Vermessungen beim Bergbau zu beaufsichtigen, Aufgaben der bergbaulichen Raumordnung (Bergbaugebiete) und der bergbaulichen Sicherungspflicht wahrzunehmen und bergschadenkundliche Aufgaben, besonders zum Schutz der Oberfläche und zur Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit, zu erfüllen.
-(2) Ein verantwortlicher Markscheider kann von einem Bergbauberechtigten auch für mehrere Bergbaubetriebe oder auch noch von anderen Bergbauberechtigten als verantwortlicher Markscheider bestellt werden, wenn er in der Lage ist, bei allen Bergbaubetrieben, für die er verantwortlich sein soll, seine Funktion einwandfrei auszuüben.
+§ 135. (1) Der Bergbauberechtigte hat für jeden Bergbaubetrieb einen verantwortlichen Markscheider zu bestellen. Dieser hat vor allem die Anfertigung und Führung des Bergbaukartenwerkes und die Vermessungen beim Bergbau zu beaufsichtigen, Aufgaben der bergbaulichen Raumordnung (Bergbaugebiete) und der bergbaulichen Sicherungspflicht wahrzunehmen und bergschadenkundliche Aufgaben, besonders zum Schutz der Oberfläche und zur Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit, zu erfüllen. Ein verantwortlicher Markscheider darf nicht gleichzeitig als verantwortliche Person (Betriebsleiter, Betriebsaufseher, Leitung und technische Aufsicht bei Tätigkeiten von Fremdunternehmern) desselben Bergbaubetriebes oder einer selbständigen Betriebsabteilung desselben Bergbaubetriebes bestellt sein. Hievon kann der Bundesminister für Wirtschaft und Arbeit im Einzelfall mit Bescheid eine Ausnahme zulassen, wenn die markscheiderischen Aufgaben beim betreffenden Bergbaubetrieb nach Schwierigkeit und Umfang gering sind.
+(2) Ein verantwortlicher Markscheider kann von einem Bergbauberechtigten auch für mehrere Bergbaubetriebe oder auch noch von anderen Bergbauberechtigten als verantwortlicher Markscheider bestellt werden, wenn er in der Lage ist, bei allen Bergbaubetrieben, für die er verantwortlich sein soll, seine Funktion einwandfrei auszuüben. Hiebei sind neben der Zahl der Bergbaubetriebe insbesondere der unter Berücksichtigung der Bergbaubetriebsart und größe durchschnittliche jährliche Zeitaufwand für die Betreuung der einzelnen Bergbaubetriebe, die örtliche Entfernung der Bergbaubetriebe sowie die technische Ausstattung und gegebenenfalls die Anzahl und Qualifikation der Personen, deren Hilfe sich der verantwortliche Markscheider bedienen kann, zu berücksichtigen.
 (3) Wenn es die einwandfreie Führung des Bergbaukartenwerkes oder die ordnungsgemäße Ausführung der vermessungs- und bergschadenskundlichen Aufgaben erfordert, hat der Bergbauberechtigte auch dafür zu sorgen, daß der verantwortliche Markscheider im Fall längerer Abwesenheit von einer im Sinn des § 138 geeigneten Person vertreten wird.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR12091450","since":"1999-01-01"} -->
+<!-- {"label":"§ 136","id":"NOR40026434","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-§ 136. Der Bergbauberechtigte hat der zuständigen Behörde (§ 137) den verantwortlichen Markscheider umgehend nach dessen Bestellung unter Angabe der Vorbildung und bisherigen Tätigkeit unter Beifügung von Unterlagen hierüber sowie über die hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften bekanntzugeben. Der § 128 Abs. 2 gilt sinngemäß.
+§ 136. Der Bergbauberechtigte hat dem Bundesminister für Wirtschaft und Arbeit den verantwortlichen Markscheider umgehend nach dessen Bestellung unter Angabe der Vorbildung und bisherigen Tätigkeit unter Beifügung von Unterlagen hierüber sowie über die hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften bekannt zu geben. Ist die bestellte Person auch für Bergbaubetriebe anderer Bergbauberechtigter bestellt, so hat sie alle Bergbauberechtigte, für die sie tätig ist, anzugeben. Der § 128 Abs. 2 gilt sinngemäß.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR12091451","since":"1999-01-01"} -->
+<!-- {"label":"§ 137","id":"NOR40026435","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Zuständigkeit**
-§ 137. Für die Anerkennung der Bestellung eines verantwortlichen Markscheiders ist zuständig:
-- 1. der Bundesminister für wirtschaftliche Angelegenheiten
-  - - in den im § 171 Abs. 1 nicht genannten Fällen sowie
-  - - in den im § 171 Abs. 1 genannten Fällen, wenn sich der Bereich des Bergbaubetriebes über ein Bundesland hinauserstreckt oder bei Mehrfachbestellungen die Bergbaubetriebe in zwei oder mehr Bundesländern liegen;
-- 2. der Landeshauptmann in den im § 171 Abs. 1 genannten Fällen, wenn sich der Bereich des Bergbaubetriebes über einen politischen Bezirk hinauserstreckt oder bei Mehrfachbestellungen die Bergbaubetriebe in zwei oder mehr politischen Bezirken liegen;
-- 3. die Bezirksverwaltungsbehörde in den übrigen Fällen.
+§ 137. Für die Vormerkung der Bestellung eines verantwortlichen Markscheiders ist der Bundesminister für Wirtschaft und Arbeit zuständig.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR12091452","since":"1999-01-01"} -->
+<!-- {"label":"§ 138","id":"NOR40026436","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Voraussetzungen der Bestellung**
 § 138. (1) Als verantwortliche Markscheider dürfen nur Personen bestellt werden, die im Zeitpunkt ihrer Bestellung eine entsprechende Vorbildung (Abs. 2) oder bei Fehlen einer solchen die beim betreffenden Bergbaubetrieb erforderlichen Kenntnisse des Markscheidewesens, eine hinreichend lange einschlägige praktische Verwendung (Abs. 3) und eine hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften (Abs. 4) aufweisen.
 (2) Als entsprechende Vorbildung gilt die Absolvierung der Diplomstudien der Studienrichtung Markscheidewesen an der Montanuniversität Leoben, eine andere einschlägige Hochschulausbildung, eine Ausbildung an einer einschlägigen Lehranstalt oder die durch den Besuch einer Lehrveranstaltung einschlägiger Art nachgewiesene erfolgreich abgeschlosssene Ausbildung. § 127 Abs. 3 gilt sinngemäß.
 (3) Die praktische Verwendung muß einschlägiger Art und bei entsprechender Vorbildung von mindestens dreijähriger Dauer gewesen sein. Fehlt die entsprechende Vorbildung, so muß die einschlägige praktische Verwendung mindestens fünf Jahre gedauert haben.
-(4) Eine hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften gilt für verantwortliche Markscheider als nachgewiesen, wenn diese eine Lehrveranstaltung einschlägiger Art an einer Hochschule oder Lehranstalt besucht haben und sie ein Zeugnis über die erfolgreiche Ablegung einer Prüfung über den vorgetragenen Stoff erhalten haben. Eine hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften ist auch anzunehmen, wenn die zum verantwortlichen Markscheider bestellte Person schon einmal in der gleichen Funktion bestellt gewesen ist und nach den Bestimmungen dieses Bundesgesetzes anerkannt worden ist oder nach dem Berggesetz 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, anerkannt worden ist oder als anerkannt gilt. Sonst kann der Nachweis nur durch eine Prüfung (§ 141) durch den Bundesminister für wirtschaftliche Angelegenheiten erbracht werden. Hierüber hat dieser ein Zeugnis auszustellen.
-(5) Die bei einem Bergbaubetrieb erforderlichen Kenntnisse des Markscheidewesens sind bei Fehlen einer entsprechenden Vorbildung durch Vorlage von Prüfungszeugnissen sowie Bestätigungen über den erfolgreich abgeschlossenen Besuch von Kursen u. dgl. oder durch eine bestandene Prüfung durch Sachverständige nachzuweisen. Die Sachverständigen sind vom Bundesminister für wirtschaftliche Angelegenheiten zu bestimmen und in einer Sachverständigenliste zu veröffentlichen. Die erforderlichen Kenntnisse sind auch als gegeben anzusehen, wenn die zum verantwortlichen Markscheider bestellte Person schon einmal in der gleichen Funktion bestellt gewesen ist und nach den Bestimmungen dieses Bundesgesetzes anerkannt worden ist oder nach dem Berggesetz 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, anerkannt worden ist oder als anerkannt gilt und sich der neue Aufgabenbereich nach Art und Umfang vom früheren nicht erheblich unterscheidet.
+(4) Eine hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften gilt für verantwortliche Markscheider als nachgewiesen, wenn diese eine Lehrveranstaltung einschlägiger Art an einer Hochschule oder Lehranstalt besucht haben und sie ein Zeugnis über die erfolgreiche Ablegung einer Prüfung über den vorgetragenen Stoff erhalten haben. Eine hinreichende Kenntnis der im § 174 Abs. 1 angeführten Rechtsvorschriften ist auch anzunehmen, wenn die zum verantwortlichen Marktscheider bestellte Person schon einmal in der gleichen Funktion bestellt gewesen ist und nach den Bestimmungen dieses Bundesgesetzes anerkannt oder vorgemerkt worden ist oder nach den Bestimmungen des Berggesetzes 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, anerkannt worden ist oder als anerkannt gilt.
+(5) Die bei einem Bergbaubetrieb erforderlichen Kenntnisse des Markscheidewesens sind bei Fehlen einer entsprechenden Vorbildung durch Vorlage von Prüfungszeugnissen sowie Bestätigungen über den erfolgreich abgeschlossenen Besuch von Kursen u. dgl. oder durch eine bestandene Prüfung durch Sachverständige nachzuweisen. Die Sachverständigen sind vom Bundesminister für Wirtschaft und Arbeit zu bestimmen und in einer Sachverständigenliste zu veröffentlichen. Die erforderlichen Kenntnisse sind auch als gegeben anzusehen, wenn die zum verantwortlichen Markscheider bestellte Person schon einmal in der gleichen Funktion bestellt gewesen ist und nach den Bestimmungen dieses Bundesgesetzes anerkannt oder vorgemerkt worden ist oder nach den Bestimmungen des Berggesetzes 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, anerkannt worden ist oder als anerkannt gilt und sich der neue Aufgabenbereich nach Art und Umfang vom früheren nicht erheblich unterscheidet.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR12091453","since":"1999-01-01"} -->
+<!-- {"label":"§ 139","id":"NOR40026437","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-**Anerkennung der Bestellung**
-§ 139. Die Bestellung eines verantwortlichen Markscheiders ist mit Bescheid von der Behörde anzuerkennen, wenn dieser die Voraussetzungen des § 138 erfüllt.
+**Mitteilung über die Vormerkung**
+§ 139. Wenn die vom Bergbauberechtigten vorgelegten Unterlagen § 136 entsprechen und die Voraussetzungen nach § 135 Abs. 2 und § 138 erfüllt sind, hat der Bundesminister für Wirtschaft und Arbeit dem Bergbauberechtigten und dem bestellten verantwortlichen Markscheider und in den Fällen des § 171 Abs. 1 der zuständigen Bezirksverwaltungsbehörde die Entgegennahme und Vormerkung der Anzeige schriftlich mitzuteilen. Entsprechen die vorgelegten Unterlagen nicht § 136, hat der Bundesminister für Wirtschaft und Arbeit dem Bergbauberechtigten aufzutragen, diese Unterlagen binnen einer angemessenen Frist zu ergänzen. Wird diesem Auftrag nicht oder nur unzureichend nachgekommen, ist die Anzeige mit Bescheid zurückzuweisen. Sind die Voraussetzungen nach § 135 Abs. 2 oder § 138 nicht erfüllt oder gibt die bestellte Person trotz Aufforderung die Bergbauberechtigten, für die sie tätig ist, nicht bekannt, ist die Anzeige mit Bescheid abzuweisen. Dies ist in den Fällen des § 171 Abs. 1 der zuständigen Bezirksverwaltungsbehörde mitzuteilen.
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR12091454","since":"1999-01-01"} -->
@@ -1293,6 +1389,14 @@ zurückzuführen ist.
 
 § 151. Die Anmerkung im Grundbuch (§ 149 Abs. 3) ist mit der grundbücherlichen Übertragung des Eigentums an den Bergbauberechtigten, sonst auf Grund der Anzeige der Behörde, daß das zur Benützung für Bergbauzwecke überlassene Grundstück hiefür nicht mehr benötigt wird oder die Anmerkung aus anderen Gründen gegenstandslos geworden ist, zu löschen.
 
+## § 151a
+<!-- {"label":"§ 151a","id":"NOR40026438","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+
+§ 151a. (1) Wurde zu Zwecken des Bergbaus die zwangsweise Grundüberlassung oder die Übertragung ins Eigentum angeordnet, hat der Bergbauberechtigte das Grundstück innerhalb von 15 Jahren ab Rechtskraft des Bescheides einer diesem Zweck entsprechenden Verwendung zuzuführen.
+(2) Nach ungenütztem Verstreichen der im Abs. 1 genannten Frist kann der Grundeigentümer die Aufhebung der Anordnung der Grundüberlassung, der Enteignete die Rückübereignung des Enteignungsgegenstandes begehren; der Anspruch des Enteigneten ist vererblich und veräußerlich. Der Anspruch erlischt, wenn er nicht binnen einem Jahr ab nachweislicher Aufforderung durch den Bergbauberechtigten, spätestens jedoch 20 Jahre nach Rechtskraft des die Grundüberlassung oder die Enteignung verfügenden Bescheides bei der Behörde geltend gemacht wird.
+(3) Macht der Bergbauberechtigte glaubhaft, dass die Verwendung des Grundstücks für Zwecke des Bergbaus unmittelbar bevorsteht oder die Verwendung aus Gründen, die er nicht zu vertreten hat, vorläufig nicht möglich war, aber in absehbarer Zeit erfolgen wird, hat die Behörde eine angemessene Ausführungsfrist zu bestimmen. Bei deren Einhaltung ist der Antrag abzuweisen. Eine Fristsetzung ist jedoch in jedem Falle unzulässig, wenn den Bergbauberechtigten an der bislang nicht entsprechenden Verwendung ein Verschulden trifft.
+(4) § 20a Abs. 2 bis 5 des Bundesstraßengesetzes 1971, BGBl. Nr. 286, in der jeweils geltenden Fassung, gilt mit der Maßgabe, dass die Schadenersatzpflicht den Bergbauberechtigten trifft, sinngemäß.
+
 ## § 152
 <!-- {"label":"§ 152","id":"NOR12091466","since":"1999-01-01"} -->
 
@@ -1302,12 +1406,12 @@ zurückzuführen ist.
 (2) Über das Ansuchen des Bergbauberechtigten entscheidet die Behörde. Der § 149 Abs. 2 und 6 gilt sinngemäß.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12091467","since":"1999-01-01"} -->
+<!-- {"label":"§ 153","id":"NOR40026439","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **III. Abschnitt**
 **Bergbaugebiete**
 § 153. (1) Als Bergbaugebiete gelten Grundstücke und Grundstücksteile innerhalb der Begrenzungen von Grubenmaßen und Überscharen, Speicher- und Gewinnungsfeldern mit Ausnahme jener auf Vorkommen von Kohlenwasserstoffen, sowie Grundstücke und Grundstücksteile, auf die sich ein genehmigter Gewinnungsbetriebsplan für grundeigene mineralische Rohstoffe bezieht und ferner Grundstücke und Grundstücksteile außerhalb der genannten Gebiete, wenn sie nach § 154 Abs. 2 als Bergbaugebiete bezeichnet worden sind.
-(2) In Bergbaugebieten dürfen nach Maßgabe des § 156 Bauten und andere Anlagen, soweit es sich nicht um Bergbauanlagen handelt, nur mit Bewilligung der Behörde errichtet werden. Dies gilt auch bei wesentlichen Erweiterungen und Veränderungen der Anlagen. Die Bewilligung gilt als erteilt, wenn sie nicht binnen drei Monaten nach Vorlage des Ansuchens von der Behörde versagt wird.
+(2) In Bergbaugebieten dürfen nach Maßgabe des § 156 Bauten und andere Anlagen, soweit es sich nicht um Bergbauanlagen handelt, nur mit Bewilligung der Behörde errichtet werden. Dies gilt auch bei wesentlichen Erweiterungen und Veränderungen der Anlagen. Die Bewilligung gilt als erteilt, wenn sie nicht binnen drei Monaten nach Vorlage des Ansuchens von der Behörde versagt wird oder wenn die Behörde bis zu diesem Zeitpunkt die Entscheidungsfrist nicht mit Bescheid um bis zu drei Monate verlängert hat. Eine Verlängerung der Entscheidungsfrist ist zulässig, wenn nach den konkreten Umständen des Falles (zB wegen schwieriger bergschadenskundlicher Fragen) eine Klärung des Sachverhaltes binnen drei Monaten nicht möglich ist. Im Fall der Verlängerung der Entscheidungsfrist gilt die Bewilligung als erteilt, wenn sie nicht bis zum Ablauf der verlängerten Entscheidungsfrist versagt wird. Dem Ansuchen um Erteilung der Bewilligung sind je zwei Ausfertigungen einer von einem hiezu Befugten erstellten Beschreibung und planlichen Darstellung des Vorhabens anzuschließen.
 
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12091468","since":"1999-01-01"} -->
@@ -1324,7 +1428,7 @@ zurückzuführen ist.
 (3) Die Mitteilung hat die für die grundbücherliche Eintragung erforderlichen Angaben zu enthalten.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR12091470","since":"1999-01-01"} -->
+<!-- {"label":"§ 156","id":"NOR40026440","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Versagung einer Baubewilligung**
 § 156. (1) Die Bewilligung nach § 153 Abs. 2 ist von der Behörde zu versagen, wenn
@@ -1333,7 +1437,7 @@ zurückzuführen ist.
 - 3. durch den geplanten Bau oder die geplante andere Anlage ein möglichst vollständiger Abbau des Vorkommens nicht mehr möglich ist.
 (2) Wird die Bewilligung versagt oder unter Anordnung geeigneter Maßnahmen oder Sicherheitsvorkehrungen zur Vermeidung von Bodenverformungen oder deren Auswirkungen erteilt und ist die geplante Anlage zur gehörigen Benützung des Grundstückes ohne wesentliche Änderung des bisherigen Verwendungszweckes nach Art und Umfang notwendig, so hat der Bergbauberechtigte und, wenn die Gewinnungsberechtigung oder die Speicherbewilligung nicht mehr aufrecht ist, der frühere Bergbauberechtigte den Bewilligungswerber angemessen zu entschädigen. Der § 149 Abs. 6 gilt sinngemäß.
 (3) Für wesentliche Veränderungen und Erweiterungen von Anlagen gelten die Abs. 1 und 2 sinngemäß.
-(4) Die Bewilligung ist dann nicht zu versagen, wenn die bergbauliche Inanspruchnahme der Grundstücke nicht innerhalb von fünfzehn Jahren zu erwarten ist und gegenständlichenfalls kein Reservefeld vorliegt. Die voraussichtliche bergbauliche Inanspruchnahme hat der Bergbauberechtigte glaubhaft zu machen.
+(4) Die Bewilligung ist dann nicht zu versagen, wenn die bergbauliche Inanspruchnahme der Grundstücke nicht innerhalb von 15 Jahren zu erwarten ist. Die voraussichtliche bergbauliche Inanspruchnahme hat der Bergbauberechtigte glaubhaft zu machen.
 (5) Der Bundesminister für wirtschaftliche Angelegenheiten kann, wenn es die geologisch-lagerstättenkundlichen Verhältnisse und die Art der Gewinnungs- oder Speichertätigkeit ermöglichen, durch Verodnung für einzelne Bergbaugebiete festsetzen, daß für die Errichtung bestimmter Arten von Bauten und anderen Anlagen oder in bestimmten Entfernungen von näher zu bezeichnenden Bergbauanlagen keine Bewilligungen nach § 153 Abs. 2 erforderlich sind. Solche Verordnungen können auch rückwirkend erlassen werden.
 
 ## § 157
@@ -1359,15 +1463,16 @@ zurückzuführen ist.
 (5) Kommt zwischen dem Bergbauberechtigten und dem Grundeigentümer in den Fällen des Abs. 3 und 4 keine Einigung zustande, so entscheidet die Behörde. Der § 149 Abs. 6 gilt sinngemäß.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12091474","since":"1999-01-01"} -->
+<!-- {"label":"§ 160","id":"NOR40026441","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **V. Abschnitt**
 **Bergschäden**
 § 160. (1) Ein Bergschaden liegt vor, wenn durch eine der im § 2 Abs. 1 angeführten Tätigkeiten ein Mensch getötet, an seinem Körper oder an seiner Gesundheit verletzt oder eine Sache beschädigt wird.
 (2) Nicht als Bergschaden gilt
 - 1. der Personenschaden eines Arbeitnehmers infolge eines Arbeitsunfalles oder einer Berufskrankheit,
-- 2. der Schaden an einem Grundstück, der durch dessen Benützung nach diesem Bundesgesetz oder einer bürgerlichrechtlichen Vereinbarung entsteht, sowie
-- 3. der Schaden an einer Anlage, wenn diese in einem Bergbaugebiet nach dessen Ersichtlichmachung im Grundbuch oder nach Kundmachung der Begrenzung des Bergbaugebietes nach § 210 errichtet und hiefür die Bewilligung nach § 153 Abs. 2 von der Behörde versagt worden ist oder die Verpflichtung zu geeigneten Maßnahmen oder Sicherheitsvorkehrungen (§ 156 Abs. 2) nicht eingehalten worden ist.
+- 2. der Schaden an einem Grundstück, der durch dessen Benützung nach diesem Bundesgesetz oder einer bürgerlichrechtlichen Vereinbarung entsteht,
+- 3. der Schaden an einer Anlage, wenn diese in einem Bergbaugebiet nach dessen Ersichtlichmachung im Grundbuch oder nach Kundmachung der Begrenzung des Bergbaugebietes nach § 210 errichtet und hiefür nicht um eine Bewilligung nach § 153 Abs. 2 angesucht wurde oder wenn diese Bewilligung versagt wurde oder die mit einer solchen Bewilligung verbundene Verpflichtung zu geeigneten Maßnahmen oder Sicherheitsvorkehrungen nicht eingehalten worden ist, sowie
+- 4. der Schaden an einer Anlage, wenn diese entgegen einer nach § 181 erlassenen Abstandsverordnung errichtet wurde.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12091475","since":"1999-01-01"} -->
@@ -1422,18 +1527,18 @@ zurückzuführen ist.
 § 169. Der Geschädigte verliert den Anspruch auf Ersatz eines Bergschadens, wenn er nicht binnen drei Monaten, nachdem er vom Bergschaden und von der Person des Haftpflichtigen Kenntnis erlangt hat, diesem den schädigenden Vorgang anzeigt. Der Verlust tritt nicht ein, wenn die Anzeige infolge eines vom Geschädigten nicht zu vertretenden Umstandes unterblieben ist oder der Haftpflichtige innerhalb der bezeichneten Frist auf andere Weise von dem Bergschaden Kenntnis erhalten hat.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR12091484","since":"1999-01-01"} -->
+<!-- {"label":"§ 170","id":"NOR40026442","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **IX. Hauptstück**
 **Zuständigkeit der Behörden**
 **I. Abschnitt**
-§ 170. Soweit in diesem Bundesgesetz und im § 171 nichts anderes bestimmt ist, ist Behörde im Sinne dieses Gesetzes der Bundesminister für wirtschaftliche Angelegenheiten.
+§ 170. Soweit im § 171 oder in einer anderen Bestimmung dieses Bundesgesetzes nichts anderes vorgesehen ist, ist Behörde im Sinne dieses Gesetzes der Bundesminister für Wirtschaft und Arbeit als Montanbehörde.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12091485","since":"1999-01-01"} -->
+<!-- {"label":"§ 171","id":"NOR40026443","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-§ 171. (1) Für die obertägige Gewinnung und Aufbereitung grundeigener mineralischer Rohstoffe ist, soweit in diesem Bundesgesetz und in den folgenden Absätzen nicht ausdrücklich anderes bestimmt ist, Behörde erster Instanz die Bezirksverwaltungsbehörde, in deren Verwaltungsbezirk die bekanntgegebenen Grundstücke nach § 80 Abs. 2 Z 2 liegen und Behörde zweiter Instanz der Landeshauptmann.
-(2) Der Landeshauptmann ist in folgenden Fällen in erster Instanz zuständig:
+§ 171. (1) Für die ausschließlich obertägige Gewinnung und Aufbereitung grundeigener mineralischer Rohstoffe ist, soweit in den folgenden Absätzen und in einer anderen Bestimmung dieses Bundesgesetzes nichts anderes bestimmt ist, Behörde erster Instanz die Bezirksverwaltungsbehörde, in deren Verwaltungsbezirk die bekannt gegebenen Grundstücke (Grundstücksteile) nach § 80 Abs. 2 Z 2 liegen, und Behörde zweiter Instanz der Landeshauptmann. Wäre danach die Zuständigkeit von zwei oder mehreren Bezirksverwaltungsbehörden gegeben, so ist diejenige Bezirksverwaltungsbehörde zuständig, auf deren Verwaltungsbezirk sich die bekannt gegebenen Grundstücke (Grundstücksteile) nach § 80 Abs. 2 Z 2 flächenmäßig zum überwiegenden Teil erstrecken.
+(2) Soweit es sich um das ausschließlich obertägige Gewinnen und Aufbereiten grundeigener mineralischer Rohstoffe handelt, ist der Landeshauptmann in folgenden Fällen in erster Instanz zuständig:
 - 1. Genehmigung von Betriebsplänen, wenn sich die in diesen vorgesehenen Arbeiten und Maßnahmen über zwei oder mehrere Verwaltungsbezirke erstrecken.
 - 2. Bewilligung von Bergbauanlagen, die sich über zwei oder mehrere Verwaltungsbezirke erstrecken.
 (3) Der Bundesminister für wirtschaftliche Angelegenheiten ist außer in den in diesem Bundesgesetz ausdrücklich angeführten Fällen in erster Instanz zuständig:
@@ -1447,31 +1552,32 @@ zurückzuführen ist.
 § 172. Mit Bergbauangelegenheiten befaßte Organe der in §§ 170 und 171 angeführten Behörden dürfen unbeschadet der in Betracht kommenden dienstrechtlichen Vorschriften eine Tätigkeit der im § 2 Abs. 1 genannten Art weder auf eigene noch auf fremde Rechnung ausüben noch an einem eine solche Tätigkeit ausübenden Unternehmen beteiligt sein; sie dürfen auch nicht in einem Arbeitsverhältnis zu einem solchen Unternehmen stehen.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12091487","since":"1999-01-01"} -->
+<!-- {"label":"§ 173","id":"NOR40026444","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **II. Abschnitt**
 **Aufgaben der Behörden**
-§ 173. Der Bergbau unterliegt, soweit hiefür nicht die Gerichte zuständig sind, der Aufsicht der in §§ 170 und 171 angeführten Behörden, und zwar unabhängig davon, ob die im § 2 Abs. 1 angeführten Tätigkeiten durch den Bergbauberechtigten selbst oder in dessen Auftrag durch einen Fremdunternehmer ausgeübt werden. Soweit jedoch Tätigkeiten gewerblicher Natur von Fremdunternehmern obertags durchgeführt werden, obliegt die Wahrnehmung der Belange des Arbeitnehmerschutzes den sonst hiefür zuständigen Behörden. Die Aufsicht der Behörden endet zu dem Zeitpunkt, in dem mit dem Auftreten von Bergschäden nicht mehr zu rechnen ist.
+§ 173. Der Bergbau unterliegt, soweit hiefür nicht die Gerichte zuständig sind, der Aufsicht der in §§ 170 und 171 angeführten Behörden, und zwar unabhängig davon, ob die im § 2 Abs. 1 angeführten Tätigkeiten durch den Bergbauberechtigten selbst oder in dessen Auftrag durch einen Fremdunternehmer ausgeübt werden. Die Aufsicht der Behörden endet zu dem Zeitpunkt, in dem mit dem Auftreten von Bergschäden nicht mehr zu rechnen ist.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR12091488","since":"1999-01-01"} -->
+<!-- {"label":"§ 174","id":"NOR40026445","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-§ 174. (1) In Ausübung ihres Aufsichtsrechtes haben die Behörden die Einhaltung dieses Bundesgesetzes, der auf Grund dieses Bundesgesetzes erlassenen Verordnungen und der sonstigen von den Behörden anzuwendenden Rechtsvorschriften sowie der darauf beruhenden Verfügungen zu überwachen, besonders soweit sie
+§ 174. (1) In Ausübung ihres Aufsichtsrechtes haben die Behörden die Einhaltung dieses Bundesgesetzes, der auf Grund dieses Bundesgesetzes erlassenen Verordnungen und der sonstigen von den Behörden anzuwendenden Rechtsvorschriften sowie der darauf beruhenden Anordnungen zu überwachen, besonders soweit sie
 - 1. das Bergbauberechtigungswesen,
-- 2. den Schutz des Lebens und der Gesundheit von Personen, außer der Arbeitnehmer, und den Schutz von Sachen,
-- 3. den Umweltschutz,
-- 4. den Lagerstättenschutz,
-- 5. den Oberflächenschutz,
-- 6. die Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit und
-- 7. die bergbauliche Ausbildung
+- 2. das Gewinnungsbetriebsplanwesen,
+- 3. den Schutz des Lebens und der Gesundheit von Personen, außer der Arbeitnehmer, und den Schutz von Sachen,
+- 4. den Umweltschutz,
+- 5. den Lagerstättenschutz,
+- 6. den Oberflächenschutz,
+- 7. die Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit und
+- 8. die bergbauliche Ausbildung
 betreffen.
-(2) Der Bundesminister für wirtschaftliche Angelegenheiten hat Statistiken über Unfälle, über die Produktion und über gefährliche Ereignisse zu erstellen und zu veröffentlichen. Die im § 171 Abs. 1 und 2 genannten Behörden sind verpflichtet, dem Bundesminister für wirtschaftliche Angelegenheiten die zur Erstellung der Statistiken erforderlichen Unterlagen zu übermitteln.
+(2) Der Bundesminister für Wirtschaft und Arbeit hat Statistiken über Unfälle, über die Produktion und über gefährliche Vorfälle (§ 97) zu erstellen und zu veröffentlichen.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR12091489","since":"1999-01-01"} -->
+<!-- {"label":"§ 175","id":"NOR40026446","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Überwachung**
-§ 175. (1) Zum Zwecke der Überwachung haben die Bezirksverwaltungsbehörden, soweit es sich um die obertägige Gewinnung und Aufbereitung von grundeigenen mineralischen Rohstoffe handelt, im übrigen die mit Bergbauangelegenheiten befaßten Organe des Bundesministers für wirtschaftliche Angelegenheiten, die Orte, an denen Tätigkeiten der im § 2 Abs. 1 genannten Art ausgeübt werden, ferner die bei solchen Tätigkeiten verwendeten Bergbauanlagen, Betriebsfahrzeuge, Tagbaugeräte, Betriebseinrichtungen u. dgl., die den Arbeitnehmern vom Bergbauberechtigten zur Verfügung gestellten Wohnräume und Unterkünfte sowie bis zu dem Zeitpunkt, in dem mit dem Auftreten von Bergschäden nicht mehr zu rechnen ist, das Bergbaugelände, soweit dies zur Ausübung des Aufsichtsrechtes der Behörden erforderlich ist, insbesondere bei Bestehen besonderer Gefahren für das Leben und die Gesundheit von Personen, zu besichtigen. Orte, an denen Tätigkeiten der im § 182 genannten Art ausgeübt werden, sind mindestens einmal im Jahr zu besichtigen. Von allen Besichtigungen ist der Betriebsrat zu verständigen und auf dessen Verlangen dieser beizuziehen. Sind vom Betriebsrat jedoch Befahrungsmänner bestimmt worden, so sind diese den Besichtigungen beizuziehen.
+§ 175. (1) Zum Zwecke der Überwachung haben, soweit es sich um die ausschließlich obertägige Gewinnung und Aufbereitung von grundeigenen mineralischen Rohstoffen handelt, die Bezirksverwaltungsbehörden, im Übrigen die mit Bergbauangelegenheiten befassten Organe des Bundesministeriums für Wirtschaft und Arbeit, die Orte, an denen Tätigkeiten der im § 2 Abs. 1 genannten Art ausgeübt werden, ferner die bei solchen Tätigkeiten verwendeten Bergbauanlagen und das Bergbauzubehör (Betriebsfahrzeuge, Tagbaugeräte, Betriebseinrichtungen u. dgl.), die den Arbeitnehmern vom Bergbauberechtigten zur Verfügung gestellten Wohnräume und Unterkünfte sowie bis zu dem Zeitpunkt, in dem mit dem Auftreten von Bergschäden nicht mehr zu rechnen ist, das Bergbaugelände regelmäßig, bei Bestehen besonderer Gefahren für das Leben und die Gesundheit von Personen, insbesondere beim untertägigen Bergbau, und zur Überwachung der in § 112 Abs. 1 dritter Satz angeführten Fälle mindestens aber einmal im Jahr, zu besichtigen.
 (2) Die mit Bergbauangelegenheiten befaßten Organe des Amtes der Landesregierung sind berechtigt, zur Überwachung der Tätigkeit der Bezirksverwaltungsbehörden Besichtigungen der im Abs. 1 genannten Art durchzuführen.
 
 ## § 176
@@ -1483,44 +1589,37 @@ betreffen.
 (2) Die Behörden haben bei Durchführung ihrer Aufgaben auf die Zusammenarbeit mit den in Betracht kommenden Trägern der Sozialversicherung und mit den gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer Bedacht zu nehmen.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR12091491","since":"1999-01-01"} -->
+<!-- {"label":"§ 177","id":"NOR40026447","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **IV. Abschnitt**
 **Aufsichtsbefugnisse, Auskunfts- und Duldungspflichten**
 § 177. (1) Die mit Bergbauangelegenheiten befaßten Organe der in §§ 170 und 171 angeführten Behörden sowie die von diesen Behörden herangezogenen Sachverständigen sind berechtigt, die Bergbauzwecken dienenden Grundstücke, die den Arbeitnehmern vom Bergbauberechtigten zur Verfügung gestellten Wohnräume und Unterkünfte, die Bergbauanlagen u. dgl. sowie das Bergbaugelände jederzeit zu betreten, in das Bergbaukartenwerk und, soweit dies für die Ausübung der behördlichen Aufsicht erforderlich ist, in alle Unterlagen, die mit Tätigkeiten der im § 2 Abs. 1 angeführten Art zusammenhängen, Einsicht zu nehmen, hierüber Auskünfte zu verlangen, Prüfungen vorzunehmen, Proben der mineralischen Rohstoffe sowie der verwendeten und entstandenen Stoffe nach Wahl zu fordern und zu entnehmen sowie die Inbetriebnahme oder Außerbetriebnahme von Bergbauanlagen und Bergbauzubehör sowie Maßnahmen im Zusammenhang mit den im § 97 angeführten Unfällen und gefährlichen Ereignissen anzuordnen, ferner Gegenstände vorübergehend sicherzustellen, soweit dies zur Überprüfung von Unfallursachen oder zur Erlangung neuer Erkenntnisse zur Unfallverhütung notwendig ist.
 (2) Dem Bergbauberechtigten, dem Fremdunternehmer, dem Bergbaubevollmächtigten, allfälligen sonstigen Bevollmächtigten, Verantwortlichen nach § 17 Abs. 1 Z 4, § 71 Abs. 1 und § 87 Abs. 1, bei Tätigkeiten von Fremdunternehmern den für die Leitung verantwortlichen Personen, dem Betriebsleiter oder dem verantwortlichen Markscheider und deren Vertretern (§ 125 Abs. 3 und § 135 Abs. 3) steht es frei, die im Abs. 1 bezeichneten Organe und Sachverständigen zu begleiten; auf deren Verlangen sind sie hiezu verpflichtet.
-(3) Soweit es sich nicht um die obertägige Gewinnung und Aufbereitung grundeigener mineralischer Rohstoffe handelt, sind die Abs. 1 und 2 von den mit Bergbauangelegenheiten befaßten Organe des Bundesministeriums für wirtschaftliche Angelegenheiten anzuwenden.
-
-## § 177a
-<!-- {"label":"§ 177a","id":"NOR12091307","since":"1999-10-08"} -->
-
-**Bergung von Personen (Tote, Vermißte)**
-§ 177a. (1) Nach im § 97 angeführten Unfällen kann auch die Bergung von Personen (Tote, Vermißte) angeordnet werden, soweit dadurch keine Gefährdung des Lebens oder der Gesundheit anderer Personen droht oder drohen kann und die Bergung wirtschaftlich zumutbar ist. § 149 gilt sinngemäß.
-(2) Der Bundesminister für wirtschaftliche Angelegenheiten kann unter Beachtung anerkannter betriebswirtschaftlicher Grundsätze nähere Bestimmungen über die wirtschaftliche Zumutbarkeit, über die Voraussetzungen für einen allfälligen Ersatz der erwachsenen Bergungskosten durch den Bund und über die Beiziehung von Sachverständigen durch Verordnung erlassen.
+(3) Soweit es sich nicht um die ausschließlich obertägige Gewinnung und Aufbereitung grundeigener mineralischer Rohstoffe handelt, sind die Abs. 1 und 2 von den mit Bergbauangelegenheiten befaßten Organe des Bundesministeriums für wirtschaftliche Angelegenheiten anzuwenden.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR12091492","since":"1999-01-01"} -->
+<!-- {"label":"§ 178","id":"NOR40026448","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **V. Abschnitt**
 **Allgemeine Anordnungsbefugnis der Behörden**
 § 178. (1) Hat der Bergbauberechtigte, der Fremdunternehmer, ein durch Gericht oder Verwaltungsbehörde bestellter Verwalter (§ 143 Abs. 3), ein allfälliger Bevollmächtigter, Verantwortlicher nach § 17 Abs. 1 Z 4, § 71 Abs. 1 und § 87 Abs. 1, eine der von Fremdunternehmern nach § 134 Abs. 1 den Behörden bekanntzugebenden Personen, der Betriebsleiter oder der verantwortliche Markscheider sowie deren jeweiliger Vertreter, ein Betriebsaufseher oder sonst ein Arbeitnehmer im § 174 Abs. 1 angeführte Rechtsvorschriften außer acht gelassen, so hat die Behörde dem Bergbauberechtigten, Fremdunternehmer oder Verwalter aufzutragen, den vorschriftswidrigen Zustand binnen angemessener Frist zu beheben. Wird diesem Auftrag nicht, nur unvollständig oder nicht zur gehörigen Zeit nachgekommen, so gilt das Verwaltungsvollstreckungsgesetz 1991 mit der Maßgabe, daß als Vollstreckungsbehörde die Bezirksverwaltungsbehörde einzuschreiten hat.
-(2) Wurde eine Sicherheitsvorschrift außer acht gelassen und ist Gefahr im Verzug, so hat die Behörde, wenn es zweckmäßig ist, die erforderlichen Maßnahmen selbst zu veranlassen und den Bergbauberechtigten, Fremdunternehmer oder Verwalter mit Bescheid zur Vorauszahlung der daraus voraussichtlich erwachsenden Kosten gegen nachträgliche Verrechnung oder zum Ersatz der erwachsenden Kosten zu verpflichten. Wird eine Gefährdung von Personen oder Sachen durch Arbeiten oder das Verwenden von Bergbauanlagen (§ 118) oder Bergbauzubehör (§ 146) verursacht und läßt sie sich sonst nicht abwenden, hat die Behörde die Einstellung der betreffenden Arbeiten bis zur Herstellung des ordnungsgemäßen Zustandes zu verfügen und bis dahin die Verwendung der betreffenden Bergbauanlagen oder des betreffenden Bergbauzubehörs zu untersagen. Dies gilt auch für den Fall, daß die Nichtverwendung der Bergbauanlagen usw. oder die Einstellung der Arbeiten zur Aufklärung der Ursachen der Gefährdung unerläßlich ist.
-(3) Bergbauberechtigte haben für jeden ihrer Bergbaubetriebe, weiters Fremdunternehmer, soweit diese bergbauliche Tätigkeiten der im § 2 Abs. 1 genannten Art durchführen, für diese, für jedes Kalenderjahr jeweils bis zum 1. März des darauffolgenden Kalenderjahres die zur Erstellung von Statistiken über Unfälle, über die Produktion und über gefährliche Ereignisse (§ 97) erforderlichen Daten den Behörden zur Verfügung zu stellen. Nähere Vorschriften über die für die Erstellung von Statistiken über Unfälle, über die Produktion und über gefährliche Ereignisse zu übermittelnden Daten, die Form der Datenübermittlung und die Veröffentlichung der Statistiken erläßt der Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung.
-(4) Behörde im Sinne der Abs. 1 bis 3 ist, soweit es sich um die obertägige Gewinnung und Aufbereitung grundeigener mineralischer Rohstoffe handelt, die Bezirksverwaltungsbehörde, ansonsten der Bundesminister für wirtschaftliche Angelegenheiten.
-(5) § Der § 161 Abs. 3 gilt sinngemäß.
+(2) Wurde eine Sicherheitsvorschrift außer Acht gelassen und ist Gefahr im Verzug, so hat die Behörde, wenn es zweckmäßig ist, die erforderlichen Maßnahmen selbst zu veranlassen und den Bergbauberechtigten, Fremdunternehmer oder Verwalter mit Bescheid vorläufig zur Vorauszahlung der daraus voraussichtlich erwachsenden Kosten gegen nachträgliche Verrechnung oder vorläufig zum Ersatz der erwachsenen Kosten zu verpflichten. § 149 Abs. 6 gilt sinngemäß. Wird eine Gefährdung von Personen oder Sachen durch Arbeiten oder das Verwenden von Bergbauanlagen (§ 118) oder Bergbauzubehör (§ 146) verursacht und lässt sie sich sonst nicht abwenden, hat die Behörde die Einstellung der betreffenden Arbeiten bis zur Herstellung des ordnungsgemäßen Zustandes zu verfügen und bis dahin die Verwendung der betreffenden Bergbauanlagen oder des betreffenden Bergbauzubehörs zu untersagen. Dies gilt auch für den Fall, dass die Nichtverwendung der Bergbauanlagen usw. oder die Einstellung der Arbeiten zur Aufklärung der Ursachen der Gefährdung unerlässlich ist.
+(3) Bergbauberechtigte haben dem Bundesminister für Wirtschaft und Arbeit für jeden ihrer Bergbaubetriebe die zur Erstellung von Statistiken über die Produktion erforderlichen Daten jeweils bis zum 1. März für die letzten sechs Monate des Vorjahres und jeweils bis zum 1. Oktober für die ersten sechs Monate des laufenden Jahres zur Verfügung zu stellen. Weiters haben sie dem Bundesminister für Wirtschaft und Arbeit für jeden ihrer Bergbaubetriebe die zur Erstellung von Statistiken über Unfälle und gefährliche Vorfälle (§ 97) erforderlichen Daten jeweils für ein Kalenderjahr bis zum 1. März des darauf folgenden Kalenderjahres zur Verfügung zu stellen. Der erste und zweite Satz gelten auch für Fremdunternehmer, die bergbauliche Tätigkeiten der im § 2 Abs. 1 genannten Art durchführen. Nähere Vorschriften über die für die Erstellung der genannten Statistiken zu übermittelnden Daten, die Form der Datenübermittlung und die Veröffentlichung der Statistiken erlässt der Bundesminister für Wirtschaft und Arbeit durch Verordnung.
+(4) § Der § 161 Abs. 3 gilt sinngemäß.
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR12091493","since":"1999-01-01"} -->
+<!-- {"label":"§ 179","id":"NOR40026449","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 § 179. (1) Bei Ereignissen oder Gegebenheiten, die den Bestand des Betriebes oder das Leben oder die Gesundheit der Arbeitnehmer bedrohen oder bedrohen können, sowie bei Betriebsunfällen, Ereignissen der im § 97 angeführten Art, während und nach Einstellung des Abbaues oder Auflassung von Bergbauanlagen hat die Behörde Erhebungen durchzuführen und, falls die vom Bergbauberechtigten, Fremdunternehmer, Verwalter, von allfälligen Bevollmächtigten, Verantwortlichen nach § 17 Abs. 1, § 71 Abs. 1 oder nach § 87 Abs. 1 oder von den im V. Abschnitt des VII. Hauptstücks genannten verantwortlichen Personen getroffenen Maßnahmen nicht genügen, dem Bergbauberechtigten, Fremdunternehmer oder Verwalter die erforderlichen Sicherheitsmaßnahmen anzuordnen. Bei der Auflassung von obertägigen Bergbauanlagen sind auch Maßnahmen zur Luftreinhaltung (§ 119 Abs. 3) zu treffen.
-(2) Werden durch die im § 2 Abs. 1 genannten Tätigkeiten das Leben oder die Gesundheit von fremden Personen oder fremde Sachen, besonders Gebäude, Straßen, Eisenbahnen, Wasserversorgungs- und Energieversorgungsanlagen, gefährdet oder ist eine Gefährdung zu befürchten oder werden durch die vorgenannten Tätigkeiten fremde Personen unzumutbar belästigt oder liegt eine über das zumutbare Maß hinausgehende Beeinträchtigung der Umwelt oder von Gewässern (§ 119 Abs. 5) vor, so hat die Behörde nach Anhörung der allenfalls berührten Verwaltungsbehörden dem Bergbauberechtigten, Fremdunternehmer oder Verwalter die Durchführung der erforderlichen Sicherheitsmaßnahmen aufzutragen. Handelt es sich um Sicherheitsmaßnahmen zum Schutz des Lebens oder der Gesundheit von Personen, kommt Berufungen gegen einen derartigen Bescheid keine aufschiebende Wirkung zu. Die Behörde hat in den vorgenannten Fällen Erhebungen durchzuführen, wenn dies der Bundesminister für Umwelt, Jugend und Familie beantragt.
-(3) Stellt sich nach Einstellung der im § 2 Abs. 1 angeführten Tätigkeiten heraus, daß die nach § 58 Abs. 1 oder § 117 Abs. 1 getroffenen Annahmen hinsichtlich des voraussichtlichen Auftretens von Bergschäden nicht oder nicht im vollen Umfang aufrechtzuerhalten sind, so hat die Behörde die Möglichkeit des Auftretens von Bergschäden neuerlich zu untersuchen und die Annahmen den geänderten Verhältnissen anzugleichen. Hiebei ist auch zu prüfen, ob der Ersatz von allenfalls noch auftretenden Bergschäden als gesichert gelten kann. Im Zweifelsfall kann die Behörde von den im Zeitpunkt ihrer Erhebungen Haftpflichtigen (§ 161) die Vorlage entsprechender Nachweise und nötigenfalls die Leistung einer angemessenen Sicherstellung verlangen. Der § 64 gilt auch hier. Wenn das Leben oder die Gesundheit von Personen durch Ereignisse oder Gegebenheiten nach Einstellung der im § 2 Abs. 1 angeführten Tätigkeiten bedroht wird oder bedroht werden kann, hat die Behörde dem Haftpflichtigen die erforderlichen Sicherheitsmaßnahmen anzuordnen.
-(4) Behörde im Sinne der Abs. 1 und 2 ist, soweit es sich um die obertägige Gewinnung und Aufbereitung grundeigener mineralischer Rohstoffe handelt, die Bezirksverwaltungsbehörde, im übrigen der Bundesminister für wirtschaftliche Angelegenheiten.
+(2) Werden durch die im § 2 Abs. 1 genannten Tätigkeiten das Leben oder die Gesundheit von fremden Personen oder fremde Sachen, besonders Gebäude, Straßen, Eisenbahnen, Wasserversorgungs- und Energieversorgungsanlagen, gefährdet oder ist eine Gefährdung zu befürchten oder werden durch die vorgenannten Tätigkeiten fremde Personen unzumutbar belästigt oder liegt eine über das zumutbare Maß hinausgehende Beeinträchtigung der Umwelt oder von Gewässern (§ 119 Abs. 5) vor, so hat die Behörde nach Anhörung der allenfalls berührten Verwaltungsbehörden dem Bergbauberechtigten, Fremdunternehmer oder Verwalter die Durchführung der erforderlichen Sicherheitsmaßnahmen aufzutragen. Die Behörde hat in den vorgenannten Fällen Erhebungen durchzuführen, wenn dies der Bundesminister für Umwelt, Jugend und Familie beantragt.
+(3) Stellt sich nach Einstellung der im § 2 Abs. 1 angeführten Tätigkeiten heraus, daß die nach § 58 Abs. 1 oder § 117 Abs. 1 getroffenen Annahmen hinsichtlich des voraussichtlichen Auftretens von Bergschäden nicht oder nicht im vollen Umfang aufrechtzuerhalten sind, so hat die Behörde die Möglichkeit des Auftretens von Bergschäden neuerlich zu untersuchen und die Annahmen den geänderten Verhältnissen anzugleichen. Hiebei ist auch zu prüfen, ob der Ersatz von allenfalls noch auftretenden Bergschäden als gesichert gelten kann. Im Zweifelsfall kann die Behörde von den im Zeitpunkt ihrer Erhebungen Haftpflichtigen (§ 161) die Vorlage entsprechender Nachweise und nötigenfalls die Leistung einer angemessenen Sicherstellung verlangen. Der § 64 gilt auch hier. Wenn das Leben oder die Gesundheit von Personen oder fremde Sachen durch Ereignisse oder Gegebenheiten nach Einstellung der im § 2 Abs. 1 angeführten Tätigkeiten bedroht werden oder bedroht werden können, hat die Behörde dem Haftpflichtigen die erforderlichen Sicherheitsmaßnahmen anzuordnen.
+(4) In den in Abs. 1 bis 3 genannten Fällen kommt Berufungen gegen einen Bescheid, mit dem Sicherheitsmaßnahmen zum Schutz des Lebens oder der Gesundheit von Personen angeordnet werden, keine aufschiebende Wirkung zu.
+(5) Stellt die Behörde in den in Abs. 1 bis 3 genannten Fällen fest, dass Gefahr im Verzug ist, hat sie – sofern nicht ein Fall des § 187e Abs. 2 vorliegt – die unaufschiebbaren Maßnahmen selbst zu veranlassen und den Bergbauberechtigten, Fremdunternehmer oder Verwalter bzw. den Haftpflichtigen mit Bescheid vorläufig zur Vorauszahlung der daraus voraussichtlich erwachsenden Kosten gegen nachträgliche Verrechnung oder vorläufig zum Ersatz der erwachsenen Kosten zu verpflichten. § 149 Abs. 6 gilt sinngemäß.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR12091494","since":"1999-01-01"} -->
+<!-- {"label":"§ 180","id":"NOR40026450","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-§ 180. (1) Haben die mit Bergbauangelegenheiten befaßten Organe des Amtes der Landesregierung bei Besichtigungen nach § 175 Abs. 3 vorschriftswidrige Zustände oder gefährliche Ereignisse oder Gegebenheiten festgestellt, so haben sie diese zur Anordnung von Maßnahmen nach den §§ 178 und 179 der zuständigen Bezirksverwaltungsbehörde bekanntzugeben.
+§ 180. (1) Haben die mit Bergbauangelegenheiten befaßten Organe des Amtes der Landesregierung bei Besichtigungen nach § 175 Abs. 2 vorschriftswidrige Zustände oder gefährliche Ereignisse oder Gegebenheiten festgestellt, so haben sie diese zur Anordnung von Maßnahmen nach den §§ 178 und 179 der zuständigen Bezirksverwaltungsbehörde bekanntzugeben.
 (2) Bei Gefahr im Verzug hat das Organ des Amtes der Landesregierung namens der Bezirksverwaltungsbehörde einzuschreiten. Die §§ 178 und 179 gelten sinngemäß.
 
 ## § 181
@@ -1532,21 +1631,22 @@ betreffen.
 (2) Durch die Verordnungen nach Abs. 1 können sowohl allgemeine Regelungen als auch Regelungen für einzelne Bergbauzweige, einzelne Bergbauarten, einzelne Tätigkeiten der im § 2 Abs. 1 genannten Art oder einzelne Arten von Bergbauanlagen, insbesondere auch zur Sanierung bestehender Bergbauanlagen nach dem besten Stand der Technik (§ 109 Abs. 3), beim Bergbau verwendeten Betriebsfahrzeugen oder Tagbaugeräten, Betriebseinrichtungen u. dgl. oder beim Bergbau angewendeten Arbeitsverfahren oder zur Vermeidung von Einwirkungen auf die Umwelt (§ 109 Abs. 3), insbesondere über das nach dem besten Stand der Technik zulässige Ausmaß der Emissionen, getroffen werden; es können auch allgemein anerkannte Regeln der Technik verbindlich erklärt werden.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR12091496","since":"1999-03-01"} -->
+<!-- {"label":"§ 182","id":"NOR40026451","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Erlassung von Vorschriften über Sicherheitsmaßnahmen bei der Aufbereitung**
-§ 182. (1) Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie nähere Vorschriften für die Aufbereitung zu erlassen, sofern bei dieser Tätigkeit die im Anhang I der Richtlinie 96/82/EG des Rates vom 9. Dezember 1996 zur Beherrschung der Gefahren bei schweren Unfällen mit gefährlichen Stoffen, Amtsblatt Nr. L 10/1997, angeführten Stoffe in mindestens den dort angeführten Mengen tatsächlich vorhanden oder vorgesehen sind oder soweit davon auszugehen ist, daß diese Stoffe bei einem außer Kontrolle geratenen industriellen chemischen Verfahren bei der Aufbereitung anfallen werden.
-(2) Ein schwerer Unfall im Sinne des Abs. 1 ist ein Brand, eine Explosion größeren Ausmaßes, eine Emission oder ein anderes Ereignis, das sich aus unkontrollierten Vorgängen auf Grund der Aufbereitung ergibt, das unmittelbar oder später zu einer ernsten Gefahr für die menschliche Gesundheit und/oder die Umwelt führt und bei dem ein oder mehrere gefährliche Stoffe beteiligt sind.
-(3) Mit Verordnung nach Abs. 1 sind nähere Festlegungen zu treffen über
-- 1. Mitteilungspflichten des Bergbauberechtigten gegenüber der Behörde vor Aufnahme der Aufbereitung, bei einer wesentlichen Vergrößerung der bekanntgegebenen Menge und einer wesentlichen Änderung der Beschaffenheit oder der physikalischen Form des gefährlichen Stoffes gegenüber den früheren Angaben sowie bei einer endgültigen Einstellung dieser Tätigkeit.
-- 2. Mitteilungspflichten des Bergbauberechtigten gegenüber der Behörde bei einer am 1. Jänner 1999 bereits durchgeführten Tätigkeit im Sinne der Z 1.
-- 3. Meldungen des Bergbauberechtigten nach einem schweren Unfall im Sinne des Abs. 2 an die Behörde.
-- 4. Sicherheitsabstände zwischen Anlagen, in denen Tätigkeiten nach Z 1 ausgeübt werden, und Bauten und anderen Anlagen (§ 153 Abs. 2).
-- 5. ein Konzept zur Verhütung schwerer Unfälle.
-(4) Sind bei der Aufbereitung gefährliche Stoffe in Mengen, die den in Anhang I Teil 1 Spalte 3 und Teil 2 Spalte 3 der Richtlinie 96/82 EG entsprechen oder darüberliegen, vorhanden oder vorgesehen oder ist davon auszugehen, daß diese Stoffe bei einem außer Kontrolle geratenen industriellen chemischen Verfahren bei der Aufbereitung anfallen werden, hat die Verordnung nach Abs. 1 auch Vorschriften über die Verpflichtung des Bergbauberechtigten
-- 1. einen Sicherheitsbericht zu erstellen, regelmäßig zu überprüfen und erforderlichenfalls zu aktualisieren und
-- 2. betriebsinterne Notfallpläne zu erstellen, regelmäßig zu überprüfen oder zu erproben und erforderlichenfalls fortzuschreiben
-zu enthalten.
+§ 182. (1) Die Regelungen des Abs. 2 und 3 haben zum Ziel, schwere Unfälle mit gefährlichen Stoffen zu verhüten und ihre Folgen zu begrenzen.
+(2) Wenn bei der Aufbereitung mineralischer Rohstoffe die in der Anlage 5 der Gewerbeordnung 1994 genannten gefährlichen Stoffe mindestens in einer
+- 1. in der Anlage 5 Teil 1 Spalte 2 und Teil 2 Spalte 2 der Gewerbeordnung 1994 oder
+- 2. in der Anlage 5 Teil 1 Spalte 3 und Teil 2 Spalte 3 der Gewerbeordnung 1994
+angegebenen Menge vorhanden sind, sind mit Ausnahme des § 84d Abs. 7 der Gewerbeordnung 1994 die §§ 84a bis 84g der Gewerbeordnung 1994 sinngemäß anzuwenden. Zuständige Behörden sind die Behörden nach §§ 170 und 171.
+(3) Zur Umsetzung der Richtlinie 96/82/EG und der “Helsinki-Konvention” sowie in Umsetzung von Änderungen dieser Richtlinie oder dieser Konvention hat der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung entsprechend dem Stand der Technik (§ 109 Abs. 3) nähere Bestimmungen über
+- 1. die Pflichten des Betriebsinhabers nach einem schweren Unfall (§ 84c Abs. 3 der Gewerbeordnung 1994),
+- 2. das Sicherheitskonzept (§ 84c Abs. 4 der Gewerbeordnung 1994),
+- 3. den Sicherheitsbericht (§ 84c Abs. 5 der Gewerbeordnung 1994),
+- 4. die Kriterien für die Einschränkung des Sicherheitsberichtes (§ 84c Abs. 5 der Gewerbeordnung 1994),
+- 5. die internen Notfallpläne (§ 84c Abs. 8 der Gewerbeordnung 1994) und
+- 6. die Information über die Gefahren, die Sicherheitsmaßnahmen und das richtige Verhalten bei Unfällen (§ 84c Abs. 10 der Gewerbeordnung 1994)
+zu erlassen.
 
 ## § 183
 <!-- {"label":"§ 183","id":"NOR12091497","since":"1999-01-01"} -->
@@ -1563,24 +1663,32 @@ zu enthalten.
 § 184. Bei Durchführung von Tätigkeiten der im § 2 Abs. 1 genannten Art durch Fremdunternehmer gelten die sonst von diesen einzuhaltenden Rechtsvorschriften nur soweit, als dieses Bundesgesetz, die auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder die sonstigen von den Behörden anzuwendenden Rechtsvorschriften nicht besonderes bestimmen.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12091499","since":"1999-01-01"} -->
+<!-- {"label":"§ 185","id":"NOR40026452","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **IX. Abschnitt**
-**Vormerkungen und Übersichtskarten**
-§ 185. (1) Der Bundesminister für wirtschaftliche Angelegenheiten hat Vormerkungen über alle Bergbauberechtigungen sowie Übersichtskarten zu führen, aus denen die Bergbaugebiete (§ 153 Abs. 1) und diejenigen Gebiete zu ersehen sind, auf die sich die Bergbauberechtigungen beziehen. In den Übersichtskarten sind die Bergbaugebiete, auf die sich der Geltungsbereich einer Verordnung nach § 156 Abs. 5 bezieht, besonders zu kennzeichnen.
-(2) Die Vormerkungen und die Eintragungen in die Übersichtskarten haben keine rechtsbegründende, rechtsändernde oder sonstige rechtsgestaltende Wirkung. Den Vormerkungen und Mitteilungen im Sinne dieses Bundesgesetzes kommt die Wirkung eines Bescheides nicht zu.
-(3) Die Vormerkungen können auch automationsunterstützt geführt und Auszüge daraus automationsunterstützt hergestellt werden. Von den Vormerkungen können Auszüge verlangt werden.
-(4) Die Vormerkungen (das Bergbauinformationssystem) haben (hat) zu umfassen:
-- a) die Art der Bergbauberechtigungen,
+**Vormerkungen und Übersichtskarten (Bergbauinformationssystem BergIS)**
+§ 185. (1) Der Bundesminister für Wirtschaft und Arbeit hat Vormerkungen über alle Bergbauberechtigungen sowie Übersichtskarten zu führen, aus denen die Bergbaugebiete (§ 153 Abs. 1) und diejenigen Gebiete zu ersehen sind, auf die sich die Bergbauberechtigungen beziehen. In den Übersichtskarten sind die Bergbaugebiete, auf die sich der Geltungsbereich einer Verordnung nach § 156 Abs. 5 bezieht, besonders zu kennzeichnen.
+(2) Die Vormerkungen und die Eintragungen in die Übersichtskarten haben keine rechtsbegründende, rechtsändernde oder sonstige rechtsgestaltende Wirkung.
+(3) Der Bundesminister für Wirtschaft und Arbeit hat die Vormerkungen und Übersichtskarten automationsunterstützt zu führen (Bergbauinformationssystem BergIS), Auszüge daraus automationsunterstützt herzustellen und die in Abs. 4 lit. a bis d angeführten Daten für das Internet in geeigneter Form aufzubereiten.
+(4) Das Bergbauinformationssystem hat zu umfassen:
+- a) Angaben zur Bergbauberechtigung: Art, Bezeichnung, Geltungsdauer sowie die Lage nach Gemeinde, Katastralgemeinde (Nummer und Name) und soweit es sich um Bergbaugebiete gemäß § 153 Abs. 1 handelt nach Grundstücken,
 - b) die rechtsbegründenden, rechtsändernden und sonstigen rechtsgestaltenden Daten über Bergbauberechtigungen,
-- c) bei natürlichen Personen Name und Anschrift, bei juristischen Personen und Personengesellschaften des Handelsrechts Name und Sitz der Bergbauberechtigten,
-- d) Name, Anschrift, Bestellung und Funktion von verantwortlichen Personen und Bergbaubevollmächtigten,
-- e) den Bergbaubetrieb bzw. die selbständige Betriebsabteilung,
-- f) die Art und Beschaffenheit des mineralischen Rohstoffes,
-- g) den Betriebszustand (in Betrieb, außer Betrieb, gefristet) sowie
-- h) die Bergbaubetriebsart.
-(5) Die Einsicht in die in Abs. 4 lit. a bis c angeführten Daten in den Vormerkungen und in die Übersichtskarten ist jedem gestattet. Die Einsicht in die im Abs. 4 lit. d bis h angeführten Daten sowie die Übermittlung dieser Daten ist nur zulässig, soweit dies zur Wahrung eines berechtigten Interesses an der Auskunft erforderlich ist, das die schutzwürdigen Interessen des Betroffenen an der Geheimhaltung überwiegt. Das berechtigte Interesse an der Einsicht sowie Übermittlung der im Abs. 4 lit. d bis h angeführten Daten ist glaubhaft zu machen.
-(6) Die im § 171 Abs. 1 und 2 genannten Behörden sind verpflichtet, dem Bundesminister für wirtschaftliche Angelegenheiten alle die für die Führung der Vormerkungen und der Übersichtskarten erforderlichen Daten bekanntzugeben.
+- c) die Übersichtskarten,
+- d) Angaben zum Bergbauberechtigten: bei natürlichen Personen Name, Geburtsdatum und Zustelladresse, bei juristischen Personen und Personengesellschaften des Handelsrechts Name, Rechtsform, Firmenbuchnummer und Sitz,
+- e) Angaben zum Bergbaubevollmächtigten: Name, Geburtsdatum, Wohnsitz und Zustelladresse,
+- f) Angaben zum Fremdunternehmer, der nicht ausschließlich Tätigkeiten gewerblicher Natur obertags durchführt: bei natürlichen Personen Name, Geburtsdatum und Zustelladresse, bei juristischen Personen und Personengesellschaften des Handelsrechts Name, Rechtsform, Firmenbuchnummer und Sitz,
+- g) Angaben zu den verantwortlichen Personen: Name, Geburtsdatum, Dienstanschrift, Bestellung und Funktion,
+- h) die in § 108 angeführten Angaben zum Bergbaubetrieb, zu selbständigen Betriebsabteilungen und zu Betriebsstätten,
+- i) die rechtsbegründenden, rechtsändernden und sonstigen rechtsgestaltenden Daten über die Betriebsstätten und über den Bergbaubevollmächtigten, den Fremdunternehmer und die verantwortlichen Personen,
+- j) die Art, Beschaffenheit und Menge des mineralischen Rohstoffes innerhalb des von der Gewinnungsberechtigung erfassten Raumes oder die Ausdehnung der geologischen Struktur,
+- k) Angaben zu § 112 Abs. 4,
+- l) die Bergbaubetriebsart.
+(5) Die Einsicht in die in Abs. 4 lit. a bis d angeführten Daten ist jedem gestattet. Die Einsicht in die in Abs. 4 lit. e bis l angeführten Daten sowie die Übermittlung dieser Daten ist nur zulässig, soweit dies zur Wahrung eines berechtigten Interesses an der Auskunft erforderlich ist, das die schutzwürdigen Interessen des Betroffenen an der Geheimhaltung überwiegt. Das berechtigte Interesse an der Einsicht oder Übermittlung der im Abs. 4 lit. e bis l angeführten Daten ist glaubhaft zu machen.
+(6) Vom Bergbauinformationssystem BergIS können nach Maßgabe des Abs. 5 Auszüge verlangt werden. Die Auszüge können nach Maßgabe der technischen Möglichkeiten schriftlich oder automationsunterstützt zur Verfügung gestellt werden.
+(7) Das Bundesministerium für Wirtschaft und Arbeit hat der Wirtschaftskammer Österreich die in das BergIS einzutragenden Daten zu übermitteln, soweit dies zur Wahrnehmung der den Wirtschaftskammern gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
+(8) Die Übermittlung von in das BergIS einzutragenden Daten durch das Bundesministerium für Wirtschaft und Arbeit an die Bezirksverwaltungsbehörden und an die Landeshauptmänner ist zulässig, soweit dies zur Wahrnehmung der diesen Behörden gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
+(9) Die Bezirksverwaltungsbehörden und die Landeshauptmänner sind verpflichtet, dem Bundesminister für Wirtschaft und Arbeit die in Abs. 4 genannten Daten aus ihrem Vollzugsbereich automatisationsunterstützt bekannt zu geben.
+(10) Auf die in Abs. 4 lit. a bis d angeführten Daten sowie auf die Übermittlung von Daten gemäß Abs. 7 bis 9 ist § 26 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, nicht anzuwenden.
 
 ## § 186
 <!-- {"label":"§ 186","id":"NOR12091500","since":"1999-01-01"} -->
@@ -1611,19 +1719,20 @@ zu enthalten.
 - 6. über Angelegenheiten des Grubenrettungs- bzw. Gasschutzwesens den Behörden Gutachten zu erstatten.
 (5) Nähere Vorschriften, besonders über Aufgaben und Befugnisse, Anzahl, Sitz, Organisation, Ausstattung und Beaufsichtigung der Hauptstellen erläßt der Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung.
 
-## § 188
-<!-- {"label":"§ 188","id":"NOR12091502","since":"1999-01-01"} -->
+## § 187e
+<!-- {"label":"§ 187e","id":"NOR40028486","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-**Hüttenwerke mit Bergbuchseinlagen zugeschriebenen Anlagen**
-§ 188. Sind Anlagen eines Hüttenwerks einer Bergbuchseinlage zugeschrieben, so gelten das VII. bis XII. sowie das XIV. bis XVI. Hauptstück dieses Bundesgesetzes sinngemäß für das Hüttenwerk.
+**Einsatzleitung und überbetriebliches Rettungswerk**
+§ 187e. (1) (Anm: tritt mit 1. 1. 2004 in Kraft)
+(2) Sofern bei Natur- oder Industriekatastrophen oder bei Unfällen oder gefährlichen Ereignissen (§ 97) hervorkommt, dass ein erfolgreiches Rettungswerk mit den im Notfallplan vorgesehenen Maßnahmen nicht mehr gewährleistet werden kann, insbesondere, wenn Umfang und Dauer des Rettungswerkes die Einsatzleitung überfordern oder die betrieblichen Hilfsmannschaften und Hilfsgeräte nicht ausreichen, geht die Leitung und Durchführung des Rettungswerkes auf den Landeshauptmann über (überbetriebliches Rettungswerk).
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR12091503","since":"1999-01-01"} -->
+<!-- {"label":"§ 189","id":"NOR40026481","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Fremdenbefahrungen**
 § 189. (1) Besichtigungen zu Vergnügungszwecken (Fremdenbefahrungen) von Orten, an denen Tätigkeiten der im § 2 Abs. 1 genannten Art ausgeübt werden, sowie des Bergbaugeländes bedürfen der Bewilligung der Behörde.
 (2) Die Bewilligung ist befristet, erforderlichenfalls unter Festsetzung von geeigneten Bedingungen und Auflagen, auf Ansuchen des Bergbauberechtigten, ist die Ausübung der Fremdenbefahrung einem Dritten überlassen worden, auf Ansuchen von diesem, zu erteilen, wenn
-- 1. keine Gefährdung der Teilnehmer an den Fremdenbefahrungen zu erwarten ist,
+- 1. die Sicherheitsmaßnahmen als ausreichend anzusehen sind und keine Gefährdung der Teilnehmer an den Fremdenbefahrungen zu erwarten ist,
 - 2. fachkundige eigenberechtigte Personen zur Führung sowie Schutzausrüstungsgegenstände in der erforderlichen Anzahl zur Verfügung stehen und
 - 3. Tätigkeiten der im § 2 Abs. 1 genannten Art nicht behindert werden.
 (3) Die Überlassung der Ausübung der Fremdenbefahrung ist der Behörde anzuzeigen und nachzuweisen.
@@ -1644,16 +1753,16 @@ zu enthalten.
 (8) Nähere Vorschriften, besonders über die allgemeine Abwicklung der Geschäfte, Einberufungsfristen, Beschlußerfordernisse und Form der Abstimmung, erläßt der Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR12091505","since":"1999-01-01"} -->
+<!-- {"label":"§ 191","id":"NOR40026485","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **XIII. Hauptstück**
 **Freischurf- und Maßengebühren**
 § 191. (1) Für Schurfberechtigungen sind vom Schurfberechtigten für jedes Kalenderjahr Freischurfgebühren und für Bergwerksberechtigungen vom Bergwerksberechtigten für jedes Kalenderjahr Maßengebühren zu entrichten.
-(2) Die Höhe der für jedes Kalenderjahr für jede Schurfberechtigung zu entrichtenden Freischurfgebühr wird mit 100 S, die Höhe der für jedes Kalenderjahr für jede Bergwerksberechtigung für ein Grubenmaß zu entrichtenden Maßengebühr mit 300 S festgesetzt. Für eine Bergwerksberechtigung für eine Überschar ist die Hälfte dieser Maßengebühr zu entrichten, für eine Bergwerksberechtigung für ein Doppelmaß das Zweifache dieser Maßengebühr. Der Bundesminister für wirtschaftliche Angelegenheiten wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung zu den vorstehend angeführten Beträgen einen Zuschlag festzusetzen, soweit dies notwendig ist, um diese Beträge den geänderten gesamtwirtschaftlichen Verhältnissen anzugleichen. Die sich hienach ergebende Höhe der Freischurf- und der Maßengebühr ist in der Verordnung festzustellen; die Beträge sind auf volle Schilling aufzurunden.
+(2) Die Höhe der für jedes Kalenderjahr für jede Schurfberechtigung zu entrichtenden Freischurfgebühr wird mit 8,72 Euro, die Höhe der für jedes Kalenderjahr für jede Bergwerksberechtigung für ein Grubenmaß zu entrichtenden Maßengebühr mit 26 Euro festgesetzt. Für eine Bergwerksberechtigung für eine Überschar ist die Hälfte dieser Maßengebühr zu entrichten, für eine Bergwerksberechtigung für ein Doppelmaß das Zweifache dieser Maßengebühr. Der Bundesminister für wirtschaftliche Angelegenheiten wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung zu den vorstehend angeführten Beträgen einen Zuschlag festzusetzen, soweit dies notwendig ist, um diese Beträge den geänderten gesamtwirtschaftlichen Verhältnissen anzugleichen. Die sich hienach ergebende Höhe der Freischurf- und der Maßengebühr ist in der Verordnung festzustellen.
 (3) Die Freischurf- und Maßengebührenpflicht beginnt mit dem Kalenderjahr, in dem die Verleihung der Schurf- oder Bergwerksberechtigung rechtskräftig geworden ist, und endet mit dem Kalenderjahr, in dem die Schurfberechtigung erloschen ist oder die Erklärung des Erlöschens der Bergwerksberechtigung rechtskräftig geworden ist. Die Freischurf- und die Maßengebühr sind am 10. April jedes Jahres fällig. Die erstmals zu entrichtende Freischurf- oder Maßengebühr ist am 10. desjenigen Monates fällig, der auf den Monat folgt, in dem die Verleihung der Schurf- oder Bergwerksberechtigung rechtskräftig geworden ist. Die Schurf- und Bergwerksberechtigten haben die zu entrichtenden Freischurf- und Maßengebühren selbst zu berechnen.
 (4) Freischurf- und Maßengebühren sind ausschließliche Bundesabgaben.
 (5) Zur Erhebung im Sinn des § 49 Abs. 2 der Bundesabgabenordnung ist hinsichtlich der Freischurf- und Maßengebühren der Bundesminister für wirtschaftliche Angelegenheiten als Abgabenbehörde zuständig. Nähere Vorschriften über die Art der Entrichtung der Freischurf- und Maßengebühren sowie über die Stelle, an die diese zu entrichten sind, erläßt unter Beachtung der Erfordernisse einer sparsamen und zweckmäßigen Verwaltung der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung. Im übrigen gelten die Bundesabgabenordnung und die Abgabenexekutionsordnung.
-(6) Wird die Freischurfgebühr trotz Setzung einer Nachfrist von einem Monat nicht oder nur teilweise entrichtet, so erlischt die Schurfberechtigung. Auf Verlangen hat die Behörde das Bestehen oder Nichtbestehen der Schurfberechtigung festzustellen. Wird die Maßengebühr durch zwei aufeinanderfolgende Jahre trotz Setzung einer Nachfrist von einem Monat nicht oder nur teilweise entrichtet, so hat die Behörde die Bergwerksberechtigung zu entziehen.
+(6) Wird die Freischurfgebühr trotz Setzung einer Nachfrist von einem Monat nicht oder nur teilweise entrichtet, so erlischt die Schurfberechtigung. Auf Verlangen hat die Behörde das Bestehen oder Nichtbestehen der Schurfberechtigung festzustellen. Wird die Maßengebühr durch zwei aufeinander folgende Jahre trotz Setzung einer Nachfrist von einem Monat nicht oder nur teilweise entrichtet, so hat die Behörde die Bergwerksberechtigung zu entziehen bzw. im Falle des Vorliegens der im § 3 Abs. 1 Z 4 angeführten bergfreien mineralischen Rohstoffe die Weiterführung des Bergbaus bis zur Bezahlung der fälligen Maßengebühren mit Bescheid zu untersagen. Nach Bezahlung der offenen Maßengebühren ist die Untersagung mit Bescheid aufzuheben.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12091506","since":"1999-01-01"} -->
@@ -1670,28 +1779,28 @@ zu enthalten.
 (5) Bergbauberechtigte, denen die Auszeichnung nach Abs. 1 nicht verliehen worden ist, dürfen das Bundeswappen im geschäftlichen Verkehr nicht führen.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR12091507","since":"1999-01-01"} -->
+<!-- {"label":"§ 193","id":"NOR40026486","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **XV. Hauptstück**
 **Strafbestimmungen**
-§ 193. (1) Personen, die eine der im § 2 Abs. 1 angeführten Tätigkeiten ausüben, ohne daß diese durch eine Bergbauberechtigung gedeckt ist, machen sich einer Verwaltungsübertretung schuldig und sind von der Behörde mit einer Geldstrafe bis zu 50 000 S, im Fall der Uneinbringlichkeit mit Arrest bis zu sechs Wochen, zu bestrafen.
-(2) Bergbauberechtigte, Fremdunternehmer und durch Gericht oder Verwaltungsbehörde bestellte Verwalter (§ 143 Abs. 3), die diesem Bundesgesetz, den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, sonstigen von den Behörden anzuwendenden Rechtsvorschriften oder Verfügungen der Behörden zuwiderhandeln, begehen eine Verwaltungsübertretung und sind, sofern die Tat nicht nach anderen Gesetzen strenger zu ahnden ist, von der Behörde mit einer Geldstrafe bis zu 30 000 S, im Fall der Uneinbringlichkeit mit Arrest bis zu vier Wochen, zu bestrafen.
-(3) In den Fällen der Absätze 1 und 2 sind die dort genannten Personen, wenn die Verwaltungsübertretung unter besonders gefährlichen Umständen begangen wurde, mit Geldstrafe von 30 000 S bis zu 500 000 S, wenn durch diese Verwaltungsübertretung ein Mensch getötet, an seinem Körper oder an seiner Gesundheit schwer verletzt wurde, mit einer Geldstrafe bis zu 1 000 000 S zu bestrafen.
-(4) Bevollmächtigte der im Abs. 2 genannten Personen, Verantwortliche nach § 17 Abs. 1 Z 4, § 71 Abs. 1 oder § 87 Abs. 1, Betriebsleiter, deren Vertreter (§ 125 Abs. 3), Betriebsaufseher, verantwortliche Markscheider, deren Vertreter (§ 135 Abs. 3) und die vom Fremdunternehmer nach § 134 Abs. 1 den Behörden bekanntzugebenden verantwortlichen Personen, die diesem Bundesgesetz, den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, sonstigen von den Behörden anzuwendenden Rechtsvorschriften oder Verfügungen der Behörden zuwiderhandeln, begehen eine Verwaltungsübertretung und sind, sofern die Tat nicht nach anderen Gesetzen strenger zu ahnden ist, von der Behörde mit einer Geldstrafe bis zu 15 000 S zu bestrafen.
-(5) Nicht im Abs. 4 angeführte Arbeitnehmer, die den von ihnen zu beachtenden Sicherheitsvorschriften oder Verfügungen der Behörden trotz Aufklärung und Abmahnung durch deren Organe zuwiderhandeln, begehen eine Verwaltungsübertretung und sind von der Behörde mit einer Geldstrafe bis zu 2 000 S zu bestrafen.
+§ 193. (1) Personen, die eine der im § 2 Abs. 1 angeführten Tätigkeiten ausüben, ohne daß diese durch eine Bergbauberechtigung gedeckt ist, machen sich einer Verwaltungsübertretung schuldig und sind von der Behörde mit einer Geldstrafe bis zu 3 600 Euro, im Fall der Uneinbringlichkeit mit Arrest bis zu sechs Wochen, zu bestrafen.
+(2) Bergbauberechtigte, Fremdunternehmer und durch Gericht oder Verwaltungsbehörde bestellte Verwalter (§ 143 Abs. 3), die diesem Bundesgesetz, den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, sonstigen von den Behörden anzuwendenden Rechtsvorschriften oder Verfügungen der Behörden zuwiderhandeln, begehen eine Verwaltungsübertretung und sind, sofern die Tat nicht nach anderen Gesetzen strenger zu ahnden ist, von der Behörde mit einer Geldstrafe bis zu 2 180 Euro, im Fall der Uneinbringlichkeit mit Arrest bis zu vier Wochen, zu bestrafen.
+(3) In den Fällen der Absätze 1 und 2 sind die dort genannten Personen, wenn die Verwaltungsübertretung unter besonders gefährlichen Umständen begangen wurde, mit einer Geldstrafe von 2 180 Euro bis zu 36 000 Euro, wenn durch diese Verwaltungsübertretung ein Mensch getötet, an seinem Körper oder an seiner Gesundheit schwer verletzt wurde, mit einer Geldstrafe bis zu 72 600 Euro zu bestrafen.
+(4) Bevollmächtigte der im Abs. 2 genannten Personen, Verantwortliche nach § 17 Abs. 1 Z 4, § 71 Abs. 1 oder § 87 Abs. 1, Betriebsleiter, deren Vertreter (§ 125 Abs. 3), Betriebsaufseher, verantwortliche Markscheider, deren Vertreter (§ 135 Abs. 3) und die vom Fremdunternehmer nach § 134 Abs. 1 den Behörden bekanntzugebenden verantwortlichen Personen, die diesem Bundesgesetz, den auf Grund dieses Bundesgesetzes erlassenen Verordnungen, sonstigen von den Behörden anzuwendenden Rechtsvorschriften oder Verfügungen der Behörden zuwiderhandeln, begehen eine Verwaltungsübertretung und sind, sofern die Tat nicht nach anderen Gesetzen strenger zu ahnden ist, von der Behörde mit einer Geldstrafe bis zu 1 090 Euro zu bestrafen.
+(5) Nicht im Abs. 4 angeführte Arbeitnehmer, die den von ihnen zu beachtenden Sicherheitsvorschriften oder Verfügungen der Behörden trotz Aufklärung und Abmahnung durch deren Organe zuwiderhandeln, begehen eine Verwaltungsübertretung und sind von der Behörde mit einer Geldstrafe bis zu 145 Euro zu bestrafen.
 (6) Die im Abs. 2 Genannten sowie Personen, die unter den Abs. 4 fallen und anderen in diesem Absatz oder im Abs. 5 angeführten Personen vorgesetzt sind, sind nach Abs. 2 und 4 zu bestrafen, wenn Verwaltungsübertretungen mit ihrem Wissen begangen worden sind oder wenn sie es bei der nach den Verhältnissen möglichen eigenen Beaufsichtigung der im § 2 Abs. 1 angeführten Tätigkeiten oder der Beaufsichtigung der ihnen untergebenen zuwiderhandelnden Personen an der erforderlichen Sorgfalt haben fehlen lassen.
-(7) Personen, die nicht in den vorstehenden Absätzen genannt sind und unbefugt trotz Verbotstafeln eine Bergbauanlage, ein Bergbaugelände oder durch Verordnungen auf Grund dieses Bundesgesetzes, durch andere von den Behörden anzuwendende Rechtsvorschriften oder durch Verfügungen der Behörden festgesetzte Verbotsbereiche betreten oder trotz Versagens einer Bewilligung nach § 153 Abs. 2 Bauten und andere Anlagen in Bergbaugebieten errichten, begehen eine Verwaltungsübertretung und sind von der Behörde mit einer Geldstrafe bis zu 2 000 S zu bestrafen.
+(7) Personen, die nicht in den vorstehenden Absätzen genannt sind und unbefugt trotz Verbotstafeln eine Bergbauanlage, ein Bergbaugelände oder durch Verordnungen auf Grund dieses Bundesgesetzes, durch andere von den Behörden anzuwendende Rechtsvorschriften oder durch Anordnungen der Behörden festgesetzte Verbotsbereiche betreten, nicht um eine Bewilligung nach § 153 Abs. 2 angesucht haben oder trotz Versagens einer Bewilligung nach § 153 Abs. 2 Bauten und andere Anlagen in Bergbaugebieten errichten oder Bauten und Anlagen entgegen einer nach § 181 Abs. 1 erlassenen Abstandsverordnung errichten, begehen eine Verwaltungsübertretung und sind von der Behörde mit einer Geldstrafe bis zu 145 Euro zu bestrafen.
 (8) Wenn die im Abs. 1 und 2 bezeichneten Personen von weiteren Verwaltungsübertretungen der gleichen Art voraussichtlich nicht abzuhalten sind, können bei Vorliegen besonders erschwerender Umstände die angeführte Geldstrafe und eine Arreststrafe im Ausmaß der angedrohten Ersatzfreiheitsstrafe nebeneinander verhängt werden.
 (9) Ist der Bergbauberechtigte oder einer seiner Bevollmächtigten bereits wiederholt von der Behörde bestraft worden, so kann diese die Bergbauberechtigung entziehen, liegt ein genehmigter Gewinnungsbetriebsplan für grundeigene mineralische Rohstoffe vor, diesen zu widerrufen oder, wenn dem Bergbauberechtigten nur deren Ausübung überlassen ist, das Erlöschen des Rechtes der Ausübung aussprechen, sofern die Entziehung, der Widerruf oder das Erlöschen dem Bergbauberechtigten vor der letzten Zuwiderhandlung mit Bescheid angedroht worden ist.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR12091508","since":"1999-01-01"} -->
+<!-- {"label":"§ 194","id":"NOR40026488","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **XVI. Hauptstück**
 **Aufhebungs-, Übergangs- und Schlußbestimmungen**
 **Aufhebung von Rechtsvorschriften**
 § 194. Mit dem Inkrafttreten dieses Bundesgesetzes verlieren die folgenden Rechtsvorschriften ihre Wirksamkeit, soweit sie noch gelten und die Übergangsbestimmungen nicht anderes festlegen:
-- 1. das Berggesetz 1975, BGBl. Nr. 259, mit Ausnahme der §§ 193 bis 196;
+- 1. das Berggesetz 1975, BGBl. Nr. 259;
 - 2. Art. II des Salzmonopolgesetzes, BGBl. Nr. 124/1978;
 - 3. die Berggesetznovelle 1982, BGBl. Nr. 520;
 - 4. Art. II der Gewerberechtsnovelle 1988, BGBl. Nr. 399;
@@ -1701,10 +1810,10 @@ zu enthalten.
 - 8. Art. XXI des Strukturanpassungsgesetzes, BGBl. Nr. 297/1995;
 - 9. Art. II des Bundesgesetzes, mit dem das Salzmonopolgesetz und das Berggesetz 1975 geändert werden, BGBl. Nr. 518/1995;
 - 10. Bundesgesetz, mit dem das Berggesetz 1975 geändert wird, BGBl. Nr. 219/1996;
-- 11. Art. IV des Immissionsschutzgesetzes - Luft, BGBl. I Nr. 115/1997.
+- 11. Art. IV des Immissionsschutzgesetzes Luft, BGBl. I Nr. 115/1997.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR12091538","since":"1999-01-01"} -->
+<!-- {"label":"§ 195","id":"NOR40028487","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Weitergeltung von Rechtsvorschriften**
 § 195. (1) Die nachstehend angeführten, als Bundesgesetze in Kraft stehenden Verordnungen, die sowohl Belange der Mineralrohstoffgewinnung als auch Belange des Arbeitnehmerschutzes regeln, gelten bis zur Neuregelung des betreffenden Gebietes oder einer Änderung durch eine Verordnung auf Grund dieses Bundesgesetzes, soweit Belange der Mineralrohstoffgewinnung betroffen sind, oder des ArbeitnehmerInnenschutzgesetzes, soweit Belange des Arbeitnehmerschutzes betroffen sind, im bisherigen Umfang weiter:
@@ -1715,26 +1824,26 @@ zu enthalten.
 - 5. die Sprengmittelzulassungsverordnung für den Bergbau, BGBl. Nr. 215/1963, in der Fassung der Verordnung BGBl. Nr. 153/1973 und des Bundesgesetzes BGBl. Nr. 259/1975;
 - 6. die Bergpolizeiverordnung für die Seilfahrt, BGBl. Nr. 14/1968, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975;
 - 7. die Bergpolizeiverordnung über das Grubenrettungswesen, BGBl. Nr. 21/1972, in der Fassung des Bundesgesetzes BGBl. Nr. 259/1975, aufgehoben werden jedoch § 28 und § 31 Abs. 1 dritter Teilsatz;
-- 8. die Verordnung über Standorte und Amtsbezirke der Berghauptmannschaften, BGBl. Nr. 3/1968.
+- 8. (Anm.: aufgehoben durch BGBl. I Nr. 21/2002)
 (2) Tritt zugleich mit dem Inkrafttreten einer Verordnung auf Grund von Bestimmungen dieses Bundesgesetzes eine der im Abs. 1 angeführten Rechtsvorschriften teilweise oder ganz außer Kraft, so ist dies in der betreffenden Verordnung festzustellen.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR12091509","since":"1999-01-01"} -->
+<!-- {"label":"§ 196","id":"NOR40026491","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-§ 196. (1) Die nachstehend angeführten Verordnungen, die sowohl Belange der Mineralrohstoffgewinnung als auch Belange des Arbeitnehmerschutzes regeln, gelten bis zur Neuregelung des betreffenden Gebietes oder einer Änderung durch eine Verordnung auf Grund dieses Bundesgesetzes, soweit Belange der Mineralrohstoffgewinnung betroffen sind, oder des ArbeitnehmerInnenschutzgesetzes, soweit Belange des Arbeitnehmerschutzes betroffen sind, im bisherigen Umfang weiter:
+§ 196. (1) Die nachstehend angeführten Verordnungen, die sowohl Belange der Mineralrohstoffgewinnung als auch Belange des Arbeitnehmerschutzes regeln, gelten bis zur Neuregelung des betreffenden Gebietes oder einer Änderung durch eine Verordnung auf Grund dieses Bundesgesetzes, soweit Belange der Mineralrohstoffgewinnung betroffen sind, oder des ArbeitnehmerInnenschutzgesetzes, soweit Belange des Arbeitnehmerschutzes betroffen sind, im bisherigen Umfang als Bundesgesetz weiter:
 - 1. die Verordnung über Freischurf- und Maßengebühren, BGBl. Nr. 224/1976;
 - 2. die Verordnung über die Bezeichnung von Grundstücken und Grundstücksteilen als Bergbaugebiete, BGBl. Nr. 89/1981, in der Fassung der Verordnung BGBl. II Nr. 134/1997;
 - 3. die Verordnung über Ausnahmen von der Bewilligungspflicht für Bauten und andere Anlagen in Kohlenwasserstoff-Bergbaugebieten, BGBl. Nr. 410/1983;
 - 4. die Verordnung über Förderzinse für Kohlenwasserstoffe, BGBl. Nr. 287/1985, in der Fassung der Verordnungen BGBl. Nr. 134/1988 und 291/1989;
 - 5. die Verordnung über die Neufestsetzung des Schutzgebietes für die Heilquellen von Bad Hall, BGBl. Nr. 624/1987;
-- 6. die Verordnung über die Festsetzung eines Zuschlages zu den im Berggesetz 1975 als Freischurf- und Maßengebühren angeführten Beträgen, BGBl. Nr. 106/1988;
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 98/2001);
 - 7. die Bergpolizeiverordnung über Elektrotechnik, BGBl. Nr. 737/1996;
 - 8. die Bergpolizeiverordnung über verantwortliche Personen, BGBl. II Nr. 108/1997;
 - 9. die Markscheideverordnung, BGBl. II Nr. 134/1997.
 (2) Tritt zugleich mit dem Inkrafttreten einer Verordnung auf Grund von Bestimmungen dieses Bundesgesetzes eine der im Abs. 1 angeführten Rechtsvorschriften teilweise oder ganz außer Kraft, so ist dies in der betreffenden Verordnung festzustellen.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR12091510","since":"1999-01-01"} -->
+<!-- {"label":"§ 197","id":"NOR40026493","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Übergangsbestimmungen**
 **Bestehende Bergbauberechtigungen und Bewilligungen**
@@ -1743,7 +1852,8 @@ zu enthalten.
 (3) Gewinnungsbewilligungen nach §§ 94 und 238 des Berggesetzes 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, erlöschen zu dem Zeitpunkt, in dem ein Gewinnungsbetriebsplan für die von der Gewinnungsbewilligung erfaßten Grundstücke und Grundstücksteile genehmigt wird. Das Erlöschen der Gewinnungsbewilligung hat die Behörde mit Bescheid festzustellen.
 (4) Nach §§ 100 und 143 des Berggesetzes 1975 genehmigte Aufschluß- und Abbaupläne sowie Hauptbetriebspläne gelten als Gewinnungsbetriebspläne weiter, für wesentliche Änderungen (§ 115) sowie für die in den Fällen des § 112 Abs. 1 zweiter Satz vorzulegenden laufenden Gewinnungsbetriebspläne gelten die auf Gewinnungsbetriebspläne anzuwendenden Bestimmungen dieses Bundesgesetzes.
 (5) Genehmigungen nach dem gewerblichen Betriebsanlagenrecht für nunmehr als Bergbauanlagen geltende Betriebsanlagen und gewerberechtlich erteilte Abbaugenehmigungen bleiben aufrecht, für wesentliche Änderungen (§ 115) gelten jedoch die auf Bergbauanlagen und Gewinnungsbetriebspläne anzuwendenden Bestimmungen dieses Bundesgesetzes.
-(6) Auf im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Abbaue für die obertägige Gewinnung grundeigener mineralischer Rohstoffe ist § 82 mit der Maßgabe anzuwenden, daß die Genehmigung eines Gewinnungsbetriebsplanes auch dann nicht zu versagen ist, wenn der Abbau auf Grundstücken erfolgen soll, die unmittelbar an Grundstücke angrenzen, auf denen bereits abgebaut wird, und die Grundstücke, auf denen abgebaut werden soll, nicht näher an Grundstücken mit Widmungen im Sinne des § 82 Abs. 1 Z 1 bis 3 liegen, als Grundstücke, auf denen bereits der Abbau erfolgt, es sei denn, daß Widmungen nach § 82 Abs. 2 Z 1 vorliegen. Dabei ist eine Entfernung von mindestens 100 m zu den in § 82 Abs. 1 Z 1 bis 3 genannten Gebieten einzuhalten.
+(6) Auf im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Abbaue für die obertägige Gewinnung grundeigener mineralischer Rohstoffe ist § 82 mit der Maßgabe anzuwenden, daß die Genehmigung eines Gewinnungsbetriebsplanes auch dann nicht zu versagen ist, wenn der Abbau auf Grundstücken erfolgen soll, die unmittelbar an Grundstücke angrenzen, auf denen bereits abgebaut wird, und die Grundstücke, auf denen abgebaut werden soll, nicht näher an Grundstücken mit Widmungen im Sinne des § 82 Abs. 1 Z 1 bis 3 liegen, als Grundstücke, auf denen bereits der Abbau erfolgt, es sei denn, dass ein Fall des § 82 Abs. 2 Z 1 bis 3 vorliegt. Dabei ist eine Entfernung von mindestens 100 m zu den in § 82 Abs. 1 Z 1 bis 3 genannten Gebieten einzuhalten.
+(7) Eine am 1. Jänner 2002 bestehende Personenidentität zwischen verantwortlichem Markscheider einerseits und verantwortlicher Person (Betriebsleiter, Betriebsaufseher, Leitung und technische Aufsicht bei Tätigkeiten von Fremdunternehmern) andererseits ist noch bis zum Ablauf des 31. Dezember 2002 zulässig. Danach ist § 132 sinngemäß anzuwenden.
 
 ## § 198
 <!-- {"label":"§ 198","id":"NOR12091511","since":"1999-01-01"} -->
@@ -1768,19 +1878,25 @@ zu enthalten.
 § 201. Stellt die Behörde fest, daß einzelne in einer Bergbuchseinlage eingetragene Bergwerksberechtigungen nicht auf Grund erschlossener natürlicher Vorkommen gleichartiger bergfreier mineralischer Rohstoffe verliehen worden sind oder dies zwar der Fall ist, die Grubenmaße aber nicht aneinandergrenzen, so hat sie dem Bergbuchsgericht die bezüglichen Bergwerksberechtigungen bekanntzugeben. Die Behörde hat auch anzugeben, welchen dieser Bergwerksberechtigungen die in der Einlage allenfalls eingetragenen Hilfsbaukonzessionen, Revierstollenkonzessionen oder Anlagen zuzuordnen sind. Das Bergbuchsgericht hat die Bergwerksberechtigungen, die diesen zuzuordnenden Hilfsbaukonzessionen, Revierstollenkonzessionen oder Anlagen auf Anzeige der Behörde hin von Amts wegen aus der Einlage abzuschreiben und neu zu eröffnenden Bergbuchseinlagen zuzuschreiben. Für die Ab- und Zuschreibung gilt das Liegenschaftsteilungsgesetz.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR12091515","since":"1999-01-01"} -->
+<!-- {"label":"§ 202","id":"NOR40026495","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-§ 202. (1) Die Inhaber von bei Inkrafttreten dieses Bundesgesetzes aufrechten Gewinnungsbewilligungen für Magnesit, Kalkstein (mit einem CaCO3-Anteil von gleich oder größer als 95%) und Diabas (basaltische Gesteine), soweit diese als Festgesteine vorliegen, Quarzsand (SiO2-Anteil von gleich oder größer als 80%) und Illitton und andere Blähtone, soweit diese als Lockergesteine vorliegen, haben bei der Behörde bis zum 31. Dezember 2003 die Umwandlung der den Gewinnungsbewilligungen zugrundeliegenden Abbaufelder in Grubenmaße zu beantragen. Diese können, soweit Bergwerksberechtigungen für Grubenmaße und Überscharen nicht entgegenstehen, über den von den Abbaufeldern eingenommenen Raum hinausreichen, wenn sonst Teile der Abbaufelder außerhalb der Grubenmaße verbleiben würden. Die für aneinandergrenzende Abbaufelder begehrten Grubenmaße bilden ein Grubenfeld.
+§ 202. (1) Die Inhaber von bei In-Kraft-Treten dieses Bundesgesetzes aufrechten Gewinnungsbewilligungen für Magnesit, Kalkstein (mit einem CaCO3-Anteil von gleich oder größer als 95%) und Diabas (basaltische Gesteine), soweit diese als Festgesteine vorliegen, Quarzsand (SiO2-Anteil von gleich oder größer als 80%) und Tone, soweit diese als Lockergesteine vorliegen, haben bei der Behörde bis zum 31. Dezember 2003 die Umwandlung der den Gewinnungsbewilligungen zugrunde liegenden Abbaufelder in Überscharen zu beantragen. Überscharen können, soweit Bergwerksberechtigungen für Grubenmaße und Überscharen nicht entgegenstehen, über den von den Abbaufeldern eingenommenen Raum hinausreichen, wenn sonst Teile der Abbaufelder außerhalb der Überscharen verbleiben würden. Die für aneinander grenzende Abbaufelder begehrten Überscharen bilden ein Grubenfeld.
 (2) Dem Antrag müssen zu entnehmen sein:
-- 1. Vor- und Familienname, Beruf und Anschrift des Antragstellers, bei mehreren Eigentümern des Abbaufeldes aller Antragsteller unter Angabe ihrer Anteile, bei einer juristischen Person oder einer Personengesellschaft des Handelsrechtes Name und Sitz,
-- 2. die Bezeichnung des Grubenfeldes und der dieses bildenden Grubenmaße,
-- 3. die Lage der Eckpunkte der Rechtecke der begehrten Grubenmaße in Koordinaten, die sich auf das System der Landesvermessung (§ 9 Abs. 2) beziehen, in Metern auf zwei Dezimalstellen,
-- 4. die Nummern der Grundstücke, auf denen die begehrten Grubenmaße zu liegen kommen, die Katastral- und Ortsgemeinde sowie der politischen Bezirke, wo sich die Grundstücke befinden, die Einlagezahlen des Grundbuches, die Namen und Anschriften der Grundeigentümer sowie deren Eigentumsanteile,
-- 5. Angaben über die Gewinnungsberechtigungen und die Speicherbewilligungen im Bereich der begehrten Grubenmaße sowie die Namen und Anschriften der Berechtigten.
-(3) Dem Antrag sind drei Abschriften von diesem anzuschließen, ferner etwaige Vermessungsprotokolle und Berechnungen, eine von einem Ingenieurkonsulenten für Markscheidewesen oder einem nach § 139 anerkannten verantwortlichen Markscheider angefertigte Lagerungskarte in vierfacher Ausfertigung, sofern der Antragsteller nicht Grundeigentümer der von den begehrten Grubenmaßen erfaßten Grundstücken ist, Unterlagen zum Nachweis der Überlassung des Gewinnens der im Abs. 2 angeführten mineralischen Rohstoffe, die Vollmacht eines allfälligen Bevollmächtigten des Antragstellers sowie ein den letzten Stand wiedergebender Firmenbuchauszug, wenn der Antragsteller im Firmenbuch eingetragen ist.
-(4) Die Lagerungskarte nach Abs. 3 hat sowohl die Begrenzungen der umzuwandelnden Abbaufelder als auch die der dafür begehrten Grubenmaße zu enthalten. Der § 28 gilt sinngemäß.
-(5) Anträge auf Umwandlung, die nicht den Bestimmungen des Abs. 2 Z 3 oder des Abs. 4 entsprechen, sind von der Behörde zurückzuweisen. Sind andere Bestimmungen des Abs. 2 oder des Abs. 3 nicht eingehalten worden, hat die Behörde dem Antragsteller eine angemessene Frist zu setzen, innerhalb der dieser den nicht eingehaltenen Bestimmungen noch entsprechen kann. Bei fruchtlosem Ablauf der Frist oder wenn innerhalb der im Abs. 1 genannten Frist kein Antrag oder im Fall der Zurückweisung kein weiterer entsprechender Antrag gestellt wird, sind die Gewinnungsbewilligungen von der Behörde für erloschen zu erklären. Ansonsten hat die Behörde die Umwandlung der Abbaufelder in Grubenmaße mit Bescheid festzustellen.
-(6) Auf die im Abs. 1 genannten Gewinnungsbewilligungen für Abbaufelder finden die §§ 41 bis 43 und 155 Anwendung. Für den Fall des Erlöschens der Gewinnungsbewilligungen gelten die §§ 58, 59, 114 und 117.
+- 1. Vor- und Familienname, Beruf und Anschrift des Antragstellers, bei mehreren Eigentümern des Abbaufeldes aller Antragsteller unter Angabe ihrer Anteile, bei einer juristischen Person oder einer Personengesellschaft des Handelsrechts Name und Sitz,
+- 2. die Bezeichnung des Grubenfeldes und der dieses bildenden Überscharen,
+- 3. die Lage der Eckpunkte der Schnittfigur der begehrten Überschar im Projektionsniveau des Systems der Landesvermessung in Koordination dieses Systems in Metern auf zwei Dezimalstellen sowie den Flächeninhalt der Schnittfigur in Quadratmetern,
+- 4. die Nummern der Grundstücke, auf denen die begehrten Überscharen zu liegen kommen, die Katastral- und Ortsgemeinde sowie der politische Bezirk, wo sich die Grundstücke befinden, die Einlagezahlen des Grundbuchs, die Namen und Anschriften der Grundeigentümer sowie deren Eigentumsanteile,
+- 5. Angaben über die Gewinnungsberechtigungen und die Speicherbewilligungen im Bereich der begehrten Überscharen sowie die Namen und Anschriften der Berechtigten.
+(3) Dem Antrag sind anzuschließen:
+- 1. drei Abschriften des Antrages,
+- 2. etwaige Vermessungsprotokolle und Berechnungen,
+- 3. eine von einem Ingenieurkonsulenten für Markscheidewesen oder Vermessungswesen, einem verantwortlichen Markscheider oder einem Technischen Büro für Markscheidewesen oder für Vermessungswesen angefertigte Lagerungskarte in vierfacher Ausfertigung,
+- 4. die Vollmacht eines allfälligen Bevollmächtigten des Antragstellers,
+- 5. ein den letzten Stand wiedergebender Firmenbuchauszug, wenn der Antragsteller im Firmenbuch eingetragen ist,
+- 6. sofern der Antragsteller nicht Eigentümer der von der begehrten Überschar erfassten Grundstücke ist, Unterlagen zum Nachweis der Überlassung des Gewinnens der im Abs. 1 angeführten mineralischen Rohstoffe und ein den letzten Stand wiedergebender Grundbuchsauszug.
+(4) Die Lagerungskarte nach Abs. 3 hat sowohl die Begrenzungen der umzuwandelnden Abbaufelder als auch die der dafür begehrten Überscharen zu enthalten. Der § 28 gilt sinngemäß.
+(5) Anträge auf Umwandlung, die nicht den Bestimmungen des Abs. 2 Z 3 oder des Abs. 4 entsprechen, sind von der Behörde zurückzuweisen. Sind andere Bestimmungen des Abs. 2 oder des Abs. 3 nicht eingehalten worden, hat die Behörde dem Antragsteller eine angemessene Frist zu setzen, innerhalb der dieser den nicht eingehaltenen Bestimmungen noch entsprechen kann. Bei fruchtlosem Ablauf der Frist oder wenn innerhalb der im Abs. 1 genannten Frist kein Antrag oder im Fall der Zurückweisung kein weiterer entsprechender Antrag gestellt wird, sind die Gewinnungsbewilligungen von der Behörde für erloschen zu erklären. Ansonsten hat die Behörde die Umwandlung der Abbaufelder in Überscharen mit Bescheid festzustellen.
+(6) Auf die im Abs. 1 genannten Gewinnungsbewilligungen für Abbaufelder findet § 155 Anwendung. Für den Fall des Erlöschens der Gewinnungsbewilligungen gelten die §§ 58, 59, 114 und 117.
 (7) Bis zur rechtskräftigen Umwandlung der Abbaufelder gilt für diese das Berggesetz 1975, BGBl. Nr. 259, weiter. § 209 Abs. 3 letzter Satz findet auf diese Abbaufelder keine Anwendung.
 (8) Die Verleihung von Bergwerksberechtigungen für Grubenmaße und Überscharen in einem Gebiet, in dem sich Abbaufelder für die im Abs. 1 angeführten mineralischen Rohstoffe befinden, ist nicht zulässig. Gewinnungsbewilligungen für die zuvor angeführten Abbaufelder gelten bis zur rechtskräftigen Umwandlung als Gewinnungsberechtigungen im Sinne dieses Bundesgesetzes. Die Maßengebührenpflicht beginnt mit 1. Jänner des der rechtskräftigen Umwandlung folgenden Kalenderjahres.
 
@@ -1792,9 +1908,10 @@ zu enthalten.
 (3) Soweit in Verträgen gemäß §§ 77 und 78 Abs. 1 des Berggesetzes 1975 die Berechnungsgrundlagen für den Förderzins bei gasförmigen Kohlenwasserstoffen auf m3 (Vn) abgestellt sind, gilt für die ab 1. Jänner 1995 geförderten gasförmigen Kohlenwasserstoffe als neue Berechnungsgrundlage die Wärmemenge (oberer Heizwert) in Terajoule (TJ). Soweit nach Inkrafttreten dieses Bundesgesetzes auf Grund derartiger Verträge Zahlungen an Förderzins für ab 1. Jänner 1995 geförderte gasförmige Kohlenwasserstoffe akontiert worden sind, sind binnen sechs Monaten nach Inkrafttreten dieses Bundesgesetzes endgültige Jahresrechnungen unter Beachtung des ersten Satzes durchzuführen und gleichzeitig allfällige Differenzen auszugleichen.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR12091517","since":"1999-01-01"} -->
+<!-- {"label":"§ 204","id":"NOR40026496","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-§ 204. Für bestehende und nach anderen Rechtsvorschriften des Bundes genehmigte Abbaue für mineralische Rohstoffe, die ab dem 1. Jänner 1999 zu den grundeigenen mineralischen Rohstoffen zählen, sowie in den Fällen, in denen ein Hauptbetriebsplan nach dem IV. Abschnitt des VIII. Hauptstückes des Berggesetzes 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, aus den im § 138 Abs. 1 letzter Satz des Berggesetzes 1975 genannten Gründen nicht aufzustellen war, gelten die Genehmigungen nach §§ 83 und 116 als erteilt. Der Bergbauberechtigte hat der Behörde bis zum Ablauf des 31. Dezember 2000 Unterlagen der im § 113 Abs. 1 Z 2, 5 und 6 genannten Art vorzulegen. Auf diese Unterlagen findet § 179 Abs. 1 und 2 Anwendung.
+§ 204. (1) Für bestehende und nach anderen Rechtsvorschriften genehmigte Abbaue für mineralische Rohstoffe, die ab dem 1. Jänner 1999 zu den grundeigenen mineralischen Rohstoffen zählen, sowie in den Fällen, in denen ein Hauptbetriebsplan nach dem IV. Abschnitt des VIII. Hauptstückes des Berggesetzes 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, aus den im § 138 Abs. 1 des Berggesetzes 1975 genannten Gründen sofern es sich nicht um einen untertägigen Abbau gehandelt hat nicht aufzustellen war, gelten die Genehmigungen nach den §§ 83 und 116 als erteilt. Der Bergbauberechtigte hat der Behörde bis zum Ablauf des 31. Dezember 2002 Unterlagen der im § 113 Abs. 1 Z 2, 5 und 6 genannten Art vorzulegen. Auf diese Unterlagen findet § 179 Abs. 1 und 2 Anwendung.
+(2) Auf am 1. Jänner 2002 bestehende Abbaue findet § 116 Abs. 11 mit der Maßgabe Anwendung, dass die Behörde den Erlag einer Sicherheitsleistung vorschreiben kann, die entsprechend der zum Zeitpunkt der Vorschreibung offenen Fläche des Abbaues (der Abbaue) bis längstens fünf Jahre nach dem vorgenannten Zeitpunkt zu erlegen ist.
 
 ## § 205
 <!-- {"label":"§ 205","id":"NOR12091518","since":"1999-01-01"} -->
@@ -1810,19 +1927,23 @@ zu enthalten.
 § 206. Bereits in Verwendung stehendes Bergbauzubehör darf weiterverwendet werden. Für Sprengmittel gilt dies jedoch nur dann, wenn sie zugelassen oder bewilligt sind.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12091520","since":"1999-01-01"} -->
+<!-- {"label":"§ 207","id":"NOR40026498","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Überleitung der Rechtslage für Betriebsleiter, Betriebsleiter-Stellvertreter und Betriebsaufseher**
 § 207. (1) Personen, die am 1. Jänner 1999 als Betriebsleiter, Betriebsleiter-Stellvertreter oder Betriebsaufseher für Organisationseinheiten bei Bergbauen auf mineralische Rohstoffe, die ab dem 1. Jänner 1999 zu den grundeigenen zählen, bestellt sind und diese Funktion wenigstens zwei Jahre wahrgenommen haben, gelten nach Maßgabe des § 125 Abs. 2 und 3 als Betriebsleiter oder Betriebsaufseher ausschließlich für diesen Betrieb.
 (2) Die Bergbauberechtigten haben der nach § 129 zuständigen Behörde bis zum Ablauf des 31. Dezember 1999 die im Abs. 1 genannten Personen, deren Aufgabenbereiche und Befugnisse bekanntzugeben. Die zuständige Behörde hat dem Bergbauberechtigten sowie den im Abs. 1 genannten Personen die Entgegennahme und Vormerkung der Anzeige schriftlich mitzuteilen.
 (3) Personen, die am 1. Jänner 1999 als Betriebsleiter-Stellvertreter bestellt sind und als solche mit Bescheid der Berghauptmannschaft zugelassen worden sind, oder deren Bestellung anerkannt worden ist oder sie nach § 247a Abs. 2 des Berggesetzes 1975, BGBl. Nr. 259, in der Fassung der Berggesetznovelle 1990, BGBl. Nr. 355, vorgemerkt worden sind, gelten als Betriebsaufseher. Auf diese Personen ist der Abs. 2 anzuwenden.
+(4) Personen, die am 1. Jänner 2002 als Betriebsleiter oder Betriebsaufseher bei Bergbauen mit höchstens einem Arbeitnehmer bestellt sind und diese Funktion wenigstens zwei Jahre ausgeübt haben, gelten nach Maßgabe des § 125 Abs. 2 und 3 als Betriebsleiter oder Betriebsaufseher ausschließlich für diesen Betrieb.
+(5) Die Bergbauberechtigten haben der Behörde bis zum Ablauf des 31. Dezember 2003 die in Abs. 4 genannten Personen, deren Aufgaben und Befugnisse bekannt zu geben. Die Behörde hat dem Bergbauberechtigten sowie den in Abs. 4 genannten Personen die Entgegennahme und Vormerkung der Anzeige schriftlich mitzuteilen.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR12091521","since":"1999-01-01"} -->
+<!-- {"label":"§ 208","id":"NOR40026499","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Überleitung der Rechtslage für verantwortliche Markscheider**
 § 208. (1) Personen, die am 1. Jänner 1999 bei Bergbauen auf mineralische Rohstoffe, die ab dem 1. Jänner 1999 zu den grundeigenen zählen, mit den im § 135 umschriebenen Aufgaben betraut sind und diese wenigstens zwei Jahre wahrgenommen haben, gelten nach Maßgabe des § 135 Abs. 1 und 2 als verantwortliche Markscheider ausschließlich für diesen Betrieb.
 (2) Die Bergbauberechtigten haben der nach § 137 zuständigen Behörde bis zum Ablauf des 31. Dezember 1999 die im Abs. 1 genannten Personen bekanntzugeben. Die zuständige Behörde hat dem Bergbauberechtigten sowie den im Abs. 1 genannten Personen die Entgegennahme und Vormerkung der Anzeige schriftlich mitzuteilen.
+(3) Personen, die am 1. Jänner 2002 bei Bergbauen mit höchstens einem Arbeitnehmer mit den im § 135 beschriebenen Aufgaben betraut sind und diese wenigstens zwei Jahre wahrgenommen haben, gelten nach Maßgabe des § 135 Abs. 1 und 2 als verantwortliche Markscheider ausschließlich für diesen Betrieb.
+(4) Die Bergbauberechtigten haben der Behörde bis zum Ablauf des 31. Dezember 2003 die in Abs. 3 genannten Personen bekannt zu geben. Die Behörde hat dem Bergbauberechtigten sowie den in Abs. 3 genannten Personen die Entgegennahme und Vormerkung der Anzeige schriftlich mitzuteilen.
 
 ## § 209
 <!-- {"label":"§ 209","id":"NOR12091522","since":"1999-01-01"} -->
@@ -1869,6 +1990,12 @@ zu enthalten.
 **Schutzgebiete nach dem Allgemeinen Berggesetz**
 § 215. Der Bundesminister für wirtschaftliche Angelegenheiten hat im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Land- und Forstwirtschaft durch Verordnung die nach den §§ 18 und 222 des Allgemeinen Berggesetzes, RGBl. Nr. 146/1854, für Heilquellen und Wasserversorgungsanlagen bestimmten Schutzgebiete neu festzusetzen oder, wenn die Voraussetzungen hiefür nicht mehr gegeben sind, aufzulassen. In dieser Verordnung ist auch zu bestimmen, inwieweit die im § 2 Abs. 1 angeführten Tätigkeiten in den neu festgesetzten Schutzgebieten durchgeführt werden dürfen. Mit dem Inkrafttreten der das Schutzgebiet neu festsetzenden oder dieses auflassenden Verordnung wird der nach den §§ 18 und 222 des Allgemeinen Berggesetzes ergangene individuelle oder generelle Verwaltungsakt, der das Schutzgebiet seinerzeit festgesetzt hat, gegenstandslos.
 
+## § 215a
+<!-- {"label":"§ 215a","id":"NOR40026501","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+
+**Daten für das Bergbauinformationssystem**
+§ 215a. Die im § 171 Abs. 1 und 2 genannten Behörden sind verpflichtet, dem Bundesminister für Wirtschaft und Arbeit bis 1. Jänner 2004 die in § 185 Abs. 4 genannten Daten, soweit sie sich auf in diesem Zeitpunkt aufrechte Bergbauberechtigungen in ihrem Vollzugsbereich beziehen, automatisationsunterstützt bekannt zu geben.
+
 ## § 216
 <!-- {"label":"§ 216","id":"NOR12091529","since":"1999-01-01"} -->
 
@@ -1876,15 +2003,16 @@ zu enthalten.
 § 216. Die durch die Übergangsbestimmungen dieses Bundesgesetzes veranlaßten Eingaben und deren Beilagen sowie die durch die Übergangsbestimmungen dieses Bundesgesetzes veranlaßten Amtshandlungen sind von den Stempelgebühren, Bundesverwaltungsabgaben und Gerichtsgebühren befreit.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR12091046","since":"2001-01-01"} -->
+<!-- {"label":"§ 217","id":"NOR40026502","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Anhängige Verfahren**
 § 217. (1) Für die vor Inkrafttreten dieses Bundesgesetzes begangenen und mit Strafe bedroht gewesenen Zuwiderhandlungen der im § 193 genannten Art gelten die bis dahin anzuwenden gewesenen Vorschriften.
 (2) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verfahren und Rechtsmittelverfahren sind, soweit im folgenden nichts anderes bestimmt ist, nach den Bestimmungen dieses Bundesgesetzes zu Ende zu führen.
-(3) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nicht durch Bescheid rechtskräftig abgeschlossene Verfahren nach § 100 des Berggesetzes 1975, BGBl. 259, in der Fassung des Immissionsschutzgesetzes - Luft, BGBl. I Nr. 115/1997, sind nach §§ 81, 82, 83 und 116 mit der Maßgabe zu Ende zu führen, daß die Bestimmung des § 80 Abs. 2 Z 11 nicht anzuwenden ist.
+(3) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nicht durch Bescheid rechtskräftig abgeschlossene Verfahren nach § 100 des Berggesetzes 1975, BGBl. 259, in der Fassung des Immissionsschutzgesetzes Luft, BGBl. I Nr. 115/1997, sind nach §§ 81, 82, 83 und 116 mit der Maßgabe zu Ende zu führen, daß die Bestimmung des § 80 Abs. 2 Z 11 nicht anzuwenden ist.
 (4) Anhängige Verfahren nach dem gewerblichen Betriebsanlagenrecht für nunmehr als Bergbauanlagen geltende Betriebsanlagen bei Bergbauen auf mineralische Rohstoffe, die ab 1. Jänner 1999 zu den grundeigenen zählen oder die schon auf Grund der Rechtslage vor dem 1. Jänner 1999 grundeigen waren, dies jedoch nicht erkannt worden ist, sind nach den Bestimmungen dieses Bundesgesetzes zu Ende zu führen.
 (5) Anhängige Verfahren, welche die Gewinnung von mineralischen Rohstoffen zum Gegenstand haben, die ab 1. Jänner 1999 zu den grundeigenen zählen oder die schon auf Grund der Rechtslage vor dem 1. Jänner 1999 grundeigen waren, dies jedoch nicht erkannt worden ist, sind nach den Bestimmungen dieses Bundesgesetzes unter Bedachtnahme auf Abs. 3 zu Ende zu führen.
-(6) (Anm.: tritt mit Ablauf des 31. 12. 2000 außer Kraft)
+(6) Ansuchen um Anerkennung der Bestellung verantwortlicher Personen gelten als Anzeige der Bestellung verantwortlicher Personen. Ansuchen um Umwandlung von Abbaufeldern in Grubenmaße (§ 202) gelten als Ansuchen um Umwandlung in Überscharen. Vor dem 1. Jänner 2002 anhängig gewordene Bewilligungsverfahren betreffend in der Anlage 3 zur Gewerbeordnung 1994 angeführte Aufbereitungsanlagen, die nicht vor dem 1. November 2001 in erster Instanz abgeschlossen sind, sind nach den Vorschriften dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2002 zu Ende zu führen. Für in der Anlage 3 zur Gewerbeordnung 1994 angeführte Aufbereitungsanlagen, die vor dem 1. November 2001 rechtskräftig genehmigt sind, ist die Überprüfung und Aktualisierung gemäß § 121c erstmals bis spätestens 31. Oktober 2007 durchzuführen.
+(7) § 151a ist auf zwangsweise Grundüberlassungen, Enteignungen und sonstige Eigentumsbeschränkungen nach bergrechtlichen Bestimmungen anzuwenden, die vor dem 1. Jänner 2002 bewilligt wurden. Die im § 151a angeführten Fristen beginnen mit 1. Jänner 2002. Der Anspruch auf Rückübereignung oder Aufhebung einer zwangsweisen Grundüberlassung oder sonstigen Eigentumsbeschränkung ist jedoch ausgeschlossen, wenn bereits vor dem 1. Jänner 2002 für den Grundeigentümer oder den Enteigneten offensichtlich war, dass das Grundstück keiner bergbaulichen Verwendung zugeführt wird und nicht innerhalb von 15 Jahren ab diesem Zeitpunkt ein Ansuchen auf Rückübereignung oder Aufhebung der zwangsweisen Grundüberlassung oder sonstigen Eigentumsbeschränkung gestellt wurde.
 
 ## § 218
 <!-- {"label":"§ 218","id":"NOR12091531","since":"1999-01-01"} -->
@@ -1899,11 +2027,11 @@ zu enthalten.
 § 219. Soweit in anderen Rechtsvorschriften des Bundes auf die durch dieses Bundesgesetz aufgehobenen Vorschriften verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 220
-<!-- {"label":"§ 220","id":"NOR12091533","since":"1999-01-01"} -->
+<!-- {"label":"§ 220","id":"NOR40026504","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Schlußbestimmungen**
 **Eigener Wirkungsbereich der Gemeinden**
-§ 220. Die Gemeinden haben die ihnen in den §§ 17, 31, 38, 58, 71, 77, 81, 87, 93, 116, 119, 149 und 179 geregelten Angelegenheiten im eigenen Wirkungsbereich wahrzunehmen.
+§ 220. Die Gemeinden haben die ihnen in den §§ 18, 31, 38, 58, 71, 77, 81, 87, 93, 116, 119, 149 und 179 geregelten Angelegenheiten im eigenen Wirkungsbereich wahrzunehmen.
 
 ## § 221
 <!-- {"label":"§ 221","id":"NOR12091534","since":"1999-01-01"} -->
@@ -1912,39 +2040,31 @@ zu enthalten.
 § 221. Soweit in diesem Bundesgesetz personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der geschlechtsspezifischen Form zu verwenden.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR12091535","since":"1999-01-01"} -->
+<!-- {"label":"§ 222","id":"NOR40026505","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
-**Berichterstattung**
-§ 222. (1) Die Bezirksverwaltungsbehörden haben erstmals bis zum 1. März 2000 und in der Folge in Abständen von zwei Jahren dem Landeshauptmann einen zusammenfassenden Bericht über den Vollzug dieses Bundesgesetzes vorzulegen. Dieser Bericht hat zu enthalten:
-- 1. Zahl, Art und durchschnittliche Dauer der durchgeführten Verfahren;
-- 2. Art der Erledigung dieser Verfahren;
-- 3. Zahl der behördlichen Überprüfungen und Angaben über allfällige Veranlassungen;
-- 4. Bemerkungen über verfahrensverzögernde Faktoren;
-- 5. Bemerkungen über die zur Verfahrensbeschleunigung und Effizienzsteigerung getroffenen Maßnahmen;
-- 6. Art und Umfang der zum Abbau freigegebenen Vorhaben.
-(2) Der Landeshauptmann hat dem Bundesminister für wirtschaftliche Angelegenheiten erstmals bis zum 1. Mai 2000 und in der Folge in Abständen von zwei Jahren einen Bericht über den Vollzug dieses Gesetzes vorzulegen. Dieser Bericht hat die im Absatz 1 genannten Daten der Bezirksverwaltungsbehörden des Landes sowie die Daten der vom Landeshauptmann geführten Verfahren zu enthalten.
-(3) Der Bundesminister für wirtschaftliche Angelegenheiten hat erstmals bis zum 1. Juli 2000 und in der Folge in Abständen von zwei Jahren dem Nationalrat einen Bericht über den bundesweiten Vollzug dieses Gesetzes vorzulegen. Dieser Bericht hat die in den Absätzen 1 und 2 genannten Daten sowie die Daten der vom Bundesminister für wirtschaftliche Angelegenheiten geführten Verfahren zu enthalten.
+**Gemeinschaftsrechtliche Berichtspflichten**
+§ 222. Wer nach diesem Bundesgesetz oder auf Grund darauf beruhender behördlicher Anordnungen verpflichtet ist, Messungen oder andere geeignete Verfahren zur Bestimmung von Emissionen aus seiner Bergbauanlage durchzuführen und darüber Aufzeichnungen zu führen, hat diese Aufzeichnungen auf Aufforderung der Behörde in geeigneter Form zu übermitteln, soweit dies zur Erfüllung gemeinschaftsrechtlicher Berichtspflichten erforderlich ist. Die Vorlage ist gebührenfrei. Betriebs- und Geschäftsgeheimnisse sind zu wahren. Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung nähere Anforderungen an die erforderlichen Messungen oder andere geeignete Verfahren zur Bestimmung von Emissionen entsprechend den jeweiligen Arten von Bergbauanlagen und Schadstoffen, an die Art, den Aufbau und die Führung von Aufzeichnungen sowie die Form der Übermittlung festlegen. Soweit es zur Erfüllung gemeinschaftsrechtlicher Berichtspflichten notwendig ist, können in dieser Verordnung Messungen oder andere geeignete Verfahren zur Bestimmung von Emissionen aus Bergbauanlagen und die diesbezüglichen Aufzeichnungspflichten auch für bereits bewilligte Bergbauanlagen festgelegt werden.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR40022217","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 223","id":"NOR40026507","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Inkrafttreten**
 § 223. (1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, mit 1. Jänner 1999 in Kraft.
-(2) § 121 tritt mit 1. Oktober 1999 in Kraft.
+(2) § 121 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/1999 tritt am 1. Oktober 1999 in Kraft.
 (3) Für die Vollziehung des V. Hauptstückes, der §§ 112 bis 117, des V. und VI. Abschnittes des VII. Hauptstückes, des III., IV. und IX. Abschnittes des IX. Hauptstückes, des X. Hauptstückes und des XV. Hauptstückes sind ab dem Inkrafttreten dieses Bundesgesetzes die im § 171 Abs. 1 und 2 genannten Behörden zuständig, soweit in diesem Bundesgesetz nicht eine Zuständigkeit für die in den §§ 170 und 171 Abs. 3 genannte Behörde vorgesehen ist und nicht § 217 gilt.
 (4) Für die Vollziehung der §§ 118 bis 121 sind die im § 171 Abs. 1 und 2 genannten Behörden ab 1. Jänner 2000 zuständig, soweit in diesem Bundesgesetz nicht eine Zuständigkeit für die in den §§ 170 und 171 Abs. 3 genannte Behörde vorgesehen ist und nicht § 217 gilt.
 (5) Für die in den Abs. 3 und 4 nicht genannten Bestimmungen dieses Bundesgesetzes sind für deren Vollziehung die im § 171 Abs. 1 und 2 genannten Behörden ab 1. Jänner 2001 zuständig, soweit in diesem Bundesgesetz nicht eine Zuständigkeit für die in den §§ 170 und 171 Abs. 3 genannte Behörde vorgesehen ist.
-(6) § 182 tritt mit 1. März 1999 in Kraft.
+(6) § 182 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/1999 tritt am 1. März 1999 in Kraft.
 (7) § 217 Abs. 6 tritt mit Ablauf des 31. Dezember 2000 außer Kraft. Die zu diesem Zeitpunkt nicht rechtskräftig abgeschlossenen Verfahren sind an die nach §§ 170 und 171 zuständigen Behörden abzutreten.
-(8) § 191 Abs. 2, § 193 Abs. 1, 2, 3, 4, 5 und 7 sowie § 217 Abs. 1a (Anm.: von Novelle nicht betroffen) in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten am 1. Jänner 2002 in Kraft. § 197 (Anm.: richtig: § 196) Abs. 1 Z 6 sowie die Verordnung über die Festsetzung eines Zuschlages zu den im Berggesetz 1975 als Freischurf- und Maßengebühr angeführten Beträgen, BGBl. Nr. 106/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/1999, treten mit Ablauf des 31. Dezember 2001 außer Kraft.
+(8) § 191 Abs. 2 und § 193 Abs. 1, 2, 3, 4, 5 und Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten am 1. Jänner 2002 in Kraft. § 197 (Anm.: richtig: § 196) Abs. 1 Z 6 sowie die Verordnung über die Festsetzung eines Zuschlages zu den im Berggesetz 1975 als Freischurf- und Maßengebühr angeführten Beträgen, BGBl. Nr. 106/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/1999, treten mit Ablauf des 31. Dezember 2001 außer Kraft.
 
 ## § 224
-<!-- {"label":"§ 224","id":"NOR12091537","since":"1999-01-01"} -->
+<!-- {"label":"§ 224","id":"NOR40026510","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
 
 **Vollziehung**
-§ 224. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern die Abs. 2 bis 7 nicht anderes bestimmen, der Bundesminister für wirtschaftliche Angelegenheiten betraut, jedoch hinsichtlich des § 191 Abs. 2 und 3 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des § 181 Abs. 1, soweit es sich um nähere Regelungen zum Schutz der Umwelt handelt, im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und hinsichtlich des § 215 im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Land- und Forstwirtschaft.
+§ 224. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern die Abs. 2 bis 7 nichts anderes bestimmen, der Bundesminister für Wirtschaft und Arbeit betraut, jedoch hinsichtlich des § 191 Abs. 2 und 3 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des § 181 Abs. 1, soweit es sich um nähere Regelungen zum Schutz der Umwelt handelt, und hinsichtlich der §§ 121 Abs. 7 und 182 Abs. 3 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und hinsichtlich des § 215 im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
 (2) Mit der Vollziehung des § 146, soweit dieser das finanzbehördliche Vollstreckungs- und Sicherungsverfahren betrifft, ist der Bundesminister für Finanzen betraut.
-(3) Mit der Vollziehung der §§ 40, 42, 43, 55 Abs. 2, 56, 57, 62 Abs. 2, 63 Abs. 2, 66 Abs. 2, 70 Abs. 2, 143 Abs. 3, 151, 155 Abs. 2, 158 Abs. 2 erster Satz, 160 bis 169, 214, 58 Abs. 1 letzter Satz, 67, 79, 95, 111 letzter Satz, 117 Abs. 1, 148, 149 Abs. 3 und 6, 152 Abs. 2, 156 Abs. 2 und 3, 159 Abs. 5, 188, 198 Abs. 3 letzter Satz, 201, 202, 203 und 209, soweit deren Bestimmungen eine Zuständigkeit von Gerichten vorsehen, und des § 146, soweit dieser das gerichtliche Vollstreckungs- und Sicherungsverfahren betrifft, ist der Bundesminister für Justiz betraut.
+(3) Mit der Vollziehung der §§ 40, 42, 43, 55 Abs. 2, 56, 57, 62 Abs. 2, 63 Abs. 2, 66 Abs. 2, 70 Abs. 2, 143 Abs. 3, 151, 155 Abs. 2, 158 Abs. 2 erster Satz, 160 bis 169, 214, 58 Abs. 1 letzter Satz, 67, 79, 95, 111 letzter Satz, 117 Abs. 1, 148, 149 Abs. 3 und 6, 151a, 152 Abs. 2, 156 Abs. 2 und 3, 159 Abs. 5, 178 Abs. 2, 179 Abs. 5, 198 Abs. 3 letzter Satz, 201, 202, 203, 209 und 217 Abs. 7, soweit deren Bestimmungen eine Zuständigkeit von Gerichten vorsehen, und des § 146, soweit dieser das gerichtliche Vollstreckungs- und Sicherungsverfahren betrifft, ist der Bundesminister für Justiz betraut.
 (4) Mit der Vollziehung des § 152 ist, soweit dessen Bestimmungen Angelegenheiten des Wasserrechtes betreffen, der Bundesminister für Land- und Forstwirtschaft betraut.
 (5) Mit der Vollziehung des § 122 Abs. 2 zweiter Satz ist der Bundesminister für Wissenschaft und Verkehr betraut.
 (6) Mit der Vollziehung der §§ 65 und 117 ist, soweit deren Bestimmungen die Mitwirkung der Geologischen Bundesanstalt und der Montanuniversität Leoben vorsehen, der Bundesminister für Wissenschaft und Verkehr betraut.
