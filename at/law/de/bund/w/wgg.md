@@ -738,9 +738,9 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 (4a) Verträge mit Vorstandsmitgliedern, Geschäftsführern und Angestellten über Bezüge, Gebühren und Ruhegenüsse, die vor dem 1. Jänner 1994 abgeschlossen worden sind, werden durch § 26 in der Fassung BGBl. Nr. 800/1993 nicht berührt.
 (5) Ein auf Grund der Bestimmungen des Gesetzes über die Gemeinnützigkeit im Wohnungswesen und der Verordnung zur Durchführung dieses Gesetzes eingerichteter und tätiger Prüfungsverband gilt als Revisionsverband im Sinne des § 5 dieses Bundesgesetzes und hat seine Satzung den Bestimmungen dieses Bundesgesetzes innerhalb eines Jahres, gerechnet vom Tage des Inkrafttretens der Bestimmungen dieses Bundesgesetzes, anzupassen und die Genehmigung bei der nach seinem Sitz zuständigen Landesregierung zu beantragen, die darüber mit Bescheid abzusprechen hat.
 (6) Unternehmen, die als Organe der staatlichen Wohnungspolitik gemäß § 28 des Gesetzes über die Gemeinnützigkeit im Wohnungswesen anerkannt wurden, gelten, sofern die im Abs. 2 angeführten Voraussetzungen mit Ausnahme des § 1 Abs. 1 erfüllt sind, als gemeinnützige Bauvereinigungen im Sinne dieses Bundesgesetzes.
-(6a) Mangels gegenteiliger schriftlicher Erklärung gegenüber der Landesregierung bis spätestens 31. März 2001 gelten in der Rechtsform einer Kapitalgesellschaft errichtete gemeinnützige Bauvereinigungen, die am 23. November 2000 im ausschließlichen Eigentum
-- a) einer oder mehrerer Gebietskörperschaften oder
-- b) von Bauvereinigungen gemäß lit. a
+(6a) Mangels gegenteiliger schriftlicher Erklärung gegenüber der Landesregierung bis spätestens 31. März 2001 gelten in der Rechtsform der Kapitalgesellschaft errichtete
+- a) gemeinnützige Bauvereinigungen, die im ausschließlichen Eigentum einer oder mehrerer Gebietskörperschaften oder
+- b) gemeinnützige Bauvereinigungen, die im ausschließlichen Eigentum von Bauvereinigungen gemäß lit. a
 stehen, ab 1. April 2001 nicht mehr als gemeinnützig anerkannt.
 (6b) Die Bestimmung des § 7 Abs. 3 Z 6a ist auf Bauvereinigungen gemäß Abs. 6a weiterhin sinngemäß anzuwenden, sofern es sich um Baulichkeiten handelt, die dem § 20 Abs. 1 Z 3 unterliegen.
 (6c) § 23 Abs. 2 findet für Bauvereinigungen gemäß Abs. 6a nur auf Geschäftsjahre Anwendung, die vor dem 1. April 2001 enden. Nur insoweit sind die §§ 27 bis 29 auch nach dem 31. März 2001 weiterhin sinngemäß anzuwenden.
