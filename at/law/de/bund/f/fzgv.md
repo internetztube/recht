@@ -1,0 +1,58 @@
+---
+title: "Funker-Zeugnisgebührenverordnung"
+short: "FZGV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 124/1999"
+source_id: "10012928"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Funker-Zeugnisgebührenverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12159605","since":"1999-04-23"} -->
+
+§ 1. Die Parteien haben für jede in ihrem Interesse liegende, auf Grund des Funker-Zeugnisgesetzes vorgenommene Amtshandlung die in § 6 festgesetzten Gebühren zu entrichten.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12159606","since":"1999-04-23"} -->
+
+§ 2. (1) Die Pflicht zur Entrichtung der Gebühren tritt in dem Zeitpunkt ein, in dem die Amtshandlung vorgenommen wird.
+(2) Die Entrichtung der Gebühren ist spätestens vor Ausfolgung der Zweitausfertigung, der Anerkennungsurkunde gemäß § 8 Abs. 2 FZG oder des inländischen Funker-Zeugnisses nachzuweisen.
+(3) Soweit eine Verpflichtung zur Entrichtung einer Gebühr nicht besteht oder nachträglich weggefallen ist, sind die bereits eingehobenen Beträge auf Verlangen rückzuerstatten.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12159607","since":"1999-04-23"} -->
+
+§ 3. (1) Ergeht im Zusammenhang mit der Amtshandlung ein Bescheid, so sind die Gebühren in dessen Spruch festzusetzen.
+(2) Liegt der Fall des Abs. 1 nicht vor, ist die Gebühr, wenn sie nicht ohne weiteres entrichtet wird, in einem abgesonderten Bescheid gemäß § 57 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, in der Fassung des Bundesgesetzes BGBl. Nr. 471/1995 vorzuschreiben. Der Instanzenzug richtet sich nach den die Hauptsache betreffenden Vorschriften.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12159608","since":"1999-04-23"} -->
+
+§ 4. Die Gebühren sind durch Einzahlung mit Erlagschein zu entrichten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12159609","since":"1999-04-23"} -->
+
+§ 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Amtshandlung jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12159610","since":"1999-04-23"} -->
+
+§ 6. Die Gebühr beträgt
+1. für die Anerkennung eines ausländischen
+Funker-Zeugnisses (§ 8 Abs. 2 FZG) .................. 650 S,
+2. für die Zweitausfertigung eines Funker-Zeugnisses
+oder einer Anerkennung (§ 10 FZG) ................... 200 S,
+3. für die Ablegung der Prüfung (§ 13 FZG) ............. 1 400 S,
+4. für die Ablegung einer Ergänzungsprüfung (§ 15 Abs. 2
+FZG) ................................................ 1 100 S,
+5. für die Ermächtigung zur Ausstellung von
+Ausbildungsbestätigungen (§ 16 FZG) ................. 1 200 S,
+6. für sonstige Amtshandlungen, die im überwiegenden
+Privatinteresse der Partei liegen, soweit nicht eine
+andere Tarifpost angewendet werden kann ............. 150 S.
