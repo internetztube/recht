@@ -49,12 +49,12 @@ Veröffentlichung; Übersetzung
 (2) Ist die europäische Patentanmeldung nicht in deutscher Sprache veröffentlicht worden, so besteht der Anspruch gemäß Abs. 1 erst von dem Tag an, an dem eine vom Anmelder eingereichte Übersetzung der Patentansprüche ins Deutsche vom Österreichischen Patentamt nach Entrichtung der Veröffentlichungsgebühr (§ 22) in sinngemäßer Anwendung des § 3 Abs. 1 veröffentlicht oder dem Benützer des Gegenstandes der Anmeldung übermittelt worden ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12031407","since":"1984-12-01","amended_by":"BGBl. Nr. 234/1984"} -->
+<!-- {"label":"§ 5","id":"NOR12036137","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
 Übersetzung der europäischen Patentschrift
 § 5. (1) Wird die europäische Patentschrift nicht in deutscher Sprache herausgegeben, so ist spätestens drei Monate nach der Veröffentlichung des Hinweises auf die Erteilung des europäischen Patentes im Europäischen Patentblatt beim Österreichischen Patentamt eine Übersetzung der Patentschrift ins Deutsche einzureichen und eine Veröffentlichungsgebühr (§ 22) zu zahlen. Das Österreichische Patentamt veröffentlicht die Übersetzung als Druckschrift.
 (2) Abs. 1 ist sinngemäß auf die Vorlage der Übersetzung der durch die Entscheidung der Einspruchsabteilung geänderten Fassung der europäischen Patentschrift (Art. 102 Abs. 3 EPÜ) anzuwenden.
-(3) Werden gemäß Abs. 1 oder 2 erforderliche Übersetzungen nicht fristgerecht beim Österreichischen Patentamt eingereicht, werden Formgebrechen der Übersetzung (§ 21) trotz Aufforderung nicht innerhalb der zu ihrer Behebung gesetzten Frist behoben oder wird die Entrichtung der Gebühr nicht ordnungsgemäß (§ 168 Abs. 3 PatG) innerhalb der zur Nachreichung der Belege eingeräumten Frist nachgewiesen, so gelten die Wirkungen des europäischen Patentes als von Anfang an nicht eingetreten. In der Aufforderung zur Nachreichung der Belege ist der zu zahlende Betrag anzugeben.
+(3) Wird die Frist (Abs. 1 und 2) zur Einreichung der erforderlichen Übersetzung und zur Zahlung der Veröffentlichungsgebühr nicht eingehalten, werden innerhalb der hiefür einzuräumenden Frist die vollständige Zahlung einer nur teilweise entrichteten Veröffentlichungsgebühr nicht nachgeholt, die Zahlung der Veröffentlichungsgebühr nicht ordnungsgemäß nachgewiesen (§ 169 PatG) oder sonstige Formalmängel nicht behoben, so gelten die Wirkungen des europäischen Patentes als von Anfang an nicht eingetreten.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12031408","since":"1979-02-15"} -->
@@ -120,12 +120,12 @@ Nichtigkeitsgründe
 § 12. Ist ein Verfahren über eine Verletzungsklage gemäß § 156 Abs. 3 PatG unterbrochen worden, kann der Beklagte anstelle des Nachweises, daß er beim Österreichischen Patentamt einen Nichtigkeitsantrag eingebracht hat, daß ein Nichtigkeitsverfahren zwischen den Streitteilen bereits anhängig ist oder daß er sich einem solchen Verfahren als Nebenintervenient angeschlossen hat, den Nachweis erbringen, daß er gegen das europäische Patent beim Europäischen Patentamt Einspruch (Art. 99 EPÜ) eingelegt hat oder sonst Partei eines bereits zwischen den Streitteilen anhängigen, gegen das europäische Patent gerichteten Einspruchsverfahrens ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12031415","since":"1979-02-15"} -->
+<!-- {"label":"§ 13","id":"NOR12036138","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
 Ergänzende Recherche des Österreichischen Patentamtes
 § 13. (1) Jedermann kann beim Österreichischen Patentamt den Antrag auf Durchführung einer ergänzenden Recherche zu einer veröffentlichten europäischen Patentanmeldung oder zu einem europäischen Patent stellen. Die Recherche hat sich auf jene österreichischen Patentschriften zu erstrecken, die im Prüfstoff des Europäischen Patentamtes nicht enthalten sind, und hat vom Österreichischen Patentamt erteilte Patente zu ermitteln, die gegenüber der europäischen Patentanmeldung oder dem europäischen Patent einen älteren Anmeldetag aufweisen.
 (2) Im Patentregister ist die Durchführung einer ergänzenden Recherche anzumerken. Jedermann kann in den Recherchenbericht Einsicht nehmen.
-(3) Der Antrag auf Erstellung des Recherchenberichtes unterliegt einer Gebühr im Ausmaß der Anmeldegebühr (§ 166 Abs. 1 PatG). § 168 Abs. 3 und 4 PatG findet Anwendung.
+(3) Der Antrag auf Erstellung des Recherchenberichtes unterliegt einer Gebühr im Ausmaß der Anmeldegebühr (§ 166 Abs. 1 PatG). Die Zahlung der Gebühr ist ordnungsgemäß nachzuweisen (§ 169 PatG).
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12031416","since":"1979-02-15"} -->
@@ -141,21 +141,21 @@ Rechtshilfeersuchen
 (2) Das Gebührenanspruchsgesetz 1975, BGBl. Nr. 136, in der jeweils geltenden Fassung ist anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12031418","since":"1979-02-15"} -->
+<!-- {"label":"§ 15","id":"NOR12036139","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
 Anmeldungen auf Grund des PCT
 Anmeldeamt
 § 15. (1) Für Anmelder, die österreichische Staatsbürger sind oder ihren Wohnsitz (Sitz) in der Republik Österreich haben, ist das Österreichische Patentamt Anmeldeamt im Sinne des Art. 10 PCT. Die Anmeldungen sind in deutscher Sprache einzureichen. Prioritäten können auch auf Grund von Anmeldungen nach dem PatG beansprucht werden.
-(2) Für jede Anmeldung gemäß Abs. 1 ist spätestens am Tag ihrer Einreichung eine Übermittlungsgebühr in der Höhe der Anmeldegebühr (§ 166 Abs. 1 PatG) zu zahlen. § 168 Abs. 3 und 4 PatG ist sinngemäß anzuwenden.
+(2) Für jede Anmeldung gemäß Abs. 1 ist spätestens am Tag ihrer Einreichung eine Übermittlungsgebühr in der Höhe der Anmeldegebühr (§ 166 Abs. 1 PatG) zu zahlen. Die Zahlung der Gebühr ist ordnungsgemäß nachzuweisen (§ 169 PatG).
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12031419","since":"1984-08-01","amended_by":"BGBl. Nr. 234/1984"} -->
+<!-- {"label":"§ 16","id":"NOR12036140","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
 Bestimmungsamt
 § 16. (1) Das Österreichische Patentamt ist für internationale Anmeldungen Bestimmungsamt, es sei denn, der Anmelder hat die Erteilung eines europäischen Patentes beantragt.
 (2) Ist das Österreichische Patentamt Bestimmungsamt, so hat der Anmelder innerhalb der hiefür im Art. 22 PCT vorgesehenen Frist ein Exemplar der internationalen Anmeldung einzureichen, sofern es nicht bereits gemäß Art. 20 PCT übermittelt worden ist, und, wenn das Österreichische Patentamt nicht zugleich Anmeldeamt ist, eine Gebühr in der Höhe der Anmeldegebühr (§ 166 Abs. 1 PatG) zu zahlen. Ist die Anmeldung nicht in deutscher Sprache abgefaßt, so ist ferner innerhalb der gleichen Frist eine Übersetzung ins Deutsche einzureichen.
 (3) Eine Entscheidung über die Weiterbehandlung einer internationalen Anmeldung gemäß Art. 25 Abs. 2 lit. a PCT ist vom Österreichischen Patentamt nur zu treffen, wenn fristgerecht eine Gebühr in der Höhe der Anmeldegebühr (§ 166 Abs. 1 PatG) gezahlt und gegebenenfalls eine Übersetzung der internationalen Anmeldung ins Deutsche eingereicht wird.
-(4) Zur Nachreichung von Belegen über Gebührenzahlungen gemäß Abs. 2 und 3 ist eine Nachfrist von zwei Monaten zu setzen. § 168 Abs. 3 PatG findet Anwendung.
+(4) Ist die rechtzeitige Zahlung von Gebühren gemäß Abs. 2 und 3 nicht ordnungsgemäß nachgewiesen worden (§ 169 PatG), so ist eine Nachfrist von zwei Monaten zu setzen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12031420","since":"1984-08-01","amended_by":"BGBl. Nr. 234/1984"} -->
@@ -175,7 +175,7 @@ Ausgewähltes Amt
 (4) (Verfassungsbestimmung) In den zwischen dem Generaldirektor der Weltorganisation für geistiges Eigentum und dem Bundesminister für Handel, Gewerbe und Industrie abzuschließenden Verträgen (Art. 16 Abs. 3 lit. b und Art. 32 Abs. 3 PCT) sind die die Durchführung der internationalen Recherche und der internationalen vorläufigen Prüfung betreffenden Rechte und Pflichten der Vertragsparteien, insbesondere die ausdrückliche Verpflichtung zur Anwendung und Beachtung der gemeinsamen Regeln für die Durchführung internationaler Recherchen und internationaler vorläufiger Prüfungen, festzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12031422","since":"1984-12-01","amended_by":"BGBl. Nr. 234/1984"} -->
+<!-- {"label":"§ 19","id":"NOR12036141","since":"1992-11-01"} -->
 
 Gebühren für die internationale Recherche und die internationale
 vorläufige Prüfung
@@ -184,7 +184,7 @@ vorläufige Prüfung
 (3) Wird für die internationale Anmeldung die Priorität einer früheren internationalen Anmeldung in Anspruch genommen, die vom Österreichischen Patentamt als Internationale Recherchenbehörde recherchiert worden ist, so ist die geleistete Recherchengebühr im Ausmaß von 75 vom Hundert zu erstatten, wenn der erste Recherchenbericht ganz oder zum wesentlich überwiegenden Teil bei der Erstellung des internationalen Recherchenberichtes verwendet werden kann. Gleiches gilt, wenn im Antrag der internationalen Anmeldung auf eine frühere Recherche internationaler Art (Art. 15 Abs. 5 PCT) Bezug genommen wurde und die Recherche internationaler Art bei der Erstellung des internationalen Recherchenberichtes ganz oder zum wesentlichen überwiegenden Teil verwendet werden kann.
 (4) Die Gebühr für die Durchführung der internationalen vorläufigen Prüfung und aller anderen Aufgaben, die mit der internationalen vorläufigen Prüfung beauftragten Behörden durch den PCT und seine Ausführungsordnung übertragen werden ("Gebühr für die vorläufige Prüfung"), entspricht der Gebühr für den Antrag auf Erstattung eines Gutachtens gemäß § 57a Z 2 PatG, wenn der Stand der Technik vom Antragsteller bekanntgegeben wird. Die Gebühr wird gleichzeitig mit der zugunsten des Internationalen Büros der Weltorganisation für geistiges Eigentum zu zahlenden Bearbeitungsgebühr fällig.
 (5) Stellt das Österreichische Patentamt fest, daß die internationale Anmeldung nicht einheitlich ist und fordert es den Anmelder zur Einschränkung der Ansprüche oder zur Zahlung zusätzlicher Gebühren auf, so sind die Höhe der zusätzlichen Gebühren und die Gründe hiefür anzugeben. Schränkt der Anmelder seine Ansprüche auf eine einheitliche Erfindung oder Gruppe von Erfindungen ein, so ist für jede weitere Erfindung oder Gruppe von Erfindungen, die so zusammenhängen, daß sie eine einzige allgemeine erfinderische Idee verwirklichen, eine zusätzliche Gebühr in der Höhe der Gebühr für die vorläufige Prüfung zu bezahlen.
-(6) Die Entrichtung von Gebühren gemäß den Abs. 1 bis 5 gilt erst als erfolgt, wenn sie gemäß § 168 Abs. 3 PatG nachgewiesen ist.
+(6) Die Zahlung von Gebühren gemäß den Abs. 1 bis 5 gilt erst als erfolgt, wenn sie ordnungsgemäß nachgewiesen wurde (§ 169 PatG).
 (7) Über Rechtsmittel gegen Entscheidungen über den Widerspruch eines Anmelders gegen eine vom Österreichischen Patentamt nach Art. 17 Abs. 3 lit. a PCT oder nach Art. 34 Abs. 3 lit. a PCT festgesetzte zusätzliche Gebühr entscheidet die Beschwerdeabteilung des Österreichischen Patentamtes.
 
 ## § 20
@@ -205,12 +205,12 @@ Rechte aus der Veröffentlichung der internationalen Anmeldung
 § 21. Durch Verordnung des Präsidenten des Österreichischen Patentamtes sind die formalen Erfordernisse einer vom Anmelder nach diesem Bundesgesetz einzureichenden Übersetzung oder ihrer Berichtigung näher zu regeln. Bei Erlassung dieser Verordnung ist auf möglichste Zweckmäßigkeit und Einfachheit sowie auf die Erfordernisse der vorgesehenen Art der Veröffentlichung der Übersetzung Bedacht zu nehmen. Eine Beglaubigung kann nicht gefordert werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12031425","since":"1979-02-15"} -->
+<!-- {"label":"§ 22","id":"NOR12036142","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
 Gebühren für die Veröffentlichung von Übersetzungen
-§ 22. (1) Für jede in diesem Bundesgesetz vorgesehene Veröffentlichung einer Übersetzung oder ihrer Berichtigung ist eine Veröffentlichungsgebühr im Ausmaß der Jahresgebühr für das erste Jahr (§ 166 Abs. 3 PatG) zu entrichten.
-(2) Bei der Gebührenbemessung treten dabei an die Stelle der sechsten und jeder folgenden Seite der zur Auslegung gelangenden Beschreibung und des dritten und jedes folgenden Blattes der dieser Beschreibung angeschlossenen Zeichnungen die entsprechenden Seiten und Blätter der eingereichten Übersetzung. § 166 Abs. 10 PatG ist anzuwenden.
-(3) Die Zahlung der Veröffentlichungsgebühr ist gemäß § 168 Abs. 3 PatG nachzuweisen. Die Veröffentlichungsgebühr gilt erst nach Erbringung dieses Nachweises als entrichtet.
+§ 22. (1) Für jede in diesem Bundesgesetz vorgesehene Veröffentlichung einer Übersetzung oder ihrer Berichtigung ist eine Veröffentlichungsgebühr zu zahlen.
+(2) Die Veröffentlichungsgebühr beträgt 1 600 S zuzüglich 350 S für die sechste und für jede folgende Seite der eingereichten Übersetzung oder ihrer Berichtigung sowie 350 S für das dritte und für jedes folgende Blatt der angeschlossenen Zeichnungen. § 166 Abs. 10 PatG ist anzuwenden.
+(3) Die Zahlung der Veröffentlichungsgebühr gilt erst als erfolgt, wenn sie ordnungsgemäß nachgewiesen wurde (§ 169 PatG).
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12031426","since":"1984-08-01","amended_by":"BGBl. Nr. 234/1984"} -->
@@ -228,11 +228,12 @@ Zuständigkeit für Erledigungen; Formalprüfer
 § 24. Auf europäische und internationale Patentanmeldungen sowie auf europäische Patente und auf Verfahren, die diese Schutzrechte betreffen, sind ergänzend zu den Bestimmungen des EPÜ, des PCT und dieses Bundesgesetzes die Vorschriften des PatG sinngemäß anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12031428","since":"1979-02-15"} -->
+<!-- {"label":"§ 25","id":"NOR12036143","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
 
-Schluß- und Übergangsbestimmungen
-Inkrafttreten
-§ 25. Dieses Bundesgesetz tritt hinsichtlich europäischer Patentanmeldungen und Patente mit dem Inkrafttreten des EPÜ für die Republik Österreich (Art. 169 EPÜ), hinsichtlich internationaler Anmeldungen mit dem Inkrafttreten des PCT für die Republik Österreich (Art. 63 PCT) in Kraft.
+**Schluß- und Übergangsbestimmungen**
+**Inkrafttreten**
+§ 25. (1) Dieses Bundesgesetz tritt hinsichtlich europäischer Patentanmeldungen und Patente mit dem Inkrafttreten des EPÜ für die Republik Österreich (Art. 169 EPÜ), hinsichtlich internationaler Anmeldungen mit dem Inkrafttreten des PCT für die Republik Österreich (Art. 63 PCT) in Kraft.
+(2) § 5 Abs. 3, § 13 Abs. 3, § 15 Abs. 2, § 16 Abs. 4, § 19 Abs. 6, §§ 22 sowie 25 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 418/1992 treten mit Beginn des vierten auf die Kundmachung des Bundesgesetzes BGBl. Nr. 418/1992 folgenden Monats in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12031429","since":"1979-02-15"} -->
