@@ -42,10 +42,10 @@ Voraussetzungen für die Eintragung in die Sachverständigenliste
 für das Fachgebiet des Bewerbers.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12040642","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 2a","id":"NOR40023535","since":"2002-01-01","amended_by":"BGBl. I Nr. 133/2001"} -->
 
 § 2a. (1) Jeder Sachverständige ist verpflichtet, vor Eintragung in die Liste dem die Liste führenden Präsidenten nachzuweisen, daß zur Deckung der aus seiner gerichtlichen Sachverständigentätigkeit gegen ihn entstehenden Schadenersatzansprüche eine Haftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer besteht. Er hat die Versicherung während der Dauer seiner Eintragung in die Liste aufrechtzuerhalten und dies dem die Liste führenden Präsidenten auf Verlangen nachzuweisen.
-(2) Die Mindestversicherungssumme hat 5 600 000 S für jeden Versicherungsfall zu betragen.
+(2) Die Mindestversicherungssumme hat 400 000 € für jeden Versicherungsfall zu betragen.
 (3) Der Ausschluß oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig.
 (4) Die Versicherer sind verpflichtet, dem die Liste führenden Präsidenten unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen über solche Umstände Auskunft zu erteilen.
 
