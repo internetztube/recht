@@ -415,20 +415,6 @@ Arbeiten unter Einwirkung von Lärm und Erschütterungen
 (6) Zum Entnehmen von gesundheitsgefährdenden, heißen oder tiefgekühlten Flüssigkeiten aus Behältern, die keine Ablaßhähne besitzen, müssen außer der erforderlichen Schutzausrüstung geeignete Einrichtungen, wie Sicherheitsheber, Pumpen oder Kippeinrichtungen, beigestellt sein.
 (7) Die Abs. 1 bis 6 sind auch für Arbeitsplätze in Laboratorien aller Art, sofern sie mit den speziellen Aufgaben der Laboratorien in Einklang zu bringen sind, anzuwenden.
 
-## § 53
-<!-- {"label":"§ 53","id":"NOR12108883","since":"1995-01-01"} -->
-
-Arbeiten mit infektiösen Arbeitsstoffen
-§ 53. (1) Arbeiten mit infektiösen Arbeitsstoffen sind in Räumen durchzuführen, die von den übrigen Betriebsräumen getrennt sind. Räume, in denen solche Arbeiten durchgeführt werden, müssen als solche bei den Zugängen deutlich und dauerhaft gekennzeichnet sein. Unbefugten muß der Zutritt untersagt sein.
-(2) Bei Arbeiten mit infektiösen Arbeitsstoffen müssen, solange die Arbeitsstoffe nicht einer entsprechenden Desinfektion oder Sterilisation unterzogen wurden, zur Vermeidung von Infektionen geeignete Maßnahmen getroffen sein, wie Durchführung der Arbeiten in geschlossenen Apparaten oder Absaugen von infektiösem Staub. Fußböden, Wände und Arbeitsflächen sind in regelmäßigen Zeitabständen zu desinfizieren und zu reinigen.
-(3) Arbeitnehmer, die Arbeiten mit infektiösen Arbeitsstoffen durchgeführt haben, dürfen Betriebsräume, die für Arbeiten mit solchen Arbeitsstoffen nicht bestimmt sind, erst betreten, nachdem sie ihre Schutzausrüstung abgelegt und sich entsprechend desinfiziert und gereinigt haben. Betriebsmittel, wie Werkzeuge, die mit infektiösen Arbeitsstoffen in Berührung gekommen sind, müssen nach Gebrauch desinfiziert und gereinigt sowie erforderlichenfalls gekennzeichnet und getrennt verwahrt sein.
-(4) Behälter und sonstige Verpackungen für infektiöse Arbeitsstoffe müssen als solche gekennzeichnet sein; sie dürfen erst nach Desinfektion und Reinigung wieder verwendet werden. Infektiöse Arbeitsstoffe sowie Verpackungen, die nicht desinfiziert und gereinigt wurden, sind unter Beachtung des Abs. 2 zu sammeln und unverzüglich gefahrlos zu beseitigen.
-(5) Infektiöse Arbeitsstoffe sind in dicht verschlossenen Behältern oder in dicht verpacktem Zustand zu befördern. Transportmittel sind nach dem Entladen der infektiösen Arbeitsstoffe erforderlichenfalls zu desinfizieren und zu reinigen.
-(6) Desinfektion und Sterilisation sind nach anerkannten Verfahren von fachkundigen Personen durchzuführen.
-(7) Arbeitsstoffe, bei denen der begründete Verdacht besteht, daß sie mit Krankheitserregern behaftet sind, müssen, solange nicht der Nachweis erbracht ist, daß sie frei von Krankheitserregern sind, wie infektiöse Arbeitsstoffe behandelt werden.
-(8) Über tierische Rohstoffe, die zur Herstellung von Leder, Bürsten u. dgl. verwendet werden, müssen Nachweise darüber vorhanden sein, daß sie frei von Krankheitserregern sind. Dieser Nachweis ist nicht erforderlich, wenn die Rohstoffe von Tieren stammen, die bei der tierärztlichen Untersuchung als zum menschlichen Genuß geeignet befunden wurden. Für Tierkörper und tierische Rohstoffe, die Tierkörperverwertungsanstalten zur Verarbeitung zugeführt werden, sind Nachweise nur in den Fällen des Abs. 7 erforderlich.
-(9) (Anm.: aufgehoben durch BGBl. Nr. 450/1994)
-
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12108884","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
