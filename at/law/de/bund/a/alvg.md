@@ -151,7 +151,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 § 11. Arbeitslose, deren Dienstverhältnis infolge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig ohne triftigen Grund gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. § 10 Abs. 2 gilt sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12098174","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12107766","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer nach Beendigung seines Beschäftigungsverhältnisses keine neue Beschäftigung gefunden hat.
@@ -233,7 +233,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 (3) Zeiten, die gemäß § 14 anwartschaftsbegründend sind, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR12098178","since":"1993-01-01","amended_by":"BGBl. Nr. 461/1993"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR12107767","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -304,7 +304,7 @@ Die Frist nach lit. a verlängert sich um Ruhenszeiträume gemäß § 16 Abs. 1 
 (3) Durch den Bezug von Karenzurlaubsgeld ist ein allfälliger Anspruch auf Fortbezug von Arbeitslosengeld nicht mehr gegeben, es sei denn, daß das Kind, dessen Geburt Anlaß für die Gewährung des Karenzurlaubsgeldes war, während des Bezuges des Karenzurlaubsgeldes gestorben ist.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR12098182","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR12107768","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
 **Ausmaß des Arbeitslosengeldes**
 § 20. (1) Das Arbeitslosengeld besteht aus dem Grundbetrag und den Familienzuschlägen.
@@ -316,7 +316,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (4) Der Familienzuschlag beträgt für jede zuschlagsberechtigte Person 16,60 S täglich. Dieser Betrag ist mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR12098183","since":"1993-01-01","amended_by":"BGBl. Nr. 753/1992"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR12107769","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
 § 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist das Entgelt im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) der letzten 26 Kalenderwochen (182 Kalendertage) bzw. bei monatlicher Auszahlung das Entgelt der letzten 6 Kalendermonate vor dem ersten Tag der zuletzt eingetretenen Arbeitslosigkeit bzw. vor dem Ende der Versicherungspflicht maßgebend. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Zeiten, in denen der Arbeitslose infolge Kurzarbeit oder Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten einer Lehrlingsentschädigung, wenn das Lehrverhältnis während des Berechnungszeitraumes geendet hat und es für den Arbeitslosen günstiger ist, bleiben bei der Berechnung des für die Festsetzung der Lohnklasse maßgebenden Entgeltes außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu multiplizieren. Dies stellt das Monatsentgelt dar.
 (2) Werden bei der Ermittlung des maßgeblichen Entgeltes im Sinne des Abs. 1 bzw. 8 Verdienste herangezogen, die weiter als drei Jahre vor dem Tag der Geltendmachung zurückliegen, so ist das Entgelt mit dem seiner zeitlichen Lagerung entsprechenden, am Tag der Geltendmachung in Geltung stehenden Aufwertungsfaktor gemäß § 108c ASVG zu vervielfachen.
@@ -591,7 +591,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (2) Wenn sich die Zuerkennung oder die Bemessung des Arbeitslosengeldes nachträglich als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR12107756","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR12107770","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
 § 25. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Arbeitslosengeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Die Verpflichtung zum Ersatz des empfangenen Arbeitslosengeldes besteht auch dann, wenn im Falle des § 12 Abs. 8 das Weiterbestehen des Beschäftigungsverhältnisses festgestellt wurde, sowie in allen Fällen, in denen rückwirkend das Bestehen eines Beschäftigungsverhältnisses festgestellt oder vereinbart wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich auf Grund seines bzw. seines Angehörigen nachträglich vorgelegten Einkommensteuerbescheides ergibt, daß die Leistung nicht oder nicht in dieser Höhe gebührte.
 (2) Hat der Empfänger des Arbeitslosengeldes (der Notstandshilfe) eine Tätigkeit nicht binnen drei Tagen gemeldet, die gemäß § 12 das Vorliegen von Arbeitslosigkeit ausschließt, so ist unbeschadet einer Rückforderung des unberechtigt Empfangenen und unbeschadet allfälliger Straffolgen der Anspruch auf Arbeitslosengeld (auf Notstandshilfe) für die Dauer von vier auf die Beendigung der verschwiegenen Tätigkeit folgenden Wochen abzuerkennen, es sei denn, der Empfänger des Arbeitslosengeldes (der Notstandshilfe) kann glaubhaft machen, daß er mit einer rechtzeitigen Abmeldung vom Bezug des Arbeitslosengeldes (der Notstandshilfe) durch eine Anmeldung zur Sozialversicherung rechnen konnte. Eine Berufung auf die in § 50 festgelegte Meldefrist ist für sich alleine nicht geeignet, die Aberkennung des Anspruches auf Arbeitslosengeld hintanzuhalten. Wurde während des Zeitraumes, für den der Anspruch auf Arbeitslosengeld (auf Notstandshilfe) aberkannt wurde, bereits Arbeitslosengeld (Notstandshilfe) bezogen, so ist der Bezug zurückzufordern.
@@ -602,7 +602,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (7) Abs. 4 gilt auch für Forderungen auf Ersatz unberechtigt bezogener Beihilfen gemäß § 19 Abs. 1 in Verbindung mit § 20 des Arbeitsmarktförderungsgesetzes.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR12098188","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR12107771","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
 **Abschnitt 2**
 **Karenzurlaubsgeld**
@@ -649,7 +649,7 @@ In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemut
 (3) § 12 Abs. 7, § 26 Abs. 2 bis 5, die §§ 27, 28 und 29 zuzüglich § 16 Abs. 1 lit. h und die §§ 31 und 32 gelten für Väter (Adoptiv-, Pflegeväter) sinngemäß.
 
 ## Art. 2 § 27
-<!-- {"label":"Art. 2 § 27","id":"NOR12098190","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
+<!-- {"label":"Art. 2 § 27","id":"NOR12107772","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
 § 27. (1) Verheiratete Mütter und nicht alleinstehende Mütter erhalten ein Karenzurlaubsgeld von 128,90 S täglich.
 (2) Alleinstehende Mütter erhalten ein Karenzurlaubsgeld von 192,80 S täglich.
@@ -716,7 +716,7 @@ ein Anspruch auf Wochengeld entstanden ist.
 (3) Die Teilzeitbeihilfe ruht während des Aufenthaltes im Ausland nach Maßgabe des § 29 Abs. 2 und 3 und während des Bezuges von Karenzurlaubsgeld. Im übrigen gelten die §§ 24, 25, 26 Abs. 3 lit. c, 27 Abs. 4 bis 6, 30, 31 und 32 sinngemäß. Bei der Beurteilung des Anspruches des Vaters auf Karenzurlaubsgeld gemäß § 26a steht die Teilzeitbeihilfe dem Anspruch auf Karenzurlaubsgeld für die Mutter gleich.
 
 ## Art. 2 § 32
-<!-- {"label":"Art. 2 § 32","id":"NOR12098198","since":"1988-01-01","amended_by":"BGBl. Nr. 615/1987"} -->
+<!-- {"label":"Art. 2 § 32","id":"NOR12107773","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
 § 32. Die im § 27 angeführten Beträge sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor dieses Kalenderjahres (§ 108f ASVG) zu vervielfachen. Die vervielfachten Beträge sind auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
 
@@ -760,7 +760,7 @@ ein Anspruch auf Wochengeld entstanden ist.
 (2) Wurde die Notstandshilfe im Jahre 1992 für die Dauer von 39 Wochen zuerkannt und liegt das Höchstausmaß im Jahre 1993, so verlängert sich die Dauer ohne Antrag auf 52 Wochen.
 
 ## Art. 2 § 36
-<!-- {"label":"Art. 2 § 36","id":"NOR12107757","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"Art. 2 § 36","id":"NOR12107775","since":"1994-01-01","amended_by":"BGBl. Nr. 817/1993"} -->
 
 § 36. (1) Der Bundesminister für soziale Verwaltung erläßt nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer Richtlinien über das Ausmaß der Notstandshilfe. In diesen Richtlinien kann das Ausmaß insbesondere nach Familienstand, Sorgepflichten, Alter des Arbeitslosen und Dauer der Arbeitslosigkeit abgestuft werden. Die Notstandshilfe darf jedoch mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden und unbeschadet der Bestimmungen des Abs. 2 nicht unter 75 v. H. des Arbeitslosengeldes sinken. Wurde die Notstandshilfe vor mehr als zwei Jahren zuerkannt, so ist sie mit Wirkung vom 1. Jänner eines jeden darauffolgenden Jahres mit dem Anpassungsfaktor des betreffenden Kalenderjahres (§ 108f ASVG) zu vervielfachen. Die erste Vervielfachung ist mit Wirkung vom 1. Jänner 1979 vorzunehmen. Die Bestimmung, wonach die Notstandshilfe mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden darf sowie § 21 Abs. 5 finden auf diese Fälle keine Anwendung.
 (2) In den nach Abs. 1 zu erlassenden Richtlinien sind auch die näheren Voraussetzungen im Sinne des § 33 Abs. 4 festzulegen, unter denen Notlage als gegeben anzusehen ist. Bei der Beurteilung der Notlage sind die gesamten wirtschaftlichen Verhältnisse des (der) Arbeitslosen selbst sowie des mit dem Arbeitslosen (der Arbeitslosen) im gemeinsamen Haushalt lebenden Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) zu berücksichtigen. Durch eine vorübergehende Abwesenheit (Kur-, Krankenhausaufenthalt, Arbeitsverrichtung an einem anderen Ort u. a.) wird der gemeinsame Haushalt nicht aufgelöst. Weiters sind unter Beachtung der vorstehenden Grundsätze Bestimmungen darüber zu treffen, inwieweit für den Fall, daß das der Beurteilung zugrundeliegende Einkommen nicht ausreicht, um die Befriedigung der notwendigen Lebensbedürfnisse des Arbeitslosen sicherzustellen, Notstandshilfe unter Anrechnung des Einkommens mit einem Teilbetrag gewährt werden kann. Als Einkommen gelten auch Leistungen gemäß Abs. 3 lit. A sublit. e, Krankengeld, Wochengeld und Übergangsgeld nach dem Allgemeinen Sozialversicherungsgesetz, Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, Sonderunterstützung nach dem Sonderunterstützungsgesetz, Beihilfe zur Deckung des Lebensunterhaltes nach dem Arbeitsmarktförderungsgesetz und Leistungen nach dem Arbeitslosenversicherungsgesetz. Bei der Anrechnung von Notstandshilfe auf Notstandshilfe ist sicherzustellen, daß die Anrechnung nicht wechselseitig erfolgt.
@@ -924,11 +924,11 @@ Die Entscheidung darüber trifft das zuständige Landesarbeitsamt. Antragsberech
 (2) Das Arbeitsamt ist berechtigt, das Vorliegen der Anspruchsvoraussetzungen durch zweckdienliche Erhebungen zu überprüfen.
 
 ## Art. 3 § 51
-<!-- {"label":"Art. 3 § 51","id":"NOR12098219","since":"1988-01-01","amended_by":"BGBl. Nr. 615/1987"} -->
+<!-- {"label":"Art. 3 § 51","id":"NOR40255428","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **Auszahlung der Leistungen**
 § 51. (1) Die Mitwirkung bei der Berechnung und die Zahlbarstellung der Leistungen nach diesem Bundesgesetz (§ 6 Abs. 1) obliegen nach Maßgabe des § 6 des Bundesrechenamtsgesetzes, BGBl. Nr. 123/1978, dem Bundesrechenamt. Generelle Änderungen in der Höhe dieser Leistungen sind auf Mitteilung des Bundesministeriums für soziale Verwaltung vom Bundesrechenamt vorzunehmen, sofern sie automationsunterstützt durchführbar sind.
-(2) Die Auszahlung der Leistungen nach diesem Bundesgesetz erfolgt jeweils an einem bestimmten Tag im Monat für einen Monat bar im nachhinein über die Österreichische Postsparkasse. In besonders berücksichtigungswürdigen Fällen kann das Arbeitsamt eine Sonder(Zwischen)auszahlung veranlassen. Auf Antrag des Leistungbeziehers können die Geldleistungen an Stelle der Barzahlung auf ein Scheckkonto des Leistungsbeziehers bei der Österreichischen Postsparkasse oder auf ein Girokonto des Leistungsbeziehers bei einer anderen inländischen Bank überwiesen werden. Auszahlungen im Überweisungsverkehr sind nur zulässig, wenn sichergestellt ist, daß die Auszahlung der Leistungen ordnungsgemäß erfolgt und zweckentsprechende Vorsorge gegen mißbräuchliche Bezüge getroffen wurde.
+(2) Die Auszahlung der Leistungen nach diesem Bundesgesetz erfolgt jeweils an einem bestimmten Tag im Monat für einen Monat bar im nachhinein über die Österreichische Postsparkasse. In besonders berücksichtigungswürdigen Fällen kann das Arbeitsamt eine Sonder(Zwischen)auszahlung veranlassen. Auf Antrag des Leistungbeziehers können die Geldleistungen an Stelle der Barzahlung auf ein Scheckkonto des Leistungsbeziehers bei der Österreichischen Postsparkasse oder auf ein Girokonto des Leistungsbeziehers bei einem anderen inländischen Kreditinstitut überwiesen werden. Auszahlungen im Überweisungsverkehr sind nur zulässig, wenn sichergestellt ist, daß die Auszahlung der Leistungen ordnungsgemäß erfolgt und zweckentsprechende Vorsorge gegen mißbräuchliche Bezüge getroffen wurde.
 (3) In besonders berücksichtigungswürdigen Fällen, wie zB im Falle einer besonderen finanziellen Notlage oder einer Rückbuchung, kann das Arbeitsamt eine Barauszahlung unter Bedachtnahme auf die vorliegenden Anspruchstage vornehmen. Dies kann auch vor Zuerkennung des Anspruches erfolgen, sofern mit dieser gerechnet werden kann. Eine wiederholte Barauszahlung ist jedoch nicht vorzunehmen, wenn sie in der Absicht begehrt wird, die im Abs. 2 festgelegte monatliche Auszahlung zu umgehen.
 
 ## Art. 3 § 52
@@ -991,7 +991,7 @@ Die Entscheidung darüber trifft das zuständige Landesarbeitsamt. Antragsberech
 (BGBl. Nr. 289/1976, Art. I Z. 24 lit. c)
 
 ## Art. 4 § 60
-<!-- {"label":"Art. 4 § 60","id":"NOR12098228","since":"1993-01-01","amended_by":"BGBl. Nr. 461/1993"} -->
+<!-- {"label":"Art. 4 § 60","id":"NOR12109054","since":"1994-01-01"} -->
 
 **ARTIKEL IV**
 **Finanzielle Bestimmungen**
@@ -1057,7 +1057,7 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (3) Der Bundesminister für soziale Verwaltung kann durch Beauftragte bei den Trägern der Krankenversicherung in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
 ## Art. 4 § 64
-<!-- {"label":"Art. 4 § 64","id":"NOR12098232","since":"1992-01-01","amended_by":"BGBl. Nr. 681/1991"} -->
+<!-- {"label":"Art. 4 § 64","id":"NOR12109056","since":"1994-01-01"} -->
 
 **Fonds der Arbeitsmarktverwaltung**
 § 64. (1) Beim Bundesministerium für Arbeit und Soziales wird ein „Fonds der Arbeitsmarktverwaltung“ (im folgenden „Fonds“ genannt) eingerichtet. Dieser Fonds besitzt Rechtspersönlichkeit und hat seinen Sitz in Wien. Der Fonds wird nach außen vom Bundesminister für Arbeit und Soziales, in dessen Vertretung vom Leiter der Sektion Arbeitsmarktpolitik des Bundesministeriums für Arbeit und Soziales, vertreten. Die Verwaltung des Fonds obliegt dem Bundesministerium für Arbeit und Soziales. Dabei ist nach sinngemäßer Maßgabe der Vorschriften des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986 in der jeweils geltenden Fassung, und der übrigen haushaltsrechtlichen Bestimmungen das Einvernehmen mit dem Bundesministerium für Finanzen herzustellen, soweit sich aus diesem Bundesgesetz nichts anderes ergibt. Dem Fonds kommt hinsichtlich seiner Bediensteten Kollektivvertragsfähigkeit zu.
@@ -1073,7 +1073,7 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (6) Dem Bundesrechenamt obliegt die Mitwirkung bei der Verrechnung des Fonds und bei der Besoldung seiner Bediensteten.
 
 ## Art. 4 § 65
-<!-- {"label":"Art. 4 § 65","id":"NOR12098233","since":"1992-01-01","amended_by":"BGBl. Nr. 681/1991"} -->
+<!-- {"label":"Art. 4 § 65","id":"NOR12109059","since":"1994-01-01"} -->
 
 **Bildung der Rücklage durch den Fonds**
 § 65. (1) Aus den Überschüssen aus der zweckgebundenen Gebarung im Sinne des § 60 (im folgenden „Gebarung der Arbeitsmarktverwaltung“ bezeichnet) ist eine Rücklage zu bilden.
