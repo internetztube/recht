@@ -258,7 +258,7 @@ Artikel 16. (1) Die Länder können in Angelegenheiten, die in ihren selbständi
 Artikel 17. Durch die Bestimmungen der Artikel 10 bis 15 über die Zuständigkeit in Gesetzgebung und Vollziehung wird die Stellung des Bundes und der Länder als Träger von Privatrechten in keiner Weise berührt.
 
 ## Art. 18
-<!-- {"label":"Art. 18","id":"NOR12002692","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 18","id":"NOR40024395","since":"1997-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
 
 Artikel 18. (1) Die gesamte staatliche Verwaltung darf nur auf Grund der Gesetze ausgeübt werden.
 (2) Jede Verwaltungsbehörde kann auf Grund der Gesetze innerhalb ihres Wirkungsbereiches Verordnungen erlassen.
@@ -345,7 +345,7 @@ Artikel23d. (1) Der Bund hat die Länder unverzüglich über alle Vorhaben im Ra
 (5) Die Länder sind verpflichtet, Maßnahmen zu treffen, die in ihrem selbständigen Wirkungsbereich zur Durchführung von Rechtsakten im Rahmen der europäischen Integration erforderlich werden; kommt ein Land dieser Verpflichtung nicht rechtzeitig nach und wird dies von einem Gericht im Rahmen der Europäischen Union gegenüber Österreich festgestellt, so geht die Zuständigkeit zu solchen Maßnahmen, insbesondere zur Erlassung der notwendigen Gesetze, auf den Bund über. Eine gemäß dieser Bestimmung vom Bund getroffene Maßnahme, insbesondere ein solcherart erlassenes Gesetz oder eine solcherart erlassene Verordnung, tritt außer Kraft, sobald das Land die erforderlichen Maßnahmen getroffen hat.
 
 ## Art. 23e
-<!-- {"label":"Art. 23e","id":"NOR12015899","since":"1996-09-15","amended_by":"BGBl. Nr. 437/1996"} -->
+<!-- {"label":"Art. 23e","id":"NOR40024400","since":"1997-01-01","amended_by":"BGBl. I Nr. 121/2001"} -->
 
 Artikel 23e. (1) Das zuständige Mitglied der Bundesregierung hat den Nationalrat und den Bundesrat unverzüglich über alle Vorhaben im Rahmen der Europäischen Union zu unterrichten und ihnen Gelegenheit zur Stellungnahme zu geben.
 (2) Liegt dem zuständigen Mitglied der Bundesregierung eine Stellungnahme des Nationalrates zu einem Vorhaben im Rahmen der Europäischen Union vor, das durch Bundesgesetz umzusetzen ist oder das auf die Erlassung eines unmittelbar anwendbaren Rechtsaktes gerichtet ist, der Angelegenheiten betrifft, die bundesgesetzlich zu regeln wären, so ist es bei Verhandlungen und Abstimmungen in der Europäischen Union an diese Stellungnahme gebunden. Es darf davon nur aus zwingenden außen- und integrationspolitischen Gründen abweichen.
@@ -538,14 +538,14 @@ Artikel 47. (1) Das verfassungsmäßige Zustandekommen der Bundesgesetze wird du
 Artikel 48. Bundesgesetze und die in Artikel 50 bezeichneten Staatsverträge werden mit Berufung auf den Beschluß des Nationalrates, Bundesgesetze, die auf einer Volksabstimmung beruhen, mit Berufung auf das Ergebnis der Volksabstimmung kundgemacht.
 
 ## Art. 49
-<!-- {"label":"Art. 49","id":"NOR12007528","since":"1972-04-14","amended_by":"BGBl. Nr. 105/1972"} -->
+<!-- {"label":"Art. 49","id":"NOR12016019","since":"1997-01-01","amended_by":"BGBl. Nr. 659/1996"} -->
 
 Artikel 49. (1) Die Bundesgesetze und die in Artikel 50 bezeichneten Staatsverträge sind vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Ihre verbindende Kraft beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Bundesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet; dies gilt jedoch nicht für Staatsverträge, die durch Erlassung von Gesetzen zu erfüllen sind (Artikel 50 Absatz 2).
 (2) Anläßlich der Genehmigung von Staatsverträgen gemäß Art. 50 kann der Nationalrat beschließen, daß der Staatsvertrag oder einzelne genau bezeichnete Teile des Staatsvertrages nicht im Bundesgesetzblatt, sondern in anderer zweckentsprechender Weise kundzumachen sind. Ein solcher Beschluß des Nationalrates hat die Kundmachungsweise, die die Zugänglichkeit des Staatsvertrages für die Dauer seiner Geltung gewährleisten muß, anzugeben und ist vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Die verbindende Kraft solcher Staatsverträge beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Bundesgesetzblattes, das die Kundmachung des Beschlusses des Nationalrates enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet.
 (3) Über das Bundesgesetzblatt ergeht ein besonderes Bundesgesetz.
 
 ## Art. 49a
-<!-- {"label":"Art. 49a","id":"NOR12010017","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 49a","id":"NOR12016020","since":"1997-01-01","amended_by":"BGBl. Nr. 659/1996"} -->
 
 Art. 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesministern ermächtigt, Bundesgesetze mit verbindlicher Wirkung in der geltenden Fassung durch Kundmachung im Bundesgesetzblatt wiederzuverlautbaren.
 (2) Anläßlich der Wiederverlautbarung können
@@ -650,13 +650,13 @@ Artikel 53. (1) Der Nationalrat kann durch Beschluß Untersuchungsausschüsse ei
 (3) Die Gerichte und alle anderen Behörden sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen Folge zu leisten; alle öffentlichen Ämter haben auf Verlangen ihre Akten vorzulegen.
 
 ## Art. 54
-<!-- {"label":"Art. 54","id":"NOR12014932","since":"1994-04-01"} -->
+<!-- {"label":"Art. 54","id":"NOR12002442","since":"1930-01-03"} -->
 
 Artikel 54
 Der Nationalrat wirkt an der Festsetzung von Postgebühren, von Preisen der Monopolgegenstände sowie von Bezügen der in einem Dienstverhältnis zum Bund stehenden Personen, die in Betrieben des Bundes ständig beschäftigt sind, mit. Diese Mitwirkung wird durch Bundesverfassungsgesetz geregelt.
 
 ## Art. 55
-<!-- {"label":"Art. 55","id":"NOR12011524","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
+<!-- {"label":"Art. 55","id":"NOR12016438","since":"1997-01-01","amended_by":"BGBl. I Nr. 2/1997"} -->
 
 Artikel 55. (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der Verhältniswahl den Hauptausschuß; durch Bundesgesetz kann festgesetzt werden, daß bestimmte Verordnungen der Bundesregierung oder eines Bundesministers des Einvernehmens mit dem Hauptausschuß bedürfen sowie daß dem Hauptausschuß von seiten der Bundesregierung oder eines Bundesministers Berichte zu erstatten sind. Der Hauptausschuß ist auch außerhalb der Tagungen des Nationalrates (Artikel 28) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
 (2) Der Hauptausschuß wählt einen ständigen Unterausschuß, dem die in diesem Gesetz vorgesehenen Befugnisse obliegen. Die Wahl erfolgt nach dem Grundsatz der Verhältniswahl; bei Bedachtnahme auf diesen Grundsatz muß jedoch dem Unterausschuß mindestens ein Mitglied jeder im Hauptausschuß vertretenen Partei angehören. Das Bundesgesetz über die Geschäftsordnung des Nationalrates hat Vorsorge zu treffen, daß der ständige Unterausschuß jederzeit einberufen werden und zusammentreten kann. Wird der Nationalrat nach Artikel 29 Absatz 1 vom Bundespräsidenten aufgelöst, so obliegt dem ständigen Unterausschuß die Mitwirkung an der Vollziehung, die nach diesem Gesetz sonst dem Nationalrat (Hauptausschuß) zusteht.
@@ -1247,7 +1247,7 @@ Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gem
 (4) Der Rechnungshof hat bei Unternehmungen und Einrichtungen, die seiner Kontrolle unterliegen und für die eine Berichterstattungspflicht an den Nationalrat besteht, jedes zweite Jahr die durchschnittlichen Einkommen einschließlich aller Sozial- und Sachleistungen sowie zusätzliche Leistungen für Pensionen von Mitgliedern des Vorstandes und des Aufsichtsrates sowie aller Beschäftigten durch Einholung von Auskünften bei diesen Unternehmungen und Einrichtungen zu erheben und darüber dem Nationalrat zu berichten. Die durchschnittlichen Einkommen der genannten Personenkreise sind hiebei für jede Unternehmung und jede Einrichtung gesondert auszuweisen.
 
 ## Art. 122
-<!-- {"label":"Art. 122","id":"NOR12015135","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 122","id":"NOR12015136","since":"1997-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
 
 Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat. Er ist in Angelegenheiten der Bundesgebarung als Organ des Nationalrates, in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung als Organ des betreffenden Landtages tätig.
 (2) Der Rechnungshof ist von der Bundesregierung und den Landesregierungen unabhängig und nur den Bestimmungen des Gesetzes unterworfen.
@@ -1332,6 +1332,14 @@ Artikel 127a. (1) Der Kontrolle durch den Rechnungshof unterliegt die Gebarung d
 (6) Der Rechnungshof erstattet dem Gemeinderat über seine Tätigkeit im vorausgegangenen Jahr, soweit sie sich auf die betreffende Gemeinde bezieht, spätestens bis 31. Dezember Bericht. Er hat jeden Bericht gleichzeitig mit der Vorlage an den Gemeinderat auch der Landesregierung sowie der Bundesregierung mitzuteilen. Die Berichte des Rechnungshofes sind nach Vorlage an den Gemeinderat zu veröffentlichen.
 (7) Der Rechnungshof hat auf begründetes Ersuchen der zuständigen Landesregierung auch die Gebarung von Gemeinden mit weniger als 20.000 Einwohnern fallweise zu überprüfen und das Ergebnis dieser Überprüfung der Landesregierung mitzuteilen. Die Absätze 1 und 3 dieses Artikels finden Anwendung.
 (8) Die für die Überprüfung der Gebarung der Gemeinden mit mindestens 20.000 Einwohnern geltenden Bestimmungen sind bei der Überprüfung der Gebarung der Gemeindeverbände sinngemäß anzuwenden.
+
+## Art. 127b
+<!-- {"label":"Art. 127b","id":"NOR12015140","since":"1997-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+
+Artikel 127b. (1) Der Rechnungshof ist befugt, die Gebarung der gesetzlichen beruflichen Vertretungen zu überprüfen.
+(2) Die gesetzlichen beruflichen Vertretungen haben dem Rechnungshof alljährlich den Voranschlag und den Rechnungsabschluß zu übermitteln.
+(3) Die Überprüfung des Rechnungshofes hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit und Wirtschaftlichkeit der Gebarung zu erstrecken; diese Überprüfung umfaßt jedoch nicht die für die Gebarung in Wahrnehmung der Aufgaben als Interessenvertretung maßgeblichen Beschlüsse der zuständigen Organe der gesetzlichen beruflichen Vertretungen.
+(4) Der Rechnungshof hat das Ergebnis seiner Überprüfung dem Vorsitzenden des satzungsgebenden Organs (Vertretungskörpers) der gesetzlichen beruflichen Vertretung bekanntzugeben. Dieser hat das Ergebnis der Überprüfung samt einer allfälligen Stellungnahme dazu dem satzungsgebenden Organ (Vertretungskörper) der gesetzlichen beruflichen Vertretung vorzulegen. Der Rechnungshof hat das Ergebnis der Überprüfung gleichzeitig auch der zur obersten Aufsicht über die gesetzliche berufliche Vertretung zuständigen Behörde mitzuteilen. Die Berichte des Rechungshofes sind nach Vorlage an das satzungsgebende Organ (den Vertretungskörper) zu veröffentlichen.
 
 ## Art. 128
 <!-- {"label":"Art. 128","id":"NOR12003730","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
