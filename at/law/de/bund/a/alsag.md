@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Ziel dieses Gesetzes ist die Finanzierung der Sicherung und Sanierung von Altlasten im Sinne dieses Gesetzes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12141258","since":"1997-07-01","amended_by":"BGBl. I Nr. 96/1997"} -->
+<!-- {"label":"§ 2","id":"NOR12142502","since":"1999-01-01","amended_by":"BGBl. I Nr. 151/1998"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Altlasten sind Altablagerungen und Altstandorte sowie durch diese kontaminierte Böden und Grundwasserkörper, von denen – nach den Ergebnissen einer Gefährdungsabschätzung – erhebliche Gefahren für die Gesundheit des Menschen oder die Umwelt ausgehen. Kontaminationen, die durch Emissionen in die Luft verursacht werden, unterliegen nicht dem Geltungsbereich des Gesetzes.
@@ -35,6 +35,9 @@ language_status: "official"
 - 4. Flug- und Bettaschen sowie Schlacken, die bei der Verbrennung oder Vergasung von Kohle zum Zwecke der Erzeugung von elektrischer Energie oder Wärme anfallen, sofern sie in die ursprünglichen Lagerstätten zurückgeführt werden;
 - 5. radioaktive Stoffe (Strahlenschutzgesetz 1969, BGBl. Nr. 227, in der jeweils geltenden Fassung);
 - 6. Sprengstoffabfälle im Sinne des Schieß- und Sprengmittelgesetzes 1935, BGBl. Nr. 196, in der jeweils geltenden Fassung.
+- 7. Schlacken und Aschen aus thermischen Abfallbehandlungsanlagen, sofern
+  - a) für diese Anlagen zumindest die in § 18 der Lufreinhalteverordnung (Anm.: richtig: Luftreinhalteverordnung) für Kesselanlagen, BGBl. Nr. 19/1989, in der geltenden Fassung, oder die in einer Verordnung über die Verbrennung von Abfällen gemäß § 29 Abs. 18 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, in der geltenden Fassung, normierten Grenzwerte bescheidmäßig festgelegt sind und
+  - b) diese Schlacken und Aschen auf dafür genehmigte Deponien abgelagert werden.
 (6) Baurestmassen im Sinne dieses Bundesgesetzes sind Abfälle gemäß Deponieverordnung (Anlage 2), BGBl. Nr. 164/1996.
 (7) Lagern im Sinne dieses Bundesgesetzes ist das länger als einjährige Lagern von Abfällen, damit diese Abfälle für eine Behandlung – ausgenommen für eine stoffliche oder thermische Verwertung – bereitgehalten oder vorbereitet werden.
 (8) Ein Deponiekörper im Sinne dieses Bundesgesetzes umfaßt die Gesamtheit der eingebauten Abfälle einschließlich der deponietechnischen Einrichtungen, wie das Deponiebasisdichtungssystem, die Deponieoberflächenabdeckung und das Deponieentgasungssystem, sowie sämtliche technische Bauwerke, die für dessen Standsicherheit erforderlich sind, wie zB Rand- und Stützwälle.
@@ -172,14 +175,18 @@ ab 1. Jänner 2001 300 S.
 (4) Die Zollbehörden haben den übrigen mit dem Vollzug dieses Bundesgesetzes betrauten Behörden die für diese Zwecke erforderlichen Daten zu übermitteln, sofern der Verdacht einer Verwaltungsübertretung besteht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12139564","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 10","id":"NOR12142503","since":"1999-01-01","amended_by":"BGBl. I Nr. 151/1998"} -->
 
 **Feststellungsbescheid**
-§ 10. Die Behörde (§ 21) hat in begründeten Zweifelsfällen auf Antrag des in Betracht kommenden Beitragsschuldners oder des Hauptzollamtes des Bundes durch Bescheid festzustellen,
+§ 10. (1) Die Behörde (§ 21) hat in begründeten Zweifelsfällen auf Antrag des in Betracht kommenden Beitragsschuldners oder des Hauptzollamtes des Bundes durch Bescheid festzustellen,
 - 1. ob eine Sache Abfall ist,
 - 2. ob ein Abfall dem Altlastenbeitrag unterliegt,
 - 3. welche Abfallkategorie gemäß § 6 Abs. 1 oder 5 oder welcher Deponietyp gemäß § 5 Abs. 4 vorliegt,
 - 4. ob die Voraussetzungen vorliegen, die Zuschläge gemäß § 6 Abs. 2 oder 3 nicht anzuwenden.
+(2) Der Bescheid ist unverzüglich an den Bundesminister für Umwelt, Jugend und Familie zu übermitteln. Unbeschadet des § 68 Allgemeines Verfahrensgesetz 1991 (AVG), BGBl. Nr. 51/1991, kann ein Bescheid gemäß Abs. 1 vom Bundesminister für Umwelt, Jugend und Familie innerhalb von sechs Wochen nach Einlangen abgeändert oder aufgehoben werden, wenn
+- 1. der dem Bescheid zugrunde liegende Sachverhalt unrichtig festgestellt oder aktenwidrig angenommen wurde oder
+- 2. der Inhalt des Bescheides rechtswidrig ist.
+(3) Dem Bund, vertreten durch das Hauptzollamt, wird das Recht eingeräumt, Beschwerde gemäß Art. 131 Abs. 2 B-VG an den Verwaltungsgerichtshof zu erheben.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12136053","since":"1992-12-05","amended_by":"BGBl. Nr. 760/1992"} -->
