@@ -2389,33 +2389,12 @@ Artikel V
 - 2. für den Zeitraum vom 1. Mai 1984 bis zum 31. Dezember 1984 das für seine Gehaltsstufe vorgesehene Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2b 1, vermindert um 30 vH des Unterschiedsbetrages zwischen dem für ihn in der Verwendungsgruppe L 2b 1 vorgesehenen Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das in der gleichen Gehaltsstufe der Verwendungsgruppe L 3 vorgesehen ist.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161319","since":"1979-07-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161384","since":"1984-07-01"} -->
 
 Artikel VI
-(1) (Anm.: Gegenstandslos; wird nur wegen des Verweises im Abs. 4 wiedergegeben) Mit Wirkung vom 1. Juli 1979 gilt
-der bisherige als
-Staatsanwalt Staatsanwalt
-Gruppenleiter der Staatsanwalt- Staatsanwalt
-schaft
-Leiter der Staatsanwaltschaft Leiter der Staatsanwaltschaft
-Stellvertreter des Leiters der Stellvertreter des Leiters der
-Oberstaatsanwaltschaft Oberstaatsanwaltschaft
-Erste Stellvertreter des Erster Stellvertreter des
-Leiters der Oberstaats- Leiters der Oberstaats-
-anwaltschaft anwaltschaft
-der bisherige als
-Leiter der Oberstaatsanwalt- Leiter der Oberstaatsanwalt-
-schaft schaft
-Stellvertreter des Leiters der Stellvertreter des Leiters der
-Generalprokuratur Generalprokuratur
-Erste Stellvertreter des Leiters Erster Stellvertreter des Leiters
-der Generalprokuratur der Generalprokuratur
-Leiter der Generalprokuratur Leiter der Generalprokuratur
-(2) (Anm.: Gegenstandslos; wird nur wegen des Verweises im Abs. 4 wiedergegeben) Den im Abs. 1 angeführten Staatsanwälten gebührt der Gehalt
-- 1. der Gehaltsgruppe, die sich für sie aus § 42 Abs. 2 des Gehaltsgesetzes 1956 in der Fassung des Art. I ergibt, und
-- 2. der Gehaltsstufe und mit dem Vorrückungstermin, die ihnen nach den für sie bis zum 30. Juni 1979 geltenden Vorschriften zukämen.
-(3) (Anm.: Gegenstandslos; wird nur wegen des Verweises im Abs. 4 wiedergegeben) Abweichend vom Abs. 2 Z 2 gebührt dem Leiter der Oberstaatsanwaltschaft und dem Ersten Stellvertreter des Leiters der Oberstaatsanwaltschaft die Gehaltsstufe, die sich aus § 42 Abs. 4 des Gehaltsgesetzes 1956 in der Fassung des Art. I und den übrigen Stellvertretern des Leiters der Oberstaatsanwaltschaft die Gehaltsstufe, die sich aus § 42 Abs. 5 des Gehaltsgesetzes 1956 in der Fassung des Art. I ergibt.
-(4) (Anm.: Zu den §§ 42 bis 44 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Art. V Abs. 6 und 7 ist auf Staatsanwälte sinngemäß anzuwenden.
+(Anm.: Zu § 34 Abs. 2 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
+(1) Die dienst- und besoldungsrechtliche Stellung der Beamten, die am 1. Juli 1984 der Spanischen Reitschule angehören und die deswegen in die Verwendungsgruppe B überstellt werden, weil sie die im Art. I Z 3 angeführten Ernennungserfordernisse am 1. Juli 1984 erfüllen, ist unter sinngemäßer Anwendung des § 34 Abs. 2 des Gehaltsgesetzes 1956, BGBl. Nr. 54, festzusetzen.
+(2) Den im Abs. 1 angeführten Beamten gebühren für die Zeit vom 1. Juli 1984 bis zum Wirksamwerden der Festsetzung der dienst- und besoldungsrechtlichen Stellung nach Abs. 1 an Stelle ihrer Bezüge die Bezüge, die diesen Beamten gebührt hätten, wenn die Festsetzung ihrer dienst- und besoldungsrechtlichen Stellung nach Abs. 1 mit Wirkung vom 1. Juli 1984 erfolgt wäre.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161343","since":"1983-09-01"} -->
@@ -2437,14 +2416,20 @@ ist ab 1. Juli 1981 bei der Anwendung des § 12a Abs. 9 zweiter und dritter Satz
 (2) Das bisherige Gehalt und die gemäß Abs. 1 zu berücksichtigenden Zulagen sind um jenen Hundertsatz zu erhöhen, um den sich das ab 1. Jänner 1981 geltende Gehalt der Gehaltsstufe 2 der Dienstklasse V erhöht. Ist die sich auf diese Weise ergebende Summe von Gehalt und Zulagen nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12161367","since":"1983-09-01"} -->
+<!-- {"label":"Art. 9","id":"NOR12161396","since":"1984-07-01"} -->
 
 Artikel IX
-(Anm.: Zu den §§ 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-(1) Die Ernennung eines Religionslehrers in die Verwendungsgruppe L 2b 1 kann frühestens mit Wirkung vom 1. September 1983 erfolgen, wenn dieser Lehrer die für diese Verwendungsgruppe vorgesehenen Erfordernisse ausschließlich nach Z 26.2 lit. b der Anlage 1 zum BDG 1979 erfüllt.
-(2) Wird ein im Abs. 1 angeführter Lehrer in die Verwendungsgruppe L 2b 1 ernannt, so gebührt ihm abweichend vom § 55 Abs. 1 des Gehaltsgesetzes 1956
-- 1. für die Zeit vom 1. September 1983 bis zum 30. April 1984 das für seine Gehaltsstufe maßgebende Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2b 1, vermindert um 60 vH des Unterschiedsbetrages zwischen dem für ihn in der Verwendungsgruppe L 2b 1 vorgesehenen Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das in der gleichen Gehaltsstufe der Verwendungsgruppe L 3 vorgesehen ist;
-- 2. für den Zeitraum vom 1. Mai 1984 bis zum 31. Dezember 1984 das für seine Gehaltsstufe vorgesehene Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2b 1, vermindert um 30 vH des Unterschiedsbetrages zwischen dem für ihn in der Verwendungsgruppe L 2b 1 vorgesehenen Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das in der gleichen Gehaltsstufe der Verwendungsgruppe L 3 vorgesehen ist.
+(Anm.: Zu § 72 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
+(1) Dieser Artikel ist auf die nachstehend angeführten Beamten anzuwenden:
+- 1. Beamte, die sich am 1. Juli 1985 im Dienststand befinden und an diesem Tage der Dienststufe 3 der Dienstklasse V der Verwendungsgruppe W 2 angehören,
+- 2. Beamte, die in der Zeit vom 1. Juli 1984 bis zum 30. Juni 1985 als Angehörige der Dienststufe 3 der Dienstklasse V der Verwendungsgruppe W 2 durch Versetzung oder Übertritt in den Ruhestand oder durch Tod aus dem Dienststand ausscheiden.
+(2) Für die im Abs. 1 angeführten Beamten kann zum Ausgleich von Härten, die sich für sie gegenüber Laufbahnen vergleichbarer, ab dem 1. Juli 1984 in die Dienstklasse V der Verwendungsgruppe W 2 beförderter Beamter ergeben haben, der für die dienst- und besoldungsrechtliche Stellung in der Dienstklasse V maßgebende Tag vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler neu festgesetzt werden. Solche Maßnahmen sind ausschließlich aus Anlaß der für Beamte der Dienststufe 3 der Verwendungsgruppe W 2 mit 1. Juli 1984 eingetretenen Änderung der Beförderungspraxis für Beförderungen in die Dienstklasse V zulässig. Das Höchstausmaß der Verbesserung in der Dienstklasse V darf eineinhalb Jahre nicht übersteigen.
+(3) Eine Maßnahme nach Abs. 2 ist nur insoweit zulässig, als der Beamte nicht ohnehin durch eine Ernennung, die im Juli 1984 oder danach wirksam geworden ist, der Begünstigung der im Abs. 2 angeführten Änderung der Beförderungspraxis teilhaftig geworden ist.
+(4) Die Maßnahmen nach Abs. 2 werden für
+- 1. die im Abs. 1 Z 1 angeführten Beamten mit 1. Juli 1985 und
+- 2. die im Abs. 1 Z 2 angeführten Beamten mit dem Ersten jenes Monats, in (mit) dem sie aus dem Dienststand ausscheiden,
+wirksam.
+(5) Bei der Anwendung der Abs. 2 bis 4 ist zu prüfen, ob sich unter der Annahme, die im Abs. 2 angeführte Änderung der Beförderungspraxis wäre bereits entsprechend früher in Kraft getreten, für den Beamten zu dem gemäß Abs. 4 für ihn maßgebenden Tag eine günstigere dienst- beziehungsweise besoldungsrechtliche Stellung ergeben hätte als jene, die ihm an diesem Tage tatsächlich zukommt. Beim angeführten Vergleich ist insbesondere auf die Verwendung (Funktion) und die Leistungsfeststellung (Dienstbeurteilung) des Beamten sowie auf den Tag der Wirksamkeit der Ernennung des Beamten Bedacht zu nehmen. Hiebei sind jene Bewertung des Arbeitsplatzes und jene Leistungsfeststellung beziehungsweise Dienstbeurteilung zugrunde zu legen, die am 1. Juli 1984 maßgebend gewesen sind.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161350","since":"1983-09-01"} -->
