@@ -647,7 +647,7 @@ des Monatsbezuges.
 (5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ausscheidens des Beamten aus dem Dienstverhältnis zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12106684","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 28","id":"NOR12107113","since":"1993-03-06","amended_by":"BGBl. Nr. 163/1993"} -->
 
 ABSCHNITT II
 Beamte der Allgemeinen Verwaltung und in handwerklicher Verwendung
@@ -690,7 +690,7 @@ Schilling
 14 13 414 15 298 - - -
 15 13 572 15 559 - - -
 16 13 732 15 818 - - -
-17 13 888 16 642 - - -
+17 13 888 16 542 - - -
 18 14 048 - - - -
 ---------------------------------------------------------------------
 in der Dienstklasse
