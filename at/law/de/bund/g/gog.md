@@ -46,10 +46,10 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12014769","since":"1994-07-01"} -->
 
-Fachmännische Laienrichter.
-§. 20.
+**Fachmännische Laienrichter.**
+**§. 20.**
 (1) Das Amt eines fachmännischen Laienrichters ist ein Ehrenamt. Zu demselben befähigt ist jeder unbescholtene Inländer, der infolge seines Berufes über eine genaue Kenntnis des Handels-, Schiffahrts- oder Bergbaubetriebes und der dafür geltenden Gesetze und Gewohnheiten verfügt, das dreißigste Lebensjahr vollendet hat und nicht im Genusse seiner bürgerlichen Rechte oder der Verfügung über sein Vermögen durch Gesetz oder richterliche Anordnung beschränkt ist.
-(2) Die fachmännischen Laienrichter aus dem Handelsstande werden auf gutächtlichen Vorschlag der Handels- und Gewerbekammer des Bezirkes für die Dauer von drei Jahren ernannt; eine Wiederernennung ist nicht ausgeschlossen. Die näheren Vorschriften über die bei Erstattung dieser Vorschläge zu beobachtenden Grundsätze sind dem Verordnungswege vorbehalten.
+(2) Die fachmännischen Laienrichter aus dem Handelsstand werden nach Einholung von Vorschlägen der zuständigen Wirtschaftskammer und des Personalsenats des betreffenden Gerichtshofes vom Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten jeweils für eine Funktionsperiode von fünf Jahren bestellt. Die Funktionsperiode beginnt mit der Beeidigung, im Fall der Wiederbestellung mit der Verweisung auf den bereits geleisteten Eid. Hat ein fachmännischer Laienrichter an einer Tagsatzung zur mündlichen Streitverhandlung teilgenommen, in der auch Beweise aufgenommen worden sind, so verlängert sich seine Amtszeit für dieses Verfahren bis zu dessen Erledigung in dieser Instanz.
 (3) Das Amt eines fachmännischen Laienrichters anzunehmen, ist niemand verpflichtet.
 
 ## § 21
