@@ -5898,8 +5898,8 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 **Kontrollversammlung**
 § 429. Die Zahl der Versicherungsvertreter in der Kontrollversammlung beträgt:
 - 1. bei der Allgemeinen Unfallversicherungsanstalt 6;
-- 2. bei der Pensionsversicherungsanstalt der Angestellten 9;
-- 3. bei der Pensionsversicherungsanstalt der Arbeiter 9;
+- 2. bei der Pensionsversicherungsanstalt 12;
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 1/2002)
 - 4. bei der Versicherungsanstalt der österreichischen Eisenbahnen 6;
 - 5. bei der Versicherungsanstalt des österreichischen Bergbaues 6;
 - 6. bei den Gebietskrankenkassen je 10;
