@@ -684,6 +684,11 @@ gewährleisten, auf Ansuchen fördern.
 § 39k. (1) Der Aufwand für die Mutter-Kind-Pass-Untersuchungen sowie die Auflage des Mutter-Kind-Passes ist nach Maßgabe des Kinderbetreuungsgeldgesetzes, BGBl. I Nr. 103/2001, aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 (2) Der Aufwand für Informationsmaßnahmen betreffend das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, sowie Informationsmaßnahmen zur Sicherung der Inanspruchnahme von Mutter-Kind-Pass-Untersuchungen ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
+## § 39l
+<!-- {"label":"§ 39l","id":"NOR40032736","since":"2002-07-01","amended_by":"BGBl. I Nr. 106/2002"} -->
+
+§ 391. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind den Trägern der Krankenversicherung die Abfertigungsbeiträge für Arbeitnehmer oder ehemalige Arbeitnehmer, soweit diese bei Beginn des Kinderbetreuungsgeldbezuges abgesehen vom Geschlecht die Anspruchsvoraussetzungen für Wochengeld gemäß § 162 ASVG (fiktiv) erfüllt haben, für Zeiten des Kinderbetreuungsgeldbezuges im Sinne des § 7 Abs. 4 des Betrieblichen Mitarbeitervorsorgegesetzes, BGBl. I Nr. 100/2002, oder gleichartiger österreichischer Rechtsvorschriften, zu ersetzen. Gleiches gilt für Arbeitnehmer für die Dauer einer Bildungskarenz, einer Freistellung gegen Entfall des Entgelts oder einer Herabsetzung der Normalarbeitszeit nach den §§ 11, 14a oder 14b des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, oder gleichartigen österreichischen Rechtsvorschriften.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12117660","since":"2000-01-01","amended_by":"BGBl. I Nr. 136/1999"} -->
 
