@@ -686,7 +686,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
   - b) Eigenkapital im Sinne des § 7 Abs. 6 des Wohnungsgemeinnützigkeitsgesetzes, das zu Beginn des ersten Wirtschaftsjahres, das nach dem 31. Dezember 1992 endet, vorhanden ist, gilt am Schluß des unmittelbar vorangegangenen Wirtschaftsjahres als gebildet.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12158109","since":"1997-02-21","amended_by":"BGBl. I Nr. 22/1997"} -->
+<!-- {"label":"Art. 4","id":"NOR12158030","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 **ARTIKEL IV**
 **Inkrafttreten und Vollziehung**
@@ -704,6 +704,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
 (1a) § 19 Abs. 3, § 20 Abs. 1 Z 1 lit. a und b, § 22 Abs. 4 Z 2 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 treten mit 1. März 1997 in Kraft.
 (1b) § 16 Abs. 5a und § 22 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 sind für Abrechnungsperioden anzuwenden, die nach dem 31. Dezember 1997 beginnen.
 (1c) § 22 Abs. 4 Z 2 erster Satz sowie Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 sind auf Verfahren anzuwenden, die nach dem 28. Februar 1997 anhängig gemacht worden sind; auf Verfahren, die zu diesem Zeitpunkt anhängig sind, sind die bisherigen Vorschriften anzuwenden.
+(1d) Die Aufhebung des § 30 Abs. 3 tritt mit Ablauf des 31. Dezember 1997 in Kraft. Diese Bestimmung ist jedoch auch nach dem 31. Dezember 1997 anzuwenden, wenn der Antrag, mit dem die Eintragung begehrt wird, noch vor dem 1. Jänner 1998 bei Gericht eingelangt ist.
 (2) Mit der Vollziehung sind betraut:
 - 1. der Bundesminister für Justiz hinsichtlich des § 9a Abs. 1, des § 10a, soweit er die Rechtsunwirksamkeit von Vereinbarungen betrifft, des § 13 Abs. 4, 5 und 6, des § 14 Abs. 1 bis 6, der §§ 14a, 14b, 14c und 14d, des § 15 Abs. 1, der §§ 15a und 15b, des § 15c Abs. 2 und 3, der §§ 16 bis 22, des § 37 Abs. 1 und 2, des § 39 Abs. 4, 8 bis 13, 16, 18 Z 1 bis 4 und 10 sowie Abs. 19;
 - 2. der Bundesminister für Finanzen hinsichtlich des § 36a;
