@@ -92,16 +92,16 @@ notwendig sind, insbesondere Stamm- und Verrechnungsdaten, Verordnungsdaten, zah
 - 7. Zuwendungen, Zinsen und sonstige Einkünfte.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40026022","since":"2002-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40049787","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
 
-Mitgliedsbeiträge
+**Mitgliedsbeiträge**
 § 8. (1) Für die Dauer ihrer Mitgliedschaft haben alle Mitglieder der Gehaltskasse Mitgliedsbeiträge zu entrichten. Die Höhe der Mitgliedsbeiträge ist vom Vorstand nach Maßgabe des Abs. 3 zu beschließen.
 (2) Bei Mitgliedern gemäß § 6 Abs. 2 Z 3 und § 6 Abs. 4 kann der Vorstand - insbesondere unter Berücksichtigung der wirtschaftlichen Situation dieser Mitglieder - beschließen, von der Einhebung von Mitgliedsbeiträgen abzusehen.
 (3) Die Höhe der Mitgliedsbeiträge darf monatlich höchstens betragen:
 - 1. bei Mitgliedern in der Abteilung der Dienstnehmer, die von der Gehaltskasse besoldet werden, 8 vH des ihnen gemäß den Bestimmungen dieses Bundesgesetzes zustehenden Monatsbezuges,
 - 2. bei Miteigentümern, die nicht verantwortliche Leiter einer Apotheke sind sowie bei Riskenausgleichern, 8 vH des Monatsbezuges, der ihnen im Falle der Besoldung durch die Gehaltskasse nach den Bestimmungen dieses Bundesgesetzes zustehen würde,
 - 3. bei Mitgliedern in der Abteilung der Dienstgeber, ausgenommen die Miteigentümer und die Mitglieder gemäß § 6 Abs. 4, 1 vH der für einen im Volldienst stehenden Apotheker monatlich zu entrichtenden Gehaltskassenumlage zuzüglich 8 vH der Umlage, die für jeden in der Apotheke tätigen Apotheker und Aspiranten zu leisten ist; werden keine Apotheker und Aspiranten in der Apotheke beschäftigt, ist an Stelle des Betrages von 1 vH der für einen im Volldienst stehenden Apotheker monatlich zu entrichtenden Gehaltskassenumlage 8 vH dieser Umlage zu entrichten,
-- 4. bei Mitgliedern in der Abteilung der Dienstgeber, ausgenommen die Miteigentümer und die Mitglieder gemäß § 6 Abs. 4, 0,1 vH des Betrages des in ihrer Apotheke im vorangegangenen Kalenderjahr mit den begünstigten Beziehern getätigten Umsatzes zur Erfüllung der gemäß § 1 Abs. 2 Z 3 der Gehaltskasse obliegenden Aufgaben.
+- 4. bei Mitgliedern in der Abteilung der Dienstgeber, ausgenommen die Miteigentümer und die Mitglieder gemäß § 6 Abs. 4, 0,15 vH des Betrages des in ihrer Apotheke im vorangegangenen Kalenderjahr mit den begünstigten Beziehern getätigten Umsatzes zur Erfüllung der gemäß § 1 Abs. 2 Z 3 der Gehaltskasse obliegenden Aufgaben.
 (4) Den durch die Gehaltskasse besoldeten Mitgliedern in der Abteilung der Dienstnehmer werden die Mitgliedsbeiträge von ihrem Gehalt oder von ihrer Entlohnung anlässlich der Bezugsauszahlung von der Gehaltskasse monatlich einbehalten.
 (5) Der Leiter einer öffentlichen Apotheke oder einer Anstaltsapotheke hat die vom Dienstgeber und von den Riskenausgleichern sowie Miteigentümern zu leistenden Beiträge monatlich an die Gehaltskasse abzuführen.
 
@@ -200,7 +200,7 @@ Mitgliedsbeiträge
 (3) Ebenso sind Ersatzansprüche des Dienstnehmers wegen einer vom Dienstgeber verschuldeten vorzeitigen Auflösung des Dienstverhältnisses einschließlich einer allfälligen Abfertigung sowie Ersatzansprüche wegen einer vom Dienstgeber verschuldeten Verzögerung des Dienstantrittes nur gegen den Dienstgeber geltend zu machen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40049791","since":"2002-06-01","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40049796","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
 
 Anspruch auf Anrechnung von Dienstzeiten
 § 19. (1) Den von der Gehaltskasse zu besoldenden Dienstnehmern sind ohne Ansuchen für die Vorrückung in höhere Bezüge anzurechnen:
@@ -755,6 +755,11 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 <!-- {"label":"§ 75","id":"NOR40026089","since":"2002-01-01"} -->
 
 § 75. Die im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Organe der Gehaltskasse bleiben bis zum Ablauf der Funktionsperiode der Delegiertenversammlung der Österreichischen Apothekerkammer, die bei Wirksamkeitsbeginn dieses Bundesgesetzes tätig ist, in ihrem Amt.
+
+## § 75a
+<!-- {"label":"§ 75a","id":"NOR40049797","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+
+§ 75a. § 19 Abs. 2 Z 5 und 6 sowie § 19 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 5/2004 treten mit 1. Juni 2002 in Kraft.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40026090","since":"2002-01-01"} -->
