@@ -19,13 +19,13 @@ language_status: "official"
 § 1. Der Bund gewährt zur Förderung der Errichtung von 5 000 Wohnungen, deren Baubeginn in die Jahre 1982 und 1983 fällt, Zinsen- und Annuitätenzuschüsse zu Hypothekardarlehen, die zur Deckung der gesamten Baukosten aufgenommen werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40255285","since":"1982-04-16"} -->
+<!-- {"label":"§ 2","id":"NOR12149262","since":"1985-01-01","amended_by":"BGBl. Nr. 482/1984"} -->
 
 **Voraussetzungen für die Förderung**
 § 2. Eine Förderung wird Gemeinden oder gemeinnützigen Bauvereinigungen zur Errichtung von Wohnungen mit einer Nutzfläche von höchstens 130 m2 zur Vergabe in Miete oder Nutzung gewährt, wenn
 - 1. sichergestellt ist, daß die Baukosten der zu errichtenden Wohnungen die vom Land gemäß § 2 Abs. 2 Wohnbauförderungsgesetz 1968, BGBl. Nr. 280/1967, festgelegten angemessenen Gesamtbaukosten nicht übersteigen;
 - 2. der Zinssatz des Hypothekardarlehens nicht mehr als der Nominalzinssatz der vor der Ausstellung der Förderungszusage zuletzt begebenen Bundesanleihe zuzüglich 1 vH jährlich und die Laufzeit mindestens 25 Jahre beträgt;
-- 3. das Land Zuschüsse in gleicher Höhe wie der Bund gewährt, die nicht aus Mitteln nach dem Wohnbauförderungsgesetz 1968 gedeckt werden dürfen;
+- 3. das Land Zuschüsse in gleicher Höhe wie der Bund gewährt, die nicht aus Mitteln nach dem Wohnbauförderungsgesetz 1984 gedeckt werden dürfen;
 - 4. das Land bereit ist, bei Veränderungen des Zinsfußes des Hypothekardarlehens seine Leistung im gleichen Ausmaß zu verändern, in dem sich die Leistung des Bundes verändert;
 - 5. das Land Zuschüsse, die nicht aus Mitteln nach dem Wohnbauförderungsgesetz 1984 gedeckt werden dürfen, in mindestens gleicher Höhe wie der Bund gewährt oder nachweist, daß die Gemeinde die Leistung dieser Zuschüsse, einschließlich ihrer allfälligen Änderungen gemäß Z 6, ganz oder teilweise übernommen hat.
 
