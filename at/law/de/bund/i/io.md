@@ -2680,6 +2680,27 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 (12) § 201 Abs. 1 und § 202 Abs. 1 KO in der Fassung des Artikels II sind anzuwenden, wenn das Abschöpfungsverfahren nach dem 30. Juni 2002 eingeleitet wird.
 (13) § 204 KO in der Fassung des Artikels II ist auf Tätigkeiten anzuwenden, die nach dem 30. Juni 2002 erbracht werden.
 
+## Art. 6 § 1
+<!-- {"label":"Art. 6 § 1","id":"NOR40041896","since":"2003-06-14"} -->
+
+**Artikel VI**
+**In-Kraft-Treten, Übergangsbestimmungen, Hinweis auf Umsetzung**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 36/2003, zu den §§ 221 bis 251, RGBl. Nr. 337/1914)**
+§ 1. (1) Artikel I, II und III dieses Bundesgesetzes treten soweit im Folgenden nichts anderes bestimmt ist mit 1. Juli 2003 in Kraft.
+(2) Sie sind auf Verfahren (Konkurs, Ausgleichsverfahren) anzuwenden, die nach dem 30. Juni 2003 eröffnet werden.
+(3) §§ 221 bis 251 treten, soweit sie Versicherungsunternehmen betreffen, mit 19. April 2003 in Kraft. Sie sind auf jene Konkursverfahren über das Vermögen von Versicherungsunternehmen anzuwenden, die nach dem 18. April 2003 eröffnet werden.
+(4) §§ 221 bis 251 KO treten, soweit sie Kreditinstitute betreffen, mit 5. Mai 2004 in Kraft. Sie sind auf jene Konkursverfahren über das Vermögen von Kreditinstituten anzuwenden, die nach dem 4. Mai 2004 eröffnet werden.
+
+## Art. 6 § 2
+<!-- {"label":"Art. 6 § 2","id":"NOR40041897","since":"2003-06-14"} -->
+
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 36/2003, zu den §§ 128, 180, 217 bis 254, RGBl. Nr. 337/1914)**
+§ 2. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
+- 1. Richtlinie 2001/17/EG über die Sanierung und Liquidation von Versicherungsunternehmen, ABl. Nr. L 110/28 vom 20. April 2001;
+- 2. Richtlinie 2001/24/EG über die Sanierung und Liquidation von Kreditinstituten, ABl. Nr. L 125/15 vom 5. Mai 2001.
+
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12160295","since":"1994-03-05"} -->
 
