@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen des Kreditwesengesetzes und der Gewerbeordnung sind auf die ÖBFA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12055188","since":"1996-08-01","amended_by":"BGBl. Nr. 386/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12055936","since":"1997-11-01","amended_by":"BGBl. I Nr. 124/1997"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -35,7 +35,7 @@ language_status: "official"
 - 7. die Veranlagung der Mittel des Innovations- und Technologiefonds gemäß dem Innovations- und Technologiefondsgesetz, sowie des Katastrophenfonds gemäß dem Katastrophenfondsgesetz,
 - 8. die Veranlassung von wirtschaftlich sinnvollen Umschuldungsmaßnahmen nach Artikel II § 2 Abs. 1 des Bundesgesetzes über die Regelung finanzieller Beziehungen zwischen dem Bund und der Österreichischen Industrieholding Aktiengesellschaft,
 - 9. die Veranlagung der Mittel für die Siedlungswasserwirtschaft gemäß § 7 Abs. 4 FAG 1993,
-- 10. (Verfassungsbestimmung) die Aufnahme von Schulden, den Abschluß von Währungstauschverträgen und die Durchführung von Veranlagungen mit Auswirkungen auf den Bundeshaushalt auch für sonstige Rechtsträger und Sonderkonten des Bundes, nach Aufforderung des Bundesministers für Finanzen.
+- 10. (Verfassungsbestimmung) die Aufnahme von Schulden, den Abschluß von Währungstauschverträgen und die Durchführung von Veranlagungen für sonstige Rechtsträger und Sonderkonten des Bundes nach Aufforderung des Bundesministers für Finanzen.
 (2) Die ÖBFA hat sich nach Aufforderung des Bundesministers für Finanzen gutachtlich zu sonstigen Finanzierungsvorhaben mit Auswirkungen auf den Bundeshaushalt zu äußern.
 (3) Die ÖBFA hat die Durchführung von Kreditoperationen gemäß § 5 Abs. 1 des Bundesgesetzes über die Strukturbereinigung in der Binnenschiffahrt, BGBl. Nr. 386/1996, zu besorgen.
 
@@ -92,9 +92,9 @@ language_status: "official"
 (3) Die ÖBFA hat eine Innenrevision einzurichten und kann sich dabei eines Wirtschaftstreuhänders bedienen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12051476","since":"1992-12-05"} -->
+<!-- {"label":"§ 9","id":"NOR12055937","since":"1997-11-01","amended_by":"BGBl. I Nr. 124/1997"} -->
 
-§ 9. Die ÖBFA ist abgabenrechtlich wie eine Körperschaft öffentlichen Rechts zu behandeln, die im Rahmen ihres gesetzlichen Aufgabenbereiches keine Erwerbszwecke verfolgt.
+§ 9. Die ÖBFA ist abgabenrechtlich wie eine Körperschaft öffentlichen Rechts zu behandeln, die im Rahmen ihres gesetzlichen Aufgabenbereiches keine Erwerbszwecke verfolgt. Die Durchführung der Aufgaben gemäß § 2 unterliegt nicht den bundesgesetzlich geregelten Abgaben und Gebühren.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12051477","since":"1992-12-05"} -->
@@ -103,8 +103,9 @@ language_status: "official"
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12052278","since":"1993-03-17","amended_by":"BGBl. Nr. 185/1993"} -->
+<!-- {"label":"§ 11","id":"NOR12055938","since":"1997-11-01","amended_by":"BGBl. I Nr. 124/1997"} -->
 
 § 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+(4) (Verfassungsbestimmung) § 2 Abs. 1 Z 6 tritt mit 1. September 1998 außer Kraft.
