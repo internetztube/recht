@@ -794,8 +794,8 @@ Ein festes Gehalt gebührt:
 
 Gehalt des Richteramtsanwärters
 § 67. Das Gehalt beträgt
-- 1. für Richteramtsanwärter ohne Prüfung 1 892,0 € und
-- 2. für Richteramtsanwärter mit Prüfung 1 943,5 €. § 66 Abs. 3 erster Satz ist anzuwenden.
+- 1. für Richteramtsanwärter ohne Prüfung 1 927,0 € und
+- 2. für Richteramtsanwärter mit Prüfung 1 979,5 €. § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40048386","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -804,22 +804,22 @@ Dienstzulage
 § 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
 1. Vorsteher eines Bezirksgerichtes, bei dem zumindest
 eine ganze Richterplanstelle und 0,6
-Richterplanstellenanteile systemisiert sind ........ 116,7 €,
+Richterplanstellenanteile systemisiert sind ........ 118,9 €,
 2. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-drei ganze Richterplanstellen systemisiert sind .... 171,2 €,
+drei ganze Richterplanstellen systemisiert sind .... 174,4 €,
 3. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-zehn ganze Richterplanstellen systemisiert sind .... 264,5 €,
+zehn ganze Richterplanstellen systemisiert sind .... 269,4 €,
 4. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-20 ganze Richterplanstellen systemisiert sind ...... 311,3 €,
-5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ... 396,9 €,
-6. Vizepräsident eines Gerichtshofes erster Instanz ... 264,5 €,
+20 ganze Richterplanstellen systemisiert sind ...... 317,1 €,
+5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ... 404,2 €,
+6. Vizepräsident eines Gerichtshofes erster Instanz ... 269,4 €,
 7. Präsident eines Gerichtshofes erster Instanz,
-soweit er nicht unter Z 8 angeführt ist ............ 731,4 €,
+soweit er nicht unter Z 8 angeführt ist ............ 744,9 €,
 8. a) Präsident des Landesgerichtes für
 Zivilrechtssachen Wien,
 b) Präsident des Landesgerichtes für Strafsachen
-Wien ............................................ 910,4 €,
-9. Vizepräsident eines Oberlandesgerichtes ............ 669,2 €.
+Wien ............................................ 927,2 €,
+9. Vizepräsident eines Oberlandesgerichtes ............ 681,6 €.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12116596","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -920,24 +920,22 @@ fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht w
 ## § 72a
 <!-- {"label":"§ 72a","id":"NOR40048391","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Zusatzurlaub
-§ 72a. (1) Der Richter hat Anspruch auf Erhöhung des ihm gemäß § 72 gebührenden Urlaubsausmaßes, wenn am Stichtag eine der folgenden Voraussetzungen gegeben ist:
-- 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, oder des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, wegen Minderung der Erwerbsfähigkeit;
+**Zusatzurlaub**
+§72a. (1) Der Richter hat Anspruch auf Erhöhung des ihm gemäß §72 gebührenden Urlaubsausmaßes, wenn am Stichtag eine der folgenden Voraussetzungen gegeben ist:
+- 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes1957, BGBl. Nr.152, des Opferfürsorgegesetzes, BGBl. Nr.183/1947, oder des Heeresversorgungsgesetzes, BGBl. Nr.27/1964, wegen Minderung der Erwerbsfähigkeit;
 - 2. Bezug einer Rente als Folge eines Dienstunfalles oder einer Berufskrankheit im Dienste einer Gebietskörperschaft;
-- 3. Besitz eines Bescheides gemäß § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970;
-- 4. Besitz einer Gleichstellungsbescheinigung gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1953, BGBl. Nr. 21, in der Fassung des Bundesgesetzes BGBl. Nr. 55/1958 oder gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1969, in der Fassung vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 329/1973.
-(2) Der Zusatzurlaub beträgt zwei Werktage und erhöht sich
-bei einer Minderung der Erwerbsfähigkeit von mindestens
-40 v.H. auf ................ 4 Werktage,
-50 v.H. auf ................ 5 Werktage,
-60 v.H. auf ................ 6 Werktage.
+- 3. Besitz eines Bescheides gemäß §14 Abs.1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr.22/1970;
+- 4. Besitz einer Gleichstellungsbescheinigung gemäß §13 Abs.2 des Invalideneinstellungsgesetzes1953, BGBl. Nr.21, in der Fassung des Bundesgesetzes BGBl. Nr.55/1958 oder gemäß §13 Abs.2 des Invalideneinstellungsgesetzes1969, in der Fassung vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr.329/1973.
+(2) Der Zusatzurlaub beträgt 16 Stunden und erhöht sich bei einer Minderung der Erwerbsfähigkeit von mindestens
+- 40 vH auf 32 Stunden,
+- 50 vH auf 40 Stunden.
 (3) (Anm.: Aufgehoben durch Art. IV Z 3 BG, BGBl. Nr. 395/1984)
 
 ## § 72b
 <!-- {"label":"§ 72b","id":"NOR40048392","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Erkrankung während des Erholungsurlaubes
-§ 72b. (1) Erkrankt der Richter während des Erholungsurlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so sind auf Werktage fallende Tage der Erkrankung, an denen der Richter durch die Erkrankung dienstunfähig war, auf das Urlaubsausmaß nicht anzurechnen, wenn die Erkrankung länger als drei Kalendertage gedauert hat.
+§ 72b. (1) Erkrankt der Richter während des Erholungsurlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so sind, wenn die Erkrankung länger als drei Kalendertage gedauert hat, so viele Stunden auf das Urlaubsausmaß nicht anzurechnen, wie der Richter durch die Erkrankung an der Ausübung seiner Tätigkeit verhindert war. § 72 Abs. 7 ist anzuwenden.
 (2) Der Richter hat der Dienststelle, die den Erholungsurlaub festlegt, nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Richter zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig, wenn sie unmittelbar nach Wegfall des Hindernisgrundes nachgeholt wird. Beim Wiederantritt des Dienstes hat der Richter ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn und Dauer der Dienstunfähigkeit vorzulegen. Erkrankt der Richter während eines Erholungsurlaubes im Ausland, so ist dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beizufügen, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung (stationär oder ambulant) in einer Krankenanstalt erfolgte und hiefür eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Richter diesen Verpflichtungen in zumutbarer Zeit und Weise nicht nach, so ist Abs. 1 nicht anzuwenden.
 (3) Erkrankt ein Richter, der während eines Erholungsurlaubes eine dem Erholungszwecke des Urlaubes widersprechende Erwerbstätigkeit ausübt, so ist Abs. 1 nicht anzuwenden, wenn die Erkrankung mit dieser Erwerbstätigkeit in ursächlichem Zusammenhang steht.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für den Richter, der infolge eines Unfalles dienstunfähig war.
@@ -986,9 +984,11 @@ Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
 (2) Abweichend von Abs. 1 ist die Zeit eines Karenzurlaubes für Rechte, die von der Dauer des Dienstverhältnisses abhängen, in den nachstehend angeführten Fällen bis zum jeweils angeführten zeitlichen Höchstausmaß zu berücksichtigen,
 - 1. wenn der Karenzurlaub kraft Gesetzes eintritt: für die Dauer des Anlasses des Karenzurlaubes;
 - 2. wenn der Karenzurlaub
-  - a) zur Begründung eines Dienstverhältnisses gemäß §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder zur Ausbildung des Richters für seine dienstliche Verwendung oder
-  - b) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört,
-gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf Jahre, davon für allfällige von lit. a erfassten Karenzurlaube insgesamt höchstens drei Jahre.
+  - a) zur Ausbildung des Richters für seine dienstliche Verwendung oder
+  - b) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, oder
+  - c) zur Begründung eines Dienstverhältnisses gemäß §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
+  - d) zur Teilnahme an Partnerschaftsprojekten im Rahmen von Außenhilfsprogrammen der Europäischen Union (insbesondere so genannten Twinning-Projekten)
+gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf Jahre, davon für allfällige von lit. a erfasste Karenzurlaube insgesamt höchstens drei Jahre.
 (3) In den Fällen des Abs. 2 Z 2 bedarf die Berücksichtigung für zeitabhängige Rechte eines Antrages. Ein solcher Antrag ist bei sonstiger Unwirksamkeit spätestens ein Jahr nach Beendigung des Karenzurlaubes zu stellen.
 (4) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 2 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
 
@@ -1301,20 +1301,22 @@ andere Planstelle oder in den Ruhestand
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40048406","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Auflösung des Dienstverhältnisses
-§ 100. (1) Das Dienstverhältnis wird aufgelöst durch
+**Auflösung des Dienstverhältnisses**
+§100. (1) Das Dienstverhältnis wird aufgelöst durch
 - 1. Austritt,
 - 2. Verlust der österreichischen Staatsbürgerschaft,
 - 3. Rechtskraft der Disziplinarstrafe der Dienstentlassung,
-- 4. Amtsverlust gemäß § 27 Abs. 1 des Strafgesetzbuches, BGBl. Nr. 60/1974,
+- 4. Amtsverlust gemäß §27 Abs.1 des Strafgesetzbuches, BGBl. Nr.60/1974,
 - 5. Begründung eines unbefristeten Dienstverhältnisses zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates,
-- 6. Eintritt der Unzulässigkeit der Zurückziehung eines Antrages auf Leistung eines besonderen Erstattungsbetrages an das Versorgungssystem der Europäischen Union nach § 2 Abs. 2 letzter Satz des EU-Beamten-Sozialversicherungsgesetzes
-(EUB-SVG).
+- 6. Eintritt der Unzulässigkeit der Zurückziehung eines Antrages auf Leistung eines besonderen Erstattungsbetrages an das Versorgungssystem der Europäischen Union nach §2 Abs.2 letzter Satz des EU-Beamten-Sozialversicherungsgesetzes (EUB-SVG) oder an die Pensionsversicherung für das Staatspersonal nach §2 Abs.2 letzter Satz des Bundesgesetzes über die Leistung eines besonderen Erstattungsbetrages anlässlich der Aufnahme in ein Dienstverhältnis zum Fürstentum Liechtenstein als Richter oder Staatsanwalt, BGBl.I Nr.71/2003.
 (2) Den Austritt aus dem Dienstverhältnis kann der Richter nur schriftlich erklären. Die Erklärung wird frühestens mit Ablauf des auf die Einbringung nächstfolgenden Kalendermonates, ansonsten mit Ablauf des in der Erklärung angegebenen Kalendermonates wirksam.
-(3) Die Austrittserklärung kann vom Richter bis spätestens einen Monat vor ihrem Wirksamkeitsbeginn widerrufen werden. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im ,Amtsblatt zur Wiener Zeitung' zur Besetzung ausgeschrieben worden ist.
-(4) Abs. 1 Z 1, 5 und 6, und die Abs. 2 und 3 sind auch auf Richter des Ruhestandes anzuwenden. Ansonsten wird das Dienstverhältnis eines Richters des Ruhestandes nur aufgelöst durch die Rechtskraft der
-- 1. Disziplinarstrafe nach § 159 lit. c,
-- 2. Verurteilung durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe. Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge der Verurteilung bedingt nachgesehen wird, es sei denn, daß die Nachsicht widerrufen wird.
+(3) Die Austrittserklärung kann vom Richter bis spätestens einen Monat vor ihrem Wirksamkeitsbeginn widerrufen werden. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im ,Amtsblatt zur Wiener Zeitung` zur Besetzung ausgeschrieben worden ist.
+(4) Abs.1 Z1, 5 und 6, und die Abs.2 und 3 sind auch auf Richter des Ruhestandes anzuwenden. Ansonsten wird das Dienstverhältnis eines Richters des Ruhestandes nur aufgelöst durch die Rechtskraft der
+- 1. Disziplinarstrafe nach §159 lit.c,
+- 2. Verurteilung durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe, wenn
+  - a) die verhängte Freiheitsstrafe ein Jahr übersteigt oder
+  - b) die nicht bedingt nachgesehene Freiheitsstrafe sechs Monate übersteigt.
+Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedingt nachgesehen wird, es sei denn, dass die Nachsicht widerrufen wird.
 (5) Durch die Auflösung des Dienstverhältnisses erlöschen, soweit gesetzlich nicht anderes bestimmt ist, alle aus dem Dienstverhältnis sich ergebenden Anwartschaften, Rechte und Befugnisse des Richters und seiner Angehörigen. Ansprüche des Richters, die sich auf die Zeit vor der Auflösung des Dienstverhältnisses beziehen, bleiben unberührt.
 
 ## § 101
@@ -1852,11 +1854,13 @@ bei besonders erschwerenden Umständen
 
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
-§ 166d. (1) § 87 ist auf vor dem 1. Oktober 1945 geborene Richter mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand auf Antrag frühestens mit Ablauf des Monats erfolgen kann, in dem der Richter sein 60. Lebensjahr vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist.
+§ 166d. (1) § 87 ist
+- 1. auf vor dem 2. Jänner 1947 geborene Richter mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung oder von Amts wegen frühestens mit Ablauf des Monats erfolgen kann, in dem der Richter sein 60. Lebensjahr vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist,
+- 2. auf vor dem 2. Juli 1949 geborene Richter mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung oder von Amts wegen frühestens mit Ablauf des Monats erfolgen kann, in dem der Richter seinen 738. Lebensmonat vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist.
 (2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
 - 1. die ruhegenussfähige Bundesdienstzeit, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
 - 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
-- 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von zwölf Monaten,
+- 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
 - 4. Zeiten der Kindererziehung im Sinne der §§ 227a und 228a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder nach den entsprechenden Bestimmungen in früheren Fassungen dieser Bundesgesetze, sowie
 - 5. nach den Abs. 3 bis 5 nachgekaufte Zeiten.
 (3) Der Richter des Dienststandes kann durch nachträgliche Entrichtung eines besonderen Pensionsbeitrages bewirken, dass beitragsfrei angerechnete Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
@@ -1871,23 +1875,71 @@ Pensionsgesetzes 1965 ....................... 3 736,6 Euro.
 (5a) Wurden nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 beitragsfrei als Ruhegenussvordienstzeiten angerechnete Monate ganz oder zum Teil durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so ist für die Berücksichtigung dieser entfertigten Monate für die beitragsgedeckte Gesamtdienstzeit anstelle des besonderen Pensionsbeitrages nach Abs. 4 und 5 der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Beamten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Beamten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
 (5b) Abs. 5a ist in allen nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten und in allen zu diesem Zeitpunkt noch nicht rechtskräftig erledigten Verfahren betreffend Bemessung des besonderen Pensionsbeitrages nach Abs. 3 anzuwenden.
 (6) Richter des Dienststandes können eine bescheidmäßige Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
-(7) Auf Antrag des vor dem 1. Oktober 1945 geborenen Richters des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 54 Abs. 3 des Pensionsgesetzes 1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten nach § 56 des Pensionsgesetzes 1965 zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Richters begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
-(8) Im Bescheid über die Versetzung in den Ruhestand nach § 83 Abs. 1 ist auf das Ausmaß der zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand vorliegenden beitragsgedeckten Gesamtdienstzeit hinzuweisen.
+(7) Auf Antrag des vor dem 2. Juli 1949 geborenen Richters des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 54 Abs. 3 des Pensionsgesetzes 1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten nach § 56 des Pensionsgesetzes 1965 zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Richters begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
+(8) Nach den Abs. 3 bis 5a entrichtete besondere Pensionsbeiträge sind dem Richter auf Antrag rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten. Durch einen Antrag auf Erstattung erlischt eine allfällige Verpflichtung zur weiteren Leistung von besonderen Pensionsbeiträgen nach den Abs. 3 bis 5a in Raten.
+(9) Im Bescheid über die Versetzung in den Ruhestand nach § 83 Abs. 1 ist auf das Ausmaß der zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand vorliegenden beitragsgedeckten Gesamtdienstzeit hinzuweisen.
 
 ## § 166e
 <!-- {"label":"§ 166e","id":"NOR40048471","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-§ 166e. (1) Für Richter, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in den §§ 83 Abs. 1, 87 Abs. 1 und 88 Z 1 jeweils angeführten 738. Lebensmonats der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
-bis einschließlich 1. Oktober 1940 ............... 720.
-2. Oktober 1940 bis 1. Jänner 1941 ............... 722.
-2. Jänner 1941 bis 1. April 1941 ................. 724.
-2. April 1941 bis 1. Juli1941 .................... 726.
-2. Juli 1941 bis 1. Oktober 1941 ................. 728.
-2. Oktober 1941 bis 1. Jänner 1942 ............... 730.
-2. Jänner 1942 bis 1. April 1942 ................. 732.
-2. April 1942 bis 1. Juli 1942 ................... 734.
-2. Juli 1942 bis 1. Oktober 1942 ................. 736.
+§ 166e. (1) Für Richter, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in § 87 angeführten 738. Lebensmonats der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+| bis einschließlich 1. Oktober 1940 | 720. |
+| 2. Oktober 1940 bis 1. Jänner 1941 | 722. |
+| 2. Jänner 1941 bis 1. April 1941 | 724. |
+| 2. April 1941 bis 1. Juli 1941 | 726. |
+| 2. Juli 1941 bis 1. Oktober 1941 | 728. |
+| 2. Oktober 1941 bis 1. Jänner 1942 | 730. |
+| 2. Jänner 1942 bis 1. April 1942 | 732. |
+| 2. April 1942 bis 1. Juli 1942 | 734. |
+| 2. Juli 1942 bis 1. Oktober 1942 | 736. |
+| 2. Oktober 1942 bis 1. Jänner 1943 | 738. |
+| 2. Jänner 1943 bis 1. April 1943 | 740. |
+| 2. April 1943 bis 1. Juli 1943 | 742. |
+| 2. Juli 1943 bis 1. Oktober 1943 | 743. |
+| 2. Oktober 1943 bis 1. Jänner 1944 | 744. |
+| 2. Jänner 1944 bis 1. April 1944 | 745. |
+| 2. April 1944 bis 1. Juli 1944 | 746. |
+| 2. Juli 1944 bis 1. Oktober 1944 | 747. |
+| 2. Oktober 1944 bis 1. Jänner 1945 | 748. |
+| 2. Jänner 1945 bis 1. April 1945 | 749. |
+| 2. April 1945 bis 1. Juli 1945 | 750. |
+| 2. Juli 1945 bis 1. Oktober 1945 | 751. |
+| 2. Oktober 1945 bis 1. Jänner 1946 | 752. |
+| 2. Jänner 1946 bis 1. April 1946 | 753. |
+| 2. April 1946 bis 1. Juli 1946 | 754. |
+| 2. Juli 1946 bis 1. Oktober 1946 | 755. |
+| 2. Oktober 1946 bis 1. Jänner 1947 | 756. |
+| 2. Jänner 1947 bis 1. April 1947 | 757. |
+| 2. April 1947 bis 1. Juli 1947 | 758. |
+| 2. Juli 1947 bis 1. Oktober 1947 | 759. |
+| 2. Oktober 1947 bis 1. Jänner 1948 | 760. |
+| 2. Jänner 1948 bis 1. April 1948 | 761. |
+| 2. April 1948 bis 1. Juli 1948 | 762. |
+| 2. Juli 1948 bis 1. Oktober 1948 | 763. |
+| 2. Oktober 1948 bis 1. Jänner 1949 | 764. |
+| 2. Jänner 1949 bis 1. April 1949 | 765. |
+| 2. April 1949 bis 1. Juli 1949 | 766. |
+| 2. Juli 1949 bis 1. Oktober 1949 | 767. |
+| 2. Oktober 1949 bis 1. Jänner 1950 | 768. |
+| 2. Jänner 1950 bis 1. April 1950 | 769. |
+| 2. April 1950 bis 1. Juli 1950 | 770. |
+| 2. Juli 1950 bis 1. Oktober 1950 | 771. |
+| 2. Oktober 1950 bis 1. Jänner 1951 | 772. |
+| 2. Jänner 1951 bis 1. April 1951 | 773. |
+| 2. April 1951 bis 1. Juli 1951 | 774. |
+| 2. Juli 1951 bis 1. Oktober 1951 | 775. |
+| 2. Oktober 1951 bis 1. Jänner 1952 | 776. |
+| 2. Jänner 1952 bis 1. April 1952 | 777. |
+| 2. April 1952 bis 1. Juli 1952 | 778. |
+| 2. Juli 1952 bis 1. Oktober 1952 | 779. |
+| ab 2. Oktober 1952 | 780. |
 (2) Auf Richter, die bis spätestens 30. Juni 2000 einen Antrag nach § 87 gestellt haben und zu diesem Zeitpunkt bereits ihr 59. Lebensjahr vollendet haben, ist § 87 in der am 30. September 2000 geltenden Fassung weiterhin anzuwenden.
+
+## § 166f
+<!-- {"label":"§ 166f","id":"NOR40048472","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+Erholungsurlaub
+§ 166f. Ein bis zum 31. Dezember 2003 nicht verbrauchter Erholungsurlaub ist ab 1. Jänner 2005 derart in Stunden umzurechnen, dass jedem Tag des nicht verbrauchten Erholungsurlaubes acht Stunden entsprechen.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12116621","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -1962,7 +2014,7 @@ __________________________________________________
 
 Begünstigungen für ehemals politisch Verfolgte
 § 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 289,8 €.
+(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 295,2 €.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR40031358","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -1996,7 +2048,7 @@ Begünstigungen für ehemals politisch Verfolgte
 <!-- {"label":"§ 169a","id":"NOR40048475","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Dienstalterszulage der Richter der Gehaltsgruppen I bis III
-§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 318,8 €. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
+§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 324,7 €. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR40048476","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2005,18 +2057,18 @@ Leistungsstrukturzulage für bestimmte Richter der
 Gehaltsgruppen I und II
 § 170. (1) Eine Leistungsstrukturzulage gebührt im nachgenannten Ausmaß:
 1. den Richtern der Gehaltsgruppe I
-in der Gehaltsstufe 10 ............................. 97,2 €,
-in der Gehaltsstufe 11 ............................. 89,5 €,
-in der Gehaltsstufe 12 ............................. 81,7 €,
-in der Gehaltsstufe 13 ............................. 74,0 €,
-in der Gehaltsstufe 14 ............................. 66,2 €,
-in der Gehaltsstufe 15 ............................. 58,4 €,
-in der Gehaltsstufe 16 ............................. 50,5 €,
+in der Gehaltsstufe 10 ............................... 99,0 €,
+in der Gehaltsstufe 11 ............................... 91,2 €,
+in der Gehaltsstufe 12 ............................... 83,2 €,
+in der Gehaltsstufe 13 ............................... 75,4 €,
+in der Gehaltsstufe 14 ............................... 67,4 €,
+in der Gehaltsstufe 15 ............................... 59,5 €,
+in der Gehaltsstufe 16 ............................... 51,4 €,
 2. den Richtern der Gehaltsgruppe II
-in der Gehaltsstufe 13 ............................. 70,0 €,
-in der Gehaltsstufe 14 ............................. 62,3 €,
-in der Gehaltsstufe 15 ............................. 54,5 €,
-in der Gehaltsstufe 16 ............................. 46,7 €.
+in der Gehaltsstufe 13 ............................... 71,3 €,
+in der Gehaltsstufe 14 ............................... 63,5 €,
+in der Gehaltsstufe 15 ............................... 55,5 €,
+in der Gehaltsstufe 16 ............................... 47,6 €.
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
