@@ -30,10 +30,10 @@ language_status: "official"
 - 5. zur Abwehr einer von einer Sache drohenden Gefahr.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12059391","since":"1969-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR12067227","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 § 3. Dienstwaffen im Sinne dieses Bundesgesetzes sind
-- 1. Gummiknüppel,
+- 1. Gummiknüppel und andere Einsatzstöcke,
 - 2. Tränengas und andere reizauslösende Mittel, die lediglich eine kurzfristige Beeinträchtigung des Gesundheitszustandes herbeiführen,
 - 3. Wasserwerfer,
 - 4. Schußwaffen der in Kategorie I., Z 1 und 2 des Annexes I zum Staatsvertrag betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, angeführten Art,
