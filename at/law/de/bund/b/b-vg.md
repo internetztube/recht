@@ -1093,9 +1093,11 @@ Artikel 134. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, eine
 (6) Alle Mitglieder des Verwaltungsgerichtshofes sind berufsmäßig angestellte Richter. Die Bestimmungen des Artikels 87, Abs. (1) und (2), und des Artikels 88, Abs. (2), finden auf sie Anwendung. Am 31. Dezember des Jahres, in dem sie das 65. Lebensjahr vollenden, treten die Mitglieder des Verwaltungsgerichtshofes kraft Gesetzes in den dauernden Ruhestand.
 
 ## Art. 135
-<!-- {"label":"Art. 135","id":"NOR12003570","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
+<!-- {"label":"Art. 135","id":"NOR12006429","since":"1965-01-01","amended_by":"BGBl. Nr. 212/1964"} -->
 
-Artikel 135. (1) Der Verwaltungsgerichtshof erkennt in Senaten.
+Art. 135. (1) Der Verwaltungsgerichtshof erkennt in Senaten, die von der Vollversammlung aus den Mitgliedern des Gerichtshofes zu bilden sind.
+(2) Die Geschäfte sind durch die Vollversammlung auf die Senate für die durch Bundesgesetz bestimmte Zeit im voraus zu verteilen.
+(3) Eine nach dieser Einteilung einem Mitglied zufallende Sache darf diesem nur im Falle seiner Behinderung abgenommen werden.
 
 ## Art. 136
 <!-- {"label":"Art. 136","id":"NOR12006427","since":"1964-08-19","amended_by":"BGBl. Nr. 212/1964"} -->
