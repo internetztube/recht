@@ -242,7 +242,7 @@ Dauer des Lehrverhältnisses
 (3) Wenn ein Lehrverhältnis gemäß Abs. 2 lit. d endet und der Lehrberechtigte innerhalb von sechs Monaten nach Endigung des Lehrverhältnisses seine Tätigkeit wieder aufnimmt, ist das Lehrverhältnis fortzusetzen, wenn der Lehrling innerhalb von zwei Wochen nach Verständigung von der Wiederaufnahme der Tätigkeit durch den Lehrberechtigten oder sonst innerhalb von zwei Monaten nach Wiederaufnahme der Tätigkeit eine diesbezügliche schriftliche Erklärung abgibt. Die vier Monate übersteigende Zeit zwischen der Endigung des Lehrverhältnisses und seiner Fortsetzung ist auf die für den Lehrberuf festgesetzte Lehrzeit nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12071860","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
+<!-- {"label":"§ 15","id":"NOR12074660","since":"1987-01-01","amended_by":"BGBl. Nr. 617/1987"} -->
 
 Vorzeitige Auflösung des Lehrverhältnisses
 § 15. (1) Das Lehrverhältnis kann rechtswirksam nur bei Vorliegen einer der Voraussetzungen der Abs. 2 bis 5 vorzeitig aufgelöst werden. Die Auflösung bedarf ferner zur Rechtswirksamkeit der Schriftform und bei minderjährigen Lehrlingen in den Fällen der Abs. 2 und 4 überdies der Zustimmung des gesetzlichen Vertreters, jedoch keiner vormundschaftsbehördlichen Genehmigung.
@@ -713,6 +713,18 @@ in der zu diesem Zeitpunkt geltenden Fassung ihre Kraft.
 (Anm.: Z 3 Inkrafttretensbestimmungen des BG BGBl. Nr. 232/1978)
 - 4. Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem Zeitpunkt in Kraft gesetzt werden, in dem gemäß Z 3 die die betreffende Verordnungsermächtigung enthaltende Bestimmung in Kraft tritt.
 (Anm.: Z 5 Vollzugsklausel des BG BGBl. Nr. 232/1978)
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12160874","since":"1987-01-01"} -->
+
+**Artikel VIII**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: zu § 15 Abs. 5 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969)**
+(Anm.: Abs. 1 Inkrafttretensdatum der Novelle BGBl. Nr. 563/1986)
+(2) Verordnungen auf Grund der Artikel I bis VII können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit 1. Jänner 1987 in Kraft gesetzt werden.
+(Anm.: Abs. 3 Übergangsrecht zum Arbeitsverfassungsgesetz, zum Mutterschutzgesetz 1979 und zum Arbeitsplatz-Sicherungsgesetz)
+(Anm.: Abs. 4 bis 8 Übergangsrecht zum Arbeitsverfassungsgesetz)
+(Anm.: Abs. 9 Vollzugsklausel der Novelle BGBl. Nr. 563/1986)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12069385","since":"1970-01-01"} -->
