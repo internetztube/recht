@@ -143,13 +143,13 @@ Bestimmungen über die Gewerbeausübung
 (6) Gewerbetreibende, die zur Ausübung einer Konzession gemäß diesem Bundesgesetz berechtigt sind, müssen die beabsichtigte Einstellung der Gewerbeausübung oder deren beabsichtigtes Ruhen durch mehr als einen Monat der Bezirksverwaltungsbehörde vier Wochen vorher anzeigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12087567","since":"1996-03-08"} -->
+<!-- {"label":"§ 11","id":"NOR12092159","since":"1999-07-24","amended_by":"BGBl. I Nr. 135/1999"} -->
 
 Verkehr über die Grenze
 § 11. (1) Die gewerbsmäßige Beförderung von Personen mit Kraftfahrzeugen von Orten, die außerhalb des Bundesgebietes liegen, in das Bundesgebiet oder durch das Bundesgebiet hindurch, oder von innerhalb des Bundesgebietes liegenden Orten in das Ausland, ist außer den nach §§ 2 und 7 berechtigten Personen auch Unternehmern gestattet, die nach den im Staat des Standortes ihres Unternehmens geltenden gesetzlichen Vorschriften zur Beförderung von Personen befugt sind und eine Bewilligung des Bundesministers für öffentliche Wirtschaft und Verkehr für den Verkehr nach, durch oder aus Österreich erhalten haben; eine Bewilligung ist jedoch nicht erforderlich, wenn eine anderslautende Anordnung nach Abs. 5 ergangen ist.
 (2) Diese Bewilligung wird für Einzelfahrten oder auf Zeit erteilt. Die Bewilligung ist zu versagen, wenn (insbesondere auch im Hinblick auf die im Bundesgebiet bereits bestehenden Verkehrseinrichtungen) ein Bedürfnis für die beantragte Personenbeförderung nicht besteht.
-(3) Nachweise über die Erteilung der Bewilligung nach Abs. 1 sind bei jeder Personenbeförderung über die Grenze mitzuführen und den Grenzorganen auf Verlangen vorzuweisen.
-(4) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann nachgeordnete Behörden, insbesondere auch Bundespolizeibehörden, gegebenenfalls unter Beschränkung hinsichtlich Zahl oder Umfang der zu erteilenden Bewilligungen, ermächtigen, in seinem Namen und Auftrag die Bewilligungen nach Abs. 1 zu erteilen.
+(3) Nachweise über die Erteilung der Bewilligung nach Abs. 1 sind bei jeder Personenbeförderung über die Grenze mitzuführen und den Organen der Straßenaufsicht (§ 97 Abs. 1 der Straßenverkehrsordnung 1960, BGBl. Nr. 159, in der jeweiligen geltenden Fassung) und - soweit ihnen die Grenzkontrolle übertragen wurde - den Organen der Zollwache (§ 15 Zollrechts-Durchführungsgesetz, BGBl. Nr. 659/1994, in der jeweils geltenden Fassung) auf Verlangen vorzuweisen.
+(4) Der Bundesminister für Wissenschaft und Verkehr kann im Einvernehmen mit dem jeweils zuständigen Bundesminister nachgeordnete Behörden, insbesondere auch Bundespolizeibehörden, oder Zollstellen, gegebenenfalls unter Beschränkung hinsichtlich Zahl oder Umfang der zu erteilenden Bewilligungen, ermächtigen, in seinem Namen und Auftrag die Bewilligungen nach Abs. 1 auszugeben. Die Ermächtigung kann die Einhebung einer Gebühr zur Abdeckung des zusätzlichen Verwaltungsaufwandes umfassen.
 (5) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann anordnen, daß die gewerbsmäßige Beförderung von Personen nach, durch oder aus Österreich durch ausländische Unternehmer ohne die in Abs. 1 vorgeschriebene Bewilligung gestattet ist, wenn und insoweit der betreffende ausländische Staat in dieser Hinsicht Gegenseitigkeit einräumt oder wenn wirtschaftliche Interessen Österreichs dies rechtfertigen; die Aufnahme neuer Fahrgäste durch ausländische Unternehmen im Bundesgebiet bedarf aber jedenfalls der in Abs. 1 vorgeschriebenen Bewilligung.
 
 ## § 12
@@ -183,7 +183,7 @@ Besondere Ausübungsvorschriften
 (6) Die im Abs. 1 festgelegten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12087571","since":"1996-03-08"} -->
+<!-- {"label":"§ 15","id":"NOR12092160","since":"1999-07-24","amended_by":"BGBl. I Nr. 135/1999"} -->
 
 ABSCHNITT III
 Schlußbestimmungen
@@ -192,18 +192,24 @@ Strafbestimmungen
 - 1. die Zahl der Fahrzeuge ohne Genehmigung gemäß § 4 Abs. 2 vermehrt;
 - 2. § 7 zuwiderhandelt;
 - 3. § 10 zuwiderhandelt;
-- 4. eine Beförderung gemäß § 11 ohne die erforderliche Bewilligung durchführt;
+- 4. eine Beförderung gemäß § 11 ohne die erforderliche Bewilligung durchführt oder gegen Gebote oder Verbote der Verordnung (EWG) Nr. 684/92 zur Einführung gemeinsamer Regeln für den grenzüberschreitenden Personenverkehr mit Kraftomnibussen, ABl. Nr. L 74 vom 20. März 1992, S 1, in der Fassung der Verordnung (EG) Nr. 11/98, ABl. Nr. L 4 vom 8. Jänner 1998, S 1, oder der Verordnung (EG) Nr. 12/98 über die Bedingungen für die Zulassung von Verkehrsunternehmern zum Personenkraftverkehr innerhalb eines Mitgliedstaats, in dem sie nicht ansässig sind, ABl. Nr. L 4 vom 8. Jänner 1998, S 10, verstößt;
 - 5. die gemäß § 14 festgelegten Tarife nicht einhält;
 - 6. andere als die in Z 1 bis 5 genannten Gebote oder Verbote dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht einhält.
-(2) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 1, 2, 4 und 5 sowie bei Verwaltungsübertretungen gemäß Abs. 1 Z 3, wenn es sich um Zuwiderhandlungen gegen § 10 Abs. 2 handelt, hat die Geldstrafe mindestens 5 000 S zu betragen.
+(2) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 1, 2 und 5 sowie bei Verwaltungsübertretungen gemäß Abs. 1 Z 3, wenn es sich um Zuwiderhandlungen gegen § 10 Abs. 2 handelt, hat die Geldstrafe mindestens 5 000 S zu betragen. Bei Verwaltungsübertretungen gemäß Abs. 1 Z 4 hat die Geldstrafe mindestens 20 000 S zu betragen.
 (3) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 5 ist das gewährte unzulässige Entgelt für verfallen zu erklären.
 (4) Bei Verwaltungsübertretungen gemäß § 366 Abs. 1 Z 1 GewO 1994 hat die Geldstrafe mindestens 5 000 S zu betragen.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12092161","since":"1999-07-24","amended_by":"BGBl. I Nr. 135/1999"} -->
+
+Vorläufige Sicherheit
+§ 15a. Beim Verdacht einer Zuwiderhandlung gemäß § 15 Abs. 1 Z 4 kann im Sinne des § 37a VStG 1991 als vorläufige Sicherheit ein Betrag bis zu 20 000 S festgesetzt werden.
+
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12087572","since":"1996-03-08"} -->
+<!-- {"label":"§ 16","id":"NOR12092162","since":"1999-07-24","amended_by":"BGBl. I Nr. 135/1999"} -->
 
 Behörden
-§ 16. (1) Konzessionen für den Betrieb des Ausflugswagen-(Stadtrundfahrten)Gewerbes (§ 3 Abs. 1 Z 1) und des Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2) erteilt der Landeshauptmann.
+§ 16. (1) Der Landeshauptmann ist zuständig für die Erteilung der Konzessionen für den Betrieb des Ausflugswagen-(Stadtrundfahrten)Gewerbes (§ 3 Abs. 1 Z 1) und des Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2) sowie für die Ausstellung und Entziehung der diesen Konzessionen zuzuordnenden Gemeinschaftslizenzen gemäß Art. 3a der Verordnung (EWG) Nr. 684/92 zur Einführung gemeinsamer Regeln für den grenzüberschreitenden Personenverkehr mit Kraftomnibussen, ABl. Nr. L 74 vom 20. März 1992 S 1, in der Fassung der Verordnung (EG) Nr. 11/98, ABl. Nr. L 4 vom 8. Jänner 1998, S 1.
 (2) Konzessionen für den Betrieb des Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2), sofern die Gewerbeausübung auf den Betrieb mit Personenkraftwagen eingeschränkt wird, für das Platzfuhrwerks-Gewerbe (§ 3 Abs. 1 Z 3) und für das Gästewagen-Gewerbe (§ 3 Abs. 1 Z 4) sowie Bewilligungen zur vorübergehenden Ausübung des Mietwagen-Gewerbes (§ 7) erteilt die Bezirksverwaltungsbehörde.
 (3) § 335a GewO 1994 findet in Verfahren auf Grund dieses Bundesgesetzes keine Anwendung.
 (4) Auf Grund des Bescheides, mit dem eine Konzession erteilt wurde, hat die Bezirksverwaltungsbehörde einen Gewerbeschein auszufertigen, aus dem der Inhaber der Konzession, die genaue Bezeichnung des Gewerbes und des Standortes der Gewerbeausübung, gegebenenfalls eine Beschränkung auf Grund einer etwa erteilten Nachsicht vom Befähigungsnachweis oder andere Bedingungen, Beschränkungen oder Auflagen, und das Datum des Bescheides ersichtlich sind.
