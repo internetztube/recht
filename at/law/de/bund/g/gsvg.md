@@ -668,7 +668,7 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 (7) Die Bestimmung des § 146 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 10 ist nur in den Fällen anzuwenden, in denen die Wiederverehelichung nach dem 31. Mai 1981 erfolgt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161290","since":"1985-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161292","since":"1987-01-01","amended_by":"BGBl. Nr. 158/1987"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
@@ -680,13 +680,23 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 (3) Art. IV Abs. 3 der 8. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 591/1983, wird aufgehoben.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161286","since":"1983-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161295","since":"1987-01-01"} -->
 
 **Artikel IV**
 **Inkrafttreten**
 **(Anm.: aus BGBl. Nr. 648/1982, zu BGBl. Nr. 560/1978)**
 (1) Dieses Bundesgesetz tritt am 1. Jänner 1983 in Kraft.
 (2) Zur Vorbereitung der Durchführung kann schon vor dem 1. Jänner 1983 von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an eine Verordnung im Sinne des § 229 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 18 erlassen werden. Diese Verordnung tritt frühestens mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12161294","since":"1987-01-01"} -->
+
+**Artikel VI**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 564/1986, zu BGBl. Nr. 560/1978)**
+(Anm.: Abs. 1 betrifft eine andere Rechtsvorschrift)
+(2) Abweichend von den Bestimmungen des § 47 des Gewerblichen Sozialversicherungsgesetzes beträgt für das Jahr 1987 die Aufwertungszahl (§ 47 des Gewerblichen Sozialversicherungsgesetzes) 1,041.
+(Anm.: Abs. 3 betrifft eine andere Rechtsvorschrift)
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161268","since":"1979-01-01"} -->
