@@ -1181,14 +1181,14 @@ zu hören.
 (4) Die Aufnahme in eine Privatschule erfolgt durch einen Vertrag des bürgerlichen Rechts zwischen dem Schüler und dem Privatschulerhalter.
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG12004573","since":"1985-07-30"} -->
+<!-- {"label":"§ 88","id":"LBG40009623","since":"1993-01-01","amended_by":"LGBl. Nr. 19/1993"} -->
 
 **2. Abschnitt**
 **Allgemeine Voraussetzungen**
 **§ 88**
 **Schulerhalter**
 (1) Eine Privatschule zu führen ist berechtigt
-- a) jeder österreichische Staatsbürger, der voll handlungsfähig und in sittlicher und staatsbürgerlicher Hinsicht verläßlich ist;
+- a) jeder österreichische Staatsbürger oder Angehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, der voll handlungsfähig und in sittlicher und staatsbürgerlicher Hinsicht verläßlich ist;
 - b) jede Gebietskörperschaft, jede gesetzlich anerkannte Kirche oder Religionsgesellschaft und jede sonstige Körperschaft des öffentlichen Rechts;
 - c) jede sonstige juristische Person, deren vertretungsbefugte Organe die Voraussetzungen nach lit. a erfüllen.
 (2) Personen, die die österreichische Staatsbürgerschaft nicht besitzen, sowie juristische Personen, deren vertretungsbefugte Organe die österreichische Staatsbürgerschaft nicht besitzen, können Privatschulen führen, wenn sie oder ihre vertretungsbefugten Organe voll handlungsfähig, in sittlicher Hinsicht verläßlich und keine nachteiligen Auswirkungen auf das land- und forstwirtschaftliche Schulwesen zu erwarten sind. Durch Staatsverträge begründete Rechte werden hiedurch nicht berührt.
@@ -1196,18 +1196,17 @@ zu hören.
 (4) Der Schulerhalter hat jede Veränderung der Organisation der Privatschule sowie die Einstellung der Schulführung und die Auflassung der Schule der Schulbehörde unverzüglich anzuzeigen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"LBG12004574","since":"1985-07-30"} -->
+<!-- {"label":"§ 89","id":"LBG40009624","since":"1993-01-01","amended_by":"LGBl. Nr. 19/1993"} -->
 
 **§ 89**
 **Leiter und Lehrer**
 (1) Der Schulerhalter hat für die pädagogische und administrative Leitung der Privatschule einen Leiter zu bestellen, der
-- a) die österreichische Staatsbürgerschaft,
-- b) die Eignung zum Lehrer in sittlicher, staatsbürgerlicher und gesundheitlicher Hinsicht und
+- a) die Eignung zum Lehrer in sittlicher, staatsbürgerlicher und gesundheitlicher Hinsicht und
 - b) die Lehrbefähigung für die betreffende oder eine verwandte Schulart
 besitzt.
 (2) Die Schulbehörde hat vom Erfordernis des Abs. 1 lit. a Nachsicht zu erteilen, wenn ein Mangel an entsprechend lehrbefähigten Lehrern österreichischer Staatsbürgerschaft besteht oder die Verwendung sonst im Interesse der Schule gelegen ist.
 (3) Schulerhalter, die die im Abs. 1 lit. a bis c genannten Bedingungen erfüllen, können die Leitung der Privatschule auch selbst ausüben. Abs. 2 gilt auch für den Schulerhalter.
-(4) Der Schulerhalter darf an der Privatschule nur Lehrer verwenden, die die im Abs. 1 lit. a bis c genannten Bedingungen erfüllen.
+(4) Der Schulerhalter darf an der Privatschule nur Lehrer verwenden, die die im Abs. 1 lit. a und b genannten Bedingungen erfüllen.
 (5) Die Schulbehörde kann für Lehrer unter den Voraussetzungen des Abs. 2 von den Erfordernissen des Abs. 1 lit. a und c Nachsicht erteilen.
 (6) Der Schulerhalter hat der Schulbehörde
 - a) von der Bestellung des Leiters und der Lehrer,
