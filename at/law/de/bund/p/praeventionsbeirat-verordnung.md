@@ -30,13 +30,12 @@ language_status: "official"
 (2) Der Bundesminister für Inneres kann den Beirat mit seiner Beratung in anderen grundsätzlichen Fragen der Gewaltprävention betrauen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12015962","since":"1996-10-23"} -->
+<!-- {"label":"§ 3","id":"NOR12017171","since":"1999-03-06","amended_by":"BGBl. II Nr. 71/1999"} -->
 
-Zusammensetzung des Beirats, Bestellung und Abberufung
-seiner Mitglieder
-§ 3. (1) Dem Beirat gehören zehn Mitglieder an. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
+**Zusammensetzung des Beirats, Bestellung und Abberufung seiner Mitglieder**
+§ 3. (1) Dem Beirat gehören fünfzehn Mitglieder an. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (2) Der Bundesminister für Inneres hat die Mitglieder und Ersatzmitglieder des Beirates zu bestellen und abzuberufen. Er bestimmt aus dem Kreis der Mitglieder und Ersatzmitglieder den Vorsitzenden und dessen Vertreter.
-(3) Je ein Mitglied wird auf Vorschlag des Bundesministers für Justiz, des Bundesministers für Umwelt, Jugend und Familie und des für die Koordination der Angelegenheiten der Frauenpolitik zuständigen Bundesministers ernannt. Drei Mitglieder werden auf Vorschlag von Organisationen bestellt, deren vorwiegender Zweck der Schutz von Menschen vor Gewalt ist.
+(3) Für je ein Mitglied kommt dem Bundeskanzler, dem Bundesminister für Justiz, dem Bundesminister für Umwelt, Jugend und Familie und der Bundesministerin für Frauenangelegenheiten und Verbraucherschutz ein Vorschlagsrecht zu. Die Länder haben das Recht, für zwei Mitglieder einstimmig Vorschläge zu erstatten. Für vier Mitglieder haben Organisationen, zu deren wesentlichen Aufgaben der Schutz von Menschen vor Gewalt zählt, ein Vorschlagsrecht.
 (4) Die Tätigkeit der Mitglieder und Ersatzmitglieder des Beirates ist ehrenamtlich.
 
 ## § 4
@@ -46,12 +45,15 @@ seiner Mitglieder
 § 4. Zur Bewältigung der notwendigen administrativen Tätigkeiten stellt der Bundesminister für Inneres die erforderlichen personellen und Sachmittel zur Verfügung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12015964","since":"1996-10-23"} -->
+<!-- {"label":"§ 5","id":"NOR12017172","since":"1999-03-06","amended_by":"BGBl. II Nr. 71/1999"} -->
 
-Einberufung, Leitung und Ablauf der Sitzungen
+**Einberufung, Leitung und Ablauf der Sitzungen**
 § 5. (1) Der Vorsitzende beruft den Beirat zu Sitzungen ein; er hat den Beirat binnen eines Monats einzuberufen, wenn dies die Hälfte der Mitglieder verlangt.
 (2) Der Vorsitzende eröffnet und leitet die Sitzungen. Zu Beginn jeder Sitzung ist die Tagesordnung festzulegen.
-(3) Die Teilnehmer an den Sitzungen sind zur Amtsverschwiegenheit (Art. 20 Abs. 3 B-VG) verpflichtet.
+(3) Der Beirat kann beschließen,
+- 1. eine Arbeitsgruppe unter dem Vorsitz eines Mitgliedes des Beirates mit der Vorbereitung von Vorschlägen zu besonderen Fragen der Gewaltprävention zu beauftragen;
+- 2. zu den Beratungen des Beirates oder einer Arbeitsgruppe Sachverständige, die nicht Mitglieder des Beirates sind, beizuziehen.
+(4) Die Teilnehmer an den Sitzungen sind zur Amtsverschwiegenheit (Art. 20 Abs. 3 B-VG) verpflichtet.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12015965","since":"1996-10-23"} -->
