@@ -1133,7 +1133,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12115454","since":"1998-01-10","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12115496","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1177,6 +1177,7 @@ Strafbestimmungen
 (41) § 1 Abs. 1, 2 und 4, § 6 Abs. 1, § 12 Abs. 3 und 6, § 14 Abs. 8, § 15 Abs. 1 Z 1 lit. f und Abs. 2 Z 1, § 20 Abs. 2, § 21 Abs. 1 und 2, § 26, § 27, § 28, § 36 Abs. 1 und Abs. 3 lit. A, § 40a, § 41 Abs. 1, § 44 Abs. 1, § 46 Abs. 1 und 4 sowie § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
 (42) Die §§ 12 Abs. 7, 16 Abs. 1 und 2, 18 Abs. 5, 28, 33 Abs. 5, 36 Abs. 3 lit. A und Abs. 6, 36a Abs. 1 und Abs. 5, 43a und 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten mit 1. Jänner 1998 in Kraft. § 12 Abs. 3 lit. g und § 21a in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten mit 1. Jänner 1998 in Kraft und sind auf Zeiträume nach dem 31. Dezember 1997 anzuwenden. § 36 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 tritt mit 1. Jänner 1998 in Kraft und gilt für die Auszahlung von Notstandshilfe für Zeiträume nach dem 31. Dezember 1997.
 (43) § 18 Abs. 7 und Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/1997 tritt mit 1. Jänner 1998 in Kraft.
+(44) Die §§ 14 Abs. 4 lit. b, 15 Abs. 1 Z 1 lit. e und 16 Abs. 1 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR12115455","since":"1998-01-10","amended_by":"BGBl. I Nr. 6/1998"} -->
