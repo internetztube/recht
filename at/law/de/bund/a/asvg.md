@@ -1847,12 +1847,12 @@ sind aus den durchschnittlichen Beitragsgrundlagen für Arbeiter bzw. für Anges
 (11) Der Grenzbetrag beträgt 4 245 S für das Kalenderjahr 1991. Für jedes weitere Kalenderjahr ist der Grenzbetrag mit dem Produkt der Bruttosteigerungsfaktoren der durchschnittlichen Beitragsgrundlage (Abs. 3) für das Kalenderjahr 1992 bis zum Kalenderjahr, für das der Grenzbetrag gilt, zu vervielfachen und auf volle Schilling zu runden.
 
 ## § 108e
-<!-- {"label":"§ 108e","id":"NOR12093579","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 108e","id":"NOR12115867","since":"1997-02-15","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Beirat für die Renten- und Pensionsanpassung**
 § 108e. (1) Beim Bundesministerium für Arbeit und Soziales ist ein Beirat für die Renten- und Pensionsanpassung zu errichten.
 (2) Dem Beirat gehören als stimmberechtigte Mitglieder an:
-je ein Vertreter des Bundeskanzleramtes, des Bundesministeriums für Finanzen und des Bundesministeriums für Arbeit und Soziales;
+zwei Vertreter des Bundesministeriums für Finanzen und ein Vertreter des Bundesministeriums für Arbeit, Gesundheit und Soziales;
 je zwei Vertreter der Bundesarbeitskammer und der Wirtschaftskammer Österreich;
 ein Vertreter des Hauptverbandes;
 vier Vertreter des Österreichischen Gewerkschaftsbundes, davon ein Vertreter aus einer der Gewerkschaften des öffentlichen Dienstes;
