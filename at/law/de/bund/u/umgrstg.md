@@ -107,17 +107,17 @@ Die Z 1 bis 3 finden nur insoweit Anwendung, als das Besteuerungsrecht der Repub
 (3) Auf Umwandlungen sind die §§ 8 bis 11 anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12055747","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 8","id":"NOR40013745","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Übertragende Körperschaft**
 § 8. (1) Bei der Ermittlung des Gewinnes ist für das mit dem Umwandlungsstichtag endende Wirtschaftsjahr das Betriebsvermögen mit dem Wert anzusetzen, der sich nach den steuerrechtlichen Vorschriften über die Gewinnermittlung ergibt.
 (2) Abweichend von Abs. 1 kann
-- 1. bei Umwandlungen im Sinne des § 7 Abs. 1 Z 1 das ausländische Vermögen und
-- 2. bei Umwandlungen im Sinne des § 7 Abs. 1 Z 3 das Betriebsvermögen mit dem sich aus § 20 des Körperschaftsteuergesetzes 1988 ergebenden Wert angesetzt werden, wenn die Umwandlung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht, oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
+- 1. bei Umwandlungen im Sinne des § 7 Abs. 1 Z 1 und 2 das ausländische Vermögen und
+- 2. bei Umwandlungen im Sinne des § 7 Abs. 1 Z 3 das Betriebsvermögen und sonstige Vermögensteile mit dem sich aus § 20 des Körperschaftsteuergesetzes 1988 ergebenden Wert angesetzt werden, wenn die Umwandlung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht, oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
 (3) Das Einkommen ist so zu ermitteln, als ob der Vermögensübergang mit Ablauf des Umwandlungsstichtages erfolgt wäre.
 (4) Abs. 3 gilt nicht für Gewinnausschüttungen der übertragenden Körperschaft auf Grund von Beschlüssen nach dem Umwandlungsstichtag sowie für
-- - die Einlagenrückzahlung im Sinne des § 4 Abs. 12 des Einkommensteuergesetzes 1988 durch die übertragende Körperschaft und
-- - Einlagen im Sinne des § 8 Abs. 1 des Körperschaftsteuergesetzes 1988 in die übertragende Körperschaft
+- – die Einlagenrückzahlung im Sinne des § 4 Abs. 12 des Einkommensteuergesetzes 1988 durch die übertragende Körperschaft und
+- – Einlagen im Sinne des § 8 Abs. 1 des Körperschaftsteuergesetzes 1988 in die übertragende Körperschaft
 in der Zeit zwischen dem Umwandlungsstichtag und dem Tag des Umwandlungsbeschlusses.
 (5) Umwandlungsstichtag ist der Tag, zu dem die Schlußbilanz aufgestellt ist, die der Umwandlung zugrunde gelegt wird. Zum Umwandlungsstichtag ist weiters eine Umwandlungsbilanz aufzustellen, in der die nach Abs. 1 oder 2 steuerlich maßgebenden Buchwerte oder Werte und das sich daraus ergebende Umwandlungskapital unter Berücksichtigung nachträglicher Veränderungen im Sinne des Abs. 4 darzustellen sind.
 
@@ -379,7 +379,7 @@ erfolgt. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gil
 (3) Werden auf Grund einer Realteilung nach § 27 Erwerbsvorgänge nach § 1 Abs. 1 oder 2 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer vom Zweifachen des Einheitswertes zu berechnen, sofern diese Grundstücke nicht innerhalb der letzten drei Jahre Gegenstand eines nach diesem Bundesgesetz begünstigten Erwerbsvorganges waren.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12055767","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 32","id":"NOR40013746","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Artikel VI**
 **Spaltung**
@@ -387,7 +387,7 @@ erfolgt. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gil
 § 32. (1) Spaltungen im Sinne dieses Bundesgesetzes sind
 - 1. Auf- und Abspaltungen zur Neugründung oder zur Aufnahme auf Grund des Bundesgesetzes über die Spaltung von Kapitalgesellschaften, BGBl. Nr. 304/1996, und
 - 2. Spaltungen ausländischer Körperschaften im Ausland auf Grund vergleichbarer Vorschriften,
-wenn nur Vermögen im Sinne des § 12 Abs. 2 auf die neuen oder übernehmenden Körperschaften übertragen wird.
+wenn nur Vermögen im Sinne des § 12 Abs. 2 auf die neuen oder übernehmenden Körperschaften übertragen wird und soweit das Besteuerungsrecht der Republik Österreich hinsichtlich der stillen Reserven einschließlich eines allfälligen Firmenwertes beim Rechtsnachfolger nicht eingeschränkt wird.
 (2) Auf Spaltungen im Sinne des Abs. 1 sind die §§ 33 bis 38 anzuwenden.
 
 ## § 33
@@ -584,6 +584,17 @@ _____________________________________
 Das Umgründungssteuergesetz, BGBl. Nr. 699/ 1991, wird wie folgt geändert:
 (Anm.: Z 1 bis Z 28 betreffen die Änderungen des Umgründungssteuergesetzes)
 - 29. Die Z 1 bis 27 sind auf Umgründungen anzuwenden, denen ein Stichtag nach dem 30. Dezember 1993 zugrunde gelegt wird. Abweichend davon ist Z 26 auf Spaltungen auf Grund des Spaltungsgesetzes anzuwenden, wenn der Tag der Beschlußfassung nach dem 30. Juni 1993 liegt; dies gilt mit der Maßgabe, daß sich die Anwendung dieser Bestimmungen auch auf die Gewerbesteuer und die Vermögensteuer bezieht.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40013747","since":"2000-12-30"} -->
+
+**Artikel 9**
+**Änderung des Umgründungssteuergesetzes**
+**(Anm.: aus BGBl. I Nr. 142/2000, zur Anlage 1, BGBl. Nr. 699/1991)**
+Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 22/2000, wird wie folgt geändert:
+(Anm.: Z 1 Änderung des § 8)
+(Anm.: Z 2 Änderung des § 32)
+- 3. Der 3. Teil Z 4 lit. a tritt mit 31. Dezember 2000 außer Kraft. Der nach Abzug der auf die Jahre bis einschließlich 2000 entfallenden Fünfzehntel verbleibende Restbetrag eines Firmenwertes auf Grund einer Umgründung auf einen Stichtag vor dem 1. Jänner 1996 kann vom anspruchsberechtigten Steuerpflichtigen in den nach dem 31. Dezember 2000 endenden Wirtschaftsjahren mit je einem Dreißigstel des Firmenwertes geltend gemacht werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12057879","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
