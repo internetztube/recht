@@ -156,22 +156,6 @@ language_status: "official"
 **V. Aus dem Verhältnisse eines Staatsbürgers.**
 § 28. Den vollen Genuß der bürgerlichen Rechte erwirbt man durch die Staatsbürgerschaft. Die Staatsbürgerschaft in diesen Erbstaaten ist Kindern eines Oesterreichischen Staatsbürgers durch die Geburt eigen.
 
-## § 30
-<!-- {"label":"§ 30","id":"NOR12017720","since":"1812-01-01"} -->
-
-§ 30. Auch ohne Antretung eines Gewerbes oder Handwerkes, und vor verlaufenen zehn Jahren, kann die Einbürgerung bey den politischen Behörden angesucht, und von denselben, nachdem das Vermögen, die Erwerbfähigkeit und das sittliche Betragen des Ansuchenden beschaffen sind, verliehen werden.
-
-## § 31
-<!-- {"label":"§ 31","id":"NOR12017721","since":"1812-01-01"} -->
-
-§ 31. Durch die bloße Inhabung oder zeitliche Benützung eines Landgutes, Hauses oder Grundstückes; durch die Anlegung eines Handels, einer Fabrik, oder die Theilnahme an einem von beyden, ohne persönliche Ansässigkeit in einem Lande dieser Staaten, wird die Oesterreichische Staatsbürgerschaft nicht erworben.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR12017722","since":"1812-01-01"} -->
-
-wie sie verloren werde.
-§ 32. Der Verlust der Staatsbürgerschaft durch Auswanderung oder durch Verehelichung einer Staatsbürgerinn an einen Ausländer, wird durch die Auswanderungs-Gesetze bestimmt.
-
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12017723","since":"1812-01-01"} -->
 
