@@ -18,10 +18,10 @@ language_status: "official"
 § 1. Gewöhnliche Reisepässe werden nach dem Muster der Anlage A (Anm.: Anlage nicht darstellbar) ausgestellt; das Format wird mit 8,8 cm x 12,5 cm festgelegt. Die Farbe des Einbandes ist purpurrot, der Paß umfaßt 36 Seiten. Zwischen den Seiten 2 und 3 ist eine Plastikfolie angebracht, die nach dem Bedrucken der Seite 2 (Personaldaten und maschinenlesbare Zone) mit dieser verschweißt wird. Die maschinenlesbare Zone erstreckt sich mit einer Höhe von 2,1 cm entlang des unteren, 12,5 cm langen Randes der Seite 2.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12065438","since":"1996-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12065676","since":"1996-12-14","amended_by":"BGBl. Nr. 708/1996"} -->
 
-§ 2. Gewöhnliche Reisepässe für bestimmte Anlaßfälle (§ 4a Paßgesetz 1992) werden - solange vorrätig und längstens bis zum 31. Dezember 1996 - nach dem Muster der Anlage B (Anm.: Anlage nicht darstellbar), anschließend nach dem Muster der Anlage C (Anm.: Anlage nicht darstellbar) ausgestellt.
-Die Reisepässe nach Anlage C (Anm.: Anlage nicht darstellbar) entsprechen jenen der Anlage A (Anm.: Anlage nicht darstellbar), die Farbe des Einbandes ist jedoch grün und zwischen den Seiten 2 und 3 ist keine Plastikfolie angebracht.
+§ 2. (1) Gewöhnliche Reisepässe für bestimmte Anlaßfälle (§ 4a Paßgesetz 1992) werden - solange vorrätig und längstens bis zum 31. Dezember 1997 - nach dem Muster der Anlage B (Anm.: Anlage nicht darstellbar), anschließend nach dem Muster der Anlage C (Anm.: Anlage nicht darstellbar) ausgestellt.
+(2) Die Reisepässe nach Anlage C (Anm.: Anlage nicht darstellbar) entsprechen jenen der Anlage A (Anm.: Anlage nicht darstellbar), die Farbe des Einbandes ist jedoch grün und zwischen den Seiten 2 und 3 ist keine Plastikfolie angebracht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12065439","since":"1996-01-01"} -->
