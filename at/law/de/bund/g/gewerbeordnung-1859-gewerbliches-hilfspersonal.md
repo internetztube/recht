@@ -96,6 +96,22 @@ Hilfsarbeiter, deren Forderungen entgegen den Vorschriften der §§. 78, 78a und
 Forderungen für Gegenstände oder Waaren, welche ungeachtet des in den §§. 78, 78a und 78b enthaltenen Verbotes den Hilfsarbeitern creditirt wurden, können von Gewerbsinhabern und den ihnen gleichgestellten Personen weder eingeklagt, noch durch Anrechnung oder in anderer Weise geltend gemacht werden, ohne Unterschied, ob sie zwischen den Betheiligten unmittelbar entstanden sind oder mittelbar erworben wurden.
 Dagegen fallen dergleichen Forderungen den im §. 78d bezeichneten Anstalten für ihre gesetzlichen Zwecke zu.
 
+## § 82
+<!-- {"label":"§ 82","id":"NOR40042593","since":"1974-09-01","amended_by":"BGBl. Nr. 399/1974"} -->
+
+**§. 82.**
+**Auflösung des Arbeitsverhältnisses.**
+Vor Ablauf der ausdrücklich oder stillschweigend bedungenen Dauer des Arbeitsverhältnisses kann ein Hilfsarbeiter ohne Kündigung in folgenden Fällen sofort entlassen werden, wenn er:
+- a) bei Abschluß des Arbeitsvertrages den Gewerbsinhaber durch Vorzeigung falscher oder verfälschter Ausweiskarten oder Zeugnisse hintergangen oder ihn über das Bestehen eines anderen den Hilfsarbeiter gleichzeitig verpflichtenden Arbeitsverhältnisses in einen Irrthum versetzt hat;
+- b) zu der mit ihm vereinbarten Arbeit unfähig befunden wird;
+- c) der Trunksucht verfällt, und wiederholt fruchtlos verwarnt wurde;
+- d) sich eines Diebstahls, einer Veruntreuung oder einer sonstigen strafbaren Handlung schuldig macht, welche ihn des Vertrauens des Gewerbsinhabers unwürdig erscheinen läßt;
+- e) ein Geschäfts- oder Betriebsgeheimnis verräth oder ohne Einwilligung des Gewerbsinhabers ein der Verwendung beim Gewerbe abträgliches Nebengeschäft betreibt;
+- f) die Arbeit unbefugt verlassen hat oder beharrlich seine Pflichten vernachlässigt, oder die übrigen Hilfsarbeiter oder die Hausgenossen zum Ungehorsam, zur Auflehnung gegen den Gewerbsinhaber, zu unordentlichem Lebenswandel oder zu unsittlichen oder gesetzwidrigen Handlungen zu verleiten sucht;
+- g) sich einer groben Ehrenbeleidigung, Körperverletzung oder gefährlichen Drohung gegen den Gewerbsinhaber oder dessen Hausgenossen, oder gegen die übrigen Hilfsarbeiter schuldig macht, oder ungeachtet vorausgegangener Verwarnung mit Feuer und Licht unvorsichtig umgeht;
+- h) mit einer abschreckenden Krankheit behaftet ist, oder durch eigenes Verschulden arbeitsunfähig wird;
+- i) durch länger als vierzehn Tage gefänglich angehalten wird.
+
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40042594","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
 
