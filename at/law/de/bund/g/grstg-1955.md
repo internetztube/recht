@@ -123,6 +123,14 @@ diese Steuermeßzahl ermäßigt sich
   - b) bei Mietwohngrundstücken und bei gemischtgenutzten Grundstücken für die ersten angefangenen oder vollen 50.000 Schilling des Einheitswertes auf 1 vom Tausend, für die folgenden angefangenen oder vollen 50.000 Schilling des Einheitswertes auf 1.5 vom Tausend,
   - c) bei den übrigen Grundstücken für die ersten angefangenen oder vollen 50.000 Schilling des Einheitswertes auf 1 vom Tausend.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12042553","since":"1977-06-23","amended_by":"BGBl. Nr. 320/1977"} -->
+
+**§ 20. Hauptveranlagung.**
+(1) Die Steuermeßbeträge sind im Anschluß an die Hauptfeststellung der Einheitswerte (§ 20 des Bewertungsgesetzes 1955) allgemein festzusetzen (Hauptveranlagung).
+(2) Der Hauptveranlagung ist der Einheitswert zugrunde zu legen, der auf den Hauptfeststellungszeitpunkt (§ 20 Abs. 2 des Bewertungsgesetzes 1955) festgestellt worden ist. Entsprechendes gilt für die anderen im Einheitswertbescheid getroffenen Feststellungen.
+(3) Die im Anschluß an die Hauptfeststellung der Einheitswerte festzusetzenden Grundsteuermeßbeträge werden erst mit den im § 20 Abs. 3 erster Satz des Bewertungsgesetzes 1955 genannten Zeitpunkten wirksam. Bis zu diesen Zeitpunkten gilt die bisherige Veranlagung, soweit nicht die Voraussetzungen für die Durchführung von Fortschreibungsveranlagungen oder Nachveranlagungen gemäß §§ 21 und 22 des Grundsteuergesetzes 1955 gegeben sind; beim Vorliegen der erwähnten Voraussetzungen sind Fortschreibungsveranlagungen und Nachveranlagungen der Grundsteuermeßbeträge auch zu den Hauptfeststellungszeitpunkten gemäß Abs. 1 Z 1 durchzuführen.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12042555","since":"1956-01-01"} -->
 
@@ -212,3 +220,10 @@ Rechtsvorschriften.
 
 **§ 32. Vollziehung.**
 Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160426","since":"1977-06-23"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 320/1977, zu § 20 des Grundsteuergesetzes, BGBl. Nr. 149/1955)**
+Die Bestimmungen des Art. I sind erstmalig auf Feststellungs- und Veranlagungszeitpunkte oder Vorgänge anzuwenden, die nach dem 31. Dezember 1978 liegen oder eintreten.
