@@ -1921,6 +1921,11 @@ Schießvorschriften.
 § 287. (1) In Betrieben, in denen über Tag mit dem Auftreten unatembarer Gase oder Dämpfe gerechnet werden muß, sind Gasspür- und Wiederbelebungsgeräte in ausreichender Anzahl bereit zu halten.
 (2) Ist das Auftreten der in Abs. 1 genannten Gase oder Dämpfe in einem Ausmaß zu erwarten, daß zur Bergung gefährdeter Personen in solche Gase oder Dämpfe vorgedrungen werden müßte, sind außerdem Atemschutzgeräte in ausreichender Anzahl bereit zu halten und Personen in genügender Zahl für den Gebrauch und die Wartung dieser Geräte auszubilden (Gasschutzwehr). Für die Bewilligung von Ausnahmen ist die Berghauptmannschaft zuständig. In Betrieben mit eingerichtetem Grubenrettungsdienst kann dieser für die Aufgaben der Gasschutzwehr herangezogen werden.
 
+## § 288
+<!-- {"label":"§ 288","id":"NOR40008886","since":"1999-10-28"} -->
+
+§ 288. (Anm.: aufgehoben durch BGBl. II Nr. 412/1999)
+
 ## § 289
 <!-- {"label":"§ 289","id":"NOR40008887","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -2026,6 +2031,27 @@ Fernsprechverbindung.
 
 5. Lärmverhütung.
 § 314. Lärm von Maschinen und Geräten, der das Erkennen von Gefahren erschwert, ist möglichst zu verhindern.
+
+## § 326
+<!-- {"label":"§ 326","id":"NOR40008924","since":"1999-10-28","amended_by":"BGBl. II Nr. 412/1999"} -->
+
+**XVII. ARBEITER.**
+§ 326. (Anm.: aufgehoben durch BGBl. II Nr. 412/1999)
+
+## § 326a
+<!-- {"label":"§ 326a","id":"NOR40008925","since":"1999-10-28"} -->
+
+§ 326a. (Anm.: aufgehoben durch BGBl. II Nr. 412/1999)
+
+## § 326b
+<!-- {"label":"§ 326b","id":"NOR40008926","since":"1999-10-28"} -->
+
+§ 326b. (Anm.: aufgehoben durch BGBl. II Nr. 412/1999)
+
+## § 327
+<!-- {"label":"§ 327","id":"NOR40008927","since":"1999-10-28"} -->
+
+§ 327. (Anm.: aufgehoben durch BGBl. II Nr. 412/1999)
 
 ## § 328
 <!-- {"label":"§ 328","id":"NOR40008928","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
