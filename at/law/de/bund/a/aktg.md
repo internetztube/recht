@@ -2041,7 +2041,7 @@ Die Zulassung einer ausländischen Aktiengesellschaft zur Ausübung einer Erwerb
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 HGB sinngemäß, die §§ 268 bis 273 und 276 HGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR12027507","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 262","id":"NOR12035825","since":"1991-12-07","amended_by":"BGBl. Nr. 625/1991"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2050,6 +2050,7 @@ ERSTER ABSCHNITT
 (1) Dieses Bundesgesetz tritt am 1. Jänner 1966 nach Maßgabe der folgenden Bestimmungen in Kraft.
 (2) Soweit die Satzung einer Aktiengesellschaft den Bestimmungen dieses Bundesgesetzes nicht entspricht, ist die Anpassung der Satzung zu beschließen und bis zum 31. Dezember 1966 zum Firmenbuch einzureichen. Für den Beschluß genügt die einfache Mehrheit des bei der Beschlußfassung vertretenen Grundkapitals; § 145 Abs. 1 Satz 2 bleibt unberührt. Sofern gemäß § 1 Abs. 3 und § 19 des Schillingeröffnungsbilanzengesetzes, BGBl. Nr. 190/1954, für die Umstellung ein späterer Termin als der vorbezeichnete bestimmt ist, ist die Anpassung der Satzung binnen einem Monat nach diesem Termin zum Firmenbuch einzureichen.
 (3) Gesellschaften, die eine den Bestimmungen dieses Bundesgesetzes entsprechende Satzung nicht rechtzeitig eingereicht haben, ist eine Nachfrist von sechs Monaten mit der Androhung zu setzen, daß sie nach fruchtlosem Ablauf der Nachfrist aufgelöst werden. Die Auflösung darf nur wegen solcher Mängel erfolgen, die im Beschluß, mit dem die Nachfrist gesetzt wurde, bezeichnet worden sind. Aktiengesellschaften, deren zum Firmenbuch innerhalb der Nachfrist eingereichte Satzung nicht den Bestimmungen dieses Bundesgesetzes entspricht oder deren, wenn auch an dieses Bundesgesetz angepaßte Satzung nicht innerhalb der Nachfrist zum Firmenbuch eingereicht wird, sind vom Gericht von Amts wegen aufzulösen. Die Auflösung tritt mit dem Tag ihrer Eintragung in das Firmenbuch in Wirksamkeit.
+(4) § 174 Abs. 2 tritt am 31. Dezember 1991 außer Kraft.
 
 ## § 263
 <!-- {"label":"§ 263","id":"NOR12027508","since":"1966-01-01"} -->
