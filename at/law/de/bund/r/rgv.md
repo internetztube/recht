@@ -59,9 +59,9 @@ erwächst.
   - b) Lehrer
     - aa) der Verwendungsgruppe L 3 bis Gehaltsstufe 11,
     - bb) der Verwendungsgruppe L 2b 1 bis Gehaltsstufe 7,
-    - cc) der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 bis Gehaltsstufe 5,
+    - cc) der Verwendungsgruppe L 2a 1 bis Gehaltsstufe 5,
     - dd) der Verwendungsgruppe L 2a 2 bis Gehaltsstufe 4,
-ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
+ausgenommen die Leiter der Verwendungsgruppe L 2a 2,
   - c) Beamte des Exekutivdienstes
     - aa) der Verwendungsgruppe E 2c,
     - bb) der Verwendungsgruppen E 2a und E 2b bis Gehaltsstufe 12,
@@ -98,12 +98,12 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
   - d) Lehrer
     - aa) der Verwendungsgruppe L 3 ab der Gehaltsstufe 12,
     - bb) der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 8,
-    - cc) der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 ab der Gehaltsstufe 6,
+    - cc) der Verwendungsgruppe L 2a 1 ab der Gehaltsstufe 6,
     - dd) der Verwendungsgruppe L 2a 2 ab der Gehaltsstufe 5,
     - ee) der Verwendungsgruppe L 1 bis Gehaltsstufe 12,
     - ff) der Verwendungsgruppe L PA bis Gehaltsstufe 11,
   - e) Leiter
-    - aa) der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 bis Gehaltsstufe 13,
+    - aa) der Verwendungsgruppe L 2a 1 bis Gehaltsstufe 13,
     - bb) der Verwendungsgruppe L 2a 2 bis Gehaltsstufe 10,
   - f) Beamte des Schulaufsichtsdienstes der VerwendungsgruppeS 2 bis Gehaltsstufe 2,
   - g) Beamte des Exekutivdienstes
@@ -154,7 +154,7 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - aa) der Verwendungsgruppe L 1 ab der Gehaltsstufe 13
     - bb) der Verwendungsgruppe L PA ab der Gehaltsstufe 12,
   - e) Leiter
-    - aa) der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 1 ab der Gehaltsstufe 14,
+    - aa) der Verwendungsgruppe L 2a 1 ab der Gehaltsstufe 14,
     - bb) der Verwendungsgruppe L 2a 2 ab der Gehaltsstufe 11,
     - cc) der Verwendungsgruppe L 1 bis Gehaltsstufe 17,
     - dd) der Verwendungsgruppe L PA bis Gehaltsstufe 14,
