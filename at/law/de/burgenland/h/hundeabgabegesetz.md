@@ -23,25 +23,25 @@ language_status: "official"
 (4) Die Gemeinde hat ihre in diesem Gesetz geregelten Aufgaben mit Ausnahme der Durchführung des Verwaltungsstrafverfahrens im eigenen Wirkungsbereich zu besorgen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40010224","since":"1969-12-31","amended_by":"LGBl. Nr. 41/1969"} -->
+<!-- {"label":"§ 2","id":"LBG40010225","since":"1983-01-01","amended_by":"LGBl. Nr. 11/1982"} -->
 
 **§ 2**
 **Höhe der Abgabe**
-(1) Die Höhe der Abgabe setzt der Gemeinderat fest; sie darf für Nutzhunde nicht weniger als S 20,- und nicht mehr als S 40,-, für andere Hunde nicht weniger als S 40,- im Jahr betragen.
+(1) Die Höhe der Abgabe setzt der Gemeinderat fest; sie darf für Nutzhunde nicht weniger als S 100,- und nicht mehr als S 200,-, für andere Hunde nicht weniger als S 200,- im Jahr betragen.
 (2) Nutzhunde sind insbesondere Diensthunde des beeideten Jagdpersonals, der bestätigten Jagdaufseher, der beeideten Waldaufseher und Feldhüter, sowie Hunde, die in Ausübung eines anderen Berufes oder Erwerbs gehalten werden.
 (3) In einem Hause, in dem von mehreren Inwohnern Hunde zu Wachzwecken gehalten werden, kommt nur dem Besitzer eines, und zwar des vom Hauseigentümer oder dessen Stellvertreter hiefür bezeichneten Hundes die Begünstigung als Wachhund zu.
 (4) Im Gemeinderatsbeschluß über die Hundeabgabe kann festgesetzt werden, daß sich die Abgabe für einen Hund, der in einem wenigstens einen halben Kilometer vom geschlossenen Ortsgebiet entfernten Anwesen zu Wachtzwecken gehalten wird, auf die Hälfte ermäßigt.
 (5) In der Abgabe ist der Betrag für die Hundemarke nicht enthalten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40010226","since":"1969-12-31","amended_by":"LGBl. Nr. 41/1969"} -->
+<!-- {"label":"§ 3","id":"LBG40010227","since":"1983-01-01","amended_by":"LGBl. Nr. 11/1982"} -->
 
 **§ 3**
 **Befreiungen**
 Der Hundeabgabe unterliegen unbeschadet der Vorschriften des § 1 Abs. 2 nicht:
 - 1. Hunde unter 6 Wochen,
 - 2. Hunde, die nachweislich zur Führung Blinder und zum Schutz hilfloser Personen (Invalider) verwendet werden,
-- 3. Diensthunde der Polizei, Gendarmerie, Zollwache.
+- 3. Diensthunde der Polizei, Gendarmerie, Zollwache und des Bundesheeres.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12000347","since":"1950-06-21"} -->
@@ -72,12 +72,11 @@ Der Hundeabgabe unterliegen unbeschadet der Vorschriften des § 1 Abs. 2 nicht:
 (2) Ebenso muß binnen 2 Wochen jeder Hund, der abgeschafft worden, abhanden gekommen oder eingegangen ist, beim Gemeindeamt (Magistrat) abgemeldet werden. Im Falle der Veräußerung ist Name und Wohnung des Erwerbers anzugeben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12000350","since":"1950-06-21"} -->
+<!-- {"label":"§ 7","id":"LBG40010228","since":"1983-01-01","amended_by":"LGBl. Nr. 11/1982"} -->
 
 **§ 7**
 **Hundestandsverzeichnis**
-(1) Die Gemeinden sind verpflichtet, alle im Gemeindegebiet gehaltenen Hunde in dem für die veterinärpolizeiliche Überwachung des Hundebestandes vorgeschriebenen Hundestandsverzeichnis zu vermerken.
-(2) Der Gemeinderat kann von Zeit zu Zeit die Vorführung sämtlicher Hunde zur veterinärpolizeilichen Besichtigung und Ergänzung des Hundestandsverzeichnisses anordnen.
+Die Gemeinden sind verpflichtet, alle im Gemeindegebiet gehaltenen Hunde in einem Hundestandsverzeichnis zu vermerken. Zum Zwecke der Ergänzung dieses Hundestandsverzeichnisses kann durch Verordnung des Gemeinderates die Vorführung sämtlicher Hunde angeordnet werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12000351","since":"1950-06-21"} -->
@@ -88,11 +87,11 @@ Der Hundeabgabe unterliegen unbeschadet der Vorschriften des § 1 Abs. 2 nicht:
 (2) Bei Durchführung der Hundebestandsaufnahme sind die Grundstückseigentümer und ihre Stellvertreter sowie die Haushaltsvorstände (Betriebsinhaber) und deren Stellvertreter zur wahrheitsgemäßen Ausfüllung der Nachweisungen über die Hunde innerhalb der vorgeschriebenen Frist verpflichtet. Durch diese Eintragung wird die Verpflichtung zur ordnungsgemäßen An- und Abmeldung (§ 6) nicht berührt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12000352","since":"1950-06-21"} -->
+<!-- {"label":"§ 9","id":"LBG40010229","since":"1983-01-01","amended_by":"LGBl. Nr. 11/1982"} -->
 
 **§ 9**
 **Hundemarken**
-(1) Die vom Amt der Landesregierung aus veterinärpolizeilichen Gründen angeordnete Kennzeichnung aller über 6 Wochen alten Hunde mit Hundemarken gilt zugleich auch für die Kennzeichnung und Evidenzhaltung der Hunde, für die eine Abgabe nach den Bestimmungen dieses Gesetzes zu entrichten ist. Bei Verlust oder der Marke wird dem Hundehalter auf seinen Antrag gegen Ersatz der Anschaffungskosten eine Ersatzmarke ausgefolgt.
+(1) Für jeden Hund, für den nach den Bestimmungen dieses Gesetzes eine Abgabe zu entrichten ist, ist dem Hundehalter jährlich von der Gemeinde eine Hundemarke gegen Ersatz der Anschaffungskosten auszufolgen. Bei Verlust oder der Marke wird dem Hundehalter auf seinen Antrag gegen Ersatz der Anschaffungskosten eine Ersatzmarke ausgefolgt.
 (2) Die Hunde müssen diese Hundemarken an einem nicht abstreifbaren Halsband oder Brustgeschirr in- und außerhalb des Hauses oder Hofes tragen. Hundemarken, deren Geltungsdauer abgelaufen ist, oder andere den amtlichen Hundemarken ähnliche Marken dürfen den Hunden nicht angelegt werden. Bis zur Ausgabe der neuen Marken hat der Hund die alte Marke zu tragen.
 (3) Hunde, die auf der Straße, in nicht abschließbaren Höfen oder anderen öffentlich zugänglichen Orten ohne giltige Hundemarke angetroffen werden, können durch Beauftragte der Gemeinde eingefangen werden. Meldet sich der Halter des Hundes auf öffentliche Bekanntmachung nicht innerhalb einer Woche, oder unterläßt er es, den Hund durch Zahlung einer vom Gemeinderat festzusetzenden Fanggebühr, einer Unkostenvergütung für die Aufbewahrung des Hundes und der etwa rückständigen Hundeabgaben auszulösen, so kann die Gemeinde über den Hund frei verfügen.
 
