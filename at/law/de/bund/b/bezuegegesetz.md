@@ -94,7 +94,7 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 § 11. Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12015406","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12015539","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
 
 § 12. (1) Die obersten Organe haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
 (2) Der monatliche Pensionsbeitrag beträgt für
@@ -232,7 +232,7 @@ auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Fu
 (3) Die Abs. 1 und 2 finden auf Dienstreisen insoweit keine Anwendung, als ihre Kosten vom Bund unmittelbar getragen werden (Staatsreisen).
 
 ## Art. 3 § 19a
-<!-- {"label":"Art. 3 § 19a","id":"NOR12015313","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 3 § 19a","id":"NOR12015540","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
 
 § 19a. (1) Für die Zeit vom 1. Jänner 1995 bis zum 31. Dezember 1995 erhöhen sich
 - 1. der nach § 12 Abs. 2 für Mitglieder des Nationalrates und des Bundesrates und der nach § 23g Abs. 2 für Mitglieder des Europäischen Parlaments vorgesehene Pensionsbeitrag von 13% auf 18,49%,
@@ -294,7 +294,7 @@ auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Fu
 § 23f. Auf die Ermittlung der Höhe der Sonderzahlung ist § 3 Abs. 3 des Gehaltsgesetzes 1956 anzuwenden.
 
 ## Art. 3 § 23g
-<!-- {"label":"Art. 3 § 23g","id":"NOR12015411","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 3 § 23g","id":"NOR12015541","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
 
 § 23g. (1) Die Mitglieder des Europäischen Parlaments haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
 (2) Der monatliche Pensionsbeitrag für die Mitglieder des
@@ -367,10 +367,17 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (3) Der Ruhebezug darf die Bemessungsgrundlage nach Abs. 1 nicht übersteigen.
 
 ## Art. 4 § 27
-<!-- {"label":"Art. 4 § 27","id":"NOR12007574","since":"1972-07-01"} -->
+<!-- {"label":"Art. 4 § 27","id":"NOR12015324","since":"1996-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
-§ 27. (1) Der Ruhebezug gebührt dem Mitglied des Nationalrates oder des Bundesrates von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 55. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
+§ 27. (1) Der Ruhebezug gebührt dem Mitglied des Nationalrates oder des Bundesrates von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 60. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
+(3) An die Stelle der im Abs. 1 angeführten Vollendung des 60. Lebensjahres tritt für Mitglieder des Nationalrates oder des Bundesrates, die
+- 1. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von mindestens zehn Jahren aufweisen, die Vollendung des 55. Lebensjahres,
+- 2. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von weniger als zehn Jahren aufweisen, bei Ausscheiden aus ihrer Funktion
+  - a) in der Zeit bis zum Ablauf des 31. Dezember 1996 die Vollendung des 56. Lebensjahres,
+  - b) im Jahre 1997 die Vollendung des 57. Lebensjahres,
+  - c) im Jahre 1998 die Vollendung des 58. Lebensjahres,
+  - d) im Jahre 1999 die Vollendung des 59. Lebensjahres.
 
 ## Art. 4 § 28
 <!-- {"label":"Art. 4 § 28","id":"NOR12015082","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -492,10 +499,17 @@ Artikel VI
 so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis l genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
 
 ## Art. 6 § 39
-<!-- {"label":"Art. 6 § 39","id":"NOR12007587","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+<!-- {"label":"Art. 6 § 39","id":"NOR12015329","since":"1996-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
-§ 39. (1) Der Ruhebezug gebührt dem obersten Organ im Sinne des § 35 Abs. 1 von dem dem Ausscheiden aus der Funktion, frühestens jedoch vor dem der Vollendung des 55. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
+§ 39. (1) Der Ruhebezug gebührt dem obersten Organ im Sinne des § 35 Abs. 1 von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 60. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
+(3) An die Stelle der im Abs. 1 angeführten Vollendung des 60. Lebensjahres tritt für die im § 35 Abs. 1 genannten obersten Organe, die
+- 1. am 1. Jänner 1996 eine Funktionsdauer von mindestens vier Jahren aufweisen, die Vollendung des 55. Lebensjahres,
+- 2. am 1. Jänner 1996 eine Funktionsdauer von weniger als vier Jahren aufweisen, bei Ausscheiden aus ihrer Funktion
+  - a) in der Zeit bis zum Ablauf des 31. Dezember 1996 die Vollendung des 56. Lebensjahres,
+  - b) im Jahre 1997 die Vollendung des 57. Lebensjahres,
+  - c) im Jahre 1998 die Vollendung des 58. Lebensjahres,
+  - d) im Jahre 1999 die Vollendung des 59. Lebensjahres.
 
 ## Art. 6 § 40
 <!-- {"label":"Art. 6 § 40","id":"NOR12007588","since":"1972-07-01"} -->
@@ -562,7 +576,7 @@ der Bemessungsgrundlage.
 (3) Der Ruhebezug darf die Bemessungsgrundlage nach Abs. 1 nicht übersteigen.
 
 ## Art. 6 § 44d
-<!-- {"label":"Art. 6 § 44d","id":"NOR12015334","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 6 § 44d","id":"NOR12015335","since":"1996-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
 
 § 44d. (1) (Anm.: tritt mit 1. 1. 1996 in Kraft)
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug ab dem der Einbringung des Antrages folgenden Monatsersten.
@@ -621,7 +635,7 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Europäischen Parlaments, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Europäischen Parlaments nur dann bei der Ermittlung des Ruhe(Versorgungs)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 6 § 44m
-<!-- {"label":"Art. 6 § 44m","id":"NOR12015344","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 6 § 44m","id":"NOR12015542","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
 
 Artikel VIb
 § 44m. Die Bestimmungen über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages gemäß den §§ 13a bis 13d des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
