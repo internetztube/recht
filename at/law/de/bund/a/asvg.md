@@ -296,6 +296,21 @@ language_status: "official"
 **Leistungszuständigkeit der Versicherungsträger.**
 § 246. Die Feststellung und Gewährung der Leistung obliegt dem Versicherungsträger des Zweiges der Pensionsversicherung, dem der Versicherte nach § 245 leistungszugehörig ist (leistungszuständiger Versicherungsträger). Bei Leistungszugehörigkeit zur Pensionsversicherung der Arbeiter ist, wenn in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate bei mehreren Trägern dieses Zweiges erworben worden sind, der leistungszuständige Versicherungsträger unter entsprechender Anwendung des § 245 zu bestimmen.
 
+## § 264a
+<!-- {"label":"§ 264a","id":"NOR12093781","since":"1970-07-01"} -->
+
+**Zuschlag zur Witwen (Witwer)pension**
+§ 264a. (1) Zur Witwen(Witwer)pension gebührt ein Zuschlag in der Höhe von 10 v. H. der Witwen(Witwer)pension nach § 264. Der Zuschlag gilt, soweit nichts anderes bestimmt ist, als Bestandteil der Pension.
+(2) Der Zuschlag nach Abs. 1 vermindert sich um sonstige Einkünfte im Sinne des Abs. 3, soweit diese im Monat das Doppelte des Betrages übersteigen, um den sich jeweils der Richtsatz nach § 292 Abs. 3 lit. a für die Ehegattin (den erwerbsunfähigen Ehegatten) erhöht.
+(3) Als sonstige Einkünfte gelten alle Bezüge der (des) Pensionsberechtigten in Geld oder Geldeswert, insbesondere derartige Bezüge aus einem gegenwärtigen oder früheren Dienstverhältnis oder aus Unterhalts- oder Renten(Pensions)ansprüchen öffentlicher oder privater Art, nach Abzug des zur Erzielung dieser Einkünfte notwendigen Aufwandes und abzüglich der nach § 292a Abs. 1 lit. b auf Grund von gesetzlichen Unterhaltsverpflichtungen zu berücksichtigenden Beträge. Bei der Feststellung der sonstigen Einkünfte bleiben außer Betracht:
+- a) die Ausgleichszulagen nach § 294;
+- b) die Wohnungsbeihilfen nach dem Bundesgesetz vom 21. September 1951, BGBl. Nr. 229, die Wohnbeihilfen nach dem Wohnbauförderungsgesetz 1968, BGBl. Nr. 280/1967, und von den Ländern oder Gemeinden zur Erleichterung der Tragung des Mietzinsaufwandes gewährte Beihilfen;
+- c) die Beihilfen nach den besonderen Vorschriften über den Familienlastenausgleich;
+- d) die Kinderzuschüsse und die Renten(Pensions)sonderzahlungen aus der Sozialversicherung sowie einmalige Geldleistungen;
+- e) Einkünfte, die wegen des besonderen körperlichen Zustandes der (des) Pensionsberechtigten gewährt werden (Hilflosenzuschüsse, Blindenzulagen und dergleichen);
+- f) zwei Drittel der nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, und dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, gewährten Grund- und Elternrenten, zwei Neuntel der nach dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, gewährten Beschädigten- und Witwenrenten sowie zwei Drittel der Elternrenten einschließlich einer allfälligen Zusatzrente (§§ 23 Abs. 3, 33 Abs. 1 bzw. 44 Abs. 1 und 45 Heeresversorgungsgesetz);
+- g) Hinterbliebenenleistungen, die auf Grund zwischenstaatlicher Verträge über Soziale Sicherheit gewährt werden.
+
 ## § 278
 <!-- {"label":"§ 278","id":"NOR12093800","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
@@ -971,6 +986,13 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (5) Die Höhe des Hilflosenzuschusses zu Renten aus der Pensionsversicherung bestimmt sich nach dem gemäß Abs. 2 jeweils gebührenden Rentenbetrag.
 (6) Auf Grund der Neubemessung beziehungsweise Neuberechnung der Renten aus der Pensionsversicherung gemäß den §§ 522f und 522g sowie der Neubemessung von Renten aus der Unfallversicherung gemäß § 522h ist eine Neufeststellung der Ausgleichszulage im Sinne des § 296 nicht vorzunehmen. Die sich gemäß Abs. 2 und § 522h ergebenden Mehrbeträge vermindern jedoch eine zu der Rente aus der Pensionsversicherung gebührende Ausgleichszulage.
 
+## § 522l
+<!-- {"label":"§ 522l","id":"NOR12094137","since":"1970-07-01","amended_by":"BGBl. Nr. 446/1969"} -->
+
+**Witwenpension aus der Pensionsversicherung bei Eintritt des Versicherungsfalles vor dem 1. Mai 1942 und Nichterfüllung der Wartezeit**
+§ 522l. (1) Anspruch auf Witwenpension aus der Pensionsversicherung hat auch die Witwe, deren Ehegatte vor dem 1. Mai 1942 infolge eines Arbeitsunfalles (einer Berufskrankheit), der (die) aus der Unfallversicherung entschädigt wird, gestorben ist und die nicht schon nach den bisher in Geltung gestandenen Bestimmungen Anspruch auf Witwenpension hat, wenn unmittelbar vor dem Eintritt des Versicherungsfalles in der Unfallversicherung Beitragszeiten im Sinne des § 226 Abs. 1 oder Ersatzzeiten im Sinne des § 229 nachgewiesen sind; die Wartezeit gilt als erfüllt.
+(2) § 522k Abs. 2 und 3 gelten entsprechend.
+
 ## § 525
 <!-- {"label":"§ 525","id":"NOR12094140","since":"1956-01-01"} -->
 
@@ -1069,18 +1091,18 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (7) Die Neubemessung nach Abs. 1 und 2 ist von Amts wegen vorzunehmen. Auf Grund der Neubemessung ist eine Neufeststellung der Ausgleichszulage im Sinne des § 296 des Allgemeinen Sozialversicherungsgesetzes nicht vorzunehmen. Die sich bei der Neubemessung ergebenden Mehrbeträge vermindern jedoch eine zu der Pension gebührende Ausgleichszulage. Über die Neubemessung ist ein schriftlicher Bescheid nur zu erteilen, wenn der Berechtigte dies bis 31. Dezember 1970 verlangt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161026","since":"1969-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161028","since":"1970-07-01"} -->
 
 **Artikel III**
-**Wirksamkeitsbeginn**
-**(Anm.: aus BGBl. Nr. 17/1969, zu BGBl. Nr. 189/1955)**
-(1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, am 1. Jänner 1969 in Kraft.
-(2) Es treten in Kraft
-- a) rückwirkend mit dem 1. Jänner 1962 die Bestimmung des Art. II Abs. 17;
-- b) rückwirkend mit dem 1. Mai 1965 die Bestimmungen des Art. I Z. 20;
-- c) mit dem Beginn der Beitragsperiode Jänner 1969 die Bestimmungen des Art. I Z. 8;
-- d) mit dem 1. März 1969 die Bestimmungen des Art. I Z. 36 bis 40, 43 bis 45 und Art. II Abs. 15.
-(3) § 76a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 12 tritt am 1. Jänner 1969 mit der Maßgabe in Kraft, daß seine Bestimmungen auch für Fälle gelten, in denen die Weiterversicherung vor dem 1. Jänner 1969 begonnen wurde.
+**Übergangs- und Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 446/1969, zu BGBl. Nr. 189/1955)**
+(1) Die Bestimmungen des § 251a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 6 dieses Bundesgesetzes gelten nur für Leistungen, bei denen der Stichtag nach dem 31. Dezember 1970 liegt. Sie gelten nicht für Leistungen aus dem Versicherungsfall des Todes, wenn der Stichtag zwar nach dem 31. Dezember 1970 liegt, aber im Zeitpunkt des Todes ein Anspruch auf eine Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder des Alters aus der Zeit vor dem 1. Jänner 1971 bestand oder ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1971 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tod anerkannt wurde.
+(2) Die Bestimmungen der §§ 264a, 266 und 267 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 7 bis 9 dieses Bundesgesetzes sind von Amts wegen auch auf Leistungsansprüche anzuwenden, die am 30. Juni 1970 bereits bestehen.
+(3) Der mit Wirksamkeit vom 1. Jänner 1971 vorzunehmenden Anpassung nach § 292 Abs. 4 und § 522k Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, sind die in Art. I Z. 10 lit. b bzw. Z. 16 angeführten Beträge zugrunde zu legen.
+(4) Die auf Grund der Bestimmungen des Art. I Z. 10 dieses Bundesgesetzes gebührende Ausgleichszulage ist von Amts wegen festzustellen.
+(5) Im Jahre 1970 beträgt der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) 25 Millionen Schilling; dieser Betrag ist in zwei gleichen Teilbeträgen am 1. April und am 1. Oktober 1970 dem Hauptverband der österreichischen Sozialversicherungsträger zu überweisen.
+(6) Die sich aus § 522 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 15 lit. a dieses Bundesgesetzes ergebenden Leistungsansprüche gebühren ab 1. Juli 1970.
+(7) Die Witwenpension nach § 522l Allgemeines Sozialversicherungsgesetz in der Fassung des Art. I Z. 17 dieses Bundesgesetzes gebührt ab 1. Juli 1970, wenn der Antrag bis 31. Dezember 1970 gestellt wird. Wird der Antrag später gestellt, gebührt die Pension ab dem der Antragstellung folgenden Monatsersten.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161022","since":"1968-01-01"} -->
