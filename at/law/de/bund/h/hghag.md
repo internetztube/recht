@@ -222,10 +222,10 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (2) Ein Dienstgeber, gegen den ein Verbot im Sinne des Abs. 1 erlassen wird, ist verpflichtet, ein bestehendes Dienstverhältnis mit einem minderjährigen Dienstnehmer sofort zu lösen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12094877","since":"1962-09-01"} -->
+<!-- {"label":"§ 23","id":"NOR40022534","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen.**
-§ 23. Dienstgeber, die den Vorschriften des § 2 Abs. 1, des § 4, des § 5 Abs. 1, 3 und 4, des § 6 Abs. 1 und 2, des § 7 Abs. 1 sowie der §§ 8 und 22 zuwiderhandeln, werden, sofern die Tat nach anderen Vorschriften nicht einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Falle einer Zuwiderhandlung gegen die Vorschrift des § 22 mit einer Geldstrafe bis zu 4000 S oder mit Arrest bis zu 2 Monaten, wobei auch der Versuch strafbar ist und beide Strafen auch nebeneinander verhängt werden können, in allen übrigen Fällen mit einer Geldstrafe bis zu 3000 S oder mit Arrest bis zu 3 Wochen bestraft.
+§ 23. Dienstgeber, die den Vorschriften des § 2 Abs. 1, des § 4, des § 5 Abs. 1, 3 und 4, des § 6 Abs. 1 und 2, des § 7 Abs. 1 sowie der §§ 8 und 22 zuwiderhandeln, werden, sofern die Tat nach anderen Vorschriften nicht einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Falle einer Zuwiderhandlung gegen die Vorschrift des § 22 mit einer Geldstrafe bis zu 290 Euro, wobei auch der Versuch strafbar ist, in allen übrigen Fällen mit einer Geldstrafe bis zu 218 Euro bestraft.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12094879","since":"1962-09-01"} -->
