@@ -127,6 +127,15 @@ Anfall und Einstellung des Entgeltes
 (4) Gebührt das Monatsentgelt nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe des Monatsentgeltes, so entfällt auf jeden Kalendertag ein Dreißigstel des entsprechenden Monatsentgeltes.
 (5) Die Bestimmungen der Abs. 1 bis 4 sind auf die Haushaltszulage sinngemäß anzuwenden.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR12097670","since":"1976-01-01","amended_by":"BGBl. Nr. 397/1975"} -->
+
+Auszahlung
+§ 18. (1) Das Monatsentgelt und die Haushaltszulage sind für den Kalendermonat zu berechnen und am 15. jedes Monates oder, wenn dieser Tag kein Arbeitstag ist, am vorhergehenden Arbeitstag für den laufenden Kalendermonat, spätestens aber am Ende des Dienstverhältnisses auszuzahlen; eine vorzeitige Auszahlung ist zulässig, wenn sie aus organisatorischen Gründen, die mit der Durchführung der Auszahlung im Zusammenhang stehen, notwendig ist und überdies das Bundesministerium für Finanzen zugestimmt hat.
+(2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 15. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 15. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 15. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 15. November auszuzahlen. Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen. Scheidet ein Vertragsbediensteter vor Ablauf eines Kalendervierteljahres aus dem Dienstverhältnis aus, so ist die Sonderzahlung binnen einem Monat nach Beendigung des Dienstverhältnisses auszuzahlen.
+(3) Ist der sich nach Durchführung der der auszahlenden Stelle obliegenden Abzüge ergebende Betrag nicht durch 10 Groschen teilbar, so sind Restbeträge bis einschließlich fünf Groschen zu vernachlässigen und Restbeträge von mehr als fünf Groschen als volle 10 Groschen auszuzahlen.
+(4) Der Vertragsbedienstete ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß das Monatsentgelt, die Haushaltszulage und die Sonderzahlung spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen. Die im ersten Satz angeführte Verpflichtung gilt nicht für Vertragsbedienstete, die für den vorübergehenden Bedarf aufgenommen werden.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12096242","since":"1969-03-01","amended_by":"BGBl. Nr. 281/1971"} -->
 
