@@ -103,15 +103,6 @@ kann auf Unterlassung und Schadenersatz in Anspruch genommen werden. Dies gilt a
 - 8. in der Einräumung einer Teilnahmemöglichkeit an einem Preisausschreiben (Gewinnspiel), bei dem der sich aus dem Gesamtwert der ausgespielten Preise im Verhältnis zur Zahl der ausgegebenen Teilnahmekarten (Lose) ergebende Wert der einzelnen Teilnahmekarte 5 S und der Gesamtwert der ausgespielten Preise 300 000 S nicht überschreitet; dies kann nur mittels eigener Teilnahmekarten erfolgen.
 Z 8 gilt nicht für Zugaben zu periodischen Druckwerken.
 
-## § 9b
-<!-- {"label":"§ 9b","id":"NOR12035996","since":"1992-04-01"} -->
-
-**Unzulässige Mengenbeschränkungen**
-§ 9b. Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbs in öffentlichen Bekanntmachungen oder anderen Mitteilungen, die für einen größeren Personenkreis bestimmt sind,
-- 1. die Abgabe von Waren je Käufer mengenmäßig beschränkt oder
-- 2. den Anschein eines besonders günstigen Angebots durch Preisangaben oder sonstige Angaben über Waren hervorruft, tatsächlich aber deren Abgabe je Käufer mengenmäßig beschränkt,
-kann auf Unterlassung und Schadenersatz in Anspruch genommen werden.
-
 ## § 9c
 <!-- {"label":"§ 9c","id":"NOR12035997","since":"1992-04-01"} -->
 
