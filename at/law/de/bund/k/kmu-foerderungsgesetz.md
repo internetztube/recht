@@ -106,9 +106,10 @@ Abgaben- und Gebührenbefreiungen
 § 9. Die Verpflichtung zur Schadloshaltung gemäß § 7 Abs. 1 gilt im Rahmen des in § 7 Abs. 2 vorgesehenen Gesamtobligos für Haftungen, die die BÜRGES vor dem Inkrafttreten dieses Bundesgesetzes übernommen hat, kraft Gesetzes als übernommen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12087870","since":"1996-08-21"} -->
+<!-- {"label":"§ 10","id":"NOR12091106","since":"1999-01-15","amended_by":"BGBl. I Nr. 34/1999"} -->
 
 Schlußbestimmungen
 § 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich der Verträge gemäß § 3 und der Richtlinien gemäß § 4 dieser im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (2) Mit der Vollziehung des § 2 Abs. 2, § 7, des § 8 Abs. 1 und des § 9 ist der Bundesminister für Finanzen, mit der Vollziehung des § 8 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (3) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag, § 9 dieses Bundesgesetzes jedoch mit 1. Jänner 1995 in Kraft.
+(4) Der § 2 Abs. 2, der § 5 Abs. 1, der § 7 Abs. 1, 2, 3, 4 und 5 sowie der § 8 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/1999 treten mit 1. Jänner 1999 in Kraft.
