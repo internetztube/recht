@@ -865,7 +865,7 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 § 81. Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 78 ist die Bundesregierung betraut. Mit der Vollziehung des § 78 ist, unbeschadet der Zuständigkeit der Bundesregierung zur Erlassung von Verordnungen auf Grund des § 78 Abs. 2, der Bundesminister für Finanzen betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40034168","since":"2002-08-10","amended_by":"BGBl. I Nr. 117/2002"} -->
+<!-- {"label":"§ 82","id":"NOR40050267","since":"2004-02-28","amended_by":"BGBl. I Nr. 10/2004"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -883,6 +883,8 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 - 2. § 67h in der Fassung des Verwaltungsreformgesetzes 2001 tritt mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des genannten Gesetzes folgenden Monatsersten, in Kraft. Er ist auf Verfahren, die zum In-Kraft-Tretens-Zeitpunkt anhängig sind, nicht anzuwenden.
 - 3. § 36 Abs. 2 in der Fassung des Verwaltungsreformgesetzes 2001 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Monatsersten, spätestens jedoch mit 1. November 2002 in Kraft.
 (12) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2002 tritt mit 1. Jänner 2003 in Kraft. § 67a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2002 tritt mit 1. Jänner 2003 in Kraft, ist jedoch auf in diesem Zeitpunkt beim unabhängigen Verwaltungssenat im Land anhängige Verfahren nicht anzuwenden.
+(13) § 13 Abs. 1, 4 und 5, § 14 Abs. 2 Z 3 und Abs. 5 erster Satz, § 16 Abs. 1 und 2, § 17 Abs. 1 letzter Satz, § 18 samt Überschrift, § 33 Abs. 3 sowie § 42 Abs. 1 erster Satz, in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2004, treten mit 1. März 2004 in Kraft. Zugleich treten § 13 Abs. 9 sowie § 14 Abs. 8, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft; § 13 Abs. 4a tritt mit Ablauf des 30. Juni 2004 außer Kraft.
+(14) Die elektronische Beurkundung interner Erledigungen darf bis zum 31. Dezember 2007 auch durch andere geeignete Verfahren als die elektronische Signatur geschehen, wenn diese durch technische und organisatorische Maßnahmen mit hinlänglicher Sicherheit gewährleisten, dass die Nachweisbarkeit der eindeutigen Identität des Genehmigenden und der Authentizität des Genehmigungsvorgangs sowie die Unverfälschbarkeit des genehmigten Inhalts gegeben sind. Bis zum 31. Dezember 2007 bedürfen Ausfertigungen schriftlicher Erledigungen, die mittels automationsunterstützter Datenverarbeitung erstellt, aber nicht elektronisch signiert worden sind, und Ausfertigungen, die telegraphisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise übermittelt werden, weder einer Unterschrift noch einer Beglaubigung; bei vervielfältigten schriftlichen Erledigungen bedarf nur das Original der Unterschrift oder der Beglaubigung.
 _____________________________________________________________________
 **Anmerkung zu Abs. 7**
 **Etwaige materielle Derogationen von Rechtsvorschriften**
@@ -909,10 +911,6 @@ BGBl. Nr. 223/1954
 Ausländerbeschäftigungsgesetz
 BGBl. Nr. 218/1975
 § 20 Abs. 7;
-80.02.02
-Forstgesetz 1975
-BGBl. Nr. 440/1975
-§ 19 Abs. 8 (die Derogationswirkung ist mit 1. 6. 2002 aufgehoben, vgl. Art. 1 Z 31, BGBl. I Nr. 59/2002);
 81.01.01
 Wasserrechtsgesetz 1959
 BGBl. Nr. 215/1959
@@ -920,18 +918,13 @@ BGBl. Nr. 215/1959
 82.02.24
 Gentechnikgesetz 1994
 BGBl. Nr. 510/1994;
-§§ 25, 28 Abs. 2, 39 Abs. 3, 39a Abs. 1, 41 Abs. 1, 43 Abs. 2 (die Derogationswirkung für die §§ 25 und 28 Abs. 2 ist mit 1. 7. 2002 aufgehoben, vgl. Art. I, BGBl. I Nr. 94/2002);
+§§ 39 Abs. 3, 39a Abs. 1, 41 Abs. 1 (Anm.: die Degorationswirkung ist mit 1.12.2004 aufgehoben), 43 Abs. 2;
 83.01.09
 Luftreinhaltegesetz für Kesselanlagen
 BGBl. Nr. 380/1988
 § 4 Abs. 3 letzter Satz und Abs. 4;
 II. Folgende Rechtsvorschriften der Länder erscheinen seit dem 1. Jänner 1999 ganz oder teilweise derogiert.
 II.1. Burgenland:
-5060
-Bgld. Kindergartengesetz 1995
-LGBl. Nr. 63
-in § 7 Abs. 4 zweiter Satz, die Wortfolge „durch eine mündliche
-Verhandlung an Ort und Stelle“;
 5750
 Bgld. Camping- und Mobilheimplatzgesetz
 LGBl. Nr. 44/1982
@@ -947,24 +940,17 @@ LGBl. Nr. 10/1998
 8240
 Bgld. Abfallwirtschaftsgesetz 1993
 LGBl. Nr. 10/1994
-§ 29 Abs. 5 zweiter Satz, in § 29 Abs. Abs. 6 Z 3 die Wortfolge „, die fristgerecht Einwendungen gemäß Abs. 5 erhoben haben“, § 29 Abs. 8 erster Satz (die Derogationswirkung ist hinsichtlich dieser Bestimmungen jedoch auf Grund der Neuerlassung des § 29 durch die Novelle LGBl. Nr. 40/2000 mit 1.7.2000 aufgehoben); in § 35 Abs. 2 die Wortfolge „; vorher ist eine mündliche Verhandlung abzuführen, zu der zumindest die Amtssachverständigen für Wasser- und Abfallwirtschaft, Gesundheitswesen sowie allenfalls der Vertreter der Naturschutzbehörde zu laden sind“;
+in § 35 Abs. 2 die Wortfolge „; vorher ist eine mündliche Verhandlung abzuführen, zu der zumindest die Amtssachverständigen für Wasser- und Abfallwirtschaft, Gesundheitswesen sowie allenfalls der Vertreter der Naturschutzbehörde zu laden sind“;
 8500
 Bgld. Straßenverwaltungsgesetz
 LGBl. Nr. 43/1927
 §§ 4 Abs. 1, 31 Abs. 1, 36 Abs. 1 insoweit auf § 31 verwiesen wird;
-9440
-Bgld. Krankenanstaltengesetz 1976
-LGBl. Nr. 9/1977
-§ 5 Abs. 2 (die Derogationswirkung ist jedoch durch das überwiegende Außerkrafttreten des Bgld. Krankenanstaltengesetzes 1976 mit 21.7.2000 – das ist der Inkrafttretenstermin des Bgld. Krankenanstaltengesetzes 2000 – aufgehoben);
 II.2. Kärnten:
 95
 Kärntner Bauordnung 1996
 LGBl. Nr. 62/1996
 in § 19 Abs. 2 letzter Halbsatz die Wortfolge „; andernfalls sind
 sie abzuweisen“, § 23 Abs. 5
-II.3. Niederösterreich:
-Niederösterreichisches Abfallwirtschaftsgesetz 1992 LGBl 8240
-§§ 22 Abs.5, 22 Abs. 6 Z 5 (§ 22 wurde jedoch durch die Novelle LGBl. Nr. 91/2000 mit Wirkung vom 1.9.2000 zur Gänze aufgehoben);
 II.4. Oberösterreich:
 30
 Oberösterreichisches Land- und Forstwirtschaftliches Schulgesetz
@@ -977,26 +963,13 @@ LGBl. Nr. 86/1997
 93
 Oberösterreichische Bauordnung 1994
 LGBl. Nr. 66/1994
-§ 37 Abs. 1 und 2;
+§ 37 Abs. 1;
 II.5. Steiermark:
-8200.03
-Stmk. Baugesetz
-LGBl. Nr. 59/1995
-§§ 24 Abs. 1, 27 Abs. 1, 2 und 3, 33 Abs. 4 Z 1;
 8240.01
 Stmk. Abfallwirtschaftsgesetz 1990
 LGBl. Nr. 5/1991
 § 21 Abs. 6;
 II.6. Tirol:
-8200
-Tiroler Bauordnung 1998
-LGBl. Nr. 15/1998
-§§ 22 Abs. 2 zweiter und dritter Satz, 24 Abs. 1, 25 Abs. 4 vierter
-Satz;
-8240
-Tiroler Abfallwirtschaftsgesetz
-LGBl. Nr. 50/1990
-§ 18 Abs. 3;
 8500
 Tiroler Straßengesetz
 LGBl. Nr. 13/1989
@@ -1010,10 +983,6 @@ LGBl. Nr. 6/1976
 Campingplatzgesetz
 LGBl. Nr. 34/1981
 § 3 Abs. 3;
-91
-Baugesetz
-LGBl. Nr. 72/1997
-§ 29 Abs. 1;
 92
 Straßengesetz
 LGBl. Nr. 8/1969
@@ -1021,5 +990,5 @@ LGBl. Nr. 8/1969
 II.8. Wien:
 F 840-000
 Wiener Abfallwirtschaftsgesetz
-LGBl. Nr. 63/1996
+LGBl. Nr. 13/1994
 § 27 Abs. 2, § 29 Abs. 4
