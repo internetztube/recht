@@ -80,7 +80,7 @@ language_status: "official"
 § 5. Im Österreichischen Patentamt wird ein neues Patentregister angelegt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40208289","since":"1950-07-28"} -->
+<!-- {"label":"§ 6","id":"NOR40208377","since":"1958-02-22","amended_by":"BGBl. Nr. 29/1958"} -->
 
 § 6. (1) In dieses Patentregister sind auf Antrag in ihrem bisherigen Rang einzutragen:
 - 1. Patente, die
@@ -93,38 +93,36 @@ erteilt wurden.
 (2) Ein Anspruch auf Eintragung besteht nicht, wenn
 - a) die vom Österreichischen Patentamt erteilten Patente (Abs. 1 Z. 1 lit. a) oder die zu diesen Patenten erfolgten Eintragungen (Abs. 1 Z. 2) am 13. März 1938 nicht mehr aufrecht waren,
 - b) das Patent rechtskräftig für nichtig erklärt wurde,
-- c) am 27. April 1945 die Schutzdauer des Patentes nach den Bestimmungen des österreichischen Patentgesetzes abgelaufen ist.
+- c) am 27. April 1945 die Schutzdauer des Patentes nach den Bestimmungen des österreichischen Patentgesetzes 1950 abgelaufen ist,
+- d) das Patent gemäß Artikel 22 Z. 6 und 11 des Staatsvertrages betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, auf Österreich übertragen wurde. Die §§ 1 bis 3 und 12 des 1. Staatsvertragsdurchführungsgesetzes, BGBl. Nr. 165/1956, gelten sinngemäß.
 (3) Zwangslizenzen, die vom Deutschen Reichspatentamt oder vom Deutschen Reichsgericht erteilt wurden, sind unwirksam und werden in das neue Patentregister nicht eingetragen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40208290","since":"1950-07-28"} -->
+<!-- {"label":"§ 7","id":"NOR40208378","since":"1958-02-22","amended_by":"BGBl. Nr. 29/1958"} -->
 
-§ 7. (1) Ein in die Gebrauchsmusterrolle des Reichspatentamtes eingetragenes Gebrauchsmuster, dessen sechsjährige Schutzdauer am 27. April 1945 noch nicht abgelaufen war, kann auf Antrag in ein Patent nach Maßgabe des Patentgesetzes umgewandelt werden. In diesem Fall unterliegt der Gegenstand des Gebrauchsmusters dem durch das Patentgesetz vorgeschriebenen Vorprüfungs- und Aufgebotsverfahren, wobei als Anmeldungszeitpunkt der dem Gebrauchsmuster entsprechende Prioritätszeitpunkt zu gelten hat.
-(2) Die Wirkung des Umwandlungspatentes gilt als mit dem Tag der Eintragung in die Gebrauchsmusterrolle eingetreten.
+§ 7. Ein in die Gebrauchsmusterrolle des Reichspatentamtes eingetragenes Gebrauchsmuster, dessen sechsjährige Schutzdauer am 27. April 1945 noch nicht abgelaufen war, kann auf Antrag in ein Patent nach Maßgabe des Patentgesetzes umgewandelt werden. In diesem Fall unterliegt der Gegenstand des Gebrauchsmusters dem durch das Patentgesetz vorgeschriebenen Vorprüfungs- und Aufgebotsverfahren, wobei als Anmeldungszeitpunkt der dem Gebrauchsmuster entsprechende Prioritätszeitpunkt zu gelten hat. Ein Anspruch auf Umwandlung besteht nicht, wenn das Gebrauchsmuster gemäß Artikel 22 Z. 6 und 11 des Staatsvertrages betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, auf Österreich übertragen wurde. Die §§ 1 bis 3 und 12 des 1. Staatsvertragsdurchführungsgesetzes, BGBl. Nr. 165/1956, gelten sinngemäß.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40208291","since":"1950-07-28"} -->
+<!-- {"label":"§ 8","id":"NOR40208379","since":"1958-02-22","amended_by":"BGBl. Nr. 29/1958"} -->
 
 § 8. (1) Patentanmeldungen, die am 27. April 1945 noch nicht zur Erteilung geführt haben und
   - a) beim Österreichischen Patentamt am 13. März 1938 in Behandlung standen oder bis zum 14. Mai 1938 in Behandlung genommen wurden,
   - b) beim Reichspatentamt in der Zeit vom 13. März 1937 bis 27. April 1945 überreicht wurden,
 können wiederholt werden. Als Tag der Anmeldung gilt der Tag der ursprünglichen Hinterlegung. Wenn die Festsetzung dieses Tages für die Erlangung des Schutzrechtes oder für die Entscheidung über das Schutzrecht maßgebend ist, sind die zum Nachweis erforderlichen Belege beizubringen.
 (2) Gebrauchsmusteranmeldungen, die am 27. April 1945 noch nicht erledigt waren, können als Patentanmeldungen nach den Bestimmungen des Patentgesetzes wiederholt werden. Die Vorschriften des Abs. 1 gelten sinngemäß.
-(3) Wird ein Antrag auf Eintragung eines Patentes (§ 6 Abs. 1 Z. 1) aus anderen als im § 6 Abs. 2 angeführten Gründen abgewiesen, so ist über Antrag ein Verfahren gemäß Abs. 1 zu eröffnen. Der Antrag ist binnen einem Monat nach Rechtskraft des Abweisungsbeschlusses zu überreichen. Die bereits erfolgte Erteilung des Patentes steht diesem Verfahren nicht entgegen. Der bisherige Schutz des Patentes erlischt erst mit Abschluß dieses Verfahrens. Nach Abweisung kann ein Anspruch aus dem Patent für die Zeit nach dem 27. April 1945 nicht mehr geltend gemacht werden.
-(4) Die Wirkungen eines schon erlangten einstweiligen Schutzes (§ 57 Abs. 2 Patentgesetz und § 30 Abs. 1 des deutschen Patentgesetzes vom 5. Mai 1936, Deutsches RGBl. II S. 117) gelten bei rechtskräftiger Abweisung der Wiederholungsanmeldung als nicht eingetreten. Ein einstweiliger Schutz auf Grund § 30 Abs. 1 des deutschen Patentgesetzes vom 5. Mai 1936, Deutsches RGBl. II S. 117, richtet sich mit Inkrafttreten dieses Gesetzes nach den österreichischen Bestimmungen.
+(3) Ein Anspruch auf Wiederholung im Sinne der Abs. 1 und 2 besteht nicht, wenn die Patentanmeldung oder die Gebrauchsmusteranmeldung gemäß Artikel 22 Z. 6 und 11 des Staatsvertrages betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, auf Österreich übertragen wurde. Die §§ 1 bis 3 und 12 des 1. Staatsvertragsdurchführungsgesetzes, BGBl. Nr. 165/1956, gelten sinngemäß.
+(4) Wird ein Antrag auf Eintragung eines Patentes (§ 6 Abs. 1 Z. 1) aus anderen als im § 6 Abs. 2 angeführten Gründen abgewiesen, so ist über Antrag ein Verfahren gemäß Abs. 1 zu eröffnen. Der Antrag ist binnen einem Monat nach Rechtskraft des Abweisungsbeschlusses zu überreichen. Die bereits erfolgte Erteilung des Patentes steht diesem Verfahren nicht entgegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40208292","since":"1950-07-28"} -->
+<!-- {"label":"§ 9","id":"NOR40208380","since":"1958-02-22","amended_by":"BGBl. Nr. 29/1958"} -->
 
 § 9. (1) Zur Antragstellung nach § 6 Abs. 1, § 7 Abs. 1 und § 8 Abs. 1 und 2 sind alle Personen zugelassen, die daran ein Interesse besitzen und es glaubhaft machen.
-(2) Zur Antragstellung ist durch ein Edikt aufzurufen. Das Bundesministerium für Handel und Wiederaufbau bestimmt durch Verordnung den Zeitpunkt, bis zu welchem die Anträge zu überreichen sind.
+(2) Die Anträge sind bis zum 30. Juni 1958 zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40208293","since":"1950-07-28"} -->
+<!-- {"label":"§ 10","id":"NOR40208381","since":"1958-02-22","amended_by":"BGBl. Nr. 29/1958"} -->
 
-§ 10. (1) Bis zur Entscheidung über den Antrag nach § 6 Abs. 1, § 7 Abs. 1 und § 8 Abs. 1 und 2 oder bis zum Ablauf der im § 9 Abs. 2 festgesetzten Frist sind die Rechte aus Patenten und Gebrauchsmustern sowie aus Patent- und Gebrauchsmusteranmeldungen nach den bisher geltenden Vorschriften zu beurteilen.
-(2) Die Wirkungen eines einstweiligen Schutzes (§ 57 Abs. 2 Patentgesetz oder § 30 Abs. 1 des deutschen Patentgesetzes vom 5. Mai 1936, Deutsches RGBl. II S. 117) gelten mit dem ungenützten Ablauf der im § 9 Abs. 2 vorgesehenen Frist als nicht eingetreten.
-(3) Ansprüche aus Patenten und Gebrauchsmustern, deren Eintragung in diesem Gesetz nicht vorgesehen ist, deren Eintragung innerhalb der im § 9 Abs. 2 vorgesehenen Frist nicht beantragt oder deren Eintragung rechtskräftig abgewiesen wurde, können für die Zeit nach dem 27. April 1945 nicht mehr geltend gemacht werden.
+§ 10. Ansprüche aus den im § 6 erwähnten Schutzrechten können nur für die Zeit nach dem Tag ihrer Auslegung (§ 25 Abs. 1) und Ansprüche aus den in den §§ 7 und 8 erwähnten Schutzrechten nur für die Zeit nach dem Tag der öffentlichen Bekanntmachung gemäß § 57 Abs. 1 des Patentgesetzes 1950 geltend gemacht werden. Ansprüche aus Patenten und Gebrauchsmustern, deren Eintragung in diesem Bundesgesetz nicht vorgesehen ist, deren Eintragung innerhalb der im § 9 Abs. 2 vorgesehenen Frist nicht beantragt oder deren Eintragung rechtskräftig abgewiesen wurde, können für die Zeit nach dem 27. April 1945 nicht geltend gemacht werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40208294","since":"1950-07-28"} -->
@@ -164,12 +162,13 @@ in der Fassung vom 13. März 1938 mit nachfolgenden Abänderungen sinngemäß An
 - 3. Wird glaubhaft gemacht, daß der Prioritätsbeleg aus kriegsbedingten Gründen in der vorgeschriebenen Weise nicht erbracht werden kann, so kann der Nachweis des Prioritätsrechtes auch auf andere Weise erfolgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40208372","since":"1951-09-29","amended_by":"BGBl. Nr. 210/1951"} -->
+<!-- {"label":"§ 15","id":"NOR40208382","since":"1958-02-22","amended_by":"BGBl. Nr. 29/1958"} -->
 
 § 15. (1) Im Falle der Wiederherstellung verfallener gewerblicher Schutzrechte durch die Maßnahmen nach den §§ 6 bis 8 und in den Fällen des § 13 stehen die Rechte eines Vorbenützers (§ 9 Patentgesetz) dem zu, der im Geltungsgebiet dieses Gesetzes vor einer nach den §§ 6 bis 8 und 13 erfolgten Antragstellung in gutem Glauben den Gegenstand in Benützung genommen oder die zu solcher Benützung erforderlichen Anstalten getroffen hat.
-(2) Die Bestimmungen des § 85h Abs. 2 Patentgesetz finden sinngemäß Anwendung.
-(3) Der Inhaber des wiederhergestellten Rechtes hat Anspruch auf eine Vergütung für das Recht der Weiterbenützung. Die Höhe der Vergütung wird auf Antrag vom Patentamt festgesetzt. § 21 Abs. 4 Patentgesetz findet Anwendung.
-(4) Die Bestimmungen des Abs. 3 werden zugunsten von Ausländern nur bei Vorliegen der Gegenseitigkeit angewendet.
+(2) An Schutzrechten, für die ein Antrag nach den §§ 6 bis 8 nach dem 1. Jänner 1958 gestellt worden ist, stehen die Rechte eines Vorbenützers (§ 9 des Patentgesetzes 1950) dem zu, der im Geltungsgebiet dieses Bundesgesetzes vor Stellung des Antrages im guten Glauben den Gegenstand in Benützung genommen oder die zu solcher Benützung erforderlichen Anstalten getroffen hat.
+(3) Die Bestimmungen des § 85h Abs. 2 des Patentgesetzes 1950 finden sinngemäß Anwendung.
+(4) Im Falle eines Weiterbenützungsrechtes an einem wiederhergestellten Schutzrecht gemäß Abs. 1 sowie eines Weiterbenützungsrechtes an einem Patent, für das ein Antrag gemäß § 6 nach dem 1. Jänner 1958 gestellt worden ist (Abs. 2), haben die Inhaber der Schutzrechte für die Weiterbenützung Anspruch auf eine Vergütung. Die Höhe der Vergütung wird auf Antrag vom Patentamt unter Berücksichtigung des Wertes des Patentes und des Vorteiles des Benützungsberechtigten festgesetzt. § 21 Abs. 4 des Patentgesetzes 1950 findet Anwendung.
+(5) Die Bestimmungen des Abs. 4 werden zugunsten von Ausländern nur bei Vorliegen der Gegenseitigkeit angewendet.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40208299","since":"1950-07-28"} -->
@@ -190,9 +189,10 @@ in der Fassung vom 13. März 1938 mit nachfolgenden Abänderungen sinngemäß An
 (4) Fehlt bei der Einbringung des Antrages der Nachweis der Gebührenzahlung, so ist der Antrag zurückzuweisen. Eine Rückzahlung der mit dem Antrag nach § 6 Abs. 1 Z. 2, § 7 Abs. 1 und § 8 Abs. 1 und 2 zu entrichtenden Gebühren findet nicht statt. Über eine Rückzahlung der mit dem Antrag nach § 6 Abs. 1 Z. 1 zu entrichtenden Gebühren entscheidet das Patentamt nach billigem Ermessen unter Berücksichtigung der besonderen Verhältnisse des Einzelfalles.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40208302","since":"1950-07-28"} -->
+<!-- {"label":"§ 19","id":"NOR40208383","since":"1958-02-22","amended_by":"BGBl. Nr. 29/1958"} -->
 
-§ 19. Die Laufzeit der unter § 6 Abs. 1 Z. 1 lit. d angeführten Patente und der Umwandlungspatente nach § 7 Abs. 1 beginnt mit dem Monatsfünfzehnten, der auf den Tag der Anmeldung des zur Eintragung beantragten Patentes, beziehungsweise der auf den Tag der Anmeldung des Gebrauchsmusters, das dem Umwandlungspatent zugrunde liegt, folgt.
+§ 19. (1) Die Laufzeit der unter § 6 Abs. 1 Z. 1 lit. d angeführten Patente und der Umwandlungspatente nach § 7 Abs. 1 beginnt mit dem Monatsfünfzehnten, der auf den Tag der Anmeldung des zur Eintragung beantragten Patentes, beziehungsweise der auf den Tag der Anmeldung des Gebrauchsmusters, das dem Umwandlungspatent zugrunde liegt, folgt.
+(2) Die Laufzeit der auf Grund von Anträgen nach § 8 erteilten Patente endet, wenn die Anträge nach dem 1. Jänner 1958 eingebracht wurden, spätestens zehn Jahre nach der Bekanntmachung gemäß § 57 Abs. 1 des Patentgesetzes 1950.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40208376","since":"1953-07-01","amended_by":"BGBl. Nr. 82/1953"} -->
@@ -230,9 +230,9 @@ in der Fassung vom 13. März 1938 mit nachfolgenden Abänderungen sinngemäß An
 (3) Das Verfahren über einen Einspruch nach Abs. 2 richtet sich nach den Bestimmungen der §§ 58 bis 61 und 63 Patentgesetz.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40208309","since":"1950-07-28"} -->
+<!-- {"label":"§ 26","id":"NOR40208384","since":"1958-02-22","amended_by":"BGBl. Nr. 29/1958"} -->
 
-§ 26. Das Patentamt kann in Streitfällen die Beteiligten auf den Rechtsweg verweisen und die Parteienrolle festsetzen.
+§ 26. Das Patentamt hat in Streitfällen, die zivilrechtliche Vorfragen betreffen, die Beteiligten unter Festsetzung, der Parteienrolle auf den Rechtsweg zu verweisen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40208310","since":"1950-07-28"} -->
@@ -268,9 +268,9 @@ in der Fassung vom 13. März 1938 mit nachfolgenden Abänderungen sinngemäß An
 § 32. Eingaben, die eine Neueintragung bei den gemäß § 6 Abs. 1 beantragten Eintragungen zum Gegenstand haben, sind in der vorläufigen Patentregister-Einlage mit Bleistift ersichtlich zu machen. Sie sind nach Eröffnung des neuen Patentregisters in der Reihenfolge ihres Einlangens zu erledigen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40208316","since":"1950-07-28"} -->
+<!-- {"label":"§ 33","id":"NOR40208385","since":"1958-02-22","amended_by":"BGBl. Nr. 29/1958"} -->
 
-§ 33. Das Bundesministerium für Handel und Wiederaufbau ist ermächtigt, die zur Durchführung dieses Gesetzes nötigen Vorschriften im Verordnungsweg zu erlassen. Insbesondere kann das Bundesministerium für Handel und Wiederaufbau die im § 6 Abs. 1 angeführten Patente, die im § 7 Abs. 1 angeführten Gebrauchsmuster und die im § 8 Abs. 1 und 2 angeführten Patent- und Gebrauchsmusteranmeldungen sowie die seit 13. August 1945 eingelangten Patentanmeldungen nach Staatszugehörigkeit und Wohnsitz (Sitz) der Inhaber, beziehungsweise der Anmelder in Gruppen vereinigen und verordnen, daß jeweils nur bestimmte Gruppen zur Antragstellung nach § 9 Abs. 2 aufgerufen werden, beziehungsweise jeweils die Erteilung von Patenten auf bestimmte Gruppen zu beschränken ist.
+§ 33. Das Bundesministerium für Handel und Wiederaufbau ist ermächtigt, die zur Durchführung dieses Gesetzes nötigen Vorschriften im Verordnungsweg zu erlassen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40208317","since":"1950-07-28"} -->
