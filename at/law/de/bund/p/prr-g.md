@@ -13,13 +13,14 @@ language_status: "official"
 # Privatradiogesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40017245","since":"2001-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40054387","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-1. Abschnitt
-Allgemeines
-§ 1. (1) Dieses Bundesgesetz regelt die Veranstaltung von Hörfunkprogrammen mittels analoger terrestrischer Übertragungstechniken.
-(2) Hörfunkveranstalter im Sinne dieses Bundesgesetzes bedürfen einer Zulassung.
-(3) Das Rundfunkgesetz, BGBl. Nr. 379/1984, bleibt unberührt.
+**1. Abschnitt**
+**Allgemeines**
+§1. (1) Dieses Bundesgesetz regelt die Veranstaltung von Hörfunkprogrammen mittels analoger terrestrischer Übertragungstechniken.
+(2) Zweck dieses Bundesgesetzes ist die Weiterentwicklung des dualen Rundfunksystems durch Förderung des privaten Hörfunks.
+(3) Hörfunkveranstalter im Sinne dieses Bundesgesetzes bedürfen einer Zulassung.
+(4) Das ORF-Gesetz, BGBl. Nr.379/1984, bleibt unberührt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40017246","since":"2001-04-01"} -->
@@ -35,68 +36,70 @@ Allgemeines
 - 7. Medienverbund: zumindest zwei Personen oder Personengesellschaften, darunter jedenfalls ein Medieninhaber, die auf Grund der in §9 Abs.4 angeführten Beteiligungs- oder Einflussverhältnisse als miteinander verbunden anzusehen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40017247","since":"2001-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR40054388","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-2. Abschnitt
-Zulassung
-§ 3. (1) Eine Zulassung zur Veranstaltung eines Hörfunkprogramms ist von der Regulierungsbehörde auf zehn Jahre zu erteilen. Sie ist bei sonstiger Nichtigkeit schriftlich zu erteilen.
+**2. Abschnitt**
+**Zulassung**
+§3. (1) Eine Zulassung zur Veranstaltung eines Hörfunkprogramms ist von der Regulierungsbehörde auf zehn Jahre zu erteilen. Sie ist bei sonstiger Nichtigkeit schriftlich zu erteilen.
 (2) In der Zulassung sind die Programmgattung, das Programmschema und die Programmdauer zu genehmigen, das Versorgungsgebiet festzulegen und die Übertragungskapazitäten zuzuordnen. Die Regulierungsbehörde kann dabei die zur Sicherung der Einhaltung dieses Gesetzes notwendigen Auflagen vorschreiben. Bei Erteilung einer Zulassung an Antragswerber, die keine einheitliche Rechtspersönlichkeit aufweisen, hat die Behörde in der Zulassung anzuordnen, dass der Nachweis der Rechtspersönlichkeit binnen einer Frist von sechs Wochen zu erbringen ist, widrigenfalls die Zulassung als nicht erteilt gilt.
 (3) Die Zulassung erlischt,
 - 1. wenn die Regulierungsbehörde nach vorheriger Anhörung des Hörfunkveranstalters feststellt, dass der Hörfunkveranstalter über einen Zeitraum von einem Jahr aus von ihm zu vertretenden Gründen keinen regelmäßigen Sendebetrieb entsprechend der Zulassung ausgeübt hat,
-- 2. durch Widerruf der Zulassung gemäß § 7 Abs. 6,
-- 3. durch Widerruf der Zulassung gemäß § 28,
+- 2. durch Widerruf der Zulassung gemäß §22 Abs.5,
+- 3. durch Widerruf der Zulassung gemäß §28,
 - 4. durch Tod oder Erlöschen der Rechtspersönlichkeit des Zulassungsinhabers, nicht aber im Falle einer gesellschaftsrechtlichen Gesamtrechtsnachfolge,
-- 5. im Fall von Zulassungen gemäß Abs. 5 durch Zeitablauf oder durch Widerruf der Zulassung gemäß § 28.
+- 5. im Fall von Zulassungen gemäß Abs.5 durch Zeitablauf oder durch Widerruf der Zulassung gemäß §28,
+- 6. durch Verzicht des Zulassungsinhabers.
 (4) Die Zulassung ist außer im Fall einer gesellschaftsrechtlichen Gesamtrechtsnachfolge nicht übertragbar.
 (5) Zulassungen zur Veranstaltung von Hörfunk unter Verwendung von Übertragungskapazitäten, die zum Zeitpunkt des Antrages nicht einem Hörfunkveranstalter oder dem Österreichischen Rundfunk zugeordnet sind, können zur Verbreitung von Programmen erteilt werden, die
 - 1. im örtlichen Bereich einer eigenständigen öffentlichen Veranstaltung und im zeitlichen Zusammenhang damit veranstaltet werden oder
 - 2. für Einrichtungen zur Ausbildung oder Schulung im örtlichen Bereich dieser Einrichtung angeboten werden, wenn die Programme im funktionalen Zusammenhang mit den in diesen Einrichtungen zu erfüllenden Aufgaben stehen.
-Zulassungen nach Z 1 können für die Dauer der Veranstaltung längstens für eine Dauer von drei Monaten, Zulassungen gemäß Z 2 für eine Dauer von längstens einem Jahr erteilt werden. Auf derartige Zulassungen finden § 3 Abs. 2 bis 4, §§ 7, 8 Z 2 und 3 sowie, soweit sie sich auf Z 2 und 3 beziehen, Z 4 und 5, § 9, § 16 Abs. 1, 3, 4 und 5, §§ 18 bis 20, § 22 und §§ 24 bis 30 Anwendung. Werbung in Programmen nach Z 2 ist unzulässig.
-(6) Anträge zur Erteilung einer Zulassung gemäß Abs. 5 können jederzeit bei der Regulierungsbehörde eingebracht werden und haben neben einer Darstellung des geplanten Programms eine Darstellung über freie Übertragungskapazitäten zu enthalten. Ferner haben diese Anträge zu enthalten:
+Zulassungen nach Z1 können für die Dauer der Veranstaltung längstens für eine Dauer von drei Monaten, Zulassungen gemäß Z2 für eine Dauer von längstens einem Jahr erteilt werden. Auf derartige Zulassungen finden §3 Abs.2 bis 4, §§7, 8 Z2 und 3 sowie, soweit sie sich auf Z2 und 3 beziehen, Z4 und 5, §9, §16 Abs.1, 3, 4 und 5, §§18 bis 20, §22 und §§24 bis 30 Anwendung. Werbung in Programmen nach Z2 ist unzulässig.
+(6) Anträge zur Erteilung einer Zulassung gemäß Abs.5 können jederzeit bei der Regulierungsbehörde eingebracht werden und haben neben einer Darstellung des geplanten Programms eine Darstellung über die geplanten Übertragungskapazitäten sowie der technischen Voraussetzungen zu enthalten. Ferner haben diese Anträge zu enthalten:
 - 1. bei juristischen Personen und Personengesellschaften die Satzung oder den Gesellschaftsvertrag des Zulassungswerbers;
-- 2. Nachweise über die Erfüllung der in den §§ 7, 8 Z 2 und 3 und § 9 genannten Voraussetzungen.
-(7) Wird eine Zulassung vom Verwaltungs- oder vom Verfassungsgerichtshof aufgehoben, so hat die Regulierungsbehörde auf einen innerhalb von zehn Tagen gerechnet ab Zustellung des aufhebenden Erkenntnisses einzubringenden Antrag des bisherigen Zulassungsinhabers diesem binnen 21 Tagen ab Einlangen des Antrages eine einstweilige Zulassung (einstweilige Bewilligung) zur Veranstaltung von Hörfunk für das von der bisherigen Zulassung festgelegte Versorgungsgebiet zu erteilen, wenn er die gesetzlichen Voraussetzungen des § 5 Abs. 2 und der §§ 7 bis 9 für die neuerliche Erteilung der Zulassung offenkundig erfüllt und seine wirtschaftlichen Interessen die Interessen der Partei offenkundig überwiegen, die im Verfahren obsiegt hat, welches zur Aufhebung des Zulassungsbescheides geführt hat. Diese Partei hat auch Parteistellung im über die einstweilige Bewilligung durchzuführenden Verfahren; ihr ist innerhalb einer mit sieben Tagen zu bemessenden Frist Gelegenheit zur Stellungnahme zu geben. Auf die einstweilige Bewilligung sind die Bestimmungen der Abs. 1 und 2 sinngemäß anzuwenden. Die einstweilige Bewilligung erlischt mit der neuerlichen Entscheidung der Regulierungsbehörde über die Zulassung, spätestens aber nach sechs Monaten ab Erteilung der einstweiligen Bewilligung.
-(8) In den Fällen des Abs. 7 ist die Veranstaltung von Hörfunk durch den bisherigen Zulassungsinhaber bis zum Ablauf des zehnten Tages ab Zustellung des aufhebenden Erkenntnisses zulässig. Hat der bisherige Zulassungsinhaber fristgerecht einen Antrag auf einstweilige Bewilligung zur Veranstaltung von Hörfunk gestellt, so hat er das Recht, bis zum Ablauf des Tages der Zustellung der diesen Antrag betreffenden Entscheidung der Regulierungsbehörde Hörfunk in dem Umfang zu veranstalten, der der bisherigen Zulassung entspricht.
+- 2. Nachweise über die Erfüllung der in den §§7, 8 Z2 und 3 und §9 genannten Voraussetzungen und Angaben zu den fachlichen, organisatorischen und finanziellen Voraussetzungen.
+(7) Wird eine Zulassung vom Verwaltungs- oder vom Verfassungsgerichtshof aufgehoben und ist dadurch ein Zulassungsinhaber, der den Sendebetrieb bereits aufgenommen hat, nicht weiter zur Ausübung der Zulassung berechtigt, so hat die Regulierungsbehörde auf einen innerhalb von zehn Tagen gerechnet ab Zustellung des aufhebenden Erkenntnisses einzubringenden Antrag des bisherigen Zulassungsinhabers diesem binnen 21 Tagen ab Einlangen des Antrages eine einstweilige Zulassung (einstweilige Bewilligung) zur Veranstaltung von Hörfunk für das von der bisherigen Zulassung festgelegte Versorgungsgebiet zu erteilen, wenn er die gesetzlichen Voraussetzungen des §5 Abs.2 und der §§7 bis 9 für die neuerliche Erteilung der Zulassung offenkundig erfüllt und seine wirtschaftlichen Interessen die Interessen der Partei offenkundig überwiegen, die im Verfahren obsiegt hat, welches zur Aufhebung des Zulassungsbescheides geführt hat. Diese Partei hat auch Parteistellung im über die einstweilige Bewilligung durchzuführenden Verfahren; ihr ist innerhalb einer mit sieben Tagen zu bemessenden Frist Gelegenheit zur Stellungnahme zu geben. Auf die einstweilige Bewilligung sind die Bestimmungen der Abs.1 und 2 sinngemäß anzuwenden. Die einstweilige Bewilligung erlischt mit der neuerlichen Entscheidung über die aufgehobene Zulassung, spätestens aber nach sechs Monaten ab Erteilung der einstweiligen Bewilligung.
+(8) In den Fällen des Abs.7 ist die Veranstaltung von Hörfunk durch den bisherigen Zulassungsinhaber bis zum Ablauf des zehnten Tages ab Zustellung des aufhebenden Erkenntnisses zulässig. Hat der bisherige Zulassungsinhaber fristgerecht einen Antrag auf einstweilige Bewilligung zur Veranstaltung von Hörfunk gestellt, so hat er das Recht, bis zum Ablauf des Tages der Zustellung der diesen Antrag betreffenden Entscheidung der Regulierungsbehörde Hörfunk in dem Umfang zu veranstalten, der der bisherigen Zulassung entspricht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40017248","since":"2001-04-01"} -->
+<!-- {"label":"§ 4","id":"NOR40054389","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Nutzung digitaler Übertragungskapazitäten
-§ 4. Die Zulassung zur Veranstaltung von Hörfunk berechtigt auch zur versuchsweisen Verbreitung des in der Zulassung genehmigten Programms zum Zweck der Erprobung digitaler Übertragungstechniken im von der Zulassung erfassten Versorgungsgebiet nach fernmelderechtlicher Bewilligung durch die Regulierungsbehörde.
+**Nutzung digitaler Übertragungskapazitäten**
+§4. (1) Die Zulassung zur Veranstaltung von Hörfunk berechtigt auch zur versuchsweisen Verbreitung des in der Zulassung genehmigten Programms zum Zweck der Erprobung digitaler Übertragungstechniken im von der Zulassung erfassten Versorgungsgebiet nach fernmelderechtlicher Bewilligung durch die Regulierungsbehörde.
+(2) Die Regulierungsbehörde hat auf Antrag dem Österreichischen Rundfunk und Hörfunkveranstaltern im Sinne dieses Bundesgesetzes zur Erprobung digitaler Übertragungstechniken und programmlicher Entwicklungen (Pilotversuche) nach Maßgabe zur Verfügung stehender Übertragungskapazitäten Bewilligungen zu erteilen. Die Bewilligung ist von der Regulierungsbehörde auf höchstens ein Jahr zu befristen und kann auf Antrag jeweils um ein Jahr verlängert werden. Für die dabei verbreiteten Hörfunkprogramme gelten die inhaltlichen Anforderungen und Werberegelungen nach dem 2. und 3. Abschnitt des ORF-Gesetzes, für Hörfunkveranstalter die inhaltlichen Anforderungen und Werberegelungen des 5. Abschnittes des PrR-G.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40017249","since":"2001-04-01"} -->
+<!-- {"label":"§ 5","id":"NOR40054390","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Antrag auf Zulassung
-§ 5. (1) Anträge auf Erteilung einer Zulassung können jederzeit, sofern nicht § 13 zur Anwendung kommt, bei der Regulierungsbehörde eingebracht werden.
+**Antrag auf Zulassung**
+§5. (1) Anträge auf Erteilung einer Zulassung können jederzeit, sofern nicht §13 zur Anwendung kommt, bei der Regulierungsbehörde eingebracht werden.
 (2) Anträge auf Erteilung einer Zulassung haben jedenfalls zu enthalten:
 - 1. bei juristischen Personen und Personengesellschaften die Satzung oder den Gesellschaftsvertrag;
-- 2. Nachweise über die Erfüllung der in den §§ 7 bis 9 genannten Voraussetzungen;
+- 2. Nachweise über die Erfüllung der in den §§7 bis 9 genannten Voraussetzungen;
 - 3. eine Darstellung über die für die Verbreitung des Programms geplanten Übertragungskapazitäten, insbesondere den geplanten Sendestandort, die geplante Frequenz, die Sendestärke und die Antennencharakteristik.
-(3) Der Antragsteller hat zusammen mit dem Nachweis der Zulassungsvoraussetzungen gemäß Abs. 1 glaubhaft zu machen, dass er fachlich, finanziell und organisatorisch die Voraussetzungen für eine regelmäßige Veranstaltung und Verbreitung des geplanten Programms erfüllt und dass die Programmgrundsätze gemäß § 16 eingehalten werden, dies insbesondere durch Vorlage eines Programmkonzepts und des geplanten Programmschemas sowie des vom Zulassungswerber in Aussicht genommenen Redaktionsstatutes.
+(3) Der Antragsteller hat zusammen mit dem Nachweis der Zulassungsvoraussetzungen gemäß Abs.2 glaubhaft zu machen, dass er fachlich, finanziell und organisatorisch die Voraussetzungen für eine regelmäßige Veranstaltung und Verbreitung des geplanten Programms erfüllt und dass die Programmgrundsätze gemäß §16 eingehalten werden, dies insbesondere durch Vorlage eines Programmkonzepts und des geplanten Programmschemas sowie des vom Zulassungswerber in Aussicht genommenen Redaktionsstatutes.
 (4) Die Regulierungsbehörde kann den Antragsteller im Zuge der Prüfung des Antrages zur Ergänzung seiner Angaben auffordern und insbesondere eine Offenlegung der Eigentumsverhältnisse sowie der Rechtsbeziehungen zu Gebietskörperschaften, Hörfunkveranstaltern und Unternehmen im Medienbereich verlangen.
-(5) Treten Änderungen in den Eigentumsverhältnissen nach der Zulassung ein, so hat diese der Veranstalter unverzüglich der Regulierungsbehörde zu melden.
+(5) Der Antragsteller hat die zum Zeitpunkt der Antragstellung um eine Zulassung bestehenden Eigentums- oder Mitgliederverhältnisse zusammen mit dem Antrag sowie alle diesbezüglichen Änderungen binnen 7 Tagen ab Rechtswirksamkeit der Abtretung oder Anteilsübertragung der Regulierungsbehörde mitzuteilen. Stehen Anteile des Antragstellers im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch deren Eigentumsverhältnisse bekannt zu geben, Treuhandverhältnisse sind offen zu legen. Diese Verpflichtungen lassen andere gesetzliche Offenlegungspflichten unberührt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40017250","since":"2001-04-01"} -->
+<!-- {"label":"§ 6","id":"NOR40054391","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Auswahlgrundsätze
-§ 6. (1) Bewerben sich mehrere Antragsteller, die die gesetzlichen Voraussetzungen (§ 5 Abs. 1 und 2) erfüllen, um eine Zulassung, so hat die Regulierungsbehörde dem Antragsteller den Vorrang einzuräumen,
+**Auswahlgrundsätze**
+§6. (1) Bewerben sich mehrere Antragsteller, die die gesetzlichen Voraussetzungen (§5 Abs.2 und 3) erfüllen, um eine Zulassung, so hat die Regulierungsbehörde dem Antragsteller den Vorrang einzuräumen,
 - 1. bei dem auf Grund der vorgelegten Unterlagen sowie der Ergebnisse des Verfahrens die Zielsetzungen dieses Gesetzes am besten gewährleistet erscheinen, insbesondere indem insgesamt eine bessere Gewähr für eine größere Meinungsvielfalt geboten wird sowie ein eigenständiges, auf die Interessen im Verbreitungsgebiet Bedacht nehmendes Programmangebot zu erwarten ist oder im Fall von Spartenprogrammen im Hinblick auf das bereits bestehende Gesamtangebot an nach diesem Bundesgesetz verbreiteten Programmen von dem geplanten Programm ein besonderer Beitrag zur Meinungsvielfalt im Versorgungsgebiet zu erwarten ist und
-- 2. von dem oder von der zu erwarten ist, dass das Programm den größeren Umfang an eigengestalteten Beiträgen aufweist.
-(2) Die Behörde hat auch zu berücksichtigen, ob einer der Antragsteller bereits bisher die zu vergebende Zulassung entsprechend dem Gesetz ausgeübt hat.
+- 2. von dem zu erwarten ist, dass das Programm den größeren Umfang an eigengestalteten Beiträgen aufweist.
+(2) Die Behörde hat auch zu berücksichtigen, ob einer der Antragsteller bereits bisher die zu vergebende Zulassung entsprechend dem Gesetz ausgeübt hat und bei dieser Beurteilung insbesondere darauf Bedacht zu nehmen, inwieweit sich daraus verlässlichere Prognosen für die Dauerhaftigkeit der Hörfunkveranstaltung ableiten lassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40017251","since":"2001-04-01"} -->
+<!-- {"label":"§ 7","id":"NOR40054392","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
 3. Abschnitt
 Hörfunkveranstalter
 § 7. (1) Hörfunkveranstalter oder ihre Mitglieder müssen österreichische Staatsbürger oder juristische Personen oder Personengesellschaften des Handelsrechts mit Sitz im Inland sein.
 (2) Ist der Hörfunkveranstalter in der Rechtsform einer Kapitalgesellschaft, Personengesellschaft oder Genossenschaft organisiert, dürfen höchstens 49 vH der Anteile im Eigentum Fremder oder im Eigentum von juristischen Personen oder Personengesellschaften stehen, die unter der einheitlichen Leitung eines Fremden oder eines Unternehmens mit Sitz im Ausland stehen oder bei welchem Fremde oder juristische Personen oder Personengesellschaften mit Sitz im Ausland die in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Handelsgesetzbuches, dRGBl. S 219/1897, angeführten Einflussmöglichkeiten haben.
 (3) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern, juristische Personen und Personengesellschaften mit Sitz im Hoheitsgebiet einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind solchen mit Sitz im Inland gleichgestellt.
-(4) Aktien haben auf Namen zu lauten. Treuhandverhältnisse sind offen zu legen. Treuhändisch gehaltene Anteile werden Anteilen des Treugebers gleichgehalten. Eine Übertragung von Kapitalanteilen ist an die Zustimmung der Gesellschaft gebunden. Anteile einer Privatstiftung nach dem Privatstiftungsgesetz, BGBl. Nr. 694/1993, werden Anteilen des Stifters gleichgehalten, sofern dem Stifter auf Grund faktischer Verhältnisse ein Einfluss auf die Tätigkeit der Stiftung zukommt, der einem in § 9 Abs. 4 Z 1 angeführten Einfluss vergleichbar ist. Diese Bestimmung gilt auch für ausländische Rechtspersonen, die einer Stiftung gleichzuhalten sind.
-(5) Der Hörfunkveranstalter hat die zum Zeitpunkt der Antragstellung um eine Zulassung bestehenden Eigentums- oder Mitgliederverhältnisse zusammen mit dem Antrag sowie alle diesbezüglichen Änderungen binnen 14 Tagen der Regulierungsbehörde mitzuteilen. Stehen Anteile des Hörfunkveranstalters im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch deren Eigentumsverhältnisse bekannt zu geben, Treuhandverhältnisse sind offen zu legen. Diese Verpflichtungen lassen andere gesetzliche Offenlegungspflichten unberührt.
-(6) Werden mehr als 50 vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung oder einer Feststellung nach diesem Absatz beim Hörfunkveranstalter bestehen, an Dritte übertragen, hat der Hörfunkveranstalter diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Mehrere Übertragungen sind zusammenzurechnen. Die Regulierungsbehörde hat spätestens innerhalb einer Frist von acht Wochen ab der Anzeige festzustellen, ob unter den geänderten Verhältnissen den Bestimmungen des § 5 Abs. 2 sowie der §§ 7 bis 9 entsprochen wird. Die Zulassung ist zu widerrufen, wenn der Hörfunkveranstalter entgegen dieser Feststellung eine Übertragung der Anteile vorgenommen hat.
+(4) Aktien haben auf Namen zu lauten. Treuhandverhältnisse sind offen zu legen. Treuhändisch gehaltene Anteile werden Anteilen des Treugebers gleichgehalten. Die Übertragung von Kapitalanteilen bedarf der Zustimmung durch Gesellschafterbeschluss. Anteile einer Privatstiftung nach dem Privatstiftungsgesetz, BGBl. Nr. 694/1993, werden Anteilen des Stifters gleichgehalten, sofern dem Stifter auf Grund faktischer Verhältnisse ein Einfluss auf die Tätigkeit der Stiftung zukommt, der einem in § 9 Abs. 4 Z 1 angeführten Einfluss vergleichbar ist. Diese Bestimmung gilt auch für ausländische Rechtspersonen, die einer Stiftung gleichzuhalten sind.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 97/2004)
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 97/2004)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40054393","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
@@ -110,67 +113,72 @@ Hörfunkveranstalter
 - 5. juristische Personen oder Personengesellschaften, an denen die in Z1 bis 4 genannten Rechtsträger unmittelbar beteiligt sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40017253","since":"2001-04-01"} -->
+<!-- {"label":"§ 9","id":"NOR40054394","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Beteiligungen von Medieninhabern
-§ 9. (1) Eine Person oder Personengesellschaft kann Inhaber mehrerer Zulassungen sein, solange sich die von den Zulassungen umfassten Versorgungsgebiete nicht überschneiden. Ferner dürfen sich die einer Person oder Personengesellschaft zuzurechnenden Versorgungsgebiete nicht überschneiden. Ein Versorgungsgebiet ist einer Person dann zuzurechnen, wenn sie bei einem Zulassungsinhaber unmittelbar über Beteiligungen oder Einflussmöglichkeiten im Sinne des Abs. 4 Z 1 verfügt.
-(2) Die Einwohnerzahl in den einem Medienverbund zuzurechnenden Versorgungsgebieten darf zwölf Millionen nicht überschreiten, wobei die Einwohnerzahl in den einer Person oder Personengesellschaft des Medienverbundes zuzurechnenden Versorgungsgebieten acht Millionen nicht überschreiten darf. Für die Zwecke dieses Absatzes ist ein Versorgungsgebiet einem Medienverbund dann zuzurechnen, wenn eine Person oder Personengesellschaft des Medienverbundes selbst Zulassungsinhaber für dieses Versorgungsgebiet ist oder bei einem Zulassungsinhaber unmittelbar über Beteiligungen oder Einflussmöglichkeiten im Sinne des Abs. 4 Z 1 verfügt.
+**Beteiligungen von Medieninhabern**
+§9. (1) Eine Person oder Personengesellschaft kann Inhaber mehrerer Zulassungen sein, solange sich die von den Zulassungen umfassten Versorgungsgebiete nicht überschneiden. Ferner dürfen sich die einer Person oder Personengesellschaft zuzurechnenden Versorgungsgebiete nicht überschneiden. Ein Versorgungsgebiet ist einer Person dann zuzurechnen, wenn sie bei einem Zulassungsinhaber unmittelbar über Beteiligungen oder Einflussmöglichkeiten im Sinne des Abs.4 Z1 verfügt.
+(2) Die Einwohnerzahl in den einem Medienverbund zuzurechnenden Versorgungsgebieten darf zwölf Millionen nicht überschreiten, wobei die Einwohnerzahl in den einer Person oder Personengesellschaft des Medienverbundes zuzurechnenden Versorgungsgebieten acht Millionen nicht überschreiten darf. Für die Zwecke dieses Absatzes ist ein Versorgungsgebiet einem Medienverbund dann zuzurechnen, wenn eine Person oder Personengesellschaft des Medienverbundes selbst Zulassungsinhaber für dieses Versorgungsgebiet ist oder bei einem Zulassungsinhaber unmittelbar über Beteiligungen oder Einflussmöglichkeiten im Sinne des Abs.4 Z1 verfügt.
 (3) Personen oder Personengesellschaften desselben Medienverbundes dürfen denselben Ort des Bundesgebietes, abgesehen von technisch unvermeidbaren Überschneidungen (spill over), nicht mehr als zweimal versorgen.
 (4) Als mit einem Medieninhaber verbunden gelten Personen oder Personengesellschaften,
-- 1. die bei einem Medieninhaber mehr als 25 vH der Kapitalanteile oder Stimmrechte halten oder einen beherrschenden Einfluss haben oder über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Handelsgesetzbuches geregelten Einflussmöglichkeiten verfügen;
-- 2. bei welchen eine der in Z 1 genannten Personen oder Personengesellschaften mehr als 25 vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Handelsgesetzbuches geregelten Einflussmöglichkeiten verfügt;
-- 3. bei welchen ein Medieninhaber mehr als 25 vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Handelsgesetzbuches aufgezählten Einflussmöglichkeiten verfügt.
-Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von mehr als 25 vH gleichgestellt, wenn eine oder mehrere mittelbare Beteiligungen bestehen und die Beteiligung auf jeder Stufe mehr als 25 vH erreicht. Beteiligungen von Medieninhabern oder von mit diesen gemäß diesem Absatz verbundenen Personen auf derselben Stufe sind für die Ermittlung der 25 vH Grenze zusammenzurechnen.
+- 1. die bei einem Medieninhaber mehr als 25vH der Kapitalanteile oder Stimmrechte halten oder einen beherrschenden Einfluss haben oder über eine der in §244 Abs.2 in Verbindung mit Abs.4 und 5 des Handelsgesetzbuches geregelten Einflussmöglichkeiten verfügen;
+- 2. bei welchen eine der in Z1 genannten Personen oder Personengesellschaften mehr als 25vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in §244 Abs.2 in Verbindung mit Abs.4 und 5 des Handelsgesetzbuches geregelten Einflussmöglichkeiten verfügt;
+- 3. bei welchen ein Medieninhaber mehr als 25vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in §244 Abs.2 in Verbindung mit Abs.4 und 5 des Handelsgesetzbuches aufgezählten Einflussmöglichkeiten verfügt.
+Für die Zwecke dieses Absatzes ist es einer direkten Kapitalbeteiligung von mehr als 25vH gleichgestellt, wenn eine oder mehrere mittelbare Beteiligungen bestehen und die Beteiligung auf jeder Stufe mehr als 25vH erreicht. Beteiligungen von Medieninhabern oder von mit diesen gemäß diesem Absatz verbundenen Personen auf derselben Stufe sind für die Ermittlung der 25vH Grenze zusammenzurechnen.
 (5) Ein Medieninhaber darf nicht Mitglied eines als Verein organisierten Hörfunkveranstalters sein.
-(6) Das Kartellgesetz 1988, BGBl. Nr. 600, bleibt unberührt.
+(6) (Anm.: aufgehoben durch BGBl.I Nr.97/2004)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40017254","since":"2001-04-01"} -->
+<!-- {"label":"§ 10","id":"NOR40054395","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-3. Abschnitt
-Frequenzzuordnung
-§ 10. (1) Die Regulierungsbehörde hat die drahtlosen terrestrischen Übertragungskapazitäten nach Frequenz und Standort dem Österreichischen Rundfunk und den privaten Hörfunkveranstaltern unter Berücksichtigung der topographischen Verhältnisse, der technischen Gegebenheiten und der internationalen fernmelderechtlichen Verpflichtungen Österreichs nach Maßgabe und in der Reihenfolge folgender Kriterien zuzuordnen:
-- 1. Für den Österreichischen Rundfunk ist eine Versorgung im Sinne des § 3 RFG, BGBl. Nr. 379/1984, mit höchstens vier Programmen des Hörfunks zu gewährleisten, wobei für das vierte Programm der Versorgungsgrad der zum Betrieb eines Rundfunkempfangsgerätes (Hörfunk) berechtigten Bewohner des Bundesgebietes ausreicht, wie er am 1. Mai 1997 in jedem Bundesland besteht.
-- 2. Darüber hinaus zur Verfügung stehende Übertragungskapazitäten sind auf Antrag bereits bestehenden Versorgungsgebieten zur Verbesserung der Versorgung zuzuweisen, sofern sie nicht für weitere Planungen insbesondere für die Schaffung eines Versorgungsgebietes für bundesweiten Hörfunk herangezogen werden können.
-- 3. Nach Maßgabe darüber hinaus verfügbarer Übertragungskapazitäten ist ein Versorgungsgebiet für bundesweiten privaten Hörfunk zu schaffen.
-- 4. Weitere verfügbare Übertragungskapazitäten sind entweder für die Schaffung neuer Versorgungsgebiete oder die Erweiterung bestehender Versorgungsgebiete von Hörfunkveranstaltern heranzuziehen. Bei dieser Auswahl ist auf die Meinungsvielfalt in einem Verbreitungsgebiet, die Bevölkerungsdichte, die Wirtschaftlichkeit der Hörfunkveranstaltung sowie auf politische, soziale, kulturelle Zusammenhänge Bedacht zu nehmen.
+**4. Abschnitt**
+**Frequenzzuordnung**
+§10. (1) Die Regulierungsbehörde hat die drahtlosen terrestrischen Übertragungskapazitäten nach Frequenz und Standort dem Österreichischen Rundfunk und den privaten Hörfunkveranstaltern unter Berücksichtigung der topographischen Verhältnisse, der technischen Gegebenheiten und der internationalen fernmelderechtlichen Verpflichtungen Österreichs nach Maßgabe und in der Reihenfolge folgender Kriterien zuzuordnen:
+- 1. Für den Österreichischen Rundfunk ist eine Versorgung im Sinne des §3 ORF-G, BGBl. Nr.379/1984, mit höchstens drei österreichweit sowie neun bundeslandweit empfangbaren Programmen des Hörfunks zu gewährleisten, wobei für das dritte österreichweite Programm der Versorgungsgrad der zum Betrieb eines Rundfunkempfangsgerätes (Hörfunk) berechtigten Bewohner des Bundesgebietes ausreicht, wie er am 1.Mai 1997 in jedem Bundesland bestand;
+- 2. darüber hinaus verfügbare Übertragungskapazitäten sind Hörfunkveranstaltern auf Antrag zur Verbesserung der Versorgung im bestehenden Versorgungsgebiet zuzuordnen, sofern sie dafür geeignet sind und eine effiziente Nutzung des Frequenzspektrums gewährleistet ist;
+- 3. darüber hinaus verfügbare Übertragungskapazitäten sind auf Antrag für den Ausbau der Versorgung durch den Inhaber einer bundesweiten Zulassung zuzuordnen. Bei der Auswahl zugunsten eines Inhabers einer bundesweiten Zulassung ist jenem der Vorzug einzuräumen, dessen Versorgungsgebiet in Bevölkerungsanteilen berechnet kleiner ist;
+- 4. darüber hinaus verfügbare Übertragungskapazitäten sind auf Antrag entweder für die Erweiterung bestehender Versorgungsgebiete heranzuziehen oder die Schaffung neuer Versorgungsgebiete zuzuordnen. Bei dieser Auswahl ist auf die Meinungsvielfalt in einem Verbreitungsgebiet, die Bevölkerungsdichte, die Wirtschaftlichkeit der Hörfunkveranstaltung sowie auf politische, soziale, kulturelle Zusammenhänge Bedacht zu nehmen. Für die Erweiterung ist Voraussetzung, dass durch die Zuordnung ein unmittelbarer Zusammenhang mit dem bestehenden Versorgungsgebiet gewährleistet ist. Für die Schaffung eines neuen Versorgungsgebietes muss gewährleistet sein, dass den Kriterien des §12 Abs.6 entsprochen wird.
 (2) Doppel- und Mehrfachversorgungen sind nach Möglichkeit zu vermeiden.
-(3) Bei der erstmaligen Erteilung von Zulassungen nach diesem Bundesgesetz ist von jener Zuordnung von Übertragungskapazitäten zu Versorgungsgebieten auszugehen, wie sie im Frequenznutzungsplan, BGBl. II Nr. 112/2000, vorgenommen wurde.
+(3) Die Regulierungsbehörde kann durch Verordnung Übertragungskapazitäten bestimmen, die zur Planung neuer Versorgungsgebiete reserviert werden. Die Festlegung hat unter Berücksichtigung des Grundsatzes der Frequenzökonomie zu erfolgen, wobei darauf Bedacht zu nehmen ist, gegebenenfalls durch die Verbindung mehrerer Übertragungskapazitäten möglichst großräumige Versorgungsgebiete zu schaffen, um eine wirtschaftliche Hörfunkveranstaltung zu ermöglichen. Die Verordnung ist jährlich zu überprüfen.
+(4) Übertragungskapazitäten, die gemäß §13 Abs.1 Z1, 2 oder 4 ausgeschrieben wurden, können nur in ihrer Gesamtheit gemäß Abs.1 Z4 beantragt und zugeordnet werden. §12 Abs.2, 7 und 8 sind anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40017255","since":"2001-04-01"} -->
+<!-- {"label":"§ 11","id":"NOR40054396","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Überprüfung der Zuordnung
-§ 11. (1) Die Regulierungsbehörde hat die Zuordnung von Übertragungskapazitäten zu den Versorgungsgebieten von Hörfunkveranstaltern sowie zum Österreichischen Rundfunk fortlaufend von Amts wegen auf ihre Übereinstimmung mit den Kriterien des § 10 zu überprüfen und die Nutzungsberechtigung für einzelne Übertragungskapazitäten, die länger als zwei Jahre nicht regelmäßig zur Programmverbreitung genutzt werden, zu entziehen sowie gemäß § 13 auszuschreiben.
-(2) Die Regulierungsbehörde hat die Zuordnung von Übertragungskapazitäten fortlaufend dahingehend zu überprüfen, ob durch die Nutzung bereits zugeordneter Übertragungskapazitäten in bestimmten Versorgungsgebieten Doppel- und Mehrfachversorgungen entstanden sind. Stellt die Regulierungsbehörde nach Anhörung des Nutzers der Übertragungskapazitäten fest, dass eine Doppel- oder Mehrfachversorgung in dem betreffenden Versorgungsgebiet vorliegt, so hat sie die Nutzungsberechtigung für die Übertragungskapazität dem bisherigen Nutzer zu entziehen und die Übertragungskapazität gemäß § 13 auszuschreiben.
+**Überprüfung der Zuordnung**
+§11. (1) Die Regulierungsbehörde hat die Zuordnung von Übertragungskapazitäten zu den Versorgungsgebieten von Hörfunkveranstaltern sowie zum Österreichischen Rundfunk fortlaufend von Amts wegen auf ihre Übereinstimmung mit den Kriterien des §10 zu überprüfen und die Nutzungsberechtigung für einzelne Übertragungskapazitäten, die länger als zwei Jahre nicht regelmäßig zur Programmverbreitung genutzt werden, zu entziehen.
+(2) Die Regulierungsbehörde hat die Zuordnung von Übertragungskapazitäten fortlaufend dahingehend zu überprüfen, ob durch die Nutzung bereits zugeordneter Übertragungskapazitäten in bestimmten Versorgungsgebieten Doppel- und Mehrfachversorgungen entstanden sind. Stellt die Regulierungsbehörde fest, dass eine Doppel- oder Mehrfachversorgung in dem betreffenden Versorgungsgebiet vorliegt, so hat sie
+- 1. die Nutzungsberechtigung für die Übertragungskapazität dem bisherigen Nutzungsberechtigten zu entziehen, oder
+- 2. sofern bei gänzlichem Wegfall der Übertragungskapazität ein Versorgungsmangel innerhalb des Versorgungsgebietes auftreten würde, dem Nutzungsberechtigten geeignete Maßnahmen (wie insbesondere eine Standortverlegung, Leistungsreduktion oder Änderung der Hauptstrahlrichtung oder des Antennendiagramms) aufzutragen, um die Doppel- oder Mehrfachversorgung zu vermeiden; zu diesem Zweck kann auch eine Änderung der Frequenz oder sonstiger technischer Parameter aufgetragen werden.
+Für die Durchführung der Maßnahmen im Sinne der Z2 ist dem Nutzungsberechtigten der Übertragungskapazität auf Antrag eine angemessene Frist einzuräumen. Bei der Festlegung der Frist ist das Maß der Doppel- oder Mehrfachversorgung und der mit dem Abbau der Doppel- oder Mehrfachversorgung einhergehende Vorteil der ökonomischeren Frequenznutzung einerseits und die wirtschaftliche Zumutbarkeit, insbesondere unter Berücksichtigung der Zulassungsdauer oder der Befristung der Frequenznutzungsbewilligung, andererseits zu berücksichtigen. Die Frist darf ein Jahr nicht unter- und neun Jahre nicht überschreiten. Mit dem Bescheid über die dem Nutzungsberechtigten aufgetragenen Maßnahmen im Sinne der Z2 kann auch die Bewilligung oder Änderung der fernmelderechtlichen Bewilligungen für die Nutzung der Übertragungskapazität verbunden werden. Ist der Österreichische Rundfunk Nutzungsberechtigter der Übertragungskapazität, hat die Regulierungsbehörde bei ihrer Entscheidung gemäß Z1 dessen Verpflichtungen gemäß §3 ORF-G und bei Entscheidungen gemäß Z2 dessen Verpflichtungen nach §7 ORF-G, §15 Abs.1 PrR-G sowie §19 Abs.1 PrTV-G zu berücksichtigen.
+(3) Übertragungskapazitäten, die nach Abs.1 und 2 dem bisherigen Nutzungsberechtigten entzogen wurden, sind gemäß §13 Abs.2 auszuschreiben, sofern die Übertragungskapazitäten nicht durch Verordnung gemäß §10 Abs.3 zur Schaffung neuer Versorgungsgebiete reserviert werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40017256","since":"2001-04-01"} -->
+<!-- {"label":"§ 12","id":"NOR40054397","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Zuordnung neuer Übertragungskapazitäten
-§ 12. (1) Noch nicht zugeordnete Übertragungskapazitäten kann die Regulierungsbehörde auf Antrag nach Maßgabe der Kriterien des § 10 und unter Berücksichtigung der topographischen Verhältnisse, der technischen Gegebenheiten und der internationalen fernmelderechtlichen Verpflichtungen Österreichs, dem Österreichischen Rundfunk, oder bestehenden Versorgungsgebieten von Hörfunkveranstaltern zuordnen oder für die Schaffung eines neuen Versorgungsgebietes heranziehen.
-(2) Dem Österreichischen Rundfunk sind zusätzliche Übertragungskapazitäten zuzuordnen, wenn dies zur Sicherstellung der Versorgung mit Programmen gemäß § 10 Z 1 notwendig ist.
-(3) Ein Antrag gemäß Abs. 1 hat die technischen Parameter, insbesondere den geplanten Sendestandort, die geplante Frequenz, die Sendestärke und die Antennencharakteristik für die beabsichtigte Nutzung der Übertragungskapazität sowie die nachweislich für die Erstellung des technischen Konzepts angefallenen Aufwendungen zu enthalten. Bezieht sich der Antrag auf Schaffung eines neuen Versorgungsgebietes, so hat der Antrag gleichzeitig die Angaben gemäß § 5 zu enthalten.
-(4) Erweist sich nach Prüfung durch die Regulierungsbehörde die beantragte Zuordnung von Übertragungskapazitäten oder die Schaffung eines neuen Versorgungsgebietes als fernmeldetechnisch realisierbar, so hat die Regulierungsbehörde unter Berücksichtigung datenschutzrechtlicher Bestimmungen das Antragsbegehren in geeigneter Weise öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einspruchsmöglichkeit gemäß Abs. 5 hinzuweisen.
-(5) Wird gegen die beantragte Zuordnung oder Schaffung eines neuen Versorgungsgebietes innerhalb von vier Wochen ab Bekanntmachung bei der Regulierungsbehörde ein begründeter Einspruch erhoben, hat die Regulierungsbehörde unter der Voraussetzung der fernmeldetechnischen Realisierbarkeit die Übertragungskapazität gemäß § 13 auszuschreiben. Wird innerhalb der Frist kein Einspruch erhoben, kann die Übertragungskapazität bei Vorliegen der sonstigen Voraussetzungen nach diesem Bundesgesetz dem Antragsteller zugeordnet werden oder bei Vorliegen der Voraussetzungen nach diesem Bundesgesetz eine Zulassung erteilt werden.
-(6) Ein begründeter Einspruch gemäß Abs. 5 liegt dann vor, wenn in nachvollziehbarer Weise behauptet wird, die Übertragungskapazität könnte
-- 1. zur Verbesserung der Versorgung in einem anderen bestehenden Versorgungsgebiet oder
-- 2. zur Erweiterung eines bestehenden Versorgungsgebietes oder
-- 3. zur Schaffung eines neuen Versorgungsgebietes
-herangezogen werden.
-(7) Wird die Übertragungskapazität einer Person oder Personengesellschaft zugeordnet, die erst anlässlich der Ausschreibung (§ 13) einen Antrag eingebracht hat, so hat diese dem ursprünglichen Antragsteller gemäß Abs. 3 die nachweislich angefallenen Aufwendungen für die Erstellung des technischen Konzepts, das als Grundlage für die Ausschreibung gedient hat, zu ersetzen.
-(8) Ansprüche gemäß Abs. 7 sind auf dem Zivilrechtsweg geltend zu machen. Die Regulierungsbehörde kann im Streitfall um Schlichtung ersucht werden.
+**Zuordnung neuer Übertragungskapazitäten**
+§12. (1) Noch nicht zugeordnete Übertragungskapazitäten kann die Regulierungsbehörde auf Antrag nach Maßgabe der Kriterien des §10 und unter Berücksichtigung der topographischen Verhältnisse, der technischen Gegebenheiten und der internationalen fernmelderechtlichen Verpflichtungen Österreichs, dem Österreichischen Rundfunk, oder bestehenden Versorgungsgebieten von Hörfunkveranstaltern zuordnen oder für die Schaffung eines neuen Versorgungsgebietes heranziehen.
+(2) Ein Antrag gemäß Abs.1 hat die technischen Parameter, insbesondere den geplanten Sendestandort, die geplante Frequenz, die Sendestärke und die Antennencharakteristik für die beabsichtigte Nutzung der Übertragungskapazität, eine Darstellung über die geplante Versorgungswirkung der beantragten Übertragungskapazität, sowie die nachweislich für die Erstellung des technischen Konzepts angefallenen Aufwendungen zu enthalten. Bezieht sich der Antrag auf die Verbesserung der Versorgung im Sinne des §10 Abs.1 Z2, so ist darzulegen, welche konkreten Versorgungsmängel durch die beantragte Übertragungskapazität behoben werden sollen. Bezieht sich der Antrag auf Erweiterung eines bestehenden Versorgungsgebietes, so hat der Antrag gleichzeitig Angaben zu den Kriterien gemäß §10 Abs.1 Z4 zu enthalten und darzulegen, welche technische Reichweite (Wohnbevölkerung) voraussichtlich mit der beantragten Übertragungskapazität erzielt werden kann. Bezieht sich der Antrag auf Schaffung eines neuen Versorgungsgebietes, so hat der Antrag gleichzeitig die Angaben gemäß §5 zu enthalten und darzulegen, welche technische Reichweite (Wohnbevölkerung) voraussichtlich mit der beantragten Übertragungskapazität erzielt werden kann. Liegt die technische Reichweite unter 50000 Personen, so hat ein Antrag auf Schaffung eines neuen Versorgungsgebietes zusätzlich Angaben zu den Kriterien gemäß Abs.6 zu enthalten.
+(3) Erweist sich nach Prüfung durch die Regulierungsbehörde die beantragte Zuordnung von Übertragungskapazitäten als fernmeldetechnisch realisierbar, so hat die Regulierungsbehörde
+- 1. im Falle einer vom Österreichischen Rundfunk beantragten Zuordnung einer Übertragungskapazität diese dem Österreichischen Rundfunk zuzuordnen, wenn dies zur Sicherstellung der Versorgung mit Programmen gemäß §10 Abs.1 Z1 erforderlich ist;
+- 2. im Falle eines Antrags auf Verbesserung der Versorgung in einem bestehenden Versorgungsgebiet eines Hörfunkveranstalters diesem die beantragte Übertragungskapazität zuzuordnen, sofern in einem Verfahren nach Abs.4 kein Antrag gestellt wurde. Kann ein Hörfunkveranstalter, der einen Antrag nach Abs.4 gestellt hat, nachweisen, dass die Zuordnung der beantragten Übertragungskapazität zu seinem Versorgungsgebiet eine größere Verbesserung der in seinem Versorgungsgebiet bestehenden Versorgungsmängel bewirkt, ist diesem Veranstalter die Übertragungskapazität zuzuordnen. Das Ausmaß der Verbesserung ist nach dem Grundsatz der Frequenzökonomie, insbesondere unter Bedachtnahme auf die Vermeidung von Doppel- und Mehrfachversorgungen, der Anzahl der von den Versorgungsmängeln betroffenen Personen (Wohnbevölkerung), der flächenmäßigen Ausdehnung und der Schwere der Versorgungsmängel zu beurteilen;
+- 3. im Falle eines Antrags auf Erweiterung eines bestehenden Versorgungsgebietes oder auf Schaffung eines neuen Versorgungsgebietes das Verfahren nach Abs.5 einzuleiten.
+(4) Ein Antrag auf Verbesserung ist nach fernmeldetechnischer Prüfung jenen Hörfunkveranstaltern bekannt zu machen, die im Gebiet, welches durch die beantragte Übertragungskapazität versorgt werden könnte, zugelassen sind. Diese Hörfunkveranstalter haben das Recht, binnen zwei Wochen ab Zustellung der Bekanntmachung die Zuordnung der Übertragungskapazität zu beantragen, wenn diese Übertragungskapazität auch zur Verbesserung der Versorgung in ihrem Versorgungsgebiet dienen könnte. Auf dieses Recht ist in der Bekanntmachung hinzuweisen. Im Antrag ist darzulegen, welche konkreten Versorgungsmängel durch die Zuordnung der Übertragungskapazität behoben werden sollen. Weiters hat dieser Antrag eine Darstellung über die beantragte Übertragungskapazität gemäß §5 Abs.2 Z3 zu enthalten.
+(5) Richtet sich der Antrag auf die Erweiterung eines bestehenden oder die Schaffung eines neuen Versorgungsgebietes, so ist - sofern der Antrag nicht gemäß Abs.6 abzuweisen oder die Übertragungskapazität gemäß §10 Abs.3 zu reservieren ist - eine Ausschreibung gemäß §13 Abs.1 Z3 vorzunehmen.
+(6) Ein Antrag auf Schaffung eines neuen Versorgungsgebietes ist abzuweisen, wenn die beantragten Übertragungskapazitäten eine technische Reichweite von weniger als 50000 Personen aufweisen und der Antragsteller nicht nachweist, dass eine eigenständige Hörfunkveranstaltung im Versorgungsgebiet besonderen lokalen Bedürfnissen dient und dass ungeachtet der geringen Reichweite die Hörfunkveranstaltung auf Dauer finanzierbar ist. Ein Antrag auf Schaffung eines neuen Versorgungsgebietes ist weiters abzuweisen, wenn die beantragten Übertragungskapazitäten eine technische Reichweite von 50000 bis 100000 Personen aufweisen und unter Berücksichtigung der bereits bestehenden Versorgung mit Programmen nach diesem Bundesgesetz sowie der Wettbewerbssituation am Hörfunkmarkt im beantragten Versorgungsgebiet eine auf Dauer finanzierbare Programmveranstaltung nicht zu erwarten ist.
+(7) Wird die Übertragungskapazität einer Person oder Personengesellschaft zugeordnet, die erst anlässlich des Verfahrens gemäß Abs.4 oder der Ausschreibung (§13) einen Antrag eingebracht hat, so hat diese dem ursprünglichen Antragsteller gemäß Abs.2 die nachweislich angefallenen Aufwendungen für die Erstellung des technischen Konzepts, das als Grundlage für die Ausschreibung gedient hat, zu ersetzen.
+(8) Ansprüche gemäß Abs.7 sind auf dem Zivilrechtsweg geltend zu machen. Die Regulierungsbehörde kann im Streitfall vor Anrufung der Zivilgerichte um Schlichtung ersucht werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40017257","since":"2001-04-01"} -->
+<!-- {"label":"§ 13","id":"NOR40054398","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Ausschreibung von Übertragungskapazitäten
-§ 13. (1) Eine Ausschreibung von Übertragungskapazitäten gemäß Abs. 2 hat neben den in § 11 genannten Fällen stattzufinden,
-- 1. sechs Monate vor Ablauf einer erteilten Zulassung;
-- 2. unverzüglich nach Erlöschen einer Zulassung gemäß § 3 Abs. 3;
-- 3. wenn die Zulassung vom Verfassungs- oder Verwaltungsgerichtshof aufgehoben wurde.
-- 4. bei Vorliegen eines begründeten Einspruches gemäß § 12.
-(2) Die Regulierungsbehörde hat dabei die verfügbaren Übertragungskapazitäten im "Amtsblatt zur Wiener Zeitung" und durch Bekanntmachung in weiteren österreichischen Tageszeitungen und in sonstiger geeigneter Weise auszuschreiben und dabei eine mindestens zweimonatige Frist zu bestimmen, innerhalb deren Anträge auf Zuordnung der Übertragungskapazität zu einem bestehenden Versorgungsgebiet oder auf Zulassung zur Veranstaltung von Hörfunk im ausgeschriebenen Versorgungsgebiet nach diesem Bundesgesetz gestellt werden können.
+**Ausschreibung von Übertragungskapazitäten**
+§13. (1) Eine Ausschreibung von Übertragungskapazitäten gemäß Abs.2 hat neben den in §11 Abs.3 genannten Fällen stattzufinden:
+- 1. frühestens zwölf Monate, spätestens jedoch sechs Monate vor Ablauf einer erteilten Zulassung nach §3 Abs.1;
+- 2. unverzüglich nach Erlöschen einer Zulassung gemäß §3 Abs.3, sofern die Übertragungskapazitäten nicht durch Verordnung gemäß §10 Abs.3 zur Schaffung neuer Versorgungsgebiete reserviert werden;
+- 3. bei Vorliegen eines fernmeldetechnisch realisierbaren Antrags auf Erweiterung eines bestehenden oder Schaffung eines neuen Versorgungsgebietes, sofern die Übertragungskapazitäten nicht durch Verordnung gemäß §10 Abs.3 zur Schaffung neuer Versorgungsgebiete reserviert werden;
+- 4. von Amts wegen, wenn auf der Grundlage gemäß §10 Abs.3 reservierter Übertragungskapazitäten die Schaffung eines neuen Versorgungsgebietes möglich ist, das eine technische Reichweite von zumindest 100000 Personen in einem politisch, sozial, wirtschaftlich und kulturell zusammenhängenden Gebiet aufweist.
+(2) Die Regulierungsbehörde hat dabei die verfügbaren Übertragungskapazitäten im “Amtsblatt zur Wiener Zeitung” und durch Bekanntmachung in weiteren österreichischen Tageszeitungen und in sonstiger geeigneter Weise auszuschreiben und dabei eine mindestens zweimonatige Frist zu bestimmen, innerhalb derer Anträge auf Zuordnung der Übertragungskapazität zu einem bestehenden Versorgungsgebiet oder auf Zulassung zur Veranstaltung von Hörfunk im ausgeschriebenen Versorgungsgebiet nach diesem Bundesgesetz gestellt werden können.
+(3) Die Ausschreibung gemäß Abs.1 Z3 kann auf bestehende Hörfunkveranstalter zur Erweiterung bestehender Versorgungsgebiete beschränkt werden, wenn sich der der Ausschreibung zugrundeliegende Antrag auf die Erweiterung eines bestehenden Versorgungsgebietes richtet und die beantragte Übertragungskapazität eine technische Reichweite von weniger als 50000 Personen aufweist. In diesem Fall kann die Bekanntmachung gemäß Abs.2 durch direkte Verständigung der betreffenden Hörfunkveranstalter ersetzt werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40017258","since":"2001-04-01"} -->
@@ -179,30 +187,31 @@ Ausschreibung von Übertragungskapazitäten
 §14. Die Regulierungsbehörde hat ein laufendes Verzeichnis (Frequenzbuch) der Zuordnung der drahtlosen terrestrischen Übertragungskapazitäten nach Frequenz und Standort zu den Versorgungsgebieten privater Hörfunkveranstalter sowie der Zuordnung der Übertragungskapazitäten zum Österreichischen Rundfunk zu führen. Das Frequenzbuch ist laufend zu aktualisieren und in geeigneter Weise zu veröffentlichen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40017259","since":"2001-04-01"} -->
+<!-- {"label":"§ 15","id":"NOR40054399","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Sendeanlagen
-§ 15. (1) Die auf Grund dieses Bundesgesetzes gestalteten Hörfunkprogramme können auch über die Sendeanlagen des Österreichischen Rundfunks verbreitet werden, sofern dies technisch vertretbar ist. Der ORF hat diesbezüglich eine vertragliche Regelung unter Zugrundelegung eines angemessenen Entgelts mit dem Rundfunkveranstalter zu treffen.
-(2) Der ORF hat die Sendeanlagen zu gleichwertigen Bedingungen und in derselben Qualität bereitzustellen, wie er dies für die Verbreitung der von ihm veranstalteten Programme vornimmt.
-(3) In Streitfällen über die Angemessenheit des Entgelts oder die technische Vertretbarkeit entscheidet die Regulierungsbehörde.
+**Mitbenutzung der Sendeanlagen**
+§15. (1) Der Österreichische Rundfunk hat im Rahmen der technischen Möglichkeiten anderen Hörfunkveranstaltern die Mitbenutzung seiner Sendeanlagen gegen angemessenes Entgelt zu gestatten.
+(2) Der Österreichische Rundfunk hat die Sendeanlagen zu gleichwertigen Bedingungen und in derselben Qualität bereitzustellen, die er auch für die Verbreitung der von ihm veranstalteten Programme einsetzt.
+(3) Auf Nachfrage eines Hörfunkveranstalters hat der Österreichische Rundfunk ein Angebot zur Mitbenutzung abzugeben. Kommt eine Vereinbarung über das Mitbenutzungsrecht oder über das angemessene Entgelt binnen einer Frist von sechs Wochen ab Einlangen einer darauf gerichteten Nachfrage nicht zustande, kann jeder der Beteiligten die Regulierungsbehörde zur Entscheidung anrufen. Die Regulierungsbehörde entscheidet binnen vier Monaten ab Einlangen des Antrages. Die Entscheidung ersetzt eine zu treffende Vereinbarung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40017260","since":"2001-04-01"} -->
+<!-- {"label":"§ 16","id":"NOR40054400","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-4. Abschnitt
-Programmgrundsätze
-§ 16. (1) Die auf Grund dieses Bundesgesetzes veranstalteten Programme haben den Grundsätzen der Objektivität und Meinungsvielfalt zu entsprechen.
+**5. Abschnitt**
+**Programmgrundsätze**
+§16. (1) Die auf Grund dieses Bundesgesetzes veranstalteten Programme haben den Grundsätzen der Objektivität und Meinungsvielfalt zu entsprechen.
 (2) Die Veranstalter haben in ihren Programmen in angemessener Weise insbesondere das öffentliche, kulturelle und wirtschaftliche Leben im Versorgungsgebiet darzustellen. Dabei ist den im Versorgungsgebiet wesentlichen gesellschaftlichen Gruppen und Organisationen nach Maßgabe redaktioneller Möglichkeiten Gelegenheit zur Darstellung ihrer Meinungen zu geben.
 (3) Sendungen dürfen keinen pornographischen oder gewaltverherrlichenden Inhalt haben.
 (4) Alle Sendungen müssen im Hinblick auf ihre Aufmachung und ihren Inhalt die Menschenwürde und die Grundrechte anderer achten und dürfen nicht zu Hass auf Grund von Rasse, Geschlecht, Religion und Nationalität aufstacheln.
 (5) Berichterstattung und Informationssendungen haben den anerkannten journalistischen Grundsätzen zu entsprechen. Nachrichten sind vor ihrer Verbreitung mit der nach den Umständen gebotenen Sorgfalt auf Wahrheit und Herkunft zu prüfen.
-(6) Abs. 2 gilt nicht für Programme, die auf im Wesentlichen gleichartige Inhalte (Spartenprogramme) oder Zielgruppen beschränkt sind.
+(6) Abs.2 gilt nicht für Programme, die auf im Wesentlichen gleichartige Inhalte (Spartenprogramme) oder Zielgruppen beschränkt sind.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40017261","since":"2001-04-01"} -->
+<!-- {"label":"§ 17","id":"NOR40054401","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Übernahme von Sendungen anderer Hörfunkveranstalter
-§ 17. Die zeitgleiche Übernahme von Sendungen, Sendereihen und Teilen von Sendungen anderer Hörfunkveranstalter oder des Österreichischen Rundfunks ist in einem Ausmaß von höchstens 60 vH der täglichen Sendezeit des Programms zulässig. Werbefreie unmoderierte Musiksendungen dürfen ohne diese Beschränkungen übernommen werden.
+**Übernahme von Sendungen anderer Hörfunkveranstalter**
+§ 17. (1) Die zeitgleiche Übernahme von Sendungen, Sendereihen und Teilen von Sendungen des Österreichischen Rundfunks oder von Hörfunkveranstaltern nach diesem Bundesgesetz ist in einem Ausmaß von höchstens 80 vH der täglichen Sendezeit des Programms zulässig. Werbefreie unmoderierte Musiksendungen dürfen ohne diese Beschränkungen übernommen werden.
+(2) Die zeitgleiche Übernahme von Sendungen, Sendereihen und Teilen von Sendungen des Programms einer bundesweiten Zulassung ist unzulässig. Werbefreie unmoderierte Musiksendungen dürfen ohne diese Beschränkung übernommen werden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40017262","since":"2001-04-01"} -->
@@ -233,72 +242,75 @@ Werbung
 (7) Der Hörfunkveranstalter hat für sein Sendegebiet ein Tarifwerk des Werbefunks festzusetzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40017264","since":"2001-04-01"} -->
+<!-- {"label":"§ 20","id":"NOR40054402","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
+**Werbung für Arzneimittel**
 § 20. (1) Werbung für Arzneimittel und für therapeutische Behandlungen, die nur auf ärztliche Verordnung erhältlich sind, ist untersagt.
 (2) Die Bestimmungen des Arzneimittelgesetzes, BGBl. Nr. 185/1983, bleiben unberührt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40017265","since":"2001-04-01"} -->
+<!-- {"label":"§ 21","id":"NOR40054403","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Unabhängigkeit der redaktionellen Mitarbeiter
-§ 21. Die Hörfunkveranstalter haben die Unabhängigkeit der redaktionellen Mitarbeiter zu gewährleisten. Sofern im Betrieb des Hörfunkveranstalters dauernd mindestens fünf redaktionelle Mitarbeiter beschäftigt werden, ist insbesondere innerhalb eines Jahres nach Zulassung des Hörfunkveranstalters ein Redaktionsstatut zu vereinbaren und dieses zu veröffentlichen.
+**Unabhängigkeit der redaktionellen Mitarbeiter**
+§ 21. Die Hörfunkveranstalter haben die Unabhängigkeit der redaktionellen Mitarbeiter zu gewährleisten. Sofern im Betrieb des Hörfunkveranstalters dauernd mindestens fünf redaktionelle Mitarbeiter beschäftigt werden, ist insbesondere innerhalb eines Jahres nach Zulassung des Hörfunkveranstalters ein Redaktionsstatut nach den in § 5 des Mediengesetzes geregelten Grundsätzen zu vereinbaren und dieses zu veröffentlichen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40017266","since":"2001-04-01"} -->
+<!-- {"label":"§ 22","id":"NOR40054404","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Sonstige Pflichten des Hörfunkveranstalters
+**Sonstige Pflichten des Hörfunkveranstalters**
 § 22. (1) Die Hörfunkveranstalter haben auf ihre Kosten von allen ihren Sendungen Aufzeichnungen herzustellen und diese mindestens zehn Wochen lang aufzubewahren. Über Verlangen haben sie der Regulierungsbehörde die gewünschten Aufzeichnungen zur Verfügung zu stellen. Überdies haben sie jedermann, der ein rechtliches Interesse daran darzutun vermag, Einsicht in die Aufzeichnungen zu gewähren.
 (2) Ist wegen einer Sendung ein Verfahren vor der Regulierungsbehörde anhängig, so besteht die Aufbewahrungspflicht bezüglich dieser Sendung bis zum Abschluss des Verfahrens.
-(3) Die Aufnahme des Sendebetriebs ist der Regulierungsbehörde innerhalb einer Woche anzuzeigen.
+(3) Die Aufnahme des Sendebetriebs und die Inbetriebnahme einzelner Sendestandorte ist der Regulierungsbehörde innerhalb einer Woche anzuzeigen.
+(4) Treten Änderungen in den Eigentumsverhältnissen nach Erteilung der Zulassung ein, so hat der Veranstalter diese unverzüglich, spätestens aber 14 Tage nach Rechtswirksamkeit der Abtretung oder Anteilsübertragung der Regulierungsbehörde anzuzeigen. Stehen Anteile des Veranstalters im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch Änderungen bei deren Eigentumsverhältnissen anzuzeigen.
+(5) Werden mehr als 50 vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung oder einer Feststellung nach diesem Absatz beim Hörfunkveranstalter bestehen, an Dritte übertragen, hat der Hörfunkveranstalter diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Mehrere Übertragungen sind zusammenzurechnen. Die Regulierungsbehörde hat spätestens innerhalb einer Frist von acht Wochen ab der Anzeige festzustellen, ob unter den geänderten Verhältnissen den Bestimmungen des § 5 Abs. 3 sowie der §§ 7 bis 9 entsprochen wird. Die Zulassung ist nach Durchführung einer öffentlichen mündlichen Verhandlung zu widerrufen, wenn der Hörfunkveranstalter entgegen dieser Feststellung eine Übertragung der Anteile vorgenommen hat.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40017267","since":"2001-04-01"} -->
+<!-- {"label":"§ 23","id":"NOR40054405","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-5. Abschnitt
-Stellungnahmerecht
+**6. Abschnitt**
+**Stellungnahmerecht**
 § 23. (1) Nach Einlangen eines Antrages auf Erteilung einer Zulassung gemäß § 5 ist den Landesregierungen, in deren Gebiet sich das beantragte Versorgungsgebiet zur Gänze oder teilweise befindet, Gelegenheit zur Stellungnahme einzuräumen.
 (2) Den betroffenen Landesregierungen ist ebenso zu Anträgen gemäß § 12 Gelegenheit zur Stellungnahme zu geben, soweit sich die Anträge auf die Schaffung eines neuen Versorgungsgebietes oder die Erweiterung eines bestehenden Versorgungsgebietes beziehen.
 (3) Den Landesregierungen ist für Stellungnahmen gemäß Abs. 1 und 2 eine Frist von vier Wochen einzuräumen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40017268","since":"2001-04-01"} -->
+<!-- {"label":"§ 24","id":"NOR40054406","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-6. Abschnitt
-Rechtsaufsicht
-§ 24. Die Rechtsaufsicht über die Hörfunkveranstalter im Sinne dieses Bundesgesetzes obliegt der Regulierungsbehörde, die über behauptete Verletzungen von Bestimmungen dieses Bundesgesetzes zu entscheiden hat.
+**7. Abschnitt**
+**Rechtsaufsicht**
+§ 24. Die Rechtsaufsicht über die Hörfunkveranstalter im Sinne dieses Bundesgesetzes obliegt der Regulierungsbehörde.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40017269","since":"2001-04-01"} -->
+<!-- {"label":"§ 25","id":"NOR40054407","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Beschwerden
-§ 25. (1) Die Regulierungsbehörde entscheidet über behauptete Verletzungen von Bestimmungen dieses Bundesgesetzes von Amts wegen oder auf Grund von Beschwerden
+**Beschwerden**
+§25. (1) Die Regulierungsbehörde entscheidet über Verletzungen von Bestimmungen dieses Bundesgesetzes von Amts wegen oder auf Grund von Beschwerden
 - 1. einer Person, die durch diese Rechtsverletzung unmittelbar geschädigt zu sein behauptet;
 - 2. einer Person, die einen Hauptwohnsitz in dem Bundesland hat, für dessen Bereich dem in Beschwerde gezogenen Hörfunkveranstalter die Zulassung erteilt wurde und die vom Wahlrecht zum Landtag nicht ausgeschlossen ist, sofern eine solche Beschwerde von mindestens 100 derartigen Personen unterstützt wird; die Unterstützung ist durch eine Unterschriftenliste nachzuweisen, aus der die Identität der Person, die die Beschwerde unterstützt, festgestellt werden kann.
 (2) Beschwerden sind innerhalb von sechs Wochen, gerechnet vom Zeitpunkt der behaupteten Verletzung dieses Bundesgesetzes, einzubringen.
 (3) Die Entscheidung der Regulierungsbehörde besteht in der Feststellung, ob und durch welchen Sachverhalt eine Bestimmung dieses Bundesgesetzes verletzt worden ist. Wird von der Regulierungsbehörde eine Verletzung dieses Bundesgesetzes festgestellt, die im Zeitpunkt der Feststellung noch andauert, so hat der Hörfunkveranstalter unverzüglich einen der Rechtsansicht der Regulierungsbehörde entsprechenden Zustand herzustellen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40017270","since":"2001-04-01"} -->
+<!-- {"label":"§ 26","id":"NOR40054408","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Entscheidung
-§ 26. (1) Die Regulierungsbehörde hat über Beschwerden innerhalb von vier Wochen, gerechnet vom Zeitpunkt des Einlangens der Beschwerde, zu entscheiden.
+**Entscheidung**
+§26. (1) Die Regulierungsbehörde hat über Beschwerden innerhalb von sechs Wochen, gerechnet vom Zeitpunkt des Einlangens der Beschwerde, zu entscheiden.
 (2) Die Regulierungsbehörde kann auf Veröffentlichung ihrer Entscheidung erkennen und dem Hörfunkveranstalter auftragen, wann und in welcher Form diese Veröffentlichung zu erfolgen hat.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40023964","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40054409","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Verwaltungsstrafbestimmungen
-§ 27. (1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen, wer
-- 1. der Anzeigepflicht bei Änderungen gemäß §§ 5 Abs. 4, 7 Abs. 5 erster Satz nicht nachkommt,
-- 2. die Bekanntgabe- und Offenlegungspflichten gemäß § 7 Abs. 5 zweiter Satz oder § 22 Abs. 3 verletzt.
-(2) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen, wer die Anforderungen des § 19 Abs. 1, 2 oder 4 lit. a und b oder § 20 verletzt.
-(3) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 7 260 Euro zu bestrafen, wer entgegen § 1 Abs. 2 Hörfunk im Sinne dieses Bundesgesetzes ohne Zulassung veranstaltet.
-(4) Eine Verwaltungsübertretung gemäß Abs. 1 bis 3 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
-(5) Verwaltungsstrafen gemäß Abs. 1 bis 3 sind von der Regulierungsbehörde zu verhängen.
+**Verwaltungsstrafbestimmungen**
+§27. (1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 2 180Euro zu bestrafen, wer
+- 1. der Anzeigepflicht bei Änderungen gemäß §5 Abs.5 nicht nachkommt,
+- 2. die Anzeigepflicht nach §22 Abs.3 oder Abs.4 verletzt.
+(2) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 3 600Euro zu bestrafen, wer die Anforderungen des §19 Abs.1, 2 oder 4 lit.a und b oder §20 verletzt.
+(3) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 7 260Euro zu bestrafen, wer entgegen §1 Abs.3 Hörfunk im Sinne dieses Bundesgesetzes ohne Zulassung veranstaltet.
+(4) Eine Verwaltungsübertretung gemäß Abs.1 bis 3 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
+(5) Verwaltungsstrafen gemäß Abs.1 bis 3 sind von der Regulierungsbehörde zu verhängen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40054410","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 28","id":"NOR40054411","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
 Widerruf der Zulassung
 § 28. (1) Bei wiederholten oder schwer wiegenden Rechtsverletzungen durch den Hörfunkveranstalter oder wenn der Hörfunkveranstalter die in den §§ 7 bis 9 genannten Voraussetzungen nicht mehr erfüllt oder der Anzeigepflicht gemäß § 22 Abs. 5 erster Satz nicht nachgekommen ist, hat die Regulierungsbehörde von Amts wegen das Verfahren zum Entzug der Zulassung einzuleiten.
@@ -308,14 +320,60 @@ Widerruf der Zulassung
 - 1. außer in den Fällen der Z 2 dem Hörfunkveranstalter mit Bescheid aufzutragen, den rechtmäßigen Zustand herzustellen und geeignete Vorkehrungen zu treffen, um künftige Rechtsverletzungen zu vermeiden; der Hörfunkveranstalter hat diesem Bescheid binnen der von der Regulierungsbehörde festgesetzten, längstens achtwöchigen Frist zu entsprechen und darüber der Regulierungsbehörde zu berichten;
 - 2. in den Fällen, in denen gegen einen Hörfunkveranstalter bereits mehr als einmal ein Bescheid gemäß Z 1 ergangen ist oder wenn der Hörfunkveranstalter einem Bescheid gemäß Z 1 nicht entspricht, die Zulassung zu entziehen.
 
-## § 29
-<!-- {"label":"§ 29","id":"NOR40017273","since":"2001-04-01"} -->
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR40054412","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-7. Abschnitt
-Anwendung anderer Bundesgesetze
-§ 29. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, bleibt das Mediengesetz, BGBl. Nr. 314/1981, unberührt.
+**Änderung des Programmcharakters**
+§ 28a. (1) Eine grundlegende Änderung des Programmcharakters im Sinne des § 28 Abs. 2 liegt unter Berücksichtigung des jeweiligen Zulassungsbescheides insbesondere vor:
+- 1. bei einer wesentlichen Änderung des Musikformats, wenn damit ein weitgehender Wechsel der Zielgruppe zu erwarten ist;
+- 2. bei einer wesentlichen Änderung des Umfangs oder Inhalts des Wortanteils oder des Anteils eigengestalteter Beiträge, die zu einer inhaltlichen Neupositionierung des Programms führt;
+- 3. bei einem Wechsel zwischen Sparten- und Vollprogramm oder zwischen verschiedenen Sparten;
+- 4. bei einem Wechsel zwischen nichtkommerziellem und kommerziellem Programm.
+(2) Auf Antrag des Hörfunkveranstalters hat die Regulierungsbehörde festzustellen, ob eine beabsichtigte Programmänderung eine grundlegende Änderung des Programmcharakters darstellt. Die Regulierungsbehörde hat spätestens innerhalb einer Frist von sechs Wochen ab Einlangen des Antrags zu entscheiden.
+(3) Eine grundlegende Änderung des Programmcharakters ist von der Regulierungsbehörde auf Antrag des Hörfunkveranstalters sowie nach Anhörung jener Hörfunkveranstalter, deren Programme im Versorgungsgebiet des Antragstellers terrestrisch empfangbar sind, zu genehmigen, wenn
+- 1. der Hörfunkveranstalter seit mindestens zwei Jahren seinen Sendebetrieb ausgeübt hat und
+- 2. durch die beabsichtigte Änderung keine schwerwiegenden nachteiligen Auswirkungen auf die Wettbewerbssituation, die Wirtschaftlichkeit bestehender Hörfunkveranstalter im Versorgungsgebiet sowie die Angebotsvielfalt für die Hörer zu erwarten sind.
+Bei der Entscheidung ist zu berücksichtigen, inwieweit sich für die Tätigkeit des Hörfunkveranstalters maßgebliche Umstände seit der Erteilung der Zulassung ohne dessen Zutun geändert haben. Vor der Entscheidung ist der Landesregierung, in deren Gebiet sich das Versorgungsgebiet des Zulassungsinhabers befindet, Gelegenheit zur Stellungnahme zu geben.
+
+## § 28b
+<!-- {"label":"§ 28b","id":"NOR40054413","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+
+**8. Abschnitt**
+**Bundesweite Zulassung**
+§28b. (1) Zur Schaffung einer Zulassung zur Veranstaltung von bundesweitem privaten terrestrischen Hörfunk (bundesweite Zulassung) zur Versorgung von mindestens 60vH der österreichischen Bevölkerung kann erstmals befristet bis zum 30.April 2005 der Antrag auf Erteilung einer Zulassung gestellt werden. In weiterer Folge hat die Regulierungsbehörde - vorausgesetzt, dass eine den Erfordernissen des §28c Abs.2 entsprechende bundesweite Zulassung geschaffen werden könnte - in regelmäßigen zumindest zweijährigen Intervallen durch Bekanntmachung unter Einräumung einer mindestens sechsmonatigen Frist die Möglichkeit zur Antragstellung für die Erteilung einer bundesweiten Zulassung einzuräumen. Zu diesem Zweck können abweichend von §3 Abs.4 Inhaber bestehender Zulassungen zur Veranstaltung von terrestrischem Hörfunk, wenn der Zulassungsinhaber seit mindestens zwei Jahren seinen Sendebetrieb ausgeübt hat, zum Zweck der Erteilung einer Zulassung an eine Kapitalgesellschaft für die Veranstaltung von bundesweitem terrestrischem Hörfunk ihre Zulassung an diese übertragen.
+(2) Die Regulierungsbehörde hat binnen 10 Wochen ab Einlangen des Antrages nach Abs.1 zu prüfen, ob bei der Kapitalgesellschaft den Voraussetzungen des §28c entsprochen ist. Im Falle des Vorliegens dieser Voraussetzungen hat sie der Kapitalgesellschaft unter Anwendung des §3 Abs.1 und Abs.2 erster und zweiter Satz eine Zulassung nach Maßgabe des §28d zu erteilen, die unter Berücksichtigung des §10 Abs.2 jene Übertragungskapazitäten zuordnet, die bisher von den Zulassungen, für welche die Übertragung erklärt wurde, umfasst waren. Die Regulierungsbehörde kann dabei auch eine Frist festlegen, innerhalb derer der Sendebetrieb mit dem nach §28d genehmigten Programm aufzunehmen ist.
+(3) Im Verfahren nach Abs.2 kommt jenen Zulassungsinhabern, die die Übertragung ihrer Zulassung erklärt haben, Parteistellung zu.
+(4) Mit Rechtskraft einer stattgebenden Entscheidung der Regulierungsbehörde werden die Übertragungen wirksam und erlöschen die bisher bestehenden einzelnen Zulassungen.
+
+## § 28c
+<!-- {"label":"§ 28c","id":"NOR40054414","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+
+**Voraussetzungen für die Erteilung einer bundesweiten Zulassung**
+§ 28c. (1) Der Regulierungsbehörde ist bis zum 30. April 2005 und in weiterer Folge innerhalb der von der Regulierungsbehörde festgesetzten Frist (§ 28b Abs. 1) die Eintragung einer Kapitalgesellschaft im Firmenbuch zur Veranstaltung von bundesweitem terrestrischem Hörfunk sowie durch geeignete Urkunden die Anzahl der Übertragungen und deren Verbindlichkeit nachzuweisen. Der Regulierungsbehörde sind weiters für die Kapitalgesellschaft die Nachweise zu § 5 Abs. 2 zu erbringen, die Voraussetzungen zu § 5 Abs. 3 darzulegen sowie die weiteren Urkunden zu § 5 Abs. 3 vorzulegen. Der Regulierungsbehörde ist durch Vorlage einer schriftlichen Bestätigung eines Kreditinstitutes nachzuweisen, dass der Geschäftsführung oder dem Vorstand der Kapitalgesellschaft ein Betrag zur freien Verfügung steht, der zumindest der Höhe von 10 vH der aus der Veranstaltung von Rundfunk erzielten Umsätze aller jener Hörfunkveranstalter entspricht, die zum Zweck der Erteilung der Zulassung an diese Kapitalgesellschaft ihre Zulassung übertragen haben. Für die Berechnung sind die letzten vorhandenen Umsatzzahlen heranzuziehen. Für den Nachweis zu § 9 ist diese Bestimmung mit der Maßgabe anzuwenden, dass beginnend mit dem Zeitpunkt der Rechtskraft der Zulassungsentscheidung der Regulierungsbehörde Personen und Personengesellschaften desselben Medienverbundes denselben Ort des Bundesgebietes, abgesehen von technisch unvermeidbaren Überschneidungen (spill over), im Wege der bundesweiten Zulassung nur einmal versorgen dürfen.
+(2) Voraussetzung für die Erteilung einer Zulassung nach § 28b Abs. 2 ist, dass sich aus der Summe der Versorgungsgebiete jener Zulassungen, für die eine Übertragung erklärt wurde, ein Versorgungsgebiet ergibt, das mindestens 60 vH der österreichischen Bevölkerung umfasst. Wird der Antrag auf Erteilung einer Zulassung mangels Vorliegen dieser Voraussetzung rechtskräftig zurückgewiesen, bleiben sämtliche Zulassungen, für welche die Übertragung erklärt wurde, in ihrem Bestand unberührt. Dies gilt auch für die Ab- oder Zurückweisung des Antrags aus anderen Gründen.
+(3) Umfasst ein Antrag auf Erteilung einer bundesweiten Zulassung den Nachweis der Übertragung einer Zulassung, die innerhalb der auf die Antragseinbringung folgenden 6 Monate durch Zeitablauf erlischt, so findet § 13 Abs. 1 Z 1 keine Anwendung. Die von derartigen Zulassungen umfassten Übertragungskapazitäten können von der Regulierungsbehörde unter Berücksichtigung des § 10 Abs. 2 für eine bundesweite Zulassung herangezogen werden. Unverzüglich nach einer rechtskräftigen abschlägigen Entscheidung in einem Verfahren nach § 28b hat eine Ausschreibung gemäß § 13 stattzufinden. Der Sendebetrieb kann bis zur rechtskräftigen neuerlichen Entscheidung der Regulierungsbehörde über die bisherige Zulassung fortgeführt werden.
+
+## § 28d
+<!-- {"label":"§ 28d","id":"NOR40054415","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+
+**Sonderregelungen für bundesweite Zulassungen**
+§ 28d. (1) Personen und Personengesellschaften desselben Medienverbundes dürfen denselben Ort des Bundesgebietes, abgesehen von technisch unvermeidbaren Überschneidungen (spill over) im Wege einer bundesweiten Zulassung nur einmal versorgen.
+(2) Eine bundesweite Zulassung berechtigt zur Veranstaltung eines bundesweit einheitlichen Vollprogramms mit einer Mindestdauer von 14 Stunden täglich. Sendeausstiege aus dem bundesweiten Programm für die Ausstrahlung von Werbung und Informationssendungen sind
+- 1. nur bis zu einer Dauer von maximal 10 vH der täglichen Sendezeit und
+- 2. jeweils nur für alle Übertragungskapazitäten innerhalb eines Bundeslandes oder innerhalb zwei oder mehrerer Bundesländer
+zulässig.
+(3) Auf bundesweite Zulassungen finden soweit in diesem Bundesgesetz nicht andere Regelungen getroffen werden die §§ 3 Abs. 5 und 6, § 16 Abs. 2 zweiter Satz und § 17 Abs. 1 keine Anwendung. § 7 findet mit der Maßgabe Anwendung, dass eine bundesweite Zulassung nur an Kapitalgesellschaften erteilt werden kann. Die Erteilung einer bundesweiten Zulassung zum Zweck des Betriebs eines Informationssenders für Soldaten (§ 8 Z 1) ist ausgeschlossen.
+(4) Nach rechtskräftiger Erteilung einer bundesweiten Zulassung können Inhaber bestehender Zulassungen zur Veranstaltung von terrestrischem Hörfunk, wenn der Zulassungsinhaber seit mindestens zwei Jahren seinen Sendebetrieb ausgeübt hat, zugunsten der Erweiterung des bisherigen Versorgungsgebietes einer bundesweiten Zulassung ihre Zulassung auf den Inhaber der bundesweiten Zulassung übertragen. § 3 Abs. 4 findet keine Anwendung. Die Regulierungsbehörde hat dazu die bundesweite Zulassung bei unveränderter Zulassungsdauer dahingehend abzuändern, dass unter Berücksichtigung des § 10 Abs. 2 jene Übertragungskapazitäten zugeordnet werden, die bisher von der übertragenen Zulassung umfasst waren.
+(5) Behebt der Verwaltungs- oder Verfassungsgerichtshof eine Entscheidung über die Zuordnung von Übertragungskapazitäten, die Gegenstand einer Übertragung zugunsten einer bundesweiten Zulassung waren und sinkt dadurch der Versorgungsgrad der bundesweiten Zulassung unter 60 vH der österreichischen Bevölkerung (§ 28b Abs. 1), so bleibt die bundesweite Zulassung nach Ausspruch der Regulierungsbehörde über die von der Aufhebung nicht betroffenen, verbleibenden Übertragungskapazitäten unberührt. Betrifft die Aufhebung eine Entscheidung über die Erweiterung oder Verbesserung eines Versorgungsgebietes, so sind zudem die betreffenden Übertragungskapazitäten gemäß § 13 Abs. 2 neu auszuschreiben. Sinkt der Versorgungsgrad der bundesweiten Zulassung aus vom Zulassungsinhaber zu vertretenden Gründen unter diese Grenze, so hat die Regulierungsbehörde das Verfahren zum Entzug der Zulassung einzuleiten.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40054416","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+
+**9. Abschnitt**
+**Anwendung anderer Bundesgesetze**
+§ 29. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, bleiben das Kartellgesetz 1988, BGBl. Nr. 600, und das Mediengesetz, BGBl. Nr. 314/1981, unberührt.
 (2) Auf die Veranstaltung von Hörfunkprogrammen nach diesem Bundesgesetz findet die Gewerbeordnung 1994, BGBl. Nr. 194/1994, keine Anwendung.
-(3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese - soweit in diesem Bundesgesetz nicht anderes bestimmt ist - in ihrer jeweils geltenden Fassung anzuwenden.
+(3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese soweit in diesem Bundesgesetz nicht anderes bestimmt ist in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40017274","since":"2001-04-01"} -->
@@ -325,23 +383,21 @@ Anwendung anderer Bundesgesetze
 (2) Bei Beschwerden an die Regulierungsbehörde werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40017275","since":"2001-04-01"} -->
+<!-- {"label":"§ 31","id":"NOR40054420","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Vollziehung
+**Vollziehung**
 § 31. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit die Vollziehung nicht der Bundesregierung obliegt, der Bundeskanzler betraut.
-(2) Für die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung ist der Bundeskanzler zuständig.
+(2) Die Aufgaben der Regulierungsbehörde nach diesem Bundesgesetz werden von der Kommunikationsbehörde Austria (KommAustria) wahrgenommen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40017276","since":"2001-04-01"} -->
+<!-- {"label":"§ 32","id":"NOR40054421","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
 
-Übergangsbestimmungen
-§ 32. (1) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende rechtskräftige Zulassungen gemäß § 17 des Regionalradiogesetzes, BGBl. Nr. 506/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2000, bleiben hinsichtlich der Dauer der Zulassung unberührt.
-(2) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende fernmelderechtliche Bewilligungen bleiben unberührt, unterliegen jedoch ab Inkrafttreten dieses Bundesgesetzes der Überprüfung gemäß § 11.
-(3) Anträge, die im Bezug auf eine in der am 27. Dezember 2000 erstmals im "Amtsblatt zur Wiener Zeitung" veröffentlichten Ausschreibung angeführte Sendelizenz eingebracht wurden, sind nach den Bestimmungen dieses Bundesgesetzes mit der Maßgabe zu behandeln, dass die §§ 12 und 13 nicht zur Anwendung kommen. Wurden derartige Anträge vor Inkrafttreten dieses Bundesgesetzes eingebracht, ist den Antragstellern eine Frist von mindestens zwei Wochen, längstens aber bis zum 20. April 2001 für das Einlangen allfälliger Abänderungen im Hinblick auf die Nachweise gemäß § 5 Abs. 2 Z 2 einzuräumen. Anhängige Verfahren zur Erteilung einer Zulassung für die im Frequenznutzungsplan BGBl. II Nr. 112/2000 ausgewiesenen Sendelizenzen "Stadt Salzburg" mit der Frequenz 107,4 MHz und "Innsbruck" mit der Frequenz 105,9 MHz sind nach den Bestimmungen dieses Bundesgesetzes mit der Maßgabe zu behandeln, dass die §§ 12 und 13 nicht zur Anwendung kommen. Den Antragstellern ist eine Frist von mindestens zwei Wochen, längstens aber bis zum 20. April 2001 für das Einlangen allfälliger Abänderungen ihrer Anträge im Hinblick auf die Nachweise gemäß § 5 Abs. 2 Z 2 einzuräumen.
-(4) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verfahren zur Erteilung einer fernmelderechtlichen Bewilligung sind - soweit sie im Zusammenhang mit einer bereits rechtskräftig erteilten Zulassung stehen - nach diesem Bundesgesetz mit der Maßgabe fortzuführen, dass die §§ 12 und 13 nicht zur Anwendung kommen.
-(5) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Anträge auf Erteilung einer Zulassung sind - soweit sie nicht im Frequenznutzungsplan BGBl. II Nr. 112/2000 ausgewiesene Übertragungskapazitäten von Sendelizenzen betreffen - als Anträge gemäß § 12 zu behandeln. Den Antragstellern ist für eine Ergänzung des Antrags im Hinblick auf die Erfordernisse des § 12 Abs. 3 eine Frist von vier Wochen einzuräumen. Die Sätze 1 und 2 gelten nicht für Anträge, die sich inhaltlich auf die Erteilung einer Zulassung für die Veranstaltung von Hörfunk gemäß § 3 Abs. 5 Z 1 und 2 beziehen.
-(6) Die Aufgaben der Regulierungsbehörde nach diesem Bundesgesetz werden von der KommAustria wahrgenommen.
-(7) Die von der Privatrundfunkbehörde am 19. Dezember 2000 beschlossene und im "Amtsblatt zur Wiener Zeitung" am 27. Dezember 2000 veröffentlichte Ausschreibung von Sendelizenzen gemäß § 18 Abs. 2 Z 4 des Regionalradiogesetzes, BGBl. Nr. 506/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2000 gilt als Ausschreibung der gemäß Abs. 6 zuständigen Regulierungsbehörde.
+**Übergangsbestimmungen**
+§32. (1) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende rechtskräftige Zulassungen gemäß §17 des Regionalradiogesetzes, BGBl. Nr.506/1993, in der Fassung des Bundesgesetzes BGBl.I Nr.51/2000, bleiben hinsichtlich der Dauer der Zulassung unberührt.
+(2) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl.I Nr.20/2001 bestehende fernmelderechtliche Bewilligungen bleiben unberührt, unterliegen jedoch ab Inkrafttreten des Bundesgesetzes BGBl.I Nr.20/2001 der Überprüfung gemäß §11.
+(3) Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl.I Nr.97/2004 bei der KommAustria aufgrund einer Ausschreibung gemäß §13 oder einer Veröffentlichung gemäß §12 Abs.4 des Privatradiogesetzes, BGBl.I Nr.20/2001 in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001 anhängige Verfahren zur Zuordnung von Übertragungskapazitäten sind nach den Bestimmungen des Privatradiogesetzes, BGBl.I Nr.20/2001 in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001 zuzuordnen.
+(4) Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl.I Nr.97/2004 beim Bundeskommunikationssenat anhängige Berufungsverfahren sind nach den Bestimmungen des Privatradiogesetzes, BGBl.I Nr.20/2001 in der Fassung des Bundesgesetzes BGBl.I Nr.136/2001 zu behandeln. Gleiches gilt für Berufungsverfahren über Entscheidungen der KommAustria nach dem vorstehenden Absatz.
+(5) Die Voraussetzung eines mindestens zweijährigen Sendebetriebs (§28b Abs.1 und §28d Abs.4) ist auf vor In-Kraft-Treten des Bundesgesetzes BGBl.I Nr.97/2004 erteilte Zulassungen nicht anzuwenden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40054422","since":"2004-07-31","amended_by":"BGBl. I Nr. 97/2004"} -->
