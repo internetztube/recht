@@ -20,12 +20,6 @@ language_status: "official"
 **Wiederholung der Eheschließung**
 Das Verbot der Doppelehe (§ 8 des Ehegesetzes) steht einer Wiederholung der Eheschließung nicht entgegen, wenn die Ehegatten Zweifel an der Gültigkeit oder an dem Fortbestand ihrer Ehe hegen.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR12024662","since":"1945-06-29"} -->
-
-§ 14
-(Anm.: Aufgehoben durch Art. I § 1 Z 1 StGBl. Nr. 31/1945.)
-
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12024665","since":"1938-08-01"} -->
 
@@ -47,14 +41,6 @@ Wird in demselben Rechtsstreit Aufhebung und Scheidung der Ehe begehrt und sind 
 **Wiederverheiratung im Falle der Todeserklärung**
 (1) In den Fällen des § 44 des Ehegesetzes kann die Aufhebung der Ehe nur binnen eines Jahres begehrt werden. Die Frist beginnt mit dem Zeitpunkt, in dem der Ehegatte aus der früheren Ehe Kenntnis davon erlangt hat, daß der für tot erklärte Ehegatte noch lebt.
 (2) Soweit sich in den Fällen des § 44 des Ehegesetzes die Folgen der Aufhebung nach den Vorschriften über die Folgen der Scheidung bestimmen, ist der beklagte Ehegatte als schuldig anzusehen, wenn er bei der Eheschließung gewußt hat, daß der für tot erklärte Ehegatte die Todeserklärung überlebt hat.
-
-## § 49
-<!-- {"label":"§ 49","id":"NOR12024700","since":"1945-06-29"} -->
-
-VI. Sondervorschriften für das Land Österreich
-A. Durchführungsvorschriften zum Ehegesetz
-§ 49
-(Anm.: Aufgehoben durch Art. I § 1 Z 1 StGBl. Nr. 31/1945.)
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12024702","since":"1938-08-01"} -->
@@ -112,24 +98,6 @@ Ist auf Grund einer Nachsicht vom Ehehindernis des Ehebandes nach dem 1. April 1
 **§ 59**
 (1) (Anm.: Änderung des § 759 ABGB, JGS Nr. 946/1811.)
 (2) Ist der Erbfall vor Inkrafttreten des Ehegesetzes eingetreten, so ist § 759 Abs. 2 des Allgemeinen Bürgerlichen Gesetzbuches in seiner bisherigen Fassung anzuwenden; das Verfahren über die Klage kann gemäß den Bestimmungen in den §§ 112 und 117 des Ehegesetzes fortgeführt werden.
-
-## § 65
-<!-- {"label":"§ 65","id":"NOR12024732","since":"1945-06-29"} -->
-
-§ 65
-(Anm.: Aufgehoben durch Art. I § 1 Z 1 StGBl. Nr. 31/1945.)
-
-## § 66
-<!-- {"label":"§ 66","id":"NOR12024734","since":"1945-06-29"} -->
-
-§ 66
-(Anm.: Aufgehoben durch Art. I § 1 Z 1 StGBl. Nr. 31/1945.)
-
-## § 67
-<!-- {"label":"§ 67","id":"NOR12024736","since":"1945-06-29"} -->
-
-§ 67
-(Anm.: Aufgehoben durch Art. I § I Z 1 StGBl. Nr. 31/1945.)
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12024768","since":"1938-08-01"} -->
