@@ -2458,7 +2458,7 @@ Recurs.
 Gegen Beschlüsse, durch welche die Verwahrung gepfändeter Gegenstände, deren Schätzung vor dem Versteigerungstermine, die Übersendung an einen anderen Ort zum Zwecke des Verkaufes oder die Einbeziehung der gepfändeten Gegenstände in die in Ansehung anderer Pfandstücke bewilligte Versteigerung angeordnet oder ein Verwahrer ernannt wird, ferner gegen den Beschluss, welcher den Versteigerungstermin bestimmt, findet ein Recurs nicht statt.
 
 ## § 290
-<!-- {"label":"§ 290","id":"NOR12037078","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 290","id":"NOR12037588","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Zweite Abtheilung.
 Exekution auf Geldforderungen.
@@ -2466,7 +2466,7 @@ Unpfändbare Forderungen.
 § 290. (1) Unpfändbar sind Forderungen auf folgende Leistungen:
 - 1. Aufwandsentschädigungen, soweit sie den in Ausübung der Berufstätigkeit tatsächlich erwachsenden Mehraufwand abgelten, insbesondere für auswärtige Arbeiten, für Arbeitsmaterial und Arbeitsgerät, das vom Arbeitnehmer selbst beigestellt wird, sowie für Kauf und Reinigen typischer Arbeitskleidung;
 - 2. gesetzliche Beihilfen und Zulagen, die zur Abdeckung des Mehraufwands wegen körperlicher oder geistiger Behinderung, Hilflosigkeit oder Pflegebedürftigkeit zu gewähren sind, wie zB der Hilflosenzuschuß und die Hilflosenzulage;
-- 3. Beihilfen der Arbeitsmarktverwaltung, soweit sie nicht unter § 290a Abs. 1 Z 8 fallen, sowie einem Versehrten gewährte berufliche Maßnahmen der Rehabilitation, die die Fortsetzung der Erwerbstätigkeit ermöglichen;
+- 3. Beihilfen des Arbeitsmarktservice, soweit sie nicht unter § 290a Abs. 1 Z 8 fallen, sowie einem Versehrten gewährte berufliche Maßnahmen der Rehabilitation, die die Fortsetzung der Erwerbstätigkeit ermöglichen;
 - 4. Ersatz der Kosten, die der Arbeitnehmer für seine Vertretung aufwenden muß;
 - 5. Beiträge für Bestattungskosten;
 - 6. Rückersätze und Kostenvergütungen für Sachleistungsansprüche sowie Kostenersätze aus der gesetzlichen Sozialversicherung und Entschädigungen für aufgewendete Heilungskosten;
@@ -2484,7 +2484,7 @@ Unpfändbare Forderungen.
 (3) Die Unpfändbarkeit von Renten und Beihilfen nach Abs. 1 Z 14 gilt nicht bei einer Exekution wegen einer Forderung nach § 291b Abs. 1 Z 1.
 
 ## § 290a
-<!-- {"label":"§ 290a","id":"NOR12021217","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 290a","id":"NOR12037589","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Beschränkt pfändbare Forderungen
 § 290a. (1) Forderungen auf folgende Leistungen dürfen nur nach Maßgabe des § 291a oder des § 291b gepfändet werden:
@@ -2501,7 +2501,7 @@ Beschränkt pfändbare Forderungen
   - f) Krankengeld;
 - 6. Leistungen der gesetzlichen Sozialversicherung aus dem Versicherungsfall der Mutterschaft, insbesondere das Wochengeld aus der Krankenversicherung und nach dem Betriebshilfegesetz sowie die Sonderunterstützung nach dem Mutterschutzgesetz;
 - 7. Leistungen, die für die Dauer der Arbeitslosigkeit zu gewähren sind, wie das Arbeitslosengeld, die Notstandshilfe, die Überbrückungshilfe und die erweiterte Überbrückungshilfe nach dem Überbrückungshilfegesetz sowie die Sonderunterstützung nach dem Sonderunterstützungsgesetz;
-- 8. Beihilfen der Arbeitsmarktverwaltung, die zur Deckung des Lebensunterhalts gewährt werden;
+- 8. Beihilfen des Arbeitsmarktservice, die zur Deckung des Lebensunterhalts gewährt werden;
 - 9. wiederkehrende Leistungen aus Versicherungsverträgen, wenn diese Verträge zur Versorgung des Versicherungsnehmers oder seiner unterhaltsberechtigten Angehörigen eingegangen sind;
 - 10. gesetzliche Unterhaltsleistungen;
 - 11. wiederkehrende Leistungen, die auf Grund eines Ausgedingsvertrags oder eines Unterhaltszwecken dienenden Leibrentenvertrags zu gewähren sind;

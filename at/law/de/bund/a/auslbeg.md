@@ -37,7 +37,7 @@ Geltungsbereich
 (4) Der Bundesminister für soziale Verwaltung kann nach Anhörung des Ausländerausschusses (§ 22) durch Verordnung weitere Ausnahmen vom Geltungsbereich dieses Bundesgesetzes festlegen, sofern es sich um ähnliche wie die in Abs. 2 aufgezählten Personengruppen handelt und es die allgemeine Lage und Entwicklung des Arbeitsmarktes unter besonderer Berücksichtigung der Schutzinteressen der betroffenen inländischen Arbeitnehmer zuläßt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12097730","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"§ 2","id":"NOR12109360","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Begriffsbestimmungen
 § 2. (1) Als Ausländer im Sinne dieses Bundesgesetzes gilt, wer nicht die österreichische Staatsbürgerschaft besitzt.
@@ -54,25 +54,25 @@ Begriffsbestimmungen
 (4) Für die Beurteilung, ob eine Beschäftigung im Sinne des Abs. 2 vorliegt, ist der wahre wirtschaftliche Gehalt und nicht die äußere Erscheinungsform des Sachverhaltes maßgebend. Eine Beschäftigung im Sinne des Abs. 2 liegt insbesondere auch dann vor, wenn
 - 1. ein Gesellschafter einer Personengesellschaft zur Erreichung des gemeinsamen Gesellschaftszweckes oder
 - 2. ein Gesellschafter einer Gesellschaft mit beschränkter Haftung mit einem Geschäftsanteil von weniger als 25%
-Arbeitsleistungen für die Gesellschaft erbringt, die typischerweise in einem Arbeitsverhältnis geleistet werden, es sei denn, das Arbeitsamt stellt auf Antrag fest, daß ein wesentlicher Einfluß auf die Geschäftsführung der Gesellschaft durch den Gesellschafter tatsächlich persönlich ausgeübt wird. Den Nachweis hiefür hat der Antragsteller zu erbringen.
+Arbeitsleistungen für die Gesellschaft erbringt, die typischerweise in einem Arbeitsverhältnis geleistet werden, es sei denn, die regionale Geschäftsstelle des Arbeitsmarktservice stellt auf Antrag fest, daß ein wesentlicher Einfluß auf die Geschäftsführung der Gesellschaft durch den Gesellschafter tatsächlich persönlich ausgeübt wird. Den Nachweis hiefür hat der Antragsteller zu erbringen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12097731","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1992"} -->
+<!-- {"label":"§ 3","id":"NOR12109361","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Voraussetzungen für die Beschäftigung von Ausländern
 § 3. (1) Ein Arbeitgeber darf, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, einen Ausländer nur beschäftigen, wenn ihm für diesen eine Beschäftigungsbewilligung erteilt wurde oder wenn der Ausländer eine für diese Beschäftigung gültige Arbeitserlaubnis oder einen Befreiungsschein besitzt.
 (2) Ein Ausländer darf, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, eine Beschäftigung nur antreten und ausüben, wenn für ihn eine Beschäftigungsbewilligung erteilt wurde oder wenn er eine für diese Beschäftigung gültige Arbeitserlaubnis oder einen Befreiungsschein besitzt.
-(3) Bei Eintritt eines anderen Arbeitgebers in das Rechtsverhältnis nach § 2 Abs. 2 durch Übergang des Betriebes oder Änderung der Rechtsform gilt bei sonst unverändertem Fortbestand der Voraussetzungen die Beschäftigungsbewilligung als dem neuen Arbeitgeber erteilt, sofern der Eintritt von diesem innerhalb von zwei Wochen dem zuständigen Arbeitsamt angezeigt wurde.
+(3) Bei Eintritt eines anderen Arbeitgebers in das Rechtsverhältnis nach § 2 Abs. 2 durch Übergang des Betriebes oder Änderung der Rechtsform gilt bei sonst unverändertem Fortbestand der Voraussetzungen die Beschäftigungsbewilligung als dem neuen Arbeitgeber erteilt, sofern der Eintritt von diesem innerhalb von zwei Wochen der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice angezeigt wurde.
 (4) Ausländer, die Konzert- oder Bühnenkünstler oder Angehörige der Berufsgruppen Artisten, Film-, Rundfunk- und Fernsehschaffende oder Musiker sind, dürfen
 - a) einen Tag oder
 - b) zur Sicherung eines Konzerts, einer Veranstaltung, einer Vorstellung, einer laufenden Filmproduktion, einer Rundfunk- oder Fernsehlifesendung drei Tage
-ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom Veranstalter bzw. Produzenten am Tag der Arbeitsaufnahme dem zuständigen Arbeitsamt anzuzeigen.
-(5) Ausländer, die ausschließlich zum Zwecke der Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für die Praxis ohne Arbeitspflicht und ohne Entgeltanspruch (Volontäre) bis drei Monate beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Die Beschäftigung ist vom Inhaber des Betriebes, in dem der Ausländer beschäftigt wird, spätestens am Tag der Arbeitsaufnahme dem zuständigen Arbeitsamt anzuzeigen.
+ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom Veranstalter bzw. Produzenten am Tag der Arbeitsaufnahme der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen.
+(5) Ausländer, die ausschließlich zum Zwecke der Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für die Praxis ohne Arbeitspflicht und ohne Entgeltanspruch (Volontäre) bis drei Monate beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Die Beschäftigung ist vom Inhaber des Betriebes, in dem der Ausländer beschäftigt wird, spätestens am Tag der Arbeitsaufnahme der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen.
 (6) Die Beschäftigungsbewilligung ist vom Arbeitgeber im Betrieb, eine Ausfertigung der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines vom Ausländer an der jeweiligen Arbeitsstelle zur Einsichtnahme bereitzuhalten.
 (7) Ein Arbeitgeber darf einen Ausländer, auf den zum Zeitpunkt der Beschäftigungsaufnahme die Bestimmungen dieses Bundesgesetzes nicht anzuwenden waren, auch nach dem Wegfall der dafür maßgeblichen persönlichen Umstände des Ausländers bis zum Ende des Beschäftigungsverhältnisses weiter beschäftigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12097732","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"§ 4","id":"NOR12109370","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Abschnitt II
 Beschäftigungsbewilligung
@@ -105,7 +105,7 @@ es sei denn, der Arbeitgeber macht glaubhaft, daß die Kündigung oder die Ableh
 (4) Der Bundesminister für soziale Verwaltung kann durch Verordnung festlegen, daß von der Beibringung der Erklärung nach Abs. 3 Z 5 abgesehen werden kann, wenn es sich um Ausländer handelt, bei denen auf Grund der besonderen Art ihrer beruflichen Tätigkeit oder sonstiger Umstände angenommen werden kann, daß sie über für Inländer ortsübliche Unterkünfte verfügen.
 (5) Soweit Kontingente (§ 12) festgesetzt sind, entfallen die Prüfung der Voraussetzungen nach Abs. 1 und die Anhörung der kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer gemäß § 20 Abs. 2. Soweit Landeshöchstzahlen (§§ 13 und 13a) festgesetzt sind, entfällt bis zum Erreichen von 80 vH der Landeshöchstzahl unter Anrechnung der geltenden Befreiungsscheine, Arbeitserlaubnisse, Beschäftigungsbewilligungen und Sicherungsbescheinigungen die Prüfung der Voraussetzungen nach Abs. 1.
 (6) Über bestehende Kontingente (§ 12) hinaus sowie nach Überschreitung der Landeshöchstzahlen (§§ 13 und 13a) dürfen Beschäftigungsbewilligungen nur erteilt werden, wenn die Voraussetzungen der Abs. 1 und 3 vorliegen und
-- 1. bei Kontingentüberziehung und bei Überschreitung der Landeshöchstzahl der Vermittlungsausschuß gemäß § 44a des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, in der jeweils geltenden Fassung, einhellig die Erteilung der Beschäftigungsbewilligung befürwortet, oder
+- 1. bei Kontingentüberziehung und bei Überschreitung der Landeshöchstzahl der Regionalbeirat einhellig die Erteilung der Beschäftigungsbewilligung befürwortet, oder
 - 2. die Beschäftigung des Ausländers aus besonders wichtigen Gründen, insbesondere
   - a) als Schlüsselkraft zur Erhaltung von Arbeitsplätzen inländischer Arbeitnehmer, oder
   - b) in Betrieben, die in strukturell gefährdeten Gebieten neu gegründet wurden, oder
@@ -116,7 +116,7 @@ erfolgen soll, oder
 - 4. die Voraussetzungen des § 18 Abs. 3 in Verbindung mit Abs. 4 gegeben sind.
 (7) Beschäftigungsbewilligungen dürfen, soweit eine Höchstzahl für das gesamte Bundesgebiet festgesetzt ist, nur unter der zusätzlichen Voraussetzung erteilt werden, daß diese Höchstzahl nicht überschritten wird.
 (8) Über Höchstzahlen gemäß § 13 hinaus kann der Bundesminister für Arbeit und Soziales bei Vorliegen außergewöhnlicher Umstände in Einzelfällen Beschäftigungsbewilligungen erteilen. Sonst dürfen über die Höchstzahlen gemäß § 13 hinaus Beschäftigungsbewilligungen nur erteilt werden, wenn der Bundesminister für Arbeit und Soziales dies durch Verordnung für einzelne Berufsgruppen oder Berufsarten oder für den Fall außergewöhnlicher Verhältnisse auf lokalen Arbeitsmärkten festlegt.
-(9) Bei Vorliegen einer Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes entfallen die Prüfung der Voraussetzungen nach Abs. 1 und 6 und die Anhörung der kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer, des Vermittlungsausschusses oder des Verwaltungsausschusses gemäß § 20 Abs. 2.
+(9) Bei Vorliegen einer Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes entfallen die Prüfung der Voraussetzungen nach Abs. 1 und 6 und die Anhörung der kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer, des Regionalbeirates und des Landesdirektoriums.
 (10) Abs. 3 Z 4 ist hinsichtlich einer Beschäftigung im Sinne des § 2 Abs. 4 als erfüllt anzusehen, wenn die Beschäftigung keine Gefährdung der Lohn- und Arbeitsbedingungen der inländischen Arbeitnehmer mit sich bringt. Eine Gefährdung ist anzunehmen, wenn die Einkünfte des Gesellschafters, beginnend mit der Aufnahme seiner Tätigkeit, unter dem ortsüblichen Entgelt inländischer Arbeitnehmer liegen, die eine vergleichbare Tätigkeit ausüben.
 
 ## § 4a
@@ -128,7 +128,7 @@ erfolgen soll, oder
 (3) Die Voraussetzung der künstlerischen Tätigkeit des Ausländers im Sinne des Abs. 1 ist bei begründeten Zweifeln glaubhaft zu machen.
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR12097734","since":"1992-07-01","amended_by":"BGBl. Nr. 475/1992"} -->
+<!-- {"label":"§ 4b","id":"NOR12109371","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Prüfung der Arbeitsmarktlage
 § 4b. (1) Die Lage und Entwicklung des Arbeitsmarktes im Sinne des § 4 Abs. 1 läßt die Erteilung einer Beschäftigungsbewilligung nur zu, wenn für den zu besetzenden Arbeitsplatz keine Arbeitskräfte in folgender Reihenfolge vermittelt werden können:
@@ -142,10 +142,10 @@ Prüfung der Arbeitsmarktlage
   - c) Ausländer, die einen nicht von Z 2 erfaßten Anspruch auf Leistungen aus der Arbeitslosenversicherung haben.
 (2) Die Prüfung der Lage und Entwicklung des Arbeitsmarktes im Sinne des § 4 Abs. 1 entfällt, wenn
 - 1. dem Arbeitgeber für den zu besetzenden Arbeitsplatz eine gültige Sicherungsbescheinigung für den beantragten Ausländer ausgestellt wurde oder
-- 2. das zuständige Landesarbeitsamt innerhalb der letzten zwölf Monate vor der Antragstellung gemäß § 5 Abs. 2 des Aufenthaltsgesetzes festgestellt hat, daß gegen die Aufnahme der angestrebten Beschäftigung durch den beantragten Ausländer in diesem Bundesland keine Bedenken bestehen.
+- 2. die zuständige Landesgeschäftsstelle des Arbeitsmarktservice innerhalb der letzten zwölf Monate vor der Antragstellung gemäß § 5 Abs. 2 des Aufenthaltsgesetzes festgestellt hat, daß gegen die Aufnahme der angestrebten Beschäftigung durch den beantragten Ausländer in diesem Bundesland keine Bedenken bestehen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12097735","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
+<!-- {"label":"§ 5","id":"NOR12109362","since":"1994-07-01"} -->
 
 Ärztliche Untersuchung
 § 5. (1) Wenn es die epidemiologische Lage in den Herkunftsländern der Ausländer zur Abwendung einer Gefährdung der Volksgesundheit notwendig erscheinen läßt, kann der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Gesundheit und öffentlicher Dienst durch Verordnung festlegen, daß durch eine ärztliche Untersuchung festgestellt wird, daß der Ausländer von aktiven oder ausgedehnten inaktiven Formen der Tuberkulose, von ansteckenden Formen der Syphilis und von Anzeichen anderer anzeigepflichtiger Krankheiten frei ist. Dem ärztlichen Zeugnis sind ärztliche Zeugnisse ausländischer Stellen gleichzuhalten, die auf Grund zwischenstaatlicher Vereinbarungen ausgestellt wurden. Das Bazillenausscheidergesetz, StGBl. Nr. 153/1945, und das Tuberkulosegesetz, BGBl. Nr. 127/1968, werden nicht berührt.
@@ -153,12 +153,12 @@ Prüfung der Arbeitsmarktlage
 (3) Das ärztliche Zeugnis nach § 4 Abs. 3 Z 3 kann nachträglich vorgelegt werden. Wenn das ärztliche Zeugnis nicht innerhalb der in der Beschäftigungsbewilligung dafür zu bestimmenden Frist vorgelegt wird, erlischt die Beschäftigungsbewilligung. Die erloschene Beschäftigungsbewilligung ist dem Arbeitsamt zurückzustellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12097736","since":"1976-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR12109372","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-Geltungsbereich
-§ 6. (1) Die Beschäftigungsbewilligung ist für einen Arbeitsplatz zu erteilen und gilt für den Bereich eines Arbeitsamtes. Der Arbeitsplatz ist durch die berufliche Tätigkeit und den Betrieb bestimmt. Der Geltungsbereich kann bei wechselndem Beschäftigungsort unter Bedachtnahme auf die Lage und Entwicklung der in Betracht kommenden Teilarbeitsmärkte auf mehrere Betriebe eines Arbeitgebers und auf den Bereich mehrerer Arbeitsämter oder Landesarbeitsämter festgelegt werden.
+**Geltungsbereich**
+§ 6. (1) Die Beschäftigungsbewilligung ist für einen Arbeitsplatz zu erteilen und gilt für den politischen Bezirk, in dem der Beschäftigungsort liegt. Der Arbeitsplatz ist durch die berufliche Tätigkeit und den Betrieb bestimmt. Der Geltungsbereich kann bei wechselndem Beschäftigungsort unter Bedachtnahme auf die Lage und Entwicklung der In Betracht kommenden Teilarbeitsmärkte auf mehrere Betriebe eines Arbeitgebers und auf den Bereich mehrerer politischer Bezirke, eines Bundeslandes, mehrerer Bundesländer oder das gesamte Bundesgebiet festgelegt werden.
 (2) Eine Änderung der Beschäftigungsbewilligung ist nicht erforderlich, wenn der Ausländer für eine verhältnismäßig kurze, eine Woche nicht übersteigende Zeit auf einem anderen Arbeitsplatz beschäftigt wird. Für einen längeren Zeitraum ist eine neue Beschäftigungsbewilligung erforderlich.
-(3) Wenn unter Aufrechterhaltung des Beschäftigungsverhältnisses Änderungen in Teilen der Beschäftigungsbewilligung eintreten, die sich nach Abs. 1 auf die berufliche Tätigkeit, den Betrieb, den Arbeitsamts- oder Landesarbeitsamtsbereich beziehen, kann sich die Prüfung der Voraussetzungen für die Beschäftigungsbewilligung auf jene beschränken, die mit diesen Teilen in Zusammenhang stehen.
+(3) Wenn unter Aufrechterhaltung des Beschäftigungsverhältnisses Änderungen in Teilen der Beschäftigungsbewilligung eintreten, die sich nach Abs. 1 auf die berufliche Tätigkeit, den Betrieb oder den örtlichen Geltungsbereich beziehen, kann sich die Prüfung der Voraussetzungen für die Beschäftigungsbewilligung auf jene beschränken, die mit diesen Teilen in Zusammenhang stehen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12097737","since":"1992-04-01","amended_by":"BGBl. Nr. 684/1991"} -->
@@ -176,14 +176,14 @@ Geltungsdauer
 (8) Liegen die Voraussetzungen für die Verlängerung einer Beschäftigungsbewilligung nicht vor, so treten die Wirkungen der Nichtverlängerung erst mit jenem Zeitpunkt ein, der sich aus den die Rechte des Ausländers sichernden gesetzlichen Bestimmungen und Normen der kollektiven Rechtsgestaltung ergibt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12097738","since":"1976-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR12109363","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Auflagen
 § 8. (1) Die Beschäftigungsbewilligung ist mit der Auflage zu verbinden, daß der Ausländer nicht zu schlechteren Lohn- und Arbeitsbedingungen beschäftigt wird, als sie für die Mehrzahl der bezüglich der Leistung und Qualifikation vergleichbaren inländischen Arbeitnehmer des Betriebes gelten.
 (2) Die Beschäftigungsbewilligung ist weiters mit der Auflage zu verbinden, daß zur Erhaltung der Arbeitsplätze inländischer Arbeitnehmer im Falle
 - a) der Verringerung der Anzahl der Arbeitsplätze die Beschäftigungsverhältnisse der Ausländer vor jenen der inländischen Arbeitnehmer zu lösen sind;
 - b) von Kurzarbeit im Sinne des Arbeitsmarktförderungsgesetzes vor deren Einführung die Beschäftigungsverhältnisse der Ausländer zu lösen sind, wenn dadurch Kurzarbeit auf längere Sicht verhindert werden könnte.
-Von einer beabsichtigten Maßnahme im Sinne der lit. a hat der Arbeitgeber das Arbeitsamt zu verständigen, wenn die Verringerung der Anzahl der Arbeitsplätze im Verhältnis zur Gesamtzahl der im Betrieb Beschäftigten ein erhebliches Ausmaß erreichen würde.
+Von einer beabsichtigten Maßnahme im Sinne der lit. a hat der Arbeitgeber die regionale Geschäftsstelle des Arbeitsmarktservice zu verständigen, wenn die Verringerung der Anzahl der Arbeitsplätze im Verhältnis zur Gesamtzahl der im Betrieb Beschäftigten ein erhebliches Ausmaß erreichen würde.
 (3) Die Beschäftigungsbewilligung kann, sofern es im Hinblick auf die Lage und Entwicklung des Arbeitsmarktes oder wichtige öffentliche oder gesamtwirtschaftliche Interessen zweckdienlich ist, mit weiteren Auflagen, insbesondere zur Durchführung und Unterstützung von Maßnahmen arbeitsmarktpolitischer oder berufsfördernder Art, verbunden werden.
 
 ## § 9
@@ -256,7 +256,7 @@ das für die einzelnen Bundesländer unter Bedachtnahme auf die örtliche Lage u
 (2) Die sich aus der Festsetzung von Höchstzahlen gemäß den §§ 12a, 13 und 13a ergebenden Beschränkungen sind bei der Erteilung von Beschäftigungsbewilligungen für ausländische Künstler (§ 4a) nicht anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12097747","since":"1976-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR12109373","since":"1994-07-01"} -->
 
 Einschränkung im öffentlichen Interesse
 § 14. (1) Der Bundesminister für soziale Verwaltung kann auf Grund
@@ -301,7 +301,7 @@ Voraussetzungen der Beschäftigungsaufnahme mit Arbeitserlaubnis
 - 3. nicht zu schlechteren Lohn- und Arbeitsbedingungen beschäftigen, als sie für die Mehrzahl der bezüglich der Leistung und Qualifikation vergleichbaren inländischen Arbeitnehmer des Betriebes gelten.
 
 ## § 14d
-<!-- {"label":"§ 14d","id":"NOR12097751","since":"1993-01-01","amended_by":"BGBl. Nr. 19/1993"} -->
+<!-- {"label":"§ 14d","id":"NOR12109374","since":"1994-07-01"} -->
 
 Beschäftigungsmeldung bei Arbeitserlaubnis
 § 14d. (1) Der Arbeitgeber ist verpflichtet, dem örtlichen zuständigen Arbeitsamt
@@ -323,7 +323,7 @@ Verlängerung der Arbeitserlaubnis
 (2) § 7 Abs. 7 und 8 gilt entsprechend.
 
 ## § 14f
-<!-- {"label":"§ 14f","id":"NOR12097753","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
+<!-- {"label":"§ 14f","id":"NOR12109364","since":"1994-07-01"} -->
 
 Widerruf der Arbeitserlaubnis
 § 14f. (1) Die Arbeitserlaubnis ist zu widerrufen, wenn
@@ -343,7 +343,7 @@ Widerruf der Arbeitserlaubnis
 (3) Der Ausländer, dessen Arbeitsverhältnis wegen Untersagung der Beschäftigung gemäß Abs. 1 endet, hat Anspruch auf Schadenersatz wie auf Grund eines berechtigten vorzeitigen Austritts.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12097755","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1992"} -->
+<!-- {"label":"§ 15","id":"NOR12109375","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Abschnitt III
 Befreiungsschein
@@ -358,7 +358,7 @@ Voraussetzungen
 - 5. der Ausländer das 21. Lebensjahr vollendet hat und bis zur Erreichung des 21. Lebensjahres oder darüber hinaus bis zur Beendigung der Unterhaltsgewährung wegen der Staatsbürgerschaft eines Elternteiles nicht dem Geltungsbereich dieses Bundesgesetzes unterlegen ist, wenn er sich während der letzten fünf Jahre mindestens zweieinhalb Jahre im Bundesgebiet aufgehalten hat.
 (2) Der Lauf der Fristen nach Abs. 1 wird durch Zeiten, während derer der Ausländer in seinem Heimatstaat den Wehrdienst oder den Wehrersatzdienst abgeleistet hat, gehemmt.
 (3) Ist der österreichische Staatsbürger verstorben, so entfällt die im Abs. 1 Z 2 normierte Voraussetzung der fünfjährigen Ehedauer. Ist ein Elternteil, der in Österreich gelebt hat, verstorben, so entfällt die im Abs. 1 Z 3 normierte Voraussetzung des fünfjährigen Aufenthaltes wenigstens eines Elternteiles.
-(4) Das Arbeitsamt kann nach Anhörung des gemäß § 44a des Arbeitsmarktförderungsgesetzes eingerichteten Vermittlungsausschusses bei der Anwendung des § 15 Abs. 1 Z 4 und 5 eine zweieinhalb Jahre übersteigende Abwesenheit vom Bundesgebiet nachsehen, wenn sie durch Studienaufenthalt oder sonstige wichtige soziale, familiäre oder gesundheitliche Gründe bedingt ist.
+(4) Die regionale Geschäftsstelle des Arbeitsmarktservice kann nach Anhörung des Regionalbeirates bei der Anwendung des § 15 Abs. 1 Z 4 und 5 eine zweieinhalb Jahre übersteigende Abwesenheit vom Bundesgebiet nachsehen, wenn sie durch Studienaufenthalt oder sonstige wichtige soziale, familiäre oder gesundheitliche Gründe bedingt ist.
 (5) Der Befreiungsschein ist jeweils für fünf Jahre auszustellen.
 (6) Der Ablauf des Befreiungsscheines wird während der Dauer eines Lehrverhältnisses und der gesetzlichen oder kollektivvertraglichen Verpflichtung zur Weiterverwendung gehemmt.
 
@@ -372,7 +372,7 @@ Verlängerung
 (4) § 7 Abs. 7 und 8 gilt entsprechend.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12097757","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1992"} -->
+<!-- {"label":"§ 16","id":"NOR12109365","since":"1994-07-01"} -->
 
 Widerruf
 § 16. (1) Der Befreiungsschein ist zu widerrufen, wenn der Ausländer im Antrag auf Ausstellung eines Befreiungsscheines über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat.
@@ -386,7 +386,7 @@ Einschränkung des Geltungsbereiches
 § 17. Wenn die Lage und Entwicklung des Arbeitsmarktes in bestimmten Berufen oder wichtige öffentliche oder gesamtwirtschaftliche Interessen dies erfordern, kann der Bundesminister für soziale Verwaltung nach Anhörung der zuständigen kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer durch Verordnung festlegen, daß Befreiungsscheine für die Beschäftigung in diesen Berufen nicht gelten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12097759","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
+<!-- {"label":"§ 18","id":"NOR12109432","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 Abschnitt IV
 Betriebsentsandte Ausländer
@@ -409,45 +409,45 @@ beschäftigt werden, ist eine Beschäftigungsbewilligung nicht erforderlich, wen
 (13) Die im § 4 Abs. 4 und im § 5 Abs. 1 und 2 enthaltenen Verordnungsermächtigungen können auf Ausländer nach Abs. 1 angewendet werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12097760","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
+<!-- {"label":"§ 19","id":"NOR12109367","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Abschnitt V
 Verfahren
 Antragseinbringung
-§ 19. (1) Der Antrag auf Ausstellung einer Sicherungsbescheinigung bzw. Erteilung einer Beschäftigungsbewilligung ist unbeschadet der Abs. 2 und 3 und des § 18 vom Arbeitgeber bei dem Arbeitsamt einzubringen, in dessen Sprengel der in Aussicht genommene Beschäftigungsort liegt, bei wechselndem Beschäftigungsort bei dem nach dem Sitz des Betriebes zuständigen Arbeitsamt.
+§ 19. (1) Der Antrag auf Ausstellung einer Sicherungsbescheinigung bzw. Erteilung einer Beschäftigungsbewilligung ist unbeschadet der Abs. 2 und 3 und des § 18 vom Arbeitgeber bei der regionalen Geschäftsstelle des Arbeitsmarktservice einzubringen, in deren Sprengel der in Aussicht genommene Beschäftigungsort liegt, bei wechselndem Beschäftigungsort bei der nach dem Sitz des Betriebes zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice.
 (2) Wird der Ausländer über den im § 6 Abs. 2 genannten Zeitraum hinaus im Betrieb eines anderen Arbeitgebers beschäftigt, ist die Beschäftigungsbewilligung von diesem Arbeitgeber zu beantragen.
-(3) Ist kein Arbeitgeber im Bundesgebiet vorhanden, ist der Antrag nach Abs. 1 für den Fall, daß eine Person im Sinne des § 2 Abs. 3 vorhanden ist, von dieser, in allen anderen Fällen vom Ausländer zu beantragen. Der Antrag ist bei dem Arbeitsamt einzubringen, in dessen Sprengel die Arbeitsleistungen bzw. Beschäftigungen erbracht werden.
-(4) Der Antrag auf Ausstellung einer Arbeitserlaubnis oder eines Befreiungsscheines ist vom Ausländer bei dem nach seinem Wohnsitz, in Ermangelung eines solchen bei dem nach seinem gewöhnlichen Aufenthalt zuständigen Arbeitsamt einzubringen.
+(3) Ist kein Arbeitgeber im Bundesgebiet vorhanden, ist der Antrag nach Abs. 1 für den Fall, daß eine Person im Sinne des § 2 Abs. 3 vorhanden ist, von dieser, in allen anderen Fällen vom Ausländer zu beantragen. Der Antrag ist bei der regionalen Geschäftsstelle des Arbeitsmarktservice einzubringen, in deren Sprengel die Arbeitsleistungen bzw. Beschäftigungen erbracht werden.
+(4) Der Antrag auf Ausstellung einer Arbeitserlaubnis oder eines Befreiungsscheines ist vom Ausländer bei der nach seinem Wohnsitz, in Ermangelung eines solchen bei der nach seinem gewöhnlichen Aufenthalt zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice einzubringen.
 (5) Der Antrag auf Ausstellung einer Sicherungsbescheinigung ist vor der Einreise des Ausländers, der Antrag auf Erteilung einer Beschäftigungsbewilligung vor Aufnahme der Beschäftigung einzubringen. Der Antrag auf Verlängerung einer Beschäftigungsbewilligung, einer Arbeitserlaubnis oder eines Befreiungsscheines ist vor Ablauf der jeweiligen Geltungsdauer einzubringen. Läuft die Geltungsdauer einer Arbeitserlaubnis oder eines Befreiungsscheines während eines Auslandsaufenthaltes gemäß § 15 Abs. 2 ab, so ist der Antrag auf Verlängerung spätestens drei Monate nach Ende dieser Zeiten einzubringen.
 (6) Wurde eine Sicherungsbescheinigung ausgestellt, sind die für die Erteilung der Beschäftigungsbewilligung erforderlichen Voraussetzungen bereits vor Einbringung des Antrages auf Erteilung der Beschäftigungsbewilligung zu prüfen.
-(7) Bei einer Vermittlung durch das Arbeitsamt ist bei Vorliegen der Voraussetzungen von Amts wegen die Beschäftigungsbewilligung zu erteilen oder die Arbeitserlaubnis oder der Befreiungsschein auszustellen.
+(7) Bei einer Vermittlung durch die regionale Geschäftsstelle des Arbeitsmarktservice ist bei Vorliegen der Voraussetzungen von Amts wegen die Beschäftigungsbewilligung zu erteilen oder die Arbeitserlaubnis oder der Befreiungsschein auszustellen.
 (8) Bei Anträgen, die auf geringfügige Änderungen des Inhaltes oder die Verlängerung einer Sicherungsbescheinigung, einer Beschäftigungsbewilligung, einer Arbeitserlaubnis oder eines Befreiungsscheines gerichtet sind, kann sich die Prüfung der Voraussetzungen auf jene beschränken, die sich ändern.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12097761","since":"1992-01-01","amended_by":"BGBl. Nr. 684/1991"} -->
+<!-- {"label":"§ 20","id":"NOR12109376","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Entscheidung und Rechtsmittel
-§ 20. (1) Über die Anträge nach diesem Bundesgesetz, über den Widerruf der Sicherungsbescheinigung, der Beschäftigungsbewilligung, der Arbeitserlaubnis und des Befreiungsscheines sowie über die Untersagung der Beschäftigung hat, soweit nicht anderes bestimmt ist, das nach § 19 Abs. 1, 3 und 4 zuständige Arbeitsamt zu entscheiden.
-(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind vor der Entscheidung über die Ausstellung einer Sicherungsbescheinigung, über die Erteilung einer Beschäftigungsbewilligung, sofern nicht eine Sicherungsbescheinigung ausgestellt wurde, über den Widerruf einer Beschäftigungsbewilligung, über den Widerruf eines Befreiungsscheines und über die Untersagung der Beschäftigung die zuständigen kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer und bei Kontingentüberziehung und bei Überschreitung festgelegter Landeshöchstzahlen der Vermittlungsausschuß anzuhören. Eine allfällige Äußerung im Rahmen der Anhörung ist binnen einer Woche abzugeben. Die zuständigen kollektivvertragsfähigen Körperschaften, der Vermittlungsausschuß und der Verwaltungsausschuß können festlegen, daß die Ausstellung von Sicherungsbescheinigungen und die Erteilung von Beschäftigungsbewilligungen insbesondere bei Vorliegen einer bestimmten Arbeitsmarktlage oder bestimmter persönlicher Umstände der Ausländer als befürwortet gilt. Eine derartige Festlegung kann von der zuständigen kollektivvertragsfähigen Körperschaft der Arbeitgeber und der Arbeitnehmer oder von einem Mitglied des Vermittlungsausschusses oder des Verwaltungsausschusses angeregt werden.
-(3) Über Berufungen gegen Bescheide des Arbeitsamtes entscheidet das Landesarbeitsamt nach Anhörung des Verwaltungsausschusses. Eine weitere Berufung ist nicht zulässig.
+§ 20. (1) Über die Anträge nach diesem Bundesgesetz, über den Widerruf der Sicherungsbescheinigung, der Beschäftigungsbewilligung, der Arbeitserlaubnis und des Befreiungsscheines sowie über die Untersagung der Beschäftigung hat, soweit nicht anderes bestimmt ist, die nach § 19 Abs. 1, 3 und 4 zuständige regionale Geschäftsstelle des Arbeitsmarktservice zu entscheiden.
+(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind vor der Entscheidung über die Ausstellung einer Sicherungsbescheinigung, über die Erteilung einer Beschäftigungsbewilligung, sofern nicht eine Sicherungsbescheinigung ausgestellt wurde, über den Widerruf einer Beschäftigungsbewilligung, über den Widerruf eines Befreiungsscheines und über die Untersagung der Beschäftigung die zuständigen kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer und bei Kontingentüberziehung und bei Überschreitung festgelegter Landeshöchstzahlen der Regionalbeirat anzuhören. Eine allfällige Äußerung im Rahmen der Anhörung ist binnen einer Woche abzugeben. Die zuständigen kollektivvertragsfähigen Körperschaften, der Regionalbeirat und das Landesdirektorium können festlegen, daß die Ausstellung von Sicherungsbescheinigungen und die Erteilung von Beschäftigungsbewilligungen insbesondere bei Vorliegen einer bestimmten Arbeitsmarktlage oder bestimmter persönlicher Umstände der Ausländer als befürwortet gilt. Eine derartige Festlegung kann von der zuständigen kollektivvertragsfähigen Körperschaft der Arbeitgeber und der Arbeitnehmer oder von einem Mitglied des Regionalbeirates und des Landesdirektoriums angeregt werden.
+(3) Über Berufungen gegen Bescheide der regionalen Geschäftsstelle des Arbeitsmarktservice entscheidet die Landesgeschäftsstelle des Arbeitsmarktservice nach Anhörung des Landesdirektoriums. Eine weitere Berufung ist nicht zulässig.
 (4) (Anm.: aufgehoben durch Art. I Z 7, BGBl. Nr. 684/1991)
 (5) Die Berufung gegen den Widerruf der Sicherungsbescheinigung, der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines hat keine aufschiebende Wirkung. Der Berufung gegen den Widerruf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines kann aufschiebende Wirkung zuerkannt werden.
 (6) Im Verfahren nach den Abschnitten II und IV dieses Bundesgesetzes ist eine Bescheidausfertigung über die Beschäftigungsbewilligung bzw. über den Widerruf einer solchen auch dem Ausländer unabhängig von seiner Stellung im Verfahren (§ 21) zuzustellen.
 (7) Die Ausfertigungen der nach diesem Bundesgesetz vorgesehenen Bescheide und Bescheinigungen, die im Wege elektronischer Datenverarbeitungsanlagen oder in einem ähnlichen Verfahren hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR12097762","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
+<!-- {"label":"§ 20a","id":"NOR12109368","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Verfahrensdauer
-§ 20a. (1) über Anträge auf Beschäftigungsbewilligung und Sicherungsbescheinigung ist vom Arbeitsamt binnen vier Wochen und vom Landesarbeitsamt binnen acht Wochen zu entscheiden.
+§ 20a. (1) über Anträge auf Beschäftigungsbewilligung und Sicherungsbescheinigung ist von der regionalen Geschäftsstelle des Arbeitsmarktservice binnen vier Wochen und von der Landesgeschäftsstelle des Arbeitsmarktservice binnen acht Wochen zu entscheiden.
 (2) Im Berufungsverfahren sind dieselben Fristen einzuhalten wie im erstinstanzlichen Verfahren.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR12097763","since":"1993-07-01","amended_by":"BGBl. Nr. 475/1992"} -->
+<!-- {"label":"§ 20b","id":"NOR12109369","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Vorläufige Berechtigung zur Beschäftigungsaufnahme
-§ 20b. (1) Wird dem Antragsteller die Entscheidung über den Antrag auf Beschäftigungsbewilligung nicht innerhalb der im § 20a genannten Fristen zugestellt, kann der Arbeitgeber den Ausländer beschäftigen und hat Anspruch auf eine diesbezügliche Bescheinigung, es sei denn, daß diese Frist durch eine Mitteilung des Arbeitsamtes an den Arbeitgeber wegen einer durch diesen verursachten Verzögerung gehemmt wird. Diese Berechtigung zur Beschäftigungsaufnahme endet mit der Zustellung der Entscheidung, frühestens jedoch vier Wochen nach diesem Zeitpunkt.
-(2) Das zuständige Arbeitsamt oder Landesarbeitsamt hat dem Arbeitgeber zu bescheinigen, daß die Voraussetzungen für eine Arbeitsaufnahme nach Abs. 1 gegeben sind.
+§ 20b. (1) Wird dem Antragsteller die Entscheidung über den Antrag auf Beschäftigungsbewilligung nicht innerhalb der im § 20a genannten Fristen zugestellt, kann der Arbeitgeber den Ausländer beschäftigen und hat Anspruch auf eine diesbezügliche Bescheinigung, es sei denn, daß diese Frist durch eine Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice an den Arbeitgeber wegen einer durch diesen verursachten Verzögerung gehemmt wird. Diese Berechtigung zur Beschäftigungsaufnahme endet mit der Zustellung der Entscheidung, frühestens jedoch vier Wochen nach diesem Zeitpunkt.
+(2) Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice oder Landesgeschäftsstelle des Arbeitsmarktservice hat dem Arbeitgeber zu bescheinigen, daß die Voraussetzungen für eine Arbeitsaufnahme nach Abs. 1 gegeben sind.
 (3) Der Ausländer, dessen Arbeitsverhältnis wegen Ablehnung des Antrages auf Beschäftigungsbewilligung endet, hat Anspruch auf Schadenersatz wie auf Grund eines berechtigten vorzeitigen Austritts, sofern die Ablehnung aus Gründen erfolgte, die auf einem Verschulden des Arbeitgebers beruhen.
 (4) Die Berechtigung gemäß Abs. 1 besteht nur, wenn der Ausländer die Voraussetzungen gemäß § 4 Abs. 3 Z 7 erfüllt.
 
@@ -458,21 +458,18 @@ Vorläufige Berechtigung zur Beschäftigungsaufnahme
 § 21. Der Ausländer hat in allen Verfahren, in denen seine persönlichen Umstände maßgeblich für die Entscheidung sind, sowie in jenen Fällen, in denen keine Person im Sinne des § 2 Abs. 3 vorhanden ist, Parteistellung. In allen anderen Verfahren hat der Ausländer die Stellung eines Beteiligten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12097765","since":"1975-04-23"} -->
+<!-- {"label":"§ 22","id":"NOR12109377","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-Ausländerausschuß
-§ 22. (1) In den in diesem Bundesgesetz vorgesehenen und allen anderen Angelegenheiten der Ausländerbeschäftigung von grundsätzlicher Bedeutung, mit Ausnahme der Kontingentfestsetzung gemäß § 12 Abs. 1, ist der Ausländerausschuß anzuhören.
-(2) Der Ausländerausschuß wird beim Bundesministerium für soziale Verwaltung als selbständiger Ausschuß des gemäß § 41 des Arbeitsmarktförderungsgesetzes bestehenden Beirates für Arbeitsmarktpolitik errichtet. Der Ausländerausschuß berät über die in seinen Zuständigkeitsbereich fallenden Angelegenheiten abschließend.
-(3) Der Ausländerausschuß setzt sich aus zwei Vertretern des Österreichischen Arbeiterkammertages, zwei Vertretern des Österreichischen Gewerkschaftsbundes, zwei Vertretern der Bundeskammer der gewerblichen Wirtschaft, einem Vertreter der Vereinigung Österreichischer Industrieller und einem Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs zusammen. Diese Vertreter müssen dem Beirat für Arbeitsmarktpolitik nicht als Mitglieder angehören.
-(4) Auf den Ausländerausschuß sind unbeschadet der Abs. 1 bis 3 die für den Beirat für Arbeitsmarktpolitik bzw. dessen Ausschüsse maßgeblichen Bestimmungen des Arbeitsmarktförderungsgesetzes sinngemäß anzuwenden.
+**Ausländerausschuß**
+§ 22. (1) In den in diesem Bundesgesetz vorgesehenen und allen anderen Angelegenheiten von grundsätzlicher Bedeutung ist der Ausländerausschuß anzuhören.
+(2) Der Ausländerausschuß ist ein Ausschuß des Verwaltungsrates des Arbeitsmarktservice, dem je zwei Vertreter der Bundeskammer für Arbeiter und Angestellte, des Österreichischen Gewerkschaftsbundes und der Bundeskammer der gewerblichen Wirtschaft sowie je ein Vertreter der Vereinigung Österreichischer Industrieller und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs angehören.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12097766","since":"1988-07-01","amended_by":"BGBl. Nr. 231/1988"} -->
+<!-- {"label":"§ 23","id":"NOR12109378","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-Verwaltungsausschüsse
-§ 23. (1) Die bei den Landesarbeitsämtern bestehenden Verwaltungsausschüsse (§ 44 des Arbeitsmarktförderungsgesetzes) haben, abgesehen von den ihnen nach anderen gesetzlichen Vorschriften übertragenen Aufgaben, bei der Erfüllung der den Landesarbeitsämtern obliegenden Aufgaben, soweit dies in diesem Bundesgesetz vorgesehen ist, mitzuwirken.
-(2) Zum Zwecke der Anhörung des Verwaltungsausschusses gemäß § 4 Abs. 6 oder § 20 Abs. 2 und 3 ist ein Unterausschuß zu bilden, der sich aus Vertretern der Arbeitgeber, die auf Grund von Vorschlägen der Kammer der gewerblichen Wirtschaft bestellt wurden, und der Arbeitnehmer, die auf Grund von Vorschlägen der Kammer für Arbeiter und Angestellte bestellt wurden, zusammensetzt.
-(3) Dem Unterausschuß gemäß Abs. 2 müssen aus dem Stande der Arbeitgebervertreter zwei Mitglieder auf Grund eines Vorschlages der Kammer der gewerblichen Wirtschaft und aus dem Stande der Arbeitnehmervertreter zwei Mitglieder auf Grund eines Vorschlages der Kammer für Arbeiter und Angestellte angehören.
+**Ausländerausschüsse der Landesdirektorien**
+§ 23. (1) Die Ausländerausschüsse der Landesdirektorien haben, abgesehen von den ihnen nach anderen gesetzlichen Vorschriften übertragenen Aufgaben, bei der Erfüllung der den Landesgeschäftsstellen des Arbeitsmarktservice obliegenden Aufgaben, soweit dies in diesem Bundesgesetz vorgesehen ist, mitzuwirken.
+(2) Dem Ausländerausschuß des Landesdirektoriums des Arbeitsmarktservice müssen aus dem Stande der Arbeitgebervertreter zwei Mitglieder auf Grund eines Vorschlages der Kammer der gewerblichen Wirtschaft und aus dem Stande der Arbeitnehmervertreter zwei Mitglieder auf Grund eines Vorschlages der Kammer für Arbeiter und Angestellte angehören.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12097767","since":"1988-07-01","amended_by":"BGBl. Nr. 231/1988"} -->
@@ -491,29 +488,29 @@ Verhältnis zur Aufenthaltsberechtigung
 § 25. Die Sicherungsbescheinigung, die Beschäftigungsbewilligung, die Arbeitserlaubnis bzw. der Befreiungsschein enthebt den Ausländer nicht der Verpflichtung, den jeweils geltenden Vorschriften über die Einreise und den Aufenthalt von Ausländern nachzukommen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12097769","since":"1993-01-01","amended_by":"BGBl. Nr. 19/1993"} -->
+<!-- {"label":"§ 26","id":"NOR12109379","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Überwachung, Auskunfts- und Meldepflicht
-§ 26. (1) Die Arbeitgeber sind verpflichtet, den Landesarbeitsämtern und Arbeitsämtern sowie den Trägern der Krankenversicherung auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer bekanntzugeben. Die Arbeitgeber und die Ausländer sind auf Verlangen verpflichtet, den vorerwähnten Behörden und den Trägern der Krankenversicherung die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte zu erteilen und in die erforderlichen Unterlagen Einsicht zu gewähren.
+§ 26. (1) Die Arbeitgeber sind verpflichtet, den Landesgeschäftsstellen des Arbeitsmarktservice und den regionalen Geschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung und den Arbeitsinspektoraten auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer bekanntzugeben. Die Arbeitgeber und die Ausländer sind auf Verlangen verpflichtet, den vorerwähnten Behörden und den Trägern der Krankenversicherung und den Arbeitsinspektoraten die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte zu erteilen und in die erforderlichen Unterlagen Einsicht zu gewähren.
 (2) Die im Abs. 1 genannten Behörden und die Träger der Krankenversicherung sind zur Durchführung ihrer Aufgaben berechtigt, die Betriebsstätten, Betriebsräume und auswärtigen Arbeitsstellen, die Aufenthaltsräume der Arbeitnehmer sowie bei begründetem Verdacht nicht ortsüblicher Unterbringung auch die vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräume und Unterkünfte zu betreten.
 (3) Die im Abs. 1 genannten Behörden und die Träger der Krankenversicherung haben bei Betreten des Betriebes den Arbeitgeber, in jenen Fällen, in denen der Arbeitgeber Arbeitsleistungen bei einem Auftraggeber erbringen läßt, auch diesen, oder deren Bevollmächtigte und den Betriebsrat von ihrer Anwesenheit zu verständigen; hiedurch darf der Beginn der Betriebskontrolle nicht unnötig verzögert werden. Vor Beginn der Betriebskontrolle ist in Betrieben, die der Aufsicht der Bergbehörden unterliegen, jedenfalls der Bergbauberechtigte oder ein von ihm namhaft gemachter Vertreter zu verständigen. Auf Verlangen haben sich die einschreitenden Organe durch einen Dienstausweis auszuweisen. Dem Arbeitgeber, dessen Auftraggeber oder deren Bevollmächtigen sowie dem Betriebsrat steht es frei, die einschreitenden Organe bei der Amtshandlung im Betrieb zu begleiten; auf Verlangen der einschreitenden Organe sind der Arbeitgeber, dessen Auftraggeber oder deren Bevollmächtigte hiezu verpflichtet. Die Betriebskontrolle hat tunlichst ohne Störung des Betriebsablaufes zu erfolgen.
 (4) Der Arbeitgeber, dessen Auftraggeber oder deren Bevollmächtigter ist verpflichtet, über die Identität von Personen, die sich an einem in Abs. 2 genannten Ort oder in einem dem Arbeitgeber zurechenbaren Fahrzeug aufhalten, Auskunft zu geben, wenn Grund zur Annahme besteht, daß es sich bei den in Frage kommenden Personen offensichtlich um ausländische Arbeitskräfte handelt, die beschäftigt werden oder zu Arbeitsleistungen herangezogen werden sollen. Die einschreitenden Organe der in Abs. 1 genannten Behörden und die Träger der Krankenversicherung sind berechtigt, die Identität dieser Personen zu überprüfen.
 (5) Der Arbeitgeber ist verpflichtet,
 - 1. den Beginn der Beschäftigung eines Ausländers, für den eine Beschäftigungsbewilligung erteilt oder ein Befreiungsschein ausgestellt wurde, und
 - 2. die Beendigung der Beschäftigung eines Ausländers, für den eine Beschäftigungsbewilligung erteilt oder ein Befreiungsschein ausgestellt wurde,
-innerhalb von drei Tagen dem zuständigen Arbeitsamt zu melden.
+innerhalb von drei Tagen der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zu melden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12097770","since":"1993-07-01","amended_by":"BGBl. Nr. 501/1993"} -->
+<!-- {"label":"§ 27","id":"NOR12109380","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Rechtshilfe
-§ 27. (1) Alle Behörden und Ämter, die Arbeitsinspektorate und die sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörden, die Bauarbeiter-Urlaubs- und Abfertigungskasse, die Träger der Sozialversicherung und die gesetzlichen Interessenvertretungen haben im Rahmen ihres Wirkungsbereiches die Landesarbeitsämter und Arbeitsämter bei der Erfüllung ihrer Aufgaben nach diesem Bundesgesetz zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, gespeicherte Daten (§ 31 Abs. 3 Z 15 des Allgemeinen Sozialversicherungsgesetzes) über die Versicherungszeiten auf automationsunterstütztem Weg den Dienststellen der Arbeitsmarktverwaltung zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden.
-(2) Die Landesarbeitsämter und Arbeitsämter sind verpflichtet, die Träger der Krankenversicherung zu verständigen, wenn der begründete Verdacht besteht, daß ein Verstoß gegen eine sozialversicherungsrechtliche Meldepflicht vorliegt.
+§ 27. (1) Alle Behörden und Ämter, die Bauarbeiter-Urlaubs- und Abfertigungskasse, die Träger der Sozialversicherung und der Hauptverband der Sozialversicherungsträger haben im Rahmen ihres Wirkungsbereiches die Arbeitsinspektorate, die regionalen Geschäftsstellen und die Landesgeschäftsstellen des Arbeitsmarktservice bei der Erfüllung ihrer Aufgaben nach diesem Bundesgesetz zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, gespeicherte Daten (§ 31 Abs. 3 Z 15 des Allgemeinen Sozialversicherungsgesetzes) über die Versicherungszeiten auf automationsunterstütztem Weg den Arbeitsinspektoraten, den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden.
+(2) Die Arbeitsinspektorate, die regionalen Geschäftsstellen und die Landesgeschäftsstellen des Arbeitsmarktservice sind verpflichtet, die Träger der Krankenversicherung zu verständigen, wenn der begründete Verdacht besteht, daß ein Verstoß gegen eine sozialversicherungsrechtliche Meldepflicht vorliegt.
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Überwachungsbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
-(4) Die Landesarbeitsämter und Arbeitsämter sind berechtigt, der nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Ausländers zuständigen Fremdenpolizeibehörde oder der nach § 6 Abs. 4 des Aufenthaltsgesetzes zuständigen Behörde die Erledigung der Anträge auf Ausstellung einer Sicherungsbescheinigung und auf Erteilung einer Beschäftigungsbewilligung zur Kenntnis zu bringen.
+(4) Die Arbeitsinspektorate, die regionalen Geschäftsstellen und die Landesgeschäftsstellen des Arbeitsmarktservice sind berechtigt, der nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Ausländers zuständigen Fremdenpolizeibehörde oder der nach § 6 Abs. 4 des Aufenthaltsgesetzes zuständigen Behörde die Erledigung der Anträge auf Ausstellung einer Sicherungsbescheinigung und auf Erteilung einer Beschäftigungsbewilligung zur Kenntnis zu bringen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12097771","since":"1993-01-01","amended_by":"BGBl. Nr. 19/1993"} -->
+<!-- {"label":"§ 28","id":"NOR12109381","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Strafbestimmungen**
 § 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen,
@@ -523,12 +520,12 @@ Rechtshilfe
   - c) entgegen der Untersagung der Beschäftigung eines Inhabers einer Arbeitserlaubnis (§ 14g) diesen beschäftigt,
 bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafen von 5 000 S bis zu 60 000 S, im Falle der erstmaligen und weiteren Wiederholung von 10 000 S bis zu 120 000 S, bei unberechtigter Beschäftigung von mehr als drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 10 000 S bis zu 120 000 S, im Falle der erstmaligen und weiteren Wiederholung von 20 000 S bis zu 240 000 S;
 - 2. wer
-  - a) entgegen dem § 3 Abs. 3, 4 und 5 einen Ausländer beschäftigt, ohne die Beschäftigung dem zuständigen Arbeitsamt rechtzeitig anzuzeigen,
-  - b) entgegen dem § 18 Abs. 3, 5 und 6 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne die Beschäftigung dem zuständigen Arbeitsamt rechtzeitig anzuzeigen,
-  - c) entgegen dem § 26 Abs. 1 den Landesarbeitsämtern und Arbeitsämtern sowie den Trägern der Krankenversicherung auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer nicht bekanntgibt (Anm.: richtig: bekannt gibt), die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte nicht erteilt oder in die erforderlichen Unterlagen nicht Einsicht gewährt,
-  - d) entgegen dem § 26 Abs. 2 den Landesarbeitsämtern und Arbeitsämtern sowie den Trägern der Krankenversicherung den Zutritt zu den Betriebsstätten, Betriebsräumen, auswärtigen Arbeitsstellen, Aufenthaltsräumen der Arbeitnehmer, den vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräumen oder Unterkünften nicht gewährt,
+  - a) entgegen dem § 3 Abs. 3, 4 und 5 einen Ausländer beschäftigt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice rechtzeitig anzuzeigen,
+  - b) entgegen dem § 18 Abs. 3, 5 und 6 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice rechtzeitig anzuzeigen,
+  - c) entgegen dem § 26 Abs. 1 den Arbeitsinspektoraten, den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer nicht bekanntgibt (Anm.: richtig: bekannt gibt), die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte nicht erteilt oder in die erforderlichen Unterlagen nicht Einsicht gewährt,
+  - d) entgegen dem § 26 Abs. 2 den Arbeitsinspektoraten, den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung den Zutritt zu den Betriebsstätten, Betriebsräumen, auswärtigen Arbeitsstellen, Aufenthaltsräumen der Arbeitnehmer, den vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräumen oder Unterkünften nicht gewährt,
   - e) entgegen dem § 26 Abs. 3 die Durchführung der Amtshandlung beeinträchtigt, oder
-  - f) entgegen dem § 26 Abs. 4 den Landesarbeitsämtern und Arbeitsämtern sowie den Trägern der Krankenversicherung die Nachweisung oder die Überprüfung der Identität einer Person, die sich an einem im § 26 Abs. 2 genannten Ort oder in einem dem Arbeitgeber zurechenbaren Fahrzeug aufgehalten hat, verweigert,
+  - f) entgegen dem § 26 Abs. 4 den Arbeitsinspektoraten, den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung die Nachweisung oder die Überprüfung der Identität einer Person, die sich an einem im § 26 Abs. 2 genannten Ort oder in einem dem Arbeitgeber zurechenbaren Fahrzeug aufgehalten hat, verweigert,
 mit Geldstrafe von 2 000 S bis zu 30 000 S;
 - 3. wer die im § 14d Abs. 1 vorgesehenen Meldungen nicht erstattet mit einer Geldstrafe von 5 000 S bis 30 000 S;
 - 4. wer
@@ -537,14 +534,14 @@ mit Geldstrafe von 2 000 S bis zu 30 000 S;
   - c) die im § 26 Abs. 5 vorgesehenen Meldungen nicht erstattet,
 mit Geldstrafe bis zu 10 000 S.
 (2) Die Verjährungsfrist (§ 31 Abs. 2 des Verwaltungsstrafgesetzes - VStG 1950, BGBl. Nr. 172) für Verwaltungsübertretungen gemäß Abs. 1 beträgt ein Jahr.
-(3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Reservefonds gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977 zu.
+(3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 (4) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), zu erstatten, in allen anderen Fällen aber an die Aufsichtsbehörde.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR12097772","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
+<!-- {"label":"§ 28a","id":"NOR12109382","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-**Beteiligung der Landesarbeitsämter am Verwaltungsverfahren**
-§ 28a. Das Landesarbeitsamt hat im Verwaltungsstrafverfahren Parteistellung und ist berechtigt, gegen Bescheide, die in letzter Instanz ergangen sind, wegen Rechtswidrigkeit Beschwerde an den Verwaltungsgerichtshof zu erheben.
+**Beteiligung am Verwaltungsstrafverfahren**
+§ 28a. Das Arbeitsinspektorat hat im Verwaltungsstrafverfahren Parteistellung und ist berechtigt, Berufung gegen Bescheide sowie Einspruch gegen Strafverfügungen zu erheben. Der Bundesminister für Arbeit und Soziales ist berechtigt, gegen Entscheidungen der unabhängigen Verwaltungssenate Beschwerde an den Verwaltungsgerichtshof zu erheben.
 
 ## § 28b
 <!-- {"label":"§ 28b","id":"NOR12097773","since":"1993-07-01","amended_by":"BGBl. Nr. 463/1993"} -->
@@ -565,16 +562,18 @@ mit Geldstrafe bis zu 10 000 S.
 (3) Der Ausländer, dessen Arbeitsverhältnis wegen Wegfalls der Beschäftigungsbewilligung endet, hat Anspruch auf Schadenersatz wie auf Grund eines berechtigten vorzeitigen Austritts, wenn der Wegfall der Beschäftigungsbewilligung auf einem Verschulden des Arbeitgebers beruht. Bei Bemessung des Schadenersatzanspruches ist auf die Bestimmungen des besonderen Kündigungs- und Entlassungsschutzes jedoch nicht Bedacht zu nehmen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12097783","since":"1994-06-01","amended_by":"BGBl. Nr. 709/1993"} -->
+<!-- {"label":"§ 30","id":"NOR12109383","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Untersagung der Beschäftigung
-§ 30. In diesem Verfahren hat das Landesarbeitsamt Parteistellung und ist berechtigt, gegen Bescheide, die in letzter Instanz ergangen sind, wegen Rechtswidrigkeit Beschwerde an den Verwaltungsgerichtshof zu erheben.
+§ 30. (1) Die Bezirksverwaltungsbehörde kann dem Arbeitgeber auf Antrag der nach dem Betriebssitz zuständigen Landesgeschäftsstelle des Arbeitsmarktservice, des Arbeitsinspektorates oder der sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörde die Beschäftigung von Ausländern für die Dauer von längstens einem Jahr untersagen, wenn der Arbeitgeber innerhalb der letzten zwei Jahre vom Zeitpunkt der Antragstellung zurückgerechnet mindestens dreimal gemäß § 28 Abs. 1 Z 1 rechtskräftig bestraft wurde. Vor der Untersagung sind die in Betracht kommenden gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer anzuhören. Im Untersagungsverfahren hat das Arbeitsinspektorat Parteistellung und ist berechtigt, Berufung gegen Bescheide zu erheben. Der Bundesminister für Arbeit und Soziales ist berechtigt, gegen Bescheide, die in letzter Instanz ergangen sind, Beschwerde an den Verwaltungsgerichtshof zu erheben.
+(2) Die zum Zeitpunkt der Untersagung nach diesem Bundesgesetz erlaubte laufende Beschäftigung von Ausländern sowie die Beschäftigungsaufnahme von Ausländern mit einem gültigen Befreiungsschein werden von einer Untersagung nicht berührt.
+(3) Den Bezirksverwaltungsbehörden sind die über den Arbeitgeber in der zentralen Verwaltungsstrafevidenz (§ 28b) gespeicherten und für die Untersagung relevanten Daten über rechtskräftige Bestrafungen gemäß § 28 Abs. 1 Z 1 zur Verfügung zu stellen.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12097776","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
+<!-- {"label":"§ 30a","id":"NOR12109384","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Einleitung des Verfahrens zur Entziehung der Gewerbeberechtigung
-§ 30a. Das Landesarbeitsamt kann die Entziehung der Gewerbeberechtigung wegen wiederholter unerlaubter Beschäftigung von Ausländern beantragen.
+§ 30a. Das Arbeitsinspektorat kann die Entziehung der Gewerbeberechtigung wegen wiederholter unerlaubter Beschäftigung von Ausländern beantragen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12097777","since":"1988-07-01","amended_by":"BGBl. Nr. 231/1988"} -->

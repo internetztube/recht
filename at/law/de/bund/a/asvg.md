@@ -22,6 +22,27 @@ language_status: "official"
 **Geltungsbereich im allgemeinen.**
 § 1. Dieses Bundesgesetz regelt die Allgemeine Sozialversicherung im Inland beschäftigter Personen einschließlich der den Dienstnehmern nach Maßgabe dieses Bundesgesetzes gleichgestellten selbständig Erwerbstätigen und die Krankenversicherung der Rentner aus der Allgemeinen Sozialversicherung.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12093435","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Umfang der Allgemeinen Sozialversicherung.**
+§ 2. (1) Die Allgemeine Sozialversicherung umfaßt die Krankenversicherung, die Unfallversicherung und die Pensionsversicherung mit Ausnahme der im Abs. 2 bezeichneten Sonderversicherungen. Die Pensionsversicherung gliedert sich in folgende Zweige: Pensionsversicherung der Arbeiter, Pensionsversicherung der Angestellten, knappschaftliche Pensionsversicherung.
+(2) Für die nachstehend bezeichneten Sonderversicherungen gelten die Vorschriften dieses Bundesgesetzes nur so weit, als dies in den Vorschriften über diese Sonderversicherungen oder in diesem Bundesgesetz angeordnet ist:
+- 1. Kranken- und Unfallversicherung öffentlich Bediensteter,
+- 2. Kranken-, Unfall- und Pensionsversicherung der Bauern,
+- 3. Gewerbliche Selbständigen-Kranken- und Pensionsversicherung,
+- 4. Krankenversicherung der Bezieher von Leistungen aus der Arbeitslosenversicherung.
+- 5. Krankenversicherung der Kriegshinterbliebenen,
+- 6. Krankenversicherung der Hinterbliebenen nach dem Heeresversorgungsgesetz,
+- 7. Kranken-, Unfall- und Pensionsversicherung der in beruflicher Ausbildung stehenden Beschädigten nach dem Kriegsopferversorgungsgesetz 1957,
+- 8. Kranken-, Unfall- und Pensionsversicherung der in beruflicher Ausbildung stehenden Beschädigten nach dem Heeresversorgungsgesetz,
+- 9. Krankenversicherung der Empfänger der Sonderunterstützung nach dem Mutterschutzgesetz 1979,
+- 10. Krankenversicherung der Bezieher von Sonderunterstützung nach dem Bundesgesetz über die Gewährung einer Sonderunterstützung an Personen, die in bestimmten, von Betriebseinschränkung oder Betriebsstillegung betroffenen Betrieben beschäftigt waren (Sonderunterstützungsgesetz),
+- 11. Krankenversicherung der Bezieher von Überbrückungshilfe, Karenzurlaubshilfe oder erweiterter Überbrückungshilfe nach dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete,
+- 12. Kranken-, Unfall- und Pensionsversicherung der Beihilfenempfänger nach dem Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994,
+(Anm.: Z 13 und 14 aufgehoben durch BGBl. Nr. 684/1978)
+- 15. Pensionsversicherung für das Notariat.
+
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR12093437","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
 
@@ -162,6 +183,19 @@ Ab dem erstmaligen Beginn der Selbstversicherung (Abs. 5) gelten die Voraussetzu
 - 3. die Mitglieder sonstiger im § 176 Abs. 1 Z. 7 genannten Körperschaften (Vereinigungen).
 (2) Das Verfahren zur Erlassung einer Verordnung nach Abs. 1 wird in den Fällen des Abs. 1 Z 1 auf Antrag eines Landes eingeleitet. Die Einbeziehung in die Zusatzversicherung erstreckt sich sodann auf sämtliche Mitglieder der Freiwilligen Feuerwehren (Feuerwehrverbände) des betreffenden Landes; in den Fällen des Abs. 1 Z 2 wird das Verfahren auf Antrag des österreichischen Roten Kreuzes, in den Fällen des Abs. 1 Z 3 auf Antrag der in Betracht kommenden Körperschaft (Vereinigung) eingeleitet.
 (3) Die Zusatzversicherung beginnt mit der Mitgliedschaft zu der jeweils in Betracht kommenden Körperschaft (Vereinigung), frühestens mit dem Wirksamkeitsbeginn der betreffenden Einbeziehungsverordnung. Die Zusatzversicherung endet mit dem Ende der Mitgliedschaft zu der jeweils in Betracht kommenden Körperschaft (Vereinigung).
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12093465","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Träger der Pensionsversicherung.**
+§ 25. (1) Träger der Pensionsversicherung nach diesem Bundesgesetz sind für das ganze Bundesgebiet, und zwar
+- 1. für die Pensionsversicherung der Arbeiter im Rahmen der im § 29 bezeichneten sachlichen Zuständigkeit:
+  - a) die Pensionsversicherungsanstalt der Arbeiter mit dem Sitz in Wien;
+(Anm.: lit. b aufgehoben durch BGBl. Nr. 31/1973)
+  - c) die Versicherungsanstalt der österreichischen Eisenbahnen mit dem Sitz in Wien;
+- 2. für die Pensionsversicherung der Angestellten die Pensionsversicherungsanstalt der Angestellten mit dem Sitz in Wien;
+- 3. für die knappschaftliche Pensionsversicherung die Versicherungsanstalt des österreichischen Bergbaues mit dem Sitz in Graz.
+(2) Die Träger der Pensionsversicherung führen die Pensionsversicherung, für die sie zuständig sind, nach den Vorschriften dieses Bundesgesetzes durch. Sie sind nach Maßgabe der jeweils hiefür geltenden Vorschriften berechtigt, Einrichtungen zur Erfüllung der in den §§ 300 bis 307d bezeichneten Aufgaben, ausgenommen Einrichtungen zur Durchführung von Maßnahmen gemäß § 34 Abs. 2 Z 2 und 3 des Arbeitsmarktservicegesetzes zu errichten, zu erwerben und zu betreiben oder sich an Einrichtungen zur Erfüllung der in den §§ 300 bis 307d bezeichneten Aufgaben zu beteiligen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12093467","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
@@ -355,6 +389,17 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 § 68. (1) Das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen verjährt bei Beitragsschuldnern und Beitragsmithaftenden binnen drei Jahren vom Tag der Fälligkeit der Beiträge. Hat der Dienstgeber Angaben über Versicherte bzw. über deren Entgelt nicht innerhalb der in Betracht kommenden Meldefristen gemacht, so beginnt die Verjährungsfrist erst mit dem Tage der Meldung zu laufen. Diese Verjährungsfrist der Feststellung verlängert sich jedoch auf fünf Jahre, wenn der Dienstgeber oder eine sonstige meldepflichtige Person (§ 36) keine oder unrichtige Angaben bzw. Änderungsmeldungen über die bei ihm beschäftigten Personen bzw. über deren jeweiliges Entgelt (auch Sonderzahlungen im Sinne des § 49 Abs. 2) gemacht hat, die er bei gehöriger Sorgfalt als notwendig oder unrichtig hätte erkennen müssen. Die Verjährung des Feststellungsrechtes wird durch jede zum Zwecke der Feststellung getroffene Maßnahme in dem Zeitpunkt unterbrochen, in dem der Zahlungspflichtige hievon in Kenntnis gesetzt wird. Die Verjährung ist gehemmt, solange ein Verfahren in Verwaltungssachen bzw. vor den Gerichtshöfen des öffentlichen Rechtes über das Bestehen der Pflichtversicherung oder die Feststellung der Verpflichtung zur Zahlung von Beiträgen anhängig ist.
 (2) Das Recht auf Einforderung festgestellter Beitragsschulden verjährt binnen zwei Jahren nach Verständigung des Zahlungspflichtigen vom Ergebnis der Feststellung. Die Verjährung wird durch jede zum Zwecke der Hereinbringung getroffene Maßnahme, wie zum Beispiel durch Zustellung einer an den Zahlungspflichtigen gerichteten Zahlungsaufforderung (Mahnung) unterbrochen; sie wird durch Bewilligung einer Zahlungserleichterung gehemmt. Bezüglich der Unterbrechung oder Hemmung der Verjährung im Falle des Konkurses oder Ausgleiches des Beitragsschuldners gelten die einschlägigen Vorschriften der Konkursordnung und der Ausgleichsordnung.
 (3) Sind fällige Beiträge durch eine grundbücherliche Eintragung gesichert, so kann innerhalb von 30 Jahren nach erfolgter Eintragung gegen die Geltendmachung des dadurch erworbenen Pfandrechtes die seither eingetretene Verjährung des Rechtes auf Einforderung der Beiträge nicht geltend gemacht werden.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12093523","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Rückforderung ungebührlich entrichteter Beiträge**
+§ 69. (1) Zu Ungebühr entrichtete Beiträge können, soweit im folgenden nichts anderes bestimmt wird, zurückgefordert werden. Das Recht auf Rückforderung verjährt nach Ablauf von fünf Jahren nach deren Zahlung. Der Lauf der Verjährung des Rückforderungsrechtes wird durch Einleitung eines Verwaltungsverfahrens zur Herbeiführung einer Entscheidung, aus der sich die Ungebührlichkeit der Beitragsentrichtung ergibt, bis zu einem Anerkenntnis durch den Versicherungsträger bzw. bis zum Eintritt der Rechtskraft der Entscheidung im Verwaltungsverfahren unterbrochen.
+(2) Die Rückforderung von Beiträgen, durch welche eine Formalversicherung begründet wurde, sowie von Beiträgen zu einer Versicherung, aus welcher innerhalb des Zeitraumes, für den Beiträge ungebührlich entrichtet worden sind, eine Leistung erbracht wurde, ist für den gesamten Zeitraum ausgeschlossen. Desgleichen ist die Rückforderung ausgeschlossen, wenn nach dem Zeitraum, für den Beiträge ungebührlich entrichtet worden sind, eine Leistung zuerkannt worden ist und die Beiträge auf den Bestand oder das Ausmaß des Leistungsanspruches von Einfluß waren, es sei denn, der zur Leistungserbringung zuständige Versicherungsträger hatte die Möglichkeit, im Wege einer Wiederaufnahme des Verfahrens (§ 69 des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172) neuerlich über den Leistungsanspruch zu entscheiden und konnte die zu Unrecht geleisteten Beträge mit Erfolg zur Gänze zurückfordern.
+(3) Wenn statt des Versicherungsträgers, an den die Beiträge zu Ungebühr entrichtet worden sind, ein anderer Versicherungsträger zur Leistungserbringung zuständig war und dem ersteren Versicherungsträger gegenüber dem letzteren ein Ersatzanspruch für zu Unrecht erbrachte Leistungen gemäß § 320b zusteht, hat der unzuständige Versicherungsträger die ungebührlich entrichteten Beiträge ohne Rücksicht auf die Verjährungsfrist (Abs. 1) für den gesamten Zeitraum, für den an den zuständigen Versicherungsträger nachträglich Beiträge zu entrichten sind, an den zuständigen Versicherungsträger zu überweisen. Der überwiesene Betrag ist auf die dem zuständigen Versicherungsträger geschuldeten Beiträge anzurechnen. Der zuständige Versicherungsträger hat einen hiedurch allenfalls entstehenden Überschuß an Beiträgen dem Beitragsschuldner gutzuschreiben bzw., falls dies nicht möglich ist, zu erstatten.
+(4) Abs. 2 gilt nicht für Beiträge, die zwar nicht zur Gänze ungebührlich, jedoch von einer zu hohen Beitragsgrundlage oder unter Anwendung eines zu hohen Beitragssatzes entrichtet worden sind, sofern innerhalb des in Betracht kommenden Zeitraumes nur solche Leistungen erbracht wurden, die auch dann, wenn die Beiträge in richtiger Höhe entrichtet worden wären, im gleichen Ausmaß gebührt hätten.
+(5) Wird die Rückforderung ungebührlich entrichteter Beiträge geltend gemacht, so hat der zur Entscheidung zuständige Versicherungsträger vorerst bei den Versicherungsträgern, denen nach § 411 Parteistellung im Verfahren vor den Verwaltungsbehörden zukommt, sowie bei der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice anzufragen, ob gemäß Abs. 2 im Hinblick auf erbrachte oder zu erbringende Leistungen aus der Unfall-, Pensions- oder Arbeitslosenversicherung ein Einwand gegen die Rückerstattung der ungebührlich entrichteten Unfall-, Pensions- oder Arbeitslosenversicherungsbeiträge besteht.
+(6) Die Rückforderung ungebührlich entrichteter Beiträge steht dem Versicherten zu, soweit er die Beiträge selbst getragen hat, im übrigen dem Dienstgeber.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12093524","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
@@ -1405,6 +1450,51 @@ für 2001: 131 420 S)
 § 197. (1) Befolgt der Versehrte eine die Unfallheilbehandlung oder die Krankenbehandlung (§ 119) betreffende Anordnung ohne triftigen Grund nicht und wird dadurch seine Erwerbsfähigkeit ungünstig beeinflußt, so können ihm die Versehrtenrente und allfällige Zuschüsse auf Zeit ganz oder teilweise versagt werden, wenn er vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
 (2) Für die Dauer der Versagung gebührt den im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten infolge des Arbeitsunfalles (der Berufskrankheit) Anspruch auf Hinterbliebenenrenten hätten, eine Rente in der Höhe der Hälfte der versagten Rente bzw. des versagten Teiles der Rente mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Rente gebühren allfällige Kinderzuschüsse in der Höhe der versagten Kinderzuschüsse bzw. des versagten Teiles dieser Zuschüsse. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte, Kinder, Eltern, Geschwister. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten wird hiedurch nicht vorgegriffen.
 
+## § 198
+<!-- {"label":"§ 198","id":"NOR12093690","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Berufliche Maßnahmen der Rehabilitation**
+§ 198. (1) Durch die beruflichen Maßnahmen der Rehabilitation soll der Versehrte in die Lage versetzt werden, seinen früheren oder, wenn dies nicht möglich ist, einen neuen Beruf auszuüben.
+(2) Die beruflichen Maßnahmen der Rehabilitation umfassen insbesondere:
+- 1. die berufliche Ausbildung zur Wiedergewinnung oder Erhöhung der Erwerbsfähigkeit und, insoweit der Versehrte durch den Arbeitsunfall oder die Berufskrankheit in der Ausübung seines Berufes oder eines Berufes, der ihm zugemutet werden kann, wesentlich beeinträchtigt ist, die Ausbildung für einen neuen Beruf. Die berufliche Ausbildung wird so lange gewährt, als durch sie die Erreichung des angestrebten Zieles (§ 172) zu erwarten ist;
+- 2. die Gewährung von Zuschüssen, Darlehen und/oder sonstigen Hilfsmaßnahmen zur Ermöglichung der Fortsetzung der Erwerbstätigkeit;
+- 3. die Hilfe zur Erlangung einer Arbeitsstelle oder einer anderen Erwerbsmöglichkeit.
+(3) Als Maßnahmen im Sinne des Abs. 2 Z. 3 kann der Unfallversicherungsträger
+- 1. einem Versehrten, der eine Arbeitsstelle angenommen hat, in der er das volle Entgelt erst nach Erlangung der erforderlichen Fertigkeit erreichen kann, für die Übergangszeit, längstens aber für vier Jahre, einen Zuschuß bis zum vollen Entgelt gewähren;
+- 2. einem Versehrten Zuschüsse und/oder Darlehen zur Beschaffung von Arbeitskleidung oder einer Arbeitsausrüstung gewähren;
+- 3. dem Dienstgeber eines Versehrten, der eine Arbeitsstelle angenommen hat, in der er seine volle Leistungsfähigkeit erst nach Erlangung der erforderlichen Fertigkeit erreichen kann, für die Übergangszeit, längstens aber für vier Jahre, wenn er dem Versehrten das betriebsübliche Entgelt zahlt, einen Zuschuß gewähren.
+(4) Bei der Durchführung der Maßnahmen der beruflichen Rehabilitation hat der Träger der Unfallversicherung, soweit er die Durchführung dieser Maßnahmen nicht nach § 200 überträgt, mit dem Arbeitsmarktservice zusammenzuarbeiten.
+
+## § 199
+<!-- {"label":"§ 199","id":"NOR12093691","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Übergangsgeld**
+§ 199. (1) Der Unfallversicherungsträger hat dem Versehrten für die Dauer einer Ausbildung gemäß § 198 Abs. 2 Z. 1 ein Übergangsgeld zu leisten.
+(2) Das Übergangsgeld gebührt im Ausmaß von 60 v. H. der Bemessungsgrundlage. Es ist für die Angehörigen von Versehrten (§ 123) zu erhöhen, und zwar für den Ehegatten um 10 v. H. und für jeden sonstigen Angehörigen um 5 v. H. der Bemessungsgrundlage. Das Gesamtausmaß des erhöhten Übergangsgeldes darf die Bemessungsgrundlage nicht übersteigen. Es gebührt monatlich in der Höhe eines Zwölftels des Jahresbetrages gerundet auf volle Schilling.
+(3) Auf das Übergangsgeld sind ein dem Versehrten gebührendes Erwerbseinkommen, eine sonst gebührende Geldleistung aus der Unfallversicherung, eine Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit bzw. eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 entsprechend anzuwenden.
+(4) Während der Dauer einer Ausbildung gemäß § 198 Abs. 2 Z. 1 kann der Unfallversicherungsträger neben dem Übergangsgeld dem Versehrten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 123) leisten, soweit billigerweise anzunehmen ist, daß der Versehrte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
+
+## § 200
+<!-- {"label":"§ 200","id":"NOR12093692","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Übertragung der Durchführung von beruflichen Maßnahmen der Rehabilitation**
+§ 200. (1) Der Unfallversicherungsträger kann die Durchführung von beruflichen Maßnahmen der Rehabilitation dem Arbeitsmarktservice übertragen. Er hat dem Arbeitsmarktservice die ausgewiesenen tatsächlichen Kosten soweit zu ersetzen, als sie über das hinausgehen, was dieses an Leistungen gewährt hätte, wäre ein Begehren auf derartige Maßnahmen gestellt worden.
+(2) Der Unfallversicherungsträger und das Arbeitsmarktservice können zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschalbeträge vereinbaren.
+
+## § 201
+<!-- {"label":"§ 201","id":"NOR12093693","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Soziale Maßnahmen der Rehabilitation**
+§ 201. (1) Die sozialen Maßnahmen der Rehabilitation umfassen solche Leistungen, die über die Unfallheilbehandlung und die beruflichen Maßnahmen der Rehabilitation hinaus geeignet sind, zur Erreichung des im § 172 angestrebten Zieles beizutragen.
+(2) Als Maßnahmen im Sinne des Abs. 1 kann der Unfallversicherungsträger unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versehrten insbesondere gewähren:
+- 1. einem Versehrten einen Zuschuß und/oder ein Darlehen zur Adaptierung der von ihm bewohnten oder zu bewohnenden Räumlichkeiten, durch die ihm deren Benutzung erleichtert oder ermöglicht wird;
+- 2. einem Versehrten, dem auf Grund seiner Behinderung die Benützung eines öffentlichen Verkehrsmittels nicht zumutbar ist,
+  - a) einen Zuschuß zu den Kosten für die Erlangung der Lenkerbefugnis,
+  - b) einen Zuschuß und/oder ein Darlehen zum Ankauf bzw. zur Adaptierung eines Personenkraftwagens.
+(3) Als Maßnahme im Sinne des Abs. 1 kann der Unfallversicherungsträger auch den Versehrtensport, wenn er in Gruppen und unter ärztlicher Betreuung ausgeübt wird, durch die Gewährung von Zuschüssen an die in Betracht kommenden Einrichtungen gegen Nachweis der widmungsgemäßen Verwendung fördern.
+(4) Als Maßnahme im Sinne des Abs. 1 kann der Unfallversicherungsträger überdies durch die Gewährung von Zuschüssen an die in Betracht kommenden Einrichtungen einer Gemeinde, einer Gebietskörperschaft, des Arbeitsmarktservice, eines Bundesamtes für Soziales und Behindertenwesen, eines Sozialversicherungsträgers sowie einer gesetzlichen beruflichen Vertretung der Dienstgeber und Dienstnehmer die Beschäftigung des Versehrten in einer geschützten Werkstätte bzw. in einer Einrichtung der Beschäftigungstherapie fördern.
+(5) Mittel der Unfallversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die die Förderung der wirtschaftlichen, sozialen und kulturellen Interessen von Behinderten zum Ziele haben, verwendet werden.
+
 ## § 201a
 <!-- {"label":"§ 201a","id":"NOR12093694","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
 
@@ -1829,6 +1919,25 @@ leistungsunwirksamer Ersatzmonat.
 - b) der Stichtag (§ 223 Abs. 2) vor dem vollendeten 27. Lebensjahr des (der) Versicherten liegt und der (die) Versicherte mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a beruhen, erworben hat;
 - c) der Versicherungsfall die Folge einer anerkannten Dienstbeschädigung im Sinne der für Wehrpflichtige geltenden versorgungsrechtlichen Vorschriften ist.
 
+## § 242
+<!-- {"label":"§ 242","id":"NOR12093745","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage**
+§ 242. (1) Die für die Bildung der Bemessungsgrundlage gemäß § 238 heranzuziehenden monatlichen Gesamtbeitragsgrundlagen sind aus den nach den §§ 243, 244 und 251 Abs. 4 ermittelten Beitragsgrundlagen eines Beitragsjahres (Abs. 6) unter Bedachtnahme auf Abs. 2, 3 und 5 wie folgt zu bilden:
+- 1. Aus der Summe aller Beitragsgrundlagen der Pflichtversicherung in jedem Beitragsjahr wird je eine durchschnittliche tägliche Beitragsgrundlage (Tagesbeitragsgrundlage) der Pflichtversicherung ermittelt, indem die Summe der Beitragsgrundlagen durch die Zahl der im Beitragsjahr liegenden Beitragstage der Pflichtversicherung unter Bedachtnahme auf Z 2 und Z 4 geteilt wird. Die Tagesbeitragsgrundlage darf die im jeweiligen Beitragsjahr geltende bzw. in Geltung gestandene Höchstbeitragsgrundlage in der Pensionsversicherung nicht übersteigen.
+- 2. Bei der Ermittlung der Tagesbeitragsgrundlage der Pflichtversicherung bleiben Beitragstage der Pflichtversicherung, während welcher wegen Arbeitsunfähigkeit infolge Krankheit oder wegen Mutterschaft nur ein Teilentgelt geleistet worden ist oder während welcher der Versicherte eine Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice bezogen hat, sowie die auf solche Zeiten entfallenden Beitragsgrundlagen außer Betracht.
+- 3. Die Tagesbeitragsgrundlage der Pflichtversicherung in einem Beitragsjahr ist mit der Zahl der innerhalb des entsprechenden Kalenderjahres in Beitragsmonaten der Pflichtversicherung (§ 232 Abs. 1) liegenden Tage erworbener Versicherungszeiten (Versicherungstage) unter Bedachtnahme auf Z 4 und Z 5 zu vervielfachen. Aus dem so errechneten Betrag ist für jedes Kalenderjahr eine monatliche Beitragsgrundlage der Pflichtversicherung zu ermitteln, indem der genannte Betrag durch die Zahl der im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung geteilt wird. Bei der Vervielfachung der Tagesbeitragsgrundlage und der Ermittlung der monatlichen Beitragsgrundlage bleibt der unmittelbar vor dem Stichtag liegende Beitragsmonat der Pflichtversicherung außer Betracht. Ist in einem Kalenderjahr an Beitragsmonaten der Pflichtversicherung nur der unmittelbar vor dem Stichtag liegende vorhanden, so gilt als monatliche Beitragsgrundlage das Dreißigfache der Tagesbeitragsgrundlage nach Z 1.
+- 4. Im Falle einer durchlaufenden Versicherung ist ein voller Kalendermonat jedenfalls mit 30 Tagen zu zählen, ohne Bedachtnahme darauf, nach welchen Beitragszeiträumen die Beiträge bemessen bzw. abgerechnet wurden.
+- 5. Für einen Beitragsmonat der Pflichtversicherung, der auch neutrale Zeiten der im § 234 Abs. 1 Z 5, 6 und 10 genannten Art oder Zeiten enthält, in denen nach § 138 Abs. 1 kein Anspruch auf Krankengeld bestanden hat, gelten die Tage dieser Zeiten als Versicherungstage (Z 3).
+(2) Folgende Beitragsgrundlagen nach den §§ 243, 244 und 251 Abs. 4, die zur Bildung der durchschnittlichen monatlichen Beitragsgrundlage eines Versicherungsmonates heranzuziehen sind, sind zu vervielfachen, und zwar
+- 1. Beitragsgrundlagen nach § 243 Abs. 1 Z 2 lit. b und d, nach § 244 Abs. 1 letzter Satz und Abs. 2 sowie nach § 250 Abs. 3 aus der Zeit vor dem 1. Jänner 1947 mit dem Faktor, der sich aus der Teilung des für das Jahr 1951 geltenden Aufwertungsfaktors (§ 108 Abs. 4) durch den der zeitlichen Lagerung der Beitragsgrundlagen entsprechenden Aufwertungsfaktor (§ 108 Abs. 4) ergibt, aus der Zeit ab 1. Jänner 1951 mit dem Faktor, der sich aus der Teilung des für das Jahr 1954 geltenden Aufwertungsfaktors (§ 108 Abs. 4) durch den der zeitlichen Lagerung der Beitragsgrundlagen entsprechenden Aufwertungsfaktor ergibt;
+- 2. Beitragsgrundlagen nach § 251 Abs. 4, soweit es sich um vorgemerkte Arbeitsverdienste handelt bzw. sie mit 7 S für den Kalendertag (210 S für den Kalendermonat) festgesetzt sind, mit dem Faktor, der sich aus der Teilung des für das Jahr, in dem der Nachteil in den sozialversicherungsrechtlichen Verhältnissen (§ 500) eingetreten ist, geltenden Aufwertungsfaktors (§ 108 Abs. 4) durch den der zeitlichen Lagerung der Beitragsgrundlagen entsprechenden Aufwertungsfaktor ergibt, soweit es sich um Beträge nach § 9 Abs. 1 Z 1 und 2 des Auslandsrenten-Übernahmegesetzes handelt, mit dem Faktor, der sich aus der Teilung des für das Jahr 1946 geltenden Aufwertungsfaktors (§ 108 Abs. 4) durch den der zeitlichen Lagerung der Beitragsgrundlagen entsprechenden Aufwertungsfaktor (§ 108 Abs. 4) ergibt. Die in Betracht kommenden Faktoren sind auf drei Dezimalstellen zu runden.
+(3) Den monatlichen Beitragsgrundlagen in einem Kalenderjahr sind Sonderzahlungen nach den jeweils in Geltung gestandenen Vorschriften und bis zu dem sich aus § 54 Abs. 1 ergebenden Höchstbetrag zuzuschlagen, soweit für sie Sonderbeiträge fällig geworden sind. Aus dieser Summe ist für jedes Kalenderjahr eine monatliche Gesamtbeitragsgrundlage zu ermitteln, indem diese Summe durch die Zahl der im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung geteilt wird. Die monatliche Gesamtbeitragsgrundlage darf den 35fachen Betrag der im jeweiligen Beitragsjahr geltenden bzw. in Geltung gestandenen Höchstbeitragsgrundlage in der Pensionsversicherung nicht übersteigen.
+(4) Soweit Beitragsgrundlagen der freiwilligen Versicherung zu berücksichtigen sind, sind unter entsprechender Anwendung des Abs. 1 Z 1 und 3 für jedes der in Betracht kommenden Beitrags- bzw. Kalenderjahre eine Tagesbeitragsgrundlage und eine monatliche Beitragsgrundlage der freiwilligen Versicherung zu ermitteln. Hiebei darf die Tagesbeitragsgrundlage die um ein Sechstel ihres Betrages erhöhte im jeweiligen Beitragsjahr geltende bzw. in Geltung gestandene Höchstbeitragsgrundlage nicht übersteigen. Die so ermittelte monatliche Beitragsgrundlage gilt als monatliche Gesamtbeitragsgrundlage für Beitragsmonate der freiwilligen Versicherung.
+(5) Monatliche Gesamtbeitragsgrundlagen (Abs. 3 bzw. Abs. 4) sind mit dem ihrer zeitlichen Lagerung entsprechenden, am Stichtag oder zum Bemessungszeitpunkt gemäß den §§ 261b oder 284b in Geltung stehenden Aufwertungsfaktor (§ 108 Abs. 4) aufzuwerten und mit dem ihrer zeitlichen Lagerung entsprechenden Beitragsbelastungsfaktor (§ 108 Abs. 8) zu vervielfachen.
+(6) Das Beitragsjahr umfaßt den Beitragszeitraum (§ 44 Abs. 2), in den der 1. Jänner eines Jahres fällt, und die folgenden vollen Beitragszeiträume dieses Jahres.
+(7) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
+
 ## § 243
 <!-- {"label":"§ 243","id":"NOR12093746","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -2225,6 +2334,14 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 **Anspruch auf Pension während der Rehabilitation**
 § 307. Für die Dauer der Gewährung von Maßnahmen der Rehabilitation besteht kein Anspruch auf eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit, ausgenommen der Anspruch auf Knappschaftspension. Der Anspruch auf eine solche vor der Gewährung von Maßnahmen der Rehabilitation angefallene Leistung wird hiedurch nicht berührt.
 
+## § 307a
+<!-- {"label":"§ 307a","id":"NOR12093833","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Übertragung der Durchführung von Maßnahmen der Rehabilitation**
+§ 307a. (1) Der Pensionsversicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation einem Krankenversicherungsträger übertragen. Er hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten zu ersetzen.
+(2) Der Pensionsversicherungsträger kann die Durchführung von medizinischen bzw. beruflichen Maßnahmen der Rehabilitation dem Arbeitsmarktservice übertragen. Er hat dem Arbeitsmarktservice die ausgewiesenen tatsächlichen Kosten soweit zu ersetzen, als sie über das hinausgehen, was dieses an Leistungen gewährt hätte, wäre ein Begehren auf derartige Maßnahmen gestellt worden.
+(3) Die beteiligten Versicherungsträger bzw. der Pensionsversicherungsträger und das Arbeitsmarktservice können zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschalbeträge vereinbaren.
+
 ## § 307c
 <!-- {"label":"§ 307c","id":"NOR12093835","since":"1994-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
@@ -2336,6 +2453,16 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 **3. UNTERABSCHNITT.**
 **Sonstige Ersatzansprüche der Versicherungsträger untereinander.**
 § 320b. Ersatzansprüche der Versicherungsträger untereinander sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an, an dem der Versicherungsträger die letzte Leistung erbracht hat, geltend zu machen.
+
+## § 321
+<!-- {"label":"§ 321","id":"NOR12093858","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**4. UNTERABSCHNITT.**
+**Zusammenarbeit der Versicherungsträger (des Hauptverbandes).**
+**Gegenseitige Verwaltungshilfe.**
+§ 321. (1) Die Versicherungsträger sind verpflichtet, bei Erfüllung ihrer Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 3 des Datenschutzgesetzes im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
+(2) Die Bestimmungen des Abs. 1 sind entsprechend auf die Beziehungen der Versicherungsträger zum Hauptverband, zur Sozialversicherungsanstalt der gewerblichen Wirtschaft und zur Sozialversicherungsanstalt der Bauern anzuwenden.
+(3) Gewährt ein Träger der Unfallversicherung einem Berechtigten, der eine Rente aus der Pensionsversicherung bezieht, Rente oder Anstaltspflege aus der Unfallversicherung oder treten Änderungen hierin ein, so ist der Träger der Pensionsversicherung unverzüglich zu benachrichtigen.
 
 ## § 322
 <!-- {"label":"§ 322","id":"NOR12093859","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -2787,6 +2914,12 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 - 6. wenn er einen gemäß § 98 Abs. 2 gestellten Antrag auf Zustimmung zur Übertragung eines Leistungsanspruches ganz oder teilweise ablehnt,
 - 7. wenn der Versicherte oder der Dienstgeber die Bescheiderteilung zur Feststellung der sich für ihn aus diesem Gesetz ergebenden Rechte und Pflichten verlangt.
 (2) In den Fällen des Abs. 1 Z. 7 ist über den Antrag des Versicherten (des Dienstgebers) ohne unnötigen Aufschub, spätestens aber sechs Monate nach Einlangen des Antrages, der Bescheid zu erlassen. Wird der Partei innerhalb dieser Frist der Bescheid nicht zugestellt, so geht auf ihr schriftliches Verlangen die Zuständigkeit zur Entscheidung an den Landeshauptmann über. Ein solches Verlangen ist unmittelbar beim Landeshauptmann einzubringen. Das Verlangen ist abzuweisen, wenn die Verzögerung nicht ausschließlich auf ein Verschulden des Versicherungsträgers zurückzuführen ist.
+
+## § 411
+<!-- {"label":"§ 411","id":"NOR12093961","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Wirkung der Bescheide der Krankenversicherungsträger in anderen Versicherungen.**
+§ 411. Hat der Träger der Krankenversicherung einen Bescheid in einer Angelegenheit erlassen, welche die Unfall-, Pensions- oder Arbeitslosenversicherung betrifft, so hat der Träger der beteiligten Versicherung beziehungsweise die Landesgeschäftsstelle des Arbeitsmarktservice im Verfahren vor den Verwaltungsbehörden über diese Bescheide Parteistellung.
 
 ## § 412
 <!-- {"label":"§ 412","id":"NOR12093962","since":"1993-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -3363,6 +3496,13 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Über die im Abs. 1 bezeichnete Verpflichtung hinaus haben die fachkundigen Organe der Träger der Unfallversicherung (§ 187) über alle ihnen bei Ausübung ihres Dienstes bekanntgewordenen Geschäfts- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten Betriebseinrichtungen, Betriebsmittel, Arbeitsstoffe, Arbeitsvorgänge oder Arbeitsverfahren sowie sonstige Eigentümlichkeiten der Betriebe Verschwiegenheit zu beobachten.
 (4) Die Bestimmungen des Abs. 3 gelten für die gemäß § 42 Abs. 1 mit der Einsicht beauftragten Bediensteten.
 (5) Die im Abs. 1, 3 und 4 bezeichneten Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
+
+## § 460b
+<!-- {"label":"§ 460b","id":"NOR12094037","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**ABSCHNITT X**
+**Elektronische Datenverarbeitung**
+§ 460b. Die Versicherungsnummer nach § 31 Abs. 3 Z. 14 sowie die bei den Sozialversicherungsträgern (Hauptverband) verwendeten personenbezogenen Ordnungsbegriffe (wie beispielsweise Dienstgeberkontonummer und Vertragspartnernummer) können in der elektronischen Datenverarbeitung für Zwecke der Sozialversicherung und des Arbeitsmarktservice verwendet werden.
 
 ## § 461
 <!-- {"label":"§ 461","id":"NOR12094039","since":"1974-01-01"} -->
