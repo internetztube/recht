@@ -21,11 +21,12 @@ language_status: "official"
 Den Mitgliedern des Landtages und der Landesregierung - mit Ausnahme des Landeshauptmannes - gebühren Bezüge und Sonderzahlungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40012381","since":"1972-07-01"} -->
+<!-- {"label":"§ 2","id":"LBG40012474","since":"1991-01-28","amended_by":"LGBl. Nr. 33/1991"} -->
 
 **§ 2**
-(1) Die Bezüge sind im voraus am Anfang eines jeden Monates, und zwar beginnend mit dem Monat, in dem die Angelobung geleistet wird, auszuzahlen.
+(1) Die Bezüge sind im voraus am Anfang eines jeden Monates, und zwar beginnend mit dem Monat, in dem die Angelobung geleistet wird, auszuzahlen. Im ersten Monat gebühren jedoch lediglich die entsprechenden Bezügeteile für den Zeitraum zwischen der Angelobung und dem Monatsende.
 (2) Mit dem Ausscheiden aus der Funktion erlischt der Bezugsanspruch.
+(3) Die Abs. 1 und 2 sind auch auf Amtszulagen, Auslagenersätze, Reisezulagen (§ 14 Abs. 1), Reisekostenentschädigungen (§ 15 lit. a) und Entschädigungen für nicht in Anspruch genommene Dienstwagen anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40012382","since":"1972-07-01"} -->
@@ -41,11 +42,11 @@ Der Bezug eines Mitgliedes des Landtages entspricht 50 v.H. des jeweiligen Gehal
 Der Bezug des Landeshauptmannstellvertreters beträgt 180 v.H., der eines Landesrates 162 v.H. des Bezuges eines Landesbeamten des Dienststandes der Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40012438","since":"1983-01-01","amended_by":"LGBl. Nr. 4/1983"} -->
+<!-- {"label":"§ 5","id":"LBG40012475","since":"1991-01-28","amended_by":"LGBl. Nr. 33/1991"} -->
 
 **§ 5**
 (1) Der Bezug der Präsidenten des Landtages erhöht sich für die Dauer ihrer Amtstätigkeit um eine Amtszulage, die für den Präsidenten 90 v.H., für den 2. Präsidenten 75 v.H. und für den 3. Präsidenten 60 v.H. des ihnen gebührenden Bezuges (§ 3) beträgt; der Bezug der Obmänner der Klubs (im Falle der Bestellung eines geschäftsführenden Klubobmannes nur dessen Bezug) sowie des Obmannes und Obmann-Stellvertreters des Kontrollausschusses erhöht sich für die Dauer ihrer Amtstätigkeit um eine Amtszulage, die für die Obmänner der Klubs 66 v.H., für den obmann und Obmann-Stellvertreter des Kontrollausschusses 50 v.H. des ihnen gebührenden Bezuges (§ 3) beträgt.
-(2) Die Amtszulage gebührt den Präsidenten des Landtages sowie dem Obmann und dem Obmann-Stellvertreter des Kontrollausschusses von dem Monat an, in dem sie gewählt werden, den Obmännern der Klubs von dem Monat des Einlangens der schriftlichen Mitteilung ihrer Bestellung an den Präsidenten des Landtages an.
+(2) Die Amtszulage gebührt den Präsidenten des Landtages sowie dem Obmann und dem Obmann-Stellvertreter des Kontrollausschusses von dem Tag an, an dem sie gewählt werden, den Obmännern der Klubs von dem Tag des Einlangens der schriftlichen Mitteilung ihrer Bestellung an den Präsidenten des Landtages an. Mit dem Entstehen des Anspruches auf Amtszulage ist eine bereits gebührende Amtszulage einzustellen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40012431","since":"1981-01-01","amended_by":"LGBl. Nr. 12/1981"} -->
@@ -54,12 +55,12 @@ Der Bezug des Landeshauptmannstellvertreters beträgt 180 v.H., der eines Landes
 Den obersten Organen im Sinne des § 1 gebührt neben ihren Bezügen ein monatlicher Auslagenersatz, bei dessen Ermittlung von ihrem Bezug zuzüglich einer allfälligen Amtszulage auszugehen ist. Der Auslagenersatz des Landeshauptmann-Stellvertreters, der Landesräte und der Präsidenten des Landtages beträgt 40 v.H., der Auslagenersatz der übrigen Mitglieder des Landtages 25 v.H. ihres Bezuges. Der Auslagenersatz gebührt zwölfmal jährlich.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40012456","since":"1984-03-23","amended_by":"LGBl. Nr. 19/1984 DFB"} -->
+<!-- {"label":"§ 7","id":"LBG40012476","since":"1991-01-28","amended_by":"LGBl. Nr. 33/1991"} -->
 
 **§ 7**
 (1) Der Landeshauptmannstellvertreter und die Landesräte erleiden, wenn sie Bedienstete einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds sind, deren Dienstrecht hinsichtlich Gesetzgebung in die Kompetenz des Landes fällt, als solche in ihrer dienst- und besoldungsrechtlichen Stellung keine Einbuße. Ihr Diensteinkommen, ihre Ruhe- oder Versorgungsgenüsse werden jedoch, solange sie einen im § 4 bezeichneten Bezug erhalten, so weit stillgelegt, als sie nicht einen Bezug auf Grund dieses Gesetzes übersteigen. Die Zeit der Stillegung ist für die Bemessung des Ruhe- oder Versorgungsgenusses ohne Leistung eines Pensionsbeitrages anrechenbar. Eine bestehende Sozialversicherung wird durch die Stillegung nicht berührt.
 (2) Beim Landeshauptmannstellvertreter und bei Landesräten, die Bedienstete (Empfänger eines Ruhe- oder Versorgungsgenusses) einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds sind, deren Dienstrecht hinsichtlich Gesetzgebung nicht in die Kompetenz des Landes fällt, verringert sich der im § 4 genannte Bezug um ihr Nettodiensteinkommen (um ihren Nettoruhe- oder Nettoversorgungsgenuß), soweit nicht in den für sie geltenden Dienstrechtsvorschriften die Stillegung des Diensteinkommens (Ruhe- bzw. Versorgungsgenusses) für den Fall vorgesehen ist, daß sie einen im § 4 genannten Bezug erhalten. Unter dem Nettodiensteinkommen (Nettoruhe-, Nettoversorgungsgenuß) sind die steuerpflichtigen Einkünfte aus Dienstverhältnissen im Sinne des ersten Satzes (der steuerpflichtige Ruhe-, Versorgungsgenuß), vermindert um die darauf entfallende Lohnsteuer zu verstehen.
-(3) Solange der Landeshauptmann-Stellvertreter oder die Landesräte einen Bezug nach § 4 erhalten, werden Ruhebezüge als ehemaliges Mitglied des Bugenländischen Landtages stillgelegt. Beziehen solche Organe einen Ruhebezug als ehemaliges im § 1 des Bundesgesetzes BGBl. Nr. 273/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 351/1981 angeführtes Organ, als Mitglied eines anderen Landtages oder einer anderen Landesregierung, so verringert sich der nach § 4 gebührende Bezug um diese Nettoruhebezüge.
+(3) Beziehen der Landeshauptmann-Stellvertreter oder die Landesräte einen Ruhebezug als ehemaliges Mitglied im § 1 des Bundesgesetzes BGBl. Nr. 273/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 351/1981 angeführtes Organ, als Mitglied eines anderen Landtages oder einer anderen Landesregierung, so verringert sich der nach § 4 gebührende Bezug um diese Nettoruhebezüge.
 (4) Die Bestimmungen der Abs. 1 bis 3 sowie des § 4 gelten sinngemäß auch für die im Art. 58 des Landes-Verfassungsgesetzes vom 14. September 1981, LGBl. Nr. 42, über die Verfassung des Burgenlandes (L-VG) genannten Personen.
 (5) Auf einen Bediensteten einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds, dessen Dienstrecht hinsichtlich Gesetzgebung in die Kompetenz des Landes fällt, sind die Bestimmungen des Abs. 1 auch dann anzuwenden, wenn er Bundespräsident, Landeshauptmann, Mitglied der Bundesregierung, Staatssekretär, Mitglied der Volksanwaltschaft, Präsident oder Vizepräsident des Rechnungshofes oder Mitglied einer anderen Landesregierung ist.
 
@@ -98,17 +99,17 @@ der während dieser Zeiten als Mitglied des Nationalrates oder Bundesrates oder 
 (3) Scheidet ein Mitglied des Landtages durch Tod aus seiner Funktion aus, so sind die nach Abs. 2 zustehenden Bezüge im Ausmaß von 50 v.H. an die Verlassenschaft anzuweisen. In diesem Fall ist eine Mindestfunktionsdauer im Sinne des Abs. 2 erster Satz nicht erforderlich.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40012390","since":"1972-07-01"} -->
+<!-- {"label":"§ 11","id":"LBG40012477","since":"1991-01-28","amended_by":"LGBl. Nr. 33/1991"} -->
 
 **Artikel III**
 **§ 11**
-Für die in diesem Gesetz geregelten Bezüge gilt - unbeschadet der Bestimmung des § 2 - auch der Monat als ganzer, in den der Beginn oder das Ende der Amtswirksamkeit fällt.
+Für die in diesem Gesetz geregelten Bezüge gilt - unbeschadet der Bestimmung des § 5 Abs. 2 - auch der Monat als ganzer, in den das Ende der Amtswirksamkeit fällt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40012460","since":"1984-04-01","amended_by":"LGBl. Nr. 22/1984"} -->
+<!-- {"label":"§ 12","id":"LBG40012478","since":"1991-01-28","amended_by":"LGBl. Nr. 33/1991"} -->
 
 **§ 12**
-(1) Gebühren nach diesem Gesetz für denselben kalendermäßigen Zeitraum mehrere Bezüge oder ein Bezug und ein Ruhebzug (Versorgungsbezug), so wird nur einer, und zwar der jeweils höhere Bezug (Ruhe-, Versorgungsbezug), ausgezahlt.
+(1) Gebühren nach diesem Gesetz für denselben kalendermäßigen Zeitraum mehrere Bezüge oder ein Bezug und ein Ruhebzug (Versorgungsbezug) oder mehrere Ruhebezüge (Versorgungsbezüge), so wird nur einer, und zwar der jeweils höhere Bezug (Ruhe-, Versorgungsbezug), ausgezahlt.
 (2) Entstehen innerhalb eines Jahres Ansprüche auf Fortzahlung des Bezuges nach § 10 Abs. 1 und auf eine einmalige Entschädigung nach § 10 Abs. 2, so gebührt lediglich der sich aus dem höheren Anspruch ergebende Betrag. Bereits ausbezahlte Beträge sind aufzurechnen.
 
 ## § 13
@@ -139,11 +140,10 @@ Für die Dauer der Amtstätigkeit gebühren dem landeshauptmann und den übrigen
 Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Gesetzes zukommenden Bezüge und sonstigen Gebühren nicht verzichten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40012465","since":"1986-03-01","amended_by":"LGBl. Nr. 6/1986"} -->
+<!-- {"label":"§ 17","id":"LBG40012479","since":"1991-01-28","amended_by":"LGBl. Nr. 33/1991"} -->
 
 **§ 17**
-(1) § 6 Abs. 3 und § 7 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der für die Landesbeamten jeweils geltenden Fassung finden sinngemäß Anwendung.
-(2) Im Falle von Ansprüchen auf Bezüge nach Abschnitt I dieses Gesetzes, auf Bezüge nach Abschnitt I des Bezügegesetzes, BGBl. Nr. 273/1972, sowie auf Bezüge als Mitglied einer anderen Landesregierung, als Mitglied eines anderen Landtages, als Bürgermeister oder Mitglied des Stadtsenates von Städten mit eigenem Statut ist § 40a des Pensionsgesetzes 1965 in der für die Landes- und Gemeindebeamten jeweils geltenden Fassung anzuwenden.
+§ 7 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der für die Landesbeamten jeweils geltenden Fassung findet sinngemäß Anwendung.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40012397","since":"1972-07-01"} -->
@@ -262,7 +262,7 @@ Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. , 2, 5 und 6, 21, 23, 27, 2
 Der Ruhebezug beträgt nach Vollendung des siebenten Jahres der Funktionsdauer 50 v.H. des Bezuges nach § 28 Abs. 2 und erhöht sich für jedes weitere Jahr der Funktionsdauer um 5 v.H. dieses Bezuges. Der Ruhebezug darf 80 v.H. des Bezuges nach § 28 Abs. 2 nicht übersteigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40012463","since":"1984-03-30","amended_by":"LGBl. Nr. 22/1984"} -->
+<!-- {"label":"§ 31","id":"LBG40012480","since":"1991-01-28","amended_by":"LGBl. Nr. 33/1991"} -->
 
 **§ 31**
 Besteht neben dem Anspruch auf Ruhebezug nach § 28 ein Anspruch auf
@@ -270,12 +270,13 @@ Besteht neben dem Anspruch auf Ruhebezug nach § 28 ein Anspruch auf
 - b) einen Ruhebezug nach § 18,
 - c) eine Entschädigung oder einen Ruhebezug nach dem Verfassungsgerichtshofgesetz 1953, BGBl. Nr. 85,
 - d) Zuwendungen, die für die Tätigkeit als ein im § 1 des Bundesgesetzes BGBl. Nr. 273/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 351/1981 angeführtes Organ, als Mitglied einer anderen Landesregierung, als Mitglied eines anderen Landtages, als Bürgermeister oder als Mitglied eines Gemeinderates oder eines Gemeindevorstandes gewährt werden,
-- e) ein Diensteinkommen oder einen Ruhe-(Versorgungs-)bezug (ausgenommen eine Hilflosenzulage) aus einem Dienstverhältnis zu einer Gebietskörperschaft, zu einem Fonds, zu einer Stiftung oder zu einer Anstalt, die von Organen einer Gebietskörperschaft oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaft bestellt sind,
+- e) ein Diensteinkommen oder einen Ruhe-(Versorgungs-)bezug (ausgenommen eine Hilflosenzulage) aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft, zu einem Fonds, zu einer Stiftung oder zu einer Anstalt, die von Organen einer Gebietskörperschaft oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaft bestellt sind,
 - f) ein Einkommen oder einen Ruhegenuß aus der Tätigkeit als Mitglied des Vorstandes oder als Geschäftsführer von Unternehmungen, die Gesellschaften, Unternehmungen oder Betriebe zum Gegenstand haben, die vom Verstaatlichungsgesetz, BGBl. Nr. 168/1946, oder vom zweiten Verstaatlichungsgesetz, BGBl. Nr. 81/1947, erfaßt sind, oder von sonstigen Unternehmungen, bei denen oberste Organe der Vollziehung des Bundes einschließlich der Bundesregierung bzw. oberste Organe der Vollziehung des Landes einschließlich der Landesregierung hinsichtlich von Gesellschaftsorganen ein Bestellungs- oder Bestätigungsrecht ausüben oder an denen der Bund oder das Land Burgenland mit wenigstens 50 v.H. beteiligt ist, sowie aus der Tätigkeit als Mitglied des Generalrates der Österreichischen Nationalbank,
 - g) Vergütungen aus der Tätigkeit als Mitglied des Aufsichtsrates von Unternehmungen der in lit. f genannten Art, wobei jedoch die Mitgliedschaft zu zwei Aufsichtsräten außer Betracht bleibt,
 - h) wiederkehrende Geldleistungen aus der gesetzlichen Pensions- und Unfallversicherung (ausgenommen ein Hilflosenzuschuß und Pensionsleistungen auf Grund einer freiwilligen Weiter- oder Höherversicherung),
 - i) einen außerordentlichen Versorgungsgenuß, der im Hinblick auf die Ausübung einer der im § 28 Abs. 1 und 3 genannten Funktionen gewährt wurde,
-so ist der Ruhegenuß nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis i genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
+- j) ein Einkommen oder ein Ruhebezug aus einer Tätigkeit, einer früheren Tätigkeit, einer Funktion oder einer früheren Funktion in einem Vertretungsorgan einer gesetzlichen beruflichen Vertretung oder eines Sozialversicherungsträgers.
+so ist der Ruhegenuß nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis j genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"LBG12001747","since":"1990-02-28"} -->
