@@ -28,11 +28,13 @@ language_status: "official"
 (3) Starkstrom im Sinne dieses Bundesgesetzes ist elektrischer Strom mit einer Spannung über 42 Volt oder einer Leistung von mehr als 100 Watt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12069354","since":"1968-03-01"} -->
+<!-- {"label":"§ 3","id":"NOR12090719","since":"1999-02-19","amended_by":"BGBl. I Nr. 144/1998"} -->
 
-§ 3. Bewilligung elektrischer Leitungsanlagen
+**§ 3. Bewilligung elektrischer Leitungsanlagen**
 (1) Die Errichtung und Inbetriebnahme von elektrischen Leitungsanlagen bedarf nach Maßgabe der folgenden Bestimmungen der Bewilligung durch die Behörde. Das gleiche gilt für Änderungen und Erweiterungen elektrischer Leitungsanlagen, soweit diese über den Rahmen der hiefür erteilten Bewilligung hinausgehen.
-(2) Ausgenommen von der Bewilligungspflicht sind elektrische Leitungsanlagen bis 1000 Volt und unabhängig von der Betriebsspannung zu Eigenkraftanlagen gehörige elektrische Leitungsanlagen, sofern hiefür keine Zwangsrechte gemäß §§ 11 oder 18 in Anspruch genommen werden.
+(2) Ausgenommen von der Bewilligungspflicht sind elektrische Leitungsanlagen bis 1 000 V und, unabhängig von der Betriebsspannung,
+- 1. zu Eigenkraftanlagen gehörige elektrische Leitungsanlagen, sofern hierfür keine Zwangsrechte gemäß §§ 11 oder 18 in Anspruch genommen werden;
+- 2. Leitungsanlagen, die ausschließlich zur Ableitung der gemäß § 31 Abs. 3 Elektrizitätswirtschafts- und organisationsgesetz, BGBl. I Nr. 143/1998, erzeugten Elektrizität dienen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12069355","since":"1968-03-01"} -->
@@ -266,7 +268,9 @@ soweit sie elektrische Leitungsanlagen für Starkstrom betreffen.
 (3) § 3 Abs. 2 und § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/1998 tritt mit 19. Februar 1999 in Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12069381","since":"1968-03-01"} -->
+<!-- {"label":"§ 30","id":"NOR12090723","since":"1999-02-19","amended_by":"BGBl. I Nr. 144/1998"} -->
 
-§ 30. Vollzugsklausel
-Mit der Vollziehung dieses Bundesgesetzes wird das Bundesministerium für Bauten und Technik – hinsichtlich des § 5 Abs. 4, § 17, § 20 lit. c und d, § 21, § 23 Abs. 2 sowie § 29 Abs. 2 im Einvernehmen mit dem Bundesministerium für Justiz – betraut.
+**§ 30. Vollzugsklausel**
+§ 30. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich des § 5 Abs. 4, § 17, § 20 lit. c und d, § 21, § 23 Abs. 2 sowie § 29 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Justiz;
+- 2. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten.
