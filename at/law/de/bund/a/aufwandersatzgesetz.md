@@ -27,6 +27,11 @@ language_status: "official"
 **Jährliche Anpassung**
 § 2. Die Pauschalbeträge gemäß § 1 sind jährlich mit 1. Jänner unter Berücksichtigung der Entwicklung des vom Österreichischen Statistischen Zentralamt herausgegebenen Tariflohnindexes festzusetzen. Maßgebend ist dabei die Indexentwicklung im Zeitraum von einem Jahr bis zu dem 1. November, der dem 1. Jänner, an dem die Neufestsetzung wirksam werden soll, vorangeht. Dabei ist eine Aufrundung auf den nächsten vollen 100-Schilling-Betrag vorzunehmen.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40022240","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+
+§ 3. § 2 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
+
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12014255","since":"1993-01-01"} -->
 
