@@ -173,10 +173,10 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (3) Der Bundesminister für Justiz ist ermächtigt, durch Verordnung die nähere Organisation der inneren Revision, insbesondere die Zuordnung und Ausgestaltung der Revisionseinrichtung und die Berufung und Stellung der Revisionsorgane, zu regeln.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12028175","since":"1970-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR12040830","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 **Gebühren der Sachverständigen im Verfahren der Vollzugsbehörden**
-§ 15. Sachverständige haben für ihre Tätigkeit im Verfahren der Vollzugsbehörden Anspruch auf Gebühren nach dem Gebührenanspruchsgesetz 1965, in der jeweils geltenden Fassung.
+§ 15. Sachverständige haben für ihre Tätigkeit im Verfahren der Vollzugsbehörden Anspruch auf Gebühren nach dem Gebührenanspruchsgesetz 1975 und nach der gemäß § 126a der Strafprozeßordnung erlassenen Verordnung.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12037083","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -253,12 +253,12 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (2) Art und Ausmaß des Verkehrs zwischen den im Strafvollzug tätigen Personen, den sonst für die Anstalt tätigen Personen sowie den Bediensteten der öffentlichen Verwaltung, Unternehmern, anderen privaten Auftraggebern (§ 45 Abs. 2) und deren Bediensteten einerseits und den Strafgefangenen anderseits haben sich nach den Zwecken des Strafvollzuges zu richten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12037085","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 22","id":"NOR12040831","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 **Behandlung der Strafgefangenen**
 § 22. (1) Die Strafgefangenen sind mit Ruhe, Ernst und Festigkeit, gerecht sowie unter Achtung ihres Ehrgefühls und der Menschenwürde zu behandeln. Sie sind mit „Sie“ und, wenn ein einzelner Strafgefangener mit seinem Familiennamen angesprochen wird, mit „Herr“ oder „Frau“ und mit diesem Namen anzureden.
 (2) Den Strafgefangenen dürfen nur nach Maßgabe der Gesetze Beschränkungen auferlegt oder Vergünstigungen und Lockerungen des Strafvollzuges gewährt werden.
-(3) Alle im Strafvollzug außerhalb eines gerichtlichen Verfahrens ergehenden Anordnungen und Entscheidungen sind, soweit im folgenden nichts anderes bestimmt wird, ohne förmliches Verfahren und ohne Erlassung eines Bescheides zu treffen; soweit es nötig scheint, ist jedoch der wesentliche Inhalt der Anordnung oder Entscheidung im Personalakt des Strafgefangenen festzuhalten. In den Fällen der §§ 116 und 121 ist hingegen vom Anstaltsleiter oder von dem damit besonders beauftragten Strafvollzugsbediensteten ein Ermittlungsverfahren durchzuführen und ein Bescheid zu erlassen. Alle im Strafvollzug ergehenden Anordnungen und Entscheidungen einschließlich der Bescheide sind den Strafgefangenen mündlich bekanntzugeben. Das Recht, eine schriftliche Ausfertigung der Entscheidung zu verlangen, steht den Strafgefangenen nur in den Fällen der §§ 17, 116 und 121 zu.
+(3) Alle im Strafvollzug außerhalb eines gerichtlichen Verfahrens ergehenden Anordnungen und Entscheidungen sind, soweit im folgenden nichts anderes bestimmt wird, ohne förmliches Verfahren und ohne Erlassung eines Bescheides zu treffen; soweit es nötig scheint, ist jedoch der wesentliche Inhalt der Anordnung oder Entscheidung im Personalakt des Strafgefangenen festzuhalten. In den Fällen der §§ 116 und 121 ist hingegen vom Anstaltsleiter oder dem damit besonders beauftragten Strafvollzugsbediensteten ein Ermittlungsverfahren durchzuführen und ein Bescheid zu erlassen. Alle im Strafvollzug ergehenden Anordnungen und Entscheidungen einschließlich der Bescheide sind den Strafgefangenen mündlich bekanntzugeben. Das Recht, eine schriftliche Ausfertigung der Entscheidung zu verlangen, steht den Strafgefangenen nur in den Fällen der §§ 17, 116 und 121 zu.
 (4) Die Strafgefangenen sind erforderlichenfalls über den Inhalt und auch über den Sinn jeder in Ansehung ihrer Person getroffenen oder bevorstehenden Maßnahme zu belehren und bei der Erfüllung ihrer Pflichten anzuleiten.
 
 ## § 24
