@@ -202,6 +202,16 @@ Urlaubs- und Abfertigungskarte
 § 28. (1) Die Zuschläge gemäß § 21 gelten als andere öffentliche Abgaben.
 (2) Im Verkehr der Urlaubs- und Abfertigungskasse mit Geldinstituten unterliegen Urlaubsentgelte keinen die Auszahlung an den Arbeitgeber des anspruchsberechtigten Arbeitnehmers oder die Rückzahlung an die Urlaubs- und Abfertigungskasse einschränkenden Bestimmungen.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR40040297","since":"1993-01-01","amended_by":"BGBl. Nr. 835/1992"} -->
+
+**Verjährung**
+§ 29. (1) Das Recht der Urlaubs- und Abfertigungskasse
+- a) auf Feststellung der Verpflichtung zur Entrichtung der Zuschläge verjährt bei Zuschlagsschuldnern (Arbeitgeber) und Zuschlagsmithaftenden binnen drei Jahren, gerechnet vom Ende des Zuschlagszeitraumes;
+- b) auf Einforderung festgestellter und vom Arbeitgeber nicht entrichteter Zuschläge verjährt binnen zwei Jahren, gerechnet vom Zeitpunkt der Vorschreibung.
+(2) Hat der Arbeitgeber keine Meldung gemäß § 22 Abs. 1 erstattet, so verjährt das Recht der Urlaubs- und Abfertigungskasse binnen sieben Jahren, gerechnet vom Ende des Zuschlagszeitraumes.
+(3) Die Verjährung wird durch jede zum Zwecke der Feststellung oder Hereinbringung der Zuschläge getroffene Maßnahme in dem Zeitpunkt unterbrochen, in dem der Arbeitgeber hievon in Kenntnis gesetzt wird.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40040298","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
 
