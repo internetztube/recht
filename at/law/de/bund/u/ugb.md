@@ -2104,6 +2104,100 @@ Dahin werden insbesondere gezählt der Verlust an den während der Reise verkauf
 
 § 733. Die in den Fällen der §§ 635, 732 zu entrichtenden Beiträge und eintretenden Vergütungen stehen in allen rechtlichen Beziehungen den Beiträgen und Vergütungen in den Fällen der großen Haverei gleich.
 
+## § 734
+<!-- {"label":"§ 734","id":"NOR12022271","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+**Zweiter Titel.**
+**Schaden durch Zusammenstoß von Schiffen.**
+§ 734. Im Falle eines Zusammenstoßes von Schiffen findet, wenn der Zusammenstoß durch Zufall oder höhere Gewalt herbeigeführt ist oder Ungewißheit über seine Ursachen besteht, kein Anspruch auf Ersatz des Schadens statt, der den Schiffen oder den an Bord befindlichen Personen oder Sachen durch den Zusammenstoß zugefügt ist.
+
+## § 735
+<!-- {"label":"§ 735","id":"NOR12022272","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 735. Ist der Zusammenstoß durch Verschulden der Besatzung eines der Schiffe herbeigeführt, so ist der Reeder dieses Schiffes zum Ersatze des Schadens verpflichtet.
+
+## § 736
+<!-- {"label":"§ 736","id":"NOR12022273","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 736. (1) Ist der Zusammenstoß durch gemeinsames Verschulden der Besatzung der beteiligten Schiffe herbeigeführt, so sind die Reeder dieser Schiffe zum Ersatze des Schadens, der durch den Zusammenstoß den Schiffen oder den an Bord befindlichen Sachen zugefügt wird, nach Verhältnis der Schwere des auf jeder Seite obwaltenden Verschuldens verpflichtet. Kann nach den Umständen ein solches Verhältnis nicht festgesetzt werden oder erscheint das auf jeder Seite obwaltende Verschulden als gleich schwer, so sind die Reeder zu gleichen Teilen ersatzpflichtig.
+(2) Für den Schaden, der durch die Tötung oder die Verletzung des Körpers oder der Gesundheit einer an Bord befindlichen Person entstanden ist, haften die Reeder der Schiffe, wenn der Zusammenstoß durch gemeinsames Verschulden herbeigeführt ist, dem Verletzten als Gesamtschuldner. Im Verhältnis der Reeder zueinander gelten auch für einen solchen Schaden die Vorschriften des Abs. 1.
+
+## § 737
+<!-- {"label":"§ 737","id":"NOR12022274","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 737. Hat sich das Schiff unter der Führung eines Zwangslotsen befunden, so ist der Reeder des Schiffes für den von dem Lotsen verschuldeten Zusammenstoß nicht verantwortlich, es sei denn, daß die zur Schiffsbesatzung gehörigen Personen die ihnen obliegenden Pflichten nicht erfüllt haben.
+
+## § 738
+<!-- {"label":"§ 738","id":"NOR12022275","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 738. Fügt ein Schiff durch Ausführung oder Unterlassung eines Manövers oder durch Nichtbeobachtung einer Verordnung einem anderen Schiffe oder den an Bord der Schiffe befindlichen Personen oder Sachen einen Schaden zu, ohne daß ein Zusammenstoß stattfindet, so finden die Vorschriften dieses Titels entsprechende Anwendung.
+
+## § 739
+<!-- {"label":"§ 739","id":"NOR12022276","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 739. (1) Die Vorschriften dieses Titels gelten auch dann, wenn bei dem Unfall ein der Binnenschiffahrt dienendes Schiff beteiligt ist.
+(2) Unberührt bleiben die Vorschriften über die Beschränkung der Haftung des Reeders auf Schiff und Fracht und über seine Haftung aus Verträgen sowie die Vorschriften, nach denen die zur Schiffsbesatzung gehörigen Personen verpflichtet sind, für die Folgen ihres Verschuldens aufzukommen.
+
+## § 740
+<!-- {"label":"§ 740","id":"NOR12022277","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+**Achter Abschnitt.**
+**Bergung und Hilfsleistung in Seenot.**
+§ 740. Wenn in Seenot ein Schiff oder die an Bord befindlichen Sachen von dritten Personen in Besitz genommen und in Sicherheit gebracht werden, nachdem die Schiffsbesatzung die Verfügung darüber verloren hatte (Bergung), oder wenn außer dem bezeichneten Falle ein Schiff oder die an Bord befindlichen Sachen aus einer Seenot durch die Hilfe dritter Personen gerettet werden (Hilfsleistung), so ist ein Anspruch auf Berge- oder Hilfslohn nach Maßgabe der Vorschriften dieses Titels begründet. Ein solcher Anspruch ist auch dann begründet, wenn von einem den Vorschriften des Handelsgesetzbuchs unterliegenden Schiffe ein der Binnenschiffahrt dienendes Schiff geborgen oder einem solchen Schiffe Hilfe geleistet wird.
+
+## § 741
+<!-- {"label":"§ 741","id":"NOR12022278","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 741. (1) Sind die geleisteten Dienste ohne Erfolg geblieben, so kann kein Berge- oder Hilfslohn beansprucht werden.
+(2) Der zu zahlende Betrag darf in keinem Falle den Wert der geborgenen oder geretteten Gegenstände übersteigen.
+
+## § 742
+<!-- {"label":"§ 742","id":"NOR12022279","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 742. (1) Wer einem Schiffe gegen das ausdrückliche Verbot des Schiffers Beistand geleistet hat, kann Berge- oder Hilfslohn nicht beanspruchen, es sei denn, daß das Verbot unverständig war.
+(2) Auch der Schiffsbesatzung des in Gefahr befindlichen Schiffes steht ein solcher Anspruch nicht zu.
+(3) Der Schlepper kann für die Bergung oder Rettung des von ihm geschleppten Schiffes oder dessen Ladung Berge- oder Hilfslohn nur beanspruchen, wenn er außergewöhnliche Dienste geleistet hat, die nicht als zur Erfüllung des Schleppvertrags gehörig angesehen werden können.
+
+## § 743
+<!-- {"label":"§ 743","id":"NOR12022280","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 743. Berge- oder Hilfslohn kann auch beansprucht werden, wenn die Bergung oder Hilfsleistung zwischen mehreren Schiffen desselben Reeders stattgefunden hat.
+
+## § 744
+<!-- {"label":"§ 744","id":"NOR12022281","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 744. (1) In Ermangelung einer Vereinbarung der Parteien ist der Betrag des Berge- oder Hilfslohns unter Berücksichtigung der Umstände des Falles nach billigem Ermessen zu bestimmen.
+(2) Das gleiche gilt, unbeschadet der Vorschrift des § 749, von dem Verhältnis, in dem der Berge- oder Hilfslohn unter mehrere an der Bergung oder Hilfsleistung Beteiligte zu verteilen ist.
+(3) Der Berge- oder Hilfslohn ist in Geld festzusetzen. Er darf ohne den übereinstimmenden Antrag der Beteiligten nicht auf einen Bruchteil des Wertes der geborgenen oder geretteten Gegenstände festgesetzt werden.
+
+## § 745
+<!-- {"label":"§ 745","id":"NOR12022282","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 745. (1) Bei der Bestimmung des Betrags des Berge- oder Hilfslohns kommen insbesondere in Anschlag:
+der erzielte Erfolg, die Anstrengungen und Verdienste der tätig gewesenen Personen, die Gefahr, die dem geborgenen oder geretteten Schiffe und den darauf befindlichen Personen oder Sachen gedroht hat, die Gefahr, welcher die an der Bergung oder Rettung Beteiligten sich und ihre Fahrzeuge ausgesetzt haben, die verwendete Zeit, die entstandenen Kosten und Schäden, die Gefahr einer Haftung oder anderer Nachteile, der sich die an der Bergung oder Rettung Beteiligten unterzogen haben, der Wert des von ihnen in Gefahr gebrachten Materials, gegebenenfalls auch die besondere Zweckbestimmung des bergenden oder rettenden Schiffes.
+(2) Der Wert der geborgenen oder geretteten Gegenstände, mit Einschluß des erhalten gebliebenen Anspruchs auf Fracht- und Überfahrtsgelder, ist nur an zweiter Stelle zu berücksichtigen.
+(3) Auf die im § 744, Abs. 2, vorgesehene Verteilung finden diese Vorschriften entsprechende Anwendung.
+
+## § 746
+<!-- {"label":"§ 746","id":"NOR12022283","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 746. In den Berge- oder Hilfslohn sind nicht enthalten die Kosten und Gebühren der Behörden, die von den geborgenen oder geretteten Gegenständen zu entrichtenden Zölle und sonstigen Ausgaben sowie die Kosten zum Zwecke der Aufbewahrung, Erhaltung, Abschätzung und Veräußerung dieser Gegenstände.
+
+## § 747
+<!-- {"label":"§ 747","id":"NOR12022284","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 747. Ein über die Bergung oder Hilfsleistung geschlossener Vertrag kann von dem Gericht auf Antrag geändert oder für nichtig erklärt werden, wenn der Vertrag zur Zeit und unter dem Einfluß der Gefahr geschlossen ist und die vereinbarten Bedingungen unbillig sind. Das gleiche gilt, wenn einer der Vertragschließenden zu dem Vertragschluß durch arglistige Täuschung bestimmt worden ist oder der Berge- oder Hilfslohn in einem außerordentlichen Maße nach der einen oder anderen Richtung außer Verhältnis zu den geleisteten Diensten steht.
+
+## § 748
+<!-- {"label":"§ 748","id":"NOR12022285","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 748. Der Berge- oder Hilfslohn kann herabgesetzt oder gänzlich versagt werden, wenn die Berger oder Retter die Notwendigkeit der Bergung oder Hilfsleistung durch ihre Schuld herbeigeführt oder sich des Diebstahls, der Verheimlichung oder anderer unredlicher Handlungen schuldig gemacht haben.
+
+## § 750
+<!-- {"label":"§ 750","id":"NOR12022287","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 750. Wer sich bei Gelegenheit des Unfalls, der den Anlaß zur Bergung oder Hilfsleistung gibt, der Rettung von Menschenleben unterzieht, kann einen billigen Anteil an der Vergütung beanspruchen, die den Personen zusteht, welche das Schiff oder die an Bord befindlichen Sachen gerettet haben. Die geretteten Personen haben Berge- oder Hilfslohn nicht zu entrichten.
+
 ## § 751
 <!-- {"label":"§ 751","id":"NOR12022288","since":"1939-03-01"} -->
 
@@ -3027,6 +3121,22 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 
 § 900. (1) Die Vorschriften des § 899 gelten auch im Falle der Versicherung einer Schiffspart.
 (2) Ist das Schiff selbst versichert, so kommen sie nur zur Anwendung, wenn das Schiff während einer Reise veräußert wird. Der Anfang und das Ende der Reise bestimmen sich nach § 823. Ist das Schiff auf Zeit oder für mehrere Reisen (§ 757) versichert, so dauert die Versicherung im Falle der Veräußerung, während einer Reise nur bis zur Entlöschung des Schiffes im nächsten Bestimmungshafen (§ 823).
+
+## § 901
+<!-- {"label":"§ 901","id":"NOR12022438","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+**Elfter Abschnitt.**
+**Verjährung.**
+§ 901. Die im § 754, Nr. 1 bis 9, aufgeführten Forderungen verjähren in einem Jahre. Es beträgt jedoch die Verjährungsfrist zwei Jahre:
+- 1. für die aus den Dienst- und Heuerverträgen herrührenden Forderungen der Schiffsbesatzung, wenn die Entlassung jenseits des Vorgebirgs der Guten Hoffnung oder des Kap Horn erfolgt ist;
+- 2. für die Entschädigungsforderungen aus einem Zusammenstoße von Schiffen oder aus einem unter § 738 fallenden Ereignis sowie für die Forderungen auf Berge- oder Hilfslohn.
+
+## § 904
+<!-- {"label":"§ 904","id":"NOR12022441","since":"1939-03-01","amended_by":"dRGBl. I S 90/1913"} -->
+
+§ 904. (1) Die Rückgriffsforderungen, die den Reedern untereinander nach § 736, Abs. 2, zustehen, verjähren in einem Jahre. Die Verjährung beginnt mit dem Ablaufe des Tages, an welchem die den Rückgriff begründende Zahlung erfolgt ist. Ferner verjähren in einem Jahre die auf den Gütern wegen der Bodmereigelder und der Beiträge zur großen Haverei haftenden Forderungen sowie die wegen dieser Gelder und Beiträge begründeten persönlichen Ansprüche.
+(2) Die Verjährung beginnt in Ansehung der Bodmereigelder mit dem Ablaufe des Jahres, in welchem die Fälligkeit eingetreten ist, in Ansehung der Beiträge zur großen Haverei mit dem Ablaufe des Jahres, in welchem die beitragspflichtigen Güter abgeliefert sind.
+(3) Die auf den Gütern wegen der Bergungs- und Hilfskosten haftenden Forderungen sowie die wegen dieser Kosten begründeten persönlichen Ansprüche verjähren in zwei Jahren. Die Verjährung beginnt mit dem Ablaufe des Tages, an welchem das Bergungs- oder Hilfeleistungswerk beendigt worden ist.
 
 ## § 905
 <!-- {"label":"§ 905","id":"NOR12022442","since":"1939-03-01"} -->
