@@ -348,7 +348,8 @@ für die weiteren 1 500 000 S ....... 60 vH,
 für die weiteren 2 500 000 S ....... 65 vH,
 für die weiteren 3 000 000 S ....... 70 vH,
 für alle weiteren Beträge .......... 80 vH.
-- 2. von den Jahresbruttospieleinnahmen aus sonstigen in der Spielbank betriebenen Glücksspielen 48 vH.
+- 2. von den um die gesetzliche Umsatzsteuer verminderten Jahresbruttospieleinnahmen aus Glücksspielautomaten 39 vH.
+- 3. von den Jahresbruttospieleinnahmen aus sonstigen in der Spielbank betriebenen Glücksspielen 48 vH.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12055887","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
