@@ -1,0 +1,65 @@
+---
+title: "Gründung einer Bundespensionskasse AG"
+short: "Gründung einer Bundespensionskasse AG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 127/1999"
+source_id: "10008057"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Gründung einer Bundespensionskasse AG
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12092150","since":"1999-08-01"} -->
+
+**Organisation und Aufgaben der Bundespensionskasse AG**
+§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, innerhalb von zwei Jahren ab Inkrafttreten dieses Bundesgesetzes zur Übernahme von Pensionsverpflichtungen und Pensionsanwartschaften gemäß Abs. 3 eine Aktiengesellschaft als einziger Gründer zu errichten, die das Pensionskassengeschäft betreibt. Die Gesellschaft gilt nach Maßgabe der erteilten Konzession als eine Pensionskasse gemäß dem Pensionskassengesetz (PKG), BGBl. Nr. 281/1990.
+(2) Die Aktiengesellschaft führt die Firma „Bundespensionskasse AG“ (im folgenden „Gesellschaft“ genannt). Das Grundkapital der Gesellschaft beträgt 400 000 Euro; das Eigenkapital ist darüber hinaus stets so zu erhöhen, daß den Bestimmungen des § 7 Abs. 1 des Pensionskassengesetzes entsprochen wird.
+(3) Der Unternehmensgegenstand der Gesellschaft ist auf das Geschäft als betriebliche Pensionskasse
+- 1. für den Bund und dessen Anwartschafts- und Leistungsberechtigte,
+- 2. für jene Gesellschaften, an denen eine nach dem 1. Jänner 1990 begründete unmittelbare mehrheitliche Kapitalbeteiligung des Bundes besteht, und deren Anwartschafts- und Leistungsberechtigte sowie
+- 3. für jene Stiftungen, Anstalten und Fonds, die gemäß Art. 126b Abs. 1 B-VG der Kontrolle des Rechnungshofes unterliegen, und deren Anwartschafts- und Leistungsberechtigte
+beschränkt.
+(4) Die Anteile an der Gesellschaft stehen zu 100% im Eigentum des Bundes. Die Ausübung der Gesellschafterrechte an der Gesellschaft für den Bund obliegt dem Bundesminister für Finanzen.
+(5) Der Bundesminister für Finanzen wird ermächtigt, die Anteile des Bundes an der Gesellschaft ganz oder teilweise bestmöglich zu veräußern, wobei die Umwandlung in eine überbetriebliche Pensionskasse gemäß § 4 des Pensionskassengesetzes zulässig ist. Im Fall der Veräußerung müssen 25% der Anteile direkt oder indirekt beim Bund verbleiben.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12092151","since":"1999-08-01"} -->
+
+**Datenschutz**
+§ 2. Die Übermittlung der zur Erfüllung des Pensionskassengeschäftes notwendigen personenbezogenen Daten an die Gesellschaft ist zulässig.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12092152","since":"1999-08-01"} -->
+
+**Beratung und Vertretung durch die Finanzprokuratur**
+§ 3. Die Gesellschaft ist berechtigt, die Beratung und Vertretung durch die Finanzprokuratur gegen Entgelt in Anspruch zu nehmen, solange der Bund an der Gesellschaft zumindest mehrheitlich beteiligt ist.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12092153","since":"1999-08-01"} -->
+
+**Befreiung von Abgaben**
+§ 4. Alle Vorgänge gemäß diesem Bundesgesetz im Zusammenhang mit der Gründung der Gesellschaft sowie die mit dieser im Zusammenhang stehenden Vermögensübertragungen und Übertragungen von Rechten, Forderungen und Verbindlichkeiten auf die Gesellschaft sind von allen bundesgesetzlich geregelten Abgaben befreit.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12092154","since":"1999-08-01"} -->
+
+**Verweis auf andere Bundesgesetze**
+§ 5. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12092155","since":"1999-08-01"} -->
+
+**Vollziehung**
+§ 6. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. Hinsichtlich des § 4, soweit dieser Gerichts- und Justizverwaltungsgebühren betrifft, der Bundesminister für Justiz,
+- 2. im Übrigen der Bundesminister für Finanzen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12092156","since":"1999-08-01"} -->
+
+**Inkrafttreten**
+§ 7. Dieses Bundesgesetz tritt am 1. August 1999 in Kraft.
