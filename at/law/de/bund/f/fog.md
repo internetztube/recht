@@ -12,6 +12,25 @@ language_status: "official"
 
 # Forschungsorganisationsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12120701","since":"1993-02-13","amended_by":"BGBl. Nr. 101/1993"} -->
+
+**A. ALLGEMEINES**
+**Grundsätze und Ziele**
+§ 1. (1) Die leitenden Grundsätze für die Förderung von Wissenschaft und Forschung durch den Bund sowie für die Organisation wissenschaftlicher Einrichtungen des Bundes sind insbesondere:
+- 1. die Freiheit der Wissenschaft und ihrer Lehre (Art. 17 Staatsgrundgesetz über die allgemeinen Rechte der Staatsbürger, RGBl. Nr. 142/1867),
+- 2. die Vielfalt wissenschaftlicher Meinungen und Methoden,
+- 3. die Bedeutung von Wissenschaft und Forschung für die Gesellschaft,
+- 4. die Kooperation zwischen universitärer und außeruniversitärer Forschung,
+- 5. die Kooperation zwischen dem Bund, den Ländern und Gemeinden sowie sonstigen öffentlich-rechtlichen Einrichtungen,
+- 6. die internationale, insbesondere europäische Forschungskooperation,
+- 7. die Bereitstellung angemessener Mittel für Wissenschaft und Forschung.
+(2) Die Ziele für die Förderung von Wissenschaft und Forschung durch den Bund sowie für die Organisation wissenschaftlicher Einrichtungen des Bundes sind insbesondere:
+- 1. die Erweiterung und Vertiefung der wissenschaftlichen Erkenntnisse,
+- 2. zur Lösung sozialer, wirtschaftlicher, kultureller und wissenschaftlicher Problemstellungen verantwortlich beizutragen, vor allem zur Sicherung und Hebung der allgemeinen Lebensqualität und der wirtschaftlichen Entwicklung,
+- 3. die rasche Verbreitung sowie die Verwertung der Ergebnisse von Wissenschaft und Forschung,
+- 4. die Förderung des wissenschaftlichen Nachwuchses.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12120702","since":"1981-07-25"} -->
 
@@ -359,6 +378,26 @@ Ein sechstes Mitglied ist vom Bundesminister für Wissenschaft und Forschung aus
 <!-- {"label":"§ 35","id":"NOR12120736","since":"1981-07-25"} -->
 
 § 35. § 34 gilt sinngemäß für die Bibliotheks-, Dokumentations- und Informationsdienste der in den §§ 17 bis 33 genannten Einrichtungen sowie für sonstige Einrichtungen des wissenschaftlichen Bibliotheks-, Dokumentations- und Informationswesens des Bundes sowie für solche Einrichtungen der Universitäten und Hochschulen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12120737","since":"1993-02-13","amended_by":"BGBl. Nr. 101/1993"} -->
+
+**F. SONSTIGE WISSENSCHAFTLICHE EINRICHTUNGEN**
+**MIT EIGENER RECHTSPERSÖNLICHKEIT**
+§ 36. (1) Insbesondere können nach den Bestimmungen dieses Bundesgesetzes
+- 1. Dachorganisationen, innerhalb derer rechtlich selbständige wissenschaftliche Institutionen zusammengeschlossen sind,
+- 2. Institutionen, die durch den Betrieb rechtlich unselbständiger Forschungseinrichtungen für die österreichische Wissenschaft und Wirtschaft, vor allem für kleine und mittlere Unternehmen, wesentliche Forschungsgebiete behandeln,
+- 3. Einrichtungen privatrechtlicher Natur, an denen der Bund oder andere Gebietskörperschaften beteiligt sind,
+Förderungsbeiträge gemäß Abs. 2 gewährt werden.
+(2) Förderungsbeiträge gemäß Abs. 1 können insbesondere gewährt werden:
+- 1. zur Verbreitung wissenschaftlicher Erkenntnisse,
+- 2. für die Förderung der Zusammenarbeit und des Erfahrungsaustausches zwischen Forschern,
+- 3. für die Abhaltung und Unterstützung wissenschaftlicher Tagungen,
+- 4. für internationale wissenschaftliche Zusammenarbeit,
+- 5. für die Durchführung von Forschungen und Studien,
+- 6. für die Förderung des wissenschaftlichen Nachwuchses,
+- 7. für die Unterstützung wissenschaftlicher Zeitschriften und anderer Veröffentlichungen,
+- 8. für den Betrieb wissenschaftlicher Hilfsdienste.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12120738","since":"1991-08-03"} -->
