@@ -786,6 +786,15 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 **Waisenpension**
 § 129. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 119 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird eine Waisenpension nur auf besonderen Antrag gewährt.
 
+## § 131
+<!-- {"label":"§ 131","id":"NOR40006179","since":"1996-09-01"} -->
+
+**Zurechnungszuschlag zur Erwerbsunfähigkeitspension**
+§ 131. (1) Zur Erwerbsunfähigkeitspension gebührt zum Steigerungsbetrag gemäß § 130 Abs. 1 ein Zurechnungszuschlag, wenn der Stichtag (§ 104 Abs. 2) vor der Vollendung des 56. Lebensjahres liegt.
+(2) Der Zurechnungszuschlag gemäß Abs. 1 gebührt für je zwölf Kalendermonate ab dem Stichtag bis zum Monatsersten nach Vollendung des 56. Lebensjahres mit 1,83 vH der Bemessungsgrundlage (§§ 113 Abs. 1 oder 117) mit der Maßgabe, daß er zusammen mit dem Steigerungsbetrag gemäß § 130 Abs. 1 60 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) nicht übersteigen darf. § 130 Abs. 2 letzter Satz ist anzuwenden.
+(3) Der Zurechnungszuschlag gemäß Abs. 1 gebührt höchstens mit dem Betrag, um den die Summe aus einem Erwerbseinkommen und dem Steigerungsbetrag gemäß § 130 Abs. 1 die Bemessungsgrundlage (§§ 113 Abs. 1 oder 117) unterschreitet.
+(4) Die Höhe des Zurechnungszuschlags ist unter Berücksichtigung eines allfälligen Erwerbseinkommens am Stichtag festzustellen. Der Zurechnungszuschlag ist ab Beginn des Monates nach der Änderung des Erwerbseinkommens neu festzusetzen.
+
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40006180","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
 
