@@ -196,3 +196,8 @@ language_status: "official"
 **Gemeinsame Bestimmungen**
 **Bezeichnung weiblicher Funktionäre von Organen der Arbeitnehmerschaft**
 § 45. Wird eine Frau in die Funktion des Vorsitzenden eines in dieser Verordnung genannten Organes der Arbeitnehmerschaft gewählt, so trägt sie die Bezeichnung „Vorsitzende“.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12097466","since":"1990-11-17","amended_by":"BGBl. Nr. 690/1990"} -->
+
+§ 47. § 1 Abs. 1 und 3 Z 1 und § 38 Abs. 1 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 690/1990 treten mit 1. Dezember 1990 in Kraft.
