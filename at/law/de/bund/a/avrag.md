@@ -296,7 +296,7 @@ begründet ist.
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40033070","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40062846","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
@@ -316,6 +316,7 @@ begründet ist.
 - 13. § 7b Abs. 3 und 6, die Überschrift zu § 18 sowie § 19 Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2002 tritt mit 1. Juli 2002 in Kraft.
 - 14. Die §§ 11 Abs. 2 und 3, 14a, 14b, 15a und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2002 treten mit 1. Juli 2002 in Kraft.
 - 15. § 2 Abs. 2 Z 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird.
+- 16. § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 tritt mit 23. September 2005 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 1a. hinsichtlich des § 7b Abs. 3 und Abs. 6 der Bundesminister für Finanzen;
@@ -324,3 +325,10 @@ begründet ist.
   - b) für die übrigen Arbeitsverhältnisse der Bundesminister für Arbeit und Soziales.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40062847","since":"2005-02-16"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 8/2005, zu § 5, BGBl. Nr. 459/1993)**
+Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. Nr. L 235 vom 23. September 2003, S 10) in Österreichisches Recht umgesetzt.

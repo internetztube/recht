@@ -346,7 +346,7 @@ Strafbestimmungen
 (6) Der Reservefonds der Arbeitslosenversicherung (§64 AlVG1958) hat bis zu 200 Millionen Schilling je nach Bedarf auf das Konto des Insolvenz-Ausfallgeld-Fonds im Jahre 1978 zu überweisen. Bei dieser Überweisung handelt es sich um ein verzinsliches Darlehen, das bis spätestens 31.Dezember 1981 zurückzuzahlen ist. Die Zinsen sind in der Höhe des jeweiligen Eckzinssatzes bei zweijähriger Bindung zu leisten. Bei der Festsetzung des Beitragszuschlages ist auf die Rückzahlung des Darlehens entsprechend Bedacht zu nehmen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40053768","since":"2004-07-15","amended_by":"BGBl. I Nr. 77/2004"} -->
+<!-- {"label":"§ 17a","id":"NOR40062853","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 Novellen; Inkrafttreten und Übergangsbestimmungen
 § 17a. (1) § 1 Abs. 1 Z 3, § 1a, § 3 Abs. 2 Z 1 und Abs. 3a, § 6 Abs. 1 Z 3 und Z 4, der an § 7 Abs. 1 angefügte Satz, § 7 Abs. 6 letzter Satz, § 7 Abs. 7 und die im § 13 Abs. 4 anstelle des letzten Satzes tretenden Sätze in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -386,6 +386,7 @@ Novellen; Inkrafttreten und Übergangsbestimmungen
 (35) § 12 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2003 tritt mit 1. Jänner 2004 in Kraft.
 (36) § 13 Abs. 4a und § 14 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft.
 (37) § 1 Abs. 1 Z 6 und § 13a Abs. 3 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. Jänner 2005 in Kraft und sind auf Verlassenschaftsverfahren anzuwenden, die nach dem 31. Dezember 2004 erstmals bei Gericht oder beim Gerichtskommissär anhängig gemacht wurden, sofern sie nicht schon früher eingeleitet hätten werden können. Sonst sind § 1 Abs. 1 Z 6 und § 13a Abs. 3 Z 7 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 77/2004 weiter anzuwenden.
+(38) Die §§ 1 Abs. 3 Z 6 und 7 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 treten mit 23. September 2005 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12098270","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
@@ -400,6 +401,13 @@ Novellen; Inkrafttreten und Übergangsbestimmungen
 - 4. hinsichtlich der Bestimmung des § 13 Abs. 7 und des § 15 Abs. 1 der Bundesminister für Finanzen sowie der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen;
 - 5. hinsichtlich der Bestimmungen des § 15 Abs. 2 der Bundeskanzler;
 - 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für soziale Verwaltung.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40062854","since":"2005-02-16"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 8/2005, zu den §§ 1 und 7, BGBl. Nr. 324/1977)**
+Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. Nr. L 235 vom 23. September 2003, S 10) in Österreichisches Recht umgesetzt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161600","since":"1995-12-22","amended_by":"BGBl. Nr. 832/1995"} -->
