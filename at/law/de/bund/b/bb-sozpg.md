@@ -82,15 +82,16 @@ Pensionsbeiträge, auf die verzichtet wurde, gelten bei der Anwendung bundesgese
 § 8. Die ausgegliederte Einrichtung kann ihr zur Dienstleistung zugewiesenen Beamten wegen besonderer Leistungen nicht ruhegenußfähige Zuschläge zum Monatsbezug auszahlen. Von diesen Zuschlägen ist von der ausgegliederten Einrichtung kein Beitrag zur Deckung des Pensionsaufwandes an den Bund zu leisten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12112872","since":"1997-12-30"} -->
+<!-- {"label":"§ 9","id":"NOR40010757","since":"1999-08-18","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **2. Abschnitt**
-**Sonderbestimmungen für die Post und Telekom Austria**
-**Aktiengesellschaft und deren Tochterunternehmen**
-§ 9. (1) Für die Dauer des Karenzurlaubes nach § 2 hat der Beamte gegenüber der Post und Telekom Austria Aktiengesellschaft oder einem Unternehmen, an dem die Post und Telekom Austria Aktiengesellschaft zumindest mehrheitlich beteiligt ist, Anspruch auf monatlich wiederkehrende Geldleistungen in Höhe von 80%
+**Sonderbestimmungen für die Österreichische Post Aktiengesellschaft**
+**und die Telekom Austria Aktiengesellschaft sowie deren Tochter-**
+**und Nachfolgeunternehmen**
+§ 9. (1) Für die Dauer des Karenzurlaubes nach § 2 hat der Beamte gegenüber demjenigen Unternehmen, dem er zur gemäß § 17 des Poststrukturgesetzes (PTSG), BGBl. Nr. 201/1996, zur Dienstleistung zugewiesen ist, Anspruch auf monatlich wiederkehrende Geldleistungen in Höhe von 80%
 - 1. des Monatsbezuges gemäß § 3 Abs. 2 des Gehaltsgesetzes 1956, der seiner besoldungsrechtlichen Stellung im Zeitpunkt der Karenzierung entspricht, und
 - 2. der Sonderzahlungen.
-(2) Der von der Post und Telekom Austria Aktiengesellschaft oder einem Unternehmen, an dem die Post und Telekom Austria Aktiengesellschaft zumindest mehrheitlich beteiligt ist, an den Bund zu leistende Ersatzbetrag nach § 3 beträgt für jeden nach § 2 karenzierten Beamten 130 000 S.
+(2) Ersatzbeträge nach § 3 Abs. 1, die bereits vor dem 1. September 2000 geleistet worden sind, sind von der Valorisierung nach § 3 Abs. 2 ausgenommen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12112873","since":"1997-12-30"} -->
