@@ -1,0 +1,83 @@
+---
+title: "Amnestie 1995"
+short: "Amnestie 1995"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 350/1995"
+source_id: "10003333"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Amnestie 1995
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12038011","since":"1995-06-01"} -->
+
+**Einstellung von Strafverfahren**
+§ 1. Ein Strafverfahren wegen einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung ist nicht einzuleiten und ein bereits eingeleitetes Strafverfahren ist in jeder Lage des Verfahrens einzustellen,
+- 1. wenn die strafbare Handlung vor dem 27. April 1970 begangen worden ist und keine strengere Strafe als zehn Jahre Freiheitsstrafe angedroht ist;
+- 2. wenn die strafbare Handlung vor dem 27. April 1975 begangen worden ist und keine strengere Strafe als fünf Jahre Freiheitsstrafe angedroht ist;
+- 3. wenn die strafbare Handlung vor dem 27. April 1980 begangen worden ist und keine strengere Strafe als drei Jahre Freiheitsstrafe angedroht ist.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12038012","since":"1995-06-01"} -->
+
+**Strafnachsicht**
+§ 2. (1) Durch ein inländisches Gericht verhängte Strafen werden mit dem Inkrafttreten dieses Bundesgesetzes nachgesehen, soweit sie bis dahin nicht vollstreckt sind,
+- 1. wenn die Verurteilung spätestens am 27. April 1965 in Rechtskraft erwachsen ist und die Freiheitsstrafe oder Ersatzfreiheitsstrafe oder die Summe dieser Strafen fünf Jahre nicht übersteigt;
+- 2. wenn die Verurteilung spätestens am 27. April 1975 in Rechtskraft erwachsen ist und die Freiheitsstrafe oder Ersatzfreiheitsstrafe oder die Summe dieser Strafen drei Jahre nicht übersteigt;
+- 3. wenn die Verurteilung spätestens am 27. April 1985 in Rechtskraft erwachsen ist und die Freiheitsstrafe oder Ersatzfreiheitsstrafe oder die Summe dieser Strafen ein Jahr nicht übersteigt.
+(2) Sind gegen eine Person mehrere Verurteilungen der im Abs. 1 bezeichneten Art ergangen, so findet eine Zusammenrechnung der Strafen nicht statt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12038014","since":"1995-06-01"} -->
+
+**Verfahren bei Einstellung von Strafverfahren**
+§ 4. (1) Über die Einstellung eines Strafverfahrens entscheidet das Gericht, bei dem das Verfahren anhängig ist. Nach Rechtskraft der Anklage oder Einbringung des Strafantrages obliegt die Entscheidung dem Vorsitzenden (Einzelrichter). Stellt sich die Notwendigkeit der Entscheidung über die Verfahrenseinstellung in der Hauptverhandlung heraus, so entscheidet das erkennende Gericht, im Geschworenengerichtsverfahren der Schwurgerichtshof. Ist gegen ein Urteil ein Rechtsmittel angemeldet oder eingebracht worden, so obliegt die Entscheidung dem Rechtsmittelgericht. Die Entscheidung ergeht jeweils durch Beschluß nach Anhörung des Staatsanwaltes, Oberstaatsanwaltes oder Generalprokurators.
+(2) Der Beschluß auf Einstellung des Verfahrens ist auf Antrag des Beschuldigten (Angeklagten) zu fassen. Von Amts wegen oder auf Antrag des Staatsanwaltes ist nur dann zu entscheiden, wenn
+- 1. sich der Beschuldigte in Untersuchungshaft befindet oder über ihn die Untersuchungshaft verhängt werden müßte,
+- 2. eine Anklageschrift oder ein Strafantrag eingebracht werden müßte,
+- 3. eine Strafverfügung erlassen oder die Hauptverhandlung anberaumt oder durchgeführt werden müßte oder
+- 4. eine Berufung oder Nichtigkeitsbeschwerde gegen das Urteil angemeldet oder eingebracht worden ist.
+(3) Ist in den Fällen des § 1 ein gerichtliches Verfahren noch nicht eingeleitet worden, so tritt an die Stelle der Verfahrenseinstellung die Zurücklegung der Anzeige durch den Staatsanwalt. Die Zurücklegung kann jederzeit auf Begehren des Angezeigten geschehen; von Amts wegen erfolgt sie nur dann, wenn der Staatsanwalt sonst in der Sache eine Amtshandlung vorzunehmen hätte.
+(4) Gegen die Entscheidung des Gerichtes erster Instanz steht dem Beschuldigten (Angeklagten) und dem öffentlichen Ankläger die Beschwerde an den übergeordneten Gerichtshof offen; sie ist binnen vierzehn Tagen einzubringen und hat keine aufschiebende Wirkung.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12038015","since":"1995-06-01"} -->
+
+**Verfahren bei Strafnachsicht**
+§ 5. (1) Der öffentliche Ankläger und der Verurteilte können bei dem Gericht, das in erster Instanz erkannt hat, die Feststellung beantragen, daß eine Verurteilung die im § 2 angeführten Voraussetzungen einer Strafnachsicht erfüllt.
+(2) Der öffentliche Ankläger kann bei dem Gericht, das in erster Instanz erkannt hat, die Feststellung begehren, daß eine Verurteilung nicht die Voraussetzungen des § 2 erfüllt.
+(3) Das Gericht entscheidet über Anträge nach Abs. 1 und 2 mit Beschluß. Gegen einen solchen Beschluß steht dem öffentlichen Ankläger und dem Verurteilten die Beschwerde an den übergeordneten Gerichtshof zu; sie ist binnen vierzehn Tagen einzubringen und hat keine aufschiebende Wirkung.
+(4) Wird eine der im § 2 bezeichneten Strafen zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes vollzogen oder hat das Gericht Maßnahmen zu setzen, die auf die Einleitung oder Fortsetzung des Vollzuges der Strafe abzielen, so ist der Beschluß nach Abs. 3 von Amts wegen zu fassen. Eine bereits erfolgte Anordnung des Vollzuges der Freiheitsstrafe oder eine Erlassung des Zahlungsauftrages ist zugleich mit dem Beschluß zu widerrufen und erforderlichenfalls die Enthaftung des Verurteilten anzuordnen.
+(5) Von der Entscheidung nach Abs. 3 und 4 ist nach Rechtskraft das Strafregisteramt der Bundespolizeidirektion Wien zu verständigen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12038016","since":"1995-06-01"} -->
+
+§ 6. (1) Die Bundespolizeidirektion Wien (Strafregisteramt) hat jene Verurteilungen zu erfassen auf die § 2 zur Anwendung kommt und bei denen noch keine Entscheidung des Gerichtes nach § 5 ergangen ist, ihnen im Strafregister den Tag des Inkrafttretens dieses Bundesgesetzes als Beginn der Tilgungsfrist zuzuordnen und sie dem Gericht, das in erster Instanz erkannt hat, spätestens bis zum 1. Juni 1996 unter Angabe der Personaldaten des Verurteilten mitzuteilen.
+(2) Das Gericht hat nach Anhörung des öffentlichen Anklägers den Verurteilten nach Möglichkeit von der Strafnachsicht in Kenntnis zu setzen, sofern § 2 anzuwenden ist. Andernfalls hat das Gericht das Strafregisteramt davon zu verständigen, daß die Voraussetzungen nach § 2 nicht vorliegen, und die Berichtigung des Strafregisters zu veranlassen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12038017","since":"1995-06-01"} -->
+
+**Verfahren bei bedingter Nachsicht eines Teiles der Strafe**
+§ 7. (1) Die Entscheidung über die bedingte Nachsicht eines Teiles der Strafe obliegt dem Vollzugsgericht (§ 16 Abs. 1 des Strafvollzugsgesetzes); sie steht dem Einzelrichter zu.
+(2) Für die Entscheidung ist jedoch der Vorsitzende (Einzelrichter) des erkennenden Gerichtes zuständig, wenn ein Vollzug der Strafe, insbesondere wegen Anrechnung einer Vorhaft, im Hinblick auf § 3 zu unterbleiben hat. Verbliebe hiebei eine zu vollziehende Strafzeit von nicht mehr als vierzehn Tagen, so hat das erkennende Gericht auch diesen Zeitraum bedingt nachzusehen.
+(3) Das Gericht entscheidet von Amts wegen oder auf Antrag des öffentlichen Anklägers oder des Verurteilten mit Beschluß. Gegen einen solchen Beschluß steht dem öffentlichen Ankläger und dem Verurteilten die Beschwerde an den übergeordneten Gerichtshof zu; sie ist binnen vierzehn Tagen einzubringen und hat keine aufschiebende Wirkung.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12038018","since":"1995-06-01"} -->
+
+§ 8. Die Anstalten zum Vollzug von Freiheitsstrafen (Justizanstalten) haben jene Verurteilungen, die für eine bedingte Nachsicht eines Teiles der Strafe nach § 3 in Betracht kommen, auf Grund der Vollzugsanordnungen zu erfassen und dem nach § 7 zuständigen Gericht mitzuteilen. Das nach § 7 Abs. 2 zuständige Gericht hat, sofern es im Sinne des § 3 Beschluß faßt, die Strafvollzugsanordnung und die Aufforderung zum Strafantritt zu widerrufen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12038019","since":"1995-06-01"} -->
+
+**Inkrafttreten, Wirksamwerden und Vollziehung**
+§ 9. (1) Dieses Bundesgesetz tritt mit 1. Juni 1995 in Kraft.
+(2) Die Bestimmung des § 3 wird mit 4. Juli 1995, bei Freiheitsstrafen mit einer Strafzeit von mehr als drei Jahren mit 1. September 1995 wirksam.
+(3) Vor diesen Zeitpunkten dürfen jedoch alle Verfahrenshandlungen vorgenommen werden, durch welche die Amnestie nach § 3 vorbereitet wird, insbesondere dürfen Beschlüsse nach § 7 gefaßt werden.
+(4) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für Justiz und Inneres, je nach ihrem Wirkungskreis, betraut.
