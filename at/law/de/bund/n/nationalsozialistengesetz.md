@@ -56,18 +56,6 @@ language_status: "official"
 **Abschnitt I.**
 (Anm.: Änderung des Staatsbürgerschafts-Überleitungsgesetzes, StGBl. Nr. 59/1945; des Staatsbürgerschaftsgesetzes, StGBl. Nr. 60/1945; der Staatsbürgerschafts-Überleitungsverordnung, BGBl. Nr. 27/1946; der Staatsbürgerschaftsverordnung, BGBl. Nr. 28/1946.)
 
-## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR12003648","since":"1947-02-18"} -->
-
-Abschnitt II.
-(Anm.: wiederverlautbart durch BGBl. Nr. 276/1949)
-
-## Art. 3 § 3
-<!-- {"label":"Art. 3 § 3","id":"NOR12003649","since":"1947-02-18"} -->
-
-Abschnitt III.
-(Anm.: gegenstandslos)
-
 ## Art. 4 § 1
 <!-- {"label":"Art. 4 § 1","id":"NOR12003650","since":"1947-02-18"} -->
 
