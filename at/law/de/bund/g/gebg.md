@@ -113,7 +113,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12048937","since":"1987-07-18","amended_by":"BGBl. Nr. 312/1987"} -->
+<!-- {"label":"§ 14","id":"NOR12048940","since":"1987-12-23","amended_by":"BGBl. Nr. 606/1987"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -301,7 +301,8 @@ Anleitung zur Vornahme von Verfahrenshandlungen während eines Verfahrens;
 zwischenstaatlichen Abkommen zur Vermeidung der Doppelbesteuerung vorgesehenen
 Verständigungsverfahrens;
 - 15. Anfragen um Bekanntgabe, welches Organ einer Gebietskörperschaft für eine bestimmte Angelegenheit zuständig ist;
-- 16. Anfragen über Ausbildungsmöglichkeiten.
+- 16. Anfragen über Ausbildungsmöglichkeiten;
+- 17. Anträge auf Aussetzung der Einhebung (§ 212a BAO).
 Tarifpost
 7 Protokolle (Niederschriften)
 - 1. Protokolle, die an Stelle einer Eingabe errichtet
