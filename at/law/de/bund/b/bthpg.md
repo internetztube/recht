@@ -219,9 +219,9 @@ der Nebengebührenzulage zum Ruhegenuß.
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40048587","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Ruhegenußvordienstzeiten
+**Ruhegenußvordienstzeiten**
 § 8. (1) Für die Anrechnung von Ruhegenußvordienstzeiten der Bundestheaterbediensteten sind die jeweils für Bundesbeamte geltenden bundesgesetzlichen Vorschriften sinngemäß anzuwenden. Hiebei gilt die Zeit eines abgeschlossenen einschlägigen Studiums an einer Kunsthochschule oder staatlichen Kunstakademie als Studienzeit im Sinne des § 53 Abs. 2 lit. i des Pensionsgesetzes 1965, BGBl. Nr. 340. Der Berechnung des besonderen Pensionsbeitrages ist der Dienstbezug zugrunde zu legen, der im Zeitpunkt der erstmaligen Auszahlung von Bezügen nach Eintritt in ein Dienstverhältnis, auf das dieses Bundesgesetz oder die Bundestheaterpensionsverordnung, BGBl. Nr. 440/1922, in der Fassung der Verordnung BGBl. Nr. 84/1926 Anwendung findet oder fand, vereinbart war, höchstens jedoch der im § 10 Abs. 2 genannte Betrag.
-(2) In besonderen Fällen können in Angelegenheiten der Anrechnung von Ruhegenußvordienstzeiten mit Zustimmung des Bundesministers für Finanzen vertraglich weitere Begünstigungen zugebilligt werden, wenn dies im Interesse der Bundestheater gelegen ist.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 130/2003)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12110449","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -439,22 +439,60 @@ Pensionsgesetzes 1965 .................... 3 736,6 Euro.
 ## § 18h
 <!-- {"label":"§ 18h","id":"NOR40048590","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-§ 18h. (1) Für Bundestheaterbedienstete, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in § 2 Abs. 1 und 2, § 2a Abs. 1 und Abs. 2 Z 1 und 3 bis 5 und in § 4 Abs. 3 angeführten 738. Lebensmonats der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
-bis einschließlich 1. Oktober 1940 ............... 720.
-2. Oktober 1940 bis 1. Jänner 1941 ............... 722.
-2. Jänner 1941 bis 1. April 1941 ................. 724.
-2. April 1941 bis 1. Juli 1941 ................... 726.
-2. Juli 1941 bis 1. Oktober 1941 ................. 728.
-2. Oktober 1941 bis 1. Jänner 1942 ............... 730.
-2. Jänner 1942 bis 1. April 1942 ................. 732.
-2. April 1942 bis 1. Juli 1942 ................... 734.
-2. Juli 1942 bis 1. Oktober 1942 ................. 736.
-(2) Der Kürzungsprozentsatz beträgt abweichend von § 5 Abs. 2 (ab 1. Jänner 2003: § 5b Abs. 2) für Ruhegenüsse,
-- 1. die erstmals im Jahr 2000 gebühren, 0,1667 Prozentpunkte,
-- 2. die erstmals im Jahr 2001 gebühren, 0,1834 Prozentpunkte,
-- 3. die erstmals im Jahr 2002 gebühren, 0,2 Prozentpunkte,
-- 4. die erstmals im Jahr 2003 gebühren, 0,2167 Prozentpunkte,
-- 5. die erstmals im Jahr 2004 gebühren, 0,2333 Prozentpunkte.
+§ 18h. (1) Für Bundestheaterbedienstete, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in § 2b Abs. 1 und Abs. 2 Z 1 und 3 bis 5 angeführten
+- 738. Lebensmonats und an die Stelle des in § 4 Abs. 3 angeführten
+- 65. Lebensjahrs der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+| bis einschließlich 1. Oktober 1940 | 720. |
+| 2. Oktober 1940 bis 1. Jänner 1941 | 722 |
+| 2. Jänner 1941 bis 1. April 1941 | 724. |
+| 2. April 1941 bis 1. Juli 1941 | 726. |
+| 2. Juli 1941 bis 1. Oktober 1941 | 728. |
+| 2. Oktober 1941 bis 1. Jänner 1942 | 730. |
+| 2. Jänner 1942 bis 1. April 1942 | 732. |
+| 2. April 1942 bis 1. Juli 1942 | 734. |
+| 2. Juli 1942 bis 1. Oktober 1942 | 736. |
+| 2. Oktober 1942 bis 1. Jänner 1943 | 738. |
+| 2. Jänner 1943 bis 1. April 1943 | 740. |
+| 2. April 1943 bis 1. Juli 1943 | 742. |
+| 2. Juli 1943 bis 1. Oktober 1943 | 743. |
+| 2. Oktober 1943 bis 1. Jänner 1944 | 744. |
+| 2. Jänner 1944 bis 1. April 1944 | 745. |
+| 2. April 1944 bis 1. Juli 1944 | 746. |
+| 2. Juli 1944 bis 1. Oktober 1944 | 747. |
+| 2. Oktober 1944 bis 1. Jänner 1945 | 748. |
+| 2. Jänner 1945 bis 1. April 1945 | 749. |
+| 2. April 1945 bis 1. Juli 1945 | 750. |
+| 2. Juli 1945 bis 1. Oktober 1945 | 751. |
+| 2. Oktober 1945 bis 1. Jänner 1946 | 752. |
+| 2. Jänner 1946 bis 1. April 1946 | 753. |
+| 2. April 1946 bis 1. Juli 1946 | 754. |
+| 2. Juli 1946 bis 1. Oktober 1946 | 755. |
+| 2. Oktober 1946 bis 1. Jänner 1947 | 756. |
+| 2. Jänner 1947 bis 1. April 1947 | 757. |
+| 2. April 1947 bis 1. Juli 1947 | 758. |
+| 2. Juli 1947 bis 1. Oktober 1947 | 759. |
+| 2. Oktober 1947 bis 1. Jänner 1948 | 760. |
+| 2. Jänner 1948 bis 1. April 1948 | 761. |
+| 2. April 1948 bis 1. Juli 1948 | 762. |
+| 2. Juli 1948 bis 1. Oktober 1948 | 763. |
+| 2. Oktober 1948 bis 1. Jänner 1949 | 764. |
+| 2. Jänner 1949 bis 1. April 1949 | 765. |
+| 2. April 1949 bis 1. Juli 1949 | 766. |
+| 2. Juli 1949 bis 1. Oktober 1949 | 767. |
+| 2. Oktober 1949 bis 1. Jänner 1950 | 768. |
+| 2. Jänner 1950 bis 1. April 1950 | 769. |
+| 2. April 1950 bis 1. Juli 1950 | 770. |
+| 2. Juli 1950 bis 1. Oktober 1950 | 771. |
+| 2. Oktober 1950 bis 1. Jänner 1951 | 772. |
+| 2. Jänner 1951 bis 1. April 1951 | 773. |
+| 2. April 1951 bis 1. Juli 1951 | 774. |
+| 2. Juli 1951 bis 1. Oktober 1951 | 775. |
+| 2. Oktober 1951 bis 1. Jänner 1952 | 776. |
+| 2. Jänner 1952 bis 1. April 1952 | 777. |
+| 2. April 1952 bis 1. Juli 1952 | 778. |
+| 2. Juli 1952 bis 1. Oktober 1952 | 779. |
+| ab 2. Oktober 1952 | 780. |
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
 (3) Bläsern bleibt die Höhe ihrer bis zum 30. September 2000 erworbenen Anwartschaften auf Pensionsversorgung gewahrt.
 (4) Auf Bundestheaterbedienstete, die bis spätestens 30. Juni 2000 einen Antrag nach § 2a Abs. 1 gestellt haben und zu diesem Zeitpunkt bereits ihr 59. Lebensjahr vollendet haben, ist § 2a Abs. 1 in der am 30. September 2000 geltenden Fassung weiterhin anzuwenden.
 
@@ -467,38 +505,6 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 - 2. auf Antrag auf Ruhegenüsse anzuwenden, die erstmals im Zeitraum zwischen 1. Oktober 2000 bis einschließlich 1. Dezember 2001 gebührten.
 Wird im Fall der Z 2 dem Antrag stattgegeben, so ist der Ruhegenuss rückwirkend ab dem Anfall neu zu bemessen und eine sich daraus ergebende Differenz im Rahmen der für Bundesbeamte geltenden Verjährungsbestimmungen nachzuzahlen.
 (3) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten Ruhestandsversetzungsverfahren nach § 2 Abs. 1 oder 2 anzuwenden.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40058668","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
-
-**Neubemessung von Ruhe(Versorgungs)genüssen.**
-§ 19. (1) Die Bestimmungen dieses Bundesgesetzes gelten auch für Personen, die bei Inkrafttreten dieses Bundesgesetzes Ruhe(Versorgungs)genüsse auf Grund der Bundestheaterpensionsverordnung beziehen.
-(2) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits bemessenen Ruhe(Versorgungs)genüsse der Bundestheaterbediensteten und ihrer Hinterbliebenen sind nach den Bestimmungen dieses Bundesgesetzes neu zu bemessen. Ist der neubemessene Ruhe(Versorgungs)genuß niedriger als der bisherige Ruhe(Versorgungs)genuß, so erhält der Empfänger des Ruhe(Versorgungs)genusses eine nach Maßgabe der Erlangung höherer Ruhe(Versorgungs)genüsse einziehbare Ergänzungszulage im Unterschiedsbetrag zwischen den beiden Ruhe(Versorgungs)genüssen.
-(3) War ein Bundestheaterbediensteter mit Einzelvertrag verpflichtet, so ist bei der Neufestsetzung der Ruhegenußermittlungsgrundlage (§ 5) der letzte Dienstgrundbezug um 550 v. H., wenn jedoch der letzte Dienstgrundbezug 830 S überstiegen hat, um 500 v. H., im letzten Fall aber mindestens auf den Betrag von 5395 S zu erhöhen. Hiebei wird in den Fällen, in denen der Bundestheaterbedienstete vor dem 1. Mai 1948 aus dem Dienstverhältnis ausgeschieden ist, der letzte Dienstgrundbezug um die Hälfte erhöht. Bei Bundestheaterbediensteten, die in der Zeit vom 1. Mai 1948 bis 30. Juni 1953 in den Ruhestand versetzt wurden, gelten als letzter Dienstgrundbezug 27 v. H. des Dienstbezuges, auf den der Bundestheaterbedienstete bei Verbleiben im Dienststande am 30. Juni 1953 Anspruch gehabt hätte.
-(4) Die Ruhegenüsse von Bundestheaterbediensteten, die vor dem Inkrafttreten dieses Bundesgesetzes mit Anwartschaft auf Ruhegenuß aus dem Dienstverhältnis ausgeschieden sind, und die Versorgungsgenüsse ihrer Hinterbliebenen sind nach den Bestimmungen dieses Bundesgesetzes zu bemessen. Hiebei findet Abs. 3 Anwendung.
-(5) Bei der Bemessung von Ruhegenüssen für Bundestheaterbedienstete auf deren Dienstverhältnis die Bundestheaterpensionsverordnung bis zum Wirksamkeitsbeginn dieses Bundesgesetzes Anwendung fand, sowie bei der Bemessung der Versorgungsgenüsse für deren Hinterbliebene gelten auch weiterhin für die in den Bundestheatern bis zum Anfall des Ruhe(Versorgungs)genusses zurückgelegten Dienstzeiten und die gemäß § 11 im Zusammenhalt mit § 12 des Beamten-Überleitungsgesetzes angerechneten Zeiträume die Bestimmungen des § 2 Abs. 1 der Bundestheaterpensionsverordnung, sofern es sich dabei nicht um Dienstzeiten handelt, die als nicht vollbeschäftigter Angestellter, als Tagesaushelfer oder als sonstiger Aushilfsangestellter zurückgelegt wurden. Das gleiche gilt für Ruhe(Versorgungs)genüsse, die bei Wirksamkeitsbeginn dieses Bundesgesetzes auf Grund der Bestimmungen der Bundestheaterpensionsverordnung bezogen wurden oder auf die nach den Bestimmungen der Bundestheaterpensionsverordnung eine Anwartschaft gewahrt blieb.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR40115938","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
-
-**Vertragsbedienstete im Sinne des Vertragsbedienstetengesetzes 1948.**
-§ 20. (1) Bedienstete, auf deren Dienstverhältnis die Bestimmungen des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, Anwendung finden und die in den Bundestheatern verwendet werden oder wurden, sowie ihre Hinterbliebenen haben dann einen Anspruch auf Ruhe(Versorgungs)genuß nach diesem Bundesgesetz, wenn sie im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nach den Bestimmungen der Bundestheaterpensionsverordnung Ruhe(Versorgungs)genüsse beziehen oder Pensionsbeiträge entrichten.
-(2) Für das Ausmaß der Pensionsbeiträge der im Abs. 1 bezeichneten Bundestheaterbediensteten gelten die Bestimmungen des § 10.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40058776","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
-
-**Pensionsbeitrag in Sonderfällen.**
-§ 21. (1) Für die Anwendung der Bestimmung des § 7 Abs. 3 auf Dienstzeiten, die vor dem Beginn der Spielzeit, in welcher dieses Bundesgesetz in Kraft getreten ist, zurückgelegt wurden, bildet die Entrichtung des Pensionsbeitrages für volle zwölf Monate keine Voraussetzung.
-(2) Bundestheaterbedienstete, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes gemäß § 44 Abs. 2 der Bundestheaterpensionsverordnung Pensionsbeiträge nicht mehr zu entrichten hatten, bleiben auch weiterhin von der Entrichtung der Pensionsbeiträge befreit.
-
-## § 21a
-<!-- {"label":"§ 21a","id":"NOR40058671","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
-
-Pensionsbemessung in Sonderfällen
-§ 21a. (1) Auf Ballett- und Chormitglieder, die nach dem Inkrafttreten des jeweiligen Kollektivvertrages der Österreichischen Bundestheater, aber vor dem 1. Jänner 1993 mit Anspruch auf eine Pension nach diesem Bundesgesetz für sich oder für einen Hinterbliebenen aus dem Dienststand ausscheiden, ist bis zum 31. Jänner 1993 § 11 in der bis zum 31. August 1990 geltenden Fassung weiterhin anzuwenden.
-(2) Für die Zeit vom 1. Februar 1993 bis zum 31. Dezember 2002 ist § 11 in der jeweils geltenden Fassung anzuwenden, wobei dann von jener Ermittlungsgrundlage auszugehen ist, die sich auf Grund des Abs. 1 am 1. Jänner 1993 ergeben hat.
-(3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40048594","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
