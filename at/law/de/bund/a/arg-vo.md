@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40040998","since":"2003-05-21","amended_by":"BGBl. II Nr. 247/2003"} -->
+<!-- {"label":"Anl. 1","id":"NOR40042658","since":"2003-08-01","amended_by":"BGBl. II Nr. 353/2003"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -168,8 +168,8 @@ Die Fertigung von integrierten Schaltungen, soweit diese aus technologischen Gr�
 Das Elektronenstrahlschweißen von Bimetallbändern im Durchzugsverfahren, sofern für die Einhaltung der optimalen Nahtausführung und Konstanz der Schweißparameter die Beibehaltung einer für die gesamte Einheit konstanten Betriebstemperatur erforderlich ist.
 - 17. Herstellung von Farbbildröhren
 Die Bedienung von Glühöfen zur Maskenkonditionierung und oxydierenden Behandlung der Metallteile, Pressen der konditionierten Masken, die Bedienung von synchrongeschalteten Bearbeitungsmaschinen zum Aufbringen der Leuchtstoffe, der Aluminiumschicht, zum Verschmelzen von Glasschirm und Glaskonus, des Elektronenstrahlsystems mit dem Glaskörper und zum Evakuieren und Verschließen des Glaskörpers.
-- 18. Herstellung keramischer Vielschichtbauelemente
-Die Fertigung von keramischen Vielschichtbauelementen, soweit dazu thermische Prozesse notwendig sind, sowie die Durchführung von Messungen an solchen Bauteilen.
+- 18. Herstellung keramischer Vielschichtbauelemente und von Elektrokeramik-Bauelementen.
+Die Fertigung von keramischen Vielschichtbauelementen und von Elektrokeramik-Bauelementen, soweit dazu thermische Prozesse notwendig sind, sowie die Durchführung von Messungen an solchen Bauteilen.
 - 19. Herstellung von Leiterplatten in Feinstleitertechnologie
 Das Bohren der Leiterplatten, das galvanische Aufbringen von Kupfer und die Strukturierung der Leiterplatten mittels Fotoprozeß.
 - 20. Herstellung von Aluminium-Getränkedosen
@@ -703,10 +703,8 @@ Fotografieren und Ausarbeiten der Aufnahmen bei Veranstaltungen und Ereignissen,
 - 5. Berufsdetektive, Bewachungsgewerbe
 Alle Tätigkeiten, die zur Erfüllung der Aufträge (Beobachtung und Bewachung) notwendig sind und außerhalb der Wochenend- und Feiertagsruhe nicht durchgeführt werden können.
 - 6. Friseure
-  - a) An Samstagen bis 15 Uhr, zusätzlich eine Stunde Abschluß- und Reinigungsarbeiten,
-überdies an höchstens acht Samstagen pro Jahr bis 18 Uhr, einschließlich der Abschluß- und Reinigungsarbeiten;
-  - b) in Badeanstalten an Samstagen während der Öffnungszeiten bis längstens 20 Uhr; in Hallenbädern an Sonn- und Feiertagen von 8 bis 13 Uhr jeweils einschließlich der Abschluß- und Reinigungsarbeiten;
-  - c) auf Flugplätzen mit internationalem Linienverkehr und auf folgenden Bahnhöfen:
+  - a) in Badeanstalten an Samstagen während der Öffnungszeiten bis längstens 20 Uhr; in Hallenbädern an Sonn- und Feiertagen von 8 bis 13 Uhr jeweils einschließlich der Abschluß- und Reinigungsarbeiten;
+  - b) auf Flugplätzen mit internationalem Linienverkehr und auf folgenden Bahnhöfen:
 Villach,
 Klagenfurt,
 Graz,
