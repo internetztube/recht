@@ -283,7 +283,7 @@ festzusetzen.
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR12102456","since":"1986-07-01","amended_by":"BGBl. Nr. 387/1986"} -->
 
-§ 15a. (1) Für Zeiträume, in denen die Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist, gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Nebengebühren der im § 15 Abs. 1 Z 1 und 3 bis 6 angeführten Art. Laufende pauschalierte Nebengebühren dieser Art erlöschen abweichend vom § 15 Abs. 6 mit dem Wirksamwerden der Herabsetzung der Wochendienstzeit.
+§ 15a. (1) Für Zeiträume, in denen die Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist, gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Nebengebühren der im § 15 Abs. 1 Z 1 und 3 bis 5 angeführten Art. Laufende pauschalierte Nebengebühren dieser Art erlöschen abweichend vom § 15 Abs. 6 mit dem Wirksamwerden der Herabsetzung der Wochendienstzeit.
 (2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei sinngemäßer Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Wochendienstzeit herabgesetzt worden ist.
 
 ## § 16
@@ -1085,8 +1085,8 @@ Ge- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
 halts- --------------------------------------------------------------
 stufe Schilling
 ---------------------------------------------------------------------
-1 10 319 11 513 12 371 12 836 12 706 13 697 - 15 603
-2 10 523 11 763 12 573 13 047 13 136 14 153 15 686 16 377
+1 10 319 11 513 12 371 12 836 12 706 13 697 - 17 153
+2 10 523 11 763 12 573 13 047 13 136 14 153 15 686 17 153
 3 10 724 12 010 12 773 13 257 13 564 14 611 16 280 17 153
 4 10 927 12 259 12 983 13 468 13 997 15 068 16 870 18 735
 5 11 130 12 517 13 193 13 677 14 424 15 524 17 725 20 316
@@ -1708,24 +1708,30 @@ Dienstzulage
 (2) Richtverwendungen im Sinne des Abs. 1 sind:
 - 1. im Gendarmeriedienst
 Kommandant eines Gendarmeriepostens,
-Sachbearbeiter, wenn er auch unmittelbarer Vertreter des Kommandanten eines Gendarmeriepostens mit einem Personalstand von mindestens 7 Beamten ist, Sachbearbeiter, wenn er auch zweiter Vertreter des Kommandanten eines Gendarmeriepostens mit einem Personalstand von mindestens 16 Beamten ist, Sachbearbeiter, wenn er auch dritter Vertreter des Kommandanten eines Gendarmeriepostens mit einem Personalstand von mindestens 25 Beamten ist, Gruppenkommandant bei einer Kriminal- oder Verkehrsabteilung oder deren Außenstelle, Sachbearbeiter in einer Bereichsabteilung,
+Sachbearbeiter, wenn er auch unmittelbarer Vertreter des Kommandanten eines Gendarmeriepostens mit einem Personalstand von mindestens vier Beamten ist,
+Sachbearbeiter, wenn er auch zweiter Vertreter des Kommandanten eines Gendarmeriepostens mit einem Personalstand von mindestens 16 Beamten ist,
+Sachbearbeiter, wenn er auch dritter Vertreter des Kommandanten eines Gendarmeriepostens mit einem Personalstand von mindestens 22 Beamten ist,
+Sachbearbeiter bei einer Kriminal- oder Verkehrsabteilung,
 - 2. im Sicherheitswachdienst
-Wachkommandant in einem durchlaufend besetzen Wachzimmer mit einem Personalstand von mindestens 24 Beamten, erster Wachkommandant (Vollgruppenkommandant) in einem Wachzimmer mit einem Personalstand von mindestens 18 Beamten,
-Kommandant einer Wacheeinheit (mit Ausnahme eines Wachzimmers),
+Wachkommandant in einem durchlaufend besetzten Wachzimmer mit einem Personalstand von mindestens 18 Beamten, Kommandant einer Verkehrsabteilung,
 Fahrdienstleiter bei der Bundespolizeidirektion Wien in der Marokkaner Kaserne,
-Leiter der Diensthundestation bei der Bundespolizeidirektion Graz oder Linz,
+Stellvertreter des Dienstführenden der Polizeidiensthundegruppe Linz,
+Vertreter des Leiters der Fernmeldewerkstätte bei der Bundespolizeidirektion Graz,
 - 3. im Kriminaldienst
-Leiter einer kriminalpolizeilichen Einheit, (stellvertretender) Gruppenführer,
-Sachbearbeiter oder Referent,
+Leiter einer kriminalpolizeilichen Einheit,
+Sachbearbeiter im staatspolizeilichen Büro oder in einem Bezirkspolizeikommissariat der Bundespolizeidirektion Wien, Gruppenführer-Stellvertreter im Büro für Erkennung, Kriminaltechnik, Fahndung,
 - 4. im Justizwachdienst
 Justizwachkommandant,
-unmittelbarer Stellvertreter des Justizwachkommandanten bei der Außenstelle Asten oder Lankowitz,
-zweiter Stellvertreter des Justizwachkommandanten beim landesgerichtlichen Gefangenenhaus Innsbruck, dritter Stellvertreter des Justizwachkommandanten bei der Strafvollzugsanstalt Stein, Abteilungskommandant der Abteilung Strafvollzug im kreisgerichtlichen Gefangenenhaus Korneuburg oder Steyr, Stellvertreter des Abteilungskommandanten der Abteilung "Wachzimmer" im landesgerichtlichen Gefangenenhaus I Wien oder in der Strafvollzugsanstalt Stein, Sachbearbeiter im Strafvollzug beim landesgerichtlichen Gefangenenhaus Klagenfurt oder Salzburg,
-Leiter der Schuhmacherwerkstätte oder des Buchbindereibetriebes beim landesgerichtlichen Gefangenenhaus I Wien oder bei der Strafvollzugsanstalt Stein,
+Stellvertreter des Justizwachkommandanten bei der Außenstelle Asten oder Lankowitz,
+zweiter Stellvertreter des Justizwachkommandanten beim landesgerichtlichen Gefangenenhaus Innsbruck,
+zweiter Stellvertreter des Justizwachkommandanten und Lehrer an der Justizwachschule,
+Abteilungskommandant der Abteilung Strafvollzug im kreisgerichtlichen Gefangenenhaus Korneuburg oder Steyr, Sachbearbeiter im Strafvollzug beim landesgerichtlichen Gefangenenhaus Salzburg oder Klagenfurt,
+Sachbearbeiter für Bauaufsicht beim landesgerichtlichen Gefangenenhaus Graz oder bei der Justizanstalt Sonnberg, Leiter des Bäckereibetriebes oder der Schuhmacherwerkstätte bei der Strafvollzugsanstalt Stein,
+Leiter des Buchbindereibetriebes beim landesgerichtlichen Gefangenenhaus I Wien,
 - 5. im Zollwachdienst
 Leiter einer Zollwachabteilung,
-unmittelbarer Stellvertreter des Leiters einer Zollwachabteilung mit einem Personalstand von mindestens 7 Beamten,
-zweiter Stellvertreter des Leiters einer Zollwachabteilung mit einem Personalstand von mindestens 16 Beamten, Führer einer Abfertigungsgruppe (nicht jedoch einer Abfertigungs-Nebengruppe).
+Stellvertreter des Leiters einer Zollwachabteilung mit einem Personalstand von mindestens sieben Beamten,
+zweiter Stellvertreter des Leiters einer Zollwachabteilung mit einem Personalstand von mindestens 16 Beamten, Führer einer Abfertigungsgruppe bei einem Zollamt, Ausbildner in der Diensthundeabteilung Graßnitzberg, Rechnungsleger in selbständigen Zollkassen, Erhebungsbeamter im Zollfahndungsdienst bei einem Hauptzollamt.
 (3) Den im Abs. 2 angeführten Richtverwendungen sind jene Verwendungen der Verwendungsgruppe W 2 gleichzuhalten, denen zumindest gleiche dienstliche Bedeutung zukommt und bei denen die mit der Ausübung verbundene Verantwortung zumindest jenes Maß an Verantwortung erreicht, das für die Ausübung einer im Abs. 2 angeführten Richtverwendung erforderlich ist.
 (4) Die im Abs. 1 angeführte Dienstzulage ist auch dann der Bemessung des Ruhegenusses zugrundelegen, wenn sie der Beamte bis zum Beginn einer Dienstunfähigkeit bezogen hat, die für seine Versetzung in den Ruhestand maßgebend war.
 
