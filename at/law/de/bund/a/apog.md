@@ -24,28 +24,28 @@ language_status: "official"
 Die für den allgemeinen Verkehr bestimmten Apotheken (öffentliche Apotheken) sind entweder konzessionierte oder Realapotheken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12128908","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+<!-- {"label":"§ 2","id":"NOR40049835","since":"2002-06-01","amended_by":"BGBl. I Nr. 5/2004"} -->
 
 **Verbot der Kumulierung.**
-§ 2. (1) Von der Erteilung der Konzession zum Betrieb einer öffentlichen Apotheke im Sinne dieses Bundesgesetzes ist ausgeschlossen, wer bereits Inhaber einer Konzession zum Betrieb einer Apotheke im Sinne dieses Bundesgesetzes oder einer Berechtigung zum Betrieb einer Apotheke in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) ist.
-(2) Inhaber einer Konzession zum Betrieb einer Apotheke im Sinne dieses Bundesgesetzes oder einer Berechtigung zum Betrieb einer Apotheke in einer anderen Vertragspartei des EWR-Abkommens, Pächter oder Leiter solcher Apotheken dürfen keine andere öffentliche Apotheke im Sinne dieses Bundesgesetzes pachten oder leiten.
+§ 2. (1) Von der Erteilung der Konzession zum Betrieb einer öffentlichen Apotheke im Sinne dieses Bundesgesetzes ist ausgeschlossen, wer bereits Inhaber einer Konzession zum Betrieb einer Apotheke im Sinne dieses Bundesgesetzes oder einer Berechtigung zum Betrieb einer Apotheke in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) oder in der Schweiz ist.
+(2) Inhaber einer Konzession zum Betrieb einer Apotheke im Sinne dieses Bundesgesetzes oder einer Berechtigung zum Betrieb einer Apotheke in einer anderen Vertragspartei des EWR-Abkommens oder in der Schweiz, Pächter oder Leiter solcher Apotheken dürfen keine andere öffentliche Apotheke im Sinne dieses Bundesgesetzes pachten oder leiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12128909","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+<!-- {"label":"§ 3","id":"NOR40049836","since":"2002-06-01","amended_by":"BGBl. I Nr. 5/2004"} -->
 
 § 3.
 Persönliche Eignung
 (1) Zur Erlangung der Berechtigung zum selbständigen Betrieb einer öffentlichen Apotheke im Sinne dieses Bundesgesetzes ist erforderlich:
-- 1. die österreichische Staatsbürgerschaft oder die Staatsbürgerschaft einer anderen Vertragspartei des EWR-Abkommens, sofern Abs. 4 nichts anderes bestimmt.
-- 2. die Vertretungsberechtigung, die durch das österreichische staatliche Apothekerdiplom im Sinne des § 3a oder ein anderes Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis im Sinne der im Anhang VII des EWR-Abkommens enthaltenen Richtlinie 85/433/EWG des Rates, geändert durch die Richtlinien 85/584/EWG und 90/658/EWG des Rates, nachgewiesen wird,
-- 3. die Leitungsberechtigung auf Grund einer nach Erfüllung des Erfordernisses gemäß Z 2 zurückgelegten fachlichen Tätigkeit der in Abs. 2 bezeichneten Art und Dauer,
+- 1. die österreichische Staatsbürgerschaft oder die Staatsbürgerschaft einer anderen Vertragspartei des EWR-Abkommens oder die Staatsbürgerschaft der Schweizerischen Eidgenossenschaft, sofern Abs. 4 nicht anderes bestimmt,
+- 2. die Vertretungsberechtigung, die durch das österreichische staatliche Apothekerdiplom im Sinne des § 3 a oder ein anderes Diplom, Prüfungszeugnis oder sonstigen Befähigungsnachweis im Sinne der im Anhang VII des EWR-Abkommens enthaltenen Richtlinie 85/433/EWG des Rates, geändert durch die Richtlinien 85/584/EWG und 90/658/EWG des Rates, nachgewiesen wird,
+- 3. die Leitungsberechtigung auf Grund einer nach Erfüllung des Erfordernisses gemäß Z 2 bezeichneten Art und Dauer,
 - 4. die volle Geschäftsfähigkeit,
 - 5. die Verläßlichkeit mit Beziehung auf den Betrieb einer Apotheke,
 - 6. die körperliche und gesundheitliche Eignung, die durch ein amtsärztliches Zeugnis nachzuweisen ist und
 - 7. ausgezeichnete Kenntnisse der deutschen Sprache.
-(2) Fachliche Tätigkeit im Sinne des Abs. 1 Z 3 ist eine fünfjährige pharmazeutische Tätigkeit in einer öffentlichen Apotheke oder Anstaltsapotheke in einer Vertragspartei des EWR-Abkommens.
+(2) Fachliche Tätigkeit im Sinne des Abs. 1 Z 3 ist eine fünfjährige pharmazeutische Tätigkeit in einer öffentlichen Apotheke oder Anstaltsapotheke in einer Vertragspartei des EWR-Abkommens oder in der Schweiz.
 (3) Der Berechnung der Dauer der fachlichen Tätigkeit im Sinne des Abs. 1 Z 3 ist eine im Volldienst tatsächlich zurückgelegte Dienstverwendung zu Grunde zu legen. Im Teildienst zurückgelegte Zeiten sind nur mit ihrem verhältnismäßigen Anteil anzurechnen.
-(4) Dem Antragsteller, der nicht österreichischer Staatsbürger, sondern Staatsbürger einer anderen Vertragspartei des EWR-Abkommens ist, ist die Berechtigung nur zu erteilen, wenn sie für eine Apotheke beantragt wird, die seit mindestens drei Jahren betrieben wird.
+(4) Dem Antragsteller, der nicht österreichischer Staatsbürger, sondern Staatsbürger einer anderen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft ist, ist die Berechtigung nur zu erteilen, wenn sie für eine Apotheke beantragt wird, die seit mindestens drei Jahren betrieben wird.
 (5) Als Nachweis gemäß Abs. 1 Z 2 gilt für Personen im Sinne des § 3a Abs. 3 auch der Nachweis der Ausbildung im Sinne des § 3a Abs. 3.
 (6) Von der Erlangung der Berechtigung zum selbständigen Betrieb einer öffentlichen Apotheke im Sinne dieses Bundesgesetzes ist ausgeschlossen, wer länger als drei Jahre in keiner öffentlichen Apotheke oder Anstaltsapotheke tätig war und nicht seit wenigstens sechs Monaten eine solche Tätigkeit wieder ausübt.
 (7) Von der Erlangung der Berechtigung zum Betrieb einer neu zu errichtenden öffentlichen Apotheke ist ausgeschlossen, wer im Besitz einer konzessionierten Apotheke ist oder war, wenn nach Zurücklegung der Konzession nicht fünf Jahre vergangen sind. Dies gilt nicht, wenn ein Konzessionsinhaber, weil der Bedarf an seiner öffentlichen Apotheke nach behördlicher Feststellung nicht mehr gegeben ist, um die Konzession zum Betrieb einer neu zu errichtenden öffentlichen Apotheke oder um Bewilligung zur Verlegung der öffentlichen Apotheke an einen neuen Standort gemäß § 14 Abs. 2 ansucht.
