@@ -17,6 +17,22 @@ language_status: "official"
 
 § 2. Die von Notaren aufgenommenen Notariatsurkunden (Notariatsacte, Notariatsprotokolle und notarielle Beurkundungen), sowie die nach diesem Gesetze ertheilten Ausfertigungen sind, wenn bei der Aufnahme und Ausfertigung alle als wesentlich vorgeschriebenen Förmlichkeiten beobachtet worden sind, öffentliche Urkunden.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR40015664","since":"1963-01-01","amended_by":"BGBl. Nr. 139/1962"} -->
+
+§ 15. Die Angelobung ist vor dem Oberlandesgerichtspräsidenten oder vor dem von ihm beauftragten Präsidenten des Gerichtshofes erster Instanz nach folgender Gelöbnisformel zu leisten:
+„Ich gelobe bei meiner Ehre und bei meinem Gewissen, der Republik Österreich treu zu sein, die Gesetze und alle anderen Vorschriften unverbrüchlich zu beachten und meine Pflichten als öffentlicher Notar gewissenhaft zu erfüllen.“
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40015665","since":"1963-01-01","amended_by":"BGBl. Nr. 139/1962"} -->
+
+§ 16. Nach der Angelobung hat der Oberlandesgerichtspräsident ein Dekret auszufertigen, in dem die Angelobung des Notars und dessen Ermächtigung zum Antritt seines Amtes beurkundet wird. Der Tag der Angelobung ist vom Oberlandesgerichtspräsidenten im Amtsblatt zur “Wiener Zeitung” kundzumachen und der Notariatskammer sowie den unterstellten Gerichtshöfen erster Instanz unter Anschluß je eines Siegelabdruckes und der Unterschrift des Notars mitzuteilen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40015669","since":"1963-01-01","amended_by":"BGBl. Nr. 139/1962"} -->
+
+§ 20. Jeder Notar, der sein Amt zurückgelegt (§ 19 Abs. 1 lit. a) oder nach Versetzung seine Kanzlei an seinem neuen Amtssitz nicht rechtzeitig eröffnet hat (§ 18), hat sein bisheriges Amt noch so lange fortzusetzen, bis ihm der Bescheid des Bundesministeriums für Justiz über seine Enthebung zugestellt worden ist. Wird aber der Notar bei Zurücklegung des Amtes mit einem nach der Zustellung des Enthebungsbescheides gelegenen Zeitpunkt enthoben, so hat er sein bisheriges Amt bis zu diesem Zeitpunkt fortzusetzen.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40015685","since":"1871-09-14"} -->
 
@@ -96,6 +112,11 @@ Papieren.
 <!-- {"label":"§ 94","id":"NOR40015748","since":"1871-09-14"} -->
 
 §. 94. Ueber die Zustimmung der Betheiligten zur Hinausgabe einer wiederholten Ausfertigung ist ein Notariatsact aufzunehmen. In diesem, sowie in den anderen Fällen des zweiten Absatzes des §. 93, muß in der Beglaubigungsclausel der Grund, aus welchem eine wiederholte Ausfertigung ertheilt wird, ausdrücklich angeführt und zugleich angemerkt werden, ob dieselbe ein Duplicat, ein Triplicat oder eine weitere wiederholte Ausfertigung sei.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR40015754","since":"1963-01-01","amended_by":"BGBl. Nr. 139/1962"} -->
+
+§ 100. Eine Ausfertigung, die den Vorschriften des § 99 nicht entspricht, hat nicht die Kraft einer öffentlichen Urkunde.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40015792","since":"1921-07-17","amended_by":"BGBl. Nr. 375/1921"} -->
