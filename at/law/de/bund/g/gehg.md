@@ -4173,7 +4173,7 @@ VI bis IX 167,7
 ## § 121
 <!-- {"label":"§ 121","id":"NOR40034654","since":"2005-04-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
-Verwendungszulage
+**Verwendungszulage**
 § 121. (1) Dem Beamten der Allgemeinen Verwaltung und dem Beamten in handwerklicher Verwendung gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd
 - 1. in erheblichem Ausmaß Dienste verrichtet, die einer höheren Verwendungsgruppe zuzuordnen sind,
 - 2. einen Dienst verrichtet, der regelmäßig nur von Beamten einer höheren Dienstklasse erwartet werden kann, oder
@@ -4195,9 +4195,7 @@ so sind die Bemessungsvorschriften des ersten und zweiten Satzes ab dem Tag der 
 (5) Durch die Verwendungszulage nach Abs. 1 Z 3 gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten.
 (6) Die Verwendungszulage ist neu zu bemessen, wenn der Beamte befördert, überstellt oder auf einen anderen Arbeitsplatz versetzt wird.
 (7) Hat ein Beamter in einem Dienstbereich, bei dem es gemäß § 41 BDG 1979 nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, während der letzten zwölf Jahre vor seinem Übertritt oder seiner Versetzung in den Ruhestand während insgesamt 96 Monaten hindurch Anspruch auf eine Verwendungszulage nach Abs. 1 Z 3 gehabt und ist dieser Anspruch vor seinem Übertritt oder seiner Versetzung in den Ruhestand weggefallen, so ist diese Zulage nach den der letzten Bemessung zugrundeliegenden Kriterien (Anzahl der Vorrückungsbeträge oder Hundertsätze des Gehaltes der Gehaltsstufe 2 der Dienstklasse V) ruhegenußfähig.
-(8) § 113e Abs. 1 bis 3 ist auch auf die Verwendungszulage nach Abs. 1 Z 3 anzuwenden. Abweichend vom § 113e Abs. 2 Z 1 endet der Anspruch auf Fortbezug der Verwendungszulage vorzeitig, wenn der Beamte
-- 1. dauernd mit einem Arbeitsplatz betraut wird, für den eine gleich hohe oder höhere Verwendungszulage nach Abs. 1 Z 3 gebührt, oder
-- 2. in eine andere Besoldungs- oder Verwendungsgruppe überstellt oder übergeleitet wird.
+(8) (Anm.: Tritt mit Ablauf des 31. 3. 2005 außer Kraft.)
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR40047628","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
