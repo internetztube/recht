@@ -195,6 +195,60 @@ Forschungsförderungsfonds für die gewerbliche Wirtschaft
 
 § 16. Das Präsidium hat sich bei Besorgung aller Geschäfte eines Sekretariates zu bedienen, das nach den Weisungen des Präsidenten tätig wird.
 
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40043984","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+Abschnitt IIIa
+Finanzierung von Forschung, Entwicklung und Umstellungen
+Mittel und Vorhaben
+§ 16a. (1) Zur Förderung von Forschung, Entwicklung und Umstellungen, insbesondere im Rahmen von strategischen Technologieprogrammen, stellt der Bund zusätzliche Mittel nach Maßgabe des jährlichen Bundesfinanzgesetzes für nachstehend genannte Vorhaben bereit:
+- 1. industriell-gewerbliche Forschungs- und Entwicklungstätigkeiten;
+- 2. Umsetzung von Forschungs- und Entwicklungsergebnissen in neue und verbesserte Produkte, Leistungen und Verfahren;
+- 3. immaterielle Investitionen, insbesondere in Hinblick auf Innovations- und Qualitätsmanagement;
+- 4. Technologietransfer- und Umsetzungstätigkeiten und damit verbundene infrastrukturelle Maßnahmen;
+- 5. Investitionen zur Anwendung internationaler Spitzentechnologie in Österreich;
+- 6. Beteiligungen an oder Gründungen von Unternehmen, die förderbare Vorhaben gemäß Z 1 bis 5 durchführen sowie
+- 7. Durchführung von FE-Programmen.
+(2) Die per 30. Juni 2003 vorhandenen Rücklagen des Innovations- und Technologiefonds stehen auch weiterhin für Zwecke der Forschungs- und Technologieförderung zur Verfügung.
+
+## § 16b
+<!-- {"label":"§ 16b","id":"NOR40043985","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+Abwicklung der Förderungen
+§ 16b. (1) Zur Abwicklung der Förderungen gemäß § 16a sind vom Bundesminister für Verkehr, Innovation und Technologie der Forschungsförderungsfonds für die gewerbliche Wirtschaft oder andere geeignete Institutionen heranzuziehen.
+(2) In den Beauftragungsverträgen ist jedenfalls Folgendes vorzusehen:
+- 1. Die Auftragnehmer haben bei der Erfüllung ihrer Aufgaben im Sinne dieses Gesetzes im Namen und für Rechnung des Bundes aufzutreten.
+- 2. Die Auftragnehmer haben die ihnen zur Verfügung gestellten Mittel gesondert von ihrem übrigen Vermögen zu verwalten.
+- 3. Die Auftragnehmer haben über die Verwendung der zur Verfügung gestellten Mittel mindestens einmal jährlich eine Abrechnung zu legen sowie einen Bericht zu erstatten.
+- 4. Dem Bund bleibt die jederzeitige Überprüfung der Gebarung mit diesen Mitteln vorbehalten.
+- 5. Die Auftragnehmer haben im Falle der Verwendung der Mittel zur Gewährung von Förderungsdarlehen die Rückflüsse (Verzinsung und Tilgung) vierteljährlich an den Bund abzuführen. Das Gleiche gilt für Rückflüsse auf Grund der Rückerstattung von Förderungsmitteln sowie der Begleichung allfälliger Nebenansprüche (Stundungs- und Verzugszinsen und dergleichen).
+
+## § 16c
+<!-- {"label":"§ 16c","id":"NOR40043986","since":"2003-07-01"} -->
+
+Formen der Finanzierung
+§ 16c. Als Formen der Finanzierung kommen insbesondere in Betracht:
+- 1. zins- oder amortisationsbegünstigte Darlehen oder
+- 2. Annuitäten-, Zinsen- oder Kreditzuschüsse oder
+- 3. sonstige Geldzuwendungen oder
+- 4. Forschungs- und Entwicklungsaufträge gemäß § 6 Abs. 1 Z 12 des Bundesvergabegesetzes 2002, BGBl. I Nr. 99/2002.
+
+## § 16d
+<!-- {"label":"§ 16d","id":"NOR40043987","since":"2003-07-01"} -->
+
+Förderungsnehmer
+§ 16d. Mittel für die im § 16a genannten Vorhaben können gewährt werden an:
+- 1. Industrie-, Gewerbe- und Dienstleistungsunternehmen oder
+- 2. physische oder juristische Personen, die im Begriff sind, ein Unternehmen gemäß Z 1 zu gründen oder
+- 3. österreichische sowie internationale Universitäts- und Forschungseinrichtungen, sofern die gewährten Mittel im Rahmen von strategischen Technologieprogrammen verwendet werden, oder
+- 4. Einrichtungen des Technologietransfers.
+
+## § 16e
+<!-- {"label":"§ 16e","id":"NOR40043988","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+Förderungsrichtlinien
+§ 16e. Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen Förderungsrichtlinien zu erlassen. Die auf Grund des Innovations- und Technologiefondsgesetzes (ITFG), BGBl. Nr. 603/1987, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2002, erlassenen Richtlinien treten, sofern in der jeweiligen Richtlinie keine besondere Befristung vorgesehen ist, spätestens mit 31. Dezember 2005 außer Kraft.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40009386","since":"2000-07-12","amended_by":"BGBl. I Nr. 48/2000"} -->
 
