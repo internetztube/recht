@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Heilvorkommen- und Kurortegesetz 1963
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010527","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 1","id":"LBG40010528","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -28,17 +28,20 @@ language_status: "official"
 (4) Unter Heilpeloiden (Heilmoorschlamm oder -schlick) im Sinne dieses Gesetzes sind durch geologische oder geologisch-biologische Vorgänge entstandene Peloide zu verstehen, die in feinkörnigem Zustand mit Wasser vermischt und erwärmt, bei Bädern, Packungen oder sonstiger Anwendung auf Grund besonderer Eigenschaften ohne weiteren Zusatz eine wissenschaftlich anerkannte Heilwirkung ausüben oder erwarten lassen.
 (5) Unter Heilfaktoren im Sinne dieses Gesetzes sind natürliche Faktoren ortsbedingter Art, wie Klima, Lage, Höhe und dergleichen zu verstehen, die eine wissenschaftlich anerkannte Heilwirkung ausüben oder erwarten lassen.
 (6) Unter Kurorten im Sinne dieses Gesetzes sind Gebiete zu verstehen, in denen behördlich anerkannte Heilvorkommen ortsgebunden genützt werden und in denen die hiefür erforderlichen Kureinrichtungen vorhanden sind.
-(7) Unter Kuranstalten und Kureinrichtungen im Sinne dieses Gesetzes sind Einrichtungen zu verstehen, die der stationären oder ambulanten Anwendung jener medizinischen Behandlungsarten dienen, die sich aus dem ortsgebundenen Heilvorkommen oder dessen Produkten ergeben. Eine Kuranstalt in diesem Sinne liegt vor, wenn eine solche Einrichtung nach Art und Umfang, im Interesse der Kurgäste die Regelung des inneren Betriebes durch eine Anstaltsordnung (§ 33) erfordert.
+(7) Unter Kuranstalten und Kureinrichtungen im Sinne dieses Gesetzes sind Einrichtungen zu verstehen, die der stationären oder ambulanten Anwendung jener medizinischen Behandlungsarten dienen, die sich aus dem ortsgebundenen Heilvorkommen oder dessen Produkten ergeben.
+(8) Neben den im Abs. 7 genannten Behandlungsarten ist auch die Anwendung solcher Zusatztherapien zulässig, die zur Ergänzung der Kurbehandlung nach ärztlicher Anordnung angewendet werden und bei denen nach dem Stand der medizinischen Wissenschaft davon auszugehen ist, daß die ärztliche Aufsicht über den Betrieb ausreicht, um schädliche Wirkungen auf das Leben oder die Gesundheit der behandelten Personen auszuschließen.
+(9) Die Verwendung von Produkten anderer Heilvorkommen im Rahmen von Zusatztherapien ist zulässig, wenn für diese Produkte eine Vertriebsbewilligung vorliegt.
+(10) Die Behandlung in Kuranstalten und Kureinrichtungen im Rahmen von Zusatztherapien hat nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft zu erfolgen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40010530","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 2","id":"LBG40010531","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
 
 **§ 2**
 **Anerkennung als Heilvorkommen**
 (1) Heilvorkommen, ausgenommen Heilfaktoren (§ 1 Abs. 2 lit. c), bedürfen einer Anerkennung durch die Landesregierung. Die Anerkennung ist im Landesamtsblatt für das Burgenland kundzumachen.
 (2) Die Landesregierung hat die Anerkennung eines Heilvorkommens (Abs. 1) mit Bescheid auszusprechen, wenn hiefür die nach diesem Gesetz geforderten Voraussetzungen gegeben sind. Im Anerkennungsbescheid sind die zur Sicherstellung der Einhaltung der gesetzlichen Bestimmungen nach den Erkenntnissen der balneologischen Wissenschaft erforderlichen Bedingungen und Auflagen vorzuschreiben.
 (3) Die Anerkennung erfolgt auf Antrag, den nur der Eigentümer des Vorkommens zu stellen berechtigt ist. Der Antragsteller hat die in den §§ 3, 4 und 5 geforderten Voraussetzungen durch eine Vollanalyse (im Sinne des Anhanges III, IV oder VI) und ein schriftliches Gutachten eines Sachverständigen nachzuweisen. Die Nachweise dürfen nicht älter als ein Jahr sein. Im Anerkennungsverfahren ist ein Gutachten des Landeshauptmannes einzuholen, das zu dem Antrag vom Standpunkte der sanitären Aufsicht Stellung nimmt.
-(4) Die Landesregierung kann jedoch bei Zutreffen der Voraussetzungen dieses Gesetzes und, sofern der Landeshauptmann aus dem Titel der sanitären Aufsicht keine Einwendungen erhebt (II. Teil des Bundesgesetzes BGBl. Nr. 272/1958) bestimmte natürliche Vorkommen in Ermangelung entsprechender Anträge auch von Amts wegen als Heilvorkommen erklären.
+(4) Die Landesregierung kann jedoch bei Zutreffen der Voraussetzungen dieses Gesetzes und, sofern der Landeshauptmann aus dem Titel der sanitären Aufsicht keine Einwendungen erhebt (II. Teil des Bundesgesetzes über natürliche Heilvorkommen und Kurorte, BGBl. Nr. 272/1958, zuletzt geändert mit Bundesgesetz BGBl. Nr. 731/1995) bestimmte natürliche Vorkommen in Ermangelung entsprechender Anträge auch von Amts wegen als Heilvorkommen erklären.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG12000527","since":"1963-12-01"} -->
@@ -115,7 +118,7 @@ Ein Peloid darf nur dann als Heilpeloid anerkannt werden, wenn nachgewiesen wird
 (5) Werden bei einem Heilvorkommen auf Grund neuer wissenschaftlicher Forschungsergebnisse über die ursprünglich angezeigten und nicht untersagten Indikationen und therapeutischen Anwendungsformen hinausgehende Indikationen und therapeutische Anwendungsformen bekannt, so sind hierauf die vorstehenden Bestimmungen mit der Maßgabe anzuwenden, daß die im Abs. 1 vorgesehene Anzeige zu erstatten ist, wenn sie angewendet werden sollen oder auf sie in der Werbung hingewiesen werden soll.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40010533","since":"1989-09-07","amended_by":"LGBl. Nr. 48/1989"} -->
+<!-- {"label":"§ 10","id":"LBG40010534","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
 
 **§ 10**
 **Vertrieb der Produkte von Heilvorkommen**
@@ -125,9 +128,9 @@ Ein Peloid darf nur dann als Heilpeloid anerkannt werden, wenn nachgewiesen wird
 (4) Eine Bewilligung im Sinne des Absatzes 1 darf nur erteilt werden, wenn
 - a) die Anerkennung (§ 2) ausgesprochen worden ist;
 - b) das Produkt eines Heilvorkommens im natürlichen Zustand versand- und lagerfähig ist;
-- c) sich die chemischen oder physikalischen Eigenschaften des Produktes eines Heilvorkommens beim Lagern oder beider Versandbereitmachung nicht in einer die Heilwirkung maßgeblich beeinflussenden Weise ändern;
+- c) sich die chemischen oder physikalischen Eigenschaften des Produktes eines Heilvorkommens beim Vertrieb nicht in einer die Heilwirkung maßgeblich beeinflussenden Weise ändern;
 - d) die erforderlichen Abfüll-, Aufbereitungs- und Lagerungseinrichtungen in hygienisch und technisch einwandfreier Ausführung vorhanden sind.
-(5) Die zum Versand gelangenden Flaschen und Abpackungen der Produkte von Heilvorkommen sind mit Etiketten zu versehen, die den Namen und die örtliche Lage des Heilvorkommens, eine kurze Darstellung der letzten Vollanalyse mit Angabe des Datums und der untersuchenden Stelle, der für das Versandprodukt anerkannten Indikationen und bei Wässern von Heilquellen die Angabe über einen allfällig erfolgten Zusatz von Kohlensäure zu enthalten haben. Der Entzug von Wasserinhaltsstoffen (§ 6 Abs. 5) ist unter Bezeichnung des entzogenen Wasserinhaltsstoffes deutlich lesbar und verständlich auf der Etikette anzugeben.
+(5) Die zum Versand gelangenden Behältnisse und Abpackungen der Produkte von Heilvorkommen sind, sofern nicht lebensmittelrechtliche Kennzeichnungsvorschriften anzuwenden sind, mit Etiketten zu versehen, die den Namen und die örtliche Lage des Heilvorkommens, eine kurze Darstellung der letzten Analyse mit Angabe des Datums und der untersuchenden Stelle, der für das Versandprodukt anerkannten Indikationen und bei Wässern von Heilquellen die Angabe über einen allfällig erfolgten Zusatz von Kohlensäure zu enthalten haben. Der Entzug von Wasserinhaltsstoffen (§ 6 Abs. 5) ist unter Bezeichnung des entzogenen Wasserinhaltsstoffes deutlich lesbar und verständlich auf der Etikette anzugeben.
 (6) Wässer von Heilquellen, die im naturbelassenen Zustand zum Versand gelangen und bei denen ein Zusatz von Kohlensäure nicht erfolgt ist, können als „natürlich abgefüllte Heilwässer“ bezeichnet werden.
 (7) Eine Inverkehrsetzung von Produkten, die nicht von anerkannten Heilvorkommen stammen, mit einer Bezeichnung, die den Anschein erweckt, als ob es sich um Produkte anerkannter Heilvorkommen handle, ist verboten.
 
@@ -259,7 +262,7 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 (5) Die Kurversammlung ist beschlußfähig, wenn sämtliche Mitglieder ordnungsgemäß eingeladen wurden, der Vorsitzende oder der Vorsitzende-Stellvertreter und mindestens die Hälfte der Mitglieder der Kurversammlung anwesend sind. Ist zu dem für den Beginn der Sitzung festgesetzten Zeitpunkt nicht mindestens die Hälfte aller Mitglieder anwesend, so ist die Kurversammlung nach einer Wartezeit von einer halben Stunde ohne Rücksicht auf die Anzahl der anwesenden Mitglieder beschlußfähig, wenn in der Einladung ausdrücklich darauf hingeweisen wurde. Zu einem Beschluß ist mehr als die Hälfte der Stimmen der Anwesenden erforderlich.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40010540","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 18","id":"LBG40010541","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
 
 **§ 18**
 **Kurkommission**
@@ -280,7 +283,7 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 - e) der im Abs. 2 lit. f angeführte Vertreter von der Ärztekammer für Burgenland;
 - f) der (die) im Abs. 2 lit. g angeführte(n) Vertreter vom Hauptverband der Österreichischen Sozialversicherungsträger.
 (4) Für jedes der im Abs. 2 lit. b bis g angeführten Mitglieder der Kurkommission ist von der entsendenden Stelle ein Ersatzmitglied zu bestimmen, das im Verhinderungsfall das Mitglied zu vertreten hat. Der Vorsitzende der Kurkommission ist im Verhinderungsfall von einem Stellvertreter zu vertreten, der von der Kurkommission aus dem Kreise der in Abs. 2 lit. b angeführten Mitglieder mit einfacher Stimmenmehrheit zu wählen ist.
-(5) Die Mitglieder (Ersatzmitglieder) der Kurkommission müssen österreichische Staatsbürger oder Angehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sein, das 21. Lebensjahr vollendet haben und dürfen keine gerichtlichen Verurteilungen aufweisen, die einen Wahlausschließungsgrund im Sinne des § 22 der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, darstellen würden.
+(5) Die Mitglieder (Ersatzmitglieder) der Kurkommission müssen österreichische Staatsbürger oder Angehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sein, das 21. Lebensjahr vollendet haben und dürfen keine gerichtlichen Verurteilungen aufweisen, die einen Wahlausschließungsgrund im Sinne des § 22 der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, zuletzt geändert mit Bundesgesetz BGBl. Nr. 117/1996, darstellen würden.
 (6) Die entsendende (bestimmende) Stelle kann ein Mitglied (Ersatzmitglied) jederzeit abberufen und durch ein anderes ersetzen. Sie hat dies zu veranlassen, wenn das Mitglied (Ersatzmitglied) die Voraussetzungen des Abs. 5 nicht mehr erfüllt.
 (7) Die Funktionsperiode der Kurkommission hat mit der Amtsperiode der Gemeindevertretung jener Gemeinde übereinzustimmen, in der der Kurfonds seinen Sitz hat.
 (8) Das Hilfsorgan des Kurfonds ist die Kurverwaltung. Die Bediensteten des Kurfonds unterstehen dem Vorsitzenden der Kurkommission.
@@ -338,7 +341,7 @@ Wem die Bezeichnung “Kurfonds”, “Kurversammlung” oder Kurkommission im S
 - e) Begleitpersonen von Blinden, wenn sie selbst keine Kurmittel gebrauchen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40010547","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 24","id":"LBG40010548","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
 
 **§ 24**
 **Ermäßigung der Kurtaxe**
@@ -398,7 +401,7 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 (2) Die Zurücknahme der Anerkennung als Kurort bewirkt die Auflösung des Kurfonds, dessen Vermögen in diesem Fall unter Ausschluß der Liquidation auf die Gemeinden, die dem Kurbezirk angehören, im Verhältnis zu übergehen hat, in dem sie mit ihrem Gebiete dem Kurbezirk angehören. Die das Vermögen des Kurfonds übernehmenden Gemeinden haften für die bei der Vermögensübernahme bestehenden Verbindlichkeiten anteilmäßig und beschränkt auf das übernommene Vermögen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40010557","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 31","id":"LBG40010556","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
 
 **3. Abschnitt**
 **Kuranstalten und Kureinrichtungen**
@@ -406,17 +409,19 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 **Betriebsbewilligung**
 (1) Kuranstalten und Kureinrichtungen, die der Nutzung eines Heilvorkommens dienen, bedürfen für ihre Inbetriebnahme, abgesehen von einer nach anderen Vorschriften erforderlichen behördlichen Genehmigung, der Bewilligung der Landesregierung. Im Bewilligungsverfahren ist eine mündliche Verhandlung an Ort und Stelle durchzuführen und ein Gutachten des Landeshauptmannes einzuholen, das zu dem Antrag vom Standpunkt der sanitären Aufsicht Stellung nimmt. Außerdem ist die zuständige gesetzliche Interessensvertretung der Heilbade- und Kuranstalten und Heilquellenbetriebe zu hören.
 (2) Die Landesregierung hat die Betriebsbewilligung mit Bescheid zu erteilen, wenn hiefür die nach diesem Gesetz geforderten Voraussetzungen gegeben sind. Im Bewilligungsbescheid sind die zur Sicherstellung eines einwandfreien Kurbetriebes nach den Erkenntnissen der medizinischen Wissenschaft erforderlichen Bedingungen und Auflagen vorzuschreiben.
-(3) Der Antragsteller hat dem Antrag maßstabgerechte Pläne eines Bausachverständigen sowie Bau- und Betriebsbeschreibungen in dreifacher Ausfertigung anzuschließen, aus denen der beabsichtigte Verwendungszweck der Betriebsräume und bei den für die Behandlung sowie für die Unterbringung oder den Aufenthalt der Kurgäste und des Personals bestimmten Räumen auch die Größe der Bodenfläche und des Lufraumes sowie die Bettenanzahl und die Austellung der medizinischen Apparate und der technischen Einrichtungen (Abs. 4 lit. d) zu ersehen sind.
+(3) Der Antragsteller hat dem Antrag maßstabgerechte Pläne eines Bausachverständigen sowie Bau- und Betriebsbeschreibungen in dreifacher Ausfertigung anzuschließen, aus denen der beabsichtigte Verwendungszweck der Betriebsräume und bei den für die Behandlung sowie für die Unterbringung oder den Aufenthalt der Kurgäste und des Personals bestimmten Räume auch die Größe der Bodenfläche und des Lufraumes sowie die Bettenanzahl und die Aufstellung der medizinischen Apparate und der technischen Einrichtungen (Abs. 4 lit. d) zu ersehen sind.
 (4) Eine Bewilligung zum Betrieb einer Kuranstalt oder von Kureinrichtungen darf nur erteilt werden, wenn
 - a) ein Heilvorkommen gemäß § 1 Absatz 1 vorhanden ist, für das bereits die Nutzungsbewilligung nach § 6 erteilt oder für das der nach § 13 Absatz 1 erforderliche Nachweis erbracht wurde;
 - b) das Eigentumsrecht oder sonstige Nutzungsrechte des Bewerbers an der für eine Kuranstalt in Aussicht genommenen Betriebsanlage nachgewiesen sind;
 - c) hinsichtlich der für die Unterbringung einer Kuranstalt oder von Kureinrichtungen in Betracht kommenden Gebäude die nach den sonstigen Vorschriften erforderlichen Genehmigungen bereits vorliegen;
 - d) die für den unmittelbaren Betrieb der Kuranstalt oder von Kureinrichtungen erforderlichen medizinischen Apparate und technischen Einrichtungen in zweckdienlicher, den wissenschaftlichen Erkenntnissen entsprechender Art vorhanden sind und die Betriebsanlagen sowie alle medizinischen Apparate und technischen Einrichtungen den Sicherheitsvorschriften entsprechen;
-- e) die Aufsicht über jene Teile des Betriebes, die der Bereitstellung und Verabreichung der Heilvorkommen dienen, durch einen vom Bewilligungswerber selbst zu bestimmenden geeigneten Arzt, der nach den Vorschriften des Ärztegesetzes, BGBl. Nr. 373/1984, in der Fassung der Kundmachung BGBl. Nr. 851/1992, zur selbständigen Ausübung des ärztlichen Berufes berechtigt ist und die erforderlichen Kenntnisse in der Balneotherapie besitzt, gewährleistet wird;
-- f) der Bewerber oder, falls es sich um eine juristische Person handelt, dessen gesetzlicher Vertreter eigenberechtigt ist, gegen ihn keine Ausschließungsgründe im Sinne der Bestimmungen des § 13 der Gewerbeordnung 1973, BGBl. Nr. 50/1974, in der Fassung des Bundesgesetzes BGBl. Nr. 29/1993, vorliegen und er die nötige Verläßlichkeit besitzt;
-- g) eine einwandfreie und ausreichende Trinkwasserversorgung und Abwasserentsorgung sowie die Beseitigung und Entsorgung fester und flüssiger Abfallstoffe nach den Grundsätzen des Abfallwirtschaftsgesetzes, BGBl. Nr. 325/1990, in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993, gesichert ist;
-- h) das Vorhandensein eines fachlich geeigneten Bade- bzw. Pflegepersonals nachgewiesen wird.
-(5) Wesentliche räumliche Änderungen von Kuranstalten oder Kureinrichtungen sind der Landesregierung anzuzeigen; sofern sie die Heilbehandlung maßgeblich beeinflussen, bedürfen sie der Bewilligung der Landesregierung. Für die Erteilung der Bewilligung der Landesregierung gelten die gleichen Voraussetzungen, die für die Erteilung einer Betriebsbewilligung gelten.
+- e) die Aufsicht über jene Teile des Betriebes, die der Bereitstellung und Verabreichung der Heilvorkommen dienen, durch einen vom Bewilligungswerber selbst zu bestimmenden Arzt, der in Österreich zur selbständigen Ausübung des ärztlichen Berufes berechtigt ist und Kenntnisse auf dem Gebiet der Balneologie und und Kurortemedizin besitzt, gewährleistet ist;
+- f) der Bewerber oder, falls es sich um eine juristische Person handelt, dessen gesetzlicher Vertreter eigenberechtigt ist, gegen ihn keine Ausschließungsgründe im Sinne der Bestimmungen des § 13 der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 10/1997, vorliegen und er die nötige Verläßlichkeit besitzt;
+- g) eine einwandfreie und ausreichende Trinkwasserversorgung und Abwasserentsorgung sowie die Beseitigung und Entsorgung fester und flüssiger Abfallstoffe nach den Grundsätzen des Abfallwirtschaftsgesetzes, BGBl. Nr. 325/1990, zuletzt geändert mit Bundesgesetz BGBl. Nr. 434/1996, gesichert ist;
+- h) das Vorhandensein eines fachlich geeigneten Bade- bzw. Pflegepersonals nachgewiesen wird;
+- i) allenfalls angebotene Zusatztherapien den Voraussetzungen des § 1 Abs. 8 bis 10 entsprechen;
+- j) gegen die für den inneren Betrieb der Kuranstalt oder Kureinrichtung vorgesehene Anstaltsordnung (§ 33) keine Bedenken bestehen.
+(5) Wesentliche räumliche Änderungen von Kuranstalten oder Kureinrichtungen sowie wesentliche Änderungen im Leistungsangebot, insbesondere betreffend Zusatztherapien, sind der Landesregierung anzuzeigen; sofern sie die Heilbehandlung maßgeblich beeinflussen, bedürfen sie der Bewilligung der Landesregierung. Für die Erteilung der Bewilligung der Landesregierung gelten die gleichen Voraussetzungen, die für die Erteilung einer Betriebsbewilligung gelten.
 
 ## § 31a
 <!-- {"label":"§ 31a","id":"LBG12004917","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
@@ -436,18 +441,26 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 (3) Sind bezüglich eines Pächters oder eines anderen Rechtsträgers (Absatz 1) die Voraussetzungen gemäß § 31 Absatz 4 lit. f nicht gegeben, oder wird in den Fällen des Absatzes 2 ein geeigneter Stellvertreter binnen einer Frist von 3 Monaten, gerechnet vom Tode des Berechtigten, nicht bestellt, so hat die Landesregierung den Betrieb zu untersagen oder, falls dies im öffentlichen Interesse nicht angängig ist, auf Kosten und Gefahr des Rechtsträgers einen geeigneten Stellvertreter zu bestellen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG12006793","since":"1963-12-01"} -->
+<!-- {"label":"§ 33","id":"LBG40010559","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
 
 **§ 33**
 **Anstaltsordnung**
-(1) Die Landesregierung hat dem Rechtsträger einer Kuranstalt (§ 1 Abs. 7) in der Betriebsbewilligung (§ 31, Abs. 2), bei wesentlichen Erweiterungen einer Kuranstalt auch aus diesem Anlaß mit gesondertem Bescheid die Erlassung einer Anstaltsordnung aufzutraen, wenn die Jahresfrequenz einer Kuranstalt mehr als 500 Kurgäste beträgt.
+(1) Der Rechtsträger einer Kuranstalt oder Kureinrichtung (§ 1 Abs. 7) hat für deren inneren Betrieb eine Anstaltsordnung zu erlassen.
 (2) Die Anstaltsordnung hat jedenfalls zu enthalten:
-- a) die Darlegung der Aufgaben, welche die Kuranstalt und die bereitgestellten Einrichtungen nach dem besonderen Anstaltszweck erfüllen sollen;
-- b) Angaben über die Organisation der Anstalt, die Person ihres Rechtsträgers und die wesentlichen, dem Betrieb der Anstalt zugrunde liegenden Rechtsverhältnisse;
-- c) die Grundzüge der Verwaltung der Anstalt, insbesondere auch die Anführung und die Zusammensetzung der dazu berufenen Organe;
-- d) Regelung der Obliegenheiten der in der Anstalt beschäftigten Personen in dem durch die besonderen Verhältnisse gegebenen Umfang;
+- a) die Aufgaben, die die Kuranstalt oder Kureinrichtung und die für ihren Betrieb bereitgestellten Einrichtungen nach ihrem besonderen Zweck erfüllen sollen;
+- b) Angaben über die Organisation der Kuranstalt oder Kureinrichtung, die Personen ihres Rechtsträgers und die wesentlichen, ihrem Betrieb zugrundeliegenden Rechtsverhältnisse;
+- c) die Grundzüge der Verwaltung der Kuranstalt oder Kureinrichtung, insbesondere die Anführung und die Zusammensetzung der dazu berufenen Organe;
+- d) die Regelung der Obliegenheit der in der Kuranstalt oder Kureinrichtung beschäftigten Personen in dem durch die besonderen Verhältnisse gegebenen Umfang;
 - e) einen Hinweis auf die Verschwiegenheitspflicht (§ 34) und die Regelung der disziplinären Ahndung ihrer Verletzung;
+- f) die dem aufsichtsführenden Arzt zukommenden Aufgaben wie Erstellung des Kurplanes und die damit zusammenhängenden Anfangs-, Zwischen- und Enduntersuchungen;
+- g) eine Aufstellung der sich aus dem ortsgebundenen Heilvorkommen oder dessen Produkten ergebenden Behandlungsarten und der angebotenen Zusatztherapien;
+- h) im Falle der Verwendung von Produkten anderer Heilvorkommen im Rahmen von Zusatztherapien Angaben über die Herkunft dieser Produkte und über die Vertriebsbewilligung;
+- i) Angaben über die Maßnahmen der Qualitätssicherung;
+- j) Angaben über die zum Schutz der Nichtraucher getroffenen Maßnahmen;
+- k) Angaben über das in der Kuranstalt oder Kureinrichtung gebotene Verhalten;
+- l) Angaben über die Informations- und Beschwerdemöglichkeiten.
 (3) Die Anstaltsordnung und ihre Änderung bedürfen der Genehmigung der Landesregierung. Die Genehmigung ist zu versagen, wenn die Anstaltsordnung den Bestimmungen dieses Gesetzes oder des Betriebsbewilligungsbescheides (§ 31 Abs. 2) widerspricht oder einen ordnungsgemäßen Kurbetrieb nicht gewährleistet. Andernfalls ist die Genehmigung zu erteilen.
+(4) Die Anstaltsordnung ist in den Kuranstalten und Kureinrichtungen so aufzulegen, daß sie für jedermann zugänglich ist.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40010560","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
@@ -466,7 +479,7 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 Auf die Zurücknahme der Betriebsbewilligung für eine Kuranstalt oder Kureinrichtung ist die Bestimmung des § 11 sinngemäß anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40010562","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 36","id":"LBG40010561","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
 
 **4. Abschnitt**
 **Besondere Bestimmungen**
@@ -475,7 +488,7 @@ Auf die Zurücknahme der Betriebsbewilligung für eine Kuranstalt oder Kureinric
 (1) Die Landesregierung kann Grundstücke, auf denen eine Heilquelle oder ein Heilpeloid vorhanden ist, samt den zu ihrer Erschließung und Verwertung notwendigen Grundstücken auf Antrag zu Gunsten des Landes, einer Gemeinde oder einer sonstigen öffentlich-rechtlichen Körperschaft enteignen, wenn die Heilquelle oder das Heilpeloid nicht oder offensichtlich unzureichend ausgenützt und auch nicht binnen zwei Jahren nach entsprechender Aufforderung durch die Landesregierung mit einer zureichenden Ausnützung begonnen wird, ihre Ausnützung aber wirtschaftlich möglich und mit Rücksicht auf die Förderung der Volksgesundheit oder die zu gewärtigende Entwicklung eines Landesteiles im öffentlichen Interesse gelegen ist. Ebenso ist eine Enteignung zu Gunsten anderer juristischer oder physischer Personen zulässig, wenn diese bereits mit der Pflege und Verwertung eines Heilvorkommens erfolgreich befaßt waren.
 (2) Grundstücke, die Zwecken dienen, für die auch nach bundesgesetzlicher Regelung ein Enteignungsrecht besteht, können nur enteignet werden, wenn das zur Vollziehung jenes Bundesgesetzes zuständige Bundesministerium mitgeteilt hat, daß von jenem Enteignungsrecht kein Gebrauch gemacht wird.
 (3) Eine Enteignung ist nur zulässig, wenn und insoweit das im Absatz 1 bezeichnete Ziel auf eine andere Art in angemessener Frist nicht erreicht werden kann.
-(4) Auf die Durchführung der Enteignung hat das Eisenbahnenteignungsgesetz, BGBl. Nr. 71/1954, in der Fassung der Bundesgesetze BGBl. Nr. 20/1970 und 137/1975, mit nachstehenden Abweichungen sinngemäß Anwendung zu finden:
+(4) Auf die Durchführung der Enteignung hat das Eisenbahnenteignungsgesetz, BGBl. Nr. 71/1954, zuletzt geändert mit Bundesgesetz BGBl. Nr. 297/1995 mit nachstehenden Abweichungen sinngemäß Anwendung zu finden:
 - a) zur Entscheidung über die Enteignung ist die Landesregierung zuständig;
 - b) im Enteignungsbescheid ist auch die Höhe der Entschädigung festzusetzen, die aufgrund der Schätzung beeideter Sachverständiger zu ermitteln ist;
 - c) jedem der beiden Teile steht es frei, wenn er sich durch die Entscheidung über die Bemessung der Entschädigungssumme benachteiligt erachtet, innerhalb eines Jahres nach der Entscheidung der Landesregierung die Feststellung des Entschädigungsbetrages bei jenem Bezirksgericht zu verlangen, in dessen Sprengel sich der zu enteignende Gegenstand befindet. Mit der Geltendmachung des Anspruches bei Gericht tritt die Entscheidung der Landesregierung hinsichtlich des Anspruches über die Höhe der Enteignungsentschädigung außer Kraft. Ein bei Gericht eingebrachter Antrag kann nur mehr mit Zustimmung des Antragsgegners zurückgezogen werden. In diesem Falle haben, soferne keine andere Vereinbarung getroffen wurde, die im Bescheid der Landesregierung enthaltenen Entschädigungsbeträge als vereinbart zu gelten;
@@ -564,10 +577,10 @@ Soweit in diesem Gesetz auf andere landesgesetzliche Vorschriften verwiesen wird
 Wenn Funktionen nach diesem Gesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40010579","since":"1994-01-01","amended_by":"LGBl. Nr. 14/1993"} -->
+<!-- {"label":"Art. 2","id":"LBG12007467","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
 
 **Artikel II**
-Dieses Gesetz tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum in Kraft.
+Anstaltsordnungen für bestehende Kureinrichtungen sind von den Rechtsträgern bis 31. Dezember 1998 zu erlassen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"LBG12004926","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
