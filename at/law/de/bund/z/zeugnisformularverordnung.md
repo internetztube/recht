@@ -20,95 +20,117 @@ language_status: "official"
 (2) Durch die Verordnung werden auf Grund besonderer Vorschriften in das Zeugnis aufzunehmende Vermerke (zB Überbeglaubigungen) nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12126909","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40000145","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
 
-§ 2. (1) Die Zeugnisformulare für Jahreszeugnisse, Lehrgangszeugnisse und Kurszeugnisse, Abschlußzeugnisse, Reifeprüfungszeugnisse, Diplomprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse (einschließlich der Zeugnisse für Vorprüfungen und Zusatzprüfungen zur Reifeprüfung) und Abschlußprüfungszeugnisse sowie für Schulbesuchsbestätigungen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 14 zu gestalten; Anlage 5 findet auf Diplomprüfungszeugnisse mit der Maßgabe Anwendung, daß an die Stelle der Worte „Reife- und Diplomprüfungszeugnis/Reifeprüfungszeugnis'' und „Reife- und Diplomprüfung/Reifeprüfung'' die Worte „Diplomprüfungszeugnis'' und „Diplomprüfung'' treten.
-(2) Insoweit Zeugnisse für bestimmte Schularten, Schulformen oder Fachrichtungen hergestellt werden, können jene Textstellen der Anlagen 2 bis 14 (Anm.: Anlagen nicht darstellbar) entfallen, die für die betreffende Schulart, Schulform bzw. Fachrichtung nicht in Betracht kommen.
+§ 2. (1) Die Zeugnisformulare für Jahreszeugnisse, Lehrgangszeugnisse Abschlußzeugnisse, Reifeprüfungszeugnisse, Diplomprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse (einschließlich der Zeugnisse für Vorprüfungen und Zusatzprüfungen zur Reifeprüfung) und Abschlußprüfungszeugnisse sowie für Schulbesuchsbestätigungen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 14 zu gestalten; Anlage 5 findet auf Diplomprüfungszeugnisse mit der Maßgabe Anwendung, daß an die Stelle der Worte „Reife- und Diplomprüfungszeugnis/Reifeprüfungszeugnis” und „Reife- und Diplomprüfung/Reifeprüfung” die Worte „Diplomprüfungszeugnis” und „Diplomprüfung” treten.
+(2) Insoweit Zeugnisse für bestimmte Schularten, Schulformen oder Fachrichtungen hergestellt werden, können jene Textstellen der Anlagen 2 bis 14 entfallen, die für die betreffende Schulart, Schulform bzw. Fachrichtung nicht in Betracht kommen.
 (3) In dem für die Bezeichnung der Schule und des Standortes vorgesehenen Raum ist bei Privatschulen mit Öffentlichkeitsrecht ein Hinweis auf die Verleihung dieses Rechtes aufzunehmen.
 (4) In dem für die Bezeichnung der Pflichtgegenstände, der Freigegenstände, der verbindlichen Übungen und der unverbindlichen Übungen vorgesehenen Raum sind die betreffenden Unterrichtsgegenstände bzw. Übungen in der Reihenfolge ihrer Nennung in dem in Betracht kommenden Lehrplan anzuführen. Ferner ist in diesem Zusammenhang die Teilnahme an etwaigen lehrplanmäßig vorgesehenen therapeutischen und funktionellen Übungen zu vermerken.
-(5) Bei den lebenden Fremdsprachen ist die Bezeichnung der Fremdsprache sowie erforderlichenfalls der Vermerk „(Erste lebende Fremdsprache)'', „(Zweite lebende Fremdsprache)'' bzw. „(Dritte lebende Fremdsprache)'' anzuführen.
-(6) Die Beurteilung der Leistungen ist in Abschlußzeugnissen, Reifeprüfungszeugnissen, Diplomprüfungszeugnissen, Reife- und Diplomprüfungszeugnissen und Abschlußprüfungszeugnissen in Worten, in den übrigen Fällen in Ziffern zu schreiben. Wenn der Unterricht in Leistungsgruppen erfolgt, ist bei der Beurteilung die vom Schüler besuchte Leistungsgruppe anzugeben; an Berufsschulen ist ein diesbezüglicher Vermerk nur beim Besuch von Pflichtgegenständen mit erweitertem oder vertieftem Bildungsangebot aufzunehmen, sofern dieser Vermerk nicht wegen der besonderen Bezeichnung dieser Pflichtgegenstände entbehrlich ist. Die Beurteilung des Verhaltens in der Schule ist jedenfalls in Worten zu schreiben.
-(7) Sofern ein Pflichtgegenstand oder ein Freigegenstand besucht wurde, jedoch nicht beurteilt werden konnte, ist statt der Beurteilung der Vermerk „nicht beurteilt'' aufzunehmen; trifft die Voraussetzung bei mehreren im Zeugnisformular nacheinander stehenden Pflichtgegenständen oder Freigegenständen zu, kann ein Vermerk für diese gemeinsam gesetzt werden.
+(5) Bei den lebenden Fremdsprachen ist die Bezeichnung der Fremdsprache sowie erforderlichenfalls der Vermerk „(Erste lebende Fremdsprache)”, „(Zweite lebende Fremdsprache)” bzw. „(Dritte lebende Fremdsprache)” anzuführen.
+(6) Beurteilung der Leistungen ist in den Abschlusszeugnissen, Reifeprüfungszeugnissen, Reife- und Diplomprüfungszeugnissen, Diplomprüfungszeugnissen und Abschlussprüfungszeugnissen in Worten, in den übrigen Fällen in Ziffern, bei Vorliegen der Voraussetzungen des § 18 Abs. 2 des Schulunterrichtsgesetzes unter Hinzufügen einer Leistungsbeschreibung, zu schreiben. Wenn der Unterricht in Leistungsgruppen erfolgt, ist bei der Beurteilung die vom Schüler besuchte Leistungsgruppe anzugeben; an Berufsschulen ist ein diesbezüglicher Vermerk nur beim Besuch von Pflichtgegenständen mit erweitertem oder vertieftem Bildungsangebot aufzunehmen, sofern dieser Vermerk nicht wegen der besonderen Bezeichnung dieser Pflichtgegenstände entbehrlich ist. Die Beurteilung des Verhaltens in der Schule ist jedenfalls in Worten zu schreiben.
+(7) Sofern ein Pflichtgegenstand oder ein Freigegenstand besucht wurde, jedoch nicht beurteilt werden konnte, ist statt der Beurteilung der Vermerk „nicht beurteilt” aufzunehmen; trifft die Voraussetzung bei mehreren im Zeugnisformular nacheinander stehenden Pflichtgegenständen oder Freigegenständen zu, kann ein Vermerk für diese gemeinsam gesetzt werden.
 (8) Die in den §§ 3 bis 8 vorgesehenen Zeugnisvermerke sind unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, können sie auch nach den Unterschriften gesetzt werden, sind jedoch ebenfalls mit Datum, Unterschriften und Rundsiegel zu fertigen. Vermerke können auf den Zeugnisformularen vorgedruckt werden, sind jedoch in diesem Falle bei Nichtzutreffen zu streichen.
 (9) Freie Stellen der Zeugnisformulare in dem für die Leistungsbeurteilung, für Teilnahmevermerke und sonstige Vermerke vorgesehenen Raum sind durchzustreichen.
-(10) Für die in Abs. 1 genannten Zeugnisformulare - ausgenommen die Schulbesuchsbestätigungen - ist Papier mit hellgrünem Unterdruck gemäß Anlage 1 (Anm.: Anlage nicht darstellbar) zu verwenden. Sofern wegen zusätzlich in das Zeugnis aufzunehmender Vermerke mit dem Zeugnisformular das Auslangen nicht gefunden werden kann, ist mit diesem ein aus dem gleichen Unterdruckpapier hergestellter Anhang so zu verbinden, daß nachträgliches unbefugtes Austauschen des Anhanges nicht möglich ist.
-(11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, (Anm.: Anlage nicht darstellbar) hergestellt werden.
+(10) Für die in Abs. 1 genannten Zeugnisformulare ist Papier mit hellgrünem Unterdruck gemäß Anlage 1 zu verwenden. Sofern wegen zusätzlich in das Zeugnis aufzunehmender Vermerke bzw. wegen Hinzufügen einer Leistungsbeschreibung (§ 2 Abs. 6 erster Satz) mit dem Zeugnisformular das Auslangen nicht gefunden werden kann, ist mit diesem ein aus dem gleichen Unterdruckpapier hergestellter Anhang so zu verbinden, dass ein nachträgliches Austauschen des Anhanges nicht möglich ist.
+(11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12126910","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40000147","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
 
 **Jahres- und Semesterzeugnis**
 § 3. (1) In das Jahreszeugnis (Anlage 2) (Anm.: Anlage nicht darstellbar) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
 - 1. wenn der Schüler die betreffende Schulstufe gemäß § 22 Abs. 2 lit. g des Schulunterrichtsgesetzes mit ausgezeichnetem Erfolg abgeschlossen hat:
 „Er/Sie hat gemäß § 22 Abs. 2 lit. g des
 Schulunterrichtsgesetzes die/den . . . Klasse/Jahrgang
-(. . . Schulstufe) mit ausgezeichnetem Erfolg abgeschlossen.“ ;
+(. . . Schulstufe) mit ausgezeichnetem Erfolg abgeschlossen.”;
 - 1a. wenn der Schüler die betreffende Schulstufe gemäß § 22 Abs. 2 lit. h des Schulunterrichtsgesetzes mit gutem Erfolg abgeschlossen hat:
-„Er/Sie hat gemäß § 22 Abs. 2 lit. h des Schulunterrichtsgesetzes die/den ... Klasse/Jahrgang (...Schulstufe) mit gutem Erfolg abgeschlossen.“;
+„Er/Sie hat gemäß § 22 Abs. 2 lit. h des Schulunterrichtsgesetzes die/den ... Klasse/Jahrgang (...Schulstufe) mit gutem Erfolg abgeschlossen.”;
 - 1b. wenn der Schüler nach erfolgreichem Abschluß der
 - 7. Schulstufe der Volksschule oder der 3. Klasse der Hauptschule oder der 3. Klasse der allgemeinbildenden höheren Schule die Polytechnische Schule erfolgreich abgeschlossen hat:
-„Er/Sie hat die 8. Schulstufe gemäß § 28 Abs. 3 des Schulunterrichtsgesetzes erfolgreich abgeschlossen.“;
+„Er/Sie hat die 8. Schulstufe gemäß § 28 Abs. 3 des Schulunterrichtsgesetzes erfolgreich abgeschlossen.”;
   - 2. wenn der Schüler gemäß § 25 des Schulunterrichtsgesetzes zum Aufsteigen in die nächsthöhere Schulstufe
     - a) berechtig ist:
 „Er/Sie ist gemäß § 25 des Schulunterrichtsgesetzes zum
 Aufsteigen in die/den . . . Klasse/Jahrgang
-(. . . Schulstufe) berechtigt.“ ;
+(. . . Schulstufe) berechtigt.”;
 b) nicht berechtigt ist:
 „Er/Sie ist gemäß § 25 des Schulunterrichtsgesetzes zum
 Aufsteigen in die/den . . . Klasse/Jahrgang
-(. . . Schulstufe) nicht berechtigt.“ ;
+(. . . Schulstufe) nicht berechtigt.”;
 sofern der Schüler gemäß § 25 Abs. 8 des
 Schulunterrichtsgesetzes wegen Nichtzurücklegung eines
 Praktikums zum Aufsteigen in die nächsthöhere Schulstufe
 nicht berechtigt ist:
 „Er/Sie ist gemäß § 25 Abs. 8 des Schulunterrichtsgesetzes
 zum Aufsteigen in die/den . . . Klasse/Jahrgang nicht
-berechtigt.“ ;
+berechtigt.”;
 3. wenn der Schüler gemäß § 25 des Schulunterrichtsgesetzes die
 letzte Schulstufe der besuchten Schulart nicht erfolgreich
 abgeschlossen hat:
 „Er/Sie hat gemäß § 25 des Schulunterrichtsgesetzes die/den
 . . . Klasse/Jahrgang (. . . Schulstufe) nicht erfolgreich
-abgeschlossen.“ ;
+abgeschlossen.”;
 sofern der Schüler gemäß § 25 Abs. 8 des
 Schulunterrichtsgesetzes wegen Nichtzurücklegung eines
 Praktikums die letzte Schulstufe der besuchten Schulart nicht
 erfolgreich abgeschlossen hat:
 „Er/Sie hat gemäß § 25 Abs. 8 des Schulunterrichtsgesetzes
 die/den . . . Klasse/Jahrgang nicht erfolgreich
-abgeschlossen.“ ;
+abgeschlossen.”;
+3a. wenn ein Schüler gemäß § 25 Abs. 1 letzter Satz des
+Schulunterrichtsgesetzes die letzte Schulstufe der besuchten
+Schulart erfolgreich abgeschlossen hat:
+„Er/Sie wurde im Schuljahr ..../.. im Pflichtgegenstand
+............................... mit „Sehr
+gut”/„Gut”/„Befriedigend” beurteilt und hat somit gemäß
+§ 25 Abs. 1 letzter Satz des Schulunterrichtsgesetzes die
+letzte Schulstufe erfolgreich abgeschlossen.”;
 4. wenn der Schüler gemäß § 27 Abs. 1 des Schulunterrichtsgesetzes
 berechtigt ist, die betreffende Schulstufe zu wiederholen:
 „Er/Sie ist gemäß § 27 Abs. 1 des Schulunterrichtsgesetzes
 berechtigt, die/den . . . Klasse/Jahrgang (. . . Schulstufe) zu
-wiederholen.“ ;
+wiederholen.”;
 4a. wenn der Schüler gemäß § 27 Abs. 2 des
 Schulunterrichtsgesetzes berechtigt ist, die betreffende
 Schulstufe zu wiederholen:
 „Er/Sie ist gemäß § 27 Abs. 2 des Schulunterrichtsgesetzes
 berechtigt, die/den ... Klasse/Jahrgang (... Schulstufe) zu
-wiederholen. Eine nochmalige freiwillige Wiederholung ist nicht zulässig.“;
+wiederholen. Eine nochmalige freiwillige Wiederholung ist nicht zulässig.”;
   - 5. wenn der Schüler gemäß § 23 Abs. 1 des Schulunterrichtsgesetzes zur Ablegung einer Wiederholungsprüfung aus einem oder zwei Pflichtgegenständen berechtigt ist:
 „Er/Sie ist gemäß § 23 Abs. 1 des Schulunterrichtsgesetzes zur
 Ablegung einer Wiederholungsprüfung aus dem/den
 Pflichtgegenstand/Pflichtgegenständen
-. . . . . . . . . . . . . . . . . berechtigt.“ ;
+. . . . . . . . . . . . . . . . . berechtigt.”;
 6. wenn der Schüler gemäß § 23 Abs. 4 des Schulunterrichtsgesetzes
 berechtigt ist, eine Wiederholungsprüfung aus einem oder zwei
 Freigegenständen abzulegen:
 „Er/Sie ist gemäß § 23 Abs. 4 des Schulunterrichtsgesetzes zur
 Ablegung einer Wiederholungsprüfung aus dem/den
 Freigegenstand/Freigegenständen
-. . . . . . . . . . . . . . . . . berechtigt.“ ;
+. . . . . . . . . . . . . . . . . berechtigt.”;
   - 7. wenn der Schüler die gemäß § 32 des Schulunterrichtsgesetzes zulässige Höchstdauer des Schulbesuches überschreitet (§ 33 Abs. 2 lit. d des Schulunterrichtsgesetzes):
-„Er/Sie hat mit Ende dieses Schuljahres infolge Überschreitens der gemäß § 32 des Schulunterrichtsgesetzes zulässigen Höchstdauer gemäß § 33 Abs. 2 lit. d des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
+„Er/Sie hat mit Ende dieses Schuljahres infolge Überschreitens der gemäß § 32 des Schulunterrichtsgesetzes zulässigen Höchstdauer gemäß § 33 Abs. 2 lit. d des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.”;
   - 8. wenn die Schulkonferenz der Volksschule gemäß § 40 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, feststellt, daß der Schüler trotz einer Beurteilung in Deutsch, Lesen und (oder) Mathematik mit Befriedigend den Anforderungen der allgemeinbildenden höheren Schulen genügen wird:
 „Er/Sie erfüllt die Voraussetzung für die Aufnahme in die
-    - 1. Klasse der allgemeinbildenden höheren Schule.“;
-  - 9. bei Beendigung der allgemeinen Schulpflicht gemäß § 3 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der jeweils geltenden Fassung:
+    - 1. Klasse der allgemeinbildenden höheren Schule.”;
+  - 8a. wenn die Klassenkonferenz gemäß § 40 Abs. 3 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, feststellt, dass der Schüler trotz Beurteilung leistungsdifferenzierter Pflichtgegenstände in der mittleren Leistungsgruppe mit „Befriedigend” auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der Oberstufe der allgemein bildenden höheren Schule genügen wird:
+„Er/Sie erfüllt die Voraussetzungen für die Aufnahme in die
+    - 5. Klasse der allgemein bildenden höheren Schule.”;
+  - 8b. wenn die Klassenkonferenz gemäß § 68 Abs. 1 Z 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, feststellt, dass der Schüler trotz Beurteilung leistungsdifferenzierter Pflichtgegenstände in der mittleren Leistungsgruppe mit „Befriedigend” auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der berufsbildenden höheren Schule genügen wird:
+„Er/Sie erfüllt die Voraussetzungen für die Aufnahme in den
+I. Jahrgang einer berufsbildenden höheren Schule.”;
+  - 8c. wenn die Klassenkonferenz gemäß § 5 Abs. 2 der Verordnung über die Aufnahms- und Eignungsprüfungen, BGBl. Nr. 271/1975, in der jeweils geltenden Fassung, feststellt, dass der Schüler trotz Beurteilung leistungsdifferenzierter Pflichtgegenstände in der mittleren Leistungsgruppe mit „Befriedigend” auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren Anstalten der Lehrerbildung und der Erzieherbildung genügen wird:
+„Er/Sie erfüllt hinsichtlich des/der
+Pflichtgegenstandes/Pflichtgegenstände
+......................... die Aufnahmsvoraussetzungen in die
+1. Klasse einer höheren Anstalt für Lehrerbildung und der
+Erzieherbildung.”;
+9. bei Beendigung der allgemeinen Schulpflicht gemäß § 3 des
+Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der jeweils
+geltenden Fassung:
 „Er/Sie hat die allgemeine Schulpflicht gemäß § 3 des
 Schulpflichtgesetzes 1985 mit Ende des Schuljahres . . . . / . .
-beendet.“ ;
+beendet.”;
 10. wenn die Beurteilung des Schülers in einem Pflichtgegenstand
 wegen Befreiung von der Teilnahme an diesem Pfichtgegenstand
 gemäß § 11 Abs. 6 oder 7 des Schulunterrichtsgesetzes oder
@@ -116,24 +138,24 @@ gemäß § 23 des Schulpflichtgesetzes 1985 nicht möglich war:
 „Er/Sie wurde von der Teilnahme am Pflichtgegenstand
 . . . . . . . . . . . . . . . . . gemäß § 11 Abs. 6/Abs. 7 des
 Schulunterrichtsgesetzes/gemäß § 23 des Schulpflichtgesetzes
-1985 befreit.“ ;
+1985 befreit.”;
 11. bei Beurteilung in der Unterrichtssprache und der lebenden
 Fremdsprache gemäß § 18 Abs. 12 des Schulunterrichtsgesetzes:
 „Er/Sie wurde auf Grund seines/ihres Ansuchens gemäß § 18
 Abs. 12 des Schulunterrichtsgesetzes in der Unterrichtssprache
 beurteilt, als wäre diese die lebende Fremdsprache; er/sie
 wurde in seiner/ihrer Muttersprache beurteilt, als wäre diese
-die Unterrichtssprache.“ ;
+die Unterrichtssprache.”;
 11a. wenn eine lebende Fremdsprache als Unterrichtssprache gemäß
 § 16 Abs. 3 des Schulunterrichtsgesetzes angeordnet wird:
 „Der Pflichtgegenstand/Die Pflichtgegenstände ...............
 wurde/n gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes in der
-lebenden Fremdsprache ..................... unterrichtet.“
+lebenden Fremdsprache ..................... unterrichtet.”
 12. wenn sich der Schüler gemäß § 33 Abs. 2 lit. a des
 Schulunterrichtsgesetzes vom Schulbesuch abgemeldet hat:
 „Er/Sie hat sich gemäß § 33 Abs. 2 lit. a des
 Schulunterrichtsgesetzes mit . . . . . . . . . . . . . vom
-Schulbesuch abgemeldet.“ ;
+Schulbesuch abgemeldet.”;
 13. wenn es sich um das Jahreszeugnis einer Berufsschule handelt,
 der Schüler das Lehrverhältnis beendet hat und er die
 Berufsschule nicht gemäß § 21 Abs. 2 des Schulpflichtgesetzes
@@ -141,7 +163,7 @@ Berufsschule nicht gemäß § 21 Abs. 2 des Schulpflichtgesetzes
 „Er/Sie hat mit . . . . . . . . . . . . . . . . . . . . . . .
 auf Grund der Beendigung des Lehrverhältnisses gemäß § 33 Abs. 2
 lit. b des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin
-dieser Schule zu sein.“ ;
+dieser Schule zu sein.”;
 14. wenn der Schüler einer mittleren oder höheren Schule der
 schriftlichen Aufforderung zur Rechtfertigung gemäß § 45 Abs. 5
 des Schulunterrichtsgesetzes binnen einwöchiger Frist nicht
@@ -151,27 +173,27 @@ Schulunterrichtsgesetzes):
 infolge Nichtrechtfertigung des Fernbleibens von der Schule
 (§ 45 Abs. 5 des Schulunterrichtsgesetzes) gemäß § 33 Abs. 2
 lit. c des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin
-dieser Schule zu sein.“ ;
+dieser Schule zu sein.”;
 15. beim Eintritt der Rechtskraft des Ausschlußbescheides gemäß
 § 49 des Schulunterrichtsgesetzes (§ 33 Abs. 2 lit. e des
 Schulunterrichtsgesetzes):
 „Er/Sie hat mit Rechtskraft des Ausschlußbescheides gemäß § 49
 des Schulunterrichtsgesetzes mit . . . . . . . . . . . . . . .
 gemäß § 33 Abs. 2 lit. e des Schulunterrichtsgesetzes
-aufgehört, Schüler/Schülerin dieser Schule zu sein.“ ;
+aufgehört, Schüler/Schülerin dieser Schule zu sein.”;
 15a. wenn ein Schüler die erste Stufe einer berufsbildenden
 mittleren oder höheren Schule oder einer höheren Anstalt
 der Lehrer- und Erzieherbildung mit vier oder mehr „Nicht
-genügend“ in Pflichtgegenständen abgeschlossen hat (§ 33
+genügend” in Pflichtgegenständen abgeschlossen hat (§ 33
 Abs. 2 lit. f des Schulunterrichtsgesetzes):
 „Er/Sie hat infolge des Abschlusses in ..............
-Pflichtgegenständen mit „Nicht genügend“ gemäß § 33 Abs. 2 lit. f des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“
+Pflichtgegenständen mit „Nicht genügend” gemäß § 33 Abs. 2 lit. f des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.”
 - 16. wenn der Schüler von der Teilnahme an einer verbindlichen Übung gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes befreit wurde:
-„Er/Sie wurde von der Teilnahme an der verbindlichen Übung gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes befreit.“;
+„Er/Sie wurde von der Teilnahme an der verbindlichen Übung gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes befreit.”;
 - 17. wenn der Schüler auf Grund der Beurteilung über die zuletzt besuchte Schulstufe im ablaufenden Schuljahr zum Aufsteigen in die nächsthöhere Schulstufe nicht berechtigt wäre, die Berechtigung jedoch gemäß § 27 Abs. 2 letzter Satz des Schulunterrichtsgesetzes gegeben ist:
 „Er/Sie ist gemäß § 25 in Verbindung mit § 27 Abs. 2 letzter
 Satz des Schulunterrichtsgesetzes zum Aufsteigen in die/den
-. . . Klasse/Jahrgang (. . . Schulstufe) berechtigt.“ ;
+. . . Klasse/Jahrgang (. . . Schulstufe) berechtigt.”;
 18. (Anm.: aufgehoben durch BGBl. II Nr. 130/1997)
 19. wenn der Schüler einer Allgemeinen Sonderschule gemäß § 31d
 des Schulunterrichtsgesetzes in den Unterrichtsgegenständen
@@ -181,44 +203,52 @@ hat:
 „Er/Sie hat gemäß § 31d des Schulunterrichtsgesetzes im/in
 den Pflichtgegenstand/Pflichtgegenständen
 . . . . . . . . . . . . . . . . . . . . am Unterricht der
-. . . Schulstufe teilgenommen.“ ;
+. . . Schulstufe teilgenommen.”;
 20. wenn ein Schüler an einer Berufsschule eine höhere
 Leistungsgruppe mit vertieftem Bildungsangebot besucht hat:
 „Er/Sie hat den Unterricht im/in den folgenden
 Pflichtgegenstand/Pflichtgegenständen mit vertieftem
 Bildungsangebot besucht:
-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .“ ;
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .”;
 21. wenn ein Schüler an einer Berufsschule (ausgenommen in der
 letzten Schulstufe) für das nächste Unterrichtsjahr in eine
 höhere Leistungsgruppe umgestuft wurde (§ 31c des
 Schulunterrichtsgesetzes):
 „Er/Sie hat im nächsten Unterrichtsjahr gemäß § 31c des
 Schulunterrichtsgesetzes den Unterricht im/in den folgenden
-Pflichtgegenstand/Pflichtgegenständen mit erweitertem bzw.
-vertieftem Bildungsangebot zu besuchen:
-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .“ ;
+Pflichtgegenstand/Pflichtgegenständen mit vertieftem
+Bildungsangebot zu besuchen: . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . .”;
 22. wenn in der vom Schüler besuchten Berufsschulklasse wegen zu
 geringer Schülerzahl kein leistungsdifferenzierter Unterricht
 angeboten wird:
 „Er/Sie besuchte eine Klasse, in der aus
 schulorganisatorischen Gründen kein Unterricht mit erweitertem
-oder vertieftem Bildungsangebot erfolgte.“ ;
+oder vertieftem Bildungsangebot erfolgte.”;
 23. an der Hauptschule (ausgenommen in der 4. Klasse);
 „Er/Sie hat gemäß § 31c des Schulunterrichtsgesetzes im
 nächsten Unterrichtsjahr den Pflichtgegenstand Deutsch in der
 . . . Leistungsgruppe, den Pflichtgegenstand Mathematik in der
 . . . Leistungsgruppe und den Pflichtgegenstand Lebende
-Fremdsprache in der . . . Leistungsgruppe zu besuchen.“ ;
+Fremdsprache in der . . . Leistungsgruppe zu besuchen.”;
 24. an berufsbildenden mittleren und höheren Schulen die Angabe des
 Lehrplans, nach dem im abgelaufenen Schuljahr unterrichtet
 worden ist, unter Zitierung der Bundesgesetzblattnummer(n):
 „Er/Sie ist im Schuljahr . . . . . nach dem Lehrplan
 . . . . . . . . . . . . . . . . . . . . . . . BGBl. Nr. . . ./
-unterrichtet worden.“
-(2) Beim Religionsbekenntnis ist von amtswegen nur die Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder Religionsgesellschaft zu vermerken. Auf Antrag eines Erziehungsberechtigten, nach Vollendung des 14. Lebensjahres jedoch auf Antrag des Schülers, ist die Zugehörigkeit zu einer nicht gesetzlich anerkannten Kirche oder Religionsgesellschaft zu vermerken, sofern die Zugehörigkeit zu der betreffenden Kirche oder Religionsgesellschaft von dieser bestätigt wird.
-(3) Für das vorläufige Jahreszeugnis gemäß § 22 Abs. 5 des Schulunterrichtsgesetzes gelten die Bestimmungen für das Jahreszeugnis, doch ist im Zeugnisformular vor dem Wort „Jahreszeugnis“ das Wort „Vorläufiges“ zu setzen. Ferner ist folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
+unterrichtet worden.”
+(2) Beim Religionsbekenntnis ist von Amts wegen die
+Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder
+Religionsgesellschaft bzw. die Zugehörigkeit zu einer staatlich
+eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken;
+(3) Für das vorläufige Jahreszeugnis gemäß § 22 Abs. 5 des
+Schulunterrichtsgesetzes gelten die Bestimmungen für das
+Jahreszeugnis, doch ist im Zeugnisformular vor dem Wort
+„Jahreszeugnis” das Wort „Vorläufiges” zu setzen. Ferner ist
+folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in
+denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
 „Er/Sie wurde zur Ablegung einer Nachtragsprüfung aus
-. . . . . . . . . . . . . . . . bis spätestens . . . zugelassen.“
+. . . . . . . . . . . . . . . . bis spätestens . . . zugelassen.”
 (4) Die gemäß § 23 Abs. 2 und Abs. 3 des Schulunterrichtsgesetzes
 in das Jahreszeugnis aufzunehmenden Vermerke sind vom Schulleiter der
 Schule, an der die Wiederholungsprüfung abgelegt wurde, sowie dem
@@ -230,13 +260,13 @@ verwenden:
 Wiederholungsprüfung aus dem Pflichtgegenstand
 . . . . . . . . . . . . . . . . gemäß § 23 Abs. 2 des
 Schulunterrichtsgesetzes mit der Beurteilung . . . . . . . . .
-abgelegt.“ ;
+abgelegt.”;
 2. für den Vermerk gemäß § 23 Abs. 3 des Schulunterrichtsgesetzes:
 „Er/Sie hat im Hinblick auf den Schulwechsel die
 Wiederholungsprüfung aus dem Pflichtgegenstand/den
 Pflichtgegenständen . . . . . . . . . . . . . . . . . . gemäß
 § 23 Abs. 3 des Schulunterrichtsgesetzes mit der Beurteilung
-. . . . . . . . . abgelegt.“ .
+. . . . . . . . . abgelegt.”.
 (5) In das Jahreszeugnis der Vorschulstufe (Anlage 3) (Anm.: Anlage nicht darstellbar) ist bei Vorliegen der in Abs. 1 Z 16 genannten Voraussetzungen der dort angeführte Vermerk mit der erforderlichen Ergänzung aufzunehmen.
 (6) In das Jahreszeugnis der Sonderschule für mehrfach behinderte Kinder und der Sonderschule für schwerstbehinderte Kinder (Anlage 4) (Anm.: Anlage nicht darstellbar) sind bei Vorliegen der in Abs. 1 Z 7, 9, 10, 12 oder 16 genannten Voraussetzungen die entsprechenden dort angeführten Vermerke mit der erforderlichen Ergänzung aufzunehmen.
 (6a) In das Jahreszeugnis der Polytechnischen Schule oder in einem Anhang zu diesem ist zu vermerken, ob und in welchem Ausmaß der Schüler in den Fachbereichen nach dem Lehrplan des Erweiterungsbereichs unterrichtet wurde.
@@ -244,10 +274,10 @@ Pflichtgegenständen . . . . . . . . . . . . . . . . . . gemäß
 (8) Im Falle schulautonomer Lehrplanbestimmungen sowie an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung kann im Zeugnisformular oder im Anhang zu diesem die jeweilige Stundentafel oder in anderer geeigneter Weise ein Hinweis auf die schulautonome Lehrplanbestimmung vermerkt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12122670","since":"1989-08-19"} -->
+<!-- {"label":"§ 4","id":"NOR40000148","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
 
-Lehrgangs- und Kurszeugnisse
-§ 4. Für die Lehrgangs- und Kurszeugnisse sind die Bestimmungen über die Jahreszeugnisse sinngemäß anzuwenden.
+**Lehrgangszeugnisse**
+§ 4. Für die Lehrgangszeugnisse sind die Bestimmungen über die Jahres- und Semesterzeugnisse sinngemäß anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12127149","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
@@ -267,27 +297,31 @@ Lehrgangs- und Kurszeugnisse
 „Er/Sie hat das Bildungsziel der Berufsschule für die Lehrberufe …………………..…. erreicht und damit die Berufsschulpflicht in diesen Lehrberufen erfüllt.“ .
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12126911","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
+<!-- {"label":"§ 6","id":"NOR40000149","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
 
 Reifeprüfungszeugnis, Reife- und Diplomprüfungszeugnis,
 Diplomprüfungszeugnis, Abschlußprüfungszeugnis
-§ 6. (1) Die Leistungen des Prüfungskandidaten bei einer allfälligen Vorprüfung zu einer Reifeprüfung oder einer Reife- und Diplomprüfung sind, mit Ausnahme der Vorprüfung in Form einer Fachbereichsarbeit an allgemeinbildenden höheren Schulen (Abs. 2), in einem Vorprüfungszeugnis (Anlagen 8 und 9) (Anm.: Anlagen nicht darstellbar) zu beurkunden. In das Vorprüfungszeugnis ist gegebenenfalls folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen: „Er/Sie ist berechtigt, die Vorprüfung zur Reifeprüfung/Reife- und Diplomprüfung aus dem/den Prüfungsgebiet(en) ...... zum ...... Termin ...... zu wiederholen.''.
-(2) Über die Vorprüfung in Form einer Fachbereichsarbeit im Rahmen der Reifeprüfung an allgemeinbildenden höheren Schulen ist nur dann ein Vorprüfungszeugnis (Anlage 8) (Anm.: Anlage nicht darstellbar) auszustellen, wenn die Beurteilung der Fachbereichsarbeit auf „Nicht genügend'' lautet. In das Vorprüfungszeugnis ist ein Vermerk über die Form der Vorprüfung als Fachbereichsarbeit sowie über das durch die negativ abgeschlossene Fachbereichsarbeit behandelte Thema aufzunehmen.
+§ 6. (1) Die Leistungen des Prüfungskandidaten bei einer allfälligen Vorprüfung zu einer Reifeprüfung oder einer Reife- und Diplomprüfung sind, mit Ausnahme der Vorprüfung in Form einer Fachbereichsarbeit an allgemeinbildenden höheren Schulen (Abs. 2), in einem Vorprüfungszeugnis (Anlagen 8 und 9) (Anm.: Anlagen nicht darstellbar) zu beurkunden. In das Vorprüfungszeugnis ist gegebenenfalls folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen: „Er/Sie ist berechtigt, die Vorprüfung zur Reifeprüfung/Reife- und Diplomprüfung aus dem/den Prüfungsgebiet(en) ...... zum ...... Termin ...... zu wiederholen.”.
+(2) Über die Vorprüfung in Form einer Fachbereichsarbeit im Rahmen der Reifeprüfung an allgemeinbildenden höheren Schulen ist nur dann ein Vorprüfungszeugnis (Anlage 8) (Anm.: Anlage nicht darstellbar) auszustellen, wenn die Beurteilung der Fachbereichsarbeit auf „Nicht genügend” lautet. In das Vorprüfungszeugnis ist ein Vermerk über die Form der Vorprüfung als Fachbereichsarbeit sowie über das durch die negativ abgeschlossene Fachbereichsarbeit behandelte Thema aufzunehmen.
 (3) In das Reifeprüfungszeugnis bzw. das Diplomprüfungszeugnis (Anlagen 5, 5a und 11) (Anm.: Anlagen nicht darstellbar), in das Reife- und Diplomprüfungszeugnis (Anlagen 5, 6 und 7) (Anm.: Anlagen nicht darstellbar) und in das Abschlußprüfungszeugnis (Anlage 12) (Anm.: Anlage nicht darstellbar) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
 - 1. für den Fall, daß Vorprüfungen abgelegt wurden, der Vermerk über die Ablegung (allenfalls mit dem Hinweis auf die Form der Vorprüfung als Fachbereichsarbeit sowie das durch die Fachbereichsarbeit behandelte Thema) und die Beurteilung der Vorprüfung; dies gilt nicht, wenn eine Vorprüfung in Form einer Fachbereichsarbeit an allgemeinbildenden höheren Schulen negativ beurteilt und die Reifeprüfung mit geänderter Prüfungsform fortgesetzt wurde;
 - 2. der Vermerk über einen etwaigen Entfall von Prüfungsgebieten;
 - 3. bei der Ablegung einer Schwerpunktprüfung den Pflichtgegenstand/die Pflichtgegenstände, in dem/denen die Schwerpunktprüfung abgelegt wurde;
-- 4. im Falle des Besuchs von Freigegenständen, die für die Berechtigung zum Besuch von Universitäten und Hochschulen künstlerischer Richtung von Bedeutung sind:
+- 3a. für den Fall, dass ein Prüfungsgebiet in Form einer Diplom- bzw. Abschlussarbeit abgelegt wurde oder dass bei der Aufgabenstellung in einem Prüfungsgebiet von einem Themenschwerpunkt, einem Projekt, einer Projektarbeit oder einer Abschluss- bzw. Diplomarbeit ausgegangen wurde, ist das Thema der Diplom- bzw. der Abschlussarbeit, des Themenschwerpunktes, des Projekts oder der Projektarbeit zu vermerken;
+- 4. im Falle des Besuchs von Freigegenständen, die für die Berechtigung zum Besuch von Universitäten von Bedeutung sind:
 „Er/Sie hat in der/im ..... Klasse/Jahrgang den Freigegenstand
 ......... im Gesamtausmaß von ... Wochenstunden erfolgreich
-besucht.'';
-- 5. Vermerke über allfällige Berechtigungen neben der Berechtigung zum Besuch von Universitäten und Hochschulen künstlerischer Richtung (z.B. über die Berechtigung zur Führung der Standesbezeichnung „Ingenieur'');
-- 6. wenn die Beurteilung in einem oder mehreren Prüfungsgebieten auf „Nicht genügend'' lautet:
-„Er/Sie ist gemäß § 40 Abs. 2/Abs. 4 des
-Schulunterrichtsgesetzes berechtigt, zum ... Termin ... zur
-Wiederholung der Reifeprüfung/Diplomprüfung/Reife- und
-Diplomprüfung/Abschlußprüfung aus dem/den
-Prüfungsgebiet(en) ... anzutreten.'';
+besucht.”;
+5. Vermerke über allfällige Berechtigungen neben der Berechtigung
+zum Besuch von Universitäten (z.B. über die Berechtigung zur
+Führung der Standesbezeichnung „Ingenieur”);
+6. wenn die Beurteilung in einem oder mehreren Prüfungsgebieten
+auf „Nicht genügend” lautet:
+„Er/Sie ist gemäß § 40 Abs. 1 des Schulunterrichtsgesetzes
+zur Wiederholung folgender Teilprüfungen der
+Reifeprüfung/Reife- und
+Diplomprüfung/Diplomprüfung/Abschlussprüfung berechtigt:
+..............................................„;”
 - 7. ein Vermerk über die allfällige Ablegung von mündlichen Teilprüfungen in einer lebenden Fremdsprache.
 (4) Bei erfolgreicher Ablegung der Reifeprüfung in den allgemeinbildenden höheren Schulen oder der Reife- und Diplomprüfung bzw. der Diplomprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik ist das Reifeprüfungszeugnis oder das Reife- und Diplomprüfungszeugnis bzw. das Diplomprüfungszeugnis mit dem Jahreszeugnis (Semesterzeugnis) über die letzte Schulstufe (bzw. das letzte Semester) zu verbinden.
 (5) An den berufsbildenden mittleren und höheren Schulen, den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik sowie an den Werkschulheimen und am Realgymnasium mit zusätzlicher Ausbildung in Metallurgie am Bundesrealgymnasium in Reutte ist in die Zeugnisse (Abs. 1 bis 4) die Angabe des Regellehrplanes aufzunehmen, nach dem unterrichtet worden ist. Hiebei ist die diesbezügliche Nummer des Bundesgesetzblattes zu zitieren, die Stundentafel wiederzugeben und sind allenfalls Hinweise auf Änderungen durch schulautonome Lehrplanbestimmungen aufzunehmen.
@@ -321,6 +355,16 @@ Sonderbestimmungen
 § 10. (1) Bei Besuch eines Unterrichtes, der im Rahmen eines Schulversuches geführt wird, kann ein darauf hinweisender Vermerk in das Zeugnis, gegebenenfalls unter Zitierung des Schulversuchsplanes, aufgenommen werden.
 (2) Bei Schulversuchen gemäß § 131a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der Fassung der Bundesgesetze BGBl. Nr. 327/1988 und BGBl. Nr. 408/1991 ist anstelle des Vermerkes gemäß Abs. 1 im Jahreszeugnis, Abschlußzeugnis sowie in der Schulbesuchsbestätigung jener Schulart, an der der Schulversuch geführt wird, bei den Unterrichtsgegenständen und Unterrichtsveranstaltungen der für das behinderte Kind gewählte Lehrplan (einschließlich der Schulstufe) insoweit zu vermerken, als er vom Lehrplan der Versuchsschule und der Schulstufe der Versuchsklasse abweicht.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR40000150","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
+
+Übergangsbestimmungen
+§ 11. (1) Abweichend von § 3 Abs. 1 Z 15a ist in die Jahreszeugnisse bis einschließlich zum Schuljahr 2000/01 für den Fall, dass ein Schüler die erste Stufe einer berufsbildenden mittleren oder höheren Schule oder einer höheren Anstalt der Lehrerbildung und der Erzieherbildung mit vier oder mehr „Nicht genügend” abgeschlossen hat (§ 82a des Schulunterrichtsgesetzes), folgender Vermerk aufzunehmen:
+„Er/Sie ist gemäß § 82a des Schulunterrichtsgesetzes zum
+einmaligen Wiederholen der 1. Klasse/des I. Jahrganges/des
+1. Semesters (... Schulstufe) berechtigt.”
+(2) Zeugnisformulare gemäß § 2 sind spätestens ab dem Schuljahr 2005/06 unter Zugrundelegung der Neuregelung der deutschen Rechtschreibung abzufassen. Zeugnisformulare, die in der alten Rechtschreibung abgefasst sind, können bis zum Ablauf des 31. August 2005 verwendet werden.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12126912","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
 
@@ -341,17 +385,43 @@ Inkrafttreten
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12127152","since":"1997-09-01","amended_by":"BGBl. II Nr. 130/1997"} -->
+<!-- {"label":"Anl. 2","id":"NOR40000152","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
 
-Anlage 2
-------------
----------------------------------------------------------------------
-Anlage nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+..................................................................
+Bezeichnung und Standort der Schule
+Schuljahr ......./.........
+Jahreszeugnis
+für ................................................................
+Familien- und Vorname(n)
+geboren am ............. Religionsbekenntnis ......................
+Schüler/Schülerin der/des .....Klasse/Jahrganges (.......Schulstufe)
+Schulart (Schulform bzw. Fachrichtung) .............................
+Verhalten in der Schule ............................................
+--------------------------------------------------------------------
+Pflichtgegenstände *)/Beurteilung
+--------------------------------------------------------------------
+--------------------------------------------------------------------
+Er/Sie hat an folgenden verbindlichen Übungen teilgenommen:
+--------------------------------------------------------------------
+--------------------------------------------------------------------
+Freigegenstände/Beurteilung
+--------------------------------------------------------------------
+--------------------------------------------------------------------
+Er/Sie hat an folgenden unverbindlichen Übungen teilgenommen:
+--------------------------------------------------------------------
+--------------------------------------------------------------------
+................................., am ......... .................
+............................... Rund- ............................
+Schulleiter siegel Klassen-/Jahrgangsvorstand
+------------------
+*) Bei Abweichen vom Lehrplan der oben angeführten Schulart bzw. Schulstufe ist der entsprechende Lehrplan anzuführen.
+Beurteilungsstufen: Sehr gut (1), Gut (2), Befriedigend (3), Genügend (4), Nicht genügend (5).
+Beurteilungsstufen für die Beurteilung des Verhaltens in der Schule:
+Sehr zufrieden stellend, Zufrieden stellend, Wenig zufrieden stellend, Nicht zufrieden stellend.
+Hauptschule, Polytechnische Schule: Deutsch, Lebende Fremdsprache und Mathematik zusätzlich zu den Beurteilungsstufen 1., 2. oder 3. Leistungsgruppe.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12122680","since":"1989-08-19"} -->
+<!-- {"label":"Anl. 3","id":"NOR40000153","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
 
 Anlage 3
 ------------
@@ -367,44 +437,28 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 (Anm.: Anlage 4 Jahreszeugnis und die Änderung, BGBl. Nr. 272/1993, sind als PDF dokumentiert.)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12127153","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
+<!-- {"label":"Anl. 5","id":"NOR40000154","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
 
-Anlage 5
-------------
----------------------------------------------------------------------
-Anlage nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Anlage 5**
+(Anm.: Das Reifeprüfungszeugnis und die Änderungen, BGBl. Nr. 303/1995, BGBl. II Nr. 130/1997 und BGBl. II Nr. 320/1999, sind als PDF dokumentiert.)
 
 ## Anl. 5a
-<!-- {"label":"Anl. 5a","id":"NOR12125902","since":"1995-06-01","amended_by":"BGBl. Nr. 303/1995"} -->
+<!-- {"label":"Anl. 5a","id":"NOR40000155","since":"1999-09-01"} -->
 
-Anlage 5a
------------
----------------------------------------------------------------------
-Anlage nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Anlage 5a**
+(Anm.: Das Reifeprüfungszeugnis und die Änderungen, BGBl. Nr. 303/1995 und BGBl. II Nr. 320/1999, sind als PDF dokumentiert.)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12126913","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
+<!-- {"label":"Anl. 6","id":"NOR40000156","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
 
-Anlage 6
-------------
----------------------------------------------------------------------
-Anlage nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Anlage 6**
+(Anm.: Das Reife- und Befähigungsprüfungszeugnis und die Änderungen, BGBl. Nr. 272/1993, BGBl. Nr. 303/1995, BGBl. II Nr. 130/1997, BGBl. II Nr. 401/1997 und BGBl. II Nr. 320/1999, sind als PDF dokumentiert.)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12126914","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
+<!-- {"label":"Anl. 7","id":"NOR40000157","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
 
-Anlage 7
-------------
----------------------------------------------------------------------
-Anlage nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Anlage 7**
+(Anm.: Das Reife- und Befähigungsprüfungszeugnis und die Änderungen, BGBl. Nr. 272/1993, BGBl. Nr. 303/1995, BGBl. II Nr. 130/1997, BGBl. II Nr. 401/1997 und BGBl. II Nr. 320/1999, sind als PDF dokumentiert.)
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR12127156","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
@@ -413,34 +467,22 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 (Anm.: Anlage 8 ist als PDF dokumentiert.)
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR12127157","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
+<!-- {"label":"Anl. 10","id":"NOR40000158","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
 
-Anlage 10
--------------
----------------------------------------------------------------------
-Anlage nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Anlage 10**
+(Anm.: Das Zeugnis und die Änderungen, BGBl. II Nr. 130/1997 und BGBl. II Nr. 320/1999, sind als PDF dokumentiert.)
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR12127158","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
+<!-- {"label":"Anl. 11","id":"NOR40000159","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
 
-Anlage 11
--------------
----------------------------------------------------------------------
-Anlage nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Anlage 11**
+(Anm.: Das Befähigungsprüfungszeugnis und die Änderungen, BGBl. Nr. 303/1995, BGBl. II Nr. 130/1997 und BGBl. II Nr. 320/1999, sind als PDF dokumentiert.)
 
 ## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR12122688","since":"1989-08-19"} -->
+<!-- {"label":"Anl. 12","id":"NOR40000160","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
 
-Anlage 12
--------------
----------------------------------------------------------------------
-Anlage nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Anlage 12**
+(Anm.: Das Abschlussprüfungszeugnis und die Änderung, BGBl. II Nr. 320/1999, sind als PDF dokumentiert.)
 
 ## Anl. 13
 <!-- {"label":"Anl. 13","id":"NOR12124830","since":"1993-04-01","amended_by":"BGBl. Nr. 272/1993"} -->
