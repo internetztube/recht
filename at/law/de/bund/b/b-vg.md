@@ -782,11 +782,12 @@ Artikel 68. (1) Der Bundespräsident ist für die Ausübung seiner Funktionen de
 (3) Zu einem Beschluß, mit dem eine Anklage im Sinne des Artikels 142 erhoben wird, bedarf es der Anwesenheit von mehr als der Hälfte der Mitglieder jedes der beiden Vertretungskörper und einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 
 ## Art. 69
-<!-- {"label":"Art. 69","id":"NOR12002743","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 69","id":"NOR12016144","since":"1997-09-01","amended_by":"BGBl. I Nr. 87/1997"} -->
 
-**2. Bundesregierung.**
+2. Bundesregierung.
 Artikel 69. (1) Mit den obersten Verwaltungsgeschäften des Bundes sind, soweit diese nicht dem Bundespräsidenten übertragen sind, der Bundeskanzler, der Vizekanzler und die übrigen Bundesminister betraut. Sie bilden in ihrer Gesamtheit die Bundesregierung unter dem Vorsitz des Bundeskanzlers.
-(2) Der Vizekanzler ist zur Vertretung des Bundeskanzlers in dessen gesamtem Wirkungsbereich berufen. Sind der Bundeskanzler und der Vizekanzler gleichzeitig verhindert, betraut der Bundespräsident ein Mitglied der Bundesregierung mit der Vertretung des Bundeskanzlers.
+(2) Der Vizekanzler ist zur Vertretung des Bundeskanzlers in dessen gesamtem Wirkungsbereich berufen. Für den Fall der gleichzeitigen Verhinderung des Bundeskanzlers und des Vizekanzlers betraut der Bundespräsident ein Mitglied der Bundesregierung mit der Vertretung. Sind der Bundeskanzler und der Vizekanzler gleichzeitig verhindert, ohne daß ein Vertreter bestellt worden ist, so wird der Bundeskanzler durch das dienstälteste, bei gleichem Dienstalter durch das an Jahren älteste, nicht verhinderte Mitglied der Bundesregierung vertreten.
+(3) Die Bundesregierung ist beschlußfähig, wenn mehr als die Hälfte ihrer Mitglieder anwesend ist.
 
 ## Art. 70
 <!-- {"label":"Art. 70","id":"NOR12008101","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
@@ -808,10 +809,11 @@ Artikel 72. (1) Die Mitglieder der Bundesregierung werden vor Antritt ihres Amte
 (3) Diese Bestimmungen sind auch auf die Fälle des Artikels 71 sinngemäß anzuwenden.
 
 ## Art. 73
-<!-- {"label":"Art. 73","id":"NOR12015132","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 73","id":"NOR12016145","since":"1997-09-01","amended_by":"BGBl. I Nr. 87/1997"} -->
 
-Art. 73. (1) Im Falle der zeitweiligen Verhinderung eines Bundesministers betraut der Bundespräsident einen der Bundesminister, einen dem verhinderten Bundesminister beigegebenen Staatssekretär oder einen leitenden Beamten des betreffenden Bundesministeriums mit der Vertretung. Dieser Vertreter trägt die gleiche Verantwortung wie ein Bundesminister (Art. 76).
+Art. 73. (1) Im Falle der zeitweiligen Verhinderung eines Bundesministers betraut der Bundespräsident auf Vorschlag des Bundeskanzlers im Einvernehmen mit dem zu vertretenden Bundesminister oder, falls dies nicht möglich ist, im Einvernehmen mit dem Vizekanzler einen der Bundesminister, einen dem verhinderten Bundesminister beigegebenen Staatssekretär oder einen leitenden Beamten des betreffenden Bundesministeriums mit der Vertretung. Dieser Vertreter trägt die gleiche Verantwortung wie ein Bundesminister (Art. 76). Ein Aufenthalt in einem anderen Mitgliedstaat der Europäischen Union gilt nicht als Verhinderung.
 (2) Der jeweils zuständige Bundesminister kann die Befugnis, an den Tagungen des Rates der Europäischen Union teilzunehmen und in diesem Rahmen zu einem bestimmten Vorhaben die Verhandlungen zu führen und die Stimme abzugeben, einem anderen Bundesminister oder einem Staatssekretär übertragen.
+(3) Ein Mitglied der Bundesregierung, das sich in einem anderen Mitgliedstaat der Europäischen Union aufhält, kann seine Angelegenheiten im Nationalrat oder Bundesrat durch einen ihm beigegebenen Staatssekretär oder einen anderen Bundesminister wahrnehmen lassen. Ein Mitglied der Bundesregierung, das nicht vertreten ist, kann sein Stimmrecht in der Bundesregierung einem anderen Bundesminister übertragen; seine Verantwortlichkeit wird dadurch nicht berührt. Das Stimmrecht kann nur einem Mitglied der Bundesregierung übertragen werden, das nicht bereits mit der Vertretung eines anderen Mitgliedes der Bundesregierung betraut ist und dem nicht schon ein Stimmrecht übertragen worden ist.
 
 ## Art. 74
 <!-- {"label":"Art. 74","id":"NOR12012630","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
@@ -1581,9 +1583,9 @@ Art. 148b. (1) Alle Organe des Bundes, der Länder und der Gemeinden haben die V
 Artikel 148c. Die Volksanwaltschaft kann den mit den obersten Verwaltungsgeschäften des Bundes betrauten Organen Empfehlungen für die in einem bestimmten Fall oder aus Anlaß eines bestimmten Falles zu treffenden Maßnahmen erteilen. In Angelegenheiten der Selbstverwaltung oder der Verwaltung durch weisungsfreie Behörden kann die Volksanwaltschaft dem zuständigen Organ der Selbstverwaltung oder der weisungsfreien Behörde Empfehlungen erteilen; derartige Empfehlungen sind auch dem obersten Verwaltungsorgan des Bundes zur Kenntnis zu bringen. Das betreffende Organ hat binnen einer bundesgesetzlich zu bestimmenden Frist entweder diesen Empfehlungen zu entsprechen und dies der Volksanwaltschaft mitzuteilen oder schriftlich zu begründen, warum der Empfehlung nicht entsprochen wurde.
 
 ## Art. 148d
-<!-- {"label":"Art. 148d","id":"NOR12011584","since":"1986-07-01","amended_by":"BGBl. Nr. 212/1986"} -->
+<!-- {"label":"Art. 148d","id":"NOR12016151","since":"1997-09-01","amended_by":"BGBl. I Nr. 87/1997"} -->
 
-Art. 148d. Die Volksanwaltschaft hat dem Nationalrat jährlich über ihre Tätigkeit zu berichten. Die Mitglieder der Volksanwaltschaft haben das Recht, an den Verhandlungen über die Berichte der Volksanwaltschaft und die die Volksanwaltschaft betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes im Nationalrat und in seinen Ausschüssen (Unterausschüssen) teilzunehmen und auf ihr Verlangen jedesmal gehört zu werden. Näheres bestimmt das Bundesgesetz über die Geschäftsordnung des Nationalrates.
+Artikel 148d. Die Volksanwaltschaft hat dem Nationalrat und dem Bundesrat jährlich über ihre Tätigkeit zu berichten. Die Mitglieder der Volksanwaltschaft haben das Recht, an den Verhandlungen über die Berichte der Volksanwaltschaft im Nationalrat und im Bundesrat sowie in deren Ausschüssen (Unterausschüssen) teilzunehmen und auf ihr Verlangen jedesmal gehört zu werden. Dieses Recht steht den Mitgliedern der Volksanwaltschaft auch hinsichtlich der Verhandlungen über die die Volksanwaltschaft betreffenden Kapitel des Entwurfes des Bundesfinanzgesetzes im Nationalrat und in seinen Ausschüssen (Unterausschüssen) zu. Näheres bestimmen das Bundesgesetz über die Geschäftsordnung des Nationalrates und die Geschäftsordnung des Bundesrates.
 
 ## Art. 148e
 <!-- {"label":"Art. 148e","id":"NOR12010043","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
