@@ -79,9 +79,9 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 (2) Der Auslagenersatz des Bundespräsidenten und des Bundeskanzlers beträgt 30 vH, der Auslagenersatz der übrigen Mitglieder der Bundesregierung, der Landeshauptmänner, des Präsidenten des Rechnungshofes, der Staatssekretäre, der Mitglieder der Volksanwaltschaft, der Präsidenten des Nationalrates, des Vorsitzenden des Bundesrates und seiner Stellvertreter beträgt 40 vH, der Auslagenersatz der übrigen Mitglieder des Nationalrates und des Bundesrates beträgt 25 vH des nach Abs. 1 zu ermittelnden Bezuges.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR12015405","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR12015565","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
-§ 10. (1) Der Bundespräsident, Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder der Volksanwaltschaft, Landeshauptmänner und der Präsident des Rechnungshofes erleiden, wenn sie Bedienstete einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds sind, deren Dienstrecht hinsichtlich Gesetzgebung in die Kompetenz des Bundes fällt, als solche in ihrer dienst- und besoldungsrechtlichen Stellung keine Einbuße. Ihr Diensteinkommen, ihre Ruhe- oder Versorgungsgenüsse werden jedoch, solange sie einen im § 5 oder § 6 bezeichneten Bezug erhalten, so weit stillgelegt, als sie nicht einen Bezug auf Grund dieses Gesetzes übersteigen. Die Zeit der Stillegung ist für die Bemessung des Ruhe- oder Versorgungsgenusses ohne Leistung eines Pensionsbeitrages anrechenbar.
+§ 10. (1) Der Bundespräsident, Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder der Volksanwaltschaft, Landeshauptmänner und der Präsident des Rechnungshofes erleiden, wenn sie Bedienstete einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds sind, deren Dienstrecht hinsichtlich Gesetzgebung in die Kompetenz des Bundes fällt, als solche in ihrer dienst- und besoldungsrechtlichen Stellung keine Einbuße. Ihre Ruhe- und Versorgungsbezüge und - soweit § 13 Abs. 9a des Gehaltsgesetzes 1956 nicht anderes bestimmt - ihre Dienstbezüge sind jedoch, solange sie einen im § 5 oder § 6 bezeichneten Bezug erhalten, so weit stillzulegen, als sie nicht einen Bezug auf Grund dieses Gesetzes übersteigen. Die Zeit der Stillegung ist für die Bemessung des Ruhe- oder Versorgungsgenusses nur anrechenbar, wenn hiefür ein Pensionsbeitrag entrichtet wird.
 (2) Beim Bundespräsidenten, bei Mitgliedern der Bundesregierung, bei Staatssekretären, bei Mitgliedern der Volksanwaltschaft, bei Landeshauptmännern und beim Präsidenten des Rechnungshofes, die Bedienstete (Empfänger eines Ruhe- oder Versorgungsgenusses) einer öffentlich-rechtlichen Körperschaft, einer solchen Stiftung, Anstalt oder eines solchen Fonds sind, deren Dienstrecht hinsichtlich Gesetzgebung nicht in die Kompetenz des Bundes fällt, verringert sich der im § 5 oder § 6 genannte Bezug um ihr Nettodiensteinkommen (um ihren Nettoruhe- oder Nettoversorgungsgenuß), soweit nicht in den für sie geltenden Dienstrechtsvorschriften die Stillegung des Diensteinkommens (Ruhe- bzw. Versorgungsgenusses) für den Fall vorgesehen ist, daß sie einen im § 5 oder § 6 genannten Bezug erhalten. Unter dem Nettodiensteinkommen (Nettoruhe-, Nettoversorgungsgenuß) sind die steuerpflichtigen Einkünfte aus Dienstverhältnissen im Sinne des ersten Satzes (der steuerpflichtige Ruhe-, Versorgungsgenuß), vermindert um die darauf entfallende Lohnsteuer, zu verstehen.
 (3) Solange der Bundespräsident, Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder der Volksanwaltschaft, Landeshauptmänner oder der Präsident des Rechnungshofes einen Bezug nach § 5 oder § 6 erhalten, werden Ruhebezüge als ehemaliges Mitglied des Nationalrates, des Bundesrates oder des Europäischen Parlaments stillgelegt. Beziehen solche Organe einen Ruhebezug als ehemaliges Mitglied eines Landtages oder einer Landesregierung, so verringert sich der nach § 5 oder § 6 gebührende Bezug um diese Nettoruhebezüge.
 (4) Besteht neben dem Anspruch auf Bezug oder Ruhebezug nach diesem Bundesgesetz ein Anspruch auf Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so ist der Bezug oder Ruhebezug nach diesem Bundesgesetz nur in dem Ausmaß auszuzahlen, um den er den gebührenden Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften übersteigt.
@@ -94,7 +94,7 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 § 11. Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12015539","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12016269","since":"1997-01-01","amended_by":"BGBl. I Nr. 3/1997"} -->
 
 § 12. (1) Die obersten Organe haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
 (2) Der monatliche Pensionsbeitrag beträgt für
@@ -234,7 +234,7 @@ auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Fu
 (3) Die Abs. 1 und 2 finden auf Dienstreisen insoweit keine Anwendung, als ihre Kosten vom Bund unmittelbar getragen werden (Staatsreisen).
 
 ## Art. 3 § 19a
-<!-- {"label":"Art. 3 § 19a","id":"NOR12015540","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"Art. 3 § 19a","id":"NOR12016270","since":"1997-01-01","amended_by":"BGBl. I Nr. 3/1997"} -->
 
 § 19a. Für die Zeit vom 1. Jänner 1996 bis zum 31. Dezember 1996 erhöhen sich
 - 1. der nach § 12 Abs. 2 Z 1 lit. b für Mitglieder des Nationalrates und des Bundesrates und der nach § 23g Abs. 2 Z 2 für Mitglieder des Europäischen Parlaments vorgesehene Pensionsbeitrag von 14,5% auf 18,49%,
@@ -295,7 +295,7 @@ auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Fu
 § 23f. Auf die Ermittlung der Höhe der Sonderzahlung ist § 3 Abs. 3 des Gehaltsgesetzes 1956 anzuwenden.
 
 ## Art. 3 § 23g
-<!-- {"label":"Art. 3 § 23g","id":"NOR12015541","since":"1996-01-01","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"Art. 3 § 23g","id":"NOR12016271","since":"1997-01-01","amended_by":"BGBl. I Nr. 3/1997"} -->
 
 § 23g. (1) Die Mitglieder des Europäischen Parlaments haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
 (2) Der monatliche Pensionsbeitrag für die Mitglieder des
@@ -334,11 +334,24 @@ der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung 
 (3) Die Mitglieder des Europäischen Parlaments haben darüber hinaus Anspruch auf einen Ersatz der Kosten für ihre Schlafwagenplätze oder Flugkarten, sofern sie in Ausübung des Mandats innerhalb des Gebietes der Republik Österreich einen Schlafwagen oder ein Flugzeug benützen. Die Gebühr für die Benützung des Schlafwagens oder des Flugzeuges wird gegen Vorweis der Schlafwagen- oder Flugkarte und Abgabe einer schriftlichen Erklärung, daß die Reise in Ausübung des Mandats erfolgte, von der Parlamentsdirektion vergütet.
 (4) Den Mitgliedern des Europäischen Parlaments gebührt eine für die Bemessung des Ruhebezuges nicht anrechenbare Entfernungszulage zur Abgeltung aller mit innerstaatlichen Reisen in Ausübung des Mandats verbundenen Aufwendungen. Diese beträgt 20% des Bezuges eines Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6. Die Entfernungszulage gebührt zwölfmal jährlich.
 
-## Art. 4 § 24
-<!-- {"label":"Art. 4 § 24","id":"NOR12007571","since":"1972-07-01"} -->
+## Art. 3 § 23j
+<!-- {"label":"Art. 3 § 23j","id":"NOR12015572","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
-ABSCHNITT II
-Artikel IV
+**ABSCHNITT II**
+**Artikel IIIb**
+**Verzicht auf Pensionsversorgung**
+§ 23j. (1) Die in den §§ 24 Abs. 1, 34 Abs. 1, 35 Abs. 1 und 44a Abs. 1 genannten Personen erwerben mit dem Tag der Angelobung aus Anlaß der erstmaligen Übernahme einer der in diesem Bundesgesetz geregelten Funktionen für sich und ihre Angehörigen Anwartschaft auf Pensionsversorgung nach den Art. IV bis VIa, es sei denn, daß sie auf diese Anwartschaft verzichten. Durch diesen Verzicht erlöschen alle bereits erworbenen Anwartschaften auf Pensionsversorgung nach Art. IV bis VIa dieses Bundesgesetzes.
+(2) Der Verzicht auf Pensionsversorgung ist endgültig und unwiderruflich. Eine infolge einer wirksamen Verzichtserklärung erloschene Anwartschaft auf Pensionsversorgung lebt
+- 1. weder durch die neuerliche Übernahme einer bereits innegehabten,
+- 2. noch durch die Übernahme einer anderen in diesem Bundesgesetz geregelten Funktion
+wieder auf.
+(3) Der Verzicht bedarf zu seiner Wirksamkeit der gerichtlichen oder notariellen Beglaubigung und bedarf keiner Annahme.
+(4) Im Falle eines nach der Angelobung geleisteten Verzichts sind bereits entrichtete Pensionsbeiträge nicht rückzuerstatten.
+
+## Art. 4 § 24
+<!-- {"label":"Art. 4 § 24","id":"NOR12015573","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
+
+**Artikel IV**
 § 24. (1) Einem Mitglied des Nationalrates oder des Bundesrates gebührt nach Maßgabe der folgenden Bestimmungen auf Antrag ein monatlicher Ruhebezug, wenn die ruhebezugsfähige Gesamtzeit (§ 25 Abs. 2) mindestens zehn Jahre beträgt.
 (2) Der § 8 des Pensionsgesetzes 1965, BGBl. Nr. 340, ist mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der Dienstunfähigkeit die Unfähigkeit zur weiteren Funktionsausübung und an die Stelle der ruhegenußfähigen Gesamtdienstzeit die ruhebezugsfähige Gesamtzeit zu treten hat.
 
@@ -427,9 +440,9 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nation
 § 30a. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
 
 ## Art. 4 § 31
-<!-- {"label":"Art. 4 § 31","id":"NOR12015424","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 4 § 31","id":"NOR12015574","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
-§ 31. Die §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2 und 5 bis 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 sind anzuwenden.
+§ 31. Die §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2 und 5 bis 6, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 sind anzuwenden.
 
 ## Art. 4 § 32
 <!-- {"label":"Art. 4 § 32","id":"NOR12007580","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
@@ -443,14 +456,14 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nation
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 5 § 34
-<!-- {"label":"Art. 5 § 34","id":"NOR12015086","since":"1995-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"Art. 5 § 34","id":"NOR12015575","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 Artikel V
 § 34. (1) Dem Bundespräsidenten gebührt nach Beendigung seiner Amtstätigkeit, solange er weder eine öffentliche Amtstätigkeit ausübt noch einer Erwerbstätigkeit nachgeht, ein Ruhebezug im Ausmaß von 80 v. H. seines Bezuges.
 (2) Die Hinterbliebenen des Bundespräsidenten haben nach Maßgabe der Bestimmungen des § 28 Abs. 2 Anspruch auf Versorgungsbezüge.
 (3) Auf das Ausmaß des Witwen- und Witwerversorgungsbezuges und des Waisenversorgungsbezuges sind die §§ 29 bis 29b mit folgenden Maßgaben anzuwenden:
 1. Als Berechnungsgrundlage des verstorbenen Bundespräsidenten gilt der Bezug nach § 5. 2. Als Ruhebezug gilt der Ruhebezug nach Abs. 1.
-(4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
+(4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
 (5) Auf die nach Abs. 1 bis 4 zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß anzuwenden.
 
 ## Art. 6
@@ -473,11 +486,11 @@ Artikel VI
 (6) Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 
 ## Art. 6 § 36
-<!-- {"label":"Art. 6 § 36","id":"NOR12015871","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"Art. 6 § 36","id":"NOR12015576","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 § 36. (1) Wird ein oberstes Organ im Sinne des § 35 Abs. 1 während der Ausübung seiner Funktion durch Krankheit oder Unfall zur weiteren Funktionsausübung unfähig und beträgt die Funktionsdauer unter Berücksichtigung der Bestimmungen des § 35 Abs. 3 bis 6 noch nicht vier Jahre, dann ist es so zu behandeln, als ob es eine Funktionsdauer von vier Jahren aufzuweisen hätte.
 (2) Die Bestimmungen des § 9 Abs. 1 und 3 bis 5 des Pensionsgesetzes 1965 sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der obersten Dienstbehörde die Bundesregierung, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
-(3) (Verfassungsbestimmung) Hinsichtlich des Präsidenten und des Vizepräsidenten des Rechnungshofes hat im Sinne des Abs. 2 der Präsident des Nationalrates an die Stelle der obersten Dienstbehörde zu treten.
+(3) (Verfassungsbestimmung) Hinsichtlich des Präsidenten des Rechnungshofes hat im Sinne des Abs. 2 der Präsident des Nationalrates an die Stelle der obersten Dienstbehörde zu treten.
 
 ## Art. 6 § 37
 <!-- {"label":"Art. 6 § 37","id":"NOR12015860","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -550,9 +563,9 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 38 mit der Maßgabe anzuwenden, daß bei der im § 38 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 35 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## Art. 6 § 44
-<!-- {"label":"Art. 6 § 44","id":"NOR12015425","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 6 § 44","id":"NOR12015577","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
-§ 44. (1) Auf die in diesem Artikel geregelte Versorgung sind die §§ 11, 13, 16 Abs. 1, 20 Abs. 2 und 5 bis 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 anzuwenden.
+§ 44. (1) Auf die in diesem Artikel geregelte Versorgung sind die §§ 11, 13, 16 Abs. 1, 20 Abs. 2 und 5 bis 6, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 anzuwenden.
 (2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat.
 
 ## Art. 6 § 44a
@@ -641,9 +654,9 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
 § 44i. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
 
 ## Art. 6 § 44j
-<!-- {"label":"Art. 6 § 44j","id":"NOR12015426","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 6 § 44j","id":"NOR12015578","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
-§ 44j. Die §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2 und 5 bis 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 sind anzuwenden.
+§ 44j. Die §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2 und 5 bis 6, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 3, 42 bis 45 und 63 Abs. 4 des Pensionsgesetzes 1965 sind anzuwenden.
 
 ## Art. 6 § 44k
 <!-- {"label":"Art. 6 § 44k","id":"NOR12015422","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -657,7 +670,7 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Europäischen Parlaments, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Europäischen Parlaments nur dann bei der Ermittlung des Ruhe(Versorgungs)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 6 § 44m
-<!-- {"label":"Art. 6 § 44m","id":"NOR12015862","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 6 § 44m","id":"NOR12016272","since":"1997-01-01","amended_by":"BGBl. I Nr. 3/1997"} -->
 
 Artikel VIb
 § 44m. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
@@ -765,6 +778,11 @@ Für diese obersten Organe gelten aber folgende Bestimmungen:
 <!-- {"label":"Art. 7 § 49b","id":"NOR12014554","since":"1995-01-01","amended_by":"BGBl. Nr. 334/1993"} -->
 
 § 49b. Auf Versorgungsbezüge für Hinterbliebene, die schon vor dem 1. Jänner 1995 Anspruch auf Versorgungsbezug erworben haben, sind die am 31. Dezember 1994 geltenden Bestimmungen über die Versorgungsbezüge weiterhin und § 62a Abs. 2 des Pensionsgesetzes 1965 anzuwenden.
+
+## Art. 7 § 49c
+<!-- {"label":"Art. 7 § 49c","id":"NOR12015580","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
+
+§ 49c. § 23j ist nur auf Personen anzuwenden, die am 31. Dezember 1996 noch keine Anwartschaft auf Pensionsversorgung nach Art. IV bis VIa dieses Bundesgesetzes erworben haben.
 
 ## Art. 7 § 50
 <!-- {"label":"Art. 7 § 50","id":"NOR12015347","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
