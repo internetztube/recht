@@ -13,7 +13,7 @@ language_status: "official"
 # Umsatzsteuergesetz 1994 – Anhang (Binnenmarkt)
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12057907","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"Art. 1","id":"NOR40018955","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **Innergemeinschaftlicher Erwerb**
 Art. 1. (1) Der Umsatzsteuer unterliegt auch der innergemeinschaftliche Erwerb im Inland gegen Entgelt.
@@ -42,7 +42,7 @@ Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in
   - a) ein Unternehmer, der nur steuerfreie Umsätze ausführt, die zum Ausschluß vom Vorsteuerabzug führen,
   - b) ein Unternehmer, der den Gegenstand zur Ausführung von Umsätzen verwendet, für die die Steuer nach den Durchschnittssätzen des § 22 festgesetzt ist, oder
   - c) eine juristische Person, die nicht Unternehmer ist oder die den Gegenstand nicht für ihr Unternehmen erwirbt, und
-- 2. der Gesamtbetrag der Entgelte für Erwerbe im Sinne des Abs. 2 Z 1 und des Abs. 3 hat den Betrag von 150 000 S im vorangegangenen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen (Erwerbsschwelle); ab dem Entgelt für den Erwerb, mit dem im laufenden Jahr die Erwerbsschwelle überstiegen wird, unterliegt der Erwerb der Besteuerung. In die Erwerbsschwelle sind die Entgelte für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren nicht einzubeziehen.
+- 2. der Gesamtbetrag der Entgelte für Erwerbe im Sinne des Abs. 2 Z 1 und des Abs. 3 hat den Betrag von 11 000 Euro im vorangegangenen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen (Erwerbsschwelle); ab dem Entgelt für den Erwerb, mit dem im laufenden Jahr die Erwerbsschwelle überstiegen wird, unterliegt der Erwerb der Besteuerung. In die Erwerbsschwelle sind die Entgelte für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren nicht einzubeziehen.
 (5) Der Erwerber kann auf die Anwendung des Abs. 4 verzichten. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, schriftlich zu erklären und bindet den Erwerber mindestens für zwei Kalenderjahre. Die Erklärung kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
 (6) Abs. 4 gilt nicht für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren. Verbrauchsteuerpflichtige Waren im Sinne dieses Gesetzes sind Mineralöle, Alkohol und alkoholische Getränke sowie Tabakwaren.
 Erwerb neuer Fahrzeuge
@@ -69,7 +69,7 @@ Diese Einrichtungen gelten nicht als Erwerber im Sinne des Abs. 2 Z 2. Die Abs. 
 Art. 2. Wer im Inland ein neues Fahrzeug liefert, das bei der Lieferung in das übrige Gemeinschaftsgebiet gelangt, wird, wenn er nicht Unternehmer im Sinne des § 2 ist, für diese Lieferung wie ein Unternehmer behandelt. Dasselbe gilt, wenn der Lieferer eines neuen Fahrzeugs Unternehmer im Sinne des § 2 ist und die Lieferung nicht im Rahmen des Unternehmens ausführt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12057908","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"Art. 3","id":"NOR40018956","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **Lieferung**
 Art. 3. (1) Als Lieferung gegen Entgelt gilt:
@@ -93,7 +93,7 @@ Versandhandel
   - d) eine juristische Person ist, die nicht Unternehmer ist oder die den Gegenstand nicht für ihr Unternehmen erwirbt,
 und als einer der in den lit. a bis d genannten Abnehmer weder die maßgebende Erwerbsschwelle (Art. 1 Abs. 4 Z 2) überschreitet noch auf ihre Anwendung verzichtet. Im Fall der Beendigung der Beförderung oder Versendung im Gebiet eines anderen Mitgliedstaates ist die von diesem Mitgliedstaat festgesetzte Erwerbsschwelle maßgebend.
 (5) Abs. 3 ist anzuwenden, wenn der Gesamtbetrag der Entgelte, der den Lieferungen in den jeweiligen Mitgliedstaat zuzurechnen ist, bei dem Lieferer im vorangegangenen Kalenderjahr die maßgebliche Lieferschwelle überstiegen hat. Weiters ist Abs. 3 ab dem Entgelt für die Lieferung, mit dem im laufenden Kalenderjahr die Lieferschwelle überstiegen wird, anzuwenden. Maßgebende Lieferschwelle ist
-- 1. im Fall der Beendigung der Beförderung oder Versendung im Inland der Betrag von 1,4 Millionen Schilling,
+- 1. im Fall der Beendigung der Beförderung oder Versendung im Inland der Betrag von 100 000 Euro,
 - 2. im Fall der Beendigung der Beförderung oder Versendung im Gebiet eines anderen Mitgliedstaates der von diesem Mitgliedstaat festgesetzte Betrag.
 (6) Wird die maßgebliche Lieferschwelle nicht überschritten, gilt die Lieferung auch dann am Ort der Beendigung der Beförderung oder Versendung als ausgeführt, wenn der Lieferer auf die Anwendung des Abs. 5 verzichtet. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals eine Lieferung im Sinne des Abs. 3 getätigt worden ist, schriftlich zu erklären. Er bindet den Lieferer mindestens für zwei Kalenderjahre. Die Erklärung kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals eine Lieferung im Sinne des Abs. 3 getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
 (7) Die Abs. 3 bis 6 gelten nicht für die Lieferung neuer Fahrzeuge. Abs. 4 Z 2 und Abs. 5 gelten nicht für die Lieferung verbrauchsteuerpflichtiger Waren.
@@ -216,7 +216,7 @@ Art. 20. (1) Bei der Berechnung der Steuer ist die Summe der Umsätze gem. Art. 
 (2) Beim innergemeinschaftlichen Erwerb neuer Fahrzeuge durch andere Erwerber als die in Art. 1 Abs. 2 Z 2 genannten Personen ist die Steuer für jeden einzelnen steuerpflichtigen Erwerb zu berechnen (Fahrzeugeinzelbesteuerung).
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR12054870","since":"1996-12-31","amended_by":"BGBl. Nr. 756/1996"} -->
+<!-- {"label":"Art. 21","id":"NOR40018957","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 Voranmeldung und Vorauszahlung, Veranlagung
 **Nichtunternehmer**
@@ -240,7 +240,7 @@ Art. 21. (1) Die Bestimmung des § 21 gilt sinngemäß auch für juristische Per
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 756/1996)
 (7) Die Angaben nach Abs. 6 Z 1 und 2 sind für den Meldezeitraum zu machen, in dem die Rechnung für die innergemeinschaftliche Warenlieferung ausgestellt wird, spätestens jedoch für den Meldezeitraum, in dem der auf die Ausführung der innergemeinschaftlichen Warenlieferung folgende Monat endet.
 (8) Erkennt der Unternehmer nachträglich, daß eine von ihm abgegebene Zusammenfassende Meldung unrichtig oder unvollständig ist, so ist er verpflichtet, die ursprüngliche Zusammenfassende Meldung innerhalb eines Monates zu berichtigen.
-(9) Die Zusammenfassende Meldung gilt als Steuererklärung. § 135 der Bundesabgabenordnung ist sinngemäß mit der Maßgabe anzuwenden, daß der Verspätungszuschlag 1% der Summe aller nach Abs. 6 Z 1 lit. b und Z 2 lit. b zu meldenden Bemessungsgrundlagen für innergemeinschaftliche Warenlieferungen im Sinne des Abs. 4 nicht übersteigen und höchstens 30 000 S betragen darf.
+(9) Die Zusammenfassende Meldung gilt als Steuererklärung. § 135 der Bundesabgabenordnung ist sinngemäß mit der Maßgabe anzuwenden, daß der Verspätungszuschlag 1% der Summe aller nach Abs. 6 Z 1 lit. b und Z 2 lit. b zu meldenden Bemessungsgrundlagen für innergemeinschaftliche Warenlieferungen im Sinne des Abs. 4 nicht übersteigen und höchstens 2 200 Euro betragen darf.
 (10) Die Zusammenfassende Meldung kann im Wege des Datenträgeraustausches oder der automationsunterstützten Datenübermittlung abgegeben werden. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt der Meldung und das Verfahren des Datenträgeraustausches und der automationsunterstützten Datenübermittlung mit Verordnung festzulegen. In der Verordnung kann vorgesehen werden, daß sich der Unternehmer einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle zu bedienen hat; weiters kann ein von Abs. 3 abweichender Abgabetermin bestimmt werden.
 **Gesonderte Erklärung innergemeinschaftlicher Lieferungen im Besteuerungsverfahren**
 (11) Der Unternehmer im Sinne des § 2 hat für jeden Voranmeldungszeitraum in der Voranmeldung (§ 21 Abs. 1 und 2) die Bemessungsgrundlagen seiner innergemeinschaftlichen Lieferungen und seiner Lieferungen im Sinne des Art. 25 Abs. 5 gesondert zu erklären. Die Angaben sind in dem Voranmeldungszeitraum zu machen, in dem die Rechnung für die innergemeinschaftliche Lieferung ausgestellt wird, spätestens jedoch in dem Voranmeldungszeitraum, in dem der auf die Ausführung der innergemeinschaftlichen Lieferung folgende Monat endet. Der zweite Satz gilt für die Steuererklärung (§ 21 Abs. 4) entsprechend.
