@@ -37,13 +37,16 @@ language_status: "official"
 § 6. Der Bundesminister für Finanzen ist ermächtigt, zu Ende des Jahres 1995 bestehende Rücklagen von Katastrophenfondsmitteln aufzulösen.
 
 ## Art. 66 § 3
-<!-- {"label":"Art. 66 § 3","id":"NOR12056097","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"Art. 66 § 3","id":"NOR12057735","since":"1999-01-01","amended_by":"BGBl. I Nr. 78/1999"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2 sind wie folgt zu verwenden:
 - 1. 6,25 vH für den Bund, 2,79 vH für die Länder und 7,67 vH für die Gemeinden für die zusätzliche Finanzierung von Maßnahmen zur Beseitigung von außergewöhnlichen Schäden, die durch Hochwasser, Erdrutsch, Vermurung, Lawinen, Erdbeben, Schneedruck, Orkan, Bergsturz und Hagel im Vermögen dieser Gebietskörperschaften eingetreten sind.
 - 2. 7,16 vH zur Beschaffung von Einsatzgeräten der Feuerwehren durch die Länder. Die Einsatzgeräte müssen Ausstattungen aufweisen, die entweder zur Beseitigung der in Z 1 genannten Schäden dienen oder zur Beseitigung von Katastrophenschäden im weiteren Sinne geeignet sind. Die Mittel sind den einzelnen Ländern nach der Volkszahl zur Verfügung zu stellen. Die Volkszahl bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
-- 3. 3,55 vH zur Deckung außerordentlicher Erfordernisse, die einem Land durch finanzielle Hilfe zur Beseitigung außergewöhnlicher Schäden gemäß Z 1 im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften entstehen. Hagelschäden an landwirtschaftlichen Kulturen sind nicht anzuerkennen, soweit sie versicherungsfähig gewesen sind. Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium für Finanzen innerhalb eines Zeitraumes von drei Jahren, gerechnet vom Tag, an dem der einzelne Schadenfall eingetreten ist, einzubringen. Das Land hat auch zur Frage der Versicherungsfähigkeit bei Hagelschäden Stellung zu nehmen. Die Fondsmittel dürfen im einzelnen Schadenfall 60 vH der Beihilfe des Landes nicht übersteigen.
+- 3. 3,55 vH
+  - a) zur Deckung außerordentlicher Erfordernisse, die einem Land durch finanzielle Hilfe zur Beseitigung außergewöhnlicher Schäden gemäß Z 1 im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften entstehen. Hagelschäden an landwirtschaftlichen Kulturen sind nicht anzuerkennen, soweit sie versicherungsfähig gewesen sind;
+  - b) zur Deckung von Erfordernissen, die einem Land dadurch entstehen, daß es nach einer im Jahr 1999 eingetretenen Lawinenkatastrophe zu den Kosten der Überführung von Leichen und der Überstellung von Kraftfahrzeugen an den Ort ihrer Übergabe an den Verfügungsberechtigten eine finanzielle Hilfe gewährt.
+Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium für Finanzen innerhalb eines Zeitraumes von drei Jahren, gerechnet vom Tag, an dem der einzelne Schadensfall eingetreten ist, einzubringen. Das Land hat auch zur Frage der Versicherungsfähigkeit bei Hagelschäden Stellung zu nehmen. Die Fondsmittel dürfen im einzelnen Schadensfall 60 vH der Beihilfe des Landes nicht übersteigen.
 - 4. 72,58 vH
   - a) zur Beseitigung und zur Vorbeugung von Hochwasser- und Lawinenschäden, zur Finanzierung von passiven Hochwasserschutzmaßnahmen im Sinne des Wasserbautenförderungsgesetzes 1985, BGBl. Nr. 148/1985;
   - b) zur Erhebung der Wassergüte gemäß Hydrographiegesetz, BGBl. Nr. 58/1979;
