@@ -2560,11 +2560,6 @@ durch Rechtsgeschäft im voraus nicht ausgeschlossen oder beschränkt werden. Da
 § 674. (1) Der Verfrachter hat wegen des Überfahrtsgeldes an den von dem Reisenden an Bord gebrachten Sachen ein Pfandrecht.
 (2) Das Pfandrecht besteht jedoch nur, solange die Sachen zurückbehalten oder hinterlegt sind.
 
-## § 675
-<!-- {"label":"§ 675","id":"NOR12022212","since":"1981-04-15"} -->
-
-§ 675. (Anm.: Aufgehoben durch § 57 Abs. 1 lit. e, BGBl. Nr. 174/1981)
-
 ## § 676
 <!-- {"label":"§ 676","id":"NOR12022213","since":"1939-03-01"} -->
 
