@@ -13,13 +13,13 @@ language_status: "official"
 # Reisegebührenvorschrift 1955
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12117509","since":"2002-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40048878","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **I. HAUPTSTÜCK**
 **Gemeinsame Bestimmungen**
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
-§1. (1) Die Bundesbeamten (§1 Abs.1 des BDG) - im folgenden kurz Beamte genannt - haben nach Maßgabe dieser Verordnung Anspruch auf den Ersatz des Mehraufwandes, der ihnen
+§ 1. (1) Die Bundesbeamten (§ 1 Abs. 1 des BDG) im folgenden kurz Beamte genannt haben nach Maßgabe dieser Verordnung Anspruch auf den Ersatz des Mehraufwandes, der ihnen
 - a) durch eine Dienstreise,
 - b) durch eine Dienstverrichtung im Dienstort,
 - c) durch eine Dienstzuteilung,
@@ -30,7 +30,7 @@ erwächst.
 - b) als der Zweck der Dienstverrichtung infolge einer durch Disziplinarerkenntnis festgestellten Verletzung der Amtspflichten nicht erreicht worden ist.
 (3) Der Beamte hat auch dann Anspruch auf Ersatz des Mehraufwandes, wenn dieser nicht vom Bund getragen wird. In diesen Fällen dürfen von dem Beamten nur die nach dieser Verordnung entfallenden Gebühren verrechnet werden.
 (4) Vereinbarungen über eine Verminderung oder einen Entfall von Leistungen nach diesem Bundesgesetz, die über allfällige Kürzungs- und Entfallsbestimmungen nach diesem Bundesgesetz hinausgehen, sind zulässig, wenn dem Bediensteten vom Dienstgeber oder von dritter Seite mit Rücksicht auf seine berufliche Stellung Zuwendungen oder Leistungen für dieselbe auswärtige Dienstverrichtung oder Versetzung erbracht werden.
-(5) Ergeben sich bei der Ermittlung der Auszahlungsbeträge oder ihrer einzelnen Bestandteile Beträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden („kaufmännische Rundung“).
+(5) Auszahlungsbeträge oder ihre einzelnen Bestandteile sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40048879","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -417,7 +417,7 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 (4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung abgesehen von dem Falle des normalmäßigen Erholungsurlaubes vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40010239","since":"2002-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 22","id":"NOR40061588","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **ABSCHNITT V**
 **Dienstzuteilung**
@@ -511,7 +511,7 @@ anzuwenden.
 (4) Die Nächtigungsgebühr richtet sich nach dem für den Nächtigungsort geltenden Ansatz. Bei Nachtfahrten richtet sich die Nächtigungsgebühr nach dem Ansatz für das Land, das während des überwiegenden Teiles der Nacht durchfahren wird.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12101763","since":"1985-04-01","amended_by":"BGBl. Nr. 180/1985"} -->
+<!-- {"label":"§ 26","id":"NOR40061589","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 §26. (1) Bei Dienstzuteilungen vom Inland an eine im Ausland gelegene Dienststelle - ausgenommen Grenzorte - gebührt anstelle der Zuteilungsgebühr eine Vergütung gemäß §21 des Gehaltsgesetzes1956.
 (2) Bei Dienstzuteilungen von einer im Ausland gelegenen Dienststelle an eine andere im Ausland gelegene Dienststelle beträgt die Zuteilungsgebühr für jeden Tag der Dienstzuteilung 50vH der Tagesgebühr und 100vH der Nächtigungsgebühr, die für den Zuteilungsort festgesetzt ist.
@@ -611,7 +611,7 @@ des Monatsbezuges, der für den Monat gebührt, in dem die Übersiedlung stattfi
 § 35. Für Beamte, die im Bezug der Trennungsgebühr stehen, findet § 24 sinngemäß Anwendung.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR12096237","since":"1971-04-01","amended_by":"BGBl. Nr. 192/1971"} -->
+<!-- {"label":"§ 35a","id":"NOR40061590","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **ABSCHNITT VIIa**
 **Auslandsversetzungen**
@@ -643,7 +643,7 @@ zuerkannt werden. Das Gewicht oder die Ladefläche der anläßlich der Übersied
 (3) §35b lit.b ist auch hinsichtlich des Frachtkostenersatzes für das Übersiedlungsgut der Ehefrau anzuwenden. Hiebei darf jedoch der gesamte ausgezahlte Frachtkostenersatz den Betrag nicht übersteigen, der verheirateten Beamten als Frachtkostenersatz für die Strecke vom letzten Dienstort in den neuen Dienstort gebühren würde.
 
 ## § 35e
-<!-- {"label":"§ 35e","id":"NOR12110404","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 35e","id":"NOR40061591","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 §35e. (1) Die Umzugsvergütung beträgt in den Fällen des §32 Abs.2 Z1 30%, in den Fällen des §32 Abs.2 Z2 80% und in den Fällen des §32 Abs.2 Z3 und 4 100% des Monatsbezuges zuzüglich der Kaufkraftausgleichszulage und der Auslandsverwendungszulage (§21 des Gehaltsgesetzes1956), der für den Monat gebührt, in dem die Übersiedlung stattfindet.
 (2) §32 Abs.3 ist mit der Abweichung anzuwenden, daß an die Stelle des Hundertsatzes von 20vH der Hundertsatz 40vH tritt und daß vom Monatsbezug zuzüglich der Kaufkraftausgleichszulage und der Auslandsverwendungszulage (§21 des Gehaltsgesetzes1956) auszugehen ist.
@@ -689,7 +689,7 @@ auf, so gebührt dem Beamten einmal im Jahr eine Entschädigung zur Abdeckung de
 (5) Für Personen, für die der Beamte im selben Kalenderjahr bereits den Ersatz der Reisekosten gemäß § 35j beansprucht hat, entfällt der Anspruch auf eine Entschädigung nach den Abs. 1 bis 4.
 
 ## § 35j
-<!-- {"label":"§ 35j","id":"NOR40035437","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 35j","id":"NOR40061592","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **Heimaturlaub**
 §35j. (1) Verbringt der Beamte seinen Heimaturlaub (§73 BDG1979) zumindest über einen geschlossenen Zeitraum von zwei Wochen in Österreich, hat er einmal für sich, seinen Ehegatten und jedes seiner Kinder, für das eine Kinderzulage gemäß §4 GehG gebührt, Anspruch auf Ersatz
@@ -730,14 +730,14 @@ zwischen seinem ausländischen Dienst- und Wohnort und Österreich.
 § 38. Die anweisende Dienststelle hat die Reiserechnung zu überprüfen und die Auszahlung des dem Rechnungsleger gebührenden Betrages zu veranlassen. Wird von den Angaben des Beamten abgewichen, ist ihm dies mitzuteilen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40013993","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 39","id":"NOR40048885","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Gendarmeriedienst**
 §39. (1) Gendarmeriebeamten der Bezirksgendarmeriekommanden, Gendarmerieposten und deren Außenstellen, Grenzkontrollstellen und Grenzüberwachungsposten, Motorbootstationen und Außenstellen der Verkehrsabteilungen gebührt für die mit dem Exekutivdienst zusammenhängenden Dienstzuteilungen bis zu 24 Stunden und Dienstreisen im politischen Bezirk, wenn jedoch ein über den politischen Bezirk hinausgehender Überwachungsrayon festgesetzt ist, im Überwachungsrayon, anstelle der Tagesgebühren nach dem I. Hauptstück eine monatliche Pauschalvergütung. Für jede in Anspruch genommene Nachtunterkunft gebührt eine Nächtigungsgebühr.
 (2) Die Pauschalvergütung nach Abs.1 beträgt
 - 1. für die Bezirksgendarmeriekommandanten und die Referatsleiter der Bezirksgendarmeriekommanden, Beamten der Außenstellen der Verkehrsabteilungen und Beamte der Grenzdienststellen, die eine die Bundesgrenze überschreitende Grenzkontrolle in Zügen durchführen .............................. 91,6 Euro,
 - 2. für alle übrigen Beamten ....................... 45,8 Euro.
-(3) Die Pauschalvergütung nach Abs.1 entfällt für Zeiten, für die ein Gendarmeriebeamter Gebühren nach den §§22 und 34 erhält. Werden die Gebühren nach den §§22 und 34 nur für einen Teil des Monates bezogen, gebührt für den restlichen Teil des Monates je Tag ein Dreißigstel der Pauschalvergütung. Im übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung §15 Abs.5 des Gehaltsgesetzes1956 anzuwenden.
+(3) Die Pauschalvergütung nach Abs.1 entfällt für Zeiten, für die ein Gendarmeriebeamter Gebühren nach den §§22 und 34 erhält. Werden die Gebühren nach den §§22 und 34 nur für einen Teil des Monates bezogen, gebührt für den restlichen Teil des Monates je Tag der verhältnismäßige Teil der Pauschalvergütung. Im übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung §15 Abs.5 des Gehaltsgesetzes1956 anzuwenden.
 
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR40048886","since":"2003-05-01"} -->
