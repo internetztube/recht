@@ -95,6 +95,48 @@ language_status: "official"
 (3) Nach Erfordernis können sich die Präsidenten der Gerichtshöfe bei der Bearbeitung von Verwaltungsgeschäften auch der Hilfe von Richtern bedienen, die ausschließlich oder vorwiegend in Verwaltungssachen verwendet werden.
 (4) Die Justizverwaltungssachen sind in der Geschäftsabteilung des Gerichtsvorstehers zu bearbeiten, auch wenn sie durch Senate oder Kommissionen zu erledigen sind. Auch in diesen Fällen hat der Gerichtsvorsteher die Verfügungen zu treffen, die zur Vorbereitung der Beschlußfassung oder zur Durchführung der gefaßten Beschlüsse nötig sind.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12003855","since":"1991-09-06","amended_by":"BGBl. Nr. 479/1991"} -->
+
+§ 11. Justizverwaltungssachen.
+(1) Die Justizverwaltungssachen werden in folgende Geschäftsgruppen zusammengefaßt:
+- 1. allgemeine Weisungen Verfügungen und Belehrungen (§ 518);
+- 2. Gutachten in Sachen der Gesetzgebung und Justizverwaltung, sonstige Angelegenheiten der Gesetzgebung, Vorschläge für Änderungen in der Einrichtung oder Besetzung der Gerichte oder in den Dienstvorschriften;
+- 3. Angelegenheiten der Gerichtsorganisation;
+- 4. Personalangelegenheiten der Richter, Beamten im richterlichen Vorbereitungsdienst, Rechtspfleger, sonstigen Beamten und provisorischen Beamten und der in der Gerichtspraxis stehenden Personen (Rechtspraktikanten); Zulagen, Prämien, einmalige Belohnungen, Bezugsvorschüsse und Geldaushilfen, das Amtskleid betreffende Angelegenheiten sowie Besetzungsvorschläge;
+- 5. Personalangelegenheiten der fachmännischen Laienrichter und Beisitzer, der Verteidiger in Strafsachen, Gerichtsärzte, Gefangenhausseelsorger, Gefangenhauslehrer, ständig beeideten Dolmetsche und Sachverständigen, der Legalisatoren in Tirol und Vorarlberg sowie die Beeidigung der Börsenschiedsrichter;
+- 6. Personalangelegenheiten der staatsanwaltschaftlichen Funktionäre und der Vertragsbediensteten, soweit sie nicht in eine andere Gruppe fallen;
+- 7. Wahl und Wirkungskreis der Personalsenate, Geschäftsverteilung, Dienstzeit, Sonn- Feiertags- und Nachtdienst, allgemeine Urlaubsangelegenheiten, Amtstage, Zusammensetzung von Kommissionen;
+- 8. Ergänzung, Richtigstellung und Neuanlegung des Zwangsverwalterverzeichnisses sowie der Listen der Ausgleichsverwalter und Gebarungsprüfer;
+- 9. Prüfungssachen aller Art, Unterrichtskurse, Vorbereitungsdienst der Richteramtsanwärter, Beamten und provisorischen Beamten;
+- 10. Anstellungsausgleich;
+- 11. Dienststrafsachen;
+- 12. Versetzung in den Ruhestand, Bemessung der Ruhe- und Versorgungsbezüge, Abfertigungen, Todfallsbeiträge und außerordentliche Versorgungsgenüsse;
+- 13. Angelegenheiten der Rechtsanwälte (Rechtsanwaltsanwärter) und Notare (Notariatskandidaten), Entgegennahme und Aufbewahrung von Generalvollmachten;
+- 14. Haushaltsgebarung und Geldwirtschaft; Versorgung der Gerichte mit Amts- und Kanzleimaterial einschließlich der Gegenstände der inneren Einrichtung; Reisegebühren, Zehr- und Ganggelder;
+- 15. Unterbringung der Ämter und Gefangenhäuser, Bausachen, Hauserfordernisse, in bundeseigenen Gebäuden die Hausverwaltung, soweit sie dem Gerichtsvorsteher oder einem Bediensteten des Gerichtes übertragen ist;
+- 16. Angelegenheiten der Gefangenhäuser und der Gefangenen, Haftentweichungen, soweit sie nicht mit einer Dienststrafsache (Z. 11) behandelt werden, die mit Strafortsänderungen zusammenhängenden Geschäfte der Gerichtsvorsteher (§ 501 Abs. 3);
+- 17. Dienstaufsicht, amtliche Untersuchungen der Gerichte, Gebarungs- und Verrechnungsprüfung;
+- 18. Bildung der Geschwornen- und Schöffenlisten, Angelegenheiten der Geschwornen und Schöffen, Angelegenheiten der Strafvollzugskommissionen und der Kommissionen für die Bundesanstalten für Erziehungsbedürftige;
+- 19. Grundbuchsanlegung und -ergänzung im allgemeinen;
+- 20. allgemeine Anordnungen über die Einbringung der gerichtlichen Gebühren, Kosten und Geldstrafen, über das Gerichtserlagswesen und über die Verwahrung der Beweisgegenstände;
+- 21. Amtsbücherei;
+- 22. Archivwesen und Aktenvernichtung;
+- 23. wiederkehrende Ausweise und Berichte, Statistik;
+- 24. Stiftungssachen;
+- 25. Auslandssachen, Über- und Zwischenbeglaubigungen;
+- 26. erweiterter Wirkungskreis der Geschäftsstelle;
+- 27. Entbindung vom Amtsgeheimnis; Verwaltungsstrafsachen;
+- 28. Ersuchen von Gerichten oder sonstigen Stellen um Amtshilfe;
+- 29. Befreiungen nach dem Ehegesetz;
+- 30. Rechtsschutzgesuche und Korrespondenzen;
+- 31. Behandlung von Ansprüchen nach dem Amtshaftungsgesetz und von Ansprüchen auf Entschädigung wegen Untersuchungshaft oder ungerechtfertigter Verurteilung, soweit sie im Verwaltungsverfahren zu erledigen sind;
+- 32. Geschäftsgang, insbesondere Weisungen und Ausstellungen übergeordneter Rechtsmittelinstanzen;
+- 33. Entscheidungen in Gebühren- und Kostensachen, insbesondere über Berichtigungsanträge und über Gesuche um Stundung und Nachlaß;
+Gerichtskostenmarken; Stempel- und Rechtsgebühren.
+(2) Alle sonstigen Justizverwaltungssachen sind unter den Geschäftsgruppen zu behandeln, denen sie ihrem Wesen nach nahekommen oder unter denen sie nach der bisherigen Übung behandelt wurden. Der Gerichtsvorsteher kann anordnen, daß nach Bedarf innerhalb der einzelnen Geschäftsgruppen Untergruppen gebildet werden.
+(3) Die Bestimmungen der Abs. 1 und 2 finden keine Anwendung, sofern Geschäftsstücke zu den Personalakten (§ 520) oder Akten über Dienststrafsachen (§ 519) gehören.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12003856","since":"1953-01-01"} -->
 
@@ -1587,6 +1629,17 @@ Zustellungen an Exterritoriale und Zustellungen ins Ausland sind im Rechtshilfee
 (1) Urkunden, die für eine Entscheidung verwertet wurden oder für sie in Betracht kommen können, sind unbeschadet der Vorschrift des § 124 GBG. und des § 316 ZPO. bis zur Rechtskraft der Entscheidung beim Akte zurückzubehalten. Vorher dürfen sie der Partei, die sie vorgelegt hat, nur aus triftigen Gründen mit Genehmigung des Richters, allenfalls gegen Einlegung einer beglaubigten Abschrift, ausgefolgt werden.
 (2) In bürgerlichen Rechtsachen hat die Geschäftsstelle, wenn das Verfahren rechtskräftig beendet oder zum Stillstande gekommen ist, die beim Akte befindlichen Urkunden einschließlich der Vollmachten (soweit sie nicht auf die bestimmte Sache lauten), den Parteien, welche die Urkunden eingelegt haben, auch ohne richterlichen Auftrag auszufolgen. Wenn eine Fortsetzung des Verfahrens möglich ist, ist vorher die Weisung des Richters einzuholen, Armenrechtzeugnisse (§ 189 Abs. 1) haben beim Akte zu bleiben.
 (3) Die Bestimmungen der Abs. 1 und 2 sind auf Augenscheinsgegenstände und Auskunftssachen entsprechend anzuwenden. Für Strafsachen gelten hinsichtlich der Verwahrung und Ausfolgung von Urkunden und anderen Beweisgegenständen besondere Vorschriften.
+
+## § 170
+<!-- {"label":"§ 170","id":"NOR12004015","since":"1991-09-06","amended_by":"BGBl. Nr. 479/1991"} -->
+
+§ 170. Gewährung von Akteneinsicht und Abschriften.
+(1) In bürgerlichen Rechtsachen können die Parteien in alle Akten und Urkunden, die ihre eigene Rechtsache betreffen (mit Ausnahme der Beratungsprotokolle) bei Gericht persönlich oder durch ihre Machthaber Einsicht nehmen, sich auf ihre Kosten gerichtliche Abschriften und von den Verwahrungsabteilungen Auszüge aus dem Hinterlegungsmassebuch erteilen lassen. Dritte Personen können Einsichtnahme in die Akten und die Erteilung von Abschriften verlangen, wenn sie ein rechtliches Interesse glaubhaft machen oder wenn alle an der Sache beteiligten Parteien zustimmen.
+(2) Wer sich ausweist, daß die Sache, in deren Akt er Einsicht wünscht, seine eigene oder die seines Machtgebers ist, dem ist unbeschadet der besonderen Bestimmungen für Strafsachen (Abs. 6) Akteneinsicht und Abschriftenerteilung von der Geschäftsstelle (vom Leiter der Geschäftsabteilung, vom Leiter des Aktenlagers) zu gewähren.
+(3) Die Akten müssen unter Aufsicht eines Gerichtsbediensteten eingesehen werden. Beratungsprotokolle und andere Schriftstücke, die zufolge besonderer Bestimmungen von der Einsicht ausgeschlossen sind (§ 219 Abs. 1 ZPO., § 45 StPO.), sind vorher dem Akt zu entnehmen. Es ist unzulässig den Parteien oder ihren Vertretern Akten mitzugeben. Doch kann Sachverständigen, die dem Gericht als verläßlich bekannt sind, ein Akt für bestimmte Zeit anvertraut werden. Akten, die in nächster Zeit voraussichtlich bei Gericht nicht benötigt werden, können auf Begehren einem anderen Gerichte übersendet werden, damit sie dort eingesehen werden können. Die Übersendung bewilligt den Personen, die Partei sind, der Richter, anderen Personen der Gerichtsvorsteher oder der von ihm bestimmte Richter.
+(4) Den Richtern und Bediensteten des Gerichtes, der Aufsichtsbehörde, den Gerichtsinspektoren und Revisoren steht zu amtlichen Zwecken die Einsicht in alle Akten des Gerichtes offen. Für andere Behörden und deren Beauftragte ergibt sich das Recht auf Akteneinsicht und Auskunftserteilung unter anderem aus Artikel 22 des Bundes-Verfassungsgesetzes in der Fassung von 1929, § 34 Gebührengesetz 1946, BGBl. Nr. 184 (Gebührenbehörde), § 188 Abgabenordnung (Finanzbehörden), §§ 3, 4, Rechnungshofgesetz 1948, BGBl. Nr. 144 (Rechnungshof), § 93 Geo. (Statistisches Zentralamt). Wenn hier nicht genannte Behörden Akteneinsicht (Übermittlung von Akten) begehren, ist bei obwaltenden Bedenken die Entscheidung der höheren Justizverwaltungsbehörde einzuholen.
+(5) Für die Einsicht in das Grundbuch, das Handels-, Genossenschafts- und Schiffsregister und die zugehörigen Akten und Behelfe sowie für die Erteilung von Auszügen, Abschriften und Amtsbestätigungen hieraus bestehen besondere Vorschriften.
+(6) Im strafgerichtlichen Verfahren gelten für die Berechtigung und die Bewilligung, in Akten Einsicht und davon Abschrift zu nehmen, die Bestimmungen der §§ 34, 45, 46, 47, 82, 123, 224 und 271 StPO., ferner § 6 Abs. 2 JGV., BGBl. Nr. 339/1928 und § 16 der VollzA., StGBl. Nr. 438/1920 (BedVerurtVollzA.). Personen, denen hienach ein unbedingtes Recht auf Akteneinsicht zusteht, kann sie vom Leiter der Geschäftsabteilung gewährt werden; in zweifelhaften Fällen ist die Entscheidung des Richters einzuholen. Über die Erteilung von Abschriften aus strafgerichtlichen Akten entscheidet ausnahmslos der Richter. Die Vorschriften der Abs. 3 und 4 gelten auch für die Akten über Strafsachen.
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR12004016","since":"1953-01-01"} -->
