@@ -49,7 +49,7 @@ Auf Grund der beiden ersten Zensuren wird von der politischen Landesbehörde dem
 Die letzte Zensur hat die Abweisung des Kandidaten zur Folge.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12096432","since":"1873-03-22"} -->
+<!-- {"label":"§ 7","id":"NOR12102452","since":"1986-03-01","amended_by":"BGBl. Nr. 294/1986"} -->
 
 **B. Besondere Bestimmungen für die Prüfung der Ärzte**
 § 7. Um zur Ablegung der ärztlichen Prüfung zugelassen zu werden, wird erfordert:
@@ -59,10 +59,7 @@ entweder durch ein Zeugnis über den ordnungsgemäßen
 Besuch einer psychiatrischen Klinik und über ein mit gutem Erfolge abgelegtes Kolloquium, oder durch ein Zeugnis über einen mindestens dreimonatigen Besuch der Ordination einer öffentlichen Irrenheilanstalt nach erlangtem Doktorate,
 oder durch ein Zeugnis über dienstliche ärztliche
 Verwendung in einer Irrenanstalt;
-- c) der Nachweis über den Besuch eines theoretisch-praktischen Impfunterrichtes und der Vorträge über Veterinärpolizei und Tierseuchenlehre;
-- d) der Nachweis, daß sich der Kandidat nach Erlangung des Doktor-Diploms noch mindestens durch zwei Jahre in einem öffentlichen Krankenhause dienstlich verwendet, oder in einer anderen mit Ausübung der ärztlichen Praxis verbundenen ähnlichen Dienstesstelle befunden, oder mindestens durch drei Jahre mit ärztlicher Privatpraxis beschäftigt habe.
-Der Nachweis dreijähriger ärztlicher Privatpraxis hat
-in einem Zeugnisse zu bestehen, welches hierüber in Städten mit eigenen Statuten vom Amtsarzte ausgestellt und vom Gemeindevorsteher gegengefertigt, in den übrigen Gemeinden vom betreffenden Gemeindevorstande ausgestellt und vom landesfürstlichen Bezirksarzte bestätigt sein muß.
+- c) der Nachweis über den Besuch eines theoretisch-praktischen Impfunterrichtes und der Vorträge über Veterinärpolizei und Tierseuchenlehre.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12096433","since":"1873-03-22"} -->
@@ -122,15 +119,21 @@ Hat jedoch ein Kandidat bei einem Prüfungsakte aus mehr als einem Gegenstande n
 Eine zweite Wiederholung ist nicht gestattet.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12092797","since":"1947-06-03","amended_by":"BGBl. Nr. 1/1947"} -->
+<!-- {"label":"§ 15","id":"NOR12102453","since":"1986-03-01","amended_by":"BGBl. Nr. 294/1986"} -->
 
-§ 15. Die Taxen, welche der Kandidat der ärztlichen Prüfung vor derselben zu erlegen hat, betragen 50 Schilling.
-Dieselben werden nach Maßgabe des Zeitverlustes, den die einzelnen Mitglieder der Kommission durch die Prüfung erleiden, unter dieselben verteilt.
+(Anm.: § 15 aufgehoben durch das Bundesgesetz BGBl. Nr. 294/1986)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12096438","since":"1873-03-22"} -->
 
 (Anm.: § 16 gegenstandslos)
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161427","since":"1986-03-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 294/1986, zu BG BGBl. Nr. 37/1873)**
+§ 186 Abs. 1 BDG 1979, BGBl. Nr. 333, ist auf dieses Bundesgesetz anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12096439","since":"1973-03-22"} -->
