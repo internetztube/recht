@@ -288,6 +288,25 @@ language_status: "official"
 § 90a. (1) Trifft der Bezug von Krankengeld mit einem Anspruch auf Versehrtenrente aus der Unfallversicherung zusammen, so ruht, wenn die Arbeitsunfähigkeit Folge des Arbeitsunfalles oder der Berufskrankheit ist, die Versehrtenrente für die weitere Dauer des Krankengeldbezuges mit dem Betrag des Krankengeldes; hiebei sind der Bezug von Versehrtengeld dem Anspruch auf Versehrtenrente und die Zeit, für die gemäß § 138 Abs. 1 Anspruch auf Krankengeld nicht besteht, sowie ein ruhender Anspruch auf Krankengeld dem Bezug des Krankengeldes gleichzuhalten.
 (2) Das Ruhen gemäß Abs. 1 tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Arbeitsunfähigkeit gebührte.
 
+## § 94
+<!-- {"label":"§ 94","id":"NOR12093557","since":"1990-01-01"} -->
+
+**Zusammentreffen eines Pensionsanspruches aus der Pensionsversicherung mit Erwerbseinkommen**
+§ 94. (1) Wird neben einem Pensionsanspruch aus der Pensionsversicherung mit Ausnahme der Ansprüche auf Knappschaftspension und Knappschaftssold sowie Waisenpension noch Erwerbseinkommen (Abs. 3 und 4) aus einer gleichzeitig ausgeübten Erwerbstätigkeit erzielt, so ruhen unbeschadet des Abs. 2 40 vH der Pension mit dem Betrag, um den das im Monat gebührende Erwerbseinkommen 8 000 S übersteigt, höchstens jedoch mit 50 vH des Betrages, um den die Summe aus Pension zuzüglich Hilflosenzuschuß und Erwerbseinkommen im Monat den Betrag von 14 000 S übersteigt. An die Stelle der Beträge von 8 000 S und 14 000 S treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1991, die unter Bedachtnahme auf § 108i mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
+(2) Ist Abs. 1 auf einen Anspruch auf Witwen(Witwer)pension anzuwenden, so ruhen 40 vH der Witwen(Witwer)pension mit 25 vH des Betrages, um den die Summe aus Pension zuzüglich Hilflosenzuschuß und Erwerbseinkommen im Monat den Betrag von 14 000 S übersteigt, höchstens jedoch mit dem Betrag des Erwerbseinkommens. An die Stelle des Betrages von 14 000 S tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1991, der unter Bedachtnahme auf § 108i mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(3) Als Erwerbseinkommen im Sinne des Abs. 1 gilt bei einer gleichzeitig ausgeübten
+- a) unselbständigen Erwerbstätigkeit das aus dieser Tätigkeit gebührende Entgelt;
+- b) selbständigen Erwerbstätigkeit der auf den Kalendermonat entfallende Teil der nachgewiesenen Einkünfte aus dieser Erwerbstätigkeit. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 entsprechend anzuwenden.
+Als Erwerbseinkommen im Sinne des Abs. 1 gelten auch die im § 23 Abs. 2 des Bezügegesetzes, BGBl. Nr. 273/1972, bezeichneten Bezüge.
+(4) Hat der Pensionsberechtigte Anspruch auf eine Beihilfe nach den besonderen Vorschriften über den Familienlastenausgleich, sind vom Erwerbseinkommen für jedes Kind, für das Anspruch auf eine Beihilfe besteht, 1 585 S im voraus abzusetzen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108i mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(5) Gebührt im Anschluß an einen Entgeltbezug Krankengeld aus der Krankenversicherung oder wird aus dieser Versicherung Anstaltspflege gewährt, so ruht für die Dauer des Anspruches auf Krankengeld oder der Gewährung von Anstaltspflege der Pensionsanspruch in der bisherigen Höhe weiter; hiebei ist die Verwirkung (§ 88 Abs. 1) oder Versagung (§ 142 Abs. 1) des Krankengeldanspruches dem Krankengeldanspruch gleichzuhalten. Der Gewährung von Anstaltspflege ist die Unterbringung des Versicherten in einem Genesungs-, Erholungs- oder Kurheim oder einer Sonderkrankenanstalt und der Ersatz der Verpflegskosten gemäß § 131 oder § 150 gleichzustellen.
+(6) Waren die Voraussetzungen für die Anwendung der Abs. 1 bzw. 2 nicht während eines ganzen Kalenderjahres gegeben, weil
+- a) der Pensionsberechtigte nicht während des ganzen Jahres Anspruch auf Pension hatte oder
+- b) er nicht ständig erwerbstätig war oder
+- c) der Pensionsberechtigte während der Zeit, in der er Anspruch auf Pension hatte, ein Erwerbseinkommen (Abs. 3) erzielte, das in den einzelnen Kalendermonaten nicht gleich hoch war,
+kann er beim leistungszuständigen Versicherungsträger bis 31. März des folgenden Kalenderjahres beantragen, daß die Bestimmungen der Abs. 1 bzw. 2 für das vorangegangene Kalenderjahr oder den Teil desselben, für den ein Pensionsanspruch bestand, neuerlich angewendet werden, in den Fällen der lit. b und c, sofern das erzielte Erwerbseinkommen während des ganzen Kalenderjahres das Zwölffache des nach § 5 Abs. 2 lit. c jeweils in Betracht kommenden Monatseinkommens im vorangegangenen Kalenderjahr nicht überschritten hat; als monatlich erzieltes Erwerbseinkommen ist dabei das im Durchschnitt auf die Monate, in denen Pensionsanspruch bestand, entfallende Erwerbseinkommen anzunehmen. Eine solche neuerliche Feststellung kann jederzeit auch von Amts wegen erfolgen. Ergibt sich daraus ein Mehrbetrag gegenüber dem zur Auszahlung gelangten monatlichen Pensionsbetrag, ist der Mehrbetrag dem Pensionsberechtigten zu erstatten.
+(7) Wird neben mehreren Pensionsansprüchen Erwerbseinkommen aus einer gleichzeitig ausgeübten Erwerbstätigkeit erzielt, ist zunächst Abs. 1 auf Pensionsansprüche aus eigener Pensionsversicherung anzuwenden. Dabei sind diese Pensionsansprüche zu einer Einheit zusammenzufassen. Der Ruhensbetrag ist auf diese Pensionsansprüche nach deren Höhe aufzuteilen. Besteht auch Anspruch auf Witwen(Witwer)pension, sind alle Pensionsansprüche zu einer Einheit zusammenzufassen und um den Ruhensbetrag nach Abs. 1 zu vermindern. Danach ist Abs. 2 anzuwenden.
+
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12093559","since":"1984-01-01","amended_by":"BGBl. Nr. 590/1983"} -->
 
@@ -836,6 +855,14 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
 § 247a. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 247 bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 251
+<!-- {"label":"§ 251","id":"NOR12093758","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+
+**Sonderbestimmungen für Zeiten, für die Beiträge nachentrichtet wurden**
+§ 251. (Anm.: Abs. 1 bis 3 aufgehoben durch BGBl. Nr. 775/1974)
+(4) Zeiten, für die nach § 114 Abs. 4 des Sozialversicherungs-Überleitungsgesetzes 1953 in der Fassung der 3. Novelle, BGBl. Nr. 165/1954, oder nach § 502 Abs. 4 oder 5 Beiträge entrichtet oder die auf Grund dieser Bestimmungen beitragsfrei berücksichtigt wurden, gelten als Beitragszeiten der Pflichtversicherung in dem Zweig der Pensionsversicherung, in dem der Versicherte vor der Auswanderung zuletzt Beitrags- oder Ersatzzeiten nachweist; lassen sich auf Grund dieser Bestimmung die Beitragszeiten keinem Zweig der Pensionsversicherung zuordnen, gelten sie als Beitragszeiten der Pensionsversicherung der Angestellten. Als Beitragsgrundlage gilt in jedem Fall 7 S für den Kalendertag (210 S für den Kalendermonat).
+(5) Die Vorschriften des Abs. 4 gelten auch, wenn der Versicherungsfall schon vor dem 1. Jänner 1956 eingetreten ist.
+
 ## § 257
 <!-- {"label":"§ 257","id":"NOR12093770","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
 
@@ -891,6 +918,21 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 **Abfindung.**
 § 291. § 269 ist entsprechend anzuwenden.
 
+## § 296
+<!-- {"label":"§ 296","id":"NOR12093821","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+
+**Höhe und Feststellung der Ausgleichszulage**
+§ 296. (1) Die Ausgleichszulage gebührt in der Höhe des Unterschiedes zwischen der Summe aus Pension, Nettoeinkommen (§ 292) und den gemäß § 294 zu berücksichtigenden Beträgen einerseits und dem Richtsatz (§ 293) andererseits.
+(2) Die Ausgleichszulage ist erstmalig auf Grund des Pensionsantrages festzustellen. Sie gebührt ab dem Tag, an dem die Voraussetzungen für den Anspruch erfüllt sind. Wird die Ausgleichszulage erst nach dem Zeitpunkt der Erfüllung der Voraussetzungen beantragt, so gebührt sie frühestens ab dem Beginn des vor dem Tag der Antragstellung liegenden vollen Kalendermonates. Der Anspruch auf Ausgleichszulage endet mit dem Ende des Monates, in dem die Voraussetzungen für den Anspruch wegfallen. Das gleiche gilt für die Erhöhung bzw. Herabsetzung der Ausgleichszulage. Ist die Herabsetzung der Ausgleichszulage in einer auf Grund gesetzlicher Vorschriften erfolgten Änderung des Ausmaßes der Pension oder des aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens (§ 292) begründet, so wird sie mit dem Ende des der Änderung vorangehenden Monates wirksam. Erhöhungen der Ausgleichszulage auf Grund der Bestimmungen der §§ 292 Abs. 4 lit. h und 293 Abs. 2 sind von Amts wegen festzustellen.
+(3) Bei einer Änderung der für die Zuerkennung der Ausgleichszulage maßgebenden Sach- und Rechtslage hat der Träger der Pensionsversicherung die Ausgleichszulage auf Antrag des Berechtigten oder von Amts wegen neu festzustellen.
+(4) Entsteht durch eine rückwirkende Zuerkennung oder Erhöhung einer Leistung aus einer Pensionsversicherung ein Überbezug an Ausgleichszulage, so ist dieser Überbezug gegen die Pensionsnachzahlung aufzurechnen. Dies gilt auch dann, wenn Anspruchsberechtigter auf die Pensionsnachzahlung der (die) im gemeinsamen Haushalt lebende Ehegatte (Ehegattin) ist.
+(5) Hat der Pensionsberechtigte in einem Kalenderjahr sonstige monatliche Nettoeinkünfte weniger als 14mal jährlich oder in unterschiedlicher Höhe bezogen, kann er beim leistungszuständigen Versicherungsträger bis 31. März des folgenden Kalenderjahres die Durchführung eines Jahresausgleiches beantragen. Der Jahresausgleich kann im Verlauf des folgenden Kalenderjahres auch von Amts wegen erfolgen.
+(6) Die Durchführung des Jahresausgleiches hat nach folgenden Grundsätzen zu erfolgen:
+- 1. Der Berechnung ist die Summe der in einem Kalenderjahr gemäß § 293 jeweils in Betracht kommenden Richtsätze für die Pensionen und für die Pensionssonderzahlungen zugrunde zu legen. Richtsatz für die Pensionssonderzahlungen ist der für die Monate Mai bzw. Oktober geltende Richtsatz.
+- 2. Für Zeiträume, in denen wegen Auslandsaufenthaltes keine Ausgleichszulage gebührt hat, ist anstelle des Richtsatzes die Pensionshöhe anzusetzen, für Zeiträume, in denen die Pension wegen Haft ruht, die Pension in der den Angehörigen gebührenden Höhe.
+- 3. Die Summe gemäß Z 1 und 2 ist um den Gesamtbetrag der im maßgeblichen Kalenderjahr gebührenden Pensionen einschließlich Sonderzahlungen und Ausgleichszulagen, des sonstigen Nettoeinkommens, der gemäß § 294 anzurechnenden Unterhaltsansprüche und der gemäß § 292 Abs. 5, 7, 8, 10 und 11 anzurechnenden Einkünfte aus land- und forstwirtschaftlichen Betrieben, erhöht um die für die Monate Mai bzw. Oktober anzurechnenden Unterhaltsansprüche bzw. Einkünfte zu vermindern. Ergibt sich dabei ein Mehrbetrag gegenüber dem zur Auszahlung gelangten Betrag an Ausgleichszulage, ist der Mehrbetrag dem Pensionsberechtigten zu erstatten.
+(7) Die Bestimmungen der Absätze 5 und 6 gelten entsprechend auch für Fälle, in denen nur für Teile eines Kalenderjahres Anspruch auf die Pension bestanden hat.
+
 ## § 297
 <!-- {"label":"§ 297","id":"NOR12093822","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
 
@@ -943,6 +985,18 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 
 **Anspruch auf Pension während der Rehabilitation**
 § 307. Für die Dauer der Gewährung von Maßnahmen der Rehabilitation besteht kein Anspruch auf eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit, ausgenommen der Anspruch auf Knappschaftspension. Der Anspruch auf eine solche vor der Gewährung von Maßnahmen der Rehabilitation angefallene Leistung wird hiedurch nicht berührt.
+
+## § 314
+<!-- {"label":"§ 314","id":"NOR12093845","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+
+**ABSCHNITT VIII**
+**Überweisungsbeträge für Geistliche und Angehörige von Orden und Kongregationen der Katholischen Kirche**
+§ 314. (1) Scheidet ein gemäß § 5 Abs. 1 Z. 7 von der Vollversicherung ausgenommener Geistlicher der Katholischen Kirche aus dem Geistlichen Stand bzw. ein Angehöriger eines Ordens oder einer Kongregation der Katholischen Kirche aus dem Orden bzw. der Kongregation aus, so hat die Diözese bzw. der Orden (die Kongregation), soweit in den Abs. 2 und 3 nichts anderes bestimmt wird, dem Pensionsversicherungsträger, der auf Grund der vom Geistlichen bzw. vom Angehörigen des Ordens oder der Kongregation ausgeübten Tätigkeit zuletzt zuständig gewesen wäre, einen Überweisungsbetrag zu leisten.
+(2) Die Verpflichtung nach Abs. 1 entfällt beim Ausscheiden durch Tod; sie gilt auch nicht für versicherungsfreie Zeiten im Sinne des § 308 Abs. 2 und für Zeiten, für die ein besonderer Pensionsbeitrag nach den pensionsrechtlichen Bestimmungen eines öffentlich-rechtlichen Dienstgebers geleistet wurde.
+(3) Wurde beim Ausscheiden eines Geistlichen bzw. eines Angehörigen eines Ordens oder einer Kongregation nach Abs. 1 eine widerrufliche oder befristete Versorgung gewährt, so besteht die Verpflichtung nach Abs. 1 erst nach Wegfall dieser Versorgung.
+(4) Der Überweisungsbetrag beträgt für jeden Monat, der im Geistlichen Stand bzw. als Angehöriger eines Ordens oder einer Kongregation verbracht wurde, 7 vH der für Arbeiter in Betracht kommenden Berechnungsgrundlage nach § 308 Abs. 6. Soweit während einer Zeit, die der Berechnung des Überweisungsbetrages zugrunde gelegt wird, Beiträge zur Pensionsversicherung entrichtet wurden, sind diese auf den Überweisungsbetrag anzurechnen.
+(5) Der Überweisungsbetrag ist binnen 18 Monaten nach dem Ausscheiden nach Abs. 1 zu leisten; er ist bei verspäteter Flüssigmachung mit dem für das Jahr des Ausscheidens geltenden Aufwertungsfaktor nach § 108c aufzuwerten.
+(6) Die in dem nach Abs. 1 geleisteten Überweisungsbetrag berücksichtigten vollen Monate gelten als Beitragsmonate im Sinne dieses Bundesgesetzes.
 
 ## § 315
 <!-- {"label":"§ 315","id":"NOR12093847","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -1065,6 +1119,25 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 - 2. der Anspruch auf Ersatz spätestens innerhalb von zwei Monaten nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Anfall der Geldleistung aus der Sozialversicherung durch den Versicherungsträger benachrichtigt worden ist.
 (3) Der Ersatzanspruch des Trägers der Sozialhilfe für Geldleistungen ist für eine Zeit ausgeschlossen, für die eine Geldleistung aus der Sozialversicherung fällig geworden ist, wenn der Träger der Sozialhilfe nach einer gemäß Abs. 2 Z. 1 erstatteten Anzeige vom Anfall der Geldleistung aus der Sozialversicherung durch den Versicherungsträger benachrichtigt worden ist.
 
+## § 333
+<!-- {"label":"§ 333","id":"NOR12093871","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+
+**Einschränkung der Schadenersatzpflicht des Dienstgebers gegenüber dem Dienstnehmer bei Arbeitsunfällen (Berufskrankheiten).**
+§ 333. (1) Der Dienstgeber ist dem Versicherten zum Ersatz des Schadens, der diesem durch eine Verletzung am Körper infolge eines Arbeitsunfalles oder durch eine Berufskrankheit entstanden ist, nur verpflichtet, wenn er den Arbeitsunfall (die Berufskrankheit) vorsätzlich verursacht hat. Diese Einschränkung gilt auch gegenüber den Hinterbliebenen des Versicherten, wenn dessen Tod auf die körperliche Verletzung infolge des Arbeitsunfalles oder auf die Berufskrankheit zurückzuführen ist.
+(2) Hat der Dienstgeber den Arbeitsunfall (die Berufskrankheit) vorsätzlich verursacht, so vermindert sich der Schadenersatzanspruch des Versicherten oder seiner Hinterbliebenen um die Leistungen aus der gesetzlichen Unfallversicherung.
+(3) Die Bestimmungen der Abs. 1 und 2 sind, unbeschadet der Bestimmungen des § 477, nicht anzuwenden, wenn der Arbeitsunfall durch ein Verkehrsmittel eingetreten ist, für dessen Betrieb auf Grund gesetzlicher Vorschrift eine erhöhte Haftpflicht besteht. Der Dienstgeber haftet nur bis zur Höhe der aus einer bestehenden Haftpflichtversicherung zur Verfügung stehenden Versicherungssumme, es sei denn, daß der Versicherungsfall durch den Dienstgeber vorsätzlich verursacht worden ist.
+(4) Die Bestimmungen des Abs. 1 und 2 gelten auch für Ersatzansprüche Versicherter und ihrer Hinterbliebenen gegen gesetzliche oder bevollmächtigte Vertreter des Unternehmers und gegen Aufseher im Betrieb.
+
+## § 334
+<!-- {"label":"§ 334","id":"NOR12093872","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+
+**Haftung des Dienstgebers bei Arbeitsunfällen (Berufskrankheiten) gegenüber den Trägern der Sozialversicherung.**
+§ 334. (1) Hat der Dienstgeber oder ein ihm gemäß § 333 Abs. 4 Gleichgestellter den Arbeitsunfall oder die Berufskrankheit vorsätzlich oder durch grobe Fahrlässigkeit verursacht, so hat er den Trägern der Sozialversicherung alle nach diesem Bundesgesetz zu gewährenden Leistungen zu ersetzen. Dies gilt nicht in den Fällen von Leistungen nach § 213a.
+(2) § 328 ist auf Ersatzansprüche für Krankenbehandlung (§§ 133 bis 137) oder für Unfallheilbehandlung (§§ 135 bis 137 in Verbindung mit § 189) entsprechend anzuwenden.
+(3) Durch ein Mitverschulden des Versicherten wird die Haftung gemäß Abs. 1 weder aufgehoben noch gemindert.
+(4) Der Träger der Unfallversicherung kann als Ersatz für eine von ihm zu gewährende Rente deren Kapitalswert (§ 184) fordern.
+(5) Hat der Dienstgeber oder ein ihm gemäß § 333 Abs. 4 Gleichgestellter den Arbeitsunfall nicht vorsätzlich herbeigeführt, so kann der Träger der Sozialversicherung auf den Ersatz ganz oder teilweise verzichten, wenn die wirtschaftlichen Verhältnisse des Verpflichteten dies begründen.
+
 ## § 336
 <!-- {"label":"§ 336","id":"NOR12093874","since":"1956-01-01"} -->
 
@@ -1111,6 +1184,52 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 § 343a. (1) Zwischen dem Hauptverband und der Österreichischen Ärztekammer ist ein für die Vertragsparteien verbindlicher Gesamtvertrag abzuschließen, der die Durchführung der Untersuchungen nach den §§ 132a und 132b sowie der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit nach § 132c Abs. 1 Z 1 regelt und der die Vergütung der ärztlichen Leistungen vorsieht; dieser Gesamtvertrag bedarf der Zustimmung der beteiligten Träger der Krankenversicherung und der beteiligten Ärztekammern.
 (2) Jeder freiberuflich tätige Arzt hat Anspruch auf Abschluß eines Einzelvertrages im Sinne des Gesamtvertrages nach Abs. 1. Der Krankenversicherungsträger kann nach Maßgabe des § 343 Abs. 1 den Abschluß dieses Einzelvertrages davon abhängig machen, daß der Arzt auch einen Vertrag im Sinne des § 343 abschließt. Lehnt der Arzt einen solchen Vertragsabschluß ab, so erlischt sein Anspruch. Der Anspruch erlischt ferner, wenn der Einzelvertrag oder ein nach § 343 abgeschlossener Einzelvertrag wirksam gekündigt wurde, gemäß § 343 Abs. 2 ohne Kündigung erloschen oder gemäß § 343 Abs. 3 aufgelöst worden ist.
 (3) Im übrigen gelten die Bestimmungen der §§ 338 bis 351 sinngemäß, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist.
+
+## § 344
+<!-- {"label":"§ 344","id":"NOR12093884","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+
+**Paritätische Schiedskommission**
+§ 344. (1) Zur Schlichtung und Entscheidung von Streitigkeiten, die in rechtlichem oder tatsächlichem Zusammenhang mit dem Einzelvertrag stehen, ist im Einzelfall in jedem Land eine paritätische Schiedskommission zu errichten. Antragsberechtigt im Verfahren vor dieser Behörde sind die Parteien des Einzelvertrages.
+(2) Die paritätische Schiedskommission besteht aus vier Mitgliedern, von denen zwei von der zuständigen Ärztekammer und zwei vom Krankenversicherungsträger, der Partei des Einzelvertrages ist, bestellt werden.
+(3) Die paritätische Schiedskommission ist verpflichtet, über einen Antrag ohne unnötigen Aufschub, spätestens aber sechs Monate nach dessen Einlangen, mit Bescheid zu entscheiden. Wird der Bescheid dem Antragsteller innerhalb dieser Frist nicht zugestellt oder wird dem Antragsteller schriftlich mitgeteilt, daß wegen Stimmengleichheit keine Entscheidung zustande kommt, geht auf schriftliches Verlangen einer der Parteien die Zuständigkeit zur Entscheidung an die Landesberufungskommission über. Ein solches Verlangen ist unmittelbar bei der Landesberufungskommission einzubringen. Das Verlangen ist abzuweisen, wenn die Verzögerung nicht auf Stimmengleichheit oder nicht ausschließlich auf ein Verschulden der Behörde (§ 73 AVG 1950) zurückzuführen ist.
+(4) Gegen einen Bescheid der paritätischen Schiedskommission kann Berufung an die Landesberufungskommission erhoben werden.
+
+## § 345
+<!-- {"label":"§ 345","id":"NOR12093885","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+
+**Landesberufungskommission**
+§ 345. (1) Für jedes Land ist auf Dauer eine Landesberufungskommission zu errichten. Diese besteht aus einem Richter des Dienststandes als Vorsitzendem und aus vier Beisitzern. Der Vorsitzende ist vom Bundesminister für Justiz zu bestellen; der Vorsitzende muß ein Richter sein, der im Zeitpunkt seiner Bestellung bei einem Gerichtshof in Arbeits- und Sozialrechtssachen tätig ist. Je zwei Beisitzer werden von der zuständigen Ärztekammer und dem Hauptverband entsendet.
+(2) Die Landesberufungskommission ist zuständig:
+- 1. zur Entscheidung über Berufungen gegen Bescheide der paritätischen Schiedskommission und
+- 2. zur Entscheidung auf Grund von Devolutionsanträgen gemäß § 344 Abs. 3.
+(3) § 346 Abs. 3 bis 7 gelten sinngemäß auch für die Landesberufungskommission und deren Mitglieder.
+
+## § 345a
+<!-- {"label":"§ 345a","id":"NOR12093886","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+
+**Landesschiedskommission**
+§ 345a. (1) Für jedes Land ist auf Dauer eine Landesschiedskommission zu errichten. Diese besteht aus einem Richter des Ruhestandes als Vorsitzendem und vier Beisitzern. Der Vorsitzende soll durch längere Zeit hindurch in Arbeits- und Sozialrechtssachen tätig gewesen sein. Er ist vom Bundesminister für Justiz jeweils auf fünf Jahre zu bestellen. Je zwei Beisitzer werden im Einzelfall von der zuständigen Ärztekammer und dem Hauptverband entsendet.
+(2) Die Landesschiedskommission ist zuständig:
+- 1. zur Schlichtung und Entscheidung von Streitigkeiten zwischen den Parteien eines Gesamtvertrages über die Auslegung oder die Anwendung eines bestehenden Gesamtvertrages und
+- 2. zur Entscheidung über die Wirksamkeit einer Kündigung gemäß § 343 Abs. 4.
+(3) Gegen die Entscheidungen der Landesschiedskommission kann Berufung an die Bundesschiedskommission erhoben werden.
+
+## § 346
+<!-- {"label":"§ 346","id":"NOR12093887","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+
+**Bundesschiedskommission.**
+§ 346. (1) Zur Entscheidung über Berufungen, die gemäß § 345a Abs. 3 erhoben werden, ist eine Bundesschiedskommission zu errichten.
+(2) Die Bundesschiedskommission besteht aus einem aktiven Richter des Obersten Gerichtshofes als Vorsitzenden und aus sechs Beisitzern. Der Vorsitzende und zwei Beisitzer, die gleichfalls dem Dienststand angehörende Richter des Obersten Gerichtshofes sein müssen, werden vom Bundesminister für Justiz bestellt. Je zwei Beisitzer werden von der Österreichischen Ärztekammer und dem Hauptverband entsendet.
+(3) Die Mitglieder der Bundesschiedskommission und ihre Stellvertreter werden vom Bundesminister für Justiz für eine Amtsdauer von fünf Jahren berufen. Sie haben bei Ablauf dieser Amtsdauer ihr Amt bis zu dessen Wiederbesetzung auszuüben. Neuerliche Berufungen sind zulässig.
+(4) Der Bundesminister für Justiz hat ein Mitglied der Bundesschiedskommission oder einen Stellvertreter seines Amtes zu entheben, wenn sich ergibt, daß
+- 1. bei einem Mitglied (Stellvertreter) aus dem Richterstand die Voraussetzungen für seine Berufung nicht gegeben waren;
+- 2. sich das Mitglied (der Stellvertreter) einer groben Verletzung oder dauernden Vernachlässigung seiner Amtspflichten schuldig gemacht hat;
+- 3. bei einem Mitglied (Stellvertreter), das (der) von der Österreichischen Ärztekammer oder dem Hauptverband entsendet wurde, ein wichtiger persönlicher Grund zur Enthebung vorliegt, und die Österreichische Ärztekammer oder der Hauptverband seine Enthebung unter Berufung darauf beantragt;
+- 4. das Mitglied (der Stellvertreter) seine Berufstätigkeit durch Übertritt in den Ruhestand beendet oder selbst um seine Amtsenthebung ersucht.
+Wird ein Mitglied enthoben, ist sein Stellvertreter für die Dauer eines laufenden Verfahrens heranzuziehen, bis ein neues Mitglied durch die hiezu befugte Stelle bestellt (entsendet) und berufen wird.
+(5) Wird ein Mitglied (Stellvertreter) seines Amtes enthoben, so hat die hiezu befugte Stelle innerhalb von drei Monaten ein neues Mitglied (Stellvertreter) zu bestellen (entsenden). Die Amtsdauer solcher Mitglieder (Stellvertreter) endet mit dem Ablauf der jeweils laufenden fünfjährigen Amtsdauer. Für die weitere Ausübung des Amtes durch solche Mitglieder (Stellvertreter) oder ihre Wiederbestellung gilt Abs. 3 sinngemäß. Verabsäumt es die Österreichische Ärztekammer binnen drei Monaten ein neues Mitglied (Stellvertreter) zu entsenden, so hat über Antrag des Hauptverbandes der Bundesminister für Justiz einen Richter (Abs. 2) als Ersatz für das seines Amtes enthobene Mitglied zu bestellen. Verabsäumt es der Hauptverband binnen drei Monaten ein neues Mitglied (Stellvertreter) zu entsenden, so ist die Österreichische Ärztekammer berechtigt, einen derartigen Antrag zu stellen. Die Amtsdauer eines solcherart bestellten Mitgliedes (Stellvertreters) endet, sobald die hiezu befugte Stelle die Entsendung nachholt.
+(6) Die Mitglieder der Bundesschiedskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
+(7) Entscheidungen der Bundesschiedskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungswege.
 
 ## § 348
 <!-- {"label":"§ 348","id":"NOR12093889","since":"1956-01-01"} -->
@@ -2026,90 +2145,34 @@ beträgt.
 „Diese Beträge sind bei der Festsetzung der Aufteilungsschlüssel gemäß § 447g Abs. 8 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1988 bei den Erträgen der Pensionsversicherung außer Betracht zu lassen.“
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161097","since":"1988-01-01","amended_by":"BGBl. Nr. 749/1988"} -->
+<!-- {"label":"Art. 6","id":"NOR12161104","since":"1990-01-01"} -->
 
 **Artikel VI**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 609/1987, zu BGBl. Nr. 189/1955)**
-(1) Die erstmaligen Meldungen für Personen, die nach den Bestimmungen dieses Bundesgesetzes der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz am 1. Jänner 1988 unterliegen und nicht schon zur Pflichtversicherung angemeldet sind, sind bis 31. März 1988 beim zuständigen Versicherungsträger zu erstatten. Die §§ 33 bis 38, 41 bis 43 und 111 bis 113 des Allgemeinen Sozialversicherungsgesetzes sind entsprechend anzuwenden.
-(2) Die §§ 8 Abs. 1 Z 3 lit. i und 16 Abs. 2 Z 3 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung sind bis längstens 30. September 1988 weiterhin auf Personen anzuwenden, die die Voraussetzungen für die Versicherung im Zusammenhang mit § 19 Abs. 2 des Studienberechtigungsgesetzes, BGBl. Nr. 292/1985, erfüllen.
-(3) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 31. Dezember 1987 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für einen am 31. Dezember 1987 bestandenen Leistungsanspruch gegeben sind.
-(4) Ist eine Person am 1. Jänner 1988 auf Grund der Folgen eines Unfalles, der erst gemäß § 176 Abs. 1 Z 2, 5, 7 bzw. 13 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. III Z 3 als Arbeitsunfall anerkannt wird, völlig erwerbsunfähig, so sind ihr die Leistungen aus der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1988 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1988 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(5) Im Falle des durch einen Unfall verursachten Todes des Versicherten, der erst gemäß § 176 Abs. 1 Z 2, 5, 7 bzw. 13 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. III Z 3 als Arbeitsunfall anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1988 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1988 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(6) § 225 Abs. 1 Z 2 und Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 1 lit. a und c sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1986 liegt.
-(7) Die §§ 227 Abs. 1 Z 1 und 228 Abs. 1 Z 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 2 und 3 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1987 liegt. § 227 Z 1 und § 228 Abs. 1 Z 3 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung sind für die Bemessung der Leistungen mit folgender Maßgabe weiterhin anzuwenden, und zwar sind diese Zeiten,
-  - 1. a) bei männlichen Versicherten der Geburtsjahrgänge bis 1927 mit ihrem vollen Ausmaß,
-bei männlichen Versicherten des Geburtsjahrganges 1928 mit fünf Sechsteln ihres Ausmaßes,
-bei männlichen Versicherten des Geburtsjahrganges 1929 mit vier Sechsteln ihres Ausmaßes,
-bei männlichen Versicherten des Geburtsjahrganges 1930 mit drei Sechsteln ihres Ausmaßes,
-bei männlichen Versicherten des Geburtsjahrganges 1931 mit zwei Sechsteln ihres Ausmaßes,
-bei männlichen Versicherten des Geburtsjahrganges 1932 mit einem Sechstel ihres Ausmaßes,
-  - b) bei weiblichen Versicherten der Geburtsjahrgänge bis 1932 mit ihrem vollen Ausmaß,
-bei weiblichen Versicherten des Geburtsjahrganges 1933 mit fünf Sechsteln ihres Ausmaßes,
-bei weiblichen Versicherten des Geburtsjahrganges 1934 mit vier Sechsteln ihres Ausmaßes,
-bei weiblichen Versicherten des Geburtsjahrganges 1935 mit drei Sechsteln ihres Ausmaßes,
-bei weiblichen Versicherten des Geburtsjahrganges 1936 mit zwei Sechsteln ihres Ausmaßes,
-bei weiblichen Versicherten des Geburtsjahrganges 1937 mit einem Sechstel ihres Ausmaßes,
-- 2. mindestens aber, wenn der Stichtag
-im Kalenderjahr 1988 liegt, mit fünf Sechsteln ihres Ausmaßes,
-im Kalenderjahr 1989 liegt, mit vier Sechsteln ihres Ausmaßes,
-im Kalenderjahr 1990 liegt, mit drei Sechsteln ihres Ausmaßes,
-im Kalenderjahr 1991 liegt, mit zwei Sechsteln ihres Ausmaßes,
-im Kalenderjahr 1992 liegt, mit einem Sechstel ihres Ausmaßes
-zu berücksichtigen. Die zu berücksichtigenden Zeiten sind auf volle Versicherungsmonate aufzurunden.
-(8) Hinsichtlich der im Abs. 7 bezeichneten Zeiten ist, soweit sie für die Bemessung der Leistungen nicht zu berücksichtigen sind, § 227 Abs. 2 bis 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 2 lit. b entsprechend anzuwenden.
-(9) Die §§ 239, 240, 258 Abs. 2, 261 Abs. 5, 269 Abs. 1 und 2 und 284 Abs. 6 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 7, 8, 15, 16, 17 und 21 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1987 liegt.
-(10) § 229 Abs. 1 Z 2 lit. b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 4 ist auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 1986 bereits bestanden haben. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 1987, wenn der Antrag bis 31. Dezember 1988 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
-(11) § 238 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 6 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1987 liegt, und zwar mit der Maßgabe, daß
-- 1. in Z 2 bis 4 jeweils das Ausmaß von 180 Versicherungsmonaten
-im Jahr 1988 durch 132 Versicherungsmonate,
-im Jahr 1989 durch 144 Versicherungsmonate,
-im Jahr 1990 durch 156 Versicherungsmonate und
-im Jahr 1991 durch 168 Versicherungsmonate
-zu ersetzen ist;
-- 2. in Z 3 jeweils das 60. Lebensjahr bzw. das 55. Lebensjahr
-im Jahr 1988 durch das 64. Lebensjahr bzw. das 59. Lebensjahr,
-im Jahr 1989 durch das 63. Lebensjahr bzw. das 58. Lebensjahr,
-im Jahr 1990 durch das 62. Lebensjahr bzw. das 57. Lebensjahr und
-im Jahr 1991 durch das 61. Lebensjahr bzw. das 56. Lebensjahr
-zu ersetzen ist und
-- 3. für die Ermittlung der Bemessungszeit nach Z 2 und 3
-  - a) bei männlichen Versicherten der Geburtsjahrgänge bis 1927 120 Versicherungsmonate,
-bei männlichen Versicherten des Geburtsjahrganges 1928 132 Versicherungsmonate,
-bei männlichen Versicherten des Geburtsjahrganges 1929 144 Versicherungsmonate,
-bei männlichen Versicherten des Geburtsjahrganges 1930 156 Versicherungsmonate,
-bei männlichen Versicherten des Geburtsjahrganges 1931 168 Versicherungsmonate,
-  - b) bei weiblichen Versicherten der Geburtsjahrgänge bis 1932 120 Versicherungsmonate,
-bei weiblichen Versicherten des Geburtsjahrganges 1933 132 Versicherungsmonate,
-bei weiblichen Versicherten des Geburtsjahrganges 1934 144 Versicherungsmonate,
-bei weiblichen Versicherten des Geburtsjahrganges 1935 156 Versicherungsmonate,
-bei weiblichen Versicherten des Geburtsjahrganges 1936 168 Versicherungsmonate
-höchstens in Betracht kommen.
-(12) Fällt unmittelbar im Anschluß an eine vor dem 1. Jänner 1988 beantragte Sonderunterstützung gemäß den Bestimmungen des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, eine Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder aus einem der Versicherungsfälle des Alters mit Ausnahme des Knappschaftssoldes nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes nach dem 31. Dezember 1987 an, so ist abweichend von Abs. 11 § 238 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung anzuwenden.
-(13) § 252 Abs. 2 Z 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 10 ist in allen Fällen anzuwenden, in denen das Kind das 18. Lebensjahr nach dem 31. Dezember 1987 vollendet.
-(14) Für Personen, deren Dienstverhältnis bei einer internationalen Organisation vor dem Inkrafttreten dieses Bundesgesetzes geendet hat, beginnt die im Abs. 7 des § 506b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z 22b festgesetzte Frist mit dem Inkrafttreten dieses Bundesgesetzes zu laufen.
-(15) Personen, die erst auf Grund des § 502 Abs. 1, 4, 6 oder 7 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z 22 Anspruch auf eine Leistung aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz erhalten, gebührt diese Leistung ab 1. Jänner 1988, wenn der Antrag bis zum 31. Dezember 1988 gestellt wird, sonst ab dem auf die Antragstellung folgenden Tag. Befindet sich der Antragsteller im Zeitpunkt der Antragstellung in Auswirkung einer aus den Gründen des § 500 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes erfolgten Auswanderung noch im Ausland, ist das Zutreffen der Voraussetzungen für den Leistungsanspruch abweichend von § 223 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes zum Zeitpunkt des Eintrittes des Versicherungsfalles zu prüfen.
-(16) § 502 Abs. 1, 4 oder 6 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z 22 sind auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 1987 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 1988, wenn der Antrag bis 31. Dezember 1988 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
-(17) Leidet ein Versicherter am 1. Jänner 1988 an einer Krankheit, die erst auf Grund des Art. V Z 23 als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1988 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1988 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem Tag der Antragstellung.
-(18) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund des Art. V Z 23 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1988 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1988 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem Tag der Antragstellung.
-(19) § 227 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 2 lit. b ist mit der Maßgabe anzuwenden, daß für Stichtage vor dem 1. Jänner 1989 die Beiträge noch wirksam entrichtet werden können, wenn sie bis zum 31. Dezember 1988 beim leistungszuständigen Versicherungsträger (§ 246 des Allgemeinen Sozialversicherungsgesetzes) einlangen.
-(20) § 23 Abs. 3 dritter Satz des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist zur Bildung des Versicherungswertes im Rahmen der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb gemäß § 292 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes weiterhin anzuwenden, wenn diese Bestimmung bei Ansprüchen auf Ausgleichszulagen, die am 31. Dezember 1987 bereits festgestellt waren, für die Ermittlung des Nettoeinkommens herangezogen worden ist.
+**(Anm.: aus BGBl. Nr. 642/1989, zu BGBl. Nr. 189/1955)**
+(1) Leistungen, die ihrer Art nach als freiwillige soziale Zuwendungen im Sinne der Richtlinien gemäß § 31 Abs. 3 Z 3 des Allgemeinen Sozialversicherungsgesetzes nach dem Stand vom 31. Dezember 1989 gelten, können auch nach dem 31. Dezember 1989 in dem vor dem 1. Juli 1989 vom zuständigen Verwaltungskörper des Versicherungsträgers beschlossenen Ausmaß, einschließlich des dem Versicherungsträger im Zusammenhang mit der Erbringung dieser Leistungen erwachsenen Sach- und Personalaufwandes, soweit er nicht von den einzelnen Bediensteten getragen wurde, weiter gewährt werden, auch wenn dadurch der Gesamtaufwand für freiwillige soziale Zuwendungen den Hundertsatz von 2,5 der laufenden Bezüge aller Sozialversicherungsbediensteten im abgelaufenen Geschäftsjahr übersteigt. In diesem Fall ist die Einführung neuer und die Erhöhung bisher gewährter freiwilliger sozialer Zuwendungen erst dann zulässig, wenn der Gesamtaufwand für freiwillige soziale Zuwendungen unter diesen Hundertsatz sinkt.
+(2) Die Bestimmungen des § 94 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 7 lit. a sind für Witwen(Witwer)pensionen, die bis 31. Dezember 1989 anfallen, mit der Maßgabe anzuwenden, daß ein Ruhen höchstens mit dem Betrag eintritt, um den das im Monat gebührende Erwerbseinkommen 7 233 S übersteigt.
+(3) Ist ein gemäß § 8 Abs. 1 Z 3 lit. h und i des Allgemeinen Sozialversicherungsgesetzes Versicherter am 1. Jänner 1990 auf Grund der Folgen eines Unfalles, der erst gemäß § 175 Abs. 4 in der Fassung des Art. III Z 1 als Arbeitsunfall anerkannt wird, völlig erwerbsunfähig, so sind ihm (ihr) die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1976 eingetreten ist und der Antrag bis 31. Dezember 1990 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1990 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(4) Die Bestimmungen des § 227 Abs. 1 Z 4 lit. b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 1 lit. a sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1989 liegt.
+(5) § 292 Abs. 4, 8 und 10 bis 13 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 3 lit. b und c gilt auch für Versicherungsfälle, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt werden soll, vor dem 1. Jänner 1990 liegt.
+(6) § 292 Abs. 9 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 3 lit. c gilt auch für Versicherungsfälle, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt werden soll, vor dem 1. Jänner 1990 liegt. Die Ausgleichszulage bzw. der Mehrbetrag an Ausgleichszulage gebührt ab 1. Jänner 1990, wenn der Antrag bis 31. Dezember 1990 beim Versicherungsträger gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+(7) § 294 Abs. 3 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 5 lit. b ist auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 1989 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 1989, wenn der Antrag bis 31. Dezember 1990 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+(8) Die Bestimmungen des Art. IV Z 10 gelten nur in den Fällen, in denen das Ausscheiden nach § 314 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nach dem 31. Dezember 1989 erfolgt; erfolgte das Ausscheiden vor dem 1. Jänner 1990, so sind die Bestimmungen des Art. IV Z 10 mit der Maßgabe anzuwenden, daß der der Berechnung des Überweisungsbetrages zugrunde zu legende Betrag mit dem im Zeitpunkt der Leistung des Überweisungsbetrages für das Jahr des Ausscheidens geltenden Aufwertungsfaktor (§ 108c des Allgemeinen Sozialversicherungsgesetzes) aufzuwerten ist.
+(9) Über Anträge auf Zuerkennung einer Leistung, über die vor Kundmachung dieses Bundesgesetzes durch einen Versicherungsträger oder im Leistungsstreitverfahren bereits entschieden worden ist, hat der Versicherungsträger ein neues Feststellungsverfahren durchzuführen, wenn bei Feststellung des Bestandes des Leistungsanspruches auch Zeiten, für die nach § 314 des Allgemeinen Sozialversicherungsgesetzes in der vor dem 1. Jänner 1990 in Geltung gestandenen Fassung ein Überweisungsbetrag geleistet worden ist, zu berücksichtigen sind und vom Anspruchswerber ein diesbezüglicher Antrag gestellt wird. Die Leistung gebührt ab 1. Jänner 1990, wenn der Antrag bis 30. Juni 1991 gestellt wird, sonst mit dem der Antragstellung folgenden Monatsersten.
+(10) Die Bestimmungen des § 213a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. III Z 3 sind auf Antrag auch auf Versicherungsfälle anzuwenden, die vor dem 1. Jänner 1990 eingetreten sind, wenn seit dem Versicherungsfall keine wesentliche Besserung des körperlichen oder geistigen Zustandes des Versicherten erfolgt ist.
+(11) Die Bestimmungen des § 251 Abs. 4 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 2a sind auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 1989 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 1990, wenn der Antrag bis 31. Dezember 1990 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+(12) Personen, die erst auf Grund des § 502 Abs. 6 erster Satz des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z 7a Anspruch auf eine Leistung aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz erhalten, gebührt diese Leistung ab 1. Jänner 1990, wenn der Antrag bis zum 31. Dezember 1990 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten. Befindet sich der Antragsteller im Zeitpunkt der Antragstellung in Auswirkung einer aus den Gründen des § 500 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes erfolgten Auswanderung noch im Ausland, ist das Zutreffen der Voraussetzungen für den Leistungsanspruch abweichend von § 223 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes zum Zeitpunkt des Eintrittes des Versicherungsfalles zu prüfen.
+(13) § 502 Abs. 6 erster Satz des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z 7a ist auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 1989 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 1990, wenn der Antrag bis 31. Dezember 1990 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161098","since":"1988-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161105","since":"1990-01-01"} -->
 
 **Artikel VII**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 609/1987, zu BGBl. Nr. 189/1955)**
-(1) Für das Geschäftsjahr 1987 leistet der Bund abweichend von § 80 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung in der Pensionsversicherung einen Beitrag in der Höhe des Betrages, um den 100,2 vH der Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen und die außerordentlichen Zuschüsse des Trägers der Pensionsversicherung als Dienstgeber zur Rückstellung für Pensionszwecke, bei den Erträgen der Bundesbeitrag und die Ersätze für Ausgleichszulagen außer Betracht zu lassen.
-(2) Abweichend von § 108h des Allgemeinen Sozialversicherungsgesetzes ist die Anpassung der Pensionen im Jahr 1988 mit Wirksamkeit ab 1. Juli 1988 vorzunehmen.
-(3) Abweichend von § 108g des Allgemeinen Sozialversicherungsgesetzes ist die Anpassung der Renten im Jahr 1988 mit Wirksamkeit ab 1. Juli 1988 vorzunehmen. Renten aus der Unfallversicherung, die nach festen Beträgen bemessen sind, sind nur dann anzupassen, wenn der Versicherungsfall vor dem 1. Jänner 1988 eingetreten ist.
-(4) Abweichend von den §§ 105a Abs. 2, 262 Abs. 2, 283 und 522k Abs. 2 des Allgemeinen Sozialversicherungsgesetzes sind die dort genannten festen Beträge in Verbindung mit § 108i des Allgemeinen Sozialversicherungsgesetzes im Jahr 1988 mit Wirksamkeit ab 1. Juli 1988 anzupassen.
-(5) Pensionsberechtigte, die im Jänner 1988 ausschließlich wegen der Verschiebung der Anpassung auf den 1. Juli 1988 Anspruch auf Ausgleichszulage hätten, erhalten den Unterschiedsbetrag zwischen der Summe aus Pension, Nettoeinkommen (§ 292 des Allgemeinen Sozialversicherungsgesetzes) und den gemäß § 294 des Allgemeinen Sozialversicherungsgesetzes zu berücksichtigenden Beträgen einerseits und dem Richtsatz (§ 293 des Allgemeinen Sozialversicherungsgesetzes) andererseits für die Monate Jänner bis Juni 1988 als Zuschlag zur Pension. Dieser Zuschlag gilt für den Pensionsbezieher als Pensionsbestandteil, ist aber bei der Bemessung eines allfälligen Hilflosenzuschusses außer Betracht zu lassen.
-(6) Der Zuschlag zur Pension nach Abs. 5 ist bei Anwendung der Rechnungsvorschriften nicht als Pensionsaufwand, sondern als Aufwand für Ausgleichszulagen zu verrechnen.
-(7) Im Art. IV Abs. 1 der 40. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 484/1984, wird der Ausdruck „im Jahre 1987“ durch den Ausdruck „im Jahre 1987 und bis 30. Juni 1988“ ersetzt.
-(8) Art. IV Abs. 7 der 40. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 484/1984, wird aufgehoben.
-(9) Bei der Bemessung einer Invaliditätspension (Berufsunfähigkeitspension, Knappschaftsvollpension) nach § 254 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes bzw. Art. VIII Abs. 9 der 37. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 588/1981, bleiben bei der Anwendung des § 238 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 6 und des § 238 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes Beitragsmonate der Pflichtversicherung unberücksichtigt, wenn deren zugehörige Beitragsgrundlage (§ 242 des Allgemeinen Sozialversicherungsgesetzes) die Bemessungsgrundlage der laufenden Leistung, die entsprechend aufzuwerten ist, nicht übersteigt.
+**(Anm.: aus BGBl. Nr. 642/1989, zu BGBl. Nr. 189/1955)**
+(1) Soweit nach sozialversicherungsrechtlichen Vorschriften Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung zum 1. Jänner 1988 für die Zeit vor dem 1. Jänner 1991 nicht zu berücksichtigen.
+(2) Abweichend von den Bestimmungen der §§ 108e und 108f des Allgemeinen Sozialversicherungsgesetzes beträgt für das Jahr 1990 der Anpassungsfaktor (§ 108f des Allgemeinen Sozialversicherungsgesetzes) 1,030.
+(3) Der Reservefonds gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, zuletzt geändert mit dem Bundesgesetz BGBl. Nr. 364/1989, hat an den Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g des Allgemeinen Sozialversicherungsgesetzes) unbeschadet des § 64 Abs. 4 AlVG 2 Milliarden Schilling am 20. April 1990, 2 Milliarden Schilling am 20. September 1990 und 900 Millionen Schilling am 28. Dezember 1990 zu überweisen.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12161074","since":"1984-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
