@@ -31,26 +31,30 @@ language_status: "official"
 § 2a. Darüber hinaus gebührt jedem Klub, der in Ausschüssen des Nationalrates vertreten ist, ein Beitrag in der Höhe des Jahresbruttobezuges von vier Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20. Für Klubs mit mehr als zehn Abgeordneten erhöht sich dieser Beitrag für je 20 angefangene Abgeordnete um den Jahresbruttobezug von zwei Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12011368","since":"1985-05-01"} -->
+<!-- {"label":"§ 3","id":"NOR12013385","since":"1991-01-01","amended_by":"BGBl. Nr. 742/1990"} -->
 
-§ 3. Jedem Klub gebührt weiters für je angefangene zehn Mitglieder des Bundesrates ein Beitrag in der Höhe des Jahresbruttobezuges von einem Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20.
-(BGBl. Nr. 356/1982, Art. I Z 3)
+§ 3. Jedem Klub gebührt weiters für je angefangene zehn Mitglieder des Bundesrates ein Beitrag in der Höhe des Jahresbruttobezuges von zwei Vertragsbediensteten des Bundes der Entlohnungsgruppe a, Entlohnungsstufe 20.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12011369","since":"1985-05-01"} -->
+<!-- {"label":"§ 4","id":"NOR12013386","since":"1991-01-01","amended_by":"BGBl. Nr. 742/1990"} -->
 
 § 4. (1) Für Zwecke der Öffentlichkeitsarbeit gebührt jedem Klub eine Zuwendung in Höhe
-von 90 vH des Beitrages nach § 2. (BGBl. Nr. 551/1980, Art. I Z 3)
+von 90 vH des Beitrages nach den §§ 2 bis 3.
 (2) Als Öffentlichkeitsarbeit der Klubs gilt insbesondere:
 - 1. Briefe und Rundschreiben der Abgeordneten an die Wähler ihres Wahlkreises;
 - 2. Druckwerke und Broschüren, mit denen die Abgeordneten oder die parlamentarischen Fraktionen über ihre parlamentarische Tätigkeit berichten;
 - 3. Enqueten und Veranstaltungen, in denen die Öffentlichkeit über die parlamentarische Arbeit unterrichtet wird.
-(BGBl. Nr. 50/1967, Art. I Z 1)
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR12013387","since":"1991-01-01"} -->
+
+§ 4a. (1) Weiters gebührt jedem Klub zur Deckung der laufenden Kosten des EDV-Betriebes einschließlich von Personalkosten sowie zur Bildung von Rücklagen für einen notwendigen Ausbau von EDV-Anlagen eine Zuwendung in Höhe von 25 vH des Beitrages nach den §§ 2 bis 3.
+(2) Für die Arbeit im internationalen Bereich gebührt darüber hinaus jedem Klub eine Zuwendung von 15 vH des Beitrages nach den §§ 2 bis 3.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12011669","since":"1986-07-01","amended_by":"BGBl. Nr. 214/1986"} -->
+<!-- {"label":"§ 5","id":"NOR12013388","since":"1991-01-01","amended_by":"BGBl. Nr. 742/1990"} -->
 
-§ 5. Die Beiträge und Zuwendungen nach den §§ 2 bis 4 sind den Klubs vierteljährlich jeweils im vorhinein anzuweisen.
+§ 5. Die Beiträge und Zuwendungen nach den §§ 2 bis 4a sind den Klubs vierteljährlich jeweils im vorhinein anzuweisen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12011370","since":"1985-05-01"} -->
