@@ -13,11 +13,11 @@ language_status: "official"
 # Vereinfachtes Genehmigungsverfahren für Betriebsanlagen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12083814","since":"1994-11-01"} -->
+<!-- {"label":"§ 1","id":"NOR12086946","since":"1995-11-29","amended_by":"BGBl. Nr. 772/1995"} -->
 
 § 1. Folgende Arten von Betriebsanlagen sind dem vereinfachten Verfahren gemäß § 359b Abs. 1 GewO 1994 zu unterziehen:
 - 1. Betriebsanlagen zur Ausübung des Gastgewerbes gemäß § 142 Abs. 1 Z 2 bis 4 GewO 1994, in denen bis zu
-200 Verabreichungsplätze bereitgestellt werden und in denen weder musiziert noch, zB mit einem Tonbandgerät, Musik wiedergegeben wird;
+200 Verabreichungsplätze bereitgestellt werden und in denen weder musiziert noch, zB mit einem Tonbandgerät, Musik wiedergegeben wird (nicht unter dieses Musizieren bzw. Wiedergeben von Musik fällt bloße Hintergrundmusik, die leiser ist als der übliche Gesprächston der Gäste);
 - 2. Betriebsanlagen zur Ausübung des Gastgewerbes gemäß § 142 Abs. 1 Z 1 GewO 1994, in denen nicht mehr als 100 Fremdenbetten bereitgestellt werden;
 - 3. Betriebsanlagen, die sowohl unter 2 1 als auch unter Z 2 fallen;
 - 4. Betriebsanlagen zur Ausübung des freien Gewerbes gemäß § 143 Z 1, 5, 6, 7 oder 8 GewO 1994;
@@ -37,7 +37,27 @@ oder
 oder
   - c) für höchstens so viele gewerblich genutzte Fahrzeuge (Kraftfahrzeuge oder Anhänger), wie sich aus dem Umrechnungsschlüssel „ein Fahrzeug gemäß lit. b entspricht zwei Fahrzeugen gemäß lit. a“ ergibt,
 die nur an Werktagen in der Zeit von 6 Uhr bis 22 Uhr bestimmungsgemäß verwendet werden, einschließlich der erforderlichen Bereiche für die Wartungsarbeiten an den abgestellten Fahrzeugen;
-- 11. Gasflächenversorgungsleitungsnetze mit einem Vordruckbereich bis einschließlich 0,4 MPa.
+- 11. Gasflächenversorgungsleitungsnetze mit einem Vordruckbereich bis einschließlich 0,4 MPa;
+- 12. Anlagen zur Herstellung von Betonwaren bis zu einer täglichen Verarbeitungsmenge von 5 t Zement;
+- 13. Anlagen zur Erzeugung von Kunststeinen bis zu einer täglichen Verarbeitungsmenge von 1 t Zement;
+- 14. Anlagen zur Be- oder Verarbeitung von Metallen überwiegend mittels spanabhebender Einrichtungen in einer Maschinenhalle;
+- 15. Anlagen zur Erzeugung oder Instandsetzung von Kommunikationsgeräten (Sende-, Empfangs- und Übertragungseinrichtungen) mit höchstens
+20 Bearbeitungsplätzen;
+- 16. Anlagen zur Bearbeitung von tafelförmigen Metallen, in denen Abkantpressen bis zu einer Bearbeitungsbreite von 3,2 m eingesetzt werden (Bauspengleranlagen);
+- 17. Anlagen zur Erzeugung oder Instandhaltung von chirurgischen und medizinischen Instrumenten mit höchstens
+20 Bearbeitungsplätzen;
+- 18. Anlagen zur Herstellung oder Instandhaltung von Booten mit einem monatlichen Rohmaterialeinsatz von höchstens 10 t;
+- 19. Anlagen zur Verarbeitung von Textilien zu Kleidern, Wäschewaren oder Miederwaren mit höchstens 30 selbständigen Nähvorrichtungen in Gebäuden, in denen sich keine Wohnungen befinden;
+- 20. Anlagen zur kürschner- oder säcklermäßigen Bearbeitung von Fellen mit höchstens 20 selbständigen Nähvorrichtungen in Gebäuden, in denen sich keine Wohnungen befinden;
+- 21. Anlagen zur Herstellung oder Instandsetzung von Schuhwerk und Lederwaren mit höchstens 20 Maschinen zur Verbindung der einschlägigen Materialien;
+- 22. Anlagen zur Herstellung von Spielzeug mit Ausnahme von elektrisch betriebenem Spielzeug und von Chemiekästen;
+- 23. Anlagen zur Lagerung von Malerei- und Anstrichbetriebsmitteln bis zu einer Lagerfläche von 125 m2;
+- 24. Anlagen zur Bearbeitung von Natur- oder Kunststein, in denen Steinschneidgeräte mit einer Schneidtiefe von höchstens 12 cm in einer Maschinenhalle verwendet werden;
+- 25. Anlagen zum Entwickeln von Filmen oder Ausarbeiten von Fotografien bis zu einer monatlichen Menge an Entwicklungsgut von 26 000 m;
+- 26. Anlagen zur Reinigung von Tankeinrichtungen mit höchstens zwei Bearbeitungsplätzen;
+- 27. Anlagen zur Herstellung oder Instandsetzung von Waffen mit höchstens 20 Bearbeitungsplätzen;
+- 28. Anlagen zum Einstellen und Betreuen von höchstens 35 fremden Reittieren;
+- 29. Fernwärmeleitungsnetze zur flächenmäßigen Verteilung von Fernwärme mit einer Betriebstemperatur von höchstens 120 ºC.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12083815","since":"1994-11-01"} -->
