@@ -22,6 +22,12 @@ language_status: "official"
 
 § 3. Öffentliche Hauptschulen haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl und an solchen Orten zu bestehen, daß möglichst alle, jedenfalls aber die in dichtbesiedelten oder verkehrsbegünstigten Gebieten wohnenden hauptschulfähigen Kinder bei einem ihnen zumutbaren Schulweg eine Hauptschule besuchen können.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12118177","since":"1963-04-26","amended_by":"BGBl. Nr. 87/1963"} -->
+
+§ 6. (1) Öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind, können entweder selbständig oder im organisatorischen Zusammenhang mit einer öffentlichen Pflichtschule bestehen.
+(2) Die Bestimmungen des § 7 Abs. 1, 2 und 4 sowie der §§ 8, 10, 11 Abs. 3 und des § 12 finden auf solche Schülerheime sinngemäß mit der Maßgabe Anwendung, daß unter Erhaltung eines Schülerheimes auch die Beistellung der erforderlichen Erzieher zu verstehen ist.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12118180","since":"1955-08-06"} -->
 
