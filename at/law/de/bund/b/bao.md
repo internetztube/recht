@@ -865,11 +865,6 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 § 116. (1) Sofern die Abgabenvorschriften nicht anderes bestimmen, sind die Abgabenbehörden berechtigt, im Ermittlungsverfahren auftauchende Vorfragen, die als Hauptfragen von anderen Verwaltungsbehörden oder von den Gerichten zu entscheiden wären, nach der über die maßgebenden Verhältnisse gewonnenen eigenen Anschauung zu beurteilen (§§ 21 und 22) und diese Beurteilung ihrem Bescheid zugrunde zu legen.
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
-## § 117
-<!-- {"label":"§ 117","id":"NOR40032000","since":"2002-06-26"} -->
-
-§ 117. Liegt eine in Erkenntnissen des Verfassungsgerichtshofes oder des Verwaltungsgerichtshofes oder in als Richtlinien bezeichneten Erlässen des Bundesministeriums für Finanzen vertretene Rechtsauslegung dem Bescheid einer Abgabenbehörde, der Selbstberechnung von Abgaben, einer Abgabenentrichtung in Wertzeichen (Stempelmarken), einer Abgabenerklärung oder der Unterlassung der Einreichung einer solchen zu Grunde, so darf eine spätere Änderung dieser Rechtsauslegung, die sich auf ein Erkenntnis des Verfassungsgerichtshofes oder des Verwaltungsgerichtshofes oder auf einen Erlass des Bundesministeriums für Finanzen stützt, nicht zum Nachteil der betroffenen Partei berücksichtigt werden.
-
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12043892","since":"1962-01-01"} -->
 
