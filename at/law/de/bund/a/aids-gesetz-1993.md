@@ -97,6 +97,12 @@ vorliegen.
 
 § 11. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz betraut.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12143579","since":"1999-07-23","amended_by":"BGBl. I Nr. 117/1999"} -->
+
+§ 12. (1) § 6 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 117/1999 tritt mit 7. Juni 2000 in Kraft.
+(2) § 6 Abs. 2 und 2a treten mit 7. Dezember 2003 außer Kraft.
+
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161719","since":"1998-06-19"} -->
 
