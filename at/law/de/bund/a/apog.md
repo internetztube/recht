@@ -114,6 +114,21 @@ Kompetenz der politischen Behörde erster Instanz.
 Die Handhabung der Vorschriften dieses Gesetzes obliegt, insoweit das Gesetz nicht andere Anordnungen enthält oder die Kompetenz der Gerichte eintritt, in erster Instanz den politischen Bezirksbehörden (Bezirkshauptmannschaften, Kommunalämter der mit eigenen Statuten versehenen Gemeinden), in deren Bezirke die Apotheke, die Filiale oder der Notapparat sich befindet oder in Aussicht genommen ist.
 Wo daher im Texte dieses Gesetzes eine Verwaltungsbehörde oder Behörde ohne nähere Bezeichnung erwähnt wird, ist darunter die zuständige politische Behörde erster Instanz zu verstehen.
 
+## § 45
+<!-- {"label":"§ 45","id":"NOR12128957","since":"1925-09-01","amended_by":"BGBl. Nr. 277/1925"} -->
+
+§ 45.
+Rechtszug.
+Auf Berufungen gegen Entscheidungen und Verfügungen der politischen Behörden, welche auf Grund der Vorschriften dieses Gesetzes oder der in Durchführung desselben erlassenen Anordnungen getroffen werden, finden die in dieser Hinsicht im Verfahren vor den politischen Behörden geltenden allgemeinen Vorschriften Anwendung.
+Soweit jedoch nach diesem Gesetz die politischen Bezirksbehörden in erster Instanz zu entscheiden oder zu verfügen haben, endet der Rechtszug beim Landeshauptmann.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12128962","since":"1925-09-01","amended_by":"BGBl. Nr. 277/1925"} -->
+
+§ 50.
+Mitwirkung der Standesvertretung
+Nach Wiedereinlangen des Gesuches hat der Landeshauptmann die zuständige Standesvertretung der Apotheker und die Ärztekammer einzuladen, innerhalb vier Wochen beim Amt der Landesregierung Einsicht in das Gesuch und die Gesuchsbeilagen zu nehmen und allenfalls in dieser Frist eine Äußerung abzugeben.
+
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12128968","since":"1907-01-10"} -->
 
