@@ -13,7 +13,7 @@ language_status: "official"
 # Zivilluftfahrt-Personalverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12146351","since":"1958-10-16"} -->
+<!-- {"label":"§ 1","id":"NOR40045102","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
 
 ALLGEMEINER TEIL.
 § 1. Arten von Ausweisen.
@@ -73,6 +73,10 @@ Luftfahrtpersonal ! !
 2. Luftfahrzeugwarte ! Luftfahrzeugwartschein!
 I. Klasse ! I. Klasse ! kastanien-
 ! ! braun
+2a. freigabeberechtigtes ! JAR-66 Lizenz für ! weiß
+Personal gemäß JAR-66 ! Freigabeberechtigtes !
+! Personal !
+! !
 3. Flugdienstberater ! Flugdienstberater- !
 ! schein ! hellgrün
 ---------------------------------------------------------------------
@@ -256,7 +260,7 @@ Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 
 (4) Ist für die Erlangung eines Zivilluftfahrerscheines die Ausführung von Flügen allein an Bord (Alleinflügen) außerhalb eines Übungsbereiches (Alleinflügen über Land) erforderlich, so hat das Bundesamt für Zivilluftfahrt die Berechtigung zur Ausführung der erforderlichen Alleinflüge über Land innerhalb des Bundesgebietes auf dem Flugschülerausweis zu bescheinigen, wenn der Bewerber die zur Erlangung des angestrebten Ausweises erforderliche theoretische und praktische Prüfung abgelegt hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40012280","since":"2000-10-18","amended_by":"BGBl. II Nr. 338/2000"} -->
+<!-- {"label":"§ 15","id":"NOR40045103","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
 
 § 15. Arten der Prüfungskommissionen.
 (1) Das Bundesministerium für Verkehr und Elektrizitätswirtschaft hat beim Bundesamt für Zivilluftfahrt folgende Prüfungskommissionen für Zivilluftfahrtpersonal zu bilden:
@@ -275,8 +279,9 @@ Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 
 - m) eine Prüfungskommission für Bordtelephonisten,
 - n) eine Prüfungskommission für Bordtechniker,
 - o) eine Prüfungskommission für Luftfahrzeugwarte,
-- p) eine Prüfungskommission für Luftfahrzeugwarte I. Klasse und
-- q) eine Prüfungskommission für Flugdienstberater.
+- p) eine Prüfungskommission für Luftfahrzeugwarte I. Klasse,
+- q) eine Prüfungskommission für Flugdienstberater und
+- r) eine Prüfungskommission für freigabeberechtigtes Personal gemäß JAR-66/Part-66.
 (2) Das Bundesministerium für Verkehr und Elektrizitätswirtschaft hat beim Bundesamt für Zivilluftfahrt folgende Prüfungskommissionen für Zivilfluglehrer und Lehrer des sonstigen zivilen Luftfahrtpersonals zu bilden:
 - a) eine Prüfungskommission für Zivilfluglehrer von Motorflugzeugpiloten,
 - b) eine Prüfungskommission für Hubschrauberfluglehrer,
@@ -288,12 +293,12 @@ Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 
 (3) Bei Bedarf sind mehrere Prüfungskommissionen der gleichen Art zu bilden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12146366","since":"1958-10-16"} -->
+<!-- {"label":"§ 16","id":"NOR40045104","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
 
 § 16. Zusammensetzung der Prüfungskommissionen.
 (1) Die im § 15 Abs. 1 unter lit. b, c, d, f, g, h und j bezeichneten Prüfungskommissionen bestehen aus je einem Vorsitzenden und vier sonstigen Prüfern. Die Prüfer dürfen an der Ausbildung des Bewerbers nicht teilgenommen haben.
 (2) Alle übrigen im § 15 Abs. 1 und 2 bezeichneten Prüfungskommissionen bestehen aus je einem Vorsitzenden und zwei sonstigen Prüfern. Von den Prüfern dürfen nicht mehr als einer an der Ausbildung des Bewerbers teilgenommen haben.
-(3) Die Zusammensetzung der Prüfungskommissionen muß eine genaue und gründliche Überprüfung der fachlichen Befähigung des Bewerbers gewährleisten. Mindestens ein Mitglied der Prüfungskommission muß die Lehrberechtigung für jene Berechtigung haben, die der Bewerber anstrebt. Bei den im § 15 Abs. 1 unter lit. i und k bis q bezeichneten Prüfungskommissionen genügt es, wenn mindestens ein Mitglied der Prüfungskommission die Berechtigung besitzt, die der Bewerber anstrebt. Die nichtbeamteten Prüfer der Prüfungskommissionen für Zivilfluglehrer müssen die Lehrberechtigung haben, die der Bewerber anstrebt.
+(3) Die Zusammensetzung der Prüfungskommissionen muß eine genaue und gründliche Überprüfung der fachlichen Befähigung des Bewerbers gewährleisten. Mindestens ein Mitglied der Prüfungskommission muß die Lehrberechtigung für jene Berechtigung haben, die der Bewerber anstrebt. Bei den im § 15 Abs. 1 unter lit. i und k bis r bezeichneten Prüfungskommissionen genügt es, wenn mindestens ein Mitglied der Prüfungskommission die Berechtigung besitzt, die der Bewerber anstrebt. Die nichtbeamteten Prüfer der Prüfungskommissionen für Zivilfluglehrer müssen die Lehrberechtigung haben, die der Bewerber anstrebt.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12146367","since":"1958-10-16"} -->
@@ -406,26 +411,23 @@ in Flugbüchern.
 (2) Die Richtigkeit von Eintragungen in Flugbüchern darf für Flüge, die ein Pilot im Betrieb eines Luftbeförderungsunternehmens (§ 102 Abs. 1 des Luftfahrtgesetzes) und mit Zivilluftfahrzeugen mit einem Gewicht von mehr als 2000 kg ausgeführt hat, durch das betreffende Luftbeförderungsunternehmen bescheinigt werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12146377","since":"1994-01-01","amended_by":"BGBl. Nr. 3/1994"} -->
+<!-- {"label":"§ 27","id":"NOR40045105","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
 
 § 27. Prüfungstaxen und Prüfervergütungen
 (1) Die Prüfungstaxe beträgt für die Prüfung von
-a) Segelfliegern und
-Fallschirmspringern ......................... 400 S
-b) Privatpiloten, Privat-Hubschrauberpiloten
-und Luftfahrzeugwarten ...................... 600 S
-c) Freiballonfahrern, Bordnavigatoren,
-Bordfunkern, Bordtelephonisten,
-Bordtechnikern, Luftfahrzeugwarten
-I. Klasse und Flugdienstberatern .............. 1 200 S
-d) Berufspiloten, Berufspiloten I. Klasse,
-Linienpiloten, Berufs-Hubschrauberpiloten,
-Luftschiffpiloten, Zivilfluglehrern und
-Lehrern des sonstigen zivilen
-Luftfahrtpersonals .......................... 1 500 S
-e) Sonderpiloten nach Maßgabe der an den
-Bewerber zu stellenden Anforderungen und die
-erforderliche Anzahl von Prüfern ... 400 S bis 1 200 S
+1. Privatpiloten, Privat-Hubschrauberpiloten und
+Luftfahrzeugwarten ............................ 44 Euro
+2. Bordnavigatoren, Bordfunkern, Bordtelefonisten,
+Bordtechnikern, Luftfahrzeugwarten I. Klasse
+und Flugdienstberatern ........................ 87 Euro
+3. Berufspiloten, Linienpiloten,
+Berufs-Hubschrauberpiloten, Luftschiffpiloten,
+Freigabeberechtigtem Personal gemäß
+JAR-66/Part-66, Zivilfluglehrern und Lehrern
+des sonstigen zivilen Luftfahrtpersonals ...... 109 Euro
+4. Sonderpiloten nach Maßgabe der an den Bewerber
+zu stellenden Anforderungen und der
+erforderlichen Anzahl von Prüfern ...... 29 Euro bis 87 Euro.
 (2) Bei Nachprüfungen und Zusatzprüfungen beträgt die
 Prüfungstaxe die Hälfte der im Abs. 1 bezeichneten Beträge.
 (3) Werden mehrere Prüfungen gemäß § 17 Abs. 7 miteinander
@@ -433,19 +435,20 @@ verbunden, so sind die anfallenden Prüfungstaxen nebeneinander zu
 entrichten.
 (4) Die Prüfervergütung beträgt je Bewerber für die Teilnahme an
 Prüfungen von
-a) Segelfliegern ......................................... 25 S;
-b) Fallschirmspringern, Bordtelephonisten,
-Luftfahrzeugwarten, Luftfahrzeugwarten I. Klasse
-und Flugdienstberatern ................................ 50 S;
-c) Privatpiloten, Privat-Hubschrauberpiloten und
-Lehrern des sonstigen zivilen Luftfahrtpersonals ...... 60 S;
-d) Freiballonfahrern, Bordfunkern und Bordtechnikern ..... 80 S;
-e) Luftschiffpiloten und Bordnavigatoren ................. 90 S;
-f) Berufspiloten, Berufspiloten I. Klasse, Linienpiloten,
-Berufs-Hubschrauberpiloten und Zivilfluglehrern ....... 100 S;
-g) Sonderpiloten nach Maßgabe der gemäß Abs. 1 lit. g
-festzusetzenden Prüfungstaxe und der
-Anzahl der Prüfer ............................ 50 S bis 100 S.
+1. Bordtelefonisten, Luftfahrzeugwarten,
+Luftfahrzeugwarten I. Klasse und
+Flugdienstberatern ..................................... 4 Euro
+2. Privatpiloten, Privat-Hubschrauberpiloten und Lehrern
+des sonstigen zivilen Luftfahrtpersonals ............... 5 Euro
+3. Bordfunkern und Bordtechnikern ......................... 6 Euro
+4. Luftschiffpiloten und Bordnavigatoren .................. 7 Euro
+5. Berufspiloten, Linienpiloten,
+Berufs-Hubschrauberpiloten, Freigabeberechtigtem
+Personal gemäß JAR-66/Part-66 und Zivilfluglehrern ..... 8 Euro
+6. Sonderpiloten nach Maßgabe der gemäß Abs. 1 Z 4
+festzusetzenden Prüfungstaxe und der Anzahl der
+Prüfer ..................................... 4 Euro bis 8 Euro.
+Den Vorsitzenden der Prüfungskommissionen gebührt das 11/2fache der jeweiligen Beträge. Nachprüfungen und Zusatzprüfungen sind in gleicher Weise zu vergüten wie die oben genannten Prüfungen.
 (5) (Anm.: aufgehoben durch BGBl. Nr. 549/1978)
 
 ## § 28
@@ -597,14 +600,14 @@ auszuführen.
 (7) Bei der Ziellandung ist auf einer Ziellandefläche von 100 m Breite zu landen. Bei den in Abs. 5 lit. a und b bezeichneten Prüfungsaufgaben ist das Motorflugzeug innerhalb der ersten 200 m, bei der in Abs. 5 lit. c bezeichneten Prüfungsaufgabe innerhalb der ersten 100 m der Längenausdehnung der Ziellandefläche aufzusetzen. Bei den in Abs. 6 bezeichneten Prüfungsaufgaben hat die Prüfungskommission unter Berücksichtigung des verwendeten Motorflugzeuges das Ausmaß der Ziellandefläche im Einzelfall zu bestimmen und anzuordnen, innerhalb welcher Strecke, vom Beginn derselben gerechnet, das Motorflugzeug aufzusetzen ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12146390","since":"1958-10-16"} -->
+<!-- {"label":"§ 40","id":"NOR40045106","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
 
 § 40. Erweiterungen der Grundberechtigung
 für Berufspiloten.
 (1) Die Grundberechtigung für Berufspiloten gemäß § 36 Abs. 1 lit. a ist auf Antrag um die Berechtigung zu erweitern, Flugzeuge der Gewichtsklasse C im Fluge zu führen, wenn der Bewerber seine fachliche Befähigung bei einer Zusatzprüfung nach den Bestimmungen des Abs. 2 nachgewiesen hat.
 (2) Die theoretische Zusatzprüfung umfaßt die in § 38 lit. a bezeichneten Gegenstände unter besonderer Berücksichtigung der Flugzeuge der Gewichtsklasse C. Bei der praktischen Zusatzprüfung hat der Bewerber die in § 39 Abs. 6 bezeichneten Prüfungsaufgaben auf einem Flugzeug der Gewichtsklasse C auszuführen.
 (3) Die Grundberechtigung gemäß § 36 Abs. 1 lit. a oder b ist auf Antrag um die Berechtigung zu erweitern, Flugzeuge bestimmter Typen der Gewichtsklasse D im Fluge zu führen, wenn der Bewerber seine fachliche Befähigung bei einer Zusatzprüfung nach den Bestimmungen des Abs. 4 nachgewiesen hat. Der Berufspilot darf jedoch eine solche Typenberechtigung D als verantwortlicher Pilot nur im nichtgewerbsmäßigen Luftverkehr ausüben.
-(4) Die theoretische Zusatzprüfung umfaßt die in § 38 lit. a bezeichneten Gegenstände unter besonderer Berücksichtigung jener Motorflugzeugtype, auf die sich die Erweiterung erstrecken soll. Bei der praktischen Zusatzprüfung hat der Bewerber die in § 39 Abs. 5 beziehungsweise Abs. 6 bezeichneten Prüfungsaufgaben mit einem Motorflugzeug, jener Type auszuführen, für welche die Erweiterung angestrebt wird.
+(4) Die theoretische Zusatzprüfung umfaßt die in § 38 lit. a bezeichneten Gegenstände unter besonderer Berücksichtigung jener Motorflugzeugtype, auf die sich die Erweiterung erstrecken soll. Bei der praktischen Zusatzprüfung hat der Bewerber die in § 39 Abs. 5 beziehungsweise Abs. 6 bezeichneten Prüfungsaufgaben mit einem Motorflugzeug, jener Type auszuführen, für welche die Erweiterung angestrebt wird. Die praktische Zusatzprüfung kann mit Zustimmung des Vorsitzenden der Prüfungskommission auf einem entsprechenden Typensimulator abgelegt werden.
 (5) Wird die Zusatzprüfung gemäß Abs. 4 auf einem Flugzeug der Gewichtsklasse D abgelegt, so ist die Grundberechtigung, Flugzeuge der Gewichtsklassen A und B im Fluge zu führen, um die Berechtigung zu erweitern, Flugzeuge der Gewichtsklasse C im Fluge zu führen.
 (6) Die Bestimmungen des § 36 Abs. 3 gelten auch für Erweiterungen der Grundberechtigung.
 
@@ -724,11 +727,11 @@ Linienpiloten.
 (3) Die praktische Prüfung ist sodann auf einem Motorflugzeug jener Type der Gewichtsklassen E oder F, auf die sich die Berechtigung erstrecken soll, unter sinngemäßer Anwendung der Bestimmungen des § 62 fortzusetzen. Alle Prüfungsaufgaben sind auf Motorflugzeugen derselben Type auszuführen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12146402","since":"1958-10-16"} -->
+<!-- {"label":"§ 52","id":"NOR40045107","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
 
 § 52. Erweiterungen der Grundberechtigung für Linienpiloten.
 (1) Die Grundberechtigung gemäß § 49 ist auf Antrag um Typenberechtigungen D, E oder F zu erweitern, wenn der Bewerber seine fachliche Befähigung hiefür bei einer Zusatzprüfung nach den Bestimmungen des Abs. 2 nachgewiesen hat.
-(2) Die theoretische Zusatzprüfung umfaßt die in § 38 lit. a bezeichneten Gegenstände unter besonderer Berücksichtigung jener Motorflugzeugtypen, auf die sich die Erweiterung erstrecken soll. Bei der praktischen Zusatzprüfung hat der Bewerber die in § 62 bezeichneten Prüfungsaufgaben auf einem Motorflugzeug jener Typen auszuführen, für welche die Berechtigung angestrebt wird.
+(2) Die theoretische Zusatzprüfung umfaßt die in § 38 lit. a bezeichneten Gegenstände unter besonderer Berücksichtigung jener Motorflugzeugtypen, auf die sich die Erweiterung erstrecken soll. Bei der praktischen Zusatzprüfung hat der Bewerber die in § 62 bezeichneten Prüfungsaufgaben auf einem Motorflugzeug jener Typen auszuführen, für welche die Berechtigung angestrebt wird. Die praktische Zusatzprüfung kann mit Zustimmung des Vorsitzenden der Prüfungskommission auf einem entsprechenden Typensimulator abgelegt werden.
 (3) Die Bestimmungen des § 49 Abs. 3 lit. b und c gelten auch für Erweiterungen der Grundberechtigung.
 
 ## § 53
@@ -1631,14 +1634,13 @@ Für die Verlängerung einer der in den §§ 133, 136 und 137 bezeichneten Berec
 (4) Für die Verlängerung der Lehrberechtigung für Bordtechniker hat der Bewerber nachzuweisen, daß er während der Gültigkeitsdauer seines Bordtechnikerscheines erfolgreich als Bordtechnikerlehrer tätig war.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR12146490","since":"1958-10-16"} -->
+<!-- {"label":"§ 140","id":"NOR40045108","since":"2003-09-15"} -->
 
 Sonstiges ziviles Luftfahrtpersonal.
 1. Luftfahrzeugwarte.
-§ 140. Grundberechtigung für Luftfahrzeugwarte.
-(1) Der Luftfahrzeugwartschein berechtigt (Grundberechtigung), im Betrieb eines Luftbeförderungsunternehmens Zivilluftfahrzeuge laufend zu überprüfen und zu überholen sowie an Triebwerk, Flugwerk und Bordausrüstung geringfügige, die Lufttüchtigkeit nicht beeinträchtigende Schäden auszubessern, geringfügige Instandsetzungen durchzuführen und in beschränktem Umfang Ersatzteile, Instrumente und Geräte einzubauen (einfache Wartung von Zivilluftfahrzeugen).
-(2) Der Luftfahrzeugwartschein berechtigt ferner, über das Ergebnis einer Überprüfung nach Durchführung der in Abs. 1 bezeichneten Arbeiten sowie über die laufende Durchführung der Wartung Wartungsbescheinigungen auszustellen und die Flugklarheit von Zivilluftfahrzeugen zu bescheinigen.
-(3) Die Berechtigungen gemäß Abs. 1 und 2 erstrecken sich nur auf Zivilluftfahrzeuge jener Typen, für welche die Prüfung abgelegt worden ist (§ 142 Abs. 3).
+Grundberechtigung für Luftfahrzeugwarte.
+§ 140. (1) Der Luftfahrzeugwartschein berechtigt (Grundberechtigung), die dem § 47 der Zivilluftfahrzeug- und Luftfahrtgerät-Verordnung 1999 (ZLLV 1999), BGBl. II Nr. 363, in der jeweils geltenden Fassung, entsprechenden Instandhaltungsarbeiten an Zivilluftfahrzeugen und zivilem Luftfahrtgerät durchzuführen und die dem § 51 ZLLV 1999 entsprechenden Instandhaltungsbescheinigungen auszustellen.
+(2) Die Berechtigung gemäß Abs. 1 erstreckt sich nur auf Zivilluftfahrzeuge jener Typen, welche im Luftfahrzeugwartschein eingetragen sind.
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR12146491","since":"1958-10-16"} -->
@@ -1686,22 +1688,21 @@ für Luftfahrzeugwarte.
 (2) Die praktische Zusatzprüfung besteht darin, daß der Bewerber ein Zivilluftfahrzeug jeder Type, für welche die Rollberechtigung angestrebt wird, über eine Strecke von wenigstens 200 m bei Seitenwind auf einer Landfläche beziehungsweise auf einer Wasserfläche rollt beziehungsweise fährt, einen Vollkreis nach links und nach rechts ausführt und das Zivilluftfahrzeug an einer von der Prüfungskommission oder dem gemäß § 17 Abs. 6 bestimmten Prüfer zu bezeichnenden Stelle abstellt.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR12146496","since":"1958-10-16"} -->
+<!-- {"label":"§ 146","id":"NOR40045109","since":"2003-09-15"} -->
 
 § 146. Verlängerung der Berechtigungen
 für Luftfahrzeugwarte.
-(1) Für die Verlängerung einer der in den §§ 140, 143, 144 oder 145 bezeichneten Berechtigungen hat der Bewerber nachzuweisen, daß er innerhalb der letzten 24 Monate vor der Antragstellung insgesamt wenigstens sechs Monate als Luftfahrzeugwart im Betrieb eines Luftbeförderungsunternehmens beschäftigt war oder eine gleichwertige Tätigkeit bei den Luftstreitkräften ausgeübt hat.
+(1) Für die Verlängerung einer der in den §§ 140, 143, 144 oder 145 bezeichneten Berechtigungen hat der Bewerber nachzuweisen, daß er innerhalb der letzten 24 Monate vor der Antragstellung insgesamt wenigstens sechs Monate als Luftfahrzeugwart in Ausübung der jeweiligen Berechtigung beschäftigt war oder eine gleichwertige Tätigkeit bei den Luftstreitkräften ausgeübt hat. Der Nachweis ist durch Vorlegen eines Prüfbuches oder anderer regelmäßig geführter Aufzeichnungen zu erbringen, wobei Art und Umfang der Instandhaltungsarbeiten darin vom Luftfahrzeugwart eindeutig nachvollziehbar festzuhalten sind. Dieser Nachweis muss mit dem Inhalt des Lebenslaufaktes (§ 57 ZLLV 1999) für das jeweilige Luftfahrzeug übereinstimmen. Dasselbe gilt sinngemäß für den Nachweis der Praxis gemäß § 141 lit. b.
 (2) Der Nachweis gemäß Abs. 1 kann durch eine Überprüfung der fachlichen Befähigung unter sinngemäßer Anwendung der Bestimmungen des § 142 beziehungsweise § 143 Abs. 2 ersetzt werden.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR12146497","since":"1958-10-16"} -->
+<!-- {"label":"§ 147","id":"NOR40045110","since":"2003-09-15"} -->
 
 2. Luftfahrzeugwarte I. Klasse.
-§ 147. Grundberechtigung für Luftfahrzeugwarte
+Grundberechtigung für Luftfahrzeugwarte
 I. Klasse.
-(1) Der Luftfahrzeugwartschein I. Klasse berechtigt (Grundberechtigung), im Betrieb eines Luftbeförderungsunternehmens Zivilluftfahrzeuge laufend zu überprüfen und zu überholen sowie an Triebwerk, Flugwerk und Bordausrüstung Schäden auszubessern, Instandsetzungen durchzuführen und Ersatzteile, Instrumente und Geräte einzubauen oder deren Einbau zu überwachen (qualifizierte Wartung von Luftfahrzeugen).
-(2) Der Luftfahrzeugwartschein I. Klasse berechtigt ferner, über das Ergebnis einer Überprüfung nach Durchführung der in Abs. 1 bezeichneten Arbeiten sowie über die laufende Durchführung der Wartung Wartungsbescheinigungen auszustellen und die Flugklarheit von Zivilluftfahrzeugen zu bescheinigen.
-(3) Die Berechtigungen gemäß Abs. 1 und 2 erstrecken sich nur auf Zivilluftfahrzeuge jener Typen, für welche die Prüfung abgelegt worden ist (§ 149 Abs. 3).
+§ 147. (1) Der Luftfahrzeugwartschein I. Klasse berechtigt (Grundberechtigung), die dem § 47 ZLLV 1999 entsprechenden Instandhaltungsarbeiten an Zivilluftfahrzeugen und zivilem Luftfahrtgerät durchzuführen und die dem § 51 ZLLV 1999 entsprechenden Instandhaltungsbescheinigungen auszustellen.
+(2) Die Berechtigung gemäß Abs. 1 erstreckt sich nur auf Zivilluftfahrzeuge jener Typen, welche im Luftfahrzeugwartschein I. Klasse eingetragen sind.
 
 ## § 148
 <!-- {"label":"§ 148","id":"NOR12146498","since":"1958-10-16"} -->
@@ -1751,11 +1752,11 @@ I. Klasse.
 (2) Die praktische Zusatzprüfung besteht darin, daß der Bewerber ein Zivilluftfahrzeug jeder Type, für welche die Rollberechtigung angestrebt wird, über eine Strecke von wenigstens 200 m bei Seitenwind auf einer Landfläche beziehungsweise auf einer Wasserfläche rollt beziehungsweise fährt, je einen Vollkreis nach links und nach rechts ausführt und das Zivilluftfahrzeug an einer von der Prüfungskommission oder dem gemäß § 17 Abs. 6 bestimmten Prüfer zu bezeichnenden Stelle abstellt.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12146503","since":"1958-10-16"} -->
+<!-- {"label":"§ 153","id":"NOR40045111","since":"2003-09-15"} -->
 
 § 153. Verlängerung der Berechtigungen für
 Luftfahrzeugwarte I. Klasse
-(1) Für die Verlängerung einer der in den §§ 147, 150, 151 oder 152 bezeichneten Berechtigungen hat der Bewerber nachzuweisen, daß er innerhalb der letzten 24 Monate vor der Antragstellung insgesamt mindestens sechs Monate als Luftfahrzeugwart I. Klasse im Betriebe eines Luftbeförderungsunternehmens beschäftigt war oder eine gleichwertige Tätigkeit bei den Luftstreitkräften ausgeübt hat.
+(1) Für die Verlängerung einer der in den §§ 147, 150, 151 oder 152 bezeichneten Berechtigungen hat der Bewerber nachzuweisen, daß er innerhalb der letzten 24 Monate vor der Antragstellung insgesamt mindestens sechs Monate als Luftfahrzeugwart I. Klasse in Ausübung der jeweiligen Berechtigung beschäftigt war oder eine gleichwertige Tätigkeit bei den Luftstreitkräften ausgeübt hat. Der Nachweis ist durch Vorlegen eines Prüfbuches oder anderer regelmäßig geführter Aufzeichnungen zu erbringen, wobei Art und Umfang der Instandhaltungsarbeiten vom Luftfahrzeugwart I. Klasse eindeutig nachvollziehbar festzuhalten sind. Dieser Nachweis muss mit dem Inhalt des Lebenslaufaktes (§ 57 ZLLV 1999) für das jeweilige Luftfahrzeug übereinstimmen. Dasselbe gilt sinngemäß für den Nachweis der Praxis gemäß § 148 lit. b.
 (2) Der Nachweis gemäß Abs. 1 kann durch eine Überprüfung der fachlichen Befähigung unter sinngemäßer Anwendung der Bestimmungen des § 149 und § 150 Abs. 2 ersetzt werden.
 
 ## § 154
@@ -1769,6 +1770,39 @@ I. Klasse.
 - a) einen gültigen Luftfahrzeugwartschein I. Klasse besitzt und
 - b) insgesamt mindestens 1000 Stunden die Tätigkeit eines Luftfahrzeugwartes oder eines Luftfahrzeugwartes I. Klasse ausgeübt hat, davon mindestens 500 Stunden die Tätigkeit eines Luftfahrzeugwartes I. Klasse.
 (4) Für die Verlängerung der Lehrberechtigung für Luftfahrzeugwarte I. Klasse hat der Bewerber nachzuweisen, daß er während der Gültigkeitsdauer seines Luftfahrzeugwartscheines I. Klasse erfolgreich als Luftfahrzeugwartlehrer tätig war.
+
+## § 154a
+<!-- {"label":"§ 154a","id":"NOR40045112","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+
+2a. Freigabeberechtigtes Personal gemäß JAR-66
+Berechtigung
+§ 154a. (1) Eine Berechtigung für freigabeberechtigtes Personal gemäß den Bestimmungen der Joint Aviation Authorities über freigabeberechtigtes Personal ist auf Antrag zu erteilen, wenn der Bewerber die Voraussetzungen gemäß den Bestimmungen der JAR-66 (Ausgabe vom 3. April 1998) erfüllt und den diesbezüglichen von den Joint Aviation Authorities festgelegten Verfahren (JAA Administrative and Guidance Material, Section 2, Maintenance) entspricht. Der zeitliche und fachliche Umfang der Berechtigung sowie die Voraussetzungen für die Erneuerung oder Erweiterung der Berechtigung richten sich nach den Bestimmungen der JAR-66 und den diesbezüglichen von den Joint Aviation Authorities festgelegten Verfahren (JAA Administrative and Guidance Material, Section 2, Maintenance). Für den über die Berechtigung auszustellenden Ausweis ist das Formular nach dem Muster des Anhangs II (Anm.: Anhang nicht darstellbar) dieser Verordnung zu verwenden. § 17 Abs. 3 ist nicht anzuwenden.
+(2) Vom Bewerber sind bei Antragstellung alle Umstände, die für die Erteilung der Berechtigung von Belang sind, darzulegen und glaubhaft zu machen.
+(3) Vor Erteilung der aufgabenbezogenen Berechtigung oder der Typenberechtigung ist vom Bewerber, wenn er nicht einen der angestrebten Berechtigung entsprechenden ordnungsgemäßen Abschluss in Theorie und Praxis einer aufgabenbezogenen Ausbildung bzw. eines Typenlehrganges in einem gemäß JAR-147 genehmigten Ausbildungsbetrieb oder die Theorieausbildung in einem gemäß JAR-147 genehmigten Ausbildungsbetrieb und die Praxisausbildung in einem JAR- 145-Betrieb mit einem entsprechend genehmigten Verfahren und Ausbildungsprogramm nachweisen kann, eine entsprechende praktische Prüfung abzulegen. Der Bewerber ist zur praktischen Prüfung nur zuzulassen, wenn er eine der angestrebten Berechtigung entsprechende Schulung oder Ausbildung nachweisen kann.
+(4) Für den Widerruf einer Berechtigung gemäß Abs. 1 sind unbeschadet der Bestimmung des § 40 des Luftfahrtgesetzes die in der JAR-66 genannten Gründe maßgeblich.
+(5) Die Ausübung der Berechtigungen gemäß Abs. 1 ist durch Führung eines Prüfbuches oder durch andere regelmäßig geführte Aufzeichnungen darzulegen. Die Richtigkeit dieser Aufzeichnungen in ihrer Gesamtheit ist von einer diesbezüglich im jeweiligen Instandhaltungsbetriebshandbuch festzulegenden leitenden Person zu bestätigen.
+(6) Im Falle von gemäß JAR-66.1 lit. e vor dem 1. Juni 2001 begonnen und abgeschlossenen Grundlagen- oder Typenlehrgängen ist für die Ausstellung einer Berechtigung gemäß § 140, § 143, § 144, § 147, § 150 oder § 151 eine diesbezügliche Antragstellung vor dem 1. Juni 2001 erforderlich. Ab dem Zeitpunkt der Umwandlung einer Berechtigung gemäß § 140, § 143, § 144, § 147, § 150 oder § 151 in eine Berechtigung für freigabeberechtigtes Personal gemäß JAR-66.1 lit. g dürfen weitere Berechtigungen für Tätigkeiten, die in den Anwendungsbereich der JAR-66 fallen, nur mehr im Rahmen der JAR-66-Berechtigung erteilt werden.
+
+## § 154b
+<!-- {"label":"§ 154b","id":"NOR40045113","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+
+Ausbildungsbetriebe gemäß JAR-147
+§ 154b. (1) Für die Erteilung der Genehmigung von Ausbildungsbetrieben zur Durchführung der gemäß der JAR-66 erforderlichen Ausbildung sind von der Austro Control GmbH die Bestimmungen der Joint Aviation Authorities über genehmigte Ausbildungsbetriebe-Instandhaltung (JAR-147, Ausgabe 1. Juli 2002) und die diesbezüglichen von den Joint Aviation Authorities festgelegten Verfahren (JAA Administrative and Guidance Material, Section 2, Maintenance) anzuwenden. Der zeitliche und fachliche Umfang der Genehmigung sowie die Voraussetzungen für die Verlängerung und Erweiterung der Genehmigung richten sich nach den Bestimmungen der JAR-147 und den diesbezüglichen von den Joint Aviation Authorities festgelegten Verfahren (JAA Administrative and Guidance Material, Section 2, Maintenance).
+(2) Die Genehmigung gemäß Abs. 1 ist auf Antrag des Ausbildungsbetriebes bei Vorliegen der entsprechenden Voraussetzungen auch auf die Berechtigung zur Erstattung von Gutachten über die fachliche Befähigung gemäß den Bestimmungen der JAR-66 zu erweitern. Diese Berechtigung darf nur im Rahmen des Genehmigungsumfanges gemäß Abs. 1 erteilt werden.
+(3) Bezüglich der Berechtigung gemäß Abs. 2 besteht Betriebspflicht.
+(4) Für den Widerruf der Berechtigung gemäß Abs. 1 und/oder Abs. 2 sind unbeschadet der Bestimmung des § 46 des Luftfahrtgesetzes die in der JAR-147 genannten Gründe maßgeblich.
+
+## § 154c
+<!-- {"label":"§ 154c","id":"NOR40045114","since":"2003-09-15"} -->
+
+Übergangsbestimmungen
+§ 154c. Alle Berechtigungen und Genehmigungen, die vor Inkrafttreten der §§ 154a und 154b auf Grund unmittelbarer Anwendung der JAR-66 und JAR-147 sowie den diesbezüglichen von den Joint Aviation Authorities festgelegten Verfahren (JAA Administrative and Guidance Material, Section 2, Maintenance) erteilt worden sind, gelten als gemäß den §§ 154a und 154b erteilt.
+
+## § 154d
+<!-- {"label":"§ 154d","id":"NOR40045115","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+
+Gemeinschaftsrechtliche Bestimmungen
+§ 154d. Mit 28. September 2003 sind für die Erteilung der Berechtigungen und Genehmigungen gemäß § 154a Abs. 1 und gemäß § 154b Abs. 1 und 2 bzw. für den Widerruf dieser Berechtigungen und Genehmigungen die gemäß der Verordnung (EG) Nr. 1592/2002 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, ABl. Nr. L 240 vom 7. September 2002 S 1, erlassenen Durchführungsbestimmungen samt dem Annex III (Part-66) und Annex IV (Part-147) verbindlich. § 154a Abs. 3 bis 5 und § 154b Abs. 3 und 4 sind sinngemäß anzuwenden.
 
 ## § 155
 <!-- {"label":"§ 155","id":"NOR12146505","since":"1958-10-16"} -->
@@ -2003,12 +2037,12 @@ Der Hörtauglichkeitsgrad 1 ist gegeben, wenn der Bewerber nachstehenden Anforde
 Der Hörtauglichkeitsgrad 2 ist gegeben, wenn der Bewerber fähig ist, mit beiden Ohren zugleich eine Stimme im Konversationston in einem ruhigen Raum in einem Abstand von 2 m vom Sprecher und mit dem Rücken zu diesem zu hören.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12146518","since":"1958-10-16"} -->
+<!-- {"label":"Anl. 2","id":"NOR40045117","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
 
 Anhang II
 --------------------------
 Größe einer Seite: Din A 6
-(Anm.: Anhang II nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen)
+(Anm.: Anhang nicht darstellbar!)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12146519","since":"1958-10-16"} -->
