@@ -151,13 +151,13 @@ language_status: "official"
 (4) Gegen die Verweigerung der Akteneinsicht ist kein Rechtsmittel zulässig.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12063005","since":"1991-02-01"} -->
+<!-- {"label":"§ 18","id":"NOR12064995","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 **Erledigungen**
 § 18. (1) Die Behörde hat Anbringen soviel als möglich, insbesondere im Fall von Belehrungen und vorläufigen informativen Verhandlungen, mündlich oder telephonisch zu erledigen und den wesentlichen Inhalt der Amtshandlung, wenn nötig, in einer Niederschrift oder einem Aktenvermerk festzuhalten.
 (2) Die Genehmigung einer Erledigung erfolgt durch die Unterschrift des Genehmigenden. Davon kann jedoch abgesehen werden, wenn sichergestellt ist, daß derjenige, der die Genehmigung erteilt hat, auf andere Weise festgestellt werden kann.
-(3) Eine schriftliche Ausfertigung der Erledigung ist jedenfalls auszufolgen oder zuzustellen, wenn dies in den Verwaltungsvorschriften ausdrücklich angeordnet ist oder von der Partei verlangt wird. An Stelle einer schriftlichen Ausfertigung kann der Inhalt der Erledigung auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann die Mitteilung des Inhalts von Erledigungen durch Verordnung auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Die Mitteilung des Inhalts von Erledigungen in der in der Verordnung festgesetzten Weise ist überdies nur zulässig, wenn ihr der Empfänger für das Verfahren, in dem die Erledigung ergeht, ausdrücklich und schriftlich zugestimmt hat; sie hat an das vom Empfänger bekanntgegebene Empfangsgerät zu erfolgen; mit der Zustimmung übernimmt der Empfänger auch die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung im Sinne des Datenschutzgesetzes.
-(4) Alle schriftlichen Ausfertigungen müssen die Bezeichnung der Behörde enthalten sowie mit Datum und mit der unter leserlicher Beifügung des Namens abgegebenen Unterschrift dessen versehen sein, der die Erledigung genehmigt hat. An die Stelle der Unterschrift des Genehmigenden kann die Beglaubigung der Kanzlei treten, daß die Ausfertigung mit der Erledigung des betreffenden Geschäftsstücks übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Genehmigung aufweist. Das Nähere wird durch Verordnung geregelt. Bei Mitteilungen gemäß Abs. 3 zweiter und dritter Satz und bei Ausfertigungen, die mittels automationsunterstützter Datenverarbeitung erstellt werden, genügt die Beisetzung des Namens des Genehmigenden; eine Beglaubigung durch die Kanzlei ist nicht erforderlich. Bei vervielfältigten Ausfertigungen oder in Fällen, in denen der Inhalt einer Erledigung in einer solchen technischen Weise mitgeteilt wird, die eine genaue Wiedergabe des Originals ermöglicht, ist die Unterschrift oder deren Beglaubigung auf der zu vervielfältigenden Ausfertigung oder auf dem Original anzubringen.
+(3) Eine schriftliche Ausfertigung der Erledigung ist jedenfalls auszufolgen oder zuzustellen, wenn dies in den Verwaltungsvorschriften ausdrücklich angeordnet ist oder von der Partei verlangt wird. An Stelle einer schriftlichen Ausfertigung kann der Inhalt der Erledigung auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann die Mitteilung des Inhalts von Erledigungen durch Verordnung auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Die Mitteilung des Inhalts von Erledigungen in der in der Verordnung festgesetzten Weise ist überdies nur zulässig, wenn ihr der Empfänger für das Verfahren, in dem die Erledigung ergeht, ausdrücklich und schriftlich zugestimmt hat. Die Zustellung hat an das vom Empfänger bekanntgegebene Empfangsgerät zu erfolgen. Eine Zustimmung ist nicht erforderlich, wenn die Übermittlung an eine zur berufsmäßigen Parteienvertretung befugte Person in deren Kanzlei in einer Angelegenheit erfolgt, in der diese als Parteienvertreter eingeschritten ist, sofern nicht zuvor der Empfänger gegenüber der Behörde dieser Übermittlungsart ausdrücklich widersprochen hat. Eine Zustimmung ist weiters nicht erforderlich, wenn die Übermittlung an Verwaltungsbehörden erfolgt. Die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung gemäß §§ 10 und 21 des Datenschutzgesetzes liegt beim Empfänger der Erledigung.
+(4) Alle schriftlichen Ausfertigungen müssen die Bezeichnung der Behörde enthalten sowie mit Datum und mit der unter leserlicher Beifügung des Namens abgegebenen Unterschrift dessen versehen sein, der die Erledigung genehmigt hat. An die Stelle der Unterschrift des Genehmigenden kann die Beglaubigung der Kanzlei treten, daß die Ausfertigung mit der nach Abs. 2 genehmigten Erledigung des betreffenden Geschäftsstückes übereinstimmt. Das Nähere wird durch Verordnung geregelt. Bei Mitteilungen gemäß Abs. 3 zweiter und dritter Satz und bei Ausfertigungen, die mittels automationsunterstützter Datenverarbeitung erstellt werden, genügt die Beisetzung des Namens des Genehmigenden; eine Beglaubigung durch die Kanzlei ist nicht erforderlich. Bei vervielfältigten Ausfertigungen oder in Fällen, in denen der Inhalt einer Erledigung in einer solchen technischen Weise mitgeteilt wird, die eine genaue Wiedergabe des Originals ermöglicht, ist die Unterschrift oder deren Beglaubigung auf der zu vervielfältigenden Ausfertigung oder auf dem Original anzubringen.
 (5) Für Bescheide gilt der III. Teil, für Ladungsbescheide überdies § 19.
 
 ## § 19
@@ -283,6 +283,12 @@ language_status: "official"
 
 § 38. Sofern die Gesetze nicht anderes bestimmen, ist die Behörde berechtigt, im Ermittlungsverfahren auftauchende Vorfragen, die als Hauptfragen von anderen Verwaltungsbehörden oder von den Gerichten zu entscheiden wären, nach der über die maßgebenden Verhältnisse gewonnenen eigenen Anschauung zu beurteilen und diese Beurteilung ihrem Bescheid zugrunde zu legen. Sie kann aber auch das Verfahren bis zur rechtskräftigen Entscheidung der Vorfrage aussetzen, wenn die Vorfrage schon den Gegenstand eines anhängigen Verfahrens bei der zuständigen Behörde bildet oder ein solches Verfahren gleichzeitig anhängig gemacht wird.
 
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR12064996","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
+
+§ 38a. (1) Hat eine auf Grund der einschlägigen gemeinschaftsrechtlichen Vorschriften hiefür in Betracht kommende Behörde beim Gerichtshof der Europäischen Gemeinschaften einen Antrag auf Fällung einer Vorabentscheidung gestellt, so darf sie bis zum Einlangen der Vorabentscheidung nur solche Verfahrenshandlungen vornehmen oder Entscheidungen treffen, die durch die Vorabentscheidung nicht beeinflußt werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(2) Erachtet die Behörde die noch nicht ergangene Vorabentscheidung für ihre Entscheidung in der Sache als nicht mehr erforderlich, so hat sie ihren Antrag unverzüglich zurückzuziehen.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12063026","since":"1991-02-01"} -->
 
@@ -290,10 +296,10 @@ language_status: "official"
 (2) Soweit die Verwaltungsvorschriften hierüber keine Anordnungen enthalten, hat die Behörde von Amts wegen vorzugehen und unter Beobachtung der in diesem Teil enthaltenen Vorschriften den Gang des Ermittlungsverfahrens zu bestimmen; sie kann insbesondere auch eine mündliche Verhandlung nach den §§ 40 bis 44 von Amts wegen oder auf Antrag durchführen. Gegen die Ablehnung eines solchen Antrages ist kein Rechtsmittel zulässig. Die Behörde hat sich bei allen diesen Verfügungen von Rücksichten auf möglichste Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis leiten zu lassen.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR12063027","since":"1991-02-01"} -->
+<!-- {"label":"§ 39a","id":"NOR12064997","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 **Dolmetscher und Übersetzer**
-§ 39a. (1) Ist eine Partei oder eine zu vernehmende Person der deutschen Sprache nicht hinreichend kundig, taubstumm, taub oder stumm, so ist erforderlichenfalls der der Behörde beigegebene oder zur Verfügung stehende Dolmetscher (Amtsdolmetscher) beizuziehen. Die §§ 52 Abs. 2 und 53 sind sinngemäß anzuwenden.
+§ 39a. (1) Ist eine Partei oder eine zu vernehmende Person der deutschen Sprache nicht hinreichend kundig, taubstumm, taub oder stumm, so ist erforderlichenfalls der der Behörde beigegebene oder zur Verfügung stehende Dolmetscher (Amtsdolmetscher) beizuziehen. Die §§ 52 Abs. 2 bis 4 und 53 sind anzuwenden.
 (2) Als Dolmetscher im Sinne dieses Bundesgesetzes gelten auch die Übersetzer.
 
 ## § 40
@@ -348,10 +354,10 @@ language_status: "official"
 § 46. Als Beweismittel kommt alles in Betracht, was zur Feststellung des maßgebenden Sachverhaltes geeignet und nach Lage des einzelnen Falles zweckdienlich ist.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12063035","since":"1991-02-01"} -->
+<!-- {"label":"§ 47","id":"NOR12064998","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 **Urkunden**
-§ 47. Die Beweiskraft von öffentlichen und Privaturkunden ist von der Behörde nach den §§ 292 bis 294, 296, 310 und 311 ZPO zu beurteilen.
+§ 47. Die Beweiskraft von öffentlichen Urkunden und Privaturkunden ist von der Behörde nach den §§ 292 bis 294, 296, 310 und 311 ZPO zu beurteilen. Dabei gilt § 292 Abs. 1 erster Satz ZPO jedoch mit der Maßgabe, daß inländische öffentliche Urkunden den Beweis auch über jene Tatsachen und Rechtsverhältnisse liefern, die die Voraussetzung für ihre Ausstellung bildeten und in der Urkunde ausdrücklich genannt sind; wenn die Behörde im Hinblick auf die besonderen Umstände des Einzelfalles dagegen Bedenken hat, daß die Urkunde diesen Beweis liefert, so kann sie der Partei auftragen, den Beweis auf andere Weise zu führen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12063036","since":"1991-02-01"} -->
@@ -386,17 +392,18 @@ language_status: "official"
 § 51. Die §§ 48 und 49 sind auch auf die Vernehmung von Beteiligten zum Zweck der Beweisführung anzuwenden, doch gilt der Weigerungsgrund des § 49 Abs. 1 Z 1 wegen Gefahr eines Vermögensnachteils nicht.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR12063040","since":"1991-02-01"} -->
+<!-- {"label":"§ 51a","id":"NOR12064999","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
-§ 51a. (1) Zeugen und Beteiligte, die im Verfahren vor den unabhängigen Verwaltungssenaten vernommen werden, haben Anspruch auf Gebühren unter den gleichen Voraussetzungen und im gleichen Ausmaß wie Zeugen im gerichtlichen Verfahren. Umfang und Höhe dieser Gebühren sind von dem unabhängigen Verwaltungssenat, der den Zeugen oder Beteiligten vernommen hat, festzusetzen. Im Verfahren vor einer Kammer obliegt dies dem Vorsitzenden. Die Auszahlung der Gebühren ist kostenfrei.
-(2) Der Anspruch nach Abs. 1 ist binnen zwei Wochen nach der Vernehmung vom Zeugen oder Beteiligten beim zuständigen unabhängigen Verwaltungssenat geltend zu machen.
+§ 51a. Zeugen und Beteiligte, die im Verfahren vor den unabhängigen Verwaltungssenaten vernommen werden oder deren Vernehmung, nachdem sie geladen wurden, ohne ihr Verschulden unterblieben ist, haben Anspruch auf Gebühren unter den gleichen Voraussetzungen und im gleichen Ausmaß wie Zeugen im gerichtlichen Verfahren. Für die Geltendmachung und Bestimmung der Gebühren gelten die §§ 19 und 20 sowie § 21 Abs. 1 erster Halbsatz des Gebührenanspruchsgesetzes 1975 mit der Maßgabe, daß die Gebühren vorläufig von dem nach landesgesetzlichen Vorschriften zuständigen Bediensteten des unabhängigen Verwaltungssenates berechnet und den Zeugen oder Beteiligten bekanntgegeben und ausbezahlt werden. Sind Zeugen oder Beteiligte mit den bekanntgegebenen Gebühren nicht einverstanden, so sind die Gebühren über deren Antrag von jenem unabhängigen Verwaltungssenat festzusetzen, der den Zeugen oder den Beteiligten vernommen oder geladen hat. Im Verfahren vor einer Kammer obliegt die Entscheidung dem nach den landesrechtlichen Vorschriften zuständigen Mitglied der Kammer. Die Auszahlung der Gebühren ist unentgeltlich.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12063041","since":"1991-02-01"} -->
+<!-- {"label":"§ 52","id":"NOR12065000","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 **Sachverständige**
 § 52. (1) Wird die Aufnahme eines Beweises durch Sachverständige notwendig, so sind die der Behörde beigegebenen oder zur Verfügung stehenden amtlichen Sachverständigen (Amtssachverständige) beizuziehen.
-(2) Wenn Amtssachverständige nicht zur Verfügung stehen oder es mit Rücksicht auf die Besonderheit des Falles geboten ist, kann die Behörde aber ausnahmsweise andere geeignete Personen als Sachverständige heranziehen und, wenn sie nicht schon für die Erstattung von Gutachten der erforderten Art im allgemeinen beeidet sind, beeiden. Der Bestellung zum Sachverständigen hat Folge zu leisten, wer zur Erstattung von Gutachten der erforderten Art öffentlich bestellt ist oder wer die Wissenschaft, die Kunst oder das Gewerbe, deren Kenntnis die Voraussetzung der geforderten Begutachtung ist, öffentlich als Erwerb ausübt oder zu deren Ausübung öffentlich angestellt oder ermächtigt ist. Auf solche Sachverständige sind die §§ 49 und 50 sinngemäß anzuwenden.
+(2) Wenn Amtssachverständige nicht zur Verfügung stehen oder es mit Rücksicht auf die Besonderheit des Falles geboten ist, kann die Behörde aber ausnahmsweise andere geeignete Personen als Sachverständige (nichtamtliche Sachverständige) heranziehen.
+(3) Liegen die Voraussetzungen des Abs. 2 nicht vor, so kann die Behörde dennoch nichtamtliche Sachverständige heranziehen, wenn davon eine wesentliche Beschleunigung des Verfahrens zu erwarten ist. Die Heranziehung ist jedoch nur zulässig, wenn sie von demjenigen, über dessen Ansuchen das Verfahren eingeleitet wurde, angeregt wird und die daraus entstehenden Kosten einen von dieser Partei bestimmten Betrag voraussichtlich nicht überschreiten.
+(4) Der Bestellung zum nichtamtlichen Sachverständigen hat Folge zu leisten, wer zur Erstattung von Gutachten der erforderten Art öffentlich bestellt ist oder wer die Wissenschaft, die Kunst oder das Gewerbe, deren Kenntnis die Voraussetzung der geforderten Begutachtung ist, öffentlich als Erwerb ausübt oder zu deren Ausübung öffentlich angestellt oder ermächtigt ist. Nichtamtliche Sachverständige sind zu beeiden, wenn sie nicht schon für die Erstattung von Gutachten der erforderten Art im allgemeinen beeidet sind. Die §§ 49 und 50 gelten auch für nichtamtliche Sachverständige.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12063042","since":"1991-02-01"} -->
@@ -405,10 +412,10 @@ language_status: "official"
 (2) Über den Ablehnungsantrag entscheidet die Behörde endgültig.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR12063043","since":"1991-02-01"} -->
+<!-- {"label":"§ 53a","id":"NOR12065001","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 **Gebühren von Sachverständigen und Dolmetschern**
-§ 53a. (1) Nichtamtliche Sachverständige und nichtamtliche Dolmetscher haben Anspruch auf Gebühren unter den gleichen Voraussetzungen und im gleichen Ausmaß wie Sachverständige (Dolmetscher) im gerichtlichen Verfahren. Umfang und Höhe dieser Gebühren sind von der Behörde, die den Sachverständigen oder Dolmetscher in Anspruch genommen oder die Beweisaufnahme veranlaßt hat, festzusetzen. Die Auszahlung der Gebühren ist kostenfrei.
+§ 53a. (1) Nichtamtliche Sachverständige und nichtamtliche Dolmetscher haben Anspruch auf Gebühren unter den gleichen Voraussetzungen und im gleichen Ausmaß wie Sachverständige und Dolmetscher im gerichtlichen Verfahren. Umfang und Höhe dieser Gebühren sind von der Behörde, die den Sachverständigen oder Dolmetscher in Anspruch genommen oder die Beweisaufnahme veranlaßt hat, festzusetzen. Im Verfahren vor einer Kammer eines unabhängigen Verwaltungssenates obliegt diese Festsetzung dem nach den landesrechtlichen Vorschriften zuständigen Mitglied der Kammer. Die Auszahlung der Gebühren ist unentgeltlich.
 (2) Der Anspruch nach Abs. 1 ist binnen zwei Wochen nach Abschluß der Tätigkeit vom Sachverständigen oder Dolmetscher mündlich oder schriftlich bei der Behörde geltend zu machen, die sie tatsächlich in Anspruch genommen hat.
 (3) Gegen die Festsetzung der Gebühren (Abs. 1) ist die Berufung an die vorgesetzte Behörde zulässig; eine weitere Berufung ist nicht zulässig.
 
@@ -481,7 +488,7 @@ language_status: "official"
 (4) Schreib- und Rechenfehler oder diesen gleichzuhaltende, offenbar auf einem Versehen oder offenbar ausschließlich auf technisch mangelhaftem Betrieb einer automationsunterstützten Datenverarbeitungsanlage beruhende Unrichtigkeiten in Bescheiden kann die Behörde jederzeit von Amts wegen berichtigen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12063054","since":"1991-02-01"} -->
+<!-- {"label":"§ 63","id":"NOR12065002","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 **IV. Teil: Rechtsschutz**
 **1. Abschnitt: Berufung**
@@ -489,7 +496,7 @@ language_status: "official"
 (2) Gegen nur das Verfahren betreffende Anordnungen ist eine abgesonderte Berufung nicht zulässig. Sie können erst in der Berufung gegen den die Angelegenheit erledigenden Bescheid angefochten werden.
 (3) Die Berufung hat den Bescheid zu bezeichnen, gegen den sie sich richtet, und einen begründeten Berufungsantrag zu enthalten.
 (4) Eine Berufung ist nicht mehr zulässig, wenn die Partei nach der Zustellung oder Verkündung des Bescheides ausdrücklich auf die Berufung verzichtet hat.
-(5) Die Berufung ist von der Partei binnen zwei Wochen bei der Behörde einzubringen, die den Bescheid in erster Instanz erlassen hat, oder bei der Behörde, die über die Berufung zu entscheiden hat. Die Frist beginnt für jede Partei mit der an sie erfolgten Zustellung der schriftlichen Ausfertigung des Bescheides, im Fall bloß mündlicher Verkündung mit dieser.
+(5) Die Berufung ist von der Partei binnen zwei Wochen bei der Behörde einzubringen, die den Bescheid in erster Instanz erlassen hat. Die Frist beginnt für jede Partei mit der an sie erfolgten Zustellung der schriftlichen Ausfertigung des Bescheides, im Fall bloß mündlicher Verkündung mit dieser. Wird eine Berufung innerhalb dieser Frist bei der Berufungsbehörde eingebracht, so gilt dies als rechtzeitige Einbringung; die Berufungsbehörde hat die bei ihr eingebrachte Berufung unverzüglich an die Behörde erster Instanz weiterzuleiten.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12063055","since":"1991-02-01"} -->
@@ -498,9 +505,9 @@ language_status: "official"
 (2) Die Behörde kann die aufschiebende Wirkung ausschließen, wenn die vorzeitige Vollstreckung im Interesse einer Partei oder des öffentlichen Wohles wegen Gefahr im Verzug dringend geboten ist. Ein solcher Ausspruch ist tunlichst schon in den über die Hauptsache ergehenden Bescheid aufzunehmen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR12063056","since":"1991-02-01"} -->
+<!-- {"label":"§ 64a","id":"NOR12065003","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
-§ 64a. (1) Die Behörde, die den Bescheid in erster Instanz erlassen hat, kann auf Grund der Berufung und allfälliger weiterer Ermittlungen binnen zwei Monaten nach Einbringung einer zulässigen Berufung den von ihr erlassenen Bescheid im Sinne des Berufungsbegehrens abändern, ergänzen oder aufheben (Berufungsvorentscheidung).
+§ 64a. (1) Die Behörde, die den Bescheid erlassen hat, kann, wenn nur eine der Parteien Berufung erhoben hat oder wenn keine einander widersprechenden Berufungsanträge vorliegen, die Berufung nach Durchführung allfälliger weiterer Ermittlungen binnen zweier Monate nach Einlangen der zulässigen Berufung bei der Stelle, bei der sie einzubringen war, durch Berufungsvorentscheidung erledigen und den von ihr erlassenen Bescheid nach jeder Richtung abändern, ergänzen oder aufheben.
 (2) Die Berufungsvorentscheidung ist jeder Partei zuzustellen. Jede Partei kann binnen zwei Wochen nach Zustellung der Berufungsvorentscheidung den Antrag stellen, daß die Berufung der Berufungsbehörde zur Entscheidung vorgelegt wird (Vorlageantrag). In der Berufungsvorentscheidung ist auf die Möglichkeit eines solchen Vorlageantrages hinzuweisen. Mit dem Einlangen eines rechtzeitig eingebrachten Vorlageantrages tritt die Berufungsvorentscheidung außer Kraft. Die Parteien sind über das Außerkrafttreten der Berufungsvorentscheidung zu verständigen.
 
 ## § 65
@@ -538,7 +545,7 @@ language_status: "official"
 § 67b. Parteien des Verfahrens über Berufungen sind der Berufungswerber, die Parteien des Verwaltungsverfahrens und die Behörde, die den angefochtenen Bescheid erlassen hat.
 
 ## § 67c
-<!-- {"label":"§ 67c","id":"NOR12063062","since":"1991-02-01"} -->
+<!-- {"label":"§ 67c","id":"NOR12065004","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 **Beschwerden wegen der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt**
 § 67c. (1) Beschwerden nach § 67a Abs. 1 Z 2 sind innerhalb von sechs Wochen ab dem Zeitpunkt, in dem der Beschwerdeführer von der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt Kenntnis erlangt hat, sofern er aber durch sie behindert war, von seinem Beschwerderecht Gebrauch zu machen, ab dem Wegfall dieser Behinderung, bei dem unabhängigen Verwaltungssenat einzubringen, in dessen Sprengel dieser Verwaltungsakt gesetzt wurde.
@@ -549,15 +556,16 @@ language_status: "official"
 - 4. die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt,
 - 5. das Begehren, den angefochtenen Verwaltungsakt für rechtswidrig zu erklären,
 - 6. die Angaben, die erforderlich sind, um zu beurteilen, ob die Beschwerde rechtzeitig eingebracht ist.
-(3) Der angefochtene Verwaltungsakt ist für rechtswidrig zu erklären, wenn die Beschwerde nicht zurückzuweisen oder als unbegründet abzuweisen ist. Dauert der für rechtswidrig erklärte Verwaltungsakt noch an, so hat die belangte Behörde unverzüglich den der Entscheidung entsprechenden Rechtszustand herzustellen.
-(4) Partei des Verfahrens ist auch die belangte Behörde.
+(3) Beschwerden, die nicht den Anforderungen des Abs. 2 entsprechen, sind zur Behebung der Mängel unter Anberaumung einer kurzen Frist zurückzustellen; die Versäumung dieser Frist gilt als Zurückziehung.
+(4) Der angefochtene Verwaltungsakt ist für rechtswidrig zu erklären, wenn die Beschwerde nicht zurückzuweisen oder als unbegründet abzuweisen ist. Dauert der für rechtswidrig erklärte Verwaltungsakt noch an, so hat die belangte Behörde unverzüglich den der Entscheidung entsprechenden Rechtszustand herzustellen.
+(5) Partei des Verfahrens ist auch die belangte Behörde.
 
 ## § 67d
-<!-- {"label":"§ 67d","id":"NOR12063063","since":"1991-02-01"} -->
+<!-- {"label":"§ 67d","id":"NOR12065005","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 **Öffentliche mündliche Verhandlung**
 § 67d. (1) Wenn die Berufung (Beschwerde) nicht zurückzuweisen ist oder nicht bereits aus der Aktenlage ersichtlich ist, daß der angefochtene Bescheid aufzuheben oder der angefochtene Verwaltungsakt für rechtswidrig zu erklären ist, dann ist eine öffentliche mündliche Verhandlung anzuberaumen. Zu dieser sind die Parteien und die anderen zu hörenden Personen, insbesondere Zeugen und Sachverständige, zu laden.
-(2) Eine Verhandlung kann unterbleiben, wenn alle Parteien ausdrücklich darauf verzichten. Ein solcher Verzicht kann bis zum Beginn der Verhandlung erfolgen. Trotz des Verzichtes der Parteien kann eine Verhandlung durchgeführt werden, wenn der unabhängige Verwaltungssenat es für erforderlich erachtet.
+(2) Eine Verhandlung kann unterbleiben, wenn alle Parteien ausdrücklich darauf verzichten. Ein solcher Verzicht kann bis zum Beginn der mündlichen Verhandlung erfolgen. Wenn die Verhandlung wegen einer noch ausstehenden Beweiserhebung vertagt wird, dann kann der Verzicht bis zum Beginn der fortgesetzten Verhandlung erklärt werden. Eine Verhandlung kann auch unterbleiben, wenn der mit Berufung bekämpfte Bescheid ein verfahrensrechtlicher Bescheid ist. Eine Verhandlung kann jedoch auch in diesen Fällen durchgeführt werden, wenn der unabhängige Verwaltungssenat es für erforderlich erachtet.
 
 ## § 67e
 <!-- {"label":"§ 67e","id":"NOR12063064","since":"1991-02-01"} -->
@@ -576,18 +584,28 @@ language_status: "official"
 (3) Der Bescheid und seine wesentliche Begründung sind auf Grund der Verhandlung, und zwar, wenn möglich, sogleich nach deren Schluß zu beschließen und zu verkünden.
 
 ## § 67g
-<!-- {"label":"§ 67g","id":"NOR12063066","since":"1991-02-01"} -->
+<!-- {"label":"§ 67g","id":"NOR12065006","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 **Verkündung des Bescheides**
-§ 67g. Der Bescheid ist stets öffentlich zu verkünden. Überdies ist allen Parteien eine schriftliche Ausfertigung zuzustellen. Wenn keine mündliche Verhandlung stattgefunden hat, dann kann von der öffentlichen Verkündung des Bescheides Abstand genommen werden, wenn die Einsichtnahme in den Bescheid jedermann gewährleistet ist.
+§ 67g. (1) Der Bescheid ist samt der wesentlichen Begründung öffentlich zu verkünden. Wenn keine mündliche Verhandlung stattgefunden hat, dann kann die öffentliche Verkündung des Bescheides unterbleiben, sofern die Einsichtnahme in den Bescheid jedermann gewährleistet ist. Gleiches gilt, wenn der Bescheid nicht unmittelbar im Anschluß an die Verhandlung gefällt wird und alle anwesenden Parteien auf die Verkündung verzichten.
+(2) Wenn die Verkündung nicht unmittelbar nach Schluß der Verhandlung oder unmittelbar nach der nicht öffentlichen Beratung im Anschluß an eine Verhandlung erfolgt, dann genügt abweichend von § 62 Abs. 2 die Beurkundung der Verkündung in einem Aktenvermerk.
+(3) Überdies ist allen Parteien eine schriftliche Ausfertigung des Bescheides zuzustellen.
+
+## § 67h
+<!-- {"label":"§ 67h","id":"NOR12065007","since":"1995-07-01"} -->
+
+**Verfahren bei Erlassung verfahrensrechtlicher Bescheide und bei**
+**Entscheidungen auf Grund eines Devolutionsantrages**
+§ 67h. (1) Wenn der unabhängige Verwaltungssenat einen verfahrensrechtlichen Bescheid zu erlassen hat, dann gelten die §§ 67b sowie 67d bis 67g mit der Maßgabe, daß eine mündliche Verhandlung unterbleiben kann, wenn der unabhängige Verwaltungssenat sie nicht für erforderlich erachtet.
+(2) Wenn der unabhängige Verwaltungssenat auf Grund eines Devolutionsantrages zu entscheiden hat, dann gelten die §§ 67b sowie 67d bis 67g. Wenn sich der Devolutionsantrag gegen die Säumnis einer Behörde bei Erlassung eines verfahrensrechtlichen Bescheides richtet, dann gilt Abs. 1.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12063067","since":"1991-02-01"} -->
+<!-- {"label":"§ 68","id":"NOR12065008","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 **3. Abschnitt: Sonstige Abänderung von Bescheiden**
 **Abänderung und Behebung von Amts wegen**
 § 68. (1) Anbringen von Beteiligten, die außer den Fällen der §§ 69 und 71 die Abänderung eines der Berufung nicht oder nicht mehr unterliegenden Bescheides begehren, sind, wenn die Behörde nicht den Anlaß zu einer Verfügung gemäß den Abs. 2 bis 4 findet, wegen entschiedener Sache zurückzuweisen.
-(2) Von Amts wegen können Bescheide, aus denen niemandem ein Recht erwachsen ist, sowohl von der Behörde, die den Bescheid erlassen hat, als auch in Ausübung des Aufsichtsrechtes von der sachlich in Betracht kommenden Oberbehörde aufgehoben oder abgeändert werden.
+(2) Von Amts wegen können Bescheide, aus denen niemandem ein Recht erwachsen ist, sowohl von der Behörde oder vom unabhängigen Verwaltungssenat, die oder der den Bescheid erlassen hat, als auch in Ausübung des Aufsichtsrechtes von der sachlich in Betracht kommenden Oberbehörde aufgehoben oder abgeändert werden.
 (3) Andere Bescheide kann in Wahrung des öffentlichen Wohles die Behörde, die den Bescheid in letzter Instanz erlassen hat, wenn ein unabhängiger Verwaltungssenat entschieden hat, dieser, oder die sachlich in Betracht kommende Oberbehörde insoweit abändern, als dies zur Beseitigung von das Leben oder die Gesundheit von Menschen gefährdenden Mißständen oder zur Abwehr schwerer volkswirtschaftlicher Schädigungen notwendig und unvermeidlich ist. In allen Fällen hat die Behörde mit möglichster Schonung erworbener Rechte vorzugehen.
 (4) Außerdem können Bescheide von Amts wegen in Ausübung des Aufsichtsrechtes von der sachlich in Betracht kommenden Oberbehörde als nichtig erklärt werden, wenn der Bescheid
 - 1. von einer unzuständigen Behörde oder von einer nicht richtig zusammengesetzten Kollegialbehörde erlassen wurde,
@@ -611,14 +629,14 @@ language_status: "official"
 (4) Die Entscheidung über die Wiederaufnahme steht der Behörde zu, die den Bescheid in letzter Instanz erlassen hat, wenn jedoch in der betreffenden Sache ein unabhängiger Verwaltungssenat entschieden hat, diesem.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12063069","since":"1991-02-01"} -->
+<!-- {"label":"§ 70","id":"NOR12065009","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 § 70. (1) In dem die Wiederaufnahme bewilligenden oder verfügenden Bescheid ist, sofern nicht schon auf Grund der vorliegenden Akten ein neuer Bescheid erlassen werden kann, auszusprechen, inwieweit und in welcher Instanz das Verfahren wieder aufzunehmen ist.
 (2) Frühere Erhebungen und Beweisaufnahmen, die durch die Wiederaufnahmsgründe nicht betroffen werden, sind keinesfalls zu wiederholen.
-(3) Gegen die Ablehnung eines Antrages auf Wiederaufnahme steht dem Antragsteller das Recht der Berufung an die im Instanzenzug übergeordnete Behörde zu. Gegen die Bewilligung oder Verfügung der Wiederaufnahme ist eine abgesonderte Berufung nicht zulässig.
+(3) Gegen die Ablehnung eines Antrages auf Wiederaufnahme steht dem Antragsteller das Recht der Berufung an die im Instanzenzug übergeordnete Behörde, wenn aber in der Sache eine Berufung an den unabhängigen Verwaltungssenat vorgesehen ist, an diesen zu. Gegen die Bewilligung oder die Verfügung der Wiederaufnahme ist eine abgesonderte Berufung nicht zulässig.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12063070","since":"1991-02-01"} -->
+<!-- {"label":"§ 71","id":"NOR12065010","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 **Wiedereinsetzung in den vorigen Stand**
 § 71. (1) Gegen die Versäumung einer Frist oder einer mündlichen Verhandlung ist auf Antrag der Partei, die durch die Versäumung einen Rechtsnachteil erleidet, die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn:
@@ -628,7 +646,7 @@ language_status: "official"
 (3) Im Fall der Versäumung einer Frist hat die Partei die versäumte Handlung gleichzeitig mit dem Wiedereinsetzungsantrag nachzuholen.
 (4) Zur Entscheidung über den Antrag auf Wiedereinsetzung ist die Behörde berufen, bei der die versäumte Handlung vorzunehmen war oder die die versäumte Verhandlung angeordnet oder die unrichtige Rechtsmittelbelehrung erteilt hat.
 (5) Gegen die Versäumung der Frist zur Stellung des Wiedereinsetzungsantrages findet keine Wiedereinsetzung in den vorigen Stand statt.
-(6) Die Behörde kann dem Antrag auf Wiedereinsetzung aufschiebende Wirkung beilegen.
+(6) Die Behörde kann dem Antrag auf Wiedereinsetzung aufschiebende Wirkung zuerkennen. Im Verfahren vor einer Kammer eines unabhängigen Verwaltungssenates entscheidet über diesen Antrag das nach den landesrechtlichen Vorschriften zuständige Mitglied der Kammer.
 (7) Der Wiedereinsetzungsantrag kann nicht auf Umstände gestützt werden, die die Behörde schon früher für unzureichend befunden hat, um die Verlängerung der versäumten Frist oder die Verlegung der versäumten Verhandlung zu bewilligen.
 
 ## § 72
@@ -640,12 +658,12 @@ language_status: "official"
 (4) Gegen die Ablehnung eines Antrages auf Wiedereinsetzung steht dem Antragsteller das Recht der Berufung an die im Instanzenzug übergeordnete Behörde, wenn aber in der Sache eine Berufung an den unabhängigen Verwaltungssenat vorgesehen ist, an diesen zu. Gegen die Bewilligung der Wiedereinsetzung ist kein Rechtsmittel zulässig.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12063072","since":"1991-02-01"} -->
+<!-- {"label":"§ 73","id":"NOR12065011","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
 **4. Abschnitt: Entscheidungspflicht**
-§ 73. (1) Die Behörden sind verpflichtet, wenn in den Verwaltungsvorschriften nicht anderes bestimmt ist, über Anträge von Parteien (§ 8) und Berufungen ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen den Bescheid zu erlassen.
+§ 73. (1) Die Behörde oder der unabhängige Verwaltungssenat sind verpflichtet, wenn in den Verwaltungsvorschriften nicht anderes bestimmt ist, über Anträge von Parteien (§ 8) und Berufungen ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen den Bescheid zu erlassen.
 (2) Wird der Bescheid der Partei nicht innerhalb dieser Frist zugestellt, so geht auf ihren schriftlichen Antrag die Zuständigkeit zur Entscheidung auf die sachlich in Betracht kommende Oberbehörde, wenn aber gegen die ausständige Entscheidung die Berufung an den unabhängigen Verwaltungssenat vorgesehen ist, auf diesen über. Ein solcher Antrag ist unmittelbar bei der Oberbehörde (beim unabhängigen Verwaltungssenat) einzubringen. Der Antrag ist abzuweisen, wenn die Verzögerung nicht ausschließlich auf ein Verschulden der Behörde zurückzuführen ist.
-(3) Für die Oberbehörde (den unabhängigen Verwaltungssenat) beginnt die in Abs. 1 bezeichnete Frist mit dem Tag des Einlangens des Antrages zu laufen.
+(3) Für die Oberbehörde beginnt die in Abs. 1 bezeichnete Frist mit dem Tag des Einlangens des Antrages zu laufen.
 (4) Die Abs. 1 bis 3 gelten auch für das landesgesetzliche Abgabenstrafrecht.
 
 ## § 74
@@ -665,13 +683,18 @@ language_status: "official"
 (3) Die gesetzlichen Bestimmungen über die Stempel- und Rechtsgebühren des Bundes bleiben unberührt.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12063075","since":"1991-02-01"} -->
+<!-- {"label":"§ 76","id":"NOR12065012","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
-§ 76. (1) Erwachsen der Behörde bei einer Amtshandlung Barauslagen, so hat dafür, sofern nach den Verwaltungsvorschriften nicht auch diese von Amts wegen zu tragen sind, im allgemeinen die Partei aufzukommen, die um die Amtshandlung angesucht hat. Als Barauslagen gelten auch die Gebühren, die den Sachverständigen und Dolmetschern zustehen.
+§ 76. (1) Erwachsen der Behörde bei einer Amtshandlung Barauslagen, so hat dafür, sofern nach den Verwaltungsvorschriften nicht auch diese von Amts wegen zu tragen sind, im allgemeinen die Partei aufzukommen, die um die Amtshandlung angesucht hat. Als Barauslagen gelten auch die Gebühren, die den Sachverständigen und Dolmetschern zustehen, nicht jedoch die Gebühren, die einem Gehörlosendolmetscher zustehen. Im Falle des § 52 Abs. 3 hat die Partei für die Gebühren, die den nichtamtlichen Sachverständigen zustehen, nur soweit aufzukommen, als sie den von ihr bestimmten Betrag nicht überschreiten.
 (2) Wurde jedoch die Amtshandlung durch das Verschulden eines anderen Beteiligten verursacht, so sind die Auslagen von diesem zu tragen. Wurde die Amtshandlung von Amts wegen angeordnet, so belasten die Auslagen den Beteiligten dann, wenn sie durch sein Verschulden herbeigeführt worden sind.
 (3) Treffen die Voraussetzungen der vorangehenden Absätze auf mehrere Beteiligte zu, so sind die Auslagen auf die einzelnen Beteiligten angemessen zu verteilen.
 (4) Ist eine Amtshandlung nicht ohne größere Barauslagen durchführbar, so kann die Partei, die um die Amtshandlung ansucht, zum Erlag eines entsprechenden Vorschusses verhalten werden.
-(5) Die den Zeugen und Beteiligten sowie den Sachverständigen und Dolmetschern zustehenden Gebühren sind - falls hiefür nicht die Beteiligten des Verfahrens aufzukommen haben - von jenem Rechtsträger zu tragen, in dessen Namen die Behörde in der Angelegenheit gehandelt hat.
+(5) Die den Sachverständigen und Dolmetschern zustehenden Gebühren sind - falls hiefür nicht die Beteiligten des Verfahrens aufzukommen haben - von jenem Rechtsträger zu tragen, in dessen Namen die Behörde in der Angelegenheit gehandelt hat.
+
+## § 76a
+<!-- {"label":"§ 76a","id":"NOR12065013","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
+
+§ 76a. Die den Zeugen und Beteiligten zustehenden Gebühren sind von jenem Rechtsträger zu tragen, in dessen Namen die Behörde in der Angelegenheit gehandelt hat.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12063076","since":"1991-02-01"} -->
@@ -710,12 +733,13 @@ verwaltungsbehördlicher Befehls- und Zwangsgewalt
 § 79a. Der Partei, die in Fällen einer Beschwerde wegen der Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt (§ 67c) obsiegt, steht der Ersatz der zur zweckentsprechenden Rechtsverfolgung notwendigen Kosten zu.
 
 ## § 79b
-<!-- {"label":"§ 79b","id":"NOR12064063","since":"1992-12-31","amended_by":"BGBl. Nr. 866/1992"} -->
+<!-- {"label":"§ 79b","id":"NOR12065022","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
+**VI. Teil: Inkrafttreten**
 § 79b. § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12063081","since":"1991-02-01"} -->
+<!-- {"label":"§ 80","id":"NOR12065016","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
-**VI. Teil: Vollziehung**
+**VII. Teil: Vollziehung**
 § 80. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
