@@ -1,0 +1,165 @@
+---
+title: "Liegenschaftsteilungsgesetz"
+short: "LiegTeilG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 190/2013"
+source_id: "10001787"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Liegenschaftsteilungsgesetz
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12023810","since":"1930-04-07"} -->
+
+§ 4. (1) Soll das Trennstück lastenfrei abgeschrieben werden, so kann der Eigentümer des Grundbuchskörpers, von dem es abgetrennt werden soll, die Buchberechtigten durch das Grundbuchsgericht auffordern lassen, gegen die lastenfreie Abtrennung binnen 30 Tagen vom Tage der Zustellung der Aufforderung an Einspruch zu erheben, widrigens die Abschreibung bewilligt wird und der Aufgeforderte sein Recht an dem Trennstück zugleich mit der Abschreibung verliert.
+(2) Haften auf dem Grundbuchskörper, von dem das Trennstück lastenfrei abgeschrieben werden soll, nach dem Kaiserlichen Patent vom 5. Juli 1853, R. G. Bl. Nr. 130, regulierte Nutzungsrechte oder noch nicht regulierte Nutzungsrechte solcher Art, so ist von dem Antrag auch die Agrarbehörde von Amts wegen zu verständigen, der die Rechte eines Buchberechtigten zustehen.
+(3) Der Antrag hat das Trennstück genau zu beschreiben; nötigenfalls ist ein entsprechender Teilungsplan anzuschließen.
+(4) Die Bestimmungen des § 3, Absatz 2 und 3, sind auf die lastenfreie Abschreibung sinngemäß anzuwenden; auf der Ausfertigung des Rangordnungsbescheides ist zu vermerken, daß das Trennstück lastenfrei abgeschrieben wurde.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12023811","since":"1930-04-07"} -->
+
+§ 5. (1) Der Antrag nach § 4, Absatz 1, ist in der Einlage des Grundbuchskörpers, von dem das Trennstück abgeschrieben werden soll, anzumerken. Die Anmerkung hat die Wirkung, daß spätere Eintragungen die Abschreibung nicht hindern.
+(2) Die Anmerkung ist gleichzeitig mit der Bewilligung der Abschreibung, spätestens aber zwei Jahre nach der Bewilligung der Anmerkung von Amts wegen zu löschen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12023812","since":"1930-04-07"} -->
+
+§ 6. (1) Die Aufforderung ist nach den für die Zustellung von Klagen geltenden Vorschriften zuzustellen.
+(2) Die Frist für den Einspruch kann nicht erstreckt werden. Bei ihrer Berechnung dürfen Ferial-, Sonn- oder Feiertage sowie die Tage des Postenlaufes nicht abgerechnet werden. Wiedereinsetzung gegen die Versäumung der Frist findet nicht statt.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12023813","since":"1930-04-07"} -->
+
+§ 7. (1) Der Einspruch ist bei dem Grundbuchsgerichte mündlich oder schriftlich anzubringen. Von einem Einspruch ist der Antragsteller zu verständigen.
+(2) Verspätete Einsprüche sind von Amts wegen zurückzuweisen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12023814","since":"1930-04-07"} -->
+
+§ 8. Wurde ein Einspruch rechtzeitig nicht erhoben, so ist hierüber auf Antrag eine Bestätigung unter Anführung der Aufgefordeten, die Einspruch nicht erhoben haben, auszustellen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12023815","since":"1930-04-07"} -->
+
+§ 9. (1) Ein rechtzeitig erhobener Einspruch hemmt die beabsichtigte Abschreibung; der Angabe von Gründen im Einspruche bedarf es nicht.
+(2) Durch Zahlung der Schuld oder durch einen gerichtlichen Beschluß, der den Einspruch zurückweist (§ 7, Absatz 2) oder für unwirksam erklärt (§ 11), wird die Hemmung behoben. Die Zahlung muß durch eine den Erfordernissen einer Einverleibung entsprechende Urkunde nachgewiesen werden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12023816","since":"1930-04-07"} -->
+
+§ 10. Buchberechtigte, die Einspruch erhoben haben, müssen, wenn ihre Forderung mit einem dem Betrage nach bestimmten Kapital eingetragen ist, die Zahlung selbst dann annehmen, wenn die Forderung noch nicht fällig ist; doch bleibt ihnen das persönliche Recht auf Schadenersatz wegen des durch die vorzeitige Zahlung etwa erlittenen Nachteiles vorbehalten.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12023817","since":"1930-04-07"} -->
+
+§ 11. (1) Der Einspruch eines Buchberechtigten ist auf Antrag für unwirksam zu erklären,
+- 1. wenn er gegen die Vornahme eines Tausches von Grundstücken gerichtet ist, die der Landwirtschaft gewidmet sind, und wenn der Tausch geeignet ist, entweder eine Arrondierung oder eine bessere Bewirtschaftung der Besitztümer der Tauschenden zu bewirken, und wenn
+- 2. in beiden Fällen die Sicherheit der Forderung, wegen welcher Einspruch erhoben wurde, nach den Bestimmungen des § 1374 a. b. G. B. nicht gefährdet erscheint.
+(2) Der Nachweis, daß durch den Grundtausch eine Arrondierung bewirkt wird, kann durch die Katastralmappe, durch ein amtliches Zeugnis der Agrarbehörde oder des Gemeindevorstandes der Gemeinde, in deren Gemarkung die Grundstücke gelegen sind, oder auf andere glaubwürdige Art geführt werden. Wege oder Bäche heben den Zusammenhang von Grundstücken nicht auf.
+(3) Der Nachweis, daß der Tausch geeignet ist, ein bessere Bewirtschaftung zu bewirken, ist durch Beibringung eines amtlichen Zeugnisses der Agrarbehörde zu führen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12023818","since":"1930-04-07"} -->
+
+§ 12. Über Anträge auf Unwirksamerklärung eines Einspruches hat das Gericht nach den Grundsätzen des Verfahrens außer Streitsachen die erforderlichen Erhebungen durchzuführen, wobei eine Einigung unter den Beteiligten anzustreben ist. Wird keine Einigung erzielt, so ist über den Antrag auf Unwirksamerklärung des Einspruches durch Beschluß zu entscheiden.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12023824","since":"1930-04-07"} -->
+
+§ 19. (1) Der Beschluß über die bücherliche Durchführung der Veränderungen ist dem Bauherrn, den Eigentümern der betroffenen Grundstücke und den Buchberechtigten nach den für die Zustellung von Klagen geltenden Vorschriften zuzustellen.
+(2) Für Personen, an die der Beschluß nicht zugestellt werden kann, weil sie unbekannten Aufenthaltes sind, oder an die er nur in umständlicher Weise zugestellt werden könnte, weil sie sich in einem Staat aufhalten, mit dem der Zustellungsverkehr erfahrungsgemäß schwierig ist, hat das Gericht auf Kosten des Bauherrn von Amts wegen Kuratoren zu bestellen. Vor Bestellung eines Kurators ist dem Bauherrn Gelegenheit zur Äußerung zu geben.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12023825","since":"1930-04-07"} -->
+
+§ 20. Allfällige Ersatzanspüche der Eigentümer, Buchberechtigten oder sonstiger Beteiligter, die aus Anlaß der bücherlichen Durchführung der durch die Anlage verursachten Veränderungen erhoben werden, können gegen die Personen, die nach den Grundsätzen des Privatrechtes zum Schadenersatze verpflichtet sind, längstens innerhalb dreier Jahre von dem Tage, an dem der Beschluß im Sinne des § 18 erlassen wurde, geltend gemacht werden. Hierauf ist in dem Beschluß aufmerksam zu machen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12023826","since":"1930-04-07"} -->
+
+§ 21. Soweit die durch die Anlage verursachten Veränderungen nicht nach den vorstehenden Bestimmungen bücherlich durchgeführt werden können, ist gemäß § 28 vorzugehen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12023829","since":"1930-04-07"} -->
+
+**III. Verfahren bei Ab- und Zuschreibungen.**
+§ 23. (1) Die Abschreibung einzelner Bestandteile eines Grundbuchskörpers von einer Einlage und deren Zuschreibung zu einer andern oder die Eröffnung einer neuen Einlage für sie ist mit einem einzigen Gesuch anzusuchen.
+(2) Sind die Verfügungen darüber in den Büchern zweier Gerichte zu vollziehen, so ist das Gesuch bei dem Gerichte zu überreichen, das die Abschreibung vornehmen soll. Findet dieses keinen Anstand gegen die Bewilligung, so hat es die Abschreibung anzumerken und das Gesuch behufs Bewilligung und Vornahme der Zuschreibung oder Eröffnung einer neuen Einlage an das zweite Gericht mit dem Vermerken zu senden, daß gegen die Abschreibung kein Anstand obwalte.
+(3) Die Anmerkung der Abschreibung hat die Wirkung, daß spätere Eintragungen für den abzuschreibenden Bestandteil nur dann Wirksamkeit erlangen, wenn dessen Eintragung in einer anderen Einlage nicht bewilligt wird.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12023830","since":"1930-04-07"} -->
+
+§ 24. (1) Das zweite Gericht hat, wenn es ebenfalls keinen Anstand findet, die Zuschreibung oder die Eröffnung der neuen Einlage vorzunehmen und hievon das erste Gericht in Kenntnis zu setzen, das die angemerkte Abschreibung unter Angabe des Buches und der Einlage, in der der abgeschriebene Bestandteil eingetragen worden ist, zu vollziehen und die Beteiligten hievon zu verständigen hat.
+(2) Wird dagegen die Zuschreibung oder die Eröffnung einer neuen Einlage nicht bewilligt, so ist das erste Gericht unter Angabe der Abweisungsgründe in Kenntnis zu setzen. Dieses hat hievon den Einschreiter unter Mitteilung der Abweisungsgründe mit dem Bemerken zu verständigen, daß die Anmerkung der Abschreibung nach eingetretener Rechtskraft des abweislichen Bescheides gelöscht werden wird.
+(3) Wird die Ab- und Zuschreibung bewilligt, so ist das Gesuch mit den Beilagen bei dem Gericht aufzubewahren, bei dem die Zuschreibung oder die Eröffnung der neuen Einlage erfolgt ist.
+(4) In sinngemäßer Weise ist auch bei der Ab- und Zuschreibung von Grundstücken im Wege des Tausches vorzugehen. Den Beteiligten steht dabei die Wahl frei, bei welchen der beiden Gerichte sie das Gesuch überreichen wollen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12023831","since":"1930-04-07"} -->
+
+§ 25. (1) Durch die Abschreibung erlischt außer dem Falle des § 3 für den abgeschriebenen Bestandteil die Wirksamkeit aller auf den Grundbuchskörper sich beziehenden Eintragungen.
+(2) Durch die Zuschreibung erlangen alle auf den Grundbuchskörper, dem der Bestandteil zugeschrieben wird, sich beziehenden Eintragungen auch für das zugeschriebene Stück Wirksamkeit.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12023832","since":"1930-04-07"} -->
+
+**IV. Übereinstimmung des Grundbuches und der Grundbuchsmappe mit dem Grundkataster.**
+§ 26. Soweit die Eintragungen im Gutsbestandsblatte des Grundbuches sich auf Tatsachen beziehen, die aus dem Grundkataster ersichtlich sind, hat das Gericht Veränderungen auf Grund des Anmeldungsbogens ohne Einvernehmung der Parteien von Amts wegen durchzuführen, wenn sich aus dem Grundbuchsstande keine Hindernisse ergeben.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12023836","since":"1930-04-07"} -->
+
+§ 29. (1) Die grundbücherlichen Eintragungen, deren Grundlagen im Lauf einer Verlassenschaftsabhandlung in einer den Erfordernissen der Einverleibung entsprechenden Form festgestellt wurden, sind in Ermangelung eines entsprechenden Ansuchens der Beteiligten durch das Verlassenschaftsgericht nach Eintritt der Rechtskraft der Einantwortung von Amts wegen zu bewirken, wenn die für die Bewilligung der Eintragung erforderlichen Urkunden, soweit sie nicht Ausfertigungen der Entscheidungen des Verlassenschaftsgerichtes sind, diesem Gerichte vorliegen. Mit den von Amts wegen zu treffenden Verfügungen ist, wenn nicht eine entgegenstehende Erklärung der Beteiligten vorliegt, in der Regel (Absatz 4) bis zum Ablaufe von sechs Wochen nach Eintritt der Rechtskraft der Einantwortung innezuhalten.
+(2) Die erforderlichen Urkundenabschriften hat die Partei dem Verlassenschaftsgerichte rechtzeitig vorzulegen. Geschieht dies nicht, so sind sie von Amts wegen gegen Einhebung des Doppelten der für gerichtliche Abschriften zu entrichtenden Gebühr anzufertigen.
+(3) Wird das öffentliche Buch, in dem die Eintragungen zu vollziehen sind, nicht bei dem Verlassenschaftsgerichte geführt, so hat dieses das zuständige Buchgericht um den Vollzug der Eintragung zu ersuchen.
+(4) Wird ein Nachlaß vor der Bemessung und Sicherstellung oder Berichtigung der Erbgebühren, Immobiliargebühren und sonstigen Abgaben eingeantwortet, so sind die bücherlichen Eintragungen im Sinne des Absatzes 1 ohne Zustimmung der Finanzbehörde von Amts wegen erst ein Jahr nach dem Tage des Einantwortungsbeschlusses vorzunehmen (§ 27 des Gesetzes vom 6. Februar 1919, St. G. Bl. Nr. 98). Wird jedoch die Berichtigung oder ausreichende Sicherstellung der Erbgebühren, Immobiliargebühren und sonstigen Abgaben dem Gerichte von der Finanzbehörde vor Ablauf der einjährigen Frist mitgeteilt, so ist die Eintragung sofort, aber nicht vor Ablauf von sechs Wochen nach Eintritt der Rechtskraft des Einantwortungsbeschlusses einzuleiten.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12023837","since":"1930-04-07"} -->
+
+§ 31. Gesuche um Grundteilungen, um Abschreibung und Zuschreibung zu einem demselben Eigentümer gehörigen Grundbuchskörper oder um Bildung eines selbständigen Grundbuchskörpers für denselben Eigentümer sowie um Aufforderung der Buchgläubiger gemäß § 4 bedürfen keiner Beglaubigung der Unterschrift des Antragstellers.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12023839","since":"1930-04-07"} -->
+
+§ 33. Pläne und Planpausen, die von einer im § 1 bezeichneten Person oder Stelle beglaubigt sind, bedürfen für den gerichtlichen Gebrauch keiner weiteren Beglaubigung.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12023840","since":"1930-04-07"} -->
+
+§ 34. Die Bestimmungen der §§ 15 bis 22 sind auf bereits anhängige Fälle der Verbücherung von Straßen-, Weg- und Wasserbauanlagen anzuwenden, sofern nicht die Anordnungen im Sinne der §§ 3 und 16 des Gesetzes vom 11. Mai 1894, R. G. Bl. Nr. 126, schon getroffen worden sind.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12023841","since":"1930-04-07"} -->
+
+§ 35. (1) Gebührenfrei sind:
+- 1. Die Eintragungen gemäß § 3 dieses Gesetzes;
+- 2. die Beurkundungen gemäß §§ 13 und 27, Absatz 1, hinsichtlich der festen Stempelgebühr;
+- 3. Amtshandlungen, Ausfertigungen, Protokolle, Eingaben und Beilagen, sofern sie nur die Anwendung der Bestimmungen der §§ 15 bis 22 und 28 betreffen und nicht das Ansuchen einer Partei um Bewilligung einer bücherlichen Eintragung zum Gegenstande haben.
+(2) Dagegen unterliegen die im § 8 vorgesehenen Bestätigungen der Gebühr nach T. P. 116a, aa, des Allgemeinen Gebührentarifs 1925, B. G. Bl. Nr. 208, und die im § 11 vorgesehenen Erkenntnisse der Gebühr gemäß T. P. 28 g der Gerichtsgebührennovelle 1926, B. G. Bl. Nr. 272.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12023842","since":"1930-04-07"} -->
+
+§ 36. Die Gesetze vom 6. Februar 1869, R. G. Bl. Nr. 18, vom 23. Mai 1883, R. G. Bl. Nr. 82, und vom 11. Mai 1894, R. G. Bl. Nr. 126, die kaiserliche Verordnung vom 1. Juni 1914, R. G. Bl. Nr. 116, das Gesetz vom 17. März 1921, B. G. Bl. Nr. 230, sowie Artikel 57 des Gesetzes vom 21. Juli 1925, B. G. Bl. Nr. 277, treten außer Kraft.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12023843","since":"1930-04-07"} -->
+
+§ 37. Die in anderen Gesetzen enthaltenen Vorschriften, wonach die Teilung oder die Ab- und Zuschreibung von Grundstücken nicht oder nur unter gewissen Bedingungen zulässig ist, bleiben unberührt.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12023844","since":"1930-04-07"} -->
+
+§ 38. Soweit in anderen Gesetzen auf die Vorschriften des Gesetzes vom 6. Februar 1869, R. G. Bl. Nr. 18, verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Gesetzes.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12023845","since":"1930-04-07"} -->
+
+§ 39. Mit der Vollziehung dieses Gesetzes, das drei Monate nach seiner Kundmachung in Kraft tritt, ist der Bundesminister für Justiz betraut.
