@@ -13,7 +13,7 @@ language_status: "official"
 # Besorgung von Angelegenheiten des eigenen Wirkungsbereiches von Gemeinden aus dem Bereich der örtlichen Baupolizei
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG40018714","since":"1994-10-06","amended_by":"LGBl. Nr. 56/1994"} -->
+<!-- {"label":"Art. 1","id":"LBG40018715","since":"1995-04-13","amended_by":"LGBl. Nr. 23/1995"} -->
 
 Auf Antrag der nachstehenden Gemeinden wird gemäß § 51 Abs. 4 Burgenländische Gemeindeordnung die Besorgung folgender Angelegenheiten des eigenen Wirkungsbereiches dieser Gemeinden aus dem Bereich der örtlichen Baupolizei auf die jeweils angeführte örtlich zuständige Bezirkshauptmannschaft übertragen; diese Übertragung bezieht sich nicht auf bundeseigene Gebäude, die öffentlichen Zwecken dienen (Art. 15 Abs. 5 B-VG):
 - 1. Baubewilligung und Benützungsbewilligung in jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist. Die Übertragung bezieht sich auf den ganzen Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigungspflicht unterliegt;
@@ -33,11 +33,11 @@ auf die Bezirkshauptmannschaft Jennersdorf;
 Angelegenheiten der Gemeinden Bad Sauerbrunn, Draßburg, Neudörfl, Pöttelsdorf, Pöttsching, Rohrbach bei Mattersburg, Schattendorf, Sieggraben, Wiesen und Zemendorf-Stöttera
 auf die Bezirkshauptmannschaft Mattersburg;
 **V. Bezirk Neusiedl am See**
-Angelegenheiten der Gemeinden Apetlon, Bruckneudorf, Deutsch Jahrndorf, Gattendorf, Halbturn, Mönchhof, Neudorf, Potzneusiedl, Weiden am See und Winden am See
+Angelegenheiten der Gemeinden Apetlon, Bruckneudorf, Deutsch Jahrndorf, Gattendorf, Mönchhof, Neudorf, Potzneusiedl, Weiden am See und Winden am See
 auf die Bezirkshauptmannschaft Neusiedl am See;
 **VI. Bezirk Oberpullendorf**
 Angelegenheiten der Gemeinden Deutschkreutz, Draßmarkt, Frankenau-Unterpullendorf, Großwarasdorf, Horitschon, Kobersdorf, Lackenbach, Lackendorf, Lockenhaus, Mannersdorf an der Rabnitz, Markt Sankt Martin, Neckenmarkt, Neutal, Nikitsch, Pilgersdorf, Piringsdorf, Ritzung, Steinberg-Dörfl, Unterfrauenhaid, Unterrabnitz-Schwendgraben und Weppersdorf
 auf die Bezirkshauptmannschaft Oberpullendorf;
 **VII. Bezirk Oberwart**
-Angelegenheiten der Gemeinden Bad Tatzmannsdorf, Bernstein, Deutsch Schützen-Eisenberg, Hannersdorf , Kemeten, Litzelsdorf, Loipersdorf-Kitzladen, Mariasdorf, Markt Allhau, Markt Neuhodis, Obersdorf im Burgenland, Oberwart, Riedlingsdorf (bezieht sich bei Riedlingsdorf nur auf Bauten in Grünflächen), Schachendorf, Stadtschlaining, Unterwart, Weiden bei Rechnitz, Wiesfleck und Wolfau
+Angelegenheiten der Gemeinden Bernstein, Deutsch Schützen-Eisenberg, Hannersdorf , Kemeten (bezieht sich nur auf Bauten im Grünland), Litzelsdorf, Loipersdorf-Kitzladen, Mariasdorf, Markt Allhau, Markt Neuhodis, Obersdorf im Burgenland, Oberwart, Riedlingsdorf (bezieht sich bei Riedlingsdorf nur auf Bauten in Grünflächen), Schachendorf, Stadtschlaining, Unterwart, Weiden bei Rechnitz, Wiesfleck und Wolfau
 auf die Bezirkshauptmannschaft Oberwart.
