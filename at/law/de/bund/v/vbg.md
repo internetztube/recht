@@ -3091,7 +3091,7 @@ wenn er am 1. Juli 2003 Anspruch auf Monatsentgelt oder Ausbildungsbeitrag hat.
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40042891","since":"2003-08-15","amended_by":"BGBl. I Nr. 65/2003"} -->
+<!-- {"label":"§ 100","id":"NOR40042916","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -3156,7 +3156,7 @@ des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Oktober 1996,
 (18) In der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten in Kraft:
 - 1. § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 41 Abs. 1, § 42f Abs. 1, § 44, die §§ 47a bis 47e samt Überschriften, § 54, § 56 Abs. 1, § 61 Abs. 1, § 70 Abs. 1 und § 73b Abs. 1 und 2 mit 1. Jänner 1998,
 - 2. § 41 Abs. 4 und § 45 Abs. 2 und 3 mit 1. September 1998.
-Die §§ 47a bis 47c samt Überschrift treten mit Ablauf des 31. August 2003 außer Kraft; sie sind jedoch auf Rahmenzeiten, die zu diesem Zeitpunkt noch nicht abgelaufen sind, bis zu deren Ablauf weiterhin anzuwenden.
+Die §§ 47a bis 47c samt Überschrift treten mit Ablauf des 31. August 2007 außer Kraft; sie sind jedoch auf Rahmenzeiten, die zu diesem Zeitpunkt noch nicht abgelaufen sind, bis zu deren Ablauf weiterhin anzuwenden.
 (19) § 2a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 tritt mit 1. Jänner 1998 in Kraft.
 (20) In der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 treten in Kraft:
 - 1. § 52 Abs. 7, § 52b Abs. 1 Z 2 und § 69 Abs. 2 mit 15. Februar 1997,
@@ -3235,7 +3235,9 @@ mit 30. September 2001,
 (35) In der Fassung des Bundesgesetzes BGBl. I Nr. 7/2003 treten in Kraft:
 - 1. § 49j Abs. 1 mit 1. Jänner 2002,
 - 2. § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 41 Abs. 1, § 44, § 44a Abs. 2 bis 9, § 44b, § 44c Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs.1, § 54, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2 und § 95 Abs. 1 bis 3 mit 1. Jänner 2003.
-(36) (Anm.: Abs. 36 wurde nicht vergeben)
+(36) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft
+- 1. § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 41 Abs. 1, § 44, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54, § 56, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 95 Abs. 1 und 1a sowie § 95a mit 1. Juli 2003,
+- 2. § 47a Abs. 1, § 47b und § 47c Abs. 11 Z 2 mit 1. September 2003.
 (37) § 29c Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2003 tritt mit 1. Jänner 2004 in Kraft.
 
 ## Art. 2
