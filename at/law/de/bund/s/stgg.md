@@ -12,6 +12,11 @@ language_status: "official"
 
 # Staatsgrundgesetz über die allgemeinen Rechte der Staatsbürger
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12000858","since":"1920-11-10","amended_by":"BGBl. Nr. 1/1920"} -->
+
+Artikel 1. (Anm.: nicht Bestandteil des Bundesrechts; vgl. Art. 6 iVm Art. 149 Abs. 1 B-VG)
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12000059","since":"1867-12-23"} -->
 
@@ -22,6 +27,14 @@ Artikel 2. Vor dem Gesetze sind alle Staatsbürger gleich.
 
 Artikel 3. Die öffentlichen Aemter sind für alle Staatsbürger gleich zugänglich.
 Für Ausländer wird der Eintritt in dieselben von der Erwerbung des österreichischen Staatsbürgerrechtes abhängig gemacht.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12000859","since":"1920-11-10","amended_by":"BGBl. Nr. 1/1920"} -->
+
+Artikel 4. Die Freizügigkeit der Person und des Vermögens innerhalb des Staatsgebietes unterliegt keiner Beschränkung.
+(Anm.: Abs. 2 ist nicht Bestandteil des Bundesrechts; vgl. Art. 117 Abs. 2 iVm 149 Abs. 1 B-VG)
+Die Freiheit der Auswanderung ist von Staatswegen nur durch die Wehrpflicht beschränkt.
+Abfahrtsgelder dürfen nur in Anwendung der Reciprocität erhoben werden.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12000061","since":"1867-12-23"} -->
@@ -111,3 +124,8 @@ Artikel 18. Es steht Jedermann frei, seinen Beruf zu wählen und sich für dense
 Artikel 19. Alle Volksstämme des Staates sind gleichberechtigt, und jeder Volksstamm hat ein unverletzliches Recht auf Wahrung und Pflege seiner Nationalität und Sprache.
 Die Gleichberechtigung aller landesüblichen Sprachen in Schule, Amt und öffentlichem Leben wird vom Staate anerkannt.
 In den Ländern, in welchen mehrere Volksstämme wohnen, sollen die öffentlichen Unterrichtsanstalten derart eingerichtet sein, daß ohne Anwendung eines Zwanges zur Erlernung einer zweiten Landessprache jeder dieser Volksstämme die erforderlichen Mittel zur Ausbildung in seiner Sprache erhält.
+
+## Art. 20
+<!-- {"label":"Art. 20","id":"NOR12000705","since":"1920-11-10","amended_by":"BGBl. Nr. 1/1920"} -->
+
+Artikel 20. (Anm.: aufgehoben durch Art. 149 Abs. 2 B-VG)
