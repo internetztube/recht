@@ -199,7 +199,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 ## Art. 2 § 14
 <!-- {"label":"Art. 2 § 14","id":"NOR40044052","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Anwartschaft**
+Anwartschaft
 § 14. (1) Bei der erstmaligen Inanspruchnahme des Arbeitslosengeldes ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Handelt es sich jedoch um einen Arbeitslosen, der das Arbeitslosengeld vor Vollendung des 25. Lebensjahres beantragt, ist die Anwartschaft erfüllt, wenn
 - 1. der Arbeitslose in den letzten zwölf Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 26 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war, wobei höchstens 16 Wochen arbeitslosenversicherungspflichtige Zeiten nach § 35 Abs. 2 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, herangezogen werden dürfen, und
 - 2. ihm das Arbeitsmarktservice auch unter weitestmöglichem Einsatz von Förderungsmitteln binnen vier Wochen weder eine Arbeitsaufnahme noch den Eintritt in eine geeignete arbeitsmarktpolitische Maßnahme ermöglicht.
@@ -213,10 +213,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 - e) Zeiten einer krankenversicherungspflichtigen Beschäftigung als Lehrling;
 - f) Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde;
 - g) Zeiten einer gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommenen krankenversicherungspflichtigen Erwerbstätigkeit.
-(5) Ausländische Beschäftigungs- oder Versicherungszeiten sind auf die Anwartschaft anzurechnen, soweit dies durch zwischenstaatliche Abkommen oder internationale Verträge geregelt ist. Bei dieser Berücksichtigung ausländischer Beschäftigungs- oder Versicherungszeiten ist die Zurücklegung einer Mindestbeschäftigungszeit im Inland vor der Geltendmachung des Arbeitslosengeldes nicht erforderlich, wenn der Arbeitslose
-- 1. vor seiner letzten Beschäftigung im Ausland insgesamt mindestens 15 Jahre seinen Wohnsitz oder gewöhnlichen Aufenthalt in Österreich gehabt hat oder
-- 2. zwecks Familienzusammenführung nach Österreich übersiedelt ist und sein hier lebender Ehegatte insgesamt mindestens 15 Jahre seinen Wohnsitz oder gewöhnlichen Aufenthalt in Österreich hat und
-in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung oder der Versicherungspflicht im Ausland sich in Österreich arbeitslos meldet.
+(5) Ausländische Beschäftigungs- oder Versicherungszeiten sind auf die Anwartschaft anzurechnen, soweit dies durch zwischenstaatliche Abkommen oder internationale Verträge geregelt ist.
 (6) Die in den Abs. 4 und 5 angeführten Zeiten dürfen bei der Ermittlung der Anwartschaft nur einmal berücksichtigt werden.
 (7) Wird nach einem Bezug von Weiterbildungsgeld Arbeitslosengeld in Anspruch genommen, so gilt dies als weitere Inanspruchnahme im Sinne des Abs. 2.
 
