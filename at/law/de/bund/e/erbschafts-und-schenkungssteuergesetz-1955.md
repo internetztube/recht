@@ -213,7 +213,7 @@ mit dem Zeitpunkt des Eintrittes der Verpflichtung des Beschwerten.
 (3) Bei Schenkungen unter Lebenden zwischen Ehegatten bleiben neben dem Freibetrag nach Abs. 1 Z 1 7 300 Euro steuerfrei.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40062372","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 15","id":"NOR40062692","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 § 15. (1) Steuerfrei bleiben außerdem
   - 1. a) Hausrat (einschließlich Wäsche und Kleidungsstücke) beim Erwerb durch Personen der Steuerklasse I oder II ohne Rücksicht auf den Wert,
@@ -231,7 +231,7 @@ Umstände, die zur Nacherhebung der Steuer führen, sind innerhalb eines Monats 
 - 7. Vermögen, soweit es von Eltern, Großeltern oder weiteren Voreltern ihren Abkömmlingen unentgeltlich zugewendet wurde und an diese Personen zurückfällt;
 - 8. der Verzicht auf den Pflichtteilsanspruch;
 - 9. Zuwendungen unter Lebenden zum Zwecke des angemessenen Unterhaltes oder zur Ausbildung des Bedachten;
-- 10. Ruhegehalte und ähnliche Zuwendungen, die ohne rechtliche Verpflichtung früheren oder jetzigen Angestellten oder Bediensteten gewährt werden, sowie Zuwendungen an Pensions- oder Unterstützungskassen des eigenen Betriebes;
+- 10. Ruhegehälter und ähnliche Zuwendungen, die ohne rechtliche Verpflichtung früheren oder jetzigen Angestellten oder Bediensteten gewährt werden, Zuwendungen an Pensions- oder Unterstützungskassen des eigenen Betriebes, Zuwendungen an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes sowie Zuwendungen an sonstige Versicherungsunternehmen, soweit die Zuwendungen einer betrieblichen Kollektivversicherung im Sinne des §18f des Versicherungsaufsichtsgesetzes zuzurechnen sind;
 - 11. die üblichen Gelegenheitsgeschenke;
 - 12. Anfälle an den Bund und an Anstalten und Fonds, deren Abgänge der Bund zu decken verpflichtet ist, ferner Anfälle an die übrigen Gebietskörperschaften sowie Anfälle, die ausschließlich Zwecken des Bundes oder einer sonstigen Gebietskörperschaft dienen;
 - 13. Zuwendungen, die der Pflege des Andenkens oder dem Seelenheile des Zuwendenden oder seiner Angehörigen dienen;
@@ -242,7 +242,14 @@ Umstände, die zur Nacherhebung der Steuer führen, sind innerhalb eines Monats 
   - d) ausländische Vereinigungen und Institutionen der in lit. a und b genannten Art, soweit Gegenseitigkeit besteht;
 - 14a. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen, die ausschließlich gemeinnützigen, mildtätigen oder kirchlichen Zwecken gewidmet sind, sofern die Verwendung zu dem begünstigten Zweck gesichert ist; dies gilt auch für solche Zuwendungen in das Ausland, soweit Gegenseitigkeit besteht.
 - 15. Zuwendungen öffentlich-rechtlicher Körperschaften;
-- 16. Ruhegehälter und ähnliche Zuwendungen, die Ehegatten, Kinder oder Personen, mit denen der Erblasser in einer eheähnlichen Gemeinschaft gelebt hat, auf Grund eines vom Erblasser mit seinem Dienstgeber geschlossenen Pensionsvertrages oder auf Grund eines für die Pensionsansprüche geltenden Kollektivvertrages oder auf Grund einer Pensionszusage des Dienstgebers oder von einer Pensionskasse des Betriebes des Dienstgebers beziehen, weiters Pensionen, die Ehegatten, Kinder oder Personen, mit denen der Erblasser in einer eheähnlichen Gemeinschaft gelebt hat, auf Grund einer vom Erblasser abgeschlossenen Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988) einschließlich von Pensionszusatzversicherungen in Verbindung mit § 17 des Betrieblichen Mitarbeitervorsorgegesetzes – BMVG, BGBl. I Nr. 100/2002, oder gleichartigen österreichischen Rechtsvorschriften erfüllt beziehen;
+- 16. Ruhegehälter, Pensionen und ähnliche Zuwendungen, die Ehegatten, Kinder oder Personen, mit denen der Erblasser in einer eheähnlichen Gemeinschaft gelebt hat,
+  - – auf Grund eines vom Erblasser mit seinem Dienstgeber geschlossenen Pensionsvertrages oder
+  - – auf Grund eines für die Pensionsansprüche geltenden Kollektivvertrages oder
+  - – auf Grund einer Pensionszusage des Dienstgebers oder von einer Pensionskasse des Betriebes des Dienstgebers oder
+  - – auf Grund einer betrieblichen Kollektivversicherung im Sinne des § 18f des Versicherungsaufsichtsgesetzes oder
+  - – von ausländischen Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes oder
+  - – auf Grund einer vom Erblasser abgeschlossenen Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988) einschließlich von Pensionszusatzversicherungen in Verbindung mit § 17 des Betrieblichen Mitarbeitervorsorgegesetzes – BMVG, BGBl. I Nr. 100/2002, oder gleichartigen österreichischen Rechtsvorschriften,
+beziehen;
 - 17. Erwerbe von Todes wegen
   - – von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der Steuerabgeltung gemäß § 97 Abs. 1 erster Satz sowie § 97 Abs. 2 erster bis dritter Satz des Einkommensteuergesetzes 1988 in der Fassung des Bundesgesetzes, BGBl. Nr. 12/1993, unterliegen, sowie von vergleichbaren Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Erblassers der besonderen Einkommensteuer gemäß § 37 Abs. 8 des Einkommensteuergesetzes 1988 unterliegen; dies gilt für Forderungswertpapiere nur dann, wenn sie bei der Begebung sowohl in rechtlicher als auch in tatsächlicher Hinsicht einem unbestimmten Personenkreis angeboten werden;
   - – von Ansprüchen gegenüber Einrichtungen im Sinne des § 108h des Einkommensteuergesetzes 1988;
@@ -418,7 +425,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 - b) wenn und insoweit ein Erwerb von Todes wegen herausgegeben werden mußte, eine Änderung der Steuer nicht mehr möglich ist und das herausgegebene Vermögen beim Empfänger einen Erwerb von Todes wegen darstellt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40062374","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 34","id":"NOR40062694","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
 
 **IV. TEIL.**
 **Übergangs- und Schlußbestimmungen.**
@@ -433,8 +440,16 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 - 8. §§ 8 Abs. 3 lit. b, 15 Abs. 1 Z 1 lit. c, 23a Abs. 1 bis 4 und 24 Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2001, sind auf Vorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2001 entsteht. §§ 8 Abs. 3 lit. b, 15 Abs. 1 Z 1 lit. c, 23a Abs. 1 bis 4 und 24, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 144/2001, sind auf Vorgänge anzuwenden, für die die Steuerschuld vor dem 1. Jänner 2002 entsteht.
 - 9. § 15 Abs. 1 Z 19 in der Fassung des BGBl. I Nr. 133/2002 tritt mit 1. Juli 2002 in Kraft.
 - 10. § 15 Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 ist auf alle Vorgänge anzuwenden, für die die Steuerschuld nach dem 31.Dezember 2002 entsteht.
+- 11. § 15 Abs. 1 Z 10 und Z 16, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005, sind auf Vorgänge anzuwenden, für die die Steuerschuld nach dem 22. September 2005 entsteht.
 (2) Artikel I des Bundesgesetzes vom 27. Mai 1952, BGBl. Nr. 108, bleibt unberührt.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40062696","since":"2005-02-16"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 8/2005, zu § 15, BGBl. Nr. 141/1955)**
+Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. Nr. L 235 vom 23. September 2003, S 10) in Österreichisches Recht umgesetzt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160555","since":"1985-12-21"} -->
