@@ -1732,7 +1732,7 @@ Fristen.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12094734","since":"1962-05-01"} -->
+<!-- {"label":"§ 173","id":"NOR12106587","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt, soweit nicht in den §§ 168 und 169 etwas anderes bestimmt wird, am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -1751,6 +1751,7 @@ Fristen.
 - 1. Der § 14b des Gerichtsorganisationsgesetzes 1945, StGBl. Nr. 47 in der Fassung des Bundesgesetzes vom 18. Juni 1946, BGBl. Nr. 99, zur Ergänzung des Gerichtsorganisationsgesetzes 1945.
 - 2. Der § 1 des Bundesgesetzes vom 13. Dezember 1960, BGBl. Nr. 306, zur Ergänzung des Gerichtsorganisationsgesetzes vom 27. November 1896, RGBl. Nr. 217.
 (4) Der § 116 der Dienstpragmatik, RGBl. Nr. 15/1914, ist für die Dauer seiner Geltung auf Richter sinngemäß anzuwenden.
+(5) § 65a, § 66 Abs. 2, § 67 Abs. 1, § 68d Abs. 2, § 75b samt Überschrift und § 76 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 treten mit 1. Jänner 1993 in Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12094735","since":"1962-05-01"} -->
