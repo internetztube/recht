@@ -21,6 +21,23 @@ language_status: "official"
 **Geltungsbereich**
 § 1. Dieses Bundesgesetz regelt die Kranken- und die Pensionsversicherung der im Inland in der gewerblichen Wirtschaft selbständig Erwerbstätigen, die Pensionsversicherung sonstiger im Inland freiberuflich selbständig Erwerbstätiger sowie die Krankenversicherung der Bezieher einer Pension (Übergangspension) aus der Pensionsversicherung nach diesem Bundesgesetz.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12098472","since":"1979-01-01"} -->
+
+**Ruhen der Pflichtversicherung in der Krankenversicherung**
+§ 5. (1) Die Pflichtversicherung ruht für Personen, solange sie
+- 1. nach dem Allgemeinen Sozialversicherungsgesetz
+  - a) in der Krankenversicherung pflichtversichert sind oder
+  - b) Anspruch auf Kranken- oder Wochengeld haben, auch wenn dieser Anspruch ruht, oder
+  - c) auf Rechnung eines Versicherungsträgers Anstaltspflege erhalten oder in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt untergebracht sind oder
+  - d) Anspruch auf Ersatz der Pflegegebühren gemäß § 131 oder § 150 des Allgemeinen Sozialversicherungsgesetzes einem Versicherungsträger gegenüber haben;
+- 2. nach dem Beamten- Kranken- und Unfallversicherungsgesetz in der Krankenversicherung pflichtversichert sind oder die Mitgliedschaft zu einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers besitzen;
+- 3. gemäß § 68 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, oder gemäß § 47 des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, als Empfänger einer Zusatzrente, einer Witwenbeihilfe oder einer Elternrente (§§ 35, 36, 44 und 45 des Kriegsopferversorgungsgesetzes 1957 bzw. §§ 33 Abs. 2, 35 Abs. 3 und 44 des Heeresversorgungsgesetzes) in der Krankenversicherung pflichtversichert sind.
+(2) Das Ruhen der Pflichtversicherung gemäß Abs. 1 tritt nur dann ein, wenn der Pflichtversicherte einen diesbezüglichen Antrag unter Beibringung eines Nachweises über die anderweitige Versicherungspflicht an den Versicherungsträger stellt. Eine Unterbrechung der im Abs. 1 Z. 1 bezeichneten Pflichtversicherung bzw. der ihr gleichgestellten Zeiten bis zu 14 Tagen berührt das Ruhen der Pflichtversicherung nicht.
+(3) Das Ruhen der Pflichtversicherung gemäß Abs. 1 beginnt mit dem dem Eingang des Antrages folgenden Monatsersten und endet mit dem Wegfall der für das Ruhen der Pflichtversicherung maßgebenden Voraussetzung. Sind die im Abs. 1 für das Ruhen der Pflichtversicherung vorgesehenen Voraussetzungen schon zum Zeitpunkt des Eintrittes der Pflichtversicherung nach diesem Bundesgesetz gegeben, so wirkt das Ruhen der Pflichtversicherung gemäß Abs. 1 ab Beginn der Pflichtversicherung, wenn der Antrag innerhalb von vier Wochen nach dem Tag der Verständigung über den Eintritt der Pflichtversicherung gestellt wird.
+(4) Für die Dauer des Ruhens der Pflichtversicherung gemäß Abs. 1 ruht auch eine allenfalls bestehende Familien- oder Zusatzversicherung.
+(5) An die Stelle des in den Abs. 2 und 3 bezeichneten Antrages tritt bei Personen, die als Zivildienstleistende im Sinne des Zivildienstgesetzes, BGBl. Nr. 187/1974, gemäß § 8 Abs. 1 Z. 4 lit. d des Allgemeinen Sozialversicherungsgesetzes in der Krankenversicherung pflichtversichert sind, der Beginn des Zivildienstes.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12098478","since":"1979-01-01"} -->
 
@@ -39,6 +56,19 @@ language_status: "official"
 - a) Krankenanstalten, Heil- und Kuranstalten, Erholungs- und Genesungsheime, sonstige Einrichtungen der Krankenbehandlung und
 - b) Einrichtungen zur Feststellung des Gesundheitszustandes
 zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen. Die Neuerrichtung von Ambulatorien oder deren Erweiterung ist nur zulässig, wenn der Bedarf von der zur Genehmigung berufenen Behörde festgestellt ist. Der Versicherungsträger ist überdies berechtigt, nach Maßgabe der jeweils hiefür geltenden Vorschriften Einrichtungen zur Erfüllung der in den §§ 157 bis 169 bezeichneten Aufgaben, ausgenommen Einrichtungen zur Durchführung von Maßnahmen gemäß § 19 Abs. 1 lit. a oder b des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1968, zu errichten, zu erwerben und zu betreiben oder sich an Einrichtungen zur Erfüllung der in den §§ 157 bis 169 bezeichneten Aufgaben zu beteiligen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12098483","since":"1979-01-01"} -->
+
+**Zugehörigkeit zum Hauptverband der österreichischen Sozialversicherungsträger**
+§ 16. Die Sozialversicherungsanstalt der gewerblichen Wirtschaft gehört dem Hauptverband der österreichischen Sozialversicherungsträger an.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12098484","since":"1979-01-01"} -->
+
+**Rechtliche Stellung des Versicherungsträgers**
+§ 17. (1) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist eine Körperschaft des öffentlichen Rechtes und hat Rechtspersönlichkeit. Sie ist berechtigt, das Wappen der Republik Österreich in Siegeln, Drucksorten und Aufschriften zu führen.
+(2) Der allgemeine Gerichtsstand des Versicherungsträgers ist das sachlich und örtlich zuständige Gericht seines Sitzes.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12098486","since":"1979-01-01"} -->
@@ -112,6 +142,16 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen**
 § 69. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tag der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
+## § 74
+<!-- {"label":"§ 74","id":"NOR12098551","since":"1979-01-01"} -->
+
+**Hilflosenzuschuß**
+§ 74. (1) Beziehern einer Pension, die derart hilflos sind, daß sie ständig der Wartung und Hilfe bedürfen, gebührt zu der Pension ein Hilflosenzuschuß. Zu einer Waisenpension wird Hilflosenzuschuß frühestens ab dem Zeitpunkt gewährt, in dem die Waise das 14. Lebensjahr vollendet hat.
+(2) Der Hilflosenzuschuß gebührt im halben Ausmaß der Pension, jedoch mindestens 1608 S und höchstens 2207 S monatlich; an die Stelle des Betrages von 1608 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag. An die Stelle des Betrages von 2207 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem um 0,5 erhöhten halben Anpassungsfaktor (§ 47) vervielfachte Betrag. Bei der Bemessung des Hilflosenzuschusses bleiben Kinderzuschüsse außer Betracht.
+(3) Der Hilflosenzuschuß ruht während der Pflege in einer Krankenanstalt, Heilanstalt oder Siechenanstalt ab dem Beginn der fünften Woche dieser Pflege, wenn ein Träger der Sozialversicherung die Kosten der Pflege trägt.
+(4) Treffen mehrere Pensionsansprüche aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz oder treffen Pensionsansprüche aus einer dieser Pensionsversicherungen mit einem Rentenanspruch aus der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz zusammen, wobei in beiden in Betracht kommenden Versicherungszweigen die Voraussetzungen für den Hilflosenzuschuß erfüllt sein müssen, so ist der Hilflosenzuschuß von der Summe dieser Pensions(Renten)ansprüche unter Bedachtnahme auf die im Abs. 2 genannten Mindest- und Höchstbeträge zu ermitteln. Ist aber die halbe Vollrente aus der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz höher als der im Abs. 2 genannte Höchstbetrag, gebührt der Hilflosenzuschuß in der Höhe der halben Vollrente.
+(5) In den Fällen des Abs. 4 erster Satz ist der Hilflosenzuschuß von dem Versicherungsträger festzustellen und flüssigzumachen, demgegenüber der höhere oder höchste Pensions(Renten)anspruch besteht. Erhöht sich jedoch nach Aufnahme der laufenden Zahlung des Hilflosenzuschusses der vom anderen Pensionsversicherungsträger flüssiggemachte Pensionsanspruch und wird dadurch zur höheren Leistung bzw. fällt eine höhere Pension neu an, tritt hinsichtlich der Zuständigkeit für die Feststellung bzw. Flüssigmachung des Hilflosenzuschusses keine Änderung ein. In den Fällen des Abs. 4 zweiter Satz ist der Hilflosenzuschuß vom Träger der Unfallversicherung festzustellen und flüssigzumachen.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12098558","since":"1979-01-01"} -->
 
@@ -138,6 +178,39 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Als Jugendliche im Sinne des Abs. 1 gelten Personen nach Vollendung des 15. Lebensjahres, soweit sie aber das 15. Lebensjahr vor Beendigung der allgemeinen Schulpflicht vollendet haben, nach dem Ablauf des letzten Schuljahres, alle diese, solange sie das 19. Lebensjahr noch nicht vollendet haben.
 (3) Der Versicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 103 zu ersetzen.
 (4) Der Bund ersetzt dem Versicherungsträger 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes gemäß Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der vom Versicherungsträger vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR12098590","since":"1979-01-01"} -->
+
+**Taggeld**
+§ 108. (1) Solange das Krankengeld gemäß § 107 Abs. 1 Z. 2 ruht, gebührt an Stelle des Krankengeldes ein Taggeld. Das Taggeld ist mindestens in der Höhe des sich gemäß § 106 ergebenden Krankengeldes zu gewähren. Durch die Satzung kann das Taggeld erhöht werden. Es darf höchstens in der doppelten Höhe des Krankengeldes gewährt werden.
+(2) Der Zeitraum, für den Taggeld gemäß Abs. 1 gewährt wird, ist auf die Höchstdauer des Krankengeldanspruches anzurechnen.
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR12098591","since":"1979-01-01"} -->
+
+**Wochengeld**
+§ 109. (1) Das Wochengeld ist für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung zu gewähren. Mütter nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Falle bis zu dem Zeitpunkt, in dem unter Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde.
+(2) Der Anspruch auf Wochengeld muß spätestens bis zum Ablauf der dreizehnten Woche nach der Entbindung bei sonstigem Verfall geltend gemacht werden.
+(3) Das Wochengeld ist in der Höhe des sich gemäß § 106 ergebenden Krankengeldes zu gewähren.
+
+## § 110
+<!-- {"label":"§ 110","id":"NOR12098592","since":"1979-01-01"} -->
+
+**Zusammentreffen von Ansprüchen auf Wochengeld und Krankengeld bzw. Taggeld**
+§ 110. Treffen Ansprüche auf Wochengeld und Krankengeld bzw. Taggeld zusammen, so gebührt nur das Wochengeld. Die Dauer des Wochengeldbezuges ist auf die Höchstdauer des Krankengeldanspruches nicht anzurechnen. Ist ein Anspruch auf Wochengeld gemäß § 105 Abs. 2 noch nicht gegeben, so ruht für die Zeiten gemäß § 109 Abs. 1 auch der Anspruch auf Krankengeld bzw. Taggeld, wenn die die Arbeitsunfähigkeit herbeiführende Erkrankung mit der Schwangerschaft oder der Entbindung in ursächlichem Zusammenhang steht.
+
+## § 137
+<!-- {"label":"§ 137","id":"NOR12098632","since":"1979-01-01"} -->
+
+**Witwerpension**
+§ 137. (1) Witwerpension gebührt dem Ehegatten nach dem Tode seiner versicherten Ehegattin, wenn diese seinen Lebensunterhalt überwiegend bestritten hat und er im Zeitpunkt ihres Todes dauernd erwerbsunfähig (§ 133) und bedürftig ist, solange die beiden letzten Voraussetzungen zutreffen.
+(2) Witwerpension gebührt auch dem Mann, dessen Ehe mit der Versicherten geschieden worden ist, wenn
+- a) das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 Ehegesetz enthält,
+- b) die Ehe mindestens fünfzehn Jahre gedauert hat,
+- c) der Mann im Zeitpunkt der Einbringung der Klage der Frau auf Ehescheidung das 40. Lebensjahr vollendet hat oder seit diesem Zeitpunkt erwerbsunfähig ist und
+- d) der Mann im Zeitpunkt des Todes der Frau erwerbsunfähig und bedürftig ist und die Frau zu diesem Zeitpunkt seinen Lebensunterhalt bestritten hat.
+Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftigkeit.
 
 ## § 138
 <!-- {"label":"§ 138","id":"NOR12098633","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
