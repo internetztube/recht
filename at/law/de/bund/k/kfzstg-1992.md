@@ -30,7 +30,7 @@ Gegenstand der Steuer
 (2) Anhänger mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen gelten als Kraftfahrzeuge im Sinne dieses Gesetzes. Für Anhänger, deren Anzahl die der ziehenden steuerpflichtigen Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 Tonnen desselben Steuerschuldners übersteigt und die, bezogen auf die gesamte Anzahl der Anhänger des Steuerschuldners, die niedrigere Bemessungsgrundlage aufweisen, ist die Steuer nicht zu erheben. Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen werden, sind aus dieser Berechnung auszuscheiden; für sie ist die Steuer für den Kalendermonat, in dem die Verwendung erfolgt, zu erheben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12053088","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
+<!-- {"label":"§ 2","id":"NOR12054248","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 Steuerbefreiungen
 § 2. (1) Von der Steuer sind befreit:
@@ -43,7 +43,7 @@ Steuerbefreiungen
 - 7. Zugmaschinen und Motorkarren, die ausschließlich oder vorwiegend in land- und forstwirtschaftlichen Betrieben verwendet werden und ausschließlich von jenen gezogene Anhänger;
 - 8. kraftfahrrechtlich als selbstfahrende Arbeitsmaschine und als Anhänger-Arbeitsmaschine genehmigte Fahrzeuge;
 - 9. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
-- 10. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der Behörde, die den Zulassungsschein ausgestellt hat, für einen Zeitraum von mindestens sechs Monaten hinterlegt werden;
+- 10. Kraftfahrzeuge, für die der Zulassungsschein und die Kennzeichentafeln bei der Behörde, die den Zulassungsschein ausgestellt hat, hinterlegt werden, ab dem der Hinterlegung folgenden Tag bis zum Tag, der der Wiederausfolgung vorangeht;
 - 11. Kraftfahrzeuge von Personen, denen eine Steuerbefreiung auf Grund von Staatsverträgen, Gegenseitigkeitserklärungen oder sonst nach den Grundsätzen des zwischenstaatlichen Steuerrechtes zukommt oder auf Grund tatsächlich gewährter Gegenseitigkeit zuerkannt wird;
 - 12. Kraftfahrzeuge, die für Körperbehinderte zugelassen sind und von diesen infolge körperlicher Schädigung zur persönlichen Fortbewegung verwendet werden müssen, unter folgenden Voraussetzungen:
   - a) Überreichung einer Abgabenerklärung an das Finanzamt. Bei Erfüllung aller Voraussetzungen entsteht der Anspruch auf Steuerfreiheit mit der Überreichung der Abgabenerklärung; dies gilt auch, wenn der Nachweis über die Körperbehinderung erst nachträglich beigebracht wird;
@@ -160,11 +160,12 @@ mindestens 600 S, höchstens 3 040 S, bei Anhängern höchstens 2 400 S. Die fü
 (4) Eine gemäß § 2 Abs. 2 Kraftfahrzeugsteuergesetz 1952 zuerkannte Steuerbefreiung gilt hinsichtlich des in der darüber ausgestellten Bescheinigung angeführten Kraftfahrzeuges mit Wirksamkeit ab 1. Mai 1993 auch als Befreiung gemäß § 2 Abs. 1 Z 12, wenn die Bescheinigung dem Finanzamt überreicht wird.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12053092","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
+<!-- {"label":"§ 11","id":"NOR12054249","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 Inkrafttreten und Vollziehung
 § 11. (1) 1. Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
-2. Die §§ 1 Abs. 2; 2 Abs. 1 Z 7, 8 und 13; 2 Abs. 3; 5 Abs. 1 Z 3; 5 Abs. 2; 6 Abs. 5 und 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 629/1994 sind für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 31. Dezember 1994 anzuwenden.
+- 2. Die §§ 1 Abs. 2; 2 Abs. 1 Z 7, 8 und 13; 2 Abs. 3; 5 Abs. 1 Z 3; 5 Abs. 2; 6 Abs. 5 und 7 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 629/1994 sind für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 31. Dezember 1994 anzuwenden.
+- 3. § 2 Abs. 1 Z 10 in der Fassung des Bundesgesetzes BGBl. Nr. 21/1995 ist auf die Besteuerung von Kraftfahrzeugen anzuwenden, für die der Zulassungsschein und die Kennzeichentafeln am 1. Jänner 1995 hinterlegt sind oder nach dem 1. Jänner 1995 hinterlegt werden.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 8 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## Art. 18
