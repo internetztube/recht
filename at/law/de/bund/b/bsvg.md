@@ -24,8 +24,15 @@ language_status: "official"
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR40060094","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
+**Umfang des Leistungsrechtes der Pensionsversicherung**
+§ 1a. (1) Auf Personen, die erstmals nach dem 31. Dezember 2004 in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz pflichtversichert sind, ist Abschnitt III des Zweiten Teiles nur so weit anzuwenden, als das Allgemeine Pensionsgesetz (APG), BGBl. I Nr. 142/2004, nichts anderes bestimmt.
+(2) Auf Personen, die nach dem 31. Dezember 1954 geboren sind und bis zum Ablauf des 31. Dezember 2004 mindestens einen Versicherungsmonat nach diesem oder einem anderen Bundesgesetz erworben haben, sind die Bestimmungen des Abschnittes III des Zweiten Teiles und des Abschnittes II des Fünften Teiles nur so weit anzuwenden, als das APG nichts anderes bestimmt.
+
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR40060095","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
 **Sprachliche Gleichbehandlung**
-§ 1a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 1b. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40022042","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -121,6 +128,13 @@ genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 - 6. bei den im § 4 Z 3 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
 (2) Wurde ein Antrag auf Zuerkennung einer Pension (Übergangspension) gestellt, deren Bezug die Krankenversicherung nach § 4 Z. 1 begründet, und liegt kein Ausnahmegrund vor, so hat der Versicherungsträger zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist dem Pensionswerber zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
 (3) Die Pflichtversicherung in der Pensionsversicherung beginnt mit dem Ersten eines Kalendermonates, wenn die Voraussetzungen für die Pflichtversicherung bis einschließlich zum 15. dieses Monates eintreten, sonst mit dem folgenden Monatsersten. Das gleiche gilt entsprechend für den Wegfall eines Ausnahmegrundes gemäß § 5.
+(3a) Abweichend von Abs. 3 beginnt die Pensionsversicherung nach § 4a
+- 1. bei den im § 4a Z 1 genannten Personen mit dem Tag, an dem der Präsenz- oder Ausbildungsdienst angetreten wird;
+- 2. bei den im § 4a Z 2 genannten Personen mit dem Tag, an dem der Zivildienst oder Auslandsdienst angetreten wird;
+- 3. bei den im § 4a Z 3 genannten Personen mit dem Tag, ab dem Übergangsgeld bezogen wird;
+- 4. bei den im § 4a Z 4 genannten Personen
+  - – mit dem der Geburt des Kindes folgenden Kalendermonat,
+  - – mit dem Kalendermonat, in dem die Annahme an Kindes Statt oder die Übernahme der unentgeltlichen Pflege erfolgt.
 (4) Die Pflichtversicherung in der Unfallversicherung beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit.
 
 ## § 7
@@ -135,6 +149,7 @@ genannten Personen nur, wenn sie das 15. Lebensjahr vollendet haben.
 - 5. bei den im § 4 Z 3 genannten Pflichtversicherten mit Ablauf des Kalendermonates, für den letztmalig Kinderbetreuungsgeld ausgezahlt wird.
 (2) Die vorläufige Krankenversicherung (§ 6 Abs. 2) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
 (3) Die Pflichtversicherung in der Pensionsversicherung endet mit dem Ersten eines Kalendermonates, wenn die Voraussetzungen für die Pflichtversicherung bis einschließlich 15. dieses Monates wegfallen, sonst mit dem folgenden Monatsersten. Das gleiche gilt entsprechend für den Eintritt eines Ausnahmegrundes gemäß § 5.
+(3a) Abweichend von Abs. 3 endet die Pensionsversicherung der im § 6 Abs. 3a genannten Personen mit dem Wegfall des für die Versicherung maßgeblichen Tatbestandes, wobei die Pensionsversicherung nach § 4a Z 2 jedenfalls nach 14 Monaten des Auslandsdienstes endet und sich das Ende der Pensionsversicherung nach § 4a Z 4 nach den Bestimmungen des § 107a Abs. 3 richtet.
 (4) Die Pflichtversicherung in der Unfallversicherung endet mit dem Ende der die Pflichtversicherung begründenden Tätigkeit.
 
 ## § 8
@@ -193,6 +208,14 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 § 10. (1) Personen, die in der Pensionsversicherung nach diesem Bundesgesetz pflicht- oder weiterversichert sind, können sich höherversichern. Werden die Voraussetzungen für die Höherversicherung in mehreren Pensionsversicherungen nach diesem oder einem anderen Bundesgesetz erfüllt, ist die Höherversicherung während eines Kalenderjahres nur in einer Pensionsversicherung zulässig, wobei es dem Versicherten freisteht, für welche der in Betracht kommenden Pensionsversicherungen er sich entscheidet.
 (2) Die Höherversicherung wird durch die Zahlung des Beitrages für die Höherversicherung bewirkt.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40060099","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Nachträgliche Selbstversicherung in der Pensionsversicherung für Zeiten des Besuches einer Bildungseinrichtung**
+§ 10a. (1) Personen, die eine in § 107 Abs. 7 genannte Bildungseinrichtung besucht haben, können sich nachträglich bei einem Versicherungsträger, bei dem mindestens ein Versicherungsmonat erworben wurde, für alle oder einzelne Monate des Besuches der Bildungseinrichtung auf Antrag in der Pensionsversicherung selbstversichern.
+(2) Der Antrag auf Selbstversicherung kann bis zum Stichtag (§ 104 Abs. 2) gestellt werden. Wird die Berechtigung zur Selbstversicherung erst nach dem Stichtag in einem vor dem Stichtag eingeleiteten Verfahren festgestellt, so können die Beiträge zur Selbstversicherung auch nach dem Stichtag wirksam entrichtet werden.
+(3) Die Dauer der Selbstversicherung darf die in § 107 Abs. 7 jeweils angegebenen Höchstgrenzen für die Berücksichtigung als Ersatzzeiten nicht überschreiten.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40006021","since":"1979-01-01"} -->
 
@@ -211,7 +234,7 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 
 **3. Unterabschnitt**
 **Formalversicherung**
-§ 12. (1) Hat der Versicherungsträger bei einer nicht der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz unterliegenden Person auf Grund der bei ihm vorbehaltlos erstatteten, nicht vorsätzlich unrichtigen Anmeldung den Bestand der Pflichtversicherung als gegeben angesehen und für den vermeintlich Pflichtversicherten die Beiträge für zwei aufeinanderfolgende Vorschreibezeiträume (§ 33 Abs. 1) unbeanstandet angenommen, so besteht ab dem Kalendermonat, für den erstmals Beiträge entrichtet worden sind, eine Formalversicherung. In der Pensionsversicherung bleibt die Geltung der Ausnahmegründe gemäß § 5 unberührt.
+§ 12. (1) Hat der Versicherungsträger bei einer nicht der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz unterliegenden Person auf Grund der bei ihm vorbehaltlos erstatteten, nicht vorsätzlich unrichtigen Anmeldung den Bestand der Pflichtversicherung als gegeben angesehen und für den vermeintlich Pflichtversicherten die Beiträge für zwei aufeinanderfolgende Vorschreibezeiträume (§ 33 Abs. 1) unbeanstandet angenommen, so besteht ab dem Kalendermonat, für den erstmals Beiträge entrichtet worden sind, eine Formalversicherung. Dies gilt nicht für Fälle einer vermeintlichen Teilversicherung in der Pensionsversicherung nach § 4a. In der Pensionsversicherung bleibt die Geltung der Ausnahmegründe gemäß § 5 unberührt.
 (2) Die Formalversicherung gemäß Abs. 1 endet
 - 1. in der Krankenversicherung und Unfallversicherung mit dem Tag der Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung;
 - 2. in der Pensionsversicherung mit dem auf die Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung folgenden Monatsletzten, spätestens jedoch mit dem Tag vor dem Stichtag (§ 104 Abs. 2).
@@ -258,6 +281,11 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Die Meldepflichtigen haben während des Bestandes der Pflichtversicherung – ungeachtet einer Beitragsgrundlagenoption – jede für diese Versicherung bedeutsame Änderung innerhalb der im Abs. 1 festgesetzten Frist dem Versicherungsträger zu melden.
 (3) Die Meldepflichtigen können die Erfüllung der ihnen gemäß den Abs. 1 und 2 obliegenden Pflichten auf Bevollmächtigte übertragen. Name und Anschrift dieser Bevollmächtigten sind unter deren Mitfertigung dem Versicherungsträger bekanntzugeben.
 (4) Die Meldepflichten für die im § 2 Abs. 6 genannten Pflichtversicherten obliegen dem Träger der Einrichtung, in der die Ausbildung erfolgt.
+(5) Die Meldepflichten obliegen
+- 1. für die nach § 4a Z 1 pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden dem Bundesministerium für Landesverteidigung;
+- 2. für die nach § 4a Z 2 pflichtversicherten Zivil- oder Auslandsdienstleistenden dem Bundesministerium für Inneres;
+- 3. für die nach § 4a Z 3 pflichtversicherten BezieherInnen von Übergangsgeld dem Unfall- oder Pensionsversicherungsträger;
+- 4. für die nach § 4a Z 4 pflichtversicherten Erziehenden dem Krankenversicherungsträger.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40006027","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
@@ -457,6 +485,15 @@ Anm. 4: für 2005: 1 121,64 €)
 § 24d. (1) Die in der Krankenversicherung pflichtversicherten Erwerbstätigen und Pensionisten sowie die Bezieher von Übergangsgeld nach § 156 und freiwillig Versicherte haben einen Ergänzungsbeitrag im Ausmaß von 0,1% der Beitragsgrundlage zur Finanzierung unfallbedingter Leistungen der Krankenversicherung zu entrichten.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Ergänzungsbeitrag nach Abs. 1 anzuwenden.
 
+## § 24e
+<!-- {"label":"§ 24e","id":"NOR40060105","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Beitrag für Teilversicherte in der Pensionsversicherung**
+§ 24e. Die Beiträge für Teilversicherte nach § 4a sind mit 22,8% der Beitragsgrundlage (§ 23a) zu bemessen. Diese Beiträge sind zu tragen
+- 1. für Teilversicherte nach § 4a Z 1 lit. a sowie Z 2 und 3 vom Bund;
+- 1a. für Teilversicherte nach § 4a Z 1 lit. b aus Mitteln des Bundesministeriums für Landesverteidigung;
+- 2. für Teilversicherte nach § 4a Z 4 zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40006038","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
@@ -537,15 +574,9 @@ gemäß BGBl. II Nr. 289/2008 für 2009: 14,85 €)
 <!-- {"label":"§ 31","id":"NOR40060107","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Bundesbeitrag**
-§ 31. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 101/2000)
-(2) In der Pensionsversicherung nach diesem Bundesgesetz leistet der Bund für jedes Geschäftsjahr einen Betrag in der Höhe der für dieses Jahr fällig gewordenen Beiträge gemäß § 24 Abs. 2. Hiefür ist vor allem das Aufkommen an Abgabe von land- und forstwirtschaftlichen Betrieben nach dem Bundesgesetz, BGBl. Nr. 166/1960, zu verwenden.
-(3) Über den Betrag gemäß Abs. 2 hinaus leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind
-- 1. ab 1. Jänner 1996 bei den Aufwendungen die Ausgleichszulagen sowie der Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger, bei den Erträgen der Bundesbeitrag gemäß Abs. 3 und die Ersätze für Ausgleichszulagen sowie der Beitrag gemäß § 31e,
-- 2. ab 1. Jänner 1998 bei den Aufwendungen die Ausgleichszulagen, der Wertausgleich und die Leistungen für Kriegsgefangene nach dem Kriegsgefangenenentschädigungsgesetz, BGBl. I Nr. 142/2000, und bei den Erträgen der Bundesbeitrag nach Abs. 3 sowie die Ersätze für Ausgleichszulagen, für den Wertausgleich und für die Leistungen für Kriegsgefangene nach dem Kriegsgefangenenentschädigungsgesetz
-außer Betracht zu lassen.
-(4) Der Bund leistet zur Unfallversicherung für jedes Geschäftsjahr einen Beitrag in der Höhe eines Drittels der für dieses Jahr fällig gewordenen Beiträge gemäß § 30 Abs. 1 und 6 sowie in der Höhe eines Drittels der in diesem Geschäftsjahr eingezahlten Beiträge gemäß § 30 Abs. 3.
-(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 22/1994)
-(6) Der dem Versicherungsträger gemäß Abs. 2, 3 und 4 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
+§ 31. (1) In der Pensionsversicherung nach diesem Bundesgesetz leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind bei den Aufwendungen die Ausgleichszulagen und die Leistungen für Kriegsgefangene nach dem Kriegsgefangenenentschädigungsgesetz, BGBl. I Nr. 142/2000, und bei den Erträgen der Bundesbeitrag sowie die Ersätze für Ausgleichszulagen und für die Leistungen für Kriegsgefangene nach dem Kriegsgefangenenentschädigungsgesetz außer Betracht zu lassen.
+(2) Der Bund leistet zur Unfallversicherung für jedes Geschäftsjahr einen Beitrag in der Höhe eines Drittels der für dieses Jahr fällig gewordenen Beiträge nach § 30 Abs. 1 und 6 sowie in der Höhe eines Drittels der in diesem Geschäftsjahr gezahlten Beiträge nach § 30 Abs. 3.
+(3) Der dem Versicherungsträger nach Abs. 1 und 2 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
 ## § 31e
 <!-- {"label":"§ 31e","id":"NOR40006046","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -736,8 +767,8 @@ nicht übersteigen.
 
 **ABSCHNITT VII**
 **Pensionsanpassung und Anpassung der Renten aus der Unfallversicherung**
-**Aufwertungszahl, Aufwertungsfaktoren, Beitragsbelastungsfaktor, Anpassungsrichtwert, Anpassungsfaktor und Wertausgleich**
-§ 45. Die nach den Vorschriften des Abschnittes VIa des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes ermittelte und kundgemachte Aufwertungszahl, die Aufwertungsfaktoren, der Beitragsbelastungsfaktor und der Anpassungsrichtwert gelten auch für die Pensionsversicherung nach diesem Bundesgesetz; Der durch Verordnung des Bundesministers für soziale Sicherheit und Generationen für den Bereich des Allgemeinen Sozialversicherungsgesetzes jeweils festgesetzte Anpassungsfaktor und Wertausgleich (§ 108 Abs. 5 ASVG) gelten auch für den Bereich dieses Bundesgesetzes. Für die Anpassung der Renten aus der Unfallversicherung gilt § 108g ASVG sinngemäß.
+**Aufwertungszahl, Aufwertungsfaktoren, Anpassungsrichtwert, Anpassungsfaktor**
+§ 45. Die nach den Vorschriften des Abschnittes VIa des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes ermittelte und kundgemachte Aufwertungszahl und die Aufwertungsfaktoren gelten auch für die Pensionsversicherung nach diesem Bundesgesetz; Der durch Verordnung des Bundesministers für soziale Sicherheit und Generationen für den Bereich des Allgemeinen Sozialversicherungsgesetzes jeweils festgesetzte Anpassungsfaktor (§ 108 Abs. 5 ASVG) gelten auch für den Bereich dieses Bundesgesetzes. Für die Anpassung der Renten aus der Unfallversicherung gilt § 108g ASVG sinngemäß.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40043373","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -1464,8 +1495,8 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40060110","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-**Ersatzzeiten**
-§ 107. (1) Als Ersatzzeiten gelten, soweit sie nicht als Beitragszeiten anzusehen sind:
+**Ersatzzeiten vor dem 1. Jänner 2005**
+§ 107. (1) Als Ersatzzeiten vor dem 1. Jänner 2005 gelten, soweit sie nicht als Beitragszeiten anzusehen sind:
 - 1. nach Vollendung des 15. Lebensjahres im Gebiet der Republik Österreich zurückgelegte Zeiten einer selbständigen Erwerbstätigkeit oder Beschäftigung, die bei früherem Wirksamkeitsbeginn der Bestimmungen dieses Bundesgesetzes über die Versicherungspflicht in der Pensionsversicherung die Pflichtversicherung nach diesem Bundesgesetz begründet hätte, bei Pflichtversicherten gemäß § 2 Abs. 1 Z. 1 nur, wenn der Versicherte seinen Lebensunterhalt überwiegend aus dem Ertrag der die Pflichtversicherung begründenden Erwerbstätigkeit bestritten hat; diese Zeiten zählen für die Erfüllung der Wartezeit – unbeschadet der Bestimmungen des Abs. 3 – mit der vollen zurückgelegten Dauer; für die Bemessung der Leistungen gelten in jedem vollen Kalenderjahr der Ausübung einer derartigen Erwerbstätigkeit bzw. Beschäftigung
 bei Versicherten der Geburtsjahrgänge bis 1905 8 Monate,
 bei Versicherten der Geburtsjahrgänge 1906 bis 1916 7 Monate,
@@ -1492,7 +1523,7 @@ Die Zeiten gemäß Abs. 1 Z. 2 gelten als Ersatzzeiten, sofern ihnen eine Beitra
 - b) daß sie als Volksdeutsche im Sinne der lit. a anzusehen sind, ferner daß ihnen die Einreise nach Österreich bis zum 11. Juli 1953 bewilligt wurde und daß sie nachweislich ohne ihr Verschulden nicht in das Gebiet der Republik Österreich einreisen konnten;
 - c) daß sie als österreichische Staatsangehörige bis zum 11. Juli 1953 nachweislich ohne ihr Verschulden ihren Wohnsitz nicht in das Gebiet der Republik Österreich verlegen konnten;
 - d) daß sie als österreichische Staatsangehörige oder als Volksdeutsche im Sinne der lit. a nach dem 11. Juli 1953 aus der Kriegsgefangenschaft oder Zivilinternierung in die Republik Österreich entlassen wurden.
-(7) Als Ersatzzeiten gelten ferner die Zeiten, in denen nach Vollendung des 15. Lebensjahres eine inländische öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete mittlere Schule mit mindestens zweijährigem Bildungsgang, eine höhere Schule (das Lycée Francais in Wien), Akademie oder verwandte Lehranstalt oder eine inländische Hochschule bzw. Kunstakademie oder Kunsthochschule in dem für die betreffende Schul(Studien)art vorgeschriebenen normalen Ausbildungs(Studien)gang besucht wurde, oder eine Ausbildung am Lehrinstitut für Dentisten in Wien oder nach dem Hochschulstudium eine vorgeschriebene Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf erfolgt ist; hiebei werden höchstens ein Jahr des Besuches des Lehrinstitutes für Dentisten in Wien, höchstens zwei Jahre des Besuches einer mittleren Schule, höchstens drei Jahre des Besuches einer höheren Schule (des Lycée Francais in Wien), Akademie oder verwandten Lehranstalt, höchstens zwölf Semester des Besuches einer Hochschule, einer Kunstakademie oder Kunsthochschule und höchstens sechs Jahre der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf berücksichtigt, und zwar jedes volle Schuljahr, angefangen von demjenigen, das im Kalenderjahr der Vollendung des 15. Lebensjahres begonnen hat, mit zwölf Monaten, jedes Studiensemester mit sechs Monaten und die Ausbildungszeit, zurückgerechnet vom letzten Ausbildungsmonat. Für die Zeit vor dem 16. Oktober 1918 ist dem Besuch einer inländischen Schule der Besuch einer gleichartigen, im Gebiet der ehemaligen österreichisch-ungarischen Monarchie gelegenen Schule gleichzuhalten.
+(7) Als Ersatzzeiten vor dem 1. Jänner 2005 gelten ferner die Zeiten, in denen nach Vollendung des 15. Lebensjahres eine inländische öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete mittlere Schule mit mindestens zweijährigem Bildungsgang, eine höhere Schule (das Lycée Francais in Wien), Akademie oder verwandte Lehranstalt oder eine inländische Hochschule bzw. Kunstakademie oder Kunsthochschule in dem für die betreffende Schul(Studien)art vorgeschriebenen normalen Ausbildungs(Studien)gang besucht wurde, oder eine Ausbildung am Lehrinstitut für Dentisten in Wien oder nach dem Hochschulstudium eine vorgeschriebene Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf erfolgt ist; hiebei werden höchstens ein Jahr des Besuches des Lehrinstitutes für Dentisten in Wien, höchstens zwei Jahre des Besuches einer mittleren Schule, höchstens drei Jahre des Besuches einer höheren Schule (des Lycée Francais in Wien), Akademie oder verwandten Lehranstalt, höchstens zwölf Semester des Besuches einer Hochschule, einer Kunstakademie oder Kunsthochschule und höchstens sechs Jahre der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf berücksichtigt, und zwar jedes volle Schuljahr, angefangen von demjenigen, das im Kalenderjahr der Vollendung des 15. Lebensjahres begonnen hat, mit zwölf Monaten, jedes Studiensemester mit sechs Monaten und die Ausbildungszeit, zurückgerechnet vom letzten Ausbildungsmonat. Für die Zeit vor dem 16. Oktober 1918 ist dem Besuch einer inländischen Schule der Besuch einer gleichartigen, im Gebiet der ehemaligen österreichisch-ungarischen Monarchie gelegenen Schule gleichzuhalten.
 (8) Die in Abs. 7 angeführten Zeiten sind nicht zu berücksichtigen:
 - 1. für die Anspruchsvoraussetzungen und für die Bemessung der Leistungen aus den Versicherungsfällen des Alters und der Erwerbsunfähigkeit;
 - 2. für die Bemessung der Leistungen aus dem Versicherungsfall des Todes.
@@ -1509,8 +1540,8 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 ## § 107a
 <!-- {"label":"§ 107a","id":"NOR40060111","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-**Ersatzzeiten für Zeiten der Kindererziehung nach dem 31. Dezember 1955**
-§ 107a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 gelten unter der Voraussetzung, daß eine Beitragszeit nach diesem Bundesgesetz vorangeht oder nachfolgt, überdies bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes.
+**Ersatzzeiten für Zeiten der Kindererziehung aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005**
+§ 107a. (1) Als Ersatzzeiten aus der Zeit nach dem 31. Dezember 1955 und vor dem 1. Jänner 2005 gelten unter der Voraussetzung, daß eine Beitragszeit nach diesem Bundesgesetz vorangeht oder nachfolgt, überdies bei einer (einem) Versicherten, die (der) ihr (sein) Kind (Abs. 2) tatsächlich und überwiegend erzogen hat, die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten, gezählt ab der Geburt des Kindes. Im Fall einer Mehrlingsgeburt verlängert sich diese Frist auf 60 Kalendermonate.
 (2) Als Kind im Sinne des Abs. 1 gelten:
 - 1. die ehelichen und die legitimierten Kinder des (der) Versicherten;
 - 2. die unehelichen Kinder einer weiblichen Versicherten;
@@ -1518,7 +1549,7 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 - 4. die Stiefkinder;
 - 5. die Wahlkinder;
 - 6. die Pflegekinder, sofern die Übernahme der unentgeltlichen Pflege nach dem 31. Dezember 1987 erfolgte.
-(3) Liegt die Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes) eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist, so erstreckt sich diese nur bis zu dieser neuerlichen Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes); endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist, sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen. Der Erziehung des Kindes im Inland steht eine solche in einem Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR) gleich, wenn für dieses Kind Anspruch auf eine Geldleistung aus dem Versicherungsfall der Mutterschaft nach diesem oder einem anderen Bundesgesetz bzw. auf Betriebshilfe nach dem Betriebshilfegesetz besteht bzw. bestanden hat und die Zeit der Kindererziehung nach dem Inkrafttreten dieses Abkommens liegt.
+(3) Liegt die Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes) eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist (60-Kalendermonate-Frist), so erstreckt sich diese nur bis zu dieser neuerlichen Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes); endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist (60-Kalendermonate-Frist), sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen.
 (4) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für die Person, die das Kind tatsächlich und überwiegend erzogen hat. Für die Zuordnung zum jeweiligen Elternteil gelten die Abs. 5, 6 und 7.
 (5) Für den Elternteil,
 - 1. der im maßgeblichen Zeitraum Kinderbetreuungsgeld, Karenzgeld, Sondernotstandshilfe oder eine Leistung nach dem Betriebshilfegesetz bezogen hat, oder
@@ -1586,8 +1617,8 @@ die Zeit dieser Erziehung im Inland im Ausmaß von höchstens 48 Kalendermonaten
 **Versicherungsmonat**
 § 110. Zur Feststellung der Leistungen aus der Pensionsversicherung und der Überweisungsbeträge nach den §§ 164 und 167 gilt folgendes:
 - 1. Für alle Versicherungszeiten mit Ausnahme von Ersatzzeiten gemäß § 107 Abs. 7, für die kein Beitrag gemäß § 107 Abs. 9 und 10 entrichtet wurde, sowie mit Ausnahme von Zeiten der Kindererziehung gemäß § 107a oder § 107b: Versicherungsmonat ist jeder Kalendermonat einer Beitrags- oder Ersatzzeit im Sinne der §§ 106, 107 und 108. Solche Versicherungszeiten, die sich zeitlich decken, sind nur einfach zu zählen, wobei folgende Reihenfolge gilt:
-Beitragszeit der Pflichtversicherung,
-Ersatzzeit,
+Beitragszeit der Pflichtversicherung auf Grund einer Erwerbstätigkeit,
+Ersatzzeit und Zeit der Pflichtversicherung nach § 4a,
 Beitragszeit der freiwilligen Versicherung.
 - 2. Für Versicherungszeiten gemäß § 107 Abs. 7, für die kein Beitrag gemäß § 107 Abs. 9 und 10 entrichtet wurde: Ein Kalendermonat gilt nur dann als Versicherungsmonat, wenn kein sonstiger leistungswirksamer Versicherungsmonat nach Z 1 vorliegt.
 - 3. Für Versicherungszeiten gemäß den §§ 107a und 107b (Zeiten der Kindererziehung): Der erste volle Kalendermonat nach der Erfüllung der Voraussetzungen gemäß den §§ 107a oder 107b und die folgenden Kalendermonate sind Versicherungsmonate. Letzter Versicherungsmonat ist der Kalendermonat, in dem die Voraussetzungen gemäß den §§ 107a oder 107b wegfallen.
@@ -1599,14 +1630,14 @@ Beitragszeit der freiwilligen Versicherung.
 
 **Berücksichtigung von Versicherungsmonaten**
 § 110a. (1) Für die Bildung der Bemessungsgrundlagen (§§ 113 und 114), die Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages (§ 116), die Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage (§ 118) und für die Bemessung des Steigerungsbetrages (§ 130) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
-Beitragsmonat der Pflichtversicherung,
-leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 107a und 107b,
+Beitragmonat der Pflichtversicherung auf Grund einer Erwerbstätigkeit,
+leistungswirksamer Ersatzmonat – mit Ausnahme von Ersatzmonaten nach den §§ 107a und 107b – sowie Monat der Pflichtversicherung nach § 4a,
 Beitragsmonat der freiwilligen Versicherung,
 Ersatzmonat nach den §§ 107a und 107b,
 leistungsunwirksamer Ersatzmonat.
 (2) Für die Feststellung und Erfüllung der Wartezeit (§ 111) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
-Beitragsmonat der Pflichtversicherung,
-Ersatzmonat nach den §§ 107a und 107b, der als Beitragsmonat (der Pflichtversicherung) zu berücksichtigen ist,
+Beitragsmonat der Pflichtversicherung auf Grund einer Erwerbstätigkeit,
+Ersatzmonat nach den §§ 107a und 107b, der als Beitragsmonat (der Pflichtversicherung) zu berücksichtigen ist, sowie Monat der Pflichtversicherung nach § 4a,
 leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 107a und 107b,
 Beitragsmonat der freiwilligen Versicherung,
 sonstiger Ersatzmonat nach den §§ 107a und 107b,
@@ -1719,7 +1750,7 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 (5) Bei der Ermittlung der Jahresbeitragsgrundlagen gemäß Abs. 3 und 4 bleibt bei der Vervielfachung der Tagesbeitragsgrundlage der unmittelbar vor dem Stichtag liegende Beitragsmonat der Pflichtversicherung außer Betracht. In diesem Fall ist die Jahresbeitragsgrundlage im Verhältnis der Gesamtzahl der Beitragsmonate der Pflichtversicherung im Kalenderjahr zur Zahl der bei der Vervielfachung der Tagesbeitragsgrundlage berücksichtigten Beitragsmonate der Pflichtversicherung zu erhöhen. Ist in einem Kalenderjahr an Beitragsmonaten der Pflichtversicherung nur der unmittelbar vor dem Stichtag liegende vorhanden, ist bei der Ermittlung der Jahresbeitragsgrundlage gemäß Abs. 3 die Tagesbeitragsgrundlage mit 30 zu vervielfachen.
 (6) Aus der Summe der Beitragsgrundlagen gemäß Abs. 2 ist für jedes Kalenderjahr eine monatliche Gesamtbeitragsgrundlage zu ermitteln, indem diese Summe durch die Zahl der im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung geteilt wird. Die monatliche Gesamtbeitragsgrundlage darf den Betrag der im jeweiligen Beitragsjahr geltenden bzw. in Geltung gestandenen Höchstbeitragsgrundlage (§ 23 Abs. 9 lit. a) in der Pensionsversicherung nicht übersteigen.
 (7) Soweit Beitragsgrundlagen der freiwilligen Versicherung zu berücksichtigen sind, ist unter entsprechender Anwendung der Abs. 2 bis 6 für jedes der in Betracht kommenden Beitrags- bzw. Kalenderjahre eine monatliche Gesamtbeitragsgrundlage der freiwilligen Versicherung zu ermitteln.
-(8) Monatliche Gesamtbeitragsgrundlagen (Abs. 6 bzw. Abs. 7) sind mit dem ihrer zeitlichen Lagerung entsprechenden, am Stichtag oder zum Bemessungszeitpunkt gemäß § 134 in Geltung stehenden Aufwertungsfaktor (§ 45) aufzuwerten und mit dem ihrer zeitlichen Lagerung entsprechenden Beitragsbelastungsfaktor (§ 45) zu vervielfachen.
+(8) Monatliche Gesamtbeitragsgrundlagen (Abs. 6 bzw. Abs. 7) sind mit dem ihrer zeitlichen Lagerung entsprechenden, am Stichtag oder zum Bemessungszeitpunkt gemäß § 134 in Geltung stehenden Aufwertungsfaktor (§ 45) aufzuwerten.
 (9) Das Beitragsjahr umfaßt den Beitragszeitraum (§ 44 Abs. 2 ASVG), in den der 1. Jänner eines Jahres fällt, und die folgenden vollen Beitragszeiträume dieses Jahres.
 (10) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
@@ -1810,7 +1841,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 § 123. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
 - 1. die Erwerbsunfähigkeit (§ 124) voraussichtlich sechs Monate andauert oder andauern würde,
 - 2. die Wartezeit erfüllt ist (§ 111) und
-- 3. er (sie) am Stichtag (§ 104 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem Bundesgesetz oder nach dem Allgemeinen Sozialversicherungsgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz erfüllt hat.
+- 3. er (sie) am Stichtag (§ 104 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem oder einem anderen Bundesgesetz, mit Ausnahme der Alterspension nach § 4 Abs. 2 APG, erfüllt hat.
 (2) Nach Anfall einer Pension aus einem Versicherungsfall des Alters nach diesem Bundesgesetz, nach dem Allgemeinen Sozialversicherungsgesetz mit Ausnahme des Knappschaftssoldes oder nach dem Gewerblichen Sozialversicherungsgesetz sowie nach dem Anfall einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit nach dem Allgemeinen Sozialversicherungsgesetz oder aus dem Versicherungsfall der Erwerbsunfähigkeit nach dem Gewerblichen Sozialversicherungsgesetz kann ein Anspruch auf Erwerbsunfähigkeitspension nicht mehr entstehen.
 (3) Ein Pensionsbezieher, dem Maßnahmen der Rehabilitation gewährt worden sind (§ 150 Abs. 1), hat Anspruch auf Erwerbsunfähigkeitspension, wenn
 - 1. durch diese Maßnahmen das im § 150 Abs. 3 angestrebte Ziel erreicht wurde;
@@ -1834,10 +1865,10 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 - 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 46;
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
 - 3. auf besonderen Antrag des Pensionisten.
-(_________________
-Anm. 1: gemäß BGBl. II Nr. 611/2003 für 2004: 921,11€
-Anm. 2: für 2004: 1 381,71 €
-Anm. 3: für 2004: 1 842,22 €)
+(____________________
+Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 934,93€
+Anm. 2: für 2005: 1 402,44 €
+Anm. 3: für 2005: 1 869,85 €)
 
 ## § 124
 <!-- {"label":"§ 124","id":"NOR40050067","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
@@ -2043,7 +2074,7 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
 <!-- {"label":"§ 140","id":"NOR40060119","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **3. Unterabschnitt**
-**Ausgleichszulage und Wertausgleich**
+**Ausgleichszulage**
 **Voraussetzungen für den Anspruch auf Ausgleichszulage**
 § 140. (1) Erreicht die Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 142 zu berücksichtigenden Beträge nicht die Höhe des für ihn geltenden Richtsatzes (§ 141), so hat der Pensionsberechtigte, solange er seinen gewöhnlichen Aufenthalt im Inland hat, nach Maßgabe der Bestimmungen dieses Unterabschnittes Anspruch auf eine Ausgleichszulage zur Pension.
 (2) Bei Feststellung des Anspruches gemäß Abs. 1 ist auch das gesamte Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) unter Bedachtnahme auf § 142 Abs. 4 zu berücksichtigen.
@@ -2074,9 +2105,9 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 (10) Bei der Berücksichtigung der Einheitswerte für jeden nach Abs. 9 in Betracht kommenden Monat ist von dem jeweils für den land(forst)wirtschaftlichen Betrieb bzw. die land(forst)wirtschaftliche Fläche festgestellten Einheitswert unter Hinzurechnung der Einheitswerte der verpachteten, aber ohne die zugepachteten Flächen auszugehen.
 (11) Als Einheitswert im Sinne der Abs. 7, 9 und 10 gilt der für Zwecke der Sozialversicherung maßgebliche Einheitswert. Einheitswerte aus der Zeit vor dem 1. Jänner 1983 sind mit dem Faktor 1,1575 zu vervielfachen.
 (12) In den Fällen des § 64 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 7, 9 und 10 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
-(_______________
-Anm. 1: gemäß BGBl. II Nr. 611/2003 für 2004: 222,46 €
-Anm. 2: für 2004: 159,58 €)
+(________________
+Anm. 1: gemäß BGBl. II Nr. 531/2004 für 2005: 225,80 €
+Anm. 2: für 2005: 163,25 €)
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40061213","since":"2005-01-01","amended_by":"BGBl. II Nr. 531/2004"} -->
@@ -2155,13 +2186,6 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Eine Beteiligung des Bundes am Aufwand der ausgezahlten Ausgleichszulagen richtet sich nach dem jeweiligen Finanzausgleichsgesetz.
 (3) Das Land hat die von ihm ersetzten Beträge an Ausgleichszulagen auf die Träger der Sozialhilfe des Landes in dem Verhältnis aufzuteilen, das sich aus den Betragssummen an Ausgleichszulage ergibt, die im jeweiligen Jahr an jene Empfänger der Ausgleichszulage überwiesen wurden, die in den verbandsangehörigen Gemeinden ihren ständigen Wohnsitz hatten.
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
-
-## § 147a
-<!-- {"label":"§ 147a","id":"NOR40264424","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
-
-**Wertausgleich**
-§ 147a. (1) Zur Wertsicherung der Pensionen kann PensionsbezieherInnen ohne Anspruch auf Ausgleichszulage, die ihren gewöhnlichen Aufenthalt im Inland haben, ein Wertausgleich gewährt werden, wenn die Erhöhung der Pensionen auf Grund der Anpassung mit dem Anpassungsfaktor die Erhöhung der Verbraucherpreise nach § 299a Abs. 2 ASVG nicht erreicht. Der Wertausgleich ist eine Einmalzahlung zur Pension aus der Pensionsversicherung.
-(2) Der Aufwand für den Wertausgleich ist vom Bund zu tragen.
 
 ## § 148
 <!-- {"label":"§ 148","id":"NOR40006199","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2695,7 +2719,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 
 **Übergangsgeld**
 § 156. (1) Der Versicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 153 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der neunten Woche ab Gewährung dieser Maßnahmen. Werden in den Fällen des § 182 Z 2 lit. a medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
-(2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 78) zu erhöhen, und zwar für den Ehegatten um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Die Berechnungsgrundlage darf die Bemessungsgrundlage (§ 113 Abs. 1 bzw. 117) nicht übersteigen. Das Übergangsgeld ist unter Bedachtnahme auf § 45 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
+(2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 78) zu erhöhen, und zwar für den Ehegatten um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Das Übergangsgeld ist unter Bedachtnahme auf § 45 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
 (3) Das Übergangsgeld gemäß Abs. 2 ist mindestens im Ausmaß des jeweils in Betracht kommenden Richtsatzes für die Ausgleichszulage festzusetzen.
 (4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. Arbeitslosengeld nach dem AlVG oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden.
 (5) Während der Dauer einer Ausbildung gemäß § 153 Abs. 2 Z. 1 kann der Versicherungsträger dem Versicherten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 151) leisten, soweit billigerweise anzunehmen ist, daß der Versicherte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
@@ -4974,13 +4998,12 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 | 2.2 | Gewerbliche Pflanzenproduktion (Obst-Wein-Gemüse-Gartenbau) (§ 21 Abs. 1 Z 1 EStG 1988 in Verbindung mit § 30 Abs. 9 bis 11 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
 | 3. | Nebengewerbe der Land- und Forstwirtschaft gemäß § 2 Abs. 4 GewO 1994: |
 | 3.1 | Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank unter Anwendung eines einmaligen Freibetrages von 3 700 € jährlich | § 23 Abs. 1 Z 3 |
-| 3.2.1 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 24 200 € nicht übersteigen | in § 23 Abs. 1 Z 1 enthalten |
-| 3.2.2 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 24 200 € übersteigen | § 23 Abs. 1 Z 3 |
+| 3.2 | persönliche Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer/in im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant/in | § 23 Abs. 1 Z 3 |
 | 3.3 | Kommunaldienstleistungen gemäß § 2 Abs. 4 Z 4 lit. a bis c GewO 1994 | § 23 Abs. 1 Z 3 |
-| 3.4 | Fuhrwerksdienste sowie das Vermieten und Einstellen von Reittieren (§ 2 Abs. 4 Z 5 und 6 GewO 1994) | in § 23 Abs. 1 Z 1 enthalten |
+| 3.4 | Fuhrwerksdienste sowie das Vermieten und Einstellen von Reittieren (§ 2 Abs. 4 Z 5 und 6 GewO 1994) | § 23 Abs. 1 Z 3 |
 | 3.5 | Vermietung land(forst)wirtschaftlicher Betriebsmittel (§ 2 Abs. 4 Z 7 und 8 GewO 1994) | § 23 Abs. 1 Z 3 |
 | 4. | Buschenschank – mit Ausnahme von Mostbuschenschank – gemäß § 2 Abs. 1 Z 5 GewO 1994 in Verbindung mit § 2 Abs. 9 GewO 1994, soweit derselbe weder auf Basis eines „Anmeldegewerbes“ ausgeübt wird, noch ein darüberhinausgehendes Ausmaß vorliegt | in § 23 Abs. 1 Z 1 enthalten |
-| 5. | Privatzimmervermietung gemäß Artikel III der B-VG-Novelle 1974, BGBl. Nr. 444 in Verbindung mit § 2 Abs. 1 Z 9 bzw. § 143 Z 8 GewO 1994, soweit diese in der spezifischen Form des „Urlaubes am Bauernhof“ erfolgt (§ 148c Abs. 2 Z 11), und sohin als eine „wirtschaftliche Einheit“ mit dem bäuerlichen Betrieb zu verstehen ist | in § 23 Abs. 1 Z 1 enthalten |
+| 5. | Privatzimmervermietung gemäß Art. III der B-VG-Novelle 1974, BGBl. Nr. 444 in Verbindung mit § 2 Abs. 1 Z 9 bzw § 143 Z 8 GewO 1994, soweit diese in der spezifischen Form des Urlaubes am Bauernhof erfolgt (§ 148c Abs. 2 Z 11), und sohin als eine wirtschaftliche Einheit mit dem bäuerlichen Betrieb zu verstehen ist, unter Anwendung eines einmaligen Freibetrages von 3 700 € jährlich | § 23 Abs. 1 Z 3 |
 | 6. | Sonstige Tätigkeiten, die im Ergebnis einer Dienstleistung eines Landwirtes für einen anderen gleichkommen: |
 | 6.1 | Schweinetätowierer | § 23 Abs. 1 Z 3 |
 | 6.2 | Waldhelfer | § 23 Abs. 1 Z 3 |
