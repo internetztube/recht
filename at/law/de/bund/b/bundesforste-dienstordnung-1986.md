@@ -59,7 +59,7 @@ in besonders begründeten Ausnahmefällen abgesehen werden. (BGBl. Nr. 169/1972,
 (BGBl. Nr. 657/1983, Art. II Z 1)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12102074","since":"1986-06-12"} -->
+<!-- {"label":"§ 5","id":"NOR12107142","since":"1993-07-01"} -->
 
 Übernahme von Betrieben durch die Österreichischen Bundesforste
 § 5. Wird ein Betrieb in das Eigentum oder in die Verwaltung der Österreichischen Bundesforste übernommen, so sind die von diesem Betrieb übernommenen Bediensteten, sofern sie in einem der in der Anlage A angeführten Dienstzweige verwendet werden sollen und nicht § 70 Abs. 2 anzuwenden ist, vom Zeitpunkt der Übernahme an so zu behandeln, als ob sie schon während der Zeit des früheren Dienstverhältnisses Bedienstete der Österreichischen Bundesforste nach diesem Bundesgesetz gewesen wären.
@@ -881,7 +881,7 @@ Vorzeitige Auflösung des Dienstverhältnisses
 (5) Ein wichtiger Grund, der den Bediensteten zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Bedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12105031","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
+<!-- {"label":"§ 67","id":"NOR12107448","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 Abfertigung
 § 67. (1) Dem Bediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
@@ -949,7 +949,7 @@ hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in 
 (3) Eintragungen und Anmerkungen im Zeugnis, durch die dem Bediensteten die Erlangung einer neuen Stelle erschwert wird, sind unzulässig.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12102140","since":"1986-06-12"} -->
+<!-- {"label":"§ 70","id":"NOR12107143","since":"1993-07-01"} -->
 
 ABSCHNITT VI
 SONDERVERTRÄGE
@@ -1013,7 +1013,7 @@ Ausmaß der Zuschüsse
 (4) Pensionsleistungen aus der gesetzlichen Pensionsversicherung auf Grund einer freiwilligen Höherversicherung bleiben bei der Berechnung der Zuschüsse nach Abs. 1 bis 3 außer Betracht.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12110703","since":"1990-07-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 76","id":"NOR12110704","since":"1993-07-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Vergleichsruhe(Versorgungs)genuß
 § 76. (1) Der Vergleichsruhegenuß (Vergleichsversorgungsgenuß) ist nach Maßgabe der Abs. 2 bis 6 nach den für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen zu ermitteln. Für die Ermittlung der Haushaltszulage, der Zulage für die Waise und der Teuerungszulage gelten gleichfalls die für die Bundesbeamten des Ruhestandes und ihre Hinterbliebenen jeweils geltenden gesetzlichen Bestimmungen.
@@ -1078,6 +1078,14 @@ keinen Anspruch auf Bezüge hat, ist kein Beitrag zu entrichten.
 **Verjährung**
 § 82. (1) Hinsichtlich der Fälligkeit und der Auszahlung der Zuschüsse, des Ersatzes zu Unrecht empfangener Leistungen und der Verjährung sind die für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen sinngemäß anzuwenden.
 (2) Ein Verzicht auf Ansprüche nach diesem Abschnitt nach Anfall von Leistungen bewirkt nicht die Wiedererlangung des Anspruches auf eine Abfertigung nach § 67.
+
+## § 82a
+<!-- {"label":"§ 82a","id":"NOR12107221","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
+
+Pensionssicherungsbeitrag
+§ 82a. Die Bestimmungen über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages gemäß den §§ 13a bis 13d des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind auf die nach § 74 gebührenden Zuschüsse mit folgenden Maßgaben anzuwenden:
+- 1. An die Stelle des Ausdrucks ,der monatlich wiederkehrenden Geldleistungen' tritt der Ausdruck ,der Zuschüsse'.
+- 2. An die Stelle des Ausdrucks ,Höhe des Pensionsbeitrages gemäß § 22 des Gehaltsgesetzes 1956,' tritt der Ausdruck ,Höhe des monatlichen Beitrages gemäß § 81 Abs. 3, der für Teile der Beitragsgrundlage zu entrichten ist, die die jeweilige Höchstbeitragsgrundlage in der gesetzlichen Pensionsversicherung überschreiten'.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12102153","since":"1986-06-12"} -->
