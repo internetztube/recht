@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12109606","since":"1994-10-12","amended_by":"BGBl. Nr. 815/1994"} -->
+<!-- {"label":"Anl. 1","id":"NOR12109670","since":"1994-11-05","amended_by":"BGBl. Nr. 851/1994"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -547,7 +547,10 @@ Unbedingt erforderliche Tätigkeiten zur Aufrechterhaltung des Straßenbetriebes
   - c) Beförderung von Schlacht-, Stech- und Lebendvieh oder von leicht verderblichen Lebensmitteln sowie von landwirtschaftlichen Produkten, sofern diese Tätigkeiten während der Wochenend- und Feiertagsruhe durchgeführt werden müssen;
   - d) Beförderung von Expreßgut, Reisegepäck und leicht verderblichen Gütern (Sachen und Tieren), soweit es sich um die Zu- und Abfuhr zu und von den Abgabestellen der öffentlichen Verkehrsmittel handelt und sofern diese Tätigkeiten während der Wochenend- und Feiertagsruhe durchgeführt werden müssen;
   - e) Alle Tätigkeiten im Zusammenhang mit dem Transport nicht lagerfähiger oder zur kurzfristigen Verwendung bestimmter radioaktiver Arzneimittel;
-  - f) Übersiedlungen, sofern diese während der Wochenend- und Feiertagsruhe infolge des Betriebsablaufes oder der Funktion des Auftraggebers durchgeführt werden müssen.
+  - f) Übersiedlungen, sofern diese während der Wochenend- und Feiertagsruhe infolge des Betriebsablaufes oder der Funktion des Auftraggebers durchgeführt werden müssen;
+  - g) im Rahmen des kombinierten Verkehrs (§ 2 Z 40 Kraftfahrgesetz, BGBl. Nr. 267/1967)
+    - aa) Fahrten mit Lastkraftwagen, Lastkraftwagen mit Anhängern und Sattelkraftfahrzeugen innerhalb eines Umkreises von 65 km zu und von den durch Verordnung gemäß § 42 Abs. 2b der Straßenverkehrsordnung, BGBl. Nr. 159/1960, festgelegten Be- und Entladebahnhöfen,
+    - bb) Be- und Entladetätigkeiten im unbedingt erforderlichen Ausmaß.
 - 5. Spedition
   - a) Speditionstätigkeit im Zusammenhang mit der Beförderung und Lagerung von Schlacht-, Stech- und Lebendvieh oder von leicht verderblichen Lebensmitteln sowie von landwirtschaftlichen Produkten, sofern diese Tätigkeiten während der Wochenend- und Feiertagsruhe durchgeführt werden müssen;
   - b) Speditionstätigkeit im Zusammenhang mit der Beförderung und Lagerung von Expreßgut, Luftfracht, Reisegepäck und leicht verderblichen Gütern (Sachen und Tieren), sofern diese Tätigkeiten während der Wochenend- und Feiertagsruhe durchgeführt werden müssen;
@@ -732,6 +735,8 @@ Bankgeschäfte im Sinne des § 1 Abs. 2 des Kreditwesengesetzes, BGBl. Nr. 63/19
 - 20. Kreditkartenunternehmen
 Die Kontrolle, Überprüfung und Genehmigung bzw. Ablehnung von Kreditkartenumsätzen, die Entgegennahme von Verlust- und Diebstahlsanzeigen von Kreditkarten einschließlich der entsprechenden Abhilfemaßnahmen.
 - 21. Verwertungsgesellschaften im Sinne des Verwertungsgesellschaftengesetzes, BGBl. Nr. 112/1936 Tätigkeiten zur Erfassung von Daten über Aufführungen und Sendungen sowie Kontrolltätigkeiten im Außendienst zu diesem Zweck.
+- 22. Vereine zur Förderung der Verkehrssicherheit, die gemäß § 130 Abs. 2 Z II Z 6 Kraftfahrgesetz 1967 im Kraftfahrbeirat vertreten sind
+Journaldienst in der Zentrale durch einen Mitarbeiter an Wochenenden und Feiertagen, an denen auf Grund der bisherigen Erfahrungen ein erhöhtes Verkaufsaufkommen zu erwarten ist, insbesondere zu Ostern, Pfingsten und Weihnachten.
 XVII. Handel
 - 1. Verkaufstätigkeiten an Samstagen
   - a) Alle Tätigkeiten in Verkaufsstellen im Sinne des § 1 Abs. 1 bis 3 des Ladenschlußgesetzes, BGBl. Nr. 156/1958, soweit die jeweils geltenden Ladenschlußvorschriften ein Offenhalten dieser Verkaufsstellen vorsehen;
