@@ -69,8 +69,8 @@ besitzen und
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
-- 1. für den Mittleren Dienst 7 269 S,
-- 2. für den Gehobenen Dienst 8 652 S.
+- 1. für den Mittleren Dienst 7 569 S,
+- 2. für den Gehobenen Dienst 8 952 S.
 (3) Außer dem monatlichen Ausbildungsbeitrag gebührt für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des für den Monat der Auszahlung zustehenden Ausbildungsbeitrages. Steht der Teilnehmer während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Ausbildungsbeitrages, so gebührt ihm als Sonderzahlung nur der entsprechende Teil.
 (4) Auf die Auszahlung
 - 1. des Ausbildungsbeitrages ist § 18 Abs. 1,
@@ -280,35 +280,34 @@ Entlohnungsgruppe e = Hilfsdienst.
 
 Monatsentgelt des Entlohnungsschemas I
 § 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
---------------------------------------------------------------------
+____________________________________________________________________
 in der Entlohnungsgruppe
----------------------------------------------------
-in der a b c d e
-Entlohungs-
-stufe ---------------------------------------------------
+in der ____________________________________________________
+Entlohnungs- a b c d e
+stufe ____________________________________________________
 Schilling
---------------------------------------------------------------------
-1 21 034 16 413 14 399 13 753 13 108
-2 21 565 16 841 14 769 14 040 13 270
-3 22 098 17 269 15 138 14 327 13 431
-4 22 633 17 703 15 506 14 615 13 593
-5 23 167 18 161 15 875 14 900 13 753
-6 23 701 18 629 16 244 15 186 13 917
-7 24 608 19 118 16 614 15 473 14 078
-8 25 525 19 604 16 983 15 758 14 241
-9 26 436 20 290 17 351 16 046 14 400
-10 27 344 20 982 17 724 16 333 14 565
-11 28 254 21 890 18 117 16 619 14 726
-12 29 160 22 802 18 518 16 903 14 889
-13 30 072 23 710 18 932 17 190 15 049
-14 30 983 24 616 19 351 17 479 15 210
-15 31 892 25 528 19 772 17 771 15 373
-16 33 081 26 438 20 193 18 074 15 535
-17 34 268 27 353 20 614 18 384 15 697
-18 35 456 28 259 21 034 18 699 15 860
-19 36 645 29 174 21 452 19 028 16 021
-20 37 837 30 081 21 872 19 351 16 183
-21 - - 22 292 19 681 16 345
+____________________________________________________________________
+1 21 350 16 713 14 699 14 053 13 408
+2 21 888 17 141 15 069 14 340 13 570
+3 22 429 17 569 15 438 14 627 13 731
+4 22 972 18 003 15 806 14 915 13 893
+5 23 515 18 461 16 175 15 200 14 053
+6 24 057 18 929 16 544 15 486 14 217
+7 24 977 19 418 16 914 15 773 14 378
+8 25 908 19 904 17 283 16 058 14 541
+9 26 833 20 594 17 651 16 346 14 700
+10 27 754 21 297 18 024 16 633 14 865
+11 28 678 22 218 18 417 16 919 15 026
+12 29 597 23 144 18 818 17 203 15 189
+13 30 523 24 066 19 232 17 490 15 349
+14 31 448 24 985 19 651 17 779 15 510
+15 32 370 25 911 20 072 18 071 15 673
+16 33 577 26 835 20 496 18 374 15 835
+17 34 782 27 763 20 923 18 684 15 997
+18 35 988 28 683 21 350 18 999 16 160
+19 37 195 29 612 21 774 19 328 16 321
+20 38 405 30 532 22 200 19 651 16 483
+21 - - 22 626 19 981 16 645
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (3) Abweichend von den Bestimmungen des Abs. 1 und 2 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 
@@ -335,35 +334,34 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 
 Monatsentgelt des Entlohnungsschemas II
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
---------------------------------------------------------------------
+____________________________________________________________________
 in der Entlohnungsgruppe
----------------------------------------------------
-in der p 1 p 2 p 3 p 4 p 5
-Entlohungs-
-stufe ---------------------------------------------------
+in der ____________________________________________________
+Entlohnungs- p 1 p 2 p 3 p 4 p 5
+stufe ____________________________________________________
 Schilling
---------------------------------------------------------------------
-1 14 480 14 155 13 830 13 504 13 177
-2 14 852 14 476 14 118 13 730 13 342
-3 15 225 14 796 14 404 13 955 13 505
-4 15 597 15 114 14 694 14 181 13 671
-5 15 971 15 432 14 983 14 404 13 833
-6 16 340 15 752 15 273 14 630 13 995
-7 16 716 16 071 15 556 14 857 14 158
-8 17 087 16 387 15 845 15 083 14 324
-9 17 458 16 708 16 134 15 307 14 484
-10 17 836 17 029 16 423 15 535 14 648
-11 18 237 17 348 16 712 15 760 14 812
-12 18 641 17 668 17 000 15 987 14 979
-13 19 065 18 003 17 285 16 211 15 140
-14 19 491 18 354 17 575 16 436 15 303
-15 19 913 18 699 17 871 16 665 15 469
-16 20 340 19 062 18 178 16 890 15 628
-17 20 760 19 428 18 494 17 116 15 794
-18 21 183 19 788 18 814 17 342 15 956
-19 21 608 20 153 19 145 17 567 16 121
-20 22 031 20 515 19 471 17 797 16 283
-21 22 454 20 880 19 800 18 039 16 450
+____________________________________________________________________
+1 14 780 14 455 14 130 13 804 13 477
+2 15 152 14 776 14 418 14 030 13 642
+3 15 525 15 096 14 704 14 255 13 805
+4 15 897 15 414 14 994 14 481 13 971
+5 16 271 15 732 15 283 14 704 14 133
+6 16 640 16 052 15 573 14 930 14 295
+7 17 016 16 371 15 856 15 157 14 458
+8 17 387 16 687 16 145 15 383 14 624
+9 17 758 17 008 16 434 15 607 14 784
+10 18 136 17 329 16 723 15 835 14 948
+11 18 537 17 648 17 012 16 060 15 112
+12 18 941 17 968 17 300 16 287 15 279
+13 19 365 18 303 17 585 16 511 15 440
+14 19 791 18 654 17 875 16 736 15 603
+15 20 213 18 999 18 171 16 965 15 769
+16 20 645 19 362 18 478 17 190 15 928
+17 21 071 19 728 18 794 17 416 16 094
+18 21 501 20 088 19 114 17 642 16 256
+19 21 932 20 455 19 445 17 867 16 421
+20 22 361 20 823 19 771 18 097 16 583
+21 22 791 21 193 20 100 18 339 16 750
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (3) Abweichend von den Bestimmungen der Abs. 1 und 2 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
@@ -488,7 +486,7 @@ Auf die in Z 2 angeführte Obergrenze von fünf Jahren zählen auch Zeiten in fr
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40001979","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
-Nebengebühren, Zulagen und Vergütungen
+Nebengebühren und Zulagen
 § 22. (1) Für die Nebengebühren gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Kinderzulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht.
 (2) Den Vertragsbediensteten des Entlohnungsschemas I und des
 Entlohnungsschemas II gebührt eine Verwaltungsdienstzulage. Sie
@@ -497,17 +495,13 @@ beträgt
 in der Entlohnungsgruppe I Entlohnungsstufe I Schilling
 ---------------------------I----------------------I---------------
 p 1 bis p 5, e, d, c, b I I
----------------------------I----------------------I 1 668
+---------------------------I----------------------I 1 693
 a I 1 bis 8 I
 ---------------------------I----------------------I----------------
-a I ab 9 I 2 120
+a I ab 9 I 2 152
 (3) Ein Anspruch auf Verwaltungsdienstzulage besteht nicht für Zeiträume, für die ein Anspruch auf die Heeresdienstzulage nach § 85 besteht.
 (4) Für den Anspruch auf Omnibuslenkerzulage, Pflegedienstzulage und Pflegedienst-Chargenzulage gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß mit der Maßgabe, daß Vertragsbediensteten des Krankenpflegefachdienstes und Hebammen bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 (5) § 113a Abs. 6 bis 8 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete mit der Maßgabe anzuwenden, daß an die Stelle des Monatsbezuges des Beamten das Monatsentgelt des Vertragsbediensteten tritt. Der Bezug einer Leistungsprämie nach dem ersten Satz in Verbindung mit § 113a Abs. 7 des Gehaltsgesetzes 1956 schließt für das betreffende Kalenderjahr den Bezug einer Leistungsprämie nach § 76 aus.
-(6) § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete der Entlohnungsgruppe a des Entlohnungsschemas I mit der Maßgabe anzuwenden, dass
-- 1. an die Stelle der im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten,
-- 2. an die Stelle der im § 40c Abs. 6 des Gehaltsgesetzes 1956 angeführten Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten
-tritt.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR12111994","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
@@ -711,7 +705,7 @@ Erkrankung während des Erholungsurlaubes
 <!-- {"label":"§ 27h","id":"NOR40001982","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Verfall des Erholungsurlaubes
-§ 27h. Der Anspruch auf Erholungsurlaub verfällt, wenn der Vertragsbedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat der Vertragsbedienstete einen Karenzurlaub nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den dieser Karenzurlaub das Ausmaß von zehn Monaten übersteigt.
+§ 27h. Der Anspruch auf Erholungsurlaub verfällt, wenn der Vertragsbedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat der Vertragsbedienstete einen Karenzurlaub nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den dieser Karenzurlaub das Ausmaß von zehn Monaten übersteigt.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12113042","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -782,7 +776,7 @@ Karenzurlaub
 - 2. der befristet zum Mitglied eines Organes einer zwischenstaatlichen Einrichtung über Vorschlag der oder im Einvernehmen mit der Republik Österreich bestellt wird oder
 - 3. der zum Vizepräsidenten eines Landesschulrates oder des Stadtschulrates für Wien bestellt wird,
 ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat oder zu einem Organ einer zwischenstaatlichen Einrichtung oder der Bestellung zum Vizepräsidenten gegen Entfall der Bezüge beurlaubt.
-(3) Ein Karenzurlaub endet spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben oder Freistellungen nach § 160 Abs. 2 Z 2 BDG 1979 eine Gesamtdauer von zehn Jahren erreicht. Auf die Gesamtdauer von zehn Jahren sind frühere, nach dienstrechtlichen Vorschriften des Bundes gewährte Karenzurlaube anzurechnen, ausgenommen Karenzurlaube nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG.
+(3) Ein Karenzurlaub endet spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben oder Freistellungen nach § 160 Abs. 2 Z 2 BDG 1979 eine Gesamtdauer von zehn Jahren erreicht. Auf die Gesamtdauer von zehn Jahren sind frühere, nach dienstrechtlichen Vorschriften des Bundes gewährte Karenzurlaube anzurechnen, ausgenommen Karenzurlaube nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG.
 (4) Abs. 3 gilt nicht für Karenzurlaube,
 - 1. die zur Betreuung
   - a) eines eigenen Kindes,
@@ -798,7 +792,7 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 
 Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
 § 29c. (1) Die Zeit eines Karenzurlaubes ist, soweit im folgenden nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
-(2) Die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG bleibt für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
+(2) Die Zeit eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG bleibt für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
 (3) Die Zeit des Karenzurlaubes nach § 29b Abs. 4 Z 1 wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 (4) Die Zeit eines Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, in den nachstehend angeführten Fällen bis zum jeweils angeführten zeitlichen Höchstausmaß zu berücksichtigen,
 - 1. wenn der Karenzurlaub kraft Gesetzes eintritt: für die Dauer des Anlasses des Karenzurlaubes;
@@ -815,7 +809,7 @@ gewährt worden ist: für alle von Z 2 erfaßten Karenzurlaube insgesamt drei Ja
 
 Auswirkungen des Karenzurlaubes auf den Arbeitsplatz
 § 29d. (1) Mit dem Antritt eines die Dauer von sechs Monaten übersteigenden Karenzurlaubes ist, wenn gesetzlich nichts anderes bestimmt ist, die Abberufung des Vertragsbediensteten von seinem Arbeitsplatz verbunden. In den letzten zwölf Monaten vor Antritt des Karenzurlaubes zurückgelegte Karenzurlaubszeiten sind für die Berechnung der Sechsmonatsfrist zusammenzuzählen.
-(2) Hat der Vertragsbedienstete einen Karenzurlaub nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG in Anspruch genommen, so hat er darauf Anspruch, nach Wiederantritt des Dienstes
+(2) Hat der Vertragsbedienstete einen Karenzurlaub nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG in Anspruch genommen, so hat er darauf Anspruch, nach Wiederantritt des Dienstes
 - 1. wieder mit jenem Arbeitsplatz, auf dem er vor Antritt des Karenzurlaubes verwendet wurde, oder
 - 2. wenn dieser Arbeitsplatz nicht mehr existiert, mit einem anderen gleichwertigen Arbeitsplatz seiner Dienststelle oder
 - 3. wenn ein solcher Arbeitsplatz nicht zur Verfügung steht, mit einem gleichwertigen Arbeitsplatz einer anderen Dienststelle
@@ -844,7 +838,7 @@ Karenzurlaub zur Pflege eines behinderten Kindes
 Pflegefreistellung
 § 29f. (1) Der Vertragsbedienstete hat - unbeschadet des § 29a - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder
-- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15b Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
+- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
 (2) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Beamten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt.
 (3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr das Ausmaß der auf eine Woche entfallenden dienstplanmäßigen Dienstzeit des Vertragsbediensteten nicht übersteigen. Sie vermindert sich entsprechend, wenn der Bedienstete teilbeschäftigt ist.
 (4) Darüber hinaus besteht - unbeschadet des § 29a - Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Dienstzeit im Kalenderjahr, wenn der Vertragsbedienstete
@@ -868,7 +862,7 @@ ist, ist auf sein Ansuchen die zur Ausübung des Mandates erforderliche Dienstfr
 - 1. mit Dienstplanerleichterungen (zB Einarbeitung, Diensttausch) oder
 - 2. durch Gewährung der erforderlichen freien Zeit bis zum Höchstausmaß von 90 Stunden je Kalenderjahr, bei Bürgermeistern bis zum Höchstausmaß von 180 Stunden je Kalenderjahr,
 nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zulässig, wenn Maßnahmen nach Z 1 nicht möglich sind oder nicht ausreichen.
-(3) Eine Dienstfreistellung darf nicht gewährt werden, wenn der Vertragsbedienstete eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
+(3) Eine Dienstfreistellung darf nicht gewährt werden, wenn der Vertragsbedienstete eine Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG in Anspruch nimmt.
 (4) Die Dienstfreistellung kann bis zum Ausmaß der Hälfte der regelmäßigen Wochendienstzeit des Vertragsbediensteten gewährt werden. Dieses Ausmaß verkürzt sich um jene Stunden freier Zeit, die dem Vertragsbediensteten gemäß Abs. 2 Z 2 gewährt werden. Die Dienstfreistellung darf nur in vollen Stunden gewährt werden.
 (5) Dienstfreistellung, Dienstplanerleichterungen und Gewährung der erforderlichen freien Zeit dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen und sind unter Berücksichtigung der dienstlichen Interessen und unter Bedachtnahme auf die zur Ausübung des Mandates erforderlichen Zeiträume möglichst gleichmäßig und bleibend im vorhinein datums- und uhrzeitmäßig festzulegen.
 (5a) Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Kalenderhalbjahres acht Stunden, bei Bürgermeistern 16 Stunden nicht überschreiten. Die Dienstfreistellung soll im Monatsdurchschnitt eines Kalenderhalbjahres 78 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
@@ -970,7 +964,7 @@ Kündigung
 - 8. das 65. Lebensjahr vollendet hat, und einen Anspruch auf einen Ruhegenuß aus einem öffentlichen Dienstverhältnis hat oder mit Erfolg geltend machen kann.
 (3) Die Frist zur Absolvierung der Grundausbildung nach Abs. 2 Z 4 lit. a verlängert sich um
 - 1. höchstens drei Jahre
-  - a) um Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG,
+  - a) um Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG,
   - b) beim Zusammentreffen von Zeiten nach lit. a mit Zeiten nach Z 2, wobei Zeiten nach Z 2 bis zu zwei Jahren berücksichtigt werden dürfen;
 - 2. höchstens zwei Jahre
   - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
@@ -1045,9 +1039,9 @@ Abfertigung
 - 2. innerhalb von sechs Monaten nach der
   - a) Geburt eines eigenen Kindes oder
   - b) Annahme eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes, das das zweite Lebensjahr noch nicht vollendet hat, oder
-  - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 EKUG), das das zweite Lebensjahr noch nicht vollendet hat, wenn das Kind im Zeitpunkt des Ausscheidens noch lebt, oder
-- 3. spätestens drei Monate vor Ablauf eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG oder
-- 4. während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG
+  - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2 MSchG oder § 5 Abs. 1 Z 2 EKUG), das das zweite Lebensjahr noch nicht vollendet hat, wenn das Kind im Zeitpunkt des Ausscheidens noch lebt, oder
+- 3. spätestens drei Monate vor Ablauf eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG oder
+- 4. während einer Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG
 das Dienstverhältnis kündigt.
 (3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs. 3 Z 2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs. 3 Z 1 der Anspruch des älteren Ehegatten, in den Fällen des Abs. 3 Z 2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs. 3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
 (3b) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
@@ -1075,7 +1069,7 @@ zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
 des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage.
-(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
+(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
 (4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten eines Karenzurlaubes gemäß MSchG oder EKUG auszugehen.
 (5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs. 4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
 - 1. soweit die Dienstzeit in einem anderen Dienstverhältnis für die Bemessung des Ruhegenusses angerechnet wurde, wenn aus diesem Dienstverhältnis eine Anwartschaft oder ein Anspruch auf einen Ruhegenuß besteht;
@@ -1175,34 +1169,33 @@ aufweisen.
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
 § 41. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
---------------------------------------------------------------------
-in der Entlohnungsgruppe
----------------------------------------------------------
-in der
-Entloh- 1 pa 11 12a 2 12a 1 12b 3 12b 2 12b 1 13
+____________________________________________________________________
+in in der Entlohnungsgruppe
+der ______________________________________________________________
+Ent- l pa l 1 l 2a 2 l 2a 1 l 2b 3 l 2b 2 l 2b 1 l 3
+loh- ______________________________________________________________
 nungs-
-stufe ---------------------------------------------------------
-Schilling
---------------------------------------------------------------------
-1 25 637 23 112 20 973 19 565 19 763 19 064 17 786 15 856
-2 25 637 23 880 21 622 20 169 20 064 19 364 18 133 16 148
-3 25 637 24 654 22 268 20 771 20 366 19 667 18 500 16 435
-4 27 858 25 519 22 917 21 375 20 667 19 969 18 867 16 726
-5 30 089 27 386 23 563 21 978 20 970 20 273 19 250 17 016
-6 32 316 29 346 24 892 23 210 22 177 21 483 20 236 17 465
-7 34 538 31 308 26 488 24 482 23 386 22 694 21 230 18 166
-8 36 762 33 202 28 077 25 754 24 596 23 898 22 222 18 910
-9 38 997 35 162 29 910 27 216 25 804 25 108 23 205 19 668
-10 41 237 37 174 31 745 28 684 27 015 26 317 24 195 20 433
-11 43 482 38 956 33 602 30 169 28 219 27 526 25 180 21 202
-12 45 734 40 904 35 454 31 643 29 666 28 973 26 546 21 958
-13 47 977 42 851 37 301 33 132 31 109 30 415 27 912 22 726
-14 50 222 44 801 39 154 34 616 32 561 31 862 29 273 23 499
-15 52 473 46 746 41 005 36 095 34 003 33 308 30 637 24 551
-16 55 601 48 636 42 647 37 387 35 272 34 577 31 841 25 608
-17 58 580 51 099 44 378 38 761 36 607 35 917 33 101 26 658
-18 61 560 51 099 46 220 40 227 38 037 37 350 34 447 27 711
-19 64 530 54 788 47 902 41 557 39 333 38 646 35 674 28 762
+stufe Schilling
+____________________________________________________________________
+1 26 022 23 459 21 288 19 865 20 063 19 364 18 086 16 156
+2 26 022 24 238 21 946 20 472 20 365 19 664 18 433 16 448
+3 26 022 25 024 22 602 21 083 20 671 19 967 18 800 16 735
+4 28 276 25 902 23 261 21 696 20 977 20 269 19 167 17 026
+5 30 540 27 797 23 916 22 308 21 285 20 577 19 550 17 316
+6 32 801 29 786 25 265 23 558 22 510 21 805 20 540 17 765
+7 35 056 31 778 26 885 24 849 23 737 23 034 21 548 18 466
+8 37 313 33 700 28 498 26 140 24 965 24 256 22 555 19 210
+9 39 582 35 689 30 359 27 624 26 191 25 485 23 553 19 968
+10 41 856 37 732 32 221 29 114 27 420 26 712 24 558 20 739
+11 44 134 39 540 34 106 30 622 28 642 27 939 25 558 21 520
+12 46 420 41 518 35 986 32 118 30 111 29 408 26 944 22 287
+13 48 697 43 494 37 861 33 629 31 576 30 871 28 331 23 067
+14 50 975 45 473 39 741 35 135 33 049 32 340 29 712 23 851
+15 53 260 47 447 41 620 36 636 34 513 33 808 31 097 24 919
+16 56 435 49 366 43 287 37 948 35 801 35 096 32 319 25 992
+17 59 459 51 865 45 044 39 342 37 156 36 456 33 598 27 058
+18 62 483 51 865 46 913 40 830 38 608 37 910 34 964 28 127
+19 65 498 55 610 48 621 42 180 39 923 39 226 36 209 29 193
 (2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß.
 § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Kinderzulage.
@@ -1282,7 +1275,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 
 Vertretung
 § 42c. (1) Eine Vertretung gemäß § 42b Abs. 2 Z 1 liegt vor, wenn die vertretene Person
-- 1. zur Gänze abwesend oder deren Lehrverpflichtung herabgesetzt oder ermäßigt ist oder diese Person eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG ausübt oder
+- 1. zur Gänze abwesend oder deren Lehrverpflichtung herabgesetzt oder ermäßigt ist oder diese Person eine Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG ausübt oder
 - 2. einen Teil oder alle der ursprünglich für sie in Betracht gekommenen Stunden nicht unterrichtet, weil sie ihrerseits eine Vertretung nach Z 1 oder eine Vertretung übernommen hat, die durch einen solchen Vertretungsfall oder mehrere solcher Vertretungsfälle erforderlich geworden ist.
 (2) Abs. 1 Z 2 gilt auch für den Fall, daß eine Vertretung über mehrere Zwischenvertreter erfolgt, setzt aber in allen Fällen voraus, daß die Vertretung letztlich auf einen Vertretungsfall nach Abs. 1 Z 1 an derselben Schule zurückzuführen ist.
 (3) Im Fall des § 42b Abs. 2 Z 1 hat der Dienstvertrag den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
@@ -1308,7 +1301,7 @@ gesicherter Verwendung
 Einrechnung in die Gesamtverwendungsdauer
 § 42f. (1) In die im § 39 Abs. 3, im § 42e Abs. 1 und im § 47e angeführte Gesamtverwendungsdauer sind bis zum Höchstausmaß von insgesamt zwei Jahren einzurechnen:
 - 1. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG,
-- 2. Zeiten eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG und
+- 2. Zeiten eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG und
 - 3. Zeiten eines Präsenz- oder Ausbildungs- oder Zivildienstes.
 (2) Voraussetzung für die Einrechnung in die Höchstdauer ist, daß der Vertragslehrer im letzten Unterrichtsjahr seiner Einreihung in das Entlohnungsschema II L mindestens während eines Semesters tatsächlich Unterricht erteilt hat.
 
@@ -1338,27 +1331,27 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
---------------------------------------------------------------------
+____________________________________________________________________
 in der für Unterrichtsgegenstände für jede
 Entlohnungsgruppe der Lehrverpflichtungsgruppe Jahreswochenstunde
 Schilling
---------------------------------------------------------------------
-1 pa 23 388
---------------------------------------------------------------------
-I 17 868
-II 16 920
-III 16 080
-11 IV 13 980
-IVa 14 628
-IVb 14 964
-V 13 392
---------------------------------------------------------------------
-12a 2 11 784
-12a 1 10 992
-12b 3 10 488
-12b 2 10 140
-12b 1 9 624
-13 9 084
+____________________________________________________________________
+l pa 23 748
+____________________________________________________________________
+I 18 132
+II 17 172
+III 16 320
+l 1 IV 14 184
+IVa 14 844
+IVb 15 180
+V 13 596
+____________________________________________________________________
+l 2a 2 11 964
+l 2a 1 11 160
+l 2b 3 10 644
+l 2b 2 10 284
+l 2b 1 9 780
+l 3 9 228
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR40001996","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
@@ -1370,50 +1363,50 @@ V 13 392
 - 3. Lehrern für Werkerziehung an Hauptschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
 - 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
 (2) Vertragslehrern des Entlohnungsschemas II L, die auf den in Abs.1 Z3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Entlohnungsgruppe l 2b 1 angehören. Die Dienstzulage beträgt für jede Jahreswochenstunde
-in der Entlohnungsgruppe l 3 ..................... 643,40S,
-in der Entlohnungsgruppe l 2b 1 .................. 193,30S.
-In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs.1 Z1 genannten Fremdsprachlehrern an Polytechnischen Schulen und bei den in Abs.1 Z3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 233,60S jährlich. In der Entlohnungsgruppe l 2b 1 erhöht sich die im zweiten Satz angeführte Dienstzulage bei den in Abs.1 Z3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 70,10S jährlich.
-(3) Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Hauptschulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 430,60S jährlich. Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 788,60S jährlich.
+in der Entlohnungsgruppe l 3 ..................... 653,10S,
+in der Entlohnungsgruppe l 2b 1 .................. 196,20S.
+In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs.1 Z1 genannten Fremdsprachlehrern an Polytechnischen Schulen und bei den in Abs.1 Z3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 237,10S jährlich. In der Entlohnungsgruppe l 2b 1 erhöht sich die im zweiten Satz angeführte Dienstzulage bei den in Abs.1 Z3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 71,20S jährlich.
+(3) Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Hauptschulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 437,10S jährlich. Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 800,40S jährlich.
 (4) Vertragslehrern des Entlohnungsschemas II L
-- 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Hauptschulen, Sonderschulen, Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 430,60S jährlich;
-- 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Hauptschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 430,60S jährlich;
-- 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 788,60S jährlich;
-- 4. der Entlohnungsgruppe l 2b 2, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 353,90S jährlich.
-(5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 281,80S jährlich:
+- 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Hauptschulen, Sonderschulen, Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 437,10S jährlich;
+- 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Hauptschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 437,10S jährlich;
+- 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 800,40S jährlich;
+- 4. der Entlohnungsgruppe l 2b 2, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 359,20S jährlich.
+(5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 286,00S jährlich:
 - 1. Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die, ohne die im Abs.1 Z3 oder 4 angeführten Befähigungen aufzuweisen, in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden, und
 - 2. Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Hauptschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden;
-die Dienstzulage erhöht sich bei den an Polytechnischen Schulen verwendeten Vertragslehrern um 233,60S. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß §43 Abs.2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG1979 ausschließlich nach Z26.2 lit.b oder Z26.8 dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 84,70S und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 70,10S beträgt; Abs.4 ist auf diese Lehrer nicht anzuwenden.
-(6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 479,20S jährlich.
-(7) Vertragslehrern des Entlohnungsschemas II L im Sinne des §16a Z3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr.101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs.6 auf sie nicht anzuwenden ist, für jede Jahreswochenstunde eine Dienstzulage von 102,00S jährlich.
+die Dienstzulage erhöht sich bei den an Polytechnischen Schulen verwendeten Vertragslehrern um 237,10S. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß §43 Abs.2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG1979 ausschließlich nach Z26.2 lit.b oder Z26.8 dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 86,00S und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 71,20S beträgt; Abs.4 ist auf diese Lehrer nicht anzuwenden.
+(6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 486,40S jährlich.
+(7) Vertragslehrern des Entlohnungsschemas II L im Sinne des §16a Z3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr.101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs.6 auf sie nicht anzuwenden ist, für jede Jahreswochenstunde eine Dienstzulage von 103,50S jährlich.
 (8) Vertragslehrern des Entlohnungsschemas II L gebührt für die Dauer einer Verwendung als Klassenlehrer an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen eine Dienstzulage. Die Dienstzulage beträgt für jede Jahreswochenstunde der Verwendung als Klassenlehrer
-- 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z2 anzuwenden ist, 467,30S,
-- 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 709,30S,
-- 3. an geteilten einklassigen Volksschulen (Sonderschulen) 973,30 S
+- 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z2 anzuwenden ist, 474,30S,
+- 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 719,90S,
+- 3. an geteilten einklassigen Volksschulen (Sonderschulen) 987,90 S
 jährlich.
-(9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 822,50S jährlich.
+(9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 834,80S jährlich.
 
 ## § 44b
 <!-- {"label":"§ 44b","id":"NOR40001997","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 § 44b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Schulen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
-- 1. 7 689 S, wenn sie in einer Schülergruppe oder Klasse,
-- 2. 9 609 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand,
-- 3. 11 544 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen
+- 1. 7 804 S, wenn sie in einer Schülergruppe oder Klasse,
+- 2. 9 753 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen im selben Unterrichtsgegenstand,
+- 3. 11 717 S, wenn sie in zwei oder mehr Schülergruppen oder Klassen in verschiedenen Unterrichtsgegenständen
 leistungsdifferenzierten Unterricht erteilen.
 (2) Vertragslehrern des Entlohnungsschemas II L, die an Berufsschulen in den leistungsdifferenzierten Pflichtgegenständen im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts unterrichten, gebührt für die Dauer der Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
-- 1. 7 689 S, wenn sie in einer oder zwei,
-- 2. 9 609 S, wenn sie in drei oder vier,
-- 3. 10 617 S, wenn sie in fünf oder mehr
+- 1. 7 804 S, wenn sie in einer oder zwei,
+- 2. 9 753 S, wenn sie in drei oder vier,
+- 3. 10 776 S, wenn sie in fünf oder mehr
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 
 ## § 44c
 <!-- {"label":"§ 44c","id":"NOR40001998","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 § 44c. (1) Vertragslehrern (Vertragserziehern) des Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt - sofern nicht § 10 Abs. 9 BLVG anzuwenden ist - für die Dauer der Verwendung eine Erzieherzulage. Die Erzieherzulage beträgt jährlich
-in der Entlohnungsgruppe l 1 ........................... 46 041 S,
-in den Entlohnungsgruppen l 2a .......................... 40 670 S,
-in den Entlohnungsgruppen l 2b .......................... 33 808 S,
-in der Entlohnungsgruppe l 3 ........................... 25 394 S.
+in der Entlohnungsgruppe l 1 ........................... 46 732 S,
+in den Entlohnungsgruppen l 2a .......................... 41 280 S,
+in den Entlohnungsgruppen l 2b .......................... 34 315 S,
+in der Entlohnungsgruppe l 3 ........................... 25 775 S.
 § 60a Abs. 3, 4, 8 und 9 des Gehaltsgesetzes 1956 ist sinngemäß
 anzuwenden.
 (2) Vertragslehrern des Entlohnungsschemas II L, die zwar nicht in
@@ -1603,7 +1596,7 @@ Verwendungsdauer
 (2) Das zeitlich befristete Dienstverhältnis des Vertragsassistenten endet nach Ablauf einer Gesamtbestellungsdauer von vier Jahren, soweit nicht § 51 Abs. 3 Z 2 entgegensteht. Zeiten, die nicht in Vollbeschäftigung, aber mindestens im halben Beschäftigungsausmaß zurückgelegt worden sind, sind auf Antrag in diese Gesamtbestellungsdauer nur im halben Ausmaß einzurechnen. Hiedurch darf jedoch eine Gesamtbestellungsdauer von sechs Jahren nicht überschritten werden.
 (3) Das Dienstverhältnis des Vertragsassistenten verlängert sich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht, unabhängig vom Beschäftigungsausmaß um
 - 1. höchstens drei Jahre
-  - a) um Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG,
+  - a) um Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG,
   - b) beim Zusammentreffen von Zeiten nach lit. a mit Zeiten nach Z 2, wobei Zeiten nach Z 2 bis zu zwei Jahren berücksichtigt werden dürfen;
 - 2. höchstens zwei Jahre
   - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
@@ -1625,9 +1618,9 @@ Verwendungsdauer
   - b) für künstlerische oder künstlerisch-wissenschaftliche Fächer, für die ein Erwerb des Doktorates nach lit. a nicht vorgesehen ist oder auf Grund der Verwendung des Vertragsassistenten nicht in Betracht kommt, die Feststellung durch das zuständige Universitätsorgan getroffen ist, daß der Vertragsassistent eine dem Doktorat gleichzuwertende künstlerische oder künstlerisch-wissenschaftliche Eignung besitzt,
 - 3. der Vertragsassistent zusätzlich zu Z 2 lit. a oder b eine mindestens vierjährige Dienstzeit gemäß § 52 aufweist und
 - 4. der bisherige Verwendungserfolg des Vertragsassistenten in der Erfüllung der ihm übertragenen Aufgaben in Forschung (Entwicklung und Erschließung der Künste), Lehre und Verwaltung diese Verlängerung sachlich rechtfertigt.
-(3) § 176 Abs. 3 und 4 BDG 1979 ist bezüglich des Nachweises der in Abs. 2 Z 4 genannten Erfordernisse sinngemäß anzuwenden.
+(3) § 176 Abs. 3 und 4 BDG 1979 ist bezüglich des Nachweises der in Abs. 2 Z 4 genannten Erfordernisse sinngemäß anzuwenden. Weiters ist eine allfällige Tätigkeit als Mitglied eines Arbeitskreises für Gleichbehandlungsfragen zu berücksichtigen.
 (4) Die im Abs. 1 angeführte Zeit von sechs Jahren verlängert sich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht, um folgende zeitlich nach dem Ablauf des Dienstverhältnisses gemäß § 52 liegende Zeiträume:
-- 1. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG, eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG bis zu einem Höchstausmaß von drei Jahren,
+- 1. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG, eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG bis zu einem Höchstausmaß von drei Jahren,
 - 2. Zeiten, in denen der Vertragsassistent nach Art. VI des Bundesgesetzes BGBl. Nr. 612/1983 oder nach § 29f in der bis zum 30. Juni 1997 geltenden Fassung oder gemäß § 29h oder § 29i freizustellen war oder Anspruch auf Gewährung der erforderlichen freien Zeit hatte,
 - 3. Zeiten von Karenzurlauben gemäß § 29b Abs. 8.
 
@@ -1665,28 +1658,28 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 
 Monatsentgelt
 § 54. Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
---------------------------------------------------------------------
+____________________________________________________________________
 in der Entlohnungsstufe Schilling
---------------------------------------------------------------------
-1 23 112
-2 23 880
-3 24 654
-4 25 519
-5 27 386
-6 29 346
-7 31 308
-8 33 202
-9 35 162
-10 37 174
-11 38 956
-12 40 904
-13 42 851
-14 44 801
-15 46 746
-16 48 636
-17 51 099
-18 51 099
-19 54 788
+____________________________________________________________________
+1 23 459
+2 24 238
+3 25 024
+4 25 902
+5 27 797
+6 29 786
+7 31 778
+8 33 700
+9 35 689
+10 37 732
+11 39 540
+12 41 518
+13 43 494
+14 45 473
+15 47 447
+16 49 366
+17 51 865
+18 51 865
+19 55 610
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40019868","since":"1999-10-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -1762,28 +1755,28 @@ Dienstvertrag und Funktionsbezeichnung
 
 Monatsentgelt
 § 56. (1) Das Monatsentgelt des vollbeschäftigten Vertragsdozenten beträgt:
---------------------------------------------------------------------
+____________________________________________________________________
 in der Entlohnungsstufe Schilling
---------------------------------------------------------------------
-1 25 198
-2 25 966
-3 26 740
-4 32 413
-5 34 341
-6 36 268
-7 38 254
-8 40 151
-9 42 016
-10 43 963
-11 45 912
-12 47 859
-13 49 777
-14 51 954
-15 55 030
-16 58 719
-17 62 408
-18 62 408
-19 66 097
+____________________________________________________________________
+1 25 576
+2 26 355
+3 27 141
+4 32 899
+5 34 856
+6 36 812
+7 38 828
+8 40 753
+9 42 646
+10 44 622
+11 46 601
+12 48 577
+13 50 524
+14 52 733
+15 55 855
+16 59 600
+17 63 344
+18 63 344
+19 67 088
 (2) Bei der Überstellung eines Vertragsassistenten zum Vertragsdozenten gemäß § 55 Abs. 1 gebühren ihm die Entlohnungsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Entlohnungsstufe notwendig war, als Vertragsdozent zurückgelegt hätte.
 
 ## § 56a
@@ -1878,7 +1871,7 @@ Abgeltung der Lehr- und Prüfungstätigkeit
 <!-- {"label":"§ 58c","id":"NOR40002003","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Abfertigung
-§ 58c. (1) Abweichend von § 35 Abs. 2 Z 1 gebührt dem Vertragsprofessor eine Abfertigung nach einer ununterbrochenen fünfjährigen tatsächlichen Verwendung in dieser Funktion. Zeiten, in denen der Vertragsprofessor gemäß § 160 BDG 1979 freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG sind in die tatsächliche Verwendungsdauer einzurechnen.
+§ 58c. (1) Abweichend von § 35 Abs. 2 Z 1 gebührt dem Vertragsprofessor eine Abfertigung nach einer ununterbrochenen fünfjährigen tatsächlichen Verwendung in dieser Funktion. Zeiten, in denen der Vertragsprofessor gemäß § 160 BDG 1979 freigestellt war, Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG und eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG sind in die tatsächliche Verwendungsdauer einzurechnen.
 (2) Keine Abfertigung gebührt, wenn der Vertragsprofessor gleichzeitig in einem anderen Dienstverhältnis mit mindestens halbem Beschäftigungsausmaß zu einer inländischen Gebietskörperschaft steht.
 (3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 35 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
 
@@ -1923,36 +1916,35 @@ der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 
 Monatsentgelt des Entlohnungsschemas K
 § 61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
---------------------------------------------------------------------
+____________________________________________________________________
 in der Entlohnungsgruppe
----------------------------------------------------
-in der k 6 k 5 k 4 k 3 k 2 k 1
-Entlohnungs-
-stufe ---------------------------------------------------
+in der _______________________________________________________
+Entlohnungs- k 6 k 5 k 4 k 3 k 2 k 1
+stufe _______________________________________________________
 Schilling
---------------------------------------------------------------------
-1 16 678 18 187 18 717 21 831 19 875 22 149
-2 16 985 18 666 19 215 22 417 20 444 22 787
-3 17 291 19 150 19 716 23 003 21 014 23 425
-4 17 600 19 635 20 214 23 588 21 583 24 062
-5 17 918 20 118 20 712 24 174 22 154 24 699
-6 18 238 20 601 21 210 24 760 23 327 26 016
-7 18 558 21 084 21 710 25 345 24 503 27 331
-8 18 967 21 707 22 349 26 098 25 677 28 647
-9 19 377 22 327 22 990 26 852 26 852 29 962
-10 19 787 22 950 23 629 27 603 28 026 31 277
-11 20 196 23 570 24 270 28 358 29 200 32 593
-12 20 605 24 191 24 912 29 108 30 376 33 908
-13 21 014 24 812 25 550 29 861 31 551 35 223
-14 21 423 25 588 26 352 30 801 32 723 36 402
-15 21 831 26 368 27 152 31 744 33 899 37 521
-16 22 240 27 143 27 955 32 685 35 073 38 639
-17 22 653 27 919 28 755 33 626 36 155 39 758
-18 23 061 28 697 29 556 34 567 37 152 40 878
-19 23 469 29 474 30 355 35 506 38 151 42 107
-20 23 879 30 249 31 155 36 325 39 150 43 390
-21 24 290 31 024 31 956 37 143 40 149 44 674
-22 24 905 32 189 33 159 38 371 41 648 46 601
+____________________________________________________________________
+1 16 978 18 487 19 017 22 158 20 175 22 481
+2 17 285 18 966 19 515 22 753 20 751 23 129
+3 17 591 19 450 20 016 23 348 21 329 23 776
+4 17 900 19 935 20 517 23 942 21 907 24 423
+5 18 218 20 420 21 023 24 537 22 486 25 069
+6 18 538 20 910 21 528 25 131 23 677 26 406
+7 18 858 21 400 22 036 25 725 24 871 27 741
+8 19 267 22 033 22 684 26 489 26 062 29 077
+9 19 677 22 662 23 335 27 255 27 255 30 411
+10 20 087 23 294 23 983 28 017 28 446 31 746
+11 20 499 23 924 24 634 28 783 29 638 33 082
+12 20 914 24 554 25 286 29 545 30 832 34 417
+13 21 329 25 184 25 933 30 309 32 024 35 751
+14 21 744 25 972 26 747 31 263 33 214 36 948
+15 22 158 26 764 27 559 32 220 34 407 38 084
+16 22 574 27 550 28 374 33 175 35 599 39 219
+17 22 993 28 338 29 186 34 130 36 697 40 354
+18 23 407 29 127 29 999 35 086 37 709 41 491
+19 23 821 29 916 30 810 36 039 38 723 42 739
+20 24 237 30 703 31 622 36 870 39 737 44 041
+21 24 654 31 489 32 435 37 700 40 751 45 344
+22 25 279 32 672 33 656 38 947 42 273 47 300
 (2) Das Monatsengelt beginnt mit der Entlohnungsstufe 1.
 (3) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt bis zur Vollendung des 18. Lebensjahres 95% des Monatsentgelts der Entlohnungsstufe 1 der betreffenden Entlohnungsgruppe.
 
@@ -2126,65 +2118,65 @@ Monatsentgelt der Entlohnungsschemata v und h
 Vertragsbediensteten des Entlohnungsschemas v wird durch die
 Entlohnungsgruppe und in ihr durch die Entlohnungsstufe bestimmt und
 beträgt
---------------------------------------------------------------------
+____________________________________________________________________
 in der Entlohnungsgruppe
-in der -------------------------------------------------------
+in der ____________________________________________________
 Entlohnungs- v1 v2 v3 v4 v5
-stufe -------------------------------------------------------
+stufe ____________________________________________________
 Schilling
---------------------------------------------------------------------
-1 24 815 19 034 16 913 15 631 14 814
-2 24 815 19 485 17 118 15 929 14 997
-3 24 815 19 988 17 630 16 220 15 179
-4 26 217 21 013 17 989 16 512 15 362
-5 27 675 22 038 18 348 16 803 15 544
-6 29 623 23 063 18 706 17 095 15 727
-7 31 160 24 067 19 065 17 386 15 909
-8 32 800 25 142 19 424 17 678 16 091
-9 34 510 25 693 19 783 17 969 16 240
-10 35 568 26 243 20 141 18 261 16 389
-11 36 541 26 794 20 500 18 553 16 537
-12 37 095 27 344 20 859 18 844 16 686
-13 37 648 27 894 21 218 19 136 16 835
-14 38 202 28 446 21 576 19 427 16 983
-15 38 755 28 996 21 935 19 719 17 132
-16 39 309 29 547 22 294 20 010 17 280
-17 39 862 30 097 22 653 20 302 17 429
-18 40 416 30 648 23 011 20 593 17 578
-19 40 969 31 198 23 370 20 910 17 726
-20 41 523 31 749 23 729 21 218 17 875
-21 42 076 31 775 24 088 21 833 18 024
+____________________________________________________________________
+1 25 187 19 334 17 213 15 931 15 114
+2 25 187 19 785 17 418 16 229 15 297
+3 25 187 20 288 17 930 16 520 15 479
+4 26 610 21 328 18 289 16 812 15 662
+5 28 090 22 369 18 648 17 103 15 844
+6 30 067 23 409 19 006 17 395 16 027
+7 31 627 24 428 19 365 17 686 16 209
+8 33 292 25 519 19 724 17 978 16 391
+9 35 028 26 078 20 083 18 269 16 540
+10 36 102 26 637 20 443 18 561 16 689
+11 37 089 27 196 20 808 18 853 16 837
+12 37 651 27 754 21 172 19 144 16 986
+13 38 213 28 312 21 536 19 436 17 135
+14 38 775 28 873 21 900 19 727 17 283
+15 39 336 29 431 22 264 20 019 17 432
+16 39 899 29 990 22 628 20 310 17 580
+17 40 460 30 548 22 993 20 607 17 729
+18 41 022 31 108 23 356 20 902 17 878
+19 41 584 31 666 23 721 21 224 18 026
+20 42 146 32 225 24 085 21 536 18 175
+21 42 707 32 252 24 449 22 160 18 324
 (2) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten
 des Entlohnungsschemas h wird durch die Entlohnungsgruppe und in ihr
 durch die Entlohnungsstufe bestimmt und beträgt
---------------------------------------------------------------------
+____________________________________________________________________
 in der Entlohnungsgruppe
-in der -------------------------------------------------------
+in der ____________________________________________________
 Entlohnungs- h1 h2 h3 h4 h5
-stufe -------------------------------------------------------
+stufe ____________________________________________________
 Schilling
---------------------------------------------------------------------
-1 17 031 16 154 15 741 15 329 14 918
-2 17 237 16 453 16 040 15 571 15 101
-3 17 753 16 746 16 333 15 810 15 286
-4 18 115 17 040 16 628 16 048 15 469
-5 18 476 17 334 16 921 16 287 15 653
-6 18 837 17 627 17 215 16 525 15 836
-7 19 198 17 921 17 508 16 764 16 021
-8 19 560 18 214 17 801 17 003 16 204
-9 19 921 18 508 18 095 17 224 16 354
-10 20 283 18 802 18 389 17 447 16 504
-11 20 644 19 096 18 683 17 668 16 653
-12 21 004 19 389 18 976 17 889 16 803
-13 21 366 19 682 19 270 18 111 16 952
-14 21 727 20 022 19 563 18 332 17 102
-15 22 089 20 367 19 856 18 555 17 252
-16 22 450 20 730 20 150 18 776 17 401
-17 22 811 21 096 20 444 18 997 17 551
-18 23 172 21 456 20 738 19 219 17 701
-19 23 534 21 821 21 057 19 453 17 850
-20 23 895 22 183 21 366 19 683 18 000
-21 24 257 22 548 21 985 20 067 18 150
+____________________________________________________________________
+1 17 331 16 454 16 041 15 629 15 218
+2 17 537 16 753 16 340 15 871 15 401
+3 18 053 17 046 16 633 16 110 15 586
+4 18 415 17 340 16 928 16 348 15 769
+5 18 776 17 634 17 221 16 587 15 953
+6 19 137 17 927 17 515 16 825 16 136
+7 19 498 18 221 17 808 17 064 16 321
+8 19 860 18 514 18 101 17 303 16 504
+9 20 221 18 808 18 395 17 524 16 654
+10 20 587 19 102 18 689 17 747 16 804
+11 20 954 19 396 18 983 17 968 16 953
+12 21 319 19 689 19 276 18 189 17 103
+13 21 686 19 982 19 570 18 411 17 252
+14 22 053 20 322 19 863 18 632 17 402
+15 22 420 20 673 20 156 18 855 17 552
+16 22 787 21 041 20 452 19 076 17 701
+17 23 153 21 412 20 751 19 297 17 851
+18 23 520 21 778 21 049 19 519 18 001
+19 23 887 22 148 21 373 19 753 18 150
+20 24 253 22 516 21 686 19 983 18 300
+21 24 621 22 886 22 315 20 368 18 450
 (3) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
 (4) Abweichend von den Abs. 1 bis 3 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsschemata v und h bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 
@@ -2193,65 +2185,63 @@ Schilling
 
 Höhe des Monatsentgelts während der Ausbildungsphase
 § 72. (1) Während der Ausbildungsphase gebührt das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen v1, v2, v3 und v4 abweichend vom § 71 Abs. 1 in folgender Höhe:
---------------------------------------------------------------------
+____________________________________________________________________
 in der Entlohnungsgruppe
-in der -------------------------------------------------------
+in der ____________________________________________________
 Entlohnungs- v1 v2 v3 v4
-stufe -------------------------------------------------------
+stufe ____________________________________________________
 Schilling
---------------------------------------------------------------------
-1 23 575 18 083 16 067 14 850
-2 23 575 18 512 16 262 15 132
-3 23 575 18 988 16 749 15 409
-4 24 906 19 962 17 090 15 686
-5 26 291 20 936 17 430 15 963
-6 28 141 21 909 17 771 16 240
-7 29 602 22 864 18 112 16 517
-8 31 160 23 886 18 453 16 794
-9 32 785 24 408 18 793 17 071
-10 33 789 24 931 19 135 17 348
-11 34 715 25 454 19 475 17 625
-12 35 241 25 977 19 816 17 902
-13 35 766 26 500 20 157 18 178
-14 36 292 27 023 20 498 18 456
-15 36 818 27 546 20 838 18 733
-16 37 344 28 069 21 180 19 010
-17 37 870 28 592 21 520 19 286
-18 38 395 29 115 21 861 19 564
-19 38 921 29 638 22 202 19 865
-20 39 447 30 161 22 543 20 157
-21 39 973 30 186 22 883 20 741
-(2) Während der Ausbildungsphase gebührt das Monatsentgelt des
-vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen h1, h2
-und h3 abweichend vom § 71 Abs. 2 in folgender Höhe:
---------------------------------------------------------------------
+____________________________________________________________________
+1 23 929 18 383 16 367 15 150
+2 23 929 18 812 16 562 15 432
+3 23 929 19 288 17 049 15 709
+4 25 280 20 262 17 390 15 986
+5 26 685 21 250 17 730 16 263
+6 28 563 22 238 18 071 16 540
+7 30 046 23 207 18 412 16 817
+8 31 627 24 244 18 753 17 094
+9 33 277 24 774 19 093 17 371
+10 34 296 25 305 19 435 17 648
+11 35 236 25 836 19 775 17 925
+12 35 770 26 367 20 116 18 202
+13 36 302 26 898 20 459 18 478
+14 36 836 27 428 20 805 18 756
+15 37 370 27 959 21 151 19 033
+16 37 904 28 490 21 498 19 310
+17 38 438 29 021 21 843 19 586
+18 38 971 29 552 22 189 19 864
+19 39 505 30 083 22 535 20 165
+20 40 039 30 613 22 881 20 459
+21 40 573 30 639 23 226 21 052
+(2) Während der Ausbildungsphase gebührt das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen h1, h2 und h3 abweichend vom § 71 Abs. 2 in folgender Höhe:
+____________________________________________________________________
 in der Entlohnungsgruppe
-in der -------------------------------------------------------
+in der ____________________________________________________
 Entlohnungs- h1 h2 h3
-stufe -------------------------------------------------------
+stufe ____________________________________________________
 Schilling
---------------------------------------------------------------------
-1 16 180 15 346 14 954
-2 16 375 15 630 15 238
-3 16 865 15 909 15 516
-4 17 209 16 188 15 796
-5 17 552 16 467 16 075
-6 17 895 16 745 16 354
-7 18 239 17 025 16 633
-8 18 582 17 304 16 911
-9 18 925 17 583 17 190
-10 19 268 17 862 17 469
-11 19 611 18 140 17 748
-12 19 955 18 419 18 027
-13 20 298 18 698 18 307
-14 20 640 19 021 18 585
-15 20 984 19 348 18 864
-16 21 327 19 693 19 143
-17 21 671 20 041 19 422
-18 22 014 20 383 19 701
-19 22 357 20 730 20 004
-20 22 700 21 074 20 298
-21 23 043 21 421 20 886
+____________________________________________________________________
+1 16 480 15 646 15 254
+2 16 675 15 930 15 538
+3 17 165 16 209 15 816
+4 17 509 16 488 16 096
+5 17 852 16 767 16 375
+6 18 195 17 045 16 654
+7 18 539 17 325 16 933
+8 18 882 17 604 17 211
+9 19 225 17 883 17 490
+10 19 568 18 162 17 769
+11 19 911 18 440 18 048
+12 20 255 18 719 18 327
+13 20 602 18 998 18 607
+14 20 950 19 321 18 885
+15 21 299 19 648 19 164
+16 21 647 19 993 19 443
+17 21 996 20 342 19 722
+18 22 344 20 689 20 001
+19 22 692 21 041 20 304
+20 23 041 21 390 20 602
+21 23 389 21 742 21 199
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40002007","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
@@ -2259,26 +2249,26 @@ Schilling
 Funktionszulage
 § 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
 (2) Die Funktionszulage beträgt für Vertragsbedienstete
---------------------------------------------------------------------
+____________________________________________________________________
 in der Bewertungsgruppe Schilling
---------------------------------------------------------------------
-v1/2 4 746
-v1/3 5 945
-v1/4 14 350
---------------------------------------------------------------------
-v2/2 513
-v2/3 2 665
-v2/4 3 895
-v2/5 5 125
-v2/6 9 943
---------------------------------------------------------------------
-v3/2, h1/2 379
-v3/3, h1/3 1 333
-v3/4, h1/4 2 358
-v3/5 3 485
---------------------------------------------------------------------
-v4/2, h2/2 410
-v4/3, h2/3 974
+____________________________________________________________________
+v1/2 4 817
+v1/3 6 034
+v1/4 14 565
+____________________________________________________________________
+v2/2 521
+v2/3 2 705
+v2/4 3 953
+v2/5 5 202
+v2/6 10 092
+____________________________________________________________________
+v3/2, h1/2 385
+v3/3, h1/3 1 353
+v3/4, h1/4 2 393
+v3/5 3 537
+____________________________________________________________________
+v4/2, h2/2 416
+v4/3, h2/3 989
 (3) Durch die für die Bewertungsgruppen v1/4 und v2/6 vorgesehene Funktionszulage gelten alle Mehrleistungen des Vertragsbediensteten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (4) Ist ein Vertragsbediensteter des Entlohnungsschemas h einer niedrigeren Entlohnungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Entlohnungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Entlohnungsgruppe vorgesehene Funktionszulage anstelle der in seiner Entlohnungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, gebührt sie anstelle der in der höheren Entlohnungsgruppe vorgesehenen Funktionszulage.
 (5) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 4 an die Stelle der dauernden Betrauung einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der gemäß § 2e zuständigen Personalstelle ein Jahr übersteigen soll.
@@ -2291,14 +2281,14 @@ Fixes Monatsentgelt
 § 74. (1) Dem Vertragsbediensteten der Bewertungsgruppen v1/5, v1/6 und v1/7 gebührt anstelle des Monatsentgelts nach den §§ 71 oder 72 und einer Funktionszulage ein fixes Monatsentgelt nach Abs. 2.
 (2) Das fixe Monatsentgelt beträgt für Vertragsbedienstete
 1. in der Bewertungsgruppe v1/5
-a) für die ersten fünf Jahre .................... 82 287 S,
-b) ab dem sechsten Jahr .......................... 86 928 S,
+a) für die ersten fünf Jahre ................... 83 521 S,
+b) ab dem sechsten Jahr ........................ 88 232 S,
 2. in der Bewertungsgruppe v1/6
-a) für die ersten fünf Jahre ..................... 87 790 S,
-b) ab dem sechsten Jahr .......................... 92 431 S,
+a) für die ersten fünf Jahre ................... 89 107 S,
+b) ab dem sechsten Jahr ........................ 93 817 S,
 3. in der Bewertungsgruppe v1/7
-a) für die ersten fünf Jahre ..................... 92 431 S,
-b) ab dem sechsten Jahr .......................... 98 881 S.
+a) für die ersten fünf Jahre ................... 93 817 S,
+b) ab dem sechsten Jahr ........................ 100 364 S.
 (3) Auf die Vorrückung in das höhere Fixgehalt der betreffenden Bewertungsgruppe sind
 - 1. § 29c, § 29e Abs. 5 und § 29h Abs. 2 anzuwenden und
 - 2. Zeiten einzurechnen, die
@@ -2606,11 +2596,12 @@ gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 Abschnitt IX
 Schlußbestimmungen
 Sonderverträge und Teuerungszulage
-§ 95. (1) Das monatliche Sonderentgelt (mit Ausnahme der Kinderzulage) jener Vertragsbediensteten, mit denen vor dem 1. Jänner 1999 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1999 um 2,5% erhöht.
-(2) Ergeben sich bei der Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundesministers für Finanzen.
-(3) Eine Erhöhung nach den Abs. 1 und 2 ist jedoch nur dann vorzunehmen, wenn
+§ 95. (1) Das monatliche Sonderentgelt (mit Ausnahme der Kinderzulage) jener vollbeschäftigten Vertragsbediensteten, mit denen vor dem 1. Jänner 2000 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 2000 um 1,5%, mindestens aber um 300 S, erhöht.
+(1a) Bei teilbeschäftigten Vertragsbediensteten, mit denen vor dem 1. Jänner 2000 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 2000 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten.
+(2) Ergeben sich bei Anwendung der Abs. 1 und 1a im Endergebnis Restbeträge von 50 g und mehr, sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch Restbeträge von weniger als 50 g, sind diese zu vernachlässigen. Die nach den Abs. 1 und 1a erforderlichen Maßnahmen bedürfen nicht der im § 36 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
+(3) Eine Erhöhung nach den Abs. 1 bis 2 ist jedoch nur dann vorzunehmen, wenn
 - 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
-- 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
+- 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlassfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
 (4) Sofern es zur Anpassung des Monatsentgeltes und der im § 8a Abs. 1 angeführten Zulagen an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzulegen. Sie können für das Monatsentgelt und die einzelnen im § 8a Abs. 1 angeführten Zulagen auch verschieden hoch festgesetzt werden.
 (5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
 
