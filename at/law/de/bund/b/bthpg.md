@@ -51,12 +51,12 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 127/1999)
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40035018","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 1a","id":"NOR40058653","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
 
 **Übermittlung personenbezogener Daten über Einkünfte**
 § 1a. (1) Die Behörden des Bundes und der Länder, die Träger der Kranken-, Unfall- und Pensionsversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, den dieses Bundesgesetz vollziehenden Einrichtungen auf Verlangen diejenigen personenbezogenen Daten über Einkünfte zu übermitteln, von deren Höhe die Höhe wiederkehrender Leistungen nach diesem Bundesgesetz abhängig ist.
 (2) Nach Abs. 1 zu übermitteln sind Daten über
-- 1. die Höhe von Einkünften im Sinne des § 17a in Verbindung mit den §§ 15b Abs. 3, 15c Abs. 1 Z 1 bis 3, 17 Abs. 5 des Pensionsgesetzes 1965, BGBl. Nr. 340, und
+- 1. die Höhe von Einkünften im Sinne des § 17a in Verbindung mit den §§ 15 Abs. 4 und 17 Abs. 5 des Pensionsgesetzes 1965, BGBl. Nr. 340, und,
 - 2. die Höhe des Erwerbseinkommens im Sinne des § 1 Z 4 des Teilpensionsgesetzes, BGBl. I Nr. 138/1997.
 (3) Die Übermittlung von Daten nach Abs. 1 hat nach Möglichkeit automatisationsunterstützt zu erfolgen.
 (4) Sobald sie nicht mehr benötigt werden, sind nach Abs. 1 übermittelte Daten zu löschen oder zu vernichten.
@@ -184,16 +184,16 @@ der Ruhegenussbemessungsgrundlage. Das sich daraus ergebende Prozentausmaß ist 
 (3) Der Ruhegenuß darf 40% der Ruhegenußberechnungsgrundlage nach § 5a nicht unterschreiten.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40043470","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 6a","id":"NOR40058659","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
 
 **Nebengebührenzulage**
 § 6a. (1) Einem Bundestheaterbediensteten, der Anspruch auf Ruhegenuß hat, gebührt eine Nebengebührenzulage. Bundestheaterbediensteten, die gegen Auftrittshonorar verpflichtet oder bei denen Nebengebühren vertraglich ausgeschlossen waren, gebührt keine Nebengebührenzulage zum Ruhegenuß. Ihren Hinterbliebenen und Angehörigen gebührt keine Nebengebührenzulage zum Versorgungsgenuß.
 (2) Anspruchsbegründende Nebengebühren sind die den Bundestheaterbediensteten zukommenden Nebengebühren für Mehrdienstleistungen (in zeitlicher oder mengenmäßiger Hinsicht), für Erschwernisse oder für Gefährdungen.
-(3) Die im Durchschnitt gebührenden anspruchsbegründenden Nebengebühren sind in einem Nebengebührendurchschnittssatz zusammengefaßt, der 8,3 v. H. der Ruhegenußberechnungsgrundlage, höchstens jedoch 151,4 Euro beträgt.
+(3) Die im Durchschnitt gebührenden anspruchsbegründenden Nebengebühren sind in einem Nebengebührendurchschnittssatz zusammengefaßt, der 8,3 v. H. der Ruhegenußberechnungsgrundlage, höchstens jedoch 151,4 € beträgt.
 (4) Die Bemessungsgrundlage für die Nebengebührenzulage zum Ruhegenuß beträgt 80 v. H. des der Ruhegenußberechnungsgrundlage entsprechenden Nebengebührendurchschnittssatzes. Im Falle einer Kürzung der Ruhegenußbemessungsgrundlage nach § 5b Abs. 2 ist die Bemessungsgrundlage für die Nebengebührenzulage entsprechend zu kürzen.
 (5) Die Höhe der Nebengebührenzulage zum Ruhegenuß ergibt sich aus der Multiplikation der Bemessungsgrundlage nach Abs. 4 mit dem der Ruhegenußbemessung zugrunde liegenden Hundertsatz.
 (6) Die Nebengebührenzulage zum Versorgungsgenuß beträgt:
-- 1. für den überlebenden Ehegatten den gemäß § 17a dieses Bundesgesetzes in Verbindung mit § 15a Abs. 2, § 15b Abs. 1 und § 15c Abs. 1 des Pensionsgesetzes 1965 ermittelten Hundertsatz,
+- 1. für den überlebenden Ehegatten den gemäß § 17a dieses Bundesgesetzes in Verbindung mit § 15 Abs. 2, § 15b Abs. 1 und § 15c Abs. 1 des Pensionsgesetzes 1965 ermittelten Hundertsatz,
 - 2. für jede Halbwaise 24% und
 - 3. für jede Vollwaise 36%
 der Nebengebührenzulage zum Ruhegenuß.
