@@ -3819,40 +3819,6 @@ Gesetzliche Erben
 **Ausschließung der entferntern Verwandten.**
 § 751. Auf diese vier Linien der Verwandtschaft wird das Recht der Erbfolge in Ansehung eines frei vererblichen Vermögens eingeschränkt.
 
-## § 752
-<!-- {"label":"§ 752","id":"NOR12018477","since":"1991-01-01"} -->
-
-II. Gesetzliches Erbrecht legitimierter Kinder
-§ 752. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 656/1989)
-
-## § 753
-<!-- {"label":"§ 753","id":"NOR12018478","since":"1991-01-01"} -->
-
-§ 753. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 656/1989)
-
-## § 754
-<!-- {"label":"§ 754","id":"NOR12018479","since":"1991-01-01"} -->
-
-III. Der unehelichen Kinder.
-§ 754. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 656/1989)
-
-## § 755
-<!-- {"label":"§ 755","id":"NOR12018480","since":"1991-01-01"} -->
-
-IV. Gesetzliches Erbrecht zum Nachlaß legitimierter Kinder.
-§ 755. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 656/1989)
-
-## § 755a
-<!-- {"label":"§ 755a","id":"NOR12018481","since":"1991-01-01"} -->
-
-§ 755a. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 656/1989)
-
-## § 756
-<!-- {"label":"§ 756","id":"NOR12019261","since":"1991-01-01"} -->
-
-V. Gesetzliches Erbrecht zum Nachlaß unehelicher Kinder.
-§ 756. (Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 656/1989)
-
 ## § 757
 <!-- {"label":"§ 757","id":"NOR12018483","since":"1991-01-01","amended_by":"BGBl. Nr. 656/1989"} -->
 
