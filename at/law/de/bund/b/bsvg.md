@@ -1079,7 +1079,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 79. Ist der Pensionist (§ 4 Z. 1) oder ein Angehöriger des Pensionisten (§ 78) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40034996","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 80","id":"NOR40034960","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Arten der Erbringung der Leistungen, Kostenbeteiligung**
 § 80. (1) Die Leistungen werden als Sachleistungen, als Geldleistungen durch Kostenerstattung oder durch Kostenzuschüsse erbracht.
@@ -1168,26 +1168,6 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (3) Bei der Inanspruchnahme ärztlicher Hilfe durch einen Vertragsarzt oder in eigenen Einrichtungen (Vertragseinrichtungen) der Bauernkrankenversicherung hat der Erkrankte einen Krankenschein im Sinne des § 135 Abs. 3 erster und zweiter Satz ASVG vorzulegen.
 (4) Im Falle der Notwendigkeit der Inanspruchnahme ärztlicher Hilfe kann der Ersatz der Reise(Fahrt)kosten nach Maßgabe der Bestimmungen der Satzung gewährt werden. Bei der Festsetzung des Ausmaßes des Kostenersatzes ist auf die örtlichen Verhältnisse, auf den dem Versicherten für sich bzw. seinen Angehörigen bei Benützung des billigsten öffentlichen Verkehrsmittels erwachsenden Reisekostenaufwand und auf § 80 Bedacht zu nehmen; dies gilt auch bei Benützung eines Privatfahrzeuges. Die Satzung kann überdies bestimmen, daß nach diesen Grundsätzen festgestellte Reise(Fahrt)kosten bei Kindern und gebrechlichen Personen auch für eine Begleitperson gewährt werden. Die tatsächliche Inanspruchnahme der Behandlungsstelle ist in jedem Fall nachzuweisen.
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
-
-## § 85a
-<!-- {"label":"§ 85a","id":"NOR40015908","since":"2001-01-10"} -->
-
-**Behandlungsbeitrag-Ambulanz**
-§ 85a. (1) Für jede Inanspruchnahme einer ambulanten Behandlung nach diesem Abschnitt
-- 1. in Krankenanstalten, die über Landesfonds finanziert werden,
-- 2. in bettenführenden Vertragskrankenanstalten,
-- 3. in eigenen Einrichtungen der Versicherungsträger (mit Ausnahme der Sonderkrankenanstalten für Rehabilitation und der Ambulatorien für physikalische Medizin), soweit es sich nicht um eine Rehabilitationsmaßnahme oder Jugendlichen- oder Vorsorge-(Gesunden-)Untersuchung handelt,
-ist pro Ambulanzbesuch ein Behandlungsbeitrag zu zahlen. Liegt ein entsprechender Überweisungsschein vor, so beträgt der Behandlungsbeitrag 150 S, sonst 250 S. Der Behandlungsbeitrag darf pro Versicherten (Angehörigen) 1 000 S im Kalenderjahr nicht übersteigen. Er ist einmal im Kalenderjahr einzuheben.
-(2) Der Behandlungsbeitrag darf nicht eingehoben werden
-- 1. in medizinischen Notfällen (Abs. 3),
-- 2. in Fällen der Befundung und Begutachtung nach § 22 Abs. 3 zweiter Halbsatz KAG,
-- 3. für Personen, die auf Grund der Richtlinien nach § 31 Abs. 5 Z 16 ASVG von der Rezeptgebühr befreit sind oder die eine verminderte Rezeptgebühr (§ 86 Abs. 3) zu entrichten haben,
-- 4. für Personen, die Leistungen aus dem Versicherungsfall der Mutterschaft in Anspruch nehmen,
-- 5. für Personen, die Teile des Körpers nach § 76 Abs. 2 oder Blut(plasma) spenden,
-- 6. wenn Untersuchungs- oder Behandlungsmethoden erforderlich sind, die außerhalb der Krankenanstalt (eigenen Einrichtung) in angemessener Entfernung vom Wohnort des (der) Versicherten nicht in geeigneter Weise oder nur unzureichend zur Verfügung stehen.
-Dies gilt nicht, wenn der Ambulanzbesuch durch schuldhafte Beteiligung an einem Raufhandel bedingt ist oder sich als unmittelbare Folge von Trunkenheit oder Missbrauch von Suchtgiften erweist.
-(3) Ein medizinischer Notfall liegt vor, wenn Lebensgefahr besteht oder wenn die ambulante Behandlung unmittelbar eine stationäre Behandlung nach sich zieht.
-(4) Das Nähere über die Fälle, in denen nach den Abs. 2 und 3 kein Behandlungsbeitrag eingehoben werden darf, wird durch Verordnung des Bundesministers für soziale Sicherheit und Generationen geregelt.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40011656","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
