@@ -73,10 +73,10 @@ Die Behandlung als Abfall im öffentlichen Interesse kann auch dann geboten sein
 - 2. derjenige, der Abfälle ausführt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40261532","since":"1989-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR12134711","since":"1990-07-01","amended_by":"BGBl. Nr. 325/1990"} -->
 
 **Bemessungsgrundlage**
-§ 5. Bemessungsgrundlage ist – unbeschadet des § 23 – die Masse des Abfalls entsprechend dem Rohgewicht im Sinne des Taragesetzes, BGBl. Nr. 191/1963, in der jeweils geltenden Fassung.
+§ 5. Die Bemessungsgrundlage ist – unbeschadet des § 23 – die Masse des Abfalls entsprechend dem Rohgewicht im Sinne des Taragesetzes, BGBl. Nr. 130/1955, in der jeweils geltenden Fassung.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12134713","since":"1990-01-01"} -->
@@ -177,13 +177,15 @@ je angefangene Tonne.
 (4) Die mit den durchzuführenden Maßnahmen Betrauten sind über alle ihnen bei der Ausübung ihres Dienstes bekanntgewordenen Geschäfts- und Betriebsgeheimnisse zur Verschwiegenheit verpflichtet.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40261533","since":"1989-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR12134727","since":"1990-07-01","amended_by":"BGBl. Nr. 325/1990"} -->
 
 **Zwangsrechte**
-§ 17. (1) Der Landeshauptmann ist zuständige Behörde zur Entscheidung über die zur Sicherung oder Sanierung von Altlasten nach den §§ 30 bis 35 und 138 Wasserrechtsgesetz 1959, in der jeweils geltenden Fassung, §§ 79, 79a und 83 Gewerbeordnung 1973, in der jeweils geltenden Fassung, sowie gemäß des § 7 Sonderabfallgesetz 1983, in der jeweils geltenden Fassung, notwendigen Sanierungsmaßnahmen. Berufungsbehörden sind in Verfahren nach dem Wasserrechtsgesetz der Bundesminister für Land- und Forstwirtschaft, in Verfahren nach der Gewerbeordnung der Bundesminister für wirtschaftliche Angelegenheiten und in Verfahren nach dem Sonderabfallgesetz der Bundesminister für Umwelt, Jugend und Familie.
+§ 17. (1) Der Landeshauptmann ist zuständige Behörde zur Entscheidung über die zur Sicherung oder Sanierung von Altlasten nach den §§ 21a, 30 bis 35 und 138 (Anm. 1) Wasserrechtsgesetz 1959, in der jeweils geltenden Fassung, §§ 79, 79a und 83 Gewerbeordnung 1973, in der jeweils geltenden Fassung, sowie gemäß des § 7 Sonderabfallgesetz 1983, in der jeweils geltenden Fassung, notwendigen Sanierungsmaßnahmen. Berufungsbehörden sind in Verfahren nach dem Wasserrechtsgesetz der Bundesminister für Land- und Forstwirtschaft, in Verfahren nach der Gewerbeordnung der Bundesminister für wirtschaftliche Angelegenheiten und in Verfahren nach dem Sonderabfallgesetz der Bundesminister für Umwelt, Jugend und Familie.
 (2) Die mündliche Verhandlung in den Verfahren nach den in Abs. 1 genannten Rechtsvorschriften sowie nach Abs. 3 ist nach Möglichkeit unter einem durchzuführen.
 (3) Kann die Sicherung oder Sanierung nach anderen bundesrechtlichen Vorschriften nicht oder nicht in jenem Umfang angeordnet werden, daß dadurch die von der Altlast für die Gesundheit des Menschen oder die Umwelt ausgehenden Gefahren insbesondere für Boden, Gewässer und Luft abgewendet werden können, so hat der Landeshauptmann die betroffenen Liegenschaftseigentümer sowie die an deren Liegenschaft dinglich oder obligatorisch Berechtigten zu verpflichten, die notwendigen Sicherungs- oder Sanierungsmaßnahmen zu dulden. Hiebei ist in bestehende Rechte nicht im größeren Umfang einzugreifen, als dies zur Durchführung der Sicherung oder Sanierung erforderlich ist. Für das Verfahren ist § 16 sinngemäß anzuwenden.
 (4) Parteien im Verwaltungsverfahren sind die betroffenen Liegenschaftseigentümer und die an deren Liegenschaften dinglich oder obligatorisch Berechtigten, die betroffenen Wassernutzungsberechtigten sowie der Bund als Träger von Privatrechten (§ 18 Abs. 1) und die betroffenen Gemeinden.
+(_________________
+Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „Im § 17 Abs. 1 dritter Satz wird die Wendung „§§ 30 bis 35 und 138“ durch die Wendung „§§ 21a, 30 bis 35 und 138“ ersetzt.“. Richtig wäre: „Im § 17 Abs. 1 erster Satz ....“.)
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12134728","since":"1989-07-01"} -->
@@ -234,7 +236,7 @@ je angefangene Tonne.
 § 23. Sofern die Beitragsschuldner (§ 4) nicht über ausreichende Meßeinrichtungen verfügen, kann die Masse des Abfalls (§ 5) bis zum 1. Jänner 1991 auch durch die Umrechnung des Volumens in Masse ermittelt werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40261547","since":"1989-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR12134734","since":"1990-07-01","amended_by":"BGBl. Nr. 325/1990"} -->
 
 **Vollziehung**
 § 24. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Umwelt, Jugend und Familie betraut, soweit die Abs. 2 bis 5 nicht anderes bestimmen.
@@ -242,7 +244,7 @@ je angefangene Tonne.
 (3) Mit der Vollziehung des § 17 sind betraut
 - 1. der Bundesminister für Land- und Forstwirtschaft hinsichtlich der Anwendung von Vorschriften des Wasserrechtsgesetzes 1959,
 - 2. der Bundesminister für wirtschaftliche Angelegenheiten hinsichtlich der Anwendung von Vorschriften der Gewerbeordnung 1973.
-(4) Mit der Vollziehung des § 18 Abs. 2 bis 4 ist der Bundesminister für Justiz betraut.
+(4) Mit der Vollziehung des § 18 Abs. 2 und 3 ist der Bundesminister für Justiz betraut.
 (5) Mit der Vollziehung des § 20 hinsichtlich gewerblicher Betriebsanlagen und Bergbauanlagen ist der Bundesminister für wirtschaftliche Angelegenheiten betraut.
 
 ## Art. 7
