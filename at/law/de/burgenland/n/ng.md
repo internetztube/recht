@@ -129,7 +129,7 @@ Folgende Vorhaben bedürfen auf Flächen, die im rechtswirksamen Flächenwidmung
 (2) Die Instandsetzung von Anlagen, die im Sinne dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen bewilligt worden sind, ist vor Beginn der Instandsetzungsarbeiten der Behörde anzuzeigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12004889","since":"1994-01-06","amended_by":"LGBl. Nr. 1/1994"} -->
+<!-- {"label":"§ 10","id":"LBG40014714","since":"1995-09-05","amended_by":"LGBl. Nr. 54/1995"} -->
 
 **§ 10**
 **Ausgleich ökologischer Nachteile**
@@ -592,11 +592,11 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (7) Wenn über einen Antrag eine mündliche Verhandlung durchgeführt wird, ist diese nach Möglichkeit mit nach anderen Gesetzen erforderlichen mündlichen Verhandlungen zu verbinden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG12004890","since":"1994-01-06","amended_by":"LGBl. Nr. 1/1994"} -->
+<!-- {"label":"§ 51","id":"LBG40014715","since":"1995-09-05","amended_by":"LGBl. Nr. 54/1995"} -->
 
 **§ 51**
 **Auflagen, Befristungen, Bedingungen**
-(1) Eine Bewilligung nach diesem Gesetz ist zu befristen oder an Auflagen oder Bedingungen zu binden, wenn dies nach dem Zweck, der Art der Ausführung oder der Beschaffenheit des Vorhabens oder der Maßnahme erforderlich und möglich ist. Im Falle der Befristung sind dem Antragsteller durch Auflagen die Maßnahmen, die im Interesse des Schutzes und der Pflege der Natur nach Ablauf der Frist zu treffen sind, aufzutragen. Die sich aus der Bewilligung und den damit verbundenen Bedingungen und Auflagen ergebenden Rechte und Pflichten haften auf dem Grundstück und treffen die jeweils dinglich Berechtigten (Eigentümer, Servitutsberechtigte, Fruchtnießer), wobei diese Folge im Falle des § 50 Abs. 2 erst mit Erteilung der Zustimmung des Grundeigentümers oder der rechtskräftigen Enteignung oder der rechtskräfitgen Einräumung von Zwangsrechten eintritt. Soweit von einer naturschutzbehördlichen Bewilligung mehrere Grundstücke erfaßt werden und die Schutzziele ein Zusammenwirken der Betroffenen erfordern, können die erforderlichen auf die Betroffenheit abgestellten organisatorischen und verfahrensrechtlichen Vorkehrungen (Bildung von Gemeinschaften und Regelung der Willensbildung) auch durch Auflagen getroffen werden.
+(1) Eine Bewilligung nach diesem Gesetz ist zu befristen oder an Auflagen oder Bedingungen zu binden, wenn dies nach dem Zweck, der Art der Ausführung oder der Beschaffenheit des Vorhabens oder der Maßnahme erforderlich und möglich ist. Im Falle der Befristung sind dem Antragsteller durch Auflagen die Maßnahmen, die im Interesse des Schutzes und der Pflege der Natur nach Ablauf der Frist zu treffen sind, aufzutragen. Die sich aus der Bewilligung und den damit verbundenen Bedingungen und Auflagen ergebenden Rechte und Pflichten haften auf dem Grundstück und treffen die jeweils dinglich Berechtigten (Eigentümer, Servitutsberechtigte, Fruchtnießer), wobei diese Folge im Falle des § 50 Abs. 2 erst mit Erteilung der Zustimmung des Grundeigentümers oder der rechtskräftigen Enteignung oder der rechtskräftigen Einräumung von Zwangsrechten eintritt. Soweit von einer naturschutzbehördlichen Bewilligung mehrere Grundstücke erfaßt werden und die Schutzziele ein Zusammenwirken der Betroffenen erfordern, können die erforderlichen auf die Betroffenheit abgestellten organisatorischen und verfahrensrechtlichen Vorkehrungen (Bildung von Gemeinschaften und Regelung der Willensbildung) auch durch Auflagen getroffen werden.
 (2) Eine Versagung einer Bewilligung nach diesem Gesetz darf nicht erfolgen, wenn sich die Gründe dafür durch Auflagen beseitigen lassen. Hiedurch darf ein Vorhaben in seinem Wesen nicht verändert werden.
 (3) Umfaßt ein bewilligungspflichtiges Vorhaben mehr als eine bauliche Anlage und besteht nur hinsichtlich der Gesamtheit der baulichen Anlagen kein Versagungsgrund, so hat die Behörde festzulegen, in welcher Reichenfolge die baulichen Anlagen ausgeführt werden müssen, falls nicht die gleichzeitige Ausführung erfolgt.
 (4) Ergibt sich nach Rechtskraft einer Bewilligung, daß die jeweils wahrzunehmenden Schutzziele oder das öffentliche Interesse im Sinne des § 6 Abs. 5 oder die Voraussetzungen, die der Behörde als Grundlage für eine Ausnahmebewilligung gedient haben, durch die im Bewilligungsbescheid vorgeschriebenen Auflagen nicht hinreichend geschützt sind, kann die Behörde andere oder zusätzliche Auflagen unter Berücksichtigung der für die Bewilligung maßgeblichen Interessen vorschreiben.
