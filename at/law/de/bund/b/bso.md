@@ -1070,17 +1070,6 @@ Sie müssen im Besitze des erforderlichen Schifferpatentes sein.
 (5) Fahrzeuge, die nach bisherigem Recht nicht zulassungspflichtig waren und nunmehr einer Zulassung bedürfen, müssen innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung untersucht und zugelassen werden.
 (6) Die bisher geltenden Schiffahrtszeichen müssen innerhalb von drei Jahren nach Inkrafttreten dieser Verordnung durch die in Anlage B vorgeschriebenen Schiffahrtszeichen ersetzt werden; sie behalten solange ihre bisherige Bedeutung.
 
-## § 1604
-<!-- {"label":"§ 1604","id":"NOR40057159","since":"1976-04-01"} -->
-
-**Inkrafttreten**
-§ 16.04. (1) Diese Verordnung tritt am 1. April 1976 in Kraft.
-(2) Abweichend von Abs. 1 treten für Fahrzeuge, die am 31. März 1976 nach bisherigem Recht zugelassen waren oder einer Zulassung nicht unterlagen, in Kraft:
-- a) die §§ 13.11, erster Satz, und 13.19 am 1. April 1977,
-- b) die §§ 13.05 und 13.06 Abs. 2 am 1. April 1978,
-- c) die §§ 13.10 und 13.17 am 1. April 1979,
-- d) der § 13.11, zweiter Satz, am 1. April 1981.
-
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40057576","since":"1996-05-04"} -->
 
