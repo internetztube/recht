@@ -110,7 +110,7 @@ Wahrnehmung der Dienstgeberzuständigkeit
 (5) Die Zuständigkeit der Universitäten und der Universitäten für Künste zur weisungsfreien (autonomen) Besorgung der Dienstrechtsangelegenheiten ihrer Vertragsbediensteten bleibt durch die Abs. 1 bis 4 unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40010489","since":"2001-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40034665","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Aufnahme
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -315,7 +315,7 @@ _____________________________________________________________________
 § 12. Die Tätigkeit eines Verhandlungsschriftführers in Strafsachen ist der Entlohnungsgruppe c zuzuordnen, wenn diese Tätigkeit tatsächlich und nicht bloß fallweise mit mindestens sieben Verhandlungsstunden in der Woche erbracht wird. Andernfalls ist die Tätigkeit eines Verhandlungsschriftführers in Strafsachen der Entlohnungsgruppe d zuzuordnen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12099607","since":"1981-07-01","amended_by":"BGBl. Nr. 37/1981"} -->
+<!-- {"label":"§ 13","id":"NOR40034666","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Entlohnungsgruppe des Entlohnungsschemas II
 § 13. Die in der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979, BGBl. Nr. 333, geregelten Ernennungserfordernisse für die Beamten in handwerklicher Verwendung gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II.
@@ -550,7 +550,7 @@ Vorschuß und Geldaushilfe
 worden ist.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40031209","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 26","id":"NOR40034668","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -747,13 +747,13 @@ Heimaturlaub
 (4) Das Nähere ist durch Verordnung der Bundesregierung zu regeln, insbesondere inwieweit dem Vertragsbediensteten anläßlich des Heimaturlaubes für ihn, für seinen Ehegatten und für die bei der Bemessung der Kinderzulage berücksichtigten Kinder die Kosten der Reise vom Dienstort nach Österreich und zurück zu ersetzen sind.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR40010512","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 29a","id":"NOR40031213","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Sonderurlaub
+**Sonderurlaub**
 § 29a. (1) Dem Vertragsbediensteten kann auf sein Ansuchen aus wichtigen persönlichen oder familiären Gründen oder aus einem sonstigen besonderen Anlaß ein Sonderurlaub gewährt werden.
 (2) Für die Zeit des Sonderurlaubes behält der Vertragsbedienstete den Anspruch auf die vollen Bezüge.
 (3) Der Sonderurlaub darf nur gewährt werden, wenn keine zwingenden dienstlichen Erfordernisse entgegenstehen, und darf die dem Anlaß angemessene Dauer nicht übersteigen.
-(4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
+(4) Die Gesamtdauer der für ein Kalenderjahr gewährten Sonderurlaube darf das Ausmaß der auf zwölf Wochen entfallenden regelmäßigen Dienstzeit des Vertragsbediensteten nicht übersteigen.
 
 ## § 29b
 <!-- {"label":"§ 29b","id":"NOR40034670","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
@@ -884,22 +884,40 @@ ist, ist für die Dauer dieser Funktion unter Entfall der Bezüge außer Dienst 
 (2) Abweichend vom § 1 gilt Abs. 1 auch für alle übrigen Bundesbediensteten, die nicht Beamte sind, für Landesvertragslehrer nach § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172, und für land- und forstwirtschaftliche Landesvertragslehrer nach § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969.
 
 ## § 29j
-<!-- {"label":"§ 29j","id":"NOR12117143","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+<!-- {"label":"§ 29j","id":"NOR40031221","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Verhalten bei Gefahr
-§ 29j. Der Vertragsbedienstete, den keine mit Tätigkeiten nach § 1 Abs. 2 des Bundes-Bedienstetenschutzgesetzes - B-BSG, BGBl. I Nr. 70/1999, verbundene besondere Dienstpflichten insbesondere zur Hilfeleistung oder Gefahrenabwehr treffen und der bei ernster und unmittelbarer Gefahr für Leben und Gesundheit den Gefahrenbereich verläßt, darf deshalb im Zusammenhang mit seinem Dienstverhältnis weder benachteiligt, insbesondere nicht bei der dienstlichen Verwendung und dem beruflichen Aufstieg, noch aus diesem Grunde gekündigt oder entlassen werden. Das gleiche gilt, wenn ein Vertragsbediensteter unter Berücksichtigung seiner Kenntnisse und der zur Verfügung stehenden technischen Mittel selbst Maßnahmen zur Abwehr der Gefahr trifft, weil er die sonst zuständigen Personen nicht erreicht, es sei denn, seine Handlungsweise war grob fahrlässig.
+**Allgemeine Dienstfreistellung gegen Refundierung**
+§ 29j. (1) Dem Vertragsbediensteten kann auf Antrag die zur Ausübung einer im öffentlichen Interesse liegenden Tätigkeit erforderliche volle Dienstfreistellung unter Fortzahlung der laufenden Bezüge gewährt werden, wenn
+- 1. keine wichtigen dienstlichen Gründe entgegenstehen und
+- 2. dem Bund von der Einrichtung, für die der Vertragsbedienstete tätig werden soll, Ersatz nach Abs. 4 geleistet wird.
+Eine teilweise Dienstfreistellung ist unzulässig.
+(2) Für die Dauer der Ausübung einer Funktion in einer auf freiwilliger Mitgliedschaft beruhenden kollektivvertragsfähigen Berufsvereinigung öffentlich Bediensteter ist auf Antrag eine Dienstfreistellung unter Fortzahlung der vollen Bezüge zu gewähren, wenn dem Bund Ersatz nach Abs. 4 geleistet wird.
+(3) Eine teilweise Dienstfreistellung aus dem im Abs. 2 angeführten Anlass ist auf Antrag gegen anteiligen Ersatz zu gewähren, wenn der Verwendung im beantragten Ausmaß keine wichtigen dienstlichen Gründe entgegenstehen. Auf die teilweise Freistellung sind die §§ 50c und 50d Abs. 1 und 2 BDG 1979 anzuwenden. Die gleichzeitige oder aufeinander folgende Gewährung einer Freistellung und von Sonderurlaub aus diesem Anlass ist unzulässig.
+(4) Der Ersatz hat den dem Ausmaß der Dienstfreistellung entsprechenden laufenden Aktivitätsaufwand samt Nebenkosten für den Vertragsbediensteten zu umfassen.
 
 ## § 29k
-<!-- {"label":"§ 29k","id":"NOR12117144","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+<!-- {"label":"§ 29k","id":"NOR40034672","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Sicherheitsvertrauenspersonen, Sicherheitsfachkräfte
 § 29k. Sicherheitsvertrauenspersonen und Vertragsbedienstete, die als Sicherheitsfachkräfte oder als deren Fach- oder Hilfspersonal beschäftigt sind, dürfen wegen der Ausübung dieser Tätigkeit im Zusammenhang mit ihrem Dienstverhältnis weder benachteiligt, insbesondere nicht bei der dienstlichen Verwendung und dem beruflichen Aufstieg, noch aus diesem Grunde gekündigt oder entlassen werden.
 
 ## § 29l
-<!-- {"label":"§ 29l","id":"NOR12117145","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+<!-- {"label":"§ 29l","id":"NOR40031223","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Kontrollmaßnahmen
-§ 29l. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
+**Verhalten bei Gefahr**
+§ 29l. Der Vertragsbedienstete, den keine mit Tätigkeiten nach § 1 Abs. 2 des Bundes-Bedienstetenschutzgesetzes B-BSG, BGBl. I Nr. 70/1999, verbundene besondere Dienstpflichten insbesondere zur Hilfeleistung oder Gefahrenabwehr treffen und der bei ernster und unmittelbarer Gefahr für Leben und Gesundheit den Gefahrenbereich verläßt, darf deshalb im Zusammenhang mit seinem Dienstverhältnis weder benachteiligt, insbesondere nicht bei der dienstlichen Verwendung und dem beruflichen Aufstieg, noch aus diesem Grunde gekündigt oder entlassen werden. Das gleiche gilt, wenn ein Vertragsbediensteter unter Berücksichtigung seiner Kenntnisse und der zur Verfügung stehenden technischen Mittel selbst Maßnahmen zur Abwehr der Gefahr trifft, weil er die sonst zuständigen Personen nicht erreicht, es sei denn, seine Handlungsweise war grob fahrlässig.
+
+## § 29m
+<!-- {"label":"§ 29m","id":"NOR40031224","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Sicherheitsvertrauenspersonen, Sicherheitsfachkräfte**
+§ 29m. Sicherheitsvertrauenspersonen und Vertragsbedienstete, die als Sicherheitsfachkräfte oder als deren Fach- oder Hilfspersonal beschäftigt sind, dürfen wegen der Ausübung dieser Tätigkeit im Zusammenhang mit ihrem Dienstverhältnis weder benachteiligt, insbesondere nicht bei der dienstlichen Verwendung und dem beruflichen Aufstieg, noch aus diesem Grunde gekündigt oder entlassen werden.
+
+## § 29n
+<!-- {"label":"§ 29n","id":"NOR40031225","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Kontrollmaßnahmen**
+§ 29n. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12116818","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -1083,7 +1101,7 @@ Ausschreibung und Besetzung freier Planstellen für Vertragslehrer
 (3) Bei Vertragslehrern mit einer Gesamtverwendungsdauer im Lehrberuf an einer im §26 Abs.2 Z1 lit.b angeführten Einrichtung im Ausmaß von weniger als sieben Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40031228","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 40","id":"NOR40034673","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas I L
 § 40. (1) Das Entlohnungsschema I L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
@@ -1109,7 +1127,7 @@ aufweisen.
 (5) § 4 Abs. 4 und 5 BDG 1979 ist auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas I L anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40031229","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 41","id":"NOR40034674","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -1267,7 +1285,7 @@ Entlohnungsschema I L
 (4) Stehen mehrere Vertragslehrer des Entlohnungsschemas II L gleichzeitig zur Einreihung in das Entlohnungsschema I L heran und können nicht alle verwendet werden, so sind zunächst jene in das Entlohnungsschema I L einzureihen, die die längere Verwendungsdauer als Lehrer aufweisen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12117475","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 43","id":"NOR40034675","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas II L
 § 43. (1) Das Entlohnungsschema II L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
@@ -1276,7 +1294,7 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 - 2. § 4 Abs. 4 und 5 BDG 1979 auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas II L.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40013551","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 44","id":"NOR40034676","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
@@ -1307,7 +1325,7 @@ l 2b 1 734,4
 l 3 694,8
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40013552","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 44a","id":"NOR40034677","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -1544,14 +1562,11 @@ Teilrechtsfähigkeit
 - 2. die Universität (Universität der Künste) bzw. die betreffende Einrichtung über die erforderliche Bedeckung im Rahmen der Teilrechtsfähigkeit verfügt.
 
 ## § 49d
-<!-- {"label":"§ 49d","id":"NOR40019840","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 49d","id":"NOR40031262","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Freistellung
+**Freistellung**
 § 49d. (1) Der Rektor kann Universitätslehrern für Forschungs- bzw. Lehrzwecke (für Zwecke der Entwicklung und Erschließung der Künste), die in ihren wissenschaftlichen (künstlerischen) Aufgaben begründet sind, eine Freistellung von jenen Dienstpflichten gewähren, die ihre Anwesenheit an der Universität erfordern.
-(2) Wird eine solche Freistellung gewährt, so ist entsprechend dem
-- 1. § 29a (Sonderurlaub) oder
-- 2. § 29b Abs. 1 (Karenzurlaub)
-vorzugehen. Freistellungen nach Z 2 sind für Rechte, die von der Dauer des Dienstverhältnisses abhängig sind, zu berücksichtigen.
+(2) Eine Freistellung nach Abs. 1 kann unter Beibehaltung der Bezüge oder unter Entfall der Bezüge gewährt werden. Freistellungen unter Entfall der Bezüge sind für Rechte, die von der Dauer des Dienstverhältnisses abhängig sind, zu berücksichtigen.
 (3) Bei der Anwendung des Abs. 2 ist auf vermögenswerte Leistungen, die der Universitätslehrer auf Grund einer während der Freistellung ausgeübten Tätigkeit oder im Zusammenhang mit der Freistellung erhält, und notwendige Mehraufwendungen aus Anlass der Freistellung Bedacht zu nehmen.
 
 ## § 49e
@@ -1850,7 +1865,7 @@ der Semesterstunde anzurechnen.
 (7) Im Falle der Überstellung in die Entlohnungsgruppe u1 richten sich die Entlohnungsstufe und der nächste Vorrückungstermin nach dem Vorrückungsstichtag und der Zeit, die für die Vorrückung gemäß Abs. 2 dritter Satz maßgebend gewesen wäre. Zeiten, in denen die Vorrückung in der früheren Entlohnungsgruppe gehemmt gewesen ist, sind nicht zu berücksichtigen. Im Falle der Überstellung aus einer in § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppe ist von einer um vier Jahre verbesserten besoldungsrechtlichen Stellung auszugehen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40033176","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 50","id":"NOR40034681","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Abschnitt III
 Sonderbestimmungen für Vertragslehrer und Vertragsassistenten an
@@ -2196,7 +2211,7 @@ In diesen Fällen gilt das Erfordernis des Abs. 1 Z 1 nur dann als erfüllt, wen
 (4) Auf das Entlohnungsschema K ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, Abschnitt I anzuwenden. Nicht anzuwenden sind jedoch die Bestimmungen des Abschnittes I, die sich ausdrücklich auf die Entlohnungsschemata I oder II beziehen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12114671","since":"1997-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 60","id":"NOR40034687","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas K
 § 60. (1) Die im § 231b BDG 1979 und in der Anlage 1 zum BDG 1979 geregelten Ernennungserfordernisse für die Beamten des Krankenpflegedienstes gelten als Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas K. Hiebei entsprechen
@@ -2269,7 +2284,7 @@ Vergütung für Vertragsbedienstete des Krankenpflegedienstes
 (2) Soweit in diesem Abschnitt nicht anderes bestimmt ist, gilt Abschnitt I auch für die Entlohnungsschemata v und h.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12117496","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 65","id":"NOR40034708","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Einteilung
 § 65. (1) Das Entlohnungsschema v umfaßt die Entlohnungsgruppen v1 bis v5, das Entlohnungsschema h umfaßt die Entlohnungsgruppen h1 bis h5.
@@ -2339,7 +2354,7 @@ der Verwendungsgruppe A 7 die Entlohnungsgruppe h5.
 (8) Ein Vertragsbediensteter des Verwaltungsdienstes, der mit einer Leitungsfunktion gemäß § 9 des Bundesministeriengesetzes betraut wird, hat in der Regel die für die Ernennung von Beamten auf die betreffende Planstelle im Zusammenhang mit der Vor- und Ausbildung vorgeschriebenen gesetzlichen Ernennungserfordernisse zu erfüllen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40010587","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 66","id":"NOR40034709","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Ausbildungsphase
 § 66. (1) Unabhängig von der Zuordnung des Arbeitsplatzes zu einer Bewertungsgruppe sind die Vertragsbediensteten der Entlohnungsgruppen v1 bis v4, h1 und h2 am Beginn des Dienstverhältnisses bis zum Abschluß der Ausbildungsphase in die niedrigste Bewertungsgruppe ihrer Entlohnungsgruppe einzustufen.
@@ -2710,7 +2725,7 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 § 81. Die Verjährungsbestimmungen des § 18a sind auf alle im § 18a Abs. 1 und 2 umschriebenen Forderungen anzuwenden, über die bis zum 1. Juli 1997 noch nicht rechtskräftig entschieden worden ist. Dies gilt jedoch nicht für solche Forderungen, die Gegenstand eines am 1. Juli 1997 anhängigen Gerichtsverfahrens sind.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40034715","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 82","id":"NOR40034716","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Übergangsbestimmungen zu § 26
 § 82. (1) Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
@@ -2892,7 +2907,7 @@ Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und G
 § 88. Einstufungen auf Planstellen der Entlohnungsschemata I und II sind nach Ablauf des 31. Dezember 1998 nur mehr für Vertragsbedienstete zulässig, die einem dieser beiden Schemata bereits angehören.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40031300","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 89","id":"NOR40034718","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Überleitung
 § 89. (1) Ein Vertragsbediensteter, der einer der Entlohnungsgruppen a bis e oder p 1 bis p 5 angehört, kann durch schriftliche Erklärung seine Überleitung in die Entlohnungsschemata v oder h bewirken. Eine solche schriftliche Erklärung kann rechtswirksam frühestens am 1. Juli 2002 abgegeben werden. Sie ist rechtsunwirksam, wenn ihr der Vertragsbedienstete eine Bedingung beigefügt hat.
@@ -2945,6 +2960,13 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 - 1. an einer zweisprachigen Schule im Ausland zu unterrichten oder
 - 2. in der Betreuung und Unterstützung von Deutschlehrern im Unterricht an Schulen im Ausland oder in der Aus- und Fortbildung solcher Lehrer tätig zu sein,
 gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
+
+## § 92a
+<!-- {"label":"§ 92a","id":"NOR40031301","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+Lehrer an Akademien für Sozialarbeit
+§ 92a. (1) § 248b Abs. 1 bis 3 BDG 1979 ist auf Vertragslehrer der Entlohnungsgruppen l 2, l 1 und l pa an Akademien für Sozialarbeit anzuwenden.
+(2) Der Rechtsträger des Fachhochschul-Studienganges hat dem Bund den dem Ausmaß der Verwendung des Vertragslehrers am Fachhochschul-Studiengang entsprechenden Aktivitätsaufwand samt Nebenkosten zu erstatten.
 
 ## § 92c
 <!-- {"label":"§ 92c","id":"NOR40033163","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
@@ -3263,7 +3285,7 @@ im Sinne des Abschnittes IV des Vertragsbedienstetengesetzes 1948.
 (9) Den Vertragslehrern nach der Kunsthochschul-Dienstordnung, BGBl. Nr. 77/1972, sind spätestens bis zum Ablauf des 30. September 1989 Dienstverträge nach Abschnitt III des Vertragsbedienstetengesetzes 1948 anzubieten. Bei solchen Vertragslehrern, die die Erfordernisse für die Aufnahme nach der Anlage 1 zum BDG 1979 nicht erfüllen, aber seit mindestens zwei Jahren in einer Verwendung als Vertragslehrer nach der Kunsthochschul-Dienstordnung stehen, gelten die Ernennungserfordernisse durch diese Verwendung als erfüllt. Der Vertragslehrer hat innerhalb von zwei Monaten zu erklären, ob er das Angebot annimmt. Nimmt der Vertragslehrer innerhalb dieser Frist den angebotenen Vertrag nicht an, so endet das Dienstverhältnis mit Ablauf des Studienjahres, in das das Ende der gestellten Zweimonatsfrist fällt.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12161509","since":"1988-09-01"} -->
+<!-- {"label":"Art. 11","id":"NOR40035134","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 Artikel XI
 (Anm.: zu § 40 Abs. 2)
