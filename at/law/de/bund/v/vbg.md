@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12111990","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12114651","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
@@ -38,11 +38,11 @@ Anwendungsbereich
 (5) Durch Verordnung der Bundesregierung können weitere Gruppen von Vertragsbediensteten des Bundes von der Anwendung dieses Bundesgesetzes ausgenommen und von der Anwendung ausgenommene Gruppen der Anwendung dieses Bundesgesetzes unterstellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12097669","since":"1974-07-01","amended_by":"BGBl. Nr. 397/1975"} -->
+<!-- {"label":"§ 2","id":"NOR12113033","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Kollektivverträge
-§ 2. (1) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 5 durch Verordnung der Bundesregierung von der Anwendung dieses Bundesgesetzes ausgenommen, so bleiben die Bestimmungen dieses Bundesgesetzes oder der im § 1 Abs. 4 bezeichneten Dienstordnungen bis zu dem Tage rechtsverbindlich, an dem für sie ein Kollektivvertrag oder eine Satzung im Sinne des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, rechtswirksam wird.
-(2) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 5 durch Verordnung der Bundesregierung der Anwendung dieses Bundesgesetzes unterstellt, so erlöschen die Rechtswirkungen eines für sie geltenden oder nach § 13 des Arbeitsverfassungsgesetzes weiterwirkenden Kollektivvertrages, einer für sie geltenden Satzung (§ 18 des Arbeitsverfassungsgesetzes) oder der sonst für sie geltenden Bestimmungen in dem Zeitpunkt, in dem für sie die Bestimmungen dieses Bundesgesetzes wirksam werden.
+§ 2. (1) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 4 (Anm.: richtig ab 10. 8. 2002: § 1 Abs. 5) durch Verordnung der Bundesregierung von der Anwendung dieses Bundesgesetzes ausgenommen, so bleibt dieses Bundesgesetz bis zu dem Tage rechtsverbindlich, an dem für diese Gruppen ein Kollektivvertrag oder eine Satzung im Sinne des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, rechtswirksam wird.
+(2) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 4 durch Verordnung der Bundesregierung der Anwendung dieses Bundesgesetzes unterstellt, so erlöschen die Rechtswirkungen eines für sie geltenden oder nach § 13 des Arbeitsverfassungsgesetzes weiterwirkenden Kollektivvertrages, einer für sie geltenden Satzung (§ 18 des Arbeitsverfassungsgesetzes) oder der sonst für sie geltenden Bestimmungen in dem Zeitpunkt, in dem für sie die Bestimmungen dieses Bundesgesetzes wirksam werden.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR12113034","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -125,6 +125,13 @@ in begründeten Ausnahmefällen absehen.
 
 Übernahme aus einem anderen Bundesdienstverhältnis
 § 3a. Wird ein Bediensteter aus einem Bundesdienstverhältnis, auf das die Bestimmungen dieses Bundesgesetzes nicht anzuwenden waren, in ein Dienstverhältnis übernommen, das in den Anwendungsbereich dieses Bundesgesetzes fällt, so ist er vom Zeitpunkt der Übernahme an so zu behandeln, als ob er schon während der Zeit des früheren Dienstverhältnisses Vertragsbediensteter nach diesem Bundesgesetz gewesen wäre. Auf die Berücksichtigung dieser Zeit für die Bemessung der Abfertigung im nachfolgenden Dienstverhältnis ist jedoch § 35 Abs. 5 Z 3 anzuwenden.
+
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR12113037","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+Übernahme durch ein anderes Ressort
+§ 3b. (1) Strebt ein Vertragsbediensteter seine Übernahme durch ein anderes Ressort an und fordert ihn dieses an, ist das anfordernde Ressort nach Ablauf von fünf Monaten nach dem Einlangen der Anforderung berechtigt, mit Wirksamkeit ab dem nächstfolgenden Monatsersten in das zu diesem Zeitpunkt aufrechte Dienstverhältnis mit dem Vertragsbediensteten anstelle des abgebenden Ressorts einzutreten.
+(2) Abs. 1 ist abweichend vom § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12094511","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
@@ -380,6 +387,19 @@ Auszahlung
 (3) Ist der sich nach Durchführung der der auszahlenden Stelle obliegenden Abzüge ergebende Betrag nicht durch 10 Groschen teilbar, so sind Restbeträge bis einschließlich fünf Groschen zu vernachlässigen und Restbeträge von mehr als fünf Groschen als volle 10 Groschen auszuzahlen.
 (4) Der Vertragsbedienstete ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß das Monatsentgelt, die Kinderzulage und die Sonderzahlung spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen. Die im ersten Satz angeführte Verpflichtung gilt nicht für Vertragsbedienstete, die für den vorübergehenden Bedarf aufgenommen werden.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR12113038","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+**Verjährung**
+§ 18a. (1) Der Anspruch auf Leistungen nach diesem Bundesgesetz verjährt, wenn er nicht innerhalb von drei Jahren geltend gemacht wird, nachdem die anspruchsbegründende Leistung erbracht worden oder der anspruchsbegründende Aufwand entstanden ist.
+(2) Das Recht auf Rückforderung zu Unrecht entrichteter Leistungen (Übergenüsse) verjährt nach drei Jahren ab ihrer Entrichtung.
+(3) Was trotz Verjährung geleistet worden ist, kann nicht zurückgefordert werden.
+(4) Die Bestimmungen des bürgerlichen Rechts über die Hemmung und Unterbrechung der Verjährung sind mit der Maßgabe anzuwenden, daß die schriftliche Geltendmachung eines noch nicht verjährten Anspruches durch den Vertragsbediensteten gegenüber dem Dienstgeber oder gegenüber der Finanzprokuratur die Verjährung unterbricht.
+(5) Bringt der Vertragsbedienstete innerhalb von drei Monaten
+- 1. nach Erhalt einer endgültigen abschlägigen Entscheidung oder
+- 2. – falls der Dienstgeber binnen zwölf Monaten keine endgültige Entscheidung trifft nach Ablauf dieser Frist
+keine Klage ein, so gilt die Unterbrechung als nicht eingetreten.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12096242","since":"1969-03-01","amended_by":"BGBl. Nr. 281/1971"} -->
 
@@ -392,10 +412,10 @@ Auszahlung
 (6) Die Vorrückung findet an dem auf die Vollendung des zweijährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin). Die zweijährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März bzw. 30. September endet.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12099092","since":"1980-01-01","amended_by":"BGBl. Nr. 562/1979"} -->
+<!-- {"label":"§ 20","id":"NOR12113039","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Dienstzeit
-§ 20. Für die Dienstzeit des Vertragsbediensteten gelten die §§ 48 bis 50 des Beamten-Dienstrechtsgesetzes 1979 sinngemäß.
+§ 20. Auf die Dienstzeit des Vertragsbediensteten sind die §§ 47a bis 50 BDG 1979 anzuwenden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12110528","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -625,24 +645,22 @@ Verfall des Erholungsurlaubes
 § 27h. Der Anspruch auf Erholungsurlaub verfällt, wenn der Vertragsbedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat der Vertragsbedienstete einen Karenzurlaub nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den dieser Karenzurlaub das Ausmaß von zehn Monaten übersteigt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12108370","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 28","id":"NOR12113042","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Unterbrechung des Erholungsurlaubes und
-Verhinderung des Urlaubsantrittes
+**Unterbrechung des Erholungsurlaubes und Verhinderung des Urlaubsantrittes**
 § 28. (1) Die Vereinbarung über den Verbrauch des Erholungsurlaubes schließt eine aus besonderen dienstlichen Rücksichten gebotene abändernde Anordnung nicht aus. Der Antritt oder die Fortsetzung des Erholungsurlaubes ist, sobald es der Dienst zuläßt, zu ermöglichen.
-(2) Konnte ein Vertragsbediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Vertragsbedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschriften 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29d Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Vertragsbediensteten nicht zumutbar ist.
+(2) Konnte ein Vertragsbediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Vertragsbedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschriften 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29f Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Vertragsbediensteten nicht zumutbar ist.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR12111995","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 28a","id":"NOR12113043","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Entschädigung für den Erholungsurlaub
 § 28a. (1) Der Vertragsbedienstete hat Anspruch auf eine Entschädigung, wenn das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes endet (Urlaubsentschädigung).
 (2) Die Urlaubsentschädigung gebührt in der Höhe jenes Teiles des Monatsentgeltes und der Kinderzulage, der dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wäre, wenn er diesen in dem Kalenderjahr verbraucht hätte, in dem der Urlaubsanspruch entstanden ist.
 (3) Endet das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes während einer Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG durch
-- 1. Entlassung ohne Verschulden des Vertragsbediensteten,
-- 2. begründeten vorzeitigen Austritt des Vertragsbediensteten,
-- 3. Kündigung durch den Dienstgeber oder
-- 4. einvernehmliche Auflösung,
+- 1. begründeten vorzeitigen Austritt des Vertragsbediensteten,
+- 2. Kündigung durch den Dienstgeber oder
+- 3. einvernehmliche Auflösung,
 so ist der Berechnung der Urlaubsentschädigung jenes Beschäftigungsausmaß zugrunde zu legen, das in dem Urlaubsjahr, in dem der zu entschädigende Urlaubsanspruch entstanden ist, für den Vertragsbediensteten überwiegend maßgebend war.
 (4) Ein Anspruch auf Urlaubsentschädigung besteht nicht, wenn
 - 1. der Vertragsbedienstete in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen wird,
@@ -686,7 +704,7 @@ Sonderurlaub
 (4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundesministers für Finanzen.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR12110541","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 29b","id":"NOR12114658","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Karenzurlaub
 § 29b. (1) Dem Vertragsbediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
@@ -707,10 +725,33 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt werd
 (9) Abs. 8 und § 30 Abs. 1 Z 7 sind auf alle Bundesbediensteten anzuwenden, nicht jedoch auf Beamte und auf Bedienstete, für die die Bundesforste-Dienstordnung 1986, BGBl. Nr. 298, gilt.
 
 ## § 29c
-<!-- {"label":"§ 29c","id":"NOR12104875","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 29c","id":"NOR12113046","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
-Pflegeurlaub
-§ 29c. (1) Dem Vertragsbediensteten ist auf sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn er sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), solange er während dieses Zeitraumes seinen Wohnsitz im Inland hat, längstens jedoch bis zur Vollendung des 30. Lebensjahres des Kindes. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
+Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
+§ 29c. (1) Die Zeit eines Karenzurlaubes ist, soweit im folgenden nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
+(2) Die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG bleibt für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
+(3) Die Zeit des Karenzurlaubes nach § 29b Abs. 4 Z 1 wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
+(4) Die Zeit eines Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, in den nachstehend angeführten Fällen bis zum jeweils angeführten zeitlichen Höchstausmaß zu berücksichtigen,
+- 1. wenn der Karenzurlaub kraft Gesetzes eintritt: für die Dauer des Anlasses des Karenzurlaubes;
+- 2. wenn der Karenzurlaub
+  - a) zur Begründung eines Dienstverhältnisses gemäß §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
+  - b) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, oder
+  - c) zur Ausbildung des Vertragsbediensteten für seine dienstliche Verwendung
+gewährt worden ist: für alle von Z 2 erfaßten Karenzurlaube insgesamt drei Jahre.
+(5) In den Fällen des Abs. 4 Z 2 bedarf die Berücksichtigung für zeitabhängige Rechte eines Antrages.
+(6) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 4 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
+
+## § 29d
+<!-- {"label":"§ 29d","id":"NOR12113047","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+Auswirkungen des Karenzurlaubes auf den Arbeitsplatz
+§ 29d. Mit dem Antritt eines die Dauer von sechs Monaten übersteigenden Karenzurlaubes ist, wenn gesetzlich nichts anderes bestimmt ist, die Abberufung des Vertragsbediensteten von seinem Arbeitsplatz verbunden. In den letzten zwölf Monaten vor Antritt des Karenzurlaubes zurückgelegte Karenzurlaubszeiten sind für die Berechnung der Sechsmonatsfrist zusammenzuzählen.
+
+## § 29e
+<!-- {"label":"§ 29e","id":"NOR12113048","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+Karenzurlaub zur Pflege eines behinderten Kindes
+§ 29e. (1) Dem Vertragsbediensteten ist auf sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn er sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), solange er während dieses Zeitraumes seinen Wohnsitz im Inland hat, längstens jedoch bis zur Vollendung des 30. Lebensjahres des Kindes. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
 (2) Eine gänzliche Beanspruchung der Arbeitskraft im Sinne des Abs. 1 liegt vor, solange das behinderte Kind
 - 1. das Alter für den Beginn der allgemeinen Schulpflicht (§ 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76) noch nicht erreicht hat und ständiger persönlicher Hilfe und Pflege bedarf,
 - 2. während der Dauer der allgemeinen Schulpflicht wegen Schulunfähigkeit (§ 15 des Schulpflichtgesetzes 1985) entweder von der allgemeinen Schulpflicht befreit ist oder ständiger persönlicher Hilfe und Pflege bedarf,
@@ -723,11 +764,11 @@ Pflegeurlaub
 - 2. das Ausschöpfen der ursprünglich verfügten Dauer des Karenzurlaubes für den Vertragsbediensteten eine Härte bedeuten würde und
 - 3. keine wichtigen dienstlichen Interessen entgegenstehen.
 
-## § 29d
-<!-- {"label":"§ 29d","id":"NOR12106630","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+## § 29f
+<!-- {"label":"§ 29f","id":"NOR12113049","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Pflegefreistellung
-§ 29d. (1) Der Vertragsbedienstete hat - unbeschadet des § 29a - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
+§ 29f. (1) Der Vertragsbedienstete hat - unbeschadet des § 29a - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder
 - 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15b Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
 (2) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Beamten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt.
@@ -739,11 +780,11 @@ Pflegefreistellung
 (6) Ändert sich das Beschäftigungsausmaß des Vertragsbediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hiebei auf volle Stunden aufzurunden.
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 
-## § 29e
-<!-- {"label":"§ 29e","id":"NOR12112009","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+## § 29g
+<!-- {"label":"§ 29g","id":"NOR12113050","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Dienstfreistellung für Gemeindemandatare
-§ 29e. (1) Dem vollbeschäftigten Vertragsbediensteten, der
+§ 29g. (1) Dem vollbeschäftigten Vertragsbediensteten, der
 - 1. Bürgermeister oder
 - 2. Bezirksvorsteher oder
 - 3. Bezirksvorsteher-Stellvertreter oder
@@ -763,15 +804,7 @@ nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zuläs
   - a) Bezüge nach § 8a (mit Ausnahme der Kinderzulage) und
   - b) sonstigen Entlohnungsbestandteile, die bei einem Beamten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, beitragspflichtig wären.
 (7) Auf die dem Vertragsbediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung ist § 13 Abs. 2, 2a und 11 des Gehaltsgesetzes 1956 anzuwenden.
-(8) Die Abs. 1 bis 7 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden, nicht jedoch auf Bedienstete, für die die Bundesforste-Dienstordnung 1986 gilt.
-
-## § 29f
-<!-- {"label":"§ 29f","id":"NOR12112010","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
-
-Dienstfreistellung wegen Ausübung eines Mandates im Nationalrat, im
-Bundesrat oder in einem Landtag und Außerdienststellung
-§ 29f. (1) Die §§ 17 bis 19 BDG 1979 und § 13 Abs. 5 bis 9 und 9a erster und zweiter Satz des Gehaltsgesetzes 1956 sind auf Vertragsbedienstete anzuwenden.
-(2) Abweichend vom § 1 gilt Abs. 1 auch für alle übrigen Bundesbediensteten, die nicht Beamte sind, für Landesvertragslehrer nach § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172, und für land- und forstwirtschaftliche Landesvertragslehrer nach § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969.
+(8) Die Abs. 1 bis 7 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12105413","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
@@ -941,16 +974,16 @@ Sonderverträge
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Funktion nach § 9 Z 1 bis 3 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, oder mit einer Leitungsfunktion an nachgeordneten Dienststellen befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12104072","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
+<!-- {"label":"§ 37","id":"NOR12113053","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 ABSCHNITT II
 Sonderbestimmungen für Vertragsbedienstete im Lehramt
 -----------------------------------------------------
 Anwendungsbereich
 § 37. (1) Die Bestimmungen dieses Abschnittes gelten für Vertragslehrer des Bundes. Vertragslehrer im Sinne dieses Abschnittes sind Vertragsbedienstete, die im Lehramt oder an Bundeserziehungsanstalten, Bundeskonvikten, Blindeninstituten, Taubstummeninstituten oder an gleichartigen Anstalten als Erzieher verwendet werden.
-(2) Auf Vertragslehrer finden, soweit in diesem Abschnitt nicht anderes bestimmt ist, die Bestimmungen des Abschnittes I - ausgenommen § 1 Abs. 3 lit. c - Anwendung.
+(2) Auf Vertragslehrer finden, soweit in diesem Abschnitt nicht anderes bestimmt ist, die Bestimmungen des Abschnittes I - ausgenommen § 1 Abs. 3 Z 2 - Anwendung.
 (3) Soll ein Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L an Schulen bzw. Schülerheimen auch an Universitäten (Hochschulen) verwendet werden, so ist § 201 BDG 1979 sinngemäß anzuwenden.
-(4) Der Besetzung einer freien Planstelle eines Vertragslehrers hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren ist § 203 Abs. 2 bis 6 BDG 1979 anzuwenden.
+(4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf Vertragslehrer nicht anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12110780","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
@@ -1076,11 +1109,12 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (12) Die Aliquotierungsbestimmungen des § 58 Abs. 7 des Gehaltsgesetzes 1956 sind auf die Dienstzulagen nach den Abs. 5 bis 11 anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12098104","since":"1977-06-01","amended_by":"BGBl. Nr. 319/1977"} -->
+<!-- {"label":"§ 42","id":"NOR12113070","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Überstellung
 § 42. (1) Wird ein Vertragslehrer aus dem Entlohnungsschema II L in ein anderes Entlohnungsschema überstellt, so ist der für die neue Entlohnungsgruppe geltende Vorrückungsstichtag so zu ermitteln, als ob der Vertragsbedienstete bzw. Vertragslehrer in diesem Zeitpunkt in die neue Entlohnungsgruppe aufgenommen worden wäre.
-(2) Wird aus Anlaß der Überstellung das Beschäftigungsausmaß herabgesetzt oder lag das bisherige Beschäftigungsausmaß über der für Vollbeschäftigung im Entlohnungsschema I L vorgeschriebenen Höchstwochenstundenzahl, ist bei Anwendung des § 15 Abs. 8 die Ergänzungszulage von dem Monatsentgelt zu berechnen, das dem Vertragslehrer im Entlohnungsschema II L unter Zugrundelegung des neuen Beschäftigungsausmaßes, höchstens jedoch des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes gebührt hätte.
+(2) Für die Ermittlung einer allfälligen Ergänzungszulage nach § 15 Abs. 8 ist als Vergleichsbezug der bisherigen Einstufung anstelle des Entgelts, das dem Vertragslehrer im Entlohnungsschema II L gebührt, jenes Monatsentgelt heranzuziehen, das dem Vertragslehrer in seiner Einstufung im Entlohnungsschema II L gebührt hätte, wenn auf dieses Schema die für das Entlohnungsschema I L maßgebenden Entlohnungsvorschriften anzuwenden wären.
+(3) Wird aus Anlaß der Überstellung das Beschäftigungsausmaß herabgesetzt oder lag das bisherige Beschäftigungsausmaß über der für Vollbeschäftigung im Entlohnungsschema I L vorgeschriebenen Höchstwochenstundenzahl, ist für die Ermittlung einer allfälligen Ergänzungszulage das gemäß Abs. 2 für die bisherige Verwendung heranzuziehende Monatsentgelt unter Zugrundelegung des neuen Beschäftigungsausmaßes, höchstens jedoch des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes heranzuziehen.
 
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR12104120","since":"1992-01-01","amended_by":"BGBl. Nr. 372/1989"} -->
@@ -1289,7 +1323,7 @@ anzuwenden.
 (8) Die Bestimmungen des §24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des §46 Abs.2 bis 6 gilt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12106641","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 47","id":"NOR12114661","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Ferien und Urlaub
 § 47. (1) An Stelle der §§ 27 bis 28c ist auf die Ferien und den Urlaub der Vertragslehrer § 219 Abs. 1 bis 5 BDG 1979 anzuwenden.
@@ -1305,16 +1339,16 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 - 6. § 29d Abs. 6 Satz 2 und Abs. 7 sind nicht anzuwenden.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR12109554","since":"1994-10-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 47a","id":"NOR12113057","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Dienstfreistellung für Gemeindemandatare
-§ 47a. (1) § 29e ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
-- 1. Durch die Gewährung der erforderlichen freien Zeit gemäß § 29e Abs. 2 Z 2 dürfen nicht mehr als 36 und bei Bürgermeistern nicht mehr als 72 Unterrichtsstunden je Schuljahr entfallen.
+§ 47a. (1) § 29g ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
+- 1. Durch die Gewährung der erforderlichen freien Zeit gemäß § 29g Abs. 2 Z 2 dürfen nicht mehr als 36 und bei Bürgermeistern nicht mehr als 72 Unterrichtsstunden je Schuljahr entfallen.
 - 2. Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Semesters vier Unterrichtsstunden, bei Bürgermeistern acht Unterrichtsstunden nicht überschreiten.
 - 3. Die Dienstfreistellung darf das Ausmaß von 90 Unterrichtsstunden je Semester nicht übersteigen und ist in vollen Unterrichtsstunden zu gewähren. Sie soll im Monatsdurchschnitt innerhalb eines Semesters 20 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
 - 4. Für die Tätigkeit als Gemeindemandatar darf eine über die Maßnahmen nach Z 1 bis 3 hinausgehende Lehrpflichtermäßigung nicht gewährt werden.
-- 5. Die datums- und uhrzeitmäßige Festlegung nach § 29e Abs. 5 ist nicht erforderlich, wenn die Zeit der Dienstfreistellung auf Grund der Lehrfächerverteilung im Stundenplan bereits berücksichtigt ist.
-(2) § 29e ist auf Vertragslehrer, die eine im § 8 Abs. 1 BDG 1979 angeführte Leitungsfunktion ausüben, und auf Klassenlehrer nicht anzuwenden.
+- 5. Die datums- und uhrzeitmäßige Festlegung nach § 29g Abs. 5 ist nicht erforderlich, wenn die Zeit der Dienstfreistellung auf Grund der Lehrfächerverteilung im Stundenplan bereits berücksichtigt ist.
+(2) § 29g ist auf Vertragslehrer, die eine im § 8 Abs. 1 BDG 1979 angeführte Leitungsfunktion ausüben, und auf Klassenlehrer nicht anzuwenden.
 
 ## § 47b
 <!-- {"label":"§ 47b","id":"NOR12110794","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
@@ -1342,7 +1376,7 @@ Abfertigung der Vertragslehrer
 - 2. in ein öffentlich-rechtliches Dienstverhältnis als Lehrer zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12111996","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 50","id":"NOR12113058","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Abschnitt III
 Sonderbestimmungen für Vertragslehrer und Vertragsassistenten an
@@ -1350,10 +1384,11 @@ Universitäten (Hochschulen)
 Vertragslehrer
 § 50. (1) Die §§ 155 bis 160a, der Unterabschnitt E des 6. Abschnittes des Besonderen Teiles sowie die Anlage 1 Z 21a des BDG 1979 sind auf Vertragslehrer, die ausschließlich an Universitäten (Hochschulen) verwendet werden, sinngemäß mit der Maßgabe anzuwenden, daß der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1 des Entlohnungsschemas I L entspricht.
 (2) Auf die im Abs. 1 angeführten Vertragslehrer sind, soweit in diesem Abschnitt nicht anderes bestimmt ist, folgende Bestimmungen anzuwenden:
-- 1. Abschnitt I - ausgenommen § 1 Abs. 3 lit. c und § 30 Abs. 5 und 6 -,
+- 1. Abschnitt I - ausgenommen § 1 Abs. 3 Z 2 und § 30 Abs. 5 und 6 -,
 - 2. die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 41, 45 und 49,
 - 3. § 4 Abs. 4 und 5 BDG 1979.
 (3) § 51c des Gehaltsgesetzes 1956 ist auf einen Vertragslehrer, der eine der aufgezählten akademischen Funktionen gemäß UOG 1993 ausübt, anzuwenden.
+(4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf die im Abs. 1 angeführten Vertragslehrer nicht anzuwenden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12113059","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -1370,7 +1405,7 @@ Vertragsassistenten
 (6) Überdies dürfen Vertragsassistenten, deren Personalaufwand nicht vom Bund, sondern von einem Dritten getragen wird, vorübergehend weiterverwendet werden; Neuaufnahmen sind unzulässig.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12114664","since":"1997-02-15","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 52","id":"NOR12114665","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Verwendungsdauer
 § 52. (1) Das Dienstverhältnis des Vertragsassistenten ist vorerst mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann in begründeten Fällen vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht.
@@ -1390,7 +1425,7 @@ Verwendungsdauer
 (7) Die Weiterbestellung eines gemäß § 51 Abs. 5 aufgenommenen Vertragsassistenten bedarf der Zustimmung des Bundesministers für Wissenschaft und Verkehr.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR12113061","since":"1996-10-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 52a","id":"NOR12114667","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 52a. (1) Auf Antrag des Vertragsassistenten kann sein zeitlich befristetes Dienstverhältnis (§ 52) um sechs Jahre verlängert werden, soweit nicht § 51 Abs. 3 Z 2 entgegensteht.
 (2) Eine Verlängerung nach Abs. 1 ist nur zulässig, wenn
@@ -1701,11 +1736,10 @@ Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und G
 (5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12106648","since":"1993-02-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 71","id":"NOR12113065","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Verweisungen auf andere Bundesgesetze
-§ 71. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-(2) Abs. 1 gilt nicht für Zitierungen, die in den folgenden Bestimmungen enthalten sind: § 1 Abs. 1 lit. e, § 27b Abs. 1 Z 4, § 40 Abs. 3 Z 1 lit. a, § 67 und § 72a.
+§ 71. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese - sofern nicht ausdrücklich anderes angeordnet wird - in der jeweils geltenden Fassung anzuwenden.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12105583","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
@@ -1713,7 +1747,7 @@ Verweisungen auf andere Bundesgesetze
 § 72. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 72a
-<!-- {"label":"§ 72a","id":"NOR12110546","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 72a","id":"NOR12114674","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Berücksichtigung von Karenzurlauben für die Vorrückung
 § 72a. Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 29b Abs. 6 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
@@ -1820,7 +1854,7 @@ Automationsunterstützte Datenverarbeitung
 (3) Die Abs. 1 und 2 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12112011","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"§ 76","id":"NOR12113069","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 76. (1) Es treten in Kraft:
@@ -1852,7 +1886,7 @@ Inkrafttreten von Änderungen dieses Bundesgesetzes
 - 1. § 72b Abs. 4 und 8 mit 1. Mai 1995,
 - 2. die §§ 39, 42b bis 42g und 44d samt Überschriften, § 45 Abs. 3, § 47b samt Überschrift, § 49 Abs. 4 und 5 und § 73b samt Überschrift sowie die Aufhebung des § 38 Abs. 3 mit 1. Jänner 1996,
 - 3. § 24 Abs. 9, § 50 Abs. 1, § 53 Z 1 und § 75a samt Überschrift mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag.
-(11) Die §§ 39, 42b bis 42g und 44d samt Überschriften, § 45 Abs. 3, § 47b samt Überschrift, § 49 Abs. 4 und 5 und § 73b samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 sowie die Aufhebung des § 38 Abs. 3 treten mit Ablauf des 31. August 1997 außer Kraft. Für die Zeit ab 1. September 1997 treten die entsprechenden Bestimmungen in der bis zum Ablauf des 31. Dezember 1995 geltenden Fassung wieder in Kraft. Von diesen außer Kraft tretenden Bestimmungen sind jedoch § 39 Abs. 2 und 3 und § 47b auf Vertragslehrer, die gemäß § 42g in der ab 1. Jänner 1996 geltenden Fassung in das Entlohnungsschema I L eingereiht worden sind, über den 31. August 1997 hinaus so lange weiterhin anzuwenden, bis die in diesen Bestimmungen angeführte Gesamtverwendungsdauer unter - allfälliger Einrechnung nach § 42f in der ab 1. Jänner 1996 geltenden Fassung - abgelaufen ist.
+(11) (Anm.: aufgehoben durch BGBl. I Nr. 61/1997)
 (12) In der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten in Kraft:
   - 1. a) § 54a Abs. 1 in der Fassung des Art. 3 Z 3 lit. a,
   - b) § 54a Abs. 2 in der Fassung des Art. 3 Z 4 lit. a
@@ -1870,6 +1904,16 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
 des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Oktober 1996,
 - 4. § 54c samt Überschrift in der Fassung des Art. VI Z 18 des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Oktober 1997.
 (14) § 29e Abs. 7 und § 29f samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 treten mit 1. August 1996 in Kraft.
+(15) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
+- 1. § 68a Abs. 2a mit 1. Jänner 1995,
+- 2. § 26 Abs. 2 Z 6 mit 1. Mai 1996,
+- 3. § 52 Abs. 5 Z 1 und § 52a Abs. 4 Z 2 mit 1. August 1996,
+- 4. § 52a Abs. 4 Z 1 mit 1. Oktober 1996,
+- 5. § 2a Abs. 3, § 2b Abs. 1, § 3 Abs. 2 Z 1 und Abs. 4, § 26 Abs. 3 und 5, § 29a Abs. 4, § 36 Abs. 1 und 2, § 51 Abs. 5, § 59 Abs. 2, § 70 Abs. 1 und § 75a Abs. 1 und 2 mit 15. Februar 1997,
+- 6. § 1 Abs. 3 und 4, § 2, die §§ 3b, 18a und 20 samt Überschriften, § 28 Abs. 2, die §§ 29b bis 29e samt Überschriften (mit Ausnahme des § 29b Abs. 2 Z 3), die §§ 29f bis 29h, § 37 Abs. 2 und 4, § 42 Abs. 2 und 3, § 47 Abs. 2, § 47a Abs. 1 und 2, § 50 Abs. 2 Z 1 und Abs. 4 und die §§ 71, 72a und 72c samt Überschriften sowie der Entfall des § 1 Abs. 5 und des § 76 Abs. 11 mit 1. Juli 1997,
+- 7. § 37a samt Überschrift und § 40 Abs. 3 mit 1. September 1997,
+- 8. § 28a Abs. 3 mit dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 61/1997 folgenden Tag,
+- 9. § 29b Abs. 2 Z 3 mit dem Zeitpunkt, in dem für das betreffende Land des Vizepräsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, außer Kraft tritt.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12106652","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
