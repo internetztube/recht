@@ -98,3 +98,8 @@ finanziert wird und sichergestellt ist, daß der Förderungszweck trotzdem errei
 - 3. hinsichtlich des § 6 Abs. 2 erster Satz der Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Finanzen,
 - 4. hinsichtlich des § 8 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen,
 - 5. hinsichtlich der übrigen Bestimmungen die Landesregierung.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12149272","since":"1993-11-27","amended_by":"BGBl. Nr. 800/1993"} -->
+
+§ 11. Dieses Bundesgesetz tritt mit 16. April 1982, § 3 und § 10 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 661/1983 treten mit 31. Dezember 1983, § 2 Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 482/1984 tritt mit 1. Jänner 1985, § 5a in der Fassung des Bundesgesetzes BGBl. Nr. 800/1993 tritt mit 1. Juni 1993 in Kraft.
