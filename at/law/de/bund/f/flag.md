@@ -227,22 +227,23 @@ sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei beson
 (2) Die Verjährungsfrist (§ 31 Verwaltungsstrafgesetz 1950) beträgt bei den im Abs. 1 angeführten Verwaltungsübertretungen drei Jahre.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR12111648","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 30a","id":"NOR40013668","since":"2000-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **ABSCHNITT Ia**
 **Schulfahrtbeihilfe und Schülerfreifahrten**
 § 30a. (1) Anspruch auf Schulfahrtbeihilfe haben Personen für Kinder, für die ihnen Familienbeihilfe gewährt oder ausgezahlt (§ 12) wird oder für die sie nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn das Kind
 - a) eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schule im Inland als ordentlicher Schüler besucht oder
 - b) eine gleichartige Schule im grenznahen Gebiet im Ausland als ordentlicher Schüler besucht, die für das Kind günstiger zu erreichen ist als eine inländische Schule, wenn bei Pflichtschulen hiefür die schulbehördliche Bewilligung vorliegt, oder
-- c) eine im Bundesgesetz betreffend die Regelung des Krankenpflegefachdienstes, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, geregelte Schule besucht und
+- c) eine im Bundesgesetz betreffend die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, oder eine im Bundesgesetz über Gesundheits- und Krankenpflegeberufe, BGBl. I Nr. 108/1997, geregelte Schule besucht und
 der kürzeste Weg zwischen der Wohnung im Inland und der Schule in einer Richtung (Schulweg) mindestens 2 km lang ist. Für ein behindertes Kind besteht Anspruch auf Schulfahrtbeihilfe auch dann, wenn der Schulweg weniger als 2 km lang ist und dem Kind die Zurücklegung dieses Weges ohne Benutzung eines Verkehrsmittels nicht zumutbar ist.
 (2) Anspruch auf Schulfahrtbeihilfe haben auch Vollwaisen, denen Familienbeihilfe gewährt wird (§ 6) oder die nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn die Vollwaise
 - a) eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schule im Inland als ordentlicher Schüler besucht oder
 - b) eine gleichartige Schule im grenznahen Gebiet im Ausland als ordentlicher Schüler besucht, die günstiger zu erreichen ist als eine inländische Schule, wenn bei Pflichtschulen hiefür die schulbehördliche Bewilligung vorliegt, oder
-- c) eine im Bundesgesetz betreffend die Regelung des Krankenpflegefachdienstes, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, geregelte Schule besucht und
+- c) eine im Bundesgesetz betreffend die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, oder eine im Bundesgesetz über Gesundheits- und Krankenpflegeberufe, BGBl. I Nr. 108/1997, geregelte Schule besucht
 und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann Anspruch auf Schulfahrtbeihilfe, wenn der Schulweg weniger als 2 km lang ist und der behinderten Vollwaise die Zurücklegung dieses Weges ohne Benutzung eines Verkehrsmittels nicht zumutbar ist.
 (3) Als eine Schule im Sinne des Abs. 1 lit. a und Abs. 2 lit. a gilt auch eine Schule, die gemäß § 12 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, als zur Erfüllung der Schulpflicht geeignet anerkannt wurde, sowie eine Privatschule, der die Führung einer gesetzlich geregelten Schulartbezeichnung bewilligt wurde (§ 11 des Privatschulgesetzes, BGBl. Nr. 244/1962).
 (4) Als ordentliche Schüler im Sinne dieses Abschnittes gelten auch Schüler, die wegen mangelnder Kenntnis der Unterrichtssprache oder wegen der Zulassung zur Ablegung einer Einstufungsprüfung (§ 3 Abs. 6 des Schulunterrichtsgesetzes 1986, BGBl. Nr. 472) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§ 29 Abs. 5 des Schulunterrichtsgesetzes) als außerordentliche Schüler geführt werden.
+(5) Als ordentliche Schüler im Sinne dieses Abschnittes gelten auch Berufsschüler, die eine fachliche Berufsschule des der Ausbildung entsprechenden anerkannten Lehrberufes besuchen und mangels der Berufsschulpflicht als außerordentliche Schüler geführt werden.
 
 ## § 30b
 <!-- {"label":"§ 30b","id":"NOR12110412","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -291,11 +292,11 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 (6) Der Bundesminister für Familie, Jugend und Konsumentenschutz kann mit der Besorgung der ihm nach den vorstehenden Absätzen obliegenden Geschäfte die Finanzlandesdirektionen beauftragen.
 
 ## § 30g
-<!-- {"label":"§ 30g","id":"NOR12111653","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 30g","id":"NOR40013671","since":"2000-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 30g. (1) Die im § 30a Abs. 1 lit. a und c genannten Schulen haben die Bestätigungen gemäß § 30e Abs. 3 auszustellen. Sofern diese Bestätigungen zur Erlangung einer Schülerfreifahrt (§ 30f) erforderlich sind, sind hiefür amtlich aufgelegte oder amtlich genehmigte Vordrucke zu verwenden. Diese Bestätigungen dürfen nur für ordentliche Schüler, die zu Beginn des Schuljahres das 26. Lebensjahr noch nicht vollendet haben, und für einen Schüler nur in der für die Erlangung der notwendigen Freifahrausweise erforderlichen Anzahl ausgestellt werden.
 (2) Die amtlich aufgelegten Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen, Sektion B, (§ 39) vom Bundesministerium für Jugend und Familie aufzulegen und den Schulen zur Verfügung zu stellen.
-(3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt sowie für Vordrucke und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
+(3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt, für Vordrucke, Richtlinien, eine EDV-unterstützte Vollziehung der Fahrpreisersätze und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
 
 ## § 30h
 <!-- {"label":"§ 30h","id":"NOR12111654","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -324,11 +325,11 @@ Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen
 (3) Für Teilnehmer an Lehrgängen und Lehrlingsstiftungen nach dem Jugendausbildungs-Sicherungsgesetz, BGBl. I Nr. 91/1998 (JASG), gilt für die Geltungsdauer des JASG deren Weg zwischen der Wohnung im Inland und dem Ort der Ausbildung als Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte. Für die Erlangung einer Lehrlingsfreifahrt oder einer Fahrtenbeihilfe für Lehrlinge gelten die Teilnehmer nach dem JASG als in einem gesetzlich anerkannten Lehrverhältnis stehend.
 
 ## § 30k
-<!-- {"label":"§ 30k","id":"NOR12116969","since":"1998-11-15","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 30k","id":"NOR40013672","since":"2000-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 30k. (1) Zur Erlangung der Freifahrt des Lehrlings zwischen der Wohnung und der betrieblichen Ausbildungsstätte ist der hiefür aufgelegte amtliche Vordruck zu verwenden. Darin ist das Lehrverhältnis, der Besuch der Ausbildungsstätte und die Zeitdauer vom Arbeitgeber zu bestätigen. Diese Bestätigung darf nur in der für die Erlangung der notwendigen Fahrausweise erforderlichen Anzahl ausgestellt werden. Die Inanspruchnahme der Lehrlingsfreifahrt ist nur für den Weg zwischen der Wohnung im Inland und der betrieblichen Ausbildungsstätte und darüber hinaus nur für jene Zeiträume zulässig, in denen für den Lehrling ein Anspruch auf Familienbeihilfe besteht, längstens jedoch bis zum Ablauf des Monats, in dem der Lehrling das 26. Lebensjahr vollendet hat.
 (2) Die Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen, Sektion B (§ 39), vom Bundesministerium für Umwelt, Jugend und Familie aufzulegen und den Arbeitgebern nach Bedarf zur Verfügung zu stellen.
-(3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt sowie für Vordrucke und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
+(3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt, für Vordrucke, Richtlinien, eine EDV-unterstützte Vollziehung der Fahrpreisersätze und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
 (4) Die in dem im Abs. 1 zu Erlangung der Freifahrt oder der Fahrtenbeihilfe vorgesehenen Vordruck notwendigen Bestätigungen hat für die in § 30j Abs. 3 genannten Teilnehmer der nach dem JASG zuständige Ausbildungsberechtigte zu leisten.
 
 ## § 30l
@@ -374,11 +375,11 @@ Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen
 (2) Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Schriften sowie Bestätigungen der Lehrberechtigten gemäß § 30p Abs. 2 sind von den Stempelgebühren befreit.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12115380","since":"1998-02-01","amended_by":"BGBl. I Nr. 8/1998"} -->
+<!-- {"label":"§ 31","id":"NOR40013676","since":"2000-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **ABSCHNITT Ic**
 **Unentgeltliche Schulbücher**
-§ 31. (1) Zur Erleichterung der Lasten, die den Eltern durch die Erziehung und Ausbildung der Kinder erwachsen, sind Schülern, die eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Pflichtschule, mittlere oder höhere Schule im Inland als ordentliche Schüler besuchen oder die die allgemeine Schulpflicht durch Teilnahme an einem Unterricht im Inland gemäß § 11 des Schulpflichtgesetzes 1985 erfüllen, die für den Unterricht notwendigen Schulbücher im Ausmaß eines Höchstbetrages nach Maßgabe der folgenden Bestimmungen unentgeltlich zur Verfügung zu stellen. Für alle aus Mitteln des Ausgleichsfonds für Familienbeihilfen zur Verfügung gestellten Schulbücher ist ein Selbstbehalt in der Höhe von 10 vH des für die maßgebliche Schulform des Schülers gemäß § 1 der Limit-Verordnung (in der jeweils geltenden Fassung) festgesetzten Höchstbetrages zu leisten. Der Selbstbehalt ist vor Übernahme der Schulbücher mit Erlagschein zu bezahlen. Schüler an Sonderschulen und Schüler mit sonderpädagogischem Förderbedarf haben keinen Selbstbehalt zu entrichten. Der Selbstbehalt ist vor Übernahme der Schulbücher mit Erlagschein zu bezahlen.
+§ 31. (1) Zur Erleichterung der Lasten, die den Eltern durch die Erziehung und Ausbildung der Kinder erwachsen, sind Schülern, die eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Pflichtschule, mittlere oder höhere Schule im Inland als ordentliche Schüler besuchen oder die die allgemeine Schulpflicht durch Teilnahme an einem Unterricht im Inland gemäß § 11 des Schulpflichtgesetzes 1985 erfüllen, die für den Unterricht notwendigen Schulbücher im Ausmaß eines Höchstbetrages nach Maßgabe der folgenden Bestimmungen unentgeltlich zur Verfügung zu stellen. Für alle aus Mitteln des Ausgleichsfonds für Familienbeihilfen zur Verfügung gestellten Schulbücher ist ein Selbstbehalt in der Höhe von 10 vH des für die maßgebliche Schulform des Schülers gemäß § 1 der Limit-Verordnung (in der jeweils geltenden Fassung) festgesetzten Höchstbetrages zu leisten. Der Selbstbehalt ist vor Übernahme der Schulbücher mit Erlagschein zu bezahlen. Schüler an Sonderschulen und Schüler mit sonderpädagogischem Förderbedarf haben keinen Selbstbehalt zu entrichten.
 (2) Als Pflichtschulen, mittlere Schulen und höhere Schulen im Sinne des Abs. 1 gelten die entsprechenden Schulen einer im Schulorganisationsgesetz, BGBl. Nr. 242/1962, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelten Schulart einschließlich der Sonderformen der höheren Schulen sowie die Forstfachschulen im Sinne des Forstgesetzes 1975, BGBl. Nr. 440, und die land- und forstwirtschaftlichen Berufsschulen. Ferner gelten als Schulen im Sinne des Abs. 1 die Sonderformen der mittleren Schulen im Sinne des Schulorganisationsgesetzes, die land- und forstwirtschaftlichen Fachschulen, die Schulen im Sinne des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern, BGBl. Nr. 140/1974, sowie die den Pflichtschulen, mittleren und höheren Schulen vergleichbaren Schulen mit eigenem Organisationsstatut (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962), jeweils unter der Voraussetzung, daß sie entweder in einem Unterrichtsjahr mindestens acht Monate mit mindestens 30 Wochenstunden oder in mehreren Unterrichtsjahren insgesamt mindestens 1200 Unterrichtsstunden, hievon in jedem vollen Unterrichtsjahr jedoch mindestens 500 Unterrichtsstunden in den Pflichtgegenständen umfassen. Zu den Schulen im Sinne des Abs. 1 zählen auch die Vorbereitungslehrgänge der Akademien für Sozialarbeit.
 (3) Bei der Anwendung des Abs. 1 sind Privatschulen, für die
 - a) erstmals um das Öffentlichkeitsrecht angesucht wurde oder
@@ -386,13 +387,14 @@ Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen
 so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
 (4) Als Schulen im Sinne des Abs. 1 gelten auch Schulen, die gemäß § 12 des Schulpflichtgesetzes als zur Erfüllung der Schulpflicht geeignet anerkannt wurden, sowie Privatschulen, denen die Führung einer gesetzlich geregelten Schulartbezeichnung bewilligt wurde (§ 11 des Privatschulgesetzes).
 (5) Als ordentliche Schüler im Sinne dieses Abschnittes gelten auch Schüler, die wegen mangelnder Kenntnis der Unterrichtssprache oder wegen der Zulassung zur Ablegung einer Einstufungsprüfung (§ 3 Abs. 6 des Schulunterrichtsgesetzes) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§ 29 Abs. 5 des Schulunterrichtsgesetzes) als außerordentliche Schüler geführt werden.
+(6) Als ordentliche Schüler im Sinne dieses Abschnittes gelten auch Berufsschüler, die eine fachliche Berufsschule des der Ausbildung entsprechenden anerkannten Lehrberufes besuchen und mangels der Berufsschulpflicht als außerordentliche Schüler geführt werden.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR12115381","since":"1998-02-01","amended_by":"BGBl. I Nr. 8/1998"} -->
+<!-- {"label":"§ 31a","id":"NOR40013677","since":"2000-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 31a. (1) Als für den Unterricht notwendige Schulbücher gelten:
 - 1. Schulbücher, die
-  - a) als Schulbuch oder therapeutische Schulbücher vom Bundesminister für Unterricht und kulturelle Angelegenheiten für die jeweilige Schulart und Schulstufe als geeignet erklärt worden oder in einem Anhang zur Schulbuchliste – sofern die Notwendigkeit von der für die Schule zuständigen Schulbehörde erster Instanz bestätigt wird – enthalten sind,
+  - a) als Schulbuch oder therapeutische Unterrichtsmittel vom Bundesminister für Bildung, Wissenschaft und Kultur für die jeweilige Schulart und Schulstufe oder von der für die Eignungserklärung von Unterrichtsmitteln zuständigen Schulbehörde für geeignet erklärt worden sind,
   - b) lehrplangemäß für den Religionsunterricht erforderlich sind,
   - c) gem. lit. a geeignete Schulbücher sind und nach gewissenhafter Prüfung durch die Lehrer nach Inhalt und Form auch dem Lehrplan einer anderen Schulform oder Schulstufe entsprechen,
 - 2. Unterrichtsmittel (therapeutische, gedruckte, audiovisuelle, automationsunterstützte Datenträger, Lernspiele) im Ausmaß von 10 vH des Höchstbetrages pro Schüler und Schulform (Limits) im Schuljahr 1998/99 und in den folgenden Schuljahren im Ausmaß von maximal 15 vH des Höchstbetrages pro Schüler und Schulform (Limits), was ab dem Schuljahr 1999/2000 in der Limit-Verordnung (Abs. 5) festzusetzen ist, wenn diese von der Schule als zur Durchführung des Unterrichts erforderlich bestimmt wurden.
@@ -436,9 +438,9 @@ wenn diese von der Schule zur Durchführung des Unterrichts erforderlich bestimm
 § 31f. Die zur Durchführung der Bestimmungen dieses Abschnittes erforderlichen Eingaben und Amtshandlungen sind von den Stempelgebühren befreit.
 
 ## § 31g
-<!-- {"label":"§ 31g","id":"NOR12111657","since":"1997-08-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 31g","id":"NOR40013678","since":"2000-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 31g. Insoweit dem Bund für die Auflage und Ausgabe der Schulbuchbelege, für Vordrucke und Erlagscheine zur Abgabe der Schulbücher und für Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
+§ 31g. Insoweit dem Bund für die Auflage und Ausgabe der Schulbuchbelege, für Vordrucke, Richtlinien, und Erlagscheine zur Abgabe der Schulbücher, für eine automationsunterstützte Schulbuchdatei und für Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
 
 ## § 31h
 <!-- {"label":"§ 31h","id":"NOR12110428","since":"1995-08-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -632,10 +634,11 @@ gewährleisten, auf Ansuchen fördern.
 (10) Der Aufwand für notwendige Informationsmaßnahmen zur Sicherung der Inanspruchnahme von Mutter-Kind-Paß-Untersuchungen ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 39f
-<!-- {"label":"§ 39f","id":"NOR12112143","since":"1996-07-01","amended_by":"BGBl. Nr. 433/1996"} -->
+<!-- {"label":"§ 39f","id":"NOR40013681","since":"2000-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 39f. (1) Die für die Schülerfreifahrten und Lehrlingsfreifahrten vorgesehenen Tarife können nur im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Wissenschaft, Verkehr und Kunst festgesetzt werden.
 (2) Der Bundesminister für Umwelt, Jugend und Familie ist ermächtigt, im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zur Durchführung von Schülerfreifahrten und Lehrlingsfreifahrten in Verkehrsverbünden oder Tarifverbünden Grund- und Finanzierungsverträge zu schließen.
+(3) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12117660","since":"2000-01-01","amended_by":"BGBl. I Nr. 136/1999"} -->
