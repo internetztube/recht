@@ -93,6 +93,12 @@ von einem Gericht rechtskräftig verurteilt worden ist.
 - 4. einem Pauschalsatz zur Risikoabgeltung.
 (3) Die Höhe des Pauschalsatzes (Abs. 2 Z 4) beträgt 3 vH der Herstellungskosten gemäß Abs. 2 Z 1 und 2.
 
+## § 7c
+<!-- {"label":"§ 7c","id":"NOR40042526","since":"2003-04-01","amended_by":"BGBl. II Nr. 348/2003"} -->
+
+§ 7c. (1) Bei einer Fixpreisermittlung gemäß § 15d in Verbindung mit § 23 Abs. 4c WGG unter Bedachtnahme auf § 15a WGG kann die Bauvereinigung eine jeweils sachgerechte und angemessene Absetzung für Abschreibung und eine Wertsicherung ansetzen.
+(2) Ein Fixpreis gemäß Abs. 1 gilt jedenfalls als angemessen im Sinne des § 23 Abs. 4c WGG, wenn sich die Bauvereinigung aus Anlass der erstmaligen Überlassung der Baulichkeit zu einer Fixpreisermittlung gemäß § 15d WGG unter Bedachtnahme auf die Grundsätze des § 15a WGG (in Verbindung mit § 14 Abs. 1a WGG) und § 18a Abs. 1 Entgeltrichtlinienverordnung 1994 verpflichtet.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40025184","since":"2001-12-29","amended_by":"BGBl. II Nr. 490/2001"} -->
 
