@@ -81,12 +81,6 @@ Die Rechte, die den Redakteuren auf Grund dieses Gesetzes zustehen, können durc
 **§ 15.**
 Die Vorschriften dieses Gesetzes finden auch auf die am Tage des Wirksamkeitsbeginnes dieses Gesetzes bestehenden Arbeitsverhältnisse der Redakteure Anwendung.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR12092368","since":"1920-02-29"} -->
-
-§ 16.
-(Anm.: gegenstandslos)
-
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12092369","since":"1920-02-29"} -->
 
