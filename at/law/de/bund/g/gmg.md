@@ -379,14 +379,19 @@ Oberster Patent- und Markensenat
 (6) Von der Einsichtnahme sind Beratungsprotokolle und nur den inneren Geschäftsgang betreffende Aktenteile ausgenommen. Auf Antrag können bei Vorliegen eines Geschäfts- oder Betriebsgeheimnisses oder eines sonstigen berücksichtigungswürdigen Grundes auch Aktenteile von der Einsicht ausgenommen werden, deren Offenlegung nicht zur Information der Öffentlichkeit erforderlich ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12037487","since":"1994-04-01"} -->
+<!-- {"label":"§ 39","id":"NOR40059640","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 Vertreter
 § 39. (1) Wer in Angelegenheiten des Gebrauchsmusterschutzes vor dem Patentamt oder vor dem Obersten Patent- und Markensenat als Vertreter einschreitet, muß seinen Wohnsitz oder seine Niederlassung im Inland haben; für Rechtsanwälte, Patentanwälte und Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Für jede Gebrauchsmusteranmeldung ist eine gesonderte Vollmacht vorzulegen. Das gleiche gilt, wenn ein Vertreter bezüglich eines veröffentlichten Gebrauchsmusters bevollmächtigt wird. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
 (2) Schreitet ein Rechtsanwalt, Patentanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis. Eine Bevollmächtigung zur Übertragung eines Gebrauchsmusters ist jedoch in jedem Fall durch eine schriftliche Vollmacht darzutun, die ordnungsgemäß beglaubigt sein muß.
 (3) Schreitet ein Vertreter ohne Vollmacht ein oder, im Fall des Abs. 2, ohne sich auf die ihm erteilte Bevollmächtigung zu berufen, so ist die von ihm vorgenommene Verfahrenshandlung nur unter der Bedingung wirksam, daß er innerhalb der ihm gesetzten angemessenen Frist eine ordnungsgemäße Vollmacht vorlegt oder sich auf die ihm erteilte Bevollmächtigung beruft.
-(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt und vor dem Obersten Patent- und Markensenat nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist; dies gilt nicht für die Inanspruchnahme von Service- und Informationsleistungen des Patentamtes.
-(5) Der Ort, an dem der Vertreter seinen inländischen Wohnsitz oder seine inländische Niederlassung hat, und in Ermangelung eines Vertreters mit inländischem Wohnsitz oder inländischer Niederlassung der Ort, an dem das Patentamt seinen Sitz hat, gilt für die das Gebrauchsmuster betreffenden Angelegenheiten als Wohnsitz oder Niederlassung eines Gebrauchsmusterinhabers, der im Inland weder Wohnsitz noch Niederlassung hat.
+(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt und vor dem Obersten Patent- und Markensenat nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im EWR befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten. Für die Inanspruchnahme von Service- und Informationsleistungen des Patentamtes ist weder die Bestellung eines Vertreters noch eines Zustellungsbevollmächtigten erforderlich.
+(5) Ergänzend zu § 83c JN gilt der Ort, an dem
+- 1. der Vertreter seinen inländischen Wohnsitz oder seine inländische Niederlassung hat, oder
+- 2. der Zustellungsbevollmächtigte seinen inländischen Wohnsitz hat, oder
+- 3. in Ermangelung eines Vertreters mit inländischem Wohnsitz oder inländischer
+Niederlassung oder eines Zustellungsbevollmächtigten mit inländischem
+Wohnsitz der Ort, an dem das Patentamt seinen Sitz hat, für die das Gebrauchsmuster betreffenden Angelegenheiten als Wohnsitz oder Niederlassung eines Gebrauchsmusterinhabers, der im Inland weder Wohnsitz noch Niederlassung hat.
 (6) Die einem Rechtsanwalt, Patentanwalt oder Notar zur Vertretung vor dem Patentamt erteilte Bevollmächtigung ermächtigt ihn kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor dem Patentamt und vor dem Obersten Patent- und Markensenat geltend zu machen, insbesondere Gebrauchsmuster anzumelden, Anmeldungen einzuschränken oder zurückzuziehen, auf Gebrauchsmuster zu verzichten, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzuziehen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertretungskosten anzunehmen sowie einen Stellvertreter zu bestellen.
 (7) Die Bevollmächtigung gemäß Abs. 6 kann auf ein bestimmtes Schutzrecht und auf die Vertretung in einem bestimmten Verfahren beschränkt werden. Sie wird jedoch weder durch den Tod des Vollmachtgebers noch durch eine Veränderung in seiner Handlungsfähigkeit aufgehoben.
 (8) Soll ein Vertreter, der nicht Rechtsanwalt, Patentanwalt oder Notar ist, auch ermächtigt sein, auf ein Gebrauchsmuster ganz oder zum Teil zu verzichten, so muß er hiezu ausdrücklich bevollmächtigt sein.
@@ -522,12 +527,14 @@ IX. SCHLUSSBESTIMMUNGEN
 § 52a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40024950","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
+<!-- {"label":"§ 53","id":"NOR40059647","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1994 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (3) §§ 3, 4 Abs. 3, § 15a samt Überschrift, § 16 Abs. 2, §§ 16a, 16b und 17 Abs. 1, § 28 Abs. 1 Z 2 und 3, § 28 Abs. 3, § 33 Abs. 1 Z 5, § 38 Abs. 6 sowie §§ 52 und 52a in der Fassung des Bundesgesetzes BGBl. I Nr. 175/1998 treten mit Beginn des zweiten auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 175/1998 folgenden Monats in Kraft. Zugleich treten § 4 Abs. 3 und 5 sowie § 28 Abs. 1 Z 2 in der bisher geltenden Fassung außer Kraft.
 (4) § 46 Abs. 1 bis 3, § 47 Abs. 2, 4 und 5, § 48 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 treten mit 1. Jänner 2002 in Kraft.
+(5) § 4 Abs. 1, §§ 4a, 8 Abs. 4, § 14 Abs. 4, § 15a Abs. 1, § 17 Abs. 2, § 18 Abs. 2 und 4, § 19 Abs. 3 und 5, §§ 20, 21, 27 Abs. 1, § 28 Abs. 1 Z 1 und Abs. 3, § 29 Abs. 1 und 6, § 33 Abs. 2, § 34a, die Überschrift des § 35, § 35 Abs. 2 bis 9, § 36 Abs. 2, § 37 Abs. 2 und 3, §§ 37a, 39 Abs. 1 und 2, §§ 41, 42, die Überschrift des IX. Abschnittes, die Überschrift des § 51a, § 51a, die Überschrift des § 52 und § 54 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten § 16 Abs. 3, § 35 Abs. 6 und 7, der VII. und VIII. Abschnitt in der bisher geltenden Fassung außer Kraft.
+(6) § 39 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12037502","since":"1994-04-01"} -->
