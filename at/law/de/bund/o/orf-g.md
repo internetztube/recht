@@ -494,3 +494,12 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 - 4. Mit Wirkung vom 1. Jänner 2001 gilt § 5 Abs. 6 mit der Maßgabe, daß Fernsehwerbung im Wochendurchschnitt die Dauer von 5 vH der täglichen Sendezeit pro Programm nicht überschreiten darf, wobei für die Ermittlung der Dauer der zulässigen Fernsehwerbung die tägliche Sendezeit unabhängig vom tatsächlichen Ausmaß mit höchstens 14 Stunden pro Tag und Programm angenommen wird.
 - 5. Mit Wirkung vom 1. Jänner 2000 entfällt in § 5 Abs. 4 der Satz „Werden im Hörfunk dieselben Werbesendungen zur gleichen Zeit in mehreren Programmen gesendet, so sind sie nicht mehrfach zu zählen.“ und ist in § 5 Abs. 5 die Wortfolge „die tägliche Dauer von insgesamt 120 Minuten“ durch die Wortfolge „die tägliche Dauer von insgesamt 172 Minuten“ zu ersetzen und folgender Satz 3 anzufügen:
 „In einem Programm dürfen Werbesendungen im Wochendurchschnitt 8 vH der täglichen Sendezeit nicht überschreiten.“
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12160096","since":"1997-08-01"} -->
+
+Artikel VI
+(Anm.: Zu § 20 Abs. 5, BGBl. Nr. 379/1984)
+(1) Fernmeldebehörde im Sinne des § 20 Abs. 5 des Rundfunkgesetzes und im Sinne der gemäß Bundesgesetz vom 5. Juli 1972, BGBl. Nr. 267, als Bundesgesetz geltenden Verordnung des Bundesministers für Verkehr und Elektrizitätswirtschaft vom 23. November 1965 über die Errichtung und den Betrieb von Rundfunk- und Fernsehrundfunk-Empfangsanlagen (Rundfunkverordnung), BGBl. Nr. 333/1965, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 43/1997, ausgenommen deren § 2 Abs. 4 und deren Abschnitt VI, ist der Bundesminister für Wissenschaft und Verkehr.
+(2) Der Bundesminister für Wissenschaft und Verkehr kann durch Verordnung aus Gründen der Sparsamkeit, Zweckmäßigkeit und Einfachheit der PTA mit der Entscheidung über Anträge auf Erteilung von Rundfunk- und Fernsehrundfunkbewilligungen, mit der Entscheidung über den Widerruf von Rundfunk- und Fernsehrundfunkbewilligungen sowie mit der Einhebung der Rundfunk- und Fernsehrundfunkgebühren betrauen und ermächtigen, in seinem Namen tätig zu werden. In einer solchen Verordnung ist auch eine Abgeltung für diese Tätigkeit festzusetzen.
+(3) Wird die PTA auf Grund der gemäß Abs. 2 erlassenen Verordnung tätig, hat sie das AVG 1991 anzuwenden.
