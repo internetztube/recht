@@ -135,24 +135,20 @@ zu leisten.
 - 2. als Einsatz gemäß § 8a Abs. 6 zu leisten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12062038","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 7","id":"NOR12063474","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
 **Abschnitt III**
 **Ordentlicher Zivildienst**
-§ 7. (1) Der Grundzivildienst dauert, unbeschadet des § 5 Abs. 6, sechs Monate. Er ist, von den in den §§ 12 Abs. 2, 13 Abs. 1 bis 3, 19 Abs. 3 und 19a Abs. 5 geregelten Ausnahmefällen abgesehen, ohne Unterbrechung zu leisten. Zum Grundzivildienst sind alle Zivildienstpflichtigen verpflichtet, die das 35. Lebensjahr noch nicht vollendet haben. Zivildienstpflichtige, bei denen sich die Dauer des Grundzivildienstes vom Tag der Zuweisung an über die Vollendung des 35. Lebensjahres hinaus erstreckt, sind verpflichtet, diesen Grundzivildienst noch zur Gänze zu leisten.
-(2) Zivildienstübungen sind Einsätze im Rahmen des ordentlichen Zivildienstes, die von Zivildienstpflichtigen zur Erhaltung des Ausbildungsstandes zu leisten sind. Die Dauer der Zivildienstübungen soll im Kalenderjahr 15 Tage nicht überschreiten. Die Gesamtdauer aller Zivildienstübungen, zu denen ein Zivildienstpflichtiger einberufen wird, darf 60 Tage nicht überschreiten.
-Zivildienstpflichtige dürfen bis zur Vollendung des 40. Lebensjahres zu Zivildienstübungen einberufen werden. Wurde der Zivildienstpflichtige aber aus besonders rücksichtswürdigen, in seiner Person gelegenen Gründen oder aus öffentlichen Interessen erst nach Ablauf des fünften Jahres ab seiner Befreiung von der Wehrpflicht zur Leistung des Grundzivildienstes herangezogen oder aus dem Grundzivildienst vorzeitig entlassen, so darf er zu Zivildienstübungen bis zum Ablauf von 15 Jahren nach der vollständigen Leistung des Grundzivildienstes (Abs. 1), längstens jedoch bis zur Vollendung des 50. Lebensjahres einberufen werden.
-(3) Sofern der Rechtsträger bei der Bedarfsanmeldung nach § 8 Abs. 3 dies im Interesse der Einrichtung begehrt, können Zivildienstpflichtige durch den Bundesminister für Inneres zur Leistung eines Grundzivildienstes in der Dauer von acht Monaten herangezogen werden, der an die Stelle des Grundzivildienstes nach Abs. 1 tritt.
-(4) Zivildienstpflichtige, die den Grundzivildienst in der Dauer von acht Monaten geleistet haben, sind von der Verpflichtung zur Leistung von Zivildienstübungen nach Abs. 2 befreit.
+§ 7. (1) Zum ordentlichen Zivildienst sind alle Zivildienstpflichtigen verpflichtet, die das 35. Lebensjahr noch nicht vollendet haben. Zivildienstpflichtige, bei denen sich die Dauer des ordentlichen Zivildienstes vom Tag der Zuweisung an über die Vollendung des 35. Lebensjahres hinaus erstreckt, sind verpflichtet, diesen Zivildienst noch zur Gänze zu leisten.
+(2) Die Dauer des ordentlichen Zivildienstes beträgt, unbeschadet des § 5a Abs. 5, zehn Monate. Sie beträgt acht Monate, wenn für den Zivildienstpflichtigen auf Grund der Art der von ihm zu erbringenden Dienstleistungen gegenüber den üblicherweise von Zivildienstpflichtigen zu erbringenden Dienstleistungen besondere physische, psychische und arbeitszeitliche Belastungen verbunden sind. Diese werden in der Regel bei der sozialen oder gesundheitlichen Betreuung von Pflegebedürftigen oder kranken Menschen anzunehmen sein.
+(3) Eine besondere arbeitszeitliche Belastung ist gegeben, wenn Zivildienstpflichtige bei der Einrichtung regelmäßig zumindest sechsmal innerhalb eines Kalendermonats in der Zeit von 22 Uhr bis 6 Uhr für mindestens sechs Stunden zu Dienstleistungen herangezogen werden.
+(4) Der ordentliche Zivildienst ist, von den im § 12 Abs. 2, § 13 Abs. 1 bis 3, § 19 Abs. 3 und § 19a Abs. 5 geregelten Ausnahmefällen abgesehen, ohne Unterbrechung zu leisten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12062039","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 8","id":"NOR12063475","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
 § 8. (1) Der Zivildienstpflichtige ist vom Bundesminister für Inneres einer gemäß § 4 anerkannten Einrichtung zur Leistung des ordentlichen Zivildienstes durch Bescheid zuzuweisen.
-(2) Der Zuweisungsbescheid ist vom Bundesminister für Inneres bei einer Zuweisung
-- 1. zum Grundzivildienst spätestens vier Wochen und
-- 2. zu Zivildienstübungen spätestens acht Wochen
-vor dem Tag des vorgesehenen Dienstantrittes zuzustellen, sofern dies mit dem Zweck des Einsatzes vereinbar ist.
+(2) Der Zuweisungsbescheid ist vom Bundesminister für Inneres bei einer Zuweisung zum ordentlichen Zivildienst spätestens vier Wochen vor dem Tag des vorgesehenen Dienstantrittes zuzustellen, sofern dies mit dem Zweck des Einsatzes vereinbar ist.
 (3) Zivildienstpflichtige dürfen der Einrichtung in keiner größeren Anzahl zugewiesen werden, als der Rechtsträger durch Bedarfsanmeldung beantragt. Handelt es sich bei dem Rechtsträger um eine Gemeinde, so fällt die Antragstellung in deren eigenen Wirkungsbereich. Das Bundesministerium für Inneres hat den Rechtsträger aufzufordern, innerhalb eines Monats eine Bedarfsanmeldung für den nächsten Zuweisungstermin zu erstatten.
 (4) Einrichtungen, die von einem Streik oder einer Aussperrung betroffen sind, dürfen keine Zivildienstpflichtigen zugewiesen werden.
 (5) Bei der Zuweisung ist darauf Bedacht zu nehmen, daß dadurch bestehende Arbeitsplätze nicht gefährdet werden oder Arbeitsuchenden das Finden geeigneter Arbeitsplätze nicht erschwert wird.
@@ -180,13 +176,10 @@ vor dem Tag des vorgesehenen Dienstantrittes zuzustellen, sofern dies mit dem Zw
 (4) Der Landeshauptmann und die Bezirksverwaltungsbehörden haben bei der Vollziehung der Abs. 1 bis 3 mitzuwirken.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12062041","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 10","id":"NOR12063476","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
-§ 10. (1) Beantragt ein Zivildienstpflichtiger vor Erhalt des Zuweisungsbescheides selbst seine Zuweisung zu einer Einrichtung (§ 4) zwecks sofortiger Leistung des Grundzivildienstes, so hat der Bundesminister für Inneres ehestmöglich die Zuweisung des Antragstellers zu einer Einrichtung unter Bedachtnahme auf § 9 Abs. 3 zu verfügen.
-(2) Die Bundesregierung hat dafür zu sorgen, daß im Bereich der Verwaltung des Bundes genügend Zivildienstplätze zur Verfügung stehen, um zu gewährleisten, daß jeder Zivildienstpflichtige
-- 1. den Grundzivildienst längstens innerhalb von fünf Jahren ab seiner Befreiung von der Wehrpflicht antreten und
-- 2. zu den Zivildienstübungen vor Vollendung des 40. Lebensjahres herangezogen werden
-kann.
+§ 10. (1) Beantragt ein Zivildienstpflichtiger vor Erhalt des Zuweisungsbescheides selbst seine Zuweisung zu einer Einrichtung (§ 4) zwecks sofortiger Leistung des ordentlichen Zivildienstes, so hat der Bundesminister für Inneres ehestmöglich die Zuweisung des Antragstellers zu einer Einrichtung unter Bedachtnahme auf § 9 Abs. 3 zu verfügen.
+(2) Die Bundesregierung hat dafür zu sorgen, daß genügend Zivildienstplätze zur Verfügung stehen, um zu gewährleisten, daß jeder Zivildienstpflichtige den ordentlichen Zivildienst längstens innerhalb von fünf Jahren ab der von ihm rechtsgültig abgegebenen Erklärung (§ 2 Abs. 1 in Verbindung mit § 5 Abs. 4) antreten kann.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12062042","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
@@ -286,9 +279,9 @@ ist - sofern Erfordernisse des Zivildienstes nicht entgegenstehen - auf deren An
 - 5. den Interessen des Zivildienstes durch die Dienstleistung bei einer anderen Einrichtung besser entsprochen wird.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR12062045","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 18a","id":"NOR12063479","since":"1992-06-01"} -->
 
-§ 18a. (1) Der Zivildienstleistende ist während des Grundzivildienstes vom Bundesminister für Inneres einem Grundlehrgang in der Dauer von drei Wochen zu unterziehen, soweit dies für die Leistung eines Zivildienstes gemäß den §§ 8a und 21 Abs. 1 erforderlich ist.
+§ 18a. (1) Der Zivildienstleistende ist während des ordentlichen Zivildienstes vom Bundesminister für Inneres einem Grundlehrgang in der Dauer von drei Wochen zu unterziehen, soweit dies für die Leistung eines Zivildienstes gemäß den §§ 8a und 21 Abs. 1 erforderlich ist.
 (2) Der Bundesminister für Inneres hat die Durchführung des Grundlehrganges (Abs. 1) den Ländern zu übertragen. Stimmen diese einer Übertragung nicht zu, sind andere hiezu bereite und geeignete Rechtsträger von im § 21 Abs. 1 zweiter Satz genannten Einrichtungen mit der Durchführung des Grundlehrganges ganz oder zum Teil zu betrauen.
 (3) Die den Rechtsträgern durch die Ausbildung nach Abs. 2 erwachsenden Kosten sind diesen in sinngemäßer Anwendung des § 41 Abs. 2 zu ersetzen.
 (4) Der Bundesminister hat im Einvernehmen mit dem Hauptausschuß des Nationalrates die Art, den Umfang und die Dauer des Grundlehrganges unter Bedachtnahme auf Abs. 1 durch Verordnung festzusetzen.
@@ -356,9 +349,17 @@ Außerordentlicher Zivildienst
 (5) Die Zivildienstleistenden sind von den Bestimmungen des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, und der Landesgesetze auf dem Gebiete des Personalvertretungsrechtes ausgenommen.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR12062051","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 23a","id":"NOR12063480","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
-§ 23a. (1) Als Anerkennung für besondere Leistungen im Dienst, insbesondere als Ausgleich für Mehrdienstleistungen, kann der Vorgesetzte (§ 38 Abs. 5) Zivildienstleistenden eine Dienstfreistellung gewähren. Diese Dienstfreistellung darf im einzelnen Fall unter Bedachtnahme auf die jeweiligen dienstlichen Erfordernisse bis zu einer Dauer von zwei Werktagen gewährt werden; die Gesamtdauer solcher Dienstfreistellungen darf innerhalb des Grundzivildienstes von sechs Monaten sechs Werktage und innerhalb eines solchen von acht Monaten acht Werktage nicht überschreiten. Im Falle einer Zuweisung für einen kürzeren Zeitraum vermindert sich die Gesamtdauer solcher Dienstfreistellungen entsprechend. Der Zeitpunkt der Dienstfreistellung ist nach den dienstlichen Erfordernissen festzusetzen.
+§ 23a. (1) Als Anerkennung für besondere Leistungen im Dienst, insbesondere als Ausgleich für Mehrdienstleistungen, kann der Vorgesetzte (§ 38 Abs. 5) Zivildienstleistende unter folgenden Voraussetzungen vom Dienst freistellen:
+- 1. Die Dienstfreistellung darf im Einzelfall unter Bedachtnahme auf die jeweiligen dienstlichen Erfordernisse bis zu einer Dauer von zwei Werktagen gewährt werden.
+- 2. Die Gesamtdauer solcher Dienstfreistellungen darf innerhalb des ordentlichen Zivildienstes
+  - a) nach § 7 Abs. 2 erster Satz zehn Werktage
+und
+  - b) nach § 7 Abs. 2 zweiter Satz acht Werktage
+nicht überschreiten.
+- 3. Im Falle einer Zuweisung für einen kürzeren als unter Z 2 genannten Zeitraum vermindert sich die Gesamtdauer solcher Dienstfreistellungen entsprechend.
+- 4. Der Zeitpunkt der Dienstfreistellung ist nach den dienstlichen Erfordernissen festzusetzen.
 (2) Sofern besondere Leistungen im Dienst eine höhere Anerkennung verdienen, als im Abs. 1 vorgesehen ist, kann der Bundesminister für Inneres zusätzlich zu Dienstfreistellungen nach Abs. 1 Dienstfreistellungen bis zur Dauer von drei Werktagen gewähren. Der Zeitpunkt dieser Dienstfreistellungen ist nach den dienstlichen Erfordernissen festzusetzen.
 (3) Außer den in den Abs. 1 und 2 geregelten Dienstfreistellungen kann Zivildienstleistenden vom Vorgesetzten in dringenden Fällen, insbesondere aus familiären oder sonstigen persönlichen Gründen, eine Dienstfreistellung im unbedingt notwendigen Ausmaß bis zu einer Woche gewährt werden; eine längere Dienstfreistellung, höchstens jedoch bis zu zwei Wochen, kann mit Zustimmung des Bundesministers für Inneres bewilligt werden.
 
@@ -377,83 +378,93 @@ Außerordentlicher Zivildienst
 (3) Fügt der Zivildienstleistende bei Erbringung der Dienstleistung einem Dritten einen Schaden zu, so ist, wenn er in Vollziehung der Gesetze handelt, das Amtshaftungsgesetz, BGBl. Nr. 20/1949, sonst im Verhältnis zwischen dem Zivildienstleistenden und dem Rechtsträger der Einrichtung das Dienstnehmerhaftpflichtgesetz anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12063403","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 25","id":"NOR12063481","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
 § 25. (1) Der Zivildienstleistende hat Anspruch auf:
-- 1. Taggeld und Monatsprämie (§§ 26 und 26a),
-- 2. Quartiergeld (§ 27),
-- 3. Kostgeld (§ 28),
-- 4. Kleidergeld (§ 29),
-- 5. Ersatz der Kosten für Wasch- und Putzzeug (§ 30),
-- 6. Reisekostenvergütung (§ 31),
-- 7. Kranken- und Unfallversicherung (§ 33),
-- 8. Familienunterhalt und Wohnkostenbeihilfe (§ 34),(BGBl. Nr. 315/1982, Art. II Z 2)
-- 8a. Vergütung der Unkosten für die Benützung der eigenen Wohnung (§ 34a), (BGBl. Nr. 496/1980, Art. II Z 28)
-- 8b. Entschädigung und Fortzahlung der Dienstbezüge (§ 34b), (BGBl. Nr. 315/1982, Art. II Z 3)
-- 9. Sicherung des Arbeitsplatzes (§ 35).
-(2) Die im Abs. 1 Z 2 bis 6 erwähnten Bezüge werden nur gewährt, soweit nicht der Bund oder der Rechtsträger der Einrichtung für die Unterbringung, Verpflegung, Bekleidung oder Reinigung der Kleider oder die Beförderung der Zivildienstleistenden sorgt.
-(3) Keine Ansprüche bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden (§ 15).
-(4) Die Exekutionsordnung regelt, inwieweit Ansprüche nach diesem Bundesgesetz pfändbar sind.
+- 1. Pauschalvergütung (Grundvergütung und Zuschläge) - (§§ 25a bis 30),
+- 2. Reisekostenvergütung (§ 31),
+- 3. Kranken- und Unfallversicherung (§ 33),
+- 4. Familienunterhalt und Wohnkostenbeihilfe (§ 34),
+- 5. Entschädigung und Fortzahlung der Dienstbezüge (§ 34b) und
+- 6. Sicherung des Arbeitsplatzes (§ 35).
+(2) Der Zivildienstleistende hat in folgenden besonderen Fällen Anspruch auf Naturalleistungen:
+- 1. Unterbringung (§ 27 Abs. 1),
+- 2. Verpflegung (§ 28 Abs. 1),
+- 3. Bekleidung (§ 29 Abs. 1) und
+- 4. Reinigung der Bekleidung (§ 30 Abs. 1).
+(3) Die Vergütungen nach Abs. 1 Z 1 und 2 vermindern sich nach Maßgabe der §§ 27 bis 31, soweit der Bund oder der Rechtsträger der Einrichtung für die in Abs. 2 angeführten Leistungen oder die Beförderung des Zivildienstleistenden sorgt.
+(4) Keine Ansprüche bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden (§ 15).
+(5) Die Exekutionsordnung, RGBl. Nr. 79/1896, regelt, inwieweit Ansprüche nach diesem Bundesgesetz pfändbar sind.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR12062053","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 25a","id":"NOR12063482","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
-§ 25a. (1) Nimmt der Zivildienstleistende an der Verpflegung durch den Bund oder den Rechtsträger der Einrichtung nicht teil, gebührt ihm an Stelle der Verpflegung ein Verpflegsgeld
-- 1. in der Höhe des den Wehrpflichtigen nach § 11 Abs. 3 des Heeresgebührengesetzes 1985 - HGG, BGBl. Nr. 87, gebührenden Tageskostgeldes, wenn die Einrichtung aus in der Person des Zivildienstleistenden gelegenen Gründen, wie Familienbesuch und Dienstfreistellung gemäß § 23a, die Nichtteilnahme an der Verpflegung bewilligt und einer Bewilligung Interessen des Zivildienstes nicht entgegenstehen,
-- 2. in der doppelten Höhe des in Z 1 genannten Tageskostgeldes für einen in häuslicher Pflege verbrachten Krankenstand (§ 23b Abs. 2).
-(2) Kein Verpflegsgeld gebührt während der Zeit einer stationären Behandlung in einem Krankenhaus oder eines Aufenthaltes in einem Genesungsheim ab dem der Einlieferung nächstfolgenden bis zu dem der Entlassung vorangehenden Tag (§ 28 Abs. 2).
-(3) Das Verpflegsgeld nach Abs. 1 ist von der Einrichtung ehestens, im Falle der Z 2 jedoch spätestens am zweiten Werktag nach Wiederantritt des Dienstes, auszuzahlen.
+§ 25a. (1) Dem Zivildienstleistenden gebührt an Stelle der dem Wehrmann nach dem Heeresgebührengesetz 1985 - HGG, BGBl. Nr. 87, zustehenden Ansprüche für Taggeld, Monatsprämie, Unterbringung, Bekleidung und Reinigung der Bekleidung eine Pauschalvergütung (Grundvergütung und Zuschläge).
+(2) Die Grundvergütung nach Abs. 1 beträgt monatlich:
+1. Bei einem ordentlichen Zivildienst nach § 8
+Abs. 1 und § 8a Abs. 1 sowie bei einem daran
+anschließenden außerordentlichen Zivildienst
+nach § 8a Abs. 6 ............................ 3 102 S
+und
+2. bei einem außerordentlichen Zivildienst nach
+§ 21 Abs. 1 ................................. 2 922 S.
+(3) Die Zuschläge nach Abs. 1 zur Grundvergütung für erhöhtes
+Taggeld betragen monatlich:
+1. Bei Einsätzen nach § 8a Abs. 1 und § 21
+Abs. 1 ...................................... 600 S
+und
+2. bei Einsätzen nach § 8a Abs. 6 .............. 1 200 S.
+(4) Soweit der Bund oder der Rechtsträger der Einrichtung für die
+nachstehenden Leistungen sorgt, ist die Grundvergütung gemäß Abs. 2
+nach Maßgabe der §§ 27 bis 30 für jeden vollen Monat wie folgt zu
+kürzen:
+1. für die Arbeitskleidung um .................. 370 S,
+2. für die Leibwäsche um ....................... 88 S,
+3. für die Reinigung der Arbeitskleidung um .... 250 S
+und
+4. für die Reinigung der Leibwäsche um ......... 350 S.
+(5) Erstreckt sich der Anspruch nach den Abs. 2 bis 4 nur auf Bruchteile eines Monats, so steht er dem Zivildienstleistenden mit je einem Dreißigstel für jeden Kalendertag dieser Bruchteile zu. Das gilt jedoch nicht, wenn der Zivildienst bis längstens zum 5. des Monats angetreten wird, für die zwischen dem ersten und dem fünften liegenden Tage. In diesem Fall gebührt der Anspruch auch für diese Tage.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12062657","since":"1990-07-01","amended_by":"BGBl. Nr. 453/1990"} -->
+<!-- {"label":"§ 26","id":"NOR12063483","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
-§ 26. (1) Dem Zivildienstleistenden gebührt für jeden Tag des Zivildienstes ein Taggeld.
-(2) Das Taggeld beträgt im Falle
-- 1. eines ordentlichen Zivildienstes gemäß § 8 Abs. 1, und zwar bei Leistung
-  - a) eines Grundzivildienstes (§ 7 Abs. 1 und 3) 60 S und
-  - b) von Zivildienstübungen (§ 7 Abs. 2) 45 S,
-- 2. eines ordentlichen Zivildienstes gemäß § 8a Abs. 165 S,
-- 3. eines außerordentlichen Zivildienstes gemäß § 8a Abs. 6 100 S und
-- 4. eines außerordentlichen Zivildienstes gemäß § 21 Abs. 1 65 S.
-
-## § 26a
-<!-- {"label":"§ 26a","id":"NOR12062055","since":"1988-12-01"} -->
-
-§ 26a. (1) Dem Zivildienstpflichtigen, der einen im § 34 Abs. 1 Z 1 bis 3 genannten Zivildienst leistet, gebührt für jeden Monat eines solchen Zivildienstes eine Monatsprämie in der Höhe von 180 S.
-(2) Erstreckt sich der Anspruch auf die Monatsprämie auf Bruchteile eines Monats, so gebührt sie mit je einem Dreißigstel für jeden Kalendertag dieser Bruchteile.
+§ 26. (1) Die Beträge nach § 25a Abs. 2 bis 4 werden wertbeständig gehalten. Als Maß zur Berechnung der Wertbeständigkeit dient das jeweilige Gehalt einschließlich allfälliger Teuerungszulagen eines Beamten der Dienstklasse V, Gehaltsstufe 2, des Gehaltsgesetzes 1956, BGBl. Nr. 54, oder eine an seine Stelle tretende Gehaltsregelung. Änderungen auf Grund dieser Wertsicherung treten mit dem Zeitpunkt und in dem Verhältnis ein, in dem sich das vorangeführte Gehalt ändert. Sofern dabei Beträge der Pauschalvergütung (§ 25a Abs. 2 bis 4) nicht auf volle Schillingbeträge lauten, sind Bruchteile dieser Beträge auf den nächsten vollen Schillingbetrag aufzurunden.
+(2) Die jeweilige Höhe und der Zeitpunkt des Wirksamwerdens der durch die Wertsicherung nach Abs. 1 eingetretenen Änderungen sind durch Verordnung des Bundesministers für Inneres festzustellen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12062056","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 27","id":"NOR12063484","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
-§ 27. (1) Dem Zivildienstleistenden sind die Kosten für die Unterkunft mit 90 vH der Nächtigungsgebühr, wie sie einem auf Dienstreise befindlichen Bundesbeamten der Gebührenstufe 1 nach den Bestimmungen des § 13 Abs. 1 und 7 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, gebühren - unbeschadet der Bestimmungen des § 32 Abs. 2 -, zu ersetzen (Quartiergeld). Sofern dieser Betrag nicht auf einen vollen Schillingbetrag lautet, sind Bruchteile des jeweiligen Schillingbetrages auf den nächsten vollen Schillingbetrag aufzurunden.
-(2) Das Quartiergeld gebührt nicht, wenn die Dienstleistung am Wohnsitz (§ 66 Jurisdiktionsnorm) des Zivildienstleistenden - im Falle mehrerer Wohnsitze an einem von diesen - zu erbringen ist.
-(3) Der Anspruch auf Quartiergeld entfällt, wenn für die täglichen Reisen des Zivildienstleistenden die fahrplanmäßige Fahrzeit eines Massenbeförderungsmittels für die Strecke von dem der Wohnung des Zivildienstleistenden nächstgelegenen für die Fahrt in Betracht kommenden Bahnhof zum Dienstort und zurück zusammen nicht mehr als zwei Stunden beträgt, ohne daß durch die Rückfahrt eine ununterbrochene elfstündige Ruhezeit verhindert wird. In diesen Fällen tritt an Stelle des Quartiergeldes die Reisekostenvergütung nach § 31 Abs. 1 Z 7.
+§ 27. (1) Der Bund oder der Rechtsträger der Einrichtung hat für die Unterbringung des Zivildienstleistenden zu sorgen,
+- 1. wenn für die täglichen Fahrten des Zivildienst leistenden die fahrplanmäßige Fahrzeit eines Massenbeförderungsmittels für die Strecke von dem seiner Wohnung nächstgelegenen für die Fahrt in Betracht kommenden Bahnhof zum Dienstort und zurück zusammen mehr als zwei Stunden beträgt - bei mehreren Wohnsitzen des Zivildienstleistenden (§ 66 der Jurisdiktionsnorm, RGBl. Nr. 111/1895) ist zur Bestimmung der Wegstrecke die jeweils nächstgelegene Wohnung heranzuziehen - oder
+- 2. wenn es die Art der Dienstleistung oder die des Einsatzes erfordert, zB bei internatsmäßig geführten Grundlehrgängen oder Einsätzen nach § 8a und § 21 Abs. 1.
+(2) Dauern die täglichen Fahrten des Zivildienstleistenden nach Abs. 1 Z 1 nicht mehr als zwei Stunden, so hat der Zivildienstleistende die eigene Wohnung zu benützen. In diesem Falle gebührt ihm eine Fahrtkostenvergütung nach § 31 Abs. 1 Z 7.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12062057","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 28","id":"NOR12063485","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
-§ 28. (1) Die Höhe des Kostgeldes entspricht dem Vierfachen des in § 25a Abs. 1 Z 1 genannten Tageskostgeldes.
-(2) Das Kostgeld entfällt während der Zeit einer stationären Behandlung in einem Krankenhaus oder eines Aufenthaltes in einem Genesungsheim ab dem der Einlieferung nächstfolgenden bis zu dem der Entlassung vorangehenden Tag.
-(3) Für einen in häuslicher Pflege verbrachten Krankenstand (§ 23b Abs. 2) gebührt an Stelle der Vergütung nach Abs. 1 eine solche in der im § 25a Abs. 1 Z 2 festgesetzten Höhe.
+§ 28. (1) Der Zivildienstleistende hat Anspruch
+auf unentgeltliche Verpflegung. Er ist verpflichtet, an dieser Verpflegung teilzunehmen, sofern nicht unter Berücksichtigung von Interessen des Zivildienstes oder von in der Person des Zivildienstpflichtigen gelegenen Gründen davon Ausnahmen zugelassen werden.
+(2) Der Rechtsträger der Einrichtung hat für die Verpflegung des Zivildienstleistenden entweder durch einen Küchenbetrieb oder durch Abschluß eines Vertrages mit einem Dritten zu sorgen.
+(3) Ist es dem Rechtsträger nicht möglich, für die Verpflegung zur Gänze oder zum Teil zu sorgen, so hat er in diesen Fällen dem Zivildienstleistenden eine Abfindung zu gewähren. Gleiches gilt, wenn dem Zivildienstleistenden die Teilnahme an der Verpflegung nicht möglich ist.
+(4) Die Höhe dieser Abfindung (Abs. 3) ist nach den durchschnittlichen Kosten der in Abs. 2 angeführten Art der Beistellung der Verpflegung zu bestimmen.
+(5) Für die Zeit des Grundlehrganges (§ 18a Abs. 4) hat der Rechtsträger, dem die Durchführung von Grundlehrgängen übertragen worden ist (§ 18a Abs. 2), gegen Vergütung der ihm erwachsenden Kosten (§ 18a Abs. 3), für die Verpflegung der Grundlehrgangsteilnehmer zu sorgen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12061649","since":"1986-12-24"} -->
+<!-- {"label":"§ 29","id":"NOR12063486","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
-§ 29. (1) Dem Zivildienstleistenden gebührt der Ersatz des Aufwandes für die erforderliche Arbeitskleidung und Leibwäsche (Kleidergeld). Die Höhe des Kleidergeldes ist durch Verordnung des Bundesministers für Inneres nach Anhörung der Zivildienstoberkommission festzusetzen. Hiebei ist auf die nach § 3 in Betracht kommende Art der Dienstleistungen und auf die durchschnittlichen Preise einfacher, jedoch strapazfähiger und der Jahreszeit angepaßter Kleidung (Arbeitskleidung und Leibwäsche) Bedacht zu nehmen. In der Verordnung ist auch die Tragdauer der Kleidung festzulegen.
-(BGBl. Nr. 496/1980, Art. II Z 32a)
-(2) Neuerlicher Anspruch auf Kleidergeld besteht erst dann, wenn die Tragdauer abgelaufen oder die Kleidung unbrauchbar geworden ist, es sei denn, daß der Zivildienstleistende selbst letzteres vorsätzlich oder grob fahrlässig verschuldet hat.
-(3) Das Kleidergeld ist erstmals bei Dienstantritt, in der Folge ehestmöglich nach Entstehen des Anspruches nach Abs. 2 auszuzahlen.
-(4) Die um das Kleidergeld angeschaffte Kleidung verbleibt im Eigentum des Zivildienstpflichtigen.
+§ 29. (1) Der Bund oder der Rechtsträger der Einrichtung hat für die Bekleidung (Arbeitskleidung und Leibwäsche) des Zivildienstleistenden zu sorgen, wenn es die Art der Dienstleistung oder die des Einsatzes erfordert. In diesen Fällen ist die in Betracht kommende Grundvergütung nach § 25a Abs. 2 um den im § 25a Abs. 4 Z 1 und/oder 2 festgesetzten Betrag zu kürzen.
+(2) Der Bundesminister für Inneres hat über Art, Umfang und Tragdauer der nach Abs. 1 dem Zivildienstleistenden zuzuweisenden Bekleidung (Arbeitskleidung und Leibwäsche) nach Anhörung des Zivildienstrates durch Verordnung Richtlinien zu erlassen. Hiebei ist möglichst auf die nach § 3 in Betracht kommende Art der Dienstleistung sowie auf eine einfache, strapazfähige und der Jahreszeit angepaßte Bekleidung Bedacht zu nehmen.
+(3) Die Beistellung einer Schutzbekleidung für den Zivildienstleistenden richtet sich nach § 38 Abs. 4.
+(4) Der Zivildienstleistende ist verpflichtet, die ihm nach Abs. 1 zugewiesene Arbeitskleidung und die ihm nach Abs. 3 beigestellte Schutzbekleidung unter den Bedingungen des Abs. 1 zu tragen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12061650","since":"1986-12-24"} -->
+<!-- {"label":"§ 30","id":"NOR12063487","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
-§ 30. (1) Dem Zivildienstleistenden gebührt für die Pflege seiner Kleidung und für den sonstigen persönlichen Bedarf Wasch- und Putzgeld, dessen Höhe und Auszahlungstermin durch Verordnung des Bundesministers für Inneres nach Anhörung der Zivildienstoberkommission unter Bedachtnahme auf die vom Zivildienstleistenden zu erbringenden Dienstleistungen festgesetzt werden.
-(BGBl. Nr. 496/1980, Art. II Z 32b)
-(2) Das um dieses Geld angeschaffte Wasch- und Putzzeug verbleibt im Eigentum des Zivildienstpflichtigen.
+§ 30. (1) Der Bund oder der Rechtsträger der Einrichtung hat in den in § 29 Abs. 1 angegebenen Fällen für die Reinigung der dem Zivildienstleistenden zugewiesenen Bekleidung (Arbeitskleidung und Leibwäsche) zu sorgen.
+(2) In diesen Fällen ist die in Betracht kommende Grundvergütung nach § 25a Abs. 2 um den in § 25a Abs. 4 Z 3 und/oder 4 festgesetzten Betrag zu kürzen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12063488","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 31","id":"NOR12063510","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
 § 31. (1) Dem Zivildienstpflichtigen sind die notwendigen Fahrtkosten für folgende Reisen zu ersetzen:
 - 1. Bei Antritt des Zivildienstes die Anreise von der Wohnung oder Arbeitsstelle des Zivildienstpflichtigen im Inland, sofern aber diese im Ausland gelegen sind, von der Staatsgrenze zur Einrichtung (Dienstverrichtungsstelle),
@@ -478,10 +489,10 @@ Außerordentlicher Zivildienst
 Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12062059","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 32","id":"NOR12063489","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
 § 32. (1) Die nach den §§ 26 bis 30 sowie nach § 31 Abs. 1 Z 1 bis 7 und Abs. 8 gebührenden Beträge sind vom Bund zu tragen. Das Bundesministerium für Inneres hat sie zu berechnen, zahlbar zu stellen, auszuzahlen und zu verrechnen. Auf Verlangen des Bundesministeriums für Inneres ist der Rechtsträger der Einrichtung verpflichtet, die Auszahlung durchzuführen.
-(2) Das Taggeld, die Monatsprämie, das Quartiergeld (soweit es die normale Nächtigungsgebühr nicht übersteigt) und das Kostgeld sind am Dienstantrittstag für den laufenden Monat, für die übrige Zeit jeweils am 1. jeden Monats im voraus auszuzahlen. § 44 Abs. 1 und 2 HGG ist sinngemäß anzuwenden.
+(2) Die Pauschalvergütung (Grundvergütung und Zuschläge) ist am Dienstantrittstag für den laufenden Monat, für die übrige Zeit jeweils am ersten jeden Monats im voraus auszuzahlen. § 44 Abs. 1 und 2 HGG ist anzuwenden.
 (3) Die Reisekostenvergütung für die im § 31 Abs. 1 Z 8 genannten Reisen ist vom Rechtsträger der Einrichtung auf eigene Kosten auszuzahlen.
 (4) Auf Antrag des Zivildienstleistenden hat der Bundesminister für Inneres über die nach den §§ 26 bis 31 gebührenden Geldbeträge mit Bescheid zu erkennen.
 (5) Der Zivildienstleistende hat zu Unrecht empfangene Bezüge der auszahlenden Stelle zu ersetzen. § 45 HGG ist mit der Maßgabe anzuwenden, daß die dort genannten Entscheidungen vom Bundesminister für Inneres zu treffen sind.
@@ -500,13 +511,11 @@ Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 § 33. Die Zivildienstleistenden und ihre Angehörigen sind nach Maßgabe des ASVG kranken- und unfallversichert.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12062060","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 34","id":"NOR12063490","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
 § 34. (1) Der Zivildienstpflichtige, der
-- 1. einen Grundzivildienst in der Dauer von sechs Monaten,
-- 2. einen Grundzivildienst in der Dauer von acht Monaten oder
-- 3. einen außerordentlichen Zivildienst gemäß § 8a Abs. 6 im Anschluß an einen in den Z 1 und 2 genannten Zivildienst
-leistet, hat Anspruch auf Familienunterhalt und Wohnkostenbeihilfe, wie er einem Wehrpflichtigen nach den §§ 25 und 30 HGG zusteht.
+- 1. einen ordentlichen Zivildienst oder
+- 2. einen außerordentlichen Zivildienst gemäß § 8a Abs. 6 im Anschluß an einen in Z 1 genannten Zivildienst leistet, hat Anspruch auf Familienunterhalt und Wohnkostenbeihilfe, wie er einem Wehrpflichtigen nach den §§ 25 und 30 HGG zusteht.
 (2) Auf den Familienunterhalt und die Wohnkostenbeihilfe sind die Bestimmungen des V. Abschnittes des Heeresgebührengesetzes sowie dessen §§ 43, 44 Abs. 1 und 2 und § 45 nach Maßgabe des Absatzes 3 sinngemäß anzuwenden. Dabei tritt an die Stelle
 - 1. der militärischen Dienststelle die Einrichtung, die im Zuweisungsbescheid angegeben ist (§ 11 Abs. 1) und
 - 2. des im § 45 Abs. 3 HGG genannten Bundesministers für Landesverteidigung der Bundesminister für Inneres.
@@ -514,27 +523,13 @@ leistet, hat Anspruch auf Familienunterhalt und Wohnkostenbeihilfe, wie er einem
 (4) (Anm.: Entfällt; BGBl. Nr. 315/1982, Art. II Z 9.)
 (5) (Anm.: Entfällt; BGBl. Nr. 315/1982, Art. II Z 9.)
 
-## § 34a
-<!-- {"label":"§ 34a","id":"NOR12062061","since":"1988-12-01"} -->
-
-§ 34a. (1) Der Zivildienstleistende hat Anspruch auf Vergütung der Kosten, die ihm durch die Benützung der eigenen Wohnung erwachsen, soweit nicht der Bund oder der Rechtsträger der Einrichtung im Sinne des § 25 Abs. 2 für die Unterbringung sorgt, und zwar für Strom, Gas und Beheizung, ausgenommen die Grundgebühren.
-(2) Die Höhe der nach Abs. 1 gebührenden Vergütung ist durch Verordnung des Bundesministers für Inneres nach Anhörung der Zivildienstoberkommission festzusetzen. Hiebei ist auf die bei einem Ein-Personen-Haushalt durchschnittlich auflaufenden Kosten der im Abs. 1 angeführten Art Bedacht zu nehmen.
-(3) Auf die Antragstellung, die Entscheidung über den Antrag, die Mitteilungspflicht, die Auszahlung sowie die Übergenüsse ist § 34 Abs. 2 und 3 sinngemäß anzuwenden.
-
 ## § 34b
-<!-- {"label":"§ 34b","id":"NOR12062062","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 34b","id":"NOR12063491","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
-§ 34b. (1) Der Zivildienstpflichtige, der
-- 1. Zivildienstübungen,
-- 2. einen außerordentlichen Zivildienst gemäß § 8a Abs. 6 im Anschluß an einen in Z 1 genannten Zivildienst oder,
-- 3. einen außerordentlichen Zivildienst gemäß § 21 Abs. 1
-leistet, hat für die Dauer eines solchen Zivildienstes Anspruch auf Entschädigung oder Fortzahlung der Dienstbezüge, wie er einem Wehrpflichtigen zusteht, der einen außerordentlichen Präsenzdienst gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1978 leistet.
+§ 34b. (1) Der Zivildienstpflichtige, der einen außerordentlichen Zivildienst gemäß § 21 Abs. 1 leistet, hat für die Dauer eines solchen Zivildienstes Anspruch auf Entschädigung oder Fortzahlung der Dienstbezüge, wie er einem Wehrpflichtigen zusteht, der einen außerordentlichen Präsenzdienst gemäß § 2 Abs. 1 lit. a WG leistet.
 (2) Auf die Entschädigung und die Fortzahlung der Dienstbezüge sind die Bestimmungen des VI. Abschnittes des HGG sowie dessen §§ 43, 44 Abs. 1 und 2 und § 45 sinngemäß anzuwenden. Dabei tritt an die Stelle
 - 1. des im § 41 Abs. 2 letzter Satz HGG genannten zuständigen Militärkommandos das Bundesministerium für Inneres und
 - 2. des im § 45 Abs. 3 HGG genannten Bundesministers für Landesverteidigung der Bundesminister für Inneres.
-(3) Bei Zivildienstübungen sind auszuzahlen:
-- 1. die Pauschalentschädigung gemäß § 36 Abs. 1 HGG vom Bundesminister für Inneres bei der Entlassung aus diesem Zivildienst und
-- 2. die Entschädigungsbeträge, die über die Pauschalentschädigung hinausgehen, von der Bezirksverwaltungsbehörde unverzüglich nach Zustellung des Bescheides über die Zuerkennung der Entschädigung gemäß § 36 Abs. 2 HGG.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12061659","since":"1986-12-24"} -->
@@ -557,9 +552,9 @@ Zivildienstrat in allen mit seiner Zivildienstpflicht zusammenhängenden Belange
 (BGBl. Nr. 496/1980, Art. II Z 45)
 
 ## § 37b
-<!-- {"label":"§ 37b","id":"NOR12062063","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 37b","id":"NOR12063493","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
-§ 37b. (1) Zivildienstpflichtige, die einen Grundzivildienst leisten, haben aus ihren Reihen
+§ 37b. (1) Zivildienstpflichtige, die einen ordentlicher (Anm.: richtig: ordentlichen) Zivildienst leisten, haben aus ihren Reihen
 - 1. in Einrichtungen mit drei bis neunzehn Zivildienstleistenden einen Vertrauensmann und einen Stellvertreter,
 - 2. in Einrichtungen mit zwanzig und mehr Zivildienstleistenden einen Vertrauensmann und zwei Stellvertreter
 zu wählen.
@@ -587,13 +582,13 @@ zu wählen.
 (6) Die Zivildienstleistenden können sich im Verfahren vor den mit Angelegenheiten des Zivildienstes betrauten Behörden durch den Vertrauensmann vertreten lassen, soweit diese Angelegenheiten mit dem Zivildienst in direktem Zusammenhang stehen. § 10 AVG und § 72 sind anzuwenden.
 
 ## § 37d
-<!-- {"label":"§ 37d","id":"NOR12062115","since":"1989-10-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 37d","id":"NOR12063495","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
 § 37d. (1) Die Wahl zum Vertrauensmann (Stellvertreter) ist auf der Grundlage des unmittelbaren, gleichen, geheimen und persönlichen Wahlrechtes durchzuführen. Der Bundesminister für Inneres kann, sofern es im Interesse der Zweckmäßigkeit, Einfachheit und Kostenersparnis gelegen ist, anordnen, daß das Wahlrecht durch Abgabe der Stimme im Wege der Post (Briefwahl) ausgeübt wird.
-(2) Zivildienstpflichtige, die Grundzivildienst leisten, haben den Vertrauensmann (Stellvertreter) jeweils sobald als möglich, spätestens jedoch innerhalb von fünf Wochen nach den vom Bundesministerium für Inneres festgelegten allgemeinen Zuweisungsterminen zu wählen.
+(2) Zivildienstpflichtige, die einen ordentlichen Zivildienst leisten, haben den Vertrauensmann (Stellvertreter) jeweils sobald als möglich, spätestens jedoch innerhalb von fünf Wochen nach den vom Bundesministerium für Inneres festgelegten allgemeinen Zuweisungsterminen zu wählen.
 (3) Verlangt mehr als die Hälfte der Wahlberechtigten die Abberufung des Vertrauensmannes (des Stellvertreters), so ist darüber abzustimmen und - falls erforderlich - für den Rest der Funktionsperiode eine Neuwahl nach den Grundsätzen der Abs. 1, 5 und 7 durchzuführen. Dasselbe gilt, wenn sowohl die Funktion des Vertrauensmannes als auch die der Stellvertreter aus den in Abs. 4 Z 1 und 3 bis 5 genannten Gründen erloschen ist.
 (4) Die Funktion des Vertrauensmannes (Stellvertreters) erlischt mit
-- 1. dem Ausscheiden des Zivildienstpflichtigen aus dem Grundzivildienst,
+- 1. dem Ausscheiden des Zivildienstpflichtigen aus dem ordentlicher (Anm.: richtig: ordentlichen) Zivildienst,
 - 2. der Wahl eines neuen Vertrauensmannes (Stellvertreters),
 - 3. dem gegenüber der Bezirksverwaltungsbehörde (Abs. 5) schriftlich erklärten Verzicht auf diese Funktion,
 - 4. der Abberufung (Abs. 3),
@@ -913,9 +908,9 @@ Nichtbefolgen einer Weisung
 - 6. die Begehung einer gerichtlich strafbaren Handlung anordnet.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12062103","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 65","id":"NOR12063523","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
 
-§ 65. Ein Zivildienstleistender, der sonst eine der in den §§ 8a Abs. 4, 18a Abs. 5, 22, 23 und 23b festgelegten Dienstpflichten verletzt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 5 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+§ 65. Ein Zivildienstleistender, der sonst eine der in den §§ 8a Abs. 4, 18a Abs. 5, 22, 23 und 23b sowie 29 Abs. 4 festgelegten Dienstpflichten verletzt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 5 000 S, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12062104","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
