@@ -191,7 +191,7 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (7) Wird Insolvenz-Ausfallgeld auf Grund eines Beschlusses gemäß § 1 Abs. 1 Z 4, 5 oder 6 begehrt, so sind die Abs. 3 und 4 nicht anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40019648","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40019649","since":"2002-01-01","amended_by":"BGBl. I Nr. 88/2001"} -->
 
 Entscheidung und Auszahlung
 § 7. (1) Die Geschäftsstelle ist bei der Beurteilung des Vorliegens eines gesicherten Anspruches an die hierüber ergangenen gerichtlichen Entscheidungen gebunden, die gegenüber dem Antragsteller rechtskräftig geworden sind. Diese Bindung tritt nicht ein, wenn der gerichtlichen Entscheidung kein streitiges Verfahren vorangegangen ist oder ein Anerkenntnisurteil gefällt wurde, sofern diese Gerichtsentscheidung vor weniger als sechs Monaten vor Eröffnung des Konkurses oder vor Erlassung eines nach § 1 Abs. 1 gleichzuhaltenden Gerichtsbeschlusses rechtskräftig geworden ist. Soweit der dritte Satz des § 6 Abs. 5 anzuwenden ist, hat die Geschäftsstelle dem Antrag ohne weitere Prüfung insoweit stattzugeben, als nach dem übersendeten Auszug (Abschrift) des Anmeldungsverzeichnisses der gesicherte Anspruch im Konkurs oder im Ausgleichsverfahren festgestellt ist, es sei denn, daß die gerichtliche Feststellung auf einer nicht bindenden gerichtlichen Entscheidung im Sinne des zweiten Satzes beruht. Im übrigen sind die §§ 45 bis 55 AVG anzuwenden. Zur Ermittlung des Nettoanspruches nach § 3 Abs. 1 erster Satz ist die Geschäftsstelle berechtigt, einen Steuerberater heranzuziehen, wenn hiezu der Arbeitgeber nach § 6 Abs. 4 nicht in der Lage ist. Durch den fristgerechten Antrag (§ 6 Abs. 1) werden Verjährungs- und Verfallfristen unterbrochen.
@@ -291,12 +291,12 @@ Dienstnehmer-Beitragsanteile zur gesetzlichen Sozialversicherung
 (2) § 13a Abs. 3 und 4 gelten mit der Maßgabe, dass an die Stelle der Sozialversicherungsträger und der Dienstnehmerbeitragsanteile die Bauarbeiter-Urlaubs- und Abfertigungskasse und die Zuschläge treten. Auf die Jahresabrechnungen nach § 13a Abs. 3 hat der Fonds der Bauarbeiter-Urlaubs- und Abfertigungskasse vierteljährliche Abschlagszahlungen im Ausmaß von je einem Viertel der Summe der Vorjahresabrechnungen zu gewähren.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR12117164","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 13c","id":"NOR40019655","since":"2002-01-01","amended_by":"BGBl. I Nr. 88/2001"} -->
 
 Ansprüche eines bevorrechteten Gläubigerschutzverbandes bei
 Vertretung von Anspruchsberechtigten
-§ 13c. (1) Wird der Anspruchsberechtigte (§ 1 Abs. 1) im Verfahren nach diesem Bundesgesetz vor dem Bundesamt für Soziales und Behindertenwesen durch einen bevorrechteten Gläubigerschutzverband vertreten, der statutengemäß in einem solchen Verfahren Anspruchsberechtigten ausnahmslos unentgeltlichen Rechtsschutz gewährt, schuldet der Fonds einem solchen Rechtsvertreter insbesondere für die im Zusammenhang mit der Ermittlung des Anspruches auf Insolvenz-Ausfallgeld nach § 3 Abs. 1 erster Satz aufgelaufenen Unkosten je vertretenen Anspruchsberechtigten eine pauschalierte Abgeltung von 750 S zuzüglich Umsatzsteuer; daran ändert nichts, daß ein solcher Gläubigerschutzverband sich diesbezüglich auf eigene Kosten eines Rechtsvertreters bzw. eines Steuerberaters bedient.
-(2) Der Pauschalbetrag nach Abs. 1 ist alljährlich mit Wirkung vom 1. Jänner mit der Aufwertungszahl dieses Kalenderjahres (§ 108a ASVG) zu vervielfachen. Hiebei ist der so ermittelte Wert auf volle 20 S zu runden, derart, daß Beträge unter 10 S vernachlässigt und Beträge von 10 S und mehr auf volle 20 S ergänzt werden. Der neue Pauschalbetrag gilt hinsichtlich der in diesem Kalenderjahr vertretenen Anspruchsberechtigten.
+§ 13c. (1) Wird der Anspruchsberechtigte (§ 1 Abs. 1) im Verfahren nach diesem Bundesgesetz vor einer Geschäftsstelle durch einen bevorrechteten Gläubigerschutzverband vertreten, der statutengemäß in einem solchen Verfahren Anspruchsberechtigten ausnahmslos unentgeltlichen Rechtsschutz gewährt, schuldet der Fonds einem solchen Rechtsvertreter insbesondere für die im Zusammenhang mit der Ermittlung des Anspruches auf Insolvenz-Ausfallgeld nach § 3 Abs. 1 erster Satz aufgelaufenen Unkosten je vertretenem Anspruchsberechtigten eine pauschalierte Abgeltung von 59 Euro zuzüglich Umsatzsteuer; daran ändert nichts, dass ein solcher Gläubigerschutzverband sich diesbezüglich auf eigene Kosten eines Rechtsvertreters bzw. eines Steuerberaters bedient.
+(2) Der im Abs. 1 genannte Pauschalbetrag ist mit Wirkung ab 1. Jänner des Jahres 2003 und jedes darauffolgenden Jahres mit der Aufwertungszahl (§ 108a ASVG) des jeweiligen Kalenderjahres zu vervielfachen und kaufmännisch auf einen vollen Eurobetrag zu runden. Der neue Pauschalbetrag gilt hinsichtlich der in diesem Kalenderjahr vertretenen Anspruchsberechtigten.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40019656","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
@@ -315,10 +315,10 @@ Rechtshilfe und Auskunftspflicht
 (2) Die §§ 76 bis 78 AVG 1950 und die auf Grund dieser Bestimmungen erlassenen Verordnungen sind im Verfahren nach diesem Bundesgesetz nicht anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12098267","since":"1978-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40019657","since":"2002-01-01","amended_by":"BGBl. I Nr. 88/2001"} -->
 
 Strafbestimmungen
-§ 16. (1) Arbeitgeber, die wissentlich unwahre Angaben machen oder vorsätzlich die Erklärung nach § 6 Abs. 4 grundlos verweigern oder ihrer Auskunftspflicht nach § 14 Abs. 3 vorsätzlich nicht nachkommen, begehen, sofern die Tat nicht mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und sind von der Bezirksverwaltungsbehörde mit einer Geldstrafe von S 5 000,- bis 20 000,- zu bestrafen.
+§ 16. (1) Arbeitgeber, die wissentlich unwahre Angaben machen oder vorsätzlich die Erklärung nach § 6 Abs. 4 grundlos verweigern oder ihrer Auskunftspflicht nach § 14 Abs. 3 vorsätzlich nicht nachkommen, begehen, sofern die Tat nicht mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und sind von der Bezirksverwaltungsbehörde mit Geldstrafe von 365 Euro bis 1 455 Euro zu bestrafen.
 (2) Für mehrere danach strafbare Handlungen ist nur auf eine einzige Strafe zu erkennen.
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Insolvenz-Ausfallgeld-Fonds zu.
 
