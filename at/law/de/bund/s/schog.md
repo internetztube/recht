@@ -229,43 +229,50 @@ Lehrplan der Volksschule
 (4) Für Kinder mit sonderpädagogischem Förderbedarf findet der Lehrplan der Volksschule insoweit Anwendung, als erwartet werden kann, daß ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12118419","since":"1993-07-31","amended_by":"BGBl. Nr. 512/1993"} -->
+<!-- {"label":"§ 11","id":"NOR12127397","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
 
 **b) Grundsatzgesetzliche Bestimmungen über die äußere Organisation der öffentlichen Volksschulen.**
-**§ 11. Aufbau der Volksschule.**
-(1) Die Volksschule umfaßt jedenfalls die ersten vier Schulstufen sowie bei Bedarf die Vorschulstufe und in der Oberstufe vier Schulstufen. Soweit es die Schülerzahl zuläßt, hat in der Grundschule und in der Oberstufe den Schulstufen jeweils eine Klasse zu entsprechen.
-(2) Bei zu geringer Schülerzahl können mehrere Schulstufen in einer Klasse zusammengefaßt werden. Solche Klassen sind in Abteilungen zu gliedern, wobei eine Abteilung eine oder mehrere – in der Regel aufeinanderfolgende – Schulstufen zu umfassen hat.
-(3) Bei zu geringer Schülerzahl kann statt der Vorschulklasse eine Vorschulgruppe vorgesehen werden.
-(4) Zur Ermöglichung des zeitweisen gemeinsamen Unterrichtes von nicht behinderten Kindern und Kindern mit sonderpädagogischem Förderbedarf können zeitweise Volksschulklassen und Sonderschulklassen gemeinsam geführt werden.
-(5) Volksschulen können als ganztägige Volksschulen geführt werden.
+**Aufbau der Volksschule**
+§ 11. (1) Die Volksschule umfaßt
+- 1. jedenfalls die Grundschule, bestehend aus
+  - a) der Grundstufe I und
+  - b) der Grundstufe II, sowie
+- 2. bei Bedarf die Oberstufe.
+(2) Die Grundstufe I umfaßt bei Bedarf die Vorschulstufe und jedenfalls die 1. und 2. Schulstufe.
+(3) Die Grundstufe II umfaßt die 3. und 4. Schulstufe.
+(4) Die Oberstufe umfaßt die 5. bis 8. Schulstufe.
+(5) Soweit es die Schülerzahl zuläßt, hat den Schulstufen (ausgenommen bei gemeinsamer Führung in der Grundstufe I) jeweils eine Klasse zu entsprechen. Bei zu geringer Schülerzahl können mehrere Schulstufen in einer Klasse zusammengefaßt werden. Solche Klassen sind in Abteilungen zu gliedern, wobei eine Abteilung eine oder mehrere – in der Regel aufeinanderfolgende – Schulstufen zu umfassen hat.
+(6) Zur Ermöglichung des zeitweisen gemeinsamen Unterrichtes von nicht behinderten Kindern und Kindern mit sonderpädagogischem Förderbedarf können zeitweise Volksschulklassen und Sonderschulklassen gemeinsam geführt werden.
+(7) Volksschulen können als ganztägige Volksschulen geführt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12118420","since":"1982-07-23","amended_by":"BGBl. Nr. 365/1982"} -->
+<!-- {"label":"§ 12","id":"NOR12127398","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
 
-**§ 12. Organisationsformen der Volksschule**
-(1) Volksschulen sind
-- a) als vierklassige Volksschulen für die erste bis vierte Schulstufe oder
-- b) als ein- bis dreiklassige Volksschulen für die erste bis vierte Schulstufe oder
-- c) als ein- bis achtklassige Volksschulen für die erste bis achte Schulstufe
+Organisationsformen der Volksschule
+§ 12. (1) Volksschulen sind
+- 1. nur mit der Grundschule oder
+- 2. mit Grundschule und Oberstufe
 zu führen.
-(2) Ferner sind an den Volksschulen nach Möglichkeit Vorschulklassen (Vorschulgruppen) einzurichten. Vorschulklassen sind an allen Schultagen, Vorschulgruppen an zwei oder drei Schultagen einer Woche zu führen.
-(3) Über die Organisationsform gemäß Abs. 1 entscheidet nach den örtlichen Erfordernissen die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium).
+(2) Die Grundschule ist in der Grundstufe I 1. mit einem getrennten Angebot von Vorschulstufe (bei Bedarf)
+sowie 1. und 2. Schulstufe oder
+2. mit einem gemeinsamen Angebot von Schulstufen der Grundstufe I zu führen.
+(3) Über die Organisationsform gemäß Abs. 1 und 2 entscheidet nach den örtlichen Gegebenheiten die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium).
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12118421","since":"1993-07-31","amended_by":"BGBl. Nr. 512/1993"} -->
+<!-- {"label":"§ 13","id":"NOR12127399","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
 
 § 13. Lehrer.
-(1) Der Unterricht in jeder Volksschulklasse ist – abgesehen von einzelnen Unterrichtsgegenständen und einzelnen Unterrichtsstunden – durch einen Klassenlehrer zu erteilen. Für Kinder mit sonderpädagogischem Förderbedarf sowie für Kinder mit nichtdeutscher Muttersprache, welche die Unterrichtssprache nicht ausreichend beherrschen, kann ein entsprechend ausgebildeter Lehrer zusätzlich eingesetzt werden.
+(1) Der Unterricht in jeder Volksschulklasse ist – abgesehen von einzelnen Unterrichtsgegenständen und einzelnen Unterrichtsstunden – durch einen Klassenlehrer zu erteilen. Für noch nicht schulreife Kinder (bei gemeinsamer Führung von Schulstufen der Grundstufe I), für Kinder mit sonderpädagogischem Förderbedarf sowie für Kinder mit nicht deutscher Muttersprache, welche die Unterrichtssprache nicht ausreichend beherrschen, kann ein entsprechend ausgebildeter Lehrer zusätzlich eingesetzt werden.
 (2) Für jede Volksschule sind ein Leiter, für jede Volksschulklasse ein Klassenlehrer und die erforderlichen Lehrer für einzelne Gegenstände zu bestellen.
 (2a) An ganztägigen Schulformen kann für die Leitung des Betreuungsteiles ein Lehrer oder Erzieher vorgesehen werden. Für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrer und für die individuelle Lernzeit und die Freizeit die erforderlichen Lehrer oder Erzieher zu bestellen.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12126487","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 14","id":"NOR12127400","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
 
 **Klassenschülerzahl**
 § 14. (1) Die Zahl der Schüler in einer Volksschulklasse – ausgenommen die Vorschulklasse – darf 30 nicht übersteigen und 10 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder der höheren Schulorganisation) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Kinder mit sonderpädagogischem Förderbedarf befinden, niedriger als 30 ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
-(2) Die Zahl der Schüler in einer Vorschulklasse darf 10, in einer Vorschulgruppe mit einem Unterricht an drei Schultagen je Woche 7 und an einer Vorschulgruppe mit einem Unterricht an zwei Schultagen je Woche 4 nicht unterschreiten und in einer Vorschulklasse 20 nicht überschreiten.
+(2) Die Zahl der Schüler in einer Vorschulklasse darf 10 nicht unterschreiten und 20 nicht überschreiten.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
 
 ## § 15
@@ -342,22 +349,23 @@ Lehrplan der Sonderschule
 (2) Soweit für einzelne Arten der Sonderschule eigene Lehrpläne erlassen werden, ist in diesen vorzusehen, daß Schüler in jenen Unterrichtsgegenständen nach dem Lehrplan der Volksschule, der Hauptschule oder der Polytechnischen Schule unterrichtet werden können, in denen ohne Überforderung die Erreichung des Lehrzieles erwartet werden kann.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12126498","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 24","id":"NOR12127401","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
 
 **b) Grundsatzgesetzliche Bestimmungen über die äußere Organisation der öffentlichen Sonderschulen.**
 **Aufbau der Sonderschule**
-§ 24. (1) Die Sonderschule umfaßt acht, im Falle der Einbeziehung der Polytechnischen Schule neun Schulstufen. Die Einteilung der Klassen richtet sich nach dem Alter und der Bildungsfähigkeit der Schüler; hiebei sind die Vorschriften über den Aufbau der Volksschule (§ 11), der Hauptschule (§ 18) und der Polytechnischen Schule (§ 30) insoweit sinngemäß anzuwenden, als dies die Aufgabe der Sonderschule zuläßt. Sofern der Schüler auf der betreffenden Schulstufe in den Unterrichtsgegenständen Deutsch und Mathematik nicht entsprechend gefördert werden kann, ist die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen.
-(2) Ferner sind an den Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, nach Möglichkeit Vorschulklassen (Vorschulgruppen) einzurichten. Vorschulklassen sind an allen Tagen, Vorschulgruppen an drei Schultagen einer Woche zu führen.
-(3) Sonderschulen können als ganztägige Sonderschulen geführt werden.
+§ 24. (1) Die Sonderschule umfaßt acht, im Falle der Einbeziehung der Polytechnischen Schule oder eines Berufsvorbereitungsjahres neun Schulstufen.
+(2) Die Einteilung der Klassen richtet sich nach dem Alter und der Bildungsfähigkeit der Schüler. In den Unterrichtsgegenständen Deutsch und Mathematik ist die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen, wenn dadurch der individuellen Lernsituation der Schüler besser entsprochen werden kann.
+(3) Für Sonderschulen, die nach dem Lehrplan der Volksschule, der Hauptschule oder der Polytechnischen Schule geführt werden, finden die §§ 11, 18 und 30 insoweit Anwendung, als dies die Aufgabe der Sonderschule zuläßt.
+(4) Sonderschulen können als ganztägige Sonderschulen geführt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12126499","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 25","id":"NOR12127402","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
 
 § 25. Organisationsformen der Sonderschule.
 (1) Sonderschulen sind je nach den örtlichen Erfordernissen zu führen
 - a) als selbständige Schulen oder
 - b) als Sonderschulklassen, die einer Volks- oder Hauptschule oder einer Polytechnischen Schule oder einer Sonderschule anderer Art angeschlossen sind.
-Im Falle der lit. b ist bei ganztägigen Schulformen im Betreuungsteil eine integrative Gruppenbildung anzustreben. Ferner können in einer Sonderschulklasse Abteilungen eingerichtet werden, die verschiedenen Sonderschularten entsprechen.
+Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet § 12 Abs. 2 und 3 Anwendung. Im Falle der lit. b ist bei ganztägigen Schulformen im Betreuungsteil eine integrative Gruppenbildung anzustreben. Ferner können in einer Sonderschulklasse Abteilungen eingerichtet werden, die verschiedenen Sonderschularten entsprechen.
 (2) Folgende Arten von Sonderschulen kommen in Betracht:
 - a) Allgemeine Sonderschule (für leistungsbehinderte oder lernschwache Kinder);
 - b) Sonderschule für körperbehinderte Kinder;
@@ -381,13 +389,13 @@ Im Falle der lit. b ist bei ganztägigen Schulformen im Betreuungsteil eine inte
 Die Vorschriften der §§ 13 und 20 finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12118435","since":"1993-05-14","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 27","id":"NOR12127403","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
 
 § 27. Klassenschülerzahl
 (1) Die Zahl der Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für schwerstbehinderte Kinder darf 8, die Zahl der Schüler in einer Klasse einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 10 und die Zahl der Schüler in einer Klasse einer sonstigen Sonderschule darf 15 nicht übersteigen.
 (2) Die Schülerzahl in Klassen für mehrfach behinderte Kinder richtet sich je nach den vorliegenden Behinderungen der Schüler nach Abs. 1 mit der Maßgabe, daß sie jedenfalls 10 nicht übersteigen darf.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
-(4) Die Zahl der Schüler in einer Vorschulklasse darf 8, in einer Vorschulklasse an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 6 nicht unterschreiten und die Zahl gemäß Abs. 1 nicht übersteigen. In einer Vorschulgruppe darf die Zahl der Schüler 4, in einer Vorschulgruppe an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 3 nicht unterschreiten.
+(4) Die Zahl der Schüler in einer Vorschulklasse darf 8, in einer Vorschulklasse an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 6 nicht unterschreiten und die Zahl gemäß Abs. 1 nicht übersteigen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 323/1993)
 
 ## § 27a
@@ -607,12 +615,12 @@ Bundesgymnasium für Berufstätige, Bundesrealgymnasium für Berufstätige und W
 (4) Ferner sind im Lehrplan Leibesübungen als unverbindliche Übung und eine lebende Fremdsprache als Freigegenstand vorzusehen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12118457","since":"1982-07-23","amended_by":"BGBl. Nr. 365/1982"} -->
+<!-- {"label":"§ 48","id":"NOR12127405","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
 
 **b) Grundsatzgesetzliche Bestimmungen über die äußere Organisation der öffentlichen Berufsschulen**
 **§ 48. Aufbau der Berufsschulen**
 (1) Die Berufsschulen umfassen so viele Schulstufen (Schuljahre), wie es der Dauer des Lehrverhältnisses (Ausbildungsverhältnisses im Sinne des § 30 Berufsausbildungsgesetz, BGBl. Nr. 142/1969) entspricht, wobei jeder Schulstufe – soweit es die Schülerzahl zuläßt – eine Klasse zu entsprechen hat.
-(2) § 11 Abs. 2 findet Anwendung.
+(2) § 11 Abs. 5 findet Anwendung.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12118458","since":"1993-05-14","amended_by":"BGBl. Nr. 323/1993"} -->
@@ -1411,7 +1419,7 @@ Schulraumüberlassung
 Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen werden eigennamenähnliche Bezeichnungen einzelner Schulen nicht berührt.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12127783","since":"1998-01-10","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 131","id":"NOR12127409","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
 
 § 131.
 (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1475,6 +1483,10 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 - 2. § 46 Abs. 3, § 56 Abs. 3, § 59 Abs. 2a, die Überschrift des IIa. Hauptstückes, § 128a Abs. 1 sowie § 128c treten mit 1. Jänner 1998 in Kraft,
 - 3. § 10 Abs. 3, § 16 Abs. 1, § 39 Abs. 1a, § 52 Abs. 1 und 2, § 53 Abs. 3, § 59 Abs. 1 Z 1, der Entfall des § 59 Abs. 3, der Entfall des § 61 Abs. 1 lit. b und c, der Entfall des § 62a samt Überschrift, § 63a samt Überschrift, § 66 Abs. 3, der Entfall des § 73 Abs. 1 lit. d, Abs. 2 letzter Satz sowie Abs. 3, der Entfall des § 75 Abs. 1 lit. d und Abs. 2 letzter Satz, § 77 Abs. 1 lit. c, der Entfall des § 77 Abs. 1 lit. d und Abs. 2 letzter Satz, der Entfall des § 80 Abs. 3, der Entfall des § 81 Abs. 3, der Entfall des § 82 Abs. 3, der Entfall des § 83 Abs. 3, § 103 Abs. 3 und 4, § 105 Abs. 3, § 106 Abs. 3 sowie § 132a treten mit 1. September 1998 in Kraft,
 - 4. die Grundsatzbestimmung des § 51 Abs. 2 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(14) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1998 treten wie folgt in Kraft:
+- 1. § 10 Abs. 2, § 40 Abs. 3, § 59 Abs. 1, § 68 Abs. 1, § 129, § 131b Abs. 1 und 3, § 131c Abs. 1 und 3 sowie der Entfall des § 131e samt Überschrift treten mit 1. September 1998 in Kraft;
+- 2. § 9 Abs. 1 und 2 sowie § 10 Abs. 1 treten mit 1. September 1999 in Kraft;
+- 3. die Grundsatzbestimmungen des § 11 samt Überschrift, § 12 samt Überschrift, § 13 Abs. 1, § 14 Abs. 2, § 24 samt Überschrift, § 25 Abs. 1, § 27 Abs. 4 sowie § 48 Abs. 2 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsbestimmungen zu § 11 samt Überschrift, § 12 samt Überschrift, § 13 Abs. 1, § 14 Abs. 2, § 25 Abs. 1, § 27 Abs. 4 sowie § 48 Abs. 2 sind mit 1. September 1999 in Kraft zu setzen, jene zu § 24 samt Überschrift ist mit 1. September 2001 in Kraft zu setzen.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR12126545","since":"1997-09-01"} -->
