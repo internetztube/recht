@@ -113,9 +113,9 @@ Ihm gehören an:
 (6) § 4 Abs. 3 und § 5 sind sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12010880","since":"1984-09-21"} -->
+<!-- {"label":"§ 11","id":"NOR12012946","since":"1989-06-01","amended_by":"BGBl. Nr. 245/1989"} -->
 
-§ 11. Die Bundesregierung hat dem Nationalrat alljährlich, spätestens bis 31. März des folgenden Haushaltsjahres, die Gründe ihrer Beschlüsse vorzulegen.
+§ 11. Die Bundesregierung hat dem Hauptausschuß des Nationalrates jährlich, spätestens bis 31. März des folgenden Haushaltsjahres, die Gründe ihrer Beschlüsse vorzulegen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12010881","since":"1984-09-21"} -->
@@ -123,3 +123,11 @@ Ihm gehören an:
 **ABSCHNITT III**
 § 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
 (2) Mit der Vollziehung dieses Bundesgesetzes und mit der Vertretung des Bundes als Träger von Privatrechten ist die Bundesregierung, hinsichtlich des § 5 der Bundesminister für Justiz betraut. Die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung obliegt dem Bundeskanzler.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160048","since":"1989-06-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 245/1989, zu § 11, BGBl. Nr. 369/1984)**
+(1) Der Bericht gemäß Artikel I ist erstmals für das Jahr 1989 zu erstatten.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut; die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung obliegt dem Bundeskanzler.
