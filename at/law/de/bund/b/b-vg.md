@@ -1098,9 +1098,9 @@ Artikel 134. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, eine
 Artikel 135. (1) Der Verwaltungsgerichtshof erkennt in Senaten.
 
 ## Art. 136
-<!-- {"label":"Art. 136","id":"NOR12003562","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
+<!-- {"label":"Art. 136","id":"NOR12006427","since":"1964-08-19","amended_by":"BGBl. Nr. 212/1964"} -->
 
-Artikel 136. Die näheren Bestimmungen über Einrichtung, Aufgabenkreis und Verfahren des Verwaltungsgerichtshofes enthält ein besonderes Bundesgesetz.
+Art. 136. Die näheren Bestimmungen über Einrichtung, Aufgabenkreis und Verfahren des Verwaltungsgerichtshofes werden durch ein besonderes Bundesgesetz und auf Grund dieses durch eine von der Vollversammlung zu beschließende Geschäftsordnung geregelt.
 
 ## Art. 137
 <!-- {"label":"Art. 137","id":"NOR12003563","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
@@ -1212,9 +1212,9 @@ Artikel 87, Absätze 1 und 2, und Artikel 88, Absatz 2, Anwendung; die näheren 
 (7) Wenn ein Mitglied oder Ersatzmitglied drei aufeinanderfolgenden Einladungen zu einer Verhandlung des Verfassungsgerichtshofes ohne genügende Entschuldigung keine Folge geleistet hat, so hat dies nach seiner Anhörung der Verfassungsgerichtshof festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft oder der Eigenschaft als Ersatzmitglied zur Folge.
 
 ## Art. 148
-<!-- {"label":"Art. 148","id":"NOR12002827","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 148","id":"NOR12006430","since":"1964-08-19","amended_by":"BGBl. Nr. 212/1964"} -->
 
-Artikel 148. Die nähere Organisation und das Verfahren des Verfassungsgerichtshofes werden durch Bundesgesetz geregelt.
+Art. 148. Die näheren Bestimmungen über die Organisation und das Verfahren des Verfassungsgerichtshofes werden durch ein besonderes Bundesgesetz und auf Grund dieses durch eine vom Verfassungsgerichtshof zu beschließende Geschäftsordnung geregelt.
 
 ## Art. 149
 <!-- {"label":"Art. 149","id":"NOR12017371","since":"1955-12-31","amended_by":"BGBl. I Nr. 8/1999"} -->
