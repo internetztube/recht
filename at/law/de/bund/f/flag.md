@@ -882,6 +882,11 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 
 § 50m. Die §§ 39c und 40 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/1999 treten mit 1. Jänner 2000 in Kraft.
 
+## § 50n
+<!-- {"label":"§ 50n","id":"NOR40007775","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+
+§ 50n. § 40a in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 tritt mit 1. Juni 2000 in Kraft.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12113206","since":"1997-01-11","amended_by":"BGBl. I Nr. 14/1997"} -->
 
