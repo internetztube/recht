@@ -319,7 +319,7 @@ festzustellen.
 - 2. vor dem 31. Dezember 1992 nicht unter Anwendung des § 19 Abs. 1 Z 1 zweiter Halbsatz WEG 1975 oder
 - 3. vor dem 1. Oktober 1992 nicht unter Anwendung des § 24 Abs. 1 MRG,
 so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen dieses Bundesgesetzes nur dann, wenn alle Wärmeabnehmer mit dem Wärmeabgeber dies schriftlich vereinbaren.
-(8) Erfolgte bei einer Wärmeversorgung nach § 4 Abs. 2 die letzte Abrechnung der Heiz- und Warmwasserkosten vor dem 1. Oktober 1992 für die Aufteilung der gesamten Kosten der Wärmeversorgung nach dem festgestellten Verbrauch (Verbrauchsanteil), so sind die Bestimmungen dieses Bundesgesetzes – auch ohne Vorliegen der Voraussetzungen des Abs. 7 – ab der auf den 30. September 1992 folgenden Abrechnungsperiode anzuwenden.
+(8) Im Falle einer Wärmeversorgung nach § 4 Abs. 2 sind die Bestimmungen dieses Bundesgesetzes – auch ohne Vorliegen der Voraussetzungen des Abs. 7 – nach Maßgabe der Abs. 3 und 4 anzuwenden.
 (9) Einwendungen gegen eine vor dem 1. Jänner 1993 gelegte Abrechnung, die nicht die Richtigkeit und Vollständigkeit der Abrechnung betreffen, können nur auf Gründe gestützt werden, die auch nach diesem Bundesgesetz einen Einwendungsgrund darstellen.
 
 ## § 30
