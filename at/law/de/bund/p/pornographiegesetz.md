@@ -65,12 +65,6 @@ language_status: "official"
 § 8. (1) Unter den im § 5 bezeichneten Voraussetzungen haftet der Unternehmer für Geldstrafen, die vom Gericht gegen einen seiner Angestellten wegen einer im § 1 oder § 2 mit Strafe bedrohten Handlung verhängt worden sind, zur ungeteilten Hand mit dem Verurteilten.
 (2) Über die Haftung ist in dem in der Hauptsache ergehenden Urteil zu erkennen. Personen, die für die Geldstrafe haften, sind zur Hauptverhandlung zu laden. Sie haben in der Hauptverhandlung und dem nachfolgenden Verfahren die Rechte des Angeklagten. Gegen den Ausspruch über die Haftung steht diesen Personen und dem Staatsanwalt das Rechtsmittel der Berufung zu; die Vorschriften der Strafprozeßordnung über die Berufung im Punkte der Strafe sind hiebei dem Sinne nach anzuwenden. Im übrigen gilt § 3 Abs. 3 sinngemäß.
 
-## Art. 1 § 9
-<!-- {"label":"Art. 1 § 9","id":"NOR12058554","since":"1950-05-14"} -->
-
-§ 9. (1) Das Strafverfahren wegen aller im Sprengel eines Oberlandesgerichtes begangenen, in den §§ 1 und 2 mit Strafe bedrohten Handlungen steht dem Landesgericht am Sitze des Oberlandesgerichtes, im Sprengel des Oberlandesgerichtes Wien aber dem Jugendgerichtshof zu. Über die Anklage entscheidet das Schöffengericht in der im § 22 des Jugendgerichtsgesetzes 1949 angeordneten Besetzung. Liegt dem Beschuldigten auch ein Verbrechen zur Last, dessen Aburteilung dem Schwurgericht zukommt, so ist das Strafverfahren wegen dieses Verbrechens abgesondert zu führen.
-(2) Die Vorschriften des XXVII. Hauptstückes der Strafprozeßordnung über das vereinfachte Verfahren in Verbrechens- und Vergehensfällen sind in solchen Verfahren nicht anzuwenden.
-
 ## Art. 2 § 10
 <!-- {"label":"Art. 2 § 10","id":"NOR12058555","since":"1972-02-17","amended_by":"BGBl. Nr. 46/1972"} -->
 
