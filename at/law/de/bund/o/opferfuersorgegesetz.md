@@ -172,6 +172,11 @@ gemäß BGBl. II Nr. 247/2025 ab 1.1.2026: 1 224 879,80 €)
 **Rentenfürsorge.**
 § 11. (1) Gegenstand der Rentenfürsorge sind die Opferrente, die Hinterbliebenenrente, die Unterhaltsrente und die Beihilfe.
 (2) Opferrente gebührt Opfern, die Inhaber einer Amtsbescheinigung sind; sie ist in der Höhe der für Beschädigte nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957 in Betracht kommenden Grundrenten zu bemessen. Hat der Inhaber einer Amtsbescheinigung das 75. Lebensjahr vollendet, so wird zu seinen Gunsten vermutet, daß die verfolgungsbedingte Minderung der Erwerbsfähigkeit 30 vH beträgt. Zur Opferrente erhalten Opfer, die aus den Gründen des § 1 in Haft waren, vom Ersten des Monats an, in dem sie das 65. Lebensjahr vollenden, eine Zulage von 38,59 € (Anm. 1) monatlich. An die Stelle dieses Betrages tritt mit Wirkung vom 1. Jänner 2002 und in der Folge vom 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 11a vervielfachte Betrag.
+__________________________
+(Anm. 1: gemäß BGBl. II Nr. 34/2002 ab 1.1.2002: 39,00 €
+gemäß BGBl. II Nr. 455/2002 idF BGBl. II Nr. 198/2003 ab 1.1.2003: 39,20 €
+gemäß BGBl. II Nr. 52/2004 ab 1.1.2004: 39,60 €
+gemäß BGBl. II Nr. 504/2004 ab 1.1.2005: 40,20 €)
 (3) Hinterbliebenenrente gebührt den Inhabern einer Amtsbescheinigung nach § 1 Abs. 3 lit. a oder b; sie ist in der Höhe der Grundrente zu leisten, die Witwen nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957 gebührt. Elternpaare erhalten die Hinterbliebenenrente in der Höhe der Elternpaarrente nach den Bestimmungen des Kriegsopferversorgungsgesetzes 1957.
 (4) Opfer- und Hinterbliebenenrente (Abs. 2 und 3) sind im übrigen nach den jeweils für die Entschädigung der Kriegsopfer geltenden Grundsätzen und Bestimmungen und im Ausmaß der für die Kriegsopfer vorgesehenen Vergütungen zu leisten.
 (5) Inhaber einer Amtsbescheinigung haben zur Sicherung des Lebensunterhaltes Anspruch auf Unterhaltsrente, auf die das Einkommen gemäß Abs. 13 anzurechnen ist. Die Unterhaltsrente beträgt monatlich für
@@ -179,6 +184,19 @@ gemäß BGBl. II Nr. 247/2025 ab 1.1.2026: 1 224 879,80 €)
 | b) anspruchsberechtigte Hinterbliebene | 753,25 € (Anm. 3), |
 | c) anspruchsberechtigte Opfer, die verheiratet sind oder in Lebensgemeinschaft leben | 1 076,79 € (Anm. 4). |
 Die Einkommensgrenze ist grundsätzlich mit der Höhe der Unterhaltsrente identisch. Besitzt jedoch ein alleinstehendes Opfer nach lit. a keinen Anspruch auf Opferrente, ist die Unterhaltsrente insoweit zu leisten, als das Einkommen des Opfers die sich aus Abs. 7 zweiter Satz ergebende Einkommensgrenze nicht erreicht. Abs. 7 letzter Satz ist in diesem Fall anzuwenden. Haben beide Ehegatten (Lebensgefährten) Anspruch auf Unterhaltsrente, gebührt Unterhaltsrente nach lit. c nur einem Ehegatten (Lebensgefährten). An die Stelle der angeführten Beträge treten mit Wirkung vom 1. Jänner 2002 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres die unter Bedachtnahme auf die Bestimmungen des § 11a vervielfachten bzw. erhöhten Beträge.
+__________________________
+(Anm. 2: ab 1.1.2002: 850,30 €
+ab 1.1.2003: 862,90 €
+ab 1.1.2004: 872,60 €
+ab 1.1.2005: 885,70 €
+Anm. 3: ab 1.1.2002: 771,00 €
+ab 1.1.2003: 783,60 €
+ab 1.1.2004: 793,30 €
+ab 1.1.2005: 805,20 €
+Anm. 4: ab 1.1.2002: 1 102,20 €
+ab 1.1.2003: 1 167,0 €
+ab 1.1.2004: 1 217,10 €
+ab 1.1.2005: 1 235,40 €)
 (6) Witwen (Witwer), Lebensgefährtinnen (Lebensgefährten) und Waisen nach Inhabern einer Amtsbescheinigung, die unmittelbar vor dem Tod im Bezug einer Opferrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 60 vH, eines Pflegegeldes oder einer sonstigen pflegebezogenen Leistung gestanden sind, erhalten, ohne dass ein Anspruch auf Zuerkennung einer Amtsbescheinigung gegeben ist, Hinterbliebenenrente gemäß Abs. 3 und Unterhaltsrente gemäß Abs. 5.
 (7) Witwen (Witwer), Lebensgefährtinnen (Lebensgefährten) und Waisen nach Opfern, die Inhaber einer Amtsbescheinigung waren oder nach Opfern, die, wenn sie noch am Leben wären, einen Anspruch auf Ausstellung einer Amtsbescheinigung hätten, erhalten bei Bedürftigkeit eine Beihilfe im Höchstausmaß des sich gemäß § 36 Abs. 2 zweiter Satz des Kriegsopferversorgungsgesetzes 1957 ergebenden Betrages. Die Beihilfe ist insoweit zu leisten, als das Einkommen der Witwe (des Witwers) oder der Lebensgefährtin (des Lebensgefährten) beziehungweise der Waise das Ausmaß der Unterhaltsrente zuzüglich eines Betrages von zwei Dritteln der Hinterbliebenenrente nicht erreicht. Sie gebührt mindestens im Betrag von 5,09 € monatlich.
 (8) Für die Leistung der Unterhaltsrente, der Beihilfen und der Zulagen gelten im übrigen die Vorschriften des Abs. 4 sinngemäß.
@@ -189,11 +207,6 @@ Die Einkommensgrenze ist grundsätzlich mit der Höhe der Unterhaltsrente identi
 (13) Auf die Unterhaltsrente ist jedes Einkommen im Sinne des § 13 des Kriegsopferversorgungsgesetzes 1957 anzurechnen; zum Einkommen zählen auch 30 v. H. des Einkommens des Lebensgefährten. Soweit das Einkommen aus laufenden Monatsbezügen besteht, sind in einzelnen Monaten anfallende Sonderzahlungen nicht als Einkommen zu werten. Gemäß Abs. 2 und 3 zuerkannte Renten sowie Beschädigten- und Hinterbliebenen(Grund)renten nach dem Kriegsopferversorgungsgesetz 1957 sind auf die Unterhaltsrente nicht anzurechnen.
 (14) Der Anspruch auf Rentenfürsorge besteht auch dann, wenn ein Anspruch auf Ausstellung einer Amtsbescheinigung ausschließlich wegen Fehlens der österreichischen Staatsbürgerschaft nach dem 27. April 1945 nicht gegeben ist oder war.
 (Anm.: Abs. 15 aufgehoben durch BGBl. Nr. 352/1970)
-(________________________
-Anm. 1: gemäß BGBl. II Nr. 34/2002 ab 1.1.2002: 39,00 €
-Anm. 2: ab 1.1.2002: 850,30 €
-Anm. 3: ab 1.1.2002: 771,00 €
-Anm. 4: ab 1.1.2002: 1 102,20 €)
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40019738","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
