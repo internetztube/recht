@@ -241,10 +241,10 @@ Zwingende Vorschriften
 (2) Die Bestimmungen der §§ 4, 5 und 6 können im voraus durch Vertrag weder zum Nachteil des Handelsvertreters noch zum Nachteil des Unternehmers aufgehoben oder beschränkt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12036565","since":"1993-03-01"} -->
+<!-- {"label":"§ 28","id":"NOR12038285","since":"1996-07-01","amended_by":"BGBl. Nr. 262/1996"} -->
 
 Verhältnis zu anderen Gesetzen
-§ 28. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf die Vermittlung und den Abschluß von Versicherungsgeschäften, auf die nach dem Angestelltengesetz, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung, zu beurteilenden Rechtsverhältnisse zwischen Dienstgebern und Dienstnehmern und auf die Rechtsverhältnisse der Handelsmäkler im Sinn des § 93 HGB.
+§ 28. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf die Vermittlung und den Abschluß von Versicherungsgeschäften, auf die nach dem Angestelltengesetz, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung, zu beurteilenden Rechtsverhältnisse zwischen Dienstgebern und Dienstnehmern und auf die Rechtsverhältnisse der Handelsmakler im Sinn des § 93 HGB.
 (2) Insoweit dieses Bundesgesetz nicht etwas anderes bestimmt, sind die Vorschriften des HGB und des ABGB in der jeweils geltenden Fassung auf die in diesem Bundesgesetz geregelten Vertragsverhältnisse anzuwenden.
 
 ## § 29
