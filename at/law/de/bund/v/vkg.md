@@ -129,7 +129,7 @@ bekanntzugeben und dem Arbeitgeber nachzuweisen, daß die Mutter keinen Karenzur
 (2) Der Arbeitnehmer hat Beginn und Dauer des Karenzurlaubes unverzüglich nach Ablehnung der Teilzeitbeschäftigung durch den Arbeitgeber der Mutter bekanntzugeben und die anspruchsbegründenden Umstände nachzuweisen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12110610","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 10","id":"NOR12114002","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Sonderbestimmungen für Bedienstete des öffentlichen Dienstes
 § 10. (1) Für Bedienstete, die in einem
@@ -141,28 +141,30 @@ stehen, gelten die Abweichungen der folgenden Absätze.
 (3) § 3 Abs. 5 ist nicht anzuwenden. Wird der gemeinsame Haushalt des Vaters mit dem Kind aufgehoben oder die überwiegende Betreuung des Kindes durch den Vater beendet, so endet der Karenzurlaub nach diesem Bundesgesetz. Der Bedienstete gilt ab diesem Zeitpunkt bis zum Ende des ursprünglich nach diesem Bundesgesetz gewährten Karenzurlaubes als gegen Entfall der Bezüge im Sinne der dienstrechtlichen Vorschriften beurlaubt. Wenn es der Dienstgeber jedoch begehrt, hat der Bedienstete vorzeitig den Dienst anzutreten.
 (4) § 6 Abs. 2 gilt mit der Maßgabe, daß an die Stelle des Zitates ,§ 3 Abs. 5' das Zitat ,§ 10 Abs. 3 zweiter Satz' tritt.
 (5) Statt § 6 Abs. 4 sind die §§ 20 bis 23 MSchG anzuwenden.
-(6) § 8 ist auf Ordentliche Universitäts(Hochschul)professoren, auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, auf Klassenlehrer und auf Beamte des Schulaufsichtsdienstes nicht anzuwenden.
-(7) § 8 Abs. 1, 7 und 10 letzter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984) und land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985) nicht anzuwenden. Die übrigen Bestimmungen des § 8 sind auf diese Beamten mit folgenden Abweichungen anzuwenden:
-- 1. Eine Teilzeitbeschäftigung ist nur im Ausmaß der halben regelmäßigen Wochendienstzeit (Lehrverpflichtung) zulässig.
-- 2. Eine Teilzeitbeschäftigung darf von der Dienstbehörde nur dann abgelehnt werden, wenn der Beamte infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
-- 3. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsmittelverfahrens betreffend die Ablehnung der Teilzeitbeschäftigung.
-- 4. Im § 8 Abs. 10 ist die Verweisung auf die §§ 10 Abs. 3 bis 7, 12 Abs. 2 und 4 und 13 MSchG mit den Änderungen anzuwenden, die sich aus den §§ 20 bis 22 MSchG ergeben.
-- 5. Bei der stundenmäßigen Festlegung der Zeiträume, in denen der Beamte Dienst zu versehen hat, ist auf die persönlichen Verhältnisse des Beamten, insbesondere auf die Gründe, die zur Teilzeitbeschäftigung geführt haben, soweit Rücksicht zu nehmen, als nicht wichtige dienstliche Interessen entgegenstehen.
-- 6. Die Dienstbehörde kann auf Antrag des Beamten die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen, wenn
-  - a) der Grund für die Teilzeitbeschäftigung weggefallen ist,
-  - b) das Ausschöpfen der ursprünglich verfügten Dauer der Teilzeitbeschäftigung für den Beamten eine Härte bedeuten würde und
-  - c) keine wichtigen dienstlichen Interessen entgegenstehen.
-- 7. Auf Landeslehrer, die Teilzeitbeschäftigung in Anspruch nehmen, ist § 44c Abs. 2 LDG 1984 anzuwenden.
-(8) Lassen bei den im Abs. 7 angeführten Beamten die besonderen Umstände des Dienstes eine genaue Einhaltung der halben Wochendienstzeit (Lehrverpflichtung) nicht zu, so kann sie soweit überschritten werden, als es nötig ist, um ihre Unterschreitung zu vermeiden. Ansonsten kann ein im Abs. 7 angeführter Beamter über das Ausmaß seiner Teilzeitbeschäftigung hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und ein Bediensteter, dessen Wochendienstzeit (Lehrverpflichtung) nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten. Bei Lehrern ist ein solcher Freizeitausgleich unzulässig.
-(8a) § 8 Abs. 1, 7 und 10 letzter Satz ist auf Richteramtsanwärter und Richter nicht anzuwenden. Die übrigen Bestimmungen des § 8 sind auf Richteramtsanwärter und Richter mit folgenden Abweichungen anzuwenden:
+(6) § 8 ist auf Ordentliche Universitäts(Hochschul)professoren, auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamte des Schulaufsichtsdienstes nicht anzuwenden.
+(7) § 8 Abs. 1, 7 und 10 letzter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984), land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985) und Klassenlehrer nicht anzuwenden. Die übrigen Bestimmungen des § 8 sind auf diese Beamten mit folgenden Abweichungen anzuwenden:
+- 1. Eine Teilzeitbeschäftigung ist nur im Ausmaß einer Herabsetzung bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung) zulässig.
+- 2. Das Ausmaß der Herabsetzung ist so festzulegen, daß die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung) ein ganzzahliges Stundenausmaß (bei Lehrern ganze Unterrichtsstunden) umfaßt. Die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung)
+  - a) darf nicht unter der Hälfte der für eine Vollbeschäftigung erforderlichen regelmäßigen Wochendienstzeit (Lehrverpflichtung) und
+  - b) muß unter der für eine Vollbeschäftigung erforderlichen regelmäßigen Wochendienstzeit (Lehrverpflichtung)
+liegen.
+- 3. Eine Teilzeitbeschäftigung darf von der Dienstbehörde nur dann abgelehnt werden, wenn der Beamte infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
+- 4. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Rechtsmittelverfahrens betreffend die Ablehnung der Teilzeitbeschäftigung.
+- 5. Im § 8 Abs. 10 ist die Verweisung auf die §§ 10 Abs. 3 bis 7, 12 Abs. 2 und 4 und 13 MSchG mit den Änderungen anzuwenden, die sich aus den §§ 20 bis 22 MSchG ergeben.
+- 6. Bei der stundenmäßigen Festlegung der Zeiträume, in denen der Beamte Dienst zu versehen hat, ist auf die persönlichen Verhältnisse des Beamten, insbesondere auf die Gründe, die zur Teilzeitbeschäftigung geführt haben, soweit Rücksicht zu nehmen, als nicht wichtige dienstliche Interessen entgegenstehen.
+- 7. Die Dienstbehörde kann auf Antrag des Beamten die vorzeitige Beendigung der Teilzeitbeschäftigung verfügen, wenn
+  - a) der Grund für die Teilzeitbeschäftigung weggefallen ist und
+  - b) keine wichtigen dienstlichen Interessen entgegenstehen.
+- 8. Auf Landeslehrer, die Teilzeitbeschäftigung in Anspruch nehmen, ist § 44c Abs. 2 LDG 1984 anzuwenden.
+(8) Lassen bei den in Abs. 7 angeführten Beamten die besonderen Umstände des Dienstes eine genaue Einhaltung eines ganzzahligen Ausmaßes an Stunden (bei Lehrern an Unterrichtsstunden) nicht zu, so ist es soweit zu überschreiten, als es nötig ist, um seine Unterschreitung zu vermeiden.
+(9) Ein im Abs. 7 angeführter Beamter kann über die für ihn maßgebende Wochendienstzeit hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und ein Bediensteter, dessen Wochendienstzeit (Lehrverpflichtung) nicht herabgesetzt ist, nicht zur Verfügung steht. Die Zeit einer solchen zusätzlichen Dienstleistung ist entweder durch Freizeit auszugleichen oder nach den besoldungsrechtlichen Vorschriften abzugelten. Bei Lehrern ist ein solcher Freizeitausgleich unzulässig. Der erste Satz ist auf Lehrer nicht anzuwenden, deren Lehrverpflichtung um höchstens 25% herabgesetzt ist.
+(10) § 8 Abs. 1, 7 und 10 letzter Satz ist auf Richteramtsanwärter und Richter nicht anzuwenden. Die übrigen Bestimmungen des § 8 sind auf Richteramtsanwärter und Richter mit folgenden Abweichungen anzuwenden:
 - 1. An die Stelle der Teilzeitbeschäftigung tritt die Teilauslastung. Unter Teilauslastung ist eine Ermäßigung des regelmäßigen Dienstes auf die Hälfte zu verstehen.
-- 2. Der Anspruch auf Teilauslastung besteht auch dann, wenn während des ersten Lebensjahres des Kindes an Stelle eines Karenzurlaubes eine Herabsetzung der Auslastung nach § 76a RDG, BGBl. Nr. 305/1961, in Anspruch genommen wurde.
-- 3. Für die vorzeitige Beendigung einer Teilauslastung gilt § 76c
+- 2. Für die vorzeitige Beendigung einer Teilauslastung gilt § 76c
 RDG.
-(9) § 8 ist auf die übrigen von Abs. 6, 7 und 8a nicht erfaßten Bediensteten mit der Maßgabe anzuwenden, daß
+(11) § 8 ist auf die übrigen von Abs. 6, 7 und 8a nicht erfaßten Bediensteten mit der Maßgabe anzuwenden, daß
 - 1. eine Teilzeitbeschäftigung jedenfalls nicht zulässig ist, wenn der Bedienstete infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen seines bisherigen Arbeitsplatzes noch auf einem anderen seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte, und
 - 2. im § 8 Abs. 10 die Verweisung auf die §§ 10 Abs. 3 bis 7, 12 Abs. 2 und 4 und 13 MSchG mit den Änderungen anzuwenden sind, die sich aus den §§ 20 bis 22 MSchG ergeben.
-(10) Ansprüche nach § 8 haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 30. Juni 1990 geboren wurde. Für Kinder, die in der Zeit zwischen 30. Juni 1990 und 1. Juli 1991 geboren worden sind, kann der Beamte den Antrag auf Teilzeitbeschäftigung auch nach Ablauf der im § 8 Abs. 6 angeführten Frist stellen. Richter und Richteramtsanwärter können den Antrag auf Teilzeitbeschäftigung für Kinder, die zwischen 30. Juni 1991 und 1. Juli 1992 geboren worden sind, auch nach Ablauf der im § 15c Abs. 6 MSchG angeführten Frist stellen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12104514","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
@@ -195,12 +197,13 @@ RDG.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12110612","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 14","id":"NOR12114003","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 10 Abs. 10 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 tritt mit 1. Juli 1992 in Kraft.
 (3) § 6 Abs. 4, § 8 Abs. 10, § 10 Abs. 7 Z 4 und Abs. 9 Z 2 sowie § 11a, in der Fassung des Bundesgesetzes BGBl. Nr. 434/1995, treten mit 1. Juli 1995 in Kraft.
+(4) § 10 Abs. 6 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Juli 1997 in Kraft.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
