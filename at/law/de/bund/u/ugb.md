@@ -1529,14 +1529,14 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 (4) Betrifft die Aufschlüsselung gemäß § 239 Abs. 1 Z 3 und 4 weniger als drei Personen, so kann sie unterbleiben.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR12040489","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 242","id":"NOR40046935","since":"2004-01-01","amended_by":"BGBl. I Nr. 118/2003"} -->
 
 **Größenabhängige Erleichterung**
 § 242. (1) § 237 Z 9 braucht von kleinen Aktiengesellschaften (§ 221 Abs. 1) und mittelgroßen Gesellschaften mit beschränkter Haftung (§ 221 Abs. 2) nicht angewendet zu werden.
-(2) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen in ihren Anhang nur die Angaben gemäß § 222 Abs. 2, § 223 Abs. 1 bis 3 sowie Abs. 5, § 225 Abs. 1, § 226 Abs. 1, § 230 Abs. 2, § 236, § 237 Z 2 bis 4, 10 und 12, § 238 Z 2, § 239 Abs. 1 Z 1 und 2 und Abs. 2 sowie § 241 Abs. 2 letzter Satz aufzunehmen; die Angaben gemäß § 237 Z 1 sind zusammengefaßt für alle betroffenen Posten zu machen. Auf schriftliches Verlangen einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den anteiligen Betrag von 1 400 000 Euro erreichen, ist ein vollständiger Anhang zu erstellen. Dieses Verlangen muß vor Ablauf des Geschäftsjahrs bei der Gesellschaft einlangen.
+(2) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen in ihrem Anhang nur die Angaben gemäß § 222 Abs. 2, § 223 Abs. 1 bis 3 sowie Abs. 5, § 225 Abs. 1, § 226 Abs. 1, § 230 Abs. 2, § 236, § 237 Z 2 bis 4, 10 und 12, § 237a Abs. 1 Z 2, § 238 Z 2, § 239 Abs. 1 Z 1 und 2 und Abs. 2 sowie § 241 Abs. 2 letzter Satz aufzunehmen; die Angaben gemäß § 237 Z 1 sind zusammengefasst für alle betroffenen Posten zu machen. Auf schriftliches Verlangen einer Minderheit, deren Anteile den zehnten Teil des Nennkapitals oder den anteiligen Betrag von 1 400 000 Euro erreichen, ist ein vollständiger Anhang zu erstellen. Dieses Verlangen muss vor Ablauf des Geschäftsjahrs bei der Gesellschaft einlangen.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR12038647","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 243","id":"NOR40046936","since":"2004-01-01","amended_by":"BGBl. I Nr. 118/2003"} -->
 
 **Lagebericht**
 § 243. (1) Im Lagebericht sind der Geschäftsverlauf und die Lage des Unternehmens so darzustellen, daß ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt wird.
@@ -1544,7 +1544,10 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 - 1. Vorgänge von besonderer Bedeutung, die nach dem Schluß des Geschäftsjahrs eingetreten sind;
 - 2. die voraussichtliche Entwicklung des Unternehmens;
 - 3. den Bereich Forschung und Entwicklung;
-- 4. bestehende Zweigniederlassungen der Gesellschaft.
+- 4. bestehende Zweigniederlassungen der Gesellschaft;
+- 5. die Verwendung von Finanzinstrumenten, sofern dies für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung ist; diesfalls sind anzugeben
+  - a) die Risikomanagementziele und -methoden, einschließlich der Methoden zur Absicherung aller wichtigen Arten geplanter Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften angewandt werden, und
+  - b) bestehende Preisänderungs-, Ausfall-, Liquiditäts- und Cashflow-Risiken.
 (3) Kleine Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1) brauchen den Lagebericht nicht aufzustellen.
 
 ## § 244
@@ -1803,7 +1806,7 @@ Die Anwendung der Z 1 ist im Konzernanhang anzugeben und, wenn der Einfluß auf 
 (4) Die Angaben gemäß Abs. 2 dürfen statt im Anhang auch in einer Aufstellung des Anteilsbesitzes gesondert gemacht werden. Die Aufstellung ist Bestandteil des Anhangs. Auf die besondere Aufstellung des Anteilsbesitzes und den Ort ihrer Hinterlegung ist im Anhang hinzuweisen.
 
 ## § 266
-<!-- {"label":"§ 266","id":"NOR12040493","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 266","id":"NOR40046937","since":"2004-01-01","amended_by":"BGBl. I Nr. 118/2003"} -->
 
 **Weitere Angaben**
 § 266. Im Konzernanhang sind ferner anzugeben:
@@ -1823,10 +1826,16 @@ die in lit. a bis c verlangten Angaben sind jeweils für jeden Posten der Verbin
   - a) die für die Wahrnehmung ihrer Aufgaben im Mutterunternehmen und den Tochter unternehmen im Geschäftsjahr gewährten Gesamtbezüge (Gehälter, Gewinnbeteiligungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art). In die Gesamtbezüge sind auch Bezüge einzurechnen, die nicht ausgezahlt,sondern in Ansprüche anderer Art umgewandelt oder zur Erhöhung anderer Ansprüche verwendet werden. Außer den Bezügen für das Geschäftsjahr sind die weiteren Bezüge anzugeben, die im Geschäftsjahr gewährt, bisher aber in keinem Konzernabschluß angegeben worden sind;
   - b) die für die Wahrnehmung ihrer Aufgaben im Mutterunternehmen und den Tochterunternehmen im Geschäftsjahr gewährten Gesamtbezüge (Abfindungen, Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art) der früheren Mitglieder der bezeichneten Organe und ihrer Hinterbliebenen; lit. a ist entsprechend anzuwenden.
 Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterbleiben.
-- 8. der Bestand an Anteilen an dem Mutterunternehmen, die das Mutterunternehmen oder ein Tochterunternehmen oder ein anderer für Rechnung eines in den Konzernabschluß einbezogenen Unternehmens erworben oder als Pfand genommen hat; dabei sind die Zahl dieser Anteile, der auf sie entfallende Betrag des Grundkapitals sowie ihr Anteil am Grundkapital anzugeben.
+- 8. der Bestand an Anteilen an dem Mutterunternehmen, die das Mutterunternehmen oder ein Tochterunternehmen oder ein anderer für Rechnung eines in den Konzernabschluß einbezogenen Unternehmens erworben oder als Pfand genommen hat; dabei sind die Zahl dieser Anteile, der auf sie entfallende Betrag des Grundkapitals sowie ihr Anteil am Grundkapital anzugeben;
+- 9. für jede Kategorie derivativer Finanzinstrumente, wobei § 237a Abs. 2 anzuwenden ist:
+  - a) Art und Umfang der Finanzinstrumente,
+  - b) der beizulegende Zeitwert der betreffenden Finanzinstrumente, soweit sich dieser gemäß § 237a Abs. 3 verlässlich ermitteln lässt, unter Angabe der angewandten Bewertungsmethode sowie eines gegebenenfalls vorhandenen Buchwertes und des Bilanzpostens, in welchem der Buchwert erfasst ist;
+- 10. für zum Finanzanlagevermögen gehörende Finanzinstrumente, die gemäß § 237a Abs. 1 Z 2 über ihrem beizulegenden Zeitwert ausgewiesen werden, wenn eine außerplanmäßige Abschreibung gemäß § 204 Abs. 2 zweiter Satz unterblieben ist, wobei § 237a Abs. 2 und 3 entsprechend anzuwenden sind:
+  - a) Buchwert und beizulegender Zeitwert der einzelnen Vermögensgegenstände oder angemessener Gruppierungen,
+  - b) die Gründe für das Unterlassen einer Abschreibung gemäß § 204 Abs. 2 und jene Anhaltspunkte, die darauf hindeuten, dass die Wertminderung voraussichtlich nicht von Dauer ist.
 
 ## § 267
-<!-- {"label":"§ 267","id":"NOR12021987","since":"1994-01-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 267","id":"NOR40046949","since":"2004-01-01","amended_by":"BGBl. I Nr. 118/2003"} -->
 
 **NEUNTER TITEL**
 **Konzernlagebericht**
@@ -1835,7 +1844,10 @@ Betrifft diese Aufschlüsselung weniger als drei Personen, so kann sie unterblei
 (2) Der Konzernlagebericht hat auch einzugehen auf:
 - 1. Vorgänge von besonderer Bedeutung, die nach dem Schluß des Konzerngeschäftsjahrs eingetreten sind;
 - 2. die voraussichtliche Entwicklung des Konzerns;
-- 3. den Bereich Forschung und Entwicklung des Konzerns.
+- 3. den Bereich Forschung und Entwicklung des Konzerns;
+- 4. die Verwendung von Finanzinstrumenten, sofern dies für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung ist; diesfalls sind anzugeben
+  - a) die Risikomanagementziele und -methoden, einschließlich der Methoden zur Absicherung aller wichtigen Arten geplanter Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften angewandt werden, und
+  - b) bestehende Preisänderungs-, Ausfall-, Liquiditäts- und Cashflow-Risiken.
 (3) § 251 Abs. 3 über die Zusammenfassung von Konzernanhang und Anhang ist entsprechend anzuwenden.
 
 ## § 268
@@ -5566,7 +5578,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40046952","since":"2003-12-17","amended_by":"BGBl. I Nr. 118/2003"} -->
+<!-- {"label":"§ 906","id":"NOR40050340","since":"2004-01-01","amended_by":"BGBl. I Nr. 14/2004"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
