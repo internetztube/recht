@@ -1872,12 +1872,12 @@ in der Dienstklasse V ................................. 489 S.
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12103660","since":"1988-07-01","amended_by":"BGBl. Nr. 342/1988"} -->
 
-Truppendienstzulage
 § 77. (1) Dem Berufsoffizier gebührt,
 - 1. solange er im Truppendienst verwendet wird,
 - 2. wenn er infolge eines im Truppendienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann,
-eine Truppendienstzulage von 803 S.
-(2) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
+eine Truppendienstzulage von 813 S.
+(2) Für den Berufsoffizier, der auf Grund seiner Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1978, BGBl. Nr. 150, befähigt ist und als Militärpilot verwendet wird, erhöht sich die Truppendienstzulage um das Fünffache des im Abs. 1 genannten Betrages.
+(3) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12103511","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
@@ -2268,8 +2268,10 @@ ABSCHNITT X
 ## § 85d
 <!-- {"label":"§ 85d","id":"NOR12103662","since":"1988-07-01","amended_by":"BGBl. Nr. 342/1988"} -->
 
-§ 85d. (1) Beamten, die nach § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 1 815 S.
-(2) Auf die im Abs. 1 angeführten Beamten sind die §§ 30b und 30c in Verbindung mit § 78 Abs. 4 erster Satz sinngemäß anzuwenden.
+§ 85d. (1) Beamten, die nach § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 1 837 S.
+(2) Auf die im Abs. 1 angeführten Beamten sind die §§ 30b und 30c in Verbindung mit § 78 Abs. 4 erster Satz sowie der § 77 mit der Maßgabe anzuwenden, daß
+- 1. die Höhe der Truppendienstzulage 411 S beträgt und
+- 2. sich die Truppendienstzulage für Beamte, auf welche die im § 77 Abs. 2 genannten Voraussetzungen zutreffen, um das Fünffache des im § 77 Abs. 1 genannten Betrages erhöht.
 (3) § 75 Abs. 4 ist auf die dem Anwendungsbereich des Heeresdisziplinargesetzes 1985 unterliegenden Beamten, die nach § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, sinngemäß anzuwenden.
 
 ## § 86
@@ -2606,8 +2608,8 @@ durchzuführen.
 <!-- {"label":"Art. 9","id":"NOR12161489","since":"1988-07-01"} -->
 
 **Artikel IX**
-**(Anm.: aus BGBl. Nr. 288/1988, zu § 26 Abs. 3 und § 27 Abs. 4, BGBl. Nr. 54/1956)**
-Hat ein Beamter eine Abfertigung gemäß § 26 Abs. 3 des Gehaltsgesetzes 1956 in der vor dem 1. Juni 1988 geltenden Fassung in Anspruch genommen, so ist § 27 Abs. 4 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß der Beamte die Abfertigung insoweit zurückzuerstatten hat, als diese den Überweisungsbetrag übersteigt.
+**(Anm.: aus BGBl. Nr. 342/1988, zu § 85d, BGBl. Nr. 54/1956)**
+Auf die ab 1. Juli 1988 gemäß Art. IV Z 2 gebührenden Bezugsansprüche sind die für die gleiche Zeit ausgezahlten Beträge der Heeresdienstzulage sowie eine allenfalls als Truppenverwendungs-Sonderzulage gewährte Nebengebühr anzurechnen.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161439","since":"1987-07-01"} -->
