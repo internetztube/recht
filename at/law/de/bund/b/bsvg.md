@@ -1002,14 +1002,14 @@ gewährt werden.
 (5) Beim Tod eines Versicherten oder eines Angehörigen (§ 78) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40006096","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 75","id":"NOR40022596","since":"2001-07-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Leistungen**
 § 75. Als Leistungen der Krankenversicherung sind nach Maßgabe der Bestimmungen dieses Bundesgesetzes zu gewähren:
 - 1. Zur Früherkennung von Krankheiten: Jugendlichenuntersuchungen und Vorsorge(Gesunden)untersuchungen (§§ 81 und 82);
 - 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung (§§ 83 bis 87), erforderlichenfalls medizinische Hauskrankenpflege (§ 94) oder Anstaltspflege (§§ 89 bis 93);
-- 3. aus dem Versicherungsfall der Mutterschaft: Mutterschaftsleistungen (§§ 97, 98, 99, 99a und 99b).
-(Anm.: Z 4 aufgehoben durch BGBl. Nr. 611/1987)
+- 3. aus dem Versicherungsfall der Mutterschaft: Mutterschaftsleistungen (§§ 97 und 98).
+- 4. Teilzeitbeihilfe (§§ 99 und 99a).
 
 ## § 75a
 <!-- {"label":"§ 75a","id":"NOR40006097","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -1324,7 +1324,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40006126","since":"2000-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 97","id":"NOR40022608","since":"2001-07-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Leistungen aus dem Versicherungsfall der Mutterschaft**
 § 97. (1) Der Versicherungsfall der Mutterschaft umfaßt die Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit anzusehen sind.
@@ -1334,7 +1334,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 (5) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 86 bis 88 gewährt.
 (6) Als freiwillige Leistungen können vom Versicherungsträger auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagtücher, wasserundurchlässige Einlagen, Hautpuder und dergleichen) beigestellt werden.
 (7) Für die Entbindung ist Pflege in einer Krankenanstalt (auch in einem Entbindungsheim) längstens für zehn Tage zu gewähren; die Bestimmungen der §§ 90 bis 93 sind hiebei entsprechend anzuwenden. Wenn es der Zustand der Wöchnerin oder die Entfernung ihres Wohnsitzes erfordert, sind auch die Beförderungskosten in die oder aus der Anstalt zu übernehmen.
-(8) Betriebshilfe oder Wochengeld (§ 98) oder Teilzeitbeihilfe (§ 99) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
+(8) Betriebshilfe oder Wochengeld (§ 98) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40018028","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
@@ -1356,24 +1356,21 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 309 S)
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40006128","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 99","id":"NOR40022609","since":"2001-07-01"} -->
 
 **Teilzeitbeihilfe**
-§ 99. (1) Den Anspruchsberechtigten nach § 97 Abs. 8 gebührt Teilzeitbeihilfe, solange die Mutter mit ihrem neugeborenen Kind in Hausgemeinschaft lebt und das Kind überwiegend selbst pflegt bzw. solange sich das Kind in einer Krankenanstalt in Pflege befindet.
+§ 99. (1) Anspruch auf Teilzeitbeihilfe hat die Mutter oder der Vater, die (der) auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert ist, wenn sie (er) mit dem Kind in Hausgemeinschaft lebt und das Kind überwiegend selbst pflegt oder es sich in einer Krankenanstalt in Pflege befindet. Der Vater hat nur dann Anspruch auf Teilzeitbeihilfe, wenn die Mutter, die Anspruch auf Karenzgeld oder Teilzeitbeihilfe nach dem KGG, auf Karenzurlaubsgeld nach dem KUG, auf gleichartige Leistungen auf Grund landesgesetzlicher Vorschriften oder auf Teilzeitbeihilfe nach diesem Bundesgesetz oder nach § 102b Abs. 1 GSVG hat, keine dieser Leistungen zur Gänze oder für einen bestimmten Zeitraum bezieht oder wenn die Mutter einen Anspruch auf solche Leistungen nicht hat. Nimmt der Vater die Teilzeitbeihilfe in Anspruch, so ist dem Versicherungsträger nachzuweisen, dass die Mutter eine in diesem Absatz genannte Leistung nicht bezieht.
 (2) Für den Anspruch nach Abs. 1 steht der Geburt eines Kindes die Annahme eines Wahlkindes oder die Übernahme in unentgeltliche Pflege gleich, sofern die Übernahme in Pflege in der Absicht erfolgt, das Kind als Wahlkind anzunehmen.
-(3) Teilzeitbeihilfe nach Abs. 1 gebührt im Anschluß an die Leistung nach § 98, frühestens jedoch ab dem Tag, an dem das Kind in unentgeltliche Pflege genommen wird, bis zur Vollendung des 18. Lebensmonates des Kindes.
-(4) Die Teilzeitbeihilfe nach Abs. 1 beträgt 92 Schilling (Anm. 1) täglich. Mit 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2000, ist der Betrag von 92 Schilling (Anm. 1) mit dem jeweiligen Anpassungsfaktor zu vervielfachen (§ 47).
-(____________________
-Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 93 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 94 S)
+(3) Teilzeitbeihilfe gebührt auf Antrag im Anschluss an die Leistung nach § 98, bei Fehlen einer solchen ab dem Tag der Geburt, in den Fällen des Abs. 2 jedoch frühestens ab dem Tag, an dem das Kind in unentgeltliche Pflege genommen wird, bis zur Vollendung des 18. Lebensmonates des Kindes.
+(4) Die Teilzeitbeihilfe beträgt 94 S täglich. Mit 1. Jänner eines jeden Jahres ist dieser Betrag mit dem jeweiligen Anpassungsfaktor (§ 47) zu vervielfachen.
 
 ## § 99a
-<!-- {"label":"§ 99a","id":"NOR40006129","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 99a","id":"NOR40022610","since":"2001-07-01"} -->
 
 **Ruhen des Leistungsanspruches auf Teilzeitbeihilfe**
 § 99a. Der Anspruch auf Teilzeitbeihilfe ruht neben den im § 54 genannten Fällen auch während
 - 1. eines Dienstverhältnisses, aus dem ein Erwerbseinkommen bezogen wird, das das nach § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, jeweils in Betracht kommende Entgelt übersteigt,
-- 2. des Bezuges von Karenzgeld oder Teilzeitbeihilfe nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997,
+- 2. des Bezuges von Teilzeitbeihilfe nach dem GSVG, von Karenzgeld oder Teilzeitbeihilfe nach dem KGG, von Karenzurlaubsgeld nach dem KUG und von gleichartigen Leistungen auf Grund landesgesetzlicher Vorschriften,
 - 3. des Bezuges von Kranken- oder Wochengeld,
 - 4. des Bezuges von Sonderunterstützung nach den Bestimmungen des Mutterschutzgesetzes,
 - 5. der Unterbringung in einer Heil- oder Pflegeanstalt,
