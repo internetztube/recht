@@ -1092,6 +1092,28 @@ Sind die Beträge, die sich gemäß ... Art. VI Abs. 2 und 3 für die monatliche
 - 3. in den übrigen Fällen in die Entlohnungsgruppe l 3.
 (3) Auf das Dienstverhältnis der gemäß Abs. 1 und 2 aufgenommenen Vertragslehrer findet § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 keine Anwendung. Die Vertragslehrer des Entlohnungsschemas I L, auf die Abs. 2 anzuwenden ist und die im Zeitpunkt des Inkrafttretens dieses Art. das 40. Lebensjahr vollendet und eine Dienstzeit von mindestens zehn Jahren zurückgelegt haben, sind in ein Dienstverhältnis auf unbestimmte Zeit überzuleiten; auf diese Dienstverhältnisse ist § 32 Abs. 2 lit. g des Vertragsbedienstetengesetzes 1948 nicht anzuwenden.
 
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR12161368","since":"1984-01-01"} -->
+
+Artikel XI
+(Anm.: Zu § 36 des Vertragsbedienstetengesetzes 1948,
+BGBl. Nr. 86)
+(1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage)
+- 1. jener vollbeschäftigten Vertragsbediensteten des Bundes, mit denen vor dem 1. Jänner 1984 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
+- 2. ...
+wird ab 1. Jänner 1984 um 2,67 vH erhöht; das Ergebnis dieser Berechnung wird um 183 S vermehrt.
+(2) Bei
+- 1. teilbeschäftigten Vertragsbediensteten des Bundes, mit denen vor dem 1. Jänner 1984 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
+- 2. ...
+ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 1984 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten ... .
+(3) Zulagen nach einem im Abs. 1 oder 2 angeführten Sondervertrag, die gemäß § 8a Abs. 1 des Vertragsbedienstetengesetzes 1948 dem Monatsentgelt zuzuzählen sind
+..., erhöhen sich, wenn sie in Schillingbeträgen festgelegt sind, abweichend von den Abs. 1 und 2 um 2,67 vH, eine allfällige Verwaltungsdienstzulage jedoch um 3 vH.
+(4) Ergeben sich bei der Anwendung des Abs. 1, 2 oder 3 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch im Endergebnis Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
+(5) Eine Erhöhung nach den Abs. 1 bis 4 ist jedoch nur dann vorzunehmen, wenn
+- 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
+- 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
+(6) Die nach den Abs. 1 bis 4 in Verbindung mit Abs. 5 erforderlichen Maßnahmen bedürfen nicht der im § 36 des Vertragsbedienstetengesetzes 1948 ... vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
+
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12161369","since":"1983-01-01"} -->
 
