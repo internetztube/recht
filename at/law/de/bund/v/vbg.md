@@ -209,6 +209,12 @@ Auszahlung
 (5) Wird ein vorher vollbeschäftigter Vertragsbediensteter teilbeschäftigt, so bleibt er in der erreichten Entlohnungsstufe. Der nächste Vorrückungstermin richtet sich nach den Abs. 1 bis 3 und 6.
 (6) Die Vorrückung findet an dem auf die Vollendung des zweijährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin). Die zweijährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März bzw. 30. September endet.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12099092","since":"1980-01-01","amended_by":"BGBl. Nr. 562/1979"} -->
+
+Dienstzeit
+§ 20. Für die Dienstzeit des Vertragsbediensteten gelten die §§ 48 bis 50 des Beamten-Dienstrechtsgesetzes 1979 sinngemäß.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12095093","since":"1965-06-01","amended_by":"BGBl. Nr. 126/1965"} -->
 
@@ -220,6 +226,12 @@ Entlohnung der nicht vollbeschäftigten Vertragsbediensteten
 
 Im Ausland verwendete Vertragsbedienstete
 § 22a. Für die Bezüge und Nebengebühren der im Ausland verwendeten Vertragsbediensteten gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12099093","since":"1980-01-01","amended_by":"BGBl. Nr. 562/1979"} -->
+
+Sachleistungen
+§ 23. Für die Gewährung von Sachleistungen gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR12095333","since":"1967-01-01","amended_by":"BGBl. Nr. 237/1967"} -->
@@ -241,6 +253,45 @@ Vorschuß und Geldaushilfe
 (4) Die Bestimmungen der Abs. 1 bis 3 sind auf Vertragsbedienstete, mit denen ein Dienstverhältnis auf bestimmte Zeit eingegangen wurde, nicht anzuwenden.
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
+## § 26
+<!-- {"label":"§ 26","id":"NOR12099094","since":"1980-01-01","amended_by":"BGBl. Nr. 562/1979"} -->
+
+§ 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 und 8 - dem Tag der Anstellung vorangesetzt werden:
+- a) die im Abs. 2 angeführten Zeiten zur Gänze;
+- b) die sonstigen Zeiten zur Hälfte.
+(2) Gemäß Abs. 1 lit. a sind voranzusetzen:
+- 1. die Zeit, die in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes entweder in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder im Lehrberuf an einer inländischen öffentlichen Schule oder an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule zurückgelegt worden ist;
+- 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1978, BGBl. Nr. 15O, und des Zivildienstes nach dem Zivildienstgesetz, BGBl. Nr. 187/1974;
+- 3. die Zeit, in der der Vertragsbedienstete auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH gehabt hat;
+- 4. die Zeit der Einführung in das praktische Lehramt, der Gerichtspraxis (Rechtspraktikantenzeit) und der nach dem Ärztegesetz, BGBl. Nr. 92/1949, zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte;
+- 5. die Zeit einer Verwendung oder Ausbildung, wenn sie für entsprechend eingestufte Beamte in der Anlage 1 des Beamten-Dienstrechtsgesetzes 1979, in einer Verordnung zu diesem Bundesgesetz oder in einer gemäß § 186 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 weiter anzuwendenden Rechtsvorschrift für die Verwendung des Beamten
+  - a) in einer der Verwendungsgruppen A, L PA oder L 1 über das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist;
+  - b) in einer der Verwendungsgruppen B oder L 2b über das Erfordernis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
+ferner die nach der Erlangung des Reifezeugnisses einer höheren Schule für die Ausbildung zur Ablegung der Befähigungsprüfung für den Fremdsprachunterricht aufgewendeten Zeit, soweit sie ein Jahr nicht übersteigt;
+- 6. bei Vertragsbediensteten, die in die Entlohnungsgruppen a, b, l pa, l 1 oder l 2 aufgenommen werden, die Zeit des erfolgreichen Studiums an einer höheren Schule bis zu dem Zeitpunkt, an dem der Vertragsbedienstete den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
+- 7. die Zeit eines abgeschlossenen Studiums an einer Akademie oder den Akademien verwandten Lehranstalt, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Entlohnungsgruppe l 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums;
+- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Kunsthochschule oder einer staatlichen Kunstakademie, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist,
+  - a) bei Studien, auf die die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze anzuwenden sind, bis zu der in den Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehenen Studiendauer; hat der Vertragsbedienstete an das Diplomstudium, auf das bereits die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes anzuwenden waren, das zugehörige Doktoratsstudium angeschlossen, und
+    - aa) waren auf dieses Doktoratsstudium die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes noch nicht anzuwenden oder
+    - bb) wird die Dauer des Doktoratsstudiums in den neuen Studienvorschriften nicht genau festgelegt,
+so ist die tatsächliche Dauer des Doktoratsstudiums bis zum Höchstausmaß von einem Jahr für die Ermittlung des Vorrückungsstichtages zu berücksichtigen;
+  - b) bei Studien, auf die die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes und die nach ihm erlassenen besonderen Studiengesetze nicht anzuwenden sind, bis zu dem in der Anlage festgesetzten Höchstausmaß; zum Studium zählt auch die für die Erwerbung eines akademischen Grades erforderliche Vorbereitungszeit.
+Als Laufzeit des Sommersemesters ist die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters ist die Zeit vom 1. Juli bis zum 31. Dezember anzusehen. Wurde das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
+(3) Zeiten gemäß Abs. 1 lit. b, in denen der Vertragsbedienstete eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundeskanzleramtes und des Bundesministeriums für Finanzen im öffentlichen Interesse so weit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Vertragsbediensteten von besonderer Bedeutung ist.
+(4) Zeiträume, in die die nachstehend angeführten Zeiten fallen, sind von einer Voransetzung nach Abs. 1 ausgeschlossen:
+- 1. die Zeit, die gemäß Abs. 2 Z 1 zu berücksichtigen wäre, wenn der Vertragsbedienstete auf Grund einer solchen Beschäftigung einen Ruhegenuß bezieht, es sei denn, daß der Ruhegenuß nach den hiefür geltenden Bestimmungen wegen des bestehenden vertraglichen Dienstverhältnisses zum Bund zur Gänze ruht oder infolge der Berücksichtigung der Dienstzeit für die Ermittlung des Vorrückungsstichtages ruhen würde;
+- 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist; diese Bestimmung ist auf Karenzurlaube nach § 15 des Mutterschutzgesetzes 1979 in der geltenden Fassung nicht und auf sonstige Karenzurlaube mit der Maßgabe anzuwenden, daß diese Zeiten zur Hälfte für die Ermittlung des Vorrückungsstichtages unter sinngemäßer Anwendung des Abs. 6 zu berücksichtigen sind, soweit für diese Zeiten keine anderen Ausschlußgründe nach diesem Absatz vorliegen;
+- 3. die Zeit, die im Zustand der Ämterunfähigkeit zurückgelegt worden ist.
+(5) Aus berücksichtigungswürdigen Gründen kann das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt Nachsicht von den Ausschlußbestimmungen des Abs. 4 Z 2 und 3 gewähren.
+(6) Die im Abs. 2 Z 1 angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Entlohnungsgruppe in die höhere Entlohnungsgruppe gemäß § 15 für die Vorrückung anrechenbar wären, wenn sie
+- 1. in den Fällen, in denen das gegenwärtige Dienstverhältnis in einer der Entlohnungsgruppen l 2a begonnen hat, vor Erfüllung des Erfordernisses der erfolgreichen Absolvierung einer Akademie oder den Akademien verwandten Lehranstalt oder eines Erfordernisses liegen, das dieses Erfordernis ersetzt oder an seine Stelle tritt;
+- 2. in den Fällen, in denen das gegenwärtige Dienstverhältnis in den Entlohnungsgruppen a, l pa oder l 1 begonnen hat, vor der Erfüllung des für entsprechend eingestufte Beamte vorgeschriebenen Ernennungserfordernisses der abgeschlossenen Hochschulbildung oder der Erfüllung eines Ernennungserfordernisses liegen, das bei entsprechend eingestuften Beamten das erstgenannte Ernennungserfordernis ersetzt oder an seine Stelle tritt;
+- 3. in den Fällen der Z 1 und 2 zwar nach der Erfüllung der angeführten Erfordernisse liegen, aber in einer Einstufung zurückgelegt worden sind, die der Entlohnungsgruppe, in der das gegenwärtige Dienstverhältnis begonnen hat, nicht mindestens gleichwertig ist.
+(7) Die in Abs. 1 lit. b, Abs. 2 Z 7 und 8 und Abs. 3 angeführten Zeiträume sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Entlohnungsgruppe in die höhere Entlohnungsgruppe gemäß § 15 für die Vorrückung anrechenbar wären, wenn auf sie die Voraussetzungen des Abs. 6 Z 1 oder 2 zutreffen.
+(8) Die mehrfache Berücksichtigung eines und desselben Zeitraumes ist - abgesehen von den Fällen des § 6 Z 6 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947 - unzulässig. Nicht zu berücksichtigen sind ferner die im Abs. 2 Z 2 und 3 angeführten Zeiten, soweit sie in den in Abs. 2 Z 7 und 8 angeführten Zeitraum fallen.
+(9) Der Vorrückungsstichtag ist im Dienstvertrag oder in einem Nachtrag zum Dienstvertrag anzuführen und soll möglichst gleichzeitig mit der Aufnahme des Vertragsbediensteten festgestellt werden.
+(10) Wird ein Vertragsbediensteter in eine der im Abs. 2 Z 6 angeführten Entlohnungsgruppen überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 6 bis 8 eine Verbesserung für seine neue Entlohnungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12098098","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
 
@@ -255,6 +306,16 @@ Erholungsurlaub bei Fünftagewoche
 § 27c. (1) Gilt für einen Vertragsbediensteten die Fünftagewoche, so ist das Ausmaß des gebührenden Erholungsurlaubes (§§ 27a und 27b) in der Weise anzurechnen, daß an die Stelle von sechs Werktagen fünf Arbeitstage treten.
 (2) Ergeben sich bei der Umrechnung gemäß Abs. 1 Teile von Arbeitstagen, so sind diese auf ganze Arbeitstage aufzurunden.
 (3) Ist das Urlaubsausmaß eines Vertragsbediensteten auf Arbeitstage umzurechnen und fällt während der Zeit seines Erholungsurlaubes ein gesetzlicher Feiertag auf einen Samstag, so hat er Anspruch auf einen zusätzlichen Urlaubstag. Der Anspruch auf einen zusätzlichen Urlaubstag besteht auch dann, wenn ein Samstagfeiertag an das Ende eines mindestens fünf Tage dauernden Erholungsurlaubes anschließt.
+
+## § 27d
+<!-- {"label":"§ 27d","id":"NOR12099181","since":"1980-01-01","amended_by":"BGBl. Nr. 562/1979"} -->
+
+Erholungsurlaub bei unregelmäßiger Dienstzeit
+§ 27d. (1) Versieht ein Vertragsbediensteter Schicht- oder Wechseldienst im Sinne des § 48 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 in Verbindung mit § 20 dieses Bundesgesetzes, so kann die Dienstbehörde, wenn dies im Interesse des Dienstes geboten erscheint und den Interessen der Bediensteten nicht zuwiderläuft, das in den §§ 27a und 27b genannte Urlaubsausmaß in Stunden ausdrücken.
+(2) Unterliegt der Vertragsbedienstete einem verlängerten Dienstplan im Sinne des § 48 Abs. 6 des Beamten-Dienstrechtsgesetzes 1979, so erhöht sich die Stundenzahl (Abs. 1) entsprechend.
+(3) Dem Vertragsbediensteten, dessen Urlaubsausmaß in Stunden ausgedrückt ist, sind für die Zeit seines Erholungsurlaubes so viele Urlaubsstunden als verbraucht anzurechnen, als er in diesem Zeitraum nach dem Dienstplan Dienst zu leisten hätte.
+(4) Ergeben sich bei der Umrechnung des Urlaubsausmaßes Bruchteile von Stunden, so sind diese auf ganze Stunden aufzurunden.
+(5) Bei Wegfall der Voraussetzungen für die Umrechnung des Erholungsurlaubes gemäß Abs. 1 ist ein noch ausstehender Urlaubsrest von Stunden auf Werk(Arbeits)tage umzurechnen. Ergeben sich bei dieser Umrechnung Bruchteile eines Werk(Arbeits)tages, so ist dieser Teil des Erholungsurlaubes weiterhin nach Stunden zu verbrauchen.
 
 ## § 27e
 <!-- {"label":"§ 27e","id":"NOR12098100","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
@@ -457,6 +518,25 @@ Auszahlung der Jahresentlohnung und der Dienstzulagen
 
 Vergütung für Mehrdienstleistung
 § 45. Die Vorschriften des § 61 des Gehaltsgesetzes 1956 gelten sinngemäß für Vertragslehrer des Entlohnungsschemas I L.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12099095","since":"1980-01-01","amended_by":"BGBl. Nr. 562/1979"} -->
+
+Ansprüche bei Dienstverhinderung
+§ 46. (1) Für die Vertragslehrer des Entlohnungsschemas II L treten folgende Bestimmungen an die Stelle des § 24.
+(2) Ist der Vertragslehrer nach Antritt des Dienstes durch Unfall oder 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Haushaltszulage bis zur Dauer von 42 Kalendertagen. In besonderen Ausnahmefällen kann dem Vertragslehrer über den angegebenen Zeitraum hinaus bis zur Dauer von weiteren 42 Kalendertagen das Monatsentgelt und die Haushaltszulage in voller Höhe zuerkannt werden, wenn seine weitere Verwendung infolge seiner besonderen Eignung für die ihm übertragenen Pflichten oder mangels eines anderen Bewerbers unbedingt nötig ist.
+(3) Dauert die Dienstverhinderung über den im Abs. 2 bestimmten Zeitraum hinaus an, so gebührt dem Vertragslehrer für den gleichen Zeitraum 50 vH des Monatsentgeltes und der Haushaltszulage. Der zweite Satz des Abs. 2 findet mit der Abweichung Anwendung, daß an Stelle des vollen Monatsentgeltes und der vollen Haushaltszulage 50 vH des Monatsentgeltes und der Haushaltszulage gewährt werden können.
+(4) Die Leistungen des Dienstgebers nach den Abs. 2 und 3 sind in jedem Falle mit dem Ende des Dienstverhältnisses einzustellen.
+(5) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalles ein, so gilt sie als Fortsetzung der früheren Dienstverhinderung.
+(6) Das Dienstverhältnis endet mit dem Ablauf des Zeitraumes, für welchen der Vertragslehrer auf Grund der Bestimmungen der Abs. 2 und 3 entlohnt wird, es sei denn, daß vorher seine Fortsetzung vereinbart wurde.
+(7) Den weiblichen Vertragslehrern gebühren für die Zeit, während der sie nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979 nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit mit Ausnahme des Stillgeldes die Höhe der vollen Bezüge erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf die vollen Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs. 2.
+(8) Die Bestimmungen des § 24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des § 46 Abs. 2 bis 6 gilt.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12099096","since":"1980-01-01","amended_by":"BGBl. Nr. 562/1979"} -->
+
+Ferien und Urlaub
+§ 47. Auf Ferien und Urlaub der Vertragslehrer sind an Stelle der §§ 27 bis 28c die Bestimmungen des § 177 des Beamten-Dienstrechtsgesetzes 1979 sinngemäß anzuwenden.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12094516","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
