@@ -108,11 +108,6 @@ Besondere Bestimmungen für das Verfahren vor den Agrarsenaten.
 (3) Der Vorsitzende hat die Verhandlung zu schließen, sobald er den Gegenstand für genügend geklärt hält. Wenn über den Anspruch mehrerer Parteien oder über mehrere Ansprüche einer oder mehrerer Parteien verhandelt wird, kann der Schluß der Verhandlung auch hinsichtlich einzelner Parteien oder Ansprüche ausgesprochen werden. Die Verhandlung kann auch vor vollständiger Klarstellung aller rechtlichen und wirtschaftlichen Verhältnisse geschlossen werden, wenn der Senat beschließt, eine ergänzende Erhebung durch die untere Instanz oder Abgeordnete des Senates vornehmen zu lassen und die Parteien auf ihre Zuziehung zur Verhandlung über das Ergebnis dieser Erhebung verzichten oder der Senat die Zuziehung für entbehrlich hält.
 (4) Soweit eine Verhandlung nicht gemäß Abs. 3 zum Abschlusse gebracht werden kann, ist sie zu verlegen. Hinsichtlich der Zuziehung der Parteien zur fortgesetzten Verhandlung gelten die Bestimmungen des § 9; im Falle der Anwesenheit der Partei genügt die mündliche Verständigung.
 
-## § 10a
-<!-- {"label":"§ 10a","id":"NOR12058527","since":"1977-09-01"} -->
-
-§ 10a. (Anm.: Aufgehoben durch Art. I Z 4 des BG, BGBl. Nr. 391/1977)
-
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12058519","since":"1950-09-01"} -->
 
