@@ -82,12 +82,12 @@ Einhebung des Arbeitslosenversicherungsbeitrages
 (4) Der Bundesminister für Arbeit und Soziales kann durch Beauftragte bei den Trägern der Krankenversicherung in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40017950","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 5a","id":"NOR40053755","since":"2004-08-01"} -->
 
 **Arbeitslosenversicherungsbeitrag bei Einstellung Älterer**
 § 5a. (1) Stellt ein Dienstgeber eine Person, die das 50. Lebensjahr vollendet oder überschritten hat, ein, so entfällt für diese Person der Dienstgeberbeitrag zur Arbeitslosenversicherung (§ 2 Abs. 1 bis 3).
 (2) Ein Entfall gemäß Abs. 1 tritt nicht ein, wenn
-- 1. die eingestellte Person bereits beim selben Dienstgeber beschäftigt war, es sei denn, der Zeitpunkt der Beendigung des vorangegangenen Dienstverhältnisses im Sinne des § 11 ASVG liegt mehr als drei Jahre vor der Einstellung zurück, oder
+- 1. die eingestellte Person bereits vor Vollendung des 50. Lebensjahres beim selben Dienstgeber beschäftigt war, es sei denn, der Zeitpunkt der Beendigung des vorangegangenen Dienstverhältnisses im Sinne des § 11 ASVG liegt mehr als drei Jahre vor der Einstellung zurück, oder
 - 2. die eingestellte Person innerhalb eines Konzerns (§ 15 Aktiengesetz 1965, BGBl. Nr. 98, § 115 GmbH-Gesetz, RGBl. Nr. 58/1906) oder innerhalb einer Gesellschaft nach bürgerlichem Recht (zB ARGE) von einem Unternehmen zu einem anderen Unternehmen wechselt oder
 - 3. das Dienstverhältnis nicht für die Dauer von mindestens einem Monat vereinbart wird oder die eingestellte Person nicht mindestens einen Monat lang durchlaufend arbeitslosenversicherungspflichtig beschäftigt wird.
 
