@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40043666","since":"2004-01-01","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40058552","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -64,7 +64,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 - 4. (Anm.: aufgehoben durch BGBl. Nr. 753/1996)
 - 5. die Erteilung von Handelsauskünften;
 - 6. die Erbringung von Schließfachverwaltungsdiensten.
-(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 19, 22 und 23 und Abs. 2 genannten Tätigkeiten berechtigt, sowie zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Versicherungsverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluß durch die Vermieter.
+(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 19, 22 und 23 und Abs. 2 genannten Tätigkeiten berechtigt, sowie zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluß durch die Vermieter.
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zu erlassen.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 
@@ -558,7 +558,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (9) Soweit Vorgänge im Sinne von Abs. 1 und 2 gemäß § 21 Abs. 1 Z 1 bis 4 bewilligungspflichtig sind, sind die Abs. 1 bis 4 und 5 erster Satz nicht anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40020591","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40058553","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
 
 **Bewilligungen**
 § 21. (1) Eine besondere Bewilligung der FMA ist erforderlich:
@@ -569,9 +569,17 @@ ausgenommen sind Beteiligungen von Kreditinstituten an ihrem Zentralinstitut;
 - 4. bei Personengesellschaften des Handelsrechts für die Aufnahme eines persönlich haftenden geschäftsführungs- oder vertretungsbefugten Gesellschafters;
 - 5. für die Errichtung von Zweigstellen in einem Drittland;
 - 6. für die Spaltung von Kreditinstituten gemäß § 1 des Bundesgesetzes über die Spaltung von Kapitalgesellschaften - SpaltG, BGBl. Nr. 304/1996;
-- 7. für jede Verschmelzung oder Vereinigung von Kreditinstituten mit Nichtbanken, ausgenommen Tochterunternehmen gemäß § 59 Abs. 3.
+- 7. für jede Verschmelzung oder Vereinigung von Kreditinstituten mit Nichtbanken, ausgenommen Tochterunternehmen gemäß § 59 Abs. 3;
+- 8. für jede Erweiterung des Geschäftsgegenstandes um Tätigkeiten der Versicherungsvermittlung gemäß § 137 GewO.
 (2) Bei der Erteilung von Bewilligungen nach Abs. 1 gelten die §§ 4 bis 6 und 8 sinngemäß; jedoch gelten bei Spaltungen nur § 4 Abs. 2, § 5 Abs. 2 und § 8, wenn die Bewilligung gemäß Abs. 1 Z 6 unter der Bedingung erteilt wird, dass der abgespaltene Teil durch ein bestehendes Kreditinstitut aufgenommen oder mit einem solchem verschmolzen wird. Bei Spaltungen zur Neugründung ist unabhängig von der Rechtsform hinsichtlich des Sektorverbundes § 92 Abs. 7 anzuwenden.
 (3) Bewilligungen gemäß Abs. 1 Z 1, 6 und 7 dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Verfügungen und Beschlüsse über solche Firmenbucheintragungen auch der FMA und der Oesterreichischen Nationalbank zuzustellen.
+(4) Bei der Erteilung von Bewilligungen gemäß Abs. 1 Z 8 hat die FMA die Bestimmungen der GewO 1994 anzuwenden, sofern nicht in Z 1 bis 3 oder Abs. 5 und 6 Abweichendes angeordnet wird:
+- 1. Es besteht keine Versicherungs- und Garantiepflicht gemäß § 137c GewO 1994; bei Schadensfällen gemäß § 137c GewO 1994 haften Kreditinstitute mit ihren Eigenmitteln (§ 23);
+- 2. § 137b GewO 1994 ist auf Geschäftsleiter von Kreditinstituten nicht anzuwenden;
+- 3. das dezentrale Gewerberegister gemäß § 365 GewO 1994 für die Tätigkeit von Kreditinstituten als Versicherungsvermittler ist von der FMA zu führen. Die FMA hat dem Bundesministerium für Wirtschaft und Arbeit unverzüglich alle Daten automationsunterstützt zu übermitteln, die für die Eintragung der Kreditinstitute in das zentrale Gewerberegister und das Versicherungsvermittlerregister (§ 365c GewO 1994) benötigt werden.
+Im übrigen haben Kreditinstitute die die Versicherungsvermittlung betreffenden Ausübungsbestimmungen der GewO 1994 einzuhalten.
+(5) Kreditinstitute, die unmittelbar vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 131/2004 die Tätigkeit der Versicherungsvermittlung allein auf der Grundlage des § 1 Abs. 3 BWG ausgeübt haben, haben dies der FMA innerhalb von sechs Monaten ab In-Kraft-Treten dieses Bundesgesetzes zum Zweck der Eintragung in das Gewerberegister und das Versicherungsvermittlerregister anzuzeigen. Dabei ist anzugeben, in welcher Form die Versicherungsvermittlung ausgeübt werden soll, ob dies als Nebengewerbe erfolgen soll und ob eine Berechtigung zum Empfang von Prämien oder von für den Kunden bestimmten Beträgen besteht. Erfolgt diese Anzeige nicht rechtzeitig, so darf die Tätigkeit der Versicherungsvermittlung nach Ablauf dieser Frist erst wieder auf Grund einer Bewilligung gemäß Abs. 1 Z 8 ausgeübt werden.
+(6) Dienstnehmer, die für ein Kreditinstitut, das unter Abs. 5 fällt, vor In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 131/2004 regelmäßig direkt bei der Versicherungsvermittlung mitgewirkt haben, gelten als für diese Tätigkeit fachlich geeignet.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40020605","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
