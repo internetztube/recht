@@ -315,6 +315,14 @@ Artikel 27 ESZB/EZB-Statut jährlich zwei Rechnungsprüfer und zwei Ersatzrechnu
 **Bankgeschäfte für öffentliche Stellen**
 § 42. Die Oesterreichische Nationalbank ist verpflichtet, sämtliche die Bundesverwaltung betreffenden Bankgeschäfte, soweit sie nach diesem Bundesgesetz zulässig sind, durchzuführen. Mit diesen Geschäften darf eine Darlehens- oder Kreditgewährung der Oesterreichischen Nationalbank im Sinne des Artikels 104 EG-Vertrag (§ 41 Abs. 1) nicht verbunden sein. Die Oesterreichische Nationalbank kann auch andere Geschäfte kommissionsweise für Rechnung der Bundesverwaltung durchführen und als Fiskalagent für die in § 41 Abs. 1 erster Satz bezeichneten Stellen tätig werden; § 41 Abs. 1 findet auch auf diese Geschäfte Anwendung.
 
+## Art. 8 § 1
+<!-- {"label":"Art. 8 § 1","id":"NOR40061648","since":"2004-12-31"} -->
+
+**Artikel VIII**
+**Hinweis auf Umsetzung**
+**(Anm.: aus BGBl. I Nr. 161/2004, zu § 68, BGBl. Nr. 50/1984)**
+§ 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
+
 ## Art. 8 § 43
 <!-- {"label":"Art. 8 § 43","id":"NOR12056992","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
 
@@ -607,10 +615,11 @@ ausgegebenen, auf Schilling lautenden Banknoten sind gesetzliche Zahlungsmittel 
 (Anm.: Die Änderungen wurden eingearbeitet)
 
 ## Art. 16 § 89
-<!-- {"label":"Art. 16 § 89","id":"NOR40021083","since":"2001-08-08","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"Art. 16 § 89","id":"NOR40061647","since":"2004-12-31","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 Inkrafttretensbestimmung
 § 89. (1) § 67 Abs. 1 und 3, § 69 Abs. 1 Z 1, Abs. 3 und 4, die Überschrift vor § 88 und § 88 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 treten am 1. Jänner 1998 in Kraft. § 69 Abs. 1 Z 1, Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 sind erstmals auf den Jahresabschluß über das Geschäftsjahr 1997 anzuwenden.
 (2) § 6, § 8 Abs. 2 und 3, § 9, § 10 Abs. 2, § 16 Z 4, § 22 Abs. 4, § 32 Abs. 3, § 33, § 34 Abs. 1 und 4, § 35 Abs. 3, § 41, § 83 Abs. 3, § 84, § 85, § 87 Z 3 und § 88 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 treten mit Ablauf des Tages in Kraft, an dem der Rat in der Zusammensetzung der Staats- und Regierungschefs gemäß Art. 109j Abs. 4 EG-Vertrag bestätigt, welche Mitgliedstaaten die notwendigen Voraussetzungen für die Einführung einer einheitlichen Währung erfüllen.
 (3) § 1, § 2, § 3, § 4, § 5, § 7 Abs. 1 bis 3, § 8 Abs. 1, § 10 Abs. 1, § 14 Abs. 1, § 15, § 16 Z 2, 5, 6, 7, 8 und 9, § 18 Abs. 1, § 20, § 21, § 22 Abs. 1 und 2, § 23, § 24, der Entfall der §§ 25 bis 27, § 28, § 29 Abs. 1, § 30 Abs. 1 und 2, § 31 Abs. 1, § 32 Abs. 1, 2 und 5, § 34 Abs. 2 und 3, § 35 Abs. 1 und 2, § 36, § 37 Abs. 1, § 39, die Überschrift vor § 40, § 40, § 42, § 43, § 44, § 45, der Entfall des § 46, § 47, der Entfall der Überschrift vor § 48, § 48, § 49, § 50, der Entfall der Überschrift vor § 51, § 51, § 52, der Entfall der §§ 53 bis 60, § 61, § 62, § 63, der Entfall der §§ 64 bis 66, § 67 Abs. 2, § 68, der Einleitungssatz in § 69 Abs. 1, § 69 Abs. 2, der Entfall des § 70, § 72 Abs. 2, der Entfall des § 72 Abs. 3 und die Umbenennung der Abs. 4 und 5, der Entfall des § 74, § 75 Abs. 1, § 76 Abs. 1, § 77 Abs. 4, § 79, § 80, der Entfall des § 81, § 82, § 83 Abs. 1, § 86 und § 87 Z 1, 2 und Z 4 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 treten mit dem Tag in Kraft, an dem Österreich an der dritten Stufe der WWU ohne Ausnahmeregelung im Sinne des Art. 109k EG-Vertrag teilnimmt.
 (4) § 44a und § 82a in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten am 1. April 2002 in Kraft.
+(5) § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2004 tritt mit 1. Jänner 2005 in Kraft.
