@@ -38,6 +38,21 @@ language_status: "official"
 
 § 2. Diese Verordnung tritt am 15. Juni 1972 in Kraft.
 
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12161904","since":"1983-05-01"} -->
+
+**Artikel VII**
+**(Anm.: aus BGBl. Nr. 253/1983, zu BGBl. Nr. 171/1972)**
+Die Bestimmungen der Artikel I bis VI (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 253/1983 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12161905","since":"1983-05-01"} -->
+
+**Artikel VIII**
+**(Anm.: aus BGBl. Nr. 253/1983, zu BGBl. Nr. 171/1972)**
+(Anm.: Z 1 Inkrafttretensdatum der V BGBl. Nr. 253/1983)
+2. Die Bestimmungen der Artikel I bis VI (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 253/1983 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf Lehrlinge, deren Ausbildung vor dem 1. Mai 1982 begonnen hat, nicht anzuwenden; auf diese Lehrlinge finden die am 30. April 1983 geltenden Bestimmungen über Berufsbilder Anwendung.
+
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12161881","since":"1981-02-07"} -->
 
@@ -868,6 +883,118 @@ Auf die Höchstzahl sind Lehrlinge in den letzten 7 Monaten ihrer Lehrzeit nicht
 Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
 Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
 Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
+Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
+Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
+Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
+Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
+Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+
+## Anl. 11
+<!-- {"label":"Anl. 11","id":"NOR12073667","since":"1983-05-01"} -->
+
+Anlage 11
+-------------
+Ausbildungsvorschriften
+für den Lehrberuf Säger
+Berufsbild
+--------------------------------------------------------------------
+1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
+--------------------------------------------------------------------
+Handhaben und Instand-! Handhaben und Instandhalten der zu
+halten der zu verwen- ! verwendenden Werkzeuge, Maschinen, Geräte,
+denden Werkzeuge, Ge- ! Vorrichtungen, Einrichtungen und Arbeits-
+räte, Einrichtungen ! behelfe
+und Arbeitsbehelfe !
+--------------------------------------------------------------------
+Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften, Lagerung,
+Verarbeitungs- und Verwendungsmöglichkeiten
+--------------------------------------------------------------------
+Sortieren von Rundholz
+--------------------------------------------------------------------
+Kenntnis der ! - ! -
+natürlichen Trocknung ! !
+---------------------------------------------!----------------------
+Spandeln von Schnittholz für natürliche ! -
+Trocknung !
+--------------------------------------------------------------------
+Vermessen von Rundholz, Erstellen und Ausrechnen der Abmaßliste
+--------------------------------------------------------------------
+Stapeln von Schnittholz ! -
+---------------------------------------------!----------------------
+Paketieren von Schnittholz ! -
+--------------------------------------------------------------------
+Vermessen von Schnittholz, Erstellen und Ausrechnen der Abmaßliste
+--------------------------------------------------------------------
+- ! Sortieren von Schnittholz
+----------------------!---------------------------------------------
+- ! Schärfen, Schränken und Stauchen von
+! Gatter-, Band- und Kreissägeblättern
+----------------------!---------------------------------------------
+- ! - ! Spannen und Richten
+! ! von Gatter-, Band-
+! ! und Kreissägeblättern
+----------------------!---------------------------------------------
+- ! Einteilen von Rundholz zu Einschnittsätzen
+----------------------!---------------------------------------------
+- ! Errechnen von Einschnittsätzen
+----------------------!---------------------------------------------
+- ! Sortieren und Be- ! -
+! handeln von anderen !
+! betriebsbezogenen !
+! Holzarten als Rund- !
+! holz und Schnittholz !
+----------------------!----------------------!----------------------
+- ! Einhängen von ! -
+! Gattersägen !
+----------------------!----------------------!----------------------
+- ! Behandeln der Säge- ! -
+! nebenprodukte !
+----------------------!----------------------!----------------------
+- ! - ! Trocknen von Schnitt-
+! ! holz
+----------------------!----------------------!----------------------
+- ! - ! Einsetzen der Werk-
+! ! zeuge in Sägewerks-
+! ! maschinen
+----------------------!----------------------!----------------------
+- ! - ! Einrichten des Holzes
+! ! für verschiedene Be-
+! ! arbeitungsverfahren
+----------------------!----------------------!----------------------
+- ! - ! Kenntnis der Funktion
+! ! elektrischer, hydrau-
+! ! lischer und pneumati-
+! ! scher Anlagen
+--------------------------------------------------------------------
+Brandschutz
+--------------------------------------------------------------------
+Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
+Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+--------------------------------------------------------------------
+Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
+sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
+und der Gesundheit
+--------------------------------------------------------------------
+Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
+Vorschriften
+--------------------------------------------------------------------
+Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
+Verhältniszahlen
+Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
+1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
+von der 2. bis 50.
+fachlich einschlägig ausgebildeten Person für jede Person
+1 weiterer Lehrling
+von der 51. bis 103.
+fachlich einschlägig ausgebildeten Person für je 4 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+ab der 104.
+fachlich einschlägig ausgebildeten Person für je 6 fachlich
+einschlägig ausgebildete Personen 1 weiterer Lehrling
+Auf die Höchstzahl sind Lehrlinge in den letzten 4 Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
+Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
+Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen.
+Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
 Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
 Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
 Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
