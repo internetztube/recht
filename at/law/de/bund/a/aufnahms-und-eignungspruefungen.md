@@ -73,6 +73,35 @@ Die Arbeitszeit hat eine Stunde zu betragen.
 - 4. sozialen Kontakt- und verbalen Kommunikationsfähigkeit.
 Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12119893","since":"1994-07-29"} -->
+
+Prüfungsgebiete der Eignungsprüfung für Kollegs an Bildungsanstalten
+für Kindergartenpädagogik
+§ 5a. Im Rahmen der Eignungsprüfung ist eine praktische Prüfung gemäß § 5 Abs. 7 abzulegen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12119894","since":"1994-07-29","amended_by":"BGBl. Nr. 575/1994"} -->
+
+Prüfungsgebiete der Eignungsprüfung an den Bildungsanstalten für
+Sozialpädagogik
+§ 6. (1) Für die an der Bildungsanstalt für Sozialpädagogik abzulegende Eignungsprüfung sind die Abs. 1 bis 5 des § 5 anzuwenden.
+(2) Die Aufgaben für die schriftliche und die mündliche Prüfung sind dem Lehrplan für die I. Leistungsgruppe der 4. Klasse der Hauptschule für die Pflichtgegenstände Deutsch bzw. Mathematik zu entnehmen, wobei auf die Anforderungen der Bildungsanstalt für Sozialpädagogik Bedacht zu nehmen ist.
+(3) Die praktische Prüfung dient der Überprüfung der
+- 1. musikalischen Bildbarkeit, insbesondere der Fähigkeit zum Erfassen und Nachvollziehen von Rhythmen und Melodien, sowie der Voraussetzung für die Erlernung der im Lehrplan vorgesehenen Instrumente,
+- 2. Fähigkeit zu schöpferischem Gestalten,
+- 3. körperlichen Gewandtheit und Belastbarkeit,
+- 4. Fähigkeit, einfache auf die Hort- und Heimpraxis bezogene Aufgaben zu lösen,
+- 5. sozialen Kontakt- und verbalen Kommunikationsfähigkeit.
+Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12119895","since":"1994-07-29"} -->
+
+Prüfungsgebiete der Eignungsprüfung für Kollegs an Bildungsanstalten
+für Sozialpädagogik
+§ 7. Im Rahmen der Eignungsprüfung ist eine praktische Prüfung gemäß § 6 Abs. 3 abzulegen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12119896","since":"1975-06-05"} -->
 
@@ -201,6 +230,16 @@ Zeugnis
 - j) Eignungsuntersuchung für die zweijährige Hauswirtschaftsschule.
 (4) In das Zeugnis über das standardisierte Untersuchungsverfahren (Anlage 2) (Anm.: Anlage nicht darstellbar) ist ferner ein Vermerk darüber aufzunehmen, daß das positive Bewertungsergebnis („bestanden'') des verwendeten Untersuchungsverfahrens für eine berufsbildende höhere Schule den Prüfungskandidaten auch zur Aufnahme in eine gleichartige berufsbildende mittlere Schule berechtigt.
 (5) Sofern ein Prüfungskandidat das standardisierte Untersuchungsverfahren für eine berufsbildende höhere Schule nicht bestanden hat, das Bewertungsergebnis jedoch zur Aufnahme in eine berufsbildende mittlere Schule berechtigt, ist ihm letzteres zugleich mit der Bekanntgabe der Gesamtbeurteilung der Leistungen gemäß § 17 Abs. 4 mitzuteilen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12119908","since":"1994-07-29","amended_by":"BGBl. Nr. 575/1994"} -->
+
+4. ABSCHNITT
+Feststellung der körperlichen Eignung im Rahmen der Eignungsprüfung an den Anstalten der Lehrerbildung und der Erzieherbildung sowie der
+standardisierten Untersuchungsverfahren
+§ 20. (1) Zur Feststellung der körperlichen Eignung des Aufnahmsbewerbers ist im Rahmen der Eignungsprüfung und des standardisierten Untersuchungsverfahrens eine schulärztliche Untersuchung durchzuführen.
+(2) Im Rahmen der Feststellung der körperlichen Eignung an den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik ist auch eine Aussage über den Grad etwaiger Sprachfehler und deren Behebbarkeit, allenfalls in Zusammenarbeit mit hiefür in Betracht kommenden Lehrern der Schule, zu treffen; Hilfsbefunde von Fachärzten bzw. von Logopäden können eingeholt werden. Bei unbehebbaren Sprachfehlern ist die körperliche Eignung nicht gegeben.
+(3) Sofern die Feststellung gemäß Abs. 1 ergibt, daß der Aufnahmsbewerber körperlich nicht geeignet ist, ist ihm dies zugleich mit der Bekanntgabe der Gesamtbeurteilung (§ 12 Abs. 4, § 17 Abs. 4) schriftlich mitzuteilen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12119909","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
@@ -505,6 +544,14 @@ Prüfungsgebiete der Aufnahmsprüfung
 
 **Ergänzende Bestimmung**
 § 54. Auf die Auswahl der Aufgabenstellungen, die Durchführung der schriftlichen und der mündlichen Prüfung, die Beurteilung der Leistungen bei der Aufnahmsprüfung, die Verhinderung und den Rücktritt des Prüfungskandidaten und das Zeugnis finden die §§ 8 bis 14 Anwendung, § 10 jedoch nur insoweit, als er sich auf die mündliche Prüfung bezieht, § 12 Abs. 1 mit der Einschränkung, daß die dort angeführten Bestimmungen des § 12 Abs. 1 Z 4 und des § 13 der Verordnung BGBl. Nr. 371/1974 über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen nicht anzuwenden sind.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12119943","since":"1994-07-29","amended_by":"BGBl. Nr. 575/1994"} -->
+
+**10. ABSCHNITT**
+**Inkrafttreten**
+§ 55. (1) Diese Verordnung tritt mit dem dem Tag ihrer Kundmachung folgenden Tag in Kraft.
+(2) § 5a dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 575/1994 tritt mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12119944","since":"1975-06-05"} -->
