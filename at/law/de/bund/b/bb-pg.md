@@ -44,17 +44,19 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 <!-- {"label":"§ 2","id":"NOR40048628","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Versetzung in den dauernden Ruhestand**
-§ 2. (1) Angestellte der Österreichischen Bundesbahnen im Sinne des § 1 Abs. 1 Z 1 sind auf ihr Ansuchen von den Österreichischen Bundesbahnen in den dauernden Ruhestand zu versetzen
-- 1. mit Vollendung des 65. Lebensjahres,
-- 2. wegen körperlicher oder geistiger Gebrechen, die sie zur Erfüllung ihrer Dienstpflichten dauernd unfähig machen,
-- 3. frühestens 18 Monate, nachdem sie die Anwartschaft auf Ruhegenuss im Höchstausmaß erreicht haben.
+§ 2. (1) Angestellte der Österreichischen Bundesbahnen im Sinne des § 1 Abs. 1 Z 1 sind auf ihr Ansuchen von den Österreichischen Bundesbahnen in den dauernden Ruhestand zu versetzen, sobald eine der folgenden Voraussetzungen zutrifft:
+- 1. Vollendung des 738. Lebensmonats und Vorliegen einer ruhegenussfähigen Gesamtdienstzeit - einschließlich bedingt angerechneter Zeiten - von 42 Jahren oder
+- 2. dauernde Unfähigkeit zur Erfüllung der Dienstpflichten auf Grund von körperlichen oder geistigen Gebrechen oder
+- 3. Vollendung einer Wartefrist von 60 Monaten nach dem Erreichen der Anwartschaft auf Ruhegenuss im Höchstausmaß oder
+- 4. mit Vollendung des 65. Lebensjahres.
 Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsichtigten Wirksamkeitstermin der Ruhestandsversetzung gestellt werden.
 (2) Angestellte der Österreichischen Bundesbahnen im Sinne des § 1 Abs. 1 Z 1 können von Dienstes wegen von den Österreichischen Bundesbahnen in den dauernden Ruhestand versetzt werden
-- 1. bei Zutreffen einer der Voraussetzungen für die Versetzung in den dauernden Ruhestand über eigenes Ansuchen,
+- 1. bei Vorliegen der Voraussetzungen nach Abs. 1 Z 2 oder 3,
 - 2. bei Verlust der Eigenberechtigung,
 - 3. wenn sie durch Krankheit ein Jahr ununterbrochen an der Ausübung des Dienstes verhindert wurden und ihre Wiederverwendung nicht zu gewärtigen ist,
 - 4. wenn sie nicht innerhalb von drei Jahren nach der Versetzung in den zeitlichen Ruhestand reaktiviert werden konnten,
-- 5. wenn dienstliche Interessen ihre Entfernung vom Dienst erfordern, ohne dass durch Versetzung auf einen anderen Dienstposten gleichen Ranges Abhilfe getroffen werden kann.
+- 5. wenn dienstliche Interessen ihre Entfernung vom Dienst erfordern, ohne dass durch Versetzung auf einen anderen Dienstposten gleichen Ranges Abhilfe getroffen werden kann,
+- 6. mit Vollendung des 65. Lebensjahres.
 (3) Soweit die Beurteilung eines Rechtsbegriffes im Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen, ist von der Pensionversicherungsanstalt der Angestellten (ab 1. Jänner 2003: Pensionsversicherungsanstalt) Befund und Gutachten einzuholen.
 (4) Eine Versetzung in den dauernden Ruhestand nach Abs. 1 Z 2 oder Abs. 2 Z 1 (wenn die Versetzung in den dauernden Ruhestand aus den Gründen des Abs. 1 Z 2 erfolgen soll) oder Z 3 bedarf der Zustimmung des Bundesministers für Finanzen.
 
@@ -223,15 +225,19 @@ BSVG,
 - 11. auf Grund vertraglicher Pensionszusagen einer Gebietskörperschaft
 sowie der unbefristete Bezug eines außerordentlichen Versorgungsbezuges gleichzuhalten.
 (3) Die im Abs. 1 Z 2 angeführte Berechnungsgrundlage, wenn der überlebende Ehegatte am Sterbetag des Beamten selbst Beamter des Dienststandes ist, bilden:
-- 1. der ruhegenussfähige Monatsbezug gemäß § 5 Abs. 1, der dem überlebenden Ehegatten am Sterbetag des Beamten gebührte, und
+- 1. die Ruhegenussberechnungsgrundlage gemäß den §§ 4 und 53a Abs. 2 und
 - 2. der am Stichtag geltende Nebengebührendurchschnittssatz nach § 25 Abs. 3.
-(4) Die im Abs. 1 Z 2 angeführte Berechnungsgrundlage, wenn der überlebende Ehegatte am Sterbetag des Beamten selbst Beamter des Ruhestandes ist, bilden die Summe aus ruhegenussfähigem Monatsbezug und Nebengebührendurchschnittssatz, die für die Bemessung des am Sterbetag des Beamten bezogenen Ruhebezuges des überlebenden Ehegatten maßgebend waren.
+(4) Die im Abs. 1 Z 2 angeführte Berechnungsgrundlage, wenn der überlebende Ehegatte am Sterbetag des Beamten selbst Beamter des Ruhestandes ist, bilden:
+- 1. der Ruhegenuss des überlebenden Ehegatten, dividiert durch den für das Ausmaß des Ruhegenusses maßgeblichen Prozentsatz,
+- 2. der zum Zeitpunkt der Ruhestandsversetzung des Beamten maßgebende Nebengebührendurchschnittssatz, multipliziert mit dem für das jeweilige Jahr geltenden Aufwertungsfaktor gemäß den §§ 108 Abs. 4 und 108c ASVG.
 (5) Die Berechnungsgrundlage eines verstorbenen Beamten des Dienststandes, die der Ermittlung des Witwen- und Witwerversorgungsgenusses des überlebenden Ehegatten zugrunde zu legen ist, bilden:
-- 1. der ruhegenussfähige Monatsbezug gemäß § 5 Abs. 1, der dem verstorbenen Beamten an seinem Sterbetag gebührte, und
-- 2. der Nebengebührendurchschnittssatz nach § 25 Abs. 3.
-(6) Die Berechnungsgrundlage eines verstorbenen Beamten des Ruhestandes, die der Ermittlung des Witwen- und Witwerversorgungsgenusses zugrunde zu legen ist, bilden die Summe aus ruhegenussfähigem Monatsbezug und Nebengebührendurchschnittssatz, die für die Bemessung des am Sterbetag vom Beamten bezogenen Ruhebezuges maßgebend waren.
+- 1. die Ruhegenussberechnungsgrundlage gemäß den §§ 4 und 53a Abs. 2 und
+- 2. der am Stichtag geltende Nebengebührendurchschnittssatz nach § 25 Abs. 3.
+(6) Die Berechnungsgrundlage eines verstorbenen Beamten des Ruhestandes, die der Ermittlung des Witwen- und Witwerversorgungsgenusses zugrunde zu legen ist, bilden:
+- 1. der Ruhegenuss des verstorbenen Beamten, dividiert durch den für das Ausmaß des Ruhegenusses maßgeblichen Prozentsatz,
+- 2. der zum Zeitpunkt der Ruhestandsversetzung des Beamten maßgebende Nebengebührendurchschnittssatz, multipliziert mit dem für das jeweilige Jahr geltenden Aufwertungsfaktor gemäß den §§ 108 Abs. 4 und 108c ASVG.
 (7) Stichtag im Sinne des Abs. 3 Z 2 ist der letzte Tag des Kalendermonates, der dem Sterbetag des Beamten vorausgeht; ist der Beamte jedoch an einem Monatsletzten verstorben, dann dieser Tag.
-(8) Die dieses Bundesgesetz vollziehenden Stellen gelten für Zwecke der Bemessung einer Witwen-(Witwer)pension oder eines Witwen- und Witwerversorgungsbezuges als Versicherungsträger im Sinne der §§ 321 und 460c ASVG.
+(8) Die dieses Bundesgesetz vollziehenden Stellen gelten für Zwecke der Bemessung einer Witwen-(Witwer)pension oder eines Witwen- und Witwerversorgungsbezuges als Versicherungsträger im Sinne der §§ 321 und 460e ASVG.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40020576","since":"2000-10-01"} -->
@@ -566,8 +572,8 @@ Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst m
 **Anspruch auf Todesfallbeitrag**
 § 38. (1) Stirbt ein Beamter des Dienststandes, so haben nacheinander Anspruch auf Todesfallbeitrag:
 - a) der überlebende Ehegatte, der am Sterbetag des Beamten mit diesem in häuslicher Gemeinschaft gelebt hat, es sei denn, dass die Gatten nur wegen der Erziehung der Kinder, aus Gesundheitsrücksichten, aus wirtschaftlichen oder ähnlichen nicht in ihren persönlichen Beziehungen gelegenen Gründen abgesondert gelebt haben,
-- b) das Kind, das am Sterbetag des Beamten dessen Haushalt angehört hat. Ist kein anspruchsberechtigtes Kind vorhanden, so ist das Enkelkind anspruchsberechtigt, das am Sterbetag des Beamten dessen Haushalt angehört hat,
-- c) das Kind, das die Kosten der Bestattung ganz oder teilweise bestritten hat. Ist kein anspruchsberechtigtes Kind vorhanden, so ist das Enkelkind anspruchsberechtigt, das die Kosten der Bestattung ganz oder teilweise bestritten hat.
+- b) das Kind, das am Sterbetag des Beamten dessen Haushalt angehört hat. Ist kein anspruchsberechtigtes Kind vorhanden, so ist das Enkelkind anspruchsberechtigt, das am Sterbetag des Beamten dessen Haushalt angehört hat.
+- c) (Anm.: aufgehoben durch BGBl. I Nr. 130/2003)
 Der Tod im Monat des Wirksamwerdens der Ruhestandsversetzung ist dem Tod im Dienststand gleichzuhalten.
 (2) Mehreren nebeneinander anspruchsberechtigten Kindern (Enkelkindern) gebührt der Todesfallbeitrag zur ungeteilten Hand.
 (3) Nach einem mehr als drei Jahre abgängigen Beamten besteht unabhängig vom Zeitpunkt des Todes des Beamten kein Anspruch auf Todesfallbeitrag. Es gebührt jedoch statt des Todesfallbeitrages ein Beitrag zur Deckung der Kosten, die durch den Tod des Beamten entstanden sind. Dieser Beitrag darf das Ausmaß des Todesfallbeitrages nicht übersteigen.
@@ -1189,3 +1195,10 @@ die der besoldungsrechtlichen Stellung entsprechen, die der Beamte im Zeitpunkt 
 - 2. Das Ergebnis dieser Division ist auf drei Kommastellen zu runden und von der Zahl 1 abzuziehen.
 - 3. Ist der Ruhegenuss niedriger als das Produkt der Vergleichspension mit der sich aus Z 2 ergebenden Zahl, so entspricht der Erhöhungsbetrag dieser Differenz. Andernfalls gebührt kein Erhöhungsbetrag.
 (5) Von der Bundesregierung wird zur Vermeidung unverhältnismäßiger Härten jedes Jahr für das folgende Kalenderjahr ein Anpassungsfaktor ermittelt und kundgemacht, um den die Beträge für die Grenzen gemäß Abs. 3 und 4 anzupassen sind. Die Höhe des Anpassungsfaktors orientiert sich am Anpassungsfaktor gemäß § 108f ASVG. Eine Verordnung über die Anpassung wird erstmals im Jahr 2003 erlassen.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR40048637","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+Übergangsbestimmungen zur Novelle BGBl. I Nr. 130/2003
+§ 65. (1) (Anm.: Tritt mit 1.10.2005 in Kraft.)
+(2) § 38 Abs. 1 lit. c in der am 31. Dezember 2003 geltenden Fassung ist auf vor dem 1. Jänner 2004 eingetretene Todesfälle weiterhin anzuwenden.
