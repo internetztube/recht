@@ -6886,25 +6886,25 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 <!-- {"label":"§ 479a","id":"NOR12117185","since":"1999-06-12"} -->
 
 **ABSCHNITT IIa**
-**Krankenversicherung der öffentlich-rechtlichen Bediensteten der Wiener Stadtwerke – Verkehrsbetriebe**
+**Krankenversicherung der öffentlich-rechtlich Bediensteten, die der WIENER LINIEN GmbH Co KG zur Dienstleistung zugewiesen sind**
 **Pflichtversicherung**
 § 479a. (1) Unbeschadet der in § 26 Abs. 1 Z. 3 geregelten sachlichen Zuständigkeit der Betriebskrankenkasse der Wiener Verkehrsbetriebe sind bei diesem Versicherungsträger die nachstehend bezeichneten Gruppen von Personen in der Krankenversicherung pflichtversichert:
-- 1. Die in einem öffentlich-rechtlichen Dienstverhältnis stehenden Bediensteten der Wiener Stadtwerke – Verkehrsbetriebe mit Ausnahme der rechtskundigen Beamten, der im technischen Dienst sowie im Verwaltungs- und Kanzleidienst tätigen Beamten und der Ärzte;
-- 2. Personen, die von den Wiener Stadtwerken – Verkehrsbetriebe einen Ruhe(Versorgungs)genuß oder eine außerordentliche, nicht auf einem Rechtsanspruch beruhende Zuwendung erhalten, sofern der Ruhe(Versorgungs)genuß beziehungsweise die außerordentliche Zuwendung von einer Beschäftigung abgeleitet wird, welche die Pflichtversicherung nach Z. 1 begründet hat oder bei früherem Wirksamkeitsbeginn der Bestimmungen der Z. 1 über die Versicherungspflicht begründet hätte.
+- 1. die in einem öffentlich-rechtlichen Dienstverhältnis zur Gemeinde Wien stehenden Bediensteten, die der WIENER LINIEN GmbH Co KG zur Dienstleistung zugewiesen sind, mit Ausnahme der rechtskundigen Beamten, der im technischen Dienst sowie im Verwaltungs- und Kanzleidienst tätigen Beamten und der Ärzte;
+- 2. Personen, die auf Grund einer Tätigkeit bei den Wiener Stadtwerken – Verkehrsbetriebe oder ihrer Zuweisung zur WIENER LINIEN GmbH Co KG einen Ruhe(Versorgungs)genuß oder eine außerordentliche, nicht auf einem Rechtsanspruch beruhende Zuwendung erhalten, sofern der Ruhe(Versorgungs)genuß beziehungsweise die außerordentliche Zuwendung von einer Beschäftigung abgeleitet wird, welche die Pflichtversicherung nach Z. 1 begründet hat oder bei früherem Wirksamkeitsbeginn der Bestimmungen der Z. 1 über die Versicherungspflicht begründet hätte.
 (2) Für die Durchführung der Krankenversicherung der im Abs. 1 genannten Personen und für die sonstigen Rechtsverhältnisse der Betriebskrankenkasse der Wiener Verkehrsbetriebe als Träger dieser Krankenversicherung gelten, soweit im folgenden nichts Abweichendes bestimmt wird, die Vorschriften des Ersten, Zweiten, Fünften, Sechsten, Siebenten, Achten und Zehnten Teiles dieses Bundesgesetzes.
 
 ## § 479b
 <!-- {"label":"§ 479b","id":"NOR12117186","since":"1999-06-12"} -->
 
 **Beginn und Ende der Pflichtversicherung**
-§ 479b. (1) Die Krankenversicherung der im § 479a Abs. 1 Z. 1 genannten Personen beginnt mit der Aufnahme in das öffentlich-rechtliche Dienstverhältnis. Die Krankenversicherung der im § 479a Abs. 1 Z. 2 genannten Personen beginnt mit dem Anfall des Ruhe(Versorgungs)genusses oder der außerordentlichen, nicht auf einem Rechtsanspruch beruhenden Zuwendung.
-(2) Die Krankenversicherung endet mit dem Ausscheiden aus dem öffentlich-rechtlichen Dienstverhältnis beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig ein Ruhe(Versorgungs)genuß oder eine außerordentliche, nicht auf einem Rechtsanspruch beruhende Zuwendung ausgezahlt wird.
+§ 479b. (1) Die Krankenversicherung der im § 479a Abs. 1 Z. 1 genannten Personen beginnt mit der im Rahmen des öffentlich-rechtlichen Dienstverhältnisses erfolgten Zuweisung zur WIENER LINIEN GmbH Co KG. Die Krankenversicherung der im § 479a Abs. 1 Z. 2 genannten Personen beginnt mit dem Anfall des Ruhe(Versorgungs)genusses oder der außerordentlichen, nicht auf einem Rechtsanspruch beruhenden Zuwendung.
+(2) Die Krankenversicherung endet mit dem Ausscheiden aus dem öffentlich-rechtlichen Dienstverhältnis oder mit dem Widerruf der im Rahmen des öffentlich-rechtlichen Dienstverhältnisses erfolgten Zuweisung zur WIENER LINIEN GmbH Co KG beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig ein Ruhe(Versorgungs)genuß oder eine außerordentliche, nicht auf einem Rechtsanspruch beruhende Zuwendung ausgezahlt wird.
 
 ## § 479c
 <!-- {"label":"§ 479c","id":"NOR12117187","since":"1999-06-12"} -->
 
 **Meldungen und Auskunftspflicht**
-§ 479c. Die Bestimmungen im Ersten Teil dieses Bundesgesetzes über Meldungen und Auskunftspflicht gelten mit der Maßgabe, daß die Wiener Stadtwerke – Verkehrsbetriebe auch hinsichtlich der im § 479a Abs. 1 Z. 2 angeführten Versicherten die Verpflichtungen eines Dienstgebers zu erfüllen haben.
+§ 479c. Die Bestimmungen im Ersten Teil dieses Bundesgesetzes über Meldungen und Auskunftspflicht gelten mit der Maßgabe, daß die Gemeinde Wien auch hinsichtlich der im § 479a Abs. 1 Z. 2 angeführten Versicherten die Verpflichtungen eines Dienstgebers zu erfüllen hat.
 
 ## § 479d
 <!-- {"label":"§ 479d","id":"NOR12117188","since":"1999-06-12","amended_by":"BGBl. I Nr. 68/1999"} -->
