@@ -953,6 +953,12 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (3) Die §§ 9, 39j Abs. 1 bis 6, Abs. 8 und 9 sowie 39k in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
 (4) Die Abschnitte II und IIb sowie §§ 39e Abs. 1 bis 9 sind in Bezug auf Kinder anzuwenden, die bis einschließlich 31. Dezember 2001 geboren werden.
 
+## § 50r
+<!-- {"label":"§ 50r","id":"NOR40027387","since":"2002-01-09","amended_by":"BGBl. I Nr. 20/2002"} -->
+
+§ 50r. (1) § 39j Abs. 2 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2002 tritt mit 1. Jänner 2002 in Kraft.
+(2) § 8 Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2002 tritt mit 1. Jänner 2003 in Kraft.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12113206","since":"1997-01-11","amended_by":"BGBl. I Nr. 14/1997"} -->
 
