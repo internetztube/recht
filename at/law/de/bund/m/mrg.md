@@ -139,12 +139,12 @@ Veränderung (Verbesserung) des Mietgegenstandes
 (3) Handelt es sich um eine wesentliche Veränderung (Verbesserung), die nicht im Abs. 2 angeführt ist, so kann der Vermieter seine Zustimmung von der Verpflichtung des Hauptmieters zur Wiederherstellung des früheren Zustandes bei der Zurückstellung des Mietgegenstandes abhängig machen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12037208","since":"1994-03-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"§ 10","id":"NOR12039908","since":"1997-02-21","amended_by":"BGBl. I Nr. 22/1997"} -->
 
 **Ersatz von Aufwendungen auf eine Wohnung**
-§ 10. (1) Der Hauptmieter einer Wohnung, der in den letzten zwanzig Jahren vor Beendigung des Mietverhältnisses in der gemieteten Wohnung Aufwendungen zur wesentlichen Verbesserung (§ 9) gemacht hat, die über seine Mietdauer hinaus wirksam und von Nutzen sind, hat bei Beendigung des Mietverhältnisses Anspruch auf Ersatz dieser Aufwendungen vermindert um eine jährliche Abschreibung. Das Ausmaß dieser Abschreibung beträgt für jedes vollendete Jahr:
-- 1. bei den im Abs. 3 Z 1 und 3 genannten Aufwendungen ein Zehntel,
-- 2. bei den von einer Gebietskörperschaft aus öffentlichen Mitteln geförderten Aufwendungen, jenen Bruchteil, der sich aus der Laufzeit der Förderung errechnet,
+§ 10. (1) Der Hauptmieter einer Wohnung, der in den letzten zwanzig Jahren vor der Beendigung des Mietverhältnisses in der gemieteten Wohnung Aufwendungen zur wesentlichen Verbesserung (§ 9) gemacht hat, die über seine Mietdauer hinaus wirksam und von Nutzen sind, oder der solche Aufwendungen dem Vormieter oder dem Vermieter abgegolten hat (Abs. 6 erster und zweiter Satz), hat bei der Beendigung des Mietverhältnisses Anspruch auf Ersatz dieser Aufwendungen vermindert um eine jährliche Abschreibung. Das Ausmaß dieser Abschreibung beträgt für jedes vollendete Jahr
+- 1. bei den in Abs. 3 Z 1 und 3 genannten Aufwendungen ein Zehntel,
+- 2. bei den von einer Gebietskörperschaft aus öffentlichen Mitteln geförderten Aufwendungen jenen Bruchteil, der sich aus der Laufzeit der Förderung errechnet,
 - 3. sonst ein Zwanzigstel.
 (2) Der Abs. 1 gilt nicht, wenn der Vermieter berechtigterweise seine Zustimmung verweigert oder an die Verpflichtung zur Wiederherstellung des früheren Zustandes gebunden hat oder wenn er deswegen, weil ihm der Hauptmieter die beabsichtigte wesentliche Veränderung nicht angezeigt hat, verhindert war, das eine oder das andere zu tun.
 (3) Die im Abs. 1 genannten Aufwendungen sind:
@@ -292,9 +292,9 @@ und entsprechend der Regelung des § 16 Abs. 6 valorisiert.
 (3) Die Nutzfläche ist nach dem Naturmaß zu berechnen. Bei Gebäuden, für die die Baubewilligung nach dem 1. Jänner 1985 erteilt wurde, ist sie jedoch auf Grund des behördlich genehmigten Bauplans zu berechnen, es sei denn, daß dies nicht möglich ist oder eine Abweichung vom behördlich genehmigten Bauplan um mehr als 2 vH erwiesen wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12037215","since":"1994-03-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"§ 18","id":"NOR12039911","since":"1997-02-21","amended_by":"BGBl. I Nr. 22/1997"} -->
 
-Erhöhung der Hauptmietzinse
+**Erhöhung der Hauptmietzinse**
 § 18. (1) Finden die Kosten einer vom Vermieter durchzuführenden, unmittelbar heranstehenden größeren Erhaltungsarbeit einschließlich der nach § 3 Abs. 3 Z 1 anrechenbaren Verzinsung und Geldbeschaffungskosten in der Summe der sich in den vorausgegangenen zehn Kalenderjahren ergebenden Mietzinsreserven oder Mietzinsabgänge keine Deckung und übersteigen sie die während des Verteilungszeitraums zu erwartenden Hauptmietzinseinnahmen, so kann zur Deckung des Fehlbetrags eine Erhöhung des Hauptmietzinses begehrt werden. Zur Festsetzung des erforderlichen erhöhten Hauptmietzinses sind maßgebend:
 - 1. die Summe der sich in den vorausgegangenen zehn Kalenderjahren ergebenden Mietzinsreserven oder Mietzinsabgänge einschließlich eines allfälligen Zuschusses, der aus Anlaß der Durchführung der Arbeiten gewährt wird;
 - 2. die angemessenen Kosten der durch einen Kostenvoranschlag umschriebenen unmittelbar heranstehenden Erhaltungsarbeit einschließlich der angemessenen Kosten der Bauverwaltung und Bauüberwachung, soweit diese zusammen 5 vH der Baukosten nicht überschreiten; diese Kosten sind um den Unterschiedsbetrag nach Z 1 zu kürzen oder zu erhöhen (Deckungsfehlbetrag);
@@ -306,7 +306,9 @@ Erhöhung der Hauptmietzinse
 (2) Ist der monatliche Hauptmietzins, den ein Hauptmieter für seinen Mietgegenstand entrichtet, niedriger als der bei der Berechnung der Gesamtsumme nach Abs. 1 Z 6 für den Mietgegenstand ausgewiesene Betrag, so hat das Gericht (die Gemeinde, § 39) dem Vermieter während des festgesetzten Verteilungszeitraums die Anhebung dieses Hauptmietzinses nach Maßgabe des Deckungserfordernisses (Abs. 1 Z 4 und 5) bis zu der im Abs. 1 Z 6 für den Mietgegenstand ausgewiesenen Höhe des Hauptmietzinses zu bewilligen.
 (3) Findet das nach Abs. 1 Z 4 und 5 ermittelte Deckungserfordernis in der nach Abs. 1 Z 6 ermittelten Gesamtsumme nicht oder nicht zur Gänze Deckung, so hat das Gericht (die Gemeinde, § 39) neben der nach Abs. 2 allenfalls zu bewilligenden Anhebung der Hauptmietzinse die Einhebung eines erhöhten Hauptmietzinses während des festgesetzten Verteilungszeitraums in der Weise zu bewilligen, daß der Vermieter von jedem Hauptmieter eines Mietgegenstandes im Haus neben dem für den Mietgegenstand nach Abs. 1 Z 6 ausgewiesenen und allenfalls nach Abs. 2 angehobenen monatlichen Hauptmietzins den auf den Mietgegenstand nach dem Verhältnis der Nutzflächen (§ 17) entfallenden Anteil am nicht gedeckten Teil des Deckungserfordernisses begehren darf.
 (4) Steht fest, daß eine Erhöhung der Hauptmietzinse auch dann erforderlich ist, wenn die von den Hauptmietern gegen die Hauptmietzinsabrechnung der vorausgegangenen zehn Kalenderjahre erhobenen Einwendungen berechtigt sind, und ist zu besorgen, daß durch die Überprüfung dieser Einwendungen der Hauptmieter die Durchführung der Erhaltungsarbeiten verzögert würde, so kann das Gericht (die Gemeinde, § 39) die Überprüfung dieser Einwendungen der Hauptmieter der Entscheidung nach § 19 Abs. 3 vorbehalten und zunächst die Höhe der anrechenbaren Mietzinsreserven oder Mietzinsabgänge nach freier Überzeugung (§ 273 ZPO) festsetzen.
-(5) Der Vermieter kann eine Erhöhung der Hauptmietzinse für eine Wohnung der Ausstattungskategorie D nicht verlangen, wenn für diese Wohnung ein Hauptmietzins vereinbart wurde, der 7,40 S je Quadratmeter der Nutzfläche und Monat übersteigt; dieser Betrag valorisiert sich entsprechend der Regelung des § 16 Abs. 6.
+(5) Der Vermieter kann eine Erhöhung der Hauptmietzinse für eine Wohnung nicht verlangen,
+- 1. wenn es sich um eine Wohnung der Ausstattungskategorie D handelt und für sie ein Hauptmietzins vereinbart wurde, der 7,40 S je Quadratmeter der Nutzfläche und Monat übersteigt; dieser Betrag valorisiert sich entsprechend der Regelung des § 16 Abs. 6;
+- 2. wenn bei Vorliegen eines nach § 29 Abs. 1 Z 3 lit. c oder – sofern die Wohnung in einem Gebäude gelegen ist, das auf Grund einer vor dem 8. Mai 1945 erteilten Baubewilligung neu errichtet wurde – nach § 29 Abs. 1 Z 3 lit. b befristeten Hauptmietvertrags die jeweils vereinbarte Vertragsdauer weniger als vier Jahre beträgt; wird das Mietverhältnis um die höchstmögliche Restlaufzeit nach § 29 Abs. 1 Z 3 lit. c oder wird es nach § 29 Abs. 4a oder 4b verlängert (§ 16 Abs. 7 zweiter Satz), so darf der Vermieter den zuvor erhöhten Hauptmietzins weiterhin verlangen.
 
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR12032551","since":"1986-01-01","amended_by":"BGBl. Nr. 559/1985"} -->
@@ -569,7 +571,7 @@ Verlängerung der Räumungsfrist im Urteil
 § 36. Der Vermieter, der aus Gründen des § 30 Abs. 2 Z 8, 9, 10, 11, 14, 15 oder 16, ebenso der Vermieter, der auf Grund einer Kündigung nach § 30 Abs. 2 Z 13 wegen des Eintritts eines bestimmten Bedarfes einen gerichtlichen Exekutionstitel auf Räumung des Mietgegenstandes erwirkt hat, der den Mietgegenstand aber nach dessen Räumung entweder gar nicht oder anderweitig verwertet, ohne durch eine mittlerweile eingetretene Änderung der Verhältnisse dazu veranlaßt zu sein, hat dem so ausgemieteten Mieter den durch die Ausmietung tatsächlich erlittenen Schaden zu ersetzen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12037223","since":"1994-03-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"§ 37","id":"NOR12039916","since":"1997-02-21","amended_by":"BGBl. I Nr. 22/1997"} -->
 
 **Entscheidungen im Verfahren außer Streitsachen**
 § 37. (1) Über die Anträge in den im folgenden genannten Angelegenheiten entscheidet das für Zivilrechtssachen zuständige Bezirksgericht, in dessen Sprengel das Miethaus gelegen ist:
@@ -589,6 +591,7 @@ Verlängerung der Räumungsfrist im Urteil
 - 13. Angemessenheit des Erhaltungs- und Verbesserungsbeitrags und Rückzahlung sowie Bekanntgabe der Erhaltungs- und Verbesserungsarbeiten (§ 45);
 - 14. Rückzahlungen von verbotenen Leistungen und Entgelten (§ 27).
 (2) Liegen im Falle eines Wohnungstausches (Abs. 1 Z 7, § 13) die Miethäuser in den Sprengeln verschiedener Bezirksgerichte, so ist, sofern der Antrag gemeinsam bei einem der Bezirksgerichte gestellt wird, dieses, sonst das zuerst angerufene der beiden Bezirksgerichte zuständig.
+(2a) Gilt der Verteilungsschlüssel für die Gesamtkosten des Hauses (§ 17 Abs. 1) gemäß § 19 Abs. 1 zweiter Satz WEG 1975 auch für die Miteigentümer der Liegenschaft, so stehen jedem dieser Miteigentümer in den im Abs. 1 Z 9 angeführten Angelegenheiten die im Abs. 3 und 4 genannten Rechte und Pflichten in gleicher Weise wie einem Hauptmieter zu.
 (3) In den im Abs. 1 genannten Verfahren gelten die allgemeinen Bestimmungen über das Verfahren außer Streitsachen mit folgenden Besonderheiten:
 - 1. Die Verfahren werden auf Antrag eingeleitet.
 - 2. Von Verfahren, die von einem oder mehreren Hauptmietern einer Liegenschaft gegen den (die) Vermieter eingeleitet werden, hat das Gericht auch die anderen Hauptmieter der Liegenschaft, deren Interessen durch die Stattgebung des Antrages unmittelbar berührt werden könnten, zu verständigen. Auch diesen Hauptmietern ist Gelegenheit zur Teilnahme am Verfahren zu geben; es genügt, wenn sie zu einem Zeitpunkt, zu dem dies noch zulässig ist, Gelegenheit zu Sachvorbringen haben.
@@ -759,6 +762,28 @@ Vorzugspfandrecht für Erhaltungsarbeiten
 § 49a. (1) Eine vor dem 1. März 1994 geschlossene und nach den damaligen Bestimmungen rechtswirksame Vereinbarung über die Befristung eines Mietvertrages behält ihre Rechtswirksamkeit. Eine nach den damaligen Bestimmungen rechtsunwirksame Befristung bleibt rechtsunwirksam.
 (2) Wird ein vor dem 1. März 1994 geschlossener und nach den damaligen Bestimmungen des § 1 Abs. 2 Z 3 oder des § 29 Abs. 1 Z 3 lit. c rechtswirksam befristeter Mietvertrag nach dem 28. Februar 1994 erneuert, so gilt diese Erneuerung als Abschluß eines neuen Mietvertrages.
 
+## § 49b
+<!-- {"label":"§ 49b","id":"NOR12039918","since":"1997-02-21","amended_by":"BGBl. I Nr. 22/1997"} -->
+
+Übergangsregelung für Befristungen und Abrechnungsbestimmungen
+§ 49b. (1) Die Änderungen der § 16 Abs. 7 bis 8, § 17 Abs. 3, § 20 Abs. 1 Z 2, § 21 Abs. 6, § 29 Abs. 1 Z 3 lit. b und c, Abs. 4 bis Abs. 6, § 34 Abs. 5, § 37 Abs. 1 Z 12 und 12a, Abs. 3 Z 2 und Z 20a durch das Bundesgesetz BGBl. I Nr. 22/1997 treten mit 1. März 1997 in Kraft.
+(2) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 gilt für Aufwendungen, die nach dem 28. Februar 1997 vorgenommen werden.
+(3) § 16 Abs. 7 und 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 gilt für
+- 1. Mietverhältnisse, die nach dem 28. Februar 1997 beginnen, und
+- 2. Verlängerung früherer Mietverhältnisse für einen nach dem 28. Februar 1997 beginnenden Zeitraum.
+(4) § 16 Abs. 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 gilt für Umwandlungen von Mietverhältnissen in ein Mietverhältnis auf unbestimmte Zeit, die für einen nach dem 28. Februar 1997 liegenden Zeitraum vereinbart werden. Bei der Berechnung der Differenz ist für den Zeitraum vor dem 1. März 1997 § 16 Abs. 7 in der damaligen Fassung zugrunde zu legen.
+(5) § 18 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 gilt für
+- 1. Mietverhältnisse, die nach dem 28. Februar 1997 beginnen, und
+- 2. Verlängerung früherer Mietverhältnisse für einen nach dem 28. Februar 1997 beginnenden Zeitraum.
+(6) § 20 Abs. 1 Z 2 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 gilt in Ansehung des gesamten im § 18 Abs. 1 angeführten zehnjährigen Verrechnungszeitraums (einschließlich der vor dem 1. März 1997 liegenden Zeiten) mit der Maßgabe, daß bei Errechnung des im § 20 Abs. 1 Z 2 lit. f angeführten Absetzbetrages alle in den Verrechnungszeitraum vor 1. Jänner 1996 fallenden Einnahmen und Ausgaben zu berücksichtigen sind, und zwar auch dann, wenn in einem Kalenderjahr die Ausgaben die Einnahmen überstiegen haben; in dem Verrechnungszeitraum ab 1. Jänner 1996 ist der Absetzbetrag durch Gegenüberstellung der Einnahmen und Ausgaben jedes Jahres zu berechnen. Bei der Berechnung der Mietzinsreserve für die Kalenderjahre 1996 bis 1998 steht der Absetzbetrag gemäß § 20 Abs. 1 Z 2 lit. f dem Vermieter insoweit nicht zu, als die Ausgaben (§ 20 Abs. 1 Z 2 lit. a bis e) im Saldo der im Verrechnungszeitraum bis 31. Dezember 1995 angefallenen Einnahmen und Ausgaben Deckung finden; Einnahmen und Ausgaben, die vor mehr als zehn Kalenderjahren angefallen sind, sind dabei nicht zu berücksichtigen. Dieser Absatz ist auch auf die am 1. März 1997 noch nicht rechtskräftig abgeschlossenen Verfahren anzuwenden; rechtskräftige Entscheidungen werden jedoch nicht berührt.
+(7) Eine vor dem 1. März 1997 geschlossene und nach den damaligen Bestimmungen rechtswirksame Vereinbarung über die Befristung eines Mietvertrages bleibt rechtswirksam. Eine nach den damaligen Bestimmungen rechtsunwirksame Befristung bleibt rechtsunwirksam.
+(8) Wird ein vor dem 1. März 1997 geschlossener und nach den damaligen Bestimmungen des § 29 Abs. 1 Z 3 lit. b oder c in der Fassung des 3. Wohnrechtsänderungsgesetzes, BGBl. Nr. 800/1993, rechtswirksam befristeter Mietvertrag für einen Zeitraum nach dem 28. Februar 1997 verlängert, so ist § 29 Abs. 1 Z 3 lit. b oder c in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 anzuwenden.
+(9) § 29 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 ist auch auf Mietverhältnisse anzuwenden, die vor dem 1. März 1997 begonnen haben. Endet das Mietverhältnis jedoch bereits vor dem 1. September 1997, so kann der Vermieter diese Verlängerung nur in sinngemäßer Anwendung des § 569 ZPO verhindern.
+(10) § 29 Abs. 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 ist nur auf Mietverhältnisse anzuwenden, die nach dem 28. Februar 1997 begonnen haben oder nach diesem Zeitpunkt schon einmal rechtswirksam verlängert worden sind.
+(11) § 37 Abs. 1 Z 12 und 12a, Abs. 2a sowie Abs. 3 Z 2 erster Satz und Abs. 3 Z 20a in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 sind auf Verfahren anzuwenden, die nach dem 28. Februar 1997 anhängig gemacht worden sind; auf Verfahren, die zu diesem Zeitpunkt anhängig sind, sind die bisherigen Vorschriften anzuwenden.
+(12) § 37 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 22/1997 ist für Abrechnungsperioden anzuwenden, die nach dem 31. Dezember 1997 beginnen.
+(13) Im übrigen ist das Bundesgesetz BGBl. I Nr. 22/1997 ab dem 1. März 1997 auch auf Mietverträge anzuwenden, die vor seinem Inkrafttreten geschlossen worden sind.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12032540","since":"1982-01-01"} -->
 
@@ -835,13 +860,13 @@ Vorzugspfandrecht für Erhaltungsarbeiten
 (4) Insoweit in anderen bundesgesetzlichen Rechtsvorschriften auf eine durch den Abs. 3 aufgehobene Rechtsvorschrift verwiesen wird, tritt an deren Stelle die entsprechende Bestimmung dieses Bundesgesetzes.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12037232","since":"1994-03-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"§ 59","id":"NOR12039919","since":"1997-02-21","amended_by":"BGBl. I Nr. 22/1997"} -->
 
 **IX. Hauptstück**
 **Vollziehung**
 § 59. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. der Bundesminister für Finanzen hinsichtlich des § 39 Abs. 5, des § 57 und des § 58 Abs. 2;
-- 2. der Bundesminister für Inneres hinsichtlich der im § 30 Abs. 2 Z 15 geregelten Bescheide der Bezirksverwaltungsbehörde, der § 27 Abs. 4, § 38, § 39 Abs. 3 und 4 sowie § 40 Abs. 3;
+- 2. der Bundesminister für Inneres hinsichtlich der im § 30 Abs. 2 Z 15 geregelten Bescheide der Bezirksverwaltungsbehörde, der § 27 Abs. 5, § 38, § 39 Abs. 3 und 4 sowie § 40 Abs. 3;
 - 3. der Bundesminister für Justiz gemeinsam mit dem Bundesminister für Inneres hinsichtlich des § 39 Abs. 2;
 - 4. die Landesregierungen hinsichtlich des § 29a und des § 54, wobei der Bundesminister für Bauten und Technik mit der Wahrnehmung der Rechte des Bundes nach Art. 15 Abs. 8 B-VG betraut ist;
 - 5. der Bundesminister für Justiz für alle übrigen Bestimmungen.
