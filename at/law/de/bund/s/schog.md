@@ -167,6 +167,33 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 § 8d. (Anm.: Abs. 1 und 2 treten mit 1.9.1994 gestaffelt in Kraft)
 (3) (Grundsatzbestimmung) Für die öffentlichen allgemeinbildenden Pflichtschulen, die keine Übungsschulen sind, gilt Abs. 1 als Grundsatzbestimmung. Die Festlegung der Standorte ganztägiger Schulformen an öffentlichen allgemeinbildenden Pflichtschulen (mit Ausnahme der Übungsschulen) erfolgt auf Grund der Vorschriften über die Schulerhaltung.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12118417","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+**II. HAUPTSTÜCK.**
+**Besondere Bestimmungen über die Schulorganisation.**
+**TEIL A.**
+**Allgemeinbildende Schulen.**
+**Abschnitt I.**
+**Allgemeinbildende Pflichtschulen.**
+**1. Volksschulen.**
+**a) Unmittelbar anzuwendendes Bundesrecht.**
+**Aufgabe der Volksschule**
+§ 9. (1) Die Volksschule hat in der Vorschulstufe jene Kinder, die in dem betreffenden Kalenderjahr schulpflichtig geworden sind, jedoch noch nicht die Schulreife besitzen, und ebenso jene, deren vorzeitige Aufnahme in die 1. Schulstufe widerrufen wurde, im Hinblick auf die für die 1. Schulstufe erforderliche Schulreife zu fördern.
+(2) Die Volksschule hat in den ersten vier Schulstufen (Grundschule) eine für alle Schüler gemeinsame Elementarbildung unter Berücksichtigung einer sozialen Integration behinderter Kinder zu vermitteln. Für Kinder mit sonderpädagogischem Förderbedarf (§ 8 Abs. 1 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der Fassung BGBl. Nr. 513/1993) sind die Bildungsaufgaben der der Behinderung entsprechenden Sonderschulart zu berücksichtigen.
+(3) Die Volksschule hat in der 5. bis 8. Schulstufe (Oberstufe) die Aufgabe, eine grundlegende Allgemeinbildung zu vermitteln sowie die Schüler je nach Interesse, Neigung, Begabung und Fähigkeit für das Berufsleben und zum Übertritt in mittlere Schulen oder in höhere Schulen zu befähigen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12118418","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+**Lehrplan der Volksschule**
+§ 10. (1) Im Lehrplan (§ 6) der Vorschulstufe sind als verbindliche Übungen vorzusehen: Religion, Sprache und Sprechen, mathematische Früherziehung, Sachbegegnung, Verkehrserziehung, Bildnerisches Gestalten, Singen und Musizieren, Rhythmisch musikalische Erziehung, Spiel, Werkerziehung, Leibesübungen.
+(2) Im Lehrplan (§ 6) der Grundschule sind vorzusehen:
+- a) als Pflichtgegenstände: Religion, Lesen, Schreiben, Deutsch, Sachunterricht, Mathematik, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Leibesübungen;
+- b) als verbindliche Übungen: Verkehrserziehung und in der 3. und 4. Schulstufe (für Schüler, die den zweisprachigen Unterricht an Volksschulen für sprachliche Minderheiten angemeldet sind, als unverbindliche Übung) eine lebende Fremdsprache.
+(3) Im Lehrplan (§ 6) der Oberstufe sind als Pflichtgegenstände vorzusehen: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Hauswirtschaft, Leibesübungen. Die Bildungs- und Lehraufgaben sowie der Lehrstoff haben sich je nach den örtlichen Gegebenheiten am Lehrplan der Hauptschule (§ 16) zu orientieren.
+(4) Für Kinder mit sonderpädagogischem Förderbedarf findet der Lehrplan der Volksschule insoweit Anwendung, als erwartet werden kann, daß ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12118419","since":"1993-07-31","amended_by":"BGBl. Nr. 512/1993"} -->
 
@@ -270,6 +297,13 @@ zu führen.
 **Aufgabe der Sonderschule**
 § 22. Die Sonderschule in ihren verschiedenen Arten hat physisch oder psychisch behinderte Kinder in einer ihrer Behinderungsart entsprechenden Weise zu fördern, ihnen nach Möglichkeit eine den Volksschulen oder Hauptschulen oder Polytechnischen Lehrgängen entsprechende Bildung zu vermitteln und ihre Eingliederung in das Arbeits- und Berufsleben vorzubereiten. Sonderschulen, die unter Bedachtnahme auf den Lehrplan der Hauptschule geführt werden, haben den Schüler je nach Interesse, Neigung, Begabung und Fähigkeit auch zum Übertritt in mittlere oder in höhere Schulen zu befähigen.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12118431","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+Lehrplan der Sonderschule
+§ 23. (1) Die Lehrpläne (§ 6) der einzelnen Arten der Sonderschule sind unter Bedachtnahme auf die Bildungsfähigkeit der Schüler und unter Anwendung der Vorschriften über den Lehrplan der Volksschule oder der Hauptschule oder des Polytechnischen Lehrganges zu erlassen. An Sonderschulen für körperbehinderte Kinder ist der Unterricht in Leibesübungen als verbindliche oder unverbindliche Übung vorzusehen. Zusätzlich sind der Behinderung der Schüler entsprechende Unterrichtsgegenstände sowie therapeutische und funktionelle Übungen vorzusehen.
+(2) Soweit für einzelne Arten der Sonderschule eigene Lehrpläne erlassen werden, ist in diesen vorzusehen, daß Schüler in jenen Unterrichtsgegenständen nach dem Lehrplan der Volksschule, der Hauptschule oder des Polytechnischen Lehrganges unterrichtet werden können, in denen ohne Überforderung die Erreichung des Lehrzieles erwartet werden kann.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12118432","since":"1993-07-31","amended_by":"BGBl. Nr. 512/1993"} -->
 
@@ -318,6 +352,15 @@ Die Vorschriften der §§ 13 und 20 finden unter Bedachtnahme auf die Organisati
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
 (4) Die Zahl der Schüler in einer Vorschulklasse darf 8, in einer Vorschulklasse an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 6 nicht unterschreiten und die Zahl gemäß Abs. 1 nicht übersteigen. In einer Vorschulgruppe darf die Zahl der Schüler 4, in einer Vorschulgruppe an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 3 nicht unterschreiten.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 323/1993)
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12118436","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+**c) Verfassungsbestimmungen**
+**Sonderpädagogische Zentren**
+§ 27a. (1) Sonderpädagogische Zentren sind Sonderschulen, die die Aufgabe haben, durch Bereitstellung und Koordination sonderpädagogischer Maßnahmen in anderen Schularten dazu beizutragen, daß Kinder mit sonderpädagogischem Förderbedarf in bestmöglicher Weise auch in allgemeinen Schulen unterrichtet werden können.
+(2) Der Landesschulrat (Kollegium) hat auf Antrag des Bezirksschulrates bestimmte Sonderschulen als Sonderpädagogische Zentren festzulegen. Sollte in einer Region keine Sonderschule bestehen, kann auch eine andere Schule mit angeschlossener Sonderschulklasse als Sonderpädagogisches Zentrum festgelegt werden. Vor der Festlegung ist das Einvernehmen mit dem Schulerhalter herzustellen.
+(3) Landeslehrer, die an Volksschulen gemäß § 13 Abs. 1 zweiter Satz für Kinder mit sonderpädagogischem Förderbedarf zusätzlich eingesetzt werden, sind durch Sonderpädagogische Zentren zu betreuen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12118437","since":"1989-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
@@ -927,6 +970,33 @@ Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für S
 § 94. (1) Die Bildungsanstalten für Kindergartenpädagogik haben die Aufgabe, den Schülern jene Berufsgesinnung sowie jenes Berufswissen und Berufskönnen zu vermitteln, die für die Erfüllung der Erziehungs- und Bildungsaufgaben in den Kindergärten erforderlich sind, und sie zugleich zur Hochschulreife zu führen.
 (2) An den Bildungsanstalten für Kindergartenpädagogik können Schüler auch zu Erziehern an Horten ausgebildet werden.
 
+## § 95
+<!-- {"label":"§ 95","id":"NOR12118506","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+**Aufbau der Bildungsanstalten für Kindergartenpädagogik**
+§ 95. (1) Die Bildungsanstalten für Kindergartenpädagogik schließen an die 8. Schulstufe an und umfassen fünf Schulstufen (9. bis 13. Schulstufe), wobei jeder Schulstufe eine Klasse zu entsprechen hat.
+(2) Jeder Bildungsanstalt für Kindergartenpädagogik ist ein Übungskindergarten, allenfalls auch ein Übungshort einzugliedern. Darüber hinaus sind geeignete Kindergärten, allenfalls auch Horte, als Besuchskindergärten bzw. Besuchshorte vorzusehen.
+(3) An Bildungsanstalten für Kindergartenpädagogik können nach Bedarf Lehrgänge für Sonderkindergartenpädagogik eingerichtet werden. Diese Lehrgänge können auch als Schulen für Berufstätige unter allfälliger entsprechender Verlängerung der Ausbildungsdauer geführt werden.
+(3a) An Bildungsanstalten für Kindergartenpädagogik können nach Bedarf Kollegs eingerichtet werden, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen zum beruflichen Bildungsziel der Bildungsanstalt für Kindergartenpädagogik gemäß § 94 Abs. 1 zu führen. Die Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden.
+(4) Die Bildungsanstalten für Kindergartenpädagogik sind höhere Schulen.
+
+## § 97
+<!-- {"label":"§ 97","id":"NOR12118508","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+Aufnahmsvoraussetzungen
+§ 97. (1) Die Aufnahme in eine Bildungsanstalt für Kindergartenpädagogik setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
+(2) Die Aufnahme in Lehrgänge für Sonderkindergartenpädagogik (§ 95 Abs. 3) setzt die erfolgreiche Ablegung der Befähigungsprüfung für Kindergärten voraus.
+(3) Die Aufnahme in ein Kolleg (§ 95 Abs. 3a) setzt die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule anderer Art und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
+
+## § 98
+<!-- {"label":"§ 98","id":"NOR12118509","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+**Reife- und Befähigungsprüfung**
+§ 98. (1) Die Ausbildung an der Bildungsanstalt für Kindergartenpädagogik schließt mit der Reifeprüfung, die zugleich Befähigungsprüfung für Kindergärten, im Falle des § 94 Abs. 2 Befähigungsprüfung für Kindergärten und Horte ist, ab.
+(1a) Die Kollegs (§ 95 Abs. 3a) schließen mit einer Reife- und Befähigungsprüfung ab, die auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind. Wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, kann der Ausbildungsgang statt durch eine Reife- und Befähigungsprüfung durch eine Befähigungsprüfung abgeschlossen werden, deren Inhalt auf den berufsbildenden Ausbildungsbereich des Kollegs zu beschränken ist.
+(2) Die Lehrgänge zur Ausbildung in Sonderkindergartenpädagogik (§ 95 Abs. 3) schließen mit der Befähigungsprüfung für Sonderkindergärten und Frühförderung ab.
+(3) Die erfolgreiche Ablegung der Reifeprüfung berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12118510","since":"1985-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
 
@@ -935,12 +1005,67 @@ Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für S
 (2) Für jede Bildungsanstalt für Kindergartenpädagogik sind ein Leiter, ein Abteilungsvorstand für den Übungskindergarten und den Übungshort und die erforderlichen weiteren Lehrer, für einen eingegliederten Übungskindergarten die erforderlichen Übungskindergärtner und für einen allenfalls eingegliederten Übungshort die erforderlichen Übungshorterzieher zu bestellen.
 (3) Die Bestimmungen der §§ 42 Abs. 3 und 123 Abs. 2 finden Anwendung.
 
+## § 100
+<!-- {"label":"§ 100","id":"NOR12118511","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+**Klassenschülerzahl**
+§100. Die Klassenschülerzahl an einer Bildungsanstalt für Kindergartenpädagogik darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden.
+
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12118512","since":"1985-09-01"} -->
 
 **§ 101. Bundes-Bildungsanstalten für Kindergartenpädagogik.**
 (1) Die öffentlichen Bildungsanstalten für Kindergartenpädagogik sind als „Bundes-Bildungsanstalten für Kindergartenpädagogik“ zu bezeichnen.
 (2) Die Festlegung eines Kindergartens oder Hortes als Besuchskindergarten bzw. Besuchshort für eine Bundes-Bildungsanstalt für Kindergartenpädagogik hat durch Vereinbarung des Bundes mit dem Erhalter des als Besuchskindergarten bzw. Besuchshort vorgesehenen Kindergartens bzw. Hortes zu erfolgen, sofern dieser Kindergarten bzw. Hort nicht vom Bund erhalten wird.
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR12118513","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+**Abschnitt II.**
+**Bildungsanstalten für Sozialpädagogik.**
+**Aufgabe der Bildungsanstalten für Sozialpädagogik**
+§ 102. Die Bildungsanstalten für Sozialpädagogik haben die Aufgabe, die Schüler zu Erziehern heranzubilden, die nach Berufsgesinnung, Berufswissen und Berufskönnen geeignet sind, die Erziehungsaufgaben in Horten, Heimen und Tagesheimstätten für Kinder und Jugendliche sowie in der außerschulischen Jugendarbeit zu erfüllen, und sie zugleich zur Hochschulreife zu führen.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR12118514","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+Aufbau der Bildungsanstalten für Sozialpädagogik
+§ 103. (1) Die Bildungsanstalten für Sozialpädagogik schließen an die 8. Schulstufe an und umfassen fünf Schulstufen (9. bis 13. Schulstufe), wobei jeder Schulstufe eine Klasse zu entsprechen hat.
+(2) Für jede Bildungsanstalt für Sozialpädagogik sind geeignete Einrichtungen zum Zwecke der praktischen Einführung in die Berufstätigkeit vorzusehen.
+(3) An Bildungsanstalten für Sozialpädagogik können nach Bedarf Kollegs eingerichtet werden, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen zu Erziehern auszubilden. Ferner können nach Bedarf Lehrgänge zur Ausbildung von Erziehern zu Sondererziehern, zu Facherziehern oder zu Heimleitern eingerichtet werden. Die Kollegs und Lehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden.
+(4) Bildungsanstalten für Sozialpädagogik, welche außer den im § 102 angeführten Aufgaben auch Aufgaben einer Tatsachenforschung auf dem Gebiete der Erziehung in Schülerheimen, Horten und Tagesheimstätten sowie in der außerschulischen Jugendarbeit übernehmen sowie Lehrgänge zur Fortbildung von Erziehern durchführen, sind als „Institut für Sozialpädagogik'' zu bezeichnen.
+(5) Die Bildungsanstalten für Sozialpädagogik sind höhere Schulen.
+
+## § 105
+<!-- {"label":"§ 105","id":"NOR12118516","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+Aufnahmsvoraussetzungen
+§ 105. (1) Die Aufnahme in eine Bildungsanstalt für Sozialpädagogik setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
+(2) Die Aufnahme in ein Kolleg (§ 103 Abs. 3) setzt die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule anderer Art und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
+(3) Die Aufnahme in Lehrgänge (§ 103 Abs. 3) setzt die erfolgreiche Ablegung der Befähigungsprüfung für Erzieher voraus.
+
+## § 106
+<!-- {"label":"§ 106","id":"NOR12118517","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+Reife- und Befähigungsprüfung
+§ 106. (1) Die Ausbildung an der Bildungsanstalt für Sozialpädagogik schließt mit der Reifeprüfung, die zugleich Befähigungsprüfung für Erzieher ist, ab.
+(2) Die Kollegs (§ 103 Abs. 3) schließen mit einer Reife- und Befähigungsprüfung ab, die auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind. Wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, kann der Ausbildungsgang statt durch eine Reife- und Befähigungsprüfung durch eine Befähigungsprüfung abgeschlossen werden, deren Inhalt auf den berufsbildenden Ausbildungsbereich des Kollegs zu beschränken ist.
+(3) Die Lehrgänge (§ 103 Abs. 3) schließen mit der Befähigungsprüfung für Sondererzieher, Facherzieher bzw. Heimleiter ab.
+(4) Die erfolgreiche Ablegung der Reifeprüfung berechtigt zum Besuch der Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+
+## § 107
+<!-- {"label":"§ 107","id":"NOR12118518","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+§ 107. Lehrer.
+(1) Der Unterricht in den Klassen der Bildungsanstalten für Sozialpädagogik ist durch Fachlehrer zu erteilen.
+(2) Für jede Bildungsanstalt für Sozialpädagogik sind ein Leiter und die erforderlichen weiteren Lehrer und Erzieher zu bestellen. An Bildungsanstalten für Sozialpädagogik, denen ein Übungsschülerheim oder ein Übungshort eingegliedert ist, ist ein Abteilungsvorstand zu bestellen, dem im Falle eines angeschlossenen Schülerheimes für Schüler der Bildungsanstalt auch die Unterstützung des Schulleiters in den Angelegenheiten dieses Schülerheimes obliegt.
+(3) Die Bestimmungen der §§ 42 Abs. 3 und 123 Abs. 2 finden Anwendung.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR12118519","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+**Klassenschülerzahl**
+§108. Die Klassenschülerzahl an einer Bildungsanstalt für Sozialpädagogik darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12118521","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
@@ -1109,6 +1234,16 @@ Der Amtsdirektor des Landesschulrates, der (die) für die Volks-, Haupt- und Son
 (6) Der Amtsführende Präsident des Landesschulrates ist berechtigt, an den Sitzungen des Kuratoriums, in denen der Landeshauptmann als Präsident des Landesschulrates den Vorsitz führt, mit beratender Stimme teilzunehmen.
 (7) Die näheren Bestimmungen über die Entsendung der Mitglieder, die Beratung, die Beschlußfassung, das Zusammentreten und die Geschäftsbehandlung der Kuratorien der Pädagogischen Akademien des Bundes sind vom Bundesministerium für Unterricht durch eine Verordnung über die Geschäftsordnung der Kuratorien der Pädagogischen Akademien des Bundes festzusetzen.
 
+## § 125
+<!-- {"label":"§ 125","id":"NOR12118536","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+**Abschnitt V**
+**Pädagogische Institute**
+**Aufgabe der Pädagogischen Institute**
+§ 125. (1) Die Pädagogischen Institute dienen der Fortbildung von Lehrern an in diesem Bundesgesetz geregelten Schulen, wobei auch die Vorbereitung und Prüfung für zusätzliche Befähigungen erfolgen kann. Ferner können an Pädagogischen Instituten Personen, die die Ausbildung an einer Bildungsanstalt für Kindergartenpädagogik oder Bildungsanstalt für Sozialpädagogik erfolgreich abgeschlossen haben, fortgebildet werden. Sie haben der pädagogischen Tatsachenforschung zu dienen.
+(2) An den Pädagogischen Instituten können Lehrgänge, Kurse sowie einzelne Lehrveranstaltungen, die zur Erfüllung besonderer Unterrichtszwecke dienen, abgehalten werden. Solche Lehrgänge, Kurse sowie einzelne Lehrveranstaltungen können auch außerhalb des Standortes des Pädagogischen Institutes und auch während der nach Maßgabe des Schulzeitgesetzes vorlesungsfreien Zeit veranstaltet werden.
+(3) Die Pädagogischen Institute sind Akademien (§ 3 Abs. 2 lit. b sublit. dd).
+
 ## § 126a
 <!-- {"label":"§ 126a","id":"NOR12118538","since":"1983-09-01"} -->
 
@@ -1220,6 +1355,14 @@ Verordnungen auf Grund der in Z 2 bis 4 genannten Bestimmungen können bereits v
 § 131b. (1) An Hauptschulen sind Formen der Differenzierung im Hinblick auf die Leistungsfähigkeit der Schüler zu erproben, die gegenüber der Leistungsdifferenzierung an den Hauptschulen gemäß den §§ 16 ff. in flexiblerer Form gestaltet werden.
 (2) Durch Schulversuche gemäß Abs. 1 darf kein zusätzlicher finanzieller Aufwand gegenüber der Hauptschule im Regelschulwesen entstehen.
 (3) Für die Durchführung dieser Schulversuche, auch wenn sie die innere Ordnung der betreffenden Hauptschulen betreffen, gilt § 7 mit der Maßgabe, daß derartige Schulversuche 10% der Anzahl der Klassen an öffentlichen Hauptschulen im jeweiligen Bundesland nicht übersteigen dürfen; gleiches gilt sinngemäß für private Hauptschulen mit Öffentlichkeitsrecht.
+
+## § 131c
+<!-- {"label":"§ 131c","id":"NOR12118546","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+
+**Schulversuche zum Schuleingangsbereich**
+§ 131c. (1) Durch die Einbindung der Vorschulstufe in die Grundstufe I sind während der Schuljahre 1993/94 bis 1997/98 in Schulversuchen bei der Klassenbildung flexible Formen für eine bedarfsgerechte, regional abgestimmte schulische Versorgung im Schuleingangsbereich zur individuelleren Förderung der Kinder zu erproben.
+(2) Durch Schulversuche gemäß Abs. 1 darf kein zusätzlicher finanzieller Aufwand gegenüber der Führung dieses Bereiches im Regelschulwesen entstehen.
+(3) Für die Durchführung dieser Schulversuche, auch wenn sie die innere Ordnung der betreffenden Volksschulen betreffen, gilt § 7 mit der Maßgabe, daß im Abs. 7 an die Stelle der Prozentzahl „5 vH“ die Prozentzahl „20 vH“ tritt.
 
 ## § 131d
 <!-- {"label":"§ 131d","id":"NOR12118547","since":"1991-09-01","amended_by":"BGBl. Nr. 408/1991"} -->
