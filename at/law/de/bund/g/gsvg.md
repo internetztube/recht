@@ -227,6 +227,17 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 (2) Das Recht auf Einforderung festgestellter Beitragsschulden verjährt binnen zwei Jahren nach Verständigung des Zahlungspflichtigen vom Ergebnis der Feststellung. Die Verjährung wird durch jede zum Zwecke der Hereinbringung getroffene Maßnahme, wie zum Beispiel durch Zustellung einer an den Zahlungspflichtigen gerichteten Zahlungsaufforderung (Mahnung), unterbrochen; sie wird durch Bewilligung einer Zahlungserleichterung gehemmt. Bezüglich der Unterbrechung oder Hemmung der Verjährung im Falle des Konkurses oder Ausgleiches des Beitragsschuldners gelten die einschlägigen Vorschriften der Konkursordnung und der Ausgleichsordnung.
 (3) Sind fällige Beiträge durch eine grundbücherliche Eintragung gesichert, so kann innerhalb von 30 Jahren nach erfolgter Eintragung gegen die Geltendmachung des dadurch erworbenen Pfandrechtes die seither eingetretene Verjährung des Rechtes auf Einforderung der Beiträge nicht geltend gemacht werden.
 
+## § 41
+<!-- {"label":"§ 41","id":"NOR12098516","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Rückforderung ungebührlich entrichteter Beiträge**
+§ 41. (1) Zu Ungebühr entrichtete Beiträge können, soweit im folgenden nichts anderes bestimmt wird, zurückgefordert werden. Das Recht auf Rückforderung verjährt nach Ablauf von fünf Jahren nach deren Zahlung. Der Lauf der Verjährung des Rückforderungsrechtes wird durch Einleitung eines Verwaltungsverfahrens zur Herbeiführung einer Entscheidung, aus der sich die Ungebührlichkeit der Beitragsentrichtung ergibt, bis zu einem Anerkenntnis durch den Versicherungsträger bzw. bis zum Eintritt der Rechtskraft der Entscheidung im Verwaltungsverfahren unterbrochen.
+(2) Die Rückforderung von Beiträgen, durch welche eine Formalversicherung begründet wurde, sowie von Beiträgen zu einer Versicherung, aus welcher innerhalb des Zeitraumes, für den Beiträge ungebührlich entrichtet worden sind, eine Leistung erbracht wurde, ist für den gesamten Zeitraum ausgeschlossen. Desgleichen ist die Rückforderung ausgeschlossen, wenn nach dem Zeitraum, für den Beiträge ungebührlich entrichtet worden sind, eine Leistung zuerkannt worden ist und die Beiträge auf den Bestand oder das Ausmaß des Leistungsanspruches von Einfluß waren, es sei denn, der zur Leistungserbringung zuständige Versicherungsträger hatte die Möglichkeit, im Wege einer Wiederaufnahme des Verfahrens (§ 69 des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172) neuerlich über den Leistungsanspruch zu entscheiden und konnte die zu Unrecht geleisteten Beträge mit Erfolg zur Gänze zurückfordern.
+(3) Wenn statt des Versicherungsträgers, an den die Beiträge zu Ungebühr entrichtet worden sind, ein anderer Versicherungsträger zur Leistungserbringung zuständig war und dem ersteren Versicherungsträger gegenüber dem letzteren ein Ersatzanspruch für zu Unrecht erbrachte Leistungen gemäß § 182 zusteht, hat der unzuständige Versicherungsträger die ungebührlich entrichteten Beiträge ohne Rücksicht auf die Verjährungsfrist (Abs. 1) für den gesamten Zeitraum, für den an den zuständigen Versicherungsträger nachträglich Beiträge zu entrichten sind, an den zuständigen Versicherungsträger zu überweisen. Dem unzuständigen Versicherungsträger hat jedoch jener Betrag zu verbleiben, der zur Deckung seiner Aufwendungen unter Berücksichtigung des Ersatzanspruches nach § 182 erforderlich ist. Der überwiesene Betrag ist auf die dem zuständigen Versicherungsträger geschuldeten Beiträge anzurechnen. Der zuständige Versicherungsträger hat einen hiedurch allenfalls entstehenden Überschuß an Beiträgen dem Beitragsschuldner gutzuschreiben bzw., falls dies nicht möglich ist, zu erstatten.
+(4) Abs. 2 gilt nicht für Beiträge, die zwar nicht zur Gänze ungebührlich, jedoch von einer zu hohen Beitragsgrundlage oder unter Anwendung eines zu hohen Beitragssatzes entrichtet worden sind, sofern innerhalb des in Betracht kommenden Zeitraumes nur solche Leistungen erbracht wurden, die auch dann, wenn die Beiträge in richtiger Höhe entrichtet worden wären, im gleichen Ausmaß gebührt hätten.
+(5) Wird die Rückforderung ungebührlich entrichteter Beiträge geltend gemacht, so hat der zur Entscheidung zuständige Versicherungsträger vorerst bei den Versicherungsträgern, denen nach § 411 des Allgemeinen Sozialversicherungsgesetzes Parteistellung im Verfahren vor den Verwaltungsbehörden zukommt, sowie bei der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice anzufragen, ob gemäß Abs. 2 im Hinblick auf erbrachte oder zu erbringende Leistungen aus der Unfall-, Pensions- oder Arbeitslosenversicherung ein Einwand gegen die Rückerstattung der ungebührlich entrichteten Unfall-, Pensions- oder Arbeitslosenversicherungsbeiträge besteht.
+(6) Die Rückforderung ungebührlich entrichteter Beiträge steht dem Versicherten zu.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12098517","since":"1981-01-01","amended_by":"BGBl. Nr. 589/1981"} -->
 
@@ -688,6 +699,19 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (6) Die Satzung kann die im Abs. 4 vorgesehene Höchstdauer auf 52 Wochen verlängern.
 (7) Das tägliche Krankengeld wird durch die Satzung festgesetzt und darf 80 v. H. der Beitragsgrundlage (§ 25 bzw. § 27 Abs. 6), geteilt durch 30, nicht überschreiten.
 
+## § 107
+<!-- {"label":"§ 107","id":"NOR12098589","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Ruhen des Anspruches auf Krankengeld**
+§ 107. (1) Der Anspruch auf Krankengeld ruht:
+- 1. solange die Arbeitsunfähigkeit dem Versicherungsträger nicht gemeldet ist;
+- 2. solange der Versicherte auf Rechnung eines Versicherungsträgers Anstaltspflege erhält oder auf Rechnung eines Versicherungsträgers bzw. eines Bundesamtes für Soziales und Behindertenwesen in einem Genesungs-, Erholungs- oder Kurheim oder einer Sonderkrankenanstalt untergebracht ist oder Anspruch auf Ersatz der Pflegegebühren einem Versicherungsträger gegenüber hat, für die Dauer dieses Aufenthaltes.
+(2) Das Ruhen gemäß Abs. 1 Z. 1 tritt nicht ein, wenn die Arbeitsunfähigkeit innerhalb einer Woche nach Beginn gemeldet wird. In Fällen, in denen die persönlichen Verhältnisse des Versicherten oder das Vorliegen besonderer Gründe für die nicht rechtzeitige Meldung der Arbeitsunfähigkeit es gerechtfertigt erscheinen lassen, kann die Satzung das Krankengeld bei nicht rechtzeitiger Meldung auch für die zurückliegende Zeit, für längstens vier Wochen vor der Meldung, vorsehen.
+(3) Durch die Satzung kann ferner bestimmt werden, daß das Krankengeld auf Dauer oder für eine bestimmte Zeit zur Gänze oder teilweise ruht, wenn der Versicherte
+- 1. einer Ladung zum Chef(Vertrauens)arzt ohne wichtigen Grund nicht Folge leistet oder
+- 2. wiederholt Bestimmungen der Krankenordnung oder Anordnungen des behandelnden Arztes verletzt hat,
+in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
+
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12098590","since":"1979-01-01"} -->
 
@@ -898,6 +922,34 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 - 1. die berufliche Ausbildung zur Wiedergewinnung oder Erhöhung der Erwerbsfähigkeit und, insoweit der Behinderte in der Ausübung seines Berufes oder eines Berufes, der ihm zugemutet werden kann, wesentlich beeinträchtigt ist, die Ausbildung für einen neuen Beruf. Die berufliche Ausbildung wird so lange gewährt, als durch sie die Erreichung des angestrebten Zieles (§ 157 Abs. 3) zu erwarten ist;
 - 2. die Gewährung von Darlehen und/oder sonstigen Hilfsmaßnahmen zur Ermöglichung der Fortsetzung der Erwerbstätigkeit;
 - 3. die Hilfe zur Erlangung einer Arbeitsstelle oder einer anderen Erwerbsmöglichkeit.
+
+## § 162
+<!-- {"label":"§ 162","id":"NOR12098659","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Soziale Maßnahmen**
+§ 162. (1) Die sozialen Maßnahmen der Rehabilitation umfassen solche Leistungen, die über die medizinischen und beruflichen Maßnahmen der Rehabilitation hinaus geeignet sind, zur Erreichung des im § 157 Abs. 3 angestrebten Zieles beizutragen.
+(2) Als Maßnahmen im Sinne des Abs. 1 kann der Versicherungsträger unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Behinderten insbesondere gewähren:
+- 1. einem Behinderten ein Darlehen zur Adaptierung der von ihm bewohnten oder zu bewohnenden Räumlichkeiten, durch die ihm deren Benutzung erleichtert oder ermöglicht wird;
+- 2. einem Behinderten, dem auf Grund seiner Behinderung die Benutzung eines öffentlichen Verkehrsmittels nicht zumutbar ist,
+  - a) einen Zuschuß zu den Kosten für die Erlangung der Lenkerbefugnis,
+  - b) ein Darlehen zum Ankauf bzw. zur Adaptierung eines Personenkraftwagens.
+(3) Als Maßnahme im Sinne des Abs. 1 kann der Versicherungsträger auch den Versehrtensport, wenn er in Gruppen und unter ärztlicher Betreuung ausgeübt wird, durch die Gewährung von Zuschüssen an die in Frage kommenden Einrichtungen gegen Nachweis der widmungsgemäßen Verwendung fördern.
+(4) Als Maßnahme im Sinne des Abs. 1 kann der Versicherungsträger überdies durch die Gewährung von Zuschüssen an die in Betracht kommenden Einrichtungen einer Gemeinde, einer Gebietskörperschaft, einer Landesgeschäftsstelle des Arbeitsmarktservice, eines Bundesamtes für Soziales und Behindertenwesen, eines Sozialversicherungsträgers sowie einer gesetzlichen beruflichen Vertretung der Dienstgeber und Dienstnehmer die Beschäftigung des Behinderten in einer geschützten Werkstätte bzw. in einer Einrichtung der Beschäftigungstherapie fördern.
+(5) Mittel der Pensionsversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die die Förderung der wirtschaftlichen, sozialen und kulturellen Interessen von Sozialversicherten zum Ziele haben, mit der Maßgabe verwendet werden, daß der Versicherungsträger für diese Zwecke in jedem Geschäftsjahr bis zu 0,005 vT der Erträge an Versicherungsbeiträgen aufwenden kann.
+
+## § 166
+<!-- {"label":"§ 166","id":"NOR12098663","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Übertragung der Durchführung von Maßnahmen der Rehabilitation**
+§ 166. (1) Der Versicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation bei einem Versicherten, der nicht bei ihm in der Krankenversicherung versichert ist, dem Träger der Krankenversicherung übertragen, bei dem der Versicherte in der Krankenversicherung versichert ist. Er hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten zu ersetzen.
+(2) Der Versicherungsträger kann die Durchführung von beruflichen Maßnahmen der Rehabilitation einer geeigneten Einrichtung der gesetzlichen beruflichen Vertretung der nach diesem Bundesgesetz Versicherten bzw. dem Arbeitsmarktservice übertragen. Er hat diesen die ausgewiesenen tatsächlichen Kosten zu ersetzen. Er kann mit ihnen zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschbeträge vereinbaren.
+(3) Die beteiligten Versicherungsträger bzw. die Sozialversicherungsanstalt der gewerblichen Wirtschaft und die im Abs. 2 genannten Einrichtungen können zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen bzw. beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschbeträge vereinbaren.
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR12098665","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Vereinbarung zur Durchführung der Rehabilitation**
+§ 168. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR12098667","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
