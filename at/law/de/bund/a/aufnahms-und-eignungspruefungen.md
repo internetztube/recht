@@ -12,6 +12,21 @@ language_status: "official"
 
 # Aufnahms- und Eignungsprüfungen
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12119889","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+
+Zweck der Aufnahms- und Eignungsprüfung
+§ 2. Die Aufnahms- und Eignungsprüfung (das standardisierte Untersuchungsverfahren) dient der Feststellung, ob der Aufnahmsbewerber die Eignung für die betreffende Schule (§ 1 Abs. 1) aufweist. Die geistige Eignung ist nach den §§ 4 bis 13, 15 bis 18, 21 bis 28, 30 bis 38 und 41 bis 43, die körperliche - soweit sie auf Grund der Bestimmungen des Schulorganisationsgesetzes oder des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, im Rahmen der Aufnahms- und Eignungsprüfung (des standardisierten Untersuchungsverfahrens) festzustellen ist - nach § 20 festzustellen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12119890","since":"1978-04-14"} -->
+
+**Standardisierte Untersuchungsverfahren an Stelle der Aufnahms-**
+**und Eignungsprüfung**
+§ 3. (1) Zur Feststellung der Eignung des Schülers für die berufsbildenden mittleren Schulen, ausgenommen die Forstfachschule, und die berufsbildenden höheren Schulen sind an diesen Schulen an Stelle der Aufnahmsprüfung nach wissenschaftlichen Grundsätzen erstellte und erprobte, vom Bundesminister für Unterricht und Kunst zur Verfügung gestellte Untersuchungsverfahren (standardisierte Untersuchungsverfahren) durchzuführen.
+(2) An den kunstgewerblichen Fachschulen und an den Höheren Lehranstalten für Reproduktions- und Drucktechnik ist zusätzlich zu den standardisierten Untersuchungsverfahren eine Prüfung durchzuführen. Diese Prüfung dient der Feststellung, ob der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer Hinsicht entspricht.
+(3) (Anm.: aufgehoben durch BGBl. Nr. 170/1978)
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12119896","since":"1975-06-05"} -->
 
@@ -171,11 +186,68 @@ Beurteilung der Leistungen bei der Aufnahmsprüfung
 § 29. (1) Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer und die Gesamtbeurteilung ein Zeugnis auszustellen.
 (2) Das Zeugnisformular für das Zeugnis über die Aufnahmsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 3 zu gestalten.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR12119920","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+
+**Auswahl der Aufgabenstellungen**
+§ 32. Auf die Auswahl der Aufgabenstellungen findet § 8 Anwendung.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12119921","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+
+**Durchführung der schriftlichen Prüfung**
+§ 33. Auf die Durchführung der schriftlichen Prüfung findet § 9 Abs. 1 bis 9 Anwendung.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12119922","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+
+**Durchführung der mündlichen Prüfung**
+§ 34. (1) Dem Prüfungskandidaten sind im Rahmen der mündlichen Prüfung in jedem Prüfungsgebiet zwei voneinander unabhängige Aufgaben vorzulegen.
+(2) Ergibt sich aus der Lösung der Aufgaben keine sichere Beurteilungsgrundlage, so hat der Prüfer eine weitere Aufgabe zu stellen.
+(3) Im übrigen findet § 25 Anwendung.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12119924","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+
+**Dauer der Aufnahmsprüfung**
+§ 36. Hinsichtlich der Dauer der Aufnahmsprüfung findet § 26 Anwendung.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12119925","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+
+**Beurteilung der Leistungen bei der Aufnahmsprüfung**
+§ 37. (1) Die Leistungen des Prüfungskandidaten bei der Aufnahmsprüfung sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im übrigen finden die Bestimmungen des § 11 Abs. 2 und 5 bis 7, des § 14, des § 15 Abs. 1 lit. a und b und Abs. 2 bis 4, des § 16 Abs. 1 Z 1, 2, 4 und Abs. 2 der Verordnung, BGBl. Nr. 371/1974, über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen Anwendung.
+(2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
+(3) Zur Festsetzung der Gesamtbeurteilung sind die überprüften schriftlichen Prüfungsarbeiten und die den Prüfungskandidaten im Rahmen der mündlichen Prüfung gestellten Aufgaben allen Prüfern und dem Schulleiter zu Beginn der gemäß Abs. 2 abzuhaltenden Konferenz zugänglich zu machen.
+(4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekanntzugeben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Hat er die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme schriftlich bekanntzugeben.
+(5) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Vorsitzenden und von allen Prüfern zu unterfertigen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12119926","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+
+**Verhinderung und Rücktritt des Prüfungskandidaten**
+§ 38. Auf die Verhinderung des Prüfungskandidaten an der Ablegung der Aufnahmsprüfung und den Rücktritt des Prüfungskandidaten von der Aufnahmsprüfung findet § 13 Anwendung.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12119927","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
+
+**Zeugnis**
+§ 39. (1) Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer und die Gesamtbeurteilung ein Zeugnis auszustellen.
+(2) Das Zeugnisformular für das Zeugnis über die Aufnahmsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 3 zu gestalten.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12119944","since":"1975-06-05"} -->
 
 **Anlage 1**
 /Dokumente/Bundesnormen/NOR12119944/image001.png
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12119945","since":"1978-04-14"} -->
+
+Anlage 2
+------------
+(Anm.: Anlage (Zeugnis) nicht darstellbar, es wird daher auf die
+gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12119946","since":"1975-06-05"} -->
