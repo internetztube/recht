@@ -134,6 +134,18 @@ language_status: "official"
 (2) Besteht die Notwendigkeit der Krankenbehandlung für eine Erkrankung, die vor dem Ende der Versicherung eingetreten ist, über diesen Zeitpunkt hinaus, so wird für diese Erkrankung, solange es sich um ein und denselben Versicherungsfall handelt, die Krankenbehandlung ohne zeitliche Begrenzung gewährt.
 (3) Wird im Falle des Abs. 2 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit der Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung versicherungszuständig, so geht die Zuständigkeit zur Erbringung von Leistungen aus dem betreffenden Versicherungsfall auf den versicherungszuständig gewordenen Träger der Krankenversicherung mit der Maßgabe über, daß dieser die Leistungen nach den für ihn geltenden Vorschriften weiterzugewähren hat.
 
+## § 108
+<!-- {"label":"§ 108","id":"NOR40006142","since":"1981-01-01","amended_by":"BGBl. Nr. 587/1980"} -->
+
+**Erwerbung von Versicherungszeiten bei Gewährung von strafrechtlichen Entschädigungen**
+§ 108. Zeiten einer Anhaltung, in Ansehung derer ein österreichisches Gericht rechtskräftig einen Entschädigungsanspruch für strafgerichtliche Anhaltung oder Verurteilung zuerkannt hat, und die nicht schon auf Grund anderer Bestimmungen als Versicherungszeiten erworben wurden, gelten, sofern der Versicherte vor der Anhaltung Beitragszeiten oder Ersatzzeiten in der Pensionsversicherung nach diesem Bundesgesetz erworben hat, als Versicherungszeiten. Hiebei gelten die vor dem 1. Jänner 1957 gelegenen Anhaltungszeiten als Ersatzzeiten und die nach diesem Zeitpunkt gelegenen Anhaltungszeiten als Beitragszeiten der Pflichtversicherung. Die auf diese Beitragszeiten entfallenden Beiträge hat der Bund an den Versicherungsträger nach den jeweils in Geltung gestandenen Vorschriften nachzuentrichten; hiebei ist die Beitragsgrundlage unter Zugrundelegung des letzten vor der Anhaltung in Betracht kommenden Versicherungswertes im Sinne des § 23 zu ermitteln. Kann ein Versicherungswert nicht ermittelt werden, weil von den Finanzbehörden für den land(forst)wirtschaftlichen Betrieb ein Einheitswert des land(forst)wirtschaftlichen Vermögens gemäß den §§ 29 bis 50 des Bewertungsgesetzes nicht festgestellt wird, ist die Beitragsgrundlage in entsprechender Anwendung des § 23 Abs. 4 zu ermitteln. Für das Ausmaß der Beiträge gilt der nach der zeitlichen Lagerung der Zeiten jeweils in Betracht kommende Beitragssatz.
+
+## § 108b
+<!-- {"label":"§ 108b","id":"NOR40006144","since":"1981-01-01","amended_by":"BGBl. Nr. 587/1980"} -->
+
+**Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
+§ 108b. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 108a bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
+
 ## § 128
 <!-- {"label":"§ 128","id":"NOR40006176","since":"1979-01-01"} -->
 
@@ -353,6 +365,15 @@ nachzuentrichten sind, sind in den Fällen der lit. a die jeweils nach den Besti
 **Verwaltungskörper**
 § 233. Die am 31. Dezember 1978 im Amt befindlichen Verwaltungskörper haben die Geschäfte so lange weiterzuführen, bis die neuen Verwaltungskörper zusammentreten. Die Zeit der Weiterführung der Geschäfte durch die alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer der neuen Verwaltungskörper.
 
+## § 234
+<!-- {"label":"§ 234","id":"NOR40006347","since":"1981-01-01","amended_by":"BGBl. Nr. 587/1980"} -->
+
+**Gesonderte Rücklage**
+§ 234. Der Versicherungsträger hat abweichend von den Bestimmungen des § 204 Abs. 3 im Geschäftsjahr 1981
+- a) 1 v. H. der Erträge an Versicherungsbeiträgen in der Krankenversicherung einschließlich des Bundesbeitrages zur Krankenversicherung an die Pensionsversicherung zu überweisen und
+- b) die Aufwendungen der Jugendlichen- und Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen aus der gesonderten Rücklage zu bestreiten, soweit sie 1 v. H. der Erträge an Versicherungsbeiträgen im Sinne der lit. a übersteigen. Erreichen diese Aufwendungen nicht 1 v. H. an Versicherungsbeiträgen im Sinne der lit. a, ist der Unterschiedsbetrag der gesonderten Rücklage zuzuführen; hiebei sind die Erträge an Versicherungsbeiträgen um die gemäß § 447f Abs. 5 des Allgemeinen Sozialversicherungsgesetzes zu leistenden Überweisungen zu vermindern.
+Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des voraussichtlichen Gesamtbetrages zu bevorschussen. Der Ausgleich ist innerhalb der ersten fünf Monate des folgenden Kalenderjahres vorzunehmen.
+
 ## § 235
 <!-- {"label":"§ 235","id":"NOR40006348","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
@@ -384,6 +405,32 @@ nachzuentrichten sind, sind in den Fällen der lit. a die jeweils nach den Besti
 
 **Aufhebung bisheriger Vorschriften**
 § 240. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Bauern-Pensionsversicherung und die Bauern-Krankenversicherung außer Kraft.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR40006403","since":"1981-01-01"} -->
+
+**Artikel II**
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 587/1980, zu BGBl. Nr. 559/1978)**
+(1) Die Bestimmungen des § 227 Abs. 2 und 3 und des § 228 der Bundesabgabenordnung, BGBl. Nr. 194/1961, in der vor Inkrafttreten des Bundesgesetzes vom 19. März 1980, BGBl. Nr. 151, geltenden Fassung sind für Mahnverfahren nach § 34 Abs. 3 des Bauern-Sozialversicherungsgesetzes, die bis zum Ende des Kalenderjahres 1980 eingeleitet wurden, sinngemäß anzuwenden.
+(2) Die Bestimmungen des § 53 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z. 6 gelten auch für Versicherungsfälle, die vor dem 1. Jänner 1981 eingetreten sind.
+(3) Die Bestimmungen des § 57a des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z. 9 sind auch für Pensionsansprüche anzuwenden, die vor dem 1. Jänner 1981 entstanden sind.
+(4) Die Bestimmungen des § 107 Abs. 7 bzw. des § 114 Abs. 1 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z. 17 bzw. Z. 21 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1980 liegt.
+(5) Die Bestimmungen des § 113 Abs. 3 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z. 20 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1986 liegt.
+(6) Die Bestimmungen des § 67 des Bauern-Pensionsversicherungsgesetzes in der am 31. Dezember 1978 in Geltung gestandenen Fassung sind – soweit es für den Leistungswerber günstiger ist – auf Antrag auf jene Fälle anzuwenden, in denen der Stichtag (§ 104 Abs. 2 des Bauern-Sozialversicherungsgesetzes) nach dem 31. Dezember 1978 und vor dem 1. Jänner 1980 gelegen ist. Der Antrag ist längstens bis zum 31. Dezember 1981 zulässig. Die Leistung gebührt bei Zutreffen aller sonstigen Voraussetzungen frühestens ab 1. Jänner 1979. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+(7) Die Sozialversicherungsanstalt der Bauern hat im Geschäftsjahr 1981 aus den Mitteln der Krankenversicherung 200 Millionen S und aus den Mitteln der Unfallversicherung 100 Millionen S an die von dieser Anstalt durchgeführte Pensionsversicherung zu überweisen. Die Überweisungen sind in monatlich gleich hohen Teilbeträgen vorzunehmen.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR40006397","since":"1981-01-01","amended_by":"BGBl. Nr. 587/1980"} -->
+
+**ARTIKEL III**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 532/1979, zu BGBl. Nr. 559/1978)**
+(1) Verordnungen des Bundesministers für soziale Verwaltung gemäß § 54 Abs. 3 Z. 1 des Bauern-Sozialversicherungsgesetzes können rückwirkend mit 1. Jänner 1979 erlassen werden.
+(2) Soweit nach den Bestimmungen des Bauern-Sozialversicherungsgesetzes Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung (§ 20 des Bewertungsgesetzes 1955, BGBl. Nr. 148) zum 1. Jänner 1979 für die Zeit vor dem 1. Jänner 1982 nicht zu berücksichtigen.
+(3) Bei der Anwendung der Bestimmung des Art. II Abs. 6 erster Satz der 2. Novelle zum Bauern-Pensionsversicherungsgesetz gelten für Zeiträume ab dem 1. Jänner 1973 als Änderungen des maßgeblichen Sachverhaltes alle Sachverhaltsänderungen, die nach der jeweils ab 1. Jänner 1973 geltenden Rechtslage einen Einfluß auf die Ausgleichszulage bewirken. Als derartige Änderungen des Sachverhaltes gelten jedoch nicht Einkommenserhöhungen, die sich ausschließlich durch die Anwendung des § 85 Abs. 10 des Bauern-Pensionsversicherungsgesetzes bzw. des § 140 Abs. 8 des Bauern-Sozialversicherungsgesetzes sowie die Einführung und die Erhöhung des Versicherungswertes gemäß § 12 Abs. 2 des Bauern-Pensionsversicherungsgesetzes bzw. des § 23 Abs. 2 des Bauern-Sozialversicherungsgesetzes ergeben. Der nach Art. II Abs. 5 der 2. Novelle zum Bauern-Pensionsversicherungsgesetz, BGBl. Nr. 33/1973, weiter zu gewährende Betrag an Ausgleichszulage mindert sich um jenen Betrag, um den eine Ausgleichszulage bei einer solchen Sachverhaltsänderung zum Zeitpunkt dieser Sachverhaltsänderung zu mindern wäre, unabhängig davon, ob eine solche Änderung einen Einfluß auf die Ausgleichszulage nach dem Stand der gesetzlichen Vorschriften zum 31. Dezember 1972 gehabt hätte.
+(4) Für Zeiträume ab dem 1. Jänner 1977 gelten Erhöhungen der Einheitswerte nach dem Abgabenänderungsgesetz 1976, BGBl. Nr. 143, jedenfalls als Änderung des maßgeblichen Sachverhaltes im Sinne des Art. II Abs. 6 der 2. Novelle zum Bauern-Pensionsversicherungsgesetz, BGBl. Nr. 33/1973, bzw. als Änderung der für die Zuerkennung der Ausgleichszulage maßgebenden Sach- und Rechtslage gemäß § 144 Abs. 3 des Bauern-Sozialversicherungsgesetzes, ungeachtet dessen, daß sie am 31. Dezember 1972 keine Auswirkungen auf die Ausgleichszulage gehabt hätten, jedoch nur dann, wenn das Eigentum am land(forst)wirtschaftlichen Betrieb am 1. Jänner 1976 noch bestanden hat.
+(5) Änderungen in der Höhe der am 31. Dezember 1979 bestehenden Leistungsansprüche, die sich aus der Anwendung der Abs. 3 und 4 ergeben, sind erst ab 1. Jänner 1980 zu berücksichtigen.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR40006390","since":"1979-01-01"} -->
