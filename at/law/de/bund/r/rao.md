@@ -548,15 +548,16 @@ V. ABSCHNITT
 §44. Die Rechtsanwaltskammern haben im Verhältnis der Anzahl ihrer Mitglieder zueinander die Kosten des Österreichischen Rechtsanwaltskammertags zu tragen. Die Höhe dieser Kosten ist von der Vertreterversammlung jährlich festzustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40012484","since":"1997-12-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 45","id":"NOR40058243","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-VI. ABSCHNITT
-Bestellung von Rechtsanwälten, besonders zur Verfahrenshilfe
+**VI. ABSCHNITT**
+**Bestellung von Rechtsanwälten, besonders zur Verfahrenshilfe**
 § 45. (1) Hat das Gericht die Beigebung eines Rechtsanwalts beschlossen oder schließt die Bewilligung der Verfahrenshilfe eine solche Beigebung ein, so hat die Partei Anspruch auf die Bestellung eines Rechtsanwalts durch die Rechtsanwaltskammer.
 (2) Die Bestellung für ein Verfahren vor dem Verfassungsgerichtshof oder Verwaltungsgerichtshof obliegt dem Ausschuß der nach dem gewöhnlichen Aufenthalt der Partei, sonst dem Ausschuß der nach dem Sitz des Gerichtes zuständigen Rechtsanwaltskammer.
 (3) Müßte der bestellte Rechtsanwalt außerhalb des Sprengels des Gerichtshofs erster Instanz, wo er seinen Kanzleisitz hat, tätig werden oder ist der Partei, die sich außerhalb dieses Sprengels aufhält, die Zureise zu dem bestellten Rechtsanwalt für eine notwendige mündliche Aussprache wegen unüberwindlicher Hindernisse oder hoher Kosten unzumutbar, so hat der Ausschuß der nach dem Ort der vorzunehmenden Tätigkeit beziehungsweise nach dem Aufenthaltsort der Partei zuständigen Rechtsanwaltskammer auf Antrag des bestellten Rechtsanwalts oder der Partei hierzu einen Rechtsanwalt zu bestellen, der im Sprengel des Gerichtshofs erster Instanz, wo dieser Ort liegt, seinen Kanzleisitz hat.
 (4) Kann der bestellte Rechtsanwalt die Vertretung oder Verteidigung aus einem der im § 10 Abs. 1 erster Satz zweiter Halbsatz oder zweiter Satz angeführten Gründe oder wegen Befangenheit nicht übernehmen oder weiterführen, so ist er auf seinen Antrag, auf Antrag der Partei oder von Amts wegen zu entheben und ein anderer Rechtsanwalt zu bestellen. Im Fall des Todes des bestellten Rechtsanwalts oder des Verlustes seiner Berechtigung zur Ausübung der Rechtsanwaltschaft ist von Amts wegen ein anderer Rechtsanwalt zu bestellen.
-(5) Von jeder Bestellung hat der Ausschuß der Rechtsanwaltskammer in den Fällen des Abs. 2 das benachrichtigende Gericht, in den Fällen des Abs. 3 das Gericht, bei dem das Verfahren in erster Instanz geführt wird, oder, falls der bestellte Rechtsanwalt bei einem anderen Gericht einzuschreiten hat, dieses zu verständigen. Gleiches gilt in den Fällen des Abs. 4.
+(4a) Ist das Gerichtsverfahren, für das die Beigebung des Rechtsanwaltes erfolgt ist, rechtskräftig beendet und wird nicht innerhalb eines Jahres ein Vollstreckungsverfahren eingeleitet, so ist der bestellte Rechtsanwalt auf seinen Antrag von der Rechtsanwaltskammer zu entheben, wenn der Auftrag zur Einleitung eines Vollstreckungsverfahrens für die nächste Zeit nicht absehbar ist. Die Enthebung ist dem Verfahrenshilfeempfänger mit der Belehrung mitzuteilen, dass er auf Grund der weiterhin aufrechten Bewilligung der Verfahrenshilfe durch Beigebung eines Rechtsanwaltes jederzeit bei der zuständigen Rechtsanwaltkammer (Anm.: richtig: Rechtsanwaltskammer) die Bestellung eines Rechtsanwaltes zur Einleitung eines Vollstreckungsverfahrens begehren kann.
+(5) Von jeder Bestellung hat der Ausschuß der Rechtsanwaltskammer in den Fällen des Abs. 2 das benachrichtigende Gericht, in den Fällen des Abs. 3 das Gericht, bei dem das Verfahren in erster Instanz geführt wird, oder, falls der bestellte Rechtsanwalt bei einem anderen Gericht einzuschreiten hat, dieses zu verständigen. Gleiches gilt in den Fällen des Abs. 4 und des Abs. 4a.
 
 ## § 45a
 <!-- {"label":"§ 45a","id":"NOR40012485","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
