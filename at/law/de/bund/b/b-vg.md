@@ -1497,11 +1497,13 @@ Abschnitt V des III. Teiles des Staatsvertrages von Saint-Germain vom 10. Septem
 Artikel 150. Der Übergang zu der durch dieses Gesetz eingeführten bundesstaatlichen Verfassung wird durch ein eigenes, zugleich mit diesem Gesetz in Kraft tretendes Verfassungsgesetz geregelt.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12010050","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 151","id":"NOR12013624","since":"1991-11-01","amended_by":"BGBl. Nr. 565/1991"} -->
 
-Art.151. Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
+Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
+(2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
+(3) Art.102 Abs.5 zweiter Satz sowie die Abs.6 und 7 treten mit Ablauf des 30.April 1993 außer Kraft.
 
 ## Art. 152
-<!-- {"label":"Art. 152","id":"NOR12010051","since":"1981-08-01","amended_by":"BGBl. Nr. 350/1981"} -->
+<!-- {"label":"Art. 152","id":"NOR12013625","since":"1991-11-01","amended_by":"BGBl. Nr. 565/1991"} -->
 
-Art. 152. (Anm.: Aufgehoben durch Art. I, Z 14 BVG, BGBl. Nr. 350/1981)
+Artikel 152. Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
