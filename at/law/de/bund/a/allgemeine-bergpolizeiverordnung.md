@@ -25,6 +25,17 @@ language_status: "official"
 Eröffnung und Einstellung von Bergbaubetrieben.
 § 2. Jede Neu- oder Wiedereröffnung und jede dauernde oder zeitweise Einstellung eines Bergbaubetriebes ist der Berghauptmannschaft mindestens vier Wochen vorher anzuzeigen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40008602","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
+
+**Allgemeine Sicherungsvorschriften.**
+§ 4. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40008603","since":"2000-07-01"} -->
+
+§ 5. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40008604","since":"1975-10-01"} -->
 
@@ -79,6 +90,15 @@ Eröffnung und Einstellung von Bergbaubetrieben.
 (3) Die zur Sicherung verwendeten Seile und Sicherheitsgürtel sind vor jedem Gebrauch auf Beschädigungen zu untersuchen.
 (4) Behälter und Räume, in denen gesundheitsschädliche Gase entstehen können, dürfen nur nach gründlicher Lüftung, nötigenfalls unter Verwendung von Atemschutzgeräten, befahren werden.
 (5) Einstiegschächte müssen mit geeigneten Steigeisen, Fahrten oder Treppen ausgestattet sein.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40008612","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
+
+**Bühnen, Treppen und Brücken.**
+§ 14. (1) Bühnen, Treppen und Brücken müssen mit festem Belag und seitlichen Schutzleisten sowie bei mehr als 2 m Höhe über dem Fußboden an den freien Seiten mit festem Geländer versehen sein.
+(2) Treppen, die von Abschlußwänden begrenzt sind, müssen mindestens auf einer Seite eine Anhaltestange erhalten.
+(3) (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+(4) Brücken und Bühnen müssen so eingerichtet sein, daß die unter ihnen verkehrenden Personen nicht durch herabfallende Gegenstände gefährdet werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40008613","since":"1975-10-01"} -->
@@ -156,6 +176,16 @@ Abraum- und Gewinnungsarbeiten.
 § 24. (1) Arbeiter, die im Tagbau an absturzgefährlichen Stellen beschäftigt werden, müssen zur Verhütung des Abstürzens angeseilt sein.
 (2) Seile und Sicherheitsgürtel sind in trockenen Räumen aufzubewahren und vor jedem Gebrauch auf Beschädigungen zu untersuchen.
 (3) Seile und Gürtel, die infolge Beschädigungen oder Abnützung oder wegen ihres Alters nicht mehr die nötige Festigkeit besitzen, sind abzulegen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40008623","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
+
+Baggerbetrieb.
+§ 25. (1) Beim Abräumen mit Baggern darf die Abraumstrosse nicht höher sein, als der Bagger greifen kann. Ausnahmen kann die Berghauptmannschaft bewilligen.
+(2) Anlassen und Verschieben des Baggers sind rechtzeitig vorher durch Signal anzukündigen. Am Bagger sind Signaltafeln anzubringen.
+(3) Im Schwenkbereich von Baggern, vor den Schüttvorrichtungen und in den Baggertoren darf sich niemand aufhalten. Dieses Verbot ist an den Baggern anzuschlagen.
+(4) In Arbeitspausen ist der Baggerlöffel, der Baggergreifer oder das Baggerschaufelrad an sicherer Stelle abzusetzen.
+(5) (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40008624","since":"1975-10-01"} -->
@@ -310,6 +340,14 @@ Abbau in Kohlengruben.
 
 § 44. Das gleichzeitige Ausmauern und Abteufen von Schächten sowie das Weiterteufen oder Aufbrechen von Schächten, in denen Förderung umgeht, ist nach einer Arbeitsanweisung des Betriebsleiters durchzuführen, die den besonderen Gefahren bei diesen Arbeiten Rechnung trägt. Die Anweisung bedarf der Genehmigung der Berghauptmannschaft.
 
+## § 45
+<!-- {"label":"§ 45","id":"NOR40008643","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
+
+**VI. FÖRDERUNG UND VERLADUNG.**
+**1. Allgemeines.**
+**Fördereinrichtungen.**
+§ 45. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40008644","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -384,10 +422,39 @@ Abbau in Kohlengruben.
 (2) In Strecken mit Seil- oder Kettenbahnen sind Signalvorrichtungen anzubringen, mit denen von jedem Punkt der Strecke aus dem Maschinenwärter unmittelbar Zeichen gegeben werden können.
 (3) Auf Seil- und Kettenbahnen dürfen entgleiste Förderwagen erst eingehoben werden, nachdem die Förderung stillgesetzt worden ist. Wenn die Bahn mehr als 50 vom Tausend fällt, dürfen Förderwagen außerhalb der Anschlagpunkte nur bei Stillstand der Förderung angehängt werden.
 
+## § 56
+<!-- {"label":"§ 56","id":"NOR40008654","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
+
+**Band-, Ketten- und Rutschenförderung (Stromförderung).**
+§ 56. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR40008655","since":"2000-07-01"} -->
+
+§ 57. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40008656","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
 § 58. In Rutschen sind Bremseinrichtungen vorzusehen, wenn durch zu rasches Abrutschen von Fördergut Personen gefährdet werden könnten.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR40008657","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
+
+**Förderung mit Lokomotiven und anderen motorischen Fahrzeugen.**
+§ 59. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR40008658","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
+
+§ 60. (1) (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+(2) Die Spitze eines jeden Lokomotivzuges ist durch eine vom gewöhnlichen Grubengeleuchte deutlich unterscheidbare Lampe, das Zugende durch eine rote Decklampe, eine Blendscheibe oder einen Rückstrahler zu kennzeichnen. Die gleichen Lichtzeichen hat die allein fahrende Lokomotive zu tragen.
+(3) Bei Annäherung an unübersichtliche Krümmungen, Gefällsbrüche, Weichen, Wettertüren, Einmündungen anderer Förder- oder Fahrwege oder an Kreuzungen mit solchen hat der Lokomotivführer dort, wo nicht eigene Signalanlagen oder andere Maßnahmen dies erübrigen, die Geschwindigkeit zu vermindern und nötigenfalls anzuhalten. Er hat an diesen Stellen, vor dem Anfahren, vor dem Einfahren in Anschlagplätze und bei Annäherung an Personen tönende Warnsignale zu geben.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR40008659","since":"2000-07-01"} -->
+
+§ 61. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40008660","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
@@ -553,6 +620,17 @@ Signalgebung und sonstige Verständigung.
 **Einlassen von Holz und anderen Lasten.**
 § 85. (1) Holz und andere Betriebsmittel, die durch seigere oder geneigte Schächte eingelassen werden sollen, sind auf den Fördergestellen oder in den Fördergefäßen so zu verladen, daß sie nicht herausfallen können. Langholz, Rohre, Schienen und andere sperrige Gegenstände sind besonders sorgfältig zu befestigen.
 (2) Zum Einlassen schwerer Lasten sind im allgemeinen Hebezeuge von angemessener Stärke zu verwenden, die durch Bremsen und Sperräder gesichert sein müssen. Werden hiezu die vorhandenen Fördereinrichtungen benützt, so sind diese nachher von einer maschinentechnischen Fachkraft genau darauf zu prüfen, ob nicht durch die außergewöhnliche Belastung Gebrechen entstanden sind, die die Sicherheit bei der Förderung gefährden.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR40008684","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
+
+**c) Über Tage.**
+§ 86. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR40008685","since":"2000-07-01"} -->
+
+§ 87. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40008686","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
@@ -725,6 +803,14 @@ Fahrstrecken.
 
 § 109. (1) Zur regelmäßigen Mannschaftsfahrung dienende Fahrschächte und Fahrabteilungen mit hölzernen Fahrten und Bühnen sind monatlich, solche mit eisernen Fahrten und Bühnen vierteljährlich auf ihren Zustand zu untersuchen.
 (2) Das Ergebnis ist jeweils im Fahrbuch vorzumerken.
+
+## § 110
+<!-- {"label":"§ 110","id":"NOR40008708","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
+
+**Steigbäume, Treppen und Fahrsteige.**
+§ 110. (1) (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+(2) Treppen und Fahrsteige am Ulm von Zechen oder ähnlichen Grubenräumen sind stets mit Fahrstangen oder Halteseilen zu versehen.
+(3) Drahtseile dürfen als Halteseile nicht verwendet werden.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40008709","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
@@ -2009,6 +2095,26 @@ Fernsprechverbindung.
 § 302. (1) Das Betreten von Betriebsräumen, in denen sich Maschinen befinden, ist Unbefugten verboten. Dieses Verbot ist an den Eingangstüren durch Anschlag ersichtlich zu machen.
 (2) Die Maschinenräume und Werkstätten sollen licht, geräumig und gut lüftbar sein und sauber gehalten werden. Die Türen müssen nach außen aufschlagen.
 
+## § 303
+<!-- {"label":"§ 303","id":"NOR40008901","since":"2000-07-01"} -->
+
+§ 303. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+
+## § 304
+<!-- {"label":"§ 304","id":"NOR40008902","since":"2000-07-01"} -->
+
+§ 304. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+
+## § 305
+<!-- {"label":"§ 305","id":"NOR40008903","since":"2000-07-01"} -->
+
+§ 305. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+
+## § 306
+<!-- {"label":"§ 306","id":"NOR40008904","since":"2000-07-01"} -->
+
+§ 306. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+
 ## § 307
 <!-- {"label":"§ 307","id":"NOR40008905","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -2020,6 +2126,11 @@ Fernsprechverbindung.
 <!-- {"label":"§ 308","id":"NOR40008906","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
 § 308. In allen Dampfkessel- und Maschinenräumen sind die geltenden Dienstvorschriften für Kesselwärter (Heizer) und die Betriebsvorschriften für Kessel und Maschinen an einer in die Augen fallenden Stelle auszuhängen.
+
+## § 313
+<!-- {"label":"§ 313","id":"NOR40008911","since":"2000-07-01"} -->
+
+§ 313. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
 
 ## § 314
 <!-- {"label":"§ 314","id":"NOR40008912","since":"1975-10-01"} -->
