@@ -13,13 +13,13 @@ language_status: "official"
 # Normverbrauchsabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12056875","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 1","id":"NOR12057935","since":"1999-07-23","amended_by":"BGBl. I Nr. 122/1999"} -->
 
 **Steuerbare Vorgänge**
 § 1. Der Normverbrauchsabgabe unterliegen die folgenden Vorgänge:
 - 1. Die Lieferung von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen sowie von Vorführkraftfahrzeugen, die ein Unternehmer (§ 2 UStG 1972) im Inland gegen Entgelt im Rahmen seines Unternehmens ausführt, ausgenommen die Lieferung an einen anderen Unternehmer zur gewerblichen Weiterveräußerung oder zur gewerblichen Vermietung.
 - 2. Die gewerbliche Vermietung im Inland von bisher im Inland nicht zum Verkehr zugelassenen Kraftfahrzeugen und von Vorführkraftfahrzeugen durch einen Unternehmer, ausgenommen die gewerbliche Vermietung von Vorführkraftfahrzeugen an Unternehmer im Sinne der Z 1 und zum Zwecke der gewerblichen Weitervermietung. Der Ort der Vermietung richtet sich nach § 3 Abs. 11 UStG 1972; § 28 Abs. 7 UStG 1994 ist nicht anzuwenden.
-- 3. Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, ausgenommen von Vorführkraftfahrzeugen, sofern die Steuerpflicht nicht bereits nach Z 1 oder 2 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 Abs. 1 erfolgt ist. Als erstmalige Zulassung gilt auch die Zulassung eines Fahrzeuges, das bereits im Inland zugelassen war, aber nicht der Normverbrauchsabgabe unterlag oder befreit war, ausgenommen es wird ein Nachweis über die Entrichtung der Normverbrauchsabgabe erbracht.
+- 3. Die erstmalige Zulassung von Kraftfahrzeugen zum Verkehr im Inland, ausgenommen von Vorführkraftfahrzeugen, sofern die Steuerpflicht nicht bereits nach Z 1 oder 2 eingetreten ist oder nach Eintreten der Steuerpflicht eine Vergütung nach § 12 Abs. 1 erfolgt ist. Als erstmalige Zulassung gilt auch die Zulassung eines Fahrzeuges, das bereits im Inland zugelassen war, aber nicht der Normverbrauchsabgabe unterlag oder befreit war sowie die Verwendung eines Fahrzeuges im Inland, wenn es nach dem Kraftfahrgesetz zuzulassen wäre, ausgenommen es wird ein Nachweis über die Entrichtung der Normverbrauchsabgabe erbracht.
 - 4. Die Lieferung, der Eigenverbrauch durch Entnahme (§ 1 Abs. 1 Z 2 lit. a UStG 1972) und die Änderung der begünstigten Nutzung von nach § 3 Z 3 befreiten Kraftfahrzeugen und von Vorführkraftfahrzeugen, weiters der Wegfall der Voraussetzungen für eine Steuerbefreiung nach § 3 Z 4. Inland ist das Bundesgebiet, ausgenommen Zollausschlußgebiete (§ 1 Abs. 2 Zollgesetz 1988).
 
 ## § 2
