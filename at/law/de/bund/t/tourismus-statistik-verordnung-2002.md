@@ -140,15 +140,16 @@ Aufwand- und Kostenersatz
 (2) Der Bundesminister für Wirtschaft und Arbeit leistet der Bundesanstalt "Statistik Österreich" für die Erhebung im Bereich der privaten Beherbergungsbetriebe jährlich einen Kostenersatz in der Höhe von 112 300 €.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40047937","since":"2004-01-01","amended_by":"BGBl. II Nr. 564/2003"} -->
+<!-- {"label":"§ 10","id":"NOR40060613","since":"2004-12-22","amended_by":"BGBl. II Nr. 502/2004"} -->
 
-Übergangs- und Schlussbestimmungen
-§ 10. (1) Diese Verordnung tritt mit Ausnahme von Abs. 2 mit 1. Jänner 2004 in Kraft. Die Verordnung tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
+**Übergangs- und Schlussbestimmungen**
+§ 10. (1) Diese Verordnung tritt mit Ausnahme von Abs. 2 mit 1. Jänner 2004 in Kraft.
 (2) § 17 der Verordnung über statistische Erhebungen auf dem Gebiet des Fremdenverkehrs, BGBl. Nr. 284/1986, in der Fassung BGBl. II Nr. 186/2001 wird wie folgt ergänzt:
-1. In Z 1 durch die Wortfolge "in den Jahren
-2000 bis 2002 .............................. 3,58 Euro"
-2. In Z 2 durch die Wortfolge "in den Jahren
-2000 bis 2002 .............................. 0,42 Euro"
-3. In Z 3 durch die Wortfolge "in den Jahren
-2000 bis 2002 .............................. 0,12 Euro"
+1. In Z 1 durch die Wortfolge “in den Jahren
+2000 bis 2002 .............................. 3,58 Euro”
+2. In Z 2 durch die Wortfolge “in den Jahren
+2000 bis 2002 .............................. 0,42 Euro”
+3. In Z 3 durch die Wortfolge “in den Jahren
+2000 bis 2002 .............................. 0,12 Euro”
 (3) § 9 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 564/2003 tritt mit 1. Jänner 2004 in Kraft.
+(4) § 6 Abs. 5 Z 4 und § 9 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 502/2004 treten mit 1. Jänner 2005 in Kraft.
