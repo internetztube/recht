@@ -85,18 +85,18 @@ oder “Diplom- ...”, jeweils mit einem die Berufsfelder kennzeichnenden Zusat
 
 **2. ABSCHNITT**
 **Aufgaben des Fachhochschulrates**
-§ 6. (1) Der Fachhochschulrat ist die für die Anerkennung von Fachhochschul-Studiengängen zuständige Behörde.
+§ 6. (1) Der Fachhochschulrat ist die für die Akkreditierung von Fachhochschul-Studiengängen zuständige Behörde.
 (2) Dem Fachhochschulrat obliegt
-- 1. die Entscheidung über die Anerkennung von Studiengängen als Fachhochschul-Studiengänge mit Ausnahme des Standortes und die Entscheidung über den Entzug der Anerkennung;
+- 1. die Entscheidung über die Akkreditierung von Studiengängen als Fachhochschul-Studiengänge mit Ausnahme des Standortes, die Entscheidung über den Widerruf der Akkreditierung sowie die Entscheidung über die Verleihung und den Widerruf der Bezeichnung “Fachhochschule”;
 - 2. die Verleihung der für Fachhochschul-Studiengänge vorgesehenen akademischen Grade und die Nostrifizierung ausländischer Grade;
 - 3. die Sicherung eines dem § 3 entsprechenden Standards der Ausbildung durch Beobachtung der Studiengänge, insbesondere der Abschlußprüfungen;
 - 4. die Förderung der Qualität der Lehre und des Lernens sowie von Innovationen in Fachhochschul-Studiengängen durch Forschung, Weiterbildung und sonstige Maßnahmen;
-- 5. die laufende Evaluation des gesamten Fachhochschulsektors hinsichtlich seiner Kohärenz mit dem übrigen Bildungssystem und hinsichtlich seiner Akzeptanz durch das Beschäftigungssystem und die Bildungsnachfrage;
-- 6. die Beratung der zuständigen Bundesministerin oder des zuständigen Bundesministers in Fragen des Fachhochschulwesens und des Einsatzes von Bundesmitteln;
+- 5. die kontinuierliche Beobachtung des gesamten Fachhochschulsektors hinsichtlich seiner Kohärenz mit dem übrigen Bildungssystem und hinsichtlich seiner Akzeptanz durch das Beschäftigungssystem und die Bildungsnachfrage;
+- 6. die Beratung der zuständigen Bundesministerin oder des zuständigen Bundesministers in Fragen des Fachhochschulwesens und des Einsatzes von Bundesmitteln sowie die Erstattung von Empfehlungen hinsichtlich der Standorte, an denen die Studiengänge durchgeführt werden;
 - 7. die jährliche Erstattung eines Berichtes über die Tätigkeit des Fachhochschulrates im abgelaufenen Kalenderjahr, über den Stand der Entwicklung im Fachhochschul-Bereich sowie dessen kurz- und längerfristigen Bedarf; der Bericht ist der zuständigen Bundesministerin oder dem zuständigen Bundesminister bis 1. März eines jeden Jahres zwecks Vorlage an den Nationalrat vorzulegen.
 (3) Zur Erfüllung seiner Aufgaben ist der Fachhochschulrat ermächtigt, den Erhaltern von Fachhochschul-Studiengängen und von Fachhochschulen Vorgaben zur Bereitstellung von Informationen über den Studienbetrieb zu machen. Der Fachhochschulrat hat die ihm zur Verfügung stehenden statistischen Informationen der zuständigen Bundesministerin oder dem zuständigen Bundesminister zu übermitteln.
 (4) Zur fachlichen Beurteilung der einzelnen Anträge sind vom Fachhochschulrat bei Bedarf Sachverständige heranzuziehen.
-(5) Entscheidungen des Fachhochschulrates über Anträge auf Anerkennung und auf Verlängerung der Anerkennung sowie der Widerruf der Anerkennung von Fachhochschul-Studiengängen bedürfen der Genehmigung der zuständigen Bundesministerin oder des zuständigen Bundesministers. Die Genehmigung kann versagt werden, wenn die Entscheidung des Fachhochschulrates im Widerspruch zu nationalen bildungspolitischen Interessen steht.
+(5) Entscheidungen des Fachhochschulrates über Anträge auf Akkreditierung und auf Verlängerung der Akkreditierung, über den Widerruf der Akkreditierung von Fachhochschul-Studiengängen sowie über die Verleihung und den Widerruf der Bezeichnung “Fachhochschule” bedürfen der Genehmigung der zuständigen Bundesministerin oder des zuständigen Bundesministers. Die Genehmigung kann versagt werden, wenn die Entscheidung des Fachhochschulrates im Widerspruch zu nationalen bildungspolitischen Interessen steht.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40029200","since":"2002-05-01","amended_by":"BGBl. I Nr. 58/2002"} -->
@@ -168,19 +168,24 @@ oder “Diplom- ...”, jeweils mit einem die Berufsfelder kennzeichnenden Zusat
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40046585","since":"2004-02-01"} -->
 
-**Anerkennung und Verlängerung der Anerkennung**
+**Akkreditierung und Verlängerung der Akkreditierung**
 § 13. (1) Bei Vorliegen der Voraussetzungen hat der Fachhochschulrat den beantragten Fachhochschul-Studiengang befristet, für einen fünf Jahre nicht überschreitenden Zeitraum, mit Bescheid anzuerkennen.
-(2) Jede Verlängerung der Anerkennung setzt einen neuerlichen Antrag gemäß § 12 Abs. 4 und die Vorlage eines Evaluationsberichtes voraus. § 12 Abs. 3 vierter Satz ist nicht anzuwenden, jedoch müssen weiterhin mindestens zwei der im Studiengang Lehrenden den Bedingungen des § 12 Abs. 3 vorletzter Satz entsprechen. Eine Verlängerung ist spätestens sechs Monate vor Ablauf des Genehmigungszeitraumes zu beantragen.
+(2) Jede Verlängerung der Akkreditierung setzt einen neuerlichen Antrag gemäß § 12 Abs. 4 und die Vorlage eines Evaluationsberichtes voraus. § 12 Abs. 3 vierter Satz ist nicht anzuwenden, jedoch müssen weiterhin mindestens zwei der im Studiengang Lehrenden den Bedingungen des § 12 Abs. 3 vorletzter Satz entsprechen. Eine Verlängerung ist spätestens sechs Monate vor Ablauf des Genehmigungszeitraumes zu beantragen.
+(2a) Der Fachhochschulrat hat nach Durchführung eines öffentlichen Begutachtungsverfahrens eine Verordnung zu erlassen, in der hinsichtlich der Evaluierung gemäß Abs. 2 folgende Festlegungen zu treffen sind:
+- 1. Zielsetzung und methodische Grundsätze der Evaluierung,
+- 2. Bereiche der Evaluierung und Evaluierungsverfahren,
+- 3. Veröffentlichung und Art der Umsetzung der Evaluierungsergebnisse.
 (3) Fachhochschul-Studiengänge und Fachhochschulen haben das Recht zur Führung des Bundeswappens.
+(4) Der Erhalter ist berechtigt, den bei ihm tätigen Personen die sinngemäße Verwendung von Bezeichnungen des Universitätswesens zu gestatten, die im Universitätsgesetz 2002, BGBl. I Nr. 120/2002, festgelegt sind. Die Verwendung dieser Bezeichnungen ist jeweils nur mit dem Zusatz “FH”, “(FH)” oder “Fachhochschul-...” zulässig.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40046587","since":"2004-02-01"} -->
 
-**Erlöschen und Widerruf der Anerkennung**
-§ 14. (1) Die Anerkennung eines Fachhochschul-Studienganges erlischt
-- 1. mit Ablauf des Zeitraumes, für den die Anerkennung ausgesprochen wurde;
-- 2. im Falle der Auflösung der juristischen Person, die als Erhalter fungierte, mit dem Zeitpunkt ihrer Auflösung. Im Falle einer Rechtsnachfolge erlischt die Anerkennung mit Ablauf zweier Monate nach Auflösung des früheren Erhalters, sofern nicht innerhalb dieses Zeitraumes ein Antrag auf Anerkennung gemäß § 12 Abs. 3 gestellt wird. Im Falle der Versagung der Anerkennung an den Rechtsnachfolger erlischt die Anerkennung mit Rechtskraft des Versagungsbescheides.
-(2) Die Anerkennung eines Fachhochschul-Studienganges ist zu widerrufen
+**Erlöschen und Widerruf der Akkreditierung**
+§ 14. (1) Die Akkreditierung eines Fachhochschul-Studienganges erlischt
+- 1. mit Ablauf des Zeitraumes, für den die Akkreditierung ausgesprochen wurde;
+- 2. im Falle der Auflösung der juristischen Person, die als Erhalter fungierte, mit dem Zeitpunkt ihrer Auflösung. Im Falle einer Rechtsnachfolge erlischt die Akkreditierung mit Ablauf zweier Monate nach Auflösung des früheren Erhalters, sofern nicht innerhalb dieses Zeitraumes ein Antrag auf Akkreditierung gemäß § 12 Abs. 3 gestellt wird. Im Falle der Versagung der Akkreditierung an den Rechtsnachfolger erlischt die Akkreditierung mit Rechtskraft des Versagungsbescheides.
+(2) Die Akkreditierung eines Fachhochschul-Studienganges ist zu widerrufen
 - 1. bei Wegfall der Erfüllung einer der gesetzlichen Voraussetzungen gemäß § 12;
 - 2. bei Verweigerung der Mitwirkung an den statistischen Erhebungen gemäß § 4 Abs. 8 und § 6 Abs. 3.
 (3) Im Falle des Erlöschens oder des Widerrufes eines Fachhochschul-Studienganges hat der Fachhochschulrat der zuständigen Bundesministerin oder dem zuständigen Bundesminister einen Vorschlag zu erstatten, der den Studierenden des betreffenden Fachhochschul-Studienganges einen Studienabschluß innerhalb eines die vorgeschriebene Studiendauer um ein Jahr nicht übersteigenden Zeitraumes ermöglicht. In diesem Fall hat die zuständige Bundesministerin oder der zuständige Bundesminister geeignete Maßnahmen zu ergreifen.
@@ -242,7 +247,7 @@ oder “Diplom- ...”, jeweils mit einem die Berufsfelder kennzeichnenden Zusat
 
 **5. ABSCHNITT**
 **Verfahrensvorschriften**
-§ 17. (1) Auf das Verfahren zur Anerkennung von und zum Entzug der Berechtigung zur Führung von Fachhochschul-Studiengängen durch den Fachhochschulrat sind das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, und das Zustellgesetz, BGBl. Nr. 200/1982, beide in der jeweils geltenden Fassung, anzuwenden. Für das Verfahren zur Anerkennung von Fachhochschul-Studiengängen beträgt die Entscheidungsfrist abweichend von § 73 Abs. 1 AVG neun Monate.
+§ 17. (1) Auf das Verfahren zur Akkreditierung von und zum Entzug der Berechtigung zur Führung von Fachhochschul-Studiengängen durch den Fachhochschulrat sind das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, und das Zustellgesetz, BGBl. Nr. 200/1982, beide in der jeweils geltenden Fassung, anzuwenden. Für das Verfahren zur Akkreditierung von Fachhochschul-Studiengängen beträgt die Entscheidungsfrist abweichend von § 73 Abs. 1 AVG neun Monate.
 (2) Gegen Bescheide des Fachhochschulrates ist kein ordentliches Rechtsmittel zulässig.
 (3) Die in § 6 Abs. 4 angeführten Personen sind zur gewissenhaften und unparteiischen Ausübung ihrer Tätigkeit verpflichtet. Sie haben sich bei Vorliegen eines Befangenheitsgrundes nach § 7 des Allgemeinen Verwaltungsverfahrensgesetzes jeglicher Tätigkeit zu enthalten. Sie sind verpflichtet, die ihnen bei Ausübung ihrer Tätigkeit bekannt gewordenen Tatsachen außer im Falle der Anzeige strafbarer Handlungen, geheim zu halten, sie haben sich der Verwertung der ihnen zur Kenntnis gelangten Betriebs- und Geschäftsgeheimnisse zu enthalten. Diese Pflichten gelten auch nach Beendigung ihrer Tätigkeit.
 (4) Für Amtshandlungen des Fachhochschulrates sowie für Amtshandlungen der zuständigen Bundesministerin oder des zuständigen Bundesministers in Fachhochschulangelegenheiten sind keine Verwaltungsabgaben gemäß § 78 des Allgemeinen Verwaltungsverfahrensgesetzes zu entrichten.
