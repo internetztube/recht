@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40034662","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40047654","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
@@ -23,7 +23,7 @@ Anwendungsbereich
 (2) Auf Personen, die in einem Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach soweit anzuwenden, als nicht anderes bestimmt ist.
 (3) Dieses Bundesgesetz ist nicht anzuwenden
 - 1. auf Personen, deren Dienstverhältnis durch das Gehaltskassengesetz 2002, BGBl. I Nr. 154/2001, oder das Hausbesorgergesetz, BGBl. Nr. 16/1970, geregelt ist;
-- 2. auf Personen, die unverhältnismäßig kurze Zeit, wenn auch regelmäßig oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Der zuständige Bundesminister kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
+- 2. auf Personen, die mit Ausnahme der Fälle des § 20 in Verbindung mit § 50b BDG 1979, BGBl. Nr. 333, unverhältnismäßig kurze Zeit, wenn auch regelmäßig oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Der zuständige Bundesminister kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
 - 3. auf Land- und Forstarbeiter mit Ausnahme der bei der Verwaltung der Bundesgärten ständig verwendeten Arbeiter;
 - 4. auf Bauarbeiter im Sinne des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 363/1989;
 - 5. auf die in Berufsausbildung stehenden Ärzte (§§ 7 und 8 des Ärztegesetzes 1998, BGBl. I Nr. 169);
@@ -38,6 +38,12 @@ Anwendungsbereich
 - 2. auf den Bauhöfen für das ordnungsgemäße Lagern und Verwahren der Baustoffe, der Maschinen und Geräte und für die Versorgung der Baustellen verantwortlich sind.
 Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft schriftlich zu bestellen. Die Anstellungserfordernisse, die Dienstpflichten und die arbeits- und lohnrechtlichen Belange sind kollektivvertraglich zu regeln.
 (5) Durch Verordnung der Bundesregierung können weitere Gruppen von Vertragsbediensteten des Bundes von der Anwendung dieses Bundesgesetzes ausgenommen und von der Anwendung ausgenommene Gruppen der Anwendung dieses Bundesgesetzes unterstellt werden.
+
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40047656","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 1a. Die in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen, wie zB „Vertragsbediensteter“, „Vertragslehrer“, umfassen Frauen und Männer gleichermaßen, soweit nicht ausdrücklich anderes angeordnet ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40093673","since":"2002-08-10","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -141,7 +147,7 @@ ist der auf die tatsächliche Teilnahme an der Eignungsausbildung entfallende ve
 (5) Abs. 1 bis 4 sind abweichend vom § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12116802","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40047658","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Dienstvertrag
 § 4. (1) Dem Vertragsbediensteten ist unverzüglich nach dem Beginn des Dienstverhältnisses und spätestens einen Monat nach dem Wirksamkeitsbeginn jeder Änderung des Dienstvertrages eine schriftliche Ausfertigung des Dienstvertrages und allfälliger Nachträge zum Dienstvertrag auszufolgen. Die Ausfertigung ist von beiden Vertragsteilen zu unterschreiben.
@@ -156,6 +162,9 @@ Dienstvertrag
 - 8. daß dieses Bundesgesetz und die zu seiner Durchführung erlassenen Verordnungen in der jeweils geltenden Fassung auf das Dienstverhältnis anzuwenden sind.
 (3) Das Dienstverhältnis gilt nur dann als auf bestimmte Zeit eingegangen, wenn es von vornherein auf die Besorgung einer bestimmten, zeitlich begrenzten Arbeit oder auf eine kalendermäßig bestimmte Zeit abgestellt ist. Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer eines Monates eingegangen werden.
 (4) Ein Dienstverhältnis, das auf bestimmte Zeit eingegangen worden ist, kann auf bestimmte Zeit einmal verlängert werden; diese Verlängerung darf drei Monate nicht überschreiten. Wird das Dienstverhältnis darüber hinaus fortgesetzt, so wird es von da ab so angesehen, wie wenn es von Anfang an auf unbestimmte Zeit eingegangen worden wäre.
+(5) (Anm.: Tritt mit 1. 1. 2004 in Kraft.)
+(6) Vertragsbedienstete mit einem auf bestimmte Zeit eingegangenen Dienstverhältnis dürfen gegenüber Vertragsbediensteten mit einem auf unbestimmte Zeit eingegangenen Dienstverhältnis nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung.
+(7) Der Dienstgeber hat Vertragsbedienstete mit einem auf bestimmte Zeit eingegangenen Dienstverhältnis über im Bereich der Dienststelle frei werdende Dienstverhältnisse auf unbestimmte Zeit zu informieren. Die Information kann durch allgemeine Bekanntgabe an einer geeigneten, für den Vertragsbediensteten leicht zugänglichen Stelle im Bereich der Dienststelle erfolgen.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40010491","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -451,14 +460,14 @@ keine Klage ein, so gilt die Unterbrechung als nicht eingetreten.
 (2) Die Vorrückung findet an dem auf die Vollendung des zweijährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin). Die zweijährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März bzw. 30. September endet.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12116814","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 20","id":"NOR40047665","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Dienstzeit
+**Dienstzeit**
 § 20. (1) Auf die Dienstzeit des Vertragsbediensteten sind die §§ 47a bis 50d BDG 1979 mit der Maßgabe anzuwenden, daß
 - 1. die Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 einschließlich deren Beginn, Dauer, Lage und Ausmaß mit dem Vertragsbediensteten bei Vorliegen der gesetzlichen Voraussetzungen zu vereinbaren ist und
 - 2. die Dauer einer Herabsetzung der regelmäßigen Wochendienstzeit nach § 50a BDG 1979 insgesamt fünf Jahre nicht überschreiten darf.
 Auf die in Z 2 angeführte Obergrenze von fünf Jahren zählen auch Zeiten in früheren Dienstverhältnissen, in denen die Wochendienstzeit nach § 50a BDG 1979 herabgesetzt war.
-(2) Durch die Anwendung der §§ 50a und 50b BDG 1979 dürfen 50% des für die Vollbeschäftigung vorgesehenen Beschäftigungsausmaßes nicht unterschritten werden. Beansprucht der Vertragsbedienstete die Anwendung der §§ 50a oder 50b BDG 1979, tritt diese für die Dauer der Herabsetzung der regelmäßigen Wochendienstzeit nach der betreffenden Gesetzesbestimmung an die Stelle einer allenfalls bestehenden Teilbeschäftigung anderer Art. Die §§ 50a und 50b BDG 1979 sind auf nicht vollbeschäftigte Vertragsbedienstete nur anzuwenden, wenn dadurch ein bestehendes oder für die Zukunft vereinbartes Beschäftigungsausmaß nicht erhöht wird.
+(2) Durch die Anwendung des § 50a BDG 1979 darf 50% des für die Vollbeschäftigung vorgesehenen Beschäftigungsausmaßes nicht unterschritten werden. Beansprucht der Vertragsbedienstete die Anwendung der §§ 50a oder 50b BDG 1979, tritt diese für die Dauer der Herabsetzung der regelmäßigen Wochendienstzeit nach der betreffenden Gesetzesbestimmung an die Stelle einer allenfalls bestehenden Teilbeschäftigung anderer Art. Die §§ 50a und 50b BDG 1979 sind auf nicht vollbeschäftigte Vertragsbedienstete nur anzuwenden, wenn dadurch ein bestehendes oder für die Zukunft vereinbartes Beschäftigungsausmaß nicht erhöht wird.
 (3) Durch die Abs. 1 und 2 wird die Möglichkeit nicht beschränkt, außerhalb des Anwendungsbereiches der §§ 50a und 50b BDG 1979 dienstvertraglich befristete oder unbefristete Teilbeschäftigung zu vereinbaren.
 
 ## § 21
@@ -738,7 +747,7 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsa
 (7) Die Ersatzleistung nach den Abs. 1, 2, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod des Vertragsbediensteten endet.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40034669","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 29","id":"NOR40047672","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Heimaturlaub
 § 29. (1) Der Vertragsbedienstete, der an einer Dienststelle des Bundes außerhalb Europas oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Einrichtung außerhalb Europas verwendet wird, hat Anspruch auf Heimaturlaub nach Maßgabe der Abs. 2 bis 8.
@@ -751,7 +760,7 @@ Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzur
 (4) Das Ausmaß des Heimaturlaubes beträgt 36 Werktage, jedoch im Fall einer Verwendung in Jakarta, Lagos, Maskat und Riyadh 48 Werktage.
 (5) Wird ein Vertragsbediensteter vor Ablauf der jeweils erforderlichen Verwendungsdauer gemäß Abs. 2 von einem außerhalb Europas gelegenen Dienstort an einen Dienstort innerhalb Europas versetzt, so gebührt ihm, sofern seit dem letzten Entstehen des Anspruches auf Heimaturlaub seine ununterbrochene Verwendung an Dienstorten gemäß Abs. 2 Z 1 mindestens acht Monate und an Dienstorten gemäß Abs. 2 Z 2 oder 3 mindestens ein Jahr gedauert hat, ein Heimaturlaub im entsprechenden aliquoten Ausmaß.
 (6) Entsteht der Anspruch auf Heimaturlaub in einem Kalenderjahr, für das der Erholungsurlaub bereits ganz oder teilweise verbraucht wurde, so verringert sich das Ausmaß des Heimaturlaubes um die bereits als Erholungsurlaub verbrauchte Zeit.
-(7) §§ 27b, 27c, 27e Abs. 1, 27g, 27h und 28 gelten auch für den Heimaturlaub.
+(7) §§ 27b, 27a Abs. 10, 27e Abs. 1, 27g, 27h und 28 gelten auch für den Heimaturlaub.
 (8) Die Abs. 1 bis 7 sind nicht auf den Vertragsbediensteten anzuwenden, der gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, in das Ausland entsendet ist.
 
 ## § 29a
@@ -1892,15 +1901,15 @@ Vertragslehrer
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf die im Abs. 1 angeführten Vertragslehrer nicht anzuwenden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40019861","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 51","id":"NOR40047725","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Vertragsassistenten
+**Vertragsassistenten**
 § 51. (1) Vertragsassistenten sind Vertragsbedienstete des Bundes. Auf sie ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 und des § 30 Abs. 5 und 6 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 (2) Als Vertragsassistenten können nur Personen aufgenommen werden, die die Erfordernisse für die Ernennung zum Universitätsassistenten erfüllen.
 (3) Die Aufnahme ist nur zulässig
 - 1. als teilbeschäftigter Vertragsassistent,
 - 2. für eine vorübergehende Verwendung zu Lasten einer von einem anderen Bundesbediensteten besetzten Planstelle, die nach den Bestimmungen des Stellenplanes für die Dauer eines Karenzurlaubes oder einer anderen Abwesenheit besetzt werden darf und die für eine Verwendung bestimmt ist, die zumindest der Verwendung eines Universitätsassistenten oder eines Beamten des höheren Dienstes in wissenschaftlicher Verwendung entspricht, oder
-- 3. als vollbeschäftigter Vertragsassistent, wenn der Bewerber die Voraussetzungen für eine Ernennung zum Universitätsassistenten mit Ausnahme des in § 4 Abs. 1 Z 4 BDG 1979 genannten Erfordernisses erfüllt und keine entsprechende Nachsicht gemäß § 4 Abs. 4 BDG 1979 erteilt worden ist.
+- 3. als vollbeschäftigter Vertragsassistent, wenn der Bewerber die Voraussetzungen für eine Ernennung zum Universitätsassistenten mit Ausnahme des in § 4 Abs. 1 Z 4 BDG 1979 genannten Erfordernisses erfüllt.
 (4) Eine Beschäftigung als teilbeschäftigter Vertragsassistent ist nur in besonders begründeten Ausnahmefällen zulässig, in denen es Umstände in Forschung (Entwicklung und Erschließung der Künste) und Lehre erfordern oder nur ein Teil einer Planstelle zur Verfügung steht. Das Beschäftigungsausmaß darf nicht unter der Hälfte und nicht über drei Viertel des für Vollbeschäftigte vorgesehenen Ausmaßes liegen.
 (5) Außer in den Fällen des Abs. 3 können Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, abweichend vom § 3 als Vertragsassistenten aufgenommen werden. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitätsassistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 70 des Universitäts-Studiengesetzes, BGBl. I Nr. 48/1997) ist nicht erforderlich.
 (6) Aufnahmen gemäß Abs. 2 bis 5 mit Wirksamkeit nach dem 30. September 2001 sind unzulässig.
@@ -2735,7 +2744,7 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 § 81a. § 25 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist auf Vorschüsse anzuwenden, um die ab dem 1. Jänner 2003 angesucht wird. Auf Vorschüsse, um die vor diesem Zeitpunkt angesucht wurde, ist § 25 in der bis zum 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40034716","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 82","id":"NOR40047764","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Übergangsbestimmungen zu § 26
 § 82. (1) Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
@@ -2746,7 +2755,7 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 - 2. der Vertragsbedienstete beim Ausscheiden aus dem Bundesdienst eine Abfertigung erhalten und diese dem Bund nicht zurückgezahlt hat.
 (5) Auf Vertragsbedienstete, die
 - 1. vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten und
-- 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu inländischen Gebietskörperschaften gestanden
+- 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu einer ausgegliederten Einrichtung des Bundes gestanden
 sind, sind die Regelungen des § 26 über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden. Ausschließlich durch arbeitsfreie Tage bewirkte Unterbrechungen gelten nicht als Unterbrechung im Sinne der Z 2.
 (6) Für die Anwendung des Abs. 5 sind folgende Beschäftigungs- und Ausbildungsverhältnisse zum Bund einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt:
 - 1. Wehrdienst als Zeitsoldat nach § 23 WG 2001,
@@ -2784,6 +2793,12 @@ nicht auf die dreijährige Verjährungsfrist des § 18a anzurechnen.
 Heimaturlaub
 § 82a. (1) Hat ein Vertragsbediensteter am 1. Jänner 2003 die für seinen Dienstort gemäß § 2 Abs. 1 der Heimaturlaubsverordnung, BGBl. Nr. 120/1985, zuletzt geändert durch die Verordnung BGBl. II Nr. 174/2002, erforderliche Verwendungsdauer vollendet, so ist auf den fälligen Heimaturlaub die bisherige Regelung anzuwenden.
 (2) Befindet sich ein Vertragsbediensteter am 1. Jänner 2003 im Heimaturlaub, so ist auf diesen Heimaturlaub die bisherige Regelung anzuwenden.
+
+## § 82b
+<!-- {"label":"§ 82b","id":"NOR40047766","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+Erholungsurlaub
+§ 82b. Ein bis zum 31. Dezember 2004 nicht in Stunden ausgedrückter, nicht verbrauchter Erholungsurlaub (Heimaturlaub) ist ab 1. Jänner 2005 derart in Stunden umzurechnen, dass jedem Tag des nicht verbrauchten Erholungsurlaubes (Heimaturlaubes) acht Stunden entsprechen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40019881","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -2896,27 +2911,27 @@ treten.
 (4) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40031299","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 87","id":"NOR40047769","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Vertragsbedienstete in Unteroffiziersfunktion
-in einer Verwendung des Krankenpflegedienstes
-§ 87. (1) Einem Vertragsbediensteten, der
-- 1. nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen wird und
-- 2. außerdem die Erfordernisse des § 59 Abs. 1 Z 1 und 2 erfüllt,
-gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzungszulage nach den Abs. 4 und 5 und eine Vergütung nach den Abs. 6 und 7.
-(2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des § 59 Abs. 1 Z 1 auch dann als erfüllt, wenn der Vertragsbedienstete eine Sanitätsausbildung aufweist, die vom Bundesminister für soziale Sicherheit und Generationen als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen:
+**Vertragsbedienstete in Unteroffiziersfunktion**
+**in einer Verwendung des Krankenpflegedienstes**
+§87. (1) Einem Vertragsbediensteten, der
+- 1. nach §61 Abs.15 WG2001 zur Ausübung einer Unteroffiziersfunktion herangezogen wird und
+- 2. außerdem die Erfordernisse des §59 Abs.1 Z1 und 2 erfüllt,
+gebühren für die Dauer einer im Abs.3 umschriebenen Verwendung eine Ergänzungszulage nach den Abs.4 und 5 und eine Vergütung nach den Abs.6 und 7.
+(2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des §59 Abs.1 Z1 auch dann als erfüllt, wenn der Vertragsbedienstete eine Sanitätsausbildung aufweist, die vom Bundesminister für Gesundheit und Frauen als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen:
 Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und Geschlechtskrankheiten, Hals-, Nasen- und Ohrenkrankheiten, Augenkrankheiten, Rehabilitation und Psychosomatik.
-(3) Anspruchsbegründende Tätigkeiten im Sinne des Abs. 1 sind:
+(3) Anspruchsbegründende Tätigkeiten im Sinne des Abs.1 sind:
 - 1. Tätigkeiten des gehobenen medizinisch-technischen Dienstes und des medizinisch-technischen Fachdienstes,
 - 2. Tätigkeiten im Heeresspital, in einem Militärspital, in einer Sanitätsanstalt, in einer Feldambulanz und bei einer Stellungskommission
   - a) in einem Gesundheits- und Krankenpflegeberuf nach dem GuKG oder
   - b) als Sanitäts-, Stations- oder Prosektursgehilfe.
-(4) Ist das jeweilige Monatsentgelt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) eines im Abs. 1 angeführten Vertragsbediensteten niedriger als das Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so gebührt dem Vertragsbediensteten eine Ergänzungszulage auf dieses Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen).
+(4) Ist das jeweilige Monatsentgelt (einschließlich der im Abs.5 Z1 angeführten Zulagen) eines im Abs.1 angeführten Vertragsbediensteten niedriger als das Monatsentgelt (einschließlich der im Abs.5 Z2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so gebührt dem Vertragsbediensteten eine Ergänzungszulage auf dieses Monatsentgelt (einschließlich der im Abs.5 Z2 angeführten Zulagen).
 (5) Für die Ermittlung der Ergänzungszulage sind zu berücksichtigen:
-- 1. beim jeweiligen Monatsentgelt des im Abs. 1 angeführten Vertragsbediensteten: Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Truppendienstzulage und allfällige Teuerungszulagen,
+- 1. beim jeweiligen Monatsentgelt des im Abs.1 angeführten Vertragsbediensteten: Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Truppendienstzulage und allfällige Teuerungszulagen,
 - 2. beim Monatsentgelt eines Vertragsbediensteten des Entlohnungsschemas K: Pflegedienst-Chargenzulage und allfällige Teuerungszulagen.
-(6) Dem im Abs. 1 angeführten Vertragsbediensteten gebührt ferner die Vergütung nach § 63.
-(7) Ist das jeweilige Monatsentgelt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) des im Abs. 1 angeführten Vertragsbediensteten höher als das Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so vermindert sich die im Abs. 6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
+(6) Dem im Abs.1 angeführten Vertragsbediensteten gebührt ferner die Vergütung nach §63.
+(7) Ist das jeweilige Monatsentgelt (einschließlich der im Abs.5 Z1 angeführten Zulagen) des im Abs.1 angeführten Vertragsbediensteten höher als das Monatsentgelt (einschließlich der im Abs.5 Z2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so vermindert sich die im Abs.6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
 
 ## § 87a
 <!-- {"label":"§ 87a","id":"NOR40047771","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -3030,7 +3045,7 @@ Abfertigung der Vertragslehrer
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40047773","since":"2003-07-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 95","id":"NOR40047774","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Abschnitt IX
 Schlußbestimmungen
@@ -3097,7 +3112,7 @@ wenn er am 1. Juli 2003 Anspruch auf Monatsentgelt oder Ausbildungsbeitrag hat.
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40042916","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 100","id":"NOR40047780","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -3241,10 +3256,18 @@ mit 30. September 2001,
 (35) In der Fassung des Bundesgesetzes BGBl. I Nr. 7/2003 treten in Kraft:
 - 1. § 49j Abs. 1 mit 1. Jänner 2002,
 - 2. § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 41 Abs. 1, § 44, § 44a Abs. 2 bis 9, § 44b, § 44c Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs.1, § 54, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2 und § 95 Abs. 1 bis 3 mit 1. Jänner 2003.
-(36) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft
+(36) § 29c Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2003 tritt mit 1. Jänner 2004 in Kraft.
+(37) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft
 - 1. § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 41 Abs. 1, § 44, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54, § 56, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 95 Abs. 1 und 1a sowie § 95a mit 1. Juli 2003,
 - 2. § 47a Abs. 1, § 47b und § 47c Abs. 11 Z 2 mit 1. September 2003.
-(37) § 29c Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2003 tritt mit 1. Jänner 2004 in Kraft.
+(38) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
+- 1. § 78a Abs. 4 mit 1. Oktober 2001,
+- 2. § 2a Abs. 1, § 35 Abs. 1, § 36 Abs. 1 und 2, § 59 Abs. 2, § 78a Abs. 3, § 95 Abs. 2, § 96 Abs. 1 bis 3 und § 96b mit 1. Mai 2003,
+- 3. das Inhaltsverzeichnis, soweit es die Einfügung des § 87a betrifft, und § 87a samt Überschrift mit 1. Dezember 2003,
+- 4. das Inhaltsverzeichnis, soweit es nicht die Einfügung der §§ 1a und 87a betrifft, § 1 Abs. 1 und Abs. 3 Z 12, § 2c Abs. 2, § 4 Abs. 5, § 4a Abs. 3, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 26 Abs. 2 Z 4 lit. d und Abs. 2f, § 27a Abs. 1, 4 und 7 bis 10, § 27b Abs. 1 bis 3, § 27c samt Überschrift, § 27g Abs. 1, § 29 Abs. 4, § 29b Abs. 2, § 29c Abs. 4 Z 2, § 30 Abs. 7, Abschnitt Ia, § 41 Abs. 1, § 44, § 44a, § 44b, § 44c Abs. 1, § 49b Abs. 1, 2, 4, 5 und 10, Überschrift zu § 49c, § 49c Abs. 1, 2 und 4, § 49e Abs. 1 bis 5, § 49f Abs. 1, 5, 6, 7 und 8, § 49g Abs. 3 Z 1 und Abs. 4, § 49h Abs. 1 Z 1, Abs. 2 und 3, § 49i Abs. 2, § 49j Abs. 6, § 49k Abs. 3 und 5, § 49l Abs. 1 und 5, § 49n Abs. 1, 2, 3 und 6, § 49o Abs. 1, § 49q Abs. 1, Abs. 1a und Abs. 6, § 49r Abs. 2 und 4, § 49s Abs. 2 Z 1, Abs. 3 Z 1 und Abs. 4, § 49t Abs. 2, § 49u Abs. 1 bis 3, § 49v Abs. 1, Abs. 3 bis 5, Überschrift zu Abschnitt III, § 50 Abs. 1 und 3, § 52b Abs. 1 Z 2, § 53 Z 4, § 54, § 54e Abs. 1, § 54c samt Überschrift, § 55 Abs. 1, 1a und 4, § 55a Abs. 1, § 56, § 56c samt Überschrift, § 56e Abs. 1, § 57 Abs. 1 und 7, § 57a Abs. 1, § 58 Abs. 1 und 5, § 58a samt Überschrift, § 58c Abs. 2, § 61 Abs. 1, § 66 Abs. 3, § 71 Abs. 1 und Abs. 2, § 72 Abs. 1 und Abs. 2, § 73 Abs. 2, § 74 Abs. 2, § 82 Abs. 6 Z 2, Abs. 12a, Abs. 13 und Abs. 15, § 84 Abs. 7, § 95 Abs. 1 und Abs. 1a, sowie die Aufhebung der §§ 2b bis 2d samt Überschriften, des § 27d samt Überschrift, des § 49e Abs. 3 (Anm.: richtig: § 49e Abs. 2) in der bis zum 31. Dezember 2003 geltenden Fassung, des § 50 Abs. 3 in der bis zum 31. Dezember 2003 geltenden Fassung, der §§ 54d, 56d und 58b mit 1. Jänner 2004,
+- 5. § 42e Abs. 1 in der Fassung des Art. 3 Z 30 lit. a mit 1. Oktober 2004,
+- 6. § 17 Abs. 4 und § 18 Abs. 3 mit 1. Jänner 2005,
+- 7. § 42e Abs. 1 in der Fassung des Art. 3 Z 30 lit. b mit 1. Oktober 2006.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
