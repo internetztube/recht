@@ -275,7 +275,7 @@ Ergänzungszulage aus Anlaß einer Überstellung
 (4) Ist jedoch in der neuen Verwendungsgruppe die Summe aus Gehalt und ruhegenußfähigen Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 1 bis 4 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 1 bis 4 genannten Zulagen, so vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12110711","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 13","id":"NOR12113881","since":"1996-08-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -579,7 +579,7 @@ entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung lieg
 (13) Die Abs. 1 bis 10 und 12 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12110479","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 22","id":"NOR12111237","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -592,13 +592,16 @@ die der besoldungsrechtlichen Stellung des Beamten entsprechen. Den Pensionsbeit
 - 1. die Wochendienstzeit des Beamten nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist oder
 - 2. der Beamte eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt,
 umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 bis 3 angeführten Geldleistungen in der Höhe, wie sie sich aus § 13 Abs. 10 und 11 ergibt. Für Zeiträume, in denen die Lehrverpflichtung eines Lehrers gemäß § 8 Abs. 8 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, gemäß § 44 Abs. 7 des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, oder gemäß § 44 Abs. 7 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296, ermäßigt ist, umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 bis 3 angeführten Geldleistungen in der Höhe, wie sie sich aus § 8 Abs. 9 des Bundeslehrer-Lehrverpflichtungsgesetzes, aus § 44 Abs. 8 des Landeslehrer-Dienstrechtsgesetzes 1984 oder aus § 44 Abs. 8 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985 ergibt.
-(2b) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte eine Dienstfreistellung für Gemeindemandatare nach § 78a BDG 1979 unter anteiliger Kürzung seiner Bezüge nach § 13 Abs. 2 in Anspruch genommen hat, hat der Beamte einen Pensionsbeitrag auch von den entfallenden Bezügen zu leisten. Dieser Pensionsbeitrag ist auf der Grundlage der Dienstbezüge im Sinne des § 13 Abs. 7 zu bemessen, die dem Ausmaß der Dienstfreistellung entsprechen und von denen der Beamte einen Pensionsbeitrag nach Abs. 2 zu leisten hätte.
+(2b) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte eine Dienstfreistellung für Gemeindemandatare nach § 78a BDG 1979 unter anteiliger Kürzung seiner Bezüge nach § 13 Abs. 2 in Anspruch genommen hat, hat der Beamte einen Pensionsbeitrag auch von den entfallenden Bezügen zu leisten. Dieser Pensionsbeitrag ist auf der Grundlage der Dienstbezüge im Sinne des § 13 Abs. 2a zu bemessen, die dem Ausmaß der Dienstfreistellung entsprechen und von denen der Beamte einen Pensionsbeitrag nach Abs. 2 zu leisten hätte.
 (3) Der Pensionsbeitrag ist von den Bezügen des Beamten einzubehalten. Soweit gesetzlich nicht anderes bestimmt ist, hat der Beamte für die Monate, in denen ihm keine Bezüge gebühren, die Pensionsbeiträge einzuzahlen. In diesem Fall kann der zuständige Bundesminister aus besonders berücksichtigungswürdigen Gründen Zahlungserleichterungen (Stundung, Ratenzahlung) gewähren. Bescheide, mit denen Pensionsbeiträge vorgeschrieben werden, sind nach dem VVG zu vollstrecken.
 (4) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte wegen
 - 1. Karenzurlaubes nach den §§ 15 bis 15 b und 15 d MSchG oder nach den §§ 2 bis 5 und 9 EKUG oder nach § 75 a BDG 1979 oder
 - 2. Präsenz- oder Zivildienstes
 keinen Anspruch auf Bezüge hat, ist kein Pensionsbeitrag zu leisten.
 (5) Rechtmäßig entrichtete Pensionsbeiträge kann der Beamte nicht zurückfordern. Hat der Beamte für die Zeit eines Karenzurlaubes Pensionsbeiträge entrichtet und erhält der Bund für diese Zeit oder einen Teil dieser Zeit einen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen, so ist der Überweisungsbetrag auf die in Betracht kommenden Monate gleichmäßig aufzuteilen. Die entrichteten Pensionsbeiträge sind dem Beamten insoweit zu erstatten, als sie durch die Teile des Überweisungsbetrages gedeckt sind.
+(6) (Anm.: tritt mit 1. 9. 1996 in Kraft)
+(7) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte eine Dienstfreistellung wegen Ausübung eines Mandates im Nationalrat, im Bundesrat oder in einem Landtag nach § 17 Abs. 1 BDG 1979 unter anteiliger Kürzung der Bezüge nach § 13 Abs. 5 bis 7 in Anspruch genommen hat, umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 bis 3 angeführten Geldleistungen in der Höhe, wie sie sich aus § 13 Abs. 5 bis 8 und 11 ergibt. Der Beamte hat jedoch einen Pensionsbeitrag auch von den entfallenen Bezügen zu leisten, wenn er sich hiezu gemäß § 13 Abs. 8a verpflichtet hat. Dieser Pensionsbeitrag ist auf der Grundlage der Dienstbezüge im Sinne des § 13 Abs. 8 zu bemessen, die dem Ausmaß der Dienstfreistellung entsprechen und von denen der Beamte einen Pensionsbeitrag nach Abs. 2 zu leisten hätte. Von Geldleistungen für zeit- und mengenmäßige Mehrleistungen ist ein Pensionsbeitrag nur zu entrichten, soweit sie während der Zeit der Dienstfreistellung tatsächlich gebühren.
+(8) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte gemäß § 17 Abs. 3 oder § 19 BDG 1979 außer Dienst gestellt war, hat der Beamte einen Pensionsbeitrag von den entfallenen Bezügen zu leisten, wenn er sich hiezu gemäß § 13 Abs. 9a verpflichtet hat. Dieser Pensionsbeitrag ist auf der Grundlage der Dienstbezüge im Sinne des § 13 Abs. 8 zu bemessen, von denen der Beamte einen Pensionsbeitrag nach Abs. 2 zu leisten hätte.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12096053","since":"1970-08-08","amended_by":"BGBl. Nr. 245/1970"} -->
@@ -3306,6 +3309,12 @@ Fixgehälter
 - 5. die im Verhältnis 96,06 : 100 erhöhten Mehrleistungsanteile der im Abs. 1 angeführten Bezüge nach den jeweils geltenden Rechtsvorschriften, wenn der Beamte in der Zeit vom 1. Juni 2000 bis zum Ablauf des 31. Mai 2001
 aus dem Dienststand ausgeschieden ist.
 
+## § 113c
+<!-- {"label":"§ 113c","id":"NOR12111239","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+
+Außerdienststellung
+§ 113c. Auf Zeiträume, die vor dem 1. August 1996 liegen und in denen ein Beamter wegen Ausübung eines Mandates im Nationalrat, im Bundesrat oder in einem Landtag gemäß § 17 Abs. 3 und 5 BDG 1979 in der bis zum Ablauf des 31. Juli 1996 geltenden Fassung außer Dienst gestellt war, sind die §§ 2 und 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, so anzuwenden, als würde dieser Beamte für jeden Monat der Außerdienststellung anspruchsbegründende Nebengebühren in der Höhe beziehen, die jeweils einem Zwölftel der Nebengebührenwerte entspricht, welche für ihn für das letzte Jahr vor der Außerdienststellung festgehalten worden sind.
+
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12111227","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
@@ -4634,7 +4643,7 @@ Verordnungen
 § 160. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12111849","since":"1996-07-13","amended_by":"BGBl. Nr. 329/1996"} -->
+<!-- {"label":"§ 161","id":"NOR12111240","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 Inkrafttreten
 § 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
@@ -4719,7 +4728,7 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Mai 1996,
   - r) § 122 Abs. 3 in der Fassung des Art. 2 Z 57
 des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Juni 1996,
 - 3. § 4 Abs. 5 Z 7 und (soweit sie Z 7 betrifft) Z 8, § 13 Abs. 10a und 11, § 22 Abs. 3 bis 9 und § 61 Abs. 4, 5 und 13 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. September 1996,
-- 4. § 4 Abs. 3, 4 und 5 Z 1, 2, 6, 8 (soweit sie nicht Z 7 betrifft) und 9, § 4 Abs. 7, § 51 Abs. 1, 3, 4 und 8, § 51a Abs. 2, § 53 samt Überschrift und § 53a in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Oktober 1996,
+- 4. § 4 Abs. 3, 4 und 5 Z 1, 2, 6, 8 (soweit sie nicht Z 7 betrifft) und 9, § 4 Abs. 7, § 51 Abs. 3 und 9 (soweit er nicht die Absatzbezeichnung betrifft) in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Oktober 1996,
 - 5. § 121 Abs. 4a in der Fassung des Art. 2 Z 54 des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Dezember 1996,
   - 6. a) § 30 Abs. 1 in der Fassung des Art. 2 Z 11,
   - b) § 30 Abs. 4 in der Fassung des Art. 2 Z 13 lit. b,
@@ -4745,9 +4754,29 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997,
   - d) § 87 Abs. 2 und 4 in der Fassung,
   - e) § 91 Abs. 1 in der Fassung des Art. 2 Z 41,
   - f) § 92 Abs. 5 und § 94 Abs. 8 in der Fassung
-des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1998.
-(18) (Anm.: Abs. 18 wurde nicht vergeben)
+des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1998,
+- 8. § 51 Abs. 1, 4 und 8, § 51a Abs. 2, § 53 samt Überschrift und § 53a in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Oktober 1997.
+(18) Es treten in Kraft:
+- 1. § 51b Abs. 1 und 5 sowie § 51c in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Oktober 1994,
+- 2. § 113a Überschrift und Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Jänner 1995,
+- 3. § 12 Abs. 10, § 105 Abs. 2 Z 2.4.1, 2.6.1, 3.1.1 und 3.3.1 in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Jänner 1996,
+  - 4. a) § 2 Abs. 1 Z 8, die Überschrift zu Abschnitt IX, § 103 Abs. 1, 2, 4 und 5, die Tabelle im § 105 Abs. 1, § 105 Abs. 2 Z 1.1.1, 1.3.1, 1.4.1, 1.5.1, 1.6.1, 2.2.1, 2.3.1, 2.5.1, 2.7.1 und 3.2.1, § 105 Abs. 3, 5, 6, 6a, 6b, 7 und 10, § 106 Abs. 1, § 107, § 107a samt Überschrift, § 114 Abs. 2 Z 6 und § 117 samt Überschrift in der Fassung,
+  - b) § 105 Abs. 1 erster Satz in der Fassung des Art. II Z 2h des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Mai 1996,
+  - 5. a) § 103 Abs. 6 und § 113b Abs. 1 Z 2 und 4 in der Fassung,
+  - b) § 105 Abs. 1 erster Satz in der Fassung des Art. II Z 2i,
+  - c) § 105 Abs. 1a in der Fassung des Art. II Z 2k,
+  - d) § 105 Abs. 4 in der Fassung des Art. II Z 2t,
+  - e) § 121 Abs. 4b in der Fassung des Art. II Z 7
+des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Juni 1996,
+- 6. § 4 samt Überschrift, § 6 Abs. 4 und 5, § 61 Abs. 5 und 12 und § 112a Überschrift und Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 und die Aufhebung des § 5 durch das Bundesgesetz BGBl. Nr. 375/1996 mit 1. September 1996,
+  - 7. a) § 105 Abs. 1a in der Fassung des Art. II Z 2l,
+  - b) § 105 Abs. 4 Z 2 in der Fassung des Art. II Z 2u,
+  - c) § 121 Abs. 4b in der Fassung des Art. II Z 8
+des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Jänner 1997,
+- 8. § 53a in der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Oktober 1997.
 (19) § 57 Abs. 12 in der Fassung des Bundesgesetzes BGBl. Nr. 329/1996 tritt mit 1. Juni 1996 in Kraft.
+(20) § 57 Abs. 12 in der Fassung des Bundesgesetzes BGBl. Nr. 376/1996 tritt mit 1. September 1996 in Kraft.
+(20) § 13 Abs. 2a und 5 bis 9b, § 22 und § 113c samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 treten mit 1. August 1996 in Kraft.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12109248","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
