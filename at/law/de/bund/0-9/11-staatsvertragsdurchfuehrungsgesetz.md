@@ -59,10 +59,10 @@ language_status: "official"
 § 7. Solange ein Entschädigungsanspruch nach den Bestimmungen dieses Bundesgesetzes nicht durch Einigung (§ 10 Abs. 1), gerichtlichen Vergleich oder durch rechtskräftige gerichtliche Entscheidung dem Grunde und der Höhe nach feststeht, kann er nicht rechtsgeschäftlich übertragen, verpfändet oder gepfändet werden. Jede nach dem Inkrafttreten dieses Bundesgesetzes vorgenommene, dieser Bestimmung widersprechende Verfügung über den Entschädigungsanspruch ist ohne rechtliche Wirkung. Eine Verfügung über den Entschädigungsanspruch durch letztwillige Erklärung ist hingegen zulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40268447","since":"1962-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40268464","since":"1963-12-31","amended_by":"BGBl. Nr. 64/1972"} -->
 
 **II. Verfahren.**
-§ 8. (1) Entschädigungsansprüche nach diesem Bundesgesetz sind bei sonstigem Ausschluß bis spätestens 31. Dezember 1963 beim Bundesministerium für Finanzen in Wien anzumelden.
+§ 8. (Anm.: Abs. 1 aufgehoben durch Art. II Z 1, BGBl. Nr. 64/1972)
 (2) Zur Anmeldung sind die amtlich aufgelegten Formblätter für die „Anmeldung österreichischer Vermögenschaften, Rechte und Interessen in Jugoslawien“ zu verwenden. Der Anmeldung sind die zur Begründung des Entschädigungsanspruches dienenden Urkunden im Original oder in gerichtlich oder notariell beglaubigter Abschrift beizufügen. Nicht in deutscher Sprache abgefaßten Urkunden ist eine beglaubigte Übersetzung in die deutsche Sprache beizuschließen. Andere Beweismittel, deren sich der Entschädigungswerber zum Nachweis seiner tatsächlichen Behauptungen bedienen will, sind im einzelnen genau zu bezeichnen.
 (3) Anmeldungen, die vor Inkrafttreten dieses Bundesgesetzes in Verbindung mit einem Antrag auf Gewährung von Vorschüssen auf einem vom Bundesministerium für Finanzen aufgelegten Formblatt für die „Anmeldung österreichischer Vermögenschaften, Rechte und Interessen in Jugoslawien, verbunden mit Antrag auf Vorschußzahlung“ eingebracht worden sind, gelten als Anmeldungen im Sinne des Abs. 2.
 (4) Sonstige beim Bundesministerium für Finanzen oder bei anderen Stellen vorgenommene Anmeldungen ersetzen nicht die nach diesem Bundesgesetz erforderliche Anmeldung, doch ist auf eine solche Anmeldung in der nach diesem Bundesgesetz vorzunehmenden Anmeldung Bezug zu nehmen.
