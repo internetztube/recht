@@ -13,16 +13,23 @@ language_status: "official"
 # Immissionsschutzgesetz – Luft
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12140698","since":"1998-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40019216","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
 
 **Artikel I**
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Ziele des Gesetzes**
 § 1. (1) Ziele dieses Bundesgesetzes sind
-- 1. der dauerhafte Schutz der Gesundheit des Menschen, des Tier- und Pflanzenbestands, ihrer Lebensgemeinschaften, Lebensräume und deren Wechselbeziehungen sowie der Kultur- und Sachgüter vor schädlichen Luftschadstoffen sowie der Schutz des Menschen vor unzumutbar belästigenden Luftschadstoffen und
-- 2. die vorsorgliche Verringerung der Immission von Luftschadstoffen.
+- 1. der dauerhafte Schutz der Gesundheit des Menschen, des Tier- und Pflanzenbestands, ihrer Lebensgemeinschaften, Lebensräume und deren Wechselbeziehungen sowie der Kultur- und Sachgüter vor schädlichen Luftschadstoffen sowie der Schutz des Menschen vor unzumutbar belästigenden Luftschadstoffen;
+- 2. die vorsorgliche Verringerung der Immission von Luftschadstoffen und
+- 3. die Bewahrung der besten mit nachhaltiger Entwicklung verträglichen Luftqualität in Gebieten, die bessere Werte für die Luftqualität aufweisen als die in den Anlagen 1, 2, 3 und 5 oder in einer Verordnung gemäß § 3 Abs. 3 genannten Immissionsgrenz- und -zielwerte, sowie die Verbesserung der Luftqualität durch geeignete Maßnahmen in Gebieten, die schlechtere Werte für die Luftqualität aufweisen als die in den Anlagen 1, 2, 3 und 5 oder in einer Verordnung gemäß § 3 Abs. 3 genannten Immissionsgrenz- und -zielwerte.
 (2) Zur Erreichung dieser Ziele (Abs. 1) wird ein Instrumentarium insbesondere zur vorsorglichen Verringerung der Immission von Luftschadstoffen und für gebietsbezogene Maßnahmen zur Verringerung der durch den Menschen beeinflußten (anthropogenen) Emission und der Immission von Luftschadstoffen geschaffen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40019282","since":"2001-07-07"} -->
+
+**(Anm.: aus BGBl. I Nr. 62/2001, zu § 5, BGBl. I Nr. 115/1997)**
+§ 2. Alle gemäß § 17 SmogG mit Mitteln des Bundes angeschafften Geräte und Einrichtungen werden ins Eigentum der Länder übertragen mit der Auflage, diese Geräte und Einrichtungen an Messstellen gemäß § 5 Immissionsschutzgesetz-Luft, BGBl. I Nr. 115/1997, einzusetzen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12140703","since":"1998-04-01"} -->
@@ -39,6 +46,31 @@ language_status: "official"
 § 25. (1) Wer auf Grund bundesgesetzlicher Vorschriften oder darauf beruhender behördlicher Anordnungen verpflichtet ist, die Emissionen aus seiner Anlage zu messen, hat die Art und Menge der jährlichen Emissionen bis spätestens 30. April des Folgejahres an jene Behörde, die die Einhaltung dieser Verpflichtung zu überwachen hat, zu melden, wenn die Anlage in einem Sanierungsgebiet gemäß einer Verordnung nach § 10 liegt. Die Behörde hat die gemeldeten Daten auf Verlangen an den Landeshauptmann des Landes, in dem die Anlage betrieben wird, sowie an den Bundesminister für Umwelt, Jugend und Familie zu übermitteln.
 (2) Der Verpflichtung nach Abs. 1 kann durch die Vorlage einer Emissionserklärung gemäß § 10 Abs. 7 Luftreinhaltegesetz für Kesselanlagen nachgekommen werden.
 
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40019222","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
+
+**6a. Abschnitt**
+**Überschreitung der Alarmwerte**
+**Information der Bevölkerung im Alarmfall**
+§ 26a. (1) Der Landeshauptmann hat auf Grund der Überschreitung eines Alarmwerts gemäß Anlage 4 die Bevölkerung in dem betroffenen Gebiet über das Vorliegen dieser Überschreitung zu informieren.
+(2) Die Information hat zumindest folgende Angaben zu enthalten:
+- 1. Datum, Uhrzeit und Ort der Überschreitung sowie die Gründe für diese Überschreitung, sofern bekannt;
+- 2. Vorhersagen über
+  - a) Änderungen der Konzentration (Verbesserung, Stabilisierung oder Verschlechterung) sowie die Gründe für diese Änderung,
+  - b) den betroffenen geographischen Bereich,
+  - c) Dauer der Überschreitung;
+- 3. gegen die Überschreitung besonders empfindliche Personengruppen;
+- 4. von den betroffenen empfindlichen Personengruppen vorbeugend zu ergreifende Maßnahmen.
+(3) Der Landeshauptmann hat sich für die Information gemäß Abs. 1 jedenfalls des Österreichischen Rundfunks, der die Bekanntgabe regelmäßig zu wiederholen hat, zu bedienen. Er kann sich auch anderer Mittel der Verlautbarung, beispielsweise elektronischer Medien, bedienen.
+(4) Sobald die Alarmwerte gemäß Anlage 4 an allen Messstellen innerhalb eines Belastungsgebietes nicht mehr überschritten werden, hat der Landeshauptmann die Bevölkerung darüber in gleicher Weise zu informieren.
+
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR40019223","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
+
+**Aktionsplan**
+§ 26b. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat innerhalb von sechs Monaten nach In-Kraft-Treten dieses Bundesgesetzes mit Verordnung (Aktionsplan) die Maßnahmen festzulegen, die im Fall der Gefahr einer Überschreitung der Alarmwerte gemäß Anlage 4 kurzfristig zu ergreifen sind, um die Gefahr der Überschreitung zu verringern und deren Dauer zu beschränken. Dieser Plan kann Maßnahmen zur Kontrolle und, soweit erforderlich, zur Beschränkung jener Tätigkeiten vorsehen, die zu einer Überschreitung der Alarmwerte beitragen, einschließlich des Kraftfahrzeugverkehrs.
+(2) Im Falle der Überschreitung eines Alarmwerts gemäß Anlage 4 hat der Landeshauptmann die erforderlichen Maßnahmen durch Verordnung oder Bescheid in Kraft zu setzen.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12140726","since":"1998-04-01"} -->
 
@@ -52,14 +84,15 @@ language_status: "official"
 § 32. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht anderes angegeben ist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12140699","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40019217","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Luftschadstoffe im Sinne dieses Bundesgesetzes sind Stoffe, die Veränderungen der natürlichen Zusammensetzung der Luft durch Partikel, Gase oder Aerosole bewirken.
 (2) Emissionen im Sinne dieses Bundesgesetzes sind von einer Quelle an die freie Atmosphäre abgegebene Luftschadstoffe.
 (3) Immissionen im Sinne dieses Bundesgesetzes sind die auf Schutzgüter (Abs. 6) einwirkenden Luftschadstoffe.
 (4) Immissionsgrenzwerte im Sinne dieses Bundesgesetzes sind, sofern Abs. 5 nicht anderes bestimmt, höchstzulässige, wirkungsbezogene Immissionsgrenzkonzentrationen, bei deren Unterschreitung nach den einschlägigen wissenschaftlichen Erkenntnissen keine schädigenden Wirkungen zu erwarten sind.
-(5) Immissionsgrenzwerte für kanzerogene, mutagene und teratogene Stoffe im Sinne dieses Bundesgesetzes sind höchstzulässige Immissionskonzentrationen.
+(5) Immissionsgrenzwerte für kanzerogene, mutagene und teratogene Stoffe im Sinne dieses Bundesgesetzes sind höchstzulässige Immissionskonzentrationen. Ebenso ist der Immissionsgrenzwert für PM10 eine höchstzulässige Immissionskonzentration.
+(5a) PM10 im Sinne dieses Bundesgesetzes bezeichnet die Partikel, die einen größenselektierenden Lufteinlass passieren, der für einen aerodynamischen Durchmesser von 10 µm eine Abscheidewirksamkeit von 50% aufweist.
 (6) Schutzgüter sind in Entsprechung der Ziele dieses Bundesgesetzes (§ 1) der Mensch, der Tier- und Pflanzenbestand, ihre Lebensgemeinschaften, Lebensräume und deren Wechselbeziehungen sowie Kultur- und Sachgüter.
 (7) Untersuchungsgebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet oder jener Teil des Bundesgebiets, für den eine gemeinsame Auswertung der Immissionsmeßdaten, die nach diesem Bundesgesetz erhoben werden, erfolgt; sofern das Meßkonzept gemäß § 4 nicht anderes bestimmt, ist das Untersuchungsgebiet ein Bundesland.
 (8) Sanierungsgebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet oder jener Teil des Bundesgebiets, in dem sich die Emissionsquellen befinden, für die im Maßnahmenkatalog gemäß § 10 Anordnungen getroffen werden können.
@@ -74,15 +107,18 @@ language_status: "official"
 - 3. Liegenschaften, auf denen Stoffe gelagert oder abgelagert oder Arbeiten durchgeführt werden, die Emissionen von Luftschadstoffen verursachen, ausgenommen Verkehrswege.
 (11) Emissionskataster im Sinne dieses Bundesgesetzes ist ein räumlich gegliedertes Verzeichnis über das Ausmaß von Emissionen sämtlicher in Betracht kommender Emittenten und Emittentengruppen, die in einem bestimmten Gebiet innerhalb eines festgelegten Zeitabschnitts abgegeben werden.
 (12) Heizungsanlagen im Sinne dieses Bundesgesetzes sind Heizungsanlagen, die gemäß Art. 10 Abs. 1 Z 12 Bundes-Verfassungsgesetz, in der Fassung BGBl. Nr. 685/1988, in die Zuständigkeit der Länder fallen.
+(13) Toleranzmarge im Sinne dieses Bundesgesetzes bezeichnet das Ausmaß, in dem der Immissionsgrenzwert innerhalb der in Anlage 1 festgesetzten Fristen überschritten werden darf, ohne die Erstellung von Statuserhebungen (§ 8) und Maßnahmenkatalogen (§ 10) zu bedingen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12140700","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40019218","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
 
 **2. Abschnitt**
 **Immissionsüberwachung**
 **Immissionsgrenzwerte**
 § 3. (1) Zum Schutz der menschlichen Gesundheit im gesamten Bundesgebiet gelten die unter Bedachtnahme auf die einschlägigen wissenschaftlichen Erkenntnisse festgelegten Immissionsgrenzwerte der Anlagen 1 (Konzentration) und 2 (Deposition).
 (2) Für den Luftschadstoff Ozon gilt im gesamten Bundesgebiet der in Anlage 3 festgelegte Immissionsgrenzwert als Zielwert für den dauerhaften Schutz der menschlichen Gesundheit.
+(2a) Für die Luftschadstoffe Schwefeldioxid und Stickstoffdioxid gelten im gesamten Bundesgebiet die in Anlage 4 festgelegten Alarmwerte.
+(2b) Für PM10 und Stickstoffdioxid werden zusätzlich Zielwerte in Anlage 5 festgelegt.
 (3) Der Bundesminister für Umwelt, Jugend und Familie kann zur innerstaatlichen Umsetzung von Richtlinien der Europäischen Gemeinschaft sowie unter Bedachtnahme auf die einschlägigen wissenschaftlichen Erkenntnisse mit Verordnung festlegen:
 - 1. Immissionsgrenzwerte (§ 2 Abs. 4 und 5) für solche Luftschadstoffe, die geeignet sind, ein anderes Schutzgut (§ 2 Abs. 6) als das in Abs. 1 genannte zu gefährden oder Menschen unzumutbar zu belästigen;
 - 2. Immissionsgrenzwerte für zusätzliche Luftschadstoffe des Schutzgutes nach Abs. 1, die in den Anlagen 1, 2 und 3 nicht genannt sind.
@@ -124,12 +160,12 @@ Vorerkundungsmessungen durchführen; diese Messungen können auch der Bestimmung
 (5) Die in einer Meßzentrale diskontinuierlich erfaßten Meßdaten sind in geeigneter Form zu sammeln und zumindest einmal jährlich dem Umweltbundesamt zu übermitteln.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12140704","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40019219","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
 
 **3. Abschnitt**
 **Überschreitung eines Immissionsgrenzwerts**
 **Ausweisung der Überschreitung**
-§ 7. Sofern an einer gemäß § 5 betriebenen Meßstelle eine Überschreitung eines in den Anlagen 1, 2 und 3 oder in einer Verordnung nach § 3 Abs. 3 festgelegten Immissionsgrenzwerts festgestellt wird, hat der Landeshauptmann diese Überschreitung im Monats- oder Jahresbericht (§ 4 Abs. 2 Z 8 lit. c) auszuweisen und festzustellen, ob die Überschreitung des Immissionsgrenzwerts auf
+§ 7. Sofern an einer gemäß § 5 betriebenen Meßstelle eine Überschreitung eines in den Anlagen 1 bis 5 oder in einer Verordnung nach § 3 Abs. 3 festgelegten Immissionsgrenz-, -ziel- oder Alarmwerts festgestellt wird, hat der Landeshauptmann diese Überschreitung im Monats- oder Jahresbericht (§ 4 Abs. 2 Z 8 lit. c) auszuweisen und, ausgenommen bei Überschreitungen des in Anlage 3 festgelegten Zielwerts für Ozon, festzustellen, ob die Überschreitung des Immissionsgrenz-, -ziel- oder Alarmwerts auf
 - 1. einen Störfall oder
 - 2. eine andere in absehbarer Zeit nicht wiederkehrende erhöhte Immission
 zurückzuführen ist.
@@ -172,7 +208,7 @@ zurückzuführen ist.
 (3) Soweit dies zur Erstellung des Emissionskatasters erforderlich ist, hat der Landeshauptmann auf alle bei den Behörden vorhandenen Daten zurückzugreifen. Soweit erforderlich, haben Betreiber von Anlagen (§ 2 Abs. 10) dem Landeshauptmann auf Verlangen Auskünfte über vorhandene Meßergebnisse sowie über vorhandene emissionsbezogene Daten, wie Menge, Art und Zusammensetzung der Brennstoffe und Produktionsmittel und emissionsmindernde Vorkehrungen, zu erteilen.
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR12140707","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR40019220","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
 
 **4. Abschnitt**
 **Maßnahmenkatalog**
@@ -189,7 +225,9 @@ Weiters ist anzugeben, ob die Maßnahmen direkt wirken oder von der Behörde (§
 (3) Von der Erstellung eines Maßnahmenkatalogs kann nach Anhörung des Bundesministers für Umwelt, Jugend und Familie abgesehen werden, wenn die Statuserhebung ergibt, daß im Inland keine Maßnahmen gesetzt werden können, die eine erhebliche Verringerung der Immissionsbelastung zur Folge haben.
 (4) Sofern gemäß § 8 Abs. 8 der Bundesminister für Umwelt, Jugend und Familie die Statuserhebung erstellt, hat dieser auch den Maßnahmenkatalog nach Maßgabe dieses Bundesgesetzes zu erlassen. Der Emissionskataster (§ 9) ist von den Landeshauptmännern zu erstellen.
 (5) Der Bundesminister für Umwelt, Jugend und Familie kann im Maßnahmenkatalog zeitlich terminisierte Stufenpläne für die Reduktion von Emissionen festlegen, wenn absehbar ist, daß die Einhaltung der in den Anlagen 1 und 2 oder in einer Verordnung nach § 3 Abs. 3 festgelegten Immissionsgrenzwerte innerhalb von zehn Jahren nicht sichergestellt werden kann.
-(6) Wenn die Statuserhebung ergibt, daß Heizungsanlagen (§ 2 Abs. 12) eine hauptverursachende Emittentengruppe (§ 11 Z 3) für die Überschreitung eines in den Anlagen 1 und 2 oder in einer Verordnung nach § 3 Abs. 3 festgelegten Immissionsgrenzwerts sind, ist der Maßnahmenkatalog gleichzeitig mit einem Maßnahmenkatalog für Heizungsanlagen, der auf Grund der Umsetzung der Vereinbarung gemäß Art. 15a B-VG (§ 27) zu erlassen ist, in Kraft zu setzen.
+(6) Wenn die Statuserhebung ergibt, dass Heizungsanlagen (§ 2 Abs. 12) eine hauptverursachende Emittentengruppe (§ 11 Z 3) für die Überschreitung eines in den Anlagen 1 und 2 oder in einer Verordnung nach § 3 Abs. 3 festgelegten Immissionsgrenzwerts sind, ist der Maßnahmenkatalog gleichzeitig mit gleichwertigen emissionsmindernden Maßnahmen betreffend Heizungsanlagen gemäß dem jeweiligen Landesgesetz in Kraft zu setzen.
+(6a) Wenn die Statuserhebung ergibt, dass die Maßnahmen, die gemäß §§ 13 bis 16 verhängt werden können, voraussichtlich nicht ausreichen, um die Einhaltung der in den Anlagen 1 und 2 oder in einer Verordnung gemäß § 3 Abs. 3 festgelegten Immissionsgrenzwerte zu gewährleisten, sind zusätzlich zu einem Maßnahmenkatalog auch darüber hinausgehende Maßnahmen gemäß § 22 festzulegen.
+(6b) Wenn die Statuserhebung infolge einer Überschreitung eines Grenzwerts für Stickstoffdioxid ergibt, dass die Emissionen, die zu dieser Überschreitung geführt haben, zum überwiegenden Teil nicht aus Anlagen gemäß § 2 Abs. 10 stammen, ist dies im Maßnahmenkatalog zu berücksichtigen und sind Maßnahmen bei den hauptverursachenden Emittenten gemäß ihrem Anteil an den Emissionen zu setzen.
 (7) Der Maßnahmenkatalog ist jedenfalls im Bundesgesetzblatt kundzumachen.
 
 ## Art. 1 § 11
@@ -305,12 +343,12 @@ dienen. Weitere Ausnahmen sind erforderlichenfalls vom Landeshauptmann festzuleg
 (3) Abs. 1 und 2 gelten nicht für Anlagen, die der Gewerbeordnung 1994, dem Luftreinhaltegesetz für Kesselanlagen, dem Berggesetz 1975 oder dem Abfallwirtschaftsgesetz unterliegen.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR12140717","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR40019221","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
 
 **6. Abschnitt**
 **Vorsorge, Berichtspflichten, Kontrolle**
 **Genehmigungsvoraussetzungen**
-§ 20. (1) Anlagen, die nach den anzuwendenden bundesgesetzlichen Verwaltungsvorschriften einer Genehmigungspflicht unterliegen und die geeignet sind, Luftschadstoffe zu emittieren, bedürfen keiner gesonderten luftreinhalterechtlichen Genehmigung, und es gelten die Bestimmungen der Abs. 2 und 3 als zusätzliche Genehmigungsvoraussetzungen.
+§ 20. (1) Anlagen gemäß § 2 Abs. 10, die nach den anzuwendenden Verwaltungsvorschriften des Bundes einer Genehmigungspflicht unterliegen, bedürfen keiner gesonderten luftreinhalterechtlichen Genehmigung und es gelten die Bestimmungen der Abs. 2 und 3 als zusätzliche Genehmigungsvoraussetzungen. Sind im Zuge des Neubaus von Straßen oder Straßenabschnitten Schadstoffkonzentrationen auf Grund straßenbaulicher Maßnahmen zu erwarten, ist die Einhaltung der in den Anlagen 1 und 2 oder in einer Verordnung nach § 3 Abs. 3 festgelegten Immissionsgrenzwerte anzustreben.
 (2) Emissionen von Luftschadstoffen sind nach dem Stand der Technik (§ 71a Gewerbeordnung 1994) zu begrenzen.
 (3) Die Einhaltung der in den Anlagen 1 und 2 oder in einer Verordnung nach § 3 Abs. 3 festgelegten Immissionsgrenzwerte ist anzustreben.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten nicht für Anlagen, die der Gewerbeordnung 1994, dem Luftreinhaltegesetz für Kesselanlagen, dem Berggesetz 1975 oder dem Abfallwirtschaftsgesetz unterliegen.
@@ -364,12 +402,12 @@ zu übermitteln.
 (3) Der Zutritt zu militärischen Liegenschaften bedarf der vorherigen Herstellung des Einvernehmens mit der zuständigen militärischen Dienststelle.
 
 ## Art. 1 § 27
-<!-- {"label":"Art. 1 § 27","id":"NOR12140724","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 27","id":"NOR40019224","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
 
 **7. Abschnitt**
 **Heizungsanlagen**
-**Vereinbarung gemäß Artikel 15a B-VG**
-§ 27. Maßnahmen zur Begrenzung der Emissionen aus Heizungsanlagen (§ 2 Abs. 12) erfolgen zur Erreichung der Ziele dieses Bundesgesetzes (§ 1) durch die Umsetzung einer Vereinbarung der Bundesregierung mit den Ländern gemäß Art. 15a B-VG über die Anwendung der Bestimmungen dieses Bundesgesetzes im Bereich der Heizungsanlagen.
+**Maßnahmen für Heizungsanlagen**
+§ 27. Maßnahmen zur Begrenzung der Emissionen aus Heizungsanlagen (§ 2 Abs. 12) erfolgen zur Erreichung der Ziele dieses Bundesgesetzes (§ 1) durch landesrechtlich festzulegende Maßnahmen. Zur Harmonisierung dieser Vorschriften strebt der Bund den Abschluss einer Vereinbarung gemäß Art. 15a B-VG an.
 
 ## Art. 1 § 28
 <!-- {"label":"Art. 1 § 28","id":"NOR12140725","since":"1998-04-01"} -->
@@ -381,21 +419,31 @@ zu übermitteln.
 (2) Beim Abschluß völkerrechtlicher Vereinbarungen, die für den Immissionsschutz von Bedeutung sind, ist auf die Ziele dieses Bundesgesetzes (§ 1) Bedacht zu nehmen.
 
 ## Art. 1 § 30
-<!-- {"label":"Art. 1 § 30","id":"NOR12140727","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 30","id":"NOR40019280","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
 
 **9. Abschnitt**
 **Schluß- und Übergangsbestimmungen**
 **Strafbestimmungen**
-§ 30. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist zu bestrafen
+§ 30. (1) Sofern die Tat nicht den Tatbestand einer mit gerichtlicher Strafe bedrohten Handlung bildet, begeht eine Verwaltungsübertretung und ist zu bestrafen
 - 1. mit Geldstrafe bis zu 500 000 Schilling, wer einen gemäß § 19 Abs. 2 erteilten Auftrag nicht oder nicht fristgerecht befolgt;
-- 2. mit Geldstrafe bis zu 100 000 Schilling, wer einer Anordnung in einer Verordnung nach § 10 (Maßnahmenkatalog), ausgenommen Anordnungen gemäß §§ 14 und 16 Abs. 1 Z 4 zuwiderhandelt;
+- 2. mit Geldstrafe bis zu 100 000 Schilling, wer einer Anordnung in einer Verordnung nach § 10 (Maßnahmenkatalog), ausgenommen Anordnungen gemäß §§ 14 und 16 Abs. 1 Z 4, zuwiderhandelt;
 - 3. mit Geldstrafe bis zu 50 000 Schilling, wer
-  - a) einem Auftrag der Behörde zur Vorlage eines Sanierungskonzepts gemäß § 19 Abs. 1 nicht oder nicht fristgerecht nachkommt;
-  - b) die Erteilung von Auskünften gemäß §§ 9 Abs. 3 und 24 verweigert oder die Auskünfte nicht fristgerecht erteilt;
-  - c) eine gemäß § 25 vorgesehene Emissionserklärung nicht oder nicht fristgerecht abgibt;
+  - a) einem Auftrag der Behörde zur Vorlage eines Sanierungskonzepts gemäß § 19 Abs. 1 nicht oder nicht fristgerecht nachkommt,
+  - b) die Erteilung von Auskünften gemäß §§ 9 Abs. 3 und 25 verweigert oder die Auskünfte nicht fristgerecht erteilt,
+  - c) eine gemäß § 25 vorgesehene Emissionserklärung nicht oder nicht fristgerecht abgibt,
   - d) die Organe der zuständigen Behörden an der Ausübung der in § 26 vorgesehenen Kontrollbefugnisse hindert;
 - 4. mit Geldstrafe bis zu 30 000 Schilling, wer einer gemäß §§ 14 und 16 Abs. 1 Z 4 erlassenen und entsprechend kundgemachten Anordnung des Maßnahmenkatalogs gemäß § 10 zuwiderhandelt.
 (2) Die auf Grund dieses Bundesgesetzes verhängten Geldstrafen fließen der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die die Geldstrafe verhängte.
+
+## Art. 1 § 30a
+<!-- {"label":"Art. 1 § 30a","id":"NOR40019226","since":"2001-07-07"} -->
+
+**Geldbeträge**
+§ 30a. Bis zum Ablauf des 31. Dezember 2001 lauten die Betragsangaben in § 30 wie folgt:
+1. statt 36 340 Euro ........................ 500 000 Schilling;
+2. statt 7 270 Euro ......................... 100 000 Schilling;
+3. statt 3 630 Euro ......................... 50 000 Schilling;
+4. statt 2 180 Euro ......................... 30 000 Schilling.
 
 ## Art. 1 § 31
 <!-- {"label":"Art. 1 § 31","id":"NOR12140728","since":"1998-04-01"} -->
@@ -405,41 +453,50 @@ zu übermitteln.
 (2) Maßnahmen nach den §§ 13 bis 16 sind auf spezifisch militärisches Gerät, auf spezifisch militärische Bauten und Anlagen sowie auf Vorhaben, die bei Einsätzen des Bundesheeres gemäß § 2 Abs. 1 lit. a bis c Wehrgesetz 1990, BGBl. Nr. 305, und bei der unmittelbaren Vorbereitung solcher Einsätze zwingend erforderlich sind, nicht anzuwenden.
 
 ## Art. 1 § 33
-<!-- {"label":"Art. 1 § 33","id":"NOR12140730","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 33","id":"NOR40019227","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
 
 **Vollziehung**
 § 33. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Umwelt, Jugend und Familie betraut, und zwar nach Maßgabe
 - 1. des § 3 Abs. 4 im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten;
 - 2. des § 21 Abs. 2 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft.
-(2) Mit der Vollziehung der §§ 22, 28 und 29 ist die Bundesregierung betraut.
+(2) Mit der Vollziehung der §§ 10 Abs. 6a, 22, 28 und 29 ist die Bundesregierung betraut.
+
+## Art. 1 § 34
+<!-- {"label":"Art. 1 § 34","id":"NOR40019228","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
+
+**Bezugnahme auf Richtlinien**
+§ 34. Durch dieses Bundesgesetz werden die Richtlinie 1996/62/EG des Rates vom 27. September 1996 über die Beurteilung und Kontrolle der Luftqualität, die Richtlinie 1999/30/EG des Rates vom 22. April 1999 über Grenzwerte für Schwefeldioxid, Stickstoffdioxid und Stickstoffoxide, Partikel und Blei in der Luft und die Richtlinie 2000/69/EG des Europäischen Parlaments und des Rates vom 16. November 2000 über Grenzwerte für Benzol und Kohlenmonoxid in der Luft umgesetzt.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12140736","since":"1998-04-01"} -->
+<!-- {"label":"Art. 7","id":"NOR40019229","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
 
 **Artikel VII**
 **Inkrafttreten**
 (1) Sofern Abs. 2 nicht anderes bestimmt, tritt dieses Bundesgesetz sechs Monate nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 8 des Artikels I dieses Bundesgesetzes tritt hinsichtlich des Immissionsgrenzwertes für Benzol der Anlage 1 am 1. Jänner 2000 und hinsichtlich der Anlage 2 am 1. Jänner 2003 in Kraft.
-(3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden, sie dürfen frühestens mit dem Geltungsbeginn dieses Bundesgesetzes in Kraft gesetzt werden.
+(3) Der Immissionsgrenzwert für Schwebestaub gemäß Anlage 1 tritt am 31. Dezember 2004 außer Kraft.
+(4) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden, sie dürfen frühestens mit dem Geltungsbeginn dieses Bundesgesetzes in Kraft gesetzt werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12140737","since":"1998-04-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40019230","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
 
 Anlage 1: Konzentration
 zu § 3 Abs. 1
 Als Immissionsgrenzwert der Konzentration zum dauerhaften Schutz der menschlichen Gesundheit in ganz Österreich gelten die Werte in nachfolgender Tabelle:
-Konzentrationswerte in mg/m3
---------------------------------------------------------------------
+Konzentrationswerte in µg/m3 (ausgenommen CO: angegeben in mg/m3)
+____________________________________________________________________
 Luftschadstoff HMW MW8 TMW JMW
---------------------------------------------------------------------
-Schwefeldioxid 0,20 *) 0,12
-Kohlenmonoxid 10
-Stickstoffdioxid 0,20 *)
-Schwebestaub 0,15
-Blei im Schwebestaub 0,001
-Benzol 0,010
-----------
-*) Drei Halbstundenmittelwerte pro Tag bis zu einer Konzentration von 0,50 mg Schwefeldioxid/m3 gelten nicht als Überschreitung des Halbstundenmittelwertes.
+____________________________________________________________________
+Schwefeldioxid 200 *1) 120
+Kohlenstoffmonoxid 10
+Stickstoffdioxid 200 30 *2)
+Schwebestaub 150
+PM tief 10 50 *3) 40
+Blei in PM tief 10 0,5
+Benzol 5
+_____________________________________________________________________
+*1) Drei Halbstundenmittelwerte pro Tag, jedoch maximal 48 Halbstundenmittelwerte pro Kalenderjahr bis zu einer Konzentration von 350 µg/m3 gelten nicht als Überschreitung. *2) Der Immissionsgrenzwert von 30 µg/m3 ist ab 1. Jänner 2012 einzuhalten. Die Toleranzmarge beträgt 30 µg/m3 bei In-Kraft-Treten dieses Bundesgesetzes und wird am 1. Jänner jedes Jahres bis 1. Jänner 2005 um 5 µg/m3 verringert. Die Toleranzmarge von 10 µg/m3 gilt gleich bleibend von 1. Jänner 2005 bis 31. Dezember 2009. Die Toleranzmarge von 5 µg/m3 gilt gleich bleibend von 1. Jänner 2010 bis 31. Dezember 2011.
+*3) Pro Kalenderjahr ist die folgende Zahl von Überschreitungen zulässig: ab In-Kraft-Treten des Gesetzes bis 2004: 35; von 2005 bis 2009: 30; ab 2010: 25.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12140738","since":"1998-04-01"} -->
@@ -453,19 +510,52 @@ Als Immissionsgrenzwert der Deposition zum dauerhaften Schutz der menschlichen G
 | Cadmium im Staubniederschlag | 0,002 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12140739","since":"1998-04-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40019231","since":"2001-07-07"} -->
 
 Anlage 3: Ozon
 zu § 3 Abs. 2
-Als Zielwert der Konzentration zum dauerhaften Schutz der menschlichen Gesundheit gilt für den Luftschadstoff Ozon der Wert von 0,110 mg/m3 als Mittelwert während acht Stunden.
+Als Zielwert der Konzentration zum dauerhaften Schutz der menschlichen Gesundheit gilt für den Luftschadstoff Ozon der Wert von 110 µg/m3 als Mittelwert während acht Stunden.
 Die Konzentrationen müssen kontinuierlich gemessen werden.
 Der Mittelwert über acht Stunden ist gleitend; er wird viermal täglich anhand der acht Stundenwerte (0-8 Uhr, 8-16 Uhr, 16-24 Uhr, 12-20 Uhr) berechnet.
-Allgemeine Bestimmungen (zu Anlagen 1, 2 und 3):
-- a) Eine Überschreitung eines Immissionsgrenzwerts eines bestimmten Luftschadstoffes liegt unter Berücksichtigung der in Anlage 1 für SO2 betreffend den HMW festgelegten Ausnahme dann vor, wenn bei einem Immissionsgrenzwert auch nur ein Meßwert oder ein errechneter Wert numerisch größer als der Immissionsgrenzwert ist. Ein Meßwert ist dann größer als der Immissionsgrenzwert, wenn die letzte Stelle des Immissionsgrenzwerts um die Ziffer „1“ überschritten wird; sind die Meßwerte um eine Stelle genauer angegeben, ist der Immissionsgrenzwert überschritten, wenn diese Stelle größer/gleich der Ziffer „5“ ist.
-- b) Die Konzentrationswerte in mg/m3 sind bezogen auf 20 ºC und 1013 hPa.
-- c) Die Berechnung der zur Beurteilung erforderlichen Mittelwerte hat gemäß ÖNORM M 5866 „Luftreinhaltung/Bildung und Auswertung von Immissionsmeßdaten“, ausgegeben am 1. November 1990, zu erfolgen.
-- d) Im Sinne der Anlagen 1 und 2 dieses Gesetzes steht die Bezeichnung
-  - 1. „HMW“ für Halbstundenmittelwert,
-  - 2. „MW8“ für Achtstundenmittelwert (gleitende Auswertung, Schrittfolge eine halbe Stunde),
-  - 3. „TMW“ für Tagesmittelwert,
-  - 4. „JMW“ für Jahresmittelwert.
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40019232","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
+
+Anlage 4: Alarmwerte
+zu § 3 Abs. 2a
+Als Alarmwerte gelten nachfolgende Werte:
+Schwefeldioxid:
+500 µg/m3, als gleitender Dreistundenmittelwert gemessen.
+Stickstoffdioxid:
+400 µg/m3, als gleitender Dreistundenmittelwert gemessen.
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR40019233","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
+
+Anlage 5: Zielwerte
+zu § 3 Abs. 2b
+- 1. Als Zielwert der Konzentration von PM10 gilt der Wert von 50 µg/m3 als Tagesmittelwert, der nicht öfter als siebenmal im Jahr überschritten werden darf, und der Wert von 20 µg/m3 als Mittelwert während eines Kalenderjahres.
+- 2. Als Zielwert der Konzentration von Stickstoffdioxid gilt der Wert von 80 µg/m3 als Tagesmittelwert.
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40019234","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
+
+**Anlage 6: Allgemeine Bestimmungen**
+- a) Eine Überschreitung eines Immissionsgrenzwerts eines bestimmten Luftschadstoffes liegt unter Berücksichtigung der festgelegten Überschreitungsmöglichkeiten und Toleranzmargen dann vor, wenn bei einem Immissionsgrenzwert auch nur ein Messwert oder ein errechneter Wert numerisch größer als der Immissionsgrenzwert ist. Ein Messwert ist dann größer als der Immissionsgrenzwert, wenn die letzte Stelle des Immissionsgrenzwerts um die Ziffer „1“ überschritten wird; sind die Messwerte um eine Stelle genauer angegeben, ist der Immissionsgrenzwert überschritten, wenn diese Stelle größer/gleich der Ziffer „5“ ist.
+- b) Die Konzentrationswerte für gasförmige Luftschadstoffe sind auf 20 °C und 1 013 hPa zu beziehen.
+- c) Die Berechnung der zur Beurteilung erforderlichen Mittelwerte hat gemäß folgender Tabelle zu erfolgen:
+Mindestanzahl der gültigen Halbstundenmittelwerte (HMW) zur Berechnung von Kennwerten:
+| Kennwert | Mindestanzahl der HMW |
+| Dreistundenmittelwert (MW3) | 4 |
+| Achtstundenmittelwert (MW8) | 12 |
+| Tagesmittelwert (TMW) | 401) |
+| Wintermittelwert | 75% in jeder Hälfte der Beurteilungsperiode |
+| Jahresmittelwert (JMW) | 75% sowohl im Sommer als auch im Winter |
+| Perzentile oder Summenhäufigkeitswerte | 75% in jeder Hälfte der Beurteilungsperiode |
+  - d) Im Sinne der Anlagen 1 und 2 dieses Gesetzes steht die Bezeichnung
+- 1. „HMW“ für Halbstundenmittelwert,
+- 2. „MW8“ für Achtstundenmittelwert (gleitende Auswertung, Schrittfolge eine halbe Stunde),
+- 3. „TMW“ für Tagesmittelwert,
+- 4. „JMW“ für Jahresmittelwert.
+_________________
+1) Um systematische Einflüsse (Tagesgang) zu vermeiden, sind in diesem Fall mehr als 75% der HMW des Tages erforderlich.
