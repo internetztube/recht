@@ -138,6 +138,17 @@ language_status: "official"
 (3) Zeiten nach Abs. 2 Z 1, 5 und 6 sind insgesamt nur bis zum Höchstausmaß von fünf Jahren anzurechnen. Zeiten nach Z 2 sind darüber hinaus bis zu einem Höchstausmaß von weiteren zwei Jahren anzurechnen.
 (4) Fallen anrechenbare Zeiten zusammen, so sind sie für die Bemessung der Urlaubsdauer nur einmal zu berücksichtigen.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12094758","since":"1992-12-30","amended_by":"BGBl. Nr. 836/1992"} -->
+
+**Verbrauch des Urlaubes, Verbot der Ausgabe von Heimarbeit**
+§ 21. (1) Der Zeitpunkt des Urlaubsantrittes ist zwischen dem Auftraggeber und dem Heimarbeiter unter Rücksichtnahme auf die Erfordernisse des Betriebes und die Erholungsmöglichkeiten des Heimarbeiters zu vereinbaren. Diese Vereinbarung hat so zu erfolgen, daß in jedem Beschäftigungsjahr der gebührende Urlaub verbraucht werden kann.
+(2) Für Zeiträume einer Arbeitsverhinderung gemäß § 25 darf der Urlaubsantritt nicht vereinbart werden, wenn diese Arbeitsverhinderung bereits bei Abschluß der Vereinbarung bekannt war. Geschieht dies dennoch, so gilt der Zeitraum der Arbeitsverhinderung nicht als Urlaub.
+(3) Der Urlaub kann in Teilen gewährt werden, doch darf kein Teil weniger als sechs Werktage betragen.
+(4) Hat der Heimarbeiter in Betrieben, in denen ein für ihn zuständiger Betriebsrat errichtet ist, den von ihm gewünschten Zeitpunkt für den Antritt seines Urlaubes oder eines Urlaubsteiles in der Dauer von mindestens zwölf Werktagen dem Auftraggeber mindestens drei Monate vorher bekanntgegeben und kommt eine Einigung zwischen dem Auftraggeber und dem Heimarbeiter nicht zustande, so sind die Verhandlungen unter Beiziehung des Betriebsrates fortzusetzen. Kommt auch dann keine Einigung zustande, so kann der Heimarbeiter den Urlaub zu dem von ihm vorgeschlagenen Zeitpunkt antreten, es sei denn, der Auftraggeber hat während eines Zeitraumes, der nicht mehr als acht und nicht weniger als sechs Wochen vor dem vom Heimarbeiter vorgeschlagenen Zeitpunkt des Urlaubsantrittes liegen darf, wegen des Zeitpunktes des Urlaubsantrittes die Klage beim zuständigen Arbeitsgericht eingebracht.
+(5) Der Urlaubsanspruch verjährt nach Ablauf von zwei Jahren ab Ende des Beschäftigungsjahres, in dem er entstanden ist.
+(6) Für die Dauer des Urlaubes und während dessen Ablaufes darf Heimarbeit an den Heimarbeiter nicht ausgegeben werden.
+
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR12094759","since":"1977-01-01","amended_by":"BGBl. Nr. 391/1976"} -->
 
@@ -145,6 +156,17 @@ language_status: "official"
 § 21a. (1) Erkrankt (verunglückt) ein Heimarbeiter während des Urlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so werden auf Werktage fallende Tage der Erkrankung, an denen der Heimarbeiter durch die Erkrankung arbeitsunfähig war, auf das Urlaubsausmaß nicht angerechnet, wenn die Erkrankung länger als drei Kalendertage gedauert hat.
 (2) Übt ein Heimarbeiter während seines Urlaubes eine dem Erholungszweck widersprechende Erwerbstätigkeit aus, so findet Abs. 1 keine Anwendung, wenn die Erkrankung (der Unglücksfall) mit dieser Erwerbstätigkeit in ursächlichem Zusammenhang steht.
 (3) Der Heimarbeiter hat dem Auftraggeber nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Heimarbeiter zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig erfolgt, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Bei Wiederaufnahme der Beschäftigung hat der Heimarbeiter ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn, Dauer und Ursache der Arbeitsunfähigkeit vorzulegen. Erkrankt der Heimarbeiter während eines Urlaubes im Ausland, so muß dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beigefügt sein, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung stationär oder ambulant in einer Krankenanstalt erfolgte und hierüber eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Heimarbeiter diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12094760","since":"1992-12-30","amended_by":"BGBl. Nr. 836/1992"} -->
+
+**Urlaubsentgelt**
+§ 22. (1) Während des Urlaubes gebührt dem Heimarbeiter ein Urlaubsentgelt nach Maßgabe der folgenden Bestimmungen.
+(2) Das Urlaubsentgelt beträgt bei einem Urlaubsausmaß (§ 20 Abs. 3) von zweieinhalb Werktagen für jeden Monat des Beschäftigungsverhältnisses 10 vH und bei einem Urlaubsausmaß von drei Werktagen 12 vH des Arbeitsentgeltes, das für den Urlaubszeitraum (§ 20 Abs. 2) gebührt hat.
+(3) Unter dem gemäß Abs. 2 gebührenden Arbeitsentgelt ist die Summe der Arbeitsentgelte zu verstehen, die innerhalb des Urlaubszeitraumes abzurechnen und auszuzahlen waren (§ 9).
+(4) Durch Heimarbeitsgesamtvertrag kann die Berechnung des Urlaubsentgeltes abweichend von der Bestimmung des Abs. 2 geregelt werden.
+(5) Zum Zwecke der Berechnung des Urlaubsentgeltes umfaßt das Arbeitsentgelt auch die in dem Urlaubszeitraum gebührenden Feiertagsentgelte, ein in diesem Zeitraum allfällig gezahltes Urlaubsentgelt und Entgelte gemäß § 25, es umfaßt jedoch nicht die Unkostenzuschläge.
+(6) Das Urlaubsentgelt ist bei Antritt des Urlaubes zu zahlen. Wird der Urlaub in Teilen gewährt, so ist bei Antritt jedes Teilurlaubes der entsprechende Teil des Urlaubsentgeltes zu zahlen.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR12094761","since":"1977-01-01","amended_by":"BGBl. Nr. 391/1976"} -->
@@ -441,6 +463,25 @@ S. 441,
 
 **Vollziehung**
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 24, 39 Abs. 4, 58a, 61 Abs. 2, soweit die Entbindung von der Verschwiegenheitspflicht des Vorsitzenden (Stellvertreters) der Berufungskommission in Frage kommt, der Bundesminister für Justiz, hinsichtlich des § 63 der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen der Bundesminister für soziale Verwaltung betraut.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12094816","since":"1992-12-30","amended_by":"BGBl. Nr. 836/1992"} -->
+
+Inkrafttreten
+§ 74. § 8 Abs. 2 lit. c, Abs. 3 erster Satz, Abs. 5 letzter Satz, Abs. 6 und 7, § 9 Abs. 1, § 10, § 12, § 18, § 23 Abs. 2, § 24, § 25, § 26, § 27 Abs. 1 und 2, § 27a, § 27b, § 30 Abs. 2, 4 und 5, § 32 Abs. 2 letzter Satz, § 39 Abs. 4, 5 und 7 und § 64 in der Fassung des Bundesgesetzes BGBl. Nr. 836/1992 treten mit 1. Jänner 1993 in Kraft.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12094817","since":"1992-12-30","amended_by":"BGBl. Nr. 836/1992"} -->
+
+**Übergangsbestimmungen**
+§ 75. (1) Die nach § 27b gebührenden Abfertigungsansprüche treten in Etappen in Kraft und betragen
+- 1. 10%, wenn das Heimarbeitsverhältnis spätestens mit 30. Juni 1993,
+- 2. 20%, wenn das Heimarbeitsverhältnis innerhalb des Zeitraumes vom 1. Juli 1993 bis 30. Juni 1994,
+- 3. 40%, wenn das Heimarbeitsverhältnis innerhalb des Zeitraumes vom 1. Juli 1994 bis 30. Juni 1995,
+- 4. 60%, wenn das Heimarbeitsverhältnis innerhalb des Zeitraumes vom 1. Juli 1995 bis 30. Juni 1996,
+- 5. 80%, wenn das Heimarbeitsverhältnis innerhalb des Zeitraumes vom 1. Juli 1996 bis 30. Juni 1997,
+- 6. 100%, wenn das Heimarbeitsverhältnis ab dem 1. Juli 1997 endet.
+(2) Für die Entstehung des Anspruches auf Abfertigung sind Zeiten vor dem 1. Jänner 1993 nur zu berücksichtigen, wenn sie ununterbrochen sind.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161141","since":"1984-01-01"} -->
