@@ -59,35 +59,37 @@ language_status: "official"
 (4) Als „Momentanwert“ wird ein Kurzzeitwert bezeichnet, dessen Höhe in seinem Beurteilungszeitraum zu keiner Zeit, das ist die nach dem Stand der Technik kürzestmögliche Mess- oder Anzeigezeit des Messverfahrens, überschritten werden darf.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40020031","since":"2001-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR40050741","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
 
 **MAK-Werte für biologisch inerte Schwebstoffe**
 § 5. (1) Treten in der Luft am Arbeitsplatz Schwebstoffe auf, die außer der Eigenschaft „biologisch inert“ keine anderen gesundheitsgefährdenden Eigenschaften im Sinne des § 40 Abs. 3 ASchG aufweisen, gelten die folgenden MAK-Werte.
-(2) Der MAK-Wert für biologisch inerte Schwebstoffe beträgt als Jahresmittelwert:
+(2) Der MAK-Wert für biologisch inerte Schwebstoffe beträgt als Tagesmittelwert:
 - 1. 15 mg/m³ einatembare Fraktion,
 - 2. 6 mg/m³ alveolengängige Fraktion.
 (3) Der MAK-Wert für biologisch inerte Schwebstoffe beträgt als Kurzzeitwert:
-- 1. 30 mg/m³ einatembare Fraktion in einem Beurteilungszeitraum von einer Stunde. Wird während dieses Beurteilungszeitraumes ein Konzentrationswert von 15 mg/m³ überschritten, so darf der Tagesmittelwert nicht über 15 mg/m³ liegen. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
-- 2. 12 mg/m³ alveolengängige Fraktion in einem Beurteilungszeitraum von einer Stunde. Wird während dieses Beurteilungszeitraumes ein Konzentrationswert von 6 mg/m³ überschritten, so darf der Tagesmittelwert nicht über 6 mg/m³ liegen. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
+- 1. 30 mg/m³ einatembare Fraktion in einem Beurteilungszeitraum von einer Stunde. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
+- 2. 12 mg/m³ alveolengängige Fraktion in einem Beurteilungszeitraum von einer Stunde. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40020032","since":"2001-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR40050742","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
 
 **MAK-Werte für Kohlenwasserstoffdämpfe**
 § 6. (1) Treten in der Luft am Arbeitsplatz Dampfgemische von ausschließlich kohlenstoff- und wasserstoffhaltigen Kohlenwasserstoffen auf, gelten die folgenden MAK-Werte.
 (2) Der MAK-Wert für Kohlenwasserstoffdämpfe beträgt als Tagesmittelwert:
-- 1. 350 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von weniger als 1% und an n-Hexan von weniger als 5%;
-- 2. 200 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von 1 bis 25% und an n-Hexan von weniger als 5%;
-- 3. 50 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von mehr als 25%;
-- 4. 50 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an n-Hexan von 5% oder mehr.
-- 5. Die in Z 1 bis 4 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkeit zu verstehen.
-(3) In folgenden Fällen gilt der niedrigste nach Abs. 2 Z 1 bis 4 jeweils in Betracht kommende MAK-Wert:
-- 1. wenn die Zuordnung eines Kohlenwasserstoffgemisches zu Abs. 2 Z 1 bis 4 nicht bekannt ist oder
+- 1. 200 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von weniger als 1 %, an n-Hexan von weniger als 5 % und an Cyclo-/Isohexanen von weniger als 25 %,
+- 2. 70 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von 1 % bis 25 % und an Hexanen von weniger als 1 %,
+- 3. 20 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von mehr als 25 %,
+- 4. 50 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an n-Hexan von 5 % oder mehr,
+- 5. 170 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von weniger als 1 %, an n-Hexan von weniger als 5 % und an Cyclo-/Isohexanen von 25 % oder mehr.
+Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkeit zu verstehen.
+(3) In folgenden Fällen gilt der niedrigste nach Abs. 2 Z 1 bis 5 jeweils in Betracht kommende MAK-Wert:
+- 1. wenn die Zuordnung eines Kohlenwasserstoffgemisches zu Abs. 2 Z 1 bis 5 nicht bekannt ist oder
 - 2. wenn ArbeitnehmerInnen gleichzeitig den Dämpfen verschiedener Kohlenwasserstoffgemische ausgesetzt sind.
 (4) Der MAK-Wert für Kohlenwasserstoffdämpfe beträgt als Kurzzeitwert die zweifache Konzentration des Tagesmittelwertes gemäß Abs. 2 in einem Beurteilungszeitraum von 30 Minuten. Er darf innerhalb von acht Stunden höchstens viermal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
 (5) Unbeschadet des Abs. 1
 - 1. gelten gegebenenfalls die MAK-Werte oder TRK-Werte der in den Dampfgemischen enthaltenen Stoffe und
 - 2. gilt, sofern in den Dampfgemischen ein krebserzeugender Kohlenwasserstoff enthalten ist, für den kein MAK-Wert oder TRK-Wert festgelegt ist, die Verpflichtung, gemäß § 45 Abs. 7 ASchG dafür zu sorgen, dass die Konzentration dieses Stoffes in der Luft am Arbeitsplatz stets so gering wie möglich ist.
+(6) Liefert ein Messverfahren zur Ermittlung der Kohlenwasserstoffdämpfe gemäß § 6 GKV 2003 Ergebnisse in der Einheit mg/m³, so ist unter Zugrundelegung der Molmasse von Octan auf die Einheit ml/m³ umzurechnen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40020033","since":"2001-10-01"} -->
@@ -250,10 +252,10 @@ language_status: "official"
 (3) Alle ArbeitnehmerInnen, die Reinigungsarbeiten von Holzstaub durchführen, sind in der korrekten Beseitigung der Staubablagerungen zu unterweisen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40020045","since":"2001-10-01"} -->
+<!-- {"label":"§ 19","id":"NOR40050743","since":"2004-04-01"} -->
 
-**Buchen- oder Eichenholzstaub: Umluftverbot und Ausnahmen**
-§ 19. (1) Für Holzstaub gilt das Umluftverbot (§ 15 Abs. 1) nur dann, wenn in der Arbeitsstätte eine Bearbeitung oder Verarbeitung von Buchen- oder Eichenholz in erheblichem Umfang (§ 20) erfolgt.
+**Hartholzstaub: Umluftverbot und Ausnahmen**
+§ 19. (1) Für Holzstaub gilt das Umluftverbot (§ 15 Abs. 1) nur dann, wenn in der Arbeitsstätte eine Bearbeitung oder Verarbeitung von Hartholz in erheblichem Umfang (§ 20) erfolgt. Als Hartholz im Sinne der §§ 19 und 20 gelten insbesondere die in Anhang V (Hartholz-Liste) angeführten Harthölzer.
 (2) Bei Klimaanlagen, Lüftungsanlagen oder Absaugeinrichtungen (Absauganlagen oder Absauggeräten) mit Abluftführung ins Freie gilt das Umluftverbot für Holzstaub nicht, wenn die Luftrückführung zur Wärmerückgewinnung während der Heizperiode genutzt wird, die belastete Luft nicht in vorher unbelastete Arbeitsbereiche geführt wird und die Voraussetzungen nach Abs. 4 Z 1 oder Z 2 vorliegen.
 (3) Bei Absauggeräten ohne Abluftführung ins Freie gilt das Umluftverbot für Holzstaub nicht, wenn die belastete Luft nicht in vorher unbelastete Arbeitsbereiche geführt wird, die Voraussetzungen nach Abs. 4 Z 1 oder Z 2 vorliegen und
 - 1. wegen der räumlichen Beengtheit keine Absaugeinrichtung mit Abluftführung ins Freie installiert werden kann oder
@@ -269,24 +271,24 @@ language_status: "official"
   - c) die gesamte Staubbeladung in der rückgeführten Luft darf insgesamt 1 mg/m³ nicht überschreiten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40020046","since":"2001-10-01"} -->
+<!-- {"label":"§ 20","id":"NOR40050744","since":"2004-04-01"} -->
 
-**Buchen- oder Eichenholzstaub: Erheblicher Umfang**
-§ 20. (1) Eine Bearbeitung oder Verarbeitung von Buchen- oder Eichenholz in erheblichem Umfang liegt vor, wenn der Anteil an Buchen- oder Eichenholz 10% des Volumens der Fertigmenge überschreitet. Die Fertigmenge ist die um den Verschnitt verminderte Rohmenge. Die Rohmenge ist der Rauminhalt in m³ der verarbeiteten Rohstoffe, berechnet als Jahresdurchschnittswert aus dem Verbrauch der letzten zwei Jahre.
-(2) Der/die ArbeitgeberIn hat zunächst den Anteil an Buchen- oder Eichenholz in der Rohmenge zu berechnen und in Prozent des Volumens der Rohmenge anzugeben. Die Rohmenge besteht aus den innerhalb der letzten zwei Jahre durchschnittlich verbrauchten Mengen an
-- 1. Massivholz in m³, ausgenommen Buchen- und Eichenholz,
-- 2. Massivholz Buche- und Eiche in m³,
-- 3. Holzwerkstoffen in m³, abzüglich des Anteils an Buchen- oder Eichenholz in Holzwerkstoffen und dem
-- 4. Anteil an Buchen- oder Eichenholz in m³ in Holzwerkstoffen.
-(3) Abweichend von Abs. 2 Z 3 und 4 sind mit Buchen- oder Eichenholz furnierte Platten bei der Durchführung von Schleifarbeiten dem Buchen- und Eichenholz zuzuordnen. Im Übrigen sind Holzwerkstoffe, die in unterschiedlichen Anteilen Buchen- oder Eichenholz enthalten, gesondert anzugeben, wobei für jeden Holzwerkstoff der jeweilige Anteil an Buchen- oder Eichenholz anzuführen ist. Wenn keine Angaben der HerstellerInnen oder ImporteurInnen vorliegen, ist ein Anteil an Buchen- und Eichenholz von 20% anzunehmen.
-(4) Beträgt der Anteil an Buchen- und Eichenholz maximal 10% des Volumens der Rohmenge, ist damit der Nachweis erbracht, dass der Anteil an Buchen- oder Eichenholz 10% des Volumens der Fertigmenge nicht überschreitet. Da in diesem Fall kein erheblicher Anteil an Buchen- oder Eichenholz vorliegt, gilt das Umluftverbot nicht.
-(5) Beträgt der Anteil an Buchen- und Eichenholz mehr als 13% des Volumens der Rohmenge, ist damit der Nachweis erbracht, dass der Anteil an Buchen- oder Eichenholz 10% des Volumens der Fertigmenge überschreitet. Da in diesem Fall ein erheblicher Anteil an Buchen- oder Eichenholz vorliegt, gilt das Umluftverbot.
-(6) Beträgt der Anteil an Buchen- und Eichenholz mehr als 10% bis einschließlich 13% des Volumens der Rohmenge, ist in einem zweiten Berechnungsgang aus der Rohmenge die Fertigmenge zu ermitteln und danach der darin enthaltene Anteil an Buchen- oder Eichenholz zu bestimmen und in Prozent des Volumens der Fertigmenge anzugeben.
+**Hartholzstaub: Erheblicher Umfang**
+§ 20. (1) Eine Bearbeitung oder Verarbeitung von Hartholz in erheblichem Umfang liegt vor, wenn der Anteil an Hartholz 10% des Volumens der Fertigmenge überschreitet. Die Fertigmenge ist die um den Verschnitt verminderte Rohmenge. Die Rohmenge ist der Rauminhalt in m³ der verarbeiteten Rohstoffe, berechnet als Jahresdurchschnittswert aus dem Verbrauch der letzten zwei Jahre.
+(2) Der/die ArbeitgeberIn hat zunächst den Anteil an Hartholz in der Rohmenge zu berechnen und in Prozent des Volumens der Rohmenge anzugeben. Die Rohmenge besteht aus den innerhalb der letzten zwei Jahre durchschnittlich verbrauchten Mengen an
+- 1. Massivholz in m³, ausgenommen Hartholz,
+- 2. Massivholz Hartholz in m³,
+- 3. Holzwerkstoffen in m³, abzüglich des Anteils an Hartholz in Holzwerkstoffen, und dem
+- 4. Anteil an Harthölzern in m³ in Holzwerkstoffen.
+(3) Abweichend von Abs. 2 Z 3 und 4 sind mit Harthölzern furnierte Platten bei der Durchführung von Schleifarbeiten dem Hartholz zuzuordnen. Im Übrigen sind Holzwerkstoffe, die in unterschiedlichen Anteilen Harthölzer enthalten, gesondert anzugeben, wobei für jeden Holzwerkstoff der jeweilige Anteil an Harthölzern anzuführen ist. Wenn keine Angaben der HerstellerInnen oder ImporteurInnen vorliegen, ist ein Anteil an Hartholz von 20 % anzunehmen.
+(4) Beträgt der Anteil an Hartholz maximal 10% des Volumens der Rohmenge, ist damit der Nachweis erbracht, dass der Anteil an Hartholz 10% des Volumens der Fertigmenge nicht überschreitet. Da in diesem Fall kein erheblicher Anteil an Hartholz vorliegt, gilt das Umluftverbot nicht.
+(5) Beträgt der Anteil an Hartholz mehr als 13% des Volumens der Rohmenge, ist damit der Nachweis erbracht, dass der Anteil an Hartholz 10% des Volumens der Fertigmenge überschreitet. Da in diesem Fall ein erheblicher Anteil an Hartholz vorliegt, gilt das Umluftverbot.
+(6) Beträgt der Anteil an Hartholz mehr als 10% bis einschließlich 13% des Volumens der Rohmenge, ist in einem zweiten Berechnungsgang aus der Rohmenge die Fertigmenge zu ermitteln und danach der darin enthaltene Anteil an Hartholz zu bestimmen und in Prozent des Volumens der Fertigmenge anzugeben.
 (7) Zur Berechnung der Fertigmenge sind als Verschnitt jeweils abzuziehen:
-- 1. von der in der Rohmenge enthaltenen Menge an Massivholz in m³ (ausgenommen Buchen- und Eichenholz): 40%;
-- 2. von der in der Rohmenge enthaltenen Menge an Massivholz Buche- und Eiche, in m³: 60%;
-- 3. von den in der Rohmenge enthaltenen Holzwerkstoffen, einschließlich dem Anteil an Buchen- und Eichenholz, in m³: 10%.
-(8) Die verbleibenden Holzmengen und Holzwerkstoffmengen bilden die Fertigmenge. Überschreitet der Anteil an Buchen- oder Eichenholz 10% des Volumens der Fertigmenge, liegt Buchen- oder Eichenholz in erheblichem Umfang vor, es gilt daher das Umluftverbot.
+- 1. von der in der Rohmenge enthaltenen Menge an Massivholz in m³ (ausgenommen Hartholz): 40%;
+- 2. von der in der Rohmenge enthaltenen Menge an Massivhartholz in m³: 60%;
+- 3. von den in der Rohmenge enthaltenen Holzwerkstoffen einschließlich des Anteils an Hartholz in m³: 10%.
+(8) Die verbleibenden Holzmengen und Holzwerkstoffmengen bilden die Fertigmenge. Überschreitet der Anteil an Hartholz 10% des Volumens der Fertigmenge, liegt Hartholz in erheblichem Umfang vor, es gilt daher das Umluftverbot.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40050745","since":"2004-03-11","amended_by":"BGBl. II Nr. 119/2004"} -->
@@ -302,29 +304,32 @@ language_status: "official"
 (5) Die Bezeichnungen der §§ 19 und 20 im Inhaltsverzeichnis, § 5 Abs. 2 erster Satz und Abs. 3 Z 1 und 2, § 6 Abs. 2, Abs. 3 erster Satz, Abs. 3 Z 1 und Abs. 6, die Überschrift zu § 19, § 19 Abs. 1, § 20 samt Überschrift, Anhang I/2003 (Stoffliste), Anhang II/2003 (TRK-Liste), Anhang III/2003 (Liste krebserzeugender Arbeitsstoffe) in der Fassung BGBl. II Nr. 119/2004 sowie Anhang V/2003 (Hartholz-Liste) treten mit dem ersten auf die Kundmachung dieser Verordnung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40040064","since":"2003-09-01","amended_by":"BGBl. II Nr. 184/2003"} -->
+<!-- {"label":"Anl. 1","id":"NOR40050749","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
 
 **Anhang I/2003**
 STOFFLISTE
-(Anm.: Anhang I/2003 als PDF dokumentiert)
+(Anm.: Anhang I/2003 und Änderung als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40040065","since":"2003-09-01","amended_by":"BGBl. II Nr. 184/2003"} -->
+<!-- {"label":"Anl. 2","id":"NOR40050747","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
 
 **Anhang II/2003**
 TRK-LISTE
-(Anm.: Anhang II/2003 als PDF dokumentiert)
+(Anm.: Anhang II/2003 und Änderung als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40040066","since":"2003-09-01","amended_by":"BGBl. II Nr. 184/2003"} -->
+<!-- {"label":"Anl. 3","id":"NOR40050748","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
 
 **Anhang III/2003**
 **LISTE KREBSERZEUGENDER ARBEITSSTOFFE**
 **A Eindeutig als krebserzeugend ausgewiesene Arbeitsstoffe**
-**A1 Stoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen:**
+- A1 Stoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen:
 4-Aminobiphenyl und seine Salze
-Arsentrioxid und Arsenpentoxid, arsenige Säure, Arsensäure und ihre Salze, zB Bleiarsenat, Calciumarsenat
-Asbest (Chrysotil; Aktinolith, Amosit, Anthophyllit, Krokydolith, Tremolit) als Feinstaub und asbesthaltiger Feinstaub
+Arsentrioxid und Arsenpentoxid, arsenige Säure, Arsensäure und ihre Salze, zB Bleiarsenat,
+Calciumarsenat
+Asbest (Chrysotil; Aktinolith, Amosit, Anthophyllit, Krokydolith, Tremolit) als Feinstaub und
+asbesthaltiger
+Feinstaub
 Benzidin und seine Salze
 Benzol
 Bis(chlormethyl)ether
@@ -333,10 +338,11 @@ Bis(chlormethyl)ether
 N-Methyl-bis(2-chlorethyl)amin
 Monochlordimethylether
 2-Naphthylamin und seine Salze
-Nickel (Staub/Aerosole von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxid und Nickelcarbonat)
+Nickel (Staub/Aerosole von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxid und
+Nickelcarbonat)
 Vinylchlorid
 Zinkchromat
-**A2 Stoffe, die sich bislang nur im Tierversuch als krebserzeugend erwiesen haben, und zwar unter Bedingungen, die der möglichen Exponierung des Menschen am Arbeitsplatz vergleichbar sind bzw. aus denen Vergleichbarkeit abgeleitet werden kann:**
+- A2 Stoffe, die sich bislang nur im Tierversuch als krebserzeugend erwiesen haben, und zwar unter Bedingungen, die der möglichen Exponierung des Menschen am Arbeitsplatz vergleichbar sind bzw. aus denen Vergleichbarkeit abgeleitet werden kann:
 Acrylamid
 Acrylnitril
 1-Allyloxy-2,3-epoxypropan
@@ -354,14 +360,16 @@ Beryllium und seine Verbindungen
 Bromethan
 1,3-Butadien
 2,4-Butansulton
-Cadmium und seine Verbindungen, Cadmiumchlorid, Cadmiumoxid, Cadmiumsulfat, Cadmiumsulfid und andere bioverfügbare Verbindungen
+Cadmium und seine Verbindungen, Cadmiumchlorid, Cadmiumoxid, Cadmiumsulfat, Cadmiumsulfid
+und andere bioverfügbare Verbindungen
 p-Chloranilin
 1-Chlor-2,3-epoxypropan (Epichlorhydrin)
 Chlorfluormethan
 N-Chlorformyl-morpholin
 Chlorierte Dibenzodioxine und -furane
 α-Chlortoluol; siehe auch auch α-Chlortoluole in Anhang III C Ziffer 5
-Chrom(VI)-Verbindungen (in Form von Staub/Aerosole); als Beispiele seien genannt: Alkalichromate, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Chromtrioxid, Strontiumchromat.
+Chrom(VI)-Verbindungen (in Form von Staub/Aerosole); als Beispiele seien genannt: Alkalichromate,
+Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Chromtrioxid, Strontiumchromat.
 Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bleichromat (s. III B), Bariumchromat [aber Zinkchromat in A 1].
 Chrysen
 Cobalt und seine Verbindungen
@@ -386,8 +394,10 @@ E- und Z-1,3-Dichlorpropen (cis- und trans-)
 α,α-Dichlortoluol; s. auch α-Chlortoluole in Anhang III C Ziffer 5
 Diethylsulfat
 Diglycidylresorcinether
-3,3′-Dimethoxybenzidin (o-Dianisidin) und seine Salze 3,3`-Dimethylbenzidin (o-Tolidin) und seine Salze Dimethylcarbamidsäurechlorid
-3,3′-Dimethyl-4,4`-diaminodiphenylmethan
+3,3′-Dimethoxybenzidin (o-Dianisidin) und seine Salze
+3,3′-Dimethylbenzidin (o-Tolidin) und seine Salze
+Dimethylcarbamidsäurechlorid
+3,3′-Dimethyl-4,4'-diaminodiphenylmethan
 1,1-Dimethylhydrazin
 1,2-Dimethylhydrazin
 Dimethylsulfamoylchlorid
@@ -440,11 +450,11 @@ Styroloxid
 Sulfallat (ISO)
 2,3,7,8-Tetrachlordibenzo-p-dioxin
 Tetranitromethan
-4,4`-Thiodianilin
+4,4′-Thiodianilin
 o-Toluidin und seine Salze
 2,4-Toluylendiamin
 2,3,4-Trichlor-1-buten
-α, α, α-Trichlortoluol (Benzotrichlorid); s. auch α-Chlortoluole in Anhang III C Ziffer 5
+α,α,α-Trichlortoluol (Benzotrichlorid); s. auch α-Chlortoluole in Anhang III C Ziffer 5
 2,4,5-Trimethylanilin
 4-Vinyl-1,2-cyclohexendiepoxid
 N-Vinyl-2-pyrrolidon
@@ -517,8 +527,8 @@ Vinylacetat
 - 2) Arsen- oder teerhaltige Salben gelten als eindeutig krebserzeugend.
 - 3) Arzneimittel, denen ein gentoxischer therapeutischer Wirkungsmechanismus zugrunde liegt, wie insbesondere alkylierende Zytostatika, gelten als eindeutig krebserzeugend.
 - 4) Azofarbmittel, die eine im Stoffwechsel freisetzbare kanzerogene Arylaminkomponente enthalten, gelten entsprechend der Aminkomponente als krebserzeugend.
-- 5) Gemische aus α-Chlortoluol, α, α-Dichlortoluol, α, α, α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe.
-- 6) Buchen- oder Eichenholzstäube gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
+- 5) Gemische aus α-Chlortoluol, α,α-Dichlortoluol, α,α,α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe.
+- 6) Hartholzstäube gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
 - 7) Pyrolyseprodukte aus organischem Material, die eindeutig krebserzeugende polycyclische aromatische Kohlenwasserstoffe beinhalten, gelten als eindeutig krebserzeugend. Dazu gehören insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereirohgase sowie Dieselmotoremissionen. Steinkohlenruß gilt ebenfalls als eindeutig krebserzeugend.
 - 8) Arbeitsstoffe gelten jedenfalls als eindeutig krebserzeugend, wenn sie entstehen
   - 1. beim Starke-Säure-Verfahren bei der Herstellung von iso-Propanol oder
@@ -526,11 +536,12 @@ Vinylacetat
 - 9) Isopropylöl (Rückstand aus der iso-Propanol-Herstellung) gilt als Arbeitsstoff mit begründetem Verdacht auf krebserzeugendes Potential, außer es trifft 8.1. zu.
 - 10) Kühlschmierstoffe, die Nitrit oder nitritliefernde Verbindungen und Reaktionspartner für die Nitrosaminbildung enthalten, gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
 - 11) Künstliche Mineralfasern gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. Dies gilt nicht, wenn nachgewiesen wird, dass der Stoff eine der nachstehenden Voraussetzungen erfüllt:
-  - a) Mit einem kurzfristigen Inhalationsbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 µm weniger als zehn Tage beträgt.
-  - b) Mit einem kurzfristigen Intratrachealbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 µm weniger als 40 Tage beträgt.
+  - a) Mit einem kurzfristigen Inhalationsbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als zehn Tage beträgt.
+  - b) Mit einem kurzfristigen Intratrachealbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als 40 Tage beträgt.
   - c) Ein geeigneter Intraperitonealtest hat keine Anzeichen von übermäßiger Karzinogenität zum Ausdruck gebracht.
   - d) Abwesenheit von relevanter Pathogenität oder von neoplastischen Veränderungen bei einem geeigneten Langzeitinhalationstest.
-Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 µm. Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß § 4 der Chemikalienverordnung, BGBl. II Nr. 81/2000, in Verbindung mit Anhang B, Teil 1, Punkt 4.2.1 ChemV, als „Krebserzeugend, Kategorie 1 oder 2“ einzustufen sind, als eindeutig krebserzeugend.
+Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 μm.
+Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß § 4 der Chemikalienverordnung, BGBl. II Nr. 81/2000, in Verbindung mit Anhang B, Teil 1, Punkt 4.2.1 ChemV, als „Krebserzeugend, Kategorie 1 oder 2“ einzustufen sind, als eindeutig krebserzeugend.
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40020051","since":"2001-10-01"} -->
@@ -582,3 +593,42 @@ Tischoberfräsmaschinen
 Tisch- und Formatkreissägen (inklusive Paneelkreissägen), sofern kein passender Nachrüstsatz lieferbar
 Topfbandbohrmaschinen
 Zapfen- und Schlitzmaschinen
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR40050746","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
+
+**ANHANG V/2003**
+| HARTHOLZ-LISTE |
+| (gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995) |
+**Harthölzer sind insbesondere:**
+Afrikanisches Mahagony (Khaya)
+Afrormosioa (Pericopis Elata)
+Ahorn (Acer)
+Balsa (Ochroma)
+Birke (Betula)
+Brasilianisches Rosenholz (Dalbergia Nigra)
+Buche (Fagus)
+Ebenholz (Diospyros)
+Eiche (Quercus)
+Erle (Alnus)
+Esche (Fraxinus)
+Hickory (Carya)
+Iroko (Chlorophora Excelsa)
+Kastanie (Castanea)
+Kaurikiefer (Agathis Australis)
+Kirsche (Prunus)
+Limba (Terminalia Superba)
+Linde (Tilia)
+Mansonia (Mansonia)
+Meranti (Shorea)
+Nyaoth (Palaquium Hexandrum)
+Obeche (Triplochiton Scleroxylon)
+Palisander (Dalbergia)
+Pappel (Populus)
+Platane (Platanus)
+Rimu, Red Pine (Dacrydium Cupressinum)
+Teak (Tectona Grandis)
+Ulme (Ulmus)
+Walnuss (Juglans)
+Weide (Salix)
+Weißbuche (Carpinus)
