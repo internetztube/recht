@@ -87,12 +87,12 @@ Die Gemeinden sind verpflichtet, alle im Gemeindegebiet gehaltenen Hunde in eine
 (2) Bei Durchführung der Hundebestandsaufnahme sind die Grundstückseigentümer und ihre Stellvertreter sowie die Haushaltsvorstände (Betriebsinhaber) und deren Stellvertreter zur wahrheitsgemäßen Ausfüllung der Nachweisungen über die Hunde innerhalb der vorgeschriebenen Frist verpflichtet. Durch diese Eintragung wird die Verpflichtung zur ordnungsgemäßen An- und Abmeldung (§ 6) nicht berührt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40010229","since":"1983-01-01","amended_by":"LGBl. Nr. 11/1982"} -->
+<!-- {"label":"§ 9","id":"LBG40010230","since":"1994-01-01","amended_by":"LGBl. Nr. 4/1994"} -->
 
 **§ 9**
 **Hundemarken**
-(1) Für jeden Hund, für den nach den Bestimmungen dieses Gesetzes eine Abgabe zu entrichten ist, ist dem Hundehalter jährlich von der Gemeinde eine Hundemarke gegen Ersatz der Anschaffungskosten auszufolgen. Bei Verlust oder der Marke wird dem Hundehalter auf seinen Antrag gegen Ersatz der Anschaffungskosten eine Ersatzmarke ausgefolgt.
-(2) Die Hunde müssen diese Hundemarken an einem nicht abstreifbaren Halsband oder Brustgeschirr in- und außerhalb des Hauses oder Hofes tragen. Hundemarken, deren Geltungsdauer abgelaufen ist, oder andere den amtlichen Hundemarken ähnliche Marken dürfen den Hunden nicht angelegt werden. Bis zur Ausgabe der neuen Marken hat der Hund die alte Marke zu tragen.
+(1) Für jeden Hund, für den nach den Bestimmungen dieses Gesetzes eine Abgabe zu entrichten ist, hat die Gemeinde dem Hundehalter eine Hundemarke auszufolgen. Bei Verlust oder bei Beschädigung der Hundemarke, durch die das Markenzeichen unleserlich wird, hat der Hundehalter binnen zwei Wochen die Ausfolgung einer Ersatzmarke zu beantragen. Die Kosten für die Anschaffung der Hundemarke und der Ersatzmarke trägt der Hundehalter.
+(2) Die Hunde müssen diese Hundemarken an einem nicht abstreifbaren Halsband oder Brustgeschirr in- und außerhalb des Hauses oder Hofes tragen. Hundemarken, deren Geltungsdauer abgelaufen ist, oder andere den amtlichen Hundemarken ähnliche Marken dürfen den Hunden nicht angelegt werden.
 (3) Hunde, die auf der Straße, in nicht abschließbaren Höfen oder anderen öffentlich zugänglichen Orten ohne giltige Hundemarke angetroffen werden, können durch Beauftragte der Gemeinde eingefangen werden. Meldet sich der Halter des Hundes auf öffentliche Bekanntmachung nicht innerhalb einer Woche, oder unterläßt er es, den Hund durch Zahlung einer vom Gemeinderat festzusetzenden Fanggebühr, einer Unkostenvergütung für die Aufbewahrung des Hundes und der etwa rückständigen Hundeabgaben auszulösen, so kann die Gemeinde über den Hund frei verfügen.
 
 ## § 10
