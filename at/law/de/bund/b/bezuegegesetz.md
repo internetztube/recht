@@ -682,12 +682,14 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Europäischen Parlaments, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Europäischen Parlaments nur dann bei der Ermittlung des Ruhe(Versorgungs)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 6 § 44n
-<!-- {"label":"Art. 6 § 44n","id":"NOR40014182","since":"2001-01-01","amended_by":"BGBl. I Nr. 128/2000"} -->
+<!-- {"label":"Art. 6 § 44n","id":"NOR40042229","since":"2003-07-01","amended_by":"BGBl. I Nr. 38/2003"} -->
 
-Artikel VIb
+**Artikel VIb**
 § 44n. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
-- 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz” tritt der Ausdruck „monatlich wiederkehrende Geldleistungen nach den Art. IV bis VIa dieses Bundesgesetzes”.
-- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich um jeweils 4,7 Prozentpunkte.
+- 1. An die Stelle des Ausdrucks “monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz” tritt der Ausdruck “monatlich wiederkehrende Geldleistungen nach den Art. IV bis VIa dieses Bundesgesetzes.
+- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich
+  - a) für die unter der monatlichen Höchstbeitragsgrundlage nach § 45 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen um jeweils 4,7 Prozentpunkte und
+  - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen um jeweils 11,7 Prozentpunkte.
 
 ## Art. 7 § 45
 <!-- {"label":"Art. 7 § 45","id":"NOR40014183","since":"2000-12-30","amended_by":"BGBl. I Nr. 128/2000"} -->
