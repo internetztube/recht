@@ -82,14 +82,12 @@ language_status: "official"
 - 1. des § 116 des Gewerblichen Sozialversicherungsgesetzes gelten als Ersatzzeiten in der Pensionsversicherung nach § 2 nur die in dessen Abs. 1 Z 2 bis 6, Abs. 2 und Abs. 7 angeführten Zeiten mit der Maßgabe, daß an die Stelle der selbständigen Erwerbstätigkeit im Sinne des § 116 Abs. 1 Z. 1 des Gewerblichen Sozialversicherungsgesetzes die freiberufliche selbständige Erwerbstätigkeit im Sinne des § 2 zu treten hat;
 - 2. des § 117 des Gewerblichen Sozialversicherungsgesetzes ist der Beitragssatz nach § 8 dieses Bundesgesetzes heranzuziehen.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR12098450","since":"1991-04-01"} -->
+## § 12
+<!-- {"label":"§ 12","id":"NOR12098448","since":"1993-07-01","amended_by":"BGBl. Nr. 338/1993"} -->
 
-**Alterspension**
-§ 14. (1) Neben den Voraussetzungen des § 130 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes ist weitere Voraussetzung für den Anspruch auf Alterspension im Sinne des § 130 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes, daß die die Pflichtversicherung nach diesem Bundesgesetz begründende selbständige Erwerbstätigkeit am Stichtag (§ 113 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes) eingestellt ist.
-(2) Die Voraussetzung der Einstellung der selbständigen Erwerbstätigkeit im Sinne des Abs. 1 entfällt bei einem freiberuflich tätigen Arzt, wenn durch die Einstellung der die Pflichtversicherung begründenden Erwerbstätigkeit die ausreichende ärztliche Versorgung am Ort und im Einzugsgebiet der Niederlassung nicht mehr sichergestellt wäre.
-(3) Die Erfüllung der in Abs. 2 genannten Voraussetzungen ist durch eine Bescheinigung nachzuweisen, die vom Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz nach Anhörung der für das in Betracht kommende Gebiet örtlich zuständigen Gebietskrankenkasse und Ärztekammer auszustellen ist. Die Geltung derartiger Bescheinigungen ist zu widerrufen, wenn die Voraussetzungen für deren Ausstellung weggefallen sind. Vor dem Widerruf sind die für das in Betracht kommende Gebiet örtlich zuständige Gebietskrankenkasse und Ärztekammer anzuhören.
-(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 157/1991)
+**Ermittlung der Bemessungsgrundlage aus den Beitragsgrundlagen**
+§ 12. (1) Bei Anwendung des § 127 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes ist für die Ermittlung der Bemessungsgrundlage als Beitragsgrundlage für Beitragszeiten nach § 20, sofern sich aus Abs. 2 nichts anderes ergibt, bei Männern der Betrag von 13 450 S, bei Frauen der Betrag von 9 415 S heranzuziehen. Diese Beträge sind mit dem jeweils für das Jahr 1979 festgestellten Aufwertungsfaktor (§ 47 des Gewerblichen Sozialversicherungsgesetzes) aufzuwerten.
+(2) Wurden jedoch die monatlichen Beiträge gemäß § 20 Abs. 9 herabgesetzt, gilt als der für die Ermittlung der Bemessungsgrundlage heranzuziehende Betrag nur jener Teil des Betrages nach Abs. 1, der dem Ausmaß des herabgesetzten Beitrages verhältnismäßig entspricht.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12098451","since":"1979-01-01"} -->
