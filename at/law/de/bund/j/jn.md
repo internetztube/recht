@@ -70,12 +70,14 @@ Die Aufzeichnungen über die Berathung und Abstimmung des Gerichtes sind in ein 
 Die zur Führung der Protokolle bei Verhandlungen und anderen gerichtlichen Amtshandlungen verwendeten Personen müssen hiezu beeidigt sein.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12020792","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 16","id":"NOR12160151","since":"1949-02-01"} -->
 
-**Gerichtskanzlei.**
-**§. 16.**
-Bei jedem Gerichte besteht eine Gerichtskanzlei. Dieser obliegt die Übernahme der an das Gericht gelangenden Acten, die Ausfertigung der gerichtlichen Entscheidungen und sonstigen Erledigungen, die Bewirkung der Zustellungen und Ladungen und die Verwahrung der gerichtlichen Acten, sowie die Vornahme aller anderen ihr durch Gesetz oder Verordnung zugewiesenen Amtshandlungen.
-(Anm.: Abs. 2 aufgehoben durch Art. I § 1, BGBl. Nr. 222/1929.)
+**III. Abschnitt**
+**Schluß- und Übergangsbestimmungen.**
+**(Anm.: aus BGBl. Nr. 20/1949, zu RGBl. Nr. 111/1895)**
+§ 16. (1) Die wegen Rechtsverletzungen nach den Bestimmungen des Gesetzes vom 12. Juli 1872, R. G. Bl. Nr. 112, bereits anhängigen Verfahren sind nach seinen Vorschriften zu Ende zu führen.
+(2) Auf Rechtsverletzungen nach den Bestimmungen des Gesetzes vom 12. Juli 1872, R. G. Bl. Nr. 112, die vor dem Wirksamkeitsbeginn dieses Gesetzes begangen wurden, wegen deren aber ein Verfahren noch nicht anhängig ist, finden die Bestimmungen dieses Bundesgesetzes Anwendung.
+(3) An Stelle der in anderen Gesetzen enthaltenen Hinweise auf das Gesetz vom 12. Juli 1872, R. G. Bl. Nr. 112, treten die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12020793","since":"1898-01-01"} -->
@@ -294,6 +296,11 @@ Verlassenschaftsangelegenheiten.
 **§. 78.**
 (1) Die den Gerichtshöfen erster Instanz zugewiesenen Klagen in Fideicommissangelegenheiten gehören vor den Gerichtshof, von welchem die Gerichtsbarkeit in den nicht streitigen Angelegenheiten des Fideicommisses in erster Instanz ausgeübt wird.
 (2) Klagen in Lehenangelegenheiten, für welche nicht der im §. 77 bezeichnete Gerichtsstand eintritt, sind, wenn das Lehen ein landesfürstliches ist und der Lehensherr an dem Streite theilnimmt, bei dem Gerichtshofe erster Instanz, in dessen Sprengel die Lehenstube ihren Sitz hat, außer diesem Falle aber bei demjenigen Gerichtshofe erster Instanz anzubringen, in dessen Sprengel das Lehen gelegen ist.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12020862","since":"1949-02-01"} -->
+
+§ 80. (Anm.: Aufgehoben durch Art. III § 15, BGBl. Nr. 20/1949)
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12020863","since":"1898-01-01"} -->
