@@ -452,14 +452,14 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12104007","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 26","id":"NOR12105364","since":"1990-06-20","amended_by":"BGBl. Nr. 364/1991"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 und 8 - dem Tag der Anstellung vorangesetzt werden:
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
 - b) die sonstigen Zeiten zur Hälfte.
 (2) Gemäß Abs. 1 lit. a sind voranzusetzen:
 - 1. die Zeit, die in einer Beschäftigung mit mindestens der Hälfte des für Vollbeschäftigte vorgeschriebenen Ausmaßes entweder in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder im Lehrberuf an einer inländischen öffentlichen Schule oder an einer mit Öffentlichkeitsrecht ausgestatteten inländischen Privatschule zurückgelegt worden ist;
-- 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1978, BGBl. Nr. 15O, und des Zivildienstes nach dem Zivildienstgesetz 1986, BGBl. Nr. 679;
+- 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1990, BGBl. Nr. 305, und des Zivildienstes nach dem Zivildienstgesetz 1986, BGBl. Nr. 679;
 - 3. die Zeit, in der der Vertragsbedienstete auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH gehabt hat;
 - 4. die Zeit
   - a) des Unterrichtspraktikums im Sinne des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, oder der Einführung in das praktische Lehramt,
@@ -1166,9 +1166,9 @@ ABSCHNITT V
 (5) und (6) (Anm.: Gegenstandslos)
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12103546","since":"1988-10-01","amended_by":"BGBl. Nr. 342/1988"} -->
+<!-- {"label":"§ 62","id":"NOR12105370","since":"1990-06-20","amended_by":"BGBl. Nr. 364/1991"} -->
 
-§ 62. Vertragsbediensteten, die nach § 11 des Wehrgesetzes 1978 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 85d des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 85d des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
+§ 62. Vertragsbediensteten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 85d des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 85d des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12104438","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
