@@ -1200,13 +1200,13 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12107759","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12107764","since":"1993-11-27","amended_by":"BGBl. Nr. 799/1993"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 35 in der Fassung des Bundesgesetzes BGBl. Nr. 18/1993 tritt mit 1. Jänner 1993 in Kraft.
 (3) § 48 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 tritt mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren ist er jedoch noch nicht anzuwenden.
-(Anm.: Abs. 4 wurde nicht vergeben)
+(4) Der mit Bundesgesetz BGBl. Nr. 799/1993 eingefügte § 66a tritt mit 1. Jänner 1994 in Kraft. Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie dürfen jedoch erst mit 1. Jänner 1994 in Kraft treten.
 (5) § 9 Abs. 1, § 10 Abs. 1, § 18 Abs. 5 und 6, § 25 Abs. 2 bis 7, § 36 Abs. 3 lit. B sublit. b, c und e sowie § 76 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 treten mit 1. August 1993 in Kraft.
 (6) Verordnungen auf Grund des Bundesgesetzes BGBl. Nr. 502/1993 können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie dürfen jedoch erst mit dem im Abs. 5 bezeichneten Zeitpunkt in Kraft treten.
 
