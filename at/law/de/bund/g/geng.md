@@ -25,12 +25,12 @@ ihrer Mitglieder.
 (3) Die Genossenschaften gelten, sofern für sie nach § 24 ein Aufsichtsrat bestellt werden muß, als Kaufleute im Sinne des Handelsgesetzbuches, dessen Bestimmungen auf sie anzuwenden sind, soweit dieses Gesetz keine abweichenden Vorschriften enthält.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12019861","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 2","id":"NOR40014545","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2000"} -->
 
-§. 2.
+**§. 2.**
 (1) Erwerbs- und Wirthschaftsgenossenschaften können entweder mit unbeschränkter oder mit beschränkter Haftung ihrer Mitglieder errichtet werden.
 (2) Im ersten Falle haftet jeder Genossenschafter für die Verbindlichkeiten der Genossenschaft solidarisch mit seinem ganzen Vermögen, im zweiten Falle nur bis zu einem bestimmten, im Voraus festgesetzten Betrage.
-(3) Bei Erwerbs- und Wirtschaftsgenossenschaften, welche die gemeinschaftliche Beschaffung von Lebensmitteln und anderen Waren für den Haushalt im großen und deren Absatz im kleinen zum Zwecke haben (Konsumvereine), kann die Haftung auf den Geschäftsanteil beschränkt werden, wenn dieser mindestens zehn Schilling beträgt und wenn die Abgabe von Waren sowie, falls der Konsumverein Spareinlagen übernimmt, auch die Übernahme solcher statutenmäßig auf die Mitglieder beschränkt ist.
+(3) Bei Erwerbs- und Wirtschaftsgenossenschaften, welche die gemeinschaftliche Beschaffung von Lebensmitteln und anderen Waren für den Haushalt im großen und deren Absatz im kleinen zum Zwecke haben (Konsumvereine), kann die Haftung auf den Geschäftsanteil beschränkt werden, wenn dieser mindestens einen Euro beträgt und wenn die Abgabe von Waren sowie, falls der Konsumverein Spareinlagen übernimmt, auch die Übernahme solcher statutenmäßig auf die Mitglieder beschränkt ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12019862","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -261,12 +261,12 @@ Der Betrieb von Geschäften der Genossenschaft, sowie die Vertretung der Genosse
 Die Generalversammlung der Genossenschafter wird durch den Vorstand berufen, soweit nicht nach dem Genossenschaftsvertrage oder nach diesem Gesetze auch andere Personen dazu befugt sind.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12019890","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 29","id":"NOR40014546","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2000"} -->
 
-§. 29.
+**§. 29.**
 (1) Eine Generalversammlung der Genossenschafter ist außer den im Genossenschaftsvertrage ausdrücklich bestimmten Fällen zu berufen, wenn dieß im Interesse der Genossenschaft erforderlich erscheint.
-(2) Die Generalversammlung muß sofort berufen werden, wenn mindestens der zehnte Theil der Mitglieder der Genossenschaft in einer von ihnen unterzeichneten Eingabe unter Anführung des Zweckes und der Gründe darauf anträgt. Ist in dem Genossenschaftsvertrage das Recht, die Berufung einer Generalversammlung zu verlangen, einer größeren oder gringeren Zahl von Genossenschaftern beigelegt, so hat es dabei sein Bewenden.
-(3) Die zur Einberufung der Generalversammlung Verpflichteten sind hiezu erforderlichen Falles auf Begehren der Antragsteller von dem Handelsgerichte durch Geldstrafen bis zu 50.000 S zu verhalten.
+(2) Die Generalversammlung muß sofort berufen werden, wenn mindestens der zehnte Theil der Mitglieder der Genossenschaft in einer von ihnen unterzeichneten Eingabe unter Anführung des Zweckes und der Gründe darauf anträgt. Ist in dem Genossenschaftsvertrage das Recht, die Berufung einer Generalversammlung zu verlangen, einer größeren oder geringeren Zahl von Genossenschaftern beigelegt, so hat es dabei sein Bewenden.
+(3) Die zur Einberufung der Generalversammlung Verpflichteten sind hiezu erforderlichen Falles auf Begehren der Antragsteller von dem Handelsgerichte durch Geldstrafen bis zu 3 500 Euro zu verhalten.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12019891","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -557,13 +557,13 @@ Mitglieder des Vorstandes und Liquidatoren, welche den Vorschriften der §§. 79
 § 86a. Auf die Genossenschaften mit Geschäftsanteilshaftung finden die Bestimmungen über Genossenschaften mit beschränkter Haftung mit den Änderungen sinngemäß Anwendung, die sich aus der Beschränkung der Haftung auf den Geschäftsanteil ergeben.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12019950","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 87","id":"NOR40014547","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2000"} -->
 
-IV. Hauptstück.
-Strafbestimmungen.
-§. 87.
+**IV. Hauptstück.**
+**Strafbestimmungen.**
+**§. 87.**
 (1) (Aufgehoben durch BGBl. Nr. 10/1991, Art. V Z 10.)
-(2) Die Nichtbefolgung der in den §§. 14, 22 (3. Absatz), 34 (2. Absatz), 35 (1. Absatz). 49, 61-69, 71 und 77 (3. Absatz) dieses Gesetzes enthaltenen Vorschriften, sowie Unrichtigkeiten in den durch dieses Gesetz angeordneten Nachweisungen und Mittheilungen sind von dem Handelsgerichte an den Mitgliedern des Vorstandes und Aufsichtsrathes, beziehungsweise den Liquidatoren mit Ordnungsstrafen bis zu 50.000 S zu ahnden. Auch diese Ordnungsstrafen gleichwie die im §. 29 und im §. 35 (2. Absatz) erwähnten Geldstrafen fließen in den Armenfond des Ortes, an welchem die Genossenschaft ihren Sitz hat und können nicht in Arreststrafen umgeändert werden.
+(2) Die Nichtbefolgung der in den §§. 14, 22 (3. Absatz), 34 (2. Absatz), 35 (1. Absatz). 49, 61-69, 71 und 77 (3. Absatz) dieses Gesetzes enthaltenen Vorschriften, sowie Unrichtigkeiten in den durch dieses Gesetz angeordneten Nachweisungen und Mittheilungen sind von dem Handelsgerichte an den Mitgliedern des Vorstandes und Aufsichtsrathes, beziehungsweise den Liquidatoren mit Ordnungsstrafen bis zu 3 500 Euro zu ahnden. Auch diese Ordnungsstrafen gleichwie die im §. 29 und im §. 35 (2. Absatz) erwähnten Geldstrafen fließen in den Armenfond des Ortes, an welchem die Genossenschaft ihren Sitz hat und können nicht in Arreststrafen umgeändert werden.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12019951","since":"1975-01-01"} -->
