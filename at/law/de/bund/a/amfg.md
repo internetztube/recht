@@ -12,88 +12,6 @@ language_status: "official"
 
 # Arbeitsmarktförderungsgesetz
 
-## § 1
-<!-- {"label":"§ 1","id":"NOR12095836","since":"1976-07-01"} -->
-
-**Abschnitt I**
-**Aufgaben der mit der Vollziehung dieses Bundesgesetzes betrauten**
-**Dienststellen der Arbeitsmarktverwaltung**
-§ 1. (1) Die Dienststellen der Arbeitsmarktverwaltung haben im Sinne einer aktiven Arbeitsmarktpolitik zur Erreichung und Aufrechterhaltung der Vollbeschäftigung sowie zur Verhütung von Arbeitslosigkeit dadurch beizutragen, daß sie insbesondere
-- a) Personen bei der Berufswahl und bei einem angestrebten Berufswechsel beraten,
-- b) Personen bei der Erlangung eines Ausbildungs- oder Arbeitsplatzes und bei der Aufrechterhaltung ihrer Beschäftigung oder Ausbildung behilflich sind,
-- c) Dienstgebern bei der Beschaffung geeigneter Arbeitskräfte behilflich sind,
-- d) eine allenfalls notwendige Anpassung an die Erfordernisse des Ausbildungs- oder Arbeitsplatzes fördern.
-(2) Das Bundesministerium für soziale Verwaltung hat für die Arbeitsmarktbeobachtung sowie für die Arbeitsmarkt- und Berufsforschung zu sorgen.
-(3) Das Bundesministerium für soziale Verwaltung hat unter Berücksichtigung der nach Abs. 2 erarbeiteten Unterlagen und nach Anhörung des Beirates für Arbeitsmarktpolitik (§ 41) Maßnahmen für eine den wirtschaftlichen Verhältnissen angepaßte und auf die voraussichtliche wirtschaftliche Entwicklung Rücksicht nehmende Arbeitsmarktpolitik zu treffen. Dabei ist auf übergeordnete volkswirtschaftliche und soziale Gesichtspunkte gebührend Rücksicht zu nehmen.
-(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. Nr. 388/1976)
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR12095837","since":"1969-01-01"} -->
-
-§ 2. Die Dienststellen der Arbeitsmarktverwaltung haben die für Fragen der Sozial- und Wirtschaftspolitik maßgebenden Stellen über die Lage und die Entwicklung des Arbeitsmarktes in ihrem Bereich in geeigneter Weise laufend zu informieren.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR12095838","since":"1976-07-01"} -->
-
-Abschnitt II
-Berufsberatung, Vermittlung von Lehrstellen und sonstigen
-Ausbildungsplätzen
-Begriff
-§ 3. (1) Unter Berufsberatung im Sinne dieses Bundesgesetzes ist die Hilfe zu verstehen, die Personen durch Berufsaufklärung und individuelle Beratung im Hinblick auf ihre Berufswahl und ihr berufliches Fortkommen unter angemessener Berücksichtigung ihrer Fähigkeiten und ihrer Verwendungsmöglichkeiten auf dem Arbeitsmarkt geleistet wird.
-(2) Für die Berufsberatung sowie die Vermittlung von Lehrstellen und sonstigen Ausbildungsplätzen gelten nachstehende Richtlinien:
-- a) die Inanspruchnahme der Berufsberatung und ihrer Vermittlungsdienste ist freiwillig,
-- b) niemand kann gezwungen werden, eine angebotene Lehrstelle oder einen angebotenen Ausbildungsplatz anzutreten,
-- c) niemand kann gezwungen werden, eine ihm von der Berufsberatung empfohlene Person einzustellen,
-- d) die Berufsberatung und die Vermittlung von Lehrstellen und Ausbildungsplätzen sind unentgeltlich und unparteiisch durchzuführen,
-- e) bei der Berufsberatung sind die Berufswünsche und die berufliche Eignung des Ratsuchenden zu berücksichtigen, wobei auch auf die wirtschaftliche Verwendungsmöglichkeit Bedacht zu nehmen ist,
-- f) zu einer der Feststellung der Eignung des Ratsuchenden vorausgehenden psychologischen oder ärztlichen Untersuchung bedarf es der Zustimmung des Ratsuchenden, bei einem Minderjährigen auch des Erziehungsberechtigten (§ 39 des Jugendwohlfahrtsgesetzes, BGBl. Nr. 99/1954),
-- g) auf die Vermittlung einer bestimmten Lehrstelle, eines bestimmten Ausbildungsplatzes oder einer bestimmten Person besteht kein Rechtsanspruch,
-- h) auf die Vermittlung von Lehrstellen und sonstigen Ausbildungsplätzen findet die Vorschrift des § 10 lit g sinngemäß Anwendung.
-(3) Bei der Berufsberatung, insbesondere der zur Schulentlassung kommenden Schüler, ist Bedacht zu nehmen auf die im Sinne des § 2 Schulorganisationsgesetzes 1962, BGBl. Nr. 242, getroffenen Maßnahmen der Schule.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR12095839","since":"1973-05-01"} -->
-
-Durchführung der Berufsberatung
-§ 4. (1) Die Dienste der Berufsberatung sind jedermann von dem Arbeitsamt zur Verfügung zu stellen, das er in Anspruch nimmt.
-(2) Sonderdienste der Berufsberatung können vom Bundesministerium für soziale Verwaltung, von den Landesarbeitsämtern oder von einem Arbeitsamt durchgeführt werden, wenn einzelne Dienste besonders qualifiziertes Beratungspersonal erfordern und solches Personal nicht bei allen Arbeitsämtern vorhanden ist, wenn die geringe Zahl der Rat- und Arbeitsuchenden, die solche Dienste in Anspruch nehmen, die Einrichtung von Sonderdiensten bei allen Arbeitsämtern nicht rechtfertigt oder wenn die Einrichtung von Sonderdiensten im besonderen Maße zweckmäßig ist.
-(3) Zur Durchführung der Berufsberatung sind in dem hiefür erforderlichen Ausmaß insbesondere zu erstellen und zu führen:
-- a) Vormerkungen über die Ratsuchenden hinsichtlich ihrer beruflichen Befähigung und den angestrebten Beruf,
-- b) Vormerkungen über Aufträge zur Besetzung offener Lehrstellen und sonstiger Ausbildungsplätze sowie über die Arbeitsbedingungen und Voraussetzungen, unter denen sie besetzt werden sollen,
-- c) berufskundliche Unterlagen, die vor allem Berufsbilder, Berufsausbildungsrichtlinien und vergleichbare Aussagen über die Berufsanforderungen, Berufsaussichten in ihrer langfristigen volkswirtschaftlichen Entwicklung sowie Verdienstmöglichkeiten der einzelnen Berufe zu enthalten haben.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR12095840","since":"1973-05-01"} -->
-
-§ 5. (1) Den Dienststellen der Arbeitsmarktverwaltung obliegt es unter anderem, im Einvernehmen mit den Schulleitungen für die Abhaltung einer berufsaufklärenden Unterrichtung durch Berufsberater in der Schule zu sorgen, und zwar für Schüler
-- a) der 8. Schulstufe,
-- b) niedrigerer Schulstufen der Volks-, Haupt- und Sonderschulen, sofern sie durch den Besuch dieser Schulstufe das neunte Jahr der allgemeinen Schulpflicht erfüllen,
-- c) des Polytechnischen Lehrganges.
-(2) Darüber hinaus haben die Dienststellen der Arbeitsmarktverwaltung auf Ersuchen der Schulbehörde Fachleute zur Ergänzung des berufsorientierenden Unterrichtes im Polytechnischen Lehrgang zur Verfügung zu stellen und die Schule über deren Wunsch bei generellen Maßnahmen der Berufswahlvorbereitung, wie Führungen in berufskundliche Ausstellungen, in Betriebe und zu Filmveranstaltungen, zu unterstützen.
-(3) Die Vorschriften der Abs. 1 und 2 mit Ausnahme der den Polytechnischen Lehrgang betreffenden Bestimmungen gelten sinngemäß hinsichtlich der allgemeinbildenden höheren Schulen bezüglich entsprechender Maßnahmen für die Schüler der beiden letzten Schulstufen.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12095841","since":"1976-07-01"} -->
-
-§ 6. (1) Zu Beginn des Schuljahres haben die Volks-, Haupt- und Sonderschulen, die allgemeinbildenden höheren Schulen sowie die Polytechnischen Lehrgänge alle im § 5 Abs. 1 unter den lit a bis c genannten Schüler dem nach dem Standort der Schule zuständigen Arbeitsamt nach Maßgabe des Abs. 4 zu melden.
-(2) Die allgemeinbildenden höheren Schulen haben jene Schüler, die nach Erfüllung ihrer Schulpflicht die Schule verlassen, sobald dies bekannt wird, und überdies die Schüler der beiden letzten Schulstufen zu Beginn des Schuljahres dem nach dem Standort der Schule zuständigen Landesarbeitsamt nach Maßgabe des Abs. 4 zu melden.
-(3) Die berufsbildenden mittleren und höheren Schulen haben alle vorzeitig ausscheidenden Schüler dem nach ihrem Standort zuständigen Arbeitsamt nach Maßgabe des Abs. 4 zu melden.
-(4) Das Bundesministerium für soziale Verwaltung hat die Form der Meldungen und die inhaltliche Gestaltung der Formulare der Berufsberatungskarten im Einvernehmen mit dem Bundesministerium für Unterricht, soweit davon land- und forstwirtschaftliche Schulen betroffen sind, im Einvernehmen mit dem Bundesministerium für Land- und Forstwirtschaft, festzusetzen.
-(5) Die in den Abs. 1 und 2 genannten Schulen haben bei Vorliegen einer schriftlichen Einverständniserklärung des Erziehungsberechtigten (§ 39 des Jugendwohlfahrtsgesetzes, BGBl. Nr. 99/1954) des Schülers ein Lehrgutachten und, sofern vorhanden, auch ein Schularztgutachten über den betreffenden Schüler dem nach dem Standort der Schule zuständigen Arbeitsamt bzw. Landarbeitsamt für Zwecke der individuellen Berufsberatung zur Verfügung zu stellen.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR12095842","since":"1969-01-01"} -->
-
-§ 7. (1) Die Dienststellen der Arbeitsmarktverwaltung haben ein Berufsberatungsgutachten zu erstellen und an andere Stellen weiterzugeben, wenn dies durch gesetzliche Vorschriften angeordnet ist.
-(2) Überdies haben die Dienststellen der Arbeitsmarktverwaltung über Wunsch des Ratsuchenden, bei einem Minderjährigen über Wunsch des Erziehungsberechtigten (§ 39 Jugendwohlfahrtsgesetz, BGBl. Nr. 99/1954), ein Berufsberatungsgutachten zu erstellen, dessen Weitergabe an andere Stellen nur mit Zustimmung der vorgenannten Personen zulässig ist.
-(3) Alle bei Durchführung der Berufsberatung ausschließlich aus der amtlichen Tätigkeit bekanntgewordenen Tatsachen unterliegen der Geheimhaltung, soweit ihre Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten erscheint (Art. 20 Abs. 2 B-VG).
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR12095843","since":"1969-01-01"} -->
-
-§ 8. (1) Zur Durchführung der Berufsberatung sind solche Personen heranzuziehen, welche die persönliche Eignung haben und auf Grund ihrer Vorbildung die erforderlichen fachlichen Voraussetzungen besitzen.
-(2) Das Bundesministerium für soziale Verwaltung hat für die fachliche Ausbildung und Fortbildung der in der Berufsberatung tätigen Personen durch geeignete Schulungsmaßnahmen zu sorgen.
-
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12095844","since":"1990-09-07","amended_by":"BGBl. Nr. 572/1990"} -->
 
@@ -121,20 +39,13 @@ Begriff
 - i) ein Rechtsanspruch auf Vermittlung eines bestimmten Arbeitsplatzes oder einer bestimmten Arbeitskraft besteht nicht.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12095846","since":"1969-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR12108774","since":"1994-07-01"} -->
 
 § 11. (1) Eine Vermittlung in einen von Streik oder Aussperrung betroffenen Betrieb sowie die Vermittlung von streikenden oder ausgesperrten Dienstnehmern ist unzulässig.
 (2) Das nach dem Standort des Betriebes zuständige Arbeitsamt ist durch die zuständigen Interessenvertretungen der Dienstgeber von einer verfügten Aussperrung und durch die zuständigen Interessenvertretungen der Dienstnehmer von dem Ausbruch eines Streiks, sofort nach dem die Interessenvertretungen von der Aussperrung beziehungsweise dem Streik Kenntnis erlangt haben, auf kürzestem Weg zu verständigen. In gleicher Weise von der Beendigung einer Aussperrung oder eines Streiks Mitteilung zu machen.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR12095847","since":"1973-05-01"} -->
-
-Durchführung der Arbeitsvermittlung
-§ 12. (1) Die Dienste der Arbeitsvermittlung sind jedermann von dem Arbeitsamt zur Verfügung zu stellen, das er in Anspruch nimmt.
-(2) Sonderdienste der Arbeitsvermittlung können vom Bundesministerium für soziale Verwaltung, von den Landesarbeitsämtern oder von einem Arbeitsamt durchgeführt werden, wenn einzelne Dienste besonders qualifiziertes Vermittlungspersonal erfordern und solches Personal nicht bei allen Arbeitsämtern vorhanden ist, wenn die geringe Zahl der Rat- und Arbeitsuchenden, die solche Dienst in Anspruch nehmen, die Einrichtung von Sonderdiensten bei allen Arbeitsämtern nicht rechtfertigt oder wenn die Einrichtung von Sonderdiensten im besonderen Maße zweckmäßig ist.
-
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12095848","since":"1969-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR12108772","since":"1994-07-01"} -->
 
 § 13. (1) Zur Durchführung der Arbeitsvermittlung sind in dem hiefür erforderlichen Ausmaß insbesondere zu erstellen und zu führen:
 - a) Vormerkungen über die Arbeitsuchenden, ihre berufliche Befähigung und Erfahrung sowie über die angestrebte Beschäftigung,
@@ -148,18 +59,13 @@ Durchführung der Arbeitsvermittlung
 § 14. Bei der Arbeitsvermittlung dürfen nur solche Daten erhoben und verarbeitet werden, die in einem unmittelbaren sachlichen Zusammenhang mit der beabsichtigten Besetzung der offenen Stelle oder mit der beabsichtigten beruflichen Verwendung des Arbeitsuchenden stehen. Insbesondere dürfen Daten, welche ausschließlich die persönliche oder religiöse Sphäre betreffen, und Daten über die Mitgliedschaft in Parteien oder Vereinen nicht erfaßt werden. Die Aufnahme einer offenen Stelle und die Vormerkung eines Arbeitsuchenden gelten als Zustimmung zur Weitergabe der Daten an Arbeitsuchende bzw. Arbeitgeber. Bei der Weitergabe der Daten ist auf gerechtfertigte Einschränkungen, insbesondere auf sachlich gebotene Sperrvermerke, Rücksicht zu nehmen. Auf Verlangen sind den Arbeitsuchenden schriftliche Unterlagen über die konkret angebotene Stelle auszuhändigen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12095850","since":"1969-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR12109039","since":"1994-07-01"} -->
 
 § 15. (1) Zur Durchführung der Arbeitsvermittlung sind solche Personen heranzuziehen, die auf Grund ihrer beruflichen Tätigkeit oder Vorbildung die erforderliche fachliche und überdies die notwendige persönliche Eignung haben.
 (2) Die Vorschrift des § 8 Abs. 2 findet sinngemäß Anwendung.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR12095851","since":"1993-08-01"} -->
-
-§ 16. Der Bundesminister für Arbeit und Soziales hat nach Anhörung des Beirates für Arbeitsmarktpolitik zu verordnen, daß Personengruppen, deren Vermittlung im Hinblick auf ihre persönlichen Verhältnisse, wie Alter oder Behinderung oder vorzeitige Auflösung des Lehrverhältnisses, erschwert ist, bei der Arbeits- und Lehrstellenvermittlung besonders zu berücksichtigen sind. Gesetzliche Regelungen über die bevorzugte Arbeitsvermittlung werden hiedurch nicht berührt.
-
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12095852","since":"1973-05-01","amended_by":"BGBl. Nr. 173/1973"} -->
+<!-- {"label":"§ 17","id":"NOR12109040","since":"1994-07-01"} -->
 
 **Einrichtungen zur Arbeitsvermittlung außerhalb der Arbeitsmarktverwaltung**
 § 17. (1) Abweichend von der Vorschrift des § 12 kann Arbeitsvermittlung auch von karitativen Einrichtungen maßgeblicher Bedeutung sowie von den gesetzlichen Interessenvertretungen und kollektivvertragsfähigen Berufsvereinigungen hinsichtlich ihrer Mitglieder unter nachstehenden Bedingungen ausgeübt werden:
@@ -173,7 +79,7 @@ Durchführung der Arbeitsvermittlung
 (7) Die Übertragung kann vom Bundesminister für soziale Verwaltung widerrufen werden, wenn von der erteilten Befugnis während eines Zeitraumes von mindestens zwölf aufeinanderfolgenden Monaten kein Gebrauch gemacht wurde oder während eines solchen Zeitraumes Vermittlungen in so geringem Umfang vorgenommen wurden, daß dies einer Nichtausübung der Vermittlungstätigkeit gleichkommt.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12095853","since":"1992-01-01","amended_by":"BGBl. Nr. 685/1991"} -->
+<!-- {"label":"§ 17a","id":"NOR12108778","since":"1994-07-01"} -->
 
 § 17a. (1) Inhaber der Berechtigung zur Ausübung des Gewerbes der Arbeitsvermittlung dürfen, wenn sie dem zuständigen Landesarbeitsamt die beabsichtigte Aufnahme der Vermittlungstätigkeit angezeigt haben und ihnen diese nicht binnen drei Monaten aus einem der im § 17d Abs. 1 oder in einer Verordnung gemäß § 17d Abs. 3 genannten Gründe untersagt wurde, die Arbeitsvermittlung nach Maßgabe folgender Bestimmungen durchführen. Stellt das zuständige Landesarbeitsamt vor Ablauf von drei Monaten fest, daß keine Untersagungsgründe vorliegen, darf die Vermittlungstätigkeit sofort aufgenommen werden.
 (2) Die Anzeige an das zuständige Landesarbeitsamt hat zu enthalten:
@@ -198,13 +104,13 @@ Der Bundesminister für Arbeit und Soziales kann im Einvernehmen mit dem Bundesm
 (3) Für die Durchführung der Arbeitsvermittlung darf der Arbeitsvermittler keine öffentlichen Mittel in Anspruch nehmen.
 
 ## § 17c
-<!-- {"label":"§ 17c","id":"NOR12095855","since":"1992-01-01","amended_by":"BGBl. Nr. 685/1991"} -->
+<!-- {"label":"§ 17c","id":"NOR12109042","since":"1994-07-01"} -->
 
 § 17c. (1) Die Dienststellen der Arbeitsmarktverwaltung haben die Einhaltung der Bestimmungen der §§ 17a und 17b zu überwachen. Zu diesem Zweck hat der Arbeitsvermittler den Dienststellen der Arbeitsmarktverwaltung Einsicht in die Aufzeichnungen und sonstigen Unterlagen über die Vermittlungstätigkeit zu gewähren und auf Verlangen Auskunft über diese Tätigkeit zu erteilen.
 (2) Bei begründetem Verdacht auf Verletzungen von Vorschriften dieses Bundesgesetzes sind der Arbeitsmarktverwaltung Kopien oder Abschriften der in Betracht kommenden Aufzeichnungen auszufolgen.
 
 ## § 17d
-<!-- {"label":"§ 17d","id":"NOR12095856","since":"1992-01-01","amended_by":"BGBl. Nr. 685/1991"} -->
+<!-- {"label":"§ 17d","id":"NOR12108779","since":"1994-07-01"} -->
 
 § 17d. (1) Das zuständige Landesarbeitsamt hat dem Arbeitsvermittler die Ausübung der Vermittlung zu untersagen, wenn er
 - 1. für die Vermittlungstätigkeit Entgeltleistungen von Arbeitskräften fordert oder entgegennimmt oder
@@ -220,7 +126,7 @@ Der Bundesminister für Arbeit und Soziales kann im Einvernehmen mit dem Bundesm
 (3) Der Bundesminister für Arbeit und Soziales kann im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung festlegen, daß auch bei anderen Verstößen gegen wesentliche Grundsätze dieses Bundesgesetzes die Arbeitsvermittlung zu untersagen ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12095857","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
+<!-- {"label":"§ 18","id":"NOR12109041","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 § 18. (1) Der Bundesminister für soziale Verwaltung hat auf Antrag die Ausübung der entgeltlichen Arbeitsvermittlung, das ist im Sinne dieses Bundesgesetzes die auf Gewinn gerichtete Arbeitsvermittlungstätigkeit, physischen Personen ausnahmsweise für eine, mehrere oder alle der nachstehenden Vermittlungsarten zu bewilligen:
 - a) Konzertvermittlung, das ist die Vermittlung von Personen, die bei Instrumental- oder Vokalkonzerten, Gesangs- oder anderen Vorträgen oder Darbietungen, an denen ein Interesse der Kunst oder Wissenschaft besteht, mitwirken,
@@ -242,194 +148,30 @@ Vor der Entscheidung über den Antrag ist der Beirat für Arbeitsmarktpolitik an
 (8) Abweichend von der Vorschrift des Abs. 2 lit. a ist Ausländern gegen Nachweisung der materiellen Gegenseitigkeit durch den Staat, dem sie angehören, die Durchführung der entgeltlichen Arbeitsvermittlung zu bewilligen.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR12095858","since":"1983-02-10","amended_by":"BGBl. Nr. 61/1983"} -->
+<!-- {"label":"§ 18a","id":"NOR12108838","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-Abschnitt IV
-Arbeitsmarktpolitische Förderungsmaßnahmen
-Beihilfen zur Förderung von arbeitsmarktpolitischen
-Betreuungseinrichtungen
-§ 18a. (1) Zur Erreichung des Vollbeschäftigungszieles im Sinne des § 1 Abs. 1 können nach Abschluß einer entsprechenden Vereinbarung mit dem durch den Bundesminister für soziale Verwaltung vertretenen Bund gemeinnützigen Einrichtungen, die Aufgaben mit dem Ziele der Erlangung und Aufrechterhaltung einer Beschäftigung wahrnehmen und welche die gesetzlichen Voraussetzungen für die Durchführung dieser Aufgaben erfüllen, Beihilfen gewährt werden.
-(2) Beihilfen können auch öffentlich-rechtlichen Körperschaften (mit Ausnahme der Gebietskörperschaften) und gemeinnützigen Einrichtungen zur Erfüllung von Aufgaben, die den im Abs. 1 umschriebenen Zielen dienen und an denen ein besonderes arbeitsmarktpolitisches Interesse besteht, gewährt werden.
-
-## § 18b
-<!-- {"label":"§ 18b","id":"NOR12095859","since":"1983-02-10"} -->
-
-§ 18b. (1) Beihilfen gemäß § 18a können den Beihilfenwerbern als Zuschüsse bis zur Höhe des ihnen entstehenden Personal- und Sachaufwandes gewährt werden.
-(2) Innerhalb der sich aus Abs. 1 ergebenden Begrenzung ist die Gewährung der Beihilfe zur Durchführung von Aufgaben nach § 18a an folgende weitere Voraussetzungen gebunden:
-- 1. Die Beihilfe ist unter Berücksichtigung der arbeitsmarktpolitischen Bedeutung der Aufgaben nur so hoch festzusetzen, daß der angestrebte Erfolg erreicht wird.
-- 2. Die Durchführung der Aufgaben wäre ohne Förderung nicht oder nicht in dem notwendigen Umfang möglich.
-- 3. Die Durchführung der Aufgaben muß nach Berücksichtigung der Beihilfe auch finanziell gesichert sein.
-- 4. Die Einrichtung hat nach Maßgabe ihrer wirtschaftlichen Leistungsfähigkeit finanziell beizutragen.
-(3) Ist eine Eigenleistung der Einrichtung im Zeitpunkt der Gewährung der Förderung wirtschaftlich nicht zumutbar und liegt ein besonderes arbeitsmarktpolitisches Interesse vor, so kann von der Eigenleistung im Sinne des Abs. 2 Z 4 ausnahmsweise abgesehen werden.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR12095860","since":"1990-07-01"} -->
-
-Beihilfen zur Förderung der Erlangung von Arbeits- oder
-Ausbildungsplätzen oder zur Sicherung einer Beschäftigung
-§ 19. (1) Zur Erlangung eines Arbeits- oder Ausbildungsplatzes oder zur Sicherung einer Beschäftigung oder Ausbildung können Beihilfen gewährt werden, um
-- a) die berufliche Ausbildung in einem Lehrberuf zu erleichtern,
-- b) eine Ein-, Um- oder Nachschulung, insbesondere auch nach Wiederantritt der Beschäftigung nach Inanspruchnahme des Karenzurlaubes bis zur Vollendung des zweiten Lebensjahres des Kindes, oder eine unter lit. a nicht erfaßte berufliche Ausbildung zu erleichtern, eine Arbeitserprobung, eine Berufsvorbereitung oder ein Arbeitstraining zu ermöglichen und eine Weiterentwicklung im Beruf zu fördern,
-- c) Vorstellungen und Bewerbungen zu erleichtern,
-- d) Reisen und Übersiedlungen, die mit dem Arbeitsantritt im Zusammenhang stehen, zu erleichtern,
-- e) die Führung eines getrennten Haushaltes zu erleichtern,
-- f) die Hin- und Rückfahrt zwischen Wohnsitz bzw. Aufenthalt und Arbeitsort zu erleichtern,
-- g) bei der Beschaffung von Arbeitskleidung und Arbeitsausrüstung sowie Behinderten bei der Beschaffung von Arbeitsplatzausrüstung zu helfen,
-- h) den Zeitraum, der zwischen dem Antritt einer neuen Beschäftigung und der ersten Lohnauszahlung liegt, überbrücken zu helfen.
-- i) die Niederlassung an einem vom früheren Wohnort verschiedenen Arbeitsort zu erleichtern,
-- j) die Sicherung eines Heim- oder Wohnplatzes zu erleichtern,
-- k) die Umstellung bei Beendigung eines Dienstverhältnisses infolge einer Einschränkung oder Stillegung eines Betriebes wegen des Vorliegens wirtschaftlicher Schwierigkeiten als Folge des Abschlusses der Abkommen zwischen der Republik Österreich und den Europäischen Gemeinschaften oder bedeutender Veränderungen der internationalen Wettbewerbsverhältnisse oder einer Strukturbereinigung zu erleichtern,
-- l) die im Zusammenhang mit einer Beschäftigung notwendig werdende Betreuung von Kindern zu erleichtern.
-(2) Beihilfen gemäß Abs. 1 können an beziehungsweise für Personen gewährt werden,
-- a) die einen Beruf erlernen,
-- b) die beschäftigungslos sind,
-- c) die eine qualifiziertere oder produktivere Beschäftigung anstreben,
-- d) die selbständig erwerbstätig sind und sich für eine unselbständige Beschäftigung ausbilden lassen, weil sie infolge von Strukturänderungen zum Wechsel in einen unselbständigen Beruf gezwungen sind,
-- e) deren Arbeitsplätze von einer Betriebseinstellung, -einschränkung oder -umstellung betroffen sind oder in nächster Zeit betroffen werden, oder
-- f) die auf Grund einer Minderung der körperlichen oder geistigen Leistungsfähigkeit eine Erwerbstätigkeit nicht ohne solche Beihilfen
-  - aa) aufnehmen oder
-  - bb) beibehalten können.
-(3) Beihilfen gemäß Abs. 1 dürfen nicht gewährt werden, um
-- a) eine Hochschulausbildung oder
-- b) eine Ausbildung an einer Lehranstalt, deren Lehrprogramme zu staatlich anerkannten Lehrzielen führen,
-zu fördern.
-(4) Ausnahmen von der Bestimmung des Abs. 3 lit. b kann der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik für bestimmte Kategorien von Schulen und schulischen Ausbildungen auf Grund außerordentlicher Bedingungen von Nachfrage oder Angebot auf den in Betracht kommenden Teilarbeitsmärkten festsetzen, wenn Schülerbeihilfen nicht vorgesehen sind oder diese auf Grund der Lebensumstände des Beihilfenwerbers nicht ausreichend erscheinen.
-(5) Für Dienstnehmer, denen die Teilnahme an Maßnahmen gemäß Abs. 1 lit. b vom zuständigen Arbeitsamt bewilligt wurde, kann bei nur teilweiser Freistellung von der Dienstleistung zwischen dem Dienstgeber und dem Dienstnehmer, sofern dies eine kollektivvertragliche Regelung nicht ausdrücklich ausschließt, eine Vereinbarung über die Aliquotierung der Bezüge entsprechend der geleisteten Arbeitszeit getroffen werden.
-(6) Durch die Tätigkeit einer Person auf Grund der Gewährung einer Beihilfe gemäß Abs. 1 lit. b wird kein Dienstverhältnis begründet.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR12095861","since":"1983-02-10"} -->
-
-§ 20. (1) Beihilfen gemäß § 19 Abs. 1 lit. a können den Beihilfenwerbern als Zuschüsse zu den Kosten der Berufsausbildung in einem Lehrberuf je nach der Lage des Falles in Form von laufenden Beihilfen, als einmalige Beihilfe oder in beiden Formen gewährt werden, wenn ohne Gewährung einer Beihilfe die Möglichkeit der Ausbildung in Frage gestellt wäre. Ob die Gewährung einer laufenden oder einer einmaligen Beihilfe oder ob die Gewährung der Beihilfen beider Formen in Betracht kommt und die Höhe derselben richtet sich nach den persönlichen Verhältnissen des Beihilfenwerbers. Als laufende Beihilfe kann ein Zuschuß bis zu 500 S monatlich, als einmalige Beihilfe kann entweder einmal für die gesamte Dauer der Lehrzeit oder einmal je Lehrjahr ein Zuschuß bis zu 1000 S gewährt werden. Sollte auf Grund geänderter wirtschaftlicher Verhältnisse mit den festgesetzten Höchstsätzen das Auslangen nicht mehr gefunden werden, so hat das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen unter Bedachtnahme darauf entsprechende neue Höchstgrenzen festzusetzen.
-(2) Beihilfen gemäß § 19 Abs. 1 lit. b können den Beihilfenwerbern gewährt werden als Zuschüsse
-- a) zu den Teilnahme- und Beitragskosten,
-- b) zu den Reise-, Unterkunfts- und Verpflegungskosten,
-- c) zur Deckung des Lebensunterhaltes,
-- d) zur Deckung der erhöhten Kosten des Lebensunterhaltes bei einer allenfalls erforderlichen getrennten Haushaltsführung bis zur Dauer eines Jahres,
-und zwar im Falle der lit. c in der Höhe von höchstens 80 vH des letzten Bruttoarbeitsentgeltes, mindestens jedoch in der Höhe des sich im Falle der Arbeitslosigkeit in diesem Zeitpunkt nach dem Arbeitslosenversicherungsgesetz 1958 ergebenden Arbeitslosengeldes. Für den Fall, daß ein Bruttoarbeitsentgelt nicht gegeben ist, gilt als Bruttoarbeitsentgelt das niedrigste kollektivvertragliche Bruttoarbeitsentgelt eines über 18 Jahre alten mit leichten Tätigkeiten beschäftigten Metallhilfsarbeiters gemäß dem lohnrechtlichen Teil zum Kollektivvertrag für eisen- und metallerzeugende und -verarbeitende Industrie und Gewerbe Österreichs. Innerhalb der in den vorangehenden Sätzen bezeichneten Grenzen ist der Zuschuß unter Berücksichtigung der persönlichen Verhältnisse des Teilnehmers und des Bedarfes der Wirtschaft an Arbeitskräften mit den durch die beabsichtigte Schulung erreichbaren Qualifikationen jeweils so festzusetzen, daß die im § 19 Abs. 1 lit. b genannten Ziele erreicht werden können. In den Fällen der lit. a, b und d können Zuschüsse unter Bedachtnahme auf die persönlichen Verhältnisse des Teilnehmers bis zur Höhe der tatsächlich entstehenden Kosten gewährt werden.
-(3) Beihilfen gemäß § 19 Abs. 1 lit. c können den Beihilfenwerbern als Zuschüsse zu den notwendigen Vorstellungs- und Bewerbungskosten bis zur tatsächlich entstehenden Höhe gewährt werden, wenn ohne eine solche Beihilfe eine Vorstellung oder Bewerbung im Hinblick auf die persönlichen Verhältnisse des Beihilfenwerbers nicht möglich wäre.
-(4) Beihilfen gemäß § 19 Abs. 1 lit. d können den Beihilfenwerbern als Zuschüsse zu den Kosten der Reise und der Übersiedlung nach dem neuen Aufenthaltsort bis zur tatsächlich entstehenden Höhe gewährt werden, wenn zur Erlangung eines Arbeits- oder eines Ausbildungsplatzes ein Wechsel des Aufenthaltsortes notwendig ist, die voraussichtliche Dauer der Beschäftigung und die persönlichen Verhältnisse des Beihilfenwerbers dies rechtfertigen. Solche Beihilfen können auch als Zuschüsse zu den Reise- und Übersiedlungskosten der Familienangehörigen, die zur Fortsetzung oder Aufnahme der Hausgemeinschaft an den neuen Aufenthaltsort mitreisen oder nachfolgen, gewährt werden, wenn die für die Beihilfengewährung an den Arbeitnehmer erforderlichen Voraussetzungen sinngemäß gegeben sind und ihre Unterkunft gesichert ist.
-(5) Beihilfen gemäß § 19 Abs. 1 lit. e können den Beihilfenwerbern als Zuschüsse zur Deckung der erhöhten Kosten des Lebensunterhaltes, die durch die Notwendigkeit, einen getrennten Haushalt zu führen, verursacht sind, bis zu einem Jahr nach Aufnahme der Beschäftigung gewährt werden, wenn die persönlichen Verhältnisse des Beihilfenwerbers dies erfordern und wenn anzunehmen ist, daß das Dienstverhältnis voraussichtlich längere Zeit dauern wird und nicht durch eine vertragliche Regelung eine Entschädigung für eine getrennte Haushaltsführung vorgesehen ist. Die Beihilfe kann unter den vorerwähnten Voraussetzungen bis zu einem weiteren Jahr gewährt werden, wenn die Trennung durch lokale oder regionale Besonderheiten des Angebotes oder Bedarfes an Arbeitskräften oder durch besondere Schwierigkeiten bei der Beschaffung einer geeigneten Wohnung am Arbeitsort bedingt ist und der arbeitsmarktpolitische Erfolg nur durch Weitergewährung der Beihilfe erreicht werden kann; sie kann auch über diesen Zeitraum hinaus gewährt werden, wenn der Beihilfenwerber eine Person im Sinne des § 16 ist.
-(6) Beihilfen gemäß § 19 Abs. 1 lit. f können den Beihilfenwerbern als Zuschüsse zu den Fahrtkosten zwischen Wohnsitz bzw. Aufenthalt und Arbeitsort bis zur tatsächlich entstehenden Höhe und bis zu einem Jahr nach Aufnahme der Beschäftigung gewährt werden, wenn infolge lokaler oder regionaler Besonderheiten des Angebotes oder Bedarfes an Arbeitskräften oder infolge Schwierigkeiten bei der Beschaffung einer geeigneten Wohnung am Arbeitsort in regelmäßigen Abständen, mindestens einmal monatlich, Fahrten zwischen Wohnsitz bzw. Aufenthalt und Arbeitsort notwendig sind, die voraussichtliche Dauer der Beschäftigung und die persönlichen Verhältnisse des Beihilfenwerbers dies rechtfertigen und nicht durch eine vertragliche Regelung eine Entschädigung für die Fahrtkosten vorgesehen ist. Die Beihilfe kann unter den vorerwähnten Voraussetzungen bis zu einem weiteren Jahr gewährt werden, wenn der Niederlassung am Arbeitsort besondere Schwierigkeiten entgegenstehen und der arbeitsmarktpolitische Erfolg nur durch Weitergewährung der Beihilfe erreicht werden kann.
-(7) Beihilfen gemäß § 19 Abs. 1 lit. g können den Beihilfenwerbern zur Beschaffung der notwendigen Arbeitskleidung, Arbeitsausrüstung und Arbeitsplatzausrüstung entweder als unverzinsliches Darlehen oder als Zuschuß gewährt werden, wenn der Beihilfenwerber nicht über die zur Beschaffung erforderlichen Mittel verfügt und dadurch die Arbeitsaufnahme in Frage gestellt wäre. Als Darlehen kann ein Betrag bis zur Höhe der Anschaffungskosten, rückzahlbar in gleichen Monatsraten, längstens innerhalb von zwei Jahren, gerechnet ab dem Tag der ersten Lohnzahlung, gewährt werden. Als Zuschuß kann die Beihilfe für Behinderte bis zur Höhe der Anschaffungskosten gewährt werden. Das gleiche gilt, wenn die Rückzahlung eines Darlehens von vornherein oder bei einem bereits gewährten Darlehen nachträglich im Hinblick auf die persönlichen Verhältnisse eine besondere Härte darstellen würde.
-(8) Beihilfen gemäß § 19 Abs. 1 lit. h können den Beihilfenwerbern zur Überbrückung des Zeitraumes, der zwischen dem Antritt einer neuen Beschäftigung und der ersten Lohnauszahlung liegt, entweder als unverzinsliches Darlehen oder als Zuschuß gewährt werden, wenn sie nicht über die zur Bestreitung des Lebensunterhaltes erforderlichen Mittel in diesem Zeitraum verfügen. Als Darlehen kann ein Betrag bis zur Höhe des für diesen Zeitraum gebührenden Entgeltes, rückzahlbar längstens innerhalb von zwei Jahren, gerechnet ab dem Tag der ersten Lohnauszahlung, gewährt werden. Als Zuschuß kann die Beihilfe bis zur selben Höhe dann gewährt werden, wenn die Rückzahlung eines Darlehens von vornherein oder bei einem bereits gewährten Darlehen nachträglich im Hinblick auf die persönlichen Verhältnisse eine besondere Härte darstellen würde.
-(9) Beihilfen gemäß § 19 Abs. 1 lit. i können den Beihilfenwerbern als Zuschuß gewährt werden, wenn im Zusammenhang mit der Arbeitsaufnahme wegen der Entfernung des Arbeitsortes vom bisherigen Wohnort eine Übersiedlung notwendig ist, die voraussichtliche Dauer der Beschäftigung und die persönlichen Verhältnisse des Beihilfenwerbers dies rechtfertigen. Die Beihilfe kann einmalig bis zu einer Höhe von 5 000 S, in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses, wenn der arbeitsmarktpolitische Erfolg anders nicht erreichbar wäre, bis zu einer Höhe von 10 000 S gewährt werden.
-(10) Beihilfen gemäß § 19 Abs. 1 lit. j können den Beihilfenwerbern als Zuschüsse für die ortsüblichen Kosten von festen oder beweglichen Unterkünften im Ausbildungs- oder Arbeitsort gewährt werden, wenn infolge lokaler oder regionaler Besonderheiten des Angebotes oder Bedarfs an Arbeitskräften die Aufnahme einer Ausbildung in einem Lehrberuf oder einer Beschäftigung außerhalb des Wohnortes notwendig ist und nicht durch eine vertragliche Regelung eine Entschädigung für die ortsüblichen Kosten vorgesehen ist. Der Zuschuß kann bis zur halben Höhe der ortsüblichen Kosten bis zum Abschluß der Lehrausbildung bzw. bis zu einem Jahr nach Aufnahme der Beschäftigung gewährt werden. Wenn der arbeitsmarktpolitische Erfolg anders nicht erreichbar wäre, kann in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses die Beihilfe bis zu einem weiteren Jahr gewährt werden.
-(11) Beihilfen gemäß § 19 Abs. 1 lit. k können den Beihilfenwerbern als Zuschuß gewährt werden, wenn hinsichtlich des Wirtschaftszweiges, zu dem der Betrieb gehört, der Bundesminister für soziale Verwaltung einer Feststellung im Sinne des § 1 Abs. 3 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, getroffen hat, der Zusammenhang zwischen der Betriebseinschränkung oder -stillegung und den wirtschaftlichen Schwierigkeiten im Sinne des § 19 Abs. 1 lit. k gegeben ist, der Beihilfenwerber in dem betreffenden Wirtschaftszweig in der Regel mindestens drei Jahre beschäftigt war, mit der Lösung des Beschäftigungsproblems für den Beihilfenwerber eine außergewöhnliche örtliche oder eine mit einer längeren Arbeitsmarktausbildung verbundene berufliche Umstellung verbunden ist und ohne die Gewährung des Zuschusses eine arbeitsmarktpolitisch wünschenswerte Lösung des Beschäftigungsproblems des Beihilfenwerbers nicht möglich wäre. Der Zuschuß kann einmalig bis zu einer Höhe von 20 000 S gewährt werden.
-(12) Beihilfen gemäß § 19 Abs. 1 lit. l können den Beihilfenwerbern als Zuschüsse zu den Kosten der Betreuung gewährt werden, wenn ihnen wegen ihrer Betreuungspflichten für Kinder ohne anderweitige Vorsorge für die Erfüllung dieser Betreuungspflichten die Aufnahme oder Beibehaltung einer Beschäftigung erschwert wäre. Der Zuschuß kann unter Bedachtnahme auf die persönlichen Verhältnisses des Beihilfenwerbers bis zur halben Höhe der tatsächlich entstehenden Kosten, in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses bis zur vollen Höhe dieser Kosten gewährt werden.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR12095862","since":"1990-07-01"} -->
-
-§ 21. (1) Inhabern von Betrieben, die Maßnahmen gemäß § 19 Abs. 1 lit. b im eigenen Interesse durchführen, können Zuschüsse bis zu 50 vH des ihnen entstehenden Personal- und Sachaufwandes als Beihilfen gewährt werden. Bei der Festsetzung der Höhe des Zuschusses ist auf den Nutzen, der sich für die Betriebe aus der Durchführung der Maßnahmen ergibt, und die finanziellen Möglichkeiten der Betriebe Bedacht zu nehmen
-(2) Inhabern von Betrieben, die Maßnahmen gemäß § 19 Abs. 1 lit. a oder b über Ersuchen einer Dienststelle der Arbeitsmarktverwaltung nicht oder nicht ausschließlich im eigenen Interesse durchführen, können Zuschüsse bis zur Höhe des ihnen entstehenden Personal- und Sachaufwandes als Beihilfen gewährt werden.
-(3) Inhabern von Betrieben, die Maßnahmen gemäß § 19 Abs. 1 lit. b im Zusammenhang mit einem Wiederantritt der Beschäftigung nach Inanspruchnahme des Karenzurlaubes bis zur Vollendung des zweiten Lebensjahres des Kindes durchführen, können Zuschüsse in der Höhe des ihnen entstehenden notwendigen Personal- und Sachaufwandes als Beihilfe gewährt werden.
-(4) Für Einrichtungen, die Maßnahmen gemäß § 19 Abs. 1 lit. a oder b durchführen, können Zuschüsse bis zur Höhe des ihnen entstehenden Personal- und Sachaufwandes als Beihilfen gewährt werden. Von anderen Stellen für diese Zwecke gewährte finanzielle Mittel sind bei der Festsetzung der Höhe des Zuschusses zu berücksichtigen.
-(5) Die Gewährung der Beihilfen kann mit Auflagen verbunden werden, um den mit den Beihilfen angestrebten Erfolg tunlichst zu sichern.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR12095863","since":"1973-05-01"} -->
-
-§ 22. Der Bundesminister für soziale Verwaltung hat nach Anhörung des Beirates für Arbeitsmarktpolitik im Einvernehmen mit dem Bundesminister für Finanzen Richtlinien darüber zu erlassen, in welcher Weise die persönlichen Verhältnisses des Beihilfenwerbers bei Gewährung einer der im § 19 Abs. 1 und § 27 Abs. 1 lit. c genannten Beihilfen zu berücksichtigen sind und inwieweit diese Verhältnisse für die Bemessung der Dauer und Höhe ausschlaggebend sind. Insoweit diese Richtlinien Beihilfen gemäß § 19 Abs. 1 lit. a betreffen, ist auch das Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie herzustellen.
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR12095864","since":"1983-02-10"} -->
-
-§ 23. (1) Auf Beihilfen gemäß §§ 18a, 18b, 19, 20, 21 und 26 Abs. 2 bis 4 und Abs. 7 besteht kein Rechtsanspruch.
-(2) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen nach den Vorschriften dieses Abschnittes zu berücksichtigen.
-(3) Soweit der Berechnung von Beihilfen der tatsächliche Aufwand zugrunde zu legen ist, können vom Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik die Beihilfen für Förderungsfälle, für die sich im Hinblick auf ihre Gleichartigkeit und Häufigkeit Durchschnittssätze ermitteln lassen, in Form von Pauschalbeträgen festgesetzt werden.
-
-## § 23a
-<!-- {"label":"§ 23a","id":"NOR12095865","since":"1992-03-01"} -->
-
-Pfändungs- und Verfügungsbeschränkungen
-§ 23a. (1) Die pfändbaren Ansprüche auf Leistungen nach dem Bundesgesetz können nur zur Deckung gesetzlicher Unterhaltsansprüche gegen den Anspruchsberechtigten mit der Maßgabe, daß § 291b der Exekutionsordnung, RGBl. Nr. 79/1896, sinngemäß anzuwenden ist, rechtswirksam übertragen und verpfändet werden.
-(2) Die Exekutionsordnung regelt, inwieweit Ansprüche auf Leistungen nach diesem Bundesgesetz pfändbar sind.
-
-## § 24
-<!-- {"label":"§ 24","id":"NOR12095866","since":"1992-03-01"} -->
-
-§ 24. (1) Begehren um Gewährung einer Beihilfe gemäß §§ 18a, 18b, 19, 20 und 21 sind von jedem Arbeitsamt entgegenzunehmen. Über Begehren um Gewährung von Beihilfen befindet nach Anhörung des Verwaltungsausschusses, sofern die Gesamtsumme im Einzelfall den Betrag von 1 000 000 S nicht übersteigt, das nach dem Wohnsitz oder Aufenthalt des Beihilfenwerbers zuständige Landesarbeitsamt. Handelt es sich um eine Einrichtung oder einen Betrieb, befindet das nach dem Standort der Einrichtung bzw. des Betriebes zuständige Landesarbeitsamt, sofern der Schulungsort bzw. der Arbeitsplatz aber außerhalb des Standortes der Einrichtung oder des Betriebes gelegen ist, das nach dem Schulungsort bzw. dem Arbeitsplatz zuständige Landesarbeitsamt. Übersteigt die Gesamtsumme im Einzelfall den Betrag von 1 000 000 S oder handelt es sich um die Förderung einer Einrichtung gemäß §§ 18a und 18b, deren Tätigkeit sich auf zwei oder mehrere Länder erstreckt, befindet der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik.
-(2) Das Landesarbeitsamt kann nach Anhörung des Verwaltungsausschusses seine Befugnis zur Gewährung von Beihilfen für Maßnahmen gemäß § 19 Abs. 1 hinsichtlich aller oder bestimmter, nach allgemeinen Kriterien umschriebener Beihilfenarten zur Gänze oder bis zu einer betragsmäßig festgelegten Höhe den Arbeitsämtern übertragen, sofern diese Übertragung zur Erfüllung der im § 1 Abs. 1 gestellten Aufgaben zweckmäßig ist. Die Übertragung ist in den Amtlichen Nachrichten des Bundesministeriums für Arbeit und Soziales kundzumachen.
-(3) Anläßlich der Gewährung einer Beihilfe ist zu vereinbaren, daß der Empfänger einer Beihilfe, der ihren Bezug vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgebender Tatsachen herbeigeführt hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
-(4) Forderungen auf Ersatz unberechtigt bezogener Beihilfen gemäß § 19 Abs. 1 in Verbindung mit § 20 oder unberechtigt bezogener Leistungen nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, können auf gemäß § 19 Abs. 1 in Verbindung mit § 20 gewährte Beihilfen mit der Maßgabe aufgerechnet werden, daß dem Beihilfenbezieher die Hälfte der Beihilfe freibleiben muß; sie vermindern den Anspruch auf die zu erbringenden Beihilfen, auch wenn er gepfändet ist. Anläßlich von Rückforderungen können Ratenzahlungen gewährt werden, wenn auf Grund der wirtschaftlichen Verhältnisse des Schuldners die Hereinbringung der Forderung in einem Betrag nicht möglich ist. Die Höhe der Raten ist unter Berücksichtigung der wirtschaftlichen Verhältnisse des Schuldners festzusetzen.
-(5) Werden Rückforderungen gestundet oder Raten bewilligt, so sind keine Stundungszinsen auszubedingen.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR12095867","since":"1988-01-01"} -->
-
-Sozialversicherung der Beihilfenbezieher
-§ 25. (1) Personen, die eine Beihilfe gemäß § 20 Abs. 2 lit. c beziehen, sind, soweit die Abs. 2 bis 4 nicht anderes bestimmen, in der Arbeitslosen-, Kranken-, Unfall- und Pensionsversicherung pflichtversichert. Für diese Versicherungen gelten, soweit die §§ 25a bis 25c nicht anderes bestimmen, die Vorschriften des Arbeitslosenversicherungsgesetzes 1977 und des Allgemeinen Sozialversicherungsgesetzes über die gesetzliche Kranken-, Unfall- und Pensionsversicherung für Pflichtversicherte.
-(2) Bei Minderung des Entgeltsanspruches infolge der Einbeziehung in eine der im § 19 Abs. 1 lit. b genannten Maßnahmen hat das Landesarbeitsamt die auf den Dienstgeber und den Versicherten entfallenden Beiträge einzuzahlen, soweit sie dem Teil der Beitragsgrundlage entsprechen, der über das zustehende geminderte Entgelt hinausgeht.
-(3) Personen, die während einer Arbeitsunterbrechung infolge Urlaubes ohne Entgeltzahlung, sofern dieser Urlaub die Dauer eines Monates nicht überschreitet (§ 11 Abs. 3 lit. a des Allgemeinen Sozialversicherungsgesetzes), von den im § 19 Abs. 1 lit. b genannten Maßnahmen erfaßt werden und hiefür eine Beihilfe gemäß § 20 Abs. 2 lit. c beziehen, haben Anspruch auf Ersatz der gemäß § 53 Abs. 3 lit. c des Allgemeinen Sozialversicherungsgesetzes und der gemäß § 61 Abs. 6 lit. c des Arbeitslosenversicherungsgesetzes 1977 entrichteten Beiträge zur Sozialversicherung und zur Arbeitslosenversicherung durch die Arbeitsmarktverwaltung. Sie unterliegen hinsichtlich des Beihilfenbezuges nicht den Bestimmungen des Abs. 1.
-(4) Personen, die von Maßnahmen im Sinne des § 19 Abs. 1 lit. b erfaßt werden, gelten, sofern sie nicht schon gemäß Abs. 1 der Vollversicherung unterliegen, als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c des Allgemeinen Sozialversicherungsgesetzes, gleichgültig ob diese Maßnahmen von der Arbeitsmarktverwaltung selbst oder von einem von ihr damit betrauten Betrieb oder einer solchen Einrichtung durchgeführt werden.
-
-## § 25a
-<!-- {"label":"§ 25a","id":"NOR12095868","since":"1988-01-01"} -->
-
-§ 25a. (1) Der Beitrag zur Arbeitslosen-, Unfall- und Pensionsversicherung für nach § 25 Abs. 1 Versicherte ist mit dem Hundertsatz der allgemeinen Beitragsgrundlage zu bemessen, wie er jeweils für Dienstnehmer festgesetzt ist, die der Pensionsversicherung der Arbeiter zugehören.
-(2) Als allgemeine Beitragsgrundlage für nach § 25 Abs. 1 Versicherte gilt für die Krankenversicherung der doppelte Betrag und für die übrigen Pflichtversicherungen der einfache Betrag der Beihilfe.
-(3) Das Krankengeld für nach § 25 Abs. 1 Versicherte gebührt in der Höhe der letzten Beihilfe gemäß § 20 Abs. 2 lit. c. Als Wochengeld gebührt ein Betrag in der Höhe der um 80 vH erhöhten Beihilfe.
-(4) Personen, die während des Bezuges einer Beihilfe gemäß § 20 Abs. 2 lit. c erkranken, gebührt, wenn sie auf Grund der für die Krankenversicherung maßgebenden Bestimmungen in den ersten drei Tagen der Erkrankung kein Krankengeld erhalten oder sich in Anstaltspflege befinden und für Angehörige zu sorgen haben, jedoch kein Familiengeld erhalten, für diese Zeit die bisher bezogene Beihilfe.
-(5) Wenn Ansprüche auf Leistungen der Krankenversicherung davon abhängen, ob der Leistungsbezieher seinen Angehörigen aus seinem Entgelt Unterhalt geleistet hat, gilt die Beihilfe gemäß § 20 Abs. 2 lit. c als Entgelt.
-
-## § 25b
-<!-- {"label":"§ 25b","id":"NOR12095869","since":"1988-01-01"} -->
-
-§ 25b. (1) Die Bestimmungen des Allgemeinen Sozialversicherungsgesetzes über die Krankenversicherung beim Ausscheiden aus einer durch eine Beschäftigung begründeten Pflichtversicherung und anschließender Erwerbslosigkeit sind auf Personen, deren Beihilfenbezug endet, anzuwenden; der Anspruch der aus dem Beihilfenbezug ausgeschiedenen Personen auf die Pflichtleistungen der Krankenversicherungen durch eine Selbstversicherung (Abs. 2) bleibt unberührt.
-(2) Personen, die vor dem Beihilfenbezug krankenversichert waren, können nach dessen Ende die frühere Krankenversicherung freiwillig fortsetzen. Hiefür gelten die Bestimmungen des Allgemeinen Sozialversicherungsgesetzes über die Selbstversicherung in der Krankenversicherung.
-
-## § 25c
-<!-- {"label":"§ 25c","id":"NOR12095870","since":"1988-01-01"} -->
-
-§ 25c. (1) Die Beiträge zur Pflichtversicherung von Beihilfenbeziehern gemäß § 25 Abs. 1 werden aus Mitteln der Arbeitslosenversicherung bestritten.
-(2) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen wird den Trägern der gesetzlichen Krankenversicherung 50 vH der Aufwendungen für das Wochengeld ersetzt (§ 39a des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376).
-(3) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, haben die Dienststellen der Arbeitsmarktverwaltung zu erstatten. Der Bundesminister für Arbeit und Soziales kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge zur Arbeitslosen-, Kranken-, Unfall- und Pensionsversicherung erlassen.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR12095871","since":"1976-07-01"} -->
-
-Ausbildungs- und Schulungseinrichtungen
-§ 26. (1) Die Durchführung der Maßnahmen gemäß § 19 Abs. 1 lit. a oder b kann von den Dienststellen der Arbeitsmarktverwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik geeigneten Betrieben und Einrichtungen mit deren Zustimmung übertragen werden, sofern durch diese der mit den Maßnahmen angestrebte Erfolg gewährleistet erscheint.
-(2) Sofern es aus arbeitsmarktpolitischen Gründen, insbesondere aus lokalen oder regionalen Umständen am Arbeitsmarkt oder aus in bestimmten Personengruppen gelegenen Gründen, erforderlich ist, kann die Übertragung nach Abs. 1 auch erfolgen, wenn sie nur bei finanzieller Unterstützung für Ausstattungs-, Erweiterungs- oder Errichtungsinvestitionen möglich ist. Eine derartige finanzielle Unterstützung kommt für neu zu schaffende Einrichtungen nur dann in Betracht, wenn solche Einrichtungen nicht bestehen oder bestehende mit Hilfe einer solchen Unterstützung nicht zweckentsprechend ausgebaut werden können.
-(3) Die gemäß Abs. 2 vorgesehene finanzielle Unterstützung kann je nach der finanziellen Lage des Betriebes oder der Einrichtung und der arbeitsmarktpolitischen Dringlichkeit in Form eines unverzinslichen oder verzinslichen Darlehens oder eines Zinsenzuschusses erfolgen. Darlehen sind, falls nicht ein kürzerer Zeitraum vereinbart wurde, längstens innerhalb von 20 Jahren ab dem Tage der Überweisung abzustatten. Verzinsliche Darlehen sind mit dem für Kredite des ERP-Fonds ohne Bankspesen jeweils geltenden Satz zu verzinsen.
-(4) Ist eine Übertragung trotz einer finanziellen Unterstützung nach Abs. 3 nicht möglich, kann sich der Bundesminister für soziale Verwaltung zwecks Ermöglichung einer Übertragung nach Abs. 2 mit einem Zuschuß an Investitionen beteiligen.
-(5) Ist eine Übertragung unter den in den Abs. 2 bis 4 genannten Voraussetzungen nicht zu erwirken, kann der Bundesminister für soziale Verwaltung zur Durchführung der Maßnahmen gemäß § 19 Abs. 1 lit. b erforderlichenfalls auch eigene Einrichtungen schaffen, sofern solche nicht bestehen oder bestehende nicht zweckentsprechend ausgebaut werden können.
-(6) Für die Übertragung nach den Abs. 2 und 4 oder eine Maßnahme nach Abs. 5 ist ein Vorschlag des Beirates für Arbeitsmarktpolitik erforderlich.
-(7) Eine Übertragung nach den Abs. 2 und 4 erfordert überdies, daß betroffene Gemeinden oder Bundesländer angemessene Beihilfen leisten oder sich in anderer Form entsprechend beteiligen. Zum Zwecke der Vorfinanzierung einer solchen Beteiligung kann ein Darlehen an die erwähnten Gebietskörperschaften gewährt werden, wenn die Dringlichkeit der Finanzierung bzw. finanzielle oder administrative Schwierigkeiten es erfordern. Von der Voraussetzung einer Beteiligung kann in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses abgesehen werden.
-
-## § 26a
-<!-- {"label":"§ 26a","id":"NOR12095872","since":"1973-05-01"} -->
-
-§ 26a. (1) Die Beschaffung von Wohnplätzen im Sinne des § 19 Abs. 1 lit. j und des § 20 Abs. 10 kann gemeinnützigen Wohnbauvereinigungen übertragen werden, sofern durch diese der angestrebte Erfolg gewährleistet erscheint.
-(2) Die Vorschriften des § 26 Abs. 2 bis 7 gelten sinngemäß.
-
-## § 26b
-<!-- {"label":"§ 26b","id":"NOR12095873","since":"1974-04-01"} -->
-
-§ 26b. (1) Die Schaffung oder Ausstattung von Kindergartenplätzen kann durch eine finanzielle Unterstützung gefördert werden, wenn eine solche Maßnahme geeignet ist, den im § 19 Abs. 1 lit. l umschriebenen Zweck zu erreichen.
-(2) Die Vorschriften des § 26 Abs. 2 bis 7 gelten sinngemäß.
+**Abschnitt IV**
+**Arbeitsmarktpolitische Förderungsmaßnahmen**
+(Anm.: § 18a aufgehoben durch BGBl. Nr. 314/1994)
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12095874","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
+<!-- {"label":"§ 27","id":"NOR12108782","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Beihilfen zum Ausgleich kurzfristiger Beschäftigungsschwankungen
 § 27. (1) Zum Ausgleich kurzfristiger Beschäftigungsschwankungen können zur Sicherung von Arbeitsplätzen oder zur Schaffung zusätzlicher Arbeitsgelegenheiten Beihilfen gewährt werden, um
 - a) Arbeiten oder Arten von Arbeiten zu fördern, die geeignet sind, Arbeitslosigkeit zu verhüten oder zu verringern, und zwar durch Beschaffung zusätzlicher Arbeitsgelegenheiten für Arbeitslose oder für Arbeitskräfte, die in nächster Zeit infolge einer Betriebseinstellung, -einschränkung oder -umstellung von Arbeitslosigkeit betroffen werden,
-- b) Unternehmen der Bauwirtschaft und der Land- und Forstwirtschaft die Durchführung von Arbeiten in den Wintermonaten zu erleichtern,
-- c) Arbeitnehmern in der Bauwirtschaft und in der Land- und Forstwirtschaft die Arbeit während der Wintermonate zu erleichtern,
-- d) den Lohnausfall bei Kurzarbeit teilweise abzugelten.
+- b) den Lohnausfall bei Kurzarbeit teilweise abzugelten.
 (2) Auf Beihilfen gemäß Abs. 1 besteht kein Rechtsanspruch.
 (3) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen nach Abs. 1 zu berücksichtigen.
-(4) Soweit der Berechnung von Beihilfen der tatsächliche Aufwand zugrunde zu legen ist, können vom Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik die Beihilfen für Förderungsfälle, für die sich im Hinblick auf ihre Gleichartigkeit und Häufigkeit Durchschnittssätze ermitteln lassen, in Form von Pauschalbeträgen festgesetzt werden. Der § 29 Abs. 3 zweiter Satz bleibt unberührt.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 314/1994)
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR12095875","since":"1994-01-01","amended_by":"BGBl. Nr. 18/1993"} -->
+<!-- {"label":"§ 27a","id":"NOR12108783","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-**Arbeitsmarktpolitische Maßnahmen für Klein- und Mittelunternehmen**
-§ 27a. (1) Beihilfen gemäß § 27 Abs. 1 lit. a an Unternehmen können ausschließlich an Klein- und Mittelunternehmen gewährt werden, um zusätzliche Arbeitsplätze zu schaffen oder bestehende Arbeitsplätze zu erhalten. § 28 ist auf derartige Beihilfen nicht anzuwenden.
+Arbeitsmarktpolitische Maßnahmen für Klein- und Mittelunternehmen
+§ 27a. (1) Beihilfen gemäß § 27 Abs. 1 lit. a an Unternehmen können ausschließlich an Klein- und Mittelunternehmen gewährt werden, um zusätzliche Arbeitsplätze zu schaffen oder bestehende Arbeitsplätze zu erhalten.
 (2) Voraussetzung für die Gewährung von Beihilfen gemäß Abs. 1 ist, daß positive Auswirkungen der beabsichtigten Investitionen oder sonstigen Maßnahmen in arbeitsmarktpolitischer, volkswirtschaftlicher und betriebswirtschaftlicher Hinsicht zu erwarten sind. Eine angemessene Beteiligung von Gebietskörperschaften oder Finanzierungs-, Kredit- oder Garantieeinrichtungen, die für Zwecke der Verbesserung der Regional- und Wirtschaftsstruktur öffentliche Mittel erhalten, an der Maßnahme ist anzustreben.
-(3) Der Bundesminister für Arbeit und Soziales hat nach Anhörung des Beirates für Arbeitsmarktpolitik Richtlinien für die Vergabe von Beihilfen zur Schaffung oder Erhaltung von Arbeitsplätzen in Klein- und Mittelunternehmen zu erlassen.
+(3) Der Bundesminister für Arbeit und Soziales hat nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer Richtlinien für die Vergabe von Beihilfen zur Schaffung oder Erhaltung von Arbeitsplätzen in Klein- und Mittelunternehmen zu erlassen.
 (4) Eine Beihilfe darf nur nach Abschluß eines schriftlichen Förderungsvertrages gewährt werden, der jene Bedingungen und Auflagen enthält, welche die Erreichung des Förderungszweckes gewährleisten sollen.
 (5) Beihilfen können als
 - 1. verzinsliches oder unverzinsliches Darlehen,
@@ -439,47 +181,10 @@ Beihilfen zum Ausgleich kurzfristiger Beschäftigungsschwankungen
 gewährt werden.
 (6) Die Laufzeit der Darlehen darf längstens 20 Jahre betragen. Ein tilgungsfreier Zeitraum bis zu fünf Jahren ist zulässig. Verzinsliche Darlehen sind mit dem für Kredite des ERP-Fonds ohne Bankspesen jeweils geltenden Satz zu verzinsen.
 (7) Ein Zinsenzuschuß darf erst ab Anfall von Zinsen und nicht länger als fünf Jahre gewährt werden. Bei Vorliegen eines besonderen arbeitsmarktpolitischen Interesses kann dieser Zeitraum auf 20 Jahre verlängert werden.
-(8) Als Haftungsübernahme kann die Beihilfe in Form der Ausfallsbürgschaft oder in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses in Form der Haftung als Bürge und Zahler für Kredite und Darlehen mit einer Laufzeit bis zu 20 Jahren vom Fonds der Arbeitsmarktverwaltung gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, in der jeweils geltenden Fassung, gewährt werden. Die Summe der Haftungsübernahmen darf die Haftungsrücklage gemäß § 65 AlVG nicht überschreiten.
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR12095876","since":"1992-01-01"} -->
-
-§ 28. (1) Beihilfen gemäß § 27 Abs. 1 lit. a können nach Maßgabe der Abs. 2 bis 5 als unverzinsliches oder verzinsliches Darlehen, als Zinsenzuschuß, als Zuschuß oder in Form der Haftungsübernahme gewährt werden, wenn sich Gebietskörperschaften oder Finanzierungs-, Kredit- oder Garantieeinrichtungen, die für Zwecke der Verbesserung der Regional- und Wirtschaftsstruktur öffentliche Mittel erhalten, angemessen an der Maßnahme beteiligen. Von der Voraussetzung einer Beteiligung kann in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses abgesehen werden.
-(2) Als unverzinsliches Darlehen kann ein Betrag bis zu 20 vH, als verzinsliches Darlehen ein Betrag bis zu 30 vH der auf den einzelnen Arbeitsplatz im Zusammenhang mit der zu fördernden Maßnahme entfallenden Kosten gewährt werden. Darlehen sind, falls nicht ein kürzerer Zeitraum vereinbart wurde, längstens innerhalb von 10 Jahren ab dem Tage der Überweisung abzustatten. Verzinsliche Darlehen sind mit dem für Kredite des ERP-Fonds ohne Bankspesen jeweils geltenden Satz zu verzinsen. Zum Zwecke der Vorfinanzierung bzw. Refinanzierung solcher Maßnahmen kann ein Darlehen auch an die im Abs. 1 erwähnten Gebietskörperschaften und Finanzierungs-, Kredit- oder Garantieeinrichtungen gewährt werden, wenn die Dringlichkeit der Finanzierung bzw. finanzielle oder administrative Schwierigkeiten es erfordern. Die angeführten Hundertsätze können bei Vorliegen eines besonderen arbeitsmarktpolitischen Interesses bis auf das Doppelte erhöht werden.
-(3) Als Zinsenzuschuß kann die Beihilfe bis zum Eineinhalbfachen des Aufwandes, der der Arbeitslosenversicherung im Falle der Nichtgewährung der Beihilfe erwachsen würde, gewährt werden. Der Errechnung dieses Aufwandes ist die Annahme zugrunde zu legen, daß alle durch die Förderung erfaßten Personen die Anwartschaft für den Bezug des Arbeitslosengeldes nach den Vorschriften des Arbeitslosenversicherungsgesetzes 1958 erbracht haben. Ein Zinsenzuschuß wird dann gewährt werden können, wenn die für die Durchführung der Maßnahmen erforderlichen Mittel so hoch sind, daß die Zinsenbelastung für ein hiefür aufgenommenes Darlehen über die finanzielle Leistungsfähigkeit des Betriebes hinausgeht oder ohne Gewährung eines Zinsenzuschusses die Durchführung der Maßnahmen unterbleiben würde. Der Zinsenzuschuß richtet sich nach der finanziellen Leistungsfähigkeit des Darlehensnehmers. Ein Zinsenzuschuß darf erst ab Anfall von Zinsen und nur so lange gewährt werden, als die finanzielle Leistungsfähigkeit des Darlehensschuldners dies erforderlich erscheinen läßt, keinesfalls aber länger als fünf Jahre.
-(4) Als Zuschuß kann die Beihilfe
-- a) bis zum Eineinhalbfachen des Aufwandes, der der Arbeitslosenversicherung im Falle der Nichtgewährung der Beihilfe erwachsen würde, gewährt werden, wenn die Maßnahme Personen im Sinne des § 16 erfaßt;
-- b) bis zum Einfachen des Aufwandes, der der Arbeitslosenversicherung im Falle der Nichtgewährung der Beihilfe erwachsen würde, gewährt werden, wenn dadurch erleichtert wird, die für die Umstellung der betroffenen Arbeitskräfte auf andere Arbeitsplätze oder die für die Sicherung von Arbeitsplätzen durch Sanierungsmaßnahmen, wie zB Kooperationen, Konzentrationen, Fusionen oder Übernahme durch einen Rechtsnachfolger, nötige Zeit zu gewinnen;
-- c) zu den Kosten der Errichtung oder Übernahme
-  - aa) von auf Selbsthilfe gegründeten Betrieben, welche eine Beschäftigung für Arbeitslose oder von Arbeitslosigkeit bedrohte Arbeitskräfte schaffen und unter wesentlicher und gleichberechtigter Beteiligung der im Betrieb Beschäftigten geführt werden, wenn die Willensbildung von diesen ausgeht, oder
-  - bb) von auf Selbsthilfe gegründeten und auf Gemeinnützigkeit gerichteten Einrichtungen, welche eine Beschäftigung für Arbeitslose oder von Arbeitslosigkeit bedrohte Arbeitskräfte schaffen,
-unter der Voraussetzung, daß für diesen Personenkreis keine anderen zumutbaren Beschäftigungsmöglichkeiten bestehen, bis zur Höhe des entstehenden Personal- und Sachaufwandes gewährt werden.
-Für die Errechnung des Aufwandes nach lit. a und b gilt Abs. 3 sinngemäß. Im Falle der lit. c soll bei der Bemessung der Höhe des Zuschusses auf den Aufwand, der der Arbeitslosenversicherung im Falle der Nichtgewährung der Beihilfe erwachsen würde, sowie auf die regionale Arbeitsmarktlage Bedacht genommen werden.
-(5) Als Haftungsübernahme kann die Beihilfe in Form der Ausfallsbürgschaft bzw. in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses in Form der Haftung als Bürge und Zahler für ein vom Inhaber des Betriebes aufgenommenes Darlehen unter den für Darlehen im Sinne des Abs. 2 festgelegten Voraussetzungen vom Fonds der Arbeitsmarktverwaltung (§ 64 AlVG) gewährt werden. Die Summe der Haftungsübernahmen darf die Haftungsrücklage gemäß § 64 AlVG nicht überschreiten.
-(6) Die Gewährung einer Beihilfe ist mit der Auflage zu verbinden, daß auf geförderten Arbeitsplätzen Arbeitskräfte, die zwar derzeit noch in Beschäftigung stehen, aber in nächster Zeit infolge Betriebseinstellung, -einschränkung oder -umstellung von Arbeitslosigkeit betroffen würden, oder von der Arbeitsmarktverwaltung oder vom Dienstgeber nach vorheriger Fühlungsnahme mit der Arbeitsmarktverwaltung ausgewählte Arbeitskräfte beschäftigt werden.
-
-## § 28a
-<!-- {"label":"§ 28a","id":"NOR12095877","since":"1973-05-01"} -->
-
-§ 28a. Beihilfen gemäß § 27 Abs. 1 lit. b können zur Beschaffung der für Arbeiten in den Wintermonaten erforderlichen Ausrüstung sowie zur Abgeltung der Mehrkosten bis zur vollen Höhe, die durch die Ausführung dieser Arbeiten in den Wintermonaten entstehen, gewährt werden. Die Bestimmungen des § 28 sind sinngemäß mit der Maßgabe anzuwenden, daß das Erfordernis der Beteiligung anderer Stellen entfällt und die Beihilfe als Zuschuß außer für Maßnahmen, die Personen im Sinne des § 16 erfassen, auch dann gewährt werden kann, wenn dadurch die zusätzliche Beschäftigung oder die Weiterbeschäftigung von Arbeitskräften bei Arbeiten in den Wintermonaten ermöglicht wird.
-
-## § 28b
-<!-- {"label":"§ 28b","id":"NOR12095878","since":"1973-05-01"} -->
-
-§ 28b. Beihilfen gemäß § 27 Abs. 1 lit. c können als Zuschuß zu den Kosten für die Winterarbeitskleidung, zu Fahrtkosten für Heimfahrten zum Wohnsitz sowie zur Deckung der erhöhten Kosten des Lebensunterhaltes, wenn die Arbeit während der Wintermonate eine getrennte Haushaltsführung bedingt, gewährt werden. Hat der Dienstnehmer auf Grund gesetzlicher oder vertraglicher Verpflichtungen einen Anspruch auf solche Leistungen, so sind diese unter sinngemäßer Anwendungen des § 27 Abs. 3 dabei zu berücksichtigen. Die Höhe des Zuschusses ist unter Bedachtnahme auf die persönlichen Verhältnisse des Beihilfenwerbers festzulegen.
-
-## § 28c
-<!-- {"label":"§ 28c","id":"NOR12095879","since":"1983-02-10"} -->
-
-§ 28c. (1) Gemeinnützigen Einrichtungen, die in Verfolgung der Ziele gemäß § 27 Abs. 1 lit. a
-- 1. zum Zwecke der gebietsbezogenen sozialen und arbeitsmarktfördernden Entwicklungsarbeit vor allem im Hinblick auf die Eingliederung von arbeitsmarktmäßig besonders benachteiligten Personengruppen (§ 16) in den Arbeitsprozeß oder
-- 2. zur Herstellung von Voraussetzungen für die Errichtung von im § 28 Abs. 4 lit. c genannten Betrieben oder auf Gemeinnützigkeit gerichteten Einrichtungen und deren Beratung
-tätig werden, kann eine Beihilfe gewährt werden.
-(2) Die Beihilfe gemäß Abs. 1 kann als Zuschuß bis zur Höhe des entstehenden laufenden finanziellen Aufwandes, ausgenommen der Kosten für Investitionen, bis zu einem halben Jahr, in Fällen eines besonderen arbeitsmarktpolitischen Interesses bis zu einem Jahr gewährt werden. Sie kann bis zu einem weiteren Jahr verlängert werden, wenn der Verwirklichung des Aufgabenzieles besondere Schwierigkeiten entgegenstehen und der angestrebte arbeitsmarktpolitische Erfolg nur durch Weitergewährung erreicht werden kann.
-(3) Mit Aufgaben im Sinne des Abs. 1 können auch geeignete Fachleute für die im Abs. 2 genannten Zeiträume gegen Vergütung betraut werden. Durch diese Tätigkeit wird kein Dienstverhältnis zum Bund begründet.
+(8) Als Haftungsübernahme kann die Beihilfe in Form der Ausfallsbürgschaft oder in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses in Form der Haftung als Bürge und Zahler für Kredite und Darlehen mit einer Laufzeit bis zu 20 Jahren zu Lasten der Haftungsrücklage gemäß § 50 Abs. 2 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, gewährt werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12095880","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"§ 29","id":"NOR12109043","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 § 29. (1) Beihilfen gemäß § 27 Abs. 1 lit. d können bei empfindlichen Störungen der Wirtschaft den Dienstgebern für die als Kurzarbeiterunterstützung geleistete Entschädigung im Sinne des Abs. 2 gewährt werden, wenn
 - a) diese Störungen voraussichtlich längere Zeit andauern werden,
@@ -494,17 +199,17 @@ Die Dienststellen der Arbeitsmarktverwaltung haben die gemäß lit. c in Betrach
 (4) Die Vereinbarungen müssen auf bestimmte Zeit abgeschlossen werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12095881","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
+<!-- {"label":"§ 30","id":"NOR12109044","since":"1994-07-01"} -->
 
 § 30. Eine Beihilfe gemäß § 27 Abs. 1 lit. d kann auch aus Anlaß von Naturkatastrophen, wie Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz oder ähnlichen Katastrophen vergleichbarer Tragweite, und deren Folgen gewährt werden. Hiebei gelten die Bestimmungen des § 29 mit der Maßgabe, daß die Erfordernisse des Abs. 1 lit. c und des Abs. 2 lit. b entfallen und Abs. 2 lit. a und c sinngemäß gelten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12095882","since":"1973-05-01","amended_by":"BGBl. Nr. 173/1973"} -->
+<!-- {"label":"§ 31","id":"NOR12109045","since":"1994-07-01"} -->
 
 § 31. Der Bezug von Schlechtwetterentschädigung nach den Vorschriften des Bauarbeiter-Schlechtwetterentschädigungsgesetzes 1957, BGBl. Nr. 129, schließt die Gewährung einer Beihilfe gemäß § 27 Abs. 1 lit. d aus.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12095883","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
+<!-- {"label":"§ 32","id":"NOR12109046","since":"1994-07-01"} -->
 
 § 32. (1) Für die Höhe der Beihilfe gemäß § 27 Abs. 1 lit. d sind die im § 29 Abs. 2 lit. c und Abs. 3 festgesetzten Mindestansätze oder Pauschalsätze maßgeblich.
 (2) Anläßlich der Gewährung einer Beihilfe gemäß § 27 Abs. 1 lit. d ist zu vereinbaren, daß der Empfänger einer solchen Beihilfe, der eine Vereinbarung gemäß § 29 Abs. 1 lit. c, eine aus den sonstigen Bestimmungen über die Kurzarbeit sich ergebende Pflicht oder eine mit der Beihilfengewährung verbundene Auflage nicht eingehalten hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
@@ -512,199 +217,44 @@ Die Dienststellen der Arbeitsmarktverwaltung haben die gemäß lit. c in Betrach
 (4) Eine Lohnsummensteuer hat der Dienstgeber für die Kurzarbeiterunterstützung nicht zu entrichten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12095884","since":"1973-05-01","amended_by":"BGBl. Nr. 173/1973"} -->
+<!-- {"label":"§ 33","id":"NOR12109047","since":"1994-07-01"} -->
 
 § 33. Die näheren Bestimmungen über die Gewährung von Beihilfen gemäß § 27 Abs. 1 lit. b und d sind vom Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik im Einvernehmen mit den Bundesministern für Finanzen und für Handel, Gewerbe und Industrie zu treffen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12095885","since":"1988-01-01","amended_by":"BGBl. Nr. 616/1987"} -->
+<!-- {"label":"§ 34","id":"NOR12108790","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-§ 34. (1) Begehren um Gewährung einer Beihilfe gemäß § 27 Abs. 1 und § 28c sind von jedem Arbeitsamt entgegenzunehmen. Über Begehren um Gewährung von Beihilfen befindet sich nach Anhörung des Verwaltungsausschusses, sofern die Gesamtsumme im Einzelfall den Betrag von 1 000 000 S nicht übersteigt, das nach dem Wohnsitz oder Aufenthalt des Beihilfenwerbers zuständige Landesarbeitsamt. Handelt es sich um eine Einrichtung oder einen Betrieb, befindet das nach dem Standort der Einrichtung bzw. des Betriebes zuständige Landesarbeitsamt, sofern der Arbeitsplatz aber außerhalb des Standortes der Einrichtung oder des Betriebes gelegen ist, das nach dem Arbeitsplatz zuständige Landesarbeitsamt. Übersteigt die Gesamtsumme im Einzelfall den Betrag von 1 000 000 S, befindet der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik, soweit es sich um Beihilfen gemäß § 27 Abs. 1 lit. a und b handelt, im Einvernehmen mit dem Bundesminister für Finanzen, dessen Äußerung zur Herstellung des Einvernehmens innerhalb von vier Wochen zu erfolgen hat, andernfalls die Zustimmung als gegeben anzunehmen ist. Wenn es besondere öffentliche Interessen wegen Gefahr im Verzuge erfordern, daß über Begehren unverzüglich befunden wird, können das Einvernehmen mit dem Bundesminister für Finanzen und die Anhörung des Verwaltungsausschusses entfallen. Über die getroffenen Maßnahmen ist dem Verwaltungsausschuß jedoch ehestmöglich zu berichten. Der Beirat für Arbeitsmarktpolitik ist in solchen Fällen im Wege des ständigen Ausschusses gemäß § 43 Abs. 2 anzuhören.
-(2) Das Landesarbeitsamt kann nach Anhörung des Verwaltungsausschusses seine Befugnis zur Gewährung von Beihilfen gemäß § 27 Abs. 1 lit. c hinsichtlich aller oder bestimmter, nach allgemeinen Kriterien umschriebener Beihilfenarten den Arbeitsämtern mit der Maßgabe übertragen, daß dies bei Beihilfen zur Deckung der erhöhten Kosten des Lebensunterhaltes bei getrennter Haushaltsführung nur gilt, sofern es sich um Begehren handelt, bei denen der arbeitsmarktpolitische Zweck eine sofortige Beihilfengewährung erfordert.
-(3) Die Vorschriften des § 24 Abs. 3 finden sinngemäß Anwendung.
+§ 34. (1) Begehren um Gewährung einer Beihilfe gemäß § 27 Abs. 1 lit. a können bei jeder regionalen Geschäftsstelle oder Landesgeschäftsstelle des Arbeitsmarktservice oder beim Bundesministerium für Arbeit und Soziales eingebracht werden. Über diese Begehren entscheidet der Bundesminister für Arbeit und Soziales nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer, sofern die Gesamtsumme des Begehrens einen Betrag von drei Millionen Schilling übersteigt, im Einvernehmen mit dem Bundesminister für Finanzen, dessen Äußerung zur Herstellung des Einvernehmens innerhalb von vier Wochen zu erfolgen hat, andernfalls die Zustimmung als gegeben anzunehmen ist. Wenn es besondere öffentliche Interessen wegen Gefahr im Verzuge erfordern, daß über Begehren unverzüglich befunden wird, können die Anhörung der Interessenvertretungen und der Berufsvereinigungen und das Einvernehmen mit dem Bundesminister für Finanzen entfallen. In einem solchen Fall sind die Interessenvertretungen und Berufsvereinigungen sowie der Bundesminister für Finanzen ehestmöglich über die getroffenen Maßnahmen in Kenntnis zu setzen.
+(2) Begehren um Gewährung einer Beihilfe gemäß § 27 Abs. 1 lit. b sind bei der für den Standort des Betriebes zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice einzubringen. Über diese Begehren entscheidet das zuständige Landesdirektorium.
+(3) Anläßlich der Gewährung einer Beihilfe ist zu vereinbaren, daß der Empfänger einer Beihilfe, der ihren Bezug vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgeblicher Tatsachen herbeigeführt hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12095886","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
+<!-- {"label":"§ 35","id":"NOR12108791","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Beihilfen zum Ausgleich längerfristiger Beschäftigungsschwierigkeiten**
-§ 35. (1) Zur Schaffung und Sicherung von Arbeitsplätzen in Gebieten, in denen nicht nur kurzfristige Unterbeschäftigung besteht oder die infolge einer Betriebseinschränkung oder -umstellung von Arbeitslosigkeit bedroht werden oder die von einer regionalpolitisch unerwünschten Abwanderung betroffen sind, oder für Personen im Sinne des § 16, die zwar produktiv beschäftigt werden, aber auf unbestimmte Zeit nicht in der Lage sind, die volle Produktivität zu erreichen, können zum Zwecke der Verhütung oder Verringerung von Arbeitslosigkeit Beihilfen gewährt werden, um
+§ 35. (1) Zur Schaffung und Sicherung von Arbeitsplätzen in Gebieten, in denen nicht nur kurzfristige Unterbeschäftigung besteht oder die infolge einer Betriebseinschränkung oder -umstellung von Arbeitslosigkeit bedroht werden oder die von einer regionalpolitisch unerwünschten Abwanderung betroffen sind, können zum Zwecke der Verhütung oder Verringerung von Arbeitslosigkeit Beihilfen gewährt werden, um
 - a) Arbeitsplätze zu schaffen oder bestehende Arbeitsplätze zu erhalten,
 - b) gefährdete Arbeitsplätze durch die Ermöglichung betrieblicher Umstellungsmaßnahmen zu sichern,
 - c) die Übersiedlung und Niederlassung von Schlüsselkräften innerhalb eines Unternehmens sowie die nötige Führung eines getrennten Haushaltes solcher Arbeitskräfte zu erleichtern, falls diese Arbeitskräfte für die gemäß lit. a und b angestrebten Zwecke unbedingt erforderlich sind.
-(2) Beihilfen für Maßnahmen gemäß §§ 19 Abs. 1, 27 Abs. 1 und 35 Abs. 1 dürfen nur gewährt werden, wenn ihre Gewährung volkswirtschaftlich nützlich und im öffentlichen Interesse gelegen ist.
-(3) Auf Beihilfen gemäß Abs. 1 besteht kein Rechtsanspruch.
-(4) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen gemäß Abs. 1 zu berücksichtigen.
-(5) Soweit der Berechnung von Beihilfen der tatsächliche Aufwand zugrunde zu legen ist, können vom Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik die Beihilfen für Förderungsfälle, für die sich im Hinblick auf ihre Gleichartigkeit und Häufigkeit Durchschnittssätze ermitteln lassen, in Form von Pauschalbeträgen festgesetzt werden.
+(2) Auf Beihilfen gemäß Abs. 1 besteht kein Rechtsanspruch.
+(3) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen gemäß Abs. 1 zu berücksichtigen.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR12095887","since":"1994-01-01","amended_by":"BGBl. Nr. 18/1993"} -->
+<!-- {"label":"§ 35a","id":"NOR12108784","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-**Arbeitsmarktpolitische Maßnahmen für Unternehmen in Problemregionen**
-§ 35a. (1) Beihilfen gemäß § 35 Abs. 1 lit. a an Unternehmen können ausschließlich an Unternehmen in Problemregionen gewährt werden, um zusätzliche Arbeitsplätze zu schaffen oder bestehende Arbeitsplätze zu erhalten. § 36 ist auf derartige Beihilfen nicht anzuwenden.
+Arbeitsmarktpolitische Maßnahmen für Unternehmen in Problemregionen
+§ 35a. (1) Beihilfen gemäß § 35 Abs. 1 lit. a an Unternehmen können ausschließlich an Unternehmen in Problemregionen gewährt werden, um zusätzliche Arbeitsplätze zu schaffen oder bestehende Arbeitsplätze zu erhalten.
 (2) Voraussetzung für die Gewährung von Beihilfen gemäß Abs. 1 ist, daß positive Auswirkungen der beabsichtigten Investitionen oder sonstigen Maßnahmen in arbeitsmarktpolitischer, volkswirtschaftlicher und betriebswirtschaftlicher Hinsicht mit besonderer Bedeutung für die jeweilige Region zu erwarten sind. Eine angemessene Beteiligung von Gebietskörperschaften oder Finanzierungs-, Kredit- oder Garantieeinrichtungen, die für Zwecke der Verbesserung der Regional- und Wirtschaftsstruktur öffentliche Mittel erhalten, an der Maßnahme ist anzustreben.
-(3) Der Bundesminister für Arbeit und Soziales hat nach Anhörung des Beirates für Arbeitsmarktpolitik Richtlinien für die Vergabe von Beihilfen zur Schaffung oder Erhaltung von Arbeitsplätzen in Unternehmen in Problemregionen zu erlassen.
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR12095888","since":"1992-01-01"} -->
-
-§ 36. (1) Beihilfen gemäß § 35 Abs. 1 lit. a und b können unbeschadet der Bestimmungen des § 37 nach Maßgabe der Abs. 2 bis 5 als unverzinsliches oder verzinsliches Darlehen, als Zinsenzuschuß, als Zuschuß oder in Form der Haftungsübernahme gewährt werden, wenn sich Gebietskörperschaften oder Finanzierungs-, Kredit- oder Garantieeinrichtungen, die für Zwecke der Verbesserung der Regional- und Wirtschaftsstruktur öffentliche Mittel erhalten, angemessen an der Maßnahme beteiligen. Von der Voraussetzung einer Beteiligung kann in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses abgesehen werden.
-(2) Als unverzinsliches Darlehen kann ein Betrag bis zu 20 vH, als verzinsliches Darlehen ein Betrag bis zu 30 vH der auf den einzelnen Arbeitsplatz im Zusammenhang mit der zu fördernden Maßnahme entfallenden Kosten gewährt werden. Darlehen sind, falls nicht ein kürzerer Zeitraum vereinbart wurde, längstens innerhalb von 20 Jahren ab dem Tage der Überweisung abzustatten. Verzinsliche Darlehen sind mit dem für Kredite des ERP-Fonds ohne Bankspesen jeweils geltenden Satz zu verzinsen. Zum Zwecke der Vorfinanzierung bzw. Refinanzierung solcher Maßnahmen kann ein Darlehen auch an die im Abs. 1 erwähnten Gebietskörperschaften, Finanzierungs-, Kredit- oder Garantieeinrichtungen gewährt werden, wenn die Dringlichkeit der Finanzierung bzw. finanzielle oder administrative Schwierigkeiten es erfordern. Die angeführten Hundertsätze können bei Vorliegen eines besonderen arbeitsmarktpolitischen Interesses bis auf das Doppelte erhöht werden.
-(3) Als Zinsenzuschuß kann die Beihilfe bis zum Eineinhalbfachen des Aufwandes, der der Arbeitslosenversicherung im Falle der Nichtgewährung der Beihilfe erwachsen würde, gewährt werden. Der Errechnung dieses Aufwandes ist die Annahme zugrunde zu legen, daß alle durch die Förderung erfaßten Personen die Anwartschaft für den Bezug des Arbeitslosengeldes nach den Vorschriften des Arbeitslosenversicherungsgesetzes 1958 erbracht haben. Ein Zinsenzuschuß wird dann gewährt werden können, wenn die für die Durchführung der Maßnahmen erforderlichen Mittel so hoch sind, daß die Zinsenbelastung für ein hiefür aufgenommenes Darlehen über die finanzielle Leistungsfähigkeit des Betriebes hinausgeht oder ohne Gewährung eines Zinsenzuschusses die Durchführung der Maßnahmen unterbleiben würde. Der Zinsenzuschuß richtet sich nach der finanziellen Leistungsfähigkeit des Darlehensnehmers. Ein Zinsenzuschuß darf erst ab Anfall von Zinsen und nur so lange gewährt werden, als die finanzielle Leistungsfähigkeit des Darlehensschuldners dies erforderlich erscheinen läßt, keinesfalls aber länger als fünf Jahre.
-(4) Als Zuschuß kann die Beihilfe
-- a) zum Ausgleich des Minderertrages einer produktiven Tätigkeit zur Sicherung der Beschäftigung von Personen im Sinne des § 16 oder
-- b) zur Abdeckung der Kosten für Arbeiten oder Arten von Arbeiten, die in von einer regionalpolitisch unerwünschten Abwanderung und von Unterbeschäftigung betroffenen Gebieten durchgeführt werden oder
-- c) zu den Kosten der Errichtung oder Übernahme
-  - aa) von auf Selbsthilfe gegründeten Betrieben, welche eine Beschäftigung für Arbeitslose oder von Arbeitslosigkeit bedrohte Arbeitskräfte schaffen und unter wesentlicher und gleichberechtigter Beteiligung der im Betrieb Beschäftigten geführt werden, wenn die Willensbildung von diesen ausgeht, oder
-  - bb) von aus Selbsthilfe gegründeten und auf Gemeinnützigkeit gerichteten Einrichtungen, welche eine Beschäftigung für Arbeitslose oder von Arbeitslosigkeit bedrohte Arbeitskräfte schaffen,
-unter der Voraussetzung, daß für diesen Personenkreis keine anderen zumutbaren Beschäftigungsmöglichkeiten bestehen, bis zur Höhe des entstehenden Personal- und Sachaufwandes
-gewährt werden. Im Falle der lit. c soll bei der Bemessung der Höhe des Zuschusses auf den Aufwand, der der Arbeitslosenversicherung im Falle der Nichtgewährung der Beihilfe erwachsen würde, sowie auf die regionale Arbeitsmarktlage Bedacht genommen werden.
-(5) Als Haftungsübernahme kann die Beihilfe in Form der Ausfallsbürgschaft bzw. in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses in Form der Haftung als Bürge und Zahler für ein vom Inhaber des Betriebes aufgenommenes Darlehen unter den für Darlehen im Sinne des Abs. 2 festgelegten Voraussetzungen vom Fonds der Arbeitsmarktverwaltung (§ 64 AlVG) gewährt werden. Die Summe der Haftungsübernahme darf die Haftungsrücklage gemäß § 64 AlVG nicht überschreiten.
-(6) Die Vorschriften des § 28 Abs. 6 finden sinngemäß Anwendung.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR12095889","since":"1973-05-01"} -->
-
-§ 37. (1) Zum Ausgleich bei Lohnausfällen bei betrieblichen Umstellungsmaßnahmen gemäß § 35 Abs. 1 lit. b können Umstellungsbeihilfen gewährt werden.
-(2) Die Gewährung der Umstellungsbeihilfe hat zur Voraussetzung, daß zwischen den für den Wirtschaftszweig in Betracht kommenden kollektivvertragsfähigen Körperschaften der Dienstgeber und der Dienstnehmer Vereinbarungen über die Leistung einer Entschädigung an die Dienstnehmer während der Zeit der Umstellung getroffen werden.
-(3) Durch die Vereinbarung muß hinsichtlich des Beschäftigtenstandes und der Entschädigung sichergestellt sein:
-- a) während der Umstellung wird der Beschäftigtenstand aufrechterhalten, es sei denn, daß das Arbeitsamt in besonderen Fällen eine Ausnahme bewilligt,
-- b) den Dienstnehmern wird vom Dienstgeber über die auf Grund der tatsächlichen Arbeit gebührende Entlohnung hinaus eine Entschädigung geleistet, durch die infolge der Umstellung eintretende Lohnausfälle so weit ausgeglichen werden, daß der frühere Lohnstand aufrechterhalten wird. Der frühere Lohnstand gilt als aufrechterhalten, wenn die Entschädigung mindestens 65 vH, sofern der Dienstnehmer jedoch im Rahmen der gemäß Abs. 2 getroffenen Vereinbarung geschult wird, mindestens 80 vH des Ausfalles an Bruttoarbeitsentgelt beträgt.
-(4) Die Vereinbarungen müssen auf bestimmte Zeit abgeschlossen werden.
-(5) Der Bezug von Schlechtwetterentschädigung nach den Vorschriften des Bauarbeiter-Schlechtwetterentschädigungsgesetzes 1957 wird in die Entlohnung eingerechnet.
-(6) Für die Höhe der Beihilfe gemäß § 35 Abs. 1 lit. b zum Ausgleich bei Lohnausfällen sind die im Abs. 3 lit. b festgesetzten Mindestansätze maßgeblich.
-(7) Anläßlich der Gewährung einer Beihilfe gemäß § 35 Abs. 1 lit. b zum Ausgleich bei Lohnausfällen ist zu vereinbaren, daß der Empfänger einer solchen Beihilfe, der eine sich aus den Vereinbarungen gemäß § 37 Abs. 2 ergebende Pflicht nicht eingehalten hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
-(8) Die Entschädigung gilt für die Lohnsteuer als steuerpflichtiger Lohn und für sonstige Abgaben und Beihilfen auf Grund bundesgesetzlicher Vorschriften als Entgelt. Während des Bezuges der Umstellungsbeihilfe richten sich die Beiträge und die Leistungen der Sozialversicherung nach der letzten Bemessungsgrundlage vor Eintritt der Umstellung.
-(9) Eine Lohnsummensteuer hat der Dienstgeber für die Entschädigung nicht zu entrichten.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR12095890","since":"1969-01-01"} -->
-
-§ 38. (1) Beihilfen gemäß § 35 Abs. 1 lit. c können nur dann gewährt werden, wenn es weder die finanzielle Lage des Betriebes noch die persönlichen Verhältnisse des Beihilfenwerbers gestatten, die Mittel für die in lit. c angeführten Zwecke aus eigenem zur Gänze aufzubringen und aus diesem Grunde die gemäß § 35 Abs. 1 lit. a und b angestrebten Ziele nicht erreicht würden.
-(2) Beihilfen gemäß Abs. 1 können für Übersiedlungen als unverzinsliches Darlehen und ausnahmsweise als Zuschuß gewährt werden. Als Darlehen kann ein Betrag bis zur Höhe der tatsächlich entstehenden Kosten, rückzahlbar in gleichen Monatsraten, und zwar falls kein kürzerer Zeitraum vereinbart wurde, längstens innerhalb zweier Jahre, gerechnet ab dem Tage der Überweisung, gewährt werden. Als Zuschuß kann die Beihilfe, und zwar bis zur halben Höhe der tatsächlich entstandenen Kosten, dann gewährt werden, wenn die Rückzahlung eines gewährten Darlehens im Hinblick auf die persönlichen Verhältnisse des Beihilfenwerbers eine besondere Härte darstellen würde.
-(3) Beihilfen gemäß Abs. 1 können für Niederlassungen als Darlehen und ausnahmsweise als Zinsenzuschuß oder Zuschuß gewährt werden. Die Höhe des Darlehens muß zu dem angestrebten arbeitsmarktpolitischen Zweck in einem angemessenen Verhältnis stehen. Das Darlehen ist mit dem für Kredite des ERP-Fonds ohne Bankspesen jeweils geltenden Satz zu verzinsen und, falls nicht ein kürzerer Zeitraum vereinbart wurde, längstens innerhalb von fünf Jahren ab dem Tage der Überweisung in gleichen Monatsraten abzustatten. Ein Zinsenzuschuß wird dann gewährt werden können, wenn die für die Durchführung der Maßnahmen erforderlichen Mittel so hoch sind, daß die Zinsenbelastung für ein hiefür aufgenommenes Darlehen über die finanzielle Leistungsfähigkeit des Betriebes hinausgeht und ohne Gewährung eines Zinsenzuschusses die Durchführung der Maßnahmen unterbleiben würde. Der Zinsenzuschuß richtet sich nach der finanziellen Leistungsfähigkeit des Betriebes und ist höchstens so zu bemessen, daß die dem Kreditnehmer verbleibende Zinsenbelastung nicht unter den üblichen Zinssatz für Kredite aus Counterpartmitteln für ähnliche Maßnahmen (BGBl. Nr. 207/1962 in der jeweiligen Fassung) sinkt. Als Zuschuß kann die Beihilfe bis zu höchstens 15 vH der tatsächlich entstandenen Kosten dann gewährt werden, wenn dadurch dem Beihilfenwerber die Niederlassung ermöglicht wird.
-(4) Beihilfen gemäß Abs. 1 können als Zuschuß zur Deckung der erhöhten Kosten des Lebensunterhaltes, die durch die Notwendigkeit, einen getrennten Haushalt zu führen, verursacht sind, längstens für die Dauer eines Jahres nach Aufnahme der getrennten Haushaltsführung gewährt werden, wenn ohne Gewährung einer Beihilfe die gemäß § 35 Abs. 1 lit. a und b angestrebten Ziele nicht erreicht würden.
-
-## § 38a
-<!-- {"label":"§ 38a","id":"NOR12095891","since":"1983-02-10"} -->
-
-§ 38a. (1) Gemeinnützigen Einrichtungen, die in Verfolgung der Ziele gemäß § 35 Abs. 1 lit. a
-- 1. zum Zwecke der gebietsbezogenen sozialen und arbeitsmarktfördernden Entwicklungsarbeit vor allem im Hinblick auf die Eingliederung von arbeitsmarktmäßig besonders benachteiligten Personengruppen (§ 16) in den Arbeitsprozeß oder
-- 2. zur Herstellung von Voraussetzungen für die Errichtung von im § 36 Abs. 4 lit. c genannten Betrieben oder auf Gemeinnützigkeit gerichteten Einrichtungen und deren Beratung
-tätig werden, kann eine Beihilfe gewährt werden.
-(2) Die Beihilfe gemäß Abs. 1 kann als Zuschuß bis zur Höhe des entstehenden laufenden finanziellen Aufwandes, ausgenommen der Kosten für Investitionen, bis zu einem halben Jahr, in Fällen eines besonderen arbeitsmarktpolitischen Interesses bis zu einem Jahr gewährt werden. Sie kann bis zu einem weiteren Jahr verlängert werden, wenn der Verwirklichung des Aufgabenzieles besondere Schwierigkeiten entgegenstehen und der angestrebte arbeitsmarktpolitische Erfolg nur durch Weitergewährung erreicht werden kann.
-(3) Mit Aufgaben im Sinne des Abs. 1 können auch geeignete Fachleute für die im Abs. 2 genannten Zeiträume gegen Vergütung betraut werden. Durch diese Tätigkeit wird kein Dienstverhältnis zum Bund begründet.
+(3) Der Bundesminister für Arbeit und Soziales hat nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer Richtlinien für die Vergabe von Beihilfen zur Schaffung oder Erhaltung von Arbeitsplätzen in Unternehmen in Problemregionen zu erlassen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12095892","since":"1988-01-01","amended_by":"BGBl. Nr. 616/1987"} -->
+<!-- {"label":"§ 39","id":"NOR12108792","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-§ 39. (1) Begehren um Gewährung einer Beihilfe gemäß § 35 Abs. 1 lit. a und b sowie § 38a sind von dem nach dem Standort des Betriebes bzw. der Einrichtung zuständigen Landesarbeitsamt, sofern der Arbeitsplatz aber außerhalb des Standortes des Betriebes oder der Einrichtung gelegen ist, von dem nach dem Arbeitsplatz zuständigen Landesarbeitsamt entgegenzunehmen. Begehren gemäß § 35 Abs. 1 lit. c sind von dem nach dem Wohnsitz oder Aufenthalt des Beihilfenwerbers zuständigen Landesarbeitsamt entgegenzunehmen.
-(2) Über Begehren um Gewährung von Beihilfen befindet nach Anhörung des Verwaltungsausschusses, sofern die Gesamtsumme im Einzelfall den Betrag von 1 000 000 S nicht übersteigt, das Landesarbeitsamt. In allen anderen Fällen befindet der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik im Einvernehmen mit den Bundesministern für Finanzen und für Handel, Gewerbe und Industrie, deren Äußerungen zur Herstellung des Einvernehmens bei Vorliegen von konjunkturellen oder betrieblichen Schwierigkeiten innerhalb von vier Wochen zu erfolgen haben, andernfalls die Zustimmung als gegeben anzunehmen ist. Wenn es besondere öffentliche Interessen wegen Gefahr im Verzuge erfordern, daß über Begehren unverzüglich befunden wird, können das Einvernehmen mit den Bundesministern für Finanzen und für Handel, Gewerbe und Industrie und die Anhörung des Verwaltungsausschusses entfallen. Über die getroffenen Maßnahmen ist dem Verwaltungsausschuß jedoch ehestmöglich zu berichten. Der Beirat für Arbeitsmarktpolitik ist in solchen Fällen im Wege des ständigen Ausschusses gemäß § 43 Abs. 2 anzuhören.
-(3) Die Vorschriften des § 24 Abs. 3 finden sinngemäß Anwendung.
-
-## § 40
-<!-- {"label":"§ 40","id":"NOR12095895","since":"1973-05-01"} -->
-
-**Abschnitt V**
-**Dienststellen der Arbeitsmarktverwaltung und Beirat für Arbeitsmarktpolitik**
-§ 40. (1) Dienststellen der Arbeitsmarktverwaltung im Sinne dieses Bundesgesetzes sind das Bundesministerium für soziale Verwaltung und die diesem unterstehenden Landesarbeitsämter und Arbeitsämter.
-(2) Die Errichtung oder Auflassung von Landesarbeitsämtern und Arbeitsämtern sowie die Festsetzung ihrer Sprengel wird, soweit die Erfüllung der den Dienststellen der Arbeitsmarktverwaltung übertragenen Aufgaben solche Maßnahmen erfordert, durch Verordnung des Bundesministers für soziale Verwaltung getroffen. Sitz und Bereich sind so festzulegen, daß unter Berücksichtigung der Verkehrsbedingungen, des Zeitaufwandes, der für die Inanspruchnahme der Dienststellen notwendig ist, sowie der Güte der zu bietenden Dienstleistungen eine zeitgemäße Betreuung der Bevölkerung bestmöglich gesichert erscheint.
-
-## § 41
-<!-- {"label":"§ 41","id":"NOR12095896","since":"1983-02-10"} -->
-
-**Beirat für Arbeitsmarktpolitik**
-§ 41. (1) Beim Bundesministerium für soziale Verwaltung wird ein Beirat für Arbeitsmarktpolitik errichtet.
-(2) Dem Beirat für Arbeitsmarktpolitik obliegt die Beratung des Bundesministers für soziale Verwaltung bei der Festlegung der zu verfolgenden Arbeitsmarktpolitik. Er ist weiters in allen arbeitsmarktpolitischen Angelegenheiten von grundsätzlicher Bedeutung und in Fällen, wo dies gesetzliche Vorschriften vorsehen, anzuhören.
-(3) Beiratsmitglieder sind
-- 1. zwei Vertreter der Bundeskammer der gewerblichen Wirtschaft,
-- 2. zwei Vertreter der Vereinigung Österreichischer Industrieller,
-- 3. zwei Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs,
-- 4. drei Vertreter des Österreichischen Arbeiterkammertages,
-- 5. zwei Vertreter des Österreichischen Gewerkschaftsbundes,
-- 6. ein Vertreter des Österreichischen Landarbeiterkammertages,
-- 7. je ein Vertreter des Bundeskanzleramtes, der Bundesministerien für Finanzen, für Handel, Gewerbe und Industrie, für Land- und Forstwirtschaft, für Bauten und Technik, für Inneres, für Unterricht und Kunst sowie für Verkehr und
-- 8. zwei Fachleute aus dem Kreis der Sozial- und Wirtschaftswissenschaften.
-(4) Den Vorsitz im Beirat hat der Bundesminister für soziale Verwaltung oder ein von ihm damit betrauter Beamter des Bundesministeriums für soziale Verwaltung zu führen.
-(5) Der Beirat ist beschlußfähig, wenn wenigstens die Hälfte seiner Mitglieder anwesend ist. Der Beirat faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen.
-(6) Zur näheren Regelung seiner Tätigkeit gibt sich der Beirat eine Geschäftsordnung, die nach Genehmigung durch den Bundesminister für soziale Verwaltung in kraft tritt.
-(7) Die Geschäfte des Beirates führt das Bundesministerium für soziale Verwaltung.
-
-## § 42
-<!-- {"label":"§ 42","id":"NOR12095897","since":"1983-02-10"} -->
-
-§ 42. (1) Von den Beiratsmitgliedern werden die
-- 1. im § 41 Abs. 3 Z 1 bis 6 genannten auf Vorschlag der jeweiligen Interessenvertretung der Arbeitgeber und der Arbeitnehmer,
-- 2. im § 41 Abs. 3 Z 7 genannten auf Vorschlag des Bundeskanzlers bzw. des zuständigen Bundesministers,
-- 3. im § 41 Abs. 3 Z 8 genannten nach Anhörung der im § 41 Abs. 3 Z 1 bis 6 angeführten Interessenvertretungen der Arbeitgeber und der Arbeitnehmer
-vom Bundesminister für soziale Verwaltung bestellt.
-(2) für jedes Beiratsmitglied können Ersatzmitglieder in der erforderlichen Anzahl bestellt werden, auf welche die Vorschriften über die Beiratsmitglieder sinngemäß anzuwenden sind.
-(3) Der Bundesminister für soziale Verwaltung hat ein Beiratsmitglied seines Amtes zu entheben, wenn
-- 1. es sich einer groben Verletzung oder dauernden Vernachlässigung seiner Pflichten schuldig gemacht hat,
-- 2. eine Interessenvertretung oder der Bundeskanzler bzw. ein Bundesminister, auf deren bzw. auf dessen Vorschlag das Beiratsmitglied bestellt wurde, die Enthebung beantragt, oder
-- 3. das Beiratsmitglied selbst seine Enthebung beantragt.
-
-## § 42a
-<!-- {"label":"§ 42a","id":"NOR12095898","since":"1983-02-10"} -->
-
-§ 42a. (1) Der Beirat kann zur Behandlung bestimmter Aufgaben Ausschüsse einsetzen. Er kann diesen die Erledigung bestimmter, dem Beirat für Arbeitsmarktpolitik auf Grund dieses Bundesgesetzes oder anderer gesetzlicher Vorschriften obliegender Aufgaben übertragen.
-(2) Der Beirat kann anläßlich der Einsetzung bestimmen, daß den Ausschüssen neben Beiratsmitgliedern auch andere Personen angehören. Für die Ausschußtätigkeit dieser Personen gelten die Vorschriften für Beiratsmitglieder sinngemäß.
-(3) Der Beirat hat jedenfalls einen ständigen Ausschuß zur Behandlung von Beihilfenbegehren gemäß Abschnitt IV dieses Bundesgesetzes und von Angelegenheiten nach anderen gesetzlichen Vorschriften (Abs. 1) in dringlichen Fällen einzusetzen. Als Mitglieder dieses Ausschusses sind
-- 1. zwei Vertreter der Bundeskammer der gewerblichen Wirtschaft,
-- 2. ein Vertreter der Vereinigung Österreichischer Industrieller,
-- 3. ein Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs,
-- 4. zwei Vertreter des Österreichischen Arbeiterkammertages,
-- 5. zwei Vertreter des Österreichischen Gewerkschaftsbundes und
-- 6. je ein Vertreter des Bundeskanzleramtes und des Bundesministeriums für Finanzen
-zu bestimmen.
-(4) Bei Behandlung von Beihilfenangelegenheiten in den Fällen des § 39 Abs. 2 ist dem ständigen Ausschuß auch ein Vertreter des Bundesministeriums für Handel, Gewerbe und Industrie als Mitglied beizuziehen.
-(5) Bei Behandlung von Beihilfenangelegenheiten ist auch ein Vertreter des Österreichischen Landarbeiterkammertages mit beratender Stimme beizuziehen, sofern Interessen der den Landarbeiterkammern zugehörigen Arbeitnehmern behandelt werden.
-(6) Anläßlich der Einsetzung eines Ausschusses hat der Beirat Bestimmungen über dessen Vorsitz und Beschlußerfordernisse festzulegen.
-
-## § 43
-<!-- {"label":"§ 43","id":"NOR12095899","since":"1983-02-10"} -->
-
-§ 43. (1) Die Beiratsmitglieder haben, sofern auf Grund sonstiger gesetzlicher oder vertraglicher Regelungen dafür nicht anderes bestimmt ist, für die Teilnahme an den Sitzungen des Beirates und seiner Ausschüsse Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis entsprechend den für Schöffen geltenden Bestimmungen (Gebührenanspruchsgesetz 1975, BGBl. Nr. 136).
-(2) Den Beiratsmitgliedern gebührt ferner nach Maßgabe ihrer Inanspruchnahme ein Sitzungsgeld, dessen Höhe vom Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen ist.
-(3) Alle Personen, die an den Sitzungen des Beirates und seiner Ausschüsse teilnehmen, sind verpflichtet, über alle ihnen bei der Ausübung ihrer Tätigkeit bekanntgewordenen Amts-, Geschäfts- und Betriebsgeheimnisse strengste Verschwiegenheit zu bewahren.
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR12095900","since":"1983-02-10"} -->
-
-**Verwaltungsausschüsse**
-§ 44. (1) Bei jedem Landesarbeitsamt wird ein Verwaltungsausschuß errichtet.
-(2) Der Verwaltungsausschuß ist in allen arbeitsmarktpolitischen Angelegenheiten von grundsätzlicher Bedeutung im Wirkungsbereich des Landesarbeitsamtes und in Fällen, wo dies gesetzliche Vorschriften vorsehen, anzuhören.
-(3) Mitglieder eines Verwaltungsausschusses sind höchstens je sechs Arbeitgeber- und Arbeitnehmervertreter. Die Zahl der Mitglieder bestimmt der Bundesminister für soziale Verwaltung für jedes Landesarbeitsamt nach der Größe und den besonderen Erfordernissen des Amtsbereiches nach Anhörung des Beirates für Arbeitsmarktpolitik. Die Vorschläge für die Bestellung der Arbeitgebervertreter erstattet die zuständige Kammer der gewerblichen Wirtschaft und für die Bestellung der Arbeitnehmervertreter die zuständige Kammer für Arbeiter und Angestellte. Die vorgeschlagenen Vertreter werden vom Bundesminister für soziale Verwaltung bestellt.
-(4) Bei Behandlung von Angelegenheiten, die die Land- und Forstwirtschaft betreffen, ist je ein Vertreter der gesetzlichen Interessenvertretung der Dienstnehmer und der Dienstgeber in der Land- und Forstwirtschaft mit beratender Stimme beizuziehen.
-(5) Den Vorsitz des Verwaltungsausschusses hat der Leiter des Landesarbeitsamtes oder ein von ihm damit betrauter Beamter des Landesarbeitsamtes zu führen.
-(6) Die Geschäfte des Verwaltungsausschusses führt das Landesarbeitsamt.
-(7) Die §§ 41 Abs. 5, 42 Abs. 2 und 3, 42a Abs. 1, 2 und 6 und § 43 sind sinngemäß anzuwenden.
-(8) Zur näheren Regelung der Tätigkeit der Verwaltungsausschüsse erläßt der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik eine Geschäftsordnung.
-
-## § 44a
-<!-- {"label":"§ 44a","id":"NOR12095901","since":"1983-02-10"} -->
-
-**Vermittlungsausschüsse**
-§ 44a. (1) Bei jedem Arbeitsamt wird ein Vermittlungsausschuß errichtet.
-(2) Der Vermittlungsausschuß ist in allen Angelegenheiten von grundsätzlicher Bedeutung im Wirkungsbereich des Arbeitsamtes und in Fällen, wo dies gesetzliche Vorschriften vorsehen, anzuhören.
-(3) Mitglieder eines Vermittlungsausschusses sind höchstens je vier Arbeitgeber- und Arbeitnehmervertreter. § 44 Abs. 3 zweiter Satz gilt sinngemäß; § 44 Abs. 3 dritter Satz und § 44 Abs. 4 sind anzuwenden. Die vorgeschlagenen Vertreter werden vom Leiter des zuständigen Landesarbeitsamtes bestellt.
-(4) Den Vorsitz im Vermittlungsausschuß hat der Leiter des Arbeitsamtes oder ein von ihm betrauter Beamter des Arbeitsamtes zu führen.
-(5) Die Geschäfte des Vermittlungsausschusses führt das Arbeitsamt.
-(6) Die §§ 41 Abs. 5, 42 Abs. 2 und 3, 42a Abs. 1, 2 und 6 und § 43 sind sinngemäß anzuwenden.
-(7) Zur näheren Regelung der Tätigkeit der Vermittlungsausschüsse erläßt der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik eine Geschäftsordnung.
-
-## § 45
-<!-- {"label":"§ 45","id":"NOR12095902","since":"1988-01-01"} -->
-
-Abschnitt VI
-Allgemeine Bestimmungen
-Zusammenarbeit der Dienststellen der Arbeitsmarktverwaltung mit
-anderen Stellen
-§ 45. (1) Die Dienststellen der Arbeitsmarktverwaltung haben bei der Durchführung ihrer Aufgaben auf die Zusammenarbeit mit den Arbeitsinspektoraten und den sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörden, mit den Trägern der Sozialversicherung, den Krankenanstalten, den kollektivvertragsfähigen Körperschaften der Dienstgeber und der Dienstnehmer sowie mit den Organen der Arbeitnehmerschaft des Betriebes Bedacht zu nehmen.
-(2) Die Mitwirkung bei der Berechnung und die Zahlbarstellung der Beihilfen nach den §§ 19 und 20 dieses Bundesgesetzes obliegen nach Maßgabe des § 6 des Bundesrechenamtsgesetzes, BGBl. Nr. 123/1978, dem Bundesrechenamt. Generelle Änderungen in der Höhe dieser Beihilfen sind auf Mitteilung des Bundesministeriums für Arbeit und Soziales vom Bundesrechenamt vorzunehmen, sofern sie automationsunterstützt durchführbar sind.
-(3) Die näheren Bestimmungen über die Auszahlung der Beihilfen nach den §§ 19 und 20 dieses Bundesgesetzes werden durch Verordnung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen erlassen.
+§ 39. (1) Begehren um Gewährung einer Beihilfe gemäß § 35 Abs. 1 lit. a können bei jeder regionalen Geschäftsstelle oder Landesgeschäftsstelle des Arbeitsmarktservice oder beim Bundesministerium für Arbeit und Soziales eingebracht werden. Über diese Begehren entscheidet der Bundesminister für Arbeit und Soziales nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer, sofern die Gesamtsumme des Begehrens einen Betrag von drei Millionen Schilling übersteigt, im Einvernehmen mit den Bundesministern für Finanzen und für wirtschaftliche Angelegenheiten, deren Äußerung zur Herstellung des Einvernehmens innerhalb von vier Wochen zu erfolgen hat, andernfalls die Zustimmung als gegeben anzunehmen ist. Wenn es besondere öffentliche Interessen wegen Gefahr im Verzuge erfordern, daß über Begehren unverzüglich befunden wird, können die Anhörung der Interessenvertretungen und der Berufsvereinigungen und das Einvernehmen mit den Bundesministern für Finanzen und für wirtschaftliche Angelegenheiten entfallen. In einem solchen Fall sind die Interessenvertretungen und Berufsvereinigungen sowie die Bundesminister für Finanzen und für wirtschaftliche Angelegenheiten ehestmöglich über die getroffenen Maßnahmen in Kenntnis zu setzen.
+(2) Anläßlich der Gewährung einer Beihilfe ist zu vereinbaren, daß der Empfänger einer Beihilfe, der ihren Bezug vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgeblicher Tatsachen herbeigeführt hat, zum Ersatz des unberechtigt Empfangenen verpflichtet ist.
 
 ## § 45a
-<!-- {"label":"§ 45a","id":"NOR12095903","since":"1993-08-01","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"§ 45a","id":"NOR12109048","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 Mitwirkung der Dienstgeber
 § 45a. (1) Die Arbeitgeber haben das nach dem Standort des Betriebes zuständige Arbeitsamt durch schriftliche Anzeige zu verständigen, wenn sie beabsichtigen, Arbeitsverhältnisse
@@ -725,7 +275,7 @@ ausgesprochen werden.
 (8) Das Landesarbeitsamt kann nach Anhörung des Verwaltungsausschusses die Zustimmung zum Ausspruch der Kündigung vor Ablauf der Frist des Abs. 2 erteilen, wenn hiefür vom Arbeitgeber wichtige wirtschaftliche Gründe, wie zum Beispiel der Abschluß einer Betriebsvereinbarung im Sinne des § 97 Abs. 1 Z 4 in Verbindung mit § 109 Abs. 1 Z 1 des Arbeitsverfassungsgesetzes (Sozialplan), nachgewiesen werden. Dabei ist auch zu berücksichtigen, ob dem Arbeitgeber die fristgerechte Anzeige der beabsichtigten Kündigung möglich oder zumutbar war. Das Landesarbeitsamt hat den Verwaltungsausschuß unverzüglich zum ehestens Zeitpunkt einzuberufen. Den Beratungen können erforderlichenfalls Experten beigezogen werden. Von der Zustimmung des Landesarbeitsamtes ist der Arbeitgeber zu verständigen.
 
 ## § 45b
-<!-- {"label":"§ 45b","id":"NOR12095904","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
+<!-- {"label":"§ 45b","id":"NOR12109049","since":"1994-07-01"} -->
 
 § 45b. (1) Der Bundesminister für soziale Verwaltung kann nach Anhörung des Beirates für Arbeitsmarktpolitik auf Grund besonderer arbeitsmarktpolitischer Erfordernisse für bestimmte örtliche oder fachliche Bereiche und für eine bestimmte Dauer durch Verordnung festlegen, daß Dienstgeber die bei ihnen vorhandenen offenen Arbeitsplätze, Lehrstellen und sonstigen Ausbildungsplätze dem nach dem Standort des Betriebes zuständigen Arbeitsamt zur Erfüllung der den Dienststellen der Arbeitsmarktverwaltung nach diesem Bundesgesetz übertragenen Aufgaben zu melden haben. Die auf Grund anderer bundesgesetzlicher Vorschriften bereits bestehenden Verpflichtungen dieser Art für Dienstgeber bleiben unberührt.
 (2) Arbeitsplätze, Lehrstellen und sonstige Ausbildungsplätze gelten nicht als offen im Sinne des Abs. 1, wenn sie
@@ -733,29 +283,29 @@ ausgesprochen werden.
 - b) auf Grund einer durch Rechtsvorschriften geregelten Personalplanung festgelegt, jedoch zur Einziehung vorgesehen sind.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12095905","since":"1981-01-01","amended_by":"BGBl. Nr. 585/1980"} -->
+<!-- {"label":"§ 46","id":"NOR12109050","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 Meldungen der Krankenversicherungsträger
 § 46. (1) Die Träger der Krankenversicherung haben das nach dem Standort des Betriebes zuständige Arbeitsamt von den An- und Abmeldungen in Kenntnis zu setzen.
 (2) Die Richtlinien gemäß § 41 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes über Form und Inhalt der An- und Abmeldungen von Dienstnehmern zur Sozialversicherung haben auf die den Dienststellen der Arbeitsmarktverwaltung gemäß § 1 übertragenen Aufgaben Bedacht zu nehmen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12095906","since":"1973-01-01","amended_by":"BGBl. Nr. 185/1985"} -->
+<!-- {"label":"§ 47","id":"NOR12108795","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Abgabenrechtliche Vorschriften
-§ 47. Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben, Beilagen und Vollmachten sind von den Stempel- und Rechtsgebühren des Bundes befreit. Diese Befreiung gilt jedoch nicht im Verfahren gemäß §§ 9 Abs. 3, 17 und 18.
+§ 47. Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben, Beilagen und Vollmachten sind von den Stempel- und Rechtsgebühren des Bundes befreit. Diese Befreiung gilt jedoch nicht im Verfahren gemäß §§ 17, 17a und 18.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR12095907","since":"1973-01-01","amended_by":"BGBl. Nr. 185/1985"} -->
+<!-- {"label":"§ 47a","id":"NOR12108796","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
-§ 47a. Beihilfen, die von der Arbeitsmarktverwaltung auf Grund der §§ 18a, 21, 26, 26a, 26b, 27, 28c Abs. 1 und 2, 35, 38a Abs. 1 und 2 und 39a zum Zwecke der Arbeitsmarktförderung unmittelbar an Unternehmer (§ 2 des Umsatzsteuergesetzes 1972, BGBl. Nr. 223), die Maßnahmen nach dem Arbeitsmarktförderungsgesetz durchführen, gewährt werden, sowie Beträge, die aus Mitteln der Arbeitslosenversicherung für die berufliche Ausbildung oder Schulung von Personen im Rahmen der Arbeitsmarktförderung an Unternehmer, die Maßnahmen gemäß § 19 Abs. 1 lit. a und b durchführen, geleistet werden, stellen kein Entgelt im Sinne des Umsatzsteuergesetzes 1972 dar.
+§ 47a. Beihilfen, die auf Grund dieses Bundesgesetzes zum Zwecke der Arbeitsmarktförderung an Unternehmen gewährt werden, stellen kein Entgelt im Sinne des Umsatzsteuergesetzes 1972, BGBl. Nr. 223, dar.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12095908","since":"1988-07-01","amended_by":"BGBl. Nr. 196/1988"} -->
+<!-- {"label":"§ 48","id":"NOR12108797","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Strafbestimmungen
 § 48. (1) Wer eine auf Arbeitsmarktvermittlung gerichtete Tätigkeit ausübt, die gegen dieses Bundesgesetz (§ 9) oder andere gesetzliche Bestimmungen verstößt, begeht, sofern die Tat weder eine in die Zuständigkeit der Gerichte fallende noch eine nach dem Arbeitskräfteüberlassungsgesetz, BGBl. Nr. 196/1988, strafbare Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 10 000 S bis 50 000 S, im Wiederholungsfall von 20 000 S bis 100 000 S zu bestrafen.
-(2) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Fonds der Arbeitsmarktverwaltung gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, zu.
+(2) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12095909","since":"1969-01-01"} -->
@@ -777,7 +327,7 @@ Finanzielle Bestimmungen
 (5) Der Bundesminister für soziale Verwaltung wird ermächtigt, Mittel des Fonds der Arbeitsmarktverwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik heranzuziehen, wenn er es für die Behebung außergewöhnlicher lokaler oder regionaler Schwierigkeiten auf dem Arbeitsmarkt für erforderlich hält. Im jährlichen Entwurf des Bundesfinanzgesetzes ist eine Ermächtigung des Bundesministers für Finanzen vorzusehen, daß er für diesen Fall die Zustimmung zur Überschreitung der Ausgabenansätze für arbeitsmarktpolitische Maßnahmen nach diesem Bundesgesetz nach Maßgabe der dem Bund vom Fonds der Arbeitsmarktverwaltung überwiesenen Mittel bis 10 vH der im jeweiligen Bundesfinanzgesetz vorgesehenen Ansatzbeträge zu geben hat und darüber hinaus bis weitere 15 vH dieser Ansatzbeträge geben kann.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR12108170","since":"1994-01-01","amended_by":"BGBl. Nr. 25/1994"} -->
+<!-- {"label":"§ 51a","id":"NOR12109051","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
 Sonderbestimmung für das Jahr 1993
 § 51a. (1) Beihilfen nach diesem Bundesgesetz können für das Jahr 1993 und für das erste Halbjahr 1994 auch in Verfolgung übergeordneter beschäftigungspolitischer Ziele gewährt werden. Welche Förderungsinstrumente nach diesem Bundesgesetz diesfalls zum Einsatz kommen, ist in dem in der Anlagen enthaltenen beschäftigungspolitischen Sonderprogramm festgelegt. Die einzelnen Beihilfen sind nach den Bestimmungen dieses Bundesgesetzes abzuwickeln. Beihilfen, die im Rahmen dieses Sonderprogrammes für die zwischen 1. Jänner 1993 und 30. Juni 1994 begonnenen Maßnahmen gewährt werden, können noch im Jahre 1994 und im ersten Halbjahr 1995 zur Auszahlung gelangen.
