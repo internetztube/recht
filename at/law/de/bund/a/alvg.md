@@ -37,6 +37,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (4) Bei der Beurteilung der Frage, ob eine Beschäftigung als geringfügig gilt, ist § 5 Abs. 2 ASVG sinngemäß anzuwenden. Eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, gilt jedoch dann als geringfügig, wenn das Entgelt die im § 5 Abs. 2 ASVG angeführten Beträge nicht überschreitet.
 (5) Abs. 4 erster Satz gilt sinngemäß für Heimarbeiter und selbständige Pecher.
 (6) Für Beginn und Ende der Arbeitslosenversicherungspflicht gelten die §§ 10 und 11 des Allgemeinen Sozialversicherungsgesetzes.
+(7) Abs. 1 (Arbeitslosenversicherungspflicht) ist auf Eisenbahnbedienstete, für deren arbeitsrechtliche Ansprüche der Bund haftet und die unkündbar sind, ab 1. Jänner 2000 anzuwenden.
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR12098164","since":"1977-12-22"} -->
