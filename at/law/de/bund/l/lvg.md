@@ -13,13 +13,12 @@ language_status: "official"
 # Landesvertragslehrpersonengesetz 1966
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12095276","since":"1966-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR12109461","since":"1994-09-01","amended_by":"BGBl. Nr. 644/1994"} -->
 
-§1. (1) An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Lehrgängen sowie gewerblichen, kaufmännischen und hauswirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Dienstpostenpläne Vertragslehrer (Landesvertragslehrer) angestellt werden, soweit nicht im folgenden Abs.2 Einschränkungen vorgesehen sind.
-(2) Die Anstellung von Landesvertragslehrern als Klassenlehrer an Volks- und Sonderschulen sowie als Fachlehrer an Haupt- und Sonderschulen und Polytechnischen Lehrgängen ist nur zulässig, wenn keine Personen vorhanden sind, die die allgemeinen und die besonderen Anstellungserfordernisse des betreffenden Dienstpostens für die Anstellung im öffentlich-rechtlichen Dienstverhältnis besitzen.
+§1. An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Lehrgängen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrer (Landesvertragslehrer) angestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12095277","since":"1966-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR12109462","since":"1994-09-01","amended_by":"BGBl. Nr. 644/1994"} -->
 
 §2. (1) Auf die Landesvertragslehrer finden folgende Vorschriften Anwendung:
 - a) Das Vertragsbedienstetengesetz1948, BGBl. Nr.86,
@@ -28,8 +27,12 @@ language_status: "official"
 - a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt,
 - b) sofern in diesen Vorschriften auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen ist,
 - c) bezüglich der Erlassung von Verordnungen (Art.14 Abs.2 dritter Satz des Bundes-Verfassungsgesetzes in der Fassung von 1929) sich die Zuständigkeit nach §7 Abs.2 richtet,
-- d) sich die Zuständigkeiten als Dienstgeber nach §3 richten und
-- e) abweichend von den Bestimmungen des §47 Abs.1 des Vertragsbedienstetengesetzes1948 sich der Erholungsurlaub der Landesvertragslehrer nach den Urlaubsvorschriften für die unter die Bestimmungen des Landeslehrer-Dienstrechtsüberleitungsgesetzes1962, BGBl. Nr.245, fallenden Landeslehrer bestimmt.
+- d) sich die Zuständigkeit als Dienstgeber nach §3 richtet,
+- e) bezüglich des Erholungsurlaubes der Landesvertragslehrer anstelle des §47 Abs.1 des Vertragsbedienstetengesetzes1948 der §56 des Landeslehrer-Dienstrechtsgesetzes1984, BGBl. Nr.302, anzuwenden ist,
+- f) bezüglich der Pflegefreistellung der Landesvertragslehrer anstelle der §§29d und 47 Abs.2 des Vertragsbedienstetengesetzes1948 der §59 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist,
+- g) bezüglich der Zuweisung und Versetzung der Landesvertragslehrer zusätzlich zu §6 des Vertragsbedienstetengesetzes1948 der §19 Abs.1 des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist,
+- h) bezüglich der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Lehrerfortbildung §22 Abs.1 letzter Satz des Landeslehrer-Dienstrechtsgesetzes1984 anzuwenden ist und
+- i) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen ArtikelII der Anlage zum Landeslehrer-Dienstrechtsgesetz1984 anzuwenden ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12095278","since":"1966-09-01"} -->
@@ -38,9 +41,9 @@ language_status: "official"
 (2) Die Bestimmungen des Art.IV Abs.3 des Bundesverfassungsgesetzes vom 18.Juli 1962, BGBl. Nr.215, werden hiedurch nicht berührt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12095279","since":"1966-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR12109463","since":"1994-09-01","amended_by":"BGBl. Nr. 644/1994"} -->
 
-§4. Vertragslehrern an Berufsschulen ist für die Ausbildung zum Zwecke der Ablegung der Lehramtsprüfung für gewerbliche, kaufmännische oder hauswirtschaftliche Berufsschulen auf ihr Ansuchen ein Urlaub bis zu einem Jahr zu gewähren, wenn die Voraussetzungen für eine solche Ausbildung gegeben sind und wichtige dienstliche Gründe nicht entgegenstehen.
+§4. Vertragslehrern an Berufsschulen ist für die Ausbildung zum Zwecke der Ablegung der Lehramtsprüfung für Berufsschulen auf ihr Ansuchen ein Sonderurlaub bis zu einem Jahr zu gewähren, wenn die Voraussetzungen für eine solche Ausbildung gegeben sind und wichtige dienstliche Gründe nicht entgegenstehen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12095280","since":"1966-09-01"} -->
