@@ -550,10 +550,10 @@ Mutwillensstrafe
 (3) Das Gericht kann jedoch die ihm nöthig scheinenden Aufklärungen auch ohne Vermittlung der Parteien oder sonstigen Betheiligten einholen und zu diesem Zwecke von amtswegen alle hiezu geeigneten Erhebungen pflegen und nach Maßgabe der Vorschriften der Civilprocessordnung die erforderlichen Bescheinigungen oder Beweisaufnahmen anordnen.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR40009493","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+<!-- {"label":"§ 55a","id":"NOR40034052","since":"2002-08-07","amended_by":"BGBl. I Nr. 114/2002"} -->
 
-Berücksichtigung des Grundbuchsstands
-§ 55a. Ist für eine Entscheidung des Gerichts die Kenntnis des Grundbuchsstands von Bedeutung, so hat es diesen von Amts wegen zu erheben. Bei unverbücherten Liegenschaften und Superädifikaten ist in die Liegenschafts- und Bauverkehrskartei Einsicht zu nehmen.
+**Berücksichtigung des Grundbuchsstands**
+§ 55a. Ist für eine Entscheidung des Gerichts die Kenntnis des Grundbuchsstands von Bedeutung, so hat es diesen von Amts wegen zu erheben. Bei unverbücherten Liegenschaften und Superädifikaten ist in die Liegenschafts- und Bauwerkskartei Einsicht zu nehmen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40009494","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->

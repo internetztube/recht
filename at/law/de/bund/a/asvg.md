@@ -181,7 +181,7 @@ An die Stelle der im ersten Satz genannten Beträge treten ab Beginn jedes Beitr
   - d) die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40024470","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40034194","since":"2002-08-07","amended_by":"BGBl. I Nr. 114/2002"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -195,7 +195,7 @@ An die Stelle der im ersten Satz genannten Beträge treten ab Beginn jedes Beitr
   - e) Zeitsoldaten – ausgenommen die in Z 5 genannten Zeitsoldaten – , die sich zu einem Wehrdienst als Zeitsoldat in der Dauer von mindestens einem Jahr verpflichtet haben, für die Dauer dieses Wehrdienstes,
   - f) BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG ein Krankenversicherungsträger nach diesem Bundesgesetz zuständig ist,
 die unter lit. a, b und d genannten Personen jedoch nur, wenn und solange sie sich ständig im Inland aufhalten;
-- 2. in der Pensionsversicherung die Wissenschaftlichen (Künstlerischen) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 436/1974;
+- 2. in der Pensionsversicherung die Wissenschaftlichen (Künstlerischen) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974;
 - 3. in der Unfallversicherung hinsichtlich der nachstehend bezeichneten Tätigkeiten (Beschäftigungsverhältnisse):
   - a) alle selbständig Erwerbstätigen, die
     - – Mitglieder einer Wirtschaftskammer oder
@@ -2456,7 +2456,7 @@ Bei der Erstattung der Kosten der Krankenbehandlung gemäß § 131 Abs. 1 bis 3 
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
 ## § 135a
-<!-- {"label":"§ 135a","id":"NOR40021957","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 135a","id":"NOR40034235","since":"2002-08-07","amended_by":"BGBl. I Nr. 114/2002"} -->
 
 **Behandlungsbeitrag – Ambulanz**
 § 135a. (1) Für jede Inanspruchnahme einer ambulanten Behandlung nach diesem Abschnitt
@@ -2474,7 +2474,7 @@ ist pro Ambulanzbesuch ein Behandlungsbeitrag zu zahlen. Liegt ein entsprechende
 - 7. bei Behandlung für Dialyse oder bei Strahlen- oder Chemotherapie in Ambulanzen,
 - 8. wenn der (die) Versicherte (Angehörige) im Zusammenhang mit ein und demselben Behandlungsfall an Ambulanzen anderer Fachrichtungen weiterüberwiesen wird.
 Dies gilt nicht, wenn der Ambulanzbesuch durch schuldhafte Beteiligung an einem Raufhandel bedingt ist oder sich als unmittelbare Folge von Trunkenheit oder Missbrauch von Suchtgiften erweist.
-(3) Die Einhebung des Behandlungsbeitrages erfolgt durch die zuständigen Krankenversicherungsträger, denen auch die Feststellung jener Fälle obliegt, in denen nach Abs. 2 kein Behandlungsbeitrag eingehoben werden darf. Der Krankenversicherungsträger hat nach Maßgabe der sozialen Schutzbedürftigkeit des Versicherten auf Antrag von der Einhebung des Behandlungsbeitrages abzusehen oder einen bereits entrichteten Behandlungsbeitrag rückzuerstatten.
+(3) Die Einhebung des Behandlungsbeitrages erfolgt durch die zuständigen Krankenversicherungsträger, denen auch die Feststellung jener Fälle obliegt, in denen nach Abs. 2 kein Behandlungsbeitrag eingehoben werden darf. Der Krankenversicherungsträger hat nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16b) bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten auf Antrag von der Einhebung des Behandlungsbeitrages abzusehen oder einen bereits entrichteten Behandlungsbeitrag rückzuerstatten.
 (4) Die mit der Einhebung des Behandlungsbeitrages verbundenen Verwaltungskosten der Krankenversicherungsträger dürfen je Kalenderjahr mit nicht mehr als 6,5% der Summe der in diesem Kalenderjahr vorgeschriebenen Behandlungsbeiträge verrechnet werden und sind bei der Rückführung des Verwaltungs- und Verrechnungsaufwandes nach § 588 Abs. 14 außer Acht zu lassen.
 
 ## § 136
@@ -2900,7 +2900,7 @@ An die Stelle des in der Z 1 genannten Betrages tritt ab 1. Jänner eines jeden 
 (6) Verbotswidriges Handeln schließt die Annahme eines Arbeitsunfalles nicht aus.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40083046","since":"2002-01-19","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 176","id":"NOR40083051","since":"2002-08-07","amended_by":"BGBl. I Nr. 131/2006"} -->
 
 **Arbeitsunfällen gleichgestellte Unfälle.**
 § 176. (1) Den Arbeitsunfällen sind Unfälle gleichgestellt, die sich bei nachstehenden Tätigkeiten ereignen:
@@ -8324,9 +8324,9 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 - 2. an die Stelle des am Tag der Antragstellung geltenden Wechselkurses (K) der Wechselkurs von 7,04 S je 1 DM.
 
 ## § 595
-<!-- {"label":"§ 595","id":"NOR40024486","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 595","id":"NOR40034402","since":"2002-08-07","amended_by":"BGBl. I Nr. 114/2002"} -->
 
-**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 103/2001**
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 103/2001**
 § 595. (1) Die §§ 8 Abs. 1 Z 1 lit. e und f, 10 Abs. 6a, 12 Abs. 5a, 120 Abs. 1, 138 Abs. 2 lit. f und g, 162 Abs. 1, 3a sowie 5 Z 2 und 3, 176 Abs. 1 Z 8, 227a Abs. 5 Z 1 und Abs. 6, 233, 236 Abs. 4a, 253a Abs. 1 Z 2, 253b Abs. 1 Z 2 lit. b, 253c Abs. 1 Z 1 lit. b, 292 Abs. 4, 447g Abs. 3 Z 1 lit. b und § 588 Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
 (2) Abweichend von § 447g Abs. 3 Z 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 sind für das Kalenderjahr 2002 123,54 Millionen €, für das Kalenderjahr 2003 130,81 Millionen € und für das Kalenderjahr 2004 196,22 Millionen € aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu zahlen.
 
