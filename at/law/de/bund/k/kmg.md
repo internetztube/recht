@@ -25,12 +25,25 @@ language_status: "official"
 § 2. Die Bundesregierung bestimmt im Einvernehmen mit dem Hauptausschuß des Nationalrates durch Verordnung, welche Waffen, Munitions- und Ausrüstungsgegenstände nach dem jeweiligen Stand der militärtechnischen Entwicklung als Kriegsmaterial im Sinne dieses Bundesgesetzes anzusehen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40261313","since":"1978-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12008903","since":"1983-01-01","amended_by":"BGBl. Nr. 358/1982"} -->
 
-§ 3. (1) Die Bewilligung nach § 1 wird vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung nach Anhörung des Bundeskanzlers erteilt, falls nicht die Ein-, Aus- oder Durchfuhr völkerrechtlichen Verpflichtungen oder außenpolitischen Interessen der Republik Österreich unter besonderer Bedachtnahme auf die immerwährende Neutralität zuwiderläuft oder ihr sicherheitspolizeiliche oder militärische Gründe entgegenstehen oder andere diesen vergleichbare gewichtige Bedenken bestehen.
+§ 3. (1) Die Bewilligung nach § 1 wird vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung nach Anhörung des Bundeskanzlers, soweit keine anderen gesetzlichen oder völkerrechtlichen Verpflichtungen entgegenstehen, unter Anwendung von Artikel 130 Abs. 2 B-VG erteilt. Hiebei ist darauf Bedacht zu nehmen, daß
+- 1. die Ein-, Aus- oder Durchfuhr völkerrechtlichen Verpflichtungen oder außenpolitischen Interessen der Republik Österreich unter besonderer Berücksichtigung der immerwährenden Neutralität nicht zuwiderläuft;
+- 2. die Aus- oder Durchfuhr nicht in ein Gebiet erfolgen soll, in dem ein bewaffneter Konflikt herrscht, ein solcher auszubrechen droht oder sonstige gefährliche Spannungen bestehen;
+- 3. die Aus- oder Durchfuhr nicht in ein Bestimmungsland erfolgen soll, in dem auf Grund schwerer und wiederholter Menschenrechtsverletzungen die Gefahr besteht, daß das gelieferte Kriegsmaterial zur Unterdrückung von Menschenrechten verwendet wird;
+- 4. Embargobeschlüsse des Sicherheitsrates der Vereinten Nationen unter Bedachtnahme auf die immerwährende Neutralität Österreichs entsprechend berücksichtigt werden;
+- 5. der Ein-, Aus- oder Durchfuhr sicherheitspolizeiliche oder militärische Bedenken nicht entgegenstehen;
+- 6. keine sonstigen vergleichbaren gewichtigen Bedenken bestehen.
 (2) Die Erteilung der Bewilligung kann von der Vorlage einer sogenannten „Endverbrauchsbescheinigung“ abhängig gemacht werden.
 (3) Die Bewilligung kann angemessen befristet werden; sie ist zu widerrufen, wenn die Voraussetzungen für ihre Erteilung weggefallen sind.
 (4) Die Bewilligung kann aus den im Abs. 1 angeführten Gründen an Auflagen hinsichtlich des Transportmittels, des Transportweges, der Grenzübertrittsstelle(n) und der Transportsicherheit geknüpft werden.
+(5) Jede Bewilligung der Ausfuhr von Kriegsmaterial ist mit der Auflage zu versehen, daß dem Bundesministerium für Inneres unverzüglich die erfolgte Ausfuhr zu melden ist.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR12008904","since":"1983-01-01","amended_by":"BGBl. Nr. 358/1982"} -->
+
+§ 3a. (1) In den ersten sechs Monaten jeden Jahres hat die Bundesregierung dem Rat für Auswärtige Angelegenheiten eine Übersicht der im vorangegangenen Jahr gemäß § 3 Abs. 5 gemeldeten Ausfuhren von Kriegsmaterial, gegliedert nach Kriegsmaterialarten und geographischen Regionen, zu erstatten.
+(2) Der Rat für Auswärtige Angelegenheiten kann im Rahmen eines Bewilligungsverfahrens nach § 1 zu Fragen gemäß § 3 Abs. 1 Z 1 bis 4 gehört werden; in diesen Fällen steht auch dem Bundesminister für Inneres die Befugnis zu, die Einberufung dieses Rates zu verlangen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12008905","since":"1978-01-01"} -->
@@ -78,3 +91,10 @@ language_status: "official"
 
 § 11. (1) Mit der Vollziehung des § 2, des § 4 und des § 5 Abs. 2, erster Satz, ist die Bundesregierung, mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes sind die Bundesminister für Inneres, für Auswärtige Angelegenheiten, für Landesverteidigung, für Finanzen und für Justiz je nach ihrem Wirkungsbereich betraut.
 (2) Verordnungen aufgrund der Vorschriften dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im § 10 bezeichneten Zeitpunkt in Kraft gesetzt werden.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160012","since":"1983-01-01"} -->
+
+**Artikel II**
+(1) Dieses Bundesgesetz tritt mit 1. Jänner 1983 in Kraft, der Bericht gemäß § 3a ist erstmals für das Jahr 1983 zu erstatten.
+(2) Mit der Vollziehung von Z 3 ist die Bundesregierung, mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes sind die Bundesminister für Inneres, für Auswärtige Angelegenheiten und für Landesverteidigung je nach ihrem Wirkungsbereich betraut.
