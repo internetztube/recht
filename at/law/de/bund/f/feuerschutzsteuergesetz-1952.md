@@ -13,28 +13,27 @@ language_status: "official"
 # Feuerschutzsteuergesetz 1952
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12042355","since":"1952-11-22"} -->
+<!-- {"label":"§ 1","id":"NOR12052206","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
 
 Gegenstand der Steuer.
-§ 1. (1) Der Steuer unterliegt die Entgegennahme von Versicherungsentgelten aus Feuerversicherungen, wenn die versicherten Gegenstände bei der Entgegennahme des Versicherungsentgeltes im Inland sind.
+§ 1. (1) Der Steuer unterliegt die Entgegennahme von Versicherungsentgelten aus Feuerversicherungen, wenn die versicherten Gegenstände bei der Entgegennahme des Versicherungsentgeltes im Inland sind. Als Feuerversicherungen gelten auch Versicherungen, wenn das Versicherungsentgelt teilweise auf Gefahren entfällt, die Gegenstand einer Feuerversicherung sein können, unabhängig davon, ob das Versicherungsentgelt dem Versicherungsnehmer in einem Gesamtbetrag oder in Teilbeträgen in Rechnung gestellt wird.
 (2) Eine Feuerversicherung wird auch begründet, wenn zwischen mehreren Personen oder Personenvereinigungen vereinbart wird, solche Schäden gemeinsam zu tragen, die den Gegenstand einer Feuerversicherung bilden können.
-(3) Der Steuer unterliegt nicht die Entgegennahme von Versicherungsentgelten aus Feuerversicherungen bei bäuerlichen Brandschadenversicherungsvereinen, die vorwiegend die Gewährung von Sachleistungen (Hand- und Spanndienste) zum Gegenstand haben. (BGBl. Nr. 57/1948, Art. II lit. a.)
+(3) Der Steuer unterliegt nicht die Entgegennahme von Versicherungsentgelten aus Feuerversicherungen bei bäuerlichen Brandschadenversicherungsvereinen, die vorwiegend die Gewährung von Sachleistungen (Hand- und Spanndienste) zum Gegenstand haben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12042356","since":"1952-11-22"} -->
+<!-- {"label":"§ 2","id":"NOR12052207","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
 
 Versicherungsentgelt.
-§ 2. (1) Versicherungsentgelt im Sinne dieses Gesetzes ist jede Leistung, die für die Begründung und zur Durchführung des Versicherungsverhältnisses an den Versicherer zu bewirken ist, mit Ausnahme der vom Versicherungsnehmer gesondert angeforderten Feuerschutzsteuer selbst (Beispiele: Prämien, Beiträge, Vorbeiträge, Vorschüsse, Nachschüsse, Umlagen, außerdem Eintrittsgelder, Kosten für die Ausfertigung des Versicherungsscheines und sonstige Nebenkosten). Zum Versicherungsentgelt gehört nicht, was zur Abgeltung einer Sonderleistung des Versicherers oder aus einem sonstigen in der Person des einzelnen Versicherungsnehmers liegenden Grund gezahlt wird (Beispiele: Kosten für die Ausstellung einer Ersatzurkunde, Mahnkosten).
+§ 2. (1) Versicherungsentgelt im Sinne dieses Gesetzes ist jede Leistung, die für die Begründung und zur Durchführung des Versicherungsverhältnisses an den Versicherer zu bewirken ist, mit Ausnahme der vom Versicherungsnehmer gesondert angeforderten Feuerschutzsteuer selbst (Beispiele: Prämien, Beiträge, Vorbeiträge, Vorschüsse, Nachschüsse, Umlagen, außerdem Eintrittsgelder, Kosten für die Ausfertigung des Versicherungsscheines und sonstige Nebenkosten). Zum Versicherungsentgelt gehört nicht, was zur Abgeltung einer Sonderleistung des Versicherers oder aus einem sonstigen in der Person des einzelnen Versicherungsnehmers liegenden Grund gezahlt wird (Beispiele: Kosten für die Ausstellung einer Ersatzurkunde, Mahnkosten). Wird das Versicherungsentgelt für eine Versicherung, die außer einer Feuerversicherung noch andere Risken umfaßt, nur in einem Gesamtbetrag angegeben, ist Versicherungsentgelt der auf die Feuerversicherung entfallende Teil des Gesamtbetrages.
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
-(BGBl. Nr. 57/1948, Art. II lit. b.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12042357","since":"1952-11-22"} -->
+<!-- {"label":"§ 3","id":"NOR12052208","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
 
 Steuerberechnung.
 § 3. (1) Die Steuer wird, soweit nichts anderes bestimmt wird, vom Gesamtbetrag der in jedem Kalendervierteljahr vereinnahmten Versicherungsentgelte berechnet.
 (2) Der Gesamtbetrag darf um die für Rückversicherungen gezahlten Versicherungsentgelte nicht gekürzt werden.
-(3) Die Art der Umrechnung ausländischer Werte bestimmt das Bundesministerium für Finanzen. (StGBl. Nr. 94/1945, § 2 Abs. 1, BGBl. Nr. 57/1948, Art. II lit. c.)
+(3) Werte in fremder Währung sind zur Berechnung der Steuer nach den für die Umsatzsteuer geltenden Vorschriften umzurechnen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12042358","since":"1952-11-22"} -->
@@ -74,8 +73,11 @@ Vollzug.
 (BGBl. Nr. 57/1948, Art. II lit. f.)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12042363","since":"1952-11-22"} -->
+<!-- {"label":"§ 9","id":"NOR12052211","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
 
 Inkrafttreten.
-§ 9. Das Gesetz ist in seiner ursprünglichen Fassung am 1. April 1942 in Kraft getreten. Die durch die Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, bewirkten Änderungen sind am 1. April 1948 wirksam geworden.
-(Verordnung vom 8. Jänner 1942, Deutsches RGBl. I S. 26, § 1 Abs. 1, BGBl. Nr. 57/1948, Art. VI Abs. 1.)
+§ 9. (1) Das Gesetz ist in seiner ursprünglichen Fassung am 1. April 1942 in Kraft getreten. Die durch die Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, bewirkten Änderungen sind am 1. April 1948 wirksam geworden.
+(2) § 6 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 ist ab dem 1. Jänner 1993 anzuwenden.
+(3) Die §§ 1 Abs. 4 und 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
+---------------------------------------------------------------------
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
