@@ -171,6 +171,17 @@ Fachausschüsse
 (7) Die Fachausschüsse sind beschlußfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder dessen Stellvertreter befinden muß, anwesend sind. Gültige Beschlüsse sind mit einer Mehrheit von vier Fünfteln der abgegebenen Stimmen zu fassen. Beschlüsse der Fachausschüsse sind jeweils vom Vorsitzenden oder im Verhinderungsfall von dessen Stellvertreter zu unterzeichnen.
 (8) Jede der in § 11 Abs. 1 genannten Stellen ist berechtigt, zu den Sitzungen der Fachausschüsse Sachverständige heranzuziehen. Den Sachverständigen gebühren für ihre Tätigkeit weder Sitzungsgelder noch Reise- und Aufenthaltsgebühren.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12078589","since":"1993-07-01"} -->
+
+Aufgaben der Fachausschüsse
+§ 16. Mit Ausnahme der dem Verwaltungsrat vorbehaltenen Aufgaben hat
+- 1. der Fachausschuß für Milch und Milchprodukte die dem Milchwirtschaftsfonds übertragenen Angelegenheiten,
+- 2. der Fachausschuß für Getreide, daraus hergestellte Verarbeitungserzeugnisse sowie Pflanzen aus Alternativkulturen des Getreidebaus die dem Getreidewirtschaftsfonds übertragenen Angelegenheiten,
+- 3. der Fachausschuß für Mühlen (Vermahlung von Weizen, Roggen und Triticale zu Mahlprodukten in Mühlen) die dem Mühlenfonds übertragenen Angelegenheiten und
+- 4. der Fachausschuß Vieh und Fleisch die der Vieh- und Fleischkommission und der Unterkommission der Vieh- und Fleischkommission übertragenen Angelegenheiten
+wahrzunehmen, soweit diese nicht auf Grund der Geschäftsordnung zur selbständigen Erledigung dem Vorstand oder einzelnen Vorstandsmitgliedern übertragen wurden.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12078590","since":"1993-07-01"} -->
 
