@@ -12,6 +12,15 @@ language_status: "official"
 
 # Finanzstrafgesetz
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12160636","since":"1991-12-31"} -->
+
+**3. TEIL**
+**ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
+**(Anm.: aus BGBl. Nr. 699/1991, zu § 28, BGBl. Nr. 129/1958)**
+(Anm.: Z 1 zum Umgründungssteuergesetz)
+- 2. Der 2. Teil dieses Bundesgesetzes ist, wenn die Steuern veranlagt werden, erstmalig bei der Veranlagung für das Kalenderjahr 1992 anzuwenden.
+
 ## Art. 1 § 1
 <!-- {"label":"Art. 1 § 1","id":"NOR12043032","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
 
@@ -239,7 +248,7 @@ Bedingte Strafnachsicht; bedingte Entlassung.
 § 27. Wird wegen eines Finanzvergehens vom Gericht eine Freiheitsstrafe verhängt, so kann dem Bestraften eine auf Grund eines Bundesgesetzes erlangte Berechtigung zur Ausübung einer wirtschaftlichen Tätigkeit von der auch sonst für die Entziehung einer solchen Berechtigung zuständigen Behörde für eine bestimmte Zeit oder auf Dauer entzogen werden, wenn die Berechtigung zur Begehung der Tat mißbraucht worden ist. Der in anderen Bundesgesetzen auf Grund einer Bestrafung wegen eines Finanzvergehens vorgesehene Entzug von Berechtigungen wird hiedurch nicht berührt.
 
 ## Art. 1 § 28
-<!-- {"label":"Art. 1 § 28","id":"NOR12043059","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 28","id":"NOR12051328","since":"1991-12-31","amended_by":"BGBl. Nr. 699/1991"} -->
 
 Haftung.
 § 28. (1) Juristische Personen und Vermögensmassen, die keine eigene Rechtspersönlichkeit besitzen, aber abgabepflichtig sind, haften für Geldstrafen und Wertersätze, die über Mitglieder ihrer Organe wegen eines Finanzvergehens verhängt worden sind, zur ungeteilten Hand mit dem Bestraften, wenn dieser das Vergehen in Ausübung seiner Organfunktion hinsichtlich der Abgabepflicht, Abgabenabfuhrpflicht oder monopolrechtlichen Verpflichtungen der vorgenannten Rechtsgebilde begangen hat. Das gleiche gilt für Personenvereinigungen, die keine Rechtspersönlichkeit besitzen, aber abgabepflichtig sind, wenn ein zur Geschäftsführung berufenes Mitglied der Personenvereinigung in Ausübung der Geschäftsführungsbefugnis ein Finanzvergehen begangen hat.
@@ -252,6 +261,7 @@ Haftung.
 (5) Die Haftung gemäß Abs. 2 und 3 wird bei juristischen Personen und Vermögensmassen durch das Verschulden (Abs. 4) auch nur einer Person begründet, die einem mit der Geschäftsführung oder mit der Überwachung der Geschäftsführung betrauten Organ angehört; bei Personenvereinigungen genügt das Verschulden eines Mitglieds der Vereinigung, das durch Gesetz oder Vertrag zur Führung der Geschäfte berufen ist. Die Haftung tritt auch dann ein, wenn das Verschulden jemanden trifft, der nicht dem vorgenannten Personenkreis angehört, dem aber für den Gesamtbetrieb oder für das betreffende Sachgebiet die Verantwortung übertragen ist.
 (6) Die Personenvereinigung haftet gemäß Abs. 1 bis 3 mit ihrem Vermögen. Soweit Wertersätze in diesem Vermögen nicht Deckung finden, haftet darüber hinaus jedes Mitglied der Personenvereinigung mit seinem privaten Vermögen für den Teil des Wertersatzes, der seiner Beteiligung an der Personenvereinigung anteilsmäßig entspricht.
 (7) Die Haftung nach den Abs. 2 und 3 darf nur in Anspruch genommen werden, wenn die Geldstrafen oder Wertersätze aus dem beweglichen Vermögen des Bestraften nicht eingebracht werden können. Der Einbringungsversuch kann unterbleiben, wenn Einbringungsmaßnahmen offenkundig aussichtlos sind. Insoweit Einbringungsmaßnahmen beim Haftenden erfolglos blieben, sind die entsprechenden Ersatzfreiheitsstrafen am Bestraften zu vollziehen.
+(8) Bei Gesamtrechtsnachfolge geht die Haftung nach Abs. 1 bis 3 und die sich daraus ergebenden Rechte und Pflichten auf den Rechtsnachfolger über. Ein solcher Haftungsübergang tritt auch bei den keine Gesamtrechtsnachfolge begründenden Umgründungen nach dem Umgründungssteuergesetz ein.
 
 ## Art. 1 § 29
 <!-- {"label":"Art. 1 § 29","id":"NOR12043060","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
