@@ -12,6 +12,18 @@ language_status: "official"
 
 # Nachtschwerarbeitsgesetz
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12099770","since":"1992-08-05","amended_by":"BGBl. Nr. 473/1992"} -->
+
+**ARTIKEL I**
+**Schutzmaßnahmen**
+Für Arbeitnehmer, die Nachtschwerarbeit leisten, sind nach Maßgabe der folgenden Artikel besondere Schutzmaßnahmen zur Verhinderung, Beseitigung oder Milderung der mit diesen Arbeiten verbundenen Erschwernisse oder zum Ausgleich von Belastungen vorgesehen:
+Zusatzurlaub (Art. II, Art. XIIa),
+Ruhepausen (Art. III),
+Abfertigung (Art. IV),
+Novellierung des Arbeitsverfassungsgesetzes (Art. VI),
+Maßnahmen der Gesundheitsvorsorge und Sonderruhegeld (Art. VII bis XII)
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12099771","since":"1981-07-01"} -->
 
@@ -36,6 +48,16 @@ Bei Anwendung der Abfertigungsbestimmungen des § 23a Abs. 1 Angestelltengesetz,
 
 **ARTIKEL VI**
 **(Anm.: Änderung des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974)**
+
+## Art. 14
+<!-- {"label":"Art. 14","id":"NOR12099784","since":"1992-08-05","amended_by":"BGBl. Nr. 473/1992"} -->
+
+**ARTIKEL XIV**
+**Inkrafttreten**
+(1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 1. Juli 1981 in Kraft.
+(1a) Die Art. VII bis XIII in der Fassung des Bundesgesetzes BGBl. Nr. 473/1992 treten mit 1. Jänner 1993 in Kraft.
+(2) Art. XI Abs. 3 und 4 treten mit Beginn des Beitragszeitraumes Juli 1981 in Kraft.
+(3) Anträge auf Gewährung des Sonderruhegeldes gemäß Art. X, die vor dem 1. Juli 1981 oder nach dem 1. Juli 1981, aber vor dem 1. Oktober 1981 gestellt werden, gelten als am 1. Juli 1981 gestellt.
 
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR12099785","since":"1981-07-01"} -->
