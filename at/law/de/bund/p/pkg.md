@@ -30,10 +30,10 @@ language_status: "official"
 - 4. an die Stelle des § 5 Betriebspensionsgesetz (BPG) tritt § 7 Pensionskassenvorsorgegesetz (PKVG) oder eine gleichartige landesgesetzliche Vorschrift.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12088327","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12090196","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 § 2. (1) Die Pensionskasse hat die Pensionskassengeschäfte im Interesse der Anwartschafts- und Leistungsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
-(2) Wenn die jährlichen Veranlagungserträge abzüglich der Zinsenerträge gemäß § 48 (Anlage 2 zu § 30, Formblatt B, Pos. A. I. abzüglich der Zinsenerträge gemäß § 48) bezogen auf das für die Berechnung des Mindestertrages maßgebliche Vermögen (Anlage 2 zu § 30, Formblatt A, Summe der Aktivposten I. - X. und XI. Z 2 lit. a abzüglich des Passivposten III. Z 1) einer Veranlagungs- und Risikogemeinschaft im zeit- und volumsgewichteten Durchschnitt der letzten 60 Monate nicht mindestens die Hälfte der durchschnittlichen monatlichen Sekundärmarktrendite der Bundesanleihen der vorangegangenen 60 Monate abzüglich 0,75 Prozentpunkte erreichen, so ist der Fehlbetrag dem Vermögen dieser Veranlagungs- und Risikogemeinschaft aus den Eigenmitteln der Pensionskasse gutzuschreiben.
+(2) Wenn die jährlichen Veranlagungserträge abzüglich der Zinsenerträge gemäß § 48 (Anlage 2 zu § 30, Formblatt B, Pos. A. I. abzüglich der Zinsenerträge gemäß § 48) bezogen auf das für die Berechnung des Mindestertrages maßgebliche Vermögen (Anlage 2 zu § 30, Formblatt A, Summe der Aktivposten I. - X. und XI. Z 2 lit. a abzüglich des Passivposten III. Z 1) einer Veranlagungs- und Risikogemeinschaft im zeit- und volumsgewichteten Durchschnitt der letzten 60 Monate nicht mindestens die Hälfte der durchschnittlichen monatlichen Sekundärmarktrendite der Bundesanleihen oder eines an seine Stelle tretenden Indexes der vorangegangenen 60 Monate abzüglich 0,75 Prozentpunkte erreichen, so ist der Fehlbetrag dem Vermögen dieser Veranlagungs- und Risikogemeinschaft aus den Eigenmitteln der Pensionskasse gutzuschreiben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12076899","since":"1990-07-01"} -->
@@ -359,12 +359,12 @@ so hat er diese Tatsachen mit den erforderlichen Erläuterungen dem Bundesminist
 (4) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12088344","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 23","id":"NOR12090198","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Bewertungsregeln**
 § 23. (1) Die den Veranlagungs- und Risikogemeinschaften zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
 - 1. Auf einen festen Geldbetrag lautende Forderungen dürfen, soweit in Z 3 nichts anderes bestimmt ist, höchstens zum Nennwert angesetzt werden;
-- 2. Aktiva in fremder Währung sind mit dem an der Wiener Börse ermittelten Devisen-Mittelkurs anzusetzen;
+- 2. Aktiva in fremder Währung sind mit dem Devisen-Mittelkurs anzusetzen;
 - 3. auf den Inhaber lautende Schuldverschreibungen, in denen die Zahlung einer bestimmten Geldsumme versprochen wird (Teilschuldverschreibungen, Pfandbriefe, Kommunalschuldverschreibungen und fundierte Bankschuldverschreibungen), Aktien, Wertpapiere über Partizipationskapital im Sinne des § 23 Abs. 4 BWG oder § 73c Abs. 1 VAG, über Ergänzungskapital im Sinne des § 23 Abs. 7 BWG oder § 73c Abs. 2 VAG, über Genußrechte und über Optionsrechte und Genußscheine gemäß § 6 Beteiligungsfondsgesetz sind mit dem jeweiligen Börsenkurs oder dem jeweiligen Preis am anerkannten Wertpapiermarkt anzusetzen;
 - 4. Anteilsscheine von Kapitalanlagefonds sind mit dem Rückgabepreis im Sinne des § 10 Abs. 2 InvFG 1993 oder vergleichbarer Regelungen in den OECD-Mitgliedstaaten anzusetzen;
 - 5. andere Sachwerte, insbesondere Liegenschaften, sind mit dem Verkehrswert anzusetzen; die Feststellung der Verkehrswerte ist mindestens alle drei Jahre durch geeignete Prüfer vorzunehmen;
@@ -413,7 +413,7 @@ eine zusätzliche Zuweisung zur Schwankungsrückstellung zu beschließen.
 Abweichend von Z 1 kann in einer Veranlagungs- und Risikogemeinschaft gemäß § 24 Abs. 2 Z 1 lit. d auch für Anwartschaftsberechtigte Z 2 angewendet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12090199","since":"1998-08-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 25","id":"NOR12090200","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens darf nur in folgenden Vermögensgegenständen erfolgen:
@@ -780,7 +780,7 @@ so hat die Pensionskasse die betroffenen Anwartschaften und Leistungsverpflichtu
 (8) Die Übertragung der Ansprüche aus einer Lebens- oder Gruppenrentenversicherung ist nach Abs. 1 zulässig, wobei zum Zeitpunkt der Übertragung die Überweisung zur Gänze zu erfolgen hat.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12090201","since":"1998-08-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 49","id":"NOR12090202","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
 
 **Übergangsbestimmungen**
 § 49. Nach Inkrafttreten dieses Bundesgesetzes gelten folgende Übergangsbestimmungen:
