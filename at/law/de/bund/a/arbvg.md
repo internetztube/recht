@@ -163,6 +163,20 @@ Z 1 Eisenbahngesetz 1957, samt den von diesen betriebenen sonstigen Verkehrszwei
 - 4. die öffentlichen Unterrichts- und Erziehungsanstalten, sofern für sie die Bestimmungen des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, gelten;
 - 5. die privaten Haushalte.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR12097004","since":"1979-02-07","amended_by":"BGBl. Nr. 47/1979"} -->
+
+**Arbeitnehmerbegriff**
+§ 36. (1) Arbeitnehmer im Sinne des II. Teiles sind alle im Rahmen eines Betriebes beschäftigten Personen einschließlich der Lehrlinge und der Heimarbeiter ohne Unterschied des Alters.
+(2) Als Arbeitnehmer gelten nicht:
+- 1. In Betrieben einer juristischen Person, die Mitglieder des Organs, das zur gesetzlichen Vertretung der juristischen Person berufen ist;
+(Anm.: Z 2 aufgehoben durch BGBl. Nr. 47/1979);
+- 3. leitende Angestellte, denen maßgebender Einfluß auf die Führung des Betriebes zusteht;
+- 4. Personen, die vorwiegend zur ihrer Erziehung, Behandlung, Heilung oder Wiedereingliederung beschäftigt werden, sofern sie nicht auf Grund eines Arbeitsvertrages beschäftigt sind;
+- 5. Personen, die im Vollzug einer verwaltungsbehördlichen oder gerichtlichen Verwahrungshaft, Untersuchungshaft, Freiheitsstrafe oder freiheitsentziehenden vorbeugenden Maßnahme beschäftigt werden;
+- 6. Personen, deren Beschäftigung vorwiegend durch religiöse, karitative oder soziale Motive bestimmt ist, sofern sie nicht auf Grund eines Arbeitsvertrages beschäftigt sind;
+- 7. Personen, die zu Schulungs- und Ausbildungszwecken kurzfristig beschäftigt werden.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12097005","since":"1974-07-01"} -->
 
