@@ -680,6 +680,12 @@ Bei Zwangsverwaltung von gewerblichen Unternehmungen, Fabriksetablissements, Han
 **§. 357.**
 Leistet der Verpflichtete gegen die Vornahme einer Handlung, die er nach Inhalt des §. 356 Absatz 1, zu dulden hat, Widerstand, so ist dem betreibenden Gläubiger auf Antrag zum Zwecke der Beseitigung des Widerstandes und zum Schutze der auszuführenden Arbeit ein Vollstreckungsorgan beizugeben.
 
+## § 363
+<!-- {"label":"§ 363","id":"NOR12021314","since":"1920-07-15"} -->
+
+§. 363.
+(Anm.: Aufgehoben durch § 18 Z 5, StGBl. Nr. 321/1920)
+
 ## § 365
 <!-- {"label":"§ 365","id":"NOR12021316","since":"1898-01-01"} -->
 
