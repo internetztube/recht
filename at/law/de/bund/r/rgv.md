@@ -652,15 +652,16 @@ Organe der Bundespolizeibehörden
 § 49. Bei Lehrern, die mehreren Schulen zugewiesen sind, gilt als Dienststelle die Stammschule.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR12103942","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
+<!-- {"label":"§ 49a","id":"NOR12105028","since":"1991-09-01","amended_by":"BGBl. Nr. 466/1991"} -->
 
 §49a. (1) Für die Aufwendungen, die mit der Teilnahme an
-- 1. Schulveranstaltungen im Sinne der Verordnung des Bundesministers für Unterricht und Kunst über die Art, die Anzahl und die Durchführung von Schulveranstaltungen, BGBl. Nr.369/1974, und
+- 1. Schulveranstaltungen im Sinne der Schulveranstaltungsverordnung, BGBl. Nr.397/1990, und
 - 2. gleichwertigen Schulveranstaltungen, die an den Pädagogischen und Berufspädagogischen Akademien durchgeführt werden,
 verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetzes Anspruch auf Reisegebühren, die unter Bedachtnahme auf die Art dieser Veranstaltungen und die mit der Teilnahme an ihnen verbundenen Gegebenheiten vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen durch Verordnung festzusetzen sind.
 (2) In der Verordnung sind die Ermittlungsgrundlagen der Reisekostenvergütung unter Berücksichtigung der tatsächlichen Aufwendungen zu regeln. Die Festsetzung der Reisezulage hat in der Verordnung je nach Art der Schulveranstaltung in einheitlichen Sätzen zu erfolgen, wobei vom Betrag der Tagesgebühr des Tarifes I 1. der Gebührenstufe 3 (für Lehrer an Pflichtschulen) und
 2. der Gebührenstufe 4 (für Lehrer an mittleren und höheren Schulen, an Pädagogischen und Berufspädagogischen Akademien)
 auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber hinaus unter Zugrundelegung der Nächtigungskosten festzusetzen, die an der Schulveranstaltung teilnehmende Schüler je Nacht zu tragen haben.
+(3) Abweichend von §25 Abs.2 erster Satz bedürfen Auslandsdienstreisen anläßlich der Leitung oder Begleitung einer Schulveranstaltung gemäß §§2 bis 5 der Schulveranstaltungsverordnung, BGBl. Nr.397/1990, mit Ausnahme des Schüleraustausches nicht der Zustimmung des zuständigen Bundesministers.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12093303","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
