@@ -38,6 +38,12 @@ Provisorisches Dienstverhältnis. Definitivstellung.
 (2) In die provisorische Dienstzeit können die für die Festsetzung des Vorrückungsstichtages berücksichtigten Zeiten ganz oder zum Teil eingerechnet werden. Bei der Einrechnung ist auf die bisherige Berufslaufbahn im Hinblick auf die künftige Verwendung des Richteramtsanwärters Bedacht zu nehmen.
 (3) Während eines Disziplinarverfahrens und vor Ablauf von drei Monaten nach rechtskräftigem Abschluß desselben kann das provisorische Dienstverhältnis des Richteramtsanwärters nicht definitiv werden. Ist das Disziplinarverfahren durch Einstellung oder Freispruch beendet worden, so kann die Definitivstellung mit Wirkung auf einen Zeitpunkt vorgenommen werden, zudem sie ohne das Disziplinarverfahren möglich gewesen wäre.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12094556","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+**Ernennungsdekret**
+§ 4. Über die Ernennung zum Richteramtsanwärter ist ein Dekret auszufertigen, in dem die Planstelle anzugeben und darauf hinzuweisen ist, daß das Dienstverhältnis provisorisch ist.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12094557","since":"1962-05-01"} -->
 
@@ -199,6 +205,23 @@ Wiederholung der Richteramtsprüfung.
 Gebührenfreiheit der Richteramtsprüfung.
 § 24. Für die Richteramtsprüfung sind keine Gebühren zu entrichten.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12094577","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+III. ABSCHNITT.
+Ernennung zum Richter.
+Erste und spätere Planstelle.
+§ 25. (1) Der Richter erhält seine erste und jede spätere Planstelle durch Ernennung.
+(2) Eine rückwirkende Ernennung ist, soweit nicht durch Gesetz etwas anderes bestimmt wird, rechtsunwirksam.
+(3) Der Richter wird auf Grund eines Bewerbungsgesuches nach Einholung von Besetzungsvorschlägen der Personalsenate ernannt.
+(4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder eines Beschlusses nach § 90 dieses Bundesgesetzes erfolgt. Der Bundesminister für Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12094579","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+**Ernennungsdekret**
+§ 27. Über jede Ernennung ist ein Dekret auszufertigen, in dem die Planstelle und die Gehaltsgruppe anzugeben sind.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12094580","since":"1962-05-01"} -->
 
@@ -232,6 +255,15 @@ Bewerbungsgesuche.
 § 31. (1) Zur Überreichung der Bewerbungsgesuche ist ein Termin zu setzen, der vier Wochen nach der letzten Veröffentlichung der Ausschreibung liegen soll.
 (2) Richter, Staatsanwälte und Richteramtsanwärter haben ihrem Bewerbungsgesuch einen Standesbogen anzuschließen. Andere Bewerber haben die Aufnahmeerfordernisse für die Ernennung zum Richter nachzuweisen.
 (3) Die Bewerbungsgesuche sind im Dienstweg an den Präsidenten des Gerichtshofes zu richten, dessen Personalsenat zur Erstattung des ersten Besetzungsvorschlages zuständig ist. Bewerbungsgesuche um die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes sind an das Bundesministerium für Justiz zu richten.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12094585","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+Grundsätze für die Erstattung der Besetzungsvorschläge.
+§ 33. (1) Bei der Beratung des Personalsenates über die Erstattung der Besetzungsvorschläge hat jeder Stimmführer sachlich, gerecht und nach eigener Überzeugung vorzugehen. In den Besetzungsvorschlag sind die fähigsten und vertrauenswürdigsten Bewerber aufzunehmen. Der Personalsenat hat hiebei auf die Eignung, die bewiesenen Fähigkeiten und Kenntnisse, den Fleiß und Eifer, die besonderen Verdienste sowie das dienstliche und außerdienstliche Verhalten der Bewerber genau zu achten. Bei gleichwertigen Bewerbern entscheidet, soweit es sich um eine Planstelle bei einem Gericht handelt, bei dem der Richter tätig ist, die bei diesem Gericht zurückgelegte Dienstzeit. Ist keiner der Bewerber bei diesem Gericht tätig, entscheidet der für die besoldungsrechtliche Stellung maßgebliche Vorrückungsstichtag.
+(2) Von der Aufnahme in den Besetzungsvorschlag sind Bewerber auszuschließen, von denen nach ihren Fähigkeiten und ihrem Verwendungserfolg oder nach ihrem Dienstalter eine dem dienstlichen Interesse entsprechende Versehung der Planstelle nicht zu erwarten ist.
+(3) Bei der Erstattung von Besetzungsvorschlägen für die Planstellen beim Obersten Gerichtshof ist unter Berücksichtigung der Vorschriften der Abs. 1 und 2 auch auf eine Zusammensetzung des Personalstandes dieses Gerichtshofes mit Richtern aus allen Bundesländern Bedacht zu nehmen.
+(4) Der Personalsenat hat seinen Besetzungsvorschlag zu begründen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12094587","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
@@ -348,6 +380,18 @@ Standesausweis.
 (2) Der Richter hat diese Umstände unmittelbar nach seinem Dienstantritt anzugeben und alle Veränderungen, soweit sie nicht auf Verfügungen einer vorgesetzten Stelle beruhen, anzuzeigen.
 (3) Der Richter hat das Recht, seinen Standesausweis einzusehen und abzuschreiben.
 (4) Nähere Bestimmungen über die Einrichtung des Standesausweises können durch Verordnung des Bundesministeriums für Justiz getroffen werden.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12094603","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+Dienstbeschreibung.
+§ 51. (1) Der Richteramtsanwärter ist im ersten Viertel jedes Kalenderjahres für das abgelaufene Kalenderjahr zu beschreiben.
+(2) Die Richter der Gehaltsgruppe I sind im ersten Viertel des auf eine Ernennung folgenden zweiten Kalenderjahres für das zuletzt abgelaufene Kalenderjahr zu beschreiben. Außerdem sind sie für das Kalenderjahr zu beschreiben, in dem sie die Gehaltsstufe 7 erreicht haben. Die Richter des Oberlandesgerichtes sind ebenfalls im ersten Viertel des auf ihre Ernennung folgenden zweiten Kalenderjahres für das zuletzt abgelaufene Kalenderjahr zu beschreiben. Lautet seine Gesamtbeurteilung mindestens auf "gut", so gilt die für die Vorrückung in die Gehaltsstufe 8 erforderliche Durchschnittsleistung als erbracht.
+(3) Der Präsident des Gerichtshofes (der Vorsteher des Bezirksgerichtes) kann jederzeit die Dienstbeschreibung eines unterstellten Richters beantragen, wenn er der Meinung ist, daß sie zu einer von der letzten Gesamtbeurteilung abweichenden Gesamtbeurteilung führt. Sie ist zu beantragen, wenn es fraglich erscheint, ob die Gesamtbeurteilung noch als "gut" bezeichnet werden kann.
+(4) Der Richter ist auf seinen Antrag zu beschreiben, wenn er geltend macht, daß ihm eine bessere als die letzte Gesamtbeurteilung gebühre, und wenn seit dem letzten Kalenderjahr, auf das sich die Beurteilung erstreckt, mindestens ein Kalenderjahr abgelaufen ist.
+(5) Solange die Gesamtbeurteilung nicht mindestens auf "gut" lautet, ist der Richter für jedes Kalenderjahr zu beschreiben.
+(6) Die Dienstbeschreibung hat zu entfallen, wenn der Richter in einem der Dienstbeschreibung unterliegenden Kalenderjahr länger als sechs Monate keinen Dienst versehen hat. In diesem Fall ist der Richter für jenes nächstfolgende Kalenderjahr zu beschreiben, in dem die Voraussetzungen für den Entfall der Dienstbeschreibung nicht gegeben sind, falls er für jenes Kalenderjahr nicht bereits nach Abs. 2 bis 5 zu beschreiben ist.
+(7) Von einer Dienstbeschreibung kann Abstand genommen werden, wenn sich die Dienstleistung des Richters ausschließlich aus nicht in seinem Verschulden gelegenen Gründen vorübergehend verschlechtert hat. In diesem Fall ist der Richter für jenes nächstfolgende Kalenderjahr zu beschreiben, in dem die Voraussetzungen für den Entfall der Dienstbeschreibung nicht gegeben sind, falls er für jenes Kalenderjahr nicht bereits nach Abs. 2 bis 5 zu beschreiben ist.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12094604","since":"1962-05-01"} -->
@@ -469,6 +513,31 @@ Nebenbeschäftigung.
 Anzeige der Verehelichung.
 § 64. Verehelicht sich der Richter, so hat er dies binnen zwei Wochen seiner Dienststelle anzuzeigen.
 
+## § 68
+<!-- {"label":"§ 68","id":"NOR12094622","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+Dienstzulage
+§ 68. Dem Präsidenten des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes gebührt eine ruhegenußfähige Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
+
+## § 68b
+<!-- {"label":"§ 68b","id":"NOR12094624","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+Überstellung
+§ 68b. Wird ein Staatsanwalt zum Richter ernannt, so ändern sich seine Gehaltsstufe und sein nächster Vorrückungstermin nicht, sofern sich nicht aus § 66 Abs. 2, 11 oder 12 anderes ergibt.
+
+## § 68c
+<!-- {"label":"§ 68c","id":"NOR12094625","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+§ 68c. (1) Wird ein Beamter einer anderen Besoldungsgruppe zum Richter ernannt, so richten sich seine Gehaltsstufe und sein allfälliger Anspruch auf eine Dienstalterszulage nach der Zeit, die für seine Vorrückung als Richter gemäß § 66 Abs. 3 und 6 bis 9 maßgebend gewesen wäre.
+(2) Im Falle einer Überstellung nach Abs. 1 kann der Richter auch in eine höhere als die Gehaltsgruppe I ernannt werden.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12094627","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+Personalstandesverzeichnis.
+§ 69. (1) Die Richter eines Personalstandes sind in einem Personalstandesverzeichnis nach Gehaltsgruppen und Planstellen getrennt anzuführen. Das Personalstandesverzeichnis ist jährlich mit 1. Jänner anzulegen.
+(2) Der Richter ist berechtigt, das Personalstandesverzeichnis einzusehen und abzuschreiben. Auf sein Verlangen ist ihm eine Ausfertigung gegen Ersatz der Kosten auszufolgen.
+
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12094628","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
 
@@ -529,6 +598,12 @@ Urlaubsantrittes
 Dienstleistung bei Bundesministerien.
 § 78. Die Zuteilung des Richters zu einem Bundesministerium oder zu einem unmittelbar einem Bundesministerium angegliederten Amt ist nur zulässig, wenn er während der letzten fünf Jahre mindestens sehr gut qualifiziert war.
 
+## § 81
+<!-- {"label":"§ 81","id":"NOR12094642","since":"1979-07-01"} -->
+
+Diensttausch.
+§ 81. (Anm.: Aufgehoben durch Art. III Z 16 BG, BGBl. Nr. 136/1979)
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12094645","since":"1978-07-01","amended_by":"BGBl. Nr. 292/1978"} -->
 
@@ -568,6 +643,16 @@ Versetzung in den dauernden Ruhestand von Amts wegen.
 § 88. Der Richter ist in den dauernden Ruhestand zu versetzen, wenn
 - a) er wegen Krankheit oder körperlicher oder geistiger Eigenschaften oder Gebrechen dauernd dienstunfähig ist und das 60. Lebensjahr vollendet hat;
 - b) seine Gesamtbeurteilung durch drei aufeinanderfolgende Jahre auf nicht entsprechend gelautet hat.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12094651","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+Zuständigkeit zur Beschlußfassung über die unfreiwillige Versetzung
+des Richters auf eine andere Planstelle und über die unfreiwillige
+Versetzung in den zeitlichen oder dauernden Ruhestand
+§ 90. Die Beschlußfassung über die unfreiwillige Versetzung des Richters auf eine andere Planstelle und über die unfreiwillige Versetzung in den zeitlichen oder dauernden Ruhestand sowie die Verfügung, Aufhebung oder Ablehnung der Enthebung nach §§ 95, 96 und 97 obliegt als Dienstgericht
+- 1. dem Oberlandesgericht hinsichtlich der im Sprengel dieses Gerichtshofes ernannten Richter mit Ausnahme der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz sowie der beim Oberlandesgericht ernannten Richter;
+- 2. dem Obersten Gerichtshof hinsichtlich aller übrigen Richter.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12094652","since":"1962-05-01"} -->
@@ -702,6 +787,12 @@ Dauer der Minderung der Bezüge.
 § 106. (1) Auf Minderung der Bezüge kann nicht für mehr als drei Jahre erkannt werden. Sie ist mit höchstens 25 v.H. festzusetzen. Von der Minderung der Bezüge ist die Haushaltszulage ausgenommen.
 (2) Tritt der Richter vor Ende der Strafdauer in den Ruhestand, so vermindert sich der Ruhegenuß für den Rest der Strafdauer in dem durch das Erkenntnis festgesetzten Ausmaß.
 
+## § 107
+<!-- {"label":"§ 107","id":"NOR12094668","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+Ausschluß von der Ernennung in eine höhere Gehaltsgruppe
+§ 107. Wurde auf Ausschließung von der Vorrückung oder auf Minderung der Bezüge erkannt, so kann der Richter vor Ablauf der Ausschließung oder der Minderung in eine höhere Gehaltsgruppe nicht ernannt werden.
+
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12094669","since":"1962-05-01"} -->
 
@@ -721,6 +812,16 @@ Rechtsfolgen der Dienstentlassung.
 
 Recht zur Verhängung von Disziplinarstrafen.
 § 110. Disziplinarstrafen können nur vom Disziplinargericht nach vorangegangener mündlicher Verhandlung durch Erkenntnis verhängt werden.
+
+## § 111
+<!-- {"label":"§ 111","id":"NOR12094672","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+II. ABSCHNITT.
+Disziplinargericht und Parteien.
+Disziplinargericht
+§ 111. Als Disziplinargericht ist zuständig:
+- 1. das Oberlandesgericht für alle in seinem Sprengel ernannten Richteramtsanwärter und Richter mit Ausnahme der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz und der beim Oberlandesgericht ernannten Richter;
+- 2. der Oberste Gerichtshof für alle übrigen Richter.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12094673","since":"1962-05-01"} -->
@@ -1198,12 +1299,61 @@ ARTIKEL II.
 Richter.
 Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 Bundes-Verfassungsgesetz in der Fassung von 1929 zur Ausübung der Gerichtsbarkeit ernannten Organe.
 
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12094552","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+ARTIKEL III.
+Richteramtsanwärter.
+(1) Richteramtsanwärter sind die Bundesbeamten im richterlichen Vorbereitungsdienst.
+(2) Soweit dieses Bundesgesetz nicht besondere Vorschriften für die Richteramtsanwärter enthält, sind die für die Richter geltenden Vorschriften sinngemäß auf die Richteramtsanwärter anzuwenden; ausgenommen die Vorschriften der §§ 25 Abs. 3 und 4, 30 bis 33, 36 bis 49, 70, 77, 81, 82, 90, 92 bis 98.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12161135","since":"1979-07-01"} -->
+
+**Artikel V**
+(1) Mit Wirkung vom 1. Juli 1979 gilt
+| der bisherige | als |
+| Richter des Bezirksgerichtes | Richter des Bezirksgerichtes |
+| Vorsteher des Bezirksgerichtes | Vorsteher des Bezirksgerichtes |
+| Rat des Landes-, Handels-, oder Kreisgerichtes oder des Jugend- gerichtshofes | Richter des Landes-, Handels-, oder Kreisgerichtes oder des Jugendgerichtshofes |
+| Senatsvorsitzende des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes | Richter des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes |
+| Vizepräsident des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes | Vizepräsident des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes |
+| Präsident des Landes-, Handels-, oder Kreisgerichtes oder des Jugendgerichtshofes | Präsident des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes |
+| Richter beim Oberlandesgericht für den Sprengel des Oberlandesgerichtes in der ersten Standesgruppe | Richter beim Oberlandesgericht für den Sprengel des Oberlandesgerichtes |
+| Rat des Oberlandesgerichtes | Richter des Oberlandesgerichtes |
+| Senatsvorsitzender des Oberlandesgerichtes | Senatspräsident des Oberlandesgerichtes |
+| Vizepräsident des Oberlandesgerichtes | Vizepräsident des Oberlandesgerichtes |
+| Präsident des Oberlandesgerichtes | Präsident des Oberlandesgerichtes |
+| Rat des Obersten Gerichtshofes | Hofrat des Obersten Gerichtshofes |
+| Senatsvorsitzender des Obersten Gerichtshofes | Senatspräsident des Obersten Gerichtshofes |
+| Vizepräsident des Obersten Gerichtshofes | Vizepräsident des Obersten Gerichtshofes |
+| Präsident des Obersten Gerichtshofes | Präsident des Obersten Gerichtshofes |
+(2) Den im Abs. 1 angeführten Richtern gebührt der Gehalt
+- 1. der Gehaltsgruppe, die sich für sie aus § 65 Abs. 1 des Richterdienstgesetzes in der Fassung des Art. III ergibt, und
+- 2. der Gehaltsstufe und mit dem Vorrückungstermin, die ihnen nach den für sie bis zum 30. Juni 1979 geltenden Vorschriften zukämen.
+(3) Abweichend vom Abs. 2 Z 2 gebührt
+- 1. dem Richter des Bezirksgerichtes,
+- 2. dem Vorsteher eines Bezirksgerichtes, das weniger als drei systemisierte Planstellen für Richter und keine familienrechtliche Abteilung hat, jedoch mit Ausnahme des Vorstehers des Exekutionsgerichtes Wien,
+höchstens die Gehaltsstufe 13. Weiters gebührt abweichend vom Abs. 2 Z 2 dem Richter beim Oberlandesgericht für den Sprengel des Oberlandesgerichtes höchstens die Gehaltsstufe 3.
+(4) Präsidialsekretären des Oberlandesgerichtes gebührt der Gehalt der Gehaltsgruppe I der Gehaltsstufe und mit dem Vorrückungstermin, die ihnen nach den für sie bis zum 30. Juni 1979 geltenden Vorschriften zukämen, höchstens jedoch der Gehalt der Gehaltsstufe 10.
+(5) Richtern im Evidenzbüro des Obersten Gerichtshofes gebührt der Gehalt der Gehaltsgruppe I der Gehaltsstufe und mit dem Vorrückungstermin, die ihnen nach den für sie bis zum 30. Juni 1979 geltenden Vorschriften zukämen, höchstens jedoch der Gehalt der Gehaltsstufe 13.
+(6) Ist der nach den Abs. 1 bis 5 gebührende Gehalt (einschließlich einer allfälligen Dienstzulage und Dienstalterszulage) niedriger als der Gehalt (einschließlich der Dienstzulage und einer allfälligen Dienstalterszulage), der dem Richter für den Monat Juni 1979 gebührt hat (Vergleichsbezug), so hat der Richter Anspruch auf eine nach Maßgabe des Erreichens eines höheren Gehaltes (einschließlich einer allfälligen Dienstzulage und einer allfälligen Dienstalterszulage) einzuziehende ruhegenußfähige Ergänzungszulage in der Höhe des Unterschiedsbetrages zwischen diesen Beträgen.
+(7) Im Fall einer allgemeinen Gehaltserhöhung für Bundesbeamte ist der gemäß Abs. 6 zu berücksichtigende Vergleichsbezug für den Monat Juni 1979 mit Wirksamkeit vom Tage dieser allgemeinen Gehaltserhöhung um jenen Hundertsatz zu erhöhen, um den vergleichbare Bezüge auf Grund dieser allgemeinen Gehaltserhöhung angehoben werden. Dabei sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.
+(8) Die Richter im Evidenzbüro des Obersten Gerichtshofes sind beim Landesgericht für Zivilrechtssachen Wien für die Wahl des Personalsenates wahlberechtigt.
+
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161136","since":"1979-03-08"} -->
 
 **Artikel VII**
 **(Anm.: aus BGBl. Nr. 136/1979, zu BGBl. Nr. 305/1961)**
 Maßnahmen, die im Hinblick auf die Änderung des Richterdienstgesetzes und des Beamten-Dienstrechtsgesetzes erforderlich sind, können sogleich nach der Kundmachung dieses Gesetzes getroffen werden. Sie werden frühestens mit 1. Juli 1979 wirksam.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12161137","since":"1979-07-01"} -->
+
+**Artikel IX**
+**(Anm.: aus BGBl. Nr. 136/1979, zu BGBl. Nr. 305/1961)**
+Soweit in gesetzlichen Vorschriften auf den Dienstrang der Richter Bezug genommen wird, ist, sofern in diesen gesetzlichen Vorschriften nicht anderes bestimmt ist, der Zeitpunkt der Ernennung als stimmführendes Mitglied des Gerichtes maßgebend, bei welchem der Richter tätig ist.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12094736","since":"1962-05-01"} -->
