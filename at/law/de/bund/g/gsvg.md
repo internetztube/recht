@@ -2279,7 +2279,7 @@ für 2003: 156,14 €)
 **Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 874,76 € (Anm. 1),
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 946,60 € (Anm. 1),
   - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 613,14 € (Anm. 2),
 - b) für Pensionsberechtigte auf Witwen(Witwer)pension 613,14 € (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
@@ -2293,12 +2293,12 @@ Der Richtsatz nach lit. a erhöht sich um 65,26 € (Anm. 6) für jedes Kind (§
 (4) Haben beide Ehegatten Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch Z 68 BGBl. Nr. 412/1996)
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 900,13 €
-Anm. 2: für 2002: 630,92 €
-Anm. 3: für 2002: 235,63 €
-Anm. 4: für 2002: 353,79 €
-Anm. 5: für 2002: 418,70 €
-Anm. 6: für 2002: 67,15 €)
+Anm. 1: gemäß BGBl. II Nr. 479/2002 idF BGBl. II Nr. 146/2003 für 2003: 965,53 €
+Anm. 2: für 2003: 643,51 €
+Anm. 3: für 2003: 240,34 €
+Anm. 4: für 2003: 360,87 €
+Anm. 5: für 2003: 427,07 €
+Anm. 6: für 2003: 68,49 €)
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40027125","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
