@@ -1,0 +1,178 @@
+---
+title: "Patentverträge-Einführungsgesetz"
+short: "PatV-EG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 52/1979"
+source_id: "10002458"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Patentverträge-Einführungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12031403","since":"1979-02-15"} -->
+
+Begriffsbestimmungen
+§ 1. In diesem Bundesgesetz bedeuten
+- 1. "EPÜ" das am 5. Oktober 1973 in München abgeschlossene Übereinkommen über die Erteilung europäischer Patente (Europäisches Patentübereinkommen);
+- 2. "Zentralisierungsprotokoll" das Protokoll über die Zentralisierung des europäischen Patentsystems und seine Einführung, das gemäß Art. 164 EPÜ Bestandteil dieses Übereinkommens ist;
+- 3. "PCT" den am 19. Juni 1970 in Washington abgeschlossenen Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens;
+- 4. "europäische Patentanmeldung" eine auf Grund des EPÜ eingereichte Anmeldung, in der die Republik Österreich als Vertragsstaat benannt und demgemäß in diesem Staat für die Erfindung Schutz begehrt wird;
+- 5. "europäisches Patent" ein Patent, das auf Grund des EPÜ für die Republik Österreich als benannten Vertragsstaat erteilt wurde;
+- 6. "internationale Anmeldung" eine auf Grund des PCT getätigte Anmeldung, in der die Republik Österreich als Vertragsstaat bestimmt und demgemäß in diesem Staat Schutz für die Erfindung auf Grundlage der internationalen Anmeldung begehrt wird;
+- 7. "PatG" das Patentgesetz 1970, BGBl. Nr. 259/1970, in der jeweils geltenden Fassung.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12031404","since":"1979-02-15"} -->
+
+Patentanmeldungen und Patente auf Grund des EPÜ
+Einreichung beim Österreichischen Patentamt
+§ 2. Patentanmeldungen auf Grund des EPÜ können, abgesehen von den in Art. 75 Abs. 1 lit. a EPÜ vorgesehenen Einreichungsstellen, beim Österreichischen Patentamt in einer der nach Art. 14 EPÜ zulässigen Sprache eingereicht werden, wenn zumindest die in Art. 80 lit. a bis c EPÜ bezeichneten Angaben in deutscher, englischer oder französischer Sprache abgefaßt sind. Anmeldungen, die diesen Voraussetzungen nicht entsprechen, gelten als nicht eingereicht.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12031405","since":"1979-02-15"} -->
+
+Bekanntmachung und Auslegung; Unterrichtung der Öffentlichkeit
+§ 3. (1) Gemäß Art. 93 EPÜ veröffentlichte europäische Patentanmeldungen sind samt hiezu eingereichten Übersetzungen (§ 4 Abs. 2) bis zur Erteilung eines europäischen Patentes oder bis zum Untergang der europäischen Patentanmeldung vom Österreichischen Patentamt auszulegen. Im Österreichischen Patentblatt ist ein Hinweis darauf zusammen mit der Angabe der Sprache bekanntzumachen, in der die europäische Patentanmeldung abgefaßt ist. § 101 Abs. 1 und 3 PatG gilt sinngemäß.
+(2) Das Europäische Patentblatt, die veröffentlichten europäischen Patentanmeldungen und die europäischen Patentschriften sind im Österreichischen Patentamt zur allgemeinen Einsicht zur Verfügung zu halten.
+(3) Über europäische Patentanmeldungen und europäische Patente sind Verzeichnisse zu führen, die eine rasche und zuverlässige Unterrichtung der Öffentlichkeit über diese Schutzrechte ermöglichen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12031406","since":"1979-02-15"} -->
+
+Rechte aus der europäischen Patentanmeldung nach ihrer
+Veröffentlichung; Übersetzung
+§ 4. (1) Die europäische Patentanmeldung gibt dem Anmelder vom Tag ihrer Veröffentlichung gemäß Art. 93 EPÜ an einstweilen gegen denjenigen einen Anspruch auf eine den Umständen angemessene Entschädigung, der den Gegenstand der Anmeldung unbefugt benützt hat (§ 22 Abs. 1 PatG). Der europäischen Anmeldung wird der Schutz nach Art. 64 EPÜ nicht gewährt.
+(2) Ist die europäische Patentanmeldung nicht in deutscher Sprache veröffentlicht worden, so besteht der Anspruch gemäß Abs. 1 erst von dem Tag an, an dem eine vom Anmelder eingereichte Übersetzung der Patentansprüche ins Deutsche vom Österreichischen Patentamt nach Entrichtung der Veröffentlichungsgebühr (§ 22) in sinngemäßer Anwendung des § 3 Abs. 1 veröffentlicht oder dem Benützer des Gegenstandes der Anmeldung übermittelt worden ist.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12031408","since":"1979-02-15"} -->
+
+Verbindliche Fassung einer europäischen Patentanmeldung und eines
+europäischen Patentes; Berichtigung der Übersetzung
+§ 6. (1) Ist nach den §§ 4 oder 5 eine Übersetzung ins Deutsche vorgeschrieben, so richtet sich der Schutzbereich der europäischen Patentanmeldung oder des europäischen Patentes nach dieser Übersetzung, sofern der sich aus der Übersetzung ergebende Schutzbereich enger ist als der Schutzbereich in der Verfahrenssprache. Dies gilt jedoch nicht für das Verfahren auf Nichtigerklärung oder Aberkennung des Patentes.
+(2) Der Anmelder eines europäischen Patentes oder dessen Inhaber kann die Berichtigung der Übersetzung beantragen. Sie wird mit dem Tag wirksam, an dem sie vom Österreichischen Patentamt nach Entrichtung der Veröffentlichungsgebühr (§ 22) veröffentlicht worden ist.
+(3) Die Berichtigung wird bei Patentanmeldungen durch Auslegung in der Auslegehalle des Österreichischen Patentamtes (§ 3 Abs. 1), bei Patenten durch Herausgabe einer Druckschrift veröffentlicht.
+(4) Im Österreichischen Patentblatt ist ein Hinweis auf die Berichtigung zu veröffentlichen.
+(5) Beruft sich jemand auf den engeren Schutzbereich der deutschen Übersetzung einer veröffentlichten Patentanmeldung, so wird die Berichtigung ihm gegenüber auch dann wirksam, wenn der Anmelder ihm die berichtigte deutsche Übersetzung übermittelt hat.
+(6) Die Wirkung der Berichtigung tritt gegen denjenigen nicht ein, der vor ihrem Wirksamwerden den Gegenstand der europäischen Patentanmeldung oder des europäischen Patentes in gutem Glauben im Inland in Benützung genommen oder die zu solcher Benützung erforderlichen Veranstaltungen getroffen hat (Zwischenbenützer). Die Rechte des Zwischenbenützers richten sich nach den sinngemäß anzuwendenden Bestimmungen des § 23 Abs. 2 bis 4 PatG. Besteht hinsichtlich des von der Berichtigung erfaßten Schutzbereiches ein vor der Berichtigung abgeschlossener Lizenzvertrag und wird das Recht des Lizenznehmers durch die Berichtigung beeinträchtigt, so kann der Lizenznehmer eine den Umständen des Falles angemessene Minderung des bedungenen Entgeltes verlangen oder den Vertrag auflösen, wenn für ihn wegen dieser Beeinträchtigung an der weiteren Erfüllung des Vertrages kein Interesse besteht.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12031409","since":"1979-02-15"} -->
+
+**Patentregister**
+§ 7. Eintragungen zu europäischen Patenten sind in einen besonderen Teil des Patentregisters (§ 80 PatG) vorzunehmen und haben dieselbe Wirkung wie Eintragungen im übrigen Teil des Registers.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12031410","since":"1979-02-15"} -->
+
+An das Österreichische Patentamt zu zahlende Jahresgebühren
+§ 8. (1) Für europäische Patente sind für die an das in Art. 86 Abs. 4 EPÜ genannte Jahr anschließenden Jahre Jahresgebühren an das Österreichische Patentamt zu zahlen.
+(2) Die Höhe der gemäß Abs. 1 an das Österreichische Patentamt zu entrichtenden Jahresgebühren bestimmt sich nach § 166 Abs. 3 PatG, jedoch mit folgenden Änderungen:
+- 1. Für das dritte Jahr der Laufzeit des europäischen Patentes ist die Jahresgebühr für das erste Jahr unter Ausschluß von zuzüglichen Beträgen für Seiten der Beschreibung und Blätter der Zeichnungen zu zahlen.
+- 2. Für das vierte bis zwanzigste Jahr der Laufzeit des europäischen Patentes sind jeweils Jahresgebühren für das zweite bis achtzehnte Jahr zu zahlen.
+(3) Die Jahresgebühren werden jeweils für das kommende Jahr am letzten Tag des Monats fällig, der durch seine Benennung dem Monat entspricht, in den der Anmeldetag fällt.
+(4) Die Jahresgebühren können frühestens drei Monate vor ihrer Fälligkeit entrichtet werden. Die erste an das Österreichische Patentamt zu entrichtende Jahresgebühr ist innerhalb eines Jahres, die weiteren Jahresgebühren sind innerhalb von sechs Monaten nach Fälligkeit zu entrichten.
+(5) Bei Zahlung nach Fälligkeit ist neben der Jahresgebühr ein Zuschlag von 20 vom Hundert zu entrichten. Dieser Zuschlag entfällt bei der ersten an das Österreichische Patentamt zu entrichtenden Jahresgebühr, wenn sie innerhalb von drei Monaten nach Fälligkeit eingezahlt wird.
+(6) Die Jahresgebühren können von jeder an dem Patent interessierten Person eingezahlt werden.
+(7) Noch nicht fällige Jahresgebühren sind dem Einzahler zurückzuerstatten, wenn auf das Patent verzichtet wird oder wenn das Patent sonst vor Fälligkeit in Wegfall kommt.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12031413","since":"1979-02-15"} -->
+
+**Unterbrechung des Anfechtungsverfahrens**
+§ 11. (Verfassungsbestimmung) Ein vor dem Österreichischen Patentamt anhängiges Verfahren auf Nichtigerklärung eines europäischen Patentes ist von Amts wegen insoweit zu unterbrechen, als ein dieselbe Sache betreffendes Einspruchsverfahren (Art. 99 EPÜ) vor dem Europäischen Patentamt anhängig ist oder anhängig gemacht wird. Das unterbrochene Verfahren ist nach rechtskräftigem Abschluß des Einspruchsverfahrens auf Antrag fortzusetzen, wenn vom Europäischen Patentamt eine Entscheidung in der Sache selbst nicht gefällt wurde. Andernfalls ist das Verfahren auf Antrag oder von Amts wegen einzustellen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12031414","since":"1979-02-15"} -->
+
+**Verletzungsklagen**
+§ 12. Ist ein Verfahren über eine Verletzungsklage gemäß § 156 Abs. 3 PatG unterbrochen worden, kann der Beklagte anstelle des Nachweises, daß er beim Österreichischen Patentamt einen Nichtigkeitsantrag eingebracht hat, daß ein Nichtigkeitsverfahren zwischen den Streitteilen bereits anhängig ist oder daß er sich einem solchen Verfahren als Nebenintervenient angeschlossen hat, den Nachweis erbringen, daß er gegen das europäische Patent beim Europäischen Patentamt Einspruch (Art. 99 EPÜ) eingelegt hat oder sonst Partei eines bereits zwischen den Streitteilen anhängigen, gegen das europäische Patent gerichteten Einspruchsverfahrens ist.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12031415","since":"1979-02-15"} -->
+
+Ergänzende Recherche des Österreichischen Patentamtes
+§ 13. (1) Jedermann kann beim Österreichischen Patentamt den Antrag auf Durchführung einer ergänzenden Recherche zu einer veröffentlichten europäischen Patentanmeldung oder zu einem europäischen Patent stellen. Die Recherche hat sich auf jene österreichischen Patentschriften zu erstrecken, die im Prüfstoff des Europäischen Patentamtes nicht enthalten sind, und hat vom Österreichischen Patentamt erteilte Patente zu ermitteln, die gegenüber der europäischen Patentanmeldung oder dem europäischen Patent einen älteren Anmeldetag aufweisen.
+(2) Im Patentregister ist die Durchführung einer ergänzenden Recherche anzumerken. Jedermann kann in den Recherchenbericht Einsicht nehmen.
+(3) Der Antrag auf Erstellung des Recherchenberichtes unterliegt einer Gebühr im Ausmaß der Anmeldegebühr (§ 166 Abs. 1 PatG). § 168 Abs. 3 und 4 PatG findet Anwendung.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12031416","since":"1979-02-15"} -->
+
+**Übertragung europäischer Patentanmeldungen zur Bearbeitung an das Österreichische Patentamt**
+§ 14. (Verfassungsbestimmung) In Verträgen betreffend die Bearbeitung europäischer Patentanmeldungen durch das Österreichische Patentamt, die gemäß Abschnitt IV Nr. 1 und 2 des Zentralisierungsprotokolles zwischen dem Präsidenten des Europäischen Patentamtes und dem Bundesminister für Handel, Gewerbe und Industrie abgeschlossen werden, können insbesondere die Art, der Ursprung und die Anzahl der europäischen Patentanmeldungen, die bearbeitet werden sollen, der Zeitraum der Übertragung, das Verfahren zur Feststellung der dem Österreichischen Patentamt für die Bearbeitung der europäischen Patentanmeldungen zu ersetzenden Kosten und die Verpflichtung des Österreichischen Patentamtes festgelegt werden, die Richtlinien des Europäischen Patentamtes für europäische Recherchen und Prüfungen zu beachten.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12031418","since":"1979-02-15"} -->
+
+Anmeldungen auf Grund des PCT
+Anmeldeamt
+§ 15. (1) Für Anmelder, die österreichische Staatsbürger sind oder ihren Wohnsitz (Sitz) in der Republik Österreich haben, ist das Österreichische Patentamt Anmeldeamt im Sinne des Art. 10 PCT. Die Anmeldungen sind in deutscher Sprache einzureichen. Prioritäten können auch auf Grund von Anmeldungen nach dem PatG beansprucht werden.
+(2) Für jede Anmeldung gemäß Abs. 1 ist spätestens am Tag ihrer Einreichung eine Übermittlungsgebühr in der Höhe der Anmeldegebühr (§ 166 Abs. 1 PatG) zu zahlen. § 168 Abs. 3 und 4 PatG ist sinngemäß anzuwenden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12031421","since":"1979-02-15"} -->
+
+**Internationale Recherchenbehörde und mit der internationalen vorläufigen Prüfung beauftragte Behörde**
+§ 18. (1) (Verfassungsbestimmung) Die Zustimmung zur Einsetzung des Österreichischen Patentamtes als Internationale Recherchenbehörde (Art. 16 Abs. 3 lit. b PCT) oder als mit der internationalen vorläufigen Prüfung beauftragten Behörde (Art. 32 Abs. 3 PCT) erteilt der Bundesminister für Handel, Gewerbe und Industrie.
+(2) Nach dem Inkrafttreten des EPÜ für die Republik Österreich kann der Bundesminister für Handel, Gewerbe und Industrie die Zustimmung erteilen, wenn die Voraussetzungen nach Abs. 3 oder nach dem Zentralisierungsprotokoll gegeben sind.
+(3) (Verfassungsbestimmung) In einem Vertrag zwischen dem Präsidenten des Europäischen Patentamtes und dem Bundesminister für Handel, Gewerbe und Industrie kann dem Österreichischen Patentamt die selbständige Durchführung von internationalen Recherchen und internationalen vorläufigen Prüfungen nach dem PCT zugunsten von Entwicklungsländern übertragen werden.
+(4) (Verfassungsbestimmung) In den zwischen dem Generaldirektor der Weltorganisation für geistiges Eigentum und dem Bundesminister für Handel, Gewerbe und Industrie abzuschließenden Verträgen (Art. 16 Abs. 3 lit. b und Art. 32 Abs. 3 PCT) sind die die Durchführung der internationalen Recherche und der internationalen vorläufigen Prüfung betreffenden Rechte und Pflichten der Vertragsparteien, insbesondere die ausdrückliche Verpflichtung zur Anwendung und Beachtung der gemeinsamen Regeln für die Durchführung internationaler Recherchen und internationaler vorläufiger Prüfungen, festzulegen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12031423","since":"1979-02-15"} -->
+
+Bekanntmachung und Auslegung; Unterrichtung der Öffentlichkeit;
+Rechte aus der Veröffentlichung der internationalen Anmeldung
+§ 20. (1) Internationale Anmeldungen, die vom Internationalen Büro der Weltorganisation für geistiges Eigentum gemäß Art. 21 PCT veröffentlicht werden, sind, gegebenenfalls samt den hiezu eingereichten Übersetzungen (§ 21), bis zur Erteilung eines Patentes oder bis zum Untergang der Patentanmeldung vom Österreichischen Patentamt bekanntzumachen und auszulegen. § 101 Abs. 1 und 3 PatG gilt sinngemäß.
+(2) Die Rechte aus einer gemäß Art. 21 PCT veröffentlichten internationalen Anmeldung richten sich nach der sinngemäß anzuwendenden Bestimmung des § 4. Hiedurch wird Art. 158 Abs. 1 EPÜ nicht berührt.
+(3) Das Blatt des Internationalen Büros der Weltorganisation für geistiges Eigentum (Art. 55 Abs. 4 PCT) und die veröffentlichten internationalen Anmeldungen sind im Österreichischen Patentamt zur allgemeinen Einsicht zur Verfügung zu halten.
+(4) Über internationale Anmeldungen sind Verzeichnisse zu führen, die eine rasche und zuverlässige Unterrichtung der Öffentlichkeit über diese Anmeldungen ermöglichen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12031424","since":"1979-02-15"} -->
+
+**Gemeinsame Bestimmungen**
+**Formale Erfordernisse der Übersetzung**
+§ 21. Durch Verordnung des Präsidenten des Österreichischen Patentamtes sind die formalen Erfordernisse einer vom Anmelder nach diesem Bundesgesetz einzureichenden Übersetzung oder ihrer Berichtigung näher zu regeln. Bei Erlassung dieser Verordnung ist auf möglichste Zweckmäßigkeit und Einfachheit sowie auf die Erfordernisse der vorgesehenen Art der Veröffentlichung der Übersetzung Bedacht zu nehmen. Eine Beglaubigung kann nicht gefordert werden.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12031425","since":"1979-02-15"} -->
+
+Gebühren für die Veröffentlichung von Übersetzungen
+§ 22. (1) Für jede in diesem Bundesgesetz vorgesehene Veröffentlichung einer Übersetzung oder ihrer Berichtigung ist eine Veröffentlichungsgebühr im Ausmaß der Jahresgebühr für das erste Jahr (§ 166 Abs. 3 PatG) zu entrichten.
+(2) Bei der Gebührenbemessung treten dabei an die Stelle der sechsten und jeder folgenden Seite der zur Auslegung gelangenden Beschreibung und des dritten und jedes folgenden Blattes der dieser Beschreibung angeschlossenen Zeichnungen die entsprechenden Seiten und Blätter der eingereichten Übersetzung. § 166 Abs. 10 PatG ist anzuwenden.
+(3) Die Zahlung der Veröffentlichungsgebühr ist gemäß § 168 Abs. 3 PatG nachzuweisen. Die Veröffentlichungsgebühr gilt erst nach Erbringung dieses Nachweises als entrichtet.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12031427","since":"1979-02-15"} -->
+
+**Ergänzende Anwendung des PatG**
+§ 24. Auf europäische und internationale Patentanmeldungen sowie auf europäische Patente und auf Verfahren, die diese Schutzrechte betreffen, sind ergänzend zu den Bestimmungen des EPÜ, des PCT und dieses Bundesgesetzes die Vorschriften des PatG sinngemäß anzuwenden.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12031428","since":"1979-02-15"} -->
+
+Schluß- und Übergangsbestimmungen
+Inkrafttreten
+§ 25. Dieses Bundesgesetz tritt hinsichtlich europäischer Patentanmeldungen und Patente mit dem Inkrafttreten des EPÜ für die Republik Österreich (Art. 169 EPÜ), hinsichtlich internationaler Anmeldungen mit dem Inkrafttreten des PCT für die Republik Österreich (Art. 63 PCT) in Kraft.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12031429","since":"1979-02-15"} -->
+
+**Außerkrafttreten und Übergangsbestimmungen**
+§ 26. (1) (Verfassungsbestimmung) Dieses Bundesgesetz tritt
+- 1. für Anmeldungen nach dem EPÜ mit dem Außerkrafttreten des EPÜ für die Republik Österreich außer Kraft;
+- 2. für Anmeldungen nach dem PCT mit dem Außerkrafttreten des PCT für die Republik Österreich außer Kraft.
+(2) Art. 175 EPÜ bleibt unberührt.
+(3) Art. 66 Abs. 2 PCT bleibt unberührt.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12031430","since":"1979-02-15"} -->
+
+**Vollziehung**
+§ 27. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut, soweit sie nicht gemäß dem Bundesministeriengesetz 1973, BGBl. Nr. 389, dem Bundesminister für Handel, Gewerbe und Industrie und dem Bundesminister für Auswärtige Angelegenheiten obliegt.
