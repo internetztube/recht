@@ -289,11 +289,14 @@ Hinsichtlich des Ersatzes zu Unrecht empfangener Leistungen (Übergenüsse) und 
 (2) Abweichend von den Bestimmungen des Abs. 1 besteht kein Anspruch auf Ruhe- bzw. Versorgungsgenuß, wenn die in einem Dienstverhältnis zu einer oder mehreren Gemeinden bzw. Sanitätskreisen verbrachten Zeiten im Zeitpunkte des Ausscheidens aus dem Dienststand weniger als volle fünf Jahre betragen. Die Bestimmung des § 6 Abs. 3 des Pensionsgesetzes 1965 findet auf die Berechnung dieser Dienstzeit keine Anwendung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40010205","since":"1996-05-21","amended_by":"LGBl. Nr. 53/1996"} -->
+<!-- {"label":"§ 26","id":"LBG40000029","since":"2003-01-01","amended_by":"LGBl. Nr. 76/1999"} -->
 
 **§ 26**
-**Bemessungsgrundlage der Ruhe- und Versorgungsbezüge, der Abfertigung der Witwe und Waise**
-(1) Für die Bemessung der Ruhe- und Versorgungsbezüge gilt als ruhegenußfähiger Monatsbezug im Sinne des § 5 des Pensionsgesetzes 1965 der jeweilige Gehalt eines Landesbeamten der Dienstklasse VII, Gehaltsstufe 1, einschließlich allfälliger Teuerungszulagen.
+**Bemessungsgrundlage der Ruhe- und Versorgungsbezüge, derAbfertigung der Witwe und Waise**
+(1) Bei der Ermittlung der Ruhegenussberechnungsgrundlage gemäß §§ 4 und 62e bis 62h des Pensionsgesetzes 1965 ist der Gemeindearzt (Kreisarzt) einem Landesbeamten gleichzuhalten,
+- 1. der im Wege der Zeitvorrückung die Dienstklasse VI erreicht hat,
+- 2. der ein Jahr nach dem Erreichen der Gehaltsstufe 7, Dienstklasse VI, in den Ruhestand übertritt oder in den Ruhestand versetzt wird und
+- 3. dessen Beitragsgrundlagen im Sinne des § 4 des Pensionsgesetzes 1965 lediglich aus dem Gehalt bestehen.
 (2) Die Bemessungsgrundlage der Abfertigung der Witwe und der Waise gemäß § 24 Abs. 4 des Pensionsgesetzes 1965 bildet der jeweilige Anfangsgehalt eines Landesbeamten der Verwendungsgruppe A.
 
 ## § 27
