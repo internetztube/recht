@@ -220,7 +220,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12111470","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 13","id":"NOR12114680","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -233,14 +233,15 @@ Zentralausschüsse
   - a) die Staatsanwälte,
   - b) die Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
   - c) die Bediensteten der Justizwache und die anderen Bediensteten des Planstellenbereiches Justizanstalten sowie für die Bediensteten des Planstellenbereiches Bewährungshilfe,
-- 3. beim Bundesministerium für Unterricht und Kunst drei, und zwar je einer für
+- 3. beim Bundesministerium für Unterricht und kulturelle Angelegenheiten drei, und zwar
+je einer für
   - a) die Bundeslehrer an allgemeinbildenden Schulen, Pädagogischen Akademien und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - b) die Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung (mit Ausnahme der Pädagogischen Akademien und Pädagogischen Institute) sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - c) die beim Bundesministerium für Unterricht und Kunst und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher,
 - 4. beim Bundesministerium für Finanzen zwei, und zwar je einer für
   - a) die Bediensteten der Finanzverwaltung und
   - b) die Bediensteten des Zollwachdienstes,
-- 5. beim Bundesministerium für Wissenschaft, Verkehr und Kunst drei, und zwar einer für
+- 5. beim Bundesministerium für Wissenschaft und Verkehr drei, und zwar einer für
   - a) die Hochschullehrer (Ordentliche Universitäts- und Hochschulprofessoren, Außerordentliche Universitätsprofessoren, Universitäts- und Hochschulassistenten, Bundeslehrer der Verwendungsgruppe L 1 an Universitäten oder Hochschulen, Vertragslehrer der Entlohnungsgruppe l 1 an Universitäten oder Hochschulen und Vertragsassistenten),
   - b) die Bediensteten des Verkehrswesens und
   - c) die Bediensteten mit Ausnahme der Hochschullehrer und des Verkehrswesens,
@@ -658,11 +659,12 @@ Schlußbestimmungen
 - 2. § 13 Abs. 1 Z 3 und 5 sowie § 46 Abs. 3 mit 1. September 1998.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12111472","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 46","id":"NOR12114683","since":"1998-09-01"} -->
 
 Übergangsbestimmungen
 § 46. (1) Der Wirkungsbereich der Personalvertretungsorgane, die bis zum Ablauf des 30. April 1996 beim bisherigen Bundesministerium für Jugend und Familie eingerichtet sind, erstreckt sich bis zum Ablauf ihrer Funktionsperiode auf diejenigen Bediensteten, die vom Bundesministerium für Umwelt, Jugend und Familie übernommen wurden. Sie haben ihren Sitz beim Bundesministerium für Umwelt, Jugend und Familie.
 (2) Der Wirkungsbereich der Personalvertretungsorgane, die bis zum Ablauf des 30. April 1996 beim bisherigen Bundesministerium für öffentliche Wirtschaft und Verkehr sowie im Bereich des Fernmeldezentralbüros, der nachgeordneten Fernmeldebüros und des Frequenz- und Zulassungsbüros eingerichtet sind, erstreckt sich bis zum Ablauf ihrer Funktionsperiode auf diejenigen Bediensteten, die vom Bundesministerium für Wissenschaft, Verkehr und Kunst übernommen wurden. Die beim bisherigen Bundesministerium für öffentliche Wirtschaft und Verkehr eingerichteten Personalvertretungsorgane haben ihren Sitz beim Bundesministerium für Wissenschaft, Verkehr und Kunst.
+(3) Die an Dienststellen des Bundes im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehenden Personalvertretungsorgane für die Bediensteten der Post- und Fernmeldehoheitsverwaltung haben ihre Tätigkeit bis zum Ablauf der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane nach diesem Bundesgesetz weiterhin auszuüben. Ihre Rechte und Pflichten bestimmen sich nach diesem Bundesgesetz.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161556","since":"1992-01-01"} -->
