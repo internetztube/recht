@@ -712,7 +712,7 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsa
 (7) Die Ersatzleistung nach den Abs. 1, 2, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod des Vertragsbediensteten endet.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40060256","since":"2004-07-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 29","id":"NOR40060257","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Heimaturlaub
 § 29. (1) Der Vertragsbedienstete, der an einer Dienststelle des Bundes außerhalb Europas oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Einrichtung außerhalb Europas verwendet wird, hat Anspruch auf Heimaturlaub nach Maßgabe der Abs. 2 bis 8.
@@ -3156,17 +3156,6 @@ Sonderverträge und Teuerungszulage
 (4) Sofern es zur Anpassung des Monatsentgeltes und der im § 8a Abs. 1 angeführten Zulagen an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzulegen. Sie können für das Monatsentgelt und die einzelnen im § 8a Abs. 1 angeführten Zulagen auch verschieden hoch festgesetzt werden.
 (5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
 
-## § 95a
-<!-- {"label":"§ 95a","id":"NOR40042915","since":"2003-07-01"} -->
-
-Einmalige Abfindung
-§ 95a. (1) Im Monat Juli 2003 gebührt eine einmalige Abfindung von 100 €
-- 1. dem Vertragsbediensteten, für den sich ein Anspruch auf diese Abfindung nicht bereits aus einem Sondervertrag ergibt, und
-- 2. dem Teilnehmer an der Eignungsausbildung,
-wenn er am 1. Juli 2003 Anspruch auf Monatsentgelt oder Ausbildungsbeitrag hat.
-(2) Der im Abs. 1 genannte Betrag entspricht einem vollen Beschäftigungsausmaß und ist entsprechend dem Beschäftigungsausmaß, das der Vertragsbedienstete am 1. Juli 2003 hat, zu aliquotieren. Wenn die Vertragsbedienstete am 1. Juli 2003 nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 MSchG 1979 nicht beschäftigt werden darf, ist von jenem Beschäftigungsausmaß auszugehen, das für die Vertragsbedienstete unmittelbar vor Beginn des Beschäftigungsverbotes gegolten hat.
-(3) Kranken- oder Wochengeld ist dem Monatsentgelt oder Ausbildungsbeitrag gleichzuhalten.
-
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40047778","since":"2003-05-01"} -->
 
@@ -3209,7 +3198,7 @@ wenn er am 1. Juli 2003 Anspruch auf Monatsentgelt oder Ausbildungsbeitrag hat.
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40047780","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 100","id":"NOR40060304","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -3365,6 +3354,12 @@ mit 30. September 2001,
 - 5. § 42e Abs. 1 in der Fassung des Art. 3 Z 30 lit. a mit 1. Oktober 2004,
 - 6. § 17 Abs. 4 und § 18 Abs. 3 mit 1. Jänner 2005,
 - 7. § 42e Abs. 1 in der Fassung des Art. 3 Z 30 lit. b mit 1. Oktober 2006.
+(39) In der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten in Kraft:
+- 1. § 22b samt Überschrift, § 26 Abs. 2a, Abs. 2b, Abs. 2c, Abs. 2d, § 49a, § 49b Abs. 1, § 49e Abs. 2 und Abs. 4 Z 1, § 49f Abs. 7, § 49g Abs. 4, § 49j Abs. 1 und 5, § 49l Abs. 1, § 49n Abs. 4, § 49q Abs. 6, § 49s Abs. 2 Z 1, § 49t Abs. 2, § 53 Z 2, die Überschrift zu Abschnitt IV, § 55 Abs. 1a, § 56e Abs. 1 und § 57 Abs. 5 mit 1. Jänner 2004,
+- 2. § 26 Abs. 2f Z 1 und § 82 bis § 82c samt Überschriften mit 1. Mai 2004,
+- 3. § 29 Abs. 2 Z 1 und 2 mit 1. Juli 2004,
+- 4. § 40 Abs. 5, § 42e Abs. 1 und § 44a Abs. 5 mit 1. September 2004,
+- 5. § 5c samt Überschrift, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 22a, § 27c Abs. 2, § 29c Abs. 4 Z 2, § 29f Abs. 2, § 29k Abs. 1, § 41 Abs. 1, § 42g Abs. 1a, § 44, § 44a, § 44b, § 44c Abs. 1, § 49q Abs. 1, Abs. 1a, § 49v Abs. 1, § 54, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und Abs. 2, § 72 Abs. 1 und Abs. 2, § 73 Abs. 2, § 74 Abs. 2, § 75 Abs. 3, § 83b samt Überschrift und § 95 Abs. 1 und Abs. 1a mit 1. Jänner 2005.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
