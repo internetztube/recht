@@ -64,7 +64,7 @@ language_status: "official"
 (2) Jede nachgeordnete Sicherheitsbehörde ist bei Gefahr im Verzug zuständig, ausländischen Sicherheitsbehörden Amtshilfe zu leisten; hievon ist der Bundesminister für Inneres unverzüglich zu unterrichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12066123","since":"1997-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR12067225","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 **Aufgabenerfüllung**
 § 5. (1) Die Sicherheitsbehörden sind ermächtigt, Amtshilfe zu leisten
@@ -74,7 +74,7 @@ language_status: "official"
 (3) Ein Ermitteln von Daten zum Zwecke des Leistens von Amtshilfe ist nur zulässig
 - 1. durch Verwenden von Daten, die die Behörde in Vollziehung eines Bundes- oder Landesgesetzes selbst ermittelt hat,
 - 2. durch Einholen von Auskünften anderer Sicherheitsbehörden,
-- 3. durch Einholen von Auskünften von Dienststellen der Gebietskörperschaften, der anderen Körperschaften des öffentlichen Rechtes und den von diesen betriebenen Anstalten,
+- 3. durch Einholen von Auskünften von Dienststellen der Gebietskörperschaften, der anderen Körperschaften des öffentlichen Rechts, der von diesen betriebenen Anstalten und von Betreibern öffentlicher Telekommunikationsdienste nach Maßgabe des § 53 Abs. 3a Sicherheitspolizeigesetz,
 - 4. durch Befragen von Menschen, die in Kenntnis des amtlichen Charakters der Befragung freiwillig Auskunft erteilen (offene Befragung),
 - 5. durch Observieren, wenn dies eine wesentliche Voraussetzung zur wirksamen Leistung von Amtshilfe darstellt.
 (4) Bei der offenen Befragung und der Observation durch Organe des öffentlichen Sicherheitsdienstes dürfen Organe ausländischer Sicherheitsbehörden mit Zustimmung des Bundesministers für Inneres anwesend sein, wenn dies zur Wahrnehmung von Aufgaben nach § 1 Abs. 1 erforderlich ist und Gegenseitigkeit besteht. Bei einer offenen Befragung ist der Befragte in diesem Falle auf die Anwesenheit des Organs einer ausländischen Sicherheitsbehörde hinzuweisen.
