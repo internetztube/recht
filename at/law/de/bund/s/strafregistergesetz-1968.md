@@ -118,13 +118,14 @@ Strafregisterauskünfte
 (2) Zwischenstaatliche Vereinbarungen, nach denen Verurteilungen durch inländische Strafgerichte und die sich darauf beziehenden Entschließungen des Bundespräsidenten und rechtskräftige Entscheidungen inländischer Strafgerichte ausländischen Staaten ohne besonderes Verlangen mitzuteilen sind, bleiben unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12027822","since":"1968-10-01"} -->
+<!-- {"label":"§ 10","id":"NOR12036667","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
 
 Strafregisterbescheinigungen
 § 10. (1) Die Bürgermeister, in Orten, für welche Bundespolizeibehörden bestehen, diese, sowie die österreichischen Vertretungsbehörden im Ausland haben auf Antrag auf Grund der bei der Bundespolizeidirektion Wien gesammelten Unterlagen Bescheinigungen über die im Strafregister enthaltenen Verurteilungen des Antragstellers oder darüber auszustellen, daß das Strafregister keine solche Verurteilung enthält (Strafregisterbescheinigungen).
 (2) Die örtliche Zuständigkeit zur Ausstellung dieser Bescheinigungen richtet sich nach dem Aufenthaltsort des Antragstellers.
 (3) Der Antrag ist abzulehnen, wenn sich der Antragsteller über seine Person nicht auszuweisen vermag. Der Antrag ist weiters abzulehnen, wenn nach dem Antragsteller zum Zwecke der Aufenthaltsermittlung, Verhaftung oder Festnahme gefahndet wird.
-(4) Wo in bestehenden bundesgesetzlichen Vorschriften von Sitten-, Leumunds- oder Führungszeugnissen die Rede ist, treten an deren Stelle die in Abs. 1 genannten Bescheinigungen.
+(4) Wird ein Antrag durch den Bürgermeister oder die Bundespolizeibehörde abgelehnt, so hat in letzter Instanz die Sicherheitsdirektion zu entscheiden.
+(5) Wo in bestehenden bundesgesetzlichen Vorschriften von Sitten-, Leumunds- oder Führungszeugnissen die Rede ist, treten an deren Stelle die in Abs. 1 genannten Bescheinigungen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12027823","since":"1972-07-01","amended_by":"BGBl. Nr. 101/1972"} -->
