@@ -984,6 +984,14 @@ Arbeitsschutz
 (4) Der Betriebsrat kann seine Befugnisse nach Abs. 1 Z 1 bis 3 an die im Betrieb bestellten Sicherheitsvertrauenspersonen delegieren. Für die Beschlußfassung gilt § 68. Der Beschluß ist den Sicherheitsvertrauenspersonen sowie dem Betriebsinhaber unverzüglich mitzuteilen und wird erst mit deren Verständigung rechtswirksam.
 (5) Für die Beschlußfassung über die Entsendung von Arbeitnehmervertretern in den Arbeitsschutzausschuß und in den zentralen Arbeitsschutzausschuß gilt § 68.
 
+## § 92b
+<!-- {"label":"§ 92b","id":"NOR12115336","since":"1998-05-16","amended_by":"BGBl. I Nr. 69/1998"} -->
+
+**Betriebliche Frauenförderung sowie Maßnahmen zur besseren Vereinbarkeit von Betreuungspflichten und Beruf**
+§ 92b. (1) Der Betriebsinhaber hat mit dem Betriebsrat im Rahmen der Beratung nach § 92 Maßnahmen der betrieblichen Frauenförderung bzw. der Vereinbarkeit von Betreuungspflichten und Beruf zu beraten. Solche Maßnahmen betreffen insbesondere die Einstellungspraxis, Maßnahmen der Aus- und Weiterbildung und den beruflichen Aufstieg, die auf den Abbau einer bestehenden Unterrepräsentation der Frauen an der Gesamtzahl der Beschäftigten bzw. an bestimmten Funktionen oder auf den Abbau einer sonst bestehenden Benachteiligung abzielen, sowie Maßnahmen, die auf eine bessere Vereinbarkeit der beruflichen Tätigkeit mit Familien- und sonstigen Betreuungspflichten der Arbeitnehmerinnen und Arbeitnehmer abzielen.
+(2) Der Betriebsrat hat das Recht, Vorschläge in diesen Angelegenheiten zu erstatten und Maßnahmen zu beantragen. Der Betriebsinhaber ist verpflichtet, mit dem Betriebsrat über dessen Vorschläge und Anträge zu beraten.
+(3) Maßnahmen der betrieblichen Frauenförderung sowie Maßnahmen zur besseren Vereinbarkeit von Betreuungspflichten und Beruf können in einer Betriebsvereinbarung geregelt werden.
+
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12097065","since":"1974-07-01"} -->
 
@@ -1037,7 +1045,7 @@ Arbeitsschutz
 (3) Durch die Abs. 1 und 2 werden die sich aus § 96 ergebenden Zustimmungsrechte des Betriebsrates nicht berührt.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12097070","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 97","id":"NOR12115337","since":"1998-05-16","amended_by":"BGBl. I Nr. 69/1998"} -->
 
 Betriebsvereinbarungen
 § 97. (1) Betriebsvereinbarungen im Sinne des § 29 können in folgenden Angelegenheiten abgeschlossen werden:
@@ -1069,7 +1077,7 @@ Betriebsvereinbarungen
 - 23. Feststellung der maßgeblichen wirtschaftlichen Bedeutung eines fachlichen Wirtschaftsbereiches für den Betrieb im Sinne des § 9 Abs. 3;
 - 23a. Festlegung des Beginns und Verlängerung der Frist für die vorübergehende Beibehaltung des Zuständigkeitsbereiches (§ 62b);
 - 24. Maßnahmen im Sinne der §§ 96 Abs. 1 und 96a Abs. 1;
-- 25. Maßnahmen zum Abbau der Benachteiligung von Frauen (Frauenförderpläne) sowie Maßnahmen zur Berücksichtigung von Familienpflichten der Arbeitnehmerinnen und Arbeitnehmer.
+- 25. Maßnahmen der betrieblichen Frauenförderung (Frauenförderpläne) sowie Maßnahmen zur besseren Vereinbarkeit von Betreuungspflichten und Beruf.
 (2) Kommt in den in Abs. 1 Z 1 bis 6 und 6a bezeichneten Angelegenheiten zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet - insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt - auf Antrag eines der Streitteile die Schlichtungsstelle.
 (3) In Betrieben, in denen dauernd nicht mehr als 50 Arbeitnehmer beschäftigt werden, ist die Bestimmung des Abs. 1 Z 7, in Betrieben, in denen dauernd weniger als 20 Arbeitnehmer beschäftigt werden, auch die Bestimmung des Abs. 1 Z 4 nicht anzuwenden.
 (4) Die Kündigung einer Betriebsvereinbarung gemäß Abs. 1 Z 18a ist nur hinsichtlich jener Arbeitsverhältnisse wirksam, die nach dem Kündigungstermin begründet werden.
