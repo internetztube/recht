@@ -182,7 +182,7 @@ Fristen für die Geltendmachung von Ansprüchen
 (5) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 3.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12108301","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 20","id":"NOR12110048","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 3. TEIL
 MIT DER GLEICHBEHANDLUNG UND FRAUENFÖRDERUNG BEFASSTE PERSONEN UND
@@ -195,7 +195,7 @@ Einteilung
 - 3. die Arbeitsgruppen für Gleichbehandlungsfragen (§§ 28 bis 31),
 - 4. die Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (§§ 32 bis 34),
 - 5. die Kontaktfrauen (§§ 35 und 36) und
-- 6. die Arbeitskreise für Gleichbehandlungsfragen gemäß § 106a des Universitäts-Organisationsgesetzes, BGBl. Nr. 258/1975, § 14b des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970, und § 25a des Akademie-Organisationsgesetzes, BGBl. Nr. 25/1988.
+- 6. die Arbeitskreise für Gleichbehandlungsfragen (in der Folge „Arbeitskreise'' genannt) gemäß § 39 des Bundesgesetzes über die Organisation der Universitäten, BGBl. Nr. 805/1993, § 106a des Universitäts-Organisationsgesetzes, BGBl. Nr. 258/1975, § 14b des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970, und § 25a des Akademie-Organisationsgesetzes 1988, BGBl. Nr. 25.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12108302","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
@@ -227,7 +227,7 @@ Aufgaben der Gleichbehandlungskommission
 (2) Entwürfe von Gesetzen und Verordnungen einer Zentralstelle des Bundes, die Angelegenheiten der Gleichbehandlung und Frauenförderung im Bundesdienst unmittelbar berühren, sind der Kommission im Begutachtungsverfahren zur Erstellung eines Gutachtens zuzuleiten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12108303","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 23","id":"NOR12110049","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Gutachten der Gleichbehandlungskommission
 § 23. (1) Auf Antrag einer der in Abs. 2 genannten Personen oder Institutionen oder von Amts wegen hat die Kommission ein Gutachten zu erstatten,
@@ -240,7 +240,7 @@ Gutachten der Gleichbehandlungskommission
   - b) eine Verletzung des Frauenförderungsgebotes nach den §§ 40 und 42 bis 44 behauptet,
 - 3. jede Arbeitsgruppe für Gleichbehandlungsfragen für ihren Ressortbereich,
 - 4. jede und jeder Gleichbehandlungsbeauftragte für ihren oder seinen Vertretungsbereich,
-- 5. die Arbeitskreise für Gleichbehandlungsfragen gemäß § 106a des Universitäts-Organisationsgesetzes, § 14b des Kunsthochschul-Organisationsgesetzes, und § 25a des Akademie-Organisationsgesetzes für ihre Dienststelle.
+- 5. die Arbeitskreise nach § 20 Z 6 für ihre Dienststelle.
 (3) Betrifft ein Antrag gemäß Abs. 2 Z 3, 4 oder 5 nicht eine Personengruppe, sondern eine Einzelperson, bedarf der Antrag der nachweislichen Zustimmung der betroffenen Bewerberin oder Dienstnehmerin oder des betroffenen Bewerbers oder Dienstnehmers.
 (4) Ein Antrag an die Kommission ist nur binnen sechs Monaten ab Kenntnis der behaupteten Diskriminierung oder Verletzung des Frauenförderungsgebotes zulässig.
 (5) Sobald ein Verfahren bei der Kommission anhängig ist, hat die oder der Vorsitzende der Kommission hievon binnen zwei Wochen zu benachrichtigen:
@@ -284,7 +284,7 @@ Verfahren vor der Gleichbehandlungskommission
 (6) Die Einsichtnahme in einen Personalakt ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig. Über personenbezogene Daten hat jedes Mitglied der Kommission gegenüber jedermann Stillschweigen zu bewahren.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12106954","since":"1993-02-13"} -->
+<!-- {"label":"§ 26","id":"NOR12110631","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 3. Abschnitt
 Gleichbehandlungsbeauftragte
@@ -303,7 +303,7 @@ Bestellung der Gleichbehandlungsbeauftragten
 (8) Die Abs. 1 bis 7 sind nicht auf den Wirkungsbereich nach § 106a des Universitäts-Organisationsgesetzes, nach § 14b des Kunsthochschul-Organisationsgesetzes und nach § 25a des Akademie-Organisationsgesetzes anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12106955","since":"1993-02-13"} -->
+<!-- {"label":"§ 27","id":"NOR12110050","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Aufgaben der Gleichbehandlungsbeauftragten
 § 27. (1) Die Gleichbehandlungsbeauftragten haben sich mit allen die Gleichbehandlung und Frauenförderung in ihrem Vertretungsbereich betreffenden Fragen im Sinne des 2. und des 4. Teiles dieses Bundesgesetzes zu befassen.
@@ -312,10 +312,10 @@ Aufgaben der Gleichbehandlungsbeauftragten
 (4) Die Gleichbehandlungsbeauftragten sind berechtigt, bei jedem begründeten Verdacht einer Diskriminierung auf Grund des Geschlechtes nach den §§ 3 bis 7 durch eine Beamtin oder einen Beamten mit schriftlicher Zustimmung jener oder jenes Bediensteten, die oder der eine ihr oder ihm zugefügte Diskriminierung behauptet, unverzüglich und unmittelbar der Dienstbehörde Disziplinaranzeige zu erstatten.
 (5) Gleichbehandlungsbeauftragte sind in Angelegenheiten, in denen sie selbst gemäß Abs. 4 Disziplinaranzeige erstattet haben, von der betroffenen Disziplinarkommission als Zeuginnen oder Zeugen zu vernehmen.
 (6) Gleichbehandlungsbeauftragte sind berechtigt, in Angelegenheiten, die ihren Vertretungsbereich betreffen, an den Sitzungen der Gleichbehandlungskommission mit beratender Stimme teilzunehmen.
-(7) Die Abs. 1, 2 und 4 bis 6 sind auf die Vorsitzenden der Arbeitskreise für Gleichbehandlungsfragen nach § 106a des Universitäts-Organisationsgesetzes, § 14b des Kunsthochschul-Organisationsgesetzes und § 25a des Akademie-Organisationsgesetzes anzuwenden.
+(7) Die Abs. 1, 2 und 4 bis 6 sind auf die Vorsitzenden der Arbeitskreise nach § 20 Z 6 anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12106956","since":"1993-02-13"} -->
+<!-- {"label":"§ 28","id":"NOR12110051","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 4. Abschnitt
 Arbeitsgruppen für Gleichbehandlungsfragen
@@ -323,7 +323,7 @@ Einrichtung und Mitgliedschaft
 § 28. (1) Bei jeder Zentralstelle ist eine Arbeitsgruppe für Gleichbehandlungsfragen (in der Folge „Arbeitsgruppe'' genannt) einzurichten.
 (2) Der Arbeitsgruppe gehören als Mitglieder an:
 - 1. die gemäß § 26 bestellten Gleichbehandlungsbeauftragten und im Falle ihrer Verhinderung ihre Stellvertreterinnen oder Stellvertreter und
-- 2. die Vorsitzenden der Arbeitskreise gemäß § 106a des Universitäts-Organisationsgesetzes, § 14b des Kunsthochschul-Organisationsgesetzes und § 25a des Akademie-Organisationsgesetzes.
+- 2. die Vorsitzenden der Arbeitskreise nach § 20 Z 6.
 (3) Die Leiterin oder der Leiter jeder Zentralstelle hat aus dem Kreis der Mitglieder der Arbeitsgruppe eine Vorsitzende oder einen Vorsitzenden und deren oder dessen Stellvertreterin oder Stellvertreter zu bestellen. Die Bestellung bedarf der Zustimmung der oder des zu bestellenden Bediensteten.
 
 ## § 29
@@ -407,7 +407,7 @@ Aufgaben der Kontaktfrauen
 - 4. Teil dieses Bundesgesetzes.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12106965","since":"1993-02-13"} -->
+<!-- {"label":"§ 37","id":"NOR12110632","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 **7. Abschnitt**
 **Rechtsstellung der mit der Gleichbehandlung und Frauenförderung befaßten Personen und Institutionen**
