@@ -1,0 +1,41 @@
+---
+title: "Grenzänderung zwischen den Gemeinden Kohfidisch - Mischendorf"
+short: "GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-KOHFIDISCH-0436"
+type: "landesrecht"
+first_published: "LGBl. Nr. 68/1992"
+source_id: "20000436"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Grenzänderung zwischen den Gemeinden Kohfidisch - Mischendorf
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG40006292","since":"1993-01-01"} -->
+
+**§ 1**
+Die Gemeindegrenze zwischen den Gemeinden Kohfidisch (KG Kohfidisch) – Mischendorf (KG Kotezicken) verläuft vom unverändert gebliebenen Grenzpunkt Nr. 265 = (9074) über die neuen Grenzpunkte Nr. 264 = (9075), 263 = (9076), 262 = (9077), 238 = (9078), 233 = (9079), 230 = (9080), 229 = (9081), 228 = (9082), 227 = (9083), 222 = (9084), 220 = (9085), 219 = (9086), 215 = (9087), 210 = (9088), 151 = (9089), 150 = (9090), 206, 7192, 7193, 7194, 7195, 7196, 7197, 7198, 7199, 7200, 7201 bis zum unverändert gebliebenen Grenzpunkt Nr. 4260 = (7258 KG Badersdorf).
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG40006293","since":"1993-01-01"} -->
+
+**§ 2**
+Der Verlauf der Gemeindegrenze in der im § 1 genannten Grenzstrecke und die nach dem § 1 maßgebenden Grenzpunkte sind im Plan im Maßstab 1:5000 (Anlage 1) dargestellt. Die Koordinaten der Grenzpunkte sind im Koordinatenverzeichnis (Anlage 2) ausgewiesen.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG40006294","since":"1993-01-01"} -->
+
+**§ 3**
+Diese Verordnung tritt mit 1. 1. 1993 in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40006295","since":"1993-01-01"} -->
+
+**Anlage 1**
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"LBG40014067","since":"1993-01-01"} -->
+
+**Anlage 2**
