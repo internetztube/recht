@@ -152,10 +152,10 @@ Funktion gemäß Z 1 oder 2 ausgeübt wird .... 1 Werteinheit,
 - 3. mit dem Suchen und Retten von Personen aus Vertrümmerungen, Verschüttungen und Einschließungen in gefährdeten Räumen, insbesondere im urbanen Bereich beauftragt sind 3 Werteinheiten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12017519","since":"1999-04-01"} -->
+<!-- {"label":"§ 11","id":"NOR40010288","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Unterkunfts- und Verpflegszuschlag**
-§ 11. Die Höhe des Unterkunfts- und Verpflegszuschlages ist nach Maßgabe des § 4 Z 7 durch den jeweils zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
+§ 11. Die Höhe des Unterkunfts- und Verpflegszuschlages ist nach Maßgabe des § 4 Z 7 durch den jeweils zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport festzusetzen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12017520","since":"1999-04-01"} -->
