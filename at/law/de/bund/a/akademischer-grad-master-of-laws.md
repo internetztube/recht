@@ -17,11 +17,6 @@ language_status: "official"
 
 § 1. An Absolventinnen und Absolventen des Universitätslehrganges „Internationales Steuerrecht“ der Wirtschaftsuniversität Wien ist der akademische Grad „Master of Laws“, abgekürzt „LL.M.“, zu verleihen.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR40028311","since":"2002-03-01"} -->
-
-§ 2. Abweichend von § 1 ist an Absolventinnen und Absolventen des Universitätslehrganges “Internationales Steuerrecht” der Wirtschaftsuniversität Wien, die die Voraussetzungen für die Verleihung des akademischen Grades “Master of Laws” nicht erfüllen und bis zum 30. September 2001 zu diesem Universitätslehrgang zugelassen wurden, der akademische Grad “Master of Advanced Studies (International Tax Law)”, abgekürzt “MAS”, zu verleihen.
-
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40028312","since":"2002-03-01"} -->
 
