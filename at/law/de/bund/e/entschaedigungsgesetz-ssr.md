@@ -1,0 +1,281 @@
+---
+title: "Entschädigungsgesetz ČSSR"
+short: "Entschädigungsgesetz ČSSR"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 452/1975"
+source_id: "10000577"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Entschädigungsgesetz ČSSR
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12008383","since":"1975-09-09"} -->
+
+**ABSCHNITT I**
+**Anspruch**
+§ 1. Entschädigung ist für Vermögenschaften, Rechte und Interessen (Vermögenswerte) österreichischer Personen zu leisten, wenn diese Vermögenswerte bis zum 19. Dezember 1974 tschechoslowakischen Konfiskations-, Nationalisierungs- oder ähnlichen gesetzlichen Maßnahmen unterzogen worden sind.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12008384","since":"1975-09-09"} -->
+
+§ 3. (1) Vermögensverluste, welche durch die im § 1 genannten Maßnahmen bewirkt wurden, gelten als am 8. Mai 1945 eingetreten.
+(2) Wurden Vermögenswerte erst nach dem 8. Mai 1945 erworben, so gilt ihr Verlust als an jenem Tag eingetreten, an dem der Erwerb erfolgt ist.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12008385","since":"1975-09-09"} -->
+
+§ 5. (1) Entschädigung ist österreichischen Personen zu leisten, in deren Vermögen der Verlust eingetreten ist (Geschädigte), wenn sie
+- 1. als physische Personen am 27. April 1945 und am 19. Dezember 1974 österreichische Staatsbürger waren oder
+- 2. als juristische Personen an den in Z 1 genannten Tagen den Sitz im Gebiet der Republik Österreich gehabt haben.
+(2) Hat vor dem Tag des Vermögensverlustes (§ 3) eine Rechtsnachfolge von Todes wegen stattgefunden, so ist der Verlust so anzusehen, als wäre er bereits im Vermögen des Rechtsnachfolgers eingetreten.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12008386","since":"1975-09-09"} -->
+
+§ 6. Ist ein Geschädigter, der am 27. April 1945 die österreichische Staatsbürgerschaft besessen hat, vor dem 19. Dezember 1974 verstorben, so ist die Entschädigung Rechtsnachfolgern von Todes wegen entsprechend ihren Quoten in der Rechtsnachfolge zu leisten, wenn sie am 19. Dezember 1974 österreichische Staatsbürger waren oder als juristische Personen an diesem Tag ihren Sitz im Gebiet der Republik Österreich gehabt haben.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12008387","since":"1975-09-09"} -->
+
+§ 7. Ist der Geschädigte eine juristische Person, die am 27. April 1945 ihren Sitz im Gebiet der Republik Österreich gehabt hat, so ist im Falle der Beendigung ihrer Abwicklung vor dem 19. Dezember 1974 die Entschädigung an die nach der aufgelösten juristischen Person Berechtigten entsprechend ihren Quoten aus der Abwicklung zu gewähren, wenn sie als physische Personen am 19. Dezember 1974 österreichische Staatsbürger waren oder als juristische Personen an diesem Tag ihren Sitz im Gebiet der Republik Österreich gehabt haben.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12008388","since":"1975-09-09"} -->
+
+§ 8. Ist der Verlust in einem Vermögen entstanden, das im Eigentum mehrerer Personen oder einer Personenvereinigung nach bürgerlichem Recht oder einer Personengesellschaft des Handelsrechts stand, so ist die Entschädigung jedem Miteigentümer oder jedem Gesellschafter entsprechend seinem Anteil am Vermögen im Zeitpunkt des Verlustes zu leisten, sofern nicht andere vertragliche Vereinbarungen zwischen den Eigentümern bestanden haben.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12008389","since":"1975-09-09"} -->
+
+§ 9. Der Anspruch auf Entschädigung gilt am 19. Dezember 1974 als entstanden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12008390","since":"1975-09-09"} -->
+
+**ABSCHNITT II**
+**Ermittlung der Entschädigung**
+**A. Allgemeine Bestimmungen**
+§ 10. (1) Vermögenswerte (Wirtschaftsgüter), für deren Verlust Entschädigung zu leisten ist, sind einer im folgenden angeführten Vermögensart zuzuordnen:
+- 1. Land- und forstwirtschaftliches Vermögen;
+- 2. Grundvermögen;
+- 3. Betriebsvermögen;
+- 4. sonstiges Vermögen.
+(2) Die Zuordnung der Wirtschaftsgüter zu den einzelnen Vermögensarten hat in sinngemäßer Anwendung der Bestimmungen des Bewertungsgesetzes 1955, BGBl. Nr. 148, zu erfolgen.
+(3) Die Zusammenfassung einzelner Wirtschaftsgüter zu wirtschaftlichen Einheiten ist nach § 2 des im Abs. 2 genannten Gesetzes vorzunehmen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12008391","since":"1975-09-09"} -->
+
+§ 12. Sind vor Eintritt des Verlustes, besonders durch Kriegseinwirkung, Plünderung oder durch sonstige damit im Zusammenhang stehende Ereignisse, Schäden entstanden, so sind diese ihrem Ausmaß entsprechend durch einen Abschlag zu berücksichtigen. Ein Schaden von mehr als 75 vom Hundert ist einem Totalschaden gleichzuhalten.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12008392","since":"1975-09-09"} -->
+
+**B. Besondere Bestimmungen**
+**Land- und forstwirtschaftliches Vermögen**
+§ 14. Die Bemessungsgrundlage für die Ermittlung der RE bei land- und forstwirtschaftlichem Vermögen richtet sich nach dem Flächenwert und den Zu- und Abschlägen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12008393","since":"1975-09-09"} -->
+
+**Grundvermögen**
+§ 16. Die Bemessungsgrundlage für die Ermittlung der RE für Grundvermögen richtet sich nach der Zuordnung des Grundstückes zu einer Grundstücksgruppe, der örtlichen Lage und den Zuschlägen. Von den in der Anlage 2 zu diesem Bundesgesetz enthaltenen Ansätzen (Richtwerten) ist auszugehen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12008394","since":"1975-09-09"} -->
+
+§ 17. (1) Bebaute Grundstücke sind unter sinngemäßer Anwendung der Bestimmungen des Bewertungsgesetzes 1955 einzuteilen in
+- 1. Einfamilienhäuser und Eigenheime,
+- 2. Mietwohn-, Geschäfts- und gemischt genutzte Grundstücke,
+- 3. sonstige bebaute Grundstücke.
+(2) Bei unbebauten Grundstücken sind zu unterscheiden
+- 1. Bauparzellen, die im Grundbuch ausdrücklich als solche bezeichnet sind,
+- 2. sonstige unbebaute Grundstücke.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12008395","since":"1975-09-09"} -->
+
+§ 18. (1) Die örtliche Lage eines Grundstückes wird durch die Einstufung in die Ortsklassen I bis III berücksichtigt.
+(2) Zur Ortsklasse I gehört das Gebiet der Stadt Prag, zur Ortsklasse II gehören die Gebiete der Städte Brünn, Preßburg, Mährisch-Ostrau und Pilsen und zur Ortsklasse III alle übrigen Gebiete.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12008396","since":"1975-09-09"} -->
+
+§ 19. (1) Den Richtwerten für die im § 17 Abs. 1 Z 1 und 2 genannten Grundstücke ist bei Einfamilienhäusern und Eigenheimen eine Nutzfläche von 100 m2 und eine Grundfläche von 700 m2, bei Mietwohn-, Geschäfts- und gemischt genutzten Grundstücken eine Nutzfläche von 200 m2 und eine Grundfläche von 900 m2 zugrunde gelegt.
+(2) Übersteigt die tatsächliche Nutzfläche eines bebauten Grundstückes die im Abs. 1 genannten Ausmaße, so erhöht sich der Richtwert um 40 RE je Quadratmeter, höchstens jedoch um 25 vom Hundert des Richtwertes.
+(3) Übersteigt die tatsächliche Grundfläche eines bebauten Grundstückes die im Abs. 1 genannten Ausmaße, so ist der Ansatz für den abweichenden Teil der Grundfläche nach den Richtwerten für Bauparzellen vorzunehmen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12008397","since":"1975-09-09"} -->
+
+§ 20. Kann das Ausmaß der behaupteten Nutz- oder Grundfläche eines bebauten Grundstückes weder bewiesen noch glaubhaft gemacht werden, so ist ein Zuschlag gemäß § 19 Abs. 2 oder 3 nicht zu gewähren.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12008398","since":"1975-09-09"} -->
+
+§ 21. Liegt bei einem bebauten Grundstück Totalschaden im Sinne des § 12 vor, so sind die Richtwerte für Bauparzellen Bemessungsgrundlage.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12008399","since":"1975-09-09"} -->
+
+**Betriebsvermögen**
+§ 22. (1) Die Bemessungsgrundlage für die Ermittlung der RE für Betriebsvermögen von Unternehmen mit dem Sitz oder Standort im Gebiet der Tschechoslowakei richtet sich nach den für
+- 1. freiberuflich tätige Unternehmer oder
+- 2. nichtbuchführende Handels- und Gewerbetreibende festgesetzten Richtwerten und den Zu- und Abschlägen.
+(2) Wer nach Abs. 1 Z 1 als freiberuflich tätiger Unternehmer gilt, richtet sich nach § 22 EStG 1972, BGBl. Nr. 493.
+(3) Für Unternehmer, die den Gewinn aus Gewerbebetrieb auf Grund eines Betriebsvermögensvergleiches ermittelt haben, richtet sich die Bemessungsgrundlage nach den Bestimmungen der §§ 24 bis 27.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12008400","since":"1975-09-09"} -->
+
+§ 24. (1) Für die Ermittlung der RE für Betriebsvermögen der im § 22 Abs. 3 genannten Unternehmen ist von der letzten vor dem 8. Mai 1945 erstellten Bilanz auszugehen. Bemessungsgrundlage ist die Summe der Buchwerte des Anlagevermögens und des Material- und Warenlagers abzüglich von Wertberichtigungen.
+(2) Im Anlagevermögen enthaltene Vermögenswerte gemäß §§ 2 und 4 sind aus der Bemessungsgrundlage auszuscheiden.
+(3) Für Aktien und Kuxe, die gemäß dem tschechoslowakischen Dekret des Präsidenten der Republik vom 20. Oktober 1945, Nr. 95 Slg., angemeldet und hinterlegt worden sind, ist an Stelle ihres Buchwertes der nach § 30 ermittelte Wert anzusetzen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12008401","since":"1975-09-09"} -->
+
+§ 25. Bei der Ermittlung der RE für Grundstücke ist auf Antrag der wertberichtigte Buchwert dieser Grundstücke zu ersetzen
+- 1. bei bebauten Grundstücken
+  - a) für das Flächenausmaß durch den in der Anlage 2 angeführten Richtwert für Bauparzellen,
+  - b) für Gebäude und Gebäudeteile durch 20 vom Hundert des in RE ausgedrückten gemeinen Wertes nach den Preisverhältnissen in Österreich zum 8. Mai 1945;
+- 2. bei unbebauten Grundstücken, wenn diese losgelöst vom
+gewerblichen Betrieb zum land- und forstwirtschaftlichen Vermögen gehörten, durch den im § 15 genannten Flächenwert, wenn sie zum Grundvermögen gehörten, durch den in der Anlage 2 angeführten Richtwert für unbebaute Grundstücke.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12008402","since":"1975-09-09"} -->
+
+§ 26. Kann die für die Ermittlung der Bemessungsgrundlage erforderliche Bilanz nicht vorgelegt oder beschafft werden, so sind 7000 RE als Bemessungsgrundlage anzusetzen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12008403","since":"1975-09-09"} -->
+
+§ 28. Die Bemessungsgrundlage für die Ermittlung der RE für einzelne bewegliche Wirtschaftsgüter des Anlagevermögens oder des Material- und Warenlagers, die zum Betriebsvermögen eines Unternehmens mit dem Sitz oder dem Standort außerhalb des Gebietes der Tschechoslowakei gehören, ist 20 vom Hundert des gemeinen Wertes dieser Wirtschaftsgüter nach den Preisverhältnissen in Österreich zum 8. Mai 1945. Die Ermittlung der RE für Grundstücke hat nach den Bestimmungen des § 25 zu erfolgen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12008404","since":"1975-09-09"} -->
+
+§ 30. Bei der Ermittlung der RE für die im § 29 Z 1 genannten Vermögenswerte ist vom Nennwert auszugehen. Die Bemessungsgrundlage beträgt 25 vom Hundert dieses Wertes.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12008405","since":"1975-09-09"} -->
+
+**ABSCHNITT III**
+**Verfahren**
+§ 35. Über Ansprüche auf Entschädigung nach diesem Bundesgesetz entscheidet die nach dem Besatzungsschädengesetz, BGBl. Nr. 126/1958, errichtete Bundesentschädigungskommission. Die Bestimmungen der §§ 20 bis 26 des Besatzungsschädengesetzes sind mit der Maßgabe, daß die Anrufung des Verwaltungsgerichtshofes zulässig ist, anzuwenden.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12008406","since":"1975-09-09"} -->
+
+§ 37. (1) Die Anmeldung ist an keine bestimmte Form gebunden; sie hat den Namen, die Anschrift und das Geburtsdatum des Entschädigungswerbers sowie die Bezeichnung der Vermögenswerte zu enthalten, für die Entschädigung begehrt wird.
+(2) Die zur Begründung des Anspruchs dienenden Urkunden sind der Anmeldung in beglaubigter Abschrift beizufügen. Nicht in deutscher Sprache abgefaßte Schriftstücke sind in beglaubigter Übersetzung vorzulegen.
+(3) Bei einer Anmeldung von Aktien und Kuxen sind die Effektivstücke dieser Wertpapiere abzuliefern. Ist eine Ablieferung nicht möglich, so kann das Eigentum an diesen Wertpapieren sowie deren Registrierung und Hinterlegung (§ 4 Z 2) durch geeignete Unterlagen bewiesen werden.
+(4) Wurden Vermögensverluste bereits vor Inkrafttreten dieses Bundesgesetzes bei in- und ausländischen Behörden oder Dienststellen angemeldet, so ist dies in der Anmeldung anzuführen. Die Vorlage von Urkunden oder Übersetzungen gemäß Abs. 2 kann unterbleiben, wenn diese schon der früheren Anmeldung beigeschlossen waren.
+(5) Ist ein Entschädigungswerber gestorben, nachdem er eine Anmeldung gemäß § 36 eingebracht hat, so gilt diese auch für Rechtsnachfolger.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12008407","since":"1975-09-09"} -->
+
+§38. Die Anmeldungen sind nach dem Zeitpunkt ihres Einlangens bei der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland von dieser zu reihen; dabei sind Anmeldungen von Personen des Geburtsjahrganges 1910 und älter getrennt von den anderen Anmeldungen zu reihen und zeitlich bevorzugt zu behandeln.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12008408","since":"1975-09-09"} -->
+
+§39. (1) Die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland hat die Anmeldung zu prüfen und dem Entschädigungswerber, falls sie dessen Anspruch für begründet ansieht, einen Entschädigungsbetrag anzubieten.
+(2) Nimmt der Entschädigungswerber den ihm angebotenen Betrag als Abgeltung seiner ihm nach diesem Bundesgesetz zustehenden Ansprüche innerhalb einer Frist von drei Monaten nach Zustellung des Anbots schriftlich an, so ist durch die erfolgte Einigung der Anspruch auf Entschädigung vergleichsweise bereinigt.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12008409","since":"1975-09-09"} -->
+
+§40. (1) Wird von der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland
+- 1. ein Entschädigungsbetrag angeboten und kommt innerhalb von drei Monaten nach Zustellung des Anbots keine schriftliche Einigung zustande, so ist die Finanzlandesdirektion nicht mehr an ihr Anbot gebunden und der Entschädigungswerber kann innerhalb einer weiteren Frist von drei Monaten seinen Anspruch bei der Bundesentschädigungskommission geltend machen;
+- 2. die Zahlung einer Entschädigung ausdrücklich abgelehnt, so kann der Entschädigungswerber innerhalb einer Frist von drei Monaten nach Empfang der ablehnenden Erklärung seinen Anspruch bei der Bundesentschädigungskommission geltend machen;
+- 3. innerhalb eines Jahres nach Ablauf der Anmeldefrist weder ein Entschädigungsbetrag angeboten noch die Zahlung eines solchen ausdrücklich abgelehnt, so kann der Entschädigungswerber innerhalb einer weiteren Frist von drei Monaten seinen Anspruch bei der Bundesentschädigungskommission geltend machen.
+(2) Ansprüche, die nicht innerhalb der im Abs.1 Z1 und 2 genannten Fristen von drei Monaten bei der Bundesentschädigungskommission geltend gemacht werden, sind erloschen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12008410","since":"1975-09-09"} -->
+
+§ 41. Die Bundesentschädigungskommission kann zur Ergänzung des Sachverhalts der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland auftragen, Ermittlungen durchzuführen und zu den angemeldeten Ansprüchen Stellung zu nehmen.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12008411","since":"1975-09-09"} -->
+
+§42. (1) Der einem Entschädigungswerber von der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland angebotene oder von der Bundesentschädigungskommission zuerkannte Entschädigungsbetrag ist auf volle 10 Schilling aufzurunden.
+(2) Die Leistungsfrist für Zahlungen beträgt vier Wochen. Sie beginnt mit dem Tag der Zustellung des Vergleichs (§39) oder der Entscheidung der Bundesentschädigungskommission (§35) an die Finanzlandesdirektion für Wien, Niederösterreich und Burgenland.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12008412","since":"1975-09-09"} -->
+
+**ABSCHNITT IV**
+**Schlußbestimmungen**
+§ 43. (1) Werden in Durchführung des Briefwechsels 1 und 2 zum Vermögensvertrag Vermögenswerte ins Eigentum übertragen oder übergeben, für die bereits eine Entschädigung geleistet worden ist, so ist die Entschädigung unter Ausschluß der übertragenen oder übergebenen Vermögenswerte von der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland neu zu berechnen. Der Unterschiedsbetrag zwischen der geleisteten Entschädigung und dem neu errechneten Betrag ist der Republik Österreich zurückzuzahlen.
+(2) Ein Rückzahlungsanspruch der Republik Österreich kann bei sonstigem Verlust des Anspruchs nur innerhalb eines Jahres vor dem ordentlichen Gericht geltend gemacht werden. Die Frist ist von dem Tage an zu berechnen, an dem der Bund imstande war, die den Rückzahlungsanspruch begründenden Tatsachen oder Beweismittel bei Gericht vorzubringen.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12008413","since":"1975-09-09"} -->
+
+§ 44. (1) Entschädigungen, die auf Grund der Bestimmungen dieses Bundesgesetzes gewährt werden, sind keine steuerpflichtigen Einnahmen.
+(2) Die durch die Bestimmungen dieses Bundesgesetzes unmittelbar veranlaßten Schriften und Amtshandlungen sind von den Stempelgebühren und den Bundesverwaltungsabgaben befreit.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12008414","since":"1975-09-09"} -->
+
+§ 45. Dieses Bundesgesetz tritt gleichzeitig mit dem Vertrag zwischen der Republik Österreich und der Tschechoslowakischen Sozialistischen Republik vom 19. Dezember 1974 zur Regelung bestimmter finanzieller und vermögensrechtlicher Fragen in Kraft.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12008415","since":"1975-09-09"} -->
+
+§ 46. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
+- 1. hinsichtlich des § 35, soweit sich dieser auf den § 21 des Besatzungsschädengesetzes bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen;
+- 2. hinsichtlich des § 35, soweit sich dieser auf die §§ 24 und 25 des Besatzungsschädengesetzes bezieht, sowie des § 43 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
+- 3. hinsichtlich des § 44, soweit sich dieser auf Bundesverwaltungsabgaben bezieht, der Bundeskanzler;
+- 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12008416","since":"1975-09-09"} -->
+
+**Anlage 1**
+| UMRECHNUNGSTABELLE |
+| Land | Währung | Rechnungseinheiten (RE) |
+| Belgien | 100 | belgische Francs | 40 |
+| Bulgarien | 100 | Lewa | 3 |
+| Dänemark. | 100 | dänische Kronen | 52 |
+| Deutschland | 100 | Reichsmark | 100 |
+| Finnland | 100 | Finnmark | 7 |
+| Frankreich | 100 | französische Francs | 10 |
+| Großbritannien | 1 | englisches Pfund | 10 |
+| Holland | 100 | Gulden | 133 |
+| Italien | 100 | Lire | 10 |
+| Jugoslawien | 100 | Dinar | 5 |
+| Kroatien | 100 | Kuna | 4 |
+| Norwegen | 100 | norwegische Kronen | 57 |
+| Polen | 100 | Zloty | 50 |
+| Portugal | 100 | Escudos | 10 |
+| Rumänien | 100 | Lei | 2 |
+| Schweden | 100 | schwedische Kronen | 60 |
+| Schweiz | 100 | Franken | 58 |
+| Slowakei. | 100 | slowakische Kronen | 10 |
+| Spanien | 100 | Peseten | 24 |
+| Tschechoslowakei | 100 | tschechische oder tschechoslowakische Kronen | 10 |
+| 100 | tschechoslowakische Kronen (neuer Währung) ab 1. Juni 1953 | 50 |
+| Türkei. | 1 | türkisches Pfund | 2 |
+| Ungarn. | 100 | Pengö | 26 |
+| USA | 1 | US-Dollar | 2,5 |
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12008417","since":"1975-09-09"} -->
+
+**Anlage 2**
+**RICHTWERTE FÜR GRUNDVERMÖGEN**
+| Richtwerte in RE Ortsklasse |
+| I | II | III |
+| Einfamilienhäuser und Eigenheime (§ 17 Abs. 1 Z 1) | 10.000 | 7.500 | 5.000 |
+| Mietwohn-, Geschäfts- und gemischt genutzte Grundstücke (§ 17 Abs. 1 Z 2). | 20.000 | 15.000 | 10.000 |
+| Sonstige bebaute Grundstücke (§ 17 Abs. 1 Z 3). | 4.000 | 3.500 | 2.500 |
+| Bauparzelle je Quadratmeter (§ 17 Abs. 2 Z 1). | 4 | 3 | 2 |
+| Sonstige unbebaute Grundstücke je Quadratmeter (§ 17 Abs. 2 Z 2). | 1,5 | 1 | 0,5 |
