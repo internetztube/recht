@@ -300,7 +300,7 @@ Bestellung der Gleichbehandlungsbeauftragten
 (7) Bei der durch die Arbeitsgruppe vorzunehmenden Auswahl von Bediensteten für einen Dreiervorschlag ist für die Dauer von Fördermaßnahmen im Bereich des Ressorts besonders Bedacht zu nehmen auf Erfahrung in:
 - 1. der Vertretung von Bediensteten unter gleichbehandlungs- und frauenfördernden Gesichtspunkten,
 - 2. der Vertretung weiblicher Bediensteter in Personalvertretungsorganen oder in Gremien der Gewerkschaft.
-(8) Die Abs. 1 bis 7 sind nicht auf den Wirkungsbereich nach § 106a des Universitäts-Organisationsgesetzes, nach § 14b des Kunsthochschul-Organisationsgesetzes und nach § 25a des Akademie-Organisationsgesetzes anzuwenden.
+(8) Die Abs. 1 bis 7 sind nicht auf den Wirkungsbereich der Arbeitskreise nach § 20 Z 6 anzuwenden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12110050","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -417,7 +417,7 @@ Aufgaben der Kontaktfrauen
 (3) Den Gleichbehandlungsbeauftragten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist der oder dem Dienstvorgesetzten mitzuteilen.
 (4) Die Leiterinnen und Leiter der Dienststellen dürfen die Gleichbehandlungsbeauftragten und Kontaktfrauen in der Ausübung ihrer Tätigkeit nicht beschränken und sie aus diesem Grunde auch nicht benachteiligen. Aus dieser Tätigkeit darf ihnen bei der Leistungsfeststellung und in der dienstlichen Laufbahn kein Nachteil erwachsen.
 (5) Soweit es die dienstlichen Erfordernisse gestatten, hat die Dienststellenleiterin oder der Dienststellenleiter den Gleichbehandlungsbeauftragten und Kontaktfrauen die Teilnahme an Fortbildungsveranstaltungen des Dienstgebers auf den Gebieten der Gleichbehandlung und Frauenförderung zu ermöglichen.
-(6) Auf die Vorsitzenden der Arbeitskreise für Gleichbehandlungsfragen nach § 106a des Universitäts-Organisationsgesetzes, § 14b des Kunsthochschul-Organisationsgesetzes und § 25a des Akademie-Organisationsgesetzes sind die Abs. 3 und 5, auf die übrigen Mitglieder dieser Arbeitskreise die Abs. 2 und 5 anzuwenden.
+(6) Auf die Vorsitzenden der Arbeitskreise nach § 20 Z 6 sind die Abs. 3 und 5, auf die übrigen Mitglieder dieser Arbeitskreise die Abs. 2 und 5 anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12106966","since":"1993-02-13"} -->
