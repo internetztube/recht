@@ -12,6 +12,20 @@ language_status: "official"
 
 # Mutterschutzgesetz 1979
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12099207","since":"1980-09-20","amended_by":"BGBl. Nr. 409/1980"} -->
+
+**Abschnitt I**
+**Geltungsbereich**
+§ 1. (1) Dieses Bundesgesetz gilt für
+- 1. Dienstnehmerinnen,
+- 2. Heimarbeiterinnen.
+(2) Dieses Bundesgesetz ist nicht anzuwenden auf
+- 1. Dienstnehmerinnen, für deren Dienstverhältnis das Landarbeitsgesetz, BGBl. Nr. 140/1948, zuletzt geändert durch BGBl. Nr. 342/1978, gilt,
+- 2. Dienstnehmerinnen, die in einem Dienstverhältnis zu einem Land, einer Gemeinde oder einem Gemeindeverband stehen, sofern sie nicht in Betrieben tätig sind.
+(3) Abweichend von Abs. 2 Z 2 ist dieses Bundesgesetz auf Dienstnehmerinnen anzuwenden, deren Dienstrecht gemäß Art. 14 Abs. 2 oder Art. 14a Abs. 3 lit. b B-VG gesetzlich vom Bund zu regeln ist.
+(4) Die in diesem Bundesgesetz für Dienstnehmerinnen getroffenen Regelungen gelten auch für weibliche Lehrlinge, die für Dienstgeber getroffenen Regelungen auch für Auftraggeber im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12099208","since":"1979-06-01"} -->
 
