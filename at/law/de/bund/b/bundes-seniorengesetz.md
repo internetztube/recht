@@ -43,7 +43,7 @@ language_status: "official"
 - 3. mindestens 20 000 Senioren als Mitglieder hat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12016814","since":"1998-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40009826","since":"2000-04-01","amended_by":"BGBl. I Nr. 46/2000"} -->
 
 2. Abschnitt
 Bundesseniorenbeirat
@@ -60,7 +60,7 @@ bestellt.
 (3) Je ein Stellvertreter des Vorsitzenden ist vom Bundeskanzler aus dem Kreis der Mitglieder der beiden am stärksten gemäß Abs. 2 Z 1 vertretenen Seniorenorganisationen zu bestellen.
 (4) Der Bundeskanzler kann sich die Vorsitzführung in einzelnen Sitzungen des Beirates ungeachtet der Bestellung eines Vorsitzenden gemäß Abs. 2 Z 6 selbst vorbehalten. In diesem Fall kann der bestellte Vorsitzende als Mitglied an der Sitzung des Beirates teilnehmen.
 (5) Der Vorsitzende ist berechtigt, Fachleute mit beratender Stimme beizuziehen.
-(6) Die Funktionsperiode des Beirates beträgt fünf Jahre. Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Beirates. Scheidet ein Mitglied vorzeitig aus dem Beirat aus, ist der Beirat durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat der Beirat die Geschäfte so lange weiterzuführen, bis der neu bestellte Beirat zusammentritt.
+(5) Die Funktionsperiode des Beirates beträgt fünf Jahre. Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Beirates. Scheidet ein Mitglied vorzeitig aus dem Beirat aus, ist der Beirat durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat der Beirat die Geschäfte so lange weiterzuführen, bis der neu bestellte Beirat zusammentritt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12016815","since":"1998-07-01"} -->
@@ -73,11 +73,11 @@ Information über das Vorschlagsrecht
 (2) Scheidet ein Mitglied des Bundesseniorenbeirates vor Ablauf der Funktionsperiode aus dem Beirat aus, so ist innerhalb von zwei Monaten nach dem Ausscheiden der betreffende Vorschlagsberechtigte hievon vom Bundeskanzler zu informieren; dabei findet Abs. 1 Z 2 Anwendung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12016816","since":"1998-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40009829","since":"2000-04-01","amended_by":"BGBl. I Nr. 46/2000"} -->
 
-Ausübung des Vorschlagsrechtes durch die Seniorenorganisationen
-§ 6. (1) Seniorenorganisationen, die für eine neue Funktionsperiode des Seniorenbeirates einen Vorschlag erstatten wollen, haben innerhalb von zwei Monaten ab der Bekanntmachung gemäß § 5 Abs. 1 Z 1 dem Bundeskanzler das Vorliegen der Voraussetzungen gemäß § 3 und die Anzahl ihrer Mitglieder nachzuweisen.
-(2) Den Seniorenorganisationen, die fristgerecht den Nachweis gemäß Abs. 1 erbracht haben, ist vom Bundeskanzler jeweils die gemäß Abs. 3 ermittelte Anzahl der Mitglieder, für die ein Vorschlag erstattet werden kann, mitzuteilen.
+**Ausübung des Vorschlagsrechtes durch die Seniorenorganisationen**
+§ 6. (1) Seniorenorganisationen, die für eine neue Funktionsperiode des Seniorenbeirates einen Vorschlag erstatten wollen, haben innerhalb von zwei Monaten ab der Bekanntmachung gemäß § 5 Abs. 1 Z 1 dem Bundesminister für soziale Sicherheit und Generationen das Vorliegen der Voraussetzungen gemäß § 3 und die Anzahl ihrer Mitglieder nachzuweisen.
+(2) Den Seniorenorganisationen, die fristgerecht den Nachweis gemäß Abs. 1 erbracht haben, ist vom Bundesminister für soziale Sicherheit und Generationen jeweils die gemäß Abs. 3 ermittelte Anzahl der Mitglieder, für die ein Vorschlag erstattet werden kann, mitzuteilen.
 (3) Die Anzahl der Mitglieder, für die eine Bundesseniorenorganisation einen Vorschlag erstatten kann, wird derart ermittelt, daß jeweils die Summe der Mitglieder der Seniorenorganisationen, die fristgerecht den Nachweis gemäß Abs. 1 erbracht haben, nach ihrer Größe geordnet nebeneinander geschrieben und unter jeder Summe die Hälfte, darunter das Drittel, das Viertel und die weiterliegenden Teilzahlen geschrieben werden. Die auf diese Weise sich ergebende neunzehntgrößte Zahl ist die Anzahl der Mitglieder, die für die Erstattung des Vorschlages für einen Vertreter erforderlich ist. Jede Seniorenorganisation kann für so viele Mitglieder Vorschläge erstatten, sooft diese Anzahl in der Anzahl ihrer Mitglieder enthalten ist.
 
 ## § 7
@@ -93,14 +93,14 @@ Ausübung des Vorschlagsrechtes durch die Seniorenorganisationen
 § 8. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Dabei gelten § 4 Abs. 2 und Abs. 6 sowie § 5 und § 6.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12016819","since":"1998-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40009830","since":"2000-04-01","amended_by":"BGBl. I Nr. 46/2000"} -->
 
-Enthebung von Mitgliedern (Ersatzmitgliedern)
-§ 9. Der Bundeskanzler hat ein Mitglied (Ersatzmitglied) von seiner Funktion zu entheben, wenn
-- 1. es dies beantragt;
-- 2. jene Stelle, auf deren Vorschlag das Mitglied (Ersatzmitglied) bestellt wurde, die Enthebung beantragt;
-- 3. das Mitglied (Ersatzmitglied) sich der Vernachlässigung seiner Pflichten schuldig macht;
-- 4. der Verlust der Wählbarkeit zum Nationalrat eingetreten ist;
+**Enthebung von Mitgliedern (Ersatzmitgliedern)**
+§ 9. Der Bundesminister für soziale Sicherheit und Generationen hat ein Mitglied (Ersatzmitglied) von seiner Funktion zu entheben, wenn
+- 1. es dies beantragt,
+- 2. jene Stelle, auf deren Vorschlag das Mitglied (Ersatzmitglied) bestellt wurde, die Enthebung beantragt,
+- 3. das Mitglied (Ersatzmitglied) sich der Vernachlässigung seiner Pflichten schuldig macht,
+- 4. der Verlust der Wählbarkeit zum Nationalrat eingetreten ist,
 - 5. das Mitglied (Ersatzmitglied) wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist.
 
 ## § 10
@@ -151,16 +151,16 @@ Enthebung von Mitgliedern (Ersatzmitgliedern)
 § 15. Die Sitzungen des Beirates sind nicht öffentlich. Die Teilnehmer an den Sitzungen sind zur Amtsverschwiegenheit verpflichtet.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12016826","since":"1998-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40009831","since":"2000-04-01","amended_by":"BGBl. I Nr. 46/2000"} -->
 
-Geschäftsstelle
-§ 16. Bei der Führung der Bürogeschäfte wird der Bundesseniorenbeirat vom Bundeskanzleramt unterstützt.
+**Geschäftsstelle**
+§ 16. Bei der Führung der Bürogeschäfte wird der Bundesseniorenbeirat vom Bundesministerium für soziale Sicherheit und Generationen unterstützt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12016827","since":"1998-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40009832","since":"2000-04-01","amended_by":"BGBl. I Nr. 46/2000"} -->
 
-Geschäftsordnung
-§ 17. Nähere Regelungen betreffend die Führung der Geschäfte kann der Bundesseniorenbeirat in einer Geschäftsordnung festlegen. Sie bedarf der Genehmigung des Bundeskanzlers.
+**Geschäftsordnung**
+§ 17. Nähere Regelungen betreffend die Führung der Geschäfte kann der Bundesseniorenbeirat in einer Geschäftsordnung festlegen. Sie bedarf der Genehmigung des Bundesministers für soziale Sicherheit und Generationen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12016828","since":"1998-07-01"} -->
@@ -173,7 +173,7 @@ Geschäftsordnung
 (4) Auf die Seniorenkurie finden die §§ 12 bis 15 und § 17 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12016829","since":"1998-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR40009833","since":"2000-04-01","amended_by":"BGBl. I Nr. 46/2000"} -->
 
 4. Abschnitt
 Förderung der Senioren
@@ -183,18 +183,18 @@ Allgemeine Seniorenförderung
 - 1. die in Abs. 1 angeführten Aufgaben wahrnehmen,
 - 2. die Voraussetzungen gemäß § 3 Abs. 1 und Abs. 2 Z 1 und 2 erfüllen und
 - 3. die bis 31. März des betreffenden Kalenderjahres einen Antrag auf Gewährung der Allgemeinen Seniorenförderung für die in Abs. 1 angeführten Zwecke eingebracht haben.
-(3) Bei der jährlichen Festlegung der Allgemeinen Seniorenförderung für die einzelnen Seniorenorganisationen ist insbesondere folgendes zu berücksichtigen:
-- 1. die Mittel, die gemäß Abs. 1 abzüglich der Aufwendungen für die Seniorenkurie und des Kostenersatzes gemäß § 24 Abs. 1 zur Verfügung stehen,
-- 2. die Mitgliederzahl der Seniorenorganisationen gemäß Abs. 2, die im betreffenden Kalenderjahr einen Antrag auf Allgemeine Seniorenförderung gestellt haben und
+(3) Bei der jährlichen Festlegung der Allgemeinen Seniorenförderung für die einzelnen Seniorenorganisationen ist insbesondere Folgendes zu berücksichtigen:
+- 1. die Mittel, die gemäß Abs. 1 abzüglich der Aufwendungen für die Seniorenkurie und des Kostenersatzes gemäß § 24 Abs. 4 zur Verfügung stehen,
+- 2. die Mitgliederzahl der Seniorenorganisationen gemäß Abs. 2, die im betreffenden Kalenderjahr einen Antrag auf Allgemeine Seniorenförderung gestellt haben, und
 - 3. der Umfang, in dem die Seniorenorganisationen jeweils die im Abs. 1 angeführten Aufgaben im betreffenden Kalenderjahr wahrnehmen.
-(4) Nähere Regelungen zu Abs. 3 sind in den vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen zu erlassenden Richtlinien festzulegen.
+(4) Nähere Regelungen zu Abs. 3 sind in den vom Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen zu erlassenden Richtlinien festzulegen.
 (5) Die Überweisung der Förderungsmittel gemäß Abs. 1 erfolgt nach Maßgabe des Bedarfs monatlich im voraus.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12016830","since":"1998-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR40009834","since":"2000-04-01","amended_by":"BGBl. I Nr. 46/2000"} -->
 
-Besondere Seniorenförderung
-§ 20. Nach Maßgabe dieses Bundesgesetzes und der im jeweiligen Bundesfinanzgesetz hiefür verfügbaren Mittel kann der Bundeskanzler, unbeschadet der Zuständigkeit anderer Bundesminister, auf Antrag für seniorenspezifische Projekte Förderungsmittel gewähren.
+**Besondere Seniorenförderung**
+§ 20. Nach Maßgabe dieses Bundesgesetzes und der im jeweiligen Bundesfinanzgesetz hiefür verfügbaren Mittel kann der Bundesminister für soziale Sicherheit und Generationen, unbeschadet der Zuständigkeit anderer Bundesminister, auf Antrag für seniorenspezifische Projekte Förderungsmittel gewähren.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12016831","since":"1998-07-01"} -->
@@ -231,21 +231,25 @@ Besondere Seniorenförderung
 (2) Im Förderungsvertrag ist vorzusehen, daß in den Fällen gemäß Abs. 1 Z 3, 5, 7 und 9 jedenfalls, in den übrigen Fällen nur, soweit den Förderungswerber oder solchen Personen, deren er sich zur Erstellung der für die Gewährung der Förderung maßgeblichen Unterlagen oder zur Durchführung des geförderten Projektes bedient hat, am Eintritt eines Rückforderungsgrundes ein Verschulden trifft, die für das betreffende Vorhaben bereits ausbezahlten Förderungsmittel zurückzuzahlen sind und der Rückforderungsbetrag vom Tage der Auszahlung an mit 4% über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr zu verzinsen ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12016834","since":"1998-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40009835","since":"2000-04-01","amended_by":"BGBl. I Nr. 46/2000"} -->
 
-5. Abschnitt
-Dachverband der Seniorenorganisationen
-§ 24. (1) Schließen sich Seniorenorganisationen zu einem Dachverband im Sinne des Vereinsgesetzes 1951, BGBl. Nr. 233, zusammen und sind auf Vorschlag der dem Dachverband angehörenden Seniorenorganisationen insgesamt mindestens zwei Drittel der Mitglieder des Bundesseniorenbeirates gemäß § 4 Abs. 2 Z 1 bestellt worden und gehören nach den Statuten des Dachverbandes diese Mitglieder dem Vorstand des Dachverbandes an, so ist der Bundeskanzler ermächtigt, mit dem Dachverband einen Vertrag abzuschließen, nach dem diesem gegen angemessenen Kostenersatz die Wahrnehmung folgender Aufgaben im Namen und für Rechnung des Bundes übertragen werden:
-- 1. die Führung der Bürogeschäfte der Seniorenkurie;
-- 2. die Vergabe von Förderungen gemäß § 19;
+**5. Abschnitt**
+**Dachverband der Seniorenorganisationen**
+§ 24. (1) Der Verein “Österreichischer Seniorenrat” mit dem Sitz in Wien ist als Dachverband von Seniorenorganisationen zur Vertretung, Förderung und Wahrung der Interessen der österreichischen Senioren nach Maßgabe dieses Bundesgesetzes und der Vereinsstatuten berufen, solange
+- 1. Seniorenorganisationen gemäß § 3 ihm als Mitgliedsorganisationen angehören, auf deren Vorschlag mindestens zwei Drittel der Mitglieder des Bundesseniorenbeirates gemäß § 4 Abs. 2 Z 1 bestellt worden sind, und
+- 2. diese Mitglieder des Bundesseniorenbeirates dem Vorstand des “Österreichischen Seniorenrates” nach dessen Statuten angehören.
+(2) Der “Österreichische Seniorenrat” ist verpflichtet, das Bundesministerium für soziale Sicherheit und Generationen über den Wegfall einer dieser Bedingungen unverzüglich zu verständigen.
+(3) In Angelegenheiten, welche die Interessen der österreichischen Senioren berühren können, ist der “Österreichische Seniorenrat” den gesetzlichen Interessenvertretungen der Dienstnehmer, der Wirtschaftstreibenden und der Landwirte gleichgestellt.
+(4) Der Bundesminister für soziale Sicherheit und Generationen ist ermächtigt, mit dem “Österreichischen Seniorenrat” einen Vertrag abzuschließen, nach dem dem “Österreichischen Seniorenrat” gegen angemessenen Kostenersatz die Wahrnehmung folgender Aufgaben im Namen und auf Rechnung des Bundes übertragen werden:
+- 1. die Führung der Bürogeschäfte der Seniorenkurie,
+- 2. die Vergabe von Förderungen gemäß § 19,
 - 3. die Abwicklung und Kontrolle der Förderungen.
-(2) Im Vertrag gemäß Abs. 1 ist insbesondere festzulegen:
+(5) Im Vertrag gemäß Abs. 4 ist insbesondere festzulegen:
 - 1. die Durchführung der Kontrolle der Förderungen,
 - 2. der Ersatz der Kosten für die Führung der Bürogeschäfte der Seniorenkurie,
-- 3. die Berichtspflicht an den Bundeskanzler und
-- 4. die Beendigung des Vertrages mit Wegfall der im Abs. 1 angeführten Voraussetzungen beim Dachverband.
-(3) Solange dem Dachverband die Aufgaben gemäß Abs. 1 Z 1 übertragen sind, ist er berechtigt, die Bezeichnung „Geschäftsstelle der Seniorenkurie des beim Bundeskanzleramt eingerichteten Bundesseniorenbeirates'' zu führen.
-(4) Der Bundeskanzler hat im Bundesgesetzblatt den Dachverband kundzumachen, bei dem die Voraussetzungen gemäß Abs. 1 vorliegen.
+- 3. die Berichtspflicht an den Bundesminister für soziale Sicherheit und Generationen und
+- 4. die Beendigung des Vertrages mit Wegfall der im Abs. 1 angeführten Voraussetzungen beim “Österreichischen Seniorenrat”.
+(6) Solange dem “Österreichischen Seniorenrat” die Aufgaben gemäß Abs. 1 Z 1 übertragen sind, ist er berechtigt, die Bezeichnung “Geschäftsstelle der Seniorenkurie des beim Bundesministerium für soziale Sicherheit und Generationen eingerichteten Bundesseniorenbeirates” zu führen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12016835","since":"1998-07-01"} -->
