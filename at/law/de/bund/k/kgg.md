@@ -24,12 +24,12 @@ language_status: "official"
 - 4. die Wiedereinstellungsbeihilfe.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12117731","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 2","id":"NOR40022389","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Abschnitt 2**
 **Karenzgeld**
 **Anspruch der Mutter**
-§ 2. (1) Anspruch auf Karenzgeld hat eine Frau, deren Kind (Adoptivkind, Pflegekind), abgesehen von einer allfälligen Pflege in einer Krankenanstalt, mit ihr im gemeinsamen Haushalt lebt und von ihr überwiegend selbst betreut wird, wenn sie
+§ 2. (1) Anspruch auf Karenzgeld hat eine Frau, deren Kind (Adoptivkind, Pflegekind), abgesehen von einer allfälligen Pflege in einer Krankenanstalt, mit ihr im gemeinsamen Haushalt lebt und von ihr selbst betreut wird, wenn sie
 - 1. die Anwartschaft (§ 3) erfüllt und
   - a) sich aus Anlaß der Mutterschaft in einem Karenzurlaub befindet oder
   - b) auf Grund eines Dienst-, freien Dienst-, Ausbildungs- oder Lehrverhältnisses einen Anspruch auf Wochengeld erworben hat oder
@@ -40,7 +40,7 @@ language_status: "official"
 (2) Vom Anspruch auf Karenzgeld ausgeschlossen ist, wer
 - 1. in einem oder mehreren Dienstverhältnissen steht und hieraus ein Entgelt erzielt, das die Geringfügigkeitsgrenzen gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, übersteigt, außer wenn die Überschreitung der monatlichen Geringfügigkeitsgrenze auf ein nach Beendigung (Unterbrechung) des Karenzgeldbezuges erzieltes Entgelt oder bei einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, auf den Entgeltwert für die Dienstwohnung und den pauschalierten Ersatz für Materialkosten zurückzuführen ist;
 - 2. selbständig erwerbstätig ist bzw. selbständig arbeitet, wenn
-  - a) der Einheitswert des auf eigene Rechnung und Gefahr geführten land(forst)wirtschaftlichen Betriebes 60 000 S übersteigt oder
+  - a) der Einheitswert des auf eigene Rechnung und Gefahr geführten land(forst)wirtschaftlichen Betriebes 4 700 Euro übersteigt oder
   - b) das Einkommen gemäß § 40 zuzüglich Sozialversicherungsbeiträgen, die als Werbungskosten geltend gemacht wurden, die Geringfügigkeitsgrenzen übersteigt oder
   - c) 11,1 vH des im Zeitraum der selbständigen Erwerbstätigkeit (Arbeit) erzielten Umsatzes gemäß § 41 die Geringfügigkeitsgrenzen übersteigt;
 - 3. Anspruch auf Geldleistungen an öffentlich Bedienstete während des Karenzurlaubes aus Anlaß der Mutterschaft nach dem Karenzurlaubsgeldgesetz (KUG), BGBl. Nr. 395/1974, oder auf gleichartige Leistungen auf Grund landesgesetzlicher Vorschriften hat;
@@ -55,6 +55,7 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermona
 (3) Das aus vorübergehender Erwerbstätigkeit erzielte Nettoeinkommen in einem Kalendermonat ist auf das Karenzgeld in diesem Kalendermonat anzurechnen.
 (4) Als Nettoeinkommen im Sinne des Abs. 3 gilt das auf der Lohnbestätigung bzw. auf der Honorarnote ausgewiesene Einkommen abzüglich der abgeführten Steuern und Sozialversicherungsbeiträge.
 (5) Bei der Anwendung des Abs. 3 ist der tägliche Anrechnungsbetrag in der Weise zu ermitteln, daß das Nettoeinkommen um den der Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG entsprechenden Betrag zu vermindern und 50 vH des verbleibenden Betrages durch die Zahl der Tage im Kalendermonat zu teilen ist.
+(6) Für Ansprüche auf Grund von Geburten vom 1. Juli 2000 bis 31. Dezember 2001 gilt ab 1. Jänner 2002, dass abweichend von Abs. 2 bis 5 vom Anspruch auf Karenzgeld ausgeschlossen ist, wer ein Einkommen gemäß § 8 des Kinderbetreuungsgeldgesetzes (KBGG), BGBl. I Nr. 103/2001, erzielt, das den Grenzbetrag gemäß § 2 Abs. 1 Z 3 KBGG übersteigt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12115816","since":"1998-01-01","amended_by":"BGBl. I Nr. 148/1998"} -->
@@ -103,10 +104,10 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermona
 (7) Zeiten, die gemäß § 3 anwartschaftsbegründend wirken, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12117732","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 5","id":"NOR40022390","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Anspruch des Vaters**
-§ 5. (1) Anspruch auf Karenzgeld hat ein Mann, dessen Kind (Adoptivkind, Pflegekind), abgesehen von einer allfälligen Pflege in einer Krankenanstalt, mit ihm im gemeinsamen Haushalt lebt und von ihm überwiegend selbst betreut wird, wenn er
+§ 5. (1) Anspruch auf Karenzgeld hat ein Mann, dessen Kind (Adoptivkind, Pflegekind), abgesehen von einer allfälligen Pflege in einer Krankenanstalt, mit ihm im gemeinsamen Haushalt lebt und von ihm selbst betreut wird, wenn er
 - 1. die Anwartschaft (§ 3) erfüllt und
   - a) sich aus Anlaß der Elternschaft in einem Karenzurlaub befindet oder
   - b) als Mutter auf Grund eines Dienst-, freien Dienst-, Ausbildungs- oder Lehrverhältnisses einen Anspruch auf Wochengeld erworben hätte oder
@@ -114,7 +115,7 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermona
 - 2. Leistungen nach dem AlVG oder Karenzgeld bezieht oder
 - 3. binnen zwölf Wochen nach dem Ende des Bezuges von Leistungen nach dem AlVG oder Karenzgeld oder der Krankenversicherung nach diesem Bundesgesetz als Mutter einen Anspruch auf Wochengeld erworben hätte oder
 - 4. während des Bezuges von Leistungen nach dem AlVG oder Karenzgeld oder binnen zwölf Wochen nach dem Ende des Bezuges von Leistungen nach dem AlVG oder Karenzgeld oder der Krankenversicherung nach diesem Bundesgesetz ein Kind an Kindes Statt angenommen oder in Pflege genommen hat.
-(2) In allen Fällen ist weiters Voraussetzung, daß die Mutter (§ 2 Abs. 1), wenn auch sie Anspruch auf Karenz(urlaubs)geld nach bundes- oder landesgesetzlichen Vorschriften oder auf Teilzeitbeihilfe nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach dem Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, hat, auf die vorrangige (alleinige) Inanspruchnahme zur Gänze oder für einen bestimmten Zeitraum verzichtet hat und daß keine Ausschließungsgründe gemäß § 2 Abs. 2 vorliegen.
+(2) In allen Fällen ist weiters Voraussetzung, daß die Mutter (§ 2 Abs. 1), wenn auch sie Anspruch auf Karenz(urlaubs)geld nach bundes- oder landesgesetzlichen Vorschriften oder auf Teilzeitbeihilfe nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, oder nach dem Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, hat, auf die vorrangige (alleinige) Inanspruchnahme zur Gänze oder für einen bestimmten Zeitraum verzichtet hat und daß keine Ausschließungsgründe gemäß § 2 Abs. 2 bis 6 vorliegen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12117733","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
@@ -123,14 +124,12 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermona
 § 6. Ein Wechsel in der Anspruchsberechtigung kann jeweils nur unter Berücksichtigung der Mindestdauer jeder einzelnen Inanspruchnahme gemäß § 11 Abs. 5 erfolgen, es sei denn, daß der im Bezug stehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert ist, das Kind zu betreuen. Bei Wechsel der Betreuung kann das Karenzgeld längstens 31 Tage von beiden Elternteilen gleichzeitig bezogen werden, wenn beide Elternteile das Kind betreuen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12113730","since":"1997-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40022391","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
-**Höhe des Karenzgeldes**
-§ 7. (1) Das Karenzgeld beträgt, soweit im folgenden nicht anderes bestimmt ist, 185,50 S täglich.
-(2) Mit Wirkung ab 1. Jänner eines jeden Jahres ist das Karenzgeld mit dem Anpassungsfaktor des jeweiligen Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
+§ 7. Das Karenzgeld beträgt, soweit im Folgenden nicht anderes bestimmt ist, 14,53 Euro täglich.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40013515","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 8","id":"NOR40022392","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Zuschläge**
 § 8. (1) Zum Karenzgeld gebühren Zuschläge für die in den Abs. 2 und 3 angeführten Personen, ausgenommen für das neugeborene Kind, sofern der anspruchsberechtigte Elternteil zum Unterhalt dieser Personen wesentlich beiträgt und diesen Personen nicht zugemutet werden kann, den Aufwand für ihren Lebensunterhalt aus eigenen Kräften, insbesondere durch eigene Arbeit, zu bestreiten. Bei Mehrlingsgeburten gebührt für das zweite und jedes weitere Kind je ein Zuschlag.
@@ -138,12 +137,11 @@ der (das) die Geringfügigkeitsgrenze des § 5 Abs. 2 ASVG für den Kalendermona
 (3) Zuschläge gebühren überdies für Ehegatten (Lebensgefährten), die kein Einkommen erzielen, das die Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG für den Kalendermonat übersteigt, wenn Zuschläge für Kinder, Enkel, Stiefkinder, Wahl- oder Pflegekinder gebühren und diese minderjährig sind oder für sie eine Familienbeihilfe wegen Behinderung gebührt.
 (4) Zuschläge gebühren nur für Angehörige, deren Hauptwohnsitz (§ 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung des Hauptwohnsitzgesetzes, BGBl. Nr. 505/1994) in Österreich liegt, soweit nicht zwischenstaatliche Abkommen oder internationale Verträge anderes bestimmen.
 (5) Für eine Person ist ein Zuschlag nur einmal zu gewähren. Beziehen beide Elternteile Karenzgeld und tragen beide zum Unterhalt dieser Person wesentlich bei, so gebührt der Zuschlag jenem Elternteil, der die Familienbeihilfe bezieht.
-(6) Der Zuschlag beträgt täglich ein Dreißigstel des Kinderzuschusses gemäß § 262 Abs. 2 ASVG, kaufmännisch gerundet auf volle zehn Groschen.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 142/2000).
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 142/2000).
+(6) Der Zuschlag beträgt täglich ein Dreißigstel des Kinderzuschusses gemäß § 262 Abs. 2 ASVG, kaufmännisch gerundet auf einen Cent.
+(Anm.: Abs. 7 und 8 aufgehoben durch BGBl. I Nr. 142/2000).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12113732","since":"1997-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40022393","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Ruhen des Karenzgeldes**
 § 9. (1) Der Anspruch auf Karenzgeld ruht während
@@ -153,7 +151,8 @@ ASVG;
 - 3. der Verbüßung einer Freiheitsstrafe sowie während einer anderweitigen auf behördlicher Anordnung beruhenden Anhaltung;
 - 4. des Bezuges von Entgelt gemäß § 5 des Entgeltfortzahlungsgesetzes (EFZG), BGBl. Nr. 399/1974, § 9 Abs. 1 des Angestelltengesetzes (AngG), BGBl. Nr. 292/1929, § 9 Abs. 1 des Gutsangestelltengesetzes (GAngG), BGBl. Nr. 538/1923, § 12 Abs. 1 dritter Satz des Schauspielergesetzes (SchSpG), BGBl. Nr. 441/1922, § 25 Abs. 13 des Heimarbeitsgesetzes 1960 (HeimArbG), BGBl. Nr. 105/1961, oder § 24 des Landarbeitsgesetzes 1984 (LAG), BGBl. Nr. 287;
 - 5. des Bezuges von Übergangsgeld aus der gesetzlichen Pensions- oder Unfallversicherung;
-- 6. eines Auslandsaufenthaltes, soweit er drei Monate übersteigt.
+- 6. eines Auslandsaufenthaltes, soweit er drei Monate übersteigt;
+- 7. des Bezuges von Kinderbetreuungsgeld.
 (2) Abs. 1 Z 6 findet keine Anwendung
 - 1. auf österreichische Staatsbürger(innen), die im Ausland beschäftigt und nach dem AlVG arbeitslosenversichert waren, sofern sie sich während des Karenzgeldbezuges im Ausland aufhalten;
 - 2. soweit die Gebietskrankenkasse auf Antrag des Leistungsbeziehers das Ruhen aus berücksichtigungswürdigen Gründen, wie insbesondere aus gesundheitlichen, familiären oder partnerschaftlichen Gründen, nachsieht.
@@ -174,7 +173,7 @@ ASVG;
 (4) Wird der Antrag erst später gestellt, so gebührt das Karenzgeld rückwirkend bis zum Höchstausmaß von drei Monaten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40013516","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40022395","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Dauer des Anspruches**
 § 11. (1) Das Karenzgeld wird, soweit im folgenden nicht anderes bestimmt ist, im Höchstausmaß von 549 Tagen gewährt.
@@ -182,32 +181,33 @@ ASVG;
 - 1. der zweite Elternteil mindestens drei Monate lang Karenzgeld in Anspruch nimmt oder genommen hat, um die Dauer dieses Bezuges;
 - 2. der zweite Elternteil durch Unterbringung in Anstaltspflege, schwere Erkrankung oder Tod verhindert ist, das Kind zu betreuen;
 - 3. der zweite Elternteil auf Grund einer schweren körperlichen, geistigen, psychischen oder Sinnesbehinderung außerstande ist, das Kind ohne fremde Hilfe zu betreuen.
-(3) Vom Höchstausmaß nach den Abs. 1 und 2 sind die Tage vom Tag der Geburt des Kindes bis zum Tag vor Beginn des Anspruches gemäß § 10 Abs. 1 Z 1 bis 3 oder Abs. 2 Z 1 bis 3 und Abs. 4 abzuziehen. Wird ein Kind im zweiten Lebensjahr an Kindes Statt angenommen oder in Pflege genommen, sind 365 Tage abzuziehen. Dadurch ergibt sich die höchstmögliche Bezugsdauer für einen bestimmten Elternteil und für beide Elternteile (Karenzgeldkonto).
-(4) Von der höchstmöglichen Bezugsdauer gemäß Abs. 3 können bis zu 183 Tage für den Verbrauch nach Vollendung des 18. Lebensmonates des Kindes aufgespart und unter der Voraussetzung eines Karenzurlaubes oder eines Anspruches auf Leistungen nach dem AlVG im Zeitraum bis zum Ablauf des siebenten Lebensjahres des Kindes und darüber hinaus bis drei Monate nach Schuleintritt des Kindes in Anspruch genommen werden. Bezieht ein Elternteil zumindest zeitweise Karenzgeld bei Teilzeitbeschäftigung oder wird ein Kind nach Ablauf des achtzehnten Lebensmonates, jedoch vor Vollendung des zweiten Lebensjahres an Kindes Statt angenommen oder in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen, so gilt dies für den Verbrauch nach Vollendung des zweiten Lebensjahres des Kindes. Wird ein Kind nach Ablauf des zweiten Lebensjahres, jedoch vor Ablauf des siebenten Lebensjahres des Kindes an Kindes Statt angenommen oder in der Absicht, es an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen, endet der Anspruch auf Karenzgeld sechs Monate nach der Adoption oder Übernahme in unentgeltliche Pflege.
+(3) Das Höchstausmaß nach den Abs. 1 und 2 erhöht sich für Ansprüche auf Grund von Geburten ab 1. Juli 2000 um 365 Tage. Vom Höchstausmaß sind die Tage vom Tag der Geburt des Kindes bis zum Tag vor Beginn des Anspruches gemäß § 10 Abs. 1 Z 1 bis 3 oder Abs. 2 Z 1 bis 3 und Abs. 4 abzuziehen. Wird ein vor dem 1. Juli 2000 geborenes Kind im zweiten Lebensjahr an Kindes Statt angenommen oder in Pflege genommen, sind 365 Tage abzuziehen; wird ein ab dem 1. Juli 2000 geborenes Kind im dritten Lebensjahr an Kindes Statt angenommen oder in Pflege genommen, sind 730 Tage abzuziehen. Dadurch ergibt sich die höchstmögliche Bezugsdauer für einen bestimmten Elternteil und für beide Elternteile (Karenzgeldkonto).
+(4) Von der höchstmöglichen Bezugsdauer gemäß Abs. 3 können bis zu 183 Tage für den Verbrauch nach Vollendung des dritten Lebensjahres des Kindes aufgespart und im Zeitraum bis zum Ablauf des siebenten Lebensjahres des Kindes und darüber hinaus bis drei Monate nach Schuleintritt des Kindes in Anspruch genommen werden. Wird ein vor dem 1. Juli 2000 geborenes Kind nach Ablauf des zweiten Lebensjahres, ein ab dem 1. Juli 2000 geborenes Kind nach Ablauf des dritten Lebensjahres, jedenfalls jedoch vor Ablauf des siebenten Lebensjahres des Kindes an Kindes Statt angenommen oder in Pflege genommen, endet der Anspruch auf Karenzgeld sechs Monate nach der Adoption oder Übernahme in Pflege.
 (5) Das Karenzgeld kann jeweils nur in Blöcken von mindestens drei Monaten, nach Vollendung des 18. Lebensmonates des Kindes von mindestens einem Monat, beansprucht werden. Die Anspruchsberechtigung für die Dauer der Verhinderung des anderen Elternteils gemäß § 6 und der Verbrauch eines kürzeren Restanspruches werden dadurch nicht berührt.
-(6) Für jeden Tag des vollen Karenzgeldbezuges durch einen Elternteil ist vom Karenzgeldkonto (Abs. 3) ein voller Tag, für jeden Tag des Karenzgeldbezuges bei Teilzeitbeschäftigung durch einen Elternteil ein halber Tag abzubuchen. Bei gleichzeitiger Inanspruchnahme des Karenzgeldes ist jeweils für jeden Elternteil der entsprechende Anteil an Tagen abzubuchen. Für jeden Tag des Ruhens des Karenzgeldes gemäß § 9 ist bei vollem Karenzgeldbezug ein voller und bei Karenzgeldbezug bei Teilzeitbeschäftigung ein halber Tag abzubuchen; dies gilt jedoch nicht, wenn ein Elternteil wegen der Verhinderung des anderen Elternteils Karenzgeld bezieht.
+(6) Für jeden Tag des vollen Karenzgeldbezuges durch einen Elternteil ist vom Karenzgeldkonto (Abs. 3) ein voller Tag, für jeden Tag des Karenzgeldbezuges bei Teilzeitbeschäftigung durch einen Elternteil ein halber Tag abzubuchen. Bei gleichzeitiger Inanspruchnahme des Karenzgeldes ist jeweils für jeden Elternteil der entsprechende Anteil an Tagen abzubuchen. Für jeden Tag des Ruhens des Karenzgeldes gemäß § 9 ist bei vollem Karenzgeldbezug ein voller und bei Karenzgeldbezug bei Teilzeitbeschäftigung ein halber Tag abzubuchen; dies gilt jedoch nicht, wenn ein Elternteil wegen der Verhinderung des anderen Elternteils Karenzgeld bezieht. Bei Ruhen des Karenzgeldes wegen des Bezuges von Kinderbetreuungsgeld gemäß § 9 Abs. 1 Z 7 sind keine weiteren Tage vom Karenzgeldkonto abzubuchen, wenn eine Abbuchung bereits wegen des Bezuges von Karenzgeld durch den anderen Elternteil oder des Ruhens des Bezuges des anderen Elternteils erfolgt oder nicht mehr als 183 Tage vorhanden sind.
 (7) Bei einem neuen Anspruch auf Karenzgeld für ein weiteres Kind erhöht sich die höchstmögliche Bezugsdauer für einen Elternteil gemäß Abs. 3 um Restansprüche auf Karenzgeld für ältere Kinder im Ausmaß von jeweils höchstens 183 Tagen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12117738","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 12","id":"NOR40022396","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Karenzgeld bei Teilzeitbeschäftigung**
 § 12. (1) Für den Anspruch auf Karenzgeld bei Teilzeitbeschäftigung muß der betreffende Elternteil, wenn er nicht bereits Karenzgeld aus Anlaß der Geburt des Kindes, wegen der die Teilzeitbeschäftigung aufgenommen wird, bezogen hat, die Voraussetzungen gemäß § 2 oder § 5 erfüllen. Der Bezug von Karenzgeld bei Teilzeitbeschäftigung ist ausgeschlossen, wenn ein Elternteil, außer bei Wechsel der Betreuung für längstens 31 Tage, Karenzgeld, Karenzurlaubsgeld nach dem KUG oder eine entsprechende Leistung nach gleichartigen österreichischen Rechtsvorschriften in voller Höhe bezieht.
-(2) Als Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen gelten eine Teilzeitbeschäftigung gemäß den §§ 15g und 15h MSchG oder den §§ 8 und 8a EKUG oder gleichartigen österreichischen Rechtsvorschriften sowie eine Teilzeitbeschäftigung (mehrere Teilzeitbeschäftigungen), deren Arbeitszeit insgesamt drei Fünftel der für die Beschäftigung maßgeblichen gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit nicht übersteigt, wenn das Entgelt aus der Teilzeitbeschäftigung (den Teilzeitbeschäftigungen) die Geringfügigkeitsgrenzen (§ 5 Abs. 2 ASVG) übersteigt. § 2 Abs. 2 Z 1 ist auf diese Teilzeitbeschäftigungen nicht anzuwenden.
+(2) Als Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen gelten eine Teilzeitbeschäftigung gemäß den §§ 15g und 15h MSchG oder den §§ 8 und 8a EKUG oder gleichartigen österreichischen Rechtsvorschriften sowie eine Teilzeitbeschäftigung (mehrere Teilzeitbeschäftigungen), deren Arbeitszeit insgesamt drei Fünftel der für die Beschäftigung maßgeblichen gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit nicht übersteigt, wenn das Entgelt aus der Teilzeitbeschäftigung (den Teilzeitbeschäftigungen) die Geringfügigkeitsgrenzen (§ 5 Abs. 2 ASVG) übersteigt. § 2 Abs. 2 Z 1 und Abs. 6 ist auf diese Teilzeitbeschäftigungen nicht anzuwenden.
 (3) Bei Karenzgeldbezug bei Teilzeitbeschäftigung gebühren, gegebenenfalls für jeden Elternteil, 50 vH des Karenzgeldes gemäß § 7.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12117739","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 14","id":"NOR40022397","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Abschnitt 3**
 **Teilzeitbeihilfe für unselbständig erwerbstätige Mütter**
 § 14. (1) Anspruch auf Teilzeitbeihilfe hat eine Frau, die mangels Erfüllung der Anwartschaft keinen Anspruch auf Karenzgeld hat, wenn infolge der Entbindung auf Grund eines Dienst-, freien Dienst-, Ausbildungs- oder Lehrverhältnisses ein Anspruch auf Wochengeld entstanden ist oder wegen Weiterzahlung der für Frauen im Ausbildungsdienst nach dem Heeresgebührengesetz 1992 (HGG 1992), BGBl. Nr. 422, vorgesehenen Bezüge kein solcher Anspruch entstanden ist.
 (2) Die Teilzeitbeihilfe gebührt in der halben Höhe des Karenzgeldes gemäß § 7. Die §§ 2 Abs. 2 Z 3, 6, 10 Abs. 1 und 4 sowie 11 gelten mit der Maßgabe, daß an die Stelle des Karenzgeldes die Teilzeitbeihilfe und an die Stelle des vollen Karenzgeldbezuges der Teilzeitbeihilfebezug tritt.
-(3) Die Teilzeitbeihilfe ruht während des Aufenthaltes im Ausland unter den gemäß § 9 für das Karenzgeld geltenden Voraussetzungen.
+(3) Die Teilzeitbeihilfe ruht unter den gemäß § 9 für das Karenzgeld geltenden Voraussetzungen.
 (4) Bei der Beurteilung des Anspruches des Vaters auf Karenzgeld gemäß § 5 steht die Teilzeitbeihilfe dem Anspruch der Mutter auf Karenzgeld gleich.
+(5) Für Ansprüche auf Grund von Geburten vom 1. Juli 2000 bis 31. Dezember 2001 gilt ab 1. Jänner 2002, dass abweichend von Abs. 2 die Teilzeitbeihilfe auf Antrag in der Höhe des Karenzgeldes gebührt, wenn kein Einkommen gemäß § 8 KBGG erzielt wird, das den Grenzbetrag gemäß § 2 Abs. 1 Z 3 KBGG übersteigt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12112656","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 15","id":"NOR40022398","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Abschnitt 4**
 **Zuschuß zum Karenzgeld oder zur Teilzeitbeihilfe**
@@ -217,6 +217,7 @@ ASVG;
 - 2. verheiratete Mütter oder verheiratete Väter nach Maßgabe des § 17,
 - 3. nicht alleinstehende Mütter oder Väter nach Maßgabe des § 18 und 4. Frauen oder Männer, die allein oder mit ihrem Ehegatten ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt angenommen oder in Pflege genommen haben, nach Maßgabe des § 17 Abs. 3.
 (2) Voraussetzung für die Gewährung des Zuschusses ist, daß Karenzgeld oder Teilzeitbeihilfe für unselbständig erwerbstätige Mütter nach diesem Bundesgesetz oder Teilzeitbeihilfe nach dem BSVG oder nach dem GSVG zuerkannt worden ist.
+(3) Für Ansprüche auf Grund von Geburten vom 1. Juli 2000 bis 31. Dezember 2001 gilt ab 1. Jänner 2002, dass vom Anspruch auf Zuschuss ausgeschlossen ist, wer ein Einkommen gemäß § 8 KBGG erzielt, das den Grenzbetrag gemäß § 9 Abs. 3 KBGG übersteigt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12117740","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
@@ -227,12 +228,13 @@ ASVG;
 (3) Alleinstehende Elternteile, die die Voraussetzungen gemäß Abs. 2 nicht erfüllen, haben dann Anspruch auf Zuschuß zum Karenzgeld oder zur Teilzeitbeihilfe, wenn sie sich selbst zur Rückzahlung des Zuschusses verpflichten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12113740","since":"1997-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40022399","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Ehegatten**
-§ 17. (1) Verheiratete Mütter bzw. Väter erhalten einen Zuschuß, sofern ihr Ehegatte kein oder nur ein Einkommen bis 5 621 S im Monat (Freigrenze) erzielt. Die Freigrenze ist für jede weitere Person, für deren Unterhalt der Ehepartner auf Grund einer rechtlichen oder sittlichen Pflicht tatsächlich wesentlich beiträgt, um 2 832 S zu erhöhen.
+§ 17. (1) Verheiratete Mütter bzw. Väter erhalten einen Zuschuß, sofern ihr Ehegatte kein oder nur ein Einkommen bis 427 Euro im Monat (Freigrenze) erzielt. Die Freigrenze ist für jede weitere Person, für deren Unterhalt der Ehepartner auf Grund einer rechtlichen oder sittlichen Pflicht tatsächlich wesentlich beiträgt, um 215 Euro zu erhöhen.
 (2) Übersteigt das Einkommen des Ehegatten die Freigrenze, so ist der Unterschiedsbetrag auf den Zuschuß anzurechnen.
 (3) Die Abs. 1 und 2 sind auch im Falle des § 15 Abs. 1 Z 4 anzuwenden.
+(4) Für Ansprüche auf Grund von Geburten vom 1. Juli 2000 bis 31. Dezember 2001 gilt ab 1. Jänner 2002, dass an die Stelle des Einkommens gemäß § 40 das Einkommen gemäß § 8 KBGG und an die Stelle der Freigrenzen gemäß Abs. 1 die Freigrenzen gemäß § 12 Abs. 1 KBGG treten.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12113741","since":"1997-07-01"} -->
@@ -247,10 +249,10 @@ ASVG;
 § 19. Der Zuschuß gebührt, solange die im § 15 Abs. 2 genannten Leistungen gewährt werden. Stehen diese Leistungen nur für einzelne Tage eines Monates zu, gebührt der Zuschuß nur anteilig. Der Zuschuß gebührt jedoch ungekürzt, sofern der Anspruch auf diese Leistungen wegen Kranken- oder Wochengeldbezug ruht.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12113743","since":"1997-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR40022400","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Höhe**
-§ 20. Der Zuschuß beträgt 82,20 S täglich, soweit im folgenden nicht anderes bestimmt ist.
+§ 20. Der Zuschuß beträgt 6,06 Euro täglich, soweit im folgenden nicht anderes bestimmt ist.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12117741","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
@@ -259,16 +261,16 @@ ASVG;
 § 21. Der Zuschuß bei Anspruch auf Karenzgeld bei Teilzeitbeschäftigung beträgt 50 vH des Zuschusses gemäß § 20.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12113745","since":"1997-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40022401","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Teilzeitbeihilfe für unselbständig erwerbstätige Mütter**
-§ 22. Der Zuschuß bei Anspruch auf Teilzeitbeihilfe gemäß § 14 beträgt 41,10 S täglich.
+§ 22. Der Zuschuß bei Anspruch auf Teilzeitbeihilfe gemäß § 14 beträgt bei Anspruch auf Teilzeitbeihilfe in Höhe des Karenzgeldes 100 vH des Zuschusses gemäß § 20 und bei Anspruch auf Teilzeitbeihilfe in halber Höhe des Karenzgeldes 50 vH des Zuschusses gemäß § 20.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12112657","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 23","id":"NOR40022402","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Teilzeitbeihilfe für selbständig erwerbstätige Mütter**
-§ 23. Der Zuschuß bei Anspruch auf Teilzeitbeihilfe gemäß § 99 BSVG oder § 102b GSVG beträgt 41,10 S täglich.
+§ 23. Der Zuschuß bei Anspruch auf Teilzeitbeihilfe gemäß § 99 BSVG oder § 102b GSVG beträgt bei Anspruch auf Teilzeitbeihilfe in Höhe des Karenzgeldes 100 vH des Zuschusses gemäß § 20 und bei Anspruch auf Teilzeitbeihilfe in halber Höhe des Karenzgeldes 50 vH des Zuschusses gemäß § 20.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12113747","since":"1997-07-01"} -->
@@ -277,11 +279,11 @@ ASVG;
 § 24. Im Falle des Antrags auf Gewährung eines Zuschusses gemäß den §§ 17 und 18 haben beide Elternteile eine Erklärung zu unterfertigen, mit der sie sich zur Leistung der Abgabe gemäß § 27 verpflichten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12115818","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"§ 25","id":"NOR40022403","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Anpassung**
-§ 25. (1) Die Beträge gemäß den §§ 17, 20, 22 und 23 sind mit Wirkung ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des jeweiligen Kalenderjahres (§ 108f ASVG) zu vervielfachen. Die vervielfachten Beträge sind auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
-(2) Der im § 2 Abs. 2 Z 2 lit. a genannte Betrag ist mit Wirkung ab 1. Jänner eines jeden Jahres mit der Aufwertungszahl (§ 108a ASVG) des jeweiligen Kalenderjahres zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Schilling zu runden, wobei Beträge unter fünf Schilling zu vernachlässigen sind.
+§ 25. (1) Soweit die gemäß § 12 Abs. 3 und gemäß § 14 Abs. 2 gebührende Hälfte des Karenzgeldes gemäß § 7 Bruchteile eines Cents enthält, sind diese kaufmännisch auf einen Cent zu runden.
+(2) Der im § 2 Abs. 2 Z 2 lit. a genannte Betrag ist mit Wirkung ab 1. Jänner des Jahres 2003 und jedes darauffolgenden Jahres mit der Aufwertungszahl (§ 108a ASVG) des jeweiligen Kalenderjahres zu vervielfachen und kaufmännisch auf einen vollen Eurobetrag zu runden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12115819","since":"1998-01-01","amended_by":"BGBl. I Nr. 148/1998"} -->
@@ -420,15 +422,10 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (4) Erhalten erkrankte oder in Anstaltspflege befindliche Bezieher von Karenzgeld oder Teilzeitbeihilfe in den ersten drei Tagen auf Grund der für die Krankenversicherung maßgebenden Bestimmungen kein Krankengeld, so gebührt ihnen für diese Zeit Karenzgeld bzw. Teilzeitbeihilfe.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12115477","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"§ 45","id":"NOR40022406","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Höhe des Krankenversicherungsbeitrages**
-§ 45. (1) Die Höhe des Krankenversicherungsbeitrages ist nach den §§ 51 Abs. 1 Z 1 lit. e und 51b Abs. 1 erster Satz ASVG zu ermitteln.
-(2) Beitragsgrundlage ist der doppelte Betrag des bezogenen Karenzgeldes oder der bezogenen Teilzeitbeihilfe, im Falle des § 43 Abs. 2 des zuletzt bezogenen Karenzgeldes oder der zuletzt bezogenen Teilzeitbeihilfe.
-(3) Zur Abgeltung des Aufwandes der Träger der Krankenversicherung auf Grund des § 122 Abs. 2 Z 4 des Allgemeinen Sozialversicherungsgesetzes erhält der jeweils zuständige Träger der Krankenversicherung für jeweils ein Kalenderjahr bis spätestens Ende Februar des darauffolgenden Jahres einen Betrag, der unter Heranziehung folgender Kriterien zu berechnen ist:
-- 1. Zahl der Tage gemäß § 122 Abs. 2 Z 4 ASVG auf Grundlage der Bescheide nach § 2 Abs. 3,
-- 2. tägliche Beitragsgrundlage gemäß § 44 Abs. 6 lit. b ASVG und
-- 3. davon der Beitrag gemäß § 51 Abs. 1 Z 1 lit. e ASVG.
+§ 45. Die Höhe des Krankenversicherungsbeitrages richtet sich nach § 39j Abs. 3 bis 6 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12113769","since":"1997-07-01"} -->
@@ -463,23 +460,16 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 § 49. Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse den nachgewiesenen, für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes im Falle von Gesetzesänderungen unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit erforderlichen einmaligen Aufwand zu ersetzen. Die Höhe des zustehenden Ersatzes der einmaligen Aufwendungen und die Fälligkeit ist jeweils vom Bundesminister für soziale Sicherheit und Generationen auf der Grundlage der von der Niederösterreichischen Gebietskrankenkasse vorzulegenden Nachweise zu ermitteln und durch Verordnung festzusetzen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12115539","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 50","id":"NOR40022408","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
-**Abschnitt 11**
-**Finanzierung**
-**Deckung des Aufwandes**
-§ 50. (1) Der Bund hat dem Hauptverband der österreichischen Sozialversicherungsträger aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994) die nach den Rechnungsvorschriften für die Sozialversicherungsträger nachgewiesenen Aufwendungen der Gebietskrankenkassen für die Leistungen, die Beiträge zur Krankenversicherung, die Verfahrenskosten, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe der festgesetzten Pauschalbeträge ersetzt werden. Der Bundesminister für Arbeit, Gesundheit und Soziales hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Die Pauschalbeträge sind neu festzusetzen, wenn die anteiligen Verwaltungsaufwendungen, insbesondere auf Grund von Gesetzesänderungen, um mehr als 5 vH zu- oder abnehmen. Mit Wirkung ab 1. Jänner jeden Jahres sind die Pauschalbeträge mit der Aufwertungszahl des jeweiligen Kalenderjahres (§ 108a ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
-(2) Der Bund hat dem Hauptverband der österreichischen Sozialversicherungsträger aus der Gebarung Arbeitsmarktpolitik den nachgewiesenen, für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes, auch im Falle von Gesetzesänderungen, unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit erforderlichen einmaligen Aufwand zu ersetzen. Die Höhe des zustehenden Ersatzes der einmaligen Aufwendungen und die Fälligkeit ist jeweils vom Bundesminister für Arbeit, Gesundheit und Soziales auf der Grundlage der vom Hauptverband der österreichischen Sozialversicherungsträger vorzulegenden Nachweise zu ermitteln und durch Verordnung festzusetzen.
-(3) Der Bund hat der Gebarung Arbeitsmarktpolitik für jede Frau im Ausbildungsdienst zur Abgeltung der Aufwendungen, die im Hinblick auf § 3 Abs. 4 Z 7 an Ansprüchen nach diesem Bundesgesetz entstehen, monatlich einen Betrag von 5 vH des Monatsgeldes, der Dienstgradzulage, der Prämie im Grundwehrdienst, der Monatsprämie, der Vergütung nach § 6 Abs. 4 HGG 1992 und der Anerkennungsprämie, die für Frauen im Ausbildungsdienst vorgesehen sind, zu leisten.
+**Deckung des laufenden Aufwandes**
+§ 50. Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse die nach den Rechnungsvorschriften für die Sozialversicherungsträger nachgewiesenen Aufwendungen der Gebietskrankenkassen für die Leistungen, die Beiträge zur Krankenversicherung, die Verfahrenskosten, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und in der Höhe der festgesetzten Pauschalbeträge ersetzt werden. Der Bundesminister für soziale Sicherheit und Generationen hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Bis zur Festsetzung neuer Pauschalbeträge gelten weiterhin die durch die KGG-Pauschalbeträgeverordnung, BGBl. II Nr. 197/1997, und die KGG-Pauschalbetragsverordnung-WEB, BGBl. II Nr. 45/1998, festgesetzten Pauschalbeträge. Die Pauschalbeträge sind neu festzusetzen, wenn die anteiligen Verwaltungsaufwendungen, insbesondere auf Grund von Gesetzesänderungen, um mehr als 5 vH zu- oder abnehmen. Mit Wirkung ab 1. Jänner jeden Jahres sind die Pauschalbeträge mit der Aufwertungszahl des jeweiligen Kalenderjahres (§ 108a ASVG) zu vervielfachen. Die vervielfachten Beträge sind kaufmännisch auf einen Cent zu runden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12113774","since":"1997-07-01"} -->
+<!-- {"label":"§ 51","id":"NOR40022409","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
-**Aufrechnung gegen Arbeitslosenversicherungsbeiträge**
-§ 51. (1) Die Gebietskrankenkassen erhalten zur Deckung ihrer Aufwendungen auf Grund der Vollziehung dieses Bundesgesetzes vorschußweise Mittel, die im Rahmen der Anzahlungen zum 20. des jeweiligen Kalendermonates von den eingehobenen Beiträgen zur Arbeitslosenversicherung abzuziehen sind.
-- 1. Die Summe der seit der letzten Aufrechnung ausbezahlten Leistungen nach diesem Bundesgesetz ist als Akonto für den nächsten Auszahlungszeitraum einzubehalten.
-- 2. Im Rahmen der auf die Akontozahlung gemäß Z 1 folgenden Anzahlung zum 20. eines Kalendermonats ist der Ausgleich zwischen der Akontozahlung und den tatsächlich ausbezahlten Leistungen herzustellen. Weiters sind zu diesem Zeitpunkt die auf die tatsächlich ausbezahlten Leistungen entfallenden Krankenversicherungsbeiträge sowie der Ersatz der zuletzt angefallenen Verwaltungs- und Verfahrenskosten einzubehalten.
-(2) Die Endabrechnung ist mit dem Hauptverband der österreichischen Sozialversicherungsträger vorzunehmen.
+**Vorauszahlung des Leistungsaufwandes**
+§ 51. Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse die Aufwendungen der Gebietskrankenkassen für die Leistungen und die Beiträge zur Krankenversicherung monatlich auf der Grundlage der entsprechenden Aufwendungen im vorletzten Monat zu bevorschussen. Die Endabrechnung ist jährlich im Nachhinein vorzunehmen.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12113775","since":"1997-07-01"} -->
@@ -489,7 +479,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (2) Die Abgabe für Zuschüsse zum Karenzgeld oder zur Teilzeitbeihilfe nach diesem Bundesgesetz fließt im Verhältnis der Tragung der Aufwendungen dem Ausgleichsfonds für Familienbeihilfen und der Gebarung Arbeitsmarktpolitik gemäß § 1 Abs. 1 Z 5 AMPFG zu.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12113776","since":"1997-07-01"} -->
+<!-- {"label":"§ 53","id":"NOR40022410","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Abschnitt 12**
 **Schlußbestimmungen**
@@ -498,6 +488,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (2) Barauslagen, die der ersuchten Stelle aus der Hilfeleistung erwachsen, mit Ausnahme von Portokosten, sind von der ersuchenden Stelle zu erstatten.
 (3) Die Krankenversicherungsträger und der Hauptverband der österreichischen Sozialversicherungsträger sind berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das zentrale Gewerberegister und in das automationsunterstützt geführte Firmenbuch zu nehmen, soweit dies zur Erfüllung der Aufgaben nach diesem Bundesgesetz notwendig ist. Die Berechtigung zur Einsicht in das Grundbuch umfaßt auch die Einsichtnahme in das Personenverzeichnis. Die Berechtigung zur Einsicht in das Firmenbuch umfaßt auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen.
 (4) Die Abgabenbehörden haben für Personen, deren Einkommen bzw. Umsatz zur Feststellung des Anspruches auf Leistungen nach diesem Bundesgesetz heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten über Anfrage den Krankenversicherungsträgern bekanntzugeben, wenn die obgenannten Personen ihrer Mitwirkungspflicht im Verfahren nicht oder nicht ausreichend nachgekommen sind oder begründete Zweifel an der Richtigkeit der Angaben bestehen. Die abgabenrechtliche Geheimhaltungspflicht des § 48a BAO ist zu beachten.
+(5) Die Finanzämter haben den Gebietskrankenkassen und den für die Gewährung des Zuschusses zur Teilzeitbeihilfe nach dem BSVG oder nach dem GSVG zuständigen Trägern der Krankenversicherung die Daten, die für diese Träger der Krankenversicherung zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12113777","since":"1997-07-01"} -->
