@@ -319,7 +319,7 @@ Bei Inanspruchnahme eines Karenzurlaubes (§ 105 LAG) ist der Austritt späteste
 § 41. Insoweit dieses Gesetz nichts anderes bestimmt, finden die Vorschriften des allgemeinen bürgerlichen Rechtes über den Dienstvertrag auf die in diesem Gesetze geregelten Dienstverhältnisse Anwendung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12092546","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"§ 42","id":"NOR40009762","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 42. (1) Dieses Gesetz tritt am 1. November 1923 in Kraft. An diesem Tag erlischt die Wirksamkeit des Gesetzes vom 13. Jänner 1914, R. G. Bl. Nr. 9, über den Dienstvertrag der in land- und forstwirtschaftlichen Betrieben zu Diensten höherer Art angestellten Personen (Güterbeamtengesetz).
@@ -328,11 +328,12 @@ Bei Inanspruchnahme eines Karenzurlaubes (§ 105 LAG) ist der Austritt späteste
 (4) § 13 und § 22a Abs. 1, 1a und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 335/1993 treten mit 1. Juli 1993 in Kraft.
 (5) § 7 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 459/1993 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *) in Kraft.
 (6) § 20 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit 1. August 1993 in Kraft.
+(7) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12092547","since":"1923-11-01"} -->
+<!-- {"label":"§ 43","id":"NOR40009763","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-**Vollzug.**
-§ 43. Mit dem Vollzuge dieses Gesetzes sind der Bundeskanzler und der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für soziale Verwaltung betraut.
+**Vollziehung**
+§ 43. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.
