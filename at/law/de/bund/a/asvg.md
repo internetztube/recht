@@ -7677,7 +7677,7 @@ nicht anzuwenden.
 ## § 569
 <!-- {"label":"§ 569","id":"NOR12115986","since":"1997-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
-§ 569. Die §§ 70 Abs. 4, 225 Abs. 1 Z 6 und 7, 230 Abs. 2 lit. d, 243 Abs. 1 Z 1 und 420 Abs. 5 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft.
+§ 569. Die §§ 70 Abs. 4, 225 Abs. 1 Z 6 und 7, 230 Abs. 2 lit. d, 243 Abs. 1 Z 1 und 420 Abs. 5 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft. Bei ihrer Anwendung sind die auf Grund der Ermächtigung gemäß § 2 Abs. 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre erlassenen landesgesetzlichen Regelungen den Bestimmungen des 4. Abschnittes des Bundesbezügegesetzes sowie des § 49h Abs. 3 des Bezügegesetzes, jeweils in der Fassung des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997, gleichzuhalten.
 
 ## § 570
 <!-- {"label":"§ 570","id":"NOR12113111","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
