@@ -81,6 +81,11 @@ language_status: "official"
 § 30. Das Karenzurlaubsgeld wird auf vorherigen Antrag der Mutter mit Beginn des Karenzurlaubes, im Fall einer Auflösung des Dienstverhältnisses gemäß § 26 Abs. 1 Z. 1 lit. b mit dem der Auflösung folgenden Tag, frühestens jedoch im unmittelbaren Anschluß an den Wochengeldbezug, in den Fällen des § 26 Abs. 1 Z. 2 lit. a und b im unmittelbaren Anschluß an den Wochengeldbezug, im Falle des § 26 Abs. 1 Z. 2 lit. c frühestens im Anschluß an die Anstaltspflege, im Falle des § 26 Abs. 1 Z. 3 frühestens ab dem Tag, an dem das Kind in unentgeltliche Pflege genommen wird, gewährt. Wird der Antrag erst später gestellt, so gebührt das Karenzurlaubsgeld rückwirkend bis zu einem Höchstausmaß von einem Monat.
 (BGBl. Nr. 289/1976, Art. I Z. 15)
 
+## Art. 2 § 32
+<!-- {"label":"Art. 2 § 32","id":"NOR12098198","since":"1988-01-01","amended_by":"BGBl. Nr. 615/1987"} -->
+
+§ 32. Die im § 27 angeführten Beträge sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor dieses Kalenderjahres (§ 108f ASVG) zu vervielfachen. Die vervielfachten Beträge sind auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
+
 ## Art. 2 § 38
 <!-- {"label":"Art. 2 § 38","id":"NOR12098204","since":"1977-12-22"} -->
 
@@ -100,6 +105,14 @@ language_status: "official"
 <!-- {"label":"Art. 3 § 45","id":"NOR12098213","since":"1977-12-22"} -->
 
 § 45. Streitigkeiten über die Arbeitslosenversicherungspflicht oder über Beiträge zur Arbeitslosenversicherung sind in dem für die gesetzliche Krankenversicherung geltenden Verfahren zu entscheiden. In diesem Verfahren kommt den Landesarbeitsämtern Parteistellung zu.
+
+## Art. 3 § 51
+<!-- {"label":"Art. 3 § 51","id":"NOR12098219","since":"1988-01-01","amended_by":"BGBl. Nr. 615/1987"} -->
+
+**Auszahlung der Leistungen**
+§ 51. (1) Die Mitwirkung bei der Berechnung und die Zahlbarstellung der Leistungen nach diesem Bundesgesetz (§ 6 Abs. 1) obliegen nach Maßgabe des § 6 des Bundesrechenamtsgesetzes, BGBl. Nr. 123/1978, dem Bundesrechenamt. Generelle Änderungen in der Höhe dieser Leistungen sind auf Mitteilung des Bundesministeriums für soziale Verwaltung vom Bundesrechenamt vorzunehmen, sofern sie automationsunterstützt durchführbar sind.
+(2) Die Auszahlung der Leistungen nach diesem Bundesgesetz erfolgt jeweils an einem bestimmten Tag im Monat für einen Monat bar im nachhinein über die Österreichische Postsparkasse. In besonders berücksichtigungswürdigen Fällen kann das Arbeitsamt eine Sonder(Zwischen)auszahlung veranlassen. Auf Antrag des Leistungbeziehers können die Geldleistungen an Stelle der Barzahlung auf ein Scheckkonto des Leistungsbeziehers bei der Österreichischen Postsparkasse oder auf ein Girokonto des Leistungsbeziehers bei einer anderen inländischen Bank überwiesen werden. Auszahlungen im Überweisungsverkehr sind nur zulässig, wenn sichergestellt ist, daß die Auszahlung der Leistungen ordnungsgemäß erfolgt und zweckentsprechende Vorsorge gegen mißbräuchliche Bezüge getroffen wurde.
+(3) In besonders berücksichtigungswürdigen Fällen, wie zB im Falle einer besonderen finanziellen Notlage oder einer Rückbuchung, kann das Arbeitsamt eine Barauszahlung unter Bedachtnahme auf die vorliegenden Anspruchstage vornehmen. Dies kann auch vor Zuerkennung des Anspruches erfolgen, sofern mit dieser gerechnet werden kann. Eine wiederholte Barauszahlung ist jedoch nicht vorzunehmen, wenn sie in der Absicht begehrt wird, die im Abs. 2 festgelegte monatliche Auszahlung zu umgehen.
 
 ## Art. 3 § 52
 <!-- {"label":"Art. 3 § 52","id":"NOR12098220","since":"1977-12-22"} -->
@@ -189,6 +202,19 @@ language_status: "official"
 
 § 75. Sofern die im § 74 genannten Personen Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, sind, können sie bis zum 30. Juni des Jahres, in dem die Geringfügigkeitsgrenzen erhöht werden, bei dem für die Einhebung der Beiträge in Betracht kommenden Krankenversicherungsträger den Antrag stellen, aus der Arbeitslosenversicherung ausgeschieden zu werden. Einem solchen Antrag hat der Versicherungsträger mit Wirkung von dem auf den Antrag folgenden Monatsersten stattzugeben.
 (BGBl. Nr. 289/1976, Art. I Z. 32)
+
+## Art. 7 § 76
+<!-- {"label":"Art. 7 § 76","id":"NOR12098244","since":"1988-01-01","amended_by":"BGBl. Nr. 615/1987"} -->
+
+**Verwaltungs(Vermittlungs)ausschüsse**
+§ 76. (1) Die Verwaltungs- und Vermittlungsausschüsse werden durch ein eigenes Bundesgesetz errichtet.
+(2) Ist ein „Arbeitsamt Versicherungsdienste“ eingerichtet, so hat die Anhörung jenes Vermittlungsausschusses zu erfolgen, der bei dem nach dem Wohnsitz (Aufenthaltsort), bzw. der beruflichen Tätigkeit oder bestimmten herangezogenen Merkmalen des Arbeitslosen zuständigen Arbeitsamt besteht.
+
+## Art. 7 § 76a
+<!-- {"label":"Art. 7 § 76a","id":"NOR12098245","since":"1988-01-01","amended_by":"BGBl. Nr. 615/1987"} -->
+
+**Anhörungsrecht**
+§ 76a. Die gesetzlichen Interessenvertretungen der Arbeitnehmer und Arbeitgeber sind vor Erlassung von grundsätzlichen Durchführungserlässen zu diesem Bundesgesetz anzuhören.
 
 ## Art. 7 § 77
 <!-- {"label":"Art. 7 § 77","id":"NOR12098246","since":"1977-12-22"} -->
