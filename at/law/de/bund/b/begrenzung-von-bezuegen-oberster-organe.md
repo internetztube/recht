@@ -13,10 +13,10 @@ language_status: "official"
 # Begrenzung von Bezügen oberster Organe
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12012949","since":"1989-07-22","amended_by":"BGBl. Nr. 344/1989"} -->
+<!-- {"label":"Art. 1","id":"NOR12013285","since":"1990-09-01","amended_by":"BGBl. Nr. 446/1990"} -->
 
 **Artikel I**
-Gesetzliche Regelungen, die vorsehen, daß Bezüge, einschließlich Diensteinkommen, sowie Ruhe- und Versorgungsbezüge, an Personen, die bezügerechtlichen Regelungen des Bundes oder der Länder unterliegen, im Falle des Zusammentreffens mit anderen Zuwendungen von Gebietskörperschaften oder von Einrichtungen, die der Kontrolle des Rechnungshofes unterliegen, nur bis zu einem Höchstausmaß geleistet werden, sind zulässig.
+Gesetzliche Regelungen, die vorsehen, daß Bezüge, einschließlich Diensteinkommen, sowie Ruhe- und Versorgungsbezüge, an Personen, die bezügerechtlichen Regelungen des Bundes oder der Länder unterliegen, im Falle des Zusammentreffens mit anderen Zuwendungen von Gebietskörperschaften, von gesetzlichen beruflichen Vertretungen oder von Einrichtungen, die der Kontrolle des Rechnungshofes unterliegen, nur bis zu einem Höchstausmaß geleistet werden, sind zulässig.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12012020","since":"1987-07-03"} -->
