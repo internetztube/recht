@@ -34,3 +34,8 @@ Diese Verordnung tritt mit 1. 1. 1993 in Kraft.
 <!-- {"label":"Anl. 1","id":"LBG40006283","since":"1983-01-01"} -->
 
 **Anlage 1**
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"LBG40014068","since":"1993-01-01"} -->
+
+**Anlage 2**
