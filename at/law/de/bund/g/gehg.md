@@ -1476,12 +1476,13 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (13) Die Dienstzulagen nach den Abs. 1 bis 12 sind ruhegenußfähig, wenn die Verwendung, die den Anspruch auf die Dienstzulage begründet, mindestens ein Jahr gedauert hat und der Lehrer im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand noch in dieser Verwendung gestanden ist. Bei Lehrern, deren Dienstzulage nach § 58 Abs. 7 zu bemessen ist, ist der Bemessung des Ruhegenusses der Durchschnittsbetrag der während der letzten fünf Jahre zustehenden Dienstzulage zugrunde zu legen.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR12106702","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 59a","id":"NOR12107486","since":"1993-09-01","amended_by":"BGBl. Nr. 519/1993"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 836 S,
 - 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 1 267 S,
 - 3. an geteilten einklassigen Volksschulen (Sonderschulen) 1 739 S.
+Diese Dienstzulage gebührt nicht aus Anlaß des Unterrichtes eines oder mehrerer Kinder mit sonderpädagogischem Förderbedarf in der betreffenden Klasse.
 (2) Lehrern an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung eine Dienstzulage von 836 S.
 (2a) Lehrern im Sinne des § 16a Z 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs. 2 auf sie nicht anzuwenden ist, eine Dienstzulage von 181 S.
 (3) Lehrern an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten haben oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage von 1 267 S; § 58 Abs. 7 gilt sinngemäß.
@@ -2829,32 +2830,10 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 - 2. mit dem auf die Antragstellung folgenden Monatsersten, wenn der Antrag später gestellt wird.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12106733","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 93","id":"NOR12107488","since":"1993-09-01","amended_by":"BGBl. Nr. 519/1993"} -->
 
 Lehrer
-§ 93. (1) Einem als Klassenlehrer an Volksschulen verwendeten Lehrer der Verwendungsgruppe L 2a 1 oder einer niedrigeren Verwendungsgruppe gebührt für die Unterrichtserteilung in der verbindlichen Übung „Lebende Fremdsprache'' eine Dienstzulage. Diese Dienstzulage beträgt, wenn er in diesem Gegenstand dauernd unterrichtet, 1 029 S je Monatswochenstunde.
-(2) Für eine vertretungsweise gehaltene Unterrichtsstunde in der verbindlichen Übung „Lebende Fremdsprache'' gebührt dem im Abs. 1 angeführten Lehrer eine Vergütung in der Höhe von 25% des in Abs. 1 angeführten Betrages.
-(3) Durch die Dienstzulage nach Abs. 1 und die Vergütung nach Abs. 2 werden die Unterrichtsstunden in der verbindlichen Übung „Lebende Fremdsprache'' zur Gänze abgegolten. Sie sind daher weder auf das Ausmaß der Lehrverpflichtung anzurechnen noch als Mehrdienstleistung zu vergüten.
-(4) Einem als Klassenlehrer an Volksschulen verwendeten Lehrer der Verwendungsgruppe L 2a 2, auf den § 64a Abs. 1 anzuwenden ist, gebührt in den Gehaltsstufen 1 bis 16 und im dritten und vierten Jahr der Gehaltsstufe 17 für die Unterrichtserteilung in der verbindlichen Übung „Lebende Fremdsprache'' eine Dienstzulage. Diese Dienstzulage beträgt, wenn er in diesem Gegenstand dauernd unterrichtet, 468 S je Monatswochenstunde.
-(5) In den Gehaltsstufen 1 bis 6 beträgt die Dienstzulage der im Abs. 4 angeführten Lehrer abweichend von Abs. 4:
----------------------------------------------------------------------
-Gehaltsstufe Schilling
----------------------------------------------------------------------
-1 577
-2 583
-3 575
-4 578
-5 726
-6 692
-(6) Überschreitet die dauernde Unterrichtserteilung des in Abs. 4 angeführten Lehrers 24 Wochenstunden, so ist die Unterrichtserteilung in der verbindlichen Übung „Lebende Fremdsprache'' als letzte zu zählen. Die Stunden der Unterrichtserteilung in diesem Gegenstand sind, soweit mit ihnen die Lehrverpflichtung von 24 Wochenstunden überschritten wird, nicht durch eine Dienstzulage nach den Abs. 4 oder 5, sondern durch Vergütung für Mehrdienstleistung nach § 61 abzugelten.
-(7) Bei der Zählung nach Abs. 6 sind auf die Lehrverpflichtung von 24 Wochenstunden Stunden der dauernden Unterrichtserteilung (ausgenommen Stunden der dauernden Unterrichtserteilung in der verbindlichen Übung „Lebende Fremdsprache'') nicht anzurechnen, für die auch dann eine Vergütung für Mehrdienstleistung nach § 61 gebührt, wenn der Lehrer, die Gesamtlehrverpflichtung von 24 Stunden nicht überschreitet oder überschreiten würde.
-(8) Für eine vertretungsweise gehaltene Unterrichtsstunde in der verbindlichen Übung „Lebende Fremdsprache'' gebührt dem im Abs. 4 angeführten Lehrer unter den Voraussetzungen des § 61 Abs. 5 eine Vergütung in der Höhe von 25% des in Abs. 4 oder 5 angeführten Betrages. Treffen jedoch auf diese Unterrichtsstunde auch die Voraussetzungen des Abs. 6 (allenfalls in Verbindung mit Abs. 7) zu, so gebührt anstelle dieser Vergütung eine Vergütung für Mehrdienstleistung nach § 61 Abs. 5.
-(9) Die für die nebengebührenzulagenrechtliche Behandlung der Mehrdienstleistungsvergütung gemäß § 61 maßgebenden Bestimmungen des Nebengebührenzulagengesetzes sind auch auf folgende Dienstzulagen und Vergütungen anzuwenden:
-- 1. auf die Dienstzulage nach Abs. 1,
-- 2. auf die Vergütung nach Abs. 2,
-- 3. auf die Dienstzulage nach den Abs. 4 und 5,
-- 4. auf die Vergütung nach Abs. 8,
-- 5. auf die gemäß Art. XII der 41. Gehaltsgesetz Novelle, BGBl. Nr. 656/1983, bezogenen Dienstzulagen und Vergütungen.
+§ 93. (Anm.: aufgehoben durch BGBl. Nr. 519/1993)
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12106055","since":"1992-01-01","amended_by":"BGBl. Nr. 314/1992"} -->
