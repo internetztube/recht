@@ -12,6 +12,15 @@ language_status: "official"
 
 # Ehegesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12024695","since":"1973-07-01","amended_by":"BGBl. Nr. 108/1973"} -->
+
+Erster Abschnitt
+Recht der Eheschließung
+A. Ehefähigkeit
+§ 1. (1) Ein Mann wird mit dem vollendeten neunzehnten, eine Frau mit dem vollendeten sechzehnten Lebensjahr ehemündig.
+(2) Einen Mann, der das achtzehnte, und eine Frau, die das fünfzehnte Lebensjahr vollendet haben, hat das Gericht auf ihren Antrag für eine bestimmte Ehe als ehemündig zu erklären, wenn sie für diese Ehe reif erscheinen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12024697","since":"1938-08-01"} -->
 
