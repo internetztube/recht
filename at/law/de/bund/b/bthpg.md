@@ -335,7 +335,7 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 (7) Der Prozentsatz des Pensionsbeitrages gemäß § 10 Abs. 2 und des besonderen Pensionsbeitrages gemäß § 56 Abs. 3a des Pensionsgesetzes 1965 vermindert sich für Bundestheaterbedienstete, die ihr 60. Lebensjahr nach dem 30. November 2019 vollenden werden, um 1,5 Prozentpunkte.
 
 ## § 18g
-<!-- {"label":"§ 18g","id":"NOR40020534","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 18g","id":"NOR40021089","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
@@ -351,7 +351,7 @@ Versetzung in den Ruhestand
 (4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach Abs. 3 beträgt
 - 1. für Zeiten nach § 53 Abs. 2 lit. h des Pensionsgesetzes 1965 25 000 S und
 - 2. für Zeiten nach § 53 Abs. 2 lit. i des Pensionsgesetzes 1965 50 000 S.
-Ändert sich der Gehaltsansatz V/2 eines Beamten der Allgemeinen Verwaltung, so sind die in Z 1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen.
+Ändert sich der Gehaltsansatz V/2 eines Beamten der Allgemeinen Verwaltung, so sind die in Z 1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen. Für die Ermittlung der Bemessungsgrundlage ist das Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages maßgeblich.
 (5) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der nach Abs. 3 nachgekauften Zeiten jenen Prozentsatz der Bemessungsgrundlage, der sich aus § 10 Abs. 2 in der zum Zeitpunkt der Antragstellung geltenden Fassung ergibt.
 (6) Bundestheaterbedienstete des Dienststandes können eine Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
 (7) Auf Antrag des vor dem 1. Oktober 1945 geborenen Bundestheaterbediensteten des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 54 Abs. 3 des Pensionsgesetzes 1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Bundestheaterbediensteten begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
@@ -379,7 +379,7 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 (4) Auf Bundestheaterbedienstete, die bis spätestens 30. Juni 2000 einen Antrag nach § 2a Abs. 1 gestellt haben und zu diesem Zeitpunkt bereits ihr 59. Lebensjahr vollendet haben, ist § 2a Abs. 1 in der am 30. September 2000 geltenden Fassung weiterhin anzuwenden.
 
 ## § 18i
-<!-- {"label":"§ 18i","id":"NOR40031420","since":"2000-10-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 18i","id":"NOR40031421","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 § 18i. (1) (Anm.: tritt mit 1. 1. 2001 in Kraft)
 (2) § 5 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 ist
