@@ -83,6 +83,26 @@ language_status: "official"
 
 § 11. Kann nicht bewiesen werden, daß von mehreren gestorbenen oder für tot erklärten Menschen der eine den anderen überlebt hat, so wird vermutet, daß sie gleichzeitig gestorben sind.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12025201","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Abschnitt II.**
+**Inländische Gerichtsbarkeit**
+§ 12. Die inländische Gerichtsbarkeit zur Todeserklärung eines Verschollenen ist gegeben, wenn
+- 1. er in dem letzten Zeitpunkt, in dem er nach den vorhandenen Nachrichten noch gelebt hat, österreichischer Staatsbürger gewesen ist oder
+- 2. er Vermögen im Inland hat oder
+- 3. die Tatsache seines Todes für ein im Inland zu beurteilendes Recht oder Rechtsverhältnis erheblich ist oder
+- 4. der Antrag auf Todeserklärung vom Ehegatten des Verschollenen gestellt wird und dieser Ehegatte entweder österreichischer Staatsbürger ist oder seinen gewöhnlichen Aufenthalt im Inland hat und zur Zeit der Eheschließung mit dem Verschollenen österreichischer Staatsbürger gewesen ist.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12025202","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+**Abschnitt III.**
+**Todeserklärung.**
+(§§ 1, 2, 3, 4,6, § 8 Abs. 1 und 2 des Gesetzes vom 16. Februar 1883, RGBl. Nr. 20, betreffend das Verfahren zum Zwecke der Todeserklärung und der Beweisführung des Todes, in der Fassung des Gesetzes vom 31. März 1918, RGBl. Nr. 129:)
+§ 13. (1) Zur Todeserklärung eines Verschollenen ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel der Verschollene seinen letzten inländischen gewöhnlichen Aufenthalt gehabt hat, sonst das Landesgericht für Zivilrechtssachen Wien.
+(2) Die Verhandlung und Entscheidung obliegt einem Einzelrichter. [§ 4 Abs. 2 des Bundesgesetzes vom 14. Juli 1921, BGBl. Nr. 422 (Gerichtsverfassungsnovelle).]
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12025203","since":"1951-01-27"} -->
 
