@@ -451,10 +451,12 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für soziale Sicherheit und Generationen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40021500","since":"2002-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40042980","since":"2003-08-13","amended_by":"BGBl. I Nr. 58/2003"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Dieses Bundesgesetz tritt - mit Ausnahme der §§ 24 Abs. 4 und 38 Abs. 3 - am 1. Jänner 2002 in Kraft und ist für Geburten nach dem 31. Dezember 2001 anzuwenden.
 (2) Auf Geburten zwischen dem 1. Jänner 2002 und 30. Juli 2002 ist § 3 Abs. 2 mit der Maßgabe anzuwenden, dass vom Nachweis der Untersuchungen während der Schwangerschaft abgesehen wird.
 (3) § 24 Abs. 4 tritt mit dem der Kundmachung dieses Gesetzes folgenden Tag in Kraft.
 (4) § 38 Abs. 3 tritt mit 1. September 2001 in Kraft.
+(5) § 2 Abs. 6, § 3a, § 7 Abs. 2 und 3, § 9 Abs. 3, § 33 Abs. 3 und § 36 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2003 treten mit 1. Jänner 2004 in Kraft.
+(6) Auf Geburten bis 31. Oktober 2003 ist § 3a Abs. 2 nicht anzuwenden.
