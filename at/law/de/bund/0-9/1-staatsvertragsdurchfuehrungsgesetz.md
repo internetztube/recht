@@ -391,9 +391,10 @@ Eine Abänderung, Verlängerung oder Wiederinkraftsetzung derartiger Verträge d
 (2) Im Falle des Überganges von Vermögenswerten an die im § 12 Abs. 2 dieses Bundesgesetzes genannten Personen bleibt die Verpflichtung zur Entrichtung der im Zusammenhang mit dem Erwerb von Todes wegen und mit der Durchführung des Verlassenschaftsverfahrens entstehenden öffentlichen Abgaben mit der Maßgabe unberührt, daß die Verjährung der Erbschaftssteuer nicht vor dem Inkrafttreten dieses Bundesgesetzes beginnt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12005546","since":"1956-07-31"} -->
+<!-- {"label":"§ 49","id":"NOR40021093","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 49. Mit der Vollziehung dieses Bundesgesetzes sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, nach Maßgabe ihres Wirkungsbereiches das Bundesministerium für Finanzen und das Bundesministerium für Justiz betraut, mit der Vollziehung der §§ 15, 17 und 28 auch die Bundesregierung und das Bundesministerium für Verkehr und Elektrizitätswirtschaft nach Maßgabe des dort festgelegten Wirkungsbereiches.
+§ 49. (1) Mit der Vollziehung dieses Bundesgesetzes sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, nach Maßgabe ihres Wirkungsbereiches das Bundesministerium für Finanzen und das Bundesministerium für Justiz betraut, mit der Vollziehung der §§ 15, 17 und 28 auch die Bundesregierung und das Bundesministerium für Verkehr und Elektrizitätswirtschaft nach Maßgabe des dort festgelegten Wirkungsbereiches.
+(2) § 47 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160000","since":"1957-02-05"} -->
