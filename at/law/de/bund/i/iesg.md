@@ -232,7 +232,7 @@ Widerruf und Rückforderung
 (3) Ist jedoch der Anspruch nach Abs. 1 auf den Insolvenz-Ausfallgeld-Fonds übergegangen, so ist ein Zugriff auf künftiges Vermögen, das der Arbeitgeber nach der Aufhebung des Konkurses erworben hat, insoweit ausgeschlossen. Das gleiche gilt sinngemäß in den im § 1 Abs. 1 Z 1 bis 6 angeführten Fällen, jedoch nicht, wenn die nach dem Zwangsausgleich, Ausgleich, Zahlungsplan oder Abschöpfungsverfahren dem Insolvenz-Ausfallgeld-Fonds zustehenden Zahlungen (Quotenzahlungen, Abschöpfungserträge) einschließlich solcher allenfalls noch aushaftender Masse- bzw. bevorrechteter Forderungen (Geschäftsführungsforderungen) noch nicht erfolgt sind. Wird der Arbeitgeber bzw. dessen Organ im Zusammenhang mit der Insolvenz nach § 1 allerdings wegen schweren Betruges (§ 147 StGB), wegen gewerbsmäßigen Betruges (§ 148 StGB), wegen betrügerischer Krida (§ 156 StGB), wegen Schädigung fremder Gläubiger (§ 157 StGB) oder wegen Begünstigung eines Gläubigers (§ 158 StGB) verurteilt, so ist der Insolvenz-Ausfallgeld-Fonds berechtigt, zur Hereinbringung der auf ihn übergegangenen und nicht hereingebrachten Forderungen auf das Vermögen des Verurteilten zu greifen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40036139","since":"2003-01-01","amended_by":"BGBl. I Nr. 158/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40047269","since":"2004-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
 
 Aufbringung der Mittel und Deckung des Aufwandes
 § 12. (1) Die Mittel des Insolvenz-Ausfallgeld-Fonds (§ 13) werden bestritten aus:
@@ -251,14 +251,14 @@ Aufbringung der Mittel und Deckung des Aufwandes
 (8) Der Insolvenz-Ausfallgeld-Fonds hat dem Bund in den Jahren 2003 bis 2005 jeweils die zum Zwecke der besonderen Förderung der Beschäftigung von Lehrlingen ("Lehrlingsausbildungsprämie") benötigten Mittel bis zum Höchstausmaß der bei einem in der Höhe von 0,2 vH festgesetzten Zuschlag gemäß Abs. 1 Z 4 im jeweiligen Kalenderjahr zufließenden Mittel zur Verfügung zu stellen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40019654","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
+<!-- {"label":"§ 13","id":"NOR12112738","since":"2004-01-01","amended_by":"BGBl. I Nr. 107/1997"} -->
 
 Insolvenz-Ausfallgeld-Fonds
 § 13. (1) Die Mittel gemäß § 12 Abs. 1 sind dem Insolvenz-Ausfallgeld-Fonds (im folgenden "Fonds") zuzuführen. Dieser Fonds besitzt Rechtspersönlichkeit. Sein Sitz ist in Wien. Der Fonds wird durch den Bundesminister für Wirtschaft und Arbeit vertreten.
 (2) Der Fonds hat für jedes Geschäftsjahr (Kalenderjahr) einen Voranschlag und eine Bilanz zu erstellen sowie einen Geschäftsbericht zu verfassen. Der Voranschlag ist bis zum 30. Juni des dem Geschäftsjahr vorangehenden Kalenderjahres, die Bilanz und der Geschäftsbericht bis zum 30. Juni des dem Geschäftsjahr folgenden Kalenderjahres vorzulegen. Die Bilanz ist im "Amtsblatt zur Wiener Zeitung" zu veröffentlichen.
 (3) Der Fonds ist ermächtigt, zur Überbrückung finanzieller Bedeckungsschwierigkeiten Kredite aufzunehmen.
 (4) Unbeschadet der Vertretung durch die Finanzprokuratur sind der Fonds und im hoheitlichen Bereich die Insolvenz-Ausfallgeld-Fonds-Service GmbH ermächtigt, insbesondere für die Geltendmachung und weitere Verfolgung ihrer Ansprüche im Sinne des § 11 Abs. 1 geeignete physische oder juristische Personen zu beauftragen. Die diesbezüglichen Kosten trägt der Fonds. Die Vereinbarung zur Pauschalabgeltung der Vertretungskosten mit dem jeweiligen Rechtsvertreter ist zulässig.
-(5) Der Fonds kann seine Forderungen (§§ 9 und 11) stunden, deren Abstattung in Raten bewilligen und auf seine Forderungen ganz oder teilweise verzichten, wobei die einschlägigen haushaltsrechtlichen Vorschriften des Bundes unter Bedachtnahme auf die §§ 222 Abs. 3, 235 und 236 der Bundesabgabenordnung, BGBl. Nr. 194/1961 in jeweils geltender Fassung, sinngemäß anzuwenden sind.
+(5) Der Fonds kann seine Forderungen (§§ 9 und 11) stunden, deren Abstattung in Raten bewilligen und auf seine Forderungen ganz oder teilweise verzichten, wobei die einschlägigen haushaltsrechtlichen Vorschriften des Bundes unter Bedachtnahme auf die §§ 222 Abs. 3, 235 und 236 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sinngemäß anzuwenden sind; der Fonds ist berechtigt, Stundungszinsen zu verrechnen, es sei denn, es handelt sich um nach § 58 Z 1 KO bzw. nach § 28 Z 1 AO ausgeschlossene Ansprüche.
 (6) Die Mittel des Fonds sind derart anzulegen, daß sie zur Deckung des Aufwandes jederzeit herangezogen werden können.
 (7) Der Fonds ist von den Stempel- und Rechtsgebühren sowie den Gerichts- und Justizverwaltungsgebühren befreit.
 (8) Hinsichtlich der nachstehenden Angelegenheiten von grundsätzlicher Bedeutung sind die gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer zu hören:
@@ -266,6 +266,7 @@ Insolvenz-Ausfallgeld-Fonds
 - 2. vor Erstellung des Voranschlages, des Rechnungsabschlusses und des Geschäftsberichtes gemäß § 13 Abs. 2;
 - 3. vor Erlassung einer Verordnung über die örtliche Zuständigkeit der Geschäftsstellen gemäß § 5 Abs. 2;
 - 4. vor Erlassung von Durchführungsrichtlinien grundsätzlicher Art, insbesondere hinsichtlich der gesicherten Ansprüche im Sinne des § 1 Abs. 2 Z 4;
+- 5. vor Erlassung von Richtlinien des Insolvenz-Ausfallgeld-Fonds über die Verrechnung von Stundungszinsen für auf diesen nach § 11 übergegangene Forderungen.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12112732","since":"1997-10-01","amended_by":"BGBl. I Nr. 107/1997"} -->
