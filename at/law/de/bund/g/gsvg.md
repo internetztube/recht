@@ -1722,6 +1722,11 @@ Die Anwartschaft (Pension) darf das im § 197 Abs. 5 und den darauf beruhenden R
 (7) § 34 Abs. 3 lit. a in der am 31. Dezember 1993 geltenden Fassung ist für eine vor dem 1. Jänner 1994 gemäß § 219 genehmigte Erwerbung von Liegenschaften, ferner für eine vor dem 1. Jänner 1994 gemäß § 219 genehmigte Errichtung, Erweiterung oder einen vor dem 1. Jänner 1994 gemäß § 219 genehmigten Umbau von Gebäuden nur insoweit anzuwenden, als die zur Finanzierung vorgesehenen Mittel bis 31. Dezember 1993 aufgewendet wurden. Für zur Finanzierung dieser Vorhaben nach dem 31. Dezember 1993 aufgewendete Mittel gebührt kein Bundesbeitrag.
 (8) Der Bundesbeitrag gemäß § 34 Abs. 3 lit. b gebührt letztmalig als Zuschuß zu den vor dem 1. Jänner 1993 aufgewendeten Mitteln für den Umbau von Gebäuden, der gemäß § 219 in Verbindung mit § 31 Abs. 6 lit. a des Allgemeinen Sozialversicherungsgesetzes in der am 31. Dezember 1993 in Geltung gestandenen Fassung deshalb nicht genehmigungspflichtig ist, weil damit keine Änderung des Verwendungszwecks verbunden ist.
 
+## § 261
+<!-- {"label":"§ 261","id":"NOR12098773","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+
+§ 261. Die §§ 41 Abs. 5, 122 Abs. 2 Z 3, 131a Abs. 1 Z 6, 162 Abs. 4, 166 Abs. 2 und 3 und 168 erster Satz in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
