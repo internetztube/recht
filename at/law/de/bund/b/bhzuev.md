@@ -13,13 +13,13 @@ language_status: "official"
 # Bundeshöchstzahlenüberziehungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40041001","since":"2003-05-21","amended_by":"BGBl. II Nr. 249/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40055212","since":"2004-09-11","amended_by":"BGBl. II Nr. 352/2004"} -->
 
 § 1. Über die Gesamtzahl der unselbständig beschäftigten und arbeitslosen Ausländer (Bundeshöchstzahl) gemäß § 12a Abs. 1 AuslBG hinaus dürfen Sicherungsbescheinigungen ausgestellt und Beschäftigungsbewilligungen erteilt werden für
 - 1. Ausländer, deren Beschäftigung im Hinblick auf ihre fortgeschrittene Integration geboten erscheint;
 - 2. Ausländer, die gemäß einer Verordnung auf Grund des § 29 des Fremdengesetzes 1997 zum Aufenthalt im Bundesgebiet berechtigt sind;
 - 3. Schlüsselkräfte (§ 2 Abs. 5 AuslBG);
-- 4. Grenzgänger (§ 2 Abs. 7 AuslBG) und Pendler (§ 2 Abs. 8 AuslBG) für eine Beschäftigung in einem Gesundheits- und Wohlfahrtspflegeberuf, für die sie eine monatliche Bruttoentlohnung in der Höhe von mindestens 40 vH der Höchstbeitragsgrundlage gemäß § 108 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes zuzüglich Sonderzahlungen erhalten;
+- 4. Ausländer, die Sichtvermerks- und Niederlassungsfreiheit genießen (neue EU-Bürger), für eine Beschäftigung in einem Gesundheits- und Krankenpflegeberuf, für die sie eine monatliche Bruttoentlohnung in der Höhe von mindestens 40 vH der Höchstbeitragsgrundlage gemäß § 108 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes zuzüglich Sonderzahlungen erhalten;
 - 5. Ausländer, für die die Voraussetzungen zur Erteilung einer Beschäftigungsbewilligung nach einer Verordnung auf Grund des § 5 AuslBG vorliegen;
 - 6. Ausländer, für die bereits eine Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr. 196/1988, vorliegt;
 - 7. Ausländer, für deren Beschäftigung die Voraussetzungen des § 18 AuslBG vorliegen;
