@@ -221,13 +221,15 @@ Ein für die Lebenszeit einer Person oder für länger als fünf Jahre vereinbar
 (8) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach MSchG oder VKG infolge Kündigung durch den Arbeitgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei Ermittlung des Entgelts (Abs. 1) die frühere Normalarbeitszeit des Angestellten zugrunde zu legen.
 
 ## Art. 1 § 23a
-<!-- {"label":"Art. 1 § 23a","id":"NOR40052740","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"Art. 1 § 23a","id":"NOR40058977","since":"2005-01-01","amended_by":"BGBl. I Nr. 143/2004"} -->
 
 § 23a. (1) Der Anspruch auf Abfertigung besteht auch dann, wenn das Dienstverhältnis
 - 1. mindestens zehn Jahre ununterbrochen gedauert hat und
   - a) bei Männern nach Vollendung des 65. Lebensjahres, bei Frauen nach Vollendung des 60. Lebensjahres oder
   - b) wegen Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung oder
   - c) wegen Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung oder
+  - d) wegen Inanspruchnahme einer Alterspension aus der gesetzlichen Pensionsversicherung nach § 4 Abs. 2 Allgemeines Pensionsgesetz (APG), BGBl. I Nr. 142/2004, oder
+  - e) wegen Inanspruchnahme einer Alterspension nach § 4 Abs. 3 APG oder
 - 2. wegen Inanspruchnahme einer
   - a) Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung oder
   - b) vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung
