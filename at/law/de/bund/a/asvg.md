@@ -587,6 +587,12 @@ language_status: "official"
 **Aufkündigung von Versicherungsverträgen.**
 § 508. Personen, die nach den Bestimmungen dieses Bundesgesetzes als Pflichtversicherte in die Kranken- oder Unfallversicherung einbezogen werden und die am 1. Jänner 1956 bei einem Versicherungsunternehmen vertragsmäßig kranken- oder unter Einschluß der Arbeitsunfälle unfallversichert sind, können den Versicherungsvertrag bis 30. Juni 1956 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten.
 
+## § 510
+<!-- {"label":"§ 510","id":"NOR12094111","since":"1958-07-01"} -->
+
+**Befreiung von der bestehenden Meisterkrankenversicherung.**
+§ 510. Nach diesem Bundesgesetz in der Krankenversicherung auf Grund einer Erwerbstätigkeit pflichtversicherte Personen sind – unbeschadet der Bestimmungen des § 5 Abs. 1 Z. 10 und des § 7 Z. 2 lit. b über die Stückmeister – von einer nach den Bestimmungen über die Meisterkrankenversicherung bestehenden Pflichtversicherung befreit, sofern sie einen diesbezüglichen Antrag an den Träger der Meisterkrankenversicherung stellen. Die Befreiung wirkt von dem Monatsersten an, der auf den Antrag folgt. Mit dem Wirksamkeitsbeginn der Befreiung erlischt auch eine allenfalls bestehende Familien- oder Angehörigenversicherung beim Träger der Meisterkrankenversicherung.
+
 ## § 511
 <!-- {"label":"§ 511","id":"NOR12094112","since":"1956-01-01"} -->
 
