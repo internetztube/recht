@@ -958,10 +958,10 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 (4) Im Falle eines Garnisonswechsels haben nur verheiratete Beamte sowie ledige Beamte mit eigenem Haushalt Anspruch auf Übersiedlungsgebühren.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12108016","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 73","id":"NOR12110634","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 **Teilnahme an Ausbildungs- und Fortbildungsveranstaltungen**
-§73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienstortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, ist §17 Abs.3 anzuwenden. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
+§ 73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienst- oder Wohnortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, ist § 17 Abs. 3 anzuwenden. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12110405","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -1021,7 +1021,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12110406","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 77","id":"NOR12110635","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 **Inkrafttreten von Änderungen dieses**
 **Bundesgesetzes**
@@ -1038,6 +1038,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 - 1. §68 Überschrift und Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.43/1995 mit 1.Jänner 1993,
 - 2. §3 Abs.1 Z2 lit.m sublit.aa, §19 und §51 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr.43/1995 mit 1.Jänner 1995.
 (8) §22 Abs.2, §24, §29 Abs.1 Z2, §32 Abs.2 und 3, §35b Abs.1 lit.a, §35c Abs.3, §35e Abs.1, §35i Abs.1 und §74 Z1 in der Fassung des Bundesgesetzes BGBl. Nr.297/1995 treten mit 1.Mai 1995 in Kraft.
+(9) §73 in der Fassung des Bundesgesetzes BGBl. Nr.522/1995 tritt mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr.522/1995 folgenden Tag in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
