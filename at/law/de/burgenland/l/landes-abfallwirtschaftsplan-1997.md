@@ -49,7 +49,7 @@ Vor der umweltgerechten Deponierung von nicht vermeidbaren und nicht verwertbare
 Der Abfallbeseitigungsbereich, in dem ein gemeinsames Abfallsammlungs- und Abfallbehandlungsystem besteht, umfaßt das Land Burgenland.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12006338","since":"1997-08-01"} -->
+<!-- {"label":"§ 5","id":"LBG40001011","since":"2000-10-31","amended_by":"LGBl. Nr. 66/2000"} -->
 
 **§ 5**
 **Standorte der öffentlichen Abfallbehandlungsanlagen**
@@ -57,12 +57,11 @@ Die bestehenden öffentlichen Abfallbehandlungsanlagen werden an den nachfolgend
 - 1. die Deponie Nord in der KG Großhöflein, Grundstücke Nr. 6803/1, 6802/2, 6823, 6824, 6825, 6826/2, 2738/3 und 2694 (Anlage 1),
 - 2. der Kompostplatz Großhöflein in der KG Großhöflein, Grundstück Nr. 6803/1 (Anlage 1),
 - 3. die Deponie Mitte in der KG Stoob, Grundstücke Nr. 4609 und 4610 und in der KG Unterfrauenhaid, Grundstücke Nr. 3874/1, 3874/2, 2412/1, 2412/7, 2413, 2414, 2415 und 2417/2 (Anlage 2),
-- 4. der Kompostplatz Riedlingsdorf in der KG Riedlingsdorf, Grundstück Nr. 12634/1 (Anlage 3),
-- 5. Der Kompostplatz Welgersdorf in der KG Welgersdorf, Grundstück Nr. 954 (Anlage 4),
-- 6. das Kompostwerk Oberpullendorf in der KG Mitterpullendorf, Grundstücke Nr. 1951 und 1952 (Anlage 5),
-- 7. der Kompostplatz Eisenstadt in der KG Eisenstadt, Grundstücke Nr. 2485 (Anlage 6),
-- 8. der Kompostplatz Neusiedl am See in der KG Neusiedl am See, Grundstück Nr. 5645 (Anlage 7),
-- 9. der Kompostplatz Andau in der KG Andau, Grundstücke Nr. 2139, 2140/1, 2140/2, 2142, 2143, 2144, 2145, 2146, 2147, 2148, 2149, 2150, 2151, 2152/1, 2152/2, 2153/1, 2153/2, 2154, 2155, 2156, 2157/1, 2157/2, 2158/1, 2158/2, 2159, 2160, 2161, 2162 (Anlage 8).
+- 4. Der Kompostplatz Welgersdorf in der KG Welgersdorf, Grundstück Nr. 954 (Anlage 4),
+- 5. das Kompostwerk Oberpullendorf in der KG Mitterpullendorf, Grundstücke Nr. 1951 und 1952 (Anlage 5),
+- 6. der Kompostplatz Eisenstadt in der KG Eisenstadt, Grundstücke Nr. 2485 (Anlage 6),
+- 7. der Kompostplatz Neusiedl am See in der KG Neusiedl am See, Grundstück Nr. 5645 (Anlage 7),
+- 8. der Kompostplatz Andau in der KG Andau, Grundstücke Nr. 2139, 2140/1, 2140/2, 2142, 2143, 2144, 2145, 2146, 2147, 2148, 2149, 2150, 2151, 2152/1, 2152/2, 2153/1, 2153/2, 2154, 2155, 2156, 2157/1, 2157/2, 2158/1, 2158/2, 2159, 2160, 2161, 2162 (Anlage 8).
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG12006339","since":"1997-08-01"} -->
@@ -126,9 +125,10 @@ Diese Verordnung ergeht in Ausführung der Richtlinie 83/189/EWG der Rates vom 2
 **Anlage 2**
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG40013194","since":"1997-08-01"} -->
+<!-- {"label":"Anl. 3","id":"LBG40013203","since":"2000-10-31","amended_by":"LGBl. Nr. 66/2000"} -->
 
 **Anlage 3**
+(Anm.: entfallen mit LGBl. Nr. 66/2000)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"LBG40013195","since":"1997-08-01"} -->
