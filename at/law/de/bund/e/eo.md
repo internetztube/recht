@@ -58,29 +58,22 @@ Den im § 1 Z. 1 bis 10 und 12 bis 15 bezeichneten, im Geltungsgebiete dieses Ge
 (2) Die Bewilligung erfolgt auf Antrag der anspruchsberechtigten Partei (betreibender Gläubiger). Über den Antrag auf Bewilligung der Execution ist, sofern im gegenwärtigen Gesetze nicht etwas anderes angeordnet ist, ohne vorhergehende mündliche Verhandlung und ohne Einvernehmung des Gegners Beschluss zu fassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12020925","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 4","id":"NOR12038073","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 4.
-(1) Soweit nicht im Gesetze etwas anderes angeordnet wird, ist zur Bewilligung der Execution zuständig:
-- 1. wenn der Antrag auf einen der im §. 1 Z. 1, 2 und 3 bezeichneten Executionstitel, auf einen in bürgerlichen Streitsachen abgeschlossenen Vergleich (§. 1 Z. 5) oder auf einen während eines Verfahrens in bürgerlichen Streitsachen ergangenen Strafbeschluss (§. 1 Z. 9) gegründet wird, das Gericht, bei welchem der Process in erster Instanz anhängig war;
-- 2. wenn sich der Antrag auf die im §. 1 Z. 4 angeführten Executionstitel gründet, das Gericht bei welchem die Aufkündigung überreicht oder der Antrag auf Erlassung eines Auftrages wegen Übergabe oder Übernahme des Bestandgegenstandes in erster Instanz gestellt wurde;
-- 3. in Ansehung der in §. 1 Z. 6, angeführten Exekutionstitel und der in nichtstreitigen bürgerlichen Rechtssachen abgeschlossenen Vergleiche und ergangenen Strafbeschlüsse (§. 1 Z. 5 und 9) - sofern es sich nicht um Exekutionstitel eines Jugendgerichtshofes oder eines selbständigen Jugendgerichtes handelt - das Gericht, bei welchem die Rechtsangelegenheit in erster Instanz anhängig war, in Pflegschaftssachen aber das zur Zeit der Anbringung des Exekutionsantrages die Pflegschaft führende Gericht;
-- 4. bei Berufung auf einen der im §. 1 Z. 7 angegebenen Executionstitel das Konkurs- oder Ausgleichsgericht;
-- 5. (Anm.: Aufgehoben durch Art. V, Z 3, BGBl. Nr. 135/1983)
-- 6. In allen übrigen Fällen das in den §§ 18 und 19 bezeichnete Exekutionsgericht.
-(2) In den Fällen der Z. 1, 3 und 4 des vorhergehenden Absatzes kann um die Bewilligung der Exekution auch beim Exekutionsgerichte angesucht werden, wenn dem Antrage eine mit der Bestätigung der Vollstreckbarkeit versehene Ausfertigung des Exekutionstitels angeschlossen ist.
+§ 4. Zur Bewilligung der Exekution ist das in den §§ 18 und 19 bezeichnete Exekutionsgericht zuständig.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12020926","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 5","id":"NOR12038074","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 5.
-Soll aus einem der im § 1 Z. 8 und 10 bis 17, bezeichneten Exekutionstitel, aus einem über privatrechtliche Ansprüche vor einem inländischen Strafgerichte abgeschlossenen Vergleiche (§ 1 Z. 5) oder aus dem Strafbeschlusse eines inländischen Strafgerichtes (§ 1 Z. 9) auf ein außerhalb des Geltungsgebietes dieses Gesetzes befindliches Vermögen Exekution geführt werden, so ist die Bewilligung der Exekution bei dem inländischen Bezirksgerichte anzusuchen, in dessen Sprengel die Behörde oder das öffentliche Organ, von welchem der Exekutionstitel herrührt, ihren Sitz haben oder der Schiedsspruch gefällt oder der Vergleich abgeschlossen wurde.
+§ 5. Hat derjenige, gegen den Exekution geführt werden soll (Verpflichteter), im Fall des § 18 Z 3 bei mehreren inländischen Bezirksgerichten seinen allgemeinen Gerichtsstand in Streitsachen, so hat der Gläubiger die Wahl, bei welchem der zum Einschreiten als Exekutionsgericht zuständigen Gerichte er um Bewilligung der Exekution ansucht.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12020927","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 6","id":"NOR12038075","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 6.
-Wenn zur Exekutionsbewilligung das Exekutionsgericht berufen ist und im Falle des § 18 Z. 3, derjenige, wider den die Exekution geführt werden soll (Verpflichteter), bei mehreren inländischen Bezirksgerichten seinen allgemeinen Gerichtsstand in Streitsachen hat oder wenn wegen der Lage des Vermögens, auf das Exekution geführt werden soll, oder wegen des gleichzeitigen Ansuchens mehrerer Exekutionsarten in verschiedenen Gerichtssprengeln einleitende Exekutionshandlungen vorzunehmen sein würden, so hat der Gläubiger die Wahl, bei welchem der zum Einschreiten als Exekutionsgericht zuständigen Gerichte er um Bewilligung der Exekution ansuchen wolle.
+§ 6. Der Gläubiger hat die Wahl, bei welchem der zum Einschreiten als Exekutionsgericht zuständigen Gerichte er um Bewilligung der Exekution ansucht, wenn in verschiedenen Gerichtssprengeln Exekutionshandlungen vorzunehmen wären
+- 1. wegen der Lage des Vermögens, auf das Exekution geführt werden soll, oder
+- 2. wegen des gleichzeitigen Ansuchens mehrerer Exekutionsarten oder
+- 3. weil ein betreibender Gläubiger auf Grund desselben Exekutionstitels Exekution gegen mehrere Verpflichtete beantragt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12037737","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
@@ -177,12 +170,6 @@ Sofern im gegenwärtigen Gesetze nichts anderes angeordnet wird, ist als Executi
 **§. 19.**
 Wenn die Execution auf ein unbewegliches, in einer Landtafel, in einem Berg- oder Eisenbahnbuche eingetragenes Gut oder auf bücherlich eingetragene Rechte an einem solchen Gute geführt wird, so ist das Bezirksgericht Executionsgericht, bei welchem sich die Landtafel, das Berg- oder das Eisenbahnbuch befindet, worin das Gut eingetragen ist. Dieses Bezirksgericht kann jedoch, sofern sich eine solche Maßregel als zweckmäßig darstellt, von amtswegen oder auf Antrag die Erledigung einzelner Theile des Executionsverfahrens und insbesondere auch die gesammte, dem Executionsgerichte in Ansehung einer Zwangsverwaltung obliegende Mitwirkung dem Bezirksgericht übertragen, in dessen Sprengel das unbewegliche Gut, auf welches Execution geführt wird, ganz oder zum größeren Theile gelegen ist. Gegen diesen Beschluss findet ein Recurs nicht statt.
 
-## § 20
-<!-- {"label":"§ 20","id":"NOR12020942","since":"1945-10-13"} -->
-
-§. 20.
-Wenn es mit Rücksicht auf die Grenzen verschiedener Bezirksgerichtssprengel ungewiss ist, welches Bezirksgericht nach §. 18 als Executionsgericht einzuschreiten berufen ist, hat das die Execution bewilligende Gericht von amtswegen oder auf Antrag eines der hienach in Frage kommenden Bezirksgerichte zum Executionsgericht zu bestellen. Gegen diesen Beschluss findet ein Recurs nicht statt.
-
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12020943","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -259,10 +246,10 @@ Gegen eine in Ausübung des Dienstes befindliche Person der bewaffneten Macht od
 (3) Die Ertheilung oder Versagung dieser Erlaubnis kann durch ein Rechtsmittel nicht angefochten werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12020953","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 31","id":"NOR12038080","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 31.
-(1) In den kaiserlichen Hofgebäuden, in der Wohnung eines Mitgliedes des kaiserlichen Hauses, sowie in der Wohnung einer die Exterritorialität in Österreich genießenden Person können Executionshandlungen nur durch das Obersthofmarschallamt vorgenommen werden.
+**§. 31.**
+(1) Exekutionshandlungen gegen Personen, die in Österreich auf Grund des Völkerrechts Immunität genießen, sowie auf Exekutionsobjekte und in Räumlichkeiten solcher Personen dürfen nur über das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für auswärtige Angelegenheiten vorgenommen werden.
 (2) In militärischen oder von Militär besetzten Gebäuden kann die Vornahme von Executionshandlungen erst nach vorgängiger Anzeige an den Commandanten des Gebäudes und unter Zuziehung einer von diesem beigegebenen Militärperson erfolgen.
 
 ## § 32
@@ -326,7 +313,7 @@ so hat er seine bezüglichen Einwendungen, falls sie nicht mittels Recurs gegen 
 Muss eine der in den §§. 35, 36 und 37 bezeichneten Klagen im Sinne der vorstehenden Bestimmungen bei einem Bezirksgerichte angebracht werden, so ist dieses Gericht zur Verhandlung und Entscheidung über die Klage zuständig, wenngleich die Streitsache sonst zur sachlichen Zuständigkeit eines Gerichtshofes gehören würde.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12020961","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 39","id":"NOR12038081","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 Einstellung, Einschränkung und Aufschiebung
 der Execution.
@@ -340,9 +327,11 @@ der Execution.
 - 6. wenn der Gläubiger das Executionsbegehren zurückgezogen hat, wenn er auf den Vollzug der bewilligten Execution überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat, oder wenn er von der Fortsetzung des Executionsverfahrens abgestanden ist;
 - 7. wenn der Verpflichtete im Falle des §. 12 nach Bewilligung der Execution in Ausübung seines Wahlrechtes eine andere als diejenige Leistung bewirkt hat, auf welche die Execution gerichtet ist;
 - 8. wenn sich nicht erwarten lässt, dass die Fortsetzung oder Durchführung der Execution einen die Kosten dieser Execution übersteigenden Ertrag ergeben wird;
-- 9. wenn die erteilte Bestätigung der Vollstreckbarkeit rechtskräftig aufgehoben wurde.
+- 9. wenn die erteilte Bestätigung der Vollstreckbarkeit rechtskräftig aufgehoben wurde;
+- 10. wenn die Exekution nicht durch einen Exekutionstitel gedeckt ist oder diesem die Bestätigung der Vollstreckbarkeit fehlt;
+- 11. wenn die Vollstreckbarerklärung eines ausländischen Exekutionstitels rechtskräftig aufgehoben wurde.
 (2) In den unter Z. 1, 6 und 7 angegebenen Fällen erfolgt die Einstellung nur auf Antrag, sonst kann sie auch von amtswegen erfolgen; der Einstellung von amtswegen hat jedoch in den unter Z. 2 und 3 angegebenen Fällen, sofern nicht schon eine rechtskräftige Entscheidung über die Unzulässigkeit der Executionsführung vorliegt, eine Einvernehmung der Parteien vorauszugehen. Wenn auf Geldforderungen Exekution geführt wird, gilt die dem Exekutionsgericht erstattete Anzeige des Drittschuldners über die Unzulässigkeit der Exekutionsführung (§ 294 Abs. 4) als Antrag auf Einstellung der Exekution. Im Falle der Einstellung nach Abs. 1 Z. 6 kann die Zustellung des Einstellungsbeschlusses an den Antragsteller unterbleiben.
-(3) Wird auf Ungiltig- oder Unwirksamerklärung oder auf Aufhebung des Executionstitels geklagt oder wird zur Geltendmachung von Einwendungen gegen den Anspruch, gegen die Executionsbewilligung oder gegen die Zulässigkeit der Execution Klage erhoben, so kann der Antrag auf Einstellung der Execution mit der Klage verbunden werden.
+(3) Wird auf Ungültig- oder Unwirksamerklärung oder auf Aufhebung des Exekutionstitels geklagt, so kann der Antrag auf Einstellung der Exekution mit der Klage verbunden werden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12020962","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -359,19 +348,20 @@ der Execution.
 (2) Außerdem ist die Execution einzuschränken, wenn sie in größerem Umfange vollzogen wurde, als zur Erzielung vollständiger Befriedigung des Gläubigers nothwendig ist. Der Entscheidung über einen darauf gerichteten Antrag hat eine Einvernehmung des betreibenden Gläubigers voranzugehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12020964","since":"1989-08-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 42","id":"NOR12038082","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 §. 42.
 (1) Die Aufschiebung (Hemmung) der Execution kann auf Antrag angeordnet werden:
 - 1. wenn eine Klage auf Ungiltig- oder Unwirksamerklärung oder auf Aufhebung eines der im §. 1 angeführten, einer bewilligten Execution zugrunde liegenden Executionstitels erhoben wird;
 - 2. wenn in Bezug auf einen der im §. 1 angeführten Executionstitel die Wiederaufnahme des Verfahrens oder die Wiedereinsetzung in den vorigen Stand begehrt oder wenn die Aufhebung eines Schiedsspruches (§. 1 Z 16) im Klagewege beantragt wird;
 2 a. wenn gegen das der Exekution zu Grunde liegende Berufungsurteil außerordentliche Revision (§ 505 Abs. 3 ZPO) erhoben worden ist;
-- 3. wenn gemäß §. 39 Z 2 bis 4, 6 und 8 oder §. 40 die Einstellung der Execution beantragt wird;
+- 3. wenn gemäß § 39 Abs. 1 Z 2 bis 4, 6, 8 und 10 oder § 40 die Einstellung der Exekution beantragt wird;
 - 4. wenn die Execution wegen eines Anspruches stattfindet, der von einer Zug um Zug zu bewirkenden Gegenleistung des betreibenden Gläubigers abhängig ist, und der Gläubiger weder die ihm obliegende Gegenleistung bewirkt hat, noch dieselbe zu bewirken oder sicherzustellen bereit ist;
 - 5. wenn eine der in den §§. 35, 36 und 37 erwähnten Klagen erhoben wird, wenn aus anderen Gründen auf Unzulässigerklärung der Execution geklagt wird (§. 39 Z 5) oder wenn gemäß §. 35 Absatz 2, Einwendungen gegen den Anspruch bei der Behörde erhoben werden, von welcher einer der im §. 1 Z 10 und 12 bis 14 angeführten Executionstitel ausgegangen ist;
 - 6. wenn eine Einberufung der Verlassenschaftsgläubiger (§. 813 a. b. G. B.) bewilligt wird;
 - 7. wenn der die Execution bewilligende Beschluss des Gerichtes mittels Recurs angefochten wird;
-- 8. wenn gegen einen Vorgang des Executionsvollzuges Beschwerde geführt wird und die für die Entscheidung darüber erforderliche Einvernehmung der Parteien oder sonstigen Betheiligten nicht unverzüglich stattfinden kann (§. 68).
+- 8. wenn gegen einen Vorgang des Executionsvollzuges Beschwerde geführt wird und die für die Entscheidung darüber erforderliche Einvernehmung der Parteien oder sonstigen Betheiligten nicht unverzüglich stattfinden kann (§. 68);
+- 9. wenn die Aufhebung oder Abänderung der rechtskräftigen Vollstreckbarerklärung nach § 84c beantragt wird.
 (2) Die Aufschiebung der Exekution kann ferner in den Fällen des § 7 Absatz 3 und 4, auf Begehren der Stelle, der die Aufhebung obliegt, oder auf Antrag eines Beteiligten angeordnet werden.
 
 ## § 43
@@ -396,12 +386,12 @@ der Execution.
 (5) Ein aufgeschobenes Executionsverfahren wird, sofern nicht für einzelne Fälle etwas anderes angeordnet ist, nur auf Antrag wieder aufgenommen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12020967","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 45","id":"NOR12038083","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 45.
+**§. 45.**
 (1) Durch die Bestimmungen der §§. 39 bis 44 wird die Anwendung der besonderen Vorschriften nicht ausgeschlossen, welche das gegenwärtige Gesetz in Ansehung einzelner Vollstreckungsarten über die Einstellung, Einschränkung oder Aufschiebung der Execution oder gewisser Acte derselben enthält.
 (2) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, sind Anträge auf Einstellung, Einschränkung oder Aufschiebung der Execution, sowie Anträge auf Wiederaufnahme einer aufgeschobenen Execution bei dem Gerichte, bei dem die Bewilligung der Execution in erster Instanz beantragt wurde, oder beim Executionsgerichte anzubringen, je nachdem der Antrag vor oder nach Beginn des Executionsvollzuges gestellt wird.
-(3) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist oder schon eine rechtskräftige Entscheidung über die Einstellung oder Einschränkung der Execution vorliegt, hat über Anträge auf Einstellung oder Einschränkung der Execution, die nicht vom betreibenden Gläubiger selbst gestellt werden, eine mündliche Verhandlung der Parteien stattzufinden.
+(3) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist oder schon eine rechtskräftige Entscheidung über die Einstellung oder Einschränkung der Exekution vorliegt, sind die Parteien vor der Entscheidung über Anträge auf Einstellung oder Einschränkung der Exekution, die nicht vom betreibenden Gläubiger selbst gestellt werden, einzuvernehmen (§ 55 Abs. 1).
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12020968","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -411,14 +401,14 @@ der Execution.
 (2) Ist vom Verpflichteten eine bestimmte Summe Geld zu leisten, so genügt es, wenn er einen Postaufgabeschein vorlegt, aus dem sich ergibt, dass diese Summe nach dem im ersten Absatze angegebenen Zeitpunkte zur Auszahlung an den Gläubiger bei der Post eingezahlt wurde. In allen übrigen Fällen muss der Nachweis der im ersten Absatze bezeichneten Umstände durch in Urschrift vorgelegte öffentliche oder öffentlich beglaubigte Urkunden erbracht werden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12020969","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 47","id":"NOR12038084","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 Vermögensverzeichnis
 § 47. (1) Wenn die Sachen, wegen deren Herausgabe oder Leistung Exekution geführt wird, beim Verpflichteten nicht vorgefunden werden, hat er vor Gericht oder vor dem Vollstreckungsorgan anzugeben, wo sich diese Sachen befinden, oder daß er sie nicht besitze und auch nicht wisse, wo sie sich befinden.
-(2) Der Verpflichtete hat dem Gericht ein Verzeichnis seines Vermögens vorzulegen, hiebei den Ort, an dem sich die einzelnen Vermögensstücke befinden, anzugeben und bei Forderungen deren Grund und die Beweismittel zu bezeichnen. Für das Vermögensverzeichnis ist ein vom Bundesminister für Justiz aufzulegendes und im Amtsblatt der österreichischen Justizverwaltung kundzumachendes Formblatt zu verwenden. Der Verpflichtete hat vor Gericht oder vor dem Vollstreckungsorgan das Vermögensverzeichnis zu unterfertigen und dadurch zu bestätigen, daß seine Angaben richtig und vollständig seien und daß er von seinem Vermögen nichts verschwiegen habe, wenn
+(2) Wenn der betreibende Gläubiger nichts anderes beantragt, hat der Verpflichtete unter Angabe seines Geburtsdatums dem Gericht ein Verzeichnis seines Vermögens vorzulegen, hiebei den Ort, an dem sich die einzelnen Vermögensstücke befinden, anzugeben und bei Forderungen deren Grund und die Beweismittel zu bezeichnen. Für das Vermögensverzeichnis ist ein vom Bundesminister für Justiz aufzulegendes und im Amtsblatt der österreichischen Justizverwaltung kundzumachendes Formblatt zu verwenden. Der Verpflichtete hat vor Gericht oder vor dem Vollstreckungsorgan das Vermögensverzeichnis zu unterfertigen und dadurch zu bestätigen, daß seine Angaben richtig und vollständig seien und daß er von seinem Vermögen nichts verschwiegen habe, wenn
 - 1. der Vollzug einer Exekution wegen Geldforderungen erfolglos geblieben ist, weil beim Verpflichteten keine Sachen, die in Exekution gezogen werden konnten, oder nur solche Sachen vorgefunden wurden, deren Unzulänglichkeit sich mit Rücksicht auf ihren geringen Wert oder auf die daran zu Gunsten anderer Gläubiger bereits begründeten Pfandrechte klar ergibt, oder die von dritten Personen in Anspruch genommen werden, oder wenn
 - 2. eine Exekution nach § 294a erfolglos geblieben ist, weil der Hauptverband der österreichischen Sozialversicherungsträger die Anfrage des Gerichts nach § 294a nicht positiv beantwortet hat, oder wenn der Erlös dieser Exekution voraussichtlich nicht ausreichen wird, die vollstreckbare Forderung samt Nebengebühren im Lauf eines Jahres zu tilgen.
-(3) Die Finanzprokuratur und das Finanzamt, soweit es nach den geltenden Vorschriften an Stelle der Finanzprokuratur einzuschreiten berufen ist, können die Vorlage eines Vermögensverzeichnisses und dessen Unterfertigung vor Gericht beantragen, wenn die finanzbehördliche Exekution zur Hereinbringung der Steuern, Zuschläge und der den Steuern hinsichtlich der Einbringung gleichgehaltenen Leistungen erfolglos geblieben ist. Der Antrag ist bei dem Bezirksgericht zu stellen, in dessen Sprengel die Exekution erfolglos versucht wurde.
+(3) Die Finanzprokuratur, das Finanzamt, soweit es nach den geltenden Vorschriften an Stelle der Finanzprokuratur einzuschreiten berufen ist, und jede Verwaltungsbehörde können die Vorlage eines Vermögensverzeichnisses und dessen Unterfertigung vor Gericht beantragen, wenn die verwaltungs- oder finanzbehördliche Exekution zur Hereinbringung der Steuern, Zuschläge und der den Steuern hinsichtlich der Einbringung gleichgehaltenen Leistungen erfolglos geblieben ist. Der Antrag ist bei dem Bezirksgericht zu stellen, in dessen Sprengel die Exekution erfolglos versucht wurde.
 (4) Das Exekutionsgericht kann auf Anregung des betreibenden Gläubigers oder von Amts wegen noch andere nach den gegebenen Verhältnissen zur Ermittlung der herauszugebenden oder in Exekution zu ziehenden Sachen dienliche Fragen in das Vermögensverzeichnis aufnehmen.
 
 ## § 48
@@ -468,7 +458,7 @@ Im Executionsverfahren können die Parteien und sonstigen Betheiligten sowohl in
 (3) Eine Abschrift des Protokolles über einen mündlich vorgebrachten Antrag ist dem Gegner bei der Mittheilung des Beschlusses nur dann zuzustellen, wenn das Protokoll für die Beurtheilung der Gesetzmäßigkeit des gefaßten Beschlusses wesentliche aus dem Beschlusse selbst nicht ersichtliche Angaben enthält.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12037740","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 54","id":"NOR12038085","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 §. 54.
 (1) Der Antrag auf Executionsbewilligung muss neben den sonst vorgeschriebenen besonderen Angaben und Belegen enthalten:
@@ -480,7 +470,8 @@ Im Executionsverfahren können die Parteien und sonstigen Betheiligten sowohl in
 anzugeben;
 - 3. die Bezeichnung der anzuwendenden Executionsmittel und bei
 Execution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Execution geführt werden soll, sowie des Ortes, wo sich dieselben befinden, und endlich alle jene Angaben, welche nach Beschaffenheit des Falles für die vom bewilligenden Gerichte oder vom Executionsgerichte im Interesse der Executionsführung zu erlassenden Verfügungen von Wichtigkeit sind.
-(2) Stützt sich der Antrag auf einen der im § 1 Z 8, 10, 12 und 14 angeführten Executionstitel oder auf den von einem Strafgerichte erlassenen Strafbeschluss (§. 1 Z. 9), so muss vom betreibenden Gläubiger eine Bestätigung der erkennenden oder verfügenden Behörde darüber beigebracht werden, dass die Entscheidung oder Verfügung einem die Vollstreckbarkeit hemmenden Rechtszuge nicht unterliegt. Bei Schiedssprüchen (§ 1 Z 16) ist eine Bestätigung der Rechtskraft und der Vollstreckbarkeit im Sinn des § 594 Abs. 2 ZPO beizubringen.
+(2) Dem Exekutionsantrag ist eine Ausfertigung des Exekutionstitels samt Bestätigung der Vollstreckbarkeit anzuschließen, bei einem rechtskräftig für vollstreckbar erklärten ausländischen Exekutionstitel auch die Vollstreckbarerklärung samt Bestätigung der Rechtskraft dieser Entscheidung. Eine Bestätigung der Vollstreckbarkeit ist bei Beschlüssen, mit denen die Exekutionskosten bestimmt werden, bei Vergleichen und bei vollstreckbaren Notariatsakten nicht erforderlich.
+(3) Fehlt im Exekutionsantrag das gesetzlich vorgeschriebene Vorbringen oder sind ihm nicht alle vorgeschriebenen Urkunden angeschlossen, so ist der Schriftsatz zur Verbesserung zurückzustellen.
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR12020977","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -492,6 +483,58 @@ Execution auf das Vermögen, die Bezeichnung der Vermögenstheile, auf welche Ex
 - 2. die Zustellung von Ausfertigungen von Schriftsätzen an den Gegner (§ 80 Abs. 1 ZPO) kann entfallen, wenn der Inhalt des Schriftsatzes in der Erledigung des Gerichts vollständig wiedergegeben wird;
 - 3. ergeht ein Auftrag zur Verbesserung einer Eingabe, weil sich der Antragsteller nicht des hiefür eingeführten Formblatts bedient hat, so ist diesem Auftrag das entsprechende Formblatt anzuschließen;
 - 4. § 453a Z 6 ZPO und § 89e Abs. 1 GOG sind sinngemäß anzuwenden.
+
+## § 54b
+<!-- {"label":"§ 54b","id":"NOR12038086","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Vereinfachtes Bewilligungsverfahren
+§ 54b. (1) Das Gericht hat über einen Exekutionsantrag im vereinfachten Bewilligungsverfahren zu entscheiden, wenn
+- 1. der betreibende Gläubiger Exekution wegen Geldforderungen, nicht jedoch auf das unbewegliche Vermögen beantragt,
+- 2. die hereinzubringende Forderung an Kapital 100 000 S nicht übersteigt; Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind,
+- 3. die Vorlage anderer Urkunden als des Exekutionstitels nicht vorgeschrieben ist,
+- 4. sich der betreibende Gläubiger auf einen inländischen oder rechtskräftig für vollstreckbar erklärten ausländischen Exekutionstitel stützt und
+- 5. der betreibende Gläubiger nicht bescheinigt hat, daß ein vorhandenes Exekutionsobjekt durch Zustellung der Exekutionsbewilligung vor Vornahme der Pfändung der Exekution entzogen würde.
+(2) Im vereinfachten Bewilligungsverfahren gilt folgendes:
+- 1. Der Exekutionsantrag hat die Angaben nach § 7 Abs. 1 zu enthalten; es ist auch der Tag zu nennen, an dem die Bestätigung der Vollstreckbarkeit erteilt wurde.
+- 2. Der betreibende Gläubiger braucht dem Exekutionsantrag keine Ausfertigung des Exekutionstitels anzuschließen.
+- 3. Das Gericht hat nur auf Grund der Angaben im Exekutionsantrag zu entscheiden. Bestehen auf Grund der Angaben im Exekutionsantrag oder gerichtsbekannten Tatsachen Bedenken, ob ein die Exekution deckender Exekutionstitel samt Bestätigung der Vollstreckbarkeit besteht, so hat das Gericht den betreibenden Gläubiger vor der Entscheidung aufzufordern, binnen fünf Tagen eine Ausfertigung des Exekutionstitels samt Bestätigung der Vollstreckbarkeit vorzulegen.
+
+## § 54c
+<!-- {"label":"§ 54c","id":"NOR12038087","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Einspruch**
+§ 54c. (1) Gegen die im vereinfachten Bewilligungsverfahren ergangene Exekutionsbewilligung steht dem Verpflichteten der Einspruch zu. Mit diesem kann nur geltend gemacht werden, daß ein die bewilligte Exekution deckender Exekutionstitel samt Bestätigung der Vollstreckbarkeit fehlt oder daß der Exekutionstitel nicht mit den im Exekutionsantrag enthaltenen Angaben darüber übereinstimmt. Rechtsbehelfe und Rechtsmittel, mit denen diese Mängel innerhalb der Einspruchsfrist geltend gemacht werden, sind als Einspruch zu behandeln.
+(2) Die Einspruchsfrist beträgt 14 Tage. Sie beginnt mit Zustellung der schriftlichen Ausfertigung des Bewilligungsbeschlusses an den Verpflichteten.
+(3) Die Erhebung des Einspruchs hemmt nicht den Vollzug der bewilligten Exekution. Wenn über den Einspruch bis zur Vornahme von Verwertungshandlungen nicht rechtskräftig entschieden ist, hat das Exekutionsgericht von Amts wegen mit dem weiteren Vollzug bis zum Eintritt der Rechtskraft dieser Entscheidung innezuhalten.
+
+## § 54d
+<!-- {"label":"§ 54d","id":"NOR12038088","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Auftrag zur Vorlage des Exekutionstitels**
+§ 54d. (1) Wenn der Verpflichtete rechtzeitig Einspruch erhebt, ist dem betreibenden Gläubiger aufzutragen, eine Ausfertigung des im Exekutionsantrag genannten Exekutionstitels samt Bestätigung der Vollstreckbarkeit binnen fünf Tagen vorzulegen. Diese Frist beginnt mit Zustellung des Vorlageauftrags.
+(2) Das Exekutionsgericht kann auch auf andere Art prüfen, ob der im Exekutionsantrag genannte Exekutionstitel samt Bestätigung der Vollstreckbarkeit vorliegt.
+
+## § 54e
+<!-- {"label":"§ 54e","id":"NOR12038089","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Einstellung der Exekution
+§ 54e. (1) Das Exekutionsverfahren ist unter gleichzeitiger Aufhebung aller bis dahin vollzogenen Exekutionsakte auch dann einzustellen, wenn
+- 1. der betreibende Gläubiger dem Vorlageauftrag nach § 54d Abs. 1 nicht rechtzeitig nachkommt oder
+- 2. der Exekutionstitel nicht mit den im Exekutionsantrag enthaltenen Angaben darüber übereinstimmt.
+(2) Tritt der Einstellungsgrund nur hinsichtlich eines Teils der Exekution ein, so ist diese verhältnismäßig einzuschränken.
+
+## § 54f
+<!-- {"label":"§ 54f","id":"NOR12038090","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Schadenersatz
+§ 54f. (1) Wird die Exekution bewilligt, ohne daß der betreibende Gläubiger über den im Exekutionsantrag genannten Exekutionstitel samt Bestätigung der Vollstreckbarkeit verfügt, so hat er dem Verpflichteten alle verursachten Vermögensnachteile zu ersetzen.
+(2) Das Exekutionsgericht hat auf Antrag des Verpflichteten die Höhe des Ersatzes nach freier Überzeugung (§ 273 ZPO) festzusetzen. Nach Eintritt der Rechtskraft findet auf Grund dieses Beschlusses Exekution auf das Vermögen des betreibenden Gläubigers statt.
+
+## § 54g
+<!-- {"label":"§ 54g","id":"NOR12038091","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Mutwillensstrafe
+§ 54g. Wurde die Exekutionsbewilligung mutwillig erwirkt, so ist dem betreibenden Gläubiger überdies eine vom Gericht mit Rücksicht auf die besonderen Umstände des Einzelfalls, insbesondere auf die Höhe des zu Unrecht in Exekution gezogenen Betrags, zu bemessende Mutwillensstrafe von mindestens 1 000 S aufzuerlegen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12020978","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -580,10 +623,15 @@ Recurs.
 (2) § 517 ZPO gilt nicht für die Exekution auf das unbewegliche Vermögen, für Beschlüsse, mit denen über die Bewilligung, Einstellung, Aufschiebung oder Fortsetzung der Exekution, eine Geldstrafe oder eine Haft entschieden wird, sowie für die im § 402 aufgezählten Beschlüsse.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12020989","since":"1898-01-01"} -->
+<!-- {"label":"§ 66","id":"NOR12038093","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 66.
-Gegen Beschlüsse, durch welche Tagsatzungen anberaumt oder erstreckt werden oder eine Einvernehmung der Parteien oder der sonst am Executionsverfahren betheiligten Personen angeordnet wird, sowie gegen die zur Durchführung einzelner Executionsacte an die Vollstreckungsorgane erlassenen Aufträge ist ein abgesondertes Rechtsmittel nicht gestattet.
+§ 66. (1) Gegen Beschlüsse, durch die
+- 1. Tagsatzungen anberaumt oder erstreckt werden oder
+- 2. eine Einvernehmung der Parteien oder der sonst am Exekutionsverfahren beteiligten Personen angeordnet wird oder
+- 3. der Auftrag zur Vorlage des Exekutionstitels nach § 54b Abs. 2 oder § 54d Abs. 1 erteilt wird, sowie
+- 4. gegen die zur Durchführung einzelner Exekutionsakte an die Vollstreckungsorgane erlassenen Aufträge
+ist ein abgesondertes Rechtsmittel nicht gestattet.
+(2) Die Höhe einer aufgetragenen Sicherheitsleistung kann nur dann angefochten werden, wenn sie 15 000 S übersteigt.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12020990","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -600,21 +648,21 @@ Beschwerden über die Art des Executionsvollzuges.
 Wer sich durch einen Vorgang des Executionsvollzuges, insbesondere durch das vom Vollstreckungsorgane bei einer Amtshandlung beobachtete Verfahren oder durch die Verweigerung oder Verzögerung einer Executionshandlung für beschwert erachtet, kann von dem mit der Aufsicht über die Gerichtskanzlei betrauten richterlichen Beamten, von dem Executionscommissär oder von dem Vorsteher des Executionsgerichtes, wenn aber das Vollstreckungsorgan, dessen Verhalten zur Beschwerdeführung Anlass gibt, von einem anderen Gerichte beauftragt wurde, auch von letzterem dawider Abhilfe verlangen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12020992","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
+<!-- {"label":"§ 69","id":"NOR12038095","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 Ersuchen an eine Behörde.
 §. 69.
-(1) Wenn der Vollzug der bewilligten Execution nicht dem Gerichte zusteht, welches die Execution bewilligt hat, so hat letzteres das zum Einschreiten als Executionsgericht berufene Gericht von amtswegen um den Executionsvollzug zu ersuchen. Ist das Executionsgericht einstweilen noch nicht bekannt, so kann dennoch das Ersuchen auf Antrag des betreibenden Gläubigers, und zwar ohne Benennung des Executionsgerichtes, ausgefertigt und dem Gläubiger behufs Aushändigung an dasjenige Gericht übergeben werden, das nach Gestaltung der Verhältnisse zum Einschreiten als Executionsgericht berufen sein wird. Das auf diese Art ersuchte Executionsgericht hat dem Gerichte, das die Execution bewilligt hat, von dem Empfange des Ersuchens Mittheilung zu machen.
-(2) Das Executionsgericht hat mit der Erlassung der erforderlichen Ersuchschreiben von amtswegen vorzugehen, wenn sich im Laufe eines Executionsverfahrens die Nothwendigkeit ergibt, behufs Vornahme einzelner, außerhalb des Sprengels des Executionsgerichtes zu bewirkender Executionsmaßregeln oder überhaupt zur Erledigung eines anhängigen Executionsverfahrens die Mitwirkung eines anderen Gerichtes in Anspruch zu nehmen, oder wenn während eines Executionsverfahrens die Mitwirkung anderer Behörden nothwendig wird. Die Inanspruchnahme eines anderen Gerichts ist im Fall des § 25 Abs. 1 Satz 2 nicht zulässig.
-(3) Bei Ersuchen, welche an außerhalb des Geltungsgebietes dieses Gesetzes befindliche Behörden gerichtet werden, sind die besonderen Vorschriften zu beobachten, die für den geschäftlichen Verkehr mit denselben bestehen.
+(1) Wenn der Vollzug der bewilligten Execution nicht dem Gerichte zusteht, welches die Execution bewilligt hat, so hat letzteres das zum Einschreiten als Executionsgericht berufene Gericht von amtswegen um den Executionsvollzug zu ersuchen.
+(2) Das Executionsgericht hat mit der Erlassung der erforderlichen Ersuchschreiben von amtswegen vorzugehen, wenn sich im Laufe eines Executionsverfahrens die Nothwendigkeit ergibt, behufs Vornahme einzelner, außerhalb des Sprengels des Executionsgerichtes zu bewirkender Executionsmaßregeln oder überhaupt zur Erledigung eines anhängigen Executionsverfahrens die Mitwirkung eines anderen Gerichtes in Anspruch zu nehmen, oder wenn während eines Executionsverfahrens die Mitwirkung anderer Behörden nothwendig wird.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 519/1995)
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12020993","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 70","id":"NOR12038096","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 70.
+**§. 70.**
 (1) Von der Erhebung des Recurses gegen die Executionsbewilligung ist das Executionsgericht durch das ersuchende Gericht nur dann zu benachrichtigen, wenn letzteres infolge des Recurses die Vollziehung des angefochtenen Beschlusses aufgeschoben hat. Die rechtskräftige Erledigung des Recurses ist dem Executionsgerichte nicht nur in diesem Falle, sondern jedesmal zur Kenntnis zu bringen, wenn der die Execution bewilligende Beschluss infolge des Recurses aufgehoben oder abgeändert worden ist.
 (2) Das Executionsgericht hat sodann je nach dem Inhalte der ihm zukommenden Mittheilungen alle zur Fortsetzung oder zur Einstellung, Einschränkung oder Aufschiebung des Executionsvollzuges erforderlichen Anordnungen zu erlassen.
-(3) Ein gemäß §. 69 Absatz 1, dem betreibenden Gläubiger zur Bestellung übergebenes Ersuchen ist diesem abzufordern, wenn die Aufhebung oder Abänderung des Beschlusses, durch den die Execution bewilligt wurde, erfolgt, bevor das Ersuchschreiben dem Executionsgerichte ausgehändigt wurde.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 519/1995)
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12020994","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -636,11 +684,11 @@ Bekanntmachung durch Edict.
 (2) Aufforderungen und Mittheilungen, welche wegen Abwesenheit der Person, an welche sie zu richten sind, nicht mündlich geschehen können, sind derselben schriftlich zuzustellen. Die Befolgung dieser Vorschrift ist im Protokolle zu bemerken.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12020996","since":"1898-01-01"} -->
+<!-- {"label":"§ 73","id":"NOR12038097","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-Executionsacten.
-§. 73.
-Die Parteien und alle sonstigen Betheiligten können Einsicht in die das Executionsverfahren betreffenden Acten begehren und auf ihre Kosten von einzelnen Actenstücken Abschriften verlangen. Solche Einsicht- und Abschriftnahme kann auch dritten Personen, insoweit sie ein rechtliches Interesse glaubhaft machen, vom Vorsteher des Executionsgerichtes gestattet werden. Durch die Abschriftnahme dürfen jedoch die gerade dringend benöthigten Actenstücke dem Vollstreckungsorgane nicht entzogen werden.
+**Executionsacten.**
+**§. 73.**
+Die Parteien und alle sonstigen Betheiligten können Einsicht in die das Executionsverfahren betreffenden Acten begehren und auf ihre Kosten von einzelnen Actenstücken Abschriften verlangen. Solche Einsicht- und Abschriftnahme kann auch dritten Personen, insoweit sie ein rechtliches Interesse glaubhaft machen, gestattet werden. Durch die Abschriftnahme dürfen jedoch die gerade dringend benöthigten Actenstücke dem Vollstreckungsorgane nicht entzogen werden.
 
 ## § 73a
 <!-- {"label":"§ 73a","id":"NOR12021358","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
@@ -653,18 +701,20 @@ Exekutionsverfahrens
 (4) Die Gebühren für Abfragen nach Abs. 1 bestimmt der Bundesminister für Justiz unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand durch Verordnung.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12020997","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 74","id":"NOR12038098","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 Kosten der Execution.
 §. 74.
-(1) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, hat der Verpflichtete dem betreibenden Gläubiger auf dessen Verlangen alle ihm verursachten, zur Rechtsverwirklichung nothwendigen Kosten des Executionsverfahrens zu erstatten; welche Kosten nothwendig sind, hat das Gericht nach sorgfältiger Erwägung aller Umstände zu bestimmen. Der § 54a ZPO ist auf die Kosten des Exekutionsverfahrens nicht anzuwenden. Ob und in welcher Höhe die vom betreibenden Gläubiger gezahlten Vollzugs- und Wegegebühren zu erstatten sind, ist auch ohne Verlangen zu bestimmen.
+(1) Sofern nicht für einzelne Fälle etwas anderes angeordnet ist, hat der Verpflichtete dem betreibenden Gläubiger auf dessen Verlangen alle ihm verursachten, zur Rechtsverwirklichung nothwendigen Kosten des Executionsverfahrens zu erstatten; welche Kosten nothwendig sind, hat das Gericht nach sorgfältiger Erwägung aller Umstände zu bestimmen. Der § 54a ZPO ist auf die Kosten des Exekutionsverfahrens nicht anzuwenden. Ob und in welcher Höhe die vom betreibenden Gläubiger gezahlten Vollzugs- und Wegegebühren zu erstatten sind, ist auch ohne Verlangen zu bestimmen. Übersteigt bei einer Exekution auf bewegliche körperliche Sachen die hereinzubringende Forderung an Kapital 30 000 S - Prozeßkosten oder Nebengebühren sind nur dann zu berücksichtigen, wenn sie allein Gegenstand des durchzusetzenden Anspruchs sind -, so sind die Kosten der Beteiligung am Exekutionsvollzug bis zur Pfändung zur Rechtsverwirklichung notwendig, bei geringeren Forderungen jedoch nicht.
 (2) Der Anspruch auf Ersatz der nicht schon rechtskräftig zuerkannten Exekutionskosten erlischt, wenn deren Bestimmung nicht binnen vier Wochen begehrt wird. Die Frist beginnt mit der Beendigung oder Einstellung der Exekution zu laufen. Entstehen jedoch Kosten erst danach, so gilt § 54 Abs. 2 ZPO.
+(3) Bei der Exekution auf bewegliche körperliche Sachen sind die nach Bewilligung der Exekution entstandenen Kosten erst nach Bericht des Vollstreckungsorgans zu bestimmen.
+(4) Beschlüsse, mit denen die Exekutionskosten bestimmt werden, sind ab deren Erlassung vollstreckbar.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12020998","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 75","id":"NOR12038099","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 §. 75.
-Wenn ein Executionsverfahren aus einem der in den §§. 35, 36 und 39 Z. 1 und 9 angeführten Gründe eingestellt wird oder dessen Einstellung aus anderen, dem betreibenden Gläubiger bei Stellung des Antrages auf Executionsbewilligung oder bei Beginn des Executionsvollzuges schon bekannten Gründen erfolgen musste, so hat der betreibende Gläubiger auf Ersatz der gesammten bis zur Einstellung aufgelaufenen Executionskosten keinen Anspruch.
+Wenn ein Executionsverfahren aus einem der in den §§ 35, 36 und 39 Abs. 1 Z 1, 9 und 10 sowie § 54e angeführten Gründe eingestellt wird oder dessen Einstellung aus anderen, dem betreibenden Gläubiger bei Stellung des Antrages auf Executionsbewilligung oder bei Beginn des Executionsvollzuges schon bekannten Gründen erfolgen musste, so hat der betreibende Gläubiger auf Ersatz der gesammten bis zur Einstellung aufgelaufenen Executionskosten keinen Anspruch.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12020999","since":"1898-01-01"} -->
@@ -687,69 +737,96 @@ Anwendung der Civilprocessordnung.
 Soweit in diesem Gesetze nichts anderes angeordnet ist, haben auch im Executionsverfahren die allgemeinen Bestimmungen der Civilprocessordnung über die Parteien, das Verfahren und die mündliche Verhandlung, über den Beweis, die Beweisaufnahme und über die einzelnen Beweismittel, über richterliche Beschlüsse und über das Rechtsmittel des Recurses zur Anwendung zu kommen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12021002","since":"1898-01-01"} -->
+<!-- {"label":"§ 79","id":"NOR12038100","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-Zweiter Titel.
-Execution auf Grund im Auslande errichteter
-Acte und Urkunden.
-§. 79.
-Auf Grund von Acten und Urkunden, die nicht zu den im §. 2 bezeichneten Executionstiteln gehören, aber außerhalb des Geltungsgebietes dieses Gesetzes errichtet und nach den daselbst geltenden gesetzlichen Bestimmungen executionsfähig sind, darf die Execution oder die Vornahme einzelner Executionshandlungen im Geltungsgebiete dieses Gesetzes nur dann und in dem Maße stattfinden, als die Gegenseitigkeit durch Staatsverträge oder durch darüber erlassene, im Reichsgesetzblatte kundgemachte Regierungserklärungen verbürgt ist.
+**Zweiter Titel**
+**Vollstreckbarerklärung und Anerkennung von Akten und Urkunden, die im Ausland errichtet wurden**
+§ 79. (1) Die Bewilligung der Exekution auf Grund von Akten und Urkunden, die im Ausland errichtet wurden und nicht zu den in § 2 bezeichneten Exekutionstiteln gehören (ausländische Exekutionstitel), setzt voraus, daß sie für Österreich für vollstreckbar erklärt wurden.
+(2) Akte und Urkunden sind für vollstreckbar zu erklären, wenn die Akte und Urkunden nach den Bestimmungen des Staates, in dem sie errichtet wurden, vollstreckbar sind und die Gegenseitigkeit durch Staatsverträge oder durch Verordnungen verbürgt ist.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12021003","since":"1898-01-01"} -->
+<!-- {"label":"§ 80","id":"NOR12038101","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 §. 80.
-Einem Executionsantrage, der sich auf ein Erkenntnis einer auswärtigen Gerichts- oder sonstigen Behörde oder auf einen vor diesen geschlossenen Vergleich gründet, ist überdies nur dann stattzugeben:
+Einem Antrag auf Vollstreckbarerklärung, der sich auf ein Erkenntnis eines ausländischen Gerichts oder einer sonstigen Behörde, auf einen vor diesen geschlossenen Vergleich oder auf eine ausländische öffentliche Urkunde gründet, ist überdies nur dann stattzugeben:
 - 1. wenn die Rechtssache nach Maßgabe der im Inlande über die Zuständigkeit geltenden Bestimmungen im auswärtigen Staate anhängig gemacht werden konnte;
 - 2. wenn die Ladung oder Verfügung, durch die das Verfahren vor dem auswärtigen Gerichte oder der auswärtigen Behörde eingeleitet wurde, der Person, wider welche Execution geführt werden soll, entweder in dem betreffenden auswärtigen Gebiete oder mittels Gewährung der Rechtshilfe in einem anderen Staatsgebiete oder im Inlande zu eigenen Handen zugestellt wurde;
 - 3. wenn das Erkenntnis gemäß dem darüber vorliegenden Zeugnisse der ausländischen Gerichts- oder sonstigen Behörde nach dem für letztere geltenden Rechte einem die Vollstreckbarkeit hemmenden Rechtszuge nicht mehr unterliegt.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12021004","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 81","id":"NOR12038102","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 81.
-Die Bewilligung der Execution oder der begehrten Executionshandlung ist ungeachtet des Vorhandenseins der in den §§. 79 und 80 angeführten Bedingungen zu versagen:
-- 1. wenn der Person, wider welche die Execution geführt werden soll, die Möglichkeit, sich an dem vor dem auswärtigen Gerichte oder der auswärtigen Behörde stattfindenden Verfahren zu betheiligen, infolge einer Unregelmäßigkeit dieses Verfahrens entzogen war;
-- 2. wenn durch die Execution eine Handlung erzwungen werden soll, welche nach dem Recht des Inlandes überhaupt unerlaubt oder doch nicht erzwingbar ist;
-- 3. (Anm.: Aufgehoben durch Art. V Z 10, BGBl. Nr. 135/1983)
-- 4. wenn vermittels der Execution oder der begehrten Executionshandlung ein Rechtsverhältnis zur Anerkennung oder ein Anspruch zur Verwirklichung gelangen soll, welchem durch das inländische Gesetz im Inlande aus Rücksichten der öffentlichen Ordnung oder der Sittlichkeit die Giltigkeit oder Klagbarkeit versagt ist.
+**Versagungsgründe**
+§ 81. Die Vollstreckbarerklärung ist ungeachtet des Vorhandenseins der in §§ 79 und 80 angeführten Bedingungen zu versagen:
+- 1. wenn es dem Antragsgegner wegen einer Unregelmäßigkeit des Verfahrens nicht möglich war, sich an dem vor dem ausländischen Gericht oder der ausländischen Behörde stattfindenden Verfahren zu beteiligen;
+- 2. wenn durch die Vollstreckbarerklärung eine Handlung erzwungen werden soll, die nach dem Recht des Inlands entweder überhaupt unerlaubt oder nicht erzwingbar ist;
+- 3. wenn durch die Vollstreckbarerklärung ein Rechtsverhältnis zur Anerkennung oder ein Anspruch zur Verwirklichung gelangen soll, dem durch das inländische Gesetz im Inland aus Rücksichten der öffentlichen Ordnung oder der Sittlichkeit die Gültigkeit oder Klagbarkeit versagt ist.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12021005","since":"1945-10-13","amended_by":"StGBl. Nr. 188/1945"} -->
+<!-- {"label":"§ 82","id":"NOR12038103","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 82.
-(1) Zur Bewilligung der beantragten Exekution oder Exekutionshandlung ist der Gerichtshof erster Instanz zuständig, bei welchem der Verpflichtete seinen allgemeinen Gerichtsstand in Streitsachen hat. Ist ein solcher für den Verpflichteten im Geltungsgebiete dieses Gesetzes nicht begründet, so ist die Exekutionsbewilligung bei dem Gerichtshofe erster Instanz anzusuchen, in dessen Sprengel das im § 18 und im § 19 bezeichnete Bezirksgericht gelegen ist.
-(2) Der Antrag kann vom betreibenden Gläubiger, von dem ausländischen Gerichte oder von einem anderen hiezu berufenen ausländischen öffentlichen Organe gestellt werden.
-(3) Das Gericht kann im Bedarfsfalle vor der Entscheidung über den Antrag die auswärtige Behörde, von welcher der Executionstitel herrührt oder welche die Bewilligung der Execution beantragt hat, um Aufklärung ersuchen.
+Zuständigkeit
+§ 82. Zur Vollstreckbarerklärung ist das Bezirksgericht zuständig, bei dem der Verpflichtete seinen Wohnsitz oder Sitz hat. Ist ein solcher im Inland nicht begründet, so ist um Vollstreckbarerklärung bei dem nach §§ 18 und 19 bezeichneten Bezirksgericht anzusuchen, in Wien bei dem Bezirksgericht, das für Exekutionssachen nach dem Bezirksgerichts-Organisationsgesetz für Wien zuständig ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12021006","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 83","id":"NOR12038104","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 83.
-(1) Wenn dem Antrage stattgegeben wird, ohne dass die in den §§. 79 bis 81 angeführten gesetzlichen Bedingungen der Executionsbewilligung vorhanden sind, kann derjenige, wider den die Execution bewilligt wurde, unbeschadet eines allfälligen Recurses, gegen die Executionsbewilligung Widerspruch erheben.
-(2) Der Widerspruch ist bei dem nach §. 82 in erster Instanz zur Bewilligung der Execution berufenen Gerichte, und zwar, sofern er sich nicht auf den Mangel der Gegenseitigkeit oder auf einen der im §. 81 Z. 2 bis 4 angeführten Gründe stützt, bei sonstigem Ausschlusse binnen vierzehn Tagen nach Zustellung der Executionsbewilligung zu erheben. Über den Widerspruch ist nach mündlicher Verhandlung durch Urtheil (§§. 461 ff. der Civilprocessordnung) zu entscheiden. Nach Erhebung des Widerspruches kann das Gericht auf Antrag die Aufschiebung der Execution anordnen.
-(3) Gegen die Entscheidung über einen wegen Bewilligung oder Verweigerung der Exekution erhobenen Rekurs ist ein weiterer Rekurs nicht deshalb unzulässig, weil das Gericht zweiter Instanz den angefochtenen erstgerichtlichen Beschluß zur Gänze bestätigt hat.
+**Verfahren**
+§ 83. (1) Über den Antrag auf Vollstreckbarerklärung ist ohne vorhergehende mündliche Verhandlung und ohne Einvernehmung des Gegners mit Beschluß zu entscheiden.
+(2) Soweit nicht in diesem Titel etwas anderes bestimmt ist, sind die Bestimmungen über die Exekution inländischer Akte und Urkunden sinngemäß anzuwenden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12021007","since":"1898-01-01"} -->
+<!-- {"label":"§ 84","id":"NOR12038105","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 84.
-Die vorstehenden Bestimmungen kommen nicht zur Anwendung, sofern in Staatsverträgen oder in Regierungserklärungen, die im Reichsgesetzblatte kundgemacht sind, über die Gewährung der Execution und die Voraussetzungen der Vollstreckbarkeit ausländischer executionsfähiger Acte und Urkunden abweichende Anordnungen enthalten sind.
+Rekurs und Widerspruch
+§ 84. (1) Wenn dem Antrag stattgegeben wird, ohne daß die in §§ 79 bis 81 angeführten gesetzlichen Bedingungen vorhanden sind, kann der Antragsgegner gegen die Vollstreckbarerklärung neben Rekurs auch Widerspruch erheben.
+(2) Der Widerspruch ist innerhalb eines Monats bei dem Gericht zu erheben, das für die Vollstreckbarerklärung in erster Instanz zuständig ist. Befindet sich der Wohnsitz oder Sitz des Verpflichteten nicht im Inland, so beträgt die Frist zwei Monate.
+(3) Über den Widerspruch ist nach mündlicher Verhandlung durch Urteil zu entscheiden. Auf das Verfahren sind die Bestimmungen über das Verfahren vor den Bezirksgerichten (§§ 431ff. ZPO) anzuwenden.
+(4) Für das Verfahren über einen Rekurs gegen einen Beschluß über einen Antrag auf Vollstreckbarerklärung ist § 521a ZPO sinngemäß anzuwenden.
+(5) Ist der ausländische Exekutionstitel nach den Rechtsvorschriften des Ursprungsstaates noch nicht rechtskräftig, so kann das Gericht, das über einen Rekurs oder Widerspruch des Antragsgegners zu entscheiden hat, auf dessen Antrag das Verfahren zur Vollstreckbarerklärung bis zum Eintritt der Rechtskraft des ausländischen Exekutionstitels unterbrechen. Das Gericht kann außerdem die Vornahme selbst der nach § 84a Abs. 2 bereits zulässigen Exekutionshandlungen davon abhängig machen, daß der betreibende Gläubiger eine vom Gericht nach freiem Ermessen zu bestimmende Sicherheit für den dem Verpflichteten durch die Exekutionshandlungen drohenden Schaden leistet. Vor Nachweis des gerichtlichen Erlags der zu leistenden Sicherheit darf mit dem Vollzug der Exekutionshandlungen nicht begonnen werden.
+(6) Gegen die Entscheidung über einen wegen der Erteilung oder Versagung der Vollstreckbarerklärung erhobenen Rekurs ist ein weiterer Rekurs nicht deshalb unzulässig, weil das Gericht zweiter Instanz die angefochtene erstgerichtliche Entscheidung zur Gänze bestätigt hat.
+
+## § 84a
+<!-- {"label":"§ 84a","id":"NOR12038106","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Exekutionsantrag und Vollzug**
+§ 84a. (1) Mit dem Antrag auf Vollstreckbarerklärung kann der Antrag auf Bewilligung der Exekution verbunden werden. Über beide Anträge hat das Gericht zugleich zu entscheiden.
+(2) Wenn bis zur Vornahme von Verwertungshandlungen über den Antrag auf Vollstreckbarerklärung nicht rechtskräftig entschieden ist, hat das Exekutionsgericht von Amts wegen mit dem weiteren Vollzug bis zum Eintritt der Rechtskraft dieser Entscheidung innezuhalten.
+
+## § 84b
+<!-- {"label":"§ 84b","id":"NOR12038107","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Wirkung der Vollstreckbarerklärung**
+§ 84b. Nach Eintritt der Rechtskraft der Vollstreckbarerklärung ist der ausländische Exekutionstitel wie ein inländischer zu behandeln. Ihm kommt aber nie mehr Wirkung als im Ursprungsstaat zu.
+
+## § 84c
+<!-- {"label":"§ 84c","id":"NOR12038108","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Aufhebung und Abänderung der Vollstreckbarerklärung**
+§ 84c. (1) Wird der Exekutionstitel im Ursprungsstaat nach Rechtskraft der Vollstreckbarerklärung aufgehoben oder abgeändert, so kann der Verpflichtete die Aufhebung oder Abänderung der Vollstreckbarerklärung beantragen. Dieser Antrag kann mit einem Antrag auf Einstellung oder Einschränkung der Exekution verbunden werden.
+(2) Über den Antrag auf Aufhebung oder Abänderung der Vollstreckbarerklärung hat das für die Vollstreckbarerklärung in erster Instanz zuständige Gericht nach Anhörung des betreibenden Gläubigers mit Beschluß zu entscheiden.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12021008","since":"1898-01-01"} -->
+<!-- {"label":"§ 85","id":"NOR12038109","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 85.
-Für die Vornahme und Durchführung einer auf Grund ausländischer executionsfähiger Acte und Urkunden bewilligten Executionshandlung oder Execution haben die Bestimmungen dieses Gesetzes zu gelten.
+**Anerkennung**
+§ 85. Wird die Feststellung beantragt, ob Akte und Urkunden anzuerkennen sind, die
+- 1. im Ausland errichtet wurden,
+- 2. eine vermögensrechtliche Angelegenheit zum Gegenstand haben und
+- 3. einer Vollstreckung nicht zugänglich sind,
+so sind die vorstehenden Bestimmungen sinngemäß anzuwenden.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12021009","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 86","id":"NOR12038110","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 86.
-(1) Die Vorschriften dieses Titels haben auch für die Execution auf Grund von executionsfähigen Acten und Urkunden zu gelten, die in den Ländern der ungarischen Krone errichtet wurden.
-(2) Im Bestande der verbürgten Gegenseitigkeit (§. 79) muss auf Grund gerichtlicher Erkenntnisse, die in den Ländern der ungarischen Krone gefällt wurden, und auf Grund von gerichtlichen Vergleichen, die daselbst abgeschlossen wurden, die Execution angeordnet werden, sofern nur:
-- 1. ein gerichtliches Zeugnis darüber beigebracht wird, dass das Erkenntnis einem die Vollstreckbarkeit hemmenden Rechtszuge nicht mehr unterliegt, und
-- 2. keiner der im §. 81 Z 2 bis 4 angeführten Versagungsgründe vorliegt.
+§ 86. Die vorstehenden Bestimmungen sind nicht anzuwenden, wenn in Staatsverträgen oder Verordnungen über die Voraussetzungen der Vollstreckbarerklärung oder Anerkennung ausländischer Akte und Urkunden abweichende Anordnungen enthalten sind.
+
+## § 86a
+<!-- {"label":"§ 86a","id":"NOR12038111","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+**Dritter Titel**
+**Exekution auf Grund von Akten und Urkunden supranationaler Organisationen**
+§ 86a. Akte und Urkunden supranationaler Organisationen, denen Österreich angehört, sind, unabhängig davon, ob sie im Geltungsgebiet oder außerhalb des Geltungsgebiets dieses Gesetzes errichtet worden sind, ausländischen Akten und Urkunden gleichgestellt.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12021010","since":"1898-01-01"} -->
@@ -765,14 +842,12 @@ Bewilligung und Vollzug.
 Zu Gunsten einer vollstreckbaren Geldforderung kann auf Antrag des betreibenden Gläubigers ein Pfandrecht an einer Liegenschaft des Verpflichteten oder einem diesem gehörigen Liegenschaftsantheile begründet werden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12021011","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+<!-- {"label":"§ 88","id":"NOR12038112","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-1. In einem öffentlichen Buche eingetragene Liegenschaften.
-§. 88.
+**1. In einem öffentlichen Buche eingetragene Liegenschaften.**
+**§. 88.**
 (1) Sofern die Liegenschaft in einem öffentlichen Buche eingetragen ist, erfolgt die Pfandrechtsbegründung durch bücherliche Einverleibung des Pfandrechtes.
-(2) Für die Bewilligung und den Vollzug der Einverleibung gelten die Bestimmungen des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39, mit der Maßgabe, dass:
-- 1. zur Bewilligung der Einverleibung nach Verschiedenheit des Exekutionstitels eines der im § 4 Z. 1, 3 und 4, bezeichneten Gerichte oder das Gericht zuständig ist, bei dem sich die Einlage befindet, in der die Einverleibung erfolgen soll.
-- 2. die Frist zur Einbringung von Recursen vierzehn Tage beträgt.
+(2) Für die Bewilligung und den Vollzug der Einverleibung gelten die Bestimmungen des Allgemeinen Grundbuchsgesetzes mit der Maßgabe, daß die Frist zur Einbringung von Rekursen 14 Tage beträgt.
 (3) Bei der bücherlichen Einverleibung des Pfandrechtes ist die Forderung, für die das Pfandrecht eingetragen wird, als vollstreckbare zu bezeichnen. Diese Einverleibung hat die Wirkung, dass wegen der vollstreckbaren Forderung auf die Liegenschaft oder den Liegenschaftsantheil unmittelbar gegen jeden späteren Erwerber derselben Execution geführt werden kann.
 
 ## § 89
@@ -2104,14 +2179,16 @@ Betrifft der Versteigerungsantrag das Recht zur Gewinnung von Erdharzen oder weg
 Nebst den im §. 133, Z. 1 und 2 geforderten Bescheinigungen ist in diesem Falle ein mit dem Datum seiner Ausfertigung versehener amtlicher Auszug aus dem Naphthabuche beizubringen, aus dem sich der letzte Stand dieses Buches in Ansehung des zu verssteigernden Gewinnungsrechtes ergibt.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR12021172","since":"1898-01-01"} -->
+<!-- {"label":"§ 249","id":"NOR12038113","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 Zweiter Titel.
 Execution auf das bewegliche Vermögen.
 Erste Abtheilung.
 Execution auf körperliche Sachen.
 §. 249.
-Die Execution auf bewegliche körperliche Sachen erfolgt durch Pfändung und Verkauf derselben.
+(1) Die Execution auf bewegliche körperliche Sachen erfolgt durch Pfändung und Verkauf derselben.
+(2) (Anm.: tritt mit 1. 7. 1996 in Kraft)
+(3) Im vereinfachten Bewilligungsverfahren dürfen Vollzugshandlungen frühestens 14 Tage nach Zustellung der Bewilligung der Exekution vorgenommen werden. Sonst ist der Beschluß, durch welchen die Pfändung bewilligt wurde, dem Verpflichteten erst bei Vornahme der Pfändung zuzustellen.
 
 ## § 250
 <!-- {"label":"§ 250","id":"NOR12021173","since":"1898-01-01"} -->
@@ -2148,14 +2225,14 @@ Der Execution sind ferner entzogen:
 (2) Auf das Bergwerkszubehör und das Zubehör von Schiffen und Flößen findet eine abgesonderte Execution nicht statt.
 
 ## § 253
-<!-- {"label":"§ 253","id":"NOR12021176","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 253","id":"NOR12038129","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 Pfändung.
 §. 253.
 (1) Die Pfändung der in der Gewahrsame des Verpflichteten befindlichen körperlichen Sachen wird dadurch bewirkt, dass das Vollstreckungsorgan dieselben in einem Protokolle verzeichnet und beschreibt (Pfändungsprotokoll).
 (2) In das Protokoll ist die Erklärung aufzunehmen, dass die verzeichneten Gegenstände zu Gunsten der vollstreckbaren Forderung des zu benennenden Gläubigers in Pfändung genommen wurden. Die Forderung ist im Protokolle nach Capital und Nebengebüren unter Bezugnahme auf den Executionstitel anzugeben. Die Pfändung kann nur für eine ziffermäßig bestimmte Geldsumme stattfinden; ziffermäßige Angabe der vom Verpflichteten zu leistenden Nebengebüren ist nicht nothwendig. Im Pfändungsprotokolle ist der Wohnort des Gläubigers und seines Vertreters anzugeben.
 (3) Behaupten dritte Personen bei der Pfändung an den im Protokolle verzeichneten Sachen solche Rechte, welche die Vornahme der Execution unzulässig machen würden, so sind diese Ansprüche im Pfändungsprotokolle anzumerken.
-(4) Der Beschluss, durch welchen die Pfändung bewilligt wurde, ist dem Verpflichteten bei Vornahme der Pfändung zuzustellen. Von dem Vollzuge der Pfändung sind der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, es sei denn, daß sie bei der Pfändung anwesend oder vertreten waren oder daß ihnen eine Ausfertigung des Versteigerungsediktes unverweilt zugestellt wird.
+(4) Von dem Vollzuge der Pfändung sind der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, es sei denn, daß sie bei der Pfändung anwesend oder vertreten waren oder daß ihnen eine Ausfertigung des Versteigerungsediktes unverweilt zugestellt wird.
 
 ## § 253a
 <!-- {"label":"§ 253a","id":"NOR12021177","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -2788,12 +2865,12 @@ Pfändung.
 (4) Der Drittschuldner kann das Zahlungsverbot mit Rekurs anfechten oder dem Exekutionsgericht anzeigen, daß die Exekutionsführung nach den darüber bestehenden Vorschriften unzulässig sei.
 
 ## § 294a
-<!-- {"label":"§ 294a","id":"NOR12021241","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 294a","id":"NOR12038176","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-Unbekannter Drittschuldner
-§ 294a. (1) Behauptet der Gläubiger, daß dem Verpflichteten Forderungen im Sinn des § 290 a zustünden, er jedoch den bzw. die Drittschuldner nicht kenne, so gelten nachstehende Besonderheiten:
+**Unbekannter Drittschuldner**
+§ 294a. (1) Behauptet der Gläubiger, daß dem Verpflichteten Forderungen im Sinn des § 290a zustünden, er jedoch den bzw. die Drittschuldner nicht kenne, so gelten nachstehende Besonderheiten:
 - 1. Der Drittschuldner muß im Exekutionsantrag nicht, die Forderung muß nicht näher bezeichnet sein. Es ist jedoch das Geburtsdatum des Verpflichteten anzugeben.
-- 2. Nach der Bewilligung der Exekution hat das Exekutionsgericht den Hauptverband der österreichischen Sozialversicherungsträger um die Bekanntgabe zu ersuchen, ob nach den bei ihm gespeicherten Daten (§ 31 Abs. 3 Z 15 ASVG) der Verpflichtete in einer Rechtsbeziehung steht, aus der ihm Forderungen im Sinn des § 290a zustehen können, und bejahendenfalls mit wem.
+- 2. Das Exekutionsgericht hat den Hauptverband der österreichischen Sozialversicherungsträger um die Bekanntgabe zu ersuchen, ob nach den bei ihm gespeicherten Daten (§ 31 Abs. 4 Z 3 ASVG) der Verpflichtete in einer Rechtsbeziehung steht, aus der ihm Forderungen im Sinn des § 290a zustehen können, und bejahendenfalls mit wem.
 - 3. Gibt der Hauptverband der österreichischen Sozialversicherungsträger einen oder mehrere mögliche Drittschuldner bekannt, so hat das Gericht mit den in § 294 vorgesehenen Zustellungen an den Verpflichteten und den bzw. die Drittschuldner vorzugehen.
 (2) Ein Exekutionsantrag nach Abs. 1 darf vor Ablauf eines Jahres nach seiner Einbringung nur dann wiederholt werden, wenn glaubhaft gemacht wird, daß der Verpflichtete inzwischen eine derartige Forderung erworben hat.
 (3) Die Meldebehörden haben Personen, die ihnen eine Ausfertigung eines Exekutionstitels oder eine Ablichtung hievon vorlegen, aus dem Melderegister Auskunft über das Geburtsdatum des im Exekutionstitel genannten Schuldners zu erteilen.
@@ -2899,6 +2976,12 @@ Kosten des Drittschuldners für seine Erklärung
 **Überweisung**
 § 303. (1) Die gepfändete Geldforderung ist dem betreibenden Gläubiger nach Maßgabe des für ihn begründeten Pfandrechts bis zur Höhe der vollstreckbaren Forderung auf Antrag zur Einziehung oder an Zahlungsstatt zu überweisen.
 (2) Der Antrag auf Überweisung ist mit dem Antrag auf Bewilligung der Pfändung zu verbinden. Über diese Anträge hat das Gericht zugleich zu entscheiden.
+
+## § 303a
+<!-- {"label":"§ 303a","id":"NOR12038177","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+Besonderheiten im vereinfachten Bewilligungsverfahren
+§ 303a. Wurde die Forderungsexekution im vereinfachten Bewilligungsverfahren bewilligt, so darf an den betreibenden Gläubiger erst vier Wochen nach Zustellung des Zahlungsverbots an den Drittschuldner geleistet oder der Betrag hinterlegt werden. Dies ist dem Drittschuldner bekanntzugeben.
 
 ## § 304
 <!-- {"label":"§ 304","id":"NOR12021253","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -3450,15 +3533,14 @@ Die Haft kann nicht vollzogen werden, so lange durch sie die Gesundheit des Verp
 (2) Der betreibende Gläubiger hat das zur Deckung der Kosten zu verwendende Vermögen des Verpflichteten sowie die deshalb anzuwendenden Executionsmittel im Sinne des §. 54 schon in dem ersten Antrage auf Executionsbewilligung zu bezeichnen.
 
 ## § 370
-<!-- {"label":"§ 370","id":"NOR12021321","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 370","id":"NOR12038178","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-Zweiter Theil.
-Sicherung.
-Erster Abschnitt.
-Executionshandlungen zur Sicherung von
-Geldforderungen (Execution zur Sicherstellung.)
-§. 370.
-Zur Sicherung von Geldforderungen kann auf Grund der von inländischen Civilgerichten in nicht streitigen Rechtsangelegenheiten erlassenen, einstweilen noch nicht vollziehbaren Verfügungen, sowie auf Grund von Endurtheilen und Zahlungsaufträgen inländischer Civilgerichte schon vor Eintritt ihrer Rechtskraft oder vor Ablauf der für die Leistung bestimmten Frist auf Antrag die Vornahme von Executionshandlungen bewilligt werden, wenn dem Gerichte glaubhaft gemacht wird, dass ohne diese die Einbringung der gerichtlich zuerkannten Geldforderung vereitelt oder erheblich erschwert werden würde oder dass zum Zwecke ihrer Einbringung das Urtheil im Auslande vollstreckt werden müsste.
+**Zweiter Theil.**
+**Sicherung.**
+**Erster Abschnitt.**
+**Executionshandlungen zur Sicherung von Geldforderungen (Execution zur Sicherstellung.)**
+**§. 370.**
+Zur Sicherung von Geldforderungen kann auf Grund der von inländischen Civilgerichten in nicht streitigen Rechtsangelegenheiten erlassenen, einstweilen noch nicht vollziehbaren Verfügungen, sowie auf Grund von Endurtheilen und Zahlungsaufträgen inländischer Civilgerichte schon vor Eintritt ihrer Rechtskraft oder vor Ablauf der für die Leistung bestimmten Frist auf Antrag die Vornahme von Executionshandlungen bewilligt werden, wenn dem Gerichte glaubhaft gemacht wird, dass ohne diese die Einbringung der gerichtlich zuerkannten Geldforderung vereitelt oder erheblich erschwert werden würde oder daß zum Zweck ihrer Einbringung das Urteil in Staaten vollstreckt werden müßte, die weder das Übereinkommen vom 27. September 1968 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen noch das Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen ratifiziert haben.
 
 ## § 371
 <!-- {"label":"§ 371","id":"NOR12021322","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -3494,11 +3576,11 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 (3) Die Beträge, welche bei der Zwangsverwaltung auf die zu sichernde Forderung entfallen oder im Wege der Einziehung der gepfändeten Forderung eingehen, sind insolange in gerichtlicher Verwahrung zu behalten, als nicht die Vollstreckbarkeit der Forderung oder der einzelnen Unterhaltsraten eingetreten ist oder die behufs Sicherung bewilligten Executionshandlungen aufgehoben worden sind.
 
 ## § 375
-<!-- {"label":"§ 375","id":"NOR12021327","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 375","id":"NOR12038179","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§. 375.
-(1) Zur Bewilligung von Exekutionshandlungen ist in den Fällen der §§ 370, 371 Z 1 bis 3, 371a und 372 das Prozeßgericht erster Instanz oder das Gericht, bei dem die Rechtsangelegenheit der freiwilligen Gerichtsbarkeit in erster Instanz anhängig war, im Fall des § 371 Z 4 das Exekutionsgericht zuständig. In den Fällen der §§ 370, 371 Z. 1 bis 3, 371a und 372 kann um die Bewilligung von Exekutionshandlungen auch beim Exekutionsgericht angesucht werden, wenn dem Antrag eine Ausfertigung der Entscheidung oder der Verfügung und eine Amtsbestätigung über die Erhebung der Berufung, der Revision oder des Widerspruchs (§ 371 Z. 1, § 371a) oder über die Anbringung des Wiedereinsetzungsantrags (§ 371 Z. 3) angeschlossen ist.
-(2) In dem bewilligenden Beschlusse ist der zu sichernde Betrag sammt Nebengebüren und durch Hinweisung auf den Umstand, von welchem der Eintritt der Vollstreckbarkeit des Anspruches abhängt, der Zeitraum anzugeben, für dessen Dauer die Sicherung gewährt wird.
+**§. 375.**
+(1) Zur Bewilligung von Exekutionshandlungen ist in den Fällen der §§ 370, 371 Z 1 bis 3, 371a und 372 das Prozeßgericht erster Instanz oder das Gericht, bei dem die Rechtsangelegenheit der freiwilligen Gerichtsbarkeit in erster Instanz anhängig war, im Fall des § 371 Z 4 das Exekutionsgericht zuständig. In den Fällen der §§ 370, 371 Z 1 bis 3, 371a und 372 kann um die Bewilligung von Exekutionshandlungen auch beim Exekutionsgericht angesucht werden, wenn dem Antrag eine Ausfertigung der Entscheidung oder der Verfügung und eine Amtsbestätigung über die Erhebung der Berufung, der Revision oder des Widerspruchs (§ 371 Z 1, § 371a) oder über die Anbringung des Wiedereinsetzungsantrags (§ 371 Z 3) angeschlossen ist.
+(2) In dem bewilligenden Beschlusse ist der zu sichernde Betrag sammt Nebengebüren und durch Hinweisung auf den Umstand, von welchem der Eintritt der Vollstreckbarkeit des Anspruches abhängt, der Zeitraum anzugeben, für dessen Dauer die Sicherung gewährt wird. §§ 54b bis 54f sind nicht anzuwenden.
 
 ## § 376
 <!-- {"label":"§ 376","id":"NOR12021328","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -3531,14 +3613,14 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 (2) Die Zulässigkeit einstweiliger Verfügungen wird dadurch nicht ausgeschlossen, dass der Anspruch der antragstellenden Partei (gefährdete Partei) ein betagter oder bedingter ist.
 
 ## § 379
-<!-- {"label":"§ 379","id":"NOR12021331","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 379","id":"NOR12038180","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 1. Zur Sicherung von Geldforderungen.
 §. 379.
 (1) Zur Sicherung von Geldforderungen sind einstweilige Verfügungen unstatthaft, soweit die Partei zu gleichem Zwecke die Vornahme von Executionshandlungen auf das Vermögen des Gegners erwirken kann (§. 370 ff.).
 (2) Sonst können zur Sicherung von Geldforderungen einstweilige Verfügungen getroffen werden:
 - 1. wenn wahrscheinlich ist, daß ohne sie der Gegner der gefährdeten Partei durch Beschädigen, Zerstören, Verheimlichen oder Verbringen von Vermögensstücken, durch Veräußerung oder andere Verfügungen über Gegenstände seines Vermögens, insbesondere durch darüber mit dritten Personen getroffene Vereinbarungen die Hereinbringung der Geldforderung vereiteln oder erheblich erschweren würde;
-- 2. wenn das Urteil im Auslande vollstreckt werden müßte.
+- 2. wenn das Urteil in Staaten vollstreckt werden müßte, die weder das Übereinkommen vom 27. September 1968 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen noch das Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen ratifiziert haben.
 (3) Zur Sicherung von Geldforderungen kann angeordnet werden:
 - 1. die Verwahrung und Verwaltung von beweglichen körperlichen Sachen des Gegners der gefährdeten Partei (§. 259 ff.), einschließlich der Hinterlegung von Geld;
 - 2. das gerichtliche Verbot der Veräußerung oder Verpfändung beweglicher körperlicher Sachen mit der Wirkung, dass eine verbotswidrige Veräußerung oder Verpfändung ungiltig ist, dafern nicht der Erwerber infolge sinngemäßer Anwendung der §§. 367 und 456 a. b. G. B. oder durch die Vorschriften der Artikel 306 und 307 des Handelsgesetzbuches geschützt ist;
@@ -3552,12 +3634,12 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 Soweit Ansprüche und Rechte der Exekution entzogen sind, können sie durch ein gerichtliches Verbot oder durch eine andere einstweilige, zur Sicherung einer Geldforderung angeordnete Verfügung nicht getroffen werden.
 
 ## § 381
-<!-- {"label":"§ 381","id":"NOR12021333","since":"1898-01-01"} -->
+<!-- {"label":"§ 381","id":"NOR12038181","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 **2. Zur Sicherung anderer Ansprüche.**
 **§. 381.**
 Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen werden:
-- 1. wenn zu besorgen ist, dass sonst die gerichtliche Verfolgung oder Verwirklichung des fraglichen Anspruches, insbesondere durch eine Veränderung des bestehenden Zustandes, vereitelt oder erheblich erschwert werden würde; als solche Erschwerung ist es anzusehen, wenn das Urtheil im Auslande vollstreckt werden müsste;
+- 1. wenn zu besorgen ist, dass sonst die gerichtliche Verfolgung oder Verwirklichung des fraglichen Anspruches, insbesondere durch eine Veränderung des bestehenden Zustandes, vereitelt oder erheblich erschwert werden würde; als solche Erschwerung ist es anzusehen, wenn das Urteil in Staaten vollstreckt werden müßte, die weder das Übereinkommen vom 27. September 1968 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen noch das Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen ratifiziert haben;
 - 2. wenn derartige Verfügungen zur Verhütung drohender Gewalt oder zur Abwendung eines drohenden unwiederbringlichen Schadens nöthig erscheinen.
 
 ## § 382

@@ -1677,12 +1677,13 @@ Die Veräußerung einer in Streit verfangenen Sache oder Forderung hat auf den P
 (5) Es ist weder eine Änderung der Klage noch eine Änderung der Partei, wenn die Parteibezeichnung auf diejenige Person richtiggestellt wird, von der oder gegen die nach dem Inhalt der Klage in einer jeden Zweifel ausschließenden Weise, etwa durch die Anführung der Bezeichnung ihres Unternehmens, das Klagebegehren erhoben worden ist. Eine solche Berichtigung ist in jeder Lage des Verfahrens auf Antrag oder von Amts wegen vorzunehmen, gegebenenfalls durch die Anwendung der §§ 84 und 85.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR12020371","since":"1898-01-01"} -->
+<!-- {"label":"§ 236","id":"NOR12038058","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-Zwischenantrag auf Feststellung.
-§. 236.
+**Zwischenantrag auf Feststellung.**
+**§. 236.**
 (1) Der Kläger kann ohne Zustimmung des Beklagten bis zum Schlusse der mündlichen Verhandlung, über welche das Urtheil ergeht, den Antrag stellen, dass ein im Laufe des Processes streitig gewordenes Rechtsverhältnis oder Recht, von dessen Bestehen oder Nichtbestehen die Entscheidung über das Klagebegehren ganz oder zum Theile abhängt, in dem über die Klage ergehenden oder in einem demselben vorausgehenden Urtheile festgestellt werde.
 (2) Diese Bestimmung kommt nicht zur Anwendung, wenn über den Gegenstand des neuen Antrages nur in einem besonderen, für Angelegenheiten dieser Art ausschließlich vorgeschriebenen Verfahren verhandelt werden kann, oder wenn die Vorschriften über die sachliche Zuständigkeit der Gerichte der beantragten Entscheidung entgegenstehen.
+(3) Ein neuer Antrag kann auch eine Anerkennung von Akten oder Urkunden, die im Ausland errichtet wurden (§§ 79 bis 86a EO) zum Gegenstand haben; in diesem Fall ist der Abs. 2 nicht anzuwenden.
 
 ## § 237
 <!-- {"label":"§ 237","id":"NOR12020372","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -3149,6 +3150,14 @@ Mahnverfahren
 (2) Ein Zahlungsbefehl darf nicht erlassen werden, wenn
 - 1. die Klage zurückzuweisen ist;
 - 2. nach den Angaben in der Klage oder offenkundig (§ 269) die Forderung nicht klagbar, noch nicht fällig, von einer Gegenleistung abhängig oder der Beklagte unbekannten Aufenthalts ist.
+
+## § 448a
+<!-- {"label":"§ 448a","id":"NOR12160314","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+
+§ 448a. (1) Hat eine Partei durch unrichtige oder unvollständige Angaben in der Klage die Erlassung eines bedingten Zahlungsbefehls über eine oder mehrere Forderungen samt Zinsen oder bestimmter Kosten erschlichen oder zu erschleichen versucht, insbesondere durch die Geltendmachung einer Nebenforderung im Sinn des § 54 Abs. 2 JN als Teil der Hauptforderung, ohne dies gesondert anzuführen, so hat das Prozeßgericht über sie eine Mutwillensstrafe von mindestens 1 000 Schilling zu verhängen.
+(2) Vermutet das Gericht insbesondere schon auf Grund der Klagsangaben, daß ein solcher bedingter Zahlungsbefehl erschlichen werden soll, so kann die Partei vorgeladen oder ihr die Klage mit der Anweisung zurückgestellt werden, die gleichzeitig zu bezeichnenden, für die Entkräftung der Vermutung erheblichen tatsächlichen Angaben zu machen.
+(3) Wird der Vorladung oder der Anweisung trotz vorheriger Bekanntgabe des drohenden Nachteils nicht oder nicht ausreichend entsprochen, so ist die anhängige beziehungsweise wieder eingebrachte Klage zurückzuweisen.
+(4) Gegen die nach Abs. 2 ergangenen Beschlüsse ist ein abgesondertes Rechtsmittel nicht statthaft.
 
 ## § 449
 <!-- {"label":"§ 449","id":"NOR12020589","since":"1983-05-01"} -->
