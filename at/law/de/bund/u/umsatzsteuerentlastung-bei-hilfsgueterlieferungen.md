@@ -33,11 +33,24 @@ language_status: "official"
 § 4. Die Umsätze sind auf Grund dieser Verordnung nicht aus der Umsatzsteuerpflicht auszuscheiden, wenn der Steuervorteil nicht den Zwecken der Hilfsaktion zugute kommt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12051937","since":"1992-12-12"} -->
+<!-- {"label":"§ 5","id":"NOR12052288","since":"1993-04-30","amended_by":"BGBl. Nr. 276/1993"} -->
 
 § 5. Gegenseitigkeit im Sinn des § 1 besteht im Verhältnis zu folgenden Staaten:
-- - GUS-Staaten (Russische Föderation, Ukraine, Republik Weißrußland, Republik Armenien, Republik Aserbaidschan, Republik Georgien, Republik Kasachstan, Turkmenistan, Republik Usbekistan, Republik Moldau, Republik Kirgistan und Republik Tadschikistan),
-- - Kroatien,
-- - Türkei,
-- - Tschechoslowakei und
-- - Rumänien.
+- - Armenien
+- - Aserbaidschan
+- - Bosnien-Herzegowina
+- - Georgien
+- - Kasachstan
+- - Kirgistan
+- - Kroatien
+- - Moldowa
+- - Rumänien
+- - Russische Föderation
+- - Slowakei
+- - Tadschikistan
+- - Tschechien
+- - Türkei
+- - Turkmenistan
+- - Ukraine
+- - Usbekistan und
+- - Weißrußland.
