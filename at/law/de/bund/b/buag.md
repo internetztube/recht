@@ -125,6 +125,29 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 
 § 13h. Für die Ansprüche auf Abfertigung gilt § 13 sinngemäß.
 
+## § 13i
+<!-- {"label":"§ 13i","id":"NOR40040277","since":"1997-01-01","amended_by":"BGBl. Nr. 754/1996"} -->
+
+**ABSCHNITT IIIa**
+**WINTERFEIERTAGSVERGÜTUNG**
+**Refundierung**
+§ 13i. (1) Arbeitgeber haben Anspruch auf pauschalierte Refundierung (Winterfeiertagsvergütung) der von ihnen an Arbeitnehmer für die gesetzlichen Feiertage am 25. und 26. Dezember sowie am 1. und 6. Jänner geleisteten Entgelte (§ 9 Abs. 1 bis 4 Arbeitsruhegesetz, BGBl. Nr. 144/1983) sowie der für die kollektivvertraglich geregelten arbeitsfreien Tage im Dezember geleisteten Entgelte durch die Urlaubs- und Abfertigungskasse unter den nachstehenden Voraussetzungen.
+(2) Die Höhe der Vergütung ist auf Grundlage des für den Arbeitnehmer im laufenden Kalenderjahr geltenden kollektivvertraglichen Stundenlohnes zuzüglich eines Zuschlags von 20% zu berechnen. Dabei ist die überwiegende Einstufung des Arbeitnehmers unter Berücksichtigung der letzten in diesen Zeitraum fallenden kollektivvertraglichen Lohnerhöhung heranzuziehen. Mangels einer kollektivvertraglichen Regelung des Stundenlohnes gilt der vereinbarte und der Urlaubs- und Abfertigungskasse gemeldete Stundenlohn als Berechnungsgrundlage. Jeder Winterfeiertag ist mit einem Fünftel der kollektivvertraglichen wöchentlichen Normalarbeitszeit zu bemessen. Als Winterfeiertage gelten nur jene Feiertage und arbeitsfreien Tage im Sinne des Abs. 1, die auf einen Tag von Montag bis Freitag fallen.
+(3) Dem Arbeitgeber gebührt die Winterfeiertagsvergütung für jene Arbeitnehmer, die während der Kalenderwochen, in die die Winterfeiertage fallen, bei der Urlaubs- und Abfertigungskasse gemeldet sind. Für Arbeitnehmer, deren Arbeitsverhältnis während dieses Zeitraumes beendet wird, hat der Arbeitgeber Anspruch auf Winterfeiertagsvergütung für jene Winterfeiertage, an denen diese Arbeitnehmer auf Grund eines aufrechten Arbeitsverhältnisses bei der Urlaubs- und Abfertigungskasse gemeldet sind.
+(4) Die Urlaubs- und Abfertigungskasse hat auf Grund der Meldungen nach § 22 die Winterfeiertagsvergütung nach Maßgabe des Abs. 3 für alle von einem Arbeitgeber beschäftigten Arbeitnehmer zu errechnen. Als Vergütung für die vom Arbeitgeber für die Feiertagsentgelte zu leistenden Sozialversicherungsbeiträge und gesetzlichen Abgaben (Nebenleistungen) steht diesem ein Pauschbetrag von 17% der überwiesenen Winterfeiertagsvergütung zu. Der errechnete Refundierungsbetrag samt Pauschbetrag ist mit Forderungen der Urlaubs- und Abfertigungskasse zu verrechnen; bestehen keine Forderungen, so ist der Refundierungsbetrag an den Arbeitgeber auszuzahlen.
+
+## § 13j
+<!-- {"label":"§ 13j","id":"NOR40040278","since":"1997-01-01","amended_by":"BGBl. Nr. 754/1996"} -->
+
+Ersatzweiser Anspruch des Arbeitnehmers
+§ 13j. (1) Arbeitnehmer, deren Arbeitsverhältnis, das dem Geltungsbereich der Winterfeiertagsregelung unterliegt, vor oder während der Winterfeiertage beendet wird und die keinen Anspruch auf Feiertagsentgelt aus einem anderen, nicht dem Geltungsbereich der Winterfeiertagsregelung unterliegenden Arbeitsverhältnis haben, haben Anspruch auf Abgeltung der Winterfeiertage gegenüber der Urlaubs- und Abfertigungskasse unter folgenden Voraussetzungen:
+- 1. Der Anspruch besteht nur für jene Winterfeiertage, für die kein Refundierungsanspruch des Arbeitgebers nach § 13i besteht; § 13i Abs. 2 letzter Satz ist anzuwenden.
+- 2. Für die Berechnung der Winterfeiertagsvergütung gilt § 13i Abs. 2 mit der Maßgabe, daß von der Vergütung ein Pauschalsatz von 30% pro Tag abzuziehen ist.
+- 3. Der Arbeitnehmer muß in dem den Winterfeiertagen vorangehenden Kalenderjahr - das ist das Kalenderjahr, in das die Winterfeiertage des Monats Dezember fallen - mindestens 26 Anwartschaftswochen (§ 6) erworben haben.
+- 4. Hat der Arbeitnehmer in dem den Winterfeiertagen vorangehenden Kalenderjahr weniger als 26 Anwartschaftswochen, mindestens aber 14 Anwartschaftswochen erworben, so hat er Anspruch auf aliquote Abgeltung der Winterfeiertage. Der aliquote Anspruch beträgt bei 14 bis 19 Anwartschaftswochen 50% und bei 20 bis 25 Anwartschaftswochen 75% der Vergütung gemäß Z 1 und 2. Der Anspruch auf Winterfeiertagsvergütung in einem Kalenderjahr ist jedenfalls mit dem Anspruch nach Z 1 begrenzt.
+(2) Der ersatzweise Anspruch auf Winterfeiertagsvergütung ist von der Urlaubskasse auf Grund der Meldungen nach § 22 festzustellen und an den Arbeitnehmer auf dessen Antrag, jedenfalls aber mit dem nach den Winterfeiertagen nächstfolgenden Urlaubsentgelt bzw. -abfindung auszuzahlen. Bei Auszahlung mit dem Urlaubsentgelt gebührt dem Arbeitgeber auch für die Winterfeiertagsvergütung der Pauschbetrag nach § 13i Abs. 4 zweiter Satz.
+(3) Die Urlaubs- und Abfertigungskasse, Sachbereich Winterfeiertagsvergütung, hat einen Beitrag an die Gebarung Arbeitsmarktpolitik zu zahlen, der der Summe der Abschläge gemäß Abs. 1 Z 2 in einem Geschäftsjahr entspricht. Der Beitrag ist mit Abschluß des Geschäftsjahres (1. April) zu entrichten.
+
 ## § 13k
 <!-- {"label":"§ 13k","id":"NOR40040279","since":"1996-07-01","amended_by":"BGBl. Nr. 417/1996"} -->
 
@@ -225,6 +248,26 @@ Meldepflicht; Vorschreibung der Zuschlagsleistungen
 Urlaubs- und Abfertigungskarte
 § 24. (1) Die Urlaubs- und Abfertigungskasse hat für jeden Arbeitnehmer eine Urlaubs- und Abfertigungskarte auszustellen. Diese hat außer dem Namen und Geburtsdatum insbesondere das für jeden Arbeitnehmer vorbehaltende Kennzeichnen und das Ausstellungsdatum zu enthalten. Der Arbeitgeber ist verpflichtet, bei der Erstattung der Meldung gemäß § 22 Abs. 2 sich dieser Angaben zu bedienen.
 (2) Die Urlaubs- und Abfertigungskarte ist für die Dauer des Arbeitsverhältnisses vom Arbeitgeber zu verwahren. Bei Beendigung des Arbeitsverhältnisses ist die Urlaubs- und Abfertigungskarte nach Eintragung der Dauer des Arbeitsverhältnisses dem Arbeitnehmer gegen Bestätigung mit den Arbeitspapieren auszufolgen. Der Arbeitnehmer hat die Urlaubs- und Abfertigungskarte dem neuen Arbeitgeber zu übergeben.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40040293","since":"1997-01-01","amended_by":"BGBl. Nr. 754/1996"} -->
+
+§25a. (1) Wird ein Betrieb übereignet, so haftet der Erwerber für Zuschläge, die sein Vorgänger zu zahlen gehabt hätte, unbeschadet der fortdauernden Haftung des Vorgängers sowie der Haftung des Betriebsnachfolgers nach §1409 ABGB unter Bedachtnahme auf §1409a ABGB und der Haftung des Erwerbers nach §25 des Handelsgesetzbuches für die Zeit von höchstens zwölf Monaten vom Tag des Erwerbes zurückgerechnet. Im Fall einer Anfrage bei der Urlaubs- und Abfertigungskasse haftet er jedoch nur mit dem Betrag, der ihm als Rückstand ausgewiesen worden ist. Leistet der Betriebsnachfolger der Aufforderung der Urlaubs- und Abfertigungskasse, den Rückstand seines Vorgängers binnen 14 Tagen zu bezahlen, nicht Folge, so hat die Urlaubs- und Abfertigungskasse einen Rückstandsausweis auszufertigen. §25 Abs.3 bis 8 gilt sinngemäß.
+(2) Abs.1 gilt nicht bei einem Erwerb aus einer Konkursmasse oder im Zuge eines Vollstreckungsverfahrens.
+(3) Geht der Betrieb auf
+- 1. einen Angehörigen des Betriebsvorgängers gemäß Abs.4,
+- 2. eine am Betrieb des Vorgängers wesentlich beteiligte Person gemäß Abs.5 oder
+- 3. eine Person mit wesentlichem Einfluß auf die Geschäftsführung des Betriebsvorgängers (zB Geschäftsführer, leitender Angestellter, Prokurist) über, so haftet dieser Betriebsnachfolger ohne Rücksicht auf das dem Betriebsübergang zugrunde liegende Rechtsgeschäft wie ein Erwerber gemäß Abs.1, solange er nicht nachweist, daß er die Zuschlagsschulden nicht kannte bzw. trotz seiner Stellung im Betrieb des Vorgängers nicht kennen konnte.
+(4) Angehörige gemäß Abs.3 Z1 sind:
+- 1. der Ehegatte;
+- 2. die Verwandten in gerader Linie und die Verwandten zweien und dritten Grades in der Seitenlinie, und zwar auch dann, wenn die Verwandtschaft auf einer unehelichen Geburt beruht;
+- 3. die Verschwägerten in gerader Linie und die Verschwägerten zweiten Grades in der Seitenlinie, und zwar auch dann, wenn die Schwägerschaft auf einer unehelichen Geburt beruht;
+- 4. die Wahl(Pflege)eltern und die Wahl(Pflege)kinder;
+- 5. der Lebensgefährte;
+- 6. unbeschadet der Z2 die im §32 Abs.2 der Konkursordnung genannten Personen.
+(5) Eine Person ist an einem Betrieb wesentlich beteiligt, wenn sie zu mehr als einem Viertel Anteil am Betriebskapital hat. Bei der Beurteilung des Anteiles am Betriebskapital ist der wahre wirtschaftliche Gehalt und nicht die äußere Erscheinungsform des Sachverhaltes maßgebend. Die §§22 bis 24 der Bundesabgabenordnung sind sinngemäß anzuwenden.
+(6) Stehen Wirtschaftsgüter, die einem Betrieb dienen, nicht im Eigentum des Betriebsinhabers, sondern im Eigentum einer der im Abs.4 genannten Personen, so haftet der Eigentümer der Wirtschaftsgüter mit diesen Gütern für die Zuschläge, solange er nicht nachweist, daß er die Zuschlagsschulden nicht kannte bzw. trotz seiner Stellung im Betrieb nicht kennen konnte.
+(7) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Zuschlagsschuldnern für die von diesen zu entrichtenden Zuschläge insoweit, als die Zuschläge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend. §25 Abs.3 bis 8 gilt sinngemäß.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40040294","since":"1989-08-01","amended_by":"BGBl. Nr. 363/1989"} -->
