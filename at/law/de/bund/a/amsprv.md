@@ -162,3 +162,8 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 <!-- {"label":"§ 6","id":"NOR12114178","since":"1997-07-09","amended_by":"BGBl. II Nr. 183/1997"} -->
 
 § 6. § 4 in der Fassung der Verordnung BGBl. II Nr. 183/1997 tritt mit 1. November 1998 in Kraft.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40002068","since":"1999-11-19","amended_by":"BGBl. II Nr. 431/1999"} -->
+
+§ 7. § 3 in der Fassung der Verordnung BGBl. II Nr. 431/1999 tritt mit 15. Jänner 2000 in Kraft.
