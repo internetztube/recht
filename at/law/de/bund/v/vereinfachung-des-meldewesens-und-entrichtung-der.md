@@ -18,9 +18,9 @@ language_status: "official"
 § 1. Für die nach § 40 des Arbeitslosenversicherungsgesetzes 1977 der Krankenversicherungspflicht unterliegenden Leistungsbezieher hat die An- und Abmeldung an den zuständigen Träger der Krankenversicherung mindestens einmal wöchentlich vom Bundesrechenamt im Wege des automationsunterstützten Datenaustausches zu erfolgen. Hiebei sind dem zuständigen Träger jene Daten zu übermitteln, die eine wesentliche Voraussetzung zur Durchführung der Aufgaben der Krankenversicherung bilden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12103693","since":"1988-01-28"} -->
+<!-- {"label":"§ 2","id":"NOR12109666","since":"1995-01-01","amended_by":"BGBl. Nr. 931/1994"} -->
 
-§ 2. Das Bundesministerium für Arbeit und Soziales hat Beiträge zur Krankenversicherung im Sinne des § 42 Abs. 1 und 2 des Arbeitslosenversicherungsgesetzes 1977 auf der Grundlage der Monatserfolgsnachweisungen des Bundes zu übermitteln. Die Bekanntgabe der Ermittlungsergebnisse hat bis zum Ende des Ermittlungsmonates zu erfolgen.
+§ 2. Das Arbeitsmarktservice hat Beiträge zur Krankenversicherung im Sinne des § 42 Abs. 1 und 2 des Arbeitslosenversicherungsgesetzes 1977 auf der Grundlage der Monatserfolgsnachweisungen des Bundes zu übermitteln. Die Bekanntgabe der Ermittlungsergebnisse hat bis zum Ende des Ermittlungsmonates zu erfolgen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12103695","since":"1988-01-28"} -->
