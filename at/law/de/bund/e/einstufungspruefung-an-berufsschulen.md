@@ -69,3 +69,9 @@ language_status: "official"
 **Verhinderung und Rücktritt des Prüfungskandidaten**
 § 11. (1) Ist ein Prüfungskandidat an der Ablegung der Prüfung in einem Prüfungsgebiet verhindert, so darf er dieses mit neuer Aufgabenstellung zu einem vom Schulleiter festzusetzenden Prüfungstermin nachholen. Ist ein Prüfungskandidat jedoch nur vorübergehend verhindert, so ist ihm nach Möglichkeit Gelegenheit zur Fortsetzung der Prüfung in dem betreffenden Prüfungsgebiet, erforderlichenfalls unter neuer Aufgabenstellung, zu geben.
 (2) Abs. 1 erster und zweiter Satz finden sinngemäß auf jene Fälle Anwendung, in denen der Prüfungskandidat von der Prüfung in einem Prüfungsgebiet zurücktritt. Nach Entgegennahme der Aufgabenstellung ist der Rücktritt nicht mehr zulässig; die betreffende Prüfung ist zu beurteilen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12120241","since":"1992-08-19","amended_by":"BGBl. Nr. 502/1992"} -->
+
+**Inkrafttreten**
+§ 12. § 3, § 4 Abs. 1 lit. c und 6 sowie § 10 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 502/1992 treten mit 1. September 1992 in Kraft.
