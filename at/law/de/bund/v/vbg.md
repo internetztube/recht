@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12116798","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 1","id":"NOR12117461","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
@@ -23,7 +23,7 @@ Anwendungsbereich
 (2) Auf Personen, die in einem Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach soweit anzuwenden, als nicht etwas anderes bestimmt ist.
 (3) Dieses Bundesgesetz findet keine Anwendung
 - 1. auf Personen, deren Dienstverhältnis durch das Gehaltskassengesetz 1959, BGBl. Nr. 254, das Schauspielergesetz, BGBl. Nr. 441/1922, oder das Hausbesorgergesetz, BGBl. Nr. 16/1970, geregelt ist;
-- 2. auf Personen, die unverhältnismäßig kurze Zeit, wenn auch regelmäßig, oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Das zuständige Bundesministerium kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, im Einvernehmen mit dem Bundesminister für Finanzen auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
+- 2. auf Personen, die unverhältnismäßig kurze Zeit, wenn auch regelmäßig, oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Das zuständige Bundesministerium kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
 - 3. auf Land- und Forstarbeiter;
 - 4. auf Bauarbeiter im Sinne des Bauarbeiter-Urlaubsgesetzes 1957, BGBl. Nr. 128;
 - 5. auf die in Berufsausbildung stehenden Ärzte (§ 3 Abs. 4 und und 5 des Ärztegesetzes 1984, BGBl. Nr. 373);
@@ -106,7 +106,7 @@ Wahrnehmung der Dienstgeberzuständigkeit
 (5) Die Zuständigkeit der Universitäten und der Universitäten für Künste zur weisungsfreien (autonomen) Besorgung der Dienstrechtsangelegenheiten ihrer Vertragsbediensteten bleibt durch die Abs. 1 bis 4 unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12116801","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 3","id":"NOR12117462","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Aufnahme
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -117,16 +117,12 @@ Aufnahme
 - 4. ein Lebensalter von mindestens 18 Jahren.
 (1a) Die Voraussetzung der fachlichen Eignung gemäß Abs. 1 Z 3 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
 (2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann
-- 1. der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen vom Erfordernis der österreichischen Staatsbürgerschaft,
-- 2. der zuständige Bundesminister vom Erfordernis des Mindestalters von 18 Jahren,
+- 1. der Dienstgeber vom Erfordernis der österreichischen Staatsbürgerschaft,
+- 2. der Dienstgeber vom Erfordernis des Mindestalters von 18 Jahren,
 - 3. die Bundesregierung von den Voraussetzungen des Abs. 1 Z 3
 in begründeten Ausnahmefällen absehen.
-(3) Ein Absehen von der Erfüllung des Erfordernisses der österreichischen Staatsbürgerschaft wird nur für die Einstufung und Verwendung sowie - bei Teilbeschäftigung - für das Beschäftigungsausmaß wirksam, die für den Vertragsbediensteten vorgesehen sind. Eine Änderung der Entlohnungsgruppe, der Beschäftigungsart oder eine Anhebung des Beschäftigungsausmaßes auf Vollbeschäftigung sind nur nach neuerlicher Maßnahme gemäß Abs. 2 Z 1 zulässig.
-(4) Abweichend vom Abs. 2 Z 1 bedarf das Absehen von den Voraussetzungen des Abs. 1 Z 1 bei Personen, die in die Entlohnungsgruppen v5, h4, h5, e, p 4 oder p 5 eingestuft werden oder einer dieser Entlohnungsgruppen weiterhin angehören, nicht des Einvernehmens mit dem Bundesminister für Finanzen. Ein Absehen ist nicht erforderlich, wenn der Vertragsbedienstete lediglich von einer
-der in diesem Absatz angeführten Entlohnungsgruppen in eine andere
-der in diesem Absatz angeführten Entlohnungsgruppen überstellt oder übergeleitet wird.
-(5) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 24, 27a, 28a und 28b zu berücksichtigen.
-(6) Abweichend vom Abs. 1 Z 4 gilt für Vertragsbedienstete der Entlohnungsgruppen v5, v4, h5, h4, e, d, p 5 und p 4 ein Lebensalter von mindestens 15 Jahren oder die Erfüllung der Schulpflicht. Eine Nachsicht von diesem Erfordernis ist nicht zulässig.
+(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 24, 27a, 28a und 28b zu berücksichtigen.
+(4) Abweichend vom Abs. 1 Z 4 gilt für Vertragsbedienstete der Entlohnungsgruppen v5, v4, h5, h4, e, d, p 5 und p 4 ein Lebensalter von mindestens 15 Jahren oder die Erfüllung der Schulpflicht. Eine Nachsicht von diesem Erfordernis ist nicht zulässig.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR12100161","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
@@ -443,10 +439,10 @@ Anfall und Einstellung des Entgeltes
 (5) Die Bestimmungen der Abs. 1 bis 4 sind auf die Kinderzulage sinngemäß anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12110527","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 18","id":"NOR12117464","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Auszahlung
-§ 18. (1) Das Monatsentgelt und die Kinderzulage sind für den Kalendermonat zu berechnen und am 15. jedes Monates oder, wenn dieser Tag kein Arbeitstag ist, am vorhergehenden Arbeitstag für den laufenden Kalendermonat, spätestens aber am Ende des Dienstverhältnisses auszuzahlen; eine vorzeitige Auszahlung ist zulässig, wenn sie aus organisatorischen Gründen, die mit der Durchführung der Auszahlung im Zusammenhang stehen, notwendig ist und überdies das Bundesministerium für Finanzen zugestimmt hat.
+§ 18. (1) Das Monatsentgelt und die Kinderzulage sind für den Kalendermonat zu berechnen und am 15. jedes Monats oder, wenn dieser Tag kein Arbeitstag ist, am vorhergehenden Arbeitstag für den laufenden Kalendermonat, spätestens aber am Ende des Dienstverhältnisses auszuzahlen.
 (2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 15. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 15. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 15. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 15. November auszuzahlen. Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen. Scheidet ein Vertragsbediensteter vor Ablauf eines Kalendervierteljahres aus dem Dienstverhältnis aus, so ist die Sonderzahlung binnen einem Monat nach Beendigung des Dienstverhältnisses auszuzahlen.
 (3) Ist der sich nach Durchführung der der auszahlenden Stelle obliegenden Abzüge ergebende Betrag nicht durch 10 Groschen teilbar, so sind Restbeträge bis einschließlich fünf Groschen zu vernachlässigen und Restbeträge von mehr als fünf Groschen als volle 10 Groschen auszuzahlen.
 (4) Der Vertragsbedienstete ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß das Monatsentgelt, die Kinderzulage und die Sonderzahlung spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen. Die im ersten Satz angeführte Verpflichtung gilt nicht für Vertragsbedienstete, die für den vorübergehenden Bedarf aufgenommen werden.
@@ -561,7 +557,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40019820","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40019821","since":"1999-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -1010,9 +1006,9 @@ Sonderurlaub während der Kündigungsfrist
 (3) Abs. 2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Gleitpension gemäß § 253c ASVG.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12116820","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 34","id":"NOR12117472","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Vorzeitige Auflösung des Dienstverhältnisses
+**Vorzeitige Auflösung des Dienstverhältnisses**
 § 34. (1) Das Dienstverhältnis kann, wenn es für bestimmte Zeit eingegangen wurde (§ 4 Abs. 3), vor Ablauf dieser Zeit, sonst aber ohne Einhaltung einer Kündigungsfrist von jedem Teil aus wichtigen Gründen gelöst werden.
 (2) Ein wichtiger Grund, der den Dienstgeber zur vorzeitigen Auflösung des Dienstverhältnisses (Entlassung) berechtigt, liegt insbesondere vor,
 - a) wenn sich nachträglich herausstellt, daß der Vertragsbedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die seine Aufnahme nach den Bestimmungen dieses Gesetzes oder anderer Vorschriften ausgeschlossen hätten;
@@ -1025,8 +1021,8 @@ Vorzeitige Auflösung des Dienstverhältnisses
 (4) Das gleiche gilt
 - 1. bei Vertragsbediensteten in einer gemäß § 6c Inländern vorbehaltenen Verwendung für den Fall des Verlustes der österreichischen Staatsbürgerschaft;
 - 2. bei anderen Vertragsbediensteten
-  - a) für den Fall des Verlustes der österreichischen Staatsbürgerschaft, wenn weder die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes gegeben ist noch die Nachsicht nach § 3 Abs. 2, 3 oder 4 vor dem Verlust erteilt worden ist,
-  - b) für den Fall des Verlustes der Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes, wenn nicht die Staatsangehörigkeit eines anderen vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes oder die österreichische Staatsbürgerschaft gegeben ist oder die Nachsicht nach § 3 Abs. 2, 3 oder 4 vor dem Verlust erteilt worden ist.
+  - a) für den Fall des Verlustes der österreichischen Staatsbürgerschaft, wenn weder die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lt. b erfaßten Landes gegeben ist noch die Nachsicht nach § 3 Abs. 2 vor dem Verlust erteilt worden ist,
+  - b) für den Fall des Verlustes der Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes, wenn nicht die Staatsangehörigkeit eines anderen vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes oder die österreichische Staatsbürgerschaft gegeben ist oder die Nachsicht nach § 3 Abs. 2 vor dem Verlust erteilt worden ist.
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
@@ -1145,7 +1141,7 @@ Ausschreibung und Besetzung freier Planstellen für Vertragslehrer
 (3) Bei Vertragslehrern mit einer Gesamtverwendungsdauer im Lehrberuf an einer im §26 Abs.2 Z1 lit.b angeführten Einrichtung im Ausmaß von weniger als sieben Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12113055","since":"1997-09-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 40","id":"NOR12117473","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas I L
 § 40. (1) Das Entlohnungsschema I L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
@@ -1170,7 +1166,7 @@ Personen, die je nach Verwendung die Befähigungsprüfung für Kindergärtnerinn
   - 2. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reifeprüfung an einer höheren Schule oder eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) und
   - b) eine Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung
 aufweisen.
-(5) Die Bestimmungen des § 4 Abs. 4 und 5 des BDG 1979 über die Nachsicht von Trennungserfordernissen sind auf Vertragslehrer des Entlohnungsschemas I L anzuwenden.
+(5) § 4 Abs. 4 und 5 BDG 1979 ist auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas I L anzuwenden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12116743","since":"1999-04-01","amended_by":"BGBl. I Nr. 9/1999"} -->
@@ -1328,7 +1324,7 @@ Entlohnungsschema I L
 (4) Stehen mehrere Vertragslehrer des Entlohnungsschemas II L gleichzeitig zur Einreihung in das Entlohnungsschema I L heran und können nicht alle verwendet werden, so sind zunächst jene in das Entlohnungsschema I L einzureihen, die die längere Verwendungsdauer als Lehrer aufweisen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12106635","since":"1993-02-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 43","id":"NOR12117475","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas II L
 § 43. (1) Das Entlohnungsschema II L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
@@ -1585,7 +1581,7 @@ Vertragslehrer
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf die im Abs. 1 angeführten Vertragslehrer nicht anzuwenden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12113059","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 51","id":"NOR12117655","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Vertragsassistenten
 § 51. (1) Vertragsassistenten sind Vertragsbedienstete des Bundes. Auf sie ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 und des § 30 Abs. 5 und 6 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
@@ -1595,7 +1591,7 @@ Vertragsassistenten
 - 2. für eine vorübergehende Verwendung zu Lasten einer von einem anderen Bundesbediensteten besetzten Planstelle, die nach den Bestimmungen des Stellenplanes für die Dauer eines Karenzurlaubes oder einer anderen Abwesenheit besetzt werden darf und die für eine Verwendung bestimmt ist, die zumindest der Verwendung eines Universitäts(Hochschul)assistenten oder eines Beamten des höheren Dienstes in wissenschaftlicher Verwendung entspricht, oder
 - 3. als vollbeschäftigter Vertragsassistent, wenn der Bewerber die Voraussetzungen für eine Ernennung zum Universitäts(Hochschul)assistenten mit Ausnahme des in § 4 Abs. 1 Z 4 BDG 1979 genannten Erfordernisses erfüllt und keine entsprechende Nachsicht gemäß § 4 Abs. 4 BDG 1979 erteilt worden ist.
 (4) Eine Beschäftigung als teilbeschäftigter Vertragsassistent ist nur in besonders begründeten Ausnahmefällen zulässig, in denen es Umstände in Forschung (Erschließung der Künste) und Lehre erfordern oder nur ein Teil einer Planstelle zur Verfügung steht. Das Beschäftigungsausmaß darf nicht unter der Hälfte und nicht über drei Viertel des für Vollbeschäftigte vorgesehenen Ausmaßes liegen.
-(5) Außer in den Fällen des Abs. 3 können Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, mit Zustimmung des Bundesministers für Finanzen abweichend vom § 3 als Vertragsassistenten aufgenommen werden. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 40 des Allgemeinen Hochschul-Studiengesetzes, § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983) ist nicht erforderlich.
+(5) Außer in den Fällen des Abs. 3 können Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, abweichend vom § 3 als Vertragsassistenten aufgenommen werden. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 70 des Universitäts-Studiengesetzes, BGBl. I Nr. 48/1997) ist nicht erforderlich.
 (6) Überdies dürfen Vertragsassistenten, deren Personalaufwand nicht vom Bund, sondern von einem Dritten getragen wird, vorübergehend weiterverwendet werden; Neuaufnahmen sind unzulässig.
 
 ## § 52
@@ -1742,7 +1738,7 @@ Abfertigung des Vertragsassistenten
 § 54f. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12113261","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
+<!-- {"label":"§ 55","id":"NOR12117485","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Abschnitt IV
 Sonderbestimmungen für Vertragsprofessoren an Universitäten und
@@ -1751,7 +1747,7 @@ Vertragsdozenten
 § 55. (1) Ein Vertragsassistent mit der Lehrbefugnis als Universitätsdozent (§ 27 Abs. 3 UOG 1993, § 35 Abs. 1 UOG) oder als Hochschuldozent (§ 18 AOG, BGBl. Nr. 25/1988) ist auf Ansuchen und unter Bindung der bisher innegehabten Planstelle mit Beginn des auf die Verleihung der Lehrbefugnis als Universitäts(Hochschul)dozent folgenden Semesters in die Entlohnungsgruppe der Vertragsdozenten zu überstellen, wenn die Lehrbefugnis für seine Verwendung als Vertragsassistent in Betracht kommt. Eine Änderung der organisationsrechtlichen Gruppenzugehörigkeit tritt hiedurch nicht ein.
 (2) Ein vor der Überstellung allenfalls noch gemäß § 52a zeitlich befristetes Dienstverhältnis wird mit dem Zeitpunkt der Überstellung zum Vertragsdozenten auf unbestimmte Zeit verlängert.
 (3) Auf Vertragsdozenten sind die §§ 155 bis 160a, 172, 172a und 172c sowie die Anlage 1 Z 20 des BDG 1979 anzuwenden.
-(4) Auf Vertragsdozenten ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 6, 3b, 4 Abs. 4, 4a, 9 bis 14, 20, 22 Abs. 2 bis 4, 27a Abs. 1 und 4 bis 7, 27d, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nichts anderes ergibt.
+(4) Auf Vertragsdozenten ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 9 bis 14, 20, 22 Abs. 2 bis 4, 27a Abs. 1 und 4 bis 7, 27d, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nichts anderes ergibt.
 (5) Personen, die am 1. Oktober 1997 in einem Dienstverhältnis als Vertragsassistent stehen und eine für ihre Verwendung in Betracht kommende Lehrbefugnis als Universitäts(Hochschul)dozent besitzen, gelten ab diesem Tag als Vertragsdozenten gemäß Abs. 1. Diese Vertragsdozenten sind vom Rektor der betreffenden Universität (Hochschule) vom Wirksamwerden der Überleitung schriftlich zu verständigen. Eine solche Überleitung unterbleibt, wenn der Vertragsassistent dem Rektor bis spätestens 30. September 1997 schriftlich mitteilt, daß er sie nicht wünscht.
 
 ## § 55a
@@ -1828,7 +1824,7 @@ Krankenanstalt
 (2) § 54e Abs. 2 bis 4 ist anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12116828","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 57","id":"NOR12117490","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Vertragsprofessoren
 Aufnahme
@@ -1839,9 +1835,9 @@ Aufnahme
 - 2. als teilbeschäftigter Vertragsprofessor oder
 - 3. wenn aus studienrechtlichen Gründen oder wegen der besonderen Bedingungen des zu vertretenden Faches nur eine vorübergehende Verwendung geboten ist oder
 - 4. wenn die Personalkosten für den Vertragsprofessor dem Bund von der Universität oder einer ihrer Einrichtungen aus Mitteln der Teilrechtsfähigkeit (§ 4 Abs. 7 UOG, § 3 Abs. 1a UOG 1993) ersetzt werden.
-(4) Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, können abweichend vom § 3 Abs. 2 mit Zustimmung des für die Angelegenheiten der Universitäten und Hochschulen zuständigen Bundesministers aufgenommen werden.
+(4) Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, können mit Zustimmung des für die Angelegenheiten der Universitäten und Universitäten der Künste zuständigen Bundesministers aufgenommen werden.
 (5) Auf Vertragsprofessoren sind die §§ 155 bis 160a, 165 und 167 sowie die Anlage 1 Z 19 BDG 1979 anzuwenden.
-(6) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 6, 3b, 4 Abs. 4, 4a, 5a bis 6c, 9 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28a bis c, 29, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+(6) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 5a bis 6c, 9 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28a bis c, 29, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR12113269","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
@@ -1978,7 +1974,7 @@ Vergütung für Vertragsbedienstete des Krankenpflegedienstes
 (2) Soweit in diesem Abschnitt nicht anderes bestimmt ist, gilt Abschnitt I auch für die Entlohnungsschemata v und h.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12117495","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 65","id":"NOR12117496","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Einteilung
 § 65. (1) Das Entlohnungsschema v umfaßt die Entlohnungsgruppen v1 bis v5, das Entlohnungsschema h umfaßt die Entlohnungsgruppen h1 bis h5.
@@ -2354,6 +2350,17 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 
 Exekutivdienstzulage und Vergütungen
 § 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1, 2, 4, 4a und 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
+
+## § 78a
+<!-- {"label":"§ 78a","id":"NOR12117503","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+Pensionskassenvorsorge
+§ 78a. (1) Der Bund hat allen
+- 1. Vertragsbediensteten der Entlohnungsschemata v und h und
+- 2. Beamten, auf deren öffentlich-rechtliches Dienstverhältnis gemäß § 136b Abs. 4 BDG 1979 die für Vertragsbedienstete des Bundes geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind,
+ab 1. Jänner 2000 eine Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes (BPG), BGBl. Nr. 282/1990, zu erteilen. Zu diesem Zweck hat der Bund einen Kollektivvertrag nach Abs. 2 in Verbindung mit § 3 BPG mit dem Österreichischen Gewerkschaftsbund - Gewerkschaft Öffentlicher Dienst sowie einen Pensionskassenvertrag nach § 15 PKG abzuschließen. Das BPG ist auch auf die in Z 2 angeführten Beamten anzuwenden.
+(2) Soweit dies zur Regelung der Pensionskassenvorsorge der in Abs. 1 genannten Bediensteten erforderlich ist, ist abweichend von § 1 Abs. 2 Z 3 des Arbeitsverfassungsgesetzes (ArbVG) und § 3 Abs. 1a Z 1 BPG ein Kollektivvertrag abzuschließen. Der Kollektivvertrag hat insbesondere Regelungen über die Errichtung der betrieblichen Pensionskasse sowie das Beitrags- und Leistungsrecht entsprechend dem BPG und PKG zu enthalten. Im übrigen finden auf diesen Kollektivvertrag die Bestimmungen des 1. Hauptstückes des I. Teiles des ArbVG Anwendung.
+(3) Der Bund wird hinsichtlich des Abschlusses des Kollektivvertrages durch den Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales, hinsichtlich des Abschlusses des Pensionskassenvertrages durch den Bundesminister für Finanzen vertreten.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12116844","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -2840,7 +2847,7 @@ erfüllt.
 (11) (Anm.: Vollziehungsklausel)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12108387","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"Anl. 1","id":"NOR40010817","since":"1999-08-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Anlage
 zu § 26 Abs. 2a Z 2 des Vertragsbedienstetengesetzes 1948
