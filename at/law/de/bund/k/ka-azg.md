@@ -180,11 +180,12 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12113194","since":"1997-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR12115733","since":"1998-07-22","amended_by":"BGBl. I Nr. 96/1998"} -->
 
 **Inkrafttreten und Vollziehung**
 § 15. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
 (2) Ist in einer Krankenanstalt die Einhaltung des § 4 Abs. 4 Z 3 und 4 ab 1. Jänner 1997 oder des § 4 Abs. 5 ab 1. Jänner 1998 nicht möglich, da die erforderliche Zahl von Dienstnehmer/innen nachweislich trotz Ausschreibung im jeweiligen offiziellen Presseorgan der Österreichischen Ärztekammer oder des Hauptverbandes der österreichischen Sozialversicherungsträger nicht zur Verfügung steht, sind bis zum Ablauf des 31. Dezember 1999 im dadurch erforderlichen Ausmaß längere Wochenarbeitszeit als nach § 4 Abs. 4 Z 3 und 4 und eine höhere Anzahl von verlängerten Diensten als nach § 4 Abs. 5, höchstens jedoch nach dem Stand vom Dezember 1996, zulässig. Die Dienstgeber/innen sind verpflichtet, die Voraussetzungen zur Einhaltung dieser Bestimmungen bis zum Ablauf des 31. Dezember 1999 herzustellen.
+(2a) §§ 1 Abs. 2 und 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/1998 treten mit 1. Jänner 1999 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. für Dienstverhältnisse zum Bund der/die Bundeskanzler/in, in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers/einer Bundesministerin betreffen, diese/r Bundesminister/in; soweit der Wirkungsbereich der Arbeitsinspektion betroffen ist, jeweils im Einvernehmen mit dem/der Bundesminister/in für Arbeit und Soziales,
 - 2. für andere Dienstverhältnisse der/die Bundesminister/in für Arbeit und Soziales.
