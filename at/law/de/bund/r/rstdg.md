@@ -1267,7 +1267,7 @@ Altersgrenze; Übertritt in den dauernden Ruhestand.
 § 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den dauernden Ruhestand.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12116651","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 100","id":"NOR12116611","since":"1999-03-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Auflösung des Dienstverhältnisses
 § 100. (1) Das Dienstverhältnis wird aufgelöst durch
@@ -1275,7 +1275,9 @@ Auflösung des Dienstverhältnisses
 - 2. Verlust der österreichischen Staatsbürgerschaft,
 - 3. Rechtskraft der Disziplinarstrafe der Dienstentlassung,
 - 4. Amtsverlust gemäß § 27 Abs. 1 des Strafgesetzbuches, BGBl. Nr. 60/1974,
-- 5. Begründung eines unbefristeten Dienstverhältnisses zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates.
+- 5. Begründung eines unbefristeten Dienstverhältnisses zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates,
+- 6. Eintritt der Unzulässigkeit der Zurückziehung eines Antrages auf Leistung eines besonderen Erstattungsbetrages an das Versorgungssystem der Europäischen Union nach § 2 Abs. 2 letzter Satz des EU-Beamten-Sozialversicherungsgesetzes
+(EUB-SVG).
 (2) Den Austritt aus dem Dienstverhältnis kann der Richter nur schriftlich erklären. Die Erklärung wird frühestens mit Ablauf des auf die Einbringung nächstfolgenden Kalendermonates, ansonsten mit Ablauf des in der Erklärung angegebenen Kalendermonates wirksam.
 (3) Die Austrittserklärung kann vom Richter bis spätestens einen Monat vor ihrem Wirksamkeitsbeginn widerrufen werden. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im ,Amtsblatt zur Wiener Zeitung' zur Besetzung ausgeschrieben worden ist.
 (4) Abs. 1 Z 1, 5 und 6, und die Abs. 2 und 3 sind auch auf Richter des Ruhestandes anzuwenden. Ansonsten wird das Dienstverhältnis eines Richters des Ruhestandes nur aufgelöst durch die Rechtskraft der
