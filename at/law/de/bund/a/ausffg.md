@@ -47,19 +47,19 @@ es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und
 (2) Die Richtlinien haben auf den Förderungszweck der Haftungsübernahmen entsprechend Bedacht zu nehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40009656","since":"2000-07-28","amended_by":"BGBl. I Nr. 63/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40043619","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 5. (1) Die banktechnische Behandlung (bankkaufmännische Beurteilung durch Bonitätsprüfung und Bearbeitung) der Ansuchen um Haftungsübernahme, die Ausfertigung der Haftungsverträge sowie die Wahrnehmung der Rechte des Bundes aus Haftungsverträgen, ausgenommen deren gerichtliche Geltendmachung, wird der Oesterreichischen Kontrollbank Aktiengesellschaft als Bevollmächtigter des Bundes nach § 1002 ff. ABGB übertragen. Die Bevollmächtigung ist zwischen Vollmachtgeber und Bevollmächtigter im einzelnen vertraglich zu regeln. Bei Ansuchen um Haftungsübernahme der Oesterreichischen Kontrollbank Aktiengesellschaft wird die banktechnische Behandlung, bei solchen von inländischen Exportkreditversicherern wird die Bearbeitung der Oesterreichischen Nationalbank übertragen.
+§ 5. (1) Der Bundesminister für Finanzen wird ermächtigt, die banktechnische Behandlung (bankkaufmännische Beurteilung durch Bonitätsprüfung und Bearbeitung) der Ansuchen um Haftungsübernahme, die Ausfertigung der Haftungsverträge sowie die Wahrnehmung der Rechte des Bundes aus Haftungsverträgen, ausgenommen deren gerichtliche Geltendmachung, einem Bevollmächtigten des Bundes nach § 1002ff ABGB zu übertragen. Der Bevollmächtigte muss über die entsprechende Berechtigung zum Betrieb von Bankgeschäften gemäß § 1 Abs. 1 Z 1, 3, 4, 7, 8, 10 und 18 BWG oder gemäß § 9 BWG in Österreich verfügen. Ferner muss er eine solide, zuverlässige und kostengünstige Führung des Ausfuhrförderungsverfahrens gewährleisten. Die Bevollmächtigung ist zwischen Vollmachtgeber und Bevollmächtigtem im einzelnen vertraglich zu regeln. Bei Ansuchen um Haftungsübernahme durch den Bevollmächtigten selbst wird die banktechnische Behandlung, bei Ansuchen von inländischen Exportkreditversicherern wird die Bearbeitung der Oesterreichischen Nationalbank übertragen.
 (2) Zur Begutachtung unter gesamtwirtschaftlichen Aspekten und der Bedingungen der Haftungsverträge von Ansuchen um Haftungsübernahme im Sinne der §§ 1 und 2, die im Einzelfall einhunderttausend Euro, nicht jedoch eine Million Euro übersteigen, wird ein Beirat beim Bundesministerium für Finanzen errichtet. Mitglieder des Beirates sind:
 - 1. ein Vertreter des Bundesministeriums für Finanzen als Vorsitzender und ein Vertreter des Bundesministeriums für Wirtschaft und Arbeit;
 - 2. ein Vertreter der Wirtschaftskammer Österreich;
 - 3. ein Vertreter der Bundesarbeitskammer;
-- 4. ein Vertreter der Oesterreichischen Kontrollbank Aktiengesellschaft ohne Stimmrecht.
+- 4. ein Vertreter des Bevollmächtigten ohne Stimmrecht.
 (3) Zur Begutachtung unter gesamtwirtschaftlichen Aspekten und der Bedingungen der Haftungsverträge von Ansuchen um Haftungsübernahmen im Sinne der §§ 1 und 2, die im Einzelfall eine Million Euro übersteigen, wird ein erweiterter Beirat beim Bundesministerium für Finanzen errichtet. Mitglieder des erweiterten Beirates sind:
 - 1. ein Vertreter des Bundesministeriums für Finanzen als Vorsitzender, je ein Vertreter des Bundeskanzleramtes, des Bundesministeriums für Wirtschaft und Arbeit, des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie des Bundesministeriums für auswärtige Angelegenheiten;
 - 2. je ein Vertreter der Wirtschaftskammer Österreich, der Bundesarbeitskammer, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und des Österreichischen Gewerkschaftsbundes;
 - 3. ein Vertreter der Oesterreichischen Nationalbank;
-- 4. ein Vertreter der Oesterreichischen Kontrollbank Aktiengesellschaft ohne Stimmrecht.
+- 4. ein Vertreter des Bevollmächtigten ohne Stimmrecht.
 (4) Die Mitglieder der Beiräte und deren Ersatzmänner üben ihre Funktion ehrenamtlich aus.
 (5) Die Geschäfte der Beiräte werden vom Bundesministerium für Finanzen geführt.
 (6) Alle Personen, die mit der Behandlung und Begutachtung von Ansuchen um Haftungsübernahmen befaßt sind, sind verpflichtet, über alle ihnen in Ausübung dieser Tätigkeit bekanntgewordenen Amts-, Geschäfts- und Betriebsgeheimnisse Verschwiegenheit zu bewahren.
@@ -70,11 +70,11 @@ es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und
 § 6. Über das Ausmaß der auf Grund dieses Bundesgesetzes übernommenen Haftungen sowie über die Abwicklung der infolge Inanspruchnahme von Haftungen geleisteten Zahlungen und Rückflüsse hat der Bundesminister für Finanzen dem Hauptausschuß des Nationalrates vierteljährlich zu berichten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40009657","since":"2000-07-28","amended_by":"BGBl. I Nr. 63/2000"} -->
+<!-- {"label":"§ 7","id":"NOR40043622","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 7. (1) Das Haftungsentgelt sowie alle Eingänge zu Schadenszahlungen sind von der Oesterreichischen Kontrollbank Aktiengesellschaft als Bevollmächtigter des Bundes (§ 5 Abs. 1) zu vereinnahmen und laufend einem Konto des Bundes bei der Oesterreichischen Kontrollbank Aktiengesellschaft gutzuschreiben. Die Oesterreichische Kontrollbank Aktiengesellschaft ist ermächtigt, die ihr zustehende Entschädigung diesem Konto anzulasten.
+§ 7. (1) Das Haftungsentgelt sowie alle Eingänge zu Schadenszahlungen sind vom Bevollmächtigten des Bundes (§ 5 Abs. 1) zu vereinnahmen und laufend auf einem Konto des Bundes gut zu schreiben, das beim Bevollmächtigten des Bundes einzurichten ist. Der Bevollmächtigte ist ermächtigt, die ihm zustehende Entschädigung diesem Konto anzulasten.
 (2) Wird der Bund aus Haftungen gemäß §§ 1 und 2 in Anspruch genommen oder sind zur Abwendung von Haftungsfällen oder zur Schadensminimierung Zinsen und Kosten aufzuwenden, ist das jeweilige Guthaben auf dem Konto des Bundes für Zahlungen heranzuziehen. Ist kein Guthaben vorhanden, hat der Bund sonstige Budgetmittel für diese Zahlungen zur Verfügung zu stellen.
-(3) Solange das Guthaben nicht für Zahlungen verwendet wird, ist der diesem Guthaben entsprechende Betrag im Exportfinanzierungsverfahren der Oesterreichischen Kontrollbank Aktiengesellschaft einzusetzen.
+(3) Solange das Guthaben nicht für Zahlungen verwendet wird, ist die Verwendung des diesem Guthaben des Bundes entsprechenden Betrages im Exportfinanzierungsverfahren des Bevollmächtigten einzusetzen.
 (4) (Anm.: Aufgehoben durch BGBl. Nr. 651/1987)
 
 ## § 8
@@ -82,6 +82,13 @@ es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und
 
 § 8. (1) Nach § 2 verbürgte Wechsel sind von der Wechselgebühr befreit.
 (2) Versicherungsverträge, für die eine Rückhaftung des Bundes gemäß § 1 Abs. 1 Z 4 erteilt wird, sind von der Versicherungssteuer ausgenommen.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40043625","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+§ 8a. (1) Bis zum Abschluss eines Bevollmächtigungsvertrages gemäß § 5 Abs. 1 bleibt die Oesterreichische Kontrollbank Aktiengesellschaft weiterhin Bevollmächtigter des Bundes.
+(2) Wird ein neuer Bevollmächtigter gem. § 5 Abs. 1 beauftragt, sind die bis dahin von der Oesterreichischen Kontrollbank Aktiengesellschaft abgewickelten und noch nicht abgeschlossenen Geschäftsfälle von dieser gegen ein angemessenes Entgelt weiter zu bearbeiten.
+(3) Die Bundesregierung hat die Oesterreichische Kontrollbank Aktiengesellschaft zumindest zwei Jahre vor Einleitung eines geplanten Vergabeverfahrens gemäß § 5 Abs. 1 hievon in Kenntnis zu setzen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12073211","since":"1981-06-01"} -->
