@@ -93,14 +93,15 @@ Hiezu gehört insbesondere die Erlassung von Vorschriften darüber, welche Artik
 Bei der Erlassung der Arzneitaxe ist auf die Anordnung entsprechender Nachlässe für den Bedarf der öffentlichen Armenversorgung, für den Bedarf von Kranken- und Humanitätsanstalten und Krankenkassen sowie für Personen, deren Armut durch ein behördliches Zeugnis bestätigt ist, Bedacht zu nehmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12128915","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 8","id":"NOR40027752","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
 
 **Betriebszeiten und Bereitschaftsdienst**
 § 8. (1) Die Zeiten, während derer die öffentlichen Apotheken für den Kundenverkehr an Werktagen offen zu halten haben (Betriebszeiten), sind von der Bezirksverwaltungsbehörde unter Bedachtnahme auf die örtlichen Verhältnisse so festzusetzen, daß die wöchentliche Betriebszeit 48 Stunden nicht überschreitet und eine tägliche Mittagssperre von ungefähr zwei Stunden eingehalten wird. Befinden sich in einem Ort mehrere öffentliche Apotheken, so sind für sie gleiche Betriebszeiten festzulegen.
-(2) Für die Versehung eines Bereitschaftsdienstes während der Sperrzeiten ist in Orten mit mehreren öffentlichen Apotheken von der Bezirksverwaltungsbehörde eine Reihenfolge festzusetzen, wobei die Zahl und Auswahl der Apotheken, die gleichzeitig Bereitschaftsdienst zu versehen haben, dem Bedarf der Bevölkerung anzupassen ist. Die Bereitschaftsdienst haltenden Apotheken haben außerhalb der gemäß Abs. 1 festgesetzten Betriebszeiten ständig dienstbereit zu sein; ein Offenhalten während dieser Zeiten kann von der Bezirksverwaltungsbehörde bewilligt werden, wenn hiefür ein Bedarf gegeben ist.
+(2) Für die Sperrzeiten ist von der Bezirksverwaltungsbehörde in Orten mit mehreren öffentlichen Apotheken ein Bereitschaftsdienst festzusetzen, wobei die Zahl und Auswahl der Apotheken, die gleichzeitig Bereitschaftsdienst zu versehen haben, dem Bedarf der Bevölkerung anzupassen ist. Die Bereitschaftsdienst haltenden Apotheken haben außerhalb der gemäß Abs. 1 festgesetzten Betriebszeiten ständig dienstbereit zu sein; ein Offenhalten während dieser Zeiten kann von der Bezirksverwaltungsbehörde bewilligt werden, wenn hiefür ein Bedarf gegeben ist.
 (3) In Orten mit nur einer öffentlichen Apotheke muß der Apothekenleiter oder ein anderer vertretungsberechtigter Apotheker auch außerhalb der gemäß Abs. 1 festgesetzten Betriebszeiten zur Abgabe von Arzneimitteln in dringenden Fällen rasch erreichbar sein oder dafür sorgen, daß den Ärzten des Standortes in solchen Fällen die erforderlichen gebrauchsfertigen Arzneimittel zugänglich sind.
 (4) An Sonntagen und gesetzlichen Feiertagen sowie an jenen Tagen, die im betreffenden Bundesland wie Feiertage behandelt werden, haben in Orten mit mehreren öffentlichen Apotheken jene Apotheken bis 12 Uhr für den Kundenverkehr offenzuhalten, die in der folgenden Nacht Bereitschaftsdienst versehen. Die Bezirksverwaltungsbehörde kann anstelle des Offenhaltens einen Bereitschaftsdienst bewilligen, wenn dies die Bedarfslage gestattet. Nach 12 Uhr müssen diese Apotheken für dringende Fälle dienstbereit sein, doch kann die Bezirksverwaltungsbehörde auch ein Offenhalten bis längstens 18 Uhr bewilligen, wenn hiefür ein Bedarf gegeben ist. In Orten mit nur einer öffentlichen Apotheke kann die Bezirksverwaltungsbehörde unter Bedachtnahme auf die nach Abs. 1 zulässige wöchentliche Betriebszeit das Offenhalten der Apotheke an Sonntagen und gesetzlichen Feiertagen sowie an jenen Tagen, die im betreffenden Bundesland wie Feiertage behandelt werden bis längstens 12 Uhr bewilligen, wenn dies die örtlichen Verkehrsgepflogenheiten erfordern.
 (5) Die Bezirksverwaltungsbehörde kann hinsichtlich des Bereitschaftsdienstes öffentlicher Apotheken über die Bestimmungen der Abs. 2 bis 4 hinausgehend einen Dienstturnus von Orten mit nur einer öffentlichen Apotheke untereinander oder mit Orten mit mehreren öffentlichen Apotheken zusammen festsetzen, wenn dies für die Arzneimittelversorgung der Bevölkerung zumutbar ist. In solchen Fällen muß der Apothekenleiter oder ein anderer vertretungsberechtigter Apotheker während des Bereitschaftsdienstes zur Abgabe von Arzneimitteln anwesend sein.
+(5a) Wenn es für die Arzneimittelversorgung der Bevölkerung zumutbar ist, kann die Behörde auf Antrag Apotheken gemäß Abs. 2 und Abs. 5 für Zeiten des Wechseldienstes mit einer anderen Apotheke die Dienstleistung in Form der Ruferreichbarkeit (Abs. 3 erster Halbsatz) bewilligen.
 (6) Während der Dauer eines gesteigerten Bedarfes an Arzneimitteln hat die Bezirksverwaltungsbehörde abweichende Regelungen über die Sperrzeit, den Bereitschaftsdienst und die Sonn- und Feiertagsruhe in öffentlichen Apotheken zu treffen.
 (7) Vor Erlassung von Verordnungen nach den Abs. 1 bis 5 ist die Landesgeschäftsstelle der Österreichischen Apothekerkammer und die zuständige Arbeiterkammer zu hören. Auf Grund des Abs. 6 erlassene Verordnungen sind ohne Verzug dem Landeshauptmann, der Österreichischen Apothekerkammer und der zuständigen Arbeiterkammer mitzuteilen.
 (8) Waren, deren Verkauf den Apotheken nicht ausschließlich vorbehalten ist, ausgenommen Mittel zur Leistung Erster Hilfe und Verbandstoffe, dürfen während der Ladenschlußzeiten der zu ihrem Verkauf gleichfalls berechtigten Handelsgewerbetreibenden in Apotheken nicht abgegeben werden.
@@ -389,12 +390,16 @@ Die Bestimmungen des § 7, erster und zweiter Absatz, finden auf tierärztliche 
 (2) Die Bewilligung zum Betrieb einer Anstaltsapotheke kann auf andere nicht übertragen werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12128948","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 36","id":"NOR40027753","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
 
 **Befugnis**
-§ 36. (1) In Anstaltsapotheken dürfen Arzneimittel nur an die in Pflege der Anstalt befindlichen oder in der Anstalt wohnhaften Personen abgegeben werden.
+§ 36. (1) Von Anstaltsapotheken dürfen Arzneimittel nur an
+- 1. Krankenanstalten,
+- 2. Anstaltsapotheken und
+- 3. die in der Pflege der Anstalt befindlichen oder in der Anstalt wohnhaften Personen
+abgegeben werden.
 (2) An andere Personen dürfen Arzneimittel nur dann abgegeben werden, wenn die Beschaffung des Arzneimittels dringend geboten ist und aus einer öffentlichen Apotheke nicht rechtzeitig erfolgen kann, worüber die Bestätigung eines Arztes beizubringen ist. In einem solchen Falle darf die Abgabe des Arzneimittels nicht verweigert werden.
-(3) Anstaltsapotheken dürfen Arzneimittel an andere Krankenanstalten, deren Betrieb nicht die Erzielung eines Gewinnes bezweckt, für deren Arzneimittelvorrat (§ 20 des Krankenanstaltengesetzes) abgeben.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 33/2002)
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12128949","since":"1907-01-10"} -->
