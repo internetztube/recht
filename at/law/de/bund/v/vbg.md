@@ -464,7 +464,7 @@ Vorschuß und Geldaushilfe
 - 2. die Zeit der Ableistung des Präsenzdienstes nach dem Wehrgesetz 1978, BGBl. Nr. 15O, und des Zivildienstes nach dem Zivildienstgesetz 1986, BGBl. Nr. 679;
 - 3. die Zeit, in der der Vertragsbedienstete auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90 vH gehabt hat;
 - 4. die Zeit
-  - a) der Einführung in das praktische Lehramt,
+  - a) des Unterrichtspraktikums im Sinne des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, oder der Einführung in das praktische Lehramt,
   - b) der Gerichtspraxis (Rechtspraktikantenzeit),
   - c) der nach dem Ärztegesetz 1984, BGBl. Nr. 373, zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte,
   - d) der Eignungsausbildung nach den §§ 2b bis 2d, soweit sie in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde,
@@ -814,8 +814,8 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12103465","since":"1988-09-01","amended_by":"BGBl. Nr. 289/1988"} -->
 
-Monatsentgelt, Dienstzulagen und Erzieherzulage des
-Entlohnungsschemas I L
+Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
+Schul- und Unterrichtspraktika im Entlohnungsschema I L
 § 41. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
 ---------------------------------------------------------------------
 ! in der Entlohnungsgruppe
@@ -846,6 +846,7 @@ stufe ! Schilling
 (2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß.
 § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 Z 2, § 59b oder § 60 Abs. 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Haushaltszulage.
+(4) Die Vergütungen für Schul- und Unterrichtspraktika gebühren nach den §§ 62 bis 63 des Gehaltsgesetzes 1956.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12098104","since":"1977-06-01","amended_by":"BGBl. Nr. 319/1977"} -->
