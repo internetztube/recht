@@ -65,7 +65,7 @@ Untilgbare Verurteilungen
 § 5. Verurteilungen zu lebenslanger Freiheitsstrafe werden nicht getilgt und schließen auch die Tilgung aller anderen Verurteilungen aus.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40017726","since":"2001-07-01","amended_by":"BGBl. I Nr. 44/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40017727","since":"2002-07-01","amended_by":"BGBl. I Nr. 44/2001"} -->
 
 Beschränkung der Auskunft
 § 6. (1) Schon vor der Tilgung darf über Verurteilungen aus dem Strafregister bei Vorliegen der in den Abs. 2 und 3 genannten Voraussetzungen lediglich Auskunft erteilt werden
@@ -79,13 +79,13 @@ Beschränkung der Auskunft
 - 7. den Passbehörden zur Durchführung von Verfahren nach dem Passgesetz 1992.
 (2) Die Beschränkung nach Abs. 1 tritt sofort mit Rechtskraft des Urteils ein, wenn
 - 1. keine strengere Strafe als eine höchstens dreimonatige Freiheitsstrafe verhängt worden ist,
-- 2. die Verurteilung nur wegen Jugendstraftaten erfolgt ist und keine strengere Strafe als eine höchstens sechsmonatige Freiheitsstrafe verhängt worden ist, oder
+- 2. die Verurteilung nur wegen Straftaten erfolgt ist, die vor Vollendung des einundzwanzigsten Lebensjahres begangen wurden, und keine strengere Strafe als eine höchstens sechsmonatige Freiheitsstrafe verhängt worden ist, oder
 - 3. auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches erkannt worden ist.
 Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer Freiheitsstrafe und einer Geldstrafe sind Freiheitsstrafe und Ersatzfreiheitsstrafe zusammenzuzählen. Dabei ist ein Monat dreißig Tagen gleichzuhalten.
 (3) Übersteigt in den Fällen des Abs. 2 das Ausmaß der Freiheitsstrafe, der Ersatzfreiheitsstrafe oder deren Summe drei Monate (Z. 1), nicht aber sechs Monate, oder sechs Monate (Z. 2), nicht aber ein Jahr, so tritt die Beschränkung nach Abs. 1 erst ein, wenn seit dem Beginn der Tilgungsfrist, im Fall einer Strafe, die ganz oder zum Teil bedingt nachgesehen oder aus der der Verurteilte bedingt entlassen worden ist, aber seit Rechtskraft der bedingten Nachsicht oder dem Zeitpunkt der bedingten Entlassung drei Jahre verstrichen sind.
 (4) Ist über Verurteilungen nur beschränkte Auskunft zu erteilen, so dürfen sie außer für die im Abs. 1 bezeichneten Zwecke in Auskünfte aus dem Strafregister und in Strafregisterbescheinigungen nicht aufgenommen oder darin sonst in irgendeiner Art ersichtlich gemacht werden.
 (5) Der Verurteilte ist außerhalb der in Abs. 1 Z. 1 bis 3 genannten Verfahren nicht verpflichtet, die Verurteilung anzugeben.
-(6) Urteile, in denen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches erkannt worden ist, unterliegen der Beschränkung der Auskunft auch dann, wenn über andere Verurteilungen unbeschränkt Auskunft zu erteilen ist. Ist jemand sonst mehrmals verurteilt worden, so sind die Bestimmungen der Abs. 1 bis 4 nur anzuwenden, wenn für jede der Verurteilungen die Voraussetzungen des Abs. 2 oder 3 erfüllt sind und die Zahl der Verurteilungen vier und die Summe der Freiheitsstrafen und Ersatzfreiheitsstrafen neun Monate, wenn es sich aber um Verurteilungen nur wegen Jugendstraftaten handelt, achtzehn Monate nicht übersteigt.
+(6) Urteile, in denen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches erkannt worden ist, unterliegen der Beschränkung der Auskunft auch dann, wenn über andere Verurteilungen unbeschränkt Auskunft zu erteilen ist. Ist jemand sonst mehrmals verurteilt worden, so sind die Bestimmungen der Abs. 1 bis 4 nur anzuwenden, wenn für jede der Verurteilungen die Voraussetzungen des Abs. 2 oder 3 erfüllt sind und die Zahl der Verurteilungen vier und die Summe der Freiheitsstrafen und Ersatzfreiheitsstrafen neun Monate, wenn es sich aber um Verurteilungen nur wegen Straftaten handelt, die vor Vollendung des einundzwanzigsten Lebensjahres begangen wurden, achtzehn Monate nicht übersteigt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12039010","since":"1998-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
