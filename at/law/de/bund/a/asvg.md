@@ -829,7 +829,7 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 
 **Meldung von Änderungen.**
 § 34. (1) Die Dienstgeber haben während des Bestandes der Pflichtversicherung jede für diese Versicherung bedeutsame Änderung, insbesondere jede Änderung im Beschäftigungsverhältnis, wie Änderung der Beitragsgrundlage, Unterbrechung und Wiedereintritt des Entgeltanspruches, Wechsel in das neue Abfertigungssystem nach § 47 des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, oder nach vergleichbaren österreichischen Rechtsvorschriften, innerhalb von sieben Tagen dem zuständigen Krankenversicherungsträger zu melden.
-(2) Erfolgt die Abrechnung der Beiträge nach dem Lohnsummenverfahren (§ 58 Abs. 4), so hat der Dienstgeber nach Ablauf eines jeden Beitragszeitraumes die Gesamtsumme der in diesem Zeitraum gebührenden und darüber hinaus bezahlten Entgelte zu melden. Ferner hat er jährlich im Nachhinein für jeden einzelnen Versicherten einen Nachweis über die Summe der allgemeinen Beitragsgrundlagen sowie der Sonderzahlungen zu erbringen. Die Fristen für die Vorlage dieser Meldungen sind in der Satzung des Krankenversicherungsträgers zu regeln.
+(2) Erfolgt die Abrechnung der Beiträge nach dem Lohnsummenverfahren (§ 58 Abs. 4), so hat der Dienstgeber nach Ablauf eines jedes Beitragszeitraumes mittels elektronischer Datenfernübertragung (§ 41 Abs. 1 und 4) die Gesamtsumme der in diesem Zeitraum gebührenden und darüber hinaus gezahlten Entgelte zu melden (Beitragsnachweisung). Die Frist für die Vorlage der Beitragsnachweisung endet mit dem 15. des Folgemonats. Der beim zuständigen Krankenversicherungsträger oder beim Finanzamt der Betriebsstätte (§ 81 EStG 1988) einzubringende Lohnzettel (§ 84 EStG 1988) hat auch die Summe der allgemeinen Beitragsgrundlagen sowie der Sonderzahlungen zu enthalten. Die Übermittlung der Lohnzettel hat elektronisch bis Ende Februar des folgenden Kalenderjahres zu erfolgen. Ist dem Dienstgeber bzw. der auszahlenden Stelle die elektronische Übermittlung der Lohnzettel mangels technischer Voraussetzungen unzumutbar, so hat die Übermittlung der Lohnzettel auf dem amtlichen Vordruck bis Ende Jänner des folgenden Kalenderjahres zu erfolgen. Wird das Dienstverhältnis beendet, so hat die Übermittlung des Lohnzettels bis zum 15. des Folgemonats zu erfolgen.
 
 ## § 34a
 <!-- {"label":"§ 34a","id":"NOR12093475","since":"1977-01-01"} -->
@@ -947,6 +947,19 @@ Wenn die Anmeldung nur diese Mindestangaben enthält, sind die noch fehlenden An
 - 2. eine Reihenfolge anderer Meldungsarten festzulegen, wobei nachrangige Meldungsarten nur dann zuzulassen sind, wenn vorrangige für den Dienstgeber wirtschaftlich unzumutbar sind.
 (5) Zwei Abschriften der bestätigten An(Ab)meldung sind dem Dienstgeber zurückzusenden. Eine Abschrift ist vom Dienstgeber unverzüglich an den Dienstnehmer weiterzugeben.
 
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40034209","since":"2003-01-01","amended_by":"BGBl. I Nr. 132/2002"} -->
+
+**Sozialversicherungsprüfung**
+§ 41a. (1) Die Krankenversicherungsträger (§ 23 Abs. 1) haben die Einhaltung aller für das Versicherungsverhältnis maßgebenden Tatsachen zu prüfen (Sozialversicherungsprüfung). Hiezu gehört insbesondere
+- – die Prüfung der Einhaltung der Meldeverpflichtungen in allen Versicherungs- und Beitragsangelegenheiten und der Beitragsabrechnung,
+- – die Prüfung der Grundlagen von Geldleistungen (Krankengeld, Wochengeld, Arbeitslosengeld usw.),
+- – die Beratung in Fragen von Melde-, Versicherungs- und Beitragsangelegenheiten.
+(2) Sind für einen Dienstgeber mehrere Krankenversicherungsträger zuständig, so hat die Sozialversicherungsprüfung jener Krankenversicherungsträger durchzuführen, in dessen Bereich sich die Betriebsstätte im Sinne des § 81 des Einkommensteuergesetzes 1988 befindet.
+(3) Gemeinsam mit der Sozialversicherungsprüfung ist vom Krankenversicherungsträger auch die Lohnsteuerprüfung nach § 86 des Einkommensteuergesetzes 1988 durchzuführen. Der Prüfungsauftrag ist von jenem Krankenversicherungsträger zu erteilen, der die Prüfung durchführen wird.
+(4) Für die Sozialversicherungsprüfung gelten die für die Prüfungen nach § 151 der Bundesabgabenordnung maßgeblichen Vorschriften der Bundesabgabenordnung. Bei der Durchführung der Lohnsteuerprüfung (§ 86 EStG 1988) ist das Prüforgan des Krankenversicherungsträgers als Organ des für die Lohnsteuerprüfung zuständigen Finanzamtes tätig. Das Finanzamt ist von der Prüfung und vom Inhalt des Prüfungsberichtes oder der aufgenommenen Niederschrift zu verständigen.
+(5) Die Krankenversicherungsträger (§ 23 Abs. 1) haben den Finanzämtern der Betriebsstätte (§ 81 EStG 1988) und den Gemeinden alle für das Versicherungsverhältnis und die Beitragsentrichtung bedeutsamen Daten zur Verfügung zu stellen. Diese Daten dürfen nur in der Art und dem Umfang verwendet werden, als dies zur Wahrnehmung der gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die Verwendung nicht notwendiger Daten (Ballastwissen, Überschusswissen) ist unzulässig. Daten, die mit an Sicherheit grenzender Wahrscheinlichkeit nicht mehr benötigt werden, sind möglichst rasch zu löschen.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12093488","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
@@ -974,6 +987,12 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 § 43. (1) Die Versicherten sowie die Zahlungs(Leistungs)empfänger sind verpflichtet, den Versicherungsträgern über alle für das Versicherungsverhältnis und für die Prüfung bzw. Durchsetzung von Ansprüchen nach den §§ 332 ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
 (2) Die gemäß § 4 Abs. 4 versicherten Personen sind verpflichtet, dem Dienstgeber im Sinne des § 4 Abs. 4 Z 1 und 2 Auskunft über das Bestehen einer die Pflichtversicherung gemäß § 4 Abs. 4 ausschließenden anderen Pflichtversicherung auf Grund ein und derselben Tätigkeit zu erteilen. Die §§ 111 bis 113 sind anzuwenden.
 (3) Die Versicherten sind verpflichtet, dem Krankenversicherungsträger über alle für die Einhebung des Zusatzbeitrages für Angehörige (§ 51d) maßgebenden Umstände Auskunft zu erteilen.
+
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR40034210","since":"2003-01-01","amended_by":"BGBl. I Nr. 132/2002"} -->
+
+**Auskunftspflicht der Versicherungsträger**
+§ 43a. Der zuständige Krankenversicherungsträger (§ 23 Abs. 1) hat auf Anfrage der Beteiligten im Sinne des § 42 Abs. 1 Z 1 bis 4 schriftlich darüber Auskunft zu geben, ob und inwieweit im einzelnen Fall die Vorschriften über das Melde-, Versicherungs- und Beitragswesen anzuwenden sind. Die Auskunft hat mit Rücksicht auf die Auswirkungen für den Versicherten tunlichst innerhalb der in § 42 Abs. 1 genannten Frist zu erfolgen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40037377","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
@@ -4910,7 +4929,7 @@ In den Fällen der lit. b und c kann der Dienstnehmer oder sein anspruchsberecht
 **4. UNTERABSCHNITT.**
 **Zusammenarbeit der Versicherungsträger (des Hauptverbandes).**
 **Gegenseitige Verwaltungshilfe.**
-§ 321. (1) Die Versicherungsträger sind verpflichtet, bei Erfüllung ihrer Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 4 des Datenschutzgesetzes 2000 im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
+§ 321. (1) Die Versicherungsträger und die Abgabenbehörden sind verpflichtet, bei der Erfüllung ihrer Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern und Abgabenbehörden alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind. Die Versicherungsträger haben Anträge und Meldungen, die bei ihnen für andere Versicherungsträger einlangen, fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 4 des Datenschutzgesetzes 2000 im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
 (2) Die Bestimmungen des Abs. 1 sind entsprechend auf die Beziehungen der Versicherungsträger zum Hauptverband, zur Sozialversicherungsanstalt der gewerblichen Wirtschaft und zur Sozialversicherungsanstalt der Bauern anzuwenden.
 (3) Gewährt ein Träger der Unfallversicherung einem Berechtigten, der eine Rente aus der Pensionsversicherung bezieht, Rente oder Anstaltspflege aus der Unfallversicherung oder treten Änderungen hierin ein, so ist der Träger der Pensionsversicherung unverzüglich zu benachrichtigen.
 
@@ -5548,6 +5567,7 @@ aufzuheben, wenn der Hauptverband im Verfahren sein Ermessen überschritten oder
 - 3. Eheschließungen und Vermerke über Eheauflösungen,
 - 4. Todesfälle.
 (6) Die Sozialversicherungsträger und der Hauptverband haben zur Sicherung der Unverwechselbarkeit und Richtigkeit der von ihnen verwendeten Daten sowie zur Durchführung ihrer Verfahren das Recht, das Verfahren der Meldebehörden nach § 14 Abs. 2 des Meldegesetzes 1991 in Anspruch zu nehmen. Sie sind verpflichtet, bei Änderungen (Feststellung, Richtigstellung usw.) von Familiennamen, Vornamen, Geschlechtsangabe, Staatsbürgerschaft und Geburtsdaten sowie der ZMR-Zahl (§ 16 Meldegesetz 1991) mit dem Zentralen Melderegister beim Bundesminister für Inneres zum Zwecke der Führung der Gleichsetzungstabelle (§ 16b Meldegesetz 1991 in der Fassung des Artikels II des Bundesgesetzes BGBl. I Nr. 28/2001) zusammenzuarbeiten und dort geänderte Daten zu verwenden, soweit dies zur eindeutigen Identifizierung einer Person notwendig ist. Leistungsansprüche, Anwartschaften oder deren Veränderungen können aus solchen Änderungen nicht abgeleitet werden.
+(7) Die Zollbehörden und die Zollorgane haben in ihrem Wirkungsbereich an der Vollziehung der sozialversicherungsrechtlichen Bestimmungen mitzuwirken. Soweit Zollorgane Maßnahmen im Sinne des ersten Satzes setzen, ist ihr Handeln dem zuständigen Krankenversicherungsträger zuzurechnen.
 
 ## § 361
 <!-- {"label":"§ 361","id":"NOR40016395","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -7623,7 +7643,7 @@ nach den §§ 21 bis 24 der Bundesabgabenordnung für Abgaben zu beurteilen sind
 **Vollzug des Bundesgesetzes.**
 § 545. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nichts anderes angeordnet ist, hinsichtlich der Bestimmungen der §§ 370 bis 407 das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung, hinsichtlich aller übrigen Bestimmungen das Bundesministerium für soziale Verwaltung im Einvernehmen mit den beteiligten Bundesministerien betraut.
 (2) Mit der Vollziehung der §§ 148, 149 Abs. 2, 189 Abs. 4 und 301 Abs. 4, die gemäß Art. 12 Abs. 1 Z. 2 des Bundes-Verfassungsgesetzes in die Kompetenz der Länder fallen, ist die zuständige Landesregierung, mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes das Bundesministerium für soziale Verwaltung betraut.
-(3) Mit der Vollziehung des § 446a in der Fassung des Bundesgesetzes BGBl. Nr. 676/1991 ist der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+(3) Mit der Vollziehung des § 41a in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 und des § 446a in der Fassung des Bundesgesetzes BGBl. Nr. 676/1991 ist der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (4) Mit der Vollziehung des § 349 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 676/1991 ist, soweit es sich um die Feststellung der Leistungsfähigkeit bezüglich der psychosozialen Versorgung handelt, der Bundesminister für Gesundheit, Sport und Konsumentenschutz betraut.
 (5) Mit der Vollziehung des § 459b in der Fassung des Bundesgesetzes BGBl. Nr. 474/1992 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales betraut.
 (6) Mit der Vollziehung des § 37d in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 ist der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Inneres betraut.
