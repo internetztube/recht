@@ -1998,7 +1998,7 @@ Außerordentliche Vorrückung und Dienstalterszulage
 (3) Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 82c
-<!-- {"label":"§ 82c","id":"NOR12103002","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
+<!-- {"label":"§ 82c","id":"NOR12103355","since":"1988-03-04","amended_by":"BGBl. Nr. 125/1988"} -->
 
 Dienstzulage, Dienstabgeltung
 § 82c. (1) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
@@ -2143,7 +2143,7 @@ Verteilanlagen
 Die für den Omnibuslenkerdienst vorgesehene Dienstzulage gebührt dem Beamten der Verwendungsgruppe PT 8 auch dann, wenn er infolge eines im Omnibuslenkerdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann.
 (6) Durch Verordnung können weitere Verwendungen der Verwendungsgruppe PT 5 der Anwendung des Abs. 5 unterstellt werden, wenn sie hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung der im Abs. 5 angeführten Verwendung eines Bautruppführers gleichzuhalten sind. Diese Verordnung ist vom Bundesminister für Verkehr im Einvernehmen mit dem Bundeskanzler zu erlassen. Abs. 3 zweiter Satz ist sinngemäß anzuwenden.
 (7) Übt ein Beamter der Post- und Telegraphenverwaltung eine im Abs. 2 oder 5 angeführte oder gemäß Verordnung nach Abs. 3 oder 6 gleichzuhaltende Verwendung nicht dauernd, aber mindestens während eines Kalendermonates aus, so gebührt ihm hiefür eine nicht ruhegenußfähige Dienstabgeltung im Ausmaß der Dienstzulage, die sich gemäß den entsprechenden Bestimmungen des Abs. 2 beziehungsweise Abs. 5 ergibt. Hat der Beamte bereits Anspruch auf eine Dienstzulage, so gebührt die Dienstabgeltung nur in dem diese Dienstzulage übersteigenden Ausmaß. Abs. 4 ist sinngemäß anzuwenden.
-(8) Auf Beamte, die mit der vertretungsweisen Wahrnehmung wechselnder Arbeitsplätze betraut sind, sind Abs. 7 und gegebenenfalls § 82d Abs. 2 (Anm.: richtig: § 82d Abs. 3 siehe Z. 60 BGBl. Nr. 237/1987) mit der Maßgabe anzuwenden, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Dienstabgeltung und einer allfälligen Verwendungsabgeltung nach § 82d Abs. 2 (Anm.: richtig: § 82d Abs. 3 siehe Z. 60 BGBl. Nr. 237/1987) ist je nach ausgeübter Tätigkeit anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
+(8) Auf Beamte, die mit der vertretungsweisen Wahrnehmung wechselnder Arbeitsplätze betraut sind, sind Abs. 7 und gegebenenfalls § 82d Abs. 3 mit der Maßgabe anzuwenden, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Dienstabgeltung und einer allfälligen Verwendungsabgeltung nach § 82d Abs. 3 ist je nach ausgeübter Tätigkeit anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
 (9) Die Abs. 1 bis 8 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
 
 ## § 82d
