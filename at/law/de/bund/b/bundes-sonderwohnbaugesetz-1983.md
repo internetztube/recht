@@ -118,3 +118,9 @@ finanziert wird und sichergestellt ist, daß der Förderungszweck trotzdem errei
 - 5. hinsichtlich des § 8 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen,
 - 6. hinsichtlich der übrigen Bestimmungen unter Bedachtnahme auf Abs. 2 die Landesregierungen.
 (2) Die Vollziehung des § 9 richtet sich nach § 10 Bundes-Sonderwohnbaugesetz 1982 in der Fassung dieses Bundesgesetzes.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12154557","since":"1993-11-27","amended_by":"BGBl. Nr. 800/1993"} -->
+
+**Inkrafttreten**
+§ 12. Dieses Bundesgesetz tritt mit 31. Dezember 1983, § 2 Z 5 in der Fassung des Bundesgesetzes BGBl. Nr. 482/1984 tritt mit 1. Jänner 1985, § 5a in der Fassung des Bundesgesetzes BGBl. Nr. 800/1993 tritt mit 1. Juni 1993 in Kraft.
