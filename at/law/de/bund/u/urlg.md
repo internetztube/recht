@@ -160,3 +160,16 @@ ferner, insoweit nicht die Länder gemäß Art. 21 B VG zur Regelung zuständig 
 (4) Ist Verpflegung vereinbart und nimmt sie der Arbeitnehmer während des Urlaubes nicht in Anspruch, so ist ihm an ihrer Stelle ein Betrag in der Höhe seiner auf die Dauer des Urlaubes entfallenden Geldbezüge zu vergüten.
 (5) Die Beträge nach Abs. 2 bis 4 sind bis Antritt des Urlaubes für die ganze Urlaubsdauer in voraus zu bezahlen.
 (6) Ein durch dieses Bundesgesetz bewirktes erhöhtes Urlaubsausmaß gebührt erstmals für jenes Urlaubsjahr, das ab dem Inkrafttreten dieses Bundesgesetzes beginnt. Für das Urlaubsjahr, in das der 31. Dezember 1976 fällt, gebührt das zusätzliche Urlaubsausmaß aliquot in der Weise, daß für je begonnene zwei Monate, die in das Jahr 1977 fallen, ein zusätzlicher Urlaubstag gebührt.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR12097998","since":"1992-08-05","amended_by":"BGBl. Nr. 473/1992"} -->
+
+**Artikel X**
+**Wirksamkeitsbeginn und Vollziehung**
+(1) Es treten in Kraft: § 6 des Artikels I mit 1. Jänner 1978; die übrigen Bestimmungen mit 1. Jänner 1977.
+(1a) § 10a des Art. I in der Fassung des Bundesgesetzes BGBl. Nr. 473/1992 tritt mit 1. Jänner 1993 in Kraft. Ansprüche auf Zusatzurlaub können ab Beginn des Urlaubsjahres erworben werden, in das der 1. Jänner 1993 fällt.
+(2) Mit der Vollziehung dieses Bundesgesetzes sind betraut
+- 1. hinsichtlich des § 11 der Bundesminister für Justiz;
+- 2. hinsichtlich der §§ 8 und 13, soweit sie für Arbeitnehmer in Betrieben gelten, welche der bergbehördlichen Aufsicht unterstehen, der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
+- 3. hinsichtlich aller anderen Bestimmungen und bezüglich aller anderen Arbeitnehmer der Bundesminister für soziale Verwaltung.
+(3) Verordnungen auf Grund der Bestimmungen dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
