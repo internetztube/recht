@@ -1390,7 +1390,7 @@ Die Einrichtung einzelner Abteilungen kann entfallen, wenn im betreffenden Bunde
 Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen werden eigennamenähnliche Bezeichnungen einzelner Schulen nicht berührt.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12125583","since":"1994-08-20","amended_by":"BGBl. Nr. 642/1994"} -->
+<!-- {"label":"§ 131","id":"NOR12125931","since":"1995-07-01","amended_by":"BGBl. Nr. 435/1995"} -->
 
 § 131.
 (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1437,7 +1437,8 @@ Verordnungen auf Grund der in Z 2 bis 4 genannten Bestimmungen können bereits v
 - 8. die Grundsatzbestimmungen des § 11 Abs. 4, § 13 Abs. 1 und des § 14 Abs. 1 gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt; die Ausführungsbestimmungen sind entsprechend der Z 1 (Anm.: richtig: Z 3) in Kraft zu setzen.
 Verordnungen auf Grund der in Z 2 bis 4 genannten Bestimmungen können bereits von dem der Kundmachung des genannten Bundesgesetzes im Bundesgesetzblatt folgenden Tag an erlassen werden; sie treten frühestens mit den im ersten Satz dieses Absatzes bezeichneten Zeitpunkten in Kraft.
 (8) § 37 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
-(8) § 3 Abs. 2 bis 6, die Überschrift des § 8c, § 8c Abs. 1, § 59 Abs. 1, § 61 Abs. 1 und § 131e in der Fassung des Bundesgesetzes BGBl. Nr. 642/1994 treten mit 1. September 1994 in Kraft.
+(9) § 3 Abs. 2 bis 6, die Überschrift des § 8c, § 8c Abs. 1, § 59 Abs. 1, § 61 Abs. 1 und § 131e in der Fassung des Bundesgesetzes BGBl. Nr. 642/1994 treten mit 1. September 1994 in Kraft.
+(10) § 6 Abs. 4, § 47 Abs. 1 und § 59 Abs. 2a in der Fassung des Bundesgesetzes BGBl. Nr. 435/1995 treten mit 1. September 1995 in Kraft. Verordnungen auf Grund des § 47 Abs. 1 in der vorgenannten Fassung sind spätestens mit 1. September 1998, beginnend mit der 1. Klasse, in Kraft zu setzen.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR12118544","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
