@@ -1724,6 +1724,12 @@ Dem Staatsanwalt ist Anzeige zu erstatten, wenn der Gemeinschuldner die Vorlage 
 **Ausländische Maßnahmen**
 §180. Für die Anerkennung von Maßnahmen, die im Ausland im Rahmen eines dem österreichischen Konkursverfahren entsprechenden Verfahren getroffen werden, insbesondere für Entscheidungen, mit denen ein Organ bestellt oder unmittelbar über im Inland gelegenes Vermögen verfügt wird, gelten §§79 bis 82, 84 EO.
 
+## § 219
+<!-- {"label":"§ 219","id":"NOR12037595","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Inkrafttreten**
+§219. Die §§72 Abs.3, 75 Abs.3 Z6 und 7, 76 und 104 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 treten mit 1.Juli 1994 in Kraft. Bis zum Inkrafttreten des §5 Z2 lit.d des Bundessozialämtergesetzes (Art.33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr.314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen den regionalen Geschäftsstellen des Arbeitsmarktservice am Sitz des Konkursgerichtes.
+
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160292","since":"1993-12-31"} -->
 
