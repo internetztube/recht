@@ -94,6 +94,7 @@ auch wenn sie nicht Antragsteller sind, haben sie im Verfahren Parteistellung;
 § 10. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich der §§ 5 und 8 der Bundesminister für wirtschaftliche Angelegenheiten und im übrigen der Bundesminister für Justiz betraut.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12031201","since":"1977-10-01"} -->
+<!-- {"label":"§ 11","id":"NOR40023319","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-§ 11. Dieses Bundesgesetz tritt mit 1. Oktober 1977 in Kraft.
+§ 11. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1977 in Kraft.
+(2) § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
