@@ -597,7 +597,7 @@ in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch d
 § 27. Die Hundertsatzgebühren steigen in Abstufungen von 1 S. Beträge über 50 g werden dabei nach oben, Beträge bis 50 g nach unten auf volle Schillinge auf- oder abgerundet.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12042973","since":"1963-06-02","amended_by":"BGBl. Nr. 115/1963"} -->
+<!-- {"label":"§ 28","id":"NOR12051968","since":"1993-12-31","amended_by":"BGBl. Nr. 965/1993"} -->
 
 § 28. (1) Zur Entrichtung der Gebühren sind verpflichtet:
 - 1. Bei zweiseitig verbindlichen Rechtsgeschäften,
@@ -606,8 +606,8 @@ in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch d
 - 2. bei einseitig verbindlichen Rechtsgeschäften derjenige, in dessen Interesse die Urkunde ausgestellt ist;
 - 3. bei Gedenkprotokollen jene Personen, von denen in dem Protokolle bekundet wird, daß sie das Rechtsgeschäft abgeschlossen oder von dem Abschlusse des Rechtsgeschäftes Mitteilung gemacht haben.
 (2) Zur Entrichtung der Gebühr bei Wechseln sind der Aussteller, der Akzeptant und jeder Inhaber eines Wechsels zur ungeteilten Hand verpflichtet.
-(3) Zur Entrichtung der Gebühr bei Wetten anläßlich sportlicher Veranstaltungen sowie bei Ausspielungen und ihnen gleichgehaltenen Veranstaltungen sind die Vertragsteile zur ungeteilten Hand verpflichtet. Die vom Gewinste zu entrichtende Gebühr ist vom Gewinst abzuziehen.
-(4) Das Finanzamt kann Personen, die gewerbsmäßig Wetten abschließen oder vermitteln, die Führung besonderer Aufzeichnungen auftragen.
+(3) Zur Entrichtung der Gebühr bei Wetten anläßlich sportlicher Veranstaltungen und bei Glücksspielen (§ 1 Abs. 1 GSpG) sind die Vertragsteile sowie die Veranstalter, die Glücksspiele organisieren, zur ungeteilten Hand verpflichtet. Die Gewinste vermindern sich um die Gewinstgebühr. Bei Wetten und Glücksspielen hat der Veranstalter die Gebühr unmittelbar zu entrichten (§ 31 Abs. 3).
+(4) Personen, die gewerbsmäßig Wetten abschließen oder vermitteln, sowie die übrigen zur unmittelbaren Gebührenentrichtung verpflichteten Personen haben besondere Aufzeichnungen zu führen, aus denen die für die Berechnung der Gebühr erforderlichen Grundlagen zu entnehmen sind.
 (5) Bei Geschäften, die von zwei Teilen geschlossen werden, von denen der eine Teil von der Gebührenentrichtung befreit ist, dem anderen Teil aber diese Befreiung nicht zukommt, sind die Gebühren von dem nicht befreiten Teile zur Gänze zu entrichten.
 (6) Trifft die Verpflichtung zur Gebührenentrichtung zwei oder mehrere Personen, so sind sie zur ungeteilten Hand verpflichtet.
 
@@ -640,7 +640,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12052968","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 33","id":"NOR12051969","since":"1993-12-31","amended_by":"BGBl. Nr. 965/1993"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost 1
@@ -865,28 +865,35 @@ mehr als das 11fache bis zum 15fachen .................... 5 vH,
 mehr als das 15fache bis zum 21fachen .................... 10 vH,
 mehr als das 21fache bis zum 25fachen .................... 20 vH,
 mehr als das 25fache ..................................... 25 vH.
-7. Ausspielungen und sonstige Veranstaltungen,
-die sich an die Öffentlichkeit wenden und bei denen
-den Teilnehmern durch Verlosung Gewinste zukommen
-sollen, ausgenommen Ausspielungen gemäß Z 8,
-a) wenn die Gewinste
-in Waren,
-in geldwerten Leistungen,
-in Waren und geldwerten Leistungen
-bestehen, vom Gesamtwert aller nach dem
-Spielplan bedungenen Einsätze ....................... 12 v.H.,
-b) wenn die Gewinste
-in Geld bestehen, vom Gewinst ....................... 25 v.H.,
-c) wenn die Gewinste
-in Geld und in Waren,
-in Geld und in geldwerten Leistungen,
-in Geld und in Waren und in geldwerten Leistungen
-bestehen, vom vierfachen Wert der als Gewinste
-bestimmten Waren und geldwerten Leistungen ....... 12 v.H.,
-sowie von den in Geld bestehenden Gewinsten ......... 25 v.H.
-8. Ausspielungen, deren Durchführung nach den Bestimmungen des
-Glücksspielgesetzes durch Erteilung einer Konzession
-übertragen werden kann, vom Einsatz................ 16 v.H.
+7. Glücksspiele (§ 1 Abs. 1 GSpG), die von einem
+Veranstalter angeboten oder organisiert werden,
+und sonstige Veranstaltungen, die sich an die
+Öffentlichkeit wenden und bei denen den
+Teilnehmern durch Verlosung Gewinste zukommen
+sollen,
+a) wenn die Gewinste in Waren, in geldwerten
+Leistungen, in Waren und geldwerten
+Leistungen bestehen, vom Gesamtwert aller
+nach dem Spielplan bedungenen Einsätze ...... 12 vH,
+b) wenn die Gewinste in Geld bestehen, vom
+Gewinst ..................................... 25 vH,
+c) wenn die Gewinste in Geld und in Waren, in
+Geld und in geldwerten Leistungen, in Geld
+und in Waren und in geldwerten Leistungen
+bestehen, vom vierfachen Wert der als
+Gewinste bestimmten Waren und geldwerten
+Leistungen .................................. 12 vH,
+sowie von den in Geld bestehenden Gewinsten . 25 vH.
+Von der Gebührenpflicht nach Z 7 sind ausgenommen:
+- Ausspielungen gemäß Z 8,
+- Glücksspiele, für die Abgaben gemäß § 28 GSpG zu entrichten sind,
+- Ausspielungen mittels Glücksspielautomaten,
+- Ausspielungen die gemäß § 4 Abs. 3 GSpG nicht dem
+Glücksspielmonopol des Bundes unterliegen.
+8. Ausspielungen, deren Durchführung nach den
+Bestimmungen des § 14 GSpG durch Erteilung
+einer Konzession übertragen wurden, vom
+Einsatz ...................................... 16 vH.
 (2) Die Gebühren nach Abs. 1 Z 6 bis 8 sind, auch wenn eine Urkunde nicht errichtet wird, ohne amtliche Bemessung unmittelbar zu entrichten.
 (3) Die Gewinstgebühren nach Abs. 1 Z 6 II lit. b sind in der Weise zu berechnen, daß von der unter eine höhere Tarifstufe fallenden Quote nach Abzug der Gebühr nicht weniger erübrigt wird als von der höchsten unter die nächstniedrigere Tarifstufe fallenden Quote nach Abzug der dieser Quote entsprechenden Gebühr.
 (4) Werden die in Waren oder in geldwerten Leistungen bestehenden Gewinste in Geld abgelöst, so ist unbeschadet der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. a oder der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. c vom Ablösebetrag eine Gebühr von 25 v.H. zu entrichten.
@@ -923,7 +930,7 @@ Kreditvertrages mehrmals verfügen kann .................. 0,8 v.H.;
 - 1. Prolongationen von Kreditverträgen, für die nach diesem Bundesgesetz eine Gebühr zu entrichten war, bis zu einer Dauer des Kreditverhältnisses von fünf Jahren; im übrigen bei wiederholten Prolongationen jene, mit denen nicht ein Vielfaches von fünf Jahren überschritten wird;
 - 2. Verträge über Kredite an Banken, die zum Kreditgeschäft (§ 1 Abs. 2 Z 3 KWG) berechtigt sind oder gebührenpflichtige Kredite gemäß Abs. 3 gewähren, sowie Verträge über Kredite an die Oesterreichische Nationalbank und an Bausparkassen, ausgenommen Verträge über Kredite zur Schaffung von Ergänzungskapital im Sinne des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung;
 - 3. Verträge über Kredite von Banken und der Oesterreichischen Nationalbank an Kreditnehmer, die im Inland weder einen Wohnsitz (gewöhnlichen Aufenthalt) noch ihre Geschäftsleitung oder ihren Sitz haben;
-- 4. Kreditverträge zur Finanzierung von Rechtsgeschäften oder Rechten, soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1964 übernommen hat;
+- 4. Kreditverträge zur Finanzierung von Rechtsgeschäften oder Rechten, soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat;
 - 5. Verträge über Kredite, die aus Mitteln der Exportfonds-Gesellschaft mit beschränkter Haftung refinanziert werden;
 - 6. Verträge über Kredite aus Mitteln des ERP-Fonds (Eigenblock, Nationalbankblock);
 - 7. (Anm.: aufgehoben durch BGBl. Nr. 818/1993)
