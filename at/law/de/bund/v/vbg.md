@@ -570,7 +570,7 @@ Vorschuß und Geldaushilfe
   - b) die die Erfordernisse des Abs. 3 nicht erfüllen, soweit sie insgesamt drei Jahre nicht übersteigen, zur Hälfte.
 (2) Gemäß Abs. 1 Z 1 sind voranzusetzen:
 - 1. die Zeit, die
-  - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder
+  - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder zu einem inländischen Gemeindeverband oder
   - b) im Lehrberuf
     - aa) an einer inländischen öffentlichen Schule, Universität oder Hochschule oder
     - bb) an der Akademie der bildenden Künste oder
@@ -589,14 +589,14 @@ zurückgelegt worden ist;
   - a) in einer der Verwendungsgruppen A 1, M BO 1, M ZO 1 oder PT 1 oder in einer der im § 12a Abs. 2 Z 3 des Gehaltsgesetzes 1956 angeführten Besoldungs- oder Verwendungsgruppen über das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist oder
   - b) in einer der Verwendungsgruppen A 2, B, L 2b, E 1, W 1, M BO 2, M ZO 2, H 2, K 1 oder K 2 über das Erfordernis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
 ferner die nach der Erlangung des Reifezeugnisses einer höheren Schule für die Ausbildung zur Ablegung der Befähigungsprüfung für den Fremdsprachunterricht aufgewendete Zeit, soweit sie ein Jahr nicht übersteigt;
-- 6. bei Vertragsbediensteten, die in die Entlohnungsgruppen a, b, l pa, l 1, l 2, k 1 oder k 2 aufgenommen werden, die Zeit des erfolgreichen Studiums
+- 6. bei Vertragsbediensteten, die in die Entlohnungsgruppen b, l 2, k 1, k 2, v1 oder v2 oder in eine der im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums
   - a) an einer höheren Schule oder
   - b) - solange der Vertragsbedienstete damals noch keine Reifeprüfung erfolgreich abgelegt hat - an einer Akademie für Sozialarbeit
 bis zu dem Zeitpunkt, an dem der Vertragsbedienstete den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
 - 7. die Zeit
   - a) eines abgeschlossenen Studiums an einer Akademie oder an einer den Akademien verwandten Lehranstalt, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Entlohnungsgruppe l 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
   - b) eines abgeschlossenen Studiums an einer Universität oder Hochschule bis zum Ausmaß der in lit. a vorgesehenen Zeit, wenn der Vertragsbedienstete der Entlohnungsgruppe l 2a 2 oder l 2a 1 angehört und das Hochschulstudium gemäß Anlage 1 zum BDG 1979 für entsprechend eingestufte Beamte als alternatives Ernennungserfordernis zum Studium an einer Akademie vorgesehen ist;
-- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Kunsthochschule oder einer staatlichen Kunstakademie, das für den Vertragsbediensteten in einer der Entlohnungsgruppen a, l pa oder l 1 oder für den Vertragsassistenten Aufnahmeerfordernis gewesen ist.
+- 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Kunsthochschule oder einer staatlichen Kunstakademie, das für den Vertragsbediensteten in der Entlohnungsgruppe v1 oder in einer der im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppen Aufnahmeerfordernis gewesen ist.
 (2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfaßt bei Studien, auf die das Allgemeine Hochschul-Studiengesetz, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze
 - 1. anzuwenden sind, höchstens die in den Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehene Studiendauer,
 - 2. nicht anzuwenden sind, höchstens das in der Anlage festgesetzte Höchstausmaß.
@@ -2439,7 +2439,30 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 <!-- {"label":"§ 82","id":"NOR40031289","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Übergangsbestimmungen zu § 26
-§ 82. (Anm.: die Absätze 1 bis 8 treten mit 1. 1. 1999 in Kraft)
+§ 82. (1) Für Vertragslehrer, die sich am 1. September 1992 in einem Bundesdienstverhältnis befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 26 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung in Verbindung mit § 40 Abs. 2 günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
+(2) Diese Maßnahme wird wirksam:
+- 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
+- 2. mit dem auf die Antragstellung folgenden Monatsersten, wenn der Antrag später gestellt wird.
+(3) Wurde ein früheres Bundesdienstverhältnis des Vertragsbediensteten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Vertragsbedienstete im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
+(4) Eine Berücksichtigung nach Abs. 3 ist ausgeschlossen, wenn
+- 1. dem Vertragsbediensteten aus Anlaß der Ausgliederung die Möglichkeit eingeräumt worden ist, seinen Dienst an der ausgegliederten Einrichtung weiterhin im Rahmen eines Bundesdienstverhältnisses auszuüben, und er sich für die Beendigung des Bundesdienstverhältnisses entschieden hat oder
+- 2. der Vertragsbedienstete beim Ausscheiden aus dem Bundesdienst eine Abfertigung erhalten und diese dem Bund nicht zurückgezahlt hat.
+(5) Auf Vertragsbedienstete, die
+- 1. vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten und
+- 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu inländischen Gebietskörperschaften gestanden
+sind, sind die Regelungen des § 26 über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
+(6) Für die Anwendung des Abs. 5 sind folgende Beschäftigungs- und Ausbildungsverhältnisse zum Bund einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt:
+- 1. Wehrdienst als Zeitsoldat nach § 32 des Wehrgesetzes 1990,
+- 2. Teilnahme an der Eignungsausbildung nach § 2b des Vertragsbedienstetengesetzes 1948,
+- 3. Verwendung im Unterrichtspraktikum im Sinne des Unterrichtspraktikumsgesetzes,
+- 4. Tätigkeit als Lehrbeauftragter im Sinne des § 2a Abs. 1 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, wenn
+  - a) diesen Lektoren und Lehrbeauftragten bereits seit dem 1. Jänner 1991 ununterbrochen remunerierte Lehraufträge erteilt worden sind, die das im § 2a Abs. 1 und 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen genannte Stundenausmaß in den darauffolgenden Semestern im Durchschnitt jeweils insgesamt überschritten haben und
+  - b) diese Lektoren und Lehrbeauftragten während dieses Zeitraumes in keinem anderen sozialversicherungspflichtigen Dienstverhältnis gestanden sind.
+(7) Für Zeiten einer Verwendung als Vertragslehrer des Entlohnungsschemas II L gilt bei der Anwendung des Abs. 5 das Erfordernis des Abs. 5 Z 2 auch dann als erfüllt, wenn der Vertragslehrer
+- 1. sowohl am 1. Mai 1995
+- 2. als auch danach bis zum allfälligen Beginn einer anderen Verwendung nach den Abs. 5 oder 6 in jedem Schuljahr als Vertragslehrer des Entlohnungsschemas II L
+in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden ist.
+(8) Für die Anwendung des Abs. 5 ist die Tätigkeit als kirchlich bestellter Religionslehrer einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt.
 (9) Weist ein Vertragsbediensteter Vordienstzeiten gemäß § 26 Abs. 2 Z 1 oder Z 4 lit. d, e oder f in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 auf, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat und die noch nicht zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind, ist auf seinen Antrag der Vorrückungsstichtag unter Zugrundelegung des § 26 in der geltenden Fassung entsprechend zu verbessern. Antragsberechtigt sind bei Zutreffen der Voraussetzungen auch ehemalige Vertragsbedienstete; zuständig ist in diesem Fall jene Personalstelle, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Hinterbliebene ein Pensionsanspruch aus der allgemeinen Sozialversicherung nach einem vom ersten oder zweiten Satz erfassten ehemaligen Vertragsbediensteten zusteht.
 (9a) Eine Verbesserung des Vorrückungsstichtages nach Abs. 9 wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit 1. Jänner 1994 wirksam.
 (10) Weist ein Vertragsbediensteter Vordienstzeiten gemäß § 26 Abs. 2 Z 1 lit. a oder Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind und die nun auf Grund des angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern. Antragsberechtigt sind bei Zutreffen der Voraussetzungen auch ehemalige Vertragsbedienstete; zuständig ist in diesem Fall jene Personalstelle, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Hinterbliebene ein Pensionsanspruch aus der allgemeinen Sozialversicherung nach einem vom ersten oder zweiten Satz erfassten ehemaligen Vertragsbediensteten zusteht.
