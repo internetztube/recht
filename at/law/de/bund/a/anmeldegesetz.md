@@ -117,6 +117,14 @@ Bei einer nach einer Umsiedlung erfolgten Vertreibung richtet sich die Zuständi
 (2) Wurden Vermögensverluste, die in den im § 4 genannten Gebieten entstanden sind, bereits bei österreichischen Behörden oder bei Dienststellen der Bundesrepublik Deutschland angemeldet, so ist dies in der Anmeldung anzuführen.
 (3) Der Geschädigte oder Berechtigte hat auf Verlangen der Finanzlandesdirektion zur Klärung des Sachverhaltes erforderliche ergänzende Angaben zu machen oder Beweismittel anzugeben oder vorzulegen. Können Angaben nicht gemacht oder Nachweise nicht erbracht werden, so sind die Gründe hiefür anzugeben.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12006369","since":"1964-06-24","amended_by":"BGBl. Nr. 132/1964"} -->
+
+§ 20. (1) Die Anmeldungen sind in rechtlicher und tatsächlicher Hinsicht von der zuständigen Finanzlandesdirektion zu prüfen, die die etwa notwendigen innerstaatlichen Erhebungen auch durch ersuchte Verwaltungsbehörden, insbesondere Bezirksverwaltungsbehörden, oder einzelne amtliche Organe vornehmen lassen kann.
+(2) Die Finanzlandesdirektionen sind ermächtigt, die zur rechtlichen und tatsächlichen Klärung des Sachverhaltes erforderlichen zwischenstaatlichen Erhebungen zu veranlassen. Die österreichischen Vertretungsbehörden im Ausland haben den Finanzlandesdirektionen Rechtshilfe zu leisten.
+(3) Die Anmeldungen sind nach dem Zeitpunkt des Einlangens bei der zuständigen Finanzlandesdirektion zu reihen und nach Absatz 1 zu prüfen; dabei sind Anmeldungen von Personen, die spätestens am 1. Jänner 1960 das 70. Lebensjahr vollendet haben, getrennt von den anderen Anmeldungen zu reihen und zeitlich bevorzugt zu behandeln. Die gemäß Absatz 1 vorzunehmende Prüfung hat in beiden Gruppen, ihrer Reihung entsprechend, zu erfolgen.
+(4) Eine Ausnahme von der Reihenfolge der Prüfung und Behandlung in der Gruppe der zeitlich nicht bevorzugt zu behandelnden Anmeldungen ist zulässig, wenn es sich um Anmeldungen von Personen handelt, die nach dem 1. Jänner 1960 das 70. Lebensjahr vollendet haben.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12006186","since":"1962-04-01"} -->
 
