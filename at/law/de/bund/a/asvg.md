@@ -672,7 +672,7 @@ Die Aufnahme von Arzneispezialitäten in das Heilmittelverzeichnis (§§ 351c ff
 - 15. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Hauptverband im Bereich des Vertragspartnerrechtes, der Leistungserbringung und Leistungsverrechnung sowie mit den Abgabenbehörden bei der Sozialversicherungsprüfung nach § 41a;
 - 16. für die Befreiung von der Rezeptgebühr (Herabsetzung der Rezeptgebühr) sowie für die Befreiung von der Krankenscheingebühr bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des (der) Versicherten sowie der Art und Dauer der Erkrankung vorzusehen;
 - 16a. für die Befreiung vom Zusatzbeitrag (Herabsetzung des Zusatzbeitrages) für Angehörige nach § 51d bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten; in diesen Richtlinien ist der für die Befreiung (Herabsetzung) in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungs-(Herabsetzungs-)Möglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des (der) Versicherten vorzusehen;
-- 16b. für die Nachsicht vom Behandlungsbeitrag-Ambulanz bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach § 135a Abs. 3 zweiter und dritter Satz;
+(Anm.: Z 16b aufgehoben durch BGBl. I Nr. 71/2003)
 - 17. für die Durchführung und Auswertung der Ergebnisse der Jugendlichenuntersuchungen (§ 132a);
 - 18. für die Durchführung und Auswertung der Ergebnisse der Vorsorge(Gesunden)untersuchungen (§ 132b);
 - 19. für die Koordinierung der Aufgaben der Kranken-, Unfall- und Pensionsversicherungsträger bei der Gewährung freiwilliger Leistungen, insbesondere für das koordinierte Zusammenwirken bei der Behandlung von Anträgen;
@@ -2482,31 +2482,6 @@ Bei der Erstattung der Kosten der Krankenbehandlung gemäß § 131 Abs. 1 bis 3 
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
-## § 135a
-<!-- {"label":"§ 135a","id":"NOR40011885","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
-
-**Behandlungsbeitrag – Ambulanz**
-§ 135a. (1) Für jede Inanspruchnahme einer ambulanten Behandlung nach diesem Abschnitt
-- 1. in Krankenanstalten, die über Landsfonds finanziert werden,
-- 2. in bettenführenden Vertragskrankenanstalten,
-- 3. in bettenführenden eigenen Einrichtungen der Versicherungsträger (mit Ausnahme der Sonderkrankenanstalten für Rehabilitation), soweit es sich nicht um eine Rehabilitationsmaßnahme oder Jugendlichen- oder Vorsorge-(Gesunden-)Untersuchung handelt,
-ist pro Ambulanzbesuch ein Behandlungsbeitrag zu zahlen. Liegt ein entsprechender Überweisungsschein vor, so beträgt der Behandlungsbeitrag 10,90 €, sonst 18,17 €. Der Behandlungsbeitrag darf pro Versicherten (Angehörigen) 72,67 € im Kalenderjahr nicht übersteigen. Der Behandlungsbeitrag ist jeweils für ein Quartal im Nachhinein, erstmalig spätestens am 1. Oktober 2001, einzuheben.
-(2) Der Behandlungsbeitrag darf nicht eingehoben werden
-- 1. für Kinder nach § 123 Abs. 2 Z 2 bis 6 und Abs. 4 sowie Kinder nach § 260 ohne anderes Einkommen,
-- 2. wenn in medizinischen Notfällen, wegen Lebensgefahr oder aus anderen Gründen eine stationäre Aufnahme erfolgt oder wenn in diesem Zusammenhang eine anderweitige medizinische Versorgung im extramuralen Bereich nicht in Betracht kommt,
-- 3. in Fällen, in denen ein Auftrag eines Sozialversicherungsträgers oder eines Gerichts im Zusammenhang mit einem Verfahren über Leistungssachen zur Einweisung in eine Ambulanz zwecks Befundung und Begutachtung (§ 22 Abs. 3 zweiter Halbsatz KAG in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001) vorliegt,
-- 4. für Personen, die auf Grund der Richtlinien nach § 31 Abs. 5 Z 16 von der Rezeptgebühr befreit sind,
-- 5. für Personen, die Leistungen infolge einer Schwangerschaft im Rahmen des Mutter-Kind-Passes oder Leistungen aus dem Versicherungsfall der Mutterschaft in Anspruch nehmen,
-- 6. für Personen, die Teile des Körpers nach § 120 Abs. 2 oder Blut(plasma) spenden,
-- 7. bei Behandlung für Dialyse oder bei Strahlen- oder Chemotherapie in Ambulanzen,
-- 8. wenn der (die) Versicherte (Angehörige) im Zusammenhang mit ein und demselben Behandlungsfall an Ambulanzen anderer Fachrichtungen weiterüberwiesen wird,
-- 9. wenn Untersuchungs- oder Behandlungsmethoden erforderlich sind, die außerhalb einer Krankenanstalt in angemessener Entfernung dem Patienten nicht in geeigneter Weise oder nur unzureichend zur Verfügung stehen.
-Dies gilt nicht, wenn der Ambulanzbesuch
-- a) durch schuldhafte Beteiligung an einem Raufhandel bedingt ist, sofern der (die) Versicherte (Angehörige) nach § 91 StGB rechtskräftig verurteilt wurde, oder
-- b) sich als unmittelbare Folge von Trunkenheit oder Missbrauch von Suchtgiften erweist.
-(3) Die Einhebung des Behandlungsbeitrages erfolgt durch die zuständigen Krankenversicherungsträger, denen auch die Feststellung jener Fälle obliegt, in denen nach Abs. 2 kein Behandlungsbeitrag eingehoben werden darf. Der Krankenversicherungsträger hat nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16b) bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten auf Antrag von der Einhebung des Behandlungsbeitrages abzusehen oder einen bereits entrichteten Behandlungsbeitrag rückzuerstatten. Darüber hinaus kann der Versicherungsträger auf Antrag des (der) Versicherten in besonders berücksichtigungswürdigen Einzelfällen, insbesondere bei Behandlung vergleichbar (Abs. 2 Z 7) schwerwiegender und therapieintensiver Krankheiten sowie in Berücksichtigung der Einkommens- und Vermögensverhältnisse, von der Einhebung des Behandlungsbeitrages auf bestimmte Zeit absehen oder einen bereits entrichteten Behandlungsbeitrag rückerstatten.
-(4) Die mit der Einhebung des Behandlungsbeitrages verbundenen Verwaltungskosten der Krankenversicherungsträger dürfen je Kalenderjahr mit nicht mehr als 6,5% der Summe der in diesem Kalenderjahr vorgeschriebenen Behandlungsbeiträge verrechnet werden und sind bei der Rückführung des Verwaltungs- und Verrechnungsaufwandes nach § 588 Abs. 14 außer Acht zu lassen.
-
 ## § 136
 <!-- {"label":"§ 136","id":"NOR40037386","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
 
@@ -2648,7 +2623,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
   - d) Ausgleichszahlungen gemäß § 27b Abs. 4 KAG.
 Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Paß-Untersuchungen, im Einvernehmen zwischen dem Hauptverband und den betroffenen Ländern ausgenommene Leistungen (Art. 11 der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung) und die im § 27 Abs. 2 des Krankenanstaltengesetzes angeführten Leistungen.
 - 4. Der Kostenbeitrag gemäß § 447f Abs. 7 ist von der Krankenanstalt für Rechnung des Landesfonds einzuheben.
-- 4a. die Krankenanstaltenträger haben die zur Einhebung des Behandlungsbeitrages (§ 135a) erforderlichen Daten (insbesondere Sozialversicherungsnummer, Vorliegen einer ärztlichen Überweisung, Vorliegen eines medizinischen Notfalls) dem Hauptverband elektronisch zu melden. Die Meldungen sind unverzüglich, spätestens jedoch jeweils zum Ende des dem Kalendervierteljahr folgenden Monats, für alle in diesem Kalendervierteljahr ambulant behandelten Versicherten zu erstatten.
+(Anm.: Z 4a aufgehoben durch BGBl. I Nr. 71/2003)
 - 5. Die Versicherungsträger haben ohne Einschaltung des Landesfonds folgende Rechte gegenüber dem Rechtsträger der Krankenanstalt:
   - a) das Recht auf Einsichtnahme in alle den Krankheitsfall betreffenden Unterlagen der Krankenanstalt (zB Krankengeschichte, Röntgenaufnahmen, Befunde);
   - b) das Recht, Kopien dieser Unterlagen zu erhalten (§ 10 Abs. 1 Z 4 des Krankenanstaltengesetzes);
@@ -2671,7 +2646,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Paß-Untersuchungen,
 (3b) Die Höhe der Verpflegskosten (stationäre Pflege) und die Zahlungsbedingungen für die nicht im Abs. 3 genannten Krankenanstalten sind durch Verträge festzulegen, die für die Träger der Sozialversicherung durch den Hauptverband abzuschließen sind. Nicht umfasst hievon sind die von einem Träger der Sozialversicherung eingerichteten Krankenanstalten.
 (4) Für die von der Allgemeinen Unfallversicherungsanstalt eingerichteten Krankenanstalten sind die Höhe der Verpflegskosten und die Zahlungsbedingungen hiefür durch einen Vertrag festzulegen. Dieser ist für die Träger der Krankenversicherung durch den Hauptverband mit der Allgemeinen Unfallversicherungsanstalt abzuschließen.
 (5) § 447f Abs. 7 ist mit der Maßgabe anzuwenden, daß der 10%ige Kostenbeitrag von dem nach § 150 Abs. 2 zweiter Satz in der Satzung festgesetzten Betrag zu berechnen und an den Träger der Sozialversicherung zu leisten ist, soweit jedoch Abs. 3 erster Satz anzuwenden ist, vom Träger der Krankenanstalt an den Fonds nach Abs. 3 zweiter Satz zu überweisen ist; die an den Fonds überwiesenen, tatsächlich eingehobenen Kostenbeiträge sind dem Pauschalbeitrag nach Abs. 3 gegenzuverrechnen.
-(6) § 148 Z 4a ist anzuwenden.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40016453","since":"2002-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
