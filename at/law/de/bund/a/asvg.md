@@ -41,6 +41,12 @@ language_status: "official"
 **a) Pensionsversicherung der Arbeiter.**
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen.
 
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR12093480","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
+
+**Meldung nur pensionsversicherter Personen**
+§ 37a. Für die Meldung der nur in der Pensionsversicherung pflichtversicherten Personen sind die Grundsätze der §§ 33 bis 35 mit der Maßgabe entsprechend anzuwenden, daß die Meldung beim Träger der Pensionsversicherung zu erstatten ist.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12093484","since":"1956-01-01"} -->
 
@@ -242,12 +248,6 @@ language_status: "official"
 § 217. Die Witwe (der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn,
 - 1. daß in dieser Ehe ein Kind geboren oder durch die Ehe legitimiert wurde oder
 - 2. daß die Witwe sich im Zeitpunkt des Todes des Versicherten erwiesenermaßen im Zustand der Schwangerschaft befunden hat.
-
-## § 220a
-<!-- {"label":"§ 220a","id":"NOR12093717","since":"1965-07-30"} -->
-
-**Ersatzleistung des Bundes**
-§ 220a. Der Bund ersetzt der Allgemeinen Unfallversicherungsanstalt die Aufwendungen für Leistungen, die auf Grund von Arbeitsunfällen im Sinne des § 176 Abs. 2 und von Berufskrankheiten im Sinne des § 177 Abs. 2 gewährt werden.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR12093721","since":"1956-01-01"} -->
@@ -658,6 +658,19 @@ language_status: "official"
 **Leistungen aus der Unfallversicherung.**
 § 469. Bei der Ermittlung der Bemessungsgrundlage nach der Beitragsgrundlage in der Unfallversicherung sind für pflichtversicherte unständig Beschäftigte die Beitragsgrundlagen gemäß § 466 zu berücksichtigen. Im übrigen sind die Bestimmungen der §§ 178 bis 180 und 182 entsprechend anzuwenden.
 
+## § 475
+<!-- {"label":"§ 475","id":"NOR12094063","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
+
+**Regelung aus Anlaß der Aufnahme in ein öffentlich-rechtliches Dienstverhältnis oder beim Ausscheiden aus einem solchen.**
+§ 475. Die Bestimmungen des § 10 Abs. 1 zweiter Satz und des § 11 Abs. 5 über den Wirksamkeitsbeginn des Ausscheidens aus einem öffentlich-rechtlichen Dienstverhältnis beziehungsweise der Aufnahme in ein solches in der Pflichtversicherung sind in der nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter geregelten Krankenversicherung bei der Versicherungsanstalt der österreichischen Eisenbahnen entsprechend anzuwenden.
+
+## § 476
+<!-- {"label":"§ 476","id":"NOR12094064","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
+
+**2. UNTERABSCHNITT.**
+**Unfallversicherung.**
+(Anm.: § 476 aufgehoben durch BGBl. Nr. 201/1967)
+
 ## § 477
 <!-- {"label":"§ 477","id":"NOR12094065","since":"1956-01-01"} -->
 
@@ -697,95 +710,18 @@ language_status: "official"
 **Meldungen und Auskunftspflicht**
 § 479c. Die Bestimmungen im Ersten Teil dieses Bundesgesetzes über Meldungen und Auskunftspflicht gelten mit der Maßgabe, daß die Wiener Stadtwerke – Verkehrsbetriebe auch hinsichtlich der im § 479a Abs. 1 Z. 2 angeführten Versicherten die Verpflichtungen eines Dienstgebers zu erfüllen haben.
 
-## § 480a
-<!-- {"label":"§ 480a","id":"NOR12094074","since":"1962-01-01"} -->
+## § 480
+<!-- {"label":"§ 480","id":"NOR12094073","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
 
-**Leistungen aus dem Versicherungsfall der Mutterschaft bei Wechsel der Versicherungszuständigkeit.**
-§ 480a. Tritt innerhalb der letzten sechs Wochen vor der voraussichtlichen Entbindung ein Wechsel in der Versicherungszuständigkeit zwischen der Krankenversicherungsanstalt der Bundesangestellten oder der Versicherungsanstalt der österreichischen Eisenbahnen, soweit diese Träger der Krankenversicherung im Sinne des § 473 ist, und einem anderen Träger der gesetzlichen Krankenversicherung ein, so ist zur Erbringung der Leistungen aus dem Versicherungsfall der Mutterschaft der Versicherungsträger zuständig, bei dem die Versicherung im Zeitpunkt der Entbindung besteht. Der Versicherungsträger, bei dem die Versicherung vor dem Wechsel der Versicherungszuständigkeit bestanden hat, hat, wenn nur aus dem Grunde des Wechsels der Versicherungszuständigkeit keine Leistung erbracht worden ist, dem leistungszuständigen Versicherungsträger die Hälfte dieser Leistungen zu ersetzen.
+**ABSCHNITT III.**
+**Sonderbestimmungen über die Notarversicherung**
+(Anm.: 1. und 2. Unterabschnitt aufgehoben durch BGBl. Nr. 201/1967)
 
-## § 481
-<!-- {"label":"§ 481","id":"NOR12094075","since":"1966-07-01"} -->
+## § 494
+<!-- {"label":"§ 494","id":"NOR12094090","since":"1967-07-01"} -->
 
-**Satzung und Krankenordnung.**
-§ 481. Hinsichtlich der Satzung und Krankenordnung für die Krankenversicherungsanstalt der Bundesangestellten und für die Versicherungsanstalt der österreichischen Eisenbahnen als Träger der Krankenversicherung im Sinne des § 473 gelten die einschlägigen Bestimmungen des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94, hinsichtlich der Satzung für die Versicherungsanstalt des österreichischen Notariates die einschlägigen Bestimmungen des Notarversicherungsgesetzes 1938, BGBl. Nr. 2, weiter.
-
-## § 482
-<!-- {"label":"§ 482","id":"NOR12094076","since":"1958-02-08"} -->
-
-**2. UNTERABSCHNITT.**
-**Sonderbestimmungen über die Krankenversicherung der Bundesangestellten.**
-**Verwaltungskörper.**
-§ 482. In der Krankenversicherung der Bundesangestellten sind die Bestimmungen der §§ 419 bis 432 über die Verwaltungskörper der Versicherungsträger und der §§ 435 bis 442 über die Aufgaben der Verwaltungskörper mit folgender Maßgabe anzuwenden:
-- 1. Verwaltungskörper der Krankenversicherungsanstalt der Bundesangestellten sind der Hauptvorstand, der Überwachungsausschuß und für das Gebiet einer jeden Landesgeschäftsstelle ein Landesvorstand;
-- 2. die Zahl der Mitglieder des Hauptvorstandes beträgt 35, des Überwachungsausschusses zehn, der Landesvorstände bei einer Landesgeschäftsstelle mit einem durchschnittlichen Mitgliederstand bis zu 50.000 zehn, von mehr als 50.000 bis zu 100.000 fünfzehn, von mehr als 100.000 zwanzig;
-- 3. bei der Bestellung der Dienstgebervertreter in den Verwaltungskörpern der Anstalt hat das Bundesministerium für soziale Verwaltung das Einvernehmen mit dem Bundesministerium für Finanzen, der Landeshauptmann das Einvernehmen mit der Finanzlandesbehörde herzustellen. Kommt ein Einvernehmen zwischen dem Landeshauptmann und der Finanzlandesbehörde nicht zustande, so beruft auf Antrag einer dieser beiden Stellen das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen die Dienstgebervertreter;
-- 4. der Hauptvorstand und die Landesvorstände bestehen zu vier Fünfteln aus Vertretern der Dienstnehmer und zu einem Fünftel aus Vertretern der Dienstgeber, der Überwachungsausschuß zu einem Fünftel aus Vertretern der Dienstnehmer und zu vier Fünfteln aus Vertretern der Dienstgeber.
-
-## § 483
-<!-- {"label":"§ 483","id":"NOR12094077","since":"1963-08-01"} -->
-
-**Erweiterung des Kreises der nach dem Bundesangestellten-Krankenversicherungsgesetz 1937 Pflichtversicherten.**
-§ 483. (1) Im Dienste der Oesterreichischen Nationalbank Beschäftigte, die auf Grund der Pensionsordnung der Oesterreichischen Nationalbank Anwartschaft auf Ruhe- und Hinterbliebenenversorgung (Pension) haben, sind auf Grund dieser Beschäftigung für den Fall der Krankheit ausschließlich nach den Bestimmungen des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94, bei der Krankenversicherungsanstalt der Bundesangestellten versichert. Dies gilt auch für Bedienstete der Oesterreichischen Nationalbank, auf deren Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
-(2) Hochschulassistenten im Sinne des Hochschulassistentengesetzes 1962, BGBl. Nr. 216, die in keinem dauernden Dienstverhältnis stehen, sind für die Dauer des aktiven Dienstverhältnisses und des Ruhestandsverhältnisses nach den Bestimmungen des in Abs. 1 bezogenen Gesetzes bei der Krankenversicherungsanstalt der Bundesangestellten versichert.
-(3) Die Mitglieder der Landtage, die nicht nach anderer gesetzlicher Bestimmung in der Krankenversicherung pflichtversichert sind oder denen durch eine Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers nicht mindestens die Leistungen der Krankenversicherung der Bundesangestellten gesichert sind, unterliegen der Krankenversicherungspflicht nach Maßgabe der Bestimmungen des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94, in seiner jeweils geltenden Fassung. Als Dienstgeber im Sinne des bezogenen Gesetzes gilt das Land, dessen Landtag der Versicherte angehört, als Bezug die Entschädigung, die dem Versicherten nach den in Betracht kommenden landesrechtlichen Vorschriften gebührt. War das Mitglied des Landtages unmittelbar vor Beginn der Pflichtversicherung in einer gesetzlichen Krankenversicherung freiwillig versichert, so kann die freiwillige Versicherung nach Beendigung der Pflichtversicherung auf Antrag fortgesetzt werden. Der Antrag ist innerhalb von drei Wochen nach dem Ende der Pflichtversicherung bei dem Versicherungsträger einzubringen, bei dem die freiwillige Versicherung bestanden hat. Als Beitragsgrundlage gilt die zuletzt in der freiwilligen Versicherung bestandene Beitragsgrundlage.
-
-## § 484
-<!-- {"label":"§ 484","id":"NOR12094078","since":"1956-01-01"} -->
-
-**Empfänger außerordentlicher Ruhe(Versorgungs)genüsse.**
-§ 484. Personen, die von einer öffentlich-rechtlichen Körperschaft, Anstalt, Stiftung oder einem öffentlichen Fonds, deren Bedienstete nach den Bestimmungen des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94, in der jeweils geltenden Fassung versichert sind, einen außerordentlichen, nicht auf Rechtsansprüchen beruhenden Ruhe(Versorgungs)genuß oder einen Unterhaltsbeitrag im Sinne des § 98 des Gesetzes vom 25. Jänner 1914, RGBl. Nr. 15 (Dienstpragmatik), oder anderer gleichartiger Vorschriften erhalten, sind nach den gleichen Bestimmungen versicherungspflichtig und für den Fall der Krankheit versichert.
-
-## § 484a
-<!-- {"label":"§ 484a","id":"NOR12094079","since":"1964-01-01"} -->
-
-**Krankenversicherung bei Beurlaubung gegen Einstellung der Bezüge.**
-§ 484a. (1) Die Krankenversicherung der Bundesangestellten ruht bei Versicherten nicht, die aus dem Grund der befristeten Verwendung bei zwischenstaatlichen Organisationen oder im Rahmen der Entwicklungshilfe gegen Einstellung der Bezüge beurlaubt sind.
-(2) Grundlage für die Bemessung der Beiträge und der Barleistungen (§§ 12 und 13 des Bundesangestellten-Krankenversicherungsgesetzes 1937) bildet die letzte unmittelbar vor der Beurlaubung bestandene Bemessungsgrundlage im Sinne des § 488 Abs. 2. Der Versicherungsbeitrag ist für die Dauer der Beurlaubung zur Gänze vom Versicherten zu entrichten.
-(3) Der Dienstgeber hat dem Versicherungsträger den Antritt und die Dauer eines Urlaubes im Sinne des Abs. 1 binnen drei Tagen zu melden.
-
-## § 485
-<!-- {"label":"§ 485","id":"NOR12094080","since":"1962-01-01"} -->
-
-**Anstaltsangehörige.**
-§ 485. (1) In der Krankenversicherung der Bundesangestellten sind die Bestimmungen des § 123 über die Anspruchsberechtigung für Angehörige entsprechend anzuwenden. Die Angehörigen, für die hienach Anspruch auf die Leistungen der Krankenversicherung besteht, gelten als Anstaltsangehörige im Sinne des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94.
-(2) Die schuldlos geschiedene Ehegattin eines nach den Vorschriften über die Krankenversicherung der Bundesangestellten Pflichtversicherten behält die Anstaltsangehörigkeit, solange sie ihren Wohnsitz im Inlande hat und nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert ist oder die Mitgliedschaft zu einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers besitzt.
-(3) Diese Anstaltsangehörigkeit ist bei Zutreffen der in Abs. 2 angeführten Voraussetzungen auch dann gegeben, wenn die Ehe bereits im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes rechtskräftig geschieden ist.
-(4) Die Bestimmungen des § 133 Abs. 4 sind entsprechend anzuwenden.
-
-## § 485a
-<!-- {"label":"§ 485a","id":"NOR12094081","since":"1962-01-01"} -->
-
-**Anstaltspflege.**
-§ 485a. (1) Als Anstaltspflege im Sinne des § 9 Bundesangestellten - Krankenversicherungsgesetz 1937 gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Wartung bedürfen (§ 2 Abs. 1 Z. 3 Krankenanstaltengesetz, BGBl. Nr. 1/1957), in einer Pflegeanstalt für Kranke, die an chronischen Krankheiten leiden und die ungeachtet ihrer Unheilbarkeit ärztlicher Behandlung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 Krankenanstaltengesetz, BGBl. Nr. 1/1957). Die stationäre Behandlung von Erkrankungen an Tuberkulose gilt nur dann als Anstaltspflege, wenn eine solche Behandlung in allgemeinen Krankenanstalten (§ 2 Abs. 1 Z. 1 Krankenanstaltengesetz, BGBl. Nr. 1/1957) durchgeführt oder vertraglich (§ 148 Z. 7) als Anstaltspflege anerkannt wird.
-(2) Im Falle einer Krankheit, die in der Unfallversicherung im Sinne des § 177 als Berufskrankheit anzusehen ist, ist Anstaltspflege so lange und so oft zu gewähren, als durch sie eine Besserung der Folgen der Berufskrankheit oder eine Steigerung der Erwerbsfähigkeit zu erwarten ist oder in Krankenanstalten durchzuführende Heilmaßnahmen erforderlich sind, um eine Verschlimmerung zu verhüten, falls die Leistung nicht von einem Träger der Unfallversicherung zu gewähren ist.
-
-## § 486
-<!-- {"label":"§ 486","id":"NOR12094082","since":"1956-01-01"} -->
-
-**Ruhen des Leistungsanspruches.**
-§ 486. Bei Personen, die nach den Bestimmungen des Ersten Teiles in der Krankenversicherung pflichtversichert sind, tritt ein Ruhen des Anspruches auf Leistungen nach den gesetzlichen Bestimmungen über die Krankenversicherung der Bundesangestellten nicht ein.
-
-## § 487
-<!-- {"label":"§ 487","id":"NOR12094083","since":"1958-02-08"} -->
-
-**Einbeziehung von Angestellten anderer Körperschaften in die Krankenversicherung der Bundesangestellten.**
-§ 487. (1) § 1a Abs. 1 Z. 1 lit. a des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94, hat zu lauten:
-- „a) der Länder, der Bundeshauptstadt Wien, der Städte mit eigenem Statut und aller übrigen Gemeinden,“
-(2) In der Zeit vom 1. Oktober 1938 bis zum Wirksamkeitsbeginn dieses Bundesgesetzes von der Krankenversicherungsanstalt der Bundesangestellten (früher Beamten-Krankenfürsorgeanstalt) verfügte Erweiterungen des Kreises der versicherten Mitglieder und der Angehörigen der Krankenversicherungsanstalt der Bundesangestellten bleiben aufrecht.
-
-## § 488
-<!-- {"label":"§ 488","id":"NOR12094084","since":"1965-01-01"} -->
-
-**Versicherungsbeiträge.**
-§ 488. (1) In der Krankenversicherung der Bundesangestellten ist die Höhe des Beitrages mit einem Hundertsatz der Bemessungsgrundlage, höchstens mit 4,4 v. H. dieser Grundlage, durch die Satzung der Krankenversicherungsanstalt der Bundesangestellten festzusetzen. Die Bestimmungen des § 49 Abs. 2 und des § 54 Abs. 1 über die Sonderzahlungen und Sonderbeiträge sind entsprechend mit der Maßgabe anzuwenden, daß die in einem Kalenderjahr fällig werdenden Sonderzahlungen nur bis zur jeweiligen Höchstbemessungsgrundlage (Abs. 2) der Bemessung der Sonderbeiträge zugrunde zu legen sind. Die Beiträge sind so zu bemessen, daß die Einnahmen die Ausgaben der Anstalt decken. Übersteigen die Einnahmen der Anstalt die Ausgaben, so sind die Beiträge, wenn ein Betriebsfonds in der Höhe der dreifachen durchschnittlichen Monatsausgabe der letzten drei Betriebsjahre angesammelt und anzunehmen ist, daß die Einnahmen die Ausgaben auch weiterhin übersteigen werden, durch Änderung der Satzung entsprechend zu ermäßigen. Die Beiträge sind vom Versicherten und vom Dienstgeber zu gleichen Teilen zu tragen. Der Dienstgeber hat überdies zur Bestreitung von Ausgaben der erweiterten Heilbehandlung einen Zuschlag zu den Beiträgen in der Höhe von 0,4 v. H. der Bemessungsgrundlage zu entrichten. Erreichen die im vorhinein festgesetzten stehenden Bezüge der Versicherten nicht den Betrag der Mindestbemessungsgrundlage von 1000 S im Monat (Abs. 2), so hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen den Bezügen der Versicherten und dem Betrag von 1000 S entfällt, zur Gänze allein zu tragen.
-(2) In der Krankenversicherung der Bundesangestellten bilden die im vorhinein festgesetzten stehenden Bezüge der Versicherten bis zu einem Höchstausmaß von 4800 S im Monate, mindestens aber 1000 S im Monate, die Grundlage für die Bemessung der Beiträge und der Barleistungen (§§ 12 und 13 des Bundesangestellten-Krankenversicherungsgesetzes 1937). Sonderzahlungen (§ 49 Abs. 2) sind bei der Bemessung der Barleistungen in der Weise zu berücksichtigen, daß die Bemessungsgrundlage um ein Zwölftel erhöht wird. Als Monatsbezug gilt hiebei der Monatsdurchschnitt der innerhalb eines Kalenderjahres anfallenden im vorhinein festgesetzten stehenden Bezüge; die Sonderzahlungen sind bei der Ermittlung des Monatsbezuges für die Bemessung der Beiträge außer Ansatz zu lassen.
-(3) Die Fälligkeit der Sonderbeiträge wird durch die Satzung geregelt.
-
-## § 489
-<!-- {"label":"§ 489","id":"NOR12094085","since":"1956-01-01"} -->
-
-**Aufnahme in ein öffentlich-rechtliches Dienstverhältnis oder Ausscheiden aus einem solchen.**
-§ 489. Die Bestimmungen des § 10 Abs. 1 zweiter Satz und des § 11 Abs. 5 über den Wirksamkeitsbeginn des Ausscheidens aus einem öffentlich-rechtlichen Dienstverhältnis beziehungsweise der Aufnahme in ein solches hinsichtlich der Pflichtversicherung sind in der Krankenversicherung der Bundesangestellten entsprechend anzuwenden.
+**Verwaltungskörper**
+§ 494. Für die Versicherungsanstalt des österreichischen Notariates gelten hinsichtlich der Verwaltungskörper und deren Aufgaben die einschlägigen Vorschriften des Notarversicherungsgesetzes 1938, BGBl. Nr. 2.
 
 ## § 495
 <!-- {"label":"§ 495","id":"NOR12094091","since":"1956-01-01"} -->
@@ -801,6 +737,11 @@ language_status: "official"
 (2) § 12 Abs. 1 und § 24b Abs. 2 des Notarversicherungsgesetzes 1938 in der am 31. Dezember 1955 geltenden Fassung werden aufgehoben. Im § 24 Abs. 1 des gleichen Gesetzes sind die Worte „unbeschadet der Bestimmungen des § 70 des Bundesgesetzes, betreffend die gewerbliche Sozialversicherung“ zu streichen. § 24c Abs. 5 letzter Satz des bezeichneten Gesetzes hat zu lauten: „§ 24b Abs. 1 letzter Satz ist entsprechend anzuwenden.“
 (3) Die Bestimmungen des Abs. 1 gelten für Überweisungsbeträge aus der Pensionsversicherung nach diesem Bundesgesetz, wenn der Stichtag (§ 308 Abs. 4) nach dem Inkrafttreten des vorliegenden Bundesgesetzes liegt.
 
+## § 498
+<!-- {"label":"§ 498","id":"NOR12094094","since":"1967-07-01"} -->
+
+§ 498. Soweit das Notarversicherungsgesetz 1938, BGBl. Nr. 2, auf Bestimmungen des Bundesgesetzes, betreffend die gewerbliche Sozialversicherung, Bezug nimmt, sind die an deren Stelle getretenen Vorschriften des vorliegenden Bundesgesetzes entsprechend anzuwenden.
+
 ## § 499
 <!-- {"label":"§ 499","id":"NOR12094095","since":"1956-01-01"} -->
 
@@ -809,6 +750,27 @@ language_status: "official"
 (2) Ist ein auf Grund eines Dienstverhältnisses der im § 308 Abs. 1 erwähnten Art beschäftigter Dienstnehmer aus diesem Dienstverhältnis vor dem 1. Jänner 1956 ausgeschieden, ohne daß ihm ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist und sodann nach den Bestimmungen des Notarversicherungsgesetzes 1938 in der jeweils geltenden Fassung pensionsversichert worden, ohne daß er zwischenweilig nach anderer gesetzlicher Bestimmung renten- oder pensionsversichert war, so ist Abs. 1 entsprechend mit folgender Maßgabe anzuwenden:
 - 1. Ist das Ausscheiden vor dem 1. August 1951 erfolgt, so ist der Berechnung des Überweisungsbetrages das Entgelt zugrunde zu legen, das der Dienstnehmer im letzten Monat vor dem Ausscheiden bezogen hätte, wenn er in der gleichen Dienststellung und mit der gleichen für die Vorrückung in höhere Bezüge anrechenbaren Dienstzeit erst im August 1951 ausgeschieden wäre.
 - 2. Der Überweisungsbetrag ist höchstens von einem Entgelt von 1800 S, wenn aber das Ausscheiden nach dem 31. Juli 1954 erfolgte, höchstens von einem Entgelt von 2400 S zu berechnen.
+
+## § 499a
+<!-- {"label":"§ 499a","id":"NOR12094096","since":"1967-07-01"} -->
+
+**Anwendung von Bestimmungen des Ersten, Siebenten und Achten Teiles**
+§ 499a. Die nachstehend bezeichneten Bestimmungen des Ersten, Siebenten und Achten Teiles dieses Bundesgesetzes gelten bis auf weiteres auch in der Notarversicherung:
+- 1. § 32 über die rechtliche Stellung der Versicherungsträger und des Hauptverbandes;
+- 2. § 81 über die Verwendung der Mittel;
+- 3. § 84 über den Unterstützungsfonds;
+- 4. die §§ 99, 102, 103, 106 und 107 über Leistungsansprüche;
+- 5. die §§ 109 und 110 über die Befreiung von Abgaben;
+- 6. die Bestimmungen des Siebenten Teiles über das Verfahren mit der Maßgabe, daß bei den Schiedsgerichten eine Abteilung für die Angelegenheiten der Notarversicherung zu bilden ist;
+- 7. die §§ 443, 444, 446 und 447 über die Vermögensverwaltung, wobei § 444 Abs. 2 entsprechend für die Unfall- und Pensionsversicherung bei der Versicherungsanstalt des österreichischen Notariates gilt;
+- 8. die §§ 448 bis 452 über die Aufsicht des Bundes;
+- 9. § 460 über Bedienstete, wobei der Abs. 3 des § 460 auch für den leitenden Angestellten und den leitenden Arzt der Versicherungsanstalt des österreichischen Notariates gilt.
+
+## § 499b
+<!-- {"label":"§ 499b","id":"NOR12094097","since":"1967-07-01"} -->
+
+**Satzung**
+§ 499b. Hinsichtlich der Satzung für die Versicherungsanstalt des österreichischen Notariates gelten die einschlägigen Bestimmungen des Notarversicherungsgesetzes 1938, BGBl. Nr. 2, weiter.
 
 ## § 505
 <!-- {"label":"§ 505","id":"NOR12094103","since":"1956-01-01"} -->
