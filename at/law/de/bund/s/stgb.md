@@ -134,45 +134,65 @@ Zurechnungsunfähigkeit
 (2) Alle anderen strafbaren Handlungen sind Vergehen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12029559","since":"1975-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR12039026","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Dritter Abschnitt
-Strafen und vorbeugende Maßnahmen
-Freiheitsstrafen
-§ 18. (1) Freiheitsstrafen werden auf Lebensdauer oder auf bestimmte Zeit verhängt.
+**Strafen, Abschöpfung der Bereicherung, Verfall und vorbeugende Maßnahmen**
+**Freiheitsstrafen**
+§18. (1) Freiheitsstrafen werden auf Lebensdauer oder auf bestimmte Zeit verhängt.
 (2) Die zeitliche Freiheitsstrafe beträgt mindestens einen Tag und höchstens zwanzig Jahre.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12029560","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 19","id":"NOR12039027","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Geldstrafen
 § 19. (1) Die Geldstrafe ist in Tagessätzen zu bemessen. Sie beträgt mindestens zwei Tagessätze.
 (2) Der Tagessatz ist nach den persönlichen Verhältnissen und der wirtschaftlichen Leistungsfähigkeit des Rechtsbrechers im Zeitpunkt des Urteils erster Instanz zu bemessen. Der Tagessatz ist jedoch mindestens mit 30 S und höchstens mit 4500 S festzusetzen.
 (3) Für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe festzusetzen. Ein Tag Ersatzfreiheitsstrafe entspricht dabei zwei Tagessätzen.
-(4) Erweist sich eine Geldstrafe ganz oder teilweise als uneinbringlich und hängt das damit zusammen, daß sich die für die Bemessung des Tagessatzes maßgebenden Umstände nicht bloß unerheblich geändert haben, so hat das Gericht für die noch aushaftende Geldstrafe die Höhe des Tagessatzes innerhalb der Grenzen des Abs. 2 neu zu bemessen, es sei denn, daß der Verurteilte die Uneinbringlichkeit vorsätzlich, und sei es auch nur durch Unterlassung einer zumutbaren Erwerbstätigkeit, herbeigeführt hat.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 762/1996)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12029561","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 20","id":"NOR12039028","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Verfall
-§ 20. (1) Ein Geschenk oder eine andere Zuwendung von Geldeswert, die der Täter für die strafbare Handlung im voraus oder im nachhinein empfangen hat, ist für verfallen zu erklären, soweit nicht eine an der strafbaren Handlung nicht beteiligte Person darauf einen Rechtsanspruch hat.
-(2) Handelt es sich beim Geschenk oder der anderen Zuwendung nicht um eine körperliche Sache oder besitzt der Täter das Geschenk oder die Zuwendung nicht mehr, so ist der Täter zur Zahlung eines Geldbetrages zu verurteilen, der dem Wert des Geschenkes oder der Zuwendung entspricht.
-(3) Zur Zahlung des an die Stelle des Verfalles tretenden Geldbetrages ist auch die Person zu verurteilen, die sich durch die Zuwendung strafbar gemacht hat. Mehrere Personen sind zur Zahlung zur ungeteilten Hand zu verurteilen.
-(4) Vom Verfall und von der an seine Stelle tretenden Verurteilung zur Zahlung eines Geldbetrages kann abgesehen werden, wenn das Geschenk oder die Zuwendung geringfügig war. Von der Verurteilung zur Zahlung eines Geldbetrages kann ganz oder zum Teil auch dann abgesehen werden, wenn sie den Verurteilten unbillig hart träfe.
-(5) Haben die in den Abs. 2 und 3 genannten Personen die strafbaren Handlungen unter Mißbrauch ihrer Befugnisse als leitende Angestellte (§ 309) eines Unternehmens oder unter Ausnützung der ihnen durch diese Tätigkeit gebotenen Gelegenheit begangen, so haftet der Eigentümer des Unternehmens für die an die Stelle des Verfalles tretenden Geldbeträge zur ungeteilten Hand mit den in den Abs. 2 und 3 genannten Personen, wenn der Eigentümer nicht selbst der durch die strafbare Handlung Verletzte ist, sondern aus der strafbaren Handlung einen Vermögensvorteil erlangt hat oder erlangen sollte und zur Begehung der strafbaren Handlung zumindest durch auffallende Sorglosigkeit beigetragen hat. Steht das Unternehmen im Eigentum einer juristischen Person oder einer Personengesellschaft des Handelsrechtes, so tritt die Haftung ein, wenn der Vorwurf, zur Begehung der strafbaren Handlung zumindest durch auffallende Sorglosigkeit beigetragen zu haben, auch nur eine Person trifft, die mit der Geschäftsführung betraut war.
+Abschöpfung der Bereicherung
+§ 20. (1) Wer
+- 1. eine mit Strafe bedrohte Handlung begangen und dadurch Vermögensvorteile erlangt hat oder
+- 2. Vermögensvorteile für die Begehung einer mit Strafe bedrohten Handlung empfangen hat,
+ist zur Zahlung eines Geldbetrages in Höhe der dabei eingetretenen unrechtmäßigen Bereicherung zu verurteilen. Soweit das Ausmaß der Bereicherung nicht oder nur mit unverhältnismäßigem Aufwand ermittelt werden kann, hat das Gericht den abzuschöpfenden Betrag nach seiner Überzeugung festzusetzen.
+(2) Wenn
+- 1. der Täter fortgesetzt oder wiederkehrend Verbrechen (§ 17) begangen und Vermögensvorteile durch deren Begehung erlangt oder für diese empfangen hat und
+- 2. ihm im zeitlichen Zusammenhang mit den begangenen Verbrechen weitere Vermögensvorteile zugeflossen sind, bei denen die Annahme naheliegt, daß sie aus weiteren Verbrechen dieser Art stammen, und deren rechtmäßige Herkunft nicht glaubhaft gemacht werden kann,
+sind auch diese Vermögensvorteile bei der Festsetzung des abzuschöpfenden Betrages zu berücksichtigen.
+(3) Zur Zahlung eines Geldbetrages, den das Gericht in Höhe der eingetretenen Bereicherung nach seiner Überzeugung festsetzt, ist der Täter zu verurteilen, dem im zeitlichen Zusammenhang mit seiner Mitgliedschaft in einer kriminellen Organisation (§ 278a) Vermögensvorteile zugeflossen sind, bei denen die Annahme naheliegt, daß sie aus strafbaren Handlungen stammen, und deren rechtmäßige Herkunft nicht glaubhaft gemacht werden kann.
+(4) Wer durch die mit Strafe bedrohte Handlung eines anderen oder durch einen für deren Begehung zugewendeten Vermögensvorteil unmittelbar und unrechtmäßig bereichert worden ist, ist zur Zahlung eines Geldbetrages in Höhe dieser Bereicherung zu verurteilen. Ist eine juristische Person oder eine Personengesellschaft bereichert worden, so ist sie zu dieser Zahlung zu verurteilen.
+(5) Ist ein unmittelbar Bereicherter verstorben oder besteht eine unmittelbar bereicherte juristische Person oder Personengesellschaft nicht mehr, so ist die Bereicherung beim Rechtsnachfolger abzuschöpfen, soweit sie beim Rechtsübergang noch vorhanden war.
+(6) Mehrere Bereicherte sind nach ihrem Anteil an der Bereicherung zu verurteilen. Läßt sich dieser Anteil nicht feststellen, so hat ihn das Gericht nach seiner Überzeugung festzusetzen.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR12029562","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 20a","id":"NOR12039029","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-**Abschöpfung der Bereicherung**
-§ 20a. (1) Hat sich der Täter durch die Begehung einer oder mehrerer strafbarer Handlungen unrechtmäßig bereichert, so ist er zur Zahlung eines dem Ausmaß der Bereicherung entsprechenden Geldbetrages zu verurteilen, wenn dieses Ausmaß 1 Million Schilling übersteigt.
-(2) Eine Verurteilung zur Zahlung eines Geldbetrages nach Abs. 1 hat nicht zu erfolgen, soweit
-- 1. nach § 20 vorzugehen ist,
-- 2. nach besonderen Bestimmungen eine Geldstrafe zu verhängen ist, die dem vom Täter aus der strafbaren Handlung erzielten oder erstrebten Nutzen entsprechen oder diesen übersteigen soll,
-- 3. der Täter Schadensgutmachung geleistet oder sich dazu vertraglich verpflichtet (§ 167 Abs. 2 Z 2) hat, er dazu verurteilt worden ist oder zugleich verurteilt wird oder
-- 4. die Zahlung den Verurteilten nach seinen persönlichen Verhältnissen und seiner wirtschaftlichen Leistungsfähigkeit im Zeitpunkt des Urteils erster Instanz unter Berücksichtigung der ihm sonst aus der Verurteilung erwachsenden nachteiligen Folgen unbillig hart träfe.
-(3) Ist ein Unternehmen durch eine strafbare Handlung eines leitenden Angestellten in einem 1 Million Schilling übersteigenden Ausmaß unrechtmäßig bereichert worden und hat der Eigentümer des Unternehmens zur Begehung der strafbaren Handlung zumindest durch auffallende Sorglosigkeit beigetragen, so hat das Gericht auszusprechen, daß der Eigentümer einen der Bereicherung entsprechenden Geldbetrag zu zahlen hat. Steht das Unternehmen im Eigentum einer juristischen Person oder einer Personengesellschaft des Handelsrechtes, so genügt es, wenn der Vorwurf, zur Begehung der strafbaren Handlung zumindest durch auffallende Sorglosigkeit beigetragen zu haben, auch nur eine Person trifft, die mit der Geschäftsführung betraut war. Abs. 2 gilt dem Sinne nach.
-(4) Treten nachträglich Umstände ein, bei deren Vorliegen im Zeitpunkt des Urteils nicht auf Abschöpfung der Bereicherung oder nur auf Zahlung eines geringeren Betrages zu erkennen gewesen wäre, so hat das Gericht seine Entscheidung entsprechend zu ändern.
+**Unterbleiben der Abschöpfung**
+§ 20a. (1) Die Abschöpfung ist ausgeschlossen, soweit der Bereicherte zivilrechtliche Ansprüche aus der Tat befriedigt oder sich dazu in vollstreckbarer Form vertraglich verpflichtet hat, er dazu verurteilt worden ist oder zugleich verurteilt wird oder die Bereicherung durch andere rechtliche Maßnahmen beseitigt wird.
+(2) Von der Abschöpfung ist abzusehen,
+- 1. wenn im Falle des § 20 Abs. 1 Z 1 das Ausmaß der Bereicherung 300 000 S nicht übersteigt und die Abschöpfung nicht aus besonderen Gründen geboten ist, um der Begehung strafbarer Handlungen entgegenzuwirken,
+- 2. soweit der abzuschöpfende Betrag oder die Aussicht auf dessen Einbringung außer Verhältnis zum Verfahrensaufwand steht, den die Abschöpfung oder die Einbringung erfordern würde, oder
+- 3. soweit die Zahlung des Geldbetrages das Fortkommen des Bereicherten unverhältnismäßig erschweren oder ihn unbillig hart treffen würde, insbesondere weil die Bereicherung im Zeitpunkt der Anordnung nicht mehr vorhanden ist; aus einer Verurteilung erwachsende andere nachteilige Folgen sind zu berücksichtigen.
+
+## § 20b
+<!-- {"label":"§ 20b","id":"NOR12039030","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+Verfall
+§ 20b. (1) Vermögenswerte, die der Verfügungsmacht einer kriminellen Organisation (§ 278a) unterliegen, sind für verfallen zu erklären.
+(2) Vermögenswerte, die aus einer mit Strafe bedrohten Handlung stammen, sind für verfallen zu erklären, wenn die Tat, aus der sie herrühren, auch durch die Gesetze des Tatorts mit Strafe bedroht ist, aber nach den §§ 62 bis 65 nicht den österreichischen Strafgesetzen unterliegt.
+
+## § 20c
+<!-- {"label":"§ 20c","id":"NOR12039031","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+Unterbleiben des Verfalls
+§ 20c. (1) Der Verfall ist ausgeschlossen, soweit
+- 1. an den betroffenen Vermögenswerten Rechtsansprüche von Personen bestehen, die an der strafbaren Handlung oder an der kriminellen Organisation nicht beteiligt sind, oder
+- 2. sein Zweck durch andere rechtliche Maßnahmen erreicht wird, insbesondere soweit die unrechtmäßige Bereicherung durch ein ausländisches Verfahren abgeschöpft wird und die ausländische Entscheidung in Österreich vollstreckt werden kann.
+(2) Vom Verfall ist abzusehen, wenn er außer Verhältnis zur Bedeutung der Sache oder zum Verfahrensaufwand stünde.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12029563","since":"1975-01-01"} -->
@@ -218,11 +238,11 @@ Unterbringung in einer Anstalt für gefährliche Rückfallstäter
 (4) Ob die Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher aufrechtzuerhalten ist, hat das Gericht von Amts wegen mindestens alle sechs Monate zu prüfen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12029568","since":"1975-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR12039032","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Einziehung
+**Einziehung**
 § 26. (1) Gegenstände, die der Täter zur Begehung der mit Strafe bedrohten Handlung verwendet hat, die von ihm dazu bestimmt worden waren, bei Begehung dieser Handlung verwendet zu werden, oder die durch diese Handlung hervorgebracht worden sind, sind einzuziehen, wenn dies nach der besonderen Beschaffenheit der Gegenstände geboten erscheint, um der Begehung mit Strafe bedrohter Handlungen entgegenzuwirken.
-(2) Gegenstände, auf die eine an der strafbaren Handlung nicht beteiligte Person Rechtsansprüche hat, dürfen nur eingezogen werden, wenn die betreffende Person keine Gewähr dafür bietet, daß die Gegenstände nicht zur Begehung strafbarer Handlungen verwendet werden.
+(2) Von der Einziehung ist abzusehen, wenn der Berechtigte die besondere Beschaffenheit der Gegenstände beseitigt, insbesondere indem er Vorrichtungen oder Kennzeichnungen entfernt oder unbrauchbar macht, die die Begehung mit Strafe bedrohter Handlungen erleichtern. Gegenstände, auf die eine an der strafbaren Handlung nicht beteiligte Person Rechtsansprüche hat, dürfen nur eingezogen werden, wenn die betreffende Person keine Gewähr dafür bietet, daß die Gegenstände nicht zur Begehung strafbarer Handlungen verwendet werden.
 (3) Liegen die Voraussetzungen der Einziehung vor, so sind die Gegenstände auch dann einzuziehen, wenn keine bestimmte Person wegen der mit Strafe bedrohten Handlung verfolgt oder verurteilt werden kann.
 
 ## § 27
@@ -260,34 +280,43 @@ Amtsverlust und andere Rechtsfolgen der Verurteilung
 § 31. (1) Wird jemand, der bereits zu einer Strafe verurteilt worden ist, wegen einer anderen Tat verurteilt, die nach der Zeit ihrer Begehung schon in dem früheren Verfahren hätte abgeurteilt werden können, so ist eine Zusatzstrafe zu verhängen. Diese darf das Höchstmaß der Strafe nicht übersteigen, die für die nun abzuurteilende Tat angedroht ist. Die Summe der Strafen darf die Strafe nicht übersteigen, die nach den Regeln über die Strafbemessung beim Zusammentreffen strafbarer Handlungen und über die Zusammenrechnung der Werte und Schadensbeträge zulässig wäre.
 (2) Einer früheren inländischen Verurteilung steht eine frühere ausländische auch dann gleich, wenn die Voraussetzungen nach § 73 nicht vorliegen.
 
-## § 32
-<!-- {"label":"§ 32","id":"NOR12029574","since":"1975-01-01"} -->
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR12039033","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Vierter Abschnitt
-Strafbemessung
-Allgemeine Grundsätze
+**Nachträgliche Milderung der Strafe, der Abschöpfung der Bereicherung und des Verfalls**
+§31a. (1) Wenn nachträglich Umstände eintreten oder bekannt werden, die zu einer milderen Bemessung der Strafe geführt hätten, hat das Gericht die Strafe angemessen zu mildern.
+(2) Verschlechtern sich nachträglich die persönlichen Verhältnisse oder die wirtschaftliche Leistungsfähigkeit eines zu einer Geldstrafe Verurteilten nicht bloß unerheblich, so hat das Gericht für die noch aushaftende Geldstrafe die Höhe des Tagessatzes innerhalb der Grenzen des §19 Abs.2 neu zu bemessen, es sei denn, daß der Verurteilte die Verschlechterung vorsätzlich, und sei es auch nur durch Unterlassung einer zumutbaren Erwerbstätigkeit, herbeigeführt hat.
+(3) Befriedigt ein zur Abschöpfung der Bereicherung Verurteilter nachträglich zivilrechtliche Ansprüche aus der Tat oder treten sonst Umstände ein, bei deren Vorliegen im Zeitpunkt des Urteils nicht auf Abschöpfung der Bereicherung oder nur auf Zahlung eines geringeren Betrages zu erkennen gewesen wäre, so hat das Gericht die Entscheidung entsprechend zu ändern. Ebenso ist vorzugehen, wenn solche Umstände nachträglich bekannt werden.
+(4) Wenn nachträglich Umstände eintreten oder bekannt werden, bei deren Vorliegen im Zeitpunkt des Urteils nicht auf Verfall oder nur auf Verfall geringerer Vermögenswerte zu erkennen gewesen wäre, hat das Gericht die Entscheidung entsprechend zu ändern.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12039034","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+**Vierter Abschnitt**
+**Strafbemessung**
+**Allgemeine Grundsätze**
 § 32. (1) Grundlage für die Bemessung der Strafe ist die Schuld des Täters.
-(2) Bei Bemessung der Strafe hat das Gericht die Erschwerungs- und die Milderungsgründe, soweit sie nicht schon die Strafdrohung bestimmen, gegeneinander abzuwägen. Dabei ist vor allem zu berücksichtigen, inwieweit die Tat auf eine gegenüber rechtlich geschützten Werten ablehnende oder gleichgültige Einstellung des Täters und inwieweit sie auf äußere Umstände oder Beweggründe zurückzuführen ist, durch die sie auch einem mit den rechtlich geschützten Werten verbundenen Menschen naheliegen könnte.
+(2) Bei Bemessung der Strafe hat das Gericht die Erschwerungs- und die Milderungsgründe, soweit sie nicht schon die Strafdrohung bestimmen, gegeneinander abzuwägen und auch auf die Auswirkungen der Strafe und anderer zu erwartender Folgen der Tat auf das künftige Leben des Täters in der Gesellschaft Bedacht zu nehmen. Dabei ist vor allem zu berücksichtigen, inwieweit die Tat auf eine gegenüber rechtlich geschützten Werten ablehnende oder gleichgültige Einstellung des Täters und inwieweit sie auf äußere Umstände oder Beweggründe zurückzuführen ist, durch die sie auch einem mit den rechtlich geschützten Werten verbundenen Menschen naheliegen könnte.
 (3) Im allgemeinen ist die Strafe umso strenger zu bemessen, je größer die Schädigung oder Gefährdung ist, die der Täter verschuldet hat oder die er zwar nicht herbeigeführt, aber auf die sich sein Verschulden erstreckt hat, je mehr Pflichten er durch seine Handlung verletzt, je reiflicher er seine Tat überlegt, je sorgfältiger er sie vorbereitet oder je rücksichtsloser er sie ausgeführt hat und je weniger Vorsicht gegen die Tat hat gebraucht werden können.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12029575","since":"1975-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR12039035","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Besondere Erschwerungsgründe
+**Besondere Erschwerungsgründe**
 § 33. Ein Erschwerungsgrund ist es insbesondere, wenn der Täter
 - 1. mehrere strafbare Handlungen derselben oder verschiedener Art begangen oder die strafbare Handlung durch längere Zeit fortgesetzt hat;
 - 2. schon wegen einer auf der gleichen schädlichen Neigung beruhenden Tat verurteilt worden ist;
 - 3. einen anderen zur strafbaren Handlung verführt hat;
 - 4. der Urheber oder Anstifter einer von mehreren begangenen strafbaren Handlung oder an einer solchen Tat führend beteiligt gewesen ist;
-- 5. aus besonders verwerflichen Beweggründen gehandelt hat;
+- 5. aus rassistischen, fremdenfeindlichen oder anderen besonders verwerflichen Beweggründen gehandelt hat;
 - 6. heimtückisch, grausam oder in einer für das Opfer qualvollen Weise gehandelt hat;
 - 7. bei Begehung der Tat die Wehr- oder Hilflosigkeit eines anderen ausgenützt hat.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12029576","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"§ 34","id":"NOR12039036","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Besondere Milderungsgründe
-§ 34. Ein Milderungsgrund ist es insbesondere, wenn der Täter
+§ 34. (1) Ein Milderungsgrund ist es insbesondere, wenn der Täter
 - 1. die Tat nach Vollendung des neunzehnten, jedoch vor Vollendung des einundzwanzigsten Lebensjahres oder wenn er sie unter dem Einfluß eines abnormen Geisteszustands begangen hat, wenn er schwach an Verstand ist oder wenn seine Erziehung sehr vernachlässigt worden ist;
 - 2. bisher einen ordentlichen Lebenswandel geführt hat und die Tat mit seinem sonstigen Verhalten in auffallendem Widerspruch steht;
 - 3. die Tat aus achtenswerten Beweggründen begangen hat;
@@ -305,7 +334,9 @@ Besondere Milderungsgründe
 - 15. sich ernstlich bemüht hat, den verursachten Schaden gutzumachen oder weitere nachteilige Folgen zu verhindern;
 - 16. sich selbst gestellt hat, obwohl er leicht hätte entfliehen können oder es wahrscheinlich war, daß er unentdeckt bleiben werde;
 - 17. ein reumütiges Geständnis abgelegt oder durch seine Aussage wesentlich zur Wahrheitsfindung beigetragen hat;
-- 18. die Tat schon vor längerer Zeit begangen und sich seither wohlverhalten hat.
+- 18. die Tat schon vor längerer Zeit begangen und sich seither wohlverhalten hat;
+- 19. dadurch betroffen ist, daß er oder eine ihm persönlich nahestehende Person durch die Tat oder als deren Folge eine beträchtliche Körperverletzung oder Gesundheitsschädigung oder sonstige gewichtige tatsächliche oder rechtliche Nachteile erlitten hat.
+(2) Ein Milderungsgrund ist es auch, wenn das gegen den Täter geführte Verfahren aus einem nicht von ihm oder seinem Verteidiger zu vertretenden Grund unverhältnismäßig lange gedauert hat.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12029577","since":"1975-01-01"} -->
@@ -391,27 +422,27 @@ Bedingte Nachsicht eines Teiles der Strafe
 (5) Die bedingte Nachsicht eines Teiles der Strafe ist ausgeschlossen, wenn die strafbare Handlung mit lebenslanger Freiheitsstrafe oder mit Freiheitsstrafe von mindestens zehn Jahren bedroht ist.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12029587","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 44","id":"NOR12039037","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Bedingte Nachsicht bei Zusammentreffen mehrerer Strafen
+**Bedingte Nachsicht bei Zusammentreffen mehrerer Strafen**
 § 44. (1) Werden eine Freiheitsstrafe und eine Geldstrafe nebeneinander verhängt, so sind, wenn die Voraussetzungen dafür zutreffen, beide Strafen bedingt nachzusehen. Ist anzunehmen, daß der Vollzug einer dieser Strafen oder eines Teiles einer Strafe genügen werde, so können die §§ 43 und 43a auf jede der beiden Strafen angewendet werden.
-(2) Der Verfall darf nicht bedingt nachgesehen werden. Wird eine andere Nebenstrafe ausgesprochen, so ist sie bedingt nachzusehen, wenn die Hauptstrafe bedingt nachgesehen wird und die selbständige Vollstreckung der Nebenstrafe entbehrlich scheint. Entsprechendes gilt für Rechtsfolgen der Verurteilung.
+(2) Nebenstrafen und Rechtsfolgen der Verurteilung können unabhängig von der Hauptstrafe bedingt nachgesehen werden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12029588","since":"1975-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR12039038","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Bedingte Nachsicht von vorbeugenden Maßnahmen
-§ 45. (1) Die Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher darf nur zugleich mit der Strafe und nur dann bedingt nachgesehen werden, wenn anzunehmen ist, daß die bloße Androhung der Unterbringung in Verbindung mit einer oder mehreren der in den §§ 50 bis 52 vorgesehenen Maßnahmen genügen werde, um die Gewöhnung des Rechtsbrechers an berauschende Mittel oder Suchtmittel zu überwinden. Die für die bedingte Strafnachsicht bestimmte Probezeit gilt auch für die bedingte Nachsicht der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher. § 43 Abs. 3 gilt dem Sinne nach.
+§ 45. (1) Die Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher darf nur zugleich mit der Strafe und nur dann bedingt nachgesehen werden, wenn anzunehmen ist, daß die bloße Androhung der Unterbringung in Verbindung mit einer oder mehreren der in den §§ 50 bis 52 vorgesehenen Maßnahmen genügen werde, um die Gewöhnung des Rechtsbrechers an berauschende Mittel oder Suchtmittel zu überwinden. Die für die bedingte Strafnachsicht bestimmte Probezeit gilt auch für die bedingte Nachsicht der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher. § 43 Abs. 2 gilt dem Sinne nach.
 (2) Die bedingte Nachsicht anderer vorbeugender Maßnahmen ist unzulässig.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12029589","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 46","id":"NOR12039039","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Bedingte Entlassung aus einer Freiheitsstrafe
 § 46. (1) Hat ein Rechtsbrecher die Hälfte der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, wenn anzunehmen ist, daß es nicht der Vollstreckung des Strafrestes bedarf, um den Rechtsbrecher von weiteren strafbaren Handlungen abzuhalten.
 (2) Hat ein Rechtsbrecher zwei Drittel der im Urteil verhängten oder im Gnadenweg festgesetzten zeitlichen Freiheitsstrafe, mindestens aber drei Monate verbüßt, so ist ihm der Rest der Strafe unter Bestimmung einer Probezeit bedingt nachzusehen, es sei denn, daß besondere Gründe befürchten lassen, der Rechtsbrecher werde in Freiheit weitere strafbare Handlungen begehen.
 (3) Bei jeder Entscheidung über eine bedingte Entlassung sind die Person des Rechtsbrechers, sein Vorleben, seine Aussichten auf ein redliches Fortkommen und seine Aufführung während der Vollstreckung sowie der Umstand zu berücksichtigen, ob es aus besonderen Gründen der Vollstreckung des Strafrestes bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken. Gegebenenfalls ist die bedingte Entlassung nur in Verbindung mit anderen Maßnahmen auszusprechen.
-(4) Verbüßt ein Gefangener unmittelbar nacheinander mehrere Freiheitsstrafen, so ist ihre Gesamtdauer maßgebend. Nach § 43a Abs. 3 und 4 nicht bedingt nachgesehene Teile einer Strafe bleiben jedoch außer Betracht. Eine bedingte Entlassung aus einem solchen Strafteil ist ausgeschlossen.
+(4) Verbüßt ein Rechtsbrecher mehrere Freiheitsstrafen, so ist ihre Gesamtdauer maßgebend, sofern sie unmittelbar nacheinander verbüßt oder lediglich durch Zeiten unterbrochen werden, in denen er sonst auf behördliche Anordnung angehalten wird. Nach § 43a Abs. 3 und 4 nicht bedingt nachgesehene Teile einer Strafe bleiben jedoch außer Betracht. Eine bedingte Entlassung aus einem solchen Strafteil ist ausgeschlossen.
 (5) Ein Rechtsbrecher, der zu einer lebenslangen Freiheitsstrafe verurteilt worden ist, darf nicht bedingt entlassen werden, bevor er fünfzehn Jahre verbüßt hat. Trifft diese Voraussetzung zu, so ist er gleichwohl nur dann bedingt zu entlassen, wenn nach seiner Person, seinem Vorleben, seinen Aussichten auf ein redliches Fortkommen und seiner Aufführung während der Vollstreckung anzunehmen ist, daß er in Freiheit keine weiteren strafbaren Handlungen begehen werde und es trotz der Schwere der Tat nicht der weiteren Vollstreckung bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
 
 ## § 47
@@ -438,39 +469,42 @@ Berechnung der Probezeiten
 § 49. Die Probezeit beginnt mit der Rechtskraft der Entscheidung, mit der die bedingte Nachsicht (§§ 43 bis 45) oder die bedingte Entlassung (§§ 46 und 47) ausgesprochen worden ist. Zeiten, in denen der Verurteilte auf behördliche Anordnung angehalten worden ist, werden in die Probezeit nicht eingerechnet.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12029593","since":"1975-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR12039040","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Erteilung von Weisungen und Bestellung eines Bewährungshelfers
-§ 50. (1) Einem Rechtsbrecher, dem die Strafe bedingt nachgesehen oder der aus einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bedingt entlassen wird, hat das Gericht Weisungen zu erteilen und einen Bewährungshelfer zu bestellen, soweit das notwendig oder zweckmäßig ist, um den Rechtsbrecher von weiteren mit Strafe bedrohten Handlungen abzuhalten.
-(2) Weisungen und die Bestellung eines Bewährungshelfers gelten bis zum Ende der Probezeit, soweit sie nicht vorher aufgehoben oder gegenstandslos werden.
+Erteilung von Weisungen und Anordnung der Bewährungshilfe
+§ 50. (1) Wird einem Rechtsbrecher die Strafe bedingt nachgesehen oder wird er aus einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bedingt entlassen, so hat das Gericht ihm Weisungen zu erteilen oder die Bewährungshilfe anzuordnen, soweit das notwendig oder zweckmäßig ist, um den Rechtsbrecher von weiteren mit Strafe bedrohten Handlungen abzuhalten. Ordnet das Gericht die Bewährungshilfe an, so hat der Leiter der zuständigen Dienst- oder Geschäftsstelle für Bewährungshilfe dem Rechtsbrecher einen Bewährungshelfer zu bestellen und diesen dem Gericht bekanntzugeben.
+(2) Weisungen sowie die Anordnung der Bewährungshilfe gelten für die Dauer des vom Gericht bestimmten Zeitraumes, höchstens jedoch bis zum Ende der Probezeit, soweit sie nicht vorher aufgehoben oder gegenstandslos werden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12029594","since":"1975-01-01"} -->
+<!-- {"label":"§ 51","id":"NOR12039041","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Weisungen
 § 51. (1) Als Weisungen kommen Gebote und Verbote in Betracht, deren Beachtung geeignet scheint, den Rechtsbrecher von weiteren mit Strafe bedrohten Handlungen abzuhalten. Weisungen, die einen unzumutbaren Eingriff in die Persönlichkeitsrechte oder in die Lebensführung des Rechtsbrechers darstellen würden, sind unzulässig.
 (2) Dem Rechtsbrecher kann insbesondere aufgetragen werden, an einem bestimmten Ort, bei einer bestimmten Familie oder in einem bestimmten Heim zu wohnen, eine bestimmte Wohnung, bestimmte Orte oder einen bestimmten Umgang zu meiden, sich alkoholischer Getränke zu enthalten, einen geeigneten, seinen Kenntnissen, Fähigkeiten und Neigungen tunlichst entsprechenden Beruf zu erlernen oder auszuüben, jeden Wechsel seines Aufenthaltsortes oder Arbeitsplatzes anzuzeigen und sich in bestimmten Zeitabständen bei Gericht oder einer anderen Stelle zu melden. Den aus seiner Tat entstandenen Schaden nach Kräften gutzumachen, kann dem Rechtsbrecher auch dann aufgetragen werden, wenn das von Einfluß darauf ist, ob es der Vollstreckung der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
-(3) Mit seiner Zustimmung kann dem Rechtsbrecher unter den Voraussetzungen des Abs. 1 auch die Weisung erteilt werden, sich einer Entwöhnungsbehandlung, einer psychotherapeutischen oder sonst
+(3) Mit seiner Zustimmung kann dem Rechtsbrecher unter den Voraussetzungen des Abs. 1 auch die Weisung erteilt werden, sich einer Entwöhnungsbehandlung, einer psychotherapeutischen oder
 einer medizinischen Behandlung zu unterziehen. Die Weisung, sich
 einer medizinischen Behandlung zu unterziehen, die einen operativen Eingriff umfaßt, darf jedoch auch mit Zustimmung des Rechtsbrechers nicht erteilt werden.
 (4) Das Gericht hat während der Probezeit Weisungen auch nachträglich zu erteilen oder erteilte Weisungen zu ändern oder aufzuheben, soweit dies nach § 50 geboten scheint.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12029595","since":"1975-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR12039042","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Bewährungshilfe
-§ 52. (1) Der Bewährungshelfer hat über den Lebenswandel des Rechtsbrechers und über die Erfüllung der erteilten Weisungen zu wachen. Er hat sich mit Rat und Tat darum zu bemühen, ihm zu einer Lebensführung und zu einer Einstellung zu verhelfen, die Gewähr dafür bieten, daß der Rechtsbrecher in Zukunft keine weiteren mit Strafe bedrohten Handlungen begehen werde. Soweit es dazu nötig ist, hat er Versuchungen vom Rechtsbrecher fernzuhalten und ihm zu helfen, eine geeignete Unterkunft und Arbeit zu finden.
-(2) Der Bewährungshelfer hat dem Gericht in angemessenen Zeitabständen über seine Tätigkeit und seine Wahrnehmungen zu berichten.
-(3) Das Gericht hat während der Probezeit einen Bewährungshelfer auch nachträglich zu bestellen, einen anderen Bewährungshelfer zu bestellen oder die Bewährungshilfe aufzuheben, soweit dies nach § 50 geboten scheint.
+§ 52. (1) Der Bewährungshelfer hat sich mit Rat und Tat darum zu bemühen, dem Rechtsbrecher zu einer Lebensführung und Einstellung zu verhelfen, die diesen in Zukunft von der Begehung mit Strafe bedrohter Handlungen abzuhalten vermag. Soweit es dazu nötig ist, hat er ihn auf geeignete Weise bei seinen Bemühungen zu unterstützen, wesentliche Lebensbedürfnisse zu decken, insbesondere Unterkunft und Arbeit zu finden.
+(2) Der Bewährungshelfer hat dem Gericht über seine Tätigkeit und seine Wahrnehmungen zu berichten,
+- 1. soweit dies das Gericht verlangt oder es erforderlich oder zweckmäßig ist, um den Zweck der Bewährungshilfe zu erreichen,
+- 2. wenn Anlaß besteht, die Bewährungshilfe aufzuheben,
+- 3. in jedem Fall aber sechs Monate nach Anordnung der Bewährungshilfe sowie bei deren Beendigung.
+(3) Das Gericht hat während der Probezeit die Bewährungshilfe auch nachträglich anzuordnen oder sie aufzuheben, soweit dies nach § 50 geboten erscheint.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12029596","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 53","id":"NOR12039043","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Widerruf der bedingten Strafnachsicht und der bedingten Entlassung
 aus einer Freiheitsstrafe
 § 53. (1) Wird der Rechtsbrecher wegen einer während der Probezeit begangenen strafbaren Handlung verurteilt, so hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung aus einer Freiheitsstrafe zu widerrufen und die Strafe, den Strafteil oder den Strafrest vollziehen zu lassen, wenn dies in Anbetracht der neuerlichen Verurteilung zusätzlich zu dieser geboten erscheint, um den Rechtsbrecher von weiteren strafbaren Handlungen abzuhalten. Eine strafbare Handlung, die der Rechtsbrecher in der Zeit zwischen der Entscheidung erster Instanz und der Rechtskraft der Entscheidung über die Gewährung der bedingten Strafnachsicht oder der bedingten Entlassung oder während einer behördlichen Anhaltung, die in die Probezeit nicht einzurechnen ist (§ 49), begangen hat, steht einer in der Probezeit verübten strafbaren Handlung gleich.
 (2) Wird im Falle des Abs. 1 die bedingte Strafnachsicht oder Entlassung nicht widerrufen, so kann das Gericht die Probezeit, falls sie kürzer bestimmt war, bis auf höchstens fünf Jahre verlängern. Zugleich hat es zu prüfen, ob und welche Weisungen neu zu erteilen sind und ob, falls das noch nicht geschehen sein sollte, ein Bewährungshelfer zu bestellen ist.
-(3) Wenn der Rechtsbrecher während der Probezeit eine Weisung des Gerichtes trotz förmlicher Mahnung aus bösem Willen nicht befolgt oder sich beharrlich dem Einfluß des Bewährungshelfers entzieht, hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung zu widerrufen und die Strafe oder den Strafrest vollziehen zu lassen.
+(3) Wenn der Rechtsbrecher während des vom Gericht bestimmten Zeitraumes eine Weisung trotz förmlicher Mahnung mutwillig nicht befolgt oder sich beharrlich dem Einfluß des Bewährungshelfers entzieht, hat das Gericht die bedingte Strafnachsicht oder die bedingte Entlassung zu widerrufen und die Strafe oder den Strafrest vollziehen zu lassen, wenn dies nach den Umständen geboten erscheint, um den Rechtsbrecher von der Begehung strafbarer Handlungen abzuhalten.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12029597","since":"1975-01-01"} -->
@@ -495,12 +529,12 @@ einer vorbeugenden Maßnahme
 § 56. Die in den §§ 53 bis 55 vorgesehenen Verfügungen kann das Gericht nur in der Probezeit, wegen einer während dieser Zeit begangenen strafbaren Handlung jedoch auch innerhalb von sechs Monaten nach Ablauf der Probezeit oder nach Beendigung eines bei deren Ablauf gegen den Rechtsbrecher anhängigen Strafverfahrens treffen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12029600","since":"1975-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR12039044","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Sechster Abschnitt
-Verjährung
-Verjährung der Strafbarkeit
-§ 57. (1) Strafbare Handlungen, die mit lebenslanger Freiheitsstrafe bedroht sind oder die mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe bedroht sind, verjähren nicht. Nach Ablauf einer Frist von zwanzig Jahren tritt jedoch an die Stelle der angedrohten lebenslangen Freiheitsstrafe eine Freiheitsstrafe von zehn bis zu zwanzig Jahren. Für die Frist gelten Abs. 2 und § 58 entsprechend.
+**Sechster Abschnitt**
+**Verjährung**
+**Verjährung der Strafbarkeit**
+§57. (1) Strafbare Handlungen, die mit lebenslanger Freiheitsstrafe bedroht sind oder die mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe bedroht sind, verjähren nicht. Nach Ablauf einer Frist von zwanzig Jahren tritt jedoch an die Stelle der angedrohten lebenslangen Freiheitsstrafe eine Freiheitsstrafe von zehn bis zu zwanzig Jahren. Für die Frist gelten Abs.2 und §58 entsprechend.
 (2) Die Strafbarkeit anderer Taten erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört.
 (3) Die Verjährungsfrist beträgt
 zwanzig Jahre,
@@ -517,7 +551,7 @@ einjähriger Freiheitsstrafe bedroht ist;
 ein Jahr,
 wenn die Handlung mit nicht mehr als sechsmonatiger Freiheitsstrafe
 oder nur mit Geldstrafe bedroht ist.
-(4) Mit dem Eintritt der Verjährung werden auch vorbeugende Maßnahmen unzulässig.
+(4) Mit dem Eintritt der Verjährung werden auch die Abschöpfung der Bereicherung, der Verfall und vorbeugende Maßnahmen unzulässig.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12029601","since":"1975-01-01"} -->
@@ -531,11 +565,11 @@ Verlängerung der Verjährungsfrist
 (4) Wird die Tat nur auf Verlangen, auf Antrag oder mit Ermächtigung eines dazu Berechtigten verfolgt, so wird der Lauf der Verjährung nicht dadurch gehemmt, daß die Verfolgung nicht verlangt oder beantragt oder die Ermächtigung nicht erteilt wird.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12029602","since":"1975-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR12039045","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Verjährung der Vollstreckbarkeit
-§ 59. (1) Die Vollstreckbarkeit einer lebenslangen Freiheitsstrafe, einer Freiheitsstrafe von mehr als zehn Jahren und einer Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder für gefährliche Rückfallstäter verjährt nicht.
-(2) Die Vollstreckbarkeit von anderen Strafen, Nebenstrafen und vorbeugenden Maßnahmen erlischt durch Verjährung. Die Frist für die Verjährung beginnt mit der Rechtskraft der Entscheidung, in der auf die zu vollstreckende Strafe, Nebenstrafe oder vorbeugende Maßnahme erkannt worden ist.
+**Verjährung der Vollstreckbarkeit**
+§59. (1) Die Vollstreckbarkeit einer lebenslangen Freiheitsstrafe, einer Freiheitsstrafe von mehr als zehn Jahren und einer Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder für gefährliche Rückfallstäter verjährt nicht.
+(2) Die Vollstreckbarkeit anderer Strafen, einer Abschöpfung der Bereicherung, eines Verfalls und vorbeugender Maßnahmen erlischt durch Verjährung. Die Frist für die Verjährung beginnt mit der Rechtskraft der Entscheidung, in der auf die Strafe, die Abschöpfung der Bereicherung, den Verfall oder die vorbeugende Maßnahme erkannt worden ist.
 (3) Die Frist beträgt
 fünfzehn Jahre,
 wenn auf Freiheitsstrafe von mehr als einem Jahr, aber nicht mehr
@@ -544,7 +578,7 @@ zehn Jahre,
 wenn auf Freiheitsstrafe von mehr als drei Monaten, aber nicht mehr als einem Jahr oder auf eine Geldstrafe unter Festsetzung einer Ersatzfreiheitsstrafe von mehr als drei Monaten erkannt worden ist;
 fünf Jahre
 in allen übrigen Fällen.
-(4) Ist gleichzeitig auf mehrere Strafen oder vorbeugende Maßnahmen erkannt worden, so richtet sich die Verjährung der Vollstreckbarkeit aller dieser Strafen oder Maßnahmen nach der Strafe oder Maßnahme, für die die längste Verjährungsfrist vorgesehen ist. Sind eine Freiheitsstrafe und eine Geldstrafe gleichzeitig verhängt worden, so ist zur Berechnung der Verjährungsfrist die Ersatzfreiheitsstrafe zur Freiheitsstrafe hinzuzurechnen.
+(4) Ist gleichzeitig auf mehrere Strafen oder vorbeugende Maßnahmen erkannt worden, so richtet sich die Verjährung der Vollstreckbarkeit aller dieser Strafen oder Maßnahmen nach der Strafe oder Maßnahme, für die die längste Verjährungsfrist vorgesehen ist. Sind eine Freiheitsstrafe und eine Geldstrafe gleichzeitig verhängt worden, so ist zur Berechnung der Verjährungsfrist die Ersatzfreiheitsstrafe zur Freiheitsstrafe hinzuzurechnen. Ist gegen denselben Täter sowohl auf eine Strafe als auch auf Abschöpfung der Bereicherung erkannt worden, so richtet sich die Verjährung der Vollstreckbarkeit der Abschöpfung der Bereicherung nach jener der Strafe.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12029603","since":"1975-01-01"} -->
@@ -579,15 +613,17 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12029607","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 64","id":"NOR12039046","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze
 des Tatorts bestraft werden
-§ 64. (1) Nach den österreichischen Strafgesetzen werden unabhängig von den Strafgesetzen des Tatorts folgende im Ausland begangene Taten bestraft:
+§ 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
 - 1. Auskundschaftung eines Geschäfts- oder Betriebsgeheimnisses zugunsten des Auslands (§ 124), Hochverrat (§ 242), Vorbereitung eines Hochverrats (§ 244), staatsfeindliche Verbindungen (§ 246), Angriffe auf oberste Staatsorgane (§§ 249 bis 251), Landesverrat (§§ 252 bis 258) und strafbare Handlungen gegen das Bundesheer (§§ 259 und 260);
 - 2. strafbare Handlungen, die jemand gegen einen österreichischen Beamten (§ 74 Z. 4) während oder wegen der Vollziehung seiner Aufgaben und die jemand als österreichischer Beamter begeht;
 - 3. falsche Beweisaussage vor Gericht (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
-- 4. erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel § 217), Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237) und die nach § 12 des Suchtgiftgesetzes 1951 strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
+- 4. erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), ausbeuterische Schlepperei (§ 104a), Menschenhandel (§ 217), Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a Abs. 1) und die nach § 12 des Suchtgiftgesetzes 1951 strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
+- 4a. Beischlaf mit Unmündigen (§ 206), Unzucht mit Unmündigen (§ 207) und pornographische Darstellungen mit Unmündigen nach § 207a Abs. 1 und 2, wenn der Täter Österreicher ist und seinen gewöhnlichen Aufenthalt im Inland hat;
+- 4b. Herstellung und Verbreitung von Massenvernichtungswaffen (§ 177a), wenn der Täter Österreicher ist, in bezug auf die Entwicklung atomarer Kampfmittel jedoch nur, soweit die Tat nicht im Auftrag oder unter der Verantwortung einer Vertragspartei des Vertrages über die Nichtweiterverbreitung von Atomwaffen, BGBl. Nr. 258/1970, die Atomwaffenstaat ist, begangen worden ist;
 - 5. Luftpiraterie (§ 185), damit im Zusammenhang begangene strafbare Handlungen gegen Leib und Leben oder gegen die Freiheit und vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186), wenn
   - a) die strafbare Handlung gegen ein österreichisches Luftfahrzeug gerichtet ist,
   - b) das Luftfahrzeug in Österreich landet und der Täter sich noch an Bord befindet,
@@ -597,7 +633,7 @@ des Tatorts bestraft werden
 auch wenn sie im Ausland begangen worden sind, unabhängig von den Strafgesetzen des Tatorts verpflichtet ist;
 - 7. strafbare Handlungen, die ein Österreicher gegen einen Österreicher begeht, wenn beide ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland haben;
 - 8. Beteiligung (§ 12) an einer strafbaren Handlung, die der
-unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) in bezug auf eine im Inland begangene Tat.
+unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) und Geldwäscherei (§§ 165, 278a Abs. 2) in bezug auf eine im Inland begangene Tat.
 (2) Können die im Abs. 1 genannten Strafgesetze bloß deshalb nicht angewendet werden, weil sich die Tat als eine mit strengerer Strafe bedrohte Handlung darstellt, so ist die im Ausland begangene Tat gleichwohl unabhängig von den Strafgesetzen des Tatorts nach den österreichischen Strafgesetzen zu bestrafen.
 
 ## § 65
@@ -615,6 +651,12 @@ unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) in bezug auf
 - 3. wenn der Täter von einem ausländischen Gericht rechtskräftig verurteilt und die Strafe ganz vollstreckt oder, soweit sie nicht vollstreckt wurde, erlassen worden oder ihre Vollstreckbarkeit nach dem ausländischen Recht verjährt ist;
 - 4. solange die Vollstreckung der vom ausländischen Gericht verhängten Strafe ganz oder teilweise ausgesetzt ist.
 (5) Nach den österreichischen Gesetzen vorgesehene vorbeugende Maßnahmen sind, wenn die Voraussetzungen hiefür zutreffen, gegen einen Österreicher auch dann anzuordnen, wenn er aus einem der Gründe des vorhergehenden Absatzes im Inland nicht bestraft werden kann.
+
+## § 65a
+<!-- {"label":"§ 65a","id":"NOR12039047","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+**Geltungsbereich des Verfalls und der Einziehung**
+§ 65a. Der Verfall und die Einziehung treffen alle Vermögenswerte und Gegenstände, die sich im Inland befinden.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12029609","since":"1975-01-01"} -->
@@ -738,10 +780,10 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (3) Hat die Tat den Tod des Gefährdeten zur Folge, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12029626","since":"1975-01-01"} -->
+<!-- {"label":"§ 83","id":"NOR12039048","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Körperverletzung
-§ 83. (1) Wer einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+**Körperverletzung**
+§ 83. (1) Wer einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer einen anderen am Körper mißhandelt und dadurch fahrlässig verletzt oder an der Gesundheit schädigt.
 
 ## § 84
@@ -807,11 +849,12 @@ Einwilligung des Verletzten
 (2) Die von einem Arzt an einer Person mit deren Einwilligung vorgenommene Sterilisation ist nicht rechtswidrig, wenn entweder die Person bereits das fünfundzwanzigste Lebensjahr vollendet hat oder der Eingriff aus anderen Gründen nicht gegen die guten Sitten verstößt.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12029634","since":"1975-01-01"} -->
+<!-- {"label":"§ 91","id":"NOR12039049","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Raufhandel
-§ 91. (1) Wer an einer Schlägerei oder an einem Angriff mehrerer tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, wenn die Schlägerei oder der Angriff mehrerer eine schwere Körperverletzung (§ 84 Abs. 1) eines anderen verursacht, wenn sie aber den Tod eines anderen verursacht, mit Freiheitsstrafe bis zu zwei Jahren.
-(2) Der Täter, dem aus der Teilnahme kein Vorwurf gemacht werden kann, ist nicht zu bestrafen.
+§ 91. (1) Wer an einer Schlägerei tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, wenn die Schlägerei eine schwere Körperverletzung (§ 84 Abs. 1) eines anderen verursacht, wenn sie aber den Tod eines anderen verursacht, mit Freiheitsstrafe bis zu zwei Jahren.
+(2) Wer an einem Angriff mehrerer tätlich teilnimmt, ist schon wegen dieser Teilnahme mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, wenn der Angriff eine Körperverletzung eines anderen verursacht, wenn er aber eine schwere Körperverletzung eines anderen verursacht, mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen, wenn er den Tod eines anderen verursacht, mit Freiheitsstrafe bis zu zwei Jahren.
+(3) Der Täter, dem aus der Teilnahme kein Vorwurf gemacht werden kann, ist nicht zu bestrafen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12029635","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
@@ -919,6 +962,14 @@ Entführung einer unmündigen Person
 Sklavenhandel
 § 104. (1) Wer Sklavenhandel treibt, ist mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer bewirkt, daß ein anderer versklavt oder in eine sklavereiähnliche Lage gebracht wird oder daß sich ein anderer in Sklaverei oder eine sklavereiähnliche Lage begibt.
+
+## § 104a
+<!-- {"label":"§ 104a","id":"NOR12039050","since":"1997-03-01"} -->
+
+Ausbeuterische Schlepperei
+§ 104a. (1) Wer eine Person durch Täuschung über die Möglichkeiten, sich als Fremder in einem Staat niederzulassen oder dort einer erlaubten Erwerbstätigkeit nachzugehen, zur rechtswidrigen Einreise in einen Staat sowie dazu verleitet, für deren Förderung ein Entgelt zu entrichten oder sich zur Entrichtung eines Entgelts zu verpflichten, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer einer Person zum Zweck ihrer Ausbeutung in einem anderen Staat als in dem, dessen Staatsangehörigkeit sie besitzt oder in dem sie ihren gewöhnlichen Aufenthalt hat, die rechtswidrige Einreise in einen Staat verschafft.
+(3) Wer die Tat gewerbsmäßig oder als Mitglied einer Bande oder einer kriminellen Organisation begeht oder durch die Tat viele Menschen schädigt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Ebenso ist der Täter zu bestrafen, wenn die Tat den Tod eines Menschen zur Folge hat.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12029648","since":"1975-01-01"} -->
@@ -1479,6 +1530,17 @@ Tätige Reue
 § 168. (1) Wer ein Spiel, bei dem Gewinn und Verlust ausschließlich oder vorwiegend vom Zufall abhängen oder das ausdrücklich verboten ist, veranstaltet oder eine zur Abhaltung eines solchen Spieles veranstaltete Zusammenkunft fördert, um aus dieser Veranstaltung oder Zusammenkunft sich oder einem anderen einen Vermögensvorteil zuzuwenden, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, es sei denn, daß bloß zu gemeinnützigen Zwecken oder bloß zum Zeitvertreib und um geringe Beträge gespielt wird.
 (2) Wer sich gewerbsmäßig an einem solchen Spiel beteiligt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
+## § 168a
+<!-- {"label":"§ 168a","id":"NOR12039051","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+**Ketten- oder Pyramidenspiele**
+§ 168a. (1) Wer ein Gewinnerwartungssystem, dessen Teilnehmern gegen Einsatz ein Vermögensvorteil unter der Bedingung in Aussicht gestellt wird, daß diesem oder einem damit im Zusammenhang stehenden System unter den gleichen Bedingungen weitere Teilnehmer zugeführt werden, und bei dem die Erlangung des Vermögensvorteils ganz oder teilweise vom bedingungsgemäßen Verhalten jeweils weiterer Teilnehmer abhängt (Ketten- oder Pyramidenspiel),
+- 1. in Gang setzt oder veranstaltet oder
+- 2. durch Zusammenkünfte, Prospekte oder auf eine andere zur Anwerbung vieler Teilnehmer geeignete Weise verbreitet oder
+- 3. sonst die Verbreitung eines solchen Systems gewerbsmäßig fördert,
+ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, es sei denn, daß das System bloß zu gemeinnützigen Zwecken veranstaltet wird oder bloß Einsätze geringen Wertes verlangt werden.
+(2) Wer durch die Tat eine größere Zahl von Menschen schwer geschädigt hat, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+
 ## § 169
 <!-- {"label":"§ 169","id":"NOR12029715","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
 
@@ -1545,6 +1607,29 @@ Tätige Reue
 § 177. (1) Wer anders als durch eine der in den §§ 170, 172 und 174 mit Strafe bedrohten Handlungen fahrlässig eine Gefahr für Leib oder Leben (§ 89) einer größeren Zahl von Menschen oder für fremdes Eigentum in großem Ausmaß herbeiführt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 (2) Hat die Tat eine der im § 170 Abs. 2 genannten Folgen, so sind die dort angedrohten Strafen zu verhängen.
 
+## § 177a
+<!-- {"label":"§ 177a","id":"NOR12039052","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+**Herstellung und Verbreitung von Massenvernichtungswaffen**
+§ 177a. (1) Wer zur Massenvernichtung bestimmte und geeignete atomare, biologische oder chemische Kampfmittel
+- 1. herstellt, verarbeitet oder zum Zweck der Herstellung entwickelt,
+- 2. in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt oder
+- 3. erwirbt, besitzt oder einem anderen überläßt oder verschafft,
+ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2) Weiß der Täter, daß die Kampfmittel in ein Gebiet gelangen sollen, in dem ein Krieg oder ein bewaffneter Konflikt ausgebrochen ist oder unmittelbar auszubrechen droht, so ist er mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, weiß er aber, daß die Kampfmittel zum Einsatz gelangen sollen, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
+
+## § 177b
+<!-- {"label":"§ 177b","id":"NOR12039053","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+Unerlaubter Umgang mit Kernmaterial oder radioaktiven Stoffen
+§ 177b. (1) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag
+- 1. Kernmaterial oder
+- 2. radioaktive Stoffe, die nach Art, Beschaffenheit oder Menge geeignet sind, durch ionisierende Strahlen den Tod oder eine schwere Gesundheitsschädigung eines anderen herbeizuführen,
+aufbewahrt, befördert, bearbeitet, verarbeitet oder sonst verwendet, in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Wer durch die Tat die Gefahr herbeiführt, daß Kernmaterial oder die im Abs. 1 erwähnten Stoffe der Herstellung oder Verarbeitung von zur Massenvernichtung geeigneten atomaren Kampfmitteln zugänglich werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(3) Wird durch eine der im Abs. 1 erwähnten Handlungen die im § 171 Abs. 1 genannte Gefahr herbeigeführt, so ist die dort angedrohte Strafe zu verhängen. Hat die Tat eine der im § 169 Abs. 3 genannten Folgen, so sind die dort angedrohten Strafen zu verhängen.
+(4) Der Begriff Kernmaterial bezeichnet Ausgangsmaterial und besonderes spaltbares Material sowie Ausrüstung, Technologie und Material, die dem Sicherheitskontrollsystem nach dem Sicherheitskontrollgesetz 1991, BGBl. Nr. 415/1992, unterliegen.
+
 ## § 178
 <!-- {"label":"§ 178","id":"NOR12029875","since":"1975-01-01"} -->
 
@@ -1582,12 +1667,24 @@ Fahrlässige Beeinträchtigung der Umwelt
 § 181a. Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Lärm in einem solchen Ausmaß oder unter solchen Umständen erzeugt, daß die Tat eine nachhaltige und schwere Beeinträchtigung des körperlichen Befindens vieler Menschen nach sich zieht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 181b
-<!-- {"label":"§ 181b","id":"NOR12029728","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 181b","id":"NOR12039054","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Umweltgefährdendes Beseitigen von Abfällen und Betreiben von Anlagen
-§ 181b. Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag
-- 1. Abfälle so behandelt, lagert oder ablagert, abläßt oder sonst beseitigt oder
-- 2. eine Anlage, die Schadstoffe freisetzt, so betreibt, daß die Gefahr einer Verunreinigung oder Beeinträchtigung nach Art und Umfang des § 180 Abs. 2 entstehen kann, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+Vorsätzliches umweltgefährdendes Behandeln und Verbringen von
+Abfällen
+§ 181b. (1) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Abfälle so behandelt, lagert oder ablagert, abläßt oder sonst beseitigt, daß dadurch die Gefahr einer Verunreinigung oder Beeinträchtigung nach Art und Umfang des § 180 Abs. 1 oder einer schweren, nachhaltigen und in großem Ausmaß eintretenden Verunreinigung oder sonstigen Beeinträchtigung eines Gewässers, des Bodens oder der Luft entstehen kann, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Abfälle, deren ordnungsgemäße Behandlung auf Grund ihrer Art, Beschaffenheit oder Menge zur Vermeidung einer der im Abs. 1 bezeichneten Gefahren erforderlich ist, in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt.
+
+## § 181c
+<!-- {"label":"§ 181c","id":"NOR12039055","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+Fahrlässiges umweltgefährdendes Behandeln von Abfällen
+§ 181c. Wer fahrlässig entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag eine der im § 181b Abs. 1 mit Strafe bedrohten Handlungen begeht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 181d
+<!-- {"label":"§ 181d","id":"NOR12039056","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+
+Vorsätzliches umweltgefährdendes Betreiben von Anlagen
+§ 181d. Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag eine Anlage, die Schadstoffe freisetzt, so betreibt, daß dadurch die Gefahr einer Verunreinigung oder Beeinträchtigung nach Art und Umfang des § 180 Abs. 1 oder einer schweren, nachhaltigen und in großem Ausmaß eintretenden Verunreinigung oder sonstigen Beeinträchtigung eines Gewässers, des Bodens oder der Luft entstehen kann, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12029729","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -1606,11 +1703,11 @@ ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagess
 § 183. Wer eine der im § 182 mit Strafe bedrohten Handlungen fahrlässig begeht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 183a
-<!-- {"label":"§ 183a","id":"NOR12029731","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 183a","id":"NOR12039057","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Irrtum über Rechtsvorschriften und behördliche Aufträge
-§ 183a. (1) Hat sich der Täter in den Fällen der §§ 180, 181a, 181b und 182 mit einer Rechtsvorschrift oder einem behördlichen Auftrag nicht bekannt gemacht, obwohl er seinem Beruf, seiner Beschäftigung oder sonst den Umständen nach dazu verpflichtet gewesen wäre, oder ist ihm ein Irrtum über die Rechtsvorschrift oder den behördlichen Auftrag sonst vorzuwerfen, so ist er, wenn er im übrigen vorsätzlich handelt, gleichwohl nach diesen Bestimmungen zu bestrafen.
-(2) Abs. 1 gilt in den Fällen der §§ 181 und 183 entsprechend, wenn der Täter fahrlässig handelt.
+§ 183a. (1) Hat sich der Täter in den Fällen der §§ 180, 181a, 181b, 181d und 182 mit einer Rechtsvorschrift oder einem behördlichen Auftrag nicht bekannt gemacht, obwohl er seinem Beruf, seiner Beschäftigung oder sonst den Umständen nach dazu verpflichtet gewesen wäre, oder ist ihm ein Irrtum über die Rechtsvorschrift oder den behördlichen Auftrag sonst vorzuwerfen, so ist er, wenn er im übrigen vorsätzlich handelt, gleichwohl nach diesen Bestimmungen zu bestrafen.
+(2) Abs. 1 gilt in den Fällen der §§ 181, 181c und 183 entsprechend, wenn der Täter fahrlässig handelt.
 
 ## § 183b
 <!-- {"label":"§ 183b","id":"NOR12029732","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -1700,24 +1797,15 @@ Ehetäuschung und Ehenötigung
 (2) Ebenso ist zu bestrafen, wer einen anderen durch Täuschung über Tatsachen, derentwegen die Aufhebung der Ehe begehrt werden kann, verleitet, mit ihm die Ehe zu schließen, und wer einen anderen mit Gewalt oder durch gefährliche Drohung dazu nötigt.
 (3) Der Täter ist nur dann zu bestrafen, wenn die Ehe wegen der verschwiegenen Tatsache für nichtig erklärt oder wegen der Täuschung, Gewalt oder Drohung aufgehoben worden ist. Auch ist er nur auf Verlangen des Verletzten zu verfolgen.
 
-## § 194
-<!-- {"label":"§ 194","id":"NOR12029743","since":"1975-01-01"} -->
-
-Ehebruch
-§ 194. (1) Wer seine oder eine fremde Ehe bricht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Der Täter ist nur auf Verlangen des verletzten Ehegatten zu verfolgen. Dieser ist zu einem solchen Verlangen nicht berechtigt, wenn er dem Ehebruch zugestimmt oder ihn absichtlich ermöglicht oder erleichtert hat oder wenn die eheliche Gemeinschaft zur Zeit der Tat seit einem Jahr aufgehoben war. Eine Verzeihung beseitigt das Verfolgungsrecht des Verletzten nur gegenüber dem Beteiligten, dem der Ehebruch verziehen worden ist.
-(3) Die Strafe ist gegen den Ehegatten nicht zu vollstrecken, wenn der verletzte Ehegatte erklärt, weiter mit ihm leben zu wollen.
-
 ## § 195
-<!-- {"label":"§ 195","id":"NOR12029744","since":"1975-01-01"} -->
+<!-- {"label":"§ 195","id":"NOR12039058","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Entziehung eines Minderjährigen aus der Macht des
-Erziehungsberechtigten
-§ 195. (1) Wer eine minderjährige Person der Macht des Erziehungsberechtigten entzieht, sie vor ihm verborgen hält, sie verleitet, sich dieser Macht zu entziehen oder sich vor dem Berechtigten verborgen zu halten, oder ihr dazu Hilfe leistet, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+Kindesentziehung
+§ 195. (1) Wer eine Person unter sechzehn Jahren dem Erziehungsberechtigten entzieht, sie vor ihm verborgen hält, sie verleitet, sich ihm zu entziehen oder sich vor ihm verborgen zu halten, oder ihr dazu Hilfe leistet, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 (2) Wer die Tat in Beziehung auf eine unmündige Person begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(3) Mit Freiheitsstrafe bis zu drei Jahren ist auch zu bestrafen, wer die Tat begeht, um die minderjährige Person zur Unzucht zu mißbrauchen oder der Unzucht zuzuführen.
-(4) Der Täter ist nur auf Antrag des Erziehungsberechtigten zu verfolgen. Hat ein an der Tat Beteiligter (§ 12) die minderjährige Person geheiratet, so ist der Täter nur zu bestrafen, wenn die Ehe für nichtig erklärt oder aufgehoben worden ist.
-(5) Eine minderjährige Person, die einen anderen dazu verleitet, sie der Macht des Erziehungsberechtigten zu entziehen oder ihr Hilfe zu leisten, sich selbst dieser Macht zu entziehen, ist nicht zu bestrafen.
+(3) Der Täter ist nur auf Antrag des Erziehungsberechtigten zu verfolgen. Entzieht er diesem eine Person, die das vierzehnte Lebensjahr vollendet hat, so bedarf die Verfolgung überdies der Ermächtigung des Jugendwohlfahrtsträgers.
+(4) Der Täter ist nicht zu bestrafen, wenn er Grund zur Annahme hatte, daß ohne sein Handeln das körperliche oder seelische Wohl der Person unter sechzehn Jahren ernstlich gefährdet wäre, und er - soweit erforderlich - deren Aufenthalt dem Erziehungsberechtigten, dem Jugendwohlfahrtsträger oder einer Sicherheitsbehörde ohne unnötigen Aufschub bekanntgegeben hat.
+(5) Eine Person unter sechzehn Jahren, die einen anderen dazu verleitet, sie dem Erziehungsberechtigten zu entziehen oder ihr Hilfe zu leisten, sich selbst dem Erziehungsberechtigten zu entziehen, ist nicht zu bestrafen.
 
 ## § 196
 <!-- {"label":"§ 196","id":"NOR12029745","since":"1975-01-01"} -->
@@ -1800,15 +1888,16 @@ Unzucht mit Unmündigen
 (3) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als zwei Jahre und ist keine der Folgen des Abs. 2 eingetreten, so ist der Täter nach Abs. 1 nicht zu bestrafen.
 
 ## § 207a
-<!-- {"label":"§ 207a","id":"NOR12037728","since":"1994-10-01","amended_by":"BGBl. Nr. 622/1994"} -->
+<!-- {"label":"§ 207a","id":"NOR12039059","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Pornographische Darstellungen mit Unmündigen
 § 207a. (1) Wer eine bildliche Darstellung einer geschlechtlichen Handlung an einer unmündigen Person oder einer unmündigen Person an sich selbst, an einer anderen Person oder mit einem Tier, deren Betrachtung nach den Umständen den Eindruck vermittelt, daß es bei ihrer Herstellung zu einer solchen geschlechtlichen Handlung gekommen ist,
 - 1. herstellt oder zum Zweck der Verbreitung einführt, befördert oder ausführt oder
 - 2. einem anderen anbietet, verschafft, überläßt, vorführt oder sonst zugänglich macht,
-ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Wer sich eine pornographische Darstellung mit Unmündigen (Abs. 1) verschafft oder eine solche besitzt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(3) Der Täter ist nach Abs. 1 und 2 nicht zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
+ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer die im Abs. 1 bezeichnete Tat gewerbsmäßig oder als Mitglied einer Bande begeht.
+(3) Wer sich eine pornographische Darstellung mit Unmündigen (Abs. 1) verschafft oder eine solche besitzt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(4) Der Täter ist nach Abs. 1, 2 und 3 nicht zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR12029757","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
@@ -1888,18 +1977,11 @@ Menschenhandel
 **Ankündigung zur Herbeiführung unzüchtigen Verkehrs**
 § 219. Wer öffentlich eine Ankündigung erläßt, die bestimmt ist, unzüchtigen Verkehr herbeizuführen, und die nach ihrem Inhalt geeignet ist, berechtigtes Ärgernis zu erregen, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
-## § 220
-<!-- {"label":"§ 220","id":"NOR12029769","since":"1975-01-01"} -->
+## § 220a
+<!-- {"label":"§ 220a","id":"NOR12039060","since":"1997-03-01"} -->
 
-Werbung für Unzucht mit Personen des gleichen Geschlechtes oder mit
-Tieren
-§ 220. Wer in einem Druckwerk, in einem Laufbild oder sonst öffentlich zur gleichgeschlechtlichen Unzucht oder zur Unzucht mit Tieren auffordert oder sie in einer Art gutheißt, die geeignet ist, solche Unzuchtshandlungen nahezulegen, ist, sofern er nicht als an der Unzuchtshandlung Beteiligter (§ 12) mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-
-## § 221
-<!-- {"label":"§ 221","id":"NOR12029770","since":"1975-01-01"} -->
-
-Verbindungen zur Begünstigung gleichgeschlechtlicher Unzucht
-§ 221. Wer eine Verbindung einer größeren Zahl von Personen gründet, deren wenn auch nicht ausschließlicher Zweck es ist, gleichgeschlechtliche Unzucht zu begünstigen, und die geeignet ist, öffentliches Ärgernis zu erregen, ferner, wer einer solchen Verbindung als Mitglied angehört oder für sie Mitglieder wirbt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+**Werbung für Unzucht mit Tieren**
+§ 220a. Wer in einem Druckwerk, in einem Laufbild oder sonst öffentlich zur Unzucht mit Tieren auffordert oder sie in einer Art gutheißt, die geeignet ist, solche Unzuchtshandlungen nahezulegen, ist, sofern er nicht als Beteiligter (§ 12) mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 222
 <!-- {"label":"§ 222","id":"NOR12029771","since":"1975-01-01"} -->
@@ -2328,19 +2410,22 @@ Verbrecherisches Komplott
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig durch eine Mitteilung an die Behörde (§ 151 Abs. 3) oder an den Bedrohten oder auf andere Art die beabsichtigte strafbare Handlung verhindert. Unterbleibt die strafbare Handlung ohne Zutun des Täters, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, die strafbare Handlung zu verhindern.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR12036320","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
+<!-- {"label":"§ 278","id":"NOR12039061","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Bandenbildung
-§ 278. (1) Wer sich mit zwei oder mehreren anderen mit dem Vorsatz verbindet, daß von einem oder mehreren Mitgliedern dieser Verbindung fortgesetzt Morde (§ 75) oder andere erhebliche Gewalttaten gegen Leib und Leben, erpresserische Entführungen (§ 102), Überlieferungen an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Raubüberfälle (§ 142), Erpressungen (§ 144), Geldwäscherei (§ 165), gemeingefährliche strafbare Handlungen nach den §§ 169, 171, 173, 176, 185 oder 186 oder Menschenhandel (§ 217), strafbare Handlungen gegen die Sicherheit des Verkehrs mit Geld, Wertpapieren und Wertzeichen (§§ 232 bis 239) oder nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien ausgeführt werden, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+§ 278. (1) Wer sich mit zwei oder mehreren anderen mit dem Vorsatz verbindet, daß von einem oder mehreren Mitgliedern dieser Verbindung fortgesetzt Morde (§ 75) oder andere erhebliche Gewalttaten gegen Leib und Leben, erpresserische Entführungen (§ 102), Überlieferungen an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), ausbeuterische Schlepperei (§ 104a), Raubüberfälle (§ 142), Erpressungen (§ 144), Geldwäscherei (§ 165), gemeingefährliche strafbare Handlungen nach den §§ 169, 171, 173, 176, 177a, 177b, 185 oder 186 oder Menschenhandel (§ 217), strafbare Handlungen gegen die Sicherheit des Verkehrs mit Geld, Wertpapieren und Wertzeichen (§§ 232 bis 239) oder nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien ausgeführt werden, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Hat die Verbindung zu keiner strafbaren Handlung der geplanten Art geführt, so ist kein Mitglied dieser Verbindung zu bestrafen, wenn sich die Verbindung freiwillig auflöst oder sich sonst aus ihrem Verhalten ergibt, daß sie ihr Vorhaben freiwillig aufgegeben hat. Ferner ist wegen Bandenbildung nicht zu bestrafen, wer freiwillig von der Verbindung zurücktritt, bevor eine Tat der geplanten Art ausgeführt oder versucht worden ist; wer an der Verbindung führend teilgenommen hat, jedoch nur dann, wenn er freiwillig durch Mitteilung an die Behörde (§ 151 Abs. 3) oder auf andere Art bewirkt, daß die aus der Verbindung entstandene Gefahr beseitigt wird.
 
 ## § 278a
-<!-- {"label":"§ 278a","id":"NOR12036321","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
+<!-- {"label":"§ 278a","id":"NOR12039062","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
 Kriminelle Organisation
-§ 278a. (1) Wer eine Organisation gründet, deren Zweck oder Tätigkeit, wenn auch nicht ausschließlich, auf die fortgesetzte Begehung im § 278 Abs. 1 genannter oder nach § 12 des Suchtgiftgesetzes 1951 strafbarer Handlungen gerichtet ist, oder sich an einer solchen Organisation als Mitglied beteiligt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-§ 278 Abs. 2 gilt entsprechend.
-(2) Wer wissentlich Bestandteile des Vermögens einer kriminellen Organisation in deren Auftrag oder Interesse an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt, ist mit Freiheitsstrafe bis zu drei Jahren, wer die Tat in bezug auf einen 500 000 S übersteigenden Wert begeht, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 165a gilt entsprechend.
+§ 278a. (1) Wer eine auf längere Zeit angelegte unternehmensähnliche Verbindung einer größeren Zahl von Personen gründet oder sich an einer solchen Verbindung als Mitglied beteiligt,
+- 1. die, wenn auch nicht ausschließlich, auf die wiederkehrende und geplante Begehung schwerwiegender strafbarer Handlungen, die das Leben, die körperliche Unversehrtheit, die Freiheit oder das Vermögen bedrohen, oder schwerwiegender strafbarer Handlungen im Bereich der sexuellen Ausbeutung von Menschen, der Schlepperei oder des unerlaubten Verkehrs mit Kampfmitteln, Kernmaterial und radioaktiven Stoffen, gefährlichen Abfällen, Falschgeld oder Suchtmitteln ausgerichtet ist,
+- 2. die dadurch eine Bereicherung in großem Umfang oder erheblichen Einfluß auf Politik oder Wirtschaft anstrebt und
+- 3. die andere zu korrumpieren oder einzuschüchtern oder sich auf besondere Weise gegen Strafverfolgungsmaßnahmen abzuschirmen sucht,
+ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 278 Abs. 2 gilt entsprechend.
+(2) Wer wissentlich Bestandteile des Vermögens einer kriminellen Organisation (Abs. 1) in deren Auftrag oder Interesse an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt, ist mit Freiheitsstrafe bis zu drei Jahren, wer die Tat in bezug auf einen 500 000 S übersteigenden Wert begeht, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 165a gilt entsprechend.
 
 ## § 279
 <!-- {"label":"§ 279","id":"NOR12029828","since":"1975-01-01"} -->
@@ -2370,10 +2455,10 @@ Ansammeln von Kampfmitteln
 (2) Ebenso ist zu bestrafen, wer auf die im Abs. 1 bezeichnete Weise eine vorsätzlich begangene, mit einer ein Jahr übersteigenden Freiheitsstrafe bedrohte Handlung in einer Art gutheißt, die geeignet ist, das allgemeine Rechtsempfinden zu empören oder zur Begehung einer solchen Handlung aufzureizen.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR12029832","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 283","id":"NOR12039063","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
 
-Verhetzung
-§ 283. (1) Wer öffentlich auf eine Weise, die geeignet ist, die öffentliche Ordnung zu gefährden, zu einer feindseligen Handlung gegen eine im Inland bestehende Kirche oder Religionsgesellschaft oder gegen eine durch ihre Zugehörigkeit zu einer solchen Kirche oder Religionsgesellschaft, zu einer Rasse, zu einem Volk, einem Volksstamm oder einem Staat bestimmte Gruppe auffordert oder aufreizt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+**Verhetzung**
+§ 283. (1) Wer öffentlich auf eine Weise, die geeignet ist, die öffentliche Ordnung zu gefährden, zu einer feindseligen Handlung gegen eine im Inland bestehende Kirche oder Religionsgesellschaft oder gegen eine durch ihre Zugehörigkeit zu einer solchen Kirche oder Religionsgesellschaft, zu einer Rasse, zu einem Volk, einem Volksstamm oder einem Staat bestimmte Gruppe auffordert oder aufreizt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer öffentlich gegen eine der im Abs. 1 bezeichneten Gruppen hetzt oder sie in einer die Menschenwürde verletzenden Weise beschimpft oder verächtlich zu machen sucht.
 
 ## § 284
