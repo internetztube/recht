@@ -59,6 +59,15 @@ Das Dienstverhältnis der als Beamte oder Bedienstete des Bundes, einer Bundesan
 **§ 5.**
 Die Bestimmungen dieses Gesetzes finden keine Anwendung auf Lehrlinge im Sinne der Gewerbeordnung, ferner auf Angestellte der Seeschiffahrt und der Eisenbahnen sowie auf Angestellte in land- und forstwirtschaftlichen Betrieben, sofern letztere nicht Handlungsgehilfen sind.
 
+## Art. 1 § 6
+<!-- {"label":"Art. 1 § 6","id":"NOR12092375","since":"1994-01-01","amended_by":"BGBl. Nr. 459/1993"} -->
+
+**Inhalt des Dienstvertrages.**
+**§ 6.**
+(1) Art und Umfang der Dienstleistungen sowie das dafür gebührende Entgelt (Geld- und Naturalbezüge) werden mangels Vereinbarung durch den für die betreffende Art der Unternehmung bestehenden Ortsgebrauch bestimmt. In Ermanglung eines solchen sind die den Umständen nach angemessenen Dienste und ein ebensolches Entgelt zu leisten.
+(2) Die Überlassung von Wohnräumen, die Beistellung von Beheizung und Beleuchtung an Angestellte sowie deren Verköstigung auf Rechnung des Entgeltes kann von den beteiligten Bundesministerien nach Anhörung der Körperschaften, denen die Vertretung der in Betracht kommenden Interessen obliegt, durch Verordnung für Unternehmungen bestimmter Art oder für den Bereich bestimmter Orte verboten werden.
+(3) Dem Angestellten ist bei Abschluß des Dienstvertrages vom Dienstgeber eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Dienstvertrag auszuhändigen, auf die die Vorschriften des § 2 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, in der jeweils geltenden Fassung anzuwenden sind.
+
 ## Art. 1 § 7
 <!-- {"label":"Art. 1 § 7","id":"NOR12092376","since":"1921-07-01"} -->
 
@@ -352,6 +361,11 @@ Konventionalstrafen unterliegen dem richterlichen Mäßigungsrechte.
 (1) Der Dienstgeber ist verpflichtet, bei Beendigung des Dienstverhältnisses dem Angestellten auf Verlangen ein schriftliches Zeugnis über die Dauer und die Art der Dienstleistung auszustellen. Eintragungen und Anmerkungen im Zeugnisse, durch die dem Angestellten die Erlangung einer neuen Stelle erschwert wird, sind unzulässig.
 (2) Verlangt der Angestellte während der Dauer des Dienstverhältnisses ein Zeugnis, so ist ihm ein solches auf seine Kosten auszustellen.
 (3) Zeugnisse des Angestellten, die sich in der Verwahrung des Dienstgebers befinden, sind ihm auf Verlangen jederzeit auszufolgen.
+
+## Art. 1 § 40
+<!-- {"label":"Art. 1 § 40","id":"NOR12092409","since":"1994-01-01","amended_by":"BGBl. Nr. 459/1993"} -->
+
+§ 40. Die Rechte, die dem Angestellten auf Grund der Bestimmungen der §§ 6 Abs. 3, 8, 9, 10 letzter Absatz, 12, 14 Abs. 2, 15, 16, 17, 17a, 18, 19 Abs. 2, 20 Abs. 2 bis 5, 21 bis 24, 29, 30 Abs. 2 bis 4, 31 Abs. 1, 34, 35, 37 bis 39 zustehen, können durch den Dienstvertrag weder aufgehoben noch beschränkt werden.
 
 ## Art. 1 § 41
 <!-- {"label":"Art. 1 § 41","id":"NOR12092410","since":"1921-07-01"} -->
