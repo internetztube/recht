@@ -44,7 +44,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundesminister für Finanzen festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12114038","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 3","id":"NOR12114732","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 §3. (1) Es werden eingereiht:
 - 1. in die Gebührenstufe 1:
@@ -146,7 +146,9 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - bb) Vizepräsidenten eines Gerichtshofes erster Instanz bis zur Gehaltsstufe 11 der Gehaltsgruppe I,
     - cc) Richter beim Oberlandesgericht bis zur Gehaltsstufe 11 der Gehaltsgruppe II,
     - dd) Stellvertreter des Leiters der Oberstaatsanwaltschaft bis zur Gehaltsstufe 11 der Gehaltsgruppe II,
-  - c) Universitäts(Hochschul)assistenten ab der Gehaltsstufe 11 und Außerordentliche Universitätsprofessoren bis Gehaltsstufe 9,
+    - c) aa) Universitäts(Hochschul)assistenten ab der Gehaltsstufe 11,
+    - bb) Universitäts(Hochschul)dozenten bis Gehaltsstufe 9,
+    - cc) Außerordentliche Universitätsprofessoren bis Gehaltsstufe 9,
   - d) Lehrer
     - aa) der Verwendungsgruppe L 1 ab der Gehaltsstufe 13
     - bb) der Verwendungsgruppe L PA ab der Gehaltsstufe 12,
@@ -183,7 +185,9 @@ ausgenommen die Leiter der Verwendungsgruppen L 2b 2, L 2b 3 und L 2a 2,
     - cc) Vizepräsidenten eines Gerichtshofes erster Instanz ab der Gehaltsstufe 12 der Gehaltsgruppe I,
     - dd) Leiter der Staatsanwaltschaft,
     - ee) Richter und Staatsanwälte der Gehaltsgruppen II und III und mit festen Bezügen, soweit sie nicht unter die Gebührenstufe 2b fallen,
-  - c) Außerordentliche Universitätsprofessoren ab der Gehaltsstufe 10 und Ordentliche Universitäts(Hochschul)professoren,
+    - c) aa) Universitäts(Hochschul)dozenten ab der Gehaltsstufe 10,
+    - bb) Universitätsprofessoren gemäß UOG1993,
+    - cc) Außerordentliche Universitätsprofessoren ab der Gehaltsstufe 10 und Ordentliche Universitäts(Hochschul)professoren,
   - d) Leiter
     - aa) der Verwendungsgruppe L 1 ab der Gehaltsstufe 18,
     - bb) der Verwendungsgruppe L PA ab der Gehaltsstufe 15,
@@ -970,7 +974,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienst- oder Wohnortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, ist § 17 Abs. 3 anzuwenden. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12110405","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 74","id":"NOR12114739","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 **III. HAUPTSTÜCK**
 **Vertragsbedienstete**
@@ -1004,7 +1008,11 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
   - d) Vertragsassistenten,
   - e) Vertragsbedienstete des Entlohnungsschemas K
     - aa) der Entlohnungsgruppen k 5, k 4 und k 3 ab der Entlohnungsstufe 13,
-    - bb) der Entlohnungsgruppen k 2 und k 1 ab der Entlohnungsstufe 8.
+    - bb) der Entlohnungsgruppen k 2 und k 1 ab der Entlohnungsstufe 8,
+- 3. in die Gebührenstufe 2b Vertragsdozenten bis Entlohnungsstufe 9,
+- 4. in die Gebührenstufe 3:
+  - a) Vertragsdozenten ab der Entlohnungsstufe 10,
+  - b) Vertragsprofessoren und Rektoren.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12104837","since":"1990-01-01","amended_by":"BGBl. Nr. 447/1990"} -->
