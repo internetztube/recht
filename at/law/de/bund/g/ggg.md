@@ -122,11 +122,11 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (2) Die Gebührenfreiheit erstreckt sich nicht auf die Gebühren für bücherliche Eintragungen nach Tarifpost 9 lit. b, auf die Abschriftgebühr nach Tarifpost 9 lit. d sowie auf die Gebühren für Firmenbuch- und Schiffsregisterauszüge (Ergänzungen, Abschriften) nach Tarifpost 10 III.
 
 ## Art. 1 § 9
-<!-- {"label":"Art. 1 § 9","id":"NOR12033545","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 9","id":"NOR40058245","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-Wirksamkeit der Verfahrenshilfe
+**Wirksamkeit der Verfahrenshilfe**
 § 9. (1) Wird die Verfahrenshilfe bewilligt, so tritt die Gebührenfreiheit mit dem Tag ein, an dem sie beantragt worden ist; sie erstreckt sich nur auf Schriften und Amtshandlungen, deren Gebührenpflicht zu diesem Zeitpunkt oder erst später entsteht (§ 2). Wird einer Partei die Verfahrenshilfe auf Grund eines Antrages bewilligt, den sie anläßlich ihrer ersten Verfahrenshandlung gestellt hat, so erstreckt sich die Gebührenfreiheit auch auf das vorangegangene Verfahren.
-(2) Die Gebührenfreiheit auf Grund der Verfahrenshilfe gilt nur für das Verfahren, für das sie bewilligt wurde, und für das Rechtsmittelverfahren. Auf das Exekutionsverfahren erstreckt sie sich nur dann, wenn zwischen dem Abschluß des Verfahrens und der Einleitung der Exekution nicht mehr als ein Jahr verstrichen ist. Die Gebührenfreiheit im Exekutionsverfahren gilt auch für die im Laufe und aus Anlaß des Exekutionsverfahrens sich ergebenden Streitigkeiten.
+(2) Die Gebührenfreiheit auf Grund der Verfahrenshilfe gilt nur für das Verfahren, für das sie bewilligt wurde, einschließlich des Rechtsmittelverfahrens und des Exekutionsverfahrens, solange keine Änderung an der Gewährung der Verfahrenshilfe eintritt. Die Gebührenfreiheit im Exekutionsverfahren gilt auch für die sich im Laufe und aus Anlass des Exekutionsverfahrens ergebenden Streitigkeiten.
 
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR40023410","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
