@@ -2699,6 +2699,39 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 - 1. wenn zu besorgen ist, dass sonst die gerichtliche Verfolgung oder Verwirklichung des fraglichen Anspruches, insbesondere durch eine Veränderung des bestehenden Zustandes, vereitelt oder erheblich erschwert werden würde; als solche Erschwerung ist es anzusehen, wenn das Urtheil im Auslande vollstreckt werden müsste;
 - 2. wenn derartige Verfügungen zur Verhütung drohender Gewalt oder zur Abwendung eines drohenden unwiederbringlichen Schadens nöthig erscheinen.
 
+## § 382
+<!-- {"label":"§ 382","id":"NOR12021334","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+
+§. 382.
+(1) Sicherungsmittel, die das Gericht je nach Beschaffenheit des im einzelnen Falle zu erreichenden Zweckes auf Antrag anordnen kann, sind insbesondere:
+- 1. die gerichtliche Hinterlegung der beweglichen, in der Gewahrsame des Gegners der gefährdeten Partei befindlichen Sachen, auf deren Herausgabe oder Leistung der von letzterer behauptete oder ihr bereits zuerkannte Anspruch gerichtet ist, oder wenn sich die Sachen zum gerichtlichen Erlage nicht eignen sollten, die Anordnung einer Verwahrung im Sinne des §. 259;
+- 2. die Verwaltung der in Z. 1 bezeichneten beweglichen Sachen oder derjenigen unbeweglichen Sachen oder Rechte, auf welche sich der von der gefährdeten Partei behauptete oder ihr bereits zuerkannte Anspruch bezieht;
+- 3. die Ermächtigung der gefährdeten Partei, in ihrer Gewahrsame befindliche Sachen des Gegners, auf welche sich ein von ihr behaupteter oder ihr bereits zuerkannter Anspruch bezieht, bis zur rechtskräftigen Entscheidung über diesen Anspruch zurückbehalten zu dürfen;
+- 4. das an den Gegner der gefährdeten Partei gerichtete Gebot, einzelne Handlungen vorzunehmen, die zur Erhaltung der in Z. 1 und 2 bezeichneten Sachen oder zur Erhaltung des gegenwärtigen Zustandes nothwendig erscheinen;
+- 5. das an den Gegner der gefährdeten Partei gerichtete Verbot einzelner nachtheiliger Handlungen oder der Vornahme bestimmter oder aller Veränderungen an den in Z. 1 und 2 bezeichneten Sachen;
+- 6. das gerichtliche Verbot der Veräußerung, Belastung oder Verpfändung von Liegenschaften oder Rechten, die in einem öffentlichen Buche eingetragen sind und auf welche sich der von der gefährdeten Partei behauptete oder ihr bereits zuerkannte Anspruch bezieht;
+- 7. das gerichtliche Drittverbot, wenn der Gegner der gefährdeten Partei an eine dritte Person einen Anspruch auf Leistung oder Herausgabe von Sachen zu stellen hat, auf welche sich der von der gefährdeten Partei behauptete oder ihr bereits zuerkannte Anspruch bezieht. Dieses Verbot wird dadurch vollzogen, dass dem Gegner der gefährdeten Partei jede Verfügung über seinen Anspruch wider den Dritten und insbesondere die Empfangnahme jener Sachen untersagt und an den Dritten der Befehl gerichtet wird, bis auf weitere gerichtliche Anordnung die dem Gegner der gefährdeten Partei gebürenden Sachen weder auszufolgen noch sonst in Ansehung ihrer etwas zu unternehmen, was die Executionsführung darauf vereiteln oder erheblich erschweren könnte;
+  - 8. a) die Bestimmung eines einstweilen von einem Ehegatten oder einem geschiedenen Ehegatten dem anderen oder von einem Elternteil seinem Kind zu leistenden Unterhalts, jeweils im Zusammenhang mit einem Verfahren auf Leistung des Unterhalts; handelt es sich um die Unterhaltspflicht des Vaters eines unehelichen Kindes, so gilt dies nur, wenn die Vaterschaft festgestellt ist; im Fall des Unterhalts des Ehegatten oder eines ehelichen Kindes genügt der Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe;
+  - b) im Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe der Auftrag an einen Ehegatten zum Verlassen der Wohnung, die der Befriedigung des dringenden Wohnbedürfnisses des anderen Teiles dient, wenn jener diesem das weitere Zusammenleben unerträglich macht, besonders ihn erheblich körperlich bedroht;
+  - c) die einstweilige Regelung der Benützung oder die einstweilige Sicherung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse im Zusammenhang mit einem Verfahren auf Aufteilung dieses Vermögens oder im Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe.
+(2) Der Auftrag an einen Ehegatten zum Verlassen der Wohnung nach Abs. 1 Z 8 lit. b kann auch ohne Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe erteilt werden, doch darf, solange ein solches Verfahren nicht anhängig ist, die Zeit, für welche derartige Verfügungen getroffen werden, insgesamt drei Monate nicht übersteigen.
+
+## § 382a
+<!-- {"label":"§ 382a","id":"NOR12021335","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+
+§382a. (1) Ein Antrag eines Minderjährigen auf Gewährung vorläufigen Unterhalts durch einen Elternteil, in dessen Haushalt der Minderjährige nicht betreut wird, ist zu bewilligen, wenn der Elternteil dem Kind nicht bereits aus einem vollstreckbaren Unterhaltstitel zu Unterhalt verpflichtet ist und ein Verfahren zur Bemessung des Unterhalts des Minderjährigen gegen den Elternteil anhängig ist oder zugleich anhängig gemacht wird.
+(2) Vorläufiger Unterhalt gemäß Abs.1 kann höchstens bis zum Grundbetrag der Familienbeihilfe nach dem Familienlastenausgleichsgesetz bewilligt werden.
+(3) Großeltern können nach Abs.1 nicht zu vorläufigem Unterhalt verpflichtet werden, der Vater eines unehelichen Minderjährigen nur, wenn seine Vaterschaft festgestellt ist.
+(4) Das Vorbringen des Minderjährigen ist für bescheinigt zu halten, soweit sich aus den Pflegschaftsakten, die ihn betreffen, nichts anderes ergibt. Über den Antrag ist ohne Anhörung des Elternteils unverzüglich zu entscheiden.
+(5) Die Möglichkeit der Anordnung einer einstweiligen Verfügung nach §382 Abs.1 Z8 lit.a bleibt unberührt.
+
+## § 383
+<!-- {"label":"§ 383","id":"NOR12021336","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+
+§. 383.
+(1) Die im § 382 Abs. 1 Z 2 bezeichnete Verwaltung ist in Ansehung von Liegenschaften unter entsprechender Anwendung der über die Zwangsverwaltung von Liegenschaften erlassenen Vorschriften, in allen übrigen Fällen aber nach §§. 334 bis 339 und 341 bis 344 oder in sinngemäßer Anwendung dieser Bestimmungen durchzuführen. Die zu verwahrenden oder verwaltenden beweglichen Sachen sind durch das Vollstreckungsorgan dem Gegner der gefährdeten Partei wegzunehmen und dem Verwahrer oder Verwalter zu übergeben.
+(2) Die Ertragsüberschüsse, die sich nach Bestreitung aller aus den Erträgnissen zu berichtigenden Kosten und Auslagen ergeben, sind, soweit nicht Rechte dritter Personen entgegenstehen, dem Gegner der gefährdeten Partei auszufolgen, bei Bestrittenheit des Eigenthums an der Sache aber gerichtlich zu erlegen.
+
 ## § 384
 <!-- {"label":"§ 384","id":"NOR12021337","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -2706,6 +2739,14 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 (1) Wenn dem Gegner der gefährdeten Partei die Vornahme oder die Unterlassung bestimmter Handlungen und Veränderungen zur Pflicht gemacht wurde, haben behufs Durchführung dieser gerichtlichen Verfügungen die Vorschriften der §§. 353 bis 358 entsprechend Anwendung zu finden.
 (2) Die Untersagung der Veräußerung, Belastung oder Verpfändung von Liegenschaften und bücherlichen Rechten ist von amtswegen in dem öffentlichen Buche, in welchem die Liegenschaft oder das fragliche Recht eingetragen ist, anzumerken.
 (3) Durch Eintragungen, welche nach Vollzug dieser Anmerkung auf Grund einer vom Gegner der gefährdeten Partei dem Verbote zuwider vorgenommenen freiwilligen Verfügung erfolgen, wird der gefährdeten Partei gegenüber nur für den Fall ein Recht bewirkt, als der von ihr auf die Liegenschaft oder das bücherliche Recht erhobene Anspruch rechtskräftig abgewiesen wird.
+
+## § 385
+<!-- {"label":"§ 385","id":"NOR12021338","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+
+**§. 385.**
+(1) Das im § 382 Abs. 1 Z 7 bezeichnete Verbot erlangt dem Inhaber der Sachen gegenüber erst mit der Zustellung an ihn Wirksamkeit.
+(2) Er haftet von da an für allen durch die Nichtbefolgung des gerichtlichen Verbotes entstandenen Schaden, kann sich jedoch von dieser Haftung durch gerichtlichen Erlag der durch das Verbot betroffenen Sachen oder durch deren Übergabe an einen auf seinen Antrag vom Gerichte zu bestellenden Verwahrer oder Verwalter befreien.
+(3) Diese Bestimmungen gelten in gleicher Weise für den Drittschuldner oder den Inhaber der Sachen, wenn das gerichtliche Verbot gemäß §. 379 Abs. 3 Z 3 erlassen wurde.
 
 ## § 386
 <!-- {"label":"§ 386","id":"NOR12021339","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -2717,12 +2758,31 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 - 2. dass die Haft wegen Fluchtverdachts auf Ansuchen des Verhafteten, sofern der Zweck der einstweiligen Verfügung hiedurch nicht vereitelt oder gefährdet wird, durch Anhaltung des Verhafteten in seiner Wohnung oder an einem anderen nicht öffentlichen Orte vollzogen werden kann.
 (3) Die Kosten einer solchen, nicht im öffentlichen Haftlocale zu vollziehenden Haft und insbesondere die mit der entsprechenden Überwachung des Verhafteten verbundenen Kosten hat dieser selbst zu tragen. Die Bestimmungen des §. 366 finden auf diese Kosten in der Art Anwendung, dass bei nicht rechtzeitigem Vorauserlag der Kosten der Verhaftete in das öffentliche Haftlocal zu bringen ist.
 
+## § 387
+<!-- {"label":"§ 387","id":"NOR12021340","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+
+Zuständigkeit.
+§. 387.
+(1) Für die Bewilligung einstweiliger Verfügungen, für die zu deren Durchführung nothwendigen Anordnungen, sowie für die aus Anlass solcher Verfügungen sich ergebenden sonstigen Antragstellungen und Verhandlungen ist, falls in diesem Gesetze nichts anderes bestimmt wird, das Gericht zuständig, vor welchem der Process in der Hauptsache oder das Executionsverfahren, in Ansehung deren eine Verfügung getroffen werden soll, zur Zeit des ersten Antrages anhängig ist.
+(2) Falls solche Verfügungen vor Einleitung eines Rechtsstreites oder nach rechtskräftigem Abschlusse desselben, jedoch vor Beginn der Execution beantragt werden, ist für die bezeichneten Bewilligungen Anordnungen, Antragstellungen und Verhandlungen das Bezirksgericht zuständig, bei dem der Gegner der gefährdeten Partei zur Zeit der ersten Antragstellung seinen allgemeinen Gerichtsstand in Streitsachen hat, wenn aber ein solcher für ihn im Geltungsgebiete dieses Gesetzes nicht begründet ist, das inländische Bezirksgericht, in dessen Sprengel sich die Sache befindet, in Ansehung deren eine Verfügung getroffen werden soll, oder der Drittschuldner seinen Wohnsitz, Sitz oder Aufenthalt hat, oder in dessen Sprengel sonst die dem Vollzuge der einstweiligen Verfügung dienende Handlung vorzunehmen ist.
+(3) Abweichend vom Abs. 2 ist auch in diesen Fällen das Gericht zuständig, das für den Prozeß in der Hauptsache zuständig wäre, wenn es sich um einstweilige Verfügungen nach § 382 Abs. 1 Z 8 oder solche wegen unlauteren Wettbewerbs, nach dem Urheberrechtsgesetz oder nach den §§ 28 bis 30 des Konsumentenschutzgesetzes handelt.
+
 ## § 388
 <!-- {"label":"§ 388","id":"NOR12021341","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
 § 388. (1) Ist nach § 387 für die Bewilligung der einstweiligen Verfügung und für das sich daran anschließende Verfahren ein Gerichtshof zuständig, so entscheidet, vorbehaltlich des Abs. 2, der Vorsitzende des Senats, dem die Angelegenheit zugewiesen ist, über die sich auf einstweilige Verfügungen beziehenden Anträge.
 (2) Bei den im § 387 Abs. 3 erwähnten einstweiligen Verfügungen entscheidet der Senat in der für die Hauptsache vorgesehenen Zusammensetzung. In dringenden Fällen kann jedoch auch in solchen Angelegenheiten der Vorsitzende des Senats allein entscheiden.
 (3) Der erste Satz des Abs. 2 gilt auch für das Rekursverfahren.
+
+## § 390
+<!-- {"label":"§ 390","id":"NOR12021343","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+
+Anordnung.
+§. 390.
+(1) Das Gericht kann bei nicht ausreichender Bescheinigung des von der antragstellenden Partei behaupteten Anspruches eine einstweilige Verfügung anordnen, wenn die dem Gegner hieraus drohenden Nachtheile durch Geldersatz ausgeglichen werden können und vom Antragsteller zu diesem Zwecke eine vom Gerichte nach freiem Ermessen zu bestimmende Sicherheit geleistet wird.
+(2) Das Gericht kann die Bewilligung einer einstweiligen Verfügung nach Lage der Umstände von einer solchen Sicherheitsleistung abhängig machen, wenngleich die antragstellende Partei die ihr obliegenden Bescheinigungen in genügender Art beigebracht hat.
+(3) In diesen Fällen darf mit dem Vollzuge der Verfügung nicht vor Nachweis des gerichtlichen Erlages der zu leistenden Sicherheit begonnen werden.
+(4) Die Bewilligung einer einstweiligen Verfügung nach dem § 382 Abs. 1 Z 8 lit. a oder dem § 382a kann nicht von einer Sicherheitsleistung abhängig gemacht werden.
 
 ## § 391
 <!-- {"label":"§ 391","id":"NOR12021344","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -2737,6 +2797,14 @@ Zur Sicherung anderer Ansprüche können einstweilige Verfügungen getroffen wer
 **§. 392.**
 (1) Zu Gunsten desselben Anspruches können auf Antrag zugleich mehrere Verfügungen bewilligt werden, wenn dies dem Gerichte nach Beschaffenheit des Falles zur vollen Erreichung des Sicherungszweckes nothwendig erscheint.
 (2) Unter mehreren im einzelnen Falle gleich anwendbaren Verfügungen ist diejenige zu bewilligen, die zur Hintanhaltung der nach den besonderen Verhältnissen zu besorgenden Gefährdung am geeignetsten ist, bei gleicher Eignung aber die den Gegner der gefährdeten Partei am wenigsten beschwerende Verfügung.
+
+## § 393
+<!-- {"label":"§ 393","id":"NOR12021346","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+
+§. 393.
+(1) Einstweilige Verfügungen werden stets auf Kosten der antragstellenden Partei getroffen, unbeschadet eines ihr zustehenden Anspruches auf Ersatz dieser Kosten. Dies gilt insbesondere auch von den Kosten des Erlages, der Verwahrung oder Verwaltung mit Verbot belegter Sachen (§. 385).
+(2) Im Verfahren über einstweilige Verfügungen nach § 382 Abs. 1 Z 8 lit. b und Abs. 2 richtet sich die Kostenersatzpflicht nach den Bestimmungen der ZPO.
+(3) Bei Bewilligung einer einstweiligen Verfügung kann, auch außer dem Falle der Anordnung einer Haft, der antragstellenden Partei aufgetragen werden, den zur Vollziehung der erlassenen Verfügung erforderlichen Geldbetrag im vorhinein in der Gerichtskanzlei zu erlegen. Vor Nachweis dieses Erlages darf mit der Vollziehung der Verfügung nicht begonnen werden.
 
 ## § 394
 <!-- {"label":"§ 394","id":"NOR12021347","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
