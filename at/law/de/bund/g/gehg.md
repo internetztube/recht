@@ -186,11 +186,11 @@ durchzuführen.
 (11) Eine Anrechnung gemäß § 86 Abs. 1 des Gehaltsgesetzes 1956 wird durch Maßnahmen nach Abs. 6 bis 10 nicht berührt.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161201","since":"1969-03-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161223","since":"1969-10-01"} -->
 
-**Artikel IV**
-**(Anm.: aus BGBl. Nr. 198/1969, zu § 12, BGBl. Nr. 54/1956)**
-Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
+Artikel IV
+(1) (Anm.: Gegenstandslos)
+(2) (Anm.: Zu § 51 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Hochschulprofessoren, deren Kollegiengeldabgeltung gemäß Art. I Z 15 niedriger ist als der von ihnen in den letzten sechs Semestern bezogene durchschnittliche Kollegiengeldanteil, gebührt eine Kollegiengeldabgeltung bei Aufrechterhaltung der in der Zeit vom 1. Oktober 1966 bis 1. Oktober 1969 abgehaltenen durchschnittlichen Lehrtätigkeit im Ausmaß der um 25 vH erhöhten durchschnittlichen Kollegiengeldanteile. Umfaßt die Dienstzeit weniger als sechs Semester, so ist von dem in dieser Zeit bezogenen Kollegiengeldanteil auszugehen.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161228","since":"1969-03-01"} -->
