@@ -501,7 +501,7 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (2) Strafgefangenen kann als Vergünstigung auch gestattet werden, im Ausmaß des Abs. 1 Geldzuwendungen von privaten Auftraggebern als weitere außerordentliche Arbeitsvergütung anzunehmen (§ 54 Abs. 1). Eine Anrechnung solcher Zuwendungen auf die an die Anstalt zu zahlende Vergütung ist unzulässig.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12028213","since":"1970-01-01"} -->
+<!-- {"label":"§ 54","id":"NOR12035827","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
 **Hausgeld und Rücklage**
 § 54. (1) Die Arbeitsvergütung ist dem Strafgefangenen monatlich im nachhinein je zur Hälfte als Hausgeld und als Rücklage gutzuschreiben. Die im § 53 angeführten außerordentlichen Arbeitsvergütungen sind zur Gänze dem Hausgeld zuzuschreiben.
@@ -510,7 +510,7 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 (4) Kann der Strafgefangene ohne sein vorsätzliches oder grob fahrlässiges Verschulden keine Arbeitsvergütung bekommen, so ist ihm monatlich im nachhinein ein Viertel der niedersten Arbeitsvergütung als Hausgeld gutzuschreiben.
 (5) Der Strafgefangene kann einmal in jedem halben Jahr und bei der Entlassung in die Verrechnung seines Guthabens Einsicht nehmen.
 (6) Bei der Entlassung sind dem Strafgefangenen die als Hausgeld und als Rücklage gutgeschriebenen Geldbeträge auszuzahlen. Stirbt der Strafgefangene, so fallen die gutgeschriebenen Geldbeträge in seinen Nachlaß.
-(7) Der Anspruch auf Arbeitsvergütung darf unbeschadet der Bestimmungen der Abs. 2 und 3 und des § 113 nicht übertragen, gepfändet oder verpfändet werden. Daraus herrührende Geldbeträge sind der Exekution entzogen.
+(7) Die Exekutionsordnung regelt, inwieweit der Anspruch auf Arbeitsvergütung sowie daraus herrührende Beträge übertragen, gepfändet oder verpfändet werden dürfen. Die Abs. 2 und 3 sowie § 113 bleiben unberührt.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12028214","since":"1970-01-01"} -->
@@ -1647,3 +1647,19 @@ zu pflegen.
 (6) Eine nach früherem Recht bereits eingetretene Beschränkung der Auskunft aus dem Strafregister kann nur durch eine neue Verurteilung aufgehoben werden, die entweder selbst nicht der Beschränkung der Auskunft unterliegt oder im Zusammenhalt mit den früheren Verurteilungen Zahl und Ausmaß der Verurteilungen insgesamt so vermehrt, daß eine Beschränkung der Auskunft nicht mehr zulässig ist.
 (7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit 1. März 1988, soweit sie sich aber auf die im Art. XIX Abs. 2 und 3 bezogenen Bestimmungen gründen, frühestens mit 1. Jänner 1989 und, soweit sie sich auf die im Art. XIX Abs. 4 bezogenen Bestimmungen gründen, frühestens mit 1. Jänner 1990 in Kraft treten.
 (8) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+
+## Art. 34
+<!-- {"label":"Art. 34","id":"NOR12160268","since":"1992-03-01"} -->
+
+**Artikel XXXIV**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 628/1991, zu § 54, BGBl. Nr. 144/1969)**
+(1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
+(2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
+(3) Abs. 2 ist auch bei jeder Änderung durch Verordnung nach § 292g EO anzuwenden (Anm.: tritt mit Ablauf des 31. 12. 2003 außer Kraft, vgl. Art. III Z 4, BGBl. I Nr. 31/2003).
+(4) (Anm.: Die Absätze 4 bis 10 betreffen die Exekutionsordnung)
+(11) (Anm.: Die Absätze 11 und 12 betreffen die Konkursordnung, die Ausgleichsordnung und die Zivilprozeßordnung)
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
+(16) (Anm.: Außerkrafttretensbestimmung zur Exekutionsordnung)
