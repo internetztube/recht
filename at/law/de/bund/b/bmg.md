@@ -640,19 +640,18 @@ Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und a
 - 12. Angelegenheiten der staatlichen Verwaltung, die nicht ausdrücklich einem anderen Bundesministerium zugewiesen sind.
 
 ## Anl. 2h
-<!-- {"label":"Anl. 2h","id":"NOR12013431","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
+<!-- {"label":"Anl. 2h","id":"NOR12014448","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
-Anlage zu § 2
--------------
-H. BUNDESMINISTERIUM FÜR JUSTIZ
+**Anlage zu § 2**
+**H. BUNDESMINISTERIUM FÜR JUSTIZ**
 - 1. Angelegenheiten des Zivilrechts, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 Dazu gehören insbesondere auch:
 Angelegenheiten des bürgerlichen Rechts mit Ausnahme des Arbeitsvertragsrechts, jedoch einschließlich arbeitsvertragsrechtlicher Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen. Angelegenheiten des Handelsrechts einschließlich des Gesellschafts- und des Genossenschaftsrechts sowie des Wechsel- und Scheckrechts.
 Urheberrecht und verwandte Schutzrechte.
 Vertragsversicherungsrecht.
 Kartellrecht.
-Personenstandsangelegenheiten, die von Justizbehörden zu
-vollziehen sind.
+Angelegenheiten der juristischen Personen des Privatrechts.
+Personenstandsangelegenheiten, die von Justizbehörden zu vollziehen sind.
 Vorbereitung der Ehelicherklärung durch den Bundespräsidenten.
 - 2. Angelegenheiten des gerichtlichen Strafrechts.
 - 3. Angelegenheiten des gerichtlichen Medienrechts.
@@ -775,7 +774,7 @@ L. BUNDESMINISTERIUM FÜR UNTERRICHT UND KUNST
 - 6. Angelegenheiten der Förderung der Schul- und Kulturfilme.
 
 ## Anl. 2m
-<!-- {"label":"Anl. 2m","id":"NOR12013436","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
+<!-- {"label":"Anl. 2m","id":"NOR12014449","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
 Anlage zu § 2
 -------------
@@ -800,12 +799,7 @@ Dazu gehören insbesondere auch die Angelegenheiten der durch das Verstaatlichun
 der Gemeinnützigen Wohnungsgesellschaft m.b.H. ,Salzachkohle' sowie die Angelegenheiten der gemäß Art. 22 des Staatsvertrages, BGBl. Nr. 152/1955, in das Eigentum des Bundes übertragenen, der Erdölwirtschaft dienenden Unternehmungen.
 - 11. Regionalförderung, soweit es sich um einzelbetriebliche Förderungsmaßnahmen im industriell-gewerblichen Bereich handelt.
 - 12. Angelegenheiten des ERP-Fonds.
-- 13. Die in den Z 1 bis 12 genannten Angelegenheiten auf folgenden Sachgebieten:
-  - a) Straßenbau.
-  - b) Angelegenheiten der wirtschaftlich-technischen Forschung.
-  - c) Vermarkung und Vermessung der Staatsgrenzen.
-  - d) Angelegenheiten des Maschinenwesens einschließlich des Dampfkesselwesens.
-  - e) Angelegenheiten des Wasserbaues hinsichtlich der schiffbaren Flüsse Donau und March und der Thaya von der Staatsgrenze in Bernhardsthal bis zur Mündung in die March und sonstiger Wasserstraßen.
+- 13. Verkehrspolitische und schiffahrtsspezifische Angelegenheiten des Wasserbaues hinsichtlich Wasserstraßen; verkehrspolitische Angelegenheiten des Straßenbaus.
 
 ## Anl. 2n
 <!-- {"label":"Anl. 2n","id":"NOR12013437","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
