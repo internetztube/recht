@@ -46,7 +46,7 @@ BWG;
 (3) Bausparkassen dürfen sich vor Verständigung von der Zuteilung einer Vertragssumme nicht verpflichten, diese zu einem bestimmten Zeitpunkt auszuzahlen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12056101","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40020801","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Geschäftsplan und Allgemeine Bedingungen für das Bauspargeschäft**
 § 3. (1) Bausparkassen haben ihrem Geschäftsbetrieb einen Geschäftsplan und Allgemeine Bedingungen für das Bauspargeschäft zugrunde zu legen.
@@ -57,7 +57,7 @@ BWG;
 - 4. Bestimmungen über die Sicherstellung der Darlehen und der Garantien gemäß § 2 Abs. 1 Z 5, insbesondere über die Berechnung des Beleihungswertes,
 - 5. Grundsätze der Bildung und Verwendung von Rücklagen zur bauspartechnischen Absicherung,
 - 6. das Verfahren bei Rückzahlung der Einlagen gekündigter Bausparverträge,
-- 7. eine die Belange der Bausparer wahrende vereinfachte Abwicklung der Bausparverträge im Falle der Einstellung des Geschäftsbetriebes der Bausparkasse oder der Rücknahme der Konzession durch den Bundesminister für Finanzen.
+- 7. eine die Belange der Bausparer wahrende vereinfachte Abwicklung der Bausparverträge im Falle der Einstellung des Geschäftsbetriebes der Bausparkasse oder der Rücknahme der Konzession durch die FMA.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12056102","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
@@ -77,30 +77,34 @@ BWG;
 (3) Jede Werbung über die Bereitschaft zum Abschluß eines Bausparvertrages hat sofern sie Zahlenangaben über den Zinssatz für Bauspareinlagen enthält die jeweils gültige Effektivverzinsung gemäß Abs. 2, allenfalls an Hand eines repräsentativen Beispiels, anzugeben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12052573","since":"1994-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40020802","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
-**Konzession - Erteilung und Rücknahme**
+**Konzession Erteilung und Rücknahme**
 § 5. (1) Eine Konzession zum Betrieb des Bauspargeschäftes ist zu erteilen, wenn neben den Erfordernissen des § 5 Abs. 1 BWG folgende Voraussetzungen vorliegen:
 - 1. die Bausparkasse muß in der Rechtsform einer Aktiengesellschaft geführt werden,
 - 2. der Geschäftsplan darf keine Bestimmungen enthalten, welche die dauerhafte Sicherheit der der Bausparkasse anvertrauten Vermögenswerte gefährden,
 - 3. die Allgemeinen Bedingungen für das Bauspargeschäft müssen jedenfalls die Erfordernisse des § 4 enthalten,
 - 4. die Belange der Bausparer müssen nach dem Geschäftsplan und nach den Allgemeinen Bedingungen für das Bauspargeschäft ausreichend gewahrt erscheinen, insbesondere sind die Verpflichtungen der Bausparkasse aus den Bausparverträgen als dauernd erfüllbar nachzuweisen,
 - 5. die vorgesehenen Spar- und Tilgungsleistungen oder andere Verpflichtungen dürfen die Zuteilung der Bauspardarlehen nicht unangemessen hinausschieben.
-(2) Der Bundesminister für Finanzen hat die Konzession außer aus den im § 6 Abs. 2 BWG genannten Gründen auch dann zurückzunehmen, wenn eine der Voraussetzungen des Abs. 1 nicht mehr vorliegt.
+(2) Die FMA hat die Konzession außer aus den im § 6 Abs. 2 BWG genannten Gründen auch dann zurückzunehmen, wenn eine der Voraussetzungen des Abs. 1 nicht mehr vorliegt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12052574","since":"1994-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40020803","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Treuhändige Geschäftsabwicklung**
-§ 6. (1) Die treuhändige Entgegennahme von Bauspareinlagen bedarf der Bewilligung des Bundesministers für Finanzen. Diese Bewilligung darf nur Kreditinstituten erteilt werden, die zur Durchführung des Einlagengeschäftes (§ 1 Abs. 1 Z 1 BWG) berechtigt sind. Als Bestandteil des Geschäftsplans (§ 3) ist auch der Treuhandvertrag einzureichen. Eine treuhändige Entgegennahme von Bauspareinlagen für mehrere Bausparkassen ist nicht zulässig.
+§ 6. (1) Die treuhändige Entgegennahme von Bauspareinlagen bedarf der Bewilligung der FMA. Diese Bewilligung darf nur Kreditinstituten erteilt werden, die zur Durchführung des Einlagengeschäftes (§ 1 Abs. 1 Z 1 BWG) berechtigt sind. Als Bestandteil des Geschäftsplans (§ 3) ist auch der Treuhandvertrag einzureichen. Eine treuhändige Entgegennahme von Bauspareinlagen für mehrere Bausparkassen ist nicht zulässig.
 (2) Für eine Bewilligung nach Abs. 1 entfällt die Voraussetzung des § 5 Abs. 1 Z 1; im übrigen sind die für Bausparkassen geltenden Bestimmungen sinngemäß anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12056103","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
+<!-- {"label":"§ 7","id":"NOR40020804","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
-Änderung des Geschäftsplans und der Allgemeinen Bedingungen für das Bauspargeschäft
-§ 7. (1) Änderungen des Geschäftsplans und der in § 4 Abs. 1 Z 1 bis 7 genannten Allgemeinen Bedingungen für das Bauspargeschäft bedürfen der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, sofern die Änderungen der Sicherung der dauernden Funktionsfähigkeit der Bausparkasse dienen und hiebei die Belange der Bausparer berücksichtigt werden. Eine Bewilligung kann auch mit Wirkung für bestehende Verträge erteilt werden.
-(2) Änderungen von sonstigen Bestimmungen der Allgemeinen Bedingungen für das Bauspargeschäft sind dem Bundesminister für Finanzen mindestens einen Monat vor Inkrafttreten anzuzeigen.
+**Änderung des Geschäftsplans und der Allgemeinen Bedingungen für das Bauspargeschäft**
+§ 7. (1) Änderungen des Geschäftsplans und der in § 4 Abs. 1 Z 1 bis 7 genannten Allgemeinen Bedingungen für das Bauspargeschäft bedürfen der Bewilligung der FMA. Die Bewilligung ist zu erteilen, sofern die Änderungen der Sicherung der dauernden Funktionsfähigkeit der Bausparkasse dienen und hiebei die Belange der Bausparer berücksichtigt werden. Eine Bewilligung kann auch mit Wirkung für bestehende Verträge erteilt werden.
+(2) Änderungen von sonstigen Bestimmungen der Allgemeinen Bedingungen für das Bauspargeschäft sind der FMA mindestens einen Monat vor Inkrafttreten anzuzeigen.
+(3) Eine Vertragsbestimmung in einem Bausparvertrag, nach der die Bausparkasse den bei der Vertragsschließung bestimmten Einlagenzinssatz ändern kann, ist für einen Verbraucher (§ 1 Abs. 1 Z 2 KSchG, BGBl. Nr. 140/1979) nicht verbindlich, es sei denn, dass
+- 1. dieses Recht an eine entsprechende Änderung eines im Vertrag angeführten Maßstabes gebunden wird, der sachlich gerechtfertigt ist und dessen Änderungen vom Willen der Bausparkasse unabhängig sind, und
+- 2. bei einer entsprechenden Änderung des Maßstabes gemäß Z 1 nicht nur eine Herabsetzung, sondern auch eine Erhöhung des Einlagenzinssatzes verpflichtend vorgesehen ist.
+§ 6 Abs. 2 Z 3 KSchG ist nicht anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12052576","since":"1994-01-01"} -->
@@ -116,11 +120,11 @@ BWG;
 (5) Darlehensforderungen und zugrundeliegende Pfandrechte dürfen für das Bauspargeschäft an ein anderes Kreditinstitut veräußert, beliehen oder verpfändet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12056743","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40020805","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Vermeidung von Währungsrisken**
 § 9. (1) Die Bausparkasse hat im Rahmen ihrer Sorgfaltspflicht Maßnahmen zu treffen, um Währungsrisiken aus ihrer Geschäftstätigkeit zu vermeiden. Insbesondere sind für Bausparverträge, die nicht in Euro abgeschlossen werden, jeweils getrennte Zuteilungsmassen zu bilden und es ist für eine währungskongruente Verwendung der Zuteilungsmittel und der verfügbaren Gelder zu sorgen. Bauspardarlehen, die für wohnungswirtschaftliche Maßnahmen außerhalb des Bundesgebietes verwendet werden sollen, dürfen nur aus einer gesondert zu bildenden Zuteilungsmasse gewährt werden.
-(2) Der Bundesminister für Finanzen kann auf Antrag einer Bausparkasse im Einzelfall von der Pflicht zur Bildung einer getrennten Zuteilungsmasse absehen, wenn dadurch die Interessen der Bausparer nicht beeinträchtigt werden.
+(2) Die FMA kann auf Antrag einer Bausparkasse im Einzelfall von der Pflicht zur Bildung einer getrennten Zuteilungsmasse absehen, wenn dadurch die Interessen der Bausparer nicht beeinträchtigt werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12056908","since":"1998-01-31","amended_by":"BGBl. I Nr. 35/1998"} -->
@@ -144,10 +148,10 @@ BWG;
 (5) Der Anteil von Darlehen und Garantien gemäß § 2 Abs. 1 Z 5, für die Ersatzsicherheiten nach Abs. 3 Z 1 bis 3, 5, 7 bis 9 gestellt werden oder bei denen von einer Besicherung nach Abs. 4 Z 2 abgesehen wird, darf insgesamt 20 vH des Gesamtbestandes der Darlehensforderungen gemäß § 2 Abs. 1 Z 1 und Z 2 lit. a und b zuzüglich der Garantien gemäß § 2 Abs. 1 Z 5 nicht übersteigen. Der Anteil von Darlehen und Garantien gemäß § 2 Abs. 1 Z 5, bei denen von einer Besicherung nach Abs. 4 Z 2 abgesehen wird, darf jedenfalls nicht mehr als 10 vH des Gesamtbestandes der Darlehensforderungen gemäß § 2 Abs. 1 Z 1 und Z 2 lit. a und b zuzüglich der Garantien gemäß § 2 Abs. 1 Z 5 betragen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12056105","since":"1997-12-05","amended_by":"BGBl. I Nr. 132/1997"} -->
+<!-- {"label":"§ 11","id":"NOR40020806","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Verordnungsermächtigung**
-§ 11. (1) Der Bundesminister für Finanzen ist ermächtigt, zur Sicherung der Erfüllung der Verpflichtungen der Bausparkassen gegenüber ihren Gläubigern und einer ausreichenden Zahlungsbereitschaft Verordnungen erlassen; hiebei ist das volkswirtschaftliche Interesse an einer funktionsfähigen Wohnbaufinanzierung zu beachten. Verordnungen können auch in bestehende Verträge eingreifen.
+§ 11. (1) Die FMA ist ermächtigt, zur Sicherung der Erfüllung der Verpflichtungen der Bausparkassen gegenüber ihren Gläubigern und einer ausreichenden Zahlungsbereitschaft Verordnungen erlassen; hiebei ist das volkswirtschaftliche Interesse an einer funktionsfähigen Wohnbaufinanzierung zu beachten. Verordnungen können auch in bestehende Verträge eingreifen.
 (2) Verordnungen gemäß Absatz 1 können insbesondere erlassen werden über
 - 1. den Höchstbetrag der von einem Bausparer erlangbaren Darlehen,
 - 2. den Anteil von Bausparverträgen, die einen festzusetzenden Betrag übersteigen (Großbausparverträge), gemessen an der gesamten nicht zugeteilten Vertragssumme sowie über den Anteil der innerhalb eines Kalenderjahres abgeschlossenen Großbausparverträge an der gesamten Vertragssumme der im betreffenden Jahr abgeschlossenen Bausparverträge,
@@ -172,24 +176,24 @@ BWG;
 (3) Die Bilanzen sowie die Gewinn- und Verlustrechnungen der Bausparkassen sind entsprechend der Gliederung der in der Anlage enthaltenen Formblätter aufzustellen. Die Bestimmungen des Abschnittes XII BWG (Rechnungslegung) sind anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12052581","since":"1994-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40020807","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Bestandsübertragung**
 § 13. (1) Der Bestand an Bausparverträgen mit den zugehörigen Aktiva und Passiva kann auch ohne Zustimmung der Bausparer auf Grund eines schriftlichen Vertrages in seiner Gesamtheit oder teilweise im Wege der Gesamtrechtsnachfolge auf eine andere Bausparkasse übertragen werden.
-(2) Die Bestandsübertragung bedarf zu ihrer Rechtswirksamkeit der Bewilligung durch den Bundesminister für Finanzen. Die Bewilligung ist zu erteilen, wenn die Interessen der Bausparer und der Gläubiger ausreichend gewahrt sind und eine nachteilige Auswirkung bei der übernehmenden Bausparkasse auszuschließen ist. Eine Bewilligung ist vom Bundesminister für Finanzen im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
+(2) Die Bestandsübertragung bedarf zu ihrer Rechtswirksamkeit der Bewilligung durch die FMA. Die Bewilligung ist zu erteilen, wenn die Interessen der Bausparer und der Gläubiger ausreichend gewahrt sind und eine nachteilige Auswirkung bei der übernehmenden Bausparkasse auszuschließen ist. Eine Bewilligung ist von der übernehmenden Bausparkasse im,Amtsblatt zur Wiener Zeitung` oder in einem anderen bundesweit verbreiteten Bekanntmachungsblatt zu veröffentlichen.
 (3) Die Rechte und Pflichten aus den zum übertragenen Bestand gehörenden Bausparverträgen gehen mit Bewilligung der Bestandsübertragung auf die übernehmende Bausparkasse über.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12052582","since":"1994-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40020808","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Staatskommissär**
-§ 14. Der Bundesminister für Finanzen hat zur Ausübung seines Aufsichtsrechtes bei jeder Bausparkasse einen Staatskommissär und einen Stellvertreter zu bestellen.
+§ 14. Der Bundesminister für Finanzen hat bei jeder Bausparkasse einen Staatskommissär und einen Stellvertreter zu bestellen; im Übrigen ist § 76 BWG anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12052583","since":"1994-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40020809","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Strafbestimmungen**
-§ 15. Wer zum Nachteil eines Bausparers oder mehrerer Bausparer zwecks Bevorzugung anderer Bausparer bei der Zuteilung von Bauspardarlehen vom Geschäftsplan oder von den Allgemeinen Bedingungen für das Bauspargeschäft abweicht, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstrafe bis zu 300 000 S zu bestrafen.
+§ 15. Wer zum Nachteil eines Bausparers oder mehrerer Bausparer zwecks Bevorzugung anderer Bausparer bei der Zuteilung von Bauspardarlehen vom Geschäftsplan oder von den Allgemeinen Bedingungen für das Bauspargeschäft abweicht, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 20 000 Euro zu bestrafen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12052584","since":"1994-01-01"} -->
@@ -214,12 +218,13 @@ S 372/1933.
 S 285/1932.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12056744","since":"1998-08-15","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 18","id":"NOR40020810","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1994 in Kraft.
 (1a) § 2 Abs. 1 Z 4 und 5, § 3 Abs. 2 Z 2 und 4, § 4 Abs. 1 Z 4 und Abs. 2 und 3, § 7 Abs. 1, § 10 Abs. 1, Abs. 3 Z 6 bis 9, Abs. 4 und 5, § 11 Abs. 2 Z 5 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1997 treten mit dem Tag nach der Verlautbarung im Bundesgesetzblatt in Kraft.
 (1b) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/1998 tritt mit 1. Jänner 1999 in Kraft.
+(1c) § 3 Abs. 2 Z 7, § 5 Abs. 2, § 6 Abs. 1, § 7 Abs. 1 bis 3, § 9 Abs. 2, § 11 Abs. 1, § 13 Abs. 2, § 14, § 15, § 18 Abs. 1c und die Anlage zu § 12, Teil 1, Passiva, Posten unter der Bilanz und Teil 2, Position 10, 11 und 19 idF des Bundesgesetzes BGBl. I Nr. 97/2001 treten mit 1. April 2002 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (3) Soweit in diesem Bundesgesetz auf das Bankwesengesetz verwiesen wird, ist dieses in seiner jeweils geltenden Fassung anzuwenden.
 
@@ -233,13 +238,12 @@ S 285/1932.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12052602","since":"1994-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40020811","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
-Anlage
-----------------------------
-zu Artikel III, § 12, Teil 1
+**Anlage**
+**zu Artikel III, § 12, Teil 1**
 Gliederung der Bilanz
-Aktiva
+**Aktiva**
 - 1. Kassenbestand, Guthaben bei Zentralnotenbanken und Postgiroämtern
 - 2. Schuldtitel öffentlicher Stellen und Wechsel, die zur Refinanzierung bei der Zentralnotenbank zugelassen sind:
   - a) Schuldtitel öffentlicher Stellen und ähnliche Wertpapiere
@@ -276,11 +280,12 @@ Nennwert
 - 14. Sonstige Vermögensgegenstände
 - 15. Gezeichnetes Kapital, das eingefordert, aber noch nicht eingezahlt ist
 - 16. Rechnungsabgrenzungsposten
----------------------------------------------------------------------
+_____________________________________________________________________________________
 Summe der Aktiva
-===================================================================== Posten unter der Bilanz
+===========================================================================
+**Posten unter der Bilanz**
 - 1. Auslandsaktiva
-Passiva
+**Passiva**
 - 1. Verbindlichkeiten gegenüber Kreditinstituten
   - a) täglich fällig
   - b) mit vereinbarter Laufzeit oder Kündigungsfrist
@@ -320,24 +325,27 @@ darunter:
 - 15. Haftrücklage gemäß § 23 Abs. 6 BWG
 - 16. unversteuerte Rücklagen
   - a) Bewertungsreserve auf Grund von Sonderabschreibungen
-  - b) sonstige unversteuerte Rücklagen
-darunter:
+  - b) sonstige unversteuerte Rücklagen darunter:
     - aa) Investitionsrücklage gemäß § 9 EStG 1988
     - bb) Investitionsfreibetrag gemäß § 10 EStG 1988
     - cc) Mietzinsrücklage gemäß § 11 EStG 1988
     - dd) Übertragungsrücklage gemäß § 12 EStG 1988
----------------------------------------------------------------------
+_____________________________________________________________________________________
 Summe der Passiva
-===================================================================== Posten unter der Bilanz
-- 1. Kreditrisiken
+===========================================================================
+**Posten unter der Bilanz**
+- 1. Eventualverbindlichkeiten
+- 2. Kreditrisiken
 darunter:
 Verbindlichkeiten aus Pensionsgeschäften
-- 2. Anrechenbare Eigenmittel gemäß § 23 in Verbindung mit § 29
-- 3. Bemessungsgrundlage gemäß § 22
-- 4. Auslandspassiva
+- 3. Anrechenbare Eigenmittel gemäß § 23 Abs. 14 BWG darunter:
+Eigenmittel gemäß § 23 Abs. 14 Z 7 BWG
+- 4. Erforderliche Eigenmittel gemäß § 22 Abs. 1 BWG darunter:
+erforderliche Eigenmittel gemäß § 22 Abs. 1 Z 1 und 4 BWG
+- 5. Auslandspassiva
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12052603","since":"1994-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40020812","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 Anlage
 ----------------------------
@@ -378,8 +386,8 @@ darunter:
 III. BETRIEBSAUFWENDUNGEN
 ---------------------------------------------------------------------
 IV. BETRIEBSERGEBNIS
-- 10. Wertberichtigungen auf Forderungen und Zuführungen zu Rückstellungen für Kreditrisiken
-- 11. Erträge aus der Auflösung von Wertberichtigungen auf Forderungen und aus Rückstellungen für Kreditrisiken
+- 10. Wertberichtigungen auf Forderungen und Zuführungen zu Rückstellungen für Eventualverbindlichkeiten und für Kreditrisiken
+- 11. Erträge aus der Auflösung von Wertberichtigungen auf Forderungen und aus Rückstellungen für Eventualverbindlichkeiten und für Kreditrisiken
 - 12. Wertberichtigungen auf Wertpapiere, die wie Finanzanlagen bewertet sind, sowie auf Beteiligungen und Anteile an verbundenen Unternehmen
 - 13. Erträge aus Wertberichtigungen auf Wertpapiere, die wie Finanzanlagen bewertet werden, sowie auf Beteiligungen und Anteile an verbundenen Unternehmen
 ---------------------------------------------------------------------
@@ -392,7 +400,10 @@ V. ERGEBNIS DER GEWÖHNLICHEN GESCHÄFTSTÄTIGKEIT
 - 18. Sonstige Steuern, soweit nicht in Posten 17 auszuweisen
 ---------------------------------------------------------------------
 VI. JAHRESÜBERSCHUSS/JAHRESFEHLBETRAG
-19.Rücklagenbewegung
+- 19. Rücklagenbewegung
+darunter:
+Dotierung der Haftrücklage
+Auflösung der Haftrücklage
 ---------------------------------------------------------------------
 VII. JAHRESGEWINN/JAHRESVERLUST
 - 20. Gewinnvortrag/Verlustvortrag
