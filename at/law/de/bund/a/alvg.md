@@ -84,18 +84,17 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Soziales betraut.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR12110569","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR12113781","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
-**ARTIKEL II**
-**Leistungen**
+ARTIKEL II
+Leistungen
 § 6. (1) Als Leistungen der Arbeitslosenversicherung kommen in Betracht:
-- a) Arbeitslosengeld;
-- b) Notstandshilfe;
-- c) Bevorschussung von Leistungen aus der Pensionsversicherung;
-- d) Karenzurlaubsgeld;
-- e) Sondernotstandshilfe für Mütter oder Väter
-- f) Teilzeitbeihilfe für unselbständig erwerbstätige Mütter.
+- 1. Arbeitslosengeld;
+- 2. Notstandshilfe;
+- 3. Sondernotstandshilfe;
+- 4. Bevorschussung von Leistungen aus der Pensionsversicherung.
 (2) Die Bezieher der vorstehenden Leistungen sind krankenversichert.
+(3) Der Bezug von Leistungen nach dem Karenzgeldgesetz schließt den Anspruch auf Leistungen nach diesem Bundesgesetz aus.
 
 ## Art. 2 § 7
 <!-- {"label":"Art. 2 § 7","id":"NOR12111680","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -163,7 +162,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 § 11. Arbeitslose, deren Dienstverhältnis infolge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig ohne triftigen Grund gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. § 10 Abs. 2 gilt sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12112124","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12113782","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer nach Beendigung seines Beschäftigungsverhältnisses keine neue Beschäftigung gefunden hat.
@@ -189,7 +188,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 - c) wer auf andere Art selbständig erwerbstätig ist bzw. selbständig arbeitet und daraus ein Einkommen gemäß § 36a erzielt oder im Zeitraum der selbständigen Erwerbstätigkeit bzw. der selbständigen Arbeit einen Umsatz gemäß § 36b erzielt, wenn weder das Einkommen zuzüglich Sozialversicherungsbeiträge, die als Werbungskosten geltend gemacht wurden, noch 11,1 vH des Umsatzes die im § 5 Abs. 2 lit. a bis c ASVG angeführten Beträge übersteigt;
 - d) wer, ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Eltern oder Kinder tätig ist, sofern das Entgelt aus dieser Tätigkeit, würde sie von einem Dienstnehmer ausgeübt, die im § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes angeführten Beträge nicht übersteigen würde;
 - e) wer als geschäftsführender Gesellschafter aus dieser Tätigkeit ein Einkommen gemäß § 36a oder einen Umsatz gemäß § 36b erzielt, wenn weder das Einkommen zuzüglich Sozialversicherungsbeiträge, die als Werbungskosten geltend gemacht wurden, noch 11,1 vH des auf Grund seiner Anteile aliquotierten Umsatzes der Gesellschaft die im § 5 Abs. 2 lit. a bis c ASVG angeführten Beträge übersteigt.
-(7) Unbeschadet der Bestimmung des Abs. 3 lit. a gilt als arbeitslos auch eine Frau, bei der die Voraussetzung des § 26 Abs. 1 Z. 1 lit. c für den Anspruch auf Karenzurlaubsgeld vor Ablauf des Karenzurlaubes deswegen weggefallen ist, weil ihr Kind, dessen Geburt Anlaß für die Gewährung des Karenzurlaubes war, gestorben ist und der Dienstgeber einer vorzeitigen Beendigung des Karenzurlaubes nicht zugestimmt hat, und zwar so lange, als während der restlichen Dauer des Karenzurlaubes kein Dienstverhältnis mit einem anderen Dienstgeber besteht.
+(7) Unbeschadet des Abs. 3 lit. a gilt als arbeitslos auch eine Frau (ein Mann), bei der (dem) die Voraussetzung für den Anspruch auf Karenzgeld nach dem Karenzgeldgesetz vor Ablauf des Karenzurlaubes deswegen weggefallen ist, weil ihr (sein) Kind, dessen Geburt Anlaß für die Gewährung des Karenzurlaubes war, gestorben ist und der Dienstgeber einer vorzeitigen Beendigung des Karenzurlaubes nicht zugestimmt hat, und zwar so lange, als während der restlichen Dauer des Karenzurlaubes kein Dienstverhältnis mit einem anderen Dienstgeber besteht.
 (8) Ebenso gilt als arbeitslos, wer auf Grund eines allenfalls auch ungerechtfertigten Ausspruches über die Lösung seines einen Kündigungs- oder Entlassungsschutz genießenden Dienstverhältnisses nicht beschäftigt wird, und zwar bis zu dem Zeitpunkt, in dem durch die zuständige Behörde das allfällige Weiterbestehen des Beschäftigungsverhältnisses rechtskräftig entschieden oder vor der zuständigen Behörde ein Vergleich geschlossen wurde.
 (Anm.: Abs. 9 bis 11 aufgehoben durch BGBl. Nr. 297/1995)
 
@@ -199,7 +198,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 § 13. Wenn die Arbeitslosigkeit die unmittelbare Folge eines durch Streik verursachten Betriebsstillstandes ist, gebührt während dessen Dauer kein Arbeitslosengeld; das gleiche gilt für den Fall einer Aussperrung in einem Betrieb, sofern sie als Abwehrmaßnahme gegen einen Teilstreik, eine passive Resistenz oder eine sonstige die Fortführung der Arbeiten in diesem Betrieb vereitelnde Kampfmaßnahmen erfolgt.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12110571","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR12113783","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Anwartschaft**
 § 14. (1) Bei der erstmaligen Inanspruchnahme des Arbeitslosengeldes ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Handelt es sich jedoch um einen Arbeitslosen, der das Arbeitslosengeld vor Vollendung des 25. Lebensjahres beantragt, ist die Anwartschaft erfüllt, wenn
@@ -218,14 +217,14 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 - 2. zwecks Familienzusammenführung nach Österreich übersiedelt ist und sein hier lebender Ehegatte insgesamt mindestens 15 Jahre seinen Wohnsitz oder gewöhnlichen Aufenthalt in Österreich hat und
 in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung oder der Versicherungspflicht im Ausland sich in Österreich arbeitslos meldet.
 (6) Die in den Abs. 4 und 5 angeführten Zeiten dürfen bei der Ermittlung der Anwartschaft nur einmal berücksichtigt werden.
-(7) Zeiten, die für die Beurteilung der Anwartschaft auf Karenzurlaubsgeld herangezogen wurden, sind bei der Beurteilung der Anwartschaft auf Arbeitslosengeld nicht mehr zu berücksichtigen, es sei denn,
-- 1. das Kind, dessen Geburt Anlaß für die Gewährung des Karenzurlaubsgeldes war, ist während des Bezuges des Karenzurlaubsgeldes gestorben oder
+(7) Zeiten, die für die Beurteilung der Anwartschaft auf Karenzgeld herangezogen wurden, sind bei der Beurteilung der Anwartschaft auf Arbeitslosengeld nicht mehr zu berücksichtigen, es sei denn,
+- 1. das Kind, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, ist während des Bezuges des Karenzgeldes gestorben oder
 - 2. es wird Arbeitslosengeld für die Dauer einer Ausbildung gemäß § 18 Abs. 8 in Anspruch genommen.
-(8) Wird nach einem Bezug von Karenzurlaubsgeld Arbeitslosengeld in Anspruch genommen, so gilt dies als weitere Inanspruchnahme im Sinne des Abs. 2.
-(9) Hat ein Elternteil aus Anlaß der Geburt eines Kindes Karenzurlaubsgeld auf Grund einer Anwartschaft im Ausmaß von weniger als 308 Tagen bezogen, dann vermindert sich für ihn die neuerlich erforderliche Anwartschaft auf Arbeitslosengeld für jeden von ihm weniger bezogenen Tag um einen halben Tag. Das Ergebnis ist auf volle Tage aufzurunden.
+(8) Wird nach einem Bezug von Karenzgeld Arbeitslosengeld in Anspruch genommen, so gilt dies als weitere Inanspruchnahme im Sinne des Abs. 2.
+(9) Hat ein Elternteil aus Anlaß der Geburt eines Kindes Karenzgeld auf Grund einer Anwartschaft im Ausmaß von weniger als 308 Tagen bezogen, dann vermindert sich für ihn die neuerlich erforderliche Anwartschaft auf Arbeitslosengeld für jeden von ihm weniger bezogenen Tag um einen halben Tag. Das Ergebnis ist auf volle Tage aufzurunden.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR12111683","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR12113784","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 § 15. (1) Die Rahmenfristen nach § 14 Abs. 1 bis 3 verlängern sich um maximal drei Jahre
 - 1. um Zeiträume, in denen der Arbeitslose im Inland
@@ -234,7 +233,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
   - c) eine Abfertigung aus einem Dienstverhältnis bezogen hat;
   - d) sich einer Ausbildung oder beruflichen Maßnahme der Rehabilitation unterzogen hat, durch die er überwiegend in Anspruch genommen wurde;
   - e) Präsenz- oder Zivildienst geleistet hat;
-  - f) einen Karenzurlaub im Sinne der gesetzlichen Vorschriften zurückgelegt oder Karenzurlaubsgeld bezogen hat;
+  - f) einen Karenzurlaub im Sinne der gesetzlichen Vorschriften zurückgelegt oder Karenzgeld bezogen hat;
   - g) ein außerordentliches Entgelt im Sinne des § 17 des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, bezogen hat;
   - h) eine Sonderunterstützung nach den Bestimmungen des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, bezogen hat;
   - i) nach Erschöpfung des Anspruches auf Krankengeld aus der gesetzlichen Krankenversicherung nachweislich arbeitsunfähig gewesen ist;
@@ -252,7 +251,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 (4) Zeiten, die gemäß § 14 anwartschaftsbegründend sind, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR12110572","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR12113785","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -264,7 +263,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 - f) des Bezuges von Entgelt gemäß § 5 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974,
 - g) des Aufenthaltes im Ausland, soweit nicht Abs. 3 oder Regelungen auf Grund internationaler Verträge anzuwenden sind,
 - h) des Präsenz(Zivil)dienstes,
-- i) des Bezuges von Karenzurlaubsgeld,
+- i) des Bezuges von Karenzgeld,
 - j) des Bezuges von Übergangsgeld aus der gesetzlichen Pensions- und Unfallversicherung,
 - k) des Zeitraumes, für den Kündigungsentschädigung gebührt,
 - l) des Zeitraumes, für den Urlaubsentschädigung oder Urlaubsabfindung im Zeitpunkt der Auflösung des Beschäftigungsverhältnisses oder nach den Bestimmungen des Bauarbeiter-Urlaubsgesetzes 1972 zu einem späteren Zeitpunkt gebührt bzw. gewährt wird, nach Maßgabe des Abs. 4,
@@ -281,7 +280,7 @@ Beginn des Bezuges
 (2) Waren jedoch die Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages gemäß § 16 nicht geruht, so gebührt das Arbeitslosengeld rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Arbeitslose seinen Anspruch am darauffolgenden Werktag geltend gemacht hat.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR12111684","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR12113790","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Dauer des Bezuges**
 § 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn in den letzten fünf Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
@@ -307,14 +306,15 @@ Die Maßnahme ist mit Bescheid anzuerkennen, wobei nur das betreffende Unternehm
 - b) die Einrichtung durch die gesetzliche Interessenvertretung der Arbeitgeber im Zusammenhang mit Auswirkungen des EU-Beitrittes auf einen gesamten Wirtschaftszweig, die bis 31. Dezember 1997 eintreten, bereitgestellt wird und
 - c) dem Arbeitslosen in den Fällen der lit. a und b eine Zuschußleistung vom Träger der Einrichtung während seiner Zugehörigkeit zu ihr gewährt wird. Vor Festsetzung dieser Zuschußleistung sind die in Betracht kommenden kollektivvertraglichen Körperschaften der Dienstgeber und Dienstnehmer anzuhören.
 (8) Das Arbeitslosengeld wird für die Dauer einer Ausbildung maximal für 26 Wochen gewährt, wenn
-- a) ein Arbeitsloser nach einem Karenzurlaub aus Anlaß der Elternschaft und einem Bezug von Karenzurlaubsgeld die Beschäftigung bei seinem Arbeitgeber wieder aufgenommen hat,
+- a) ein Arbeitsloser nach einem Karenzurlaub aus Anlaß der Elternschaft und einem Bezug von Karenzgeld die Beschäftigung bei seinem Arbeitgeber wieder aufgenommen hat,
 - b) diese Beschäftigung nach Ablauf des arbeitsrechtlichen Kündigungsschutzes vom Arbeitgeber gekündigt wurde und ein Anspruch auf Arbeitslosengeld nach den vorstehenden Absätzen nicht gegeben ist,
 - c) der Arbeitslose sich ohne Verzug, spätestens binnen einer Woche arbeitslos meldet und keine zumutbare Beschäftigung vermittelt werden kann und
 - d) der Arbeitslose sich einer Ausbildung im Rahmen der Arbeitsmarktförderung unterzieht oder deshalb nicht unterzieht, weil vom Arbeitsmarktservice keine geeignete Ausbildung angeboten werden kann.
+Ist ein Betrieb während des Karenzurlaubes aus Anlaß der Elternschaft endgültig geschlossen worden oder hat ein Arbeitsloser auf Grund der Insolvenz des Arbeitgebers seinen berechtigten vorzeitigen Austritt erklärt, so ist dies einer Beschäftigungsaufnahme mit anschließender Kündigung durch den Arbeitgeber (lit. a und b) gleichzuhalten.
 (9) An die gemäß Abs. 6 lit. a in Verbindung mit Abs. 7 lit. b zu errichtende Einrichtung für die Nahrungs- und Genußmittelbranche sind von der Wirtschaftskammer Österreich für zuletzt in Betrieben mit höchstens 20 Arbeitnehmern beschäftigte Arbeitslose insgesamt 12,5 Millionen Schilling und für zuletzt in Betrieben mit mehr als 20 Arbeitnehmern beschäftigte Arbeitslose insgesamt 60 Millionen Schilling bis 31. Oktober 1995 einzuzahlen. Der Eintritt in Maßnahmen der Einrichtung für die Nahrungs- und Genußmittelbranche kann bis 31. Dezember 1997 erfolgen.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR12111685","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR12113786","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Fortbezug**
 § 19. (1) Arbeitslosen, die das zuerkannte Arbeitslosengeld nicht bis zur zulässigen Höchstdauer in Anspruch nehmen, ist der Fortbezug des Arbeitslosengeldes für die restliche zulässige Bezugsdauer zu gewähren,
@@ -322,16 +322,16 @@ Die Maßnahme ist mit Bescheid anzuerkennen, wobei nur das betreffende Unternehm
 - b) wenn, abgesehen von der Anwartschaft, die Voraussetzungen für den Anspruch erfüllt sind.
 Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 2. Liegt der für die Bemessung der Höhe des Fortbezuges maßgebliche Verdienst weiter als drei Jahre vor dem Tag der Geltendmachung des Fortbezuges zurück, so findet § 21 Abs. 2 (Vervielfachung des seinerzeitigen Entgeltes) sinngemäß Anwendung, ausgenommen es ist § 21 Abs. 9 (Vervielfachung des Arbeitslosengeldes) anzuwenden.
 (2) Der Anspruch auf Fortbezug des Arbeitslosengeldes (Abs. 1) ist nicht gegeben, wenn der Arbeitslose die Voraussetzungen für eine neue Anwartschaft erfüllt und ihm daraus ein Anspruch auf Arbeitslosengeld zusteht, der sowohl hinsichtlich der Dauer des Bezuges als auch hinsichtlich des Ausmaßes des Arbeitslosengeldes nicht geringer ist als der Anspruch auf Grund des früher zuerkannten Anspruches auf Arbeitslosengeld.
-(3) Durch den Bezug von Karenzurlaubsgeld ist ein allfälliger Anspruch auf Fortbezug von Arbeitslosengeld nicht mehr gegeben, es sei denn, daß das Kind, dessen Geburt Anlaß für die Gewährung des Karenzurlaubsgeldes war, während des Bezuges des Karenzurlaubsgeldes gestorben ist.
+(3) Durch den Bezug von Karenzgeld ist ein allfälliger Anspruch auf Fortbezug von Arbeitslosengeld nicht mehr gegeben, es sei denn, daß das Kind, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, während des Bezuges des Karenzgeldes gestorben ist.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR12111686","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR12113791","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Ausmaß des Arbeitslosengeldes**
 § 20. (1) Das Arbeitslosengeld besteht aus dem Grundbetrag und den Familienzuschlägen.
 (2) Familienzuschläge sind für Ehegatten (Lebensgefährten), Kinder und Enkel, Stiefkinder, Wahlkinder und Pflegekinder (zuschlagsberechtigte Personen) zu gewähren, wenn der Arbeitslose zum Unterhalt dieser Personen tatsächlich wesentlich beiträgt und
-- 1. für den Angehörigen ein Anspruch auf Familienbeihilfe besteht und dieser kein Arbeitseinkommen, ausgenommen die Lehrlingsentschädigung, erzielt, das einen im § 5 Abs. 1 erster Satz des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der geltenden Fassung angeführten Betrag übersteigt, oder
-- 2. für den Angehörigen kein Anspruch auf Familienbeihilfe besteht und dieser kein Einkommen erzielt, das einen im § 5 Abs. 1 erster Satz des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der geltenden Fassung angeführten Betrag übersteigt.
+- 1. für den Angehörigen ein Anspruch auf Familienbeihilfe besteht und dieser kein Arbeitseinkommen, ausgenommen die Lehrlingsentschädigung, erzielt, das die Geringfügigkeitsgrenze des § 5 Abs. 2 lit. c ASVG übersteigt, oder
+- 2. für den Angehörigen kein Anspruch auf Familienbeihilfe besteht und dieser kein Einkommen erzielt, das die Geringfügigkeitsgrenze des § 5 Abs. 2 lit. c ASVG übersteigt.
 Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zugemutet werden kann, den Aufwand für ihren Lebensunterhalt aus eigenen Kräften, insbesondere durch eigene Arbeit, zu bestreiten. Der Familienzuschlag gebührt nur für Angehörige, die ihren Hauptwohnsitz (§ 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung des Hauptwohnsitzgesetzes, BGBl. Nr. 505/1994) in Österreich haben, soweit nicht zwischenstaatliche Abkommen oder internationale Verträge anderes bestimmen.
 (3) Für eine zuschlagsberechtigte Person ist der Familienzuschlag nur einmal zu gewähren. Tragen mehr als ein Arbeitsloser zum Unterhalt dieser Person tatsächlich wesentlich bei, so gebührt der Familienzuschlag jenem Arbeitslosen, in dessen Haushalt die zuschlagsberechtigte Person wohnt bzw. jenem Arbeitslosen, der die zuschlagsberechtigte Person überwiegend betreut.
 (4) Der Familienzuschlag beträgt für jede zuschlagsberechtigte Person 20,30 S täglich. Dieser Betrag ist mit Wirkung vom 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des Kalenderjahres (§ 108f ASVG) zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
@@ -626,17 +626,23 @@ Hiebei ist der monatliche Arbeitsverdienst von Lohnklasse zu Lohnklasse jeweils 
 (2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs. 1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß § 23 Abs. 1 gewährte Leistung in Arbeitslosengeld bzw. Notstandshilfe umzuwandeln.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR12111689","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR12113792","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Bevorschussung von Leistungen aus der Pensionsversicherung**
 § 23. (1) Arbeitslosen, die die Zuerkennung
-- a) einer Leistung aus dem Versicherungsfall der Invalidität, der Berufsunfähigkeit oder der dauernden Erwerbsunfähigkeit, oder eines Übergangsgeldes aus der gesetzlichen Pensions- oder Unfallversicherung,
-- b) einer Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz oder eines Sonderruhegeldes nach dem Nachtschicht-Schwerarbeitsgesetz
-beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistungen vorschußweise Arbeitslosengeld bzw. Notstandshilfe gewährt werden, sofern, abgesehen von der Arbeitsfähigkeit bzw. Arbeitswilligkeit und der Voraussetzung gemäß § 7 Abs. 3 Z 1, die übrigen Voraussetzungen für die Inanspruchnahme dieser Leistungen gegeben sind und im Hinblick auf die vorliegenden Umstände mit der Zuerkennung der Leistungen aus der Sozialversicherung gerechnet werden kann. Arbeitslosigkeit ist bei Beantragung einer Leistung nach lit. a auch anzunehmen, wenn aus einem aufrechten Dienstverhältnis kein Entgeltanspruch mehr besteht und der Anspruch auf Krankengeld erschöpft ist. Dieser Vorschuß ist in der Höhe des gebührenden Arbeitslosengeldes bzw. der gebührenden Notstandshilfe zu gewähren, darf jedoch die durchschnittliche Höhe der Leistungen nach lit. a bzw. der Leistungen nach lit. b nicht übersteigen. Sofern dem Arbeitsamt auf Grund einer schriftlichen Mitteilung des Sozialversicherungsträgers bekannt ist, daß die zu erwartende Leistung niedriger sein wird, ist die Vorschußleistung entsprechend zu vermindern.
-(2) Hat ein Arbeitsamt einen Vorschuß nach Abs. 1 oder Arbeitslosengeld bzw. Notstandshilfe gewährt, so geht ein Anspruch des Arbeitslosen auf eine Leistung gemäß Abs. 1 lit. a und b für denselben Zeitraum auf den Bund zugunsten der Arbeitslosenversicherung in der Höhe der vom Arbeitsamt gewährten Leistung, mit Ausnahme der Krankenversicherungsbeiträge über, sobald das Arbeitsamt beim Träger der Sozialversicherung den Übergang des Anspruches geltend macht (Legalzession). Der Übergang des Anspruches wird bis zur Höhe der nachzuzahlenden Beträge wirksam und ist vorrangig zu befriedigen.
-(3) Die Krankenversicherungsbeiträge, die aus den Mitteln der Arbeitslosenversicherung (§ 42 Abs. 3) für den im Abs. 2 bezeichneten Zeitraum geleistet wurden, sind von den Trägern der gesetzlichen Krankenversicherung im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger zu erstatten, und zwar mit dem gemäß § 73 Abs. 3 ASVG festgesetzten Vomhundertsatz von jenen Beträgen, die von den Pensionsversicherungsträgern gemäß Abs. 2 rückerstattet wurden.
-(4) Ruht die Bevorschussung von Leistungen aus der Pensionsversicherung gemäß § 16 Abs. 1 lit. e, so gebührt den zuschlagsberechtigten Personen im Sinne des § 20 Abs. 2, die sich im Inland aufhalten und zu deren Unterhalt der Anspruchsberechtigte tatsächlich wesentlich beigetragen hat, eine Leistung in der Höhe der halben ruhenden Bevorschussung mit Ausnahme allfälliger Familienzuschläge. Zu dieser Leistung gebühren allfällige Familienzuschläge. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte (Lebensgefährte), Kinder (Stiefkinder, Wahlkinder, Pflegekinder), Eltern, Enkel, Großeltern. § 89 Abs. 6 des Allgemeinen Sozialversicherungsgesetzes gilt sinngemäß. Abs. 2 findet Anwendung.
-(5) Wird eine Pension gemäß Abs. 1 nicht zuerkannt, so gilt der Vorschuß in der geleisteten Dauer und Höhe als Arbeitslosengeld bzw. Notstandshilfe, dh. daß insbesondere keine allfällige Differenznachzahlung erfolgt und die Bezugsdauer gemäß § 18 verkürzt wird.
+- 1. einer Leistung aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit, einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit oder Erwerbsunfähigkeit oder eines Übergangsgeldes aus der gesetzlichen Pensions- oder Unfallversicherung oder
+- 2. einer Leistung aus einem der Versicherungsfälle des Alters mit Ausnahme einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit oder Erwerbsunfähigkeit aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz oder eines Sonderruhegeldes nach dem Nachtschwerarbeitsgesetz
+beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistungen vorschußweise Arbeitslosengeld oder Notstandshilfe gewährt werden.
+(2) Für die vorschußweise Gewährung von Arbeitslosengeld oder Notstandshilfe ist erforderlich, daß
+- 1. abgesehen von der Arbeitsfähigkeit, Arbeitswilligkeit und Arbeitsbereitschaft gemäß § 7 Abs. 3 Z 1, die übrigen Voraussetzungen für die Inanspruchnahme dieser Leistungen vorliegen,
+- 2. im Hinblick auf die vorliegenden Umstände mit der Zuerkennung der Leistungen aus der Sozialversicherung zu rechnen ist und
+- 3. im Falle des Abs. 1 Z 2 überdies eine Bestätigung des Pensionsversicherungsträgers vorliegt, daß voraussichtlich eine Leistungspflicht dem Grunde nach binnen zwei Monaten nach dem Stichtag für die Pension nicht festgestellt werden kann.
+(3) Arbeitslosigkeit ist bei Beantragung einer Leistung nach Abs. 1 Z 1 auch anzunehmen, wenn aus einem aufrechten Dienstverhältnis kein Entgeltanspruch mehr besteht und der Anspruch auf Krankengeld erschöpft ist.
+(4) Der Vorschuß ist in der Höhe des gebührenden Arbeitslosengeldes bzw. der gebührenden Notstandshilfe zu gewähren, darf jedoch die durchschnittliche Höhe der Leistungen nach Abs. 1 Z 1 bzw. der Leistungen nach Abs. 1 Z 2 nicht übersteigen. Sofern der regionalen Geschäftsstelle des Arbeitsmarktservice auf Grund einer schriftlichen Mitteilung des Sozialversicherungsträgers bekannt ist, daß die zu erwartende Leistung niedriger sein wird, ist die Vorschußleistung entsprechend zu vermindern. Der Vorschuß ist im Falle des Abs. 1 Z 2 rückwirkend ab dem Stichtag für die Pension zu gewähren, sofern der Pensionswerber den Antrag binnen 14 Tagen nach Ausstellung der Bestätigung gemäß Abs. 2 Z 3 gestellt hat.
+(5) Hat eine regionale Geschäftsstelle einen Vorschuß nach Abs. 1 oder Arbeitslosengeld bzw. Notstandshilfe gewährt, so geht ein Anspruch des Arbeitslosen auf eine Leistung gemäß Abs. 1 Z 1 oder Abs. 1 Z 2 für denselben Zeitraum auf den Bund zugunsten der Gebarung Arbeitsmarktpolitik in der Höhe der von der regionalen Geschäftsstelle gewährten Leistung, mit Ausnahme der Krankenversicherungsbeiträge, über, sobald die regionale Geschäftsstelle beim Träger der Sozialversicherung den Übergang des Anspruches geltend macht (Legalzession). Der Übergang des Anspruches wird nur bis zur Höhe der nachzuzahlenden Beträge wirksam und ist vorrangig zu befriedigen.
+(6) Die Krankenversicherungsbeiträge, die aus den Mitteln der Arbeitslosenversicherung (§ 42 Abs. 3) für den im Abs. 5 bezeichneten Zeitraum geleistet wurden, sind von den Trägern der gesetzlichen Krankenversicherung im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger zu erstatten, und zwar mit dem nach § 73 Abs. 2 ASVG festgelegten Prozentsatz von jenen Beträgen, die von den Pensionsversicherungsträgern gemäß Abs. 5 rückerstattet wurden.
+(7) Ruht die Bevorschussung von Leistungen aus der Pensionsversicherung gemäß § 16 Abs. 1 lit. e, so gebührt den zuschlagsberechtigten Personen im Sinne des § 20 Abs. 2, die sich im Inland aufhalten und zu deren Unterhalt der Anspruchsberechtigte tatsächlich wesentlich beigetragen hat, eine Leistung in der Höhe der halben ruhenden Bevorschussung mit Ausnahme allfälliger Familienzuschläge. Zu dieser Leistung gebühren allfällige Familienzuschläge. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte (Lebensgefährte), Kinder (Stiefkinder, Wahlkinder, Pflegekinder), Enkel. Abs. 5 und § 89 Abs. 6 ASVG sind auf diese Leistung anzuwenden.
+(8) Wird eine Pension gemäß Abs. 1 nicht zuerkannt, so gilt der Vorschuß in der geleisteten Dauer und Höhe als Arbeitslosengeld bzw. Notstandshilfe, dh. daß insbesondere keine allfällige Differenznachzahlung erfolgt und die Bezugsdauer gemäß § 18 verkürzt wird.
 
 ## Art. 2 § 24
 <!-- {"label":"Art. 2 § 24","id":"NOR12098186","since":"1977-12-22"} -->
@@ -646,7 +652,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (2) Wenn sich die Zuerkennung oder die Bemessung des Arbeitslosengeldes nachträglich als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR12112127","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR12113793","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 § 25. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Empfänger des Arbeitslosengeldes zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Die Verpflichtung zum Ersatz des empfangenen Arbeitslosengeldes besteht auch dann, wenn im Falle des § 12 Abs. 8 das Weiterbestehen des Beschäftigungsverhältnisses festgestellt wurde, sowie in allen Fällen, in denen rückwirkend das Bestehen eines Beschäftigungsverhältnisses festgestellt oder vereinbart wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich auf Grund seines bzw. seines Angehörigen nachträglich vorgelegten Einkommen- bzw. Umsatzsteuerbescheides ergibt, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Ebenso ist der Empfänger des Arbeitslosengeldes (der Notstandshilfe) zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn nachträglich festgestellt wird, daß der Empfänger nicht arbeitslos im Sinne des § 12 Abs. 3 lit. g war.
 (2) Wird ein Empfänger von Arbeitslosengeld (Notstandshilfe) bei einer Tätigkeit gemäß § 12 Abs. 3 lit. a, b, d oder g betreten, die er nicht unverzüglich der zuständigen regionalen Geschäftsstelle angezeigt hat (§ 50), so gilt die unwiderlegliche Rechtsvermutung, daß diese Tätigkeit über der Geringfügigkeitsgrenze entlohnt ist. Das Arbeitslosengeld (die Notstandshilfe) für zumindest zwei Wochen ist rückzufordern. Darüber hinaus verliert der Arbeitslose für die Dauer von acht auf die Beendigung der verschwiegenen Tätigkeit folgenden Wochen den Anspruch auf Arbeitslosengeld (Notstandshilfe). Erfolgte in einem solchen Fall keine zeitgerechte Meldung durch den Dienstgeber an den zuständigen Träger der Krankenversicherung, so ist dem Dienstgeber von der regionalen Geschäftsstelle des Arbeitsmarktservice ein Sonderbeitrag in der doppelten Höhe des Dienstgeber- und des Dienstnehmeranteiles zur Arbeitslosenversicherung (§ 2 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) für die Dauer von sechs Wochen vorzuschreiben. Als Bemessungsgrundlage dient der jeweilige Kollektivvertragslohn bzw., falls kein Kollektivvertrag gilt, der Anspruchslohn. Die Vorschreibung gilt als vollstreckbarer Titel und ist im Wege der gerichtlichen Exekution eintreibbar.
@@ -655,116 +661,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (5) Werden Rückforderungen gestundet oder Raten bewilligt, so sind keine Stundungszinsen auszubedingen.
 (6) Eine Verpflichtung zum Ersatz des unberechtigt Empfangenen einschließlich der Aberkennung des Anspruches auf Arbeitslosengeld gemäß Abs. 2 oder eine Verfügung zur Nachzahlung ist für Zeiträume unzulässig, die länger als fünf Jahre, gerechnet ab Kenntnis des maßgeblichen Sachverhaltes durch die regionale Geschäftsstelle, zurückliegen. Ebenso tritt ein Bescheid über die Aberkennung des Anspruches auf Arbeitslosengeld nach Ablauf von fünf Jahren ab Eintritt der Rechtskraft außer Kraft, wenn er bis zu diesem Zeitpunkt nicht vollzogen wurde.
 (7) Abs. 4 gilt auch für Forderungen auf Ersatz unberechtigt bezogener Beihilfen des Arbeitsmarktservice.
-
-## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR12111693","since":"1996-07-01"} -->
-
-**Abschnitt 2**
-**Karenzurlaubsgeld**
-§ 26. (1) Anspruch auf Karenzurlaubsgeld haben
-- 1. Mütter,
-  - a) die die Anwartschaft erfüllt haben und
-  - b) sich aus Anlaß der Mutterschaft in einem Karenzurlaub befinden oder deren Dienst(Ausbildungs-, Lehr-)verhältnis von ihnen wegen der bevorstehenden oder erfolgten Entbindung oder vom Dienstgeber gelöst oder durch Zeitablauf beendet wurde, wenn infolge der Entbindung auf Grund des Dienst-(Ausbildungs-, Lehr-)verhältnisses Anspruch auf Wochengeld entstanden ist; die Voraussetzung, daß Anspruch auf Wochengeld entstanden sein muß, entfällt bei Müttern, die während der Schutzfrist gemäß §§ 3 und 5 des Mutterschutzgesetzes 1979 keinen Anspruch auf Wochengeld haben, weil die diesbezüglichen krankenversicherungsrechtlichen Vorschriften einen solchen Anspruch nicht vorsehen, bzw. bei Müttern, denen nur deswegen kein Anspruch auf Wochengeld entstanden ist, weil sie sich zu dem Zeitpunkt, in dem Anspruch auf Wochengeld entstanden wäre, in Anstaltspflege befunden haben und
-  - c) deren neugeborenes Kind mit ihnen im selben Haushalt lebt und von ihnen überwiegend selbst gepflegt wird, wobei diese Voraussetzungen nicht erforderlich sind, solange sich das Kind in einer Krankenanstalt in Pflege befindet;
-- 2. Mütter,
-  - a) die Wochengeld aus der Krankenversicherung Arbeitsloser beziehen, nach Erschöpfung ihres Anspruches auf Wochengeld, sofern die Voraussetzungen der Z. 1 lit. c gegeben sind, oder
-  - b) die binnen 12 Wochen nach dem Ende des Bezuges von Karenzurlaubsgeld neuerlich Wochengeld beziehen, nach Erschöpfung ihres Anspruches auf Wochengeld, sofern die Voraussetzungen der Z 1 lit. c gegeben sind, oder
-  - c) denen nur deswegen kein Anspruch auf Wochengeld aus der Krankenversicherung Arbeitsloser entstanden ist, weil sie sich zu dem Zeitpunkt, in dem Anspruch auf Wochengeld entstanden wäre, in Anstaltspflege befunden haben, sofern die Voraussetzungen der Z. 1 lit. c gegeben sind;
-- 3. Frauen, die allein oder mit ihrem Ehegatten ein Kind an Kindes Statt angenommen oder in der Absicht, dieses Kind an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen haben, die Anwartschaft erfüllen, mit dem Kind im selben Haushalt leben und dieses überwiegend selbst pflegen. Die Voraussetzung der Anwartschaft entfällt, wenn die Frau ein weiteres Kind während des Bezuges von Karenzurlaubsgeld oder binnen 12 Wochen nach dem Ende eines Bezuges von Karenzurlaubsgeld an Kindes Statt angenommen oder in der Absicht, dieses Kind an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen hat. Im übrigen gelten Abs. 2 bis 4 und §§ 27 bis 32 sinngemäß.
-(2) Bei der Beurteilung der Frage, ob die Anwartschaft erfüllt ist, sind § 14 Abs. 1 erster Satz und Abs. 2 sowie § 15 sinngemäß anzuwenden. Dabei liegt eine weitere Inanspruchnahme vor, wenn die Mutter bereits einmal Arbeitslosengeld bezogen hat. Mütter, die vor Vollendung des 25. Lebensjahres entbunden haben und im Zusammenhang mit dieser Entbindung Karenzurlaubsgeld beantragen, haben auch bei der erstmaligen Inanspruchnahme des Karenzurlaubsgeldes die Anwartschaft erfüllt, wenn sie innerhalb der letzten 12 Monate vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 20 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt waren (Jugendanwartschaft). Auf die Anwartschaft sind die im § 14 Abs. 4 angeführten Zeiten, im Falle der Jugendanwartschaft mit der Maßgabe, daß mindestens 16 Wochen Zeiten gemäß § 14 Abs. 4 lit. a, d oder e vorliegen müssen, und krankenversicherungspflichtige Ausbildungszeiten an inländischen Krankenpflegeschulen, medizinisch-technischen Schulen und Schulen für den medizinisch-technischen Fachdienst sowie an inländischen Hebammenlehranstalten anzurechnen. Alle diese Zeiten dürfen bei der Ermittlung der Anwartschaft nur einmal berücksichtigt werden.
-(3) Keinen Anspruch auf Karenzurlaubsgeld haben Mütter, die
-- a) in einem Dienstverhältnis stehen;
-- b) selbständig erwerbstätig sind;
-- c) Anspruch auf Geldleistungen an öffentlich Bedienstete während des Karenzurlaubes aus Anlaß der Mutterschaft nach den Bestimmungen des Bundesgesetzes BGBl. Nr. 395/1974 oder gleichartige Leistungen auf Grund landesgesetzlicher Vorschriften haben;
-- d) ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Eltern oder Kinder tätig sind;
-- e) einen Karenzurlaubsgeldbezug nicht länger als 30 Tage unterbricht und aus einer oder mehreren vorübergehenden unselbständigen Beschäftigungen oder aus selbständiger Erwerbstätigkeit bzw. aus selbständiger Arbeit, die an einem oder mehreren Tagen im Monat ausgeübt wird, innerhalb eines Kalendermonats als unselbständig Erwerbstätiger einen sozialversicherungspflichtigen Bruttolohn oder als selbständiger Erwerbstätiger bzw. aus selbständiger Arbeit ein Einkommen gemäß § 36a oder einen Umsatz gemäß § 36b erzielt, wenn das Einkommen zuzüglich Sozialversicherungsbeiträge, die als Werbungskosten geltend gemacht wurden, oder 11,1 vH des Umsatzes den im § 5 Abs. 2 lit. c ASVG angeführten Betrag erreicht oder übersteigt, für diesen Kalendermonat.
-(4) Anspruch auf Karenzurlaubsgeld haben jedoch bei Erfüllung der sonstigen Voraussetzungen Mütter, die gemäß § 12 Abs. 6 als arbeitslos gelten.
-(5) Der Bezug von Karenzurlaubsgeld schließt den Anspruch auf weitere Leistungen nach § 6 Abs. 1 aus.
-
-## Art. 2 § 26a
-<!-- {"label":"Art. 2 § 26a","id":"NOR12111694","since":"1996-07-01"} -->
-
-§ 26a. (1) Anspruch auf Karenzurlaubsgeld haben
-- 1. Väter,
-  - a) die die Anwartschaft erfüllt haben,
-  - b) sich in einem Karenzurlaub nach dem Eltern-Karenzurlaubsgesetz (EKUG), BGBl. Nr. 651/1989, oder nach gleichartigen österreichischen Rechtsvorschriften befinden oder das Dienst(Ausbildungs-, Lehr-)verhältnis aus Anlaß der Geburt des Kindes gelöst haben und
-  - c) deren neugeborenes Kind mit ihnen im selben Haushalt lebt und von ihnen überwiegend selbst gepflegt wird, wobei diese Voraussetzungen nicht erforderlich sind, solange sich das Kind in einer Krankenanstalt in Pflege befindet,
-- 2. Väter, die im Bezug von Arbeitslosengeld, Notstandshilfe oder Karenzurlaubsgeld stehen, wenn die Voraussetzungen nach Z 1 lit. c erfüllt sind,
-- 3. Väter,
-  - a) die allein oder mit ihrer Ehegattin ein Kind an Kindes Statt angenommen (Adoptivväter) oder in der Absicht, dieses Kind an Kindes Statt anzunehmen, in unentgeltliche Pflege genommen haben (Pflegeväter),
-  - b) die Anwartschaft erfüllen und
-  - c) deren neugeborenes Kind mit ihnen im selben Haushalt lebt und von ihnen überwiegend selbst gepflegt wird, wobei diese Voraussetzungen nicht erforderlich sind, solange sich das Kind in einer Krankenanstalt in Pflege befindet.
-In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemutter), wenn sie auch einen Anspruch auf Karenzurlaubsgeld nach österreichischen Vorschriften oder auf Teilzeitbeihilfe nach dem Betriebshilfegesetz, BGBl. Nr. 359/1982, in der jeweils geltenden Fassung, hat, auf die Inanspruchnahme zur Gänze oder für einen bestimmten Zeitraum unwiderruflich verzichtet hat.
-(2) Ein Wechsel in der Anspruchsberechtigung kann nur einmal erfolgen, nachdem ein Elternteil mindestens drei Monate lang Karenzurlaubsgeld bezogen hat, es sei denn, daß der im Bezug stehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert ist, das Kind zu betreuen. In diesem Fall tritt bei Verhinderung des Vaters der Verzicht der Mutter auf Karenzurlaubsgeld (§ 26) außer Kraft. Er tritt weiters auf Grund der Meldung der Mutter beim Arbeitsamt, daß der Anspruch des Vaters wegen Wegfall der Voraussetzungen nach Abs. 1 Z 1 lit. c oder Z 3 lit. c nicht mehr besteht, außer Kraft.
-(3) § 12 Abs. 7, § 26 Abs. 2 bis 5, die §§ 27, 28 und 29 zuzüglich § 16 Abs. 1 lit. h und die §§ 31 und 32 gelten für Väter (Adoptiv-, Pflegeväter) sinngemäß.
-
-## Art. 2 § 27
-<!-- {"label":"Art. 2 § 27","id":"NOR12111695","since":"1996-07-01"} -->
-
-§ 27. Das Karenzurlaubsgeld gebührt, soweit im folgenden nicht anderes bestimmt ist, in der Höhe von 185,50 Schilling täglich.
-
-## Art. 2 § 28
-<!-- {"label":"Art. 2 § 28","id":"NOR12111696","since":"1996-07-01"} -->
-
-§ 28. Zum Karenzurlaubsgeld gebühren Familienzuschläge für die im § 20 Abs. 2 angeführten zuschlagsberechtigten Personen, ausgenommen für das neugeborene Kind, sofern die Mutter zum Unterhalt dieser Personen tatsächlich wesentlich beiträgt. Im übrigen ist § 20 Abs. 2 bis 5 sinngemäß anzuwenden. Bei Mehrlingsgeburten gebührt für das zweite und jedes weitere Kind je ein Familienzuschlag.
-
-## Art. 2 § 29
-<!-- {"label":"Art. 2 § 29","id":"NOR12098192","since":"1988-01-01"} -->
-
-§ 29. (1) § 16 Abs. 1 lit. a, b, c, e, f und j (Ruhen des Arbeitslosengeldes) sowie § 24 und § 25 (Einstellung und Berichtigung des Arbeitslosengeldes) sind sinngemäß anzuwenden.
-(2) Der Anspruch auf Karenzurlaubsgeld ruht während des Aufenthaltes im Ausland, soweit der Auslandsaufenthalt zwei Monate während eines Karenzurlaubsgeldanspruches (§ 31) überschreitet. Das Arbeitsamt kann jedoch auf Antrag der Mutter das Ruhen des Karenzurlaubsgeldes wegen Auslandsaufenthalt nach Anhörung des zuständigen Vermittlungsausschusses aus berücksichtigungswürdigen Gründen nachsehen.
-(3) Abs. 2 findet auf österreichische Staatsbürgerinnen, die im Ausland beschäftigt und nach diesem Bundesgesetz arbeitslosenversichert waren, keine Anwendung, sofern sie sich während des Karenzurlaubsgeldbezuges im Ausland aufhalten. Zuständig im Sinne des § 44 ist in diesen Fällen das Arbeitsamt Versicherungsdienste in Wien.
-
-## Art. 2 § 30
-<!-- {"label":"Art. 2 § 30","id":"NOR12098193","since":"1977-12-22"} -->
-
-§ 30. Das Karenzurlaubsgeld wird auf vorherigen Antrag der Mutter mit Beginn des Karenzurlaubes, im Fall einer Auflösung des Dienstverhältnisses gemäß § 26 Abs. 1 Z. 1 lit. b mit dem der Auflösung folgenden Tag, frühestens jedoch im unmittelbaren Anschluß an den Wochengeldbezug, in den Fällen des § 26 Abs. 1 Z. 2 lit. a und b im unmittelbaren Anschluß an den Wochengeldbezug, im Falle des § 26 Abs. 1 Z. 2 lit. c frühestens im Anschluß an die Anstaltspflege, im Falle des § 26 Abs. 1 Z. 3 frühestens ab dem Tag, an dem das Kind in unentgeltliche Pflege genommen wird, gewährt. Wird der Antrag erst später gestellt, so gebührt das Karenzurlaubsgeld rückwirkend bis zu einem Höchstausmaß von einem Monat.
-(BGBl. Nr. 289/1976, Art. I Z. 15)
-
-## Art. 2 § 30a
-<!-- {"label":"Art. 2 § 30a","id":"NOR12098194","since":"1990-06-13"} -->
-
-§ 30a. Das Karenzurlaubsgeld gebührt auf vorherigen Antrag des Vaters ab dem Tag, ab dem die Mutter auf das Karenzurlaubsgeld verzichtet, frühestens jedoch in unmittelbarem Anschluß an den Wochengeldbezug der Mutter, wenn ein Anspruch auf Wochengeld nicht gegeben ist, frühestens mit dem Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt, im Falle des § 26a Abs. 1 Z 3 frühestens ab dem Tag, ab dem das Kind in unentgeltliche Pflege genommen wird. Gilt für die Mutter das Betriebshilfegesetz, BGBl. Nr. 359/1982, und verkürzt sich die Achtwochenfrist vor der Entbindung, so beginnt der Karenzurlaubsgeldbezug frühestens mit dem im § 3 Abs. 1 Satz 4 Betriebshilfegesetz genannten Zeitpunkt. Ist die Mutter durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind zu betreuen, so gebührt das Karenzurlaubsgeld ab dem dem Tag des Eintrittes des Ereignisses folgenden Tag, jedoch nicht vor Ende des Wochengeldbezuges der Mutter. Wird der Antrag erst später gestellt, so gebührt das Karenzurlaubsgeld rückwirkend bis zu einem Höchstausmaß von einem Monat.
-
-## Art. 2 § 31
-<!-- {"label":"Art. 2 § 31","id":"NOR12111697","since":"1996-07-01"} -->
-
-§ 31. (1) Das Karenzurlaubsgeld wird bis zur Vollendung des 18. Lebensmonates des Kindes gewährt, wenn nur ein Elternteil Karenzurlaubsgeld in Anspruch nimmt.
-(2) Das Karenzurlaubsgeld wird über den Zeitpunkt gemäß Abs. 1 hinaus, höchstens bis zur Vollendung des zweiten Lebensjahres des Kindes gewährt, wenn
-- a) der zweite Elternteil mindestens drei Monate lang das Karenzurlaubsgeld in Anspruch nimmt oder genommen hat, für die Dauer dieses Bezuges oder
-- b) der zweite Elternteil durch Aufenthalt in einer Heil- oder Pflegeanstalt, schwerer Erkrankung oder Tod verhindert ist, das Kind zu betreuen oder
-- c) der zweite Elternteil auf Grund einer schweren körperlichen, geistigen, psychischen oder Sinnesbehinderung außerstande ist, das Kind ohne fremde Hilfe zu betreuen.
-
-## Art. 2 § 31a
-<!-- {"label":"Art. 2 § 31a","id":"NOR12111698","since":"1996-07-01"} -->
-
-**Karenzurlaubsgeld bei Teilzeitbeschäftigung**
-§ 31a. (1) Für den Anspruch auf Karenzurlaubsgeld bei Teilzeitbeschäftigung muß jener Elternteil, der bisher kein Karenzurlaubsgeld aus Anlaß der Geburt des Kindes, wegen der die Teilzeitbeschäftigung aufgenommen wird, bezogen hat, die Anwartschaft gemäß §§ 26 bzw. 26a erfüllen. Der Bezug von Karenzurlaubsgeld bei Teilzeitbeschäftigung ist ausgeschlossen, wenn ein Elternteil das volle Karenzurlaubsgeld gemäß § 27 oder nach dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, in der jeweils geltenden Fassung, oder nach gleichartigen österreichischen Rechtsvorschriften bezieht. § 26 Abs. 3 lit. a ist bei einer Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen nicht anzuwenden.
-(2) Eine Beschäftigung mit einem Entgelt, das die in § 5 Abs. 2 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes angeführten Beträge nicht übersteigt, gilt nicht als Teilzeitbeschäftigung im Sinne der nachstehenden Bestimmungen.
-(3) Nimmt nur ein Elternteil nach dem Ablauf des ersten Lebensjahres des Kindes eine Teilzeitbeschäftigung gemäß § 15c des Mutterschutzgesetzes oder § 8 des Eltern-Karenzurlaubsgesetzes oder nach gleichartigen österreichischen Rechtsvorschriften auf, so gebührt diesem das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung höchstens bis zur Vollendung des zweiten Lebensjahres. Das Karenzurlaubsgeld wird über diesen Zeitpunkt hinaus gewährt, wenn der zweite Elternteil mindestens drei Monate lang das Karenzurlaubsgeld in Anspruch nimmt oder genommen hat, für die Dauer dieses Bezuges, oder wenn der zweite Elternteil durch Aufenthalt in einer Heil- oder Pflegeanstalt, schwere Erkrankung oder Tod verhindert ist, das Kind zu betreuen, oder der zweite Elternteil auf Grund einer körperlichen, geistigen, psychischen oder Sinnesbehinderung außerstande ist, das Kind ohne fremde Hilfe zu betreuen; höchstens jedoch bis zur Vollendung des dritten Lebensjahres des Kindes. Das Karenzurlaubsgeld gemäß § 27 vermindert sich um den Prozentsatz der Teilzeitbeschäftigung gemessen an der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit. Höchstens gebührt 50 vH des Karenzurlaubsgeldes gemäß § 27. Ein Wechsel in der Anspruchsberechtigung kann nur einmal erfolgen, nachdem ein Elternteil mindestens drei Monate lang Karenzurlaubsgeld bezogen hat.
-(4) Nehmen beide Elternteile nebeneinander eine Teilzeitbeschäftigung im Sinne des Abs. 3 auf, so gebührt beiden Elternteilen das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung, höchstens bis zur Vollendung des zweiten Lebensjahres des Kindes. Das Karenzurlaubsgeld gemäß § 27 vermindert sich für jeden Elternteil um den Prozentsatz seiner Teilzeitbeschäftigung gemessen an der gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit. Höchstens gebühren jedem Elternteil 50 vH des Karenzurlaubsgeldes gemäß § 27.
-(5) Ist ein Elternteil verhindert, das Kind selbst zu betreuen und nimmt der andere Elternteil gemäß § 15c des Mutterschutzgesetzes oder § 8 des Eltern-Karenzurlaubsgesetzes oder nach gleichartigen österreichischen Rechtsvorschriften eine Teilzeitbeschäftigung auf oder verlängert er diese längstens bis zur Vollendung des dritten Lebensjahres des Kindes, so gilt Abs. 3 sinngemäß.
-(6) Wird im Falle des Abs. 4 die Teilzeitbeschäftigung eines Elternteiles beendet und nimmt dieser Elternteil den Bezug oder Fortbezug des vollen Karenzurlaubsgeldes gemäß § 27 oder nach gleichartigen österreichischen Rechtsvorschriften in Anspruch, so gebührt dem anderen Elternteil ab diesem Zeitpunkt kein Karenzurlaubsgeld wegen Teilzeitbeschäftigung.
-(7) Hat ein Elternteil ein vermindertes Karenzurlaubsgeld wegen Teilzeitbeschäftigung erhalten, ist aber die Teilzeitbeschäftigung während des zweiten Lebensjahres des Kindes ohne sein Verschulden beendet worden und hat er anschließend das volle Karenzurlaubsgeld gemäß § 27 bezogen, so gebührt ihm danach, sofern kein Anspruch auf Arbeitslosengeld besteht, 50 vH des Karenzurlaubsgeldes gemäß § 27 für die Dauer, die dem Bezugszeitraum des verminderten Karenzurlaubsgeldes entspricht.
-(8) Hat ein Elternteil eine Teilzeitbeschäftigung gemäß dem Mutterschutzgesetz oder dem Eltern-Karenzurlaubsgesetz oder nach gleichartigen österreichischen Rechtsvorschriften beantragt oder in Anspruch genommen, aber an Stelle dieser eine gleichwertige Teilzeitbeschäftigung bei einem anderen Arbeitgeber angetreten, so sind die Abs. 1 bis 7 sinngemäß anzuwenden.
-(9) Nimmt ein Elternteil im zweiten Lebensjahr des Kindes keinen Karenzurlaub, aber eine Teilzeitbeschäftigung in Anspruch, die nicht gemäß § 15c des Mutterschutzgesetzes oder § 8 des Eltern-Karenzurlaubsgesetzes oder gleichartigen österreichischen Vorschriften vereinbart wurde, so sind die Abs. 1 bis 7 mit der Maßgabe sinngemäß anzuwenden, daß die Arbeitszeit der Teilzeitbeschäftigung drei Fünftel der für die Beschäftigung maßgeblichen gesetzlichen oder in einem Kollektivvertrag festgesetzten wöchentlichen Normalarbeitszeit nicht übersteigen darf.
-(10) Nimmt jeweils nur ein Elternteil im Anschluß an die Frist gemäß § 5 Abs. 1 des Mutterschutzgesetzes 1979 eine Teilzeitbeschäftigung gemäß § 15c des Mutterschutzgesetzes 1979 oder § 8 des Eltern-Karenzurlaubsgesetzes oder nach gleichartigen österreichischen Rechtsvorschriften auf, so gebührt diesem das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung, höchstens bis zur Vollendung des dritten Lebensjahres des Kindes. Das Karenzurlaubsgeld wird über diesen Zeitpunkt hinaus gewährt, wenn der zweite Elternteil mindestens drei Monate lang das Karenzurlaubsgeld in Anspruch nimmt oder genommen hat, für die Dauer dieses Bezuges, oder wenn der zweite Elternteil durch Aufenthalt in einer Heil- oder Pflegeanstalt, schwere Erkrankung oder Tod verhindert ist, das Kind zu betreuen, oder der zweite Elternteil auf Grund einer körperlichen, geistigen, psychischen oder Sinnesbehinderung außerstande ist, das Kind ohne fremde Hilfe zu betreuen; höchstens jedoch bis zur Vollendung des vierten Lebensjahres des Kindes.
-(11) Nehmen beide Elternteile nebeneinander eine Teilzeitbeschäftigung im Sinne des Abs. 10 auf, so gebührt beiden Elternteilen das Karenzurlaubsgeld für die Dauer der Teilzeitbeschäftigung, höchstens bis zur Vollendung des zweiten Lebensjahres des Kindes.
-(12) Bei Anwendung der Abs. 10 und 11 gelten die Bestimmungen der Abs. 1 bis 9 sinngemäß.
-
-## Art. 2 § 31b
-<!-- {"label":"Art. 2 § 31b","id":"NOR12111699","since":"1996-07-01"} -->
-
-**Teilzeitbeihilfe für unselbständig erwerbstätige Mütter**
-§ 31b. (1) Anspruch auf Teilzeitbeihilfe haben Mütter, die die Anwartschaft auf Karenzurlaubsgeld gemäß § 26 Abs. 1 Z 1 lit. a und Abs. 2 nicht erfüllen und auch keinen Anspruch auf Karenzurlaubsgeld gemäß § 26 Abs. 1 Z 2 lit. a bis c haben, wenn infolge der Entbindung auf Grund eines Dienst-(Ausbildungs-, Lehr-)verhältnisses ein Anspruch auf Wochengeld entstanden ist.
-(2) Die Teilzeitbeihilfe gebührt in der halben Höhe des Karenzurlaubsgeldes gemäß § 27.
-(3) Die Teilzeitbeihilfe ruht während des Aufenthaltes im Ausland nach Maßgabe des § 29 Abs. 2 und 3 und während des Bezuges von Karenzurlaubsgeld. Im übrigen gelten die §§ 24, 25, 26 Abs. 3 lit. c, 30, 31 und 32 sinngemäß. Bei der Beurteilung des Anspruches des Vaters auf Karenzurlaubsgeld gemäß § 26a steht die Teilzeitbeihilfe dem Anspruch auf Karenzurlaubsgeld für die Mutter gleich.
-
-## Art. 2 § 32
-<!-- {"label":"Art. 2 § 32","id":"NOR12110582","since":"1996-01-01"} -->
-
-§ 32. (1) Mit Wirkung ab 1. Jänner 1996 und mit Wirkung ab 1. Jänner der folgenden Jahre ist das Karenzurlaubsgeld gemäß § 27 mit dem Anpassungsfaktor des jeweiligen Kalenderjahres (§ 108f ASVG) zu vervielfachen.
-(2) Bei der Anwendung des Abs. 1 sind die vervielfachten Beträge auf volle zehn Groschen zu runden; hiebei sind Beträge unter fünf Groschen zu vernachlässigen und Beträge von fünf Groschen und mehr auf volle zehn Groschen zu ergänzen.
+(8) Rückforderungen von Karenzgeld oder Teilzeitbeihilfe gemäß § 39 des Karenzgeldgesetzes (KGG), BGBl. I Nr. 47/1997, können auf die zu erbringenden Leistungen aus der Arbeitslosenversicherung bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Anspruch auf die zu erbringenden Leistungen, auch wenn er gepfändet ist.
 
 ## Art. 2 § 32a
 <!-- {"label":"Art. 2 § 32a","id":"NOR12109069","since":"1994-07-01"} -->
@@ -773,21 +670,21 @@ In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemut
 (2) Beziehern bzw. Bezieherinnen von Karenzurlaubsgeld, die grob fahrlässig oder vorsätzlich unwahre Angaben gemacht oder maßgebliche Tatsachen verschwiegen und dadurch zu Unrecht Karenzurlaubsgeld bezogen haben, hat die regionale Geschäftsstelle nach Anhörung des Regionalbeirates unbeschadet der Bestimmungen des § 25 einen Zuschlag in der Höhe des zu Unrecht bezogenen Karenzurlaubsgeldes zur Zahlung vorzuschreiben. Im Falle außergewöhnlicher sozialer Härten kann die Höhe dieses Zuschlages gesenkt werden. §§ 25 Abs. 4 und 5 sowie 73 finden Anwendung.
 
 ## Art. 2 § 33
-<!-- {"label":"Art. 2 § 33","id":"NOR12111700","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 2 § 33","id":"NOR12113787","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Abschnitt 3**
 **Notstandshilfe**
 **Voraussetzungen des Anspruches**
-§ 33. (1) Arbeitslosen, die den Anspruch auf Arbeitslosengeld oder Karenzurlaubsgeld erschöpft haben, kann auf Antrag Notstandshilfe gewährt werden.
+§ 33. (1) Arbeitslosen, die den Anspruch auf Arbeitslosengeld oder Karenzgeld erschöpft haben, kann auf Antrag Notstandshilfe gewährt werden.
 (2) Voraussetzung für die Gewährung der Notstandshilfe ist, daß der Arbeitslose
 - a) die österreichische Staatsbürgerschaft besitzt,
 - b) arbeitsfähig und arbeitswillig ist und
 - c) sich in Notlage befindet.
 (3) Notlage liegt vor, wenn dem Arbeitslosen die Befriedigung der notwendigen Lebensbedürfnisse unmöglich ist.
-(4) Notstandshilfe kann nur gewährt werden, wenn sich der Arbeitslose innerhalb dreier Jahre nach Erschöpfung des Anspruches auf Arbeitslosengeld oder Karenzurlaubsgeld um die Notstandshilfe bewirbt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 2.
+(4) Notstandshilfe kann nur gewährt werden, wenn sich der Arbeitslose innerhalb dreier Jahre nach Erschöpfung des Anspruches auf Arbeitslosengeld oder Karenzgeld um die Notstandshilfe bewirbt. Die vorstehende Frist verlängert sich darüber hinaus um Zeiträume gemäß § 15 Abs. 2.
 
 ## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR12098200","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
+<!-- {"label":"Art. 2 § 34","id":"NOR12113788","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 § 34. (1) Wenn die Lage auf dem Arbeitsmarkt für bestimmte Gruppen von Arbeitslosen oder für bestimmte Gebiete andauernd günstig ist, kann der Bundesminister für soziale Verwaltung nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer für solche Gruppen von Arbeitslosen oder für solche Gebiete die Gewährung der Notstandshilfe ausschließen.
 (2) Der Bundesminister für soziale Verwaltung kann die Gewährung der Notstandshilfe an arbeitslose Angehörige eines anderen Staates zulassen, wenn dieser Staat eine der österreichischen Notstandshilfe gleichwertige Einrichtung besitzt, die auf österreichische Staatsbürger in gleicher Weise wie auf eigene Staatsangehörige angewendet wird.
@@ -800,7 +697,7 @@ In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemut
 - 6. Inhaber von Befreiungsscheinen und ihnen gleichgestellte Personen nach Maßgabe des Abs. 4;
 - 7. versetzte Personen, die im Besitz eines von einer österreichischen Behörde ausgestellten Personalausweises sind;
 - 8. Südtiroler- und Canaltaler-Umsiedler.
-(4) Nach Erschöpfung eines Anspruches auf Arbeitslosengeld oder Karenzurlaubsgeld sind zum Bezug der Notstandshilfe für die Anspruchsdauer von 52 Wochen oder Sondernotstandshilfe für die Anspruchsdauer gemäß § 39 Abs. 1 zugelassen:
+(4) Nach Erschöpfung eines Anspruches auf Arbeitslosengeld oder Karenzgeld sind zum Bezug der Notstandshilfe für die Anspruchsdauer von 52 Wochen oder Sondernotstandshilfe für die Anspruchsdauer gemäß § 39 Abs. 1 zugelassen:
 - 1. Personen, für die im Zeitpunkt der Geltendmachung der Notstandshilfe ein gültiger Befreiungsschein gemäß dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975, in der jeweils geltenden Fassung ausgestellt ist;
 - 2. Personen, die nicht die österreichische Staatsbürgerschaft besitzen, jedoch im Zeitpunkt der Geltendmachung der Notstandshilfe die Voraussetzungen für einen Befreiungsschein erfüllen und für die nur deshalb kein Befreiungsschein ausgestellt wurde, weil ihre Beschäftigung nicht dem Ausländerbeschäftigungsgesetz unterliegt.
 
@@ -812,7 +709,7 @@ In allen Fällen ist weiters Voraussetzung, daß die Mutter (Adoptiv-, Pflegemut
 (2) Wurde die Notstandshilfe im Jahre 1992 für die Dauer von 39 Wochen zuerkannt und liegt das Höchstausmaß im Jahre 1993, so verlängert sich die Dauer ohne Antrag auf 52 Wochen.
 
 ## Art. 2 § 36
-<!-- {"label":"Art. 2 § 36","id":"NOR12112129","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"Art. 2 § 36","id":"NOR12113869","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 § 36. (1) Der Bundesminister für soziale Verwaltung erläßt nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer Richtlinien über das Ausmaß der Notstandshilfe. In diesen Richtlinien kann das Ausmaß insbesondere nach Familienstand, Sorgepflichten, Alter des Arbeitslosen und Dauer der Arbeitslosigkeit abgestuft werden. Die Notstandshilfe darf jedoch mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden und unbeschadet der Bestimmungen des Abs. 2 nicht unter 75 v. H. des Arbeitslosengeldes sinken. Wurde die Notstandshilfe vor mehr als zwei Jahren zuerkannt und schließt diese an einen Bezug des Arbeitslosengeldes gemäß § 18 Abs. 2 lit. b an, so ist diese mit Wirkung vom 1. Jänner eines jeden darauffolgenden Jahres mit dem Anpassungsfaktor des betreffenden Kalenderjahres (§ 108f ASVG) zu vervielfachen. Die erste Vervielfachung ist mit Wirkung vom 1. Jänner 1979 vorzunehmen. Die Bestimmung, wonach die Notstandshilfe mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden darf sowie § 21 Abs. 5 finden auf diese Fälle keine Anwendung.
 (2) In den nach Abs. 1 zu erlassenden Richtlinien sind auch die näheren Voraussetzungen im Sinne des § 33 Abs. 4 festzulegen, unter denen Notlage als gegeben anzusehen ist. Bei der Beurteilung der Notlage sind die gesamten wirtschaftlichen Verhältnisse des (der) Arbeitslosen selbst sowie des mit dem Arbeitslosen (der Arbeitslosen) im gemeinsamen Haushalt lebenden Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) zu berücksichtigen. Durch eine vorübergehende Abwesenheit (Kur-, Krankenhausaufenthalt, Arbeitsverrichtung an einem anderen Ort u. a.) wird der gemeinsame Haushalt nicht aufgelöst. Weiters sind unter Beachtung der vorstehenden Grundsätze Bestimmungen darüber zu treffen, inwieweit für den Fall, daß das der Beurteilung zugrundeliegende Einkommen nicht ausreicht, um die Befriedigung der notwendigen Lebensbedürfnisse des Arbeitslosen sicherzustellen, Notstandshilfe unter Anrechnung des Einkommens mit einem Teilbetrag gewährt werden kann. Bei der Anrechnung von Notstandshilfe auf Notstandshilfe ist sicherzustellen, daß die Anrechnung nicht wechselseitig erfolgt.
@@ -827,13 +724,13 @@ B. Berücksichtigung des Einkommens des Ehepartners (des Lebensgefährten bzw. d
 (4) Wird Einkommen auf die Notstandshilfe angerechnet, so ist der Betrag der freibleibenden Notstandshilfe auf volle Schillingbeträge zu runden; hiebei sind Beträge unter 50 Groschen zu vernachlässigen und Beträge von 50 Groschen und mehr auf einen Schilling zu ergänzen.
 (5) Eine Erhöhung der im Abs. 3 lit. B lit. a angeführten Freibeträge in berücksichtigungswürdigen Fällen, wie zB Krankheit, Schwangerschaft, Niederkunft, Todesfall, Hausstandsgründung und dgl. kann nach Anhörung des Regionalbeirates im Rahmen der vom Arbeitsmarktservice festgelegten Richtlinien erfolgen. Trifft der Regionalbeirat keine einhellige Feststellung, so ist das Landesdirektorium anzuhören.
 (6) Abweichend von Abs. 1 ist bei der Festsetzung des Betrages der Notstandshilfe für Zuerkennungen auf Notstandshilfe bzw. Verlängerungen der Notstandshilfe ab 1. Mai 1996 wie folgt vorzugehen:
-Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 20 Wochen (§ 18 Abs. 1 erster Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Ausgleichszulagenrichtsatz (§ 293 Abs. 1 lit. a lit. bb ASVG) festgelegt werden; wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 30 Wochen (§ 18 Abs. 1 zweiter Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Existenzminimum gemäß § 291a Abs. 3 der Exekutionsordnung, RGBl. Nr. 79/1896, festgelegt werden. Bei Anschluß von Notstandshilfe an Karenzurlaubsgeld oder Arbeitslosengeld gemäß § 18 Abs. 8 ist jenes Ausmaß des Arbeitslosengeldes maßgeblich, das gebührt hätte, wenn anstelle des Karenzurlaubsgeldes Arbeitslosengeld oder anstelle des Arbeitslosengeldes gemäß § 18 Abs. 8 Arbeitslosengeld gemäß § 18 Abs. 1 beantragt worden wäre. Bei erstmaligen Anträgen auf Notstandshilfe im Anschluß an den Bezug von Arbeitslosengeld bzw. Karenzurlaubsgeld ist diese Bestimmung erst ab dem ersten Tag des Monats, der auf den Zeitraum von sechs Monaten nach dem Anfallstag folgt, anzuwenden. Der Beurteilung der Bezugsdauer des zugrundeliegenden Arbeitslosengeldes ist § 18 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. Nr. 364/1989 zugrunde zu legen.
+Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 20 Wochen (§ 18 Abs. 1 erster Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Ausgleichszulagenrichtsatz (§ 293 Abs. 1 lit. a lit. bb ASVG) festgelegt werden; wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 30 Wochen (§ 18 Abs. 1 zweiter Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Existenzminimum gemäß § 291a Abs. 3 der Exekutionsordnung, RGBl. Nr. 79/1896, festgelegt werden. Bei Anschluß von Notstandshilfe an Karenzgeld oder Arbeitslosengeld gemäß § 18 Abs. 8 ist jenes Ausmaß des Arbeitslosengeldes maßgeblich, das gebührt hätte, wenn anstelle des Karenzgeldes Arbeitslosengeld oder anstelle des Arbeitslosengeldes gemäß § 18 Abs. 8 Arbeitslosengeld gemäß § 18 Abs. 1 beantragt worden wäre. Bei erstmaligen Anträgen auf Notstandshilfe im Anschluß an den Bezug von Arbeitslosengeld bzw. Karenzgeld ist diese Bestimmung erst ab dem ersten Tag des Monats, der auf den Zeitraum von sechs Monaten nach dem Anfallstag folgt, anzuwenden. Der Beurteilung der Bezugsdauer des zugrundeliegenden Arbeitslosengeldes ist § 18 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. Nr. 364/1989 zugrunde zu legen.
 
 ## Art. 2 § 36a
-<!-- {"label":"Art. 2 § 36a","id":"NOR12112159","since":"1996-08-01","amended_by":"BGBl. Nr. 417/1996"} -->
+<!-- {"label":"Art. 2 § 36a","id":"NOR12113794","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 **Einkommen**
-§ 36a. (1) Bei der Feststellung des Einkommens für die Beurteilung des Vorliegens von Arbeitslosigkeit (§ 12 Abs. 3 lit. g, 12 Abs. 6 lit. a bis e), des Anspruchs auf Familienzuschlag (§ 20 Abs. 2 und 5), des Anspruches auf Karenzurlaubsgeld (§ 26 Abs. 4) sowie für die Anrechnung auf die Notstandshilfe ist nach den folgenden Absätzen vorzugehen.
+§ 36a. (1) Bei der Feststellung des Einkommens für die Beurteilung des Vorliegens von Arbeitslosigkeit (§ 12 Abs. 3 lit. g und Abs. 6 lit. a bis e), des Anspruchs auf Familienzuschlag (§ 20 Abs. 2 und 5), und für die Anrechnung auf die Notstandshilfe ist nach den folgenden Absätzen vorzugehen.
 (2) Einkommen im Sinne dieses Bundesgesetzes ist das Einkommen gemäß § 2 Abs. 2 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in der jeweils geltenden Fassung, zuzüglich den Hinzurechnungen gemäß Abs. 3 und dem Pauschalierungsausgleich gemäß Abs. 4. Einkommensteile, die mit dem festen Satz des § 67 des Einkommensteuergesetzes 1988 zu versteuern sind, bleiben außer Betracht. Die Winterfeiertagsvergütung gemäß § 13j Bauarbeiter-Urlaubs- und Abfertigungsgesetz, BGBl. Nr. 414/1972, in der jeweils geltenden Fassung, bleibt außer Betracht.
 (3) Dem Einkommen nach § 2 Abs. 2 EStG 1988 sind die folgenden Beträge hinzuzurechnen:
 - 1. Steuerfreie Bezüge gemäß § 3 Abs. 1 Z 3 lit. b bis e, Z 4 lit. a, lit. c zur Hälfte und lit. e, Z 5 lit. a bis d, Z 8 bis 12, Z 15 lit. a, Z 15 lit. b, Z 22 bis 24 und § 112 Z 1 EStG 1988;
@@ -858,15 +755,15 @@ Umsatz
 (2) Liegt kein rechtskräftiger Umsatzsteuerbescheid vor, weil die selbständige Erwerbstätigkeit nicht umsatzsteuerpflichtig ist oder die Tätigkeit erst in dem Jahr, in dem eine Leistung nach diesem Bundesgesetz beantragt wird oder im Jahr davor begonnen wurde, so ist der Umsatz der jeweils letzten drei Monate auf Grund einer Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen. Ist für das letzte Kalenderjahr noch kein Bescheid ergangen, so ist der zuletzt ergangene heranzuziehen.
 
 ## Art. 2 § 36c
-<!-- {"label":"Art. 2 § 36c","id":"NOR12110586","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 2 § 36c","id":"NOR12113795","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
-Mitwirkungspflicht
+**Mitwirkungspflicht**
 § 36c. (1) Personen, deren Einkommen oder Umsatz zur Feststellung des Anspruches auf Leistungen nach diesem Bundesgesetz heranzuziehen ist, haben die erforderlichen Erklärungen und Nachweise auf Verlangen der regionalen Geschäftsstelle abzugeben bzw. vorzulegen.
 (2) Arbeitgeber, bezugsliquidierende und sonstige Stellen, die Beträge im Sinne des § 36a Abs. 2 und 3 anweisen, haben alle Angaben, die zur Feststellung des Einkommens notwendig sind, binnen vier Wochen ab Aufforderung durch die regionale Geschäftsstelle mitzuteilen.
 (3) Die gemäß Abs. 1 und 2 bescheidmäßig festgestellten Verpflichtungen können von den Vollstreckungsbehörden nach dem Verwaltungsvollstreckungsgesetz 1991 (VVG), BGBl. Nr. 53, erzwungen werden.
 (4) Die Abgabenbehörden haben für Personen, deren Einkommen bzw. Umsatz zur Feststellung des Anspruches auf Leistungen nach diesem Bundesgesetz heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten über Anfrage den regionalen Geschäftsstellen bekanntzugeben, wenn die obgenannten Personen ihrer Mitwirkungspflicht im Verfahren nicht oder nicht ausreichend nachgekommen sind oder begründete Zweifel an der Richtigkeit der Angaben bestehen. Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt sinngemäß.
 (5) Personen, deren Einkommen oder Umsatz aus selbständiger Erwerbstätigkeit für die Beurteilung des Anspruches auf eine Leistung nach diesem Bundesgesetz herangezogen wurde, sind verpflichtet, den Einkommen- bzw. den Umsatzsteuerbescheid für das Kalenderjahr, in dem die Leistung bezogen wurde, binnen zwei Wochen nach dessen Erlassung der zuständigen regionalen Geschäftsstelle vorzulegen.
-(6) Wenn der Leistungsbezieher oder dessen Angehöriger (Lebensgefährte) keine Nachweise nach § 36a Abs. 5 und § 36b Abs. 2 vorlegt bzw. keine Erklärung nach § 36a Abs. 6 und § 36b Abs. 2 abgibt, so ist für den Leistungsbezieher kein geringfügiges Einkommen anzunehmen bzw. kein Anspruch des Leistungsbeziehers auf Familienzuschlag, auf Karenzurlaubsgeld und auf Notstandshilfe gegeben.
+(6) Wenn der Leistungsbezieher oder dessen Angehöriger (Lebensgefährte) keine Nachweise nach § 36a Abs. 5 und § 36b Abs. 2 vorlegt bzw. keine Erklärung nach § 36a Abs. 6 und § 36b Abs. 2 abgibt, so ist für den Leistungsbezieher kein geringfügiges Einkommen anzunehmen bzw. kein Anspruch des Leistungsbeziehers auf Familienzuschlag und auf Notstandshilfe gegeben.
 
 ## Art. 2 § 37
 <!-- {"label":"Art. 2 § 37","id":"NOR12111704","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -881,19 +778,19 @@ Fortbezug der Notstandshilfe
 § 38. Soweit in diesem Abschnitt nichts anderes bestimmt ist, sind auf die Notstandshilfe die Bestimmungen des Abschnittes 1 sinngemäß anzuwenden.
 
 ## Art. 2 § 39
-<!-- {"label":"Art. 2 § 39","id":"NOR12111705","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 2 § 39","id":"NOR12113796","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 Abschnitt 4
 Sondernotstandshilfe für Mütter oder Väter
-§ 39. (1) Mütter oder Väter haben Anspruch auf Sondernotstandshilfe für die Dauer von 52 Wochen, maximal bis zur Vollendung des dritten Lebensjahres des Kindes, wenn
-- 1. der Anspruch auf Karenzurlaubsgeld erschöpft ist,
-- 2. sie wegen Betreuung ihres Kindes, dessen Geburt Anlaß für die Gewährung des Karenzurlaubsgeldes war, keine Beschäftigung annehmen können, weil für dieses Kind keine Unterbringungsmöglichkeit besteht, und
-- 3. mit Ausnahme der Arbeitswilligkeit und der Voraussetzung gemäß § 7 Abs. 3 Z 1 die übrigen Voraussetzungen für die Gewährung der Notstandshilfe erfüllt sind.
-Der Anspruch auf Karenzurlaubsgeld ist erschöpft, wenn das Höchstausmaß erreicht ist oder infolge Verzichtes (§ 26a Abs. 1) kein Karenzurlaubsgeld mehr bezogen werden kann und der Vater des Kindes nicht im Bezug des vollen Karenzurlaubsgeldes gemäß § 27 steht.
-(2) Der Vater kann nur für jene Zeiträume Sondernotstandshilfe beziehen, für die die Mutter nicht ihren Anspruch geltend macht. Hinsichtlich eines Wechsels in der Anspruchsberechtigung beim Bezug der Sondernotstandshilfe gilt § 26a Abs. 2.
-(3) Im übrigen sind die Bestimmungen über die Notstandshilfe, soweit im folgenden nicht anders bestimmt ist, anzuwenden. Hinsichtlich des Ruhens der Sondernotstandshilfe gilt § 29 sinngemäß.
-(4) Arbeitslosigkeit ist auch während der Zeit eines Urlaubes gegen Entfall der Bezüge anzunehmen.
-(5) Dem Antrag auf Gewährung der Sondernotstandshilfe ist eine Bescheinigung der Hauptwohnsitzgemeinde über das Vorhandensein bzw. Nichtvorhandensein einer geeigneten Unterbringungsmöglichkeit für das Kind beizulegen. Die Hauptwohnsitzgemeinde ist im Hinblick auf den gemäß § 2 Abs. 2 des Finanzausgleichsgesetzes 1993, BGBl. Nr. 30/1993, idF des Bundesgesetzes BGBl. Nr. 853/1995, zu leistenden Kostenersatz an das Arbeitsmarktservice verpflichtet, eine solche Bescheinigung auszustellen. Sie ist dabei an die Sondernotstandshilfeverordnung, BGBl. Nr. 361/1995, in der jeweils geltenden Fassung, gebunden.
+§ 39. (1) Mütter oder Väter haben Anspruch auf Sondernotstandshilfe für die Dauer von 52 Wochen, längstens jedoch bis zur Vollendung des dritten Lebensjahres des Kindes, wenn
+- 1. der Anspruch auf Karenzgeld nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, erschöpft ist;
+- 2. sie wegen Betreuung ihres Kindes, dessen Geburt Anlaß für die Gewährung des Karenzgeldes war, keine Beschäftigung annehmen können, weil für dieses Kind keine Unterbringungsmöglichkeit besteht, und
+- 3. mit Ausnahme der Arbeitswilligkeit und der Arbeitsbereitschaft gemäß § 7 Abs. 3 Z 1 die übrigen Voraussetzungen für die Gewährung der Notstandshilfe erfüllt sind.
+(2) Der Anspruch auf Karenzgeld ist erschöpft, wenn das Höchstausmaß erreicht ist oder infolge Verzichtes kein Karenzgeld mehr bezogen werden kann und der andere Elternteil des Kindes nicht im Bezug des vollen Karenzgeldes steht.
+(3) Der Vater kann nur für jene Zeiträume Sondernotstandshilfe beziehen, für die die Mutter nicht ihren Anspruch geltend macht. Ein Wechsel in der Anspruchsberechtigung kann nur einmal erfolgen, nachdem ein Elternteil mindestens drei Monate lang Sondernotstandshilfe bezogen hat, es sei denn, daß der im Bezug stehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert ist, das Kind zu betreuen.
+(4) Im übrigen sind die Bestimmungen über die Notstandshilfe, soweit im folgenden nicht anderes bestimmt ist, anzuwenden. § 16 Abs. 1 lit. a, b, c, e, f und j (Ruhen des Arbeitslosengeldes) ist mit der Maßgabe anzuwenden, daß der Anspruch auf Sondernotstandshilfe während des Aufenthaltes im Ausland ruht, soweit der Auslandsaufenthalt drei Monate während eines Sondernotstandshilfeanspruches überschreitet. Die regionale Geschäftsstelle kann auf Antrag das Ruhen der Sondernotstandshilfe wegen Auslandsaufenthaltes nach Anhörung des zuständigen Regionalbeirates aus berücksichtigungswürdigen Gründen nachsehen.
+(5) Arbeitslosigkeit ist auch während der Zeit eines Urlaubes gegen Entfall der Bezüge anzunehmen.
+(6) Dem Antrag auf Gewährung der Sondernotstandshilfe ist eine Bescheinigung der Hauptwohnsitzgemeinde über das Vorhandensein bzw. Nichtvorhandensein einer geeigneten Unterbringungsmöglichkeit für das Kind beizulegen. Die Hauptwohnsitzgemeinde ist im Hinblick auf den gemäß § 2 Abs. 2 des Finanzausgleichsgesetzes 1993, BGBl. Nr. 30, in der Fassung des Bundesgesetzes BGBl. Nr. 853/1995, zu leistenden Kostenersatz an das Arbeitsmarktservice verpflichtet, eine solche Bescheinigung auszustellen. Sie ist dabei an die Sondernotstandshilfeverordnung, BGBl. Nr. 361/1995, in der jeweils geltenden Fassung gebunden.
 
 ## Art. 2 § 40
 <!-- {"label":"Art. 2 § 40","id":"NOR12107782","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
@@ -910,13 +807,12 @@ Krankenversicherung der Leistungsbezieher
 § 40a. Während einer Bezugsdauer gemäß § 18 Abs. 5 infolge Teilnahme an einer vom Arbeitsmarktservice anerkannten Maßnahme oder gemäß § 18 Abs. 8 infolge Teilnahme an einer Ausbildung im Rahmen der Arbeitsmarktförderung gelten die Bezieher von Arbeitslosengeld als Teilnehmer von Ausbildungslehrgängen im Sinne des § 8 Abs. 1 Z 3 lit. c des Allgemeinen Sozialversicherungsgesetzes. Gleiches gilt für Bezieher von Arbeitslosengeld (Notstandshilfe) während der Teilnahme an Maßnahmen gemäß § 12 Abs. 5. Abweichend von § 74 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes gilt als Beitragsgrundlage das bezogene Arbeitslosengeld (Notstandshilfe). Abweichend von § 74 Abs. 3 Z 2 des Allgemeinen Sozialversicherungsgesetzes werden die Beiträge aus den Mitteln der Arbeitslosenversicherung bestritten. Im übrigen gilt § 42 Abs. 4 sinngemäß.
 
 ## Art. 2 § 41
-<!-- {"label":"Art. 2 § 41","id":"NOR12109092","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 2 § 41","id":"NOR12113797","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 § 41. (1) Das Krankengeld gebührt in der Höhe des letzten Leistungsbezuges nach diesem Bundesgesetz. Als Wochengeld gebührt ein Betrag in der Höhe des um 80 v. H. erhöhten Leistungsbezuges nach diesem Bundesgesetz. Die §§ 126 Abs. 1 und 139 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes gelten sinngemäß.
 (2) Wenn Ansprüche auf Leistungen der Krankenversicherung davon abhängen, ob der Leistungsbezieher seinen Angehörigen aus seinem Entgelt Unterhalt geleistet hat, gelten die Leistungen nach diesem Bundesgesetz als Entgelt.
 (3) Leistungsbeziehern, die während des Bezuges von Leistungen nach diesem Bundesgesetz erkranken oder sich in Anstaltspflege befinden, gebührt, wenn sie in den ersten drei Tagen auf Grund der für die Krankenversicherung maßgebenden Bestimmungen kein Krankengeld erhalten, die bisher bezogene Leistung für diese Zeit.
-(4) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen wird den Trägern der Krankenversicherung 50 vH des ab 1. Jänner 1981 zur Zahlung anfallenden Aufwandes für das Wochengeld ersetzt.
-(5) Leistungen der Krankenversicherung werden direkt getragen, wenn
+(4) Leistungen der Krankenversicherung werden direkt getragen, wenn
 - 1. einem Antragsteller auf Leistungen nach diesem Bundesgesetz von der regionalen Geschäftsstelle nach der Abgabe des Antrages zur Bearbeitung ein Krankenschein ausgestellt wurde,
 - 2. der Antragsteller Leistungen der Krankenversicherung in Anspruch genommen hat,
 - 3. der Antrag aber abgelehnt wird,
@@ -958,15 +854,17 @@ Die Entscheidung darüber trifft die zuständige Landesgeschäftsstelle. Antrags
 (4) Dieses Bundesgesetz tritt, soweit nicht anderes bestimmt ist, mit 1. Jänner 1992 in Kraft.
 
 ## Art. 3 § 44
-<!-- {"label":"Art. 3 § 44","id":"NOR12111708","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Art. 3 § 44","id":"NOR12113798","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
 ARTIKEL III
 Verfahren
 Zuständigkeit
-§ 44. (1) Es richtet sich die Zuständigkeit
-- 1. der regionalen Geschäftsstellen des Arbeitsmarktservice (in den übrigen Bestimmungen „regionale Geschäftsstellen'' genannt) und der Landesgeschäftsstellen des Arbeitsmarktservice (in den übrigen Bestimmungen „Landesgeschäftsstellen'' genannt) in Angelegenheiten des Arbeitslosengeldes und der Notstandshilfe, soweit Rechte und Pflichten des Arbeitgebers betroffen sind, nach dem Sitz des Betriebes, soweit Rechte und Pflichten des Arbeitnehmers betroffen sind, nach dessen Wohnsitz, mangels eines solchen nach dessen gewöhnlichem Aufenthaltsort, in Angelegenheiten der Sondernotstandshilfe nach dem Hauptwohnsitz (§ 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung des Hauptwohnsitzgesetzes, BGBl. Nr. 505/1994);
-- 2. (Anm.: Zum Inkrafttreten vgl. § 79 Abs. 11 idF BGBl. Nr. 314/1994. Eine diesbezügliche Verordnung wurde nicht erlassen.)
-(2) Ist auf Grund internationaler Verträge bei einem Wohnsitz im Ausland der Bezug von Arbeitslosengeld oder Notstandshilfe im Inland zulässig, so ist die regionale Geschäftsstelle zuständig, in deren Bezirk der Arbeitslose zuletzt beschäftigt war. Dies gilt auch für die Geltendmachung des Anspruches (§ 46), die Einhaltung der Kontrollmeldungen (§ 49) und die Erfüllung der Meldepflicht (§ 50). Das gleiche gilt sinngemäß für den Bezug eines Pensionsvorschusses gemäß § 23. Für die Krankenversicherung des Leistungsbeziehers (§ 40 Abs. 1) ist die Gebietskrankenkasse nach dem Sitz der regionalen Geschäftsstelle zuständig.
+§ 44. (1) Die Zuständigkeit der regionalen Geschäftsstellen des Arbeitsmarktservice (in den übrigen Bestimmungen „regionale Geschäftsstellen'' genannt) und der Landesgeschäftsstellen des Arbeitsmarktservice (in den übrigen Bestimmungen „Landesgeschäftsstellen'' genannt) richtet sich
+- 1. soweit Rechte und Pflichten des Arbeitgebers betroffen sind, nach dem Sitz des Betriebes;
+- 2. soweit Rechte und Pflichten des Arbeitnehmers betroffen sind,
+  - a) in Angelegenheiten der Sondernotstandshilfe nach dem Hauptwohnsitz (§ 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung des Hauptwohnsitzgesetzes, BGBl. Nr. 505/1994) und
+  - b) in den übrigen Angelegenheiten nach dessen Wohnsitz, mangels eines solchen nach dessen gewöhnlichem Aufenthaltsort.
+(2) Ist auf Grund internationaler Verträge bei einem Wohnsitz im Ausland der Bezug von Arbeitslosengeld oder Notstandshilfe im Inland zulässig, so ist die regionale Geschäftsstelle zuständig, in deren Bezirk der Arbeitslose zuletzt beschäftigt war. Dies gilt auch für die Geltendmachung des Anspruches (§ 46), die Einhaltung der Kontrollmeldungen (§ 49) und die Erfüllung der Meldepflicht (§ 50). Das gleiche gilt für den Bezug eines Pensionsvorschusses gemäß § 23. Für die Krankenversicherung des Leistungsbeziehers (§ 40 Abs. 1) ist die nach dem Sitz der regionalen Geschäftsstelle örtlich zuständige Gebietskrankenkasse zuständig.
 
 ## Art. 3 § 45
 <!-- {"label":"Art. 3 § 45","id":"NOR12109084","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -987,9 +885,9 @@ Zuständigkeit
 (5) Wird der Bezug von Arbeitslosengeld unterbrochen oder ruht der Anspruch (§ 16), wobei der regionalen Geschäftsstelle das Ende des Unterbrechungs- bzw. Ruhenszeitraumes im vorhinein nicht bekannt ist, so ist der Anspruch auf das Arbeitslosengeld bzw. auf den Fortbezug neuerlich persönlich geltend zu machen. Wenn der Unterbrechungs- bzw. Ruhenszeitraum 62 Tage nicht übersteigt, so genügt für die Geltendmachung die persönliche Wiedermeldung bei der regionalen Geschäftsstelle. Ist aber der regionalen Geschäftsstelle das Ende des Unterbrechungs- bzw. Ruhenszeitraumes im vorhinein bekannt und überschreitet die Unterbrechung bzw. das Ruhen den Zeitraum von 62 Tagen nicht, so ist von der regionalen Geschäftsstelle ohne gesonderte Geltendmachung und ohne persönliche Wiedermeldung über den Anspruch zu entscheiden. Der Arbeitslose ist in diesem Fall im Sinne des § 50 Abs. 1 verpflichtet, den Eintritt in ein Arbeitsverhältnis oder sonstige maßgebende Änderungen, die im Unterbrechungs- bzw. Ruhenszeitraum eintreten, der regionalen Geschäftsstelle zu melden. In allen übrigen Fällen ist der Anspruch neuerlich persönlich geltend zu machen.
 
 ## Art. 3 § 47
-<!-- {"label":"Art. 3 § 47","id":"NOR12109072","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 3 § 47","id":"NOR12113799","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
-§ 47. (1) Wird der Anspruch auf Arbeitslosengeld, Karenzurlaubsgeld bzw. Notstandshilfe anerkannt, so ist dem Leistungsbezieher eine Mitteilung auszustellen, aus der insbesondere Beginn, Ende und Höhe des Leistungsanspruches hervorgehen. Wird der Anspruch nicht anerkannt, so ist darüber dem Antragsteller ein schriftlicher Bescheid auszufolgen. Ausfertigungen, die im Wege der automationsunterstützten Datenverarbeitung erstellt wurden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
+§ 47. (1) Wird der Anspruch auf Arbeitslosengeld bzw. Notstandshilfe anerkannt, so ist dem Leistungsbezieher eine Mitteilung auszustellen, aus der insbesondere Beginn, Ende und Höhe des Leistungsanspruches hervorgehen. Wird der Anspruch nicht anerkannt, so ist darüber dem Antragsteller ein Bescheid auszufolgen. Ausfertigungen, die im Wege der automationsunterstützten Datenverarbeitung erstellt wurden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
 (2) Personen, die Kontrollmeldungen einzuhalten haben, ist von der regionalen Geschäftsstelle eine Meldekarte auszustellen, in der insbesondere die Zahl, die Zeit und der Ort der einzuhaltenden Kontrollmeldungen anzugeben sowie die eingehaltenen Kontrollmeldungen zu bestätigen sind.
 
 ## Art. 3 § 48
@@ -1013,7 +911,7 @@ Anzeigen
 (2) Die regionale Geschäftsstelle ist berechtigt, das Vorliegen der Anspruchsvoraussetzungen durch zweckdienliche Erhebungen zu überprüfen.
 
 ## Art. 3 § 51
-<!-- {"label":"Art. 3 § 51","id":"NOR12111331","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"Art. 3 § 51","id":"NOR12112607","since":"1997-07-01","amended_by":"BGBl. I Nr. 78/1997"} -->
 
 **Auszahlung der Leistungen**
 § 51. (1) Die Mitwirkung bei der Berechnung und die Zahlbarstellung der Leistungen nach diesem Bundesgesetz (§ 6 Abs. 1) obliegen nach Maßgabe des § 2 Abs. 1 bis 4 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, der Bundesrechenzentrum GmbH. Generelle Änderungen in der Höhe dieser Leistungen sind auf Mitteilung des Arbeitsmarktservice von der Bundesrechenzentrum GmbH vorzunehmen, sofern sie automationsunterstützt durchführbar sind.
@@ -1035,9 +933,9 @@ Anzeigen
 (3) Ist der Bezugsberechtigte trunksüchtig oder rauschgiftsüchtig, so kann die Leistung verläßlichen Familienangehörigen oder der Aufenthaltsgemeinde zur Verwendung für den Bezugsberechtigten ausgezahlt werden.
 
 ## Art. 3 § 54
-<!-- {"label":"Art. 3 § 54","id":"NOR12098222","since":"1983-02-10","amended_by":"BGBl. Nr. 61/1983"} -->
+<!-- {"label":"Art. 3 § 54","id":"NOR12113801","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
-§ 54. Die näheren Bestimmungen über die Auszahlung der Leistungen nach diesem Bundesgesetz werden durch Verordnung des Bundesministers für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen erlassen.
+§ 54. Die näheren Bestimmungen über die Auszahlung der Leistungen nach diesem Bundesgesetz werden durch Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen erlassen.
 
 ## Art. 3 § 55
 <!-- {"label":"Art. 3 § 55","id":"NOR12109085","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -1068,16 +966,10 @@ Anzeigen
 § 57. Bescheide der regionalen Geschäftsstellen und der Landesgeschäftsstellen, die zu diesem Bundesgesetz oder zu einer auf Grund dieses Bundesgesetzes erlassenen Verordnung im Widerspruch stehen oder mit denen ein dem Sinne dieses Bundesgesetzes widersprechender Ermessensakt gesetzt wurde, leiden an einem mit Nichtigkeit bedrohten Fehler (§ 68 Abs. 4 lit. d des AVG 1950).
 
 ## Art. 3 § 58
-<!-- {"label":"Art. 3 § 58","id":"NOR12098226","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
+<!-- {"label":"Art. 3 § 58","id":"NOR12113802","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
-**Verfahren in Angelegenheiten des Karenzurlaubsgeldes, der Teilzeitbeihilfe für unselbständig erwerbstätige Mütter, der Notstandshilfe und der Sondernotstandshilfe**
-§ 58. Auf das Verfahren in Angelegenheiten des Karenzurlaubsgeldes und der Teilzeitbeihilfe für unselbständig erwerbstätige Mütter ist dieser Artikel mit Ausnahme der §§ 48 und 49 sinngemäß anzuwenden. Der Antrag auf Karenzurlaubsgeld oder Teilzeitbeihilfe für unselbständig erwerbstätige Mütter (§ 46) kann auch durch einen Vertreter eingebracht werden.
-
-## Art. 3 § 59
-<!-- {"label":"Art. 3 § 59","id":"NOR12098227","since":"1977-12-22"} -->
-
-§ 59. Auf das Verfahren in Angelegenheiten der Notstandshilfe und der Sondernotstandshilfe ist dieser Artikel sinngemäß anzuwenden.
-(BGBl. Nr. 289/1976, Art. I Z. 24 lit. c)
+**Verfahren in Angelegenheiten der Notstandshilfe**
+§ 58. Auf das Verfahren in Angelegenheiten der Notstandshilfe ist dieser Artikel mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
 
 ## Art. 5 § 66
 <!-- {"label":"Art. 5 § 66","id":"NOR12098234","since":"1977-12-22"} -->
