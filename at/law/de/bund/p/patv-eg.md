@@ -106,6 +106,13 @@ Ergänzende Recherche des Österreichischen Patentamtes
 **Übertragung europäischer Patentanmeldungen zur Bearbeitung an das Österreichische Patentamt**
 § 14. (Verfassungsbestimmung) In Verträgen betreffend die Bearbeitung europäischer Patentanmeldungen durch das Österreichische Patentamt, die gemäß Abschnitt IV Nr. 1 und 2 des Zentralisierungsprotokolles zwischen dem Präsidenten des Europäischen Patentamtes und dem Bundesminister für Handel, Gewerbe und Industrie abgeschlossen werden, können insbesondere die Art, der Ursprung und die Anzahl der europäischen Patentanmeldungen, die bearbeitet werden sollen, der Zeitraum der Übertragung, das Verfahren zur Feststellung der dem Österreichischen Patentamt für die Bearbeitung der europäischen Patentanmeldungen zu ersetzenden Kosten und die Verpflichtung des Österreichischen Patentamtes festgelegt werden, die Richtlinien des Europäischen Patentamtes für europäische Recherchen und Prüfungen zu beachten.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR12031417","since":"1984-08-01","amended_by":"BGBl. Nr. 234/1984"} -->
+
+Rechtshilfeersuchen
+§ 14a. (1) Das Österreichische Patentamt hat die Rechtshilfeersuchen des Europäischen Patentamtes (Art. 131 Abs. 2 EPÜ) entgegenzunehmen. Die Rechtshilfeersuchen sind von dem nach der Geschäftsverteilung zuständigen Mitglied der Rechtsabteilung unter Beiziehung des für das betreffende technische Gebiet zuständigen fachtechnischen Mitgliedes zu erledigen.
+(2) Das Gebührenanspruchsgesetz 1975, BGBl. Nr. 136, in der jeweils geltenden Fassung ist anzuwenden.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12031418","since":"1979-02-15"} -->
 
@@ -113,6 +120,23 @@ Anmeldungen auf Grund des PCT
 Anmeldeamt
 § 15. (1) Für Anmelder, die österreichische Staatsbürger sind oder ihren Wohnsitz (Sitz) in der Republik Österreich haben, ist das Österreichische Patentamt Anmeldeamt im Sinne des Art. 10 PCT. Die Anmeldungen sind in deutscher Sprache einzureichen. Prioritäten können auch auf Grund von Anmeldungen nach dem PatG beansprucht werden.
 (2) Für jede Anmeldung gemäß Abs. 1 ist spätestens am Tag ihrer Einreichung eine Übermittlungsgebühr in der Höhe der Anmeldegebühr (§ 166 Abs. 1 PatG) zu zahlen. § 168 Abs. 3 und 4 PatG ist sinngemäß anzuwenden.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12031419","since":"1984-08-01","amended_by":"BGBl. Nr. 234/1984"} -->
+
+Bestimmungsamt
+§ 16. (1) Das Österreichische Patentamt ist für internationale Anmeldungen Bestimmungsamt, es sei denn, der Anmelder hat die Erteilung eines europäischen Patentes beantragt.
+(2) Ist das Österreichische Patentamt Bestimmungsamt, so hat der Anmelder innerhalb der hiefür im Art. 22 PCT vorgesehenen Frist ein Exemplar der internationalen Anmeldung einzureichen, sofern es nicht bereits gemäß Art. 20 PCT übermittelt worden ist, und, wenn das Österreichische Patentamt nicht zugleich Anmeldeamt ist, eine Gebühr in der Höhe der Anmeldegebühr (§ 166 Abs. 1 PatG) zu zahlen. Ist die Anmeldung nicht in deutscher Sprache abgefaßt, so ist ferner innerhalb der gleichen Frist eine Übersetzung ins Deutsche einzureichen.
+(3) Eine Entscheidung über die Weiterbehandlung einer internationalen Anmeldung gemäß Art. 25 Abs. 2 lit. a PCT ist vom Österreichischen Patentamt nur zu treffen, wenn fristgerecht eine Gebühr in der Höhe der Anmeldegebühr (§ 166 Abs. 1 PatG) gezahlt und gegebenenfalls eine Übersetzung der internationalen Anmeldung ins Deutsche eingereicht wird.
+(4) Zur Nachreichung von Belegen über Gebührenzahlungen gemäß Abs. 2 und 3 ist eine Nachfrist von zwei Monaten zu setzen. § 168 Abs. 3 PatG findet Anwendung.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12031420","since":"1984-08-01","amended_by":"BGBl. Nr. 234/1984"} -->
+
+Ausgewähltes Amt
+§ 17. (1) Wird in der internationalen Anmeldung die Republik Österreich gemäß Art. 31 Abs. 4 lit. a PCT als Vertragsstaat angegeben, in dem der Anmelder die Ergebnisse der internationalen vorläufigen Prüfung verwerten will, und hat er die Erteilung eines europäischen Patentes nicht beantragt, ist das Österreichische Patentamt ausgewähltes Amt (Art. 2 lit. xiv PCT), und es finden Abs. 2 und 3 Anwendung.
+(2) Wird die Auswahlerklärung vor Ablauf des 19. Monats seit dem Prioritätsdatum vorgenommen, so ist für die im § 16 Abs. 2 genannten Handlungen die Frist gemäß Art. 39 Abs. 1 lit. a PCT maßgebend. Dies gilt jedoch nicht, wenn der Anmelder die Begünstigung des Art. 37 Abs. 4 lit. b PCT in Anspruch nehmen will.
+(3) Prüfungsberichte, die nicht in deutscher, englischer oder französischer Sprache abgefaßt sind, sind gemäß Art. 36 Abs. 2 PCT ins Deutsche zu übersetzen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12031421","since":"1979-02-15"} -->
@@ -147,6 +171,15 @@ Gebühren für die Veröffentlichung von Übersetzungen
 § 22. (1) Für jede in diesem Bundesgesetz vorgesehene Veröffentlichung einer Übersetzung oder ihrer Berichtigung ist eine Veröffentlichungsgebühr im Ausmaß der Jahresgebühr für das erste Jahr (§ 166 Abs. 3 PatG) zu entrichten.
 (2) Bei der Gebührenbemessung treten dabei an die Stelle der sechsten und jeder folgenden Seite der zur Auslegung gelangenden Beschreibung und des dritten und jedes folgenden Blattes der dieser Beschreibung angeschlossenen Zeichnungen die entsprechenden Seiten und Blätter der eingereichten Übersetzung. § 166 Abs. 10 PatG ist anzuwenden.
 (3) Die Zahlung der Veröffentlichungsgebühr ist gemäß § 168 Abs. 3 PatG nachzuweisen. Die Veröffentlichungsgebühr gilt erst nach Erbringung dieses Nachweises als entrichtet.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12031426","since":"1984-08-01","amended_by":"BGBl. Nr. 234/1984"} -->
+
+Zuständigkeit für Erledigungen; Formalprüfer
+§ 23. (1) Die Zuständigkeit für Erledigungen bei europäischen und internationalen Patentanmeldungen sowie bei europäischen Patenten richtet sich, sofern in diesem Bundesgesetz nicht anders verfügt, nach den sinngemäß anzuwendenden Bestimmungen des PatG.
+(2) Durch Verordnung des Präsidenten des Österreichischen Patentamtes können Bedienstete, die nicht Mitglieder des Patentamtes sind, zur Besorgung von der Art nach bestimmt zu bezeichnenden Angelegenheiten europäischer und internationaler Patentanmeldungen sowie europäischer Patente, insbesondere der Formalprüfung, ermächtigt werden, sofern dies wegen der Einfachheit der Erledigung zweckmäßig ist und die Ausbildung dieser Bediensteten (Formalprüfer) Gewähr für ordnungsgemäße Erledigung bietet. Die Formalprüfer sind an die Weisungen des nach der Geschäftsverteilung zuständigen Mitgliedes des Österreichischen Patentamtes gebunden. Dieses kann die Erledigung jederzeit sich vorbehalten oder an sich ziehen.
+(3) § 76 Abs. 1, 4 und 5 PatG ist auf die Formalprüfer sinngemäß anzuwenden.
+(4) Die Beschlüsse der Formalprüfer können wie die des zuständigen Mitgliedes des Patentamtes angefochten werden. Das zuständige Mitglied kann dem Rechtsmittel selbst stattgeben; ist es der Ansicht, daß dem Rechtsmittel nicht oder nur teilweise Folge zu geben wäre, so hat es das Rechtsmittel der Beschwerdeabteilung vorzulegen und im Vorlagebericht die Gründe hiefür anzugeben.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12031427","since":"1979-02-15"} -->
