@@ -1029,7 +1029,7 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 - c) einer Minderung der Beitragsgrundlage infolge Ausübung eines öffentlichen Mandates der Betrag, der auf den letzten Beitragszeitraum unmittelbar vor der Minderung der Beitragsgrundlage entfiel.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12113451","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 49","id":"NOR40016437","since":"2001-01-06","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1054,6 +1054,8 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 - 17. die Teilnahme an Betriebsveranstaltungen und die hiebei empfangenen üblichen Sachzuwendungen, soweit deren Kosten das herkömmliche Ausmaß nicht übersteigen (zum Beispiel Betriebsausflüge, kulturelle Veranstaltungen, Betriebsfeiern);
   - 18. a) Aufwendungen des Dienstgebers für die Zukunftsicherung seiner Dienstnehmer, soweit diese Aufwendungen für alle Dienstnehmer oder bestimmte Gruppen seiner Dienstnehmer getätigt werden oder dem Betriebsratsfonds zufließen und für den einzelnen Dienstnehmer 4000 S jährlich nicht übersteigen;
   - b) Beiträge, die der Dienstgeber für seine Dienstnehmer im Sinne des § 2 Z 1 des Betriebspensionsgesetzes leistet, soweit sie nach § 4 Abs. 4 Z 2 lit. a bzw. § 26 Z 7 des Einkommensteuergesetzes 1988 nicht der Einkommen(Lohn)steuerpflicht unterliegen;
+  - c) der Vorteil aus der unentgeltlichen oder verbilligten Abgabe von Beteiligungen am Unternehmen des Dienstgebers oder an mit diesem verbundenen Konzernunternehmen, soweit dieser Vorteil nach § 3 Abs. 1 Z 15 lit. b EStG 1988 einkommensteuerbefreit ist;
+  - d) der Vorteil aus der Ausübung von nicht übertragbaren Optionen auf Beteiligungen am Unternehmen des Dienstgebers oder an mit diesem verbundenen Konzernunternehmen, soweit dieser Vorteil nach § 3 Abs. 1 Z 15 lit. c EStG 1988 einkommensteuerbefreit ist;
 - 19. Zinsenersparnisse bei zinsverbilligten oder unverzinslichen Dienstgeberdarlehen, soweit das Darlehen 100.000 S nicht übersteigt;
 - 20. die unentgeltliche oder verbilligte Beförderung der eigenen Dienstnehmer und deren Angehörigen bei Beförderungsunternehmen, die Beförderung der Dienstnehmer zwischen Wohnung und Arbeitsstätte auf Kosten des Dienstgebers sowie der Ersatz der tatsächlichen Kosten für Fahrten des Dienstnehmers zwischen Wohnung und Arbeitsstätte mit Massenbeförderungsmitteln;
 - 21. in dem an freigestellte Mitglieder des Betriebsrates sowie an Dienstnehmer im Krankheitsfalle fortgezahlten Entgelt enthaltene Zulagen, Zuschläge und Entschädigungen, die nach den Z. 1 bis 20 nicht als Entgelt gelten;
