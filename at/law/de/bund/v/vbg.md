@@ -41,14 +41,12 @@ Kollektivverträge
 (2) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 4 durch Verordnung der Bundesregierung der Anwendung dieses Bundesgesetzes unterstellt, so erlöschen die Rechtswirkungen eines für sie geltenden oder nach § 13 des Arbeitsverfassungsgesetzes weiterwirkenden Kollektivvertrages, einer für sie geltenden Satzung (§ 18 des Arbeitsverfassungsgesetzes) oder der sonst für sie geltenden Bestimmungen in dem Zeitpunkt, in dem für sie die Bestimmungen dieses Bundesgesetzes wirksam werden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40010487","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 2a","id":"NOR40031204","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Stellenplan und Planstellen
-§ 2a. (1) Der Stellenplan ist jener Teil des jährlichen Bundesfinanzgesetzes, der durch die Festlegung von Planstellen die höchstzulässige Personalkapazität des Bundes für das betreffende Jahr bestimmt. Im Stellenplan sind die Planstellen nach dienstrechtlichen Merkmalen unter Berücksichtigung der Arbeitsplatzbewertung auszuweisen.
-(2) Im Stellenplan dürfen Planstellen für Vertragsbedienstete nur in der Art und Anzahl vorgesehen werden, die zur Bewältigung der Aufgaben des Bundes zwingend notwendig sind.
-(3) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung des Bundesministers für öffentliche Leistung und Sport an der Besetzung einer Planstelle und die Antragstellung hiefür sind auch auf Vertragsbedienstete anzuwenden.
-(4) Die Abs. 1 bis 3 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
-(5) Durch die Abs. 1 bis 4 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
+Besetzung von Planstellen
+§ 2a. (1) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung des Bundesministers für öffentliche Leistung und Sport an der Besetzung einer Planstelle und die Antragstellung hiefür sind auch auf Vertragsbedienstete anzuwenden.
+(2) Abs. 1 ist abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
+(3) Durch die Abs. 1 und 2 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
 
 ## § 2b
 <!-- {"label":"§ 2b","id":"NOR40010488","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -96,11 +94,11 @@ ist der auf die tatsächliche Teilnahme an der Eignungsausbildung entfallende ve
 (3) Teilnehmerinnen gebührt für die Zeit, während der sie in sinngemäßer Anwendung des § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979 an der Eignungsausbildung nicht teilnehmen können, kein Ausbildungsbeitrag, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe des vollen Ausbildungsbeitrages erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf den vollen Ausbildungsbeitrag.
 
 ## § 2e
-<!-- {"label":"§ 2e","id":"NOR12116800","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 2e","id":"NOR40031205","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Wahrnehmung der Dienstgeberzuständigkeit
-§ 2e. (1) Die obersten Verwaltungsorgane des Bundes sind als Personalstellen für die Dienstrechtsangelegenheiten der Vertragsbediensteten ihres Wirkungsbereiches zuständig. Diese Zuständigkeiten können mit Verordnung der Bundesregierung ganz oder zum Teil einer unmittelbar nachgeordneten Dienststelle als Personalstelle übertragen werden, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist und die Dienststelle nach ihrer Organisation und personellen Besetzung zur Durchführung der zu übertragenden Aufgaben geeignet ist.
-(2) Eine Übertragung im Sinne des Abs. 1 ist im Wirkungsbereich des Bundesministers für Landesverteidigung auch an eine nicht unmittelbar nachgeordnete Dienststelle zulässig.
+§ 2e. (1) Die obersten Verwaltungsorgane des Bundes sind als Personalstellen für die Dienstrechtsangelegenheiten der Vertragsbediensteten ihres Wirkungsbereiches zuständig. Diese Zuständigkeiten können mit Verordnung der Bundesregierung ganz oder zum Teil einer nachgeordneten Dienststelle als Personalstelle übertragen werden, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist und die Dienststelle nach ihrer Organisation und personellen Besetzung zur Durchführung der zu übertragenden Aufgaben geeignet ist.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 87/2002)
 (3) Dienstrechtsangelegenheiten, die ihrer Natur nach einer sofortigen Erledigung bedürfen oder von untergeordneter Bedeutung sind, obliegen dem Leiter der Dienststelle; welche Angelegenheiten dies sind, wird durch Verordnung der Bundesregierung festgestellt. Die Zuständigkeit des Leiters der Dienststelle erstreckt sich in diesem Falle auf alle bei der Dienststelle in Verwendung stehenden Vertragsbediensteten, unabhängig davon, ob diese der Dienststelle angehören oder nur zur Dienstleistung zugewiesen sind; diese Bestimmung ist insoweit nicht anzuwenden, als verfassungsrechtliche Vorschriften über die Ausübung der Diensthoheit entgegenstehen.
 (4) Welche Dienststelle als Personalstelle im einzelnen Fall zuständig ist, richtet sich bei Vertragsbediensteten nach der Dienststelle, der der Bedienstete angehört, und bei der Begründung eines Dienstverhältnisses nach der Dienststelle, bei der die Anstellung angestrebt wird. Ist die Dienststelle, der der Vertragsbedienstete angehört, nicht gleichzeitig Personalstelle, ist für sie jene Personalstelle zuständig, zu der sie auf Grund der Organisationsvorschriften gehört.
 (5) Die Zuständigkeit der Universitäten und der Universitäten für Künste zur weisungsfreien (autonomen) Besorgung der Dienstrechtsangelegenheiten ihrer Vertragsbediensteten bleibt durch die Abs. 1 bis 4 unberührt.
@@ -552,7 +550,7 @@ Vorschuß und Geldaushilfe
 worden ist.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40031208","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 26","id":"NOR40031209","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -841,7 +839,7 @@ Pflegefreistellung
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 
 ## § 29g
-<!-- {"label":"§ 29g","id":"NOR40031217","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 29g","id":"NOR40031218","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Dienstfreistellung für Gemeindemandatare
 § 29g. (1) Dem vollbeschäftigten Vertragsbediensteten, der
@@ -867,23 +865,22 @@ nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zuläs
 (8) Die Abs. 1 bis 7 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 29h
-<!-- {"label":"§ 29h","id":"NOR12114659","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 29h","id":"NOR40031219","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Außerdienststellung für bestimmte Gemeindemandatare
+**Außerdienststellung für bestimmte Gemeindemandatare**
 § 29h. (1) Der Vertragsbedienstete, der
 - 1. Bürgermeister oder
 - 2. Bezirksvorsteher oder
 - 3. Mitglied eines Stadtsenates oder eines Gemeindevorstandes (Stadtrates)
 ist, ist für die Dauer dieser Funktion unter Entfall der Bezüge außer Dienst zu stellen, wenn er dies beantragt; in diesem Fall ist § 29g nicht anzuwenden.
-(2) Auf die Zeit der Außerdienststellung nach Abs. 1 sind § 13 Abs. 9a erster Satz des Gehaltsgesetzes 1956 und § 29c Abs. 1 anzuwenden.
+(2) Auf die Zeit der Außerdienststellung nach Abs. 1 sind § 12c Abs. 4 erster Satz GehG und § 29c Abs. 1 anzuwenden.
 (3) Die Abs. 1 und 2 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 29i
-<!-- {"label":"§ 29i","id":"NOR12114660","since":"1997-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 29i","id":"NOR40031220","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Dienstfreistellung wegen Ausübung eines Mandates im Nationalrat, im
-Bundesrat oder in einem Landtag und Außerdienststellung
-§ 29i. (1) Die §§ 17 bis 19 BDG 1979 und § 13 Abs. 5 bis 9 und 9a erster und zweiter Satz des Gehaltsgesetzes 1956 sind auf Vertragsbedienstete anzuwenden.
+**Dienstfreistellung wegen Ausübung eines Mandates im Nationalrat, im Bundesrat oder in einem Landtag und Außerdienststellung**
+§ 29i. (1) Die §§ 17 bis 19 BDG 1979 sowie § 12c Abs. 4 und 5 und § 12d GehG sind auf Vertragsbedienstete anzuwenden.
 (2) Abweichend vom § 1 gilt Abs. 1 auch für alle übrigen Bundesbediensteten, die nicht Beamte sind, für Landesvertragslehrer nach § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172, und für land- und forstwirtschaftliche Landesvertragslehrer nach § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969.
 
 ## § 29j
@@ -1490,15 +1487,15 @@ Herabsetzung der Lehrverpflichtung mit geblockter Dienstleistung
 (2) Die Freistellung nach Abs. 1 kann in einer Rahmenzeit von zwei, drei, vier oder fünf Schuljahren in der Dauer eines Schuljahres gewährt werden. Während der übrigen Rahmenzeit (Dienstleistungszeit) hat der Vertragslehrer den regelmäßigen Dienst zu leisten. Die Freistellung darf im Fall der zwei-, drei- oder vierjährigen Rahmenzeit erst nach Zurücklegung einer einjährigen und im Fall der fünfjährigen Rahmenzeit erst nach Zurücklegung einer zweijährigen Dienstleistungszeit angetreten werden.
 
 ## § 47b
-<!-- {"label":"§ 47b","id":"NOR12112915","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
+<!-- {"label":"§ 47b","id":"NOR40031233","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 § 47b. (1) Dem Vertragslehrer des Entlohnungsschemas I L, der das 50. Lebensjahr vollendet hat, kann auf Antrag eine Herabsetzung der Lehrverpflichtung mit Freistellung gewährt werden, wenn
 - 1. wegen der Arbeitsmarktsituation ein öffentliches Interesse gegeben ist, verstärkt Bewerber im Schuldienst zu beschäftigen, und
 - 2. kein wichtiger dienstlicher Grund entgegensteht.
-(2) Die Freistellung nach Abs. 1 kann in einer Rahmenzeit von höchstens zehn Schuljahren in der Dauer von höchstens fünf Schuljahren gewährt werden, wobei die Dienstleistungszeit mindestens die Hälfte der Rahmenzeit betragen muß. Die Freistellung ist nur für die Dauer eines oder mehrerer Schuljahre zulässig. Während der Dienstleistungszeit hat der Vertragslehrer den regelmäßigen Dienst zu leisten. Die Freistellung darf erst nach Zurücklegung der Dienstleistungszeit angetreten werden und endet frühestens mit Ablauf des Monats, in dem der Vertragslehrer das 60. Lebensjahr vollendet.
+(2) Die Freistellung nach Abs. 1 kann in einer Rahmenzeit von höchstens zehn Schuljahren in der Dauer von höchstens fünf Schuljahren gewährt werden, wobei die Dienstleistungszeit mindestens die Hälfte der Rahmenzeit betragen muß. Die Freistellung ist nur für die Dauer eines oder mehrerer Schuljahre zulässig. Während der Dienstleistungszeit hat der Vertragslehrer den regelmäßigen Dienst zu leisten. Die Freistellung darf erst nach Zurücklegung der Dienstleistungszeit angetreten werden und endet mit Ablauf des Schuljahres, in dem der Vertragslehrer die gesetzlichen Voraussetzungen des Anspruchs auf eine vorzeitige Alterspension wegen langer Versicherungsdauer nach § 253b ASVG erstmals erfüllt. Das Dienstverhältnis des Vertragslehrers gilt als mit Ablauf des Monats, in dem die Freistellung endet, gemäß § 35 Abs. 3b Z 1 lit. b gekündigt.
 
 ## § 47c
-<!-- {"label":"§ 47c","id":"NOR40031235","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 47c","id":"NOR40031237","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 § 47c. (1) Der Antrag auf Gewährung einer Freistellung nach § 47a oder § 47b hat Angaben über Beginn und Dauer der Rahmenzeit sowie über Beginn und Dauer der Freistellung zu enthalten.
 (2) Die Freistellung ist ungeteilt zu verbrauchen. Der Vertragslehrer darf während ihrer Dauer nicht zur Dienstleistung herangezogen werden.
@@ -1929,7 +1926,7 @@ Vertragsassistenten
 (6) Aufnahmen gemäß Abs. 2 bis 5 mit Wirksamkeit nach dem 30. September 2001 sind unzulässig.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40031273","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 52","id":"NOR40031274","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Verwendungsdauer
 § 52. (1) Das Dienstverhältnis des Vertragsassistenten ist vorerst mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann in begründeten Fällen vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich, soweit nicht § 51 Abs. 3 Z 2 entgegensteht.
@@ -1955,7 +1952,7 @@ Verwendungsdauer
 Für Ärzte (einschließlich der Fachärzte für Zahn-, Mund- und Kieferheilkunde) tritt an die Stelle der Voraussetzung gemäß Z 1 der Erwerb des Doktorats der gesamten Heilkunde und der Abschluss der Ausbildung zum Facharzt eines für die Verwendung in Betracht kommenden oder der Verwendung nahe stehenden Sonderfaches. Der Rektor hat vor seiner Entscheidung Stellungnahmen des (der) Dienstvorgesetzten und zwei voneinander unabhängige Gutachten fachzuständiger Universitätsprofessoren oder von Universitätsprofessoren eines verwandten Faches über die fachliche Qualifikation des Antragstellers einzuholen. Der Antragsteller hat das Recht, von sich aus Gutachten vorzulegen.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40031275","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 52a","id":"NOR40031276","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 § 52a. (1) Auf Antrag des Vertragsassistenten kann sein zeitlich befristetes Dienstverhältnis (§ 52) um sechs Jahre verlängert werden, soweit nicht § 51 Abs. 3 Z 2 entgegensteht.
 (2) Eine Verlängerung nach Abs. 1 ist nur zulässig, wenn
@@ -2226,7 +2223,7 @@ Abfertigung
 (3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 35 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40010582","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 59","id":"NOR40031280","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 ABSCHNITT V
 Sonderbestimmungen für Vertragsbedienstete des
@@ -2240,7 +2237,7 @@ Anwendungsbereich
   - d) des Hebammengesetzes, BGBl. Nr. 310/1994,
 für die Ausübung einer in diesen Bundesgesetzen geregelten Tätigkeit erfüllt,
 - 2. die betreffende Tätigkeit tatsächlich ausübt und
-- 3. nicht nach § 11 des Wehrgesetzes 1990, BGBl. Nr. 305, zur Ausübung einer Unteroffiziersfunktion herangezogen ist.
+- 3. nicht nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen ist.
 (2) Werden medizinisch-technische Tätigkeiten außerhalb einer Krankenanstalt, einer Justizanstalt, einer Stellungskommission oder einer Feldambulanz ausgeübt, bedarf ihre Zuordnung zum Abs. 1 des Einvernehmens mit dem Bundesminister für öffentliche Leistung und Sport.
 (3) Den im MTD-Gesetz geregelten Tätigkeiten der medizinisch-technischen Dienste sind bei der Anwendung des Abs. 1 ferner folgende Tätigkeiten gleichzuhalten:
 - 1. Tätigkeiten der veterinärmedizinisch-technischen Dienste und
@@ -2763,7 +2760,7 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 § 81. Die Verjährungsbestimmungen des § 18a sind auf alle im § 18a Abs. 1 und 2 umschriebenen Forderungen anzuwenden, über die bis zum 1. Juli 1997 noch nicht rechtskräftig entschieden worden ist. Dies gilt jedoch nicht für solche Forderungen, die Gegenstand eines am 1. Juli 1997 anhängigen Gerichtsverfahrens sind.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40031290","since":"2000-08-12","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 82","id":"NOR40031292","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Übergangsbestimmungen zu § 26
 § 82. (1) Für Vertragslehrer, die sich am 1. September 1992 in einem Bundesdienstverhältnis befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 26 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung in Verbindung mit § 40 Abs. 2 günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
@@ -2817,6 +2814,12 @@ nicht auf die dreijährige Verjährungsfrist des § 18a anzurechnen.
 (4) § 29c Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 ist nicht auf Karenzurlaube anzuwenden, die am Tag des In-Kraft-Tretens des § 29c Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren.
 (5) Für Karenzurlaube nach § 29c Abs. 4 Z 2, die am Tag des In-Kraft-Tretens des § 29c Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren, läuft die Frist für eine Antragstellung nach § 29c Abs. 5 bis 30. Juni 2002.
 
+## § 83a
+<!-- {"label":"§ 83a","id":"NOR40031296","since":"2002-05-29"} -->
+
+Sonderurlaub
+§ 83a. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 29a für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 29a für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12116855","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
@@ -2825,35 +2828,35 @@ nicht auf die dreijährige Verjährungsfrist des § 18a anzurechnen.
 (2) Hat ein Vertragsbediensteter eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12116847","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 85","id":"NOR40031297","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-2. Unterabschnitt
-Vertragsbedienstete der Entlohnungsschemata I und II
-Vertragsbedienstete in Unteroffiziersfunktion
-§ 85. Vertragsbediensteten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 131 des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 131 des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
+**2. Unterabschnitt**
+**Vertragsbedienstete der Entlohnungsschemata I und II**
+**Vertragsbedienstete in Unteroffiziersfunktion**
+§ 85. Vertragsbediensteten, die nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 131 des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 131 des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12116848","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 86","id":"NOR40031298","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vergütung im militärluftfahrttechnischen Dienst
 § 86. (1) Vertragsbediensteten der Entlohnungsschemata I und II gebührt eine monatliche Vergütung, wenn sie
 - 1. zur Ausübung von Tätigkeiten im militärluftfahrttechnischen Dienst gemäß der Militärluftfahrt-Personalverordnung 1968, BGBl. Nr. 395, berechtigt sind und
 - 2. diese Tätigkeiten auf einem Arbeitsplatz des militärluftfahrttechnischen Dienstes auch tatsächlich ausüben.
 (2) Auf die Höhe der Vergütung ist § 40b Abs. 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß an die Stelle
-- 1. des Ausdrucks „(Verwendungsgruppen A 2)'' der Ausdruck „(Entlohnungsgruppe b)'' und
-- 2. des Ausdrucks „(Verwendungsgruppen A 1)'' der Ausdruck „(Entlohnungsgruppe a)''
+- 1. des Ausdrucks „(Verwendungsgruppen A 2)” der Ausdruck „(Entlohnungsgruppe b)” und
+- 2. des Ausdrucks „(Verwendungsgruppen A 1)” der Ausdruck „(Entlohnungsgruppe a)”
 treten.
-(2a) Abweichend von Abs. 2 ist für Vertragsbedienstete, die gemäß § 11 des Wehrgesetzes 1990 zu einer Unteroffiziersfunktion herangezogen werden, auf die Höhe der Vergütung § 101 Abs. 2 des Gehaltsgesetzes 1956 anzuwenden.
+(2a) Abweichend von Abs. 2 ist für Vertragsbedienstete, die gemäß § 61 Abs. 15 WG 2001 zu einer Unteroffiziersfunktion herangezogen werden, auf die Höhe der Vergütung § 101 Abs. 2 des Gehaltsgesetzes 1956 anzuwenden.
 (3) Der Anspruch auf die Vergütung wird durch einen Urlaub, während dessen der Vertragsbedienstete den Anspruch auf Monatsentgelt behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Vertragsbedienstete aus einem anderen Grund länger als einen Monat vom Dienst abwesend, so ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Vertragsbedienstete den Dienst wieder antritt. Anspruch auf die Vergütung kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Monatsentgelt besteht.
 (4) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40010597","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 87","id":"NOR40031299","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vertragsbedienstete in Unteroffiziersfunktion
 in einer Verwendung des Krankenpflegedienstes
 § 87. (1) Einem Vertragsbediensteten, der
-- 1. nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen wird und
+- 1. nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen wird und
 - 2. außerdem die Erfordernisse des § 59 Abs. 1 Z 1 und 2 erfüllt,
 gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzungszulage nach den Abs. 4 und 5 und eine Vergütung nach den Abs. 6 und 7.
 (2) Für die Bemessung der Ergänzungszulage gilt das Erfordernis des § 59 Abs. 1 Z 1 auch dann als erfüllt, wenn der Vertragsbedienstete eine Sanitätsausbildung aufweist, die vom Bundesminister für soziale Sicherheit und Generationen als gleichwertig anerkannt wird. Dabei sind jedoch die folgenden Gebiete nicht zu berücksichtigen:
@@ -2982,10 +2985,16 @@ Automationsunterstützte Datenverarbeitung
 (4) Die Abs. 1 bis 3 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 96a
-<!-- {"label":"§ 96a","id":"NOR40019883","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 96a","id":"NOR40031302","since":"2002-05-29"} -->
+
+**Elektronische Personenkennzeichnung**
+§ 96a. Zum Zweck der eindeutigen Identifikation in dienstlichen Belangen darf eine aus der ZMR-Zahl (§ 16 Abs. 4 des Meldegesetzes 1991, BGBl. Nr. 9/1992) durch bereichsspezifische Verschlüsselung abgeleitete Personenkennzeichnung abweichend vom § 1 Abs. 1 bei allen Bundesbediensteten, die nicht Beamte sind, verwendet werden.
+
+## § 96b
+<!-- {"label":"§ 96b","id":"NOR40031303","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Ausgleichstaxe nach dem Behinderteneinstellungsgesetz
-§ 96a. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist vom Bundesminister für öffentliche Leistung und Sport nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen. Diese Bestimmung ist abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
+§ 96b. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist vom Bundesminister für öffentliche Leistung und Sport nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen. Diese Bestimmung ist abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12116851","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -3008,7 +3017,7 @@ Ausgleichstaxe nach dem Behinderteneinstellungsgesetz
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40019885","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 100","id":"NOR40031304","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -3135,6 +3144,16 @@ mit 1. Jänner 1999,
   - c) § 26 Abs. 4 Z 1 in der Fassung des Art. 3 Z 8 des in der Einleitung angeführten Bundesgesetzes
 mit 30. September 2001,
 - 6. § 49h Abs. 5 und § 49o Abs. 2 zweiter Satz in der Fassung des Art. 3 Z 15 und 16 des in der Einleitung angeführten Bundesgesetzes mit 1. Jänner 2002.
+(32) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten in Kraft:
+- 1. § 82 Abs. 9, 9a, 11 und 13 bis 15 mit 1. Jänner 1994,
+- 2. § 26 Abs. 7 mit 1. Juli 2001,
+- 3. § 45 Abs. 3 mit 1. September 2001,
+- 4. die Aufhebung des § 78a Abs. 4 zweiter und dritter Satz mit 30. September 2001,
+- 5. das Inhaltsverzeichnis, soweit es die §§ 29c und 29d betrifft, § 27a Abs. 3, § 27h, § 28b Abs. 6, § 29b Abs. 3, § 29c Überschrift und Abs. 2, § 29d Überschrift und Abs. 2, § 29g Abs. 3, § 32 Abs. 3 Z 1 lit. a, § 35 Abs. 3 Z 2, 3 und 4, Abs. 4a und 4b, § 40 Abs. 3 Z 1, § 41 Abs. 1, § 42c Abs. 1 Z 1, § 42f Abs. 1 Z 2, § 47c Abs. 3 Z 1, § 49g Abs. 1 Z 2, § 49k Abs. 1, § 49m Abs. 2 Z 1 lit. b, § 49r Abs. 1, § 52 Abs. 3 Z 1 lit. a, § 52a Abs. 4 Z 1, § 58c Abs. 1 und § 73 Abs. 2 mit 1. Jänner 2002,
+- 6. § 25 Abs. 6 mit 1. Mai 2002,
+- 7. § 49q Abs. 1a, § 54e Abs. 1, § 56e Abs. 1 und § 89 mit 1. Juli 2002,
+- 8. das Inhaltsverzeichnis, soweit es den § 92a samt Überschrift betrifft, § 29a Abs. 4, § 29j samt Überschrift, § 29k samt Überschrift, §§ 29l bis 29n, § 49d Abs. 2 und § 92a samt Überschrift mit 1. September 2002.
+§ 25 Abs. 6 ist auf Anzeigen, die ab dem 1. Mai 2002 beim Staatsanwalt oder Gericht einlangen, anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
