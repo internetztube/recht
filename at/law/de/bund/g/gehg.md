@@ -2139,8 +2139,15 @@ Vergütung für die Schul- und Fachinspektion
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40031164","since":"1999-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Dienstzulagen
-§ 67. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesministerium für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
+Überstellung
+§ 67. (1) Wird ein Beamter einer anderen Besoldungsgruppe zum Schul- oder Fachinspektor ernannt, gebührt ihm das Fixgehalt der Gehaltsstufe 1 mit nächster Vorrückung in fünf Jahren.
+(2) Für Überstellungen innerhalb der Besoldungsgruppe „Schul- und Fachinspektoren” werden die Verwendungsgruppen wie folgt zusammengefaßt:
+- 1. Verwendungsgruppen SI 1 und FI 1,
+- 2. Verwendungsgruppen SI 2 und FI 2.
+(3) Bei einer Überstellung in eine Verwendungsgruppe derselben Ziffer des Abs. 2 ändern sich die Fixgehaltsstufe und der nächste Vorrückungstermin nicht.
+(4) Bei einer Überstellung aus einer in Abs. 2 Z 2 angeführten Verwendungsgruppe in eine in Abs. 2 Z 1 angeführte Verwendungsgruppe gebührt dem Schul- oder Fachinspektor das Fixgehalt, das sich ergeben würde, wenn er die Zeit die für die Vorrückung in das höhere Fixgehalt der bisherigen Verwendungsgruppe notwendig ist, in dem fünf Jahre übersteigenden Ausmaß als Schul- oder Fachinspektor der höheren Verwendungsgruppe zurückgelegt hätte.
+(4a) Bei der Anwendung des Abs. 4 sind den für die Vorrückung in das höhere Fixgehalt der bisherigen Verwendungsgruppe maßgebenden Zeiten auch jene Zeiten im Höchstausmaß von fünf Jahren zuzurechnen, die gemäß § 65 Abs. 4 in der bisherigen Verwendungsgruppe anzurechnen waren.
+(5) Bei einer Überstellung aus einer in Abs. 2 Z 1 angeführten Verwendungsgruppe in eine in Abs. 2 Z 2 angeführte Verwendungsgruppe gebührt dem Schul- oder Fachinspektor jene besoldungsrechtliche Stellung, die sich ergeben würde, wenn er die gesamte in der Besoldungsgruppe „Schul- und Fachinspektoren” und allenfalls auch in der Besoldungsgruppe „Beamte des Schulaufsichtsdienstes” zurückgelegte Dienstzeit in einer in Abs. 2 Z 2 angeführten Verwendungsgruppe zurückgelegt hätte.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40010715","since":"1999-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -4234,7 +4241,7 @@ wirksam sind.
 ## § 138
 <!-- {"label":"§ 138","id":"NOR40031192","since":"1999-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-UNTERABSCHNITT E
+UNTERABSCHNITT F
 Wachebeamte
 Gehalt
 § 138. (1) Für die Wachebeamten der Verwendungsgruppe W 3 ist die
@@ -4252,7 +4259,7 @@ in der Gehaltsstufe Schilling
 8 15 264
 9 15 550
 10 15 839
-(2) Im übrigen gilt für das Gehalt der Wachebeamten der Unterabschnitt D mit der Abweichung, daß
+(2) Im übrigen gilt für das Gehalt der Wachebeamten der Unterabschnitt E mit der Abweichung, daß
 - 1. die Verwendungsgruppe W 2 der Verwendungsgruppe C und die Verwendungsgruppe W 1 der Verwendungsgruppe B entspricht und
 - 2. für Wachebeamte der Verwendungsgruppe W 1 die Dienstklassen III bis VIII in Betracht kommen.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
@@ -4563,11 +4570,11 @@ angehört, so ist auf sie § 146 (allenfalls in Verbindung mit § 147) auch dann
 ## § 149
 <!-- {"label":"§ 149","id":"NOR40031197","since":"1999-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-UNTERABSCHNITT F
+UNTERABSCHNITT G
 Berufsoffiziere
 Gehalt, Dienstalterszulage, Verwendungszulage und
 Verwendungsabgeltung
-§ 149. (1) Für das Gehalt und die Dienstalterszulage der Berufsoffiziere gilt Unterabschnitt D mit der Maßgabe, daß die Verwendungsgruppe H 1 der Verwendungsgruppe A und die Verwendungsgruppe H 2 der Verwendungsgruppe B entspricht und daß für Berufsoffiziere der Verwendungsgruppe H 2 die Dienstklassen III bis VIII in Betracht kommen.
+§ 149. (1) Für das Gehalt und die Dienstalterszulage der Berufsoffiziere gilt Unterabschnitt E mit der Maßgabe, daß die Verwendungsgruppe H 1 der Verwendungsgruppe A und die Verwendungsgruppe H 2 der Verwendungsgruppe B entspricht und daß für Berufsoffiziere der Verwendungsgruppe H 2 die Dienstklassen III bis VIII in Betracht kommen.
 (2) § 121 und § 122 sind auf die Berufsoffiziere mit der Maßgabe anzuwenden, daß an die Stelle der Verwendungsgruppen A 1 und A 2 die Verwendungsgruppen H 1 und H 2 treten.
 (3) Bei der Anwendung der Überstellungsbestimmungen gilt die für Berufsoffiziere der Verwendungsgruppe H 1 anstelle einer Hochschulbildung vorgeschriebene besondere Ausbildung als abgeschlossenes Hochschulstudium.
 (4) § 13 Abs. 1 ist auf Berufsoffiziere mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
