@@ -13,10 +13,11 @@ language_status: "official"
 # Informationssicherheitsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40027388","since":"2002-01-16"} -->
+<!-- {"label":"§ 1","id":"NOR40047190","since":"2003-12-31","amended_by":"BGBl. I Nr. 129/2003"} -->
 
-Ziel und Anwendungsbereich des Gesetzes
-§ 1. (1) Ziel dieses Bundesgesetzes ist die Umsetzung völkerrechtlicher Verpflichtungen Österreichs zur sicheren Verwendung von klassifizierten Informationen, unabhängig von Darstellungsform und Datenträger, im Bereich der Dienststellen des Bundes.
+**1. Abschnitt**
+**Ziel und Anwendungsbereich des Gesetzes im Bereich der Dienststellen des Bundes**
+§ 1. (1) Ziel der Bestimmungen der §§ 1 bis 10 ist die Umsetzung völkerrechtlicher Verpflichtungen Österreichs zur sicheren Verwendung von klassifizierten Informationen, unabhängig von Darstellungsform und Datenträger, im Bereich der Dienststellen des Bundes.
 (2) Die Voraussetzungen für den Zugang zu klassifizierten Informationen nach § 3 Abs. 1 gelten nicht für den Bundespräsidenten, den Bereich des Nationalrates und des Bundesrates, die Mitglieder der Bundesregierung, die Staatssekretäre, die Gerichtsbarkeit, den Verfassungsgerichtshof und den Verwaltungsgerichtshof, den Rechnungshof und die Volksanwaltschaft. Die Weitergabe von klassifizierten Informationen an diese Organe und Einrichtungen unterliegt keinen Berschränkungen nach diesem Bundesgesetz, jedoch völkerrechtlich vorgesehenen Einschränkungen.
 (3) Dieses Bundesgesetz berührt nicht die den in Abs. 2 genannten Organen und Einrichtungen übertragenen Verpflichtungen und Aufgaben.
 
@@ -57,11 +58,10 @@ Ziel und Anwendungsbereich des Gesetzes
 - 2. hat durch Einhaltung der vorgesehenen Schutzstandards dafür Sorge zu tragen, dass kein Unbefugter Kenntnis von den klassifizierten Informationen erlangt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40027392","since":"2002-01-16"} -->
+<!-- {"label":"§ 5","id":"NOR40047192","since":"2003-12-31","amended_by":"BGBl. I Nr. 129/2003"} -->
 
-Amtshilfe und internationale Übereinkommen
-§ 5. (1) Im Rahmen der Leistung von Amtshilfe dürfen klassifizierte Informationen nur weitergegeben werden, wenn das ersuchende Organ dies ausdrücklich begehrt und den erforderlichen Schutzstandard zu gewährleisten vermag. Im Begehren ist anzugeben, bis zu welcher Klassifizierungsstufe für einen ausreichenden Schutzstandard vorgesorgt ist.
-(2) Sofern die Bundesregierung zum Abschluss von Übereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie völkerrechtliche Vereinbarungen über die Übermittlung klassifizierter Informationen schließen. Hiebei ist vorzusehen, dass klassifizierte Informationen nur dann übermittelt werden dürfen, wenn beim Empfänger ein Schutzstandard gewährleistet ist, der dem der übermittelnden Stelle gleichwertig ist.
+**Amtshilfe**
+§ 5. Im Rahmen der Leistung von Amtshilfe dürfen klassifizierte Informationen nur weitergegeben werden, wenn das ersuchende Organ dies ausdrücklich begehrt und den erforderlichen Schutzstandard zu gewährleisten vermag. Im Begehren ist anzugeben, bis zu welcher Klassifizierungsstufe für einen ausreichenden Schutzstandard vorgesorgt ist.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40027393","since":"2002-01-16"} -->
@@ -116,19 +116,53 @@ Informationssicherheitskommission
 (2) Verwaltungsübertretungen nach Abs. 1 sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis 3 000 Euro zu bestrafen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40027398","since":"2002-01-16"} -->
+<!-- {"label":"§ 11","id":"NOR40047196","since":"2003-12-31","amended_by":"BGBl. I Nr. 129/2003"} -->
 
-Sprachliche Gleichbehandlung
-§ 11. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit es inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+2. Abschnitt
+Sicherheitsunbedenklichkeitsbescheinigungen für Unternehmen und
+Anlagen
+Anwendungsbereich des 2. Abschnitts
+§ 11. Die Bestimmungen der §§ 11 bis 13 regeln die Ausstellung von Sicherheitsunbedenklichkeitsbescheinigungen für Unternehmen und Anlagen, die auf Grund völkerrechtlicher Verpflichtungen zur sicheren Verwendung klassifizierter Informationen für die Teilnahme an industriellen und Forschungstätigkeiten erforderlich sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40027399","since":"2002-01-16"} -->
+<!-- {"label":"§ 12","id":"NOR40047197","since":"2003-12-31","amended_by":"BGBl. I Nr. 129/2003"} -->
 
-Verweisungen
-§ 12. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze verweisen auf deren jeweils geltende Fassung.
+Zuständige Behörde
+§ 12. (1) Der Antrag auf Ausstellung von Sicherheitsunbedenklichkeitsbescheinigungen ist bei dem für die betreffende industrielle oder Forschungstätigkeit nach dem Bundesministeriengesetz 1986, BGBl. Nr. 76, sachlich zuständigen Bundesminister zu stellen.
+(2) Vor Entscheidung über die Ausstellung einer Sicherheitsunbedenklichkeitsbescheinigung ist der Bundesminister für Inneres zu hören. Diesem obliegt die Mitwirkung an der Feststellung, ob eine Einrichtung den in der Informationssicherheitsverordnung (§ 6) vorgesehenen Schutz für klassifizierte Informationen der im Antrag bezeichneten Klassifizierungsstufe gewährleisten kann.
+(3) Bei der Mitwirkung an der Entscheidung nach Abs. 2 sind auch alle Personen, die zur Erfüllung ihrer beruflichen Pflichten Zugang zu Informationen haben müssen, die als "VERTRAULICH", "GEHEIM" oder "STRENG GEHEIM" klassifiziert wurden, einer Sicherheitsüberprüfung gemäß §§ 55 bis 55b des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991, zu unterziehen. Das Ergebnis ist dem zuständigen Bundesminister (Abs. 1) mitzuteilen.
+(4) Die Ausstellung der Sicherheitsunbedenklichkeitsbescheinigung erfolgt auf Vorschlag des zuständigen Bundesministers (Abs. 1) durch die im jeweiligen völkerrechtlichen Vertrag vorgesehene nationale Zertifizierungsbehörde. Diese ist, sofern nicht ausdrücklich eine andere vorgesehen ist, die Informationssicherheitskommission beim Bundeskanzleramt (§ 8). Die Sicherheitsunbedenklichkeitsbescheinigung ist von der Zertifizierungsbehörde der Einrichtung zu übermitteln, zu deren klassifizierten Informationen der Antragsteller Zugang haben möchte. Eine Kopie der Sicherheitsunbedenklichkeitsbescheinigung ist dem Antragsteller zu übermitteln.
+(5) Kann eine Sicherheitsunbedenklichkeitsbescheinigung nicht ausgestellt werden, hat der zuständige Bundesminister (Abs. 1) den Antragsteller hiervon unverzüglich nach Kenntnis dieses Umstandes schriftlich zu informieren.
+(6) Ist der Antrag im Sinne des Abs. 1 beim Bundesminister für Landesverteidigung zu stellen, so obliegt diesem die Feststellung, ob eine Einrichtung den in der Informationssicherheitsverordnung (§ 6) vorgesehenen Schutz für klassifizierte Informationen der im Antrag bezeichneten Klassifizierungsstufe gewährleisten kann. Abs. 3 ist mit der Maßgabe anzuwenden, dass an Stelle der Sicherheitsüberprüfung eine Verlässlichkeitsprüfung gemäß §§ 23 und 24 Militärbefugnisgesetz, BGBl. I Nr. 86/2000, durchzuführen ist. Der Bundesminister für Landesverteidigung ist ermächtigt, durch Verordnung eine dem Bundesministerium für Landesverteidigung nachgeordnete Dienststelle an seiner Stelle mit der Wahrnehmung dieser Aufgaben zu betrauen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40027400","since":"2002-01-16"} -->
+<!-- {"label":"§ 13","id":"NOR40047198","since":"2003-12-31","amended_by":"BGBl. I Nr. 129/2003"} -->
 
-Vollziehung
-§ 13. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, jedoch in Angelegenheiten, die nur den Wirkungsbereich eines Mitglieds der Bundesregierung betreffen, dieses betraut.
+Kostenersatzpflicht
+§ 13. Für die Ausstellung einer Sicherheitsunbedenklichkeitsbescheinigung gebührt dem Bund als Ersatz ein Pauschalbetrag, der durch Verordnung des sachlich zuständigen Bundesministers im Einvernehmen mit dem Bundesminister für Inneres entsprechend den tatsächlichen durchschnittlichen Kosten festgelegt wird. Weiters hat der Antragsteller dem Bund die Barauslagen für Sachverständige zu ersetzen, auch wenn dem Antrag auf Ausstellung einer Sicherheitsunbedenklichkeitsbescheinigung nicht gefolgt wird.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40047199","since":"2003-12-31","amended_by":"BGBl. I Nr. 129/2003"} -->
+
+3. Abschnitt
+Gemeinsame Bestimmungen
+Internationale Übereinkommen
+§ 14. Sofern die Bundesregierung zum Abschluss von Übereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie völkerrechtliche Vereinbarungen über die Übermittlung klassifizierter Informationen im Anwendungsbereich dieses Bundesgesetzes schließen. Hierbei ist vorzusehen, dass klassifizierte Informationen nur dann übermittelt werden dürfen, wenn beim Empfänger ein Schutzstandard gewährleistet ist, der dem der übermittelnden Stelle gleichwertig ist.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40047193","since":"2003-12-31","amended_by":"BGBl. I Nr. 129/2003"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 15. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit es inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40047194","since":"2003-12-31","amended_by":"BGBl. I Nr. 129/2003"} -->
+
+**Verweisungen**
+§ 16. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze verweisen auf deren jeweils geltende Fassung.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40047195","since":"2003-12-31","amended_by":"BGBl. I Nr. 129/2003"} -->
+
+**Vollziehung**
+§ 17. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, jedoch in Angelegenheiten, die nur den Wirkungsbereich eines Mitglieds der Bundesregierung betreffen, dieses betraut.
