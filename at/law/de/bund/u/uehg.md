@@ -29,11 +29,6 @@ Artikel I
 (3) Erfüllt der ehemalige Bundesbedienstete zufolge der zu geringen Dauer des letzten öffentlich-rechtlichen Dienstverhältnisses die Anwartschaft im Sinne des § 14 AlVG oder des § 3 KGG nicht, so ist bei der Ermittlung der Anwartschaftszeit für die Überbrückungshilfe und für die Karenzhilfe sowie bei der Ermittlung der Bezugsdauer der Überbrückungshilfe die Dauer von vorangegangenen arbeitslosenversicherungspflichtigen Beschäftigungen der öffentlich-rechtlichen Dienstzeit zuzurechnen.
 (4) Soweit den Beziehern von Arbeitslosengeld, Notstandshilfe oder Karenzgeld Zuschläge und Zuschüsse zu diesen Leistungen gewährt werden, haben auch die Bezieher entsprechender Leistungen nach diesem Bundesgesetz Anspruch auf gleichartige Zuschläge und Zuschüsse. Abschnitt 5 und § 52 Abs. 2 des Karenzgeldgesetzes gelten mit der Maßgabe, daß die Abgabe für Zuschüsse zur Karenzhilfe dem Bund zufließt.
 
-## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12113811","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
-
-§ 3. Die Bestimmungen des § 1 Abs. 1, 3 und 4 finden auf ehemalige Bundesbedienstete nur bis zu dem Zeitpunkt Anwendung, in dem diese Anspruch auf die entsprechenden Leistungen nach dem AlVG oder dem KGG erwerben.
-
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12113812","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
