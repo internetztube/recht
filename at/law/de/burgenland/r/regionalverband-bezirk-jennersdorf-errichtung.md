@@ -13,7 +13,7 @@ language_status: "official"
 # Regionalverband Bezirk Jennersdorf, Errichtung
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG12004869","since":"1993-05-06"} -->
+<!-- {"label":"Art. 1","id":"LBG40010346","since":"1995-03-30","amended_by":"LGBl. Nr. 19/1995"} -->
 
 Gemäß § 9 Abs. 1 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36, wird der Regionalverband Bezirk Jennersdorf errichtet, dem die örtlichen Tourismusverbände der nachstehend angeführten Gemeinden angehören:
 Jennersdorf
@@ -21,5 +21,6 @@ Eltendorf
 Heiligenkreuz im Lafnitztal
 Königsdorf
 Neuhaus am Klausenbach
+Rudersdorf
 Sankt Martin an der Raab
 Weichselbaum
