@@ -673,11 +673,12 @@ Rückzahlung
 (6) Mit der Bestätigung der Vollstreckbarkeit versehene Rückzahlungsbescheide sind Exekutionstitel. Im Exekutionsverfahren wegen der im vorigen Satz genannten Titel wird der Bund von der Finanzprokuratur vertreten, die die Eintreibung unmittelbar beim zuständigen Gericht beantragen kann.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12126262","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 52","id":"NOR12128367","since":"1999-01-13","amended_by":"BGBl. I Nr. 23/1999"} -->
 
 **III. HAUPTSTÜCK**
 **SONSTIGE STUDIENFÖRDERUNGSMASSNAHMEN**
 **1. Abschnitt**
+**Ergänzende Förderungen**
 **Fahrtkostenzuschuß**
 § 52. (1) Fahrtkostenzuschüsse dienen zur Unterstützung von Studienbeihilfenbeziehern bei der Finanzierung von Fahrtkosten, die zur Absolvierung des Studiums notwendig sind.
 (2) Fahrtkostenzuschüsse werden vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
@@ -906,7 +907,7 @@ Strafbestimmungen
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12128386","since":"1998-10-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 75","id":"NOR12128387","since":"1999-01-13","amended_by":"BGBl. I Nr. 23/1999"} -->
 
 Übergangsbestimmungen
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
@@ -944,7 +945,7 @@ Vollziehung
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12128389","since":"1998-10-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 78","id":"NOR12128390","since":"1999-01-13","amended_by":"BGBl. I Nr. 23/1999"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
