@@ -938,6 +938,12 @@ wenn hiefür eine Person herangezogen wird, auf die die Voraussetzungen des Abs.
 - 2. die für die vorgesehene Tätigkeit erforderliche Ausbildung aufweisen.
 (6) Soll eine Planstelle oder sollen Planstellen besetzt werden, die für im Abs. 3 Z 3 angeführte Lehrlinge vorgesehen sind, ist dies zuvor öffentlich bekanntzumachen. Die §§ 21 und 23 sind auf diese Bekanntmachungen anzuwenden.
 
+## § 83a
+<!-- {"label":"§ 83a","id":"NOR12110627","since":"1995-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Frühere Funktionsbetrauungen nach dem Bundesministeriengesetz 1986
+§ 83a. Ist ein Beamter gemäß § 9 des Bundesministeriengesetzes 1986 in der bis zum 31. Dezember 1994 geltenden Fassung oder gemäß § 17b Abs. 4 des Bundesministeriengesetzes 1986 befristet mit einer Funktion betraut worden, so gilt er für die Dauer der Betrauung als gemäß § 75 BDG 1979 beurlaubt. Die Zeit der Beurlaubung ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12105106","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
 
