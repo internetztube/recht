@@ -1,0 +1,71 @@
+---
+title: "Auffangorganisationengesetz"
+short: "Auffangorganisationengesetz"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 73/1957"
+source_id: "20001663"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Auffangorganisationengesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40255923","since":"1957-03-29"} -->
+
+§ 1. Die in Artikel 26 § 2 des Staatsvertrages betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, genannten Vermögenschaften, gesetzlichen Rechte und Interessen in Österreich werden mit 26. Jänner 1957 zwei „Sammelstellen“, die als juristische Personen des Privatrechtes errichtet werden, nach Maßgabe der nachstehenden Bestimmungen übertragen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40255924","since":"1957-03-29"} -->
+
+§ 2. (1) Der „Sammelstelle A“ werden alle Ansprüche auf Vermögenschaften, gesetzliche Rechte und Interessen im Sinne des Artikels 26 § 2 des Staatsvertrages übertragen, die Personen zustanden, die am 31. Dezember 1937 der israelitischen Religionsgemeinschaft angehört haben.
+(2) Der „Sammelstelle B“ werden alle Ansprüche auf Vermögenschaften, gesetzliche Rechte und Interessen im Sinne des Artikels 26 § 2 des Staatsvertrages übertragen, die anderen als den in Abs. 1 genannten Personen zustanden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40255925","since":"1957-03-29"} -->
+
+§ 3. Die Art der Geltendmachung und der Umfang der Ansprüche, die sich aus der Übertragung (§ 1) ergeben, werden bundesgesetzlich geregelt werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40255930","since":"1957-03-29"} -->
+
+§ 4. (1) Jede „Sammelstellen“ wird durch ein Kuratorium vertreten und verwaltet, das aus acht Mitgliedern besteht. Mindestens drei Viertel der Mitglieder müssen die österreichische Staatsbürgerschaft besitzen.
+(2) Die Mitglieder des Kuratoriums der „Sammelstelle A“ werden von der Bundesregierung nach Anhörung der israelitischen Kultusgemeinden Österreichs, die der „Sammelstelle B“ nach Anhörung der Organisationen der durch den Nationalsozialismus Geschädigten bestellt und abberufen. Die Namen der Mitglieder sind im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. Sie haben ihre Funktion bis zu ihrer Abberufung fortzuführen.
+(3) Das Kuratorium wählt aus seiner Mitte einen Vorsitzenden und zwei Stellvertreter des Vorsitzenden.
+(4) Das Kuratorium wird nach außen vom Vorsitzenden, in dessen Verhinderung von einem seiner Stellvertreter vertreten. Das Nähere regelt die Geschäftsordnung (§ 5 Abs. 1).
+(5) Für jede „Sammelstellen“ wird in der Weise rechtsgültig gezeichnet, daß entweder der Vorsitzende oder einer seiner Stellvertreter gemeinsam mit einem zweiten Mitglied des Kuratoriums der Bezeichnung „Sammelstelle A“ beziehungsweise „Sammelstelle B“ ihre Unterschrift beisetzen.
+(6) Das Kuratorium hat mindestens zwei Geschäftsführer zu bestellen, denen die Geschäftsführung der ,Sammelstelleʻ obliegt; ihre Zeichnungsberechtigung ist durch die Geschäftsordnung (§ 5 Abs. 1) festzusetzen. Die Bezüge der Geschäftsführer werden durch das Kuratorium bestimmt.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40025367","since":"1957-03-29"} -->
+
+§ 5. (1) Das Kuratorium gibt sich seine Geschäftsordnung selbst; sie bedarf der Genehmigung durch die Bundesregierung und ist nach Erteilung der Genehmigung im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. Die Geschäftsordnung regelt ferner, welche Rechtshandlungen der Geschäftsführer zu ihrer Gültigkeit der vorherigen Zustimmung des Kuratoriums bedürfen.
+(2) Das Kuratorium ist beschlußfähig, wenn mindestens fünf Mitglieder anwesend sind.
+(3) Das Kuratorium faßt seine Beschlüsse mit Stimmenmehrheit; bei Stimmengleichheit entscheidet die Stimme des auch sonst mitstimmenden Vorsitzenden (Stellvertreter).
+(4) Die Mitglieder des Kuratoriums sowie die Geschäftsführer (§ 4) sind verpflichtet, ihre Tätigkeit mit der Sorgfalt eines ordentlichen Kaufmannes auszuüben; sie dürfen namens der „Sammelstellen“ Rechtsgeschäfte mit sich oder ihren nahen Angehörigen (§ 10 Abs. 3 des Verwaltergesetzes 1952, BGBl. Nr. 100/1953) weder selbst noch durch dritte Personen abschließen, noch sich oder nahe Angehörige an Rechtsgeschäften der „Sammelstellen“„ finanziell beteiligen. Gegen dieses Verbot abgeschlossene Rechtsgeschäfte sind nichtig.
+(5) Das Kuratorium hat alljährlich für den 31. Dezember einen Rechnungsabschluß nach kaufmännischen Grundsätzen zu errichten und ihn spätestens am 30. April des nächstfolgenden Jahres in der „Wiener Zeitung“ zu veröffentlichen.
+(6) Auf Antrag der Finanzprokuratur hat das Handelsgericht Wien einen Kurator zu bestellen, der den Anspruch einer „Sammelstellen“ gegen die verantwortlichen Mitglieder des Kuratoriums zu vertreten hat.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40025368","since":"1957-03-29"} -->
+
+§ 6. (1) Die „Sammelstellen“ sind berechtigt, in die bei den Bezirksverwaltungsbehörden erliegenden Anmeldungen nach der Vermögensentziehungs-Anmeldungsverordnung vom 15. September 1946, BGBl. Nr. 166, Einsicht zu nehmen.
+(2) Alle zur Entscheidung über Rückstellansprüche berufenen Behörden sowie alle sonstigen Behörden, bei denen sich Akten über den behaupteten Entziehungstatbestand befinden, sind zur Erteilung derjenigen Auskünfte an eine „Sammelstellen“ verpflichtet, deren diese zur Beurteilung der Frage bedarf, ob ihr ein Anspruch im Sinne des § 2 dieses Bundesgesetzes zusteht; die Behörden können dieser Verpflichtung durch Einsichtsgewährung in ihre Akten, Register und sonstigen Geschäftsbehelfe entsprechen. Soweit Behörden jedoch Rechte von Antragsgegnern im Rückstellungsverfahren wahrzunehmen haben, gelten für sie die Bestimmungen des § 28 des Dritten Rückstellungsgesetzes (BGBl. Nr. 54/1947).
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40255931","since":"1957-03-29"} -->
+
+§ 7. (1) Die durch dieses Bundesgesetz oder durch auf Grund der Bestimmungen des § 3 dieses Bundesgesetzes erlassene Gesetze veranlaßten Vorgänge, Urkunden, Schriften und Amtshandlungen, welche die Übertragung von Vermögenschaften, gesetzlichen Rechten und Interessen an eine „Sammelstellen“ zum Gegenstande haben, sind von der Umsatzsteuer, der Grunderwerbsteuer, den Stempel- und Rechtsgebühren, den Gerichts- und Justizverwaltungsgebühren sowie von den Verwaltungabgaben des Bundes befreit.
+(2) Die an eine „Sammelstelle“ zu leistenden Geldbeträge unterliegen bei dieser weder der Umsatzsteuer noch der Gewerbesteuer noch der Körperschaftssteuer.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40025370","since":"1957-03-29"} -->
+
+§ 8. Die Verteilung der Mittel der „Sammelstellen“ wird unter Berücksichtigung der in Artikel 26 § 2 des Staatsvertrages vorgesehenen Widmung und der Bestimmungen des § 8 Abs. 3 des Siebenten Rückstellungsgesetzes, BGBl. Nr. 207/1949 durch ein besonderes Bundesgesetz geregelt werden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40025371","since":"1957-03-29"} -->
+
+§ 9. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
