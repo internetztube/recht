@@ -78,7 +78,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12111639","since":"1996-10-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 5. (1) Kein Anspruch auf Familienbeihilfe besteht für Kinder, die das 18. Lebensjahr vollendet haben und selbst Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400 in einem 3 500 S monatlich übersteigenden Betrag beziehen. Bei einem erheblich behinderten Kind (§ 8 Abs. 5 und 6) erhöht sich dieser Betrag auf die Höhe des Richtsatzes gemäß § 293 Abs. 1 lit. a, bb im Zusammenhang mit Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955. Bei der Ermittlung der Einkünfte des Kindes bleiben außer Betracht:
+§ 5. (1) Kein Anspruch auf Familienbeihilfe besteht für Kinder, die das 18. Lebensjahr vollendet haben und selbst Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, beziehen, die den Betrag nach § 5 Abs. 2 lit. c des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, monatlich übersteigen. Bei einem erheblich behinderten Kind (§ 8 Abs. 5 und 6) erhöht sich dieser Betrag auf die Höhe des Richtsatzes gemäß § 293 Abs. 1 lit. a, bb im Zusammenhang mit Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955. Bei der Ermittlung der Einkünfte des Kindes bleiben außer Betracht:
 - a) die durch Gesetz als einkommensteuerfrei erklärten Bezüge,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
 - c) Waisenpensionen und Waisenversorgungsgenüsse,
