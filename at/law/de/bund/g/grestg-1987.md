@@ -147,10 +147,10 @@ Abgabenerklärung
 - 3. ein anderer als der Erwerber des Grundstückes dem Veräußerer nachträglich eine Leistung als Gegenleistung dafür gewährt, daß der Veräußerer dem Erwerber das Grundstück überläßt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12057382","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 11","id":"NOR12057842","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 Befugnis zur Selbstberechnung
-§ 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12 bis 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, mit Ausnahme von gemäß § 3 Abs. 1 Z 2 und 3 steuerbefreiten Erwerbsvorgängen, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§ 10) erfolgt. Sie sind weiters befugt, für solche Erwerbsvorgänge eine Erklärung gemäß § 12 auszustellen. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen.
+§ 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12 bis 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, ausgenommen gemäß § 3 Abs. 1 Z 2 steuerbefreite Erwerbe von Todes wegen sowie die gemäß § 3 Abs. 1 Z 3 steuerbefreiten Erwerbsvorgänge, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§ 10) erfolgt. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen. Für Grundstücksschenkungen unter einer Auflage sowie für Grundstücksschenkungen, die teils entgeltlich und teils unentgeltlich sind, ist eine Selbstberechnung nur dann zulässig, wenn auch die Schenkungssteuer vom Parteienvertreter selbst berechnet wird (§ 23a des Erbschafts- und Schenkungssteuergesetzes 1955).
 (2) Das für die Erhebung der Steuer sachlich zuständige Finanzamt, von dessen Bereich aus der Parteienvertreter seine Berufstätigkeit vorwiegend ausübt, kann die Befugnisse gemäß Abs. 1 mit Bescheid aberkennen, wenn der Parteienverteter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen der §§ 13 bis 15 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Sie ist hinsichtlich des Amtsbereiches aller sachlich zuständigen Finanzämter wirksam. Von der Aberkennung sowie von deren Aufhebung sind die vier Präsidenten der Oberlandesgerichte zu verständigen. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 28/1999)
 
@@ -210,13 +210,14 @@ Nichtfestsetzung oder Abänderung der Steuer
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12057387","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 18","id":"NOR12057843","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 Übergangsbestimmungen und Aufhebung
 bisheriger Rechtsvorschriften
 § 18. (1) Die Bestimmungen dieses Bundesgesetzes sind auf alle Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1987 verwirklicht werden. Andere Rechtsvorschriften, die eine Grunderwerbsteuerbefreiung vorsehen, sind für Erwerbsvorgänge, die nach dem 30. Juni 1987 verwirklicht werden, nicht mehr anzuwenden. Die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten grunderwerbsteuerlichen Begünstigungen bleiben unberührt. Die in den §§ 2 und 10 des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der jeweils geltenden Fassung, enthaltenen Grunderwerbsteuerbefreiungen finden auf Erwerbsvorgänge Anwendung, bei welchen die der Verschmelzung oder Einbringung zugrunde zu legende Bilanz der übertragenden Gesellschaft oder des Einbringenden auf einen Zeitpunkt aufgestellt ist, der vor dem 1. Juli 1987 liegt.
 (2) Auf vor dem 1. Juli 1987 verwirklichte Erwerbsvorgänge sind die bis zum Inkrafttreten dieses Gesetzes in Geltung stehenden gesetzlichen Vorschriften anzuwenden. Dies gilt insbesondere, wenn für einen vor dem 1. Juli 1987 verwirklichten, steuerbefreiten Erwerbsvorgang die Steuerschuld oder ein Erhebungsgrund für die Steuer nach dem 30. Juni 1987 entsteht oder wenn der Erwerb von Ersatzgrundstücken für vor dem 1. Juli 1987 bewirkte Enteignungen oder eingetretene Schadensfälle im Sinne des § 3 Z 6 und Z 7 Grunderwerbsteuergesetz 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, nach dem 30. Juni 1987 erfolgt.
 (2a) Die §§ 11 Abs. 1, 13 Abs. 1 und 14 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999, sind auf Erwerbsvorgänge anzuwenden, für die die Selbstberechnung nach dem 30. Juni 1999 erfolgt.
+(2b) § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 ist auf Erwerbsvorgänge anzuwenden, die nach dem 31. Dezember 1999 verwirklicht werden.
 (3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
