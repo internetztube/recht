@@ -402,14 +402,14 @@ Unterlagen
 - 3. die durchzuliefernde Person transportunfähig wird.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12039073","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 50","id":"NOR40059112","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
-IV. HAUPTSTÜCK
-Rechtshilfe für das Ausland
-ERSTER ABSCHNITT
-Voraussetzungen
-Allgemeiner Grundsatz
-§ 50. (1) In Strafsachen einschließlich der Verfahren zur Anordnung vorbeugender Maßnahmen und zum Ausspruch einer vermögensrechtlichen Anordnung sowie der Angelegenheiten der Tilgung und des Strafregisters, der Verfahren über die Entschädigung für strafgerichtliche Anhaltung und Verurteilung, der Gnadensachen und der Angelegenheiten des Straf- und Maßnahmenvollzuges kann nach den Bestimmungen dieses Bundesgesetzes auf Ersuchen einer ausländischen Behörde Rechtshilfe geleistet werden.
+**IV. HAUPTSTÜCK**
+**Rechtshilfe für das Ausland**
+**ERSTER ABSCHNITT**
+**Voraussetzungen**
+**Allgemeiner Grundsatz**
+§ 50. (1) In Strafsachen einschließlich der Verfahren zur Anordnung vorbeugender Maßnahmen und zum Ausspruch einer vermögensrechtlichen Anordnung sowie der Angelegenheiten der Tilgung und des Strafregisters, der Verfahren über die Entschädigung für strafgerichtliche Anhaltung und Verurteilung, der Gnadensachen und der Angelegenheiten des Straf- und Maßnahmenvollzuges kann nach den Bestimmungen dieses Bundesgesetzes auf Ersuchen einer ausländischen Behörde Rechtshilfe geleistet werden. Ohne ein solches Ersuchen ist eine Datenübermittlung an eine ausländische Behörde nach Maßgabe des § 59a zulässig.
 (2) Als Behörde im Sinn des Abs. 1 ist ein Gericht, eine Staatsanwaltschaft oder eine in Angelegenheiten des Straf- oder Maßnahmenvollzuges tätige Behörde anzusehen.
 (3) Rechtshilfe im Sinn des Abs. 1 ist jede Unterstützung, die für ein ausländisches Verfahren in einer strafrechtlichen Angelegenheit gewährt wird. Sie umfaßt auch die Genehmigung von Tätigkeiten im Rahmen von grenzüberschreitenden Observationen auf Grund zwischenstaatlicher Vereinbarungen.
 
@@ -454,12 +454,12 @@ Unzulässigkeit der Rechtshilfe
 (2) Die Überstellung unterbricht den Vollzug der Untersuchungs- oder Strafhaft oder der vorbeugenden Maßnahme nicht.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40012094","since":"2000-11-01","amended_by":"BGBl. I Nr. 108/2000"} -->
+<!-- {"label":"§ 55","id":"NOR40059113","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
 
 ZWEITER ABSCHNITT
 Zuständigkeit und Verfahren
 Zuständigkeit zur Erledigung eines Rechtshilfeersuchens
-§ 55. (1) Zur Erledigung eines Rechtshilfeersuchens ist unbeschadet der Abs. 2 und 3 das Bezirksgericht, in den Fällen, in denen die Entscheidung nach der Strafprozeßordnung 1975 der Ratskammer vorbehalten ist oder in denen um eine Durchsuchung, Beschlagnahme, einstweilige Verfügung oder einen Beschluss nach § 145a StPO ersucht wird, der Gerichtshof erster Instanz zuständig, in dessen Sprengel die Rechtshilfehandlung vorzunehmen ist. Die §§ 23 und 24 des Jugendgerichtsgesetzes 1988 sind sinngemäß anzuwenden. Wird um Genehmigung einer grenzüberschreitenden Observation ersucht, so ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel die Grenze voraussichtlich überschritten werden wird; im Fall einer Observation in einem nach Österreich einfliegenden Luftfahrzeug aber der Gerichtshof, in dessen Sprengel der Ort der Landung liegt. Auskünfte über ein Strafverfahren, über die Vollstreckung einer Freiheitsstrafe oder vorbeugenden Maßnahme hat das zuständige Gericht zu erteilen, für Ersuchen um Überlassung von Akten ist die Stelle zuständig, von der die Akten geführt werden. Soll eine im Gefangenenhaus eines Gerichtshofes in Haft befindliche Person vernommen werden, so ist dieser Gerichtshof zuständig. Ist nach diesen Bestimmungen eine Zuständigkeit nicht feststellbar, so ist das Bezirksgericht Innere Stadt Wien, in den Fällen, in denen die Entscheidung dem Gerichtshof erster Instanz vorbehalten ist, das Landesgericht für Strafsachen Wien zuständig.
+§ 55. (1) Zur Erledigung eines Rechtshilfeersuchens ist unbeschadet der Abs. 2 und 3 das Bezirksgericht, in den Fällen, in denen die Entscheidung nach der Strafprozeßordnung 1975 der Ratskammer vorbehalten ist oder in denen um eine Durchsuchung, Beschlagnahme, einstweilige Verfügung, einen Beschluss nach § 145a StPO oder einen Beschluss nach § 149b StPO ersucht wird, der Gerichtshof erster Instanz zuständig, in dessen Sprengel die Rechtshilfehandlung vorzunehmen ist. Die §§ 23 und 24 des Jugendgerichtsgesetzes 1988 sind sinngemäß anzuwenden. Wird um Genehmigung einer grenzüberschreitenden Observation ersucht, so ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel die Grenze voraussichtlich überschritten werden wird; im Fall einer Observation in einem nach Österreich einfliegenden Luftfahrzeug aber der Gerichtshof, in dessen Sprengel der Ort der Landung liegt. Auskünfte über ein Strafverfahren, über die Vollstreckung einer Freiheitsstrafe oder vorbeugenden Maßnahme hat das zuständige Gericht zu erteilen, für Ersuchen um Überlassung von Akten ist die Stelle zuständig, von der die Akten geführt werden. Soll eine im Gefangenenhaus eines Gerichtshofes in Haft befindliche Person vernommen werden, so ist dieser Gerichtshof zuständig. Ist nach diesen Bestimmungen eine Zuständigkeit nicht feststellbar, so ist das Bezirksgericht Innere Stadt Wien, in den Fällen, in denen die Entscheidung dem Gerichtshof erster Instanz vorbehalten ist, das Landesgericht für Strafsachen Wien zuständig.
 (2) Befindet sich eine zu überstellende Person in Strafhaft oder im Maßnahmenvollzug, so entscheidet über das Ersuchen um Überstellung das im § 16 des Strafvollzugsgesetzes bezeichnete Gericht durch einen Einzelrichter, ansonsten das Gericht, auf dessen Anordnung die Haft beruht. Die Entscheidung ist dem Bundesministerium für Justiz mitzuteilen. Der Bundesminister für Justiz hat die Überstellung abzulehnen, wenn einer der in den §§ 2 und 3 Abs. 1 angeführten Umstände vorliegt. Die Überstellung zu dem in Betracht kommenden Grenzübergang oder zu dem sonst vereinbarten Übergabeort hat durch Justizwachebeamte zu erfolgen.
 (3) Soll eine in einem anderen Staat in Haft befindliche Person zur Vornahme wichtiger Untersuchungshandlungen, insbesondere zum Zweck ihrer Vernehmung oder Gegenüberstellung, durch das Gebiet der Republik Österreich in einen dritten Staat überstellt werden, so sind die §§ 44, 47 und 49 sinngemäß anzuwenden.
 
@@ -493,6 +493,25 @@ Rechtshilfehandlungen
 - 1. wenn sich die zur Rechtshilfehandlung zugelassene Person nach Abschluß der Rechtshilfehandlung länger als fünfzehn Tage auf dem Gebiet der Republik Österreich aufhält, obwohl sie es verlassen konnte und durfte, oder
 - 2. wenn sie nach Verlassen des Gebietes der Republik Österreich freiwillig zurückkehrt oder rechtmäßig zurückgebracht wird.
 (3) Befindet sich eine zur Rechtshilfehandlung zugelassene Person im Ausland in Haft, so kann sie auf Ersuchen des anderen Staates übernommen werden, wenn die Haft auf der Verurteilung eines zuständigen Gerichtes beruht oder ein auch nach österreichischem Recht anerkannter Haftgrund besteht. Die überstellte Person ist im Inland in Haft zu halten und nach Durchführung der Rechtshilfehandlung unverzüglich zurückzustellen.
+
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR40059114","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
+
+**Datenübermittlung ohne Ersuchen**
+§ 59a. (1) Gerichte und Staatsanwaltschaften können auch ohne Vorliegen eines Rechtshilfeersuchens personenbezogene Daten auf der Grundlage einer zwischenstaatlichen Vereinbarung an Justizbehörden eines anderen Staats übermitteln, soweit
+- 1. die Informationen auslieferungsfähige Handlungen betreffen,
+- 2. eine Übermittlung dieser Informationen an ein inländisches Gericht oder an eine inländische Staatsanwaltschaft auch ohne Ersuchen zulässig wäre, und
+- 3. auf Grund bestimmter Tatsachen anzunehmen ist, dass durch den Inhalt der Informationen
+  - a) ein Strafverfahren in dem anderen Staat eingeleitet,
+  - b) ein bereits eingeleitetes Strafverfahren gefördert oder
+  - c) eine Straftat von erheblicher Bedeutung verhindert oder eine unmittelbare und ernsthafte Gefahr für die öffentliche Sicherheit abgewehrt werden kann.
+(2) Die Übermittlung gemäß Abs. 1 hat unter der Bedingung zu erfolgen, dass
+- 1. die übermittelten Daten ohne vorherige Zustimmung der übermittelnden Behörde zu keinem anderen als dem der Übermittlung zugrunde liegenden Zweck verwendet werden;
+- 2. die übermittelten Daten von der empfangenden Behörde unverzüglich zu löschen oder richtig zu stellen sind, sobald
+  - a) sich die Unrichtigkeit der Daten ergibt,
+  - b) die übermittelnde Behörde mitteilt, dass die Daten rechtswidrig ermittelt oder übermittelt worden sind, oder
+  - c) sich ergibt, dass die Daten nicht oder nicht mehr zu dem der Übermittlung zugrunde liegenden Zweck benötigt werden;
+- 3. die empfangende Behörde die übermittelnde Behörde unverzüglich über eine von ihr festgestellte Unrichtigkeit übermittelter Daten zu informieren hat.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40050427","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
