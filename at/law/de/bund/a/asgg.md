@@ -962,7 +962,7 @@ Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40034190","since":"2002-08-10","amended_by":"BGBl. I Nr. 118/2002"} -->
+<!-- {"label":"§ 98","id":"NOR40053912","since":"2004-07-16","amended_by":"BGBl. I Nr. 82/2004"} -->
 
 FÜNFTES HAUPTSTÜCK
 Schluß- und Übergangsbestimmungen
@@ -977,6 +977,7 @@ Inkrafttreten
 (8) § 4 Abs. 1 Z 1 lit. e und § 65 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/1999 treten mit 1. Jänner 2000 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 1999 ereignen.
 (9) § 40 Abs. 1 Z 4 und § 66 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2001 treten mit 1. August 2001 in Kraft.
 (9) § 65 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 tritt mit 1. Jänner 2002 in Kraft. Für Rechtsstreitigkeiten über Ansprüche auf Grund von Geburten vor dem 1. Jänner 2002 ist § 65 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/1999 weiter anzuwenden.
+(10) § 5c und § 50 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2004 treten mit dem 8. Oktober 2004 in Kraft.
 (10) § 50 Abs. 1 Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird.
 (11) § 49a in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2002 tritt mit 1. August 2002 in Kraft.
 (12) § 93 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2002 tritt mit 1. Jänner 2003 in Kraft.
