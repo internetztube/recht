@@ -63,7 +63,7 @@ Eignungsausbildung
 (4) Der zuständige Bundesminister kann den Teilnehmer jederzeit ohne Begründung von der weiteren Teilnahme an der Eignungsausbildung ausschließen.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR12103568","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 2c","id":"NOR12103578","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
@@ -186,7 +186,7 @@ Entlohnungsgruppe d = mittlerer Dienst,
 Entlohnungsgruppe e = Hilfsdienst.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12103569","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 11","id":"NOR12103579","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
 
 Monatsentgelt des Entlohnungsschemas I
 § 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
@@ -251,7 +251,7 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 § 4 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12103570","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 14","id":"NOR12103580","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
 
 Monatsentgelt des Entlohnungsschemas II
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
@@ -386,7 +386,7 @@ Entlohnung der nicht vollbeschäftigten Vertragsbediensteten
 § 21. Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsentgeltes und der Haushaltszulage.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12103571","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 22","id":"NOR12103582","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
 
 Nebengebühren und Zulagen
 § 22. (1) Für die Nebengebühren gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Haushaltszulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht.
@@ -452,7 +452,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12103196","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 26","id":"NOR12104007","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 und 8 - dem Tag der Anstellung vorangesetzt werden:
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
@@ -484,7 +484,7 @@ Als Laufzeit des Sommersemesters ist die Zeit vom 1. Jänner bis zum 30. Juni, a
 (3) Zeiten gemäß Abs. 1 lit. b, in denen der Vertragsbedienstete eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können mit Zustimmung des Bundeskanzleramtes und des Bundesministeriums für Finanzen im öffentlichen Interesse so weit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Vertragsbediensteten von besonderer Bedeutung ist.
 (4) Zeiträume, in die die nachstehend angeführten Zeiten fallen, sind von einer Voransetzung nach Abs. 1 ausgeschlossen:
 - 1. die Zeit, die gemäß Abs. 2 Z 1 zu berücksichtigen wäre, wenn der Vertragsbedienstete auf Grund einer solchen Beschäftigung einen Ruhegenuß bezieht, es sei denn, daß der Ruhegenuß nach den hiefür geltenden Bestimmungen wegen des bestehenden vertraglichen Dienstverhältnisses zum Bund zur Gänze ruht oder infolge der Berücksichtigung der Dienstzeit für die Ermittlung des Vorrückungsstichtages ruhen würde;
-- 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist; diese Bestimmung ist auf Karenzurlaube nach § 15 des Mutterschutzgesetzes 1979 in der geltenden Fassung nicht und auf sonstige Karenzurlaube mit der Maßgabe anzuwenden, daß diese Zeiten zur Hälfte für die Ermittlung des Vorrückungsstichtages unter sinngemäßer Anwendung des Abs. 6 zu berücksichtigen sind, soweit für diese Zeiten keine anderen Ausschlußgründe nach diesem Absatz vorliegen;
+- 2. die Dienstzeit in einem öffentlichen Dienstverhältnis, soweit sie nach den Vorschriften, die für dieses Dienstverhältnis gegolten haben, für die Vorrückung in höhere Bezüge nicht wirksam gewesen ist; diese Bestimmung ist auf Karenzurlaube nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, nicht und auf sonstige Karenzurlaube mit der Maßgabe anzuwenden, daß diese Zeiten zur Hälfte für die Ermittlung des Vorrückungsstichtages unter sinngemäßer Anwendung des Abs. 6 zu berücksichtigen sind, soweit für diese Zeiten keine anderen Ausschlußgründe nach diesem Absatz vorliegen;
 - 3. die Zeit, die im Zustand der Ämterunfähigkeit zurückgelegt worden ist.
 (5) Aus berücksichtigungswürdigen Gründen kann das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt Nachsicht von den Ausschlußbestimmungen des Abs. 4 Z 2 und 3 gewähren.
 (6) Die im Abs. 2 Z 1 und 4 lit. d und e angeführten Zeiten sind in dem Ausmaß voranzusetzen, in dem sie im Falle einer Überstellung aus der entsprechenden niedrigeren Entlohnungsgruppe in die höhere Entlohnungsgruppe gemäß § 15 für die Vorrückung anrechenbar wären, wenn sie
@@ -635,15 +635,22 @@ Sonderurlaub
 (4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR12161402","since":"1985-01-01","amended_by":"BGBl. Nr. 549/1984"} -->
+<!-- {"label":"§ 29b","id":"NOR12104008","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
 Karenzurlaub
 § 29b. (1) Dem Vertragsbediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) Die Zeit des Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
 (3) Sind für die Gewährung eines Karenzurlaubes andere als private Interessen des Vertragsbediensteten maßgebend und liegen berücksichtigungswürdige Gründe vor, so kann die zuständige Zentralstelle verfügen, daß die gemäß Abs. 2 mit der Gewährung des Karenzurlaubes verbundenen Folgen nicht oder nicht im vollen Umfang eintreten.
-(4) Für die Gewährung eines Karenzurlaubes, der ununterbrochen mehr als sechs Monate dauern soll, ausgenommen er soll im Anschluß an einen Karenzurlaub gemäß § 15 Abs. 1 des Mutterschutzgesetzes 1979 gewährt werden, sowie für eine Verfügung gemäß Abs. 3 ist die Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen erforderlich.
-(5) Die Zeit des Karenzurlaubes wird, soweit nicht gemäß Abs. 3 Günstigeres verfügt wurde, mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
-(6) Soweit dieses Bundesgesetz nichts anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach § 15 des Mutterschutzgesetzes 1979 für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
+(4) Für
+- 1. die Gewährung eines Karenzurlaubes, der ununterbrochen mehr als sechs Monate dauern soll, und
+- 2. eine Verfügung gemäß Abs. 3
+ist die Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen erforderlich.
+(5) Im Fall des Abs. 4 Z 1 ist eine solche Zustimmung nicht erforderlich, wenn der Karenzurlaub für die Betreuung eines noch nicht schulpflichtigen
+- 1. eigenen Kindes oder
+- 2. Wahl- oder Pflegekindes
+des Vertragsbediensteten gewährt wird und nicht vor Ablauf eines Jahres nach der Geburt des Kindes beginnt.
+(6) Die Zeit des Karenzurlaubes wird, soweit nicht gemäß Abs. 3 Günstigeres verfügt wurde, mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
+(7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 EKUG für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
 
 ## § 29c
 <!-- {"label":"§ 29c","id":"NOR12098097","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
@@ -733,7 +740,7 @@ Vorzeitige Auflösung des Dienstverhältnisses
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12103461","since":"1988-07-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 35","id":"NOR12104009","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
 Abfertigung
 § 35. (1) Dem Vertragsbediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
@@ -746,15 +753,18 @@ Abfertigung
 - 6. wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt (§ 34 Abs. 5);
 - 7. wenn das Dienstverhältnis einverständlich aufgelöst wird und keine Vereinbarung über die Abfertigung zustande kommt;
 - 8. wenn das Dienstverhältnis gemäß § 30 Abs. 1 lit. c oder d endet.
-(3) Abweichend vom Abs. 2 Z 3 gebührt eine Abfertigung auch dann,
-- 1. wenn eine weibliche Vertragsbedienstete innerhalb von sechs Monaten,
-  - a) nachdem sie sich verehelicht oder ein lebendes Kind geboren hat, oder
-  - b) nach der Annahme eines Kindes, das das erste Lebensjahr noch nicht vollendet hat, an Kindes Statt (§ 15 Abs. 5 Z 1 des Mutterschutzgesetzes 1979) oder nach der Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15 Abs. 5 Z 2 des Mutterschutzgesetzes 1979),
-das Dienstverhältnis kündigt;
-- 2. wenn das Dienstverhältnis
+(3) Abweichend vom Abs. 2 gebührt eine Abfertigung
+- 1. einem Vertragsbediensteten, wenn
+  - a) er verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung kündigt,
+  - b) er innerhalb von sechs Monaten nach der Geburt
+    - aa) eines eigenen Kindes,
+    - bb) eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes oder
+    - cc) eines von ihm in unentgeltliche Pflege übernommenen Kindes (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 EKUG), das im Zeitpunkt des Ausscheidens noch lebt, seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt,
+- 2. einem Vertragsbediensteten, wenn das Dienstverhältnis
   - a) bei Männern nach Vollendung des 65. Lebensjahres, bei Frauen nach Vollendung des 60. Lebensjahres oder
   - b) wegen Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung
 durch den Dienstnehmer gekündigt wird und das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat.
+Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 1 lit. b kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 lit. a der Anspruch des älteren Ehegatten, in den Fällen der Z 1 lit. b der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor.
 (4) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
 3 Jahren das Zweifache,
 5 Jahren das Dreifache,
@@ -771,7 +781,7 @@ des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses geb
 - 3. wenn der Vertragsbedienstete bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß zuzurechnen. Eine Rückerstattung gemäß § 27 Abs. 4 des Gehaltsgesetzes 1956 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
 Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dienstverhältnis im Einverständnis mit dem Dienstgeber ausschließlich deswegen beendet wurde, um ein Dienstverhältnis zum Bund einzugehen, und dieses Bundesdienstverhältnis an das beendete Dienstverhältnis unmittelbar anschließt.
 (6) Wird das Dienstverhältnis durch den Tod des Vertragsbediensteten gelöst, so tritt an die Stelle der Abfertigung ein Sterbekostenbeitrag. Dieser beträgt die Hälfte der Abfertigung. Hat das Dienstverhältnis noch nicht drei Jahre gedauert, so beträgt der Sterbekostenbeitrag das Einfache des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Haushaltszulage. Der Sterbekostenbeitrag gebührt nur den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind solche gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teil den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tod gepflegt haben.
-(7) Wird eine weibliche Vertragsbedienstete, die gemäß Abs. 3 Z 1 das Dienstverhältnis gekündigt hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat sie dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses gemäß Abs. 3 Z 1 erhaltene Abfertigung zurückzuerstatten.
+(7) Wird ein Vertragsbediensteter, der gemäß Abs. 3 Z 1 lit. a das Dienstverhältnis gekündigt oder der gemäß Abs. 3 Z 1 lit. b seinen vorzeitigen Austritt erklärt hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses gemäß Abs. 3 Z 1 lit. a oder b erhaltene Abfertigung zurückzuerstatten.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12095275","since":"1966-07-13","amended_by":"BGBl. Nr. 110/1966"} -->
@@ -822,7 +832,7 @@ der Verwendungsgruppe L 3 die Entlohnungsgruppe l 3.
 (4) § 4 Abs. 4 und 5 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12103572","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 41","id":"NOR12103583","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -873,7 +883,7 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 (2) Für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas II L sind die Bestimmungen des § 40 Abs. 2 bis 4 anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12103573","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 44","id":"NOR12103584","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
@@ -901,7 +911,7 @@ l 2b 1 I 7 092
 l 3 I 6 756
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR12104073","since":"1989-09-01","amended_by":"BGBl. Nr. 345/1989"} -->
+<!-- {"label":"§ 44a","id":"NOR12104074","since":"1990-01-01","amended_by":"BGBl. Nr. 345/1989"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -931,7 +941,7 @@ jährlich.
 (9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 643,80S jährlich.
 
 ## § 44b
-<!-- {"label":"§ 44b","id":"NOR12103575","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 44b","id":"NOR12103586","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
 
 § 44b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Lehrgängen gebührt Vertragslehrern des Entlohnungsschemas II L, die in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache leistungsdifferenzierten Unterricht erteilen, für die Dauer dieser Verwendung eine Dienstzulage. Diese Dienstzulage beträgt jährlich
 - 1. 6 019 S, wenn sie in einer Schülergruppe oder Klasse,
@@ -945,7 +955,7 @@ leistungsdifferenzierten Unterricht erteilen.
 Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abweichend vom ersten Satz gebührt die Dienstzulage an lehrgangsmäßigen Berufsschulen für die Dauer des betreffenden Schuljahres.
 
 ## § 44c
-<!-- {"label":"§ 44c","id":"NOR12103576","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 44c","id":"NOR12103587","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
 
 § 44c. (1) Vertragslehrern (Vertragserziehern) des Entlohnungsschemas II L, die im Ausmaß von mindestens drei Viertel ihrer Lehrverpflichtung als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden, gebührt - sofern nicht § 10 Abs. 9 BLVG anzuwenden ist - für die Dauer der Verwendung eine Erzieherzulage. Die Erzieherzulage beträgt jährlich
 in der Entlohnungsgruppe l 1 ........................... 36 039 S,
@@ -1041,12 +1051,12 @@ Vertragsassistenten
 (5) Außer in den Fällen des Abs. 3 können Personen als Vertragsassistenten abweichend von § 3 mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen aufgenommen werden, die die österreichische Staatsbürgerschaft nicht besitzen. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 40 des Allgemeinen Hochschul-Studiengesetzes, § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983) ist nicht erforderlich.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12103202","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 52","id":"NOR12104010","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
 Verwendungsdauer
 § 52. (1) Das Dienstverhältnis des Vertragsassistenten ist jeweils mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich.
 (2) Das Höchstausmaß der Gesamtverwendungsdauer des Vertragsassistenten beträgt vier Jahre. In die Gesamtverwendungsdauer sind bis zu einem Höchstausmaß von einem Jahr Zeiten
-- 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 sowie eines Karenzurlaubes nach § 15 des Mutterschutzgesetzes 1979 und
+- 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 sowie eines Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 EKUG und
 - 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes
 nicht einzurechnen.
 (3) Die Weiterbestellung eines gemäß § 51 Abs. 5 aufgenommenen Vertragsassistenten bedarf der Zustimmung des Bundesministers für Wissenschaft und Forschung.
@@ -1061,7 +1071,7 @@ Anwendung von Bestimmungen des BDG 1979
 - 3. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitäts(Hochschul)assistenten und für Bundeslehrer an Universitäten (Hochschulen) in Betracht kommen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12103577","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 54","id":"NOR12103588","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
 
 Monatsentgelt
 § 54. (1) Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
@@ -1114,14 +1124,13 @@ Sonderbestimmungen für Mitarbeiter im Lehrbetrieb an Universitäten
 (3) Auf Mitarbeiter im Lehrbetrieb ist der Abschnitt I mit Ausnahme des § 4 Abs. 4, des § 26, des § 30 Abs. 5 und 6 und des § 35 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt. Die Verwendung der Mitarbeiter im Lehrbetrieb bestimmt sich nach den Organisationsvorschriften.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12103207","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 57","id":"NOR12104011","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
 Verwendungsdauer und Beschäftigungsausmaß
 § 57. (1) Das Dienstverhältnis der Mitarbeiter im Lehrbetrieb ist jeweils mit einem Jahr zu befristen; eine kürzere Dauer des Dienstverhältnisses kann vereinbart werden. Das Dienstverhältnis darf insgesamt höchstens bis zu einer Gesamtverwendungsdauer von vier Jahren verlängert werden.
 (2) In die Gesamtverwendungsdauer nach Abs. 1 zweiter Satz sind bis zu einem Höchstausmaß von einem Jahr Zeiten
-- 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 sowie eines Karenzurlaubes nach § 15 des Mutterschutzgesetzes 1979 und
-- 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes
-nicht einzurechnen.
+- 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 sowie eines Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 EKUG und
+- 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes nicht einzurechnen.
 (3) Das Beschäftigungsausmaß der Mitarbeiter im Lehrbetrieb darf
 - 1. bei Studienassistenten (wissenschaftlichen oder künstlerischen Hilfskräften) die Hälfte des für Vollbeschäftige vorgeschriebenen Ausmaßes und
 - 2. bei Demonstratoren ein Drittel des für Vollbeschäftigte vorgeschriebenen Ausmaßes
@@ -1179,6 +1188,12 @@ ABSCHNITT V
 
 § 65. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
+## § 65a
+<!-- {"label":"§ 65a","id":"NOR12104012","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+
+Übergangsbestimmung zu § 35
+§ 65a. Hat eine Vertragsbedienstete eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
+
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12103216","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
@@ -1218,7 +1233,7 @@ Das Vertragsbedienstetengesetz 1948 ist in der jeweils geltenden Fassung auf Die
 (2) Gutschriften von Nebengebührenwerten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, die für Zeiträume vor dem 1. September 1988 erworben worden sind, bleiben unberührt.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161486","since":"1989-01-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12161487","since":"1990-01-01"} -->
 
 Artikel V
 (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage)
