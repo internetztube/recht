@@ -97,12 +97,12 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (4) Die unvermeidlichen Reisekosten (§ 9a), die einem Beschädigten oder Hinterbliebenen beim Bezuge, der Wiederherstellung oder Erneuerung von Körperersatzstücken, orthopädischen oder anderen Hilfsmitteln erwachsen, sind ihm nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, zu ersetzen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR12096399","since":"1978-01-01","amended_by":"BGBl. Nr. 620/1977"} -->
+<!-- {"label":"§ 5a","id":"NOR12109807","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Rehabilitation**
 § 5a. (1) Hilfe nach § 2 Z. 4 bis 6 ist, wenn hiefür nicht durch den zuständigen Träger der Sozialversicherung gesetzliche Vorsorge getroffen wurde, für Körperverletzungen und Gesundheitsschädigungen im Sinne des § 1 Abs. 2 oder dann zu leisten, wenn der Beschädigte infolge einer Handlung im Sinne des § 1 Abs. 2 eine zumutbare Beschäftigung, die den krankenversicherungsrechtlichen Schutz gewährleistet, nicht mehr ausüben kann.
 (2) Die Hilfe nach § 2 Z. 4 bis 6 gebührt unter den Voraussetzungen und in dem Umfang, in dem sie einem Versicherten oder Bezieher einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit im Sinne des § 300 des Allgemeinen Sozialversicherungsgesetzes 1955 gegenüber dem Pensionsversicherungsträger zusteht.
-(3) Das Landesinvalidenamt kann die Durchführung der Maßnahmen der Rehabilitation der Pensionsversicherungsanstalt der Arbeiter gegen Ersatz der ausgewiesenen tatsächlichen Kosten und eines entsprechenden Anteiles an den Verwaltungskosten übertragen, wenn dies zur rascheren und ökonomischeren Hilfeleistung zweckmäßig ist.
+(3) Das Bundesamt für Soziales und Behindertenwesen kann die Durchführung der Maßnahmen der Rehabilitation der Pensionsversicherungsanstalt der Arbeiter gegen Ersatz der ausgewiesenen tatsächlichen Kosten und eines entsprechenden Anteiles an den Verwaltungskosten übertragen, wenn dies zur rascheren und ökonomischeren Hilfeleistung zweckmäßig ist.
 (4) Der Bund kann unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen, beruflichen und sozialen Maßnahmen der Rehabilitation mit der Pensionsversicherungsanstalt der Arbeiter die Zahlung jährlicher Pauschbeträge als Kostenersatz vereinbaren.
 
 ## § 6
@@ -136,13 +136,13 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (6) Von der orthopädischen Versorgung (§ 2 Z 3) sind Personen ausgeschlossen, die auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen haben. Schadenersatzansprüche auf Grund bürgerlichrechtlicher Vorschriften gelten nicht als gleichartige Leistungen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12105943","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
+<!-- {"label":"§ 9","id":"NOR12109808","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Ansuchen um Hilfeleistungen und ihre Erledigung**
-§ 9. (1) Ansuchen um Hilfeleistungen sind von dem Landesinvalidenamt entgegenzunehmen, in dessen Sprengel der Leistungswerber seinen Wohnsitz hat; ist kein solcher begründet, so ist der Aufenthaltsort maßgebend. Hat der Leistungswerber seinen Wohnsitz im Ausland, hat das Landesinvalidenamt für Wien, Niederösterreich und Burgenland das Ansuchen entgegenzunehmen.
-(2) Über Ansuchen um Gewährung von Hilfeleistungen nach § 2 befindet das örtlich zuständige Landesinvalidenamt.
-(3) Das Landesinvalidenamt hat festzustellen, ob wegen des dem Ansuchen zugrunde liegenden Sachverhaltes ein gerichtliches Strafverfahren eingeleitet worden ist und, gegebenenfalls, in welcher Lage sich dieses Verfahren befindet. Die Strafgerichte erster Instanz und die Staatsanwälte haben eine entsprechende Anfrage des Landesinvalidenamtes unverzüglich zu beantworten. Hat der Staatsanwalt die Anzeige zurückgelegt oder ist er von der Verfolgung oder der Anklage zurückgetreten, so hat er die Gründe hiefür mitzuteilen. Ferner haben die Finanzämter, Sicherheitsbehörden und Sozialversicherungsträger auf Verlangen über die im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen Auskunft zu geben. Die Auskunftspflicht erstreckt sich jedoch nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden des Leistungswerbers ersichtlich sind.
-(4) Soweit die Feststellung des Sachverhaltes von Fragen abhängt, die in das Gebiet ärztlichen Fachwissens fallen, sind die laut Verzeichnis der Landesinvalidenämter bestellten ärztlichen Sachverständigen zu befragen. Andere als die laut Verzeichnis der Landesinvalidenämter bestellten Sachverständigen dürfen nur dann beigezogen werden, wenn Gefahr im Verzug ist, die erforderliche Untersuchung des Beschädigten nicht oder nur mit Erschwernissen möglich wäre oder für ein Fach keine Sachverständigen bestellt sind. Für die Entlohnung für Zeitversäumnis und Mühewaltung der ärztlichen Sachverständigen gilt der § 91 des Kriegsopferversorgungsgesetzes 1957.
+§ 9. (1) Ansuchen um Hilfeleistungen sind von dem Bundesamt für Soziales und Behindertenwesen entgegenzunehmen, in dessen Sprengel der Leistungswerber seinen Wohnsitz hat; ist kein solcher begründet, so ist der Aufenthaltsort maßgebend. Hat der Leistungswerber seinen Wohnsitz im Ausland, hat das Bundesamt für Soziales und Behindertenwesen für Wien, Niederösterreich und Burgenland das Ansuchen entgegenzunehmen.
+(2) Über Ansuchen um Gewährung von Hilfeleistungen nach § 2 befindet das örtlich zuständige Bundesamt für Soziales und Behindertenwesen.
+(3) Das Bundesamt für Soziales und Behindertenwesen hat festzustellen, ob wegen des dem Ansuchen zugrunde liegenden Sachverhaltes ein gerichtliches Strafverfahren eingeleitet worden ist und, gegebenenfalls, in welcher Lage sich dieses Verfahren befindet. Die Strafgerichte erster Instanz und die Staatsanwälte haben eine entsprechende Anfrage des Bundesamtes für Soziales und Behindertenwesen unverzüglich zu beantworten. Hat der Staatsanwalt die Anzeige zurückgelegt oder ist er von der Verfolgung oder der Anklage zurückgetreten, so hat er die Gründe hiefür mitzuteilen. Ferner haben die Finanzämter, Sicherheitsbehörden und Sozialversicherungsträger auf Verlangen über die im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen Auskunft zu geben. Die Auskunftspflicht erstreckt sich jedoch nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden des Leistungswerbers ersichtlich sind.
+(4) Soweit die Feststellung des Sachverhaltes von Fragen abhängt, die in das Gebiet ärztlichen Fachwissens fallen, sind die laut Verzeichnis der Bundesämter für Soziales und Behindertenwesen bestellten ärztlichen Sachverständigen zu befragen. Andere als die laut Verzeichnis der Bundesämter für Soziales und Behindertenwesen bestellten Sachverständigen dürfen nur dann beigezogen werden, wenn Gefahr im Verzug ist, die erforderliche Untersuchung des Beschädigten nicht oder nur mit Erschwernissen möglich wäre oder für ein Fach keine Sachverständigen bestellt sind. Für die Entlohnung für Zeitversäumnis und Mühewaltung der ärztlichen Sachverständigen gilt der § 91 des Kriegsopferversorgungsgesetzes 1957.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR12096404","since":"1978-01-01","amended_by":"BGBl. Nr. 620/1977"} -->
@@ -151,15 +151,15 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 9a. Reisekosten, die einem Hilfeleistungsempfänger (Hilfeleistungswerber) dadurch erwachsen, daß er einer Vorladung durch eine zur Durchführung dieses Bundesgesetzes berufene Stelle Folge leistet oder die ihm nach § 5 Abs. 4 entstehen, sind nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957 zu ersetzen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12105944","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
+<!-- {"label":"§ 10","id":"NOR12109809","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Beginn und Ende der Hilfeleistungen, Rückersatz**
 § 10. (1) Leistungen nach § 2 Z. 1 und 7 dürfen nur von dem Monat an erbracht werden, in dem die Voraussetzungen hiefür erfüllt sind, sofern das Ansuchen binnen sechs Monaten nach der Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 2) bzw. nach dem Tod des Beschädigten (§ 1 Abs. 5) gestellt wird. Für die Leistungen nach § 2 Z. 2 bis 6 und Z. 8 beträgt diese Frist zwei Jahre. Wird ein Ansuchen erst nach Ablauf der jeweils vorgesehenen Frist gestellt, so sind die Leistungen nach § 2 Z. 1 bis 7 von dem Monat an zu erbringen, in dem um diese angesucht wird.
 (2) Die Hilfeleistung endet, wenn sich die für die Hilfeleistung maßgebenden Umstände ändern, nachträglich ein Ausschließungsgrund (§ 8) eintritt oder nachträglich hervorkommt, daß die Voraussetzungen für eine Hilfeleistung nicht gegeben sind.
 (3) Hilfeleistungen sind nur zu erbringen, wenn sich der Empfänger vorher verpflichtet,
-- 1. jede für den Bezug der Leistung maßgebende Änderung unverzüglich dem zuständigen Landesinvalidenamt zu melden und
+- 1. jede für den Bezug der Leistung maßgebende Änderung unverzüglich dem zuständigen Bundesamt für Soziales und Behindertenwesen zu melden und
 - 2. unberechtigt empfangene Hilfeleistungen zu ersetzen, falls er den Bezug oder Fortbezug der Leistung vorsätzlich oder grob fahrlässig durch unwahre Angaben, Verschweigung maßgebender Tatsachen oder Verletzung der Meldepflicht nach Z. 1 herbeigeführt hat, dies vorbehaltlich sonstiger bürgerlich-rechtlicher Ansprüche des Bundes.
-(4) Auf die Rückforderung entgegen den Abs. 2 und 3 zu Unrecht bezogener Beträge kann das Landesinvalidenamt bei Vorliegen berücksichtigungswerter Umstände, besonders in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers oder wenn das Verfahren zur Schadloshaltung des Bundes mit Kosten oder Weiterungen verbunden wäre, die in keinem Verhältnis zum Schadensbetrage stünden, verzichten. Eine Vereinbarung über die Erstattung in Teilbeträgen ist zulässig; Stundungszinsen sind nicht vorzuschreiben.
+(4) Auf die Rückforderung entgegen den Abs. 2 und 3 zu Unrecht bezogener Beträge kann das Bundesamt für Soziales und Behindertenwesen bei Vorliegen berücksichtigungswerter Umstände, besonders in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers oder wenn das Verfahren zur Schadloshaltung des Bundes mit Kosten oder Weiterungen verbunden wäre, die in keinem Verhältnis zum Schadensbetrage stünden, verzichten. Eine Vereinbarung über die Erstattung in Teilbeträgen ist zulässig; Stundungszinsen sind nicht vorzuschreiben.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12096406","since":"1972-09-01"} -->
@@ -197,13 +197,13 @@ _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161236","since":"1978-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161584","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **ARTIKEL II**
 **Übergangsbestimmungen**
-(Anm.: aus BGBl. Nr. 620/1977, zu den §§ 1, 3 und 7, BGBl. Nr. 288/1972)
+**(Anm.: aus BGBl. Nr. 620/1977, zu den §§ 1, 3 und 7, BGBl. Nr. 288/1972)**
 (1) Dieses Bundesgesetz tritt am 1. Jänner 1978 in Kraft.
-(2) Personen, die auf Grund dieses Bundesgesetzes in den anspruchsberechtigten Personenkreis einbezogen werden und innerhalb von zwei Jahren nach Inkrafttreten dieses Bundesgesetzes ein Ansuchen um Hilfeleistungen beim zuständigen Landesinvalidenamt einbringen, erhalten die Hilfeleistungen nach Maßgabe der §§ 3 bis 6 des Bundesgesetzes BGBl. Nr. 288/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 330/1973, wenn die Handlung im Sinne des § 1 Abs. 2 in der Fassung des Art. I Z. 1 vor Inkrafttreten dieses Bundesgesetzes, aber nach dem 25. Oktober 1955 gesetzt worden ist, von dem Monat an, in dem die Voraussetzungen erfüllt sind, frühestens ab 1. September 1972. Wurde die Gewährung von Hilfeleistungen mangels Vorliegens der Anspruchsvoraussetzungen verweigert, ist von Amts wegen zu prüfen, ob ein Anspruch auf Hilfeleistungen nach diesem Bundesgesetz besteht. Ergibt die Prüfung, daß die Anspruchsvoraussetzungen vorliegen, sind die Hilfeleistungen rückwirkend in dem im ersten Satz angeführten Umfang von dem Monat an, in dem die Voraussetzungen erfüllt sind, frühestens jedoch ab 1. September 1972 zu bewilligen.
+(2) Personen, die auf Grund dieses Bundesgesetzes in den anspruchsberechtigten Personenkreis einbezogen werden und innerhalb von zwei Jahren nach Inkrafttreten dieses Bundesgesetzes ein Ansuchen um Hilfeleistungen beim zuständigen Bundesamt für Soziales und Behindertenwesen einbringen, erhalten die Hilfeleistungen nach Maßgabe der §§ 3 bis 6 des Bundesgesetzes BGBl. Nr. 288/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 330/1973, wenn die Handlung im Sinne des § 1 Abs. 2 in der Fassung des Art. I Z. 1 vor Inkrafttreten dieses Bundesgesetzes, aber nach dem 25. Oktober 1955 gesetzt worden ist, von dem Monat an, in dem die Voraussetzungen erfüllt sind, frühestens ab 1. September 1972. Wurde die Gewährung von Hilfeleistungen mangels Vorliegens der Anspruchsvoraussetzungen verweigert, ist von Amts wegen zu prüfen, ob ein Anspruch auf Hilfeleistungen nach diesem Bundesgesetz besteht. Ergibt die Prüfung, daß die Anspruchsvoraussetzungen vorliegen, sind die Hilfeleistungen rückwirkend in dem im ersten Satz angeführten Umfang von dem Monat an, in dem die Voraussetzungen erfüllt sind, frühestens jedoch ab 1. September 1972 zu bewilligen.
 (3) Wurde die Gewährung von Geldleistungen wegen Überschreitens der Einkommensgrenzen gemäß § 3 des Bundesgesetzes BGBl. Nr. 288/1972 in der Fassung des Bundesgesetzes BGBl. Nr. 330/1973 verweigert, ist von Amts wegen zu prüfen, ob auf Grund des § 3 in der Fassung des Art. I Z. 4 ein Anspruch auf Ersatz des Verdienst- oder Unterhaltsentganges ab Inkrafttreten dieses Bundesgesetzes besteht. Bei Zutreffen der Anspruchsvoraussetzungen ist der Ersatz des Verdienst- oder Unterhaltsentganges von Amts wegen mit Inkrafttreten dieses Bundesgesetzes gemäß § 3 in der Fassung des Art. I Z. 4 zu bewilligen.
 (4) Die Bestimmung des § 7 in der Fassung des Art. I Z. 7 ist auch dann anzuwenden, wenn die Handlung im Sinne des § 1 Abs. 2 in der Fassung des Art. I Z. 1 vor Inkrafttreten dieses Bundesgesetzes gesetzt worden ist.
 
@@ -241,11 +241,11 @@ _________________________
 - 2. hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Justiz betraut.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161550","since":"1992-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161585","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **ARTIKEL VI**
 **Übergangsbestimmungen**
-(Anm.: zu § 2, BGBl. Nr. 288/1972)
-(1) (Anm.: Die Absätze 1 bis 8 betreffen andere Rechtsvorschriften)
-(9) Über Ansuchen um Gewährung von Hilfeleistungen gemäß § 2 des Verbrechensopfergesetzes, die am 31. Dezember 1991 anhängig sind, entscheidet ab 1. Jänner 1992 das örtlich zuständige Landesinvalidenamt. Gleiches gilt für bereits bewilligte Hilfeleistungen.
-(10) (Anm.: Die Absätze 10 bis 11 betreffen andere Rechtsvorschriften)
+**(Anm.: zu § 2, BGBl. Nr. 288/1972)**
+(Anm.: Abs. 1 bis 8 betreffen andere Rechtsvorschriften)
+(9) Über Ansuchen um Gewährung von Hilfeleistungen gemäß § 2 des Verbrechensopfergesetzes, die am 31. Dezember 1991 anhängig sind, entscheidet ab 1. Jänner 1992 das örtlich zuständige Bundesamt für Soziales und Behindertenwesen. Gleiches gilt für bereits bewilligte Hilfeleistungen.
+(Anm.: Abs. 10 bis 11 betreffen andere Rechtsvorschriften)
