@@ -1093,6 +1093,17 @@ der Vollpension nicht überschreiten.
 (5) Die Gesamtpension des Beamten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2 und aus der anteiligen Pension nach Abs. 3 zusammen.
 (6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen ruhegenussfähigen Gesamtdienstzeit an der gesamten ruhegenussfähigen Gesamtdienstzeit weniger als 5% oder weniger als 12 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
 
+## § 67
+<!-- {"label":"§ 67","id":"NOR40115921","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+
+**Anwendung des APG**
+§ 67. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für den Beamten ein Pensionskonto unter Anwendung des Abschnitts 3 APG eingerichtet und geführt.
+(2) Die Einrichtung und Führung der Pensionskonten obliegt der ÖBB Dienstleistungs GmbH.
+(3) Die Abschnitte 3 und 4 des APG sind mit folgenden Maßgaben anzuwenden:
+- 1. § 11 Z 1 APG ist mit der Maßgabe anzuwenden, dass anstelle der dort genannten Beitragsgrundlagensumme die Bemessungsgrundlage für den Pensionsbeitrag bis zur monatlichen Höchstbeitragsgrundlage nach § 45 ASVG zu erfassen ist. Die Zuordnung einer Bemessungsgrundlage zu einem Kalendermonat richtet sich danach, für welchen Zeitraum die ihr zugrunde liegende Geldleistung gebührt.
+- 2. § 11 Z 2 APG ist mit der Maßgabe anzuwenden, dass die Beitragsgrundlagensumme lediglich für Zeiten nach § 8 Abs. 1 Z 2 lit. d, e und g ASVG zu erfassen ist. § 8 Abs. 1a Z 1 ASVG ist nicht anzuwenden. Die in § 52 ASVG (§ 27e GSVG, § 24e BSVG) für diese Zeiten vorgesehenen Beiträge sind - rückwirkend ab 1. Jänner 2005 - an die Bundesministerin oder den Bundesminister für Finanzen zu überweisen.
+- 3. § 11 Z 3 APG ist nicht anzuwenden.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40058625","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
