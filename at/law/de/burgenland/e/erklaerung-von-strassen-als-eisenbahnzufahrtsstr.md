@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010389","since":"1964-09-03","amended_by":"LGBl. Nr. 27/1964"} -->
+<!-- {"label":"§ 1","id":"LBG40010390","since":"1969-03-20","amended_by":"LGBl. Nr. 7/1969"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -123,7 +123,7 @@ Bahnhöfe
 Vom Ortsausgang bis zum Bahnhofvorplatz, 247 Meter.
 - 2. Urbersdorf:
 Von der Gemeinde Urbersdorf bis zum Bahnhofvorplatz, 76 Meter.
-- 3. Güssing: Von der Güssinger Bundesstraße nächst der Mühlbahbrücke bis zum Bahnhofvorplatz, 330 Meter.
+- 3. (aufgehoben gem. der Verordnung LGBl. Nr. 7/1969)
 G. Im Bezirk Jennersdorf
 Bahnhof
 Jennerdorf: Von der Liebauer Bundesstraße bis zum Vorplatz des Bahnhofes, 412 Meter.
