@@ -189,18 +189,20 @@ Neben den in Z 1 bis 9 genannten Arten können entsprechend dem Bedarf der Land-
 (2) Höhere land- und forstwirtschaftliche Lehranstalten für mehrere Fachrichtungen sind in Fachabteilungen zu gliedern. Soweit erforderlich, sind für die einzelnen Fachabteilungen Abteilungsvorstände zu bestellen, die der gemeinsamen Schulleitung unterstellt sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12118763","since":"1977-09-01","amended_by":"BGBl. Nr. 231/1977"} -->
+<!-- {"label":"§ 12","id":"NOR12126156","since":"1997-04-01","amended_by":"BGBl. Nr. 769/1996"} -->
 
-§ 12. Aufnahmsvoraussetzungen
-(1) Voraussetzung für die Aufnahme in eine höhere land- und forstwirtschaftliche Lehranstalt ist - soweit für Sonderformen nicht anderes bestimmt ist - die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht sowie die erfolgreiche Ablegung einer Aufnahmsprüfung, durch welche die geistige und körperliche Eignung des Schülers für die betreffende Fachrichtung festzustellen ist.
-(2) (Anm: aufgehoben durch Art. II, BGBl. Nr. 231/1977)
+Aufnahmsvoraussetzungen
+§ 12. Voraussetzung für die Aufnahme in eine höhere land- und forstwirtschaftliche Lehranstalt ist - soweit für Sonderformen nicht anderes bestimmt ist -
+- 1. der erfolgreiche Abschluß der 4. Klasse der Hauptschule, wobei das Jahreszeugnis für diese Klasse in den leistungsdifferenzierten Pflichtgegenständen in der höchsten Leistungsgruppe eine positive Beurteilung oder in der mittleren Leistungsgruppe keine schlechtere Beurteilung als „Gut'' enthält, oder
+- 2. der erfolgreiche Abschluß der 4. oder einer höheren Klasse der allgemeinbildenden höheren Schule.
+Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, die die vorstehenden Voraussetzungen in den leistungsdifferenzierten Pflichtgegenständen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Aufnahmsvoraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Aufnahmsbewerber mit dem erfolgreichen Abschluß der 8. Stufe der Volksschule haben in Deutsch, Mathematik und Lebender Fremdsprache eine Aufnahmsprüfung abzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12118764","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 13","id":"NOR12126157","since":"1997-04-01","amended_by":"BGBl. Nr. 769/1996"} -->
 
-§ 13. Reifeprüfung
-(1) Die Ausbildung an den höheren land- und forstwirtschaftlichen Lehranstalten wird durch eine Reifeprüfung abgeschlossen.
-(2) Die erfolgreiche Ablegung der Reifeprüfung an einer höheren land- und forstwirtschaftlichen Lehranstalt berechtigt zum Besuch einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+Reife- und Diplomprüfung
+§ 13. (1) Die Ausbildung an den höheren land- und forstwirtschaftlichen Lehranstalten wird durch die Reife- und Diplomprüfung abgeschlossen.
+(2) Die erfolgreiche Ablegung der Reife- und Diplomprüfung an einer höheren land- und forstwirtschaftlichen Lehranstalt berechtigt zum Besuch eine Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12118765","since":"1989-09-01","amended_by":"BGBl. Nr. 328/1988"} -->
