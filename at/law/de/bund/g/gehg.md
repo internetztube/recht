@@ -23,7 +23,7 @@ language_status: "official"
 (3) Der Abschnitt I dieses Bundesgesetzes findet auf alle Beamten Anwendung, soweit nicht in den folgenden Abschnitten etwas anderes bestimmt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12109197","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 2","id":"NOR12111206","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Besoldungsrechtliche Einteilung der Beamten
 § 2. Die Bezüge der Beamten richten sich nach der Zugehörigkeit zu einer der folgenden Besoldungsgruppen:
@@ -153,7 +153,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65a des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40020198","since":"1996-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40020199","since":"1996-05-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -500,7 +500,7 @@ monatlich, jedenfalls aber die Kosten eines vom Beamten zu benützenden innerst�
 (9) Der Fahrtkostenzuschuß gilt als Aufwandsentschädigung.
 
 ## § 20c
-<!-- {"label":"§ 20c","id":"NOR40020204","since":"1995-05-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 20c","id":"NOR40020205","since":"1996-05-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Jubiläumszuwendung
 § 20c. (1) Dem Beamten kann aus Anlaß der Vollendung einer Dienstzeit von 25 und 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Die Jubiläumszuwendung beträgt bei einer Dienstzeit von 25 Jahren 200 vH und bei einer Dienstzeit von 40 Jahren 400 vH des Monatsbezuges, der der besoldungsrechtlichen Stellung des Beamten in dem Monat entspricht, in den das Dienstjubiläum fällt.
@@ -2809,7 +2809,7 @@ Vergütung im militärluftfahrttechnischen Dienst
 (4) Bei der Anwendung der Überstellungsbestimmungen gilt die für Militärpersonen der Verwendungsgruppen M BO 1 oder M ZO 1 an Stelle einer Hochschulbildung vorgeschriebene besondere Ausbildung als abgeschlossenes Hochschulstudium.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12110198","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 103","id":"NOR12113912","since":"1996-05-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 ABSCHNITT IX
 Beamte der Post- und Telegraphenverwaltung
@@ -2858,7 +2858,7 @@ Außerordentliche Vorrückung und Dienstalterszulage
 (3) Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12111216","since":"1996-01-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 105","id":"NOR12111217","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Dienstzulage, Dienstabgeltung
 § 105. (1) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
@@ -3071,7 +3071,7 @@ und dem für die vertretungsweise ausgeübte Funktion vorgesehenen, insgesamt h�
 (11) Gebührt die Dienstabgeltung nur für einen Teil des Monats oder ändert sich im Laufe des Monats die Höhe der Dienstabgeltung, so entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Dienstabgeltung.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12110200","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 106","id":"NOR12111220","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Verwendungszulage, Verwendungsabgeltung und Ergänzungszulage
 § 106. (1) Dem Beamten der Post- und Telegraphenverwaltung gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd auf einem Arbeitsplatz einer höherwertigen Verwendungsgruppe verwendet wird, ohne in diese ernannt zu sein. Diese Verwendungszulage beträgt - außer im Falle des Abs. 2 - 50 vH des Betrages, um den das Gehalt des Beamten vom Gehalt derselben Gehaltsstufe der höherwertigen Verwendungsgruppe überschritten wird.
@@ -3082,7 +3082,7 @@ Verwendungszulage, Verwendungsabgeltung und Ergänzungszulage
 (4) Wird ein Beamter, der vorübergehend auf einem Arbeitsplatz einer höheren Verwendungsgruppe seiner Besoldungsgruppe verwendet wurde, unmittelbar daran anschließend auf diesem Arbeitsplatz dauernd verwendet und würde der für die dauernde Verwendung vorgesehene Monatsbezug den für die bisherige vorübergehende Verwendung vorgesehenen Monatsbezug (zuzüglich Verwendungsabgeltung) unterschreiten, so gebührt dem Beamten eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage im Ausmaß des Unterschiedsbetrages.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12109235","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 107","id":"NOR12111221","since":"1996-05-01"} -->
 
 Überstellung
 § 107. Wird ein Beamter einer anderen Besoldungsgruppe in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung überstellt, so richtet sich seine besoldungsrechtliche Stellung nach seinem geltenden Vorrückungsstichtag. Soweit jedoch Zeiten bei der Ermittlung des Vorrückungsstichtages gemäß § 12 Abs. 6 oder 7 gekürzt worden sind, ist die besoldungsrechtliche Stellung von dem um diese bisher weggefallenen Zeiträume verbesserten Vorrückungsstichtag herzuleiten. Die §§ 8 und 10 sind in allen Fällen sinngemäß anzuwenden.
@@ -3234,7 +3234,7 @@ Nebengebühren
 (4) Verordnungen über Nebengebühren, die auf Grund dieses Bundesgesetzes für Beamte der Allgemeinen Verwaltung, Beamte in handwerklicher Verwendung, Wachebeamte oder Berufsoffiziere erlassen worden sind, gelten bei Erfüllung aller übrigen Voraussetzungen auch für die Beamten jener Besoldungsgruppen, in die die von der jeweiligen Verordnung erfaßten Beamten gemäß den §§ 254, 262 oder 269 BDG 1979 auf Antrag überzuleiten wären. Soweit dabei Ansprüche von der Zugehörigkeit zu bestimmten Verwendungsgruppen abhängen, gebühren sie auch für die gemäß § 139 Abs. 2, § 144 Abs. 1 oder § 149 Abs. 2 BDG 1979 entsprechenden Verwendungsgruppen. Nebengebühren für zeit- oder mengenmäßige Mehrleistungen gebühren jedoch nicht, wenn der Beamte ein Fixgehalt oder eine Zulage bezieht, die den Anspruch auf Abgeltung zeit- und mengenmäßiger Mehrleistungen durch Nebengebühren ausschließt.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12110204","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 114","id":"NOR12111227","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Maßnahmen für ehemals politisch Verfolgte
 § 114. (1) Die Zeit, die ein Beamter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
@@ -3351,7 +3351,7 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 (4) Im übrigen teilt die Ergänzungszulage das rechtliche Schicksal der Dienstzulage, die im Fall des Verbleibens in der Verwendungsgruppe L 2a 1 gemäß § 59 Abs. 5 Z 1 oder gemäß § 60 Abs. 1 Z 1 gebührt hätte.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR12109269","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 117","id":"NOR12111228","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 UNTERABSCHNITT C
 Beamte der Post- und Telegraphenverwaltung
@@ -3483,7 +3483,7 @@ VI bis IX 2 068
 (2) Die Verwaltungsdienstzulage gebührt nicht für Zeiträume, für die der Beamte gemäß § 131 Anspruch auf die Heeresdienstzulage hat.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12109273","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 121","id":"NOR12111569","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Verwendungszulage
 § 121. (1) Dem Beamten der Allgemeinen Verwaltung und dem Beamten in handwerklicher Verwendung gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd
@@ -3499,17 +3499,18 @@ nicht übersteigen. In der Dienstklasse III der Verwendungsgruppe A sind für di
 - 1. die Verwendungszulage nach Abs. 1 Z 1 und 2 nach der Höherwertigkeit der Leistung und
 - 2. die Verwendungszulage nach Abs. 1 Z 3 nach dem Grad der höheren Verantwortung und unter entsprechender Bedachtnahme auf die vom Beamten in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen
 zu bemessen. Die Bemessung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+(4a) Die Zahl der angeordneten Überstunden und die Menge allfälliger sonstiger Mehrdienstleistungen, die der Bemessung des unter Bedachtnahme auf die vom Beamten in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen bemessenen Teiles (Mehrleistungsanteiles) der Verwendungszulage nach Abs. 1 Z 3 zugrunde liegen, sind im Laufe des Mai 1996 für die Zeit ab 1. Juni 1996 auf 85,5% zu verringern.
 (5) Durch die Verwendungszulage nach Abs. 1 Z 3 gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten.
 (6) Die Verwendungszulage ist neu zu bemessen, wenn der Beamte befördert, überstellt oder auf einen anderen Arbeitsplatz versetzt wird.
 (7) Hat ein Beamter in einem Dienstbereich, bei dem es gemäß § 41 BDG 1979 nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, während der letzten zwölf Jahre vor seinem Übertritt oder seiner Versetzung in den Ruhestand während insgesamt 96 Monaten hindurch Anspruch auf eine Verwendungszulage nach Abs. 1 Z 3 gehabt und ist dieser Anspruch vor seinem Übertritt oder seiner Versetzung in den Ruhestand weggefallen, so ist diese Zulage nach den der letzten Bemessung zugrundeliegenden Kriterien (Anzahl der Vorrückungsbeträge oder Hundertsätze des Gehaltes der Gehaltsstufe 2 der Dienstklasse V) ruhegenußfähig.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR12110209","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 122","id":"NOR12111573","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Verwendungsabgeltung
 § 122. (1) Leistet der Beamte die im § 121 Abs. 1 erwähnten Dienste nicht dauernd, aber mindestens durch 29 aufeinanderfolgende Kalendertage, so gebührt ihm hiefür eine nicht ruhegenußfähige Verwendungsabgeltung.
 (2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 1 zu laufen.
-(3) Auf die Bemessung der Verwendungsabgeltung ist § 121 Abs. 2 bis 4, auf die Abgeltung zeit- und mengenmäßiger Mehrleistungen durch die Verwendungsabgeltung ist § 121 Abs. 5 anzuwenden.
+(3) Auf die Bemessung der Verwendungsabgeltung ist § 121 Abs. 2 bis 4a, auf die Abgeltung zeit- und mengenmäßiger Mehrleistungen durch die Verwendungsabgeltung ist § 121 Abs. 5 anzuwenden.
 (4) Gebührt die Verwendungsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Verwendungsabgeltung, so entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Verwendungsabgeltung.
 
 ## § 123
@@ -4556,7 +4557,7 @@ Verordnungen
 § 160. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12110991","since":"1995-12-16","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"§ 161","id":"NOR12111575","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Inkrafttreten
 § 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
@@ -4616,6 +4617,58 @@ des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1996,
   - b) § 74 Abs. 1 in der Fassung des Art. II Z 8,
   - c) § 91 Abs. 1 in der Fassung des Art. II Z 13
 des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1997.
+(17) Es treten in Kraft:
+  - 1. a) § 20c Abs. 3 in der Fassung,
+  - b) § 121 Abs. 4a in der Fassung des Art. 2 Z 52,
+  - c) § 122 Abs. 3 in der Fassung des Art. 2 Z 56
+des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Mai 1996,
+  - 2. a) § 30 Abs. 1 in der Fassung des Art. 2 Z 10,
+  - b) § 30 Abs. 4 in der Fassung des Art. 2 Z 13 lit. a,
+  - c) § 36 Abs. 7 in der Fassung des Art. 2 Z 16a lit. a,
+  - d) § 44 samt Überschrift in der Fassung des Art. 2 Z 17,
+  - e) § 49a samt Überschrift in der Fassung des Art. 2 Z 19,
+  - f) § 74 Abs. 1 in der Fassung des Art. 2 Z 33,
+  - g) § 74 Abs. 4 in der Fassung des Art. 2 Z 36 lit. a,
+  - h) § 77 Abs. 4 in der Fassung des Art. 2 Z 36a lit. a,
+  - i) § 91 Abs. 1 in der Fassung des Art. 2 Z 39,
+  - j) § 91 Abs. 4 in der Fassung des Art. 2 Z 42 lit. a,
+  - k) § 94 Abs. 7 in der Fassung des Art. 2 Z 43a lit. a,
+  - l) § 103 Abs. 5 in der Fassung des Art. 2 Z 44,
+  - m) § 103 Abs. 6 in der Fassung des Art. 2 Z 46 lit. a,
+  - n) § 105 Abs. 1 in der Fassung des Art. 2 Z 47,
+  - o) § 105 Abs. 4 in der Fassung des Art. 2 Z 49,
+  - p) die Überschrift zu § 113a, § 113a Abs. 1 und 2 und § 113b samt Überschrift in der Fassung,
+  - q) § 121 Abs. 4b in der Fassung des Art. 2 Z 53,
+  - r) § 122 Abs. 3 in der Fassung des Art. 2 Z 57
+des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Juni 1996,
+- 3. § 4 Abs. 5 Z 7 und (soweit sie Z 7 betrifft) Z 8, § 13 Abs. 10a und 11, § 22 Abs. 3 bis 9 und § 61 Abs. 4, 5 und 13 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. September 1996,
+- 4. § 4 Abs. 3, 4 und 5 Z 1, 2, 6, 8 (soweit sie nicht Z 7 betrifft) und 9, § 4 Abs. 7, § 51 Abs. 1, 3, 4 und 8, § 51a Abs. 2, § 53 samt Überschrift und § 53a in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Oktober 1996,
+- 5. § 121 Abs. 4a in der Fassung des Art. 2 Z 54 des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Dezember 1996,
+  - 6. a) § 30 Abs. 1 in der Fassung des Art. 2 Z 11,
+  - b) § 30 Abs. 4 in der Fassung des Art. 2 Z 13 lit. b,
+  - c) § 36 Abs. 7 in der Fassung des Art. 2 Z 16a lit. b,
+  - d) § 44 samt Überschrift in der Fassung des Art. 2 Z 18,
+  - e) § 49a samt Überschrift in der Fassung des Art. 2 Z 20,
+  - f) § 74 Abs. 1 in der Fassung des Art. 2 Z 34,
+  - g) § 74 Abs. 4 in der Fassung des Art. 2 Z 36 lit. b,
+  - h) § 77 Abs. 4 in der Fassung des Art. 2 Z 36a lit. b,
+  - i) § 91 Abs. 1 in der Fassung des Art. 2 Z 40,
+  - j) § 91 Abs. 4 in der Fassung des Art. 2 Z 42 lit. b,
+  - k) § 94 Abs. 7 in der Fassung des Art. 2 Z 43a lit. b,
+  - l) § 103 Abs. 5 in der Fassung des Art. 2 Z 45,
+  - m) § 103 Abs. 6 in der Fassung des Art. 2 Z 46 lit. b,
+  - n) § 105 Abs. 1 in der Fassung des Art. 2 Z 48,
+  - o) § 105 Abs. 4 in der Fassung des Art. 2 Z 50,
+  - p) § 113a Abs. 3 in der Fassung,
+  - q) § 121 Abs. 4b in der Fassung des Art. 2 Z 55
+des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997,
+  - 7. a) § 30 Abs. 1 in der Fassung des Art. 2 Z 12,
+  - b) § 31 Abs. 2 und 4, § 34 Abs. 5 und § 36 Abs. 8 und 11 in der Fassung,
+  - c) § 74 Abs. 1 in der Fassung des Art. 2 Z 35,
+  - d) § 87 Abs. 2 und 4 in der Fassung,
+  - e) § 91 Abs. 1 in der Fassung des Art. 2 Z 41,
+  - f) § 92 Abs. 5 und § 94 Abs. 8 in der Fassung
+des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1998.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12109248","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -4747,7 +4800,7 @@ Artikel XIV
 anzurechnen.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12161562","since":"1993-05-27"} -->
+<!-- {"label":"Art. 15","id":"NOR12161602","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 **Artikel XV**
 **(Verfassungsbestimmung)**
