@@ -1,0 +1,125 @@
+---
+title: "Begrenzung von Abwasseremissionen aus der Chlor-Alkali-Elektrolyse"
+short: "AEV Chlor-Alkali-Elektrolyse"
+type: "verordnungen"
+first_published: "BGBl. Nr. 672/1996"
+source_id: "10011009"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Begrenzung von Abwasseremissionen aus der Chlor-Alkali-Elektrolyse
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12140323","since":"1997-12-03"} -->
+
+§ 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 2 in ein Fließgewässer sind die in Anlage A festgelegten Emissionswerte vorzuschreiben. Abwasser aus Betrieben oder Anlagen gemäß Abs. 2 darf grundsätzlich nicht in eine öffentliche Kanalisation eingeleitet werden; bei unvermeidbarer Einleitung sind bei der wasserrechtlichen Bewilligung die in Anlage A festgelegten Emissionswerte vorzuschreiben. Quecksilber und Asbest dürfen im Abwasser aus einer Tätigkeit gemäß Abs. 2 nicht enthalten sein; diese Anforderung gilt als eingehalten, wenn bei keiner Tätigkeit gemäß Abs. 2 Quecksilber als Arbeitsstoff und Asbest als Hilfsstoff verwendet werden.
+(2) Abs. 1 gilt für Abwasser aus Betrieben oder Anlagen mit folgenden Tätigkeiten:
+- 1. Herstellen von Chlorgas, Wasserstoff und Natronlauge durch elektrolytische Zersetzung wäßriger Lösungen von Natriumchlorid;
+- 2. Reinigen und Abfüllen von gemäß Z 1 hergestelltem(r) Chlorgas, Wasserstoff und Natronlauge;
+- 3. Reinigen der Abluft aus Tätigkeiten gemäß Z 1 und 2 mit wäßrigen Medien einschließlich des Herstellens von Hypochloritlauge aus den in Z 1 genannten Stoffen.
+(3) Abs. 1 gilt nicht für die Einleitung von
+- 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV),
+- 2. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV),
+- 3. Abwasser aus der Schmelzflußelektrolyse von Natriumchlorid,
+- 4. häuslichem Abwasser aus Betrieben gemäß Abs. 2.
+(4) Soweit diese Verordnung keine von der AAEV abweichende Regelung enthält, gilt die AAEV ausgenommen § 4 Abs. 7 AAEV für Abwasser aus der Reinigung von Abluft und wäßrigen Kondensaten, die bei Tätigkeiten gemäß Abs. 2 anfallen.
+(5) Sofern es bei einer rechtmäßig bestehenden Abwassereinleitung gemäß Abs. 1 für die Einhaltung der Emissionswerte der Anlage A erforderlich ist, oder sofern bei einer beantragten Abwassereinleitung gemäß Abs. 1 die Einhaltung der Emissionswerte der Anlage A nicht durch andere Maßnahmen gewährleistet ist, können ua. folgende die wasserwirtschaftlichen Verhältnisse von Betrieben oder Anlagen gemäß Abs. 2 betreffende Maßnahmen entweder bei alleinigem oder bei kombiniertem Einsatz in Betracht gezogen werden (Stand der Vermeidungs-, Rückhalte- und Reinigungstechnik):
+- 1. geschlossene Kreislaufführung der Sole im Produktionsprozeß;
+Rückführung von Restsole oder von Restsalzen aus der Produktreinigung in den Produktionsprozeß; weitestgehende Kreislaufführung oder Mehrfachnutzung von Prozeßwässern;
+- 2. Einsatz wasserfreier Verfahren zur Reinigung von Abluft, aus der wassergefährdende Stoffe ins Wasser gelangen können (zB bei Chlorgas);
+- 3. konsequente Trennung des Kühlwassers vom Prozeßwasser; Verzicht auf den Einsatz von direkten Kühlverfahren;
+- 4. Vakuumerzeugung mit wasserfreien Verfahren;
+- 5. Einsatz elektronischer Prozeßleit- und -meßsysteme zur Optimierung und Überwachung des Anlagenbetriebes, zur Vergleichmäßigung des Abwasserabflusses und zur Steuerung der Reinigungsvorgänge mit dem Ziel, die Abgabe von Wassermengen und Schadstoffen zu minimieren;
+- 6. Einsatz von Ausgleichsbecken zum Abwassermengen- und Schadstofffrachtenausgleich; Einsatz physikalischer oder physikalisch-chemischer Abwasserreinigungsverfahren (Neutralisation, Sedimentation, Fällung/Flockung, Filtration, Reduktion/Oxidation);
+- 7. vom Abwasser gesonderte Entsorgung nicht weiterverwertbarer Produktionsrückstände sowie der Rückstände aus der Abwasserreinigung als Abfall.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12140324","since":"1997-12-03"} -->
+
+§ 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für die Parameter Nickel (Nr. 6), Freies Chlor (Nr. 7), Ammonium (Nr. 8) und AOX (Nr. 14) der Anlage A mit fünf Jahren gesondert zu begrenzen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12140325","since":"1997-12-03"} -->
+
+§ 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
+(2) Für einen Abwasserinhaltsstoff, dessen Emissionswert in Anlage A als produktionsspezifische Fracht festgelegt ist, ergibt sich die höchstzulässige Tagesfracht aus der Multiplikation dieses Emissionswertes mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesproduktionskapazität für Chlorgas einer Anlage gemäß § 1 Abs. 2 (ausgedrückt in Tonnen Cl tief 2 pro Tag).
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12140326","since":"1997-12-03"} -->
+
+§ 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
+(2) Für die Eigenüberwachung gilt:
+- 1. Ein Emissionswert für einen Abwasserparameter Nr. 2, 3 oder 5 bis 12 der Anlage A gilt als eingehalten, wenn bei fünf aufeinanderfolgenden Messungen vier Meßwerte nicht größer sind als der Emissionswert und lediglich ein Meßwert den Emissionswert um nicht mehr als 50% überschreitet („4 von 5“-Regel).
+- 2. Beim Parameter Temperatur ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der Höchstwert darf das 1,2fache des Emissionswertes nicht überschreiten.
+- 3. Beim Parameter pH-Wert ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der Emissionsbereich darf um max. 0,5 pH-Einheiten über- oder unterschritten werden.
+- 4. Bei kontinuierlicher Messung der Parameter Temperatur und pH-Wert ist die „4 von 5“-Regel durch die 80%-Unterschreitung über die Abwasserablaufzeit eines Tages zu ersetzen.
+(3) Für die Fremdüberwachung gilt:
+- 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 14 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
+- 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
+(4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anlage B enthaltenen Methodenvorschriften durchzuführen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12140327","since":"1997-12-03"} -->
+
+§ 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von zehn Jahren den Emissionsbegrenzungen des § 1 Abs. 1 hinsichtlich Quecksilber und Asbest sowie den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
+(2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12140328","since":"1997-12-03"} -->
+
+**Anlage A**
+**Emissionsbegrenzungen gemäß § 1**
+**Anforderungen an Einleitungen in ein Fließgewässer**
+| A.1 Allgemeine Parameter |
+| 1. | Temperatur | 30 °C |
+| 2. | Toxizität |
+| 2.1 | Bakterientoxizität GL | 4 |
+| 2.2 | Fischtoxizität GF |
+| a) |
+| 3. | Abfiltrierbare Stoffe | 30 mg/l |
+| b) |
+| 4. | pH-Wert | 6,5–8,5 |
+| A.2 Anorganische Parameter |
+| 5. | Eisen | 2,0 mg/l |
+| ber. als Fe |
+| 6. | Nickel | 0,5 mg/l |
+| ber. als Ni |
+| 7. | Freies Chlor | 0,2 mg/l |
+| ber. als Cl2 |
+| c) |
+| 8. | Ammonium | 10 mg/l |
+| ber. als N |
+| d) |
+| 9. | Chlorid | 20 kg/t |
+| ber. als Cl |
+| e) |
+| 10. | Sulfit | 1,0 mg/l |
+| ber. als SO3 |
+| A.3 Organische Parameter |
+| 11. | Chem. Sauerstoff- | 50 mg/l |
+| bedarf, CSB |
+| ber. als O2 |
+| f) |
+| 12. | Adsorb. org. geb. | 0,5 mg/l |
+| Halogene (AOX) |
+| ber. als Cl |
+| g) |
+- a) Im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
+- c) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor.
+- d) Die Vorschreibung ist nur bei Einsatz von Ammoniak als Extraktionsmittel für die Zellenlauge erforderlich.
+- e) Der Emissionswert bezieht sich auf die Tonne installierte Chlorgas – Produktionskapazität (ber. als Cl2).
+- f) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+- g) Durch den Parameter AOX wird der Parameter POX teilweise miterfaßt. Die Festlegung eines Emissionswertes für den Parameter POX ist derzeit nicht möglich.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR12140329","since":"1997-12-03"} -->
+
+**Anlage B**
+**Methodenvorschriften gemäß § 4**
+1. Die Parameter Nr. 2, 5, 6, 8, 9, 11 und 12 der Anlage A sind an Hand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen.
+2. Die Parameter Nr. 1, 3, 4, 7 und 10 der Anlage A sind an Hand einer Stichprobe zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
+3. Die Emissionswerte der Parameter Nr. 3, 5, 6, 11 und 12 der Anlage A beziehen sich auf Gesamtgehalte.
