@@ -4218,15 +4218,12 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (10) (Anm.: Gegenstandslos.)
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40023215","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"Art. 7","id":"NOR40050447","since":"2004-03-02"} -->
 
 **Artikel VII**
-**(Anm.: aus BGBl. I Nr. 105/1997, zu den §§ 139, 149c, 151, 162a, 252, 271, 281, 345, und 468, BGBl. Nr. 631/1975)**
-(1) Der Art. I mit Ausnahme des § 149d Abs. 1 Z 3 und des VII. Abschnittes des XII. Hauptstückes der StPO und der darauf Bezug nehmenden Bestimmungen sowie die Art. II bis IV dieses Bundesgesetzes treten mit 1. Jänner 1998 in Kraft. Der VII. Abschnitt des XII. Hauptstückes der StPO und die darauf Bezug nehmenden Bestimmungen sowie der Art. VI dieses Bundesgesetzes treten mit 1. Oktober 1997, § 149d Abs. 1 Z 3 und die darauf Bezug nehmenden Bestimmungen mit 1. Juli 1998 in Kraft.
-(1a) Der Art. I (Anm.: richtig: Art. VII) in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2001 tritt mit 1. Jänner 2002 in Kraft.
-(2) Im Zusammenhang mit Art. I, V und VI dieses Bundesgesetzes können bereits von dem der Kundmachung folgenden Tag an organisatorische und personelle Maßnahmen getroffen sowie Durchführungsverordnungen erlassen werden; letztere dürfen aber erst mit dem Inkrafttreten dieses Bundesgesetzes in Wirksamkeit gesetzt werden.
-(3) Spätestens sechs Monate vor dem Außerkrafttreten nach Abs. 1 haben der Bundesminister für Inneres und der Bundesminister für Justiz dem Nationalrat einen Bericht über die Erfahrungen mit der Anwendung, Durchführung und Kontrolle der besonderen Ermittlungsmaßnahmen vorzulegen.
-(4) Mit der Vollziehung der Art. I bis IV dieses Bundesgesetzes ist der Bundesminister für Justiz, mit der Vollziehung des Art. VI der Bundesminister für Inneres betraut.
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 15/2004, zu den §§ 9, 13, 38a und 393, BGBl. Nr. 631/1975)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40033870","since":"2002-08-14"} -->
