@@ -35,6 +35,7 @@ language_status: "official"
 (2) Der Aufwandsersatz beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizei- oder Gendarmeriedienststelle ausgestattet sind, sowie bei Telefonwählgeräten 1 500 S, sofern die Alarmanlage der nächsten Polizei- oder Gendarmeriedienststelle gemeldet wurde und, sofern die Behörde eine automationsunterstützte Verarbeitung personenbezogener Daten für Verständigungen im Alarmfall beabsichtigt, der zu Verständigende und derjenige, dessen Eigentum oder Vermögen geschützt wird, einer solchen Verarbeitung zustimmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12065590","since":"1996-08-01"} -->
+<!-- {"label":"§ 5","id":"NOR12067138","since":"1998-07-17","amended_by":"BGBl. II Nr. 230/1998"} -->
 
-§ 5. Diese Verordnung tritt mit 1. August 1996 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Inneres über die Festsetzung von Pauschalbeträgen als Kostenersatz bei Fehlalarmen (Fehlalarmkostenersatz-Verordnung), BGBl. Nr. 295/1996, außer Kraft.
+§ 5. (1) Diese Verordnung tritt mit 1. August 1996 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Inneres über die Festsetzung von Pauschalbeträgen als Kostenersatz bei Fehlalarmen (Fehlalarmkostenersatz-Verordnung), BGBl. Nr. 295/1996, außer Kraft.
+(2) § 2 in der Fassung der Verordnung BGBl. II Nr. 230/1998 tritt mit 20. Juli 1998 in Kraft.
