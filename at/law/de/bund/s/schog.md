@@ -34,6 +34,12 @@ Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und ver
 **§ 26. Lehrer.**
 Die Vorschriften der §§ 13 und 20 finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR12118440","since":"1975-06-13","amended_by":"BGBl. Nr. 323/1975"} -->
+
+**§ 31. Organisationsformen**
+Der Polytechnische Lehrgang ist als selbständige Schule zu führen. Ist die Schülerzahl für die Führung als selbständige Schule zu gering, so kann der Polytechnische Lehrgang in organisatorischem Zusammenhang mit einer sonstigen allgemeinbildenden Pflichtschule geführt werden.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12118443","since":"1963-09-01"} -->
 
