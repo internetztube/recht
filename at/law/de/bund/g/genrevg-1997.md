@@ -88,11 +88,11 @@ language_status: "official"
 (2) Der vom Gericht bestellte Revisor hat Anspruch auf Ersatz der notwendigen baren Auslagen und auf angemessene Entlohnung für seine Tätigkeit. Diese von der geprüften Genossenschaft zu entrichtenden Beträge bestimmt das Gericht unter Bedachtnahme auf die Honorarempfehlungen der Kammer der Wirtschaftstreuhänder (§ 17 Abs. 2 des Wirtschaftstreuhänder-Kammergesetzes, BGBl. Nr. 20/1948).
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR12039186","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR40014495","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2000"} -->
 
 **Verantwortlichkeit des Revisors und des Revisionsverbands**
 § 10. (1) Der Revisor, seine Gehilfen, die bei der Prüfung mitwirkenden gesetzlichen Vertreter einer Prüfungsgesellschaft, die bei der Prüfung mitwirkenden gesetzlichen Vertreter des Revisionsverbands und deren Gehilfen sind zur gewissenhaften und unparteiischen Revision und zur Verschwiegenheit verpflichtet. Sie dürfen nicht unbefugt Geschäfts- oder Betriebsgeheimnisse verwerten oder weitergeben, die sie bei ihrer Tätigkeit erfahren haben. Ist eine Prüfungsgesellschaft Revisor, so besteht die Verpflichtung zur Verschwiegenheit auch gegenüber dem Aufsichtsrat der Prüfungsgesellschaft und dessen Mitgliedern.
-(2) Wer vorsätzlich oder fahrlässig seine Pflichten verletzt, ist der Genossenschaft und, wenn ein Unternehmen im Sinn des § 1 Abs. 2 geschädigt worden ist, auch diesem zum Ersatz des daraus entstandenen Schadens verpflichtet. Mehrere Personen haften als Gesamtschuldner. Die Ersatzpflicht von Personen, die fahrlässig gehandelt haben, beschränkt sich auf fünf Millionen Schilling für eine Revision; dies gilt auch, wenn an der Revision mehrere Personen beteiligt gewesen oder mehrere zum Ersatz verpflichtende Handlungen begangen worden sind, und ohne Rücksicht darauf, ob andere Beteiligte vorsätzlich gehandelt haben.
+(2) Wer vorsätzlich oder fahrlässig seine Pflichten verletzt, ist der Genossenschaft und, wenn ein Unternehmen im Sinn des § 1 Abs. 2 geschädigt worden ist, auch diesem zum Ersatz des daraus entstandenen Schadens verpflichtet. Mehrere Personen haften als Gesamtschuldner. Die Ersatzpflicht von Personen, die fahrlässig gehandelt haben, beschränkt sich auf 350 000 Euro für eine Revision; dies gilt auch, wenn an der Revision mehrere Personen beteiligt gewesen oder mehrere zum Ersatz verpflichtende Handlungen begangen worden sind, und ohne Rücksicht darauf, ob andere Beteiligte vorsätzlich gehandelt haben.
 (3) Die Ersatzpflicht kann durch Vertrag weder ausgeschlossen noch beschränkt werden. Sie verjährt in fünf Jahren ab Schadenseintritt.
 
 ## Art. 1 § 11
@@ -102,11 +102,11 @@ language_status: "official"
 § 11. Bei Meinungsverschiedenheiten zwischen dem Revisor oder dem Revisionsverband und der Genossenschaft oder einem Unternehmen im Sinn des § 1 Abs. 2 über die Auslegung und Anwendung von gesetzlichen Vorschriften sowie von Bestimmungen des Verbandsstatuts oder des Genossenschaftsvertrags über die Revision entscheidet auf Antrag des Revisors, des Revisionsverbands, der gesetzlichen Vertreter der Genossenschaft oder der gesetzlichen Vertreter des Unternehmens im Sinn des § 1 Abs. 2 das Gericht.
 
 ## Art. 1 § 12
-<!-- {"label":"Art. 1 § 12","id":"NOR12039188","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 12","id":"NOR40014543","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2000"} -->
 
 **Zwangsstrafen**
-§ 12. (1) Die Vorstandsmitglieder, die Aufsichtsratsmitglieder oder die Abwickler sind zur Befolgung der §§ 4 und 6 vom Gericht durch Zwangsstrafen bis zu 50 000 S anzuhalten.
-(2) Kommen die Vorstandsmitglieder, die Aufsichtsratsmitglieder oder die Abwickler ihrer im Abs. 1 erwähnten Pflicht nicht innerhalb von zwei Monaten nach Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nach, so ist eine weitere Zwangsstrafe bis zu 50 000 S zu verhängen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
+§ 12. (1) Die Vorstandsmitglieder, die Aufsichtsratsmitglieder oder die Abwickler sind zur Befolgung der §§ 4 und 6 vom Gericht durch Zwangsstrafen bis zu 3 500 Euro anzuhalten.
+(2) Kommen die Vorstandsmitglieder, die Aufsichtsratsmitglieder oder die Abwickler ihrer im Abs. 1 erwähnten Pflicht nicht innerhalb von zwei Monaten nach Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nach, so ist eine weitere Zwangsstrafe bis zu 3 500 Euro zu verhängen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
 
 ## Art. 1 § 13
 <!-- {"label":"Art. 1 § 13","id":"NOR12039189","since":"1998-01-01"} -->
