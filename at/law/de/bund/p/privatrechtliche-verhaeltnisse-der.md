@@ -691,6 +691,22 @@ Sind noch andere Gegenstände gemeinschaftlich mit den ausgelieferten Gütern ge
 
 § 101. Für die der See zunächst gelegenen Binnengewässer können durch Verordnung der Landesregierungen hinsichtlich des Verfahrens bei der Bergung und Hilfeleistung und hinsichtlich der zuständigen Behörden sowie hinsichtlich der Behandlung der geborgenen Gegenstände und der Festsetzung der Bergungs- und Hilfskosten die für die Seeschiffahrt geltenden Vorschriften für anwendbar erklärt werden.
 
+## § 102
+<!-- {"label":"§ 102","id":"NOR12144174","since":"1940-03-31","amended_by":"GBlÖ. Nr. 44/1940"} -->
+
+**Siebenter Abschnitt.**
+**Schiffsgläubiger.**
+§ 102. Die nachstehenden Forderungen gewähren die Rechte eines Schiffsgläubigers:
+- 1. die öffentlichen Schiffs- und Schiffahrtsabgaben, insbesondere die Brücken-, Schleusen-, Kanal- und Hafengelder;
+- 2. die aus den Dienstverträgen herrührenden Forderungen der Schiffsbesatzung, Gehalts- und Lohnforderungen für die Vergangenheit, jedoch höchstens für den Zeitraum von sechs Monaten, gerechnet von der im Zwangsversteigerungsverfahren erfolgenden Beschlagnahme des Schiffes ab.
+- 3. die Lotsengelder sowie die Bergungs- und Hilfskosten, einschließlich des Berge- und Hilfslohnes;
+die Beiträge des Schiffes zur großen Haverei;
+die Forderungen aus Geschäften, welche der Schiffer außerhalb der im § 15 bezeichneten Orte zur Abwendung einer dringenden Gefahr von Schiff oder Ladung geschlossen hat, auch wenn der Schiffer Eigentümer oder Miteigentümer des Schiffes ist;
+- 4. die Forderungen wegen Nichtablieferung oder Beschädigung der Ladungsgüter und des im § 77 bezeichneten Reisegepäcks;
+- 5. die nicht unter eine der vorigen Nummern fallenden Forderungen aus Rechtsgeschäften, welche der Schiffer als solcher kraft seiner gesetzlichen Befugnisse (§§ 15, 16) und nicht mit bezug auf eine Vollmacht geschlossen hat, sowie die nicht unter eine der vorigen Nummern fallenden Forderungen wegen Nichterfüllung oder wegen unvollständiger oder mangelhafter Erfüllung eines von dem Schiffseigner geschlossenen Vertrags, insofern dessen Ausführung zu den Dienstobliegenheiten des Schiffers gehört hat (§ 4, Nr. 2);
+die Forderungen aus dem Verschulden einer Person der Schiffsbesatzung (§ 3, § 4, Nr. 3), auch wenn dieselbe Eigentümer oder Miteigentümer des Schiffes ist;
+- 6. die Forderungen, welche der Berufsgenossenschaft nach den Vorschriften über die Unfallversicherung, der Versicherungsanstalt nach den Vorschriften über die Invalidenversicherung und den Gemeinden und Krankenkassen nach den Vorschriften über die Krankenversicherung gegen den Schiffseigner zustehen.
+
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12144175","since":"1940-01-01"} -->
 
@@ -796,12 +812,47 @@ In den Fällen der großen Haverei und des Verlustes oder der Beschädigung durc
 
 § 118. Die Verjährung beginnt mit dem Schlusse des Jahres, in welchem die Forderung fällig geworden ist.
 
+## § 119
+<!-- {"label":"§ 119","id":"NOR12144191","since":"1940-03-31","amended_by":"GBlÖ. Nr. 44/1940"} -->
+
+**Neunter Abschnitt.**
+**Schiffsregister.**
+§ 119. (1) Bei den Amtsgerichten sind Schiffsregister zu führen.
+(2) Der Reichsminister der Justiz bestimmt die Amtsgerichte, bei denen Schiffsregister zu führen sind. Er kann die Führung des Registers für die Bezirke mehrerer Amtsgerichte einem von diesen übertragen. Er trifft die näheren Bestimmungen über die sachliche Zuständigkeit der Beamten und über die Einrichtung und Führung des Schiffsregisters.
+
+## § 120
+<!-- {"label":"§ 120","id":"NOR12144192","since":"1940-03-31","amended_by":"GBlÖ. Nr. 44/1940"} -->
+
+§ 120. Das Schiffsregister ist öffentlich; die Einsicht ist einem jeden gestattet. Von den Eintragungen können gegen Erlegung der Kosten Abschriften gefordert werden, die auf Verlangen zu beglaubigen sind.
+
+## § 121
+<!-- {"label":"§ 121","id":"NOR12144193","since":"1940-03-31","amended_by":"GBlÖ. Nr. 44/1940"} -->
+
+§ 121. Zuständig für die Eintragung ist das Registergericht des Heimatortes des Schiffes.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR12144194","since":"1940-03-31","amended_by":"GBlÖ. Nr. 44/1940"} -->
+
+§ 122. Zur Eintragung in das Schiffsregister sind alle Schiffe anzumelden, deren Tragfähigkeit mehr als 20 Tonnen beträgt oder die eine eigene Triebkraft von mehr als 100 effektiven Pferdestärken haben, ferner alle Tankschiffe, Schlepper und Stoßboote, auch wenn bei ihnen diese Voraussetzungen nicht vorliegen.
+
 ## § 123
 <!-- {"label":"§ 123","id":"NOR12144195","since":"1940-01-01"} -->
 
 § 123. Die Verpflichtung zur Anmeldung liegt dem Eigentümer des Schiffes und, wenn mehrere Miteigentümer vorhanden sind, einem jeden von ihnen ob.
 Bei einer offenen Handelsgesellschaft, einer Kommanditgesellschaft oder einer Aktienkommanditgesellschaft sind die persönlich haftenden Gesellschafter, bei einer juristischen Person, einer Aktiengesellschaft, einer Gesellschaft mit beschränkter Haftung oder einer eingetrageneu (Anm.: richtig: eingetragenen) Genossenschaft die gesetzlichen Vertreter zur Anmeldung verpflichtet.
 Sind mehrere Verpflichtete vorhanden, so genügt die Anmeldung durch einen von ihnen.
+
+## § 124
+<!-- {"label":"§ 124","id":"NOR12144196","since":"1940-03-31","amended_by":"GBlÖ. Nr. 44/1940"} -->
+
+§ 124. Die Anmeldung muß enthalten:
+- 1. die Gattung und das Material sowie den Namen, die Nummer oder die sonstigen Merkzeichen des Schiffes;
+- 2. die Tragfähigkeit und bei Schiffen mit eigener Triebkraft die Stärke der Triebkraft;
+- 3. die Zeit und den Ort der Erbauung;
+- 4. den Heimatort;
+- 5. den Namen und die nähere Bezeichnung des Eigentümers oder der Miteigentümer und im letzteren Falle die Größe des Anteiles eines jeden Miteigentümers; bei Handelsgesellschaften genügt, auch soweit sie nicht juristische Personen sind, die Angabe der Firma und des Sitzes der Gesellschaft;
+- 6. den Rechtsgrund, auf welchem das Eigentum oder die Eigentumsanteile beruhen.
+Die Angaben sind glaubhaft zu machen.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR12144197","since":"1940-01-01"} -->
@@ -817,6 +868,18 @@ Die Eintragung hat die im § 124 bezeichneten Angaben und den Tag der Eintragung
 In bezug auf die Verpflichtung zur Anmeldung finden die Vorschriften der §§ 123, 124 entsprechende Anwendung. Zur Anmeldung der Veräußerung des Schiffes oder eines Anteiles an demselben ist der Erwerber verpflichtet.
 Der Schiffsbrief ist mit der Anmeldung einzureichen; die Eintragung wird auf demselben durch die Registerbehörde vermerkt.
 Im Falle der Verlegung des Heimatortes aus dem Registerbezirk hat die Registerbehörde nach Vollzug der Eintragung den Schiffsbrief mit einer beglaubigten Abschrift des Registerinhalts der neuen Registerbehörde zur Bewirkung der Eintragung zu übersenden.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR12144200","since":"1940-03-31","amended_by":"GBlÖ. Nr. 44/1940"} -->
+
+§ 128. Andere Schiffe als die im § 122 bezeichnete können zur Eintragung in das Schiffsregister angemeldet werden, wenn sie einem gewerblichen Betrieb dienen und wenn ihre Tragfähigkeit mehr als 10 Tonnen beträgt oder wenn sie eine eigene Triebkraft von wenigstens 50 effektiven Pferdestärken haben.
+Zur Anmeldung ist der Eigentümer des Schiffes berechtigt und, wenn mehrere Miteigentümer vorhanden sind, jeder von ihnen selbständig. Auf die Anmeldung und die Eintragung finden die Vorschriften der §§ 124, 125 Anwendung.
+Veränderungen in den eingetragenen Tatsachen oder Rechtsverhältnissen der nach Abs. 1 eingetragenen Schiffe sind zur Eintragung in das Schiffsregister anzumelden. §§ 126, 127 gelten entsprechend.
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR12144201","since":"1940-03-31","amended_by":"GBlÖ. Nr. 44/1940"} -->
+
+§ 129. Der Eigentümer eines nach § 128 eingetragenen Schiffes kann die Löschung des Schiffes im Schiffsregister beantragen. Sind mehrere Miteigentümer vorhanden, so bedarf es der Zustimmung aller Miteigentümer. Ist das Schiff mit einem eingetragenen Pfandrecht belastet, so bedarf es außerdem der Zustimmung des Berechtigten.
 
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12144202","since":"1940-01-01"} -->
