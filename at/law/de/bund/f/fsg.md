@@ -702,7 +702,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (4) Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind oder die Aufgaben nicht vorschriftsmäßig durchgeführt werden oder es zur Wahrung öffentlicher Interessen notwendig ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12159919","since":"1999-07-24","amended_by":"BGBl. I Nr. 134/1999"} -->
+<!-- {"label":"§ 37","id":"NOR40023443","since":"2001-08-14","amended_by":"BGBl. I Nr. 112/2001"} -->
 
 **8. Abschnitt**
 **Strafbestimmungen**
@@ -716,7 +716,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (4) Eine Mindeststrafe von 10 000 S ist zu verhängen für das Lenken eines Kraftfahrzeuges, obwohl
 - 1. die Lenkberechtigung entzogen wurde oder
 - 2. gemäß § 30 Abs. 1 ein Lenkverbot ausgesprochen wurde.
-(5) Bei einer Verwaltungsübertretung nach Abs. 3 Z 2 und 3, nach Abs. 4, sowie nach § 37a finden die Bestimmungen der §§ 21 und 50 VStG, BGBl. Nr. 52/1991, keine Anwendung.
+(5) Bei einer Verwaltungsübertretung nach Abs. 3 Z 2 und 3, nach Abs. 4, sowie nach § 37a finden die Bestimmungen der § 50 VStG, BGBl. Nr. 52/1991, keine Anwendung.
 (6) Bei Übertretung der in §§ 14 Abs. 1, 3 und 4, 19 Abs. 5 zweiter Satz und 22 Abs. 2 enthaltenen Bestimmungen sowie bei Nichterfüllung von im Führerschein eingetragenen Auflagen kann § 50 VStG mit der Maßgabe angewendet werden, daß Geldstrafen bis 1 000 S sofort eingehoben werden können.
 (7) Beim Verdacht einer Übertretung der Vorschriften dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen kann von den Organen des öffentlichen Sicherheitsdienstes und der Straßenaufsicht als vorläufige Sicherheit gemäß § 37a VStG ein Betrag bis 10 000 S festgesetzt werden.
 (8) Die eingehobenen Strafgelder fließen der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die das Strafverfahren in erster Instanz durchführt. Sie sind für die Vollziehung dieses Bundesgesetzes zu verwenden.
