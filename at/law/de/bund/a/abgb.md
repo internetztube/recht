@@ -1250,6 +1250,16 @@ Vorschriften über das Finden:
 **oder, an Mehrere veräußerten Sachen.**
 § 430. Hat ein Eigenthümer eben dieselbe bewegliche Sache an zwey verschiedene Personen, an Eine mit, an die Andere ohne Uebergabe veräußert; so gebührt sie derjenigen, welcher sie zuerst übergeben worden ist; doch hat der Eigenthümer dem verletzten Theile zu haften.
 
+## § 434
+<!-- {"label":"§ 434","id":"NOR12018161","since":"1916-04-15","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 434. Zur Übertragung des Eigentums an Liegenschaften, die in keinem Grundbuche eingetragen sind, muß eine mit den Erfordernissen der §§ 432 und 433 versehene Urkunde bei Gericht hinterlegt werden. An die Stelle der Bewilligung der Einverleibung tritt die Erklärung der Einwilligung zur Hinterlegung der Urkunde.
+
+## § 435
+<!-- {"label":"§ 435","id":"NOR12018162","since":"1916-04-15","amended_by":"RGBl. Nr. 69/1916"} -->
+
+§ 435. Dasselbe gilt auch für die Übertragung des Eigentums an Bauwerken, die auf fremdem Grund in der Absicht aufgeführt sind, daß sie nicht stets darauf bleiben sollen, soferne sie nicht Zugehör eines Baurechtes sind.
+
 ## § 438
 <!-- {"label":"§ 438","id":"NOR12018165","since":"1812-01-01"} -->
 
@@ -1328,6 +1338,15 @@ Vorschriften über das Finden:
 <!-- {"label":"§ 450","id":"NOR12018177","since":"1812-01-01"} -->
 
 § 450. Die Fälle, in welchen das Gesetz jemanden das Pfandrecht einräumt, sind am gehörigen Orte dieses Gesetzbuches und bey dem Verfahren in Concurs-Fällen angegeben. In wie fern das Gericht ein Pfandrecht einräumen könne, bestimmt die Gerichtsordnung. Soll durch die Einwilligung des Schuldners oder eines Dritten, der seine Sache für ihn verhaftet, das Pfandrecht erworben werden; so dienen die Vorschriften von Verträgen und Vermächtnissen zur Richtschnur.
+
+## § 451
+<!-- {"label":"§ 451","id":"NOR12018178","since":"1916-04-15","amended_by":"RGBl. Nr. 69/1916"} -->
+
+**Erwerbungsart des Pfandrechtes:**
+**a) durch körperliche Übergabe;**
+**b) durch Einverleibung oder gerichtliche Urkundenhinterlegung;**
+§ 451. (1) Um das Pfandrecht wirklich zu erwerben, muß der mit einem Titel versehene Gläubiger, die verpfändete Sache, wenn sie beweglich ist, in Verwahrung nehmen; und, wenn sie unbeweglich ist, seine Forderung auf die zur Erwerbung des Eigenthumes liegender Güter vorgeschriebene Art einverleiben lassen. Der Titel allein gibt nur ein persönliches Recht zu der Sache, aber kein dingliches Recht auf die Sache.
+(2) Das Pfandrecht an bücherlich nicht eingetragenen Liegenschaften (§ 434) oder an Bauwerken (§ 435) wird durch die gerichtliche Hinterlegung einer beglaubigten Pfandbestellungsurkunde erworben. Die Urkunde muß die genaue Angabe des Pfandgegenstandes und der Forderung mit einer ziffermäßig bestimmten Geldsumme, bei einer verzinslichen Forderung auch die Höhe der Zinsen; ferner die ausdrückliche Zustimmung des Verpfänders zu der gerichtlichen Hinterlegung enthalten.
 
 ## § 452
 <!-- {"label":"§ 452","id":"NOR12018179","since":"1812-01-01"} -->
