@@ -13,14 +13,14 @@ language_status: "official"
 # Pensionskassengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40010114","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40020965","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Eine Pensionskasse ist ein Unternehmen, das nach diesem Bundesgesetz berechtigt ist, Pensionskassengeschäfte zu betreiben.
 (2) Pensionskassengeschäfte bestehen in der rechtsverbindlichen Zusage von Pensionen an Anwartschaftsberechtigte und in der Erbringung von Pensionen an Leistungsberechtigte und Hinterbliebene sowie in der damit verbundenen Hereinnahme und Veranlagung von Pensionskassenbeiträgen (§ 16). Jede Pensionskasse hat Zusagen auf Alters- und Hinterbliebenenversorgung zu gewähren; zusätzlich können Zusagen auf Invaliditätsversorgung gewährt werden. Alterspensionen sind lebenslang, Invaliditätspensionen auf die Dauer der Invalidität und Hinterbliebenenpensionen entsprechend dem Pensionskassenvertrag zu leisten. Die von einer Pensionskasse auszuzahlenden Pensionen dürfen nur dann abgefunden werden, wenn
-- 1. bei Eintritt des Leistungsfalles der Barwert des Leistungsanspruches 120 000 S nicht übersteigt oder
+- 1. bei Eintritt des Leistungsfalles der Barwert des Leistungsanspruches 9 300 Euro nicht übersteigt oder
 - 2. sich eine Person, die einen Anspruch im Sinne dieses Bundesgesetzes auf eine Witwen- oder Witwerpension hat, wiederverehelicht hat. Die Betragsgrenze der Z 1 gilt in diesem Falle nicht.
-(2a) Der in Abs. 2 genannte Abfindungsgrenzbetrag von 120 000 S vermindert oder erhöht sich jeweils dann in Schritten zu 5 000 S, wenn seine Veränderung auf Grund Valorisierung mit dem entsprechend dem vom Österreichischen Statistischen Zentralamt für den Monat Juli eines Kalenderjahres verlautbarten Verbraucherpreisindex 1996 oder des an seine Stelle tretenden Indexes gegenüber dem für den Monat Jänner 1997 verlautbarten Verbraucherpreisindex 1996 den Betrag von 5 000 S übersteigt oder unterschreitet. Der neue Abfindungsgrenzbetrag gilt ab 1. Jänner des auf die Anpassung folgenden Kalenderjahres. Der Bundesminister für Finanzen hat den neuen Abfindungsgrenzbetrag sowie den Zeitpunkt, ab dem dieser wirksam wird, im Amtsblatt der Österreichischen Finanzverwaltung kundzumachen.
+(2a) Der in Abs. 2 genannte Abfindungsgrenzbetrag von 9 300 Euro vermindert oder erhöht sich jeweils dann in Schritten zu 300 Euro, wenn seine Veränderung auf Grund Valorisierung mit dem entsprechend dem von der Bundesanstalt „Statistik Österreich“ für den Monat Juli eines Kalenderjahres verlautbarten Verbraucherpreisindex 1996 oder des an seine Stelle tretenden Indexes gegenüber dem für den Monat Jänner 2002 verlautbarten Verbraucherpreisindex 1996 den Betrag von 300 Euro übersteigt oder unterschreitet. Der neue Abfindungsgrenzbetrag gilt ab 1. Jänner des auf die Anpassung folgenden Kalenderjahres. Die Finanzmarktaufsichtsbehörde (FMA) hat den neuen Abfindungsgrenzbetrag sowie den Zeitpunkt, ab dem dieser wirksam wird, im Amtsblatt der Österreichischen Finanzverwaltung kundzumachen.
 (3) Pensionskassen dürfen keine Geschäfte betreiben, die nicht mit der Verwaltung von Pensionskassen zusammenhängen.
 (4) Die Bestimmungen dieses Bundesgesetzes finden für Unternehmen der Vertragsversicherung mit Ausnahme des § 43 insoweit keine Anwendung, als sie den Pensionskassengeschäften ähnliche Geschäfte betreiben, die zu den ihnen eigentümlichen Geschäften gehören.
 (5) Für Pensionszusagen an Personen, die dem Bundesbezügegesetz (BBG) oder gleichartigen landesgesetzlichen Vorschriften unterliegen, ist das PKG mit folgenden Abweichungen anzuwenden:
@@ -114,11 +114,11 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (8) Bei der Feststellung der Stimmrechte gemäß Abs. 1, 2 und 4 ist § 92 Börsegesetz anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12088331","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 7","id":"NOR40020971","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Eigenkapital**
 § 7. (1) Jede Pensionskasse muß im Interesse der Erhaltung ihrer Funktionsfähigkeit jederzeit über das ihrem Risiko entsprechende Eigenkapital (eingezahltes Grundkapital und offene Rücklagen) verfügen. Dieses hat jederzeit zumindest 1 vH des Gesamtwertes der sich aus dem Formblatt A, Passiva, Pos. I ergebenden Deckungsrückstellung aller Veranlagungs- und Risikogemeinschaften zum letzten Bilanzstichtag abzüglich der durch Versicherungen gemäß § 20 Abs. 1 gedeckten Teile der Verpflichtungen zu betragen.
-(2) Das eingezahlte Grundkapital einer überbetrieblichen Pensionskasse hat mindestens 70 Millionen Schilling zu betragen.
+(2) Das eingezahlte Grundkapital einer überbetrieblichen Pensionskasse hat mindestens 5 Millionen Euro zu betragen.
 (3) Abs. 1 ist auf Veranlagungs- und Risikogemeinschaften mit Nachschußpflicht nicht anzuwenden.
 
 ## § 8
@@ -348,7 +348,7 @@ Bedacht zu nehmen.
 (5) Der Aktuar hat seine Tätigkeit unter Beachtung der für seine Tätigkeit maßgeblichen gesetzlichen Vorschriften und aller Fachgrundsätze nach den anerkannten Regeln der Versicherungsmathematik auszuüben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12088343","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 21","id":"NOR40020984","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Prüfaktuar**
 § 21. (1) Die Pensionskasse hat zur versicherungsmathematischen Überprüfung einen unabhängigen versicherungsmathematischen Sachverständigen (Prüfaktuar) zu bestellen. Die Bestellung obliegt dem Aufsichtsrat.
@@ -365,7 +365,7 @@ Bedacht zu nehmen.
 - 3. ob und in welchem Ausmaß und in welcher Frist der Arbeitgeber aufgetretene Deckungslücken zu schließen hat und
 - 4. ob den Versicherungserfordernissen (§ 20 Abs. 1) in angemessenem Ausmaß Rechnung getragen wurde.
 (7) Der Vorstand hat dem Prüfaktuar die zur Erfüllung seiner gesetzlichen Aufgaben notwendigen Bücher, Schriftstücke und Datenträger vorzulegen. Der Prüfaktuar kann vom Vorstand alle Aufklärungen und Nachweise verlangen, welche die sorgfältige Erfüllung seiner Prüfungspflicht erfordert.
-(8) Die Prüfungsergebnisse sind einmal jährlich in einem Prüfbericht festzuhalten und dem Vorstand und dem Aufsichtsrat der Pensionskasse sowie dem Abschlußprüfer spätestens fünf Monate nach Abschluß des Geschäftsjahres, dem Bundesminister für Finanzen spätestens sechs Monate nach Abschluß des Geschäftsjahres zuzustellen. Der Bundesminister für Finanzen hat Mindestgliederung und -inhalt des Prüfberichtes durch Verordnung festzusetzen; bei Erlassung dieser Verordnung hat er auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und auf das Interesse der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen. Der Vorstand der Pensionskasse hat den Prüfbericht oder einen vom Prüfaktuar erstellten, mit den notwendigen Informationen und Schlußfolgerungen versehenen Kurzbericht auf Verlangen unverzüglich den beitragleistenden Arbeitgebern oder den zuständigen Betriebsräten zu übermitteln.
+(8) Die Prüfungsergebnisse sind einmal jährlich in einem Prüfbericht festzuhalten und dem Vorstand und dem Aufsichtsrat der Pensionskasse sowie dem Abschlussprüfer spätestens fünf Monate nach Abschluss des Geschäftsjahres, der FMA spätestens sechs Monate nach Abschluss des Geschäftsjahres zuzustellen. Die FMA hat Mindestgliederung und -inhalt des Prüfberichtes durch Verordnung festzusetzen; bei Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an der Funktionsfähigkeit der Pensionskassen und auf das Interesse der Anwartschafts- und Leistungsberechtigten Bedacht zu nehmen. Der Vorstand der Pensionskasse hat den Prüfbericht oder einen vom Prüfaktuar erstellten, mit den notwendigen Informationen und Schlussfolgerungen versehenen Kurzbericht auf Verlangen unverzüglich den beitragleistenden Arbeitgebern oder den zuständigen Betriebsräten zu übermitteln.
 (9) Werden vom Prüfaktuar bei Wahrnehmung seiner Aufgaben Tatsachen festgestellt, auf Grund derer er
 - 1. die Funktionsfähigkeit der Pensionskasse oder die Erfüllbarkeit ihrer Verpflichtungen für nicht mehr gewährleistet oder
 - 2. Bestimmungen
@@ -377,10 +377,10 @@ so hat er diese Tatsachen mit den erforderlichen Erläuterungen dem Bundesminist
 (10) Der Bundesminister für Finanzen kann Mindestinhalt und Mindestgliederung des über die Prüfung des Geschäftsplanes und der Änderungen des Geschäftsplanes zu erstellenden Berichtes durch Verordnung festlegen, wenn dies im Sinne der Vergleichbarkeit, im Interesse der Funktionsfähigkeit der Pensionskassen oder im Interesse der Anwartschafts- und Leistungsberechtigten erforderlich ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12076924","since":"1990-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40020988","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 § 22. (1) Der Prüfaktuar ist zur gewissenhaften und unparteiischen Prüfung und Verschwiegenheit verpflichtet. Er darf nicht unbefugt Geschäfts- und Betriebsgeheimnisse verwerten, die er bei seiner Tätigkeit erfahren hat. Wer vorsätzlich oder fahrlässig seine Pflichten verletzt, ist der Pensionskasse zum Ersatz des daraus entstehenden Schadens verpflichtet.
-(2) Die Ersatzpflicht eines Prüfaktuars, der fahrlässig gehandelt hat, beschränkt sich auf 5 Millionen Schilling für eine Prüfung.
+(2) Die Ersatzpflicht eines Prüfaktuars, der fahrlässig gehandelt hat, beschränkt sich auf 350 000 Euro für eine Prüfung.
 (3) Die Ersatzpflicht nach diesen Vorschriften kann durch Vertrag weder ausgeschlossen noch beschränkt werden.
 (4) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
@@ -583,10 +583,10 @@ Die Satzung kann darüber hinaus weitere Geschäfte der Zustimmung des Aufsichts
 (4) Die Oesterreichische Nationalbank ist berechtigt, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, von den Pensionskassen Auskünfte einzuholen und ihnen Termine, Form und Gliederung der von ihnen zu liefernden Ausweise vorzuschreiben und diese Daten anonymisiert statistisch zu verarbeiten. Falls die eingeholten Auskünfte oder Unterlagen keine ausreichenden Aufschlüsse zulassen, oder falls begründete Zweifel an der Richtigkeit oder Vollständigkeit der Auskünfte oder Unterlagen bestehen, ist die Oesterreichische Nationalbank berechtigt, entsprechende Erläuterungen oder Nachweise zu verlangen. Sie hat dem Bundesminister für Finanzen den jederzeitigen automationsunterstützten Zugriff auf die von ihr erhobenen und verarbeiteten Daten über Pensionskassen zu ermöglichen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12088354","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 31","id":"NOR40020994","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Abschlußprüfer**
-§ 31. (1) Zu Abschlußprüfern von Pensionskassen dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht bestellt werden.
+§ 31. (1) Zu Abschlussprüfern von Pensionskassen dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht bestellt werden. Ausschließunggründe liegen neben den in § 271 HGB normierten Ausschließungsgründen insbesondere dann vor, wenn der Abschlussprüfer schon in den dem zu prüfenden Geschäftsjahr vorhergehenden sechs Geschäftsjahren die Pensionskasse als Abschlussprüfer geprüft hat; dies gilt in den Fällen, in denen die Prüfung nicht von einer natürlichen Person durchgeführt wird, auch für den Prüfungsleiter und diejenige Person, die den Bestätigungsvermerk unterfertigt hat.
 (2) Die Bestellung des Abschlußprüfers ist dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen. Dieser kann binnen eines Monats Widerspruch im Sinne des § 270 Abs. 3 HGB gegen die Bestellung des Abschlußprüfers erheben, wenn gesetzlich normierte Ausschließungsgründe vorliegen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden.
 (3) Werden vom Abschlußprüfer bei Wahrnehmung seiner Aufgaben Tatsachen festgestellt, auf Grund derer er die Funktionsfähigkeit der Pensionskasse oder die Erfüllbarkeit von deren Verpflichtungen für nicht mehr gewährleistet oder maßgebliche gesetzliche oder sonstige Vorschriften oder Bescheide des Bundesministers für Finanzen für verletzt erachtet, so hat er diese Tatsachen mit Erläuterungen dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen. Handelt sich es jedoch um kurzfristig behebbare, geringfügige Mängel, so ist die Anzeige erst dann zu erstatten, wenn die Pensionskasse nicht binnen einer vom Abschlußprüfer bestimmten angemessenen Frist von längstens drei Monaten die festgestellten Mängel behoben hat. Eine Anzeige ist auch dann zu erstatten, wenn die Vorstandsmitglieder eine vom Abschlußprüfer geforderte Auskunft innerhalb einer von diesem gesetzten angemessenen Frist nicht ordnungsgemäß erteilen.
 (4) Der Abschlußprüfer hat die Gesetzmäßigkeit des Jahresabschlusses und der Rechenschaftsberichte der Veranlagungs- und Risikogemeinschaften zu prüfen. Die Prüfung hat auch zu umfassen:
@@ -740,10 +740,10 @@ verlangen.
 § 44. Mitglieder des Vorstandes oder des Aufsichtsrates einer Pensionskasse dürfen Vermögenswerte weder aus dem einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögen, das von dieser Pensionskasse verwaltet wird, erwerben, noch an ein solches Vermögen verkaufen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12076948","since":"1990-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR40021003","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Verfahrens- und Strafbestimmungen**
-§ 45. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG 1950 vorgesehenen Betrages von 10 000 S der Betrag von 300 000 S.
+§ 45. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG 1950 vorgesehenen Betrages von 10 000 S der Betrag von 20 000 Euro.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12088360","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
