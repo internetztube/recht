@@ -674,7 +674,7 @@ Artikel VIb
 - 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich für die Zeit vom 1. Jänner 1996 bis zum Inkrafttreten der nächsten Novelle des Bezügegesetzes um 3,99% der Bemessungsgrundlage.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR12016273","since":"1997-01-11","amended_by":"BGBl. I Nr. 3/1997"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR12016237","since":"1997-07-04","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 ABSCHNITT III
 **Artikel VII**
@@ -701,7 +701,7 @@ ABSCHNITT III
 - 1. § 31 zweiter Satz,
 - 2. § 44 Abs. 2 zweiter Satz und
 - 3. § 44j zweiter Satz.
-(9) § 15, § 25 Abs. 6, § 26 Abs. 2, § 37, § 44b Abs. 5 und §§ 44c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
+(9) § 15, § 25 Abs. 6, § 26 Abs. 2, § 37, § 44b Abs. 5 und § 44c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
 (10) Es treten in Kraft:
 - 1. § 47b in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1995,
 - 2. § 12 Abs. 4, § 19a, § 23g Abs. 4 und § 44m Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1996.
@@ -716,6 +716,7 @@ ABSCHNITT III
 - 1. § 10 Abs. 1, § 12 Abs. 1, § 23g Abs. 1, Art. IIIb (§ 23j) samt Überschrift, § 31, § 34, § 44 Abs. 1, § 44j und § 49c in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 mit 1. Jänner 1997,
 - 2. § 2 Abs. 5 und § 18 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 und die Aufhebung des § 23c Abs. 5, des § 23h Abs. 2 und 3 und des § 23i durch das Bundesgesetz BGBl. Nr. 392/1996 mit 1. April 1997.
 (15) § 12 Abs. 4, § 19a, § 23g Abs. 4 und § 44m Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/1997 treten mit 1. Jänner 1997 in Kraft.
+(16) § 12 Abs. 2 Z 1 lit. b und Z 2 lit. b, § 12 Abs. 3 Z 6 und 7, § 23g Abs. 2 Z 2, Art. VIII und die Überschrift zu Art. IX in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 und die Aufhebung des § 12 Abs. 4 und des § 13 durch das Bundesgesetz BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
