@@ -7911,6 +7911,12 @@ für jeden Versicherungsmonat für Zeiten der Kindererziehung erhöht. Abs. 12 z
 (19) Bei der Ermittlung des Nettoeinkommens (§ 292 Abs. 3) haben die Beträge gemäß Abs. 17 außer Betracht zu bleiben.
 (20) § 299 ist für die zusätzliche Ausgleichszulage nicht anzuwenden. Der Aufwand ist vom Bund zu tragen.
 
+## § 573
+<!-- {"label":"§ 573","id":"NOR12115387","since":"1998-01-10","amended_by":"BGBl. I Nr. 6/1998"} -->
+
+§ 573. (1) § 122 Abs. 2 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 tritt mit 1. Jänner 1998 in Kraft.
+(2) § 162 Abs. 3 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 tritt rückwirkend mit 1. Juli 1997 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
