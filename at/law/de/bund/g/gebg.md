@@ -113,7 +113,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12055697","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 14","id":"NOR12055892","since":"1997-07-12","amended_by":"BGBl. I Nr. 69/1997"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -302,6 +302,8 @@ Verständigungsverfahrens;
 Grund einer auf Artikel 113 des Vertrages zur Gründung der Europäischen Gemeinschaft gestützten Verordnung;
 - 20. Einwendungen und Stellungnahmen zur Wahrung der rechtlichen
 Interessen zu Vorhaben der Errichtung oder Inbetriebnahme von Bauwerken und Anlagen aller Art sowie im Verfahren zur Genehmigung solcher Vorhaben.
+- 21. Eingaben an die parlamentarischen Organe und Einrichtungen (die
+Präsidenten des Nationalrates, die Präsidenten des Bundesrates, die parlamentarischen Ausschüsse, die Ausschußobmänner sowie die Parlamentsdirektion).
 Tarifpost
 7 Protokolle (Niederschriften)
 - 1. Protokolle, die an Stelle einer Eingabe errichtet
@@ -611,7 +613,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12055700","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 33","id":"NOR12055891","since":"1997-07-12","amended_by":"BGBl. I Nr. 69/1997"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost 1
@@ -794,15 +796,11 @@ Gewinste bestimmten Waren und geldwerten
 Leistungen .................................. 12 vH,
 sowie von den in Geld bestehenden Gewinsten . 25 vH.
 Von der Gebührenpflicht nach Z 7 sind ausgenommen:
-- Ausspielungen gemäß Z 8,
-- Glücksspiele, für die Abgaben gemäß § 28 GSpG zu entrichten sind,
-- Ausspielungen mittels Glücksspielautomaten,
-- Ausspielungen, die gemäß § 4 Abs. 3 und Abs. 5 GSpG nicht dem
-Glücksspielmonopol des Bundes unterliegen.
-8. Ausspielungen, deren Durchführung nach den
-Bestimmungen des § 14 GSpG durch Erteilung
-einer Konzession übertragen wurden, vom
-Einsatz ...................................... 16 vH.
+- - Ausspielungen gemäß Z 8,
+- - Glücksspiele, für die Abgaben gemäß § 28 GSpG zu entrichten sind,
+- - Ausspielungen mittels Glücksspielautomaten,
+- - Ausspielungen, die gemäß § 4 Abs. 3 und Abs. 5 GSpG nicht dem Glücksspielmonopol des Bundes unterliegen.
+  - 8. Ausspielungen, deren Durchführung nach den Bestimmungen des § 14 GSpG durch Erteilung einer Konzession übertragen wurden, 16 vH vom Einsatz, jedoch bei Ausspielungen gemäß § 12a GSpG in Verbindung mit § 14 GSpG von den Jahresbruttospieleinnahmen, das sind die im Kalenderjahr dem Konzessionär zugekommenen Wetteinsätze abzüglich Ausschüttungen (Gewinne).
 (2) Die Gebühren nach Abs. 1 Z 6 bis 8 sind, auch wenn eine Urkunde nicht errichtet wird, ohne amtliche Bemessung unmittelbar zu entrichten.
 (3) Die Gewinstgebühren nach Abs. 1 Z 6 II lit. b sind in der Weise zu berechnen, daß von der unter eine höhere Tarifstufe fallenden Quote nach Abzug der Gebühr nicht weniger erübrigt wird als von der höchsten unter die nächstniedrigere Tarifstufe fallenden Quote nach Abzug der dieser Quote entsprechenden Gebühr.
 (4) Werden die in Waren oder in geldwerten Leistungen bestehenden Gewinste in Geld abgelöst, so ist unbeschadet der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. a oder der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. c vom Ablösebetrag eine Gebühr von 25 v.H. zu entrichten.
