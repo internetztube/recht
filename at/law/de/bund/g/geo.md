@@ -1764,11 +1764,6 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (2) Als Dienststellen im Sinne des § 202 Abs. 2 und § 205 Abs. 2 sind alle Dienststellen des Bundes, der Länder, der Bezirke und der Gemeinden, auch die von ihnen errichteten Jugendämter, ferner die im jeweiligen Bundesfinanzgesetz als Monopole und Bundesbetriebe bezeichneten Verwaltungszweige anzusehen, jedoch nicht die erwerbswirtschaftlichen Unternehmungen der Länder, Bezirke und Gemeinden, ebenso nicht die Rechtsanwalts- und Notariatskammern. Hingegen sind die öffentlichen Notare in ihrer Eigenschaft als Gerichtskommissäre den Dienststellen des Bundes gleichgestellt.
 (3) Unter “Briefsendungen” werden im folgenden Briefe, auch Rückscheinbriefe, Postkarten, Geschäftspapiere, Drucksachen und Warenproben des inländischen Verkehres verstanden, wobei zwischen nicht eingeschriebenen (gewöhnlichen) Briefsendungen und eingeschriebenen Briefsendungen unterschieden wird.
 
-## § 202
-<!-- {"label":"§ 202","id":"NOR12004047","since":"1964-01-01"} -->
-
-§ 202. (Anm.: Aufgehoben durch Art. I, Z 1, BGBl. Nr. 334/1963)
-
 ## § 203
 <!-- {"label":"§ 203","id":"NOR12004048","since":"1953-01-01"} -->
 
