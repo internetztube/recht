@@ -2629,8 +2629,9 @@ Artikel X
 <!-- {"label":"Art. 11","id":"NOR12161475","since":"1988-07-01"} -->
 
 Artikel XI
-(Anm.: Zu § 13 Gehaltsgesetz 1956 BGBl. Nr. 54/1956)
-Kürzungen des Monatsbezuges, die gemäß § 112 Abs. 4 BDG 1979 vor dem 1. Dezember 1987 verfügt worden sind, werden durch die Neufassung dieser Gesetzesbestimmung im Art. V dieses Bundesgesetzes nicht berührt. Auf solche Kürzungen ist § 13 Abs. 2 des Gehaltsgesetzes 1956 in der bis zum 30. November 1987 geltenden Fassung weiterhin anwendbar.
+(Anm.: Zu den §§ 82a bis 82e Gehaltsgesetz 1956,
+BGBl. Nr. 54)
+Wird ein Beamter gemäß Art. VI der BDG-Novelle 1988, BGBl. Nr. 287, in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der sinngemäßen Anwendung des § 82e des Gehaltsgesetzes 1956 ergibt. § 12a Abs. 9 letzter Satz des Gehaltsgesetzes 1956 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 82c des Gehaltsgesetzes 1956 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12161476","since":"1988-07-01"} -->
