@@ -1,0 +1,734 @@
+---
+title: "Hebammengesetz"
+short: "HebG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 310/1994"
+source_id: "10010804"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Hebammengesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12137374","since":"1994-04-29"} -->
+
+1. Abschnitt
+Berufsbezeichnung
+§ 1. (1) Die Berufsbezeichnung Hebamme darf nur von Personen geführt werden, die auf Grund dieses Bundesgesetzes zur Ausübung des Hebammenberufes berechtigt sind. Sie gilt für weibliche und männliche Berufsangehörige.
+(2) Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen), die auf Grund dieses Bundesgesetzes zur Ausübung des Hebammenberufes berechtigt sind, dürfen die im Heimat- und Herkunftsstaat gültigen rechtmäßigen Ausbildungsbezeichnungen bzw. deren Abkürzung führen, sofern diese
+- 1. nicht mit der Berufsbezeichnung gemäß Abs. 1 identisch sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche Ausbildung voraussetzt und
+- 2. neben der Ausbildungsbezeichnung Name und Ort der Lehranstalt oder des Prüfungsausschusses, die/der diese Ausbildungsbezeichnung verliehen hat, angeführt werden.
+(3) Die Führung einer Berufs- oder Ausbildungsbezeichnung gemäß Abs. 1 und 2 oder die Führung anderer verwechselbarer Berufs- und Ausbildungsbezeichnungen durch hiezu nicht berechtigte Personen ist verboten.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12137375","since":"1994-04-29"} -->
+
+Tätigkeitsbereich
+§ 2. (1) Der Hebammenberuf umfaßt die Betreuung, Beratung und Pflege der Schwangeren, Gebärenden und Wöchnerin, die Beistandsleistung bei der Geburt sowie die Mitwirkung bei der Mutterschafts- und Säuglingsfürsorge.
+(2) Bei der Ausübung des Hebammenberufes sind eigenverantwortlich insbesondere folgende Tätigkeiten durchzuführen:
+- 1. Information über grundlegende Methoden der Familienplanung;
+- 2. Feststellung der Schwangerschaft, Beobachtung der normal verlaufenden Schwangerschaft, Durchführung der zur Beobachtung des Verlaufs einer normalen Schwangerschaft notwendigen Untersuchungen;
+- 3. Veranlassung von Untersuchungen, die für eine möglichst frühzeitige Feststellung einer regelwidrigen Schwangerschaft notwendig sind, oder Aufklärung über diese Untersuchungen;
+- 4. Vorbereitung auf die Elternschaft, umfassende Vorbereitung auf die Geburt einschließlich Beratung in Fragen der Hygiene und Ernährung;
+- 5. Betreuung der Gebärenden und Überwachung des Fötus in der Gebärmutter mit Hilfe geeigneter klinischer und technischer Mittel;
+- 6. Spontangeburten einschließlich Dammschutz sowie im Dringlichkeitsfall Steißgeburten und, sofern erforderlich, Durchführung des Scheidendammschnittes;
+- 7. Erkennen der Anzeichen von Regelwidrigkeiten bei der Mutter oder beim Kind, die eine Rücksprache mit einer Ärztin/einem Arzt oder das ärztliche Eingreifen erforderlich machen, sowie Hilfeleistung bei etwaigen ärztlichen Maßnahmen, Ergreifen der notwendigen Maßnahmen bei Abwesenheit der Ärztin/des Arztes, insbesondere manuelle Ablösung der Plazenta, woran sich gegebenenfalls eine manuelle Nachuntersuchung der Gebärmutter anschließt;
+- 8. Beurteilung der Vitalzeichen und -funktionen des Neugeborenen, Einleitung und Durchführung der erforderlichen Maßnahmen und Hilfeleistung in Notfällen, Durchführung der sofortigen Wiederbelebung des Neugeborenen;
+- 9. Pflege des Neugeborenen, Blutabnahme am Neugeborenen mittels Fersenstiches und Durchführung der erforderlichen Messungen;
+- 10. Pflege der Wöchnerin, Überwachung des Zustandes der Mutter nach der Geburt und Erteilung zweckdienlicher Ratschläge für die bestmögliche Pflege des Neugeborenen;
+- 11. Durchführung der von der Ärztin/vom Arzt verordneten Maßnahmen;
+- 12. Abfassen der erforderlichen schriftlichen Aufzeichnungen.
+(3) Das Ärztegesetz 1984, BGBl. Nr. 373, das Krankenpflegegesetz, BGBl. Nr. 102/1961, das MTD-Gesetz, BGBl. Nr. 460/1992, das Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, in ihrer jeweils geltenden Fassung, werden durch dieses Bundesgesetz nicht berührt.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12137376","since":"1994-04-29"} -->
+
+**Beiziehungspflichten der Schwangeren, Gebärenden und Wöchnerin**
+§ 3. (1) Jede Schwangere hat zur Geburt und zur Versorgung des Kindes eine Hebamme beizuziehen.
+(2) Ist die Beiziehung einer Hebamme bei der Geburt selbst nicht möglich, so hat die Wöchnerin jedenfalls zu ihrer weiteren Pflege und der Pflege des Säuglings unverzüglich eine Hebamme beizuziehen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12137377","since":"1994-04-29"} -->
+
+**Grenzen der eigenverantwortlichen Ausübung des Hebammenberufes**
+§ 4. (1) Bei Verdacht oder Auftreten von für die Frau oder das Kind regelwidrigen und gefahrdrohenden Zuständen während der Schwangerschaft, der Geburt und des Wochenbetts, darf die Hebamme ihren Beruf nur nach ärztlicher Anordnung und in Zusammenarbeit mit einer Ärztin/einem Arzt ausüben.
+(2) Regelwidrige und gefahrdrohende Zustände während der Schwangerschaft liegen insbesondere in folgenden Fällen vor:
+- 1. bei jeder belastenden Vorgeschichte, bei Vorliegen und Auftreten von sowie Verdacht auf Erkrankungen, die nach dem Stand der medizinischen Wissenschaft ärztlichen Beistand erfordern,
+- 2. bei plötzlich auftretenden gefahrdrohenden Erscheinungen,
+- 3. bei Mehrlingsschwangerschaften.
+(3) Regelwidrige und gefahrdrohende Zustände während der Geburt liegen insbesondere in folgenden Fällen vor:
+- 1. bei allen regelwidrigen Lagen des Kindes,
+- 2. bei Vorliegen oder Vorfall von kleinen Kindesteilen oder der Nabelschnur,
+- 3. bei Verdacht auf Schädel-Becken-Mißverhältnis,
+- 4. bei Störungen der Wehentätigkeit, welche einen Geburtsstillstand bewirken, bei Anzeichen von Überlastung und Erschöpfung der Gebärenden,
+- 5. wenn die Herztöne des Kindes regelwidrig werden,
+- 6. bei Verdacht auf vorliegenden Mutterkuchen,
+- 7. bei starken Blutungen aus den Geburtswegen,
+- 8. wenn zwei Stunden nach der Geburt des Kindes die Nachgeburt noch nicht abgegangen ist oder wenn Teile der Nachgeburt zurückgeblieben sind, auch wenn keine Blutung vorhanden ist,
+- 9. bei Fehlgeburten oder Frühgeburten,
+- 10. bei Mehrlingsgeburten,
+- 11. bei Wahrnehmung von Mißbildungen des Neugeborenen, die eine unverzügliche ärztliche Maßnahme erfordern,
+- 12. bei allen gefahrdrohenden Zwischenfällen sowie bei Erkrankungen der Gebärenden oder bei deren Tod.
+(4) Regelwidrige und gefahrdrohende Zustände während des Wochenbetts liegen insbesondere in folgenden Fällen vor:
+- 1. bei Frühgeburten,
+- 2. bei Empfindlichkeit des Unterleibs, bei regelwidrig vermehrtem Blutabgang, bei ausbleibendem oder übelriechendem Wochenfluß,
+- 3. bei Wahrnehmung von Mißbildungen des Kindes,
+- 4. bei Verletzungen des Kindes während der Geburt oder bei Auftreten von bedrohlichen Zuständen des Kindes,
+- 5. bei Erkrankungen des Kindes,
+- 6. bei übermäßigem Gewichtsverlust des Kindes,
+- 7. bei Tod der Wöchnerin oder des Kindes.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12137378","since":"1994-04-29"} -->
+
+Arzneimittel
+§ 5. (1) Hebammen ist bei gegebener Indikation in der Eröffnungsperiode die Anwendung eines nicht dem Suchtgiftgesetz, BGBl. Nr. 234/1951, in der jeweils geltenden Fassung, unterliegenden krampflösenden oder schmerzstillenden Arzneimittels, das für die Geburtshilfe nach Maßgabe der Wissenschaft und Erfahrung angezeigt ist, ohne ärztliche Anordnung erlaubt.
+(2) Hebammen ist die intramuskuläre und subkutane Anwendung von Wehenmitteln oder wehenhemmenden Mitteln bei Gefahr im Verzug ohne ärztliche Anordnung erlaubt, wenn
+- 1. ärztliche Hilfe nicht rechtzeitig erreichbar ist oder
+- 2. die rechtzeitige Einweisung in eine Krankenanstalt nicht möglich ist.
+(3) Hebammen ist die intramuskuläre Anwendung von Arzneimitteln zur Rhesus-Prophylaxe erlaubt, wenn die Notwendigkeit der Anwendung von einer Ärztin/einem Arzt festgestellt worden ist.
+(4) Hebammen ist unmittelbar nach der Geburt die Anwendung von prophylaktischen Arzneimitteln ohne ärztliche Anordnung erlaubt, wenn die Anwendung durch Hebammen nach dem jeweiligen Stand der medizinischen Wissenschaft und Erfahrung von den Gesundheitsbehörden empfohlen ist.
+(5) Die Verschreibung rezeptpflichtiger Arzneimittel für die Anwendung durch die Hebamme hat durch
+- 1. eine praktische Ärztin/einen praktischen Arzt oder
+- 2. eine Fachärztin/einen Facharzt für Frauenheilkunde und Geburtshilfe oder
+- 3. eine Amtsärztin/einen Amtsarzt
+zu erfolgen.
+(6) Hebammen sind verpflichtet, die Arzneimittel gemäß Abs. 1 bis 4 vorrätig zu halten.
+(7) Die Gebarung mit rezeptpflichtigen Arzneimitteln ist in der Dokumentation gemäß § 9 festzuhalten.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12137379","since":"1994-04-29"} -->
+
+**2. Abschnitt**
+**Pflichtenkreis der Hebamme**
+§ 6. (1) Hebammen haben ihren Beruf ohne Unterschied der Person gewissenhaft auszuüben. Sie haben das Wohl und die Gesundheit der Schwangeren, Gebärenden, Wöchnerinnen und Mütter sowie der Neugeborenen und Säuglinge unter Einhaltung der hiefür geltenden Vorschriften und nach Maßgabe der fachlichen und wissenschaftlichen Erkenntnisse und Erfahrungen zu wahren.
+(2) Hebammen dürfen im Notfall ihre fachkundige Hilfe nicht verweigern.
+(3) Bei allen regelwidrigen und gefahrdrohenden Zuständen (§ 4) ist die Hebamme verpflichtet, unverzüglich für die Inanspruchnahme ärztlicher Hilfe zu sorgen.
+(4) Bei einer Zusammenarbeit mit einer Ärztin/einem Arzt gemäß § 4 hat die Hebamme dieser/diesem über ihre Beobachtungen an der Schwangeren, Gebärenden, Wöchnerin sowie am Neugeborenen und Säugling Auskunft zu geben und die ärztlichen Anordnungen einzuhalten.
+(5) Hebammen sind verpflichtet, unverzüglich der Sicherheitsbehörde Anzeige zu erstatten, wenn sich ihnen begründeter Verdacht einer Unterschiebung eines Kindes (§ 200 Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der jeweils geltenden Fassung) oder einer Aussetzung (§ 82 StGB) ergibt.
+(6) Die Nottaufe eines Neugeborenen ist nur mit Einwilligung der Eltern erlaubt.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12137380","since":"1994-04-29"} -->
+
+Verschwiegenheitspflicht
+§ 7. (1) Hebammen sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekanntgewordenen Tatsachen und Geheimnisse verpflichtet.
+(2) Die Verschwiegenheitspflicht besteht nicht, wenn
+- 1. die durch die Offenbarung des Geheimnisses bedrohte Person die Hebamme von der Geheimhaltung entbunden hat oder
+- 2. die Offenbarung des Geheimnisses nach Art und Inhalt durch ein öffentliches Interesse, insbesondere durch Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege, gerechtfertigt ist oder
+- 3. Mitteilungen der Hebamme über die Versicherte an Träger der Sozialversicherung und Krankenanstalten zum Zweck der Honorar- bzw. Arzneimittelabrechnung, auch im automationsunterstützten Verfahren, erforderlich sind.
+(3) Außer im Falle einer behördlichen Anfrage nach Abs. 2 Z 2 kann die Hebamme eine Erklärung darüber, ob ein Interesse der öffentlichen Gesundheitspflege an der Offenbarung des Geheimnisses vorliegt, von der Bezirksverwaltungsbehörde verlangen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12137381","since":"1994-04-29"} -->
+
+Personenstandsrechtliche Pflichten
+§ 8. (1) Hebammen haben jede Lebend- und Totgeburt innerhalb einer Woche der zuständigen Personenstandsbehörde anzuzeigen. Fehlgeburten sind nicht anzuzeigen. Die Anzeige hat neben den von der Personenstandsbehörde benötigten Daten auch jene medizinischen und sozialmedizinischen Daten zu enthalten, die der Personenstandsbehörde ausschließlich zum Zweck der Übermittlung an das Österreichische Statistische Zentralamt bekanntgegeben werden. Bei der Anzeige sind folgende Geburtsfälle zu unterscheiden:
+- 1. Lebendgeburt: als lebendgeboren gilt unabhängig von der Schwangerschaftsdauer eine Leibesfrucht dann, wenn nach dem vollständigen Austritt aus dem Mutterleib entweder die Atmung eingesetzt hat oder irgendein anderes Lebenszeichen erkennbar ist, wie Herzschlag, Pulsation der Nabelschnur oder deutliche Bewegung willkürlicher Muskeln, gleichgültig, ob die Nabelschnur durchgeschnitten ist oder nicht oder ob die Plazenta ausgestoßen ist oder nicht;
+- 2. Totgeburt: als totgeboren oder in der Geburt verstorben gilt eine Leibesfrucht dann, wenn keines der unter Z 1 angeführten Zeichen erkennbar ist und sie ein Geburtsgewicht von mindestens 500 Gramm aufweist;
+- 3. Fehlgeburt: diese liegt vor, wenn bei einer Leibesfrucht keines der unter Z 1 angeführten Zeichen vorhanden ist und die Leibesfrucht ein Geburtsgewicht von weniger als 500 Gramm aufweist.
+(2) Bei der Erstattung der Anzeige gemäß Abs. 1 haben sich die Hebammen der dafür amtlich aufgelegten Drucksorten zu bedienen. Die Anzeige hat alle Angaben zu enthalten, die gemäß Personenstandsgesetz, BGBl. Nr. 60/1983, in der jeweils geltenden Fassung, für die Eintragung in das Geburtenbuch benötigt werden.
+(3) Hebammen sind bei der Erstattung der Anzeige gemäß Abs. 1 von der Entrichtung der Portogebühren befreit, sofern die Postbeförderung nicht eingeschrieben und nicht mit Zustellnachweis erfolgt. Die Kosten der betreffenden Beförderung werden, sofern diese nicht nach Maßgabe der bestehenden Gesetze Portofreiheit genießt, vom Bundesministerium für Gesundheit, Sport und Konsumentenschutz vergütet.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12137382","since":"1994-04-29"} -->
+
+**Dokumentation**
+§ 9. (1) Freipraktizierende Hebammen haben bei Ausübung ihres Berufes ihre wesentlichen Feststellungen und Maßnahmen vor, während und nach der Geburt fortlaufend umfassend zu dokumentieren. Der zur Betreuung oder Beratung übernommenen Frau oder der zu ihrer gesetzlichen Vertretung befugten Person sind darüber alle Auskünfte zu erteilen. Die Dokumentation, die auch durch elektronische Datenverarbeitung erfolgen kann, hat insbesondere
+- 1. persönliche Daten,
+- 2. geburtserhebliche Daten der Schwangeren, Daten der Gebärenden und Wöchnerin sowie des Neugeborenen und Säuglings,
+- 3. Angaben über die Geburt,
+- 4. Angaben über das Wochenbett und
+- 5. Angaben über die Anwendung von Arzneispezialitäten und den zur Identifizierung dieser Arzneispezialitäten und der jeweiligen Chargen gemäß § 26 Abs. 7 Arzneimittelgesetz, BGBl. Nr. 158/1983, in der jeweils geltenden Fassung
+erforderlichen Daten
+zu enthalten.
+(2) Die Dokumentation ist mindestens zehn Jahre aufzubewahren.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12137383","since":"1994-04-29"} -->
+
+3. Abschnitt
+Berufsberechtigung
+§ 10. Zur Ausübung des Hebammenberufes sind Personen berechtigt, die
+- 1. eigenberechtigt sind,
+- 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
+- 3. einen Qualifikationsnachweis (§§ 11 bis 13) erbringen und
+- 4. über die für die Berufsausübung notwendigen Sprachkenntnisse verfügen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12137384","since":"1994-04-29"} -->
+
+Qualifikationsnachweis - Inland
+§ 11. Als Qualifikationsnachweis gilt ein Diplom über eine Ausbildung an
+- 1. einer Hebammenakademie nach den Bestimmungen dieses Bundesgesetzes oder
+- 2. einer Bundeshebammenlehranstalt nach dem Hebammengesetz 1963, BGBl. Nr. 3/1964, oder
+- 3. einer Bundeshebammenlehranstalt nach dem Bundesgesetz betreffend die Regelung des Hebammenwesens, BGBl. Nr. 214/1925.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12137385","since":"1994-04-29"} -->
+
+Qualifikationsnachweis - EWR
+§ 12. (1) Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise, die von einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) nach dessen Inkrafttreten ausgestellt wurden, gelten als Qualifikationsnachweise, wenn diese im Artikel 3 der Richtlinie 80/154/EWG vom 21. Jänner 1980 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise für Hebammen und über die Maßnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. Nr. L 33 vom 11. Februar 1980, S 1, in der Fassung Anhang VII Abschnitt C Z 14 lit. b zum EWR-Abkommen, in der Folge: Richtlinie 80/154/EWG) angeführt sind.
+(2) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise, die von den Vertragsparteien des EWR-Abkommens gegenseitig anzuerkennen sind, durch Verordnung bekanntzugeben.
+(3) Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise, die von einer Vertragspartei des EWR-Abkommens vor dessen Inkrafttreten ausgestellt wurden und den Mindestanforderungen des Artikels 1 der Richtlinie 80/155/EWG vom 21. Jänner 1980 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend die Aufnahme und Ausübung der Tätigkeiten der Hebamme (ABl. Nr. L 33 vom 11. Februar 1980, S 8, in der Fassung Anhang VII Abschnitt C Z 15 zum EWR-Abkommen, in der Folge: Richtlinie 80/155/EWG) entsprechen, gelten vorbehaltlich Abs. 4 als Qualifikationsnachweise, wenn
+- 1. sie einer der in der Verordnung gemäß Abs. 2 genannten Bezeichnungen entsprechen oder
+- 2. durch eine beigefügte Bescheinigung des Heimat- oder Herkunftsstaates der Nachweis erbracht wird, daß sie den in Abs. 1 angeführten Diplomen, Prüfungszeugnissen oder sonstigen Befähigungsnachweisen gleichgestellt werden.
+(4) Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise, die den Mindestanforderungen des Artikels 1 der Richtlinie 80/155/EWG entsprechen, für deren Anerkennung jedoch gemäß Artikel 2 der Richtlinie 80/154/EWG der Nachweis über eine Berufspraxis erforderlich ist, gelten als Qualifikationsnachweise nur, wenn
+- 1. sie vor dem 23. Jänner 1983 ausgestellt wurden und
+- 2. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, daß die/der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens zwei Jahre lang tatsächlich und rechtmäßig den Beruf einer Hebamme ausgeübt hat.
+(5) Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise, die von einer Vertragspartei des EWR-Abkommens ausgestellt wurden, die den Mindestanforderungen des Artikels 1 der Richtlinie 80/155/EWG nicht entsprechen, gelten als Qualifikationsnachweise nur, wenn
+- 1. sie vor dem 23. Jänner 1986 ausgestellt wurden und
+- 2. eine Bescheinigung darüber vorgelegt wird, daß die/der Betreffende während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig den Beruf einer Hebamme ausgeübt hat.
+(6) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat auf Antrag binnen drei Monaten nach Einreichung der vollständigen Unterlagen eine Bestätigung darüber auszustellen, daß der Qualifikationsnachweis den Anforderungen der Abs. 1 bis 5 entspricht.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12137386","since":"1994-04-29"} -->
+
+Qualifikationsnachweise - außerhalb des EWR
+§ 13. Eine Urkunde über eine Ausbildung in einem ausländischen Staat, der nicht Vertragspartei des EWR-Abkommens ist, gilt als Qualifikationsnachweis, wenn
+- 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 14 (Nostrifikation) festgestellt oder die Urkunde nach dem Hebammengesetz 1963 oder nach dem Bundesgesetz betreffend die Regelung des Hebammenwesens, BGBl. Nr. 214/1925, gültig erklärt wurde und
+- 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12137387","since":"1994-04-29"} -->
+
+Nostrifikation
+§ 14. (1) Personen, die einen ordentlichen Wohnsitz in Österreich haben oder die sich nachweislich um eine Anstellung in Österreich bewerben, für die die Nostrifikation eine der Voraussetzungen ist, und an einer staatlich anerkannten ausländischen Ausbildungseinrichtung eine Hebammenausbildung absolviert haben, sind berechtigt, die Anerkennung dieser außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Hebammenausbildung, ausgenommen Sonderausbildungen, beim Bundesminister für Gesundheit, Sport und Konsumentenschutz zu beantragen.
+(2) Die Antragstellerin/der Antragsteller hat folgende Nachweise vorzulegen:
+- 1. den Reisepaß,
+- 2. den Nachweis des ordentlichen Wohnsitzes in Österreich oder den Nachweis über eine Bewerbung für eine Anstellung in Österreich,
+- 3. den Nachweis über eine vergleichbare Qualität der im Ausland absolvierten Ausbildung,
+- 4. den Nachweis über die an der ausländischen Ausbildungseinrichtung besuchten Lehrveranstaltungen, abgelegten Prüfungen, einschließlich der Prüfungsarbeiten und einer allfälligen Diplomarbeit und
+- 5. die Urkunde, die als Nachweis des ordnungsgemäßen Ausbildungsabschlusses ausgestellt wurde und die zur Berufsausübung in dem Staat, in dem sie erworben wurde, berechtigt.
+(3) Die in Abs. 2 Z 1 bis 5 angeführten Unterlagen sind im Original oder in beglaubigter Abschrift samt Übersetzung durch eine/einen gerichtlich beeidigte/beeidigten Übersetzerin/Übersetzer vorzulegen.
+(4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat zu prüfen, ob die von der Antragstellerin/vom Antragsteller im Ausland absolvierte Ausbildung hinsichtlich des Gesamtumfanges und der Ausbildungsinhalte als der österreichischen Ausbildung gleichwertig anzusehen ist. Hierüber kann erforderlichenfalls ein Sachverständigengutachten eingeholt werden.
+(5) Bei Erfüllung sämtlicher Voraussetzungen gemäß Abs. 2 bis 4 hat der Bundesminister für Gesundheit, Sport und Konsumentenschutz die Gleichwertigkeit der ausländischen Ausbildung bescheidmäßig festzustellen.
+(6) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, kann die Nostrifikation an die Bedingung geknüpft werden, daß die zurückgelegte Ausbildung durch eine theoretische und/oder praktische Ausbildung an einer Hebammenakademie ergänzt wird und/oder hierüber kommissionelle Ergänzungsprüfungen mit Erfolg abgelegt und/oder Nachweise über erfolgreich abgelegte Praktika erbracht werden.
+(7) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann von der Vorlage einzelner Urkunden gemäß Abs. 2 Z 3 und 4 absehen, wenn innerhalb angemessener Frist glaubhaft gemacht wird, daß die Urkunden nicht beigebracht werden können, und die vorgelegten Urkunden für eine Entscheidung ausreichen. Für die Überprüfung der Gleichwertigkeit der absolvierten Ausbildung ist in diesem Fall jedenfalls ein Sachverständigengutachten einzuholen.
+(8) Für Flüchtlinge gemäß Artikel 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, die sich erlaubterweise auf dem Gebiet der Republik Österreich aufhalten oder um die österreichische Staatsbürgerschaft angesucht haben, entfällt die Verpflichtung zur Vorlage des Reisepasses gemäß Abs. 2 Z 1.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12137388","since":"1994-04-29"} -->
+
+Ergänzungsausbildung und -prüfung
+§ 15. (1) Über die Zulassung zur ergänzenden Ausbildung gemäß § 14 Abs. 6 entscheidet die gemäß § 30 Abs. 1 gebildete Aufnahmekommission.
+(2) Hinsichtlich des Ausschlusses von der Ausbildung, der Durchführung der Prüfungen, der Zusammensetzung der Prüfungskommission, der Wertung der Prüfungsergebnisse und der Voraussetzungen, unter denen Prüfungen wiederholt werden können, gelten die Regelungen über die Ausbildung an einer Hebammenakademie.
+(3) Die erfolgreiche Absolvierung der theoretischen und/oder praktischen Ausbildung ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung des Hebammenberufes entsteht erst mit Eintragung.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12137389","since":"1994-04-29"} -->
+
+Hebammenausweis
+§ 16. (1) Personen, die gemäß § 10 zur Ausübung des Hebammenberufes berechtigt sind, ist auf Antrag von der Landesgeschäftsstelle des Österreichischen Hebammengremiums jenes Bundeslandes, in dem der Beruf ausgeübt wird oder werden soll, ein mit einem Lichtbild versehener Hebammenausweis auszustellen.
+(2) Der Ausweis hat zu enthalten:
+- 1. die Berufsbezeichnung gemäß § 1,
+- 2. den Vor- und Familiennamen sowie den Geburtsnamen,
+- 3. Datum und Ort der Geburt,
+- 4. die Staatsangehörigkeit und
+- 5. den ordentlichen Wohnsitz.
+(3) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Hebammenausweise durch Verordnung festzulegen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12137390","since":"1994-04-29"} -->
+
+**Fortbildung bei Ausbildung außerhalb des EWR**
+§ 17. (1) Personen, die eine außerhalb des Europäischen Wirtschaftsraumes erworbene Urkunde über eine abgeschlossene Hebammenausbildung besitzen, die der in diesem Bundesgesetz geregelten Ausbildung gleichwertig ist, dürfen zu Fortbildungszwecken eine Tätigkeit als Hebamme gemäß einer vom Landeshauptmann erteilten Bewilligung bis zur Dauer eines Jahres ausüben. Diese Bewilligung kann um ein Jahr verlängert werden. Eine weitere Fortbildung ist jeweils frühestens nach Ablauf von fünf Jahren für die Dauer von jeweils höchstens einem Jahr möglich.
+(2) Die Bewilligung ist unter Bedachtnahme auf die Kenntnisse und Fertigkeiten, die in der Ausbildung vermittelt worden sind, zu erteilen. Fehlendes grundlegendes Wissen in berufsspezifischen Fächern oder mangelnde Deutschkenntnisse schließen eine Tätigkeit zu Fortbildungszwecken aus.
+(3) Die Bewilligung ist auf die Ausübung der Tätigkeit in Krankenanstalten zu beschränken.
+(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 ist eine Berufung nicht zulässig.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12137391","since":"1994-04-29"} -->
+
+**Berufsausübung**
+§18. Eine Berufsausübung kann
+- 1. freiberuflich und/oder
+- 2. im Dienstverhältnis zu einer Krankenanstalt und/oder
+- 3. im Dienstverhältnis zu Einrichtungen der Geburtsvorbereitung und -nachbetreuung und/oder
+- 4. im Dienstverhältnis zu freiberuflich tätigen Ärztinnen/Ärzten
+erfolgen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12137392","since":"1994-04-29"} -->
+
+Freiberufliche Berufsausübung
+§ 19. (1) Für die freiberufliche Berufsausübung gemäß § 18 Z 1 ist ein Berufssitz in Österreich erforderlich.
+(2) Die freiberufliche Ausübung bedarf einer Bewilligung des auf Grund des Berufssitzes zuständigen Landeshauptmannes. Voraussetzung für die Erteilung einer Bewilligung ist
+- 1. die Eigenberechtigung,
+- 2. ein Qualifikationsnachweis (§§ 11 bis 13),
+- 3. die für die Ausübung des Berufes notwendige Vertrauenswürdigkeit, über die ein polizeiliches Führungszeugnis oder bei Staatsangehörigen einer Vertragspartei des EWR-Abkommens ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates ausgestellt worden ist,
+- 4. die für die Ausübung des Berufes notwendige gesundheitliche Eignung, über die ein amtsärztliches Zeugnis oder bei Staatsangehörigen einer Vertragspartei des EWR-Abkommens ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates ausgestellt worden ist und
+- 5. der Nachweis einer einjährigen vollbeschäftigten Berufsausübung als Hebamme oder entsprechend länger bei Teilzeitbeschäftigung in einem Dienstverhältnis gemäß § 18 Z 2.
+(3) Die in Abs. 2 Z 3 und 4 geforderten Nachweise dürfen bei Vorlage nicht älter als drei Monate sein.
+(4) Der Landeshauptmann hat über den Antrag auf Erteilung einer Bewilligung zur freiberuflichen Berufsausübung ohne unnötigen Aufschub, jedoch spätestens drei Monate nach Einreichung der vollständigen Unterlagen zu entscheiden.
+(5) Der Landeshauptmann hat eine Abschrift der erteilten Bewilligung dem Österreichischen Hebammengremium zu übermitteln.
+(6) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen.
+(7) Berufssitz ist der Ort, an dem oder von dem aus die freiberufliche Tätigkeit regelmäßig ausgeübt wird.
+(8) Jede Änderung des Berufssitzes ist dem Landeshauptmann und dem Österreichischen Hebammengremium anzuzeigen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12137393","since":"1994-04-29"} -->
+
+**Werbeverbot**
+§ 20. Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende, unsachliche oder marktschreierische Anpreisung oder Werbung verboten.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12137394","since":"1994-04-29"} -->
+
+Vorübergehende freiberufliche Berufsausübung - EWR
+§ 21. (1) Staatsangehörige einer Vertragspartei des EWR-Abkommens, die über eine Berechtigung zur Ausübung des Hebammenberufes im Herkunftsstaat verfügen, können ihren Beruf in Österreich vorübergehend ausüben, wenn
+- 1. sie dies dem Landeshauptmann des Bundeslandes, in dem der Beruf ausgeübt werden soll, vorher anzeigen, wobei in dringenden Fällen die Anzeige unverzüglich nach Erbringung der Dienstleistung erfolgen kann,
+- 2. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, daß die/der Betreffende die Tätigkeit als Hebamme im Mitgliedstaat ihrer/seiner Niederlassung rechtmäßig ausübt, und
+- 3. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, daß die/der Betreffende im Besitz eines Diploms, Prüfungszeugnisses oder eines sonstigen Befähigungsnachweises gemäß § 12 ist.
+(2) Die Bescheinigungen gemäß Abs. 1 Z 2 und 3 dürfen bei ihrer Vorlage nicht älter als 12 Monate sein.
+(3) Die in Abs. 1 genannten Personen haben bei Erbringung der Dienstleistungen die gleichen Rechte und Pflichten wie österreichische Staatsbürger. Wird einer Behörde ein Verstoß einer dieser Personen gegen diese Pflichten bekannt, so ist unverzüglich die zuständige Behörde des Mitgliedstaates der Niederlassung davon zu unterrichten.
+(4) Das österreichische Hebammengremium hat österreichischen Hebammen sowie Staatsangehörigen der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die den Hebammenberuf in Österreich rechtmäßig ausüben, auf Antrag für Zwecke der Dienstleistungserbringung in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes eine Bescheinigung darüber auszustellen, daß die/der Betreffende den Hebammenberuf in Österreich rechtmäßig ausübt und über den erforderlichen Qualifikationsnachweis verfügt.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12137395","since":"1994-04-29"} -->
+
+Zurücknahme der Berufsberechtigung
+§ 22. (1) Der Landeshauptmann hat die Berechtigung zur Berufsausübung zurückzunehmen, wenn
+- 1. die Voraussetzungen gemäß § 10 bereits anfänglich nicht gegeben waren oder weggefallen sind oder
+- 2. wenn der Verpflichtung zur Fortbildung (§ 37) trotz Aufforderung und Setzung einer Nachfrist von einem Jahr durch das Österreichische Hebammengremium nicht nachgekommen wird.
+(2) Aus Anlaß der Zurücknahme der Berufsberechtigung gemäß Abs. 1 sind der Hebammenausweis (§ 16) und der Berechtigungsbescheid zur freiberuflichen Berufsausübung (§ 19) einzuziehen.
+(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 zurückgenommen wurde, keine Bedenken mehr, ist die Berufsberechtigung durch den Landeshauptmann wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen.
+(4) Vor der Zurücknahme der Berufsberechtigung ist das Österreichische Hebammengremium zu hören. Jede Zurücknahme und jede Wiedererteilung der Berufsberechtigung ist diesem mitzuteilen. Gegen die Zurücknahme der Berufsberechtigung hat das Österreichische Hebammengremium das Recht der Berufung.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12137396","since":"1994-04-29"} -->
+
+**4. Abschnitt**
+**Ausbildung**
+§ 23. (1) Die Ausbildung zur Hebamme dauert drei Jahre. Für diplomiertes Krankenpflegepersonal dauert die Ausbildung zwei Jahre.
+(2) Die Ausbildung erfolgt an dafür eingerichteten Hebammenakademien.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12137397","since":"1994-04-29"} -->
+
+**Ausbildungsinhalt**
+§ 24. (1) Die Ausbildung hat alle Kenntnisse und Fertigkeiten zu vermitteln, die für eine den wissenschaftlichen Erkenntnissen und Erfahrungen der Hebammenkunde entsprechende Ausübung des Hebammenberufes erforderlich sind.
+(2) Die Ausbildung umfaßt theoretischen Unterricht insbesondere auf nachstehend angeführten Gebieten:
+- 1. Grundbegriffe der medizinischen Biologie;
+- 2. Anatomie und Physiologie;
+- 3. Embryologie und Entwicklung des Fötus;
+- 4. Grundbegriffe der Pathologie;
+- 5. Grundbegriffe der Hygiene einschließlich Bakteriologie, Virologie und Parasitologie;
+- 6. Grundbegriffe der Biophysik, Biochemie und Radiologie;
+- 7. Grundzüge des Sanitäts-, Sozialversicherungs- und Arbeitsrechts;
+- 8. Aufbau des Gesundheitswesens und Grundzüge der Sozialarbeit;
+- 9. Gesundheitsförderung und Gesundheitsvorsorge einschließlich Früherkennung von Krankheiten;
+- 10. Grundbegriffe der Soziologie, Sozialmedizin einschließlich Kommunikationstraining und Konfliktbewältigung;
+- 11. Psychologie und Pädagogik;
+- 12. Hebammenkunde einschließlich kulturelle Vergleiche, Ethik, Nottaufe;
+- 13. Pharmakologie einschließlich Analgesie und Anästhesie;
+- 14. Sexualerziehung und Familienplanung;
+- 15. Erste Hilfe;
+- 16. Fach-Englisch;
+- 17. Dokumentation und EDV;
+- 18. Krankenhausorganisation;
+- 19. Ernährungslehre und Diätetik unter besonderer Berücksichtigung der Ernährung der Frau, des Neugeborenen und des Säuglings;
+- 20. Instrumenten- und Gerätelehre;
+- 21. Vorbereitung auf die Geburt einschließlich Kenntnisse von Geburtshilfeinstrumenten und ihrer Verwendung;
+- 22. Schwangerschaft, Geburt und Wochenbett;
+- 23. Pflege der Frau, des Neugeborenen und des Säuglings;
+- 24. Schwangerenberatung, Vorbereitung auf die Geburt und die Elternschaft;
+- 25. Gynäkologie und Geburtshilfe unter besonderer Berücksichtigung der Pathologie;
+- 26. Kinderheilkunde unter besonderer Berücksichtigung des Neugeborenen.
+(3) Die Ausbildung umfaßt praktischen Unterricht insbesondere auf nachstehend angeführten Gebieten:
+- 1. Beratung und Untersuchung von Schwangeren;
+- 2. Überwachung und Pflege von Gebärenden;
+- 3. Selbständige Durchführung von und Teilnahme an Geburten;
+- 4. Mithilfe an Steißgeburten;
+- 5. Durchführung des Dammschnitts und Einführung in das Vernähen der Wunde;
+- 6. Überwachung und Pflege von gefährdeten Schwangeren, Gebärenden und Wöchnerinnen;
+- 7. Untersuchung von Wöchnerinnen und gesunden Neugeborenen;
+- 8. Überwachung und Pflege von Wöchnerinnen und Neugeborenen einschließlich von Frühgeborenen, Spätgeborenen sowie von Untergewicht aufweisenden und kranken Neugeborenen;
+- 9. Pflege pathologischer Fälle auf dem Gebiet der Gynäkologie und Geburtshilfe, Krankheiten von Neugeborenen und Säuglingen;
+- 10. Einführung in die Pflege allgemeiner pathologischer Fälle in Medizin und Chirurgie.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12137398","since":"1994-04-29"} -->
+
+**Hebammenakademien**
+§ 25. (1) Hebammenakademien dürfen nur in Verbindung mit Krankenanstalten errichtet werden, welche die zur praktischen Ausbildung erforderlichen Fachabteilungen besitzen und über eine zur Erreichung des Ausbildungszweckes notwendige Personal- und Sachausstattung verfügen.
+(2) Die Errichtung und Führung einer Hebammenakademie bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn nachgewiesen wird, daß
+- 1. die für die Abhaltung des theoretischen und praktischen Unterrichts erforderlichen Räumlichkeiten und Lehrmittel sowie Sozialräume zur Verfügung stehen,
+- 2. das für die theoretische und praktische Ausbildung erforderliche Lehrpersonal, welches hiezu fachlich und pädagogisch geeignet ist und über die notwendige Berufserfahrung verfügt, vorhanden ist,
+- 3. das Erfordernis gemäß Abs. 1 erfüllt ist und
+- 4. die Absolventinnen/Absolventen die erforderlichen Kenntnisse und Fertigkeiten gemäß § 24 erlangen können.
+(3) Der Landeshauptmann hat regelmäßig das Vorliegen der Voraussetzungen gemäß Abs. 2 zu überprüfen. Wenn diese nicht oder nicht mehr vorliegen, ist die Bewilligung zurückzunehmen.
+(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 2 und 3 ist ein Rechtsmittel nicht zulässig.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12137399","since":"1994-04-29"} -->
+
+**Akademieleitung**
+§ 26. (1) Die fachspezifische und organisatorische Leitung einschließlich der Dienstaufsicht obliegt einer/einem hiefür fachlich und pädagogisch geeigneten Direktorin/Direktor, die/der zur Ausübung des Hebammenberufes berechtigt ist und über die notwendige Berufserfahrung verfügt.
+(2) Die medizinisch-wissenschaftliche Leitung der Akademie obliegt einer Fachärztin/einem Facharzt für Frauenheilkunde und Geburtshilfe.
+(3) Für die Direktorin/den Direktor und für die medizinisch-wissenschaftliche Leiterin/den medizinisch-wissenschaftlichen Leiter ist eine Stellvertretung vorzusehen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12137400","since":"1994-04-29"} -->
+
+**Akademieordnung**
+§ 27. (1) Die Leitung der Akademie hat den im Rahmen der Ausbildung durchzuführenden Dienst- und Unterrichtsbetrieb durch eine Akademieordnung festzulegen und für deren Einhaltung zu sorgen.
+(2) Die Akademieordnung ist spätestens drei Monate vor Aufnahme des Akademiebetriebes dem Landeshauptmann zur Genehmigung vorzulegen. Wird die Genehmigung innerhalb eines Zeitraumes von drei Monaten nicht untersagt, gilt sie als erteilt.
+(3) Die Akademieordnung ist den Studierenden nachweislich zur Kenntnis zu bringen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12137401","since":"1994-04-29"} -->
+
+**Vertretung der Studierenden**
+§ 28. (1) Zur Mitgestaltung und Mitbestimmung am Akademieleben ist die Vertretung der Studierenden berufen.
+(2) Die Mitbestimmungsrechte der Vertretung der Studierenden umfassen insbesondere das Recht auf Mitentscheidung bei der Aufnahme (§ 30) in und beim Ausschluß (§ 31) der Studierenden aus der Akademie.
+(3) Die Mitgestaltungsrechte gegenüber der Akademieleitung und dem Lehrpersonal umfassen insbesondere
+- 1. das Recht auf Anhörung,
+- 2. das Recht auf Information und Abgabe von Vorschlägen und Stellungnahmen über alle Angelegenheiten, die die Studierenden allgemein betreffen,
+- 3. das Recht auf Mitsprache bei der Gestaltung des Unterrichtes im Rahmen des Lehrplanes,
+- 4. das Recht auf Beteiligung an der Wahl der Unterrichtsmittel und
+- 5. das Recht auf Teilnahme an Konferenzen des Lehrpersonals, ausgenommen Beratungen und Beschlußfassungen über Angelegenheiten der Leistungsbeurteilung der Studierenden.
+(4) Alle Studierenden der Hebammenakademie sind aktiv und passiv wahlberechtigt.
+(5) Jeder Ausbildungsjahrgang hat innerhalb der ersten fünf Wochen nach Jahrgangsbeginn aus der Mitte der Studierenden eine Jahrgangssprecherin/einen Jahrgangssprecher sowie eine Stellvertreterin/einen Stellvertreter zu wählen. Die Leitung der Wahl obliegt der Lehrhebamme.
+(6) Die Jahrgangssprecherinnen und -sprecher sowie deren Stellvertreterinnen und -vertreter haben aus ihrer Mitte eine Akademiesprecherin/einen Akademiesprecher sowie eine Stellvertreterin/einen Stellvertreter zu wählen. Die Leitung der Wahl obliegt der Direktorin/dem Direktor.
+(7) Die Wahlen gemäß Abs. 5 und 6 haben in gleicher, unmittelbarer, geheimer und persönlicher Wahl zu erfolgen. Gewählt ist, wer mehr als die Hälfte der abgegebenen gültigen Stimmen erhält. Erhält niemand die erforderliche Mehrheit, so findet eine Stichwahl zwischen jenen beiden statt, die die meisten Stimmen im ersten Wahlgang auf sich vereinigt haben. Bei Stimmengleichheit entscheidet das Los.
+(8) Die Funktionen gemäß Abs. 6 und 7 enden durch Zeitablauf, Ausscheiden aus dem Jahrgang oder der Akademie, Rücktritt oder Abwahl. Die jeweilige Wahlleitung hat die Wahlberechtigten zur Abwahl und Neuwahl einzuberufen, wenn ein Drittel der Wahlberechtigten dies verlangt.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12137402","since":"1994-04-29"} -->
+
+Aufnahme in eine Hebammenakademie
+§ 29. (1) Personen, die sich um die Aufnahme in eine Hebammenakademie bewerben, haben nachzuweisen:
+- 1. die Vollendung des 18. Lebensjahres,
+- 2. die zur Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung,
+- 3. die Unbescholtenheit,
+- 4. die Reifeprüfung an einer allgemeinbildenden oder berufsbildenden höheren Schule,
+- 5. einen in Österreich nostrifizierten, der Reifeprüfung gleichwertigen Abschluß im Ausland, oder
+- 6. ein Diplom im Krankenpflegefachdienst gemäß dem Krankenpflegegesetz, oder
+- 7. die Studienberechtigungsprüfung für das Studium der Medizin.
+(2) Bis zum 31. Dezember 1996 können in eine Hebammenakademie auch Personen aufgenommen werden, die
+- 1. die Voraussetzungen des Abs. 1 Z 2 und 3 erfüllen,
+- 2. die erfolgreiche Absolvierung der allgemeinen Schulpflicht gemäß Schulpflichtgesetz, BGBl. Nr. 76/1985, in der jeweils geltenden Fassung, nachweisen und
+- 3. das 17. Lebensjahr vollendet haben.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12137404","since":"1994-04-29"} -->
+
+**Aufnahmekommission**
+§ 30. (1) Über die Aufnahme der angemeldeten Personen in die Hebammenakademie entscheidet eine Kommission. Diese setzt sich zusammen aus
+- 1. der Direktorin/dem Direktor der Hebammenakademie oder deren/dessen Stellvertretung (Vorsitz),
+- 2. der medizinisch-wissenschaftlichen Leiterin/dem medizinisch-wissenschaftlichen Leiter der Hebammenakademie oder deren/dessen Stellvertretung,
+- 3. einer Vertreterin/einem Vertreter des Rechtsträgers der Hebammenakademie,
+- 4. der Akademiesprecherin/dem Akademiesprecher der Studierenden an der Hebammenakademie oder deren/dessen Stellvertretung und
+- 5. einer Vertreterin/einem Vertreter des Österreichischen Hebammengremiums.
+(2) Die Kommission ist beschlußfähig, wenn alle Kommissionsmitglieder von der Direktorin/dem Direktor der Hebammenakademie ordnungsgemäß geladen wurden und neben der/dem Vorsitzenden mindestens drei weitere Kommissionsmitglieder oder deren Stellvertretung anwesend sind. Die Kommission entscheidet mit einfacher Stimmenmehrheit. Bei Stimmengleichheit entscheidet die Stimme der/des Vorsitzenden.
+(3) Die Kommission entscheidet in nichtöffentlicher Sitzung.
+(4) Der Beschluß über die Auswahl der Aufnahmewerberinnen/-werber hat unter Bedachtnahme auf die Erfordernisse des Hebammenberufes zu erfolgen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12137405","since":"1994-04-29"} -->
+
+**Ausschluß von der Ausbildung**
+§ 31. (1) Studierende können vom weiteren Besuch der Hebammenakademie ausgeschlossen werden, wenn sie sich aus folgenden Gründen während der Ausbildung zur Ausübung des Hebammenberufes als untauglich erweisen:
+- 1. wegen einer rechtskräftigen Verurteilung solcher strafrechtlicher Verfehlungen, die eine verläßliche Berufsausübung nicht erwarten lassen, oder
+- 2. wegen schwerwiegender Pflichtverletzungen im Rahmen der theoretischen oder praktischen Ausbildung oder wegen schwerwiegender Verstöße gegen die Akademieordnung, die eine verläßliche Berufsausübung nicht erwarten lassen.
+(2) Über den Ausschluß entscheidet die Aufnahmekommission gemäß § 30.
+(3) Vor Beschlußfassung über den Ausschluß ist
+- 1. die leitende Sanitätsbeamtin/der leitende Sanitätsbeamte zu hören und
+- 2. der/dem Betroffenen Gelegenheit zur Rechtfertigung vor der Kommission zu geben.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12137406","since":"1994-04-29"} -->
+
+§ 32. Nähere Bestimmungen über den Lehrbetrieb, den Lehrplan, den Mindestumfang des theoretischen und praktischen Unterrichts, die fachlichen Voraussetzungen und Aufgaben der Akademieleitung sowie des erforderlichen Lehrpersonals sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz unter Bedachtnahme auf die wissenschaftlichen Erkenntnisse und Erfahrungen der Hebammenkunde sowie der Ausbildungs- und Berufsanforderungen durch Verordnung festzulegen. Hiebei sind insbesondere auch die Ausbildungsbedingungen festzulegen. Die Ausbildungszeit ist so zu begrenzen, daß sie die jeweils gesetzlich festgelegte Normalarbeitszeit nicht überschreitet.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12137407","since":"1994-04-29"} -->
+
+**Anrechnungen**
+§ 33. (1) Haben Studierende einer Hebammenakademie bereits erfolgreich Prüfungen im Rahmen der Ausbildung in den Krankenpflegefachdiensten oder in den gehobenen medizinisch-technischen Diensten oder im Rahmen eines Universitätsstudiums vor nicht mehr als fünf Jahren abgelegt, so sind die erwähnten Prüfungen auf die abzulegenden Prüfungen durch die Direktorin/den Direktor der Hebammenakademie insoweit anzurechnen, als sie nach entsprechendem Inhalt und Umfang gleichwertig sind. Die Anrechnung befreit von der Ablegung der Prüfungen aus den jeweiligen Fächern und von der Verpflichtung zur Teilnahme am theoretischen und praktischen Unterricht der jeweiligen Fächer.
+(2) Eine Anrechnung von Prüfungen auf die Diplomprüfung ist nicht zulässig.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12137408","since":"1994-04-29"} -->
+
+**Prüfungen – Prüfungskommission**
+§ 34. (1) Während der gesamten Ausbildungszeit hat sich das Lehrpersonal laufend vom Ausbildungserfolg der Studierenden zu überzeugen. Zur Beurteilung des Ausbildungserfolges im Rahmen der theoretischen Ausbildung sind durch das Lehrpersonal Prüfungen abzuhalten. Am Ende des jeweiligen Ausbildungsjahres ist darüber ein Zeugnis auszustellen.
+(2) Nach Abschluß der Gesamtausbildung ist eine kommissionelle Diplomprüfung von einer Prüfungskommission zur Feststellung darüber abzulegen, ob sich die/der Studierende die für die Ausübung des Hebammenberufes erforderlichen Kenntnisse und Fertigkeiten angeeignet hat und in der Lage ist, die berufliche Tätigkeit selbständig und fachgerecht auszuführen.
+(3) Die Prüfungskommission gemäß Abs. 2 setzt sich zusammen aus
+- 1. der leitenden Sanitätsbeamtin/dem leitenden Sanitätsbeamten des Landes oder deren/dessen Stellvertretung (Vorsitz),
+- 2. einer Vertreterin/einem Vertreter des Rechtsträgers der Hebammenakademie,
+- 3. der Direktorin/dem Direktor der Hebammenakademie oder deren/dessen Stellvertretung,
+- 4. der medizinisch-wissenschaftlichen Leiterin/dem medizinisch-wissenschaftlichen Leiter der Hebammenakademie oder deren/dessen Stellvertretung,
+- 5. dem Lehrpersonal der entsprechenden Diplomprüfungsfächer und
+- 6. den Lehrhebammen des letzten Ausbildungsjahres.
+(4) Bei Verhinderung der Kommissionsmitglieder gemäß Abs. 3 Z 5 oder 6 hat die Direktorin/der Direktor der Hebammenakademie für diese eine Stellvertretung zu bestimmen.
+(5) Die Kommission ist beschlußfähig, wenn alle Kommissionsmitglieder von der Direktorin/dem Direktor der Hebammenakademie ordnungsgemäß geladen wurden und neben der/dem Vorsitzenden oder deren/dessen Stellvertretung mindestens drei weitere Kommissionsmitglieder oder deren/dessen Stellvertretung anwesend sind. Die Kommission entscheidet mit einfacher Stimmenmehrheit. Bei Stimmengleichheit entscheidet die Stimme der/des Vorsitzenden.
+(6) Die Kommission entscheidet in nichtöffentlicher Sitzung.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12137409","since":"1994-04-29"} -->
+
+**Diplom**
+§ 35. Personen, die die Diplomprüfung mit Erfolg abgelegt haben, erhalten ein Diplom, in dem die Berufsbezeichnung „Hebamme“ anzuführen ist.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12137410","since":"1994-04-29"} -->
+
+§ 36. Nähere Vorschriften über die Art und Durchführung der Prüfungen, die Anrechnung von Prüfungen, die Antrittsvoraussetzungen für die Diplomprüfung, die Wertung der Prüfungsergebnisse, die Voraussetzungen, unter denen eine Prüfung oder ein Ausbildungsjahr wiederholt werden kann, die Anzahl der Wiederholungsmöglichkeiten sowie über die Form und den Inhalt der auszustellenden Zeugnisse und des Diploms sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz durch Verordnung zu erlassen.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12137411","since":"1994-04-29"} -->
+
+**5. Abschnitt**
+**Fortbildung**
+§ 37. (1) Zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten und zur Information über die neuesten Entwicklungen und Erkenntnisse der Hebammenkunde sowie der medizinischen Wissenschaft sind Personen, die gemäß § 10 zur Ausübung des Hebammenberufes berechtigt sind, verpflichtet, in Abständen von fünf Jahren Fortbildungskurse im Ausmaß von fünf Tagen zu besuchen. Der Besuch eines Fortbildungskurses ist weiters nach einer mehr als zweijährigen Berufsunterbrechung verpflichtend.
+(2) Die Fortbildungskurse sind, sofern nicht die Erreichung des Ausbildungszieles anderes erfordert, am Sitz einer Hebammenakademie oder in geburtshilflichen Abteilungen von Schwerpunkt- und Zentralkrankenanstalten unter Bedachtnahme auf einen geordneten, zweckmäßigen Kursbetrieb einzurichten.
+(3) Fortbildungskurse sind dem Landeshauptmann mindestens sechs Wochen vor Beginn anzuzeigen. Dieser hat die Abhaltung eines Kurses binnen sechs Wochen nach Anzeige zu untersagen,
+wenn die sachlichen und fachlichen Voraussetzungen für die Vermittlung einer den Berufserfordernissen entsprechenden Fortbildung nicht gewährleistet sind.
+(4) Für die Durchführung der Fortbildungskurse hat das Österreichische Hebammengremium zu sorgen.
+(5) Die regelmäßige Teilnahme ist vom Österreichischen Hebammengremium im Fortbildungspaß zu bestätigen.
+(6) Das Österreichische Hebammengremium kann absolvierte fachspezifische Kurse unter der Voraussetzung der Gleichwertigkeit anrechnen und eine entsprechende Bestätigung im Fortbildungspaß ausstellen.
+(7) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über Form und Inhalt des Fortbildungspasses festzulegen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12137412","since":"1994-04-29"} -->
+
+**Sonderausbildung**
+§ 38. (1) Hebammen können zur Erlangung zusätzlicher, für die Ausübung von Lehr- und Führungsaufgaben erforderlicher Kenntnisse und Fertigkeiten Sonderausbildungskurse besuchen, die für
+- 1. diplomierte Krankenpflegepersonen gemäß dem Krankenpflegegesetz oder
+- 2. Angehörige der gehobenen medizinisch-technischen Dienste gemäß dem MTD-Gesetz oder
+- 3. für Hebammen
+eingerichtet werden.
+(2) Die Abhaltung eines Sonderausbildungskurses gemäß Abs. 1 Z 3 bedarf der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für die Lehr- und Führungsaufgaben erforderlichen Kenntnisse und Fertigkeiten gewährleistet sind.
+(3) Gegen Bescheide des Landeshauptmannes gemäß Abs. 2 ist eine Berufung nicht zulässig.
+(4) Nach Abschluß eines Kurses gemäß Abs. 1 Z 3 ist eine kommissionelle Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Zeugnis auszustellen.
+(5) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung nähere Vorschriften über den Lehrplan und die Abhaltung der Kurse unter Bedachtnahme auf einen geordneten und zweckmäßigen Kursbetrieb sowie über die Durchführung der Prüfungen, die Prüfungskommission, die Wertung der Prüfungsergebnisse und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann sowie über Form und Inhalt der auszustellenden Prüfungszeugnisse erlassen.
+(6) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung feststellen, daß Hochschullehrgänge gemäß § 18 Allgemeines Hochschul-Studiengesetz, BGBl. Nr. 177/1966, in der jeweils geltenden Fassung, oder Lehrgänge gemäß § 40a leg. cit. den gemäß Abs. 1 Z 3 eingerichteten Sonderausbildungskursen gleichgehalten sind, sofern sie die Vermittlung einer die Erfordernisse des Hebammenberufes berücksichtigenden ausreichenden Ausbildung gewährleisten.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12137413","since":"1994-04-29"} -->
+
+**6. Abschnitt**
+**Österreichisches Hebammengremium**
+§ 39. (1) Die Vertretung der Interessen der Hebammen obliegt dem „Österreichischen Hebammengremium“. Dieses hat seinen Sitz in Wien und führt Landesgeschäftsstellen in den Bundesländern.
+(2) Das Österreichische Hebammengremium ist eine Körperschaft öffentlichen Rechts. Es ist berechtigt, das Bundeswappen mit der Aufschrift „Österreichisches Hebammengremium“ zu führen.
+(3) Die Landesgeschäftsstellen des Österreichischen Hebammengremiums haben in ihre Aufschrift einen auf ihren Wirkungskreis hinweisenden Zusatz aufzunehmen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12137414","since":"1994-04-29"} -->
+
+Wirkungskreis
+§ 40. (1) Das Österreichische Hebammengremium nimmt die gemeinsamen beruflichen, sozialen und wirtschaftlichen Belange der in Österreich tätigen Hebammen wahr, überwacht die Erfüllung der Berufspflichten der Hebammen und sorgt für die Wahrung des Berufsansehens des Hebammenstandes.
+(2) Das Österreichische Hebammengremium hat insbesondere folgende Aufgaben:
+- 1. Führen eines Verzeichnisses aller zur Berufsausübung in Österreich berechtigten Hebammen (Hebammenregister);
+- 2. Ausstellen von Hebammenausweisen gemäß § 16;
+- 3. Ausstellen der Bescheinigungen gemäß § 21 Abs. 4;
+- 4. Erstellen von Richtlinien für die Veranstaltung von Fortbildungskursen gemäß § 37 sowie Sorgetragung für deren Durchführung;
+- 5. Erstellen von Dokumentationsrichtlinien für freiberuflich tätige Hebammen;
+- 6. Zurverfügungstellen von Informationen über sanitätsrechtliche Vorschriften an Hebammen aus dem Europäischen Wirtschaftsraum, die ihren Beruf in Österreich ausüben;
+- 7. Erstatten von Berichten, Gutachten und Vorschlägen in allen Fragen des Hebammenwesens über Aufforderung der Behörden, Erstatten von Stellungnahmen über Entwürfe von Gesetzen, Verordnungen und anderen Vorschriften, die den Hebammenstand berühren;
+- 8. Abschluß von Verträgen zur Regelung der Beziehungen der Hebammen zu den Trägern der Sozialversicherung;
+- 9. Dokumentation über die Fortbildung der Hebammen.
+(3) Das Österreichische Hebammengremium hat alljährlich bis spätestens 30. Juni eines jeden Jahres dem Bundesministerium für Gesundheit, Sport und Konsumentenschutz Berichte sowie Vorschläge zur Behebung wahrgenommener Mängel zu erstatten.
+(4) Das Österreichische Hebammengremium ist im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung zur Ermittlung und Verarbeitung von persönlichen berufsbezogenen Daten der Hebammen ermächtigt. Eine Weitergabe dieser Daten ist untersagt.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12137415","since":"1994-04-29"} -->
+
+Verhältnis zu Behörden und zur Sozialversicherung
+§ 41. (1) Die Behörden, Kammern und sonstige zur Vertretung von Standesinteressen berufenen Körperschaften öffentlichen Rechts sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches dem Österreichischen Hebammengremium auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen. Das Österreichische Hebammengremium ist gegenüber diesen Einrichtungen zu dem gleichen Verhalten verpflichtet.
+(2) Gesetzes- und Verordnungsentwürfe, die Interessen berühren, deren Vertretung dem Österreichischen Hebammengremium zukommt, sind dem Österreichischen Hebammengremium unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12137416","since":"1994-04-29"} -->
+
+Mitgliedschaft
+§ 42. (1) Dem Österreichischen Hebammengremium gehören, vorbehaltlich Abs. 7, alle Hebammen an, die ihren Beruf in Österreich ausüben.
+(2) Hebammen haben sich spätestens drei Tage nach Beginn ihrer Berufstätigkeit beim Österreichischen Hebammengremium unter Vorlage ihres Qualifikationsnachweises gemäß §§ 11 und 13 oder einer beglaubigten Abschrift oder der Bestätigung gemäß § 12 Abs. 6 sowie eines Nachweises über die gesundheitliche Eignung und eines Nachweises über die Vertrauenswürdigkeit für die Eintragung in das Hebammenregister anzumelden. Die Nachweise über die gesundheitliche Eignung und die Vertrauenswürdigkeit dürfen bei ihrer Vorlage nicht älter als drei Monate sein.
+(3) Erfolgt die Anmeldung bei einer Landesgeschäftsstelle, hat diese eine Kopie der in Abs. 2 genannten Nachweise dem Österreichischen Hebammengremium mindestens einmal monatlich zu übermitteln.
+(4) Das Österreichische Hebammengremium hat den Landeshauptmann darüber zu informieren, wenn bei Hebammen die für die Berufsausübung erforderlichen Voraussetzungen gemäß § 10 nicht oder nicht mehr vorliegen.
+(5) Die Mitgliedschaft erlischt
+- 1. durch dauernden und zeitweiligen Verzicht auf die Berechtigung zur Ausübung des Hebammenberufes oder
+- 2. bei Zurücknahme der Berechtigung zur Berufsausübung (§ 22) oder
+- 3. durch Tod.
+(6) Der Verzicht wird frühestens im Zeitpunkt des Einlangens der Meldung beim Österreichischen Hebammengremium wirksam.
+(7) Hebammen, die auf die Berechtigung zur Ausübung des Hebammenberufes verzichten, können sich bei der Landesgeschäftsstelle ihres Wohnsitzes als außerordentliche Mitglieder eintragen lassen.
+(8) Staatsangehörige einer Vertragspartei des EWR-Abkommens, die den Hebammenberuf gemäß § 21 vorübergehend in Österreich ausüben, sind vom Erfordernis der Mitgliedschaft befreit.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12137417","since":"1994-04-29"} -->
+
+**Pflichten und Rechte der Mitglieder**
+§ 43. (1) Die Mitglieder des Österreichischen Hebammengremiums sind verpflichtet, die von diesem im Rahmen seines gesetzlichen Wirkungskreises gefaßten Beschlüsse zu befolgen sowie die in der Beitragsordnung festgesetzten Beiträge zu leisten.
+(2) Die Mitglieder des Österreichischen Hebammengremiums sind verpflichtet, diesem jede im Zusammenhang mit ihrer Berufsausübung stehende Veränderung unverzüglich anzuzeigen.
+(3) Die Mitglieder des Österreichischen Hebammengremiums sind berechtigt, gemäß diesem Bundesgesetz den Gremialvorstand zu wählen und zu Vorstandsmitgliedern gewählt zu werden.
+(4) Die Mitglieder des Österreichischen Hebammengremiums genießen den Anspruch auf die Wahrung ihrer beruflichen, sozialen und wirtschaftlichen Interessen durch das Österreichische Hebammengremium.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12137418","since":"1994-04-29"} -->
+
+**Satzung, Geschäftsordnung und Beitragsordnung**
+§ 44. (1) Nähere Bestimmungen über die Einrichtung und den Wirkungsbereich des Österreichischen Hebammengremiums und ihrer Organe sind im Rahmen der Bestimmungen dieses Bundesgesetzes durch Satzung festzulegen.
+(2) Die Geschäftsführung des Österreichischen Hebammengremiums ist durch eine Geschäftsordnung festzulegen.
+(3) Die Aufbringung der Mittel ist durch eine Beitragsordnung festzulegen.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12137419","since":"1994-04-29"} -->
+
+**Organe des Österreichischen Hebammengremiums**
+§ 45. Die Organe des Österreichischen Hebammengremiums sind
+- 1. die Hauptversammlung,
+- 2. der Gremialvorstand,
+- 3. das Präsidium,
+- 4. die Landesgeschäftsstellen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12137420","since":"1994-04-29"} -->
+
+**Hauptversammlung**
+§ 46. (1) Die Hauptversammlung setzt sich aus den wahlberechtigten Mitgliedern des Österreichischen Hebammengremiums zusammen.
+(2) In der Satzung kann angeordnet werden, daß die Besorgung der der Hauptversammlung zugewiesenen Angelegenheiten einer Delegiertenversammlung der Hauptversammlung überlassen werden kann. In diesem Fall ist in der Satzung die Zahl der Delegierten zu bestimmen und ihre Wahl unter Beachtung der in § 48 angeführten Grundsätze zu regeln.
+(3) Den Vorsitz in der Hauptversammlung führt die Präsidentin/der Präsident oder die Vizepräsidentin/der Vizepräsident.
+(4) Die Hauptversammlung ist mindestens einmal im Jahr einzuberufen. Sie faßt ihre Beschlüsse, vorbehaltlich Abs. 6, mit einfacher Stimmenmehrheit der Anwesenden. Die/der Vorsitzende stimmen nur bei Stimmengleichheit mit. In diesem Fall gibt ihre/seine Stimme den Ausschlag.
+(5) Die Hauptversammlung ist beschlußfähig, wenn außer der/dem Vorsitzenden mindestens ein Drittel der wahlberechtigten Mitglieder anwesend ist. Bleibt die Hauptversammlung beschlußunfähig, sind die erschienenen Stimmberechtigten nach Ablauf einer Wartestunde berechtigt, über die vorliegende Tagesordnung gültig zu beraten und zu beschließen.
+(6) Beschlüsse der Hauptversammlung betreffend Festsetzung der Satzung, der Geschäftsordnung, der Beitragsordnung sowie hinsichtlich der Antragstellung wegen Änderung der Wahlordnung bedürfen der Zweidrittelmehrheit der Anwesenden.
+(7) Über Verlangen von mindestens einem Viertel der Mitglieder ist innerhalb von vierzehn Tagen eine außerordentliche Hauptversammlung einzuberufen. Zur Einberufung einer außerordentlichen Hauptversammlung ist auch die Präsidentin/der Präsident sowie der Vorstand berechtigt.
+(8) Zum Wirkungskreis der Hauptversammlung gehören insbesondere
+- 1. die Festsetzung der Satzung, Geschäftsordnung und Beitragsordnung;
+- 2. die Beschlußfassung über Anträge zur Änderung der das Wahlverfahren regelnden Verordnung;
+- 3. die Genehmigung des Jahresvoranschlages und des Rechnungsabschlusses;
+- 4. die Errichtung und Förderung gemeinsamer wirtschaftlicher Einrichtungen sowie von Wohlfahrts- und Unterstützungseinrichtungen;
+- 5. die Beschlußfassung über Rahmenverträge mit den Sozialversicherungsträgern.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12137421","since":"1994-04-29"} -->
+
+**Gremialvorstand**
+§ 47. (1) Der Gremialvorstand besteht aus den gemäß § 48 gewählten Vorstandsmitgliedern.
+(2) Die Beschlüsse des Gremialvorstandes werden, soweit dieses Bundesgesetz oder die Geschäftsordnung nichts anderes bestimmt, mit einfacher Stimmenmehrheit gefaßt. Bei Stimmengleichheit gibt die Stimme der/des Vorsitzenden den Ausschlag.
+(3) In den Wirkungskreis des Gremialvorstandes fallen alle Angelegenheiten, die durch dieses Bundesgesetz oder durch die Satzung keinem anderen Organ ausdrücklich zugewiesen sind.
+(4) In der Satzung ist die Bildung eines geschäftsführenden Ausschusses des Gremialvorstandes und dessen Wirkungskreis zu regeln.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12137422","since":"1994-04-29"} -->
+
+Wahlbestimmungen
+§ 48. (1) Die Vorstandsmitglieder werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechts der Wahlberechtigten für die Dauer von fünf Jahren gewählt. Das Wahlrecht ist persönlich auszuüben.
+(2) Gewählt wird nach den Grundsätzen der Verhältniswahl. Auf hundert Wahlberechtigte entfällt ein Vorstandsmandat, doch hat jedes Bundesland mindestens ein Vorstandsmitglied zu entsenden. Auf Reste über fünfzig Wahlberechtigte innerhalb eines Bundeslandes entfällt gleichfalls ein Mandat.
+(3) Hebammen sind in dem Bundesland wahlberechtigt, in dem sie ihren Beruf ausüben.
+(4) Wählbar sind alle wahlberechtigten Mitglieder.
+(5) Nähere Bestimmungen über das Wahlverfahren, insbesondere über die Ausschreibung der Wahlen, die Erfassung und Verzeichnung der Wahlberechtigten, die Wahlbehörden, die Wahlbewerbung, die Abänderung der Wahlzahl, das Abstimmungs- und Ermittlungsverfahren sowie über die Einberufung der gewählten Vorstandsmitglieder hat der Bundesminister für Gesundheit, Sport und Konsumentenschutz nach Anhörung des Österreichischen Hebammengremiums durch Verordnung zu erlassen.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12137423","since":"1994-04-29"} -->
+
+**Präsidium**
+§ 49. (1) Die Vorstandsmitglieder wählen aus ihrer Mitte in zwei gesonderten Wahlgängen das Präsidium. Im ersten Wahlgang ist die Präsidentin/der Präsident und im zweiten Wahlgang die Vizepräsidentin/der Vizepräsident zu wählen. Als gewählt gilt jene Person, die mehr als die Hälfte der abgegebenen gültigen Stimmen auf sich vereinigt.
+(2) Erreicht keine der kandidierenden Personen die erforderliche Stimmenmehrheit, so hat zwischen jenen beiden Personen, die die meisten Stimmen auf sich vereinigt haben, eine Stichwahl stattzufinden. Ergibt die erste Abstimmung Stimmengleichheit, so entscheidet über die Frage, wer in die Stichwahl einzubeziehen ist, das Los.
+(3) Ergibt die Stichwahl zwischen den beiden Personen, die die meisten Stimmen auf sich vereinigt haben, Stimmengleichheit, entscheidet das Los.
+(4) Die Präsidentin/der Präsident vertritt das Österreichische Hebammengremium nach außen und leitet nach Maßgabe der Geschäftsordnung die gesamte Geschäftsführung.
+(5) Die Präsidentin/der Präsident ist Vorsitzende des Vorstandes.
+(6) Scheidet die Präsidentin/der Präsident oder die Vizepräsidentin/der Vizepräsident aus, so hat der Vorstand bis zur Neuwahl der Präsidentin/des Präsidenten oder der Vizepräsidentin/des Vizepräsidenten eines seiner Mitglieder mit der Geschäftsführung zu betrauen. Die Neuwahl hat binnen vier Wochen zu erfolgen.
+(7) Nähere Bestimmungen über das Wahlverfahren sowie über die Einberufung der gewählten Vorstandsmitglieder hat der Bundesminister für Gesundheit, Sport und Konsumentenschutz durch Verordnung zu erlassen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12137424","since":"1994-04-29"} -->
+
+**Landesgeschäftsstellen**
+§ 50. (1) Den Landesgeschäftsstellen obliegt die Besorgung jener Geschäfte des Österreichischen Hebammengremiums, die sich nur auf den Wirkungskreis eines Bundeslandes beziehen.
+(2) Nähere Bestimmungen über den Wirkungskreis der Landesgeschäftsstellen und ihrer Zusammensetzung sind durch Satzung festzulegen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12137425","since":"1994-04-29"} -->
+
+**Verschwiegenheitspflicht**
+§ 51. Alle Organe und das gesamte Personal des Österreichischen Hebammengremiums sind, soweit gesetzlich nichts anderes bestimmt ist, zur Verschwiegenheit über alle ihnen in Ausübung ihres Amtes bekanntgewordenen Tatsachen verpflichtet. Von dieser Verpflichtung kann der Bundesminister für Gesundheit, Sport und Konsumentenschutz entbinden, wenn dies im öffentlichen Interesse liegt.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12137426","since":"1994-04-29"} -->
+
+Deckung der Kosten - Gremialbeitrag
+§ 52. (1) Der Gremialvorstand hat alljährlich bis längstens 15. November den Jahresvoranschlag für das folgende Kalenderjahr aufzustellen.
+(2) Der Gremialvorstand hat alljährlich bis längstens 30. April jedes Jahres den Rechnungsabschluß für das abgelaufene Rechnungsjahr den beiden von der Hauptversammlung bestellten Rechnungsprüfern vorzulegen. Diese haben den Rechnungsabschluß nach dessen Prüfung der Hauptversammlung vorzulegen.
+(3) Zur Bestreitung der finanziellen Erfordernisse für die Durchführung der im § 40 dieses Bundesgesetzes angeführten und dem Österreichischen Hebammengremium übertragenen Aufgaben, hat das Österreichische Hebammengremium von seinen Mitgliedern Gremialbeiträge einzuheben.
+(4) Der Gremialbeitrag ist bei Hebammen, die ihren Beruf im Dienstverhältnis ausüben, vom Dienstgeber einzubehalten und spätestens bis zum 15. Tag nach Ablauf des Kalendermonates dem Österreichischen Hebammengremium abzuführen.
+(5) Der Gremialbeitrag ist unter Bedachtnahme auf die wirtschaftliche Leistungsfähigkeit der Mitglieder des Österreichischen Hebammengremiums in der Beitragsordnung festzulegen. Die Beitragsordnung kann nähere Bestimmungen vorsehen, daß Mitglieder des Österreichischen Hebammengremiums, die den Hebammenberuf nicht oder nicht ausschließlich im Dienstverhältnis ausüben, verpflichtet sind, alljährlich bis zu einem in der Beitragsordnung zu bestimmenden Zeitpunkt schriftlich alle für die Errechnung des Gremialbeitrages erforderlichen Angaben zu machen und auf Verlangen die geforderten Nachweise für die Richtigkeit dieser Erklärung vorzulegen. Wird dieser Verpflichtung nicht zeitgerecht entsprochen, wird die Höhe des Gremialbeitrages auf Grund einer Schätzung festgelegt; bei der Schätzung ist auf alle für die Errechnung des Gremialbeitrages bedeutsamen Umstände Bedacht zu nehmen.
+(6) Rückständige Beiträge können durch politische Exekution eingetrieben werden.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12137427","since":"1994-04-29"} -->
+
+Aufsicht
+§ 53. (1) Das Österreichische Hebammengremium unterliegt der Aufsicht des Bundesministers für Gesundheit, Sport und Konsumentenschutz.
+(2) Die Satzung, die Geschäftsordnung, die Beitragsordnung, der Jahresvoranschlag und der Rechnungsabschluß bedürfen der Genehmigung des Bundesministers für Gesundheit, Sport und Konsumentenschutz.
+(3) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann gesetzwidrige Beschlüsse der Organe des Österreichischen Hebammengremiums aufheben.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12137428","since":"1994-04-29"} -->
+
+7. Abschnitt
+Strafbestimmungen
+§ 54. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 50 000 S zu bestrafen, wer
+- 1. gewerbsmäßig eine Tätigkeit als Hebamme ausübt, ohne hiezu berechtigt zu sein, oder jemanden, der die Tätigkeit als Hebamme gewerbsmäßig ausübt, ohne hiezu berechtigt zu sein, zu einer derartigen Tätigkeit heranzieht;
+- 2. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein;
+- 3. wer durch Handlungen oder Unterlassungen den im § 4 Abs. 1, § 5, § 6, § 7 Abs. 1, § 8 Abs. 1, § 9, § 10, § 17 Abs. 1, § 18, § 19 Abs. 2, 6 und 8, § 20, § 21 Abs. 1, § 42 Abs. 2 oder § 51 enthaltenen Anordnungen und Verboten zuwiderhandelt;
+- 4. Anordnungen zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
+(2) Der Versuch ist strafbar.
+(3) Die Geldstrafen fließen dem Österreichischen Hebammengremium zu.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12137429","since":"1994-04-29"} -->
+
+**Übergangsbestimmungen**
+§ 55. Die Verordnung betreffend Errichtung und Führung von Bundeshebammenlehranstalten sowie Ausbildung und Fortbildung an diesen Anstalten (Hebammen-Ausbildungsordnung), BGBl. Nr. 443/1971, samt Anlagen 1 und 2 gilt bis zum Ablauf des 31. Dezember 1996 als Gesetz und ist auf jene Ausbildungen anzuwenden, die nach dem Hebammengesetz 1963 begonnen wurden und bei Inkrafttreten dieses Bundesgesetzes noch nicht abgeschlossen sind. Diese Ausbildungen sind nach den bisher geltenden Bestimmungen fortzusetzen und abzuschließen.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12137430","since":"1994-04-29"} -->
+
+§ 56. (Grundsatzbestimmung) (1) Hebammenpraxen gelten nicht als Krankenanstalten im Sinne des Krankenanstaltengesetzes, BGBl. Nr. 1/1957. Sie bedürfen sowohl zu ihrer Errichtung wie auch zu ihrem Betrieb einer Bewilligung der Landesregierung.
+(2) Die Landesgesetzgebung hat nähere Bestimmungen über die Errichtung und den Betrieb von Hebammenpraxen, insbesondere über die erforderliche Sachausstattung sowie über die sanitären und hygienischen Voraussetzungen zu erlassen. Die zulässige Bettenhöchstzahl darf fünf nicht übersteigen.
+(3) Hebammen, denen eine Bewilligung zur Aufnahme von Schwangeren und Gebärenden in ihre Wohnung von der Bezirksverwaltungsbehörde auf Grund § 6 der Hebammen-Dienstordnung, BGBl. Nr. 131/1970, erteilt worden ist, können ihre Hebammenpraxen weiterführen und bedürfen keiner Bewilligung der Landesregierung gemäß Abs. 1.
+(4) Der Amtsarzt der Bezirksverwaltungsbehörde hat die Hebammenpraxis regelmäßig zu überprüfen, ob sie den sanitären und hygienischen Anforderungen entspricht. Entspricht die Hebammenpraxis nicht diesen Anforderungen, ist der Hebamme die Behebung der Mängel innerhalb einer angemessenen Frist aufzutragen. Werden die Mängel nicht fristgerecht behoben, ist die Bewilligung gemäß Abs. 1 oder 3 zurückzunehmen.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12137431","since":"1994-04-29"} -->
+
+§ 57. (Verfassungsbestimmung) Bis zur Erlassung der Ausführungsgesetze der Länder bleibt § 6 Abs. 1 bis 4 der Hebammen-Dienstordnung, BGBl. Nr. 131/1970, als Landesgesetz weiterhin in Geltung.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12137432","since":"1994-04-29"} -->
+
+§ 58. Die Bundeshebammenlehranstalten, die auf Grund des Hebammengesetzes 1963 errichtet wurden, gelten mit Inkrafttreten dieses Bundesgesetzes als Hebammenakademien und bedürfen keiner Bewilligung durch den Landeshauptmann gemäß § 25.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12137433","since":"1994-04-29"} -->
+
+§ 59. Niederlassungsbewilligungen, die auf Grund des Hebammengesetzes 1963 erteilt worden sind, gelten mit Inkrafttreten dieses Bundesgesetzes als Bewilligungen für die freiberufliche Berufsausübung.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12137434","since":"1994-04-29"} -->
+
+§ 60. Die auf Grund der Verordnung betreffend die Errichtung von Hebammengremien, BGBl. Nr. 13/1926, wieder in Kraft gesetzt durch Art. II Z 2 des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, gewählten Vorsteherinnen der Hebammengremien und deren Stellvertreterinnen sowie die Ausschußmitglieder haben bis zur Neuwahl die Funktion des Gremialvorstandes (§ 47) und dessen Aufgaben wahrzunehmen. Sie haben aus ihrer Mitte mit einfacher Stimmenmehrheit eine Präsidentin und eine Vizepräsidentin, die provisorisch die Aufgaben des Präsidiums (§ 49) wahrzunehmen haben, binnen einem Monat nach Inkrafttreten dieses Gesetzes zu wählen. Eine Neuwahl hat spätestens innerhalb von zwei Jahren zu erfolgen.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12137435","since":"1994-04-29"} -->
+
+§ 61. (1) 75 vH des Vermögens der Landeshebammengremien sowie der bestehenden Wohlfahrtseinrichtungen der Landeshebammengremien fließen dem Österreichischen Hebammengremium zu und sind von diesem weiter zu verwalten.
+(2) Die Gremialbeiträge sind bis zur Festlegung der Beitragsordnung durch die Hauptversammlung (§ 46) in der Höhe einzuheben, die in den Satzungen der Landeshebammengremien auf Grund des Hebammengesetzes 1963 vor Inkrafttreten dieses Gesetzes festgelegt worden sind.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12137436","since":"1994-04-29"} -->
+
+Inkrafttreten
+§ 62. (1) Das Hebammengesetz 1963 tritt mit Inkrafttreten dieses Bundesgesetzes außer Kraft.
+(2) § 29 Abs. 2 tritt mit Ablauf des 31. Dezember 1996 außer Kraft.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12137437","since":"1994-04-29"} -->
+
+Vollziehung
+§ 63. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz betraut.
