@@ -746,7 +746,7 @@ Sprengelrichter
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40120920","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 66","id":"NOR40120919","since":"2005-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Gehalt des Richters**
 §66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -791,7 +791,7 @@ Ein festes Gehalt gebührt:
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40048385","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 67","id":"NOR40060468","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Gehalt des Richteramtsanwärters
 § 67. Das Gehalt beträgt
@@ -799,7 +799,7 @@ Gehalt des Richteramtsanwärters
 - 2. für Richteramtsanwärter mit Prüfung 1 979,5 €. § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40048386","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 68","id":"NOR40060469","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Dienstzulage
 § 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
@@ -979,7 +979,7 @@ längstens bis zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 - 3. die kraft Gesetzes eintreten.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40048393","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 75a","id":"NOR40060471","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
 § 75a. (1) Die Zeit eines Karenzurlaubes ist, soweit bundesgesetzlich nicht anderes bestimmt wird, für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen.
@@ -995,14 +995,14 @@ gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf J
 (4) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 2 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
 
 ## § 75b
-<!-- {"label":"§ 75b","id":"NOR12114074","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 75b","id":"NOR40060086","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-Karenzurlaub zur Pflege eines behinderten Kindes
-§ 75b. (1) Dem Richter ist auf sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn er sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), längstens jedoch bis zur Vollendung des 30. Lebensjahres des Kindes. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
+**Karenzurlaub zur Pflege eines behinderten Kindes**
+§ 75b. (1) Dem Richter ist auf sein Ansuchen ein Urlaub unter Entfall der Bezüge zu gewähren (Karenzurlaub), wenn er sich der Pflege eines im gemeinsamen Haushalt lebenden behinderten Kindes widmet, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, und seine Arbeitskraft aus diesem Grund gänzlich beansprucht wird (Abs. 2), längstens jedoch bis zur Vollendung des 40. Lebensjahres des Kindes. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
 (2) Eine gänzliche Beanspruchung der Arbeitskraft im Sinne des Abs. 1 liegt vor, solange das behinderte Kind
 - 1. das Alter für den Beginn der allgemeinen Schulpflicht (§ 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76) noch nicht erreicht hat und ständiger persönlicher Hilfe und Pflege bedarf,
 - 2. während der Dauer der allgemeinen Schulpflicht wegen Schulunfähigkeit (§ 15 des Schulpflichtgesetzes 1985) entweder von der allgemeinen Schulpflicht befreit ist oder ständiger persönlicher Hilfe und Pflege bedarf,
-- 3. nach Vollendung der allgemeinen Schulpflicht und vor Vollendung des 30. Lebensjahres dauernd bettlägerig ist oder ständiger persönlicher Hilfe und Pflege bedarf.
+- 3. nach Vollendung der allgemeinen Schulpflicht und vor Vollendung des 40. Lebensjahres dauernd bettlägerig ist oder ständiger persönlicher Hilfe und Pflege bedarf.
 (3) Der Richter hat den Antrag auf Gewährung des Karenzurlaubes spätestens drei Monate vor dem angestrebten Wirksamkeitsbeginn einzubringen.
 (4) Der Richter hat den Wegfall einer der Voraussetzungen für die Karenzierung (Abs. 1 und 2) innerhalb von zwei Wochen zu melden.
 (5) Die Zeit des Karenzurlaubes zur Pflege eines behinderten Kindes gilt als ruhegenußfähige Bundesdienstzeit, ist aber für sonstige Rechte, die von der Dauer des Dienstverhältnisses abhängen, nicht zu berücksichtigen, soweit in den Besoldungsvorschriften nicht anderes bestimmt ist.
@@ -1208,6 +1208,13 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 § 87. (1) Der Richter ist auf seinen Antrag in den dauernden Ruhestand zu versetzen, wenn er seinen 738. Lebensmonat vollendet hat.
 (2) Der Antrag nach Abs. 1 kann schon ein Jahr vor Vollendung des
 738. Lebensmonats abgegeben werden. Der Richter kann ihn bis spätestens einen Monat vor dem Wirksamwerden der Versetzung in den Ruhestand widerrufen. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im “Amtsblatt zur Wiener Zeitung” zur Besetzung ausgeschrieben worden ist.
+
+## § 87a
+<!-- {"label":"§ 87a","id":"NOR40060087","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Vorzeitige Versetzung in den Ruhestand auf Antrag**
+§ 87a. (1) Der Richter ist auf seinen Antrag in den dauernden Ruhestand zu versetzen, wenn er sein 62. Lebensjahr vollendet hat und er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 450 Monaten aufweist.
+(2) § 87 Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40043283","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -1852,7 +1859,7 @@ bei besonders erschwerenden Umständen
 § 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40048470","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 166d","id":"NOR40066792","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
@@ -1939,7 +1946,7 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 (2) Auf Richter, die bis spätestens 30. Juni 2000 einen Antrag nach § 87 gestellt haben und zu diesem Zeitpunkt bereits ihr 59. Lebensjahr vollendet haben, ist § 87 in der am 30. September 2000 geltenden Fassung weiterhin anzuwenden.
 
 ## § 166f
-<!-- {"label":"§ 166f","id":"NOR40048472","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 166f","id":"NOR40060473","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Erholungsurlaub
 § 166f. Ein bis zum 31. Dezember 2003 nicht verbrauchter Erholungsurlaub ist ab 1. Jänner 2005 derart in Stunden umzurechnen, dass jedem Tag des nicht verbrauchten Erholungsurlaubes acht Stunden entsprechen.
@@ -1954,7 +1961,7 @@ Erholungsurlaub
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40120929","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 168","id":"NOR40120928","since":"2005-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III**
 §168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -2014,7 +2021,7 @@ __________________________________________________
 (8) §66 Abs.5 bis 9 ist anzuwenden.
 
 ## § 168a
-<!-- {"label":"§ 168a","id":"NOR40048474","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 168a","id":"NOR40060476","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Begünstigungen für ehemals politisch Verfolgte
 § 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
@@ -2049,13 +2056,13 @@ Begünstigungen für ehemals politisch Verfolgte
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40048475","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 169a","id":"NOR40060477","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Dienstalterszulage der Richter der Gehaltsgruppen I bis III
 § 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 324,7 €. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40048476","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 170","id":"NOR40060478","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Leistungsstrukturzulage für bestimmte Richter der
 Gehaltsgruppen I und II
