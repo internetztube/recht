@@ -61,13 +61,13 @@ language_status: "official"
 (2) Werden Ersatzansprüche, die auf § 2 gestützt werden können, unmittelbar bei der Finanzprokuratur geltend gemacht, so hat sie hievon den Bundesminister für Inneres zu verständigen; dieser hat, sofern ihm nicht bereits ein Antrag gemäß Abs. 1 vorliegt, anzufragen, ob ein solcher gestellt werde. Wird in einem solchen Falle der Ersatzanspruch nach § 2 binnen 14 Tagen geltend gemacht, so gilt der Antrag als am Tage des Einlangens der Verständigung beim Bundesminister für Inneres eingebracht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12012599","since":"1989-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40021164","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 8. (1) Der Bundesminister für Inneres hat über den Antrag einen Bescheid zu erlassen. Hiebei hat er, ohne an eine vom Antragsteller allenfalls vorgenommene nähere Bestimmung des Anspruches gebunden zu sein, über das Bestehen einer Ersatzpflicht und - nach Erfordernis - über
 - 1. die im Verhältnis zu einem allenfalls bestehenden Verschulden des Antragstellers gerechtfertigte Ersatzquote sowie
 - 2. die sich daraus und aus dem erlittenen Schaden ergebende Schadloshaltung
 abzusprechen.
-(2) Übersteigt der Betrag der Schadloshaltung, die einem Geschädigten zuerkannt werden soll, 30 000 S, so hat der Bundesminister für Inneres ein Gutachten der Finanzprokuratur nach § 1 Abs. 1 Z 2 des Prokuraturgesetzes, StGBl. Nr. 172/1945, einzuholen.
+(2) Übersteigt der Betrag der Schadloshaltung, die einem Geschädigten zuerkannt werden soll, 2 180 Euro, so hat der Bundesminister für Inneres ein Gutachten der Finanzprokuratur nach § 1 Abs. 1 Z 2 des Prokuraturgesetzes, StGBl. Nr. 172/1945, einzuholen.
 (3) Hat der Bundesminister für Inneres im Rahmen des Parteiengehörs (§ 45 Abs. 3 AVG 1950) den Antragsteller auch darüber in Kenntnis gesetzt, wie er gemäß Abs. 1 zu entscheiden beabsichtigt, so bedarf ein dementsprechend abgefaßter Bescheid keiner Begründung, wenn der Antragsteller binnen einer ihm einzuräumenden Frist von mindestens zwei Wochen der in Aussicht genommenen Entscheidung ausdrücklich zugestimmt hat.
 (4) Die Anfechtung von Bescheiden gemäß Abs. 1 und 3 bei Verwaltungs- oder Verfassungsgerichtshof ist unzulässig.
 
@@ -125,11 +125,11 @@ Schäden im Sinne des § 1 verursacht worden sind, hat der Bund im Umfang und un
 (3) Im übrigen gelten hiefür die Bestimmungen dieses Bundesgesetzes mit der Maßgabe, daß an die Stelle des Bundesministers für Inneres im Rahmen ihrer Zuständigkeit die Bundesminister für Justiz und für Finanzen zu treten haben. Sie können mit der Feststellung des maßgeblichen Sachverhaltes ihnen nachgeordnete Behörden beauftragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12012607","since":"1989-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40021165","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-IV. ABSCHNITT
-Straf- und Schlußbestimmungen
-§ 16. (1) Wer der Meldepflicht nach § 4 Abs. 2 nicht fristgerecht nachkommt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen.
+| IV. ABSCHNITT |
+**Straf- und Schlußbestimmungen**
+§ 16. (1) Wer der Meldepflicht nach § 4 Abs. 2 nicht fristgerecht nachkommt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
 (2) Bei der Bemessung der Strafe ist insbesondere auf die Schwere des den Täter treffenden Vorwurfes und auf die Höhe der nicht mitgeteilten Versicherungsleistung Bedacht zu nehmen.
 
 ## § 17

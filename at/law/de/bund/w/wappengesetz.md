@@ -64,15 +64,15 @@ language_status: "official"
 § 7. Die Verwendung von Abbildungen des Bundeswappens, von Abbildungen der Flagge der Republik Österreich sowie der Flagge selbst ist zulässig, soweit sie nicht geeignet ist, eine öffentliche Berechtigung vorzutäuschen oder das Ansehen der Republik Österreich zu beeinträchtigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12010866","since":"1984-04-27"} -->
+<!-- {"label":"§ 8","id":"NOR40021218","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Strafbestimmungen
+**Strafbestimmungen**
 § 8. Wer
 - 1. unbefugt das Bundeswappen führt,
 - 2. unbefugt das Siegel der Republik Österreich oder Hartdruck- oder Farbstampiglien im Sinne des § 5 führt,
 - 3. unbefugt die Dienstflagge des Bundes führt,
 - 4. Abbildungen des Bundeswappens oder Abbildungen der Flagge der Republik Österreich oder die Flagge selbst in einer Weise verwendet, die geeignet ist, eine öffentliche Berechtigung vorzutäuschen oder das Ansehen der Republik Österreich zu beeinträchtigen,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, nach § 54 des Seeschiffahrtsgesetzes, BGBl. Nr. 174/1981, oder nach anderen Verwaltungsvorschriften zu ahnden ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 50 000 S zu bestrafen. Über Berufungen entscheidet der Landeshauptmann.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, nach § 54 des Seeschiffahrtsgesetzes, BGBl. Nr. 174/1981, oder nach anderen Verwaltungsvorschriften zu ahnden ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 600 Euro zu bestrafen. Über Berufungen entscheidet der Landeshauptmann.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12010867","since":"1984-04-27"} -->
