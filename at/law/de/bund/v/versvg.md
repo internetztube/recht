@@ -57,17 +57,18 @@ language_status: "official"
 (3) Hat der Versicherer den Vorschriften des Abs. 2 nicht entsprochen, so ist die Abweichung für den Versicherungsnehmer unverbindlich und der Inhalt des Versicherungsantrages insoweit als vereinbart anzusehen.
 (4) Eine Vereinbarung, durch welche der Versicherungsnehmer darauf verzichtet, den Vertrag wegen Irrtums anzufechten, ist unwirksam.
 
-## § 5a
-<!-- {"label":"§ 5a","id":"NOR12026419","since":"1994-01-01"} -->
-
-§ 5a. Wird der Vertrag nicht durch eine in Österreich gelegene Niederlassung des Versicherers geschlossen, so muß aus dem Versicherungsantrag sowie aus dem Versicherungsschein und allen anderen Deckung gewährenden Dokumenten die Anschrift der Hauptverwaltung des Versicherers und derjenigen Niederlassung ersichtlich sein, in deren Rahmen der Vertrag geschlossen wird.
-
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR12037659","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 5b","id":"NOR12039290","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 § 5b. (1) Gibt der Versicherungsnehmer seine schriftliche Vertragserklärung dem Versicherer oder seinem Beauftragten persönlich ab, so hat dieser ihm unverzüglich eine Kopie dieser Vertragserklärung auszuhändigen.
-(2) Hat der Versicherungsnehmer die Versicherungsbedingungen einschließlich der Bestimmungen über die Festsetzung der Prämie, soweit sie nicht im Antrag bestimmt ist, und über vorgesehene Änderungen der Prämie nicht vor Abgabe seiner Vertragserklärung oder hat er entgegen Abs. 1 keine Kopie seiner Vertragserklärung erhalten, so kann er binnen zweier Wochen vom Vertrag zurücktreten; der Beweis der rechtzeitigen Ausfolgung dieser Urkunden obliegt dem Versicherer. Die Rücktrittsfrist beginnt erst zu laufen, wenn dem Versicherungsnehmer der Versicherungsschein und die Versicherungsbedingungen ausgefolgt worden sind und er über sein Rücktrittsrecht belehrt worden ist. Der Rücktritt bedarf zu seiner Rechtswirksamkeit der Schriftform; es genügt, wenn die Erklärung innerhalb der Frist abgesendet wird. Das Rücktrittsrecht erlischt spätestens einen Monat nach Zugang des Versicherungsscheins einschließlich einer Belehrung über das Rücktrittsrecht. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
-(3) Das Rücktrittsrecht gilt nicht, wenn die Vertragslaufzeit weniger als sechs Monate beträgt.
+(2) Der Versicherungsnehmer kann binnen zweier Wochen vom Vertrag zurücktreten, sofern er
+- 1. entgegen Abs. 1 keine Kopie seiner Vertragserklärung erhalten hat,
+- 2. die Versicherungsbedingungen einschließlich der Bestimmungen über die Festsetzung der Prämie, soweit diese nicht im Antrag bestimmt ist, und über vorgesehene Änderungen der Prämie nicht vor Abgabe seiner Vertragserklärung erhalten hat oder
+- 3. die in den §§ 9a und 18b VAG vorgesehenen Mitteilungen nicht erhalten hat.
+(3) Dem Versicherer obliegt der Beweis, daß die in Abs. 2 Z 1 und 2 angeführten Urkunden rechtzeitig ausgefolgt und die in Abs. 2 Z 3 angeführten Mitteilungspflichten rechtzeitig erfüllt worden sind.
+(4) Die Frist zum Rücktritt nach Abs. 2 beginnt erst zu laufen, wenn die in Abs. 2 Z 3 angeführten Mitteilungspflichten erfüllt worden sind, dem Versicherungsnehmer der Versicherungsschein und die Versicherungsbedingungen ausgefolgt worden sind und er über sein Rücktrittsrecht belehrt worden ist.
+(5) Der Rücktritt bedarf zu seiner Rechtwirksamkeit der Schriftform; es genügt, wenn die Erklärung innerhalb der Frist abgesendet wird. Das Rücktrittsrecht erlischt spätestens einen Monat nach Zugang des Versicherungsscheins einschließlich einer Belehrung über das Rücktrittsrecht. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
+(6) Das Rücktrittsrecht gilt nicht, wenn die Vertragslaufzeit weniger als sechs Monate beträgt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12037660","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
@@ -1203,10 +1204,10 @@ language_status: "official"
 (2) Ist eine Kapitalversicherung für den Todesfall in der Art genommen, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, so steht das Kündigungsrecht dem Versicherungsnehmer auch dann zu, wenn die Prämie in einer einmaligen Zahlung besteht.
 
 ## § 165a
-<!-- {"label":"§ 165a","id":"NOR12026603","since":"1994-01-01","amended_by":"BGBl. Nr. 90/1993"} -->
+<!-- {"label":"§ 165a","id":"NOR12039291","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
-§ 165a. (1) Wird der Vertrag nicht durch eine in Österreich gelegene Niederlassung des Versicherers geschlossen, so ist der Versicherungsnehmer berechtigt, binnen 30 Tagen nach dem Zustandekommen des Vertrags von diesem zurückzutreten.
-(2) Hat der Versicherer der Verpflichtung zur Bekanntgabe seiner Anschrift (§ 5a) nicht entsprochen, so beginnt die Frist zum Rücktritt nach Abs. 1 nicht zu laufen, bevor dem Versicherungsnehmer diese Anschrift bekannt wird.
+§ 165a. (1) Der Versicherungsnehmer ist berechtigt, binnen zweier Wochen nach dem Zustandekommen des Vertrags von diesem zurückzutreten. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
+(2) Hat der Versicherer der Verpflichtung zur Bekanntgabe seiner Anschrift (§ 9a Abs. 1 Z 1 VAG) nicht entsprochen, so beginnt die Frist zum Rücktritt nach Abs. 1 nicht zu laufen, bevor dem Versicherungsnehmer diese Anschrift bekannt wird.
 (3) Die vorstehenden Absätze gelten nicht für Gruppenversicherungsverträge und für Verträge mit einer Laufzeit von höchstens sechs Monaten.
 
 ## § 166
@@ -1485,7 +1486,7 @@ ________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 191b
-<!-- {"label":"§ 191b","id":"NOR12037803","since":"1994-08-20","amended_by":"BGBl. Nr. 652/1994"} -->
+<!-- {"label":"§ 191b","id":"NOR12039292","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
 
 § 191b. (1) § 1a, § 2 Abs. 2 zweiter Satz, § 5b, § 6, § 8 Abs. 3, § 11 Abs. 1 und 3, § 11a, § 12, § 15a, § 16 Abs. 3, § 18, § 21, § 25 Abs. 3, § 27, § 28 Abs. 2 zweiter Satz, § 38, § 39 Abs. 2, § 39a, § 40, § 41 Abs. 2, § 41b, § 43, § 43a, § 44, § 47, § 51 Abs. 4 und 5, § 59 Abs. 3, § 64, § 68, § 68a, § 70 Abs. 3, § 71, § 96, § 108, § 113, § 115a, § 154 Abs. 2, § 158, § 158a, § 158j, § 158l, §§ 158m bis 158p, § 163, § 164 Abs. 2, §§ 172 bis 176 und § 178 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 652/1994 treten mit 1. Jänner 1995 in Kraft. Die §§ 178a bis 178n in der Fassung dieses Bundesgesetzes treten mit 1. September 1994 in Kraft.
 (2) Nicht in der neuen Fassung anzuwenden sind
@@ -1505,7 +1506,7 @@ auf Zahnversicherungsverträge, die vor dem 1. Jänner 1995 geschlossen worden s
 wenn der Antrag des Versicherungsnehmers vor dem 1. Jänner 1995 erklärt worden ist, und
 - 8. §§ 38, 39 und 39a,
 wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
-(3) § 8 Abs. 3 ist in der im Abs. 1 bezeichneten Fassung auf Versicherungsverträge anzuwenden, die nach dem 31. März 1994 geschlossen worden sind. Verträge, die vor dem 1. April 1994 geschlossen worden sind, kann der Versicherungsnehmer nach § 8 Abs. 3 jedenfalls ab dem 1. Jänner 2000 mit einer Frist von sechs Monaten kündigen. § 8 Abs. 3 zweiter Satz ist auf Verträge, die vor dem 1. Jänner 1995 geschlossen worden sind, mit der Maßgabe anzuwenden, daß der Versicherer auch die Differenz zwischen der vereinbarten Prämie und der Prämie für Verträge mit einer Laufzeit, die der tatsächlich verstrichenen Laufzeit entspricht, verlangen kann, falls er zur Zeit der Eingebung des Versicherungsvertrags in seinem Tarif eine Prämie für derartige Verträge mit kürzerer Laufzeit vorgesehen hatte.
+(3) § 8 Abs. 3 ist in der im Abs. 1 bezeichneten Fassung auf Versicherungsverträge anzuwenden, die nach dem 31. März 1994 geschlossen worden sind. Verträge, die vor dem 1. April 1994 geschlossen worden sind, kann der Versicherungsnehmer nach § 8 Abs. 3 jedenfalls zum Ende jener Versicherungsperiode, die zum 31. Dezember 1999 oder im Jahr 2000 endet, und zum Ende jeder folgenden Versicherungsperiode mit einer Frist von sechs Monaten kündigen. § 8 Abs. 3 zweiter Satz ist auf Verträge, die vor dem 1. Jänner 1995 geschlossen worden sind, mit der Maßgabe anzuwenden, daß der Versicherer auch die Differenz zwischen der vereinbarten Prämie und der Prämie für Verträge mit einer Laufzeit, die der tatsächlich verstrichenen Laufzeit entspricht, verlangen kann, falls er zur Zeit der Eingebung des Versicherungsvertrags in seinem Tarif eine Prämie für derartige Verträge mit kürzerer Laufzeit vorgesehen hatte.
 (4) Ist in einem Krankenversicherungsvertrag die Zulässigkeit einer Prämienerhöhung oder einer Änderung des Versicherungsschutzes an die Zustimmung der Versicherungsaufsichtsbehörde gebunden, so sind an Stelle dieser Anpassungsbestimmung die §§ 178f bis 178h anzuwenden, wobei eine Anpassung nach den in § 178f Abs. 2 Z 2 bis 6 genannten Anpassungsfaktoren als vereinbart gilt.
 (5) Für § 178m gilt folgendes:
 - 1. Er gilt unbeschränkt für Gruppenversicherte, die nach dem 31. Dezember 1994 in einen zu diesem Zeitpunkt bereits bestehenden Gruppenversicherungsvertrag aufgenommen werden. Für solche Gruppenversicherte kann der Versicherer einen anderen als den im Gruppenversicherungsvertrag vereinbarten Tarif vorsehen.
