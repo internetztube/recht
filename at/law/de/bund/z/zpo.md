@@ -4252,7 +4252,7 @@ Die Bestimmungen des §. 573 sind auch dann anzuwenden, wenn ein Bestandvertrag 
 Die Bestimmungen dieses Abschnittes finden auch auf die im §. 1103 a. b. G. B. bezeichneten Verträge Anwendung. Solche Verträge sind im Sinne dieses Gesetzes als Pachtverträge anzusehen.
 
 ## § 577
-<!-- {"label":"§ 577","id":"NOR12020723","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 577","id":"NOR40025839","since":"2001-12-22","amended_by":"BGBl. I Nr. 152/2001"} -->
 
 **Vierter Abschnitt.**
 Schiedsrichterliches Verfahren.
@@ -4260,7 +4260,7 @@ Schiedsvertrag.
 §. 577.
 (1) Die Vereinbarung, dass die Entscheidung einer Rechtsstreitigkeit durch einen oder mehrere Schiedsrichter erfolgen solle (Schiedsvertrag), hat insoweit rechtliche Wirkung, als die Parteien über den Gegenstand des Streites einen Vergleich abzuschließen fähig sind.
 (2) In einem Schiedsvertrage kann auch wirksam vereinbart werden, dass aus einem bestimmten Rechtsverhältnisse künftig entstehende Streitigkeiten durch einen oder mehrere Schiedsrichter entschieden werden sollen.
-(3) Der Schiedsvertrag muß schriftlich errichtet werden oder in Telegrammen oder Fernschreiben enthalten sein, die die Parteien gewechselt haben.
+(3) Der Schiedsvertrag muss schriftlich errichtet werden oder in Telegrammen, Fernschreiben oder elektronischen Erklärungen enthalten sein, die die Parteien gewechselt haben.
 
 ## § 578
 <!-- {"label":"§ 578","id":"NOR12020724","since":"1898-01-01"} -->
@@ -4361,10 +4361,10 @@ Wenn mehr als zwei Schiedsrichter zur Entscheidung berufen sind, ist der Schieds
 (2) Wenn nicht im Schiedsvertrage oder in einer nachträglichen schriftlichen Vereinbarung der Parteien für einen solchen Fall eine andere Vorsorge getroffen ist, kann jede der Parteien bei dem im §. 582 bezeichneten Gerichte den Antrag auf Erlassung eines Ausspruches stellen, dass der Schiedsvertrag außer Kraft trete oder für den einzelnen Fall unwirksam sei (§. 584).
 
 ## § 592
-<!-- {"label":"§ 592","id":"NOR12020738","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 592","id":"NOR40025840","since":"2001-12-22","amended_by":"BGBl. I Nr. 152/2001"} -->
 
 §. 592.
-(1) Den Parteien sind Ausfertigungen des Schiedsspruches, und zwar, falls sie dieselben nicht vor dem Schiedsgerichte persönlich in Empfang nehmen, durch die Post oder durch einen Notar zuzustellen.
+(1) Den Parteien sind Ausfertigungen des Schiedsspruchs, und zwar, falls sie dieselben nicht vor dem Schiedsgericht persönlich in Empfang nehmen, durch die Post, einen Notar oder im Weg der elektronischen Post zuzustellen.
 (2) Diese Ausfertigungen und die Urschrift des Schiedsspruches sind mit der Angabe des Tages der Abfassung des Schiedsspruches zu versehen und von den Schiedsrichtern zu unterschreiben. Die Unterschrift der Mehrheit der Schiedsrichter genügt, wenn im Schiedsspruch vermerkt wird, daß die anderen die Unterschrift verweigern oder daß der Unterzeichnung durch sie ein Hindernis entgegensteht, das nicht in angemessener Frist überwunden werden kann.
 
 ## § 593
