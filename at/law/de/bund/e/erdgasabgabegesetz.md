@@ -13,12 +13,12 @@ language_status: "official"
 # Erdgasabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12055723","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 1","id":"NOR40018116","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 **Steuerbare Vorgänge, Steuergebiet**
 § 1. (1) Der Erdgasabgabe unterliegen
-- 1. Die Lieferung von Erdgas im Steuergebiet, ausgenommen an Erdgasversorgungsunternehmen,
-- 2. der Verbrauch von Erdgas durch Erdgasversorgungsunternehmen sowie der Verbrauch von selbst hergestelltem oder in das Steuergebiet verbrachtem Erdgas im Steuergebiet.
+- 1. Die Lieferung von Erdgas im Steuergebiet, ausgenommen an Erdgasunternehmen im Sinne des § 6 Z 6 des Gaswirtschaftsgesetzes (GWG) und an sonstige Wiederverkäufer, soweit das Erdgas zur Weiterlieferung bestimmt ist.
+- 2. Der Verbrauch von Erdgas durch Erdgasunternehmen sowie der Verbrauch von selbst hergestelltem oder in das Steuergebiet verbrachtem Erdgas im Steuergebiet.
 (2) Die Lieferung im Sinne des Abs. 1 Z 1 erfolgt an dem Ort, an dem der Empfänger über das Erdgas verfügen kann.
 (3) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 
@@ -42,12 +42,13 @@ language_status: "official"
 Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsgesetzes sinngemäß anzuwenden, wobei die Vergütung auch monatlich erfolgen kann.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12055001","since":"1996-06-01"} -->
+<!-- {"label":"§ 4","id":"NOR40018117","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 **Abgabenschuldner**
-§ 4. Abgabenschuldner ist
+§ 4. (1) Abgabenschuldner ist
 - 1. im Falle des § 1 Abs. 1 Z 1 der Lieferer des Erdgases,
 - 2. im Falle des § 1 Abs. 1 Z 2 derjenige, der das Erdgas verbraucht.
+(2) Wird bei der Lieferung von Erdgas im Steuergebiet (§ 1 Abs. 1 Z 1) oder der Verbringung von Erdgas in das Steuergebiet (§ 1 Abs. 1 Z 2) das Leitungsnetz eines oder mehrerer Netzbetreiber im Sinne des § 6 Z 18 des Gaswirtschaftsgesetzes (GWG) gegen Entgelt verwendet, so hat jener Netzbetreiber, aus dessen Leitungsnetz das Erdgas vom Empfänger der Lieferung oder vom Verbraucher entnommen wird, die auf diese Lieferung bzw. den Verbrauch entfallende Erdgasabgabe als Haftender für Rechnung des Abgabenschuldners zu entrichten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12055002","since":"1996-06-01"} -->
@@ -60,23 +61,22 @@ Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsg
 (3) Kubikmeter (m3) im Sinne dieses Bundesgesetzes ist der Kubikmeter (m3) bei einer Temperatur von 0 ºC und einem Druck von 1,01325 bar.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12056893","since":"1998-01-10","amended_by":"BGBl. I Nr. 9/1998"} -->
+<!-- {"label":"§ 6","id":"NOR40018118","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 **Erhebung der Abgabe**
-§ 6. (1) Jeder, der abgabepflichtige Vorgänge im Sinne des § 1 tätigt, hat bis zum 15. des auf den Kalendermonat zweitfolgenden Monat für die im Kalendermonat gelieferte und verbrauchte Menge Erdgas die Abgabe selbst zu berechnen und zu entrichten.
-Soweit die tatsächlich gelieferte oder verbrauchte Menge nicht innerhalb dieses Zeitraumes festgestellt wird, ist der Abgabenschuldner verpflichtet, ein Zwölftel der Abgabe für die voraussichtlich in diesem Jahr gelieferten oder verbrauchten Menge Erdgas bis zum Fälligkeitstag selbst zu berechnen und zu entrichten.
-(2) Zum letzten Fälligkeitstag für jedes Kalenderjahr sind Abweichungen von der tatsächlichen Jahresabgabenschuld auszugleichen. Der Abgabenschuldner, der den Gewinn gemäß § 2 Abs. 5 EStG 1988 oder gemäß § 7 Abs. 4 KStG 1988 nach einem vom Kalenderjahr abweichenden Wirtschaftsjahr ermittelt, kann den Ausgleich am ersten auf den Bilanzstichtag folgenden Fälligkeitstag vornehmen.
+§ 6. (1) Der Abgabenschuldner gemäß § 4 Abs. 1 sowie der Netzbetreiber gemäß § 4 Abs. 2 hat bis zum 15. des auf den Kalendermonat zweitfolgenden Monates (Fälligkeitstag) die Abgabe für die im Kalendermonat gelieferte oder verbrauchte bzw. weitergeleitete Menge Erdgas selbst zu berechnen und zu entrichten. Soweit die tatsächlich gelieferte oder verbrauchte bzw. weitergeleitete Menge Erdgas nicht bis zum Fälligkeitstag festgestellt wird, ist der Abgabenschuldner bzw. der Netzbetreiber (§ 4 Abs. 2) verpflichtet, die Abgabe für ein Zwölftel der voraussichtlich in diesem Jahr gelieferten oder verbrauchten bzw. weitergeleiteten Menge Erdgas bis zum Fälligkeitstag selbst zu berechnen und zu entrichten.
+(2) Zum letzten Fälligkeitstag für jedes Kalenderjahr sind Abweichungen von der tatsächlichen Jahresabgabenschuld auszugleichen. Abgabenschuldner sowie Netzbetreiber, die den Gewinn gemäß § 2 Abs. 5 des Einkommensteuergesetzes 1988 oder gemäß § 7 Abs. 5 des Körperschaftsteuergesetzes 1988 nach einem vom Kalenderjahr abweichenden Wirtschaftsjahr ermitteln, können den Ausgleich am ersten auf den Bilanzstichtag folgenden Fälligkeitstag vornehmen. Der Netzbetreiber kann jene Erdgasabgabe, die er als Haftender abgeführt hat und die ihm trotz Geltendmachung der ihm zumutbaren Schritte nicht ersetzt wurde, bei Ermittlung der Jahresabgabenschuld abziehen.
 (3) Wird die Abgabe nicht oder in offensichtlich unrichtiger Höhe entrichtet, dann hat das Finanzamt die Abgabe festzusetzen. Die festgesetzte Abgabe hat die im Abs. 1 genannte Fälligkeit.
-(4) Der Abgabenschuldner wird nach Ablauf des Kalenderjahres (Wirtschaftsjahr) zur Abgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge und die Quartalsmengen des im vergangenenen (Anm.: richtig: vergangenen) Jahr gelieferten bzw. verbrauchten Erdgases aufzunehmen.
-(5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt.
+(4) Der Abgabenschuldner sowie der Netzbetreiber werden nach Ablauf des Kalenderjahres (Wirtschaftsjahres) zur Abgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner bzw. der Netzbetreiber dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge der im vergangenen Jahr gelieferten oder verbrauchten bzw. weitergeleiteten Menge Erdgas aufzunehmen.
+(5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer des Abgabenschuldners sowie des Netzbetreibers zuständigen Finanzamt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12055726","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 7","id":"NOR40018119","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 **Aufzeichnungspflichten und Rechnungslegungspflichten**
-§ 7. (1) Der Abgabenschuldner ist verpflichtet, Aufzeichnungen zu führen, aus denen sich die gelieferte bzw. verbrauchte Menge Erdgas ergibt.
-(2) Der Abgabenschuldner ist verpflichtet, im Falle der Lieferung von Erdgas spätestens in der Jahresabrechnung die Erdgasabgabe offen auszuweisen.
-(3) Der Empfänger der Lieferung von Erdgas hat dem Abgabenschuldner die weiterverrechnete Erdgasabgabe zu ersetzen. Der Empfänger einer Wärmelieferung, die durch Erdgas bewirkt wird, hat dem Lieferer die durch die Erdgasabgabe bewirkte Kostenerhöhung zu ersetzen.
+§ 7. (1) Der Abgabenschuldner gemäß § 4 Abs. 1 sowie der Netzbetreiber gemäß § 4 Abs. 2 sind verpflichtet, Aufzeichnungen zu führen, aus denen sich die gelieferte oder verbrauchte bzw. weitergeleitete Menge Erdgas ergibt.
+(2) Der Abgabenschuldner sowie der Netzbetreiber sind verpflichtet, im Falle der Lieferung bzw. Weiterleitung von Erdgas dem Empfänger spätestens in der Jahresabrechung die Erdgasabgabe offen auszuweisen.
+(3) Der Empfänger der Lieferung des Erdgases hat dem Abgabenschuldner sowie dem Netzbetreiber die weiterverrechnete Erdgasabgabe zu ersetzen. Zahlt der Empfänger des Erdgases an den Netzbetreiber das Netznutzungsentgelt und die Erdgasabgabe, so gelten die Zahlungen als im entsprechenden Verhältnis geleistet. Für nicht vollständig gezahlte Erdgasabgabe besteht keine Haftung des Netzbetreibers, wenn dieser die ihm zumutbaren Schritte zur Geltendmachung seines Anspruches unternommen hat. Der Empfänger einer Wärmelieferung, die durch Erdgas bewirkt wird, hat dem Lieferer die durch die Erdgasabgabe bewirkte Kostenerhöhung zu ersetzen.
 (4) Völkerrechtlich privilegierte Personen und Einrichtungen sind von der Erdgasabgabe befreit.
 
 ## § 8
