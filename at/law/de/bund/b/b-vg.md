@@ -68,7 +68,7 @@ Artikel 8. Die deutsche Sprache ist, unbeschadet der den sprachlichen Minderheit
 Artikel 9. Die allgemein anerkannten Regeln des Völkerrechtes gelten als Bestandteile des Bundesrechtes.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12005153","since":"1954-12-31","amended_by":"BGBl. Nr. 8/1955"} -->
+<!-- {"label":"Art. 10","id":"NOR12005811","since":"1958-12-17","amended_by":"BGBl. Nr. 271/1958"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -90,14 +90,15 @@ Wasserrecht; Regulierung und Instandhaltung der Gewässer zum Zwecke der unschä
 Starkstromwegerecht, soweit sich die Leitungsanlage auf zwei oder mehrere Länder erstreckt; Dampfkessel- und Kraftmaschinenwesen;
 Vermessungswesen;
 - 11. Arbeiterrecht sowie Arbeiter- und Angestelltenschutz, soweit es sich nicht um land- und forstwirtschaftliche Arbeiter und Angestellte handelt; Sozial- und Vertragsversicherungswesen; Kammern für Arbeiter und Angestellte;
-- 12. Gesundheitswesen mit Ausnahme des Leichen- und Bestattungswesens sowie des Gemeindesanitätsdienstes und Rettungswesens, hinsichtlich der Heil- und Pflegeanstalten, des Kurortewesens und der Heilquellen jedoch nur die sanitäre Aufsicht; Veterinärwesen; Ernährungswesen einschließlich der Nahrungsmittelkontrolle;
+- 12. Gesundheitswesen mit Ausnahme des Leichen- und Bestattungswesens sowie des Gemeindesanitätsdienstes und Rettungswesens, hinsichtlich der Heil- und Pflegeanstalten, des Kurortewesens und der natürlichen Heilvorkommen jedoch nur die sanitäre Aufsicht; Veterinärwesen;
+Ernährungswesen einschließlich der Nahrungsmittelkontrolle;
 - 13. wissenschaftlicher und fachtechnischer Archiv- und Bibliotheksdienst; Angelegenheiten der künstlerischen und wissenschaftlichen Sammlungen und Einrichtungen; alle Angelegenheiten der Bundestheater, worin jedoch die Bestimmung der Baulinie und des Niveaus sowie die baubehördliche Behandlung von Herstellungen, die das äußere Ansehen der Theatergebäude betreffen, nicht inbegriffen sind; Denkmalschutz; Angelegenheiten des Kultus; Volkszählungswesen sowie sonstige Statistik, soweit sie nicht nur den Interessen eines einzelnen Landes dient; Stiftungs- und Fondswesen, soweit es sich um Stiftungen und Fonds handelt, die nach ihren Zwecken über den Interessenbereich eines Landes hinausgehen und nicht schon bisher von den Ländern autonom verwaltet wurden;
 - 14. Organisation und Führung der Bundespolizei und der Bundesgendarmerie; Regelung der Errichtung und der Organisierung sonstiger Wachkörper, einschließlich ihrer Bewaffnung und des Rechtes zum Waffengebrauch;
 - 15. militärische Angelegenheiten; Kriegsschadenangelegenheiten und Fürsorge für Kriegsteilnehmer und deren Hinterbliebene; Fürsorge für Kriegsgräber; aus Anlaß eines Krieges oder im Gefolge eines solchen zur Sicherung der einheitlichen Führung der Wirtschaft notwendig erscheinende Maßnahmen, insbesondere auch hinsichtlich der Versorgung der Bevölkerung mit Bedarfsgegenständen;
 - 16. Einrichtung der Bundesbehörden und sonstigen Bundesämter;
 Dienstrecht der Bundesangestellten;
 - 17. Bevölkerungspolitik, soweit sie die Gewährung von Kinderbeihilfen und die Schaffung eines Lastenausgleiches im Interesse der Familie zum Gegenstand hat.
-(2) In den nach Absatz 1, Z 10, ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen. Für diese Landesgesetze sind die Bestimmungen des Artikels 15, Absatz 6, sinngemäß anzuwenden. Die Vollziehung der in solchen Fällen ergehenden Ausführungsgesetze steht dem Bund zu, doch bedürfen die Durchführungsverordnungen, soweit sie sich auf die Ausführungsbestimmungen des Landesgesetzes beziehen, des vorherigen Einvernehmens mit der betreffenden Landesregierung.
+(2) In den nach Absatz 1, Z. 10, ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen. Für diese Landesgesetze sind die Bestimmungen des Artikels 15, Absatz 6, sinngemäß anzuwenden. Die Vollziehung der in solchen Fällen ergehenden Ausführungsgesetze steht dem Bund zu, doch bedürfen die Durchführungsverordnungen, soweit sie sich auf die Ausführungsbestimmungen des Landesgesetzes beziehen, des vorherigen Einvernehmens mit der betreffenden Landesregierung.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12002685","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -112,11 +113,11 @@ Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in
 (5) Die Rechtsprechung oberster Instanz im Verfahren vor den Verwaltungsbehörden wegen Verwaltungsübertretungen steht Verwaltungsstrafsenaten zu, die bei den zuständigen Behörden zu bilden sind. Die Mitglieder der Senate sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Den Vorsitz führt der Vorstand der Behörde oder ein von ihm entsendeter Vertreter, der rechtskundig sein muß. Der Bund bestellt zwei Mitglieder auch in den Fällen, in denen die Senate nicht bei Bundesbehörden gebildet werden. Zur Handhabung des gesetzlich vorgesehenen Gnadenrechtes sind auf Grund der Anträge der Verwaltungsstrafsenate in den Verwaltungsstrafsachen der mittelbaren Bundesverwaltung die Landeshauptmänner, in den Angelegenheiten des selbständigen Wirkungsbereiches der Länder die Landesregierungen berufen. Das Nähere über die Einrichtung der Verwaltungsstrafsenate und ihre Tätigkeit wird durch Bundesgesetz geregelt.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12005154","since":"1954-12-31","amended_by":"BGBl. Nr. 8/1954"} -->
+<!-- {"label":"Art. 12","id":"NOR12005812","since":"1958-12-17","amended_by":"BGBl. Nr. 271/1958"} -->
 
 Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessache die Erlassung von Ausführungsgesetzen und die Vollziehung in folgenden Angelegenheiten:
 - 1. Organisation der Verwaltung in den Ländern;
-- 2. Armenwesen; Bevölkerungspolitik, soweit sie nicht unter Art. 10 fällt; Volkspflegestätten; Mutterschafts-, Säuglings- und Jugendfürsorge; Heil- und Pflegeanstalten, Kurortewesen und Heilquellen;
+- 2. Armenwesen; Bevölkerungspolitik, soweit sie nicht unter Art. 10 fällt; Volkspflegestätten; Mutterschafts-, Säuglings- und Jugendfürsorge; Heil- und Pflegeanstalten, Kurortewesen und natürliche Heilvorkommen.
 - 3. öffentliche Einrichtungen zur außergerichtlichen Vermittlung von Streitigkeiten;
 - 4. Arbeiterrecht sowie Arbeiter- und Angestelltenschutz, soweit es sich um land- und forstwirtschaftliche Arbeiter und Angestellte handelt;
 - 5. Bodenreform, insbesondere agrarische Operationen und Wiederbesiedelung;
