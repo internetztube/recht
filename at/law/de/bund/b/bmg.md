@@ -105,12 +105,12 @@ Einrichtung der Bundesministerien
 (3) Die Abs. 1 und 2 lassen die den gesetzlichen beruflichen Interessenvertretungen gesetzlich übertragenen Aufgaben unberührt und stehen der Zuziehung von Sachverständigen durch die Bundesminister bei Besorgung der einzelnen Geschäfte nicht entgegen, die den von ihnen geleiteten Bundesministerien obliegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12015019","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 9","id":"NOR12017384","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 2. Geschäftsordnung
-§ 9. (1) Der Bundesminister hat mit der Leitung der Sektionen, Gruppen, Abteilungen und Referate des von ihm geleiteten Bundesministeriums geeignete Beamte des Allgemeinen Verwaltungsdienstes der Verwendungsgruppe A 1 oder hinsichtlich der Ernennungserfordernisse gleichzuwertende Beamte anderer Besoldungsgruppen zu betrauen und ihre Vertretung bei ihrer Verhinderung zu regeln.
-(2) Ausnahmsweise kann ein Beamter der Verwendungsgruppe A 2 oder ein hinsichtlich der Ernennungserfordernisse gleichzuwertender Beamter einer anderen Besoldungsgruppe mit der Leitung einer Abteilung oder eines Referates betraut werden, wenn der Beamte dazu besonders geeignet ist.
-(3) Ferner kann auch eine nicht in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehende Person durch Dienstvertrag mit einer solchen Funktion betraut werden, wenn die im Abs. 1 genannte Leitungsfunktion durch Verordnung des zuständigen Bundesministers im Einvernehmen mit dem Bundeskanzler vorübergehend eingerichtet ist oder sonstige wichtige Gründe vorliegen, die einer Übernahme in ein öffentlich-rechtliches Dienstverhältnis entgegenstehen.
+§ 9. (1) Der Bundesminister hat mit der Leitung der Sektionen, Gruppen und Abteilungen geeignete Bedienstete zu betrauen und ihre Vertretung bei ihrer Verhinderung zu regeln.
+(2) Vertragsbedienstete, die mit der Leitung einer Sektion oder einer Botschaft betraut sind, sind auf ihren Antrag in das öffentlich-rechtliche Dienstverhältnis aufzunehmen.
+(3) Der Bundesminister kann jene Gruppen- und Abteilungsleiterfunktionen der Funktionsgruppen 5, 6 oder 7 der Verwendungsgruppe A 1 festlegen, denen eine besonders wichtige Aufgabenstellung zukommt. Vertragsbedienstete, die mit einer solchen Funktion betraut sind, sind auf ihren Antrag in das öffentlich-rechtliche Dienstverhältnis aufzunehmen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12011680","since":"1986-02-21"} -->
@@ -256,16 +256,12 @@ Schlußbestimmungen
 (2) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR12016109","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
+<!-- {"label":"§ 17b","id":"NOR12017385","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
 (3) Der Wirkungsbereich der Personalvertretungsorgane, die am 1. Jänner 1995 beim Bundesministerium für Umwelt eingerichtet sind, erstreckt sich bis zum Ablauf ihrer Funktionsperiode auch auf den Wirkungsbereich des Bundesministeriums für Jugend und Familie.
-(4) Abweichend von § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 kann bis zum Ablauf des 31. Dezember 1997 für einen fünf Jahre nicht übersteigenden Zeitraum eine geeignete Person im Sinne des Ausschreibungsgesetzes 1989, BGBl. Nr. 85, auch durch Dienstvertrag betraut werden, wobei neuerliche Betrauungen zulässig sind:
-- 1. mit der Leitung des Verfassungsdienstes im Bundeskanzleramt, der Generaldirektion für die öffentliche Sicherheit und der Generaldirektion für die Post- und Telegraphenverwaltung,
-- 2. mit der Funktion des Generalsekretärs für auswärtige Angelegenheiten,
-- 3. mit der Leitung von Sektionen, die überwiegend die Koordination der Tätigkeit sämtlicher Bundesministerien auf bestimmten Sachgebieten besorgen.
-In der Zeit bis zum Ablauf des 31. Dezember 1997 kann auch die erstmalige Betrauung mit einem Arbeitsplatz der Funktionsgruppen 7 bis 9 der Verwendungsgruppe A 1 durch Dienstvertrag befristet für die Zeit bis zum Ablauf des 31. März 1998 erfolgen, wenn an der befristeten Bestellung ein wichtiges dienstliches Interesse besteht.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 10/1999)
 (5) Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 tritt mit 1. Jänner 1995 in Kraft und mit Ablauf des 31. Dezember 1995 außer Kraft.
 (6) Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 tritt mit 1. Jänner 1996 in Kraft.
 (7) § 1 Abs. 1, § 17b Abs. 8, ferner im Teil 2 der Anlage zu § 2 die Ersetzungen in Abschnitt A Z 10, Abschnitt C Z 1, 25 und 28 sowie in Abschnitt D Z 3, die Anfügung in Abschnitt E Z 6, Abschnitt F, der Entfall des Abschnittes H, die drei letzten Tatbestände in Abschnitt J, Abschnitt L, Abschnitt N sowie der Entfall des Abschnittes O in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten am 1. Mai 1996 in Kraft.
