@@ -64,6 +64,18 @@ language_status: "official"
 **Auskunftspflicht**
 § 7. Die Eigentümer der Schiffe, die den EU-Kapazitätsbestimmungen sowie den Bestimmungen dieses Bundesgesetzes unterliegen, haben dem Fonds die zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen und die entsprechenden Unterlagen zu übermitteln. Dies gilt auch für die über diese Schiffe Verfügungsberechtigten.
 
+## Art. 1 § 8
+<!-- {"label":"Art. 1 § 8","id":"NOR40010213","since":"2000-08-09"} -->
+
+**Strafbestimmungen**
+§ 8. (1) Wer gegen die EU-Kapazitätsbestimmungen oder die Bestimmungen dieses Bundesgesetzes verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe gemäß Abs. 2 und 3 zu bestrafen.
+(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 500 000 S, ab dem 1. Jänner 2002 bis zu 40 000 Euro, zu bestrafen, wer
+- 1. als Eigentümer oder Verfügungsberechtigter ein unter die EU-Kapazitätsbestimmungen fallendes Schiff in Betrieb nimmt oder nicht dafür sorgt, dass das Schiff nicht in Betrieb genommen wird, ohne zuvor die von den genannten Bestimmungen vorgesehenen Verpflichtungen erfüllt zu haben;
+- 2. als Eigentümer die Verpflichtung zur Abwrackung von Schiffen nicht fristgerecht erfüllt.
+(3) Im Übrigen begeht insbesondere eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 50 000 S, ab dem 1. Jänner 2002 bis zu 4 000 Euro, zu bestrafen, wer
+- 1. als Eigentümer oder Verfügungsberechtigter ein Schiff, das wegen seines im Gebiet der Europäischen Union ausschließlich auf der Donau (und deren Nebenflüssen) bis Kelheim vorgesehenen Betriebes nicht unter die EU-Kapazitätsbestimmungen fällt, ohne fristgerechte Meldung gemäß § 6 auf dem im Gebiet der Europäischen Union liegenden Teil der Donau (und deren Nebenflüssen) bis Kelheim betreibt;
+- 2. als Eigentümer oder Verfügungsberechtigter eines unter die EU-Kapazitätsbestimmungen fallenden Schiffes trotz nachweislicher Mahnung dem Fonds gemäß § 7 die zur Erfüllung seiner Aufgaben erforderlichen Auskünfte nicht erteilt oder die entsprechenden Unterlagen nicht übermittelt.
+
 ## Art. 1 § 9
 <!-- {"label":"Art. 1 § 9","id":"NOR40010214","since":"1999-04-29"} -->
 
