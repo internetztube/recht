@@ -27,7 +27,7 @@ Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz ent
 Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowie steuerfreie Zulagen und Zuschläge gemäß § 68 EStG 1972 gelten nicht als Einkünfte im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR12126998","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR12126999","since":"1997-09-01","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **ARTIKEL II**
 **Anspruchsberechtigte und Arten der Beihilfen**
@@ -47,7 +47,7 @@ ist sie bei der Anwendung dieses Bundesgesetzes so zu behandeln, als ob das Öff
 - 3. Flüchtlinge im Sinne des Artikels I des Abkommens über die Rechtsstellung der Flüchtlinge, BGBl. Nr.55/1955.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR12121085","since":"1984-09-01","amended_by":"BGBl. Nr. 152/1984"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR12127000","since":"1997-09-01","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **Voraussetzungen**
 §2. (1) Voraussetzung für die Gewährung von Schülerbeihilfen ist außer den in §1 genannten Bedingungen, daß der Schüler
@@ -57,7 +57,7 @@ ist sie bei der Anwendung dieses Bundesgesetzes so zu behandeln, als ob das Öff
 (2) Der günstige Schulerfolg ist nicht nachzuweisen, wenn der Schüler eine Schulstufe freiwillig, wegen Nichtablegung einer Nachtragsprüfung oder wegen Nichtbestehens einer Nachtragsprüfung wiederholt oder der günstige Schulerfolg nicht erreicht wurde, weil die für die Gewährung einer Nachtragsprüfung vorgesehenen Gründe vorlagen. Im letzteren Falle hat die zur Entscheidung in erster Instanz zuständige Behörde ein Gutachten der Lehrerkonferenz einzuholen.
 (3) Blinde und gehörlose Schüler und Schüler, die hochgradig seh- bzw. hörbehindert sind, sodaß ihre Behinderung bezüglich der schulischen Leistungsfähigkeit den Auswirkungen der Blindheit bzw. Gehörlosigkeit nahekommt, haben den günstigen Schulerfolg nicht nachzuweisen, sofern sie keine einschlägige Sonderform besuchen.
 (4) Die freiwillige Wiederholung einer Schulstufe (§27 Abs.2 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) und die Wiederholung einer Schulstufe wegen Nichtantritts zu einer vorgesehenen Nachtragsprüfung (§20 Abs.3 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) oder wegen Nichtbestehens einer Nachtragsprüfung steht der Gewährung von Schülerbeihilfen nicht entgegen.
-(5) Der Besuch der 5. Klasse einer allgemeinbildenden höheren Schule oder der 1. Klasse einer mittleren Schule oder des 1. Jahrganges einer berufsbildenden höheren Schule nach erfolgreichem Besuch einer übergangsstufe oder des Polytechnischen Lehrganges gilt nicht als Wiederholung der 9. Schulstufe.
+(5) Der Besuch der 5. Klasse einer allgemeinbildenden höheren Schule oder der 1. Klasse einer mittleren Schule oder des 1. Jahrganges einer berufsbildenden höheren Schule nach erfolgreichem Besuch einer übergangsstufe oder der Polytechnischen Schule gilt nicht als Wiederholung der 9. Schulstufe.
 
 ## Art. 2 § 3
 <!-- {"label":"Art. 2 § 3","id":"NOR12125568","since":"1994-09-01","amended_by":"BGBl. Nr. 640/1994"} -->
