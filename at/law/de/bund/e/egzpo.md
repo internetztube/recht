@@ -228,11 +228,10 @@ Das Justizministerium kann jederzeit durch einen Delegirten von der Rechtsprechu
 Durch vorstehende Bestimmungen werden im übrigen die gesetzlichen Vorschriften über die staatliche Börsenaufsicht nicht berührt.
 
 ## Art. 27
-<!-- {"label":"Art. 27","id":"NOR12020101","since":"1948-08-24","amended_by":"BGBl. Nr. 160/1948"} -->
+<!-- {"label":"Art. 27","id":"NOR12040416","since":"1998-01-10","amended_by":"BGBl. I Nr. 11/1998"} -->
 
-**Artikel XXVII.**
-Die dermalen in Geltung stehenden Börsenstatuten sind, soweit sie sich auf Schiedsgerichte beziehen, im Sinne der vorstehenden Bestimmungen abzuändern und binnen drei Monaten nach Kundmachung dieses Gesetzes zur Genehmigung vorzulegen.
-Bestimmungen über Schiedsgerichte in neuen Börsenstatuten bedürfen der Genehmigung der im Artikel XXVI, Absatz 1, bezeichneten Ministerien.
+**Art. XXVII.**
+Art. XIII und Art. XV Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/1998 treten am Tag nach der Auflösung der Wiener Börsekammer in Kraft.
 
 ## Art. 29
 <!-- {"label":"Art. 29","id":"NOR12020103","since":"1895-09-23"} -->
