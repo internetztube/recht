@@ -96,7 +96,7 @@ Dienststellenausschüsse
 (4) Ein Bundesbediensteter gehört im Sinne dieses Bundesgesetzes jener Dienststelle an, der er zur dauernden Dienstleistung zugewiesen ist. Der vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleibt Angehöriger dieser Dienststelle.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12110390","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 9","id":"NOR12114016","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 9. (1) Der Dienststellenausschuß ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung rechtzeitig und eingehend mit dem Dienststellenausschuß zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuß insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -120,7 +120,7 @@ bei der Anordnung von mehr als zwölf Überstunden für einen Bediensteten, wenn
 - o) bei der Errichtung und beim Umbau von Amtsgebäuden bereits im Planungsstadium.
 (2) Mit dem Dienststellenausschuß ist im Sinne des § 10 das Einvernehmen herzustellen:
 - a) in allgemeinen Personalangelegenheiten, die nach ihrer Bedeutung nicht über den Wirkungsbereich des Dienststellenausschusses hinausgehen;
-- b) bei der Erstellung und Änderung des Dienstplanes und der Diensteinteilung, soweit sich diese über einen längeren Zeitraum bzw. auf mehrere Bedienstete bezieht;
+- b) bei der Erstellung und Änderung des Dienstplanes einschließlich der zeitlichen Lagerung der Ruhepausen und der Diensteinteilung; soweit sich diese über einen längeren Zeitraum oder auf mehrere Bedienstete bezieht;
 - c) bei der Urlaubseinteilung oder deren Abänderung;
 - d) bei der Einführung neuer Arbeitsmethoden;
 - e) bei wesentlichen Änderungen bereits eingeführter Arbeitsmethoden;
@@ -138,7 +138,8 @@ bei der Anordnung von mehr als zwölf Überstunden für einen Bediensteten, wenn
 - f) die gewährten Belohnungen;
 - g) die beabsichtigte Ausschreibung einer Funktion oder eines Arbeitsplatzes nach § 5 des Ausschreibungsgesetzes 1989 (AusG), BGBl. Nr. 85, sowie der Wortlaut der Ausschreibung;
 - h) die Verständigung von einer Ausschreibung nach § 23 AusG oder einer sonstigen Ausschreibung, mit der eine Aufnahme in den Bundesdienst herbeigeführt werden soll und die nicht von der lit. g erfaßt ist, in Form einer Kopie des Ausschreibungstextes;
-- i) in jedem Kalenderjahr einmal das Personalverzeichnis oder die automationsunterstützt aufgezeichneten Dienstnehmerdaten im Umfang der im Personalverzeichnis enthaltenen Daten.
+- i) in jedem Kalenderjahr einmal das Personalverzeichnis oder die automationsunterstützt aufgezeichneten Dienstnehmerdaten im Umfang der im Personalverzeichnis enthaltenen Daten;
+- j) die Bediensteten, die sich zur Leistung von über die zulässige Wochendienstzeit hinausgehenden längeren Diensten bereit erklärt haben.
 Die Mitteilung hat in den Fällen der lit. a, b und e spätestens zwei Wochen vorher, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginnes zu erfolgen.
 (4) Weiters obliegt es dem Dienststellenausschuß:
 - a) Anregungen zu geben und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen Nutzen und im Interesse der Bediensteten den Dienstbetrieb zu fördern;
@@ -208,14 +209,15 @@ Fachausschüsse
 (4) Auf die Berufung der Mitglieder des Fachausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, daß ein Bediensteter, der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Fachausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Fachausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12099008","since":"1979-07-31","amended_by":"BGBl. Nr. 334/1979"} -->
+<!-- {"label":"§ 12","id":"NOR12114017","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 12. (1) Aufgabe des Fachausschusses ist es,
 - a) in Angelegenheiten im Sinne des § 9, die über den Wirkungsbereich eines Dienststellenausschusses, nicht jedoch über den Wirkungsbereich des Fachausschusses hinausgehen, mitzuwirken;
 - b) in den Fällen des § 10 Abs. 6 mit dem Leiter der Dienststelle zu beraten, bei der der Fachausschuß bestellt ist;
 - c) den Fachwahlausschuß zu bestellen (§ 17 Abs. 2);
-- d) in den Fällen der §§ 27 und 28 mitzuwirken.
-(2) Im Falle des Abs. 1 lit. a finden die Bestimmungen des § 10 sinngemäße Anwendung.
+- d) in den Fällen der §§ 27 und 28 mitzuwirken;
+- e) bei der Herabsetzung der regelmäßigen Wochendienstzeit ohne gesetzlichen Anspruch mitzuwirken.
+(2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12111470","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -252,7 +254,7 @@ Zentralausschüsse
 (5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, daß ein Bediensteter, der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12109313","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 14","id":"NOR12114018","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 § 14. (1) Aufgabe des Zentralausschusses ist es,
 - a) in Angelegenheiten im Sinne des § 9, die die Bediensteten des Ressorts betreffen, für die der Zentralausschuß errichtet ist, und die über den Wirkungsbereich der nachgeordneten Dienststellen- und Fachausschüsse hinausgehen, mitzuwirken;
@@ -261,8 +263,9 @@ Zentralausschüsse
 - d) den Zentralwahlausschuß zu bestellen (§ 18 Abs. 2);
 - e) den Leiter der Zentralstelle im Falle des § 27 Abs. 4 zu beraten und ihm zwischen dem sechsten und vierten Monat vor Ablauf einer befristeten Bestellungsdauer (§ 9 des Bundesministeriengesetzes 1986, BGBl. Nr. 76) eine Stellungnahme darüber abzugeben, ob eine Weiterbestellung erfolgen soll;
 - f) in den Fällen der §§ 27 und 28 mitzuwirken;
-- g) bei der Erstellung von Vorschlägen für die Zuordnung von Arbeitsplätzen zu den Grundlaufbahnen und Funktionsgruppen der einzelnen Verwendungsgruppen jener Bediensteten des Ressorts, für die der Zentralausschuß errichtet ist, im Sinne des § 9 Abs. 1 mitzuwirken.
-(2) Im Falle des Abs. 1 lit. a und g ist § 10 anzuwenden.
+- g) bei der Erstellung von Vorschlägen für die Zuordnung von Arbeitsplätzen zu den Grundlaufbahnen und Funktionsgruppen der einzelnen Verwendungsgruppen jener Bediensteten des Ressorts, für die der Zentralausschuß errichtet ist, im Sinne des § 9 Abs. 1 mitzuwirken;
+- h) in Angelegenheiten des § 12 Abs. 1 lit. e, wenn kein zuständiger Fachausschuß errichtet ist, mitzuwirken.
+(2) Im Falle des Abs. 1 lit. a, g und h ist § 10 anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12110692","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
@@ -631,7 +634,7 @@ Schlußbestimmungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, das Bundesministerium für Unterricht, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, das Bundesministerium für Land- und Forstwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12111940","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 45","id":"NOR12114019","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -644,9 +647,10 @@ Schlußbestimmungen
 (8) § 9 Abs. 3 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
 (9) § 8 Abs. 1, 3 und 4, § 11 Abs. 1 und 3, § 13 Abs. 1 und 4, § 15 Abs. 2, § 16 Abs. 4, § 20 Abs. 1 und 3, § 27 Abs. 5, § 30 Abs. 1 und § 46 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 522/ 1995 treten mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag in Kraft.
 (10) § 13 Abs. 1 Z 5 bis 7 und § 46 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
-(10) In der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 treten in Kraft:
+(11) In der Fassung des Bundesgesetzes BGBl. Nr. 375/1996 treten in Kraft:
 - 1. § 1 Abs. 2 mit 1. Mai 1996,
 - 2. § 27 Abs. 6 mit 1. Oktober 1996.
+(12) § 9 Abs. 2 lit. b und Abs. 3 lit. j, § 12 Abs. 1 lit. e und Abs. 2 sowie § 14 Abs. 1 lit. h und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten mit 1. Juli 1997 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12111472","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
