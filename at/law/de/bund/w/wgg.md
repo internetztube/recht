@@ -205,7 +205,7 @@ dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der A
 <!-- {"label":"Art. 1 § 13","id":"NOR40026140","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 **Überlassung von Räumlichkeiten und Liegenschaften**
-§ 13. (1) Gemeinnützige Bauvereinigungen haben für die Überlassung des Gebrauchs einer Wohnung oder eines Geschäftsraumes aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages, für die Übertragung des Eigentums (Miteigentum) an einer Baulichkeit oder für die Einräumung des Wohnungseigentums an einer Wohnung, einem Geschäftsraum oder an Einstellplätzen (Garagen) und Abstellplätzen ein angemessenes Entgelt (Preis) zu vereinbaren, das nicht höher, aber auch nicht niedriger angesetzt werden darf, als es zur Deckung der Aufwendungen für die Bewirtschaftung der Baulichkeit und unter Berücksichtigung eines im Sinne der Grundsätze des § 23 gerechtfertigten Betrages zur Deckung der Kosten der Wirtschaftsführung der Bauvereinigung sowie nach den Grundsätzen einer ordnungsmäßigen Wirtschaftsführung zur Bildung von Rücklagen erforderlich ist.
+§ 13. (1) Gemeinnützige Bauvereinigungen haben für die Überlassung des Gebrauchs einer Wohnung oder eines Geschäftsraumes aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages, für die (nachträgliche) Übertragung des Eigentums (Miteigentum) an einer Baulichkeit oder für die (nachträgliche) Einräumung des Wohnungseigentums an einer Wohnung, einem Geschäftsraum oder an Einstellplätzen (Garagen) und Abstellplätzen ein angemessenes Entgelt (Preis) zu vereinbaren, das nicht höher, aber auch nicht niedriger angesetzt werden darf, als es zur Deckung der Aufwendungen für die Bewirtschaftung ihrer Baulichkeiten und unter Berücksichtigung eines im Sinne der Grundsätze des § 23 gerechtfertigten Betrages zur Deckung der Kosten der Wirtschaftsführung der Bauvereinigung sowie nach den Grundsätzen einer ordnungsmäßigen Wirtschaftsführung zur Bildung von Rücklagen erforderlich ist.
 (2) Der Berechnung des Entgelts (Preis) gemäß Abs. 1 sind die gesamten Herstellungskosten zugrunde zu legen; das sind
 - 1. die für die widmungsgemäße Benützung der Baulichkeit aufgewendeten Baukosten einschließlich notwendiger Rückstellungen,
 - 2. die Grundkosten und die Aufschließungskosten und
@@ -341,31 +341,30 @@ Diese Beträge sind entsprechend der Regelung des § 16 Abs. 6 des Mietrechtsges
 ## Art. 1 § 15
 <!-- {"label":"Art. 1 § 15","id":"NOR40026141","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
-**Berechnung des Preises**
-§ 15. (1) Der Preis für die Übertragung des Eigentums (Miteigentums) an Wohnhäusern, Heimen, Geschäftsräumen, Gemeinschaftseinrichtungen, Einstellplätzen (Garagen), Abstellplätzen oder für die Einräumung des Wohnungseigentums ist angemessen, wenn er unter Bedachtnahme auf § 13 gebildet wird. Wird ein Miteigentumsanteil übertragen, so gilt der dem Anteil entsprechende Betrag als angemessener Preis. Wurden öffentliche Wohnbauförderungsmittel verwendet, so ist nach dem bei der Endabrechnung angewendeten Berechnungsschlüssel aufzuteilen, sofern nicht anderes vereinbart wurde oder eine andere Aufteilung durch gerichtliche Entscheidung vorliegt.
+Berechnung des Preises
+§ 15. (1) Der Preis für die Übertragung des Eigentums (Miteigentum) an Wohnungen, Heimen, Geschäftsräumen, Gemeindeeinrichtungen, Einstellplätzen (Garagen), Abstellplätzen oder für die Einräumung des Wohnungseigentums, sofern die erste Überlassung nicht in Miete oder sonstiger Nutzung erfolgt ist (§ 15b Abs. 1 lit. a), ist angemessen, wenn er unter Bedachtnahme auf § 13 gebildet wird. Wird ein Miteigentumsanteil übertragen, so gilt der dem Anteil entsprechende Betrag als angemessener Preis, sofern schriftlich nicht anderes vereinbart wurde oder eine andere Aufteilung durch gerichtliche Entscheidung vorliegt.
 (2) In der Verordnung gemäß § 13 Abs. 3 ist bei der Erstellung der Richtlinien für die Ermittlung des Preises auf die Bildung einer Rücklage nach den Grundsätzen einer ordnungsmäßigen Wirtschaftsführung Bedacht zu nehmen.
 
 ## Art. 1 § 15a
 <!-- {"label":"Art. 1 § 15a","id":"NOR40026142","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 **Fixpreis**
-§ 15a. Abweichend von § 13 ist unter Bedachtnahme auf § 23 die Vereinbarung eines Fixpreises zulässig, wenn der Preis innerhalb einer Bandbreite gebildet wird. Die Untergrenze dieser Bandbreite bemißt sich nach den Kosten des Grunderwerbs, zuzüglich einer Abgeltung für notwendige und nützliche Aufwendungen und der Finanzierungskosten, und den Baukosten gemäß § 13 Abs. 2, ihre Obergrenze nach den Grund- und Baukosten sowie den Rücklagen gemäß § 13 Abs. 1 zuzüglich eines Pauschalsatzes zur Risikoabgeltung.
+§ 15a. (1) Abweichend von den §§ 13 und 15 ist unter Bedachtnahme auf die Grundsätze des § 23, insbesondere dessen Abs. 4b, die Vereinbarung eines Fixpreises zulässig.
+(2) Werden gegen die Höhe des vereinbarten Fixpreises Einwendungen im Sinne des § 18 Abs. 3a erhoben und in einem Verfahren gemäß § 22 Abs. 1 Z 6a die offenkundige Unangemessenheit festgestellt, hat das Gericht den Preis gemäß den §§ 13 und 15 festzusetzen.
+(3) Der nach Abs. 2 vom Gericht festgesetzte Preis tritt an die Stelle des vereinbarten Fixpreises.
 
 ## Art. 1 § 15b
 <!-- {"label":"Art. 1 § 15b","id":"NOR40026143","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
-**Antrag auf nachträgliche Übertragung in das Wohnungseigentum**
-§ 15b. (1) Der Mieter oder sonstige Nutzungsberechtigte einer nach dem 30. Juni 2000 aus öffentlichen Mitteln geförderten Wohnung (Geschäftsraum) kann nach insgesamt zehnjähriger Miet- oder Nutzungsdauer einen Antrag auf nachträgliche Übertragung in das Wohnungseigentum an die Bauvereinigung stellen, wenn die Bauvereinigung die auf seine Wohnung (Geschäftsraum) entfallenden gesamten Herstellungskosten auch durch neben dem Entgelt eingehobene Grund- und Baukostenbeiträge im Ausmaß von mehr als 688,02 S (50 Euro) je Quadratmeter Nutzfläche des Miet- oder sonstigen Nutzungsgegenstandes finanziert hat. Dieser Satz vermindert oder erhöht sich jeweils zum 1. April entsprechend den durchschnittlichen Änderungen des von der Statistik Österreich für das vorangegangene Jahr verlautbarten Verbraucherpreisindex 1996 oder eines an seine Stelle getretenen Index.
-(2) Auf Grund eines Antrages gemäß Abs. 1 hat die Bauvereinigung binnen drei Monaten
-- 1. die gerichtliche Festsetzung des Preises für die nachträgliche Übertragung in das Wohnungseigentum zu beantragen oder
-- 2. den ausgehend von Abs. 3a ermittelten Preis zum Zeitpunkt des Ablaufes des vorletzten Monats vor Antragstellung schriftlich bekanntzugeben.
-Erfolgt keine Antragstellung gemäß Z 1 oder Bekanntgabe des Preises gemäß Z 2, kann der Mieter oder sonstige Nutzungsberechtigte eine gerichtliche Festsetzung (Ermittlung) des Preises beantragen. Gibt der Mieter oder sonstige Nutzungsberechtigte binnen drei Monaten nach Rechtskraft der gerichtlichen Entscheidung (oder dem nachweislichen Zugang der Bekanntgabe des Preises gemäß Z 2) der Bauvereinigung schriftlich bekannt, die Wohnung oder den Geschäftsraum zum festgesetzten (bekanntgegebenen) Preis – unter anteiliger Übernahme aller Verpflichtungen der Bauvereinigung, wie insbesondere von zur Finanzierung der Herstellung der Baulichkeit oder deren Erhaltung und Verbesserung gewährten Darlehen – erwerben zu wollen, wird er mit diesem Zeitpunkt Wohnungseigentumsbewerber im Sinne des § 23 des Wohnungseigentumsgesetzes 1975.
-(3) Der Preis für die nachträgliche Übertragung von Wohnungen oder Geschäftsräumen in das Wohnungseigentum bestimmt sich unter Bedachtnahme auf die Grundsätze des § 23 abweichend vom § 13 auf der Grundlage des Verkehrswertes unter Berücksichtigung aller wertbildenden Umstände im Zeitpunkt des Antrages nach Abs. 2, wie insbesondere des Vorliegens eines aufrechten Miet- oder sonstigen Nutzungsverhältnisses. Der Mieter oder sonstige Nutzungsberechtigte kann auf die Berücksichtigung des Vorliegens eines aufrechten Miet- oder sonstigen Nutzungsverhältnisses als wertbildenden Umstand verzichten. Die Erklärung des Verzichtes ist gemeinsam mit der Bekanntgabe, die Wohnung oder den Geschäftsraum erwerben zu wollen (Abs. 2 dritter Satz), abzugeben. Diesfalls kann abweichend vom § 20 Abs. 1 Z 2 zweiter Satz und Z 3 die Mietzinsbildung bei Vermietung auch dann unter Anwendung des § 16 Abs. 1 des Mietrechtsgesetzes erfolgen, wenn der bereits im Wohnungseigentum stehende Nutzungsgegenstand später veräußert wird.
-(3a) Die Bauvereinigung kann vereinbaren, daß anstelle einer Preisfestsetzung ausgehend von Abs. 3 eine Preisermittlung ausgehend von einem Fixpreis gemäß § 15a und § 23 Abs. 4a unter sinngemäßer Anwendung des § 17 Abs. 4 tritt. Diese Vereinbarung gilt jedoch nur für den Fall, daß der Antrag nach Abs. 1 vor Ablauf einer insgesamt fünfzehnjährigen Nutzungsdauer gestellt wird.
-(4) Der nach Abs. 3 ermittelte Verkehrswert oder der nach Abs. 3a errechnete Betrag ist um jene Beträge zu vermindern, die sich für den Mieter oder sonstigen Nutzungsberechtigten aus der anteiligen Übernahme aller Verpflichtungen der Bauvereinigung (Abs. 2) ergeben, und um jenen Betrag zu erhöhen, der sich aus dem anteiligen Erwerb des Miteigentums an nicht rückzahlbaren Erhaltungs- und Verbesserungsbeiträgen ergibt.
-(5) Der nach Abs. 4 ermittelte Betrag ist weiters um die im Zeitpunkt der Rechtskraft der Entscheidung dem Mieter oder sonstigen Nutzungsberechtigten nach § 17 Abs. 1 für den Fall der Auflösung des Miet- oder sonstigen Nutzungsverhältnisses zustehenden Rückzahlungsbeträge zu vermindern. Entgeltsbestandteile gemäß § 14 Abs. 1 Z 1 bis 3 und 5, die der Mieter oder sonstige Nutzungsberechtigte bis zum Zeitpunkt der Übertragung in das Wohnungseigentum geleistet hat oder hätte leisten müssen (insbesondere § 13 Abs. 2a und 2b), sind nicht preismindernd zu berücksichtigen.
-(6) Im Kauf- und Wohnungseigentumsvertrag ist neben der Übernahme des bestehenden Aufteilungsschlüssels gemäß § 16 zu vereinbaren, daß der Wohnungseigentümer im Fall einer Weiterveräußerung seines Miteigentumsanteiles binnen sieben Jahren nach grundbücherlicher Einverleibung des Wohnungseigentumsrechts den Abschlagbetrag, der sich aus der Minderung des Verkehrswertes auf Grund des aufrechten Miet- oder sonstigen Nutzungsverhältnisses ergibt, an die Bauvereinigung zu leisten hat. Dieser Anspruch ist durch ein grundbücherlich einzuverleibendes Pfandrecht sicherzustellen.
-(7) Als Weiterveräußerung gemäß Abs. 6 gilt nur ein Rechtsgeschäft unter Lebenden, ausgenommen die Übertragung des Anteiles am Mindestanteil (§ 9 Abs. 1 zweiter Satz Wohnungseigentumsgesetz 1975) an den Ehegatten sowie die Übertragung von Miteigentumsanteilen bei der Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse bei der Scheidung, Aufhebung oder Nichtigerklärung der Ehe an den früheren Ehegatten.
+**Nachträgliche Übertragung in das Eigentum (Miteigentum, Wohnungseigentum)**
+§ 15b. (1) Eine Bauvereinigung kann ihre Baulichkeiten, Wohnungen und Geschäftsräume nachträglich in das Eigentum (Miteigentum, Wohnungseigentum) übertragen, wenn
+- a) die erste Überlassung in Miete oder sonstiger Nutzung erfolgt ist,
+- b) die Baulichkeit vor mehr als zehn Jahren erstmals bezogen worden ist,
+- c) die Bauvereinigung nicht bloß Bauberechtigte ist,
+- d) der Erwerber alle Verpflichtungen der Bauvereinigung, wie insbesondere von zur Finanzierung der Herstellung der Baulichkeit oder deren Erhaltung und Verbesserung gewährten Darlehen (anteilig) übernimmt,
+- e) der Preis nach den Grundsätzen des § 23 angemessen ist.
+(2) Im Falle der Übertragung an eine gemeinnützige Bauvereinigung sind Abs. 1 lit. b und c nicht anzuwenden.
+(3) Im Falle des § 15c lit. b ist Abs. 1 lit. c nicht anzuwenden.
 
 ## Art. 1 § 15c
 <!-- {"label":"Art. 1 § 15c","id":"NOR40026144","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
@@ -381,10 +380,30 @@ Der Satz in der Höhe von 50 € gemäß lit. a vermindert oder erhöht sich jew
 ## Art. 1 § 15d
 <!-- {"label":"Art. 1 § 15d","id":"NOR40026145","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
-Antrag auf Übertragung in das Wohnungseigentum nach Einhebung von
-Grundkosten neben dem Entgelt
-§ 15d. (1) Der Mieter oder sonstige Nutzungsberechtigte einer vor dem 1. Juli 2000 aus öffentlichen Mitteln geförderten Wohnung (Geschäftsraum) kann nach zehnjähriger Miet- oder Nutzungsdauer einen Antrag auf nachträgliche Übertragung in das Wohnungseigentum stellen, wenn die Bauvereinigung die auf seine Wohnung entfallenden Grundkosten im Ausmaß von mehr als 688,02 S (50 Euro) je Quadratmeter Nutzfläche des Miet- oder sonstigen Nutzungsgegenstandes nach dem 30. Juni 2000 neben dem Entgelt eingehoben und nicht gemäß § 17a Abs. 2 zurückgezahlt hat. Dieser Satz vermindert oder erhöht sich jeweils zum 1. April entsprechend den durchschnittlichen Änderungen des von der Statistik Österreich für das vorangegangene Jahr verlautbarten Verbraucherpreisindex 1996 oder eines an seine Stelle getretenen Index.
-(2) Im übrigen ist § 15c Abs. 2 und 3 sinngemäß anzuwenden.
+**Preis bei nachträglicher Übertragung in das Wohnungseigentum**
+§ 15d. (1) Für die nachträgliche Übertragung von Wohnungen oder Geschäftsräumen in das Wohnungseigentum kann unter Bedachtnahme auf die Grundsätze des § 23, insbesondere dessen Abs. 4c, ein Fixpreis vereinbart werden.
+(2) Werden gegen die Höhe des angebotenen (vereinbarten) Fixpreises binnen sechs Monaten nach schriftlichem Angebot einer Fixpreisvereinbarung (durch die Bauvereinigung) Einwendungen im Sinne des § 18 Abs. 3a erhoben und in einem Verfahren gemäß § 22 Abs. 1 Z 6a die offenkundige Unangemessenheit festgestellt, hat das Gericht den Preis unter Bedachtnahme auf die Grundsätze des § 23 auf der Grundlage des Verkehrswertes unter Berücksichtigung aller wertbildenden Umstände im Zeitpunkt des Antrages (§ 15e) festzusetzen.
+(3) Der nach Abs. 2 vom Gericht festgesetzte Preis tritt an die Stelle des angebotenen (vereinbarten) Fixpreises.
+
+## Art. 1 § 15e
+<!-- {"label":"Art. 1 § 15e","id":"NOR40026146","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
+
+Antrag auf nachträgliche Übertragung in das Wohnungseigentum
+§ 15e. (1) Stellt ein Mieter oder sonstiger Nutzungsberechtigter in den Fällen
+- a) des § 15c lit. a Z 1 nach Ablauf von zehn, höchstens aber fünfzehn Jahren nach erstmaligem Bezug der Baulichkeit (eines nachträglich errichteten weiteren Miet- oder Nutzungsgegenstandes),
+- b) des § 15c lit. a Z 2 nach zehn-, höchstens aber fünfzehnjähriger Dauer seines Miet- oder sonstigen Nutzungsvertrages
+einen Antrag auf nachträgliche Übertragung in das Wohnungseigentum, hat die Bauvereinigung binnen drei Monaten eine Fixpreisvereinbarung gemäß § 15d schriftlich anzubieten. Die Vereinbarung einer längeren Frist ist zulässig, sofern deren Dauer sechs Monate nicht übersteigt.
+(2) Legt die Bauvereinigung kein fristgerechtes Angebot gemäß Abs. 1, hat das Gericht über Antrag des Mieters oder sonstigen Nutzungsberechtigten den Preis unter sinngemäßer Anwendung des § 15d Abs. 2 und 3 festzusetzen, sofern die Bauvereinigung auch über Aufforderung des Gerichtes binnen eines weiteren Monats kein Angebot gelegt hat.
+(3) Erklärt der Mieter oder sonstige Nutzungsberechtigte binnen sechs Monaten schriftlich entweder
+- a) das Angebot der Bauvereinigung anzunehmen oder
+- b) den Miet- oder sonstigen Nutzungsgegenstand zu dem vom Gericht festgesetzten Preis erwerben zu wollen,
+sowie alle Verpflichtungen (einschließlich aller Finanzierungsübernahmen) gemäß § 15b Abs. 1 lit. d zu übernehmen, wird er mit Erfüllung seiner Zahlungsverpflichtungen gegenüber der Bauvereinigung Wohnungseigentumsbewerber gemäß § 23 WEG 1975.
+
+## Art. 1 § 15f
+<!-- {"label":"Art. 1 § 15f","id":"NOR40026147","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
+
+Vorkaufsrecht des Mieters
+§ 15f. Erfolgt keine fristgerechte Erklärung gemäß § 15e Abs. 3, tritt anstelle eines Anspruchs gemäß § 15c ein Anspruch auf Einräumung eines Vorkaufsrechts für weitere fünf Jahre nach Ablauf der Frist, wenn das Miet- oder sonstige Nutzungsverhältnis nicht vorher aufgelöst wird.
 
 ## Art. 1 § 16
 <!-- {"label":"Art. 1 § 16","id":"NOR40008349","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
@@ -415,10 +434,17 @@ Grundkosten neben dem Entgelt
 ## Art. 1 § 17a
 <!-- {"label":"Art. 1 § 17a","id":"NOR40026148","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
+**Umfinanzierung von Beiträgen**
 § 17a. (1) Abweichend von § 13 Abs. 2 können vom Mieter oder sonstigen Nutzungsberechtigten neben dem Entgelt geleistete Grund- und Baukostenbeiträge nachträglich bis zum Ausmaß gemäß § 17 Abs. 1 unter sinngemäßer Anwendung des § 13 Abs. 2b durch Eigen- oder Fremdmittel ersetzt werden. Für die sich daraus ergebende Änderung der Entgeltberechnung ist § 14 Abs. 1 sinngemäß anzuwenden.
-(2) Im Falle einer Umfinanzierung gemäß Abs. 1 hat der Mieter oder sonstige Nutzungsberechtigte - unabhängig von der Auflösung seines Miet- oder sonstigen Nutzungsvertrages - binnen acht Wochen insoweit einen Anspruch auf Rückzahlung gemäß § 17 Abs. 1.
-(3) Verzichtet der Mieter oder sonstige Nutzungsberechtigte schriftlich auf Rückzahlung gemäß Abs. 2, erwirbt er unter sinngemäßer Anwendung der Bestimmungen des § 15d ein Antragsrecht auf Übertragung in das Wohnungseigentum.
+(2) Im Falle einer Umfinanzierung gemäß Abs. 1 hat der Mieter oder sonstige Nutzungsberechtigte unabhängig von der Auflösung seines Miet- oder sonstigen Nutzungsvertrages binnen acht Wochen insoweit einen Anspruch auf Rückzahlung gemäß § 17 Abs. 1.
+(3) Eine Umfinanzierung gemäß § 15c lit. a Z 2 liegt nur vor, wenn auch eine fristgerechte Rückzahlung gemäß Abs. 2 erfolgt ist.
 (4) Für die von der Bauvereinigung zur Umfinanzierung eingesetzten Eigen- oder Fremdmittel können auch die Beträge gemäß § 14 Abs. 7 Z 1 verwendet werden.
+
+## Art. 1 § 17b
+<!-- {"label":"Art. 1 § 17b","id":"NOR40026149","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
+
+Umfinanzierung von Fremdmitteln
+§ 17b. Abweichend von § 13 Abs. 2 können von der Bauvereinigung zur Finanzierung der gesamten Herstellungskosten eingesetzte Fremdmittel ganz oder teilweise durch Eigenmittel der Bauvereinigung ersetzt oder sonst umfinanziert werden, sofern sich dadurch die gemäß § 14 Abs. 1 der Berechnung des Entgelts zugrunde zu legenden Beträge jedenfalls nicht erhöhen. § 17a Abs. 4 ist sinngemäß anzuwenden.
 
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR40026150","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
@@ -554,6 +580,12 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 (3) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung Richtlinien erlassen, die unter Berücksichtigung branchenüblicher Verhältnisse Regelungen zur Sicherung einer ordnungsgemäßen Geschäftsführung und Geschäftsgebarung zu enthalten haben.
 (4) Der Bundesminister für wirtschaftliche Angelegenheiten hat im Einvernehmen mit dem Bundesminister für Justiz die nähere Gliederung der Bilanz und der Gewinn- und Verlustrechnung unter Anwendung der §§ 224 und 231 HGB nach Maßgabe des Abs. 2 und entsprechend verbindliche Formblätter durch Verordnung festzulegen.
 (4a) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung Richtlinien erlassen, die auf der Grundlage des § 15a nähere Bestimmungen über die Berechnung des Fixpreises, insbesondere auch über die Höhe des Pauschalsatzes zur Risikoabgeltung, der sich nach den Kosten einer Bankgarantie zur Sicherstellung der Ansprüche des Wohnungseigentumsbewerbers zu richten hat, sowie über die Vereinbarkeit des Fixpreises mit den Grundsätzen des Abs. 1 im Hinblick auf die Sicherung einer ordnungsgemäßen Geschäftsführung und Geschäftsgebarung zu enthalten haben.
+(4b) Der Fixpreis nach § 15a ist innerhalb einer Bandbreite zu ermitteln. Die Untergrenze dieser Bandbreite bemisst sich nach den Kosten des Grunderwerbs, zuzüglich einer Abgeltung für notwendige und nützliche Aufwendungen und der Finanzierungskosten, und den Baukosten gemäß § 13 Abs. 2, ihre Obergrenze nach den Grund- und Baukosten sowie den Rücklagen gemäß § 13 Abs. 1 zuzüglich eines Pauschalsatzes zur Risikoabgeltung.
+(4c) Der nach § 15d zu ermittelnde Fixpreis hat ausgehend vom Substanzwert, unter Bedachtnahme auf den Verkehrswert im Zeitpunkt der Fixpreisvereinbarung, insbesondere zu berücksichtigen:
+- a) die anteilige Übernahme aller Verpflichtungen der Bauvereinigung (§15b Abs. 1 lit. c),
+- b) die Einmalbeträge (§ 17),
+- c) die anteilige Übertragung des Rechnungsbetrages aller Erhaltungs- und Verbesserungsbeiträge in die Rücklage gemäß § 16 Wohnungseigentumsgesetz 1975 oder in die Mietzinsreserve nach § 20 Abs. 2 Mietrechtsgesetz,
+- d) die Kosten der Wohnungseigentumsbegründung, der Verwertung und der Information der Mieter und sonstigen Nutzungsberechtigten, wie im Besonderen über förderungsrechtliche Auswirkungen.
 (5) Vor Erlassung einer Verordnung gemäß Abs. 3 und 4a ist auch jeder Revisionsverband im Sinne des § 5 Abs. 1 anzuhören.
 
 ## Art. 1 § 24
