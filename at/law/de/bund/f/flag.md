@@ -656,7 +656,7 @@ bezieht.
 § 38c. Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12109689","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
+<!-- {"label":"§ 39","id":"NOR12110429","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
 
 **ABSCHNITT III**
 **Aufbringung der Mittel**
@@ -666,7 +666,7 @@ bezieht.
 (4) Die Mittel des Ausgleichsfonds für Familienbeihilfen, Sektion A, werden durch Beiträge der Dienstgeber (Dienstgeberbeitrag) aufgebracht.
 (5) Die Mittel des Ausgleichsfonds für Familienbeihilfen, Sektion B, werden wie folgt aufgebracht:
 - a) Vom Aufkommen an Einkommensteuer sind jährlich 9 500 Millionen Schilling vor Abzug aller im jeweiligen Finanzausgleichsgesetz vorgesehenen Ertragsanteile dem Ausgleichsfonds für Familienbeihilfen zuzuweisen, wobei die Zuweisung zu 25 vH zu Lasten des Aufkommens an veranlagter Einkommensteuer und zu 75 vH zu Lasten des Aufkommens an Lohnsteuer zu erfolgen hat. Die Zuweisung aus dem Aufkommen an veranlagter Einkommensteuer hat in Teilbeträgen von je 593 750 000 Schilling in den Monaten Februar, Mai, August und November zu erfolgen. Die Zuweisung aus dem Aufkommen an Lohnsteuer hat monatlich in Teilbeträgen von je 593 750 000 Schilling zu erfolgen. Die länderweise Aufteilung hat verhältnismäßig dem in den einzelnen Ländern im vorhergehenden Kalenderjahr erzielten Aufkommen an veranlagter Einkommensteuer bzw. an Lohnsteuer zu entsprechen;
-- b) durch Anteile am Aufkommen an Körperschaftsteuer und an Einkommensteuer in Höhe von 2,29 vH;
+- b) durch Anteile am Aufkommen an Körperschaftsteuer und an Einkommensteuer in Höhe von 2,247 vH;
 - c) durch Beiträge von land- und forstwirtschaftlichen Betrieben;
 - d) durch Beiträge der Länder (Länderbeitrag);
 - e) durch den Überschuß der Gebarung des Ausgleichsfonds für Familienbeihilfen, Sektion A.
@@ -885,9 +885,12 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 50d. § 8 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. Nr. 531/1993 tritt mit 1. Jänner 1994 in Kraft.
 
 ## § 50e
-<!-- {"label":"§ 50e","id":"NOR12109675","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 50e","id":"NOR12110430","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
 
-§ 50e. Die §§ 2 Abs. 1 lit. f sublit. bb, 6 Abs. 1 (Anm.: richtig: Abs. 2) lit. e sublit. bb, 35b Abs. 2 Z 4 und 39a Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
+§ 50e. (1) § 8 Abs. 2 erster Satz und Abs. 3 erster Halbsatz in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
+(2) Die §§ 31 Abs. 1, 31a Abs. 5 und 6, 31b Abs. 2, 31c Abs. 1, Abs. 2 und 3, 31e, 31g sowie 31h in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. August 1995 in Kraft.
+(3) Die §§ 30b Abs. 1 erster Satz, 30c Abs. 3 erster Satz, 30e Abs. 3, 30f Abs. 1, 30f Abs. 2 erster Satz, 30f Abs. 3 und 4, 30g Abs. 1 und 2, 30j Abs. 1, 30k Abs. 1, 30m Abs. 3 und 5 sowie 30p Abs. 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. September 1995 in Kraft.
+(4) Die §§ 30c Abs. 4 und 30d Abs. 2 zweiter Satz treten mit 31. August 1995 außer Kraft.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12109801","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
