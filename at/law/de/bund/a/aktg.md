@@ -2146,6 +2146,21 @@ vom 5. Mai 1942, DRGBl. I S. 261;
 (2) Diesen Vorschriften widersprechende Bestimmungen der Satzung einer Aktiengesellschaft oder des Gesellschaftsvertrages einer Gesellschaft mit beschränkter Haftung treten gleichzeitig außer Kraft.
 (3) Sind bis 31. Dezember 1983 in den Fällen des § 95 Abs. 5 Z 1, 2 und 4 bis 6 des Aktiengesetzes 1965 und § 30 j Abs. 5 Z 1, 2 und 4 bis 6 des Gesetzes über Gesellschaften mit beschränkter Haftung keine Betragsgrenzen festgestellt worden, so sind ab diesem Zeitpunkt alle in den vorerwähnten Bestimmungen genannten Geschäfte der Zustimmung des Aufsichtsrats zu unterwerfen.
 
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12160298","since":"1994-03-05"} -->
+
+**Artikel VIII**
+**Inkrafttreten**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 153/1994, zu den §§ 104, 125, 126, 127, 188, 195, 211 und 258, BGBl. Nr. 98/1965)**
+(1) Art. I Z 1, 2, 3 lit. a, Z 4 und 5, Art. II sowie Art. IV bis VII dieses Bundesgesetzes treten mit 1. März 1994 in Kraft.
+(2) Art. I Z 3 lit. b und Z 6 dieses Bundesgesetzes treten mit 1. Jänner 1995 in Kraft.
+(3) Art. I Z 1, 2, 3 lit. a, Z 4 und 5 und Art. II sind auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
+(4) Stellt der Gemeinschuldner in einem am 1. März 1994 anhängigen Konkursverfahren den Antrag auf Abschluß eines Zwangsausgleichs, so ist § 147 KO in der Fassung des Art. I Z 4 anzuwenden.
+(5) § 277 HGB in der Fassung des Art. IV Z 2 dieses Bundesgesetzes, §§ 104, 125, 126, 127, 188, 195, 211 und 258 AktG in der Fassung des Art. V dieses Bundesgesetzes sowie die §§ 22 und 35 GmbHG in der Fassung des Art. VI Z 3 und 4 dieses Bundesgesetzes sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1993 beginnen.
+(6) § 31a GGG (einschließlich der in dieser Gesetzesstelle genannten Ausgangsgrundlage für die Neufestsetzung fester Gebühren) ist auch für die in Art. VII zahlenmäßig angeführten Beträge anzuwenden.
+(7) Art. VII ist auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden.
+
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12160206","since":"1990-08-01"} -->
 
