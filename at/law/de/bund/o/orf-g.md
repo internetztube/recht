@@ -13,14 +13,13 @@ language_status: "official"
 # ORF-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12011430","since":"1986-01-01","amended_by":"BGBl. Nr. 563/1985"} -->
+<!-- {"label":"§ 1","id":"NOR12011837","since":"1987-12-23","amended_by":"BGBl. Nr. 606/1987"} -->
 
 **ABSCHNITT I**
 **Aufgaben und Einrichtung des Österreichischen Rundfunks**
 § 1. (1) Zur Besorgung der in diesem Bundesgesetz angeführten Aufgaben wird unter der Bezeichnung „Österreichischer Rundfunk“ ein eigener Wirtschaftskörper gebildet. Er hat seinen Sitz in Wien und besitzt Rechtspersönlichkeit.
 (2) Der Österreichische Rundfunk ist nicht auf Gewinn gerichtet; er ist in der Abteilung A des Handelsregisters beim Handelsgericht Wien zu protokollieren und gilt als Kaufmann im Sinne des Handelsgesetzbuches.
-(3) Der Österreichische Rundfunk ist von der Körperschaftsteuer, von der Gewerbesteuer und Bundesgewerbesteuer nach dem Gewerbeertrag und nach dem Gewerbekapital sowie von der Lohnsummensteuer befreit.
-(4) Der Österreichische Rundfunk ist als Arbeitgeber kollektivvertragsfähig.
+(3) Der Österreichische Rundfunk ist als Arbeitgeber kollektivvertragsfähig.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12010882","since":"1984-09-29"} -->
@@ -389,3 +388,10 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 
 § 33. (1) Mit der Vollziehung dieses Bundesgesetzes sind, soweit sie nicht der Bundesregierung obliegt, nach Maßgabe des Bundesministeriengesetzes 1973 der Bundeskanzler, der Bundesminister für Finanzen, der Bundesminister für Justiz, der Bundesminister für soziale Verwaltung und der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
 (2) Für die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung ist der Bundeskanzler zuständig.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160025","since":"1987-12-23"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 606/1987, zu § 1 Abs. 3, BGBl. Nr. 379/1984)**
+Artikel I ist erstmalig bei der Veranlagung für das Kalenderjahr 1988, hinsichtlich der Lohnsummensteuer erstmalig für den Monat Jänner 1988 anzuwenden.
