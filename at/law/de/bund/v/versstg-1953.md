@@ -64,6 +64,19 @@ language_status: "official"
 (4) In Fällen, in denen die Feststellung der Unterlagen für die Steuerfestsetzung unverhältnismäßig schwierig sein würde, kann die Berechnung und Entrichtung der Steuer im Pauschverfahren zugelassen werden.
 (5) Die Art der Umrechnung ausländischer Werte bestimmt das Bundesministerium für Finanzen.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12047911","since":"1984-01-01","amended_by":"BGBl. Nr. 587/1983"} -->
+
+§ 6. Steuersatz.
+(1) Die Steuer beträgt:
+- 1. bei der Lebens- und Invaliditätsversicherung (Kapital- und Rentenversicherungen aller Art) und bei ähnlichen Versicherungen 3 v.
+H. des Versicherungsentgeltes,
+- 2. bei der Krankenversicherung 1 v. H. des Versicherungsentgeltes,
+- 3. bei den anderen Versicherungen mit Ausnahme der im Abs. 2 bezeichneten Versicherungen 8,5 v. H. des Versicherungsentgeltes.
+(2) Bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnissen gegen Hagelschaden beträgt die Steuer für jedes Versicherungsjahr 20 Groschen für je 1000 S der Versicherungssumme oder einen Teil davon.
+(3) Die unmittelbare oder mittelbare Zahlung des Versicherungsentgeltes an einen ausländischen Versicherer unterliegt mit Ausnahme der im § 4 Abs. 2 bezeichneten Fälle der Besteuerung nach den fünffachen Steuersätzen der Abs. 1 und 2, es sei denn, daß der ausländische Versicherer zum Geschäftsbetrieb im Inland zugelassen ist und die Zahlung an die inländische Niederlassung erfolgt. Die im § 4 Abs. 1 unter Z 1 und Z 5 angeführten Ausnahmen von der Besteuerung gelten in diesem Falle nicht.
+(4) Für Versicherungszweige, die von befugten inländischen Versicherern nicht betrieben und durch Kundmachung des Bundesministeriums für Finanzen bekanntgemacht werden, können die im Abs. 3 vorgesehenen Steuersätze bis auf das in den Abs. 1 und 2 angegebene Ausmaß herabgesetzt werden. Außer diesen Fällen kann das Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Handel und Wiederaufbau nur aus allgemeinen handels- oder wirtschaftspolitischen Gründen Ausnahmen von den Bestimmungen des Abs. 3 zulassen.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12042372","since":"1953-09-01"} -->
 
@@ -109,3 +122,10 @@ Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb i
 § 12. Vollziehung und Aufhebung bisher geltender Rechtsvorschriften.
 (1) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, im Falle des § 6 Abs. 4 im Einvernehmen mit dem Bundesministerium für Handel und Wiederaufbau, betraut.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Versicherungsteuergesetz vom 9. Juli 1937, Deutsches RGBl. I S. 793, in der Fassung der Verordnung zur Änderung des Versicherungsteuergesetzes vom 31. August 1944, Deutsches RGBl. I S. 208, der Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, und der Versicherungsteuernovelle 1952, BGBl. Nr. 109/1952, außer Kraft.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160401","since":"1984-01-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 587/1983, zu § 6, BGBl. Nr. 133/1953)**
+Art. I tritt mit 1. Jänner 1984 in Kraft. Art. I ist auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 31. Dezember 1983 fällig werden.
