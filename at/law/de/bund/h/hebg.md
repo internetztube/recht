@@ -724,13 +724,14 @@ enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
 (2) Die Gremialbeiträge sind bis zur Festlegung der Beitragsordnung durch die Hauptversammlung (§ 46) in der Höhe einzuheben, die in den Satzungen der Landeshebammengremien auf Grund des Hebammengesetzes 1963 vor Inkrafttreten dieses Gesetzes festgelegt worden sind.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12143563","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 62","id":"NOR40029558","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 Inkrafttreten
 § 62. (1) Das Hebammengesetz 1963 tritt mit Inkrafttreten dieses Bundesgesetzes außer Kraft.
 (2) § 29 Abs. 2 tritt mit Ablauf des 31. Dezember 1996 außer Kraft.
 (3) § 54 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 (4) § 54a in der Fassung des Bundesgesetzes BGBl. I Nr. 116/1999 tritt mit 1. Jänner 2002 in Kraft.
+(5) § 12 Abs. 6 bis 9, § 19 Abs. 2 bis 4, § 40 Abs. 2 Z 3, § 53 Abs. 4, § 54a Abs. 1 Z 4 und § 61a in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Jänner 2003 in Kraft. Zugleich tritt § 19 Abs. 2 bis 8 in der vor diesem Zeitpunkt geltenden Fassung außer Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12137437","since":"1994-04-29"} -->
