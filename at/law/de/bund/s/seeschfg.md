@@ -514,17 +514,17 @@ fördern.
 § 53. Wer, wenn auch nur fahrlässig, ein Seeschiff einer von der zuständigen österreichischen Behörde verfügten Beschlagnahme, Versteigerung oder Enteignung entzieht oder die Verwendung eines Seeschiffes für die Versorgung des Landes in Krisenzeiten vereitelt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12148884","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+<!-- {"label":"§ 54","id":"NOR40026722","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 IX. ABSCHNITT
 Verwaltungsstrafen
 Strafbestimmungen
-§ 54. (1) Einer Verwaltungsübertretung, auch wenn die Tat im Ausland begangen wurde, macht sich schuldig und ist mit einer Geldstrafe bis zu 30 000 S zu bestrafen, wer gegen die Vorschriften dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen verstößt.
+§ 54. (1) Einer Verwaltungsübertretung, auch wenn die Tat im Ausland begangen wurde, macht sich schuldig und ist mit einer Geldstrafe bis zu 2 180 Euro zu bestrafen, wer gegen die Vorschriften dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen verstößt.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht, wer
 - 1. ohne Zulassung zur Seeschiffahrt die österreichische Seeflagge führt (§ 3 Abs. 1);
 - 2. ohne Zulassung zur Seeschiffahrt auf die österreichische Nationalität eines Seeschiffes hinweist (§ 3 Abs. 2 dritter Satz);
 - 3. als Eigentümer eines österreichischen Seeschiffes die Seeflagge eines anderen Staates führt (§ 3 Abs. 1);
-- 4. als Eigentümer eines österreichischen Seeschiffes dessen Namen bzw. den Namen des Registerhafens „Wien“ nicht an den im § 4 Abs. 1 und 3 bzw. § 12 Abs. 1 angeführten Stellen oder nicht in der im § 4 Abs. 4 genannten Art anbringt;
+- 4. als Eigentümer eines österreichischen Seeschiffes dessen Namen bzw. den Namen des Registerhafens “Wien” nicht an den im § 4 Abs. 1 und 3 bzw. § 12 Abs. 1 angeführten Stellen oder nicht in der im § 4 Abs. 4 genannten Art anbringt;
 - 5. als Eigentümer eines österreichischen Seeschiffes eine Änderung des Namens ohne Genehmigung des Bundesministers für öffentliche Wirtschaft und Verkehr vornimmt (§ 4 Abs. 5);
 - 6. als Eigentümer eines österreichischen Seeschiffes nicht dafür Sorge trägt, daß der Seebrief stets an Bord mitgeführt wird (§ 7 Abs. 4);
 - 7. als Eigentümer eines österreichischen Seeschiffes im Falle des Erlöschens bzw. des Widerrufes der Zulassung nicht binnen sechs Wochen den Seebrief dem Bundesministerium für öffentliche Wirtschaft und Verkehr zurückstellt (§ 10 Abs. 8);
