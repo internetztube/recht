@@ -78,3 +78,9 @@ Artikel I
 § 11. (1) Die §§ 1, 2 bis 4, 5 Abs. 1, 6, 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ansprüche auf Karenzurlaubshilfe auf Grund von Geburten vor dem 1. Juli 1997 gilt dieses Bundesgesetz weiterhin in der Fassung der Kundmachung BGBl. Nr. 300/1993.
 (2) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Juli 1997 in Kraft.
 (3) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. April 2000 in Kraft.
+
+## Art. 3 § 12
+<!-- {"label":"Art. 3 § 12","id":"NOR40022423","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+
+§ 12. (1) Die §§ 1 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
+(2) Für Ansprüche auf Karenzhilfe auf Grund von Geburten vor dem 1. Jänner 2002 und hinsichtlich der Abgabe für ausbezahlte Zuschüsse zur Karenzhilfe sind die §§ 1 bis 5 in der Fassung des BGBl. I Nr. 61/1997 weiter anzuwenden.
