@@ -87,12 +87,12 @@ Dem Bezirksschulrat obliegt hinsichtlich der Volks-, Haupt- und Sonderschulen so
 - g) die Gewährung einer Pflegefreistellung gemäß § 59 Landeslehrer-Dienstrechtsgesetz 1984.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12005321","since":"1995-10-11"} -->
+<!-- {"label":"§ 6","id":"LBG40001734","since":"2001-12-20","amended_by":"LGBl. Nr. 61/2001"} -->
 
 **§ 6**
 **Landesschulrat**
 Dem Landesschulrat obliegt die Durchführung der nicht in den §§ 2 bis 5 angeführten Maßnahmen, insbesondere
-- a) die Versetzung eines Landeslehrers von einem Verwaltungsbezirk in den anderen (§ 19 Abs. 2 Landeslehrer-Dienstrechtsgesetz 1984) im Einvernehmen mit den Kollegien der betroffenen Bezirksschulräte;
+- a) die Versetzung eines Landeslehrers von einem Verwaltungsbezirk in den anderen (§ 19 Abs. 2 Landeslehrer-Dienstrechtsgesetz 1984) nach Anhörung der Kollegien der betroffenen Bezirksschulräte;
 - b) die Betrauung mit der Leitung einer Schule gemäß § 27 Abs. 2 Landeslehrer-Dienstrechtsgesetz 1984, und zwar hinsichtlich der Volks-, Haupt- und Sonderschulen sowie der Polytechnischen Lehrgänge über Vorschlag des Kollegiums des zuständigen Bezirksschulrates und hinsichtlich der Berufsschulen über Vorschlag des Kollegiums des Landesschulrates;
 - c) die Verleihung von Amtstiteln gemäß § 55 Abs. 2
 Landeslehrer-Dienstrechtsgesetz 1984 und die Antragstellung betreffend die Verleihung von Berufstiteln und Ehrenzeichen für Landeslehrer für Volks-, Haupt- und Sonderschulen sowie für Polytechnische Lehrgänge über Vorschlag des Kollegiums des zuständigen Bezirksschulrates und hinsichtlich der Berufsschullehrer über Vorschlag des Kollegiums des Landesschulrates;
