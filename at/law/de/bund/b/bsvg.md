@@ -27,6 +27,21 @@ language_status: "official"
 **Sprachliche Gleichbehandlung**
 § 1a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40006013","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Pflichtversicherung in der Unfallversicherung**
+§ 3. (1) In der Unfallversicherung sind auf Grund dieses Bundesgesetzes, soweit es sich um natürliche Personen handelt, pflichtversichert:
+- 1. die im § 2 Abs. 1 Z. 1 bezeichneten Personen;
+- 2. die nachstehend bezeichneten Familienangehörigen einer in Z. 1 bezeichneten Person, wenn sie in diesem land(forst)wirtschaftlichen Betrieb tätig sind: der Ehegatte, die Kinder, Enkel, Wahl-, Stief- und Schwiegerkinder und die Eltern, Großeltern, Wahl-, Stief- und Schwiegereltern sowie die Geschwister, sofern diese nicht auf Grund der Beschäftigung im Betrieb einer Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz oder dem Gewerblichen Sozialversicherungsgesetz unterliegen.
+(2) Die Pflichtversicherung gemäß Abs. 1 besteht nur, wenn es sich um einen land(forst)wirtschaftlichen Betrieb handelt, dessen zuletzt im Sinne des § 25 des Bewertungsgesetzes festgestellter Einheitswert den Betrag von 2 000 S erreicht oder übersteigt oder für den ein Einheitswert aus anderen als den Gründen des § 25 Z 1 des Bewertungsgesetzes nicht festgestellt wird. Handelt es sich um einen land(forst)wirtschaftlichen Betrieb, dessen Einheitswert den Betrag von 2000 S nicht erreicht, so besteht die Pflichtversicherung für die betreffenden Personen, vorausgesetzt, daß sie aus dem Ertrag des Betriebes überwiegend ihren Lebensunterhalt bestreiten. Der Ermittlung des Einheitswertes ist zugrunde zu legen:
+- a) bei Verpachtung einer land(forst)wirtschaftlichen Fläche ein um den anteilsmäßigen Ertragswert der verpachteten Fläche verminderter Einheitswert;
+- b) bei Zupachtung einer land(forst)wirtschaftlichen Fläche in den Fällen des § 23 Abs. 3 dritter Satz ein um den anteiligen Ertragswert der gepachteten Fläche erhöhter Einheitswert, in allen übrigen Fällen ein um zwei Drittel des anteiligen Ertragswertes der gepachteten Flächen erhöhter Einheitswert;
+- c) bei Erwerb oder Veräußerung einer land(forst)wirtschaftlichen Fläche (Übertragung von Eigentumsanteilen an einer solchen), wenn gemäß § 21 Abs. 1 Z 1 lit. a des Bewertungsgesetzes der Einheitswert nicht neu festgestellt wird, ein um den anteilsmäßigen Ertragswert dieser Flächen (des Eigentumsanteiles) erhöhter bzw. verminderter Einheitswert;
+- d) im Falle der gesetzlichen Vermutung gemäß § 2 Abs. 1 Z 1 der anteilsmäßige Ertragswert der Waldfläche.
+Änderungen des Einheitswertes gemäß lit. a, b und c sowie durch sonstige Flächenänderungen werden mit dem ersten Tag des Kalendermonates wirksam, der der Änderung folgt. Sonstige Änderungen des Einheitswertes werden mit dem ersten Tag des Kalendervierteljahres wirksam, das der Zustellung des Bescheides der Finanzbehörde erster Instanz folgt.
+(3) Die im Zeitpunkt des Todes eines im Abs. 1 Z. 1 bezeichneten Betriebsführers in der Unfallversicherung pflichtversicherten Angehörigen gelten für die Dauer des Verlassenschaftsverfahrens weiter als nach dieser Bestimmung pflichtversichert; dies gilt auch für Personen, bei denen die Voraussetzungen für die Pflichtversicherung erst während des Verlassenschaftsverfahrens eintreten.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40006014","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
@@ -145,6 +160,20 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 - 1. in der Krankenversicherung und Unfallversicherung mit dem Tag der Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung, wenn nicht eine frühere Beendigung gemäß § 8 Abs. 6 bzw. gemäß § 11 Abs. 3 eintritt;
 - 2. in der Pensionsversicherung mit dem auf die Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung folgenden Monatsletzten, wenn nicht eine frühere Beendigung gemäß § 9 Abs. 7 eintritt.
 (5) Die Formalversicherung hat die gleichen Rechtswirkungen wie die Pflichtversicherung bzw. die Weiter- oder Selbstversicherung.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40006023","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**ABSCHNITT III**
+**Versicherungsträger**
+**Sozialversicherungsanstalt der Bauern**
+§ 13. (1) Träger der Kranken-, Unfall- und Pensionsversicherung nach diesem Bundesgesetz ist für das ganze Bundesgebiet die Sozialversicherungsanstalt der Bauern mit dem Sitz in Wien.
+(2) Zur Erfüllung der dem Versicherungsträger obliegenden Aufgaben ist er berechtigt, nach Maßgabe der hiefür geltenden gesetzlichen Vorschriften
+- a) Krankenanstalten, Heil- und Kuranstalten, Erholungs- und Genesungsheime, sonstige Einrichtungen der Krankenbehandlung,
+- b) Einrichtungen zur Feststellung des Gesundheitszustandes,
+- c) Unfallkrankenhäuser, Unfallstationen, Sonderkrankenanstalten zur Untersuchung und Behandlung von Berufskrankheiten und
+- d) Krankenanstalten, die vorwiegend der Rehabilitation dienen, sowie Einrichtungen für berufliche Rehabilitation
+zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen. Die Neuerrichtung von Ambulatorien oder deren Erweiterung ist nur zulässig, wenn der Bedarf von der zur Genehmigung berufenen Behörde festgestellt ist. Der Versicherungsträger ist überdies berechtigt, nach Maßgabe der jeweils hiefür geltenden Vorschriften Einrichtungen zur Erfüllung der in den §§ 148y und 150 bis 161 bezeichneten Aufgaben, ausgenommen Einrichtungen zur Durchführung von Maßnahmen gemäß § 19 Abs. 1 lit. a oder b des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, zu errichten, zu erwerben oder zu betreiben oder sich an solchen Einrichtungen zur Erfüllung der in den §§ 148y und 150 bis 161 bezeichneten Aufgaben zu beteiligen. Der Versicherungsträger ist überdies berechtigt, arbeitsmedizinische Untersuchungs-, Behandlungs- und Forschungsstellen sowie arbeitsmedizinische Zentren im Sinne des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. Nr. 450/1994 – zu errichten, zu erwerben oder zu betreiben oder sich an solchen Einrichtungen zu beteiligen bzw. solche Einrichtungen zu fördern.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40006024","since":"1979-01-01"} -->
@@ -456,7 +485,7 @@ nicht übersteigen.
 § 43. Der Versicherungsträger genießt die persönliche Gebührenfreiheit von den Stempel- und Rechtsgebühren. Inwieweit er körperschaftsteuerpflichtig ist, wird durch das Körperschaftsteuergesetz 1988, BGBl. Nr. 401 bestimmt.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40006063","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+<!-- {"label":"§ 45","id":"NOR40034950","since":"1999-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **ABSCHNITT VII**
 **Pensionsanpassung**
@@ -499,6 +528,28 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 
 § 49a. Die Aufwertungszahl (§ 45) beträgt für das Kalenderjahr 1992 1,055.
 
+## § 50
+<!-- {"label":"§ 50","id":"NOR40006069","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**ZWEITER TEIL**
+**Leistungen**
+**ABSCHNITT I**
+**Allgemeine Bestimmungen über Leistungsansprüche**
+**Entstehen der Leistungsansprüche**
+§ 50. Die Ansprüche auf die Leistungen aus der Kranken-, Unfall- und Pensionsversicherung entstehen in dem Zeitpunkt, in dem die hiefür vorgesehenen Voraussetzungen erfüllt werden.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40006070","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Anfall der Leistungen**
+§ 51. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 50) an.
+(2) Pensionen aus der Pensionsversicherung fallen an:
+- 1. Hinterbliebenenpensionen fallen mit dem dem Eintritt des Versicherungsfalles folgenden Tag an, wenn der Antrag binnen sechs Monaten nach Eintritt des Versicherungsfalles gestellt wird. Wird ein Antrag auf Waisenpension nicht fristgerecht gestellt, so fällt die Waisenpension mit dem dem Eintritt des Versicherungsfalles folgenden Tag an, sofern der Antrag längstens bis zum Ablauf von sechs Monaten nach dem Eintritt der Volljährigkeit der Waise gestellt wird. Wird der Antrag auf die Pension erst nach Ablauf dieser Frist gestellt, so fällt die Pension erst mit dem Tag der Antragstellung an. Die Antragsfrist verlängert sich bei Waisenpensionsberechtigten um die Dauer eines Verfahrens zur Feststellung der Vaterschaft bzw. zur Bestellung des Vormundes und beginnt bei Waisenpensionsberechtigten, die erst nach dem Eintritt des Versicherungsfalles geboren werden, mit dem Tag der Geburt. Bei nachträglicher amtlicher Feststellung des Todestages beginnt die Antragsfrist erst mit dem Zeitpunkt dieser Feststellung. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenpension nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenpension bzw. Waisenrente nach beiden Elternteilen und gilt für den Versicherungsträger nach diesem Bundesgesetz sowie für alle Träger der gesetzlichen Unfallversicherung oder Pensionsversicherung nach einem anderen Bundesgesetz.
+- 2. Alle übrigen Pensionen fallen mit Erfüllung der Anspruchsvoraussetzungen an, wenn sie auf einen Monatsersten fällt, sonst mit dem der Erfüllung der Voraussetzungen folgenden Monatsersten, sofern die Pension binnen einem Monat nach Erfüllung der Voraussetzungen beantragt wird. Wird der Antrag auf die Pension erst nach Ablauf dieser Frist gestellt, so fällt die Pension mit dem Stichtag an. Für den Anfall einer Pension aus dem Versicherungsfall der Erwerbsunfähigkeit ist zusätzlich die Aufgabe der die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeit erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe 3 gemäß § 4 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze. Werden dem (der) Versicherten medizinische oder berufliche Maßnahmen der Rehabilitation gewährt und sind ihm (ihr) diese Maßnahmen unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit zumutbar, so fällt die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit erst dann an, wenn durch die Rehabilitationsmaßnahmen die Wiedereingliederung des (der) Versicherten in das Berufsleben nicht bewirkt werden kann.
+(3) Nach dem Tod des Empfängers einer Betriebsrente fallen Hinterbliebenenrenten aus der Unfallversicherung mit dem Tag an, der auf den Tod des Rentenempfängers folgt.
+(4) Leistungen aus der Unfallversicherung fallen, wenn innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles weder der Anspruch von Amts wegen festgestellt noch ein Antrag auf Feststellung des Anspruches gestellt wurde, mit dem Tag der späteren Antragstellung bzw. mit dem Tag der Einleitung des Verfahrens an, das zur Feststellung des Anspruches führt. Wird eine Unfallsanzeige innerhalb von zwei Jahren nach Eintritt des Versicherungsfalles erstattet, so gilt der Zeitpunkt des Einlangens der Unfallsanzeige beim Versicherungsträger als Tag der Einleitung des Verfahrens, wenn dem Versicherten zum Zeitpunkt der späteren Antragstellung oder Einleitung des Verfahrens noch ein Anspruch auf Rentenleistungen zusteht. Wird für ein doppelt verwaistes Kind ein Antrag auf Waisenrente nach einem Elternteil gestellt, so ist dieser Antrag rechtswirksam für den Anspruch auf Waisenrente bzw. Waisenpension nach beiden Elternteilen und gilt für alle Unfallversicherungsträger bzw. Pensionsversicherungsträger nach diesem oder einem anderen Bundesgesetz.
+(5) Entfällt für eine Leistung auf Grund der Bestimmung des § 111 Abs. 2 lit. c die Wartezeit, so fällt diese Leistung frühestens mit dem Tag der Entlassung des Versicherten aus dem Präsenz- oder Ausbildungsdienst an.
+
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40006071","since":"1979-01-01"} -->
 
@@ -506,6 +557,33 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 § 52. (1) Die Verschollenheit ist bei der Anwendung der Bestimmungen dieses Bundesgesetzes dem Tode gleichzuhalten. Als verschollen gilt hiebei, wessen Aufenthalt länger als ein Jahr unbekannt ist, ohne daß Nachrichten darüber vorliegen, ob er in dieser Zeit noch gelebt hat oder gestorben ist, sofern nach den Umständen hiedurch ernstliche Zweifel an seinem Fortleben begründet werden. Als verschollen gilt nicht, wessen Tod nach den Umständen nicht zweifelhaft ist.
 (2) Als Todestag ist der Tag anzunehmen, den der Verschollene nach den Umständen wahrscheinlich nicht überlebt hat, spätestens der erste Tag nach Ablauf des Jahres, während dessen keine Nachrichten im Sinne des Abs. 1 mehr eingelangt sind.
 (3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der gemäß Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR40006072","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Verwirkung des Leistungsanspruches**
+§ 53. (1) Ein Anspruch auf Geldleistungen der Unfall- und Pensionsversicherung steht nicht zu:
+- 1. Versicherten, die den Versicherungsfall durch Selbstbeschädigung vorsätzlich herbeigeführt haben,
+- 2. Personen, die den Versicherungsfall durch die Verübung einer mit Vorsatz begangenen gerichtlich strafbaren Handlung veranlaßt haben, derentwegen sie zu einer mehr als einjährigen Freiheitsstrafe rechtskräftig verurteilt worden sind.
+(2) In den Fällen des Abs. 1 gebühren den im Inland wohnenden bedürftigen Angehörigen des Versicherten, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend von diesem bestritten wurde und nicht ihre Beteiligung an den im Abs. 1 bezeichneten Handlungen – im Falle der Z 2 durch rechtskräftiges Strafurteil – festgestellt ist, bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenrenten(pensionen); in der Unfallversicherung ist hiebei anzunehmen, daß der Tod des Versehrten als Folge eines Arbeitsunfalles eingetreten sei, doch dürfen diese Hinterbliebenenrenten bei Lebzeiten des Versehrten zeitlich und der Höhe nach das Ausmaß der verwirkten Leistungen nicht übersteigen. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten (Versehrten) wird hiedurch nicht vorgegriffen.
+(3) Das Erfordernis eines rechtskräftigen Strafurteils entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen, in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR40006073","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
+§ 54. (1) Die Leistungsansprüche ruhen
+- 1. in der Kranken-, Unfall- und Pensionsversicherung, solange der Anspruchsberechtigte oder sein Angehöriger (§ 78), für den die Leistung gewährt wird, eine Freiheitsstrafe verbüßt oder in den Fällen der §§ 21 Abs. 2, 22 und 23 des Strafgesetzbuches in einer der dort genannten Anstalten angehalten wird;
+- 2. in der Krankenversicherung überdies für die Dauer der Untersuchungshaft;
+- 3. in der Unfall- und Pensionsversicherung hinsichtlich der Geldleistungen, solange sich der Anspruchsberechtigte im Ausland aufhält.
+(2) Das Ruhen von Renten(Pensions)ansprüchen gemäß Abs. 1 tritt nicht ein, wenn die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt oder der Auslandsaufenthalt in einem Kalenderjahr nicht zwei Monate überschreitet.
+(3) Das Ruhen von Renten(Pensions)ansprüchen tritt ferner im Falle des Abs. 1 Z. 3 nicht ein,
+- 1. wenn durch ein zwischenstaatliches Übereinkommen oder durch eine Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, zur Wahrung der Gegenseitigkeit anderes bestimmt wird;
+- 2. wenn der Versicherungsträger dem Anspruchsberechtigten die Zustimmung zum Auslandsaufenthalt erteilt;
+- 3. wenn der Berechtigte in der Zeit vom 4. März 1933 bis 9. Mai 1945 aus politischen oder religiösen Gründen oder aus Gründen der Abstammung ausgewandert ist.
+(4) Hat ein Versicherter, dessen Leistungsanspruch in der Krankenversicherung ruht, im Inland Angehörige gemäß § 78, so sind die für diese Angehörigen vorgesehenen Leistungen zu gewähren.
+(5) Hat ein Versicherter, dessen Leistungsanspruch in der Unfallversicherung und in der Pensionsversicherung ruht, im Inland Angehörige, so gebührt diesen im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten – in der Unfallversicherung im Falle des Todes infolge des Arbeitsunfalles (der Berufskrankheit) – Anspruch auf Hinterbliebenenrente (Pension) haben, eine Rente (Pension) in der Höhe der halben ruhenden Rente (Pension) mit Ausnahme allfälliger zu einer Pension gebührender Kinderzuschüsse. Zur Pension gebühren allfällige Kinderzuschüsse in der Höhe, wie sie zu der ruhenden Pension gebühren. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte, Kinder, Eltern, Geschwister.
+(6) Leistungen gemäß Abs. 4 und 5 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 1 Z. 1) verursacht hat, durch rechtskräftiges Erkenntnis des Strafgerichtes oder durch rechtskräftigen Bescheid einer Verwaltungsbehörde festgestellt ist. § 53 Abs. 3 gilt entsprechend.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40006074","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
@@ -536,6 +614,20 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 **Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld aus der Allgemeinen Sozialversicherung**
 § 57a. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Teilpension, mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes) oder Versagung (§ 142 des Allgemeinen Sozialversicherungsgesetzes) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
 
+## § 59
+<!-- {"label":"§ 59","id":"NOR40006080","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Beginn und Ende des Ruhens von Renten- und Pensionsansprüchen**
+§ 59. Das Ruhen von Renten- und Pensionsansprüchen wird mit dem Tag des Eintritts des Ruhensgrundes wirksam. Die Renten bzw. Pensionen sind von dem Tag an wieder zu gewähren, mit dem der Ruhensgrund weggefallen ist.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR40006081","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Wirksamkeitsbeginn von Änderungen in den Renten(Pensions)ansprüchen aus der Unfall- und Pensionsversicherung**
+§ 60. (1) Die Erhöhung einer Pension aus der Pensionsversicherung bzw. eine wiederzuerkannte oder neu festgestellte Betriebsrente (§ 148h) wird mit dem Zeitpunkt der Anmeldung des Anspruches bzw. der Einleitung des amtswegigen Verfahrens wirksam.
+(2) Die Erhöhung von Waisenrenten(pensionen), die Erhöhung von Pensionen infolge Zuerkennung von Kinderzuschüssen, die Weitergewährung von zu Pensionen gewährten Kinderzuschüssen und die Weitergewährung von Waisenrenten(pensionen) ist auch für die Zeit vor der Anmeldung des Anspruches, längstens jedoch bis zu drei Monaten vor der Anmeldung zu gewähren.
+(3) Die Herabsetzung einer Rente (Pension) wird, wenn der Herabsetzungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Rentners (Pensionisten) oder seines Kindes (§ 119 Abs. 2 Z 2) gelegen ist, mit dem Ablauf des Kalendermonates wirksam, der auf die Zustellung des Bescheides folgt, sonst mit dem Ende des Kalendermonates, in dem der Herabsetzungsgrund eingetreten ist.
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40006082","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
 
@@ -563,11 +655,50 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 - 2. in allen anderen Fällen mit dem Ende des Kalendermonates, in dem der Entziehungsgrund eingetreten ist.
 (4) Die Entziehung einer Leistung aus dem Versicherungsfall der Erwerbsunfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension (§ 121) nicht mehr zulässig.
 
+## § 64
+<!-- {"label":"§ 64","id":"NOR40006085","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Erlöschen von Leistungsansprüchen**
+§ 64. (1) Der Anspruch auf eine laufende Leistung erlischt ohne weiteres Verfahren
+- a) in der Krankenversicherung, wenn die Voraussetzungen für den Anspruch weggefallen sind;
+- b) in der Unfallversicherung und in der Pensionsversicherung mit dem Tod des Anspruchsberechtigten, mit der Verheiratung der renten(pensions)berechtigten Witwe [des renten(pensions)berechtigten Witwers], mit dem Wegfall der Voraussetzungen für die Annahme der Verschollenheit, mit der Vollendung des 18. Lebensjahres bei Waisenrenten(pensionen) und bei zur Pension gewährten Kinderzuschüssen, mit dem Wegfall der Voraussetzungen für die Gewährung von Übergangsgeld und Versehrtengeld sowie nach Ablauf der Dauer, für die eine Rente (Pension) zuerkannt wurde. Für den Kalendermonat, in dem der Grund des Wegfalles eingetreten ist, gebührt nur der verhältnismäßige Teil der Rente (Pension), der Ausgleichszulage, des zur Pension gewährten Kinderzuschusses und des Übergangsgeldes, wobei der Kalendermonat einheitlich mit 30 Tagen anzunehmen ist und der verhältnismäßige Teil sich nach der Anzahl der Tage im betreffenden Kalendermonat bis zum Eintritt des Wegfallgrundes bestimmt;
+- c) in der Pensionsversicherung überdies in den Fällen des § 166; die Pension und allfällige Zuschüsse gebühren noch für den Monat, der dem Einlangen des Antrages gemäß § 164 Abs. 1 dieses Bundesgesetzes, gemäß § 308 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes oder gemäß § 172 Abs. 1 bzw. Abs. 3 des Gewerblichen Sozialversicherungsgesetzes beim zuständigen Versicherungsträger folgt.
+(2) Der Anspruch auf eine laufende Leistung aus eigener Pensionsversicherung erlischt ferner mit dem Anfall eines Anspruches auf eine andere laufende Leistung aus eigener Pensionsversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Gewerblichen Sozialversicherungsgesetz. Beträge, die nach Erlöschen des früheren Anspruches noch geleistet wurden, sind von den aus dem neuen Anspruch für den gleichen Zeitraum zu leistenden Beträgen einzubehalten und gegebenenfalls dem aus dem früheren Anspruch verpflichteten Versicherungsträger zu überweisen.
+
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40006086","since":"1979-01-01"} -->
 
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen**
 § 65. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tag der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR40006087","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Verfall von Leistungsansprüchen infolge Zeitablaufes**
+§ 66. (1) Der Anspruch auf Leistungen aus der Krankenversicherung, mit Ausnahme eines Anspruches auf Kostenerstattung oder auf einen Kostenzuschuß, ist vom Anspruchsberechtigten bei sonstigem Verlust binnen zwei Jahren nach seinem Entstehen, bei nachträglicher Feststellung der Versicherungspflicht oder Versicherungsberechtigung binnen zwei Jahren nach Rechtskraft dieser Feststellung geltend zu machen.
+(2) Der Anspruch auf Kostenerstattung oder auf einen Kostenzuschuß ist vom Anspruchsberechtigten bei sonstigem Verlust binnen 42 Monaten nach Inanspruchnahme der Leistung geltend zu machen. Bei nachträglicher Feststellung der Versicherungspflicht oder Versicherungsberechtigung verfällt der Anspruch frühestens nach Ablauf von zwei Jahren nach Rechtskraft dieser Feststellung.
+(3) Der Anspruch auf bereits fällig gewordene Raten zuerkannter Renten (Pensionen) verfällt nach Ablauf eines Jahres seit der Fälligkeit. Diese Frist wird gehemmt, solange dem Anspruchsberechtigten die Inanspruchnahme der Leistungen durch ein unabwendbares Hindernis nicht möglich ist.
+
+## § 68
+<!-- {"label":"§ 68","id":"NOR40006089","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Auszahlung der Leistungen**
+§ 68. (1) Die Geldleistungen aus der Krankenversicherung sowie einmalige Geldleistungen aus der Unfall- und Pensionsversicherung sind binnen zwei Wochen nach der Feststellung der Anspruchsberechtigung auszuzahlen.
+(2) Die Renten (Pensionen) und das Übergangsgeld aus der Unfall- und Pensionsversicherung sowie das Versehrtengeld werden monatlich im nachhinein am Ersten des Folgemonats ausgezahlt. Fällt der Auszahlungstermin der genannten Leistungen auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so sind diese Leistungen so zeitgerecht anzuweisen, daß sie an dem diesen Tagen vorhergehenden Werktag dem Leistungsbezieher zur Verfügung stehen. Der Versicherungsträger kann bei der baren Überweisung die Auszahlung auf einen anderen Tag als den Monatsersten vorverlegen.
+(3) Wird das Versehrtengeld als einmalige Leistung gewährt (§ 149g Abs. 3), so kann dieses unter Bedachtnahme auf die Erfordernisse des Versehrten bezüglich seiner Lebenshaltung im vorhinein ausbezahlt werden.
+(4) Alle Pensions- und Rentenzahlungen können auf volle 10 Groschen, alle übrigen Zahlungen auf volle Schilling gerundet werden.
+(5) Auf Verlangen des Versicherungsträgers haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten (Pensionen) zurückgehalten werden.
+(6) Die Renten (Pensionen) und das Übergangsgeld aus der Unfall- und Pensionsversicherung sowie das Versehrtengeld sind in der Regel im Wege der Postsparkasse zu zahlen. Gebühren für die Auszahlung (Überweisung) von Geldleistungen aus der Unfall- und Pensionsversicherung einschließlich des Übergangsgeldes sind vom Versicherungsträger zu tragen. Das gleiche gilt in der Krankenversicherung für die Auszahlung (Überweisung) der Geldleistungen.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR40006090","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Pensions(renten)sonderzahlungen**
+§ 69. (1) Zu Renten aus der Unfallversicherung und Pensionen aus der Pensionsversicherung, die in den Monaten April bzw. September bezogen werden, gebührt je eine Sonderzahlung.
+(2) Wird die Pension (Rente) einer anderen Person oder Stelle als dem ehemals versicherten Berechtigten (den berechtigten Hinterbliebenen) auf Grund eines Anspruchsüberganges überwiesen, so werden die Sonderzahlungen nur geleistet, wenn sie dem Berechtigten ungeschmälert zukommen.
+(3) Die Sonderzahlung gebührt in der Höhe der für den Monat April bzw. September ausgezahlten Pension (Rente) einschließlich der Zuschüsse und der Ausgleichszulage. Ruht der Pensionsanspruch für den Monat April bzw. September ganz oder zum Teil wegen des Zusammentreffens mit einem Anspruch auf Krankengeld nach dem Allgemeinen Sozialversicherungsgesetz, so sind die Sonderzahlungen unter Außerachtlassung der Ruhensbestimmung des § 57a zu berechnen.
+(4) Die Sonderzahlungen sind zu im Monat April bzw. September laufenden Pensionen (Renten) in diesen Monaten, sonst zugleich mit der Aufnahme der laufenden Pensions(Renten)zahlung, flüssig zu machen.
+(5) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Pensions(Renten)berechtigten zu erteilen.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40006093","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
@@ -582,6 +713,13 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 - 2. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen zulassen.
 (4) Zur Eintreibung der Forderung des Versicherungsträgers auf Grund der Rückforderungsbescheide ist dem Versicherungsträger die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
 (5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 73 Abs. 1 bezeichneten Leistungen bezogen haben.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR40006094","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Bezugsberechtigung im Falle des Todes des Anspruchsberechtigten**
+§ 73. (1) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, so sind, sofern in diesem Bundesgesetz nichts anderes bestimmt wird, nacheinander der Ehegatte, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Schwiegerkinder, die Eltern, die Geschwister bezugsberechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht der Anspruch mehreren Kindern, den Eltern oder mehreren Geschwistern des Verstorbenen zu, so sind sie zu gleichen Teilen bezugsberechtigt. Letztlich sind die Verlassenschaft nach dem Versicherten bzw. dessen Erben bezugsberechtigt.
+(2) Der Anspruch auf Kostenersatz gemäß § 80 Abs. 2, auf Pflegekostenzuschuß gemäß § 93 sowie auf Kosten(Teil)ersätze für Ersatzarbeitskräfte gemäß §§ 148u und 148y Abs. 1 Z 2 steht nach dem Tod eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40006095","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
@@ -614,6 +752,11 @@ gewährt werden.
 - 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung (§§ 83 bis 87), erforderlichenfalls medizinische Hauskrankenpflege (§ 94) oder Anstaltspflege (§§ 89 bis 93);
 - 3. aus dem Versicherungsfall der Mutterschaft: Mutterschaftsleistungen (§§ 97, 98, 99, 99a und 99b).
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 611/1987)
+
+## § 75a
+<!-- {"label":"§ 75a","id":"NOR40006097","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+§ 75a. Die Leistungen der Krankenversicherung werden auch gewährt, wenn es sich um die Folgen eines Arbeitsunfalles (§§ 148c und 148d) oder um eine Berufskrankheit (§ 148e) handelt.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40006098","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
@@ -853,6 +996,18 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 45 S)
 (5) Die medizinische Hauskrankenpflege wird für ein und denselben Versicherungsfall für die Dauer von längstens vier Wochen gewährt. Darüber hinaus wird sie nach Vorliegen einer chef- oder kontrollärztlichen Bewilligung weitergewährt.
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 89 Abs. 4 bezeichneten Einrichtungen untergebracht ist.
 
+## § 95
+<!-- {"label":"§ 95","id":"NOR40006122","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Zahnbehandlung und Zahnersatz**
+§ 95. (1) Als Leistungen der Zahnbehandlung sind chirurgische Zahnbehandlung, konservierende Zahnbehandlung und Kieferregulierungen zu gewähren.
+(2) Chirurgische und konservierende Zahnbehandlung, Kieferregulierungen und der unentbehrliche Zahnersatz werden durch Vertragsärzte, nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Vertragsdentisten, in eigenen hiefür ausgestatteten Einrichtungen der Bauernkrankenversicherung oder in Vertragseinrichtungen gemäß den Bestimmungen des § 80 gewährt. Die Satzung kann unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und das wirtschaftliche Bedürfnis der Versicherten für alle oder bestimmte Gruppen von Versicherten an Stelle der Sachleistungen eine Kostenerstattung vorsehen. § 85 Abs. 2 gilt entsprechend.
+(3) Die Krankenordnung kann eine Gebrauchsdauer für den unentbehrlichen Zahnersatz vorsehen.
+(4) Die Kostenerstattung und die Kostenzuschüsse müssen für die entsprechenden Leistungen in den eigenen Einrichtungen, den Vertragseinrichtungen und bei den Vertragsärzten und Vertragsdentisten gleich hoch sein. In gesamtvertraglichen Vereinbarungen (§§ 341, 343c Abs. 1 Z 1 ASVG) nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die Gegenstand des letztgültigen Vertrages gemäß § 341 bzw. § 343c Abs. 1 Z 1 ASVG sind oder waren.
+(5) Bei der Inanspruchnahme eines Vertragszahnarztes, Vertragsdentisten, einer eigenen Einrichtung oder Vertragseinrichtung ist ein Zahnbehandlungsschein im Sinne des § 153 Abs. 4 erster und zweiter Satz ASVG vorzulegen.
+(6) Nimmt der Anspruchsberechtigte nicht die Vertragspartner, die eigenen Einrichtungen oder Vertragseinrichtungen der Bauernkrankenversicherung zur Erbringung der Leistungen der Zahnbehandlung und des Zahnersatzes in Anspruch, gilt § 88 Abs. 1 bis 3 entsprechend.
+(7) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 85 Abs. 4 und 5 entsprechend.
+
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40006123","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
 
@@ -976,6 +1131,23 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 203 S)
 **Allgemeine Bestimmungen**
 **Aufgaben**
 § 102. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der Erwerbsunfähigkeit und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR40006134","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Leistungen**
+§ 103. (1) In der Pensionsversicherung nach diesem Bundesgesetz sind zu gewähren:
+- 1. aus den Versicherungsfällen des Alters
+  - a) die Alterspension (§ 121),
+  - b) die vorzeitige Alterspension bei langer Versicherungsdauer (§ 122),
+  - c) die vorzeitige Alterspension bei Arbeitslosigkeit (§ 122a),
+  - d) die Gleitpension (§ 122b),
+  - e) die vorzeitige Alterspension wegen Erwerbsunfähigkeit (§ 122c);
+- 2. aus dem Versicherungsfall der Erwerbsunfähigkeit die Erwerbsunfähigkeitspension (§ 123);
+- 3. aus dem Versicherungsfall des Todes
+  - a) die Hinterbliebenenpensionen (§ 126),
+  - b) die Abfindung (§ 139a).
+(2) Der Versicherungsträger trifft überdies Maßnahmen der Rehabilitation (§ 150a); er kann Maßnahmen der Gesundheitsvorsorge (§ 161) treffen.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR40006135","since":"1996-09-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -1125,6 +1297,25 @@ Beitragszeit der freiwilligen Versicherung.
 - 2. für die vorzeitige Alterspension bei Arbeitslosigkeit, die vorzeitige Alterspension bei langer Versicherungsdauer, die Gleitpension und die vorzeitige Alterspension wegen Erwerbsunfähigkeit, wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind;
 - 3. für eine Leistung aus einem Versicherungsfall der Erwerbsunfähigkeit sowie aus dem Versicherungsfall des Todes, wenn der Versicherungsfall vor der Vollendung des 27. Lebensjahres des (der) Versicherten eingetreten ist und bis zu diesem Zeitpunkt mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a ASVG beruhen, erworben sind.
 
+## § 112
+<!-- {"label":"§ 112","id":"NOR40006149","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Neutrale Zeiten**
+§ 112. Als neutral sind folgende Zeiten anzusehen, die nicht Versicherungszeiten sind:
+- 1. Zeiten vor dem 1. Jänner 1950, in denen der Versicherte im Gebiet der Republik Österreich durch Ausplünderung, Ausbombung oder sonstige Kriegseinwirkung daran gehindert war, seine selbständige Erwerbstätigkeit (Beschäftigung) im Sinne des § 107 Abs. 1 Z. 1 fortzusetzen;
+- 2. Zeiten vor dem 1. Jänner 1956, in denen der Versicherte im Gebiet der Republik Österreich durch Maßnahmen einer Besatzungsmacht daran gehindert war, seine selbständige Erwerbstätigkeit (Beschäftigung) im Sinne des § 107 Abs. 1 Z. 1 fortzusetzen;
+- 3. Zeiten nach der Übergabe oder Aufgabe des land(forst)wirtschaftlichen Betriebes zwischen der Vollendung des 55. und des 65. Lebensjahres, bei Frauen zwischen der Vollendung des 50. und des 60. Lebensjahres, in denen der Versicherte
+  - a) nicht nach diesem oder einem anderen Bundesgesetz in einer Pensionsversicherung pflichtversichert ist und
+  - b) seinen Lebensunterhalt überwiegend aus den ihm auf Grund der Übergabe (Aufgabe) des Betriebes zugekommenen oder zukommenden laufenden Leistungen bestreitet;
+- 4. Zeiten, während derer der Versicherte einen bescheidmäßig zuerkannten Anspruch auf
+  - a) eine Leistung aus einem Versicherungsfall des Alters nach diesem oder einem anderen Bundesgesetz oder aus dem Versicherungsfall der Erwerbsunfähigkeit nach diesem oder einem anderen Bundesgesetz bzw. aus dem Versicherungsfall der geminderten Arbeitsfähigkeit nach dem Allgemeinen Sozialversicherungsgesetz,
+  - b) eine Betriebsrente oder Versehrtenrente aus der gesetzlichen Unfallversicherung auf Grund einer Erwerbsfähigkeitseinbuße von mindestens 50 v. H.,
+  - c) eine Beschädigtenrente nach dem Kriegsopferversorgungsgesetz 1957, dem Heeresversorgungsgesetz oder dem Opferfürsorgegesetz auf Grund einer Minderung der Erwerbsfähigkeit von mindestens 70 v. H.
+hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung einer Freiheitsstrafe oder einer Anhaltung im Sinne des § 54 Abs. 1 Z. 1 dieses Bundesgesetzes bzw. im Sinne des § 89 Abs. 1 Z. 1 des Allgemeinen Sozialversicherungsgesetzes bzw. des § 58 Abs. 1 Z. 1 des Gewerblichen Sozialversicherungsgesetzes ruhte;
+- 5. die Zeit, die zwischen der Erfüllung der Voraussetzungen für den Anspruch auf eine Leistung aus einem Versicherungsfall des Alters und der Antragstellung auf die Leistung liegt;
+- 6. die Zeit zwischen dem Eintritt des Versicherungsfalles und dem Stichtag, wenn jedoch der Antrag auf eine Leistung gemäß § 104 Abs. 1 Z. 1 oder 2 erst nach Eintritt des Versicherungsfalles gestellt wird, zwischen dem Zeitpunkt der Antragstellung und dem Stichtag (§ 104 Abs. 2);
+- 7. Zeiten einer Untersuchungshaft, wenn das strafgerichtliche Verfahren gemäß § 90 oder § 109 der Strafprozeßordnung eingestellt worden ist oder mit einem Freispruch geendet hat, sowie Zeiten einer Strafhaft, wenn das wiederaufgenommene strafgerichtliche Verfahren eingestellt worden ist oder mit einem Freispruch geendet hat.
+
 ## § 117
 <!-- {"label":"§ 117","id":"NOR40006156","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -1226,7 +1417,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (4) Ein Antrag auf vorzeitige Alterspension wegen Erwerbsunfähigkeit ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40006168","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 123","id":"NOR40034974","since":"1999-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Erwerbsunfähigkeitspension**
 § 123. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
@@ -1243,7 +1434,7 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 104 Abs. 1 
 (4) Wurden Maßnahmen der Rehabilitation gewährt und wurde durch diese Maßnahmen das im § 149 Abs. 3 angestrebte Ziel erreicht, fällt die Erwerbsunfähigkeitspension mit dem Monatsersten weg, ab dem das im Monat gebührende Erwerbseinkommen, zu der der Pensionsbezieher durch die Rehabilitation befähigt wurde, das Zweifache der Bemessungsgrundlage und die jeweils geltende Höchstbeitragsgrundlage (§ 23 Abs. 9) übersteigt. Ist die Pension aus diesem Grund weggefallen, so lebt sie auf die dem Versicherungsträger erstattete Anzeige mit dem Ersten des Monats wieder auf, in dem das Erwerbseinkommen unter die genannten Grenzbeträge abgesunken ist.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40006170","since":"1996-07-01","amended_by":"BGBl. Nr. 413/1996"} -->
+<!-- {"label":"§ 124","id":"NOR40034978","since":"1999-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 124. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
@@ -1503,6 +1694,459 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (3) Das Land hat die von ihm ersetzten Beträge an Ausgleichszulagen auf die Träger der Sozialhilfe des Landes in dem Verhältnis aufzuteilen, das sich aus den Betragssummen an Ausgleichszulage ergibt, die im jeweiligen Jahr an jene Empfänger der Ausgleichszulage überwiesen wurden, die in den verbandsangehörigen Gemeinden ihren ständigen Wohnsitz hatten.
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
 
+## § 148
+<!-- {"label":"§ 148","id":"NOR40006199","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Abschnitt IV**
+**Leistungen der Unfallversicherung**
+**1. Unterabschnitt**
+**Allgemeine Bestimmungen**
+**Aufgaben**
+§ 148. (1) Die Unfallversicherung trifft Vorsorge für die Verhütung von Arbeitsunfällen und Berufskrankheiten, für die erste Hilfeleistung bei Arbeitsunfällen sowie für die Unfallheilbehandlung, den Ausgleich des Arbeitsausfalls im land(forst)wirtschaftlichen Betrieb, die Rehabilitation von Versehrten und die Entschädigung nach Arbeitsunfällen und Berufskrankheiten. Die Vorsorge umfaßt auch die Information, die Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung dieser Aufgaben sowie der sonstigen Aufgaben im Bereich der arbeitsmedizinischen Betreuung der Versicherten, soweit deren Durchführung der Unfallversicherung übertragen ist.
+(2) Die Rehabilitation umfaßt die im Rahmen der Unfallheilbehandlung vorgesehenen medizinischen Maßnahmen, berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, Versehrte bis zu einem solchen Grad ihrer Leistungsfähigkeit wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können.
+
+## § 148a
+<!-- {"label":"§ 148a","id":"NOR40006200","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Leistungen**
+§ 148a. Als Leistungen der Unfallversicherung werden nach Maßgabe der Bestimmungen dieses Bundesgesetzes gewährt:
+- 1. im Falle einer durch einen Arbeitsunfall oder eine Berufskrankheit verursachten körperlichen Schädigung des Versicherten:
+  - a) Unfallheilbehandlung (§§ 148p bis 148t);
+  - b) Beistellung von Ersatzarbeitskräften (§ 148u);
+  - c) besondere Unterstützung (§ 148v);
+  - d) berufliche und soziale Maßnahmen der Rehabilitation (§§ 148y bis 149b);
+  - e) Beistellung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln (§ 149c);
+  - f) Versehrtengeld (§ 149g);
+  - g) Betriebsrente (§§ 149d bis 149f und 149i bis 149l);
+  - h) Übergangsrente (§ 149h);
+  - i) Integritätsabgeltung (§ 149m).
+- 2. im Falle des durch einen Arbeitsunfall oder eine Berufskrankheit verursachten Todes des Versicherten:
+  - a) Hilfe wegen durch den Todesfall entstandener besonderer Belastungen (§ 149n);
+  - b) Hinterbliebenenrenten (§§ 149o bis 149s).
+
+## § 148b
+<!-- {"label":"§ 148b","id":"NOR40006201","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Eintritt des Versicherungsfalles**
+§ 148b. Der Versicherungsfall gilt als eingetreten:
+- 1. bei Arbeitsunfällen mit dem Unfallereignis;
+- 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 76 Abs. 1 Z 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 149d).
+
+## § 148c
+<!-- {"label":"§ 148c","id":"NOR40006202","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Arbeitsunfall**
+§ 148c. (1) Arbeitsunfälle sind Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit der die Versicherung begründenden Tätigkeit ereignen.
+(2) Arbeitsunfälle sind auch Unfälle, die sich ereignen:
+- 1. auf einem mit der Tätigkeit nach Abs. 1 zusammenhängenden Weg zur oder von der Betriebs- oder Ausbildungsstätte;
+- 2. auf einen mit einem Weg gemäß Z 1 zusammenhängenden Weg mit dem Zweck, ein Kind zu einem Kindergarten, einem Kinderhort oder einer Schule zu bringen oder von dort zu holen, sofern für das Kind eine Aufsichtspflicht besteht;
+- 3. bei hauswirtschaftlichen Tätigkeiten, wenn der Haushalt dem Betrieb wesentlich dient;
+- 4. bei Arbeiten, die im Zusammenhang mit der Errichtung, dem Umbau und der Reparatur von Gebäuden, die dem land(forst)wirtschaftlichen Betrieb dienen, verrichtet werden;
+- 5. bei Arbeiten im Zusammenhang mit dem betrieblichen und überbetrieblichen Wegebau, soweit dieser zur Erschließung land(forst)wirtschaftlicher Grundstücksflächen dient (Interessentenwege);
+- 6. bei Arbeiten, die im Zusammenhang mit der Erfüllung von im bäuerlichen Bereich üblichen Verpflichtungen aus Ausgedinge- bzw. Übergabeverträgen verrichtet werden;
+- 7. bei einer mit der Tätigkeit zusammenhängenden Verwahrung, Beförderung, Instandhaltung und Erneuerung des Arbeitsgerätes oder des Betriebsmittels;
+- 8. bei Arbeiten im Rahmen der Nachbarschaftshilfe für einen anderen land(forst)wirtschaftlichen Betrieb;
+- 9. bei nebengewerblichen Tätigkeiten gemäß § 2 Abs. 4 GewO 1994, soweit die Erträge der Tätigkeit als Betriebseinkommen dem land(forst)wirtschaftlichen Betrieb zufließen;
+- 10. bei Tätigkeiten
+  - a) gemäß § 2 Abs. 1 Z 7 GewO 1994, soweit ihnen Fähigkeiten oder Kenntnisse des bäuerlichen Berufes zugrunde liegen,
+  - b) gemäß § 2 Abs. 1 Z 8 und 9 GewO 1994, wie sie üblicherweise in einem land(forst)wirtschaftlichen Betrieb anfallen, auch wenn sie für dritte Personen erbracht werden,
+  - c) im Rahmen der Qualitätssicherung der land(forst)wirtschaftlichen Produktion sowie von Produkten, wie sie auch in dem der Versicherung zugrundeliegenden Betrieb produziert werden,
+sofern diese Tätigkeiten durch den Betriebsführer selbst oder in dessen ausdrücklichem Auftrag erfolgen, die Erträge aus der Tätigkeit als Betriebseinkommen dem land(forst)wirtschaftlichen Betrieb zufließen und die Ausübung kein Dienstverhältnis begründet;
+- 11. bei Tätigkeiten im Zusammenhang mit der Beherbergung von Gästen zu Urlaubs- und Erholungszwecken in einem Umfang, der eine gewerberechtliche Bewilligung nicht erfordert, sofern die Unterbringung in zum Betriebskomplex gehörigen Räumlichkeiten erfolgt und zur Verpflegung Erzeugnisse des land(forst)wirtschaftlichen Betriebes angeboten werden (Urlaub am Bauernhof);
+- 12. bei Tätigkeiten in einer Agrargemeinschaft, wenn der Betriebsführer Gemeinschafter ist;
+- 13. bei Tätigkeiten für eine Erwerbs- oder Wirtschaftsgenossenschaft, wenn der Betriebsführer an dieser beteiligt ist und im Rahmen der Genossenschaft eine Verarbeitung oder eine Vermarktung von Erzeugnissen des land(forst)wirtschaftlichen Betriebes erfolgt und die Ausübung der Tätigkeiten kein Dienstverhältnis begründet;
+- 14. bei Tätigkeiten, die vorübergehend auf Grund gesetzlicher Verpflichtung oder im Auftrag oder mit ausdrücklicher Zustimmung der zuständigen Verwaltungsbehörde zur Sicherung, Überwachung, Förderung oder Erhaltung der land(forst)wirtschaftlichen Erzeugung oder der Erzeugnisse, Baulichkeiten oder sonstiger Betriebseinrichtungen ausgeübt werden;
+- 15. Hand- und Zugdienste (Robot) sowie sonstige Arbeitsleistungen, wenn sie auf Grund gesetzlicher oder statutarischer Verpflichtung oder auf Grund alten Herkommens erbracht werden;
+- 16. bei einer mit der Tätigkeit zusammenhängenden Inanspruchnahme von gesetzlichen beruflichen Interessenvertretungen oder Berufsvereinigungen;
+(3) Verbotswidriges Handeln schließt die Annahme eines Arbeitsunfalles nicht aus.
+
+## § 148d
+<!-- {"label":"§ 148d","id":"NOR40006203","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Arbeitsunfällen gleichgestellte Unfälle**
+§ 148d. (1) Den Arbeitsunfällen sind Unfälle gleichgestellt, die sich bei nachstehenden Tätigkeiten ereignen:
+- 1. beim Besuch beruflicher Schulungs(Fortbildungs)kurse, soweit dieser Besuch geeignet ist, das berufliche Fortkommen des Versicherten zu fördern, ferner bei der Teilnahme an Prüfungen im Bereich der Land- und Forstwirtschaft, die mit der Ausübung dieser Erwerbstätigkeit in Zusammenhang stehen, und an beruflichen Wettbewerbsveranstaltungen einer Interessenvertretung der Dienstgeber in der Land- und Forstwirtschaft oder in Zusammenarbeit mit dieser Interessenvertretung;
+- 2. bei der Teilnahme als Prüfer oder Beisitzer an Prüfungen im Bereich der Land- und Forstwirtschaft, die mit der Ausübung dieser Erwerbstätigkeit in Zusammenhang stehen;
+- 3. bei der Ausübung des Wahlrechtes zu einer gesetzlichen beruflichen Interessenvertretung der Dienstgeber in der Land- und Forstwirtschaft oder zu einer privaten Berufsvereinigung der Land- und Forstwirtschaft.
+(2) Wird durch eine der im Abs. 1 bezeichneten Tätigkeit eine in der Anlage 1 zum ASVG bezeichnete Krankheit verursacht, so ist sie unter den dort angeführten Voraussetzungen den Berufskrankheiten (§ 148e) gleichzustellen.
+
+## § 148e
+<!-- {"label":"§ 148e","id":"NOR40006204","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Berufskrankheiten**
+§ 148e. (1) Als Berufskrankheiten gelten die in der Anlage 1 zum ASVG bezeichneten Krankheiten unter den dort angeführten Voraussetzungen, wenn sie durch Ausübung der die Versicherung begründenden Tätigkeit in einem in Spalte 3 der Anlage bezeichneten Unternehmen verursacht sind. Hautkrankheiten gelten nur dann als Berufskrankheiten, wenn und solange sie zur Aufgabe schädigender Tätigkeiten zwingen. Dies gilt nicht, wenn die Hautkrankheit eine Erscheinungsform einer Allgemeinerkrankung ist, die durch Aufnahme einer oder mehrerer der in der Anlage 1 zum ASVG angeführten schädigenden Stoffe in den Körper verursacht wurde.
+(2) Eine Krankheit, die ihrer Art nach nicht in der Anlage 1 zum ASVG enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn der Versicherungsträger auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Tätigkeit entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales.
+
+## § 148f
+<!-- {"label":"§ 148f","id":"NOR40006205","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Bemessungsgrundlage für die Geldleistungen**
+§ 148f. (1) Für die gemäß § 3 Abs. 1 Versicherten gilt als Bemessungsgrundlage ein jährlicher Betrag von 204 000 S (Anm. 1); dies gilt auch, wenn mehrere gemäß § 3 Abs. 1 versicherte Tätigkeiten vorliegen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2000, der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit dem jeweiligen Anpassungsfaktor (§ 108f ASVG) vervielfachte Betrag.
+(2) Abweichend von Abs. 1 ist auch die Bemessungsgrundlage nach § 178 Abs. 1 ASVG in Verbindung mit § 181 ASVG zu bilden und mit der Bemessungsgrundlage nach Abs. 1 zu vergleichen. Als Bemessungsgrundlage für die Geldleistungen ist die höhere Bemessungsgrundlage heranzuziehen.
+(_________________
+Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 205 224 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 206 866 S)
+
+## § 148g
+<!-- {"label":"§ 148g","id":"NOR40006206","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Ausmaß der monatlichen Rente**
+§ 148g. Die nach den Bestimmungen der §§ 149e, 149f, 149o und 149r ermittelten Renten gebühren monatlich in der Höhe eines Vierzehntels des Jahresbetrages.
+
+## § 148h
+<!-- {"label":"§ 148h","id":"NOR40006207","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Neufeststellung der Rente**
+§ 148h. (1) Bei einer wesentlichen Änderung der Verhältnisse, die für die Feststellung einer Rente maßgebend waren, hat der Versicherungsträger auf Antrag oder von Amts wegen die Rente neu festzustellen. Als wesentlich gilt eine Änderung der Verhältnisse nur, wenn durch sie die Minderung der Erwerbsfähigkeit des Versehrten durch mehr als drei Monate um mindestens 10% geändert wird, durch die Änderung ein Rentenanspruch entsteht oder wegfällt (§§ 149d, 149l Abs. 1) oder die Schwerversehrtheit entsteht oder wegfällt (§ 149e Abs. 3).
+(2) Sind zwei Jahre nach Eintritt des Versicherungsfalles abgelaufen oder ist innerhalb dieser Frist die Dauerrente (§ 149k) festgestellt worden, so kann die Rente immer nur in Zeiträumen von mindestens einem Jahr nach der letzten Feststellung neu festgestellt werden. Diese Frist gilt nicht, wenn in der Zwischenzeit eine Heilbehandlung abgeschlossen oder eine vorübergehende Verschlimmerung der Folgen des Arbeitsunfalles oder der Berufskrankheit wieder behoben wurde.
+
+## § 148i
+<!-- {"label":"§ 148i","id":"NOR40006208","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Wegfall von Renten bei Pensionsanfall oder Betriebsaufgabe**
+§ 148i. (1) Betriebsrenten, die als Dauerrenten (§ 149e) festgestellt wurden, fallen mit dem Tag des Anfalls einer Pension aus dem Versicherungsfall des Alters oder der geminderten Arbeitsfähigkeit bzw. Erwerbsunfähigkeit oder mit dem Tag der Aufgabe des Betriebes weg. Im Falle der befristeten Zuerkennung einer Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit bzw. der Erwerbsunfähigkeit, ist der Wegfall der Betriebsrente mit der Dauer des befristeten Pensionsbezuges begrenzt. Fällt der befristete Pensionsbezug wieder weg, lebt die Betriebsrente mit dem auf den Wegfall der Pension folgenden Monatsersten – für die ersten drei Kalendermonate der Bezugsdauer jedenfalls im ursprünglichen Ausmaß – wieder auf. Die Auszahlung ist jedoch frühestens zu dem Zeitpunkt wiederaufzunehmen, in dem die dreimonatige Antragsfrist auf Weitergewährung des befristeten Pensionsbezuges ungenutzt verstrichen ist bzw. kein Anspruch auf Weitergewährung besteht.
+(2) Besteht zum Zeitpunkt des Pensionsanfalles oder der Betriebsaufgabe ein Anspruch auf eine vorläufige Betriebsrente und ist auf Grund der Entwicklung der Unfallfolgen die Zuerkennung einer Dauerrente (§ 149e) zu erwarten, so fällt die Betriebsrente ebenfalls mit dem Tag des Anfalls der Pension oder der Betriebsaufgabe weg. Abs.1 zweiter und dritter Satz sind anzuwenden.
+(3) Besteht zum Zeitpunkt des Pensionsanfalles oder der Betriebsaufgabe ein Anspruch auf eine vorläufige Betriebsrente und ist auf Grund der Entwicklung der Unfallfolgen die Zuerkennung einer Dauerrente (§ 149e) nicht zu erwarten, so ist die Betriebsrente entsprechend ihres zum Zeitpunkt des Pensionsanfalles bzw. der Betriebsaufgabe gegebenen Ausmaßes und entsprechend der voraussichtlichen weiteren Bezugsdauer mit einer Einmalzahlung (§ 148j Abs. 2) abzufinden.
+
+## § 148j
+<!-- {"label":"§ 148j","id":"NOR40006209","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Abfindung von Renten**
+§ 148j. (1) Betriebsrenten können mit Zustimmung des Versehrten durch Gewährung eines dem Werte der Rente entsprechenden Kapitals ganz oder teilweise abgefunden werden. Bei einem Ausmaß der Betriebsrente von mehr als 25% der Vollrente (§ 149e Abs. 2 Z 1) ist vor Entscheidung über die Abfindung der zuständige Träger der Sozialhilfe anzuhören.
+(2) Anstelle der gemäß § 148i Abs. 1 oder 2 weggefallenen Betriebsrente gebührt eine Abfindung mit dem der Hälfte des Wertes der Betriebsrente entsprechenden Kapital. In den Fällen des § 148i Abs. 1 zweiter Satz ist die Betriebsrente zum Zeitpunkt des auf die unbefristete Zuerkennung der Pension nächstfolgenden Monatsersten abzufinden, wobei der Ermittlung des Abfindungskapitals das Rentenausmaß zum Zeitpunkt des erstmaligen, sei es auch befristeten Wegfalls bzw. im Falle einer späteren Gesamtrente zum Zeitpunkt der Bildung derselben zugrunde zu legen ist.
+(3) Für die Ermittlung des Abfindungskapitals gilt § 184 Abs. 5 ASVG.
+(4) Der Anspruch auf Rente besteht trotz der Abfindung gemäß Abs. 1, solange die Folgen des Arbeitsunfalles oder der Berufskrankheit nachträglich eine wesentliche Verschlimmerung (§ 148h Abs. 1 zweiter Satz) erfahren. Die neuzubemessende Rente wird um den Betrag gekürzt, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
+(5) Durch die Abfindung werden Ansprüche auf Heilbehandlung und berufliche Rehabilitation, Ansprüche auf Versorgung mit Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln und die Ansprüche der Hinterbliebenen nicht berührt.
+
+## § 148k
+<!-- {"label":"§ 148k","id":"NOR40006210","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**2. Unterabschnitt**
+**Unfallverhütung; Vorsorge für eine erste Hilfeleistung**
+**Verpflichtung zur Unfallverhütung und Vorsorge für eine erste Hilfeleistung**
+§ 148k. Der Versicherungsträger trifft nach Maßgabe der folgenden Bestimmungen Vorsorge für die Verhütung von Arbeitsunfällen und Berufskrankheiten (Unfallverhütung) sowie für eine wirksame erste Hilfe.
+
+## § 148l
+<!-- {"label":"§ 148l","id":"NOR40006211","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Mittel der Unfallverhütung und der Vorsorge für eine erste Hilfeleistung**
+§ 148l. Mittel der Unfallverhütung und der Vorsorge für eine erste Hilfeleistung sind insbesondere:
+- 1. die Werbung für den Gedanken der Unfallverhütung;
+- 2. die Beratung und Schulung der gemäß § 3 versicherten Personen sowie sonstiger an der Unfallverhütung interessierter Personen und Einrichtungen;
+- 3. die Zusammenarbeit mit den Betrieben zum Zwecke der Einhaltung der der Unfallverhütung dienenden Vorschriften und Anordnungen;
+- 4. die Forschung über die Ursachen der Arbeitsunfälle und Berufskrankheiten und ihre Auswertung für Zwecke der Verhütung;
+- 5. die vorbeugende Betreuung der von Berufskrankheiten bedrohten Versicherten;
+- 6. die Zusammenarbeit mit Einrichtungen und Organisationen, zu deren Aufgaben der Transport von Verletzten (Erkrankten) gehört;
+- 7. die Beratung über Anbote und Aufgaben arbeitsmedizinischer Einrichtungen sowie die Zusammenarbeit mit solchen Einrichtungen.
+
+## § 148m
+<!-- {"label":"§ 148m","id":"NOR40006212","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Sicherheitsberatung**
+§ 148m. (1) Der Versicherungsträger hat eine Sicherheitsberatung einzurichten und die erforderlichen fachkundigen Organe zu bestellen.
+(2) Die fachkundigen Organe (Sicherheitsberater) des Versicherungsträgers sind berechtigt, die Betriebe zu betreten und zu besichtigen, sowie alle erforderlichen Auskünfte einzuholen. Der Betriebsführer oder sein Beauftragter sind berechtigt und auf Verlangen des fachkundigen Organes verpflichtet, an der Betriebsbesichtigung teilzunehmen.
+
+## § 148n
+<!-- {"label":"§ 148n","id":"NOR40006213","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Zusammenarbeit mit Behörden und Körperschaften**
+§ 148n. (1) Der Versicherungsträger hat in Fragen, die mit der Unfallverhütung zusammenhängen, mit den zuständigen Behörden und den öffentlich-rechtlichen land(forst)wirtschaftlichen Interessenvertretungen zusammenzuarbeiten. Er ist vor der Erlassung oder Abänderung von Vorschriften, die der Unfallverhütung dienen, zu hören.
+(2) Hinsichtlich der Zusammenarbeit mit der Land(Forst)wirtschaftsinspektion gelten die in Betracht kommenden landesgesetzlichen Bestimmungen.
+
+## § 148o
+<!-- {"label":"§ 148o","id":"NOR40006214","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Vorbeugende Maßnahmen gegen Berufskrankheiten**
+§ 148o. (1) Zur Abwendung der Gefahr des Entstehens oder Wiederentstehens einer Berufskrankheit bei einem Versicherten kann der Versicherungsträger Unfallheilbehandlung (§ 148p Abs. 2), Teilersatz für Ersatzarbeitskräfte (§ 148u) und berufliche Maßnahmen der Rehabilitation (§ 148y) gewähren.
+(2) Zur Abwendung der Ausbreitung von Berufskrankheiten kann der Versicherungsträger weiters Maßnahmen setzen, um einen ausreichenden Impfschutz für die Versicherten zu gewährleisten. Insbesondere kann er dabei Mittel für die Beratung der Versicherten und die Durchführung von Impfaktionen einsetzen bzw. solche Impfaktionen den Versicherten selbst anbieten.
+
+## § 148p
+<!-- {"label":"§ 148p","id":"NOR40006215","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**3. Unterabschnitt**
+**Leistungen im Falle einer körperlichen Schädigung der Versicherten**
+**Unfallheilbehandlung**
+§ 148p. (1) Die Unfallheilbehandlung hat mit allen geeigneten Mitteln die durch den Arbeitsunfall oder die Berufskrankheit hervorgerufene Gesundheitsstörung oder Körperbeschädigung sowie die durch den Arbeitsunfall oder die Berufskrankheit verursachte Minderung der Erwerbsfähigkeit bzw. der Fähigkeit zur Besorgung der lebenswichtigen persönlichen Angelegenheiten zu beseitigen oder zumindest zu bessern und eine Verschlimmerung der Folgen der Verletzung oder Erkrankung zu verhüten.
+(2) Die Unfallheilbehandlung umfaßt insbesondere:
+- 1. ärztliche Hilfe;
+- 2. Heilmittel;
+- 3. Heilbehelfe;
+- 4. Pflege in Kranken-, Kur- und sonstigen Anstalten.
+In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise- und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten übernommen werden.
+(3) Ein infolge eines Arbeitsunfalles erforderlicher Zahnersatz ist nach der Maßgabe der Satzung des Versicherungsträgers zu gewähren.
+(4) (Grundsatzbestimmung) Gemäß Art. 12 Abs. 1 Z 1 des Bundes-Verfassungsgesetzes in der Fassung von 1929 gilt als Grundsatz, daß der Versicherungsträger als Träger der Unfallversicherung im Rahmen der im § 91 geregelten Beziehungen zu den landesfondsfinanzierten Krankenanstalten den Krankenversicherungsträgern gleichgestellt ist.
+
+## § 148q
+<!-- {"label":"§ 148q","id":"NOR40006216","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Dauer der Unfallheilbehandlung**
+§ 148q. Die Unfallheilbehandlung wird so lange und so oft gewährt, als eine Besserung der Folgen des Arbeitsunfalles bzw. der Berufskrankheit oder eine Steigerung der Erwerbsfähigkeit zu erwarten ist oder Heilmaßnahmen erforderlich sind, um eine Verschlimmerung zu verhüten.
+
+## § 148r
+<!-- {"label":"§ 148r","id":"NOR40006217","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Gewährung der Unfallheilbehandlung durch den Versicherungsträger**
+§ 148r. (1) Anspruch auf Unfallheilbehandlung besteht, soweit der Versehrte nicht auf die entsprechenden Leistungen aus einer gesetzlichen Krankenversicherung Anspruch hat bzw. für ihn kein solcher Anspruch besteht.
+(2) Der Versicherungsträger als Träger der Unfallversicherung kann die Gewährung der sonst vom Träger der Krankenversicherung gemäß § 148p Abs. 2 zu erbringenden Leistungen jederzeit an sich ziehen. Er tritt dann hinsichtlich dieser Leistungen dem Versehrten und seinen Angehörigen gegenüber in alle Pflichten und Rechte des Trägers der Krankenversicherung ein. Von diesem Zeitpunkt an hat der Versehrte gegen den Träger der Krankenversicherung keinen Anspruch auf die entsprechenden Leistungen der Krankenversicherung.
+
+## § 148s
+<!-- {"label":"§ 148s","id":"NOR40006218","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Durchführung der Unfallheilbehandlung**
+§ 148s. Der Versicherungsträger kann die Unfallheilbehandlung entweder unmittelbar durch hiezu bestimmte Einrichtungen oder Ärzte gewähren oder einen Krankenversicherungsträger nach einem anderen Bundesgesetz mit der Durchführung der Heilbehandlung gegen Kostenersatz betrauen. Der Träger der Krankenversicherung ist verpflichtet, einem solchen Ersuchen Folge zu leisten und die Behandlung so zu besorgen, wie es der Versicherungsträger verlangt.
+
+## § 148t
+<!-- {"label":"§ 148t","id":"NOR40006219","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Kostenersatz anstelle von Unfallheilbehandlung**
+§ 148t. Der Versicherungsträger kann unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit durch die Satzung bestimmen, ob, unter welchen Voraussetzungen und inwieweit Versehrten, für die kein Anspruch auf Leistungen aus einer gesetzlichen Krankenversicherung besteht und die die Unfallheilbehandlung nicht in Anspruch genommen haben, an deren Stelle Geldleistungen zu gewähren sind.
+
+## § 148u
+<!-- {"label":"§ 148u","id":"NOR40006220","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Teilersatz für Ersatzarbeitskräfte**
+§ 148u. (1) Für die Dauer einer Arbeitsunfähigkeit infolge eines Arbeitsunfalles oder einer Berufskrankheit hat der Versicherungsträger für einen Teil der für den Einsatz von Ersatzarbeitskräften angefallenen Kosten soweit vorzusorgen, daß damit eine Entlastung des Versehrten und eine damit einhergehende Absicherung des Heilerfolgs bewirkt und eine durch den Arbeitsausfall des Versehrten wirtschaftlich nachteilige Folge für den land(forst)wirtschaftlichen Betrieb verhindert wird. Näheres zum Ausmaß des Teilersatzes hat der Versicherungsträger in der Satzung unter Berücksichtigung der wirtschaftlichen Gegebenheiten für einen Einsatz von Ersatzarbeitskräften zu bestimmen.
+(2) Zur Schaffung der Voraussetzungen für einen Einsatz von Ersatzarbeitskräften kann der Versicherungsträger nach Maßgabe seiner finanziellen Leistungsfähigkeit Einrichtungen, mit denen er eine Vereinbarung über die Bereitstellung entsprechender Ersatzarbeitskräfte geschlossen hat, mit dem Zweck der Aus- und Weiterbildung der Ersatzarbeitskräfte durch die Gewährung von Zuschüssen an die in Betracht kommenden Einrichtungen gegen Nachweis der widmungsgemäßen Verwendung fördern.
+
+## § 148v
+<!-- {"label":"§ 148v","id":"NOR40006221","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Besondere Unterstützung**
+§ 148v. Für die Dauer einer Unfallheilbehandlung (§ 148r) oder einer Krankenbehandlung (§ 75a) kann der Versicherungsträger dem Versehrten oder seinen Angehörigen in Berücksichtigung der Schwere der Verletzungsfolgen und der langen Dauer der Behandlung eine besondere Unterstützung gewähren; eine solche Unterstützung kann unter Bedachtnahme auf die Familienverhältnisse des Versehrten und die wirtschaftliche Lage desselben bzw. der unterhaltspflichtigen Angehörigen auch zu dem Zweck gewährt werden, Belastungen, die durch Kostenbeteiligungen an einer Krankenbehandlung im Zusammenhang mit einem Arbeitsunfall oder einer Berufskrankheit entstanden sind, oder die Kosten des Transportes des Versehrten vom Ort der Behandlung an den Ort des Wohnsitzes ganz oder teilweise zu ersetzen.
+
+## § 148w
+<!-- {"label":"§ 148w","id":"NOR40006222","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Versagung der Betriebsrente oder des Versehrtengeldes**
+§ 148w. (1) Befolgt der Versehrte eine die Unfallheilbehandlung (§§ 148p bis 148t) oder die Krankenbehandlung (§ 75a) betreffende Anordnung ohne triftigen Grund nicht und wird dadurch seine Erwerbsfähigkeit ungünstig beeinflußt, so kann ihm die Betriebsrente oder das Versehrtengeld auf Zeit ganz oder teilweise versagt werden, wenn er vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
+(2) Für die Dauer der Versagung gebührt den im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten infolge des Arbeitsunfalles (der Berufskrankheit) Anspruch auf Hinterbliebenenrenten hätten, eine Rente in der Höhe der Hälfte der versagten Rente bzw. des versagten Teiles der Rente oder eine Zahlung in der Höhe der Hälfte des Versehrtengeldes bzw. des versagten Teiles des Versehrtengeldes. Der Anspruch steht dem Ehegatten und den Kindern zu gleichen Teilen zu. Den Leistungsansprüchen der Hinterbliebenen nach dem Ableben des Versicherten wird hiedurch nicht vorgegriffen.
+
+## § 148x
+<!-- {"label":"§ 148x","id":"NOR40006223","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Rehabilitationsberatung**
+§ 148x. Der Versicherungsträger hat zur Unterstützung bei der Erreichung der Ziele der Unfallheilbehandlung sowie zur Beratung über die Möglichkeit von Maßnahmen der beruflichen und sozialen Rehabilitation eine Rehabilitationsberatung einzurichten. Die Rehabilitationsberatung ist gegenüber den landesfondsfinanzierten Krankenanstalten berechtigt, unmittelbar im Namen des Versicherungsträgers die in § 148 Z 5 ASVG angeführten Rechte auszuüben. Zu diesem Zweck haben sich die Organe der Rehabilitationsberatung auf Verlangen gegenüber der Krankenhausleitung auszuweisen. Die Rehabilitationsberatung ist zur Wahrnehmung ihrer Beratungsaufgabe weiters berechtigt, die land(forst)wirtschaftlichen Betriebe, in denen der betreffende Versehrte tätig ist bzw. in denen sich der gegenständliche Unfall ereignet hat oder in denen die Berufskrankheit verursacht wurde, zu betreten und zu besichtigen. Der Betriebsführer ist dabei zur Unterstützung und Mitwirkung verpflichtet.
+
+## § 148y
+<!-- {"label":"§ 148y","id":"NOR40006224","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Berufliche Maßnahmen der Rehabilitation**
+§ 148y. (1) Durch die beruflichen Maßnahmen der Rehabilitation soll der Versehrte in die Lage versetzt werden, seinen Beruf oder, wenn dies nicht möglich ist, einen neuen Beruf auszuüben.
+(2) Die beruflichen Maßnahmen der Rehabilitation umfassen insbesondere:
+- 1. die berufliche Ausbildung zur Wiedergewinnung oder Erhöhung der Erwerbsfähigkeit und, insoweit der Versehrte durch den Arbeitsunfall oder die Berufskrankheit in der Ausübung seines Berufes oder eines Berufes, der ihm zugemutet werden kann, wesentlich beeinträchtigt ist, die Ausbildung für einen neuen Beruf. Die berufliche Ausbildung wird so lange gewährt, als durch sie die Erreichung des angestrebten Zieles (§ 148) zu erwarten ist;
+- 2. die Übernahme oder den Ersatz der Kosten von Ersatzarbeitskräften, soweit durch den Arbeitsausfall des Versehrten eine nachteilige Folge für das aus dem land(forst)wirtschaftlichen Betrieb sonst für den Versehrten erzielbare Erwerbseinkommen zu erwarten ist;
+- 3. die Gewährung von Zuschüssen, Darlehen und (oder) sonstigen Hilfsmaßnahmen zur Ermöglichung der Fortsetzung der Erwerbstätigkeit;
+- 4. die Hilfe zur Erlangung einer Arbeitsstelle oder einer anderen Erwerbsmöglichkeit.
+(3) Als Maßnahme im Sinne des Abs. 2 Z 4 kann der Versicherungsträger
+- 1. einem Versehrten, der eine Arbeitsstelle angenommen hat, in der er das volle Entgelt erst nach Erlangung der erforderlichen Fertigkeit erlangen kann, für die Übergangszeit, längstens aber für vier Jahre, einen Zuschuß bis zum vollen Entgelt gewähren;
+- 2. einem Versehrten Zuschüsse bzw. Darlehen zur Beschaffung von Arbeitskleidung oder einer Arbeitsausrüstung gewähren;
+- 3. dem Dienstgeber eines Versehrten, der eine Arbeitsstelle angenommen hat, in der er seine volle Leistungsfähigkeit erst nach Erlangung der erforderlichen Fertigkeiten erlangen kann, für die Übergangszeit, aber längstens für vier Jahre, wenn er dem Versehrten das betriebsübliche Entgelt zahlt, einen Zuschuß gewähren.
+(4) Bei der Durchführung der Maßnahmen nach Abs. 1 Z 4 bzw. nach Abs. 3 hat der Versicherungsträger, soweit er die Durchführung dieser Maßnahmen nicht nach § 149 überträgt, mit dem Arbeitsmarktservice zusammenzuarbeiten.
+
+## § 148z
+<!-- {"label":"§ 148z","id":"NOR40006225","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Übergangsgeld**
+§ 148z. (1) Der Versicherungsträger hat dem Versehrten für die Dauer einer Ausbildung gemäß § 148y Abs. 2 Z 1 ein Übergangsgeld zu leisten.
+(2) Das Übergangsgeld gebührt im Ausmaß von 40% der Bemessungsgrundlage. Das Übergangsgeld ist für die Angehörigen von Versehrten (§ 78) zu erhöhen, und zwar für den Ehegatten um 10% und für jeden sonstigen Angehörigen um 5% der Bemessungsgrundlage. Das Gesamtausmaß des erhöhten Übergangsgeldes darf die Bemessungsgrundlage nicht übersteigen. Es gebührt monatlich in der Höhe eines Zwölftels des Jahresbetrages, gerundet auf volle Schilling.
+(3) Auf das Übergangsgeld sind ein dem Versehrten gebührendes Erwerbseinkommen, eine sonst gebührende Geldleistung aus der Unfallversicherung, eine Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit oder der Erwerbsunfähigkeit bzw. eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden.
+(4) Während der Dauer einer Ausbildung gemäß § 148y Abs. 2 Z 1 kann der Versicherungsträger neben dem Übergangsgeld dem Versehrten einen Beitrag zu den Kosten des Unterhaltes für ihn und seine Angehörigen (§ 78) leisten, soweit billigerweise anzunehmen ist, daß der Versehrte die Kosten der bisherigen Lebensführung aus einem anderen Einkommen nicht decken kann.
+
+## § 149
+<!-- {"label":"§ 149","id":"NOR40006226","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Übertragung der Durchführung von beruflichen Maßnahmen der Rehabilitation**
+§ 149. Der Versicherungsträger kann die Durchführung von beruflichen Maßnahmen der Rehabilitation dem Arbeitsmarktservice übertragen. Er hat dem Arbeitsmarktservice die ausgewiesenen tatsächlichen Kosten soweit zu ersetzen, als sie über das hinausgehen, was dieses an Leistungen gewährt hätte, wäre ein Begehren auf derartige Maßnahmen gestellt worden.
+
+## § 149b
+<!-- {"label":"§ 149b","id":"NOR40006228","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Zustimmung zur Einleitung von Maßnahmen der Rehabilitation des Versicherungsträgers**
+§ 149b. Die Einleitung von Maßnahmen der Rehabilitation des Versicherungsträgers bedarf der Zustimmung des Versehrten. Vor dessen Entscheidung ist der Versehrte vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Versehrte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
+
+## § 149c
+<!-- {"label":"§ 149c","id":"NOR40006229","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Körperersatzstücke, orthopädische Behelfe und andere Hilfsmittel**
+§ 149c. (1) Der Versehrte hat Anspruch auf Versorgung mit Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln, die erforderlich sind, um den Erfolg der Heilbehandlung zu sichern oder die Folgen des Arbeitsunfalles oder der Berufskrankheit zu erleichtern. Alle diese Hilfsmittel müssen den persönlichen und beruflichen Verhältnissen des Versehrten angepaßt sein.
+(2) Wenn bei einem Arbeitsunfall ein Körperersatzstück, ein orthopädischer Behelf oder ein anderes Hilfsmittel schadhaft oder unbrauchbar wird oder verloren geht, hat der Versicherungsträger die Kosten für die Beseitigung des eingetretenen Schadens zu übernehmen.
+(3) Schadhaft oder unbrauchbar gewordene oder verlorengegangene Hilfsmittel sind auf Kosten des Versicherungsträgers wieder herzustellen oder zu erneuern. Vor Ablauf einer festgesetzten Gebrauchsdauer besteht der Anspruch auf Ersatz oder Erneuerung nur, wenn der Versehrte glaubhaft macht, daß ihn an der Beschädigung, Unbrauchbarkeit oder dem Verlust des Hilfsmittels kein Verschulden trifft.
+(4) Hat der Versehrte die Hilfsmittel selbst beschafft oder instand setzen lassen, so gebührt ihm, wenn die Beschaffung oder Instandsetzung erforderlich und zweckmäßig war, der Ersatz in dem Betrag, den der Versicherungsträger hätte aufwenden müssen.
+
+## § 149d
+<!-- {"label":"§ 149d","id":"NOR40006230","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Anspruch auf Betriebsrente und Anfall der Betriebsrente**
+§ 149d. (1) Anspruch auf Betriebsrente besteht, wenn die Erwerbsfähigkeit des Versehrten durch die Folgen eines Arbeitsunfalles oder einer Berufskrankheit über ein Jahr nach dem Eintritt des Versicherungsfalles hinaus um mindestens 20% vermindert ist und für den Versehrten zum Zeitpunkt des Eintritts des Versicherungsfalles noch kein Pensionsbezug aus einer eigenen Pension gegeben ist. Die Betriebsrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 20%.
+(2) Wegen einer Berufskrankheit im Sinne des § 148e Abs. 2 besteht nur dann Anspruch auf Betriebsrente, wenn die dadurch bewirkte Minderung der Erwerbsfähigkeit über ein Jahr nach dem Eintritt des Versicherungsfalles hinaus mindestens 50% beträgt; die Betriebsrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 50%.
+(3) Die Betriebsrente fällt ein Jahr nach dem Eintritt des Versicherungsfalles an.
+
+## § 149e
+<!-- {"label":"§ 149e","id":"NOR40006231","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Bemessung der Betriebsrente**
+§ 149e. (1) Die Betriebsrente wird nach dem Grad der durch den Arbeitsunfall oder die Berufskrankheit herbeigeführten Minderung der Erwerbsfähigkeit bemessen.
+(2) Die Rente beträgt jährlich, solange der Versehrte infolge des Arbeitsunfalles oder der Berufskrankheit
+- 1. völlig erwerbsunfähig ist, 66 2/3% der Bemessungsgrundlage (Vollrente);
+- 2. teilweise erwerbsunfähig ist, den Teil der Vollrente, der dem Grad der Minderung der Erwerbstätigkeit entspricht (Teilrente).
+(3) Versehrte, die Anspruch auf eine Betriebsrente von mindestens 50% oder auf mehrere Betriebsrenten oder Versehrtenrenten nach diesem oder einem anderen Bundesgesetz haben, deren Prozentsätze zusammen die Zahl 50 erreichen, gelten als Schwerversehrte.
+
+## § 149f
+<!-- {"label":"§ 149f","id":"NOR40006232","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Zusatzrente für Schwerversehrte**
+§ 149f. (1) Schwerversehrten (§ 149e Abs. 3) gebührt eine Zusatzrente in der Höhe von 20% ihrer Betriebsrente.
+(2) Auf die Zusatzrente sind die Bestimmungen über die Betriebsrente entsprechend anzuwenden.
+
+## § 149g
+<!-- {"label":"§ 149g","id":"NOR40006233","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Versehrtengeld aus der Unfallversicherung**
+§ 149g. (1) Unter der Voraussetzung, daß nach Ablauf eines Jahres nach Eintritt des Versicherungsfalles noch eine Minderung der Erwerbsfähigkeit von zumindest 30% zu erwarten ist, hat der Versicherungsträger auf Antrag in dem Jahr zwischen Eintritt des Versicherungsfalles und Anfall der Betriebsrente, soweit und solange dieses nötig ist, ein Versehrtengeld in nachstehenden Fällen zu gewähren:
+- 1. An Personen, die einen land(forst)wirtschaftlichen Betrieb auf eigene Rechnung und Gefahr führen, sofern der Eintritt des Versicherungsfalles einen nicht durch die Leistungen der Unfallversicherung (§§ 148u, 148v, 148y) kompensierbaren kausalen Einkommensentfall zur Folge hat, der geeignet ist, die wirtschaftliche Existenz des Versicherten ernsthaft zu gefährden. Als derartige Gefährdung gilt insbesondere der drohende Verlust eines Betriebszweiges, einer(s) betriebswesentlichen Vermarktungsform bzw. Zuerwerbs oder das Vorhandensein notwendiger und unaufschiebbarer, aber nicht kompensierbarer Arbeitsleistungen.
+- 2. An andere Versehrte, wenn und solange dieselben keinen Anspruch auf Arbeitsverdienst oder auf Krankengeld aus der gesetzlichen Krankenversicherung haben oder keine Einkünfte aus der die Versicherung begründenden Tätigkeit.
+(2) In den Fällen des Abs. 1 beträgt das Versehrtengeld 120 S (Anm. 1) täglich. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2000, der unter Bedachtnahme auf § 108 Abs. 9 ASVG vervielfachte Betrag. § 149i ist anzuwenden.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 121 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 122 S)
+(3) Anstelle eines Versehrtengeldes nach Abs. 1 wird, unter der alleinigen Voraussetzung einer nach einem Jahr nach Eintritt des Versicherungsfalles zu erwartenden Schwerversehrtheit, ein Versehrtengeld in Form einer Einmalzahlung gewährt. Dieses Versehrtengeld beträgt 40% der Bemessungsgrundlage.
+(4) Auf das Versehrtengeld gemäß Abs. 1 und 3 ist ein noch zur Verfügung stehendes Einkommen im Sinne der §§ 140 Abs. 3 bzw. 142 mit Ausnahme eines Einkommens aus der Land- bzw. Forstwirtschaft anzurechnen. Die Anrechnung erfolgt in den Fällen des Abs. 1 monatlich bzw. aliquot, in den Fällen des Abs. 3 umgelegt auf die Monate der Bezugsdauer. In besonders berücksichtigungswürdigen Fällen kann der Versicherungsträger von einer Anrechnung zur Gänze oder teilweise absehen.
+
+## § 149h
+<!-- {"label":"§ 149h","id":"NOR40006234","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Übergangsrente aus der Unfallversicherung**
+§ 149h. (1) Versicherten, für die bei der Fortsetzung ihrer bisherigen Beschäftigung die Gefahr besteht, daß eine Berufskrankheit entsteht oder sich verschlechtert, kann, um ihnen den Übergang zu einer anderen Erwerbstätigkeit, die sie dieser Gefahr nicht aussetzt, zu ermöglichen und eine hiedurch verursachte Minderung des Verdienstes oder sonstige wirtschaftliche Benachteiligung auszugleichen, längstens für zwei Jahre eine Übergangsrente bis zur Höhe der Vollrente gewährt werden.
+(2) Eine Betriebsrente gebührt neben der Übergangsrente.
+
+## § 149i
+<!-- {"label":"§ 149i","id":"NOR40006235","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Ruhen der Betriebsrente bei Anstaltspflege**
+§ 149i. Wird einem Versehrten wegen der Folgen eines Arbeitsunfalles oder wegen einer Berufskrankheit Anstaltspflege aus der Krankenversicherung oder Unfallversicherung gewährt, so ruht während dieser Zeit die auf Grund dieses Versicherungsfalles gebührende Betriebsrente. Das Ruhen tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Anstaltspflege gebührte. Eine für die Zeit eines Ruhens zu Unrecht bezogene Betriebsrente ist bei Wiederaufnahme der Rentenzahlung nach Wegfall des Ruhensgrundes der gebührenden Rente anzurechnen.
+
+## § 149j
+<!-- {"label":"§ 149j","id":"NOR40006236","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Anrechnung der Betriebsrente bei Maßnahmen der beruflichen Rehabilitation**
+§ 149j. Werden einem Versehrten wegen der Folgen eines Arbeitsunfalles oder wegen einer Berufskrankheit Maßnahmen der beruflichen Rehabilitation gemäß § 148y Abs. 2 Z 2 gewährt, so ist jener Betrag, den der Versicherungsträger für diese Maßnahme aufwendet, der während dieser Zeit auf Grund dieses Versicherungsfalles gebührenden Betriebsrente anzurechnen.
+
+## § 149k
+<!-- {"label":"§ 149k","id":"NOR40006237","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Vorläufige Betriebsrente, Gesamtvergütung**
+§ 149k. (1) Kann die Betriebsrente während der ersten zwei Jahre nach dem Eintritt des Versicherungsfalles wegen der noch nicht absehbaren Entwicklung der Folgen des Arbeitsunfalles oder der Berufskrankheit ihrer Höhe nach noch nicht als Dauerrente festgestellt werden, so hat der Versicherungsträger die Betriebsrente als vorläufige Rente zu gewähren. Spätestens mit Ablauf des zweijährigen Zeitraumes ist die Betriebsrente als Dauerrente festzustellen; diese Feststellung setzt eine Änderung der Verhältnisse (§ 148h Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden.
+(2) Ist zu erwarten, daß nur eine vorläufige Betriebsrente zu gewähren ist, so kann der Versicherungsträger den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 149d die entsprechende Betriebsrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
+
+## § 149l
+<!-- {"label":"§ 149l","id":"NOR40006238","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Entschädigung aus mehreren Versicherungsfällen**
+§ 149l. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und beträgt die durch diese neuerliche Schädigung allein verursachte Minderung der Erwerbsfähigkeit mindestens 10%, so ist die Entschädigung aus diesen mehreren Versicherungsfällen nach Maßgabe der Abs. 2 bis 3 festzustellen, sofern die Gesamtminderung der Erwerbsfähigkeit 20% (bei Mitberücksichtigung einer Berufskrankheit im Sinne des § 148e Abs. 2 50%) erreicht. Bei der Feststellung der Gesamtminderung der Erwerbsfähigkeit sind, sofern im Zusammenhang mit dem neuerlichen Arbeitsunfall oder der neuerlichen Berufskrankheit dadurch eine zusätzliche Beeinträchtigung bewirkt wird, auch zu berücksichtigen:
+- a) ein Arbeitsunfall oder eine Berufskrankheit nach den §§ 175 bis 177 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955;
+- b) ein Dienstunfall oder eine Berufskrankheit nach den §§ 90 bis 92 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967;
+- c) eine anerkannte Schädigung nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, bzw. dem Opferfürsorgegesetz, BGBl. Nr. 183/1947;
+- d) eine anerkannte Schädigung nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972,
+- e) ein Unfall bzw. eine Krankheit nach § 76 Abs. 2 bis 4 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969;
+- f) Schäden, für die nach Maßgabe des Impfschadengesetzes, BGBl. Nr. 371/1993, Entschädigung zu leisten ist;
+- g) Schädigungen, die von einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung anerkannt sind.
+(2) Spätestens vom Beginn des dritten Jahres nach dem Eintritt des neuerlichen Versicherungsfalles nach diesem Bundesgesetz an ist die Rente nach dem Grad der durch alle Versicherungsfälle nach diesem Bundesgesetz verursachten Minderung der Erwerbsfähigkeit festzustellen. Bei einer verspäteten Feststellung der Gesamtrente sind die bis zur Wirksamkeit der Gesamtrentenbildung ausbezahlten Betriebsrenten als zurecht erbracht anzusehen. Die Gesamtrentenfeststellung setzt eine Änderung der Verhältnisse (§ 148h Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden. Eine abgefundene Betriebsrente ist bei Bildung der Gesamtrente so zu berücksichtigen, daß die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
+(3) Eine Gesamtrente gemäß Abs. 2 ist auch zu bilden, wenn neben einer Versehrtenrente für einen vor dem 1. Jänner 1999 eingetretenen Versicherungsfall, für den gemäß § 28 ASVG die Sozialversicherungsanstalt der Bauern leistungszuständig ist, ein Anspruch auf eine Betriebsrente besteht. Liegt die Leistungshöhe der in die Gesamtrente einzubeziehenden Versehrtenrente über der Leistungshöhe der nach den Regeln des Abs. 2 ermittelten Gesamtrente, gebührt die Gesamtrente in der Höhe der Versehrtenrente.
+
+## § 149m
+<!-- {"label":"§ 149m","id":"NOR40006239","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Integritätsabgeltung**
+§ 149m. (1) Wurde der Arbeitsunfall oder die Berufskrankheit durch die grob fahrlässige Außerachtlassung von Arbeitnehmerschutzvorschriften verursacht und hat der Versicherte dadurch eine erhebliche und dauernde Beeinträchtigung der körperlichen oder geistigen Integrität erlitten, so gebührt, wenn wegen der Folgen dieses Arbeitsunfalles oder dieser Berufskrankheit auch ein Anspruch auf Betriebsrente (§ 149d Abs. 1) besteht, eine angemessene Integritätsabgeltung.
+(2) Die Integritätsabgeltung wird als einmalige Leistung gewährt; sie darf das 24fache der monatlichen bei Eintritt des Versicherungsfalles geltenden Höchstbeitragsgrundlage nach § 23 Abs. 9 lit. a nicht überschreiten. Wird die Integritätsabgeltung nicht im Kalenderjahr des Anfalls der Betriebsrente zuerkannt, so ist der nach § 148f bei Eintritt des Versicherungsfalles jeweils geltende Betrag mit dem sich nach Abs. 3 ergebenden Faktor zu vervielfachen. Die Integritätsabgeltung ist entsprechend der Schwere des Integritätsschadens abzustufen.
+(3) Der nach Abs. 2 anzuwendende Faktor ergibt sich aus der Teilung der Bemessungsgrundlage gemäß § 148f des Jahres, in dem die Integritätsabgeltung zuerkannt wurde, durch die Bemessungsgrundlage gemäß § 148f des Jahres, in dem der Versicherungsfall eingetreten ist.
+(4) Die näheren Bestimmungen zur Durchführung der Abs. 1 und 2, insbesondere über das Ausmaß der Leistung, sind in vom Vorstand im Einvernehmen mit der Kontrollversammlung des Versicherungsträgers zu erlassenden Richtlinien zu regeln, die der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales bedürfen. Die Richtlinien haben auf das wirtschaftliche Bedürfnis der Versicherten sowie auf den Grad der Beeinträchtigung von Körperfunktionen, den Grad der Verunstaltung des äußerlichen Erscheinungsbildes des Versicherten sowie den Grad einer unfall- oder berufskrankheitsbedingten seelischen Störung Bedacht zu nehmen. Die Richtlinien sind in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
+
+## § 149n
+<!-- {"label":"§ 149n","id":"NOR40006240","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**4. Unterabschnitt**
+**Leistungen im Falle des Todes des Versicherten**
+**Hilfe wegen durch den Todesfall entstandener besonderer finanzieller Belastungen**
+§ 149n. (1) Wurde durch einen Arbeitsunfall oder eine Berufskrankheit der Tod des Versehrten verursacht, gebührt ein Teilersatz der Bestattungskosten aus der Unfallversicherung.
+(2) Der Teilersatz gebührt im Ausmaß des fünfzehnten Teiles der Bemessungsgrundlage. Der Teilersatz wird an den bezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die in Abs. 3 genannten Personen in der dort angeführten Reihenfolge unter den dort bezeichneten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, verbleibt der Überschuß dem Versicherungsträger.
+(3) Wurden die Bestattungskosten auf Grund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtungen von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern, den Stiefkindern, den Eltern, den Geschwistern bestritten, so gebührt der Teilersatz der Bestattungskosten zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
+(4) In den Fällen des Abs. 1 kann der Versicherungsträger unter Bedachtnahme auf die Familienverhältnisse des Verstorbenen und die wirtschaftliche Lage der Hinterbliebenen weiters einen Zuschuß zu den Kosten der Überführung des Leichnams an den Ort des Wohnsitzes des Verstorbenen gewähren oder die Überführungskosten in voller Höhe übernehmen.
+
+## § 149o
+<!-- {"label":"§ 149o","id":"NOR40006241","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Witwen(Witwer)rente**
+§ 149o. (1) Wurde der Tod des (der) Versicherten durch einen Arbeitsunfall oder eine Berufskrankheit verursacht, so gebührt der Witwe (dem Witwer) bis zu ihrem (seinem) Tod oder ihrer (seiner) Wiederverheiratung eine Witwen(Witwer)rente von jährlich 20% der Bemessungsgrundlage.
+(2) Die Rente nach Abs. 1 gebührt auch
+- 1. der Frau,
+- 2. dem Mann,
+deren (dessen) Ehe mit dem (der) Versicherten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr (ihm) der (die) Versicherte zur Zeit seines (ihres) Todes Unterhalt (einen Unterhaltsbeitrag) zu leisten hatte bzw. Unterhalt geleistet hat, und zwar
+  - a) auf Grund eines gerichtlichen Urteiles,
+  - b) auf Grund eines gerichtlichen Vergleiches,
+  - c) auf Grund einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung,
+  - d) regelmäßig zur Deckung des Unterhaltsbedarfs ab einem Zeitpunkt nach der Rechtskraft der Scheidung bis zu seinem (ihrem) Tod, mindestens während der Dauer des letzten Jahres vor seinem (ihrem) Tod, wenn die Ehe mindestens zehn Jahre gedauert hat,
+sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat. Die Witwen(Witwer)rente nach lit. a bis c wird mit dem Betrag gewährt, der dem gegen den Versicherten (die Versicherte) zur Zeit seines (ihres) Todes bestehenden Anspruch auf Unterhalt (Unterhaltsbeitrag) entspricht; die Witwen(Witwer)rente nach lit. d wird mit dem Betrag gewährt, der dem vom Versicherten bzw. von der Versicherten in dem dort genannten Zeitraum, längstens jedoch während der letzten drei Jahre vor seinem (ihrem) Tod geleisteten durchschnittlichen monatlichen Unterhalt entspricht; die Witwen(Witwer)rente darf 20% der Bemessungsgrundlage des (der) Versicherten nicht übersteigen. In den Fällen der lit. a bis c bleibt eine vertraglich oder durch gerichtlichen Vergleich übernommene Erhöhung des Unterhaltes (Unterhaltsbeitrages) außer Betracht, wenn seit dem Abschluß des Vertrages (Vergleiches) bis zum Tod nicht mindestens ein Jahr vergangen ist, in den Fällen der lit. d bleibt eine Erhöhung des Unterhaltes außer Betracht, wenn seit dem Zeitpunkt der Erhöhung bis zum Tod nicht mindestens ein Jahr vergangen ist.
+(3) Abs. 2 vorletzter und letzter Satz sind nicht anzuwenden, wenn
+- a) das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 Ehegesetz enthält,
+- b) die Ehe mindestens fünfzehn Jahre gedauert hat,
+- c) die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat und
+- d) der Arbeitsunfall (die Berufskrankheit), durch den (die) der Tod des (der) Versicherten verursacht wurde, im Zeitpunkt der Rechtskraft des Scheidungsurteiles bereits eingetreten war.
+Die unter lit. c genannte Voraussetzung entfällt, wenn
+  - aa) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
+  - bb) nach dem Tod des Mannes (der Frau) eine Waisenrente für ein Kind im Sinne des § 119 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 119 Abs. 1 letzter Satz) mit dem anderen Elternteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
+
+## § 149p
+<!-- {"label":"§ 149p","id":"NOR40006242","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Abfertigung und Wiederaufleben der Witwen(Witwer)rente**
+§ 149p. (1) Der Bezieherin (dem Bezieher) einer Witwen(Witwer)rente (§ 149o), die (der) sich wiederverehelicht hat, gebührt eine Abfertigung in der Höhe des 35fachen Monatsbetrages einer nach § 149o Abs. 1 zu bemessenden Witwen(Witwer)rente, in den Fällen des § 149o Abs. 2 in der Höhe des 35fachen Monatsbetrages der nach § 149o Abs. 2 gebührenden Witwen(Witwer)rente.
+(2) Wird die neue Ehe durch den Tod des Ehegatten, durch Scheidung oder durch Aufhebung aufgelöst oder wird die neue Ehe für nichtig erklärt, so lebt der Anspruch auf die Witwen(Witwer)rente (Abs. 1) auf Antrag wieder auf, wenn
+- a) die Ehe nicht aus dem alleinigen oder überwiegenden Verschulden der im Abs. 1 bezeichneten Person aufgelöst worden ist oder
+- b) bei Nichtigerklärung der Ehe diese Person als schuldlos anzusehen ist.
+(3) Der Anspruch lebt in der unter Bedachtnahme auf § 108g ASVG sich ergebenden Höhe mit dem der Antragstellung folgenden Monatsersten, frühestens jedoch mit dem Monatsersten wieder auf, der dem Ablauf von zweieinhalb Jahren nach dem seinerzeitigen Erlöschen des Anspruches folgt.
+(4) Auf die wiederaufgelebte Witwen(Witwer)rente sind laufende Unterhaltsleistungen und die im § 2 des Einkommensteuergesetzes 1988 angeführten Einkünfte anzurechnen, die der Witwe (dem Witwer) auf Grund aufgelöster oder für nichtig erklärter, vor dem Wiederaufleben der Witwen(Witwer)rente geschlossener Ehen gebühren oder darüber hinaus zufließen, soweit sie eine wiederaufgelebte Witwen(Witwer)pension aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz übersteigen. Eine Anrechnung laufender Unterhaltsleistungen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden. Erhält die Witwe (der Witwer) statt laufender Unterhaltsleistungen eine Kapitalabfindung, so ist auf die Rente ein Vierzehntel des Betrages anzurechnen, der sich bei der Annahme eines jährlichen Ertrages von 4% des Abfindungskapitals ergeben würde. Geht das Abfindungskapital ohne vorsätzliches Verschulden der Witwe (des Witwers) unter, so entfällt die Anrechnung.
+(5) Werden laufende Unterhaltsleistungen bzw. Einkünfte im Sinne des Abs. 4 bereits im Zeitpunkt des Wiederauflebens der Witwen(Witwer)rente bezogen, wird die Anrechnung ab diesem Zeitpunkt wirksam; in allen anderen Fällen mit dem Beginn des Kalendermonates, der auf den Eintritt des Anrechnungsgrundes folgt.
+
+## § 149q
+<!-- {"label":"§ 149q","id":"NOR40006504","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Eheschließung nach dem Eintritt des Versicherungsfalles**
+§ 149q. Die Witwe (der Witwer) hat keinen Anspruch auf Rente, wenn die Ehe erst nach dem Eintritt des Versicherungsfalles geschlossen worden und der Tod innerhalb des ersten Jahres der Ehe eingetreten ist, es sei denn,
+- 1. daß in dieser Ehe ein Kind geboren oder durch die Ehe legitimiert wurde oder
+- 2. daß die Witwe sich im Zeitpunkt des Todes des Versicherten erwiesenermaßen im Zustand der Schwangerschaft befunden hat.
+
+## § 149r
+<!-- {"label":"§ 149r","id":"NOR40006243","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Waisenrente**
+§ 149r. (1) Den Kindern im Sinne des § 119 Abs. 1 Z 1 bis 4 und Abs. 2 des Versicherten, dessen Tod durch einen Arbeitsunfall oder eine Berufskrankheit verursacht wurde, gebührt eine Waisenrente. Nach Vollendung des 18. Lebensjahres wird die Waisenrente nur auf besonderen Antrag gewährt.
+(2) Die Waisenrente beträgt für jedes einfach verwaiste Kind jährlich 20%, für jedes doppelt verwaiste Kind jährlich 30% der Bemessungsgrundlage.
+
+## § 149s
+<!-- {"label":"§ 149s","id":"NOR40006244","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Höchstausmaß der Hinterbliebenenrenten**
+§ 149s. Alle Hinterbliebenenrenten dürfen zusammen 80% der Bemessungsgrundlage nicht übersteigen und sind innerhalb dieses Höchstausmaßes verhältnismäßig zu kürzen.
+
+## § 150
+<!-- {"label":"§ 150","id":"NOR40006245","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**ABSCHNITT V**
+**Rehabilitation und Maßnahmen der Gesundheitsvorsorge**
+**Aufgaben der Rehabilitation**
+§ 150. (1) Der Versicherungsträger trifft Vorsorge für die Rehabilitation von Versicherten und Beziehern einer Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, die an einer körperlichen, geistigen oder psychischen Behinderung leiden.
+(2) Versicherte gelten als behindert im Sinne des Abs. 1, wenn sie in Folge eines Leidens oder Gebrechens ohne Gewährung von Maßnahmen der Rehabilitation die besonderen Voraussetzungen für eine Pension aus dem Versicherungsfall der Erwerbsunfähigkeit wahrscheinlich erfüllen oder in absehbarer Zeit erfüllen werden; vorwiegend altersbedingte Leiden und Gebrechen gelten nicht als Leiden und Gebrechen im Sinne dieses Absatzes.
+(3) Die Rehabilitation umfaßt medizinische und berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, Behinderte bis zu einem solchen Grad ihrer Leistungsfähigkeit herzustellen oder wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können.
+(4) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 100 und 161) zählt nicht zu den Aufgaben der Rehabilitation.
+
+## § 150a
+<!-- {"label":"§ 150a","id":"NOR40006247","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Maßnahmen der Rehabilitation**
+§ 150a. (1) Zur Erreichung des im § 150 Abs. 3 angestrebten Zieles dienen die Maßnahmen gemäß den §§ 152 bis 154. Der Versicherungsträger gewährt diese Maßnahmen nach pflichtgemäßem Ermessen unter Berücksichtigung der Neigung, Eignung und der bisherigen Tätigkeit des Behinderten, bei den im § 150 Abs. 1 bezeichneten Pensionsbeziehern auch unter Berücksichtigung des Alters, des Zustandes des Leidens oder Gebrechens sowie der Dauer des Pensionsbezuges, sofern und solange die Erreichung dieses Zieles zu erwarten ist.
+(2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen kann der Versicherungsträger auch Angehörigen (§ 151) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 129), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 152 Abs. 1 Z. 1 und § 154 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
+
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40006248","since":"1986-01-01","amended_by":"BGBl. Nr. 113/1986"} -->
 
@@ -1529,6 +2173,16 @@ gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
 gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
 gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
 gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
+
+## § 153
+<!-- {"label":"§ 153","id":"NOR40006250","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Berufliche Maßnahmen**
+§ 153. (1) Durch die beruflichen Maßnahmen der Rehabilitation soll der Behinderte in die Lage versetzt werden, seinen früheren oder, wenn dies nicht möglich ist, einen neuen Beruf auszuüben.
+(2) Die beruflichen Maßnahmen der Rehabilitation umfassen insbesondere:
+- 1. die berufliche Ausbildung zur Wiedergewinnung oder Erhöhung der Erwerbsfähigkeit und, insoweit der Behinderte in der Ausübung seines Berufes oder eines Berufes, der ihm zugemutet werden kann, wesentlich beeinträchtigt ist, die Ausbildung für einen neuen Beruf. Die berufliche Ausbildung wird so lange gewährt, als durch sie die Erreichung des angestrebten Zieles (§ 150 Abs. 3) zu erwarten ist;
+- 2. die Gewährung von Darlehen und/oder sonstigen Hilfsmaßnahmen zur Ermöglichung der Fortsetzung der Erwerbstätigkeit;
+- 3. die Hilfe zur Erlangung einer Arbeitsstelle oder einer anderen Erwerbsmöglichkeit.
 
 ## § 155
 <!-- {"label":"§ 155","id":"NOR40006252","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -1677,6 +2331,33 @@ für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt od
 
 **Wirkung der Rückzahlung des Überweisungsbetrages**
 § 169. Die in dem zurückgezahlten Überweisungsbetrag gemäß § 167 dieses Bundesgesetzes, gemäß § 311 des Allgemeinen Sozialversicherungsgesetzes bzw. gemäß § 175 des Gewerblichen Sozialversicherungsgesetzes berücksichtigten vollen Monate gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, sofern diese Monate in dem Überweisungsbetrag als Versicherungsmonate im Sinne dieses Bundesgesetzes berücksichtigt worden waren.
+
+## § 169a
+<!-- {"label":"§ 169a","id":"NOR40006267","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**DRITTER TEIL**
+**Beziehungen der Versicherungsträger zueinander und zu den Trägern der Sozialhilfe; Ersatzleistungen; Schadenersatz und Haftung; Verfahren**
+**ABSCHNITT I**
+**Beziehungen der Versicherungsträger zueinander**
+**1. Unterabschnitt**
+**Ersatzansprüche im Verhältnis zu Trägern der gesetzlichen Unfallversicherung**
+**Ersatzanspruch des Trägers der Krankenversicherung**
+§ 169a. (1) Der Versicherungsträger als Träger der Krankenversicherung hat gegenüber dem Träger der gesetzlichen Unfallversicherung Anspruch auf den Ersatz des Aufwandes für Leistungen, die aus dem Versicherungsfall der Krankheit ab dem ersten Tag der fünften Woche nach dem Eintritt des Versicherungsfalles von ihm erbracht worden sind, wenn es sich hiebei gleichzeitig um einen Arbeitsunfall oder eine Berufskrankheit im Sinne der Bestimmungen der §§ 175 bis 177 ASVG handelt. Die Träger der Unfallversicherung haben dem Versicherungsträger den jeweiligen Aufwand für die erbrachten Leistungen nach Maßgabe der Bestimmungen des § 169c zu ersetzen.
+(2) Der Versicherungsträger als Träger der Unfallversicherung hat dem Träger der gesetzlichen Krankenversicherung den Aufwand für Leistungen, die aus dem Versicherungsfall der Krankheit ab dem ersten Tag der fünften Woche nach dem Eintritt des Arbeitsunfalles bzw. nach dem Beginn der Berufskrankheit von ihm erbracht worden sind, zu ersetzen, wenn es sich hiebei gleichzeitig um einen Arbeitsunfall oder eine Berufskrankheit im Sinne der Bestimmungen der §§ 148c bis 148e handelt. Der Versicherungsträger hat dem Krankenversicherungsträger den Aufwand für die erbrachten Leistungen nach Maßgabe der Bestimmungen des § 169c zu ersetzen.
+
+## § 169b
+<!-- {"label":"§ 169b","id":"NOR40006268","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Ersatzanspruch des Trägers der Unfallversicherung**
+§ 169b. (1) Der Versicherungsträger als Träger der Krankenversicherung hat den Trägern der gesetzlichen Unfallversicherung die Aufwendungen, die diese in den ersten vier Wochen nach dem Eintritt des Versicherungsfalles im Zusammenhang mit einem Arbeitsunfall oder einer Berufskrankheit im Sinne der Bestimmungen der §§ 175 bis 177 ASVG für Leistungen der Krankenbehandlung des Versicherten erbracht haben, nach Maßgabe der Bestimmungen des § 169c zu ersetzen.
+(2) Der Versicherungsträger als Träger der Unfallversicherung hat gegenüber dem Träger der gesetzlichen Krankenversicherung Anspruch auf den Ersatz des Aufwandes für Leistungen, die aus dem Versicherungsfall der Krankheit erbracht worden sind, wenn es sich hiebei gleichzeitig um einen Arbeitsunfall oder eine Berufskrankheit im Sinne der Bestimmungen der §§ 148c bis 148e handelt. Der Aufwand für die erbrachten Leistungen ist nach Maßgabe der Bestimmungen des § 169c zu ersetzen.
+(3) Hat der Versicherungsträger Aufwendungen für die Heilbehandlung oder für wiederkehrende Geldleistungen aus der Unfallversicherung gemacht, und stellt sich nachträglich heraus, daß die Krankheit nicht Folge eines Arbeitsunfalles ist, so hat der Krankenversicherungsträger die Aufwendungen zu ersetzen, soweit sie nicht über die Aufwendungen für die entsprechenden Leistungen der Krankenversicherung hinausgehen.
+
+## § 169c
+<!-- {"label":"§ 169c","id":"NOR40006269","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+
+**Ausmaß des Ersatzanspruches**
+§ 169c. Die Versicherungsträger haben die gemäß §§ 169a und 169b zu ersetzenden Aufwendungen gegenseitig in Form eines jährlichen Pauschalbetrages abzugelten. Die jeweiligen Pauschalbeträge sind ausgehend von den im zweitvorangegangenen Kalenderjahr entstandenen Aufwendungen zu bemessen.
 
 ## § 169d
 <!-- {"label":"§ 169d","id":"NOR40006270","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
