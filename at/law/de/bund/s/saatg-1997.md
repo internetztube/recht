@@ -467,7 +467,7 @@ zu stellen.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung das Verbringen von Saatgutmischungen, die für Verwendungszwecke außerhalb der Landwirtschaft bestimmt sind, aus Vertrags- und Mitgliedstaaten, in denen die Herstellung oder das Inverkehrbringen dieser Saatgutmischungen untersagt ist, zu verbieten.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40009163","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 28","id":"NOR40023156","since":"2001-08-11","amended_by":"BGBl. I Nr. 109/2001"} -->
 
 **6. Abschnitt**
 **Versuchssaatgut**
@@ -1158,10 +1158,9 @@ Anforderungen an die Beschaffenheit von Saatgut nach diesem Bundesgesetz, sofern
 betraut.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12140900","since":"1997-07-01"} -->
+<!-- {"label":"§ 80","id":"NOR40023154","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 Inkrafttreten
-§ 80. (1) Dieses Bundesgesetz tritt mit 1. Juli 1997 in Kraft.
-§ 39 Abs. 4 tritt mit Erlassung einer Verordnung, spätestens aber
-mit 1. Juli 1998 in Kraft. Die bisherigen Anerkennungsbehörden bleiben bis zu diesem Zeitpunkt Saatgutanerkennungsbehörde für das im Inland erzeugte Saatgut.
+§ 80. (1) Dieses Bundesgesetz tritt mit 1. Juli 1997 in Kraft. § 39 Abs. 4 tritt mit Erlassung einer Verordnung, spätestens aber mit 1. Juli 1998 in Kraft. Die bisherigen Anerkennungsbehörden bleiben bis zu diesem Zeitpunkt Saatgutanerkennungsbehörde für das im Inland erzeugte Saatgut.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können ab dem auf seine Kundmachung folgenden Tag erlassen werden. Diese Verordnungen dürfen frühestens mit 1. Juli 1997 in Wirksamkeit gesetzt werden.
+(3) § 71 Abs. 1 Z 1 und Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 treten mit 1. Jänner 2002 in Kraft.

@@ -256,9 +256,10 @@ zu nominieren sind.
 betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12143643","since":"1999-07-24","amended_by":"BGBl. I Nr. 138/1999"} -->
+<!-- {"label":"§ 21","id":"NOR40022796","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Umweltkontrollgesetz, BGBl. Nr. 127/1985, außer Kraft.
 (3) § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1999 tritt mit 1. Juli 1999 in Kraft.
+(4) § 11 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 tritt mit 1. Jänner 2002 in Kraft.
