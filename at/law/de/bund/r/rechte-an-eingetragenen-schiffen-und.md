@@ -27,11 +27,26 @@ language_status: "official"
 (2) Vor der Eintragung sind die Beteiligten an die Einigung nur gebunden, wenn die Erklärungen gerichtlich oder notarisch beurkundet oder vor dem Registergericht abgegeben oder bei diesem eingereicht sind oder wenn der Eigentümer dem Erwerber eine den Vorschriften der Schiffsregisterordnung entsprechende Eintragungsbewilligung ausgehändigt hat.
 (3) Die Erklärung des Eigentümers wird nicht dadurch unwirksam, daß er in der Verfügung beschränkt wird, nachdem die Erklärung für ihn bindend geworden und der Antrag auf Eintragung beim Registergericht gestellt worden ist.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12144939","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 4**
+(1) Sind der Veräußerer und der Erwerber darüber einig, daß sich die Veräußerung auf das Zubehör des Schiffs erstrecken soll, so erlangt der Erwerber mit dem Eigentum an dem Schiff auch das Eigentum an den zur Zeit des Erwerbs vorhandenen Zubehörstücken, soweit sie dem Veräußerer gehören.
+(2) Erlangt der Erwerber durch die Veräußerung den Besitz von Zubehörstücken, die dem Veräußerer nicht gehören oder mit Rechten Dritter belastet sind, so sind die Vorschriften der §§ 932 bis 936 des Bürgerlichen Gesetzbuchs anzuwenden; für den guten Glauben des Erwerbers ist der Zeitpunkt maßgebend, in dem der Erwerber den Besitz erlangt.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12144940","since":"1941-01-01"} -->
 
 **§ 5**
 Wer als Eigentümer eines Schiffs im Schiffsregister eingetragen ist, ohne daß er das Eigentum erlangt hat, erwirbt das Eigentum, wenn die Eintragung zehn Jahre bestanden und er während dieser Zeit das Schiff im Eigenbesitz gehabt hat. Die zehnjährige Frist wird in derselben Weise berechnet wie die Frist für die Ersitzung einer beweglichen Sache. Der Lauf der Frist ist gehemmt, solange ein Widerspruch gegen die Richtigkeit der Eintragung im Schiffsregister eingetragen ist.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12144941","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 6**
+(1) Der Eigentümer eines Schiffs kann im Wege des Aufgebotsverfahrens mit seinem Recht ausgeschlossen werden, wenn das Schiff seit zehn Jahren im Eigenbesitz eines andern ist. Die Besitzzeit wird in gleicher Weise berechnet wie die Frist für die Ersitzung einer beweglichen Sache. Ist der Eigentümer im Schiffsregister eingetragen, so ist das Aufgebotsverfahren nur zulässig, wenn er gestorben oder verschollen ist und eine Eintragung in das Schiffsregister, die der Zustimmung des Eigentümers bedurfte, seit zehn Jahren nicht erfolgt ist.
+(2) Wer den die Ausschließung aussprechenden Beschluß erwirkt hat, erlangt das Eigentum dadurch, daß er sich als Eigentümer in das Schiffsregister eintragen läßt.
+(3) Ist vor der Erlassung des die Ausschließung aussprechenden Beschlusses ein Dritter als Eigentümer oder wegen des Eigentums eines Dritten ein Widerspruch gegen die Richtigkeit des Schiffsregisters eingetragen worden, so wirkt das Urteil nicht gegen den Dritten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12144942","since":"1941-01-01"} -->
@@ -55,6 +70,15 @@ Ein Schiff kann zur Sicherung einer Forderung in der Weise belastet werden, daß
 (1) Ein Nießbrauch kann an einem Schiff nur bestellt werden, wenn damit eine Verpflichtung zur Bestellung des Nießbrauchs am ganzen Vermögen des Eigentümers oder an einer Erbschaft oder an einem Bruchteil des Vermögens oder der Erbschaft erfüllt werden soll.
 (2) Für die Bestellung des Nießbrauchs gilt § 3 sinngemäß.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12144945","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 10**
+(1) Zur Sicherung des Anspruchs auf Einräumung oder Aufhebung eines Rechts an einem Schiff oder an einer Schiffshypothek oder auf Änderung des Inhalts oder des Rangs eines solchen Rechts kann eine Vormerkung in das Schiffsregister eingetragen werden. Die Eintragung einer Vormerkung ist auch zur Sicherung eines künftigen oder eines bedingten Anspruchs zulässig.
+(2) Eine Verfügung, die nach der Eintragung der Vormerkung über das Schiff oder das Recht getroffen wird, ist insoweit unwirksam, als sie den Anspruch vereiteln oder beeinträchtigen würde. Dies gilt auch, wenn die Verfügung im Wege der Exekution zur Befriedigung oder zur Sicherstellung oder durch den Konkursverwalter erfolgt.
+(3) Der Rang des Rechts, auf dessen Einräumung der Anspruch gerichtet ist, bestimmt sich nach der Eintragung der Vormerkung.
+(4) Soweit der Anspruch durch die Vormerkung gesichert ist, kann sich der Erbe des Verpflichteten nicht auf die Beschränkung seiner Haftung berufen.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12144946","since":"1941-01-01"} -->
 
@@ -67,6 +91,12 @@ Ein Schiff kann zur Sicherung einer Forderung in der Weise belastet werden, daß
 
 **§ 12**
 Steht dem, dessen Schiff oder dessen Recht von der Vormerkung betroffen wird, eine Einrede zu, durch welche die Geltendmachung des durch die Vormerkung gesicherten Anspruchs dauernd ausgeschlossen wird, so kann er von dem Gläubiger die Beseitigung der Vormerkung verlangen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12144948","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 13**
+Ist der Gläubiger, dessen Anspruch durch die Vormerkung gesichert ist, unbekannt, so kann er im Wege des Aufgebotsverfahrens mit seinem Recht ausgeschlossen werden, wenn die im § 66 für die Ausschließung eines Schiffshypothekengläubigers bestimmten Voraussetzungen vorliegen. Die Wirkung der Vormerkung erlischt, sobald der die Ausschließung aussprechende Beschluß erlassen ist.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12144949","since":"1941-01-01"} -->
@@ -191,6 +221,21 @@ Kraft der Schiffshypothek haftet das Schiff auch für die gesetzlichen Zinsen de
 (1) Ist die Forderung unverzinslich oder ist der Zinssatz niedriger als fünf vom Hundert, so kann die Schiffshypothek ohne die Zustimmung der im Rang gleich- oder nachstehenden Berechtigten dahin erweitert werden, daß das Schiff für Zinsen bis zu fünf vom Hundert haftet.
 (2) Zu einer Änderung der Zahlungszeit und des Zahlungsortes ist die Zustimmung dieser Berechtigten gleichfalls nicht erforderlich.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR12144966","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 31**
+(1) Die Schiffshypothek erstreckt sich auf das Zubehör des Schiffs mit Ausnahme der Zubehörstücke, die nicht in das Eigentum des Schiffseigentümers gelangt sind.
+(2) Zubehörstücke werden von der Haftung frei, wenn ihre Zubehöreigenschaft in den Grenzen einer ordnungsmäßigen Wirtschaft aufgehoben wird oder die Stücke veräußert und von dem Schiff entfernt werden, bevor sie zugunsten der vollstreckbaren Forderung des Gläubigers verzeichnet und beschrieben worden sind.
+(3) Abs. 2 gilt für die Bestandteile sinngemäß mit der Maßgabe, daß an Stelle der Aufhebung der Zubehöreigenschaft die Trennung und Entfernung von dem Schiff tritt, sofern nicht die Entfernung nur zu einem vorübergehenden Zweck erfolgt.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12144967","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 32**
+(1) Hat der Eigentümer oder für seine Rechnung ein anderer für das Schiff eine Versicherung genommen, so erstreckt sich die Schiffshypothek auf die Versicherungsforderung.
+(2) Die für eine verpfändete Forderung geltenden Vorschriften des bürgerlichen Rechts sind sinngemäß anzuwenden; der Versicherer kann sich nicht darauf berufen, daß er eine aus dem Schiffsregister ersichtliche Schiffshypothek nicht gekannt habe. Der Versicherer kann jedoch die Entschädigungssumme mit Wirkung gegen den Gläubiger an den Versicherungsnehmer zahlen, wenn er oder der Versicherungsnehmer den Eintritt des Schadens dem Gläubiger angezeigt hat und seit dem Empfang der Anzeige eine Frist von zwei Wochen verstrichen ist. Die Anzeige darf unterbleiben, wenn sie untunlich ist; in diesem Fall wird die Frist von dem Zeitpunkt an gerechnet, in dem die Entschädigungssumme fällig ist. Der Gläubiger kann bis zum Ablauf der Frist dem Versicherer gegenüber der Zahlung widersprechen.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12144968","since":"1941-01-01"} -->
 
@@ -312,6 +357,14 @@ Bei der Verfolgung des Rechts aus der Schiffshypothek gilt zugunsten des Gläubi
 **§ 49**
 Solange die Forderung dem Eigentümer gegenüber nicht fällig geworden ist, kann dieser dem Gläubiger nicht das Recht einräumen, zum Zweck der Befriedigung die Übertragung des Eigentums an dem Schiff zu verlangen oder das Schiff auf andere Weise als im Wege der Zwangsvollstreckung zu veräußern.
 
+## § 50
+<!-- {"label":"§ 50","id":"NOR12144985","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 50**
+(1) Verlangt der Gläubiger Befriedigung aus dem Schiff, so ist jeder, der Gefahr läuft, durch die Zwangsvollstreckung ein Recht an dem Schiff oder an den Gegenständen zu verlieren, auf die sich die Schiffshypothek erstreckt, berechtigt, den Gläubiger zu befriedigen, und zwar auch durch Hinterlegung oder Aufrechnung. Das gleiche Recht steht dem Besitzer des Schiffs oder der im § 31 genannten Sachen zu, wenn er Gefahr läuft, durch die Zwangsvollstreckung den Besitz zu verlieren.
+(2) Soweit der Dritte den Gläubiger befriedigt, geht die Forderung auf ihn über. Der Übergang kann nicht zum Nachteil des Gläubigers geltend gemacht werden. Einwendungen des Schuldners aus einem zwischen ihm und dem Dritten bestehenden Rechtsverhältnis bleiben unberührt.
+(3) § 45 gilt sinngemäß.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12144986","since":"1941-01-01"} -->
 
@@ -420,6 +473,21 @@ Steht dem Eigentümer eine Einrede zu, durch welche die Geltendmachung der Schif
 (1) Ist eine Schiffshypothek im Schiffsregister mit Unrecht gelöscht, so erlischt sie, wenn der Anspruch des Gläubigers gegen den Eigentümer verjährt ist.
 (2) Das gleiche gilt, wenn eine kraft Gesetzes entstandene Schiffshypothek nicht in das Schiffsregister eingetragen worden ist.
 
+## § 66
+<!-- {"label":"§ 66","id":"NOR12145001","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 66**
+(1) Ist der Gläubiger unbekannt, so kann er im Wege des Aufgebotsverfahrens mit seinem Recht ausgeschlossen werden, wenn seit der letzten sich auf die Schiffshypothek beziehenden Eintragung in das Schiffsregister zehn Jahre verstrichen sind und das Recht des Gläubigers nicht innerhalb dieser Frist von dem Eigentümer in einer zur Unterbrechung der Verjährung geeigneten Weise anerkannt worden ist. Besteht für die Forderung eine nach dem Kalender bestimmte Zahlungszeit, so beginnt die Frist nicht vor dem Ablauf des Zahlungstags.
+(2) Mit der Erlassung des die Ausschließung aussprechenden Beschlusses erlischt die Schiffshypothek. § 57 Abs. 3 gilt auch in diesem Falle.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12145002","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 67**
+(1) Der unbekannte Gläubiger kann im Wege des Aufgebotsverfahrens mit seinem Recht auch dann ausgeschlossen werden, wenn der Eigentümer zur Befriedung des Gläubigers oder zur Kündigung berechtigt ist und den Betrag der Forderung für den Gläubiger unter Verzicht auf das Recht zur Rücknahme hinterlegt. Die Hinterlegung von Zinsen ist nur erforderlich, wenn der Zinssatz im Schiffsregister eingetragen ist; Zinsen für eine frühere Zeit als das dritte Jahr vor Erlassung des die Ausschließung aussprechenden Beschlusses sind nicht zu hinterlegen.
+(2) Mit der Erlassung des die Ausschließung aussprechenden Beschlusses gilt der Gläubiger als befriedigt, sofern nicht nach den Vorschriften des Allgemeinen Bürgerlichen Gesetzbuchs über die Hinterlegung die Befriedigung schon vorher eingetreten ist.
+(3) Das Recht des Gläubigers auf den hinterlegten Betrag erlischt mit dem Ablauf von dreißig Jahren nach der Erlassung des die Ausschließung aussprechenden Beschlusses, wenn nicht der Gläubiger sich vorher bei der Hinterlegungsstelle meldet; der Hinterleger ist zur Rücknahme berechtigt, auch wenn er auf das Recht zur Rücknahme verzichtet hat.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12145003","since":"1941-01-01"} -->
 
@@ -451,6 +519,15 @@ Steht dem Eigentümer eine Einrede zu, durch welche die Geltendmachung der Schif
 **§ 71**
 Verzichtet der Gläubiger einer Gesamtschiffshypothek nur an einem der Schiffe auf die Schiffshypothek, so steht dem Eigentümer dieses Schiffs die Befugnis nach § 57 Abs. 3 nicht zu. Gleiches gilt, wenn der Gläubiger nach § 66 mit seinem Recht an einem der Schiffe ausgeschlossen wird.
 
+## § 72
+<!-- {"label":"§ 72","id":"NOR12145007","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**Fünfter Abschnitt**
+**Schiffshypothek für Inhaber- und Orderpapiere, Höchstbetragsschiffshypothek**
+**§ 72**
+(1) Zur Bestellung einer Schiffshypothek für die Forderung aus einer Schuldverschreibung auf den Inhaber genügt die Erklärung des Eigentümers gegenüber dem Registergericht, daß er die Schiffshypothek bestelle, und die Eintragung in das Schiffsregister; § 3 Abs. 3 gilt sinngemäß.
+(2) Die Ausschließung des Gläubigers mit seinem Recht ist erst nach Verjährung der Forderung aus der Schuldverschreibung zulässig.
+
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12145008","since":"1941-01-01"} -->
 
@@ -463,6 +540,15 @@ Ist die Schiffshypothek für eine Forderung aus einer Schuldverschreibung auf de
 **§ 74**
 (1) Bei einer Schiffshypothek der im § 73 bezeichneten Art kann für den jeweiligen Gläubiger ein Vertreter mit der Befugnis bestellt werden, mit Wirkung für und gegen jeden späteren Gläubiger bestimmte Verfügungen über die Schiffshypothek zu treffen und den Gläubiger bei der Geltendmachung der Schiffshypothek zu vertreten. Die Bestellung des Vertreters bedarf der Eintragung in das Schiffsregister; wegen seiner Befugnisse kann auf die Eintragungsbewilligung Bezug genommen werden.
 (2) Ist der Eigentümer berechtigt, von dem Gläubiger eine Verfügung zu verlangen, zu welcher der Vertreter befugt ist, so kann er die Vornahme der Verfügung von dem Vertreter verlangen.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12145010","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 75**
+(1) Für Forderungen, die aus einem gegebenen Kredit, aus einer übernommenen Geschäftsführung oder aus dem Titel der Gewährleistung oder des Schadenersatzes entstehen können, kann eine Schiffshypothek in der Weise bestellt werden, daß nur der Höchstbeitrag, bis zu dem das Schiff haften soll, bestimmt, im übrigen die Feststellung der Forderung vorbehalten wird. Der Höchstbetrag muß in das Schiffsregister eingetragen werden.
+(2) Ist die Forderung verzinslich, so werden die Zinsen in den Höchstbetrag eingerechnet.
+(3) Die Forderung kann nach den für die Übertragung von Forderungen geltenden allgemeinen Vorschriften übertragen werden. Wird sie nach diesen Vorschriften übertragen, so ist der Übergang der Schiffshypothek ausgeschlossen.
+(4) Der Reichsminister der Justiz wird ermächtigt, ergänzende Vorschriften zu erlassen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12145011","since":"1941-01-01"} -->
@@ -502,6 +588,15 @@ Auf die Versicherungsforderung erstreckt sich die Schiffshypothek nur, wenn der 
 
 **§ 81**
 Die an dem Schiffsbauwerk bestellte Schiffshypothek bleibt nach der Fertigstellung des Schiffs mit ihrem bisherigen Rang an dem Schiff bestehen.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12145017","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**Siebenter Abschnitt**
+**Nießbrauch**
+**§ 82**
+(1) Auf den Nießbrauch an einem Schiff sind die für die Fruchtnießung an einem Gebäude geltenden Vorschriften sinngemäß anzuwenden.
+(2) Das Rangverhältnis zwischen einem Nießbrauch und den Schiffshypotheken bestimmt sich nach dem Zeitpunkt der Eintragung. Das unter Angabe eines früheren Tages eingetragene Recht hat den Vorrang; Rechte, die unter Angabe desselben Tages eingetragen sind, haben gleichen Rang. § 25 Abs. 2, §§ 26, 27, 65 gelten sinngemäß.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12145018","since":"1941-01-01"} -->
