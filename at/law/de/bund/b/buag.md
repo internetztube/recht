@@ -26,6 +26,16 @@ language_status: "official"
 (3) Die Bestimmungen dieses Bundesgesetzes gelten ferner für Arbeitnehmer (Lehrlinge) im Sinne des Abs. 1, die bei Arbeiten beschäftigt werden, die von öffentlich-rechtlichen Körperschaften sowie den von diesen verwalteten Anstalten, Stiftungen und Fonds in Betrieben, Unternehmungen oder in Eigenregie durchgeführt werden, soweit diese Arbeiten ihrer Art nach unter die Bestimmungen des § 2 fallen.
 (4) Die Bestimmungen dieses Bundesgesetzes gelten auch für Arbeitnehmer, die von einem Arbeitgeber, dessen Betriebssitz sich im Bundesgebiet befindet, ins Ausland entsendet werden.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40040256","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+
+§3. (1) Betriebe, in denen sowohl Tätigkeiten, die ihrer Art nach in den Tätigkeitsbereich der Betriebe nach §2 fallen, als auch Tätigkeiten verrichtet werden, die ihrer Art nach nicht in diese Tätigkeitsbereiche fallen, unterliegen als Mischbetriebe nach Maßgabe der Abs.2 bis 5 den Bestimmungen dieses Bundesgesetzes. Ausgenommen sind Betriebe, in denen die Tätigkeiten im Sinne des §2 ausschließlich für den eigenen Betrieb vorgenommen werden.
+(2) In Mischbetrieben, in denen entsprechend den unterschiedlichen Tätigkeiten nach Abs.1 eine organisatorische Trennung in Betriebsabteilungen besteht, unterliegen diejenigen Arbeitnehmer den Bestimmungen dieses Bundesgesetzes, die in Betriebsabteilungen beschäftigt werden, in denen Tätigkeiten verrichtet werden, die ihrer Art nach in die Tätigkeitsbereiche der Betriebe nach §2 fallen.
+(3) In Mischbetrieben, in denen keine organisatorische Trennung in Betriebsabteilungen besteht, unterliegen nur jene Arbeitnehmer den Bestimmungen dieses Bundesgesetzes, die überwiegend Tätigkeiten verrichten, die ihrer Art nach in den Tätigkeitsbereich der Betriebe nach §2 fallen.
+(4) Auf Arbeitnehmer eines Mischbetriebes, die für eine Beschäftigung in einer diesem Bundesgesetz unterliegenden Betriebsabteilung aufgenommen wurden, finden für die Dauer des Arbeitsverhältnisses die Bestimmungen dieses Bundesgesetzes auch dann Anwendung, wenn sie in einer diesem Bundesgesetz nicht unterliegenden Betriebsabteilung beschäftigt werden. Dies gilt sinngemäß auch für Arbeitnehmer in Mischbetrieben, in denen keine organisatorische Trennung in Betriebsabteilungen besteht.
+(5) Ist eine Einheitlichkeit der Urlaubs- und Abfertigungsregelungen aus Gründen der betrieblichen Verwaltungsarbeit erforderlich und führt sie zur Beseitigung von sich sonst ergebenden Härten für die Arbeitnehmer, können auf gemeinsamen Antrag der zuständigen gesetzlichen Interessenvertretung der Arbeitgeber und des Österreichischen Gewerkschaftsbundes, Gewerkschaft der Bau- und Holzarbeiter, sämtliche Arbeitnehmer im Sinne des §1 Abs.1, die in einem Mischbetrieb beschäftigt werden, durch Verordnung des Bundesministers für Arbeit und Soziales in den Geltungsbereich dieses Bundesgesetzes einbezogen werden. Die Einbeziehung ist auf gemeinsamen Antrag der genannten Interessenvertretungen oder von Amts wegen aufzuheben, wenn die Voraussetzungen für die Einbeziehungen weggefallen sind.
+(6) Unterliegt in einem Unternehmen die überwiegende Zahl der Arbeitnehmer dem Geltungsbereich für den Sachbereich der Abfertigungsregelung, so kann der Arbeitgeber an die Urlaubs- und Abfertigungskasse den Antrag auf Einbeziehung aller dem Geltungsbereich für den Sachbereich der Urlaubsregelung unterliegenden Arbeitnehmer der Unternehmens in den Sachbereich für die Abfertigungsregelung stellen. Die Urlaubs- und Abfertigungskasse hat bei Zutreffen der Voraussetzung die Einbeziehung mit dem Zeitpunkt der Antragstellung vorzunehmen. Lehnt die Urlaubs- und Abfertigungskasse den Antrag ab oder erledigt sie den Antrag nicht binnen sechs Wochen, so kann der Arbeitgeber binnen zwei Wochen bei der zuständigen Bezirksverwaltungsbehörde die bescheidmäßige Erledigung seines Antrages begehren. Auf dieses Verfahren finden die Bestimmungen des §25 Abs.3 und 5 sinngemäß Anwendung.
+
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40040261","since":"1976-12-27","amended_by":"BGBl. Nr. 393/1976"} -->
 
@@ -243,6 +253,14 @@ Urlaubs- und Abfertigungskarte
 (2) Gemäß Abs. 1 treten insbesondere außer Kraft:
 - 1. Das Bauarbeiter-Urlaubsgesetz 1957, BGBl. Nr. 128, in der Fassung der Bundesgesetze BGBl. Nr. 108/1958, 270/1961, 311/1964, 68/1966, 408/1968 und 317/1971.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+
+**Vollziehung**
+§ 41. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich der §§ 12 und 28 Abs. 1 der Bundesminister für Justiz,
+- 2. im übrigen der Bundesminister für Arbeit und Soziales.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40040314","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
