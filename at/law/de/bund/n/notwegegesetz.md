@@ -219,3 +219,9 @@ Die gerichtlich erlegte Entschädigung ist von der Entrichtung der Verwahrungsge
 §. 28.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 Mit dem Vollzuge desselben sind Meine Minister der Justiz, des Innern und der Finanzen beauftragt.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40046885","since":"2003-12-13","amended_by":"BGBl. I Nr. 112/2003"} -->
+
+§ 29. (1) Die Überschrift zu § 1, die §§ 9 bis 20 samt Überschrift, die §§ 21, 25, 26 und 28 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2003 treten mit 1. Jänner 2005 in Kraft.
+(2) Die §§ 9 bis 20, 25 und 26 sind in der im Abs. 1 genannten Fassung auf Verfahren anzuwenden, bei denen der verfahrenseinleitende Antrag nach dem 31. Dezember 2004 eingebracht worden ist. Zu diesem Zeitpunkt bereits anhängige Verfahren sind nach den bis dahin geltenden Bestimmungen zu Ende zu führen.
