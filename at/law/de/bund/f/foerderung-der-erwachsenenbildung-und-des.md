@@ -64,12 +64,12 @@ language_status: "official"
 - c) die eine kontinuierliche und pädagogisch-planmäßige Bildungsarbeit auf den Gebieten der Erwachsenenbildung oder des Volksbüchereiwesens leisten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12119340","since":"1973-04-14"} -->
+<!-- {"label":"§ 5","id":"NOR40043486","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Allgemeine Voraussetzungen für die Förderung**
-§ 5. (1) Voraussetzung für eine Förderung ist die Einbringung eines Begehrens beim Bundesministerium für Unterricht und Kunst unter Angabe des Zweckes, für den die Förderung beantragt wird.
-(2) Eine Förderung aus Bundesmitteln darf nur insoweit erfolgen, als das Vorhaben ohne Einsatz von Bundesmitteln nicht oder nicht zur Gänze in Angriff genommen oder durchgeführt werden kann. Eine Förderung darf ferner nur gewährt werden, wenn das Vorhaben - unter Berücksichtigung der begehrten Bundesmittel - finanziell gesichert ist.
-(3) Eine Förderung darf überdies nur unter der Voraussetzung erfolgen, daß der Förderungswerber Gewähr für die Erreichung des angestrebten Erfolges bietet, indem er - unbeschadet des § 6 - insbesondere fachlich geeignete Mitarbeiter einsetzt und Methoden anwendet, die der Erwachsenenbildung angemessen sind. Der Besuch von Veranstaltungen muß jedermann offenstehen; er darf nur im Hinblick auf erforderliche Vorkenntnisse beschränkt werden. Die Teilnahme an den Veranstaltungen muß freiwillig sein.
+§ 5. (1) Voraussetzung für eine Förderung ist die Einbringung eines Begehrens beim Bundesminister für Bildung, Wissenschaft und Kultur unter Angabe des Zweckes, für den die Förderung beantragt wird.
+(2) Eine Förderung aus Bundesmitteln darf nur insoweit erfolgen, als das Vorhaben ohne Einsatz von Bundesmitteln nicht oder nicht zur Gänze in Angriff genommen oder durchgeführt werden kann. Eine Förderung darf ferner nur gewährt werden, wenn das Vorhaben – unter Berücksichtigung der begehrten Bundesmittel – finanziell gesichert ist.
+(3) Eine Förderung darf überdies nur unter der Voraussetzung erfolgen, daß der Förderungswerber Gewähr für die Erreichung des angestrebten Erfolges bietet, indem er – unbeschadet des § 6 – insbesondere fachlich geeignete Mitarbeiter einsetzt und Methoden anwendet, die der Erwachsenenbildung angemessen sind. Der Besuch von Veranstaltungen muß jedermann offenstehen; er darf nur im Hinblick auf erforderliche Vorkenntnisse beschränkt werden. Die Teilnahme an den Veranstaltungen muß freiwillig sein.
 (4) Vor Gewährung einer Förderung ist festzustellen, ob das betreffende Vorhaben von mehreren Stellen des Bundes oder einer anderen öffentlich-rechtlichen Körperschaft gefördert wurde oder gefördert werden soll. Eine Förderung durch andere Stellen des Bundes und andere öffentlich-rechtliche Körperschaften schließt eine Förderung nach diesem Bundesgesetz nicht aus.
 (5) Dieses Bundesgesetz räumt keinen Anspruch auf die Gewährung einer Förderung ein.
 
@@ -80,12 +80,11 @@ language_status: "official"
 § 6. Bei den Förderungsmaßnahmen hat der Bund die Unabhängigkeit der Förderungsempfänger hinsichtlich der Programm- und Lehrplangestaltung, der pädagogischen Methoden und der Auswahl der Mitarbeiter zu wahren. Förderungsbedingungen, die in diese Bereiche eingreifen, sind unzulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12119342","since":"1973-04-14"} -->
+<!-- {"label":"§ 7","id":"NOR40043487","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Gesamtösterreichische Einrichtungen,**
-**besondere Voraussetzungen für deren Förderung**
-§ 7. (1) Gesamtösterreichische Einrichtungen sind juristische Personen im Sinne des § 4, die in mindestens fünf Bundesländern Zweigstellen oder Mitgliedseinrichtungen haben. Der Bundesminister für Unterricht und Kunst hat die gesamtösterreichischen Einrichtungen im Bundesgesetzblatt kundzumachen.
-(2) Der Bundesminister für Unterricht und Kunst hat für jedes Jahr, spätestens acht Wochen nach Kundmachung des Bundesfinanzgesetzes, unter Zugrundelegung der Förderungsansuchen der gesamtösterreichischen Einrichtungen einen Jahresplan über den Einsatz der für diese Einrichtungen vorgesehenen Förderungsmittel zu erstellen.
+**Gesamtösterreichische Einrichtungen, besondere Voraussetzungen für deren Förderung**
+§ 7. (1) Gesamtösterreichische Einrichtungen sind juristische Personen im Sinne des § 4, die in mindestens fünf Bundesländern Zweigstellen oder Mitgliedseinrichtungen haben. Der Bundesminister für Bildung, Wissenschaft und Kultur hat die gesamtösterreichischen Einrichtungen im Bundesgesetzblatt kundzumachen.
+(2) Der Bundesminister für Bildung, Wissenschaft und Kultur hat für jedes Jahr, spätestens acht Wochen nach Kundmachung des Bundesfinanzgesetzes, unter Zugrundelegung der Förderungsansuchen der gesamtösterreichischen Einrichtungen einen Jahresplan über den Einsatz der für diese Einrichtungen vorgesehenen Förderungsmittel zu erstellen.
 (3) Im Jahresplan sind die den einzelnen gesamtösterreichischen Einrichtungen zu gewährenden Förderungsmittel festzulegen.
 (4) Vor der Erstellung des Jahresplanes ist mit den gesamtösterreichischen Einrichtungen ein Einvernehmen anzustreben.
 (5) Der Jahresplan ist den genannten Einrichtungen innerhalb von vier Wochen, gerechnet vom Zeitpunkt der Erstellung, bekanntzugeben.
@@ -109,41 +108,37 @@ language_status: "official"
 - c) die Förderung aus Bundesmitteln widmungswidrig verwendet wird oder den Erfolg des Vorhabens sichernde Bedingungen nicht eingehalten oder trotz Setzung einer angemessenen Nachfrist vorgesehene Berichte nicht erstattet oder Nachweise nicht beigebracht werden oder
 - d) bei einer Förderung durch Gewährung eines Gelddarlehens Umstände eintreten, die geeignet sind, das Vertrauen des Bundes in die Sicherheit des Gelddarlehens zu erschüttern und keine ausreichende Sicherstellung beigebracht wird.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR12119345","since":"1973-04-14"} -->
+## § 11
+<!-- {"label":"§ 11","id":"NOR40043488","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **ABSCHNITT II**
-**Förderungsstellen des Bundes für Erwachsenenbildung**
-§ 10. (1) Der Bundesminister für Unterricht und Kunst hat in jenen Ländern, in deren Bereich im Jahre 1972 ein vom Bund bestellter Volksbildungsreferent tätig war, eine Förderungsstelle des Bundes für Erwachsenenbildung einzurichten, der die Besorgung der privatwirtschaftlichen Aufgaben des Bundes auf dem Gebiet der Erwachsenenbildung im Bereich des betreffenden Landes obliegt. Die genannte Förderungsstelle ist eine dem Bundesministerium für Unterricht und Kunst nachgeordnete Dienststelle. Die Bestellung des Leiters dieser Stelle obliegt dem Bundesminister für Unterricht und Kunst. Dieser hat vor der Bestellung das Einvernehmen mit der Landesregierung anzustreben.
-(2) Im Rahmen ihres Aufgabenbereiches (Abs. 1) hat die Förderungsstelle des Bundes für Erwachsenenbildung insbesondere
-- a) die auf dem Gebiet der Erwachsenenbildung tätigen Einrichtungen und Personen zu informieren und zu beraten;
-- b) Kontakte zwischen den auf dem Gebiet der Erwachsenenbildung tätigen Einrichtungen und Personen herzustellen;
-- c) Veranstaltungen auf dem Gebiet der Erwachsenenbildung anzuregen und zu fördern;
-- d) durch eine Büchereistelle den Volksbüchereien bei der Erstellung von theoretischen und praktischen Grundlagen für die bibliothekarische Arbeit und bei der Versorgung mit bibliothekarischen Hilfsmitteln zu helfen;
-- e) durch die Führung einer Wanderbücherei Orte ohne Volksbüchereien zu versorgen und Volksbüchereien bei ihrer Tätigkeit zu unterstützen.
-(3) Die Einrichtung einer Förderungsstelle des Bundes für Erwachsenenbildung hat zu entfallen, wenn die Besorgung ihrer Geschäfte dem Landeshauptmann und den ihm unterstellten Behörden im Land gemäß Art. 104 Abs. 2 B-VG übertragen wird.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR12119346","since":"1973-04-14"} -->
-
 **Institute zur Aus- und Fortbildung von Erwachsenenbildnern und von Volksbibliothekaren**
 § 11. (1) Der Bund kann Institute zur Aus- und Fortbildung von Erwachsenenbildnern und Volksbibliothekaren errichten und erhalten.
 (2) Die Institute haben ihre Aufgabe durch die Veranstaltung von Kursen und Seminaren unter der Leitung anerkannter Fachleute der Erwachsenenbildung und des Volksbüchereiwesens zu erfüllen. Die Kurse und Seminare sind allgemein zugänglich; ihr Zugang darf nur im Hinblick auf erforderliche Vorkenntnisse beschränkt werden.
 (3) Über den erfolgreichen Besuch der Kurse und Seminare können den Teilnehmern Bestätigungen ausgestellt werden.
-(4) Die Bestellung der Leiter und des erforderlichen Lehr- und Hilfspersonals der Institute obliegt dem Bundesminister für Unterricht und Kunst.
-(5) Den Instituten sind Unterkünfte und Verpflegungseinrichtungen anzuschließen, deren Benützung den Kurs- und Seminarteilnehmern gegen Entrichtung eines angemessenen Beitrages offensteht. Die Festsetzung der Höhe des Beitrages obliegt dem Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die Betriebskosten und die Förderungswürdigkeit der Benützer.
+(4) Die Bestellung der Leiter und des erforderlichen Lehr- und Hilfspersonals der Institute obliegt dem Bundesminister für Bildung, Wissenschaft und Kultur.
+(5) Den Instituten sind Unterkünfte und Verpflegungseinrichtungen anzuschließen, deren Benützung den Kurs- und Seminarteilnehmern gegen Entrichtung eines angemessenen Beitrages offensteht. Die Festsetzung der Höhe des Beitrages obliegt dem Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf die Betriebskosten und die Förderungswürdigkeit der Benützer.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12119347","since":"1973-04-14"} -->
+<!-- {"label":"§ 12","id":"NOR40043489","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Schriftenreihen, Zeitschriften, Stipendien, Geldpreise**
 § 12. (1) Der Bund kann zur wissenschaftlichen Bearbeitung von Problemen der Erwachsenenbildung und des Volksbüchereiwesens sowie zur Information der Öffentlichkeit Schriftenreihen und Zeitschriften über die Erwachsenenbildung und das Volksbüchereiwesen herausgeben.
-(2) Der Bundesminister für Unterricht und Kunst kann zur Unterstützung der wissenschaftlichen Bearbeitung von Anliegen der Erwachsenenbildung und des Volksbüchereiwesens Stipendien gewähren.
-(3) Der Bundesminister für Unterricht und Kunst kann für die Erbringung hervorragender Leistungen auf dem Gebiete der Erwachsenenbildung und des Volksbüchereiwesens Geldpreise ausloben. Die näheren Bedingungen, unter denen die Geldpreise gewährt werden, sind anläßlich der Ausschreibung bekanntzugeben.
+(2) Der Bundesminister für Bildung, Wissenschaft und Kultur kann zur Unterstützung der wissenschaftlichen Bearbeitung von Anliegen der Erwachsenenbildung und des Volksbüchereiwesens Stipendien gewähren.
+(3) Der Bundesminister für Bildung, Wissenschaft und Kultur kann für die Erbringung hervorragender Leistungen auf dem Gebiete der Erwachsenenbildung und des Volksbüchereiwesens Geldpreise ausloben. Die näheren Bedingungen, unter denen die Geldpreise gewährt werden, sind anläßlich der Ausschreibung bekanntzugeben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12119348","since":"1973-04-14"} -->
+<!-- {"label":"§ 13","id":"NOR40043490","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **ABSCHNITT III**
-**Vollziehung und Durchführung**
-§ 13. Mit der Vollziehung des § 10 Abs. 1 und mit der Durchführung der sonstigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Unterricht und Kunst, hinsichtlich des § 11 Abs. 5 im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+**Vollziehung**
+§ 13. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
+- 1. hinsichtlich § 11 Abs. 5 der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Finanzen;
+- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Bildung, Wissenschaft und Kultur.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40043491","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**In-Kraft-Treten, Außer-Kraft-Treten**
+§ 14. (1) § 5 Abs. 1, § 7 Abs. 1 und 2, § 11 Abs. 4 und 5, § 12 Abs. 2 und 3 sowie § 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(2) § 10 samt Überschrift tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 71/2003 im Bundesgesetzblatt außer Kraft.
