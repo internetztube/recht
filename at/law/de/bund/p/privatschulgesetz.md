@@ -247,9 +247,9 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (6) Im übrigen richtet sich die Zuständigkeit zur Schulaufsicht und in den Angelegenheiten, die in gleicher Weise öffentliche und private Schulen betreffen, nach den allgemeinen schulrechtlichen Vorschriften.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12118605","since":"1962-11-01"} -->
+<!-- {"label":"§ 24","id":"NOR40019346","since":"2002-01-01","amended_by":"BGBl. I Nr. 75/2001"} -->
 
-§ 24. Strafbestimmungen.
+**§ 24. Strafbestimmungen.**
 Wer entgegen den Bestimmungen dieses Bundesgesetzes
 - a) eine Privatschule ohne Anzeige oder nach Untersagung der Errichtung eröffnet; oder nach Entzug oder Erlöschen des Rechtes zur Führung einer Privatschule diese weiterführt;
 - b) für eine Privatschule eine Bezeichnung führt, die mit der Bezeichnung einer öffentlichen Schule verwechslungsfähig ähnlich ist; oder für eine Privatschule ohne Öffentlichkeitsrecht den Anschein erweckt, als ob sie das Öffentlichkeitsrecht besitze; oder ohne Bewilligung eine gesetzlich geregelte Schulartbezeichnung oder eine mit dieser verwechslungsfähig ähnliche Bezeichnung führt;
@@ -257,7 +257,7 @@ Wer entgegen den Bestimmungen dieses Bundesgesetzes
 - d) einen Leiter oder Lehrer nach der Untersagung dessen Verwendung weiter in dieser Eigenschaft an der Schule beschäftigt;
 - e) den Organen der zuständigen Schulbehörden den Zutritt zu den Schulliegenschaften, die Beobachtung des Unterrichtes und die Einsicht in die Schulakten ungerechtfertigterweise verweigert oder die nach den Bestimmungen dieses Bundesgesetzes zu erstattenden Anzeigen oder Auskünfte unterläßt;
 - f) ein privates Schülerheim nach Untersagung der Führung trotz weiteren Vorliegens der beanständeten Mängel weiterführt,
-begeht, wenn die Tat nicht nach anderen gesetzlichen Vorschriften strenger zu bestrafen ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 30.000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu vier Wochen zu bestrafen.
+begeht, wenn die Tat nicht nach anderen gesetzlichen Vorschriften strenger zu bestrafen ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 2 180 Euro, im Falle der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12118606","since":"1962-11-01"} -->
