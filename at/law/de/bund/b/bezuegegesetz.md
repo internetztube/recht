@@ -21,13 +21,13 @@ language_status: "official"
 (2) Außer den Bezügen gebühren den in Abs. 1 genannten obersten Organen des Bundes Sonderzahlungen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12013327","since":"1990-12-01","amended_by":"BGBl. Nr. 731/1990"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12015564","since":"1997-04-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 § 2. (1) Die Bezüge gebühren vom Tag der Angelobung bis zum Tag des Ausscheidens aus der Funktion.
 (2) Im Monat der Angelobung gebühren lediglich die Bezügeteile für den Zeitraum ab dem Tag der Angelobung bis zum Monatsende. Im Monat des Ausscheidens aus der Funktion gebühren lediglich die Bezügeteile für den Zeitraum vom Monatsbeginn bis zum Tag des Ausscheidens aus der Funktion.
 (3) Scheidet ein im § 1 angeführtes oberstes Organ durch Tod aus seiner Funktion aus, gebührt der Bezug jedoch bis zum Ende des betreffenden Monats.
 (4) Die Bezüge sind im voraus am Anfang eines jeden Monats auszuzahlen. § 7 des Gehaltsgesetzes 1956, BGBl. Nr. 54, ist anzuwenden.
-(5) Die Abs. 2 bis 4 sind auch auf Amtszulagen, Auslagenersätze, Entfernungszulagen und Entschädigungen für nicht in Anspruch genommene Dienstwohnungen und Dienstwagen anzuwenden.
+(5) Die Abs. 2 bis 4 sind auch auf Amtszulagen, Auslagenersätze, und Entschädigungen für nicht in Anspruch genommene Dienstwohnungen und Dienstwagen anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160007","since":"1983-02-01"} -->
@@ -174,12 +174,12 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um den er den gebührenden 
 (6) Stehen einem Mitglied der Kommission der Europäischen Gemeinschaften auch Ansprüche nach diesem Bundesgesetz zu, so hat es allen zur Auszahlung der Ansprüche nach diesem Bundesgesetz zuständigen Stellen sämtliche Ansprüche, die ihm als Mitglied der Kommission der Europäischen Gemeinschaften zustehen, zu melden.
 
 ## Art. 3 § 16a
-<!-- {"label":"Art. 3 § 16a","id":"NOR12015309","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 3 § 16a","id":"NOR12015567","since":"1997-04-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 § 16a. (Verfassungsbestimmung) (1) Die Summe von
 - 1. Bezügen,
 - 2. Auslagenersätzen,
-- 3. Aufwandsentschädigungen – mit Ausnahme der konkret verrechneten Dienstreisen und Dienstautobenützung sowie der Entfernungszulage, Fahrkartenvergütung, Ersatz der nachgewiesenen Miet- und Betriebskosten für die Nichtinanspruchnahme einer Amtswohnung –,
+- 3. Aufwandsentschädigungen – mit Ausnahme der konkret verrechneten Dienstreisen und Dienstautobenützung sowie des Ersatzes der nachgewiesenen Miet- und Betriebskosten für die Nichtinanspruchnahme einer Amtswohnung –,
 - 4. Zuwendungen und
 - 5. sonstigen Ansprüchen,
 auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Funktionen oder früheren Funktionen darf insgesamt den Höchstbezug eines Bundesministers zuzüglich des Auslagenersatzes gemäß § 9 nicht übersteigen, wenn zwei oder mehrere Tätigkeiten, frühere Tätigkeiten, Funktionen oder frühere Funktionen gemäß Abs. 2 Z 1 bis 7 zusammenfallen beziehungsweise wenn eine oder mehrere Tätigkeiten, frühere Tätigkeiten, Funktionen oder frühere Funktionen gemäß Abs. 2 Z 1 bis 7 mit einer oder mehreren Tätigkeiten, früheren Tätigkeiten, Funktionen oder früheren Funktionen gemäß Abs. 2 Z 8 bis 11 zusammenfallen, für die ein Entgelt bezahlt wird.
@@ -190,7 +190,7 @@ auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Fu
 - 4. als Mitglied eines Landtages,
 - 5. als Mitglied einer Einrichtung gemäß Art. 148i Abs. 2 B-VG oder als Funktionär einer Einrichtung zur Kontrolle der Landesgebarung,
 - 6. als Bürgermeister, als Mitglied eines Stadtsenates, eines Gemeindevorstandes (Stadtrates) oder eines Gemeinderates bzw. in vergleichbaren Organstellungen eines Gemeindeverbandes und
-- 7. als Bezirksvorsteher oder Bezirksvorsteher Stellvertreter,
+- 7. als Bezirksvorsteher oder Bezirksvorsteher-Stellvertreter,
 - 8. in einem Vertretungsorgan einer gesetzlichen beruflichen Vertretung,
 - 9. in einem Vertretungsorgan eines Sozialversicherungsträgers,
 - 10. als (Amtsführender) Präsident oder Vizepräsident eines Landesschulrates (des Stadtschulrates für Wien) und
@@ -216,15 +216,24 @@ auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Fu
 (2) Dem Bundespräsidenten, den Mitgliedern der Bundesregierung, den Präsidenten des Nationalrates, dem Vorsitzenden des Bundesrates, dem Präsidenten des Rechnungshofes, den Landeshauptmännern sowie den Staatssekretären gebührt ein Dienstwagen. Wird ein solcher nicht zur Verfügung gestellt, so ist eine Entschädigung zu gewähren, deren Höhe unter Berücksichtigung der mit der Beistellung eines Dienstwagens verbundenen Betriebskosten vom Bundesminister für Finanzen zu bestimmen ist. Ferner ist mit Einverständnis des Vorsitzenden des Bundesrates dessen Dienstwagen auch seinen Stellvertretern in der Bundeshauptstadt für Dienstfahrten zur Verfügung zu stellen.
 
 ## Art. 3 § 18
-<!-- {"label":"Art. 3 § 18","id":"NOR12015311","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 3 § 18","id":"NOR12015568","since":"1997-04-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
-§ 18. (1) Der Bundespräsident, die Mitglieder des Nationalrates und die Mitglieder des Bundesrates, die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Volksanwaltschaft, der Präsident des Rechnungshofes sowie die Landeshauptmänner haben Anspruch auf unentgeltliche Beförderung innerhalb des Gebietes der Republik Österreich auf Grund einer vom Bundesminister für Verkehr abgaben- und gebührenfrei auszustellenden, für alle Wagenklassen gültigen Fahrkarte:
-- 1. auf sämtlichen Eisenbahnlinien der Österreichischen Bundesbahnen und der dem öffentlichen Personenverkehr dienenden Privatbahnen, mit Ausnahme der Straßenbahnen, Seilschwebebahnen und Standseilbahnen;
-- 2. auf allen Schiffahrtslinien, soweit sie dem öffentlichen Personenverkehr dienen;
-- 3. auf allen Kraftfahrlinien der Österreichischen Postverwaltung und der Österreichischen Bundesbahnen, soweit sie dem öffentlichen Personenverkehr dienen.
-(2) Für diese Fahrkarten ist an die beteiligten Verwaltungen eine angemessene, von der Bundesregierung alljährlich festzusetzende Entschädigung zu entrichten.
-(3) Mitglieder des Nationalrates sowie Mitglieder des Bundesrates haben darüber hinaus Anspruch auf einen Ersatz der Kosten für ihre Schlafwagenplätze oder Flugkarten, sofern sie zur Anreise vom Wohnort oder, wenn sie sich in ihrer Eigenschaft als Abgeordnete oder Bundesräte außerhalb ihres Wohnortes, jedoch im Inland, aufhalten, vom Aufenthaltsort zur Tagung des Nationalrates oder Bundesrates bzw. eines Ausschusses der beiden Organe der Bundesgesetzgebung oder zu einer beim Präsidenten des Nationalrates bzw. beim Vorsitzenden des Bundesrates angemeldeten Klubtagung oder zur Anreise zu einer Veranstaltung, an der sie in ihrer Eigenschaft als Mitglieder des Nationalrates oder des Bundesrates teilnehmen, einen Schlafwagen oder ein Flugzeug benützen. Entsprechendes gilt für die Rückreise. Die Gebühr für die Benützung des Schlafwagens oder des Flugzeuges wird gegen Vorweis der Schlafwagen- oder Flugkarte von der Parlamentsdirektion vergütet.
-(4) Den Mitgliedern des Nationalrates und des Bundesrates, die ihren Hauptwohnsitz außerhalb Wiens haben, gebührt als Ersatz für den zusätzlichen Aufwand, der ihnen aus dem entfernten Hauptwohnsitz entsteht, eine für die Bemessung des Ruhebezuges nicht anrechenbare Entfernungszulage. Diese beträgt bei einem Wohnsitz in den Bundesländern Burgenland, Niederösterreich, Oberösterreich und Steiermark 10 v. H., in den Bundesländern Salzburg und Kärnten 15 v. H. und in den Bundesländern Tirol und Vorarlberg 20 v. H. des Bezuges eines Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6. Die Entfernungszulage gebührt zwölfmal jährlich.
+§ 18. (1) Das Ausmaß der Vergütungen für Dienstreisen der Mitglieder des Nationalrates und des Bundesrates richtet sich nach den Vorschriften für die Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, soweit in den folgenden Absätzen nicht anderes bestimmt wird.
+(2) Dienstreisen sind Reisen zu Plenar-, Ausschuß-, Klub- und sonstigen Fraktionssitzungen des National- oder Bundesrates, Klubtagungen von parlamentarischen Klubs oder Reisen im Auftrag des Präsidenten des National- oder des Bundesrates. Für Mitglieder des Bundesrates sind solche Dienstreisen auch Fahrten zu entsprechenden Sitzungen der Landtage und deren Klubs. Entsprechendes gilt für die Rückreise. Die Gebühr für die Benützung des Schlafwagens oder des Flugzeuges ist gegen Vorweis der Schlafwagen- oder Flugkarte von der Parlamentsdirektion zu vergüten, wobei die Kosten des Flugzeuges nur dann zu vergüten sind, wenn der Fahrzeitausgleich gemäß Abs. 7 unter Berücksichtigung der Flugzeit berechnet wurde.
+(3) Als Dienstort gilt der Wohnort des Mitgliedes. Reist jedoch das Mitglied tatsächlich vom Ort des Mittelpunktes seiner politischen Tätigkeit ab oder zu diesem an, so gilt dieser Ort als Dienstort. Wird eine Dienstreise in einen anderen Ort als
+- 1. nach Wien,
+- 2. in den Wohnort des Mitgliedes oder
+- 3. in den Ort des Mittelpunktes seiner politischen Tätigkeit
+angetreten, so gilt je nachdem, von wo die Reise tatsächlich angetreten wurde, der Wohnort, der Ort des Mittelpunktes der politischen Tätigkeit oder Wien als Dienstort.
+(4) Benützt das Mitglied für die Dienstreise ein eigenes Kraftfahrzeug, gebührt ihm als Reisekostenvergütung die Entschädigung nach § 10 Abs. 3 und gegebenenfalls Abs. 4 der Reisegebührenvorschrift 1955. Die Benützung des Kraftfahrzeuges anstelle des öffentlichen Verkehrsmittels wird nur dann vergütet, wenn kein entsprechend zeitlich günstiges öffentliches Verkehrsmittel zur Verfügung steht.
+(4a) Der Präsident des Nationalrates hat soweit Mitglieder des Bundesrates betroffen sind, nach Anhörung des Präsidenten des Bundesrates nach Rücksprache mit den Mitgliedern der Präsidialkonferenz Richtlinien zu erlassen, wonach aus Gründen der Verwaltungsvereinfachung oder der Kostenersparnis Pauschalierungen vorgenommen werden können bzw. für die Benützung von Massenbeförderungsmitteln entsprechende Jahres- oder Monatsstreckenkarten auszustellen sind; ein diesbezüglicher Vorschlag wird von einem Ausschuß erarbeitet, der aus drei Wirtschaftstreuhändern besteht, die vom Präsidenten der Kammer der Wirtschaftstreuhänder ernannt werden. Werden Jahres- oder Monatsstreckenkarten ausgestellt, entfällt für die entsprechenden Fahrtstrecken der Anspruch nach Abs. 4.
+(5) Liegt der Wohnort oder der Ort des Mittelpunktes der politischen Tätigkeit eines Mitgliedes außerhalb Wiens, gebührt ihm auf Antrag an Stelle von Nächtigungsgebühren für Übernachtungen in Wien der Ersatz der Wohnkosten, höchstens jedoch pro Kalendermonat im Ausmaß von zehn halben Nächtigungsgebühren mit dem im § 13 Abs. 7 erster Satz der Reisegebührenvorschrift 1955 angeführten Zuschlag.
+§ 8 des Parlamentsmitarbeitergesetzes, BGBl. Nr. 288/1992, ist anzuwenden.
+(6) Soweit die Reisegebührenvorschrift 1955 Dienstreiseaufträge oder das Ausmaß von Ansprüchen an die Entscheidung des zuständigen Bundesministers oder des Bundeskanzlers bindet, tritt der Präsident des Nationalrates an die Stelle des zuständigen Bundesministers und des Bundeskanzlers.
+(7) Mitglieder des Nationalrates und des Bundesrates, die wegen der Entfernung ihres Wohnortes von Wien und der dadurch bedingten zusätzlichen zeitlichen Inanspruchnahme bei der Ausübung des Mandates als unselbständig Erwerbstätige ihre berufliche Arbeitsleistung ganz oder teilweise einstellen oder die als selbständig oder freiberuflich Erwerbstätige einen bezahlten Vertreter oder Betriebsführer bestellen, erhalten einen Fahrzeitausgleich.
+(8) Die Parlamentsdirektion hat nach Angelobung des Mitgliedes des Nationalrates oder des Bundesrates bei späterem Eintritt der Voraussetzungen des Abs. 7 ab diesem Zeitpunkt festzustellen, wie lange das Mitglied des Nationalrates oder des Bundesrates bei Berücksichtigung der tatsächlichen Verkehrsverhältnisse durchschnittlich zur Anreise vom Wohnort oder vom Mittelpunkt der politischen Tätigkeit nach Wien benötigt, wobei das unter Berücksichtigung der Erfordernisse der politischen Tätigkeit für das Mitglied des Nationalrates oder des Bundesrates zeitlich günstigste Verkehrsmittel zugrunde zu legen ist. Auf Grund dieser durchschnittlichen Anreisezeit ist das Mitglied des Nationalrates oder des Bundesrates mit Bescheid in Zeitzonen einzustufen. Zeitzone 1 gilt für eine Anreisezeit von bis zu einer Stunde, Zeitzone 2 für eine Anreisezeit von mehr als einer Stunde bis zu zwei Stunden. Für jede zusätzliche Stunde der Anreisezeit ist eine weitere Zeitzone mit fortlaufender Numerierung vorzusehen. Bei einer wesentlichen und dauernden Änderung der für die Einstufung maßgeblichen Verhältnisse erfolgt auf Antrag des Mitgliedes des Nationalrates oder des Bundesrates oder von Amts wegen eine Neueinstufung.
+(9) Der Fahrzeitausgleich gebührt in der Höhe der durch 173,2 geteilten Summe des Gehaltes eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 5 der Dienstklasse VII und der für diesen vorgesehenen Verwaltungsdienstzulage in der Zeitzone 1 und erhöht sich für jede zusätzliche Zeitzone um denselben Betrag. Der sich daraus ergebende Betrag ist mit der Anzahl der Fahrten, an denen durchschnittlich in einem Kalenderjahr pro Monat Plenar-, Ausschuß- oder Klubsitzungen stattfinden, zu vervielfachen und gebührt monatlich, wobei Hin- und Rückreise zu berücksichtigen sind. Die der Berechnung zu Grunde zu legende Anzahl der durchschnittlich in einem Kalenderjahr pro Monat stattfindenden Fahrten zu Plenar-, Ausschuß-, Klub- oder sonstigen Fraktionssitzungen wird vom Präsidenten des Nationalrates hinsichtlich der Mitglieder des Bundesrates nach Anhörung des Präsidenten des Bundesrates nach Rücksprache mit den Mitgliedern der Präsidialkonferenz festgelegt.
+(10) Mitglieder und Ersatzmitglieder der Parlamentarischen Versammlung des Europarates erhalten bei Vorliegen der Voraussetzungen des Abs. 7 einen Fahrzeitausgleich, dessen Bemessung die durchschnittliche tatsächliche Anreisezeit vom Wohnort oder Mittelpunkt der politischen Tätigkeit zum Tagungsort der Parlamentarischen Versammlung und die Anzahl an Tagen zugrunde zu legen ist, an denen durchschnittlich in einem Kalenderjahr pro Monat Fahrten zu Sitzungen der Parlamentarischen Versammlung und ihren Ausschüssen stattfinden. Hiebei ist zu berücksichtigen, inwieweit diesem Mitglied oder Ersatzmitglied bereits ein Fahrzeitausgleich für seine Tätigkeit als Mitglied des Nationalrates oder des Bundesrates gebührt.
 
 ## Art. 3 § 19
 <!-- {"label":"Art. 3 § 19","id":"NOR12015312","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
@@ -269,13 +278,13 @@ auf Grund der nachfolgend aufgezählten Tätigkeiten, früheren Tätigkeiten, Fu
 (2) Außer dem Bezug gebühren dem im Abs. 1 genannten Mitglied Sonderzahlungen.
 
 ## Art. 3 § 23c
-<!-- {"label":"Art. 3 § 23c","id":"NOR12015316","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
+<!-- {"label":"Art. 3 § 23c","id":"NOR12015569","since":"1997-04-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 § 23c. (1) Der Bezug gebührt dem Mitglied des Europäischen Parlaments ab dem Zeitpunkt, zu dem sein Mandat beginnt.
 (2) In dem Monat, in dem das Mandat beginnt, gebühren lediglich die Bezügeteile für den Zeitraum ab dem Tag des Beginns des Mandates bis zum Monatsende. Im Monat des Ausscheidens aus der Funktion gebühren lediglich die Bezügeteile für den Zeitraum vom Monatsbeginn bis zum Tag des Ausscheidens aus der Funktion.
 (3) Scheidet ein Mitglied des Europäischen Parlaments durch Tod aus seiner Funktion aus, gebührt der Bezug jedoch bis zum Ende des betreffenden Monats.
 (4) Die Bezüge sind im voraus am Anfang eines jeden Monats auszuzahlen. Auf die Auszahlung ist § 7 des Gehaltsgesetzes 1956 anzuwenden.
-(5) Die Abs. 2 bis 4 sind auch auf die Entfernungszulage nach § 23i Abs. 4 anzuwenden.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 392/1996)
 
 ## Art. 3 § 23d
 <!-- {"label":"Art. 3 § 23d","id":"NOR12015317","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
@@ -317,22 +326,9 @@ der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung 
 (4) Für die Einrechnung von Zeiten vom 1. Jänner 1995 bis zum Inkrafttreten der nächsten Novelle des Bezügegesetzes ist abweichend vom Abs. 3 Z 6 und 7 ein Beitrag von 18,49% der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen zu leisten.
 
 ## Art. 3 § 23h
-<!-- {"label":"Art. 3 § 23h","id":"NOR12015412","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 3 § 23h","id":"NOR12015571","since":"1997-04-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
-§ 23h. (1) Ist ein Mitglied des Europäischen Parlaments gleichzeitig Mitglied des Nationalrates, so gebühren ihm für denselben kalendermäßigen Zeitraum ausschließlich jene Leistungen, die ihm als Mitglied des Nationalrates nach den §§ 3, 7, 8 und 9 zustehen.
-(2) Abweichend vom Abs. 1 gebührt anstelle der für das Mitglied des Nationalrates vorgesehenen Entfernungszulage die für ein Mitglied des Europäischen Parlaments vorgesehene Entfernungszulage nach § 23i Abs. 4.
-(3) Ist ein Mitglied des Europäischen Parlaments gleichzeitig Mitglied des Bundesrates, so gebührt ihm für denselben kalendermäßigen Zeitraum ausschließlich die für ein Mitglied des Europäischen Parlaments vorgesehene Entfernungszulage nach § 23i Abs. 4.
-
-## Art. 3 § 23i
-<!-- {"label":"Art. 3 § 23i","id":"NOR12015322","since":"1995-01-01"} -->
-
-§ 23i. Die Mitglieder des Europäischen Parlaments haben Anspruch auf unentgeltliche Beförderung innerhalb des Gebietes der Republik Österreich auf Grund einer vom Bundesminister für Verkehr abgaben- und gebührenfrei auszustellenden, für alle Wagenklassen gültigen Fahrkarte:
-- 1. auf sämtlichen Eisenbahnlinien der Österreichischen Bundesbahnen und der dem öffentlichen Personenverkehr dienenden Privatbahnen, mit Ausnahme der Straßenbahnen, Seilschwebebahnen und Standseilbahnen;
-- 2. auf allen Schiffahrtslinien, soweit sie dem öffentlichen Personenverkehr dienen;
-- 3. auf allen Kraftfahrlinien der Österreichischen Postverwaltung und der Österreichischen Bundesbahnen, soweit sie dem öffentlichen Personenverkehr dienen.
-(2) Für diese Fahrkarten ist an die beteiligten Verwaltungen eine angemessene, von der Bundesregierung alljährlich festzusetzende Entschädigung zu entrichten.
-(3) Die Mitglieder des Europäischen Parlaments haben darüber hinaus Anspruch auf einen Ersatz der Kosten für ihre Schlafwagenplätze oder Flugkarten, sofern sie in Ausübung des Mandats innerhalb des Gebietes der Republik Österreich einen Schlafwagen oder ein Flugzeug benützen. Die Gebühr für die Benützung des Schlafwagens oder des Flugzeuges wird gegen Vorweis der Schlafwagen- oder Flugkarte und Abgabe einer schriftlichen Erklärung, daß die Reise in Ausübung des Mandats erfolgte, von der Parlamentsdirektion vergütet.
-(4) Den Mitgliedern des Europäischen Parlaments gebührt eine für die Bemessung des Ruhebezuges nicht anrechenbare Entfernungszulage zur Abgeltung aller mit innerstaatlichen Reisen in Ausübung des Mandats verbundenen Aufwendungen. Diese beträgt 20% des Bezuges eines Bundesbeamten der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6. Die Entfernungszulage gebührt zwölfmal jährlich.
+§ 23h. Ist ein Mitglied des Europäischen Parlaments gleichzeitig Mitglied des Nationalrates, so gebühren ihm für denselben kalendermäßigen Zeitraum ausschließlich jene Leistungen, die ihm als Mitglied des Nationalrates nach den §§ 3, 7, 8 und 9 zustehen.
 
 ## Art. 3 § 23j
 <!-- {"label":"Art. 3 § 23j","id":"NOR12015572","since":"1997-01-01","amended_by":"BGBl. Nr. 392/1996"} -->
