@@ -104,11 +104,12 @@ language_status: "official"
 (2) Lehrgänge an Bundesanstalten für Leibeserziehung, die vor dem Inkrafttreten dieses Bundesgesetzes begonnen wurden, sind nach den bisherigen Vorschriften zum Abschluß zu führen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40253906","since":"1974-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40253907","since":"1996-12-31","amended_by":"BGBl. Nr. 770/1996"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können schon vom Tage seiner Kundmachung an erlassen werden, doch dürfen sie frühestens mit 1. September 1974 in Kraft gesetzt werden.
+(3) § 10a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 770/1996 tritt mit 1. Februar 1997 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40253939","since":"1974-09-01"} -->
