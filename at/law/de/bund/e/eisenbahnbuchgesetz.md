@@ -433,6 +433,16 @@ Der einer Eisenbahnunternehmung beigegebene Regierungscommissär hat darüber zu
 **§. 52.**
 Durch die Bestimmungen dieses Gesetzes über die bücherliche Sicherung der Pfandrechte werden die übrigen Rechte der Eisenbahn-Prioritätsbesitzer, und insbesondere ihre Ansprüche auf die vom Staate garantirten Einkünfte nicht berührt.
 
+## § 53
+<!-- {"label":"§ 53","id":"NOR12144035","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+**III. Schlußbestimmungen.**
+**1. Ueberwachung der Unternehmungen.**
+**§. 53.**
+(1) Die Erfüllung der den Eisenbahnunternehmungen durch dieses Gesetz auferlegten Verpflichtungen ist durch die den Unternehmungen beigegebenen Regierungscommissäre zu überwachen.
+(2) Nimmt ein Gericht wahr, daß eine Unternehmung in der Erfüllung ihrer Obliegenheiten säumig sei, so hat dasselbe den Regierungscommissär hievon in Kenntniß zu setzen.
+(3) Gegen Unternehmungen, welche ihren Verpflichtungen und insbesondere den ihnen durch die Gerichte oder die Verwaltungsbehörden ertheilten Weisungen nicht nachkommen, können durch die Aufsichtsbehörde Ordnungsbußen zugunsten des Bundesschatzes bis 50 000 S vorbehaltlich derjenigen Zwangsmittel anderer Art verhängt werden, welche der Staatsverwaltung zum Zwecke der Ueberwachung der Eisenbahnunternehmungen gesetzlich eingeräumt sind.
+
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12144036","since":"1874-06-02"} -->
 
