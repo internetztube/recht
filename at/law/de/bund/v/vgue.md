@@ -56,6 +56,14 @@ language_status: "official"
 - 3. Tätigkeiten, bei denen eine den Organismus besonders belastende Hitze im Sinne des Art. VII Abs. 2 Z 2 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, idF BGBl. Nr. 473/1992 vorliegt.
 (2) Einrichtungen im Sinne des Abs. 1 Z 2 sind besondere betriebliche Einrichtungen zur Leistung erster Hilfe oder Rettung von Arbeitnehmer/innen in Fällen, in denen die Arbeitnehmer/innen infolge besonderer Ereignisse der Einwirkung gesundheitsgefährdender oder sonst für die Atmung nicht geeigneter Gase, Dämpfe oder Stäube ausgesetzt sind.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40035721","since":"2002-10-01","amended_by":"BGBl. II Nr. 343/2002"} -->
+
+**Eignungs- und Folgeuntersuchungen für Arbeitnehmer/innen, die unter Tage im Bergbau beschäftigt werden**
+§ 3a. (1) Arbeitnehmer/innen unter 21 Jahren dürfen unter Tage im Bergbau nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit Eignungsuntersuchungen durchgeführt wurden und bei Fortdauer der Tätigkeit in Zeitabständen von einem Jahr Folgeuntersuchungen durchgeführt werden.
+(2) Eignungs- und Folgeuntersuchungen nach Abs. 1 sind nicht erforderlich, wenn bereits gemäß § 2 Abs. 1 oder § 3 Untersuchungspflichten bestehen. Die Zeitabstände der Folgeuntersuchungen verkürzen sich in jenen Fällen, in denen in der Anlage 1 mehr als ein Jahr vorgesehen ist, auf ein Jahr. Sind dabei Lungenröntgen vorgesehen, so sind diese nur erforderlichenfalls jährlich durchzuführen.
+(3) Eignungs- und Folgeuntersuchungen gemäß Abs. 1 sind von Arbeitsmediziner/innen durchzuführen und zu beurteilen. Abweichend von § 56 Abs. 1 ASchG bedarf es keiner Ermächtigung.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40001625","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
 
@@ -64,7 +72,7 @@ language_status: "official"
 (2) Bei Durchführung von Untersuchungen gemäß § 50 Abs. 2 ASchG hat der/die untersuchende Arzt/Ärztin dem Arbeitgeber/der Arbeitgeberin eine Bestätigung darüber zu übermitteln, daß eine Untersuchung durchgeführt wurde.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40035722","since":"2002-08-01","amended_by":"BGBl. II Nr. 343/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40035723","since":"2002-10-01","amended_by":"BGBl. II Nr. 343/2002"} -->
 
 **Sonstige besondere Untersuchungen gemäß § 51 ASchG**
 § 5. (1) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen, die eine Tätigkeit ausüben, bei der sie einer der nachstehenden Einwirkungen ausgesetzt sind, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer ärztlichen Untersuchung unterziehen können:
@@ -256,7 +264,7 @@ Biologische Arbeitsstoffe 1 Jahr
 *3) Ruß mit hohem Anteil an polycyclischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren ergibt, daß eine Gesundheitsgefährdung bestehen könnte.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40001633","since":"2000-01-01","amended_by":"BGBl. II Nr. 412/1999"} -->
+<!-- {"label":"Anl. 2","id":"NOR40035726","since":"2002-10-01","amended_by":"BGBl. II Nr. 343/2002"} -->
 
 Anlage 2
 zur Verordnung über die
@@ -288,7 +296,7 @@ Fluor oder seine anorganischen Verbindungen
 Dimethylformamid
 Isocyanate
 Hitze
-Gasrettungsdienst, schwere Atemschutzgeräte (mehr als 5 kg)
+Gasrettungsdienst, schwere Atemschutzgeräte (mehr als 5 kg) Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau
 Teil II: Untersuchungen bei Lärmeinwirkung
 Eignungsuntersuchung
 Wiederkehrende Untersuchung
@@ -1051,6 +1059,24 @@ Unterschreitung von 100% des entsprechenden Leistungsgrenzwertes in der Ergometr
 wiederholter Unterschreitung von 100% des entsprechenden Leistungsgrenzwertes in der Ergometrie bei einer Folgeuntersuchung, Epilepsie,
 insulinpflichtiger Diabetes,
 hochgradiger Beeinträchtigung des Sehvermögens und des Hörvermögens.
+**Untersuchungen von Arbeitnehmer/innen unter 21 Jahren, die unter**
+Tage im Bergbau beschäftigt werden
+- 1. Arbeitsanamnese, Familienanamnese, Beschwerden
+Es ist gezielt zu fragen nach:
+Erkrankungen und Beschwerden von Seiten des Herz-Kreislaufsystems, der Atmungsorgane und des Muskel-Skelett-Apparates, Bewusstseins- und Gleichgewichtsstörungen, Anfallsleiden, Klaustrophobie
+- 2. Befunderhebung:
+2.2. allgemeine ärztliche Untersuchung
+Dabei ist die Herz-Kreislauf-Funktion und die Funktion der Atemwege sowie der Muskel-Skelett-Apparat besonders zu berücksichtigen.
+2.3. Ergometrie
+2.4. Lungenfunktion
+2.5. erforderlichenfalls ein Lungenröntgen bzw. Berücksichtigung eines Röntgenbefunds nicht älter als ein Jahr
+- 3. Beurteilung
+Die Beurteilung der Eignung von Arbeitnehmer/innen unter 21 Jahren, die unter Tage im Bergbau beschäftigt werden, ist im Einzelfall nach dem körperlichen Gesamtzustand entsprechend dem Stand der Arbeitsmedizin vorzunehmen. Sie ist im Allgemeinen nicht gegeben bei:
+Vorliegen einer absoluten oder relativen Kontraindikation für Ergometrie,
+Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter
+Lungenfunktion,
+Epilepsie,
+insulinpflichtiger Diabetes.
 **Teil II**
 Untersuchungen bei Lärmeinwirkung
 Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch andauerndem starken Lärm ausgesetzt sind, bei dem ein Schallpegelwert von 85 dB(A) oder bei nicht andauerndem Lärm ein wirkungsäquivalenter
