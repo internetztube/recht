@@ -32,6 +32,13 @@ Der Gebrauch von Titeln und Ansprachen, die mit den Bestimmungen des § 1 im Wid
 **§ 4.**
 In der Republik Österreich ist jedes Privatfürstenrecht aufgehoben.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12000694","since":"1928-02-02","amended_by":"BGBl. Nr. 30/1928"} -->
+
+**II. Abschnitt.**
+**§ 5.**
+Die Republik Österreich ist Eigentümerin des gesamten in ihrem Staatsgebiet befindlichen beweglichen und unbeweglichen hofärarischen sowie des für das früher regierende Haus oder für eine Zweiglinie desselben gebundenen Vermögens.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12000695","since":"1920-11-10","amended_by":"BGBl. Nr. 1/1920"} -->
 
