@@ -50,6 +50,11 @@ language_status: "official"
 § 14a. (1) Österreichischen Staatsbürgern sowie Personen, die am 13. März 1938 österreichische Bundesbürger waren oder in einem vor dem 13. März 1938 gelegenen Zeitraum durch mehr als zehn Jahre ununterbrochen ihren Wohnsitz im Gebiete der Republik Österreich hatten und auf Grund einer Anordnung einer deutschen Verwaltungsbehörde oder einer Dienststelle der NSDAP. den Judenstern durch mindestens sechs Monate getragen haben, ist eine einmalige Entschädigung von 6000 S zu gewähren.
 (2) Auf diese Entschädigung sind Leistungen nach §§ 13a, 13c oder 14 anzurechnen, es sei denn, daß der Zeitraum nach Abs. 1 nicht mit dem Zeitraum einer anderen Freiheitsbeschränkung zusammenfällt.
 
+## § 14c
+<!-- {"label":"§ 14c","id":"NOR12092790","since":"1965-01-01","amended_by":"BGBl. Nr. 307/1964"} -->
+
+§ 14c. Inhaber einer Amtsbescheinigung oder eines Opferausweises erhalten, wenn sie eine Schul(Berufs)ausbildung durch gegen sie selbst oder ihre Eltern gerichtete Verfolgungsmaßnahmen im Sinne dieses Bundesgesetzes abbrechen oder durch mindestens dreieinhalb Jahre unterbrechen mußten, eine einmalige Entschädigung in der Höhe von 6000 S. Ein Abbruch einer Schul(Berufs)ausbildung ist auch dann als gegeben anzunehmen, wenn wegen solcher Verfolgungsmaßnahmen eine erstrebte Schul(Berufs)ausbildung nicht aufgenommen werden konnte.
+
 ## § 14d
 <!-- {"label":"§ 14d","id":"NOR12092791","since":"1964-01-01","amended_by":"BGBl. Nr. 323/1963"} -->
 
