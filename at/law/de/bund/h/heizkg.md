@@ -255,6 +255,12 @@ und
 **Genehmigung der Abrechnung**
 § 24. Soweit ein Wärmeabnehmer gegen die gehörig gelegte Abrechnung nicht spätestens sechs Monate nach Rechnungslegung schriftlich begründete Einwendungen erhebt, gilt die Abrechnung im Verhältnis zwischen Wärmeabnehmer und Wärmeabgeber als genehmigt.
 
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR12091306","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+
+**Nachträgliche Inbetriebnahme einer Zusatzheizung**
+§ 24a. Nimmt ein Wärmeabnehmer, nachdem bereits die Voraussetzungen für die Ermittlung der Verbrauchsanteile (§ 5 Abs. 1) vorgelegen sind, eine Zusatzheizung in Betrieb, so berechtigt ihn allein dieser Umstand nicht, eine Untauglichkeit im Sinn des § 5 Abs. 2 und 3 geltend zu machen oder Einwendungen gegen die Abrechnung zu erheben.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12089324","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
@@ -327,6 +333,20 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 
 **Vollziehung**
 § 30. Mit der Vollziehung dieses Bundesgesetzes ausgenommen die §§ 26 bis 28 ist der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Justiz betraut.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12160920","since":"1999-09-01"} -->
+
+**Artikel IX**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 147/1999, zu § 24a, BGBl. Nr. 827/1992)**
+- 1. Artikel I Z 24, 25, 34, 36 und 39, Artikel II Z 1 bis 9, Artikel III Z 5 lit. a, Z 6, 7, 8 lit. a und Z 9, Artikel V Z 1 sowie Artikel VI Z 3 und 6 treten mit 1. Jänner 2000 in Kraft.
+- 2. Artikel VII und VIII treten mit 1. Jänner 1999 in Kraft.
+- 3. Im übrigen treten die Bestimmungen dieses Bundesgesetzes mit 1. September 1999 in Kraft.
+3a.-8. (Am.: betrifft andere Rechtsvorschriften)
+- 9. Auf am 1. September 1999 anhängige Verfahren gemäß § 25 Abs. 1 Z 1, 2 und 3 HeizKG ist § 24a HeizKG nicht anzuwenden.
+- 10. (Anm.: betrifft das Kleingartengesetz)
+- 11. Im übrigen sind die Bestimmungen dieses Bundesgesetzes ab dem jeweiligen Zeitpunkt ihres Inkrafttretens auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen worden sind.
 
 ## Art. 32
 <!-- {"label":"Art. 32","id":"NOR12160917","since":"1998-01-01"} -->
