@@ -257,6 +257,18 @@ Aufhebung bisheriger Vorschriften.
 (2) Dieses Bundesgesetz ist nur auf Unfälle anzuwenden, die sich nach seinem Inkrafttreten ereignen. Für Unfälle, die sich vorher ereignet haben, gelten die bisherigen Vorschriften.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Verkehr betraut.
 
+## Art. 32
+<!-- {"label":"Art. 32","id":"NOR12160353","since":"1998-01-01"} -->
+
+**Artikel XXXII**
+**Inkrafttreten, Aufhebung eines Gesetzes, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 140/1997, zu den §§ 15 und 16, BGBl. Nr. 48/1959)**
+(Anm.: Z 1 Inkrafttretensbestimmung)
+(Anm.: Z 2 Außerkrafttretensbestimmung)
+(Anm.: Z 3 und 4 ÜR zu anderen Artikeln der Sammelnovelle BGBl. I Nr. 140/1997)
+- 5. Die Art. I Z 4 (§ 970a ABGB), IV (Reichshaftpflichtgesetz), X (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), XIV (EKHG), XVI (Atomhaftpflichtgesetz) und XX (Rohrleitungsgesetz) sind auf Schadensereignisse anzuwenden, die sich nach dem 30. Juni 1998 ereignet haben.
+(Anm.: Z 6 bis 20 ÜR zu anderen Artikeln der Sammelnovelle BGBl. I Nr. 140/1997)
+
 ## Art. 35
 <!-- {"label":"Art. 35","id":"NOR12160203","since":"1976-04-01"} -->
 
