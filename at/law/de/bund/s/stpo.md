@@ -78,7 +78,7 @@ language_status: "official"
 (3) Soweit sich die Zuständigkeit der Strafgerichte nach den folgenden Bestimmungen nach der Höhe der angedrohten Freiheitsstrafe richtet, ist auch die Zulässigkeit einer Überschreitung der Obergrenze nach den §§ 39 und 313 StGB zu berücksichtigen. Im Falle der Begehung einer mit Strafe bedrohten Handlung im Zustand voller Berauschung ist in dieser Hinsicht die Beschränkung der Strafdrohung durch § 287 Abs. 1 letzter Satz StGB zu berücksichtigen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40009470","since":"2000-08-01","amended_by":"BGBl. I Nr. 58/2000"} -->
+<!-- {"label":"§ 9","id":"NOR40050443","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
 
 **I. Bezirksgerichte**
 § 9. (1) Den Bezirksgerichten obliegt:
@@ -108,7 +108,7 @@ language_status: "official"
 § 12. Eine Abteilung des Gerichtshofes erster Instanz entscheidet als Ratskammer über Beschwerden gegen Beschlüsse des Untersuchungsrichters, soweit nicht der Gerichtshof zweiter Instanz zuständig ist, und in den übrigen vom Gesetz bezeichneten Fällen; sie faßt ihre Beschlüsse in Versammlungen von drei Richtern.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12040609","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
+<!-- {"label":"§ 13","id":"NOR40050444","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
 
 § 13. (1) Die Gerichtshöfe erster Instanz üben ihre Tätigkeit gemäß § 10 Z. 2 durch Einzelrichter oder als Schöffengerichte aus, die mit zwei Richtern und zwei Schöffen besetzt sind. Den Vorsitz im Schöffengericht führt ein Richter.
 (2) Die Hauptverhandlung und Urteilsfällung wegen der dem Gerichtshof erster Instanz zugewiesenen strafbaren Handlungen (§ 10 Z. 2) obliegt dem Schöffengericht in den Fällen
@@ -276,7 +276,7 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (4) Der einer strafbaren Handlung Verdächtige ist zu verständigen, sobald gerichtliche Vorerhebungen gegen ihn geführt werden oder die Voruntersuchung eingeleitet wird. Die Verständigung hat den Gegenstand der Anschuldigung und eine Belehrung über die wesentlichen Rechte im Verfahren zu enthalten. Sie kann aufgeschoben werden, solange durch sie der Zweck der Untersuchung gefährdet wäre.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR12036835","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 38a","id":"NOR40050445","since":"2004-05-01"} -->
 
 § 38a. Ist ein Beschuldigter der Gerichtssprache nicht hinreichend kundig, so ist ihm, nötigenfalls durch die Beistellung eines Dolmetschers, Übersetzungshilfe zu leisten, soweit dies im Interesse der Rechtspflege, vor allem zur Wahrung seiner Verteidigungsrechte, erforderlich ist. Dies gilt insbesondere für Verhandlungen sowie dann, wenn der Beschuldigte für die Einsicht in die Akten oder anläßlich der Bekanntgabe einer gerichtlichen Verfügung oder eines Antrages des Anklägers Übersetzungshilfe verlangt.
 
@@ -1445,7 +1445,7 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (2) Der Schutz der geistlichen Amtsverschwiegenheit nach Abs. 1 Z 1 darf bei sonstiger Nichtigkeit nicht umgangen werden, insbesondere nicht durch Überwachung einer Telekommunikation oder durch Überwachung von Personen unter Verwendung technischer Mittel oder durch Überwachung in Beichtstühlen oder Räumlichkeiten, die zur geistlichen Aussprache bestimmt sind.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40014491","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 152","id":"NOR40041453","since":"2004-05-01","amended_by":"BGBl. I Nr. 29/2003"} -->
 
 § 152. (1) Von der Verbindlichkeit zur Ablegung eines Zeugnisses sind befreit:
 - 1. Personen, die sich durch ihre Aussage der Gefahr strafgerichtlicher Verfolgung aussetzen würden oder die im Zusammenhang mit einem gegen sie geführten Strafverfahren Gefahr liefen, sich selbst zu belasten, auch wenn sie bereits verurteilt worden sind;
@@ -1453,7 +1453,7 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 - 2a. Personen, die durch die dem Beschuldigten zur Last gelegte strafbare Handlung in ihrer Geschlechtssphäre verletzt worden sein könnten, sofern die Parteien Gelegenheit hatten, sich an einer vorausgegangenen gerichtlichen Vernehmung zu beteiligen (§§ 162a, 247);
 - 3. Personen, die zur Zeit ihrer Vernehmung das vierzehnte Lebensjahr noch nicht zurückgelegt haben und durch die dem Beschuldigten zur Last gelegte strafbare Handlung verletzt worden sein könnten, sofern die Parteien Gelegenheit hatten, sich an einer vorausgegangenen gerichtlichen Vernehmung zu beteiligen (§§ 162a, 247);
 - 4. Verteidiger, Rechtsanwälte, Notare und Wirtschaftstreuhänder über das, was ihnen in dieser Eigenschaft bekannt geworden ist;
-- 5. Psychiater, Psychotherapeuten, Psychologen, Bewährungshelfer, Mitarbeiter anerkannter Einrichtungen zur psychosozialen Beratung und Betreuung sowie Mediatoren, die im Sinne des Art. XVI Kindschaftsrechts-Änderungsgesetz 2001 zwischen, wenngleich bloß möglichen, Parteien eines Pflegschaftsverfahrens oder ihren gesetzlichen Vertretern oder im Sinn des § 99 Abs. 1 Ehegesetz zwischen Ehegatten vermitteln, über das, was ihnen in dieser Eigenschaft bekannt geworden ist;
+- 5. Psychiater, Psychotherapeuten, Psychologen, Bewährungshelfer, eingetragene Mediatoren nach dem Zivilrechts-Mediations-Gesetz, BGBl. I Nr. 29/2003, sowie Mitarbeiter anerkannter Einrichtungen zur psychosozialen Beratung und Betreuung über das, was ihnen in dieser Eigenschaft bekannt geworden ist.
 - 6. jedermann darüber, wie er sein Wahl- oder Stimmrecht ausgeübt hat, wenn dessen Ausübung gesetzlich für geheim erklärt ist.
 (2) Den in Abs. 1 Z 4 und 5 erwähnten Personen stehen deren Hilfskräfte und jene Personen gleich, die zur Ausbildung an der berufsmäßigen Tätigkeit teilnehmen.
 (3) Das Recht der in Abs. 1 Z 4 und 5 sowie in Abs. 2 erwähnten Personen, sich des Zeugnisses zu entschlagen, darf bei sonstiger Nichtigkeit nicht umgangen werden.
@@ -3338,7 +3338,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (2) Die Beschwerden sind bei dem Gerichte, das in erster Instanz entschieden hat, längstens binnen vierzehn Tagen zu überreichen und von diesem an den Gerichtshof zweiter Instanz einzubegleiten, der darüber endgültig entscheidet.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR40023204","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 393","id":"NOR40050446","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
 
 § 393. (1) Wer sich im Strafverfahren eines Vertreters bedient, hat in der Regel auch die für diese Vertretung auflaufenden Kosten, und zwar selbst in dem Falle zu zahlen, wenn ihm ein solcher Vertreter von Amts wegen beigegeben wird.
 (1a) Ein Beschuldigter, dem ein Verteidiger nach § 41 Abs. 2 beigegeben wurde, hat einen Pauschalbeitrag zu dessen Kosten zu tragen, wenn ihm der Ersatz der Prozeßkosten überhaupt zur Last fällt und sein und seiner Familie, für deren Unterhalt er zu sorgen hat, zur einfachen Lebensführung notwendiger Unterhalt dadurch nicht beeinträchtigt wird. Für die Bemessung dieses Pauschalbeitrages gelten die im § 393a Abs. 1 angeführten Grundsätze und die dort genannten Höchstbeträge.

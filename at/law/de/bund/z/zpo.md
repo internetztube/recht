@@ -1392,12 +1392,12 @@ Bei Verhandlungen vor Gerichtshöfen hat der Vorsitzende des Senates für die Au
 Die in diesem Titel dem Vorsitzenden des Senates und dem Senate beigelegten Befugnisse stehen auch dem Einzelrichter, vor welchem die mündliche Verhandlung stattfindet, und dem ersuchten oder beauftragten Richter bei den vor ihnen stattfindenden Verhandlungen und Beweisaufnahmen, sowie bei Vornahme von Amtshandlungen außerhalb einer mündlichen Verhandlung zu.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR12020337","since":"1898-01-01"} -->
+<!-- {"label":"§ 204","id":"NOR40041448","since":"2004-05-01","amended_by":"BGBl. I Nr. 29/2003"} -->
 
-Vierter Titel.
-Vergleich.
-§. 204.
-(1) Das Gericht kann bei der mündlichen Verhandlung in jeder Lage der Sache auf Antrag oder von amtswegen eine gütliche Beilegung des Rechtsstreites oder die Herbeiführung eines Vergleiches über einzelne Streitpunkte versuchen. Kommt ein Vergleich zustande, so ist dessen Inhalt auf Antrag ins Verhandlungsprotokoll einzutragen.
+**Vierter Titel.**
+**Vergleich.**
+**§. 204.**
+(1) Das Gericht kann bei der mündlichen Verhandlung in jeder Lage der Sache auf Antrag oder von amtswegen eine gütliche Beilegung des Rechtsstreites oder die Herbeiführung eines Vergleiches über einzelne Streitpunkte versuchen. Hiebei ist, wenn dies zweckmäßig erscheint, auch auf Einrichtungen hinzuweisen, die zur einvernehmlichen Lösung von Konflikten geeignet sind. Kommt ein Vergleich zustande, so ist dessen Inhalt auf Antrag ins Verhandlungsprotokoll einzutragen.
 (2) Zum Zwecke des Vergleichsversuches oder der Aufnahme des Vergleiches können die Parteien, sofern sie zustimmen, vor einen beauftragten oder ersuchten Richter verwiesen werden. Inwiefern wegen Vergleichsvorschlägen oder anhängiger Vergleichsverhandlungen die Aufnahme oder Fortführung der Verhandlung aufgeschoben werden könne, ist nach den Bestimmungen der §§. 128 und 134 zu beurtheilen.
 
 ## § 206
@@ -2251,17 +2251,17 @@ Erneuerung von Urkunden.
 (2) Die gemäß §§. 303, 307 und 316 gefassten Beschlüsse können durch ein abgesondertes Rechtsmittel nicht angefochten werden.
 
 ## § 320
-<!-- {"label":"§ 320","id":"NOR40013449","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 320","id":"NOR40041449","since":"2004-05-01","amended_by":"BGBl. I Nr. 29/2003"} -->
 
-Vierter Titel.
-Beweis durch Zeugen.
-Unzulässigkeit und Verweigerung des Zeugnisses.
-§. 320.
+**Vierter Titel.**
+**Beweis durch Zeugen.**
+**Unzulässigkeit und Verweigerung des Zeugnisses.**
+**§. 320.**
 Als Zeugen dürfen nicht vernommen werden:
 - 1. Personen, welche zur Mittheilung ihrer Wahrnehmungen unfähig sind, oder welche zur Zeit, auf welche sich ihre Aussage beziehen soll, zur Wahrnehmung der zu beweisenden Thatsache unfähig waren;
 - 2. Geistliche in Ansehung dessen, was ihnen in der Beichte oder sonst unter dem Siegel geistlicher Amtsverschwiegenheit anvertraut wurde;
 - 3. Staatsbeamte, wenn sie durch ihre Aussage das ihnen obliegende Amtsgeheimnis verletzen würden, insofern sie der Pflicht zur Geheimhaltung nicht durch ihre Vorgesetzten entbunden sind;
-- 4. Mediatoren, die im Sinne des § 99 Abs. 1 Ehegesetz zwischen Ehegatten oder im Sinne des Art. XVI Kindschaftsrechts-Änderungsgesetz 2001 zwischen, wenngleich bloß möglichen, Parteien eines Pflegschaftsverfahrens oder ihren gesetzlichen Vertretern vermitteln, in Ansehung dessen, was ihnen in den auf die gütliche Einigung abzielenden Gesprächen anvertraut oder sonst bekannt wurde.
+- 4. eingetragene Mediatoren nach dem Zivilrechts-Mediations-Gesetz, BGBl. I Nr. 29/2003, in Ansehung dessen, was ihnen im Rahmen der Mediation anvertraut oder sonst bekannt wurde.
 
 ## § 321
 <!-- {"label":"§ 321","id":"NOR40013450","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
@@ -3227,7 +3227,7 @@ Der Richter kann während der Verhandlung die Anwendung einer oder mehrerer der 
 Die Entscheidung hat sogleich nach geschlossener Verhandlung mittels Beschlusses (Endbeschluss) zu erfolgen und sich darauf zu beschränken, eine einstweilige Norm für den thatsächlichen Besitzstand aufzustellen oder provisorisch nach dem Gesetze (§§. 340 bis 343a. b. G. B.) eine Untersagung oder Sicherstellung auszusprechen. Die spätere gerichtliche Geltendmachung des Rechtes zum Besitze und der davon abhängigen Ansprüche wird dadurch nicht gehindert. In der Begründung des Beschlusses ist auch eine gedrängte Darstellung des Sachverhaltes zu geben. Die Frist zur Erfüllung der dem Verurtheilten auferlegten Verbindlichkeit hat der Richter nach den Umständen des einzelnen Falles zu bestimmen. Der § 417 a gilt sinngemäß.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR40030269","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 460","id":"NOR40041450","since":"2004-05-01","amended_by":"BGBl. I Nr. 29/2003"} -->
 
 Besondere Bestimmungen für das
 Verfahren in Ehesachen
@@ -3240,7 +3240,7 @@ Verfahren in Ehesachen
 - 6. Im Protokoll sind auch die Geburtsdaten und die Religion der Parteien, Anzahl und Alter ihrer Kinder und der Zeitpunkt des Abschlusses ihrer Ehe festzuhalten sowie, ob Ehepakte errichtet worden sind.
 - 6a. Ist eine Partei nicht durch einen Rechtsanwalt vertreten, so hat sich das Gericht durch Befragung der Partei ein Bild von ihren Kenntnissen der gesamten Scheidungsfolgen einschließlich der sozialversicherungsrechtlichen Folgen zu machen und auf entsprechende Beratungsangebote hinzuweisen. Mangeln der Partei offenbar diese Kenntnisse, so ist auf ihren Antrag die Tagsatzung zu erstrecken, um der Partei Gelegenheit zur Einholung einer Beratung zu geben, es sei denn, daß bei sorgfältiger Berücksichtigung aller Umstände kein vernünftiger Zweifel darüber besteht, daß durch den Antrag auf Erstreckung der Tagsatzung der Prozeß verschleppt werden soll.
 - 7. Im Verfahren wegen Scheidung der Ehe hat das Gericht am Beginn der mündlichen Streitverhandlung zunächst eine Versöhnung der Ehegatten anzustreben (Versöhnungsversuch) und überdies in jeder Lage des Verfahrens, soweit tunlich, auf eine Versöhnung hinzuwirken.
-- 7a. Scheint eine Versöhnung der Ehegatten nicht möglich, so hat sich das Gericht durch Befragung der Parteien ein Bild davon zu machen, ob und mit welcher Hilfe die Parteien zu einer gütlichen Einigung gelangen können, und auf entsprechende Hilfeangebote hinzuweisen. Auf gemeinsamen Antrag der Parteien ist die Tagsatzung zur Inanspruchnahme solcher Hilfeangebote zu erstrecken.
+- 7a. (Anm.: aufgehoben durch BGBl. I Nr. 29/2003)
 - 8. Stirbt einer der Ehegatten vor der Rechtskraft des Urteils (§ 416 Abs. 1), so ist der Rechtsstreit in Ansehung der Hauptsache als erledigt anzusehen. Er kann nur mehr wegen der Verfahrenskosten fortgesetzt werden. Ein bereits ergangenes Urteil ist wirkungslos.
 - 8a. Auf ihr Verlangen ist den Ehegatten jederzeit auch eine Ausfertigung der Entscheidung über die Auflösung der Ehe auszustellen, die keine Entscheidungsgründe enthält.
 - 9. Urteile auf Grund eines Verzichtes oder eines Anerkenntnisses sowie Vergleiche sind unzulässig, der § 442 ist nicht anzuwenden.
