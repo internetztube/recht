@@ -95,16 +95,16 @@ Von der Einladeuntersuchung sind befreit:
 - 2. Dem Landeshauptmann bleibt es weiters vorbehalten, die tierärztliche Untersuchung auch auf andere Tiergattungen als Wiederkäufer, Einhufer und Schweine auszudehnen, wenn die Seuchenverhältnisse es erfordern.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40010364","since":"1959-01-26"} -->
+<!-- {"label":"§ 11","id":"LBG12000453","since":"1968-01-01","amended_by":"LGBl. Nr. 32/1967"} -->
 
-**Ein- und Ausladung.**
-**§ 11.**
+**Ein- und Ausladung**
+**§ 11**
 - 1. Im Eisenbahnverkehr darf die Ein- und Ausladung der Tiere nur in den im Einvernehmen mit dem zuständigen Verkehrsamte bestimmten Bahnhöfen erfolgen;
   - a) Linie Parndorf - Kittsee: Neudorf, Gattendorf, Pama, Kittsee.
   - b) Linie Bruck a. d. L. Hbf. - Hegyeshalom: Bruck a. d. L. Hbf., Parndorf, Zurndorf, Nickelsdorf.
   - c) Linie Neusiedl a.S. - Pamhagen: Gols, Mönchhof-Halbturn, Frauenkirchen, St. Andrä i. Bgld., Wallern i. Bgld., Pamhagen.
-  - d) Linie Parndorf - Wulkaprodersdorf: Neusiedl am See, Breitenbrunn, Purbach a. Neusiedlersee, Donnerskirchen, Oggau, Schützen am Gebirge, Eisenstadt.
-  - e) Linie Ebenfurth - Sopron (Oedenburg): Neufeld a. d. L., Müllendorf, Wulkaprodersdorf, Baumgarten.
+  - d) Linie Parndorf - Wulkaprodersdorf: Neusiedl am See, Breitenbrunn, Purbach am Neusiedlersee, Oggau, Schützen am Gebirge, Eisenstadt.
+  - e) Linie Ebenfurth - Sopron (Ödenburg): Neufeld an der Leitha, Müllendorf, Wulkaprodersdorf.
   - f) Linie Wr. Neustadt - Sopron (Oedenburg): Neudörfl, Sauerbrunn, Wiesen-Sigleß, Mattersburg, Marz-Rohrbach, Loipersbach-Schattendorf.
   - g) Linie Sopron (Oedenburg) - Köszeg (Güns): Deutschkreutz, Neckenmarkt-Horitschon, Lackenbach, Markt St. Martin, Stoob, Oberpullendorf, Oberloisdorf, Rattersdorf-Liebing.
   - h) Linie Pinkafeld - Rechnitz: Pinkafeld, Oberwart, Rotenturm a. d. P., Großpetersdorf, Schachendorf, Rechnitz.
@@ -158,10 +158,10 @@ Die der Beförderung von Tieren dienenden Kraftfahrzeuge (Anhänger) müssen von
 - 3. Die Entseuchungsstellen werden von der zuständigen Bezirksverwaltungsbehörde verlautbart.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40010365","since":"1959-01-26"} -->
+<!-- {"label":"§ 19","id":"LBG12000461","since":"1968-01-01","amended_by":"LGBl. Nr. 32/1967"} -->
 
-**§ 19.**
-Die zur Beförderung der Tiere dienenden Eisenbahnwagen, Kraftfahrzeuge (Anhänger) und Luftfahrzeugabteilungen dürfen nur in vorschriftsmäßig gereinigtem und entseuchtem Zustand beladen werden.
+**§ 19**
+Die vorgeschriebene Beladungsdichte der Beförderungsmittel darf nicht überschritten werden. Der amtshandelnde Untersuchungstierarzt ist verpflichtet, Überbeladungen abzustellen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG12000462","since":"1959-01-26"} -->
@@ -192,35 +192,37 @@ Bei Luftfahrzeugtransporten sind Erkrankungs- und Verendungsfälle bei der näch
 - 2. Um das Herausfallen des Düngers aus den zur Beförderung von Tieren dienenden Eisenbahnwagen und Kraftfahrzeugen (Anhängern) zu vermeiden, sind entlang der Türen und Bordwände Bretterverschläge von mindestens 30 cm Höhe anzubringen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40010366","since":"1959-01-26"} -->
+<!-- {"label":"§ 24","id":"LBG40010367","since":"1968-01-01","amended_by":"LGBl. Nr. 32/1967"} -->
 
 **Gebühren.**
 **§ 24**
 Für die tierärztliche Untersuchung der Tiere haben die Parteien vor der Vornahme der Untersuchung folgende Gebühren zu entrichten:
 - 1. Stückgebühren:
-  - a) für jedes Stück Einhufer (Pferd, Maultier, Maulesel und Esel)
-über 6 Wochen S 6,--
+  - a) Für jedes Stück Einhufer (Pferd, Maultier, Maulesel und Esel)
+über 6 Wochen und für jedes Stück Rind über 6 Wochen S 8,--
   - b) für jedes Stück Fohlen und Kalb bis 6 Wochen, für jedes Stück
-Schaf, Ziege, Schwein über 6 Wochen S 3,--
-  - c) für jedes Stück Ferkel, Lamm und Kitz bis 6 Wochen S 2,--
-  - d) für jedes Stück Geflügel S 0,40
+Schaf, Ziege, Schwein über 6 Wochen S 4,--
+  - c) für jedes Stück Ferkel, Lamm und Kitz bis 6 Wochen S 2,50
+  - d) für jedes Stück Geflügel S 0,50
 - 2. Weggebühren:
-  - a) Für jeden einfachen Wegkilometer vom Wohnsitze des Tierarztes
+  - a) für jeden einfachen Wegkilometer vom Wohnsitze des Tierarztes
 zur Untersuchungsstelle (Ein- oder Ausladestelle) und zurück
 zum Wohnsitze gebühren je S 2,--
   - b) bei Bahn- und Autobusfahrten gebühren die Fahrtkosten,
-bei Bahnbenützung die 2. Wagenklasse.
+bei Bahnbenützung die der 2. Wagenklasse.
 - 3. Mindest- und Zeitgebühren:
-- a) Die Mindestgebühr für jede Amtshandlung beträgt S 20,--
+- a) Die Mindestgebühr für jede Amtshandlung beträgt S 25,--
 vorausgesetzt, daß die Summe der dem Tierarzte zufallenden
 Stückgebührenanteile die Höhe der Mindestgebühr nicht erreicht.
 - b) Muß der Untersuchungstierarzt zwecks Vornahme der Untersuchung
 mehr als eine halbe Stunde über die Zeit, für die er berufen wurde,
-warten, ist er berechtigt, für jede angefangene Stunde eine Wartegebühr
-von S 20,-- zu berechnen.
+warten, ist er berechtigt, für jede angefangene Stunde eine
+Wartegebühr von S 25,--
+zu berechnen.
 - c) Wird über Wunsch der Partei die Untersuchung an Sonn- und Feiertagen
-oder wochentags in der Zeit von 18 Uhr bis 7 Uhr vorgenommen, gebühren
-die doppelten Stück-, Mindest- oder Wartegebühren.
+oder an Wochentagen von 18 Uhr bis 7 Uhr und an Samstagen
+nach 12 Uhr vorgenommen, gebühren die doppelten Stück-, Mindest-
+oder Wartegebühren.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG12000467","since":"1959-01-26"} -->
