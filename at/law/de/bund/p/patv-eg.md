@@ -75,13 +75,11 @@ europäischen Patentes; Berichtigung der Übersetzung
 § 7. Eintragungen zu europäischen Patenten sind in einen besonderen Teil des Patentregisters (§ 80 PatG) vorzunehmen und haben dieselbe Wirkung wie Eintragungen im übrigen Teil des Registers.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12031410","since":"1979-02-15"} -->
+<!-- {"label":"§ 8","id":"NOR12038445","since":"1996-07-01"} -->
 
 An das Österreichische Patentamt zu zahlende Jahresgebühren
 § 8. (1) Für europäische Patente sind für die an das in Art. 86 Abs. 4 EPÜ genannte Jahr anschließenden Jahre Jahresgebühren an das Österreichische Patentamt zu zahlen.
-(2) Die Höhe der gemäß Abs. 1 an das Österreichische Patentamt zu entrichtenden Jahresgebühren bestimmt sich nach § 166 Abs. 3 PatG, jedoch mit folgenden Änderungen:
-- 1. Für das dritte Jahr der Laufzeit des europäischen Patentes ist die Jahresgebühr für das erste Jahr unter Ausschluß von zuzüglichen Beträgen für Seiten der Beschreibung und Blätter der Zeichnungen zu zahlen.
-- 2. Für das vierte bis zwanzigste Jahr der Laufzeit des europäischen Patentes sind jeweils Jahresgebühren für das zweite bis achtzehnte Jahr zu zahlen.
+(2) Die Höhe der gemäß Abs. 1 an das Österreichische Patentamt zu zahlenden Jahresgebühren bestimmt sich nach § 166 Abs. 3 PatG.
 (3) Die Jahresgebühren werden jeweils für das kommende Jahr am letzten Tag des Monats fällig, der durch seine Benennung dem Monat entspricht, in den der Anmeldetag fällt.
 (4) Die Jahresgebühren können frühestens drei Monate vor ihrer Fälligkeit entrichtet werden. Die erste an das Österreichische Patentamt zu entrichtende Jahresgebühr ist innerhalb eines Jahres, die weiteren Jahresgebühren sind innerhalb von sechs Monaten nach Fälligkeit zu entrichten.
 (5) Bei Zahlung nach Fälligkeit ist neben der Jahresgebühr ein Zuschlag von 20 vom Hundert zu entrichten. Dieser Zuschlag entfällt bei der ersten an das Österreichische Patentamt zu entrichtenden Jahresgebühr, wenn sie innerhalb von drei Monaten nach Fälligkeit eingezahlt wird.
@@ -237,7 +235,7 @@ Inkrafttreten
 (3) § 8 Abs. 2 und § 26 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 181/1996 treten mit Beginn des dritten auf die Kundmachung des Bundesgesetzes BGBl. Nr. 181/1996 folgenden Monats in Kraft.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12031429","since":"1979-02-15"} -->
+<!-- {"label":"§ 26","id":"NOR12038447","since":"1996-07-01","amended_by":"BGBl. Nr. 181/1996"} -->
 
 **Außerkrafttreten und Übergangsbestimmungen**
 § 26. (1) (Verfassungsbestimmung) Dieses Bundesgesetz tritt
@@ -245,6 +243,7 @@ Inkrafttreten
 - 2. für Anmeldungen nach dem PCT mit dem Außerkrafttreten des PCT für die Republik Österreich außer Kraft.
 (2) Art. 175 EPÜ bleibt unberührt.
 (3) Art. 66 Abs. 2 PCT bleibt unberührt.
+(4) Auf europäische Patente, die vor Inkrafttreten des § 8 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 181/1996 erteilt worden sind, ist § 8 Abs. 2 in der zuvor geltenden Fassung weiter anzuwenden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12031430","since":"1979-02-15"} -->
