@@ -59,6 +59,17 @@ language_status: "official"
 
 § 6. Das Bundesministerium für Handel und Wiederaufbau hat nach Anhörung des Bundesministeriums für Finanzen für den Fonds bis spätestens 1. Dezember jedes Jahres einen Wirtschaftsplan für das folgende Jahr aufzustellen und zum 31. Dezember jedes Jahres einen Rechnungsabschluß nach kaufmännischen Grundsätzen zu erstellen. Erstmalig ist der Wirtschaftsplan spätestens zwei Monate nach Inkrafttreten dieses Bundesgesetzes aufzustellen.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12145125","since":"1967-01-01","amended_by":"BGBl. Nr. 153/1966"} -->
+
+§ 7a. (1) Die nach § 7 Abs. 1 Z. 2 lit. a und b zu entrichtenden Beiträge sind für die nach dem 31. Dezember 1962 gelegenen Beitragszeiträume in jener Höhe zu entrichten, in der sie für den an diesem Tag endenden Beitragszeitraum – allenfalls unter Umrechnung auf einen Jahresbetrag – für den Beitragsgegenstand (§ 7 Abs. 1 Z. 2 lit. a und b) zu entrichten waren; hiedurch wird jedoch eine den genannten Bestimmungen entsprechende Verminderung der Beitragshöhe auch für nach dem 31. Dezember 1962 gelegene Beitragszeiträume nicht verhindert. Eine Erhöhung des für das Jahr 1962 zu entrichtenden Beitrages nach § 7 Abs. 1 Z. 2 lit. a, bb, bleibt bei Berechnung des Beitrages für die nach dem 31. Dezember 1962 gelegenen Beitragszeiträume außer Ansatz.
+(2) Der sich nach Abs. 1 für das Jahr 1963 ergebende Beitrag ist mit Abgabenbescheid festzusetzen. Diese Festsetzung gilt auch für die folgenden Jahre. Sind die Voraussetzungen für eine Verminderung der Beitragshöhe gegeben, ist ein neuer Abgabenbescheid zu erlassen, der auch für die folgenden Jahre gilt. Bezüglich der Entrichtung dieser Beiträge gelten ab 1. Jänner 1967 sinngemäß die Vorschriften der §§ 29 und 30 des Grundsteuergesetzes 1955.
+
+## § 7b
+<!-- {"label":"§ 7b","id":"NOR12145126","since":"1967-01-01","amended_by":"BGBl. Nr. 153/1966"} -->
+
+§ 7b. Die Erhebung der Beiträge nach den §§ 7 und 7 a obliegt dem Lagefinanzamt (§ 53 Abs. 1 lit. a der Bundesabgabenordnung, BGBl. Nr. 194/1961).
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12145127","since":"1966-08-10","amended_by":"BGBl. Nr. 153/1966"} -->
 
@@ -74,6 +85,11 @@ grundbücherlich sichergestellt sind, haben als Beitrag 5 v. H. der nach diesem 
 (4) Sind Forderungen auf mehreren in Abs. 1 und Abs. 2 genannten Liegenschaften grundbücherlich simultan sichergestellt, so ist zur Beurteilung des Umfanges der Beitragspflicht und zur Ermittlung der Höhe des Beitrages eine verhältnismäßige Aufteilung der Forderung entsprechend der Höhe der letzten rechtskräftigen Einheitswerte vor dem Kriegsschadensfall vorzunehmen.
 (5) Das gleiche gilt, wenn sich auf einer Liegenschaft, auf der am 1. Juni 1948 Darlehen grundbücherlich sichergestellt waren, mehrere selbständige Wohnhäuser befinden, von denen nur einzelne kriegsbeschädigt wurden.
 (6) Die Bestimmungen des Abs. 1 und Abs. 2 sind nicht auf Forderungen anzuwenden, die auf Kreditgeschäften beruhen und die durch eine Höchstbetragshypothek (§ 14 Abs. 2 Allgemeines Grundbuchsgesetz 1955, BGBl. Nr. 39) grundbücherlich sichergestellt sind.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR12145128","since":"1967-01-01","amended_by":"BGBl. Nr. 153/1966"} -->
+
+§ 8a. Die Erhebung der Beiträge nach § 8 obliegt für das gesamte Bundesgebiet dem Finanzamt für Gebühren und Verkehrsteuern in Wien.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12145129","since":"1952-07-02"} -->
