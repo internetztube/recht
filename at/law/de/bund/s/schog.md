@@ -137,6 +137,22 @@ Die Vorschriften der §§ 13 und 20 finden unter Bedachtnahme auf die Organisati
 (1) Der Polytechnische Lehrgang hat die Aufgabe, für Schüler im 9. Jahr der allgemeinen Schulpflicht die allgemeine Grundbildung im Hinblick auf das praktische Leben und die künftige Berufswelt zu festigen, sowie durch eine entsprechende Berufsorientierung auf die Berufsentscheidung vorzubereiten.
 (2) Die Schüler sind in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik durch die Einrichtung von Leistungsgruppen sowie durch einen nach Wahl des Schülers erweiterten Unterricht im lebenskundlichen, sozialkundlichen, wirtschaftskundlichen und naturkundlichen Bereich in besonderer Weise zu fördern. In der Regel sind drei, mindestens jedoch zwei Leistungsgruppen zu führen.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12118438","since":"1990-09-01","amended_by":"BGBl. Nr. 467/1990"} -->
+
+§ 29. Lehrplan des Polytechnischen Lehrganges
+(1) Im Lehrplan (§ 6) des Polytechnischen Lehrganges sind vorzusehen:
+- a) als Pflichtgegenstände:
+Religion, Lebenskunde (mit Hinweisen zu einer sinnvoll gestalteten Freizeit), Deutsch, eine lebende Fremdsprache, Mathematik, Sozialkunde und Wirtschaftskunde (einschließlich der Zeitgeschichte), Naturkundliche Grundlagen der modernen Wirtschaft, Gesundheitslehre, Berufskunde und Praktische Berufsorientierung, Leibesübungen;
+- b) als alternative Pflichtgegenstände:
+  - aa) vertiefter Unterricht in Sozialkunde und Wirtschaftskunde, Lebenskunde sowie angewandter Informatik (Sozial- und lebenskundliches Seminar);
+  - bb) vertiefter Unterricht in Wirtschaftskunde sowie angewandter Informatik (Wirtschaftskundliches Seminar);
+  - cc) vertiefter Unterricht in Naturkundlichen Grundlagen der modernen Wirtschaft sowie angewandter Informatik (Naturkundlich-technisches Seminar);
+  - dd) vertiefter Unterricht in Naturkundlichen Grundlagen der modernen Wirtschaft, Sozialkunde und Wirtschaftskunde, Lebenskunde sowie angewandter Informatik (Landwirtschaftskundliches Seminar);
+- c) als zusätzliche alternative Pflichtgegenstände:
+Werkerziehung (technischer Bereich), Werkerziehung (textiler Bereich – Wohnen), Hauswirtschaft und Kinderpflege, Informatik sowie weitere lebens- und berufsvorbereitende Gegenstände in einem für alle Schüler gleichen Stundenausmaß.
+(2) Für den Unterricht in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik sind drei Leistungsgruppen vorzusehen.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12118440","since":"1975-06-13","amended_by":"BGBl. Nr. 323/1975"} -->
 
