@@ -12,6 +12,13 @@ language_status: "official"
 
 # Vorarlberger Grundbuchsanlegungsreichsgesetz
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12022787","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+**Artikel II.**
+Von den grundbücherlichen Eintragungen (auch Löschungen), welche in dem durch die §§ 35 bis 67 AllgGAG geregelten Richtigstellungsverfahren vorgenommen werden, sind die Parteien nach Maßgabe der §§. 119 und 120 GBG. 1955 zu verständigen.
+(Anm.: Abs. 2 ist gegenstandslos.)
+
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12022789","since":"1900-03-15"} -->
 
